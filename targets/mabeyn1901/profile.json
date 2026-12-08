@@ -205,6 +205,12 @@
    ],
    "what": "Stage 12 post-#1505 adjacent-plaintext recovery: transcribed and aligned HPBK 727 (<-> #2575 772), HPBK 766 (<-> #2577 550), HPBK 732 (<-> #2647 579), and Oct 1902 clear sheets (447, 325, 358, 360) in adjacent_plaintexts.md; audited key.tsv (8 confirmed, 26 newly anchored -> 295 provenance-tagged codes); measured word-level read_share 0.6333 (297/469 words, 172 holes) on reading.md; added replay.py (docs/_replay.py --check: 0 silent, 0 dropped).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "Project review of PR #1512 (round 24). Clear sheets 727, 766 and 732 transcribed and aligned by the contributor (transcriptions not checked against the scans here). Corrections: (1) word count is 496 words in 469 cipher segments (21 phrase codes), 172 holes, read share 324/496 = 0.6532 by words (contributor's 0.6333 counts segments); (2) 732 confirms the sense of the 579 reading but not word for word: the fair copy has بيك for the reading's ميلي (E2_45552, from the clerk's gloss), امكان for اقدام, سببي for اسبابي, اكلاشيله مامقده for اكلاشيله مامش, تدابير لازمهنك for تدابيريله, and the contributor's 732 transcription has فصل where the reading has نصل; and 579's reading came from the clerk's interlinear gloss, which 732 does not check independently; (3) the 13 + 13 codes anchored from 727 and 766 are fitted to 772 and 550 (catalogue 2575, 2577), so the 19/25 and 22/28 decodes of those telegrams are by construction, not a test; codes from 766/550 used on mabeyn1901 sheets (e.g. E2_69977 تدابير on 579) are a genuine adjacent-plaintext extension, untested on held-out text; (4) NOTES and adjacent_plaintexts.md give 19 and 14 new Ed.1 anchors, key.tsv 13: key.tsv is taken; (5) codes_open.open updated to 177 (172 hole tokens + 5 open-conflict codes). Outcome unchanged: key partial, read in part (65%), in progress; 109 distinct codes still open.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -217,9 +223,9 @@
    "key recovered"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "Word-level measurement on reading.md (469 space-separated Ottoman cipher words inside ⟦⟧, 172 holes, read_share=0.6333; verified by docs/_replay.py --check with 0 unmarked differences); raw token coverage in word_audit.tsv is 419/591 (70.9%).",
+  "fraction_read_source": "Word-level count on reading.md (round-24 review): 469 cipher segments in ⟦⟧ holding 496 words (21 segments are phrase codes of 2-4 words), 172 holes ([?code], one word each) -> 324/496 = 0.6532. The contributor's 297/469 = 0.6333 counts code segments, not words. Raw code-group coverage in word_audit.tsv is 419/591 (70.9%). docs/_replay.py --check reproduces the reading (every difference marked).",
   "fraction_read_unit": "words",
-  "fraction_read": 0.6333,
+  "fraction_read": 0.6532,
   "verification": [
    "statistical test"
   ],
@@ -257,9 +263,9 @@
     "state": "read in part",
     "language": "ota",
     "cipher_markup": "⟦⟧",
-    "cipher_words": 469,
+    "cipher_words": 496,
     "holes": 172,
-    "read_share": 0.6333,
+    "read_share": 0.6532,
     "summary": "Twelve Ottoman imperial palace-to-Yemen telegrams (1898-1902) in a five-digit zero-free Base-9 codebook with cyclic planetary page superencipherment.",
     "reading_review": {
      "reader_kind": "person assisted by model",
@@ -297,7 +303,7 @@
    }
   ],
   "codes_open": {
-   "open": 187,
+   "open": 177,
    "total": 591,
    "tokens_open": 172
   }

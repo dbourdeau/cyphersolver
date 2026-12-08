@@ -74,8 +74,8 @@ Status: in progress (maintainer review 7 Dec 2026: contributed work kept, not ye
 - Git authorship of the PR commit is `zambrjan`; the credit is to `impossiblebearclaw` as the contributor states it.
 
 ## Remaining gaps
-- 181 of 591 code groups (list in `word_audit.tsv`, status `hole`) - blocker: open-codes; no gloss beside them, each occurs mostly once
-- 6 codes marked `open` in `key.tsv` - blocker: open-codes; conflicting glosses
+- 172 of 591 code groups (109 distinct codes; `[?code]` in `reading.md`, status `hole` in `word_audit.tsv`) - blocker: open-codes; no gloss or clear copy beside them, each occurs mostly once
+- 5 codes marked `open_conflict` in `key.tsv` - blocker: open-codes; conflicting glosses
 - HPBK 660, 563, 569 (bare Edition 1 sheets) - blocker: open-codes; no interlinear gloss, key from other sheets only
 
 ## Escalation
@@ -95,6 +95,15 @@ Status: in progress (maintainer review 7 Dec 2026: contributed work kept, not ye
 - **Print:** the Bingöl (2022) descriptions of BOA. A. d. 1060 and DH.SFR. 114-25 are the contributor's summary and were not checked here.
 - **Outcome unchanged:** key partial, text not read to the bar (the 410/591 is key coverage, and the sentence-level read share is not measured); `Status: in progress`. Next steps: align the clear same-day sheets (727 with 772, 766 with 568 and 550, 732 with 542 and 579, the Oct 1902 clear telegrams with 551) as adjacent plaintext; measure the read share by words on `reading.md`; get a second reader for the rik'a 2/3/4 digits.
 
+## Maintainer review (8 Dec 2026, PR #1512, round 24)
+
+- **Clear sheets used.** 727, 766 and 732 are transcribed and aligned in `adjacent_plaintexts.md` (the contributor's transcriptions; not checked against the Koç scans here). 766 quoting `85596` and `(55398)` from 550 L05 is good evidence that it is the decipherment of 550.
+- **Read share by words:** `reading.md` holds 469 cipher segments, of which 21 are phrase codes of two to four words, so 496 cipher words with 172 holes: 324/496 = **0.6532**. The 297/469 = 0.6333 in section 6 counts segments, not words. Read in part, far under the bar.
+- **732 against 579 is close, not verbatim.** The sense agrees, but the fair copy has بيك (thousand) where the reading has ميلي (E2_45552, from the clerk's gloss), امكان for اقدام, سببي for اسبابي, اكلاشيله مامقده for اكلاشيله مامش, and تدابير لازمه‌نك for تدابيريله; the contributor's 732 text has فصل where the reading has نصل (likely نصل "how" in both). 579 was read from the clerk's interlinear gloss, so 732 confirms that gloss rather than testing the key. E2_45552 = ميلي should be checked against بيك on the image.
+- **Fitted, not tested.** The 26 codes anchored from 727 and 766 were taken from the decipherments of 772 and 550 (catalogue 2575 and 2577), so the 19/25 and 22/28 decodes of those telegrams are by construction. Codes from 766/550 that recur on this entry's sheets (e.g. E2_69977 تدابير on 579) are a genuine adjacent-plaintext extension, but no held-out test covers them. The anchor count is 13 + 13 in `key.tsv` (section 6 and `adjacent_plaintexts.md` also say 14 and 19).
+- **For catalogue 2575 and 2577:** 727 and 766 are contemporary decipherments of 772 and 550, so those entries now have a route to "read from existing decipherment"; that is their own follow-up, not this target's.
+- **Outcome unchanged:** key partial (`key recovered based on adjacent plaintext`), text read in part (65% of words), `Status: in progress`. Next steps: the Oct 1902 clear sheets against 551 word by word; a check of 542 and 568 against any further clear copies in the HPBK sweep; constrained re-annealing of the bare Ed.1 sheets 660, 563, 569 from the 104 Ed.1 anchors; a second reader for the rik'a 2/3/4 digits.
+
 ## Transcription doubts
 - 656 L05 g7 first 9 of 99472 (unclosed top loop) - read: 9; checked: image, decode; bare 660 L04 g2 = 79472 supports the -18 shift (contributor's check, not repeated here)
 - 600 L04 idx 294, 579 L03 idx 403, 551 L04 idx 525, 581 L05 idx 583 (gloss separations) - read: as listed above; checked: image (contributor), decode; not independently transcribed
@@ -102,3 +111,4 @@ Status: in progress (maintainer review 7 Dec 2026: contributed work kept, not ye
 - rik'a 2/3/4 digits across all sheets - read: transcription_human.txt; checked: contributor only; no independent transcription
 - HPBK 563 and 569 planetary header (previously read as `تحت صباح`) - read: `شمس صباح` (*Sems-i sabah*, Sun-morning, toothless *rik'a* `شمس` confirmed on 4x crop of `HPBK_569` cell 1); matches `BOA. DH.SFR. 114-25` base `Delta_p2 = 0` header
 - Independent blind inter-rater check on 4 new siblings (`550, 595, 772, 663`): `631/680` (`92.79%`) exact digits, `471/471 (100.00%)` on non-`{2,3,4}` digits, `0` zeros in both; `26` of `43` diffs on slanted `663` are *rik'a* `3 -> 2`; `595` vs `600` duplicate dispatch agrees on `27/30` (`90.0%`) groups / `147/150` (`98.0%`) digits (3 single-digit diffs: `12866/22866`, `14314/16314`, `62774/64774`); `550 L05 g1` (`85596`) noted as possibly crossed out; `772 L02` starts with 4-digit `2639`.
+- 579 L01 E2_45552 (`ميلي`, from the clerk's gloss) against `بيك` in the clear fair copy 732 - read: ميلي; checked: decode, clear copy; image not re-checked
