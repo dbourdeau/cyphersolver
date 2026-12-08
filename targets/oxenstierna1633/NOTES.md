@@ -1,6 +1,6 @@
 # Swedish letters to Axel Oxenstierna, June-August 1633 (Riksarkivet, Oxenstiernska samlingen E 708, DECODE R4338-R4340)
 
-Status: in progress - R4339 is printed in full with every cipher passage deciphered in AOSB II:14 (Ottosson and Backhaus, 2012; Riksarkivet's Oxenstierna database Reg.nr 4671), found by Craig Vander Galien (issue #1469) and checked 8 Dec 2026: with the edition's values (`key_additions_aosb.tsv`) all 106 cipher groups of R4339 are valued (`decode_r4339_aosb.txt`), and the key book is DECODE R4126, whose letter grid matches the glossed 1633 alphabet. R4339 is read from an existing decipherment; its sentence reading and English translation are still to build, and R4338 and R4340 are transcribed only at their glossed rows. Earlier state: partial 1633 key recovered from contemporary interlinear glosses on R4338 and R4340 (62 of 106 groups of R4339 before the edition); R4341 (1/11 Feb 1635) split on 3 Dec 2026 into [`targets/salvius1635/`](../salvius1635/NOTES.md).
+Status: in progress - R4339 is printed in full with every cipher passage deciphered in AOSB II:14 (Ottosson and Backhaus, 2012; Riksarkivet's Oxenstierna database Reg.nr 4671), found by Craig Vander Galien (issue #1469) and checked 8 Dec 2026: with the edition's values (`key_additions_aosb.tsv`) all 106 cipher groups of R4339 are valued (`decode_r4339_aosb.txt`), and the key book is DECODE R4126, whose letter grid matches the glossed 1633 alphabet. R4339 is read from an existing decipherment: reading `reading_r4339_aosb.md` and translation `translation_r4339_en.md`, built here from our transcription and the decode (8 Dec 2026). R4338 and R4340 are transcribed only at their glossed rows. Earlier state: partial 1633 key recovered from contemporary interlinear glosses on R4338 and R4340 (62 of 106 groups of R4339 before the edition); R4341 (1/11 Feb 1635) split on 3 Dec 2026 into [`targets/salvius1635/`](../salvius1635/NOTES.md).
 
 Split on 14 Oct 2026 from `riksarkivet1628` under the one-key rule (George Lasry, 14 Oct 2026). Catalogue item 207
 bundled 14 Riksarkivet records; they are unrelated ciphers, each now with its own entry: the Bremen letters of 1631
@@ -37,7 +37,6 @@ committed). DECODE dates them 1646 and has no sender, receiver or language. From
 
 ## Remaining gaps
 
-- **R4339, sentence reading and English translation** - blocker: not-attempted; every group is now valued (`decode_r4339_aosb.txt`, 106 of 106, 50 of them from the edition or the R4126 grid), but `reading.md` is still the gloss-only reading of 25 Nov 2026; the reading is to be built from our transcription and the decode, not copied from the edition (in copyright).
 - **R4338 and R4340, full transcription and reading** - blocker: not-attempted; only their glossed rows are transcribed (`glosses_r4338_r4340.tsv`, `glosses_r4340_f32r_additions.tsv`). R4340 is in the edition as Reg.nr 4673 (Hamburg, 15 Aug 1633, 18 textual notes, with the f. 32r cipher sentence); for R4338 the database has a Hamburg letter of 8/18 June 1633 signed JAS (Reg.nr 4668) whose text, as read 8 Dec 2026, has no cipher notes and none of the glossed names (Kniphusen, Femeren, Bulow): either another letter of that day or a summary; not settled.
 - **R4339, three clear-text readings where the edition differs** - blocker: not-attempted; see Transcription doubts (`55` / `ss.`, "Ty" / "Sij", "emot" / "meent"); a re-read of the DECODE images settles them.
 
@@ -58,7 +57,7 @@ Closed (taken out of the open list, 6 Dec 2026): R4340, pages 1-2 (the two pages
 
 ## Next
 
-(8 Dec 2026) Build the R4339 reading and translation from `decode_r4339_aosb.txt`; transcribe R4338 and R4340 in full and compare them with Reg.nr 4673 and the 8/18 June letter of the edition; re-read the three doubtful clear readings of R4339 on the images. Earlier plan, now done or superseded: inspect any other 1633 letters of E 708 A for interlinear glosses covering the 37 unvalued codes in R4339 (R4340 is now read on all three imaged pages, 6 Dec 2026); check AOSB II:14 (2012) in a library or interactively on `sok.riksarkivet.se/oxenstierna`; search Riksarkivet's Chifferklaver for a Salvius 1633 key. (R4341 split into `targets/salvius1635/` on 3 Dec 2026.)
+(8 Dec 2026) Transcribe R4338 and R4340 in full and compare them with Reg.nr 4673 and the 8/18 June letter of the edition; re-read the three doubtful clear readings of R4339 on the images. Earlier plan, now done or superseded: inspect any other 1633 letters of E 708 A for interlinear glosses covering the 37 unvalued codes in R4339 (R4340 is now read on all three imaged pages, 6 Dec 2026); check AOSB II:14 (2012) in a library or interactively on `sok.riksarkivet.se/oxenstierna`; search Riksarkivet's Chifferklaver for a Salvius 1633 key. (R4341 split into `targets/salvius1635/` on 3 Dec 2026.)
 
 ## 14 Nov 2026: probable writer from Riksarkivet's catalogue (Brice Dudout's agents)
 
@@ -231,6 +230,8 @@ Checked here (one AI reader, Claude, maintainer review, 8 Dec 2026):
   Salvius är här" and "sechshundrade rijkzdaler", and one note string reads "13156-1925 / 2940 / t / 523 / uu / Qq": the
   edition reads the doubtful sign of f. 32r l. 11 as Qq too, and, if the leading 1 is the note number, has 3156 for
   `315[?5]` (see Transcription doubts).
+
+- **Reading and translation of R4339** (8 Dec 2026, same reader): `reading_r4339_aosb.md` is our transcription with the decode's words in bold (code values written as the sentence needs them, as the edition does: `3319` *jagh*/*mijn*, `ee.` *non* in the Latin and after *quod*, `uu.` *om*/*ex*, `rr.` *et*); `translation_r4339_en.md` is a working English translation. Every cipher word construes. `docs/_check_reading.py` scores it low (0.26 clean sentences, detected as German): its lexicon does not know 1633 Swedish spelling; the score is not the verdict. `reading.md` and `decode_r4339.txt` stay as the gloss-only work of 25 Nov 2026.
 
 Related: catalogue 2567 (De la Gardie to Gustav II Adolf, 26 March 1632). The issue also gives R4126 values for that
 letter (1,028 horse; "tractiren Tausendt [626] zu fuß", 3388 perhaps a slip for 3888). That letter is not part of this
