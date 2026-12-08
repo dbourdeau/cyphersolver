@@ -1,0 +1,15 @@
+== reader O
+coverage: 331/384 tokens (86%), 90/121 distinct symbols
+letter accuracy against the reference reading: 66.6%
+shuffle control (1000 keys with the same pieces dealt at random): mean 16.9%, best 30.0%; controls >= real: 0
+== reader P
+coverage: 324/382 tokens (85%), 93/126 distinct symbols
+letter accuracy against the reference reading: 66.7%
+shuffle control (1000 keys with the same pieces dealt at random): mean 17.1%, best 29.2%; controls >= real: 0
+
+Verdict (pre-registered bar: >= 0.634 and >= best control + 0.30, both readers):
+  O: 0.666 >= 0.634 yes; gap 0.666 - 0.300 = 0.366 >= 0.30 yes
+  P: 0.667 >= 0.634 yes; gap 0.667 - 0.292 = 0.375 >= 0.30 yes
+PASS. Frozen files verified unchanged before the run; run once; block now spent.
+Freeze: https://github.com/dbourdeau/cyphersolver/issues/1023#issuecomment-7531625032 (manifest e13d9224...)
+Model: claude-opus-5-5 (medium) ran the measurement; transcription passes by claude Fable (high).
