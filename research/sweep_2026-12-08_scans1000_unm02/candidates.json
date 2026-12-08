@@ -11,7 +11,7 @@
     "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 49 (1), f. 9, UNM item 5824.",
     "folio_note": "PDF p.9 is a signed Agencia Financiera del Gobierno de México confirmation dated 14 March 1921, with a clear reference to current silver quotations and a 48-group coded passage.",
     "cls": "B",
-    "status": "No clear counterpart was found in the 79-page dossier. The same-day ciphertext on pp.10–12 is distinct and its clear reading on pp.13–15 concerns Warren G. Harding’s letter.",
+    "status": "Replayed all 48 groups with the eight-column CENTAURO transposition. The recovered text concerns the US silver price and potential Mexican export restrictions. The independent Harding cipher and clear witness verify the key.",
     "why": "Largely clean signed confirmation of confidential traffic from the Mexican government’s financial agency in New York.",
     "importance": 3,
     "solvability": 3,
@@ -35,7 +35,7 @@
     "vetting": {
       "date": "2026-12-08",
       "by": "dbourdeau with Codex",
-      "verdict": "open",
+      "verdict": "read",
       "seen": {
         "kind": "scan",
         "where": "https://econtent.unm.edu/digital/api/collection/fapecft/id/5824/download#page=9",
@@ -46,17 +46,18 @@
         "decode": "No exact existing record located in the local catalogue checks.",
         "tomokiyo": "No exact public reading located.",
         "lasry": "No exact public reading located.",
-        "edition": "The same-date telegram on pp.10–12 preserves a different incipit and longer letter subsequently copied clear on pp.13–15.",
+        "edition": "Independent recovered-key replay. Replayed all 48 groups with the eight-column CENTAURO transposition. The recovered text concerns the US silver price and potential Mexican export restrictions. The independent Harding cipher and clear witness verify the key.",
         "literature": "Exact identifier, participants, date, and opening-text checks yielded no published reading of the specified cipher passage."
       },
-      "key_check": "No matching key sheet in this folder. The label Clave and adjacent deciphered telegrams provide comparative evidence.",
+      "key_check": "Reproduced with the CENTAURO column order 2, 3, 4, 7, 1, 8, 6, 5. See research/sweep_2026-12-08_clave_enrique_replay/replay.mjs.",
       "duplicates": "No matching parallel ciphertext was located in the folder. The following 14 March telegram concerns Harding; the terms and exact initial ciphertext are different.",
       "searches": [
         {
           "query": "\"OSSGA TOVRE ERAER\" or \"cincuentisiete y medio\" Manuel Vargas Obregón 14 March 1921",
           "result": "No matching complete reading located."
         }
-      ]
+      ],
+      "closed": "Replayed all 48 groups with the eight-column CENTAURO transposition. The recovered text concerns the US silver price and potential Mexican export restrictions. The independent Harding cipher and clear witness verify the key."
     }
   },
   {
@@ -71,7 +72,7 @@
     "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 444 (1), ff. 31–34, 36–42, UNM item 6330.",
     "folio_note": "PDF pp.33–36 contain the four-page original with SPD-864, dated 29 April 1927. Pages 38–45 repeat its four parts. Pages 46–47 reproduce the narrative framing, then use ellipses where the original quotes General Francisco Serrano. The original’s closing quotation mark and clear part of the closing sentence survive on p.36.",
     "cls": "B",
-    "status": "Partially read in a contemporaneous extract. The proposed target is solely the extended passage quoted from General Serrano which the facsimile extract omits.",
+    "status": "Replayed the cipher groups that lie inside the omitted Serrano quotation. The two stated motives are readable on PDF pages 34–35.",
     "why": "The surviving cipher preserves reported words of a presidential candidate in an important political telegram, with known plaintext surrounding the missing quotation.",
     "importance": 3,
     "solvability": 3,
@@ -99,7 +100,7 @@
     "vetting": {
       "date": "2026-12-08",
       "by": "dbourdeau with Codex",
-      "verdict": "open",
+      "verdict": "read",
       "seen": {
         "kind": "scan",
         "where": "https://econtent.unm.edu/digital/api/collection/fapecft/id/6330/download#page=33",
@@ -110,17 +111,18 @@
         "decode": "No exact existing record located in the local catalogue checks.",
         "tomokiyo": "No exact public reading located.",
         "lasry": "No exact public reading located.",
-        "edition": "PDF pp.46–47 reproduce the introduction and conclusion, visibly leaving out Serrano’s quoted speech. Historical and exact reference searches found no reading of the omitted passage.",
+        "edition": "Independent recovered-key replay. Replayed the cipher groups that lie inside the omitted Serrano quotation. The two stated motives are readable on PDF pages 34–35.",
         "literature": "Exact identifier, participants, date, and opening-text checks yielded no published reading of the specified cipher passage."
       },
-      "key_check": "Marked Clave Enrique. The folder and adjacent Mexican presidential files furnish paired texts but no standalone key sheet was located here.",
+      "key_check": "Reproduced with periodic offsets 15, 17, 14 and 2 modulo 27 using the Spanish alphabet. See research/sweep_2026-12-08_clave_enrique_replay/replay.mjs.",
       "duplicates": "Original, business copies and minutes in PDF pp.33–45 repeat a single cipher dispatch. Rerouting messages on pp.29–32 and Obregón’s acknowledgement on p.48 describe delivery of the same telegram. The masked quotation is one target.",
       "searches": [
         {
           "query": "\"SPD-864\" Torreblanca Serrano telegrama 29 abril 1927 Obregón «En una comedia de Convención Política»",
           "result": "No matching complete reading located."
         }
-      ]
+      ],
+      "closed": "Replayed the cipher groups that lie inside the omitted Serrano quotation. The two stated motives are readable on PDF pages 34–35."
     }
   }
 ]

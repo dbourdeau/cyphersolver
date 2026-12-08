@@ -199,7 +199,7 @@
     "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 828 (1), fols. 4–6, UNM item 6758.",
     "folio_note": "No. 22 is headed Ortiz, Sonora, 1 May and signed A. Obregón on f.6. The cipher runs through two densely typed sheets.",
     "cls": "B",
-    "status": "Original numerical ciphertext visually verified. Earlier same-date No. 20 from Guaymas on ff.1–2 has a matched interlinear reading and shares the first encoded run preceding punto comillas. Its different main body begins El mensaje que dirigí al, while No. 22 continues Amplío mi mensaje. The known partial crib is documented.",
+    "status": "Replayed every cipher run on PDF pages 4–5. The runs recover discussion of the disputed bank contract, with a few errors in the literal archive transcription. Page 6 is clear.",
     "why": "A separately identifiable original cipher telegram in the Álvaro Obregón papers.",
     "importance": 3,
     "solvability": 3,
@@ -223,7 +223,7 @@
     "vetting": {
       "date": "2026-12-08",
       "by": "dbourdeau with Codex",
-      "verdict": "open",
+      "verdict": "read",
       "seen": {
         "kind": "scan",
         "where": "https://econtent.unm.edu/digital/api/collection/fapecft/id/6758/download#page=4",
@@ -234,17 +234,18 @@
         "decode": "No exact existing record located in the local catalogue checks.",
         "tomokiyo": "No exact public reading located.",
         "lasry": "No exact public reading located.",
-        "edition": "Earlier same-date No. 20 from Guaymas on ff.1–2 has a matched interlinear reading and shares the first encoded run preceding punto comillas. Its different main body begins El mensaje que dirigí al, while No. 22 continues Amplío mi mensaje. The known partial crib is documented.",
+        "edition": "Independent recovered-key replay. Replayed every cipher run on PDF pages 4–5. The runs recover discussion of the disputed bank contract, with a few errors in the literal archive transcription. Page 6 is clear.",
         "literature": "Exact searches by sender, date and archive reference found no matching public reading."
       },
-      "key_check": "Earlier separately cleared No. 20 offers a partial crib for the common coded opening. Subsequent different ciphertext remains.",
+      "key_check": "Reproduced with periodic offsets 15, 17, 14 and 2 modulo 27 using the Spanish alphabet. See research/sweep_2026-12-08_clave_enrique_replay/replay.mjs.",
       "duplicates": "Earlier same-date No. 20 from Guaymas on ff.1–2 has a matched interlinear reading and shares the first encoded run preceding punto comillas. Its different main body begins El mensaje que dirigí al, while No. 22 continues Amplío mi mensaje. The known partial crib is documented.",
       "searches": [
         {
           "query": "Álvaro Obregón → Fernando Torreblanca, private secretary of the presidency 1927-05-01 telegrama cifrado FAPECFT 6758 4–6",
           "result": "Exact facsimile checked. No equivalent public plaintext or current catalogue target located."
         }
-      ]
+      ],
+      "closed": "Replayed every cipher run on PDF pages 4–5. The runs recover discussion of the disputed bank contract, with a few errors in the literal archive transcription. Page 6 is clear."
     }
   },
   {
