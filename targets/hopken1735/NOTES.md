@@ -17,6 +17,8 @@ as downloaded on 5 Dec 2026 are in `contributor_kvant/` (SHA-256 list included);
 - The issue calls this "catalogue 2245" and gives the shelfmark `I/8`. Catalogue 2245 is the neighbouring volume I/9/24
   (R0003590, 1735-39). The volume worked is **I/9/20 (R0003581), leads id 1770**; the Zenodo title and the manifest agree.
   The catalogue text is the owner's to change (not changed here).
+  The contributor confirmed on 7 Dec 2026 (issue #1312) that the catalogue number was a slip and that his notes and
+  deposit give I/9/20 (R0003581).
 - "Bare unglossed pages 00110-00112L (665 tokens)": in his own transcription the three images carry 602 cipher tokens, of which
   **471 sit under the volume's own interlinear gloss (CT lines)** and **131 are bare** (C lines: 64 + 64 + 3). The gloss is
   contemporary plaintext of the same passage and part of what his key is trained on. What his key gives beyond the gloss is
