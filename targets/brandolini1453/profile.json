@@ -561,9 +561,58 @@
    "what": "Writer checked in the Dizionario Biografico (Tiberto Brandolini, P. Partner 1972): captain of Venice until 4 Nov 1452, went over to Sforza in mid-December 1452 and took refuge at the Mirandola; fits the letters' \"Fosa\" and their dates. No edition or calendar of these letters found.",
    "result": "partial"
   },
-  {"date": "2026-12-08", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 19810 tokens, 65 types, it-cinquecento order 4: reading -2.459 per letter; random keys -4.401 (z 5.7); key annealed onto shuffled ciphertext best -2.963 (mean -2.989, z 37.3); annealer on the real text -2.425. Verdict: pass.", "result": "worked"}
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 19810 tokens, 65 types, it-cinquecento order 4: reading -2.459 per letter; random keys -4.401 (z 5.7); key annealed onto shuffled ciphertext best -2.963 (mean -2.989, z 37.3); annealer on the real text -2.425. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "hypothesis",
+   "technique": [
+    "dictionary attack",
+    "language-model scoring"
+   ],
+   "what": "Pass 4, step 1 (work/p4/wordlat.py): the 933 unread runs of replay.tsv (3,430 tokens) taken through every look-alike value and segmented into words of an Italian lexicon (it-quattrocento-tuscan, it-renaissance, it-nunziature, plus the words already read here). 822 runs segment, 218 with a good per-token score (1,351 tokens), but out of context nearly all are word salad ('la giii ho', 'soi riti', 'e ordi li oome'); only 'meser' (q q 8 2 L, five places in R5502) looks like a real word. Nothing adopted: the unread runs do not resolve by look-alike values alone (work/p4/candidates.tsv).",
+   "result": "failed"
+  }
  ],
- "outcome": {"validation": {"date": "2026-12-08", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 19810, "types": 65, "tokens_per_type": 304.77, "score": -2.459, "nulls": {"random keys": {"n": 200, "mean": -4.401, "sd": 0.342, "max": -3.64, "z": 5.7, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.989, "sd": 0.014, "max": -2.963, "z": 37.3, "p": 0.1429}}, "power": -2.425, "verdict": "pass", "notes": "claimed per-occurrence score -2.509; polyphony 0.0; 39 unread tokens left out; annealer on the real text from random keys reached -2.425"}, 
+ "outcome": {
+  "validation": {
+   "date": "2026-12-08",
+   "model": "it-cinquecento",
+   "file": "validation.tsv",
+   "tokens": 19810,
+   "types": 65,
+   "tokens_per_type": 304.77,
+   "score": -2.459,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -4.401,
+     "sd": 0.342,
+     "max": -3.64,
+     "z": 5.7,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.989,
+     "sd": 0.014,
+     "max": -2.963,
+     "z": 37.3,
+     "p": 0.1429
+    }
+   },
+   "power": -2.425,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.509; polyphony 0.0; 39 unread tokens left out; annealer on the real text from random keys reached -2.425"
+  },
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
@@ -576,7 +625,12 @@
   "fraction_read": 0.647,
   "fraction_read_method": "measured",
   "fraction_read_source": "letters inside read words over the read: lines of the last pass (work/assemble.py, counts.json), less the letters of words the key replay gives otherwise without a mark (replay.tsv, work/marked_letters.json); conjectures and unread letters counted apart; clear text and nulls not counted",
-  "verification": ["matched control", "key confirms", "historical consistency", "statistical test"],
+  "verification": [
+   "matched control",
+   "key confirms",
+   "historical consistency",
+   "statistical test"
+  ],
   "key_file": "key.json",
   "texts": [
    {

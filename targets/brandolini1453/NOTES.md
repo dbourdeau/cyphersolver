@@ -121,7 +121,7 @@ tokens).
 - [x] known-keys: the 93 key sheets of cart. 1598 and the 115 of cart. 1597 compared: no match; prabal-rje's independent decode shares 62 % of letters in common blocks with ours on R5504 p. 1 ll. 1-16 (shuffles at most 45 %)
 - [x] print: DBI entry (Partner 1972) read; no edition or calendar of these letters found
 - [x] key-rebuild: CTTS on hand transcriptions, re-solve on corrected tokens, look-alike value sets, word signs and nulls from the images
-- [x] retry: three reading passes against the image; every unread run of the third pass checked on the image
+- [x] retry: three reading passes against the image; every unread run of the third pass checked on the image; 8 Dec 2026 lexicon search of every unread run through all look-alike values (work/p4/wordlat.py): segmentations are word salad out of context, nothing adopted
 
 ## Transcription doubts
 - t / + (all letters) - read: o, a or i by sense; checked: image, decode, transcription (prabal-rje, R5504 p. 1 and R5505 p. 2); the short left arm that separates them is often not visible at the scan size; unresolved where no word forms
