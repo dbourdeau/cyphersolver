@@ -1,0 +1,70 @@
+[
+  {
+    "year": 1646,
+    "date": "11 Sep 1646",
+    "title": "Giuseppe Guglielmi to Fabio Chigi, cipher passage in the letter on Ulfeldt's mission",
+    "correspondents": "Giuseppe Guglielmi, secretary to Corfitz Ulfeldt, to Fabio Chigi, papal nuncio",
+    "place": "The Hague, Dutch Republic → Münster",
+    "language": "Italian (surrounding text)",
+    "region": "Low Countries",
+    "period": "1611-1650",
+    "shelfmark": "Biblioteca Apostolica Vaticana, Chigi A.III.64, f. 576v",
+    "folio_note": "Duin's document 6 begins on f. 576. The cipher is located specifically on f. 576v by Helk.",
+    "cls": "C",
+    "status": "Two scholarly treatments identify the same short cipher passage and omit its wording. The original is required to check annotations and transcribe the passage.",
+    "why": "Confidential correspondence from the Danish envoy's secretary to the papal nuncio during the Westphalian negotiations. The surrounding discussion concerns Ulfeldt's mission and the possible transfer of a Danish relic.",
+    "importance": 3,
+    "solvability": 2,
+    "difficulty": 4,
+    "score_note": "Precise folio and surrounding text are known. A passage of almost two lines may require a matching key or parallel witness.",
+    "verify": "Obtain f. 576v and record all cipher signs and any interlinear or marginal writing. Compare Chigi's September and October replies and check whether the cipher mentioned in the 25 September letter survives as a table.",
+    "source": "J. J. Duin, Kirkehistoriske Samlinger (1987), p. 107, document 6, note 2. Vello Helk, Ib A. Franksen and Martin Schwarz Lausten, Kirkehistoriske Samlinger (2005), pp. 75–76, notes 79–82.",
+    "seen": "catalogue",
+    "access": "archive",
+    "needs_archive_scan": "yes",
+    "links": [
+      {
+        "label": "Helk, Franksen and Lausten, original folio and passage description",
+        "href": "https://www.ronlev.dk/bibliotek/3793.pdf#page=77"
+      },
+      {
+        "label": "Duin, document 6 and cipher omission",
+        "href": "https://tidsskrift.dk/kirkehistoriskesamlinger/article/download/160589/202345/356591#page=27"
+      },
+      {
+        "label": "Vatican Library, Chigi's outgoing register",
+        "href": "https://digi.vatlib.it/view/MSS_Chig.A.I.6"
+      }
+    ],
+    "vetting": {
+      "date": "2026-12-07",
+      "by": "dbourdeau with Codex",
+      "verdict": "open",
+      "seen": {
+        "kind": "not online",
+        "where": "https://www.ronlev.dk/bibliotek/3793.pdf#page=77 (notes 79–82), Biblioteca Apostolica Vaticana, Chigi A.III.64, f. 576v.",
+        "extent": "Almost two lines on f. 576v, described by Helk after comparison with a copy of the cipher passage.",
+        "cipher": "Helk identifies 'næsten to linier med chiffertegn' on the exact folio. Duin's edition marks the omission with 'Her følger noe skrevet i sifferskrift.' Neither publishes the cipher sign sequence or a matched reading."
+      },
+      "prior_art": {
+        "decode": "An indexed DECODE search by Guglielmi, Chigi and 1646 did not produce a match for this letter.",
+        "tomokiyo": "Indexed Cryptiana searches with the correspondent pair and date did not locate a reading of this passage.",
+        "lasry": "Targeted HistoCrypt and Lasry searches did not locate a published reading of the passage.",
+        "edition": "Duin, p. 107 doc. 6, note 2, omits the cipher. His discussion on p. 85 infers possible subject matter from Chigi's 15 October reply without supplying the words. Helk, pp. 75–76, quotes the preceding Italian and marks where the cipher starts.",
+        "literature": "Helk compares a copy of the passage with a deciphered cipher found in the Ulfeldt archive and records several differences. The deciphered message belongs to a different witness. The two studies differ about the likely subject of the cipher, and neither identifies its wording."
+      },
+      "key_check": "Chigi's 25 September reply reports receiving a cipher from Guglielmi (Chigi A.I.6, ff. 64v–65). Helk cautiously suggests it might have been the system used on f. 576v. No matching table has been established from the published material. The official register images at ff. 64v?65r were inspected. The 25 September entry refers to receipt and possible future use but contains no cipher table.",
+      "duplicates": "Checked project catalogue, leads and solved site by sender and folio. The deciphered letter in Ulfeldt's own archive discussed by Helk is a separate witness with a different sign system comparison.",
+      "searches": [
+        {
+          "query": "\"Guglielmi\" \"Chigi\" \"576v\" 1646 cipher",
+          "result": "Exact passage descriptions by Helk and Duin, no matched reading."
+        },
+        {
+          "query": "\"Guglielmi\" \"Chigi\" \"11 settembre 1646\" cifrato decifrato",
+          "result": "No exact Italian edition or decipherment located."
+        }
+      ]
+    }
+  }
+]
