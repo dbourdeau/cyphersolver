@@ -4,7 +4,7 @@ Filed 8 Dec 2026 from issue #1497 by Andreas Jäger (JaegerAndi), with Claude Op
 (round 23). Data: `contributor_jaeger/` (his Zenodo archive, doi:10.5281/zenodo.24960593, CC BY 4.0, unchanged; no
 images). Our files: `reading_it.md`, `replay.py`, `validation.tsv`, `profile.json`, this file.
 
-Outcome: **key recovered based on adjacent plaintext**, class **read** (123 of 127 cipher words, 96.9%; 4 holes).
+Outcome: **key recovered based on adjacent plaintext**, class **read in part** (116 of 127 cipher words, 91.3%; 11 holes, every one blocked by the physical loss or a single-use sign).
 
 ## The documents
 
@@ -51,10 +51,10 @@ in the cipher (ci[tta], sarem[o], of[fe]riati, term[ini], [de], [et], subi[to]).
   supplied from the slip; no unmarked difference. The one unread unit is the lost formo- of formosus.
 - **Count.** 127 cipher words (reading words, with N. S., S. S.ta, Ces. M.ta and S. M.ta counted as one word each, Duca
   de Ferrara as three). Holes: [n]ostre (sign zp° occurs once, slip lost there: valued from the word), [?denari]
-  (cover word Cesar, slip lost), [?quel]li (lost on both), [?Regio] (only -sus of formosus left, slip lost). 123 of 127 =
-  96.9%: **read**. The seven words the slip supplies where the cipher is lost count as read under README Conventions
-  (19 Nov 2026: a word is read when the key gives it "or the plain text beside it does"); counted as holes they would
-  give 116 of 127 = 91.3%, read in part with every gap blocked by the physical loss. The contributor's own figure (118
+  (cover word Cesar, slip lost), [?quel]li (lost on both), [?Regio] (only -sus of formosus left, slip lost). The seven
+  words the slip supplies where the cipher is lost (Ci<tta>, sarem<o>, of<fe>riati, term<ini>, <de>, <et>, subi<to>)
+  also count as holes (coordinator's decision, 8 Dec 2026: supplied tokens are holes). 116 of 127 = 91.3%:
+  **read in part**, every gap blocked from outside (counted as read they would give 123 of 127 = 96.9%). The contributor's own figure (118
   complete in the cipher, 7 from the slip, 2 conjectural) differs only in that he did not count nostre and Regio as holes.
 - **Blind runs.** Not a held-out test in the README sense. Two runs of the same model got the cipher image and slip
   lines 1-6 and decrypted the rest; each got 27 of the 50 words of slip lines 7-12 exact (54%). Run 2 was frozen by a
@@ -140,7 +140,10 @@ his model) and the decode; the slip is the independent plain text. Not re-checke
 
 ## Remaining gaps
 
-- Cesar (l. 11), read [?denari] - blocker: illegible; cover word that occurs once and the slip is torn away at the same place.
+- Ci<tta>, sarem<o>, of<fe>riati, term<ini>, <de>, <et>, subi<to> - blocker: illegible; the cipher signs are lost at
+  the tear or in the stain, and the slip gives the words (counted as holes). An image check, not reachable from the
+  review network on 8 Dec 2026, could confirm the extent of the losses but cannot restore the signs.
+- Cesar (l. 11), read [?denari] - blocker: no-key-material; legible cover word that occurs once and the slip is torn away at the same place.
 - [?quel]li (ll. 12-13) - blocker: illegible; lost at the torn edge of both the cipher and the slip.
 - [?Regio] (l. 14) - blocker: illegible; only -sus of formosus survives and the slip is lost there.
 - [n]ostre (l. 4) - blocker: too-short; the sign zp° occurs once and the slip is lost there.
