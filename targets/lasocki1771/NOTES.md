@@ -92,8 +92,9 @@ Known faults of the decoding:
 
 1. Freeze table v3 (`table_v3_proposee.json` plus 105, 74, 75, 44 and 29 = m), timestamp it, and test it once on s087 or s088 if they are glossed.
 2. Re-decode s054-s063 with the homophones chosen by a French word model (`lang/`, an 18th-century French model). Then count sure words strictly on every page.
-3. Printed literature: check Kazimierz Pułaski's study of the Bar Confederation, which has chapters on Roch Lasocki in Turkey and on Wessel and mentions letters in cipher (Radom digital library, bc.radom.pl Content/44376; not reachable from the review session). Also check Konopczyński, *Konfederacja barska*, for a printed text or summary of these letters. A summary would serve as a crib.
+3. Printed literature: check Kazimierz Pułaski, *Szkice i poszukiwania historyczne*, series 4 (1909), which `research/sweep_2026-12-07_500_wessel/README.md` says prints selected Lasocki letters, and his study of the Bar Confederation, which has chapters on Roch Lasocki in Turkey and on Wessel and mentions letters in cipher (Radom digital library, bc.radom.pl Content/44376; not reachable from the review session). Also check Konopczyński, *Konfederacja barska*, for a printed text or summary of these letters. A summary would serve as a crib.
 4. Transcribe s070, s073-s077 and s087-s088, and check whether any of them repeat s054-s063 (a draft or a duplicate).
+5. Clear text next to the cipher. `research/sweep_2026-12-07_500_wessel_followup/README.md` (the sweep of 7 Dec 2026 that found catalogue 4690 and 4691) notes three things. French clean text on s050-s053 comes right before s054-s063. s069 is a full clear copy of the opening of s067. s145-s147 (no. 13, 2 July 1772) carries a pale interlinear decipherment. Compare s050-s053 with the decoded s054-s063: if it is a clear copy or a draft of the same letter, it is a crib, and it would change the outcome class. It also lets the table be tested a second time. s069 gives a second check on s067.
 
 ## Transcription doubts
 
