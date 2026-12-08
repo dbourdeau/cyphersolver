@@ -6217,6 +6217,22 @@
    "note": "Alphabet table with five homophones per letter on p. 14 (right) and an alphabetical nomenclator numbered 115-1995 on pp. 2-10 and 13-14. Held as a key by the catalogue vetting of 6 Dec 2026 (60.42.63 = cum, 1954 = litterae plenipotentiales) and applied by two readers to the letter of 22 Feb 1644; 170 entries in targets/rakoczi1644/key.tsv. The PDF could not be fetched during the review, so key.tsv was not compared with it."
   },
   {
+   "id": "k-paets1673-feb",
+   "label": "Paets's numeric letter tables (indicators 6, 3, 5, 9) and 20 nomenclator codes, Madrid, February 1673",
+   "kind": "rebuilt here",
+   "by": "minimumnz, with AI sessions",
+   "year": 1673,
+   "note": "Four monoalphabetic numeric tables (10-32 forward, 10-32 shifted by one, 33-55 forward, 77-56 reversed) rebuilt from the clear Dutch around the cipher on scans 0027R-0031R of NL-HaNA 3.01.18 inv. 385; the 20 three-digit code values come from the contemporary interlinear glosses on the original of the same despatch (scans 0021R-0027L). key.tsv marks 11 letter values not used in the letter as unverified. Statistical test on a modern Dutch model: pass."
+   },
+   {
+   "id": "k-rakoczi1659",
+   "label": "Key of George II Rákóczi's letter of 30 Dec 1659: 75 valued signs, two-digit homophones 10-98 and four double-letter groups (key_final.json)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien (CraigVG) with AI sessions",
+   "year": 1659,
+   "note": "Recovered from the ciphertext of the one paragraph by simulated annealing against Latin five-grams, with a letter-frequency penalty; fitted afterwards to the whole paragraph. Three code words (106, 109, 111) have no value; 92/20/50, 526 and 49 are single uses held as doubtful. targets/rakoczi1659/contributor_vandergalien/key_final.json."
+  },
+  {
    "id": "k-lasry-sbi1918",
    "label": "SBi, German military attache Satzbuch variant of July-October 1918 (Lasry's reconstruction, WWI Cipher Repository)",
    "kind": "scholar's key",
@@ -10191,6 +10207,18 @@
    "note": "the facsimile's table and 50 nomenclator entries applied to the letter by two readers; key.tsv not compared with the facsimile here"
   },
   {
+   "key": "k-paets1673-feb",
+   "target": "paets1673-feb",
+   "how": "rebuilt from",
+   "note": "letter tables rebuilt from the clear Dutch on 0029R-0031R, code values from the contemporary glosses on the original (0021R-0027L)"
+   },
+   {
+   "key": "k-rakoczi1659",
+   "target": "rakoczi1659",
+   "how": "rebuilt from",
+   "note": "recovered from this paragraph alone by annealing against Latin; fitted to the text it reads, held-out test unregistered"
+  },
+  {
    "key": "k-vandergalien-sbi-26jul1918",
    "target": "ludendorff1918",
    "how": "rebuilt from",
@@ -11959,6 +11987,14 @@
    "key": "k-hopken1740-code3"
   },
   {
+   "source": "s-cyphersolver",
+   "key": "k-paets1673-feb"
+   },
+   {
+   "source": "s-cyphersolver",
+   "key": "k-rakoczi1659"
+  },
+  {
    "source": "s-lasry",
    "key": "k-lasry-sbi1918"
   }
@@ -13546,6 +13582,11 @@
    "key": "k-hopken1740",
    "target": "hopken1740-code3",
    "note": "the key of the second Höpken-Carlson code agrees with the Code 3 key on only 3 of 151 common groups (maintainer check); a different code"
+  },
+  {
+   "key": "k-racozy-transsylvanica",
+   "target": "rakoczi1659",
+   "note": "the 1644 table covers 332 of the 418 groups and gives no Latin; its homophones differ (a = 12 20 28 there, 13 22 31 here); the catalogue vetting found that the p. 14 and p. 11 alphabets do not fit"
   },
   {
    "key": "k-vandergalien-sbi-26jul1918",
