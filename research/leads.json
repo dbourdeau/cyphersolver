@@ -70192,6 +70192,274 @@
    "language": "German (expected)",
    "ark": "",
    "repository": "unidentified"
+  },
+  {
+   "id": 5513,
+   "counted": false,
+   "year": 1921,
+   "date": "1921-03-14",
+   "title": "Manuel Vargas to Álvaro Obregón, cipher telegram concerning silver, 14 March 1921",
+   "correspondents": "Manuel Vargas, Mexican financial agent → Álvaro Obregón, president of Mexico",
+   "place": "New York, United States → Mexico City, Mexico",
+   "language": "Spanish framing with five-letter cipher",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 49 (1), f. 9, UNM item 5824.",
+   "folio_note": "PDF p.9 is a signed Agencia Financiera del Gobierno de México confirmation dated 14 March 1921, with a clear reference to current silver quotations and a 48-group coded passage.",
+   "cls": "B",
+   "status": "Replayed all 48 groups with the eight-column CENTAURO transposition. The recovered text concerns the US silver price and potential Mexican export restrictions. The independent Harding cipher and clear witness verify the key.",
+   "why": "Largely clean signed confirmation of confidential traffic from the Mexican government’s financial agency in New York.",
+   "importance": 3,
+   "solvability": 3,
+   "difficulty": 3,
+   "score_note": "Substantial legible cipher passages. Keep uncertain characters and transmit variants as marked.",
+   "verify": "Use the University of New Mexico facsimile and compare the related correspondence noted above before transcribing.",
+   "source": "Fideicomiso Archivos Plutarco Elías Calles y Fernando Torreblanca. Digitized by the University of New Mexico Libraries and archival partners.",
+   "links": [
+    {
+     "label": "UNM facsimile, PDF page 9",
+     "href": "https://econtent.unm.edu/digital/api/collection/fapecft/id/5824/download#page=9"
+    },
+    {
+     "label": "UNM item description",
+     "href": "https://econtent.unm.edu/digital/collection/fapecft/id/5824"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "read",
+    "seen": {
+     "kind": "scan",
+     "where": "https://econtent.unm.edu/digital/api/collection/fapecft/id/5824/download#page=9",
+     "extent": "PDF p.9 is a signed Agencia Financiera del Gobierno de México confirmation dated 14 March 1921, with a clear reference to current silver quotations and a 48-group coded passage.",
+     "cipher": "Five-letter groups begin OSSGA TOVRE ERAER NMDVN FIBIR NRNBE GEOEO IPEOM. The original line ends IAART and the coded text continues through ARALT."
+    },
+    "prior_art": {
+     "decode": "No exact existing record located in the local catalogue checks.",
+     "tomokiyo": "No exact public reading located.",
+     "lasry": "No exact public reading located.",
+     "edition": "Independent recovered-key replay. Replayed all 48 groups with the eight-column CENTAURO transposition. The recovered text concerns the US silver price and potential Mexican export restrictions. The independent Harding cipher and clear witness verify the key.",
+     "literature": "Exact identifier, participants, date, and opening-text checks yielded no published reading of the specified cipher passage."
+    },
+    "key_check": "Reproduced with the CENTAURO column order 2, 3, 4, 7, 1, 8, 6, 5. See research/sweep_2026-12-08_clave_enrique_replay/replay.mjs.",
+    "duplicates": "No matching parallel ciphertext was located in the folder. The following 14 March telegram concerns Harding; the terms and exact initial ciphertext are different.",
+    "searches": [
+     {
+      "query": "\"OSSGA TOVRE ERAER\" or \"cincuentisiete y medio\" Manuel Vargas Obregón 14 March 1921",
+      "result": "No matching complete reading located."
+     }
+    ],
+    "closed": "Replayed all 48 groups with the eight-column CENTAURO transposition. The recovered text concerns the US silver price and potential Mexican export restrictions. The independent Harding cipher and clear witness verify the key."
+   },
+   "ark": "",
+   "repository": "unidentified"
+  },
+  {
+   "id": 5514,
+   "counted": false,
+   "year": 1927,
+   "date": "1927-04-29",
+   "title": "Fernando Torreblanca to Álvaro Obregón, cipher telegram SPD-864 with the omitted Serrano quotation, 29 April 1927",
+   "correspondents": "Fernando Torreblanca, presidential private secretary → Álvaro Obregón",
+   "place": "Mexico City → Santa Ana, Sonora, Mexico",
+   "language": "Spanish framing and two-digit cipher",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 444 (1), ff. 31–34, 36–42, UNM item 6330.",
+   "folio_note": "PDF pp.33–36 contain the four-page original with SPD-864, dated 29 April 1927. Pages 38–45 repeat its four parts. Pages 46–47 reproduce the narrative framing, then use ellipses where the original quotes General Francisco Serrano. The original’s closing quotation mark and clear part of the closing sentence survive on p.36.",
+   "cls": "B",
+   "status": "Replayed the cipher groups that lie inside the omitted Serrano quotation. The two stated motives are readable on PDF pages 34–35.",
+   "why": "The surviving cipher preserves reported words of a presidential candidate in an important political telegram, with known plaintext surrounding the missing quotation.",
+   "importance": 3,
+   "solvability": 3,
+   "difficulty": 3,
+   "score_note": "Substantial legible cipher passages. Keep uncertain characters and transmit variants as marked.",
+   "verify": "Use the University of New Mexico facsimile and compare the related correspondence noted above before transcribing.",
+   "source": "Fideicomiso Archivos Plutarco Elías Calles y Fernando Torreblanca. Digitized by the University of New Mexico Libraries and archival partners.",
+   "links": [
+    {
+     "label": "UNM facsimile, PDF page 33",
+     "href": "https://econtent.unm.edu/digital/api/collection/fapecft/id/6330/download#page=33"
+    },
+    {
+     "label": "Contemporaneous extract with omitted quotation, PDF page 46",
+     "href": "https://econtent.unm.edu/digital/api/collection/fapecft/id/6330/download#page=46"
+    },
+    {
+     "label": "UNM item description",
+     "href": "https://econtent.unm.edu/digital/collection/fapecft/id/6330"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "read",
+    "seen": {
+     "kind": "scan",
+     "where": "https://econtent.unm.edu/digital/api/collection/fapecft/id/6330/download#page=33",
+     "extent": "PDF pp.33–36 contain the four-page original with SPD-864, dated 29 April 1927. Pages 38–45 repeat its four parts. Pages 46–47 reproduce the narrative framing, then use ellipses where the original quotes General Francisco Serrano. The original’s closing quotation mark and clear part of the closing sentence survive on p.36.",
+     "cipher": "The telegram begins 10.03.19.15.14.14.25.16.10.13.05.01. The open segment is the extended dot-separated number sequence in the omitted quotation ending before the word comillas on p.36, after 01.23.08.25."
+    },
+    "prior_art": {
+     "decode": "No exact existing record located in the local catalogue checks.",
+     "tomokiyo": "No exact public reading located.",
+     "lasry": "No exact public reading located.",
+     "edition": "Independent recovered-key replay. Replayed the cipher groups that lie inside the omitted Serrano quotation. The two stated motives are readable on PDF pages 34–35.",
+     "literature": "Exact identifier, participants, date, and opening-text checks yielded no published reading of the specified cipher passage."
+    },
+    "key_check": "Reproduced with periodic offsets 15, 17, 14 and 2 modulo 27 using the Spanish alphabet. See research/sweep_2026-12-08_clave_enrique_replay/replay.mjs.",
+    "duplicates": "Original, business copies and minutes in PDF pp.33–45 repeat a single cipher dispatch. Rerouting messages on pp.29–32 and Obregón’s acknowledgement on p.48 describe delivery of the same telegram. The masked quotation is one target.",
+    "searches": [
+     {
+      "query": "\"SPD-864\" Torreblanca Serrano telegrama 29 abril 1927 Obregón «En una comedia de Convención Política»",
+      "result": "No matching complete reading located."
+     }
+    ],
+    "closed": "Replayed the cipher groups that lie inside the omitted Serrano quotation. The two stated motives are readable on PDF pages 34–35."
+   },
+   "ark": "",
+   "repository": "unidentified"
+  },
+  {
+   "id": 5515,
+   "counted": false,
+   "year": 1921,
+   "date": "1921-04-02",
+   "title": "Ignacio P. Gaxiola to Fernando Torreblanca, cipher telegram no. 1, 2 April 1921",
+   "correspondents": "Ignacio P. Gaxiola → Fernando Torreblanca, presidential private secretary",
+   "place": "New York, United States → Mexico City, Mexico",
+   "language": "Spanish and English framing with five-letter cipher",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 49 (2), ff. 75–76, UNM item 5825.",
+   "folio_note": "PDF p.1, f. 75, is a Compañía Telegráfica Mexicana relay copy from New York, outer serial 470 and internal heading NUMBER ONE. It is addressed to Fernando Torreblanca at the Palacio Nacional and signed I. P. Gaxiola. The same-day minute on p.2 explicitly acknowledges cipher telegram No. 1 without recording any of its content.",
+   "cls": "B",
+   "status": "Replayed all 24 five-letter groups with the CENTAURO column transposition. Despite apparent copying slips, the message specifies the key to use in subsequent telegrams with the same enciphering procedure.",
+   "why": "A numbered telegram from President Obregón’s confidential envoy in a series on U.S.–Mexico diplomatic relations.",
+   "importance": 3,
+   "solvability": 3,
+   "difficulty": 3,
+   "score_note": "Substantial legible cipher passages. Keep uncertain characters and transmit variants as marked.",
+   "verify": "Use the University of New Mexico facsimile and compare the related correspondence noted above before transcribing.",
+   "source": "Fideicomiso Archivos Plutarco Elías Calles y Fernando Torreblanca. Digitized by the University of New Mexico Libraries and archival partners.",
+   "links": [
+    {
+     "label": "UNM facsimile, PDF page 1",
+     "href": "https://econtent.unm.edu/digital/api/collection/fapecft/id/5825/download#page=1"
+    },
+    {
+     "label": "UNM facsimile, acknowledgement on PDF page 2",
+     "href": "https://econtent.unm.edu/digital/api/collection/fapecft/id/5825/download#page=2"
+    },
+    {
+     "label": "UNM item description",
+     "href": "https://econtent.unm.edu/digital/collection/fapecft/id/5825"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "read",
+    "seen": {
+     "kind": "scan",
+     "where": "https://econtent.unm.edu/digital/api/collection/fapecft/id/5825/download#page=1",
+     "extent": "PDF p.1, f. 75, is a Compañía Telegráfica Mexicana relay copy from New York, outer serial 470 and internal heading NUMBER ONE. It is addressed to Fernando Torreblanca at the Palacio Nacional and signed I. P. Gaxiola. The same-day minute on p.2 explicitly acknowledges cipher telegram No. 1 without recording any of its content.",
+     "cipher": "Three lines of five-letter groups include the opening sequence NGONC UPNTI MAOOP NCEIE UUITC ERCPL OTMRE after an underlined opening group. The final line ends UOONR."
+    },
+    "prior_art": {
+     "decode": "No exact existing record located in the local catalogue checks.",
+     "tomokiyo": "No exact public reading located.",
+     "lasry": "No exact public reading located.",
+     "edition": "Independent recovered-key replay. Replayed all 24 five-letter groups with the CENTAURO column transposition. Despite apparent copying slips, the message specifies the key to use in subsequent telegrams with the same enciphering procedure.",
+     "literature": "Exact sender, recipient, date and cipher-number searches yielded no matching clear text."
+    },
+    "key_check": "Reproduced with the CENTAURO column order 2, 3, 4, 7, 1, 8, 6, 5. See research/sweep_2026-12-08_clave_enrique_replay/replay.mjs.",
+    "duplicates": "No further copy of no. 1 in the 63 pages. No. 2 is pp.3–4 and 16, No. 3 pp.5–6 and 12, and No. 4 pp.7–9. These are individually numbered messages rather than alternate readings of no. 1.",
+    "searches": [
+     {
+      "query": "Ignacio Gaxiola Fernando Torreblanca “mensaje cifrado número uno” 2 abril 1921 FAPECFT",
+      "result": "No matching complete reading located."
+     }
+    ],
+    "closed": "Replayed all 24 five-letter groups with the CENTAURO column transposition. Despite apparent copying slips, the message specifies the key to use in subsequent telegrams with the same enciphering procedure."
+   },
+   "ark": "",
+   "repository": "unidentified"
+  },
+  {
+   "id": 5523,
+   "counted": false,
+   "year": 1927,
+   "date": "1927-05-01",
+   "title": "Álvaro Obregón to Fernando Torreblanca, Clave Enrique cipher telegram No. 22, 1 May 1927",
+   "correspondents": "Álvaro Obregón → Fernando Torreblanca, private secretary of the presidency",
+   "place": "Ortiz, Sonora → Mexico City, Mexico",
+   "language": "Spanish framing with numeric cipher",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 828 (1), fols. 4–6, UNM item 6758.",
+   "folio_note": "No. 22 is headed Ortiz, Sonora, 1 May and signed A. Obregón on f.6. The cipher runs through two densely typed sheets.",
+   "cls": "B",
+   "status": "Replayed every cipher run on PDF pages 4–5. The runs recover discussion of the disputed bank contract, with a few errors in the literal archive transcription. Page 6 is clear.",
+   "why": "A separately identifiable original cipher telegram in the Álvaro Obregón papers.",
+   "importance": 3,
+   "solvability": 3,
+   "difficulty": 3,
+   "score_note": "Legible numeric passages with a clear service header or identifying filing context.",
+   "verify": "Compare the original facsimile and the associated messages before transcribing.",
+   "source": "Fideicomiso Archivos Plutarco Elías Calles y Fernando Torreblanca. Digitized by the University of New Mexico Libraries and archival partners.",
+   "links": [
+    {
+     "label": "UNM original facsimile, PDF page 4",
+     "href": "https://econtent.unm.edu/digital/api/collection/fapecft/id/6758/download#page=4"
+    },
+    {
+     "label": "UNM archive item description",
+     "href": "https://econtent.unm.edu/digital/collection/fapecft/id/6758"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "read",
+    "seen": {
+     "kind": "scan",
+     "where": "https://econtent.unm.edu/digital/api/collection/fapecft/id/6758/download#page=4",
+     "extent": "No. 22 is headed Ortiz, Sonora, 1 May and signed A. Obregón on f.6. The cipher runs through two densely typed sheets.",
+     "cipher": "Clave Enrique opens 25.16.22.01.06.03.07.23.12.01.13.09.12.05.05.25.26. The next numeric block starts 22.12.26.13.23.27.22.24.22.08."
+    },
+    "prior_art": {
+     "decode": "No exact existing record located in the local catalogue checks.",
+     "tomokiyo": "No exact public reading located.",
+     "lasry": "No exact public reading located.",
+     "edition": "Independent recovered-key replay. Replayed every cipher run on PDF pages 4–5. The runs recover discussion of the disputed bank contract, with a few errors in the literal archive transcription. Page 6 is clear.",
+     "literature": "Exact searches by sender, date and archive reference found no matching public reading."
+    },
+    "key_check": "Reproduced with periodic offsets 15, 17, 14 and 2 modulo 27 using the Spanish alphabet. See research/sweep_2026-12-08_clave_enrique_replay/replay.mjs.",
+    "duplicates": "Earlier same-date No. 20 from Guaymas on ff.1–2 has a matched interlinear reading and shares the first encoded run preceding punto comillas. Its different main body begins El mensaje que dirigí al, while No. 22 continues Amplío mi mensaje. The known partial crib is documented.",
+    "searches": [
+     {
+      "query": "Álvaro Obregón → Fernando Torreblanca, private secretary of the presidency 1927-05-01 telegrama cifrado FAPECFT 6758 4–6",
+      "result": "Exact facsimile checked. No equivalent public plaintext or current catalogue target located."
+     }
+    ],
+    "closed": "Replayed every cipher run on PDF pages 4–5. The runs recover discussion of the disputed bank contract, with a few errors in the literal archive transcription. Page 6 is clear."
+   },
+   "ark": "",
+   "repository": "unidentified"
   }
  ]
 }

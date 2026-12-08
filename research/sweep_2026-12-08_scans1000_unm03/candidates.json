@@ -11,7 +11,7 @@
     "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 49 (2), ff. 75–76, UNM item 5825.",
     "folio_note": "PDF p.1, f. 75, is a Compañía Telegráfica Mexicana relay copy from New York, outer serial 470 and internal heading NUMBER ONE. It is addressed to Fernando Torreblanca at the Palacio Nacional and signed I. P. Gaxiola. The same-day minute on p.2 explicitly acknowledges cipher telegram No. 1 without recording any of its content.",
     "cls": "B",
-    "status": "Torreblanca acknowledges the cipher on p.2 without reproducing it. No matching plaintext found in the 63-page dossier or in targeted searches.",
+    "status": "Replayed all 24 five-letter groups with the CENTAURO column transposition. Despite apparent copying slips, the message specifies the key to use in subsequent telegrams with the same enciphering procedure.",
     "why": "A numbered telegram from President Obregón’s confidential envoy in a series on U.S.–Mexico diplomatic relations.",
     "importance": 3,
     "solvability": 3,
@@ -39,7 +39,7 @@
     "vetting": {
       "date": "2026-12-08",
       "by": "dbourdeau with Codex",
-      "verdict": "open",
+      "verdict": "read",
       "seen": {
         "kind": "scan",
         "where": "https://econtent.unm.edu/digital/api/collection/fapecft/id/5825/download#page=1",
@@ -50,17 +50,18 @@
         "decode": "No exact existing record located in the local catalogue checks.",
         "tomokiyo": "No exact public reading located.",
         "lasry": "No exact public reading located.",
-        "edition": "The p.2 recipient’s minute names no. 1 exactly and carries no decipherment. The subsequent same-day nos. 2, 3 and 4 have separately numbered clear copies and different content.",
+        "edition": "Independent recovered-key replay. Replayed all 24 five-letter groups with the CENTAURO column transposition. Despite apparent copying slips, the message specifies the key to use in subsequent telegrams with the same enciphering procedure.",
         "literature": "Exact sender, recipient, date and cipher-number searches yielded no matching clear text."
       },
-      "key_check": "No specific key is named on this form. The folder preserves comparative worksheets and plaintexts for separate dispatches.",
+      "key_check": "Reproduced with the CENTAURO column order 2, 3, 4, 7, 1, 8, 6, 5. See research/sweep_2026-12-08_clave_enrique_replay/replay.mjs.",
       "duplicates": "No further copy of no. 1 in the 63 pages. No. 2 is pp.3–4 and 16, No. 3 pp.5–6 and 12, and No. 4 pp.7–9. These are individually numbered messages rather than alternate readings of no. 1.",
       "searches": [
         {
           "query": "Ignacio Gaxiola Fernando Torreblanca “mensaje cifrado número uno” 2 abril 1921 FAPECFT",
           "result": "No matching complete reading located."
         }
-      ]
+      ],
+      "closed": "Replayed all 24 five-letter groups with the CENTAURO column transposition. Despite apparent copying slips, the message specifies the key to use in subsequent telegrams with the same enciphering procedure."
     }
   }
 ]
