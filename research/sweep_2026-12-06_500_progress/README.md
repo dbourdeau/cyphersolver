@@ -1,10 +1,10 @@
 # Additional 500 cipher entries
 
-The baseline is commit 08a4e1c83113a057b47373f59e6181df3a6d88ae, with 2,399 catalogue entries. This sweep has added 478 open entries, with 22 promotions remaining. The 407 entries from the previous publication checkpoint are all present. The goal count excludes concurrent work in other chats. Baseline #3835 received a verified scope correction and #2430 received a source and repository tag correction. Neither correction affects the addition count.
+The baseline is commit 08a4e1c83113a057b47373f59e6181df3a6d88ae, with 2,399 catalogue entries. This sweep has added 500 open entries. The 407-entry checkpoint contributes 406 still-open entries. The Paets entry #4332 was removed after its reading merged. The later sweep contributes 94 additional open entries. The goal count excludes concurrent work in other chats. Baseline #3835 received a verified scope correction and #2430 received a source and repository tag correction. Neither correction affects the addition count.
 
 Searches use archival originals, institutional finding aids and scholarly editions. The WWI cipher website is not a lead source for this sweep. Existing aggregate records, same-message copies and documented readings are checked before admission. Reviewed downloads are deleted, while source links and descriptions remain in the research records.
 
-Eighty-nine additions have online ciphertext examined. These comprise 68 manuscript scan or facsimile cases and 21 published ciphertext transcription cases. The other 389 use the repository?s archive-access exception. Their source descriptions explicitly identify cipher material. Original scans are still needed to establish passage lengths and check annotations or accompanying plaintext.
+Eighty-nine additions have online ciphertext examined. These comprise 68 manuscript scan or facsimile cases and 21 published ciphertext transcription cases. The other 411 use the repository?s archive-access exception. Their source descriptions explicitly identify cipher material. Original scans are still needed to establish passage lengths and check annotations or accompanying plaintext.
 
 The candidates are in adjacent sweep_2026-12-06_500 folders. The catalogue and merge register give their assigned IDs. Held files record uncertain overlaps, possible parallel readings, broad correspondence groups and inaccessible public facsimiles.
 
@@ -180,3 +180,11 @@ Added #4755, the original Catargiu cipher telegrams to Prince Carol from June?Ju
 Added twenty archive targets requiring scans. The twelve interwar Romanian holdings (#4756-4767) identify four individual telegrams and eight cipher groups. The French diplomatic archive records (#4768-4769) identify the Spanish government to Fernando Po traffic and a Yugoslavia consular cipher group. Six exact Romanian archival messages (#4770-4775) cover the Banffy, Pallady, Wlassicss, Bellu, Campineanu and Bratianu items. Each archival group counts once. Possible parallel readings from the Marza, Ghica and Bessarabian holdings remain outside this count. No manuscript files were retained.
 
 [Romanian interwar records](../sweep_2026-12-07_500_romanian_interwar/README.md), [French diplomatic records](../sweep_2026-12-07_500_lacourneuve_telegrams/README.md), and [named Romanian archival items](../sweep_2026-12-07_500_romanian_named_wires/README.md)
+
+## Checkpoint 500
+
+Promoted #4776-4797, twenty-two exact archival cipher targets. The final batch covers Romanian telegrams and orders, four Brazilian telegrams, five Tunis Residency files, one Portuguese Overseas Ministry bundle and the partly ciphered Lund diary group. Each of the sixteen archival groups counts once. Six records identify individual documents. All twenty-two require archive scans. The [final evidence notes](../sweep_2026-12-07_500_last_archive_units/README.md) give scope, comparison material and the held cases.
+
+The audit traces every counted ID to the intake register and confirms that all 500 are open with dated vetting records, disjoint from the active leads, and have no matching normalized shelfmark in the open catalogue. The 89 online entries comprise 53 scans, 15 facsimiles and 21 published transcriptions. The other 411 use the archive-access provision. The validator found zero problems, and the repository renderer produced all 500 solve pages in memory with matching titles and canonical links. GitHub main holds 458 of these entries at this checkpoint. The 42 entries #4756-4797 are on the local follow-up branch.
+
+The resumed Nordic, Moldovan and Hague checks removed 31,002,109 bytes of reviewed previews. The selected final-batch official descriptions were inspected without retaining source media.
