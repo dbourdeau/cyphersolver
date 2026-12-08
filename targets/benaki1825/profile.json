@@ -65,7 +65,7 @@
   },
   {
    "id": "b128",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "Athens, Benaki Museum, Historical Archives, Collection of documents of the Philiki Etaireia (acc. no. 1), Αρ. Εισ. 1/28 (portal 1821.digitalarchive.gr, item 2336)",
    "date": "15 January 1825",
    "year": 1825,
@@ -316,6 +316,12 @@
    ],
    "what": "Partial readings of 1/26, 1/27, 1/28, 1/29 and 1/31 from the unedited decryptions under key v3, with every supplied, probable and unread word marked; 1/30 not read.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "Maintainer review of PR #1482 (round 23): the twelve RFC 3161 tokens re-read with openssl, imprints match the stamped files (17:33:14 to 23:23:08 GMT, 7 Dec 2026; chain not verified). Failures kept: tests 1 and 2 under the 0.80 bar (key not validated), test 4 another repertoire (1/30 unread). 1/28 re-classed 'decoded, not read' (16 of 28 items unmarked); the four other readings are of training pieces and measure the fit. Status set to in progress (literature, 1/26 l. 12-14 and 1/30 open, not blocked from outside).",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -339,9 +345,9 @@
   "credits": [
    {
     "who": "dudout",
-    "role": "new cipher with solution",
+    "role": "new cipher",
     "date": "2026-12-08",
-    "note": "Target new to this repository, with a partial key and partial readings; key not validated by its pre-registered tests (0.5929, 0.7015, bar 0.80); 1/30 not read. The museum's notices show the pieces had been read before; no priority is claimed."
+    "note": "PR #1482. Target new to this repository, with a partial key and partial readings (recorded as 'new cipher' in the maintainer review of 8 Dec 2026 while no document is read and the key is not validated; 'with solution' is for the write-up to decide); key not validated by its pre-registered tests (0.5929, 0.7015, bar 0.80); 1/30 not read. The museum's notices show the pieces had been read before; no priority is claimed."
    },
    {
     "who": "dudout",
@@ -401,7 +407,7 @@
     "reading": "reading_1.28.md",
     "translation": "translation_1.28.md",
     "language": "el",
-    "state": "read in part",
+    "state": "decoded, not read",
     "read_share": 0.57,
     "summary": "Receipt: Metaxas received from 'the brother and ephor N. K.' 40 thalers; 15 January 1825. The middle of the receipt is not read.",
     "note": "Author's count over reading_1.28.md: 28 items, 16 unmarked; about five words in the middle (with the sign S18, no value) are unread, and the month is doubtful. The weakest of the five: the maintainer may prefer 'decoded, not read'. A training piece. Key partial and not validated by its pre-registered tests. AI transcription and reading (Claude Fable 5.2), not checked by a person.",
