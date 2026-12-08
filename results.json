@@ -1708,14 +1708,6 @@
      "where": "[`targets/deboli1788/`](targets/deboli1788/) · [write-up](https://cyphersolver.com/deboli1788.html)"
     },
     {
-     "target": "Johan Adler Salvius (signatures on the leaves; the archive files E 708 under his name) → Axel Oxenstierna, three letters, Riksarkivet, Oxenstiernska samlingen E 708 (DECODE R4338–R4340, dated 1646 there; from catalogue 207, A)",
-     "date": "8/18 June, 27 June and 15 Aug 1633",
-     "landed": "21 Sept 2026",
-     "extent": "none (key obtained in part, text not read)",
-     "result": "**In progress; key in part from adjacent plaintext, text not read.** Clear Swedish with a two-digit alphabet, nulls, letter-pair function codes and a German-alphabetical nomenclator; 116-row key from the glosses of the time on R4338 and R4340 (Prabal Gupta, 25 Nov 2026); the unglossed R4339 decoded, not read (62 of 106 cipher groups, 37 codes open). R4341 (1635, another code) split into `targets/salvius1635/` on 3 Dec 2026. **Split entry (14 Oct 2026)** from riksarkivet1628",
-     "where": "[`targets/oxenstierna1633/`](targets/oxenstierna1633/) · [write-up](https://cyphersolver.com/oxenstierna1633.html)"
-    },
-    {
      "target": "**\"Lombard\" (radio operator of the Vercors maquis) → FF Section, London**, radio message via Renaissance Violet, SHD BCRA radio traffic (exact shelfmark not found; two sheets shown by the Musée de la résistance en ligne and Klaus Schmeh, Cipherbrain, 14 Jan 2022; contributed by Brice Dudout, PR #1082)",
      "date": "23 Jun 1944",
      "landed": "29 Nov 2026",
@@ -4832,6 +4824,14 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "Johan Adler Salvius (signatures on the leaves; the archive files E 708 under his name) → Axel Oxenstierna, three letters, Riksarkivet, Oxenstiernska samlingen E 708 (DECODE R4338–R4340, dated 1646 there; from catalogue 207, A)",
+     "date": "8/18 June, 27 June and 15 Aug 1633",
+     "landed": "21 Sept 2026",
+     "extent": "partial",
+     "result": "**In progress; R4339 read from the existing decipherment in AOSB II:14 (Ottosson and Backhaus, 2012).** Clear Swedish with a two-digit alphabet, nulls, letter-pair function codes and a German-alphabetical nomenclator; 116-row key from the glosses of the time on R4338 and R4340 (Prabal Gupta, 25 Nov 2026), which decoded 62 of the 106 cipher groups of the unglossed R4339. **8 Dec 2026** (Craig Vander Galien, issue #1469): R4339 is printed in full, deciphered by Per-Gunnar Ottosson, in AOSB II:14 (Reg.nr 4671 online), from the key book DECODE R4126; with the edition's values all 106 groups decode, and R4126's letter grid agrees with the glossed alphabet. Open: the sentence reading and translation of R4339, full transcriptions of R4338 and R4340. R4341 (1635, another code) split into `targets/salvius1635/` on 3 Dec 2026. **Split entry (14 Oct 2026)** from riksarkivet1628",
+     "where": "[`targets/oxenstierna1633/`](targets/oxenstierna1633/) · [write-up](https://cyphersolver.com/oxenstierna1633.html)"
+    },
     {
      "target": "**Jakob De la Gardie (Stockholm) → Gustav II Adolf**, Swedish despatch with seven numeric cipher runs, Riksarkivet, Skrivelser till konungen SE/RA/1133/1133.07/8, R0000783_00197–00199 (catalogue 2567, removed; a single letter, the duplicate of the glossed despatch of 14 March 1632 on 00195–00197; contributed by minimumnz, PR #1489)",
      "date": "26 Mar 1632",
