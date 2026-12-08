@@ -48,7 +48,7 @@ Prabal Gupta (transcription of the glossed passage and the proof that the code d
 
 - R4341 pages 1 and 2, full transcription (clear text and every code group) - blocker: not-attempted; the two DECODE images are good enough to transcribe
 - the 1635 nomenclator beyond the 31 glossed codes - blocker: no-key-material; no 1635 Salvius key found yet among the Riksarkivet Chifferklaver records fetched (R4259-R4329); AOSB II:14 (2012) not consulted (needs-physical-access)
-- catalogue: entry 1614 of `catalogue.json` still names R4338-R4341; R4341 as an entry of its own would go through `research/leads.json` and the vetting gate, not by hand - blocker: not-attempted
+Closed: catalogue, done 8 Dec 2026, entry 1614 narrowed to R4341 when R4338-R4340 were read (oxenstierna1633); its vetting block notes that AOSB II:14 is not yet checked for R4341 - closed
 
 ## Escalation
 
