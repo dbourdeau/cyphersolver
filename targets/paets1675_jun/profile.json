@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "1675-06-20",
-      "read": "read",
+      "read": "read in part",
       "shelfmark": "Nationaal Archief (The Hague), Raadpensionaris Fagel, NL-HaNA 3.01.18 inv. 385, scans 0172-0174 (unglossed cipher on 0173L, 0173R, 0174L, 0174R; 0172R contemporarily glossed; 0172L docket); catalogue 4341",
       "date": "1675-06-20",
       "year": 1675,
@@ -125,10 +125,10 @@
     }
   ],
   "outcome": {
-    "class": "read",
+    "class": "read in part",
     "key": "partial",
     "method": "read with known key",
-    "method_basis": "Sibling Paets 1673/1675 tables (Alphabets A, B, C + indicators 6/3/5), glossed 397=vrede from 0172R, and sibling-glossed codes 142 and 371 decode 89 of 93 cipher words across all four unglossed pages (0.9570); 2 unglossed 3-digit codes (388, 158) and 2 encipherer slips remain holes.",
+    "method_basis": "Sibling Paets 1673/1675 tables (Alphabets A, B, C + indicators 6/3/5), glossed 397=vrede from 0172R, and sibling-glossed codes 142 and 371 decode 89 of 93 cipher words across all four unglossed pages (0.9570); 2 unglossed 3-digit codes (388, 158) and 2 encipherer slips remain holes. Maintainer review: class read in part because the key-rebuild step (scans 0061-0176) is not done, although the share is over 0.95.",
     "first_break": false,
     "contribution": [
       "key extended or corrected",
@@ -166,13 +166,20 @@
         "reading": "reading_1675-06-20.md",
         "translation": "translation_1675-06-20.md",
         "language": "nl",
-        "state": "read",
+        "state": "read in part",
         "cipher_markup": "*",
         "summary": "Paets reports Spanish paranoia over peace terms (Omnia tuta timent isti homines), Council of State foot-dragging on Danish naval subsidies (obtorto collo), and Spain's refusal to give up Papal mediation despite the Pope refusing to send nuncios to Protestant Nijmegen.",
         "read_share": 0.957,
         "cipher_words": 93,
         "holes": 4,
-        "note": "Counted strictly over *italicized* cipher words in reading_1675-06-20.md (each *{code}* counts as 1 cipher word): 89 sure cipher words of 93 (0.9570). Four holes: 2 unglossed 3-digit codes ([388], [158]) + 2 single-letter encipherer slips (verceerd[e], at[t]entie). Zero untranscribed unglossed pages."
+        "note": "Counted strictly over *italicized* cipher words in reading_1675-06-20.md (each *{code}* counts as 1 cipher word): 89 sure cipher words of 93 (0.9570). Four holes: 2 unglossed 3-digit codes ([388], [158]) + 2 single-letter encipherer slips (verceerd[e], at[t]entie). Zero untranscribed unglossed pages.",
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude (maintainer review, 8 Dec 2026)",
+          "date": "2026-12-08",
+          "reader_kind": "model",
+          "note": "Read as sentences by the maintainer review (a model). The letter reads as continuous Dutch with the Latin tag intact; the only breaks are the two code holes and the two slips, which stay unread."
+        }
       }
     ],
     "key_file": "key.tsv",
@@ -187,6 +194,11 @@
       "tokens_open": 2
     },
     "gaps": [
+      {
+        "item": "key-rebuild not done: glossed 1674-1675 Paets letters in inv. 385 (scans 0061-0176) not opened for codes 158 and 388",
+        "blocker": "not-attempted",
+        "detail": "an untried step, so the read bar (no gap untried) is not met"
+      },
       {
         "item": "2 unglossed 3-digit nomenclator codes, 388 and 158 (1 occurrence each)",
         "blocker": "open-codes",

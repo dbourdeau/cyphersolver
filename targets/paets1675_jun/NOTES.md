@@ -1,6 +1,6 @@
 # paets1675_jun: Adriaan Paets to Grand Pensionary Gaspar Fagel, Madrid, 20 June [docketed 20 July] 1675 (catalogue 4341)
 
-**Status:** Read — **89 of 93 cipher words (`0.9570`)** across all four unglossed pages (`0173L–0174R`) decoded via Paets's stateful 3-alphabet numeric key (`key.tsv`, indicators `6/3/5` switching Alphabets A/B/C) plus 3 contemporarily glossed 3-digit nomenclator codes (`397` from `0172R`; `142` and `371` from 1673 sibling letters in `inv. 385`). Four holes remain: 2 unglossed 3-digit nomenclator codes (`[388]`, `[158]`, 1 occurrence each) and 2 single-letter encipherer slips (`verceerd[e]`, `at[t]entie`). Zero untranscribed unglossed pages remain.
+Status: in progress. Read in part, **89 of 93 cipher words (`0.9570`)** across all four unglossed pages (`0173L–0174R`) decoded via Paets's stateful 3-alphabet numeric key (`key.tsv`, indicators `6/3/5` switching Alphabets A/B/C) plus 3 contemporarily glossed 3-digit nomenclator codes (`397` from `0172R`; `142` and `371` from 1673 sibling letters in `inv. 385`). Four holes remain: 2 unglossed 3-digit nomenclator codes (`[388]`, `[158]`, 1 occurrence each) and 2 single-letter encipherer slips (`verceerd[e]`, `at[t]entie`). Zero untranscribed unglossed pages remain.
 
 ## Document & Provenance
 
@@ -37,9 +37,11 @@ Written as the Allies prepared for the Peace of Nijmegen congress (and just days
 - 20 for 26 (L08, `32,26,20,13,20,26,17,13`) - read: `atnentie` for *at[t]entie*; checked: image, decode, transcription; encipherer wrote `20` (`n`) for `26` (`t`); counted as a hole.
 - 388 or 380 (R06, `aen den 371 uan ...`) - read: `388`; checked: image, transcription; closely run strokes, unglossed code either way; counted as a hole.
 - 158 or 150 (R08, `Den ...`) - read: `158`; checked: image, transcription; unglossed code either way; counted as a hole.
+- doubled article (R06, `371`) - read: `aen den {den Ambassadeur} van [388]`; checked: decode, transcription; the gloss carries its own article, so `den` is redundant; counted as read, value unaffected.
 
 ## Remaining gaps
 
+- key-rebuild not done: glossed 1674-1675 Paets letters in `inv. 385` (scans `0061-0176`) not opened for codes `158` and `388` - blocker: not-attempted; an untried step, so the read bar is not met.
 - 2 unglossed 3-digit nomenclator codes, 2 occurrences (`388` at `R06`, `158` at `R08`) - blocker: open-codes; not attested in the inspected 1673 glossed sibling letters (`0001–0060`) of `inv. 385`; probable values stay holes.
 
 ## Escalation
@@ -50,6 +52,16 @@ Written as the Allies prepared for the Peace of Nijmegen congress (and just days
 - [x] print: no published edition or decipherment found.
 - [ ] key-rebuild: check 1674–1675 glossed Paets letters in `inv. 385` (scans `0061–0176`) or Fagel cipher inventories (`1.10.29` / `3.01.18`) for codes `158` and `388`.
 - [ ] human-check: have a human paleographer spot-check the 459 transcribed tokens on `0173L–0174R`.
+
+## Maintainer review (8 Dec 2026)
+
+- Counts rechecked from the files: 459 code groups (47 distinct) in 24 runs; 94 word groups of which one is split over the page turn (gene|gentheyd), so 93 cipher words, 4 holes, 89 of 93 = 0.957.
+- Class: read in part, not read. The share is over 95%, but the read bar also needs no gap untried: the key-rebuild step (glossed 1674-1675 letters, scans 0061-0176, for 158 and 388) is not done, and no human has checked the transcription. When that step is done, the class can be raised to read, with 158 and 388 recorded as open-codes.
+- Key: Alphabets A, B and C are the same tables as in the sibling folders and the feb letter (C = the 1673 Alphabet 2). Indicator 6 = A and 397 = vrede come from the interlinear decipherment on page 0172R of this same letter (an outside key for that part); the rest is applied unchanged.
+- Nomenclator glosses: 142 and 371 are claimed from glossed 1673 letters of inv. 385 (0017, 0044, 0045; 0019, 0023, 0024, 0025) that the siblings did not open. The maintainer could not open the scans (archive blocked from this checkout), so the values are taken from the contributor and not checked here. 371 = Ambassadeur agrees with the context proposal in the paets1673_feb folder (VERIFY.md), so it was not fitted to this letter. 388 and 158 were not guessed and stay holes.
+- Doubt added: R06 reads `aen den {den Ambassadeur} van [388]`: the gloss carries its article, so `den` is doubled in the reading; the value is unaffected.
+- Verification: a second transcription by a separate AI session run by the contributor, with the key supplied; it checks the transcription, not the key.
+- Held: not written up (status in progress).
 
 ## Contributor
 

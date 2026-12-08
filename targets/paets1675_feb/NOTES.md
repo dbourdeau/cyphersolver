@@ -1,6 +1,6 @@
 # paets1675_feb: Adriaan Paets to Grand Pensionary Gaspar Fagel, Madrid, 12 February 1675 (catalogue 4339)
 
-**Status:** Read in part — **129 of 137 cipher words (`0.9416`)** across **all three pages** (`0152R`, `0153L`, `0153R`) of this 100% unglossed letter decoded via Paets's stateful 2-alphabet numeric key (`key.tsv`, indicators `8/6` → Alphabet A, `3` → Alphabet B) plus 6 contemporarily glossed 3-digit nomenclator codes from 1673 sibling letters in `inv. 385` (`137`, `194`, `209`, `255`, `396`, `401`). Eight holes remain: 6 occurrences of 5 unglossed 3-digit nomenclator codes (`[301]` ×2, `[392]`, `[292]`, `[150]`, `[366]`) and 2 single-letter encipherer slips (`requi[s]itie`, `ongelegenthey[t]`). Zero untranscribed pages remain.
+Status: in progress. Read in part, **129 of 137 cipher words (`0.9416`)** across **all three pages** (`0152R`, `0153L`, `0153R`) of this 100% unglossed letter decoded via Paets's stateful 2-alphabet numeric key (`key.tsv`, indicators `8/6` → Alphabet A, `3` → Alphabet B) plus 6 contemporarily glossed 3-digit nomenclator codes from 1673 sibling letters in `inv. 385` (`137`, `194`, `209`, `255`, `396`, `401`). Eight holes remain: 6 occurrences of 5 unglossed 3-digit nomenclator codes (`[301]` ×2, `[392]`, `[292]`, `[150]`, `[366]`) and 2 single-letter encipherer slips (`requi[s]itie`, `ongelegenthey[t]`). Zero untranscribed pages remain.
 
 ## Document & Provenance
 
@@ -36,6 +36,7 @@ Written at a pivotal moment of the Franco-Dutch War and the Messina Revolt (Febr
 - 18 for 27 (R16, `22,21,16,14,19,14,16,14,21,27,17,14,31,18`) - read: `ongelegentheyi` for *ongelegenthey[t]*; checked: image, decode, transcription; encipherer wrote `18` (`i`) for `27` (`t`); counted as a hole.
 - 366 or 365 (R16, `ongelegentheyi uan ...`) - read: `366` first pass, `365?` second pass; checked: image, transcription; unglossed 3-digit code either way, counted as a hole.
 - 180000 or 100000 (R12 clear text) - read: `180000` first pass, `100000?` second pass; checked: image, transcription; closely spaced zeros in clear text (outside the cipher word count).
+- doubled article (R24, `137`) - read: `dat de {de Coninginne Regente}`; checked: decode, transcription; the gloss on the 1673 sibling letters carries its own article, so the clear `de` before it or the gloss article is redundant; counted as read, value unaffected.
 
 ## Remaining gaps
 
@@ -49,6 +50,15 @@ Written at a pivotal moment of the Franco-Dutch War and the Messina Revolt (Febr
 - [x] print: no published edition or decipherment found.
 - [ ] key-rebuild: check 1674–1675 glossed Paets letters in `inv. 385` (scans `0061–0176`) or Fagel cipher inventories (`1.10.29` / `3.01.18`) for codes `150`, `292`, `301`, `366`, and `392`.
 - [ ] human-check: have a human paleographer spot-check the 741 transcribed tokens on `0152R–0153R`.
+
+## Maintainer review (8 Dec 2026)
+
+- Counts rechecked from the files: 741 code groups (37 distinct) in 34 runs, 137 cipher words (13 of them nomenclator codes), 8 holes, 129 of 137 = 0.9416, under the read bar. Class stays read in part.
+- Key: Alphabet A (10=a..32=z) and Alphabet B (the same table shifted by one place) are not in the two 1673 sibling folders as tested values (paets1673_feb carries the shifted table only as an untested claim for scan 0029L). They are tested here on running text: every run decodes to Dutch, and the two slips are left as holes, not corrected. The jun letter's page 0172R gloss attests indicator 6 = Alphabet A for the same series, but no scan of this letter carries a decipherment.
+- Nomenclator glosses: 137, 194, 255 are the 0027L glosses already used in the sibling folders. 209, 396 and 401 are claimed from other glossed letters of inv. 385 (0026, 0019/0025/0056, 0044/0045) that the 1673 siblings did not open. The maintainer could not open the scans (archive blocked from this checkout), so these three values are taken from the contributor and not checked here. They agree with the sibling folders' independent context proposals (209 Brandenburg, 396 oorlog, 404 voorsz.), so they were not fitted to this letter's sense. The values of 301, 392, 292, 150 and 366 were not guessed and stay holes.
+- Verification: a second transcription by a separate AI session run by the contributor, with the key supplied; it checks the transcription, not the key. The profile no longer lists a contemporary decipherment for this letter.
+- Doubt added: R24 reads `dat de {de Coninginne Regente}`: the gloss carries its article, so the article is doubled in the reading; the value is unaffected.
+- Held: not written up (status in progress). The key-rebuild step (glossed 1674-1675 letters, scans 0061-0176) and the human check are not done, and the read share is under the bar.
 
 ## Contributor
 
