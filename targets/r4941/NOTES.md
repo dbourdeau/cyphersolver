@@ -1,6 +1,6 @@
 # Keresdi Bethlen collection, letter of 1648 in a different substitution, DECODE R4941 (Keresdi_Bethlen_15-05)
 
-Status: in progress
+Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked)
 
 Split on 14 Oct 2026 from `targets/transylvania1645/` under the one-key rule (George Lasry, 14 Oct 2026). R4941 is
 in the same Keresdi_Bethlen_15 series as R4937-R4942, but its cipher is a different substitution: the alphabet family

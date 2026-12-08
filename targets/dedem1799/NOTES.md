@@ -1,6 +1,6 @@
 # Van Dedem (Constantinople) to the Burger Agent van der Goes, No. XVIII, 26 Aug 1799 — DECODE R1895
 
-Status: in progress — the system was identified from the images; the code groups have not been transcribed, and no
+Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked) — the system was identified from the images; the code groups have not been transcribed, and no
 key is known.
 
 Split on 14 Oct 2026 from `../dedem1788/` under the one-key rule (George Lasry, 14 Oct 2026). Catalogue entry 225

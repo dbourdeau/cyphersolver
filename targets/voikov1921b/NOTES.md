@@ -1,6 +1,6 @@
 # Voikov to Stomoniakov, 01135-35283, 1 June 1921
 
-Status: in progress
+Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked)
 
 Source, prior work and the solver are in `stomoniakov1921/NOTES.md`; the rest of the file is `kopp1921/NOTES.md`. No DECODE record: NARA material.
 

@@ -1,6 +1,6 @@
 # Swedish letters to Axel Oxenstierna, June 1633 (Riksarkivet, Oxenstiernska samlingen E 708, DECODE R4338-R4341)
 
-Status: in progress — surveyed only; the codes and the interlinear decipherments of the time are not transcribed.
+Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked) — surveyed only; the codes and the interlinear decipherments of the time are not transcribed.
 
 Split on 14 Oct 2026 from `riksarkivet1628` under the one-key rule (George Lasry, 14 Oct 2026). Catalogue item 207
 bundled 14 Riksarkivet records; they are unrelated ciphers, each now with its own entry: the Bremen letters of 1631

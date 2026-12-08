@@ -1,6 +1,6 @@
 # hpbk1896: Hilmi Pasha telegrams, palace to Yemen, 1896-1902 (Koc University HPBK)
 
-Status: in progress
+Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked)
 
 Catalogue entries 2646 (system B), 2647 (system A), 2575 and 2577 (pooled, corrected). Not read. This file records the first
 session (14 Nov 2026): what the pages are, what was tried, what stopped it.

@@ -1,6 +1,6 @@
 # Document in cipher with an English cover, AGS Patronato Real (Unsolved Catalogue no. 625)
 
-Status: in progress
+Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked)
 
 Blocked on images, for now: PARES (pares.cultura.gob.es) has answered 429 Too Many Requests to every request
 from this machine since 26 Oct 2026 21:00 UTC, in curl and in the built-in browser alike, so the record could not

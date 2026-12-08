@@ -1,6 +1,6 @@
 # Letter traffic to Stomoniakov, 1921: shared solver and unbroken messages
 
-Status: in progress
+Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked)
 
 Each message has its own key, so each deciphered one has its own folder: `lejava1921`, `voikov1921`; `voikov1921b` is decoded, not read. The figure traffic in the same file is `kopp1921`.
 

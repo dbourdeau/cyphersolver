@@ -1,6 +1,6 @@
 # TNA SP 106/10: the codebreaker's two-figure nomenclator, c. 1623-24 (key sheet DECODE R725; worksheets R657)
 
-Status: in progress (the key is transcribed in full; R657's nine worksheet pages have not been worked against it).
+Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked) (the key is transcribed in full; R657's nine worksheet pages have not been worked against it).
 Outcome: not solved so far: no text of this cipher deciphered here. The key sheet R725, in the hand of the
 contemporary English codebreaker, transcribed in full (2026-09-20) and the system explained; its vocabulary dates
 the whole SP 106/10 file to 1623-24.

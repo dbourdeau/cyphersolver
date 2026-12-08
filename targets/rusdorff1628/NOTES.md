@@ -1,6 +1,6 @@
 # Johann Joachim von Rusdorff to Axel Oxenstierna, The Hague, 1628 (Riksarkivet, DECODE R4333-R4335)
 
-Status: in progress — surveyed only; nothing transcribed or attacked.
+Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked) — surveyed only; nothing transcribed or attacked.
 
 Split on 14 Oct 2026 from `riksarkivet1628` under the one-key rule (George Lasry, 14 Oct 2026). Catalogue item 207
 bundled 14 Riksarkivet records; they are unrelated ciphers, each now with its own entry: the Bremen letters of 1631
