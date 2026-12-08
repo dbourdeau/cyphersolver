@@ -137,8 +137,8 @@ letters: 174 of 190 = 0.916.
 
 **Integration review (8 Dec 2026).** `key.json` applied mechanically to the eight lines reproduces `decryption.txt`
 (129 tokens; 169, 2? and ni? unassigned; own script). The transcription was compared with PARES frame 283 (1014 x
-1337 px, fetched 8 Dec 2026): the groups agree as far as that resolution shows; the fold over line 4 hides the signs
-after *da*. The witnesses on the other frames were not re-opened. Prior art: catalogue 4139 vetting (DECODE,
+1337 px, fetched 8 Dec 2026): the groups agree as far as that resolution shows; on line 4 the small signs between
+*da* and *55*, at the paper fold, look like 2 mi 2 or 2 ni 2 at this resolution and are not settled. The witnesses on the other frames were not re-opened. Prior art: catalogue 4139 vetting (DECODE,
 Cryptiana, Lasry, literature: nothing) and the contributor's search of catalogue, issues and PRs; a clear copy
 elsewhere or a printed text is not excluded. Outcome method of the target unchanged (K2 rebuilt from the 1649 plain
 copy); for this letter K2 was applied and extended from glosses of the time in its own file.

@@ -6259,6 +6259,14 @@
    "note": "About 45 signs, one to five per letter; word signs SS/SB = che, lambda/A = con, < = como; about a dozen nulls. Recovered by CTTS from R5518 alone; an independent key by prabal-rje (PR #825) agrees."
   },
   {
+   "id": "k-onate1648-aug",
+   "label": "Key of the Count of Oñate's letter to Albornoz of 29 Aug 1648: syllable groups in series, numbers and drawn word signs (key.json)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien (CraigVG) with AI sessions",
+   "year": 1648,
+   "note": "Rebuilt from the marginal decipherments of the July-August 1648 dispatches in AHNOB OSUNA,CT.8,D.5 (frames 10, 45, 68, 76, 83, 84, 101, 108 ...), every value tied to a glossed passage (KEY_EVIDENCE.tsv); 11 = n, 65 = que, 111 forma, 153 orden, joined rings armada. Not K2 of the Albornoz embassy. targets/onate1648/contributor_vandergalien/key.json."
+  },
+  {
    "id": "k-moronus1514",
    "label": "Key of the Moronus cipher (Maximiliana 42-1-9-3): 73 letter signs, 6 group signs, 27 Latin cover words, 5 nulls (key.tsv)",
    "kind": "rebuilt here",
@@ -6619,7 +6627,7 @@
    "key": "k-dudout-albornoz1648-k2",
    "target": "albornoz1648",
    "how": "rebuilt from",
-   "note": "rebuilt from the 1649 Haro chapter in the same cipher and its plain copy (OSUNA,CT.11,D.1), tested on held-out lines; with 29 values added on the letter it deciphers 353 of the 359 groups of the 24 July 1648 letter"
+   "note": "rebuilt from the 1649 Haro chapter in the same cipher and its plain copy (OSUNA,CT.11,D.1), tested on held-out lines; with 29 values added on the letter it deciphers 353 of the 359 groups of the 24 July 1648 letter; with values added from the marginal decipherments of OSUNA,CT.8,D.5 it also deciphers the Count of Oñate's letter of 20 Oct 1648 in part (51 of 56 cipher words; Craig Vander Galien, issue #1478)"
   },
   {
    "key": "k-dudout-champigny1744-k5",
@@ -10390,6 +10398,12 @@
    "note": "recovered from R5518 and applied out of sample to R5502-R5506, R5514, R5515, R5517"
   },
   {
+   "key": "k-onate1648-aug",
+   "target": "onate1648",
+   "how": "rebuilt from",
+   "note": "rebuilt from the glosses of other 1648 dispatches in the same file, not from this letter; all 68 cipher words read"
+  },
+  {
    "key": "k-moronus1514",
    "target": "moronus1514",
    "how": "rebuilt from",
@@ -12247,6 +12261,10 @@
   },
   {
    "source": "s-cyphersolver",
+   "key": "k-onate1648-aug"
+  },
+  {
+   "source": "s-cyphersolver",
    "key": "k-moronus1514"
   },
   {
@@ -13869,6 +13887,11 @@
    "key": "k-vandergalien-sbi-26jul1918",
    "target": "legation1918",
    "note": "3, 2, 0, 1, 2 of 45, 23, 21, 45, 20 untransposed groups on SBi pages seen in w791: chance"
+  },
+  {
+   "key": "k-dudout-albornoz1648-k2",
+   "target": "onate1648",
+   "note": "K2/K2b do not fit the 29 Aug 1648 letter, which uses another key (11 = n, 65 = que; K2 has 2 = n, 55 = que)"
   },
   {
    "key": "k-a23311-028",
