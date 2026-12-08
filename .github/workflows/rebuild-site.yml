@@ -20,6 +20,7 @@ on:
 permissions:
   contents: read                # the push goes through the deploy key, not GITHUB_TOKEN
   pull-requests: read
+  issues: read                  # open "Working on it" claims (docs/_claims.py), shown on the cipher pages
 
 concurrency:
   group: rebuild-site

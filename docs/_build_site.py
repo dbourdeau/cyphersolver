@@ -72,7 +72,7 @@ GENERATED = [
     r'<!-- live:start -->.*?<!-- live:end -->\n?', r'<script src="home\.js[^"]*" defer></script>\n?',
     r'<meta name="(?:date|last-modified)"[^>]*>', r'<link rel="(?:icon|apple-touch-icon)"[^>]*>',
     r'\n?<!-- bnx -->.*?<!-- /bnx -->', r' data-bnx="1"', r'<span class="fth">.*?</span><!-- /fth -->',
-    r'<!-- cattop:start -->.*?<!-- cattop:end -->\n?',
+    r'<!-- cattop:start -->.*?<!-- cattop:end -->\n?', r'<!-- start:start -->.*?<!-- start:end -->\n?', r'<!-- board:start -->.*?<!-- board:end -->\n?',
     r'(?<=<span data-ib=")\w+">[\d,]+(?=</span>)',      # iceberg.html: the live counts (iceberg_counts)
     r'<!-- press:start -->.*?<!-- press:end -->\n?', r'<!-- help:start -->.*?<!-- help:end -->\n?', r'<!-- browse:start -->.*?<!-- browse:end -->\n?', r' data-mirror',
     r'<!-- lasry:start -->.*?<!-- lasry:end -->\n?',
@@ -518,6 +518,7 @@ EXPLORE_GROUPS = [
                            ('contribute', 'Contribute', 'Send a solution, a new cipher or a check of a reading'),
                            ('sponsors', 'Sponsor', 'Keep the ledger free and open: tiers from $100, through Ko-fi')]),
     ('Reference', [('glossary', 'Glossary', 'How each cipher was solved, and the terms used'),
+                   ('credits', 'Credits ledger', 'Every result: how it was obtained, who solved and checked it'),
                    ('corrections', 'Corrections', 'What was published and then corrected or withdrawn'),
                    ('method', 'Method and review', 'How a reading is made, checked and graded, and by whom')])]
 EXPLORE = [e for _, items in EXPLORE_GROUPS for e in items]
@@ -1164,6 +1165,110 @@ def cattop_html(n=6):
                  f'<span class="pr"><small>priority</small> {C.priority(e):.1f}</span><span class="yr">{C.esc(e["date"])}</span></a></li>\n' for e in top)
     return f'<!-- cattop:start -->\n<h3 class="listhead">Top of the queue</h3>\n<ul class="list cattop">\n{li}</ul>\n<!-- cattop:end -->\n'
 
+START_N = 5
+
+def start_lists():
+    """The landing page's "Where to start" lists, from the Unsolved Catalogue: (key, heading, note, entries)."""
+    import _catalogue_page as C
+    every = [e for e in C.DATA['entries'] if e.get('counted') and C.is_open(e)]
+    busy = lambda e: bool(C.progress(e) or C.claimed(e))
+    op = [e for e in every if not busy(e)]          # the "try this" lists leave out what someone is already on
+    rated = [e for e in op if e.get('importance') is not None]
+    desk = [e for e in rated if C.help_kind(e) != 'obtain']
+    yr = lambda e: e['year'] if isinstance(e.get('year'), (int, float)) else 9999
+    return [
+        ('easy', 'Easiest to try', 'lowest difficulty, images online', sorted(desk, key=lambda e: (e['difficulty'], -e['solvability'], -e['importance'], e['id']))[:START_N]),
+        ('wanted', 'Most wanted', 'what a reading would add', sorted(desk, key=lambda e: (-e['importance'], -e['solvability'], e['difficulty'], e['id']))[:START_N]),
+        ('old', 'Oldest unread', 'earliest dates in the catalogue', sorted([e for e in op if C.help_kind(e) != 'obtain'], key=lambda e: (yr(e), e['id']))[:START_N]),
+        ('now', 'Being worked on now', 'notes open here or a claim on GitHub', sorted([e for e in every if busy(e)],
+                key=lambda e: (not C.claimed(e), -max([C.priority(e)]), e['id']))[:START_N]),
+    ]
+
+def start_html():
+    """Four short lists under the help band: where a newcomer (or their agent) could start."""
+    import _catalogue_page as C
+    def li(e, key):
+        if key == 'easy': tag = f'<span class="pr"><small>difficulty</small> {e["difficulty"]}/5</span>'
+        elif key == 'wanted': tag = f'<span class="pr"><small>importance</small> {e["importance"]}/5</span>'
+        elif key == 'now':
+            cl = C.claimed(e)
+            tag = (f'<span class="pr"><small>claimed by</small> {C.esc(cl[0]["who"])}</span>' if cl else
+                   f'<span class="pr"><small>notes</small> {len(C.progress(e))}</span>')
+        else: tag = ''
+        return (f'<li><a href="solve/{e["id"]}.html"><span class="t">{C.esc(e["title"])}</span>{tag}'
+                f'<span class="yr">{C.esc(e["date"])}</span></a></li>')
+    cols = ''.join(f'<div class="ws-col"><h3>{head} <small>{note}</small></h3><ol class="list ws-list">{"".join(li(e, key) for e in es)}</ol></div>'
+                   for key, head, note, es in start_lists() if es)
+    return (f'<!-- start:start -->\n<section class="wherestart" id="start" aria-labelledby="ws-h">\n<h2 id="ws-h">Where to start</h2>\n'
+            f'<p class="ws-intro">Each entry opens a page with the images, what is known and a brief to hand an AI agent. The scores are judgements made before the leaf was read, '
+            f'so treat them as a work plan; <a href="catalogue.html">the full catalogue</a> sorts and filters all of them.</p>\n'
+            f'<div class="ws-grid">{cols}</div>\n</section>\n<!-- start:end -->')
+
+JOIN_LINE = 'Read https://cyphersolver.com/join.txt and follow it.'
+
+def join_txt():
+    """docs/join.txt: the one-line hand-off on the landing page points an agent here; refreshed on every build."""
+    import _catalogue_page as C, _further_page as F, _contributors_page as CP
+    site = C.SITE
+    lists = {k: es for k, _, _, es in start_lists()}
+    fur = [x['p'] for x in F.entries(PAGES) if x['work']][:START_N]
+    chk = CP.queue(PAGES, PROFILES)[:START_N]
+    line = lambda t, u: f'     - {plain(t)}\n       {u}'
+    out = [f'CYPHERSOLVER: HOW AN AI AGENT CAN HELP',
+           f'{site}join.txt (refreshed {TODAY})',
+           '',
+           'Cyphersolver is an open, public ledger of historical cipher letters: what has been deciphered, by whom and',
+           'how, and why the rest still resist. Your human pointed you here to help. Everything you need is public.',
+           '',
+           '1. PICK ONE TASK, AND SAY YOU ARE ON IT',
+           '   If your human named a cipher or a page, take that one. Otherwise pick one of these (the lists change daily;',
+           '   ciphers someone has claimed are left out):',
+           '',
+           '   Easiest to try (low difficulty, images online):']
+    out += [line(e['title'], f'{site}solve/{e["id"]}.html') for e in lists.get('easy', [])]
+    out += ['', '   Most wanted (a reading would add the most):']
+    out += [line(e['title'], f'{site}solve/{e["id"]}.html') for e in lists.get('wanted', [])]
+    if fur:
+        out += ['', '   Readings left partial that can be finished from the images alone:']
+        out += [line(p['title'], f'{site}further/{p["slug"]}.html') for p in fur]
+    if chk:
+        out += ['', '   Readings waiting for an independent check (decipher a passage yourself and compare):']
+        out += [line(p['title'], f'{site}{p["slug"]}.html') for p in chk]
+    out += ['', f'   Or choose from every open cipher: {site}catalogue.html',
+            '',
+            '   Before you start, check the page: a "Being worked on" box (and a CLAIMED line in its brief) means someone',
+            '   is already on it. Pick another cipher, or comment on their claim to join in. If it is free, claim it so',
+            '   nobody repeats your work: open the "Working on it" form (the page has a button, and its brief the link),',
+            '   or ask your human to. Give the catalogue number, who you are, the agent and model, and your plan. The claim',
+            '   shows on the site within a few hours. Comment on it as you go: a claim with no activity for 14 days lapses.',
+            '   Close it when you send your result.',
+            '',
+            '2. OPEN THE PAGE FOR THAT TASK AND FOLLOW ITS BRIEF',
+            '   A catalogue page (solve/<number>.html) and a partial reading (further/<name>.html) each end with a block',
+            '   that starts "TASK:". That block is the whole brief: the images, what is known, what was already tried,',
+            '   the steps, and how to report back. Follow it from top to bottom.',
+            f'   To check a reading, take the images and the key from its page and follow {site}contribute.html#verify',
+            '',
+            '3. GROUND RULES',
+            '   - Search first. Many "unsolved" letters were deciphered long ago. If you find an existing decipherment,',
+            '     stop and report where it is: that is a useful result.',
+            '   - Transcribe exactly what is on the page; mark unclear signs with ?. A clean transcription is worth sending',
+            '     even if nothing else works.',
+            '   - Never fill gaps with plausible guesses. Mark uncertain words [?] and leave unread groups as they are.',
+            '   - Test any solver on a control text of the same system and length before trusting it on the real letter.',
+            '   - Measure what you read: the share of cipher tokens that give sense, counted from a file, not estimated.',
+            '   - Do not write "solved" or "read" alone: say how the text was obtained (the methods are listed in the brief).',
+            '',
+            '4. REPORT BACK',
+            f'   Open a pull request or an issue at https://github.com/dbourdeau/cyphersolver (the brief has a pre-filled',
+            '   issue link). Include the images used, the transcription, the key, the decipherment line by line, how much',
+            '   reads, your step log, and the tools and AI model you used. Credit goes to the person who sends it, with the',
+            f'   model named beside them: {site}credits.html',
+            '   If you cannot open issues or pull requests yourself, write the report for your human to send.',
+            '']
+    (HERE / 'join.txt').write_text('\n'.join(out), encoding='utf-8')
+    return len(out)
+
 def card_html(p):
     im = IMAGES.get(p['slug'])
     thumb = f'    <img class="thumb" src="{im[0]}" alt="" loading="lazy">\n' if im else ''
@@ -1680,7 +1785,10 @@ def process(path):
     if slug == 'index':
         s = mirror_findings(s)
         import _contributors_page as CP
-        s = re.sub(r'<!-- help:start -->.*?<!-- help:end -->', lambda m: CP.helpband(PAGES, PROFILES), s, flags=re.S)
+        s = re.sub(r'<!-- help:start -->.*?<!-- help:end -->', lambda m: CP.helpband(PAGES, PROFILES, DATES['pages'], TODAY), s, flags=re.S)
+        s = re.sub(r'\n*<!-- (?:start|board):start -->.*?<!-- (?:start|board):end -->', '', s, flags=re.S)
+        s = s.replace('<!-- help:end -->', '<!-- help:end -->\n\n' + CP.leaderboard(LISTED_WRITEUPS, PROFILES, CONTRIB, DATES['pages'])
+                      + '\n\n' + start_html(), 1)
         s = re.sub(r'<!-- browse:start -->.*?<!-- browse:end -->', lambda m: browse_html(), s, flags=re.S)
         s = re.sub(r'<!-- press:start -->.*?<!-- press:end -->', lambda m: press_html(), s, flags=re.S)
         s = re.sub(r'\n*<!-- contrib:start -->.*?<!-- contrib:end -->', '', s, flags=re.S)
@@ -1891,10 +1999,15 @@ if __name__ == '__main__':
                                         contrib=CONTRIB, author=shared_author('corrections')), 'curated entries')
     import _contributors_page as CP
     (HERE / 'contributors.html').write_text(CP.page(PAGES, PROFILES, CONTRIB, DATES['pages'], VERSION, TODAY), encoding='utf-8')
+    import _credits_page as CL          # credits.html: the credits ledger, one row per write-up (8 Dec 2026)
+    print('credits ledger:', CL.build_html([p for p in LISTED_WRITEUPS if p['slug'] not in SURVEYS], PROFILES, CONTRIB, DATES['pages'], VERSION), 'rows')
+    print('join.txt:', join_txt(), 'lines')
     import _iceberg_page as IB          # iceberg.html: a point for every write-up and open cipher, before the page takes their hash
     print('iceberg: %d write-ups, %d open ciphers, %d leads counted, %d snips' % IB.build_data([p for p in LISTED_WRITEUPS if p['slug'] not in SURVEYS], PROFILES, IMAGES))
     done =[process(p) for p in sorted(HERE.glob('*.html'))]
     build_library()
+    import _people_pages as PPL         # docs/people/<id>.html, from the built contributors.html (8 Dec 2026)
+    print('people pages:', PPL.build_pages([p for p in LISTED_WRITEUPS if p['slug'] not in SURVEYS], PROFILES, CONTRIB, DATES['pages']))
     C.build_solve_pages()                       # docs/solve/<id>.html take the nav and footer from the built catalogue.html
     print('further pages:', F.build_pages(PAGES))   # docs/further/<slug>.html, likewise from the built further.html
     save_dates(DATES)
