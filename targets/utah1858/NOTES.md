@@ -73,6 +73,7 @@ Outcome method: not applicable (not a cipher).
 7. **Words in clear.** come, down, meet, soon, shine, thomas occur in the leftovers; the same 44-word list hits
    0.34 times on average in 2,000 shuffles of the same letters. The list was drawn up after reading the text, so
    the figure is only indicative. Others are near-words ("favher", "dad", "colon"). No sentence forms.
+7a. **Periodic polyalphabetic** (the Kane/Patterson keyed table named at vetting is a Vigenère-type system): the mean column IC is flat for periods 1 to 20, 0.050-0.053 for the whole text and for the leftovers (7 Dec 2026), where a periodic key would rise towards 0.066 at its period. A running key from English text would give an IC near 0.04 and would not produce alphabet runs. Ruled out.
 8. **Nulls with plaintext** (SpideyFan, 2020): the leftovers between runs do not read as English or as an
    enciphered English text (items 3 to 7), so no message hides between nulls.
 9. **Schmeh's sequential idea** (each new letter replaced by the next unused letter of the alphabet): the
@@ -102,7 +103,7 @@ blog). Nothing in the document ties it to the war beyond its place and date.
 
 - [x] siblings: none known; the Beinecke record is a single item, no related cipher in WA MSS S-4203 or on DECODE.
 - [n/a] clear-pages: no clear copy or second page beyond the two images.
-- [n/a] known-keys: no key or system to try; Kane/Patterson's 1858 Bible-keyed table (vetting note) cannot produce alphabet runs and same-letter rows.
+- [x] known-keys: Kane/Patterson's 1858 Bible-keyed table (vetting note), a Vigenère-type system: no period 1-20 in the IC (item 7a), and it cannot produce alphabet runs and same-letter rows.
 - [x] print: Schmeh 2020 blog and comments; web searches 7 Dec 2026: no reading or other explanation.
 - [n/a] key-rebuild: no key exists; monoalphabetic and homophonic solves fail while matched controls succeed.
 - [n/a] retry: nothing unread to retry; the outcome is "not a cipher".

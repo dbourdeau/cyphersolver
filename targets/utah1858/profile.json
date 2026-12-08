@@ -169,6 +169,16 @@
   },
   {
    "kind": "hypothesis",
+   "what": "Periodic polyalphabetic (Kane/Patterson Vigenère-type keyed table, named at vetting): mean column IC flat at 0.050-0.053 for periods 1-20, whole text and leftovers; no period.",
+   "result": "ruled out",
+   "technique": [
+    "statistical test",
+    "key-structure hypothesis"
+   ],
+   "date": "2026-12-07"
+  },
+  {
+   "kind": "hypothesis",
    "what": "Schmeh's sequential scheme (each new plaintext letter replaced by the next unused letter): the runs restart on almost every line and turn into rows of one letter, which no sequential scheme produces.",
    "result": "ruled out",
    "technique": [
