@@ -1293,6 +1293,14 @@
    ],
    "rows": [
     {
+     "target": "**Philip IV → Cardinal Gil de Albornoz**, ambassador in Rome, Madrid, countersigned Pedro Coloma; Archivo Histórico de la Nobleza, Osuna, OSUNA,CT.2,D.32(1-2), copy A images 2–3, copy B image 5 (PARES 3939398); catalogue 747 (narrowed to the other shelfmarks; contributed by Brice Dudout); and **Count of Oñate → Albornoz**, Naples, OSUNA,CT.8,D.5 old item 83, frames 282–284 (PARES 3939460); catalogue 4139 (contributed by Craig Vander Galien, issue #1478)",
+     "date": "24 Jul and 20 Oct 1648",
+     "landed": "27 Oct 2026",
+     "extent": "partial (174 of 190 cipher words, 91.6%)",
+     "result": "**Key recovered from external plaintext by Brice Dudout** (with Claude Opus 5.5; [his write-up](https://bdudout.github.io/europe-chiffree/en/documents.html#albornoz-1648); contributed): a syllabic cipher, syllables written with the consonant changed and the vowel kept (mo = co, ne = de, ra = sa), numbers in series of five (45–49 ra…ru), single letters (2 = n, e = n, n = s, m = r) and code signs (✗ = que, sal = Su Santidad). Key K2 rebuilt from another paper in the same cipher, Luis de Haro to the Count of Peñaranda, Madrid, 25 Sept 1649, enciphered for Albornoz, and its plain copy of the time (OSUNA,CT.11,D.1, PARES 3939336): learnt on ll. 1–12 and frozen; held-out ll. 13–23 give 0.859 of letters (200 permuted-value keys: median 0.419, p99 0.476); 29 values added on the letter (K2b). The royal cipher of 1644–45 (K1) does not fit. Validation pass. The King insists that Giulio Rospigliosi, nuncio at Madrid and the future Clement IX, be kept: 123 of 134 cipher words; open four code signs found only there (74, underlined A, 124 twice, ✗11) and one group before *respondió*. **Second letter (8 Dec 2026):** the Count of Oñate's of 20 October 1648, K2/K2b applied by Craig Vander Galien and extended from the marginal decipherments of the same Osuna file (Señor, Cardenal, Príncipe, che, -mente, bien, ocasión, aquella …): Cardinal Cesi is to hear that the disorders around Prince Savelli make his removal necessary; 51 of 56 cipher words (open: a probable slip, a false start, signs at the fold, code 169, and quejas whose 57 = ja comes from the series only).",
+     "where": "[`targets/albornoz1648/`](targets/albornoz1648/) · [write-up](https://cyphersolver.com/albornoz1648.html)"
+    },
+    {
      "target": "**Philip IV → Marquis of Santa Cruz**, governor of Milan, Madrid; Archivo Histórico de la Nobleza, SANTA CRUZ,C.50,D.213 (PARES 12877198, images 32–38); catalogue 725 (contributed by Brice Dudout)",
      "date": "6 Dec 1630",
      "landed": "30 Oct 2026",
@@ -1403,14 +1411,6 @@
      "extent": "partial (119 of 137 words, 86.9%)",
      "result": "**Key recovered from external plaintext by Brice Dudout** (with Claude; [his write-up](https://bdudout.github.io/europe-chiffree/en/documents.html#genes-1643); contributed): the 1643 Genoa table (series of five numbers, disguised bigrams, code numbers), key K4b learned on other letters of the bundle and tested on a held-out pair (0.881 of characters, 0.834 of words; a first test fell below the criterion). The Grand Duke of Tuscany refers the request for troops to his resident in Madrid. 16 more words are restored from the sense (98.5% with them). Open: codes 149 and 210.",
      "where": "[`targets/genes1643/`](targets/genes1643/) · [write-up](https://cyphersolver.com/genes1643.html)"
-    },
-    {
-     "target": "**Philip IV → Cardinal Gil de Albornoz**, ambassador in Rome, Madrid, countersigned Pedro Coloma; Archivo Histórico de la Nobleza, Osuna, OSUNA,CT.2,D.32(1-2), copy A images 2–3, copy B image 5 (PARES 3939398); catalogue 747 (narrowed to the other shelfmarks; contributed by Brice Dudout)",
-     "date": "24 Jul 1648",
-     "landed": "27 Oct 2026",
-     "extent": "complete",
-     "result": "**Key recovered from external plaintext by Brice Dudout** (with Claude Opus 5.5; [his write-up](https://bdudout.github.io/europe-chiffree/en/documents.html#albornoz-1648); contributed): a syllabic cipher, syllables written with the consonant changed and the vowel kept (mo = co, ne = de, ra = sa), numbers in series of five (45–49 ra…ru), single letters (2 = n, e = n, n = s, m = r) and code signs (✗ = que, sal = Su Santidad). Key K2 rebuilt from another paper in the same cipher, Luis de Haro to the Count of Peñaranda, Madrid, 25 Sept 1649, enciphered for Albornoz, and its plain copy of the time (OSUNA,CT.11,D.1, PARES 3939336): learnt on ll. 1–12 and frozen; held-out ll. 13–23 give 0.859 of letters (200 permuted-value keys: median 0.419, p99 0.476); 29 values added on the letter (K2b). The royal cipher of 1644–45 (K1, rebuilt from CT.2,D.16 and tested on D.20, 0.638 against p99 0.550) does not fit. Validation pass (636 groups; −2.038 against −3.743 for random keys and −2.565 for a shuffled refit). Both copies agree; 353 of 359 groups (98.3%). The King insists that Giulio Rospigliosi, nuncio at Madrid and the future Clement IX, be kept: *no puede haver instrumento más a propósito*. Open: four code signs found only here (74, underlined A, 124 twice, ✗11) and one group before *respondió*.",
-     "where": "[`targets/albornoz1648/`](targets/albornoz1648/) · [write-up](https://cyphersolver.com/albornoz1648.html)"
     },
     {
      "target": "**Count Bernstorff (German Embassy, Washington) → Auswärtiges Amt**, code telegram sent by the State Department, NARA RG 59 decimal file 763.72111/4443, M367 roll 166 frames 0785-0786, naId 27179174 (catalogue 657)",
@@ -1571,6 +1571,14 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "**Count of Oñate, viceroy of Naples → Cardinal Gil de Albornoz**, ambassador in Rome, Naples; Archivo Histórico de la Nobleza, Osuna, OSUNA,CT.8,D.5(1-91), old item 44, frames 151–153 (PARES 3939460); catalogue 4136 (contributed by Craig Vander Galien, issue #1477)",
+     "date": "29 Aug 1648",
+     "landed": "8 Dec 2026",
+     "extent": "complete (68 of 68 cipher words)",
+     "result": "**Key recovered from the marginal decipherments of other 1648 dispatches in the same file by Craig Vander Galien** (with Gemini, Codex and Claude; no person checked each word): a syllabic cipher with a small nomenclator, two-letter syllable groups in series (ab ta, eb te), numbers for letters, syllables and words (11 n, 65 que, 111 forma, 122 inconveniente, 153 orden), drawn signs for words (joined rings armada, underlined H Vuestra Eminencia, crossed m y). Every value is tied to a glossed passage (47-row witness table: frames 10, 45, 68, 76, 83, 84, 101, 108 …), so the key was not fitted to this letter; no registered held-out test. Not Dudout's K2. The key reproduces the literal decryption exactly (140 signs); replay 138/138; statistical test weak (140 tokens, 71 types). Nine cipher lines: no relief for Orbetello before the fleet comes; Albornoz's warning to Pedro de la Puente about a captain approved and the arrest ordered again. Clear prose provisional in places.",
+     "where": "[`targets/onate1648/`](targets/onate1648/) · [write-up](https://cyphersolver.com/onate1648.html)"
+    },
     {
      "target": "**Milanese instruction in cipher on Modena and Reggio (\"H. Moronus\")**, 22 March [1514?], HHStA Wien, RK Maximiliana 42-1-9-3, fol. 452r, with the clear-text slip 42-1-9-2, fol. 451; catalogue item 496, class B",
      "date": "22 Mar [1514?]",
