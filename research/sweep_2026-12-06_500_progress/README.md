@@ -1,10 +1,10 @@
 # Additional 500 cipher entries
 
-The baseline is commit 08a4e1c83113a057b47373f59e6181df3a6d88ae, with 2,399 catalogue entries. This sweep has added 445 open entries, with 55 promotions remaining. The 407 entries from the previous publication checkpoint are all present. The goal count excludes concurrent work in other chats. Baseline #3835 received a verified scope correction and #2430 received a source and repository tag correction. Neither correction affects the addition count.
+The baseline is commit 08a4e1c83113a057b47373f59e6181df3a6d88ae, with 2,399 catalogue entries. This sweep has added 446 open entries, with 54 promotions remaining. The 407 entries from the previous publication checkpoint are all present. The goal count excludes concurrent work in other chats. Baseline #3835 received a verified scope correction and #2430 received a source and repository tag correction. Neither correction affects the addition count.
 
 Searches use archival originals, institutional finding aids and scholarly editions. The WWI cipher website is not a lead source for this sweep. Existing aggregate records, same-message copies and documented readings are checked before admission. Reviewed downloads are deleted, while source links and descriptions remain in the research records.
 
-Eighty-six additions have online ciphertext examined. These comprise 65 manuscript scan or facsimile cases and 21 published ciphertext transcription cases. The other 359 use the repository?s archive-access exception. Their source descriptions explicitly identify cipher material. Original scans are still needed to establish passage lengths and check annotations or accompanying plaintext.
+Eighty-six additions have online ciphertext examined. These comprise 65 manuscript scan or facsimile cases and 21 published ciphertext transcription cases. The other 360 use the repository?s archive-access exception. Their source descriptions explicitly identify cipher material. Original scans are still needed to establish passage lengths and check annotations or accompanying plaintext.
 
 The candidates are in adjacent sweep_2026-12-06_500 folders. The catalogue and merge register give their assigned IDs. Held files record uncertain overlaps, possible parallel readings, broad correspondence groups and inaccessible public facsimiles.
 
@@ -148,3 +148,5 @@ Added #4739 through #4741, three dated cipher copies from Charles V to Juana of 
 The Paets cipher #4332 left the open catalogue after the concurrent reading merged to main. Screened both Torres Lanzas second-series inventory volumes, recording exact Atlantic diplomatic cipher references and separating documented decipherments. [Inventory review](../sweep_2026-12-07_500_agi_independencia/README.md)
 
 PARES follow-up established existing readings for three London and Rio dispatches and verified three unglossed cipher lines in Alfonso's 12 March 1817 commercial letter to Gracian de Zorrilla. Admitted #4742 from the original scan. [PARES review](../sweep_2026-12-07_500_agi_independencia/README.md#follow-up-in-the-pares-viewer)
+
+Admitted one archive target (#4743) for 13 cipher telegrams in the Japanese Consulate's Dublin packet, NLI MS 22,982/10. Also confirmed printed readings for two English letters and the seven Gaytan fragments. [Source review](../sweep_2026-12-07_500_dublin_telegrams/README.md)
