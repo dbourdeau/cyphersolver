@@ -1,10 +1,10 @@
 # Additional 500 cipher entries
 
-The baseline is commit 08a4e1c83113a057b47373f59e6181df3a6d88ae, with 2,399 catalogue entries. This sweep has added 430 open entries, with 70 promotions remaining. The 407 entries from the previous publication checkpoint are all present. The goal count excludes concurrent work in other chats. Baseline #3835 received a verified scope correction and #2430 received a source and repository tag correction. Neither correction affects the addition count.
+The baseline is commit 08a4e1c83113a057b47373f59e6181df3a6d88ae, with 2,399 catalogue entries. This sweep has added 434 open entries, with 66 promotions remaining. The 407 entries from the previous publication checkpoint are all present. The goal count excludes concurrent work in other chats. Baseline #3835 received a verified scope correction and #2430 received a source and repository tag correction. Neither correction affects the addition count.
 
 Searches use archival originals, institutional finding aids and scholarly editions. The WWI cipher website is not a lead source for this sweep. Existing aggregate records, same-message copies and documented readings are checked before admission. Reviewed downloads are deleted, while source links and descriptions remain in the research records.
 
-Eighty-four additions have online ciphertext examined. These comprise 64 manuscript scan cases and 20 published ciphertext transcription cases. The other 346 use the repository?s archive-access exception. Their source descriptions explicitly identify cipher material. Original scans are still needed to establish passage lengths and check annotations or accompanying plaintext.
+Eighty-four additions have online ciphertext examined. These comprise 64 manuscript scan cases and 20 published ciphertext transcription cases. The other 350 use the repository?s archive-access exception. Their source descriptions explicitly identify cipher material. Original scans are still needed to establish passage lengths and check annotations or accompanying plaintext.
 
 The candidates are in adjacent sweep_2026-12-06_500 folders. The catalogue and merge register give their assigned IDs. Held files record uncertain overlaps, possible parallel readings, broad correspondence groups and inaccessible public facsimiles.
 
@@ -120,3 +120,7 @@ Deleted five source previews after direct review (2,983,591 bytes).
 ## Checkpoint 430
 
 Added #4725, the unsigned 15 April 1659 Mordaunt letter with the same open meeting references in two editions. The January pair and the October alias letter stay under review. [Mordaunt letter-book evidence](../sweep_2026-12-07_500_mordaunt_print/README.md)
+
+## Checkpoint 434
+
+Added #4726 through #4729 from Caja 121 in the Casa de Alba archive. The complete Calderon Ortega study ties each exact reference to unread cipher and distinguishes the 25 October dispatch with a matching decipherment. The exact date and attribution of item 51 remain qualified. Three reviewed article previews were deleted (563,408 bytes). [Liria evidence](../sweep_2026-12-07_500_liria_venice/README.md)
