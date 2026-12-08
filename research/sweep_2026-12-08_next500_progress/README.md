@@ -1,6 +1,6 @@
 # Second 500-cipher sweep
 
-The baseline is the published catalogue at commit 29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3 with 2,894 entries. This sweep has promoted 182 distinct open targets, with 318 remaining. Nine have visible online ciphertext and 173 are identified in archive finding aids and require scans. Exact IDs and witness evidence are recorded in the corresponding sweep folders and in the intake register.
+The baseline is the published catalogue at commit 29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3 with 2,894 entries. This sweep has promoted 190 distinct open targets, with 310 remaining. Eleven have visible online ciphertext and 179 are identified in archive finding aids and require scans. Exact IDs and witness evidence are recorded in the corresponding sweep folders and in the intake register.
 
 - #4798-4803 cover four separately dated Alice Kenyon items, a royal French letter, and an original coded Tanganyika telegram. [Discovery evidence](../sweep_2026-12-08_next500_discovery/README.md)
 - #4804-4815 are twelve individually identified Mexican cipher telegrams. Existing #1459 was limited to its already cited exact file, 0209/009. The edit does not add a target. [AGN evidence](../sweep_2026-12-08_next500_agn_dgips/README.md)
@@ -51,3 +51,10 @@ Promoted 13 more Mexican cipher telegram groups (#4940-4952) and two Lithuanian 
 Promoted 25 additional Mexican archival targets (#4955-4979). The finding aid identifies the cipher telegrams, but they require scans. A related published telegram from the Michoacan elections and possible parallel Puig Casauranc correspondence were flagged for collation. Those files and near-identical subjects remain outside the count. The audit confirmed 182 new open entries and verified that all 182 solve pages rendered with the correct titles and canonical links.
 
 [Mexican evidence](../sweep_2026-12-08_next500_agn_dgips6/README.md)
+
+
+## Checkpoint 190
+
+Promoted two scan-backed Wessel papers (#4980-4981), three Portuguese archival targets (#4982-4983 and #4986), two Brazilian targets (#4984-4985) and one cipher-only Polish archive file at Mlawa (#4987). The Polish Wessel follow-up screened 89 images and removed 23 reviewed derivatives. Further cipher copybooks in the Portuguese wartime military archive await checks against decoded or parallel office copies. Digitized Argentine file spot checks produced readable office copies and references without confirmed cipher groups. The audit verified all 190 new entries and their rendered solve pages.
+
+[Wessel scans](../sweep_2026-12-08_next500_wessel/README.md), [Portuguese 1891 and 1918 records](../sweep_2026-12-08_next500_ahm_followup/README.md), [Brazilian evidence](../sweep_2026-12-08_next500_brazil_ihgb_rui/README.md), [Madeira evidence](../sweep_2026-12-08_next500_madeira/README.md) and [Mlawa evidence](../sweep_2026-12-08_next500_mlawa/README.md)
