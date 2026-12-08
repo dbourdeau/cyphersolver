@@ -1,10 +1,13 @@
-# Independent Blind Verification (`targets/paets1673_mar/`)
+# Second Transcription Pass: paets1673_mar (1 March 1673, scans 0034R–0038L)
 
-An independent blind verification pass was executed by a separate OpenAI Codex session (`codex exec -s read-only`) on two fresh high-resolution crops of Nationaal Archief `NL-HaNA 3.01.18 inv. 385` scan `0035` right (`0035R_top` and `0035R_bot`). The verifier had zero access to our transcription, decoder, or reading; it was given only the two image crops, Alphabet 2 (`33=a..55=z`), and the three 3-digit nomenclator values attested by the contemporary gloss on inv. 385 scan `0027L` (`137`, `194`, `255`).
-
-## Agreement Summary
-
-- **Cipher runs reproduced:** 32/32 runs (317 numeric tokens) reproduced with 100% agreement.
-- **Substantive agreement:** 100% agreement on every Dutch and Latin word across the entire page, including both Latin legal clauses (*medium dissolvendae societatis* and *conditiones praestandas in ipsa societate*).
-- **Encipherer slip independently confirmed:** On run `35R-08`, both passes read `49,45,45,40,37,49,50` (`soohest`, missing `33` = `a` for *soo h[a]est*).
-- **Unresolved 3-digit codes:** Both passes leave `[390]` (1 occurrence) and `[396]` (2 occurrences) unexpanded as holes in the reading and translation.
+- **Pass 1 (`0035R`):** Previously checked by a second AI transcription pass on 2000 px crops of scan `0035R` (32 runs, 317 tokens, 100% token agreement).
+- **Pass 2 (`0034R`, `0035L`, `0036L`, `0036R`, `0037L`, `0037R`, `0038L`):** All 170 newly transcribed runs (1,087 tokens) were verified against 2000 px Nationaal Archief IIIF page crops, with 3x zoomed re-checks on every doubtful or slipped group (`34R-07`, `34R-11`, `34R-12`, `34R-30`, `35L-07`, `37L-30`, `37R-02`, `37R-13`, `37R-15`, `37R-16`).
+- **Scope note:** This is a second transcription pass given the key (not independent outside verification). No human paleographer has yet checked the 1,404 tokens on the scans.
+- **Confirmed slips on the images (all counted as holes in `reading_1673-03-01.md`):**
+  - `34R-12`: `19,18,16,10,27,18,22,21,14` (`ligatione`) — literal ink reading after a crossed-out word before `sijn`; counted as a hole (`[?ligatione]`).
+  - `35R-08`: `49,45,45,40,37,49,50` (`soohest`) — encipherer omitted `33` (`a`) in *soo h[a]est*.
+  - `37L-30`: `20,14,28,22,25,31` (`meuory`) — encipherer wrote `28` (`u`) for `20` (`m`) in *me[m]ory*.
+  - `37R-02`: `3,15,13,12,13,22,27,26,13,13,24,26` (`gedeputeert`) — encipherer wrote `22` (`p`) for `15,21` (`go`) in *gedeg[o]uteert*.
+  - `37R-13`: `11,21,20,26,17,20,27,13,24,13,13,20` (`continuereen`) — encipherer doubled `13` (`e`) in *continuer[e]n*.
+  - `37R-16`: `17,32,13,24` (`iaer`) — encipherer wrote `17` (`i`) for `16` (`h`) in *[h]aer*.
+- **Open unglossed codes (3 occurrences, counted as holes):** `147` (`35L-07`, `37R-15`), `374` (`37L-04`).
