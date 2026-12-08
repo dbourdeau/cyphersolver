@@ -157,7 +157,12 @@ def read_bar(folder):
     frac = out.get('fraction_coherent', out.get('fraction_read'))
     why = []
     if not isinstance(frac, (int, float)): why.append('no numeric fraction_read')
-    elif frac < READ_BAR: why.append(f'{frac:.2f} < {READ_BAR} of text reads')
+    elif frac < READ_BAR:
+        # a target whose every text is "read" under the short-text floor (README Conventions, 19 Nov 2026) meets the bar
+        import _texts
+        ts = out.get('texts') or []
+        if not (ts and all((t.get('state') or 'read') == 'read' and _texts.floor_problem(t) is None for t in ts)):
+            why.append(f'{frac:.2f} < {READ_BAR} of text reads')
     if any((g.get('blocker') == 'not-attempted') for g in out.get('gaps') or []): why.append('a gap is not-attempted')
     docs_open = [d.get('id') for d in prof.get('documents') or [] if d.get('read') in ('read in part', 'not read')]
     if docs_open: why.append('documents not read in full: ' + ', '.join(map(str, docs_open[:4])))
