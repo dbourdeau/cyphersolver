@@ -135,6 +135,12 @@
    "kind": "verification",
    "what": "Project check (issue #1316, recorded in NOTES): decode.py applies key.tsv to transcription.tsv and reproduces all 46 lines of the contributor's reading (422 signs, 66 words); the images were not reachable, so no sign was compared with the manuscript and the contributor's control and agreement figures were not re-run.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "Contributor's follow-up on issue #1316 (Harumi-Matsuba, 8 Dec 2026), filed by the project: the 65 openings without known cipher re-surveyed at about 1,050 px per page (half of full size; threshold tested on the known short words of f. 14r), 128 pages, upside-down text of ff. 74r-81r turned: no further cipher word; f. 48r line 1 end read at full size as W + E I N = WEIN, at the outer edge, not lost in the gutter (one reader, not counted); f. 17v smudged word no clearer at full size, sequence fits COLOFON... (guess); of the 11 uncertain signs, L29 first sign looks like P, fifth undecided, L33 unchanged. Not checked by the project (Trinity IIIF host unreachable). Counts unchanged: 46 lines, 66 words, 422 signs.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -164,19 +170,24 @@
   ],
   "gaps": [
    {
-    "item": "f. 17v right column, one smudged word, and three signs lost in the gutter of f. 48r (after a plain W)",
+    "item": "f. 17v right column, one smudged word after \"Rus von ...\"",
     "blocker": "illegible",
-    "detail": "the contributor could not read them (contributor_open.md); not seen by the project"
+    "detail": "the contributor re-read it on the full-size image (issue #1316, 8 Dec 2026): \"⊐ ? 7 □ ? □ π\" plus one sign beyond the column rule, the second and fifth signs under the smudge; COLOFON... likely (COLOFONIUM, L23, same page) but a guess; not seen by the project"
    },
    {
-    "item": "a full-resolution survey of the 65 openings viewed at about 530 px per page for further cipher words",
+    "item": "a full-size survey of the 65 openings without known cipher for further cipher words",
     "blocker": "not-attempted",
-    "detail": "a short cipher word inside running cursive text may have been missed; the contributor did not do it and the project cannot reach the Trinity IIIF server"
+    "detail": "the contributor re-surveyed all 65 openings (128 pages) at 2,100 px across, about 1,050 px per page (half of full size; FEIN, DAS, TURBIT clearly legible at that size in a test on f. 14r), and found no further cipher word (issue #1316, 8 Dec 2026); a pass at full size is still not done, and the Trinity IIIF server is not reachable from the project environment"
    },
    {
     "item": "a human check of the transcription against the images, and eleven conjectural or uncertain signs (E in FEIN, I in LAUDINA, two signs of PITAT, six of the heading on f. 36r, the plain s of FISATIO)",
     "blocker": "not-attempted",
-    "detail": "no human has compared the transcription with the manuscript; the contributor's readers are AI models"
+    "detail": "no human has compared the transcription with the manuscript; the contributor's readers are AI models; on 8 Dec 2026 the contributor re-looked at the uncertain signs on the line images: the first sign of L29 looks like P, the fifth cannot be decided; nothing changed for L33"
+   },
+   {
+    "item": "f. 48r, end of line 1: plain W and three cipher signs z, i, π (E, I, N), WEIN",
+    "blocker": "not-attempted",
+    "detail": "read by the contributor alone on the full-size image (8 Dec 2026): the word is at the outer edge, not in the gutter, nothing lost; no second reading, not added to the counts (46 lines, 66 words, 422 signs); the project cannot reach the images to give the second reading"
    }
   ],
   "notes": "Key, transcription and reading by Harumi-Matsuba with Claude agents; independent transcriptions by two model families. The project checked the files against each other, not the images. Classed read in part because the survey of the other openings was low resolution and no human has checked the transcription; of the 422 signs found, 411 (97.4%) stand in words that make sense.",
