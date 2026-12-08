@@ -136,6 +136,7 @@ def sync(pages=None):
     drawn = {l['slug'] for l in hand}; gen = []; used = set()
     for f, p in profiles():
         slug = f.parent.name
+        if slug not in pages: slug = slug.replace('_', '-')   # page slugs use '-' where folders use '_' (paets1673_feb)
         if slug not in pages or slug in drawn: continue
         for d in p.get('documents') or []:
             a, b = ends_of(d, names); y = year_of(d)
