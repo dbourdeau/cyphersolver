@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "huangxing",
-  "title": "Huang Xing's three-kana telegrams, May 1916: the two telegrams of 20 May to Huang Xing (JACAR B03050089100, copy in B03050731100) and his reply of 25 May (B03050731500)",
+  "title": "Huang Xing's three-kana telegrams, May 1916: the two telegrams of 20 May to Huang Xing (JACAR B03050089100, copy in B03050731100) and his reply of 25 May (B03050731500); and Wang Kan's telegram of 23 May 1916 (B03050731200)",
   "documents": [
     {
       "id": "reply",
@@ -89,6 +89,37 @@
         "image_quality": "fair",
         "notes": "73 groups read as written, 43 after a spelling correction (no outside control except five spellings found as corrected in the second copy), 4 inferred from context, 1 end mark (owari)."
       }
+    },
+    {
+      "id": "wangkan-0523",
+      "read": "read",
+      "shelfmark": "JACAR B03050731200 (Gaimusho, reel 1-0955), view 30; covering minute on view 29",
+      "date": "23 May 1916",
+      "year": 1916,
+      "country": "China",
+      "route": "Japan -> Zhaoqing, relayed by the Japanese Foreign Ministry",
+      "language": "Chinese (classical telegraphic)",
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No clear copy of the Chinese text is known to this project. The covering minute on view 29 gives a Japanese summary (reported to this project, not transcribed here).",
+        "partial": false
+      },
+      "length": {
+        "tokens": 53,
+        "distinct": 44,
+        "unit": "code groups",
+        "measured": true,
+        "file": "wangkan0523/wangkan_out.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Romanised kana read from view 30 on 8 Dec 2026, blind, before the decoding; a second independent transcription agrees on all 33 typed groups.",
+        "image_quality": "fair",
+        "notes": "Unit: kana triples (159 kana in 33 typed groups). 'yi' read as i and the circle before the inserted row read as o: conventions chosen after a failed pre-registered test."
+      }
     }
   ],
   "system": {
@@ -130,7 +161,9 @@
     {"date": "2026-10-21", "kind": "verification", "technique": ["key matching", "plaintext matching"], "what": "Project: all 219 coded groups of the contributor's final table decode under threekana.py and tw.csv to the contributor's character (219/219); telegram 1 against the print as transcribed by saberwatchmanga: 101 identical of 107 plus 刪/删 a variant form, so 102/107. The 86 spelling corrections themselves were not re-derived.", "result": "worked"},
     {"date": "2026-10-21", "kind": "verification", "what": "Project: B03050731100 fetched; images 24-26 are consul Ota's telegram no. 42 (Zhaoqing, 21 May 1916) forwarding the romaji stream at Cen Chunxuan's request, beginning sokahokaet arakotsuka atauichire as in B03050089100.", "result": "worked"},
     {"date": "2026-10-22", "kind": "verification", "what": "Full texts listed in outcome.texts (George Lasry's request of 22 Oct 2026): reply_groups.txt / reply_out.txt for the 25 May reply; stream_t1/t2_groups.txt, the contributed sankana/ romaji and groups.csv, and stream_out.txt (threekana.py stream) for the two 20 May telegrams.", "result": "worked"},
-    {"date": "2026-10-23", "kind": "reading", "what": "Verification 4: wrote punctuated readings and English for the reply and the two 20 May telegrams (texts/<doc>_reading.md, _en.md) from reply_out.txt, stream_out.txt and sankana/groups.csv; inferred groups of telegram 2 as [?x], telegram 1's five print-filled groups named. b21 explicit-hole rule: 6/6, 7/7, 11/12 sentences clean; judged as a reader, all three hold.", "result": "worked"}
+    {"date": "2026-10-23", "kind": "reading", "what": "Verification 4: wrote punctuated readings and English for the reply and the two 20 May telegrams (texts/<doc>_reading.md, _en.md) from reply_out.txt, stream_out.txt and sankana/groups.csv; inferred groups of telegram 2 as [?x], telegram 1's five print-filled groups named. b21 explicit-hole rule: 6/6, 7/7, 11/12 sentences clean; judged as a reader, all three hold.", "result": "worked"},
+    {"date": "2026-12-08", "kind": "verification", "technique": ["key matching"], "what": "Wang Kan's telegram (B03050731200 view 30): pre-registered, timestamped test of the three-kana formula on a blind transcription. Failed by its bar (0 of 4 expected terms; 31 of 55 triples with a character): the bar expected full names and the decoder had no rule for 'yi'. Verdict kept.", "result": "failed"},
+    {"date": "2026-12-08", "kind": "reading", "what": "Same telegram read afterwards with 'yi' = i and the circle before the inserted row = o: 53 of 53 triples have a character and the text reads (texts/wangkan-0523_reading.md), one conjecture ([?併]). A second independent transcription agrees on all 33 typed groups.", "result": "worked"}
   ],
   "outcome": {
     "class": "read",
@@ -138,26 +171,28 @@
     "method": "read with known key",
     "method_basis": "Tomokiyo's three-kana formula (Sept 2026), identified on this correspondence, decodes the reply from this project's own transcription with one correction, and the two 20 May telegrams as contributed by Harumi-Matsuba.",
     "contribution": ["transcription", "sender or date identified", "catalogue correction"],
-    "fraction_read": 0.9673,
+    "fraction_read": 0.9695,
     "fraction_read_method": "measured",
-    "fraction_read_source": "reply_out.txt and sankana/groups.csv, unit kana triples: 46 + 103 + 117 = 266 of 275 groups decoded from the cipher (as written or after a spelling correction, end mark included); the 5 groups filled from the print and the 4 inferred counted as unread.",
-    "fraction_coherent": 0.9673,
-    "grades": {"H": 179, "C": 0, "M": 87, "I": 4},
+    "fraction_read_source": "reply_out.txt and sankana/groups.csv, unit kana triples: 46 + 103 + 117 = 266 of 275 groups decoded from the cipher (as written or after a spelling correction, end mark included); the 5 groups filled from the print and the 4 inferred counted as unread. Wang Kan's telegram of 23 May (added 8 Dec 2026): 52 of 53 groups decoded from the cipher (44 as written, 8 under the 'yi' and circle conventions), 1 conjecture counted as unread; total 318 of 328.",
+    "fraction_coherent": 0.9695,
+    "grades": {"H": 223, "C": 0, "M": 95, "I": 5},
     "codes_open": {"open": 0, "total": 0, "tokens_open": 0},
     "verification": ["contemporary decipherment", "independent clear copy", "key confirms", "historical consistency", "independent verification"],
     "validation": {"date": "2026-10-21", "verdict": "not applicable", "notes": "Key not recovered here (Tomokiyo's formula applied); Chinese plaintext, no letter model in lang/."},
     "gaps": [
       {"item": "telegram 1, groups 48, 49, 50, 52, 58", "blocker": "illegible", "detail": "Garbled in transmission (out-of-rule or transposed kana in both copies); filled from the 1916 print."},
-      {"item": "telegram 2, groups 164, 211, 223, 225 (贑, 出, 楷, 泰)", "blocker": "illegible", "detail": "Garbled groups (6381 has no character, out-of-rule or one kana off); inferred from context and the reply's addressees, grade I."}
+      {"item": "telegram 2, groups 164, 211, 223, 225 (贑, 出, 楷, 泰)", "blocker": "illegible", "detail": "Garbled groups (6381 has no character, out-of-rule or one kana off); inferred from context and the reply's addressees, grade I."},
+      {"item": "Wang Kan's telegram, group 29 (佛 as typed, [?併])", "blocker": "illegible", "detail": "The group as typed gives 佛肩, which makes no sense; 併 is one letter off. Conjecture, grade I."}
     ],
-    "notes": "Grades: H = read by the formula as written (reply 45, telegram 1 60, telegram 2 73, plus the end mark); M = read after a spelling correction (reply 1, telegram 1 43, telegram 2 43). 86 of 229 groups of the 20 May stream needed a spelling correction: in telegram 1 the print was in view, in telegram 2 there is no outside check beyond five spellings confirmed by the second copy. AI transcriptions only; no human check. Outside the LLM paper's scope (Chinese, not European classical).",
+    "notes": "Grades: H = read by the formula as written (reply 45, telegram 1 60, telegram 2 73, plus the end mark); M = read after a spelling correction (reply 1, telegram 1 43, telegram 2 43). 86 of 229 groups of the 20 May stream needed a spelling correction: in telegram 1 the print was in view, in telegram 2 there is no outside check beyond five spellings confirmed by the second copy. AI transcriptions only; no human check. Outside the LLM paper's scope (Chinese, not European classical). Wang Kan's telegram: its pre-registered test failed by a badly designed bar (expected full names; no rule for 'yi'); read afterwards, see NOTES.",
     "provenance": "mixed",
     "credits": [
       {"who": "tomokiyo", "role": "key or decipherment used", "note": "Three-kana formula (telegraph code -> three kana) and the O HI -> CHI correction; published the 1916 worksheet readings of the 20 May stream", "date": "2026-09-23", "source": "https://cryptiana.web.fc2.com/code/chinesecrypto_e2.htm", "published": true},
       {"who": "harumi-matsuba", "role": "solution", "note": "Both 20 May 1916 telegrams read with the formula (229 groups, 86 spelling-corrected, 4 inferred), the second copy in B03050731100, the reply's addressees 詔 鬯 and 正寄函 from the cipher, the six senders identified", "date": "2026-10-20", "source": "https://github.com/dbourdeau/cyphersolver/issues/48; https://github.com/Harumi-Matsuba/sankana-public", "published": true},
       {"who": "harumi-matsuba", "role": "key corrected", "note": "Showed that this project's cursive transcription of the reply (誥/蕘 邕, 正發書, 章行嚴) disagrees with the cipher", "date": "2026-10-20", "source": "https://github.com/dbourdeau/cyphersolver/issues/48", "published": true},
       {"who": "saberwatchmanga", "role": "identification", "note": "Found the 1916 print of telegram 1 (護國軍紀事 no. 5) and transcribed it; audit of the stream", "date": "2026-10-10", "source": "https://github.com/saberwatchmanga/sun-circle-cipher-1916", "published": true},
-      {"who": "contemporary", "role": "key or decipherment used", "note": "The Japanese Foreign Ministry's 1916 decode of the reply (frame 0247)", "date": "1916-05", "source": "JACAR B03050731500 frames 0247-0248", "published": false}
+      {"who": "contemporary", "role": "key or decipherment used", "note": "The Japanese Foreign Ministry's 1916 decode of the reply (frame 0247)", "date": "1916-05", "source": "JACAR B03050731500 frames 0247-0248", "published": false},
+      {"who": "dudout", "role": "transcription", "note": "Wang Kan's telegram of 23 May 1916 (B03050731200 view 30): two independent transcriptions, pre-registered test (failed) and reading made afterwards, by Claude agents (Fable 5.2) run by Brice Dudout. Not checked by a person.", "date": "2026-12-08"}
     ],
     "texts": [
       {
@@ -222,6 +257,29 @@
         },
         "reading": "texts/t2-0520_reading.md",
         "translation": "texts/t2-0520_en.md",
+        "language": "zh",
+        "state": "read"
+      },
+      {
+        "doc": "wangkan-0523",
+        "label": "Wang Kan to Li Liejun and Lin Hu, 23 May 1916 (B03050731200 view 30)",
+        "transcription": [
+          "wangkan0523/wangkan_groups.txt",
+          "wangkan0523/validation/TRANSCRIPTION-frozen-L731200-v30.txt",
+          "wangkan0523/validation/TRANSCRIPTION-second-independent.txt"
+        ],
+        "decryption": "wangkan0523/wangkan_out.txt",
+        "summary": "Wang Kan asks that Li Liejun and Lin Hu be told that men of Jiangxi feign independence while bringing in Zhang's army, and urges the two to advance quickly by separate routes on Pingxiang; Jiangxi cannot be set in order without them.",
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude Fable 5.2 (AI agent), author's preliminary review, to be replaced by the maintainer's",
+          "date": "2026-12-08",
+          "reader_kind": "model",
+          "independent": false,
+          "note": "Preliminary, by the model that made the reading. texts/wangkan-0523_reading.md: 5 sentences, 53 characters, one conjecture marked [?併]; read as sentences against wangkan-0523_en.md, all hold. The pre-registered test failed by its bar and the reading depends on two conventions chosen afterwards (8 characters), hence B. Not independent."
+        },
+        "reading": "texts/wangkan-0523_reading.md",
+        "translation": "texts/wangkan-0523_en.md",
         "language": "zh",
         "state": "read"
       }
