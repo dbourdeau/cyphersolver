@@ -51,6 +51,7 @@ Written as the Allies prepared for the Peace of Nijmegen congress (and just days
 - [x] known-keys: applied Paets's Alphabets A (`6`), B (`3`), and C (`5`) from the 1673–1675 series.
 - [x] print: no published edition or decipherment found.
 - [ ] key-rebuild: check 1674–1675 glossed Paets letters in `inv. 385` (scans `0061–0176`) or Fagel cipher inventories (`1.10.29` / `3.01.18`) for codes `158` and `388`.
+- [ ] retry: not done (waits on the key-rebuild step)
 - [ ] human-check: have a human paleographer spot-check the 459 transcribed tokens on `0173L–0174R`.
 
 ## Maintainer review (8 Dec 2026)
