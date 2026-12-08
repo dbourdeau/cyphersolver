@@ -14,6 +14,14 @@
    ],
    "rows": [
     {
+     "target": "**Johann Jakob Kurtz von Senftenau (Buda) → Count Michael Adolf von Althan**, three cipher passages in a German letter, HHStA Wien, Staatenabteilungen, Türkei I, Kt. 109, Kv. 3, fol. 64r–65v (Hungaricana regest 59173; QhoD o:kuse.l.hbg.16241008a); part of catalogue item 1227, class A",
+     "date": "8 Oct 1624",
+     "landed": "8 Dec 2026",
+     "extent": "complete",
+     "result": "**Key recovered from the ciphertext alone; 184 of 189 cipher words read (0.974).** A simple substitution of 25 signs (digits and drawn shapes) on 1,035 signs, not Kurtz's homophonic main cipher, solved by simulated annealing against a character model of the clear text of the Kurtz edition; the same key returns with the same-day letter to the Emperor removed from the model, and three re-enciphered control letters were recovered. The Turks hold Kurtz at Buda \"as a pledge and hostage\"; the commissioners' resolve has \"made the vizier rather perplexed\"; he has secret means to pay part of the damage claims but advises against it. Open: a word sign read as ihr May. (twice) and three writer's slips. Two blind AI transcriptions, solver, controls and reading by Andreas Jäger with Claude (issue #1498); replay 1,031 of 1,033 signs; no person checked the images.",
+     "where": "[`targets/kurtzalthan1624/`](targets/kurtzalthan1624/) · [write-up](https://cyphersolver.com/kurtzalthan1624.html)"
+    },
+    {
      "target": "**Wolff Rauchhaupt → an Elector of Saxony** (August, per the contributor), an anonymous, undated leaf of Pigpen signs, Hauptstaatsarchiv Dresden, 10024 Geheimer Rat, Loc. 8485/4 fol. 61r (catalogue 4590, removed; a single leaf; contributed by minimumnz, PR #1492)",
      "date": "c. 1580 (undated; the contributor's estimate)",
      "landed": "8 Dec 2026",
@@ -1563,6 +1571,14 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "**Milanese instruction in cipher on Modena and Reggio (\"H. Moronus\")**, 22 March [1514?], HHStA Wien, RK Maximiliana 42-1-9-3, fol. 452r, with the clear-text slip 42-1-9-2, fol. 451; catalogue item 496, class B",
+     "date": "22 Mar [1514?]",
+     "landed": "8 Dec 2026",
+     "extent": "complete",
+     "result": "**Key recovered from the torn clear-text slip filed with the cipher; 123 of 127 cipher words read (0.969).** One page in Italian: 73 invented letter signs for 19 letters, 6 group signs, 27 Latin cover words, 5 nulls. The slip (identified as the clear text by Malcolm McBratney, PR #1178) is probably the draft, not a decipherment of the time; the key restores ten words lost at its torn edge. An envoy is to recommend his master to the Pope, said to be trading Parma and Piacenza to the Emperor for Modena and Reggio, and to offer money. Open: the cover word Cesar, a word lost on both texts, a half-lost cover word, one single-use sign. Transcription, key and reading by Andreas Jäger with Claude (issue #1497); the replay gives 386 of 387 signs; no person has checked the signs against the image. The attribution to Massimiliano Sforza and Girolamo Morone and the year are his inference.",
+     "where": "[`targets/moronus1514/`](targets/moronus1514/) · [write-up](https://cyphersolver.com/moronus1514.html)"
+    },
     {
      "target": "**Adriaan Paets (Madrid) → Gaspar Fagel**, 1–2 Feb 1673, Nationaal Archief 3.01.18 inv. 385, scans 0027R–0031R (unglossed duplicate; glossed original on 0021R–0027L); catalogue item 4332, class B",
      "date": "1–2 Feb 1673",
