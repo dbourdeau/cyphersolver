@@ -1,0 +1,69 @@
+# paets1675_jun: Adriaan Paets to Grand Pensionary Gaspar Fagel, Madrid, 20 June [docketed 20 July] 1675 (catalogue 4341)
+
+Status: in progress. Read in part, **89 of 93 cipher words (`0.9570`)** across all four unglossed pages (`0173L–0174R`) decoded via Paets's stateful 3-alphabet numeric key (`key.tsv`, indicators `6/3/5` switching Alphabets A/B/C) plus 3 contemporarily glossed 3-digit nomenclator codes (`397` from `0172R`; `142` and `371` from 1673 sibling letters in `inv. 385`). Four holes remain: 2 unglossed 3-digit nomenclator codes (`[388]`, `[158]`, 1 occurrence each) and 2 single-letter encipherer slips (`verceerd[e]`, `at[t]entie`). Zero untranscribed unglossed pages remain.
+
+## Document & Provenance
+
+- **Sender:** Adriaan Paets (Dutch extraordinary ambassador in Madrid)
+- **Recipient:** Grand Pensionary Gaspar Fagel (The Hague)
+- **Date & Place:** Madrid, 20 June 1675 (signed `Madrid den 20 Junij 1675`, `A. Paets` on scan `0174R`; docketed `20 Julij 1675` on scan `0172L`)
+- **Archive:** Nationaal Archief (The Hague), *Raadpensionaris Fagel*, `NL-HaNA 3.01.18 inv. 385`, scans `0172–0174`
+- **Image conditions of use:** Nationaal Archief digitized archival scans are released under CC0 1.0 (Public Domain), allowing unrestricted reuse and automated analysis. No archive images are committed; linked only:
+  - Scan `0172`: <https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/%40385/file/NL-HaNA_3.01.18_385_0172> (`0172L` = docket, no cipher; `0172R` = opening page, carries a contemporary interlinear decipherment attesting `397 = vrede` and Indicator `6 = Alphabet A`)
+  - Scan `0173`: <https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/%40385/file/NL-HaNA_3.01.18_385_0173> (`0173L–0173R`, 100% unglossed, fully transcribed here)
+  - Scan `0174`: <https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/%40385/file/NL-HaNA_3.01.18_385_0174> (`0174L–0174R`, 100% unglossed, fully transcribed here; lower half of `0174L` and closing of `0174R` are clear text with no cipher)
+- **Prior-print check:** Web searches returned no published edition or deciphered transcript of this despatch.
+
+## Cipher System & Key Recovery
+
+- **System:** Monoalphabetic by section (no homophones) plus 3-digit nomenclator. Single-digit indicators switch the active 23-letter table:
+  - `6` → Alphabet A (`10=a..32=z` forward)
+  - `3` → Alphabet B (`32=a, 10=b..31=z` shifted)
+  - `5` → Alphabet C (`33=a..55=z` forward)
+  - Letter entries in `key.tsv` not attested in `transcription_1675-06-20.txt` are marked `unverified`.
+- **Sibling contemporary glosses:** `397` (*vrede*) is glossed on `0172R` (and `0054L`); `142` (*den Connestable van Castilien*) is glossed on `0017L`, `0044L`, `0045L`; `371` (*den Ambassadeur*) is glossed on `0019L`, `0023R`, `0024R`, `0025L`.
+- **Cipher markup (`cipher_markup`):** In `reading_1675-06-20.md`, cipher words are enclosed in `*italics*` (with resolved nomenclator codes in `*{braces}*`, each counted as 1 cipher word) and clear text is unmarked, so `cipher_words = 93`, `holes = 4`, and `read_share = 0.9570` are measured strictly over cipher words.
+
+## Historical Significance
+
+Written as the Allies prepared for the Peace of Nijmegen congress (and just days before Paets's departure from Madrid), this despatch captures Spanish court paranoia, subsidy foot-dragging, and the diplomatic deadlock over Papal mediation:
+1. **Spanish paranoia over peace terms (`0173L–0173R`):** Paets complains that after plain talks with the Constable of Castile he is met with *verceerde propoosten* ("perverse replies") and *cleyne attentie* ("scant attention"), quoting Virgil's *Omnia tuta timent isti homines* and calling the Spanish ministers *uytmaetende ombrageus* ("exceedingly suspicious"). Another court figure (`[158]`) privately tells Paets that *"one must drag these people into their own welfare."*
+2. **Danish naval subsidies (`0174L`):** Reporting Council of State foot-dragging over subsidies for the Danish naval preparations, Paets notes they will eventually agree *"slowly, just as at the outset they were dragged into most of the subsidies obtorto collo."*
+3. **Papal mediation & Nijmegen deadlock (`0174L–0174R`):** Because the Pope refused to send nuncios to Protestant Nijmegen, Paets warns that Papal mediation will delay the congress unless a Roman Catholic town in neighbouring Spanish Gelderland is designated for the Papal ministers—*"whose mediation they here will not let go for any reason in the world."*
+
+## Transcription doubts
+
+- 14 for 13 (L07, `27,13,24,11,13,13,24,12,14`) - read: `uerceerdf` for *verceerd[e]*; checked: image, decode, transcription; encipherer wrote `14` (`f`) for `13` (`e`); counted as a hole.
+- 20 for 26 (L08, `32,26,20,13,20,26,17,13`) - read: `atnentie` for *at[t]entie*; checked: image, decode, transcription; encipherer wrote `20` (`n`) for `26` (`t`); counted as a hole.
+- 388 or 380 (R06, `aen den 371 uan ...`) - read: `388`; checked: image, transcription; closely run strokes, unglossed code either way; counted as a hole.
+- 158 or 150 (R08, `Den ...`) - read: `158`; checked: image, transcription; unglossed code either way; counted as a hole.
+- doubled article (R06, `371`) - read: `aen den {den Ambassadeur} van [388]`; checked: decode, transcription; the gloss carries its own article, so `den` is redundant; counted as read, value unaffected.
+
+## Remaining gaps
+
+- key-rebuild not done: glossed 1674-1675 Paets letters in `inv. 385` (scans `0061-0176`) not opened for codes `158` and `388` - blocker: not-attempted; an untried step, so the read bar is not met.
+- 2 unglossed 3-digit nomenclator codes, 2 occurrences (`388` at `R06`, `158` at `R08`) - blocker: open-codes; not attested in the inspected 1673 glossed sibling letters (`0001–0060`) of `inv. 385`; probable values stay holes.
+
+## Escalation
+
+- [x] siblings: inspected scans `0001–0060` of `NL-HaNA 3.01.18 inv. 385`, attesting `142`, `371`, and `397`.
+- [x] clear-pages: accounted for every scan (`0172L` docket, `0172R` contemporarily glossed, `0173L–0174R` 100% transcribed).
+- [x] known-keys: applied Paets's Alphabets A (`6`), B (`3`), and C (`5`) from the 1673–1675 series.
+- [x] print: no published edition or decipherment found.
+- [ ] key-rebuild: check 1674–1675 glossed Paets letters in `inv. 385` (scans `0061–0176`) or Fagel cipher inventories (`1.10.29` / `3.01.18`) for codes `158` and `388`.
+- [ ] retry: not done (waits on the key-rebuild step)
+- [ ] human-check: have a human paleographer spot-check the 459 transcribed tokens on `0173L–0174R`.
+
+## Maintainer review (8 Dec 2026)
+
+- Counts rechecked from the files: 459 code groups (47 distinct) in 24 runs; 94 word groups of which one is split over the page turn (gene|gentheyd), so 93 cipher words, 4 holes, 89 of 93 = 0.957.
+- Class: read in part, not read. The share is over 95%, but the read bar also needs no gap untried: the key-rebuild step (glossed 1674-1675 letters, scans 0061-0176, for 158 and 388) is not done, and no human has checked the transcription. When that step is done, the class can be raised to read, with 158 and 388 recorded as open-codes.
+- Key: Alphabets A, B and C are the same tables as in the sibling folders and the feb letter (C = the 1673 Alphabet 2). Indicator 6 = A and 397 = vrede come from the interlinear decipherment on page 0172R of this same letter (an outside key for that part); the rest is applied unchanged.
+- Nomenclator glosses: 142 and 371 are claimed from glossed 1673 letters of inv. 385 (0017, 0044, 0045; 0019, 0023, 0024, 0025) that the siblings did not open. The maintainer could not open the scans (archive blocked from this checkout), so the values are taken from the contributor and not checked here. 371 = Ambassadeur agrees with the context proposal in the paets1673_feb folder (VERIFY.md), so it was not fitted to this letter. 388 and 158 were not guessed and stay holes.
+- Doubt added: R06 reads `aen den {den Ambassadeur} van [388]`: the gloss carries its article, so `den` is doubled in the reading; the value is unaffected.
+- Verification: a second transcription by a separate AI session run by the contributor, with the key supplied; it checks the transcription, not the key.
+- Held: not written up (status in progress).
+
+## Contributor
+
+Transcribed, decoded, and prepared by **minimumnz** (<https://github.com/minimumnz>).

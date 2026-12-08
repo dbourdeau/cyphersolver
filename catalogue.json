@@ -22995,76 +22995,6 @@
    "repository": "nsa"
   },
   {
-   "id": 793,
-   "counted": true,
-   "year": 1858,
-   "date": "21 Jul 1858",
-   "title": "Unsigned cipher letter from Great Salt Lake City during the Utah War",
-   "correspondents": "unknown → unknown",
-   "place": "Great Salt Lake City, Utah Territory",
-   "language": "English (probably)",
-   "region": "Americas",
-   "period": "1801-1900",
-   "shelfmark": "Beinecke, Yale Collection of Western Americana, WA MSS S-4203 Un21",
-   "folio_note": "1 item, two pages entirely in a letter cipher (Schmeh: first line ABCDLMNMOPSTVWXYG)",
-   "cls": "C",
-   "status": "Catalogued \"Undecoded cipher letter\"; summary: may relate to the Utah Expedition. Not on DECODE, not in repo. Not in Yale Digital Collections, but Klaus Schmeh posted images (Dec 2020, from Ken Alford, BYU).",
-   "why": "A ciphered letter written from Salt Lake City weeks after the army entered it (Utah War, 1857-58); the writer could be a Mormon leader, an army officer or a federal official.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "verify": "Transcribe from the images in Schmeh's post (scienceblogs.de, 11 Dec 2020); request Beinecke scans; test letter substitution and Deseret-alphabet hypotheses.",
-   "links": [
-    {
-     "label": "Quicksearch record",
-     "href": "https://search.library.yale.edu/catalog/99155432663408651"
-    },
-    {
-     "label": "Schmeh blog, 11 Dec 2020",
-     "href": "https://scienceblogs.de/klausis-krypto-kolumne/2020/12/11/can-you-decipher-an-encrypted-letter-from-the-utah-war/"
-    }
-   ],
-   "source": "Beinecke sweep",
-   "prior_art": "open (checked 28 Oct 2026: Schmeh blog 2020 says unsolved, no solution in comments to 2022; repo, DECODE)",
-   "seen": "catalogue",
-   "score_note": "Scored from the archive description during the Oct 2026 Beinecke sweep (research/us_beinecke_folger/); not viewed",
-   "ark": "",
-   "scored": "sweep",
-   "frame_check": {
-    "result": "confirmed",
-    "href": "https://scienceblogs.de/klausis-krypto-kolumne/files/2020/12/Utah-Cryptogram-1.png",
-    "frame": "pages 1 and 2 as reproduced on Schmeh's blog (Utah-Cryptogram-1.png, -2.png)",
-    "saw": "Page 1 headed 'Great Salt Lake City, July 21st 1858', about 22 lines entirely in lowercase letters (starting a b c d l m m n m o p s t v w x y g ...), cursive, no word division, runs of repeated letters (g, a, l, m, n, o, p, q, y). Page 2 similar, about 14 lines visible.",
-    "note": "These are Alford's copies on a blog; the Beinecke original (Western Americana WA MSS S-4203 Un21) is not online.",
-    "date": "2026-10-30",
-    "by": "claude frame check 02"
-   },
-   "status_append": "2 Nov 2026 vetting: Schmeh's copy viewed; alphabet-run structure noted; Kane/Patterson keyed-table cipher is the first system to test.",
-   "vetting": {
-    "date": "2026-11-02",
-    "by": "claude vetting batch L06",
-    "seen": {
-     "kind": "facsimile",
-     "where": "https://scienceblogs.de/klausis-krypto-kolumne/files/2020/12/Utah-Cryptogram-1.png (Klaus Schmeh's blog, copy from Ken Alford; downloaded and viewed 2 Nov 2026); the Beinecke original is not online",
-     "extent": "Page 1: headed 'Great Salt Lake City July 21th 1858', 22 lines of continuous lowercase cursive letters; page 2 similar (about 14 lines).",
-     "cipher": "Letter cipher with no word division; the lines are full of alphabet runs ('abcdlmmnopstvwxyggrs', 'lmnopgrstuvwxyggrs', 'ghijklmnopggk') interleaved with irregular text, so a large share of the letters look like fillers or a keyed table. No plaintext, key or decipherment on the leaf."
-    },
-    "prior_art": {
-     "decode": "Not on DECODE (known.py 'Utah', 'Salt Lake' give only this row and research/us_beinecke_folger).",
-     "tomokiyo": "No cryptiana page on a Utah War cipher letter found.",
-     "lasry": "No Lasry entry.",
-     "edition": "Schmeh's blog (11 Dec 2020) says the letter is undecoded; searches (Utah War cipher letter 21 July 1858; Utah Expedition undecoded cipher letter Yale) found no solution or edition; the Beinecke catalogue says 'Undecoded cipher letter'.",
-     "literature": "Mormon cipher history (nothingwavering.org 'Codes and ciphers in Mormon history', parts 2-3) describes Larrabee, Patterson and Kane's 1858 Bible-keyed cipher (a keyword Vigenere-type table built from line initials of Genesis); no source ties the 21 July 1858 letter to it."
-    },
-    "key_check": "Candidate not tested: Kane/Larrabee/Patterson-style keyed table cipher (keyword from first letters of lines of a Genesis chapter, per the Mormon-history source). The alphabet runs in the text do not look like a plain Vigenere output, and no keyword is known, so I do not claim it is ruled out.",
-    "duplicates": "known.py 'Utah', 'Salt Lake', 'S-4203': only this entry and the Beinecke sweep files; the Yale 4 Feb 1858 Kane cipher (with a translation not in Kane's hand) is a different item.",
-    "verdict": "open"
-   },
-   "access": "online",
-   "access_note": "online (set 4 Nov 2026 from vetting.seen, facsimile: https://scienceblogs.de/klausis-krypto-kolumne/files/2020/12/Utah-Cryptogram-1.png (Klaus Schmeh's blog, copy)",
-   "repository": "beinecke"
-  },
-  {
    "id": 794,
    "counted": true,
    "year": 1781,
@@ -85488,13 +85418,17 @@
    "shelfmark": "OeNB, Papyrussammlung, P.Vindob. A. P. 11016 (digital object data.onb.ac.at/dtl/4865249)",
    "folio_note": "2 fragments, 30.7 x 8.3 cm and 7.3 x 8.7 cm, papyrus, written on both sides. Record title 'Brief in Geheimschrift, ein zweiter Brief und Vertrag, unpubliziert'; keywords Brief, Geheimschrift, Vertrag, Beglaubigung, Iqrar, Unterschrift. 'Digitalisierung und online Beschreibung: Mellon-Projekt (U. Bsees 2015, A. Kaplony 2016)'. Literature: Karabacek, Papyrus Erzherzog Rainer. Fuehrer durch die Ausstellung, Wien 1894, p. 226 no. 8 ('Brief in Geheimschrift')",
    "cls": "A",
-   "status": "Seen 15 Nov 2026: the recto opens with 11 lines in a secret script (about 8-12 signs a line, read right to left; Greek/Coptic-like letters, circles, Arabic letter forms, colon-like dividers), followed by an ordinary Arabic letter of about 20 lines naming Ihnas; the verso is an Iqrar (legal declaration) of one Shenute with witness signatures. ONB description: \"Brief (?) in Geheimschrift (arabische, griechische, koptische und andere Zeichen); Inhalt unbekannt\". Unpublished; no decipherment on or with it. Withheld from the catalogue and the website at the user's request (15 Nov 2026): kept off the site while a decipherment is attempted in targets/vindob11016 (Status: in progress). Do not promote without asking the user.",
+   "status": "Attempted, open (22 Nov and 7 Dec 2026, targets/vindob11016). The recto opens with 11 lines in a secret script (Greek/Coptic numeral forms, Arabic letter forms, colon dividers, read right to left), followed by an ordinary Arabic letter naming Ihnas; the verso is an iqrar of Shenute with witnesses. Karabacek (1894, Fuehrer no. 844) printed three groups with readings; a fold of each abjad tier (k -> 10-k) fits eight of his nine printed values but gives no continuous reading. Image only 636 px wide; no sibling identified.",
    "why": "Possibly the oldest cipher text in the lead list (9th c. Egypt): a documentary Arabic papyrus with a letter in a secret script and a second letter and contract in ordinary script (a possible crib). Online-digitised per the record.",
    "importance": 5,
    "solvability": 2,
    "difficulty": 4,
    "verify": "Open the digital object (data.onb.ac.at/dtl/4865249 or the papyrus portal) in a browser that loads it; check that the secret script is legible and long enough; search Karabacek 1894, Kaplony, Bsees and the Mellon Arabic papyri publications for a reading.",
    "links": [
+    {
+     "href": "https://dbourdeau.github.io/cyphersolver/perf844.html",
+     "label": "Investigation and transcription"
+    },
     {
      "href": "https://api.onb.ac.at/iiif/presentation/v3/manifest/DTL_4865249",
      "label": "ONB IIIF manifest"
@@ -85533,8 +85467,7 @@
     "duplicates": "known.py \"11016\", \"Geheimschrift\", \"Ihnas\", \"Vindob. A\" (15 Nov 2026): only this lead and the sweep READMEs that found it; the sibling P.Vindob. A.P. 9911 is mirror writing, not cipher.",
     "verdict": "open"
    },
-   "repository": "unidentified",
-   "withheld": "Withheld from the catalogue and the website at the user's request (15 Nov 2026): kept off the site while a decipherment is attempted in targets/vindob11016 (Status: in progress). Do not promote without asking the user."
+   "repository": "unidentified"
   },
   {
    "id": 2836,
@@ -125003,76 +124936,6 @@
    "repository": "tna"
   },
   {
-   "id": 4023,
-   "counted": true,
-   "year": 1659,
-   "date": "30 Dec 1659",
-   "title": "George II Rákóczi to Charles X Gustav from the camp at Sibiu, unglossed numeric cipher",
-   "correspondents": "George II Rákóczi → Charles X Gustav",
-   "place": "Camp at Cibinium (Sibiu)",
-   "language": "Latin",
-   "region": "Central Europe",
-   "period": "1651-1700",
-   "shelfmark": "Riksarkivet SE/RA/2119/2119.5/4, item 36, R0003533 frames 61–62",
-   "folio_note": "Frame 62 has about 25 lines containing dotted numbers, mostly two digits, with a few higher codes and Latin interruptions. The signature and date follow on 62 right.",
-   "cls": "B",
-   "status": "Open. No visible gloss in the scan. Szilágyi prints the cipher groups as figures on pp. 597–598. No item-level reading located.",
-   "why": "The letter asks the Swedish crown for assistance and discusses dealings with the Ottoman Porte during the last months of Rákóczi's rule.",
-   "importance": 4,
-   "solvability": 4,
-   "difficulty": 3,
-   "score_note": "Scored from the 2400-pixel scan and the available printed numeric transcription.",
-   "verify": "Seek a contemporary plaintext copy or a matching key in the Schaum and Oliva records. Izsépy's two indexed cipher items concern different correspondence. The publicly digitized key facsimile has no demonstrated fit.",
-   "links": [
-    {
-     "label": "Opening, frame 61",
-     "href": "https://sok.riksarkivet.se/bildvisning/R0003533_00061"
-    },
-    {
-     "label": "Cipher and signature, frame 62",
-     "href": "https://sok.riksarkivet.se/bildvisning/R0003533_00062"
-    },
-    {
-     "label": "Szilágyi, vol. II, printed transcription",
-     "href": "https://archive.org/details/erdlysazsz02sziluoft"
-    },
-    {
-     "label": "Czamańska on Izsépy, p. 161",
-     "href": "https://paperity.org/p/97844600/the-passion-of-saint-ursula-regnante-domino-transl-by-pamela-sheingorn-and-marcelle"
-    }
-   ],
-   "seen": "image",
-   "source": "Riksarkivet Diplomatica Transsylvanica sweep, 6 Dec 2026",
-   "prior_art": "Szilágyi reproduces the ciphertext. Láng's aggregate repertory entry gives no individual solution. The two cipher items Láng identifies in Izsépy are other letters, as confirmed by Czamańska's review. See vetting for source checks.",
-   "access": "online",
-   "vetting": {
-    "date": "2026-12-06",
-    "by": "Codex",
-    "seen": {
-     "kind": "scan",
-     "where": "Riksarkivet Diplomatica Transsylvanica SE/RA/2119/2119.5/4, item 36, R0003533 frames 61 right to 62 right. Checked at 2400 px on frame 62 and compared with the printed ciphertext.",
-     "extent": "About 25 lines containing cipher. The camp at Cibinium, 30 December 1659 and the signature follow on the right.",
-     "cipher": "Dotted numeric groups with clear Latin interruptions, mostly two-digit numbers, including higher groups such as 504 and 508. No interlinear decoding visible. Opening 91.71.35.27.111.62 in the edition."
-    },
-    "prior_art": {
-     "decode": "Searches using R0003533, Cibinium, Schaum and Rákóczi/Rakoczy returned no matching ciphertext. Rákóczi surname results inspected concerned other correspondence and keys.",
-     "tomokiyo": "Searched Cryptiana by surname variants, year, place and Swedish recipient. No matching item-level reading.",
-     "lasry": "Searched for Lasry and Rákóczi variants with 1659, Sibiu, cipher, and Charles Gustav. No matching decipherment found.",
-     "edition": "Szilágyi, Erdély és az északkeleti háború, vol. II, pp. 595–598 prints the letter and reproduces its numbers. The 1874 diplomatic collection yields no matching letter. In his reply to reviewers Láng identifies Izsépy's 1992 cipher items as nos. 40 and 64. Czamańska's 1997 review, p. 161, identifies them as Harsányi's 20 July 1654 report and Mednyánszky's 6 November 1659 letter to Rákóczi respectively. I did not inspect the full 1992 volume.",
-     "literature": "Exact-date, cipher-prefix, incipit and multilingual searches found no separate reading. Andea's 2016 article covers other cipher correspondence. Láng's 2018 repertory classes the Szilágyi corpus as solved without identifying a reading for this item. The OCR across the two volumes found this letter as the only body-text cluster of long dotted numbers, consistent with the original and the printed pages."
-    },
-    "key_held": "No matching key verified. Public Riksarkivet Racozy-Chiffer-Transsylvanica facsimile and catalogue leads to other keys in the royal correspondence and Oliva material.",
-    "key_check": "The alphabet on facsimile p. 14 does not cover groups 91 and 98. The alphabet on p. 11 gives DHQEAO for the opening groups and its vocabulary numbering differs. No plaintext produced with these keys.",
-    "duplicates": "Repository search by date, Cibinium and R0003533 found a research mention in lead 2243, a separate set of deciphered passages. No existing catalogue row describes the Sibiu letter. No exact open GitHub issue or pull request surfaced by archive identifier or Cibinium.",
-    "verdict": "open"
-   },
-   "needs_archive_scan": "no",
-   "access_note": "Public Riksarkivet scans and a public-domain printed transcription.",
-   "ark": "",
-   "scored": "vetted",
-   "repository": "riksarkivet"
-  },
-  {
    "id": 4024,
    "counted": true,
    "year": 1560,
@@ -141152,93 +141015,6 @@
    "ark": "",
    "scored": "vetted",
    "repository": "asge"
-  },
-  {
-   "id": 4332,
-   "counted": true,
-   "year": 1673,
-   "date": "1 February 1673",
-   "title": "Adriaan Paets to Gaspar Fagel, 1 February 1673, numeric cipher passages",
-   "correspondents": "Adriaan Paets, Dutch ambassador to Spain, to Grand Pensionary Gaspar Fagel",
-   "place": "Madrid",
-   "language": "Dutch",
-   "region": "Low Countries",
-   "period": "1651-1700",
-   "shelfmark": "Nationaal Archief, Raadpensionaris Fagel, NL-HaNA 3.01.18 inv. 385, scans 0027–0031",
-   "folio_note": "The following docket on scan 0033 records Paets and 1 February 1673.",
-   "cls": "B",
-   "status": "Numeric cipher passages visible in the official scan. No matching decipherment found for the specified runs.",
-   "why": "The dated dispatch has substantial, directly viewable diplomatic ciphertext.",
-   "importance": 3,
-   "solvability": 4,
-   "difficulty": 3,
-   "score_note": "Adjacent Paets letters with numeric runs and plaintext glosses may provide partial cribs.",
-   "verify": "Transcribe the unglossed numeric strings, compare the glossed sibling letters and check for a parallel text in the States-General or Fagel papers.",
-   "access": "online",
-   "seen": "image",
-   "source": "Nationaal Archief, NL-HaNA 3.01.18 inv. 385, scan 0029; see the inventory, pp. 27 and 95.",
-   "known": "The following docket on scan 0033 records Paets and 1 February 1673.",
-   "open": "Read the selected unglossed numerical cipher passages.",
-   "links": [
-    {
-     "label": "Letter in the archive viewer",
-     "href": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/%40385/file/NL-HaNA_3.01.18_385_0027"
-    },
-    {
-     "label": "Exact scan in the archive viewer",
-     "href": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/%40385/file/NL-HaNA_3.01.18_385_0029"
-    },
-    {
-     "label": "Exact cipher image (archive IIIF)",
-     "href": "https://service.archief.nl/iip/iipsrv?IIIF=21/9f/7c/e4/27/d8/40/ad/b8/3d/ba/07/d1/0c/35/24/92255c4d-eee9-4513-944a-5e46d6f0fb13.jp2/full/1400,/0/default.jpg"
-    },
-    {
-     "label": "Finding aid, inv. 385",
-     "href": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/download/pdf#page=95"
-    },
-    {
-     "label": "Finding aid introduction, Paets cipher",
-     "href": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/beschrijving/content_and_structure"
-    },
-    {
-     "label": "Study of the Dutch diplomatic network in Spain",
-     "href": "https://www.academia.edu/38185152/_La_red_diplom%C3%A1tica_de_las_Provincias_Unidas_en_la_corte_espa%C3%B1ola_durante_la_segunda_mitad_del_siglo_XVII_en_Paola_Volpini_ed_Ambasciatori_minori_nella_Spagna_di_et%C3%A0_moderna_Uno_sguardo_europeo_Dimensioni_e_problemi_della_ricerca_storica_1_2014_Rome_2015_pp_131_163"
-    }
-   ],
-   "vetting": {
-    "date": "2026-12-06",
-    "by": "dbourdeau, Codex archival research",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/%40385/file/NL-HaNA_3.01.18_385_0029",
-     "extent": "The following docket on scan 0033 records Paets and 1 February 1673. The cipher evidence checked is on scan 0029.",
-     "cipher": "Across the lower half of scan 0029, right: six short chains of small comma-separated numbers interrupt connected Dutch prose. No readings are written over these chains. The archive's introductory description identifies Paets's cipher as undeciphered. The same folder also contains other missives with manuscript glosses. The recorded candidate refers to the visible unglossed spans only."
-    },
-    "prior_art": {
-     "decode": "Public DECODE searches by Paets name variants and relevant Fagel shelfmark yielded no witness for this letter.",
-     "tomokiyo": "Searched the Cryptiana and Satoru indexes for Paets and Fagel. No exact reading was identified.",
-     "lasry": "Searches for Paets in Lasry and HistoCrypt cipher literature did not identify a reading.",
-     "edition": "The national guide 1.02.00 (p. 130) lists Paets diplomatic letters of 1672 and 1674 outside this folder, but it does not give readings. The 14 February 1674 letter in the Staten-Generaal register is addressed to the clerk rather than Gaspar Fagel. The modern study of the Dutch diplomatic network discusses the embassy and does not print a matching cipher reading.",
-     "literature": "The National Archives names Paets's cipher as unread in its introduction. The diplomatic network study and Dutch biographical entry provide mission context without printing readings for these passages."
-    },
-    "key_check": "The folder includes better-glossed cipher passages in other dated Paets letters. Those may help reconstruct the nomenclator. No complete matching key or demonstrated reading of the selected span was found. The separate 1684–1685 key cited for Fagel's archive postdates this letter or belongs to an unverified exchange.",
-    "duplicates": "Local catalogue and leads searched for Paets/Adriaen and for NL-HaNA 3.01.18 inv. 385. The only prior note mentioned the folder as a possible follow-up, without registering a corresponding target. Scans from the same dated letter have been grouped.",
-    "searches": [
-     {
-      "query": "Adriaan Paets Fagel 1 February 1673 3.01.18 385 cipher correspondence",
-      "result": "Official archive references and general diplomatic literature. No matching published decipherment surfaced."
-     },
-     {
-      "query": "Adriaan Paets Fagel cijfer site:cryptiana.web.fc2.com OR site:satoru.net OR site:de-crypt.org OR site:ecp.ep.liu.se",
-      "result": "No matching public record or decipherment located."
-     }
-    ]
-   },
-   "needs_archive_scan": "no",
-   "ark": "",
-   "scored": "vetted",
-   "repository": "nanl"
   },
   {
    "id": 4333,

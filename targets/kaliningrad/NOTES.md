@@ -1,6 +1,6 @@
 # The Kaliningrad bottle post — the blocker is transcription, not cryptanalysis
 
-Status: in progress. Updated 7 Dec 2026 (issue #1402, Anton Zaytsev): a full transcription and a claimed plaintext (the GDR song "Einheitslied") are filed under `contributor_antalez/`; the claim is not yet checked here (section below). The text under this line is the state of 15 Sep 2026.
+Status: in progress. Updated 8 Dec 2026 (issue #1402, Anton Zaytsev; PR #1464, Craig Vander Galien): a full transcription and a claimed plaintext (the GDR song "Einheitslied") are filed under `contributor_antalez/`, and a positional key for the six squares under `contributor_craigvg/`; neither is checked against the lyrics here (sections below). The text under this line is the state of 15 Sep 2026.
 
 Found in 2015 by roadworkers at Baltiysk, the former Pillau, in a brown Soviet-era bottle: two sheets
 of lined notebook paper in blue ink, roughly a thousand characters in seven sections. It is number 19
@@ -93,11 +93,55 @@ letters of each section and compare with the song's pieces. Class stays "not rea
 whether "read (text identified, order lost)" meets the read bar (README Conventions: every letter read) is the maintainer's decision.
 Catalogue/Top 50: ledger rows for Schmeh no. 19 owe an update when decided; no page exists.
 
+## A shared key for the six squares (PR #1464, Craig Vander Galien, GitHub CraigVG, 8 Dec 2026, round 22)
+
+Anton Zaytsev's own verdict was that the order inside a square is not recoverable. Craig Vander Galien (directed the work; Claude planned
+it, Gemini found the key and ran the null tests, Codex reproduced it and prepared the files, as he discloses) states that one key fits all six
+squares, and files it under `contributor_craigvg/` (`NOTES.md`, `verify.py`, `alignment.tsv`, `LICENSE`: CC BY 4.0 for the text, MIT for
+the code). Credit split: song, transcription v3.4, square layout and section sizes, mark interpretation: Zaytsev; the shared key and the
+cell-level alignment: Vander Galien; block transposition (Norbert) and 13 x 13 blocks (Thomas) were proposed on Schmeh's blog in October
+2017 (his statement; not checked here).
+
+**The key** (his words, restated): in each 13 x 13 grid list the cells in horizontal snake order; take the first, then advance 2, 3, ..., 12,
+1, 2, ... places cyclically through that pass's list; remove the cells taken and start the next pass; the visited cells are numbered, the song
+letters written into them in that order, the grid copied out row by row. One deviation: the third advance of pass 11 is 5, not 4.
+
+**Section sizes, answered.** The question put to Zaytsev (our 184/165/159/165/188/117 at the underlines against his 166/169/162/169/169/143)
+is explained by his counting rule, which the PR makes explicit: letters are counted across line breaks, marks stay with their letters, the
+looped f2 counts once, and the squares end *inside* lines (the table in `alignment.tsv` gives the cuts: S1 ends line 5 letter 21, S2 line 9
+letter 29, S3 line 13 letter 29, S4 line 17 letter 35, S5 line 22 letter 10, S6 line 25 letter 39). Cumulative cuts 166, 335, 497, 666, 835, 978
+are reproduced from the file.
+
+**Checked here (offline).** The pinned transcript's SHA-256 equals the filed `transcript_v3.4.txt`. A key written from the description above
+(own code, not his) reproduces the `index_in_square` of all 1,014 cells of `alignment.tsv` with the pass-11 deviation, and misses 36 cells
+without it; the match flags in `alignment.tsv` add to his table (published wording plus title 402, reconstructed wording 938 of 978; per
+square 161/166, 168/169, 158/162, 163/169, 164/169, 124/143). `alignment.tsv` is his own output, so this checks the table against the
+file, not the file against the lyrics.
+
+**Not checked here, and blocking a reading claim.** (1) The lyrics host (lieder-aus-der-ddr.de) returns 403 through the proxy, so the match
+against the song was not re-run; `verify.py` was not run (the review environment refused to execute it, and it fetches the song). (2) The
+938 is scored against a *reconstructed* wording that carries seven edits made from these same sheets (unsrer to unserer, unserm to
+"useem", dämmt to "dammt", two invocations tripled, alle omitted, one unknown letter inserted in a missing row of S6); against the published
+lyrics plus title the key scores 391 (regular) and 402 (with the deviation) of 978. So the 95% figure is not an independent reading
+measure, and the contributor asks for no grade. (3) The key was fitted to the text it is scored on: the schedule was searched against the
+verse wording in S2, and S4 and S5 informed the pass-11 deviation, a single hand-set parameter. (4) Of the 1,014 cells 36 are absent
+(S1 3, S3 7, S6 26), and the reconstructed column counts 40 observed signs as disagreeing. What does carry weight: S1 (title and opening of
+verse 1) scores 155 of 166 on the unedited published text with the regular rule alone, a clean fit to a text that the search did not use;
+chance is about 6%. That is strong evidence the key is real; whether the sheets are the song with copying changes is for a reader with
+the lyrics, who should run `contributor_craigvg/verify.py`.
+
+Outcome as recorded: method "key recovered based on plaintext from external sources" (Lasry), key partial, text class "not read" until the
+check above is done and the read bar is measured on words (holes: probable, corrected and supplied tokens, the 36 absent cells and the
+unknown sign count). No page is written; the maintainer's decision is whether "read in part" is reached once the lyrics are checked.
+
 ## Remaining gaps
 
 - Check of the claimed plaintext (lyrics of "Einheitslied" against the six sections) - blocker: not-attempted (lyrics host blocked from the review environment; text copyrighted)
-- Section sizes 166/169/162/169/169/143 not reproduced from the filed transcript (184/165/159/165/188/117 at the underlines) - blocker: not-attempted
-- Letter order inside each square (anagram) - blocker: no-key-material (not recoverable by his own account)
+- Section sizes: resolved by the cuts inside lines in `contributor_craigvg/alignment.tsv` (8 Dec 2026)
+- Run `contributor_craigvg/verify.py` and a held-out test of the key (fix the schedule on S1-S3, score S4-S6 on the published lyrics, no wording edits) - blocker: not-attempted (lyrics host blocked from the review environment)
+- Pass-11 deviation unexplained, a fitted parameter - blocker: not-attempted
+- 36 absent cells (S1 3, S3 7, S6 26) and 40 disputed signs - blocker: needs-physical-access (originals, S. I. Aleshnikov, BFU)
+- Letter order inside each square: a key is proposed (PR #1464), unverified here; see above
 - Dotted consonant groups (nine) - blocker: no-key-material
 - Transcript against the originals (Aleshnikov, BFU) - blocker: needs-physical-access
 
@@ -107,5 +151,5 @@ Catalogue/Top 50: ledger rows for Schmeh no. 19 owe an update when decided; no p
 - [x] clear-pages: none on the sheets; the song text is the proposed plaintext
 - [ ] known-keys: n/a
 - [ ] print: lyrics of Einheitslied (Keller / Asriel) not seen here
-- [ ] key-rebuild: the order inside the squares
+- [x] key-rebuild: the order inside the squares, proposed by Vander Galien (PR #1464), not yet checked against the lyrics
 - [ ] retry: after the check of the lyrics

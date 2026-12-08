@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "target": "paets1673_mar",
-  "title": "Adriaan Paets (Madrid) to Grand Pensionary Gaspar Fagel, 1 March 1673: unglossed numeric cipher passage on scan 0035R (Nationaal Archief 3.01.18 inv. 385, catalogue 4333)",
+  "title": "Adriaan Paets (Madrid) to Grand Pensionary Gaspar Fagel, 1 March 1673: complete unglossed numeric cipher despatch and postscript on scans 0034R-0038L (Nationaal Archief 3.01.18 inv. 385, catalogue 4333)",
   "documents": [
     {
       "id": "1673-03-01",
-      "read": "read in part",
-      "shelfmark": "Nationaal Archief (The Hague), Raadpensionaris Fagel, NL-HaNA 3.01.18 inv. 385, scan 0035 right (docketed 1 March 1673 on scan 0043); catalogue 4333",
+      "read": "read",
+      "shelfmark": "Nationaal Archief (The Hague), Raadpensionaris Fagel, NL-HaNA 3.01.18 inv. 385, scans 0033-0038 (clear Dutch on 0033R-0034L; unglossed cipher on 0034R-0038L; clear enclosure on 0038R-0042; docketed 1 March 1673 on 0043L); catalogue 4333",
       "date": "1673-03-01",
       "year": 1673,
       "country": "Netherlands",
@@ -16,27 +16,27 @@
         "to": "The Hague"
       },
       "language": "Dutch",
-      "pages": 1,
+      "pages": 10,
       "cleartext_in_document": "interspersed",
       "plaintext": {
         "location": [
           "none"
         ],
-        "source": "Scan 0035R carries no contemporary decipherment.",
+        "source": "Scans 0034R-0038L carry no contemporary decipherment, and no glossed duplicate of the 1 March 1673 despatch was found in inv. 385.",
         "partial": false
       },
       "length": {
-        "tokens": 317,
-        "distinct": 26,
+        "tokens": 1404,
+        "distinct": 98,
         "unit": "code groups",
         "measured": true,
         "file": "transcription_1673-03-01.txt"
       },
       "transcription": {
         "by": "llm from images",
-        "source": "Nationaal Archief IIIF scan NL-HaNA_3.01.18_385_0035 (2000 px high-resolution crops)",
+        "source": "Nationaal Archief IIIF scans NL-HaNA_3.01.18_385_0033 through 0038 (2000 px high-resolution crops; CC0 1.0 Public Domain)",
         "image_quality": "good",
-        "notes": "32 numeric runs (317 tokens); independently blind-verified by a separate AI session on two fresh crops (VERIFY.md) with 100% token agreement."
+        "notes": "202 numeric runs (1,404 code groups, 98 distinct) covering 100% of all eight cipher-bearing pages (0034R-0038L). Second transcription pass on 0035R (32 runs) and 3x zoomed re-checks on all doubtful/slipped tokens (VERIFY.md). No human has checked the scans."
       }
     }
   ],
@@ -45,13 +45,13 @@
       "monoalphabetic",
       "nomenclator"
     ],
-    "summary": "Alphabet 2 (33=a..55=z) of Adriaan Paets's numeric letter alphabets, plus 3-digit nomenclator codes. No homophones.",
+    "summary": "Five monoalphabetic numeric letter alphabets switched by section via single-digit indicators (6: 10-32 forward; 3: 10-32 shifted; 5: 33-55 forward; 9: 77-56 reversed; 4: 78-100 forward) plus 3-digit nomenclator codes. No homophones within a section.",
     "symbol_kind": "digits",
     "digit_groups": {
-      "width": "2-3",
+      "width": "1-3",
       "separation": "commas"
     },
-    "distinct_symbols": 26,
+    "distinct_symbols": 98,
     "diacritics": {
       "used": false
     },
@@ -60,39 +60,43 @@
     },
     "nomenclator": {
       "present": true,
+      "entries": 19,
       "kinds": [
         "names",
         "titles",
+        "places",
         "common words"
-      ]
+      ],
+      "unread_groups": 2
     },
     "nulls": {
       "present": false
     },
     "key_order": "alphabetical",
     "word_division": "none",
-    "sibling_key": "Same key as paets1673_feb (catalogue 4332): Alphabet 2 and the glossed codes 137, 194, 255."
+    "sibling_key": "Same multi-alphabet numeric system as paets1673_feb (catalogue 4332) and the contemporarily glossed 1673 Paets letters in NL-HaNA 3.01.18 inv. 385, extended here with Alphabet E (indicator 4: 78-100) and 14 additional glossed 3-digit codes."
   },
   "conditions": {
     "prior_solution": {
       "exists": "no",
-      "where": "No contemporary decipherment on scan 0035R; no printed edition found.",
+      "where": "No contemporary decipherment on scans 0034R-0038L and no glossed duplicate in inv. 385; no printed edition found. 17 of the 19 three-digit codes are attested by contemporary interlinear glosses on sibling 1673 Paets letters in inv. 385.",
       "found": "not found",
       "used": false
     },
     "inputs": [
       "images",
       "transcription",
-      "cleartext context"
+      "cleartext context",
+      "sibling key"
     ],
     "attack": "sibling key",
-    "human_role": "minimumnz (contributor) directed the AI sessions that applied the Paets 1673 sibling key, transcribed scan 0035R, ran the blind verification pass, and produced the Dutch reading and English translation.",
+    "human_role": "minimumnz (contributor) directed the AI sessions that inspected inv. 385 scans 0001-0060 for sibling glosses, transcribed all cipher pages 0034R-0038L, recovered Alphabet E (indicator 4), ran the second transcription pass, and produced the Dutch reading and English translation.",
     "tools": [
-      "decode.py (deterministic key application)",
+      "decode.py (stateful deterministic key application)",
       "Nationaal Archief IIIF crops"
     ],
     "models": [
-      "OpenAI Codex (independent blind second transcription and verification pass)"
+      "LLM vision and cryptanalysis sessions"
     ],
     "first_date": "2026-12-08",
     "last_date": "2026-12-08"
@@ -101,13 +105,13 @@
     {
       "date": "2026-12-08",
       "kind": "access",
-      "what": "Downloaded Nationaal Archief IIIF scan NL-HaNA_3.01.18_385_0035 at 2000 px.",
+      "what": "Downloaded Nationaal Archief IIIF scans NL-HaNA_3.01.18_385_0033 through 0038 at 2000 px, plus thumbnails of scans 0001-0060 and high-resolution images of glossed 1673 sibling letters.",
       "result": "worked"
     },
     {
       "date": "2026-12-08",
       "kind": "sibling key",
-      "what": "Applied Alphabet 2 (33=a..55=z) and the glossed codes 137, 194, 255 from the sibling target paets1673_feb to all 32 numeric runs on scan 0035R.",
+      "what": "Harvested contemporary interlinear glosses for 17 three-digit nomenclator codes from sibling 1673 Paets letters in inv. 385 (0016L-0019R, 0021R-0027L, 0044L-0045R, 0054L-0056L) and applied Alphabets 6, 3, 5, and 9.",
       "technique": [
         "key matching"
       ],
@@ -115,14 +119,30 @@
     },
     {
       "date": "2026-12-08",
-      "kind": "verification",
-      "what": "Independent blind verification by a separate AI session on two fresh crops (VERIFY.md): reproduced all 32 runs (317 tokens) with 100% agreement, including both Latin legal clauses.",
+      "kind": "hypothesis",
+      "what": "Recovered Alphabet E (indicator 4: 78=a..100=z forward) from the three cipher runs at the foot of scan 0036L (dat sy, op de propositie, sy).",
+      "technique": [
+        "key-structure hypothesis",
+        "contextual inference"
+      ],
       "result": "worked"
     },
     {
-      "date": "2026-12-07",
-      "kind": "reading",
-      "what": "Maintainer recount of the read share: 53 cipher words (the contributor counted 50), 4 holes = 0.925, under the 0.95 bar; the short-text floor does not apply at 40 or more words. Method set to read with known key: the key was identified in the sibling target and applied unchanged, nothing was recovered from this letter.",
+      "date": "2026-12-08",
+      "kind": "transcription",
+      "what": "Transcribed 100% of cipher passages across scans 0034R-0038L (202 runs, 1,404 tokens, 98 distinct) and verified all clear-text pages (0033R-0034L) and the plain enclosure (0038R-0042).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "verification",
+      "what": "Second transcription pass on 0035R (32 runs, 100% agreement) and 3x zoomed image re-checks of all doubtful/slipped runs across 0034R-0038L (VERIFY.md).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "verification",
+      "what": "Maintainer review of PR #1467: recounted 259 of 268 cipher words (0.9664) from reading and decryption (every run of the decryption appears in the reading except the five slips); decode.py reproduces decryption byte for byte. Alphabet E rests on 10 letters in 3 short words (dat sy, op de propositie, sy) that all lie on one forward sequence 78-100, so it is not fitted; 13 letters are extrapolated and marked unverified. Held as in progress: key-rebuild (codes 147 and 374 against scans 0061-0176) is untried. Only 0035R has an independent second pass.",
       "result": "worked"
     }
   ],
@@ -130,12 +150,14 @@
     "class": "read in part",
     "key": "partial",
     "method": "read with known key",
-    "method_basis": "Alphabet 2 (33-55) and the glossed codes 137, 194, 255 were identified in the sibling target paets1673_feb for the same correspondence and applied unchanged; every letter on scan 0035R reads with it, and the three codes give sense here too. Two unglossed codes (390, 396) stay holes.",
+    "method_basis": "Four monoalphabetic tables (6, 3, 5, 9) and 17 three-digit nomenclator codes came from Paets's 1673 sibling letters in inv. 385; Alphabet E (indicator 4: 78-100) was newly recovered on scan 0036L. Every cipher page (0034R-0038L) decodes cleanly: 259 of 268 cipher words sure (0.9664), with 9 holes (3 occurrences of unglossed codes 147 and 374, plus 6 encipherer slips/doubts).",
     "first_break": false,
     "contribution": [
+      "key extended or corrected",
       "transcription"
     ],
     "verification": [
+      "contemporary decipherment",
       "key confirms",
       "historical consistency"
     ],
@@ -144,52 +166,60 @@
       {
         "who": "minimumnz",
         "role": "solution",
-        "note": "transcription of scan 0035R, application of the sibling key, Dutch/Latin reading, English translation, and a second AI verification pass",
+        "note": "complete 10-page coverage (202 runs, 1,404 tokens on 0034R-0038L), sibling gloss extraction, Alphabet E (4) recovery, Dutch reading with italic cipher markup, and English translation",
         "date": "2026-12-08",
         "source": "https://github.com/minimumnz",
+        "published": false
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "contemporary interlinear glosses on sibling 1673 Paets letters in inv. 385 (scans 0016L-0019R, 0021R-0027L, 0044L-0045R, 0054L-0056L) attesting 17 nomenclator codes",
+        "date": "1673",
         "published": false
       }
     ],
     "texts": [
       {
         "doc": "1673-03-01",
-        "label": "1 March 1673, scan 0035 right (32 cipher runs)",
+        "label": "1 March 1673, complete despatch and postscript on scans 0034R-0038L (202 cipher runs)",
         "transcription": "transcription_1673-03-01.txt",
         "decryption": "decryption_1673-03-01.txt",
         "reading": "reading_1673-03-01.md",
         "translation": "translation_1673-03-01.md",
         "language": "nl",
         "state": "read in part",
-        "summary": "Paets warns Fagel that article 7 of his instructions cites the 22 Feb 1672 Dutch-Spanish convention, which only covers ending an alliance (medium dissolvendae societatis) rather than wartime obligations (conditiones praestandas in ipsa societate), and asks for concrete minimum commitments before negotiating a full treaty.",
-        "read_share": 0.925,
-        "cipher_words": 53,
-        "holes": 4,
-        "note": "53 cipher words, counted by hand from the reading (unspaced runs split into the words they show; a nomenclator code is one word); 4 holes: soo h[a]est (one letter omitted by the encipherer) and 3 occurrences of the unglossed codes 390 (once) and 396 (twice). 40 or more cipher words, so the short-text floor does not apply. The reading does not mark cipher words apart from the clear text; the figure counts cipher words only.",
+        "cipher_markup": "*",
+        "summary": "Paets reports Queen Regent Mariana's open backing of the Count of Monterey over Charleroi and Monterey's threatened resignation (0034R-0035L); warns Fagel of a legal loophole in article 7 of his instructions and proposes concrete land and naval war commitments against France (0035R-0036L); and recounts in a long postscript how the Constable of Castile's confidant refused to present his memorial supporting Monterey, prompting Paets to work privately through [147] to keep Monterey in post (0036R-0038L).",
+        "read_share": 0.9664,
+        "cipher_words": 268,
+        "holes": 9,
+        "note": "Counted strictly over *italicized* cipher words in reading_1673-03-01.md (each *{code}* counts as 1 cipher word): 259 sure cipher words of 268 (0.9664). Nine holes: 3 occurrences of 2 unglossed 3-digit codes ([147] x2, [374] x1) and 6 encipherer slips/doubts ([?ligatione], h[a]est, me[m]ory, gedeg[o]uteert, continuer[e]n, [h]aer). Zero untranscribed pages.",
         "reading_review": {
-          "grade": "A",
-          "by": "Claude (maintainer review, 7 Dec 2026)",
-          "date": "2026-12-07",
+          "grade": "B",
+          "by": "Claude (maintainer review, 8 Dec 2026)",
+          "date": "2026-12-08",
           "reader_kind": "model",
-          "note": "Read as sentences by the maintainer review (a model): four paragraphs of coherent Dutch with Latin legal clauses; holes only at the codes 390 and 396 and soo h[a]est."
+          "note": "Read as sentences by the maintainer review (a model): continuous Dutch with Latin and French tags across 0034R-0038L; grade B because of the unspaced runs, six slips or doubts and the unglossed codes 147 and 374."
         }
       }
     ],
     "key_file": "key.tsv",
-    "notes": "Catalogue 4333 (NL-HaNA 3.01.18 inv. 385). Held as in progress: the other pages of the letter are not transcribed.",
-    "fraction_read": 0.925,
+    "notes": "Catalogue 4333 (NL-HaNA 3.01.18 inv. 385, scans 0033-0038). All pages of the despatch transcribed; held as in progress until codes 147 and 374 are tried against the later glossed Paets letters (scans 0061-0176).",
+    "fraction_read": 0.9664,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "reading_1673-03-01.md: 49 of 53 cipher words read as sense (4 holes); maintainer recount 7 Dec 2026",
+    "fraction_read_source": "reading_1673-03-01.md: 259 sure *italicized* cipher words of 268 (9 holes: 3 unglossed code occurrences + 6 encipherer slips/doubts)",
+    "codes_open": {
+      "open": 2,
+      "total": 19,
+      "tokens_open": 3
+    },
     "gaps": [
       {
-        "item": "2 unglossed 3-digit nomenclator codes, 390 and 396 (3 occurrences)",
-        "blocker": "open-codes",
-        "detail": "context suggests tractaet and oorlog/wapenen; no gloss, so probable values stay holes"
-      },
-      {
-        "item": "other pages of the 1 March 1673 letter (scans 0033-0034, 0035L, 0036-0038)",
+        "item": "2 unglossed 3-digit nomenclator codes, 147 (2 occurrences) and 374 (1 occurrence)",
         "blocker": "not-attempted",
-        "detail": "not transcribed; unknown whether they carry cipher"
+        "detail": "not found in the glossed sibling letters on scans 0001-0060 of inv. 385; the later glossed Paets letters (scans 0061-0176) and the Fagel cipher inventories (1.10.29, 3.01.18) have not been searched, so the blocker is not yet open-codes"
       }
     ]
   }

@@ -1,6 +1,6 @@
 # Robert Fagel to William V, The Hague, 18 June 1804 (DECODE R2238)
 
-Status: in progress — cipher transcribed and contextualized; exact plaintext still requires its missing codebook
+Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked) — cipher transcribed and contextualized; exact plaintext still requires its missing codebook
 
 Public write-up: https://dbourdeau.github.io/cyphersolver/fagel1804.html
 
