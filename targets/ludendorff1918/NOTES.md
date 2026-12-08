@@ -97,6 +97,20 @@ no overlay; the decode is the check that settles them.
   by an overtyped "42"), four more struck out; Lasry restores the last four figures from the readings Angriff-E, grösste-N,
   ver and ein-stellt, and the first from fürchten after für.
 
+## w791: SBi, from #1446
+
+8 Dec 2026, review of PR #1459. Craig Vander Galien (issue #1446) identified w791 as SBi (repaginated Satzbuch, indicator urachi; Lasry and Lang-Valchs, ww1ciphers.com/code/sbi) under a 22-column daily transposition, order 3 12 7 17 21 15 2 9 14 19 0 4 20 13 8 1 11 18 10 5 16 6. George Lasry's German and English reading is on ww1ciphers.com (7 Dec 2026; 165 of 171 groups assigned): the operation was to inflict bloody losses and to reach a second aim; the first succeeded, the second did not, and the troops disengage the coming night. No reading existed before 7 Dec 2026 that we found, so the reading below is taken from an existing decipherment (the reading sentences here were built from Lasry's code values). Craig's key was fitted on parts 1 and 4 and tested on parts 2, 3 and 5.
+
+Replay (`w791_replay.tsv`, `w791_part3_alignment.tsv`, as supplied by Craig):
+
+- On Lasry's repaired wire groups the transposition gives the transmitted digit positions of all 171 groups, and the SBi values the table gives are the digits at those positions: 171 of 171.
+- On our own 170 groups, 8 wire groups differ from Lasry's (3.16 5776, 3.30 2108, 3.31 80338, 4.19 51482, 5.19 2632, 5.28 6730, 5.32 76612, and the absent 38th group of part 3, restored by Lasry as 44103). 35 values touch one of them; 6 are unassigned (1.27, 1.30, 1.37, 1.38, 3.9, 5.15). 131 of 171 (76.6%) rest on groups we hold unchanged and an assigned value.
+- 165 of 171 are assigned in the table (96.5%). Replay of 8 Dec 2026 (PR #1459 review) found only 66 carrying a German gloss in the PR table; the reading built as sentences from the decode the day before (`reading.txt`, `translation.txt`) is what the read share above rests on. The 131 of 171 figure counts only values resting on groups we hold unchanged and is not the read share.
+- Not checked: the SBi code values are Lasry's and are not in this repository; ww1ciphers.com was not reached. The glosses marked "prior reference match" come from published SBi entries, those marked "Lasry" from his reading.
+- Open for w791: the six unassigned groups and the two doubtful values (the code book entries are not in print for them); our readings of the eight differing frame groups are settled by Lasry's emendations, checked against the frame on 7 Dec 2026.
+
+Credit: Craig Vander Galien for the identification and the transposition; George Lasry for the reading.
+
 ## Remaining gaps
 
 - Six code groups, 81866, 79439, 91352, 66160 (part 1), 85481 (part 3), 54678 (part 5) - blocker: no-key-material; their
@@ -122,3 +136,4 @@ no overlay; the decode is the check that settles them.
 - Craig Vander Galien to George Lasry, email of 7 Dec 2026, quoted in Lasry's reply of the same day to Craig and Daniel Bourdeau.
 - C. J. Mendelsohn, *Studies in German Diplomatic Codes Employed during the World War* (War Department, 1937),
   [Internet Archive](https://archive.org/details/41784749082377).
+
