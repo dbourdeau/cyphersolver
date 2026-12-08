@@ -58,6 +58,7 @@ TOOL_PAGES = {'atlas', 'keys', 'key-evolution', 'secret', 'indus-bench', 'glossa
 # Research notes on a lead, kept out of the write-ups on purpose: Ibn Ezra's 1139 letter stays lead 2885 in
 # research/ibnezra1139, not a catalogue entry or target (owner's decision, 26 Nov 2026). Still term-checked.
 NOTE_PAGES = {'ibnezra1139'}
+OUTCOME_LINE_SKIP = {'solved', 'highlights', 'top25', 'ljs51corpus'}   # SURVEYS in _build_site.py: built with no outcome line on purpose
 # The famous undeciphered targets (Indus script, Voynich, Beale, Kryptos ...) are written up on the site but keep no
 # profile.json and stay out of the LLM-performance paper data (owner's rule, 23 Sept 2026).
 FAMOUS = {'indus', 'voynich', 'beale', 'kryptos', 'dorabella', 'zodiac', 'z340', 'z13', 'linear_a', 'lineara',
@@ -581,6 +582,19 @@ def check_slug(slug):
     if page:
         item('<section class="hero">' in page, 'page has a <section class="hero"> (kicker, h1, sub, meta)')
         item('<p class="meta">' in page, 'hero has the <p class="meta"> byline the builder stamps')
+        # the builder adds the outcome and credits lines from the profile; a slug the builder cannot match to its
+        # folder (paets1673-feb vs paets1673_feb, 8 Dec 2026) builds a page without them and nothing else notices
+        profs = [f for f in _page_folders(slug, rows) if (tdir(f) / 'profile.json').exists()]
+        if profs and slug not in FAMOUS:
+            item('<p class="outcome">' in page or slug in OUTCOME_LINE_SKIP, f'hero has the outcome line the builder adds from {"/".join(profs)}/profile.json '
+                 '(missing: the build did not link the page to its profile; see profile_slug() in _build_site.py, then rebuild)')
+            cred = []
+            for f in profs:
+                try: cred += (json.loads(read(tdir(f) / 'profile.json') or '{}').get('outcome') or {}).get('credits') or []
+                except ValueError: pass
+            if cred:
+                item('<p class="credits">' in page, 'hero has the credits line the builder adds from outcome.credits '
+                     '(missing: the page is not linked to its profile, or no credited name is in contributors.json)')
         item(bool(re.search(r'<title>.+</title>', page)) and 'name="description"' in page, 'title and meta description')
         for prob in head_problems(slug) or [None]:
             item(prob is None, prob or 'title, h1 and Sources belong to this page (not copied from another)')

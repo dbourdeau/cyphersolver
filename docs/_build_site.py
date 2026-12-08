@@ -182,10 +182,28 @@ LISTED_WRITEUPS = [p for p in PAGES if p['slug'] != 'ljs51-cipher-63v-1']
 # takes its badge, colour, seal and byline verb from the profile, so the hand-typed st/stt above only stand for
 # surveys, famous targets and pages without a classified profile.  p['method'] / p['extent'] drive the filters.
 import _methods as M
-PROFILE_SLUG = {'bordeaux': 'bordeaux1653', 'hopken1740_code3': 'hopken1740-code3'}      # profile folder -> page slug, where they differ beyond case
+PROFILE_SLUG = {'bordeaux': 'bordeaux1653'}      # profile folder -> page slug, where they differ beyond case and _/-
+def profile_slug(folder):
+    """The page slug of a profile folder: page slugs use '-' where folder names use '_' (paets1673_feb -> paets1673-feb).
+    Without this a page silently loses its profile: no outcome line, no credits line, no method badge."""
+    return PROFILE_SLUG.get(folder, folder.replace('_', '-'))
+def ledger_folders():
+    """{slug: [profile folder]} from the results ledger (results.json), the mapping _check_writeup.py uses. The build
+    falls back on it when no folder is named after the page (perf844 -> vindob11016, sunintercepts -> sunyatsen), so a
+    page whose folder has another name still gets its outcome line, badge and credits line (8 Dec 2026)."""
+    import _results as R
+    paths, out = M.profile_paths(), {}
+    for r in R.rows():
+        fs = [d.rstrip('/').split('/')[-1].lower() for d in r['dirs']]
+        fs = [f for f in fs if f in paths]
+        for sl in r['slugs']:
+            for f in fs:
+                if f not in out.setdefault(sl, []): out[sl].append(f)
+    return out
+LEDGER_FOLDERS = ledger_folders()
 def attach_methods():
     paths = M.profile_paths()
-    by_slug = {PROFILE_SLUG.get(k, k): v for k, v in paths.items()}
+    by_slug = {profile_slug(k): v for k, v in paths.items()}
     for p in PAGES:
         p['method'] = p['extent'] = p['frac'] = None
         p['parts'] = []                                  # (label, method, extent) when a page reports several targets
@@ -203,7 +221,9 @@ def attach_methods():
         elif p['slug'] in M.PAGE_METHOD:
             p['method'], p['extent'], _ = M.PAGE_METHOD[p['slug']]
         else:
-            prof = M.load(by_slug[p['slug']]) if p['slug'] in by_slug else None
+            lf = LEDGER_FOLDERS.get(p['slug'], [])
+            src = by_slug.get(p['slug']) or (paths[lf[0]] if len(lf) == 1 else None)   # one ledger folder only: several go in PAGE_PROFILES
+            prof = M.load(src) if src else None
             out = (prof or {}).get('outcome') or {}
             if out.get('method') not in M.METHODS: continue
             p['method'], p['extent'], cls = out['method'], M.extent(prof), out.get('class')
@@ -249,10 +269,10 @@ CONTRIB = CR.registry()
 PROFILES = CR.load_all()
 def attach_credits():
     by_slug = {}
-    for folder in PROFILES: by_slug.setdefault(PROFILE_SLUG.get(folder, folder), []).append(folder)
+    for folder in PROFILES: by_slug.setdefault(profile_slug(folder), []).append(folder)
     for slug, folders in M.PAGE_PROFILES.items(): by_slug[slug] = folders
     for p in PAGES:
-        p['folders'] = [f for f in by_slug.get(p['slug'], []) if f in PROFILES]
+        p['folders'] = [f for f in by_slug.get(p['slug'], []) if f in PROFILES] or [f for f in LEDGER_FOLDERS.get(p['slug'], []) if f in PROFILES]
         p['credits'] = [c for f in p['folders'] for c in CR.credits_of(PROFILES[f])]
         provs = {CR.provenance_of(PROFILES[f]) for f in p['folders']}
         p['provenance'] = 'contributed' if provs == {'contributed'} else 'mixed' if provs & {'contributed', 'mixed'} else 'project'
@@ -1781,13 +1801,13 @@ def live_html():
     return '<!-- live:start -->\n<button type="button" class="randbtn" aria-label="Open a random write-up">Random cipher &rarr;</button>\n<!-- live:end -->'
 
 # steps/<slug>.json: the solution steps of each target's profile.json, with its conditions and outcome, for the
-# "How it was solved" replay (solve-replay.js).  A profile folder is its page's slug, give or take case.
+# "How it was solved" replay (solve-replay.js).  A profile folder is its page's slug, give or take case and _/- (profile_slug).
 STEPS = set()
 def write_steps():
     slugs = {p['slug'] for p in PAGES}
     out = HERE / 'steps'; out.mkdir(exist_ok=True)
     for folder, f in M.profile_paths().items():
-        slug = PROFILE_SLUG.get(folder, folder)
+        slug = profile_slug(folder)
         if slug not in slugs: continue
         pr = json.loads(f.read_text(encoding='utf-8'))
         steps = pr.get('solution') or []
