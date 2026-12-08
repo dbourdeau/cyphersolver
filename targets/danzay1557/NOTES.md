@@ -106,5 +106,5 @@ One AI reader (Claude), for Daniel Bourdeau.
 ## Transcription doubts
 
 - none open beyond the contributor's list: `contributor_vandergalien/TRANSCRIPTION_DOUBTS.md` gives 26 signs, each read, checked against the image, the decode and an independent transcription (Gemini's and Turner's), with its evidence; the maintainer spot check of 35r.1-35r.5 agreed with it.
-- [?Embden] (35r clear text, l. 15) - read: Embden; checked: image (contributor), transcription; provisional, clear text only, not counted.
+- [?Embden] (35r clear text, l. 15) - read: Embden; checked: image (contributor), decode (not applicable: clear text, no cipher sign), transcription; provisional, clear text only, not counted.
 - U_JDOT (35r.5 and elsewhere) - read: filler; checked: image, decode, transcription (contributor); graded plausible, not every hook is shown to be the same sign; dropping it changes no word.
