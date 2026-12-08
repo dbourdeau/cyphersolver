@@ -7320,6 +7320,54 @@
    ],
    "rows": [
     {
+     "target": "Palm → Starhemberg / Visconti, London 1727, BL Add MS 32270 ff. 16–18, 41 (DECODE R7927, R7930; catalogue 74, A)",
+     "date": "1727",
+     "landed": "21 Sept 2026",
+     "extent": "&mdash;",
+     "result": "**Not solved.** Key not found. R7927 = German letter, mostly clear, 14 homophonic+nomenclator passages (162 letter tokens, 47 values; glosses 33=e 23=n 10=d 15=t 40=ſ 230=der); R7930 = cover + French/Italian worksheet only, no ciphertext imaged. Windischgrätz key R7928 does not fit; 5-gram annealing failed. Needs Palm's key or the clear copy.",
+     "where": "[`targets/palm1727/`](targets/palm1727/) · [write-up](https://cyphersolver.com/palm1727.html)"
+    },
+    {
+     "target": "Unknown sender → unknown recipient, 1728, BL Add MS 32287 ff. 37–40 (DECODE R7707; catalogue 77, B)",
+     "date": "1728",
+     "landed": "22 Sept 2026",
+     "extent": "&mdash;",
+     "result": "**Not solved.** One page of 205 invented cursive signs; the other leaves are a contemporary codebreaker's tallies and contact tables (no reading) and a docket 4 Aout 1728. IoC 1.07: not a simple substitution; mono, Vigenère and Quagmire-type anneals failed. Needs the key or the sibling letters.",
+     "where": "[`targets/r7707/`](targets/r7707/) · [write-up](https://cyphersolver.com/r7707.html)"
+    },
+    {
+     "target": "Roell (?) → Van Dedem, Amsterdam → Constantinople, 9 Feb 1809, NA 1.02.04 legatie Turkije inv. 804 (DECODE R1469, R1470; catalogue 233, C)",
+     "date": "1809",
+     "landed": "21 Sept 2026",
+     "extent": "&mdash;",
+     "result": "**Not solved.** Key not found. Two unsigned letters, 13 pages, 2,585 groups of a heavily homophonic code to ~3,300 (no group above 1%). No decipherment on the scans; not the Dedem 1788–93, Spaen 1808 or Fagel 1804 code; no key on DECODE or in Roell's papers (which hold Croiset letters 1808–09).",
+     "where": "[`targets/roell1809/`](targets/roell1809/) · [write-up](https://cyphersolver.com/roell1809.html)"
+    },
+    {
+     "target": "Robert Fagel → William V, The Hague 18 June 1804, KHA Prins Willem V old inv. 337 (DECODE R2238; catalogue 219, C)",
+     "date": "1804",
+     "landed": "21 Sept 2026",
+     "extent": "&mdash;",
+     "result": "**Not solved.** Key not found. 128 groups of a French numerical nomenclator to at least 2510, transcribed and placed in the 1804 Orange compensation talks. Grand Chiffre R1024 (direct, additive table, 5,000 renumberings), all KHA and Fagel keys in DECODE, BL and Uppsala French codes ruled out. Key most likely in undigitised KHA A31-902; archive request drafted.",
+     "where": "[`targets/fagel1804/`](targets/fagel1804/) · [write-up](https://cyphersolver.com/fagel1804.html)"
+    },
+    {
+     "target": "Hellen → Frederick II, KHA Prins Willem V inv. 196 (seven catalogue targets plus R1046)",
+     "date": "1752–1763",
+     "landed": "20 Sept 2026",
+     "extent": "&mdash;",
+     "result": "**Not solved.** Transcription parser audited; repeated passage confirmed on the manuscript. Fagel 5206 lists deciphered letters from 1752–1753, but no matching text or key has been verified.",
+     "where": "[`targets/hellen1752/`](targets/hellen1752/) · [write-up](https://cyphersolver.com/hellen1752.html)"
+    },
+    {
+     "target": "Henri Clausse de Fleury → Villeroy, Soleure, BnF fr. 16026 f. 99 (22 Apr 1584) and pp. 130–130bis (8 Dec 1585), with the deciphered sibling Colbert 427 f. 325r (Fleury → Henri III, Fribourg, 23 Apr 1585; Gallica btv1b10033949q) (catalogue 364, A; contributed)",
+     "date": "1584–85",
+     "landed": "23 Oct 2026",
+     "extent": "&mdash;",
+     "result": "**Not solved.** Key rebuild begun, not finished. Michael Brackx (issue #82) found the two undeciphered items in Rott 1882, transcribed the f. 325r block at 7654 px with its margin decipherment, and took a partial homophonic key (13 values) from a glossed 17-sign name group (*messieurs de surich*); frequencies fit French, but a gapped alignment with the margin is not yet pinned (p ≈ 0.06). Needs a second crib (fr. 17020 ff. 134–139, Colbert 427 f. 353) and photographs of fr. 16026, which is not digitised.",
+     "where": "[`targets/fleury1585/`](targets/fleury1585/)"
+    },
+    {
      "target": "**Berlin → German Legation and Consulate-General Stockholm**, five five-figure telegrams, NARA RG 59 M367 rolls 141, 122, 108 (catalogue 656, C; three also 3410-3412)",
      "date": "22 and 26 Jul 1918",
      "landed": "2 Nov 2026",
@@ -8323,40 +8371,10 @@
      "where": "[`targets/conley1652/`](targets/conley1652/) · [write-up](https://cyphersolver.com/conley1652.html)"
     },
     {
-     "target": "Palm → Starhemberg / Visconti, London 1727, BL Add MS 32270 ff. 16–18, 41 (DECODE R7927, R7930; catalogue 74, A)",
-     "date": "1727",
-     "state": "**Unsolved; key not found** (21 Sept 2026). R7927 = German letter, mostly clear, 14 homophonic+nomenclator passages (162 letter tokens, 47 values; glosses 33=e 23=n 10=d 15=t 40=ſ 230=der); R7930 = cover + French/Italian worksheet only, no ciphertext imaged. Windischgrätz key R7928 does not fit; 5-gram annealing failed. Needs Palm's key or the clear copy",
-     "where": "[`targets/palm1727/`](targets/palm1727/) · [write-up](https://cyphersolver.com/palm1727.html)"
-    },
-    {
      "target": "Van Spaen → Van der Goes, Düsseldorf 14–15 Jan 1808, NA 2.01.08 inv. 281 (DECODE R1941; catalogue 226, B)",
      "date": "1808",
      "state": "**Unsolved; key not found** (21 Sept 2026). Letter (228 groups) and annex (75) of a plain numerical code to at least 1339, transcribed. Inventory: inv. 281 = ceded-districts commissioners (Zevenaar/Berg), not a Westphalian embassy. No DECODE key; Croiset R1035 ruled out; not in Colenbrander V. Needs the annex reading or the commission's code",
      "where": "[`targets/spaen1808/`](targets/spaen1808/) · [write-up](https://cyphersolver.com/spaen1808.html)"
-    },
-    {
-     "target": "Unknown sender → unknown recipient, 1728, BL Add MS 32287 ff. 37–40 (DECODE R7707; catalogue 77, B)",
-     "date": "1728",
-     "state": "**Attempted, not read** (22 Sept 2026). One page of 205 invented cursive signs; the other leaves are a contemporary codebreaker's tallies and contact tables (no reading) and a docket 4 Aout 1728. IoC 1.07: not a simple substitution; mono, Vigenère and Quagmire-type anneals failed. Needs the key or the sibling letters",
-     "where": "[`targets/r7707/`](targets/r7707/) · [write-up](https://cyphersolver.com/r7707.html)"
-    },
-    {
-     "target": "Roell (?) → Van Dedem, Amsterdam → Constantinople, 9 Feb 1809, NA 1.02.04 legatie Turkije inv. 804 (DECODE R1469, R1470; catalogue 233, C)",
-     "date": "1809",
-     "state": "**Unsolved; key not found** (21 Sept 2026). Two unsigned letters, 13 pages, 2,585 groups of a heavily homophonic code to ~3,300 (no group above 1%). No decipherment on the scans; not the Dedem 1788–93, Spaen 1808 or Fagel 1804 code; no key on DECODE or in Roell's papers (which hold Croiset letters 1808–09).",
-     "where": "[`targets/roell1809/`](targets/roell1809/) · [write-up](https://cyphersolver.com/roell1809.html)"
-    },
-    {
-     "target": "Robert Fagel → William V, The Hague 18 June 1804, KHA Prins Willem V old inv. 337 (DECODE R2238; catalogue 219, C)",
-     "date": "1804",
-     "state": "**Unsolved; key not found** (19–21 Sept 2026). 128 groups of a French numerical nomenclator to at least 2510, transcribed and placed in the 1804 Orange compensation talks. Grand Chiffre R1024 (direct, additive table, 5,000 renumberings), all KHA and Fagel keys in DECODE, BL and Uppsala French codes ruled out. Key most likely in undigitised KHA A31-902; archive request drafted",
-     "where": "[`targets/fagel1804/`](targets/fagel1804/) · [write-up](https://cyphersolver.com/fagel1804.html)"
-    },
-    {
-     "target": "Hellen → Frederick II, KHA Prins Willem V inv. 196 (seven catalogue targets plus R1046)",
-     "date": "1752–1763",
-     "state": "**Unsolved; investigation open** (20 Sept 2026). Transcription parser audited; repeated passage confirmed on the manuscript. Fagel 5206 lists deciphered letters from 1752–1753, but no matching text or key has been verified.",
-     "where": "[`targets/hellen1752/`](targets/hellen1752/) · [write-up](https://cyphersolver.com/hellen1752.html)"
     },
     {
      "target": "\"BLUME SALAMANCA\" telegrams, Zurich → London",
@@ -8369,12 +8387,6 @@
      "date": "1593",
      "state": "**Not attempted here; outside partial readings** (20 Oct 2026). Brice Dudout's candidate readings of both (bdudout.github.io/europe-chiffree) wait on a comparison with Tomokiyo, Cryptologia 43(1) 2019, which gave a preliminary decipherment of 1593 continuous-figure texts",
      "where": "[`targets/sega1593/`](targets/sega1593/)"
-    },
-    {
-     "target": "Henri Clausse de Fleury → Villeroy, Soleure, BnF fr. 16026 f. 99 (22 Apr 1584) and pp. 130–130bis (8 Dec 1585), with the deciphered sibling Colbert 427 f. 325r (Fleury → Henri III, Fribourg, 23 Apr 1585; Gallica btv1b10033949q) (catalogue 364, A; contributed)",
-     "date": "1584–85",
-     "state": "**Key rebuild begun** (22–23 Oct 2026). Michael Brackx (issue #82) found the two undeciphered items in Rott 1882, transcribed the f. 325r block at 7654 px with its margin decipherment, and took a partial homophonic key (13 values) from a glossed 17-sign name group (*messieurs de surich*); frequencies fit French, but a gapped alignment with the margin is not yet pinned (p ≈ 0.06). Needs a second crib (fr. 17020 ff. 134–139, Colbert 427 f. 353) and photographs of fr. 16026, which is not digitised",
-     "where": "[`targets/fleury1585/`](targets/fleury1585/)"
     },
     {
      "target": "\"KR Blitz\" Enigma message, OB Oberrhein → OKW, 10 Jan 1945 (Schmeh 2019)",
