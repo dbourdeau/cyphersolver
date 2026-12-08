@@ -37,7 +37,7 @@
     "source": "Native IIIF scans (2014x3384 to 2098x3492 px; frames.tsv)",
     "corrections": 300,
     "image_quality": "good",
-    "notes": "Blind v1 transcription (591 tokens) frozen via RFC 3161 before Holdout slicing; Stage-08 Base-9 v2 updated 216/591 tokens after impossiblebearclaw spotted the Ottoman rik'a 2/3/4 shift; Stage-09 full 12-sheet (591/591 groups) sign-by-sign human paleographic review by impossiblebearclaw applied 84 further digit corrections (transcription_human.txt, 0 occurrences of digit 0)."
+    "notes": "Blind v1 transcription (591 tokens) frozen via RFC 3161 before Holdout slicing; Stage-08 Base-9 v2 updated 216/591 tokens after impossiblebearclaw spotted the Ottoman rik'a 2/3/4 shift; Stage-09 full 12-sheet (591/591 groups) sign-by-sign human paleographic review by impossiblebearclaw applied 84 further digit corrections (transcription_human.txt, 0 occurrences of digit 0). Stage-11 independent blind inter-rater check on 4 new siblings (550, 595, 772, 663; 680 aligned digits): 631/680 (92.79%) exact digits, 471/471 (100.0%) on non-2/3/4 digits, 0 zeros in both; bare duplicate 595 vs 600: 27/30 groups, 147/150 (98.0%) digits."
    }
   }
  ],
@@ -75,13 +75,13 @@
   },
   "key_order": "alphabetical",
   "word_division": "kept",
-  "sibling_key": "none known",
-  "notes": "Pure cyclic Base-9 (mod 81) planetary shifts: Ed.1 HPBK 656 (-18), Ed.2 542/568 (+12), Ed.2 579/551/581 (+18). Human Base-9 edition: Ed.1 forward rho=+0.9255, Ed.2 OOS unseen Holdout rho=-0.8185 (p=0.0001), Training-only Base-9 Holdout 33/43 (76.7%), z=10.64. Untouched pre-registered v1: 27/34 (79.4%), z=7.68, 0/9,999. Complete human Class-A edition: 269 anchored codes, 410/591 (69.4%)."
+  "sibling_key": "Four new 5-digit System A siblings in Koc HPBK (550 E2+18, 595 E1+0, 772 E1+0, 663 E2+18) decoded deterministically from pre-frozen key.tsv (56/140 sure); pre-registered HPBK 663 holdout RESULT_v2.json: 10/15 in-vocab, score 0.1786, z=8.78, 0/9,999 (NOT VALIDATED vs 0.205 bar); pre-registered OOV Ed.2 reverse-alphabetical rho=-0.7911 (n=29, 0/9,999).",
+  "notes": "Pure cyclic Base-9 (mod 81) planetary shifts tied to 3 non-base headers (Ed.1 Zuhre-sabah 656 -18; Ed.2 Musteri-sabah 542/568 +12; Ed.2 Utarid-sabah 579/551/581 +18; base Sems-sabah 0 confirmed on 569). Pre-registered v1 Holdout: NOT VALIDATED (0.1317 < 0.1922 bar, z=7.68, 0/9,999). Post-hoc Base-9: max-over-81-shifts Holdout z=19.86 (0/9,999, Bonferroni 0.0081); constrained n>=2 key key_constrained.tsv (34 codes, 121/591 = 20.5%, bare 18/217 = 8.3%); Ed.2 n=1 interval test 57/82 (z=14.99, 0/9,999)."
  },
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "Checked Cyphersolver targets/, SOLVED_CATALOGUE.md, GitHub Issues/PRs (0 hits), and Ottoman cryptography literature; no prior key or reading found.",
+   "where": "Checked Cyphersolver targets/, SOLVED_CATALOGUE.md, GitHub Issues/PRs (0 hits), Bingol (Aug 2022 SDU 56; Dec 2022 Vakanuvis 7) BOA. A. d. 1060 / DH.SFR. 114-25 literature, and Koc HPBK ContentDM sweep; no prior key or reading for these Yemen registers found.",
    "found": "not found",
    "used": false
   },
@@ -99,9 +99,9 @@
   "models": [
    "Google Gemini"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-12-07",
-  "last_date": "2026-12-07"
+  "last_date": "2026-12-08"
  },
  "solution": [
   {
@@ -164,6 +164,26 @@
    "kind": "verification",
    "what": "Maintainer review of PR 1450: checked holdout RESULT_v1.json (verdict NOT VALIDATED, score 0.1317 < bar 0.1922), key.tsv provenance (147 codes from holdout sheets, 252 single-occurrence anchors), coverage composition; set status in progress and recorded gaps, escalation and doubts.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "key-structure hypothesis"
+   ],
+   "what": "Stage 10 post-#1457 escalation: built constrained n>=2 key_constrained.tsv (34 codes, 121/591, bare 18/217), Ed.2 monotonic interval test (57/82, z=14.99, 0/9,999), max-over-81-shifts 9,999-control Holdout audit (z=19.86, 0/9,999, Bonferroni 0.0081), Bingol 2022 BOA. A. d. 1060 literature & Sems-sabah header verification, and exhaustive Koc HPBK sweep finding 4 new System A siblings (550, 595, 663, 772) quarantined after RFC 3161 freeze of MANIFEST_v2.sha256.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "control",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Stage 11 independent blind inter-rater check on 4 new siblings (631/680 = 92.79% digits, 471/471 on non-2/3/4, 0 zeros; 595 vs 600 147/150 digits) and official pre-registered tools/holdout/measure.py on unseen HPBK 663: RESULT_v2.json 10/15 in-vocab, score 0.1786, z=8.78, 0/9,999 (NOT VALIDATED vs 0.205 bar); RESULT_v2_constrained.json 5/5 in-vocab, z=2.89 (NOT VALIDATED); pre-registered OOV Ed.2 reverse-alphabetical rho=-0.7911 (n=29, 0/9,999); check.py valid (3 results).",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -203,7 +223,8 @@
   ],
   "key_file": [
    "key.tsv",
-   "SIGN-MAP.tsv"
+   "SIGN-MAP.tsv",
+   "key_constrained.tsv"
   ],
   "texts": [
    {
@@ -229,7 +250,7 @@
     }
    }
   ],
-  "notes": "Human-verified Base-9 Class-A edition (269 anchored codes, 410/591 = 69.4%) applied deterministically to transcription_human.txt; AI v2 (398/591) and frozen pre-holdout v1 (238/591, blind Holdout 27/34 = 79.4%, z=7.68, 0/9,999) preserved intact.",
+  "notes": "Post-hoc human-verified Base-9 Class-A edition (269 anchored codes, 410/591 = 69.4%, bare 54/217 = 24.9%); constrained n>=2 key_constrained.tsv (34 codes, 121/591 = 20.5%). Pre-registered holdouts (all check.py valid): RESULT_v1.json NOT VALIDATED (0.1317 < 0.1922, z=7.68, 0/9,999); RESULT_v2.json on unseen HPBK 663 NOT VALIDATED (0.1786 < 0.205, 10/15 in-vocab, z=8.78, 0/9,999); RESULT_v2_constrained.json NOT VALIDATED (5/5 in-vocab, z=2.89); pre-registered HPBK 663 OOV Ed.2 reverse-alphabetical rho=-0.7911 (n=29, 0/9,999).",
   "human_check": {
    "date": "2026-12-07",
    "by": "impossiblebearclaw",
