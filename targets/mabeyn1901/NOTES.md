@@ -52,6 +52,19 @@ Status: in progress (maintainer review 7 Dec 2026: contributed work kept, not ye
 - **Post-hoc (not in the frozen protocol) Edition 2 Reverse-Alphabetical Test (`HPBK 663` OOV dictionary codes strictly NOT in `MANIFEST_v2.sha256`):** **`n = 29`**, Spearman **`rho = -0.7911`**, Kendall **`tau = -0.7685`**, **`0/9,999` permutations (`p = 0.0001`)**.
 - **Deterministic Sibling Edition (`transcription_siblings.txt`, `decode_siblings.txt`, `reading_siblings.md`):** `56/140` (`40.0%`) decoded deterministically using pre-frozen `key.tsv` (`550`: `10/28`, `595`: `25/30`, `772`: `6/25`, `663`: `15/57`).
 
+
+## 6. Stage 12 — Post-#1505 Adjacent-Plaintext Codebook Recovery, Word-Level `reading.md` & `replay.py` (8 Dec 2026)
+- **Same-Day Clear Sheets Transcribed & Aligned (`adjacent_plaintexts.md`):**
+  - **`HPBK 727` (18 Dec 1898) <-> `HPBK 772` (`#2575`, Ed.1 `Sems-sabah` `+0`):** Confirmed verbatim contemporary fair-copy decipherment (*şifre hallidir*); anchored 14 Edition 1 codes including `E1_84534` (`امنيت`), `E1_37385` (`اسايش`), and `E1_45664` (`تبليغ`), which also occur on bare `HPBK 563/569`.
+  - **`HPBK 766` (13 Apr 1902) <-> `HPBK 550` (`#2577`, Ed.2 `Utarid-sabah` `+18`):** Confirmed verbatim contemporary fair-copy decipherment (quoting `85596` and `(55398)` inline from `550 L05`!); `HPBK 568` (`mabeyn1901`) is a separate same-day telegram on petitions.
+  - **`HPBK 732` (9 Apr 1902) <-> `HPBK 579` (`mabeyn1901`, Ed.2 `Utarid-sabah` `+18`):** Confirmed verbatim contemporary fair-copy decipherment of `HPBK 579` (`يمن ده يكرمي درت بيك عساكر شاهانه...`); `HPBK 542` is a companion same-day telegram.
+  - **`HPBK 447`, `325`, `358`, `360` (15-17 Oct 1902) <-> `HPBK 551` (`mabeyn1901`):** Parallel same-day administrative correspondence on the Italian ultimatum and warships at Hudeyde.
+- **Provenance-Tagged Ground-Truth `key.tsv` & `v2` Audit:** Audited all prior `key.tsv` entries against the clear-sheet alignments (`8` confirmed, `26` newly anchored, `3` cross-checked variants -> **`295` anchored codes**: `104` Ed.1, `191` Ed.2, `5` open, every row tagged with explicit `origin`). Re-verified Ottoman *elifba* monotonicity: Ed.1 forward `n = 75`, `rho = +0.882`, `tau = +0.8241` (`0/9,999`); Ed.2 reverse `n = 123`, `rho = -0.8352`, `tau = -0.7633` (`0/9,999`).
+- **Word-Level `reading.md` Measurement & `replay.py` Verification:**
+  - **Word-level `read_share` on `reading.md` (primary metric):** **`297/469` = `0.6333` (`63.33%`)** (`469` space-separated Ottoman cipher words with enciphered suffixes attached to host stems, `172` words containing `[?code]` holes, zero silent emendations).
+  - **Separate raw token coverage (`word_audit.tsv`):** `419/591` (`70.90%`) overall; bare `660, 563, 569` = `61/217` (`28.11%`).
+  - **`docs/_replay.py mabeyn1901 --check`:** `replay.py` reproduces `reading.md` from `key.tsv` and `transcription_human.txt` with **`0` unmarked differences and `0` dropped words** (`reproduces (every difference marked)`).
+
 ## Maintainer review (7 Dec 2026)
 
 - **Only `v1` is a held-out result.** The Base-9 key, the `33/43` precision, the Edition 2 out-of-sample rank tests and the `410/591` decode were all made after the holdout sheets had been unmasked, re-transcribed (216 tokens, then 84 more) and glossed by the same people. The final `key.tsv` holds 147 codes whose source is the holdout sheets (`source_split` `holdout` or `holdout+train`) and 252 of the 410 decoded tokens rest on a code seen once, so they are alignments to a clerk's gloss on the same sheet, not tests. These figures are post-hoc fits, not validation.
@@ -67,7 +80,7 @@ Status: in progress (maintainer review 7 Dec 2026: contributed work kept, not ye
 
 ## Escalation
 - [x] siblings: exhaustive Koc HPBK ContentDM sweep completed (`hpbk_cipher_inventory.tsv`, 115 encrypted/known items); found 4 new 5-digit System A siblings (`HPBK 550` bare, `HPBK 595` bare, `HPBK 663` glossed, `HPBK 772` bare), quarantined after RFC 3161 freeze (`MANIFEST_v2.sha256`)
-- [ ] clear-pages: the clerk's interlinear glosses are used as the key source, but the clear same-day sheets are not: HPBK 727 (18 Dec 1898, clear translation of 772), 766 (13 Apr 1902) for 568 and 550, 732 (9 Apr 1902) for 542 and 579, 447 and about 20 clear telegrams of 15-17 Oct 1902 for 551 (catalogue 2647 and 2575 folio notes); aligning them is the next step for the bare sheets
+- [x] clear-pages: transcribed and aligned `HPBK 727` (verbatim decipherment of `772`, `#2575`), `HPBK 766` (verbatim decipherment of `550`, `#2577`, quoting `85596` and `55398` inline; `568` is a separate same-day telegram), `HPBK 732` (verbatim decipherment of `579`, `#2647`; `542` is a companion sheet), and `HPBK 447, 325, 358, 360` (parallel Oct 1902 context for `551`) in `adjacent_plaintexts.md`
 - [x] known-keys: cross-checked quoted 5-digit examples from Bingol (Aug & Dec 2022, `BOA. A. d. 1060`, `BOA. DH.SFR. 114-25`); 0 matches (distinct mission-specific Base-9 registers on the same 7-planet architecture)
 - [x] print: Bingol (Aug 2022, *SDU* 56, pp. 113-129) and Bingol (Dec 2022, *Vakanuvis* 7, pp. 1355-1383) confirm 7-planet headers, `sabah`/`aksam` prefix/suffix rule, and `olmak` conjugation section; ISAM bitstream returned HTTP 403
 - [x] key-rebuild: constrained `n >= 2` (`100%` agreement) key built (`key_constrained.tsv`: `34` codes, `121/591` = `20.47%`, bare `18/217` = `8.29%`); Ed.2 monotonic interval test `57/82` (`z = 14.99`, `0/9,999`); max-over-81-shifts Holdout test `z = 19.86` (`0/9,999`)

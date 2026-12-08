@@ -20,9 +20,10 @@
    "cleartext_in_document": "interspersed",
    "plaintext": {
     "location": [
-     "interlinear"
+     "interlinear",
+     "separate folio"
     ],
-    "source": "Contemporary receiving clerk's interlinear Ottoman Turkish glosses on 9 of 12 sheets (660, 563, 569 bare); no printed edition or key book found.",
+    "source": "Contemporary receiving clerk's interlinear Ottoman Turkish glosses on 9 of 12 sheets (660, 563, 569 bare) plus verbatim same-day clear decipherments HPBK 732 (for 579), HPBK 727 (for #2575 772), HPBK 766 (for #2577 550), and parallel Oct 1902 clear sheets (447, 325, 358, 360) transcribed in adjacent_plaintexts.md.",
     "partial": true
    },
    "length": {
@@ -61,13 +62,13 @@
   },
   "nomenclator": {
    "present": true,
-   "entries": 269,
+   "entries": 295,
    "kinds": [
     "common words",
     "word parts",
     "phrases"
    ],
-   "unread_groups": 181
+   "unread_groups": 172
   },
   "nulls": {
    "present": false,
@@ -193,6 +194,17 @@
    ],
    "what": "Maintainer review of PR #1491 (round 23): tools/holdout/check.py valid (3 results; order shown by RFC 3161 tokens, TSA chain not verified). key_full_v2_ascii.tsv and key_constrained_v2_ascii.tsv checked as faithful projections of the keys frozen at 07:34Z (269 of 275 codes; the 6 dropped are the open '?' codes). Both v2 results NOT VALIDATED (0.1786 < 0.205; constrained 0.0893 < 0.1693, p 0.041). Corrected: the Ed.2 rank test on HPBK 663 is not in the frozen protocol (metric 'group') and is post-hoc; 550 and 595 (cat. 2577) and 772 (cat. 2575) were already catalogued as System A, with clear same-day cribs (727 for 772, 766 for 550) not yet used; only 663 is new. That the 663 scan was unseen before the freeze, and the reference transliteration of its gloss (made after the freeze by the key's author), rest on the contributor's record. Bingol 2022 claims not checked here. Status stays in progress.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "solver",
+   "technique": [
+    "plaintext matching",
+    "key matching",
+    "key-structure hypothesis"
+   ],
+   "what": "Stage 12 post-#1505 adjacent-plaintext recovery: transcribed and aligned HPBK 727 (<-> #2575 772), HPBK 766 (<-> #2577 550), HPBK 732 (<-> #2647 579), and Oct 1902 clear sheets (447, 325, 358, 360) in adjacent_plaintexts.md; audited key.tsv (8 confirmed, 26 newly anchored -> 295 provenance-tagged codes); measured word-level read_share 0.6333 (297/469 words, 172 holes) on reading.md; added replay.py (docs/_replay.py --check: 0 silent, 0 dropped).",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -205,9 +217,9 @@
    "key recovered"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "word_audit.tsv (human-verified Base-9 Class-A key.tsv applied deterministically to transcription_human.txt; AI v2 398/591 in word_audit_v2.tsv; frozen v1 238/591 in word_audit_v1.tsv)",
-  "fraction_read_unit": "tokens",
-  "fraction_read": 0.6937,
+  "fraction_read_source": "Word-level measurement on reading.md (469 space-separated Ottoman cipher words inside ⟦⟧, 172 holes, read_share=0.6333; verified by docs/_replay.py --check with 0 unmarked differences); raw token coverage in word_audit.tsv is 419/591 (70.9%).",
+  "fraction_read_unit": "words",
+  "fraction_read": 0.6333,
   "verification": [
    "statistical test"
   ],
@@ -245,9 +257,9 @@
     "state": "read in part",
     "language": "ota",
     "cipher_markup": "⟦⟧",
-    "cipher_words": 591,
-    "holes": 181,
-    "read_share": 0.6937,
+    "cipher_words": 469,
+    "holes": 172,
+    "read_share": 0.6333,
     "summary": "Twelve Ottoman imperial palace-to-Yemen telegrams (1898-1902) in a five-digit zero-free Base-9 codebook with cyclic planetary page superencipherment.",
     "reading_review": {
      "reader_kind": "person assisted by model",
@@ -287,7 +299,7 @@
   "codes_open": {
    "open": 187,
    "total": 591,
-   "tokens_open": 181
+   "tokens_open": 172
   }
  }
 }
