@@ -1,6 +1,6 @@
 # Second 500-cipher sweep
 
-The baseline is the published catalogue at commit 29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3 with 2,894 entries. This sweep has promoted 301 distinct open targets, with 199 remaining. Thirteen have visible online ciphertext and 288 are identified in archive finding aids and require scans. Exact IDs and witness evidence are recorded in the corresponding sweep folders and in the intake register.
+The baseline is the published catalogue at commit 29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3 with 2,894 entries. This sweep has promoted 409 distinct open targets, with 91 remaining. Thirteen have visible online ciphertext and 396 are identified in archive finding aids and require scans. Exact IDs and witness evidence are recorded in the corresponding sweep folders and in the intake register.
 
 - #4798-4803 cover four separately dated Alice Kenyon items, a royal French letter, and an original coded Tanganyika telegram. [Discovery evidence](../sweep_2026-12-08_next500_discovery/README.md)
 - #4804-4815 are twelve individually identified Mexican cipher telegrams. Existing #1459 was limited to its already cited exact file, 0209/009. The edit does not add a target. [AGN evidence](../sweep_2026-12-08_next500_agn_dgips/README.md)
@@ -107,3 +107,10 @@ Added 31 Mexican cipher telegram targets (#5032-5062) and one independently atte
 Added 33 Mexican archive targets (#5064-5096), one group of Free French outgoing cipher telegrams from Ottawa (#5097), and the 1945 Swedish London B Division cipher group (#5098). The French Ottawa outgoing chronologies count together pending comparison. The Swedish archive flags confidentiality for the London file. The audit verified the 301-entry count and all 301 solve-page titles and canonical links.
 
 [Mexican archive evidence](../sweep_2026-12-08_next500_agn_dgips9/README.md) and [Ottawa and London evidence](../sweep_2026-12-08_next500_canada_sweden/README.md)
+
+
+## Checkpoint 409
+
+Added 108 archive targets (#5099-5206) across four collections. Mexico's national archive supplied 28 exact file groups. The Flores Magón diplomatic inventory supplied 40 dated and foliated telegrams. The Clam-Gallas appendix supplied 29 individually numbered cipher letters. Sweden's national archive supplied 11 separate diplomatic or broadcast groups. Held several apparent matches and the Plettenberg material pending direct comparison against a selective diplomatic edition. All 108 need original-message inspection. The audit verified the 409-entry count and all 409 solve-page titles and canonical links.
+
+[Mexican national archive](../sweep_2026-12-08_next500_agn_dgips10/README.md) · [Flores Magón diplomatic inventory](../sweep_2026-12-08_next500_sre_magon/README.md) · [Clam-Gallas first group](../sweep_2026-12-08_next500_gallas_followup_1/README.md) · [Clam-Gallas second group](../sweep_2026-12-08_next500_gallas_followup_2/README.md) · [Swedish national archive](../sweep_2026-12-08_next500_sweden_followup_2/README.md)
