@@ -7,6 +7,7 @@ lasry-bnf markers. It was part of _build_site.py until 10 Nov 2026.
 """
 # slug, nav label, year label, sort year, place, status class, status text, title, blurb, quote, rights
 PAGES = [
+    dict(slug='morganpercy1577', label='Morgan to Anne Percy', year='1577', y=1577, place='Paris', st='found', stt='published decipherment checked', title='Thomas Morgan to Anne Percy, Paris, 25 December 1577', blurb='Letters to Lord Seaton exposed servants of Mary Stuart in England. The cipher also records a request for Morgan and Percy’s shared alphabet.', quote='A copie of th’alphabet', rights='The National Archives, SP 53/10/99, via Jade Scott (2017).'),
     dict(slug='tsas187240', label='Cambridge Geniza pen trial', year='undated', y=0, place='Cairo Geniza', st='stuck', stt='glyph passage unread',
          title='A Cairo Geniza pen trial with unread signs (Cambridge T-S AS 187.240)',
          blurb='A dotted alphabet and a quotation from Psalm 45 identify two Hebrew exercises. The separate glyph passage repeats, but a proposed alphabet reading fails on the next row.',
@@ -4367,3 +4368,5 @@ IMAGES['forbes1760'] = None
 IMAGES['bazin1573'] = ('bazin1573_p189.jpg', 'P. 189, lines 20-27: runs of cipher signs among clear French and clear Latin cover words, the margin decipherment at the left edge', 'Biblioth&egrave;que nationale de France, Cinq cents de Colbert 338, p. 189 (detail of view f111), via Gallica')
 IMAGES['dorffler1682'] = ('dorffler1682_cipher.jpg', 'Image 304, right page: the cipher lines with the Stockholm clerk&rsquo;s decipherment in pale ink above them', 'Riksarkivet, Stockholm, Diplomatica Polonica SE/RA/2115/I/19/100 (R0003594), image 304, detail of the right page, via the Riksarkivet IIIF service')
 IMAGES['dorffler1689'] = ('dorffler1689_cipher.jpg', 'Image 503, left page: the first cipher lines, the right-hand ends running into the binding', 'Riksarkivet, Stockholm, Diplomatica Polonica SE/RA/2115/I/19/102 (R0003596), image 503, detail of the left page, via the Riksarkivet IIIF service')
+
+IMAGES['morganpercy1577'] = ('morganpercy1577_cipher.jpg', 'Detail from the first long cipher block. Lord Seaton’s name runs across the fifth and sixth cipher lines.', 'The National Archives, SP 53/10/99, first body page, photograph in Jade Scott (2017), PDF p. 340')

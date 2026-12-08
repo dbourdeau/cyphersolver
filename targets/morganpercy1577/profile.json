@@ -1,0 +1,200 @@
+{
+ "schema_version": 1,
+ "target": "morganpercy1577",
+ "title": "Thomas Morgan to Anne Percy, Countess of Northumberland (1577)",
+ "documents": [
+  {
+   "id": "sp531099",
+   "shelfmark": "TNA, SP 53/10/99",
+   "date": "25 December 1577",
+   "year": 1577,
+   "country": "France",
+   "route": "Paris -> unknown",
+   "language": "English",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Boyd, Calendar V, no. 282, pp. 250–252 (1907).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 1404,
+    "unit": "symbols",
+    "measured": true,
+    "file": "cipher.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Scott thesis PDF pp. 340–341.",
+    "image_quality": "fair",
+    "notes": "Working sign assignments and unresolved forms are documented in alignment.txt."
+   },
+   "read": "read"
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Handwritten substitution with alternative signs for common letters and separate person signs.",
+  "symbol_kind": "digits and symbols",
+  "distinct_symbols": 37,
+  "diacritics": {
+   "used": "unknown"
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": "unknown",
+   "kinds": [
+    "names"
+   ],
+   "unread_groups": "unknown"
+  },
+  "nulls": "unknown",
+  "key_order": "unknown",
+  "word_division": "none",
+  "doubled_letters": "unknown",
+  "sibling_key": "unknown",
+  "notes": "The round and cross-shaped signs both frequently stand for e."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in print",
+   "where": "Boyd (1907), no. 282.",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Selected catalogue entry 4317.",
+  "tools": [
+   "Python",
+   "JavaScript",
+   "PDF manuscript photographs"
+  ],
+  "models": [
+   "OpenAI Codex"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-07",
+  "last_date": "2026-12-07"
+ },
+ "solution": [
+  {
+   "date": "2026-12-07",
+   "kind": "transcription",
+   "what": "Transcribed the mixed sign runs on both manuscript pages.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "solver",
+   "what": "Searched substitution keys using four-letter English sequence scores. Recognizable Seaton and Flanders text emerged.",
+   "result": "worked",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "verification",
+   "what": "Compared both pages and the postscript with the full entry in Boyd after recovery of the main alphabet.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 1396 tokens, 33 types, en-modern order 4: reading -2.478 per letter; random keys -7.318 (z 8.2); key annealed onto shuffled ciphertext best -4.357 (mean -4.432, z 35.5); annealer on the real text -3.705. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-07",
+   "model": "en-modern",
+   "file": "validation.tsv",
+   "tokens": 1396,
+   "types": 33,
+   "tokens_per_type": 42.3,
+   "score": -2.478,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.318,
+     "sd": 0.588,
+     "max": -5.981,
+     "z": 8.2,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -4.432,
+     "sd": 0.055,
+     "max": -4.357,
+     "z": 35.5,
+     "p": 0.1429
+    }
+   },
+   "power": -3.705,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.478; polyphony 0.0; 8 unread tokens left out; annealer on the real text from random keys reached -3.705"
+  },
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The sign search recovered continuous English before consultation of Boyd’s text. Boyd supplied or confirmed doubtful words and historical references.",
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "catalogue correction"
+  ],
+  "key": "partial",
+  "key_file": "key.json",
+  "verification": [
+   "key confirms",
+   "statistical test"
+  ],
+  "notes": "All passages have an earlier printed decipherment. No prospective holdout.",
+  "credits": [
+   {
+    "who": "boyd",
+    "role": "key or decipherment used",
+    "note": "Published the sense of all the cipher blocks in Calendar V, no. 282 (1907)."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "sp531099",
+    "label": "Cipher passages in manuscript order",
+    "language": "en",
+    "transcription": "cipher.txt",
+    "decryption": "reading.txt",
+    "translation": "modern-english.md",
+    "state": "read",
+    "summary": "Letters sent to Lord Seaton exposed servants of Mary Stuart. Morgan also reports a request for the shared alphabet and news of Copley and Melvin.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Codex",
+     "date": "2026-12-07",
+     "note": "The printed calendar confirms the sense of every passage. Brackets flag restorations and a circled cross conceals an unnamed man."
+    }
+   }
+  ],
+  "fraction_read": 0.9943,
+  "class": "already solved",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "validation.tsv: 1,396 of 1,404 transcribed sign tokens have a working value. This measures sign coverage; the replay separately measures exact agreement with the edited words."
+ }
+}

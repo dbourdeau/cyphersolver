@@ -69489,6 +69489,87 @@
    "ark": "",
    "scored": "vetted",
    "repository": "ags"
+  },
+  {
+   "id": 4317,
+   "counted": false,
+   "year": 1577,
+   "date": "25 December 1577",
+   "title": "Thomas Morgan to Anne Percy, Countess of Northumberland",
+   "correspondents": "Thomas Morgan → Anne Percy",
+   "place": "Paris → unspecified location",
+   "language": "English",
+   "region": "England",
+   "period": "1560-1589",
+   "shelfmark": "TNA, SP 53/10/99",
+   "folio_note": "Three body pages reproduced at Scott 2017 PDF pp. 340–342. Dense cipher occupies the lower half of body page one, several sections on body page two and its postscript. The third page is clear.",
+   "cls": "C",
+   "status": "Read. Boyd printed all cipher passages in 1907. An independent reconstruction reads the text on both manuscript pages, with an unnamed person sign remaining.",
+   "why": "An intercepted letter between two supporters of Mary, Queen of Scots, within the Catholic exile network.",
+   "importance": 4,
+   "solvability": 3,
+   "difficulty": 3,
+   "score_note": "Clear manuscript photographs and surrounding English survive. Some standalone person symbols have contemporary or conjectural readings.",
+   "verify": "See targets/morganpercy1577/NOTES.md and the sign-by-sign replay.",
+   "source": "Jade Scott, University of Glasgow thesis (2017), edition of the letters",
+   "seen": "image",
+   "access": "online",
+   "needs_archive_scan": "no",
+   "repository": "tna",
+   "links": [
+    {
+     "label": "Original manuscript photographs",
+     "href": "https://theses.gla.ac.uk/8463/1/2017ScottPhD.pdf#page=340"
+    },
+    {
+     "label": "Scott transcription",
+     "href": "https://theses.gla.ac.uk/8463/1/2017ScottPhD.pdf#page=343"
+    },
+    {
+     "label": "Scott 2024 editorial principles",
+     "href": "https://api.pageplace.de/preview/DT0400.9781805432067_A47300518/preview-9781805432067_A47300518.pdf#page=17"
+    },
+    {
+     "label": "Lasry et al. citation of the clear portion",
+     "href": "https://www.tandfonline.com/doi/full/10.1080/01611194.2022.2160677"
+    },
+    {
+     "label": "Boyd, no. 282, published decipherment",
+     "href": "https://electricscotland.com/history/records/Calendar_of_the_State_Papers_Relating_to05.pdf#page=282"
+    }
+   ],
+   "vetting": {
+    "date": "2026-12-07",
+    "by": "Codex",
+    "seen": {
+     "kind": "facsimile",
+     "where": "https://theses.gla.ac.uk/8463/1/2017ScottPhD.pdf#page=340",
+     "extent": "Two pages with several substantial cipher blocks and a short cipher postscript. The whole three-page body was inspected.",
+     "cipher": "Numerals, letters and drawn symbols appear in continuous rows between clear English clauses. No interlinear reading accompanies the dense blocks. Scott marks them with editorial coded placeholders."
+    },
+    "prior_art": {
+     "decode": "Exact shelfmark, sender and recipient checked with known.py and public DECODE-directed searches. No match was located.",
+     "tomokiyo": "Searches for Morgan, Anne Percy, Northumberland and the date found no exact Cryptiana reading.",
+     "lasry": "Lasry, Biermann and Tomokiyo (2023), note 325, quote Boyd's reading of the first cipher block.",
+     "edition": "Boyd (1907), Calendar of the State Papers Relating to Scotland, V, no. 282, pp. 250-252, prints the substance of every cipher passage and records the letter as deciphered.",
+     "literature": "Scott marks the passages coded. Boyd gives their contents throughout the entry."
+    },
+    "key_check": "One reconstructed substitution reads both pages and the postscript. Checked against Boyd's independent printed account. See targets/morganpercy1577/NOTES.md.",
+    "duplicates": "known.py searches for SP 53/10/99, 53/10 no.99, and Morgan to the countess yielded no local match. This is separate from Mary-to-Morgan 1577 letters and the decoded 1578–1584 French correspondence.",
+    "searches": [
+     {
+      "query": "Thomas Morgan Northumberland 25 December 1577 SP 53/10/99 cipher",
+      "result": "Manuscript facsimile and Scott’s explicit unresolved placeholders found. The 2023 paper cites clear text from the calendar."
+     },
+     {
+      "query": "Boyd, no. 282, pp. 250-252, collated against Scott's photographs",
+      "result": "The calendar reproduces the substance of all cipher blocks including the postscript."
+     }
+    ],
+    "verdict": "read"
+   },
+   "ark": "",
+   "scored": "vetted"
   }
  ]
 }
