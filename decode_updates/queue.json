@@ -2990,7 +2990,7 @@
    "key": {
     "file": "targets/oxenstierna1633/key.tsv",
     "lang": "Swedish",
-    "how": "Partial 1633 key (116 rows: two-digit homophonic alphabet, nulls 84-99, letter-pair function codes, German-alphabetical nomenclator to ~3841) rebuilt from the contemporary interlinear glosses on R4338 and R4340 (Prabal Gupta, 25 Nov 2026)."
+    "how": "1633 key (116 rows: two-digit homophonic alphabet, nulls 84-99, letter-pair function codes, German-alphabetical nomenclator to ~3841) rebuilt from the contemporary interlinear glosses on R4338 and R4340 (Prabal Gupta, 25 Nov 2026); the 37 codes of R4339 the glosses leave open are valued from AOSB II:14 (key_additions_aosb.tsv); key book DECODE R4126."
    },
    "cite": "Rikskansleren Axel Oxenstiernas skrifter och brevväxling II:14, Brev från Johan Adler Salvius, eds. Per-Gunnar Ottosson and Helmut Backhaus (2012): R4339 = Reg.nr 4671, R4340 = Reg.nr 4673 (https://sok.riksarkivet.se/dokument/oxenstierna/04671/4671t.xml); key book DECODE R4126.",
    "fields": {
@@ -3004,11 +3004,20 @@
    "records": {
     "R4338": {
      "decode_status": "Non-decrypted",
-     "proposed": "Partially decrypted",
-     "note": "Salvius to Oxenstierna, Hamburg, 8/18 June 1633 (not 1646), signed JAS. Contemporary interlinear decipherment of part of the code on pp. 1-2 (transcribed in targets/oxenstierna1633/glosses_r4338_r4340.tsv); same 1633 code as R4339 and R4340.",
-     "reading": null,
+     "proposed": "Decrypted",
+     "note": "Salvius to Oxenstierna, Hamburg, 8/18 June 1633 (not 1646), signed JAS. Cipher only in two passages (f. 20r last four lines, f. 20v last paragraph), every one of its 38 groups glossed at the time; decoded from those glosses with no hole, read and translated by cyphersolver (8 Dec 2026). Same 1633 code as R4339 and R4340. Not found in print (AOSB II:14 Reg.nr 4668 is another letter).",
+     "reading": [
+      {
+       "file": "targets/oxenstierna1633/reading_r4338.md"
+      },
+      {
+       "file": "targets/oxenstierna1633/translation_r4338_en.md"
+      }
+     ],
      "sent": false,
-     "reading_not_needed": true
+     "transcription": [
+      "targets/oxenstierna1633/transcription_r4338.txt"
+     ]
     },
     "R4339": {
      "decode_status": "Non-decrypted",
@@ -3024,11 +3033,20 @@
     },
     "R4340": {
      "decode_status": "Non-decrypted",
-     "proposed": "Partially decrypted",
-     "note": "Salvius to Oxenstierna, Hamburg, 15 August 1633 (not 1646), signed JASalvius. Contemporary interlinear decipherment on p. 3 (glosses_r4338_r4340.tsv); same 1633 code as R4338 and R4339. Printed with its cipher passages deciphered in AOSB II:14 (2012), Reg.nr 4673.",
-     "reading": null,
+     "proposed": "Decrypted",
+     "note": "Salvius to Oxenstierna, Hamburg, 15 August 1633 (not 1646), signed JASalvius. Cipher on f. 32r ll. 10-11 and f. 32v, every one of its 60 groups glossed at the time; whole letter transcribed, decoded from the glosses with no hole, read and translated by cyphersolver (8 Dec 2026). Printed with its cipher deciphered in AOSB II:14 (2012), Reg.nr 4673; its 18 textual notes match our groups. Same 1633 code as R4338 and R4339. Image order: I26011 = f. 32r, I26013 = f. 32v, I26012 = f. 33r.",
+     "reading": [
+      {
+       "file": "targets/oxenstierna1633/reading_r4340.md"
+      },
+      {
+       "file": "targets/oxenstierna1633/translation_r4340_en.md"
+      }
+     ],
      "sent": false,
-     "reading_not_needed": true
+     "transcription": [
+      "targets/oxenstierna1633/transcription_r4340.txt"
+     ]
     }
    }
   },

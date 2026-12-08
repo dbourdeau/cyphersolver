@@ -34,7 +34,7 @@ HEADWORD = {
     "774": ("Commando", True), "867": ("Courage", True), "1231": ("Erzbischof", True),
     "1328": ("Feind", True), "1332": ("Feldmarschall", True), "1473": ("Fuerst", True),
     "1504": ("Garnison", True), "1523": ("Gefahr", False), "1564": ("Gemuether", True),
-    "1643": (None, False), "1648": ("Gnade", True), "1745": ("Gott", True),
+    "1643": (None, False), "1640": ("Gnade", True), "1745": ("Gott", True),
     "1763": ("Hamburg", True), "1780": (None, False), "1825": ("Herzog", True),
     "1831": ("Herzog von Holstein", True), "1905": ("Hoffnung", False), "1917": ("Holstein", True),
     "1925": ("Hundert", True), "2080": ("kein", True), "2086": ("Kind", True),
@@ -48,7 +48,7 @@ HEADWORD = {
 }
 NO_HEADWORD_NOTE = {
     "449": "gloss Officerer; lies between Armee and Bestallung, so the headword is not Officier (Befehlshaber would fit)",
-    "1643": "gloss H. N:de; stands just below 1648 nadh (Gnade), so a word of the Gnade family, form not settled",
+    "1643": "gloss H. N:de; stands just above 1640 nadh (Gnade; read 1648 until 8 Dec 2026), so a word of the Gnade family, likely Gnaden",
     "1780": "gloss Hart. (before Holsten); lies between Hamburg and Herzog, and 1825 is already Hertig",
     "2337": "gloss maritima loca; lies between Luebeck and Neustadt (a Meer- word would fit)",
     "3319": "gloss Salvius; lies between Status and verehren, where no S-a word can stand: the one clear exception",
@@ -130,7 +130,8 @@ def build() -> str:
     for a, b in breaks:
         out.append(f"  - `{a[1]}` {HEADWORD[a[1]][0]} stands before `{b[1]}` {HEADWORD[b[1]][0]}")
     out.append(f"- {len(rows) - len(used)} codes are given no headword and are not used as bounds (for `1643` a first choice,")
-    out.append("  Gnaden, broke the order against `1648` Gnade and was withdrawn):")
+    out.append("  Gnaden, broke the order against `1648` Gnade and was withdrawn; the code is 1640 on the scan, 8 Dec 2026,")
+    out.append("  and Gnaden then fits, but the bounds are left as computed):")
     for r in rows:
         if HEADWORD[r[1]][0] is None:
             out.append(f"  - `{r[1]}`: {NO_HEADWORD_NOTE[r[1]]}")
