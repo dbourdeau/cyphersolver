@@ -60,7 +60,7 @@
     <dt>Place</dt><dd>Ihnas, Egypt</dd>
     <dt>Language</dt><dd>Arabic</dd>
     <dt>Held at</dt><dd>OeNB, Papyrussammlung, P.Vindob. A. P. 11016 (digital object data.onb.ac.at/dtl/4865249) · 2 fragments, 30.7 x 8.3 cm and 7.3 x 8.7 cm, papyrus, written on both sides. Record title 'Brief in Geheimschrift, ein zweiter Brief und Vertrag, unpubliziert'; keywords Brief, Geheimschrift, Vertrag, Beglaubigung, Iqrar, Unterschrift. 'Digitalisierung und online Beschreibung: Mellon-Projekt (U. Bsees 2015, A. Kaplony 2016)'. Literature: Karabacek, Papyrus Erzherzog Rainer. Fuehrer durch die Ausstellung, Wien 1894, p. 226 no. 8 ('Brief in Geheimschrift')</dd>
-    <dt>Images</dt><dd><a href="https://api.onb.ac.at/iiif/presentation/v3/manifest/DTL_4865249" rel="noopener">ONB IIIF manifest</a> · <a href="http://data.onb.ac.at/dtl/4865249" rel="noopener">OeNB digital object</a> · <a href="https://search.onb.ac.at/primo-explore/search?query=any,contains,Geheimschrift&tab=default_tab&search_scope=ONB_gesamtbestand&vid=ONB&lang=de_DE&offset=0" rel="noopener">OeNB Primo search (Geheimschrift)</a></dd>
+    <dt>Images</dt><dd><a href="https://dbourdeau.github.io/cyphersolver/perf844.html" rel="noopener">Investigation and transcription</a> · <a href="https://api.onb.ac.at/iiif/presentation/v3/manifest/DTL_4865249" rel="noopener">ONB IIIF manifest</a> · <a href="http://data.onb.ac.at/dtl/4865249" rel="noopener">OeNB digital object</a> · <a href="https://search.onb.ac.at/primo-explore/search?query=any,contains,Geheimschrift&tab=default_tab&search_scope=ONB_gesamtbestand&vid=ONB&lang=de_DE&offset=0" rel="noopener">OeNB Primo search (Geheimschrift)</a></dd>
   </dl>
 </section>
 
@@ -82,25 +82,27 @@ THE CIPHER
   Language:       Arabic (expected)
   Held at:        OeNB, Papyrussammlung, P.Vindob. A. P. 11016 (digital object data.onb.ac.at/dtl/4865249); 2 fragments, 30.7 x 8.3 cm and 7.3 x 8.7 cm, papyrus, written on both sides. Record title 'Brief in Geheimschrift, ein zweiter Brief und Vertrag, unpubliziert'; keywords Brief, Geheimschrift, Vertrag, Beglaubigung, Iqrar, Unterschrift. 'Digitalisierung und online Beschreibung: Mellon-Projekt (U. Bsees 2015, A. Kaplony 2016)'. Literature: Karabacek, Papyrus Erzherzog Rainer. Fuehrer durch die Ausstellung, Wien 1894, p. 226 no. 8 ('Brief in Geheimschrift')
   Images/records:
+    - Investigation and transcription: https://dbourdeau.github.io/cyphersolver/perf844.html
     - ONB IIIF manifest: https://api.onb.ac.at/iiif/presentation/v3/manifest/DTL_4865249
     - OeNB digital object: http://data.onb.ac.at/dtl/4865249
     - OeNB Primo search (Geheimschrift): https://search.onb.ac.at/primo-explore/search?query=any,contains,Geheimschrift&amp;tab=default_tab&amp;search_scope=ONB_gesamtbestand&amp;vid=ONB&amp;lang=de_DE&amp;offset=0
 
 WHAT IS KNOWN
-  Status: Seen 15 Nov 2026: the recto opens with 11 lines in a secret script (about 8-12 signs a line, read right to left; Greek/Coptic-like letters, circles, Arabic letter forms, colon-like dividers), followed by an ordinary Arabic letter of about 20 lines naming Ihnas; the verso is an Iqrar (legal declaration) of one Shenute with witness signatures. ONB description: "Brief (?) in Geheimschrift (arabische, griechische, koptische und andere Zeichen); Inhalt unbekannt". Unpublished; no decipherment on or with it. Withheld from the catalogue and the website at the user's request (15 Nov 2026): kept off the site while a decipherment is attempted in targets/vindob11016 (Status: in progress). Do not promote without asking the user.
+  Status: Attempted, open (22 Nov and 7 Dec 2026, targets/vindob11016). The recto opens with 11 lines in a secret script (Greek/Coptic numeral forms, Arabic letter forms, colon dividers, read right to left), followed by an ordinary Arabic letter naming Ihnas; the verso is an iqrar of Shenute with witnesses. Karabacek (1894, Fuehrer no. 844) printed three groups with readings; a fold of each abjad tier (k -&gt; 10-k) fits eight of his nine printed values but gives no continuous reading. Image only 636 px wide; no sibling identified.
   Outcome so far: not yet attempted by the project
   Prior-art check: open as far as checked (15 Nov 2026): not in the ONB Wiener Sammelliste of published Arabic papyri; Arabic Papyrology Database (Munich) inventory search gave nothing; web searches (A.P. 11016, Karabacek 1894, Arabic papyri secret script/cipher) found only Karabacek 1894 p. 226 no. 8 listing it; ONB says content unknown. DECODE, Tomokiyo and GL.htm hold no Arabic papyri.
   Check first: Open the digital object (data.onb.ac.at/dtl/4865249 or the papyrus portal) in a browser that loads it; check that the secret script is legible and long enough; search Karabacek 1894, Kaplony, Bsees and the Mellon Arabic papyri publications for a reading.
   Class A: a sibling letter with a decipherment is in the same volume or series, so matching it is the first move.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/vindob11016/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/vindob11016/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/vindob11016/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -140,7 +142,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/vindob11016/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+2832&amp;target=catalogue+2832
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -158,10 +160,10 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>What is known</h2>
 
 
-<p><b>Status and prior art.</b> Seen 15 Nov 2026: the recto opens with 11 lines in a secret script (about 8-12 signs a line, read right to left; Greek/Coptic-like letters, circles, Arabic letter forms, colon-like dividers), followed by an ordinary Arabic letter of about 20 lines naming Ihnas; the verso is an Iqrar (legal declaration) of one Shenute with witness signatures. ONB description: "Brief (?) in Geheimschrift (arabische, griechische, koptische und andere Zeichen); Inhalt unbekannt". Unpublished; no decipherment on or with it. Withheld from the catalogue and the website at the user's request (15 Nov 2026): kept off the site while a decipherment is attempted in targets/vindob11016 (Status: in progress). Do not promote without asking the user.</p>
+<p><b>Status and prior art.</b> Attempted, open (22 Nov and 7 Dec 2026, targets/vindob11016). The recto opens with 11 lines in a secret script (Greek/Coptic numeral forms, Arabic letter forms, colon dividers, read right to left), followed by an ordinary Arabic letter naming Ihnas; the verso is an iqrar of Shenute with witnesses. Karabacek (1894, Fuehrer no. 844) printed three groups with readings; a fold of each abjad tier (k -&gt; 10-k) fits eight of his nine printed values but gives no continuous reading. Image only 636 px wide; no sibling identified.</p>
 <p><b>Outcome so far.</b> Not yet attempted by the project. Prior-art check: open as far as checked (15 Nov 2026): not in the ONB Wiener Sammelliste of published Arabic papyri; Arabic Papyrology Database (Munich) inventory search gave nothing; web searches (A.P. 11016, Karabacek 1894, Arabic papyri secret script/cipher) found only Karabacek 1894 p. 226 no. 8 listing it; ONB says content unknown. DECODE, Tomokiyo and GL.htm hold no Arabic papyri..</p>
 <p><b>Check first.</b> Open the digital object (data.onb.ac.at/dtl/4865249 or the papyrus portal) in a browser that loads it; check that the secret script is legible and long enough; search Karabacek 1894, Kaplony, Bsees and the Mellon Arabic papyri publications for a reading.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/vindob11016/NOTES.md" rel="noopener">targets/vindob11016/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/vindob11016" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -184,7 +186,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=db48c94d"></script>
+<script src="catalogue-data.js?v=211eee65"></script>
 <script src="site.js?v=15ad66bb"></script>
 </body>
 </html>

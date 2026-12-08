@@ -77,7 +77,7 @@
 <h2 id="what-it-is"><span class="num">01</span> What this project is</h2>
 <p>Cyphersolver is an open ledger of historical ciphers. The ciphers are worked on with AI models. The ledger is also an informal benchmark of what those models can do with them.</p>
 <p>People run the AI models: the project&rsquo;s maintainers and outside contributors.</p>
-<p>The ledger holds 1,052 target records. 515 are the project&rsquo;s own work, 448 were contributed from outside, and 89 are mixed.</p>
+<p>The ledger holds 1,054 target records. 517 are the project&rsquo;s own work, 448 were contributed from outside, and 89 are mixed.</p>
 <p>The ledger is not a critical edition. Its results have not been peer-reviewed in the academic sense.</p>
 <p>Words used on this page:</p>
 <ul>
@@ -105,21 +105,21 @@
 <p>Every image on the site is to be credited to its source: holder, shelfmark, folio, and the route to it (Gallica, DECODE, an archive&rsquo;s viewer, IIIF, an edition). That is the README&rsquo;s rule. It is not checked page by page.</p>
 <p>Images remain under their holders&rsquo; terms. Text is under CC BY 4.0, code under MIT.</p>
 <p>Since 28 October 2026, a document enters the <a href="catalogue.html">catalogue</a> only when its record shows two things. The ciphertext was seen on an image. The usual places for an earlier decipherment were searched: DECODE, Satoshi Tomokiyo&rsquo;s lists, the printed calendar or edition, and the literature. Older entries did not go through this list.</p>
-<p>A record can say whether a reading existed before the project&rsquo;s. 984 of 1,052 records answer. 587 record an earlier reading, complete or partial. In 95 of these it came to light only after the project&rsquo;s reading.</p>
-<p>The write-up checker asks that an earlier reading in print, online, unpublished or partial be credited in the record. 303 of the 347 records concerned do so. An earlier solution that was never published is shown in full only with its author&rsquo;s agreement.</p>
+<p>A record can say whether a reading existed before the project&rsquo;s. 986 of 1,054 records answer. 588 record an earlier reading, complete or partial. In 95 of these it came to light only after the project&rsquo;s reading.</p>
+<p>The write-up checker asks that an earlier reading in print, online, unpublished or partial be credited in the record. 303 of the 348 records concerned do so. An earlier solution that was never published is shown in full only with its author&rsquo;s agreement.</p>
 
 <h2 id="transcription"><span class="num">04</span> Transcription</h2>
 <p>Copying the cipher from the manuscript is a source of error in itself. The records say who transcribed each document.</p>
 <table>
 <thead><tr><th>Transcribed by</th><th>Documents</th></tr></thead>
 <tbody>
-<tr><td>an AI model, from the images</td><td>2,477</td></tr>
+<tr><td>an AI model, from the images</td><td>2,479</td></tr>
 <tr><td>several sources combined</td><td>268</td></tr>
 <tr><td>DECODE</td><td>154</td></tr>
 <tr><td>a printed edition</td><td>125</td></tr>
 <tr><td>a person working for the project</td><td>15</td></tr>
 <tr><td>other, or not stated</td><td>62</td></tr>
-<tr><td><b>All documents</b></td><td><b>3,101</b></td></tr>
+<tr><td><b>All documents</b></td><td><b>3,103</b></td></tr>
 </tbody>
 </table>
 <p>There is no systematic double blind transcription. The notes of some targets compare two transcriptions; the project publishes no overall rate of agreement.</p>
@@ -133,12 +133,12 @@
 <tbody>
 <tr><td>key recovered here by cryptanalysis: from the ciphertext alone, from a plaintext found elsewhere, or from a plaintext next to the cipher</td><td>465</td></tr>
 <tr><td>a key or decipherment that already existed, applied here</td><td>395</td></tr>
-<tr><td>neither key nor text obtained (<code translate="no">not solved</code>)</td><td>140</td></tr>
-<tr><td>not a cipher, or the document could not be reached</td><td>52</td></tr>
-<tr><td><b>All records</b></td><td><b>1,052</b></td></tr>
+<tr><td>neither key nor text obtained (<code translate="no">not solved</code>)</td><td>141</td></tr>
+<tr><td>not a cipher, or the document could not be reached</td><td>53</td></tr>
+<tr><td><b>All records</b></td><td><b>1,054</b></td></tr>
 </tbody>
 </table>
-<p>A negative result is to come with a <b>matched control</b>: a synthetic text of the same length, alphabet and cipher design that the same solver does recover. That is the README&rsquo;s rule. It is not checked: 20 of the 140 <code translate="no">not solved</code> records list a matched control.</p>
+<p>A negative result is to come with a <b>matched control</b>: a synthetic text of the same length, alphabet and cipher design that the same solver does recover. That is the README&rsquo;s rule. It is not checked: 20 of the 141 <code translate="no">not solved</code> records list a matched control.</p>
 <p>A <b>held-out test</b> means finding the key without looking at part of the text, then trying the key on that part. No rule of the project requires it. Some contributors do it and describe it in the target&rsquo;s notes.</p>
 <p>In the protocol some contributors follow, a key found by cryptanalysis is found <b>on part of the text only</b>. The rest is not analysed and serves as validation. The steps are: choose the held-out portion before any work on it; freeze the key with a SHA-256 hash; then decrypt the held-out portion once, with no change to the key. The test passes when the share of letters that make sense reaches 0.85 and beats the best of 200 shuffled keys by at least 0.30. The notes of these targets give the hash, the portion and the score, including when the test fails.</p>
 
@@ -179,8 +179,8 @@
 <tr><td><code translate="no">underdetermined</code></td><td>the search does better than the reading on the real ciphertext: the test cannot decide</td><td>34</td></tr>
 <tr><td><code translate="no">too short</code></td><td>under 40 symbols read, or under 80 letters</td><td>16</td></tr>
 <tr><td><code translate="no">fail</code></td><td>a key fitted to the shuffled text does as well</td><td>11</td></tr>
-<tr><td><code translate="no">not applicable</code></td><td>a transposition, a non-alphabetic plaintext, or symbols with several values (over 10%)</td><td>129</td></tr>
-<tr><td><b>All verdicts</b></td><td></td><td><b>436</b></td></tr>
+<tr><td><code translate="no">not applicable</code></td><td>a transposition, a non-alphabetic plaintext, or symbols with several values (over 10%)</td><td>130</td></tr>
+<tr><td><b>All verdicts</b></td><td></td><td><b>437</b></td></tr>
 </tbody>
 </table>
 <p>The automated checks do not require the test. Of the 405 records whose key was recovered here and whose text was obtained in full or in part, 72 carry no verdict: 67 are results contributed from outside (43 George Lasry, 12 WAINUT, 3 Brice Dudout, 3 Andrew Aymeloglu, 2 Prabal Gupta, 2 Andrew Beling, 1 SeldomPhooey and 1 Malcolm McBratney), 2 are mixed and 3 are the project&rsquo;s own.</p>
