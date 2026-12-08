@@ -43626,63 +43626,68 @@
   {
    "id": 1459,
    "counted": true,
-   "year": 1927,
-   "date": "1924 - 1949",
-   "title": "Secretaría de Gobernación political-police cipher telegrams (DGIPS), elections, Cristero-era arrests of priests, sedition",
-   "correspondents": "Inspectors of the Departamento Confidencial / Oficina de Información Política → Secretaría de Gobernación",
-   "place": "various Mexican states",
-   "language": "Spanish",
+   "year": 1926,
+   "date": "October 1926 to August 1927 (file dates)",
+   "title": "Cipher telegram in the Nuevo Leon file on arrest orders for Catholic priests",
+   "correspondents": "Unconfirmed; filed in the Secretariat of the Interior security records.",
+   "place": "Mexico, Nuevo Leon",
+   "language": "Spanish archival description; manuscript language unverified.",
    "region": "Americas",
    "period": "1901-1950",
-   "shelfmark": "AGN México, Secretaría de Gobernación s. XX, Investigaciones Políticas y Sociales (Galería 2), Generalidades, e.g. caja 0209-0211 (313.1-12, orders against priests, Jan 1927), caja 0223 (7/313.1/19, Melgar, Oaxaca 1926, cipher with translation), caja 0116 (Camisas Doradas, Sonora 1939), caja 0062-0066, 0110-0122, 0141-0202",
-   "folio_note": "About 1,100 expedientes (80 matched \"cifrado\", 1,030 \"cifrados\"; all but one of the latter are DGIPS files), each with one or a few telegrams described \"Telegrama(s) cifrado(s)\"",
-   "cls": "A",
-   "status": "AGN Guía: each record lists \"Telegrama cifrado\" among the contents; one (caja 0223) has \"su traducción\", so translations exist for some; most records do not say whether the cipher is translated.",
-   "why": "Internal security reporting on the Cristero conflict, the 1929 and 1940 elections and right-wing conspiracies; low per item.",
+   "shelfmark": "AGN Mexico, Investigaciones Politicas y Sociales (Galeria 2), Generalidades, caja 0209, expediente 009, clasificacion 313.1-12(1.2)",
+   "folio_note": "One cipher telegram listed in a three-folio file on orders for the arrest of priests. Exact day and endpoints unstated.",
+   "cls": "C",
+   "status": "The exact archive entry identifies one cipher telegram. An original image or reading was not located in the examined sources.",
+   "why": "One catalogued ciphertext document can be ordered by its unique file identifier and classification.",
    "importance": 2,
    "solvability": 2,
-   "difficulty": 2,
-   "score_note": "Scored from the AGN Guía General description during the Oct 2026 Mexico sweep (research/latam_mexico/); not viewed",
-   "verify": "Pull one caja (0209) at AGN to see the system; the translated caja 0223 item may give the key.",
+   "difficulty": 3,
+   "score_note": "A stable file and one cipher witness are identified. Leaf inspection is needed to determine length and any surviving plaintext.",
+   "verify": "Request the explicitly identified cipher telegram, its verso and any accompanying decipherment. Record sender, recipient, day and serial. Compare adjacent political files using those identifying details before counting any other witnesses.",
+   "source": "Archivo General de la Nacion (Mexico), Guia General item MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0209UC009. Exact original survey anchor preserved in the catalogue export.",
    "links": [
     {
-     "label": "AGN IPS caja 0223, Melgar 1926 (with translation)",
-     "href": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0223UC006"
+     "label": "Exact AGN item",
+     "href": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0209UC009"
     },
     {
-     "label": "AGN IPS caja 0209, priests, Nuevo León 1926-27",
-     "href": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0209UC009"
+     "label": "Saved official inventory record by ID",
+     "href": "https://github.com/dbourdeau/cyphersolver/blob/29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3/research/latam_mexico/agn_hits.json"
     }
    ],
    "seen": "catalogue",
-   "source": "AGN México (Guía General) sweep",
-   "prior_art": "open as far as checked (28 Oct 2026: known.py).",
-   "needs_archive_scan": "yes",
-   "access_note": "AGN México reading room or scan order (DGIPS boxes)",
-   "ark": "",
    "access": "archive",
-   "scored": "vetted",
+   "needs_archive_scan": "yes",
+   "repository": "agnmx",
+   "access_note": "Request the exact file from AGN. The public item endpoint returned HTTP 403 on 8 December 2026; its official record survives in the linked project export.",
    "vetting": {
-    "date": "2026-10-29",
-    "by": "claude vetting batch 01",
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
     "seen": {
      "kind": "not online",
-     "where": "AGN Guia records caja 0223 and caja 0209 (links in lead); catalogue descriptions only, no images online.",
-     "extent": "About 1,100 expedientes, each with one or a few 'Telegrama(s) cifrado(s)'; caja 0223 (Melgar 1926) has a translation.",
-     "cipher": "AGN Guia lists 'Telegrama cifrado' in the contents of DGIPS files; only caja 0223 states a translation; the cipher system is unknown and probably varies between inspectors."
+     "where": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0209UC009 (also in the linked official inventory export)",
+     "extent": "One cipher telegram listed in a three-folio file on orders for the arrest of priests. Exact day and endpoints unstated.",
+     "cipher": "The exact record independently lists \"Telegrama cifrado\". Its three folios require inspection."
     },
     "prior_art": {
-     "decode": "Repo DECODE dumps searched (Gobernacion, Investigaciones Politicas y Sociales, Melgar): no record; not on DECODE.",
-     "tomokiyo": "No Tomokiyo page on DGIPS telegrams found.",
-     "lasry": "No Lasry paper found.",
-     "edition": "No edition found by web search; the Cristero-era political-police files have historiography but none on the cipher telegrams was found.",
-     "literature": "Web search found no study of these telegram ciphers."
+     "decode": "Searches by file and case name did not locate an exact DECODE record.",
+     "tomokiyo": "No exact reading located in indexed Cryptiana searches.",
+     "lasry": "No exact matched paper or reading surfaced by case, date and archive series.",
+     "edition": "Exact cote, classification and topical Cristero-era edition searches produced no identified reading for this telegram.",
+     "literature": "Public searches and the earlier DGIPS survey gave wider historical context without an identified reading of this specific wire."
     },
-    "key_check": "No Gobernacion telegram key held. Telegrams with translation (caja 0223) would give cribs. Likely a large mixed set that needs a per-file pick.",
-    "duplicates": "known.py on the shelfmark, series name and correspondents (all leads/candidates self-hits only; no catalogue, DECODE-dump, NOTES or SOLVED_* hit).",
-    "verdict": "open"
+    "key_check": "No applicable key is named. The separately translated Melgar 1926 case, caja 0223 exp. 006, is a possible comparator, not an identified reading or known key for this wire.",
+    "duplicates": "This record preserves the already cited 0209/009 cipher. It excludes other DGIPS files, including separately numbered entries and the translated Melgar wire.",
+    "searches": [
+     {
+      "query": "0209UC009, 313.1-12(1.2), sacerdotes catolicos, Nuevo Leon, 1926-1927",
+      "result": "The original institutional description survives in the official catalogue export. No matched reading surfaced."
+     }
+    ]
    },
-   "repository": "agnmx"
+   "scored": "vetted",
+   "ark": ""
   },
   {
    "id": 1460,
@@ -171691,6 +171696,2558 @@
    "ark": "",
    "scored": "vetted",
    "repository": "unidentified"
+  },
+  {
+   "id": 4798,
+   "counted": true,
+   "year": 1694,
+   "date": "25 March 1694",
+   "title": "Alice Kenyon's partly coded family letter, 25 March 1694",
+   "correspondents": "Alice Kenyon. Recipient unstated in this item. Roger Kenyon is the likely correspondent in this family series.",
+   "place": "England, Lancashire",
+   "language": "English (inferred from provenance)",
+   "region": "England",
+   "period": "1651-1700",
+   "shelfmark": "Lancashire Archives, DDKE/9/67/34",
+   "folio_note": "One separately dated family letter. Its cipher extent is unrecorded.",
+   "cls": "C",
+   "status": "The official item description identifies concealed text. No published reading surfaced in the sources checked. The original is required to identify the system and inspect annotations.",
+   "why": "The archive identifies a dated witness with an exact ordering reference.",
+   "importance": 2,
+   "solvability": 3,
+   "difficulty": 3,
+   "score_note": "Exact witness identified. Remaining coded length and any clear counterpart await scans.",
+   "verify": "Request both sides and the address leaf. Check where the code appears and compare nearby dated letters and printed excerpts before counting parallel versions.",
+   "source": "Discovery archive item 5e3529ae-bb7a-48f8-8b8e-377bee358586, Lancashire Archives, DDKE/9/67/34.",
+   "links": [
+    {
+     "label": "Exact UK Discovery record",
+     "href": "https://discovery.nationalarchives.gov.uk/details/r/5e3529ae-bb7a-48f8-8b8e-377bee358586"
+    },
+    {
+     "label": "HMC Kenyon papers calendar",
+     "href": "https://archive.org/details/manlordkenyon00greauoft"
+    },
+    {
+     "label": "Lancashire research and archival references",
+     "href": "https://eprints.lancs.ac.uk/169405/1/Robin_Sarah_Manuscript.pdf#page=297"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://discovery.nationalarchives.gov.uk/details/r/5e3529ae-bb7a-48f8-8b8e-377bee358586",
+     "extent": "One separately dated family letter. Its cipher extent is unrecorded.",
+     "cipher": "The exact archive description says \"family news, partly in code\". Discovery marks this item as undigitised."
+    },
+    "prior_art": {
+     "decode": "No exact witness surfaced in the indexed DECODE or local catalogue searches.",
+     "tomokiyo": "Cryptiana and Tomokiyo comparison found no matched reading for this holding.",
+     "lasry": "Searches of indexed Lasry and HistoCrypt material did not identify a reading of this item.",
+     "edition": "HMC Kenyon manuscripts entry 866 is from Alice to Roger, dated 29 March, and prints a selected reading. Searches of the calendar for 25 March did not identify this dated item. The separate original's codes must be compared with correspondence from the same week.",
+     "literature": "HMC Kenyon manuscripts entry 866 is from Alice to Roger, dated 29 March, and prints a selected reading. Searches of the calendar for 25 March did not identify this dated item. The separate original's codes must be compared with correspondence from the same week."
+    },
+    "key_check": "No published table assigned to these letters was found. Other Kenyon letters are excerpted in the HMC calendar and may help identify the system after the manuscripts arrive.",
+    "duplicates": "The exact reference, matching date and author were checked. The published and separately dated examples above remain outside this target. Undated family papers await collation.",
+    "searches": [
+     {
+      "query": "\"Lancashire Archives, DDKE/9/67/34\" 5e3529ae-bb7a-48f8-8b8e-377bee358586 25 March 1694 Alice Kenyon. Recipient unstated in this item. Roger Kenyon is the likely correspondent in this family series. cipher",
+      "result": "Exact official archive metadata verified. The sources checked identified no matching published reading."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "unidentified"
+  },
+  {
+   "id": 4799,
+   "counted": true,
+   "year": 1694,
+   "date": "2 April 1694",
+   "title": "Alice Kenyon's partly coded letter on Parliament and family news, 2 April 1694",
+   "correspondents": "Alice Kenyon. Recipient unstated in this item. Roger Kenyon is likely from the shared filing context.",
+   "place": "England, Lancashire",
+   "language": "English (inferred from provenance)",
+   "region": "England",
+   "period": "1651-1700",
+   "shelfmark": "Lancashire Archives, DDKE/9/67/39",
+   "folio_note": "One separately dated family letter. Its cipher extent is unrecorded.",
+   "cls": "C",
+   "status": "The official item description identifies concealed text. No published reading surfaced in the sources checked. The original is required to identify the system and inspect annotations.",
+   "why": "The archive identifies a dated witness with an exact ordering reference.",
+   "importance": 2,
+   "solvability": 3,
+   "difficulty": 3,
+   "score_note": "Exact witness identified. Remaining coded length and any clear counterpart await scans.",
+   "verify": "Request both sides and the address leaf. Check where the code appears and compare nearby dated letters and printed excerpts before counting parallel versions.",
+   "source": "Discovery archive item 94951812-3404-4d90-88e5-83531734ec87, Lancashire Archives, DDKE/9/67/39.",
+   "links": [
+    {
+     "label": "Exact UK Discovery record",
+     "href": "https://discovery.nationalarchives.gov.uk/details/r/94951812-3404-4d90-88e5-83531734ec87"
+    },
+    {
+     "label": "HMC Kenyon papers calendar",
+     "href": "https://archive.org/details/manlordkenyon00greauoft"
+    },
+    {
+     "label": "Lancashire research and archival references",
+     "href": "https://eprints.lancs.ac.uk/169405/1/Robin_Sarah_Manuscript.pdf#page=297"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://discovery.nationalarchives.gov.uk/details/r/94951812-3404-4d90-88e5-83531734ec87",
+     "extent": "One separately dated family letter. Its cipher extent is unrecorded.",
+     "cipher": "The exact archive description says \"family news; partly in code\". Discovery marks this item as undigitised."
+    },
+    "prior_art": {
+     "decode": "No exact witness surfaced in the indexed DECODE or local catalogue searches.",
+     "tomokiyo": "Cryptiana and Tomokiyo comparison found no matched reading for this holding.",
+     "lasry": "Searches of indexed Lasry and HistoCrypt material did not identify a reading of this item.",
+     "edition": "HMC no. 866 is dated 29 March. Sarah Robin's thesis cites an independently dated 3 April letter, DDKE/Box 48/26. The 2 April catalogue item is separately filed and refers to the expected end of Parliament. No same dated reading was found in the calendar or thesis references.",
+     "literature": "HMC no. 866 is dated 29 March. Sarah Robin's thesis cites an independently dated 3 April letter, DDKE/Box 48/26. The 2 April catalogue item is separately filed and refers to the expected end of Parliament. No same dated reading was found in the calendar or thesis references."
+    },
+    "key_check": "No published table assigned to these letters was found. Other Kenyon letters are excerpted in the HMC calendar and may help identify the system after the manuscripts arrive.",
+    "duplicates": "The exact reference, matching date and author were checked. The published and separately dated examples above remain outside this target. Undated family papers await collation.",
+    "searches": [
+     {
+      "query": "\"Lancashire Archives, DDKE/9/67/39\" 94951812-3404-4d90-88e5-83531734ec87 2 April 1694 Alice Kenyon. Recipient unstated in this item. Roger Kenyon is likely from the shared filing context. cipher",
+      "result": "Exact official archive metadata verified. The sources checked identified no matching published reading."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "unidentified"
+  },
+  {
+   "id": 4800,
+   "counted": true,
+   "year": 1694,
+   "date": "14 December 1694",
+   "title": "Alice Kenyon's partly coded family letter, 14 December 1694",
+   "correspondents": "Alice Kenyon. Recipient unstated in this item. Roger Kenyon is likely from the shared filing context.",
+   "place": "England, Lancashire",
+   "language": "English (inferred from provenance)",
+   "region": "England",
+   "period": "1651-1700",
+   "shelfmark": "Lancashire Archives, DDKE/9/67/71",
+   "folio_note": "One separately dated family letter. Its cipher extent is unrecorded.",
+   "cls": "C",
+   "status": "The official item description identifies concealed text. No published reading surfaced in the sources checked. The original is required to identify the system and inspect annotations.",
+   "why": "The archive identifies a dated witness with an exact ordering reference.",
+   "importance": 2,
+   "solvability": 3,
+   "difficulty": 3,
+   "score_note": "Exact witness identified. Remaining coded length and any clear counterpart await scans.",
+   "verify": "Request both sides and the address leaf. Check where the code appears and compare nearby dated letters and printed excerpts before counting parallel versions.",
+   "source": "Discovery archive item a9511d28-9e1e-49aa-b572-a2621290c59c, Lancashire Archives, DDKE/9/67/71.",
+   "links": [
+    {
+     "label": "Exact UK Discovery record",
+     "href": "https://discovery.nationalarchives.gov.uk/details/r/a9511d28-9e1e-49aa-b572-a2621290c59c"
+    },
+    {
+     "label": "HMC Kenyon papers calendar",
+     "href": "https://archive.org/details/manlordkenyon00greauoft"
+    },
+    {
+     "label": "Lancashire research and archival references",
+     "href": "https://eprints.lancs.ac.uk/169405/1/Robin_Sarah_Manuscript.pdf#page=297"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://discovery.nationalarchives.gov.uk/details/r/a9511d28-9e1e-49aa-b572-a2621290c59c",
+     "extent": "One separately dated family letter. Its cipher extent is unrecorded.",
+     "cipher": "The exact archive description says \"family news, partly in code\". Discovery marks this item as undigitised."
+    },
+    "prior_art": {
+     "decode": "No exact witness surfaced in the indexed DECODE or local catalogue searches.",
+     "tomokiyo": "Cryptiana and Tomokiyo comparison found no matched reading for this holding.",
+     "lasry": "Searches of indexed Lasry and HistoCrypt material did not identify a reading of this item.",
+     "edition": "HMC no. 902 of the same date is from Lady Standish to Roger, while HMC no. 906 is from Alice on 18 December. The printed selections do not identify an Alice letter of 14 December.",
+     "literature": "HMC no. 902 of the same date is from Lady Standish to Roger, while HMC no. 906 is from Alice on 18 December. The printed selections do not identify an Alice letter of 14 December."
+    },
+    "key_check": "No published table assigned to these letters was found. Other Kenyon letters are excerpted in the HMC calendar and may help identify the system after the manuscripts arrive.",
+    "duplicates": "The exact reference, matching date and author were checked. The published and separately dated examples above remain outside this target. Undated family papers await collation.",
+    "searches": [
+     {
+      "query": "\"Lancashire Archives, DDKE/9/67/71\" a9511d28-9e1e-49aa-b572-a2621290c59c 14 December 1694 Alice Kenyon. Recipient unstated in this item. Roger Kenyon is likely from the shared filing context. cipher",
+      "result": "Exact official archive metadata verified. The sources checked identified no matching published reading."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "unidentified"
+  },
+  {
+   "id": 4801,
+   "counted": true,
+   "year": 1694,
+   "date": "16 December 1694",
+   "title": "Alice Kenyon's partly coded letter mentioning Lady Willoughby's illness, 16 December 1694",
+   "correspondents": "Alice Kenyon. Recipient unstated in this item. Roger Kenyon is likely from the shared filing context.",
+   "place": "England, Lancashire",
+   "language": "English (inferred from provenance)",
+   "region": "England",
+   "period": "1651-1700",
+   "shelfmark": "Lancashire Archives, DDKE/9/67/76",
+   "folio_note": "One separately dated family letter. Its cipher extent is unrecorded.",
+   "cls": "C",
+   "status": "The official item description identifies concealed text. No published reading surfaced in the sources checked. The original is required to identify the system and inspect annotations.",
+   "why": "The archive identifies a dated witness with an exact ordering reference.",
+   "importance": 2,
+   "solvability": 3,
+   "difficulty": 3,
+   "score_note": "Exact witness identified. Remaining coded length and any clear counterpart await scans.",
+   "verify": "Request both sides and the address leaf. Check where the code appears and compare nearby dated letters and printed excerpts before counting parallel versions.",
+   "source": "Discovery archive item e036f277-11b6-4b89-91bb-c1bbcebb048a, Lancashire Archives, DDKE/9/67/76.",
+   "links": [
+    {
+     "label": "Exact UK Discovery record",
+     "href": "https://discovery.nationalarchives.gov.uk/details/r/e036f277-11b6-4b89-91bb-c1bbcebb048a"
+    },
+    {
+     "label": "HMC Kenyon papers calendar",
+     "href": "https://archive.org/details/manlordkenyon00greauoft"
+    },
+    {
+     "label": "Lancashire research and archival references",
+     "href": "https://eprints.lancs.ac.uk/169405/1/Robin_Sarah_Manuscript.pdf#page=297"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://discovery.nationalarchives.gov.uk/details/r/e036f277-11b6-4b89-91bb-c1bbcebb048a",
+     "extent": "One separately dated family letter. Its cipher extent is unrecorded.",
+     "cipher": "The exact archive description says \"family news, partly in code\". Discovery marks this item as undigitised."
+    },
+    "prior_art": {
+     "decode": "No exact witness surfaced in the indexed DECODE or local catalogue searches.",
+     "tomokiyo": "Cryptiana and Tomokiyo comparison found no matched reading for this holding.",
+     "lasry": "Searches of indexed Lasry and HistoCrypt material did not identify a reading of this item.",
+     "edition": "HMC nos. 904 and 905 have the date 16 December but the senders are William Haydock and Lady Standish. No. 906 is Alice's 18 December dispatch and describes different matters. No printed reading of the 16 December message surfaced.",
+     "literature": "HMC nos. 904 and 905 have the date 16 December but the senders are William Haydock and Lady Standish. No. 906 is Alice's 18 December dispatch and describes different matters. No printed reading of the 16 December message surfaced."
+    },
+    "key_check": "No published table assigned to these letters was found. Other Kenyon letters are excerpted in the HMC calendar and may help identify the system after the manuscripts arrive.",
+    "duplicates": "The exact reference, matching date and author were checked. The published and separately dated examples above remain outside this target. Undated family papers await collation.",
+    "searches": [
+     {
+      "query": "\"Lancashire Archives, DDKE/9/67/76\" e036f277-11b6-4b89-91bb-c1bbcebb048a 16 December 1694 Alice Kenyon. Recipient unstated in this item. Roger Kenyon is likely from the shared filing context. cipher",
+      "result": "Exact official archive metadata verified. The sources checked identified no matching published reading."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "unidentified"
+  },
+  {
+   "id": 4802,
+   "counted": true,
+   "year": 1921,
+   "date": "5 January 1921 (catalogue date)",
+   "title": "Governor Byatt's original coded telegram on Tanganyika debts",
+   "correspondents": "Governor Horace Byatt to the Colonial Office (file provenance)",
+   "place": "Tanganyika Territory and London",
+   "language": "English (inferred from provenance)",
+   "region": "Other",
+   "period": "1901-1950",
+   "shelfmark": "The National Archives, CO 323/851/17",
+   "folio_note": "One original coded telegram. Committee minutes and related papers in the unit are outside the target.",
+   "cls": "C",
+   "status": "The official item description identifies concealed text. No published reading surfaced in the sources checked. The original is required to identify the system and inspect annotations.",
+   "why": "The archive identifies a dated witness with an exact ordering reference.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Exact witness identified. Remaining coded length and any clear counterpart await scans.",
+   "verify": "Request the cipher pages, backs, and related clear copies. Record headings, annotations, serials or endorsements for comparison against other archives.",
+   "source": "Discovery archive item C9733960, The National Archives, CO 323/851/17.",
+   "links": [
+    {
+     "label": "Exact UK Discovery record",
+     "href": "https://discovery.nationalarchives.gov.uk/details/r/C9733960"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://discovery.nationalarchives.gov.uk/details/r/C9733960",
+     "extent": "One original coded telegram. Committee minutes and related papers in the unit are outside the target.",
+     "cipher": "The exact archive description says \"includes original coded telegram\". Discovery marks this item as undigitised."
+    },
+    "prior_art": {
+     "decode": "No exact witness surfaced in the indexed DECODE or local catalogue searches.",
+     "tomokiyo": "Cryptiana and Tomokiyo comparison found no matched reading for this holding.",
+     "lasry": "Searches of indexed Lasry and HistoCrypt material did not identify a reading of this item.",
+     "edition": "Exact reference, date, governor, and debt or liquidation searches found no matching published reading. The file includes Board of Trade material and minutes of 28 February. Those clear documents are excluded and may preserve a crib.",
+     "literature": "Exact reference, date, governor, and debt or liquidation searches found no matching published reading. The file includes Board of Trade material and minutes of 28 February. Those clear documents are excluded and may preserve a crib."
+    },
+    "key_check": "No exact key is cited in the catalogue or matched in the sources examined. Check candidate tables or plain copies once the cipher side is accessible.",
+    "duplicates": "Exact shelfmark, dates and named participants checked against project catalogue, leads and public records. No matched witness found.",
+    "searches": [
+     {
+      "query": "\"The National Archives, CO 323/851/17\" C9733960 5 January 1921 (catalogue date) Governor Horace Byatt to the Colonial Office (file provenance) cipher",
+      "result": "Exact official archive metadata verified. The sources checked identified no matching published reading."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "tna"
+  },
+  {
+   "id": 4803,
+   "counted": true,
+   "year": 1628,
+   "date": "31 August / 10 September 1628 (archive dates)",
+   "title": "Louis XIII to Philippe de Harlay, comte de Césy, partly ciphered dispatch, 1628",
+   "correspondents": "Louis XIII to Philippe de Harlay, comte de Césy",
+   "place": "France to Constantinople",
+   "language": "French (inferred from provenance)",
+   "region": "France",
+   "period": "1611-1650",
+   "shelfmark": "The National Archives, SP 78/83/62, f. 147",
+   "folio_note": "One dispatch at f. 147, partly in cipher. Length and annotation status require manuscript inspection.",
+   "cls": "C",
+   "status": "The official item description identifies concealed text. No published reading surfaced in the sources checked. The original is required to identify the system and inspect annotations.",
+   "why": "The archive identifies a dated witness with an exact ordering reference.",
+   "importance": 3,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Exact witness identified. Remaining coded length and any clear counterpart await scans.",
+   "verify": "Request the cipher pages, backs, and related clear copies. Record headings, annotations, serials or endorsements for comparison against other archives.",
+   "source": "Discovery archive item C7324533, The National Archives, SP 78/83/62, f. 147.",
+   "links": [
+    {
+     "label": "Exact UK Discovery record",
+     "href": "https://discovery.nationalarchives.gov.uk/details/r/C7324533"
+    },
+    {
+     "label": "Richelieu correspondence edition",
+     "href": "https://fr.scribd.com/document/589156583/Richelieu-Lettres-Instructions-Diplomatiques-Et-Papiers-Tome-VIII"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://discovery.nationalarchives.gov.uk/details/r/C7324533",
+     "extent": "One dispatch at f. 147, partly in cipher. Length and annotation status require manuscript inspection.",
+     "cipher": "The exact archive description says \"partly in cipher\". Discovery marks this item as undigitised."
+    },
+    "prior_art": {
+     "decode": "No exact witness surfaced in the indexed DECODE or local catalogue searches.",
+     "tomokiyo": "Cryptiana and Tomokiyo comparison found no matched reading for this holding.",
+     "lasry": "Searches of indexed Lasry and HistoCrypt material did not identify a reading of this item.",
+     "edition": "Searches for Césy under both dates, the exact SP reference, and the Richelieu and France–Levant documentary editions found no reading matched to this witness. The published 1620s Sanson Napollon letters and other Levant correspondence are different routes.",
+     "literature": "Searches for Césy under both dates, the exact SP reference, and the Richelieu and France–Levant documentary editions found no reading matched to this witness. The published 1620s Sanson Napollon letters and other Levant correspondence are different routes."
+    },
+    "key_check": "No exact key is cited in the catalogue or matched in the sources examined. Check candidate tables or plain copies once the cipher side is accessible.",
+    "duplicates": "Exact shelfmark, dates and named participants checked against project catalogue, leads and public records. No matched witness found.",
+    "searches": [
+     {
+      "query": "\"The National Archives, SP 78/83/62, f. 147\" C7324533 31 August / 10 September 1628 (archive dates) Louis XIII to Philippe de Harlay, comte de Césy cipher",
+      "result": "Exact official archive metadata verified. The sources checked identified no matching published reading."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "tna"
+  },
+  {
+   "id": 4804,
+   "counted": true,
+   "year": 1927,
+   "date": "January 1927",
+   "title": "Cipher telegram filed with the Villa Acuña investigations",
+   "correspondents": "Unconfirmed; filed in the Secretariat of the Interior security records.",
+   "place": "Villa Acuña, Coahuila",
+   "language": "Spanish archival description; manuscript language unverified.",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "AGN México, Investigaciones Políticas y Sociales (Galería 2), Generalidades, caja 0013, expediente 004, clasificación 017.3-4",
+   "folio_note": "The 30-folio file concerns investigations and denunciations in Villa Acuña and separately lists one cipher telegram. Wire direction and exact day are not identified.",
+   "cls": "C",
+   "status": "The exact archive entry identifies one cipher telegram. An original image or reading was not located in the examined sources.",
+   "why": "One catalogued ciphertext document can be ordered by its unique file identifier and classification.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "A stable file and one cipher witness are identified. Leaf inspection is needed to determine length and any surviving plaintext.",
+   "verify": "Request the explicitly identified cipher telegram, its verso and any accompanying decipherment. Record sender, recipient, day and serial. Compare adjacent political files using those identifying details before counting any other witnesses.",
+   "source": "Archivo General de la Nación (Mexico), Guía General item MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0013UC004. Checked against the project October 2026 export of the official inventory.",
+   "links": [
+    {
+     "label": "Exact AGN item",
+     "href": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0013UC004"
+    },
+    {
+     "label": "Saved official inventory record by ID",
+     "href": "https://github.com/dbourdeau/cyphersolver/blob/29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3/research/latam_mexico/agn_hits.json"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "repository": "agnmx",
+   "access_note": "Request the exact file from AGN. The public item endpoint returned HTTP 403 on 8 December 2026; its official record survives in the linked project export.",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0013UC004 (exact item ID also preserved in the linked institutional catalogue export)",
+     "extent": "The 30-folio file concerns investigations and denunciations in Villa Acuña and separately lists one cipher telegram. Wire direction and exact day are not identified.",
+     "cipher": "Official archive content explicitly lists \"Telegrama cifrado\". No manuscript image was inspected."
+    },
+    "prior_art": {
+     "decode": "Searches by file and case name did not locate an exact DECODE record.",
+     "tomokiyo": "No exact reading located in indexed Cryptiana searches.",
+     "lasry": "No exact matched paper or reading surfaced by case, date and archive series.",
+     "edition": "No edition of this exact file or identifiable cipher message found in named-subject and archive-index searches. Narváez documents other military and diplomatic series. Internal copies remain to be collated.",
+     "literature": "Public searches and the earlier DGIPS survey gave wider historical context without an identified reading of this specific wire."
+    },
+    "key_check": "No applicable key is named. The separately translated Melgar 1926 case, caja 0223 exp. 006, is a possible comparator, not an identified reading or known key for this wire.",
+    "duplicates": "The former series-wide entry #1459 is now restricted to its already cited 0209/009 file. This exact file has different catalogue identifiers, named subjects or locations. No exact duplicate was found in the existing catalogue. Check addresses and serials when scans arrive.",
+    "searches": [
+     {
+      "query": "017.3-4; MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0013UC004; Cipher telegram filed with the Villa Acuña investigations; January 1927",
+      "result": "Exact official archival record located in the project export. No matching publication or decryption surfaced."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted"
+  },
+  {
+   "id": 4805,
+   "counted": true,
+   "year": 1926,
+   "date": "January 1926",
+   "title": "Cipher telegram in the Juan Espinosa Bávara file",
+   "correspondents": "Unconfirmed; filed in the Secretariat of the Interior security records.",
+   "place": "Sinaloa",
+   "language": "Spanish archival description; manuscript language unverified.",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "AGN México, Investigaciones Políticas y Sociales (Galería 2), Generalidades, caja 0014, expediente 027, clasificación 018.11.(5.1)-9",
+   "folio_note": "The two-folio file names Juan Espinosa Bávara and specifically describes a cipher telegram. His role as sender, recipient or subject needs manuscript confirmation.",
+   "cls": "C",
+   "status": "The exact archive entry identifies one cipher telegram. An original image or reading was not located in the examined sources.",
+   "why": "One catalogued ciphertext document can be ordered by its unique file identifier and classification.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "A stable file and one cipher witness are identified. Leaf inspection is needed to determine length and any surviving plaintext.",
+   "verify": "Request the explicitly identified cipher telegram, its verso and any accompanying decipherment. Record sender, recipient, day and serial. Compare adjacent political files using those identifying details before counting any other witnesses.",
+   "source": "Archivo General de la Nación (Mexico), Guía General item MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0014UC027. Checked against the project October 2026 export of the official inventory.",
+   "links": [
+    {
+     "label": "Exact AGN item",
+     "href": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0014UC027"
+    },
+    {
+     "label": "Saved official inventory record by ID",
+     "href": "https://github.com/dbourdeau/cyphersolver/blob/29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3/research/latam_mexico/agn_hits.json"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "repository": "agnmx",
+   "access_note": "Request the exact file from AGN. The public item endpoint returned HTTP 403 on 8 December 2026; its official record survives in the linked project export.",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0014UC027 (exact item ID also preserved in the linked institutional catalogue export)",
+     "extent": "The two-folio file names Juan Espinosa Bávara and specifically describes a cipher telegram. His role as sender, recipient or subject needs manuscript confirmation.",
+     "cipher": "Official archive content explicitly lists \"telegrama cifrado\". No manuscript image was inspected."
+    },
+    "prior_art": {
+     "decode": "Searches by file and case name did not locate an exact DECODE record.",
+     "tomokiyo": "No exact reading located in indexed Cryptiana searches.",
+     "lasry": "No exact matched paper or reading surfaced by case, date and archive series.",
+     "edition": "No edition of this exact file or identifiable cipher message found in named-subject and archive-index searches. Narváez documents other military and diplomatic series. Internal copies remain to be collated.",
+     "literature": "Public searches and the earlier DGIPS survey gave wider historical context without an identified reading of this specific wire."
+    },
+    "key_check": "No applicable key is named. The separately translated Melgar 1926 case, caja 0223 exp. 006, is a possible comparator, not an identified reading or known key for this wire.",
+    "duplicates": "The former series-wide entry #1459 is now restricted to its already cited 0209/009 file. This exact file has different catalogue identifiers, named subjects or locations. No exact duplicate was found in the existing catalogue. Check addresses and serials when scans arrive.",
+    "searches": [
+     {
+      "query": "018.11.(5.1)-9; MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0014UC027; Cipher telegram in the Juan Espinosa Bávara file; January 1926",
+      "result": "Exact official archival record located in the project export. No matching publication or decryption surfaced."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted"
+  },
+  {
+   "id": 4806,
+   "counted": true,
+   "year": 1924,
+   "date": "September 1924",
+   "title": "Cipher telegram filed with the inquiry into a mission of American industrialists",
+   "correspondents": "Unconfirmed; filed in the Secretariat of the Interior security records.",
+   "place": "Mexico City",
+   "language": "Spanish archival description; manuscript language unverified.",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "AGN México, Investigaciones Políticas y Sociales (Galería 2), Generalidades, caja 0014, expediente 028, clasificación 018.11.(5.1).-10",
+   "folio_note": "The three-folio file describes an inquiry into the activities of American industrialists and expressly lists one cipher telegram. Its correspondents are unstated.",
+   "cls": "C",
+   "status": "The exact archive entry identifies one cipher telegram. An original image or reading was not located in the examined sources.",
+   "why": "One catalogued ciphertext document can be ordered by its unique file identifier and classification.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "A stable file and one cipher witness are identified. Leaf inspection is needed to determine length and any surviving plaintext.",
+   "verify": "Request the explicitly identified cipher telegram, its verso and any accompanying decipherment. Record sender, recipient, day and serial. Compare adjacent political files using those identifying details before counting any other witnesses.",
+   "source": "Archivo General de la Nación (Mexico), Guía General item MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0014UC028. Checked against the project October 2026 export of the official inventory.",
+   "links": [
+    {
+     "label": "Exact AGN item",
+     "href": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0014UC028"
+    },
+    {
+     "label": "Saved official inventory record by ID",
+     "href": "https://github.com/dbourdeau/cyphersolver/blob/29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3/research/latam_mexico/agn_hits.json"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "repository": "agnmx",
+   "access_note": "Request the exact file from AGN. The public item endpoint returned HTTP 403 on 8 December 2026; its official record survives in the linked project export.",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0014UC028 (exact item ID also preserved in the linked institutional catalogue export)",
+     "extent": "The three-folio file describes an inquiry into the activities of American industrialists and expressly lists one cipher telegram. Its correspondents are unstated.",
+     "cipher": "Official archive content explicitly lists \"Telegrama cifrado\". No manuscript image was inspected."
+    },
+    "prior_art": {
+     "decode": "Searches by file and case name did not locate an exact DECODE record.",
+     "tomokiyo": "No exact reading located in indexed Cryptiana searches.",
+     "lasry": "No exact matched paper or reading surfaced by case, date and archive series.",
+     "edition": "No edition of this exact file or identifiable cipher message found in named-subject and archive-index searches. Narváez documents other military and diplomatic series. Internal copies remain to be collated.",
+     "literature": "Public searches and the earlier DGIPS survey gave wider historical context without an identified reading of this specific wire."
+    },
+    "key_check": "No applicable key is named. The separately translated Melgar 1926 case, caja 0223 exp. 006, is a possible comparator, not an identified reading or known key for this wire.",
+    "duplicates": "The former series-wide entry #1459 is now restricted to its already cited 0209/009 file. This exact file has different catalogue identifiers, named subjects or locations. No exact duplicate was found in the existing catalogue. Check addresses and serials when scans arrive.",
+    "searches": [
+     {
+      "query": "018.11.(5.1).-10; MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0014UC028; Cipher telegram filed with the inquiry into a mission of American industrialists; September 1924",
+      "result": "Exact official archival record located in the project export. No matching publication or decryption surfaced."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted"
+  },
+  {
+   "id": 4807,
+   "counted": true,
+   "year": 1926,
+   "date": "September 1926–January 1928 (file dates)",
+   "title": "Cipher telegram in the Vidal Tenorio investigation file",
+   "correspondents": "Unconfirmed; filed in the Secretariat of the Interior security records.",
+   "place": "Chihuahua and Veracruz (file coverage)",
+   "language": "Spanish archival description; manuscript language unverified.",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "AGN México, Investigaciones Políticas y Sociales (Galería 2), Generalidades, caja 0225, expediente 003, clasificación 313.1/64",
+   "folio_note": "The eleven-folio file distinguishes the cipher telegram from a manuscript and newspaper cuttings. It concerns the investigation into Vidal Tenorio, but the description does not assign that name to a message header.",
+   "cls": "C",
+   "status": "The exact archive entry identifies one cipher telegram. An original image or reading was not located in the examined sources.",
+   "why": "One catalogued ciphertext document can be ordered by its unique file identifier and classification.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "A stable file and one cipher witness are identified. Leaf inspection is needed to determine length and any surviving plaintext.",
+   "verify": "Request the explicitly identified cipher telegram, its verso and any accompanying decipherment. Record sender, recipient, day and serial. Compare adjacent political files using those identifying details before counting any other witnesses.",
+   "source": "Archivo General de la Nación (Mexico), Guía General item MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0225UC003. Checked against the project October 2026 export of the official inventory.",
+   "links": [
+    {
+     "label": "Exact AGN item",
+     "href": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0225UC003"
+    },
+    {
+     "label": "Saved official inventory record by ID",
+     "href": "https://github.com/dbourdeau/cyphersolver/blob/29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3/research/latam_mexico/agn_hits.json"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "repository": "agnmx",
+   "access_note": "Request the exact file from AGN. The public item endpoint returned HTTP 403 on 8 December 2026; its official record survives in the linked project export.",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0225UC003 (exact item ID also preserved in the linked institutional catalogue export)",
+     "extent": "The eleven-folio file distinguishes the cipher telegram from a manuscript and newspaper cuttings. It concerns the investigation into Vidal Tenorio, but the description does not assign that name to a message header.",
+     "cipher": "Official archive content explicitly lists \"telegrama cifrado\". No manuscript image was inspected."
+    },
+    "prior_art": {
+     "decode": "Searches by file and case name did not locate an exact DECODE record.",
+     "tomokiyo": "No exact reading located in indexed Cryptiana searches.",
+     "lasry": "No exact matched paper or reading surfaced by case, date and archive series.",
+     "edition": "No edition of this exact file or identifiable cipher message found in named-subject and archive-index searches. Narváez documents other military and diplomatic series. Internal copies remain to be collated.",
+     "literature": "Public searches and the earlier DGIPS survey gave wider historical context without an identified reading of this specific wire."
+    },
+    "key_check": "No applicable key is named. The separately translated Melgar 1926 case, caja 0223 exp. 006, is a possible comparator, not an identified reading or known key for this wire.",
+    "duplicates": "The former series-wide entry #1459 is now restricted to its already cited 0209/009 file. This exact file has different catalogue identifiers, named subjects or locations. No exact duplicate was found in the existing catalogue. Check addresses and serials when scans arrive.",
+    "searches": [
+     {
+      "query": "313.1/64; MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0225UC003; Cipher telegram in the Vidal Tenorio investigation file; September 1926–January 1928 (file dates)",
+      "result": "Exact official archival record located in the project export. No matching publication or decryption surfaced."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted"
+  },
+  {
+   "id": 4808,
+   "counted": true,
+   "year": 1927,
+   "date": "January 1927",
+   "title": "Cipher telegram in the Adalberto or Jorge Morales Rico file",
+   "correspondents": "Unconfirmed; filed in the Secretariat of the Interior security records.",
+   "place": "Mexico City",
+   "language": "Spanish archival description; manuscript language unverified.",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "AGN México, Investigaciones Políticas y Sociales (Galería 2), Generalidades, caja 0226, expediente 005, clasificación 313.1-80",
+   "folio_note": "The three-folio file describes suspected activities under the names Adalberto or Jorge Morales Rico and explicitly lists one cipher telegram. The inventory also notes deterioration.",
+   "cls": "C",
+   "status": "The exact archive entry identifies one cipher telegram. An original image or reading was not located in the examined sources.",
+   "why": "One catalogued ciphertext document can be ordered by its unique file identifier and classification.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "A stable file and one cipher witness are identified. Leaf inspection is needed to determine length and any surviving plaintext.",
+   "verify": "Request the explicitly identified cipher telegram, its verso and any accompanying decipherment. Record sender, recipient, day and serial. Compare adjacent political files using those identifying details before counting any other witnesses.",
+   "source": "Archivo General de la Nación (Mexico), Guía General item MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0226UC005. Checked against the project October 2026 export of the official inventory.",
+   "links": [
+    {
+     "label": "Exact AGN item",
+     "href": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0226UC005"
+    },
+    {
+     "label": "Saved official inventory record by ID",
+     "href": "https://github.com/dbourdeau/cyphersolver/blob/29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3/research/latam_mexico/agn_hits.json"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "repository": "agnmx",
+   "access_note": "Request the exact file from AGN. The public item endpoint returned HTTP 403 on 8 December 2026; its official record survives in the linked project export.",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0226UC005 (exact item ID also preserved in the linked institutional catalogue export)",
+     "extent": "The three-folio file describes suspected activities under the names Adalberto or Jorge Morales Rico and explicitly lists one cipher telegram. The inventory also notes deterioration.",
+     "cipher": "Official archive content explicitly lists \"Telegrama cifrado\". No manuscript image was inspected."
+    },
+    "prior_art": {
+     "decode": "Searches by file and case name did not locate an exact DECODE record.",
+     "tomokiyo": "No exact reading located in indexed Cryptiana searches.",
+     "lasry": "No exact matched paper or reading surfaced by case, date and archive series.",
+     "edition": "No edition of this exact file or identifiable cipher message found in named-subject and archive-index searches. Narváez documents other military and diplomatic series. Internal copies remain to be collated.",
+     "literature": "Public searches and the earlier DGIPS survey gave wider historical context without an identified reading of this specific wire."
+    },
+    "key_check": "No applicable key is named. The separately translated Melgar 1926 case, caja 0223 exp. 006, is a possible comparator, not an identified reading or known key for this wire.",
+    "duplicates": "The former series-wide entry #1459 is now restricted to its already cited 0209/009 file. This exact file has different catalogue identifiers, named subjects or locations. No exact duplicate was found in the existing catalogue. Check addresses and serials when scans arrive.",
+    "searches": [
+     {
+      "query": "313.1-80; MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0226UC005; Cipher telegram in the Adalberto or Jorge Morales Rico file; January 1927",
+      "result": "Exact official archival record located in the project export. No matching publication or decryption surfaced."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted"
+  },
+  {
+   "id": 4809,
+   "counted": true,
+   "year": 1927,
+   "date": "January 1927",
+   "title": "Cipher telegram in the Ramiro Sánchez file",
+   "correspondents": "Unconfirmed; filed in the Secretariat of the Interior security records.",
+   "place": "Michoacán and United States (file coverage)",
+   "language": "Spanish archival description; manuscript language unverified.",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "AGN México, Investigaciones Políticas y Sociales (Galería 2), Generalidades, caja 0226, expediente 007, clasificación 313.1-82",
+   "folio_note": "The four-folio file identifies one cipher telegram among papers about Ramiro Sánchez, an exile in the United States. The inventory notes deterioration.",
+   "cls": "C",
+   "status": "The exact archive entry identifies one cipher telegram. An original image or reading was not located in the examined sources.",
+   "why": "One catalogued ciphertext document can be ordered by its unique file identifier and classification.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "A stable file and one cipher witness are identified. Leaf inspection is needed to determine length and any surviving plaintext.",
+   "verify": "Request the explicitly identified cipher telegram, its verso and any accompanying decipherment. Record sender, recipient, day and serial. Compare adjacent political files using those identifying details before counting any other witnesses.",
+   "source": "Archivo General de la Nación (Mexico), Guía General item MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0226UC007. Checked against the project October 2026 export of the official inventory.",
+   "links": [
+    {
+     "label": "Exact AGN item",
+     "href": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0226UC007"
+    },
+    {
+     "label": "Saved official inventory record by ID",
+     "href": "https://github.com/dbourdeau/cyphersolver/blob/29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3/research/latam_mexico/agn_hits.json"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "repository": "agnmx",
+   "access_note": "Request the exact file from AGN. The public item endpoint returned HTTP 403 on 8 December 2026; its official record survives in the linked project export.",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0226UC007 (exact item ID also preserved in the linked institutional catalogue export)",
+     "extent": "The four-folio file identifies one cipher telegram among papers about Ramiro Sánchez, an exile in the United States. The inventory notes deterioration.",
+     "cipher": "Official archive content explicitly lists \"Telegrama cifrado\". No manuscript image was inspected."
+    },
+    "prior_art": {
+     "decode": "Searches by file and case name did not locate an exact DECODE record.",
+     "tomokiyo": "No exact reading located in indexed Cryptiana searches.",
+     "lasry": "No exact matched paper or reading surfaced by case, date and archive series.",
+     "edition": "No edition of this exact file or identifiable cipher message found in named-subject and archive-index searches. Narváez documents other military and diplomatic series. Internal copies remain to be collated.",
+     "literature": "Public searches and the earlier DGIPS survey gave wider historical context without an identified reading of this specific wire."
+    },
+    "key_check": "No applicable key is named. The separately translated Melgar 1926 case, caja 0223 exp. 006, is a possible comparator, not an identified reading or known key for this wire.",
+    "duplicates": "The former series-wide entry #1459 is now restricted to its already cited 0209/009 file. This exact file has different catalogue identifiers, named subjects or locations. No exact duplicate was found in the existing catalogue. Check addresses and serials when scans arrive.",
+    "searches": [
+     {
+      "query": "313.1-82; MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0226UC007; Cipher telegram in the Ramiro Sánchez file; January 1927",
+      "result": "Exact official archival record located in the project export. No matching publication or decryption surfaced."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted"
+  },
+  {
+   "id": 4810,
+   "counted": true,
+   "year": 1927,
+   "date": "January–February 1927 (file dates)",
+   "title": "Cipher telegram in the engineer L. Fernández investigation file",
+   "correspondents": "Unconfirmed; filed in the Secretariat of the Interior security records.",
+   "place": "Puebla",
+   "language": "Spanish archival description; manuscript language unverified.",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "AGN México, Investigaciones Políticas y Sociales (Galería 2), Generalidades, caja 0226, expediente 014, clasificación 313.1-89",
+   "folio_note": "The seven-folio file identifies an engineer L. Fernández and separately lists a press cutting and one cipher telegram. The catalogue notes deterioration and mould.",
+   "cls": "C",
+   "status": "The exact archive entry identifies one cipher telegram. An original image or reading was not located in the examined sources.",
+   "why": "One catalogued ciphertext document can be ordered by its unique file identifier and classification.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "A stable file and one cipher witness are identified. Leaf inspection is needed to determine length and any surviving plaintext.",
+   "verify": "Request the explicitly identified cipher telegram, its verso and any accompanying decipherment. Record sender, recipient, day and serial. Compare adjacent political files using those identifying details before counting any other witnesses.",
+   "source": "Archivo General de la Nación (Mexico), Guía General item MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0226UC014. Checked against the project October 2026 export of the official inventory.",
+   "links": [
+    {
+     "label": "Exact AGN item",
+     "href": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0226UC014"
+    },
+    {
+     "label": "Saved official inventory record by ID",
+     "href": "https://github.com/dbourdeau/cyphersolver/blob/29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3/research/latam_mexico/agn_hits.json"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "repository": "agnmx",
+   "access_note": "Request the exact file from AGN. The public item endpoint returned HTTP 403 on 8 December 2026; its official record survives in the linked project export.",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0226UC014 (exact item ID also preserved in the linked institutional catalogue export)",
+     "extent": "The seven-folio file identifies an engineer L. Fernández and separately lists a press cutting and one cipher telegram. The catalogue notes deterioration and mould.",
+     "cipher": "Official archive content explicitly lists \"telegrama cifrado\". No manuscript image was inspected."
+    },
+    "prior_art": {
+     "decode": "Searches by file and case name did not locate an exact DECODE record.",
+     "tomokiyo": "No exact reading located in indexed Cryptiana searches.",
+     "lasry": "No exact matched paper or reading surfaced by case, date and archive series.",
+     "edition": "No edition of this exact file or identifiable cipher message found in named-subject and archive-index searches. Narváez documents other military and diplomatic series. Internal copies remain to be collated.",
+     "literature": "Public searches and the earlier DGIPS survey gave wider historical context without an identified reading of this specific wire."
+    },
+    "key_check": "No applicable key is named. The separately translated Melgar 1926 case, caja 0223 exp. 006, is a possible comparator, not an identified reading or known key for this wire.",
+    "duplicates": "The former series-wide entry #1459 is now restricted to its already cited 0209/009 file. This exact file has different catalogue identifiers, named subjects or locations. No exact duplicate was found in the existing catalogue. Check addresses and serials when scans arrive.",
+    "searches": [
+     {
+      "query": "313.1-89; MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0226UC014; Cipher telegram in the engineer L. Fernández investigation file; January–February 1927 (file dates)",
+      "result": "Exact official archival record located in the project export. No matching publication or decryption surfaced."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted"
+  },
+  {
+   "id": 4811,
+   "counted": true,
+   "year": 1927,
+   "date": "January 1927–March 1930 (file dates)",
+   "title": "Cipher telegram in the Eugenio Cuéllar file",
+   "correspondents": "Unconfirmed; filed in the Secretariat of the Interior security records.",
+   "place": "Texas, United States (file coverage)",
+   "language": "Spanish archival description; manuscript language unverified.",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "AGN México, Investigaciones Políticas y Sociales (Galería 2), Generalidades, caja 0227, expediente 019, clasificación 313.1-109",
+   "folio_note": "The ten-folio file names Eugenio Cuéllar, an exile in Texas, and specifically identifies one cipher telegram. The archive does not publish its exact dispatch date or correspondents.",
+   "cls": "C",
+   "status": "The exact archive entry identifies one cipher telegram. An original image or reading was not located in the examined sources.",
+   "why": "One catalogued ciphertext document can be ordered by its unique file identifier and classification.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "A stable file and one cipher witness are identified. Leaf inspection is needed to determine length and any surviving plaintext.",
+   "verify": "Request the explicitly identified cipher telegram, its verso and any accompanying decipherment. Record sender, recipient, day and serial. Compare adjacent political files using those identifying details before counting any other witnesses.",
+   "source": "Archivo General de la Nación (Mexico), Guía General item MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0227UC019. Checked against the project October 2026 export of the official inventory.",
+   "links": [
+    {
+     "label": "Exact AGN item",
+     "href": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0227UC019"
+    },
+    {
+     "label": "Saved official inventory record by ID",
+     "href": "https://github.com/dbourdeau/cyphersolver/blob/29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3/research/latam_mexico/agn_hits.json"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "repository": "agnmx",
+   "access_note": "Request the exact file from AGN. The public item endpoint returned HTTP 403 on 8 December 2026; its official record survives in the linked project export.",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0227UC019 (exact item ID also preserved in the linked institutional catalogue export)",
+     "extent": "The ten-folio file names Eugenio Cuéllar, an exile in Texas, and specifically identifies one cipher telegram. The archive does not publish its exact dispatch date or correspondents.",
+     "cipher": "Official archive content explicitly lists \"Telegrama cifrado\". No manuscript image was inspected."
+    },
+    "prior_art": {
+     "decode": "Searches by file and case name did not locate an exact DECODE record.",
+     "tomokiyo": "No exact reading located in indexed Cryptiana searches.",
+     "lasry": "No exact matched paper or reading surfaced by case, date and archive series.",
+     "edition": "No edition of this exact file or identifiable cipher message found in named-subject and archive-index searches. Narváez documents other military and diplomatic series. Internal copies remain to be collated.",
+     "literature": "Public searches and the earlier DGIPS survey gave wider historical context without an identified reading of this specific wire."
+    },
+    "key_check": "No applicable key is named. The separately translated Melgar 1926 case, caja 0223 exp. 006, is a possible comparator, not an identified reading or known key for this wire.",
+    "duplicates": "The former series-wide entry #1459 is now restricted to its already cited 0209/009 file. This exact file has different catalogue identifiers, named subjects or locations. No exact duplicate was found in the existing catalogue. Check addresses and serials when scans arrive.",
+    "searches": [
+     {
+      "query": "313.1-109; MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0227UC019; Cipher telegram in the Eugenio Cuéllar file; January 1927–March 1930 (file dates)",
+      "result": "Exact official archival record located in the project export. No matching publication or decryption surfaced."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted"
+  },
+  {
+   "id": 4812,
+   "counted": true,
+   "year": 1929,
+   "date": "June–August 1929 (file dates)",
+   "title": "Cipher telegram in the José Gómez Martínez detention file",
+   "correspondents": "Unconfirmed; filed in the Secretariat of the Interior security records.",
+   "place": "Mexico City",
+   "language": "Spanish archival description; manuscript language unverified.",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "AGN México, Investigaciones Políticas y Sociales (Galería 2), Generalidades, caja 0240, expediente 017, clasificación 313.1-759",
+   "folio_note": "The four-folio file concerns the detention of José Gómez Martínez and identifies one cipher telegram. The file topic is not attributed to the cipher's as-yet unseen contents.",
+   "cls": "C",
+   "status": "The exact archive entry identifies one cipher telegram. An original image or reading was not located in the examined sources.",
+   "why": "One catalogued ciphertext document can be ordered by its unique file identifier and classification.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "A stable file and one cipher witness are identified. Leaf inspection is needed to determine length and any surviving plaintext.",
+   "verify": "Request the explicitly identified cipher telegram, its verso and any accompanying decipherment. Record sender, recipient, day and serial. Compare adjacent political files using those identifying details before counting any other witnesses.",
+   "source": "Archivo General de la Nación (Mexico), Guía General item MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0240UC017. Checked against the project October 2026 export of the official inventory.",
+   "links": [
+    {
+     "label": "Exact AGN item",
+     "href": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0240UC017"
+    },
+    {
+     "label": "Saved official inventory record by ID",
+     "href": "https://github.com/dbourdeau/cyphersolver/blob/29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3/research/latam_mexico/agn_hits.json"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "repository": "agnmx",
+   "access_note": "Request the exact file from AGN. The public item endpoint returned HTTP 403 on 8 December 2026; its official record survives in the linked project export.",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0240UC017 (exact item ID also preserved in the linked institutional catalogue export)",
+     "extent": "The four-folio file concerns the detention of José Gómez Martínez and identifies one cipher telegram. The file topic is not attributed to the cipher's as-yet unseen contents.",
+     "cipher": "Official archive content explicitly lists \"Telegrama cifrado\". No manuscript image was inspected."
+    },
+    "prior_art": {
+     "decode": "Searches by file and case name did not locate an exact DECODE record.",
+     "tomokiyo": "No exact reading located in indexed Cryptiana searches.",
+     "lasry": "No exact matched paper or reading surfaced by case, date and archive series.",
+     "edition": "No edition of this exact file or identifiable cipher message found in named-subject and archive-index searches. Narváez documents other military and diplomatic series. Internal copies remain to be collated.",
+     "literature": "Public searches and the earlier DGIPS survey gave wider historical context without an identified reading of this specific wire."
+    },
+    "key_check": "No applicable key is named. The separately translated Melgar 1926 case, caja 0223 exp. 006, is a possible comparator, not an identified reading or known key for this wire.",
+    "duplicates": "The former series-wide entry #1459 is now restricted to its already cited 0209/009 file. This exact file has different catalogue identifiers, named subjects or locations. No exact duplicate was found in the existing catalogue. Check addresses and serials when scans arrive.",
+    "searches": [
+     {
+      "query": "313.1-759; MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0240UC017; Cipher telegram in the José Gómez Martínez detention file; June–August 1929 (file dates)",
+      "result": "Exact official archival record located in the project export. No matching publication or decryption surfaced."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted"
+  },
+  {
+   "id": 4813,
+   "counted": true,
+   "year": 1924,
+   "date": "January–September 1924 (file dates)",
+   "title": "Cipher telegram in the corporal Luis Guisado file",
+   "correspondents": "Unconfirmed; filed in the Secretariat of the Interior security records.",
+   "place": "Sonora",
+   "language": "Spanish archival description; manuscript language unverified.",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "AGN México, Investigaciones Políticas y Sociales (Galería 2), Generalidades, caja 0245, expediente 002, clasificación 313.1-969",
+   "folio_note": "The eleven-folio file concerns the conduct and political background of Luis Guisado and lists one cipher telegram separately.",
+   "cls": "C",
+   "status": "The exact archive entry identifies one cipher telegram. An original image or reading was not located in the examined sources.",
+   "why": "One catalogued ciphertext document can be ordered by its unique file identifier and classification.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "A stable file and one cipher witness are identified. Leaf inspection is needed to determine length and any surviving plaintext.",
+   "verify": "Request the explicitly identified cipher telegram, its verso and any accompanying decipherment. Record sender, recipient, day and serial. Compare adjacent political files using those identifying details before counting any other witnesses.",
+   "source": "Archivo General de la Nación (Mexico), Guía General item MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0245UC002. Checked against the project October 2026 export of the official inventory.",
+   "links": [
+    {
+     "label": "Exact AGN item",
+     "href": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0245UC002"
+    },
+    {
+     "label": "Saved official inventory record by ID",
+     "href": "https://github.com/dbourdeau/cyphersolver/blob/29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3/research/latam_mexico/agn_hits.json"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "repository": "agnmx",
+   "access_note": "Request the exact file from AGN. The public item endpoint returned HTTP 403 on 8 December 2026; its official record survives in the linked project export.",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0245UC002 (exact item ID also preserved in the linked institutional catalogue export)",
+     "extent": "The eleven-folio file concerns the conduct and political background of Luis Guisado and lists one cipher telegram separately.",
+     "cipher": "Official archive content explicitly lists \"Telegrama cifrado\". No manuscript image was inspected."
+    },
+    "prior_art": {
+     "decode": "Searches by file and case name did not locate an exact DECODE record.",
+     "tomokiyo": "No exact reading located in indexed Cryptiana searches.",
+     "lasry": "No exact matched paper or reading surfaced by case, date and archive series.",
+     "edition": "No edition of this exact file or identifiable cipher message found in named-subject and archive-index searches. Narváez documents other military and diplomatic series. Internal copies remain to be collated.",
+     "literature": "Public searches and the earlier DGIPS survey gave wider historical context without an identified reading of this specific wire."
+    },
+    "key_check": "No applicable key is named. The separately translated Melgar 1926 case, caja 0223 exp. 006, is a possible comparator, not an identified reading or known key for this wire.",
+    "duplicates": "The former series-wide entry #1459 is now restricted to its already cited 0209/009 file. This exact file has different catalogue identifiers, named subjects or locations. No exact duplicate was found in the existing catalogue. Check addresses and serials when scans arrive.",
+    "searches": [
+     {
+      "query": "313.1-969; MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0245UC002; Cipher telegram in the corporal Luis Guisado file; January–September 1924 (file dates)",
+      "result": "Exact official archival record located in the project export. No matching publication or decryption surfaced."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted"
+  },
+  {
+   "id": 4814,
+   "counted": true,
+   "year": 1924,
+   "date": "February–March 1924 (file dates)",
+   "title": "Cipher telegram in the Alberto H. Romero file",
+   "correspondents": "Unconfirmed; filed in the Secretariat of the Interior security records.",
+   "place": "Mexico City and United States (file coverage)",
+   "language": "Spanish archival description; manuscript language unverified.",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "AGN México, Investigaciones Políticas y Sociales (Galería 2), Generalidades, caja 0249, expediente 002, clasificación 313.1-1123",
+   "folio_note": "The four-folio file names Alberto H. Romero, an exile in Arizona, and identifies one cipher telegram. The wire route is not established.",
+   "cls": "C",
+   "status": "The exact archive entry identifies one cipher telegram. An original image or reading was not located in the examined sources.",
+   "why": "One catalogued ciphertext document can be ordered by its unique file identifier and classification.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "A stable file and one cipher witness are identified. Leaf inspection is needed to determine length and any surviving plaintext.",
+   "verify": "Request the explicitly identified cipher telegram, its verso and any accompanying decipherment. Record sender, recipient, day and serial. Compare adjacent political files using those identifying details before counting any other witnesses.",
+   "source": "Archivo General de la Nación (Mexico), Guía General item MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0249UC002. Checked against the project October 2026 export of the official inventory.",
+   "links": [
+    {
+     "label": "Exact AGN item",
+     "href": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0249UC002"
+    },
+    {
+     "label": "Saved official inventory record by ID",
+     "href": "https://github.com/dbourdeau/cyphersolver/blob/29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3/research/latam_mexico/agn_hits.json"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "repository": "agnmx",
+   "access_note": "Request the exact file from AGN. The public item endpoint returned HTTP 403 on 8 December 2026; its official record survives in the linked project export.",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0249UC002 (exact item ID also preserved in the linked institutional catalogue export)",
+     "extent": "The four-folio file names Alberto H. Romero, an exile in Arizona, and identifies one cipher telegram. The wire route is not established.",
+     "cipher": "Official archive content explicitly lists \"Telegrama cifrado\". No manuscript image was inspected."
+    },
+    "prior_art": {
+     "decode": "Searches by file and case name did not locate an exact DECODE record.",
+     "tomokiyo": "No exact reading located in indexed Cryptiana searches.",
+     "lasry": "No exact matched paper or reading surfaced by case, date and archive series.",
+     "edition": "No edition of this exact file or identifiable cipher message found in named-subject and archive-index searches. Narváez documents other military and diplomatic series. Internal copies remain to be collated.",
+     "literature": "Public searches and the earlier DGIPS survey gave wider historical context without an identified reading of this specific wire."
+    },
+    "key_check": "No applicable key is named. The separately translated Melgar 1926 case, caja 0223 exp. 006, is a possible comparator, not an identified reading or known key for this wire.",
+    "duplicates": "The former series-wide entry #1459 is now restricted to its already cited 0209/009 file. This exact file has different catalogue identifiers, named subjects or locations. No exact duplicate was found in the existing catalogue. Check addresses and serials when scans arrive.",
+    "searches": [
+     {
+      "query": "313.1-1123; MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0249UC002; Cipher telegram in the Alberto H. Romero file; February–March 1924 (file dates)",
+      "result": "Exact official archival record located in the project export. No matching publication or decryption surfaced."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted"
+  },
+  {
+   "id": 4815,
+   "counted": true,
+   "year": 1943,
+   "date": "February–March 1943 (file dates)",
+   "title": "Cipher telegram from Chihuahua in the Camilo Marín file",
+   "correspondents": "Unconfirmed; filed in the Secretariat of the Interior security records.",
+   "place": "Chihuahua city, Mexico",
+   "language": "Spanish archival description; manuscript language unverified.",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "AGN México, Investigaciones Políticas y Sociales (Galería 2), Generalidades, caja 0744, expediente 005, clasificación PROV. M-6",
+   "folio_note": "The one-folio file names Camilo Marín and consists of a cipher telegram from Chihuahua city. The precise day and direction beyond the origin await manuscript inspection.",
+   "cls": "C",
+   "status": "The exact archive entry identifies one cipher telegram. An original image or reading was not located in the examined sources.",
+   "why": "One catalogued ciphertext document can be ordered by its unique file identifier and classification.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "A stable file and one cipher witness are identified. Leaf inspection is needed to determine length and any surviving plaintext.",
+   "verify": "Request the explicitly identified cipher telegram, its verso and any accompanying decipherment. Record sender, recipient, day and serial. Compare adjacent political files using those identifying details before counting any other witnesses.",
+   "source": "Archivo General de la Nación (Mexico), Guía General item MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0744UC005. Checked against the project October 2026 export of the official inventory.",
+   "links": [
+    {
+     "label": "Exact AGN item",
+     "href": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0744UC005"
+    },
+    {
+     "label": "Saved official inventory record by ID",
+     "href": "https://github.com/dbourdeau/cyphersolver/blob/29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3/research/latam_mexico/agn_hits.json"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "repository": "agnmx",
+   "access_note": "Request the exact file from AGN. The public item endpoint returned HTTP 403 on 8 December 2026; its official record survives in the linked project export.",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0744UC005 (exact item ID also preserved in the linked institutional catalogue export)",
+     "extent": "The one-folio file names Camilo Marín and consists of a cipher telegram from Chihuahua city. The precise day and direction beyond the origin await manuscript inspection.",
+     "cipher": "Official archive content explicitly lists \"Telegrama cifrado desde la ciudad de Chihuahua\". No manuscript image was inspected."
+    },
+    "prior_art": {
+     "decode": "Searches by file and case name did not locate an exact DECODE record.",
+     "tomokiyo": "No exact reading located in indexed Cryptiana searches.",
+     "lasry": "No exact matched paper or reading surfaced by case, date and archive series.",
+     "edition": "No edition of this exact file or identifiable cipher message found in named-subject and archive-index searches. Narváez documents other military and diplomatic series. Internal copies remain to be collated.",
+     "literature": "Public searches and the earlier DGIPS survey gave wider historical context without an identified reading of this specific wire."
+    },
+    "key_check": "No applicable key is named. The separately translated Melgar 1926 case, caja 0223 exp. 006, is a possible comparator, not an identified reading or known key for this wire.",
+    "duplicates": "The former series-wide entry #1459 is now restricted to its already cited 0209/009 file. This exact file has different catalogue identifiers, named subjects or locations. No exact duplicate was found in the existing catalogue. Check addresses and serials when scans arrive.",
+    "searches": [
+     {
+      "query": "PROV. M-6; MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0744UC005; Cipher telegram from Chihuahua in the Camilo Marín file; February–March 1943 (file dates)",
+      "result": "Exact official archival record located in the project export. No matching publication or decryption surfaced."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted"
+  },
+  {
+   "id": 4816,
+   "counted": true,
+   "year": 1925,
+   "date": "1925",
+   "title": "1925 cipher letters in the Estonian Communist Party Russia Bureau files",
+   "correspondents": "Correspondents unnamed in the item title; the files were created by the Estonian Communist Party Central Committee's Russia Bureau",
+   "place": "Estonia and the Soviet Union; held in Tartu",
+   "language": "Original language unverified until the cipher pages are seen.",
+   "region": "Other",
+   "period": "1901-1950",
+   "shelfmark": "National Archives of Estonia (Rahvusarhiiv), EKP Keskkomitee Venemaa Büroo, ERAF.24.5.19",
+   "folio_note": "One separately dated archive unit, 74 leaves in the full folder. Individual message dates and cipher extent await the images.",
+   "cls": "C",
+   "status": "The archive identifies cipher material and links to sign-in-gated scans. No exact published reading was identified. Cipher pages were unavailable for inspection.",
+   "why": "The finding aid independently identifies a bounded cipher record with an exact reference.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "The exact archive group can be isolated. Cipher length, retained marks and wording await image inspection.",
+   "verify": "Open the linked archive scans with authorized SAAGA access, compare the cipher portions with the neighboring records and any clear duplicates, and distinguish messages by date and serial before splitting.",
+   "source": "Rahvusarhiiv (National Archives of Estonia), AIS archival record ERAF.24.5.19.",
+   "links": [
+    {
+     "label": "Exact National Archives of Estonia AIS description",
+     "href": "https://ais.ra.ee/et/description-unit/view?id=111702186002"
+    },
+    {
+     "label": "Official SAAGA scans (archive sign-in required)",
+     "href": "https://www.ra.ee/dgs/_purl.php?shc=ERAF.24.5.19"
+    },
+    {
+     "label": "National Archives fonds history via Archives Portal Europe",
+     "href": "https://www.archivesportaleurope.net/advanced-search/search-in-names/results-%28names%29/?recordId=NAE111000000065&repositoryCode=EE-RA&term=kui"
+    },
+    {
+     "label": "Archival study of Estonian Communist Party, 1920–1940",
+     "href": "https://www.academia.edu/97776678/Biographical_approach_to_the_study_of_the_history_of_the_Communist_Party_of_Estonia_1920_40_"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "access_note": "The archive has already digitized the unit. Obtaining the scan means authorized access to SAAGA. The public resolver redirected to the archive's sign-in screen.",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://ais.ra.ee/et/description-unit/view?id=111702186002",
+     "extent": "One separately dated archive unit, 74 leaves in the full folder. Individual message dates and cipher extent await the images.",
+     "cipher": "The official inventory expressly states “Šifreeritud kirjad”. The archive viewer requires sign-in. The cipher pages were not accessed."
+    },
+    "prior_art": {
+     "decode": "Searched indexed DECODE results and the project ledgers for the exact archive reference and context. No identified match.",
+     "tomokiyo": "No indexed Cryptiana result matched this archival identity in exact-reference and Estonian-cipher queries.",
+     "lasry": "Indexed HistoCrypt and Lasry searches found no exact historical reading tied to the archival reference.",
+     "edition": "The archival study discusses the 1925–26 bureau personnel; the official Tuna research on the December 1924 coup indexes other earlier correspondence. No matched plaintext of this 1925 unit was located.",
+     "literature": "The archival study discusses the 1925–26 bureau personnel; the official Tuna research on the December 1924 coup indexes other earlier correspondence. No matched plaintext of this 1925 unit was located."
+    },
+    "key_check": "No key assigned to this folder. Compare 1924–32 keys and partial decipherments in ERAF.25.1.106. They are filed separately and their correspondence with this material is unestablished.",
+    "duplicates": "No project hit for exact ERAF.24.5.19 or a named matching item. Count one file for 1925. Hold overlapping personal/provenance holdings ERAF.6495.5 and compare any clear counterpart before subdivision.",
+    "searches": [
+     {
+      "query": "\"ERAF.24.5.19\" 1925 EKP Keskkomitee Venemaa Büroo šifreeritud cipher telegrams",
+      "result": "Direct official description verified. No matched published reading in the sources checked."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "unidentified"
+  },
+  {
+   "id": 4817,
+   "counted": true,
+   "year": 1929,
+   "date": "1929",
+   "title": "1929 cipher letters in the Estonian Communist Party Russia Bureau files",
+   "correspondents": "Correspondents unnamed in the item title; the files were created by the Estonian Communist Party Central Committee's Russia Bureau",
+   "place": "Estonia and the Soviet Union; held in Tartu",
+   "language": "Original language unverified until the cipher pages are seen.",
+   "region": "Other",
+   "period": "1901-1950",
+   "shelfmark": "National Archives of Estonia (Rahvusarhiiv), EKP Keskkomitee Venemaa Büroo, ERAF.24.5.30",
+   "folio_note": "One separately dated archive unit, 3 leaves in the full folder. Individual message dates and cipher extent await the images.",
+   "cls": "C",
+   "status": "The archive identifies cipher material and links to sign-in-gated scans. No exact published reading was identified. Cipher pages were unavailable for inspection.",
+   "why": "The finding aid independently identifies a bounded cipher record with an exact reference.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "The exact archive group can be isolated. Cipher length, retained marks and wording await image inspection.",
+   "verify": "Open the linked archive scans with authorized SAAGA access, compare the cipher portions with the neighboring records and any clear duplicates, and distinguish messages by date and serial before splitting.",
+   "source": "Rahvusarhiiv (National Archives of Estonia), AIS archival record ERAF.24.5.30.",
+   "links": [
+    {
+     "label": "Exact National Archives of Estonia AIS description",
+     "href": "https://ais.ra.ee/et/description-unit/view?id=111702186171"
+    },
+    {
+     "label": "Official SAAGA scans (archive sign-in required)",
+     "href": "https://www.ra.ee/dgs/_purl.php?shc=ERAF.24.5.30"
+    },
+    {
+     "label": "National Archives fonds history via Archives Portal Europe",
+     "href": "https://www.archivesportaleurope.net/advanced-search/search-in-names/results-%28names%29/?recordId=NAE111000000065&repositoryCode=EE-RA&term=kui"
+    },
+    {
+     "label": "Archival study of Estonian Communist Party, 1920–1940",
+     "href": "https://www.academia.edu/97776678/Biographical_approach_to_the_study_of_the_history_of_the_Communist_Party_of_Estonia_1920_40_"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "access_note": "The archive has already digitized the unit. Obtaining the scan means authorized access to SAAGA. The public resolver redirected to the archive's sign-in screen.",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://ais.ra.ee/et/description-unit/view?id=111702186171",
+     "extent": "One separately dated archive unit, 3 leaves in the full folder. Individual message dates and cipher extent await the images.",
+     "cipher": "The official inventory expressly states “Šifreeritud kirjad”. The archive viewer requires sign-in. The cipher pages were not accessed."
+    },
+    "prior_art": {
+     "decode": "Searched indexed DECODE results and the project ledgers for the exact archive reference and context. No identified match.",
+     "tomokiyo": "No indexed Cryptiana result matched this archival identity in exact-reference and Estonian-cipher queries.",
+     "lasry": "Indexed HistoCrypt and Lasry searches found no exact historical reading tied to the archival reference.",
+     "edition": "The linked archival study and contemporary historical searches found no identified reading for this exact unit. Other published meeting minutes, histories and clarifying documents identify different records; consult archival wrappers when images are available.",
+     "literature": "The linked archival study and contemporary historical searches found no identified reading for this exact unit. Other published meeting minutes, histories and clarifying documents identify different records; consult archival wrappers when images are available."
+    },
+    "key_check": "No key assigned to this folder. Compare 1924–32 keys and partial decipherments in ERAF.25.1.106. They are filed separately and their correspondence with this material is unestablished.",
+    "duplicates": "No project hit for exact ERAF.24.5.30 or a named matching item. Count one file for 1929. Hold overlapping personal/provenance holdings ERAF.6495.5 and compare any clear counterpart before subdivision.",
+    "searches": [
+     {
+      "query": "\"ERAF.24.5.30\" 1929 EKP Keskkomitee Venemaa Büroo šifreeritud cipher telegrams",
+      "result": "Direct official description verified. No matched published reading in the sources checked."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "unidentified"
+  },
+  {
+   "id": 4818,
+   "counted": true,
+   "year": 1930,
+   "date": "1930",
+   "title": "1930 cipher letters in the Estonian Communist Party Russia Bureau files",
+   "correspondents": "Correspondents unnamed in the item title; the files were created by the Estonian Communist Party Central Committee's Russia Bureau",
+   "place": "Estonia and the Soviet Union; held in Tartu",
+   "language": "Original language unverified until the cipher pages are seen.",
+   "region": "Other",
+   "period": "1901-1950",
+   "shelfmark": "National Archives of Estonia (Rahvusarhiiv), EKP Keskkomitee Venemaa Büroo, ERAF.24.5.31",
+   "folio_note": "One separately dated archive unit, 19 leaves in the full folder. Scope is only the letters explicitly described as in cipher, excluding the separately described secret correspondence.",
+   "cls": "C",
+   "status": "The archive identifies cipher material and links to sign-in-gated scans. No exact published reading was identified. Cipher pages were unavailable for inspection.",
+   "why": "The finding aid independently identifies a bounded cipher record with an exact reference.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "The exact archive group can be isolated. Cipher length, retained marks and wording await image inspection.",
+   "verify": "Open the linked archive scans with authorized SAAGA access, compare the cipher portions with the neighboring records and any clear duplicates, and distinguish messages by date and serial before splitting.",
+   "source": "Rahvusarhiiv (National Archives of Estonia), AIS archival record ERAF.24.5.31.",
+   "links": [
+    {
+     "label": "Exact National Archives of Estonia AIS description",
+     "href": "https://ais.ra.ee/et/description-unit/view?id=111702186219"
+    },
+    {
+     "label": "Official SAAGA scans (archive sign-in required)",
+     "href": "https://www.ra.ee/dgs/_purl.php?shc=ERAF.24.5.31"
+    },
+    {
+     "label": "National Archives fonds history via Archives Portal Europe",
+     "href": "https://www.archivesportaleurope.net/advanced-search/search-in-names/results-%28names%29/?recordId=NAE111000000065&repositoryCode=EE-RA&term=kui"
+    },
+    {
+     "label": "Archival study of Estonian Communist Party, 1920–1940",
+     "href": "https://www.academia.edu/97776678/Biographical_approach_to_the_study_of_the_history_of_the_Communist_Party_of_Estonia_1920_40_"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "access_note": "The archive has already digitized the unit. Obtaining the scan means authorized access to SAAGA. The public resolver redirected to the archive's sign-in screen.",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://ais.ra.ee/et/description-unit/view?id=111702186219",
+     "extent": "One separately dated archive unit, 19 leaves in the full folder. Scope is only the letters explicitly described as in cipher, excluding the separately described secret correspondence.",
+     "cipher": "The official inventory expressly states “Salajane kirjavahetus illegaalsete tegelaste vahel ja šifreeritud kirjad”. The archive viewer requires sign-in. The cipher pages were not accessed."
+    },
+    "prior_art": {
+     "decode": "Searched indexed DECODE results and the project ledgers for the exact archive reference and context. No identified match.",
+     "tomokiyo": "No indexed Cryptiana result matched this archival identity in exact-reference and Estonian-cipher queries.",
+     "lasry": "Indexed HistoCrypt and Lasry searches found no exact historical reading tied to the archival reference.",
+     "edition": "The linked archival study and contemporary historical searches found no identified reading for this exact unit. Other published meeting minutes, histories and clarifying documents identify different records; consult archival wrappers when images are available.",
+     "literature": "The linked archival study and contemporary historical searches found no identified reading for this exact unit. Other published meeting minutes, histories and clarifying documents identify different records; consult archival wrappers when images are available."
+    },
+    "key_check": "No key assigned to this folder. Compare 1924–32 keys and partial decipherments in ERAF.25.1.106. They are filed separately and their correspondence with this material is unestablished.",
+    "duplicates": "No project hit for exact ERAF.24.5.31 or a named matching item. Count one file for 1930. Hold overlapping personal/provenance holdings ERAF.6495.5 and compare any clear counterpart before subdivision.",
+    "searches": [
+     {
+      "query": "\"ERAF.24.5.31\" 1930 EKP Keskkomitee Venemaa Büroo šifreeritud cipher telegrams",
+      "result": "Direct official description verified. No matched published reading in the sources checked."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "unidentified"
+  },
+  {
+   "id": 4819,
+   "counted": true,
+   "year": 1932,
+   "date": "1932",
+   "title": "1932 cipher letters in the Estonian Communist Party Russia Bureau files",
+   "correspondents": "Correspondents unnamed in the item title; the files were created by the Estonian Communist Party Central Committee's Russia Bureau",
+   "place": "Estonia and the Soviet Union; held in Tartu",
+   "language": "Original language unverified until the cipher pages are seen.",
+   "region": "Other",
+   "period": "1901-1950",
+   "shelfmark": "National Archives of Estonia (Rahvusarhiiv), EKP Keskkomitee Venemaa Büroo, ERAF.24.5.33",
+   "folio_note": "One separately dated archive unit, 48 leaves in the full folder. Individual message dates and cipher extent await the images.",
+   "cls": "C",
+   "status": "The archive identifies cipher material and links to sign-in-gated scans. No exact published reading was identified. Cipher pages were unavailable for inspection.",
+   "why": "The finding aid independently identifies a bounded cipher record with an exact reference.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "The exact archive group can be isolated. Cipher length, retained marks and wording await image inspection.",
+   "verify": "Open the linked archive scans with authorized SAAGA access, compare the cipher portions with the neighboring records and any clear duplicates, and distinguish messages by date and serial before splitting.",
+   "source": "Rahvusarhiiv (National Archives of Estonia), AIS archival record ERAF.24.5.33.",
+   "links": [
+    {
+     "label": "Exact National Archives of Estonia AIS description",
+     "href": "https://ais.ra.ee/et/description-unit/view?id=111702187772"
+    },
+    {
+     "label": "Official SAAGA scans (archive sign-in required)",
+     "href": "https://www.ra.ee/dgs/_purl.php?shc=ERAF.24.5.33"
+    },
+    {
+     "label": "National Archives fonds history via Archives Portal Europe",
+     "href": "https://www.archivesportaleurope.net/advanced-search/search-in-names/results-%28names%29/?recordId=NAE111000000065&repositoryCode=EE-RA&term=kui"
+    },
+    {
+     "label": "Archival study of Estonian Communist Party, 1920–1940",
+     "href": "https://www.academia.edu/97776678/Biographical_approach_to_the_study_of_the_history_of_the_Communist_Party_of_Estonia_1920_40_"
+    },
+    {
+     "label": "Official local key comparator",
+     "href": "https://ais.ra.ee/et/description-unit/view?id=111702187857"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "access_note": "The archive has already digitized the unit. Obtaining the scan means authorized access to SAAGA. The public resolver redirected to the archive's sign-in screen.",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://ais.ra.ee/et/description-unit/view?id=111702187772",
+     "extent": "One separately dated archive unit, 48 leaves in the full folder. Individual message dates and cipher extent await the images.",
+     "cipher": "The official inventory expressly states “Šifreeritud kirjad”. The archive viewer requires sign-in. The cipher pages were not accessed."
+    },
+    "prior_art": {
+     "decode": "Searched indexed DECODE results and the project ledgers for the exact archive reference and context. No identified match.",
+     "tomokiyo": "No indexed Cryptiana result matched this archival identity in exact-reference and Estonian-cipher queries.",
+     "lasry": "Indexed HistoCrypt and Lasry searches found no exact historical reading tied to the archival reference.",
+     "edition": "An official Tuna documentary contribution on 1932 provocation publishes and discusses pamphlets and other investigative sources. No identification or matched plaintext of this exact cipher unit was found.",
+     "literature": "An official Tuna documentary contribution on 1932 provocation publishes and discusses pamphlets and other investigative sources. No identification or matched plaintext of this exact cipher unit was found."
+    },
+    "key_check": "The same bureau files preserve Šifrid, ERAF.24.5.35, dated 1933. Its function and fit to the messages are not yet established. The Leningrad Comintern companion file ERAF.25.1.106 contains some decipherments and keys; compare headings and ciphertext before separating any message.",
+    "duplicates": "No project hit for exact ERAF.24.5.33 or a named matching item. Count one file for 1932. Hold overlapping personal/provenance holdings ERAF.6495.5 and compare any clear counterpart before subdivision.",
+    "searches": [
+     {
+      "query": "\"ERAF.24.5.33\" 1932 EKP Keskkomitee Venemaa Büroo šifreeritud cipher telegrams",
+      "result": "Direct official description verified. No matched published reading in the sources checked."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "unidentified"
+  },
+  {
+   "id": 4820,
+   "counted": true,
+   "year": 1933,
+   "date": "1933",
+   "title": "1933 cipher letters in the Estonian Communist Party Russia Bureau files",
+   "correspondents": "Correspondents unnamed in the item title; the files were created by the Estonian Communist Party Central Committee's Russia Bureau",
+   "place": "Estonia and the Soviet Union; held in Tartu",
+   "language": "Original language unverified until the cipher pages are seen.",
+   "region": "Other",
+   "period": "1901-1950",
+   "shelfmark": "National Archives of Estonia (Rahvusarhiiv), EKP Keskkomitee Venemaa Büroo, ERAF.24.5.34",
+   "folio_note": "One separately dated archive unit, 19 leaves in the full folder. Individual message dates and cipher extent await the images.",
+   "cls": "C",
+   "status": "The archive identifies cipher material and links to sign-in-gated scans. No exact published reading was identified. Cipher pages were unavailable for inspection.",
+   "why": "The finding aid independently identifies a bounded cipher record with an exact reference.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "The exact archive group can be isolated. Cipher length, retained marks and wording await image inspection.",
+   "verify": "Open the linked archive scans with authorized SAAGA access, compare the cipher portions with the neighboring records and any clear duplicates, and distinguish messages by date and serial before splitting.",
+   "source": "Rahvusarhiiv (National Archives of Estonia), AIS archival record ERAF.24.5.34.",
+   "links": [
+    {
+     "label": "Exact National Archives of Estonia AIS description",
+     "href": "https://ais.ra.ee/et/description-unit/view?id=111702187856"
+    },
+    {
+     "label": "Official SAAGA scans (archive sign-in required)",
+     "href": "https://www.ra.ee/dgs/_purl.php?shc=ERAF.24.5.34"
+    },
+    {
+     "label": "National Archives fonds history via Archives Portal Europe",
+     "href": "https://www.archivesportaleurope.net/advanced-search/search-in-names/results-%28names%29/?recordId=NAE111000000065&repositoryCode=EE-RA&term=kui"
+    },
+    {
+     "label": "Archival study of Estonian Communist Party, 1920–1940",
+     "href": "https://www.academia.edu/97776678/Biographical_approach_to_the_study_of_the_history_of_the_Communist_Party_of_Estonia_1920_40_"
+    },
+    {
+     "label": "Official local key comparator",
+     "href": "https://ais.ra.ee/et/description-unit/view?id=111702187857"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "access_note": "The archive has already digitized the unit. Obtaining the scan means authorized access to SAAGA. The public resolver redirected to the archive's sign-in screen.",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://ais.ra.ee/et/description-unit/view?id=111702187856",
+     "extent": "One separately dated archive unit, 19 leaves in the full folder. Individual message dates and cipher extent await the images.",
+     "cipher": "The official inventory expressly states “Šifreeritud kirjad”. The archive viewer requires sign-in. The cipher pages were not accessed."
+    },
+    "prior_art": {
+     "decode": "Searched indexed DECODE results and the project ledgers for the exact archive reference and context. No identified match.",
+     "tomokiyo": "No indexed Cryptiana result matched this archival identity in exact-reference and Estonian-cipher queries.",
+     "lasry": "Indexed HistoCrypt and Lasry searches found no exact historical reading tied to the archival reference.",
+     "edition": "The linked archival study and contemporary historical searches found no identified reading for this exact unit. Other published meeting minutes, histories and clarifying documents identify different records; consult archival wrappers when images are available.",
+     "literature": "The linked archival study and contemporary historical searches found no identified reading for this exact unit. Other published meeting minutes, histories and clarifying documents identify different records; consult archival wrappers when images are available."
+    },
+    "key_check": "The same bureau files preserve Šifrid, ERAF.24.5.35, dated 1933. Its function and fit to the messages are not yet established. The Leningrad Comintern companion file ERAF.25.1.106 contains some decipherments and keys; compare headings and ciphertext before separating any message.",
+    "duplicates": "No project hit for exact ERAF.24.5.34 or a named matching item. Count one file for 1933. Hold overlapping personal/provenance holdings ERAF.6495.5 and compare any clear counterpart before subdivision.",
+    "searches": [
+     {
+      "query": "\"ERAF.24.5.34\" 1933 EKP Keskkomitee Venemaa Büroo šifreeritud cipher telegrams",
+      "result": "Direct official description verified. No matched published reading in the sources checked."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "unidentified"
+  },
+  {
+   "id": 4821,
+   "counted": true,
+   "year": 1934,
+   "date": "1934",
+   "title": "1934 cipher letters in the Estonian Communist Party Russia Bureau files",
+   "correspondents": "Correspondents unnamed in the item title; the files were created by the Estonian Communist Party Central Committee's Russia Bureau",
+   "place": "Estonia and the Soviet Union; held in Tartu",
+   "language": "Original language unverified until the cipher pages are seen.",
+   "region": "Other",
+   "period": "1901-1950",
+   "shelfmark": "National Archives of Estonia (Rahvusarhiiv), EKP Keskkomitee Venemaa Büroo, ERAF.24.5.36",
+   "folio_note": "One separately dated archive unit, 10 leaves in the full folder. Individual message dates and cipher extent await the images.",
+   "cls": "C",
+   "status": "The archive identifies cipher material and links to sign-in-gated scans. No exact published reading was identified. Cipher pages were unavailable for inspection.",
+   "why": "The finding aid independently identifies a bounded cipher record with an exact reference.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "The exact archive group can be isolated. Cipher length, retained marks and wording await image inspection.",
+   "verify": "Open the linked archive scans with authorized SAAGA access, compare the cipher portions with the neighboring records and any clear duplicates, and distinguish messages by date and serial before splitting.",
+   "source": "Rahvusarhiiv (National Archives of Estonia), AIS archival record ERAF.24.5.36.",
+   "links": [
+    {
+     "label": "Exact National Archives of Estonia AIS description",
+     "href": "https://ais.ra.ee/et/description-unit/view?id=111702187975"
+    },
+    {
+     "label": "Official SAAGA scans (archive sign-in required)",
+     "href": "https://www.ra.ee/dgs/_purl.php?shc=ERAF.24.5.36"
+    },
+    {
+     "label": "National Archives fonds history via Archives Portal Europe",
+     "href": "https://www.archivesportaleurope.net/advanced-search/search-in-names/results-%28names%29/?recordId=NAE111000000065&repositoryCode=EE-RA&term=kui"
+    },
+    {
+     "label": "Archival study of Estonian Communist Party, 1920–1940",
+     "href": "https://www.academia.edu/97776678/Biographical_approach_to_the_study_of_the_history_of_the_Communist_Party_of_Estonia_1920_40_"
+    },
+    {
+     "label": "Official local key comparator",
+     "href": "https://ais.ra.ee/et/description-unit/view?id=111702187857"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "access_note": "The archive has already digitized the unit. Obtaining the scan means authorized access to SAAGA. The public resolver redirected to the archive's sign-in screen.",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://ais.ra.ee/et/description-unit/view?id=111702187975",
+     "extent": "One separately dated archive unit, 10 leaves in the full folder. Individual message dates and cipher extent await the images.",
+     "cipher": "The official inventory expressly states “Šifreeritud kirjavahetus”. The archive viewer requires sign-in. The cipher pages were not accessed."
+    },
+    "prior_art": {
+     "decode": "Searched indexed DECODE results and the project ledgers for the exact archive reference and context. No identified match.",
+     "tomokiyo": "No indexed Cryptiana result matched this archival identity in exact-reference and Estonian-cipher queries.",
+     "lasry": "Indexed HistoCrypt and Lasry searches found no exact historical reading tied to the archival reference.",
+     "edition": "The linked archival study and contemporary historical searches found no identified reading for this exact unit. Other published meeting minutes, histories and clarifying documents identify different records; consult archival wrappers when images are available.",
+     "literature": "The linked archival study and contemporary historical searches found no identified reading for this exact unit. Other published meeting minutes, histories and clarifying documents identify different records; consult archival wrappers when images are available."
+    },
+    "key_check": "The same bureau files preserve Šifrid, ERAF.24.5.35, dated 1933. Its function and fit to the messages are not yet established. The Leningrad Comintern companion file ERAF.25.1.106 contains some decipherments and keys; compare headings and ciphertext before separating any message.",
+    "duplicates": "No project hit for exact ERAF.24.5.36 or a named matching item. Count one file for 1934. Hold overlapping personal/provenance holdings ERAF.6495.5 and compare any clear counterpart before subdivision.",
+    "searches": [
+     {
+      "query": "\"ERAF.24.5.36\" 1934 EKP Keskkomitee Venemaa Büroo šifreeritud cipher telegrams",
+      "result": "Direct official description verified. No matched published reading in the sources checked."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "unidentified"
+  },
+  {
+   "id": 4822,
+   "counted": true,
+   "year": 1919,
+   "date": "23 April–1 December 1919",
+   "title": "Undeciphered telegrams filed with the Estonian Paris mission's correspondence, 1919",
+   "correspondents": "Estonian Paris mission and Estonian Foreign Ministry files. Telegram endpoints await images.",
+   "place": "Estonia and Paris; held in Tallinn",
+   "language": "Original language unverified until the cipher pages are seen.",
+   "region": "Other",
+   "period": "1901-1950",
+   "shelfmark": "National Archives of Estonia (Rahvusarhiiv), Välisministeerium, ERA.957.11.62",
+   "folio_note": "Only the explicitly undeciphered telegrams in the item. The copies of the mission's general correspondence are outside scope.",
+   "cls": "C",
+   "status": "The archive identifies cipher material and links to sign-in-gated scans. No exact published reading was identified. Cipher pages were unavailable for inspection.",
+   "why": "The finding aid independently identifies a bounded cipher record with an exact reference.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "The exact archive group can be isolated. Cipher length, retained marks and wording await image inspection.",
+   "verify": "Open the linked archive scans with authorized SAAGA access, compare the cipher portions with the neighboring records and any clear duplicates, and distinguish messages by date and serial before splitting.",
+   "source": "Rahvusarhiiv (National Archives of Estonia), AIS archival record ERA.957.11.62.",
+   "links": [
+    {
+     "label": "Exact National Archives of Estonia AIS description",
+     "href": "https://ais.ra.ee/et/description-unit/view?id=110700232744"
+    },
+    {
+     "label": "Official SAAGA scans (archive sign-in required)",
+     "href": "https://www.ra.ee/dgs/_purl.php?shc=ERA.957.11.62"
+    },
+    {
+     "label": "Military history discussing the Paris delegation's reports",
+     "href": "https://www.academia.edu/37271243/Rahvuslus_ja_lojaalsus_Eesti_s%C3%B5jav%C3%A4es_v%C3%A4hemusrahvuste_n%C3%A4itel_1918_1940_Nationalism_and_Loyalty_in_the_Estonian_Military_and_the_Attitude_to_Ethnic_Minorities_1918_1940_"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "access_note": "The archive has already digitized the unit. Obtaining the scan means authorized access to SAAGA. The public resolver redirected to the archive's sign-in screen.",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://ais.ra.ee/et/description-unit/view?id=110700232744",
+     "extent": "Only the explicitly undeciphered telegrams in the item. The copies of the mission's general correspondence are outside scope.",
+     "cipher": "The official inventory expressly states “Eesti Pariisi saatkonna informatiivkirjavahetuse ärakirjad; dešifreerimata telegrammid”. The archive viewer requires sign-in. The cipher pages were not accessed."
+    },
+    "prior_art": {
+     "decode": "Searched indexed DECODE results and the project ledgers for the exact archive reference and context. No identified match.",
+     "tomokiyo": "No indexed Cryptiana result matched this archival identity in exact-reference and Estonian-cipher queries.",
+     "lasry": "Indexed HistoCrypt and Lasry searches found no exact historical reading tied to the archival reference.",
+     "edition": "The 1919 Paris delegation is discussed in historical work, including a quoted Tõnisson-to-Laidoner telegram of 6 June from the separate military file ERA.495.10.87. Exact source searches produced no matched reading for the undeciphered telegrams in ERA.957.11.62.",
+     "literature": "The 1919 Paris delegation is discussed in historical work, including a quoted Tõnisson-to-Laidoner telegram of 6 June from the separate military file ERA.495.10.87. Exact source searches produced no matched reading for the undeciphered telegrams in ERA.957.11.62."
+    },
+    "key_check": "No key identified. Compare contemporary Foreign Ministry cipher tables after the official images are obtained.",
+    "duplicates": "Exact archive identifier and route checked with no project hit. Excludes general letter copies in the same file and the known military telegram until headings show how individual messages relate.",
+    "searches": [
+     {
+      "query": "\"ERA.957.11.62\" 1919 Välisministeerium šifreeritud cipher telegrams",
+      "result": "Direct official description verified. No matched published reading in the sources checked."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "unidentified"
+  },
+  {
+   "id": 4823,
+   "counted": true,
+   "year": 1921,
+   "date": "19 March 1921–29 December 1922 (file dates)",
+   "title": "Estonian General Staff cipher telegrams to Moscow, 1921–1922",
+   "correspondents": "Estonian General Staff to Moscow, precise recipient unstated",
+   "place": "Estonia to Moscow; held in Tallinn",
+   "language": "Original language unverified until the cipher pages are seen.",
+   "region": "Other",
+   "period": "1901-1950",
+   "shelfmark": "National Archives of Estonia (Rahvusarhiiv), Välisministeerium, ERA.957.11.1052",
+   "folio_note": "Only the expressly named General Staff cipher telegrams to Moscow. The archive gives one date range for the entire file, which also contains other correspondence.",
+   "cls": "C",
+   "status": "The archive identifies cipher material and links to sign-in-gated scans. No exact published reading was identified. Cipher pages were unavailable for inspection.",
+   "why": "The finding aid independently identifies a bounded cipher record with an exact reference.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "The exact archive group can be isolated. Cipher length, retained marks and wording await image inspection.",
+   "verify": "Open the linked archive scans with authorized SAAGA access, compare the cipher portions with the neighboring records and any clear duplicates, and distinguish messages by date and serial before splitting.",
+   "source": "Rahvusarhiiv (National Archives of Estonia), AIS archival record ERA.957.11.1052.",
+   "links": [
+    {
+     "label": "Exact National Archives of Estonia AIS description",
+     "href": "https://ais.ra.ee/et/description-unit/view?id=110700236465"
+    },
+    {
+     "label": "Official SAAGA scans (archive sign-in required)",
+     "href": "https://www.ra.ee/dgs/_purl.php?shc=ERA.957.11.1052"
+    },
+    {
+     "label": "Separate deciphered Moscow embassy correspondence",
+     "href": "https://ais.ra.ee/et/description-unit/view?id=110701391761"
+    },
+    {
+     "label": "Historical work with exact, distinct Foreign Ministry telegrams",
+     "href": "https://tuna.ra.ee/krupski-paastmine-uhest-vabadussoja-aegsest-pantvangidraamast-lk-101-112/"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "access_note": "The archive has already digitized the unit. Obtaining the scan means authorized access to SAAGA. The public resolver redirected to the archive's sign-in screen.",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://ais.ra.ee/et/description-unit/view?id=110700236465",
+     "extent": "Only the expressly named General Staff cipher telegrams to Moscow. The archive gives one date range for the entire file, which also contains other correspondence.",
+     "cipher": "The official inventory expressly states “Kindralstaabi šifrtelegrammid Moskvasse”. The archive viewer requires sign-in. The cipher pages were not accessed."
+    },
+    "prior_art": {
+     "decode": "Searched indexed DECODE results and the project ledgers for the exact archive reference and context. No identified match.",
+     "tomokiyo": "No indexed Cryptiana result matched this archival identity in exact-reference and Estonian-cipher queries.",
+     "lasry": "Indexed HistoCrypt and Lasry searches found no exact historical reading tied to the archival reference.",
+     "edition": "Known 1921 decipherments in ERA.957.1.95 are catalogued to the Moscow Embassy and Commission. An official Tuna study identifies other exact Foreign Ministry telegrams about hostage questions. No General Staff wire was matched to a printed reading for this specific unit.",
+     "literature": "Known 1921 decipherments in ERA.957.1.95 are catalogued to the Moscow Embassy and Commission. An official Tuna study identifies other exact Foreign Ministry telegrams about hostage questions. No General Staff wire was matched to a printed reading for this specific unit."
+    },
+    "key_check": "No key assigned to the General Staff traffic by the record. Compare contemporary General Staff matching dispatch and decryption files after recording the serials.",
+    "duplicates": "No project hit. Same-year embassy correspondence is a plausible counterpart only after sender and serial comparison, so retain one cipher subgroup and do not count any individual telegram yet.",
+    "searches": [
+     {
+      "query": "\"ERA.957.11.1052\" 1921 Välisministeerium šifreeritud cipher telegrams",
+      "result": "Direct official description verified. No matched published reading in the sources checked."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "unidentified"
+  },
+  {
+   "id": 4824,
+   "counted": true,
+   "year": 1922,
+   "date": "1922–1923",
+   "title": "Estonian Communist Youth Association Central Committee cipher minutes, 1922–1923",
+   "correspondents": "Central Committee of the Estonian Communist Youth Association (EKNÜ)",
+   "place": "Estonia/Soviet Union; held in Tartu",
+   "language": "Original language unverified until the cipher pages are seen.",
+   "region": "Other",
+   "period": "1901-1950",
+   "shelfmark": "National Archives of Estonia (Rahvusarhiiv), EKP Keskkomitee Venemaa Büroo, ERAF.24.1.784",
+   "folio_note": "25 leaves. One file of expressly ciphered committee minutes.",
+   "cls": "C",
+   "status": "The archive identifies cipher material and links to sign-in-gated scans. No exact published reading was identified. Cipher pages were unavailable for inspection.",
+   "why": "The finding aid independently identifies a bounded cipher record with an exact reference.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "The exact archive group can be isolated. Cipher length, retained marks and wording await image inspection.",
+   "verify": "Open the linked archive scans with authorized SAAGA access, compare the cipher portions with the neighboring records and any clear duplicates, and distinguish messages by date and serial before splitting.",
+   "source": "Rahvusarhiiv (National Archives of Estonia), AIS archival record ERAF.24.1.784.",
+   "links": [
+    {
+     "label": "Exact National Archives of Estonia AIS description",
+     "href": "https://ais.ra.ee/et/description-unit/view?id=111702188140"
+    },
+    {
+     "label": "Official SAAGA scans (archive sign-in required)",
+     "href": "https://www.ra.ee/dgs/_purl.php?shc=ERAF.24.1.784"
+    },
+    {
+     "label": "Study of youth organization proceedings and reports",
+     "href": "https://www.etera.ee/api/oai2/download/23206.pdf#page=151"
+    },
+    {
+     "label": "Separate archival decipherments of central party proceedings",
+     "href": "https://ais.ra.ee/et/description-unit/view?id=111702089131"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "access_note": "The archive has already digitized the unit. Obtaining the scan means authorized access to SAAGA. The public resolver redirected to the archive's sign-in screen.",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://ais.ra.ee/et/description-unit/view?id=111702188140",
+     "extent": "25 leaves. One file of expressly ciphered committee minutes.",
+     "cipher": "The official inventory expressly states “EKNÜ Keskkomitee koosoleku šifreeritud protokollid”. The archive viewer requires sign-in. The cipher pages were not accessed."
+    },
+    "prior_art": {
+     "decode": "Searched indexed DECODE results and the project ledgers for the exact archive reference and context. No identified match.",
+     "tomokiyo": "No indexed Cryptiana result matched this archival identity in exact-reference and Estonian-cipher queries.",
+     "lasry": "Indexed HistoCrypt and Lasry searches found no exact historical reading tied to the archival reference.",
+     "edition": "Töid EKP ajaloo discusses EKNÜ reporting to the Communist Youth International. The printed 1921–1923 EKP Central Committee and Politburo minutes concern the adult party; its archive parallel is ERAF.25.1.113. No reading of the specific, separately filed youth committee minutes found.",
+     "literature": "Töid EKP ajaloo discusses EKNÜ reporting to the Communist Youth International. The printed 1921–1923 EKP Central Committee and Politburo minutes concern the adult party; its archive parallel is ERAF.25.1.113. No reading of the specific, separately filed youth committee minutes found."
+    },
+    "key_check": "No key assigned to the minutes. Check contemporary youth reporting papers and whether the Russia Bureau material includes an applicable key.",
+    "duplicates": "No exact project hit. The EKNÜ youth committee produced these minutes separately from the adult EKP Central Committee and from Youth International congress proceedings. Count the bundle once.",
+    "searches": [
+     {
+      "query": "\"ERAF.24.1.784\" 1922 EKP Keskkomitee Venemaa Büroo šifreeritud cipher telegrams",
+      "result": "Direct official description verified. No matched published reading in the sources checked."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "unidentified"
+  },
+  {
+   "id": 4825,
+   "counted": true,
+   "year": 1923,
+   "date": "1 January–15 December 1923",
+   "title": "Estonian Armoured Train Brigade headquarters cipher telegrams, 1923",
+   "correspondents": "Estonian Armoured Train Brigade headquarters, individual endpoints unstated",
+   "place": "Estonia; held in Tallinn",
+   "language": "Original language unverified until the cipher pages are seen.",
+   "region": "Other",
+   "period": "1901-1950",
+   "shelfmark": "National Archives of Estonia (Rahvusarhiiv), Soomusrongide Brigaadi Staap, ERA.529.1.411",
+   "folio_note": "The explicit cipher telegram subgroup in the file. Other operational correspondence is excluded. No extent is given for the subgroup.",
+   "cls": "C",
+   "status": "The archive explicitly identifies cipher material. No scan link or exact published reading was located.",
+   "why": "The finding aid independently identifies a bounded cipher record with an exact reference.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "The exact archive group can be isolated. Cipher length, retained marks and wording await image inspection.",
+   "verify": "Request the cipher pages from the archive with any keys or decipherments stored with them. Compare headings and serials before making individual targets.",
+   "source": "Rahvusarhiiv (National Archives of Estonia), AIS archival record ERA.529.1.411.",
+   "links": [
+    {
+     "label": "Exact National Archives of Estonia AIS description",
+     "href": "https://ais.ra.ee/et/description-unit/view?id=110701040092"
+    },
+    {
+     "label": "Official Estonian military archives finder",
+     "href": "https://www.ra.ee/dgs/explorer.php?hash=954f356f8fe6e5f0854e941d67b2d18e&lev=yes&tbn=1&tid=336"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "access_note": "AIS shows no digitized-copy link for this exact unit.",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://ais.ra.ee/et/description-unit/view?id=110701040092",
+     "extent": "The explicit cipher telegram subgroup in the file. Other operational correspondence is excluded. No extent is given for the subgroup.",
+     "cipher": "The official inventory expressly states “Sifreeritud telegrammid ja operatiiv-segakirjavahetus”. No public scan link appears on the record."
+    },
+    "prior_art": {
+     "decode": "Searched indexed DECODE results and the project ledgers for the exact archive reference and context. No identified match.",
+     "tomokiyo": "No indexed Cryptiana result matched this archival identity in exact-reference and Estonian-cipher queries.",
+     "lasry": "Indexed HistoCrypt and Lasry searches found no exact historical reading tied to the archival reference.",
+     "edition": "Studies of the armoured trains mainly cover 1918–1920 operations and cite other units. Exact 1923 institutional and cote queries did not identify published readings for these telegrams.",
+     "literature": "Studies of the armoured trains mainly cover 1918–1920 operations and cite other units. Exact 1923 institutional and cote queries did not identify published readings for these telegrams."
+    },
+    "key_check": "No key identified for this brigade's dated group. Request adjacent clear traffic and serials before assigning the cipher system.",
+    "duplicates": "No matching catalogue or leads record. Different unit and dates from Pärnu Border Guard and the Moscow diplomatic packets.",
+    "searches": [
+     {
+      "query": "\"ERA.529.1.411\" 1923 Soomusrongide Brigaadi Staap šifreeritud cipher telegrams",
+      "result": "Direct official description verified. No matched published reading in the sources checked."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "print"
+  },
+  {
+   "id": 4826,
+   "counted": true,
+   "year": 1923,
+   "date": "18–25 May 1923",
+   "title": "Pärnu Border Guard cipher correspondence with subordinate districts, May 1923",
+   "correspondents": "Pärnu Division of the Estonian Border Guard Administration and subordinate districts",
+   "place": "Pärnu, Estonia; held in Tallinn",
+   "language": "Original language unverified until the cipher pages are seen.",
+   "region": "Other",
+   "period": "1901-1950",
+   "shelfmark": "National Archives of Estonia (Rahvusarhiiv), Piirivalve Valitsuse Pärnu jaoskond, ERA.1828.1.9",
+   "folio_note": "One file spanning eight dated days. The target is the cipher correspondence only. The keys listed in the same record are comparator material.",
+   "cls": "B",
+   "status": "The archive explicitly identifies cipher material. No scan link or exact published reading was located.",
+   "why": "The finding aid independently identifies a bounded cipher record with an exact reference.",
+   "importance": 2,
+   "solvability": 3,
+   "difficulty": 3,
+   "score_note": "The exact archive group can be isolated. Cipher length, retained marks and wording await image inspection.",
+   "verify": "Request the cipher pages from the archive with any keys or decipherments stored with them. Compare headings and serials before making individual targets.",
+   "source": "Rahvusarhiiv (National Archives of Estonia), AIS archival record ERA.1828.1.9.",
+   "links": [
+    {
+     "label": "Exact National Archives of Estonia AIS description",
+     "href": "https://ais.ra.ee/et/description-unit/view?id=110700205863"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "access_note": "AIS shows no digitized-copy link for this exact unit.",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://ais.ra.ee/et/description-unit/view?id=110700205863",
+     "extent": "One file spanning eight dated days. The target is the cipher correspondence only. The keys listed in the same record are comparator material.",
+     "cipher": "The official inventory expressly states “Šifreeritud kirjavahetus alluvate rajoonidega ja šifrivõtmed”. No public scan link appears on the record."
+    },
+    "prior_art": {
+     "decode": "Searched indexed DECODE results and the project ledgers for the exact archive reference and context. No identified match.",
+     "tomokiyo": "No indexed Cryptiana result matched this archival identity in exact-reference and Estonian-cipher queries.",
+     "lasry": "Indexed HistoCrypt and Lasry searches found no exact historical reading tied to the archival reference.",
+     "edition": "Exact archive reference, Pärnu Division and the May 1923 window searched in the publicly indexed Estonian historical literature. No identified plaintext for an exact letter in this group was located.",
+     "literature": "Exact archive reference, Pärnu Division and the May 1923 window searched in the publicly indexed Estonian historical literature. No identified plaintext for an exact letter in this group was located."
+    },
+    "key_check": "The finding aid explicitly lists cipher keys in the same file. No access to inspect their applicability or test the messages. The finding aid does not state that a decipherment is filed with the letters.",
+    "duplicates": "No matching project record. Distinct filing office and time span from the Armoured Train Brigade headquarters. Count the file once.",
+    "searches": [
+     {
+      "query": "\"ERA.1828.1.9\" 1923 Piirivalve Valitsuse Pärnu jaoskond šifreeritud cipher telegrams",
+      "result": "Direct official description verified. No matched published reading in the sources checked."
+     }
+    ],
+    "key_in_volume": "ERA.1828.1.9 explicitly lists cipher keys in this same file. No scan available to identify the key or test a message."
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "unidentified"
+  },
+  {
+   "id": 4827,
+   "counted": true,
+   "year": 1945,
+   "date": "2 February–28 August 1945",
+   "title": "Estonian Communist Party Central Committee cipher radiograms to local committees, 1945",
+   "correspondents": "Estonian Communist Party Central Committee to its county and city committees",
+   "place": "Estonia; held in Tartu",
+   "language": "Original language unverified until the cipher pages are seen.",
+   "region": "Other",
+   "period": "1901-1950",
+   "shelfmark": "National Archives of Estonia (Rahvusarhiiv), Eestimaa Kommunistliku Partei Keskkomitee, ERAF.1.3.478",
+   "folio_note": "One file of outgoing cipher radiograms, 82 leaves in the archival unit. Recipients are only identified as committees in the finding aid.",
+   "cls": "C",
+   "status": "The archive explicitly identifies cipher material. No scan link or exact published reading was located.",
+   "why": "The finding aid independently identifies a bounded cipher record with an exact reference.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "The exact archive group can be isolated. Cipher length, retained marks and wording await image inspection.",
+   "verify": "Request the cipher pages from the archive with any keys or decipherments stored with them. Compare headings and serials before making individual targets.",
+   "source": "Rahvusarhiiv (National Archives of Estonia), AIS archival record ERAF.1.3.478.",
+   "links": [
+    {
+     "label": "Exact National Archives of Estonia AIS description",
+     "href": "https://ais.ra.ee/et/description-unit/view?id=111702924824"
+    },
+    {
+     "label": "Study of the Central Committee apparatus and companion records",
+     "href": "https://www.academia.edu/107617833/Eestimaa_Kommunistliku_Partei_Keskkomitee_aparaat_1945_1953"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "access_note": "AIS shows no digitized-copy link for this exact unit.",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://ais.ra.ee/et/description-unit/view?id=111702924824",
+     "extent": "One file of outgoing cipher radiograms, 82 leaves in the archival unit. Recipients are only identified as committees in the finding aid.",
+     "cipher": "The official inventory expressly states “Väljaläinud šifreeritud raadiogrammid EK(b)P maakonna- ja linnakomiteedesse”. No public scan link appears on the record."
+    },
+    "prior_art": {
+     "decode": "Searched indexed DECODE results and the project ledgers for the exact archive reference and context. No identified match.",
+     "tomokiyo": "No indexed Cryptiana result matched this archival identity in exact-reference and Estonian-cipher queries.",
+     "lasry": "Indexed HistoCrypt and Lasry searches found no exact historical reading tied to the archival reference.",
+     "edition": "Studies of the 1945–1953 apparatus and Sovietization cite separate meeting minutes, registers and personal dossiers. Exact cote, recipient class and dates were searched. No matched reading of the radiogram file surfaced.",
+     "literature": "Studies of the 1945–1953 apparatus and Sovietization cite separate meeting minutes, registers and personal dossiers. Exact cote, recipient class and dates were searched. No matched reading of the radiogram file surfaced."
+    },
+    "key_check": "No applicable cipher table was identified. Request the 82-leaf file and check neighboring archival series for any known decipherment.",
+    "duplicates": "No matching project entry. This is local committee traffic and does not include copied September 1944 transport requests to Soviet central agencies in ERAF.1.1.858.",
+    "searches": [
+     {
+      "query": "\"ERAF.1.3.478\" 1945 Eestimaa Kommunistliku Partei Keskkomitee šifreeritud cipher telegrams",
+      "result": "Direct official description verified. No matched published reading in the sources checked."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "unidentified"
+  },
+  {
+   "id": 4828,
+   "counted": true,
+   "year": 1891,
+   "date": "11–24 February 1891 (file dates)",
+   "title": "Cipher telegram on the arrest of the República co-owner Adolfo Cirilo de Sousa Carneiro",
+   "correspondents": "Scarnichea's 3rd Military Division correspondence to Portugal's War Secretariat. Telegram direction needs leaflet confirmation.",
+   "place": "Porto, Portugal",
+   "language": "Portuguese archival description; manuscript language unverified.",
+   "region": "Portugal",
+   "period": "1801-1900",
+   "shelfmark": "Arquivo Histórico Militar, PT/AHM/DIV/1/31/06/08",
+   "folio_note": "One cipher telegram about the specified arrest, within a file of seven handwritten leaves, one printed and manuscript leaf, and three blanks. The cover correspondence and clear documents are excluded.",
+   "cls": "C",
+   "status": "The exact Portuguese military archive record identifies cipher material. The manuscripts were not available online. No matched published reading was identified in the sources checked.",
+   "why": "A separate cipher witness or named packet can be requested by an exact dated archival reference.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Exact archival reference and witness type are known. Cipher extent and contemporary annotations require leaf inspection.",
+   "verify": "Request the exact cipher leaf or subgroup plus any cover sheets and decipherments. Record date, route, serial and first cipher groups, then compare neighboring files and editions for clear counterparts.",
+   "source": "Arquivo Histórico Militar, official item 109379, PT/AHM/DIV/1/31/06/08.",
+   "links": [
+    {
+     "label": "Official AHM archival item",
+     "href": "https://ahm-exercito.defesa.gov.pt/details?id=109379"
+    },
+    {
+     "label": "Official AHM description report",
+     "href": "https://ahm-exercito.defesa.gov.pt/report/?ID=109379&Locale=pt&f=3&p=%2FArcheevo6_AHM%2FFrontOffice%2FPublic%2FMiscellaneous%2FDescriptionItemPublicReport#page=1"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://ahm-exercito.defesa.gov.pt/details?id=109379",
+     "extent": "One cipher telegram about the specified arrest, within a file of seven handwritten leaves, one printed and manuscript leaf, and three blanks. The cover correspondence and clear documents are excluded.",
+     "cipher": "The exact official finding aid states “Contém um telegrama em cifra sobre o mesmo assunto.”. No manuscript image was available."
+    },
+    "prior_art": {
+     "decode": "No identified DECODE record for the exact archival shelfmark or witness.",
+     "tomokiyo": "No matching Cryptiana reading was found by correspondent, file and date.",
+     "lasry": "No exact HistoCrypt or Lasry reading surfaced for this reference.",
+     "edition": "Checked indexed entries for the named newspaper, detainee, general and dates. The official inventory and its separate public description sheet identify the witness; no edition reproducing the exact cipher's plaintext surfaced.",
+     "literature": "Checked indexed entries for the named newspaper, detainee, general and dates. The official inventory and its separate public description sheet identify the witness; no edition reproducing the exact cipher's plaintext surfaced."
+    },
+    "key_check": "The archive does not identify a key for this exact witness. Request possible decipherments and contemporary tables in related files before making a system assignment.",
+    "duplicates": "Separate from the case about a feared trial-day revolt in 06/13 and the May internment file 02/26. The neighboring 06/07 file has a broader collection mentioning detainees and needs serial comparison, so it is not separately counted.",
+    "searches": [
+     {
+      "query": "\"PT/AHM/DIV/1/31/06/08\" Scarnichea's 3rd Military Division correspondence to Portugal's War Secretariat. Telegram direction needs leaflet confirmation. 11–24 February 1891 (file dates)",
+      "result": "Exact official archive description checked. No identified published reading."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "unidentified"
+  },
+  {
+   "id": 4829,
+   "counted": true,
+   "year": 1891,
+   "date": "12–16 February 1891 (file dates)",
+   "title": "Cipher telegram in Scarnichea's warning about the Porto revolt trial day",
+   "correspondents": "Jaime Augusto Scarnichea to the Portuguese War Secretariat in the cover correspondence. Telegram heading unconfirmed.",
+   "place": "Porto, Portugal",
+   "language": "Portuguese archival description; manuscript language unverified.",
+   "region": "Portugal",
+   "period": "1801-1900",
+   "shelfmark": "Arquivo Histórico Militar, PT/AHM/DIV/1/31/06/13",
+   "folio_note": "The archive specifies one cipher telegram on the feared new revolt on the trial day. Four handwritten leaves, one printed leaf and one blank describe the entire file, not cipher extent.",
+   "cls": "C",
+   "status": "The exact Portuguese military archive record identifies cipher material. The manuscripts were not available online. No matched published reading was identified in the sources checked.",
+   "why": "A separate cipher witness or named packet can be requested by an exact dated archival reference.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Exact archival reference and witness type are known. Cipher extent and contemporary annotations require leaf inspection.",
+   "verify": "Request the exact cipher leaf or subgroup plus any cover sheets and decipherments. Record date, route, serial and first cipher groups, then compare neighboring files and editions for clear counterparts.",
+   "source": "Arquivo Histórico Militar, official item 109384, PT/AHM/DIV/1/31/06/13.",
+   "links": [
+    {
+     "label": "Official AHM archival item",
+     "href": "https://ahm-exercito.defesa.gov.pt/details?id=109384"
+    },
+    {
+     "label": "Official AHM description report",
+     "href": "https://ahm-exercito.defesa.gov.pt/report/?ID=109384&Locale=pt&f=3&p=%2FArcheevo6_AHM%2FFrontOffice%2FPublic%2FMiscellaneous%2FDescriptionItemPublicReport#page=1"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://ahm-exercito.defesa.gov.pt/details?id=109384",
+     "extent": "The archive specifies one cipher telegram on the feared new revolt on the trial day. Four handwritten leaves, one printed leaf and one blank describe the entire file, not cipher extent.",
+     "cipher": "The exact official finding aid states “Contém telegrama cifrado sobre o mesmo assunto.”. No manuscript image was available."
+    },
+    "prior_art": {
+     "decode": "No identified DECODE record for the exact archival shelfmark or witness.",
+     "tomokiyo": "No matching Cryptiana reading was found by correspondent, file and date.",
+     "lasry": "No exact HistoCrypt or Lasry reading surfaced for this reference.",
+     "edition": "Checked indexed histories of the 31 January revolt and exact named topic and date. The official description itself summarizes the topic but does not preserve the wording.",
+     "literature": "Checked indexed histories of the 31 January revolt and exact named topic and date. The official description itself summarizes the topic but does not preserve the wording."
+    },
+    "key_check": "The archive does not identify a key for this exact witness. Request possible decipherments and contemporary tables in related files before making a system assignment.",
+    "duplicates": "Different subject from the arrest of the newspaper proprietor in 06/08. The earlier catalogue's Magalhães cipher is an April message, 01/39. The broader 06/07 holdings require collation by exact message before any further count.",
+    "searches": [
+     {
+      "query": "\"PT/AHM/DIV/1/31/06/13\" Jaime Augusto Scarnichea to the Portuguese War Secretariat in the cover correspondence. Telegram heading unconfirmed. 12–16 February 1891 (file dates)",
+      "result": "Exact official archive description checked. No identified published reading."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "unidentified"
+  },
+  {
+   "id": 4830,
+   "counted": true,
+   "year": 1891,
+   "date": "20–27 May 1891 (file dates)",
+   "title": "Scarnichea cipher telegrams filed with the report on prisoners at Monte Cintra",
+   "correspondents": "Jaime Augusto Scarnichea, commander of the 3rd Military Division. The accompanying report from João Malaquias de Melo went to the War Secretariat.",
+   "place": "Porto and Lisbon, Portugal",
+   "language": "Portuguese archival description; manuscript language unverified.",
+   "region": "Portugal",
+   "period": "1801-1900",
+   "shelfmark": "Arquivo Histórico Militar, PT/AHM/DIV/1/31/02/26",
+   "folio_note": "Two associated cipher telegrams in a single folder, counted as one target until their serials and dates can be established. The report regarding 13 prisoners entering the fort is not separately counted.",
+   "cls": "C",
+   "status": "The exact Portuguese military archive record identifies cipher material. The manuscripts were not available online. No matched published reading was identified in the sources checked.",
+   "why": "A separate cipher witness or named packet can be requested by an exact dated archival reference.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Exact archival reference and witness type are known. Cipher extent and contemporary annotations require leaf inspection.",
+   "verify": "Request the exact cipher leaf or subgroup plus any cover sheets and decipherments. Record date, route, serial and first cipher groups, then compare neighboring files and editions for clear counterparts.",
+   "source": "Arquivo Histórico Militar, official item 109295, PT/AHM/DIV/1/31/02/26.",
+   "links": [
+    {
+     "label": "Official AHM archival item",
+     "href": "https://ahm-exercito.defesa.gov.pt/details?id=109295"
+    },
+    {
+     "label": "Official AHM description report",
+     "href": "https://ahm-exercito.defesa.gov.pt/report/?ID=109295&Locale=pt&f=3&p=%2FArcheevo6_AHM%2FFrontOffice%2FPublic%2FMiscellaneous%2FDescriptionItemPublicReport#page=1"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://ahm-exercito.defesa.gov.pt/details?id=109295",
+     "extent": "Two associated cipher telegrams in a single folder, counted as one target until their serials and dates can be established. The report regarding 13 prisoners entering the fort is not separately counted.",
+     "cipher": "The exact official finding aid states “Contém dois telegramas em cifra do general de brigada Jaime Augusto Scarnichea”. No manuscript image was available."
+    },
+    "prior_art": {
+     "decode": "No identified DECODE record for the exact archival shelfmark or witness.",
+     "tomokiyo": "No matching Cryptiana reading was found by correspondent, file and date.",
+     "lasry": "No exact HistoCrypt or Lasry reading surfaced for this reference.",
+     "edition": "Searched Scarnichea, Malaquias de Melo, Monte Cintra, Sacavém, May dates, and cited material on the aftermath of the Porto revolt. Primary finding aids describe but do not print the two telegrams. No exact decipherment was identified.",
+     "literature": "Searched Scarnichea, Malaquias de Melo, Monte Cintra, Sacavém, May dates, and cited material on the aftermath of the Porto revolt. Primary finding aids describe but do not print the two telegrams. No exact decipherment was identified."
+    },
+    "key_check": "The archive does not identify a key for this exact witness. Request possible decipherments and contemporary tables in related files before making a system assignment.",
+    "duplicates": "The February cipher items and the exact April Magalhães telegram on the Porto revolt are independently dated and scoped. The more broadly described 06/07 dispatch group has potentially parallel matters and is held; compare any parallel transcripts before splitting the two May witnesses.",
+    "searches": [
+     {
+      "query": "\"PT/AHM/DIV/1/31/02/26\" Jaime Augusto Scarnichea, commander of the 3rd Military Division. The accompanying report from João Malaquias de Melo went to the War Secretariat. 20–27 May 1891 (file dates)",
+      "result": "Exact official archive description checked. No identified published reading."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "print"
+  },
+  {
+   "id": 4831,
+   "counted": true,
+   "year": 1917,
+   "date": "28 November 1917 (file date)",
+   "title": "Cipher telegram attached to the Portuguese military liaison file for the Inter-Allied Committee in Paris",
+   "correspondents": "War Secretariat Intelligence Service and the Portuguese military attaché in Paris in the cover correspondence. Actual telegram heading needs confirmation.",
+   "place": "Portugal and Paris, France",
+   "language": "Portuguese archival description; manuscript language unverified.",
+   "region": "Portugal",
+   "period": "1901-1950",
+   "shelfmark": "Arquivo Histórico Militar, PT/AHM/DIV/1/36/32/10",
+   "folio_note": "A two-leaf file explicitly contains one cipher telegram. The covering letter concerns João Carlos Costa's replacement of Roque Teixeira on the committee. Count the encrypted telegram alone.",
+   "cls": "C",
+   "status": "The exact Portuguese military archive record identifies cipher material. The manuscripts were not available online. No matched published reading was identified in the sources checked.",
+   "why": "A separate cipher witness or named packet can be requested by an exact dated archival reference.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Exact archival reference and witness type are known. Cipher extent and contemporary annotations require leaf inspection.",
+   "verify": "Request the exact cipher leaf or subgroup plus any cover sheets and decipherments. Record date, route, serial and first cipher groups, then compare neighboring files and editions for clear counterparts.",
+   "source": "Arquivo Histórico Militar, official item 111434, PT/AHM/DIV/1/36/32/10.",
+   "links": [
+    {
+     "label": "Official AHM archival item",
+     "href": "https://ahm-exercito.defesa.gov.pt/details?id=111434"
+    },
+    {
+     "label": "Official AHM description report",
+     "href": "https://ahm-exercito.defesa.gov.pt/report/?ID=111434&Locale=pt&f=3&p=%2FArcheevo6_AHM%2FFrontOffice%2FPublic%2FMiscellaneous%2FDescriptionItemPublicReport#page=1"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://ahm-exercito.defesa.gov.pt/details?id=111434",
+     "extent": "A two-leaf file explicitly contains one cipher telegram. The covering letter concerns João Carlos Costa's replacement of Roque Teixeira on the committee. Count the encrypted telegram alone.",
+     "cipher": "The exact official finding aid states “Contém um telegrama cifrado.”. No manuscript image was available."
+    },
+    "prior_art": {
+     "decode": "No identified DECODE record for the exact archival shelfmark or witness.",
+     "tomokiyo": "No matching Cryptiana reading was found by correspondent, file and date.",
+     "lasry": "No exact HistoCrypt or Lasry reading surfaced for this reference.",
+     "edition": "Exact shelfmark, appointment names, committee, date and Paris route searched. Official reports describe the correspondence but do not print a reading of the cipher.",
+     "literature": "Exact shelfmark, appointment names, committee, date and Paris route searched. Official reports describe the correspondence but do not print a reading of the cipher."
+    },
+    "key_check": "The archive does not identify a key for this exact witness. Request possible decipherments and contemporary tables in related files before making a system assignment.",
+    "duplicates": "The earlier 10–11 October 1917 dispatches to Afonso Costa, filed elsewhere, involve different recipients and dates. The neighboring Paris correspondence file 32/11 is separately described with a different remit.",
+    "searches": [
+     {
+      "query": "\"PT/AHM/DIV/1/36/32/10\" War Secretariat Intelligence Service and the Portuguese military attaché in Paris in the cover correspondence. Actual telegram heading needs confirmation. 28 November 1917 (file date)",
+      "result": "Exact official archive description checked. No identified published reading."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "unidentified"
+  },
+  {
+   "id": 4832,
+   "counted": true,
+   "year": 1918,
+   "date": "1 March–31 August 1918 (file dates)",
+   "title": "Cipher telegrams in the Viseu civil governor and Infantry Reserve Regiment 9 correspondence",
+   "correspondents": "Viseu Civil Governor and Infantry Reserve Regiment 9 to the 2nd Army Division in the filed correspondence.",
+   "place": "Viseu, Portugal",
+   "language": "Portuguese archival description; manuscript language unverified.",
+   "region": "Portugal",
+   "period": "1901-1950",
+   "shelfmark": "Arquivo Histórico Militar, PT/AHM/DIV/1/36/16/13",
+   "folio_note": "The inventory explicitly lists cipher telegrams as a bounded subgroup within one file on troop movements and public order. Excludes the newspaper clipping and other correspondence. Counts once pending collation.",
+   "cls": "C",
+   "status": "The exact Portuguese military archive record identifies cipher material. The manuscripts were not available online. No matched published reading was identified in the sources checked.",
+   "why": "A separate cipher witness or named packet can be requested by an exact dated archival reference.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Exact archival reference and witness type are known. Cipher extent and contemporary annotations require leaf inspection.",
+   "verify": "Request the exact cipher leaf or subgroup plus any cover sheets and decipherments. Record date, route, serial and first cipher groups, then compare neighboring files and editions for clear counterparts.",
+   "source": "Arquivo Histórico Militar, official item 109844, PT/AHM/DIV/1/36/16/13.",
+   "links": [
+    {
+     "label": "Official AHM archival item",
+     "href": "https://ahm-exercito.defesa.gov.pt/details?id=109844"
+    },
+    {
+     "label": "Official AHM description report",
+     "href": "https://ahm-exercito.defesa.gov.pt/report/?ID=109844&Locale=pt&f=3&p=%2FArcheevo6_AHM%2FFrontOffice%2FPublic%2FMiscellaneous%2FDescriptionItemPublicReport#page=1"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://ahm-exercito.defesa.gov.pt/details?id=109844",
+     "extent": "The inventory explicitly lists cipher telegrams as a bounded subgroup within one file on troop movements and public order. Excludes the newspaper clipping and other correspondence. Counts once pending collation.",
+     "cipher": "The exact official finding aid states “Contém recorte de notícia do \"Jornal da Tarde\" de 28 de Agosto de 1918 e telegramas em cifra.”. No manuscript image was available."
+    },
+    "prior_art": {
+     "decode": "No identified DECODE record for the exact archival shelfmark or witness.",
+     "tomokiyo": "No matching Cryptiana reading was found by correspondent, file and date.",
+     "lasry": "No exact HistoCrypt or Lasry reading surfaced for this reference.",
+     "edition": "Indexed searches for the exact archival item, Viseu sender offices, date range and cipher terms surfaced no exact printed reading of the coded subgroup. Public newspaper material does not reproduce the identified archival telegrams.",
+     "literature": "Indexed searches for the exact archival item, Viseu sender offices, date range and cipher terms surfaced no exact printed reading of the coded subgroup. Public newspaper material does not reproduce the identified archival telegrams."
+    },
+    "key_check": "The archive does not identify a key for this exact witness. Request possible decipherments and contemporary tables in related files before making a system assignment.",
+    "duplicates": "The 16/03 office file concerns instructions for communicating in cipher, not this Viseu subgroup. Item 16/23 contains separately described decoded telegrams. Related files require date and serial comparison before splitting the Viseu group.",
+    "searches": [
+     {
+      "query": "\"PT/AHM/DIV/1/36/16/13\" Viseu Civil Governor and Infantry Reserve Regiment 9 to the 2nd Army Division in the filed correspondence. 1 March–31 August 1918 (file dates)",
+      "result": "Exact official archive description checked. No identified published reading."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "unidentified"
+  },
+  {
+   "id": 4833,
+   "counted": true,
+   "year": 1733,
+   "date": "August 1733 (letterbook context)",
+   "title": "Numeric cipher after a Warsaw letter to Józef Stanisław Sapieha, manuscript pp. 194–195",
+   "correspondents": "Unsigned cipher copy to Józef Julian Stanisław Sapieha, in the circle of Piotr Hiacynt Śliwicki and P. Kosicki",
+   "place": "Warsaw probable from surrounding dates and places, in a copybook held in Warsaw",
+   "language": "French probable for the numbers from adjacent French text, with Polish elsewhere in the copybook",
+   "region": "Poland-Lithuania",
+   "period": "1701-1800",
+   "shelfmark": "Archiwum Główne Akt Dawnych, Archiwum Warszawskie Radziwiłłów, 1/354/0/35/172, pp. 194–195",
+   "folio_note": "A numeric-symbol unit begins on p. 194 below the copy's French closing and postscript, runs across approximately nine cipher lines there and six lines on p. 195, and gives way to a clear French note before a new Monseigneur salutation. The preceding copy's Warsaw closing appears dated 1 August 1733, but the cipher block has no own place, date or signature.",
+   "cls": "B",
+   "status": "Official manuscript scans show substantial cipher and no continuous contemporary reading beside it. Targeted searches did not identify a published reading of this block. The status of any parallel origination in Vilnius is unverified.",
+   "why": "A substantial, visually verifiable cipher block survives in a dated political and ecclesiastical correspondence context with extensive side-by-side comparative text.",
+   "importance": 2,
+   "solvability": 4,
+   "difficulty": 2,
+   "score_note": "Substantial groups with visible word spacing and comparative clear text. Dating and attribution of the unsigned cipher block retain uncertainty.",
+   "verify": "Transcribe each dotted group and mark nonnumeric symbols separately. Compare specific manuscript incipits and dates with the Wróblewski Śliwicki letters, F139-4239, and look for cipher tables in adjoining materials. Keep the two cipher runs separate unless a common message is established.",
+   "source": "AGAD, the digitized Sapieha letterbook in Archiwum Warszawskie Radziwiłłów, official archive unit 25262847.",
+   "links": [
+    {
+     "label": "AGAD finding aid and scans",
+     "href": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/25262847?refererPlid=678730"
+    },
+    {
+     "label": "Official archive scan 101",
+     "href": "https://photos.szukajwarchiwach.gov.pl/9834cd81523f554460192b7ad1b364204635bcb5d0edd76a4fa2d6284a4c07ef_max"
+    },
+    {
+     "label": "Official archive scan 102",
+     "href": "https://photos.szukajwarchiwach.gov.pl/8ab55044f26d628a27761f2332b0b18cb45262855ec3217ef551c8f47e6dd814_max"
+    },
+    {
+     "label": "Orzeł and Roszak, 2018, March 1733 comparative correspondence",
+     "href": "https://www.zapiskihistoryczne.pl/files/issues/1cb7c74dc20db4668db3908a3d248c4e_ZH_2018_83-1_07_Orzel_Roszak_N_20180613.pdf#page=3"
+    },
+    {
+     "label": "Szymbor, first part, 1909",
+     "href": "https://digital.fides.org.pl/dlibra/publication/1704/edition/1567/content"
+    },
+    {
+     "label": "Historical analysis of the exact Radziwiłł volume",
+     "href": "https://bibliotekanauki.pl/articles/474781.pdf#page=24"
+    }
+   ],
+   "seen": "image",
+   "access": "online",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "gate": 1,
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://photos.szukajwarchiwach.gov.pl/9834cd81523f554460192b7ad1b364204635bcb5d0edd76a4fa2d6284a4c07ef_max and https://photos.szukajwarchiwach.gov.pl/8ab55044f26d628a27761f2332b0b18cb45262855ec3217ef551c8f47e6dd814_max",
+     "extent": "A numeric-symbol unit begins on p. 194 below the copy's French closing and postscript, runs across approximately nine cipher lines there and six lines on p. 195, and gives way to a clear French note before a new Monseigneur salutation. The preceding copy's Warsaw closing appears dated 1 August 1733, but the cipher block has no own place, date or signature.",
+     "cipher": "Examined the official AGAD full-resolution scans 101–102. Symbols are dotted digits plus characters resembling Mars, Venus, Jupiter and a crescent. Occasional clear words are embedded. No continuous interlinear decipherment accompanies this block."
+    },
+    "prior_art": {
+     "decode": "Project known.py returned no match for 25262847, 1/354/0/35/172, Śliwicki, Kosicki or Soli. Soli. Soli. The indexed DECODE queries did not identify this witness.",
+     "tomokiyo": "Indexed Cryptiana searches by exact recipient, inferred sender and cipher did not identify this witness.",
+     "lasry": "Indexed Lasry, Cryptologia and HistoCrypt searches by names, archive and dates found no exact reading.",
+     "edition": "The 2018 Orzeł–Roszak edition covers 1754–57 to the nuncio and cites a different 7 March 1733 Sapieha letter in Vilnius. The published Radziwiłł fonds overview only describes the exact letterbook. Szymbor's 1909–10 comparison is mostly biographical, known to publish the distinct report on Augustus II's death. The full 1909 DjVu and the Wróblewski originals were not available for text comparison.",
+     "literature": "Exact shelfmark, full names and source date ranges were searched. Searches for the Soli opening and the Sapieha/Śliwicki correspondence returned no matched cipher reading. The Ossolineum inventory's lone named Śliwicki to Sapieha entry is much later, 1749."
+    },
+    "key_check": "The scanned target leaves do not reproduce a separate table. The apparent word spaces and recurring groups suggest a small system, with numbers accompanied by special symbols. No independently documented matched key was found or applied.",
+    "duplicates": "Project exact cote, source ID, author names and cipher incipit searches found no target duplicate. The 194–195 block is separated from the other cipher run by clear letters. No additional case is counted from the catalogue description's four cipher entries without independent delimiters.",
+    "searches": [
+     {
+      "query": "\"Archiwum Główne Akt Dawnych, Archiwum Warszawskie Radziwiłłów, 1/354/0/35/172, pp. 194–195\" Śliwicki Kosicki Sapieha 1733",
+      "result": "Exact manuscript cipher confirmed online. No matching reading surfaced in the accessible contextual sources."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "agad"
+  },
+  {
+   "id": 4834,
+   "counted": true,
+   "year": 1733,
+   "date": "August 1733 (letterbook context)",
+   "title": "The “Soli. Soli. Soli.” cipher text to Józef Stanisław Sapieha, manuscript pp. 197–198",
+   "correspondents": "Unsigned cipher copy to Józef Julian Stanisław Sapieha, in the circle of Piotr Hiacynt Śliwicki and P. Kosicki",
+   "place": "Warsaw probable from surrounding dates and places, in a copybook held in Warsaw",
+   "language": "French probable for the numbers from adjacent French text, with Polish elsewhere in the copybook",
+   "region": "Poland-Lithuania",
+   "period": "1701-1800",
+   "shelfmark": "Archiwum Główne Akt Dawnych, Archiwum Warszawskie Radziwiłłów, 1/354/0/35/172, pp. 197–198",
+   "folio_note": "A separate cipher run begins under the triple Soli heading on p. 197 after complete intervening clear French letters and extends through the upper two-thirds of p. 198. Roughly 22 cipher lines on p. 197 and 14 on p. 198, with a blank line within the first page. Held as one cluster because the internal paragraphs lack independent dated headings.",
+   "cls": "B",
+   "status": "Official manuscript scans show substantial cipher and no continuous contemporary reading beside it. Targeted searches did not identify a published reading of this block. The status of any parallel origination in Vilnius is unverified.",
+   "why": "A substantial, visually verifiable cipher block survives in a dated political and ecclesiastical correspondence context with extensive side-by-side comparative text.",
+   "importance": 2,
+   "solvability": 4,
+   "difficulty": 2,
+   "score_note": "Substantial groups with visible word spacing and comparative clear text. Dating and attribution of the unsigned cipher block retain uncertainty.",
+   "verify": "Transcribe each dotted group and mark nonnumeric symbols separately. Compare specific manuscript incipits and dates with the Wróblewski Śliwicki letters, F139-4239, and look for cipher tables in adjoining materials. Keep the two cipher runs separate unless a common message is established.",
+   "source": "AGAD, the digitized Sapieha letterbook in Archiwum Warszawskie Radziwiłłów, official archive unit 25262847.",
+   "links": [
+    {
+     "label": "AGAD finding aid and scans",
+     "href": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/25262847?refererPlid=678730"
+    },
+    {
+     "label": "Official archive scan 103",
+     "href": "https://photos.szukajwarchiwach.gov.pl/17ea0e4a120f2a7af3d9fbdd19631f13ad0fa98ec165bc350961fbcea8de1c7d_max"
+    },
+    {
+     "label": "Official archive scan 104",
+     "href": "https://photos.szukajwarchiwach.gov.pl/3189eb7999478f676ffe854a7f927d6e805d563ace620e5ddc8cacf934502aec_max"
+    },
+    {
+     "label": "Orzeł and Roszak, 2018, March 1733 comparative correspondence",
+     "href": "https://www.zapiskihistoryczne.pl/files/issues/1cb7c74dc20db4668db3908a3d248c4e_ZH_2018_83-1_07_Orzel_Roszak_N_20180613.pdf#page=3"
+    },
+    {
+     "label": "Szymbor, first part, 1909",
+     "href": "https://digital.fides.org.pl/dlibra/publication/1704/edition/1567/content"
+    },
+    {
+     "label": "Historical analysis of the exact Radziwiłł volume",
+     "href": "https://bibliotekanauki.pl/articles/474781.pdf#page=24"
+    }
+   ],
+   "seen": "image",
+   "access": "online",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "gate": 1,
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://photos.szukajwarchiwach.gov.pl/17ea0e4a120f2a7af3d9fbdd19631f13ad0fa98ec165bc350961fbcea8de1c7d_max and https://photos.szukajwarchiwach.gov.pl/3189eb7999478f676ffe854a7f927d6e805d563ace620e5ddc8cacf934502aec_max",
+     "extent": "A separate cipher run begins under the triple Soli heading on p. 197 after complete intervening clear French letters and extends through the upper two-thirds of p. 198. Roughly 22 cipher lines on p. 197 and 14 on p. 198, with a blank line within the first page. Held as one cluster because the internal paragraphs lack independent dated headings.",
+     "cipher": "Examined AGAD full-resolution scans 103–104. Most of p. 197 and upper p. 198 are numerical cipher, with a crescent, rectangle and other symbols. A few isolated ink marks and clear terms occur. The section ends with Continuatio in postero and a clear French note. No continuous interlinear or facing-page reading is visible."
+    },
+    "prior_art": {
+     "decode": "Project known.py returned no match for 25262847, 1/354/0/35/172, Śliwicki, Kosicki or Soli. Soli. Soli. The indexed DECODE queries did not identify this witness.",
+     "tomokiyo": "Indexed Cryptiana searches by exact recipient, inferred sender and cipher did not identify this witness.",
+     "lasry": "Indexed Lasry, Cryptologia and HistoCrypt searches by names, archive and dates found no exact reading.",
+     "edition": "The 2018 Orzeł–Roszak edition covers 1754–57 to the nuncio and cites a different 7 March 1733 Sapieha letter in Vilnius. The published Radziwiłł fonds overview only describes the exact letterbook. Szymbor's 1909–10 comparison is mostly biographical, known to publish the distinct report on Augustus II's death. The full 1909 DjVu and the Wróblewski originals were not available for text comparison.",
+     "literature": "Exact shelfmark, full names and source date ranges were searched. Searches for the Soli opening and the Sapieha/Śliwicki correspondence returned no matched cipher reading. The Ossolineum inventory's lone named Śliwicki to Sapieha entry is much later, 1749."
+    },
+    "key_check": "The scanned target leaves do not reproduce a separate table. The apparent word spaces and recurring groups suggest a small system, with numbers accompanied by special symbols. No independently documented matched key was found or applied.",
+    "duplicates": "Project exact cote, source ID, author names and cipher incipit searches found no target duplicate. The 197–198 block is separated from the other cipher run by clear letters. No additional case is counted from the catalogue description's four cipher entries without independent delimiters.",
+    "searches": [
+     {
+      "query": "\"Archiwum Główne Akt Dawnych, Archiwum Warszawskie Radziwiłłów, 1/354/0/35/172, pp. 197–198\" Śliwicki Kosicki Sapieha 1733",
+      "result": "Exact manuscript cipher confirmed online. No matching reading surfaced in the accessible contextual sources."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "agad"
   }
  ]
 }
