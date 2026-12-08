@@ -1,7 +1,7 @@
 # Count of Oñate to Cardinal Albornoz, Naples, 29 August 1648 (catalogue 4136)
 
-Read: 68 of 68 cipher words (100%), key recovered from the contemporary marginal decipherments of other dispatches in
-the same archival unit. From issue #1477 by Craig Vander Galien (CraigVG), 8 Dec 2026; filed and reviewed here the
+Read: 65 of 68 cipher words (95.6%; three rest on series values seen in no gloss, counted as holes), key recovered
+from the contemporary marginal decipherments of other dispatches in the same archival unit. From issue #1477 by Craig Vander Galien (CraigVG), 8 Dec 2026; filed and reviewed here the
 same day. Edition: https://github.com/CraigVG/onate-1648-4136-cipher (Zenodo 10.5281/zenodo.24965253, CC BY 4.0).
 
 ## Document
@@ -30,33 +30,38 @@ The PARES images are not in the folder (they may not be republished); the page c
 
 ## The cipher and the key
 
-A syllabic cipher with a small nomenclator: two-letter groups for syllables in series with the consonant changed
-and the vowel kept (ab ta, eb te, ib ti, ob to, ub tu), numbers for letters, syllables and words (11 n, 28 11 con,
+A syllabic cipher with a small nomenclator: two-letter groups for syllables in series, usually with the consonant
+changed and the vowel kept (ab ta, eb te, ib ti, ob to, ub tu), numbers for letters, syllables and words (11 n, 28 11 con,
 65 que, 111 forma, 122 inconveniente, 153 orden, 168 qual), single letters, and drawn signs (joined rings armada,
 underlined H Vuestra Eminencia, crossed m y, tailed 182 socorre, tailed 204 trata). An opening mark C+ and a
 closing o-dash frame the passage and read as nothing.
 
 It is **not** Brice Dudout's K2 of the Albornoz embassy (`targets/albornoz1648`), which reads the 20 October 1648
-letter of the same correspondence (catalogue 4139, now in that folder): here 11 = n and 65 = que, there 2 = n and
+letter of the same correspondence (old item 83, catalogue 4139, now in that folder): here 11 = n and 65 = que, there 2 = n and
 55 = que.
 
 The key was rebuilt from the contemporary marginal decipherments of the July-August dispatches in the same unit,
-including the glossed Coloma copy. Every value used is tied to a glossed occurrence in
+including the glossed Coloma copy. The word signs and doubtful letters are tied to glossed occurrences in
 `contributor_vandergalien/KEY_EVIDENCE.tsv` (47 rows): frame 68 *a Orbitelo no veo forma de podersele embiar*
 (13, 1, 111), frame 76 *socorrer* (tailed 182 + crossed r), frame 108 *avisando* (72~ 11 ot) and *al Príncipe* (55
 hoc), frame 84 *muchas* (dul~ 18), frame 101 *se puede hazer* (rol) and *como V.Em.a* (95 H_), frame 83 *inconv.tes*
 (122 18), frames 68 and 45 *hecho* (looped ril), frame 10 *Don Juan y sin* (crossed m = y). Values not supported by a
-witness were removed from the contributor's broader table (10, 60, 73, 107-, 144, 196, 198, rin, xil).
+witness were removed from the contributor's broader table (10, 60, 73, 107-, 144, 196, 198, rin, xil). The syllable
+series (ab eb ib ob ub, at et it ot, ax ex ix ox, ap ep ip, al el ol il, ed id ad od, uc oc, em, and the numbers 25-54
+in blocks of five) rest on the glossed examples cited in `key.json`, not on rows of the witness table. Four values
+used have no glossed example: 47 = pi (marked "EXTRAPOLATED from the block pattern, not seen in the gloss"; the other
+extrapolated numbers 32, 33, 36, 37, 39, 44 are not used), and ux = nu, up = vu, op = vo, which follow their series but
+are not among its cited examples.
 
-The target letter has no gloss and no clear copy, so the key was not fitted to the text it reads; but nothing was
-held out in a registered test either. The contributor's masked comparison with frame 77 was made after its
+The target letter has no gloss and no clear copy, so the key was not fitted to the text it reads; but no test was
+registered in advance either. The contributor's masked comparison with frame 77 was made after its
 thumbnail had been seen, and values 61 and 184 were added afterwards; no blind accuracy is claimed and none is given
 here.
 
 ## Reading
 
-`contributor_vandergalien/reading_es.md` (cipher text in bold), `translation_en.md`. 68 cipher words, all read from
-the key; the reading only joins the key's syllables into words (V.Em.a written for the key's *Vuestra Eminencia*,
+`contributor_vandergalien/reading_es.md` (cipher text in bold), `translation_en.md`. 68 cipher words, 65 read from
+glossed values and three (capitan, nuestra, vuelvo) from series values seen in no gloss; the reading only joins the key's syllables into words (V.Em.a written for the key's *Vuestra Eminencia*,
 counted as one word each time). Clear prose is not counted (README, 16 Nov 2026).
 
 > Mientras no viniere nuestra armada, yo no veo forma de poder socorrer a Orvitelo; lo que en el interin se puede
@@ -76,7 +81,9 @@ are marked as doubtful there and do not enter the count.
   2026): every group agrees as far as that resolution shows (the opening C+, the joined rings, the tailed 182 and 204,
   the underlined H, the looped ril after 30). Frame 153 (lines 8-9) was fetched but not compared group by group.
   The witnesses on the other frames were not re-opened.
-- **Count.** 68 cipher words in the bold passage, none marked; `words.tsv` has 68 rows, all `sure`. Read share 1.0.
+- **Count.** 68 cipher words in the bold passage, none marked; `words.tsv` has 68 rows, all `sure`. Recounted after the
+  claims review by the 19 Nov 2026 rule (a value inferred only from its series place is a hole): capitan (47),
+  nuestra (ux) and vuelvo (up, op) are holes, **65 of 68 = 95.6%**; class read. The contributor counts 68 of 68.
 - **Statistics.** `docs/_validate.py`: reading -1.972 per letter, random keys -2.979 (z 9.3), keys annealed onto
   shuffled ciphertext best -1.971 (mean -2.036): **weak**. 140 tokens over 71 types (1.97 tokens per type) is too
   little for the letter model to tell a syllabic nomenclator's reading from a fit; since the key comes from glosses
@@ -89,12 +96,16 @@ are marked as doubtful there and do not enter the count.
   #1477 (05:38 UTC), and dropped 4136 the same day; the claims on 4135 and 4137 were recorded with
   `_check_catalogue.py --claim`.
 - **Outcome method.** Key recovered based on adjacent plaintext (glosses of the time in the same file), extent
-  complete.
+  complete (65 of 68).
 
 ## Remaining gaps
 
-- none in the cipher. The clear prose's doubtful words ([?Vilconde], [?vinamos], the valediction) are outside the
-  cipher count.
+- capitan (4136.7), 47 = pi - blocker: no-key-material; extrapolated from the blocks of five, no glossed 47 cited; a
+  glossed 47 elsewhere in the file would settle it
+- nuestra (4136.1), ux = nu - blocker: no-key-material; series x -> n, cited examples ax ex ix ox only
+- vuelvo (4136.8), up = vu and op = vo - blocker: no-key-material; series p -> v, cited examples ap ep ip only; op
+  also faint on the image
+- The clear prose's doubtful words ([?Vilconde], [?vinamos], the valediction) are outside the cipher count.
 
 ## Escalation
 
@@ -103,7 +114,7 @@ are marked as doubtful there and do not enter the count.
 - [x] known-keys: Dudout's K1, K2, K2b (albornoz1648) do not fit
 - [x] print: catalogue vetting and contributor's search, nothing
 - [x] key-rebuild: done from the glosses
-- [n/a] retry: nothing is unread
+- [n/a] retry: the three holes need a glossed occurrence of 47, ux, up or op, not a new attempt on this text
 
 ## Transcription doubts
 

@@ -133,6 +133,12 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 140 tokens, 71 types, es-golden-age order 4: reading -1.972 per letter; random keys -2.979 (z 9.3); key annealed onto shuffled ciphertext best -1.971 (mean -2.036, z 1.5); annealer on the real text -1.985. Verdict: weak.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "result": "partial",
+   "what": "Claims review follow-up: values checked against their basis in key.json. Word signs and doubtful letters are tied to the 47-row witness table; the syllable series rest on the glossed examples cited in key.json. Four values used have no glossed example: 47 = pi (marked extrapolated; capitan), ux = nu (nuestra), up = vu and op = vo (vuelvo); the other extrapolated numbers (32, 33, 36, 37, 39, 44) are not used. By the 19 Nov 2026 rule these three words are holes: 65 of 68 cipher words (95.6%); class stays read."
   }
  ],
  "outcome": {
@@ -169,15 +175,15 @@
   "class": "read",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "The key was rebuilt from the contemporary marginal decipherments of other July-August 1648 dispatches in the same archival unit (OSUNA,CT.8,D.5), each value tied to a glossed occurrence (KEY_EVIDENCE.tsv); the target letter itself has no gloss and no clear copy, and Dudout's K2 of the Albornoz embassy does not fit it.",
+  "method_basis": "The key was rebuilt from the contemporary marginal decipherments of other July-August 1648 dispatches in the same archival unit (OSUNA,CT.8,D.5): the word signs and doubtful letters are tied to glossed occurrences in a 47-row witness table (KEY_EVIDENCE.tsv), the syllable series to the glossed examples cited in key.json; 47 = pi is extrapolated from the number blocks and ux, up, op follow their series without a cited example. The target letter itself has no gloss and no clear copy, and Dudout's K2 of the Albornoz embassy does not fit it.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 1.0,
+  "fraction_read": 0.956,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "contributor_vandergalien/words.tsv and the bold cipher passage of reading_es.md: 68 cipher words, 68 sure, 0 holes (V.Em.a counted as one word each time); recounted 8 Dec 2026.",
+  "fraction_read_source": "contributor_vandergalien/words.tsv and the bold cipher passage of reading_es.md: 68 cipher words (V.Em.a counted as one word each time); recounted 8 Dec 2026 by the 19 Nov 2026 rule (a value inferred only from its series place is a hole): capitan (47 = pi, marked EXTRAPOLATED in key.json), nuestra (ux = nu) and vuelvo (up = vu, op = vo), whose series values have no glossed example in key.json, are holes: 65 of 68 = 0.956.",
   "first_break": true,
   "verification": [
    "historical consistency",
@@ -199,7 +205,23 @@
     "date": "2026-12-07"
    }
   ],
-  "gaps": [],
+  "gaps": [
+   {
+    "item": "capitan (4136.7): 47 = pi",
+    "blocker": "no-key-material",
+    "detail": "extrapolated from the blocks of five in the number syllabary (key.json: 'EXTRAPOLATED from the block pattern, not seen in the gloss'); a glossed 47 elsewhere in the file would settle it"
+   },
+   {
+    "item": "nuestra (4136.1): ux = nu",
+    "blocker": "no-key-material",
+    "detail": "series x -> n, cited examples ax, ex, ix, ox only; frame 69 glosses 'nuestra armada' but the sign used there is not recorded"
+   },
+   {
+    "item": "vuelvo (4136.8): up = vu, op = vo",
+    "blocker": "no-key-material",
+    "detail": "series p -> v, cited examples ap, ep, ip only; op is also faint on the image (contributor's doubts)"
+   }
+  ],
   "texts": [
    {
     "doc": "osuna-ct8-d5-item44",
@@ -211,9 +233,9 @@
     "language": "es",
     "state": "read",
     "summary": "The viceroy of Naples answers Albornoz, the Spanish ambassador in Rome: he sees no way to relieve Orbetello until the fleet comes, approves Albornoz's warning to Pedro de la Puente about dealings with a captain he hopes has been arrested, and repeats the order. The clear continuation offers to raze Pontecorvo, which he calls land of the King usurped by the Church.",
-    "read_share": 1.0,
+    "read_share": 0.956,
     "cipher_words": 68,
-    "holes": 0,
+    "holes": 3,
     "clear_markup": "{}",
     "reading_review": {
      "grade": "A",
