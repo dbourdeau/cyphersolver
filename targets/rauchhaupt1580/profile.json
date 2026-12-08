@@ -7,7 +7,7 @@
       "id": "1580-alum",
       "read": "read in part",
       "shelfmark": "Sächsisches Staatsarchiv, Hauptstaatsarchiv Dresden, 10024 Geheimer Rat (Geheimes Archiv), Loc. 8485/4, fol. 61r (frame 0073)",
-      "date": "c. 1580 (undated; Rauchhaupt leased Schwemsal alum works 1 Jan 1580)",
+      "date": "c. 1580 (contributor's estimate from an unsourced lease date of the Schwemsal alum works, 1 Jan 1580; the leaf is undated)",
       "year": 1580,
       "country": "Saxony",
       "route": "Wolff von Rauchhaupt -> Elector August of Saxony",
@@ -67,7 +67,8 @@
     "prior_solution": {
       "exists": "no",
       "found": "not found",
-      "used": false
+      "used": false,
+      "where": "Catalogue 4590 (vetted 7 Dec 2026 by dbourdeau with Codex) found no decipherment, edition or DECODE record; the leaf was catalogued as anonymous and undated. Whether the alphabet leaf on frame 0074 is this key was not checked."
     },
     "inputs": [
       "images"
@@ -124,6 +125,15 @@
       ],
       "what": "Ran docs/_validate.py on validation.tsv (383 tokens, de-1500s): score -2.151 vs random keys -6.727 (z=7.0, p=0.005, n=200) and shuffled refit -4.014 (z=40.1, n=6), polyphony 0.0, verdict: pass.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "verification",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Maintainer review (round 23): key.tsv applied to transcription_1580.txt by an independent script reproduces decryption_1580.txt line for line (383 signs); holes recounted 5 of 73 cipher words (0.9315, read in part). The Dresden scans were refused by the session network, so no sign was checked on the image; the writer identification (Schwemsal lease, 1580) has no cited source and a web search found none.",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -192,7 +202,7 @@
         "translation": "translation_1580.md",
         "language": "de",
         "state": "read in part",
-        "summary": "Wolff von Rauchhaupt (lessee of the Electoral Saxon Schwemsal alum works from 1 January 1580) endorses Elector August's idea of contracting all Bohemian and Saxon alum so merchants cannot obtain alum except from the Netherlands, forcing trading houses to buy from the Elector at a raised price.",
+        "summary": "Wolff Rauchhaupt (as he signs) endorses an Elector's idea of buying up all the alum of Bohemia and of the Elector's own lands, so that merchants could get alum only from the Netherlands and the trading houses would have to buy it from the Elector at a raised price. The contributor identifies the writer as the lessee of the Schwemsal alum works from 1580 and the Elector as August of Saxony; that identification has no cited source and was not checked.",
         "read_share": 0.9315,
         "cipher_words": 73,
         "holes": 5,
@@ -217,12 +227,12 @@
       {
         "item": "Five words with scribal slips: ko[n]ten (L10), kauff[l]eute (L10), [w]ol (L15), w[e]rden (L18), Rauc[hh]euptt (L19)",
         "blocker": "illegible",
-        "detail": "Autograph dot/bar omissions or slips in the ciphertext; literal decode departs by 1-2 letters in each word, so all five are counted as holes"
+        "detail": "The writer's slips (a wrong dot count, a missing bar, a sign left out); the signs are clear per the contributor, there is no second copy, and the rebuilt key does not qualify for the one-digit rule, so all five stay holes"
       },
       {
         "item": "One author-cancelled word on L13 between 'dem' and 'nieder'",
         "blocker": "illegible",
-        "detail": "Heavily crossed out by the scribe with two horizontal ink bars"
+        "detail": "Struck through by the writer with two heavy bars; outside the 73-word count"
       }
     ]
   }
