@@ -1,6 +1,6 @@
 # Swedish letters to Axel Oxenstierna, June-August 1633 (Riksarkivet, Oxenstiernska samlingen E 708, DECODE R4338-R4340)
 
-Status: in progress - R4339 is printed in full with every cipher passage deciphered in AOSB II:14 (Ottosson and Backhaus, 2012; Riksarkivet's Oxenstierna database Reg.nr 4671), found by Craig Vander Galien (issue #1469) and checked 8 Dec 2026: with the edition's values (`key_additions_aosb.tsv`) all 106 cipher groups of R4339 are valued (`decode_r4339_aosb.txt`), and the key book is DECODE R4126, whose letter grid matches the glossed 1633 alphabet. R4339 is read from an existing decipherment: reading `reading_r4339_aosb.md` and translation `translation_r4339_en.md`, built here from our transcription and the decode (8 Dec 2026). R4338 and R4340 are transcribed only at their glossed rows. Earlier state: partial 1633 key recovered from contemporary interlinear glosses on R4338 and R4340 (62 of 106 groups of R4339 before the edition); R4341 (1/11 Feb 1635) split on 3 Dec 2026 into [`targets/salvius1635/`](../salvius1635/NOTES.md).
+Status: read - all three 1633 letters, every cipher group read (204 of 204): R4339 from the existing decipherment in AOSB II:14 (Ottosson and Backhaus, 2012; Riksarkivet's Oxenstierna database Reg.nr 4671), found by Craig Vander Galien (issue #1469) and checked 8 Dec 2026: with the edition's values (`key_additions_aosb.tsv`) all 106 cipher groups decode (`decode_r4339_aosb.txt`), reading `reading_r4339_aosb.md`, translation `translation_r4339_en.md`; the key book is DECODE R4126, whose letter grid matches the glossed 1633 alphabet. R4338 (38 groups) and R4340 (60 groups) from the contemporary interlinear glosses written on them, transcribed with their sentences (R4340 as a whole letter), decoded, read and translated on 8 Dec 2026 (`transcription_r4338.txt`, `transcription_r4340.txt`, `scripts/decode_r4338_r4340.py`, `reading_r4338.md`, `reading_r4340.md`, `translation_r4338_en.md`, `translation_r4340_en.md`); R4340 collated with its printed decipherment (AOSB II:14, Reg.nr 4673). Earlier state: partial 1633 key recovered from the glosses (62 of 106 groups of R4339 before the edition); R4341 (1/11 Feb 1635) split on 3 Dec 2026 into [`targets/salvius1635/`](../salvius1635/NOTES.md).
 
 Split on 14 Oct 2026 from `riksarkivet1628` under the one-key rule (George Lasry, 14 Oct 2026). Catalogue item 207
 bundled 14 Riksarkivet records; they are unrelated ciphers, each now with its own entry: the Bremen letters of 1631
@@ -21,7 +21,7 @@ committed). DECODE dates them 1646 and has no sender, receiver or language. From
 
 - **R4338** (`E_708-1`, 3 pp., ff. 20-21): Hamburg, `8/18 June 1633`, signed with the `JAS` monogram (`Johan Adler Salvius`). Mostly clear Swedish/Latin with two-digit letter codes, 3- to 4-digit nomenclator codes, and letter-pair function codes; contemporary interlinear glosses on P1 (ll. 23-26) and P2 (ll. 29-34).
 - **R4339** (`E_708-2`, 4 pp.): Lubeck, `27 June 1633 (OS)` ("Datum Lubeck den 27. Junij Stil. vet. Ao 1633", signed `JAS`). Completely unglossed; shares the 1633 cipher of R4338 and R4340.
-- **R4340** (`E_708-3`, 3 pp.): Hamburg, `15 August 1633`, signed `JASalvius`. Contemporary interlinear glosses on P3 (transcribed in `glosses_r4338_r4340.tsv`) provide six of the nine glossed two-digit words and the main nomenclator/function attestations for the 1633 cipher.
+- **R4340** (`E_708-3`, 3 pp., ff. 32-33): Hamburg, `15 August 1633`, signed `JASalvius`. Contemporary interlinear glosses on P3 = f. 32v (transcribed in `glosses_r4338_r4340.tsv`) provide six of the nine glossed two-digit words and the main nomenclator/function attestations for the 1633 cipher; one glossed passage on f. 32r (`glosses_r4340_f32r_additions.tsv`). Whole letter transcribed 8 Dec 2026 (`transcription_r4340.txt`).
 - **R4341** (`E_708-4`, 2 pp.): Stockholm, `1/11 February 1635`, signed with the `JAS` monogram. Contemporary interlinear glosses (`glosses_r4341.tsv`) prove it uses a different 1635 nomenclator (see 25 Nov 2026 below). Moved on 3 Dec 2026 to [`targets/salvius1635/`](../salvius1635/NOTES.md), with `glosses_r4341.tsv`.
 
 ## Work log
@@ -37,9 +37,15 @@ committed). DECODE dates them 1646 and has no sender, receiver or language. From
 
 ## Remaining gaps
 
-- **R4338 and R4340, transcription in context and reading** - blocker: not-attempted; their cipher stands only in the glossed passages (images opened 8 Dec 2026), and those groups are transcribed with the contemporary glosses (`glosses_r4338_r4340.tsv`, `glosses_r4340_f32r_additions.tsv`; `3719` on f. 32v missing); the clear text around them, a reading and a translation are not done. R4340 is in the edition as Reg.nr 4673 (Hamburg, 15 Aug 1633, 18 textual notes, with the f. 32r cipher sentence); for R4338 the database has a Hamburg letter of 8/18 June 1633 signed JAS (Reg.nr 4668) whose text, as read 8 Dec 2026, has no cipher notes and none of the glossed names (Kniphusen, Femeren, Bulow): either another letter of that day or a summary; not settled.
+None in the cipher: all 204 cipher groups of the three letters are read (R4339 106, R4338 38, R4340 60).
 
-Closed 8 Dec 2026 (second pass): the three clear readings of R4339 where the edition differs, re-read on I26004 and I26005: `ss.` (not 55), "Sij" (not "Ty"), "meent" (not "emot"), each as the edition reads (Transcription doubts). The R4338 and R4340 images (I26000-I26002, I26011-I26013) were opened: their cipher stands only in the glossed passages already in the gloss tables (R4338 f. 20r last lines, f. 20v last seven lines, f. 21r none; R4340 f. 32r ll. 10-11 and f. 32v; f. 33r none); one group seen on f. 32v, `3719`, is not in the tables.
+Outside the cipher, not gaps of the reading: the clear text of R4338 away from its two cipher passages (about 60 lines on f. 20r, f. 20v and f. 21r, no cipher) is not transcribed (R4340 is transcribed whole, fourth pass); R4338 is not found in print (AOSB II:14 Reg.nr 4668, Hamburg 8/18 June 1633, has no cipher notes and none of its matters: another letter of that day or a summary).
+
+Closed 8 Dec 2026 (fourth pass): R4340 transcribed as a whole letter (the rest of f. 32r, the end of f. 32v, f. 33r), with its reading and translation extended to match; Reg.nr 4673 re-read (the reader tool gives a summary, which agrees with our clear text). R4338's `1648` is `1640` on the scan. Section of 8 Dec 2026 (fourth pass) below.
+
+Closed 8 Dec 2026 (third pass): R4338 and R4340 transcribed at their cipher passages with the sentences around them, decoded from their glosses (38 of 38, 60 of 60), read and translated; R4340 collated with Reg.nr 4673 (all 18 textual notes match). The group read in the second pass as `3719` is `3710`, already in the table (glossed *orsaker*). Section of 8 Dec 2026 (third pass) below.
+
+Closed 8 Dec 2026 (second pass): the three clear readings of R4339 where the edition differs, re-read on I26004 and I26005: `ss.` (not 55), "Sij" (not "Ty"), "meent" (not "emot"), each as the edition reads (Transcription doubts). The R4338 and R4340 images (I26000-I26002, I26011-I26013) were opened: their cipher stands only in the glossed passages already in the gloss tables (R4338 f. 20r last lines, f. 20v last seven lines, f. 21r none; R4340 f. 32r ll. 10-11 and f. 32v; f. 33r none); one group seen on f. 32v, read then as `3719`, was thought missing from the tables (it is `3710`, which is there: third pass).
 
 Closed 8 Dec 2026: the 37 unvalued codes and the trailing `20.18` of R4339 (valued from AOSB II:14; `20.18` is m m, letter 18 = m in the R4126 grid, printed "in aurem"); the text between "motte" and "Credijt" (the edition runs "subsidierna komma motte. Credijt är här platt lijtet mehr": nothing is missing between f. 27v and f. 29r); the AOSB II:14 check (its text is online in Riksarkivet's Oxenstierna database).
 
@@ -50,15 +56,15 @@ Closed (taken out of the open list, 6 Dec 2026): R4340, pages 1-2 (the two pages
 - [x] siblings: the 14 records of catalogue 207 opened; 70 Chifferklaver key records R4259-R4329 fetched (Tungel key not among them); R4338, R4339, R4340 linked by shared 1633 key; R4341 separated as 1635 key
 - [x] clear-pages: contemporary interlinear glosses on R4338 P1-P2 and R4340 P3 transcribed (`glosses_r4338_r4340.tsv`) and used as the primary crib
 - [x] known-keys: the key book is DECODE R4126 (Chifferklaver låda II:24, "Camerarius", public PDF; identified by Craig Vander Galien, issue #1469); its letter grid (A 72-74 ... M 18-20 ... W 57-59) agrees with 48 of the 49 letter codes of `key.tsv`, 19 of the 20 block-inferred ones included; the 49th, 12 = z, falls in the Z column, which the crop did not show (8 Dec 2026). The nomenclator pages were not read here.
-- [x] print: searched *Rikskanslern Axel Oxenstiernas skrifter och brevväxling* Series II and Riksarkivet's Oxenstierna portal; identified AOSB II:14 (*Brev från Johan Adler Salvius*, ed. Ottosson and Backhaus, 2012, ISBN 978-91-7402-411-1), offline/not open-access (details in `check.md`). 8 Dec 2026: the edition's text of R4339 is online as Reg.nr 4671 in Riksarkivet's Oxenstierna database and was read (WebFetch; plain curl got a firewall 403 and the catalogue page a CAPTCHA, not passed)
+- [x] print: searched *Rikskanslern Axel Oxenstiernas skrifter och brevväxling* Series II and Riksarkivet's Oxenstierna portal; identified AOSB II:14 (*Brev från Johan Adler Salvius*, ed. Ottosson and Backhaus, 2012, ISBN 978-91-7402-411-1), offline/not open-access (details in `check.md`). 8 Dec 2026: the edition's text of R4339 is online as Reg.nr 4671 in Riksarkivet's Oxenstierna database and was read (WebFetch; plain curl got a firewall 403 and the catalogue page a CAPTCHA, not passed); R4340 = Reg.nr 4673, collated (third pass); R4338 not found (Reg.nr 4668 is not it)
 - [x] key-rebuild: 1633 two-digit homophonic alphabet (29 glossed + 20 block-inferred letters), null block (4 glossed + 8 inferred nulls), and 55 glossed nomenclator/function codes (10 function + 45 nomenclator) tabulated in `key.tsv`
-- [x] retry: 8 Dec 2026, R4339 decoded again with the edition's values (`scripts/decode_r4339_aosb.py`): 106 of 106 groups valued
+- [x] retry: 8 Dec 2026, R4339 decoded again with the edition's values (`scripts/decode_r4339_aosb.py`): 106 of 106 groups valued; R4338 and R4340 decoded from their glosses (`scripts/decode_r4338_r4340.py`): 38 of 38 and 60 of 60
 - [x] key-rebuild (alphabetical bounds): the 1633 nomenclator runs in German alphabetical order (~100 to ~3841), so each open code's position between glossed neighbours bounds its initial letter (grade I); done 6 Dec 2026 (`bounds_open_codes.md`, `scripts/bounds_open_codes.py`): ranges only, no code valued
 - [x] clear-pages (3 Dec 2026): R4339's salutation line and f. 29r read on the DECODE images (no cipher); the rest of f. 28 is not imaged
 
 ## Next
 
-(8 Dec 2026) Transcribe R4338 and R4340 in full and compare them with Reg.nr 4673 and the 8/18 June letter of the edition; re-read the three doubtful clear readings of R4339 on the images. Earlier plan, now done or superseded: inspect any other 1633 letters of E 708 A for interlinear glosses covering the 37 unvalued codes in R4339 (R4340 is now read on all three imaged pages, 6 Dec 2026); check AOSB II:14 (2012) in a library or interactively on `sok.riksarkivet.se/oxenstierna`; search Riksarkivet's Chifferklaver for a Salvius 1633 key. (R4341 split into `targets/salvius1635/` on 3 Dec 2026.)
+Nothing for the reading. Optional: transcribe the clear text of R4338 in full (R4340 is done); look for R4338 in AOSB II:14 beyond Reg.nr 4668; a second reader for the three readings. Earlier plans are done. (R4341 split into `targets/salvius1635/` on 3 Dec 2026.)
 
 ## 14 Nov 2026: probable writer from Riksarkivet's catalogue (Brice Dudout's agents)
 
@@ -240,13 +246,77 @@ target; the values are passed to its own entry (issue #1420), not filed here.
 
 ## Transcription doubts
 
-- R4340 f. 32r l. 10, first number: `315[?5]`, last digit under a blot (5 most likely; 6, 8 or 0 possible).
-- R4340 f. 32r l. 11, sign under "Kongl. Mtt": `Qq.` [?]; `Lq.` or `Lg.` possible.
-- R4340 f. 32r l. 11, end of the gloss: [?i Sweriges], with a pen line; struck out or underlined, not settled.
-- R4340 f. 32r l. 10, the stroke right of `t.`: gloss "i" [?] or a mark of punctuation.
-- R4340 f. 32r l. 11, the clear word after the sign: [?alt] ("uti" possible).
-- `315[?5]` (R4340 f. 32r l. 10) - read: 315[?5]; checked: decode, edition (image not re-read here); the edition (Reg.nr 4673) may read 3156: its note string "13156-1925 ..." as returned by a reader tool, the leading 1 taken as the note number. Check the edition page.
+- `Qq.` (R4340 f. 32r l. 11, under "Kongl. Mtt") - read: Qq., value Kongl. Mtt i Sweriges; checked: image, decode, edition; the edition's note 1 has Qq and its text "af Kungl. M:tt i Sverige", so the end of the gloss, [?i Sweriges], belongs to it and is not struck out.
+- `t.` and the stroke after it (R4340 f. 32r l. 10) - read: t. = i; checked: image, decode, edition; the edition reads "rijkzdaler i bestelling".
+- [?alt] (R4340 f. 32r l. 11, the clear word after `Qq.`) - read: [?alt]; checked: image, decode, transcription; clear text (the decode leaves it as written); under the gloss's pen line, "uti" possible; not a cipher word.
+- `1780` (R4340 P3_L15) - read: huset; checked: image, decode, edition; the gloss over it reads "huset" (the 25 Nov table has "Hart.") and the edition reads "dem af huset Holstein" (note 8).
+- `3710` (R4340 P3_L15) - read: 3710; checked: image, decode, edition; read as 3719 in the second pass; the edition's note 10 begins 3710, and the table has 3710 (orsaker).
+- `1640` (R4338 P1_L23, glossed *nådh*; `1648` in the 25 Nov table) - read: 1640; checked: image, decode, transcription; on I26000 at 400 dpi the last digit is a closed 0 whose top is touched by the descender of the gloss above, which can pass for an 8; 1640 also keeps the German alphabetical order (Gnade before `1643`, glossed *H. N:de*, Gnaden). Value unchanged.
+- Clear words of R4340 f. 32r, f. 32v ll. 29-35 and f. 33r (the fourth pass) - read: [?ärfflige], [?Tremsbüttell], [?Steinhorst], [?aestime], [?skreffwe], [?bidia], [?fyra], [?weckors], [?wet], [?beskiermelse]; checked: image, decode, transcription; cramped, abbreviated or struck words on the 400 dpi scans (f. 33r rendered from its PDF at 400 dpi); the two place names are read from the letter forms and are not confirmed from a source; none is a cipher word and the decode leaves them as written.
+- Clear words of R4338 and R4340 (reading_r4338.md, reading_r4340.md) - read: [?högnödigt], [?förnämbligast], [?vlackt], [?Hölles], [?ryktet], [?afflöper], [?gofwo]; checked: image, decode, transcription; cramped or blotted on the 400 dpi scans; the decode leaves them as written and none is a cipher word.
+- `315[?5]` (R4340 f. 32r l. 10) - read: 3156; checked: image, decode, edition; the edition's note 1 string "13156-1925 ..." (the leading 1 is the note number) and the blotted digit on the 400 dpi scan, which fits 6.
 - `55` (R4339 P2_L02, before "den 3144^e") - read: `ss.`, value under; checked: image, decode, edition; on I26005 (re-read 8 Dec 2026 at 300 dpi) the sign is two round s-forms with a point, not the flagged 5 of `95` and `15` on the next line: a two-letter function sign `ss.` (= under, the edition's word and its note 26), not the number 55 (p). The decode and the count are unchanged; `transcription_r4339.txt` is not altered.
-- "Ty" (R4339 P1_L23, "3. Ty the" before 2365) - read: Sij; checked: image, transcription, edition; on I26004 (re-read 8 Dec 2026) the one word between "3." and "the" is a looped capital S with dotted ij, unlike the barred T of "Ty" at the end of the same line: "Sij the mehr", as the edition reads. No second word stands there.
-- "emot" (R4339 P1_L35, the clear word before `b.7.`) - read: meent; checked: image, transcription, edition; on I26004 (re-read 8 Dec 2026) the word opens with minims (m), then e e n t: "sa snart meent b.7.", as the edition reads ("meent emoot oss"); `b.7.` = emot.
+- "Ty" (R4339 P1_L23, "3. Ty the" before 2365) - read: Sij; checked: image, decode, transcription, edition; a clear word, left as written by the decode; on I26004 (re-read 8 Dec 2026) the one word between "3." and "the" is a looped capital S with dotted ij, unlike the barred T of "Ty" at the end of the same line: "Sij the mehr", as the edition reads. No second word stands there.
+- "emot" (R4339 P1_L35, the clear word before `b.7.`) - read: meent; checked: image, decode, transcription, edition; a clear word, left as written by the decode; on I26004 (re-read 8 Dec 2026) the word opens with minims (m), then e e n t: "sa snart meent b.7.", as the edition reads ("meent emoot oss"); `b.7.` = emot.
 - `90.51.80.50.60.30.53.64.16.62.16.86` (R4339 P2_L20, incuriosus) - read: as transcribed; checked: decode, edition (image not re-read here); the edition's note 32 ends the run with a further `.96` (a null in the 84-99 block if real). The reading is not affected.
+
+## 8 Dec 2026 (third pass): R4338 and R4340 transcribed, decoded from their glosses, read and translated; R4340 collated with AOSB II:14
+
+One AI reader (Claude), maintainer review, 8 Dec 2026. The six images of R4338 and R4340 (DECODE I26000-I26002,
+I26011-I26013, public) rendered at 400 dpi; not committed.
+
+- **Where the cipher is.** R4338: f. 20r, the last four lines of the text (P1_L23-L26); f. 20v, the last paragraph
+  (P2_L27-L34); f. 21r none. R4340: f. 32r ll. 10-11; f. 32v from l. 4 to l. 28; f. 33r none. Each passage is
+  transcribed with its sentences (`transcription_r4338.txt`, `transcription_r4340.txt`, line labels as in the gloss
+  tables; f. 32v also has the two lines above P3_L01, labelled P3_L-1 and P3_L00).
+- **Every cipher group carries a gloss.** R4338 38 groups, R4340 60 groups (measured with `_check_profile.py --measure`
+  and the decode script). `scripts/decode_r4338_r4340.py` replaces each group by the gloss written over that occurrence
+  (`decode_r4338.txt`, `decode_r4340.txt`, `--check` to verify): 38 of 38 and 60 of 60, no hole.
+- **Corrections to the gloss tables** (`glosses_r4338_r4340_additions.tsv`; the 25 Nov and 6 Dec tables are not
+  changed): `1780` is *huset* (not *Hart.*); `c.` at P3_L14 is glossed *han*; the blotted number of f. 32r l. 10 is
+  `3156`; the gloss of `Qq.` ends "i Sweriges" and is not struck out; `tt.` (glossed *war*) is *wår*. The second pass's
+  "3719" is `3710`.
+- **R4340 against the edition.** AOSB II:14, Reg.nr 4673 (https://sok.riksarkivet.se/dokument/oxenstierna/04673/4673t.xml,
+  WebFetch; curl gets a 403): 18 textual notes, each giving the cipher groups of a clause. All 18 match our groups, and
+  each clause the reader tool returned agrees with our reading at every cipher word ("han kan inthet väl medh gott
+  manier taga dem af huset Holstein uthan orsak", "Bülow hopp, om han kan bringa dhe otto ämbter till väga för
+  drottningen i Sverige", "boo mitt emellan Lübeck och Hamburgh och haffva een port de mer i Neustatt i Holstein"). The
+  tool returned the notes and their clauses, not the whole text verbatim; the clear text is ours, from the scan.
+- **R4338 in print.** The database's Hamburg letter of 8/18 June 1633 (Reg.nr 4668) is about Salvius's recall and has
+  no cipher notes; R4338's matters (garrisons, Duke Georg, Kniphausen, the army to go under the Landgrave) are not in it. Not found
+  in print.
+- **Readings and translations.** `reading_r4338.md`, `reading_r4340.md` (cipher words in bold, the glosses' values
+  written as the sentence needs them: `3319` *jagh*, `tt.` *wår*, `143. 269` *abschlägigt*) and working translations
+  `translation_r4338_en.md`, `translation_r4340_en.md`. Every cipher word construes; read share 1.0 for each letter.
+- **Result.** With R4339 (106 of 106 from the edition), all three letters read: 204 of 204 cipher groups. Class set
+  to read; the outcome method stays read from existing decipherment (the edition for R4339, the contemporary glosses
+  for R4338 and R4340).
+
+## 8 Dec 2026 (fourth pass): R4340 transcribed whole; the third pass reviewed on the scans
+
+One AI reader (Claude), maintainer follow-up, 8 Dec 2026. The third pass (above) was left uncommitted when its session
+stopped; it was carried over and checked against the DECODE scans (I26000, I26001, I26011, I26013 at 400 dpi; I26012
+rendered from its PDF at 400 dpi).
+
+- **Third-pass transcriptions checked.** R4338 f. 20r ll. 23-26 and f. 20v ll. 27-34, and R4340 f. 32r ll. 10-11 and
+  f. 32v ll. -1 to 28, re-read line by line at the cipher: the groups stand as transcribed, with one exception, R4338
+  P1_L23 `1648`, which is `1640` (closed 0; Transcription doubts). `key.tsv` and `glosses_r4338_r4340_additions.tsv`
+  carry the correction, `glosses_r4338_r4340.tsv` (Prabal Gupta's file) is left as it was; `scripts/bounds_open_codes.py`
+  updated so it still runs, its bounds unchanged. The "3719" of the second pass is `3710` on the scan (the 0 has a
+  tail, which made it look like a 9).
+- **R4340 completed.** The rest of f. 32r (address, greeting, Bülow introduced as the Archbishop's eldest councillor and
+  governor of the eight districts, his four errands: the Stade garrison, the Archbishop's devotion, a letter to the
+  Duke of Holstein about Fehmarn, keeping Salvius in the Circle), the seven clear lines after the cipher on f. 32v, and
+  f. 33r (Bielke's bills of 20,000 riksdaler, his only incomes from Saxe-Lauenburg and Ratzeburg, Knyphausen's
+  cavalry in Lauenburg, closing, dateline "Hamburg den 15. Aug. A.o 1633", subscription). `transcription_r4340.txt`
+  now holds the whole letter (87 lines, 14 doubtful clear words); `reading_r4340.md` and `translation_r4340_en.md`
+  cover it. "Then fierde" at the foot of f. 32r runs on into "puncten, mijn person belangande" at the head of f. 32v,
+  and "Her" at the foot of f. 32v is the catchword for f. 33r: the leaf order f. 32r, f. 32v, f. 33r holds.
+- **Reg.nr 4673 again.** Read with WebFetch (https://sok.riksarkivet.se/dokument/oxenstierna/04673/4673t.xml, no
+  CAPTCHA met): the reader tool declined to give the text verbatim and gave a summary of its paragraphs and notes. The
+  summary agrees with our clear text in order and content (Bülow, the four errands, recall, Fehmarn, the eight
+  districts, the money). The identifications of Bielke, Gabriel Gustafsson and Knyphausen in our notes follow the
+  edition's realia notes as summarised. The edition's text is not copied.
+- **R4338 not extended.** Its clear text away from the two cipher passages (about 60 lines) holds no cipher and is not
+  transcribed; the reading covers every cipher group and the sentences that carry them.
+- **Counts unchanged.** 38 of 38 (R4338), 60 of 60 (R4340), 106 of 106 (R4339): 204 of 204; class read.

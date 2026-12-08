@@ -15,9 +15,10 @@ decode or the reading; every code below stays open.
   the code stands, so their fitting the order is weaker evidence. Order breaks among all
   44: 0.
 - 5 codes are given no headword and are not used as bounds (for `1643` a first choice,
-  Gnaden, broke the order against `1648` Gnade and was withdrawn):
+  Gnaden, broke the order against `1648` Gnade and was withdrawn; the code is 1640 on the scan, 8 Dec 2026,
+  and Gnaden then fits, but the bounds are left as computed):
   - `449`: gloss Officerer; lies between Armee and Bestallung, so the headword is not Officier (Befehlshaber would fit)
-  - `1643`: gloss H. N:de; stands just below 1648 nadh (Gnade), so a word of the Gnade family, form not settled
+  - `1643`: gloss H. N:de; stands just above 1640 nadh (Gnade; read 1648 until 8 Dec 2026), so a word of the Gnade family, likely Gnaden
   - `1780`: gloss Hart. (before Holsten); lies between Hamburg and Herzog, and 1825 is already Hertig
   - `2337`: gloss maritima loca; lies between Luebeck and Neustadt (a Meer- word would fit)
   - `3319`: gloss Salvius; lies between Status and verehren, where no S-a word can stand: the one clear exception
