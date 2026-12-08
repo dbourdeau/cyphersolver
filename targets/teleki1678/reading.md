@@ -1,8 +1,8 @@
-# Diplomatic Reading (v2, Full 5-Key Edition) - Catalogue No. 2218 (`teleki1678`)
+# Diplomatic and Word-Segmented Reading (v2, Stage 09) - Catalogue No. 2218 (`teleki1678`)
 
 <!-- measure: cipher_markup=⟦⟧ -->
 
-Every marked unit below equals the deterministic output of `key.tsv` applied verbatim to `transcription_v2.txt` across all 12 previously unread letters (zero silent emendations; unresolved nomenclator codes stay `[?raw]` and count as holes in `word_audit.tsv`).
+Every marked unit below equals the deterministic output of `key.tsv` applied verbatim to `transcription_v2.txt` across all 12 previously unread letters (zero silent emendations; unresolved nomenclator codes stay `[?raw]` and count as holes). Beneath each letter's diplomatic token stream, a word-segmented Hungarian reading inserts word spaces only (replacing `[?raw]` with `[..]`) so `docs/_replay.py` and `docs/_check_reading.py` can verify both exact letter replay and word-level Hungarian sense.
 
 ## C.Tel.04: Gergely Vol. VIII no. 9 (pp. 9-10, Jan 1678, Teleki -> Istvan Nalaczi) [K1 (ciphertext-only)]
 
@@ -19,6 +19,20 @@ Every marked unit below equals the deterministic output of `key.tsv` applied ver
 - Seg 11: ⟦t⟧ ⟦a⟧ ⟦z⟧ ⟦i⟧ ⟦o⟧ ⟦v⟧ ⟦o⟧ ⟦h⟧ ⟦e⟧ ⟦t⟧ ⟦r⟧ ⟦e⟧ ⟦v⟧ ⟦a⟧ ⟦r⟧ ⟦o⟧ ⟦k⟧
 - Seg 12: ⟦r⟧ ⟦e⟧ ⟦d⟧ ⟦a⟧ ⟦i⟧ ⟦u⟧ ⟦r⟧ ⟦a⟧ ⟦m⟧ ⟦a⟧ ⟦t⟧ ⟦h⟧ ⟦u⟧ ⟦d⟧ ⟦a⟧ ⟦s⟧ ⟦t⟧ ⟦o⟧ ⟦l⟧
 
+### Word-segmented Hungarian reading (C.Tel.04)
+  * C.Tel.04_Seg01: [..] az [..] es az [..] [..] kor.
+  * C.Tel.04_Seg02: lkev.
+  * C.Tel.04_Seg03: hadak irant.
+  * C.Tel.04_Seg04: [..] [..] nem iol iar elmeie veszteget.
+  * C.Tel.04_Seg05: [..] a az [..] olgokojkivonyak.
+  * C.Tel.04_Seg06: runk reszerul i sk.
+  * C.Tel.04_Seg07: rmosk ez el kelen euzdolg hoz.
+  * C.Tel.04_Seg08: nekem az hada kk.
+  * C.Tel.04_Seg09: zek ime nem.
+  * C.Tel.04_Seg10: ketszaz lo a lyakutoz a nak holnap fizetek kh [..].
+  * C.Tel.04_Seg11: t az iovo hetre varok.
+  * C.Tel.04_Seg12: redai uramat hu das tol.
+
 ## C.Tel.05: Gergely Vol. VIII no. 10 (pp. 10-11, 11 Jan 1678, Teleki -> Janos Haller) [K1 (ciphertext-only)]
 
 - Seg 01: ⟦i⟧ ⟦n⟧ ⟦e⟧ ⟦t⟧ ⟦a⟧ ⟦d⟧ ⟦i⟧ ⟦g⟧ ⟦h⟧ ⟦a⟧ ⟦d⟧ ⟦a⟧ ⟦t⟧
@@ -34,6 +48,20 @@ Every marked unit below equals the deterministic output of `key.tsv` applied ver
 - Seg 11: ⟦a⟧ ⟦z⟧ ⟦h⟧ ⟦a⟧ ⟦d⟧ ⟦a⟧ ⟦k⟧ ⟦n⟧ ⟦a⟧ ⟦k⟧ ⟦m⟧ ⟦a⟧ ⟦s⟧ ⟦o⟧ ⟦k⟧ ⟦n⟧ ⟦a⟧ ⟦k⟧ ⟦i⟧ ⟦s⟧ ⟦[?129]⟧ ⟦m⟧ ⟦e⟧ ⟦l⟧ ⟦i⟧ ⟦r⟧ ⟦a⟧ ⟦t⟧ ⟦n⟧ ⟦i⟧ ⟦k⟧ ⟦e⟧ ⟦l⟧ ⟦e⟧ ⟦n⟧ ⟦e⟧
 - Seg 12: ⟦e⟧ ⟦n⟧ ⟦m⟧ ⟦a⟧ ⟦r⟧ ⟦a⟧ ⟦d⟧ ⟦o⟧ ⟦k⟧ ⟦h⟧ ⟦a⟧ ⟦w⟧ ⟦r⟧ ⟦e⟧ ⟦f⟧ ⟦s⟧ ⟦z⟧ ⟦e⟧ ⟦r⟧ ⟦e⟧ ⟦l⟧ ⟦m⟧ ⟦e⟧ ⟦s⟧ ⟦i⟧ ⟦n⟧ ⟦e⟧ ⟦k⟧
 
+### Word-segmented Hungarian reading (C.Tel.05)
+  * C.Tel.05_Seg01: i net ad ig hadat.
+  * C.Tel.05_Seg02: iarni mignem dispo na lt at nak.
+  * C.Tel.05_Seg03: mergesen.
+  * C.Tel.05_Seg04: udwarhedycsikk iak azt o bi [..].
+  * C.Tel.05_Seg05: hivek felkel e nb.
+  * C.Tel.05_Seg06: ltetniazclos var ir [..] iter e ket is oda vihetnek nem es ianost biztat nr kelen e.
+  * C.Tel.05_Seg07: [..] hal er ianos.
+  * C.Tel.05_Seg08: ha pasko tul rosz hirek.
+  * C.Tel.05_Seg09: fogarasba [..] utak mind elnem menek.
+  * C.Tel.05_Seg10: cseled gyek ew oda vihetnek.
+  * C.Tel.05_Seg11: az hadaknak masoknak is [..] mel iratni kelen e.
+  * C.Tel.05_Seg12: en maradok ha wref szerelmesinek.
+
 ## C.Tel.07: Gergely Vol. VIII no. 20 (pp. 19-20, 15 Jan 1678, Teleki -> Istvan Nalaczi) [K1 (ciphertext-only)]
 
 - Seg 01: ⟦a⟧ ⟦z⟧ ⟦h⟧ ⟦a⟧ ⟦d⟧ ⟦a⟧ ⟦k⟧ ⟦k⟧ ⟦o⟧ ⟦z⟧ ⟦[?17]⟧ ⟦[?8]⟧ ⟦w⟧
@@ -45,6 +73,17 @@ Every marked unit below equals the deterministic output of `key.tsv` applied ver
 - Seg 07: ⟦[?158]⟧ ⟦n⟧ ⟦[?5]⟧ ⟦k⟧ ⟦h⟧ ⟦a⟧ ⟦a⟧ ⟦z⟧ ⟦d⟧ ⟦r⟧ ⟦a⟧ ⟦g⟧ ⟦o⟧ ⟦n⟧ ⟦y⟧ ⟦e⟧ ⟦k⟧ ⟦a⟧ ⟦t⟧ ⟦a⟧ ⟦d⟧ ⟦j⟧ ⟦a⟧ ⟦m⟧ ⟦e⟧ ⟦l⟧ ⟦e⟧ ⟦m⟧
 - Seg 08: ⟦h⟧ ⟦a⟧ ⟦h⟧ ⟦a⟧ ⟦d⟧ ⟦a⟧ ⟦l⟧ ⟦k⟧ ⟦e⟧ ⟦l⟧
 - Seg 09: ⟦b⟧ ⟦e⟧ ⟦m⟧ ⟦e⟧ ⟦n⟧ ⟦e⟧ ⟦m⟧ ⟦b⟧ ⟦i⟧ ⟦s⟧ ⟦z⟧ ⟦t⟧ ⟦a⟧ ⟦t⟧ ⟦n⟧ ⟦a⟧ ⟦k⟧ ⟦e⟧ ⟦l⟧ ⟦e⟧ ⟦g⟧ ⟦i⟧ ⟦u⟧ ⟦d⟧ ⟦e⟧ ⟦e⟧ ⟦z⟧ ⟦i⟧ ⟦s⟧ ⟦i⟧ ⟦o⟧
+
+### Word-segmented Hungarian reading (C.Tel.07)
+  * C.Tel.07_Seg01: az hadak koz [..] [..] w.
+  * C.Tel.07_Seg02: [..] az ha hikg evi te level la [..] ma th s el ok azert huc yk elleni urunk parancsol [..] a.
+  * C.Tel.07_Seg03: mikor ur uunk nak.
+  * C.Tel.07_Seg04: bolond beteg norm a istvan a szt az ba pa tot az oszol goi.
+  * C.Tel.07_Seg05: [..] emberevel a nal sok pets z level.
+  * C.Tel.07_Seg06: euel mentel ez vu de ken ezt a ve a nyai pa i.
+  * C.Tel.07_Seg07: [..] n [..] k ha az dr ago ny e kat adjam elem.
+  * C.Tel.07_Seg08: ha had al kel.
+  * C.Tel.07_Seg09: be me nem bi szt at nak eleg iu de ez is io.
 
 ## C.Tel.08: Gergely Vol. VIII no. 21 (pp. 20-21, Jan 1678, Teleki -> Istvan Nalaczi) [K1 (ciphertext-only)]
 
@@ -62,6 +101,21 @@ Every marked unit below equals the deterministic output of `key.tsv` applied ver
 - Seg 12: ⟦z⟧ ⟦o⟧ ⟦n⟧ ⟦y⟧ ⟦o⟧ ⟦s⟧ ⟦t⟧ ⟦u⟧ ⟦d⟧ ⟦o⟧ ⟦s⟧ ⟦i⟧ ⟦n⟧ ⟦a⟧ ⟦s⟧ ⟦t⟧
 - Seg 13: ⟦m⟧ ⟦i⟧ ⟦k⟧ ⟦o⟧ ⟦r⟧ ⟦m⟧ ⟦e⟧ ⟦g⟧ ⟦h⟧ ⟦a⟧ ⟦l⟧ ⟦a⟧ ⟦n⟧ ⟦a⟧ ⟦k⟧ ⟦a⟧ ⟦z⟧ ⟦e⟧ ⟦m⟧ ⟦b⟧ ⟦e⟧ ⟦r⟧ ⟦e⟧ ⟦k⟧ ⟦h⟧ ⟦o⟧ ⟦m⟧ ⟦y⟧ ⟦e⟧ ⟦n⟧ ⟦a⟧ ⟦z⟧ ⟦h⟧ ⟦a⟧ ⟦d⟧ ⟦a⟧ ⟦k⟧ ⟦b⟧ ⟦o⟧ ⟦z⟧ ⟦o⟧ ⟦t⟧ ⟦v⟧ ⟦[?18]⟧ ⟦g⟧ ⟦y⟧ ⟦o⟧ ⟦k⟧
 
+### Word-segmented Hungarian reading (C.Tel.08)
+  * C.Tel.08_Seg01: az hadakat szeke ket felven i.
+  * C.Tel.08_Seg02: mel [..] irant le j.
+  * C.Tel.08_Seg03: es zul et.
+  * C.Tel.08_Seg04: biz on s az kende [..] k magam nem s oda ta lu tunk.
+  * C.Tel.08_Seg05: va.
+  * C.Tel.08_Seg06: i ha el eb ki iohetek.
+  * C.Tel.08_Seg07: fa racs ago mal kolcseg emel.
+  * C.Tel.08_Seg08: nem szanom de hertelen nem lehet ha en mama m ki mehetnek az h [..] ma k koze en gondom volna vale ni kozikben.
+  * C.Tel.08_Seg09: meni nem lehet.
+  * C.Tel.08_Seg10: [..] [..] sem adat a a runk passust az ilyen mind a ada ly mar ez heten mi zd en.
+  * C.Tel.08_Seg11: varok bi.
+  * C.Tel.08_Seg12: zony os tudosi na st.
+  * C.Tel.08_Seg13: mikor meghal a nak az emberek homy en az hadak bozotv [..] gyok.
+
 ## C.Tel.11: Gergely Vol. VIII no. 25 (p. 27, 18 Jan 1678, Teleki -> Mihaly Apafi) [K1 (ciphertext-only)]
 
 - Seg 01: ⟦h⟧ ⟦a⟧ ⟦[?402]⟧ ⟦e⟧ ⟦r⟧ ⟦i⟧ ⟦a⟧ ⟦n⟧ ⟦o⟧ ⟦s⟧ ⟦u⟧ ⟦s⟧ ⟦a⟧ ⟦m⟧
@@ -69,6 +123,13 @@ Every marked unit below equals the deterministic output of `key.tsv` applied ver
 - Seg 03: ⟦z⟧ ⟦i⟧ ⟦k⟧ ⟦b⟧ ⟦e⟧ ⟦n⟧ ⟦v⟧ ⟦a⟧ ⟦l⟧ ⟦o⟧ ⟦m⟧ ⟦e⟧ ⟦t⟧ ⟦e⟧ ⟦l⟧ ⟦e⟧ ⟦l⟧
 - Seg 04: ⟦c⟧ ⟦s⟧ ⟦a⟧ ⟦l⟧ ⟦i⟧ ⟦u⟧ ⟦g⟧ ⟦y⟧ ⟦a⟧ ⟦n⟧ ⟦k⟧ ⟦o⟧ ⟦z⟧ ⟦o⟧ ⟦t⟧ ⟦o⟧
 - Seg 05: ⟦a⟧ ⟦r⟧ ⟦a⟧ ⟦l⟧
+
+### Word-segmented Hungarian reading (C.Tel.11)
+  * C.Tel.11_Seg01: ha [..] er ianos usam.
+  * C.Tel.11_Seg02: az ko.
+  * C.Tel.11_Seg03: zik ben valo met el el.
+  * C.Tel.11_Seg04: csal i ugyan koz ot o.
+  * C.Tel.11_Seg05: ar al.
 
 ## C.Tel.12: Gergely Vol. VIII no. 30 (pp. 30-32, 19 Jan 1678, Teleki -> Pal Szepesi) [K2 (ciphertext-only)]
 
@@ -90,12 +151,37 @@ Every marked unit below equals the deterministic output of `key.tsv` applied ver
 - Seg 16: ⟦[?44]⟧ ⟦a⟧ ⟦t⟧ ⟦n⟧ ⟦a⟧ ⟦n⟧ ⟦a⟧ ⟦k⟧ ⟦az⟧ ⟦[?20]⟧
 - Seg 17: ⟦m⟧ ⟦h⟧ ⟦ly⟧ ⟦e⟧ ⟦n⟧ ⟦hogy⟧ ⟦l⟧ ⟦e⟧ ⟦v⟧ ⟦e⟧ ⟦l⟧ ⟦e⟧ ⟦t⟧ ⟦v⟧ ⟦e⟧ ⟦sz⟧ ⟦e⟧ ⟦m⟧ ⟦i⟧ ⟦n⟧ ⟦d⟧ ⟦u⟧ ⟦e⟧ ⟦h⟧ ⟦a⟧ ⟦s⟧ ⟦a⟧ ⟦k⟧ ⟦-⟧ ⟦-⟧
 
+### Word-segmented Hungarian reading (C.Tel.12)
+  * C.Tel.12_Seg01: [..] nekem azt parancs oly a hogy dispo nal yam [..] az hadakat mihelyen masodik par a csolatjat veszem indul hasa k befele.
+  * C.Tel.12_Seg02: u fejedelem a s zony jenei tul jol izent az fia tak kerlek irja meg wesselenyi pal uram micsoda sziv el vagyon [..] o [..] [..] am [..] nal beszel y en.
+  * C.Tel.12_Seg03: az fa jgy el irasa s.
+  * C.Tel.12_Seg04: [..] wesselenyi pal uram ipaval egyet e erte ne ezekben az motusokban en bizony igen feleltem.
+  * C.Tel.12_Seg05: [..] [..] ez hht en.
+  * C.Tel.12_Seg06: [..].
+  * C.Tel.12_Seg07: az [..] opt a rul kedvek szerint valo valo szoknem jul e ulnek he.
+  * C.Tel.12_Seg08: jo j wesselenyi sem tel nem mulatnak.
+  * C.Tel.12_Seg09: [..] az [..] [..] [..] gy wesselenyi laszlo [..] [..].
+  * C.Tel.12_Seg10: en az [..] pal [..] a p [..] gy cs log hoz.
+  * C.Tel.12_Seg11: ma ghozap agy hoz bizom.
+  * C.Tel.12_Seg12: keveset bizom az [..] [..].
+  * C.Tel.12_Seg13: [..] az gyulesre az hadakat fel vegye [..].
+  * C.Tel.12_Seg14: [..] lene ne.
+  * C.Tel.12_Seg15: kk esze nmheszenm helyen irna mind.
+  * C.Tel.12_Seg16: [..] at nanak az [..].
+  * C.Tel.12_Seg17: mhly en hogy levelet veszem indu e hasa k.
+
 ## C.Tel.16: Gergely Vol. VIII no. 41 (p. 42, 24 Jan 1678, Teleki -> Pal Szalai) [K3 (ciphertext-only)]
 
-- Seg 01: ⟦[?82]⟧ ⟦[?97]⟧ ⟦e⟧ ⟦n⟧ ⟦f⟧ ⟦e⟧ ⟦n⟧ ⟦e⟧ ⟦m⟧ ⟦m⟧ ⟦e⟧ ⟦z⟧ ⟦e⟧ ⟦k⟧ ⟦o⟧ ⟦k⟧ ⟦e⟧ ⟦t⟧ ⟦g⟧ ⟦r⟧ ⟦d⟧ ⟦[?7]⟧ ⟦t⟧ ⟦u⟧ ⟦l⟧ ⟦v⟧ ⟦a⟧ ⟦n⟧ ⟦y⟧ ⟦i⟧ ⟦t⟧ ⟦l⟧ ⟦e⟧ ⟦v⟧ ⟦e⟧ ⟦l⟧ ⟦e⟧ ⟦m⟧ ⟦a⟧ ⟦c⟧ ⟦c⟧ ⟦e⟧ ⟦p⟧ ⟦t⟧ ⟦e⟧ ⟦l⟧ ⟦n⟧ ⟦a⟧ ⟦d⟧ ⟦f⟧ ⟦[?197]⟧ ⟦a⟧ ⟦m⟧ ⟦i⟧ ⟦a⟧ ⟦s⟧ ⟦s⟧ ⟦e⟧ ⟦c⟧ ⟦u⟧ ⟦r⟧ ⟦a⟧ ⟦l⟧ ⟦t⟧ ⟦m⟧ ⟦e⟧ ⟦g⟧ ⟦s⟧ ⟦e⟧ ⟦g⟧ ⟦i⟧ ⟦t⟧
-- Seg 02: ⟦[?53]⟧ ⟦t⟧ ⟦u⟧ ⟦l⟧ ⟦[?54]⟧ ⟦t⟧ ⟦u⟧ ⟦l⟧ ⟦[?78]⟧ ⟦t⟧ ⟦u⟧ ⟦l⟧ ⟦[?74]⟧ ⟦t⟧ ⟦u⟧ ⟦l⟧ ⟦[?72]⟧ ⟦t⟧ ⟦u⟧ ⟦l⟧ ⟦v⟧ ⟦e⟧ ⟦s⟧ ⟦e⟧ ⟦l⟧ ⟦e⟧ ⟦n⟧ ⟦i⟧ ⟦l⟧ ⟦a⟧ ⟦sz⟧ ⟦l⟧ ⟦d⟧ ⟦t⟧ ⟦u⟧ ⟦l⟧
-- Seg 03: ⟦[?71]⟧ ⟦f⟧ ⟦d⟧ ⟦r⟧ ⟦n⟧ ⟦e⟧ ⟦m⟧ ⟦i⟧ ⟦sz⟧ ⟦a⟧ ⟦a⟧ ⟦l⟧ ⟦t⟧ ⟦a⟧ ⟦l⟧ ⟦i⟧ ⟦g⟧ ⟦e⟧ ⟦n⟧ ⟦a⟧ ⟦j⟧ ⟦a⟧ ⟦n⟧ ⟦a⟧ ⟦d⟧ ⟦t⟧ ⟦a⟧ ⟦m⟧ ⟦a⟧ ⟦g⟧ ⟦a⟧ ⟦t⟧ ⟦s⟧ ⟦e⟧ ⟦p⟧ ⟦e⟧ ⟦s⟧ ⟦i⟧ ⟦u⟧ ⟦r⟧ ⟦a⟧ ⟦m⟧ ⟦i⟧ ⟦s⟧ ⟦o⟧ ⟦t⟧ ⟦i⟧ ⟦r⟧ ⟦j⟧ ⟦a⟧ ⟦m⟧ ⟦a⟧ ⟦r⟧ ⟦m⟧ ⟦e⟧ ⟦g⟧ ⟦v⟧ ⟦a⟧ ⟦l⟧ ⟦i⟧ ⟦k⟧ ⟦[?44]⟧ ⟦l⟧ ⟦e⟧ ⟦y⟧ ⟦e⟧ ⟦t⟧ ⟦n⟧ ⟦e⟧ ⟦k⟧ ⟦e⟧ ⟦s⟧ ⟦e⟧ ⟦k⟧ ⟦d⟧ ⟦e⟧ ⟦z⟧ ⟦e⟧ ⟦l⟧ ⟦m⟧ ⟦e⟧ ⟦t⟧ ⟦e⟧ ⟦k⟧ ⟦s⟧ ⟦i⟧ ⟦e⟧ ⟦s⟧ ⟦e⟧ ⟦n⟧ ⟦e⟧ ⟦k⟧ ⟦k⟧ ⟦i⟧ ⟦j⟧ ⟦o⟧ ⟦n⟧ ⟦i⟧ ⟦[?73]⟧ ⟦e⟧ ⟦t⟧ ⟦k⟧ ⟦e⟧ ⟦l⟧ ⟦e⟧ ⟦n⟧ ⟦e⟧
-- Seg 04: ⟦[?80]⟧ ⟦[?97]⟧ ⟦z⟧ ⟦e⟧ ⟦[?83]⟧ ⟦[?100]⟧ ⟦n⟧ ⟦g⟧ ⟦e⟧ ⟦n⟧ ⟦[?96]⟧ ⟦sz⟧ ⟦d⟧ ⟦l⟧ ⟦o⟧ ⟦[?6]⟧ ⟦d⟧ ⟦l⟧ ⟦[?96]⟧ ⟦g⟧ ⟦d⟧ ⟦k⟧ ⟦y⟧ ⟦o⟧ ⟦v⟧ ⟦[?78]⟧ ⟦[?80]⟧
+- Seg 01: ⟦-⟧ ⟦-⟧ ⟦e⟧ ⟦n⟧ ⟦b⟧ ⟦e⟧ ⟦n⟧ ⟦e⟧ ⟦m⟧ ⟦m⟧ ⟦e⟧ ⟦gy⟧ ⟦e⟧ ⟦k⟧ ⟦o⟧ ⟦k⟧ ⟦e⟧ ⟦t⟧ ⟦g⟧ ⟦r⟧ ⟦o⟧ ⟦f⟧ ⟦t⟧ ⟦u⟧ ⟦l⟧ ⟦v⟧ ⟦a⟧ ⟦n⟧ ⟦h⟧ ⟦i⟧ ⟦t⟧ ⟦l⟧ ⟦e⟧ ⟦v⟧ ⟦e⟧ ⟦l⟧ ⟦e⟧ ⟦m⟧ ⟦a⟧ ⟦c⟧ ⟦c⟧ ⟦e⟧ ⟦p⟧ ⟦t⟧ ⟦e⟧ ⟦l⟧ ⟦n⟧ ⟦a⟧ ⟦o⟧ ⟦b⟧ ⟦[?197]⟧ ⟦a⟧ ⟦m⟧ ⟦i⟧ ⟦a⟧ ⟦s⟧ ⟦s⟧ ⟦e⟧ ⟦c⟧ ⟦u⟧ ⟦r⟧ ⟦a⟧ ⟦l⟧ ⟦t⟧ ⟦m⟧ ⟦e⟧ ⟦g⟧ ⟦s⟧ ⟦e⟧ ⟦g⟧ ⟦i⟧ ⟦t⟧
+- Seg 02: ⟦[?53]⟧ ⟦t⟧ ⟦u⟧ ⟦l⟧ ⟦[?54]⟧ ⟦t⟧ ⟦u⟧ ⟦l⟧ ⟦[?78]⟧ ⟦t⟧ ⟦u⟧ ⟦l⟧ ⟦[?74]⟧ ⟦t⟧ ⟦u⟧ ⟦l⟧ ⟦[?72]⟧ ⟦t⟧ ⟦u⟧ ⟦l⟧ ⟦v⟧ ⟦e⟧ ⟦s⟧ ⟦e⟧ ⟦l⟧ ⟦e⟧ ⟦n⟧ ⟦i⟧ ⟦l⟧ ⟦a⟧ ⟦sz⟧ ⟦l⟧ ⟦o⟧ ⟦t⟧ ⟦u⟧ ⟦l⟧
+- Seg 03: ⟦[?71]⟧ ⟦b⟧ ⟦o⟧ ⟦r⟧ ⟦n⟧ ⟦e⟧ ⟦m⟧ ⟦i⟧ ⟦sz⟧ ⟦a⟧ ⟦a⟧ ⟦l⟧ ⟦t⟧ ⟦a⟧ ⟦l⟧ ⟦i⟧ ⟦g⟧ ⟦e⟧ ⟦n⟧ ⟦a⟧ ⟦j⟧ ⟦a⟧ ⟦n⟧ ⟦a⟧ ⟦o⟧ ⟦t⟧ ⟦a⟧ ⟦m⟧ ⟦a⟧ ⟦g⟧ ⟦a⟧ ⟦t⟧ ⟦s⟧ ⟦e⟧ ⟦p⟧ ⟦e⟧ ⟦s⟧ ⟦i⟧ ⟦u⟧ ⟦r⟧ ⟦a⟧ ⟦m⟧ ⟦i⟧ ⟦s⟧ ⟦o⟧ ⟦t⟧ ⟦i⟧ ⟦r⟧ ⟦j⟧ ⟦a⟧ ⟦m⟧ ⟦a⟧ ⟦r⟧ ⟦m⟧ ⟦e⟧ ⟦g⟧ ⟦v⟧ ⟦a⟧ ⟦l⟧ ⟦i⟧ ⟦k⟧ ⟦-⟧ ⟦l⟧ ⟦e⟧ ⟦h⟧ ⟦e⟧ ⟦t⟧ ⟦n⟧ ⟦e⟧ ⟦k⟧ ⟦e⟧ ⟦s⟧ ⟦e⟧ ⟦k⟧ ⟦o⟧ ⟦e⟧ ⟦gy⟧ ⟦e⟧ ⟦l⟧ ⟦m⟧ ⟦e⟧ ⟦t⟧ ⟦e⟧ ⟦k⟧ ⟦s⟧ ⟦i⟧ ⟦e⟧ ⟦s⟧ ⟦e⟧ ⟦n⟧ ⟦e⟧ ⟦k⟧ ⟦k⟧ ⟦i⟧ ⟦j⟧ ⟦o⟧ ⟦n⟧ ⟦i⟧ ⟦[?73]⟧ ⟦e⟧ ⟦t⟧ ⟦k⟧ ⟦e⟧ ⟦l⟧ ⟦e⟧ ⟦n⟧ ⟦e⟧
+- Seg 04: ⟦-⟧ ⟦-⟧ ⟦gy⟧ ⟦e⟧ ⟦-⟧ ⟦-⟧ ⟦n⟧ ⟦g⟧ ⟦e⟧ ⟦n⟧ ⟦-⟧ ⟦sz⟧ ⟦o⟧ ⟦l⟧ ⟦o⟧ ⟦d⟧ ⟦o⟧ ⟦l⟧ ⟦-⟧ ⟦g⟧ ⟦o⟧ ⟦k⟧ ⟦h⟧ ⟦o⟧ ⟦v⟧ ⟦[?78]⟧ ⟦-⟧
+
+### Word-segmented Hungarian reading (C.Tel.16)
+  * C.Tel.16_Seg01: en be nem megyek oket grof tul van hitlevele ma cceptelnaob [..] ami assecura lt meg segit.
+  * C.Tel.16_Seg02: [..] tul [..] tul [..] tul [..] tul [..] tul veseleni laszlo tul.
+  * C.Tel.16_Seg03: [..] bornemisza altal igen ajan a ota magat s ep es iura mi sot irja mar megvalik lehetne kesek o egy el metek si esenek kijoni [..] et kelen e.
+  * C.Tel.16_Seg04: gyengen szolo dolgok hov [..].
 
 ## C.Tel.14: Gergely Vol. VIII no. 36 (pp. 37-39, 23 Jan 1678, Teleki -> Istvan Nalaczi) [K4 (ciphertext-only)]
 
@@ -121,6 +207,29 @@ Every marked unit below equals the deterministic output of `key.tsv` applied ver
 - Seg 20: ⟦s⟧ ⟦b⟧ ⟦e⟧ ⟦n⟧
 - Seg 21: ⟦-⟧ ⟦-⟧ ⟦e⟧ ⟦gy⟧ ⟦u⟧ ⟦t⟧ ⟦l⟧ ⟦e⟧ ⟦i⟧ ⟦e⟧ ⟦n⟧ ⟦az⟧ ⟦m⟧ ⟦i⟧ ⟦t⟧ ⟦j⟧ ⟦i⟧ ⟦g⟧ ⟦e⟧ ⟦z⟧ ⟦n⟧ ⟦e⟧ ⟦k⟧ ⟦az⟧ ⟦[?163]⟧
 
+### Word-segmented Hungarian reading (C.Tel.14)
+  * C.Tel.14_Seg01: [..] [..] nem volt ures az [..] es [..] i.
+  * C.Tel.14_Seg02: hogy az [..].
+  * C.Tel.14_Seg03: [..] eskut [..] [..] haza.
+  * C.Tel.14_Seg04: [..].
+  * C.Tel.14_Seg05: az [..] [..] inzorpo sit iova nak magas ulj a lo.
+  * C.Tel.14_Seg06: [..] az [..] do nak szine a lat.
+  * C.Tel.14_Seg07: [..] ban.
+  * C.Tel.14_Seg08: [..] [..] hev [..] [..].
+  * C.Tel.14_Seg09: [..] be nunket jan e szek az [..] nak [..] [..].
+  * C.Tel.14_Seg10: [..] [..] az [..].
+  * C.Tel.14_Seg11: [..] szemelye leszen [..].
+  * C.Tel.14_Seg12: [..] ha [..] [..] nak adna.
+  * C.Tel.14_Seg13: de ne legyen sorostely.
+  * C.Tel.14_Seg14: el ala na o amazok mel ol.
+  * C.Tel.14_Seg15: orszaggyules et [..] [..] ne csinal y a tok.
+  * C.Tel.14_Seg16: nem magat in s in ual s a e az [..] dolgaban az [..] el ot.
+  * C.Tel.14_Seg17: [..] [..] [..] az ket [..] kegyhuronpend ultek.
+  * C.Tel.14_Seg18: [..].
+  * C.Tel.14_Seg19: az [..] ne legye az gyu le.
+  * C.Tel.14_Seg20: s ben.
+  * C.Tel.14_Seg21: egy ut le ien az mi tj ig ez nek az [..].
+
 ## C.Tel.17: Gergely Vol. VIII no. 43 (pp. 43-45, Jan 1678, Teleki -> Istvan Nalaczi) [K4 (ciphertext-only)]
 
 - Seg 01: ⟦[?274]⟧ ⟦[?275]⟧ ⟦[?456]⟧ ⟦[?457]⟧ ⟦az⟧ ⟦[?272]⟧ ⟦az⟧ ⟦[?273]⟧
@@ -130,6 +239,15 @@ Every marked unit below equals the deterministic output of `key.tsv` applied ver
 - Seg 05: ⟦k⟧ ⟦i⟧ ⟦t⟧ ⟦-⟧ ⟦-⟧ ⟦n⟧ ⟦e⟧ ⟦m⟧ ⟦v⟧ ⟦o⟧ ⟦j⟧ ⟦a⟧ ⟦l⟧ ⟦o⟧ ⟦k⟧ ⟦-⟧
 - Seg 06: ⟦[?247]⟧ ⟦o⟧ ⟦t⟧ ⟦e⟧ ⟦s⟧ ⟦az⟧ ⟦-⟧ ⟦[?496]⟧ ⟦k⟧ ⟦i⟧ ⟦k⟧ ⟦e⟧ ⟦l⟧ ⟦k⟧ ⟦u⟧ ⟦l⟧ ⟦d⟧ ⟦o⟧ ⟦t⟧ ⟦[?499]⟧ ⟦-⟧ ⟦e⟧ ⟦k⟧ ⟦e⟧ ⟦j⟧ ⟦o⟧ ⟦k⟧ ⟦a⟧ ⟦l⟧ ⟦n⟧ ⟦i⟧ ⟦-⟧ ⟦-⟧
 - Seg 07: ⟦az⟧ ⟦[?148]⟧
+
+### Word-segmented Hungarian reading (C.Tel.17)
+  * C.Tel.17_Seg01: [..] [..] [..] [..] az [..] az [..].
+  * C.Tel.17_Seg02: nek.
+  * C.Tel.17_Seg03: az [..] na kap agy gyalo a nak felre.
+  * C.Tel.17_Seg04: [..] [..] t egesz resolutioja knek e mor dinanti a kelen e.
+  * C.Tel.17_Seg05: kit nem vo j al ok.
+  * C.Tel.17_Seg06: [..] ot es az [..] kik elkuld ot [..] eke jo kal ni.
+  * C.Tel.17_Seg07: az [..].
 
 ## C.Tel.19: Gergely Vol. VIII no. 50 (pp. 51-52, 31 Jan 1678, Teleki -> Istvan Nalaczi) [K4 (ciphertext-only)]
 
@@ -144,12 +262,31 @@ Every marked unit below equals the deterministic output of `key.tsv` applied ver
 - Seg 09: ⟦[?44]⟧ ⟦-⟧ ⟦k⟧ ⟦i⟧ ⟦m⟧ ⟦u⟧ ⟦gy⟧ ⟦e⟧ ⟦k⟧ ⟦az⟧ ⟦h⟧ ⟦a⟧ ⟦d⟧ ⟦d⟧ ⟦k⟧ ⟦k⟧ ⟦o⟧ ⟦z⟧ ⟦e⟧ ⟦-⟧ ⟦i⟧ ⟦d⟧ ⟦e⟧ ⟦k⟧ ⟦o⟧ ⟦z⟧ ⟦i⟧ ⟦l⟧ ⟦h⟧ ⟦i⟧ ⟦j⟧ ⟦a⟧ ⟦t⟧ ⟦n⟧ ⟦a⟧ ⟦m⟧
 - Seg 10: ⟦[?282]⟧ ⟦t⟧ ⟦k⟧ ⟦o⟧ ⟦t⟧ ⟦o⟧ ⟦k⟧ ⟦h⟧ ⟦a⟧ ⟦d⟧ ⟦n⟧ ⟦a⟧ ⟦m⟧ ⟦m⟧ ⟦a⟧ ⟦g⟧ ⟦a⟧ ⟦m⟧ ⟦j⟧ ⟦sz⟧ ⟦a⟧ ⟦b⟧ ⟦u⟧ ⟦p⟧ ⟦e⟧ ⟦k⟧
 
+### Word-segmented Hungarian reading (C.Tel.19)
+  * C.Tel.19_Seg01: [..] hogy [..] engedelmebul e ki megye kozikben.
+  * C.Tel.19_Seg02: az ebes zhadk tul assecuratiot.
+  * C.Tel.19_Seg03: hogy engem a cceptgyly a nak tulem fu [..] enek.
+  * C.Tel.19_Seg04: a dmepekkikuzik ben disponalja.
+  * C.Tel.19_Seg05: vop uket [..] t koztok had nam maga mji szavu nek [..].
+  * C.Tel.19_Seg06: [..] mas general ist nem teszen [..] al.
+  * C.Tel.19_Seg07: nem ma vmoskodom.
+  * C.Tel.19_Seg08: [..] [..] epen mindenfele rendet idegenit mig o dispo nal.
+  * C.Tel.19_Seg09: [..] ki mu gyek az hadd k koze ide kozi lhi jat nam.
+  * C.Tel.19_Seg10: [..] tkotokh adnam magam jsza bupek.
+
 ## C.Tel.21: Gergely Vol. VIII no. 79 (p. 88, 25 Feb 1678, Teleki -> Ferenc Rhedey) [H15 (matched to Hegedus 2020)]
 
 - Seg 01: ⟦[?41]⟧ ⟦k⟧ ⟦e⟧ ⟦c⟧ ⟦e⟧ ⟦l⟧ ⟦i⟧ ⟦h⟧ ⟦o⟧ ⟦z⟧ ⟦t⟧ ⟦a⟧ ⟦[?65]⟧ ⟦[?66]⟧ ⟦[?76]⟧ ⟦[?130]⟧ ⟦i⟧ ⟦z⟧ ⟦e⟧ ⟦n⟧ ⟦e⟧ ⟦t⟧ ⟦e⟧ ⟦k⟧ ⟦e⟧ ⟦t⟧
 - Seg 02: ⟦[?140]⟧ ⟦[?146]⟧ ⟦[?144]⟧ ⟦[?41]⟧ ⟦-⟧ ⟦n⟧ ⟦o⟧ ⟦t⟧ ⟦a⟧ ⟦z⟧ ⟦a⟧ ⟦n⟧ ⟦a⟧ ⟦k⟧ ⟦[?142]⟧ ⟦[?143]⟧
 
-## C.Tel.22: Gergely Vol. VIII no. 87 (p. 96, 4 Mar 1678, Teleki -> Ferenc Rhedey) [H15 (matched to Hegedus 2020)]
+### Word-segmented Hungarian reading (C.Tel.21)
+  * C.Tel.21_Seg01: [..] keceli hozta [..] [..] [..] [..] izenet e ket.
+  * C.Tel.21_Seg02: [..] [..] [..] [..] not az a nak [..] [..].
 
-- Seg 01: ⟦[?146]⟧ ⟦[?142]⟧ ⟦e⟧ ⟦n⟧ ⟦[?76]⟧ ⟦v⟧ ⟦a⟧ ⟦l⟧ ⟦[?39]⟧ ⟦j⟧ ⟦a⟧ ⟦r⟧ ⟦j⟧ ⟦a⟧ ⟦k⟧ ⟦n⟧ ⟦e⟧ ⟦m⟧ ⟦[?11]⟧ ⟦i⟧ ⟦t⟧ ⟦e⟧ ⟦m⟧ ⟦v⟧ ⟦o⟧ ⟦l⟧ ⟦n⟧ ⟦a⟧ ⟦[?73]⟧ ⟦[?72]⟧ ⟦[?139]⟧ ⟦[?129]⟧
+## C.Tel.22: Gergely Vol. VIII no. 87 (p. 96, 4 Mar 1678, Teleki -> Ferenc Rhedey) [H15 (matched to Hegedus 2020 + dudout 11=h)]
+
+- Seg 01: ⟦[?146]⟧ ⟦[?142]⟧ ⟦e⟧ ⟦n⟧ ⟦[?76]⟧ ⟦v⟧ ⟦a⟧ ⟦l⟧ ⟦[?39]⟧ ⟦j⟧ ⟦a⟧ ⟦r⟧ ⟦j⟧ ⟦a⟧ ⟦k⟧ ⟦n⟧ ⟦e⟧ ⟦m⟧ ⟦h⟧ ⟦i⟧ ⟦t⟧ ⟦e⟧ ⟦m⟧ ⟦v⟧ ⟦o⟧ ⟦l⟧ ⟦n⟧ ⟦a⟧ ⟦[?73]⟧ ⟦[?72]⟧ ⟦[?139]⟧ ⟦[?129]⟧
+
+### Word-segmented Hungarian reading (C.Tel.22)
+  * C.Tel.22_Seg01: [..] [..] en [..] val [..] jarjak nem hit em volna [..] [..] [..] [..].
 

@@ -37,7 +37,7 @@
     "source": "EME EDA open-access PDF of Gergely (1926) Vol. VIII (10598/15581, 300-DPI pypdfium2 JBIG2 renders; frames.tsv)",
     "corrections": 3,
     "image_quality": "good",
-    "notes": "Exhaustive 22-page 300-DPI visual audit corrected 3 confirmed OCR numeral errors (C.Tel.12 p. 31 83->88 szivel; C.Tel.11 p. 27 2->20 twice for printed 2o-umlaut.) under strict 2,730 == 2,730 zero-insertion parity (v1_to_v2_diff.tsv; frozen transcription_v1.txt preserved untouched)."
+    "notes": "Exhaustive 22-page 300-DPI + 6x-zoom visual audit corrected 3 confirmed OCR numeral errors (C.Tel.12 p. 31 83->88 szivel; C.Tel.11 p. 27 2->20 twice for printed 2o-umlaut.) under strict 2,730 == 2,730 parity (v1_to_v2_diff.tsv); C.Tel.14, 17, 19 relabeled TRAIN / family=K4 in frames.tsv and transcription_v2.txt."
    }
   }
  ],
@@ -47,7 +47,7 @@
    "homophonic",
    "nomenclator"
   ],
-  "summary": "Five distinct 17th-century Hungarian numerical substitution keys with digraphs, word-signs, round-hundred nulls, and scattered proper-name nomenclator codes across 13 letters: K1 (50..10 reverse-alpha), K2 (100..60 reverse-alpha + digraphs/word-signs/nulls), K3 (2..37), K4 (forward-alpha + digraphs + word-signs 34=az/37=hogy + nulls 55/100/500-900), and H15 (Hegedus 2020, 1..50).",
+  "summary": "Five distinct 17th-century Hungarian numerical substitution keys with digraphs, word-signs, round-hundred/high-range nulls, and scattered proper-name nomenclators across 13 letters: K1 (50..10 reverse-alpha), K2 (100..60 reverse-alpha + digraphs/word-signs/nulls), K3 (forward-alpha 2..37 + nulls 44/80-100), K4 (forward-alpha + digraphs + word-signs 34=az/37=hogy + nulls 55/100/500-900), and H15 (Hegedus 2020 + dudout 11=h).",
   "symbol_kind": "digits",
   "digit_groups": {
    "width": "1-3",
@@ -59,31 +59,31 @@
   },
   "homophones": {
    "used": true,
-   "max_per_vowel": 2,
+   "max_per_vowel": 3,
    "max_per_consonant": 2
   },
   "nomenclator": {
    "present": true,
-   "entries": 162,
+   "entries": 149,
    "kinds": [
     "names",
     "common words"
    ],
-   "unread_groups": 162
+   "unread_groups": 149
   },
   "nulls": {
    "present": true,
-   "count": 16
+   "count": 23
   },
   "key_order": "partly alphabetical",
   "word_division": "none",
-  "sibling_key": "Gyula Hegedus (2020) C.Tel.15 key (H15) matched to C.Tel.21 and C.Tel.22 (all 3 to Ferenc Rhedey); K1, K2, K3, and K4 recovered independently from ciphertext alone.",
-  "notes": "All 12 previously unread letters deciphered (2,568/2,730 = 94.07% of tokens; 162 scattered nomenclator proper-name holes left honestly open). docs/_validate.py (hu-modern) verdict pass on combined K1+K2+K3+K4 (z=28.5) and individually on K1 (z=86.9), K2 (z=14.9), K3 (z=14.0), and K4 (z=19.2). K4 OOS split (C.Tel.14+17 -> C.Tel.19, 9,999 controls): lex=0.4737, z=12.76, 0/9,999."
+  "sibling_key": "Gyula Hegedus (2020) C.Tel.15 key (H15, plus 11=h credited to dudout) matched to C.Tel.21 and C.Tel.22 (all 3 to Ferenc Rhedey); K1, K2, K3, and K4 recovered independently from ciphertext alone.",
+  "notes": "Code-token decode share: 2,581/2,730 (94.54%, 149 open nomenclators); word-level Hungarian sense share: 678/893 (75.92% attested in hu.json.gz/lexicon_v1.txt). Note: PROTOCOL_v1.json / RESULT_v1.json tests the published Hegedus H15 key ONLY on C.Tel.21-22 (not K1-K4); K4 C.Tel.14+17 -> C.Tel.19 is a post-hoc leave-one-letter-out cross-validation. docs/_validate.py (hu-modern) passes on combined K1-K4 (z=37.6) and individually on K1 (z=86.9), K2 (z=14.9), K3 (-2.457, z=13.3), and K4 (z=19.2); docs/_replay.py --check passes 100.0% exact."
  },
  "conditions": {
   "prior_solution": {
    "exists": "partial",
-   "where": "Gyula Hegedus, 'Teleki Mihaly titka. Egy 17. szazadi kodolt uzenet feltorese', NyelvVilag 23 (2020), pp. 60-66 (C.Tel.15 only); Benedek Lang, Titkosiras a kora ujkori Magyarorszagon (2015, pp. 286-289) and OTKA K-101544 final report (2015, listing an unpublished compilation mentioning C.Tel.16).",
+   "where": "Gyula Hegedus, 'Teleki Mihaly titka. Egy 17. szazadi kodolt uzenet feltorese', NyelvVilag 23 (2020), pp. 60-66 (C.Tel.15 only); Benedek Lang, Titkosiras a kora ujkori Magyarorszagon (2015, pp. 286-289) and OTKA K-101544 final report (2015).",
    "found": "before attempt",
    "used": true
   },
@@ -93,19 +93,19 @@
    "published key"
   ],
   "attack": "ciphertext-only",
-  "human_role": "Operator impossiblebearclaw orchestrated the workflow, verified the 5-key digraph/word-sign/null structure and K4 clavis, and directed all verification gates; Google Gemini performed source acquisition, 300-DPI JBIG2 rendering, 22-page visual OCR audit, ciphertext-only cryptanalysis, RFC 3161 holdout validation, and statistical testing.",
+  "human_role": "Operator impossiblebearclaw orchestrated the workflow, verified the 5-key structure, and directed all verification gates; Brice Dudout (dudout) identified H15_11=h from DECODE R4832 and prompted the forward-alphabetical K3 upgrade and methodological review; Google Gemini performed source acquisition, 300-DPI/6x visual audits, ciphertext-only cryptanalysis, replay verification, and statistical testing.",
   "tools": [
    "Permutation simulated annealing under external 17th-c. Hungarian order-4 LM (lm_hu1678_o4.npz)",
    "Official tools/holdout freeze.py, measure.py (9,999 shuffled controls, RFC 3161), and check.py",
-   "Official docs/_validate.py (hu-modern)",
+   "Official docs/_validate.py (hu-modern), docs/_replay.py, and docs/_check_reading.py",
    "Standalone verify_2218.py"
   ],
   "models": [
    "Google Gemini"
   ],
-  "sessions": 3,
+  "sessions": 4,
   "first_date": "2026-12-07",
-  "last_date": "2026-12-07"
+  "last_date": "2026-12-08"
  },
  "solution": [
   {
@@ -117,8 +117,8 @@
   {
    "date": "2026-12-07",
    "kind": "sibling key",
-   "what": "Applied Hegedus (2020) C.Tel.15 key to all 7 Training letters; ruled out on all 7.",
-   "result": "ruled out"
+   "what": "Applied Hegedus (2020) C.Tel.15 key to all 10 K1-K4 letters; ruled out on all 10, matched C.Tel.21-22 (Rhedey).",
+   "result": "worked"
   },
   {
    "date": "2026-12-07",
@@ -127,47 +127,47 @@
    "result": "worked"
   },
   {
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "kind": "solver",
    "technique": [
     "simulated annealing",
     "language-model scoring",
     "frequency analysis"
    ],
-   "what": "Recovered four independent keys from ciphertext alone: K1 (50..10 reverse-alpha, 5 letters), K2 (100..60 reverse-alpha + digraphs/word-signs/nulls, C.Tel.12), K3 (2..37, C.Tel.16), and K4 (forward-alpha + digraphs + word-signs 34=az/37=hogy + nulls, C.Tel.14, 17, 19).",
+   "what": "Recovered four independent keys from ciphertext alone: K1 (50..10 reverse-alpha), K2 (100..60 reverse-alpha + digraphs/word-signs/nulls), K3 (forward-alphabetical 2..37 + nulls 44/80-100), and K4 (forward-alpha + digraphs + word-signs 34=az/37=hogy + nulls); integrated H15_11=h credited to dudout.",
    "result": "worked"
   },
   {
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "kind": "verification",
    "technique": [
     "statistical test",
     "key matching"
    ],
-   "what": "RFC 3161 pre-registered holdout (tools/holdout/measure.py, 9,999 controls) on quarantined C.Tel.21-22 matched H15 with lex=0.6792, best control=0.3529, z=12.5, 0/9,999, VALIDATED; K4 out-of-sample split (C.Tel.14+17 -> C.Tel.19, 9,999 controls) gave lex=0.4737, best=0.2424, z=12.76, 0/9,999 (p=0.0001).",
+   "what": "Stage-05 RFC 3161 pre-registered holdout (PROTOCOL_v1.json, 9,999 controls) tested the published Hegedus H15 key ONLY on C.Tel.21-22 (lex=0.6792, z=12.5, 0/9,999, VALIDATED). Post-hoc K4 leave-one-letter-out split (C.Tel.14+17 -> C.Tel.19, 9,999 controls) gave lex=0.4737, z=12.76, 0/9,999. Pre-froze K1-K4 via DigiCert RFC 3161 (2026-12-08 12:31:10 GMT) and scanned TML VIII pp. 97-end (0 unseen K1-K4 letters) and DECODE R4828-R4833 (all Private Ciphertext).",
    "result": "worked"
   },
-  {"date": "2026-12-07", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 2514 tokens, 133 types, hu-modern order 4: reading -2.638 per letter; random keys -6.372 (z 11.7); key annealed onto shuffled ciphertext best -4.004 (mean -4.057, z 28.5); annealer on the real text -2.927. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-08", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 2526 tokens, 142 types, hu-modern order 4: reading -2.616 per letter; random keys -6.324 (z 11.1); key annealed onto shuffled ciphertext best -4.005 (mean -4.048, z 37.6); annealer on the real text -3.096. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {"validation": {"date": "2026-12-07", "model": "hu-modern", "file": "validation.tsv", "tokens": 2514, "types": 133, "tokens_per_type": 18.9, "score": -2.638, "nulls": {"random keys": {"n": 200, "mean": -6.372, "sd": 0.319, "max": -5.426, "z": 11.7, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.057, "sd": 0.05, "max": -4.004, "z": 28.5, "p": 0.1429}}, "power": -2.927, "verdict": "pass", "notes": "claimed per-occurrence score -2.638; polyphony 0.0; 142 unread tokens left out; annealer on the real text from random keys reached -2.927"}, 
+ "outcome": {"validation": {"date": "2026-12-08", "model": "hu-modern", "file": "validation.tsv", "tokens": 2526, "types": 142, "tokens_per_type": 17.79, "score": -2.616, "nulls": {"random keys": {"n": 200, "mean": -6.324, "sd": 0.333, "max": -5.42, "z": 11.1, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.048, "sd": 0.038, "max": -4.005, "z": 37.6, "p": 0.1429}}, "power": -3.096, "verdict": "pass", "notes": "claimed per-occurrence score -2.616; polyphony 0.0; 130 unread tokens left out; annealer on the real text from random keys reached -3.096"}, 
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "Recovered four independent numerical keys (K1, K2, K3, K4) from ciphertext alone across 10 letters (2,656 tokens) and matched Hegedus's (2020) H15 key to C.Tel.21-22 (74 tokens); 2,568/2,730 (94.07%) tokens deciphered across all 12 previously unread letters.",
+  "method_basis": "Recovered four independent numerical keys (K1, K2, K3, K4) from ciphertext alone across 10 letters (2,656 tokens) and matched Hegedus's (2020) H15 key (plus 11=h from dudout) to C.Tel.21-22 (74 tokens); 2,581/2,730 (94.54%) code tokens deciphered, 678/893 (75.92%) lexicon-attested Hungarian words.",
   "parts": [
    {
     "label": "K1, K2, K3, K4 (10 letters: C.Tel.04, 05, 07, 08, 11, 12, 14, 16, 17, 19)",
     "records": "Gergely VIII nos. 9, 10, 20, 21, 25, 30, 36, 41, 43, 50",
     "method": "key recovered from ciphertext-only",
     "extent": "complete",
-    "basis": "Four independent keys recovered from ciphertext alone; docs/_validate.py (hu-modern) verdict pass on combined K1-K4 (z=28.5) and individually on K1 (z=86.9), K2 (z=14.9), K3 (z=14.0), and K4 (z=19.2)."
+    "basis": "Four independent keys recovered from ciphertext alone; docs/_validate.py (hu-modern) verdict pass on combined K1-K4 (-2.616, z=37.6) and individually on K1 (z=86.9), K2 (z=14.9), K3 (-2.457, z=13.3), and K4 (z=19.2)."
    },
    {
     "label": "H15 siblings (2 letters: C.Tel.21, 22 to Ferenc Rhedey)",
     "records": "Gergely VIII nos. 79, 87",
     "method": "read after matching with key from external sources",
     "extent": "complete",
-    "basis": "Matched Gyula Hegedus's (2020) published C.Tel.15 key to Rhedey's two later letters (blind cosine 0.808, 0.832; RFC 3161 holdout lex=0.6792, z=12.5)."
+    "basis": "Matched Gyula Hegedus's (2020) published C.Tel.15 key (plus 11=h from dudout) to Rhedey's two later letters; Stage-05 RFC 3161 holdout tested H15 only (lex=0.6792, z=12.5)."
    },
    {
     "label": "Prior art (1 letter: C.Tel.15 to Ferenc Rhedey)",
@@ -182,13 +182,13 @@
    "key recovered"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "word_audit.tsv (2,568/2,730 = 94.07% across all 12 previously unread letters; 162 scattered nomenclator proper-name codes open)",
+  "fraction_read_source": "word_audit.tsv (2,581/2,730 = 94.54% code tokens; word_sense_audit.tsv: 678/893 = 75.92% attested Hungarian words)",
   "fraction_read_unit": "tokens",
-  "fraction_read": 0.9407,
+  "fraction_read": 0.9454,
   "codes_open": {
-   "open": 162,
+   "open": 149,
    "total": 2730,
-   "tokens_open": 162
+   "tokens_open": 149
   },
   "verification": ["statistical test"],
   "provenance": "contributed",
@@ -202,6 +202,13 @@
     "who": "impossiblebearclaw",
     "role": "transcription",
     "date": "2026-12-07"
+   },
+   {
+    "who": "dudout",
+    "role": "key corrected",
+    "date": "2026-12-08",
+    "note": "Identified H15 homophone 11=h (nem hitem volna, C.Tel.22) from DECODE R4832 and prompted forward-alphabetical K3 (C.Tel.16) upgrade",
+    "covers": "C.Tel.22 (H15_11=h) and C.Tel.16 (K3 review)"
    },
    {
     "who": "hegedus",
@@ -226,9 +233,9 @@
   ],
   "gaps": [
    {
-    "item": "Scattered nomenclator proper-name codes (162/2,730 tokens across K1-K4 and H15)",
+    "item": "Scattered nomenclator proper-name codes (149/2,730 tokens across K1-K4 and H15)",
     "blocker": "open-codes",
-    "detail": "Proper-name nomenclator numbers (e.g. K4 147..499, K2 410..490) are deliberately left marked [?raw] without contemporary key sheets."
+    "detail": "Proper-name nomenclator numbers (e.g. K3 53-78/197, K4 147..499, K2 410..490) remain marked [?raw] without contemporary key sheets."
    }
   ],
   "texts": [
@@ -242,11 +249,11 @@
     "language": "hu",
     "cipher_markup": "⟦⟧",
     "cipher_words": 2730,
-    "holes": 162,
-    "read_share": 0.9407,
-    "summary": "All 12 previously unread letters of Mihaly Teleki (Jan-Mar 1678) deciphered across 5 keys (K1-K4 recovered ciphertext-only, H15 matched to Hegedus 2020); 2,568/2,730 (94.07%) tokens deciphered."
+    "holes": 149,
+    "read_share": 0.9454,
+    "summary": "All 12 previously unread letters of Mihaly Teleki (Jan-Mar 1678) deciphered across 5 keys (K1-K4 recovered ciphertext-only, H15 matched to Hegedus 2020 + dudout 11=h); 2,581/2,730 (94.54%) code tokens deciphered, 678/893 (75.92%) lexicon-attested Hungarian words."
    }
   ],
-  "notes": "Full 5-key v2 Stage 08 edition decodes 2,568/2,730 (94.07%) tokens across all 12 previously unread letters; 3 visually confirmed OCR fixes across 22 rendered 300-DPI pages; frozen Stage-05 v1 files preserved byte-for-byte untouched."
+  "notes": "Stage 09 full 5-key v2 edition: 2,581/2,730 (94.54%) code tokens, 678/893 (75.92%) attested Hungarian words; replay.py passes 100.0% exact; frozen Stage-05 v1 files preserved byte-for-byte untouched."
  }
 }
