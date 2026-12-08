@@ -29,7 +29,7 @@ REQUIRED = ['year', 'date', 'title', 'correspondents', 'place', 'language', 'reg
 REGIONS = {'England', 'France', 'Italy', 'Spain', 'Portugal', 'Low Countries', 'Central Europe', 'Germany',
            'Scandinavia', 'Poland-Lithuania', 'Papacy', 'Americas', 'Other'}
 PERIODS = {'15th century', '1497-1559', '1560-1589', '1589-1598', '1598-1610', '1611-1650', '1651-1700',
-           '1701-1800', '1801-1900', '1901-1950', 'unknown'}
+           '1701-1800', '1801-1900', '1901-1950', '1951-2000', 'unknown'}
 
 
 def norm(s):
