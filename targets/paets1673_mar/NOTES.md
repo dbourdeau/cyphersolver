@@ -1,6 +1,8 @@
 # paets1673_mar: Adriaan Paets to Grand Pensionary Gaspar Fagel, Madrid, 1 March 1673 (catalogue 4333)
 
-**Status:** Read — **259 of 268 cipher words (`0.9664`)** across **100% of all pages** of the 1 March 1673 despatch and its postscript (`scans 0033–0038`, 202 cipher runs, 1,404 tokens, 98 distinct tokens). Nine holes remain: 3 occurrences of 2 unglossed 3-digit nomenclator codes (`[147]` ×2, `[374]` ×1) and 6 encipherer slips / doubtful words (`[?ligatione]`, `h[a]est`, `me[m]ory`, `gedeg[o]uteert`, `continuer[e]n`, `[h]aer`). Zero untranscribed pages remain.
+Status: in progress. The key-rebuild step (codes 147 and 374 against the later glossed Paets letters, scans 0061-0176) is untried, so the class stays read in part although the measured share is above the bar.
+
+**Reading:** **259 of 268 cipher words (`0.9664`)** across **100% of all pages** of the 1 March 1673 despatch and its postscript (`scans 0033–0038`, 202 cipher runs, 1,404 tokens, 98 distinct tokens). Nine holes remain: 3 occurrences of 2 unglossed 3-digit nomenclator codes (`[147]` ×2, `[374]` ×1) and 6 encipherer slips / doubtful words (`[?ligatione]`, `h[a]est`, `me[m]ory`, `gedeg[o]uteert`, `continuer[e]n`, `[h]aer`). Zero untranscribed pages remain.
 
 ## Document & Provenance
 
@@ -46,7 +48,7 @@
 
 ## Remaining gaps
 
-- 2 unglossed 3-digit nomenclator codes, 3 occurrences (`147` at `35L-07` and `37R-15`; `374` at `37L-04`) - blocker: open-codes; context suggests a pro-Monterey Spanish courtier with high credit with the Queen Regent (`147`) and a Dutch diplomatic title such as *Minister* or *Ambassadeur* (`374`), but neither code appeared glossed in the inspected 1673 scans (`0001–0060`) of `inv. 385`.
+- 2 unglossed 3-digit nomenclator codes, 3 occurrences (`147` at `35L-07` and `37R-15`; `374` at `37L-04`) - blocker: not-attempted (the later glossed letters on scans `0061-0176` are not yet searched; it becomes open-codes if they do not gloss them); context suggests a pro-Monterey Spanish courtier with high credit with the Queen Regent (`147`) and a Dutch diplomatic title such as *Minister* or *Ambassadeur* (`374`), but neither code appeared glossed in the inspected 1673 scans (`0001–0060`) of `inv. 385`.
 
 ## Escalation
 
@@ -55,7 +57,16 @@
 - [x] known-keys: applied all four previously recovered alphabets (`6`, `3`, `5`, `9`) and recovered Alphabet E (`4`, `78–100`) on `0036L`.
 - [x] print: no edition or decipherment found (web search and catalogue vetting of 6 Dec 2026).
 - [ ] key-rebuild: check later 1673–1674 glossed Paets letters in `inv. 385` (scans `0061–0176`) or Fagel cipher inventories (`1.10.29` / `3.01.18`) for codes `147` and `374`, and verify `136` on `0034R`.
+- [ ] retry: after key-rebuild, re-run the reading with any new code values.
 - [ ] human-check: have a human paleographer spot-check the 1,404 transcribed tokens (especially the 6 slips and `136` on `0034R`).
+
+## Maintainer review (8 Dec 2026)
+
+- Counts: recounted from the reading and the decryption: 268 cipher words, 9 holes (3 code occurrences, 6 slips or doubts), 259 sure, 0.9664. Every run of the decryption appears in the reading except the five slip words; `decode.py` reproduces the decryption byte for byte.
+- Pages: the transcription has runs on `0034R` (33), `0035L` (13), `0035R` (32), `0036L` (34), `0036R` (17), `0037L` (31), `0037R` (32), `0038L` (10) = 202 runs, 1,404 tokens, as the notes say. Coverage was checked from these counts and from the continuity of the reading; the archive images were not reachable from the review, so the pages were not compared with them.
+- Key: Alphabet E (indicator 4) rests on ten letters in three short words, all on one forward sequence 78-100, so it is not fitted; thirteen of its values are extrapolated and marked unverified. Alphabets A-D and the 17 code values come from the sibling target and the sibling glosses, not from this text. The codes 136 and 147 are the ones the context could bend; 136 is kept as glossed.
+- Verification: only `0035R` has an independent second pass; the other pages have one pass with enlarged-image checks of the doubtful runs.
+- Class: read in part, held. The share (0.9664) clears the bar, but the key-rebuild step is untried; a finished class needs no gap untried. Method stays read with known key (the A-D tables and the codes are the sibling's, Alphabet E is new).
 
 ## Contributor
 
