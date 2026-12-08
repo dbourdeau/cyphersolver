@@ -121,3 +121,9 @@ The distinct 4 July dispatch (#5519) brings the third batch to 16 and the larger
 - #5667–5703 complete the fourth publication batch with 37 scan-backed Figaro notices. All 300 goal entries passed solve-page verification.
 
 - Publication adjustment before merge: held Bérami (#5697) after a credible cross-year partial reading. Promoted the separately vetted Sperling dispatch of 22 June 1678 (#5704) to keep the batch at exactly 100.
+
+- #5705–5787 prepare 83 entries for the following batch: 46 exact Figaro facsimiles, 35 original 1916 FAPECFT telegrams, and two signed Fabian von Fersen dispatches. Each passed catalogue validation and solve-page rendering.
+
+- #5788–5804 complete the fifth batch with 17 exact Figaro facsimiles from 1879 and 1883. All 400 scan-backed goal entries rendered. The early 1889 review also identified notices explicitly discussing how their correspondent should use the numbered signals. They remain in research for comparison rather than as isolated targets.
+
+- Held #5792 and #5802 after exact cross-year Díaz-series matches. #5805 and #5806 fill the fifth release to 100. #5807–5812 are verified for the following batch.
