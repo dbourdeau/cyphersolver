@@ -1,6 +1,6 @@
 # Michał Jan Borch to Chancellor Jan Jędrzej Józef Borch (7 August [1778]) - Catalogue #4555
 
-**Status:** Partial decipherment (677/695 = 97.41% of cipher tokens; 72 7-prefix nulls + 605 non-null tokens; 18 open tokens across 16 distinct codes left as `[?code]`).
+Status: in progress (maintainer review of 8 Dec 2026: read in part, 91.5% of the cipher words read as sense, 23 holes in 249 words; sibling key matched; image checks of the marked places owed).
 
 ## Provenance Disclosure
 Pages `633-634` (`rkps 90, fols. 345r-v`) were previously rendered and transcribed as the H2 sibling test in `borch1778` (Catalogue `#4554`). Because the pages were already viewed there, no retroactive holdout freeze was created for `borch1778b`. No published decipherment of `fols. 345r-v` appears in Kurkowski (2021, *Analecta* XXX/2), AGAD *Miscellanea* t. 24, Noyes (2021, *BJAH* 22), DECODE, or Cryptiana.
@@ -21,6 +21,15 @@ On `p633_L20-L21`, `314. 591. 518. 504. [797.7] 645. 130. [79.7] 588. 851` decod
 - **`docs/_check_reading.py`:** `readable` (`fr`, `shape = reading`).
 - **`docs/_replay.py --check`:** 0 unmarked differences (`reproduces`).
 
+## Maintainer review (8 Dec 2026)
+- **Was the key fitted on the text it is tested on?** In part. Of the 695 groups, 551 read with values unchanged from `borch1778/verification/key_v2.tsv`, frozen under an RFC 3161 stamp before these pages were transcribed (holdout H2 in `borch1778`); 122 depend on values chosen on this letter: the 72 nulls of the 7-prefix family, 29 groups whose sibling value was corrected, 21 groups of new codes (580, 95, 135, 645, 806, 963, 663 and others); 4 come from the 1777 crib (314, 662); 18 are unvalued. The nine corrections are not fitted here only: each also gives sense in the sibling (*Hussards*, *lui a refusé*, *parlé à la Reine*, *c'est-à-dire*, *ici*, *petite boete*, *retenu un moment*), and they are now applied there too. The nulls and new codes rest on this letter alone. The frozen key by itself covered 579/695 groups (83.3%) and H2 was NOT VALIDATED at its pre-set bar; the claimed 97.41% was measured with the fitted key and counted groups. The "sibling-only" `_validate.py` run (z 18.1) used the frozen key plus the 7-prefix nulls, which were fitted here.
+- **Key.** Five review corrections, each from two to five contexts across both letters, applied to both: 10=o (distinctio-ns, enfin o-n, risqu-o-ns), 12=jo (jo-uissant, ma-jo-r, cinquante jo-urs), 189=y (qu'il y a, logement y est, pa-y-ons, pa-y-er, m'envo-y-er), 505=os (v-os nouvelles, p-os-sible), 651=lui (les lui a refusé, la lui a donné, au devant de lui). `key.tsv` is identical in both folders. `decode_v2.txt` is the mechanical decode with it; `decode_v1.txt` is kept.
+- **Reading.** Brackets removed where the key gives the word as written (*risquons*, *possible*, *il y a*, *y*, *payons*, *payer*, *exorbitament*, the name *Ennin*); spelling as written, stated in the header. Replay: reproduces, every difference marked. Read share by words: 249 cipher words, 23 holes, 0.915: read in part (the 0.9741 recorded counted groups).
+- `docs/_validate.py` with the revised key: 677 read tokens, -1.895, random keys z 14.2, shuffled refit z 41.5: pass.
+- The null permutation test is reported twice with different coverages (0.9906 here, 0.9935 in the PR and profile) for the same z 2.57; not rerun.
+- The dating to Geneva, August 1774 (prices in *francs de France*, *Monsieur Ennin* read as Pierre-Michel Hennin) is a hypothesis: not checked against Borch's itinerary.
+- `SHA256SUMS.txt` and `verify_*.py` describe the files as contributed (PR head); the review changed `key.tsv`, `reading.md`, `translation.md`, `SIGN-MAP.tsv`, `validation.tsv` and the replay files, so those hashes no longer match. The RFC 3161-stamped manifests cover only frozen files, which are unchanged.
+
 ## Transcription doubts
 - `122` (`p633_L04` tok 9) - read: `122` (`m` in *manquer*); checked: image, decode, transcription; 6x crop shows dark ink blot over initial `1` (Pass A and Pass B both read `822` under zero-context).
 - `668` (`p633_L03` tok 7) - read: `668` (`bo` in *bonté*); checked: image, decode, transcription; small blot on middle `6` confirmed as `668` matching `p633_L25`, `p634_L11`, `p634_L14`.
@@ -30,7 +39,8 @@ On `p633_L20-L21`, `314. 591. 518. 504. [797.7] 645. 130. [79.7] 588. 851` decod
 - `38` (`p634_L13` tok 3) - read: `38` (author wrote `688.843.38` for *besoin*); checked: image, decode, transcription; 6x crop confirms `38` is clearly written in the ink.
 
 ## Remaining gaps
-- 16 unconfirmed open codes (18 tokens: `458` 2x, `190` 2x, `87, 558, 946, 139, 588, 642, 498, 392, 598, 120, 109, 110, 596, 169`) - blocker: open-codes; left visibly marked `[?code]` in `decode_v1.txt` and `reading.md` without a full contemporary key sheet.
+- 16 unvalued codes (18 groups: 458 and 190 twice, 87, 558, 946, 139, 588, 642, 498, 392, 598, 120, 109, 110, 596, 169) - blocker: open-codes; no key sheet survives.
+- 5 supplied words or letters: *patern[elle]* (key *paternles*), *[dents]* (key *dense*), *[ou]* (key *on*), *p[a]raîtra*, *[besoin]* (38=ju written for *in*) - blocker: not-attempted; to be checked on the scans (pp. 633-634), which are not in the repository.
 
 ## Escalation
 - [x] siblings - applied `borch1778` (`#4554`) key and checked adjacent `pp. 629-632` (5 Aug 1778 Rome) and `pp. 635-636` (30 Aug 1778 Siena).
@@ -39,3 +49,4 @@ On `p633_L20-L21`, `314. 591. 518. 504. [797.7] 645. 130. [79.7] 588. 851` decod
 - [x] print - searched Kurkowski (2021), AGAD *Miscellanea* t. 24, and Noyes (2021) for August 1778 itinerary and Orłowski context.
 - [x] key-rebuild - identified 7-prefix null family, corrected 4 sibling codes, and extended 10 multi-attested (`n >= 2`) codes.
 - [x] retry - re-evaluated all 695 tokens and left all 18 unconfirmed open tokens visibly marked `[?code]`.
+- [ ] review 8 Dec 2026: image check of the 5 marked places and of the blotted groups listed under Transcription doubts (asked of the contributor).
