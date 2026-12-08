@@ -38,10 +38,34 @@ alignment table. Decode of the 88 bare lines (787 small groups) in `contributor_
   of both sides in our crude comparison; that is lower than his 0.70-0.74 because ours does not align by block. Not a refutation,
   and not a confirmation of his figures.
 - Not checked: his sv17 figures and null runs, his page-level alignment, his transcription beyond the one line, his claims that
-  the decode fills worn passages of the gloss (010_R, 012_L) and that the +37 stride "predates and explains" the stride of
-  Lilliecrona's 1657 cipher (a candidate deposit in `research/kvant_zenodo_2026-12-05/lilliecrona1657/`, not compared).
+  the decode fills worn passages of the gloss (010_R, 012_L). (His Lilliecrona comparison was checked in round 26, below.)
 - Not searched here: DECODE, Tomokiyo, Lasry and the Swedish editions. The leads record suggests DECODE R4160 / R4172 (Chifferklaver,
   1648) as a possible key source, untested.
+
+## Round 26 (8 Dec 2026): his comment of 7 Dec on issue #1375
+
+**Same table in 1648 and 1657 (checked, `replay/compare_lilliecrona.py`, output `.out`).** His 1648 table (built from the 1648
+gloss) against his blind 1657 Lilliecrona key (`research/kvant_zenodo_2026-12-05/lilliecrona1657/resultat.json`, posted 5 Dec,
+before the 1648 work), letters folded w=v=u, i=j: 67 of 80 shared codes 4-108 agree, 65 of 69 with frequency 5 or more (his
+figures exactly; 64 of 69 for his blind 1648 run). 1,000 random relabellings of the 1657 values over the same codes give at most
+11. The four frequent differences are 63, 64, 87 and 104 (1648 c, i, k, ä; 1657 s, k, t, n). The 1657 key applied unchanged to
+the glossed lines of 1648 gives letter ratios of 0.46-0.60 per page against 0.48-0.60 for the 1648 table (our crude measure, no
+block alignment; his aligned figures are 0.73 and 0.71). So the chancery used one letter table in 1648 and 1657; we state it
+that way, not as the 1648 stride "explaining" the 1657 one. Both keys are his; neither 1657 transcription nor key has been
+compared with the images here.
+
+**Readings and counts (his, not adopted).** He sends a word-divided reading and translation of the whole letter of 4 Nov 1648
+(00032R: 64 words, 46 sure, 16 probable, 2 holes by his count) and of four passages of the letter of 13 Oct (about 340 words,
+about 255 sure). Two problems before a count can stand:
+- Most words of 00032R are in the volume's own gloss (`D/032_R.tsv`, CT lines: "der Jagh hadhe den ringeste ordre", "Polniske
+  Ständerne önskes och åstundes", "Twänkar dem på alla sijdor j Tysklandh" ...). By the 19 Nov rule those words are read from
+  the plain text beside them, whatever the table gives; some of his holes and probables ([4093], "?twänkar", the nomenclator
+  words) are written in the gloss.
+- The bare segments, which only the table reads, partly decode to Swedish that continues the glossed words (parter-/terne,
+  Mediat-/orerne, öfverdragit) and partly to none (`ilkan`, `amuan`, `asatt`, `stt`, `bågestä`; his `avkodning_otolkade.txt`).
+  His running Swedish text smooths these over.
+What is needed is a reading file per letter in which each word is tied to its groups and to its source (gloss or table), so
+the count can be made by the rule.
 
 ## What stays open
 
@@ -50,6 +74,7 @@ are not cut into words and nothing is counted. No word is claimed as sure, so th
 
 ## Remaining gaps
 
+- A word-by-word reading of both letters tying each word to its groups and to its source (gloss or table); several bare segments of 00032R decode to no Swedish - blocker: not-attempted
 - The 787 bare small groups: decoded as letter strings, not cut into words - blocker: no-key-material (needs a reader's word division and a count by the 19 Nov rule; the table itself is partial)
 - The nomenclator groups above 115 (62 in the transcription): values by context only for many - blocker: open-codes
 - The rest of volume I/5/17 (72 images; images 36 and 39 look like the same kind of page) - blocker: not-attempted
@@ -62,6 +87,7 @@ are not cut into words and nothing is counted. No word is claimed as sure, so th
 - [x] clear pages: the interlinear gloss is the plaintext used (1,377 of 2,188 tokens).
 - [ ] known keys: DECODE R4160 / R4172 (Chifferklaver, 1648) from the leads record, not opened; no Riksarkivet key volume checked.
 - [ ] print: no edition of these letters searched beyond the repository.
+- [x] sibling key: his blind 1657 Lilliecrona key agrees with the 1648 table on 65 of 69 frequent codes (round 26).
 - [ ] retry: word division and count of the bare lines by a reader, then a fresh held-out decode of a later page of the volume.
 
 ## Credits
