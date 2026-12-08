@@ -39,7 +39,7 @@ Writing from Stockholm in March 1632 (during Gustav II Adolf's German campaign),
 
 ## Remaining gaps
 
-- `43.93.33.2090` (Run 4, `198R` l. 11): blocker `open-codes`. Code `2090` is unglossed in `R0000783`; the parallel 14 March letter (`196R`) writes *Dünkirkarna* in clear Swedish, and `2090` sits in the `K` range just before `2106` (*König in Dänemark*, e.g. German *Kirchen* in *Dü-kirchen* or a `K`-word), so it stays a hole (`[2090]`) until attested in a key sheet or gloss.
+- `43.93.33.2090` (Run 4, `198R` l. 11): blocker `open-codes`. Code `2090` is unglossed in `R0000783`; the parallel 14 March letter (`196R`) writes *Dünkirkarna* in clear Swedish, and `2090` sits in the `K` range just before `2106` (*König in Dänemark*, e.g. German *Kirchen* in *Dü-kirchen* or a `K`-word), so it stays a hole (`[2090]`) until attested in a key sheet or gloss. Superseded in review (see Escalation, key-rebuild): the German alphabetical order puts 2090 between 1420 (Freundschaft) and 2106 (König), so it is not *Dünkirchen*. Spelling: the contributor writes *Dünkirkarna*; the 14 March copy reads *Dynkirkarne* on the image (196R).
 - `3388` (Run 1b, `197R` l. 11): blocker `open-codes`. Literally decodes to *tractera* (German *tractiren*, as glossed on `195R`), a scribal code-lookup error for `1103` (*ett*) before `3328.D.C.XXVI` (`1626`); counted as a hole.
 
 ## Escalation
