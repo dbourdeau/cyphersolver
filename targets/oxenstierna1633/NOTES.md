@@ -12,7 +12,7 @@ letters were kept together here because they are one file; as shown below (25 No
 one 1633 cipher, while R4341 (1/11 Feb 1635) uses a separate 1635 nomenclator; it has its own folder since 3 Dec 2026,
 [`targets/salvius1635/`](../salvius1635/NOTES.md).
 
-Work date: 2026-09-21 (survey); 2026-11-14 (Riksarkivet catalogue check, Brice Dudout); 2026-11-25 (R4338/R4340 gloss transcription, full scanned-page transcription and mechanical decode of R4339, printed-edition search, R4341 comparison, Prabal Gupta); 2026-12-06 (R4340 f. 32r and f. 33r checked for glosses, alphabetical bounds, Brandon Murphy - zoomequipd); 2026-12-08 (AOSB II:14 and DECODE R4126 identified, Craig Vander Galien, issue #1469; checked in the maintainer review). Catalogue item 207 (class A), still open (`not read`).
+Work date: 2026-09-21 (survey); 2026-11-14 (Riksarkivet catalogue check, Brice Dudout); 2026-11-25 (R4338/R4340 gloss transcription, full scanned-page transcription and mechanical decode of R4339, printed-edition search, R4341 comparison, Prabal Gupta); 2026-12-06 (R4340 f. 32r and f. 33r checked for glosses, alphabetical bounds, Brandon Murphy - zoomequipd); 2026-12-08 (AOSB II:14 and DECODE R4126 identified, Craig Vander Galien, issue #1469; checked in the maintainer review). 2026-12-08 (R4338 and R4340 transcribed, decoded from their glosses, read and translated; maintainer passes). Formerly catalogue item 207 (class A), then entry 1614 (R4338-R4341); read, so R4338-R4340 were removed from entry 1614 on 8 Dec 2026 and the entry narrowed to R4341 (`targets/salvius1635/`), with a line in CATALOGUE.md "Read or resolved here, and removed".
 
 ## The documents
 

@@ -13,7 +13,7 @@ to day. Should the *enemy* now win a *victory* *in* *Silesia*, *all* these *mind
 
 For Hamburg things go quite badly. There is such mockery and [?wretched] talk about it on the Exchange that I cannot
 complain of it enough. The colonels come away from there mostly disgusted, and say that *Duke* *Georg* *is* a *child*:
-he does neither good nor much harm. The *Archbishop* *of* *Bremen* told me in my ear that *Kniphausen* has never in his
+he does neither good nor much harm. The *Archbishop* *of* *Bremen* told me in my ear that *Knyphausen* has never in his
 life had *courage*, *and* he greatly disgusts *all* the *officers* *with* *his* rough *command*. It would therefore
 [?be held] good that Your Excellency *cashier* the *Duke* altogether, appoint the *Field Marshal* as assessor in the
 council once formed, and put the *army* under the *Landgrave*. This I suggest out of the loyalty I owe.
