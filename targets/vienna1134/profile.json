@@ -1,251 +1,262 @@
 {
- "schema_version": 1,
- "target": "vienna1134",
- "title": "Villers-la-Ville Gospel lectionary in an invented alphabet, with French and Latin medical charms (ÖNB Cod. 1134), 12th-13th c.",
- "documents": [
-  {
-   "id": "lectionary",
-   "shelfmark": "ÖNB Cod. 1134, ff. 1r-85r (canvases 7-179)",
-   "date": "12th c.",
-   "year": 1150,
-   "country": "Low Countries",
-   "places": {
-    "from": "Villers-la-Ville",
-    "to": "Villers-la-Ville"
-   },
-   "language": "Latin",
-   "pages": "unknown",
-   "cleartext_in_document": "none",
-   "plaintext": {
-    "location": [
-     "printed edition"
+  "schema_version": 1,
+  "target": "vienna1134",
+  "title": "Villers-la-Ville Gospel lectionary in an invented alphabet, with French and Latin medical charms (ÖNB Cod. 1134), 12th-13th c.",
+  "documents": [
+    {
+      "id": "lectionary",
+      "shelfmark": "ÖNB Cod. 1134, ff. 1r-85r (canvases 7-179)",
+      "date": "12th c.",
+      "year": 1150,
+      "country": "Low Countries",
+      "places": {
+        "from": "Villers-la-Ville",
+        "to": "Villers-la-Ville"
+      },
+      "language": "Latin",
+      "pages": "unknown",
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "The text is the Vulgate Gospel pericopes (Easter, Mark 16:1-7, to the Assumption, Luke 10:38-42), identified by Ludolf (17th c.), Kollar (18th c., unpublished Adversaria) and Denis 1795, who prints the incipit and explicit."
+      },
+      "length": {
+        "tokens": "unknown",
+        "unit": "letters",
+        "measured": false
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "ÖNB IIIF v3 (DTL_8053086), 3196 px wide, blue channel, autocontrast, 2x crops",
+        "image_quality": "good",
+        "notes": "Only the opening page (canvas 7) is transcribed, to fix the alphabet; the rest of the lectionary is Vulgate text and is not transcribed."
+      }
+    },
+    {
+      "id": "charms",
+      "shelfmark": "ÖNB Cod. 1134, ff. 85r-89v (canvases 179-188)",
+      "date": "13th c.?",
+      "year": "unknown",
+      "country": "Low Countries",
+      "places": {
+        "from": "Villers-la-Ville",
+        "to": "Villers-la-Ville"
+      },
+      "language": "Old French and Latin",
+      "pages": "unknown",
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Denis 1795 prints only a gapped incipit of the charms ('Totes fevres garir -- -- a premieres de ...'); no edition found (searched 8 Dec 2026)."
+      },
+      "length": {
+        "tokens": "unknown",
+        "unit": "letters",
+        "measured": false
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "ÖNB IIIF v3 (DTL_8053086), 3196 px wide, blue channel, autocontrast, 2x crops",
+        "image_quality": "fair",
+        "notes": "Second hand, smaller letters, brown ink; letters about 25-35 px high at full size."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
     ],
-    "source": "The text is the Vulgate Gospel pericopes (Easter, Mark 16:1-7, to the Assumption, Luke 10:38-42), identified by Ludolf (17th c.), Kollar (18th c., unpublished Adversaria) and Denis 1795, who prints the incipit and explicit."
-   },
-   "length": {
-    "tokens": "unknown",
-    "unit": "letters",
-    "measured": false
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "ÖNB IIIF v3 (DTL_8053086), 3196 px wide, blue channel, autocontrast, 2x crops",
-    "image_quality": "good",
-    "notes": "Only the opening page (canvas 7) is transcribed, to fix the alphabet; the rest of the lectionary is Vulgate text and is not transcribed."
-   }
+    "summary": "Letter-for-letter substitution of Latin minuscule by invented stroke signs, i written as two dots, word division and ordinary Latin abbreviations kept.",
+    "symbol_kind": "symbols",
+    "distinct_symbols": "unknown",
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false,
+      "count": 0
+    },
+    "key_order": "random",
+    "word_division": "kept",
+    "doubled_letters": "unknown",
+    "sibling_key": "none used",
+    "notes": "Not a diplomatic cipher: a whole liturgical book in a private script. The second hand uses the same alphabet with some different letter shapes. Denis's plate gives two signs for the capitals A, C and T."
   },
-  {
-   "id": "charms",
-   "shelfmark": "ÖNB Cod. 1134, ff. 85r-89v (canvases 179-188)",
-   "date": "13th c.?",
-   "year": "unknown",
-   "country": "Low Countries",
-   "places": {
-    "from": "Villers-la-Ville",
-    "to": "Villers-la-Ville"
-   },
-   "language": "Old French and Latin",
-   "pages": "unknown",
-   "cleartext_in_document": "none",
-   "plaintext": {
-    "location": [
-     "none"
+  "conditions": {
+    "prior_solution": {
+      "exists": "partial",
+      "where": "Lectionary: alphabet recovered by Hiob Ludolf (17th c., key lost), Adam Franz Kollar (18th c., Adversaria, unpublished) and printed by Michael Denis, Codices theologici I/3 (1795) cols 3059-3064, with a plate of the letter forms; the Latin text is the Vulgate. Charms: only Denis's gapped incipit is in print.",
+      "found": "during attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "crib",
+      "published key"
     ],
-    "source": "Denis 1795 prints only a gapped incipit of the charms ('Totes fevres garir -- -- a premieres de ...'); no edition found (searched 8 Dec 2026)."
-   },
-   "length": {
-    "tokens": "unknown",
-    "unit": "letters",
-    "measured": false
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "ÖNB IIIF v3 (DTL_8053086), 3196 px wide, blue channel, autocontrast, 2x crops",
-    "image_quality": "fair",
-    "notes": "Second hand, smaller letters, brown ink; letters about 25-35 px high at full size."
-   }
+    "attack": "crib",
+    "human_role": "Project-level: set up Claude Code and the repository conventions; this target was started by another session from an OeNB catalogue sweep lead (catalogue 6116). No target-specific intervention recorded.",
+    "tools": [
+      "tools/fetch.py (IIIF)",
+      "tools/blk.py (blue-channel crops)",
+      "tools/seg2.py (line finder)"
+    ],
+    "models": [
+      "claude-sonnet-5-5"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-08",
+    "last_date": "2026-12-08"
+  },
+  "solution": [
+    {
+      "date": "2026-12-08",
+      "kind": "access",
+      "what": "Fetched canvases 1-10 and 178-192 from the ÖNB IIIF v3 manifest DTL_8053086 at 1600 px and 3196 px.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "crib",
+      "technique": [
+        "crib testing",
+        "contextual inference",
+        "manual reconstruction"
+      ],
+      "what": "Before any key was found: read the margin note 'cap. 16', the word pattern 'In illo tempore', the sentence break and the words 'ut', 'valde', 'mane', 'una' against Sunday pericopes; Luke 16:19 and Luke 6:36 failed; Mark 16:1 (Easter) fitted: 'Maria Magdalene et Maria Iacobi et Salome emerunt aromata ut venientes ungerent ihm (Ihesum). Et valde mane una sabbatorum veniunt ad monumentum'.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "literature search",
+      "what": "Subagent searched for prior art: found Denis 1795 (codex DCCCXLIV, cols 3059-3064) on manuscripta.at with the engraved key plate, and the history (Ludolf, Kollar); the BSB copy lacks the plate. No edition of the charms; Bischoff 1954 not reached.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "key from source",
+      "what": "Applied Denis's plate to the French hand on canvas 179: line 1 reads 'Totes fevres garir. a premieres', matching Denis's incipit; hand-specific forms noted (f Y-shaped, s long-s with bar, e reversed-d, g 9-shaped).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "transcription",
+      "what": "Subagent transcribed the charm hand on canvases 179-180 (85r lower block, 17 lines; 85v, 33 lines) with Denis's plate and hand-specific forms. 85r about 35% of words secure ('Totes fevres garir. a p(re)miers de', 'et de nostre dame et des sains', 'In nomine patris et f. et s. s.', 'vii pater et ave', 'vult garir doit', refrain 'et par le vertu de'); 85v about 10%.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "crib",
+      "technique": [
+        "crib testing",
+        "manual reconstruction"
+      ],
+      "what": "Subagent transcribed all 26 lines of canvas 7 (fol. 1r) against the Vulgate and built a verified alphabet table with crops (alphabet.md, alphabet_sheet.png): Mark 16:1-7 and lection 2 = Luke 24:13-16 (rubric 'Feria ii secundum Lucam'). Differences from Denis's plate: e, g, n, t, x; s has a medial and a final form; abbreviation marks are not enciphered.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "access",
+      "what": "Found that the ÖNB masters are 2067-2785 px wide (info.json); the earlier 3196-px fetches were upscales. Refetched canvases 7 and 179-188 at full/max.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "hypothesis",
+      "technique": [
+        "manual reconstruction",
+        "contextual inference"
+      ],
+      "what": "Subagent built a verified sign table for hand 2 from secure words on 85r and 88v (g2_table.md, 61 crops), with rules for a/e, d/e, l/t/s/f, n/u, r/et; retested 85v: L09 'ave. el nom del pere et del [fil]' supported, L28 'ne par nuit ne par jor' rejected.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "transcription",
+      "what": "Subagent read canvases 182-183 (86v, 87r) with the hand-2 table: Latin recipe text (curly R, i-dot numerals, 'ana', '9 vino' = cum vino x6), but about 96% of words unread. Signs legible at 3x; the failure is the reading method (shape and sense judged at once), not the scan.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "transcription",
+      "what": "Subagent second reading of 85v with the hand-2 table, lines deskewed: about 41% of words high or mid ('In n(omin)e p. et f. et s. s. Pater. Si dira: Ave. El nom del pere et del [fil]', refrain 'en l'onor del P. et del F.', 'nostre dame et tos sains et totes [saintes]', 'ne par noit ne'); four corrections to the table. 86r found to be in hand 1.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "transcription",
+      "what": "Subagent read 86r with the hand-1 alphabet: Latin recipes; L27-33 an electuary 'Rx reubarbari, anacardi, gariofili, cinamomi, piretri, cassia, carpobalsami, sagapini, galbani, ammoniaci, mirra, libani, agarici'; lines 1-26 about 6% read.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "crib",
+      "technique": [
+        "plaintext matching",
+        "automated search (unspecified)"
+      ],
+      "what": "Subagent scored every recipe in the Antidotarium Nicolai (van den Berg 1917 Latin), Sigerist 1923, Rose 1894 and Mesue 1513 against the 86r ingredient set, looking for a printed crib.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "solver",
+      "technique": [
+        "language-model scoring",
+        "beam/DP decoding"
+      ],
+      "what": "Shape-class transliteration of 86v-87r (classes l/t/s/f, e/d/o, a/r, n/u, r/et) decoded with the lang/ 'la' model, a word-frequency prior and a 163-word recipe lexicon (tools/classdecode.py).",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "transcription",
+      "what": "Independent passes by another session (files in readings/sweep_session/): 88v l.9-32 = Adam of St Victor, 'Salve mater salvatoris' (AH 54 no. 245), about 93% of letters checked against the text; 88r French recipes about 23% of letters; 89r divine-names list; 87v Latin recipes.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "crib",
+      "what": "89r l.5-22 identified as an excerpt of Isidore, Etymologiae VII.1-5 (names of God, of the Son, 'De spiritu sancto', 'De trinitate', orders of angels), in Isidore's order, Aquila replaced by 'Agla'; aligned letter by letter, about 85% of that block's words. 89r l.1 'Ramus florens' antiphon end confirmed against Denis 1795. 89v Gaude series ('Gaude mater pietatis ... Gaude virgo castitatis', 'Per merita tue pietatis me commendo') confirmed, no printed source found. Worked lines: 224 words, 132 confirmed, 39 mid, 53 unread; about 50 lines of 89r-89v not yet worked.",
+      "result": "partial",
+      "technique": [
+        "crib testing",
+        "plaintext matching",
+        "manual reconstruction"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "recovered",
+    "method": "read with known key",
+    "verification": [],
+    "credits": [
+      {
+        "who": "kollar",
+        "role": "key or decipherment used",
+        "note": "Alphabet rebuilt in the 18th c. (Adversaria), printed by Denis 1795.",
+        "source": "Denis, Codices theologici I/3 col. 3063 plate",
+        "published": true
+      },
+      {
+        "who": "denis_michael",
+        "role": "key or decipherment used",
+        "note": "Engraved key plate and identification of the lectionary and the charms' incipit.",
+        "source": "Denis, Codices theologici I/3 (1795) cols 3059-3064",
+        "published": true
+      }
+    ],
+    "method_basis": "Key: Denis's printed plate (from Kollar), corrected against the Vulgate on fol. 1r and against secure words in the charm hand; the Gospel identification (Mark 16:1) was made here from the ciphertext before the plate was found. Text: the lectionary is Vulgate (read in principle, fol. 1r checked); the charm and recipe section is read in part (about 35-40% of 85r-85v, under 10% of the recipe pages) and the target is in progress."
   }
- ],
- "system": {
-  "types": [
-   "monoalphabetic"
-  ],
-  "summary": "Letter-for-letter substitution of Latin minuscule by invented stroke signs, i written as two dots, word division and ordinary Latin abbreviations kept.",
-  "symbol_kind": "symbols",
-  "distinct_symbols": "unknown",
-  "diacritics": {
-   "used": false
-  },
-  "homophones": {
-   "used": true
-  },
-  "nomenclator": {
-   "present": false
-  },
-  "nulls": {
-   "present": false,
-   "count": 0
-  },
-  "key_order": "random",
-  "word_division": "kept",
-  "doubled_letters": "unknown",
-  "sibling_key": "none used",
-  "notes": "Not a diplomatic cipher: a whole liturgical book in a private script. The second hand uses the same alphabet with some different letter shapes. Denis's plate gives two signs for the capitals A, C and T."
- },
- "conditions": {
-  "prior_solution": {
-   "exists": "partial",
-   "where": "Lectionary: alphabet recovered by Hiob Ludolf (17th c., key lost), Adam Franz Kollar (18th c., Adversaria, unpublished) and printed by Michael Denis, Codices theologici I/3 (1795) cols 3059-3064, with a plate of the letter forms; the Latin text is the Vulgate. Charms: only Denis's gapped incipit is in print.",
-   "found": "during attempt",
-   "used": true
-  },
-  "inputs": [
-   "images",
-   "crib",
-   "published key"
-  ],
-  "attack": "crib",
-  "human_role": "Project-level: set up Claude Code and the repository conventions; this target was started by another session from an OeNB catalogue sweep lead (catalogue 6116). No target-specific intervention recorded.",
-  "tools": [
-   "tools/fetch.py (IIIF)",
-   "tools/blk.py (blue-channel crops)",
-   "tools/seg2.py (line finder)"
-  ],
-  "models": [
-   "claude-sonnet-5-5"
-  ],
-  "sessions": 1,
-  "first_date": "2026-12-08",
-  "last_date": "2026-12-08"
- },
- "solution": [
-  {
-   "date": "2026-12-08",
-   "kind": "access",
-   "what": "Fetched canvases 1-10 and 178-192 from the ÖNB IIIF v3 manifest DTL_8053086 at 1600 px and 3196 px.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-12-08",
-   "kind": "crib",
-   "technique": [
-    "crib testing",
-    "contextual inference",
-    "manual reconstruction"
-   ],
-   "what": "Before any key was found: read the margin note 'cap. 16', the word pattern 'In illo tempore', the sentence break and the words 'ut', 'valde', 'mane', 'una' against Sunday pericopes; Luke 16:19 and Luke 6:36 failed; Mark 16:1 (Easter) fitted: 'Maria Magdalene et Maria Iacobi et Salome emerunt aromata ut venientes ungerent ihm (Ihesum). Et valde mane una sabbatorum veniunt ad monumentum'.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-12-08",
-   "kind": "literature search",
-   "what": "Subagent searched for prior art: found Denis 1795 (codex DCCCXLIV, cols 3059-3064) on manuscripta.at with the engraved key plate, and the history (Ludolf, Kollar); the BSB copy lacks the plate. No edition of the charms; Bischoff 1954 not reached.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-12-08",
-   "kind": "key from source",
-   "what": "Applied Denis's plate to the French hand on canvas 179: line 1 reads 'Totes fevres garir. a premieres', matching Denis's incipit; hand-specific forms noted (f Y-shaped, s long-s with bar, e reversed-d, g 9-shaped).",
-   "result": "worked"
-  },
-  {
-   "date": "2026-12-08",
-   "kind": "transcription",
-   "what": "Subagent transcribed the charm hand on canvases 179-180 (85r lower block, 17 lines; 85v, 33 lines) with Denis's plate and hand-specific forms. 85r about 35% of words secure ('Totes fevres garir. a p(re)miers de', 'et de nostre dame et des sains', 'In nomine patris et f. et s. s.', 'vii pater et ave', 'vult garir doit', refrain 'et par le vertu de'); 85v about 10%.",
-   "result": "partial"
-  },
-  {
-   "date": "2026-12-08",
-   "kind": "crib",
-   "technique": [
-    "crib testing",
-    "manual reconstruction"
-   ],
-   "what": "Subagent transcribed all 26 lines of canvas 7 (fol. 1r) against the Vulgate and built a verified alphabet table with crops (alphabet.md, alphabet_sheet.png): Mark 16:1-7 and lection 2 = Luke 24:13-16 (rubric 'Feria ii secundum Lucam'). Differences from Denis's plate: e, g, n, t, x; s has a medial and a final form; abbreviation marks are not enciphered.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-12-08",
-   "kind": "access",
-   "what": "Found that the ÖNB masters are 2067-2785 px wide (info.json); the earlier 3196-px fetches were upscales. Refetched canvases 7 and 179-188 at full/max.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-12-08",
-   "kind": "hypothesis",
-   "technique": [
-    "manual reconstruction",
-    "contextual inference"
-   ],
-   "what": "Subagent built a verified sign table for hand 2 from secure words on 85r and 88v (g2_table.md, 61 crops), with rules for a/e, d/e, l/t/s/f, n/u, r/et; retested 85v: L09 'ave. el nom del pere et del [fil]' supported, L28 'ne par nuit ne par jor' rejected.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-12-08",
-   "kind": "transcription",
-   "what": "Subagent read canvases 182-183 (86v, 87r) with the hand-2 table: Latin recipe text (curly R, i-dot numerals, 'ana', '9 vino' = cum vino x6), but about 96% of words unread. Signs legible at 3x; the failure is the reading method (shape and sense judged at once), not the scan.",
-   "result": "failed"
-  },
-  {
-   "date": "2026-12-08",
-   "kind": "transcription",
-   "what": "Subagent second reading of 85v with the hand-2 table, lines deskewed: about 41% of words high or mid ('In n(omin)e p. et f. et s. s. Pater. Si dira: Ave. El nom del pere et del [fil]', refrain 'en l'onor del P. et del F.', 'nostre dame et tos sains et totes [saintes]', 'ne par noit ne'); four corrections to the table. 86r found to be in hand 1.",
-   "result": "partial"
-  },
-  {
-   "date": "2026-12-08",
-   "kind": "transcription",
-   "what": "Subagent read 86r with the hand-1 alphabet: Latin recipes; L27-33 an electuary 'Rx reubarbari, anacardi, gariofili, cinamomi, piretri, cassia, carpobalsami, sagapini, galbani, ammoniaci, mirra, libani, agarici'; lines 1-26 about 6% read.",
-   "result": "partial"
-  },
-  {
-   "date": "2026-12-08",
-   "kind": "crib",
-   "technique": [
-    "plaintext matching",
-    "automated search (unspecified)"
-   ],
-   "what": "Subagent scored every recipe in the Antidotarium Nicolai (van den Berg 1917 Latin), Sigerist 1923, Rose 1894 and Mesue 1513 against the 86r ingredient set, looking for a printed crib.",
-   "result": "failed"
-  },
-  {
-   "date": "2026-12-08",
-   "kind": "solver",
-   "technique": [
-    "language-model scoring",
-    "beam/DP decoding"
-   ],
-   "what": "Shape-class transliteration of 86v-87r (classes l/t/s/f, e/d/o, a/r, n/u, r/et) decoded with the lang/ 'la' model, a word-frequency prior and a 163-word recipe lexicon (tools/classdecode.py).",
-   "result": "failed"
-  },
-  {
-   "date": "2026-12-08",
-   "kind": "transcription",
-   "what": "Independent passes by another session (files in readings/sweep_session/): 88v l.9-32 = Adam of St Victor, 'Salve mater salvatoris' (AH 54 no. 245), about 93% of letters checked against the text; 88r French recipes about 23% of letters; 89r divine-names list; 87v Latin recipes.",
-   "result": "partial"
-  }
- ],
- "outcome": {
-  "class": "not read",
-  "key": "recovered",
-  "method": "read with known key",
-  "verification": [],
-  "credits": [
-   {
-    "who": "kollar",
-    "role": "key or decipherment used",
-    "note": "Alphabet rebuilt in the 18th c. (Adversaria), printed by Denis 1795.",
-    "source": "Denis, Codices theologici I/3 col. 3063 plate",
-    "published": true
-   },
-   {
-    "who": "denis_michael",
-    "role": "key or decipherment used",
-    "note": "Engraved key plate and identification of the lectionary and the charms' incipit.",
-    "source": "Denis, Codices theologici I/3 (1795) cols 3059-3064",
-    "published": true
-   }
-  ],
-  "method_basis": "Key: Denis's printed plate (from Kollar), corrected against the Vulgate on fol. 1r and against secure words in the charm hand; the Gospel identification (Mark 16:1) was made here from the ciphertext before the plate was found. Text: the lectionary is Vulgate (read in principle, fol. 1r checked); the charm and recipe section is read in part (about 35-40% of 85r-85v, under 10% of the recipe pages) and the target is in progress."
- }
 }
