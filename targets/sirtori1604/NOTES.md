@@ -1,6 +1,6 @@
 # Sirtori cipher, BNE Mss/994 ff. 83-90 (catalogue 358, Cryptoole ITXXXX-1)
 
-Status: in progress. Attempted 28 Oct 2026 (claude-opus-5-5): system narrowed, nothing read. Waiting on the
+Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked). Attempted 28 Oct 2026 (claude-opus-5-5): system narrowed, nothing read. Waiting on the
 high-resolution BNE scans Brice Dudout has ordered; the BDH copy is behind a browser check this session could not pass.
 
 ## The document

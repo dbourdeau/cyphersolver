@@ -1,6 +1,6 @@
 # Wilkinson ('Agent 13') ↔ Spanish governors of Louisiana, c. 1789-1806 (catalogue 761)
 
-Status: in progress
+Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked)
 Outcome so far: attempted, open: dictionaries unidentified, decoder 58.6% on the held-out excerpt; blocked on the LoC/AGI scans of leg. 2374.
 
 ## Document
