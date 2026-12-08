@@ -150,7 +150,8 @@ the author's preliminary ones and are to be replaced by the maintainer's.
 
 ## Escalation
 
-- [x] siblings: Zotenberg no. 1294 (Supplément 153) is described as the same hand and signs; not opened.
+- [x] siblings: Zotenberg no. 1294 (Supplément 153) is described as the same hand and signs; opened on 8 Dec 2026, two pages
+  tested (section below).
 - [n/a] clear-pages: no clear copy of either text is known; 881 pp. 1-32 are in clear but are a different work.
 - [x] known-keys: none exists in print or online as far as searched; Zotenberg (1866) gives incipits only.
 - [ ] print: Vajda, Sirat, Secret (Postel's circle), the Ktiv catalogue and the page image of Zotenberg are not
@@ -158,3 +159,39 @@ the author's preliminary ones and are to be replaced by the maintainer's.
 - [x] key-rebuild: table built from 882 p. 1 and checked on 881 p. 33; no re-fit from a second page yet.
 - [ ] retry: transcribe more pages of both volumes (Gallica views f7 onward of 882, f39 onward of 881) and test the
   frozen key on a page not used for the fit.
+
+## Hébreu 1294: the same alphabet, two pre-registered tests (8 Dec 2026)
+
+Zotenberg (1866, no. 1294) describes a third manuscript in the same hand: 1° "Guilelmi Postelli opera, ex
+Bibliotheca Gesneri", a list of Postel's works in Latin "en caractères cryptographiques". The sign text runs from
+p. 3 to about p. 29 (Gallica btv1b105468151); from p. 30 the volume is in clear Latin. The table of `key.tsv` was
+applied to it **unchanged**, on two pages transcribed blind (the transcriber had the sign shapes under neutral codes,
+not the values) and frozen before decoding. Neither test validates the table by its own bar:
+
+| test | page | measure | controls | verdict by the bar |
+|---|---|---|---|---|
+| PREREG-1294 | p. 7 (f12), 776 px image | 0.1458 of 48 words are in a closed list of 46 Latin function words | best of 200 permuted tables 0.1458, mean 0.0100 | **failed** (bar: 0.20 and best control + 0.10) |
+| PREREG-1294b | p. 9 (f14), 1500 px image | 0.3333 of 33 words of four signs or more end in one of 13 Latin endings | 95th percentile of 1000 permuted tables 0.1212, mean 0.0396, max 0.3636 | **indeterminate** (bar: 0.35 and 95th percentile + 0.15) |
+
+Timestamps (RFC 3161, DigiCert, GMT, 8 Dec 2026): PREREG-1294 05:18:57, transcription frozen 05:26:27; PREREG-1294b
+05:31:01, transcription frozen 05:40:10. One measurement each; the bars were not moved. Files, in French, in
+`h1294_validation/` (pre-registrations, hashes, timestamp requests and replies, scripts, results, the frozen
+transcriptions under neutral codes and the code table).
+
+What the tests do and do not show:
+- the first bar was badly designed: a list of short function words can be matched by a permuted table that happens to
+  send a frequent two-sign group to "in" or "et", and a page of book titles has few function words;
+- the second bar is missed by one word: endings in -e for -ae ("doctrine aristotelice"), abbreviations ("pleraq"),
+  words cut at line ends and words run together by the transcriber are Latin words the list of endings does not count;
+- the unedited decoding of p. 9 (`decryption_1294_p009.txt`) is nevertheless continuous Latin: "... iuaeorum clau
+  sorum seu ?? tri buum israel sub tur carum et istaelitarm potiam redactarum his toria", "... pleraq doctrine
+  aristotelice ... placi ta suntcontra sensum". These are titles of works of Postel, as Zotenberg says;
+- p. 7 reads only after one change made after the failed test (one sign read r instead of l, on a low-resolution
+  image); it is given as such in `reading_1294_p007.md`.
+
+So Hébreu 1294 is written in the alphabet of 881 and 882, which Zotenberg had already stated; the table is **not**
+validated on it in the sense of the pre-registrations. Candidate signs seen on these pages, **not added to
+`key.tsv`**: an open c with an inner bar, probably *ch* (Noachi, Hanochi, Brachmanum); a tall S with a closed upper
+loop for *l* (probably the sign Y); a large barred sign where *per* is expected; a short vertical stroke not resolved.
+The first transcriber opened once a contact sheet of thumbnails of other pages of the volume, outside its
+instructions; it reports no use of it.
