@@ -1,6 +1,6 @@
 # Second 500-cipher sweep
 
-The baseline is the published catalogue at commit 29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3 with 2,894 entries. This sweep has promoted 462 distinct open targets, with 38 remaining. Thirteen have visible online ciphertext and 449 are identified in archive finding aids and require scans. Exact IDs and witness evidence are recorded in the corresponding sweep folders and in the intake register.
+The baseline is the published catalogue at commit 29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3 with 2,894 entries. This sweep has promoted 482 distinct open targets, with 18 remaining. Thirteen have visible online ciphertext and 469 are identified in archive finding aids and require scans. Exact IDs and witness evidence are recorded in the corresponding sweep folders and in the intake register.
 
 - #4798-4803 cover four separately dated Alice Kenyon items, a royal French letter, and an original coded Tanganyika telegram. [Discovery evidence](../sweep_2026-12-08_next500_discovery/README.md)
 - #4804-4815 are twelve individually identified Mexican cipher telegrams. Existing #1459 was limited to its already cited exact file, 0209/009. The edit does not add a target. [AGN evidence](../sweep_2026-12-08_next500_agn_dgips/README.md)
@@ -121,3 +121,10 @@ Added 108 archive targets (#5099-5206) across four collections. Mexico's nationa
 Added nine numbered Czechoslovak diplomatic cipher telegrams (#5207-5215), 23 Mexican archival groups (#5216-5238) and 21 individually numbered Clam-Gallas cipher letters (#5239-5259). The Opava exhibit's 1904 cipher telegram matched an existing entry. Its reviewed image was deleted. A selective Czech edition covering 1921 and possible Mexican clear witnesses led to additional holds. The audit verified all 462 new entries and all 462 solve-page titles and canonical links.
 
 [Czechoslovak inventory checks](../sweep_2026-12-08_next500_czech_telegrams/README.md) · [Mexican inventory checks](../sweep_2026-12-08_next500_agn_dgips11/README.md) · [Clam-Gallas Tattenbach checks](../sweep_2026-12-08_next500_gallas_followup_3/README.md)
+
+
+## Checkpoint 482
+
+Added 20 distinct Flores Magón archive targets (#5260-5279). Exact folio ranges are disjoint from the earlier Flores Magón batch. Several same-date or adjacent wires were grouped as distribution packets. Four records with nearby clear counterparts were excluded. The audit verified all 482 new entries and all 482 solve-page titles and canonical links.
+
+[Second Flores Magón evidence batch](../sweep_2026-12-08_next500_sre_magon_followup/README.md)
