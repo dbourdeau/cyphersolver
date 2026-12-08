@@ -6259,6 +6259,15 @@
    "note": "About 45 signs, one to five per letter; word signs SS/SB = che, lambda/A = con, < = como; about a dozen nulls. Recovered by CTTS from R5518 alone; an independent key by prabal-rje (PR #825) agrees."
   },
   {
+   "id": "k-danzay-1557",
+   "label": "Danzay's 1557 symbol cipher (Tomokiyo's reconstruction, extended by Craig Vander Galien)",
+   "kind": "scholar's key",
+   "by": "Satoshi Tomokiyo; Craig Vander Galien",
+   "year": 1557,
+   "found": 2026,
+   "note": "Reconstructed by Tomokiyo from the three deciphered Danzay letters of January 1557 in BnF fr. 20140 (Cryptiana, 2026); 22 further signs and fillers valued from the same letters' marginal decipherments by Craig Vander Galien (issue #1475, 8 Dec 2026)."
+  },
+  {
    "id": "k-rauchhaupt1580",
    "label": "Pigpen 8x3 alphabetical grid of the Dresden leaf Loc. 8485/4 fol. 61r (minimumnz)",
    "kind": "rebuilt here",
@@ -10365,6 +10374,12 @@
    "note": "recovered from R5518 and applied out of sample to R5502-R5506, R5514, R5515, R5517"
   },
   {
+   "key": "k-danzay-1557",
+   "target": "danzay1557",
+   "how": "adapted",
+   "note": "Tomokiyo's table extended from the sister letters' marginal decipherments; 125 of 129 cipher words of ff. 35r-36r"
+  },
+  {
    "key": "k-rauchhaupt1580",
    "target": "rauchhaupt1580",
    "how": "rebuilt from",
@@ -12201,6 +12216,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-brandolini1453"
+  },
+  {
+   "source": "s-tomokiyo",
+   "key": "k-danzay-1557"
   },
   {
    "source": "s-cyphersolver",
