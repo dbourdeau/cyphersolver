@@ -71761,6 +71761,232 @@
    "ark": "",
    "access": "archive",
    "scored": "sweep"
+  },
+  {
+   "id": 6150,
+   "counted": false,
+   "year": 1899,
+   "date": "1899-10-24",
+   "title": "Le Figaro personal advertisement (DM), 1899-10-24",
+   "shelfmark": "Le Figaro (Paris), Correspondances personnelles, 1899-10-24, unique DM notice, facsimile 18991024-DM",
+   "correspondents": "Unidentified correspondent using DM",
+   "place": "Paris, France",
+   "language": "French framing and coded groups",
+   "region": "France",
+   "period": "1801-1900",
+   "source": "Bibliothèque nationale de France, Gallica newspaper scan as cropped and indexed by Didier Müller",
+   "folio_note": "The alphabetic cipher groups Rllyd and cridn precede several clear abbreviations.",
+   "cls": "C",
+   "status": "Publisher reads the endearments in the exact notice. The opening remains uncertain.",
+   "why": "Distinct dated notice in the DM sequence.",
+   "importance": 2,
+   "solvability": 3,
+   "difficulty": 4,
+   "score_note": "Compare repeated headings and digit groups across different issues.",
+   "verify": "Compare the full issue on Gallica and other dated notices in this series.",
+   "links": [
+    {
+     "label": "Exact original newspaper facsimile crop",
+     "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/1899/18991024-DM.jpg"
+    },
+    {
+     "label": "Müller’s searchable notice index",
+     "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php"
+    },
+    {
+     "label": "BnF Gallica newspaper run",
+     "href": "https://gallica.bnf.fr/ark:/12148/cb34355551z/date"
+    },
+    {
+     "label": "HistoCrypt discussion",
+     "href": "https://www.apprendre-en-ligne.net/auteur/articles/HistoCrypt_2024.pdf#page=6"
+    },
+    {
+     "label": "Publisher’s combined display of decipherments",
+     "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php"
+    }
+   ],
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "partly_read",
+    "seen": {
+     "kind": "scan",
+     "where": "https://www.apprendre-en-ligne.net/crypto/Figaro/1899/18991024-DM.jpg",
+     "extent": "The complete individual notice is visible between its printed rules.",
+     "cipher": "The alphabetic cipher groups Rllyd and cridn precede several clear abbreviations."
+    },
+    "prior_art": {
+     "decode": "No existing catalogue match on date, heading or image filename.",
+     "tomokiyo": "No exact reading in the date and series searches.",
+     "lasry": "No exact reading in the date and series searches.",
+     "edition": "Publisher reads the endearments in the exact notice. The opening remains uncertain. See the exact notice in Didier Müller’s combined decipherment display.",
+     "literature": "Checked the published HistoCrypt treatment and live unresolved index for exact date and heading."
+    },
+    "key_check": "No published series key located.",
+    "duplicates": "Distinct dated source with unique crop filename; no exact existing catalogue match.",
+    "searches": [
+     {
+      "query": "Le Figaro 1899-10-24 DM cipher Didier Müller",
+      "result": "The live Müller index returned this exact notice under Non décryptées for 1899. No matching continuous reading or usable key was found for DM."
+     },
+     {
+      "query": "Didier Müller, both result statuses with decipherments shown, exact original crop 1899/18991024-DM.jpg",
+      "result": "Publisher reads the endearments in the exact notice. The opening remains uncertain."
+     }
+    ],
+    "closed": "Publisher reads the endearments in the exact notice. The opening remains uncertain."
+   },
+   "access": "image",
+   "seen": "image",
+   "needs_archive_scan": "no",
+   "ark": "",
+   "scored": "vetted",
+   "repository": "bnf"
+  },
+  {
+   "id": 6193,
+   "counted": false,
+   "year": 1921,
+   "date": "9 April 1921",
+   "title": "Sevastopol radiogram containing intelligence report no. 77 dated 9 April 1921, with mixed number groups",
+   "correspondents": "Black Sea intelligence department at Sevastopol to the recipient named Czernobrowemu in the intercept",
+   "place": "Sevastopol",
+   "language": "Russian",
+   "region": "Poland-Lithuania",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW), Division II NDWP, I.301.8.657, part 4: PDF pp. 64–65 (9 April 1921)",
+   "source": "Polish Military Historical Bureau, Central Military Archive",
+   "folio_note": "Part 4, PDF pp. 64–65, pencil labels 481–482. Clear text identifies summary no. 77 dated 9 April 1921, sent as radiogram no. 218 on 10 April and relayed to the Polish Cipher Section on 11 April.",
+   "cls": "C",
+   "importance": 3,
+   "solvability": 2,
+   "difficulty": 4,
+   "access": "image",
+   "needs_archive_scan": "no",
+   "seen": "image",
+   "status": "CAW I.301.8.657 part 3, PDF pp. 55–56, preserves the contemporary Polish translation. The exact date, sender and recipient (Ivanov at Ochakov to Chernobrovyi at Sevastopol) and report no. 77 agree with the paired ciphertext on pp. 57–58 and the part 4 witness.",
+   "why": "Multiple unglossed four-digit groups are set between clear transliterated Russian words. The first block starts 5482 4689 5943 6952 9982 5477 5477 8103 0915 2020. The reverse page contains the final typed line. No running decipherment identified in this witness.",
+   "verify": "Compare message number, routing, date, and first groups against the Polish Cipher Section's translation files and surviving code books before claiming a first reading.",
+   "links": [
+    {
+     "label": "Archived WBH original scan, part 4 p. 64",
+     "href": "https://web.archive.org/web/20200703145000id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_4.pdf#page=64"
+    },
+    {
+     "label": "Archived WBH original scan, part 4 p. 65",
+     "href": "https://web.archive.org/web/20200703145000id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_4.pdf#page=65"
+    },
+    {
+     "label": "Grajek, Documents of Polish-Soviet War Codebreaking, §4.3",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114#page=3"
+    },
+    {
+     "label": "Contemporary Polish translation, part 3 pp. 55–56",
+     "href": "https://web.archive.org/web/20200703134804id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_3.pdf#page=55"
+    }
+   ],
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "read",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200703145000id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_4.pdf#page=64",
+     "extent": "Part 4, PDF pp. 64–65, pencil labels 481–482. Clear text identifies summary no. 77 dated 9 April 1921, sent as radiogram no. 218 on 10 April and relayed to the Polish Cipher Section on 11 April.",
+     "cipher": "Multiple unglossed four-digit groups are set between clear transliterated Russian words. The first block starts 5482 4689 5943 6952 9982 5477 5477 8103 0915 2020. The reverse page contains the final typed line. No running decipherment identified in this witness."
+    },
+    "prior_art": {
+     "edition": "CAW I.301.8.657 part 3, PDF pp. 55–56, preserves the contemporary Polish translation. The exact date, sender and recipient (Ivanov at Ochakov to Chernobrovyi at Sevastopol) and report no. 77 agree with the paired ciphertext on pp. 57–58 and the part 4 witness.",
+     "literature": "Checked Polish, Russian-transliteration and English anchor combinations; published examples identified by UNESCO were other pages.",
+     "decode": "No indexed match surfaced for the CAW unit, exact radiogram number, date, or opening groups.",
+     "tomokiyo": "No exact indexed match in targeted searches by date, location and message number.",
+     "lasry": "No exact indexed match in targeted searches by date, location and message number."
+    },
+    "key_check": "The scan has no attached key or complete plaintext. Known Polish archive Bolshevik cipher books and independent translation volumes remain to be cross-checked by exact dateline, number and sender.",
+    "duplicates": "Examined surrounding witnesses in the same 73-page part and grouped verbatim repetitions. Distinct on date, header and ciphertext opening.",
+    "searches": [
+     {
+      "query": "9 kwietnia 1921 Sewastopol Czernobrow radiowywiad report 77 5482 4689 5943",
+      "result": "No exact edition, catalogue duplicate or reading surfaced in initial public searches. Other archive folders remain to be checked."
+     }
+    ],
+    "closed": "CAW I.301.8.657 part 3, PDF pp. 55–56, preserves the contemporary Polish translation. The exact date, sender and recipient (Ivanov at Ochakov to Chernobrovyi at Sevastopol) and report no. 77 agree with the paired ciphertext on pp. 57–58 and the part 4 witness. https://web.archive.org/web/20200703134804id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_3.pdf#page=55"
+   },
+   "score_note": "Readable numeric groups. A complete reading of this exact message did not surface. Contemporary working annotations on a witness may help where present.",
+   "ark": "",
+   "scored": "vetted",
+   "repository": "unidentified"
+  },
+  {
+   "id": 6195,
+   "counted": false,
+   "year": 1922,
+   "date": "21 February 1922",
+   "title": "Równe intercept of 21 February 1922, 96 groups, forwarded as Gonio K2 report 125/P",
+   "correspondents": "Unidentified Soviet radio station, intercepted by Polish Gonio K2 (Równe) and forwarded to the Polish General Staff",
+   "place": "Równe (Rivne)",
+   "language": "Russian (expected)",
+   "region": "Poland-Lithuania",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW), Division II NDWP, I.301.8.657, part 1: pencil leaf 24. The ingress records 21 February 1922 at 19:19 and the footer gives Równe on 22 February and L.dz. 125/P. (21 February 1922)",
+   "source": "Polish Military Historical Bureau, Central Military Archive",
+   "folio_note": "Part 1 PDF p. 25, pencil leaf 24. The ingress records 21 February 1922 at 19:19 and the footer gives Równe on 22 February and L.dz. 125/P.",
+   "cls": "C",
+   "importance": 3,
+   "solvability": 2,
+   "difficulty": 4,
+   "access": "image",
+   "needs_archive_scan": "no",
+   "seen": "image",
+   "status": "The same 21 February 1922 radiogram is in the Lwów station copy in .657 part 2, PDF p. 31, marked Lwówdok 1165 22/2. It matches the opening 0888 1882 3889 7350 and the mixed text near 524078 670284 464306. Period interlinear reading is visible on the Lwów copy.",
+   "why": "An unglossed radiogram recorded in light purple handwriting has sections of four- and six-digit groups. A middle section begins 524078 and includes 464306 097084 511060. The header records 96 groups. No parallel reading was identified in the same part. Several other sheets carry the same code family's period readings.",
+   "verify": "Check surviving Polish translation and codebook volumes by date, report number and group sequences before claiming a first reading.",
+   "links": [
+    {
+     "label": "Archived WBH original scan, part 1 PDF page 25",
+     "href": "https://web.archive.org/web/20200703150458id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_1.pdf#page=25"
+    },
+    {
+     "label": "Grajek, Documents of Polish-Soviet War Codebreaking, §4.3",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114#page=3"
+    },
+    {
+     "label": "Duplicate with period interlinear wording, part 2 p. 31",
+     "href": "https://web.archive.org/web/20200705120104id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_2.pdf#page=31"
+    }
+   ],
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "partly_read",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200703150458id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_1.pdf#page=25",
+     "extent": "Part 1 PDF p. 25, pencil leaf 24. The ingress records 21 February 1922 at 19:19 and the footer gives Równe on 22 February and L.dz. 125/P.",
+     "cipher": "An unglossed radiogram recorded in light purple handwriting has sections of four- and six-digit groups. A middle section begins 524078 and includes 464306 097084 511060. The header records 96 groups. No parallel reading was identified in the same part. Several other sheets carry the same code family's period readings."
+    },
+    "prior_art": {
+     "edition": "The same 21 February 1922 radiogram is in the Lwów station copy in .657 part 2, PDF p. 31, marked Lwówdok 1165 22/2. It matches the opening 0888 1882 3889 7350 and the mixed text near 524078 670284 464306. Period interlinear reading is visible on the Lwów copy.",
+     "literature": "The codebooks and translation volumes in the same fonds are distinct and have not been fully cross-searched.",
+     "decode": "No indexed match surfaced for the CAW unit, exact radiogram number, date, or opening groups.",
+     "tomokiyo": "No exact indexed match in targeted searches by date, location and message number.",
+     "lasry": "No exact indexed match in targeted searches by date, location and message number."
+    },
+    "key_check": "No key or connected plaintext is attached to this intercept. Period readings on some neighbors could support reconstruction. No exact applicable key project entry or published reading identified in the searches.",
+    "duplicates": "Visually screened all 140 pages in this part, including obvious repeats on different forms. No second witness identified for this relay in the same part.",
+    "searches": [
+     {
+      "query": "21 lutego 1922 Równe radiowywiad Gonio K2 125/P 524078 cipher",
+      "result": "No exact publication, catalogue duplicate or documented plaintext found in initial public searches."
+     }
+    ],
+    "closed": "The same 21 February 1922 radiogram is in the Lwów station copy in .657 part 2, PDF p. 31, marked Lwówdok 1165 22/2. It matches the opening 0888 1882 3889 7350 and the mixed text near 524078 670284 464306. Period interlinear reading is visible on the Lwów copy. https://web.archive.org/web/20200705120104id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_2.pdf#page=31"
+   },
+   "score_note": "Readable numeric groups. A complete reading of this exact message did not surface. Contemporary working annotations on a witness may help where present.",
+   "ark": "",
+   "scored": "vetted",
+   "repository": "unidentified"
   }
  ]
 }
