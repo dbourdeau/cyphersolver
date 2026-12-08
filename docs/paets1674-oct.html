@@ -1,19 +1,70 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Paets to Fagel (1674), 10 October</title>
-<meta name="description" content="A seven-page unglossed numeric cipher despatch from the Dutch ambassador Adriaan Paets at Madrid to Grand Pensionary Gaspar Fagel, 10 October 1674, deciphered with the four letter tables of his 1673 letters and eleven code values glossed on sibling letters: 220 of 227 cipher words read; three code groups have no known value and four words carry one-letter slips.">
-<link rel="stylesheet" href="style.css">
-</head><body>
-<!-- site:nav -->
+<title>Paets to Fagel (1674), 10 October — cipher, known key applied</title><!-- title: Paets to Fagel (1674), 10 October #8cab6d -->
+<meta name="description" content="A seven-page unglossed numeric cipher despatch from the Dutch ambassador Adriaan Paets at Madrid to Grand Pensionary Gaspar Fagel, 10 October 1674, deciphered with the four letter tables of his 1673&hellip;" data-full="A seven-page unglossed numeric cipher despatch from the Dutch ambassador Adriaan Paets at Madrid to Grand Pensionary Gaspar Fagel, 10 October 1674, deciphered with the four letter tables of his 1673 letters and eleven code values glossed on sibling letters: 220 of 227 cipher words read; three code groups have no known value and four words carry one-letter slips.">
+<link rel="stylesheet" href="style.css?v=15ad66bb">
+<meta name="date" content="2026-12-08">
+<meta name="last-modified" content="2026-12-08">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<!-- social:start -->
+<link rel="canonical" href="https://cyphersolver.com/paets1674-oct.html">
+<link rel="alternate" type="application/atom+xml" title="Cyphersolver: new write-ups" href="https://cyphersolver.com/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Cyphersolver">
+<meta property="og:url" content="https://cyphersolver.com/paets1674-oct.html">
+<meta property="og:title" content="Paets to Fagel (1674), 10 October — cipher, known key applied">
+<meta property="og:description" content="A seven-page unglossed numeric cipher despatch from the Dutch ambassador Adriaan Paets at Madrid to Grand Pensionary Gaspar Fagel, 10 October 1674, deciphered with the four letter tables of his 1673&hellip;">
+<meta property="og:image" content="https://cyphersolver.com/portrait_adriaen-paets.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Adriaan Paets to Gaspar Fagel, Madrid, 10 October 1674 (NL-HaNA 3.01.18 inv. 385)","description":"A seven-page unglossed numeric cipher despatch from the Dutch ambassador Adriaan Paets at Madrid to Grand Pensionary Gaspar Fagel, 10 October 1674, deciphered with the four letter tables of his 1673…","url":"https://cyphersolver.com/paets1674-oct.html","mainEntityOfPage":"https://cyphersolver.com/paets1674-oct.html","inLanguage":"en","image":["https://cyphersolver.com/portrait_adriaen-paets.jpg"],"isPartOf":{"@type":"WebSite","name":"Cyphersolver","url":"https://cyphersolver.com/"},"author":[{"@type":"Person","name":"minimumnz"}],"datePublished":"2026-12-08T15:08:23Z","dateModified":"2026-12-08"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"Write-ups","item":"https://cyphersolver.com/writeups.html"},{"@type":"ListItem","position":3,"name":"Paets to Fagel 1674 (10 Oct)","item":"https://cyphersolver.com/paets1674-oct.html"}]}</script>
+<!-- social:end -->
+</head><body id="top">
+<header class="nav"><a class="skip" href="#content">Skip to content</a><div class="in">
+  <a class="brand" href="index.html"><span class="glyph">972</span><span>Cyphersolver</span></a>
+  <button class="navtoggle" type="button" aria-expanded="false" aria-controls="sitemenu"><span></span><span></span><span></span><i>Menu</i></button>
+  <nav id="sitemenu" class="links" aria-label="Site">
+    <details class="menu"><summary class="active">Write-ups <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
+      <div class="panel wp"><div class="foot"><a class="all" href="writeups.html">All write-ups, with filters &rarr;</a><a href="findings.html">All findings, newest first</a><a href="writeups.html#src=notes">Results only in the notes</a></div></div></details>
+    <details class="menu"><summary>Explore <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
+      <div class="panel ex"><div class="grp"><h4>Start here</h4><ul><li><a href="highlights.html"><b>Highlights</b><span class="d">Twenty favourites: the funny, the historic, the ingenious, the hardest</span></a></li><li><a href="top25.html"><b>Top 25 unsolved ciphers</b><span class="d">Twenty-five ciphers with no accepted reading, ranked</span></a></li><li><a href="iceberg.html"><b>The cipher iceberg</b><span class="d">From Caesar at the tip to the letters no one has read, in 3D</span></a></li></ul></div><div class="grp"><h4>Maps and patterns</h4><ul><li><a href="atlas.html"><b>Atlas</b><span class="d">Every letter drawn on the map, five centuries of it</span></a></li><li><a href="key-evolution.html"><b>How keys changed</b><span class="d">Six centuries of keys in charts, from an Arabic casebook to code books</span></a></li><li><a href="coverage.html"><b>Sweep coverage</b><span class="d">Which archive volumes hold cipher, and which nobody has searched</span></a></li><li><a href="keys.html"><b>Key web</b><span class="d">Which key opened which letter</span></a></li></ul></div><div class="grp"><h4>Try and take part</h4><ul><li><a href="secret.html"><b>Write a secret letter</b><span class="d">Seal a message in a real historical cipher</span></a></li><li><a href="contribute.html"><b>Contribute</b><span class="d">Send a solution, a new cipher or a check of a reading</span></a></li></ul></div><div class="grp"><h4>Reference</h4><ul><li><a href="glossary.html"><b>Glossary</b><span class="d">How each cipher was solved, and the terms used</span></a></li><li><a href="corrections.html"><b>Corrections</b><span class="d">What was published and then corrected or withdrawn</span></a></li><li><a href="method.html"><b>Method and review</b><span class="d">How a reading is made, checked and graded, and by whom</span></a></li></ul></div><div class="foot"><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">The code and the working notes on GitHub &#8599;</a></div></div></details>
+    <span class="navlab">Help</span>
+    <a class="navcat" href="catalogue.html"><span class="ncpre">Unsolved </span>catalogue<span class="sticker" aria-hidden="true"><span><b>Help<br>Solve!</b></span></span></a>
+    <a class="navcat" href="further.html">Read further<span class="sticker alt" aria-hidden="true"><span><b>Finish<br>It!</b></span></span></a>
+    <a class="navcat" href="archives.html">To the archive<span class="sticker arc" aria-hidden="true"><span><b>Go<br>Look!</b></span></span></a>
+    <a href="contributors.html">Contributors</a>
+    <button class="searchbtn" type="button" aria-label="Search the site" aria-keyshortcuts="/ Control+K"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Search</span><kbd>/</kbd></button>
+    <button class="theme" type="button" aria-label="Switch between dark and light" title="Dark / light"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/></svg></button>
+  </nav>
+</div><span id="content" tabindex="-1"></span></header>
+<div class="search" id="search" hidden>
+  <div class="sbox" role="dialog" aria-modal="true" aria-label="Search the site">
+    <form class="sform" role="search" onsubmit="return false">
+      <svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <input type="search" id="sq" placeholder="Search names, places, shelfmarks, words of the cipher&hellip;" autocomplete="off" spellcheck="false" aria-label="Search" aria-controls="sres">
+      <button type="button" class="sclose" aria-label="Close search">Esc</button>
+    </form>
+    <div class="sres" id="sres" role="listbox" aria-label="Results"></div>
+    <div class="shint"><span><kbd>&uarr;</kbd><kbd>&darr;</kbd> move</span><span><kbd>&crarr;</kbd> open</span><span><kbd>Esc</kbd> close</span><span class="sn" id="sn"></span></div>
+  </div>
+</div>
 <section class="hero">
 <p class="kicker">Madrid &rarr; The Hague &middot; four numeric letter tables and a nomenclator &middot; 10 October 1674 &middot; known key applied, 220 of 227 cipher words read</p>
 <h1>Adriaan Paets to Gaspar Fagel, Madrid, 10 October 1674</h1>
+<div class="parties"><figure class="party sender"><img src="portrait_adriaen-paets.jpg" width="192" height="192" decoding="async" alt="Adriaan Paets" title="Adriaan Paets: Portrait labelled Adriaen Paets (1631-1686), Rijksmuseum SK-A-4511; that this is the ambassador of 1673 was not checked here.. Wikimedia Commons, public domain." loading="lazy"><figcaption><span class="role">from</span>Adriaan Paets</figcaption></figure><span class="arrow" aria-hidden="true">&rarr;</span><figure class="party recipient"><img src="portrait_gaspar-fagel.jpg" width="192" height="192" decoding="async" alt="Gaspar Fagel" title="Gaspar Fagel: Portrait of Gaspar Fagel; the identification was not checked here.. Wikimedia Commons, public domain." loading="lazy"><figcaption><span class="role">to</span>Gaspar Fagel</figcaption></figure></div><!-- /parties -->
+<p class="readjump"><a href="#texts">Go to the full text &darr;</a></p><!-- /readjump -->
 <p class="sub">An unglossed cipher despatch from the Dutch ambassador in Madrid, deciphered with the key of his 1673 letters: Madrid begs that the Dutch fleet winter at Messina, and Paets argues against a second mediation, by code 336 (probably the Pope), running beside the English one.</p>
-<p class="meta">Daniel Bourdeau</p>
+<p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-12-08">8 December 2026</time></p>
+<p class="outcome">Method: <a href="glossary.html#known" title="read with known key">known key applied</a> &middot; Extent: complete</p><!-- /outcome -->
+<p class="credits">Contributed by <a href="contributors.html#minimumnz">minimumnz</a> (solution) &middot; Also credited &middot; <a href="contributors.html#contemporary">Contemporary key or decipherment</a> (key or decipherment used)</p><!-- /credits -->
+<div class="seal solved" aria-hidden="true"><span>known key</span></div>
 </section>
 <main>
+<nav class="toc" aria-label="On this page"><span>On this page</span><a href="#the-despatch">The despatch</a><a href="#the-cipher-and-its-key">The cipher and its key</a><a href="#reading">The reading</a><a href="#how-it-was-checked">How it was checked</a><a href="#what-remains-uncertain">What remains uncertain</a><a href="#texts">Full texts</a><a href="#sources">Sources</a></nav>
 <div class="callout glance">
-<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Read &middot; 220 of 227 cipher words</span></p>
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Known key applied &middot; complete</span></p>
 <dl>
 <dt>The letter</dt><dd>Adriaan Paets, the Dutch extraordinary ambassador in Madrid, to the Grand Pensionary Gaspar Fagel, signed Madrid 10 October 1674, with a clear first postscript and a second postscript partly in cipher. None of its seven pages is glossed.</dd>
 <dt>Where</dt><dd>Nationaal Archief, The Hague, <i>Raadpensionaris Fagel</i>, NL-HaNA 3.01.18 inv. 385, scans 0120R&ndash;0123R, docket on 0124L. Catalogue item 4336.</dd>
@@ -62,6 +113,221 @@
 <li><b>No person has checked</b> any of the 1,190 groups against the scans.</li>
 </ul>
 
+<!-- texts:start -->
+<h2 id="texts">Full texts</h2>
+<p>The transcription and the decryption of every document on this page, so that the reading can be used and checked. Short files are shown here; all are in the repository.</p>
+<h3>10 October 1674, complete unglossed despatch and postscripts on scans 0120R-0123R (55 cipher runs)</h3>
+<p>Paets reports Madrid&#x27;s urgent plea for Lt.-Admiral Tromp&#x27;s Dutch fleet to sail from Catalonia to Messina and winter in Sicily lest the Sicilian revolt spread to Spanish Italy and cripple Spain&#x27;s contribution to the war in the Netherlands; debates English vs. Papal mediation; and adds a clear postscript noting he has no cipher for writing to the Prince of Orange.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/paets1674_oct/transcription_1674-10-10.txt">transcription_1674-10-10.txt</a></p><pre translate="no"># Line-by-line transcription of all unglossed numeric cipher runs in Adriaan Paets to Gaspar Fagel, Madrid, 10 October 1674
+# Archive: Nationaal Archief (The Hague), Raadpensionaris Fagel, NL-HaNA 3.01.18 inv. 385, scans 0120-0123 (catalogue 4336)
+# Coverage: 100% of all seven letter/postscript pages (0120R, 0121L, 0121R, 0122L, 0122R, 0123L, 0123R).
+# Scan 0120L is the docket of the previous 26 Sept 1674 letter; scan 0124L is the docket of this 10 Oct 1674 letter.
+# Format: ID | Clear-text context | Cipher groups (period separates cipher words; commas separate letter groups)
+
+# --- Scan 0120R (Page 1) ---
+20R-01 | op het subject van de bewuste                 | 6. 20,14,13,18,10,27,18,14
+20R-02 | insonderheyd dat van                          | 145
+20R-03 | geen rede soude hebben om de                  | 3. 19,13,12,17,32,26,17,13. 27,32,20. 308. 32,14. 26,13. 28,30,25,13,20
+20R-04 | insonderheyd niet als                         | 194
+20R-05 | genegen soude syn                             | 12,17,13. 26,13. 32,11,11,13,22,26,13,24,13,20
+
+# --- Scan 0121L (Page 2) ---
+21L-01 | myne nadere Memorie aengaende de              | 404. 5. 43,37,36,41,33,50,41,37
+21L-02 | dat men niet ongenegen soude syn              | 36,37. 36,37,42,41,34,37,48,33,50,41,37. 36,33,37,48. 45,51,37,48. 44,45,35,40. 52,33,50. 50,37. 50,48,33,41,44,37,48,37,44
+21L-03 | in Catalogne aenstondts souden                | 9. 64,77,61,61,73,62,73,66. 66,77,73,62. 67,73,61,61,69,66,77
+21L-04 | om de                                         | 71,73,59,77,73,62,68,56,75,75,73. 62,73,76,73,68,68,69,73
+21L-05 | aldaer ontstaen met de                        | 58,77,64,73,66,73,66. 60,73. 74,73,67,64,73,66
+21L-06 | haer met 25: ofte wel 20:                     | 65,72
+21L-07 | 12:                                           | 61,75,70,73,64,73,66. 59,77,66. 74,73,61,73,68,59,73
+21L-08 | nevens een considerabel                       | 77,73,66,60,77,68. 59,77,66. 74,73. 68,77,66,74,60,67,69,68,69,60,69,73
+21L-09 | latende                                       | 60,58,73,73. 62,73,71,69,67,73,66,60,73,66. 74,59,56,60,61,75,70,73,66
+
+# --- Scan 0121R (Page 3) ---
+21R-01 | de hoofden van de Vloot van den Staet         | 6. 21,10,14,25. 28,14,19,14. 13,14,11,10,27,27,14,21. 14,21. 23,25,22,27,14,26,27,10,27,18,14,21. 27,14,16,14,21,26
+21R-02 | van de voorhenen geprojecteerde desseinen     | 14,14,21,18,16,14. 16,10,19,14,31,14,21. 11,31. 255. 18,21. 12,10,27,10,19,16,21,14. 11,14,17,22,22,25,13,14. 27,14. 19,10,27,14,21
+21R-03 | met een discours &#x27;t geen my                   | 21,18,14,27. 29,14,31,21,18,16. 26,28,25,23,25,14,21,14,14,25,13,14
+
+# --- Scan 0122L (Page 4) ---
+22L-01 | maer dat ter contrarie de                     | 22,23,25,22,14,25,18,16,14. 11,14,29,14,16,18,21,16,14,21. 28,10,21. 364. 26,22,22. 28,25,14,14,26,14,19,31,12,12. 29,10,25,14,21. 16,14,29,22,25,13,14,21
+22L-02 | dat by defect                                 | 28,10,21. 23,25,22,20,23,27,14. 14,21. 14,15,15,18,12,10,12,18,14,28,26,14. 25,14,20,14,13,18,14,21
+22L-03 | niet alleen dat                               | 14,31,19,10,21,13,27. 13,14,26,14. 12,25,22,22,21. 26,22,28,13,14. 10,15,28,10,19,19,14,21
+22L-04 | maer dat daerenboven de                       | 28,22,21,12,12,14,21
+22L-05 | van                                           | 17,14,27. 28,18,25. 28,10,21. 25,14,11,14,19,19,18,14
+22L-06 | tot andere                                    | 13,22,20,18,21,18,14,21. 28,10,21. 13,14,26,14. 20,22,21,10,25,12,17,18,14. 18,21. 334. 26,22,28,13,14,21. 22,28,14,25,28,19,18,14,16,14,21
+22L-07 | met gevaer                                    | 28,10,21. 10,19,19,14,26. 27,14. 28,14,25,19,18,14,26,14,21. 27,16,14,14,21. 136. 10,19,13,10,14,25. 11,14,26,18,27
+22L-08 | by continuatie van de                         | 401. 25,14,11,14,19,19,18,14. 22,21,11,14,24,28,10,14,20
+22L-09 | soude syn om met                              | 323. 14,14,21. 10,28,10,21,27,10,16,14,28,26,14. 397
+22L-10 | en dat deselve van gelycken                   | 18,21,12,10,23,10,11,14,19. 3. 25,21,27,12,13. 28,13,25,13,20. 21,19. 26,21,26. 27,13,24,27,32,18. 27,32,20. 12,13. 21,20,11,21,25,26,13,20. 27,32,20. 12,13,20. 396. 17,20. 20,13,12,13,24,18,32,20,12,26. 17,13,26,25. 26,13. 11,21,20,26,24,17,10,27,13,24,13,20
+22L-11 | ten uytersten aengelegen was dat de           | 28,32,22,13,20,13,20. 27,32,20. 255. 28,17,13,24,12,13,20
+22L-12 | geemployeert om soo                           | 25,11,16,32,12,13,18,30,11,11,13,20. 27,17,13,24. 26,13. 17,13,19,22,13,20
+22L-13 | als met de                                    | 17,19,22,21,24,26,32,20,26,17,13. 27,32,20. 12,13,25,13. 25,32,13,11,11
+22L-14 | soude opnemen voor de                         | 27,30,26,13,24,25,26,13. 28,13,18,12,32,13,26. 12,17,13. 12,13,25,13,18,27,13. 27,32,20. 12,13,20. 25,26,32,13,26. 17,19,19,13,24. 25,21,27,12,13. 11,21,20,20,13,20. 21,20,26,14,32,20,15,13,20. 17,20,12,17,13,20. 19,13,20. 12,13. 27,18,21,21,26. 26,13,20. 401. 13,30,20,12,13. 20,32,13,24. 366. 28,17,18,12,13. 12,21,13,20. 21,27,13,24,15,32,13,20. 13,20. 17,20. 12,13,26. 24,30,11,11
+
+# --- Scan 0122R (Page 5) ---
+22R-01 | (cont. from 22L-14)                           | 12,21,13,20. 21,27,13,24,28,17,20,26,13,24,13,20
+22R-02 | dat my dese                                   | 5. 45,44,39,37,51,38,42,42,37,44. 49,37,37,48. 49,37,44,49,41,34,37,42. 33,38,38,42,41,39,37,37,48,36,37,44
+22R-03 | niet alleen om het                            | 45,44,39,37,42,51,35,35
+22R-04 | maer oock om dat ick daer door                | 51,37,48,54,36,37,42,50
+22R-05 | sagh de                                       | 37,37,44,41,39,49,50,37. 40,45,45,46
+22R-06 | van den Staet noch                            | 48,37,49,50,37,37,48,36,37
+22R-07 | geen saeck van geringe difficulteyt soude syn | 36,37. 51,42,45,45,50. 33,42,40,41,37,48. 50,37. 36,45,37,44. 51,37,48,52,41,44,50,37,48,37,44
+22R-08 | geamplieert en verswaert om de                | 33,49,49,41,49,50,37,44,50,41,37. 51,33,44. 36,37. 51,42,45,45,50
+22R-09 | Mydunckt dat dese                             | 6. 22,21,16,14,19,28,12,12,18,16,14. 27,22,14,28,10,19,19,14,21
+22R-10 | dese Coninginne                               | 28,22,19,28,10,14,25,13,18,16
+22R-11 | behoorden te maken tot het                    | 10,12,12,14,23,27,14,25,14,21
+22R-12 | van de                                        | 404. 20,14,13,18,10,27,18,14. 22,20. 13,22,22,25. 14,14,21. 397. 13,14. 17,10,21,13,14,21. 25,28,31,20,14,25. 27,14. 12,25,31,16,14,21
+22R-13 | misschien durante bello                       | 13,14. 10,26,26,18,26,27,14,21,27,18,14. 28,10,21. 255. 23,25,22,20,23,27,14,25. 26,22,28,13,14. 26,31,21
+22R-14 | om het voorsz:                                | 14,20,11,10,25,10,26
+22R-15 | het werck van de                              | 397
+22R-16 | om Haare Maj.t eerst tot de                   | 10,12,12,14
+
+# --- Scan 0123L (Page 6) ---
+23L-01 | (cont. from 22R-16)                           | 23,27,10,27,18,14. 28,10,21. 13,14. 401. 20,14,13,18,10,27,18,14
+23L-02 | sullen oordelen tot het                       | 29,14,25,12,12. 28,10,21. 13,14. 397
+
+# --- Scan 0123R (Page 7, second postscript) ---
+23R-01 | hebben doen influeeren dat de                 | 6. 20,14,13,18,10,27,18,14. 28,10,21. 336
+23R-02 | en die van                                    | 308
+23R-03 | te weten de eerste by                         | 13,14. 25,22,22,20,26. 12,10,27,17,22,19,31,12,12,14
+23R-04 | dat wel de                                    | 401. 20,14,13,18,10,27,18,14,21
+23R-05 | van de Ministers                              | 13,14,25. 20,14,13,18,10,27,14,28,25,26
+23R-06 | soude worden geimpossibiliteert de            | 21,14,16,22,27,18,10,27,18,14</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/paets1674_oct/decryption_1674-10-10.txt">decryption_1674-10-10.txt</a></p><pre translate="no"># Mechanical decryption of transcription_1674-10-10.txt via key.tsv
+# Indicators: &lt;6&gt;=10-32 forward (A), &lt;3&gt;=10-32 shifted (B), &lt;5&gt;=33-55 forward (C), &lt;9&gt;=77-56 reversed (D).
+# Contemporarily glossed nomenclator codes appear in {braces}; unglossed 3-digit codes in [brackets].
+
+20R-01 | op het subject van de bewuste                 | &lt;6&gt;mediatie
+20R-02 | insonderheyd dat van                          | [145]
+20R-03 | geen rede soude hebben om de                  | &lt;3&gt;mediatie uan {den Coningh van Engelandt} af te wysen
+20R-04 | insonderheyd niet als                         | {den Keyser}
+20R-05 | genegen soude syn                             | die te accepteren
+21L-01 | myne nadere Memorie aengaende de              | {gemelte} &lt;5&gt;mediatie
+21L-02 | dat men niet ongenegen soude syn              | de deliberatie daer ouer noch wat te traineren
+21L-03 | in Catalogne aenstondts souden                | &lt;9&gt;passeren naer messina
+21L-04 | om de                                         | geuaerlycce rebellie
+21L-05 | aldaer ontstaen met de                        | wapenen te dempen
+21L-06 | haer met 25: ofte wel 20:                     | of
+21L-07 | 12:                                           | schepen uan deselue
+21L-08 | nevens een considerabel                       | aental uan de landtmilitie
+21L-09 | latende                                       | twee regimenten duytschen
+21R-01 | de hoofden van de Vloot van den Staet         | &lt;6&gt;naer uele debatten en protestatien tegens
+21R-02 | van de voorhenen geprojecteerde desseinen     | eenige galeyen by {Haer Ho: Mo:} in catalgne behoorde te laten
+21R-03 | met een discours &#x27;t geen my                   | niet weynig surpreneerde
+22L-01 | maer dat ter contrarie de                     | oproerige bewegingen uan {Coninck Sicilien} soo ureeselycc waren geworden
+22L-02 | dat by defect                                 | uan prompte en efficacieuse remedien
+22L-03 | niet alleen dat                               | eylandt dese croon soude afuallen
+22L-04 | maer dat daerenboven de                       | uonccen
+22L-05 | van                                           | het uir uan rebellie
+22L-06 | tot andere                                    | dominien uan dese monarchie in [334] souden oueruliegen
+22L-07 | met gevaer                                    | uan alles te uerliesen tgeen {Coninck van Spaignen} aldaer besit
+22L-08 | by continuatie van de                         | {voors.} rebellie onbequaem
+22L-09 | soude syn om met                              | {den Coninck van Vranckryck} een auantageuse {Vreede}
+22L-10 | en dat deselve van gelycken                   | incapabel &lt;3&gt;soude wesen om tot uerual uan de oncosten uan den {Oorlogh} in nederlandt iets te contribueren
+22L-11 | ten uytersten aengelegen was dat de           | wapenen uan {Haer Ho: Mo:} wierden
+22L-12 | geemployeert om soo                           | schadelyccen uier te iempen
+22L-13 | als met de                                    | importantie uan dese saecc
+22L-14 | soude opnemen voor de                         | uyterste weldaet die deselue uan den staet immer soude connen ontfangen indien men de uloot ten {voors.} eynde naer {Messina} wilde doen ouergaen en in det rycc
+22R-01 | (cont. from 22L-14)                           | doen ouerwinteren
+22R-02 | dat my dese                                   | &lt;5&gt;ongeufllen seer sensibel affligeerden
+22R-03 | niet alleen om het                            | ongelucc
+22R-04 | maer oock om dat ick daer door                | uerydelt
+22R-05 | sagh de                                       | eenigste hoop
+22R-06 | van den Staet noch                            | resteerde
+22R-07 | geen saeck van geringe difficulteyt soude syn | de uloot alhier te doen uerwinteren
+22R-08 | geamplieert en verswaert om de                | assistentie uan de uloot
+22R-09 | Mydunckt dat dese                             | &lt;6&gt;ongeluccige toeuallen
+22R-10 | dese Coninginne                               | uoluaerdig
+22R-11 | behoorden te maken tot het                    | accepteren
+22R-12 | van de                                        | {gemelte} mediatie om door een {Vreede} de handen ruymer te crygen
+22R-13 | misschien durante bello                       | de assistentie uan {Haer Ho: Mo:} prompter soude syn
+22R-14 | om het voorsz:                                | embaras
+22R-15 | het werck van de                              | {Vreede}
+22R-16 | om Haare Maj.t eerst tot de                   | acce
+23L-01 | (cont. from 22R-16)                           | ptatie uan de {voors.} mediatie
+23L-02 | sullen oordelen tot het                       | wercc uan de {Vreede}
+23R-01 | hebben doen influeeren dat de                 | &lt;6&gt;mediatie uan [336]
+23R-02 | en die van                                    | {den Coningh van Engelandt}
+23R-03 | te weten de eerste by                         | de rooms catholycce
+23R-04 | dat wel de                                    | {voors.} mediatien
+23R-05 | van de Ministers                              | der mediateurs
+23R-06 | soude worden geimpossibiliteert de            | negotiatie
+
+# Measured: runs=55, tokens=1190, distinct=81</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/paets1674_oct/reading_1674-10-10.md">reading_1674-10-10.md</a></p><pre translate="no"># Reading of Adriaan Paets to Gaspar Fagel, Madrid, 10 October 1674 (scans 0120R–0123R)
+
+&lt;!-- measure: cipher_markup=* --&gt;
+
+Cipher words are marked in *italics*; clear Dutch text is unmarked. Contemporarily glossed 3-digit nomenclator codes (from sibling 1673–1675 Paets letters in NL-HaNA 3.01.18 inv. 385) appear in *{braces}* (each code counts as one cipher word); unglossed 3-digit codes appear as *[NNN]*; encipherer slips appear with bracketed letters and are counted as holes.
+
+## Main Despatch (Scans 0120R–0123L)
+
+Wel Edele Gestrenge Heer,
+
+Ick hebbe aenstondts op den ontfang van Haer Ho: Mo: Resolutie van den 10 der voorlede Maend genomen op het subject van de bewuste *mediatie* my by een derde geraisonnerde Memorie geaddresseert aen de Coninginne Regente, en voorts deselve Memorie geappuyeert met eene ernstige aensprake aen de hooge Ministers, die ick alle, uytgesondert de Marquis de Castel Rodrigo die indispoost was, op dat subject seer omstandiglyck hebbe onderhouden: hun antwoort was favorabel, insonderheyd dat van *[145]*, die my opentlyck bekende dat Haere Maj.t geen rede soude hebben om de *mediatie van* *{den Coningh van Engelandt}* *af te wysen*, insonderheyd niet als *{den Keyser}* genegen soude syn *die te accepteren*, daer van hy verklaerde dat de Coninginne noch geen kennisse hadde: ick hebbe wyders soo aen Haere Maj.t by de opgemelte Memorie, als mondeling aen de Ministers gerepresenteert de necessiteyt en indispensable nootsakelyckheyd van de presentie van een Minister van dese Croon aen het Hoff van Engelandt in de tegenwoordige conjuncture van tyden en saken, op welke representatie my de Heere Connestable van Castilie heeft geantwoort, dat vermits d&#x27;absentie van d&#x27;Heer Ronquillo, die naer alle apparentie noch soo haest derwaerts niet soude konnen vertrecken, Haere Maj.t den Grave van Monterey hadde gelast om de voorsz: Post geduerende het afwesen van den gemelten Heer Ronquillo met een ander persoon te versien.
+
+Indien ick binnen weynig dagen op de voorsz: myne nadere Memorie aengaende de *{gemelte}* *mediatie* geen favorabel antwoort en ontvang, sal ick myne devoiren dienthalven reitereren en op deselve antwoort incessament aenhouden, insonderheyd nadien ick bespeur dat men niet ongenegen soude syn *de deliberatie daer over noch wat te traineren*, ingevalle ick de spoedige resolutie daer omtrent niet onophoudelyck en urgeerde, &#x27;t geen nu nootsakelycker sal syn als oyt te voren, gelyck UEd. Gest: uyt het vervolg lichtelyck sal konnen begrypen.
+
+Ick hebbe de Heer Griffier by myne Missive van den 26 der voorlede Maend kennisse gegeven, dat de Heere Connestable van Castilie my uyt de naem van Haire Maj.t hadde bekent gemaeckt, dat deselve hadde geresolveert dat de Armade en Galeyen van dese Croon in Catalogne aenstondts souden *passeren naer Messina* om de *gevaerlycce rebellie* aldaer ontstaen met de *wapenen te dempen*, en dat Syne Ex.ie my van wegen Haere Maj.t hadde versocht dat ick de Heeren L.t Ad.l Tromp en Grave van Hornes by Missive soude willen disponeren ten eynde deselve haer met 25: ofte wel 20: *of* 12: *schepen van deselve* nevens een considerabel *aental van de landtmilitie* ten voorsz: eynde mede derwaerts souden willen vervoegen, latende *twee regimenten duytschen* in Barcelona ten dienste van den Hertog van S. German. Tsedert heb ick ontfangen een Missive van den Heere Grave van Hornes uyt Barcelona van den 27 der voorlede Maend, my notificerende dat de victualie eerst den 6 van deselve Maend tot Cadiz was aen boort gebracht, en dat sy met de Vloot niet tegenstaende aen deselve victualie noch veel deficieerde, den 7 daer aen van Cadiz waren &#x27;t seyl gegaen, en vermits de contrarie windt eerst den 24 van deselve Maend tot Barcelona gearriveert, waer van daen sy den 25 daer aen na Rosas syn vertrocken nevens tien galeyen van dese Croon, die, soo Haer Ho: Mo: Consul tot Barcelona my schryft by syne Missive van den 29 mede der voorlede Maend (waer aen Zich den Grave van Hornes vermits de kortheyd des tydts hadde gerefereert), de hoofden van de Vloot van den Staet *naer vele debatten en protestatien tegens* den Generael van de Spaensche Galeyen noch eyndelyck hadden geobtineert; uyt welke tydinge off ick wel niet en konde besluyten dat omtrent de voorsz: Resolutie van Haere Maj.t eenige veranderinge soude mogen syn gevallen, alsoo deselve tydinge maer eenen dag ouder was als myne Brieven, waer mede ick aen de opgemelte hoofden op het versoeck van Haere Maj.t de voorsz: haere resolutie hadde geparticipeert, soo syn my echter naderhandt redenen voorgekomen waer uyt ick my inbeelde niet sonder fundament te konnen besluyten, dat de gemelte Resolutie voor een gedeelte soude worden verandert; nadien een Heer uyt den Raet van Oorlog alhier my hadde gecommuniceert dat denselven Raet Haere Maj.t by een expresse Consulta hadde geadviseert dat deselve tot uytwerckinge van de voorhenen geprojecteerde desseinen *eenige galeyen by* *{Haer Ho: Mo:}* *in Catal[o]gne behoorde te laten*. Waer door alsoo ick omtrent de ware geschapentheyd van soo importanten saeck seer onseker wierde gemaeckt, heb ick het van mynen schuldigen plicht geacht, my voor het afgaen van de Post daer over aen den Heere Connestable van Castilie te addresseren, om van de ware intentie van Haere Maj.t daer omtrent geinformeert te worden, ten eynde ick bequaem mochte syn om den Staet van een saeck van sulcken gewicht naer waerheyd te berichten: den selven Heer heeft my op myne vrage bejegent met een discours &#x27;t geen my *niet weynig surpreneerde*, my rondt uyt verklarende, dat niet alleen de bewegende oorsaeck van de voorsz: Resolutie niet en was verandert, maer dat ter contrarie de *oproerige bewegingen van* *{Coninck Sicilien}* *soo vreeselycc waren geworden*, dat by defect *van prompte en efficacieuse remedien* niet alleen dat *eylandt dese croon soude afvallen*, maer dat daerenboven de *vonccen* van *het vir van rebellie* tot andere *dominien van dese monarchie in [334] souden overvliegen*, met gevaer *van alles te verliesen tgeen* *{Coninck van Spaignen}* *aldaer besit*: daer by voegende dat dese Croon by continuatie van de *{voors.}* *rebellie onbequaem* soude syn om met *{den Coninck van Vranckryck}* *een avantageuse* *{Vreede}* te maken, en dat deselve van gelycken *incapabel soude wesen om tot verval van de oncosten van den* *{Oorlogh}* *in Nederlandt iets te contribueren*, en datter mits dien de gemeyne saeck ten uytersten aengelegen was dat de *wapenen van* *{Haer Ho: Mo:}* *wierden* geemployeert om soo *schadelyccen vier te [d]empen*, my te gelyck uyt den naem van Haere Maj.t versekerende, dat ick aen deselve geen gevalliger dienst soude konnen doen, als met de *importantie van dese saecc* aen Haere Ho: Mo: te representeren, en dat het Haere Maj.t soude opnemen voor de *uyterste weldaet die deselve van den staet immer soude connen ontfangen indien men de vloot ten* *{voors.}* *eynde naer* *{Messina}* *wilde doen overgaen en in d[a]t rycc doen overwinteren*.
+
+Ick verklaerde daer op dat my dese *ongev[a]llen seer sensibel affligeerden*, niet alleen om het *ongelucc* van dese Croon, maer oock om dat ick daer door *verydelt* sagh de *eenigste hoop* die ons van de expeditie van de Vloot van den Staet noch *resteerde*, daer by voegende, dat het geen saeck van geringe difficulteyt soude syn *de vloot alhier te doen verwinteren*, doch dat ick echter alles aen den Staet soude representeren.
+
+Ick vertrouwe wel dat dese saken misschien wel een weynig worden geamplieert en verswaert om de *assistentie van de vloot* des te nootsakelycker te maken, maer ick twyfele echter niet aen de waerheyd van de substantie van het discours, alsoo deselve waerheyd my van alle kanten word geconfirmeert.
+
+Mydunckt dat dese *ongeluccige toevallen* dese Coninginne *volvaerdig* behoorden te maken tot het *accepteren* van de *{gemelte}* *mediatie om door een* *{Vreede}* *de handen ruymer te crygen*, maer ick twyfele echter seer of de opinie van dat misschien durante bello *de assistentie van* *{Haer Ho: Mo:}* *prompter soude syn* om het voorsz: *embaras* ten voordeel van de gemeyne saeck weg te nemen, het werck van de *{Vreede}* alhier niet eenigsints difficyl sal maken, &#x27;t geen de tydt sal leeren.
+
+Ondertusschen sal ick niet manqueren van alles te doen &#x27;t geen my mogelyck sal syn om Haare Maj.t eerst tot de *acceptatie van de* *{voors.}* *mediatie*, ende vervolgens mede tot al het geene Haere Ho: Mo: sullen oordelen tot het *wercc van de* *{Vreede}* dienstig te syn, te bewegen, waer in ick seer geerne ten dienste van den Staet dese winter wil toe brengen, op de hoop en het vertrouwen dat Haere Ho: Mo: de goetheyd sullen hebben, van my tegens de Maend van Maert, of uyterlyck April naestkomende, te laten repatrieren, en tegens die tydt dese Post met een ander persoon te versien, ende het selve op de receptie deser voor als dan tot myne en der myner gerustheyd vast te stellen, waer toe ick versoecke dat het Uw: Ed: Gest: gelieve het syne te contribueren, &#x27;t geen ick by alle occasien sal trachten te verschuldigen, gelyck ick mede altydt sal betonen dat ick ben
+
+Wel Edele Gestrenge Heer,
+Madrid den 10 October 1674.
+Uw: Ed: Gest: ootmoedigen dienaer,
+A. Paets.
+
+## First Postscript (Scan 0123L, Clear Text)
+
+P.S. Ick soude niet gemanqueert hebben van volgens mynen schuldigen plicht aen Syne Hoogh.t den Heere Prince van Orange van het bovenstaende kennisse te geven, indien ick een chyffer hadde om aen Syne Hoogh.t te konnen schryven, of indien ick wiste dat in desselfs Secretarie het chyffer was &#x27;t geen ick gebruycke, &#x27;t geen ick al voor desen getracht hebbe te weten, en als noch by gelegentheyd seer gaerne sal verstaen.
+
+## Second Postscript (Scan 0123R)
+
+Ick hebbe vergeten aen te roeren dat eenige Heeren in haer discours hebben doen influeeren dat de *mediatie van [336]* en die van *{den Coningh van Engelandt}* niet en waren incompatibel, en dat die beyden souden konnen werden geadmitteert, te weten de eerste by *de rooms catholycce* partyen alleen, en d&#x27;andere by allen; waer op ick hebbe geantwoort dat wel de *{voors.}* *mediatien* niet incompatibel waren by haer selven maer dat die echter verscheyde incongruiteyten souden subject syn ten respecte van de concurrentie van de Ministers *der mediateurs*, en dat wyders daer door genoegsaem soude worden geimpossibiliteert de *negotiatie* op een plaets daer die best soude voegen, het geen my de Admirante van Castilie toestondt.</pre></details>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/paets1674_oct/translation_1674-10-10.md">translation_1674-10-10.md</a></p><pre translate="no"># English Translation of Adriaan Paets to Gaspar Fagel, Madrid, 10 October 1674 (scans 0120R–0123R)
+
+Italicized phrases represent decrypted cipher text; contemporarily glossed 3-digit nomenclator codes appear in *{braces}*; unglossed 3-digit codes remain as `[NNN]` and encipherer slips are marked in place.
+
+## Main Despatch (Scans 0120R–0123L)
+
+Right Honourable Sir,
+
+Immediately upon receipt of Their High Mightinesses&#x27; Resolution of the 10th of last month taken on the subject of the *mediation* in question, I addressed myself to the Queen Regent by a third reasoned memorial, and further supported that memorial with an earnest oral representation to the senior Ministers, all of whom—except the Marquis de Castel Rodrigo, who was indisposed—I conversed with at length on that subject. Their answer was favourable, especially that of *[145]*, who openly acknowledged to me that Her Majesty would have no reason *to reject the mediation of* *{the King of England}*, especially not if *{the Emperor}* should be inclined *to accept it*, of which he declared the Queen as yet had no knowledge. I further represented both to Her Majesty in the aforesaid memorial and orally to the Ministers the necessity and indispensable need for the presence of a Minister of this Crown at the Court of England in the present conjuncture of times and affairs; to which representation the Lord Constable of Castile replied that, given the absence of Don Pedro Ronquillo, who in all likelihood will not be able to depart thither so soon, Her Majesty had ordered the Count of Monterey to fill the aforesaid post with another person during the absence of the said Heer Ronquillo.
+
+If within a few days I do not receive a favourable answer to my aforesaid further memorial concerning the *{said}* *mediation*, I shall reiterate my efforts in that regard and press incessantly for an answer, especially as I perceive that people here would not be disinclined *to drag out the deliberation on it somewhat further* unless I continually urged a speedy resolution—which will now be more necessary than ever before, as Your Excellency will easily gather from what follows.
+
+I informed the Clerk (Griffier) by my letter of the 26th of last month that the Lord Constable of Castile had notified me in the name of Her Majesty that she had resolved that this Crown&#x27;s Armada and galleys in Catalonia should immediately *proceed to Messina* in order *to suppress by arms* the *dangerous rebellion* broken out there, and that His Excellency had requested me on Her Majesty&#x27;s behalf to write to Lieutenant-Admiral Tromp and Count van Hornes to persuade them to proceed thither as well for the aforesaid purpose with 25, or else 20 *or* 12 *ships of the same* along with a considerable *number of land troops*, leaving *two regiments of Germans* in Barcelona in the service of the Duke of San Germán. Since then I have received a letter from Count van Hornes from Barcelona dated the 27th of last month, notifying me that provisions were only brought aboard at Cadiz on the 6th of that month, and that although much was still lacking in those provisions, they sailed with the Fleet from Cadiz on the 7th, and owing to contrary winds arrived in Barcelona only on the 24th, whence they departed on the 25th for Rosas along with ten galleys of this Crown, which—as Their High Mightinesses&#x27; Consul at Barcelona writes to me in his letter of the 29th of last month (to which Count van Hornes referred me for shortness of time)—the commanders of the States&#x27; Fleet had at last obtained *after many debates and protests against* the General of the Spanish Galleys. Although from this news I could not conclude that any change had occurred in Her Majesty&#x27;s aforesaid Resolution—since that news was only one day older than my letters communicating Her Majesty&#x27;s resolution to the said commanders—reasons subsequently came to my attention from which I imagined I could conclude not without foundation that the said Resolution would be altered in part: namely, a gentleman of the Council of War here informed me that that Council had advised Her Majesty by an express *Consulta* that, for carrying out the previously projected designs, she *ought to leave some galleys with* *{Their High Mightinesses}* *in Catal[o]nia*. Being thus rendered very uncertain about the true state of so important an affair, I deemed it my bounden duty, before the departure of the post, to address myself on this matter to the Lord Constable of Castile in order to be informed of Her Majesty&#x27;s true intention, so that I might be able to report truthfully to the State on an affair of such weight. That gentleman met my inquiry with a discourse that *surprised me not a little*, declaring to me outright that not only had the moving cause of the aforesaid Resolution not changed, but on the contrary the *seditious commotions of* *{the Kingdom of Sicily}* *had become so fearful* that, for lack *of prompt and effective remedies*, not only *would* that *island fall away from this Crown*, but furthermore the *sparks* of *the fire of rebellion* *would fly over* to other *dominions of this Monarchy in [334]*, with danger *of losing everything that* *{the King of Spain}* *possesses there*: adding that, if the *{aforesaid}* *rebellion* continued, this Crown would be *unable* to make *an advantageous* *{Peace}* with *{the King of France}*, and likewise *incapable of contributing anything toward defraying the expenses of the* *{War}* *in the Netherlands*, and that consequently the common cause had the utmost interest in having the *arms of* *{Their High Mightinesses}* employed to *[qu]ench* so *damaging a fire*; at the same time assuring me in Her Majesty&#x27;s name that I could render her no more agreeable service than to represent the *importance of this affair* to Their High Mightinesses, and that Her Majesty would take it as the *utmost benefit she could ever receive from the State if they would send the fleet over to* *{Messina}* *for the* *{aforesaid}* *purpose and have it winter in th[a]t kingdom*.
+
+I declared thereupon that these *misfor[t]unes afflicted me very sensibly*, not only for the *misfortune* of this Crown, but also because I saw *frustrated* thereby the *only hope* that still *remained* to us from the expedition of the States&#x27; Fleet—adding that it would be no matter of slight difficulty *to have the fleet winter here*, yet that I would nevertheless represent everything to the State.
+
+I do believe that these matters are perhaps somewhat amplified and exaggerated in order to make the *assistance of the fleet* all the more necessary, yet I do not doubt the truth of the substance of the discourse, as that same truth is confirmed to me from all sides.
+
+It seems to me that these *unfortunate events* ought to make this Queen *ready* to *accept* the *{said}* *mediation in order to gain a freer hand through a* *{Peace}*; yet I greatly doubt whether the belief that perhaps *durante bello* *the assistance of* *{Their High Mightinesses}* *would be more prompt* to remove the aforesaid *embarrassment* for the benefit of the common cause will not make the work of *{Peace}* somewhat difficult here—which time will tell.
+
+Meanwhile I shall not fail to do everything in my power to move Her Majesty first to the *acceptance of the* *{aforesaid}* *mediation*, and subsequently also to whatever Their High Mightinesses shall judge serviceable to the *work of* *{Peace}*, to which I very gladly wish to devote this winter in the service of the State, in the hope and trust that Their High Mightinesses will have the goodness to let me return home toward the month of March, or at the latest April next, and to fill this post with another person by that time, and to settle this upon receipt hereof for my own and my family&#x27;s peace of mind—to which I request Your Excellency to be pleased to lend your support, which I shall endeavour to repay on all occasions, just as I shall always show that I am,
+
+Right Honourable Sir,
+Madrid, 10 October 1674.
+Your Excellency&#x27;s humble servant,
+A. Paets.
+
+## First Postscript (Scan 0123L, Clear Text)
+
+P.S. I would not have failed, according to my bounden duty, to inform His Highness the Prince of Orange of the above, if I had a cipher in which to write to His Highness, or if I knew that his Secretariat possessed the cipher which I use—which I have already tried to find out before, and would still very gladly learn on occasion.
+
+## Second Postscript (Scan 0123R)
+
+I forgot to mention that some gentlemen let slip in their discourse that the *mediation of [336]* and that of *{the King of England}* were not incompatible, and that both could be admitted—namely the first by *the Roman Catholic* parties alone, and the other by all; to which I replied that although the *{aforesaid}* *mediations* were not incompatible in themselves, they would nevertheless be subject to various incongruities with respect to the rivalry among the Ministers *of the mediators*, and furthermore that this would virtually render impossible the *negotiation* at a place where it would best suit—which the Admiral of Castile conceded to me.</pre></details>
+<p class="ftext">Key: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/paets1674_oct/key.tsv">key.tsv</a></p>
+<!-- texts:end -->
+<!-- replay:start -->
+<figure class="sreplay" data-src="steps/paets1674-oct.json"></figure>
+<!-- replay:end -->
 <h2 id="sources"><span class="num">06</span> Sources</h2>
 <ul>
 <li>Nationaal Archief, <i>Raadpensionaris Fagel</i>, NL-HaNA 3.01.18 inv. 385, scans <a href="https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/%40385/file/NL-HaNA_3.01.18_385_0120">0120</a> to <a href="https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/%40385/file/NL-HaNA_3.01.18_385_0123">0123</a>, docket on <a href="https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/%40385/file/NL-HaNA_3.01.18_385_0124">0124</a>. The scans are released as CC0 1.0.</li>
@@ -70,6 +336,26 @@
 <li>Contribution: <a href="https://github.com/minimumnz">minimumnz</a>, by pull request #1488.</li>
 </ul>
 <p class="muted">Working files: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/paets1674_oct"><code translate="no">targets/paets1674_oct/</code></a> (notes, key, transcription, decryption, reading, translation, profile).</p>
+<!-- cite:start -->
+<details class="cite" id="cite"><summary>Cite this page</summary>
+<p class="citetext">minimumnz, “Adriaan Paets to Gaspar Fagel, Madrid, 10 October 1674 (NL-HaNA 3.01.18 inv. 385)”, Cyphersolver, posted 8 December 2026, repository commit aa8ca6e7d7, https://cyphersolver.com/paets1674-oct.html.</p>
+<p class="citebtns"><button type="button" data-copy="minimumnz, “Adriaan Paets to Gaspar Fagel, Madrid, 10 October 1674 (NL-HaNA 3.01.18 inv. 385)”, Cyphersolver, posted 8 December 2026, repository commit aa8ca6e7d7, https://cyphersolver.com/paets1674-oct.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-paets1674-oct,
+  author = {minimumnz},
+  title = {Adriaan Paets to Gaspar Fagel, Madrid, 10 October 1674 (NL-HaNA 3.01.18 inv. 385)},
+  year = {2026},
+  howpublished = {Cyphersolver},
+  note = {posted 8 December 2026, repository commit aa8ca6e7d7},
+  url = {https://cyphersolver.com/paets1674-oct.html}
+}">Copy BibTeX</button></p>
+</details>
+<!-- cite:end -->
 </main>
-<!-- site:footer -->
+<footer><div class="in">
+  <span>Daniel Bourdeau, September 2026 &middot; Text released under CC BY 4.0 &middot; Nationaal Archief, The Hague (CC0 1.0); images not reproduced</span>
+  <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="breant1673.html" rel="prev">&larr; Br&eacute;ant to R&eacute;veillon 1673&ndash;74 1673&ndash;74</a><a href="paets1674-oct24.html" rel="next">Paets to Fagel 1674 (24 Oct) 24&ndash;25 Oct 1674 &rarr;</a><a href="https://github.com/dbourdeau/cyphersolver/issues/new?template=verification.yml&amp;title=Verification%3A+paets1674-oct&amp;page=https%3A%2F%2Fcyphersolver.com%2Fpaets1674-oct.html" rel="noopener">Contest or verify this reading &#8599;</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="feed.xml">Feed</a><a href="#top">Top &uarr;</a></nav>
+</div></footer>
+<script src="cipher-reveal.js?v=2ca93935" defer></script>
+<script src="solve-replay.js?v=15ad66bb" defer></script>
+<script src="zoom.js?v=15ad66bb" defer></script>
+<script src="site.js?v=15ad66bb"></script>
 </body></html>
