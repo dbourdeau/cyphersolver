@@ -16,6 +16,10 @@ PAGES = [
          title='Two fragments of a Cairo Genizah cipher recipe book',
          blurb='A repeated word on the Cambridge strip and a provisional incense list on the reverse of the New York strip. Both carry a heading for ophthalmia.',
          quote='&ldquo;quickly, quickly&rdquo;', rights='Jewish Theological Seminary, ENA 3211.2'),
+    dict(slug='perf844', label='The Ihnās papyrus', year='9th c.', y=850, place='Ihnās, Egypt', st='stuck', stt='attempted, open',
+         title='The secret writing on the Ihnās papyrus (Vienna PERF 844)',
+         blurb='Eleven lines precede an ordinary Arabic letter. A six-sign group matches a historical example, but the rest of the passage remains unread.',
+         quote='', rights='Austrian National Library, A.P. 11016, and Karabacek, exhibition catalogue (1894), p. 226.'),
     dict(slug='oslo365', label='Michigan–Oslo papyrus', year='2nd century CE', y=150, place='Egypt', st='stuck', stt='open investigation',
          title='Five line endings on the Michigan–Oslo papyrus', blurb='A name in the Isis spell on the front fits two tentative letters on the back. A third would have to be beta where the editor reads tau.', quote='', rights='Letter alignment from GEMF 8'),
     dict(slug='jerash749', label='Jerash silver scroll', year='Before 749 CE', y=749, place='Jerash, Jordan', st='stuck', stt='open investigation',
@@ -4249,6 +4253,7 @@ IMAGES['tsnsj479'] = None
 
 IMAGES['barlow1812'] = ('barlow1812_cipher.jpg', 'Frame 0232, right page: the coded paragraph of 25 September 1812, &ldquo;The great object of 1114,703,815,1156&rdquo;', 'US National Archives, RG 59, Despatches from US Ministers to France vol. 13, M34 roll 16 frame 0232 (right page), via catalog.archives.gov')
 
+IMAGES['perf844'] = None
 IMAGES['jerash749'] = None
 
 IMAGES['breant1673'] = None
