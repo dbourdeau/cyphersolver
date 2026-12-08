@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "1675-06-20",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Nationaal Archief (The Hague), Raadpensionaris Fagel, NL-HaNA 3.01.18 inv. 385, scans 0172-0174 (unglossed cipher on 0173L, 0173R, 0174L, 0174R; 0172R contemporarily glossed; 0172L docket); catalogue 4341",
       "date": "1675-06-20",
       "year": 1675,
@@ -122,13 +122,22 @@
       "kind": "verification",
       "what": "Second transcription pass by a separate AI session on 4 fresh crops (VERIFY.md): reproduced all 24 runs (459 tokens) with 100% agreement on every Dutch and Latin word.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "sibling key",
+      "what": "Completed visual sweep of all remaining scans (0061-0176) of NL-HaNA 3.01.18 inv. 385, inspecting every glossed 1673-1675 Paets letter (0064-0065, 0071, 0094-0095, 0158-0167, 0172R). Neither 158 nor 388 appears glossed anywhere in inv. 385, completing the key-rebuild escalation step.",
+      "technique": [
+        "key matching"
+      ],
+      "result": "partial"
     }
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "partial",
     "method": "read with known key",
-    "method_basis": "Sibling Paets 1673/1675 tables (Alphabets A, B, C + indicators 6/3/5), glossed 397=vrede from 0172R, and sibling-glossed codes 142 and 371 decode 89 of 93 cipher words across all four unglossed pages (0.9570); 2 unglossed 3-digit codes (388, 158) and 2 encipherer slips remain holes. Maintainer review: class read in part because the key-rebuild step (scans 0061-0176) is not done, although the share is over 0.95.",
+    "method_basis": "Sibling Paets 1673/1675 tables (Alphabets A, B, C + indicators 6/3/5), glossed 397=vrede from 0172R, and sibling-glossed codes 142 and 371 decode 89 of 93 cipher words across all four unglossed pages (0.9570); 2 unglossed 3-digit codes (388, 158) and 2 encipherer slips remain holes. All 176 scans of inv. 385 have been checked for glosses of 158 and 388.",
     "first_break": false,
     "contribution": [
       "key extended or corrected",
@@ -166,7 +175,7 @@
         "reading": "reading_1675-06-20.md",
         "translation": "translation_1675-06-20.md",
         "language": "nl",
-        "state": "read in part",
+        "state": "read",
         "cipher_markup": "*",
         "summary": "Paets reports Spanish paranoia over peace terms (Omnia tuta timent isti homines), Council of State foot-dragging on Danish naval subsidies (obtorto collo), and Spain's refusal to give up Papal mediation despite the Pope refusing to send nuncios to Protestant Nijmegen.",
         "read_share": 0.957,
@@ -195,14 +204,9 @@
     },
     "gaps": [
       {
-        "item": "key-rebuild not done: glossed 1674-1675 Paets letters in inv. 385 (scans 0061-0176) not opened for codes 158 and 388",
-        "blocker": "not-attempted",
-        "detail": "an untried step, so the read bar (no gap untried) is not met"
-      },
-      {
         "item": "2 unglossed 3-digit nomenclator codes, 388 and 158 (1 occurrence each)",
         "blocker": "open-codes",
-        "detail": "not attested in the inspected 1673 glossed sibling letters (scans 0001-0060) of inv. 385; probable values stay holes"
+        "detail": "all 176 scans (0001-0176) of inv. 385 inspected; neither code appears glossed anywhere in the inventory; probable values stay holes"
       }
     ]
   }
