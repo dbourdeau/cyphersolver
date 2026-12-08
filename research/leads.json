@@ -69489,6 +69489,85 @@
    "ark": "",
    "scored": "vetted",
    "repository": "ags"
+  },
+  {
+   "id": 5281,
+   "counted": false,
+   "year": 1942,
+   "date": "2 November 1942",
+   "title": "Vojtech Tuka’s solved cipher circular 38170 to six Slovak legations",
+   "correspondents": "Vojtech Tuka and the Slovak Foreign Ministry → Slovak legations in Rome, Madrid, Sofia, Bucharest, Zagreb and Budapest",
+   "place": "Bratislava to six Slovak legations",
+   "language": "Slovak (probable)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Slovenský národný archív, Bratislava, Ministerstvo zahraničných vecí, box 41, registration 38170, four destinations",
+   "folio_note": "One sheet contains four complete versions under shared registration 38170. Rome R 690 SEEIA PTNRK MJOTS, Madrid 185 TILJJ ACOLE ECENS, Sofia R 2100 UMJJJ UPCAC SEDSY, Bucharest jún 285 NUEGZ EBIAO UNFRO. The June inscription appears on the Bucharest wire. All four versions count as one case because the dispatch number is shared.",
+   "cls": "C",
+   "status": "A contemporary clear draft survives with the matching six-destination ciphertext series.",
+   "why": "One sheet contains four complete versions under shared registration 38170. Rome R 690 SEEIA PTNRK MJOTS, Madrid 185 TILJJ ACOLE ECENS, Sofia R 2100 UMJJJ UPCAC SEDSY, Bucharest jún 285 NUEGZ EBIAO UNFRO. The June inscription appears on the Bucharest wire. All four versions count as one case because the dispatch number is shared.",
+   "importance": 3,
+   "solvability": 3,
+   "difficulty": 4,
+   "score_note": "The published facsimile is sufficiently legible to transcribe. The wartime context and archive reference are explicit, with exact date and settings still to be established.",
+   "verify": "Transcribe all four versions and compare their contents under the possibility of parallel encipherments. Check box 41 for a dated register and contemporary clear counterpart.",
+   "source": "Eugen Antal, Pavol Zajac and Otokar Grošek, “Diplomatic Ciphers Used by Slovak Attaché During the WW2,” HistoCrypt 2020, fig. 7, p. 30.",
+   "links": [
+    {
+     "label": "Published original facsimile, figure 7",
+     "href": "https://ep.liu.se/ecp/171/004/ecp2020_171_004.pdf#page=10"
+    },
+    {
+     "label": "HistoCrypt article conclusion",
+     "href": "https://ep.liu.se/ecp/171/004/ecp2020_171_004.pdf#page=7"
+    },
+    {
+     "label": "Matching original ciphertext and clear draft, HCPortal 215",
+     "href": "https://crypto.hcportal.eu/dashboard/cryptograms/215"
+    },
+    {
+     "label": "Clear dispatch draft",
+     "href": "https://api.hcportal.eu/media/584/conversions/72501655399047-large.jpg"
+    },
+    {
+     "label": "Dated folio with 2 November 1942 annotation",
+     "href": "https://api.hcportal.eu/media/583/conversions/40471655399045-large.jpg"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "gate": 1,
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "read",
+    "seen": {
+     "kind": "scan",
+     "where": "https://ep.liu.se/ecp/171/004/ecp2020_171_004.pdf#page=10",
+     "extent": "One sheet contains four complete versions under shared registration 38170. Rome R 690 SEEIA PTNRK MJOTS, Madrid 185 TILJJ ACOLE ECENS, Sofia R 2100 UMJJJ UPCAC SEDSY, Bucharest jún 285 NUEGZ EBIAO UNFRO. The June inscription appears on the Bucharest wire. All four versions count as one case because the dispatch number is shared.",
+     "cipher": "One sheet contains four complete versions under shared registration 38170. Rome R 690 SEEIA PTNRK MJOTS, Madrid 185 TILJJ ACOLE ECENS, Sofia R 2100 UMJJJ UPCAC SEDSY, Bucharest jún 285 NUEGZ EBIAO UNFRO. The June inscription appears on the Bucharest wire. All four versions count as one case because the dispatch number is shared."
+    },
+    "prior_art": {
+     "decode": "No exact indexed DECODE match found by case title, registration or opening groups.",
+     "tomokiyo": "No exact indexed Cryptiana match found by registration or opening groups.",
+     "lasry": "No exact indexed case match found by registration or opening groups.",
+     "edition": "HCPortal record 215 reproduces a contemporary complete clear draft and the exact six matching coded witnesses of registration 38170.",
+     "literature": "The historical draft asks each of the six legations to check the latest local diplomatic list for a German police attaché and reply promptly. Four of these ciphertexts are reproduced in HistoCrypt 2020 figure 7."
+    },
+    "key_check": "Rome and Sofia have the R indicator. The authors document R as triple columnar transposition. The Madrid and Bucharest systems and all working keys for this witness are unverified.",
+    "duplicates": "The HistoCrypt page and HCPortal scans reproduce the exact same Rome, Madrid, Sofia and Bucharest ciphertext openings. HCPortal also shows Zagreb and Budapest. They are one circular.",
+    "searches": [
+     {
+      "query": "28041 38170 CZJCK LZLSA SEEIA PTNRK TILJJ ACOLE UMJJJ UPCAC NUEGZ EBIAO Tuka historical cipher decipherment",
+      "result": "The authors explicitly identify surviving wartime telegrams as an open challenge in their conclusion. Figures 6 and 7 print ciphertext without running plaintext. No exact public reading was identified by registration, opening groups, or author/topic search."
+     }
+    ],
+    "closed": "HCPortal #215 matches the ciphertext openings and preserves the complete contemporary clear draft."
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "unidentified"
   }
  ]
 }
