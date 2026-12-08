@@ -1,10 +1,10 @@
 """Own replay (not the contributor's script) for Craig Vander Galien's edition of Figueroa to Alba, Genoa, 20 Aug 1548 (AGS
 Estado 1380, ff. 7-8, issue #1386): applies his frozen key plus the 1548 overlay (key files filed under
-targets/eraso1552/contributor_cvg/key/) to the sign ledger cvg_1548/tokens_final.tsv, line by line, and compares the result with
-the printed reading cvg_1548/plaintext_final.txt (spaces, brackets and doubt marks removed). It tests that ledger, key and
+targets/eraso1552/contributor_cvg/key/) to the sign ledger figueroa1548/tokens_final.tsv, line by line, and compares the result with
+the printed reading figueroa1548/plaintext_final.txt (spaces, brackets and doubt marks removed). It tests that ledger, key and
 printed reading agree with one another, not that the ledger agrees with the images (PARES was not reachable). Also counts the
 signs of K4.tsv (this folder's key of 14 Nov 2026) whose label also occurs in his key and the share with the same value.
-Run from the repository root: python -I targets/figueroa1534/replay/replay_1548.py"""
+Run from the repository root: python -I targets/eraso1552/replay/replay_1548.py"""
 import json, csv, collections, re, difflib
 K = 'targets/eraso1552/contributor_cvg/key/'
 k = json.load(open(K + 'key_frozen.json', encoding='utf-8')); ov = json.load(open(K + '1548-final-changes.json', encoding='utf-8'))
@@ -14,7 +14,7 @@ for sec in ('letters', 'doubles', 'syllables', 'nomenclator'):
 base = dict(tab)
 for sec in ov:
     tab.update(ov[sec])
-rows = list(csv.DictReader(open('targets/figueroa1534/cvg_1548/tokens_final.tsv', encoding='utf-8'), delimiter='\t'))
+rows = list(csv.DictReader(open('targets/eraso1552/figueroa1548/tokens_final.tsv', encoding='utf-8'), delimiter='\t'))
 print('ledger rows', len(rows), dict(collections.Counter(r['kind'] for r in rows)), dict(collections.Counter(r['split'] for r in rows)))
 out = collections.defaultdict(str); miss = collections.Counter()
 for r in rows:
@@ -25,7 +25,7 @@ for r in rows:
             miss[r['shape']] += 1; v = '?'
         out[key] += v if r['kind'] == 'cipher' else '[' + v + ']'
 pt = {}
-for l in open('targets/figueroa1534/cvg_1548/plaintext_final.txt', encoding='utf-8'):
+for l in open('targets/eraso1552/figueroa1548/plaintext_final.txt', encoding='utf-8'):
     m = re.match(r'(\d+)\.(\d+) (.*)', l)
     if m:
         pt[(int(m.group(1)), int(m.group(2)))] = m.group(3)

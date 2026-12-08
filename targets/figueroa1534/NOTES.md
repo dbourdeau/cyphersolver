@@ -69,45 +69,15 @@ That check has since been made (next section).
   according to Tomokiyo; not opened.
 - Estudios Románicos 34 (2025), Luo (2021), CODOIN: not searched this session.
 
-## Figueroa to Alba, Genoa, 20 August 1548 (AGS Estado 1380, ff. 7-8): Craig Vander Galien's edition (issue #1386, 7 Dec 2026)
+## Figueroa to Alba, Genoa, 20 August 1548 (AGS Estado 1380, ff. 7-8): moved to `targets/eraso1552/` (8 Dec 2026, round 26)
 
-Craig Vander Galien (GitHub CraigVG) published, with AI tools under his direction, an edition of this one item of entry 744
-together with the Eraso memorandum (entry 840, now `targets/eraso1552/`), Zenodo 10.5281/zenodo.24907480, CC BY 4.0. His files as
-downloaded on 7 Dec 2026 are in `cvg_1548/` (sign ledger `tokens_final.tsv`, `plaintext_final.txt`, Spanish `spanish.md` and
-English `english.md`, apparatus, commentary, his prior-art search, `metrics_final.json`); the frozen key and the 1548 overlay are
-in `targets/eraso1552/contributor_cvg/key/`. Not filed: his code, README and the review and collation files, which name the AI
-tools by product.
-
-- The letter (Genoa, 20 Aug 1548, to the Duke of Alba) is in the Imperial cipher of 1544-1554, as Tomokiyo's table above has it.
-  The reading weighs Andrea Doria's role in securing Genoa before Philip arrives and the troops for the guard (the King of
-  France at Turin, Prince Maximilian: consistent with August 1548). The Spanish text has a clear opening, closing and address;
-  nine positions carry uncertainty marks (two physical gaps in the paper, one unattested codeword, an uncertain ligature).
-- His account of the key: the published key (AGS D/00203, Meister, Bertomeu Masia, Tomokiyo) with Spanish adaptations (`jo`,
-  `nn` = n tilde, a few expressions); after development on images 1-3 the adaptations were tested on images 4-5, coverage of
-  Spanish words of at least four letters 58.16%, above all 999 shuffled keys (his figures, not re-run).
-- Replay here (`replay/replay_1548.py`, output `replay/replay_1548.out`): his frozen key plus the 1548 overlay applied to his
-  ledger reproduces the printed reading in 100 of 109 lines exactly and 0.996 length-weighted; the unmatched signs are the three
-  `GAP` marks and one codeword. This tests ledger, key and reading against each other, not the ledger against the manuscript
-  (not compared with the images; PARES not reachable here). His key and `validation/K4.tsv` use different sign labels: 23 labels
-  are shared, 19 with the same value; no conclusion is drawn.
-- Nothing else in this folder is a complete text of one letter of entry 744 (the other transcriptions are partial or by shape
-  only); "first reading" is the contributor's candidate wording, not adopted. Two printed works are still to be
-  checked for this letter (his words): the 1952 *Epistolario del III Duque de Alba* and Magdaleno's catalogue, neither digitised.
-- The state is decoded, not read: no word has been counted by the 19 Nov rule. Page owed after the count and after a person's
-  comparison with the images; entry 744 stays a multi-item entry.
-
-## Contributor's recount of the 1548 letter (issue #1386, 7 Dec 2026, round 20; his figures, not re-run)
-
-Craig Vander Galien counted the 1548 letter (clear opening, closing and five embedded clear items excluded; keyed titles at their
-expanded length; the bare tear at 3.03.18 as one unresolved word): 852 cipher words, 822 sure, 1 probable, 27 restored, 2
-unresolved, **96.48%** sure, by his count over the 95% bar. The figure applies only to this letter, not to the other 19 records of
-entry 744.
-
-Here: recorded. Our replay (above) reproduces the printed reading from his ledger and key, not the ledger from the manuscript, and
-we have not recounted words (his Spanish text and apparatus are in `cvg_1548/`; PARES images not reachable). If a replay confirms
-the share, the 1548 letter would meet the share part of the read bar, but the letter is one item of a 20-item entry whose other
-records are not read, so the target class would not change; a split of the 1548 letter into its own folder (one-key rule: it
-shares the Imperial cipher with Eraso) is the maintainer's decision. The class stays "not read" for now.
+Craig Vander Galien's edition of this one item of entry 744 (issue #1386; files first filed here as `cvg_1548/` on 7 Dec 2026)
+is in the Imperial cipher of 1544-1554 with the same frozen key as his edition of the Eraso memorandum (entry 840). Under one key,
+one entry, the letter, its files (now `targets/eraso1552/figueroa1548/`), its replays (`targets/eraso1552/replay/replay_1548.py`,
+`replay_counts_1548.py`), its profile document and steps, and the two sections that stood here are in `targets/eraso1552/`. There
+its word count was replayed from his word list (822 of 852 words sure, 96.48%) and the letter is written up. It stays an item of
+catalogue entry 744; the other 19 records are untouched. The other Imperial-cipher items of this folder (1379-1383) share the key
+family too; whether they should join that folder when read is left open (this folder's K4.tsv uses a different sign-label vocabulary).
 
 ## Remaining gaps
 
@@ -115,6 +85,9 @@ shares the Imperial cipher with Eraso) is the maintainer's decision. The class s
   11 Nov 2026 (connection reset on `catalogo/description/<id>` and `catalogo/show/<id>`, HTTP 429 on the home page;
   four requests in all, then stopped). Earlier sessions reached PARES only through a Spanish exit
   (`research/vetting_2026-10/BRIEF.md`). Claude in Chrome was not available in this session.
+- **PARES reachable again (8 Dec 2026, round 26):** with the contributor's recipe (open `catalogo/show/<id>` first, then
+  `ViewImage.do` in the same cookie session, over IPv4) the images of 3563861 and 3567239 downloaded; the access blocker above may
+  be lifted for the other records, not tried for them.
 - **Tomokiyo's five key images not transcribed.** No blocker since 11 Nov 2026 (they download with a browser user
   agent and referer, see the integration check); not done because no ciphertext is in hand to test them on.
 - **1386,1 and 1386,92 (1557): cipher not identified.** Candidates named above, untested.
