@@ -126,5 +126,9 @@ attempt, not as verification.
 
 ## Credits
 
-NikhilAPatel, with an AI model: transcription, key table, reading and English translation. Brice Dudout: the lead, the pointer
-to the 28 April letter as key source and several anchors (issue #1215).
+NikhilAPatel, with an AI model: transcription, key table, reading and English translation (roles `solution` and `transcription`).
+Brice Dudout: the lead, the pointer to the 28 April letter as key source and several anchors (issue #1215; role `new cipher`).
+The roles were changed in the maintainer review of 8 Dec 2026 (issue #1516) from `new cipher with solution` and `pointer`:
+the 9 April letter was reported by Dudout on 3 Dec and recorded as lead 4018 on 5 Dec, before issue #1387 (6 Dec), and no
+earlier catalogue entry, lead, target or DECODE record covered it, so under CONTRIBUTING "How credit is recorded" (#969) the
+finder takes `new cipher` and the reader `solution`.
