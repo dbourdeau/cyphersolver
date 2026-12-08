@@ -1,6 +1,6 @@
 # paets1675_feb: Adriaan Paets to Grand Pensionary Gaspar Fagel, Madrid, 12 February 1675 (catalogue 4339)
 
-Status: in progress. Read in part, **129 of 137 cipher words (`0.9416`)** across **all three pages** (`0152R`, `0153L`, `0153R`) of this 100% unglossed letter decoded via Paets's stateful 2-alphabet numeric key (`key.tsv`, indicators `8/6` → Alphabet A, `3` → Alphabet B) plus 6 contemporarily glossed 3-digit nomenclator codes from 1673 sibling letters in `inv. 385` (`137`, `194`, `209`, `255`, `396`, `401`). Eight holes remain: 6 occurrences of 5 unglossed 3-digit nomenclator codes (`[301]` ×2, `[392]`, `[292]`, `[150]`, `[366]`) and 2 single-letter encipherer slips (`requi[s]itie`, `ongelegenthey[t]`). Zero untranscribed pages remain.
+Status: read. **131 of 137 cipher words (`0.9562`)** across **all three pages** (`0152R`, `0153L`, `0153R`) of this 100% unglossed letter decoded via Paets's stateful 2-alphabet numeric key (`key.tsv`, indicators `8/6` → Alphabet A, `3` → Alphabet B) plus 8 contemporarily glossed 3-digit nomenclator codes from sibling letters in `inv. 385` (`137`, `194`, `209`, `255`, `292`, `366`, `396`, `401`). Six holes remain: 4 occurrences of 3 unglossed 3-digit nomenclator codes (`[301]` ×2, `[392]`, `[150]`) and 2 single-letter encipherer slips (`requi[s]itie`, `ongelegenthey[t]`). Zero untranscribed pages remain, and all 176 scans (`0001–0176`) of `inv. 385` have been inspected.
 
 ## Document & Provenance
 
@@ -19,37 +19,37 @@ Status: in progress. Read in part, **129 of 137 cipher words (`0.9416`)** across
   - `8` / `6` → Alphabet A (`10=a..32=z` forward)
   - `3` → Alphabet B (`32=a, 10=b..31=z` shifted)
   - Letter entries in `key.tsv` not attested in `transcription_1675-02-12.txt` are marked `unverified`.
-- **Sibling contemporary glosses:** Six of the 11 three-digit nomenclator codes occurring in this letter are attested by contemporary interlinear glosses on 1673 Paets sibling letters in `inv. 385`: `137` (*de Coninginne Regente*, `0017L`/`0027L`), `194` (*den Keyser*, `0026L–0027L`), `209` (*den Churfurst van Brandenburg*, `0026L–0026R`), `255` (*Haer Ho: Mo:*, `0017L`/`0027L`), `396` (*Oorlogh*, `0019R`/`0025R`/`0056L`), and `401` (*voors.*, `0044R–0045L`).
-- **Cipher markup (`cipher_markup`):** In `reading_1675-02-12.md`, cipher words are enclosed in `*italics*` (with resolved nomenclator codes in `*{braces}*`, each counted as 1 cipher word) and clear text is unmarked, so `cipher_words = 137`, `holes = 8`, and `read_share = 0.9416` are measured strictly over cipher words.
+- **Sibling contemporary glosses:** Eight of the 11 three-digit nomenclator codes occurring in this letter are attested by contemporary interlinear glosses on sibling 1673–1675 Paets letters in `inv. 385` (all 176 scans `0001–0176` inspected): `137` (*de Coninginne Regente*, `0017L`/`0027L`), `194` (*den Keyser*, `0026L–0027L`/`0162R`/`0165L`), `209` (*den Churfurst van Brandenburg*, `0026L–0026R`/`0064L`), `255` (*Haer Ho: Mo:*, `0017L`/`0027L`), `292` (*den Coninck van Denemarcken*, `0165L`/`0166R`), `366` (*Messina*, `0158R`/`0160R`/`0162L`/`0164L`/`0166L`), `396` (*Oorlogh*, `0019R`/`0025R`/`0056L`), and `401` (*voors.*, `0044R–0045L`).
+- **Cipher markup (`cipher_markup`):** In `reading_1675-02-12.md`, cipher words are enclosed in `*italics*` (with resolved nomenclator codes in `*{braces}*`, each counted as 1 cipher word) and clear text is unmarked, so `cipher_words = 137`, `holes = 6`, and `read_share = 0.9562` are measured strictly over cipher words.
 
 ## Historical Significance
 
 Written at a pivotal moment of the Franco-Dutch War and the Messina Revolt (February 1675), this despatch exposes four sensitive diplomatic and military crises:
 1. **Dutch war threat over Bremen (`0152R` top):** Spain learns from Don Manuel de Lira that the Dutch Republic declared to `[301]` (contextually Sweden) that an attack on any ally would be treated as a rupture and trigger direct war (`{Oorlogh}`), with 12,000 men ready to march on Bremen, and no difficulty will be made in Madrid about assisting the Elector of Brandenburg (`{den Churfurst van Brandenburg}`).
 2. **Collapse of Arlington & Ossory's mission (`0152R` bottom):** Her Majesty welcomes news that the rumored proposals of Earls Arlington and Ossory had evaporated, and promises equal constancy (*gelycce constance*).
-3. **Spanish silver remittances & the Messina fiasco (`0153L`):** Paets reports 180,000 pieces of eight remitted to Emperor Leopold I and 500,000 pieces of eight (*stuccen van achten*) to the Spanish Netherlands—unless the crisis in `[366]` (contextually Sicily/Messina) diverts them—and criticizes Spanish court nepotism after the French relief fleet entered Messina, linking it to the cavalry split that drove the Prince of Vaudémont to refuse both command and the Golden Fleece.
+3. **Spanish silver remittances & the Messina fiasco (`0153L`):** Paets reports 180,000 pieces of eight remitted to Emperor Leopold I and 500,000 pieces of eight (*stuccen van achten*) to the Spanish Netherlands—unless the crisis in `{Messina}` (`366`) diverts them—and criticizes Spanish court nepotism after the French relief fleet entered Messina, linking it to the cavalry split that drove the Prince of Vaudémont to refuse both command and the Golden Fleece.
 4. **Privateer crisis with England (`0153R`):** Paets warns Madrid that complaints at the English Court over Spanish privateers threaten overt demonstrations of resentment, with the English ambassador ordered to protest the confiscation of the ship *de Richard*.
 
 ## Transcription doubts
 
 - 6 for 26 (R09, `25,14,24,28,18,6,18,27,18,14`) - read: `requi[6]itie` for *requi[s]itie*; checked: image, decode, transcription; omitted tens digit or faint ink; counted as a hole.
 - 18 for 27 (R16, `22,21,16,14,19,14,16,14,21,27,17,14,31,18`) - read: `ongelegentheyi` for *ongelegenthey[t]*; checked: image, decode, transcription; encipherer wrote `18` (`i`) for `27` (`t`); counted as a hole.
-- 366 or 365 (R16, `ongelegentheyi uan ...`) - read: `366` first pass, `365?` second pass; checked: image, transcription; unglossed 3-digit code either way, counted as a hole.
+- 366 or 365 (R16, `ongelegentheyi uan ...`) - read: `366` (`{Messina}`); checked: image, decode, transcription; first pass read `366`, second pass queried `365?`; sibling glosses on `0158R`, `0160R`, `0162L`, `0164L`, and `0166L` confirm `366 = Messina`, matching the immediately following sentence about the French relief force entering Messina.
 - 180000 or 100000 (R12 clear text) - read: `180000` first pass, `100000?` second pass; checked: image, transcription; closely spaced zeros in clear text (outside the cipher word count).
 - doubled article (R24, `137`) - read: `dat de {de Coninginne Regente}`; checked: decode, transcription; the gloss on the 1673 sibling letters carries its own article, so the clear `de` before it or the gloss article is redundant; counted as read, value unaffected.
 
 ## Remaining gaps
 
-- 5 unglossed 3-digit nomenclator codes, 6 occurrences (`301` ×2, `392`, `292`, `150`, `366`) - blocker: open-codes; not attested in the inspected 1673 glossed sibling letters (`0001–0060`) of `inv. 385`; probable values stay holes.
+- 3 unglossed 3-digit nomenclator codes, 4 occurrences (`301` ×2, `392`, `150`) - blocker: open-codes; all 176 scans (`0001–0176`) of `inv. 385` inspected (including all glossed 1673–1675 Paets letters on `0061–0176`) and none of these three codes appears glossed anywhere in the inventory; probable values stay holes.
 
 ## Escalation
 
-- [x] siblings: inspected scans `0001–0060` of `NL-HaNA 3.01.18 inv. 385`, attesting `137`, `194`, `209`, `255`, `396`, and `401`.
+- [x] siblings: inspected all 176 scans (`0001–0176`) of `NL-HaNA 3.01.18 inv. 385`, attesting 8 of the 11 three-digit codes (`137`, `194`, `209`, `255`, `292`, `366`, `396`, and `401`).
 - [x] clear-pages: accounted for every scan (`0152L` docket, `0152R–0153R` 100% transcribed).
 - [x] known-keys: applied Paets's Alphabets A (`8/6`) and B (`3`) from the 1673–1675 series.
 - [x] print: no published edition or decipherment found.
-- [ ] key-rebuild: check 1674–1675 glossed Paets letters in `inv. 385` (scans `0061–0176`) or Fagel cipher inventories (`1.10.29` / `3.01.18`) for codes `150`, `292`, `301`, `366`, and `392`.
-- [ ] retry: not done (waits on the key-rebuild step)
+- [x] key-rebuild: inspected all 176 scans (`0001–0176`) of `inv. 385`, including every glossed 1673–1675 Paets letter (`0064–0065`, `0071`, `0094–0095`, `0158–0167`, `0172R`), recovering contemporary glosses for `292 = den Coninck van Denemarcken` (`0165L`, `0166R`) and `366 = Messina` (`0158R`, `0160R`, `0162L`, `0164L`, `0166L`); confirmed `150`, `301`, and `392` do not appear glossed anywhere in `inv. 385` (only an offline Fagel cipher-table inventory such as `1.10.29` / `3.01.18` could resolve them).
+- [x] retry: re-ran `decode.py` and updated `reading_1675-02-12.md` and `translation_1675-02-12.md` with `292` and `366`, raising read share from `129/137 (0.9416)` to `131/137 (0.9562)` (`read`).
 - [ ] human-check: have a human paleographer spot-check the 741 transcribed tokens on `0152R–0153R`.
 
 ## Maintainer review (8 Dec 2026)
