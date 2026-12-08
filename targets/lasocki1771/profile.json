@@ -215,6 +215,18 @@
    "kind": "literature search",
    "what": "catalogue.json, research/leads.json, targets and pull requests of the repository: nothing on system A. Printed literature not consulted.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "control",
+   "what": "Maintainer review (PR #1536): re-ran validation/measure.py on table_v2.json with my138.txt (whole page) and ctrl138.txt (lines 1-9); sha256 of table_v2.json and the imprint of the DigiCert reply t2.tsr (17:43:08 GMT, 8 Dec 2026) checked with openssl ts -reply. Result: 0.960 strict / 0.976 coverage on 457 pairs, best permuted 0.209; 0.989 on 191 pairs; hash and imprint match. Images not re-checked (szukajwarchiwach.gov.pl refused by this session's network).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "literature search",
+   "what": "Maintainer web search (Polish) for Lasocki, Wessel, Constantinople and cipher letters. Result: Kazimierz Pułaski's study of the Bar Confederation (chapters on Roch Lasocki in Turkey and on Wessel; mentions letters in cipher) located but not reachable from this session; not yet checked for a printed decipherment of these letters.",
+   "result": "partial"
   }
  ],
  "outcome": {
