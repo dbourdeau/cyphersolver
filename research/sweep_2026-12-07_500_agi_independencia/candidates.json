@@ -1,0 +1,70 @@
+[
+  {
+    "year": 1817,
+    "date": "12 March 1817",
+    "title": "Alfonso to José Gracián de Zorrilla, Lisbon, 12 March 1817 (three residual cipher lines)",
+    "correspondents": "Alfonso, a Lisbon commercial correspondent, to José Gracián de Zorrilla and company in Madrid",
+    "place": "Lisbon",
+    "language": "Spanish",
+    "region": "Portugal",
+    "period": "1801-1900",
+    "shelfmark": "Archivo General de Indias, ESTADO,100,N.113 (2), PARES 6171055, frames 5–6",
+    "folio_note": "Frame 5 is the recto with the cipher. Frame 6 carries the date and signature. The dated letter at frames 1–2 is a different, glossed witness.",
+    "cls": "B",
+    "status": "The first portion of the cipher has a handwritten reading. Three full rows beneath the glosses remain without an identified reading.",
+    "why": "A non-governmental cipher used by a Lisbon merchant to report to Madrid. The handwritten reading on the same sheet supplies a direct crib for the remaining lines.",
+    "importance": 2,
+    "solvability": 4,
+    "difficulty": 2,
+    "score_note": "The three residual lines are adjacent to a directly applicable manuscript crib. The alphabet and coverage remain to be measured.",
+    "verify": "Transcribe the letter cipher on frame 5. Align the first rows with their glosses, test the inferred system on the 7 March letter and use verified mappings to read the final three rows.",
+    "source": "PARES Bicentennial, description and digitized scans of Archivo General de Indias, ESTADO,100,N.113 (2).",
+    "seen": "image",
+    "access": "online",
+    "needs_archive_scan": "no",
+    "links": [
+      {
+        "label": "PARES archive viewer, frame 5",
+        "href": "https://pares.cultura.gob.es/BicentenarioIndependencias/catalogo/show/6171055"
+      },
+      {
+        "label": "PARES item description",
+        "href": "https://pares.cultura.gob.es/BicentenarioIndependencias/catalogo/description/6171055"
+      },
+      {
+        "label": "Alternate PARES item description",
+        "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/69380"
+      }
+    ],
+    "vetting": {
+      "date": "2026-12-07",
+      "by": "dbourdeau with Codex",
+      "verdict": "open",
+      "seen": {
+        "kind": "scan",
+        "where": "https://pares.cultura.gob.es/BicentenarioIndependencias/catalogo/show/6171055 (frame 5, ESTADO,100,N.113 (2))",
+        "extent": "Three full rows of connected letter ciphertext at the foot of the cipher block on frame 5. The ciphertext is surrounded by Spanish prose. Frame 6 is the signed continuation.",
+        "cipher": "Handwritten lower-case letter strings run across the page. Clear interlinear words cover the upper part of the block. The final three full rows have open interlines."
+      },
+      "prior_art": {
+        "decode": "Targeted public searches for Zorrilla, Alfonso, Lisbon and the exact reference identified no DECODE reading.",
+        "tomokiyo": "Targeted searches for the parties and date on the Cryptiana and Satoru domains identified no matching reading.",
+        "lasry": "Searches for the exact parties and date in cipher literature and the HistoCrypt proceedings yielded no matching reading.",
+        "edition": "Exact reference, date and correspondent searches found the archive's group description and the project's former aggregate listing, but no transcription of the residual lines. The 7 March letter and the next 12 March letter are distinct documents.",
+        "literature": "Indexed searches for the exact correspondents found no publication supplying the three residual lines. The handwritten reading is recorded as a direct crib."
+      },
+      "key_check": "The manuscript glosses allow direct crib-based recovery. No complete alphabet was identified or validated across the three lines in this sweep.",
+      "duplicates": "Former broad catalogue entry #743 included this archival unit and three other records. Neither that aggregate nor a matching active lead survives in the current ledger. This entry scopes only the residual lines of enclosure (2).",
+      "searches": [
+        {
+          "query": "ESTADO,100,N.113 Zorrilla 12 March 1817 Alfonso Lisboa cifra",
+          "result": "Project historical aggregate and exact archive description; no reading of the last three lines."
+        },
+        {
+          "query": "Gracián de Zorrilla Lisboa 1817 cipher site:de-crypt.org OR site:cryptiana.web.fc2.com OR site:satoru.net OR site:ecp.ep.liu.se",
+          "result": "No matching cipher publication found."
+        }
+      ]
+    }
+  }
+]
