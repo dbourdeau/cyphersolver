@@ -57374,7 +57374,13 @@
     "verdict": "open"
    },
    "access": "online",
-   "repository": "gelders"
+   "repository": "gelders",
+   "reserved": {
+    "by": "mmcbratney",
+    "since": "2026-12-07",
+    "until": "2026-12-21",
+    "kind": "claim"
+   }
   },
   {
    "id": 1949,
@@ -80804,7 +80810,13 @@
     "duplicates": "known.py on HPBK, Hilmi, Mabeyn, Yıldız, Yemen, Sanaa, cdm21054, Koç, Ottoman, Salonica: only the sibling rows 2575-2581 of this sweep; no earlier entry, no DECODE id. One key per entry: this row is one day's traffic (18-19 Dec 1898, one sender family); the other HPBK rows are separate leads."
    },
    "repository": "unidentified",
-   "outcome": "attempted, open"
+   "outcome": "attempted, open",
+   "reserved": {
+    "by": "gokalpselamet",
+    "since": "2026-12-07",
+    "until": "2026-12-21",
+    "kind": "claim"
+   }
   },
   {
    "id": 2577,
@@ -99631,7 +99643,13 @@
    "solvability": 2,
    "difficulty": 4,
    "scored": "rule",
-   "score_note": "Provisional WWI score from source metadata. Importance reflects named wartime operation, command traffic or diplomatic episode in the series. Solvability and difficulty reflect the material listed: the source identifies Book cipher (1916) with no deciphered examples under that heading."
+   "score_note": "Provisional WWI score from source metadata. Importance reflects named wartime operation, command traffic or diplomatic episode in the series. Solvability and difficulty reflect the material listed: the source identifies Book cipher (1916) with no deciphered examples under that heading.",
+   "reserved": {
+    "by": "sharky03-blip",
+    "since": "2026-12-07",
+    "until": "2026-12-21",
+    "kind": "claim"
+   }
   },
   {
    "id": 3247,
@@ -124490,7 +124508,7 @@
    "language": "English (plaintext language of the specimen)",
    "period": "1801-1900",
    "shelfmark": "Imperial Library, Calcutta (now National Library of India, Kolkata), collection of twelve autograph Bentinck letters 1800-1828 to Grenville, Tierney and Lord Melville, 'got from London'; item shelfmark not stated. The 1 Dec 1806 item is called a copy that bears Bentinck's autograph. Present location not checked.",
-   "folio_note": "'Very long letter'; the paper prints one specimen of about 40 groups with clear words between them: 9, 59, 54, 67, 66, 9, 87, 74, 102, 112, 86, 37, 85, 9, 99, 76, 40, 100, 111, 120, 37, 55, 74, 54, 85, 9, 90, 66, 8, [clear: the last despatch which sailed from here on the 18th of October will have acquainted you with the] 53, 70, 85, 47, 79, 50, 84, 90, 37, 100. Groups run 8-120, so a nomenclator or word code; 9 recurs. 'Several pages in print' if reproduced. OCR digits not checked against the page.",
+   "folio_note": "'Very long letter'; the paper prints one specimen of about 40 groups with clear words between them: 9, 59, 54, 67, 66, 9, 87, 74, 102, 112, 86, 37, 85, 9, 99, 76, 40, 100, 111, 120, 37, 55, 74, 54, 85, 9, 90, 66, 8, [clear: the last despatch which sailed from here on the 18th of October will have acquainted you with the] 53, 70, 35, 47, 79, 50, 84, 90, 37, 100. Groups run 8-120, so a nomenclator or word code; 9 recurs. 'Several pages in print' if reproduced. Third group of the closing run is 35, not 85 (the OCR read it wrongly): corrected on the report of sharky03-blip (#1451). Under the key of targets/barlow1807 (35=f, 85=r) the corrected run reads vnfortuna(te) and the second block is clear in that table; the first block does not decode cleanly under that key, so it is not the same table (unproven). The other digits are not checked against the page.",
    "cls": "C",
    "status": "Printed in IHRC Proceedings of Meetings vol. XVIII (18th meeting, Mysore; IA metadata year 1942), paper 19, O. P. Bhatnagar, 'A Few Letters of Lord William Bentinck', p. 114ff. Bhatnagar says half a dozen letters are in code, asks whether a key exists, and appeals to whoever works on Bentinck's private papers (then with Mr Philip Morrell in England; now at Nottingham). No decipherment printed. Not in DECODE/leads/catalogue by the repo's known.py (no hit for Bentinck+Grenville). Possibly related: Sir George Barlow -> Grenville 12 Feb 1807 numeric cipher (targets/barlow1807, catalogue 1245).",
    "why": "Governor of Madras's private cipher letters to a former Foreign Secretary, written in the year of the Vellore mutiny; a second Grenville numeric code to compare with Barlow 1807.",
@@ -124524,8 +124542,8 @@
     "seen": {
      "kind": "transcription",
      "where": "IHRC Proceedings of Meetings vol. XVIII, paper 19, O. P. Bhatnagar, 'A Few Letters of Lord William Bentinck', archive.org in.ernet.dli.2015.281556, djvu text (offset about 388,000-390,100) read in context 2 Dec 2026",
-     "extent": "One specimen of about 40 number groups (9, 59, 54, 67, 66 ... 53, 70, 85, 47, 79, 50, 84, 90, 37, 100) is printed, with a clear-text run between the two blocks. Bhatnagar says the Bentinck-to-Grenville letter of 1 Dec 1806 is very long, 'goes on merely in figures', and that at least half a dozen letters of the twelve are in code.",
-     "cipher": "Editor's words: the letter 'has been written in peculiar code, a specimen of which is as follows'; the letter is a copy that bears Bentinck's autograph. The specimen mixes numbers 8-120 with the clear words 'the last despatch which sailed from here on the 18th of October will have acquainted you with the'. Bhatnagar did not decipher it: he asks whether a key exists and appeals to those with Bentinck's private papers. No decipherment is printed. The original (Imperial Library, Calcutta, now National Library of India) was not seen; only the printed specimen was. I decoded the specimen with the repo's Barlow 1807 key (targets/barlow1807/key.tsv, with 58=m, 80=c, 99=b) and got gibberish (vtavsvie..., vnrortuna), so it is not the same table."
+     "extent": "One specimen of about 40 number groups (9, 59, 54, 67, 66 ... 53, 70, 35, 47, 79, 50, 84, 90, 37, 100) is printed, with a clear-text run between the two blocks. Bhatnagar says the Bentinck-to-Grenville letter of 1 Dec 1806 is very long, 'goes on merely in figures', and that at least half a dozen letters of the twelve are in code.",
+     "cipher": "Editor's words: the letter 'has been written in peculiar code, a specimen of which is as follows'; the letter is a copy that bears Bentinck's autograph. The specimen mixes numbers 8-120 with the clear words 'the last despatch which sailed from here on the 18th of October will have acquainted you with the'. Bhatnagar did not decipher it: he asks whether a key exists and appeals to those with Bentinck's private papers. No decipherment is printed. The original (Imperial Library, Calcutta, now National Library of India) was not seen; only the printed specimen was. I decoded the specimen with the repo's Barlow 1807 key (targets/barlow1807/key.tsv, with 58=m, 80=c, 99=b) and got gibberish for the first block (vtavsvie...) and, with the OCR digit 85 for 35, vnrortuna. sharky03-blip (#1451) pointed out the digit is 35: the closing block then reads vnfortuna(te) under the Barlow key (35=f), while the first block still does not decode cleanly, so it is not the same table, unproven."
     },
     "prior_art": {
      "decode": "known.py run on Bentinck, Grenville, Madras (the harvested DECODE dump that known.py searches): no DECODE record for Bentinck to Grenville; the only Grenville hit is catalogue 1245 (Barlow 1807). The live DECODE site was not queried.",
@@ -124556,7 +124574,13 @@
     ],
     "verdict": "open"
    },
-   "repository": "bl"
+   "repository": "bl",
+   "reserved": {
+    "by": "sharky03-blip",
+    "since": "2026-12-07",
+    "until": "2026-12-21",
+    "kind": "claim"
+   }
   },
   {
    "year": 1777,
