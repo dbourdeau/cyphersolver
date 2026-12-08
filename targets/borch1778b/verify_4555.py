@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Standalone zero-dependency verifier for borch1778b (Catalogue #4555) submission bundle."""
+"""Standalone zero-dependency verifier for borch1778b (Catalogue #4555) submission bundle (post-#1505)."""
 
 from __future__ import annotations
 
@@ -30,10 +30,15 @@ def main() -> int:
     assert prof["documents"][0]["transcription"]["by"] == "llm from images"
     assert "human_check" not in prof["outcome"]
 
-    reading_holes = len(re.findall(r"\[\?[^\]]+\]", (HERE / "reading.md").read_text(encoding="utf-8")))
+    reading_txt = (HERE / "reading.md").read_text(encoding="utf-8")
+    cipher_spans = "".join(re.findall(r"⟦[^⟧]+⟧", reading_txt))
+    open_code_holes = len(re.findall(r"\[\?[^\]]+\]", cipher_spans))
+    supplied_holes = len(re.findall(r"\[(?!\?)[^\]]+\]", cipher_spans))
     audit_open = sum(int(l.split("\t")[5]) for l in (HERE / "word_audit.tsv").read_text(encoding="utf-8").splitlines()[1:])
-    prof_holes = prof["outcome"]["texts"][0]["holes"]
-    assert reading_holes == audit_open == prof_holes, f"Hole parity failed: reading={reading_holes}, audit={audit_open}, profile={prof_holes}"
+    prof_open = prof["outcome"]["codes_open"]["tokens_open"]
+    prof_total_holes = prof["outcome"]["texts"][0]["holes"]
+    assert open_code_holes == audit_open == prof_open, f"Open-code parity failed: reading={open_code_holes}, audit={audit_open}, profile={prof_open}"
+    assert open_code_holes + supplied_holes == prof_total_holes, f"Total-hole parity failed: {open_code_holes}+{supplied_holes} != {prof_total_holes}"
 
     for p in HERE.rglob("*"):
         if p.is_file():
@@ -43,7 +48,7 @@ def main() -> int:
                 assert not raw.startswith(b"\xef\xbb\xbf"), f"BOM in {p}"
                 assert b"\r" not in raw, f"CR in {p}"
 
-    print(f"verify_4555.py: ALL CHECKS PASSED (holes={reading_holes}, files_verified=OK)")
+    print(f"verify_4555.py: ALL CHECKS PASSED (open_codes={open_code_holes}, supplied={supplied_holes}, total_holes={prof_total_holes}, files_verified=OK)")
     return 0
 
 
