@@ -190,7 +190,7 @@
   {
     "year": 1920,
     "date": "17 January 1920",
-    "title": "Chicherin to Litvinov at Copenhagen, cipher dispatch no. 11",
+    "title": "Chicherin to Litvinov at Copenhagen, cipher dispatch no. 113",
     "correspondents": "Georgy Chicherin to Maxim Litvinov",
     "place": "Petrograd radio circuit and Copenhagen",
     "language": "Russian (likely), with clear transit headings in several languages",
@@ -198,7 +198,7 @@
     "period": "1901-1950",
     "shelfmark": "Central Military Archive (CAW), Division II NDWP, I.301.8.653, part 1, PDF p. 25",
     "source": "Polish Military Historical Bureau, Central Military Archive",
-    "folio_note": "Part 1 PDF page 25. Pencil leaf 24, Wilno relay 3206 dated 18 January. The source header gives radio no. 76, 17 January at 23:52, and series no. 146. Chicherin's footer confirms 17 January 1920, no. 11.",
+    "folio_note": "Part 1 PDF page 25. Pencil leaf 24, Wilno relay 3206 dated 18 January. The source header gives radio no. 76, 17 January at 23:52, and series no. 146. The second interception in part 2, PDF p. 83, clearly gives Chicherin's dispatch no. 113 and confirms radio no. 76, series no. 146 and indicator 66185.",
     "cls": "C",
     "importance": 3,
     "solvability": 2,
@@ -221,6 +221,10 @@
       {
         "label": "British intercepts and key exchanges, historical study",
         "href": "https://www.studocu.com/en-gb/document/the-hazeley-academy/history/0268452042000-222911-b-dienst-dokument-9/33559641?origin=related-document"
+      },
+      {
+        "label": "Second interception, part 2 PDF p. 83",
+        "href": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=83"
       }
     ],
     "vetting": {
@@ -230,7 +234,7 @@
       "seen": {
         "kind": "scan",
         "where": "https://web.archive.org/web/20200703161835id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_1.pdf#page=25",
-        "extent": "Part 1 PDF page 25. Pencil leaf 24, Wilno relay 3206 dated 18 January. The source header gives radio no. 76, 17 January at 23:52, and series no. 146. Chicherin's footer confirms 17 January 1920, no. 11.",
+        "extent": "Part 1 PDF page 25. Pencil leaf 24, Wilno relay 3206 dated 18 January. The source header gives radio no. 76, 17 January at 23:52, and series no. 146. The second interception in part 2, PDF p. 83, clearly gives Chicherin's dispatch no. 113 and confirms radio no. 76, series no. 146 and indicator 66185.",
         "cipher": "The five-letter cipher is bracketed by the repeated clear indicator 66185. The strips include JEANO OTSDI LYFRR MISIC. The red underline addresses routing."
       },
       "prior_art": {
@@ -241,11 +245,15 @@
         "lasry": "The targeted dispatch and names searches found no matching reading credited to Lasry."
       },
       "key_check": "The radio heading identifies circulation and sometimes a repeated clear indicator. No contemporary reading or exact applicable key was identified for this message. The related six-digit military tables concern different traffic. British signals intelligence research documents key exchanges and later Marta use on the Copenhagen route. Its applicability to this dispatch is unverified.",
-      "duplicates": "Visually reviewed all 130 scanned pages of this file part. Grouped adjacent continuation sheets and compared date, diplomatic sequence, source radio serial, opening groups and signature.",
+      "duplicates": "Visually reviewed all 130 scanned pages of this file part. Grouped adjacent continuation sheets and compared date, diplomatic sequence, source radio serial, opening groups and signature. Part 2 p. 83 is an independent interception of this dispatch, identified by radio number, timestamp, series and the repeated 66185 indicator.",
       "searches": [
         {
           "query": "Chicherin to Litvinov at Copenhagen, cipher dispatch no. 11",
           "result": "No exact reading found in targeted public searches or the current catalogue text."
+        },
+        {
+          "query": "Compare I.301.8.653 part 2 PDF p. 83 with part 1 p. 25",
+          "result": "The clearer second copy gives dispatch 113. Both carry the same service identifiers and ciphertext."
         }
       ]
     },
