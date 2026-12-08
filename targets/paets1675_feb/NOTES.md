@@ -35,8 +35,14 @@ Written at a pivotal moment of the Franco-Dutch War and the Messina Revolt (Febr
 - 6 for 26 (R09, `25,14,24,28,18,6,18,27,18,14`) - read: `requi[6]itie` for *requi[s]itie*; checked: image, decode, transcription; omitted tens digit or faint ink; counted as a hole.
 - 18 for 27 (R16, `22,21,16,14,19,14,16,14,21,27,17,14,31,18`) - read: `ongelegentheyi` for *ongelegenthey[t]*; checked: image, decode, transcription; encipherer wrote `18` (`i`) for `27` (`t`); counted as a hole.
 - 366 or 365 (R16, `ongelegentheyi uan ...`) - read: `366` (`{Messina}`); checked: image, decode, transcription; first pass read `366`, second pass queried `365?`; sibling glosses on `0158R`, `0160R`, `0162L`, `0164L`, and `0166L` confirm `366 = Messina`, matching the immediately following sentence about the French relief force entering Messina.
+
+## Reading notes
+
+Observations on the reading that are not doubtful signs (moved from "Transcription doubts" by the maintainer review, round 23, 8 Dec 2026; each line says what it was checked against):
+
 - 180000 or 100000 (R12 clear text) - read: `180000` first pass, `100000?` second pass; checked: image, transcription; closely spaced zeros in clear text (outside the cipher word count).
 - doubled article (R24, `137`) - read: `dat de {de Coninginne Regente}`; checked: decode, transcription; the gloss on the 1673 sibling letters carries its own article, so the clear `de` before it or the gloss article is redundant; counted as read, value unaffected.
+- docket (maintainer review, round 23): these notes put the docket `12 Feb. 1675` on 0152L, while paets1675_mar puts the docket of the 12 February letter on 0154L; in this volume a letter's docket elsewhere follows its last page (0124L for 10 Oct 1674, 0158L for 27 Mar 1675), so 0152L may be the docket of the letter before. Not checked on the images; the page states neither.
 
 ## Remaining gaps
 

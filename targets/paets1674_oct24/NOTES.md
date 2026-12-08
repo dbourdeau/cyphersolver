@@ -37,6 +37,11 @@
 
 - 336 (25L-13, `onvermengt met die van ...`) - read: `336`; checked: image, decode; 2x zoom confirms `336`; unglossed 3-digit code (contextually the Pope, matching `paets1674_oct` `23R-01`), counted as a hole.
 - 13 for 17 (28L-01, `13,14,27. 17,22,22,15,27`) - read: `det hooft` for *[h]et hooft*; checked: image, decode; 2x zoom confirms `13` (`d`) written in ink where `17` (`h`) is expected; counted as a hole.
+
+## Reading notes
+
+Observations on the reading that are not doubtful signs (moved from "Transcription doubts" by the maintainer review, round 23, 8 Dec 2026; each line says what it was checked against):
+
 - doubled article (25L-03 `en den 308`, 25R-07 `het 312`) - read: `den {den Coningh van Engelandt}`, `het {in't Parlement}`; checked: decode, transcription; the sibling glosses carry their own article/preposition, so the preceding clear word is redundant; counted as read, values unaffected.
 
 ## Remaining gaps
