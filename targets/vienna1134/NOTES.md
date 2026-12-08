@@ -1,12 +1,12 @@
 # ÖNB Cod. 1134: Villers-la-Ville lectionary in an invented alphabet, with French charms
 
-Status: in progress (lectionary key verified; charm/recipe section read in part, method still workable)
+Outcome: read with known key, in part. Lectionary key verified (fol. 1r, 42v, 83v); charm, recipe and prayer section ff. 85r-89v read in part, 1,254 of 3,567 words (35%), the rest blocked by letter forms the scans do not separate. Full texts in `texts/`.
 
 Catalogue 6116 (OeNB SRU sweep, 8 Dec 2026, `research/sweep_2026-12-08_oenb_sru`). Vienna, Österreichische
 Nationalbibliothek, Cod. 1134 (olim Theol. 804, Tengnagel 508; Denis cod. DCCCXLIV). Parchment, 89 ff., 164 x 125 mm,
 12th c., Cistercian abbey of Villers-la-Ville (Brabant): "Liber sancte marie de vilari in brabantia" (f. 89v, Latin
 letters, 14th c.?). Scan: ÖNB viewer DTL_8053086, IIIF v3 manifest `api.onb.ac.at/iiif/presentation/v3/manifest/DTL_8053086`,
-192 canvases, masters 2067-2785 px wide (`tools/fetch.py ... max`). Canvas n is not folio n: canvas 7 = f. 1r, 179 = f. 85r, 188 = f. 89v.
+192 canvases, masters 2067-2785 px wide (`tools/fetch.py ... max`). Tabulae codicum I p. 197: "Lectionarius litteris, quas librarius sibi finxit, conscriptus. In fine leguntur quaedam regulae medicinae superstitiosae idiomate gallico scriptae. Formam litterarum codicis exhibet Denisius." (quoted in the catalogue 6116 vetting record, 8 Dec 2026). Canvas n is not folio n: canvas 7 = f. 1r, 179 = f. 85r, 188 = f. 89v.
 
 ## Contents
 
@@ -90,6 +90,22 @@ not enciphered (macron, ÷ est, ꝑ per, ꝰ us, ꝝ rum).
    ysaie, penitencie, "verbum domini"), not key failures; no value in alphabet.md changed. New: y, capitals A, B, R and a
    bell-shaped V (also once before "Alii": open), h after c drawn like b, the raised et-shape = er, p-marks for pri/pra/
    prae/per/pro, "ihc" for Iesus. With fol. 1r, about 1,000 letters checked on three pages spread through the book.
+
+## Transcription doubts
+
+Checked against the sign enlarged 3-4x on the master (blue channel, no overlay), the decoded text, and the other
+session's independent transcription (readings/sweep_session/) where it covers the line.
+
+- e / d / o in hand 2 (every page of the charm hand) - read: by context and the census vote; checked: image, decode, transcription; measured separation 62-73%, so a word that turns on one of these letters is marked [?] or {LM} in texts/, never silently fixed. Unresolved in general.
+- l / t / s in hand 2 (same pages) - read: by width and top (census rules, 77-87%); checked: image, decode, transcription; doubtful letters bracketed in texts/.
+- Y-shaped fork (85r L01 "fevres", 85v L11 "les", 88r "almandes", "pies", "fons") - read: f word-initially, final s word-finally; checked: image, decode, transcription (the other session's pass I found the final-s value independently). 85v L01 word-initial fork narrow as l: "sa" or "la", unresolved.
+- Z-sign (85r, 85v, 89r Creator, Mediator, Splendor, Pastor) - read: a, and r after o; checked: image, decode, crib (Isidore). 85r L08/L16 read "mort", earlier "mont".
+- 85r L01 "p~m???" - read: p(re)miers; checked: image, decode; Denis 1795 prints "a premieres"; the 4th-5th signs measure as l/t: the ending stays doubtful.
+- 85r L11 "v : e" - read: vie {LM}; checked: image (three signs), decode.
+- 89r l.8 "Agla" - read: Agla, where Isidore has Aquila; checked: image, decode, crib; the signs are a-g-l-a with no q/u.
+- 88v l.9-32 (the sequence) - read: as the crib, Adam of St Victor; checked: image, decode, transcription; about 93% of letters glyph-confirmed by the other session, the rest taken from the crib and marked in texts/f88v_reading.md.
+- Bell-shaped capital (lectionary, fol. 83v "Vox", "Venit", "Vos" and "Alii") - read: V, and A before "lii"; checked: image, decode, crib (Vulgate); either one capital serves both or the scribe slipped: unresolved, no effect on the text.
+- 89v l.2 "O Maria mater pia", l.4 "Salve mater" (the other session's pass C) - read: left as holes; checked: image, decode, transcription; not confirmed letter by letter here.
 
 ## Measured read shares (8 Dec 2026)
 

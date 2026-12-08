@@ -20,7 +20,7 @@
         "location": [
           "printed edition"
         ],
-        "source": "The text is the Vulgate Gospel pericopes (Easter, Mark 16:1-7, to the Assumption, Luke 10:38-42), identified by Ludolf (17th c.), Kollar (18th c., unpublished Adversaria) and Denis 1795, who prints the incipit and explicit."
+        "source": "The Vulgate Gospel pericopes: Easter (Mark 16:1-7) through Advent (fol. 42v, Luke 3:1-6, John 1:19) to saints' feasts (fol. 83v, Matthew 16:13-19) and the Assumption (Luke 10:38-42); identified by Ludolf (17th c.), Kollar (18th c., unpublished Adversaria) and Denis 1795, who prints the incipit and explicit."
       },
       "length": {
         "tokens": "unknown",
@@ -29,9 +29,9 @@
       },
       "transcription": {
         "by": "llm from images",
-        "source": "ÖNB IIIF v3 (DTL_8053086), 3196 px wide, blue channel, autocontrast, 2x crops",
+        "source": "ÖNB IIIF v3 (DTL_8053086), masters 2067-2785 px (img/max), blue channel, 3-4x crops",
         "image_quality": "good",
-        "notes": "Only the opening page (canvas 7) is transcribed, to fix the alphabet; the rest of the lectionary is Vulgate text and is not transcribed."
+        "notes": "Fol. 1r transcribed whole (26 lines) and ten lines each of fol. 42v and 83v, to fix and check the key; the rest of the lectionary is the Vulgate pericope sequence and is not transcribed."
       }
     },
     {
@@ -60,9 +60,9 @@
       },
       "transcription": {
         "by": "llm from images",
-        "source": "ÖNB IIIF v3 (DTL_8053086), 3196 px wide, blue channel, autocontrast, 2x crops",
+        "source": "ÖNB IIIF v3 (DTL_8053086), masters 2067-2785 px (img/max), blue channel, 3-4x crops",
         "image_quality": "fair",
-        "notes": "Second hand, smaller letters, brown ink; letters about 25-35 px high at full size."
+        "notes": "Two hands: hand 2 (charms, 85r lower block, 85v, 87v-89v) and hand 1 in cursive (recipes 86r-87r). Most pages transliterated by two independent sessions (87v and 88v by the other session only, 86v by this session only); texts/ merges them."
       }
     }
   ],
@@ -281,13 +281,26 @@
       "kind": "transcription",
       "what": "Lectionary key spot-checked on canvases 90 (fol. 42v, Luke 3:1-6 and John 1:19, Advent) and 176 (fol. 83v, Matthew 16:13-19, St Peter's Chains): 653 of 658 letter signs match the Vulgate, the 5 others are scribal spellings; no key value changed; new signs y, capitals A/B/R/V, raised et-shape = er.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "solver",
+      "technique": [
+        "other",
+        "EM alignment",
+        "language-model scoring"
+      ],
+      "what": "Hand-1 letter classifier (small CNN; HOG+SVM baseline) trained on 1,238 letters cut from 44 Vulgate-aligned lectionary lines (fol. 1r, 42v, 83v), cuts re-estimated three times; held-out page top-1 52% (CNN), 44-46% (SVM), under the 70% bar set before use. Trial decodes of 86r-87r were the word model talking; word spotting misplaced known electuary words. No reading changed (readings/read5_latin.txt). Cause: joined hand, cuts fall inside letters; on the recipe pages word gaps are not wider than letter gaps.",
+      "result": "failed"
     }
   ],
   "outcome": {
-    "class": "not read",
+    "class": "read in part",
     "key": "recovered",
     "method": "read with known key",
-    "verification": [],
+    "verification": [
+      "key confirms"
+    ],
     "credits": [
       {
         "who": "kollar",
@@ -304,6 +317,198 @@
         "published": true
       }
     ],
-    "method_basis": "Key: Denis's printed plate (from Kollar), corrected against the Vulgate on fol. 1r and against secure words in the charm hand; the Gospel identification (Mark 16:1) was made here from the ciphertext before the plate was found. Text: the lectionary is Vulgate (read in principle, fol. 1r checked); the charm and recipe section is read in part (about 35-40% of 85r-85v, under 10% of the recipe pages) and the target is in progress."
+    "method_basis": "Key: Denis's printed plate (1795, after Kollar), corrected for both hands; the lectionary key was checked against the Vulgate on fol. 1r, 42v and 83v (653 of 658 letters on the last two). Text: the lectionary is the Vulgate pericope sequence; the charm, recipe and prayer section ff. 85r-89v is read in part (1254 of 3567 words, 35%), the rest blocked by letter forms the scans do not separate.",
+    "contribution": [
+      "transcription",
+      "key extended or corrected"
+    ],
+    "first_break": "unpublished prior",
+    "fraction_read": 0.352,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "texts/f85r-f89v_reading.md: whitespace tokens with v2_score.py hole rules (tools/tokscore.py), the charm section only; the lectionary (Vulgate) is not counted",
+    "gaps": [
+      {
+        "item": "Latin recipes 86r-87r, 87v and 89v l.27-41",
+        "blocker": "illegible",
+        "detail": "e/d/o and l/t/s not separable at the resolution of the only images (measured e/d 62-68%, o/e 73%); no crib in ten antidotaria; two language models tried"
+      },
+      {
+        "item": "French charms and recipes 85r, 85v, 88r: unread words",
+        "blocker": "illegible",
+        "detail": "same letter-form limit in hand 2; no printed text of these charms; fro-1200 model tried"
+      },
+      {
+        "item": "89r l.2-4 and l.22-40, 89v l.2-20 (Marian prose, Gaude series)",
+        "blocker": "illegible",
+        "detail": "smallest and faintest hand-2 text, 89v into the gutter; no printed source found"
+      },
+      {
+        "item": "85v L29-L33, 85r L02, trimmed edges of 85r and 87r",
+        "blocker": "illegible",
+        "detail": "worn and cut away; the ÖNB master is the only image"
+      },
+      {
+        "item": "black-ink additions on 85v",
+        "blocker": "illegible",
+        "detail": "later hand, too faint on the master"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "lectionary",
+        "label": "fol. 1r",
+        "transcription": "texts/f01r_transcription.txt",
+        "decryption": "texts/f01r_decryption.txt",
+        "reading": "texts/f01r_reading.md",
+        "translation": "texts/f01r_en.md",
+        "language": "la",
+        "state": "read",
+        "summary": "The first two Gospel lections of the lectionary (Easter Sunday, Easter Monday), every word aligned with the Vulgate.",
+        "read_share": 0.963,
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude Sonnet 5.5 (this session, not independent)",
+          "date": "2026-12-08",
+          "note": "Read line by line against the image crops and, for 1r and 88v, the printed crib."
+        }
+      },
+      {
+        "doc": "charms",
+        "label": "fol. 85r (lower block)",
+        "transcription": "texts/f85r_transcription.txt",
+        "decryption": "texts/f85r_decryption.txt",
+        "reading": "texts/f85r_reading.md",
+        "translation": "texts/f85r_en.md",
+        "language": "fr",
+        "state": "read in part",
+        "summary": "A fever charm, \"Totes fevres garir\": invocations of Our Lady and the saints, counted Paters and Aves, the Trinity formula, \"par le vertu de ...\".",
+        "read_share": 0.694,
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude Sonnet 5.5 (this session, not independent)",
+          "date": "2026-12-08",
+          "note": "Read line by line against the image crops and, for 1r and 88v, the printed crib."
+        }
+      },
+      {
+        "doc": "charms",
+        "label": "fol. 85v",
+        "transcription": "texts/f85v_transcription.txt",
+        "decryption": "texts/f85v_decryption.txt",
+        "reading": "texts/f85v_reading.md",
+        "translation": "texts/f85v_en.md",
+        "language": "fr",
+        "state": "decoded, not read",
+        "summary": "The charm continues: \"en l'anor del Pere et del Fil\", counted Paternosters and Aves, the Trinity formula by its initials; most lines are broken by holes.",
+        "read_share": 0.479
+      },
+      {
+        "doc": "charms",
+        "label": "fol. 86r",
+        "transcription": "texts/f86r_transcription.txt",
+        "decryption": "texts/f86r_decryption.txt",
+        "reading": "texts/f86r_reading.md",
+        "translation": "texts/f86r_en.md",
+        "language": "la",
+        "state": "decoded, not read",
+        "summary": "Latin medical recipes in a cursive form of the lectionary hand: recipe prose, a list of simples, and a large compound electuary opened by \"Recipe\".",
+        "read_share": 0.196
+      },
+      {
+        "doc": "charms",
+        "label": "fol. 86v",
+        "transcription": "texts/f86v_transcription.txt",
+        "decryption": "texts/f86v_decryption.txt",
+        "reading": "texts/f86v_reading.md",
+        "translation": "texts/f86v_en.md",
+        "language": "la",
+        "state": "decoded, not read",
+        "summary": "The end of the electuary with its quantities, recipes \"cum uino\", a herb list boiled in wine, dosage lines with numerals.",
+        "read_share": 0.201
+      },
+      {
+        "doc": "charms",
+        "label": "fol. 87r",
+        "transcription": "texts/f87r_transcription.txt",
+        "decryption": "texts/f87r_decryption.txt",
+        "reading": "texts/f87r_reading.md",
+        "translation": "texts/f87r_en.md",
+        "language": "la",
+        "state": "decoded, not read",
+        "summary": "Short recipe items with quantity rows on a leaf cut away diagonally; most lines lose their right end.",
+        "read_share": 0.055
+      },
+      {
+        "doc": "charms",
+        "label": "fol. 87v",
+        "transcription": "texts/f87v_transcription.txt",
+        "decryption": "texts/f87v_decryption.txt",
+        "reading": "texts/f87v_reading.md",
+        "translation": "texts/f87v_en.md",
+        "language": "la",
+        "state": "decoded, not read",
+        "summary": "Latin recipes: a gargle with diamoron, pellitory and pepper in vinegar, remedies for the stone and the bladder, drinks taken for set days. Read only from the other session's passes.",
+        "read_share": 0.263
+      },
+      {
+        "doc": "charms",
+        "label": "fol. 88r",
+        "transcription": "texts/f88r_transcription.txt",
+        "decryption": "texts/f88r_decryption.txt",
+        "reading": "texts/f88r_reading.md",
+        "translation": "texts/f88r_en.md",
+        "language": "fr",
+        "state": "decoded, not read",
+        "summary": "Recipes and charms opened by \"Por\"/\"Contra\" and closed by \"si garra\": for the face, gout, the stone, burning urine (almonds), erysipelas (May butter, egg), a fever charm repeating \"acces\".",
+        "read_share": 0.477
+      },
+      {
+        "doc": "charms",
+        "label": "fol. 88v",
+        "transcription": "texts/f88v_transcription.txt",
+        "decryption": "texts/f88v_decryption.txt",
+        "reading": "texts/f88v_reading.md",
+        "translation": "texts/f88v_en.md",
+        "language": "la",
+        "state": "read in part",
+        "summary": "The last charm lines (almost unread), then Adam of St Victor's sequence complete (ll. 9-32, read against the crib), a Marian Ave/Salve salutation read in part, and the antiphon \"Ramus florens\".",
+        "read_share": 0.72,
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude Sonnet 5.5 (this session, not independent)",
+          "date": "2026-12-08",
+          "note": "Read line by line against the image crops and, for 1r and 88v, the printed crib."
+        }
+      },
+      {
+        "doc": "charms",
+        "label": "fol. 89r",
+        "transcription": "texts/f89r_transcription.txt",
+        "decryption": "texts/f89r_decryption.txt",
+        "reading": "texts/f89r_reading.md",
+        "translation": "texts/f89r_en.md",
+        "language": "la",
+        "state": "decoded, not read",
+        "summary": "The end of \"Ramus florens\", then the names of God, the Son, the Holy Spirit, the Trinity and the angels as a list in Isidore's order (Agla for Aquila); ll. 22-40 unidentified prose, mostly unread.",
+        "read_share": 0.366
+      },
+      {
+        "doc": "charms",
+        "label": "fol. 89v",
+        "transcription": "texts/f89v_transcription.txt",
+        "decryption": "texts/f89v_decryption.txt",
+        "reading": "texts/f89v_reading.md",
+        "translation": "texts/f89v_en.md",
+        "language": "la",
+        "state": "decoded, not read",
+        "summary": "A Marian prayer read in spots (\"Gaude mater pietatis ... Gaude virgo castitatis\", \"Per merita tue pietatis me commendo\"), then recipe items with only \"et\" read.",
+        "read_share": 0.103
+      }
+    ],
+    "key_file": [
+      "readings/alphabet.md",
+      "readings/g2_table.md"
+    ]
   }
 }
