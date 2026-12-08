@@ -2614,7 +2614,7 @@
     "shelfmark": "Le Figaro, Paris, 1886-11-01, classified notices, 90; Müller crop 18861101-90.jpg",
     "folio_note": "Two substantial numerical code groups at the end of a longer abbreviated French message",
     "cls": "C",
-    "status": "The exact crop of the original newspaper was visually reviewed and listed only in the live unresolved query. No running reading of this notice was identified. The groups 43301 and 5522 appear at the end in a distinct notice. The latter code also appears in 13 July's text.",
+    "status": "Publisher identifies the entry as abbreviated words and supplies a reading of the opening.",
     "why": "Two substantial numerical code groups at the end of a longer abbreviated French message",
     "importance": 1,
     "solvability": 3,
@@ -2634,6 +2634,10 @@
       {
         "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php",
         "label": "Müller's current cipher-advertisement index"
+      },
+      {
+        "label": "Publisher’s combined display of decipherments",
+        "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php"
       }
     ],
     "seen": "scan",
@@ -2643,7 +2647,7 @@
       "gate": 1,
       "date": "2026-12-08",
       "by": "dbourdeau with Codex",
-      "verdict": "open",
+      "verdict": "not_cipher",
       "seen": {
         "cipher": "Two substantial numerical code groups at the end of a longer abbreviated French message",
         "extent": "Two substantial numerical code groups at the end of a longer abbreviated French message",
@@ -2653,7 +2657,7 @@
       "prior_art": {
         "literature": "Checked Müller's current unresolved and decoded lists and representative exact searches. The HistoCrypt 2024 survey establishes the corpus but does not supply a reading for these notices.",
         "decode": "No exact historical newspaper notice from this tranche was found in the repository catalogue.",
-        "edition": "The exact original scan crop is available and checked. The BnF issue link uses the documented year/month/day redirect syntax; no page number is asserted.",
+        "edition": "Publisher identifies the entry as abbreviated words and supplies a reading of the opening. See the exact notice in Didier Müller’s combined decipherment display.",
         "tomokiyo": "No exact matching reading identified in the published notices and literature checked for this date.",
         "lasry": "No exact matching reading identified in the published notices and literature checked for this date."
       },
@@ -2663,8 +2667,13 @@
         {
           "result": "Unresolved in the current source; original ciphertext visually confirmed.",
           "query": "Le Figaro 1886-11-01 90 18861101-90.jpg"
+        },
+        {
+          "query": "Didier Müller, both result statuses with decipherments shown, exact original crop 1886/18861101-90.jpg",
+          "result": "Publisher identifies the entry as abbreviated words and supplies a reading of the opening."
         }
-      ]
+      ],
+      "closed": "Publisher identifies the entry as abbreviated words and supplies a reading of the opening."
     },
     "language": "Plaintext language unconfirmed; printed in a French newspaper"
   },

@@ -205,7 +205,7 @@
     "shelfmark": "Le Figaro, Paris, 1878-06-08, classified notices, G. P. M.; Müller crop 18780608-GPM.jpg",
     "folio_note": "In three lines of abbreviated French, the two number groups 105 and 70643404404 follow the affectionate closing and precede a request to reply.",
     "cls": "C",
-    "status": "The exact crop of the original newspaper was visually reviewed and listed only in the live unresolved query. No running reading of this notice was identified.",
+    "status": "Publisher reads the surrounding communication. One numerical expression remains, whose independent scope needs review.",
     "why": "In three lines of abbreviated French, the two number groups 105 and 70643404404 follow the affectionate closing and precede a request to reply.",
     "importance": 1,
     "solvability": 3,
@@ -225,6 +225,10 @@
       {
         "label": "Müller's current cipher-advertisement index",
         "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php"
+      },
+      {
+        "label": "Publisher’s combined display of decipherments",
+        "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php"
       }
     ],
     "seen": "scan",
@@ -234,7 +238,7 @@
       "gate": 1,
       "date": "2026-12-08",
       "by": "dbourdeau with Codex",
-      "verdict": "open",
+      "verdict": "partly_read",
       "seen": {
         "kind": "scan",
         "cipher": "In three lines of abbreviated French, the two number groups 105 and 70643404404 follow the affectionate closing and precede a request to reply.",
@@ -243,7 +247,7 @@
       },
       "prior_art": {
         "decode": "No exact historical newspaper notice from this tranche was found in the repository catalogue.",
-        "edition": "The exact original scan crop is available and checked. The BnF issue link uses the documented year/month/day redirect syntax; no page number is asserted.",
+        "edition": "Publisher reads the surrounding communication. One numerical expression remains, whose independent scope needs review. See the exact notice in Didier Müller’s combined decipherment display.",
         "literature": "Checked Müller's current unresolved and decoded lists and representative exact searches. The HistoCrypt 2024 survey establishes the corpus but does not supply a reading for these notices.",
         "tomokiyo": "No exact matching reading identified in the published notices and literature checked for this date.",
         "lasry": "No exact matching reading identified in the published notices and literature checked for this date."
@@ -254,8 +258,13 @@
         {
           "query": "Le Figaro 1878-06-08 G. P. M. 18780608-GPM.jpg",
           "result": "Unresolved in the current source; original ciphertext visually confirmed."
+        },
+        {
+          "query": "Didier Müller, both result statuses with decipherments shown, exact original crop 1878/18780608-GPM.jpg",
+          "result": "Publisher reads the surrounding communication. One numerical expression remains, whose independent scope needs review."
         }
-      ]
+      ],
+      "closed": "Publisher reads the surrounding communication. One numerical expression remains, whose independent scope needs review."
     },
     "language": "Plaintext language unconfirmed; printed in a French newspaper"
   },
@@ -2935,7 +2944,7 @@
     "shelfmark": "Le Figaro, Paris, 1882-11-11, classified notices, C. H.; Müller crop 18821111-CH.jpg",
     "folio_note": "A continuous alphabetic cryptogram with no word divisions follows three clear French sentences. Opens Xgrdmkclnquur and ends axgpx.",
     "cls": "C",
-    "status": "The exact crop of the original newspaper was visually reviewed and listed only in the live unresolved query. No running reading of this notice was identified.",
+    "status": "Publisher gives a Vigenère key and a partial reading. A trailing cipher string remains and needs scoped verification.",
     "why": "A continuous alphabetic cryptogram with no word divisions follows three clear French sentences. Opens Xgrdmkclnquur and ends axgpx.",
     "importance": 1,
     "solvability": 3,
@@ -2955,6 +2964,10 @@
       {
         "label": "Müller's current cipher-advertisement index",
         "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php"
+      },
+      {
+        "label": "Publisher’s combined display of decipherments",
+        "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php"
       }
     ],
     "seen": "scan",
@@ -2964,7 +2977,7 @@
       "gate": 1,
       "date": "2026-12-08",
       "by": "dbourdeau with Codex",
-      "verdict": "open",
+      "verdict": "partly_read",
       "seen": {
         "kind": "scan",
         "cipher": "A continuous alphabetic cryptogram with no word divisions follows three clear French sentences. Opens Xgrdmkclnquur and ends axgpx.",
@@ -2973,7 +2986,7 @@
       },
       "prior_art": {
         "decode": "No exact historical newspaper notice from this tranche was found in the repository catalogue.",
-        "edition": "The exact original scan crop is available and checked. The BnF issue link uses the documented year/month/day redirect syntax; no page number is asserted.",
+        "edition": "Publisher gives a Vigenère key and a partial reading. A trailing cipher string remains and needs scoped verification. See the exact notice in Didier Müller’s combined decipherment display.",
         "literature": "Checked Müller's current unresolved and decoded lists and representative exact searches. The HistoCrypt 2024 survey establishes the corpus but does not supply a reading for these notices.",
         "tomokiyo": "No exact matching reading identified in the published notices and literature checked for this date.",
         "lasry": "No exact matching reading identified in the published notices and literature checked for this date."
@@ -2984,8 +2997,13 @@
         {
           "query": "Le Figaro 1882-11-11 C. H. 18821111-CH.jpg",
           "result": "Unresolved in the current source; original ciphertext visually confirmed."
+        },
+        {
+          "query": "Didier Müller, both result statuses with decipherments shown, exact original crop 1882/18821111-CH.jpg",
+          "result": "Publisher gives a Vigenère key and a partial reading. A trailing cipher string remains and needs scoped verification."
         }
-      ]
+      ],
+      "closed": "Publisher gives a Vigenère key and a partial reading. A trailing cipher string remains and needs scoped verification."
     },
     "language": "Plaintext language unconfirmed; printed in a French newspaper"
   }

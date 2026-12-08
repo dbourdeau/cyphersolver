@@ -335,7 +335,7 @@
     "shelfmark": "Le Figaro, Paris, 1880-08-07, classified notices, 7; Müller crop 18800807-7.jpg",
     "folio_note": "Two lines of dotted two-digit groups divided by dashes, beginning '32.16.23.12.24 — 30.16.19.23'.",
     "cls": "C",
-    "status": "Visually checked on the Gallica facsimile crop credited by Didier Müller. This exact original was listed only under the live unresolved filter on 8 December 2026. No continuous plaintext appeared on the facsimile. A separately published 25 November notice also has rubric 7 but uses alphabetic ciphertext and distinct words in clear.",
+    "status": "Publisher reads a sequence of words and abbreviated forms in the exact notice.",
     "why": "Two lines of dotted two-digit groups divided by dashes, beginning '32.16.23.12.24 — 30.16.19.23'.",
     "importance": 1,
     "solvability": 3,
@@ -355,6 +355,10 @@
       {
         "label": "Müller’s current cipher-advertisement index",
         "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php"
+      },
+      {
+        "label": "Publisher’s combined display of decipherments",
+        "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php"
       }
     ],
     "seen": "scan",
@@ -364,7 +368,7 @@
       "gate": 1,
       "date": "2026-12-08",
       "by": "dbourdeau with Codex",
-      "verdict": "open",
+      "verdict": "partly_read",
       "seen": {
         "kind": "scan",
         "where": "https://www.apprendre-en-ligne.net/crypto/Figaro/1880/18800807-7.jpg",
@@ -375,7 +379,7 @@
         "decode": "Historical newspaper cipher. No exact result in Cyphersolver catalogue or search by exact cipher excerpts from the 1880 tranche.",
         "tomokiyo": "No exact reading from public searches for representative incipits from the 1880 tranche.",
         "lasry": "No exact reading located in the 1880 Figaro source or literature on this corpus.",
-        "edition": "The online facsimile crop is visually checked, and the corresponding publication issue is linked by the BnF’s documented ARK date syntax. The Gallica API prevented direct confirmation of page number.",
+        "edition": "Publisher reads a sequence of words and abbreviated forms in the exact notice. See the exact notice in Didier Müller’s combined decipherment display.",
         "literature": "Live Müller POST filters for 1880 returned this file with unbreak=1; none of the 98 links under the separate break=1 filter matches."
       },
       "key_check": "Compare other notices carrying the same rubric and published cipher readings. Preserve punctuation, numerals and letter case as printed.",
@@ -384,8 +388,13 @@
         {
           "query": "Le Figaro 1880-08-07 7 18800807-7.jpg",
           "result": "Listed electronically as unresolved; compared against solved list and neighboring images where relevant."
+        },
+        {
+          "query": "Didier Müller, both result statuses with decipherments shown, exact original crop 1880/18800807-7.jpg",
+          "result": "Publisher reads a sequence of words and abbreviated forms in the exact notice."
         }
-      ]
+      ],
+      "closed": "Publisher reads a sequence of words and abbreviated forms in the exact notice."
     },
     "language": "Plaintext language unconfirmed; printed in a French newspaper"
   },
