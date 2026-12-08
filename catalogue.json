@@ -17402,23 +17402,23 @@
    "id": 656,
    "counted": true,
    "year": 1918,
-   "date": "22-26 Jul 1918",
-   "title": "German Supreme Command (GrHQu, signed Ludendorff) → German military attaché Stockholm, and Berlin → Legation / Consulate-General Stockholm, five-digit-group telegrams",
-   "correspondents": "Großes Hauptquartier (Ludendorff) → Deutscher Militärattaché Stockholm; Berlin → Légation Allemande Stockholm; Berlin → Deutsches Generalkonsulat Stockholm",
-   "place": "Großes Hauptquartier / Berlin",
-   "language": "German",
+   "date": "22 and 26 Jul 1918",
+   "title": "Berlin → German Legation and Consulate-General Stockholm, five-digit-group telegrams (narrowed 7 Dec 2026: the Ludendorff telegram w791 was deciphered and removed)",
+   "correspondents": "Berlin → Légation Allemande Stockholm; Berlin → Deutsches Generalkonsulat Stockholm",
+   "place": "Berlin",
+   "language": "unknown",
    "region": "Germany",
    "period": "1901-1950",
    "shelfmark": "NARA RG 59, enclosures of Stockholm despatches 1426 and 1475; Christiania tels. 1233-1236 (763.72/11668); M367 rolls 141, 122, 108",
-   "folio_note": "Roll 141 frame 1264 (w791 'Sehr dringend', 'DEUTSCHER MIL ATT STOCKHOLM', '5 Teile, 1. Teil 29 Gruppen', 08762 42680 ...), frame 1257 (w769 'legation allemande sthm', 55356 06165 ...), frame 1260 approx. (w592 Generalkonsulat, 2507 18 57454 54936 ...); roll 122 frames 0156-0157 (W628 Légation Allemande 57316 87882 ...; w611 'hansa 23 juli' with code words vera/lilly/hanna/lolo between 5-digit groups); cabled copies roll 108 frames 0691-0709, 0722-0728. Five parts of ~29-40 groups for the attaché telegram alone.",
+   "folio_note": "Roll 141 frame 1257 (w769 'legation allemande sthlm', 55356 06165 ...), frame 1258 (w716), frame 1260 (w592 Generalkonsulat, 2507 18 57454 54936 ...); roll 122 frames 0156-0157 (W628 Légation Allemande 57316 87882 ...; w611 'hansa 22 juli' with words vera/lilly/hanna/lolo between 5-digit groups); cabled copies roll 108 frames 0698-0700, 0722-0723. Frame 1264 (w791, the Ludendorff telegram) is no longer part of this entry.",
    "cls": "C",
-   "status": "2 Nov 2026 (targets/ludendorff1918/): transcribed, 328 five-figure groups, not deciphered. Figures flat in every column, two repeats, no additive reused at any offset; every German code printed in Mendelsohn 1937 ruled out. Stockholm 2952: 'number nine to German Military Attache ... signed Ludendorff'. Needs the key or a clear copy.",
-   "why": "A very urgent Ludendorff/OHL message to the Stockholm military attaché in late July 1918, after the failure of the Marne offensive.",
+   "status": "7 Dec 2026 (targets/legation1918/): five telegrams, 158 groups, not deciphered. Figures flat in every column, one repeat, no additive reused at any offset; every German code printed in Mendelsohn 1937 ruled out, and the SBi transposition key of 26 July 1918 that deciphers the Ludendorff telegram (targets/ludendorff1918, Craig Vander Galien and George Lasry) gives chance. Needs the key or a clear copy.",
+   "why": "Berlin traffic to the German missions in Stockholm in the week of the Ludendorff telegram, late July 1918; a sibling of that telegram, now read in SBi, in an undetermined system.",
    "importance": 4,
    "solvability": 2,
    "difficulty": 5,
    "score_note": "Scored from the NARA OCR of the scans during the Oct 2026 NARA bulk-scan triage (research/nara_triage_b/); image not viewed",
-   "verify": "View roll 141 frames 1257-1264; check whether the 5-digit groups are additive-enciphered code (German army/attaché systems 1918) and whether MI-8 or Room 40 read them.",
+   "verify": "Try the other SBi transposition widths (16, 20, 21 columns) and splits into parts; look for the Berlin side in PA AA RZ 201 and for an MI-8 or Room 40 decode.",
    "links": [
     {
      "label": "M367 roll 141, naId 27158076",
@@ -17445,8 +17445,8 @@
      "href": "https://cyphersolver.com/solve/3412.html"
     },
     {
-     "label": "Catalogue 3413 (WWI import, same telegram)",
-     "href": "https://cyphersolver.com/solve/3413.html"
+     "label": "Ludendorff telegram w791, deciphered (write-up)",
+     "href": "https://cyphersolver.com/ludendorff1918.html"
     }
    ],
    "seen": "catalogue",
@@ -17457,9 +17457,9 @@
    "access": "online",
    "access_note": "NARA catalogue file digitised (naId 27158076: 1324 images; naId 27140577: 839 images; naId 27128808: 798 images) (checked 28 Oct 2026)",
    "outcome": "attempted, open",
-   "known": "targets/ludendorff1918/ (2 Nov 2026; page ludendorff1918.html), class not read, method not solved: six telegrams, 328 five-figure groups transcribed; figures flat in every column, two repeats, no additive reused at any offset; every German code printed in Mendelsohn 1937 ruled out. The Foreign Office telegrams of the same batches are catalogue 654 (targets/stockholm1918/), also not deciphered. 2 Dec 2026: four of its telegrams (w769, w716, w592, w791; roll 141 ff. 1257, 1258, 1260, 1264) are also imported from Lasry's WWI Cipher Repository as catalogue 3410-3413 ('unidentified'); those are now counted under 656 only.",
-   "open": "All six telegrams, 328 groups: blocker no key material (needs the key or a clear copy). Any MI-8 or Room 40 decode: blocker needs physical access.",
-   "as_of": "2026-11-27",
+   "known": "targets/legation1918/ (split 7 Dec 2026 from targets/ludendorff1918/, first worked 2 Nov 2026; page legation1918.html), class not read, method not solved: five telegrams, 158 five-figure groups; figures flat, one repeat, no additive reused; Mendelsohn 1937 codes and the SBi key of 26 July 1918 ruled out. The sixth telegram of the old entry, Ludendorff's w791 (frame 1264, also catalogue 3413), was deciphered in SBi on 7 Dec 2026 by Craig Vander Galien (transposition key) and George Lasry (code book and reading) and removed (targets/ludendorff1918). The Foreign Office telegrams of the same batches are catalogue 654 (targets/stockholm1918/). w769, w716, w592 are also catalogue 3410-3412 ('unidentified' on Lasry's WWI Cipher Repository), counted under 656 only.",
+   "open": "All five telegrams, 158 groups: blocker no key material (needs the key or a clear copy). Any MI-8 or Room 40 decode: blocker needs physical access.",
+   "as_of": "2026-12-07",
    "frame_check": {
     "result": "confirmed",
     "href": "https://catalog.archives.gov/medialive/76/1580/27158076/content/dc-metro/rg-059/M367/M367_Box_4_122-175/M367_Roll141/M367_Roll141-1264.jpg",
@@ -17474,18 +17474,18 @@
     "by": "claude vetting batch L04",
     "seen": {
      "kind": "scan",
-     "where": "https://catalog.archives.gov/medialive/76/1580/27158076/content/dc-metro/rg-059/M367/M367_Box_4_122-175/M367_Roll141/M367_Roll141-1264.jpg (M367 roll 141 frame 1264), opened 2 Nov 2026",
-     "extent": "six telegrams, 328 five-figure groups transcribed in targets/ludendorff1918; the Ludendorff telegram is five parts of 39/30/37-38/31/33 groups",
-     "cipher": "Typed w791 'SSD GRHQU ... Sehr dringend ... Deutscher Mil Att Stockholm', five parts of five-digit groups, signed Ludendorff; no decipherment on the leaf."
+     "where": "https://catalog.archives.gov/medialz/dc-metro/rg-059/M367/M367_Box_4_122-175/M367_Roll141/M367_Roll141-1257.jpg (M367 roll 141 frame 1257), opened 7 Dec 2026; frame 1264 opened 2 Nov 2026",
+     "extent": "five telegrams, 158 five-figure groups transcribed in targets/legation1918 (narrowed 7 Dec 2026; the Ludendorff telegram w791, then part of this entry, is deciphered)",
+     "cipher": "Typed w769 'legation allemande sthlm', opening 'funfacht vanadopote', then five-digit groups; no decipherment on the leaf."
     },
     "prior_art": {
      "decode": "Not a DECODE series: NARA diplomatic and military records; known.py on the correspondents finds only this repo's own catalogue rows and target notes.",
      "tomokiyo": "Not in Tomokiyo's cryptiana pages (a search on the shelfmark, correspondents and system on 2 Nov 2026 found nothing).",
-     "lasry": "No Lasry reading or listing found (web search 2 Nov 2026 on the correspondents and system).",
+     "lasry": "Lasry's WWI Cipher Repository lists w769, w716 and w592 as 'unidentified' (frames 1257, 1258, 1260) and none of the five under SBi (checked 7 Dec 2026); the Ludendorff telegram is there in SBi, deciphered.",
      "edition": "No edition; Zeman 1958 and Mendelsohn 1937 do not print it.",
      "literature": "Searches on Ludendorff to the Stockholm military attache, July 1918, found nothing."
     },
-    "key_check": "targets/ludendorff1918: figures are flat in every column, no additive reused at any offset, and every German code printed in Mendelsohn 1937 is ruled out; no key held.",
+    "key_check": "targets/legation1918: figures flat in every column, no additive reused at any offset, every German code printed in Mendelsohn 1937 ruled out, and the SBi key of 26 July 1918 (Craig Vander Galien) gives chance; no key held.",
     "duplicates": "known.py 'Ludendorff', 'Stockholm' (2 Nov): this entry, 654 and targets/ludendorff1918.",
     "verdict": "open"
    },
@@ -105309,45 +105309,6 @@
    "scored": "rule",
    "score_note": "Provisional WWI score from source metadata. Importance reflects documented diplomatic, military or intercepted traffic without a specific major event established for this case. Solvability and difficulty reflect the material listed: 23 open cases in this series give material for comparison.",
    "note": "Same telegram as catalogue 656 (w592, roll 141 frame 1260; targets/ludendorff1918): not counted separately (decision by Daniel Bourdeau, 2 Dec 2026, issue #1161 follow-up); kept so that the WWI import stays traceable to Lasry's list."
-  },
-  {
-   "id": 3413,
-   "counted": false,
-   "year": 1918,
-   "date": "July 26, 1918",
-   "title": "NARA, RG 59, M367, roll 141, frame 1264, July 26, 1918",
-   "correspondents": "",
-   "place": "",
-   "language": "unknown",
-   "region": "Other",
-   "shelfmark": "NARA, RG 59, M367, roll 141, frame 1264, July 26, 1918",
-   "cls": "",
-   "seen": "catalogue",
-   "source": "WWI Cipher Repository",
-   "access": "online",
-   "status": "Listed as undeciphered by the WWI Cipher Repository.",
-   "why": "Berlin–Stockholm 1918, five-figure groups",
-   "repository": "nara",
-   "links": [
-    {
-     "label": "WWI Cipher Repository",
-     "href": "https://www.ww1ciphers.com/message/nara-rg59-m367-r141-1264-unidentified"
-    },
-    {
-     "label": "Catalogue 656 (same telegram)",
-     "href": "https://cyphersolver.com/solve/656.html"
-    }
-   ],
-   "ww1": {
-    "listing": "unidentified",
-    "checked": "2026-11-22"
-   },
-   "importance": 3,
-   "solvability": 2,
-   "difficulty": 5,
-   "scored": "rule",
-   "score_note": "Provisional WWI score from source metadata. Importance reflects documented diplomatic, military or intercepted traffic without a specific major event established for this case. Solvability and difficulty reflect the material listed: 23 open cases in this series give material for comparison.",
-   "note": "Same telegram as catalogue 656 (w791, roll 141 frame 1264; targets/ludendorff1918): not counted separately (decision by Daniel Bourdeau, 2 Dec 2026, issue #1161 follow-up); kept so that the WWI import stays traceable to Lasry's list."
   },
   {
    "id": 3414,
