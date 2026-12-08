@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "1675-02-12",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Nationaal Archief (The Hague), Raadpensionaris Fagel, NL-HaNA 3.01.18 inv. 385, scans 0152-0153 (complete letter on 0152R, 0153L, 0153R; 0152L docket); catalogue 4339",
       "date": "1675-02-12",
       "year": 1675,
@@ -67,7 +67,7 @@
         "places",
         "common words"
       ],
-      "unread_groups": 5
+      "unread_groups": 3
     },
     "nulls": {
       "present": false
@@ -79,7 +79,7 @@
   "conditions": {
     "prior_solution": {
       "exists": "no",
-      "where": "No contemporary decipherment on scans 0152R-0153R; no printed edition found. Six 3-digit codes (137, 194, 209, 255, 396, 401) are attested by contemporary glosses on 1673 sibling letters in inv. 385.",
+      "where": "No contemporary decipherment on scans 0152R-0153R; no printed edition found. Eight 3-digit codes (137, 194, 209, 255, 292, 366, 396, 401) are attested by contemporary glosses on sibling 1673-1675 Paets letters in inv. 385.",
       "found": "not found",
       "used": false
     },
@@ -123,13 +123,22 @@
       "kind": "verification",
       "what": "Second transcription pass by a separate AI session on 5 fresh crops (VERIFY.md): reproduced all 34 runs (741 tokens) with substantive agreement.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "sibling key",
+      "what": "Completed visual sweep of all remaining scans (0061-0176) of NL-HaNA 3.01.18 inv. 385, inspecting every glossed 1673-1675 Paets letter (0064-0065, 0071, 0094-0095, 0158-0167, 0172R). Recovered contemporary glosses for 292 = den Coninck van Denemarcken (0165L, 0166R) and 366 = Messina (0158R, 0160R, 0162L, 0164L, 0166L); confirmed 150, 301, and 392 do not appear glossed anywhere in inv. 385. Re-ran decode.py and raised read share from 129/137 (0.9416) to 131/137 (0.9562).",
+      "technique": [
+        "key matching"
+      ],
+      "result": "worked"
     }
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "partial",
     "method": "read with known key",
-    "method_basis": "Paets's Alphabets A and B (switched by 8/6 and 3) plus 6 contemporarily glossed 1673 sibling codes (137, 194, 209, 255, 396, 401) decode 129 of 137 cipher words across all three pages (0.9416, under the 0.95 read bar); 5 unglossed 3-digit codes (6 occurrences) and 2 single-letter encipherer slips remain holes.",
+    "method_basis": "Paets's Alphabets A and B (switched by 8/6 and 3) plus 8 contemporarily glossed sibling codes from inv. 385 (137, 194, 209, 255, 292, 366, 396, 401) decode 131 of 137 cipher words across all three pages (0.9562); 3 unglossed 3-digit codes (4 occurrences) and 2 single-letter encipherer slips remain holes. All 176 scans of inv. 385 have been checked.",
     "first_break": false,
     "contribution": [
       "key extended or corrected",
@@ -152,7 +161,7 @@
       {
         "who": "contemporary",
         "role": "key or decipherment used",
-        "note": "contemporary interlinear glosses on sibling 1673 Paets letters in inv. 385 attesting codes 137, 194, 209, 255, 396, and 401",
+        "note": "contemporary interlinear glosses on sibling 1673-1675 Paets letters in inv. 385 attesting codes 137, 194, 209, 255, 292 (0165L/0166R), 366 (0158R-0166L), 396, and 401",
         "date": "1673",
         "published": false
       }
@@ -166,13 +175,13 @@
         "reading": "reading_1675-02-12.md",
         "translation": "translation_1675-02-12.md",
         "language": "nl",
-        "state": "read in part",
+        "state": "read",
         "cipher_markup": "*",
-        "summary": "Paets reports Dutch threats of war over Bremen (12,000 men ready) and Madrid's readiness to assist Brandenburg, the fading of Arlington and Ossory's mission, Spanish silver remittances (680,000 pieces of eight), Madrid's fury over the French relief of Messina and court nepotism, Vaudemont refusing the Golden Fleece, and English privateer complaints.",
-        "read_share": 0.9416,
+        "summary": "Paets reports Dutch threats of war over Bremen (12,000 men ready) and Madrid's readiness to assist Brandenburg and pay the King of Denmark, the fading of Arlington and Ossory's mission, Spanish silver remittances (680,000 pieces of eight) threatened by the Messina crisis, Madrid's fury over the French relief of Messina and court nepotism, Vaudemont refusing the Golden Fleece, and English privateer complaints.",
+        "read_share": 0.9562,
         "cipher_words": 137,
-        "holes": 8,
-        "note": "Counted strictly over *italicized* cipher words in reading_1675-02-12.md (each *{code}* counts as 1 cipher word): 129 sure cipher words of 137 (0.9416, under 0.95). Eight holes: 6 occurrences of 5 unglossed 3-digit codes ([301] x2, [392], [292], [150], [366]) + 2 encipherer slips (requi[s]itie, ongelegenthey[t]). Zero untranscribed pages.",
+        "holes": 6,
+        "note": "Counted strictly over *italicized* cipher words in reading_1675-02-12.md (each *{code}* counts as 1 cipher word): 131 sure cipher words of 137 (0.9562). Six holes: 4 occurrences of 3 unglossed 3-digit codes ([301] x2, [392], [150]) + 2 encipherer slips (requi[s]itie, ongelegenthey[t]). Zero untranscribed pages.",
         "reading_review": {
           "grade": "A",
           "by": "Claude (maintainer review, 8 Dec 2026)",
@@ -184,20 +193,20 @@
     ],
     "key_file": "key.tsv",
     "notes": "Catalogue 4339 (NL-HaNA 3.01.18 inv. 385, scans 0152-0153). All three letter pages (0152R, 0153L, 0153R) are transcribed in full.",
-    "fraction_read": 0.9416,
+    "fraction_read": 0.9562,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "reading_1675-02-12.md: 129 sure *italicized* cipher words of 137 (8 holes: 6 unglossed 3-digit occurrences + 2 encipherer slips)",
+    "fraction_read_source": "reading_1675-02-12.md: 131 sure *italicized* cipher words of 137 (6 holes: 4 unglossed 3-digit occurrences + 2 encipherer slips)",
     "codes_open": {
-      "open": 5,
+      "open": 3,
       "total": 11,
-      "tokens_open": 6
+      "tokens_open": 4
     },
     "gaps": [
       {
-        "item": "5 unglossed 3-digit nomenclator codes, 6 occurrences (301 x2, 392, 292, 150, 366)",
+        "item": "3 unglossed 3-digit nomenclator codes, 4 occurrences (301 x2, 392, 150)",
         "blocker": "open-codes",
-        "detail": "not attested in the inspected 1673 glossed sibling letters (scans 0001-0060) of inv. 385; probable values stay holes"
+        "detail": "all 176 scans (0001-0176) of inv. 385 inspected; none of these three codes appears glossed anywhere in the inventory; probable values stay holes"
       }
     ]
   }
