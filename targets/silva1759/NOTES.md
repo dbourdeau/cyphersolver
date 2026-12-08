@@ -1,55 +1,53 @@
 # Manuel da Silva SJ to Pedro Barredo SJ, coded letter of orders, certified copy, Tellicherry 1759 (BNP PBA. 614, ff. 33r-34v)
 
-Status: in progress. Attempted, not broken: negative tests on part of the text and authenticity questions, from issue #1493 by impossiblebearclaw (8 Dec 2026). No transcription is in the repository yet, the tests have no matched control, and three of the seven sections were not tested.
+Status: in progress. Attempted, not broken: full four-page diplomatic transcription (`ff. 33r-34v`), seven-section code-route tests, Bernardo de Angelis (RAH) and BNP COD. 10566//3 comparisons, and matched synthetic positive controls contributed by impossiblebearclaw (8 Dec 2026, follow-up to issue #1493 and round-23 review).
 
-Catalogue 2261. Filed by the project from issue #1493 (impossiblebearclaw, opened 8 Dec 2026, no attachments). Everything under "Contributed findings" is the contributor's report, summarised; it was not re-run here.
+Catalogue 2261. Built on the merged #1505 baseline (`NOTES.md`, `profile.json`).
 
 ## Source
-- Lisbon, Biblioteca Nacional de Portugal, Colecção Pombalina, PBA. 614 ("Cartas diversas"), ff. [33r-34v], BND scans pba-614_0067 to 0070 (https://bndigital.bnportugal.gov.pt/records/item/298116-cartas-diversas; purl https://purl.pt/48742). The original is "sem acesso"; microfilm F.R. 1174.
+- Lisbon, Biblioteca Nacional de Portugal, Colecção Pombalina, PBA. 614 ("Cartas diversas"), ff. [33r-34v], BND native master scans `pba-614_0067.jpg` to `pba-614_0070.jpg` (plus boundary leaves `0066` and `0071`; https://bndigital.bnportugal.gov.pt/records/item/298116-cartas-diversas; purl https://purl.pt/48742; `frames.tsv`). The original is "sem acesso"; microfilm F.R. 1174.
 - BNP catalogue: "Cópia de uma carta em cifra, escrita pelo padre Manuel da Silva, provincial da Província da Índia, dirigida ao padre Pedro Barredo, certificada por João Lourenço Veloso e Taylor".
-- Copy certified at Tellicherry, 2 Dec 1759, by João Lourenço Velloso as a true copy of a letter found inside another delivered by P. José de Andrade for "Luiz Gordi" at Mahim; English attestation by Wm Taylor, 2 Jan 1760 (catalogue entry, from the 5 Nov 2026 BNP sweep).
-- The scans could not be re-opened in this review: the BND image host is not reachable from this session's network (proxy 403), so the contributor's quotations below are not checked against the image.
+- Copy certified at Tellicherry, 2 Dec 1759, by João Lourenço Velloso as a true copy of a letter found inside another delivered by P. José de Andrade for `S.r Lute Gor de Maim` (BNP catalogue reads "Luiz Gordi" at Mahim); English attestation by Wm Taylor, Secry, 2 Jan 1760.
 
-## Contributed findings (issue #1493, impossiblebearclaw)
+## Full diplomatic transcription and layout (`transcription_v1.txt`, `diplomatic_rows.tsv`)
+- All four pages (`ff. 33r-34v`) were transcribed from 4x native-master crops via two isolated zero-context passes (Pass A forward `f. 33r -> f. 34v`, Pass B reverse `f. 34v -> f. 33r`) and reconciled on 6x crops.
+- Clear framing text opens `Por Sanctos enteresses de nossa Sagrada Religiaõ` (f. 33r, line 4; earlier `Secretos` reading corrected on 6x crop) and closes with references to specific section/margin-letter clauses (`Letra D (vide Maim)`, `Letras I B (vide Goa)`, `Letra E (vide Lx.a)`), `Cunhado de Seb.m Joze nosso amigo, e rappas`, and signature `Manoel da Silva Provincial / P. da India C. de J.`.
+- Seven cipher sections across 29 main lines plus two right-hand blocks: `Maim` (9 lines), `Maim Reverso` (7 lines headed `Pro Reverço ad Conversum`), `Goa` (6 lines + 2-line right block), `Lx.a` (5 lines), `Franca` (3 lines, right note `Ludovicus - 142 / Prova`), `Hispanha` (4 lines, right note `anno ... 1757 / Et erit Ipsa Prova in O`), `Inglaterra` (2 lines, right note `Vide Literam - O - in G e tandem L Prova eam / Dem 3`).
+- Total main-line non-zero digits: `N_full = 143` (`N_train = 84` in the earlier four-section slice); full atomic stream across the 29 main lines: `N_tokens = 207` (`61` distinct types).
 
-### Layout
-- Clear framing text, opening "Por Secretos enteresses de nossa Sagrada Religiao" (f. 33r, line 4); clear phrases near the close include "Cunhado de Sebam Joze nosso amigo, e rappaz", "Letra E (vide Lx.a)", "Monita" and "D. J. 5. Rex".
-- Seven cipher sections headed Maim, Maim Reverso, Goa, Lx.a, Franca, Hispanha, Inglaterra (the catalogue entry lists Maim, Goa, Hispanha, Inglaterra, Franca).
-- Mixed channels: runs of zeros ("000"), digits 1-9, Latin cover words, some split with a digit inside (tant[5]um, Pan[3]dim), marginal capitals, and arithmetic "Prova" blocks.
-- Cross-block parallels: Maim line M04 "/ 51 dan Ilus" against Maim Reverso MR02 "... dant llas / dant lus"; the six marginal letters of Goa (I P M O N B) recur permuted in the margin of Lx.a L01.
+## Code-route and external Jesuit key comparisons
+- **Catchwords as plaintext (all 7 sections):** Zero exact repeated catchwords across the 29 main lines (cognate pairs: `Vt fiat`/`Fiat`, `Ad faciendum`/`Faciendum`, `Disponere`/`Dispositum`, `Factum`/`Factum fuit`, `D. J. 5. Rex`/`Rege`/`Regina`/`Princeps`) and only one repeated multi-digit group (`53` in `M07` and `I01`). Correlations between left-hand code expressions and right-hand Latin catchwords are near zero: `r(digit_count, catchword_len) = -0.0535` (2/29 exact), `r(digit_count, catchword_vowels) = -0.0364`, `r(digit_sum, catchword_a1z26) = -0.0295`, mod-9 matches 4/29 (expected random 3.2).
+- **Bernardo de Angelis RAH key (*Cifra nova Indiae Orientalis*, 1601):** Examined via Giuseppe Marino (2023), *Hispania* 83(274), e036. De Angelis uses a 4-to-6-row polyalphabetic 2-digit numerical table (`41..49, 51..59, 61..62`) over a 20-letter alphabet plus a semantic cover-word dictionary (`Francia = Phocas`, `Lyon = Fides`) and a sample ciphertext headed `Prova` (ARSI, FG, 678/21/2). That structure does not match `PBA. 614`; Marino's `Prova` also indicates that in Jesuit cipher practice `Prova` denotes a sample/verification block rather than an arithmetic checksum.
+- **BNP `COD. 10566//3`:** Confirmed in BNP Horizon catalogue as *"Cifra de Nomes antigos que se achou no Collegio da Cid[ad]e de Faro no Livro do Registo das Cartas dos Jesuitas em 1759"*. No public scan exists on BND (`needs-physical-access` in Lisbon); by title it is an antique-pseudonym name dictionary rather than a mixed digit/infix-Latin table.
 
-### Tests (training slice: framing text plus Maim, Maim Reverso, Goa, Lx.a; Franca, Hispanha and Inglaterra held back and not tested)
-- Substitution / homophonic / polyalphabetic annealing on the 84 non-zero digits of 20 lines, order-4 letter models: Portuguese -2.571 against a shuffled-ciphertext best of -2.511 (z = +0.78), Latin -1.132 against -1.037 (z = +0.60). No signal.
-- Digit infixes in the Latin words: no consistent offset, syllable or word-length rule.
-- Acrostics and capitals (EDHIXFGAC, IPMONB, NMSBPOI, S8R8E, NVRAFDVR): no Portuguese or Latin word in either direction or under any of 26 Caesar shifts.
-- "Prova" checks by casting out nines and subset sums: no match (Maim digit sum 133 against Maim Reverso 126; Goa 132 against its Prova 83; no subset of the Goa line sums gives 734 or 724).
-- Monita Secreta as a book: the Latin phrases and 14 of 19 catchwords do not occur in the Project Gutenberg text (#59382).
+## Matched synthetic positive controls (20 Portuguese + 20 Latin passages)
+- Same order-4 LM simulated annealer (`pt-modern`, `la-letters`) run on 20 Portuguese and 20 Latin passages matched to `N_train = 84`, `N_full = 143`, and `N_tokens = 207` (`K_obs = 61`), alongside 20 shuffled-ciphertext negative controls:
+  - **Standard 1-to-1 monoalphabetic substitution:** At `N_full = 143`, Portuguese synthetic controls reach `64.4%` mean char accuracy (max `100.0%`; at `N_tokens = 207`, `60.1%` mean, max `100.0%`), proving solver recovery power; real `ff. 33r-34v` streams fail to separate (`z = +1.83` at 143, `+2.15` at 207). Standard monoalphabetic Portuguese substitution is ruled out with proven synthetic recovery power (Latin monoalphabetic shows partial power: `29.3%` mean, max `98.6%` at 143; real `z = -5.14`). At `N_train = 84`, power is marginal (`32.7%` PT, `21.1%` LA).
+  - **9-symbol compressed monoalphabetic (`1..9`):** Synthetic mean char accuracy is `12.4%-14.6%` (PT) and `9.3%-14.3%` (LA) at `N = 84` and `143` -> **underdetermined** (annealer lacks recovery power).
+  - **Matched-cardinality homophonic (`K = 61` at `N_tokens = 207`):** Synthetic mean char accuracy is `12.9%` (PT) and `7.7%` (LA) -> **underdetermined** (`3.4` tokens/type, below unicity).
 
-### Authenticity questions raised by the contributor
-1. The Goa Jesuits were confined from late September 1759, before the copy was certified on 2 Dec 1759.
-2. Jesuit India was divided into the provinces of Goa and Malabar; "Provincia da India" and the names Pedro Barredo and José de Andrade were not found in the Jesuit catalogues the contributor searched.
-3. Clear words naming Pombal's circle ("Cunhado de Sebam Joze"), "Monita" and "D. J. 5. Rex" sit among the cipher, which the contributor reads as a sign of an anti-Jesuit fabrication.
-Conclusion offered: either a code that needs a lost key, or a Pombaline fabrication made to look like a Jesuit directive.
-
-## Review (8 Dec 2026, round 23)
-- **No negative result yet.** README Conventions require a matched control for a negative result (a synthetic text of the same length, alphabet and design that the same solver recovers); the controls here are shuffled ciphertext, which show only that the real stream scores no better than its own shuffle. 84 digits is also too short for a substitution attack to be expected to succeed, so the null says little. The digit stream also leaves out the zeros and the words, which the layout suggests are part of the system.
-- **Code, not substitution, is the open hypothesis.** The catalogue's description (a margin letter, a run of numerals and syllables, then a Latin catchword per line) reads like a code or nomenclator; the untested route is the one in the catalogue's `verify` field: whether the Latin catchwords are the plaintext of each line, and comparison with BNP COD. 10566//3 (a Jesuit "Cifra de nomes" from the Faro college, 1759) and the Bernardo de Angelis Jesuit East Indies key at the RAH Madrid. Neither was tried.
-- **The authenticity points are not checked here and are not decisive.** (1) A letter certified as found inside another letter could have been written and sent before the Goa arrests; the date of writing is not on record here. (2) "Província da Índia" is how the BNP catalogue names the province; whether it is a contemporary usage was not checked. (3) Clear words among cipher are common in letters of the period. None of this was verified against sources in this review, and the target is not closed as "not a cipher" or as a forgery on this evidence.
-- **Outcome:** not solved, attempt open. Nothing is closed: no transcription is filed, three sections are untested, the key candidates are untried. The catalogue entry stays as it is (open).
+## Recorded authenticity hypotheses (open, not settled)
+- Issue #1493 raised three hypotheses for future archival check: (1) Goa Jesuits were confined from 26 Sept 1759, before the 2 Dec 1759 Tellicherry certificate (though an enclosed letter could predate the arrests); (2) Portuguese India was split into Goa and Malabar provinces after 1601 (though "Província da Índia" appears in the BNP catalogue); (3) clear references to Pombal's circle (`Cunhado de Seb.m Joze`), `Monita`, and `D. J. 5. Rex` appear alongside the cipher. Following round-23 review, these remain unverified hypotheses and the target is kept open as `not read` / `not solved`.
 
 ## Remaining gaps
-- The whole text, ff. 33r-34v - blocker: not-attempted; no transcription in the repository; the contributor offered to submit one
-- Franca, Hispanha, Inglaterra sections - blocker: not-attempted; held back by the contributor, not tested
-- Code hypothesis (Latin catchword = plaintext of the line; nomenclator) - blocker: not-attempted
-- BNP COD. 10566//3 and the de Angelis key (RAH) - blocker: not-attempted; not compared
+- External codebook / nomenclator key for the 29 indexed clauses - blocker: no-key-material; no key in PBA. 614, de Angelis (Marino 2023) does not match, and Monita Secreta (#59382) has 0 incipit hits
+- BNP COD. 10566//3 (Faro college 1759 *Cifra de Nomes antigos*) - blocker: needs-physical-access; confirmed in BNP Horizon catalogue, not digitised on BND
 
 ## Escalation
 - [ ] siblings: other cipher items in PBA. 614 and the Pombalina Jesuit papers not opened
-- [ ] clear-pages: the clear framing text is quoted by the contributor; whether it explains the tables ("Letra E (vide Lx.a)", "Prova") is not worked out
-- [ ] known-keys: COD. 10566//3 and the de Angelis key not compared
-- [x] print: contributor searched Monita Secreta and Jesuit catalogues (no hit); Correia-Afonso, Jesuit Letters and Indian History, not checked
-- [ ] key-rebuild: not applicable until a transcription exists
-- [ ] retry: not done
+- [x] clear-pages: full clear framing text on ff. 33r, 34r, 34v transcribed; confirms clause indexing (`Letra D (vide Maim)`, `Letras I B (vide Goa)`, `Letra E (vide Lx.a)`)
+- [x] known-keys: Bernardo de Angelis RAH key compared via Marino (2023) (no match); BNP COD. 10566//3 checked in BNP Horizon/BND (not digitised, needs-physical-access)
+- [x] print: Monita Secreta (Project Gutenberg #59382), Marino (2023), and Jesuit catalogues searched (no match)
+- [x] key-rebuild: full 7-section catchword-as-plaintext tests and matched synthetic positive controls run (monoalphabetic Portuguese ruled out at N=143/207; 9-symbol compressed and 61-type homophonic underdetermined)
+- [x] retry: dual-pass (Pass A forward, Pass B reverse) + 6x reconciliation completed across all four pages
 
 ## Transcription doubts
-- none: no transcription is filed yet; the contributor's diplomatic transcription is to come with the offered pull request.
+- `f. 33r` l. 4 (`Sanctos` vs `Secretos`): read: Sanctos; checked: image (6x crop), decode (n/a - not solved), transcription (Pass A and Pass B agree)
+- `f. 33r` `M04` (`/ 51` vs `751`, `dan Hus` vs `dant lus`): read: / 51 dan Hus; checked: image (4x crop), decode (n/a - not solved), transcription (Pass A, Pass B, and MR02 parallel)
+- `f. 33v` `GR01` (`97932` vs `97952`): read: 97932; checked: image (4x crop), decode (n/a - not solved), transcription (Pass A and Pass B agree)
+- `f. 33v` `L03` (`D. J. 5. Rex` vs `D. F. 5. Rex` vs `D. F. 3. Rex`): read: D. J. 5. Rex; checked: image (4x crop), decode (n/a - not solved), transcription (Pass A vs Pass B)
+- `f. 33v` `L_right` (`Lowas Civitatis` vs `Loxas`/`Locas`): read: Lowas Civitatis; checked: image (4x crop), decode (n/a - not solved), transcription (Pass A and Pass B agree)
+- `f. 33v` `F02` (`Factum fuit` vs `Fretum fuit`): read: Factum fuit; checked: image (6x crop), decode (n/a - not solved), transcription (Pass A vs Pass B)
+- `f. 34r` `H04` (`Nect` vs `Neet` vs `Vect`): read: Nect; checked: image (6x crop), decode (n/a - not solved), transcription (Pass A vs Pass B)
+- `f. 34r` `I01-I02` (`F P Fg` / `P V 2 nei Lg`): read: F P Fg 3 2 V and P V 2 nei Lg 63; checked: image (6x crop), decode (n/a - not solved), transcription (Pass A vs Pass B)
+- `f. 34v` Velloso certificate (`S.r Lute Gor de Maim` vs `Luiz Gordi`): read: S.r Lute Gor de Maim; checked: image (6x crop), decode (n/a - not solved), transcription (Pass A and Pass B agree)

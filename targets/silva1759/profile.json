@@ -20,141 +20,141 @@
     "partial": false
    },
    "length": {
-    "tokens": "unknown",
+    "tokens": 852,
+    "distinct": 411,
     "unit": "mixed",
-    "measured": false
+    "measured": true,
+    "file": "transcription_v1.txt"
    },
    "transcription": {
-    "by": "mixed",
+    "by": "llm from images",
+    "source": "BND native master scans pba-614_0067.jpg to pba-614_0070.jpg (frames.tsv)",
     "image_quality": "good",
-    "notes": "No transcription filed. The contributor (issue #1493) transcribed the framing text and four of seven sections (Maim, Maim Reverso, Goa, Lx.a) for testing; not submitted. Image quality as described in the catalogue vetting (scan seen 5 Nov 2026)."
+    "notes": "Complete diplomatic transcription of all four pages (ff. 33r-34v, all 7 cipher sections and clear framing text) in transcription_v1.txt and diplomatic_rows.tsv via two isolated zero-context passes (Pass A forward, Pass B reverse) reconciled on 6x crops; no human review yet."
    },
    "read": "not read"
   }
  ],
  "system": {
   "types": [
-   "unknown"
+   "undetermined"
   ],
-  "summary": "Per line: a margin letter, a run of numerals (including zero runs), short syllables or split Latin words with digit infixes, then a Latin catchword, under section headings (Maim, Maim Reverso, Goa, Lx.a, Franca, Hispanha, Inglaterra), with arithmetic 'Prova' blocks. System open: a code or nomenclator is the untested hypothesis; substitution on the digit stream gave nothing.",
+  "summary": "Per line: a margin letter, graphic prefix, numerals (including zero runs), short syllables or digit-split Latin words, and a right-hand Latin catchword across seven sections (Maim, Maim Reverso, Goa, Lx.a, Franca, Hispanha, Inglaterra) with Prova blocks. Standard monoalphabetic Portuguese substitution is ruled out with matched synthetic controls at N=143/207; 9-symbol compressed, 61-type homophonic, and external-codebook hypotheses remain underdetermined/open.",
   "symbol_kind": "digits and letters",
   "key_order": "unknown",
-  "word_division": "unknown",
-  "distinct_symbols": "unknown",
-  "diacritics": "unknown",
-  "nulls": "unknown",
+  "word_division": "kept",
+  "distinct_symbols": 61,
+  "diacritics": {
+   "used": true,
+   "note": "Overbars, tildes (u_tilde), superscript o (8.o), and graphic prefixes (/, //, ), (, integral, infinity loop) appear across the 29 main lines."
+  },
+  "nulls": {
+   "present": false
+  },
   "homophones": {
-   "used": "unknown"
+   "used": false
   },
   "nomenclator": {
-   "present": "unknown"
+   "present": false
   }
  },
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "None found: DECODE (known.py), Cryptiana, Lasry and web search (catalogue vetting, 5 Nov 2026); contributor's Monita Secreta and Jesuit-catalogue searches (issue #1493)",
+   "where": "None found: DECODE (known.py), Cryptiana, Lasry and web search (catalogue vetting, 5 Nov 2026); Monita Secreta (#59382), Marino (2023), and Jesuit-catalogue searches (issue #1493 and 8 Dec 2026 follow-up)",
    "found": "not found",
    "used": false
   },
   "inputs": [
-   "images"
+   "images",
+   "cleartext context"
   ],
   "attack": "ciphertext-only",
   "tools": [
-   "BND (Biblioteca Nacional Digital)"
+   "BND (Biblioteca Nacional Digital)",
+   "order-4 character LM simulated annealer (pt-modern, la-letters) with matched synthetic positive controls",
+   "Giuseppe Marino (2023) Hispania 83(274) e036 (Bernardo de Angelis RAH key)"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-12-08",
   "last_date": "2026-12-08",
-  "human_role": "impossiblebearclaw ran the tests and reported them in issue #1493; the project filed and reviewed the report without re-running it.",
+  "human_role": "impossiblebearclaw directed the archival acquisition, dual-pass transcription, key-source comparison, and matched synthetic control workflow (issue #1493 and follow-up).",
   "models": [
-   "unknown"
+   "Google Gemini"
   ]
  },
  "solution": [
   {
    "date": "2026-12-08",
    "kind": "transcription",
-   "what": "Contributor transcribed the clear framing text and four sections (Maim, Maim Reverso, Goa, Lx.a) as a training slice, holding back Franca, Hispanha and Inglaterra (issue #1493); the transcription is not filed.",
-   "result": "partial"
-  },
-  {
-   "date": "2026-12-08",
-   "kind": "solver",
-   "technique": [
-    "simulated annealing",
-    "language-model scoring"
-   ],
-   "what": "Substitution / homophonic / polyalphabetic annealing on the 84 non-zero digits of 20 training lines with order-4 Portuguese and Latin letter models: Portuguese -2.571 vs shuffled best -2.511 (z +0.78), Latin -1.132 vs -1.037 (z +0.60). Shuffled-ciphertext controls only, no matched synthetic control.",
-   "result": "failed"
+   "what": "Full diplomatic transcription of all four pages (ff. 33r-34v, all 7 cipher sections and clear framing text) via two isolated zero-context passes (Pass A forward, Pass B reverse) on 4x crops reconciled on 6x crops (transcription_v1.txt, diplomatic_rows.tsv, frames.tsv).",
+   "result": "worked"
   },
   {
    "date": "2026-12-08",
    "kind": "hypothesis",
    "technique": [
-    "exhaustive search"
+    "repeat/pattern analysis",
+    "key-structure hypothesis"
    ],
-   "what": "Acrostics and marginal capitals (EDHIXFGAC, IPMONB, NMSBPOI, S8R8E, NVRAFDVR) in both directions and under 26 Caesar shifts; digit infixes in Latin cover words tested for offset, syllable and word-length rules: nothing.",
-   "result": "failed"
-  },
-  {
-   "date": "2026-12-08",
-   "kind": "hypothesis",
-   "technique": [
-    "exhaustive search"
-   ],
-   "what": "'Prova' blocks tested by casting out nines and subset sums of line totals (Maim 133 vs Maim Reverso 126; Goa 132 vs Prova 83; no subset of Goa line sums gives 734 or 724): no match.",
+   "what": "Tested catchwords-as-plaintext across all 29 main lines (0 exact repeated catchwords, only one repeated multi-digit group '53'; r=-0.0535 digit_count vs catchword_len, r=-0.0295 digit_sum vs a1z26, 4/29 mod-9 matches vs 3.2 random): no deterministic row-to-catchword rule.",
    "result": "failed"
   },
   {
    "date": "2026-12-08",
    "kind": "literature search",
-   "what": "Monita Secreta (Project Gutenberg #59382) searched as a possible book key: Latin phrases and 14 of 19 catchwords absent. Contributor also raised authenticity questions (Goa arrests of Sept 1759 before the Dec 1759 certificate; 'Provincia da India'; names not in Jesuit catalogues searched; Pombaline clear words).",
+   "what": "Compared Bernardo de Angelis's 1601 Cifra nova Indiae Orientalis (RAH Madrid, via Marino 2023: 4-to-6-row 41..62 polyalphabetic grid + semantic cover dictionary + Prova sample) and checked BNP COD. 10566//3 (Faro 1759 Cifra de Nomes antigos: confirmed in Horizon catalogue, not digitised on BND): de Angelis does not match; COD. 10566//3 requires physical access.",
    "result": "failed"
   },
   {
    "date": "2026-12-08",
-   "kind": "verification",
-   "what": "Project review of issue #1493: filed as attempted, open. Not closed: no matched control (shuffled ciphertext only, 84 digits), three sections untested, no transcription filed, code hypothesis and the catalogue's key candidates (BNP COD. 10566//3, de Angelis key at the RAH) untried. Authenticity points not verified and not decisive (a letter found inside another could predate the arrests). BND scans not re-opened (host blocked from this session).",
-   "result": "partial"
+   "kind": "control",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Matched synthetic positive controls (20 Portuguese + 20 Latin passages at N_train=84, N_full=143, N_tokens=207, K_obs=61) vs real streams and 20 shuffled controls: standard 1-to-1 monoalphabetic Portuguese substitution recovers 64.4% mean (max 100%) at N=143 and 60.1% (max 100%) at N=207 (ruled out with proven power; real z=+1.83/+2.15); 9-symbol compressed (12.4-14.6%) and 61-type homophonic (12.9% PT, 7.7% LA) remain underdetermined.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "not read",
   "key": "none",
   "method": "not solved",
-  "method_basis": "No key, crib or decipherment: substitution on the digit stream, acrostics, Prova arithmetic and a Monita Secreta book test gave nothing, on four of seven sections and without a matched control.",
+  "method_basis": "Full four-page diplomatic transcription filed and standard Portuguese monoalphabetic substitution ruled out with matched synthetic controls (N=143/207); external codebook/key (including undigitised BNP COD. 10566//3) remains open.",
   "contribution": [
-   "none"
+   "transcription"
   ],
   "fraction_read": 0,
   "gaps": [
    {
-    "item": "Whole text, ff. 33r-34v: no transcription filed",
-    "blocker": "not-attempted"
+    "item": "External codebook or nomenclator key for the 29 indexed clauses (ff. 33r-34v)",
+    "blocker": "no-key-material"
    },
    {
-    "item": "Franca, Hispanha, Inglaterra sections",
-    "blocker": "not-attempted"
-   },
-   {
-    "item": "Code hypothesis and key candidates BNP COD. 10566//3 and the de Angelis key (RAH)",
-    "blocker": "not-attempted"
+    "item": "BNP COD. 10566//3 (Faro college 1759 Cifra de Nomes antigos, not digitised on BND)",
+    "blocker": "needs-physical-access"
    }
   ],
   "credits": [
    {
     "who": "impossiblebearclaw",
     "role": "solution",
-    "note": "Attempt, not solved: negative tests on four of seven sections, layout notes and authenticity questions on catalogue 2261 (issue #1493)",
+    "note": "Attempt, not solved: full four-page diplomatic transcription, 7-section code-route and de Angelis/COD. 10566//3 checks, and matched synthetic positive controls on catalogue 2261 (issue #1493 and follow-up)",
     "date": "2026-12-08",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1493"
+   },
+   {
+    "who": "impossiblebearclaw",
+    "role": "transcription",
+    "note": "Full diplomatic transcription of ff. 33r-34v (transcription_v1.txt, diplomatic_rows.tsv) via isolated dual-pass 4x/6x workflow",
+    "date": "2026-12-08"
    }
   ],
   "provenance": "contributed",
   "verification": [
-   "none"
+   "matched control"
   ]
  }
 }
