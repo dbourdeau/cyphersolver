@@ -37,6 +37,12 @@ solvable.
 See Remaining gaps. The clear Italian around the cipher gives strong context for cribs (the phrase 471 388 469 413 sits after
 "si stabilirà"), but with 219 tokens nothing is read and no key is claimed.
 
+## Round 26 (8 Dec 2026): dating and attribution (his comment of 7 Dec on issue #1377)
+
+The clear closing he quotes is in his transcription: 195_R L15 "Di Vienna li 19. Magg.o 1659", L16 "Di V. S. Real M.ta", L17
+"Humil.mo devot.mo obb.mo servo Fr.co Maria Santinelli". Date, place and sender are therefore written on the letter; the
+addressee, Queen Christina, rests on the form of address and the collection (Azzolino, K 413 Nr 20). The cipher stays unread.
+
 ## Remaining gaps
 
 - The key: one short letter, no sister dispatches known here - blocker: no-key-material
