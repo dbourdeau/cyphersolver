@@ -182,7 +182,7 @@ LISTED_WRITEUPS = [p for p in PAGES if p['slug'] != 'ljs51-cipher-63v-1']
 # takes its badge, colour, seal and byline verb from the profile, so the hand-typed st/stt above only stand for
 # surveys, famous targets and pages without a classified profile.  p['method'] / p['extent'] drive the filters.
 import _methods as M
-PROFILE_SLUG = {'bordeaux': 'bordeaux1653'}      # profile folder -> page slug, where they differ beyond case
+PROFILE_SLUG = {'bordeaux': 'bordeaux1653', 'hopken1740_code3': 'hopken1740-code3'}      # profile folder -> page slug, where they differ beyond case
 def attach_methods():
     paths = M.profile_paths()
     by_slug = {PROFILE_SLUG.get(k, k): v for k, v in paths.items()}
