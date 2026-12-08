@@ -4,6 +4,12 @@ Read: 65 of 68 cipher words (95.6%; three rest on series values seen in no gloss
 from the contemporary marginal decipherments of other dispatches in the same archival unit. From issue #1477 by Craig Vander Galien (CraigVG), 8 Dec 2026; filed and reviewed here the
 same day. Edition: https://github.com/CraigVG/onate-1648-4136-cipher (Zenodo 10.5281/zenodo.24965253, CC BY 4.0).
 
+Also in this key, one folder: **catalogue 4137** (Oñate to Philip IV, 29 Sept 1648), read from the decipherment of the
+time, its clear folio on frames 220-221 (366 of 369 words; Charles Bartenbach V, issue #1504 and PR #1535, reviewed
+9 Dec 2026); and **catalogue 4135** (Oñate to Coloma, 7 July 1648), whose contributed reading is held at the
+contributor's request until a corrected key is sent (see the 4135 section). A held-out test of the contributor's key
+on a glossed letter (frames 41-42), frozen on issue #1023, passed.
+
 ## Document
 
 Archivo Histórico de la Nobleza (Toledo), OSUNA,CT.8,D.5(1-91), old item 44, PARES unit 3939460: docket frame 151,
@@ -25,6 +31,10 @@ offers to raze the place, "tierra del Rey no de la Iglesia".
 | `key.tsv` | flat copy of `contributor_vandergalien/key.json` (sign, value) for the checkers |
 | `replay.py`, `replay.tsv`, `replay.json` | key replay (`docs/_replay.py`) |
 | `mk_validation.py`, `validation.tsv` | pairs for the statistical test (`docs/_validate.py`) |
+| `contributor_bartenbach/` | Charles Bartenbach V's files as sent in PR #1535 (cherry-picked with his authorship): 4135 transcription, key, decryption, reading, translation, notes; 4137 cipher transcription, decryption, provisional collation of the clear folio, notes; `heldout_f041-042/`, the held-out test frozen on #1023 (manifest, key v7, two blind transcriptions, result, three decoder files); CC BY 4.0 / MIT |
+| `ciphertext_4137.txt` | 4137 cipher lines without headers (derived here from `4137_cipher_transcription.txt`; used for the measured length) |
+| `clear_4137_f220-221.txt` | 4137's clear folio collated on the PARES image in the review (seven corrections to the provisional collation, listed in the file) |
+| `translation_4137_en.txt` | English translation of the 4137 passage (review, 9 Dec 2026) |
 
 The PARES images are not in the folder (they may not be republished); the page crop is cut from frame 152.
 
@@ -98,35 +108,92 @@ are marked as doubtful there and do not enter the count.
 - **Outcome method.** Key recovered based on adjacent plaintext (glosses of the time in the same file), extent
   complete (65 of 68).
 
-## Submissions for catalogue 4135 and 4137 in the same key (issues #1504 and #1506, cmerchant98), pending filing
+## Catalogue 4137 and 4135 in the same key (issues #1504, #1506; PR #1535 by Charles Bartenbach V)
 
-Charles Bartenbach V (cmerchant98, with Claude) sent on 8 Dec 2026 two results in this cipher. One key, one entry: when
-filed they belong in this folder, beside 4136.
+Charles Bartenbach V (GitHub cmerchant98, with Claude) sent on 8 Dec 2026 two results in this cipher (issues #1504
+and #1506) and, as the attachments answered 403 here, the files in PR #1535 (cherry-picked with `-x`, his authorship
+kept, into `contributor_bartenbach/`). One key, one folder.
 
-- **#1506, catalogue 4135** (Oñate to Secretary Pedro Coloma, Naples, 7 July 1648; copy sent to Albornoz; old item 12,
-  PARES frames 35-38): transcription (two readers), line-by-line decryption (94% of 1,257 signs valued), key with a
-  source for every value (the margins of five glossed letters in the unit fitted by an EM aligner, the syllable grid,
-  CraigVG's 4136 key, the 4137 clear folio), Spanish reading and English translation; read in part, 545 of 595 words
-  (91.6%) by the contributor's count. Tests reported: a held-out glossed letter (frames 67-70; key frozen by hash in a
-  private repository, not in #1023) 54.4%/54.7% letter agreement against a best shuffled control of 13.8%; the 4137
-  clear folio reproduced at 82.1% (best control 22.3%); 87 of 111 shared signs identical with CraigVG's key.
-- **#1504, catalogue 4137** (Oñate to Philip IV, Naples, 29 Sept 1648; old item 64, frames 213, 218-222): the clear
-  folio numbered 4 (frames 220-221), described in the catalogue as a separate paragraph, is the plaintext of the
-  ciphered passage on frames 218-219 and 222, so 4137 has an existing decipherment in the same unit.
-- **Checked here (8 Dec 2026), on the PARES images** (frames 36, 218 and 220 fetched from the public viewer at about
-  1,050 x 1,350 px; not committed): the 4136 key of this folder applied by hand to the first two cipher lines of frame
-  218 gives "[tac] o y do al go de que con orden de [f] s del señor don Juan so li ci ta va n de s ..." (13 = o, g = y,
-  ot = do, 55 = al, oc = go, et = de, 65 = que, 28 11 = con, 153 = orden, 190 = señor, ot 11 17 15 ad = don Juan, ab = ta,
-  ap = va), and frame 220 opens "Haviendo oydo algo de que con orden de ministros del S.r Don Juan solicitavan
-  desatenciones, hazia la autor.d de mi govierno", and also has "el mio es tribunal superior". Frame 218 is headed
-  "Copia" with "Haviendo" written under it, the clerk's cue to the clear text. The claim of #1504 holds as far as
-  these lines go. Frame 36 (4135) has "190 ot 11 17 15 ad 65 ... 28" (señor don Juan que ... con) in its second line,
-  the same system.
-- **Not filed yet.** The issues' attachments (user-attachments files) answer 403 from the review environment, so
-  the transcriptions, key, decryptions and readings were not seen and nothing of them is in this folder; the
-  contributor was asked to put them in a public repository or gist. Until then the counts, page and outcome of
-  this folder cover 4136 only, and catalogue entries 4135 and 4137 stay as they are (4137's status, "without an
-  identified decipherment", is wrong by the check above and should be corrected when the work is filed).
+### Check of the first lines (8 Dec 2026, before the files came)
+
+On PARES frames 36, 218 and 220 (public viewer, about 1,050 x 1,350 px): the 4136 key applied by hand to the first two
+cipher lines of frame 218 gives "[tac] o y do al go de que con orden de [f] s del señor don Juan so li ci ta va n de s
+..." (13 = o, g = y, ot = do, 55 = al, oc = go, et = de, 65 = que, 28 11 = con, 153 = orden, 190 = señor, ot 11 17 15
+ad = don Juan, ab = ta, ap = va), and frame 220 opens "Haviendo oydo algo de que con orden de ministros del S.r Don
+Juan solicitavan desatenciones, hazia la autor.d de mi govierno". Frame 218 is headed "Copia" with "Haviendo"
+written under it, the clerk's cue to the clear text. Frame 36 (4135) has "190 ot 11 17 15 ad 65 ... 28" (señor don
+Juan que ... con) in its second line, the same system.
+
+### Catalogue 4137: read from the decipherment of the time (review of 9 Dec 2026)
+
+AHNOB OSUNA,CT.8,D.5, old item 64: cover frame 213 ("Copia de Carta que el Conde de Oñate y Villamediana ... 29 de
+Sept.e 1648 ... Para embiar al s.r Car.l Albornoz", by the contributor's reading), cipher on frames 218 (19 lines),
+219 (20) and 222 (5), 797 symbols measured (`ciphertext_4137.txt`; the contributor counts 790), and the clear folio
+numbered 4 on frames 220-221, which the catalogue described as a separate paragraph.
+
+- **Images.** Frames 218-222 fetched from the PARES viewer's download link (1075 x 1365, 1051 x 1353, 1051 x 1369,
+  1035 x 458, 1003 x 458 px; not committed). Frame 218 compared with the transcription line by line: no
+  disagreement seen. Frames 219 and 222 looked over, not compared group by group.
+- **The clear folio is the plaintext.** It runs from "Haviendo oydo algo" to "del real serv.o de V.Mg.d", the whole
+  extent of the cipher, which ends "lo s de l re al seruicio de [340?] ..." (de V.Mg.d). The key's output (key v5,
+  built from the glosses of other letters before the folio was compared) follows it sentence for sentence: "en el
+  qual se me han seguido hartos embarazos", "una plenipotencia que le envió el señor don Juan", "el mío es tribunal
+  superior", "Doy gracias a Dios que no aya hecho daño", "pues yo no dudo" (the key gives *digo*: 162, one of the
+  values the contributor has since corrected to *pues*). The contributor's letter measure (82.1% of the folio's
+  letters reproduced, best of 300 shuffled keys 22.3%, `4137_CHECK_CLEAR_FOLIO.md`) uses his toolkit and a scribe
+  map that are not in the folder, and was not repeated here.
+- **Collation.** The contributor's collation of the folio is marked provisional. It was collated again on the image
+  (`clear_4137_f220-221.txt`) and corrected in seven places, each agreeing with the cipher: *en el qual* (not *y el
+  q.e*), *desta voz, aunque naciesen* (not *desto, aunque no avie[n]*), *he lo desestimado*, *y le dixo*, *segura
+  noticia* (not *seguridad*), *avia dado*, *de todos esos*. The folio is legible throughout; "porque con esta se-"
+  is under a stain but readable.
+- **Count.** 369 words in the clear version of the passage. Three have letters lost at the right edge and supplied
+  from the cipher (mostra[do], oblig.[on], encomen[do]): holes. **366 of 369 = 99.2%**; the cipher itself has no
+  unread stretch the folio does not cover. Doubts: *naciesen* (the letter after *na-* could be *u*; the cipher has
+  *ci*) and *he lo* (looped first letter; the cipher has 31 = he).
+- **Outcome.** Read from existing decipherment (the clear version of the time in the same unit), extent complete;
+  a part of this folder's outcome (`outcome.parts`). Catalogue 4137 described the cipher as surviving "without an
+  identified decipherment"; it is removed from the catalogue (CATALOGUE.md, "Read or resolved here, and removed").
+- **Content.** Oñate tells the King that Don Juan's people worked to slight the viceroy's authority: Cardinal
+  Filomarino showed him a plenipotentiary power from Don Juan and an order to share nothing with Don Melchor de
+  Borja; Don Cesare Galluccio, the cardinal's nephew, was told to communicate nothing to Oñate unless Don Juan
+  ordered it, and when he objected that Oñate was viceroy, Don Juan answered "el mio es tribunal superior". Oñate
+  asks the King to decide what orders to give Don Juan (`translation_4137_en.txt`).
+
+### Held-out test of the contributor's key (frames 41-42, frozen on #1023)
+
+Key v7 (the 4135 key of #1506 plus eleven values from the margins of other glossed letters) tested on the letter of
+10 July 1648 (frames 40-42, Oñate to Albornoz, glossed at the time, not a catalogue item), with two blind
+transcription passes (O and P, Claude Fable, cipher and margin each), scored separately against the margin.
+
+- **Freeze.** Issue #1023 comment 7531625032 by cmerchant98, created 2026-12-08T21:20:54Z and never edited, carries
+  the manifest hash `e13d9224...b133`. `sha256sum` of `heldout_f041-042/MANIFEST.md` matches it, and every one of the
+  twelve files the manifest names (key, eight transcription files, three decoder files) matches its hash. The
+  comment predates the stated run (21:21:17Z, `measured_at.txt`), the commits and the pull request (21:48:53Z), so
+  the order rests on a public timestamp, not on git ancestry. The run followed the freeze by 23 seconds.
+- **Independence.** Key v7's sources (`key_v7.json` meta and per-value sources) name frames 43-45, 55-60, 67-70,
+  74-77, 83-88 and CraigVG's 4136 key, whose witnesses are other frames (10, 33, 45, 68 ... 139); none names 40-42.
+- **Result** (as reported in `RESULT.txt`; `tools/holdout/check.py` does not check results in this format, and the
+  decoder is only partly included, so the run was not repeated): reader O 0.666, reader P 0.667 letter accuracy;
+  best of 1,000 shuffled keys 0.300 and 0.292; bar 0.634 and best control + 0.30: **pass** for both.
+- **What it shows.** That the key, built from other letters' glosses, deciphers an unseen glossed letter about
+  two-thirds right by letters. It tests the key, not a reading; it does not bear on the five values the contributor
+  later withdrew, which are in v7. The earlier test of #1506 (frames 67-70) was registered only in a private
+  repository and is replaced by this one.
+
+### Catalogue 4135: held at the contributor's request
+
+Files from #1506 (`4135_*`): transcription (two readers), line-by-line decryption (94% of 1,257 signs valued),
+key with sources (margins of five glossed letters fitted by an EM aligner, the syllable grid, CraigVG's 4136 key, the
+4137 clear folio, context holding at every occurrence), Spanish reading, English translation; read in part, 545 of
+595 words (91.6%) by the contributor's count, not recounted here. On 8 Dec 2026 (comment on PR #1535) the
+contributor reported five values contradicted by margins of the unit (lun = junta, not plaza; 162 = pues; 166 =
+quando; mal = España in this hand; F/f = S. A.) and asked that the 4135 reading not be filed as it stands; a
+corrected key (v8) and reading are to follow on the fuller-reading form. Until then 4135 is not counted in this
+folder and has no part in its outcome; the catalogue entry stays, with its claim for cmerchant98. Note for the
+next review: key v6 took values from the 4137 folio and from 4135's own contexts (S. M., S. A., plaza, merced,
+qui, pues ...), so those values are fitted to the text they read and will count as holes unless a gloss supports
+them.
 
 ## Remaining gaps
 
@@ -136,10 +203,16 @@ filed they belong in this folder, beside 4136.
 - vuelvo (4136.8), up = vu and op = vo - blocker: no-key-material; series p -> v, cited examples ap ep ip only; op
   also faint on the image
 - The clear prose's doubtful words ([?Vilconde], [?vinamos], the valediction) are outside the cipher count.
+- 4137: mostra[do], oblig.[on], encomen[do] - blocker: illegible; letters lost at the edge of the clear folio
+  (frame 220), supplied from the cipher
+- 4137: 151 (obligación), 154, 202~, 73, nal and the other signs the contributor's key leaves unvalued - blocker:
+  no-key-material; the folio gives their sense, so they are not holes in the reading
+- 4135: the whole letter is held for the contributor's corrected key (v8); not a gap of the 4136 or 4137 readings
 
 ## Escalation
 
-- [x] siblings: the glossed dispatches of the same unit (frames 10-139) are the key source
+- [x] siblings: the glossed dispatches of the same unit (frames 10-139) are the key source; 4137's clear folio
+  found by the contributor (frames 220-221) and collated here
 - [x] clear-pages: no clear copy of item 44 in the unit (sweep of 6 Dec 2026)
 - [x] known-keys: Dudout's K1, K2, K2b (albornoz1648) do not fit
 - [x] print: catalogue vetting and contributor's search, nothing
