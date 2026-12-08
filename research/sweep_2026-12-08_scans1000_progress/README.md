@@ -149,3 +149,13 @@ The distinct 4 July dispatch (#5519) brings the third batch to 16 and the larger
 - #6066–6094 add 28 exact Figaro facsimiles from 1892–1893 and one six-page original Clave Enrique telegram counted once. All 688 goal entries rendered.
 
 - Held unpublished #5971, #5972, #6036 and #6094 after fresh periodic-key evidence. The corrected seventh batch substitutes #6007 and #6008. Published #5523 is flagged for a documented correction after the key replay finishes.
+
+- #6107–6111 are five additional October 1896 notices. The worktree has 701 scan-backed promotions, including #5523 awaiting a published-status correction after key replay.
+
+- Held #6035 after the LINA keyword recovered its distinct telegram.
+
+- Closed #5514 and #5523 after reproducing the Clave Enrique key on their original facsimiles. #6112 and #6113 replace them in the open count. Eight newly vetted 1894–1895 notices bring the local open goal total to 707, including seven for the following batch.
+
+- Closed #5513 after independently checked CENTAURO replay. #6114 replaces it in the open count. There are 706 open goal entries and six are queued after the next release.
+
+- Closed #5515 after reproducing its 24 five-letter groups. #6115 replaces it in the open count. Sixteen coded P–C notices bring the local open goal total to 721, with 21 queued after release eight.
