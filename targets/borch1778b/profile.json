@@ -165,6 +165,15 @@
       ],
       "what": "Stage 08 post-#1505 follow-up: 15x visual check confirmed all 5 marked places in replay.tsv are crisp, unblotted authorial slips on pp. 633-634; logged all 4 opaque ink blots ([1]22, [8]3, 6[3]0, 6[86]) and 8 minor smudges in Transcription doubts; reconciled 7-prefix null permutation tests under both pure pre-frozen #4554 key and shared key v3; updated SHA256SUMS.txt and verify_4555.py.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "verification",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Maintainer review (round 24, PR #1511): read share by words unchanged, 0.915 (23 holes in 249), read in part; replay reproduces. The image checks of the 5 marked places and 12 blotted groups are the contributor's (proof sheet not submitted; the scans could not be fetched in the review session). The null-test script is not in the repository, so the reconciled figures were not rerun; with the frozen #4554 key alone the 7-prefix null test gives z 1.56, p 0.054, which does not by itself establish the null family.",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -253,7 +262,7 @@
       {
         "item": "5 supplied words or letters (patern[elle], [dents], [ou] for on, p[a]raîtra, [besoin] with 38 written for in)",
         "blocker": "no-key-material",
-        "detail": "15x image check completed 8 Dec 2026: all 5 groups are written in crisp, unblotted ink on pp. 633-634 (authorial orthography/enciphering slips: paternles, dense, on for ou, praitra, 38=ju for in); no separate clear copy survives."
+        "detail": "Encipherer's slips (paternles, dense, on for ou, praitra, 38=ju for in); no clear copy of the letter is known. The contributor reports the five groups checked on the images (pp. 633-634) as written; not repeated by the maintainer."
       }
     ],
     "texts": [

@@ -1,6 +1,6 @@
 # Michał Jan Borch to Chancellor Jan Jędrzej Józef Borch (7 August [1778]) - Catalogue #4555
 
-Status: partial decipherment (maintainer review of 8 Dec 2026: 91.5% of the cipher words, 23 holes in 249 words; sibling key matched; 15x image check of all 5 marked places and all 12 blotted/smudged groups completed 8 Dec 2026).
+Status: in progress (round-24 review of 8 Dec 2026: read in part, 91.5% of the cipher words read as sense, 23 holes in 249 words; sibling key matched; every gap has a blocker (16 open codes, 5 encipherer's slips reported checked on the images by the contributor); the write-up is owed and waits on the scans, which could not be fetched in the review session, for the maintainer's own check and the page's cipher crop).
 
 ## Provenance Disclosure
 Pages `633-634` (`rkps 90, fols. 345r-v`) were previously rendered and transcribed as the H2 sibling test in `borch1778` (Catalogue `#4554`). Because the pages were already viewed there, no retroactive holdout freeze was created for `borch1778b`. No published decipherment of `fols. 345r-v` appears in Kurkowski (2021, *Analecta* XXX/2), AGAD *Miscellanea* t. 24, Noyes (2021, *BJAH* 22), DECODE, or Cryptiana.
@@ -30,7 +30,7 @@ On `p633_L20-L21`, `314. 591. 518. 504. [797.7] 645. 130. [79.7] 588. 851` decod
 - The dating to Geneva, August 1774 (prices in *francs de France*, *Monsieur Ennin* as Pierre-Michel Hennin) is recorded as a hypothesis.
 
 ## Stage 08 image audit and null-test reconciliation (8 Dec 2026)
-- **15x visual check of all 5 marked places (outside-bundle proof sheet `reports/FIVE_MARKED_AND_BLOTS_15X.png`):** All 5 groups are written in crisp, unblotted ink on `pp. 633-634` (authorial orthography or enciphering slips, zero transcription errors):
+- **15x visual check of all 5 marked places (contributor's proof sheet `reports/FIVE_MARKED_AND_BLOTS_15X.png`, not submitted):** All 5 groups are written in crisp, unblotted ink on `pp. 633-634` (authorial orthography or enciphering slips, zero transcription errors):
   1. `patern[elle]` (`p633_L03` tok 10-16: `801. 851. 2. [73. 745]. 518. 250.` = `pa-te-r-n-les`): `250` (`les`) is clearly written before null `7`; Borch omitted medial `-el-` and used word-code `250 = les` rebus-style for `-le/-elle`.
   2. `[dents]` (`p633_L13` tok 5-8: `184. 591. 83. 14.` = `d-en-s-e` before `842.` = `si`): crisp ink; `184.591.83` = `dens` (standard 18th-c. plural without `t`, cf. `di-a-ma-n-s` twice in `#4554 p588`), followed by `14` (`e`) as a mute final `-e` or phonetic `e[t]`.
   3. `[ou]` (`p633_L17` tok 11: `70. 242. 543.` = `on du [moins]`): crisp `242.` (`on`, not `25`/`505`); authorial `u`/`n` minim slip (*ou* -> *on*).
@@ -41,6 +41,13 @@ On `p633_L20-L21`, `314. 591. 518. 504. [797.7] 645. 130. [79.7] 588. 851` decod
   - Stage 07 (after `25/64/624/148` upgrades): `0.9935` vs `0.9710` (`z = 2.57`, `p_emp = 0.0005`).
   - Stage 08 shared key v3 (`#1505` merged `key.tsv`): `0.9944` vs `0.972` (`sd = 0.0088`, `z = 2.55`, `4/9,999`, `p_emp = 0.0005`).
   - Stage 08 pure pre-frozen `#4554` key ONLY (`borch1778/verification/key_v2.tsv`, `551` unchanged groups, zero `#4555` fitting): `0.9658` vs `0.9487` (`sd = 0.0111`, `z = 1.56`, `538/9,999`, `p_emp = 0.0539`).
+
+## Maintainer review, round 24 (8 Dec 2026, PR #1511)
+- **Count.** Unchanged by the PR: 249 cipher words, 23 holes (18 unvalued groups of 16 codes, 5 marked places), 0.915 (`v10_relabel.measure_detail`): read in part. Replay: reproduces, every difference marked. The shared key changes of PR #1511 (9, 424, 653) do not occur in this letter.
+- **Images.** The contributor reports the 5 marked places and 12 blotted or smudged groups checked on the images (Transcription doubts below); the proof sheet was not submitted and the maintainer could not open the scans in this session, so the check is the contributor's. The 5 marked places are now classed as encipherer's slips (blocker no-key-material: no clear copy of this letter is known).
+- **Null test.** The three coverage figures (Stage 05 0.9906, Stage 07 0.9935, shared key v3 0.9944) are now explained by the key version used. The script that produced them is not in the repository, so they were not rerun here. The useful figure is the frozen key alone: 0.9658 against a control mean of 0.9487 (z 1.56, p 0.054), which does not separate the 7-prefix null hypothesis from chance; the nulls rest on how the text reads with them, not on this test. The Stage 05 control figures given now (mean 0.9679, z 2.51, p 0.0012) differ from those first reported (mean 0.971, z 2.57, p 0.0005).
+- **Unvalued codes.** Several have an obvious sense from context (*arrivé à [?458]* a place, twice; *[?642]ons dépensé* av; *Orl[?598]ski* ow; *ét[?596]* at; *de [?110]* a meal); a value fitted from one context would still count as a hole, so they stay open.
+- **One key, two folders.** This letter and borch1778 share one key; the write-up should present them together or link them as the same key.
 
 ## Transcription doubts
 - `[1]22` (`p633_L04` tok 9) - read: `122` (`m` in *manquer*); checked: image, decode, transcription; 15x crop shows opaque vertical ink blot hiding initial digit `1` before crisp `22.` (zero-context passes read `822`; settled by `22.` + French context).
@@ -59,7 +66,7 @@ On `p633_L20-L21`, `314. 591. 518. 504. [797.7] 645. 130. [79.7] 588. 851` decod
 
 ## Remaining gaps
 - 16 unvalued codes (18 groups: 458 and 190 twice, 87, 558, 946, 139, 588, 642, 498, 392, 598, 120, 109, 110, 596, 169) - blocker: open-codes; no key sheet survives.
-- 5 supplied words or letters: *patern[elle]* (key *paternles*), *[dents]* (key *dense*), *[ou]* (key *on*), *p[a]raîtra*, *[besoin]* (38=ju written for *in*) - blocker: no-key-material; 15x image check completed 8 Dec 2026 confirming all 5 are crisp, unblotted authorial orthography/enciphering slips on pp. 633-634 with no surviving clear copy.
+- 5 supplied words or letters: *patern[elle]* (key *paternles*), *[dents]* (key *dense*), *[ou]* (key *on*), *p[a]raîtra*, *[besoin]* (38=ju written for *in*) - blocker: no-key-material; encipherer's slips, no clear copy known; the contributor's image check of 8 Dec 2026 (not repeated by the maintainer) reports all 5 are crisp, unblotted authorial orthography/enciphering slips on pp. 633-634 with no surviving clear copy.
 
 ## Escalation
 - [x] siblings - applied `borch1778` (`#4554`) key and checked adjacent `pp. 629-632` (5 Aug 1778 Rome) and `pp. 635-636` (30 Aug 1778 Siena).
