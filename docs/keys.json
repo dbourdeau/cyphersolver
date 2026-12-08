@@ -6259,6 +6259,22 @@
    "note": "About 45 signs, one to five per letter; word signs SS/SB = che, lambda/A = con, < = como; about a dozen nulls. Recovered by CTTS from R5518 alone; an independent key by prabal-rje (PR #825) agrees."
   },
   {
+   "id": "k-rauchhaupt1580",
+   "label": "Pigpen 8x3 alphabetical grid of the Dresden leaf Loc. 8485/4 fol. 61r (minimumnz)",
+   "kind": "rebuilt here",
+   "by": "minimumnz, with an AI model",
+   "year": 1580,
+   "note": "Eight open-sided shapes with no, one or two dots for the 24-letter German alphabet in order (a-h, i-q, r-z); 22 of 24 cells occur. Recovered from the leaf alone by annealing (PR #1492). targets/rauchhaupt1580/key.tsv."
+  },
+  {
+   "id": "k-delagardie1632",
+   "label": "Jakob De la Gardie's 1632 code numbers, valued from the gloss on his despatch of 14 March 1632",
+   "kind": "rebuilt here",
+   "by": "minimumnz, with an AI model",
+   "year": 1632,
+   "note": "Fourteen three- and four-digit code numbers in German alphabetical order (164 acht ... 3959 zwanzig) and six letter signs, from the contemporary interlinear decipherment on Riksarkivet R0000783_00195-00197; the letters are the chancery alphabet of k-salvius1633. targets/delagardie1632/key.tsv."
+  },
+  {
    "id": "k-caulaincourt1814",
    "label": "Caulaincourt to Napoleon, Châtillon 1814: numeric nomenclator to about 1200, partial table rebuilt by Jean-Loko",
    "kind": "rebuilt here",
@@ -10349,6 +10365,24 @@
    "note": "recovered from R5518 and applied out of sample to R5502-R5506, R5514, R5515, R5517"
   },
   {
+   "key": "k-rauchhaupt1580",
+   "target": "rauchhaupt1580",
+   "how": "rebuilt from",
+   "note": "recovered from fol. 61r alone; 383 signs, decryption reproduced in review"
+  },
+  {
+   "key": "k-delagardie1632",
+   "target": "delagardie1632",
+   "how": "rebuilt from",
+   "note": "code values from the gloss on the 14 March 1632 copy of the same despatch"
+  },
+  {
+   "key": "k-salvius1633",
+   "target": "delagardie1632",
+   "how": "read unchanged",
+   "note": "all 20 letter numbers and 8 nulls of the runs have the chancery alphabet's values"
+  },
+  {
    "key": "k-paets1673-feb",
    "target": "paets1673-mar",
    "how": "adapted",
@@ -12167,6 +12201,14 @@
   {
    "source": "s-cyphersolver",
    "key": "k-brandolini1453"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-rauchhaupt1580"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-delagardie1632"
   },
   {
    "source": "s-cyphersolver",

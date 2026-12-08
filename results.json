@@ -14,6 +14,14 @@
    ],
    "rows": [
     {
+     "target": "**Wolff Rauchhaupt → an Elector of Saxony** (August, per the contributor), an anonymous, undated leaf of Pigpen signs, Hauptstaatsarchiv Dresden, 10024 Geheimer Rat, Loc. 8485/4 fol. 61r (catalogue 4590, removed; a single leaf; contributed by minimumnz, PR #1492)",
+     "date": "c. 1580 (undated; the contributor's estimate)",
+     "landed": "8 Dec 2026",
+     "extent": "partial (68 of 73 cipher words, 93.2%)",
+     "result": "**Key recovered from ciphertext-only by minimumnz** (with an AI model; no person has checked the signs on the image): an 8×3 Pigpen grid, eight open-sided shapes with no, one or two dots for the 24-letter German alphabet in order (a–h, i–q, r–z), found by annealing against German of the 1500s; the maintainer's independent replay of the key gives the decryption sign for sign (383 signs), and the project's statistical check passes (−2.151 against −6.727 for random keys, −4.014 for shuffled refits). German memorandum signed Wolff Rauchhaupt: he backs the Elector's idea of buying up all the alum of Bohemia and of his own lands, so that merchants could get it only from the Netherlands and would have to buy from the Elector at a raised price. Under the 95% bar: five words with the writer's slips counted as holes, one struck-out word. The identification as the Schwemsal alum lessee of 1580, and so the date, has no cited source and was not checked; the Dresden scans were not reachable from the review.",
+     "where": "[`targets/rauchhaupt1580/`](targets/rauchhaupt1580/) · [write-up](https://cyphersolver.com/rauchhaupt1580.html)"
+    },
+    {
      "target": "**Tiberto Brandolini → Francesco Sforza**, nine cipher letters from Fosa (Fossa near the Mirandola?), ASMi Carteggio Visconteo-Sforzesco cart. 1598 nos. 28-32, 40, 41, 43, 44 (DECODE R5502-R5506, R5514, R5515, R5517, R5518; catalogue 2630, family C of 1311)",
      "date": "Jan–Feb 1453",
      "landed": "8 Dec 2026",
@@ -4824,6 +4832,14 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "**Jakob De la Gardie (Stockholm) → Gustav II Adolf**, Swedish despatch with seven numeric cipher runs, Riksarkivet, Skrivelser till konungen SE/RA/1133/1133.07/8, R0000783_00197–00199 (catalogue 2567, removed; a single letter, the duplicate of the glossed despatch of 14 March 1632 on 00195–00197; contributed by minimumnz, PR #1489)",
+     "date": "26 Mar 1632",
+     "landed": "8 Dec 2026",
+     "extent": "complete (30 of 32 cipher words, short-text floor)",
+     "result": "**Read from the contemporary decipherment of its duplicate**: the letter repeats De la Gardie's despatch of 14 March 1632 word for word, cipher groups included (found in the maintainer's review on the Riksarkivet images), and that copy is deciphered between the lines; the letter values are the Swedish chancery alphabet of oxenstierna1633. The contributor transcribed all seven runs (62 tokens), added the troop-figure runs on fol. 195r that the catalogue had not noted, and showed the code numbers to follow the German alphabet (164 acht … 3959 zwanzig). Home-defence strength 1,028½ horse and 1,626 foot; news that the King of Denmark takes Stade under his protection; Älvsborg and Gothenburg supplied. Open: code 2090 (the copy has Dynkirkarne in clear; the code's alphabetical place does not fit it) and 3388, the clerk's lookup slip.",
+     "where": "[`targets/delagardie1632/`](targets/delagardie1632/) · [write-up](https://cyphersolver.com/delagardie1632.html)"
+    },
     {
      "target": "**F.G. van Dedem (Constantinople) → the Burger Agent M. van der Goes**, No. XVIII \"Duplicaat\", NA 2.01.08 inv. 346 (DECODE R1895; catalogue 225, part; C; contributed by tttzqw with Gemini 4 Carbon; transcription and code identification by Brice Dudout)",
      "date": "10 Jul 1799",
