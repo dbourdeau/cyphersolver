@@ -1,0 +1,66 @@
+[
+  {
+    "year": 1920,
+    "date": "1920-07-12",
+    "title": "Soviet four-digit dispatch no. 129 in Lwów relay 3012, 12 July 1920",
+    "correspondents": "Station OVUE named in header and close; Lwów station → Warsaw Radiotelegraph Section",
+    "place": "Lwów, now Lviv, forwarding station",
+    "language": "Russian expected, numeric cipher with Polish intercept docket",
+    "region": "Central Europe",
+    "period": "1901-1950",
+    "shelfmark": "CAW–WBH, NDWP Division II, I.301.8.671, part 1, Lwów relay 3012, original no. 129, inner ff. 11–12",
+    "folio_note": "PDF pp. 13–14. The body begins below the July 12 22:00 and 71-group header toward the foot of p. 13. The older body above is separate. The p. 14 footer cites the original no. 129 again and Lwów station no. 574, 14 July 20:15, Sergeant Laskowski.",
+    "cls": "B",
+    "status": "Archival interception visually verified. No exact reading located for the specified ciphertext in the sources checked.",
+    "why": "The nearby five-digit message in relay 3012 and .670/2 p. 48's four-digit no. 8 UG message are different. The latter opens similarly, but its 16 July date, 27-group heading, and run from group five onward diverge.",
+    "importance": 3,
+    "solvability": 2,
+    "difficulty": 4,
+    "score_note": "Exact archival page and numeric evidence available.",
+    "verify": "PDF pp. 13–14. The body begins below the July 12 22:00 and 71-group header toward the foot of p. 13. The older body above is separate. The p. 14 footer cites the original no. 129 again and Lwów station no. 574, 14 July 20:15, Sergeant Laskowski. Opens 7506 ?165 ?509 3792 7163 1689 7218 1031 8688 6475 7323, with two opening digits obscured by ink. Closes 7320 4166 0323 8681 1952 8683 6841 9687 2474 5683.",
+    "source": "Central Military Archive, Military Historical Bureau, Warsaw. Polish military radio interception files.",
+    "links": [
+      {
+        "label": "CAW–WBH .671 part 1, PDF p. 13",
+        "href": "https://web.archive.org/web/20200705123018id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_671_1.pdf#page=13"
+      },
+      {
+        "label": "CAW–WBH .671 part 1, PDF p. 14",
+        "href": "https://web.archive.org/web/20200705123018id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_671_1.pdf#page=14"
+      },
+      {
+        "label": "Grajek’s catalogue of the Polish codebreaking records, section 4.1",
+        "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=3"
+      }
+    ],
+    "seen": "scan",
+    "access": "image",
+    "needs_archive_scan": "no",
+    "vetting": {
+      "date": "2026-12-08",
+      "by": "dbourdeau with Codex",
+      "verdict": "open",
+      "seen": {
+        "kind": "scan",
+        "where": "https://web.archive.org/web/20200705123018id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_671_1.pdf#page=13",
+        "extent": "PDF pp. 13–14. The body begins below the July 12 22:00 and 71-group header toward the foot of p. 13. The older body above is separate. The p. 14 footer cites the original no. 129 again and Lwów station no. 574, 14 July 20:15, Sergeant Laskowski.",
+        "cipher": "Opens 7506 ?165 ?509 3792 7163 1689 7218 1031 8688 6475 7323, with two opening digits obscured by ink. Closes 7320 4166 0323 8681 1952 8683 6841 9687 2474 5683."
+      },
+      "prior_art": {
+        "decode": "No indexed matching reading located using archival identifiers and cipher groups.",
+        "tomokiyo": "No matching record in the checks run.",
+        "lasry": "No matching record in the checks run.",
+        "edition": "No exact text surfaced in queries by date, station or relay metadata, and numeric groups.",
+        "literature": "Grajek, section 4.1, describes this collection without supplying the exact text. Searches of available campaign literature did not identify the specified reading."
+      },
+      "key_check": "No successful key replay was established for the specified portion.",
+      "duplicates": "The nearby five-digit message in relay 3012 and .670/2 p. 48's four-digit no. 8 UG message are different. The latter opens similarly, but its 16 July date, 27-group heading, and run from group five onward diverge. No exact target locator or diagnostic opening match surfaced in repository checks. Direct comparison with .670/2 p. 48 shows a similar four-group opening, different text from group five, and a different date, dispatch number, count and closing. .671/2 p. 20 likewise has a similar opening with its own different body and docket.",
+      "searches": [
+        {
+          "query": "Soviet four-digit dispatch no. 129 in Lwów relay 3012, 12 July 1920; Opens 7506 ?165 ?509 3792 7163 1689 7218 1031 8688 6475 7323, with two opening digits obscured by ink. Closes 7320 4166 0323 8681 1952 8683 6841 9687 2474 5683.",
+          "result": "No exact duplicate or reading surfaced within the search scope."
+        }
+      ]
+    }
+  }
+]
