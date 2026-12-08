@@ -187295,7 +187295,7 @@
    "shelfmark": "SE/RA/230/230024.1/3/259",
    "folio_note": "One numbered archival volume with the explicit note “Chiffertelegram”.",
    "cls": "C",
-   "status": "The official archival finding aid records cipher material. The original message forms, any ciphertext and individual decipherments await collation.",
+   "status": "The official archival finding aid records cipher material. The original message forms, any ciphertext and individual decipherments await collation. The official EAD record flags confidentiality. Confirm current reading-room access with the archive.",
    "why": "The finding aid identifies a bounded group of historical cipher material and gives an exact archive reference.",
    "importance": 2,
    "solvability": 2,
@@ -187307,6 +187307,10 @@
     {
      "label": "Exact archival finding-aid record",
      "href": "https://data.riksarkivet.se/archive/dDzHaVyhdL4WlTqDxcNzHG"
+    },
+    {
+     "label": "Official EAD access flag, SE/RA/230/230024.1/3/259",
+     "href": "https://oai-pmh.riksarkivet.se/OAI?verb=GetRecord&identifier=SE%2FRA%2F230%2F230024.1%2F3%2F259&metadataPrefix=oai_ra_ead"
     }
    ],
    "seen": "catalogue",
@@ -187320,7 +187324,7 @@
     "seen": {
      "kind": "not online",
      "where": "https://data.riksarkivet.se/archive/dDzHaVyhdL4WlTqDxcNzHG",
-     "extent": "One numbered archival volume with the explicit note “Chiffertelegram”.",
+     "extent": "One numbered archival volume with the explicit note “Chiffertelegram”. The official EAD record flags confidentiality. Confirm current reading-room access with the archive.",
      "cipher": "One numbered archival volume with the explicit note “Chiffertelegram”."
     },
     "prior_art": {
@@ -187547,7 +187551,7 @@
    "shelfmark": "SE/RA/230/230019.2/F4/2 and F4/3",
    "folio_note": "Two separately numbered volumes, both explicitly labeled “Chiffertelegram”, dated 1940–1941 and 1941–1946. Group once pending serial collation.",
    "cls": "C",
-   "status": "The official archival finding aid records cipher material. The original message forms, any ciphertext and individual decipherments await collation.",
+   "status": "The official archival finding aid records cipher material. The original message forms, any ciphertext and individual decipherments await collation. The official EAD record flags confidentiality. Confirm current reading-room access with the archive.",
    "why": "The finding aid identifies a bounded group of historical cipher material and gives an exact archive reference.",
    "importance": 2,
    "solvability": 2,
@@ -187567,6 +187571,14 @@
     {
      "label": "1940 Swedish foreign policy edition",
      "href": "https://arkivkopia.se/bok/runeberg-transit2"
+    },
+    {
+     "label": "Official EAD access flag, SE/RA/230/230019.2/F4/2",
+     "href": "https://oai-pmh.riksarkivet.se/OAI?verb=GetRecord&identifier=SE%2FRA%2F230%2F230019.2%2FF4%2F2&metadataPrefix=oai_ra_ead"
+    },
+    {
+     "label": "Official EAD access flag, SE/RA/230/230019.2/F4/3",
+     "href": "https://oai-pmh.riksarkivet.se/OAI?verb=GetRecord&identifier=SE%2FRA%2F230%2F230019.2%2FF4%2F3&metadataPrefix=oai_ra_ead"
     }
    ],
    "seen": "catalogue",
@@ -187580,7 +187592,7 @@
     "seen": {
      "kind": "not online",
      "where": "https://data.riksarkivet.se/archive/h2zXI0kts2FT5cRDTYhaq1",
-     "extent": "Two separately numbered volumes, both explicitly labeled “Chiffertelegram”, dated 1940–1941 and 1941–1946. Group once pending serial collation.",
+     "extent": "Two separately numbered volumes, both explicitly labeled “Chiffertelegram”, dated 1940–1941 and 1941–1946. Group once pending serial collation. The official EAD record flags confidentiality. Confirm current reading-room access with the archive.",
      "cipher": "Two separately numbered volumes, both explicitly labeled “Chiffertelegram”, dated 1940–1941 and 1941–1946. Group once pending serial collation."
     },
     "prior_art": {
@@ -187856,6 +187868,2231 @@
      {
       "query": "SE/KrA/0568/A/001:H/E 2/3 Swedish Vaxholm infantry command, cipher messages",
       "result": "Searches by office, shelfmark and exact finding-aid title surfaced no published message reading. General headquarters cryptography files are separate."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "riksarkivet"
+  },
+  {
+   "id": 5032,
+   "counted": true,
+   "year": 1934,
+   "date": "February 1934 to July 1934 (file dates)",
+   "title": "Cipher telegram in Rafael Coria’s reports on foreign expulsions and election logistics",
+   "correspondents": "Unknown. Filed by the Mexican Secretariat of the Interior.",
+   "place": "Mexico City, Puebla, Guanajuato and Colima, Mexico",
+   "language": "Spanish probable based on filing context. Manuscript uninspected.",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "AGN Mexico, Investigaciones Politicas y Sociales (Galeria 2), Generalidades, caja 0066, expediente 022, clasificacion 130-504",
+   "folio_note": "The official inventory identifies one cipher telegram in a file of 62 folios. Exact date and endpoints require the manuscript.",
+   "cls": "C",
+   "status": "The official finding aid explicitly identifies a cipher telegram. The original leaves require inspection. No matched published reading was found.",
+   "why": "The official inventory gives an exact archival location and specifically identifies a cipher telegram within the file.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Exact file and explicit cipher attestation. The manuscripts are needed to assess length, alphabet and key.",
+   "verify": "Request the specific cipher telegram and any attached translation, including its header and serial for comparison to circulation copies.",
+   "source": "Archivo General de la Nacion, Mexico, exact Guia General item MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0066UC022, checked in the preserved official export.",
+   "links": [
+    {
+     "label": "Exact AGN record",
+     "href": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0066UC022"
+    },
+    {
+     "label": "Preserved official AGN inventory",
+     "href": "https://github.com/dbourdeau/cyphersolver/blob/29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3/research/latam_mexico/agn_hits.json"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "repository": "agnmx",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0066UC022 (official text preserved in the linked inventory export)",
+     "extent": "The official inventory identifies one cipher telegram in a file of 62 folios. Exact date and endpoints require the manuscript.",
+     "cipher": "The official description explicitly identifies one cipher telegram. The manuscript requires inspection."
+    },
+    "prior_art": {
+     "decode": "Local and indexed DECODE searches by exact reference and the Mexican political investigations series found no reading of this target.",
+     "tomokiyo": "No exact matching item in indexed Cryptiana searches for Mexican telegrams or this archive series.",
+     "lasry": "Indexed Lasry and HistoCrypt searches found no reading tied to this file.",
+     "edition": "The exact topic, locality and file period were checked against indexed publications. No matching plaintext of these cipher telegrams surfaced.",
+     "literature": "Published context was compared with the named case and dates in the official description. A complete reading of the cipher telegrams was not identified."
+    },
+    "key_check": "The file description names no key or reading. Cipher groups and routing details are needed to compare known keys.",
+    "duplicates": "Exact archive ID cross-checked against the active catalogue and leads. Filed subject, route or period distinguish this group from the other selected files. Compare message headers and serials before splitting or merging groups.",
+    "searches": [
+     {
+      "query": "\"Rafael Coria\" agente 1934 expulsión elecciones casillas telegramas",
+      "result": "No exact cipher reading surfaced in indexed results."
+     },
+     {
+      "query": "MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0066UC022 130-504",
+      "result": "Cross-checked the official inventory and exact catalogue or lead references."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted"
+  },
+  {
+   "id": 5033,
+   "counted": true,
+   "year": 1939,
+   "date": "November 1939 to February 1941 (file dates)",
+   "title": "Cipher telegram in the inquiry into the whereabouts and property of Alonso Maass Conant",
+   "correspondents": "Unknown. Filed by the Mexican Secretariat of the Interior.",
+   "place": "Mexico City, Mexico",
+   "language": "Spanish probable based on filing context. Manuscript uninspected.",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "AGN Mexico, Investigaciones Politicas y Sociales (Galeria 2), Generalidades, caja 0113, expediente 008, clasificacion 2-1/261/1",
+   "folio_note": "The official inventory identifies one cipher telegram in a file of 114 folios. Exact date and endpoints require the manuscript.",
+   "cls": "C",
+   "status": "The official finding aid explicitly identifies a cipher telegram. The original leaves require inspection. No matched published reading was found.",
+   "why": "The official inventory gives an exact archival location and specifically identifies a cipher telegram within the file.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Exact file and explicit cipher attestation. The manuscripts are needed to assess length, alphabet and key.",
+   "verify": "Request the specific cipher telegram and any attached translation, including its header and serial for comparison to circulation copies.",
+   "source": "Archivo General de la Nacion, Mexico, exact Guia General item MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0113UC008, checked in the preserved official export.",
+   "links": [
+    {
+     "label": "Exact AGN record",
+     "href": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0113UC008"
+    },
+    {
+     "label": "Preserved official AGN inventory",
+     "href": "https://github.com/dbourdeau/cyphersolver/blob/29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3/research/latam_mexico/agn_hits.json"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "repository": "agnmx",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0113UC008 (official text preserved in the linked inventory export)",
+     "extent": "The official inventory identifies one cipher telegram in a file of 114 folios. Exact date and endpoints require the manuscript.",
+     "cipher": "The official description explicitly identifies one cipher telegram. The manuscript requires inspection."
+    },
+    "prior_art": {
+     "decode": "Local and indexed DECODE searches by exact reference and the Mexican political investigations series found no reading of this target.",
+     "tomokiyo": "No exact matching item in indexed Cryptiana searches for Mexican telegrams or this archive series.",
+     "lasry": "Indexed Lasry and HistoCrypt searches found no reading tied to this file.",
+     "edition": "The exact topic, locality and file period were checked against indexed publications. No matching plaintext of these cipher telegrams surfaced.",
+     "literature": "Published context was compared with the named case and dates in the official description. A complete reading of the cipher telegrams was not identified."
+    },
+    "key_check": "The file description names no key or reading. Cipher groups and routing details are needed to compare known keys.",
+    "duplicates": "Exact archive ID cross-checked against the active catalogue and leads. Filed subject, route or period distinguish this group from the other selected files. Compare message headers and serials before splitting or merging groups.",
+    "searches": [
+     {
+      "query": "\"Alonso Maass Conant\" 1939 1940 1941 telegrama amparo",
+      "result": "No exact cipher reading surfaced in indexed results."
+     },
+     {
+      "query": "MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0113UC008 2-1/261/1",
+      "result": "Cross-checked the official inventory and exact catalogue or lead references."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted"
+  },
+  {
+   "id": 5034,
+   "counted": true,
+   "year": 1926,
+   "date": "December 1926 to May 1928 (file dates)",
+   "title": "Cipher telegrams in Gaspar Trousele’s reports on political activity by Mexican exiles",
+   "correspondents": "Unknown. Filed by the Mexican Secretariat of the Interior.",
+   "place": "Chihuahua, Coahuila and United States",
+   "language": "Spanish probable based on filing context. Manuscript uninspected.",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "AGN Mexico, Investigaciones Politicas y Sociales (Galeria 2), Generalidades, caja 0048, expediente 002, clasificacion 7/130/76-II",
+   "folio_note": "The official inventory identifies cipher telegrams in a file of 89 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+   "cls": "C",
+   "status": "The official finding aid explicitly identifies cipher telegrams in this file. The original leaves require inspection. No matched published reading was found.",
+   "why": "The official inventory gives an exact archival location and identifies the cipher telegrams within the file.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Exact file and explicit cipher attestation. The manuscripts are needed to assess length, alphabet and key.",
+   "verify": "Take the cipher telegrams identified within this file as one group. Compare headers and serials against any circulation copies and request attached translations, if any.",
+   "source": "Archivo General de la Nacion, Mexico, exact Guia General item MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0048UC002, checked in the preserved official export.",
+   "links": [
+    {
+     "label": "Exact AGN record",
+     "href": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0048UC002"
+    },
+    {
+     "label": "Preserved official AGN inventory",
+     "href": "https://github.com/dbourdeau/cyphersolver/blob/29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3/research/latam_mexico/agn_hits.json"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "repository": "agnmx",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0048UC002 (official text preserved in the linked inventory export)",
+     "extent": "The official inventory identifies cipher telegrams in a file of 89 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+     "cipher": "The official description explicitly identifies cipher telegrams. The count represents one group and the manuscript requires inspection."
+    },
+    "prior_art": {
+     "decode": "Local and indexed DECODE searches by exact reference and the Mexican political investigations series found no reading of this target.",
+     "tomokiyo": "No exact matching item in indexed Cryptiana searches for Mexican telegrams or this archive series.",
+     "lasry": "Indexed Lasry and HistoCrypt searches found no reading tied to this file.",
+     "edition": "The exact topic, locality and file period were checked against indexed publications. No matching plaintext of these cipher telegrams surfaced.",
+     "literature": "Published context was compared with the named case and dates in the official description. A complete reading of the cipher telegrams was not identified."
+    },
+    "key_check": "The file description names no key or reading. Cipher groups and routing details are needed to compare known keys.",
+    "duplicates": "Exact archive ID cross-checked against the active catalogue and leads. Filed subject, route or period distinguish this group from the other selected files. Compare message headers and serials before splitting or merging groups.",
+    "searches": [
+     {
+      "query": "\"Gaspar Trousele\" 1926 1927 1928 telegrama Estados Unidos exiliados",
+      "result": "No exact cipher reading surfaced in indexed results."
+     },
+     {
+      "query": "MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0048UC002 7/130/76-II",
+      "result": "Cross-checked the official inventory and exact catalogue or lead references."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted"
+  },
+  {
+   "id": 5035,
+   "counted": true,
+   "year": 1929,
+   "date": "November 1929 to May 1930 (file dates)",
+   "title": "Cipher telegrams in Amalia Mendoza Díaz’s Ciudad Juárez inquiry",
+   "correspondents": "Unknown. Filed by the Mexican Secretariat of the Interior.",
+   "place": "Chihuahua, Mexico",
+   "language": "Spanish probable based on filing context. Manuscript uninspected.",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "AGN Mexico, Investigaciones Politicas y Sociales (Galeria 2), Generalidades, caja 0052, expediente 001, clasificacion 130-110-Tomo III",
+   "folio_note": "The official inventory identifies cipher telegrams in a file of 96 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+   "cls": "C",
+   "status": "The official finding aid explicitly identifies cipher telegrams in this file. The original leaves require inspection. No matched published reading was found.",
+   "why": "The official inventory gives an exact archival location and identifies the cipher telegrams within the file.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Exact file and explicit cipher attestation. The manuscripts are needed to assess length, alphabet and key.",
+   "verify": "Take the cipher telegrams identified within this file as one group. Compare headers and serials against any circulation copies and request attached translations, if any.",
+   "source": "Archivo General de la Nacion, Mexico, exact Guia General item MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0052UC001, checked in the preserved official export.",
+   "links": [
+    {
+     "label": "Exact AGN record",
+     "href": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0052UC001"
+    },
+    {
+     "label": "Preserved official AGN inventory",
+     "href": "https://github.com/dbourdeau/cyphersolver/blob/29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3/research/latam_mexico/agn_hits.json"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "repository": "agnmx",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0052UC001 (official text preserved in the linked inventory export)",
+     "extent": "The official inventory identifies cipher telegrams in a file of 96 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+     "cipher": "The official description explicitly identifies cipher telegrams. The count represents one group and the manuscript requires inspection."
+    },
+    "prior_art": {
+     "decode": "Local and indexed DECODE searches by exact reference and the Mexican political investigations series found no reading of this target.",
+     "tomokiyo": "No exact matching item in indexed Cryptiana searches for Mexican telegrams or this archive series.",
+     "lasry": "Indexed Lasry and HistoCrypt searches found no reading tied to this file.",
+     "edition": "The exact topic, locality and file period were checked against indexed publications. No matching plaintext of these cipher telegrams surfaced.",
+     "literature": "Published context was compared with the named case and dates in the official description. A complete reading of the cipher telegrams was not identified."
+    },
+    "key_check": "The file description names no key or reading. Cipher groups and routing details are needed to compare known keys.",
+    "duplicates": "Exact archive ID cross-checked against the active catalogue and leads. Filed subject, route or period distinguish this group from the other selected files. Compare message headers and serials before splitting or merging groups.",
+    "searches": [
+     {
+      "query": "\"Amalia Mendoza Díaz\" \"Ciudad Juárez\" 1929 1930 rebelde telegrama",
+      "result": "No exact cipher reading surfaced in indexed results."
+     },
+     {
+      "query": "MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0052UC001 130-110-Tomo III",
+      "result": "Cross-checked the official inventory and exact catalogue or lead references."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted"
+  },
+  {
+   "id": 5036,
+   "counted": true,
+   "year": 1925,
+   "date": "August 1925 to June 1926 (file dates)",
+   "title": "Cipher telegrams in Pablo Gamboa’s reports on food prices and Epigmenio Alvarez",
+   "correspondents": "Unknown. Filed by the Mexican Secretariat of the Interior.",
+   "place": "Mexico City and other Mexican states",
+   "language": "Spanish probable based on filing context. Manuscript uninspected.",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "AGN Mexico, Investigaciones Politicas y Sociales (Galeria 2), Generalidades, caja 0052, expediente 013, clasificacion 7/130/121",
+   "folio_note": "The official inventory identifies cipher telegrams in a file of 87 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+   "cls": "C",
+   "status": "The official finding aid explicitly identifies cipher telegrams in this file. The original leaves require inspection. No matched published reading was found.",
+   "why": "The official inventory gives an exact archival location and identifies the cipher telegrams within the file.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Exact file and explicit cipher attestation. The manuscripts are needed to assess length, alphabet and key.",
+   "verify": "Take the cipher telegrams identified within this file as one group. Compare headers and serials against any circulation copies and request attached translations, if any.",
+   "source": "Archivo General de la Nacion, Mexico, exact Guia General item MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0052UC013, checked in the preserved official export.",
+   "links": [
+    {
+     "label": "Exact AGN record",
+     "href": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0052UC013"
+    },
+    {
+     "label": "Preserved official AGN inventory",
+     "href": "https://github.com/dbourdeau/cyphersolver/blob/29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3/research/latam_mexico/agn_hits.json"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "repository": "agnmx",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0052UC013 (official text preserved in the linked inventory export)",
+     "extent": "The official inventory identifies cipher telegrams in a file of 87 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+     "cipher": "The official description explicitly identifies cipher telegrams. The count represents one group and the manuscript requires inspection."
+    },
+    "prior_art": {
+     "decode": "Local and indexed DECODE searches by exact reference and the Mexican political investigations series found no reading of this target.",
+     "tomokiyo": "No exact matching item in indexed Cryptiana searches for Mexican telegrams or this archive series.",
+     "lasry": "Indexed Lasry and HistoCrypt searches found no reading tied to this file.",
+     "edition": "The exact topic, locality and file period were checked against indexed publications. No matching plaintext of these cipher telegrams surfaced.",
+     "literature": "Published context was compared with the named case and dates in the official description. A complete reading of the cipher telegrams was not identified."
+    },
+    "key_check": "The file description names no key or reading. Cipher groups and routing details are needed to compare known keys.",
+    "duplicates": "Exact archive ID cross-checked against the active catalogue and leads. Filed subject, route or period distinguish this group from the other selected files. Compare message headers and serials before splitting or merging groups.",
+    "searches": [
+     {
+      "query": "\"Pablo Gamboa\" \"Epigmenio Alvarez\" 1925 1926 telegrama Departamento Confidencial",
+      "result": "No exact cipher reading surfaced in indexed results."
+     },
+     {
+      "query": "MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0052UC013 7/130/121",
+      "result": "Cross-checked the official inventory and exact catalogue or lead references."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted"
+  },
+  {
+   "id": 5037,
+   "counted": true,
+   "year": 1926,
+   "date": "January 1926 to July 1931 (file dates)",
+   "title": "Cipher telegrams in Francisco Mayer’s reports on the religious conflict and Veracruz",
+   "correspondents": "Unknown. Filed by the Mexican Secretariat of the Interior.",
+   "place": "Mexico City, Guanajuato and Veracruz, Mexico",
+   "language": "Spanish probable based on filing context. Manuscript uninspected.",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "AGN Mexico, Investigaciones Politicas y Sociales (Galeria 2), Generalidades, caja 0056, expediente 009, clasificacion 7/130/181",
+   "folio_note": "The official inventory identifies cipher telegrams in a file of 111 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+   "cls": "C",
+   "status": "The official finding aid explicitly identifies cipher telegrams in this file. The original leaves require inspection. No matched published reading was found.",
+   "why": "The official inventory gives an exact archival location and identifies the cipher telegrams within the file.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Exact file and explicit cipher attestation. The manuscripts are needed to assess length, alphabet and key.",
+   "verify": "Take the cipher telegrams identified within this file as one group. Compare headers and serials against any circulation copies and request attached translations, if any.",
+   "source": "Archivo General de la Nacion, Mexico, exact Guia General item MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0056UC009, checked in the preserved official export.",
+   "links": [
+    {
+     "label": "Exact AGN record",
+     "href": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0056UC009"
+    },
+    {
+     "label": "Preserved official AGN inventory",
+     "href": "https://github.com/dbourdeau/cyphersolver/blob/29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3/research/latam_mexico/agn_hits.json"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "repository": "agnmx",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0056UC009 (official text preserved in the linked inventory export)",
+     "extent": "The official inventory identifies cipher telegrams in a file of 111 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+     "cipher": "The official description explicitly identifies cipher telegrams. The count represents one group and the manuscript requires inspection."
+    },
+    "prior_art": {
+     "decode": "Local and indexed DECODE searches by exact reference and the Mexican political investigations series found no reading of this target.",
+     "tomokiyo": "No exact matching item in indexed Cryptiana searches for Mexican telegrams or this archive series.",
+     "lasry": "Indexed Lasry and HistoCrypt searches found no reading tied to this file.",
+     "edition": "The exact topic, locality and file period were checked against indexed publications. No matching plaintext of these cipher telegrams surfaced.",
+     "literature": "Published context was compared with the named case and dates in the official description. A complete reading of the cipher telegrams was not identified."
+    },
+    "key_check": "The file description names no key or reading. Cipher groups and routing details are needed to compare known keys.",
+    "duplicates": "Exact archive ID cross-checked against the active catalogue and leads. Filed subject, route or period distinguish this group from the other selected files. Compare message headers and serials before splitting or merging groups.",
+    "searches": [
+     {
+      "query": "\"Francisco Mayer\" agente \"Natalia Chacón\" Veracruz 1926 1931 telegrama",
+      "result": "No exact cipher reading surfaced in indexed results."
+     },
+     {
+      "query": "MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0056UC009 7/130/181",
+      "result": "Cross-checked the official inventory and exact catalogue or lead references."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted"
+  },
+  {
+   "id": 5038,
+   "counted": true,
+   "year": 1929,
+   "date": "April 1929 to January 1930 (file dates)",
+   "title": "Cipher telegrams in Joaquín Madrazo’s file on the dissolution of a Catholic community",
+   "correspondents": "Unknown. Filed by the Mexican Secretariat of the Interior.",
+   "place": "Mexico City, Mexico",
+   "language": "Spanish probable based on filing context. Manuscript uninspected.",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "AGN Mexico, Investigaciones Politicas y Sociales (Galeria 2), Generalidades, caja 0061, expediente 031, clasificacion 130-342",
+   "folio_note": "The official inventory identifies cipher telegrams in a file of 102 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+   "cls": "C",
+   "status": "The official finding aid explicitly identifies cipher telegrams in this file. The original leaves require inspection. No matched published reading was found.",
+   "why": "The official inventory gives an exact archival location and identifies the cipher telegrams within the file.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Exact file and explicit cipher attestation. The manuscripts are needed to assess length, alphabet and key.",
+   "verify": "Take the cipher telegrams identified within this file as one group. Compare headers and serials against any circulation copies and request attached translations, if any.",
+   "source": "Archivo General de la Nacion, Mexico, exact Guia General item MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0061UC031, checked in the preserved official export.",
+   "links": [
+    {
+     "label": "Exact AGN record",
+     "href": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0061UC031"
+    },
+    {
+     "label": "Preserved official AGN inventory",
+     "href": "https://github.com/dbourdeau/cyphersolver/blob/29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3/research/latam_mexico/agn_hits.json"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "repository": "agnmx",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0061UC031 (official text preserved in the linked inventory export)",
+     "extent": "The official inventory identifies cipher telegrams in a file of 102 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+     "cipher": "The official description explicitly identifies cipher telegrams. The count represents one group and the manuscript requires inspection."
+    },
+    "prior_art": {
+     "decode": "Local and indexed DECODE searches by exact reference and the Mexican political investigations series found no reading of this target.",
+     "tomokiyo": "No exact matching item in indexed Cryptiana searches for Mexican telegrams or this archive series.",
+     "lasry": "Indexed Lasry and HistoCrypt searches found no reading tied to this file.",
+     "edition": "The exact topic, locality and file period were checked against indexed publications. No matching plaintext of these cipher telegrams surfaced.",
+     "literature": "Published context was compared with the named case and dates in the official description. A complete reading of the cipher telegrams was not identified."
+    },
+    "key_check": "The file description names no key or reading. Cipher groups and routing details are needed to compare known keys.",
+    "duplicates": "Exact archive ID cross-checked against the active catalogue and leads. Filed subject, route or period distinguish this group from the other selected files. Compare message headers and serials before splitting or merging groups.",
+    "searches": [
+     {
+      "query": "\"Joaquín Madrazo\" agente convento colegio 1929 telegrama",
+      "result": "No exact cipher reading surfaced in indexed results."
+     },
+     {
+      "query": "MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0061UC031 130-342",
+      "result": "Cross-checked the official inventory and exact catalogue or lead references."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted"
+  },
+  {
+   "id": 5039,
+   "counted": true,
+   "year": 1930,
+   "date": "May 1930 to May 1931 (file dates)",
+   "title": "Cipher telegrams in Antonio Tinoco Escandón’s 1930–1931 prison transfer reports",
+   "correspondents": "Unknown. Filed by the Mexican Secretariat of the Interior.",
+   "place": "Mexico City, Mexico",
+   "language": "Spanish probable based on filing context. Manuscript uninspected.",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "AGN Mexico, Investigaciones Politicas y Sociales (Galeria 2), Generalidades, caja 0062, expediente 020, clasificacion 130-368",
+   "folio_note": "The official inventory identifies cipher telegrams in a file of 99 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+   "cls": "C",
+   "status": "The official finding aid explicitly identifies cipher telegrams in this file. The original leaves require inspection. No matched published reading was found.",
+   "why": "The official inventory gives an exact archival location and identifies the cipher telegrams within the file.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Exact file and explicit cipher attestation. The manuscripts are needed to assess length, alphabet and key.",
+   "verify": "Take the cipher telegrams identified within this file as one group. Compare headers and serials against any circulation copies and request attached translations, if any.",
+   "source": "Archivo General de la Nacion, Mexico, exact Guia General item MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0062UC020, checked in the preserved official export.",
+   "links": [
+    {
+     "label": "Exact AGN record",
+     "href": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0062UC020"
+    },
+    {
+     "label": "Preserved official AGN inventory",
+     "href": "https://github.com/dbourdeau/cyphersolver/blob/29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3/research/latam_mexico/agn_hits.json"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "repository": "agnmx",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0062UC020 (official text preserved in the linked inventory export)",
+     "extent": "The official inventory identifies cipher telegrams in a file of 99 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+     "cipher": "The official description explicitly identifies cipher telegrams. The count represents one group and the manuscript requires inspection."
+    },
+    "prior_art": {
+     "decode": "Local and indexed DECODE searches by exact reference and the Mexican political investigations series found no reading of this target.",
+     "tomokiyo": "No exact matching item in indexed Cryptiana searches for Mexican telegrams or this archive series.",
+     "lasry": "Indexed Lasry and HistoCrypt searches found no reading tied to this file.",
+     "edition": "The exact topic, locality and file period were checked against indexed publications. No matching plaintext of these cipher telegrams surfaced.",
+     "literature": "Published context was compared with the named case and dates in the official description. A complete reading of the cipher telegrams was not identified."
+    },
+    "key_check": "The file description names no key or reading. Cipher groups and routing details are needed to compare known keys.",
+    "duplicates": "Exact archive ID cross-checked against the active catalogue and leads. Filed subject, route or period distinguish this group from the other selected files. Compare message headers and serials before splitting or merging groups.",
+    "searches": [
+     {
+      "query": "\"Antonio Tinoco Escandón\" \"Islas Marías\" 1930 1931 telegrama",
+      "result": "No exact cipher reading surfaced in indexed results."
+     },
+     {
+      "query": "MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0062UC020 130-368",
+      "result": "Cross-checked the official inventory and exact catalogue or lead references."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted"
+  },
+  {
+   "id": 5040,
+   "counted": true,
+   "year": 1931,
+   "date": "June 1931 to July 1934 (file dates)",
+   "title": "Cipher telegrams in Leoncio Rojas’s reports on the Querétaro elections",
+   "correspondents": "Unknown. Filed by the Mexican Secretariat of the Interior.",
+   "place": "Querétaro and Colima, Mexico",
+   "language": "Spanish probable based on filing context. Manuscript uninspected.",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "AGN Mexico, Investigaciones Politicas y Sociales (Galeria 2), Generalidades, caja 0063, expediente 014, clasificacion 130-410.",
+   "folio_note": "The official inventory identifies cipher telegrams in a file of 77 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+   "cls": "C",
+   "status": "The official finding aid explicitly identifies cipher telegrams in this file. The original leaves require inspection. No matched published reading was found.",
+   "why": "The official inventory gives an exact archival location and identifies the cipher telegrams within the file.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Exact file and explicit cipher attestation. The manuscripts are needed to assess length, alphabet and key.",
+   "verify": "Take the cipher telegrams identified within this file as one group. Compare headers and serials against any circulation copies and request attached translations, if any.",
+   "source": "Archivo General de la Nacion, Mexico, exact Guia General item MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0063UC014, checked in the preserved official export.",
+   "links": [
+    {
+     "label": "Exact AGN record",
+     "href": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0063UC014"
+    },
+    {
+     "label": "Preserved official AGN inventory",
+     "href": "https://github.com/dbourdeau/cyphersolver/blob/29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3/research/latam_mexico/agn_hits.json"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "repository": "agnmx",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0063UC014 (official text preserved in the linked inventory export)",
+     "extent": "The official inventory identifies cipher telegrams in a file of 77 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+     "cipher": "The official description explicitly identifies cipher telegrams. The count represents one group and the manuscript requires inspection."
+    },
+    "prior_art": {
+     "decode": "Local and indexed DECODE searches by exact reference and the Mexican political investigations series found no reading of this target.",
+     "tomokiyo": "No exact matching item in indexed Cryptiana searches for Mexican telegrams or this archive series.",
+     "lasry": "Indexed Lasry and HistoCrypt searches found no reading tied to this file.",
+     "edition": "The exact topic, locality and file period were checked against indexed publications. No matching plaintext of these cipher telegrams surfaced.",
+     "literature": "Published context was compared with the named case and dates in the official description. A complete reading of the cipher telegrams was not identified."
+    },
+    "key_check": "The file description names no key or reading. Cipher groups and routing details are needed to compare known keys.",
+    "duplicates": "Exact archive ID cross-checked against the active catalogue and leads. Filed subject, route or period distinguish this group from the other selected files. Compare message headers and serials before splitting or merging groups.",
+    "searches": [
+     {
+      "query": "\"Leoncio Rojas\" Querétaro elecciones 1931 1934 agente telegrama",
+      "result": "No exact cipher reading surfaced in indexed results."
+     },
+     {
+      "query": "MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0063UC014 130-410.",
+      "result": "Cross-checked the official inventory and exact catalogue or lead references."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted"
+  },
+  {
+   "id": 5041,
+   "counted": true,
+   "year": 1931,
+   "date": "October 1931 to December 1931 (file dates)",
+   "title": "Cipher telegrams in Aurelio Méndez de León’s 1931 Confidential Department file",
+   "correspondents": "Unknown. Filed by the Mexican Secretariat of the Interior.",
+   "place": "Guanajuato, Michoacán and Mexico City, Mexico",
+   "language": "Spanish probable based on filing context. Manuscript uninspected.",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "AGN Mexico, Investigaciones Politicas y Sociales (Galeria 2), Generalidades, caja 0064, expediente 009, clasificacion 130-429",
+   "folio_note": "The official inventory identifies cipher telegrams in a file of 60 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+   "cls": "C",
+   "status": "The official finding aid explicitly identifies cipher telegrams in this file. The original leaves require inspection. No matched published reading was found.",
+   "why": "The official inventory gives an exact archival location and identifies the cipher telegrams within the file.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Exact file and explicit cipher attestation. The manuscripts are needed to assess length, alphabet and key.",
+   "verify": "Take the cipher telegrams identified within this file as one group. Compare headers and serials against any circulation copies and request attached translations, if any.",
+   "source": "Archivo General de la Nacion, Mexico, exact Guia General item MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0064UC009, checked in the preserved official export.",
+   "links": [
+    {
+     "label": "Exact AGN record",
+     "href": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0064UC009"
+    },
+    {
+     "label": "Preserved official AGN inventory",
+     "href": "https://github.com/dbourdeau/cyphersolver/blob/29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3/research/latam_mexico/agn_hits.json"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "repository": "agnmx",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0064UC009 (official text preserved in the linked inventory export)",
+     "extent": "The official inventory identifies cipher telegrams in a file of 60 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+     "cipher": "The official description explicitly identifies cipher telegrams. The count represents one group and the manuscript requires inspection."
+    },
+    "prior_art": {
+     "decode": "Local and indexed DECODE searches by exact reference and the Mexican political investigations series found no reading of this target.",
+     "tomokiyo": "No exact matching item in indexed Cryptiana searches for Mexican telegrams or this archive series.",
+     "lasry": "Indexed Lasry and HistoCrypt searches found no reading tied to this file.",
+     "edition": "The exact topic, locality and file period were checked against indexed publications. No matching plaintext of these cipher telegrams surfaced.",
+     "literature": "Published context was compared with the named case and dates in the official description. A complete reading of the cipher telegrams was not identified."
+    },
+    "key_check": "The file description names no key or reading. Cipher groups and routing details are needed to compare known keys.",
+    "duplicates": "Exact archive ID cross-checked against the active catalogue and leads. Filed subject, route or period distinguish this group from the other selected files. Compare message headers and serials before splitting or merging groups.",
+    "searches": [
+     {
+      "query": "\"Aurelio Méndez de León\" 1931 agente telegrama",
+      "result": "No exact cipher reading surfaced in indexed results."
+     },
+     {
+      "query": "MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0064UC009 130-429",
+      "result": "Cross-checked the official inventory and exact catalogue or lead references."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted"
+  },
+  {
+   "id": 5042,
+   "counted": true,
+   "year": 1932,
+   "date": "May 1932 to August 1932 (file dates)",
+   "title": "Cipher telegrams in Colonel Pedro Torres Ortiz’s inspection and enforcement reports",
+   "correspondents": "Unknown. Filed by the Mexican Secretariat of the Interior.",
+   "place": "Mexico City, Durango and Aguascalientes, Mexico",
+   "language": "Spanish probable based on filing context. Manuscript uninspected.",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "AGN Mexico, Investigaciones Politicas y Sociales (Galeria 2), Generalidades, caja 0065, expediente 002, clasificacion 130-456",
+   "folio_note": "The official inventory identifies cipher telegrams in a file of 57 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+   "cls": "C",
+   "status": "The official finding aid explicitly identifies cipher telegrams in this file. The original leaves require inspection. No matched published reading was found.",
+   "why": "The official inventory gives an exact archival location and identifies the cipher telegrams within the file.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Exact file and explicit cipher attestation. The manuscripts are needed to assess length, alphabet and key.",
+   "verify": "Take the cipher telegrams identified within this file as one group. Compare headers and serials against any circulation copies and request attached translations, if any.",
+   "source": "Archivo General de la Nacion, Mexico, exact Guia General item MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0065UC002, checked in the preserved official export.",
+   "links": [
+    {
+     "label": "Exact AGN record",
+     "href": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0065UC002"
+    },
+    {
+     "label": "Preserved official AGN inventory",
+     "href": "https://github.com/dbourdeau/cyphersolver/blob/29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3/research/latam_mexico/agn_hits.json"
+    },
+    {
+     "label": "Mexican electoral legislation chronology",
+     "href": "https://constitucion1917.gob.mx/work/models/inehrm/Resource/492/1/images/LegislacionElectoral.pdf#page=75"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "repository": "agnmx",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0065UC002 (official text preserved in the linked inventory export)",
+     "extent": "The official inventory identifies cipher telegrams in a file of 57 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+     "cipher": "The official description explicitly identifies cipher telegrams. The count represents one group and the manuscript requires inspection."
+    },
+    "prior_art": {
+     "decode": "Local and indexed DECODE searches by exact reference and the Mexican political investigations series found no reading of this target.",
+     "tomokiyo": "No exact matching item in indexed Cryptiana searches for Mexican telegrams or this archive series.",
+     "lasry": "Indexed Lasry and HistoCrypt searches found no reading tied to this file.",
+     "edition": "The exact topic, locality and file period were checked against indexed publications. No matching plaintext of these cipher telegrams surfaced.",
+     "literature": "The official history gives Torres Ortiz's political context. The contemporary dates and names were checked against the exact subject. No matching text was identified."
+    },
+    "key_check": "The file description names no key or reading. Cipher groups and routing details are needed to compare known keys.",
+    "duplicates": "Exact archive ID cross-checked against the active catalogue and leads. Filed subject, route or period distinguish this group from the other selected files. Compare message headers and serials before splitting or merging groups.",
+    "searches": [
+     {
+      "query": "\"Pedro Torres Ortiz\" Tlalnepantla 1932 garitos telegrama",
+      "result": "No exact cipher reading surfaced in indexed results."
+     },
+     {
+      "query": "MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0065UC002 130-456",
+      "result": "Cross-checked the official inventory and exact catalogue or lead references."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted"
+  },
+  {
+   "id": 5043,
+   "counted": true,
+   "year": 1932,
+   "date": "April 1932 to September 1932 (file dates)",
+   "title": "Cipher telegrams in Adrián Valadez’s inquiry into religious instruction at San Borja and Helena Herlihy Hall",
+   "correspondents": "Unknown. Filed by the Mexican Secretariat of the Interior.",
+   "place": "Mexico City, Guanajuato, Yucatán and Tamaulipas, Mexico",
+   "language": "Spanish probable based on filing context. Manuscript uninspected.",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "AGN Mexico, Investigaciones Politicas y Sociales (Galeria 2), Generalidades, caja 0065, expediente 007, clasificacion 130-461",
+   "folio_note": "The official inventory identifies cipher telegrams in a file of 107 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+   "cls": "C",
+   "status": "The official finding aid explicitly identifies cipher telegrams in this file. The original leaves require inspection. No matched published reading was found.",
+   "why": "The official inventory gives an exact archival location and identifies the cipher telegrams within the file.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Exact file and explicit cipher attestation. The manuscripts are needed to assess length, alphabet and key.",
+   "verify": "Take the cipher telegrams identified within this file as one group. Compare headers and serials against any circulation copies and request attached translations, if any.",
+   "source": "Archivo General de la Nacion, Mexico, exact Guia General item MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0065UC007, checked in the preserved official export.",
+   "links": [
+    {
+     "label": "Exact AGN record",
+     "href": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0065UC007"
+    },
+    {
+     "label": "Preserved official AGN inventory",
+     "href": "https://github.com/dbourdeau/cyphersolver/blob/29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3/research/latam_mexico/agn_hits.json"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "repository": "agnmx",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0065UC007 (official text preserved in the linked inventory export)",
+     "extent": "The official inventory identifies cipher telegrams in a file of 107 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+     "cipher": "The official description explicitly identifies cipher telegrams. The count represents one group and the manuscript requires inspection."
+    },
+    "prior_art": {
+     "decode": "Local and indexed DECODE searches by exact reference and the Mexican political investigations series found no reading of this target.",
+     "tomokiyo": "No exact matching item in indexed Cryptiana searches for Mexican telegrams or this archive series.",
+     "lasry": "Indexed Lasry and HistoCrypt searches found no reading tied to this file.",
+     "edition": "The exact topic, locality and file period were checked against indexed publications. No matching plaintext of these cipher telegrams surfaced.",
+     "literature": "Published context was compared with the named case and dates in the official description. A complete reading of the cipher telegrams was not identified."
+    },
+    "key_check": "The file description names no key or reading. Cipher groups and routing details are needed to compare known keys.",
+    "duplicates": "Exact archive ID cross-checked against the active catalogue and leads. Filed subject, route or period distinguish this group from the other selected files. Compare message headers and serials before splitting or merging groups.",
+    "searches": [
+     {
+      "query": "\"Adrián Valadez\" \"Helena Herlihy Hall\" 1932 telegrama San Borja",
+      "result": "No exact cipher reading surfaced in indexed results."
+     },
+     {
+      "query": "MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0065UC007 130-461",
+      "result": "Cross-checked the official inventory and exact catalogue or lead references."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted"
+  },
+  {
+   "id": 5044,
+   "counted": true,
+   "year": 1933,
+   "date": "February 1933 to January 1934 (file dates)",
+   "title": "Cipher telegrams in Sabino Solís’s gambling and prisoner-transfer reports",
+   "correspondents": "Unknown. Filed by the Mexican Secretariat of the Interior.",
+   "place": "Mexico City, Mexico",
+   "language": "Spanish probable based on filing context. Manuscript uninspected.",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "AGN Mexico, Investigaciones Politicas y Sociales (Galeria 2), Generalidades, caja 0066, expediente 003, clasificacion 130-485",
+   "folio_note": "The official inventory identifies cipher telegrams in a file of 43 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+   "cls": "C",
+   "status": "The official finding aid explicitly identifies cipher telegrams in this file. The original leaves require inspection. No matched published reading was found.",
+   "why": "The official inventory gives an exact archival location and identifies the cipher telegrams within the file.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Exact file and explicit cipher attestation. The manuscripts are needed to assess length, alphabet and key.",
+   "verify": "Take the cipher telegrams identified within this file as one group. Compare headers and serials against any circulation copies and request attached translations, if any.",
+   "source": "Archivo General de la Nacion, Mexico, exact Guia General item MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0066UC003, checked in the preserved official export.",
+   "links": [
+    {
+     "label": "Exact AGN record",
+     "href": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0066UC003"
+    },
+    {
+     "label": "Preserved official AGN inventory",
+     "href": "https://github.com/dbourdeau/cyphersolver/blob/29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3/research/latam_mexico/agn_hits.json"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "repository": "agnmx",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0066UC003 (official text preserved in the linked inventory export)",
+     "extent": "The official inventory identifies cipher telegrams in a file of 43 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+     "cipher": "The official description explicitly identifies cipher telegrams. The count represents one group and the manuscript requires inspection."
+    },
+    "prior_art": {
+     "decode": "Local and indexed DECODE searches by exact reference and the Mexican political investigations series found no reading of this target.",
+     "tomokiyo": "No exact matching item in indexed Cryptiana searches for Mexican telegrams or this archive series.",
+     "lasry": "Indexed Lasry and HistoCrypt searches found no reading tied to this file.",
+     "edition": "The exact topic, locality and file period were checked against indexed publications. No matching plaintext of these cipher telegrams surfaced.",
+     "literature": "Published context was compared with the named case and dates in the official description. A complete reading of the cipher telegrams was not identified."
+    },
+    "key_check": "The file description names no key or reading. Cipher groups and routing details are needed to compare known keys.",
+    "duplicates": "Exact archive ID cross-checked against the active catalogue and leads. Filed subject, route or period distinguish this group from the other selected files. Compare message headers and serials before splitting or merging groups.",
+    "searches": [
+     {
+      "query": "\"Sabino Solís\" 1933 1934 agente deportación juego telegrama",
+      "result": "No exact cipher reading surfaced in indexed results."
+     },
+     {
+      "query": "MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0066UC003 130-485",
+      "result": "Cross-checked the official inventory and exact catalogue or lead references."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted"
+  },
+  {
+   "id": 5045,
+   "counted": true,
+   "year": 1934,
+   "date": "February 1934 to December 1934 (file dates)",
+   "title": "Cipher telegrams in Gabriel Cortines’s reports on Lebanese nationals and Hidalgo cases",
+   "correspondents": "Unknown. Filed by the Mexican Secretariat of the Interior.",
+   "place": "Mexico City, Morelos, Veracruz, Chiapas and Jalisco, Mexico",
+   "language": "Spanish probable based on filing context. Manuscript uninspected.",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "AGN Mexico, Investigaciones Politicas y Sociales (Galeria 2), Generalidades, caja 0066, expediente 025, clasificacion 130-507",
+   "folio_note": "The official inventory identifies cipher telegrams in a file of 60 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+   "cls": "C",
+   "status": "The official finding aid explicitly identifies cipher telegrams in this file. The original leaves require inspection. No matched published reading was found.",
+   "why": "The official inventory gives an exact archival location and identifies the cipher telegrams within the file.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Exact file and explicit cipher attestation. The manuscripts are needed to assess length, alphabet and key.",
+   "verify": "Take the cipher telegrams identified within this file as one group. Compare headers and serials against any circulation copies and request attached translations, if any.",
+   "source": "Archivo General de la Nacion, Mexico, exact Guia General item MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0066UC025, checked in the preserved official export.",
+   "links": [
+    {
+     "label": "Exact AGN record",
+     "href": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0066UC025"
+    },
+    {
+     "label": "Preserved official AGN inventory",
+     "href": "https://github.com/dbourdeau/cyphersolver/blob/29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3/research/latam_mexico/agn_hits.json"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "repository": "agnmx",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0066UC025 (official text preserved in the linked inventory export)",
+     "extent": "The official inventory identifies cipher telegrams in a file of 60 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+     "cipher": "The official description explicitly identifies cipher telegrams. The count represents one group and the manuscript requires inspection."
+    },
+    "prior_art": {
+     "decode": "Local and indexed DECODE searches by exact reference and the Mexican political investigations series found no reading of this target.",
+     "tomokiyo": "No exact matching item in indexed Cryptiana searches for Mexican telegrams or this archive series.",
+     "lasry": "Indexed Lasry and HistoCrypt searches found no reading tied to this file.",
+     "edition": "The exact topic, locality and file period were checked against indexed publications. No matching plaintext of these cipher telegrams surfaced.",
+     "literature": "Published context was compared with the named case and dates in the official description. A complete reading of the cipher telegrams was not identified."
+    },
+    "key_check": "The file description names no key or reading. Cipher groups and routing details are needed to compare known keys.",
+    "duplicates": "Exact archive ID cross-checked against the active catalogue and leads. Filed subject, route or period distinguish this group from the other selected files. Compare message headers and serials before splitting or merging groups.",
+    "searches": [
+     {
+      "query": "\"Gabriel Cortines\" libaneses 1934 Hidalgo agente telegrama",
+      "result": "No exact cipher reading surfaced in indexed results."
+     },
+     {
+      "query": "MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0066UC025 130-507",
+      "result": "Cross-checked the official inventory and exact catalogue or lead references."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted"
+  },
+  {
+   "id": 5046,
+   "counted": true,
+   "year": 1934,
+   "date": "August 1934 to December 1934 (file dates)",
+   "title": "Cipher telegrams in J. Refugio Alvarez’s investigation of the Niebr brothers and other named cases",
+   "correspondents": "Unknown. Filed by the Mexican Secretariat of the Interior.",
+   "place": "Mexico City, State of Mexico, Tamaulipas and Jalisco, Mexico",
+   "language": "Spanish probable based on filing context. Manuscript uninspected.",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "AGN Mexico, Investigaciones Politicas y Sociales (Galeria 2), Generalidades, caja 0067, expediente 022, clasificacion 130-528",
+   "folio_note": "The official inventory identifies cipher telegrams in a file of 29 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+   "cls": "C",
+   "status": "The official finding aid explicitly identifies cipher telegrams in this file. The original leaves require inspection. No matched published reading was found.",
+   "why": "The official inventory gives an exact archival location and identifies the cipher telegrams within the file.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Exact file and explicit cipher attestation. The manuscripts are needed to assess length, alphabet and key.",
+   "verify": "Take the cipher telegrams identified within this file as one group. Compare headers and serials against any circulation copies and request attached translations, if any.",
+   "source": "Archivo General de la Nacion, Mexico, exact Guia General item MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0067UC022, checked in the preserved official export.",
+   "links": [
+    {
+     "label": "Exact AGN record",
+     "href": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0067UC022"
+    },
+    {
+     "label": "Preserved official AGN inventory",
+     "href": "https://github.com/dbourdeau/cyphersolver/blob/29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3/research/latam_mexico/agn_hits.json"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "repository": "agnmx",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0067UC022 (official text preserved in the linked inventory export)",
+     "extent": "The official inventory identifies cipher telegrams in a file of 29 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+     "cipher": "The official description explicitly identifies cipher telegrams. The count represents one group and the manuscript requires inspection."
+    },
+    "prior_art": {
+     "decode": "Local and indexed DECODE searches by exact reference and the Mexican political investigations series found no reading of this target.",
+     "tomokiyo": "No exact matching item in indexed Cryptiana searches for Mexican telegrams or this archive series.",
+     "lasry": "Indexed Lasry and HistoCrypt searches found no reading tied to this file.",
+     "edition": "The exact topic, locality and file period were checked against indexed publications. No matching plaintext of these cipher telegrams surfaced.",
+     "literature": "Published context was compared with the named case and dates in the official description. A complete reading of the cipher telegrams was not identified."
+    },
+    "key_check": "The file description names no key or reading. Cipher groups and routing details are needed to compare known keys.",
+    "duplicates": "Exact archive ID cross-checked against the active catalogue and leads. Filed subject, route or period distinguish this group from the other selected files. Compare message headers and serials before splitting or merging groups.",
+    "searches": [
+     {
+      "query": "\"Refugio Alvarez\" \"cuautitlán\" Niebr 1934 telegrama",
+      "result": "No exact cipher reading surfaced in indexed results."
+     },
+     {
+      "query": "MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0067UC022 130-528",
+      "result": "Cross-checked the official inventory and exact catalogue or lead references."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted"
+  },
+  {
+   "id": 5047,
+   "counted": true,
+   "year": 1935,
+   "date": "January 1935 to June 1935 (file dates)",
+   "title": "Cipher telegrams in Arturo Mondragón’s investigation into a Chinese club and commercial activity",
+   "correspondents": "Unknown. Filed by the Mexican Secretariat of the Interior.",
+   "place": "Mexico City and State of Mexico, Mexico",
+   "language": "Spanish probable based on filing context. Manuscript uninspected.",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "AGN Mexico, Investigaciones Politicas y Sociales (Galeria 2), Generalidades, caja 0070, expediente 007, clasificacion 130-556",
+   "folio_note": "The official inventory identifies cipher telegrams in a file of 59 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+   "cls": "C",
+   "status": "The official finding aid explicitly identifies cipher telegrams in this file. The original leaves require inspection. No matched published reading was found.",
+   "why": "The official inventory gives an exact archival location and identifies the cipher telegrams within the file.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Exact file and explicit cipher attestation. The manuscripts are needed to assess length, alphabet and key.",
+   "verify": "Take the cipher telegrams identified within this file as one group. Compare headers and serials against any circulation copies and request attached translations, if any.",
+   "source": "Archivo General de la Nacion, Mexico, exact Guia General item MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0070UC007, checked in the preserved official export.",
+   "links": [
+    {
+     "label": "Exact AGN record",
+     "href": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0070UC007"
+    },
+    {
+     "label": "Preserved official AGN inventory",
+     "href": "https://github.com/dbourdeau/cyphersolver/blob/29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3/research/latam_mexico/agn_hits.json"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "repository": "agnmx",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0070UC007 (official text preserved in the linked inventory export)",
+     "extent": "The official inventory identifies cipher telegrams in a file of 59 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+     "cipher": "The official description explicitly identifies cipher telegrams. The count represents one group and the manuscript requires inspection."
+    },
+    "prior_art": {
+     "decode": "Local and indexed DECODE searches by exact reference and the Mexican political investigations series found no reading of this target.",
+     "tomokiyo": "No exact matching item in indexed Cryptiana searches for Mexican telegrams or this archive series.",
+     "lasry": "Indexed Lasry and HistoCrypt searches found no reading tied to this file.",
+     "edition": "The exact topic, locality and file period were checked against indexed publications. No matching plaintext of these cipher telegrams surfaced.",
+     "literature": "Published context was compared with the named case and dates in the official description. A complete reading of the cipher telegrams was not identified."
+    },
+    "key_check": "The file description names no key or reading. Cipher groups and routing details are needed to compare known keys.",
+    "duplicates": "Exact archive ID cross-checked against the active catalogue and leads. Filed subject, route or period distinguish this group from the other selected files. Compare message headers and serials before splitting or merging groups.",
+    "searches": [
+     {
+      "query": "\"Arturo Mondragón\" \"Club Chino\" 1935 telegrama",
+      "result": "No exact cipher reading surfaced in indexed results."
+     },
+     {
+      "query": "MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0070UC007 130-556",
+      "result": "Cross-checked the official inventory and exact catalogue or lead references."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted"
+  },
+  {
+   "id": 5048,
+   "counted": true,
+   "year": 1935,
+   "date": "February 1935 to June 1935 (file dates)",
+   "title": "Cipher telegrams in Antonio G. Rivera’s reports on religious houses and the Escuinapa elections",
+   "correspondents": "Unknown. Filed by the Mexican Secretariat of the Interior.",
+   "place": "Sinaloa, Morelos and Tlaxcala, Mexico",
+   "language": "Spanish probable based on filing context. Manuscript uninspected.",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "AGN Mexico, Investigaciones Politicas y Sociales (Galeria 2), Generalidades, caja 0070, expediente 010, clasificacion 130-559",
+   "folio_note": "The official inventory identifies cipher telegrams in a file of 63 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+   "cls": "C",
+   "status": "The official finding aid explicitly identifies cipher telegrams in this file. The original leaves require inspection. No matched published reading was found.",
+   "why": "The official inventory gives an exact archival location and identifies the cipher telegrams within the file.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Exact file and explicit cipher attestation. The manuscripts are needed to assess length, alphabet and key.",
+   "verify": "Take the cipher telegrams identified within this file as one group. Compare headers and serials against any circulation copies and request attached translations, if any.",
+   "source": "Archivo General de la Nacion, Mexico, exact Guia General item MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0070UC010, checked in the preserved official export.",
+   "links": [
+    {
+     "label": "Exact AGN record",
+     "href": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0070UC010"
+    },
+    {
+     "label": "Preserved official AGN inventory",
+     "href": "https://github.com/dbourdeau/cyphersolver/blob/29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3/research/latam_mexico/agn_hits.json"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "repository": "agnmx",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0070UC010 (official text preserved in the linked inventory export)",
+     "extent": "The official inventory identifies cipher telegrams in a file of 63 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+     "cipher": "The official description explicitly identifies cipher telegrams. The count represents one group and the manuscript requires inspection."
+    },
+    "prior_art": {
+     "decode": "Local and indexed DECODE searches by exact reference and the Mexican political investigations series found no reading of this target.",
+     "tomokiyo": "No exact matching item in indexed Cryptiana searches for Mexican telegrams or this archive series.",
+     "lasry": "Indexed Lasry and HistoCrypt searches found no reading tied to this file.",
+     "edition": "The exact topic, locality and file period were checked against indexed publications. No matching plaintext of these cipher telegrams surfaced.",
+     "literature": "Published context was compared with the named case and dates in the official description. A complete reading of the cipher telegrams was not identified."
+    },
+    "key_check": "The file description names no key or reading. Cipher groups and routing details are needed to compare known keys.",
+    "duplicates": "Exact archive ID cross-checked against the active catalogue and leads. Filed subject, route or period distinguish this group from the other selected files. Compare message headers and serials before splitting or merging groups.",
+    "searches": [
+     {
+      "query": "\"Antonio G. Rivera\" Escuinapa 1935 telegrama conventos",
+      "result": "No exact cipher reading surfaced in indexed results."
+     },
+     {
+      "query": "MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0070UC010 130-559",
+      "result": "Cross-checked the official inventory and exact catalogue or lead references."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted"
+  },
+  {
+   "id": 5049,
+   "counted": true,
+   "year": 1948,
+   "date": "June 1948 to November 1950 (file dates)",
+   "title": "Cipher telegrams in the 1948–1950 Manzanillo gambling inquiry",
+   "correspondents": "Unknown. Filed by the Mexican Secretariat of the Interior.",
+   "place": "Colima, Mexico",
+   "language": "Spanish probable based on filing context. Manuscript uninspected.",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "AGN Mexico, Investigaciones Politicas y Sociales (Galeria 2), Generalidades, caja 0117, expediente 038, clasificacion 2-1/264.3(72)/26",
+   "folio_note": "The official inventory identifies cipher telegrams in a file of 39 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+   "cls": "C",
+   "status": "The official finding aid explicitly identifies cipher telegrams in this file. The original leaves require inspection. No matched published reading was found.",
+   "why": "The official inventory gives an exact archival location and identifies the cipher telegrams within the file.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Exact file and explicit cipher attestation. The manuscripts are needed to assess length, alphabet and key.",
+   "verify": "Take the cipher telegrams identified within this file as one group. Compare headers and serials against any circulation copies and request attached translations, if any.",
+   "source": "Archivo General de la Nacion, Mexico, exact Guia General item MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0117UC038, checked in the preserved official export.",
+   "links": [
+    {
+     "label": "Exact AGN record",
+     "href": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0117UC038"
+    },
+    {
+     "label": "Preserved official AGN inventory",
+     "href": "https://github.com/dbourdeau/cyphersolver/blob/29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3/research/latam_mexico/agn_hits.json"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "repository": "agnmx",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0117UC038 (official text preserved in the linked inventory export)",
+     "extent": "The official inventory identifies cipher telegrams in a file of 39 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+     "cipher": "The official description explicitly identifies cipher telegrams. The count represents one group and the manuscript requires inspection."
+    },
+    "prior_art": {
+     "decode": "Local and indexed DECODE searches by exact reference and the Mexican political investigations series found no reading of this target.",
+     "tomokiyo": "No exact matching item in indexed Cryptiana searches for Mexican telegrams or this archive series.",
+     "lasry": "Indexed Lasry and HistoCrypt searches found no reading tied to this file.",
+     "edition": "The exact topic, locality and file period were checked against indexed publications. No matching plaintext of these cipher telegrams surfaced.",
+     "literature": "Published context was compared with the named case and dates in the official description. A complete reading of the cipher telegrams was not identified."
+    },
+    "key_check": "The file description names no key or reading. Cipher groups and routing details are needed to compare known keys.",
+    "duplicates": "Exact archive ID cross-checked against the active catalogue and leads. Filed subject, route or period distinguish this group from the other selected files. Compare message headers and serials before splitting or merging groups.",
+    "searches": [
+     {
+      "query": "\"Manzanillo\" 1948 1949 1950 \"juegos\" garitos telegramas",
+      "result": "No exact cipher reading surfaced in indexed results."
+     },
+     {
+      "query": "MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0117UC038 2-1/264.3(72)/26",
+      "result": "Cross-checked the official inventory and exact catalogue or lead references."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted"
+  },
+  {
+   "id": 5050,
+   "counted": true,
+   "year": 1950,
+   "date": "April 1950 to September 1950 (file dates)",
+   "title": "Cipher telegrams in the 1950 inquiry into Gustavo Ojeda and Ricardo Rosas Gutiérrez",
+   "correspondents": "Unknown. Filed by the Mexican Secretariat of the Interior.",
+   "place": "Mexico City, Mexico",
+   "language": "Spanish probable based on filing context. Manuscript uninspected.",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "AGN Mexico, Investigaciones Politicas y Sociales (Galeria 2), Generalidades, caja 0129, expediente 045, clasificacion 2-1/290/44",
+   "folio_note": "The official inventory identifies cipher telegrams in a file of 42 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+   "cls": "C",
+   "status": "The official finding aid explicitly identifies cipher telegrams in this file. The original leaves require inspection. No matched published reading was found.",
+   "why": "The official inventory gives an exact archival location and identifies the cipher telegrams within the file.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Exact file and explicit cipher attestation. The manuscripts are needed to assess length, alphabet and key.",
+   "verify": "Take the cipher telegrams identified within this file as one group. Compare headers and serials against any circulation copies and request attached translations, if any.",
+   "source": "Archivo General de la Nacion, Mexico, exact Guia General item MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0129UC045, checked in the preserved official export.",
+   "links": [
+    {
+     "label": "Exact AGN record",
+     "href": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0129UC045"
+    },
+    {
+     "label": "Preserved official AGN inventory",
+     "href": "https://github.com/dbourdeau/cyphersolver/blob/29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3/research/latam_mexico/agn_hits.json"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "repository": "agnmx",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0129UC045 (official text preserved in the linked inventory export)",
+     "extent": "The official inventory identifies cipher telegrams in a file of 42 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+     "cipher": "The official description explicitly identifies cipher telegrams. The count represents one group and the manuscript requires inspection."
+    },
+    "prior_art": {
+     "decode": "Local and indexed DECODE searches by exact reference and the Mexican political investigations series found no reading of this target.",
+     "tomokiyo": "No exact matching item in indexed Cryptiana searches for Mexican telegrams or this archive series.",
+     "lasry": "Indexed Lasry and HistoCrypt searches found no reading tied to this file.",
+     "edition": "The exact topic, locality and file period were checked against indexed publications. No matching plaintext of these cipher telegrams surfaced.",
+     "literature": "Published context was compared with the named case and dates in the official description. A complete reading of the cipher telegrams was not identified."
+    },
+    "key_check": "The file description names no key or reading. Cipher groups and routing details are needed to compare known keys.",
+    "duplicates": "Exact archive ID cross-checked against the active catalogue and leads. Filed subject, route or period distinguish this group from the other selected files. Compare message headers and serials before splitting or merging groups.",
+    "searches": [
+     {
+      "query": "\"Gustavo Ojeda\" \"Ricardo Rosas Gutiérrez\" 1950 telegrama",
+      "result": "No exact cipher reading surfaced in indexed results."
+     },
+     {
+      "query": "MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0129UC045 2-1/290/44",
+      "result": "Cross-checked the official inventory and exact catalogue or lead references."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted"
+  },
+  {
+   "id": 5051,
+   "counted": true,
+   "year": 1935,
+   "date": "April 1935 (file dates)",
+   "title": "Cipher telegrams in the April 1935 reports on agrarian organizations in Tamaulipas",
+   "correspondents": "Unknown. Filed by the Mexican Secretariat of the Interior.",
+   "place": "Tamaulipas, Mexico",
+   "language": "Spanish probable based on filing context. Manuscript uninspected.",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "AGN Mexico, Investigaciones Politicas y Sociales (Galeria 2), Generalidades, caja 0134, expediente 001, clasificacion 310(1.1)``35``",
+   "folio_note": "The official inventory identifies cipher telegrams in a file of 46 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+   "cls": "C",
+   "status": "The official finding aid explicitly identifies cipher telegrams in this file. The original leaves require inspection. No matched published reading was found.",
+   "why": "The official inventory gives an exact archival location and identifies the cipher telegrams within the file.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Exact file and explicit cipher attestation. The manuscripts are needed to assess length, alphabet and key.",
+   "verify": "Take the cipher telegrams identified within this file as one group. Compare headers and serials against any circulation copies and request attached translations, if any.",
+   "source": "Archivo General de la Nacion, Mexico, exact Guia General item MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0134UC001, checked in the preserved official export.",
+   "links": [
+    {
+     "label": "Exact AGN record",
+     "href": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0134UC001"
+    },
+    {
+     "label": "Preserved official AGN inventory",
+     "href": "https://github.com/dbourdeau/cyphersolver/blob/29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3/research/latam_mexico/agn_hits.json"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "repository": "agnmx",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0134UC001 (official text preserved in the linked inventory export)",
+     "extent": "The official inventory identifies cipher telegrams in a file of 46 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+     "cipher": "The official description explicitly identifies cipher telegrams. The count represents one group and the manuscript requires inspection."
+    },
+    "prior_art": {
+     "decode": "Local and indexed DECODE searches by exact reference and the Mexican political investigations series found no reading of this target.",
+     "tomokiyo": "No exact matching item in indexed Cryptiana searches for Mexican telegrams or this archive series.",
+     "lasry": "Indexed Lasry and HistoCrypt searches found no reading tied to this file.",
+     "edition": "The exact topic, locality and file period were checked against indexed publications. No matching plaintext of these cipher telegrams surfaced.",
+     "literature": "Published context was compared with the named case and dates in the official description. A complete reading of the cipher telegrams was not identified."
+    },
+    "key_check": "The file description names no key or reading. Cipher groups and routing details are needed to compare known keys.",
+    "duplicates": "Exact archive ID cross-checked against the active catalogue and leads. Filed subject, route or period distinguish this group from the other selected files. Compare message headers and serials before splitting or merging groups.",
+    "searches": [
+     {
+      "query": "\"Tamaulipas\" \"abril de 1935\" agraristas telegramas Gobernación",
+      "result": "No exact cipher reading surfaced in indexed results."
+     },
+     {
+      "query": "MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0134UC001 310(1.1)``35``",
+      "result": "Cross-checked the official inventory and exact catalogue or lead references."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted"
+  },
+  {
+   "id": 5052,
+   "counted": true,
+   "year": 1936,
+   "date": "February 1936 (file dates)",
+   "title": "Cipher telegrams in the February 1936 Tamaulipas reports on labor and Chinese nationals",
+   "correspondents": "Unknown. Filed by the Mexican Secretariat of the Interior.",
+   "place": "Tamaulipas, Mexico",
+   "language": "Spanish probable based on filing context. Manuscript uninspected.",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "AGN Mexico, Investigaciones Politicas y Sociales (Galeria 2), Generalidades, caja 0134, expediente 002, clasificacion 310(1.1)``36``",
+   "folio_note": "The official inventory identifies cipher telegrams in a file of 71 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+   "cls": "C",
+   "status": "The official finding aid explicitly identifies cipher telegrams in this file. The original leaves require inspection. No matched published reading was found.",
+   "why": "The official inventory gives an exact archival location and identifies the cipher telegrams within the file.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Exact file and explicit cipher attestation. The manuscripts are needed to assess length, alphabet and key.",
+   "verify": "Take the cipher telegrams identified within this file as one group. Compare headers and serials against any circulation copies and request attached translations, if any.",
+   "source": "Archivo General de la Nacion, Mexico, exact Guia General item MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0134UC002, checked in the preserved official export.",
+   "links": [
+    {
+     "label": "Exact AGN record",
+     "href": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0134UC002"
+    },
+    {
+     "label": "Preserved official AGN inventory",
+     "href": "https://github.com/dbourdeau/cyphersolver/blob/29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3/research/latam_mexico/agn_hits.json"
+    },
+    {
+     "label": "Official Tamaulipas periodical index for 1936",
+     "href": "https://po.tamaulipas.gob.mx/wp-content/uploads/2018/10/Sumarios_1936.pdf#page=43"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "repository": "agnmx",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0134UC002 (official text preserved in the linked inventory export)",
+     "extent": "The official inventory identifies cipher telegrams in a file of 71 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+     "cipher": "The official description explicitly identifies cipher telegrams. The count represents one group and the manuscript requires inspection."
+    },
+    "prior_art": {
+     "decode": "Local and indexed DECODE searches by exact reference and the Mexican political investigations series found no reading of this target.",
+     "tomokiyo": "No exact matching item in indexed Cryptiana searches for Mexican telegrams or this archive series.",
+     "lasry": "Indexed Lasry and HistoCrypt searches found no reading tied to this file.",
+     "edition": "The exact topic, locality and file period were checked against indexed publications. No matching plaintext of these cipher telegrams surfaced.",
+     "literature": "The official periodical index supplies dates and state context. It did not identify a reading of the cipher telegrams in the February file."
+    },
+    "key_check": "The file description names no key or reading. Cipher groups and routing details are needed to compare known keys.",
+    "duplicates": "Exact archive ID cross-checked against the active catalogue and leads. Filed subject, route or period distinguish this group from the other selected files. Compare message headers and serials before splitting or merging groups.",
+    "searches": [
+     {
+      "query": "\"Tamaulipas\" \"febrero de 1936\" chinos sindicatos telegramas Gobernación",
+      "result": "No exact cipher reading surfaced in indexed results."
+     },
+     {
+      "query": "MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0134UC002 310(1.1)``36``",
+      "result": "Cross-checked the official inventory and exact catalogue or lead references."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted"
+  },
+  {
+   "id": 5053,
+   "counted": true,
+   "year": 1938,
+   "date": "March 1938 (file dates)",
+   "title": "Cipher telegrams in the March 1938 Tamaulipas reports on labor and narcotics trafficking",
+   "correspondents": "Unknown. Filed by the Mexican Secretariat of the Interior.",
+   "place": "Tamaulipas, Mexico",
+   "language": "Spanish probable based on filing context. Manuscript uninspected.",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "AGN Mexico, Investigaciones Politicas y Sociales (Galeria 2), Generalidades, caja 0134, expediente 004, clasificacion 310(1.1)``38``",
+   "folio_note": "The official inventory identifies cipher telegrams in a file of 64 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+   "cls": "C",
+   "status": "The official finding aid explicitly identifies cipher telegrams in this file. The original leaves require inspection. No matched published reading was found.",
+   "why": "The official inventory gives an exact archival location and identifies the cipher telegrams within the file.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Exact file and explicit cipher attestation. The manuscripts are needed to assess length, alphabet and key.",
+   "verify": "Take the cipher telegrams identified within this file as one group. Compare headers and serials against any circulation copies and request attached translations, if any.",
+   "source": "Archivo General de la Nacion, Mexico, exact Guia General item MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0134UC004, checked in the preserved official export.",
+   "links": [
+    {
+     "label": "Exact AGN record",
+     "href": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0134UC004"
+    },
+    {
+     "label": "Preserved official AGN inventory",
+     "href": "https://github.com/dbourdeau/cyphersolver/blob/29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3/research/latam_mexico/agn_hits.json"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "repository": "agnmx",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0134UC004 (official text preserved in the linked inventory export)",
+     "extent": "The official inventory identifies cipher telegrams in a file of 64 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+     "cipher": "The official description explicitly identifies cipher telegrams. The count represents one group and the manuscript requires inspection."
+    },
+    "prior_art": {
+     "decode": "Local and indexed DECODE searches by exact reference and the Mexican political investigations series found no reading of this target.",
+     "tomokiyo": "No exact matching item in indexed Cryptiana searches for Mexican telegrams or this archive series.",
+     "lasry": "Indexed Lasry and HistoCrypt searches found no reading tied to this file.",
+     "edition": "The exact topic, locality and file period were checked against indexed publications. No matching plaintext of these cipher telegrams surfaced.",
+     "literature": "Published context was compared with the named case and dates in the official description. A complete reading of the cipher telegrams was not identified."
+    },
+    "key_check": "The file description names no key or reading. Cipher groups and routing details are needed to compare known keys.",
+    "duplicates": "Exact archive ID cross-checked against the active catalogue and leads. Filed subject, route or period distinguish this group from the other selected files. Compare message headers and serials before splitting or merging groups.",
+    "searches": [
+     {
+      "query": "\"Tamaulipas\" \"marzo de 1938\" estupefacientes sindicatos telegramas",
+      "result": "No exact cipher reading surfaced in indexed results."
+     },
+     {
+      "query": "MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0134UC004 310(1.1)``38``",
+      "result": "Cross-checked the official inventory and exact catalogue or lead references."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted"
+  },
+  {
+   "id": 5054,
+   "counted": true,
+   "year": 1938,
+   "date": "April 1938 (file dates)",
+   "title": "Cipher telegrams in the April 1938 Sinaloa reports on labor and elections",
+   "correspondents": "Unknown. Filed by the Mexican Secretariat of the Interior.",
+   "place": "Sinaloa, Mexico",
+   "language": "Spanish probable based on filing context. Manuscript uninspected.",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "AGN Mexico, Investigaciones Politicas y Sociales (Galeria 2), Generalidades, caja 0134, expediente 013, clasificacion 310(3.1)``38``",
+   "folio_note": "The official inventory identifies cipher telegrams in a file of 80 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+   "cls": "C",
+   "status": "The official finding aid explicitly identifies cipher telegrams in this file. The original leaves require inspection. No matched published reading was found.",
+   "why": "The official inventory gives an exact archival location and identifies the cipher telegrams within the file.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Exact file and explicit cipher attestation. The manuscripts are needed to assess length, alphabet and key.",
+   "verify": "Take the cipher telegrams identified within this file as one group. Compare headers and serials against any circulation copies and request attached translations, if any.",
+   "source": "Archivo General de la Nacion, Mexico, exact Guia General item MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0134UC013, checked in the preserved official export.",
+   "links": [
+    {
+     "label": "Exact AGN record",
+     "href": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0134UC013"
+    },
+    {
+     "label": "Preserved official AGN inventory",
+     "href": "https://github.com/dbourdeau/cyphersolver/blob/29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3/research/latam_mexico/agn_hits.json"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "repository": "agnmx",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0134UC013 (official text preserved in the linked inventory export)",
+     "extent": "The official inventory identifies cipher telegrams in a file of 80 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+     "cipher": "The official description explicitly identifies cipher telegrams. The count represents one group and the manuscript requires inspection."
+    },
+    "prior_art": {
+     "decode": "Local and indexed DECODE searches by exact reference and the Mexican political investigations series found no reading of this target.",
+     "tomokiyo": "No exact matching item in indexed Cryptiana searches for Mexican telegrams or this archive series.",
+     "lasry": "Indexed Lasry and HistoCrypt searches found no reading tied to this file.",
+     "edition": "The exact topic, locality and file period were checked against indexed publications. No matching plaintext of these cipher telegrams surfaced.",
+     "literature": "Published context was compared with the named case and dates in the official description. A complete reading of the cipher telegrams was not identified."
+    },
+    "key_check": "The file description names no key or reading. Cipher groups and routing details are needed to compare known keys.",
+    "duplicates": "Exact archive ID cross-checked against the active catalogue and leads. Filed subject, route or period distinguish this group from the other selected files. Compare message headers and serials before splitting or merging groups.",
+    "searches": [
+     {
+      "query": "\"Sinaloa\" \"abril de 1938\" sindicatos elecciones telegrama Gobernación",
+      "result": "No exact cipher reading surfaced in indexed results."
+     },
+     {
+      "query": "MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0134UC013 310(3.1)``38``",
+      "result": "Cross-checked the official inventory and exact catalogue or lead references."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted"
+  },
+  {
+   "id": 5055,
+   "counted": true,
+   "year": 1935,
+   "date": "June 1935 (file dates)",
+   "title": "Cipher telegrams in the June 1935 Jalisco election reports",
+   "correspondents": "Unknown. Filed by the Mexican Secretariat of the Interior.",
+   "place": "Jalisco, Mexico",
+   "language": "Spanish probable based on filing context. Manuscript uninspected.",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "AGN Mexico, Investigaciones Politicas y Sociales (Galeria 2), Generalidades, caja 0134, expediente 016, clasificacion 310(3.2)``35``",
+   "folio_note": "The official inventory identifies cipher telegrams in a file of 24 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+   "cls": "C",
+   "status": "The official finding aid explicitly identifies cipher telegrams in this file. The original leaves require inspection. No matched published reading was found.",
+   "why": "The official inventory gives an exact archival location and identifies the cipher telegrams within the file.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Exact file and explicit cipher attestation. The manuscripts are needed to assess length, alphabet and key.",
+   "verify": "Take the cipher telegrams identified within this file as one group. Compare headers and serials against any circulation copies and request attached translations, if any.",
+   "source": "Archivo General de la Nacion, Mexico, exact Guia General item MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0134UC016, checked in the preserved official export.",
+   "links": [
+    {
+     "label": "Exact AGN record",
+     "href": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0134UC016"
+    },
+    {
+     "label": "Preserved official AGN inventory",
+     "href": "https://github.com/dbourdeau/cyphersolver/blob/29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3/research/latam_mexico/agn_hits.json"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "repository": "agnmx",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0134UC016 (official text preserved in the linked inventory export)",
+     "extent": "The official inventory identifies cipher telegrams in a file of 24 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+     "cipher": "The official description explicitly identifies cipher telegrams. The count represents one group and the manuscript requires inspection."
+    },
+    "prior_art": {
+     "decode": "Local and indexed DECODE searches by exact reference and the Mexican political investigations series found no reading of this target.",
+     "tomokiyo": "No exact matching item in indexed Cryptiana searches for Mexican telegrams or this archive series.",
+     "lasry": "Indexed Lasry and HistoCrypt searches found no reading tied to this file.",
+     "edition": "The exact topic, locality and file period were checked against indexed publications. No matching plaintext of these cipher telegrams surfaced.",
+     "literature": "Published context was compared with the named case and dates in the official description. A complete reading of the cipher telegrams was not identified."
+    },
+    "key_check": "The file description names no key or reading. Cipher groups and routing details are needed to compare known keys.",
+    "duplicates": "Exact archive ID cross-checked against the active catalogue and leads. Filed subject, route or period distinguish this group from the other selected files. Compare message headers and serials before splitting or merging groups.",
+    "searches": [
+     {
+      "query": "\"Jalisco\" \"junio de 1935\" elecciones telegramas Gobernación",
+      "result": "No exact cipher reading surfaced in indexed results."
+     },
+     {
+      "query": "MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0134UC016 310(3.2)``35``",
+      "result": "Cross-checked the official inventory and exact catalogue or lead references."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted"
+  },
+  {
+   "id": 5056,
+   "counted": true,
+   "year": 1935,
+   "date": "March 1935 (file dates)",
+   "title": "Cipher telegrams in the March 1935 Guanajuato election reports",
+   "correspondents": "Unknown. Filed by the Mexican Secretariat of the Interior.",
+   "place": "Guanajuato, Mexico",
+   "language": "Spanish probable based on filing context. Manuscript uninspected.",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "AGN Mexico, Investigaciones Politicas y Sociales (Galeria 2), Generalidades, caja 0134, expediente 023, clasificacion 310(4.4)``35``",
+   "folio_note": "The official inventory identifies cipher telegrams in a file of 60 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+   "cls": "C",
+   "status": "The official finding aid explicitly identifies cipher telegrams in this file. The original leaves require inspection. No matched published reading was found.",
+   "why": "The official inventory gives an exact archival location and identifies the cipher telegrams within the file.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Exact file and explicit cipher attestation. The manuscripts are needed to assess length, alphabet and key.",
+   "verify": "Take the cipher telegrams identified within this file as one group. Compare headers and serials against any circulation copies and request attached translations, if any.",
+   "source": "Archivo General de la Nacion, Mexico, exact Guia General item MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0134UC023, checked in the preserved official export.",
+   "links": [
+    {
+     "label": "Exact AGN record",
+     "href": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0134UC023"
+    },
+    {
+     "label": "Preserved official AGN inventory",
+     "href": "https://github.com/dbourdeau/cyphersolver/blob/29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3/research/latam_mexico/agn_hits.json"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "repository": "agnmx",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0134UC023 (official text preserved in the linked inventory export)",
+     "extent": "The official inventory identifies cipher telegrams in a file of 60 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+     "cipher": "The official description explicitly identifies cipher telegrams. The count represents one group and the manuscript requires inspection."
+    },
+    "prior_art": {
+     "decode": "Local and indexed DECODE searches by exact reference and the Mexican political investigations series found no reading of this target.",
+     "tomokiyo": "No exact matching item in indexed Cryptiana searches for Mexican telegrams or this archive series.",
+     "lasry": "Indexed Lasry and HistoCrypt searches found no reading tied to this file.",
+     "edition": "The exact topic, locality and file period were checked against indexed publications. No matching plaintext of these cipher telegrams surfaced.",
+     "literature": "Published context was compared with the named case and dates in the official description. A complete reading of the cipher telegrams was not identified."
+    },
+    "key_check": "The file description names no key or reading. Cipher groups and routing details are needed to compare known keys.",
+    "duplicates": "Exact archive ID cross-checked against the active catalogue and leads. Filed subject, route or period distinguish this group from the other selected files. Compare message headers and serials before splitting or merging groups.",
+    "searches": [
+     {
+      "query": "\"Guanajuato\" \"marzo de 1935\" elecciones telegramas Gobernación",
+      "result": "No exact cipher reading surfaced in indexed results."
+     },
+     {
+      "query": "MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0134UC023 310(4.4)``35``",
+      "result": "Cross-checked the official inventory and exact catalogue or lead references."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted"
+  },
+  {
+   "id": 5057,
+   "counted": true,
+   "year": 1933,
+   "date": "July 1933 to August 1933 (file dates)",
+   "title": "Cipher telegrams in the 1933 Nayarit election reports on Parra, Ruvalcaba and Baca Calderón",
+   "correspondents": "Unknown. Filed by the Mexican Secretariat of the Interior.",
+   "place": "Nayarit, Mexico",
+   "language": "Spanish probable based on filing context. Manuscript uninspected.",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "AGN Mexico, Investigaciones Politicas y Sociales (Galeria 2), Generalidades, caja 0135, expediente 007, clasificacion 310(5.2)``33``",
+   "folio_note": "The official inventory identifies cipher telegrams in a file of 102 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+   "cls": "C",
+   "status": "The official finding aid explicitly identifies cipher telegrams in this file. The original leaves require inspection. No matched published reading was found.",
+   "why": "The official inventory gives an exact archival location and identifies the cipher telegrams within the file.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Exact file and explicit cipher attestation. The manuscripts are needed to assess length, alphabet and key.",
+   "verify": "Take the cipher telegrams identified within this file as one group. Compare headers and serials against any circulation copies and request attached translations, if any.",
+   "source": "Archivo General de la Nacion, Mexico, exact Guia General item MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0135UC007, checked in the preserved official export.",
+   "links": [
+    {
+     "label": "Exact AGN record",
+     "href": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0135UC007"
+    },
+    {
+     "label": "Preserved official AGN inventory",
+     "href": "https://github.com/dbourdeau/cyphersolver/blob/29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3/research/latam_mexico/agn_hits.json"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "repository": "agnmx",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0135UC007 (official text preserved in the linked inventory export)",
+     "extent": "The official inventory identifies cipher telegrams in a file of 102 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+     "cipher": "The official description explicitly identifies cipher telegrams. The count represents one group and the manuscript requires inspection."
+    },
+    "prior_art": {
+     "decode": "Local and indexed DECODE searches by exact reference and the Mexican political investigations series found no reading of this target.",
+     "tomokiyo": "No exact matching item in indexed Cryptiana searches for Mexican telegrams or this archive series.",
+     "lasry": "Indexed Lasry and HistoCrypt searches found no reading tied to this file.",
+     "edition": "The exact topic, locality and file period were checked against indexed publications. No matching plaintext of these cipher telegrams surfaced.",
+     "literature": "Published context was compared with the named case and dates in the official description. A complete reading of the cipher telegrams was not identified."
+    },
+    "key_check": "The file description names no key or reading. Cipher groups and routing details are needed to compare known keys.",
+    "duplicates": "Exact archive ID cross-checked against the active catalogue and leads. Filed subject, route or period distinguish this group from the other selected files. Compare message headers and serials before splitting or merging groups.",
+    "searches": [
+     {
+      "query": "\"Francisco Parra\" \"José Ruvalcaba\" \"Esteban Baca Calderón\" 1933 Nayarit telegrama",
+      "result": "No exact cipher reading surfaced in indexed results."
+     },
+     {
+      "query": "MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0135UC007 310(5.2)``33``",
+      "result": "Cross-checked the official inventory and exact catalogue or lead references."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted"
+  },
+  {
+   "id": 5058,
+   "counted": true,
+   "year": 1937,
+   "date": "December 1937 (file dates)",
+   "title": "Cipher telegrams in the December 1937 Nayarit labor and election reports",
+   "correspondents": "Unknown. Filed by the Mexican Secretariat of the Interior.",
+   "place": "Nayarit, Mexico",
+   "language": "Spanish probable based on filing context. Manuscript uninspected.",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "AGN Mexico, Investigaciones Politicas y Sociales (Galeria 2), Generalidades, caja 0135, expediente 010, clasificacion 310(5.2)``37``",
+   "folio_note": "The official inventory identifies cipher telegrams in a file of 23 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+   "cls": "C",
+   "status": "The official finding aid explicitly identifies cipher telegrams in this file. The original leaves require inspection. No matched published reading was found.",
+   "why": "The official inventory gives an exact archival location and identifies the cipher telegrams within the file.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Exact file and explicit cipher attestation. The manuscripts are needed to assess length, alphabet and key.",
+   "verify": "Take the cipher telegrams identified within this file as one group. Compare headers and serials against any circulation copies and request attached translations, if any.",
+   "source": "Archivo General de la Nacion, Mexico, exact Guia General item MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0135UC010, checked in the preserved official export.",
+   "links": [
+    {
+     "label": "Exact AGN record",
+     "href": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0135UC010"
+    },
+    {
+     "label": "Preserved official AGN inventory",
+     "href": "https://github.com/dbourdeau/cyphersolver/blob/29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3/research/latam_mexico/agn_hits.json"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "repository": "agnmx",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0135UC010 (official text preserved in the linked inventory export)",
+     "extent": "The official inventory identifies cipher telegrams in a file of 23 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+     "cipher": "The official description explicitly identifies cipher telegrams. The count represents one group and the manuscript requires inspection."
+    },
+    "prior_art": {
+     "decode": "Local and indexed DECODE searches by exact reference and the Mexican political investigations series found no reading of this target.",
+     "tomokiyo": "No exact matching item in indexed Cryptiana searches for Mexican telegrams or this archive series.",
+     "lasry": "Indexed Lasry and HistoCrypt searches found no reading tied to this file.",
+     "edition": "The exact topic, locality and file period were checked against indexed publications. No matching plaintext of these cipher telegrams surfaced.",
+     "literature": "Published context was compared with the named case and dates in the official description. A complete reading of the cipher telegrams was not identified."
+    },
+    "key_check": "The file description names no key or reading. Cipher groups and routing details are needed to compare known keys.",
+    "duplicates": "Exact archive ID cross-checked against the active catalogue and leads. Filed subject, route or period distinguish this group from the other selected files. Compare message headers and serials before splitting or merging groups.",
+    "searches": [
+     {
+      "query": "\"Nayarit\" \"diciembre de 1937\" sindicatos elecciones PRM telegrama",
+      "result": "No exact cipher reading surfaced in indexed results."
+     },
+     {
+      "query": "MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0135UC010 310(5.2)``37``",
+      "result": "Cross-checked the official inventory and exact catalogue or lead references."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted"
+  },
+  {
+   "id": 5059,
+   "counted": true,
+   "year": 1935,
+   "date": "May 1935 to August 1935 (file dates)",
+   "title": "Cipher telegrams in the 1935 Veracruz agrarian organizations inquiry",
+   "correspondents": "Unknown. Filed by the Mexican Secretariat of the Interior.",
+   "place": "Veracruz, Mexico",
+   "language": "Spanish probable based on filing context. Manuscript uninspected.",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "AGN Mexico, Investigaciones Politicas y Sociales (Galeria 2), Generalidades, caja 0135, expediente 018, clasificacion 310(6.1)35",
+   "folio_note": "The official inventory identifies cipher telegrams in a file of 37 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+   "cls": "C",
+   "status": "The official finding aid explicitly identifies cipher telegrams in this file. The original leaves require inspection. No matched published reading was found.",
+   "why": "The official inventory gives an exact archival location and identifies the cipher telegrams within the file.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Exact file and explicit cipher attestation. The manuscripts are needed to assess length, alphabet and key.",
+   "verify": "Take the cipher telegrams identified within this file as one group. Compare headers and serials against any circulation copies and request attached translations, if any.",
+   "source": "Archivo General de la Nacion, Mexico, exact Guia General item MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0135UC018, checked in the preserved official export.",
+   "links": [
+    {
+     "label": "Exact AGN record",
+     "href": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0135UC018"
+    },
+    {
+     "label": "Preserved official AGN inventory",
+     "href": "https://github.com/dbourdeau/cyphersolver/blob/29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3/research/latam_mexico/agn_hits.json"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "repository": "agnmx",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0135UC018 (official text preserved in the linked inventory export)",
+     "extent": "The official inventory identifies cipher telegrams in a file of 37 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+     "cipher": "The official description explicitly identifies cipher telegrams. The count represents one group and the manuscript requires inspection."
+    },
+    "prior_art": {
+     "decode": "Local and indexed DECODE searches by exact reference and the Mexican political investigations series found no reading of this target.",
+     "tomokiyo": "No exact matching item in indexed Cryptiana searches for Mexican telegrams or this archive series.",
+     "lasry": "Indexed Lasry and HistoCrypt searches found no reading tied to this file.",
+     "edition": "The exact topic, locality and file period were checked against indexed publications. No matching plaintext of these cipher telegrams surfaced.",
+     "literature": "Published context was compared with the named case and dates in the official description. A complete reading of the cipher telegrams was not identified."
+    },
+    "key_check": "The file description names no key or reading. Cipher groups and routing details are needed to compare known keys.",
+    "duplicates": "Exact archive ID cross-checked against the active catalogue and leads. Filed subject, route or period distinguish this group from the other selected files. Compare message headers and serials before splitting or merging groups.",
+    "searches": [
+     {
+      "query": "\"Veracruz\" \"agosto de 1935\" agraristas telegrama Gobernación",
+      "result": "No exact cipher reading surfaced in indexed results."
+     },
+     {
+      "query": "MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0135UC018 310(6.1)35",
+      "result": "Cross-checked the official inventory and exact catalogue or lead references."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted"
+  },
+  {
+   "id": 5060,
+   "counted": true,
+   "year": 1936,
+   "date": "September 1936 (file dates)",
+   "title": "Cipher telegrams in the September 1936 Veracruz labor dispute reports",
+   "correspondents": "Unknown. Filed by the Mexican Secretariat of the Interior.",
+   "place": "Veracruz, Mexico",
+   "language": "Spanish probable based on filing context. Manuscript uninspected.",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "AGN Mexico, Investigaciones Politicas y Sociales (Galeria 2), Generalidades, caja 0135, expediente 019, clasificacion 310(6.1)36",
+   "folio_note": "The official inventory identifies cipher telegrams in a file of 35 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+   "cls": "C",
+   "status": "The official finding aid explicitly identifies cipher telegrams in this file. The original leaves require inspection. No matched published reading was found.",
+   "why": "The official inventory gives an exact archival location and identifies the cipher telegrams within the file.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Exact file and explicit cipher attestation. The manuscripts are needed to assess length, alphabet and key.",
+   "verify": "Take the cipher telegrams identified within this file as one group. Compare headers and serials against any circulation copies and request attached translations, if any.",
+   "source": "Archivo General de la Nacion, Mexico, exact Guia General item MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0135UC019, checked in the preserved official export.",
+   "links": [
+    {
+     "label": "Exact AGN record",
+     "href": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0135UC019"
+    },
+    {
+     "label": "Preserved official AGN inventory",
+     "href": "https://github.com/dbourdeau/cyphersolver/blob/29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3/research/latam_mexico/agn_hits.json"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "repository": "agnmx",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0135UC019 (official text preserved in the linked inventory export)",
+     "extent": "The official inventory identifies cipher telegrams in a file of 35 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+     "cipher": "The official description explicitly identifies cipher telegrams. The count represents one group and the manuscript requires inspection."
+    },
+    "prior_art": {
+     "decode": "Local and indexed DECODE searches by exact reference and the Mexican political investigations series found no reading of this target.",
+     "tomokiyo": "No exact matching item in indexed Cryptiana searches for Mexican telegrams or this archive series.",
+     "lasry": "Indexed Lasry and HistoCrypt searches found no reading tied to this file.",
+     "edition": "The exact topic, locality and file period were checked against indexed publications. No matching plaintext of these cipher telegrams surfaced.",
+     "literature": "Published context was compared with the named case and dates in the official description. A complete reading of the cipher telegrams was not identified."
+    },
+    "key_check": "The file description names no key or reading. Cipher groups and routing details are needed to compare known keys.",
+    "duplicates": "Exact archive ID cross-checked against the active catalogue and leads. Filed subject, route or period distinguish this group from the other selected files. Compare message headers and serials before splitting or merging groups.",
+    "searches": [
+     {
+      "query": "\"Veracruz\" \"septiembre de 1936\" conflictos obreros sindicato telegrama",
+      "result": "No exact cipher reading surfaced in indexed results."
+     },
+     {
+      "query": "MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0135UC019 310(6.1)36",
+      "result": "Cross-checked the official inventory and exact catalogue or lead references."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted"
+  },
+  {
+   "id": 5061,
+   "counted": true,
+   "year": 1936,
+   "date": "January 1936 (file dates)",
+   "title": "Cipher telegrams in the January 1936 Tabasco election reports",
+   "correspondents": "Unknown. Filed by the Mexican Secretariat of the Interior.",
+   "place": "Tabasco, Mexico",
+   "language": "Spanish probable based on filing context. Manuscript uninspected.",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "AGN Mexico, Investigaciones Politicas y Sociales (Galeria 2), Generalidades, caja 0136, expediente 004, clasificacion 310(6.2)36",
+   "folio_note": "The official inventory identifies cipher telegrams in a file of 48 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+   "cls": "C",
+   "status": "The official finding aid explicitly identifies cipher telegrams in this file. The original leaves require inspection. No matched published reading was found.",
+   "why": "The official inventory gives an exact archival location and identifies the cipher telegrams within the file.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Exact file and explicit cipher attestation. The manuscripts are needed to assess length, alphabet and key.",
+   "verify": "Take the cipher telegrams identified within this file as one group. Compare headers and serials against any circulation copies and request attached translations, if any.",
+   "source": "Archivo General de la Nacion, Mexico, exact Guia General item MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0136UC004, checked in the preserved official export.",
+   "links": [
+    {
+     "label": "Exact AGN record",
+     "href": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0136UC004"
+    },
+    {
+     "label": "Preserved official AGN inventory",
+     "href": "https://github.com/dbourdeau/cyphersolver/blob/29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3/research/latam_mexico/agn_hits.json"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "repository": "agnmx",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0136UC004 (official text preserved in the linked inventory export)",
+     "extent": "The official inventory identifies cipher telegrams in a file of 48 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+     "cipher": "The official description explicitly identifies cipher telegrams. The count represents one group and the manuscript requires inspection."
+    },
+    "prior_art": {
+     "decode": "Local and indexed DECODE searches by exact reference and the Mexican political investigations series found no reading of this target.",
+     "tomokiyo": "No exact matching item in indexed Cryptiana searches for Mexican telegrams or this archive series.",
+     "lasry": "Indexed Lasry and HistoCrypt searches found no reading tied to this file.",
+     "edition": "The exact topic, locality and file period were checked against indexed publications. No matching plaintext of these cipher telegrams surfaced.",
+     "literature": "Published context was compared with the named case and dates in the official description. A complete reading of the cipher telegrams was not identified."
+    },
+    "key_check": "The file description names no key or reading. Cipher groups and routing details are needed to compare known keys.",
+    "duplicates": "Exact archive ID cross-checked against the active catalogue and leads. Filed subject, route or period distinguish this group from the other selected files. Compare message headers and serials before splitting or merging groups.",
+    "searches": [
+     {
+      "query": "\"Tabasco\" \"enero de 1936\" elecciones partidos telegrama",
+      "result": "No exact cipher reading surfaced in indexed results."
+     },
+     {
+      "query": "MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0136UC004 310(6.2)36",
+      "result": "Cross-checked the official inventory and exact catalogue or lead references."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted"
+  },
+  {
+   "id": 5062,
+   "counted": true,
+   "year": 1934,
+   "date": "May 1934 to June 1934 (file dates)",
+   "title": "Cipher telegrams in the 1934 Guerrero teachers’ and workers’ association reports",
+   "correspondents": "Unknown. Filed by the Mexican Secretariat of the Interior.",
+   "place": "Guerrero, Mexico",
+   "language": "Spanish probable based on filing context. Manuscript uninspected.",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "AGN Mexico, Investigaciones Politicas y Sociales (Galeria 2), Generalidades, caja 0136, expediente 018, clasificacion 310(7.1)34",
+   "folio_note": "The official inventory identifies cipher telegrams in a file of 54 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+   "cls": "C",
+   "status": "The official finding aid explicitly identifies cipher telegrams in this file. The original leaves require inspection. No matched published reading was found.",
+   "why": "The official inventory gives an exact archival location and identifies the cipher telegrams within the file.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Exact file and explicit cipher attestation. The manuscripts are needed to assess length, alphabet and key.",
+   "verify": "Take the cipher telegrams identified within this file as one group. Compare headers and serials against any circulation copies and request attached translations, if any.",
+   "source": "Archivo General de la Nacion, Mexico, exact Guia General item MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0136UC018, checked in the preserved official export.",
+   "links": [
+    {
+     "label": "Exact AGN record",
+     "href": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0136UC018"
+    },
+    {
+     "label": "Preserved official AGN inventory",
+     "href": "https://github.com/dbourdeau/cyphersolver/blob/29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3/research/latam_mexico/agn_hits.json"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "repository": "agnmx",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://guiageneral.agn.gob.mx/ajax/contenido.php?idref=MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0136UC018 (official text preserved in the linked inventory export)",
+     "extent": "The official inventory identifies cipher telegrams in a file of 54 folios. Exact number, dates and endpoints of the telegrams require the manuscript.",
+     "cipher": "The official description explicitly identifies cipher telegrams. The count represents one group and the manuscript requires inspection."
+    },
+    "prior_art": {
+     "decode": "Local and indexed DECODE searches by exact reference and the Mexican political investigations series found no reading of this target.",
+     "tomokiyo": "No exact matching item in indexed Cryptiana searches for Mexican telegrams or this archive series.",
+     "lasry": "Indexed Lasry and HistoCrypt searches found no reading tied to this file.",
+     "edition": "The exact topic, locality and file period were checked against indexed publications. No matching plaintext of these cipher telegrams surfaced.",
+     "literature": "Published context was compared with the named case and dates in the official description. A complete reading of the cipher telegrams was not identified."
+    },
+    "key_check": "The file description names no key or reading. Cipher groups and routing details are needed to compare known keys.",
+    "duplicates": "Exact archive ID cross-checked against the active catalogue and leads. Filed subject, route or period distinguish this group from the other selected files. Compare message headers and serials before splitting or merging groups.",
+    "searches": [
+     {
+      "query": "\"Costa Grande\" Guerrero \"1934\" magisterio CROM telegramas",
+      "result": "No exact cipher reading surfaced in indexed results."
+     },
+     {
+      "query": "MX09017AGNCL02SB03FO030GOBSC08IPSSEIEUI0136UC018 310(7.1)34",
+      "result": "Cross-checked the official inventory and exact catalogue or lead references."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted"
+  },
+  {
+   "id": 5063,
+   "counted": true,
+   "year": 1923,
+   "date": "1923–1926",
+   "title": "Ignas Šeinius's Stockholm legation state telegrams, partly in cipher",
+   "correspondents": "Lithuanian legation in Stockholm, Ignas Šeinius and diplomatic correspondents",
+   "place": "Stockholm",
+   "language": "Original message language awaiting document inspection.",
+   "region": "Other",
+   "period": "1901-1950",
+   "shelfmark": "Ignas Šeinius papers, former Swedish reference SE/RA/720985/~/15. Likely current Lithuanian Central State Archives fonds 675, inventory 1, files 28-29.",
+   "folio_note": "One volume described as “Statstelegram från legationstiden i Stockholm, delvis chiffer, 1923–1926”. Riksarkivet records its transfer to Lithuania.",
+   "cls": "C",
+   "status": "The official archival finding aid records cipher material. The original message forms, any ciphertext and individual decipherments await collation.",
+   "why": "The finding aid identifies a bounded group of historical cipher material and gives an exact archive reference.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Exact archival metadata and period are available. Original message forms and any contemporary readings await inspection.",
+   "verify": "Request the state telegrams in Lithuania using the Swedish transfer reference and likely receiving files 28-29. Match exact dated telegrams and keep the original 1923-1926 cipher-bearing subset as one group.",
+   "source": "Swedish cross-reference SE/RA/720985/~/15. Physical holding LCVA, Ignas Šeinius papers, f. 675. Confirm exact Lithuanian case mapping.",
+   "links": [
+    {
+     "label": "Exact archival finding-aid record",
+     "href": "https://data.riksarkivet.se/archive/Itkcy6wG4IPEZudNOoQtE3"
+    },
+    {
+     "label": "Official EAD finding aid for the volume",
+     "href": "https://oai-pmh.riksarkivet.se/OAI?verb=GetRecord&identifier=SE%2FRA%2F720985%2F~%2F15&metadataPrefix=oai_ra_ead"
+    },
+    {
+     "label": "Lithuanian receiving archive inventory",
+     "href": "https://diaspora.archyvai.lt/en/fonds/18/p108/doc294"
+    },
+    {
+     "label": "LCVA exhibition, diplomatic years",
+     "href": "https://virtualios-parodos.archyvai.lt/lt/virtualios-parodos-itraukios-istorijos/34/is-diplomatijos-istorijos.-ignas-seinius-lcva/exh-127/diplomatineje-tarnyboje-19191927-m./case-667"
+    },
+    {
+     "label": "Official Lithuanian receiving inventory, fonds 675 / 1 / 28-29",
+     "href": "https://diaspora.archyvai.lt/fondai/11/p108/doc294"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "access_note": "The public finding aid is available. No document image access was established.",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "not online",
+     "where": "https://data.riksarkivet.se/archive/Itkcy6wG4IPEZudNOoQtE3",
+     "extent": "One volume described as “Statstelegram från legationstiden i Stockholm, delvis chiffer, 1923–1926”. Riksarkivet records its transfer to Lithuania.",
+     "cipher": "One volume described as “Statstelegram från legationstiden i Stockholm, delvis chiffer, 1923–1926”. Riksarkivet records its transfer to Lithuania."
+    },
+    "prior_art": {
+     "decode": "Indexed shelfmark and historical cipher searches supplied no identifiable exact match.",
+     "tomokiyo": "Exact archive references and related diplomatic cipher searches supplied no identifiable exact reading.",
+     "lasry": "No identifiable exact case surfaced in indexed historical-cryptography searches.",
+     "edition": "The Swedish archive expressly identifies partly ciphered state telegrams from 1923-1926. The official Lithuanian receiving inventory labels files 28 and 29 as this legation's outgoing and incoming telegrams for 1923-1927. Their cipher subset still needs confirmation against the Swedish transfer description.",
+     "literature": "LCVA indexes multiple folders of Šeinius’s telegrams. Treat the Swedish finding aid and transferred Lithuanian records as one lead and establish the case mapping before claiming distinct telegrams."
+    },
+    "key_check": "The finding aid confirms message material and identifies no specific key. Compare contemporaneous codebooks, plaintext and counterparty records.",
+    "duplicates": "The two archives describe the same transferred collection. Count only the 1923-1926 state telegram subset explicitly described as partly in cipher, as one group. Compare an exact serial to the Lithuanian files before splitting by direction.",
+    "searches": [
+     {
+      "query": "Swedish cross-reference SE/RA/720985/~/15. Physical holding LCVA, Ignas Šeinius papers, f. 675. Confirm exact Lithuanian case mapping. Ignas Šeinius's Stockholm legation state telegrams, partly in cipher",
+      "result": "LCVA indexes multiple folders of Šeinius’s telegrams. Treat the Swedish finding aid and transferred Lithuanian records as one lead and establish the case mapping before claiming distinct telegrams."
      }
     ]
    },

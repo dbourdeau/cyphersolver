@@ -1,6 +1,6 @@
 # Second 500-cipher sweep
 
-The baseline is the published catalogue at commit 29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3 with 2,894 entries. This sweep has promoted 234 distinct open targets, with 266 remaining. Thirteen have visible online ciphertext and 221 are identified in archive finding aids and require scans. Exact IDs and witness evidence are recorded in the corresponding sweep folders and in the intake register.
+The baseline is the published catalogue at commit 29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3 with 2,894 entries. This sweep has promoted 266 distinct open targets, with 234 remaining. Thirteen have visible online ciphertext and 253 are identified in archive finding aids and require scans. Exact IDs and witness evidence are recorded in the corresponding sweep folders and in the intake register.
 
 - #4798-4803 cover four separately dated Alice Kenyon items, a royal French letter, and an original coded Tanganyika telegram. [Discovery evidence](../sweep_2026-12-08_next500_discovery/README.md)
 - #4804-4815 are twelve individually identified Mexican cipher telegrams. Existing #1459 was limited to its already cited exact file, 0209/009. The edit does not add a target. [AGN evidence](../sweep_2026-12-08_next500_agn_dgips/README.md)
@@ -93,3 +93,10 @@ Added late June 1947 radiogram no. 48 (#5020), scoped to the seven cipher groups
 Promoted eleven Danish and Swedish archive targets (#5021-5031). They include the Greenland delegation in New York, a Finnish relay pair, diplomatic and military attaché traffic, a New York-to-Riksbank group and photocopies of cipher letters seized by Swedish censors. The Greenland series contains associated decryption guidance whose applicability is untested. All eleven require scans. The audit verified the 234-entry count and all 234 rendered solve pages.
 
 [Nordic official archive references](../sweep_2026-12-08_next500_nordic_official/README.md)
+
+
+## Checkpoint 266
+
+Added 31 Mexican cipher telegram targets (#5032-5062) and one independently attested group of partly ciphered state telegrams from Ignas Seinius's Stockholm posting (#5063). Swedish records document transfer of the latter to Lithuania and the receiving inventory gives likely exact locations. The official Swedish EAD flags confidentiality for the Paris volume and London Maritime Committee pair already counted at the previous checkpoint. Those entries now link directly to their access notes. The audit verified all 266 new entries and their solve-page titles and canonical links.
+
+[Mexican archival evidence](../sweep_2026-12-08_next500_agn_dgips8/README.md) and [Seinius transfer evidence](../sweep_2026-12-08_next500_seinius/README.md)
