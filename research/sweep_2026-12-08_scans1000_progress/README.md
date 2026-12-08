@@ -115,3 +115,9 @@ The distinct 4 July dispatch (#5519) brings the third batch to 16 and the larger
 - #5529–5537 are nine visually verified 1888 Figaro notices in the MIG/BMA and AVRIL series. Three additional items were held because their visible text could be ordinary abbreviations or initials. All 134 goal entries passed render checks, and the third publication batch now contains 34.
 
 - #5538–5603 complete the third publication batch with 66 more exact Figaro facsimiles from 1880 and 1888. The catalogue validator passed, and all 200 entries in the larger sweep rendered.
+
+- #5604–5666 open the next batch with 42 Figaro facsimiles from 1875–1877, 19 Mexican telegrams from May 1916, and two signed Swedish dispatches from 1677–1678. The independently verified copies of Sperling’s June dispatch are counted once. All 263 goal entries rendered and the catalogue validator reported zero problems.
+
+- #5667–5703 complete the fourth publication batch with 37 scan-backed Figaro notices. All 300 goal entries passed solve-page verification.
+
+- Publication adjustment before merge: held Bérami (#5697) after a credible cross-year partial reading. Promoted the separately vetted Sperling dispatch of 22 June 1678 (#5704) to keep the batch at exactly 100.
