@@ -4235,10 +4235,10 @@
    "id": 358,
    "year": 1604,
    "date": "1604 (Valladolid episode; Dudout 2026 and Cryptiana; formerly given as c. 1599)",
-   "title": "Fragments in Girolamo Sirtori's cipher broken by Luis Valle de la Cerda (BNE Mss/994)",
+   "title": "Two letters in Girolamo Sirtori's cipher, Valladolid 1604 (BNE Mss/994)",
    "correspondents": "unknown writer using Girolamo Sirtori's cipher; handed to Luis Valle de la Cerda by a secretary of the Council of State",
    "place": "unknown",
-   "language": "Latin? (Caballero 2012, tentative)",
+   "language": "Spanish or Italian (Dudout 2026); Caballero's tentative Latin (2012) not accepted",
    "region": "Spain",
    "period": "1598-1610",
    "shelfmark": "Madrid, Biblioteca Nacional, Mss/994, ff. 83-90 (ciphertext ff. 85-87); BDH bdh0000174344",
@@ -4269,7 +4269,7 @@
     }
    ],
    "cryptoole": "ITXXXX-1",
-   "known": "Broken at the time by Luis Valle de la Cerda (his solution not extant). Transcription by Sara Gómez Hernández; Eloy Caballero's tentative partial Latin reading (2012, Cipher Mysteries) is unverified and not accepted here.",
+   "known": "Valle de la Cerda said he already had the same cipher; he does not say he broke these letters (Dudout, 27 Oct 2026), and no contemporary solution is extant. Transcription by Sara Gómez Hernández; Eloy Caballero's tentative partial Latin reading (2012, Cipher Mysteries) is unverified and not accepted here.",
    "open": "The ciphertext of ff. 85r, 86r-86v (747 signs in the 2012 stream): no key. Not a letter substitution of es/it/la (group lengths; controlled solver runs, targets/sirtori1604/). Needs a transcription keeping every dot, comma, arc and loop count from the high-resolution scans Dudout has ordered, and Valle's ff. 83-84, 88-90.",
    "as_of": "2026-10-28",
    "access": "online",
@@ -49227,7 +49227,7 @@
    },
    "outcome": "attempted, open",
    "known": "Transcribed 4 Nov 2026 (targets/leopold1680/transcription.txt): one folio, 20 lines, 250 number groups with 85 distinct values (10-224), between a clear Spanish opening and closing; IoC 0.0165; the pair 62 39 occurs six times. No interlinear decipherment, no key on any of the 10 pages. A letter-level homophonic annealer failed two same-size controls (4-22% letters correct), so its output on the letter was rejected. No key or decipherment found online or in the repo.",
-   "open": "The whole letter (cipher system not established: letter, syllable or nomenclator). Needs a key: Auer's chapter on imperial ciphers (Kryptologie im fruehneuzeitlichen Europa), the Spain chapter of the same volume, OeStA and AHN Estado holdings, or a deciphered sibling (RES/261/73, catalogue 1600). Otherwise a structural attack on the value blocks.",
+   "open": "The whole letter (cipher system not established: letter, syllable or nomenclator). Needs a key: Auer's chapter on imperial ciphers (Kryptologie im fruehneuzeitlichen Europa), the Spain chapter of the same volume, OeStA and AHN Estado holdings, or a deciphered sibling letter. Otherwise a structural attack on the value blocks. RES/261/73 (lead 1600) is a different, earlier cipher and no sibling.",
    "repository": "bne"
   },
   {

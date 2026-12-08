@@ -30,7 +30,7 @@
         "by": "llm from images",
         "source": "cipher_027.txt with ASCII sign labels (signs_027.md)",
         "image_quality": "good",
-        "notes": "Doubtful pairs S01/S21, S18/S23, S10/S11; S30, S31, S33 uncertain."
+        "notes": "Doubtful signs re-checked at full size (recheck_027.md): S24 merged into S05, S33 into S10, S31 into S32, S30 deleted; S01/S21, S18/S23, S10/S11 kept apart. 259 signs, 29 distinct in cipher_027_v2.txt."
       }
     }
   ],
@@ -83,7 +83,7 @@
     ],
     "sessions": 2,
     "first_date": "2026-10-24",
-    "last_date": "2026-10-25"
+    "last_date": "2026-12-07"
   },
   "solution": [
     {
@@ -189,13 +189,19 @@
       "kind": "transcription",
       "what": "Eight numeric letter keys (023, 046, 051, 057, 059, 068, 071, 084) transcribed to key_*.tsv; tested against Riksarkivet R4284/R4306 without a fit.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-07",
+      "kind": "literature search",
+      "what": "Write-up check: catalogue 2713 (Tresoar 323 inv. 5592.52, Willem Lodewijk's cipher list of c. 1593, not digitised) recorded as a possible source of the key.",
+      "result": "failed"
     }
   ],
   "outcome": {
     "method": "not solved",
     "method_basis": "No key in the folder fits and ciphertext-only solves against Dutch, French and German do not read; 259 signs with suspected word signs.",
     "contribution": [
-      "unknown"
+      "transcription"
     ],
     "class": "not read",
     "fraction_read": 0,
@@ -208,11 +214,12 @@
     "verification": [
       "unknown"
     ],
-    "notes": "In progress.",
+    "notes": "Attempted, open: the letter of 5 April 1594 (scan 027) is transcribed by sign labels (259 signs, 29 distinct); no key in KHA A23-311 fits and ciphertext-only solves do not read. The folder's other keys are inventoried and the numeric ones transcribed.",
     "gaps": [
       {
         "item": "scan 027 cipher runs",
-        "blocker": "needs-physical-access"
+        "blocker": "no-key-material",
+        "detail": "No key in A23-311 fits; the key or a clear copy may be in KHA A22-278 or A22-51/191/195 (not scanned) or Tresoar 323 inv. 5592.52 (catalogue 2713, not digitised)."
       }
     ]
   }

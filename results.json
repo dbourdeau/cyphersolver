@@ -7328,6 +7328,86 @@
    ],
    "rows": [
     {
+     "target": "James Wilkinson ('Agent 13') ↔ the Spanish governors of Louisiana (Miró, Carondelet, Gayoso), word-table and dictionary codes 1078 and 1096, AGI Papeles de Cuba leg. 2374 (Library of Congress reproductions, LoC pp. 1524–1652, 2874–3072; catalogue 761)",
+     "date": "1790–1795",
+     "landed": "28 Oct 2026",
+     "extent": "&mdash;",
+     "result": "**Not solved.** The two systems share a numbered word table (about 1,240 words) but refer to two different printed dictionaries (about 780 pp × 29 rows and about 430 pp × 40 rows), which Chu, Valenti and Knight (2020) had pooled. Neither book identified: London Entick 1766–1800, the Murray Entick 1804/1812, Webster 1806, Perry 1806 and Johnson abridgements ruled out by page images or fit. An alphabetical interpolating decoder gives 58.6% on their held-out excerpt (their result 75.1%). Open: about 60 untranscribed pages and 27 deciphered pages need the LoC/AGI scans, not online (none on PARES)",
+     "where": "[`targets/wilkinson1789/`](targets/wilkinson1789/) · [write-up](https://cyphersolver.com/wilkinson1789.html)"
+    },
+    {
+     "target": "Henry Kolbeck and Olga de Visser, symbol message claimed from Hugo Horotwischka (Austro-Hungarian Legation, Mexico City) for Joe Bolner, San Antonio, seized at Laredo, NARA RG 65 M1085 roll 302 frames 39/58 (key strip 42/59), BI case OG 2889 (catalogue 698, A)",
+     "date": "Feb 1917",
+     "landed": "27 Oct 2026",
+     "extent": "&mdash;",
+     "result": "**Not solved.** Seven lines of handwritten signs and a signature line, with a torn key strip pairing Latin letters and signs (LL in its own cell; only the right end legible). The Bureau read it in Spanish in 1917; only one word survives (\"avantaceran\" = abastecerán); Kolbeck confessed he wrote it himself. Crib tried by eye; Jacob Houtrouw's sealed substitution attempt (120 signs, 17 classes) missed: Spanish passed its score bar (p = 0.0010) but the strip's two sure pairs disagree. Needs a double transcription, the strip's left half, or the 1917 text (MID 9140-103 / 4131-44, not digitised)",
+     "where": "[`targets/visser1917/`](targets/visser1917/) · [write-up](https://cyphersolver.com/visser1917.html)"
+    },
+    {
+     "target": "Arend Willem van Reede (Berlin) → Princess Wilhelmina, cipher letters 1789–92 and solid number pages 1792–95, Koninklijk Huisarchief A32-545–548 (KHA sweep lead K8)",
+     "date": "1789–1795",
+     "landed": "25 Oct 2026",
+     "extent": "&mdash;",
+     "result": "**Not solved.** The 1789–92 letters were deciphered at the time (interlinear glosses on nearly every run); their marked nomenclator was rebuilt here from 270 glossed runs (386 numbers; held-out 62% of decoded values in their own gloss against 10% by chance). The ten solid pages of plain number groups of 1792–95 have no decipherment and fit neither that table nor the 1782 Grand Chiffre (R1024) under any offset or scaling; R1893 (1793) is not in this code. Open: no key for the 1792–95 code; Colenbrander, Gedenkstukken I–II not yet searched for cribs",
+     "where": "[`targets/reede1789/`](targets/reede1789/) · [write-up](https://cyphersolver.com/reede1789.html)"
+    },
+    {
+     "target": "Two letters in Girolamo Sirtori&rsquo;s cipher, to Andr&eacute;s de Prada (f. 85r) and Juan Baptista de Tassis (ff. 86r&ndash;86v), in Luis Valle de la Cerda&rsquo;s papers, Valladolid, BNE Mss/994 ff. 83&ndash;90 (Cryptoole ITXXXX-1; catalogue 358, B)",
+     "date": "1604",
+     "landed": "28 Oct 2026",
+     "extent": "&mdash;",
+     "result": "**Not solved.** Three pages of invented signs in space-separated groups of 1&ndash;4 (f. 85: 94 groups, 2.19 signs each), nearly every group marked with a dot or comma. Measured on the 2012 transcriptions: not a letter-for-letter substitution of Spanish, Italian or Latin (solver fails where same-length controls are recovered 99&ndash;100%), not letter-spelled syllables (no vowel set), signs have positions in the group. Caballero&rsquo;s 2012 Latin reading not accepted. Needs high-resolution scans keeping every mark and loop count, and Valle&rsquo;s ff. 83&ndash;84, 88&ndash;90.",
+     "where": "[`targets/sirtori1604/`](targets/sirtori1604/) · [write-up](https://cyphersolver.com/sirtori1604.html)"
+    },
+    {
+     "target": "Karakhan → Kopp, Moscow → Berlin, radio telegram Nr 1979/S, NARA RG 59 861.00, M316 roll 42 frame 0255 (catalogue 669, C)",
+     "date": "29 Apr 1921",
+     "landed": "2 Nov 2026",
+     "extent": "&mdash;",
+     "result": "**Not solved.** 181 four-figure groups transcribed (start lost to interference). A table found nowhere else in the file: first pair 4-7 × odd digit (175 of 179), second pair two adjacent digits (153 of 179), groups repeat (7543 ×8). Two-table letter anneals against Russian scored like shuffled controls (−4.93 vs −5.08); no group value recovered. Split from kopp1921. Needs a code book, a second message in the table, or HW 12 / RG 457",
+     "where": "[`targets/karakhan1921/`](targets/karakhan1921/) · [write-up](https://cyphersolver.com/karakhan1921.html)"
+    },
+    {
+     "target": "Emperor Leopold I → Charles II of Spain, Prague, autograph cipher letter, BNE RES/261/58 (catalogue 1599)",
+     "date": "14 Apr 1680",
+     "landed": "4 Nov 2026",
+     "extent": "&mdash;",
+     "result": "**Not solved.** 250 number groups (85 values, 10–224, in blocks; 62 39 six times) between a clear Spanish opening and closing, transcribed. No key or decipherment found; a letter-level homophonic annealer failed two same-size controls (4–22% letters), so its output was rejected. Needs a key (Auer, OeStA, AHN Estado).",
+     "where": "[`targets/leopold1680/`](targets/leopold1680/) · [write-up](https://cyphersolver.com/leopold1680.html)"
+    },
+    {
+     "target": "Two non-Greek lines under a granary receipt, Oxyrhynchus, 179&ndash;180 AD, BL Pap. 761 (P.Oxy. I 90; TM 20749)",
+     "date": "179&ndash;180 AD",
+     "landed": "9 Nov 2026",
+     "extent": "&mdash;",
+     "result": "**Not solved.** 48 letters in two lines that Grenfell and Hunt (1898) called &ldquo;possibly a cryptogram&rdquo;. They score as Greek under a bigram model (every Caesar shift, Atbash and reversal worse) and segment into Greek words better than 149&ndash;150 of 150 shuffles, but no sense found. Needs a photograph of the papyrus and Litinas, ZPE 227 (2023), not seen.",
+     "where": "[`targets/oxyrhynchus90/`](targets/oxyrhynchus90/) · [write-up](https://cyphersolver.com/oxyrhynchus90.html)"
+    },
+    {
+     "target": "Marshal Catinat → probably Beat Jakob II Zurlauben, camp of \"Ingleshem\" (probably Lingolsheim) under Strasbourg, 15 Sept 1702, Aarau, Aargauer Kantonsbibliothek, Zurlauben archive, leaf \"Dup.ta\" Nr. 93 f. 238 (Cryptoole XX1702-1; catalogue 354, C)",
+     "date": "1702",
+     "landed": "28 Oct 2026",
+     "extent": "&mdash;",
+     "result": "**Not solved.** 591 code figures (3–464, 185 distinct), only the closing formula in clear; transcription checked against the images (two figures corrected). The Pignerol petit chiffre 1690 key does not fit (score inside shuffled controls), the 8B royal code of April 1702 has a different range profile; ordered-block and grid-layout tests fail their own synthetic controls. Needs a sibling in the same code or a clear copy (Aargau AH volume, Catinat Mémoires 1819 t. III, SHD A1 1569).",
+     "where": "[`targets/catinat1702/`](targets/catinat1702/) · [write-up](https://cyphersolver.com/catinat1702.html)"
+    },
+    {
+     "target": "Willem Lodewijk of Nassau, stadholder of Friesland → an unnamed officer, Leeuwarden, Koninklijk Huisarchief A23-311 scan 027 (in Ernst Casimir's key folder; not on DECODE, not in the catalogue)",
+     "date": "5 Apr 1594",
+     "landed": "24 Oct 2026",
+     "extent": "&mdash;",
+     "result": "**Not solved.** Clear Dutch with nine runs of Greek-like signs (259 signs, 29 distinct; two word signs shared with folder sheet 028). The letter says the old cipher was kept; no key in the folder fits (028, 003, 016, 029 and the 1590s alphabets 012, 017, 030, 031, 040 tried), and substitution anneals against period Dutch, French and German, with 777 crib placements, give no readable text. Key or clear copy may be in KHA A22-278 or Tresoar 323 inv. 5592.52, neither scanned.",
+     "where": "[`targets/casimir1618/`](targets/casimir1618/) · [write-up](https://cyphersolver.com/casimir1618.html)"
+    },
+    {
+     "target": "Caulaincourt → Napoleon, Congress of Châtillon, Archives nationales AF/IV/1676 no. 131, ff. 890–892, with its keyed siblings nos. 130 and 170–171 (catalogue 534, A)",
+     "date": "25 Feb 1814",
+     "landed": "11 Nov 2026",
+     "extent": "&mdash;",
+     "result": "**Not solved.** 465 cipher groups (numeric nomenclator to about 1200), no decipherment; transcribed twice from a volunteer's microfilm-screen photographs (Jean-Loko, 7 Nov 2026). A partial key rebuilt from the contemporary decipherments of nos. 130 and 170–171 (same key) gives 108 firm values, 21 of them contradicted by the glosses; on no. 131 it gives 132 of 465 groups (28.4%) and no sentence. Needs the other decipherments of the same weeks in AF/IV/1676.",
+     "where": "[`targets/caulaincourt1814/`](targets/caulaincourt1814/) · [write-up](https://cyphersolver.com/caulaincourt1814.html)"
+    },
+    {
      "target": "**Vienna A.P. 11016 (PERF 844)**, secret writing from Ihnas (catalogue 2832)",
      "date": "9th c.",
      "landed": "7 Dec 2026",

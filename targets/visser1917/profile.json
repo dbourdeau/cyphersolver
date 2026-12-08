@@ -11,6 +11,7 @@
    "year": 1917,
    "country": "Austria-Hungary (claimed)",
    "route": "Mexico City -> San Antonio (claimed)",
+   "places": {"from": "Mexico City", "to": "San Antonio"},
    "language": "Spanish",
    "pages": 1,
    "cleartext_in_document": "none",
@@ -79,7 +80,7 @@
   "class": "not read",
   "key": "none",
   "method": "not solved",
-  "method_basis": "The message and a key strip were located as photostats in BI case OG 2889; no transcription or decryption was made, and the strip is not shown to be this message's key.",
+  "method_basis": "The message and a key strip were located as photostats in BI case OG 2889; Jacob Houtrouw's blind transcriptions and sealed solver runs (Nov 2026) obtained no decryption, and the strip is not shown to be this message's key.",
   "contribution": ["sender or date identified", "catalogue correction"],
   "fraction_read": 0,
   "fraction_read_method": "estimated",
@@ -90,13 +91,14 @@
    {"who": "lccompany", "role": "solution", "note": "contributed entry: case file, message and key strip located and checked on the frames; not deciphered", "date": "2026-10-27"},
    {"who": "lccompany", "role": "identification", "note": "message and key strip located in BI OG 2889 (M1085 roll 302 frames 39, 42, 58, 59); names, claimed sender, recipient and language corrected", "date": "2026-10-27"},
    {"who": "lccompany", "role": "pointer", "note": "Bureau reports in OG 3410: the 1917 reading in Spanish and Kolbeck's confession", "date": "2026-10-27"},
+   {"who": "houtrouw", "role": "transcription", "note": "blind transcriptions of the message (120 signs, 17 classes) and a sealed substitution attempt that missed (houtrouw2026/); also read roll 302 frames 30-70 for a typed plaintext, none found", "date": "2026-11-18", "source": "https://github.com/dbourdeau/cyphersolver/pull/874"},
    {"who": "contemporary", "role": "prior solution", "note": "Bureau of Investigation read the note in 1917 (E. E. Swift, OG 3410); text not located", "date": "1917", "source": "https://catalog.archives.gov/id/369510329"}
   ],
   "gaps": [
    {"item": "the whole message", "blocker": "not-attempted", "detail": "frames about 1000x1300 pixels, no larger copy online; a careful double transcription was not attempted, then key rebuild from the legible key pairs and the crib 'avasteceran'"},
    {"item": "left half of the key strip", "blocker": "needs-physical-access", "detail": "too faint on the film (frames 42 and 59)"},
    {"item": "the 1917 Bureau plaintext in MID files", "blocker": "needs-physical-access", "detail": "possibly in MID 9140-103 / 4131-44 (RG 165, not digitised)"},
-   {"item": "the 1917 Bureau plaintext on badly OCR'd pages", "blocker": "not-attempted", "detail": "look through OG 2889 frames around 39-61 (roll 302) page by page for a typed plaintext the OCR missed"},
+   {"item": "the 1917 Bureau plaintext on badly OCR'd pages", "blocker": "not-attempted", "detail": "frames 30-70 of roll 302 read by eye by Jacob Houtrouw (18 Nov 2026), no typed plaintext; the rest of OG 2889 (roll 302 to about frame 250, end of roll 301) and OG 3410 (roll 308) not read page by page"},
    {"item": "printed literature", "blocker": "not-attempted", "detail": "Tuchman and Boghardt (2012) not checked"}
   ],
   "notes": "Contributed by WAINUT (catalogue 698). Corrections: language Spanish, not German; carriers Henry Kolbeck and Olga de Visser (cousins); claimed sender the Legation secretary Hugo Horotwischka, not the minister; Kolbeck confessed he wrote it himself. Authenticity is open."
