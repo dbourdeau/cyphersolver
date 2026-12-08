@@ -71,7 +71,8 @@ settled: the `toulon1803` alignment of R1946 disagrees with 24 of 26 shared HIGH
 
 The HIGH Berlin table (`dudout/berlin-table/TABLE-BERLIN-H.tsv`, 436 codes, unchanged) was applied to single letters of
 the same legation from three earlier volumes of NA 2.01.08, each under a pre-registration timestamped by DigiCert before
-any transcription, with the same bars as above (score >= 0.85, gap >= +0.30, >= 40 decoded words) and one run each.
+the freeze of the transcriptions (the pre-registrations say "written before any transcription"; the stamps show only that
+they precede the freezes, by 1 to 9 minutes, so that declaration rests on the contributor), with the same bars as above (score >= 0.85, gap >= +0.30, >= 40 decoded words) and one run each.
 These are identity tests of the code against the period clear copies, **not readings**.
 
 | letter | score | best control | gap | words | verdict by the bar |
@@ -81,7 +82,8 @@ These are identity tests of the code against the period clear copies, **not read
 | inv. 253, N° 13 (25 Feb 1797) | 0.921 | 0.310 | +0.610 | 101 | same code |
 | inv. 254, N° 3, end of the cipher (16 Jan 1798) | 0.886 | 0.342 | +0.544 | 79 | same code |
 
-With L0198 (Feb 1800) and N° 26 of inv. 256 (Mar 1800), the table is in use from **October 1796 to 1800**. N° 34 of
+With L0198 (Feb 1800) and N° 26 of inv. 256 (Mar 1800), the table scores as the same code at four dates between **October
+1796 and March 1800**; nothing was tested between Jan 1798 and Feb 1800, and "in use throughout" is an inference. N° 34 of
 April 1796 is **indeterminate at 0.765** (its pre-registration fixed in advance that 0.70-0.85 with a gap >= +0.30 would
 be reported "indeterminate by the bar, same code very probable", without changing the verdict); nothing more is claimed
 for April 1796.
@@ -90,6 +92,20 @@ The table was **not** extended. An extension from inv. 254 (80 additions, PREREG
 letter (N° 76, 4 Sep 1798) and failed; a stricter rule (PREREG-254d) kept 5 codes with an in-sample coverage gain of
 +1.5 points against a bar of +5, so its measurement was not run and the extension was abandoned. The five codes are in
 `dudout/berlin-1796-1798/inv254/CANDIDATES-NOT-VALIDATED-254d.tsv`, outside `key.tsv`.
+
+Maintainer review (8 Dec 2026, round 22): the tested file is `TABLE-BERLIN-H.tsv` (sha256 c6d91053...), identical in
+every freeze list and in `berlin-table/`; it is not `key.tsv` (the 509-code key of inv. 363; its codes enter the table as
+one attestation, T363). The table was built on inv. 255/256/363 (1799-1800), so none of the four letters (1796-1798) was
+in its training data. All 21 `.tsr` imprints match the stamped files (DigiCert, 7 Dec 2026; the TSA chain was not
+verified here). `tools/holdout/check.py` does not cover these tests (they use no `verification/RESULT_vN.json`) and
+printed 0 results for the target; the chronology rests on the RFC 3161 tokens alone, and the PR is a single commit. Only
+the N° 34 and N° 78 results are themselves stamped (within 30 s of their freezes); the N° 13 and N° 3 results are not, so
+for them the order is shown only up to the freeze. Limits of the pre-registration: N° 78 was measured after N° 34 missed
+the bar (PREREG-252b, written after that result, so the Oct 1796 pass is the second draw in inv. 252); N° 13's
+pre-registration quotes, as known beforehand, that the same table gave 0.79-0.89 on the inv. 254 letters; N° 3
+(PREREG-254b) replaced a cancelled PREREG-254, was written after the cipher was frozen and after the contributor had
+seen facing pages of the volume, and measures only the end of the cipher; N° 78 passed with 0.870 against a bar of 0.85.
+The four measurements replay to the stated figures. Not checked here: the images and the transcriptions.
 
 Method declarations (details in `dudout/berlin-1796-1798/README.md`):
 - What the transcribers saw: for inv. 252 and 253, cipher and clear copy by two separate AI agents, the cipher agent
