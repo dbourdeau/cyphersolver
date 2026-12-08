@@ -11,7 +11,7 @@
       "country": "Spain",
       "route": "El Pardo -> Genoa",
       "language": "unknown",
-      "pages": 2,
+      "pages": 3,
       "cleartext_in_document": "separate passages",
       "plaintext": {
         "location": [
@@ -30,7 +30,7 @@
         "by": "mixed",
         "source": "NoAutopilot's two-pass reconciled transcription (309 groups), checked here on the DECODE images; the missing last line of f2v (8 groups) added here.",
         "image_quality": "good",
-        "notes": "7 written as ')', 9 as a tailed 'ɔ', 4 as a triangle, 5 as 'S'; 2/9/7 confusions graded R or M."
+        "notes": "7 written as ')', 9 as a tailed 'ɔ', 4 as a triangle, 5 as 'S'; 2/9/7 confusions graded R or M. P4 (a third cipher page, about 204 groups) is not yet transcribed (issue #1501)."
       }
     }
   ],
@@ -127,6 +127,12 @@
       ],
       "what": "Ran the one-part annealer on the letter, ascending, descending, and ascending with Brice Dudout's anchors de 163, del 164, que 652 fixed: word salad every time (best -1497.5 anchored, -1499.5 ascending, -1557.9 descending).",
       "result": "failed"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "transcription",
+      "what": "Issue #1501 (cmerchant98): DECODE image P4 is a third page of cipher (17 lines, about 204 groups, beginning 80 40 112 379 652), missed by the transcription of P2-P3 (317 groups). Confirmed on the public DECODE image P4 on 8 Dec 2026; the contributor's transcription of all three pages is attached to the issue but could not be fetched from the review environment, so P4 is not yet transcribed here.",
+      "result": "partial"
     }
   ],
   "outcome": {

@@ -82,9 +82,26 @@ not established: no passage reads under it.
 4. **Not tried:** a syllable-aware solver (the real code very probably spells names and rare words in syllables, as
    R10193 does), a corpus of Spanish war-office despatches of 1715-1720 (none in `lang/`).
 
+## A third cipher page: DECODE image P4 (issue #1501, 8 Dec 2026)
+
+cmerchant98 reported in issue #1501 (8 Dec 2026) that the transcription here covers DECODE images P2 and P3 only, and
+that image P4 is a further full page of cipher, 17 lines and 204 groups beginning `80 40 112 379 652 ...`, probably the
+first page of the letter; with it the letter has about 520 groups. Checked on the DECODE images the same day (all four
+fetched from the public record into a scratch folder, not committed): **P4 is a separate leaf of dot-separated numbers,
+17 lines, the first beginning 80, 4[0], 112, 379, 652, 22, 163 ...**, no clear text on it. The description above (P1
+cover, P2 and P3 the two leaves of one opening) missed it, and so did the catalogue's "4 images" note, which read P4 as
+part of the closing. The 28 Oct 2026 counts (317 groups, 149 distinct) and the solver runs cover P2-P3 only.
+
+cmerchant98 attached an independent transcription of all three cipher pages to the issue (one manuscript line per
+line, `?` for a doubtful group; also sent by email on 8 Dec). The attachment could not be downloaded from the review
+environment (GitHub user-attachments host refused), so it is not in the folder yet; P4 was not transcribed here.
+Next: add the P4 lines to `ciphertext.tsv`/`transcription.txt` (from the contributor's file, checked against P4),
+recount, and update the DECODE queue entry's transcription. Nothing about the code changes: a larger text helps a
+future ciphertext-only attempt but does not supply a key.
+
 ## Remaining gaps
 
-- R10181, all 317 groups - blocker: no-key-material; the 1718 war-office code is not among the nine keys on DECODE
+- R10181, all groups (317 transcribed on P2-P3, about 204 more on P4 not yet in the folder) - blocker: no-key-material; the 1718 war-office code is not among the nine keys on DECODE
   and is not in print; the one-part solver fails its control, so a ciphertext-only reading is not in reach
 
 ## Escalation
