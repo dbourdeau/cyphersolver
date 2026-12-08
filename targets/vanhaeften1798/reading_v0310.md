@@ -22,3 +22,14 @@ The reader is a model (Claude Sonnet); this is AI work throughout, not checked b
 
 Notes on this page (the reader's, translated from French; « (hist.) » guesses of the reader about events are history and not text, and are left out here):
 - Clear stretches: « het vertrouwen tusschen », « dewelke ik », « gelooven dat », « pruissen te engageeren » (to engage Prussia), « keizerlijk », « men verzekerd », « voorschreeven », « twist ». Doubtful: « waren hof »; « twee […]ven » (twice, fragment). Not tied to N° 31: it may begin another piece (not settled).
+
+## After the blind review of plate 0812 (9 Dec 2026)
+
+The reading above is unchanged: the reader made it on the decoding before the review. One person, answering blind on plate 0812 (see NOTES.md, « Blind review plate 0812 »), corrected or confirmed signs of `transcription_v0310.txt`, and `decryption_v0310.txt` was regenerated. Groups with a sure value on this page: 86 of 170 (0.506) before, 87 of 170 (0.512) after. The changes in the decoded string:
+
+- manuscript L01 g7, `835` read `835-` (bar): « zijn » (sure value of `835-`) replaces « waren » (sure value of `835`), so the reader's doubtful « waren hof » (line 1) becomes « zijn hof » in the decoding; no gain in coverage;
+- manuscript L01 g11, `230` read `230-` (bar): « om » (sure) where the reader had a hole: the decoded line 1 becomes « · p · in · · zijn hof · is om als »;
+- manuscript L01 g5, `812` read `812"` (two strokes): `812"` is « pre », probable only, so the group stays « · »;
+- manuscript L06 g4, `600` read `600-` (bar): no sure value either way.
+
+No word above is read as a result: the page stays decoded in part, not read.
