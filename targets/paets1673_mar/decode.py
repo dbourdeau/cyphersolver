@@ -1,46 +1,62 @@
 #!/usr/bin/env python3
-"""Deterministic decoder for Adriaan Paets to Gaspar Fagel, 1 March 1673 (NL-HaNA 3.01.18 inv. 385, scan 0035R).
+"""Stateful deterministic decoder for Adriaan Paets to Gaspar Fagel, 1 March 1673
+(Nationaal Archief NL-HaNA 3.01.18 inv. 385, scans 0033-0038; catalogue 4333).
 
-Uses key.tsv (Alphabet 2 + 3 contemporarily glossed nomenclator codes from inv. 385 scan 0027L).
-Unglossed 3-digit nomenclator codes remain as [NNN].
+Reads key.tsv (five monoalphabetic tables switched by single-digit indicators 6, 3, 5, 9, 4
+plus 17 contemporarily glossed 3-digit nomenclator codes from sibling letters in inv. 385)
+and reproduces decryption_1673-03-01.txt byte-for-byte.
 """
 import pathlib
 
 HERE = pathlib.Path(__file__).resolve().parent
 
 
-def load_key(path: pathlib.Path) -> dict[str, str]:
-    key: dict[str, str] = {}
+def load_key(path: pathlib.Path) -> tuple[dict[str, dict[str, str]], dict[str, str]]:
+    alphabets: dict[str, dict[str, str]] = {}
+    nomenclator: dict[str, str] = {}
     for line in path.read_text(encoding="utf-8").splitlines():
-        if not line or line.startswith("#") or line.startswith("code\t"):
+        if not line or line.startswith("#") or line.startswith("alphabet\t"):
             continue
-        parts = line.split("\t")
-        key[parts[0].strip()] = parts[1].strip()
-    return key
-
-
-def decode_token(tok: str, key: dict[str, str]) -> str:
-    if tok in key:
-        return key[tok]
-    return f"[{tok}]"
+        alph, code, value, kind, _status, _note = line.split("\t", 5)
+        if kind == "nomenclator":
+            nomenclator[code.strip()] = value.strip()
+        elif kind == "letter":
+            alphabets.setdefault(alph.strip(), {})[code.strip()] = value.strip()
+    return alphabets, nomenclator
 
 
 def main() -> None:
-    key = load_key(HERE / "key.tsv")
+    alphabets, nomenclator = load_key(HERE / "key.tsv")
     out_lines = [
         "# Mechanical decryption of transcription_1673-03-01.txt via key.tsv",
+        "# Indicators: <6>=10-32 forward, <3>=10-32 shifted, <5>=33-55 forward, <9>=77-56 reversed, <4>=78-100 forward.",
         "# Contemporarily glossed nomenclator codes appear in {braces}; unglossed 3-digit codes in [brackets].",
         "",
     ]
+    state: str | None = None
+    runs = 0
+    all_tokens: list[str] = []
     for raw in (HERE / "transcription_1673-03-01.txt").read_text(encoding="utf-8").splitlines():
         if not raw.strip() or raw.startswith("#"):
             continue
         rid, cue, nums = [x.strip() for x in raw.split("|", 2)]
         toks = [t for t in nums.replace(",", " ").split() if t]
-        dec = "".join(decode_token(t, key) for t in toks)
-        out_lines.append(f"{rid:6s} | {cue:32s} | {dec}")
+        runs += 1
+        all_tokens.extend(toks)
+        dec_parts: list[str] = []
+        for t in toks:
+            if t in alphabets:
+                state = t
+                dec_parts.append(f"<{t}>")
+            elif t in nomenclator:
+                dec_parts.append(nomenclator[t])
+            elif state and t in alphabets[state]:
+                dec_parts.append(alphabets[state][t])
+            else:
+                dec_parts.append(f"[{t}]")
+        out_lines.append(f"{rid:6s} | {cue:32s} | {''.join(dec_parts)}")
     (HERE / "decryption_1673-03-01.txt").write_text("\n".join(out_lines) + "\n", encoding="utf-8")
-    print("\n".join(out_lines))
+    print(f"Decoded {runs} runs, {len(all_tokens)} tokens, {len(set(all_tokens))} distinct tokens.")
 
 
 if __name__ == "__main__":
