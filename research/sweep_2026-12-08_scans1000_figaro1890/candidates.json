@@ -12,7 +12,7 @@
     "source": "Bibliothèque nationale de France, Gallica newspaper scan as cropped and indexed by Didier Müller",
     "folio_note": "A continuous alphabetic group and the number 42 sit inside clear French text.",
     "cls": "C",
-    "status": "The live Müller index returned this exact notice under Non décryptées for 1890. No matching continuous reading or usable key was found for F21.",
+    "status": "Publisher reads the surrounding text and proposes possible expansions for the uncertain middle word.",
     "why": "Distinct dated notice in the F21 sequence.",
     "importance": 2,
     "solvability": 3,
@@ -35,12 +35,16 @@
       {
         "label": "HistoCrypt discussion",
         "href": "https://www.apprendre-en-ligne.net/auteur/articles/HistoCrypt_2024.pdf#page=6"
+      },
+      {
+        "label": "Publisher’s combined display of decipherments",
+        "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php"
       }
     ],
     "vetting": {
       "date": "2026-12-08",
       "by": "dbourdeau with Codex",
-      "verdict": "open",
+      "verdict": "partly_read",
       "seen": {
         "kind": "scan",
         "where": "https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18900130-F21.jpg",
@@ -51,7 +55,7 @@
         "decode": "No existing catalogue match on date, heading or image filename.",
         "tomokiyo": "No exact reading in the date and series searches.",
         "lasry": "No exact reading in the date and series searches.",
-        "edition": "The live Müller index returned this exact notice under Non décryptées for 1890. No matching continuous reading or usable key was found for F21.",
+        "edition": "Publisher reads the surrounding text and proposes possible expansions for the uncertain middle word. See the exact notice in Didier Müller’s combined decipherment display.",
         "literature": "Checked the published HistoCrypt treatment and live unresolved index for exact date and heading."
       },
       "key_check": "No published series key located.",
@@ -60,8 +64,13 @@
         {
           "query": "Le Figaro 1890-01-30 F21 cipher Didier Müller",
           "result": "The live Müller index returned this exact notice under Non décryptées for 1890. No matching continuous reading or usable key was found for F21."
+        },
+        {
+          "query": "Didier Müller, both result statuses with decipherments shown, exact original crop 1890/18900130-F21.jpg",
+          "result": "Publisher reads the surrounding text and proposes possible expansions for the uncertain middle word."
         }
-      ]
+      ],
+      "closed": "Publisher reads the surrounding text and proposes possible expansions for the uncertain middle word."
     },
     "access": "image",
     "seen": "scan",
@@ -148,7 +157,7 @@
     "source": "Bibliothèque nationale de France, Gallica newspaper scan as cropped and indexed by Didier Müller",
     "folio_note": "A nearly fully coded line with 647, a849, A84n48474, d238 and A5830.",
     "cls": "C",
-    "status": "The live Müller index returned this exact notice under Non décryptées for 1890. No matching continuous reading or usable key was found for Po.",
+    "status": "Publisher reads the travel and meeting message, with a few doubtful terms.",
     "why": "Distinct dated notice in the Po sequence.",
     "importance": 2,
     "solvability": 3,
@@ -171,12 +180,16 @@
       {
         "label": "HistoCrypt discussion",
         "href": "https://www.apprendre-en-ligne.net/auteur/articles/HistoCrypt_2024.pdf#page=6"
+      },
+      {
+        "label": "Publisher’s combined display of decipherments",
+        "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php"
       }
     ],
     "vetting": {
       "date": "2026-12-08",
       "by": "dbourdeau with Codex",
-      "verdict": "open",
+      "verdict": "partly_read",
       "seen": {
         "kind": "scan",
         "where": "https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18900709-Po.jpg",
@@ -187,7 +200,7 @@
         "decode": "No existing catalogue match on date, heading or image filename.",
         "tomokiyo": "No exact reading in the date and series searches.",
         "lasry": "No exact reading in the date and series searches.",
-        "edition": "The live Müller index returned this exact notice under Non décryptées for 1890. No matching continuous reading or usable key was found for Po.",
+        "edition": "Publisher reads the travel and meeting message, with a few doubtful terms. See the exact notice in Didier Müller’s combined decipherment display.",
         "literature": "Checked the published HistoCrypt treatment and live unresolved index for exact date and heading."
       },
       "key_check": "No published series key located.",
@@ -196,8 +209,13 @@
         {
           "query": "Le Figaro 1890-07-09 Po cipher Didier Müller",
           "result": "The live Müller index returned this exact notice under Non décryptées for 1890. No matching continuous reading or usable key was found for Po."
+        },
+        {
+          "query": "Didier Müller, both result statuses with decipherments shown, exact original crop 1890/18900709-Po.jpg",
+          "result": "Publisher reads the travel and meeting message, with a few doubtful terms."
         }
-      ]
+      ],
+      "closed": "Publisher reads the travel and meeting message, with a few doubtful terms."
     },
     "access": "image",
     "seen": "scan",

@@ -404,7 +404,7 @@
     "shelfmark": "Le Figaro, Paris, 1875-09-23, classified notices, 5; Müller crop 18750923-5.jpg",
     "folio_note": "Two full lines of dotted number strings separated by dashes, from 1.0.4.7 through 8.4.7.2.1.",
     "cls": "C",
-    "status": "The exact crop of the original newspaper was visually reviewed and listed only in the live unresolved query. No running reading of this notice was identified. The 26 August Souci notice shares 24.3.9.1 and 5.3.7, yet has a different full message. Compare them for cribs.",
+    "status": "Publisher reads the central message about being in Paris and asking for a letter, with a few abbreviations uncertain.",
     "why": "Two full lines of dotted number strings separated by dashes, from 1.0.4.7 through 8.4.7.2.1.",
     "importance": 1,
     "solvability": 3,
@@ -424,6 +424,10 @@
       {
         "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php",
         "label": "Müller's current cipher-advertisement index"
+      },
+      {
+        "label": "Publisher’s combined display of decipherments",
+        "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php"
       }
     ],
     "seen": "scan",
@@ -433,7 +437,7 @@
       "gate": 1,
       "date": "2026-12-08",
       "by": "dbourdeau with Codex",
-      "verdict": "open",
+      "verdict": "partly_read",
       "seen": {
         "cipher": "Two full lines of dotted number strings separated by dashes, from 1.0.4.7 through 8.4.7.2.1.",
         "extent": "Two full lines of dotted number strings separated by dashes, from 1.0.4.7 through 8.4.7.2.1.",
@@ -441,7 +445,7 @@
         "kind": "scan"
       },
       "prior_art": {
-        "edition": "The exact original scan crop is available and checked. The BnF issue link uses the documented year/month/day redirect syntax; no page number is asserted.",
+        "edition": "Publisher reads the central message about being in Paris and asking for a letter, with a few abbreviations uncertain. See the exact notice in Didier Müller’s combined decipherment display.",
         "literature": "Checked Müller's current unresolved and decoded lists and representative exact searches. The HistoCrypt 2024 survey establishes the corpus but does not supply a reading for these notices.",
         "decode": "No exact historical newspaper notice from this tranche was found in the repository catalogue.",
         "tomokiyo": "No exact corresponding reading identified in the published notices and literature checked for this date.",
@@ -453,8 +457,13 @@
         {
           "query": "Le Figaro 1875-09-23 5 18750923-5.jpg",
           "result": "Unresolved in the current source; original ciphertext visually confirmed."
+        },
+        {
+          "query": "Didier Müller, both result statuses with decipherments shown, exact original crop 1875/18750923-5.jpg",
+          "result": "Publisher reads the central message about being in Paris and asking for a letter, with a few abbreviations uncertain."
         }
-      ]
+      ],
+      "closed": "Publisher reads the central message about being in Paris and asking for a letter, with a few abbreviations uncertain."
     },
     "language": "Plaintext language unconfirmed; printed in a French newspaper"
   },
@@ -2431,7 +2440,7 @@
     "shelfmark": "Le Figaro, Paris, 1877-11-08, classified notices, R. 4; Müller crop 18771108-R.jpg",
     "folio_note": "Two almost entirely encrypted lines with comma-separated alphabetic groups, from Uml, lvclm, bfvn, nvcf through ckmagbxs[n].",
     "cls": "C",
-    "status": "The exact crop of the original newspaper was visually reviewed and listed only in the live unresolved query. No running reading of this notice was identified.",
+    "status": "Publisher identifies a readable message concealed primarily by redistributed word breaks.",
     "why": "Two almost entirely encrypted lines with comma-separated alphabetic groups, from Uml, lvclm, bfvn, nvcf through ckmagbxs[n].",
     "importance": 1,
     "solvability": 3,
@@ -2451,6 +2460,10 @@
       {
         "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php",
         "label": "Müller's current cipher-advertisement index"
+      },
+      {
+        "label": "Publisher’s combined display of decipherments",
+        "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php"
       }
     ],
     "seen": "scan",
@@ -2460,7 +2473,7 @@
       "gate": 1,
       "date": "2026-12-08",
       "by": "dbourdeau with Codex",
-      "verdict": "open",
+      "verdict": "read",
       "seen": {
         "cipher": "Two almost entirely encrypted lines with comma-separated alphabetic groups, from Uml, lvclm, bfvn, nvcf through ckmagbxs[n].",
         "extent": "Two almost entirely encrypted lines with comma-separated alphabetic groups, from Uml, lvclm, bfvn, nvcf through ckmagbxs[n].",
@@ -2468,7 +2481,7 @@
         "kind": "scan"
       },
       "prior_art": {
-        "edition": "The exact original scan crop is available and checked. The BnF issue link uses the documented year/month/day redirect syntax; no page number is asserted.",
+        "edition": "Publisher identifies a readable message concealed primarily by redistributed word breaks. See the exact notice in Didier Müller’s combined decipherment display.",
         "literature": "Checked Müller's current unresolved and decoded lists and representative exact searches. The HistoCrypt 2024 survey establishes the corpus but does not supply a reading for these notices.",
         "decode": "No exact historical newspaper notice from this tranche was found in the repository catalogue.",
         "tomokiyo": "No exact corresponding reading identified in the published notices and literature checked for this date.",
@@ -2480,8 +2493,13 @@
         {
           "query": "Le Figaro 1877-11-08 R. 4 18771108-R.jpg",
           "result": "Unresolved in the current source; original ciphertext visually confirmed."
+        },
+        {
+          "query": "Didier Müller, both result statuses with decipherments shown, exact original crop 1877/18771108-R.jpg",
+          "result": "Publisher identifies a readable message concealed primarily by redistributed word breaks."
         }
-      ]
+      ],
+      "closed": "Publisher identifies a readable message concealed primarily by redistributed word breaks."
     },
     "language": "Plaintext language unconfirmed; printed in a French newspaper"
   },
