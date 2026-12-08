@@ -48,7 +48,7 @@ for r in RECS:
     reads0 = [l[5:].strip() for l in txt.splitlines() if l.startswith('read:')]
     open(f'reading_{r}.md', 'w', encoding='utf-8', newline='\n').write(
         f'# {r}: reading (pass {p}), one cipher line per line; {{ }} clear text, « » nulls and unvalued signs, [ ] unread, '
-        f'< > conjecture (<reading: key output>), [·] a sign not read\n' + '\n'.join(reads0) + '\n')
+        f'< > conjecture (<reading: key output>; a capital in the key output is a sign the reading skips), [·] a sign not read\n' + '\n'.join(reads0) + '\n')
     open(f'translation_{r}.md', 'w', encoding='utf-8', newline='\n').write(f'# {r}: English\n\n' + section(txt, 'English'))
     reads = [l[5:].strip() for l in txt.splitlines() if l.startswith('read:')]
     rd, op, cj = count(reads)

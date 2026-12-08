@@ -10,7 +10,17 @@ src = inspect.getsource(rp.compare)
 src = src.replace("rows.append((label, show(ids, ' '), mech[k:j], '', 'dropped'))",
                   "rows.append((label, show(ids, ' '), mech[k:j], '', 'dropped')); EV.append((label, 'drop', pw, nw, ''))")
 src = src.replace("rows.append((label, show(ids, ' '), val(ids), rwords[wi], st))",
-                  "rows.append((label, show(ids, ' '), val(ids), rwords[wi], st)); EV.append((label, st, wi, None, val(ids)))")
+                  "rows.append((label, show(ids, ' '), val(ids), rwords[wi], st)); EV.append((label, st, wi, None, span(ms, dels.get(wi, []), ids)))")
+# the key output shown in a mark covers the whole cipher stretch of the word, with the signs the reading skipped
+# inside it (their letters in capitals), so "<rimaneria: rimanecria>" and not "<rimaneria: rimaneria>"
+src = src.replace("    mk = [kind(i) for i in range(len(mech))]",
+                  "    mk = [kind(i) for i in range(len(mech))]\n"
+                  "    def span(ms, dl, ids):\n"
+                  "        dl = set(dl)\n"
+                  "        if not ms or len(dl) > 4: return val(ids) + ('…' if dl else '')\n"
+                  "        a, b = min(list(ms) + list(dl)), max(list(ms) + list(dl))\n"
+                  "        return ''.join(mech[k].upper() if k in dl else mech[k] for k in range(a, b + 1))\n", 1)
+assert 'def span' in src and 'span(ms' in src
 EV = []
 rp.EV = EV
 exec(src, rp.__dict__)
