@@ -3408,6 +3408,82 @@
    }
   },
   {
+   "id": 948,
+   "counted": false,
+   "year": 1586,
+   "date": "5 October 1586",
+   "title": "Courcelles to Chateauneuf, 5 October 1586",
+   "correspondents": "Courcelles → Chateauneuf (French ambassador in London)",
+   "place": "unknown",
+   "language": "French",
+   "region": "Other",
+   "period": "1560-1589",
+   "shelfmark": "The National Archives, SP 53/20, no. 4 (DECODE R3907)",
+   "folio_note": "Calendar of State Papers Scotland, vol. IX, no. 70, pp. 80-81. Four French pages.",
+   "cls": "C",
+   "status": "Deciphered in Sheila R. Richards (1974), item 27, as identified by Tomokiyo.",
+   "why": "French embassy cipher traffic in 1586.",
+   "importance": 3,
+   "solvability": 2,
+   "difficulty": 4,
+   "score_note": "Scored from the printed calendar text during the Oct 2026 Internet Archive full-text sweep (research/ia_fulltext/); not viewed against the original",
+   "verify": "Compare Richards item 27 for any specific residual symbols if the witness is revisited.",
+   "links": [
+    {
+     "label": "DECODE R3907, original witness",
+     "href": "https://de-crypt.org/decrypt-web/RecordsView/3907"
+    },
+    {
+     "label": "TNA parent piece SP 53/20",
+     "href": "https://discovery.nationalarchives.gov.uk/details/r/C3828780"
+    },
+    {
+     "label": "CSP Scotland vol. IX no. 70",
+     "href": "https://electricscotland.com/history/records/Calendar_of_the_State_Papers_Relating_to09.pdf#page=95"
+    },
+    {
+     "label": "Tomokiyo on the exact decipherment",
+     "href": "https://cryptiana.web.fc2.com/code/mary.htm"
+    },
+    {
+     "label": "Richards 1974, bibliography",
+     "href": "https://obnb.uk/p7022031-secret-writing-in-the-public-records-henry-viii-george-ii"
+    }
+   ],
+   "seen": "catalogue",
+   "source": "CSP Scotland vol. IX, no. 70; DECODE R3907; Sheila R. Richards, Secret Writing in the Public Records (1974), item 27.",
+   "prior_art": "CSP Scotland summarizes the letter and identifies an undeciphered section. Tomokiyo identifies Richards item 27 as the later reading of this exact witness.",
+   "ark": "",
+   "scored": "vetted",
+   "access": "online",
+   "access_note": "Facsimile record DECODE R3907. The 1974 printed decipherment is cited by Tomokiyo.",
+   "vetting": {
+    "date": "2026-12-07",
+    "by": "dbourdeau with Codex",
+    "seen": {
+     "kind": "facsimile",
+     "where": "https://de-crypt.org/decrypt-web/RecordsView/3907",
+     "extent": "Four imaged pages in DECODE R3907.",
+     "cipher": "The calendar identifies a passage in cipher, and the DECODE record identifies the corresponding original."
+    },
+    "prior_art": {
+     "decode": "DECODE R3907 identifies this exact intercepted letter and gives four facsimiles.",
+     "tomokiyo": "Tomokiyo expressly identifies the Richards reading under SP53/20 no.4 and numbers it 27.",
+     "lasry": "No Lasry paper or GL.htm entry on this item found by web search (only the Mary Stuart 1578-84 DECRYPT papers) or in repo ledgers.",
+     "edition": "CSP IX no. 70 gives the exact date. Richards 1974 item 27 is identified as its decipherment by Tomokiyo.",
+     "literature": "Open British National Bibliography verifies the Richards edition."
+    },
+    "key_check": "Tomokiyo identifies the related nineteenth-century key at TNA SP 106/1 no. 36A and cites the published decipherment of this witness.",
+    "duplicates": "The earlier catalogue date 1585 and vol. VIII reference were mistaken. The reverse-direction letter SP 53/19 no. 72 is distinct.",
+    "verdict": "read",
+    "closed": "Exact dated dispatch is CSP Scotland IX no. 70, TNA SP 53/20 no. 4. Tomokiyo explicitly identifies its decipherment by Richards (1974), item 27."
+   },
+   "repository": "tna",
+   "decode_ids": [
+    3907
+   ]
+  },
+  {
    "id": 957,
    "counted": true,
    "year": 1593,
@@ -61582,7 +61658,7 @@
   },
   {
    "id": 3950,
-   "counted": true,
+   "counted": false,
    "year": 1660,
    "date": "Feb-Apr 1660 (dated letters 26 Mar/5 Apr, 2 Apr and 2/12 Apr 1660)",
    "title": "Gosche von Buchwaldt (Danish envoy at The Hague) → Frederick III of Denmark, Feb-Apr 1660: German despatches with seven cipher passages (homophonic numbers 1-99 and 3-4 digit codes), summarised in the margin by the chancery",
@@ -61594,7 +61670,7 @@
    "shelfmark": "Rigsarkivet, TKUA Speciel del, Nederlandene B.43, Gesandtskabsrelationer 1640-60 (Arkivalieronline unit 261380)",
    "folio_note": "Unit 261380 images 263 right, 277 right, 278 right, 279 left, 284 right, 288 right (two passages): 7 passages, 471 number groups. Signed \"Gosche von Buchwaldt m.p.\" (images 279, 284, 287, 289). Images 1-199 seen only on reduced contact sheets.",
    "cls": "A",
-   "status": "Not deciphered on the sheet: a chancery hand wrote a short summary of each passage in the margin (paraphrase, e.g. image 288 \"Welches unter der Staten Couvert fortgegangen\"), and image 263 has a partial interlinear decipherment. Same system as lead 3947 (unit 260610 images 241-243). Key from the lead-3947 glosses completed from image 288, frozen and RFC 3161-stamped, measured once on 367 held-out groups: S = 0.695, best of 200 controls 0.401, margin +0.294, below the pre-registered bar (0.85 and +0.30): key NOT validated, no reading claimed. Details in research/dudout_tkua_copenhagen_2026-12/. DECODE: no record (plain-HTTP search, weak evidence).",
+   "status": "Not deciphered on the sheet: a chancery hand wrote a short summary of each passage in the margin (paraphrase, e.g. image 288 \"Welches unter der Staten Couvert fortgegangen\"), and image 263 has a partial interlinear decipherment. Same system as lead 3947 (unit 260610 images 241-243). Key from the lead-3947 glosses completed from image 288, frozen and RFC 3161-stamped, measured once on 367 held-out groups: S = 0.695, best of 200 controls 0.401, margin +0.294, below the pre-registered bar (0.85 and +0.30): key NOT validated, no reading claimed. Details in research/dudout_tkua_copenhagen_2026-12/. DECODE: no record (plain-HTTP search, weak evidence). Research overview for the incoming Hague packet. Three exact date and frame identifications with substantial unread passages now have scan-backed catalogue entries. Other parts of the packet retain their previously documented research status.",
    "why": "Danish reports from The Hague in the weeks before the Peace of Copenhagen (May 1660), on despatches sent under the States General's cover; the cipher text itself, beyond the period summaries, is unpublished as far as we know.",
    "importance": 2,
    "solvability": 4,
@@ -61609,6 +61685,18 @@
     {
      "label": "Issue #1129 (lead 3947, the base key)",
      "href": "https://github.com/dbourdeau/cyphersolver/issues/1129"
+    },
+    {
+     "label": "Exact case #5491",
+     "href": "https://cyphersolver.com/solve/5491.html"
+    },
+    {
+     "label": "Exact case #5492",
+     "href": "https://cyphersolver.com/solve/5492.html"
+    },
+    {
+     "label": "Exact case #5493",
+     "href": "https://cyphersolver.com/solve/5493.html"
     }
    ],
    "seen": "image",
@@ -63929,7 +64017,7 @@
   },
   {
    "id": 4015,
-   "counted": true,
+   "counted": false,
    "source": "Brice Dudout, issues #1193 and #1215 (3 Dec 2026), recorded 5 Dec 2026 (research/dudout_leads_2026-12-05_issues1193_1215/)",
    "access_note": "AI analysis was not raised with the archive; the project's method was not presented to it at the time.",
    "seen": "image",
@@ -63943,6 +64031,10 @@
     {
      "label": "Rigsarkivet Arkivalieronline (unit 261375)",
      "href": "https://arkivalieronline.rigsarkivet.dk/"
+    },
+    {
+     "label": "Exact case #5490",
+     "href": "https://cyphersolver.com/solve/5490.html"
     }
    ],
    "year": 1660,
@@ -63956,7 +64048,7 @@
    "shelfmark": "Rigsarkivet, TKUA Speciel del, Nederlandene 8-27, 'Akter og dokumenter vedr. det politiske forhold til Nederlandene 1660-1665' (Arkivalieronline unit 261375, epid 19852695, 431 images)",
    "folio_note": "Letter B: no. 12, image 21 right, 40 lines, 452 groups, no clear copy. Slip: image 9 right. Page: image 22 left, 41 lines. Letter A (p. 11, images 7 right to 8) is EXISTING: its clear copy is image 5 right to 7 left, so it is not a lead; v022g is named by the finder as a fresh passage for a K4 test.",
    "cls": "B",
-   "status": "Reported by Brice Dudout (issue #1193, 3 Dec 2026; AI agents, visual sieve); not seen here. Unit 261375 was in no catalogue entry, lead, target or coverage row before. System: homophones 1-99 for letters with every multiple of 5 a null, plus 3-4-digit codes from a roughly alphabetical nomenclator (acceptation 150 ... wilde 2023); same family as the Danish Hague key of 1659-60 (lead 3947) and Buchwaldt 1660 (unit 261380, PR #1163). Key K3 (about 70 homophone values and about 75 codes, built by aligning letter A with its clear copy). Three pre-registered tests, all FAIL on the 0.85 / +0.30 bar: image 8 right (0.723, +0.243), letter B (0.690 against a best control 0.438, +0.252; transcription frozen and timestamped by FreeTSA 3 Dec 2026 01:21:43 GMT, protocol 01:22:12 GMT) and unit 261383 images v358g, v360d, v361g, v365g (0.755 against 0.427, +0.329, bar 0.85 not reached; 4 of 4 glossed codes match K3). Post hoc, not claimed: letter B decodes to running Danish ('Kongen af Sverrig', 'freden med os ... fundament ... sluttet'); about 50 codes unknown. Letter B and those images are spent for testing; the finder's K3, transcriptions and protocol were not sent (the maintainer asked for a PR with them on 3 and 4 Dec).",
+   "status": "Reported by Brice Dudout (issue #1193, 3 Dec 2026; AI agents, visual sieve); not seen here. Unit 261375 was in no catalogue entry, lead, target or coverage row before. System: homophones 1-99 for letters with every multiple of 5 a null, plus 3-4-digit codes from a roughly alphabetical nomenclator (acceptation 150 ... wilde 2023); same family as the Danish Hague key of 1659-60 (lead 3947) and Buchwaldt 1660 (unit 261380, PR #1163). Key K3 (about 70 homophone values and about 75 codes, built by aligning letter A with its clear copy). Three pre-registered tests, all FAIL on the 0.85 / +0.30 bar: image 8 right (0.723, +0.243), letter B (0.690 against a best control 0.438, +0.252; transcription frozen and timestamped by FreeTSA 3 Dec 2026 01:21:43 GMT, protocol 01:22:12 GMT) and unit 261383 images v358g, v360d, v361g, v365g (0.755 against 0.427, +0.329, bar 0.85 not reached; 4 of 4 glossed codes match K3). Post hoc, not claimed: letter B decodes to running Danish ('Kongen af Sverrig', 'freden med os ... fundament ... sluttet'); about 50 codes unknown. Letter B and those images are spent for testing; the finder's K3, transcriptions and protocol were not sent (the maintainer asked for a PR with them on 3 and 4 Dec). Research overview of the packet. The exact scan of dispatch no. 12 from the royal chancery is now catalogued. The clear copy for packet A and two loose sheets remain reference material.",
    "why": "A Danish diplomatic system of 1659-60 whose key is largely rebuilt from a clear copy; letter B (452 groups) and two bare sheets are unread and the key needs about 50 codes more.",
    "importance": 2,
    "solvability": 4,
@@ -66065,249 +66157,6 @@
    "source": "Sadiq Salih, documents on the movement of Sheikh Mahmud Hafid, Zhin 6 (2014), pp. 93-126."
   },
   {
-   "id": 4299,
-   "counted": false,
-   "year": 1882,
-   "date": "About 5-6 June 1882",
-   "title": "Ahmad Urabi to Said Kandil, reported cipher telegram",
-   "place": "Egypt, addressed to Alexandria",
-   "language": "Unverified",
-   "region": "Other",
-   "period": "1801-1900",
-   "shelfmark": "Original unlocated; trial research routes TNA FO 78/3618, FO 407/24-25 and Egypt No. 1 (1883), C.3461",
-   "cls": "C",
-   "status": "1884 press account identifies this dispatch and summarizes the alleged instructions. Separate contemporary testimony describes cipher exchanges and a lost key. No wire copy, original language or decipherment has been verified.",
-   "why": "Identifiable sender, recipient, drafter Omar Rahmy and approximate dispatch date.",
-   "verify": "Locate a trial exhibit or wire copy and check the original language and whether the published summary came from a decipherment.",
-   "links": [
-    {
-     "href": "https://pfe.cealex.org/diffusion/PFEWeb/pfe_018/PFE_018_197_w.pdf#page=2",
-     "label": "Item-specific report"
-    },
-    {
-     "href": "https://pfe.cealex.org/diffusion/PFEWeb/pfe_036/PFE_036_007_w.pdf#page=2",
-     "label": "1882 testimony"
-    },
-    {
-     "href": "https://iucat.iu.edu/iub/3051947",
-     "label": "Trial correspondence compilation"
-    }
-   ],
-   "seen": "printed description",
-   "access": "archive",
-   "needs_archive_scan": "yes",
-   "scored": "sweep",
-   "source": "Egyptian Gazette, 5 Dec 1882, and French-language Gazette, 11 Jun 1884, both p. 2."
-  },
-  {
-   "id": 4300,
-   "counted": false,
-   "year": 1955,
-   "date": "1955",
-   "title": "FR ANOM 93 5Q 237, cited cipher telegram",
-   "place": "Algeria / Tunisia intelligence files",
-   "language": "Unverified",
-   "region": "Other",
-   "period": "1901-2000",
-   "shelfmark": "FR ANOM 93 5Q 237",
-   "cls": "C",
-   "status": "The study identifies a cipher telegram. Wire text, language and decipherment status remain unverified.",
-   "why": "Constantine Prefecture defence series; cited for ALN leadership in Tunis.",
-   "verify": "Confirm the call number and inspect the original and adjacent sheets for sender, wire groups and any decrypt.",
-   "links": [
-    {
-     "href": "https://asjp.cerist.dz/en/downArticle/396/14/1/291849",
-     "label": "Archival citations"
-    }
-   ],
-   "seen": "printed description",
-   "access": "archive",
-   "needs_archive_scan": "yes",
-   "scored": "sweep",
-   "source": "Belbakouch, 2026, pp. 115-116."
-  },
-  {
-   "id": 4301,
-   "counted": false,
-   "year": 1957,
-   "date": "1957",
-   "title": "FR ANOM 93/146, cited cipher telegram",
-   "place": "Algeria / Tunisia intelligence files",
-   "language": "Unverified",
-   "region": "Other",
-   "period": "1901-2000",
-   "shelfmark": "FR ANOM 93/146",
-   "cls": "C",
-   "status": "The study identifies a cipher telegram. Wire text, language and decipherment status remain unverified.",
-   "why": "Published shorthand; other records cited under it are Constantine intelligence reports.",
-   "verify": "Confirm the call number and inspect the original and adjacent sheets for sender, wire groups and any decrypt.",
-   "links": [
-    {
-     "href": "https://asjp.cerist.dz/en/downArticle/396/14/1/291849",
-     "label": "Archival citations"
-    }
-   ],
-   "seen": "printed description",
-   "access": "archive",
-   "needs_archive_scan": "yes",
-   "scored": "sweep",
-   "source": "Belbakouch, 2026, pp. 115-116."
-  },
-  {
-   "id": 4449,
-   "counted": false,
-   "year": 1528,
-   "date": "17 June 1528",
-   "title": "Alonso Sánchez to Mercurino de Gattinara, cipher letter of 17 June 1528",
-   "correspondents": "Alonso Sánchez → Mercurino de Gattinara",
-   "place": "Venice",
-   "language": "Spanish",
-   "region": "Spain",
-   "period": "1497-1559",
-   "shelfmark": "Real Academia de la Historia, Colección Salazar y Castro, A-42, f. 443, inventory 6502",
-   "folio_note": "Separate dated diplomatic letter to the imperial grand chancellor. The preceding same-day series 6498–6501 is addressed to Charles V and has its own decipherment of three witnesses.",
-   "cls": "C",
-   "status": "Published reading located in CSP Spain, vol. III part II, no. 462 (17 June 1528), translating the same Sánchez-to-Gattinara dispatch from cipher. The original inventory’s lack of an appended decipherment does not make the letter unread.",
-   "why": "An individually identified original-series diplomatic cipher whose clear reading remains to be verified.",
-   "importance": 3,
-   "solvability": 4,
-   "difficulty": 3,
-   "score_note": "The archival entry and related diplomatic correspondence give a concrete retrieval and key-comparison path.",
-   "verify": "Obtain the manuscript folios. Compare any contemporary decipherments and same-date witnesses before applying a related key.",
-   "source": "Royal Academy of History, official Salazar y Castro inventory, item 6502.",
-   "seen": "finding aid",
-   "access": "archive",
-   "needs_archive_scan": "yes",
-   "access_note": "Read the exact official inventory in its searchable archival copy and available PDF indexing. Manuscript images were not located.",
-   "links": [
-    {
-     "label": "Royal Academy inventory, item 6502",
-     "href": "https://www.rah.es/wp-content/uploads/2016/11/SalazaryCastro_22_nov_2016.pdf#page=1217"
-    },
-    {
-     "label": "Searchable archival copy of the Royal Academy inventory",
-     "href": "https://archive.org/download/salazary-castro-22-nov-2016/SalazaryCastro_22_nov_2016_djvu.txt"
-    },
-    {
-     "label": "Related documentary edition or specialist study",
-     "href": "https://ciphers.jic.io/en/cipher/sanchez1523"
-    },
-    {
-     "label": "Exact published reading, calendar no. 462",
-     "href": "https://www.british-history.ac.uk/cal-state-papers/spain/vol3/no2/pp712-725"
-    }
-   ],
-   "vetting": {
-    "date": "2026-12-06",
-    "by": "dbourdeau with Codex",
-    "seen": {
-     "kind": "not online",
-     "where": "https://www.rah.es/wp-content/uploads/2016/11/SalazaryCastro_22_nov_2016.pdf#page=1217; official inventory item 6502, A-42, f. 443",
-     "extent": "Separate dated diplomatic letter to the imperial grand chancellor. The preceding same-day series 6498–6501 is addressed to Charles V and has its own decipherment of three witnesses.",
-     "cipher": "Original, con algunas frases en cifra que no están descifradas a continuación."
-    },
-    "prior_art": {
-     "decode": "No matching exact folio/date reading located in the catalogue and focused DECODE-style searches.",
-     "tomokiyo": "Tomokiyo's recovered 1522–1523 Sánchez table is an earlier comparator. This 1528 letter addresses Gattinara and has not been assigned to it.",
-     "lasry": "Focused exact shelfmark, correspondent and date checks did not identify a matching full reading.",
-     "edition": "Published reading located in CSP Spain, vol. III part II, no. 462 (17 June 1528), translating the same Sánchez-to-Gattinara dispatch from cipher. The original inventory’s lack of an appended decipherment does not make the letter unread.",
-     "literature": "Exact number, date, shelfmark and correspondents searched. The Kolosova study is primarily 1521–1527. The neighboring same-day decipherment 6501 is explicitly of Sánchez to Charles V. Earlier cited Sánchez solutions are from 1522–1523."
-    },
-    "key_check": "Tomokiyo's recovered 1522–1523 Sánchez table is an earlier comparator. This 1528 letter addresses Gattinara and has not been assigned to it.",
-    "duplicates": "Separate dated diplomatic letter to the imperial grand chancellor. The preceding same-day series 6498–6501 is addressed to Charles V and has its own decipherment of three witnesses. No matching active witness under the exact title, date and inventory number.",
-    "searches": [
-     {
-      "query": "Salazar y Castro 6502 A-42, f. 443 Alonso Sánchez → Mercurino de Gattinara 17 June 1528 carta cifra descifrada",
-      "result": "Exact official cipher witness found. Related witnesses and editorial sources checked, with no exact decrypted copy identified."
-     }
-    ],
-    "verdict": "read",
-    "closed": "Published reading located in CSP Spain, vol. III part II, no. 462 (17 June 1528), translating the same Sánchez-to-Gattinara dispatch from cipher. The original inventory’s lack of an appended decipherment does not make the letter unread."
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "rah"
-  },
-  {
-   "id": 4420,
-   "counted": false,
-   "year": 1660,
-   "date": "Undated, about 1659–1660",
-   "title": "Undeciphered letter about General George Monck's movements, Add MS 32093 f. 423",
-   "correspondents": "Unidentified",
-   "place": "England or Scotland",
-   "language": "Unverified",
-   "region": "England",
-   "period": "1651-1700",
-   "shelfmark": "British Library, Add MS 32093, f. 423, item 113",
-   "folio_note": "The archive calls the letter imperfect. The date is inferred from the attributed subject and neighboring dated items.",
-   "cls": "C",
-   "status": "Duplicate of catalogue 2923: BL Add MS 32093 f. 423, item 113, the same undated Monck movements fragment in the Malet papers. Repository wording differs but manuscript, folio, topic and archival item are identical.",
-   "why": "A cipher fragment on the movements of the general who led the army from Scotland to London during the Restoration.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "The mixed clear and cipher text may identify a likely correspondent if the archive can supply the folio.",
-   "verify": "Request f. 423 recto and verso, establish the clear text and surviving glyphs, and check comparable dates and code tables.",
-   "source": "British Library, Add MS 32093, State Papers from the reign of Charles I to the Restoration",
-   "seen": "finding aid",
-   "access": "archive",
-   "needs_archive_scan": "yes",
-   "access_note": "The British Library catalogue has the exact folio. No public scan of the folio was located.",
-   "links": [
-    {
-     "label": "British Library exact folio inventory, item 113",
-     "href": "https://searcharchives.bl.uk/catalog/040-002025830"
-    },
-    {
-     "label": "Clarke Papers volume IV on Monck's correspondence and movements",
-     "href": "https://dev.oll.libertyfund.org/titles/firth-the-clarke-papers-selections-from-the-papers-of-william-clarke-vol-4/read"
-    },
-    {
-     "label": "Camden edition of Mordaunt correspondence and cipher notes",
-     "href": "https://www.cambridge.org/core/journals/camden-third-series/article/abs/materialls-for-history/26A3A951DBB6F2D4C6CF377386D709FA"
-    },
-    {
-     "label": "Cryptiana, ciphers of Charles II in exile",
-     "href": "https://cryptiana.web.fc2.com/code/charlesii.htm"
-    },
-    {
-     "label": "Cryptiana, cipher examples in the Thurloe papers",
-     "href": "https://cryptiana.web.fc2.com/code/thurloe.htm"
-    }
-   ],
-   "vetting": {
-    "date": "2026-12-06",
-    "by": "dbourdeau with Codex",
-    "seen": {
-     "kind": "not online",
-     "where": "https://searcharchives.bl.uk/catalog/040-002025830",
-     "extent": "One imperfect, partly enciphered letter, f. 423, item 113.",
-     "cipher": "The British Library inventory says “Letter partly in cipher, undeciphered” and ascribes the subject to General Monck's movements in 1659 and 1660."
-    },
-    "prior_art": {
-     "decode": "Exact shelfmark/item and topic searches found no matching reading.",
-     "tomokiyo": "Charles II exile and Thurloe cipher surveys have nearby papers and public cases but no identified reading of this folio.",
-     "lasry": "No exact folio or manuscript shelfmark in the active catalogue or leads.",
-     "edition": "Firth's online Clarke Papers volume IV and the Camden Mordaunt edition show many different Monck letters. No exact item attributable to Add MS 32093 f. 423 found.",
-     "literature": "Exact manuscript identifier searches returned the library's own catalogue and name indexes. Current Restoration historiography and the printed correspondence editions provide related dated papers without this attribution."
-    },
-    "key_check": "Several Restoration royalist and Thurloe systems are published. There is no sample available to attribute this witness.",
-    "duplicates": "Duplicate of catalogue 2923: BL Add MS 32093 f. 423, item 113, the same undated Monck movements fragment in the Malet papers. Repository wording differs but manuscript, folio, topic and archival item are identical.",
-    "searches": [
-     {
-      "query": "\"32093\" \"423\" Monck cipher 1659 1660 decipherment Clarke Papers Cryptiana",
-      "result": "The library inventory confirms the open fragment and exact folio. Related printed papers had no attributable match."
-     }
-    ],
-    "verdict": "duplicate",
-    "closed": "Duplicate of catalogue 2923: BL Add MS 32093 f. 423, item 113, the same undated Monck movements fragment in the Malet papers. Repository wording differs but manuscript, folio, topic and archival item are identical."
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "bl"
-  },
-  {
    "id": 4252,
    "counted": false,
    "year": 1570,
@@ -66458,74 +66307,93 @@
    }
   },
   {
-   "id": 4342,
+   "id": 4299,
    "counted": false,
-   "year": 1893,
-   "date": "16 March 1893 (month uncertain)",
-   "title": "Tomás S. de Anchorena to Norberto Quirno Costa, encrypted telegram, 16 March 1893 (month uncertain) (Quirno Costa 847)",
-   "correspondents": "Tomás S. de Anchorena → Norberto Quirno Costa",
-   "place": "Buenos Aires → Argentine legation in Santiago de Chile",
-   "language": "Spanish (expected)",
-   "region": "Americas",
+   "year": 1882,
+   "date": "About 5-6 June 1882",
+   "title": "Ahmad Urabi to Said Kandil, reported cipher telegram",
+   "place": "Egypt, addressed to Alexandria",
+   "language": "Unverified",
+   "region": "Other",
    "period": "1801-1900",
-   "shelfmark": "Academia Nacional de la Historia (Argentina), Archivo Norberto Quirno Costa, caja VII, f. 17–23, catalogue entry 847",
-   "folio_note": "Inventory 847, Caja VII ff. 17–23, has an explicitly ciphered remainder. The adjacent clear inventory 846, ff. 14–16, is also dated 16 March 1893 and may overlap.",
+   "shelfmark": "Original unlocated; trial research routes TNA FO 78/3618, FO 407/24-25 and Egypt No. 1 (1883), C.3461",
    "cls": "C",
-   "status": "Held after exact source audit: the potential plaintext counterpart, Quirno inventory 846, is from the same sender and date (16 March 1893), not 14 March as previously reported. Both respond to the 13 March wire. Cipher existence is explicit, but overlap with that clear witness cannot be excluded without textual comparison.",
-   "why": "The Quirno Costa archive documents Argentine–Chilean diplomacy over the boundary question.",
-   "importance": 3,
-   "solvability": 2,
-   "difficulty": 3,
-   "score_note": "The exact box, folios and catalogue number establish the witness. The original is needed to transcribe the cipher and identify its key.",
-   "verify": "Request the listed folios. Inspect nearby and sending-office records for a translation, manuscript gloss, matching duplicate or cipher key.",
+   "status": "1884 press account identifies this dispatch and summarizes the alleged instructions. Separate contemporary testimony describes cipher exchanges and a lost key. No wire copy, original language or decipherment has been verified.",
+   "why": "Identifiable sender, recipient, drafter Omar Rahmy and approximate dispatch date.",
+   "verify": "Locate a trial exhibit or wire copy and check the original language and whether the published summary came from a decipherment.",
    "links": [
     {
-     "label": "Official printed inventory, entry 847",
-     "href": "https://www.archivo.anh.org.ar/downloads/ar-anh-nqc.pdf#page=137"
+     "href": "https://pfe.cealex.org/diffusion/PFEWeb/pfe_018/PFE_018_197_w.pdf#page=2",
+     "label": "Item-specific report"
     },
     {
-     "label": "Official searchable inventory transcription",
-     "href": "https://es.scribd.com/document/1008047271/BaANH4942-Catalogo-del-archivo-Norberto-Quirno-Costa"
+     "href": "https://pfe.cealex.org/diffusion/PFEWeb/pfe_036/PFE_036_007_w.pdf#page=2",
+     "label": "1882 testimony"
     },
     {
-     "label": "Academia Nacional de la Historia archive access and contact",
-     "href": "https://archivo.anh.org.ar/index.php/ar-anh-nqc-1102"
+     "href": "https://iucat.iu.edu/iub/3051947",
+     "label": "Trial correspondence compilation"
     }
    ],
-   "source": "Academia Nacional de la Historia, Archivo Norberto Quirno Costa, chronological catalogue compiled by Beatriz Solveira de Báez (1986)",
-   "seen": "catalogue",
+   "seen": "printed description",
    "access": "archive",
    "needs_archive_scan": "yes",
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified",
-   "vetting_note": "Held after exact source audit: the potential plaintext counterpart, Quirno inventory 846, is from the same sender and date (16 March 1893), not 14 March as previously reported. Both respond to the 13 March wire. Cipher existence is explicit, but overlap with that clear witness cannot be excluded without textual comparison.",
-   "vetting_held": {
-    "date": "2026-12-06",
-    "by": "dbourdeau with Codex",
-    "seen": {
-     "kind": "not online",
-     "where": "https://www.archivo.anh.org.ar/downloads/ar-anh-nqc.pdf#page=137",
-     "extent": "Catalogue entry 847, caja VII, f. 17–23, 7 folios. Original not inspected.",
-     "cipher": "The introduction responds to the recipient’s message from the 13th. The catalogue specifies that the remainder is in cipher."
-    },
-    "prior_art": {
-     "decode": "No exact lead from the date, correspondence and inventory number queries.",
-     "tomokiyo": "No matching public decipherment located under the diplomatic correspondents or fonds name.",
-     "lasry": "Rotating exact sender, recipient and fonds terms produced no matching project catalogue or lead entry.",
-     "edition": "The inventory names clear/cipher copies explicitly in other cases and identifies a cipher witness for this record. The neighboring 14 March request for clarification of the 13th has its own inventory and folios.",
-     "literature": "Searches in the accessible Boletín de la Academia Nacional de la Historia 1985–1986 and for the exact telegram in writing on the 1893 protocol found no full translation. Related traffic and the protocol are published."
-    },
-    "key_check": "No operating key is assigned to this witness in the inventory or identified in the accessible references. Originals for applying a key were unavailable.",
-    "duplicates": "No exact shelfmark in checkout or leads. The neighboring 14 March request for clarification of the 13th has its own inventory and folios.",
-    "searches": [
-     {
-      "query": "Archivo Norberto Quirno Costa 847 Tomás S. de Anchorena 16 March 1893 (month uncertain) telegrama cifrado clave caja VII f. 17–23",
-      "result": "The original is described at item level. No matching full decipherment located."
-     }
-    ],
-    "source_correction": "Held after exact source audit: the potential plaintext counterpart, Quirno inventory 846, is from the same sender and date (16 March 1893), not 14 March as previously reported. Both respond to the 13 March wire. Cipher existence is explicit, but overlap with that clear witness cannot be excluded without textual comparison."
-   }
+   "scored": "sweep",
+   "source": "Egyptian Gazette, 5 Dec 1882, and French-language Gazette, 11 Jun 1884, both p. 2."
+  },
+  {
+   "id": 4300,
+   "counted": false,
+   "year": 1955,
+   "date": "1955",
+   "title": "FR ANOM 93 5Q 237, cited cipher telegram",
+   "place": "Algeria / Tunisia intelligence files",
+   "language": "Unverified",
+   "region": "Other",
+   "period": "1901-2000",
+   "shelfmark": "FR ANOM 93 5Q 237",
+   "cls": "C",
+   "status": "The study identifies a cipher telegram. Wire text, language and decipherment status remain unverified.",
+   "why": "Constantine Prefecture defence series; cited for ALN leadership in Tunis.",
+   "verify": "Confirm the call number and inspect the original and adjacent sheets for sender, wire groups and any decrypt.",
+   "links": [
+    {
+     "href": "https://asjp.cerist.dz/en/downArticle/396/14/1/291849",
+     "label": "Archival citations"
+    }
+   ],
+   "seen": "printed description",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "scored": "sweep",
+   "source": "Belbakouch, 2026, pp. 115-116."
+  },
+  {
+   "id": 4301,
+   "counted": false,
+   "year": 1957,
+   "date": "1957",
+   "title": "FR ANOM 93/146, cited cipher telegram",
+   "place": "Algeria / Tunisia intelligence files",
+   "language": "Unverified",
+   "region": "Other",
+   "period": "1901-2000",
+   "shelfmark": "FR ANOM 93/146",
+   "cls": "C",
+   "status": "The study identifies a cipher telegram. Wire text, language and decipherment status remain unverified.",
+   "why": "Published shorthand; other records cited under it are Constantine intelligence reports.",
+   "verify": "Confirm the call number and inspect the original and adjacent sheets for sender, wire groups and any decrypt.",
+   "links": [
+    {
+     "href": "https://asjp.cerist.dz/en/downArticle/396/14/1/291849",
+     "label": "Archival citations"
+    }
+   ],
+   "seen": "printed description",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "scored": "sweep",
+   "source": "Belbakouch, 2026, pp. 115-116."
   },
   {
    "id": 4318,
@@ -66726,6 +66594,76 @@
    }
   },
   {
+   "id": 4342,
+   "counted": false,
+   "year": 1893,
+   "date": "16 March 1893 (month uncertain)",
+   "title": "Tomás S. de Anchorena to Norberto Quirno Costa, encrypted telegram, 16 March 1893 (month uncertain) (Quirno Costa 847)",
+   "correspondents": "Tomás S. de Anchorena → Norberto Quirno Costa",
+   "place": "Buenos Aires → Argentine legation in Santiago de Chile",
+   "language": "Spanish (expected)",
+   "region": "Americas",
+   "period": "1801-1900",
+   "shelfmark": "Academia Nacional de la Historia (Argentina), Archivo Norberto Quirno Costa, caja VII, f. 17–23, catalogue entry 847",
+   "folio_note": "Inventory 847, Caja VII ff. 17–23, has an explicitly ciphered remainder. The adjacent clear inventory 846, ff. 14–16, is also dated 16 March 1893 and may overlap.",
+   "cls": "C",
+   "status": "Held after exact source audit: the potential plaintext counterpart, Quirno inventory 846, is from the same sender and date (16 March 1893), not 14 March as previously reported. Both respond to the 13 March wire. Cipher existence is explicit, but overlap with that clear witness cannot be excluded without textual comparison.",
+   "why": "The Quirno Costa archive documents Argentine–Chilean diplomacy over the boundary question.",
+   "importance": 3,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "The exact box, folios and catalogue number establish the witness. The original is needed to transcribe the cipher and identify its key.",
+   "verify": "Request the listed folios. Inspect nearby and sending-office records for a translation, manuscript gloss, matching duplicate or cipher key.",
+   "links": [
+    {
+     "label": "Official printed inventory, entry 847",
+     "href": "https://www.archivo.anh.org.ar/downloads/ar-anh-nqc.pdf#page=137"
+    },
+    {
+     "label": "Official searchable inventory transcription",
+     "href": "https://es.scribd.com/document/1008047271/BaANH4942-Catalogo-del-archivo-Norberto-Quirno-Costa"
+    },
+    {
+     "label": "Academia Nacional de la Historia archive access and contact",
+     "href": "https://archivo.anh.org.ar/index.php/ar-anh-nqc-1102"
+    }
+   ],
+   "source": "Academia Nacional de la Historia, Archivo Norberto Quirno Costa, chronological catalogue compiled by Beatriz Solveira de Báez (1986)",
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "ark": "",
+   "scored": "vetted",
+   "repository": "unidentified",
+   "vetting_note": "Held after exact source audit: the potential plaintext counterpart, Quirno inventory 846, is from the same sender and date (16 March 1893), not 14 March as previously reported. Both respond to the 13 March wire. Cipher existence is explicit, but overlap with that clear witness cannot be excluded without textual comparison.",
+   "vetting_held": {
+    "date": "2026-12-06",
+    "by": "dbourdeau with Codex",
+    "seen": {
+     "kind": "not online",
+     "where": "https://www.archivo.anh.org.ar/downloads/ar-anh-nqc.pdf#page=137",
+     "extent": "Catalogue entry 847, caja VII, f. 17–23, 7 folios. Original not inspected.",
+     "cipher": "The introduction responds to the recipient’s message from the 13th. The catalogue specifies that the remainder is in cipher."
+    },
+    "prior_art": {
+     "decode": "No exact lead from the date, correspondence and inventory number queries.",
+     "tomokiyo": "No matching public decipherment located under the diplomatic correspondents or fonds name.",
+     "lasry": "Rotating exact sender, recipient and fonds terms produced no matching project catalogue or lead entry.",
+     "edition": "The inventory names clear/cipher copies explicitly in other cases and identifies a cipher witness for this record. The neighboring 14 March request for clarification of the 13th has its own inventory and folios.",
+     "literature": "Searches in the accessible Boletín de la Academia Nacional de la Historia 1985–1986 and for the exact telegram in writing on the 1893 protocol found no full translation. Related traffic and the protocol are published."
+    },
+    "key_check": "No operating key is assigned to this witness in the inventory or identified in the accessible references. Originals for applying a key were unavailable.",
+    "duplicates": "No exact shelfmark in checkout or leads. The neighboring 14 March request for clarification of the 13th has its own inventory and folios.",
+    "searches": [
+     {
+      "query": "Archivo Norberto Quirno Costa 847 Tomás S. de Anchorena 16 March 1893 (month uncertain) telegrama cifrado clave caja VII f. 17–23",
+      "result": "The original is described at item level. No matching full decipherment located."
+     }
+    ],
+    "source_correction": "Held after exact source audit: the potential plaintext counterpart, Quirno inventory 846, is from the same sender and date (16 March 1893), not 14 March as previously reported. Both respond to the 13 March wire. Cipher existence is explicit, but overlap with that clear witness cannot be excluded without textual comparison."
+   }
+  },
+  {
    "id": 4348,
    "counted": false,
    "year": 1895,
@@ -66866,6 +66804,76 @@
    }
   },
   {
+   "id": 4380,
+   "counted": false,
+   "year": 1585,
+   "date": "1585-06-14 to 1586-04",
+   "title": "Ercole Rondinelli’s enciphered France notices for the Este court, 1585–1586",
+   "correspondents": "Ercole Rondinelli → Cardinal Luigi d’Este and Este court",
+   "place": "France",
+   "region": "Italy",
+   "language": "Italian",
+   "period": "1560-1589",
+   "shelfmark": "Archivio di Stato di Modena, Archivio Segreto Estense, Cancelleria, Carteggio ambasciatori, Francia, b. 91, Ercole Rondinelli, avvisi attached to dispatches",
+   "folio_note": "The archive explicitly identifies a collection of cipher notices left with their corresponding dispatches. The row dates the original dispatches 14 June 1585–April 1586 and its remarks also mention news from 1587. The “notizie ed avvisi” date is not an item-level timestamp for each cipher notice.",
+   "cls": "C",
+   "access": "archive",
+   "status": "Held after source audit. The France inventory note discusses Rondinelli's correspondence across several years, including notices from 1587 onward, despite placement in the b.91 row. It does not locate an exact cipher witness in b.91 or date it to 1585–1586. Hold the broader b.91–95 lead pending exact cipher enclosure identification.",
+   "why": "Official inventory independently identifies the cipher and a precise archive request reference.",
+   "importance": 3,
+   "solvability": 3,
+   "difficulty": 3,
+   "score_note": "A reading requires access to the original and comparison with potentially related witnesses.",
+   "verify": "Request Archivio di Stato di Modena, Archivio Segreto Estense, Cancelleria, Carteggio ambasciatori, Francia, b. 91, Ercole Rondinelli, avvisi attached to dispatches. Inspect the original and adjacent correspondence for contemporary readings and key references.",
+   "links": [
+    {
+     "label": "Official state archive inventory",
+     "href": "https://asmo.cultura.gov.it/fileadmin/risorse/strumenti_di_corredo/ASE_Cancelleria_ambasciatori_francia_rev.pdf#page=38"
+    },
+    {
+     "label": "Comparative scholarship",
+     "href": "https://www.societatiburtinastoriaarte.it/STSA-resources/pubblicazioni/amst/AMST_1954.pdf#page=44"
+    },
+    {
+     "label": "Study of Estense ciphers and keys",
+     "href": "https://asmo.cultura.gov.it/fileadmin/risorse/didattica/Quante_storie_nella_storia/2020_cifrari/segrete_scritture.pdf#page=39"
+    }
+   ],
+   "source": "Archivio Segreto Estense, Carteggio ambasciatori, Francia inventory, p. 37",
+   "seen": "finding aid",
+   "needs_archive_scan": "yes",
+   "ark": "",
+   "scored": "unvetted",
+   "repository": "asmo",
+   "vetting_note": "The France inventory note discusses Rondinelli's correspondence across several years, including notices from 1587 onward, despite placement in the b.91 row. It does not locate an exact cipher witness in b.91 or date it to 1585–1586. Hold the broader b.91–95 lead pending exact cipher enclosure identification.",
+   "vetting_held": {
+    "date": "2026-12-06",
+    "by": "dbourdeau with Codex",
+    "seen": {
+     "kind": "not online",
+     "where": "Archivio di Stato di Modena, Archivio Segreto Estense, Cancelleria, Carteggio ambasciatori, Francia, b. 91, Ercole Rondinelli, avvisi attached to dispatches. Archivio Segreto Estense, Carteggio ambasciatori, Francia inventory, p. 37.",
+     "extent": "The archive explicitly identifies a collection of cipher notices left with their corresponding dispatches. The row dates the original dispatches 14 June 1585–April 1586 and its remarks also mention news from 1587. The “notizie ed avvisi” date is not an item-level timestamp for each cipher notice.",
+     "cipher": "Official archive inventory annotation “molti avvisi in cifra [...] uniti ai rispettivi dispacci”."
+    },
+    "prior_art": {
+     "decode": "No matching DECODE result surfaced for Archivio di Stato di Modena, Archivio Segreto Estense, Cancelleria, Carteggio ambasciatori, Francia, b. 91, Ercole Rondinelli, avvisi attached to dispatches.",
+     "tomokiyo": "No Cryptiana reading surfaced for Ercole Rondinelli’s enciphered France notices for the Este court, 1585–1586.",
+     "lasry": "No Lasry or HistoCrypt reading surfaced for Ercole Rondinelli’s enciphered France notices for the Este court, 1585–1586.",
+     "edition": "The 1954 Luigi d’Este study identifies Rondinelli as a household member and discusses the 1585 testament without a reading for the b. 91 cipher notices. The known solved Rondinelli letter to the Duke of Nevers, 11 November 1590, is a different recipient, date, and archive (BnF). The Modena archive lists notes attached to outgoing dispatches, so compare the individual enclosures and their covering letters.",
+     "literature": "The 1954 Luigi d’Este study identifies Rondinelli as a household member and discusses the 1585 testament without a reading for the b. 91 cipher notices. The known solved Rondinelli letter to the Duke of Nevers, 11 November 1590, is a different recipient, date, and archive (BnF). The Modena archive lists notes attached to outgoing dispatches, so compare the individual enclosures and their covering letters."
+    },
+    "key_check": "A key is documented in the separate BnF Rondinelli letter to Nevers in 1590. Its application to an earlier Este court circuit has not been established. Compare the b. 91 signs with the Archivio Segreto Estense Cifrario, not just the later French example.",
+    "duplicates": "Compared exact names, inventory subdivision and date against catalogue.json and research/leads.json. Parallel material and modern readings checked are noted in the edition field.",
+    "searches": [
+     {
+      "query": "Ercole Rondinelli’s enciphered France notices for the Este court, 1585–1586 Archivio di Stato di Modena, Archivio Segreto Estense, Cancelleria, Carteggio ambasciatori, Francia, b. 91, Ercole Rondinelli, avvisi attached to dispatches",
+      "result": "The 1954 Luigi d’Este study identifies Rondinelli as a household member and discusses the 1585 testament without a reading for the b. 91 cipher notices. The known solved Rondinelli letter to the Duke of Nevers, 11 November 1590, is a different recipient, date, and archive (BnF). The Modena archive lists notes attached to outgoing dispatches, so compare the individual enclosures and their covering letters."
+     }
+    ],
+    "source_correction": "The France inventory note discusses Rondinelli's correspondence across several years, including notices from 1587 onward, despite placement in the b.91 row. It does not locate an exact cipher witness in b.91 or date it to 1585–1586. Hold the broader b.91–95 lead pending exact cipher enclosure identification."
+   }
+  },
+  {
    "id": 4397,
    "counted": false,
    "year": 1632,
@@ -66879,7 +66887,7 @@
    "shelfmark": "AHNOB, SANTA CRUZ,C.51,D.77; parent PARES 12877458",
    "folio_note": "Exact document number D.77, within its separately described PARES parent unit. Folio numbers unchecked. The inventory gives an independent document number and labels this item undeciphered. Other cipher documents in the bundle on the same date have their own linked decipherments or are described as letters about Quiroga.",
    "cls": "C",
-   "status": "Held after source audit. Santa Cruz D.77, 16 July 1632, has the same sender, recipient and date as D.68/69 (cipher and decipherment) and D.70/71 (partly paired). Exact copies must be compared before readmission; an actual duplicate is not yet established.",
+   "status": "Held after source audit. Santa Cruz D.77, 16 July 1632, has the same sender, recipient and date as D.68/69 (cipher and decipherment) and D.70/71 (partly paired). Exact copies must be compared before readmission; an actual duplicate is not yet established. D.77 is the quadruplicate of the exact D.73 cipher. Their matching original scans and cipher runs are grouped in catalogue #5486.",
    "why": "Separately described cipher letter in Spanish Habsburg military and diplomatic correspondence.",
    "importance": 3,
    "solvability": 4,
@@ -66911,6 +66919,10 @@
     {
      "label": "Published historical study of related correspondence",
      "href": "https://www.academia.edu/125629025/El_cardenal_del_rey_Gil_de_Albornoz_y_su_misi%C3%B3n_en_Italia_1630_1649_"
+    },
+    {
+     "label": "Exact case #5486",
+     "href": "https://cyphersolver.com/solve/5486.html"
     }
    ],
    "ark": "",
@@ -66942,89 +66954,33 @@
      }
     ],
     "source_correction": "Santa Cruz D.77, 16 July 1632, has the same sender, recipient and date as D.68/69 (cipher and decipherment) and D.70/71 (partly paired). Exact copies must be compared before readmission; an actual duplicate is not yet established."
-   }
-  },
-  {
-   "id": 4407,
-   "counted": false,
-   "year": 1635,
-   "date": "3 September 1635",
-   "title": "Philip IV to the Marquis of Santa Cruz, cipher letter, 3 September 1635 (C.51 D.170)",
-   "correspondents": "Philip IV → Álvaro de Bazán, II marqués de Santa Cruz",
-   "place": "Spanish royal military correspondence",
-   "language": "Spanish",
-   "region": "Italy",
-   "period": "1611-1650",
-   "shelfmark": "AHNOB, SANTA CRUZ,C.51,D.170; parent PARES 12878189",
-   "folio_note": "One separately numbered document in PARES parent record 12878189. Prior audit flags one ciphered document without decipherment. Same-day D.202 is the separately numbered cipher with its own identified reading, D.203. The exact date within any displayed range remains unchecked.",
-   "cls": "C",
-   "status": "Held after source audit. Santa Cruz D.170, 3 September 1635, shares date and correspondence with D.202 and its decipherment D.203 under another PARES parent. The old item-level unread list does not settle same-message overlap. Hold pending original comparison.",
-   "why": "Separately described cipher letter in Spanish Habsburg military and diplomatic correspondence.",
-   "importance": 3,
-   "solvability": 4,
-   "difficulty": 3,
-   "score_note": "Same-series cipher and clear pairs are documented. Application to this particular witness remains unchecked.",
-   "verify": "Open the complete parent scans and identify this document by docket and date. Compare with nearby explicitly deciphered letters and applicable key tables.",
-   "source": "Archivo Histórico de la Nobleza, Archivo de los Marqueses de Santa Cruz, PARES",
-   "seen": "catalogue",
-   "access": "archive",
-   "needs_archive_scan": "yes",
-   "access_note": "The parent unit historically had online images. Exact document scans did not load or were not inspected in this pass.",
-   "links": [
-    {
-     "label": "PARES official parent inventory, D.170",
-     "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12878189"
-    },
-    {
-     "label": "Prior exact inventory audit and 1635 cipher readings",
-     "href": "https://github.com/dbourdeau/cyphersolver/issues/183"
-    },
-    {
-     "label": "Published 1629–32 key and separate D.213 reading",
-     "href": "https://cyphersolver.com/santacruz1630.html"
-    },
-    {
-     "label": "PARES reference to 1635 general cipher",
-     "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12742720/imprimir"
-    },
-    {
-     "label": "Published historical study of related correspondence",
-     "href": "https://www.academia.edu/125629025/El_cardenal_del_rey_Gil_de_Albornoz_y_su_misi%C3%B3n_en_Italia_1630_1649_"
-    },
-    {
-     "label": "November audit and list of remaining exact witnesses",
-     "href": "https://github.com/dbourdeau/cyphersolver/blob/main/targets/santacruz1635/NOTES.md"
-    }
-   ],
-   "ark": "",
-   "scored": "vetted",
-   "repository": "ahnob",
-   "vetting_note": "Santa Cruz D.170, 3 September 1635, shares date and correspondence with D.202 and its decipherment D.203 under another PARES parent. The old item-level unread list does not settle same-message overlap. Hold pending original comparison.",
-   "vetting_held": {
-    "date": "2026-12-06",
+   },
+   "vetting": {
+    "date": "2026-12-08",
     "by": "dbourdeau with Codex",
+    "verdict": "duplicate",
     "seen": {
-     "kind": "not online",
-     "where": "https://github.com/dbourdeau/cyphersolver/blob/main/targets/santacruz1635/NOTES.md",
-     "extent": "C.51 D.170, one separately numbered document. Parent images known to exist but their exact folios did not load during this pass.",
-     "cipher": "Prior audit flags one ciphered document without decipherment. Same-day D.202 is the separately numbered cipher with its own identified reading, D.203."
+     "kind": "scan",
+     "where": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/12877458",
+     "extent": "PARES images 32–35 show D.73 and D.74, and images 41–42 show D.77. The three stamped witnesses preserve the same message.",
+     "cipher": "Mixed numbers and letter-shaped signs, including ht set p g xaf 47 29 44 ye g 48 hi. This sample omits or approximates ambiguous marks."
     },
     "prior_art": {
-     "decode": "Checked the exact archive identifier, PARES parent and sender/recipient/date; no matching published case located.",
-     "tomokiyo": "No exact item located in related cipher searches aimed at Cryptiana.",
-     "lasry": "No same document number or PARES parent in current active catalogue/leads. The project has published the decoding of exact C.50 D.213 and documented C.51 D.179 and D.194 in issue #183, all separately identified.",
-     "edition": "Prior audit flags one ciphered document without decipherment. Same-day D.202 is the separately numbered cipher with its own identified reading, D.203.",
-     "literature": "The October archive audit and its November follow-up both leave this document open. Exact shelfmark and dates did not yield a later complete reading. The accessible Albornoz study concerns related affairs."
+     "decode": "No exact indexed record located.",
+     "tomokiyo": "No exact published solution located.",
+     "lasry": "No exact published solution located.",
+     "edition": "The official description marks D.73–74 and D.77 undeciphered. D.77 was held after a source audit pending exact cross-check. The compared facsimiles establish the duplicate grouping. Targeted date, correspondent and shelfmark searches located no matching complete reading.",
+     "literature": "Galende Díaz describes Philip IV’s cipher practice. No publication of the complete reading of this specific dispatch was identified."
     },
-    "key_check": "The published autumn-1635 alternate-syllabary key is a plausible match by date. The October and November notes flag this exact item for key application, and no use on a verified transcription was located.",
-    "duplicates": "Not in current active catalogue/leads. This exact witness number is distinguished in a historical grouped inventory. Prior audit flags one ciphered document without decipherment. Same-day D.202 is the separately numbered cipher with its own identified reading, D.203.",
+    "key_check": "Compare the neighboring paired Spanish correspondence for a contemporary key. No full reading of this specific cipher was located.",
+    "duplicates": "Three witnesses to one letter. D.73 and D.74 repeat the cipher throughout, while the quadruplicate D.77 joins the same cipher sequence after an additional clear phrase. Both versions preserve the sequence far 109 42 set … xel ab sat ex 48 … 49 pax I m 47 18 27 xel sit om. Do not count D.74 or D.77 separately. The same-date D.75 is a distinct enclosured letter addressed to Quiroga. No matching catalogue row under the same stamped shelfmark.",
     "searches": [
      {
-      "query": "AHNOB SANTA CRUZ C.51 D.170 Philip IV 3 September 1635 cifrada 12878189",
-      "result": "Exact archive witness and open status corroborated by the documented audit. No later matching reading found."
+      "query": "\"SANTA CRUZ,C.51,D.73\" \"marqués de Santa Cruz\" \"1632\" carta descifrada 12877458",
+      "result": "No complete reading located."
      }
     ],
-    "source_correction": "Santa Cruz D.170, 3 September 1635, shares date and correspondence with D.202 and its decipherment D.203 under another PARES parent. The old item-level unread list does not settle same-message overlap. Hold pending original comparison."
+    "closed": "D.77 is the quadruplicate of the exact D.73 cipher. Their matching original scans and cipher runs are grouped in catalogue #5486."
    }
   },
   {
@@ -67041,7 +66997,7 @@
    "shelfmark": "AHNOB, SANTA CRUZ,C.51,D.159; parent PARES 12878189",
    "folio_note": "One separately numbered document in PARES parent record 12878189. Listed by the prior image-and-register audit as a separately numbered letter marked undeciphered. The exact date within any displayed range remains unchecked.",
    "cls": "C",
-   "status": "Held after source audit. Exact item-level primary cipher clause and date were not independently retrieved. PARES confirms the parent shelfmark and date range only. The project item list is a lead, not the quoted original archive description required for archive-access admission. Hold pending the exact official entry or original manuscript.",
+   "status": "Same stamped manuscript as catalogue #5442, which links to the verified ciphertext scan and exact image range.",
    "why": "Separately described cipher letter in Spanish Habsburg military and diplomatic correspondence.",
    "importance": 3,
    "solvability": 4,
@@ -67077,6 +67033,10 @@
     {
      "label": "November audit and list of remaining exact witnesses",
      "href": "https://github.com/dbourdeau/cyphersolver/blob/main/targets/santacruz1635/NOTES.md"
+    },
+    {
+     "label": "Catalogue case #5442",
+     "href": "https://cyphersolver.com/solve/5442.html"
     }
    ],
    "ark": "",
@@ -67108,6 +67068,33 @@
      }
     ],
     "source_correction": "Exact item-level primary cipher clause and date were not independently retrieved. PARES confirms the parent shelfmark and date range only. The project item list is a lead, not the quoted original archive description required for archive-access admission. Hold pending the exact official entry or original manuscript."
+   },
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "duplicate",
+    "seen": {
+     "kind": "scan",
+     "where": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/12878189",
+     "extent": "PARES gallery images 14–15, stamped original SANTA CRUZ,C.51,D.159.",
+     "cipher": "Mixed numbers and letter-shaped signs, including 146 ne xa he aa 85 ne sol. This sample omits or approximates ambiguous marks."
+    },
+    "prior_art": {
+     "decode": "No exact indexed record located.",
+     "tomokiyo": "No exact published solution located.",
+     "lasry": "No exact published solution located.",
+     "edition": "PARES calls the ciphertext undeciphered. Targeted date, correspondent and shelfmark searches located no matching complete reading.",
+     "literature": "Galende Díaz describes Philip IV’s cipher practice. No publication of the complete reading of this specific dispatch was identified."
+    },
+    "key_check": "Compare the neighboring paired Spanish correspondence for a contemporary key. No full reading of this specific cipher was located.",
+    "duplicates": "Cipher begins mid-sentence after the clear reference to Cardinal Albornoz holding the king's place as lieutenant-general of Milan. The letter closes with an instruction to acknowledge the dispatch. No matching catalogue row under the same stamped shelfmark.",
+    "searches": [
+     {
+      "query": "\"SANTA CRUZ,C.51,D.159\" \"marqués de Santa Cruz\" \"1635\" carta descifrada 12878189",
+      "result": "No complete reading located."
+     }
+    ],
+    "closed": "Same stamped manuscript as catalogue #5442, which links to the verified ciphertext scan and exact image range."
    }
   },
   {
@@ -67124,7 +67111,7 @@
    "shelfmark": "AHNOB, SANTA CRUZ,C.51,D.161; parent PARES 12878189",
    "folio_note": "One separately numbered document in PARES parent record 12878189. Listed by the prior image-and-register audit as a separately numbered letter marked undeciphered. The exact date within any displayed range remains unchecked.",
    "cls": "C",
-   "status": "Held after source audit. Exact item-level primary cipher clause and date were not independently retrieved. PARES confirms the parent shelfmark and date range only. The project item list is a lead, not the quoted original archive description required for archive-access admission. Hold pending the exact official entry or original manuscript.",
+   "status": "Same stamped manuscript as catalogue #5443, which links to the verified ciphertext scan and exact image range.",
    "why": "Separately described cipher letter in Spanish Habsburg military and diplomatic correspondence.",
    "importance": 3,
    "solvability": 4,
@@ -67160,6 +67147,10 @@
     {
      "label": "November audit and list of remaining exact witnesses",
      "href": "https://github.com/dbourdeau/cyphersolver/blob/main/targets/santacruz1635/NOTES.md"
+    },
+    {
+     "label": "Catalogue case #5443",
+     "href": "https://cyphersolver.com/solve/5443.html"
     }
    ],
    "ark": "",
@@ -67191,6 +67182,33 @@
      }
     ],
     "source_correction": "Exact item-level primary cipher clause and date were not independently retrieved. PARES confirms the parent shelfmark and date range only. The project item list is a lead, not the quoted original archive description required for archive-access admission. Hold pending the exact official entry or original manuscript."
+   },
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "duplicate",
+    "seen": {
+     "kind": "scan",
+     "where": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/12878189",
+     "extent": "PARES gallery images 18–19, stamped original SANTA CRUZ,C.51,D.161.",
+     "cipher": "Mixed numbers and letter-shaped signs, including T ni 30 o l no [glyph] l v 29 l 53. This sample omits or approximates ambiguous marks."
+    },
+    "prior_art": {
+     "decode": "No exact indexed record located.",
+     "tomokiyo": "No exact published solution located.",
+     "lasry": "No exact published solution located.",
+     "edition": "PARES calls this dispatch undeciphered. Targeted date, correspondent and shelfmark searches located no matching complete reading.",
+     "literature": "Galende Díaz describes Philip IV’s cipher practice. No publication of the complete reading of this specific dispatch was identified."
+    },
+    "key_check": "Compare the neighboring paired Spanish correspondence for a contemporary key. No full reading of this specific cipher was located.",
+    "duplicates": "Clear framing says that the Count-Duke had reported a letter sent by the marquis from Messina on 13 May. The remainder before the date is cipher. No matching catalogue row under the same stamped shelfmark.",
+    "searches": [
+     {
+      "query": "\"SANTA CRUZ,C.51,D.161\" \"marqués de Santa Cruz\" \"1635\" carta descifrada 12878189",
+      "result": "No complete reading located."
+     }
+    ],
+    "closed": "Same stamped manuscript as catalogue #5443, which links to the verified ciphertext scan and exact image range."
    }
   },
   {
@@ -67207,7 +67225,7 @@
    "shelfmark": "AHNOB, SANTA CRUZ,C.51,D.164; parent PARES 12878189",
    "folio_note": "One separately numbered document in PARES parent record 12878189. Listed by the prior image-and-register audit as a separately numbered letter marked undeciphered. The exact date within any displayed range remains unchecked.",
    "cls": "C",
-   "status": "Held after source audit. Exact item-level primary cipher clause and date were not independently retrieved. PARES confirms the parent shelfmark and date range only. The project item list is a lead, not the quoted original archive description required for archive-access admission. Hold pending the exact official entry or original manuscript.",
+   "status": "Same stamped manuscript as catalogue #5444, which links to the verified ciphertext scan and exact image range.",
    "why": "Separately described cipher letter in Spanish Habsburg military and diplomatic correspondence.",
    "importance": 3,
    "solvability": 4,
@@ -67243,6 +67261,10 @@
     {
      "label": "November audit and list of remaining exact witnesses",
      "href": "https://github.com/dbourdeau/cyphersolver/blob/main/targets/santacruz1635/NOTES.md"
+    },
+    {
+     "label": "Catalogue case #5444",
+     "href": "https://cyphersolver.com/solve/5444.html"
     }
    ],
    "ark": "",
@@ -67274,6 +67296,147 @@
      }
     ],
     "source_correction": "Exact item-level primary cipher clause and date were not independently retrieved. PARES confirms the parent shelfmark and date range only. The project item list is a lead, not the quoted original archive description required for archive-access admission. Hold pending the exact official entry or original manuscript."
+   },
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "duplicate",
+    "seen": {
+     "kind": "scan",
+     "where": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/12878189",
+     "extent": "PARES gallery images 24–29 preserve the cipher-bearing text. Image 30 is filed with the stamped SANTA CRUZ,C.51,D.164.",
+     "cipher": "Mixed numbers and letter-shaped signs, including ne tt 146 2 ne 218. This sample omits or approximates ambiguous marks."
+    },
+    "prior_art": {
+     "decode": "No exact indexed record located.",
+     "tomokiyo": "No exact published solution located.",
+     "lasry": "No exact published solution located.",
+     "edition": "PARES calls this dispatch undeciphered. It is a residual target because the original preserves scattered interlinear readings. Targeted date, correspondent and shelfmark searches located no matching complete reading.",
+     "literature": "Galende Díaz describes Philip IV’s cipher practice. No publication of the complete reading of this specific dispatch was identified."
+    },
+    "key_check": "Compare the neighboring paired Spanish correspondence for a contemporary key. No full reading of this specific cipher was located.",
+    "duplicates": "Mixed clear and cipher text has scattered glosses such as del estado de Milan over the sample sequence. The ensuing cipher-heavy pages contain long unglossed runs. The physical closing date reads 14 August. The parent description gives conflicting July and August dates. No matching catalogue row under the same stamped shelfmark.",
+    "searches": [
+     {
+      "query": "\"SANTA CRUZ,C.51,D.164\" \"marqués de Santa Cruz\" \"1635\" carta descifrada 12878189",
+      "result": "No complete reading located."
+     }
+    ],
+    "closed": "Same stamped manuscript as catalogue #5444, which links to the verified ciphertext scan and exact image range."
+   }
+  },
+  {
+   "id": 4407,
+   "counted": false,
+   "year": 1635,
+   "date": "3 September 1635",
+   "title": "Philip IV to the Marquis of Santa Cruz, cipher letter, 3 September 1635 (C.51 D.170)",
+   "correspondents": "Philip IV → Álvaro de Bazán, II marqués de Santa Cruz",
+   "place": "Spanish royal military correspondence",
+   "language": "Spanish",
+   "region": "Italy",
+   "period": "1611-1650",
+   "shelfmark": "AHNOB, SANTA CRUZ,C.51,D.170; parent PARES 12878189",
+   "folio_note": "One separately numbered document in PARES parent record 12878189. Prior audit flags one ciphered document without decipherment. Same-day D.202 is the separately numbered cipher with its own identified reading, D.203. The exact date within any displayed range remains unchecked.",
+   "cls": "C",
+   "status": "Same stamped manuscript as catalogue #5445, where the original and the different same-day letter D.202 are compared.",
+   "why": "Separately described cipher letter in Spanish Habsburg military and diplomatic correspondence.",
+   "importance": 3,
+   "solvability": 4,
+   "difficulty": 3,
+   "score_note": "Same-series cipher and clear pairs are documented. Application to this particular witness remains unchecked.",
+   "verify": "Open the complete parent scans and identify this document by docket and date. Compare with nearby explicitly deciphered letters and applicable key tables.",
+   "source": "Archivo Histórico de la Nobleza, Archivo de los Marqueses de Santa Cruz, PARES",
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "access_note": "The parent unit historically had online images. Exact document scans did not load or were not inspected in this pass.",
+   "links": [
+    {
+     "label": "PARES official parent inventory, D.170",
+     "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12878189"
+    },
+    {
+     "label": "Prior exact inventory audit and 1635 cipher readings",
+     "href": "https://github.com/dbourdeau/cyphersolver/issues/183"
+    },
+    {
+     "label": "Published 1629–32 key and separate D.213 reading",
+     "href": "https://cyphersolver.com/santacruz1630.html"
+    },
+    {
+     "label": "PARES reference to 1635 general cipher",
+     "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12742720/imprimir"
+    },
+    {
+     "label": "Published historical study of related correspondence",
+     "href": "https://www.academia.edu/125629025/El_cardenal_del_rey_Gil_de_Albornoz_y_su_misi%C3%B3n_en_Italia_1630_1649_"
+    },
+    {
+     "label": "November audit and list of remaining exact witnesses",
+     "href": "https://github.com/dbourdeau/cyphersolver/blob/main/targets/santacruz1635/NOTES.md"
+    },
+    {
+     "label": "Catalogue case #5445",
+     "href": "https://cyphersolver.com/solve/5445.html"
+    }
+   ],
+   "ark": "",
+   "scored": "vetted",
+   "repository": "ahnob",
+   "vetting_note": "Santa Cruz D.170, 3 September 1635, shares date and correspondence with D.202 and its decipherment D.203 under another PARES parent. The old item-level unread list does not settle same-message overlap. Hold pending original comparison.",
+   "vetting_held": {
+    "date": "2026-12-06",
+    "by": "dbourdeau with Codex",
+    "seen": {
+     "kind": "not online",
+     "where": "https://github.com/dbourdeau/cyphersolver/blob/main/targets/santacruz1635/NOTES.md",
+     "extent": "C.51 D.170, one separately numbered document. Parent images known to exist but their exact folios did not load during this pass.",
+     "cipher": "Prior audit flags one ciphered document without decipherment. Same-day D.202 is the separately numbered cipher with its own identified reading, D.203."
+    },
+    "prior_art": {
+     "decode": "Checked the exact archive identifier, PARES parent and sender/recipient/date; no matching published case located.",
+     "tomokiyo": "No exact item located in related cipher searches aimed at Cryptiana.",
+     "lasry": "No same document number or PARES parent in current active catalogue/leads. The project has published the decoding of exact C.50 D.213 and documented C.51 D.179 and D.194 in issue #183, all separately identified.",
+     "edition": "Prior audit flags one ciphered document without decipherment. Same-day D.202 is the separately numbered cipher with its own identified reading, D.203.",
+     "literature": "The October archive audit and its November follow-up both leave this document open. Exact shelfmark and dates did not yield a later complete reading. The accessible Albornoz study concerns related affairs."
+    },
+    "key_check": "The published autumn-1635 alternate-syllabary key is a plausible match by date. The October and November notes flag this exact item for key application, and no use on a verified transcription was located.",
+    "duplicates": "Not in current active catalogue/leads. This exact witness number is distinguished in a historical grouped inventory. Prior audit flags one ciphered document without decipherment. Same-day D.202 is the separately numbered cipher with its own identified reading, D.203.",
+    "searches": [
+     {
+      "query": "AHNOB SANTA CRUZ C.51 D.170 Philip IV 3 September 1635 cifrada 12878189",
+      "result": "Exact archive witness and open status corroborated by the documented audit. No later matching reading found."
+     }
+    ],
+    "source_correction": "Santa Cruz D.170, 3 September 1635, shares date and correspondence with D.202 and its decipherment D.203 under another PARES parent. The old item-level unread list does not settle same-message overlap. Hold pending original comparison."
+   },
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "duplicate",
+    "seen": {
+     "kind": "scan",
+     "where": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/12878189",
+     "extent": "PARES gallery images 59–61, stamped original SANTA CRUZ,C.51,D.170.",
+     "cipher": "Mixed numbers and letter-shaped signs, including T ir g h [glyph] no 53. This sample omits or approximates ambiguous marks."
+    },
+    "prior_art": {
+     "decode": "No exact indexed record located.",
+     "tomokiyo": "No exact published solution located.",
+     "lasry": "No exact published solution located.",
+     "edition": "PARES calls this dispatch undeciphered. Targeted date, correspondent and shelfmark searches located no matching complete reading.",
+     "literature": "Issue #183 considered nearby correspondence, identifies this exact stamped dispatch as still open and provides an autumn 1635 key which may be applicable. The key’s reading of this exact dispatch was not established. https://github.com/dbourdeau/cyphersolver/issues/183"
+    },
+    "key_check": "Issue #183 considered nearby correspondence, identifies this exact stamped dispatch as still open and provides an autumn 1635 key which may be applicable. The key’s reading of this exact dispatch was not established. https://github.com/dbourdeau/cyphersolver/issues/183",
+    "duplicates": "D.170 opens immediately in cipher after the honorific. The separately worded D.202 starts in clear with a letter from the Count of Monterrey and has different cipher openings and clear framing. Its matched running decipherment, D.203, is on PARES 12878378 image 13. D.202 covers images 10–12 of that file. D.170 cipher is on PARES 12878189 images 59–60. Issue #183 likewise identifies D.170 as unread.",
+    "searches": [
+     {
+      "query": "\"SANTA CRUZ,C.51,D.170\" \"marqués de Santa Cruz\" \"1635\" carta descifrada 12878189",
+      "result": "No complete reading located."
+     }
+    ],
+    "closed": "Same stamped manuscript as catalogue #5445, where the original and the different same-day letter D.202 are compared."
    }
   },
   {
@@ -67290,7 +67453,7 @@
    "shelfmark": "AHNOB, SANTA CRUZ,C.51,D.201; parent PARES 12878378",
    "folio_note": "One separately numbered document in PARES parent record 12878378. The prior audit attributes this separately numbered cipher to the Cardinal-Infante at Brussels. Neighboring royal cipher D.200 has its own separately recognized decipherment, D.204. The exact date within any displayed range remains unchecked.",
    "cls": "C",
-   "status": "Held after source audit. Exact item-level primary cipher clause and date were not independently retrieved. PARES confirms the parent shelfmark and date range only. The project item list is a lead, not the quoted original archive description required for archive-access admission. Hold pending the exact official entry or original manuscript.",
+   "status": "Same stamped manuscript as catalogue #5447, which links to the verified ciphertext scan and exact image range.",
    "why": "Separately described cipher letter in Spanish Habsburg military and diplomatic correspondence.",
    "importance": 3,
    "solvability": 4,
@@ -67326,6 +67489,10 @@
     {
      "label": "November audit and list of remaining exact witnesses",
      "href": "https://github.com/dbourdeau/cyphersolver/blob/main/targets/santacruz1635/NOTES.md"
+    },
+    {
+     "label": "Catalogue case #5447",
+     "href": "https://cyphersolver.com/solve/5447.html"
     }
    ],
    "ark": "",
@@ -67357,6 +67524,33 @@
      }
     ],
     "source_correction": "Exact item-level primary cipher clause and date were not independently retrieved. PARES confirms the parent shelfmark and date range only. The project item list is a lead, not the quoted original archive description required for archive-access admission. Hold pending the exact official entry or original manuscript."
+   },
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "duplicate",
+    "seen": {
+     "kind": "scan",
+     "where": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/12878378",
+     "extent": "PARES gallery images 8–9, stamped original SANTA CRUZ,C.51,D.201.",
+     "cipher": "Mixed numbers and letter-shaped signs, including I xo h ni p h la ar no d er 46. This sample omits or approximates ambiguous marks."
+    },
+    "prior_art": {
+     "decode": "No exact indexed record located.",
+     "tomokiyo": "No exact published solution located.",
+     "lasry": "No exact published solution located.",
+     "edition": "PARES calls this dispatch undeciphered. Targeted date, correspondent and shelfmark searches located no matching complete reading.",
+     "literature": "Galende Díaz describes Philip IV’s cipher practice. No publication of the complete reading of this specific dispatch was identified."
+    },
+    "key_check": "Compare the neighboring paired Spanish correspondence for a contemporary key. No full reading of this specific cipher was located.",
+    "duplicates": "A full page of cipher appears directly after the honorific, followed by the Brussels date and signatures of the Cardinal-Infante and Martín de Axpe. Its origin and sender differ from surrounding Madrid letters. No matching catalogue row under the same stamped shelfmark.",
+    "searches": [
+     {
+      "query": "\"SANTA CRUZ,C.51,D.201\" \"marqués de Santa Cruz\" \"1635\" carta descifrada 12878378",
+      "result": "No complete reading located."
+     }
+    ],
+    "closed": "Same stamped manuscript as catalogue #5447, which links to the verified ciphertext scan and exact image range."
    }
   },
   {
@@ -67456,7 +67650,7 @@
    "shelfmark": "AHNOB, SANTA CRUZ,C.51,D.215; parent PARES 12878378",
    "folio_note": "One separately numbered document in PARES parent record 12878378. The prior audit lists this exact independently numbered cipher as unchecked and marked undeciphered. D.214 is explicitly the reading of D.213. The exact date within any displayed range remains unchecked.",
    "cls": "C",
-   "status": "Held after source audit. Exact item-level primary cipher clause and date were not independently retrieved. PARES confirms the parent shelfmark and date range only. The project item list is a lead, not the quoted original archive description required for archive-access admission. Hold pending the exact official entry or original manuscript.",
+   "status": "Same stamped manuscript as catalogue #5448, which links to the verified ciphertext scan and exact image range.",
    "why": "Separately described cipher letter in Spanish Habsburg military and diplomatic correspondence.",
    "importance": 3,
    "solvability": 4,
@@ -67492,6 +67686,10 @@
     {
      "label": "November audit and list of remaining exact witnesses",
      "href": "https://github.com/dbourdeau/cyphersolver/blob/main/targets/santacruz1635/NOTES.md"
+    },
+    {
+     "label": "Catalogue case #5448",
+     "href": "https://cyphersolver.com/solve/5448.html"
     }
    ],
    "ark": "",
@@ -67523,299 +67721,188 @@
      }
     ],
     "source_correction": "Exact item-level primary cipher clause and date were not independently retrieved. PARES confirms the parent shelfmark and date range only. The project item list is a lead, not the quoted original archive description required for archive-access admission. Hold pending the exact official entry or original manuscript."
+   },
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "duplicate",
+    "seen": {
+     "kind": "scan",
+     "where": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/12878378",
+     "extent": "PARES gallery images 52–54, stamped original SANTA CRUZ,C.51,D.215.",
+     "cipher": "Mixed numbers and letter-shaped signs, including men h ne 178 69 13. This sample omits or approximates ambiguous marks."
+    },
+    "prior_art": {
+     "decode": "No exact indexed record located.",
+     "tomokiyo": "No exact published solution located.",
+     "lasry": "No exact published solution located.",
+     "edition": "PARES calls D.215 undeciphered. Targeted date, correspondent and shelfmark searches located no matching complete reading.",
+     "literature": "Galende Díaz describes Philip IV’s cipher practice. No publication of the complete reading of this specific dispatch was identified."
+    },
+    "key_check": "Compare the neighboring paired Spanish correspondence for a contemporary key. No full reading of this specific cipher was located.",
+    "duplicates": "Two cipher-bearing faces preserve several sections interrupted by clear framing, followed by the royal signature and date. The preceding D.214 is captioned as the decipherment of D.213. No matching catalogue row under the same stamped shelfmark.",
+    "searches": [
+     {
+      "query": "\"SANTA CRUZ,C.51,D.215\" \"marqués de Santa Cruz\" \"1635\" carta descifrada 12878378",
+      "result": "No complete reading located."
+     }
+    ],
+    "closed": "Same stamped manuscript as catalogue #5448, which links to the verified ciphertext scan and exact image range."
    }
   },
   {
-   "id": 4380,
+   "id": 4420,
    "counted": false,
-   "year": 1585,
-   "date": "1585-06-14 to 1586-04",
-   "title": "Ercole Rondinelli’s enciphered France notices for the Este court, 1585–1586",
-   "correspondents": "Ercole Rondinelli → Cardinal Luigi d’Este and Este court",
-   "place": "France",
-   "region": "Italy",
-   "language": "Italian",
-   "period": "1560-1589",
-   "shelfmark": "Archivio di Stato di Modena, Archivio Segreto Estense, Cancelleria, Carteggio ambasciatori, Francia, b. 91, Ercole Rondinelli, avvisi attached to dispatches",
-   "folio_note": "The archive explicitly identifies a collection of cipher notices left with their corresponding dispatches. The row dates the original dispatches 14 June 1585–April 1586 and its remarks also mention news from 1587. The “notizie ed avvisi” date is not an item-level timestamp for each cipher notice.",
+   "year": 1660,
+   "date": "Undated, about 1659–1660",
+   "title": "Undeciphered letter about General George Monck's movements, Add MS 32093 f. 423",
+   "correspondents": "Unidentified",
+   "place": "England or Scotland",
+   "language": "Unverified",
+   "region": "England",
+   "period": "1651-1700",
+   "shelfmark": "British Library, Add MS 32093, f. 423, item 113",
+   "folio_note": "The archive calls the letter imperfect. The date is inferred from the attributed subject and neighboring dated items.",
    "cls": "C",
-   "access": "archive",
-   "status": "Held after source audit. The France inventory note discusses Rondinelli's correspondence across several years, including notices from 1587 onward, despite placement in the b.91 row. It does not locate an exact cipher witness in b.91 or date it to 1585–1586. Hold the broader b.91–95 lead pending exact cipher enclosure identification.",
-   "why": "Official inventory independently identifies the cipher and a precise archive request reference.",
+   "status": "Duplicate of catalogue 2923: BL Add MS 32093 f. 423, item 113, the same undated Monck movements fragment in the Malet papers. Repository wording differs but manuscript, folio, topic and archival item are identical.",
+   "why": "A cipher fragment on the movements of the general who led the army from Scotland to London during the Restoration.",
    "importance": 3,
    "solvability": 3,
    "difficulty": 3,
-   "score_note": "A reading requires access to the original and comparison with potentially related witnesses.",
-   "verify": "Request Archivio di Stato di Modena, Archivio Segreto Estense, Cancelleria, Carteggio ambasciatori, Francia, b. 91, Ercole Rondinelli, avvisi attached to dispatches. Inspect the original and adjacent correspondence for contemporary readings and key references.",
+   "score_note": "The mixed clear and cipher text may identify a likely correspondent if the archive can supply the folio.",
+   "verify": "Request f. 423 recto and verso, establish the clear text and surviving glyphs, and check comparable dates and code tables.",
+   "source": "British Library, Add MS 32093, State Papers from the reign of Charles I to the Restoration",
+   "seen": "finding aid",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "access_note": "The British Library catalogue has the exact folio. No public scan of the folio was located.",
    "links": [
     {
-     "label": "Official state archive inventory",
-     "href": "https://asmo.cultura.gov.it/fileadmin/risorse/strumenti_di_corredo/ASE_Cancelleria_ambasciatori_francia_rev.pdf#page=38"
+     "label": "British Library exact folio inventory, item 113",
+     "href": "https://searcharchives.bl.uk/catalog/040-002025830"
     },
     {
-     "label": "Comparative scholarship",
-     "href": "https://www.societatiburtinastoriaarte.it/STSA-resources/pubblicazioni/amst/AMST_1954.pdf#page=44"
+     "label": "Clarke Papers volume IV on Monck's correspondence and movements",
+     "href": "https://dev.oll.libertyfund.org/titles/firth-the-clarke-papers-selections-from-the-papers-of-william-clarke-vol-4/read"
     },
     {
-     "label": "Study of Estense ciphers and keys",
-     "href": "https://asmo.cultura.gov.it/fileadmin/risorse/didattica/Quante_storie_nella_storia/2020_cifrari/segrete_scritture.pdf#page=39"
+     "label": "Camden edition of Mordaunt correspondence and cipher notes",
+     "href": "https://www.cambridge.org/core/journals/camden-third-series/article/abs/materialls-for-history/26A3A951DBB6F2D4C6CF377386D709FA"
+    },
+    {
+     "label": "Cryptiana, ciphers of Charles II in exile",
+     "href": "https://cryptiana.web.fc2.com/code/charlesii.htm"
+    },
+    {
+     "label": "Cryptiana, cipher examples in the Thurloe papers",
+     "href": "https://cryptiana.web.fc2.com/code/thurloe.htm"
     }
    ],
-   "source": "Archivio Segreto Estense, Carteggio ambasciatori, Francia inventory, p. 37",
-   "seen": "finding aid",
-   "needs_archive_scan": "yes",
-   "ark": "",
-   "scored": "unvetted",
-   "repository": "asmo",
-   "vetting_note": "The France inventory note discusses Rondinelli's correspondence across several years, including notices from 1587 onward, despite placement in the b.91 row. It does not locate an exact cipher witness in b.91 or date it to 1585–1586. Hold the broader b.91–95 lead pending exact cipher enclosure identification.",
-   "vetting_held": {
+   "vetting": {
     "date": "2026-12-06",
     "by": "dbourdeau with Codex",
     "seen": {
      "kind": "not online",
-     "where": "Archivio di Stato di Modena, Archivio Segreto Estense, Cancelleria, Carteggio ambasciatori, Francia, b. 91, Ercole Rondinelli, avvisi attached to dispatches. Archivio Segreto Estense, Carteggio ambasciatori, Francia inventory, p. 37.",
-     "extent": "The archive explicitly identifies a collection of cipher notices left with their corresponding dispatches. The row dates the original dispatches 14 June 1585–April 1586 and its remarks also mention news from 1587. The “notizie ed avvisi” date is not an item-level timestamp for each cipher notice.",
-     "cipher": "Official archive inventory annotation “molti avvisi in cifra [...] uniti ai rispettivi dispacci”."
+     "where": "https://searcharchives.bl.uk/catalog/040-002025830",
+     "extent": "One imperfect, partly enciphered letter, f. 423, item 113.",
+     "cipher": "The British Library inventory says “Letter partly in cipher, undeciphered” and ascribes the subject to General Monck's movements in 1659 and 1660."
     },
     "prior_art": {
-     "decode": "No matching DECODE result surfaced for Archivio di Stato di Modena, Archivio Segreto Estense, Cancelleria, Carteggio ambasciatori, Francia, b. 91, Ercole Rondinelli, avvisi attached to dispatches.",
-     "tomokiyo": "No Cryptiana reading surfaced for Ercole Rondinelli’s enciphered France notices for the Este court, 1585–1586.",
-     "lasry": "No Lasry or HistoCrypt reading surfaced for Ercole Rondinelli’s enciphered France notices for the Este court, 1585–1586.",
-     "edition": "The 1954 Luigi d’Este study identifies Rondinelli as a household member and discusses the 1585 testament without a reading for the b. 91 cipher notices. The known solved Rondinelli letter to the Duke of Nevers, 11 November 1590, is a different recipient, date, and archive (BnF). The Modena archive lists notes attached to outgoing dispatches, so compare the individual enclosures and their covering letters.",
-     "literature": "The 1954 Luigi d’Este study identifies Rondinelli as a household member and discusses the 1585 testament without a reading for the b. 91 cipher notices. The known solved Rondinelli letter to the Duke of Nevers, 11 November 1590, is a different recipient, date, and archive (BnF). The Modena archive lists notes attached to outgoing dispatches, so compare the individual enclosures and their covering letters."
+     "decode": "Exact shelfmark/item and topic searches found no matching reading.",
+     "tomokiyo": "Charles II exile and Thurloe cipher surveys have nearby papers and public cases but no identified reading of this folio.",
+     "lasry": "No exact folio or manuscript shelfmark in the active catalogue or leads.",
+     "edition": "Firth's online Clarke Papers volume IV and the Camden Mordaunt edition show many different Monck letters. No exact item attributable to Add MS 32093 f. 423 found.",
+     "literature": "Exact manuscript identifier searches returned the library's own catalogue and name indexes. Current Restoration historiography and the printed correspondence editions provide related dated papers without this attribution."
     },
-    "key_check": "A key is documented in the separate BnF Rondinelli letter to Nevers in 1590. Its application to an earlier Este court circuit has not been established. Compare the b. 91 signs with the Archivio Segreto Estense Cifrario, not just the later French example.",
-    "duplicates": "Compared exact names, inventory subdivision and date against catalogue.json and research/leads.json. Parallel material and modern readings checked are noted in the edition field.",
+    "key_check": "Several Restoration royalist and Thurloe systems are published. There is no sample available to attribute this witness.",
+    "duplicates": "Duplicate of catalogue 2923: BL Add MS 32093 f. 423, item 113, the same undated Monck movements fragment in the Malet papers. Repository wording differs but manuscript, folio, topic and archival item are identical.",
     "searches": [
      {
-      "query": "Ercole Rondinelli’s enciphered France notices for the Este court, 1585–1586 Archivio di Stato di Modena, Archivio Segreto Estense, Cancelleria, Carteggio ambasciatori, Francia, b. 91, Ercole Rondinelli, avvisi attached to dispatches",
-      "result": "The 1954 Luigi d’Este study identifies Rondinelli as a household member and discusses the 1585 testament without a reading for the b. 91 cipher notices. The known solved Rondinelli letter to the Duke of Nevers, 11 November 1590, is a different recipient, date, and archive (BnF). The Modena archive lists notes attached to outgoing dispatches, so compare the individual enclosures and their covering letters."
+      "query": "\"32093\" \"423\" Monck cipher 1659 1660 decipherment Clarke Papers Cryptiana",
+      "result": "The library inventory confirms the open fragment and exact folio. Related printed papers had no attributable match."
      }
     ],
-    "source_correction": "The France inventory note discusses Rondinelli's correspondence across several years, including notices from 1587 onward, despite placement in the b.91 row. It does not locate an exact cipher witness in b.91 or date it to 1585–1586. Hold the broader b.91–95 lead pending exact cipher enclosure identification."
-   }
-  },
-  {
-   "id": 4557,
-   "counted": false,
-   "year": 1598,
-   "date": "24 September 1598",
-   "title": "François van Aerssen to Johan van Oldenbarnevelt, 24 September 1598",
-   "correspondents": "François van Aerssen in Paris to Johan van Oldenbarnevelt at The Hague",
-   "place": "Paris",
-   "language": "French",
-   "region": "Low Countries",
-   "period": "1589-1598",
-   "repository": "nanl",
-   "shelfmark": "Nationaal Archief, Johan van Oldenbarnevelt, NL-HaNA 3.01.14 inv. 2016, scans 0046–0047, cipher on 0046",
-   "folio_note": "Five mixed lines after a reference to the letter of the 11th. Dotted numerals and special signs include a lengthier run after clear 'de pouvoir' and a second run before 'je vous prie le haster'. No interlinear or marginal reading accompanies the cipher. The autograph closes at Paris on 24 September 1598 on scan 0047. The same packet contains an enclosure. Scans 0049–0050 contain an independently dated copy to the duc de Bouillon about Villeroy, Calais and spending, beginning 'J'ay depuis vostre depart de ceste ville parlé a Monsieur de Villeroy'. The cipher is in Aerssen's dispatch following a clear Savoy and Protestant report, rather than in the Bouillon copy. No unattached decipherment specific to the September 24 dispatch appears in the full 81-image inventory.",
-   "cls": "B",
-   "status": "Withdrawn from the new open-cipher count: applying the previously published Aerssen key reads the substance of the short cipher spans. Exact sign readings and remaining uncertainties are documented in the source review.",
-   "why": "An exact, dated instance of the Dutch agent's confidential reporting from Henri IV's court.",
-   "importance": 2,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "The original is online and same-volume contemporary decipherment witnesses can supply comparisons.",
-   "verify": "Transcribe and apply the published partial Aerssen key to the complete residual spans, then compare same-period French decipherment slips for additional values.",
-   "access": "online",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "source": "Nationaal Archief, Johan van Oldenbarnevelt, NL-HaNA 3.01.14 inv. 2016, scans 0046–0047, cipher on 0046",
-   "known": "Five mixed lines after a reference to the letter of the 11th. Dotted numerals and special signs include a lengthier run after clear 'de pouvoir' and a second run before 'je vous prie le haster'. No interlinear or marginal reading accompanies the cipher. The autograph closes at Paris on 24 September 1598 on scan 0047. The same packet contains an enclosure. Scans 0049–0050 contain an independently dated copy to the duc de Bouillon about Villeroy, Calais and spending, beginning 'J'ay depuis vostre depart de ceste ville parlé a Monsieur de Villeroy'. The cipher is in Aerssen's dispatch following a clear Savoy and Protestant report, rather than in the Bouillon copy. No unattached decipherment specific to the September 24 dispatch appears in the full 81-image inventory.",
-   "open": "Identify or recover the plaintext of the marked cipher spans.",
-   "links": [
-    {
-     "label": "Official cipher image",
-     "href": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.14/invnr/%402016/file/NL-HaNA_3.01.14_2016_0046"
-    },
-    {
-     "label": "Official continuation image",
-     "href": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.14/invnr/%402016/file/NL-HaNA_3.01.14_2016_0047"
-    },
-    {
-     "label": "Official finding aid, p. 421",
-     "href": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.14/download/pdf#page=421"
-    },
-    {
-     "label": "Haak's scholarly edition",
-     "href": "https://resources.huygens.knaw.nl/retroboeken/oldenbarnevelt/"
-    },
-    {
-     "label": "Van Deventer, Gedenkstukken II",
-     "href": "https://archive.org/details/gedenkstukkenva00unkngoog"
-    },
-    {
-     "label": "Vreede, Lettres et négociations",
-     "href": "https://archive.org/details/lettresetngoci00choa"
-    },
-    {
-     "label": "Cyphersolver reading for the other 1601 inventory",
-     "href": "https://cyphersolver.com/aerssen1601.html"
-    },
-    {
-     "label": "Published 1601 Aerssen key",
-     "href": "https://github.com/dbourdeau/cyphersolver/blob/main/targets/aerssen1601/key.tsv"
-    },
-    {
-     "label": "Buzanval–Oldenbarnevelt cipher key, separately filed",
-     "href": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.14/invnr/%402028/file/NL-HaNA_3.01.14_2028_0001"
-    }
-   ],
-   "vetting": {
-    "date": "2026-12-07",
-    "by": "dbourdeau, Codex archival research",
-    "verdict": "partly_read",
-    "seen": {
-     "kind": "scan",
-     "where": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.14/invnr/%402016/file/NL-HaNA_3.01.14_2016_0046",
-     "extent": "At least five mixed clear and cipher lines toward the foot of scan 0046, with roughly 30 separate numeric or graphic units distributed across several phrases.",
-     "cipher": "Five mixed lines after a reference to the letter of the 11th. Dotted numerals and special signs include a lengthier run after clear 'de pouvoir' and a second run before 'je vous prie le haster'. No interlinear or marginal reading accompanies the cipher. The autograph closes at Paris on 24 September 1598 on scan 0047."
-    },
-    "prior_art": {
-     "decode": "Checked public DECODE indexing for Aerssen, Oldenbarnevelt, inventory and 24 September 1598. No exact matching public record or reading surfaced.",
-     "tomokiyo": "Checked Cryptiana/Satoru by sender, recipient, and 24 September 1598. The indexed Cyphersolver result concerns inv. 2019 in 1601.",
-     "lasry": "Public scholarly cipher searches for Aerssen, Oldenbarnevelt, and 24 September 1598 produced no corresponding Lasry or HistoCrypt reading.",
-     "edition": "Haak, Bescheiden, RGP GS 80, pp. 465–502, covers the relevant period. The official inventory marks extracts printed by Haak with an asterisk, and this date is unmarked. Haak prints the solved 11 September cipher at p. 474, a 9 October dispatch with one figure left unresolved at p. 497, and a distinct 20 October dispatch at pp. 497–499. Van Deventer, Gedenkstukken II, 1598 documents and contents, prints the 29 May decipherment at pp. 248–250. Vreede's Lettres et négociations (1846), search by recipient, date and distinctive openings, yielded other 1598 state papers and no exact text. The 9 October dispatch refers back to the date under review as concerning the Maréchal de Bouillon. It does not supply the wording of the September cipher.",
-     "literature": "Checked the relevant early-modern cipher search results and Van Leuveren's study of diplomatic privacy in this correspondence. He cites a different 2 May 1598 dispatch from inventory 2026. No plaintext of the exact dated passage was identified."
-    },
-    "key_check": "Applied the published Aerssen 1601 derivation to scan 0046. 21+ after clear 'que' gives M. le Maréchal de Bouillon, and 28^ 6 67 gives 'de l'entreprise'. The later 9 October letter printed in Haak p. 497 confirms that the 24 September dispatch concerns Bouillon. The pasted 10 August crib independently gives 28^ as de. These spot readings cover only a few groups. Other phrases have unresolved readings. Haak RGP 80, pp. 397 and 446, cites a contemporary key in old Legatie-archief 611 IV with the 29 May 1598 letter. Its present shelfmark remains unresolved. The 'sleutel' named beside 10 August in the official finding aid is the scan 0031 decipherment worksheet, with cipher and French equivalents, and serves as a crib. Other separate sheets in this packet are dated contemporary readings. I viewed the three public images of the differently filed Buzanval–Oldenbarnevelt key, NA 3.01.14 inv. 2028. Its 23, 58, 40 and 20 give po, la, ze and te, which fail the exact Oct. test phrase read by the Aerssen key. It has different assignments.",
-    "duplicates": "Compared the repository catalogue and leads by 3.01.14, inv. 2016, sender, recipient, and 24 September 1598. The repository's Aerssen reading is May and June 1601 in inv. 2019. The manuscript witness is distinct.",
-    "searches": [
-     {
-      "query": "Aerssen Oldenbarnevelt 24 September 1598 Haak Van Deventer Vreede",
-      "result": "Haak, Bescheiden, RGP GS 80, pp. 465–502, covers the relevant period. The official inventory marks extracts printed by Haak with an asterisk, and this date is unmarked. Haak prints the solved 11 September cipher at p. 474, a 9 October dispatch with one figure left unresolved at p. 497, and a distinct 20 October dispatch at pp. 497–499. Van Deventer, Gedenkstukken II, 1598 documents and contents, prints the 29 May decipherment at pp. 248–250. Vreede's Lettres et négociations (1846), search by recipient, date and distinctive openings, yielded other 1598 state papers and no exact text. The 9 October dispatch refers back to the date under review as concerning the Maréchal de Bouillon. It does not supply the wording of the September cipher."
-     },
-     {
-      "query": "Aerssen 24 September 1598 cipher 3.01.14 DECODE Cryptiana",
-      "result": "Compared the repository catalogue and leads by 3.01.14, inv. 2016, sender, recipient, and 24 September 1598. The repository's Aerssen reading is May and June 1601 in inv. 2019. The manuscript witness is distinct."
-     },
-     {
-      "query": "Aerssen 1601 reconstructed key vs 1598 original and 3.01.14 inv. 2028 Buzanval key",
-      "result": "Applied the published Aerssen 1601 derivation to scan 0046. 21+ after clear 'que' gives M. le Maréchal de Bouillon, and 28^ 6 67 gives 'de l'entreprise'. The later 9 October letter printed in Haak p. 497 confirms that the 24 September dispatch concerns Bouillon. The pasted 10 August crib independently gives 28^ as de. These spot readings cover only a few groups. Other phrases have unresolved readings."
-     }
-    ],
-    "key_in_volume": "Scan 0031 of the 10 August letter contains a worked cipher/plaintext sheet. Its readings support control values but do not cover the target passages.",
-    "key_held": "The published partial 1601 Aerssen reconstruction fits selected 1598 groups. The late sixteenth-century key in inv. 2028 belongs to the Buzanval correspondence and gives incompatible values.",
-    "reading_check": "Follow-up application of the held 1601 key reads the Bouillon enterprise passage and the prospect of surrender; this is existing-key application, not a claim of a new cipher break. The item is no longer counted among new open cases.",
-    "reading_note": "Existing partial Aerssen key and the surrounding original recover the substance. On 0046, Bouillon and Aerssen await the advice of unresolved figure 34+ to execute an enterprise of great consequence, secretly planned. Aerssen discusses want of relief and hastening the attempt. The manuscript's plain continuation 0047 describes a man apparently recruited by the Cardinal to enter a frontier garrison and warns about Breda. The coded text includes a final conventional reference to Bouillon. The title's ca. 30-group cipher cluster has roughly 38 groups across both scans, of which several in the last stretch and the identity of 34+ remain uncertain."
+    "verdict": "duplicate",
+    "closed": "Duplicate of catalogue 2923: BL Add MS 32093 f. 423, item 113, the same undated Monck movements fragment in the Malet papers. Repository wording differs but manuscript, folio, topic and archival item are identical."
    },
    "ark": "",
-   "scored": "vetted"
+   "scored": "vetted",
+   "repository": "bl"
   },
   {
-   "id": 4558,
+   "id": 4449,
    "counted": false,
-   "year": 1598,
-   "date": "30 October 1598",
-   "title": "François van Aerssen to Johan van Oldenbarnevelt, 30 October 1598",
-   "correspondents": "François van Aerssen in Paris to Johan van Oldenbarnevelt at The Hague",
-   "place": "Paris",
-   "language": "French",
-   "region": "Low Countries",
-   "period": "1589-1598",
-   "repository": "nanl",
-   "shelfmark": "Nationaal Archief, Johan van Oldenbarnevelt, NL-HaNA 3.01.14 inv. 2016, scans 0079–0081, cipher on 0080–0081",
-   "folio_note": "Dotted numerals and marked graphic signs are interspersed with French prose. Letter labels above passages run into double letters, including oo, pp, qq and rr on 0081. No interlinear plaintext occurs on these images, and the archive sequence ends at scan 0081 with no separate reading for this letter. The finding aid puts the 30 October dispatch under 1598. The opening scan 0079 has a later handwritten date that looks like 1599. The text on 0081 discusses the recent death of the king of Spain and still-future wedding expenses of Madame, Henri IV's sister Catherine de Bourbon, who married on 31 January 1599. Both details support the archive's 1598 date. The extant final scan breaks off in mid-letter.",
-   "cls": "B",
-   "status": "Withdrawn from the new open-cipher count: a fuller application of the published Aerssen key reads substantial connected passages. Important gaps remain, but this is now a partly read case rather than an untouched new open cipher.",
-   "why": "An exact, dated instance of the Dutch agent's confidential reporting from Henri IV's court.",
+   "year": 1528,
+   "date": "17 June 1528",
+   "title": "Alonso Sánchez to Mercurino de Gattinara, cipher letter of 17 June 1528",
+   "correspondents": "Alonso Sánchez → Mercurino de Gattinara",
+   "place": "Venice",
+   "language": "Spanish",
+   "region": "Spain",
+   "period": "1497-1559",
+   "shelfmark": "Real Academia de la Historia, Colección Salazar y Castro, A-42, f. 443, inventory 6502",
+   "folio_note": "Separate dated diplomatic letter to the imperial grand chancellor. The preceding same-day series 6498–6501 is addressed to Charles V and has its own decipherment of three witnesses.",
+   "cls": "C",
+   "status": "Published reading located in CSP Spain, vol. III part II, no. 462 (17 June 1528), translating the same Sánchez-to-Gattinara dispatch from cipher. The original inventory’s lack of an appended decipherment does not make the letter unread.",
+   "why": "An individually identified original-series diplomatic cipher whose clear reading remains to be verified.",
    "importance": 3,
    "solvability": 4,
    "difficulty": 3,
-   "score_note": "The original is online and same-volume contemporary decipherment witnesses can supply comparisons.",
-   "verify": "Transcribe and apply the published partial Aerssen key to the complete residual spans, then compare same-period French decipherment slips for additional values.",
-   "access": "online",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "source": "Nationaal Archief, Johan van Oldenbarnevelt, NL-HaNA 3.01.14 inv. 2016, scans 0079–0081, cipher on 0080–0081",
-   "known": "Dotted numerals and marked graphic signs are interspersed with French prose. Letter labels above passages run into double letters, including oo, pp, qq and rr on 0081. No interlinear plaintext occurs on these images, and the archive sequence ends at scan 0081 with no separate reading for this letter. The finding aid puts the 30 October dispatch under 1598. The opening scan 0079 has a later handwritten date that looks like 1599. The text on 0081 discusses the recent death of the king of Spain and still-future wedding expenses of Madame, Henri IV's sister Catherine de Bourbon, who married on 31 January 1599. Both details support the archive's 1598 date. The extant final scan breaks off in mid-letter.",
-   "open": "Identify or recover the plaintext of the marked cipher spans.",
+   "score_note": "The archival entry and related diplomatic correspondence give a concrete retrieval and key-comparison path.",
+   "verify": "Obtain the manuscript folios. Compare any contemporary decipherments and same-date witnesses before applying a related key.",
+   "source": "Royal Academy of History, official Salazar y Castro inventory, item 6502.",
+   "seen": "finding aid",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "access_note": "Read the exact official inventory in its searchable archival copy and available PDF indexing. Manuscript images were not located.",
    "links": [
     {
-     "label": "Official cipher image",
-     "href": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.14/invnr/%402016/file/NL-HaNA_3.01.14_2016_0080"
+     "label": "Royal Academy inventory, item 6502",
+     "href": "https://www.rah.es/wp-content/uploads/2016/11/SalazaryCastro_22_nov_2016.pdf#page=1217"
     },
     {
-     "label": "Dated opening image",
-     "href": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.14/invnr/%402016/file/NL-HaNA_3.01.14_2016_0079"
+     "label": "Searchable archival copy of the Royal Academy inventory",
+     "href": "https://archive.org/download/salazary-castro-22-nov-2016/SalazaryCastro_22_nov_2016_djvu.txt"
     },
     {
-     "label": "Official continuation image",
-     "href": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.14/invnr/%402016/file/NL-HaNA_3.01.14_2016_0081"
+     "label": "Related documentary edition or specialist study",
+     "href": "https://ciphers.jic.io/en/cipher/sanchez1523"
     },
     {
-     "label": "Official finding aid, p. 421",
-     "href": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.14/download/pdf#page=421"
-    },
-    {
-     "label": "Haak's scholarly edition",
-     "href": "https://resources.huygens.knaw.nl/retroboeken/oldenbarnevelt/"
-    },
-    {
-     "label": "Van Deventer, Gedenkstukken II",
-     "href": "https://archive.org/details/gedenkstukkenva00unkngoog"
-    },
-    {
-     "label": "Vreede, Lettres et négociations",
-     "href": "https://archive.org/details/lettresetngoci00choa"
-    },
-    {
-     "label": "Cyphersolver reading for the other 1601 inventory",
-     "href": "https://cyphersolver.com/aerssen1601.html"
-    },
-    {
-     "label": "Catherine de Bourbon's wedding chronology in Matthieu Lapointe's doctoral study",
-     "href": "https://docnum.univ-lorraine.fr/public/DDOC_T_2015_0029_LAPOINTE.pdf#page=105"
-    },
-    {
-     "label": "Published 1601 Aerssen key",
-     "href": "https://github.com/dbourdeau/cyphersolver/blob/main/targets/aerssen1601/key.tsv"
-    },
-    {
-     "label": "Buzanval–Oldenbarnevelt cipher key, separately filed",
-     "href": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.14/invnr/%402028/file/NL-HaNA_3.01.14_2028_0001"
+     "label": "Exact published reading, calendar no. 462",
+     "href": "https://www.british-history.ac.uk/cal-state-papers/spain/vol3/no2/pp712-725"
     }
    ],
    "vetting": {
-    "date": "2026-12-07",
-    "by": "dbourdeau, Codex archival research",
-    "verdict": "partly_read",
+    "date": "2026-12-06",
+    "by": "dbourdeau with Codex",
     "seen": {
-     "kind": "scan",
-     "where": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.14/invnr/%402016/file/NL-HaNA_3.01.14_2016_0080",
-     "extent": "Cipher recurs at the end of scan 0080 left, across nearly all of 0080 right, and in the first nine lines of 0081. Many separate cipher phrases contain well over 100 numeric or graphic groups.",
-     "cipher": "Dotted numerals and marked graphic signs are interspersed with French prose. Letter labels above passages run into double letters, including oo, pp, qq and rr on 0081. No interlinear plaintext occurs on these images, and the archive sequence ends at scan 0081 with no separate reading for this letter."
+     "kind": "not online",
+     "where": "https://www.rah.es/wp-content/uploads/2016/11/SalazaryCastro_22_nov_2016.pdf#page=1217; official inventory item 6502, A-42, f. 443",
+     "extent": "Separate dated diplomatic letter to the imperial grand chancellor. The preceding same-day series 6498–6501 is addressed to Charles V and has its own decipherment of three witnesses.",
+     "cipher": "Original, con algunas frases en cifra que no están descifradas a continuación."
     },
     "prior_art": {
-     "decode": "Checked public DECODE indexing for Aerssen, Oldenbarnevelt, inventory and 30 October 1598. No exact matching public record or reading surfaced.",
-     "tomokiyo": "Checked Cryptiana/Satoru by sender, recipient, and 30 October 1598. The indexed Cyphersolver result concerns inv. 2019 in 1601.",
-     "lasry": "Public scholarly cipher searches for Aerssen, Oldenbarnevelt, and 30 October 1598 produced no corresponding Lasry or HistoCrypt reading.",
-     "edition": "Haak, Bescheiden, RGP GS 80, pp. 465–502, covers the relevant period. The official inventory marks extracts printed by Haak with an asterisk, and this date is unmarked. Haak prints the solved 11 September cipher at p. 474, a 9 October dispatch with one figure left unresolved at p. 497, and a distinct 20 October dispatch at pp. 497–499. Van Deventer, Gedenkstukken II, 1598 documents and contents, prints the 29 May decipherment at pp. 248–250. Vreede's Lettres et négociations (1846), search by recipient, date and distinctive openings, yielded other 1598 state papers and no exact text.",
-     "literature": "Checked the relevant early-modern cipher search results and Van Leuveren's study of diplomatic privacy in this correspondence. He cites a different 2 May 1598 dispatch from inventory 2026. No plaintext of the exact dated passage was identified."
+     "decode": "No matching exact folio/date reading located in the catalogue and focused DECODE-style searches.",
+     "tomokiyo": "Tomokiyo's recovered 1522–1523 Sánchez table is an earlier comparator. This 1528 letter addresses Gattinara and has not been assigned to it.",
+     "lasry": "Focused exact shelfmark, correspondent and date checks did not identify a matching full reading.",
+     "edition": "Published reading located in CSP Spain, vol. III part II, no. 462 (17 June 1528), translating the same Sánchez-to-Gattinara dispatch from cipher. The original inventory’s lack of an appended decipherment does not make the letter unread.",
+     "literature": "Exact number, date, shelfmark and correspondents searched. The Kolosova study is primarily 1521–1527. The neighboring same-day decipherment 6501 is explicitly of Sánchez to Charles V. Earlier cited Sánchez solutions are from 1522–1523."
     },
-    "key_check": "Applied the published Aerssen 1601 derivation. At the end of scan 0080 left, 21+ after 'au retour de' gives the Maréchal de Bouillon. On 0080 right, 23 58 40 20 after 'le voudroient' reads 'a-vo-ue-r', and 109 28^ gives 'Monsieur de'. On 0081, 10+ reads 'le Roy'. The 10 August crib independently gives 28^ as de and 10+ as le Roy. These are spot readings, and the long run of remaining coded phrases still needs a complete reading. Haak RGP 80, pp. 397 and 446, cites a contemporary key in old Legatie-archief 611 IV with the 29 May 1598 letter. Its present shelfmark remains unresolved. The 'sleutel' named beside 10 August in the official finding aid is the scan 0031 decipherment worksheet, with cipher and French equivalents, and serves as a crib. Other separate sheets in this packet are dated contemporary readings. I viewed the three public images of the differently filed Buzanval–Oldenbarnevelt key, NA 3.01.14 inv. 2028. Its 23, 58, 40 and 20 give po, la, ze and te, which fail the exact Oct. test phrase read by the Aerssen key. It has different assignments.",
-    "duplicates": "Compared the repository catalogue and leads by 3.01.14, inv. 2016, sender, recipient, and 30 October 1598. The repository's Aerssen reading is May and June 1601 in inv. 2019. The manuscript witness is distinct.",
+    "key_check": "Tomokiyo's recovered 1522–1523 Sánchez table is an earlier comparator. This 1528 letter addresses Gattinara and has not been assigned to it.",
+    "duplicates": "Separate dated diplomatic letter to the imperial grand chancellor. The preceding same-day series 6498–6501 is addressed to Charles V and has its own decipherment of three witnesses. No matching active witness under the exact title, date and inventory number.",
     "searches": [
      {
-      "query": "Aerssen Oldenbarnevelt 30 October 1598 Haak Van Deventer Vreede",
-      "result": "Haak, Bescheiden, RGP GS 80, pp. 465–502, covers the relevant period. The official inventory marks extracts printed by Haak with an asterisk, and this date is unmarked. Haak prints the solved 11 September cipher at p. 474, a 9 October dispatch with one figure left unresolved at p. 497, and a distinct 20 October dispatch at pp. 497–499. Van Deventer, Gedenkstukken II, 1598 documents and contents, prints the 29 May decipherment at pp. 248–250. Vreede's Lettres et négociations (1846), search by recipient, date and distinctive openings, yielded other 1598 state papers and no exact text."
-     },
-     {
-      "query": "Aerssen 30 October 1598 cipher 3.01.14 DECODE Cryptiana",
-      "result": "Compared the repository catalogue and leads by 3.01.14, inv. 2016, sender, recipient, and 30 October 1598. The repository's Aerssen reading is May and June 1601 in inv. 2019. The manuscript witness is distinct."
-     },
-     {
-      "query": "Aerssen 1601 reconstructed key vs 1598 original and 3.01.14 inv. 2028 Buzanval key",
-      "result": "Applied the published Aerssen 1601 derivation. At the end of scan 0080 left, 21+ after 'au retour de' gives the Maréchal de Bouillon. On 0080 right, 23 58 40 20 after 'le voudroient' reads 'a-vo-ue-r', and 109 28^ gives 'Monsieur de'. On 0081, 10+ reads 'le Roy'. The 10 August crib independently gives 28^ as de and 10+ as le Roy. These are spot readings, and the long run of remaining coded phrases still needs a complete reading."
+      "query": "Salazar y Castro 6502 A-42, f. 443 Alonso Sánchez → Mercurino de Gattinara 17 June 1528 carta cifra descifrada",
+      "result": "Exact official cipher witness found. Related witnesses and editorial sources checked, with no exact decrypted copy identified."
      }
     ],
-    "key_in_volume": "Scan 0031 of the 10 August letter contains a worked cipher/plaintext sheet. Its readings support control values but do not cover the target passages.",
-    "key_held": "The published partial 1601 Aerssen reconstruction fits selected 1598 groups. The late sixteenth-century key in inv. 2028 belongs to the Buzanval correspondence and gives incompatible values.",
-    "reading_check": "Follow-up application of the existing 1601 key reads connected phrases about Bouillon enterprises, threats to the state, preserving peace and taking and defending a place. Several nomenclator values and fragmentary stretches remain uncertain. These are research comparison notes, not a validated new cryptanalytic result.",
-    "reading_note": "A wider application of the published partial Aerssen key reads connected substance on each of 0080L, 0080R and 0081. Readable runs include 'les entreprises' proposed by Bouillon, 'de cet estat auront à craindre', 'vinst à reussir', 'de troubler sa paix', 'de prise à noz partisans', 'de principauté de [107-prime]', 'avouer', 'à nostre estat et à son establissement', 'surprendre et defendre une place' and 'engager le Roy par connivence'. Other passages are fragmentary and 34+, 32+, 107-prime and 62 are unresolved. The three cipher-bearing page sides hold over 200 groups. A conservative minimum of two dozen group readings or values remain uncertain across the letter, including phrases at the beginning, the middle of 0080R and the opening of 0081. This is an approximate residual from a visual key comparison, not an accuracy measure or a complete edited transcription."
+    "verdict": "read",
+    "closed": "Published reading located in CSP Spain, vol. III part II, no. 462 (17 June 1528), translating the same Sánchez-to-Gattinara dispatch from cipher. The original inventory’s lack of an appended decipherment does not make the letter unread."
    },
    "ark": "",
-   "scored": "vetted"
+   "scored": "vetted",
+   "repository": "rah"
   },
   {
    "id": 4521,
@@ -68598,6 +68685,228 @@
    "scored": "vetted"
   },
   {
+   "id": 4557,
+   "counted": false,
+   "year": 1598,
+   "date": "24 September 1598",
+   "title": "François van Aerssen to Johan van Oldenbarnevelt, 24 September 1598",
+   "correspondents": "François van Aerssen in Paris to Johan van Oldenbarnevelt at The Hague",
+   "place": "Paris",
+   "language": "French",
+   "region": "Low Countries",
+   "period": "1589-1598",
+   "repository": "nanl",
+   "shelfmark": "Nationaal Archief, Johan van Oldenbarnevelt, NL-HaNA 3.01.14 inv. 2016, scans 0046–0047, cipher on 0046",
+   "folio_note": "Five mixed lines after a reference to the letter of the 11th. Dotted numerals and special signs include a lengthier run after clear 'de pouvoir' and a second run before 'je vous prie le haster'. No interlinear or marginal reading accompanies the cipher. The autograph closes at Paris on 24 September 1598 on scan 0047. The same packet contains an enclosure. Scans 0049–0050 contain an independently dated copy to the duc de Bouillon about Villeroy, Calais and spending, beginning 'J'ay depuis vostre depart de ceste ville parlé a Monsieur de Villeroy'. The cipher is in Aerssen's dispatch following a clear Savoy and Protestant report, rather than in the Bouillon copy. No unattached decipherment specific to the September 24 dispatch appears in the full 81-image inventory.",
+   "cls": "B",
+   "status": "Withdrawn from the new open-cipher count: applying the previously published Aerssen key reads the substance of the short cipher spans. Exact sign readings and remaining uncertainties are documented in the source review.",
+   "why": "An exact, dated instance of the Dutch agent's confidential reporting from Henri IV's court.",
+   "importance": 2,
+   "solvability": 3,
+   "difficulty": 3,
+   "score_note": "The original is online and same-volume contemporary decipherment witnesses can supply comparisons.",
+   "verify": "Transcribe and apply the published partial Aerssen key to the complete residual spans, then compare same-period French decipherment slips for additional values.",
+   "access": "online",
+   "seen": "image",
+   "needs_archive_scan": "no",
+   "source": "Nationaal Archief, Johan van Oldenbarnevelt, NL-HaNA 3.01.14 inv. 2016, scans 0046–0047, cipher on 0046",
+   "known": "Five mixed lines after a reference to the letter of the 11th. Dotted numerals and special signs include a lengthier run after clear 'de pouvoir' and a second run before 'je vous prie le haster'. No interlinear or marginal reading accompanies the cipher. The autograph closes at Paris on 24 September 1598 on scan 0047. The same packet contains an enclosure. Scans 0049–0050 contain an independently dated copy to the duc de Bouillon about Villeroy, Calais and spending, beginning 'J'ay depuis vostre depart de ceste ville parlé a Monsieur de Villeroy'. The cipher is in Aerssen's dispatch following a clear Savoy and Protestant report, rather than in the Bouillon copy. No unattached decipherment specific to the September 24 dispatch appears in the full 81-image inventory.",
+   "open": "Identify or recover the plaintext of the marked cipher spans.",
+   "links": [
+    {
+     "label": "Official cipher image",
+     "href": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.14/invnr/%402016/file/NL-HaNA_3.01.14_2016_0046"
+    },
+    {
+     "label": "Official continuation image",
+     "href": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.14/invnr/%402016/file/NL-HaNA_3.01.14_2016_0047"
+    },
+    {
+     "label": "Official finding aid, p. 421",
+     "href": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.14/download/pdf#page=421"
+    },
+    {
+     "label": "Haak's scholarly edition",
+     "href": "https://resources.huygens.knaw.nl/retroboeken/oldenbarnevelt/"
+    },
+    {
+     "label": "Van Deventer, Gedenkstukken II",
+     "href": "https://archive.org/details/gedenkstukkenva00unkngoog"
+    },
+    {
+     "label": "Vreede, Lettres et négociations",
+     "href": "https://archive.org/details/lettresetngoci00choa"
+    },
+    {
+     "label": "Cyphersolver reading for the other 1601 inventory",
+     "href": "https://cyphersolver.com/aerssen1601.html"
+    },
+    {
+     "label": "Published 1601 Aerssen key",
+     "href": "https://github.com/dbourdeau/cyphersolver/blob/main/targets/aerssen1601/key.tsv"
+    },
+    {
+     "label": "Buzanval–Oldenbarnevelt cipher key, separately filed",
+     "href": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.14/invnr/%402028/file/NL-HaNA_3.01.14_2028_0001"
+    }
+   ],
+   "vetting": {
+    "date": "2026-12-07",
+    "by": "dbourdeau, Codex archival research",
+    "verdict": "partly_read",
+    "seen": {
+     "kind": "scan",
+     "where": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.14/invnr/%402016/file/NL-HaNA_3.01.14_2016_0046",
+     "extent": "At least five mixed clear and cipher lines toward the foot of scan 0046, with roughly 30 separate numeric or graphic units distributed across several phrases.",
+     "cipher": "Five mixed lines after a reference to the letter of the 11th. Dotted numerals and special signs include a lengthier run after clear 'de pouvoir' and a second run before 'je vous prie le haster'. No interlinear or marginal reading accompanies the cipher. The autograph closes at Paris on 24 September 1598 on scan 0047."
+    },
+    "prior_art": {
+     "decode": "Checked public DECODE indexing for Aerssen, Oldenbarnevelt, inventory and 24 September 1598. No exact matching public record or reading surfaced.",
+     "tomokiyo": "Checked Cryptiana/Satoru by sender, recipient, and 24 September 1598. The indexed Cyphersolver result concerns inv. 2019 in 1601.",
+     "lasry": "Public scholarly cipher searches for Aerssen, Oldenbarnevelt, and 24 September 1598 produced no corresponding Lasry or HistoCrypt reading.",
+     "edition": "Haak, Bescheiden, RGP GS 80, pp. 465–502, covers the relevant period. The official inventory marks extracts printed by Haak with an asterisk, and this date is unmarked. Haak prints the solved 11 September cipher at p. 474, a 9 October dispatch with one figure left unresolved at p. 497, and a distinct 20 October dispatch at pp. 497–499. Van Deventer, Gedenkstukken II, 1598 documents and contents, prints the 29 May decipherment at pp. 248–250. Vreede's Lettres et négociations (1846), search by recipient, date and distinctive openings, yielded other 1598 state papers and no exact text. The 9 October dispatch refers back to the date under review as concerning the Maréchal de Bouillon. It does not supply the wording of the September cipher.",
+     "literature": "Checked the relevant early-modern cipher search results and Van Leuveren's study of diplomatic privacy in this correspondence. He cites a different 2 May 1598 dispatch from inventory 2026. No plaintext of the exact dated passage was identified."
+    },
+    "key_check": "Applied the published Aerssen 1601 derivation to scan 0046. 21+ after clear 'que' gives M. le Maréchal de Bouillon, and 28^ 6 67 gives 'de l'entreprise'. The later 9 October letter printed in Haak p. 497 confirms that the 24 September dispatch concerns Bouillon. The pasted 10 August crib independently gives 28^ as de. These spot readings cover only a few groups. Other phrases have unresolved readings. Haak RGP 80, pp. 397 and 446, cites a contemporary key in old Legatie-archief 611 IV with the 29 May 1598 letter. Its present shelfmark remains unresolved. The 'sleutel' named beside 10 August in the official finding aid is the scan 0031 decipherment worksheet, with cipher and French equivalents, and serves as a crib. Other separate sheets in this packet are dated contemporary readings. I viewed the three public images of the differently filed Buzanval–Oldenbarnevelt key, NA 3.01.14 inv. 2028. Its 23, 58, 40 and 20 give po, la, ze and te, which fail the exact Oct. test phrase read by the Aerssen key. It has different assignments.",
+    "duplicates": "Compared the repository catalogue and leads by 3.01.14, inv. 2016, sender, recipient, and 24 September 1598. The repository's Aerssen reading is May and June 1601 in inv. 2019. The manuscript witness is distinct.",
+    "searches": [
+     {
+      "query": "Aerssen Oldenbarnevelt 24 September 1598 Haak Van Deventer Vreede",
+      "result": "Haak, Bescheiden, RGP GS 80, pp. 465–502, covers the relevant period. The official inventory marks extracts printed by Haak with an asterisk, and this date is unmarked. Haak prints the solved 11 September cipher at p. 474, a 9 October dispatch with one figure left unresolved at p. 497, and a distinct 20 October dispatch at pp. 497–499. Van Deventer, Gedenkstukken II, 1598 documents and contents, prints the 29 May decipherment at pp. 248–250. Vreede's Lettres et négociations (1846), search by recipient, date and distinctive openings, yielded other 1598 state papers and no exact text. The 9 October dispatch refers back to the date under review as concerning the Maréchal de Bouillon. It does not supply the wording of the September cipher."
+     },
+     {
+      "query": "Aerssen 24 September 1598 cipher 3.01.14 DECODE Cryptiana",
+      "result": "Compared the repository catalogue and leads by 3.01.14, inv. 2016, sender, recipient, and 24 September 1598. The repository's Aerssen reading is May and June 1601 in inv. 2019. The manuscript witness is distinct."
+     },
+     {
+      "query": "Aerssen 1601 reconstructed key vs 1598 original and 3.01.14 inv. 2028 Buzanval key",
+      "result": "Applied the published Aerssen 1601 derivation to scan 0046. 21+ after clear 'que' gives M. le Maréchal de Bouillon, and 28^ 6 67 gives 'de l'entreprise'. The later 9 October letter printed in Haak p. 497 confirms that the 24 September dispatch concerns Bouillon. The pasted 10 August crib independently gives 28^ as de. These spot readings cover only a few groups. Other phrases have unresolved readings."
+     }
+    ],
+    "key_in_volume": "Scan 0031 of the 10 August letter contains a worked cipher/plaintext sheet. Its readings support control values but do not cover the target passages.",
+    "key_held": "The published partial 1601 Aerssen reconstruction fits selected 1598 groups. The late sixteenth-century key in inv. 2028 belongs to the Buzanval correspondence and gives incompatible values.",
+    "reading_check": "Follow-up application of the held 1601 key reads the Bouillon enterprise passage and the prospect of surrender; this is existing-key application, not a claim of a new cipher break. The item is no longer counted among new open cases.",
+    "reading_note": "Existing partial Aerssen key and the surrounding original recover the substance. On 0046, Bouillon and Aerssen await the advice of unresolved figure 34+ to execute an enterprise of great consequence, secretly planned. Aerssen discusses want of relief and hastening the attempt. The manuscript's plain continuation 0047 describes a man apparently recruited by the Cardinal to enter a frontier garrison and warns about Breda. The coded text includes a final conventional reference to Bouillon. The title's ca. 30-group cipher cluster has roughly 38 groups across both scans, of which several in the last stretch and the identity of 34+ remain uncertain."
+   },
+   "ark": "",
+   "scored": "vetted"
+  },
+  {
+   "id": 4558,
+   "counted": false,
+   "year": 1598,
+   "date": "30 October 1598",
+   "title": "François van Aerssen to Johan van Oldenbarnevelt, 30 October 1598",
+   "correspondents": "François van Aerssen in Paris to Johan van Oldenbarnevelt at The Hague",
+   "place": "Paris",
+   "language": "French",
+   "region": "Low Countries",
+   "period": "1589-1598",
+   "repository": "nanl",
+   "shelfmark": "Nationaal Archief, Johan van Oldenbarnevelt, NL-HaNA 3.01.14 inv. 2016, scans 0079–0081, cipher on 0080–0081",
+   "folio_note": "Dotted numerals and marked graphic signs are interspersed with French prose. Letter labels above passages run into double letters, including oo, pp, qq and rr on 0081. No interlinear plaintext occurs on these images, and the archive sequence ends at scan 0081 with no separate reading for this letter. The finding aid puts the 30 October dispatch under 1598. The opening scan 0079 has a later handwritten date that looks like 1599. The text on 0081 discusses the recent death of the king of Spain and still-future wedding expenses of Madame, Henri IV's sister Catherine de Bourbon, who married on 31 January 1599. Both details support the archive's 1598 date. The extant final scan breaks off in mid-letter.",
+   "cls": "B",
+   "status": "Withdrawn from the new open-cipher count: a fuller application of the published Aerssen key reads substantial connected passages. Important gaps remain, but this is now a partly read case rather than an untouched new open cipher.",
+   "why": "An exact, dated instance of the Dutch agent's confidential reporting from Henri IV's court.",
+   "importance": 3,
+   "solvability": 4,
+   "difficulty": 3,
+   "score_note": "The original is online and same-volume contemporary decipherment witnesses can supply comparisons.",
+   "verify": "Transcribe and apply the published partial Aerssen key to the complete residual spans, then compare same-period French decipherment slips for additional values.",
+   "access": "online",
+   "seen": "image",
+   "needs_archive_scan": "no",
+   "source": "Nationaal Archief, Johan van Oldenbarnevelt, NL-HaNA 3.01.14 inv. 2016, scans 0079–0081, cipher on 0080–0081",
+   "known": "Dotted numerals and marked graphic signs are interspersed with French prose. Letter labels above passages run into double letters, including oo, pp, qq and rr on 0081. No interlinear plaintext occurs on these images, and the archive sequence ends at scan 0081 with no separate reading for this letter. The finding aid puts the 30 October dispatch under 1598. The opening scan 0079 has a later handwritten date that looks like 1599. The text on 0081 discusses the recent death of the king of Spain and still-future wedding expenses of Madame, Henri IV's sister Catherine de Bourbon, who married on 31 January 1599. Both details support the archive's 1598 date. The extant final scan breaks off in mid-letter.",
+   "open": "Identify or recover the plaintext of the marked cipher spans.",
+   "links": [
+    {
+     "label": "Official cipher image",
+     "href": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.14/invnr/%402016/file/NL-HaNA_3.01.14_2016_0080"
+    },
+    {
+     "label": "Dated opening image",
+     "href": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.14/invnr/%402016/file/NL-HaNA_3.01.14_2016_0079"
+    },
+    {
+     "label": "Official continuation image",
+     "href": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.14/invnr/%402016/file/NL-HaNA_3.01.14_2016_0081"
+    },
+    {
+     "label": "Official finding aid, p. 421",
+     "href": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.14/download/pdf#page=421"
+    },
+    {
+     "label": "Haak's scholarly edition",
+     "href": "https://resources.huygens.knaw.nl/retroboeken/oldenbarnevelt/"
+    },
+    {
+     "label": "Van Deventer, Gedenkstukken II",
+     "href": "https://archive.org/details/gedenkstukkenva00unkngoog"
+    },
+    {
+     "label": "Vreede, Lettres et négociations",
+     "href": "https://archive.org/details/lettresetngoci00choa"
+    },
+    {
+     "label": "Cyphersolver reading for the other 1601 inventory",
+     "href": "https://cyphersolver.com/aerssen1601.html"
+    },
+    {
+     "label": "Catherine de Bourbon's wedding chronology in Matthieu Lapointe's doctoral study",
+     "href": "https://docnum.univ-lorraine.fr/public/DDOC_T_2015_0029_LAPOINTE.pdf#page=105"
+    },
+    {
+     "label": "Published 1601 Aerssen key",
+     "href": "https://github.com/dbourdeau/cyphersolver/blob/main/targets/aerssen1601/key.tsv"
+    },
+    {
+     "label": "Buzanval–Oldenbarnevelt cipher key, separately filed",
+     "href": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.14/invnr/%402028/file/NL-HaNA_3.01.14_2028_0001"
+    }
+   ],
+   "vetting": {
+    "date": "2026-12-07",
+    "by": "dbourdeau, Codex archival research",
+    "verdict": "partly_read",
+    "seen": {
+     "kind": "scan",
+     "where": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.14/invnr/%402016/file/NL-HaNA_3.01.14_2016_0080",
+     "extent": "Cipher recurs at the end of scan 0080 left, across nearly all of 0080 right, and in the first nine lines of 0081. Many separate cipher phrases contain well over 100 numeric or graphic groups.",
+     "cipher": "Dotted numerals and marked graphic signs are interspersed with French prose. Letter labels above passages run into double letters, including oo, pp, qq and rr on 0081. No interlinear plaintext occurs on these images, and the archive sequence ends at scan 0081 with no separate reading for this letter."
+    },
+    "prior_art": {
+     "decode": "Checked public DECODE indexing for Aerssen, Oldenbarnevelt, inventory and 30 October 1598. No exact matching public record or reading surfaced.",
+     "tomokiyo": "Checked Cryptiana/Satoru by sender, recipient, and 30 October 1598. The indexed Cyphersolver result concerns inv. 2019 in 1601.",
+     "lasry": "Public scholarly cipher searches for Aerssen, Oldenbarnevelt, and 30 October 1598 produced no corresponding Lasry or HistoCrypt reading.",
+     "edition": "Haak, Bescheiden, RGP GS 80, pp. 465–502, covers the relevant period. The official inventory marks extracts printed by Haak with an asterisk, and this date is unmarked. Haak prints the solved 11 September cipher at p. 474, a 9 October dispatch with one figure left unresolved at p. 497, and a distinct 20 October dispatch at pp. 497–499. Van Deventer, Gedenkstukken II, 1598 documents and contents, prints the 29 May decipherment at pp. 248–250. Vreede's Lettres et négociations (1846), search by recipient, date and distinctive openings, yielded other 1598 state papers and no exact text.",
+     "literature": "Checked the relevant early-modern cipher search results and Van Leuveren's study of diplomatic privacy in this correspondence. He cites a different 2 May 1598 dispatch from inventory 2026. No plaintext of the exact dated passage was identified."
+    },
+    "key_check": "Applied the published Aerssen 1601 derivation. At the end of scan 0080 left, 21+ after 'au retour de' gives the Maréchal de Bouillon. On 0080 right, 23 58 40 20 after 'le voudroient' reads 'a-vo-ue-r', and 109 28^ gives 'Monsieur de'. On 0081, 10+ reads 'le Roy'. The 10 August crib independently gives 28^ as de and 10+ as le Roy. These are spot readings, and the long run of remaining coded phrases still needs a complete reading. Haak RGP 80, pp. 397 and 446, cites a contemporary key in old Legatie-archief 611 IV with the 29 May 1598 letter. Its present shelfmark remains unresolved. The 'sleutel' named beside 10 August in the official finding aid is the scan 0031 decipherment worksheet, with cipher and French equivalents, and serves as a crib. Other separate sheets in this packet are dated contemporary readings. I viewed the three public images of the differently filed Buzanval–Oldenbarnevelt key, NA 3.01.14 inv. 2028. Its 23, 58, 40 and 20 give po, la, ze and te, which fail the exact Oct. test phrase read by the Aerssen key. It has different assignments.",
+    "duplicates": "Compared the repository catalogue and leads by 3.01.14, inv. 2016, sender, recipient, and 30 October 1598. The repository's Aerssen reading is May and June 1601 in inv. 2019. The manuscript witness is distinct.",
+    "searches": [
+     {
+      "query": "Aerssen Oldenbarnevelt 30 October 1598 Haak Van Deventer Vreede",
+      "result": "Haak, Bescheiden, RGP GS 80, pp. 465–502, covers the relevant period. The official inventory marks extracts printed by Haak with an asterisk, and this date is unmarked. Haak prints the solved 11 September cipher at p. 474, a 9 October dispatch with one figure left unresolved at p. 497, and a distinct 20 October dispatch at pp. 497–499. Van Deventer, Gedenkstukken II, 1598 documents and contents, prints the 29 May decipherment at pp. 248–250. Vreede's Lettres et négociations (1846), search by recipient, date and distinctive openings, yielded other 1598 state papers and no exact text."
+     },
+     {
+      "query": "Aerssen 30 October 1598 cipher 3.01.14 DECODE Cryptiana",
+      "result": "Compared the repository catalogue and leads by 3.01.14, inv. 2016, sender, recipient, and 30 October 1598. The repository's Aerssen reading is May and June 1601 in inv. 2019. The manuscript witness is distinct."
+     },
+     {
+      "query": "Aerssen 1601 reconstructed key vs 1598 original and 3.01.14 inv. 2028 Buzanval key",
+      "result": "Applied the published Aerssen 1601 derivation. At the end of scan 0080 left, 21+ after 'au retour de' gives the Maréchal de Bouillon. On 0080 right, 23 58 40 20 after 'le voudroient' reads 'a-vo-ue-r', and 109 28^ gives 'Monsieur de'. On 0081, 10+ reads 'le Roy'. The 10 August crib independently gives 28^ as de and 10+ as le Roy. These are spot readings, and the long run of remaining coded phrases still needs a complete reading."
+     }
+    ],
+    "key_in_volume": "Scan 0031 of the 10 August letter contains a worked cipher/plaintext sheet. Its readings support control values but do not cover the target passages.",
+    "key_held": "The published partial 1601 Aerssen reconstruction fits selected 1598 groups. The late sixteenth-century key in inv. 2028 belongs to the Buzanval correspondence and gives incompatible values.",
+    "reading_check": "Follow-up application of the existing 1601 key reads connected phrases about Bouillon enterprises, threats to the state, preserving peace and taking and defending a place. Several nomenclator values and fragmentary stretches remain uncertain. These are research comparison notes, not a validated new cryptanalytic result.",
+    "reading_note": "A wider application of the published partial Aerssen key reads connected substance on each of 0080L, 0080R and 0081. Readable runs include 'les entreprises' proposed by Bouillon, 'de cet estat auront à craindre', 'vinst à reussir', 'de troubler sa paix', 'de prise à noz partisans', 'de principauté de [107-prime]', 'avouer', 'à nostre estat et à son establissement', 'surprendre et defendre une place' and 'engager le Roy par connivence'. Other passages are fragmentary and 34+, 32+, 107-prime and 62 are unresolved. The three cipher-bearing page sides hold over 200 groups. A conservative minimum of two dozen group readings or values remain uncertain across the letter, including phrases at the beginning, the middle of 0080R and the opening of 0081. This is an approximate residual from a visual key comparison, not an accuracy measure or a complete edited transcription."
+   },
+   "ark": "",
+   "scored": "vetted"
+  },
+  {
    "id": 4571,
    "counted": false,
    "year": 1901,
@@ -69334,82 +69643,6 @@
    "repository": "unidentified"
   },
   {
-   "id": 948,
-   "counted": false,
-   "year": 1586,
-   "date": "5 October 1586",
-   "title": "Courcelles to Chateauneuf, 5 October 1586",
-   "correspondents": "Courcelles → Chateauneuf (French ambassador in London)",
-   "place": "unknown",
-   "language": "French",
-   "region": "Other",
-   "period": "1560-1589",
-   "shelfmark": "The National Archives, SP 53/20, no. 4 (DECODE R3907)",
-   "folio_note": "Calendar of State Papers Scotland, vol. IX, no. 70, pp. 80-81. Four French pages.",
-   "cls": "C",
-   "status": "Deciphered in Sheila R. Richards (1974), item 27, as identified by Tomokiyo.",
-   "why": "French embassy cipher traffic in 1586.",
-   "importance": 3,
-   "solvability": 2,
-   "difficulty": 4,
-   "score_note": "Scored from the printed calendar text during the Oct 2026 Internet Archive full-text sweep (research/ia_fulltext/); not viewed against the original",
-   "verify": "Compare Richards item 27 for any specific residual symbols if the witness is revisited.",
-   "links": [
-    {
-     "label": "DECODE R3907, original witness",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/3907"
-    },
-    {
-     "label": "TNA parent piece SP 53/20",
-     "href": "https://discovery.nationalarchives.gov.uk/details/r/C3828780"
-    },
-    {
-     "label": "CSP Scotland vol. IX no. 70",
-     "href": "https://electricscotland.com/history/records/Calendar_of_the_State_Papers_Relating_to09.pdf#page=95"
-    },
-    {
-     "label": "Tomokiyo on the exact decipherment",
-     "href": "https://cryptiana.web.fc2.com/code/mary.htm"
-    },
-    {
-     "label": "Richards 1974, bibliography",
-     "href": "https://obnb.uk/p7022031-secret-writing-in-the-public-records-henry-viii-george-ii"
-    }
-   ],
-   "seen": "catalogue",
-   "source": "CSP Scotland vol. IX, no. 70; DECODE R3907; Sheila R. Richards, Secret Writing in the Public Records (1974), item 27.",
-   "prior_art": "CSP Scotland summarizes the letter and identifies an undeciphered section. Tomokiyo identifies Richards item 27 as the later reading of this exact witness.",
-   "ark": "",
-   "scored": "vetted",
-   "access": "online",
-   "access_note": "Facsimile record DECODE R3907. The 1974 printed decipherment is cited by Tomokiyo.",
-   "vetting": {
-    "date": "2026-12-07",
-    "by": "dbourdeau with Codex",
-    "seen": {
-     "kind": "facsimile",
-     "where": "https://de-crypt.org/decrypt-web/RecordsView/3907",
-     "extent": "Four imaged pages in DECODE R3907.",
-     "cipher": "The calendar identifies a passage in cipher, and the DECODE record identifies the corresponding original."
-    },
-    "prior_art": {
-     "decode": "DECODE R3907 identifies this exact intercepted letter and gives four facsimiles.",
-     "tomokiyo": "Tomokiyo expressly identifies the Richards reading under SP53/20 no.4 and numbers it 27.",
-     "lasry": "No Lasry paper or GL.htm entry on this item found by web search (only the Mary Stuart 1578-84 DECRYPT papers) or in repo ledgers.",
-     "edition": "CSP IX no. 70 gives the exact date. Richards 1974 item 27 is identified as its decipherment by Tomokiyo.",
-     "literature": "Open British National Bibliography verifies the Richards edition."
-    },
-    "key_check": "Tomokiyo identifies the related nineteenth-century key at TNA SP 106/1 no. 36A and cites the published decipherment of this witness.",
-    "duplicates": "The earlier catalogue date 1585 and vol. VIII reference were mistaken. The reverse-direction letter SP 53/19 no. 72 is distinct.",
-    "verdict": "read",
-    "closed": "Exact dated dispatch is CSP Scotland IX no. 70, TNA SP 53/20 no. 4. Tomokiyo explicitly identifies its decipherment by Richards (1974), item 27."
-   },
-   "repository": "tna",
-   "decode_ids": [
-    3907
-   ]
-  },
-  {
    "id": 4733,
    "counted": false,
    "year": 1556,
@@ -69729,6 +69962,235 @@
    },
    "ark": "",
    "scored": "vetted",
+   "repository": "unidentified"
+  },
+  {
+   "id": 5446,
+   "counted": false,
+   "year": 1635,
+   "date": "1635-10-01",
+   "title": "Philip IV cipher letter to the Marquis of Santa Cruz, 1 October 1635 (D.179)",
+   "correspondents": "Philip IV → Álvaro de Bazán y Benavides, 2nd Marquis of Santa Cruz",
+   "place": "Madrid, Spain",
+   "language": "Spanish with alphanumeric cipher",
+   "region": "Spain",
+   "period": "1611-1650",
+   "shelfmark": "AHNOB SANTA CRUZ,C.51,D.179, PARES 12878263",
+   "folio_note": "PARES gallery images 7–14, stamped original SANTA CRUZ,C.51,D.179. Four leaves contain cipher on seven faces. The clear opening names the marqués de Villafranca and the Count-Duke of Sanlúcar. The conclusion thanks Juan de Garay and Miguel Pérez de Gea. The signed date agrees with the separate address fold.",
+   "cls": "B",
+   "status": "Brackx published a continuous normalized reading of all seven cipher pages. The project independently reproduced the sign-table results, with 91.4% to 97.6% of tokens assigned per page. A few individual signs and nomenclator groups remain uncertain.",
+   "why": "The original preserves secret correspondence in the Marquis of Santa Cruz’s archive during Philip IV’s reign.",
+   "importance": 3,
+   "solvability": 3,
+   "difficulty": 3,
+   "score_note": "Legible alphanumeric cipher with clear Spanish diplomatic framing.",
+   "verify": "Review pARES gallery images 7–14, stamped original SANTA CRUZ,C.51,D.179. Preserve underlining, accented signs and any supralinear marks. The sample gives a reading aid for locating the first cipher block.",
+   "source": "Archivo Histórico de la Nobleza, Marquesado de Santa Cruz, SANTA CRUZ,C.51,D.179. PARES, Spanish Ministry of Culture.",
+   "links": [
+    {
+     "label": "Original facsimile, images 7–14",
+     "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/12878263"
+    },
+    {
+     "label": "Archivo Histórico de la Nobleza description",
+     "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12878263"
+    },
+    {
+     "label": "Galende Díaz on Philip IV’s cipher systems",
+     "href": "https://dialnet.unirioja.es/descarga/articulo/6561357.pdf"
+    },
+    {
+     "label": "Published decipherment and independent reproduction",
+     "href": "https://github.com/dbourdeau/cyphersolver/issues/183"
+    },
+    {
+     "label": "Project transcription and decoding notes",
+     "href": "https://github.com/dbourdeau/cyphersolver/tree/main/targets/santacruz1635"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "partly_read",
+    "seen": {
+     "kind": "scan",
+     "where": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/12878263",
+     "extent": "PARES gallery images 7–14, stamped original SANTA CRUZ,C.51,D.179.",
+     "cipher": "Mixed numbers and letter-shaped signs, including I xa e xe at na ne e 217. This sample omits or approximates ambiguous marks."
+    },
+    "prior_art": {
+     "decode": "No exact indexed record located.",
+     "tomokiyo": "No exact published solution located.",
+     "lasry": "No exact published solution located.",
+     "edition": "PARES calls this dispatch undeciphered. The adjacent D.178 and D.182 have separate contemporary decipherments. Targeted date, correspondent and shelfmark searches located no matching complete reading.",
+     "literature": "Brackx published a continuous normalized reading of all seven cipher pages. The project independently reproduced the sign-table results, with 91.4% to 97.6% of tokens assigned per page. A few individual signs and nomenclator groups remain uncertain. https://github.com/dbourdeau/cyphersolver/issues/183"
+    },
+    "key_check": "Autumn 1635 key reconstructed from contemporary parallel copies and applied to this exact manuscript.",
+    "duplicates": "Four leaves contain cipher on seven faces. The clear opening names the marqués de Villafranca and the Count-Duke of Sanlúcar. The conclusion thanks Juan de Garay and Miguel Pérez de Gea. The signed date agrees with the separate address fold. No matching catalogue row under the same stamped shelfmark.",
+    "searches": [
+     {
+      "query": "\"SANTA CRUZ,C.51,D.179\" \"marqués de Santa Cruz\" \"1635\" carta descifrada 12878263",
+      "result": "No complete reading located."
+     }
+    ],
+    "closed": "Brackx published a continuous normalized reading of all seven cipher pages. The project independently reproduced the sign-table results, with 91.4% to 97.6% of tokens assigned per page. A few individual signs and nomenclator groups remain uncertain."
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "ahnob"
+  },
+  {
+   "id": 5449,
+   "counted": false,
+   "year": 1635,
+   "date": "1635-10-25",
+   "title": "Philip IV cipher letter to the Marquis of Santa Cruz, 25 October 1635 (D.194)",
+   "correspondents": "Philip IV → Álvaro de Bazán y Benavides, 2nd Marquis of Santa Cruz",
+   "place": "San Lorenzo de El Escorial, Spain",
+   "language": "Spanish with alphanumeric cipher",
+   "region": "Spain",
+   "period": "1611-1650",
+   "shelfmark": "AHNOB SANTA CRUZ,C.51,D.194, PARES 12878263",
+   "folio_note": "PARES gallery images 59–60, stamped original SANTA CRUZ,C.51,D.194. The royal letter has seven cipher lines after the salutation. Its separate fold bears a surviving seal and the same date. D.192–193 preserve a different, longer communication from 25 October and its reading. D.191 is almost entirely deciphered in the left margin.",
+   "cls": "B",
+   "status": "Brackx published a continuous reading of this exact seven-line cipher apart from two or three groups. The Cyphersolver project independently reproduced the result from the recovered key.",
+   "why": "The original preserves secret correspondence in the Marquis of Santa Cruz’s archive during Philip IV’s reign.",
+   "importance": 3,
+   "solvability": 3,
+   "difficulty": 3,
+   "score_note": "Legible alphanumeric cipher with clear Spanish diplomatic framing.",
+   "verify": "Review pARES gallery images 59–60, stamped original SANTA CRUZ,C.51,D.194. Preserve underlining, accented signs and any supralinear marks. The sample gives a reading aid for locating the first cipher block.",
+   "source": "Archivo Histórico de la Nobleza, Marquesado de Santa Cruz, SANTA CRUZ,C.51,D.194. PARES, Spanish Ministry of Culture.",
+   "links": [
+    {
+     "label": "Original facsimile, images 59–60",
+     "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/12878263"
+    },
+    {
+     "label": "Archivo Histórico de la Nobleza description",
+     "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12878263"
+    },
+    {
+     "label": "Galende Díaz on Philip IV’s cipher systems",
+     "href": "https://dialnet.unirioja.es/descarga/articulo/6561357.pdf"
+    },
+    {
+     "label": "Published decipherment and independent reproduction",
+     "href": "https://github.com/dbourdeau/cyphersolver/issues/183"
+    },
+    {
+     "label": "Project transcription and decoding notes",
+     "href": "https://github.com/dbourdeau/cyphersolver/tree/main/targets/santacruz1635"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "partly_read",
+    "seen": {
+     "kind": "scan",
+     "where": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/12878263",
+     "extent": "PARES gallery images 59–60, stamped original SANTA CRUZ,C.51,D.194.",
+     "cipher": "Mixed numbers and letter-shaped signs, including 75 g h 56 15 30 g i 56 70 ar. This sample omits or approximates ambiguous marks."
+    },
+    "prior_art": {
+     "decode": "No exact indexed record located.",
+     "tomokiyo": "No exact published solution located.",
+     "lasry": "No exact published solution located.",
+     "edition": "PARES describes D.194 as undeciphered. Targeted date, correspondent and shelfmark searches located no matching complete reading.",
+     "literature": "Brackx published a continuous reading of this exact seven-line cipher apart from two or three groups. The Cyphersolver project independently reproduced the result from the recovered key. https://github.com/dbourdeau/cyphersolver/issues/183"
+    },
+    "key_check": "Autumn 1635 key reconstructed from contemporary parallel copies and applied to this exact manuscript.",
+    "duplicates": "The royal letter has seven cipher lines after the salutation. Its separate fold bears a surviving seal and the same date. D.192–193 preserve a different, longer communication from 25 October and its reading. D.191 is almost entirely deciphered in the left margin. No matching catalogue row under the same stamped shelfmark.",
+    "searches": [
+     {
+      "query": "\"SANTA CRUZ,C.51,D.194\" \"marqués de Santa Cruz\" \"1635\" carta descifrada 12878263",
+      "result": "No complete reading located."
+     }
+    ],
+    "closed": "Brackx published a continuous reading of this exact seven-line cipher apart from two or three groups. The Cyphersolver project independently reproduced the result from the recovered key."
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "ahnob"
+  },
+  {
+   "id": 5478,
+   "counted": false,
+   "year": 1901,
+   "date": "11 February 1901",
+   "title": "Kiel to Zeitz cipher postcard to Hedwig Zipfel",
+   "correspondents": "Unidentified sender → Hedwig Zipfel",
+   "place": "Kiel → Zeitz",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Historic Ciphers Portal 1185, Tobias Schrödel cryptographic postcard collection",
+   "folio_note": "Picture side. Distinct angular and linear signs cover the margins of the picture and fill multiple rows along the bottom. The address side bears dispatch and arrival postmarks.",
+   "cls": "C",
+   "status": "Held from publication pending identification of the exact card in an external partial reading. The research report gives 45 recovered letters for the Hedwig Zipfel and Hugo correspondence without identifying its witness.",
+   "why": "Distinct angular and linear signs cover the margins of the picture and fill multiple rows along the bottom. The address side bears dispatch and arrival postmarks.",
+   "importance": 2,
+   "solvability": 3,
+   "difficulty": 4,
+   "score_note": "The exact prior attempt estimates 500–650 signs and rules out several candidate keys, including different sign systems on other Zipfel postcards. It gives no running decipherment or established key.",
+   "verify": "Compare any proposed decipherment with the linked source scan.",
+   "source": "Tobias Schrödel cryptographic postcard collection via Historic Ciphers Portal.",
+   "links": [
+    {
+     "label": "HCPortal record",
+     "href": "https://crypto.hcportal.eu/dashboard/cryptograms/1185"
+    },
+    {
+     "label": "Original cipher facsimile",
+     "href": "https://api.hcportal.eu/media/3615/conversions/cpc_1901-02-11_DE_Kiel_DE_Zeitz_hedwigzipfel-14_pic-large.jpg"
+    },
+    {
+     "label": "Exact case notes",
+     "href": "https://raw.githubusercontent.com/JOPPA5/hcsolve/main/ciphers/hcp-1185/SOLUTION.md"
+    },
+    {
+     "label": "Reported 45-letter partial for the correspondence",
+     "href": "https://crackciphers.com/leaderboard"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "gate": 1,
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://api.hcportal.eu/media/3615/conversions/cpc_1901-02-11_DE_Kiel_DE_Zeitz_hedwigzipfel-14_pic-large.jpg",
+     "extent": "Distinct angular and linear signs cover the margins of the picture and fill multiple rows along the bottom. The address side bears dispatch and arrival postmarks.",
+     "cipher": "Distinct angular and linear signs cover the margins of the picture and fill multiple rows along the bottom. The address side bears dispatch and arrival postmarks."
+    },
+    "prior_art": {
+     "decode": "The exact prior attempt estimates 500–650 signs and rules out several candidate keys, including different sign systems on other Zipfel postcards. It gives no running decipherment or established key.",
+     "tomokiyo": "No exact existing catalogue record or AI Decipherment Register entry found. Exact date, correspondent and subject searches found no matching published reading.",
+     "lasry": "No exact existing catalogue record or AI Decipherment Register entry found. Exact date, correspondent and subject searches found no matching published reading.",
+     "edition": "No exact existing catalogue record or AI Decipherment Register entry found. Exact date, correspondent and subject searches found no matching published reading.",
+     "literature": "Held from publication pending identification of the exact card in an external partial reading. The research report gives 45 recovered letters for the Hedwig Zipfel and Hugo correspondence without identifying its witness."
+    },
+    "key_check": "A shared key is reported for the correspondence. No public literal reading, key table or exact card identifier was supplied.",
+    "duplicates": "No exact existing catalogue record or AI Decipherment Register entry found. Exact date, correspondent and subject searches found no matching published reading.",
+    "searches": [
+     {
+      "query": "Historic Ciphers Portal 1185 Unidentified sender → Hedwig Zipfel Kiel → Zeitz cipher decipherment",
+      "result": "The exact prior attempt estimates 500–650 signs and rules out several candidate keys, including different sign systems on other Zipfel postcards. It gives no running decipherment or established key. No exact existing catalogue record or AI Decipherment Register entry found. Exact date, correspondent and subject searches found no matching published reading."
+     }
+    ]
+   },
+   "language": "German (expected)",
+   "ark": "",
    "repository": "unidentified"
   }
  ]

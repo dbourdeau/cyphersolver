@@ -1,0 +1,3 @@
+# Four Danish diplomatic cipher dispatches about the Netherlands
+
+Research leads #4015 and #3950 supplied collection context. The original scans provide four distinct dispatches with precise frames and any visible manuscript readings. The related contemporary 2 April draft for the royal packet was compared by extent and opening. Three inbound dispatches contain unread residuals beyond identified words and marginal summaries. Prior partial attempts and the failed independent test are described in the case entries. The 2 / 12 April dispatch was held because its cipher served in the earlier key training.
