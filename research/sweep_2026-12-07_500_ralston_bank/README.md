@@ -1,0 +1,5 @@
+# Bank of California telegrams in the Ralston correspondence
+
+The Bancroft inventory identifies an entirely coded 15 October 1869 telegram under item 8310 and a coded 28 October 1869 telegram under item 8135. ?Monarch Lexicon? is the sender designation as catalogued. The 11 March 1869 letter from Lees & Waller in item 8135 supplies a key. Its applicability remains untested. [Collection and access](https://oac.cdlib.org/findaid/ark:/13030/tf5g5004gg/) [Detailed inventory](https://cdn.calisphere.org/data/13030/gg/tf5g5004gg/files/tf5g5004gg.pdf#page=163)
+
+The two entries dated 14 October share a route and recipient and may be counterparts. The Barron telegram under item 2037 is held because the finding aid gives 1967 outside the collection?s date range. The published auction description of the 2 August Sharon dispatch gives a rough reading. The stock-name substitutions in the Dickinson telegrams and the already interpreted May 1865 message were excluded. The 1869 and 1870 telegram groups do not identify individual cipher messages. No media was retained.

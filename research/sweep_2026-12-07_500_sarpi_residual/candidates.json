@@ -1,0 +1,81 @@
+[
+ {
+  "year": 1608,
+  "date": "30 September 1608",
+  "title": "Paolo Sarpi to Antonio Foscarini, 30 September 1608 (unresolved mixed-symbol clauses)",
+  "correspondents": "Paolo Sarpi to Antonio Foscarini, Venetian ambassador in France",
+  "place": "Venice to Paris",
+  "language": "Italian",
+  "region": "Italy",
+  "period": "1598-1610",
+  "shelfmark": "Archivio Apostolico Vaticano, Fondo Borghese II, 451, ff. 82v–88v",
+  "folio_note": "Extant copy at ff. 82v–88v. Unresolved mixed-symbol clauses in the public edition.",
+  "cls": "B",
+  "status": "CORSAR critical edition preserves residual ciphertext and identifies gaps in earlier readings or editions.",
+  "why": "The concealed material concerns people and negotiations in Sarpi’s correspondence with the Venetian ambassador in France.",
+  "importance": 2,
+  "solvability": 3,
+  "difficulty": 3,
+  "score_note": "CORSAR supplies the exact mixed characters and clear surrounding prose. Copy and edition differences pose additional difficulty.",
+  "verify": "Compare the captured copy and the exact Savio and Taucci readings when accessible. Apply a key for the mixed-character system if identified.",
+  "source": "CORSAR digital critical edition, Université Jean Monnet, transcript of the Vatican captured copy.",
+  "seen": "image",
+  "access": "online",
+  "needs_archive_scan": "no",
+  "access_note": "The scholarly transcription and commentary are publicly accessible. An image of the Vatican copy was not located.",
+  "links": [
+   {
+    "label": "CORSAR chronological index with exact transcription and notes",
+    "href": "https://correspondance-sarpi.univ-st-etienne.fr/textes_list?page=2"
+   },
+   {
+    "label": "Exact CORSAR document",
+    "href": "https://correspondance-sarpi.univ-st-etienne.fr/lettre/1608-09-30a-foscarini"
+   },
+   {
+    "label": "Viallon technical study of Sarpi’s ciphers",
+    "href": "https://www.academia.edu/82836345/Paulo_Sarpi_le_chiffrement_de_la_correspondance"
+   },
+   {
+    "label": "Savio publication bibliography",
+    "href": "https://www.arielcaliban.org/soranzo.pdf#page=18"
+   },
+   {
+    "label": "Taucci publication bibliography",
+    "href": "https://servidimaria.net/sitoosm/it/storia/stor/18.pdf#page=6"
+   },
+   {
+    "label": "Polidori’s 1863 letter XXXV",
+    "href": "https://it.wikisource.org/wiki/Lettere_(Sarpi)/Vol._I/35"
+   }
+  ],
+  "vetting": {
+   "gate": 1,
+   "date": "2026-12-07",
+   "by": "dbourdeau with Codex",
+   "seen": {
+    "kind": "transcription",
+    "where": "https://correspondance-sarpi.univ-st-etienne.fr/textes_list?page=2",
+    "extent": "Exact residual in the public critical text of the letter dated 30 September 1608, f. 82v–88v.",
+    "cipher": "The CORSAR transcript contains multiple opaque spans. The major omitted clause after ‘dicendo che si vogli anco’ opens xx5m3 x97 f3 n07 mx 54x 4n 92, while other runs include a postscript name. The ciphered portion is one documentary unit."
+   },
+   "prior_art": {
+    "decode": "Checked the project catalogue, research leads, exact date and original Vatican shelfmark. The October 13 Foscarini item has separate date, leaf and ciphertext.",
+    "tomokiyo": "Exact residual cipher text plus correspondent and date searches supplied the CORSAR reading only.",
+    "lasry": "No exact published cryptanalytic treatment surfaced for the targeted residual groups.",
+    "edition": "Polidori 1863 letter XXXV describes neighboring facts but retains an ‘ec.’ omission at the major cipher clause. CORSAR notes 4 and 23 mark material absent from both Polidori and Bianchi-Giovini. Note 17 discusses a nearby omission in the deciphered copy and the editorial restoration of a book reference. Original Savio/Taucci pages remain uncollated.",
+    "literature": "Viallon’s technical study describes the Foscarini numeric method and publishes a June 25 example. Her CORSAR article identifies editorial history. The exact Savio and Taucci pages should be compared if available."
+   },
+   "key_check": "Tested the published numeric vocabulary using the June 25 positive control (contro la vita mia) and December 9 control (patriarca). The complete targeted mixed-character runs cannot be read by that two-digit lookup. See the accompanying README for exact sample and method. A matching mixed-character key was not found.",
+   "duplicates": "The same-day letter to Groslot covers some neighboring events with different text and addressee. Catalogue item 4232 is October 13 on ff. 64v–72r. The August 26 candidate is a different date and folio range.",
+   "searches": [
+    {
+     "query": "Paolo Sarpi Antonio Foscarini 30 September 1608 cifra cifrata Savio Polidori Borghese 451",
+     "result": "Exact critical-edition item and earlier print history found. No complete reading of the targeted residue was identified."
+    }
+   ],
+   "verdict": "open"
+  },
+  "repository": "aav"
+ }
+]
