@@ -1,0 +1,71 @@
+[
+  {
+    "year": 1943,
+    "date": "1943 (archive date)",
+    "title": "Northern Home Army Subdistrict 'Garbarnia' cipher manuscripts retained in Mława",
+    "correspondents": "Northern Subdistrict of the Home Army, filed by the Mława District command",
+    "place": "North Mazovia, German-occupied Poland, archived in Mława",
+    "language": "Polish (archive metadata)",
+    "region": "Central Europe",
+    "period": "1901-1950",
+    "shelfmark": "Archiwum Państwowe w Warszawie Oddział w Mławie, Komenda Obwodu Mławskiego ZWZ i AK, 76/787/0/-/9",
+    "folio_note": "One dedicated cipher unit of four manuscript cards, according to the expanded official inventory record.",
+    "cls": "B",
+    "status": "The 1943 unit is explicitly catalogued as ciphertext messages and consists of four handwritten Polish cards. The archive publishes no scans or microfilm. The item-level ciphertext and the possibility of accompanying decipherments remain to be verified.",
+    "why": "A small, exact, cipher-specific archival request for local Home Army communications, in a district separate from the known Częstochowa case.",
+    "importance": 2,
+    "solvability": 2,
+    "difficulty": 3,
+    "score_note": "One narrowly bounded manuscript folder. Original grouping, witness length and cipher method require direct inspection.",
+    "verify": "Request the four original manuscript cards and check for regular groups, headings and any attached decipherments. Compare the exact card dates with Grochowski’s two regional studies before splitting the file into distinct targets.",
+    "source": "The Mława branch's official archival unit 11476492, named as the Northern Subdistrict cipher texts.",
+    "links": [
+      {
+        "label": "Official Mława archive unit",
+        "href": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/11476492"
+      },
+      {
+        "label": "Official fonds overview",
+        "href": "https://www.szukajwarchiwach.gov.pl/en/zespol/-/zespol/91831"
+      },
+      {
+        "label": "Home Army Museum, Warsaw District organization",
+        "href": "https://muzeum-ak.pl/slownik-haslo/okreg-warszawa/33/"
+      },
+      {
+        "label": "Mława District history with Grochowski bibliography",
+        "href": "https://www.studiamazowieckie.puzim.edu.pl/index.php/sm/article/view/75"
+      }
+    ],
+    "seen": "catalogue",
+    "access": "archive",
+    "needs_archive_scan": "yes",
+    "vetting": {
+      "gate": 1,
+      "date": "2026-12-08",
+      "by": "dbourdeau with Codex",
+      "verdict": "open",
+      "seen": {
+        "kind": "not online",
+        "where": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/11476492",
+        "extent": "One matching 1943 cipher-title unit in the 60-unit fonds inventory. The expanded record describes four cards, Polish, handwritten, no microfilm and no scans.",
+        "cipher": "Official record labels the unit Podokrąg Północny /Garbornia/ - szyfrogramy. Actual grouping and the presence of any decrypt have not been physically verified."
+      },
+      "prior_art": {
+        "decode": "Project checker found no hit for the exact call number, source identifier, Garbarnia or Mława command variant. Indexed DECODE searches did not identify the unit.",
+        "tomokiyo": "No indexed Cryptiana match on the archive reference or regional command.",
+        "lasry": "No indexed result in historical cryptanalysis literature identified this unit.",
+        "edition": "The recent Mławski Obwód Armii Krajowej study was checked in full searchable form. It gives district organization and points to Grochowski’s 2012 and 2013 studies in Ziemia Zawkrzeńska, but no exact cipher reference was found in the available study. The earlier two physical articles could not be read in this pass.",
+        "literature": "The Home Army Museum identifies Garbarnia as the northern subdistrict of the Warsaw Area. Regional accounts were located on command and intelligence activity. No exact published reading with this shelfmark surfaced."
+      },
+      "key_check": "No key or plaintext indicated in the unit record. No cipher-type or system verification is possible without inspection.",
+      "duplicates": "No project match on exact unit, archive record or regional name. This is the only record with a cipher term in the fonds' 60-file list and is counted once, regardless of the four cards.",
+      "searches": [
+        {
+          "query": "\"76/787/0/-/9\" \"Podokręg Północny\" \"Garbarnia\" szyfrogramy 1943",
+          "result": "Official narrow manuscript record confirmed by browser. No matching public scan or item-level decipherment found."
+        }
+      ]
+    }
+  }
+]
