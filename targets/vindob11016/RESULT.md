@@ -1,12 +1,14 @@
 # Vienna A.P. 11016 (PERF 844)
 
-**Attempted, open · 22 November 2026.** Eleven right-to-left lines on the recto of this ninth-century papyrus from Ihnas remain unread. Their signs mix Greek-looking letters and Arabic forms. An ordinary Arabic letter follows. The verso contains a declaration and witnesses. Neither passage provides a parallel text for the eleven lines. [ÖNB manuscript record](https://data.onb.ac.at/dtl/4865249)
+**Attempted, open · 22 November 2026, updated 7 December 2026.** Eleven right-to-left lines on the recto of this ninth-century papyrus from Ihnas remain unread. Their signs mix Greek-looking letters and Arabic forms. An ordinary Arabic letter follows. The verso contains a declaration and witnesses. Neither passage provides a parallel text for the eleven lines. [ÖNB manuscript record](https://data.onb.ac.at/dtl/4865249)
 
 ## What Karabacek read
 
 In 1894 Josef Karabacek printed three short examples while discussing several specimens. His six-sign example corresponds closely to the second group of line 1. He proposed **زد تلاك**, which he interpreted as an instruction to increase one's share. His **لكل** (“for each”) may occur at the end of line 4 if the small upper circle belongs to the writing. His **زروعك** (“your crops”) has no secure location on this sheet. Crediting all three to this papyrus would give a misleading picture of how much has been read. [Karabacek, *Führer durch die Ausstellung*, no. 844, pp. 226–27](https://archive.org/details/papyruserzherzog00kara/page/n297/mode/2up)
 
 Four of his printed correspondences fit the same numerical operation. Greek gamma (3) gives Arabic zāy (7), lambda (30) gives ʿayn (70), omicron (70) gives lām (30), and chi (600) gives tāʾ (400). This reverses the order of the nine units, the nine tens and the nine hundreds separately, then reads the result in Arabic *abjad* order. The candidate key explains those historical assignments. Extending it to the rest of the sheet has yielded no continuous reading.
+
+On 7 December the print was compared with the manuscript sign by sign. Four more values fit if Karabacek's type stands for cursive Greek numerals: his ه-like sign is theta (9 → ا), his "B" is a cursive delta (4 → و), his cup fits only as omega (800 → ر), and his ط-like sign fits only as stigma (6 → د). Eight of nine values then fit; the final bowl read as ك does not. This shows the form of his key, not that it is correct, and it still gives no continuous reading. A.P. 1255 is his exhibition no. 830, a direct same-value table of Arabic and Greek numerals. See [session_2026-12-07.md](session_2026-12-07.md).
 
 ## What the manuscript tests show
 
