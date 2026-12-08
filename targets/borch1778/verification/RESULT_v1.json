@@ -1,0 +1,52 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v1.json",
+ "name": "borch1778 (cat. 4554) H1 - Blind Holdout (p. 588 / fol. 319r, 224 groups) with Stage-04a frozen key_v1",
+ "measured_at": "2026-12-08T10:27:01Z",
+ "manifest": "MANIFEST_v1.sha256",
+ "manifest_sha256": "150cb15882039c2b087abc254f3b7f222946e23ef081a93eba15104080e17c5a",
+ "frozen_files": {
+  "PROTOCOL_v1.json": "b4abc36a6ffbeb21e5da6580a56c8981d3196ca3ed286cd5fc94ec8233043704",
+  "key_v1.tsv": "8156c183baab2fa011e4fbf83df8bd80b3218a23ab2e35e5e89dcc9509a64a21",
+  "holdout_v1.txt": "e9ab6b94e4bb556ec24db0501ba74a1720206b62e3d205091a180da2b9719a81",
+  "lexicon_v1.txt": "23914696005a77f058b3ba1458b0ce04f26c6be60bc2ca7a221baf4d3219240b"
+ },
+ "git": {
+  "manifest_commit": "5cb428f50cf1e716b3c5dbe95e9ebb8bb775a7ff",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v1.sha256.tsr",
+   "time": "2026-12-08T10:22:51Z"
+  },
+  "head_at_measure": "5cb428f50cf1e716b3c5dbe95e9ebb8bb775a7ff"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.12.10",
+ "metric": "lex",
+ "groups": 224,
+ "coverage": 0.9241,
+ "score": 0.6522,
+ "controls": {
+  "n": 9999,
+  "seed": 4554,
+  "best": 0.4302,
+  "p95": 0.3038,
+  "mean": 0.2181,
+  "sd": 0.0513,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.0001,
+ "z": 8.46,
+ "criterion": {
+  "threshold": 0.45,
+  "margin": 0.25,
+  "bar": 0.6802
+ },
+ "verdict": "NOT VALIDATED"
+}
