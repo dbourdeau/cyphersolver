@@ -1,6 +1,6 @@
-# Philip IV to Cardinal Albornoz, Madrid, 24 July 1648 (catalogue 747)
+# Albornoz embassy cipher K2, 1648: Philip IV to Cardinal Albornoz, Madrid, 24 July 1648 (catalogue 747), and the Count of Oñate to Albornoz, Naples, 20 October 1648 (catalogue 4139)
 
-Status: read in part (18 Nov 2026, recounted over cipher words, sure words only: 123 of 134, 91.8%). Was read (Brice Dudout, 28 Oct 2026; 353 of 359 cipher groups read, about 97% certain, about 1% probable, 6 unresolved (4 of them code signs); restored groups not counted separately; counted in groups, not words; Daniel Bourdeau's 95% rule).
+Status: read in part (8 Dec 2026: two letters in K2, 174 of 190 cipher words sure, 91.6%; the 20 October 1648 Oñate letter, catalogue 4139, added from issue #1478 by Craig Vander Galien, 51 of 56. Before: 18 Nov 2026, recounted over cipher words, sure words only: 123 of 134, 91.8%). Was read (Brice Dudout, 28 Oct 2026; 353 of 359 cipher groups read, about 97% certain, about 1% probable, 6 unresolved (4 of them code signs); restored groups not counted separately; counted in groups, not words; Daniel Bourdeau's 95% rule).
 
 Contributed by Brice Dudout (Europe chiffrée), 28 Oct 2026. Published write-up:
 https://bdudout.github.io/europe-chiffree/en/documents.html#albornoz-1648
@@ -81,8 +81,17 @@ Prior work, checked on 28 October 2026. Daniel Bourdeau’s catalogue lists thes
 
 ## Remaining gaps
 
-- Four code signs found only here: 74 (probably "que"), underlined A ("los [A]s", perhaps "inconvenientes"),
-  124 (twice) and ✗11; and the group read "el" before "respondió". Another letter in the same cipher would settle them.
+24 July 1648 letter:
+- code signs 74 (probably "que"), underlined A ("los [A]s", perhaps "inconvenientes"), 124 (twice), ✗11, and the group read "el" before "respondió" - blocker: open-codes; each found only in this letter; another letter in the same cipher would settle them (the 20 October 1648 letter has none of them)
+
+20 October 1648 letter:
+- 70 et (line 2) - blocker: no-key-material; literally *bien el*; the clear parallel on 287 has *clamores que vienen
+  ... contra el Principe*; a probable slip, and the key is rebuilt, so the one-digit rule does not apply; a duplicate
+  would settle it
+- r m (line 3) before a struck sign - blocker: no-key-material; false start or word, extent unknown
+- da 2? ni? 2 (line 4) under the fold - blocker: illegible; a better image or the original
+- 169 (line 7) - blocker: open-codes; once, no glossed occurrence
+- 57 in *quejas* (line 2) - blocker: no-key-material; series value, no glossed 57
 
 ## Read share over cipher words only, sure words only (18 Nov 2026)
 
@@ -94,3 +103,72 @@ Counted on `reading.md`, with the italic clear formulas (opening sentence and cl
 under the bar: class **read -> read in part**. The key stays recovered. The old figure (353 of 359 groups, 0.983)
 counted cipher groups, with the probable groups as read. Counted by a script that takes every marked word as a hole,
 then checked by eye; one reviewer, no image re-read. The 91.8% is an upper bound: the holes were counted by a script and by one reviewer, no second reader has checked the count word by word against the decryption, and a probable or restored word counted as sure elsewhere would lower it. `research/reading_audit/v10_relabel.py` (PR #728 branch) does not reproduce this count: it does not treat {x} or ‹x› as holes, and this reading declares no cipher or clear markup (it gives 0.989 over the whole file).
+
+## Second letter in K2: Count of Oñate to Albornoz, Naples, 20 October 1648 (catalogue 4139)
+
+From issue #1478 by Craig Vander Galien (CraigVG), 8 Dec 2026; filed and reviewed here the same day. His edition is in
+`onate_1648-10-20/` as sent (CC BY 4.0; https://github.com/CraigVG/onate-1648-4139-cipher, Zenodo
+10.5281/zenodo.24965255): transcription, unedited decryption, key with witness table, word ledger, Spanish reading,
+English translation, doubts. `ciphertext.txt` there is the eight cipher lines without the clear prose (derived here).
+
+**Document.** AHNOB, OSUNA,CT.8,D.5(1-91), old item 83 (PARES 3939460): docket frame 282, eight cipher lines on frame
+283 after "que V.Em.a se dexe entender", clear continuation, date and signature on 284. Íñigo Vélez de Guevara, Count of
+Oñate, viceroy of Naples, to Cardinal Gil de Albornoz. Not item 82 of the same date, a different dispatch with a
+contemporary reading. Catalogue 4139, from the PARES Osuna sweep of 6 Dec 2026.
+
+**Key.** The letter is in K2: the contributor applied Dudout's `key_K2.tsv` and `key_K2b_additions.tsv`, and every K2
+value in his `key.json` agrees with them except two he records as alternatives, 0 = u (K2: b; frame 297 *uno*) and 40 =
+na (K2: ña; frame 297 *oficinas*). He extended K2 from the marginal decipherments of the September-October dispatches in
+the same unit: 207 Señor and ceg Cardenal (259, 264, 269), pon Príncipe (261 *el Príncipe Saveli*), fe che (228 *noche*;
+the clear Chesi on 286), mil -mente (261 *verdaderam.te*), 70 bien (227, 268), 152 ocasión and BBAR aquella (261, 230),
+144 mucho (281), 153 orden (228, 280), V b (230 *objecion*), 58 xe (210 *dexen*). 57 = ja is inferred from the number
+series (58 xe, 60 jo, 61 ju) and has no glossed occurrence. The 4136 letter of 29 August 1648 is in another key
+(`targets/onate1648`, its own page).
+
+**Reading** (`onate_1648-10-20/reading_es.md`, cipher in bold): *con el Señor Cardenal Chesi que verdaderamente las
+quejas que [?vienen] contra el Príncipe Saveli y las desórdenes que [ar] ay ocasionadas de los muchos [?bandidos] que
+se van juntando, a que ha dado lugar el haverse el Príncipe arrimado a una de las parcialidades que ay en aquella [169],
+obliga a ser necesaria su mudança.*
+
+**Count.** 56 cipher words. The contributor counts 52 (92.9%): holes [?vienen], [ar], [?bandidos], [169]. By the 19 Nov
+2026 rule (only sure words; a value inferred from alphabetical position is grade I and a hole) *quejas* is a hole too:
+**51 of 56 = 91.1%**, read in part (the contributor gives this figure as his own lower bound). Target over both
+letters: 174 of 190 = 0.916.
+
+**Integration review (8 Dec 2026).** `key.json` applied mechanically to the eight lines reproduces `decryption.txt`
+(129 tokens; 169, 2? and ni? unassigned; own script). The transcription was compared with PARES frame 283 (1014 x
+1337 px, fetched 8 Dec 2026): the groups agree as far as that resolution shows; the fold over line 4 hides the signs
+after *da*. The witnesses on the other frames were not re-opened. Prior art: catalogue 4139 vetting (DECODE,
+Cryptiana, Lasry, literature: nothing) and the contributor's search of catalogue, issues and PRs; a clear copy
+elsewhere or a printed text is not excluded. Outcome method of the target unchanged (K2 rebuilt from the 1649 plain
+copy); for this letter K2 was applied and extended from glosses of the time in its own file.
+
+## Escalation
+
+Both letters (the 24 July 1648 letter: K2 rebuilt from the 1649 plain copy, K1 tried; the 20 October 1648 letter: see above).
+
+- [x] siblings: the glossed September-October dispatches of OSUNA,CT.8,D.5 (frames 210-300) are the source of the extensions
+- [x] clear-pages: no clear copy of item 83 in the unit (sweep of 6 Dec 2026); item 82 is another dispatch
+- [x] known-keys: K1 (1644-45) does not read the 1648 royal letter; K2/K2b fit both letters; Oñate's other key (onate1648) does not fit the 20 October letter
+- [x] print: catalogue vetting and contributor's search, nothing
+- [x] key-rebuild: K2 extended from the glosses
+- [x] retry: every hole re-run with the extended key by the contributor; none closes
+
+## Transcription doubts
+
+The 24 July 1648 letter predates the 20 Nov 2026 rule; its doubts are in "Notes" above. The 20 October 1648 letter,
+from the contributor's `onate_1648-10-20/TRANSCRIPTION_DOUBTS.md` (image, decode, independent Gemini transcription);
+the review compared all eight lines with frame 283 and found no disagreement:
+
+- fe / line end (lines 1-2) - read: fe ri = che-si; checked: image, decode, transcription; 228 and 268; clear Chesi on 286
+- g / q (several lines) - read: g = y; checked: image, decode, transcription; K2 forms and *ay*
+- 57 (line 2) - read: ja by series; checked: image, decode, transcription; no glossed 57; counted as a hole here
+- 70 et (line 2) - read: bien el; checked: image, decode, transcription; et is not er (compare er in line 7); [?vienen] is conjectural
+- 4' and r m (line 3 end) - read: struck sign, ar kept; checked: image, decode, transcription; only the 4-like sign is struck
+- da 2? ni? 2 (line 4) - read: unresolved; checked: image, decode, transcription; under the fold
+- n^4, 2^4 (line 6) - read: raised cancellation signs; checked: image, decode, transcription; compare 227 and 228
+- 0 40 (line 6) - read: u, na; checked: image, decode, transcription; 297 uno, oficinas; K2's b and ña kept as alternatives
+- 152, 153, 144 (lines 3-4) - read: ocasión, orden, mucho; checked: image, decode, transcription; witness table
+- 169 (line 7) - read: unvalued; checked: image, decode, transcription; no glossed occurrence
+- V (line 7) - read: b; checked: image, decode, transcription; 230 objecion; ob-li-ga across the line break
+- opening and closing 4-like marks and curls (lines 1, 8) - read: boundary marks; checked: image, decode, transcription
