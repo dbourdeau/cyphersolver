@@ -207,7 +207,19 @@
     "contextual inference"
    ]
   },
-  {"date": "2026-12-07", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 165 tokens, 115 types, de-modern order 4: reading -2.104 per letter; random keys -2.339 (z 4.1); key annealed onto shuffled ciphertext best -1.915 (mean -1.938, z -7.5); annealer on the real text -1.953. Verdict: underdetermined.", "result": "partial"}
+  {"date": "2026-12-07", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 165 tokens, 115 types, de-modern order 4: reading -2.104 per letter; random keys -2.339 (z 4.1); key annealed onto shuffled ciphertext best -1.915 (mean -1.938, z -7.5); annealer on the real text -1.953. Verdict: underdetermined.", "result": "partial"},
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "Replayed the 22-column transposition on the PR's Lasry-repaired wire groups (w791_replay.tsv): all 171 groups take their transmitted digit positions and all 171 SBi values are reproduced. The SBi code values come from Lasry and Lang-Valchs and are not in this repository; not checked against the code book (ww1ciphers.com not reached).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "Replayed on our own groups (170): 8 of 171 wire groups differ from Lasry's (short or misspaced 5776, 2108, 80338, 2632, 6730; overtyped 51482; relay-supplied 76612; absent 38th group of part 3). 35 SBi values touch one of them, 6 are unassigned: 131 of 171 values (76.6%) rest on groups we hold unchanged. Only 66 groups carry a German gloss in the table; the German text is not aligned to groups, so no per-token read share can be measured.",
+   "result": "partial"
+  }
  ],
  "outcome": {"validation": {"date": "2026-12-07", "model": "de-modern", "file": "validation.tsv", "tokens": 165, "types": 115, "tokens_per_type": 1.43, "score": -2.104, "nulls": {"random keys": {"n": 200, "mean": -2.339, "sd": 0.058, "max": -2.231, "z": 4.1, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -1.938, "sd": 0.022, "max": -1.915, "z": -7.5, "p": 1.0}}, "power": -1.953, "verdict": "underdetermined", "notes": "claimed per-occurrence score -2.104; polyphony 0.0; 6 unread tokens left out; annealer on the real text from random keys reached -1.953"}, 
   "method": "key recovered from ciphertext-only",
