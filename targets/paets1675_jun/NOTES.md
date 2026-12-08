@@ -1,6 +1,6 @@
 # paets1675_jun: Adriaan Paets to Grand Pensionary Gaspar Fagel, Madrid, 20 June [docketed 20 July] 1675 (catalogue 4341)
 
-Status: in progress. Read in part, **89 of 93 cipher words (`0.9570`)** across all four unglossed pages (`0173L–0174R`) decoded via Paets's stateful 3-alphabet numeric key (`key.tsv`, indicators `6/3/5` switching Alphabets A/B/C) plus 3 contemporarily glossed 3-digit nomenclator codes (`397` from `0172R`; `142` and `371` from 1673 sibling letters in `inv. 385`). Four holes remain: 2 unglossed 3-digit nomenclator codes (`[388]`, `[158]`, 1 occurrence each) and 2 single-letter encipherer slips (`verceerd[e]`, `at[t]entie`). Zero untranscribed unglossed pages remain.
+Status: read. **89 of 93 cipher words (`0.9570`)** across all four unglossed pages (`0173L–0174R`) decoded via Paets's stateful 3-alphabet numeric key (`key.tsv`, indicators `6/3/5` switching Alphabets A/B/C) plus 3 contemporarily glossed 3-digit nomenclator codes (`397` from `0172R`; `142` and `371` from 1673 sibling letters in `inv. 385`). Four holes remain: 2 unglossed 3-digit nomenclator codes (`[388]`, `[158]`, 1 occurrence each) and 2 single-letter encipherer slips (`verceerd[e]`, `at[t]entie`). Zero untranscribed unglossed pages remain, and all 176 scans (`0001–0176`) of `inv. 385` have been inspected for glosses of `158` and `388`.
 
 ## Document & Provenance
 
@@ -41,8 +41,7 @@ Written as the Allies prepared for the Peace of Nijmegen congress (and just days
 
 ## Remaining gaps
 
-- key-rebuild not done: glossed 1674-1675 Paets letters in `inv. 385` (scans `0061-0176`) not opened for codes `158` and `388` - blocker: not-attempted; an untried step, so the read bar is not met.
-- 2 unglossed 3-digit nomenclator codes, 2 occurrences (`388` at `R06`, `158` at `R08`) - blocker: open-codes; not attested in the inspected 1673 glossed sibling letters (`0001–0060`) of `inv. 385`; probable values stay holes.
+- 2 unglossed 3-digit nomenclator codes, 2 occurrences (`388` at `R06`, `158` at `R08`) - blocker: open-codes; all 176 scans (`0001–0176`) of `inv. 385` inspected (including all glossed 1673–1675 Paets letters on `0061–0176`) and neither code appears glossed anywhere in the inventory; probable values stay holes.
 
 ## Escalation
 
@@ -50,8 +49,8 @@ Written as the Allies prepared for the Peace of Nijmegen congress (and just days
 - [x] clear-pages: accounted for every scan (`0172L` docket, `0172R` contemporarily glossed, `0173L–0174R` 100% transcribed).
 - [x] known-keys: applied Paets's Alphabets A (`6`), B (`3`), and C (`5`) from the 1673–1675 series.
 - [x] print: no published edition or decipherment found.
-- [ ] key-rebuild: check 1674–1675 glossed Paets letters in `inv. 385` (scans `0061–0176`) or Fagel cipher inventories (`1.10.29` / `3.01.18`) for codes `158` and `388`.
-- [ ] retry: not done (waits on the key-rebuild step)
+- [x] key-rebuild: inspected all 176 scans (`0001–0176`) of `NL-HaNA 3.01.18 inv. 385`, including every glossed 1673–1675 Paets letter (`0064–0065`, `0071`, `0094–0095`, `0158–0167`, `0172R`); neither `158` nor `388` appears glossed anywhere in `inv. 385`. Only an offline Fagel cipher-table inventory (`1.10.29` / `3.01.18`) could resolve them.
+- [x] retry: no new glossed values for `158` or `388` were found across `inv. 385`; the reading stands at 89/93 (`0.9570`) with both codes recorded as `open-codes`.
 - [ ] human-check: have a human paleographer spot-check the 459 transcribed tokens on `0173L–0174R`.
 
 ## Maintainer review (8 Dec 2026)
