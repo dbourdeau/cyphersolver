@@ -1,10 +1,10 @@
 # Additional 500 cipher entries
 
-The baseline is commit 08a4e1c83113a057b47373f59e6181df3a6d88ae, with 2,399 catalogue entries. This sweep has added 458 open entries, with 42 promotions remaining. The 407 entries from the previous publication checkpoint are all present. The goal count excludes concurrent work in other chats. Baseline #3835 received a verified scope correction and #2430 received a source and repository tag correction. Neither correction affects the addition count.
+The baseline is commit 08a4e1c83113a057b47373f59e6181df3a6d88ae, with 2,399 catalogue entries. This sweep has added 478 open entries, with 22 promotions remaining. The 407 entries from the previous publication checkpoint are all present. The goal count excludes concurrent work in other chats. Baseline #3835 received a verified scope correction and #2430 received a source and repository tag correction. Neither correction affects the addition count.
 
 Searches use archival originals, institutional finding aids and scholarly editions. The WWI cipher website is not a lead source for this sweep. Existing aggregate records, same-message copies and documented readings are checked before admission. Reviewed downloads are deleted, while source links and descriptions remain in the research records.
 
-Eighty-nine additions have online ciphertext examined. These comprise 68 manuscript scan or facsimile cases and 21 published ciphertext transcription cases. The other 369 use the repository?s archive-access exception. Their source descriptions explicitly identify cipher material. Original scans are still needed to establish passage lengths and check annotations or accompanying plaintext.
+Eighty-nine additions have online ciphertext examined. These comprise 68 manuscript scan or facsimile cases and 21 published ciphertext transcription cases. The other 389 use the repository?s archive-access exception. Their source descriptions explicitly identify cipher material. Original scans are still needed to establish passage lengths and check annotations or accompanying plaintext.
 
 The candidates are in adjacent sweep_2026-12-06_500 folders. The catalogue and merge register give their assigned IDs. Held files record uncertain overlaps, possible parallel readings, broad correspondence groups and inaccessible public facsimiles.
 
@@ -174,3 +174,9 @@ Added #4750?4754, two public Hague-era wires and three separate nineteenth-centu
 ## Checkpoint 458
 
 Added #4755, the original Catargiu cipher telegrams to Prince Carol from June?July 1873. The official Royal House inventory separates the telegrams from a companion report. One archive group was counted. [Catargiu evidence](../sweep_2026-12-07_500_catargiu/README.md)
+
+## Checkpoint 478
+
+Added twenty archive targets requiring scans. The twelve interwar Romanian holdings (#4756-4767) identify four individual telegrams and eight cipher groups. The French diplomatic archive records (#4768-4769) identify the Spanish government to Fernando Po traffic and a Yugoslavia consular cipher group. Six exact Romanian archival messages (#4770-4775) cover the Banffy, Pallady, Wlassicss, Bellu, Campineanu and Bratianu items. Each archival group counts once. Possible parallel readings from the Marza, Ghica and Bessarabian holdings remain outside this count. No manuscript files were retained.
+
+[Romanian interwar records](../sweep_2026-12-07_500_romanian_interwar/README.md), [French diplomatic records](../sweep_2026-12-07_500_lacourneuve_telegrams/README.md), and [named Romanian archival items](../sweep_2026-12-07_500_romanian_named_wires/README.md)
