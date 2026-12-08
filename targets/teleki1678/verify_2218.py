@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Standalone bundle verifier for Cyphersolver Catalogue No. 2218 (teleki1678, v2 Stage 08 5-key edition)."""
+"""Standalone bundle verifier for Cyphersolver Catalogue No. 2218 (teleki1678, v2 Stage 09 5-key edition)."""
 from __future__ import annotations
 
 import hashlib
@@ -59,12 +59,10 @@ def main() -> int:
         assert fp.is_file(), f"Missing frozen v1 file: {rel}"
         assert sha256_bytes(fp.read_bytes()) == exp, f"Frozen v1 file modified: {rel}"
 
-    # Strict zero-insertion parity: transcription_v2 == transcription_v1 token counts (2,730 == 2,730)
     t1 = [t for ln in (HERE / "transcription_v1.txt").read_text(encoding="utf-8").splitlines() if ln.strip() and not ln.startswith("#") for t in ln.split()]
     t2 = [t for ln in (HERE / "transcription_v2.txt").read_text(encoding="utf-8").splitlines() if ln.strip() and not ln.startswith("#") for t in ln.split()]
     assert len(t1) == len(t2) == 2730, f"Token parity broken: v1={len(t1)} v2={len(t2)}"
 
-    # 100% deterministic reading.md == decode_v2.txt
     dec_toks = [t for ln in (HERE / "decode_v2.txt").read_text(encoding="utf-8").splitlines() if ln.strip() and not ln.startswith("#") for t in ln.split()]
     read_toks = [u for ln in (HERE / "reading.md").read_text(encoding="utf-8").splitlines() if ln.startswith("- Seg ") for u in re.findall(r"⟦([^⟧]+)⟧", ln)]
     assert dec_toks == read_toks, f"reading.md != decode_v2.txt ({len(read_toks)} vs {len(dec_toks)})"
