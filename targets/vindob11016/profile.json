@@ -81,9 +81,9 @@
    "Claude Opus 5.5",
    "Claude Fable 5.2"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-11-15",
-  "last_date": "2026-11-22"
+  "last_date": "2026-12-07"
  },
  "solution": [
   {
@@ -109,6 +109,48 @@
     "statistical test"
    ],
    "what": "Word-order and continuous-span checks on all four reader-9 variants. No attested consecutive group pair. The seven-letter line 9 exact hit in variant C is equalled or exceeded in 164 of 999 within-line sign shuffles. See RESULT.md.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "access",
+   "what": "Karabacek, Führer (1894) nos. 830, 844 and 850 read from the archive.org page images; ÖNB A.P. 1255 (DTL_3902510) fetched at 2958 px.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "hypothesis",
+   "what": "Karabacek's nine printed sign values re-identified as cursive Greek numerals (θ, δ, ω, ϛ in addition to γ, λ, ο, χ): eight of nine fit the tier fold k→10−k; the line-final bowl→ك does not. A.P. 1255 identified as Karabacek no. 830, a direct same-value table.",
+   "result": "partial",
+   "technique": [
+    "key-structure hypothesis",
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "literature search",
+   "what": "Sibling search: ÖNB Primo ('Geheimschrift', 'koptische und andere Zeichen') and BerlPap. Only A.P. 9911 (mirror-script basmala), not the same system.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "hypothesis",
+   "what": "Greek-numeral account hypothesis (χοθ = 679, οθ∠η = 79½⅛, θ∠ four times) tested: most groups are not valid descending numerals.",
+   "result": "ruled out",
+   "technique": [
+    "repeat/pattern analysis"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "exhaustive search",
+    "language-model scoring"
+   ],
+   "what": "Word-pattern annealing and exhaustive constrained enumeration (1.1M combinations) against Quran plus 50k frequency-list vocabulary, with Karabacek's values fixed; direction and key-family comparison (fold right-to-left −270, left-to-right −354, direct −405/−409). Isolated words only (واعلم, لكل); no continuous reading.",
    "result": "failed"
   }
  ],
