@@ -72,7 +72,7 @@ GENERATED = [
     r'<!-- live:start -->.*?<!-- live:end -->\n?', r'<script src="home\.js[^"]*" defer></script>\n?',
     r'<meta name="(?:date|last-modified)"[^>]*>', r'<link rel="(?:icon|apple-touch-icon)"[^>]*>',
     r'\n?<!-- bnx -->.*?<!-- /bnx -->', r' data-bnx="1"', r'<span class="fth">.*?</span><!-- /fth -->',
-    r'<!-- cattop:start -->.*?<!-- cattop:end -->\n?', r'<!-- start:start -->.*?<!-- start:end -->\n?', r'<!-- board:start -->.*?<!-- board:end -->\n?',
+    r'<!-- cattop:start -->.*?<!-- cattop:end -->\n?', r'<!-- start:start -->.*?<!-- start:end -->\n?', r'<!-- board:start -->.*?<!-- board:end -->\n?', r'<!-- sponsors:start -->.*?<!-- sponsors:end -->',
     r'(?<=<span data-ib=")\w+">[\d,]+(?=</span>)',      # iceberg.html: the live counts (iceberg_counts)
     r'<!-- press:start -->.*?<!-- press:end -->\n?', r'<!-- help:start -->.*?<!-- help:end -->\n?', r'<!-- browse:start -->.*?<!-- browse:end -->\n?', r' data-mirror',
     r'<!-- lasry:start -->.*?<!-- lasry:end -->\n?',
@@ -1064,6 +1064,40 @@ def contest_url(slug):
     return f'{REPO}/issues/new?' + urlencode({'template': 'verification.yml', 'title': f'Verification: {slug}',
                                               'page': f'{BASE_URL}{slug}.html'})
 
+# Sponsors (docs/sponsors.json): the home-page band and the wall on sponsors.html, highest tier first
+SPONSOR_TIERS = ('patron', 'sponsor', 'supporter', 'backer', 'friend')
+def sponsor_list():
+    try: sp = json.loads((HERE / 'sponsors.json').read_text(encoding='utf-8'))['sponsors']
+    except FileNotFoundError: return []
+    sp = [x for x in sp if not x.get('until') or x['until'] >= TODAY]
+    return sorted(sp, key=lambda x: (SPONSOR_TIERS.index(x.get('tier', 'friend')), x.get('since', ''), x['name']))
+
+def sponsor_items(with_message):
+    out = []
+    for x in sponsor_list():
+        e = html.escape
+        face = (f'<img src="{e(x["logo"])}" alt="{e(x["name"])}" loading="lazy" decoding="async">' if x.get('logo')
+                else f'<span class="spn">{e(x["name"])}</span>')
+        msg = f'<span class="spm">{e(x["message"])} &mdash; {e(x["name"])}</span>' if with_message and x.get('message') else ''
+        tag = 'a' if x.get('url') else 'span'
+        href = f' href="{e(x["url"])}" rel="noopener sponsored"' if x.get('url') else ''
+        out.append(f'<{tag} class="sp t-{e(x.get("tier", "friend"))}"{href}>{face}</{tag}>{msg}')
+    return out
+
+def sponsors_band():
+    items = sponsor_items(False)
+    row = ''.join(items) if items else '<a class="sp empty" href="sponsors.html#tiers">Your logo here</a>'
+    return ('<!-- sponsors:start -->\n<section class="spband" aria-labelledby="sp-h">\n'
+            '  <p class="sp-h" id="sp-h">Made possible by</p>\n'
+            f'  <div class="sp-row">{row}</div>\n'
+            '  <p class="sp-cta">Cyphersolver is free, with no ads. Sponsors pay for the AI model time, the hosting, the archive sweeps and the review work. '
+            '<a href="sponsors.html">Become a sponsor &rarr;</a></p>\n</section>\n<!-- sponsors:end -->')
+
+def sponsors_wall():
+    items = sponsor_items(True)
+    body = ''.join(items) if items else '<p class="empty">No sponsors yet. Yours could be the first name here.</p>'
+    return f'<!-- sponsors:start --><div class="wall">{body}</div><!-- sponsors:end -->'
+
 def footer_html(current):
     order = sorted([p for p in PAGES if p['slug'] not in ('solved', 'top25')], key=lambda p: p['y'])
     prev = nxt = None
@@ -1782,6 +1816,8 @@ def process(path):
         s = iceberg_counts(IB.render(s, IMAGES))
     if slug == 'findings':
         s = list_findings(s)
+    if slug == 'sponsors':
+        s = re.sub(r'<!-- sponsors:start -->.*?<!-- sponsors:end -->', lambda m: sponsors_wall(), s, flags=re.S)
     if slug == 'index':
         s = mirror_findings(s)
         import _contributors_page as CP
@@ -1791,6 +1827,7 @@ def process(path):
                       + '\n\n' + start_html(), 1)
         s = re.sub(r'<!-- browse:start -->.*?<!-- browse:end -->', lambda m: browse_html(), s, flags=re.S)
         s = re.sub(r'<!-- press:start -->.*?<!-- press:end -->', lambda m: press_html(), s, flags=re.S)
+        s = re.sub(r'<!-- sponsors:start -->.*?<!-- sponsors:end -->', lambda m: sponsors_band(), s, flags=re.S)
         s = re.sub(r'\n*<!-- contrib:start -->.*?<!-- contrib:end -->', '', s, flags=re.S)
         s = s.replace('<!-- catalogue:end -->', '<!-- catalogue:end -->\n\n' + CP.strip(PAGES, PROFILES, CONTRIB), 1)
         s = re.sub(r'<!-- live:start -->.*?<!-- live:end -->\n?', '', s, flags=re.S)
