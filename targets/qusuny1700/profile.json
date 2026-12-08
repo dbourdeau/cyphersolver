@@ -62,7 +62,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "Checked Fihrist TEI (WMS_Arabic_449.xml, WMS_Arabic_450.xml), Wellcome Catalogue API (bdd7p9r7), Wikimedia L0033664, DECODE, Cryptiana, and Serikoff (Brill 2005, Appendix 3 no. 50, dating WMS Arabic 449 to 17th c.; printed text not open-access on Internet Archive); no published decipherment found.",
+   "where": "Checked Fihrist TEI (WMS_Arabic_449.xml: 'Fol. 1a. - recipes and a cryptogram', 17th century, Haddad/Biesterfeldt no. 84), Wellcome Catalogue API (bdd7p9r7), Wikimedia L0033664, DECODE, Cryptiana; no published decipherment found. Serikoff's printed catalogue (Brill 2005) not opened (the contributor cites its Appendix 3 no. 50; not checked).",
    "found": "not found",
    "used": false
   },
@@ -133,6 +133,24 @@
    ],
    "what": "Maintainer review (PR #1495, round 23): f. 1a checked on the Wellcome IIIF image; the abjad decode of the upper block and of the second lower run (حصلبان, hasalban = rosemary, attested as hasa luban) confirmed as sense. Method reclassed from key recovered from ciphertext-only to read after matching with key from external sources (the abjad is a standard public table; nothing was fitted); key contribution dropped. Read share kept at 20 of 25 cipher words (0.80). The three decoded but unidentified words are lexical gaps, not blocked from outside, so the target stays in progress.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "Contributor (PR #1513): 25x crop of U_L01 against U_L02, U_L06 and the clear numeral ١٠ in the lower recipe: two dots above-left of ٤ and one at the upper right of ٥, read 4.. = ت and 5. = ن (نت), not a plain number ٤٥٠; نت as the abjad number 450 has no header parallel found.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "literature search",
+   "what": "Contributor (PR #1513): رزيقم, كوزوت and all 28 one-letter prefixes [*]كوزوت searched in OpenITI classical and Mamluk texts (about 4.6 MB) and in Arabic, Persian and Ottoman lexica and Decknamen lists (Siggel, Dozy, Steingass, Redhouse and others as accessible): no attestation. Serikoff's printed catalogue (Brill 2005) not opened (not open access). Flyleaf context recorded: the clear recipe for tin al-hikma (luting clay) below the cipher in the same hand, and the French gloss for valerian at top right.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "Project review of PR #1513 (round 24): U_L01 checked on the Wellcome IIIF image (region crop): the dots above-left of ٤ and at the upper right of ٥ are there, so the contributor's نت stands. The Serikoff 'Appendix 3 no. 50' citation is not in the Fihrist TEI record (WMS_Arabic_449.xml gives 17th century, Haddad/Biesterfeldt no. 84, no Serikoff entry), so it is the contributor's and was not checked; the print was not seen. The lexical sweep is the contributor's and was not re-run. With the Decknamen and lexicon search done and nothing found, the three unidentified words are closed as open-codes (letters certain, word unknown) as the round-23 review allowed, the blot and the faint signs of the first lower run stay illegible, and the target is finished: read in part, 20 of 25 cipher words (0.80), read after matching with key from external sources.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -205,7 +223,7 @@
    {
     "item": "3 mechanically decoded upper strings lacking lexical parallels: U_L01 (نت), U_L02 (رزيقم), U_L03-U_L04 (كوزوت)",
     "blocker": "open-codes",
-    "detail": "Lexical, not a key problem: the abjad values of every letter are certain, but the words are not identified (an alchemical cover name, a dialect spelling or a transcription slip are all open; a 25x check ruled out plain LTR 450 and confirmed 5. 4.. = نت, plausible scribal siglum such as nuqilat نقلت, and OpenITI Mamluk/classical + Arabic/Persian/Ottoman Decknamen and [*]كوزوت sweeps returned 0 confirmed matches, keeping all three words open at 20/25 = 0.80). Workable: alchemical lexica (Decknamen lists), a second check of the signs on the image, a specialist reader. Reclassed from no-key-material in the maintainer review, 8 Dec 2026."
+    "detail": "Lexical, not a key problem: every letter's abjad value is certain but the words are not identified. 25x check (PR #1513, confirmed on the image in review): U_L01 is 5. 4.. = نت, not a plain number ٤٥٠; whether it is the abjad number 450 or a scribal abbreviation is open. Contributor's search of OpenITI, Arabic, Persian and Ottoman lexica and Decknamen lists for رزيقم, كوزوت and [*]كوزوت found nothing. Left: a specialist reader of Arabic alchemical cover names, and the printed lexica not online."
    }
   ],
   "key_file": "key.tsv",
