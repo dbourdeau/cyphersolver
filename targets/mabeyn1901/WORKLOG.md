@@ -22,3 +22,7 @@
 - Ran independent blind sub-agents (`verification/siblings_model_blind_v2.txt`): `631/680` (`92.79%`) exact digits, `471/471 (100.0%)` on non-`{2,3,4}` digits, `0` zeros in both; `HPBK 595` vs `600`: `27/30` groups / `147/150 (98.0%)` digits.
 - Unmasked `HPBK 663` glosses and ran official `tools/holdout/measure.py` (`9,999` controls): `RESULT_v2.json` (`10/15` in-vocab, score `0.1786`, `z = 8.78`, `0/9,999`, `NOT VALIDATED` vs `0.205` bar) and `RESULT_v2_constrained.json` (`5/5` in-vocab, `z = 2.89`, `NOT VALIDATED`); `tools/holdout/check.py` `result: valid` (`3 result(s) checked`).
 - Pre-registered held-out Ed.2 reverse-alphabetical rank proof on `HPBK 663` OOV codes: `n = 29`, `rho = -0.7911`, `tau = -0.7685`, `0/9,999` (`p = 0.0001`).
+
+## Stage 12 — Post-#1505 Adjacent-Plaintext Recovery, Word-Level `reading.md` & `replay.py` (2026-12-08)
+- Transcribed and aligned `HPBK 727` (`#2575 772`), `HPBK 766` (`#2577 550`), `HPBK 732` (`#2647 579`), and Oct 1902 clear sheets in `adjacent_plaintexts.md`.
+- Rebuilt provenance-tagged `key.tsv` (`295` anchored codes); measured word-level `read_share = 0.6333` (`297/469` words, `172` holes) on `reading.md`; added `replay.py` (`docs/_replay.py --check`: `0` silent, `0` dropped).
