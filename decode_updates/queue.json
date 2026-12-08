@@ -16783,6 +16783,88 @@
   },
   "utah1858": {
    "skip": "Not on DECODE (no record for the Beinecke letter WA MSS S-4203 Un21); the work found it is not a cipher, so there is no record to correct and no reading to send."
+  },
+  "brandolini1453": {
+   "writeup": "https://cyphersolver.com/brandolini1453.html",
+   "key": {
+    "file": "targets/brandolini1453/key.json",
+    "lang": "it",
+    "how": "homophonic key with word signs and nulls, recovered here from the ciphertext of R5518 alone (CTTS annealing) and applied out of sample to the eight sibling letters"
+   },
+   "cite": null,
+   "fields": {
+    "plaintext_language": "Italian",
+    "cipher_type": "homophonic substitution with nomenclator elements (word signs) and nulls",
+    "sender": "Tiberto Brandolini",
+    "recipient": "Francesco Sforza",
+    "place": "Fosa (Fossa, near the Mirandola)",
+    "year": "1453"
+   },
+   "records": {
+    "R5505": {
+     "decode_status": "N/A",
+     "proposed": "Partially decrypted",
+     "note": "Read in part with a key recovered from the ciphertext alone (family C of cart. 1598, nine letters); Italian, Tiberto Brandolini to Francesco Sforza from Fosa near the Mirandola, [3] January [1453], Fosa. Sender: Tiberto Brandolini (signed in cipher); recipient: Francesco Sforza; year 1453 (from the DBI dates of his refuge at the Mirandola).",
+     "reading": "decode_updates/decryptions/R5505.txt",
+     "sent": false
+    },
+    "R5506": {
+     "decode_status": "N/A",
+     "proposed": "Partially decrypted",
+     "note": "Read in part with a key recovered from the ciphertext alone (family C of cart. 1598, nine letters); Italian, Tiberto Brandolini to Francesco Sforza from Fosa near the Mirandola, [7] January [1453], Fosa. Sender: Tiberto Brandolini (signed in cipher); recipient: Francesco Sforza; year 1453 (from the DBI dates of his refuge at the Mirandola).",
+     "reading": "decode_updates/decryptions/R5506.txt",
+     "sent": false
+    },
+    "R5504": {
+     "decode_status": "N/A",
+     "proposed": "Partially decrypted",
+     "note": "Read in part with a key recovered from the ciphertext alone (family C of cart. 1598, nine letters); Italian, Tiberto Brandolini to Francesco Sforza from Fosa near the Mirandola, [10] January [1453]. Sender: Tiberto Brandolini (signed in cipher); recipient: Francesco Sforza; year 1453 (from the DBI dates of his refuge at the Mirandola).",
+     "reading": "decode_updates/decryptions/R5504.txt",
+     "sent": false
+    },
+    "R5514": {
+     "decode_status": "N/A",
+     "proposed": "Partially decrypted",
+     "note": "Read in part with a key recovered from the ciphertext alone (family C of cart. 1598, nine letters); Italian, Tiberto Brandolini to Francesco Sforza from Fosa near the Mirandola, penultimate day of January [1453], Fosa. Sender: Tiberto Brandolini (signed in cipher); recipient: Francesco Sforza; year 1453 (from the DBI dates of his refuge at the Mirandola).",
+     "reading": "decode_updates/decryptions/R5514.txt",
+     "sent": false
+    },
+    "R5517": {
+     "decode_status": "N/A",
+     "proposed": "Partially decrypted",
+     "note": "Read in part with a key recovered from the ciphertext alone (family C of cart. 1598, nine letters); Italian, Tiberto Brandolini to Francesco Sforza from Fosa near the Mirandola, [5] February [1453], Fosa. Sender: Tiberto Brandolini (signed in cipher); recipient: Francesco Sforza; year 1453 (from the DBI dates of his refuge at the Mirandola).",
+     "reading": "decode_updates/decryptions/R5517.txt",
+     "sent": false
+    },
+    "R5515": {
+     "decode_status": "N/A",
+     "proposed": "Partially decrypted",
+     "note": "Read in part with a key recovered from the ciphertext alone (family C of cart. 1598, nine letters); Italian, Tiberto Brandolini to Francesco Sforza from Fosa near the Mirandola, 13 February [1453], Fose. Sender: Tiberto Brandolini (signed in cipher); recipient: Francesco Sforza; year 1453 (from the DBI dates of his refuge at the Mirandola).",
+     "reading": "decode_updates/decryptions/R5515.txt",
+     "sent": false
+    },
+    "R5518": {
+     "decode_status": "N/A",
+     "proposed": "Partially decrypted",
+     "note": "Read in part with a key recovered from the ciphertext alone (family C of cart. 1598, nine letters); Italian, Tiberto Brandolini to Francesco Sforza from Fosa near the Mirandola, 27 February [1453], Fosa(?). Sender: Tiberto Brandolini (signed in cipher); recipient: Francesco Sforza; year 1453 (from the DBI dates of his refuge at the Mirandola).",
+     "reading": "decode_updates/decryptions/R5518.txt",
+     "sent": false
+    },
+    "R5503": {
+     "decode_status": "N/A",
+     "proposed": "Partially decrypted",
+     "note": "Read in part with a key recovered from the ciphertext alone (family C of cart. 1598, nine letters); Italian, Tiberto Brandolini to Francesco Sforza from Fosa near the Mirandola, [day not read] January [1453]. Sender: Tiberto Brandolini (signed in cipher); recipient: Francesco Sforza; year 1453 (from the DBI dates of his refuge at the Mirandola).",
+     "reading": "decode_updates/decryptions/R5503.txt",
+     "sent": false
+    },
+    "R5502": {
+     "decode_status": "N/A",
+     "proposed": "Partially decrypted",
+     "note": "Read in part with a key recovered from the ciphertext alone (family C of cart. 1598, nine letters); Italian, Tiberto Brandolini to Francesco Sforza from Fosa near the Mirandola, not read [Jan-Feb 1453]. Sender: Tiberto Brandolini (signed in cipher); recipient: Francesco Sforza; year 1453 (from the DBI dates of his refuge at the Mirandola).",
+     "reading": "decode_updates/decryptions/R5502.txt",
+     "sent": false
+    }
+   }
   }
  }
 }

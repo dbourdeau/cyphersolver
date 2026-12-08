@@ -6223,8 +6223,8 @@
    "by": "minimumnz, with AI sessions",
    "year": 1673,
    "note": "Four monoalphabetic numeric tables (10-32 forward, 10-32 shifted by one, 33-55 forward, 77-56 reversed) rebuilt from the clear Dutch around the cipher on scans 0027R-0031R of NL-HaNA 3.01.18 inv. 385; the 20 three-digit code values come from the contemporary interlinear glosses on the original of the same despatch (scans 0021R-0027L). key.tsv marks 11 letter values not used in the letter as unverified. Statistical test on a modern Dutch model: pass."
-   },
-   {
+  },
+  {
    "id": "k-rakoczi1659",
    "label": "Key of George II Rákóczi's letter of 30 Dec 1659: 75 valued signs, two-digit homophones 10-98 and four double-letter groups (key_final.json)",
    "kind": "rebuilt here",
@@ -6249,6 +6249,14 @@
    "year": 1918,
    "found": 2026,
    "note": "Column order 3 12 7 17 21 15 2 9 14 19 0 4 20 13 8 1 11 18 10 5 16 6, recovered from the ciphertext of Ludendorff's telegram (fitted on parts 1 and 4, checked on 2, 3 and 5); email to George Lasry, 7 Dec 2026. Does not read the five Berlin legation telegrams of 22 and 26 July 1918 (legation1918)."
+  },
+  {
+   "id": "k-brandolini1453",
+   "label": "Tiberto Brandolini to Francesco Sforza: homophonic key rebuilt from R5518",
+   "kind": "rebuilt here",
+   "by": "Daniel Bourdeau with Claude",
+   "year": 1453,
+   "note": "About 45 signs, one to five per letter; word signs SS/SB = che, lambda/A = con, < = como; about a dozen nulls. Recovered by CTTS from R5518 alone; an independent key by prabal-rje (PR #825) agrees."
   }
  ],
  "links": [
@@ -10211,8 +10219,8 @@
    "target": "paets1673-feb",
    "how": "rebuilt from",
    "note": "letter tables rebuilt from the clear Dutch on 0029R-0031R, code values from the contemporary glosses on the original (0021R-0027L)"
-   },
-   {
+  },
+  {
    "key": "k-rakoczi1659",
    "target": "rakoczi1659",
    "how": "rebuilt from",
@@ -10229,6 +10237,12 @@
    "target": "ludendorff1918",
    "how": "read unchanged",
    "note": "Lasry's SBi values for 165 of 171 groups; six lines not in the reconstructed book"
+  },
+  {
+   "key": "k-brandolini1453",
+   "target": "brandolini1453",
+   "how": "rebuilt from",
+   "note": "recovered from R5518 and applied out of sample to R5502-R5506, R5514, R5515, R5517"
   }
  ],
  "sources": [
@@ -11989,14 +12003,18 @@
   {
    "source": "s-cyphersolver",
    "key": "k-paets1673-feb"
-   },
-   {
+  },
+  {
    "source": "s-cyphersolver",
    "key": "k-rakoczi1659"
   },
   {
    "source": "s-lasry",
    "key": "k-lasry-sbi1918"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-brandolini1453"
   }
  ],
  "unlinked": {
