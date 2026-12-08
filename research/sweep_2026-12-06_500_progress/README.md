@@ -1,10 +1,10 @@
 # Additional 500 cipher entries
 
-The baseline is commit 08a4e1c83113a057b47373f59e6181df3a6d88ae, with 2,399 catalogue entries. This sweep has added 451 open entries, with 49 promotions remaining. The 407 entries from the previous publication checkpoint are all present. The goal count excludes concurrent work in other chats. Baseline #3835 received a verified scope correction and #2430 received a source and repository tag correction. Neither correction affects the addition count.
+The baseline is commit 08a4e1c83113a057b47373f59e6181df3a6d88ae, with 2,399 catalogue entries. This sweep has added 452 open entries, with 48 promotions remaining. The 407 entries from the previous publication checkpoint are all present. The goal count excludes concurrent work in other chats. Baseline #3835 received a verified scope correction and #2430 received a source and repository tag correction. Neither correction affects the addition count.
 
 Searches use archival originals, institutional finding aids and scholarly editions. The WWI cipher website is not a lead source for this sweep. Existing aggregate records, same-message copies and documented readings are checked before admission. Reviewed downloads are deleted, while source links and descriptions remain in the research records.
 
-Eighty-seven additions have online ciphertext examined. These comprise 66 manuscript scan or facsimile cases and 21 published ciphertext transcription cases. The other 364 use the repository?s archive-access exception. Their source descriptions explicitly identify cipher material. Original scans are still needed to establish passage lengths and check annotations or accompanying plaintext.
+Eighty-seven additions have online ciphertext examined. These comprise 66 manuscript scan or facsimile cases and 21 published ciphertext transcription cases. The other 365 use the repository?s archive-access exception. Their source descriptions explicitly identify cipher material. Original scans are still needed to establish passage lengths and check annotations or accompanying plaintext.
 
 The candidates are in adjacent sweep_2026-12-06_500 folders. The catalogue and merge register give their assigned IDs. Held files record uncertain overlaps, possible parallel readings, broad correspondence groups and inaccessible public facsimiles.
 
@@ -162,3 +162,7 @@ Added #4745, Philip IV's cipher letter to the Infanta of 15 September 1631, from
 ## Checkpoint 451
 
 Added #4746?4748, three holdings of Romanian Interior Ministry cipher telegrams in Dolj (1912 and 1927) and Ialomi?a (1938). The official finding aids identify the original cipher groups, which require separate scan requests. Each archive unit counts once. [Romanian prefecture evidence](../sweep_2026-12-07_500_romanian_prefectures/README.md)
+
+## Checkpoint 452
+
+Added #4749, one archival target for Coriolano Garzadoro's original cipher reports from Cologne in Vatican Chig. M.III.64, ff. 855?941. Brom records the absence of the decipherment in the packet. A parallel 1603 series has some decipherments that must be compared against individual letters. [Garzadoro evidence](../sweep_2026-12-07_500_garzadoro/README.md)
