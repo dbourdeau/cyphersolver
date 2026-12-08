@@ -136,7 +136,6 @@
       "transcription"
     ],
     "verification": [
-      "contemporary decipherment",
       "key confirms",
       "historical consistency"
     ],
@@ -173,7 +172,14 @@
         "read_share": 0.9416,
         "cipher_words": 137,
         "holes": 8,
-        "note": "Counted strictly over *italicized* cipher words in reading_1675-02-12.md (each *{code}* counts as 1 cipher word): 129 sure cipher words of 137 (0.9416, under 0.95). Eight holes: 6 occurrences of 5 unglossed 3-digit codes ([301] x2, [392], [292], [150], [366]) + 2 encipherer slips (requi[s]itie, ongelegenthey[t]). Zero untranscribed pages."
+        "note": "Counted strictly over *italicized* cipher words in reading_1675-02-12.md (each *{code}* counts as 1 cipher word): 129 sure cipher words of 137 (0.9416, under 0.95). Eight holes: 6 occurrences of 5 unglossed 3-digit codes ([301] x2, [392], [292], [150], [366]) + 2 encipherer slips (requi[s]itie, ongelegenthey[t]). Zero untranscribed pages.",
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude (maintainer review, 8 Dec 2026)",
+          "date": "2026-12-08",
+          "reader_kind": "model",
+          "note": "Read as sentences by the maintainer review (a model). The whole letter reads as continuous Dutch diplomatic prose; the only breaks are the six code holes and the two slips, which stay unread."
+        }
       }
     ],
     "key_file": "key.tsv",
