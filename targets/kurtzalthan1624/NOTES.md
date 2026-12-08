@@ -18,8 +18,8 @@ letter to the Emperor, o:kuse.l.hbg.16241008, in Kurtz's main cipher, with a cha
 
 ## The cipher and the key
 
-Digits and drawn signs, 25 types on 1,035 signs (transcription x), index of coincidence 0.072: one sign per letter, a
-simple substitution (`contributor_jaeger/key_system2.tsv`). Values from simulated annealing (12,000 steps, 40 restarts)
+Digits and drawn signs, 25 types on 1,035 signs (transcription x; 23 letter signs, a word sign and an abbreviation mark;
+the 1,035 signs carry 1,031 letters), index of coincidence 0.072: one sign per letter, a simple substitution (`contributor_jaeger/key_system2.tsv`). Values from simulated annealing (12,000 steps, 40 restarts)
 against a 6-gram character model of the clear text of the edition; three set from the sense in the reading: `30` = y
 (both uses side by side: "sy bey", not "se bee"), `[NEU_CC]` a large word sign read as "ihr May." (twice), `[NEU_KUERZ]`
 an abbreviation mark after "grosg" (twice; the clear text of the same letter has the same loop after "großg").
