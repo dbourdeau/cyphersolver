@@ -100,7 +100,8 @@ the author's preliminary ones and are to be replaced by the maintainer's.
   - the Ktiv catalogue (microfilm IMHM F 23086).
 
   A study of the script may exist there, so this folder makes no claim of a first transcription.
-- **Related manuscript, not seen**: Zotenberg no. 1294 (formerly Supplément 153, Saint-Martin-des-Champs 105
+- **Related manuscript** (not seen for the first version of this folder; two pages tested on 8 Dec 2026, section
+  below): Zotenberg no. 1294 (formerly Supplément 153, Saint-Martin-des-Champs 105
   bis), described as written in the same hand and the same signs (Latin), including a list of Postel's works.
 
 ## Transcription doubts
