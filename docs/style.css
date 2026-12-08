@@ -1863,3 +1863,16 @@ body:has(.ms-bg) ul.findings li[data-mirror] .fth .sc{mix-blend-mode:multiply;fi
 .herovid.fs .hv-frame{display:flex;align-items:center;justify-content:center;background:#000}
 .herovid.fs video{width:100%;height:100%;max-height:100vh;aspect-ratio:auto;object-fit:contain;border:0;border-radius:0}
 .herovid.fs .hv-ctl .hv-vol{display:none}
+
+/* home-page sponsor band (sponsors_band in _build_site.py, data in sponsors.json); the wall on sponsors.html shares .sp */
+.spband{margin:1.2rem 0 2rem;padding:1rem 1.3rem;border:1px solid var(--rule);border-radius:var(--radius);background:var(--panel);display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.4rem}
+.spband .sp-h{margin:0;font-family:var(--ui);font-size:var(--fs-sm);letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.spband .sp-row,.wall{display:flex;flex-wrap:wrap;align-items:center;gap:.8rem 1.4rem}
+.spband .sp-cta{margin:0;flex:1 1 22rem;font-family:var(--ui);font-size:var(--fs-ui);color:var(--muted)}
+.sp{display:inline-flex;align-items:center;color:var(--ink);text-decoration:none}
+.sp img{height:32px;width:auto;display:block}
+.sp.t-supporter img{height:48px}.sp.t-sponsor img{height:56px}.sp.t-patron img{height:72px}
+.sp .spn{font-family:var(--ui);font-weight:600}
+.sp.empty{border:1px dashed var(--gold);border-radius:8px;padding:.45rem .9rem;font-family:var(--ui);font-size:var(--fs-ui);color:var(--gold)}
+.sp.empty:hover{background:var(--panel2)}
+.wall .spm{flex-basis:100%;font-style:italic;color:var(--ink2)}
