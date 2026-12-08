@@ -1,4 +1,4 @@
-# English Translations (Full 5-Key v2 Edition, Stage 08) - Catalogue No. 2218 (`teleki1678`)
+# English Translations (Full 5-Key v2 Edition, Stage 09) - Catalogue No. 2218 (`teleki1678`)
 
 All 13 catalogued letters are from Transylvanian Chancellor Mihaly Teleki (at Kovar, Jan-Mar 1678), printed in Gergely (1926), *Teleki Mihaly levelezese VIII*, pp. 9-96. Unresolved nomenclator proper-name codes remain marked `[?raw]`.
 
@@ -24,10 +24,10 @@ All 13 catalogued letters are from Transylvanian Chancellor Mihaly Teleki (at Ko
 ### `C.Tel.12`: Teleki to Pal Szepesi (no. 30, pp. 30-32, 19 Jan 1678)
 - Teleki writes that he is ordered to dispose the armies (*nekem azt parancsolja hogy disponaljam az hadakat*) and that as soon as he receives the second order he may march inward (*mihelyen masodik parancsolatjat veszem indulhassak befele*). He reports that the Princess sent good word from Jenei (*fejedelemasszony Jeneitul jol izent*), asks Szepesi to write back promptly how Lord Pal Wesselenyi is disposed (*kerlek irja meg Wesselenyi Pal uram micsoda szivel vagyon*), notes that if Pal Wesselenyi agreed with his father-in-law in these movements he answered strongly (*Wesselenyi Pal uram ipaval egyetertene ezekben az motusokban en bizony igen feleltem*), remarks that answers from the Porte are not arriving to their liking (*kedvek szerint valo valaszok*), mentions Laszlo Wesselenyi (*Wesselenyi Laszlo*), states he trusts little in `[?410][?430]` (*keveset bizom az [?410][?430]*), and discusses taking up the armies for the Diet (*az gyulesre az hadakat felvegye*) and marching as soon as he receives a letter (*mihelyen hogy levelet veszem*).
 
-## Key Family `K3` (Ciphertext-Only Recovery)
+## Key Family `K3` (Ciphertext-Only Recovery, Forward-Alphabetical Clavis)
 
 ### `C.Tel.16`: Teleki to Pal Szalai (no. 41, p. 42, 24 Jan 1678)
-- Teleki asks Szalai to accept his letter and refers to what was assured (*levelem acceptelnad ... ami assecuralt megsegit*); lists reports arriving from `[?53]`, `[?54]`, `[?78]`, `[?74]`, `[?72]`, and from Laszlo Wesselenyi (*Wesselenyi Laszlo-tul*); notes that Lord Szepesi also writes there, that the matter is becoming clear (*Szepesi uram is ott irja mar megvalik*), and urges them to hasten to come out (*siessenek kijonni ... kellene*).
+- Teleki writes that he goes among them himself, that he has a safe-conduct/letter of credence from the Count, and asks whether he would accept what was assured (*en bennem megyek oket, groftul van hitlevelem, acceptalna o b[?197] ami assecuralt megsegit*); lists reports arriving from `[?53]`, `[?54]`, `[?78]`, `[?74]`, `[?72]`, and from Laszlo Wesselenyi (*Veselenyi Laszlotul*); notes that `[?71]` strongly recommended himself through Bornemisza (*[?71] Bornemisza altal igen ajan[l]otta magat*), that Lord Szepesi also writes there and the matter is becoming clear (*Szepesi uram is ott irja, mar megvalik*), asks whether they can come and urges Your Honors to hasten to come out (*lehetnek-e s [k]egyelmetek siessenek kijonni, [?73]-et kellene*), and refers to matters weakly spoken of (*gyengen szolo dolgokhoz [?78]*).
 
 ## Key Family `K4` (Ciphertext-Only Recovery)
 
@@ -40,13 +40,13 @@ All 13 catalogued letters are from Transylvanian Chancellor Mihaly Teleki (at Ko
 ### `C.Tel.19`: Teleki to Istvan Nalaczi (no. 50, pp. 51-52, 31 Jan 1678)
 - Teleki asks whether with permission he should go out among them (*hogy [?49] engedelmebul-e kimegyek kozikben*), asks for assurance from the whole army (*az egesz hadaktul assecuratiot*), asks for a patent that they accept him and depend on him (*hogy engem acceptaljanak tulem fuggenek*), warns that `[?49]` does not appoint another general (*mas generalist nem teszen*), declares he does not wash his hands of it (*nem magam moskodom*), warns that `[?296][?49]` utterly alienates every order while he disposes (*epen mindenfele rendet idegenit mig o disponal*), and states he will go out among the armies (*kimegyek az hadak koze*).
 
-## Key Family `H15` (Matched to Gyula Hegedus 2020 Base Key)
+## Key Family `H15` (Matched to Gyula Hegedus 2020 Base Key + `dudout` `11=h`)
 
 ### `C.Tel.21`: Teleki to Ferenc Rhedey (no. 79, p. 88, 25 Feb 1678)
 - Reports that Keceli brought messages from `[?65][?66][?76][?130]` (*Keceli hozta [?65][?66][?76][?130] izeneteket*) and warns that they are indicting/proscribing (*notazanak*).
 
 ### `C.Tel.22`: Teleki to Ferenc Rhedey (no. 87, p. 96, 4 Mar 1678)
-- Teleki writes that he would not have believed how they proceed (*en [?76] val[?39] jarjak, nem [?11]item volna*).
+- Teleki writes that he would not have believed how they proceed (*en [?76] val[?39] jarjak, nem hitem [hittem] volna*).
 
 ## Prior Art Reference (`C.Tel.15`, Gyula Hegedus 2020)
 
