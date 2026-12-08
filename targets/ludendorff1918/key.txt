@@ -1,0 +1,34 @@
+w791, Ludendorff to the military attache Stockholm, 26 July 1918 (NARA RG 59 M367 roll 141 f. 1264)
+
+Code: SBi, the July-October 1918 variant of the German military attache Satzbuch (SB). G. Lasry, WWI Cipher Repository,
+https://www.ww1ciphers.com/code/sbi : the pages of the main SB are split into four interleaved groups with new page
+numbers, and the digits of each block are put through a columnar transposition.
+
+Transposition key of 26 July 1918, 22 columns, recovered from the ciphertext by Craig Vander Galien (email to George
+Lasry, 7 Dec 2026), and confirmed by Lasry's reading of the same day. The columns are taken in this order (counted from 0):
+
+  3 12 7 17 21 15 2 9 14 19 0 4 20 13 8 1 11 18 10 5 16 6
+
+that is, the numbers written over columns 0-21 are
+
+  10 15 6 0 11 19 21 2 14 7 18 16 1 13 8 5 20 3 17 9 12 4
+
+Each of the five parts is one block. To decipher a part: write its transmitted digits down the columns, the column
+numbered 0 first, then 1, ...; the first (number of digits mod 22) columns, counted from the left, have one digit more.
+Read the table row by row and cut into five-figure groups. The groups are SBi code groups: the first three figures are the
+SBi page, the last two the line. sbi_groups.tsv gives the main SB page-line and the value of every group that occurs.
+decode.py does this from transcription.txt.
+
+Emendations of the transcription (the document as typed by the US Legation; Lasry's readings, each confirmed here
+because the emended part then decodes group for group to his groups):
+
+  part 3  5776           -> 57756   four figures on the document
+  part 3  2108 80338?    -> 21080 80388   typed "2108 803388" on the frame
+  part 3  (38th group)   -> 44103   missing on the document; restored by Lasry from the decode (see NOTES)
+  part 4  51482          -> 51432   fourth figure overtyped, 514[5/3]2 on the frame
+  part 5  2632           -> 22632   four figures on the document
+  part 5  6730           -> 67030   four figures on the document
+  part 5  76612?         -> 71612   7w8612 on the frame; 71612 in the Christiania relay (per Lasry)
+
+Encoding slips of the original (read through, not emended): 98216 Juni for Mai (the offensive of 27 May 1918);
+30067 (page 300 has no place in the page table) read 36067 = unsere.

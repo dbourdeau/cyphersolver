@@ -6215,6 +6215,24 @@
    "year": null,
    "found": 2026,
    "note": "Alphabet table with five homophones per letter on p. 14 (right) and an alphabetical nomenclator numbered 115-1995 on pp. 2-10 and 13-14. Held as a key by the catalogue vetting of 6 Dec 2026 (60.42.63 = cum, 1954 = litterae plenipotentiales) and applied by two readers to the letter of 22 Feb 1644; 170 entries in targets/rakoczi1644/key.tsv. The PDF could not be fetched during the review, so key.tsv was not compared with it."
+  },
+  {
+   "id": "k-lasry-sbi1918",
+   "label": "SBi, German military attache Satzbuch variant of July-October 1918 (Lasry's reconstruction, WWI Cipher Repository)",
+   "kind": "scholar's key",
+   "by": "George Lasry",
+   "year": 1918,
+   "found": 2026,
+   "note": "Main Satzbuch split into four interleaved page series with new page numbers, then a columnar transposition of the digits (16, 20, 21 or 22 columns). Code book and page tables reconstructed by Lasry; six Berlin-Stockholm telegrams of July-October 1918 deciphered on ww1ciphers.com/code/sbi."
+  },
+  {
+   "id": "k-vandergalien-sbi-26jul1918",
+   "label": "SBi transposition key of 26 July 1918, 22 columns (Craig Vander Galien)",
+   "kind": "scholar's key",
+   "by": "Craig Vander Galien",
+   "year": 1918,
+   "found": 2026,
+   "note": "Column order 3 12 7 17 21 15 2 9 14 19 0 4 20 13 8 1 11 18 10 5 16 6, recovered from the ciphertext of Ludendorff's telegram (fitted on parts 1 and 4, checked on 2, 3 and 5); email to George Lasry, 7 Dec 2026. Does not read the five Berlin legation telegrams of 22 and 26 July 1918 (legation1918)."
   }
  ],
  "links": [
@@ -10171,6 +10189,18 @@
    "target": "rakoczi1644",
    "how": "read unchanged",
    "note": "the facsimile's table and 50 nomenclator entries applied to the letter by two readers; key.tsv not compared with the facsimile here"
+  },
+  {
+   "key": "k-vandergalien-sbi-26jul1918",
+   "target": "ludendorff1918",
+   "how": "rebuilt from",
+   "note": "recovered from the five parts of w791 by Craig Vander Galien; all 171 untransposed groups of our transcription match Lasry's decode"
+  },
+  {
+   "key": "k-lasry-sbi1918",
+   "target": "ludendorff1918",
+   "how": "read unchanged",
+   "note": "Lasry's SBi values for 165 of 171 groups; six lines not in the reconstructed book"
   }
  ],
  "sources": [
@@ -11927,6 +11957,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-hopken1740-code3"
+  },
+  {
+   "source": "s-lasry",
+   "key": "k-lasry-sbi1918"
   }
  ],
  "unlinked": {
@@ -13512,6 +13546,11 @@
    "key": "k-hopken1740",
    "target": "hopken1740-code3",
    "note": "the key of the second Höpken-Carlson code agrees with the Code 3 key on only 3 of 151 common groups (maintainer check); a different code"
+  },
+  {
+   "key": "k-vandergalien-sbi-26jul1918",
+   "target": "legation1918",
+   "note": "3, 2, 0, 1, 2 of 45, 23, 21, 45, 20 untransposed groups on SBi pages seen in w791: chance"
   }
  ]
 }
