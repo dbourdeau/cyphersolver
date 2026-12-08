@@ -133,3 +133,19 @@ The distinct 4 July dispatch (#5519) brings the third batch to 16 and the larger
 - #5874–5891 add 17 distinct 1889 Figaro notices and one dated 1679 Sperling dispatch. All 485 goal entries rendered. There are 85 validated entries in the sixth batch.
 
 - Seven Mexican telegrams (#5892–5898) and eight original Figaro notices (#5899–5906) complete the sixth batch. All 500 goal entries passed catalogue validation and solve-page rendering.
+
+- #5907–5956 open the seventh batch with fifty distinct Figaro notices from 1884–1887 verified against original facsimiles. All 550 goal cases passed solve-page rendering.
+
+- #5957–5974 add 13 original 1890 Figaro notices, three Mexican cipher telegrams and two signed 1679 Swedish dispatches. All 568 goal entries rendered.
+
+- #5975–6006 complete the seventh batch with 32 distinct 1893 Figaro notices. The unsolved number-pair series is visually distinct from the two solved unheaded index matches. All 600 entries rendered.
+
+- #6007–6012 open the eighth batch with six exact 1896 Figaro facsimiles. Held the P–C series for a codebook comparison and excluded a readily readable Caesar notice dated 15 July.
+
+- #6013–6036 add 22 individually identified Figaro notices and two original Gaxiola telegrams. All 630 goal entries rendered.
+
+- #6037–6065 add 29 dated original facsimiles from August–September 1896. The next batch has 59 validated entries.
+
+- #6066–6094 add 28 exact Figaro facsimiles from 1892–1893 and one six-page original Clave Enrique telegram counted once. All 688 goal entries rendered.
+
+- Held unpublished #5971, #5972, #6036 and #6094 after fresh periodic-key evidence. The corrected seventh batch substitutes #6007 and #6008. Published #5523 is flagged for a documented correction after the key replay finishes.
