@@ -124,6 +124,15 @@
    ],
    "what": "Statistical validation (docs/_validate.py equivalent): 107 tokens, 33 types, ar-mamluk order 4: reading -3.141 per letter; random keys -4.789 (z 4.0); shuffled refit best -2.662 (mean -2.708, z -10.8); annealer power -2.494. Verdict: underdetermined.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Maintainer review (PR #1495, round 23): f. 1a checked on the Wellcome IIIF image; the abjad decode of the upper block and of the second lower run (حصلبان, hasalban = rosemary, attested as hasa luban) confirmed as sense. Method reclassed from key recovered from ciphertext-only to read after matching with key from external sources (the abjad is a standard public table; nothing was fitted); key contribution dropped. Read share kept at 20 of 25 cipher words (0.80). The three decoded but unidentified words are lexical gaps, not blocked from outside, so the target stays in progress.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -159,17 +168,16 @@
   },
   "class": "read in part",
   "key": "recovered",
-  "method": "key recovered from ciphertext-only",
-  "method_basis": "Unified zero-parameter Eastern Abjad rule (LTR zero prefixes, supralinear power-of-10 dots, and ligatured bottom loops _o=x10 / _oo=x100 + theta=5) decodes 107/111 (96.4%) full-page tokens: 97/98 in the upper alchemical silver-mercury amalgamation recipe, 4/7 in L_ING1 (?مر?ي?ه), and 6/6 in L_ING2 (حصلبان, rosemary, 3 dirhams).",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The standard Eastern abjad (hisab al-jummal) numeral values, a public letter-number table not tied to this page, were found to fit: tens and hundreds are the digit with one or two zeros (written after it, as dots above it, or as loops below it), and the table read without change gives Arabic recipe text on the upper block (alchemical amalgam of silver and mercury) and the second lower run (hasalban, rosemary).",
   "contribution": [
-   "transcription",
-   "key recovered"
+   "transcription"
   ],
   "first_break": true,
-  "fraction_read": 0.964,
+  "fraction_read": 0.8,
   "fraction_read_method": "measured",
-  "fraction_read_unit": "tokens",
-  "fraction_read_source": "107 of 111 full-page tokens in transcription_v1.txt decoded (97/98 in upper block U_L01..U_L10; 4/7 in L_ING1; 6/6 in L_ING2 = حصلبان)",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.md: 20 of 25 cipher words sure (holes: the header نت, رزيقم, the blot [?], كوزوت, and the first lower run ?مر?ي?ه); 107 of 111 numeral tokens have a value (0.964 by tokens)",
   "verification": [
    "historical consistency"
   ],
@@ -196,8 +204,8 @@
    },
    {
     "item": "3 mechanically decoded upper strings lacking lexical parallels: U_L01 (نت), U_L02 (رزيقم), U_L03-U_L04 (كوزوت)",
-    "blocker": "no-key-material",
-    "detail": "Decoded deterministically by Eastern Abjad without attested lexical parallels in the checked classical Arabic corpora."
+    "blocker": "open-codes",
+    "detail": "Lexical, not a key problem: the abjad values of every letter are certain, but the words are not identified (an alchemical cover name, a dialect spelling or a transcription slip are all open; the header نت may be the number 450). Workable: alchemical lexica (Decknamen lists), a second check of the signs on the image, a specialist reader. Reclassed from no-key-material in the maintainer review, 8 Dec 2026."
    }
   ],
   "key_file": "key.tsv",
