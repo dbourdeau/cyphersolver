@@ -14,3 +14,12 @@ The reader is a model (Claude Sonnet); this is AI work throughout, not checked b
 
 Notes on this page (the reader's, translated from French; « (hist.) » guesses of the reader about events are history and not text, and are left out here):
 - Clear stretches: « van den minister van Frankrijk », « keizer », « burger […] als minister […] republiek », « hetzelve », « zo veel als […]lijk », « niets ». Doubtful: « hu g ut » (not Dutch: a decoding error, a name, or a sigla); « zo e […]d »; « bij […]agt ». The reader adds a historical guess (the arrival of a French minister at Vienna) that is not in the text.
+
+## After the blind review of plate 0812 (9 Dec 2026)
+
+The reading above is unchanged: the reader made it on the decoding before the review. One person, answering blind on plate 0812 (see NOTES.md, « Blind review plate 0812 »), corrected or confirmed signs of `transcription_v0093.txt`, and `decryption_v0093.txt` was regenerated. Groups with a sure value on this page: 51 of 91 (0.560) before, 52 of 91 (0.571) after. The changes in the decoded string:
+
+- manuscript L06 g1, `438"` read `738"`: « is » (sure value of `738"`) where the reader had a hole: the decoded line 6 begins « is · · igen · ing die · t hu g ut » (reader's line 5);
+- manuscript L01 g11, `373-?` confirmed as `373-` (« aan », sure): the doubt is removed, the decoding does not change.
+
+No word above is read as a result: the page stays decoded in part, not read.

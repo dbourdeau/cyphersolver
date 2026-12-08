@@ -738,6 +738,12 @@
    "kind": "verification",
    "what": "Maintainer review of PR #1510 (round 24): the 19 RFC 3161 tokens re-read with openssl (status granted, times 10:57:55 to 14:30:03 GMT as stated; chain not verified); test 4 replayed from validation/src/validation/ with the frozen script and files (coverage 0.4128, runs 22/24 = 0.9167, control q99 0.3462: TABLE VALIDEE, as stamped); key.tsv counts checked (467 sure, 416 probable, 41 null, 40 unknown); decode_key.py reproduces decryption_n23.txt and the eleven-page share (626 of 1213 groups). inv. 241 is not in the local DECODE list (research/nationaal_archief/decode_dutch.json: the 2.01.08 records are inv. 257, 318, 325). The tests are the contributor's own kit, not tools/holdout, and the passed test is the fourth after bars changed: outcome.validation left empty. fraction_read re-based on the eleven pages without a clear copy (0.516). Status stays in progress: the literature (Van der Meer, De Leeuw, DECODE R2132-R2134), the rest of inv. 241 and the clear copy on v0498 are untried, not blocked from outside.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "transcription",
+   "what": "Blind review plate 0812 of the eleven pages (NOTES.md; files in validation/src/planche-0812/). A Claude Fable 5.2 agent re-transcribed the eleven pages from the images and listed 23 disagreements or doubts; by a selection rule timestamped before the plate was built (DigiCert RFC 3161, 14:59:35 GMT), 15 contested signs (7 digits, 8 marks) were put to one person (the contributor) as shapes, one sign per question, with 3 hidden controls; the answer key was committed and timestamped before any answer (15:00:17 GMT). Controls 3/3. 3 targets confirm the frozen transcription, 12 go to Fable's form, none undecided. Corrected in transcription_v0021, v0041, v0042, v0093, v0278, v0310, v0497; decryption_v0041, v0093, v0310, v0497 regenerated; key.tsv unchanged, no measure redone. New sure values in the decoding: geworden (358-), om (230-), is (738\"), deel (687°); zijn (835-) replaces waren (835); {pre} (812\") and {opzigt} (337\") stay probable. Eleven-page share recounted with decode_key.py: 630 of 1213 (0.519, was 0.516). Limits: one person, the contributor; 15 signs; one plate; nothing read.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -750,12 +756,12 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.516,
+  "fraction_read": 0.519,
   "fraction_read_method": "measured",
   "fraction_read_unit": "tokens",
-  "fraction_read_source": "Re-based in the maintainer review of 8 Dec 2026 (round 24, as for bonnac1753) on the eleven pages without a clear copy only: decode_key.py over transcription_v0021 ... v0497 gives 626 of 1213 groups with a sure value of key.tsv (0.516; 0.443 to 0.593 per page). This is a share of groups given a value, not of text read as sense: no page is read, and the reader's own (unmeasured) estimate of what reads with confidence is 20 to 50 % per page. The nine dispatches with a chancery clear copy are not counted: the table was fitted on, or tested against, them. Contributor's figure, kept for reference: decode_key.py over the twenty transcription files of this folder: 2023 of 3277 groups (nulls not counted) carry a sure value of key.tsv. Most of it is fit, not reading: the eight dispatches with a clear copy that the table was built on or tested on (1397 of 2064, 0.677). On the eleven pages without a clear copy: 626 of 1213 groups (0.516); 0.443 to 0.593 per page; the reader's own estimate of what can be read with confidence is 20 to 50 % per page.",
+  "fraction_read_source": "Re-based in the maintainer review of 8 Dec 2026 (round 24, as for bonnac1753) on the eleven pages without a clear copy only: decode_key.py over transcription_v0021 ... v0497 gave 626 of 1213 groups with a sure value of key.tsv (0.516; 0.443 to 0.593 per page). Recounted the same way on 9 Dec 2026 after the blind review of plate 0812 (NOTES.md), which corrected 12 signs of these transcriptions and confirmed 3: 630 of 1213 (0.519; 0.453 to 0.593 per page), one more group with a sure value on each of v0041 (deel), v0093 (is), v0310 (om) and v0497 (geworden); zijn replaces waren on v0310; no value of key.tsv changed. This is a share of groups given a value, not of text read as sense: no page is read, and the reader's own (unmeasured) estimate of what reads with confidence is 20 to 50 % per page. The nine dispatches with a chancery clear copy are not counted: the table was fitted on, or tested against, them. Contributor's figure, kept for reference: decode_key.py over the twenty transcription files of this folder: 2023 of 3277 groups (nulls not counted) carry a sure value of key.tsv. (2027 after plate 0812.) Most of it is fit, not reading: the eight dispatches with a clear copy that the table was built on or tested on (1397 of 2064, 0.677). On the eleven pages without a clear copy: 626 of 1213 groups (0.516), 630 after plate 0812; 0.443 to 0.593 per page; the reader's own estimate of what can be read with confidence is 20 to 50 % per page.",
   "codes_open": {
-   "tokens_open": 1254
+   "tokens_open": 1250
   },
   "verification": [
    "contemporary decipherment"
@@ -772,7 +778,7 @@
     "who": "dudout",
     "role": "transcription",
     "date": "2026-12-08",
-    "note": "Cipher of dispatches N° 23, 26, 29-34 and of eleven further pages, and the clear copies of N° 23, 26, 29-34 (Claude agents; Fable 5.2 and Sonnet); not checked by a person."
+    "note": "Cipher of dispatches N° 23, 26, 29-34 and of eleven further pages, and the clear copies of N° 23, 26, 29-34 (Claude agents; Fable 5.2 and Sonnet); not checked by a person, except 15 contested signs of the eleven pages checked blind on plate 0812 (12 corrected)."
    },
    {
     "who": "contemporary",
@@ -880,7 +886,7 @@
     "translation": "translation_v0021.md",
     "language": "nl",
     "state": "decoded, not read",
-    "note": "Decoded in part (the pre-registered term): 45 of 83 groups carry a sure value, 0.542; the independent model reader's own estimate, subjective and not measured, is that 20 to 50 % of the page can be read with confidence and 40 to 65 % cannot. Holes in most sentences, so by the schema 'decoded, not read'; no reading_review is entered (none is asked for this state). The rule fixed in advance for 'read' (95 %) is far from met. AI transcription, decoding and reading, not checked by a person."
+    "note": "Decoded in part (the pre-registered term): 45 of 83 groups carry a sure value, 0.542; the independent model reader's own estimate, subjective and not measured, is that 20 to 50 % of the page can be read with confidence and 40 to 65 % cannot. Holes in most sentences, so by the schema 'decoded, not read'; no reading_review is entered (none is asked for this state). The rule fixed in advance for 'read' (95 %) is far from met. AI transcription, decoding and reading, not checked by a person except the signs of plate 0812 (NOTES.md)."
    },
    {
     "doc": "v0039",
@@ -902,7 +908,7 @@
     "translation": "translation_v0041.md",
     "language": "nl",
     "state": "decoded, not read",
-    "note": "Decoded in part (the pre-registered term): 55 of 117 groups carry a sure value, 0.470; the independent model reader's own estimate, subjective and not measured, is that 20 to 50 % of the page can be read with confidence and 40 to 65 % cannot. Holes in most sentences, so by the schema 'decoded, not read'; no reading_review is entered (none is asked for this state). The rule fixed in advance for 'read' (95 %) is far from met. AI transcription, decoding and reading, not checked by a person."
+    "note": "Decoded in part (the pre-registered term): 56 of 117 groups carry a sure value, 0.479 (after the blind review of plate 0812; 55 of 117 before); the independent model reader's own estimate, subjective and not measured, is that 20 to 50 % of the page can be read with confidence and 40 to 65 % cannot. Holes in most sentences, so by the schema 'decoded, not read'; no reading_review is entered (none is asked for this state). The rule fixed in advance for 'read' (95 %) is far from met. AI transcription, decoding and reading, not checked by a person except the signs of plate 0812 (NOTES.md)."
    },
    {
     "doc": "v0042",
@@ -913,7 +919,7 @@
     "translation": "translation_v0042.md",
     "language": "nl",
     "state": "decoded, not read",
-    "note": "Decoded in part (the pre-registered term): 56 of 117 groups carry a sure value, 0.479; the independent model reader's own estimate, subjective and not measured, is that 20 to 50 % of the page can be read with confidence and 40 to 65 % cannot. Holes in most sentences, so by the schema 'decoded, not read'; no reading_review is entered (none is asked for this state). The rule fixed in advance for 'read' (95 %) is far from met. AI transcription, decoding and reading, not checked by a person."
+    "note": "Decoded in part (the pre-registered term): 56 of 117 groups carry a sure value, 0.479; the independent model reader's own estimate, subjective and not measured, is that 20 to 50 % of the page can be read with confidence and 40 to 65 % cannot. Holes in most sentences, so by the schema 'decoded, not read'; no reading_review is entered (none is asked for this state). The rule fixed in advance for 'read' (95 %) is far from met. AI transcription, decoding and reading, not checked by a person except the signs of plate 0812 (NOTES.md)."
    },
    {
     "doc": "v0093",
@@ -924,7 +930,7 @@
     "translation": "translation_v0093.md",
     "language": "nl",
     "state": "decoded, not read",
-    "note": "Decoded in part (the pre-registered term): 51 of 91 groups carry a sure value, 0.560; the independent model reader's own estimate, subjective and not measured, is that 20 to 50 % of the page can be read with confidence and 40 to 65 % cannot. Holes in most sentences, so by the schema 'decoded, not read'; no reading_review is entered (none is asked for this state). The rule fixed in advance for 'read' (95 %) is far from met. AI transcription, decoding and reading, not checked by a person."
+    "note": "Decoded in part (the pre-registered term): 52 of 91 groups carry a sure value, 0.571 (after the blind review of plate 0812; 51 of 91 before); the independent model reader's own estimate, subjective and not measured, is that 20 to 50 % of the page can be read with confidence and 40 to 65 % cannot. Holes in most sentences, so by the schema 'decoded, not read'; no reading_review is entered (none is asked for this state). The rule fixed in advance for 'read' (95 %) is far from met. AI transcription, decoding and reading, not checked by a person except the signs of plate 0812 (NOTES.md)."
    },
    {
     "doc": "v0277",
@@ -946,7 +952,7 @@
     "translation": "translation_v0278.md",
     "language": "nl",
     "state": "decoded, not read",
-    "note": "Decoded in part (the pre-registered term): 45 of 83 groups carry a sure value, 0.542; the independent model reader's own estimate, subjective and not measured, is that 20 to 50 % of the page can be read with confidence and 40 to 65 % cannot. Holes in most sentences, so by the schema 'decoded, not read'; no reading_review is entered (none is asked for this state). The rule fixed in advance for 'read' (95 %) is far from met. AI transcription, decoding and reading, not checked by a person."
+    "note": "Decoded in part (the pre-registered term): 45 of 83 groups carry a sure value, 0.542; the independent model reader's own estimate, subjective and not measured, is that 20 to 50 % of the page can be read with confidence and 40 to 65 % cannot. Holes in most sentences, so by the schema 'decoded, not read'; no reading_review is entered (none is asked for this state). The rule fixed in advance for 'read' (95 %) is far from met. AI transcription, decoding and reading, not checked by a person except the signs of plate 0812 (NOTES.md)."
    },
    {
     "doc": "v0484",
@@ -968,7 +974,7 @@
     "translation": "translation_v0310.md",
     "language": "nl",
     "state": "decoded, not read",
-    "note": "Decoded in part (the pre-registered term): 86 of 170 groups carry a sure value, 0.506; the independent model reader's own estimate, subjective and not measured, is that 20 to 50 % of the page can be read with confidence and 40 to 65 % cannot. Holes in most sentences, so by the schema 'decoded, not read'; no reading_review is entered (none is asked for this state). The rule fixed in advance for 'read' (95 %) is far from met. AI transcription, decoding and reading, not checked by a person."
+    "note": "Decoded in part (the pre-registered term): 87 of 170 groups carry a sure value, 0.512 (after the blind review of plate 0812; 86 of 170 before); the independent model reader's own estimate, subjective and not measured, is that 20 to 50 % of the page can be read with confidence and 40 to 65 % cannot. Holes in most sentences, so by the schema 'decoded, not read'; no reading_review is entered (none is asked for this state). The rule fixed in advance for 'read' (95 %) is far from met. AI transcription, decoding and reading, not checked by a person except the signs of plate 0812 (NOTES.md)."
    },
    {
     "doc": "v0311",
@@ -990,7 +996,7 @@
     "translation": "translation_v0497.md",
     "language": "nl",
     "state": "decoded, not read",
-    "note": "Decoded in part (the pre-registered term): 47 of 106 groups carry a sure value, 0.443; the independent model reader's own estimate, subjective and not measured, is that 20 to 50 % of the page can be read with confidence and 40 to 65 % cannot. Holes in most sentences, so by the schema 'decoded, not read'; no reading_review is entered (none is asked for this state). The rule fixed in advance for 'read' (95 %) is far from met. AI transcription, decoding and reading, not checked by a person."
+    "note": "Decoded in part (the pre-registered term): 48 of 106 groups carry a sure value, 0.453 (after the blind review of plate 0812; 47 of 106 before); the independent model reader's own estimate, subjective and not measured, is that 20 to 50 % of the page can be read with confidence and 40 to 65 % cannot. Holes in most sentences, so by the schema 'decoded, not read'; no reading_review is entered (none is asked for this state). The rule fixed in advance for 'read' (95 %) is far from met. AI transcription, decoding and reading, not checked by a person except the signs of plate 0812 (NOTES.md)."
    }
   ],
   "key_file": "key.tsv",
@@ -1003,12 +1009,12 @@
    {
     "item": "the eleven pages without a clear copy",
     "blocker": "open-codes",
-    "detail": "0.44 to 0.59 of their groups have a sure value; none is read; a clear copy may exist elsewhere in the volume (v0498 for v0497)"
+    "detail": "0.45 to 0.59 (after plate 0812) of their groups have a sure value; none is read; a clear copy may exist elsewhere in the volume (v0498 for v0497)"
    },
    {
     "item": "transcriptions of the cipher, 4/7, 2/7 and 0/8 distinctions",
     "blocker": "illegible",
-    "detail": "no second transcriber and no check by a person for the eleven pages; the cipher of N° 26 continuation was read twice and three disagreements arbitrated"
+    "detail": "for the eleven pages, a second transcription (Claude Fable 5.2, not included) and one person's blind check of 15 contested signs (plate 0812: 3 confirmed, 12 corrected); every other sign unchecked by a person; the cipher of N° 26 continuation was read twice and three disagreements arbitrated"
    },
    {
     "item": "sender, recipient and series of the eleven pages",
@@ -1026,6 +1032,6 @@
     "detail": "pages v0155-v0157 and v0520-v0521 use another code; nothing read"
    }
   ],
-  "notes": "Not a break: the code was read at the time and the texts of the dispatches are chancery clear copies. 'contemporary decipherment' means the table was drawn from them and tested (v3) on one of them held out. The held-out tests were run with the contributor's own kit, not tools/holdout, and no freeze was posted to the registry issue; the result is not entered as a validation block. Four tests were made, the bars and the measure changed between them (see NOTES.md); the one that passed is the fourth. The eleven pages are decoded in part, none read; the reading lines and their English glosses are word-for-word renderings of a model reader with the holes left. No reading_review is entered: no entry is in the state 'read' or 'read in part'. All AI work (Claude Fable 5.2 and sub-agents, then Claude Sonnet 5.5) on 8 Dec 2026; nothing checked by a person."
+  "notes": "Not a break: the code was read at the time and the texts of the dispatches are chancery clear copies. 'contemporary decipherment' means the table was drawn from them and tested (v3) on one of them held out. The held-out tests were run with the contributor's own kit, not tools/holdout, and no freeze was posted to the registry issue; the result is not entered as a validation block. Four tests were made, the bars and the measure changed between them (see NOTES.md); the one that passed is the fourth. The eleven pages are decoded in part, none read; the reading lines and their English glosses are word-for-word renderings of a model reader with the holes left. No reading_review is entered: no entry is in the state 'read' or 'read in part'. All AI work (Claude Fable 5.2 and sub-agents, then Claude Sonnet 5.5) on 8 Dec 2026; nothing checked by a person except 15 contested signs of the eleven pages, answered blind by one person (the contributor) on plate 0812, after which 12 signs were corrected (NOTES.md, « Blind review plate 0812 »); a check of 15 signs is not a reading_review and none is entered."
  }
 }
