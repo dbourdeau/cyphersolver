@@ -62,7 +62,7 @@
    "transcription": {
     "by": "llm from images",
     "image_quality": "fair",
-    "notes": "Sign-by-sign ledger of 16 pages by two AI readers collated to a consensus (46 contested positions, 93 signs flagged uncertain), with a blind re-reading of the PARES images for contested signs, made by the contributor; counts here from his ledger. Spot-checked here on images 1 and 16 (8 Dec 2026), not collated."
+    "notes": "Sign-by-sign ledger of 16 pages by two AI readers collated to a consensus (46 contested positions, 93 signs flagged uncertain), with a blind re-reading of the PARES images for contested signs, made by the contributor; counts here from the editor's ledger. Spot-checked here on images 1 and 16 (8 Dec 2026), not collated."
    }
   }
  ],
@@ -116,7 +116,7 @@
   ],
   "human_role": "Craig Vander Galien (contributor) directed the work and takes responsibility for the texts; AI tools transcribed, collated, decoded and cross-reviewed. The maintainer reviews (rounds 18, 20, 26) recounted the ledgers, replayed the word lists against ledger and key, and spot-checked three PARES images.",
   "models": [
-   "AI tools used by the contributor (named in his edition, not repeated here); maintainer review and replays by Claude (AI agent) for Daniel Bourdeau, rounds 18-26"
+   "AI tools used by the contributor (named in the editor's edition, not repeated here); maintainer review and replays by Claude (AI agent) for Daniel Bourdeau, rounds 18-26"
   ],
   "first_date": "2026-12-05",
   "last_date": "2026-12-08"
@@ -147,7 +147,7 @@
   {
    "date": "2026-12-07",
    "kind": "verification",
-   "what": "Maintainer replay: his frozen key applied to his sign ledger gives the printed value for 6,546 of 6,639 signs and the same value with a doubt mark for the other 93; 46 contested positions, 104 distinct signs. Agreement of ledger, key and printed reading only; not compared with the images.",
+   "what": "Maintainer replay: the editor's frozen key applied to the editor's sign ledger gives the printed value for 6,546 of 6,639 signs and the same value with a doubt mark for the other 93; 46 contested positions, 104 distinct signs. Agreement of ledger, key and printed reading only; not compared with the images.",
    "technique": [
     "key matching"
    ],
@@ -162,7 +162,7 @@
   {
    "date": "2026-12-07",
    "kind": "verification",
-   "what": "Contributor's recount (issue #1386, 7 Dec 2026): 2,331 of 2,537 cipher words sure (91.88%), then 2,351 of 2,537 (92.67%) after a second pass that promoted 20 words (three signs confirmed by a blind re-reading of the PARES images, the rest by code values attested elsewhere); ceiling 94.32% if every contested sign were settled; classed read in part by him. Delivery 21 January 1552 and authorship by Ferrante Gonzaga proposed as candidates. Recorded as his figures; not recomputed here, images not reachable.",
+   "what": "Contributor's recount (issue #1386, 7 Dec 2026): 2,331 of 2,537 cipher words sure (91.88%), then 2,351 of 2,537 (92.67%) after a second pass that promoted 20 words (three signs confirmed by a blind re-reading of the PARES images, the rest by code values attested elsewhere); ceiling 94.32% if every contested sign were settled; classed read in part by the editor. Delivery 21 January 1552 and authorship by Ferrante Gonzaga proposed as candidates. Recorded as the editor's figures; not recomputed here, images not reachable.",
    "technique": [
     "key matching"
    ],
@@ -171,7 +171,7 @@
   {
    "date": "2026-12-07",
    "kind": "verification",
-   "what": "Maintainer replay (replay/replay_1548.py): his frozen key with the 1548 overlay applied to his ledger gives the printed reading in 100 of 109 lines exactly, length-weighted ratio 0.996; four signs have no value (three physical gaps, one unattested codeword). Against this folder's K4.tsv his key shares 23 labels, 19 with the same value (the label vocabularies differ). Ledger not compared with the images.",
+   "what": "Maintainer replay (replay/replay_1548.py): the editor's frozen key with the 1548 overlay applied to the editor's ledger gives the printed reading in 100 of 109 lines exactly, length-weighted ratio 0.996; four signs have no value (three physical gaps, one unattested codeword). Against this folder's K4.tsv the editor's key shares 23 labels, 19 with the same value (the label vocabularies differ). Ledger not compared with the images.",
    "technique": [
     "key matching"
    ],
@@ -180,7 +180,7 @@
   {
    "date": "2026-12-07",
    "kind": "verification",
-   "what": "Contributor's recount of the 1548 Figueroa-to-Alba letter (issue #1386, 7 Dec 2026): 852 cipher words, 822 sure, 1 probable, 27 restored, 2 unresolved, 96.48% sure by his count. Recorded as his figure; not recomputed here, PARES images not reachable; class of the 20-record target unchanged.",
+   "what": "Contributor's recount of the 1548 Figueroa-to-Alba letter (issue #1386, 7 Dec 2026): 852 cipher words, 822 sure, 1 probable, 27 restored, 2 unresolved, 96.48% sure by the editor's count. Recorded as the editor's figure; not recomputed here, PARES images not reachable; class of the 20-record target unchanged.",
    "technique": [
     "key matching"
    ],
@@ -189,7 +189,7 @@
   {
    "date": "2026-12-08",
    "kind": "verification",
-   "what": "Round 26 (issue #1386): the contributor's word lists (counts/ at commit 1b3a6d7) filed and replayed with our own code. Figueroa 1548: 822 of 852 words sure (96.48%), every row's groups equal the ledger over its span, 801 sure words decode to exactly the printed word and the other 21 are keyed titles or one sign over two words. Eraso: 2,350 of 2,536 (92.67%; 2,330 = 91.88% before his second pass; standalone comma excluded), 0 span differences, 2,291 exact decodes plus 57 {dide} title words and the two contested signs his image re-reading settled; the twenty promotions all cite an image crop.",
+   "what": "Round 26 (issue #1386): the contributor's word lists (counts/ at commit 1b3a6d7) filed and replayed with our own code. Figueroa 1548: 822 of 852 words sure (96.48%), every row's groups equal the ledger over its span, 801 sure words decode to exactly the printed word and the other 21 are keyed titles or one sign over two words. Eraso: 2,350 of 2,536 (92.67%; 2,330 = 91.88% before the editor's second pass; standalone comma excluded), 0 span differences, 2,291 exact decodes plus 57 {dide} title words and the two contested signs the editor's image re-reading settled; the twenty promotions all cite an image crop.",
    "technique": [
     "key matching"
    ],
@@ -215,7 +215,7 @@
   "class": "read in part",
   "key": "partial",
   "method": "read with known key",
-  "method_basis": "The published Imperial cipher of 1544-1554 (AGS D/00203, Meister 1906, Bertomeu Masia 2009, Tomokiyo, who had assigned both records to it), frozen after pages 1-12 of the memorandum and adjusted for Spanish in 1548, applied to the contributor's collated sign ledgers; word counts replayed here from his word lists: 822 of 852 (1548) and 2,350 of 2,536 (memorandum) words sure.",
+  "method_basis": "The published Imperial cipher of 1544-1554 (AGS D/00203, Meister 1906, Bertomeu Masia 2009, Tomokiyo, who had assigned both records to it), frozen after pages 1-12 of the memorandum and adjusted for Spanish in 1548, applied to the contributor's collated sign ledgers; word counts replayed here from the editor's word lists: 822 of 852 (1548) and 2,350 of 2,536 (memorandum) words sure.",
   "first_break": false,
   "contribution": [
    "transcription",
@@ -252,6 +252,18 @@
     "role": "key or decipherment used",
     "note": "Die Geheimschrift im Dienste der paepstlichen Kurie (1906), no. 62.",
     "published": true
+   },
+   {
+    "who": "dudout",
+    "role": "pointer",
+    "note": "catalogue survey of the Simancas records (credited at the contributor's request)",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1386"
+   },
+   {
+    "who": "lasry",
+    "role": "pointer",
+    "note": "precedent work on other Simancas dispatches (credited at the contributor's request)",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1386"
    }
   ],
   "gaps": [
@@ -301,7 +313,7 @@
     "translation": "figueroa1548/english.md",
     "language": "es",
     "state": "read",
-    "summary": "Figueroa answers Alba on the plan for Genoa: nothing can be done until Prince Philip arrives and the matter is settled with Prince Andrea Doria, who must open the way; he weighs the Spanish troops to escort the prince, the guard of the city (raised to 1,100 men), Henry II's moves in Piedmont, keeps Ferrante Gonzaga out of the secret, puts off the new government of Genoa until Doria returns, and reports Doria's promise of 25 galleys and bills for 45,000 escudos.",
+    "summary": "Figueroa answers Alba on the plan for Genoa: nothing can be done until Prince Philip arrives and the matter is settled with Prince Andrea Doria, who must open the way; he weighs the Spanish troops to escort the prince, the guard of the city (raised to 1,100 men), Henry II's moves in Piedmont, keeps Ferrante Gonzaga out of the secret, puts off the new government of Genoa until Doria returns, and reports Doria's promise of 25 galleys; in the clear closing, the bills for 45,000 escudos have been accepted.",
     "read_share": 0.965,
     "cipher_words": 852,
     "holes": 30,
@@ -324,7 +336,7 @@
     "translation": "contributor_cvg/documents/1552_english.md",
     "language": "it",
     "state": "read in part",
-    "summary": "Answering questions Eraso put on the emperor's behalf, the writer (unsigned; Ferrante Gonzaga or his chancery proposed) sets out when and how to make war on France from April, how to meet a French move to relieve Parma and Mirandola, whether to fortify or raze Mahdia, and when galleys can safely bring money from Spain.",
+    "summary": "Answering questions Eraso put on the emperor's behalf, the writer (unsigned; Ferrante Gonzaga or his chancery proposed by the editor) sets out when and how to make war on France from April, how to meet a French move to relieve Parma and Mirandola, whether to fortify or raze Mahdia, and when galleys can safely bring money from Spain.",
     "read_share": 0.927,
     "cipher_words": 2536,
     "holes": 186,
@@ -341,7 +353,7 @@
    "contributor_cvg/key/key_frozen.json",
    "contributor_cvg/key/1548-final-changes.json"
   ],
-  "notes": "Issue #1386; catalogue entries 744 (the 1548 letter is one of its twenty records) and 840 (the memorandum). The editions' Spanish, Italian and English texts are the contributor's; his 'vetted' means review by a different AI tool and a documented search, not specialist confirmation.",
+  "notes": "Issue #1386; catalogue entries 744 (the 1548 letter is one of its twenty records) and 840 (the memorandum). The editions' Spanish, Italian and English texts are the contributor's; the editor's 'vetted' means review by a different AI tool and a documented search, not specialist confirmation.",
   "fraction_read": 0.936,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
