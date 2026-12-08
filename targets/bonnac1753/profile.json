@@ -462,6 +462,12 @@
    "kind": "literature search",
    "what": "Repository searched for Bonnac and Fagel 5178: no target. De Leeuw known only through the notes of targets/affry1757. Not consulted: De Leeuw, Correspondance politique Hollande (Archives des Affaires étrangères), editions of Bonnac's correspondence.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "Maintainer review of PR #1494 (round 23): the nine RFC 3161 tokens re-read with openssl, imprints match the stamped files and the order freeze, pre-registration, held-out clears, table and script, result holds (06:32:13 to 08:54:04 GMT; chain not verified). Test 1 passed its bars for table v1 (a timestamped notice, not a registered held-out test); test 2: no passage reaches the 95 % rule. fraction_read re-based on the reading files (0.825). Status set to in progress: other Fagel registers and the literature unconsulted, not blocked from outside.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -474,10 +480,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.946,
+  "fraction_read": 0.825,
   "fraction_read_method": "measured",
-  "fraction_read_unit": "tokens",
-  "fraction_read_source": "decode_key.py over the twelve transcription files less the second copy of N° 43: 4 563 of 4 825 groups carry a sure value of key.tsv. Most of it is fit, not reading: the six pieces with a period clear (3 763 of 3 927, 0.958) are the ones the table was built on. On the five passages without a period clear: 800 of 898 groups (0.891); the independent readers left 513 of 622 items unmarked (0.82).",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "Re-based in the maintainer review of 8 Dec 2026 on the reading files: 513 of 622 items unmarked over the five passages (reading_n42, n43, n45, dec01, n65; the readers' counts); the six dispatches with a period clear are 'decoded, not read' and not counted. Contributor's figure, kept for reference: decode_key.py over the twelve transcription files less the second copy of N° 43: 4 563 of 4 825 groups carry a sure value of key.tsv. Most of it is fit, not reading: the six pieces with a period clear (3 763 of 3 927, 0.958) are the ones the table was built on. On the five passages without a period clear: 800 of 898 groups (0.891); the independent readers left 513 of 622 items unmarked (0.82).",
   "codes_open": {
    "tokens_open": 262
   },
@@ -488,9 +494,9 @@
   "credits": [
    {
     "who": "dudout",
-    "role": "new cipher with solution",
+    "role": "new cipher",
     "date": "2026-12-08",
-    "note": "Target new to this repository: partial table (603 sure values) rebuilt from the period decipherments, tested on two held-out dispatches, and five passages decoded in part. The code was read in 1753 by the Dutch black chamber; no priority is claimed."
+    "note": "PR #1494. Target new to this repository (recorded as 'new cipher' in the maintainer review of 8 Dec 2026: the dispatches are period decipherments and no passage is read): partial table (603 sure values) rebuilt from the period decipherments, tested on two held-out dispatches, and five passages decoded in part. The code was read in 1753 by the Dutch black chamber; no priority is claimed."
    },
    {
     "who": "dudout",

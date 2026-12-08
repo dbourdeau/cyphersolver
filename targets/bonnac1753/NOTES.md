@@ -1,6 +1,6 @@
 # Bonnac to Saint-Contest, 1753: numerical code (Nationaal Archief, Fagel inv. 5177 and 5178)
 
-Status: key partial (about half of a repertoire of about 1 200 numbers); five dispatches (N° 59 to 63) carry a period
+Status: in progress. Key partial (about half of a repertoire of about 1 200 numbers); five dispatches (N° 59 to 63) carry a period
 decipherment and are aligned with it; five ciphered passages for which no period clear was found in the views
 examined are **decoded in part**, none of them read by the rule fixed in advance (95 %). The v1 table passed a
 pre-registered test on two dispatches held out from its construction. Next step: a person checking the transcriptions
@@ -285,38 +285,60 @@ possible, 931 lo.
 
 ## Transcription doubts
 
-- Inv. 5177, views 52-58: 20 groups of 1 152 marked doubtful (1.7 %); views 59-65: 60 of 2 775 (2.2 %). Three groups
-  truncated at the edge on view 55 left. The alternatives are in the `#` lines of the transcription files, before the
-  line they concern.
-- The table agent found nine probable slips of digits in the training dispatches (transcription or copyist); they are
-  listed in `validation/src/table/NOTES-TABLE.md` and are not applied to the transcription files.
-- Inv. 5178, three hands. Hand A (N° 43 on view 90, 1 December, N° 65): reading sure at 2000 px; 5 groups marked in
-  N° 65, none in the two others. Hand C (second copy of N° 43): 1 group marked (1195 looks like « 1295 »). Hand B
-  (N° 45 and N° 42): 0 and 8 are hard to tell apart; 76 and 34 groups marked doubtful at 2000 px, 11 and 5 after the
-  5000 px transcription.
-- N° 45: 188 / 100 (view 121 l. 8), 780 / 788 (l. 12), 613 overwritten (l. 15); view 122: 161 / 164 (l. 7), 871
-  (l. 9), one cancelled sign (l. 10), 979 / 974 in the gutter (l. 10), `34?` cut by the gutter (l. 11), `?98` / 98
-  (l. 12), 688 / 608 (l. 14). N° 42: 551 / 591 and 74 / 14 (view 123 l. 10), 1029 overwritten and 50 / 58 (view 124
-  l. 5). Line ends of views 122 left and 124 left run into the gutter.
-- N° 65: two groups crossed by a stroke (385 on view 333 l. 3, 97 on l. 7).
-- The headings: N° 43 is dated 28 August on view 90 and read « 24 » on view 122 (28 not excluded); N° 42 is read 24
-  August. The day of N° 60 is written with a looped 1 that looks like a 5; read 15.
+Rewritten in the checker's format in the maintainer review of 8 Dec 2026; content as the contributor gave it. "image"
+means the AI transcribers' look at the scans (two passes, magnification as stated); no person has checked any of these.
+
+- marked groups (inv. 5177, views 52-58: 20 of 1 152; views 59-65: 60 of 2 775; three truncated at the edge of view 55 left) - read: the first reading, alternatives in the `#` lines of the transcription files; checked: image, decode, transcription (two passes each, and the period clear for these dispatches). Not settled by a person.
+- digit slips (training dispatches, nine places, listed in `validation/src/table/NOTES-TABLE.md`) - read: as transcribed in the files; checked: image, decode, transcription (period clear); the table agent's corrections are not applied to the transcription files, six other places stay unexplained.
+- 1195 (second copy of N° 43, hand C, view 122) - read: 1195 (looks like 1295); checked: image, decode, transcription (first copy on view 90 agrees group for group).
+- 0 / 8 (N° 45 and N° 42, hand B; 76 and 34 groups marked at 2000 px, 11 and 5 at 5000 px) - read: the 5000 px transcription; checked: image, decode, transcription (the 2000 px transcription kept beside it). Not every 0 and 8 seen at magnification 4.
+- 188 / 100, 780 / 788, 613 overwritten (N° 45, view 121 l. 8, 12, 15) - read: as in `transcription_n45.txt`; checked: image, decode, transcription. Unresolved.
+- 161 / 164, 871, a cancelled sign, 979 / 974, `34?`, `?98` / 98, 688 / 608 (N° 45, view 122 l. 7-14, several in the gutter) - read: as in `transcription_n45.txt`; checked: image, decode, transcription. Unresolved.
+- 987 / 907 (view 122 l. 9) - read: 987 (arbitration at magnification 4, against 907 in both passes); checked: image, decode, transcription.
+- 551 / 591, 74 / 14 (N° 42, view 123 l. 10); 1029 overwritten, 50 / 58 (view 124 l. 5) - read: as in `transcription_n42.txt`; checked: image, decode, transcription. Unresolved; line ends of views 122 left and 124 left run into the gutter.
+- 385 and 97 crossed by a stroke (N° 65, view 333 l. 3 and l. 7) - read: as written, cancellation not applied; checked: image, decode. Unresolved.
+- 5 marked groups (N° 65, hand A) - read: as in `transcription_n65.txt`; checked: image, decode. Hand A otherwise read with confidence at 2000 px (N° 43 on view 90 and 1 December: no group marked).
+- dates in the headings (N° 43: 28 August on view 90, « 24 » on view 122, 28 not excluded; N° 42: 24 August; N° 60: a looped 1 like a 5) - read: 28 Aug, 24 Aug, 15 Nov; checked: image, decode (not applicable: clear text), transcription. Clear text, not cipher.
 
 ## Remaining gaps
 
-- About half of the repertoire (codes never met in these pieces) - blocker: no-key-material; more ciphered letters of
-  Bonnac with a period clear are needed.
-- 56 probable codes and 4 without a value in `key.tsv` (597, 701, 862, 1065) - blocker: open-codes; one occurrence
-  each or a blank in the period clear.
-- The five passages of inv. 5178 (N° 42, 43, 45, 1 December, N° 65) - blocker: open-codes; 9 to 17 % of their groups
-  have no sure value.
-- N° 45 and N° 42, the 0 / 8 groups of hand B and the groups in the gutter - blocker: illegible; a check of every 0
-  and 8 at high magnification, by a person, has not been made.
+- About half of the repertoire (codes never met in these pieces) - blocker: no-key-material; more ciphered letters of Bonnac with a period clear are needed.
+- 56 probable codes and 4 without a value in `key.tsv` (597, 701, 862, 1065) - blocker: open-codes; one occurrence each or a blank in the period clear.
+- The five passages of inv. 5178 (N° 42, 43, 45, 1 December, N° 65) - blocker: open-codes; 9 to 17 % of their groups have no sure value.
+- N° 45 and N° 42, the 0 / 8 groups of hand B and the groups in the gutter - blocker: illegible; a check of every 0 and 8 at high magnification, by a person, has not been made.
 - The other views of inv. 5177 and 5178 and the other Fagel registers - blocker: not-attempted.
-- De Leeuw, the Correspondance politique Hollande (Archives des Affaires étrangères) and editions of Bonnac's
-  correspondence - blocker: not-attempted; needs-physical-access for the Paris originals.
-- Validation of the v2 additions - blocker: not-attempted; a dispatch with a period clear that was not used for v2 is
-  needed.
+- De Leeuw, the Correspondance politique Hollande (Archives des Affaires étrangères) and editions of Bonnac's correspondence - blocker: not-attempted; the Paris originals may need physical access, the literature does not.
+- Validation of the v2 additions - blocker: not-attempted; a dispatch with a period clear that was not used for v2 is needed.
+
+## Escalation
+
+- [ ] siblings: only the views listed were opened; the rest of inv. 5177 and 5178 and the other Fagel registers (where the period clears of N° 42, 43, 45, 1 December and N° 65 may be) are not.
+- [x] clear-pages: the register « Lettres de Mons. B. » (inv. 5178 views 16-21) is the period decipherment of N° 59-63 and was used to build the table.
+- [x] known-keys: the key of `targets/affry1757` compared (351 common codes, 0 equal values): another table.
+- [ ] print: De Leeuw (2000) and his articles, editions of Bonnac's correspondence, the Correspondance politique Hollande (AAE) not consulted.
+- [x] key-rebuild: table v1 from N° 59, 60, 62; v2 after N° 61, 63 and the annex; the readers' proposals for eleven codes not entered.
+- [ ] retry: re-decode the five passages after the 15 strained v1 values are reviewed and the readers' proposals are met a second time; test v2 on a dispatch with a period clear not used for it.
+
+## Maintainer review of PR #1494 (round 23, 8 Dec 2026)
+
+- Cherry-picked with its author kept. The nine RFC 3161 tokens were re-read with `openssl ts -reply`: each imprint
+  matches the file it stamps, and the times are those of the tables above (06:32:13 to 08:54:04 GMT); the certificate
+  chain was not verified. The order cipher frozen, pre-registration, held-out clears frozen, table and script frozen,
+  result holds on the tokens. These are the contributor's own kit, not `tools/holdout`, and no freeze was posted to the
+  registry issue: a timestamped notice, not a registered held-out test (`tools/holdout/check.py` has nothing for this
+  target).
+- **Test 1 passed by its bars** (N° 63 0.9296, N° 61 0.9547, against 99th percentiles of 0.53 and 0.49) for table v1
+  on the groups it covers. Table v2 is untested. **Test 2: no passage reaches the rule** (95 % of groups valued), so
+  the five passages are decoded in part, as the contributor says; the reading files are 513 of 622 items unmarked.
+- `fraction_read` is re-based on the reading files (0.825, words) instead of the share of groups with a sure value
+  (0.946, most of it the training fit). The six dispatches with a period clear are "decoded, not read" and are not
+  counted.
+- Method kept as "key recovered based on adjacent plaintext": the period decipherments are in the neighbouring
+  register of the same archive series.
+- Status set to in progress: the period clears of the five passages may be in registers not yet opened, and the
+  literature is unconsulted; neither is blocked from outside.
+- Credit: "new cipher with solution" recorded as "new cipher" (with the transcription credit): the dispatches are
+  period decipherments and no passage is read.
 
 ## Possible next steps
 
