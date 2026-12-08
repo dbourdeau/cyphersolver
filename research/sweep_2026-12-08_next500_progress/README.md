@@ -1,6 +1,6 @@
 # Second 500-cipher sweep
 
-The baseline is the published catalogue at commit 29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3 with 2,894 entries. This sweep has promoted 409 distinct open targets, with 91 remaining. Thirteen have visible online ciphertext and 396 are identified in archive finding aids and require scans. Exact IDs and witness evidence are recorded in the corresponding sweep folders and in the intake register.
+The baseline is the published catalogue at commit 29515e5bcd7f35360e1c6bdc7a2aa8cb9c277cf3 with 2,894 entries. This sweep has promoted 462 distinct open targets, with 38 remaining. Thirteen have visible online ciphertext and 449 are identified in archive finding aids and require scans. Exact IDs and witness evidence are recorded in the corresponding sweep folders and in the intake register.
 
 - #4798-4803 cover four separately dated Alice Kenyon items, a royal French letter, and an original coded Tanganyika telegram. [Discovery evidence](../sweep_2026-12-08_next500_discovery/README.md)
 - #4804-4815 are twelve individually identified Mexican cipher telegrams. Existing #1459 was limited to its already cited exact file, 0209/009. The edit does not add a target. [AGN evidence](../sweep_2026-12-08_next500_agn_dgips/README.md)
@@ -114,3 +114,10 @@ Added 33 Mexican archive targets (#5064-5096), one group of Free French outgoing
 Added 108 archive targets (#5099-5206) across four collections. Mexico's national archive supplied 28 exact file groups. The Flores Magón diplomatic inventory supplied 40 dated and foliated telegrams. The Clam-Gallas appendix supplied 29 individually numbered cipher letters. Sweden's national archive supplied 11 separate diplomatic or broadcast groups. Held several apparent matches and the Plettenberg material pending direct comparison against a selective diplomatic edition. All 108 need original-message inspection. The audit verified the 409-entry count and all 409 solve-page titles and canonical links.
 
 [Mexican national archive](../sweep_2026-12-08_next500_agn_dgips10/README.md) · [Flores Magón diplomatic inventory](../sweep_2026-12-08_next500_sre_magon/README.md) · [Clam-Gallas first group](../sweep_2026-12-08_next500_gallas_followup_1/README.md) · [Clam-Gallas second group](../sweep_2026-12-08_next500_gallas_followup_2/README.md) · [Swedish national archive](../sweep_2026-12-08_next500_sweden_followup_2/README.md)
+
+
+## Checkpoint 462
+
+Added nine numbered Czechoslovak diplomatic cipher telegrams (#5207-5215), 23 Mexican archival groups (#5216-5238) and 21 individually numbered Clam-Gallas cipher letters (#5239-5259). The Opava exhibit's 1904 cipher telegram matched an existing entry. Its reviewed image was deleted. A selective Czech edition covering 1921 and possible Mexican clear witnesses led to additional holds. The audit verified all 462 new entries and all 462 solve-page titles and canonical links.
+
+[Czechoslovak inventory checks](../sweep_2026-12-08_next500_czech_telegrams/README.md) · [Mexican inventory checks](../sweep_2026-12-08_next500_agn_dgips11/README.md) · [Clam-Gallas Tattenbach checks](../sweep_2026-12-08_next500_gallas_followup_3/README.md)
