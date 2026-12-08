@@ -13,3 +13,9 @@ body.pg-sponsors .friend{background:var(--panel);border:1px dashed var(--rule);b
 body.pg-sponsors .wall{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;margin:1rem 0}
 body.pg-sponsors .wall .empty{color:var(--muted);font-style:italic}
 @media (max-width:640px){body.pg-sponsors .tiers{grid-template-columns:1fr}}
+body.pg-sponsors .tablewrap{overflow-x:auto;margin:1rem 0}
+body.pg-sponsors table.tiercmp{width:100%;border-collapse:collapse;font-family:var(--ui);font-size:var(--fs-ui)}
+body.pg-sponsors .tiercmp th,body.pg-sponsors .tiercmp td{padding:.5rem .6rem;border-bottom:1px solid var(--rule);text-align:center;vertical-align:top}
+body.pg-sponsors .tiercmp tbody th{text-align:left;font-weight:500;color:var(--ink2)}
+body.pg-sponsors .tiercmp thead th{color:var(--gold);font-weight:600}
+body.pg-sponsors .past{color:var(--muted);font-size:var(--fs-ui)}

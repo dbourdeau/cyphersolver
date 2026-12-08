@@ -1064,39 +1064,61 @@ def contest_url(slug):
     return f'{REPO}/issues/new?' + urlencode({'template': 'verification.yml', 'title': f'Verification: {slug}',
                                               'page': f'{BASE_URL}{slug}.html'})
 
-# Sponsors (docs/sponsors.json): the home-page band and the wall on sponsors.html, highest tier first
+# Sponsors (docs/sponsors.json): the home-page band, the wall on sponsors.html and the footer line, highest tier first.
+# Backer and Supporter are one-time and shown for 365 days from `since`, then listed on sponsors.html as past backers;
+# Sponsor and Patron are yearly and shown until `until`; a tip (friend) is named on sponsors.html only.
 SPONSOR_TIERS = ('patron', 'sponsor', 'supporter', 'backer', 'friend')
-def sponsor_list():
+def _sponsor_active(x):
+    t = x.get('tier', 'friend')
+    if t in ('backer', 'supporter'):
+        try: return (datetime.date.fromisoformat(TODAY) - datetime.date.fromisoformat(x['since'])).days < 365
+        except (KeyError, ValueError): return True
+    if t in ('sponsor', 'patron'): return not x.get('until') or x['until'] >= TODAY
+    return True
+
+def sponsor_list(active=True):
     try: sp = json.loads((HERE / 'sponsors.json').read_text(encoding='utf-8'))['sponsors']
     except FileNotFoundError: return []
-    sp = [x for x in sp if not x.get('until') or x['until'] >= TODAY]
+    sp = [x for x in sp if _sponsor_active(x) == active]
     return sorted(sp, key=lambda x: (SPONSOR_TIERS.index(x.get('tier', 'friend')), x.get('since', ''), x['name']))
 
-def sponsor_items(with_message):
-    out = []
-    for x in sponsor_list():
-        e = html.escape
-        face = (f'<img src="{e(x["logo"])}" alt="{e(x["name"])}" loading="lazy" decoding="async">' if x.get('logo')
-                else f'<span class="spn">{e(x["name"])}</span>')
-        msg = f'<span class="spm">{e(x["message"])} &mdash; {e(x["name"])}</span>' if with_message and x.get('message') else ''
-        tag = 'a' if x.get('url') else 'span'
-        href = f' href="{e(x["url"])}" rel="noopener sponsored"' if x.get('url') else ''
-        out.append(f'<{tag} class="sp t-{e(x.get("tier", "friend"))}"{href}>{face}</{tag}>{msg}')
-    return out
+def _sponsor_item(x, with_message):
+    e = html.escape
+    t = x.get('tier', 'friend')
+    face = (f'<img src="{e(x["logo"])}" alt="{e(x["name"])}" loading="lazy" decoding="async">' if x.get('logo') and t != 'friend'
+            else f'<span class="spn">{e(x["name"])}</span>')
+    msg = (f'<span class="spm">{e(x["message"])} &mdash; {e(x["name"])}</span>'
+           if with_message and x.get('message') and t in ('supporter', 'sponsor', 'patron') else '')
+    if x.get('url') and t != 'friend':
+        return f'<a class="sp t-{e(t)}" href="{e(x["url"])}" rel="noopener sponsored">{face}</a>{msg}'
+    return f'<span class="sp t-{e(t)}">{face}</span>{msg}'
 
 def sponsors_band():
-    items = sponsor_items(False)
-    row = ''.join(items) if items else '<a class="sp empty" href="sponsors.html#tiers">Your logo here</a>'
-    return ('<!-- sponsors:start -->\n<section class="spband" aria-labelledby="sp-h">\n'
+    act = [x for x in sponsor_list() if x.get('tier') != 'friend']
+    patrons = [x for x in act if x.get('tier') == 'patron']
+    rest = [x for x in act if x.get('tier') != 'patron']
+    top = (f'  <div class="sp-top"><p class="sp-h">Supported by</p><div class="sp-row">{"".join(_sponsor_item(x, False) for x in patrons)}</div></div>\n'
+           if patrons else '')
+    row = ''.join(_sponsor_item(x, False) for x in rest) or '<a class="sp empty" href="sponsors.html#tiers">Your logo here</a>'
+    return ('<!-- sponsors:start -->\n<section class="spband" aria-labelledby="sp-h">\n' + top +
             '  <p class="sp-h" id="sp-h">Made possible by</p>\n'
             f'  <div class="sp-row">{row}</div>\n'
             '  <p class="sp-cta">Cyphersolver is free, with no ads. Sponsors pay for the AI model time, the hosting, the archive sweeps and the review work. '
             '<a href="sponsors.html">Become a sponsor &rarr;</a></p>\n</section>\n<!-- sponsors:end -->')
 
 def sponsors_wall():
-    items = sponsor_items(True)
-    body = ''.join(items) if items else '<p class="empty">No sponsors yet. Yours could be the first name here.</p>'
-    return f'<!-- sponsors:start --><div class="wall">{body}</div><!-- sponsors:end -->'
+    act = sponsor_list()
+    body = ''.join(_sponsor_item(x, True) for x in act) or '<p class="empty">No sponsors yet. Yours could be the first name here.</p>'
+    past = sponsor_list(active=False)
+    pastp = ('<p class="past"><b>Past backers:</b> ' + ', '.join(html.escape(x['name']) for x in past) + '.</p>') if past else ''
+    return f'<!-- sponsors:start --><div class="wall">{body}</div>{pastp}<!-- sponsors:end -->'
+
+def sponsor_footer():
+    top = [x for x in sponsor_list() if x.get('tier') in ('patron', 'sponsor')]
+    if not top: return ''
+    e = html.escape
+    names = ', '.join(f'<a href="{e(x["url"])}" rel="noopener sponsored">{e(x["name"])}</a>' if x.get('url') else e(x['name']) for x in top)
+    return f' &middot; <span class="spfoot">Sponsored by {names}</span>'
 
 def footer_html(current):
     order = sorted([p for p in PAGES if p['slug'] not in ('solved', 'top25')], key=lambda p: p['y'])
@@ -1119,7 +1141,7 @@ def footer_html(current):
     links.append('<a href="#top">Top &uarr;</a>')
     author = cur.get('author', 'Daniel Bourdeau') if cur else shared_author(current)
     footer_date = cur.get('footer_date', 'September 2026') if cur else ('November 2026' if current in ('corrections',) else 'September 2026')
-    return (f'<footer><div class="in">\n  <span>{author}, {footer_date} &middot; Text released under CC BY 4.0{rights}</span>\n'
+    return (f'<footer><div class="in">\n  <span>{author}, {footer_date} &middot; Text released under CC BY 4.0{rights}{sponsor_footer()}</span>\n'
             f'  <nav aria-label="Footer">{"".join(links)}</nav>\n</div></footer>')
 
 # the write-ups with letters on the Atlas, for the "On the map" link in their outcome line
