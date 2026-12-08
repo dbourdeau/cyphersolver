@@ -20,6 +20,20 @@ Sándor Szilágyi printed the groups as numbers in 1891, Erdély és az északke
 
 Claude Fable 5.2 recovered the key and reading. Codex reviewed the Latin, collated the transcription and independently recovered a key. Claude orchestrated the work. Craig Vander Galien takes responsibility for the submission.
 
+## Outcome method and integration review (8 Dec 2026)
+
+`outcome.method` is **key recovered from ciphertext-only**, extent partial. No existing key was matched: the 1644 clavis (the Swedish-Transylvanian codebook facsimile on Wikimedia Commons, which read the sibling letter rakoczi1644) covered 332 of 418 groups here and gave no Latin, its homophone table is not this one (here a = 13 22 31 ..., there a = 12 20 28), and the catalogue vetting of 6 Dec 2026 found that the facsimile's p. 14 alphabet does not cover groups 91 and 98 and the p. 11 alphabet gives nothing. The key (75 signs: two-digit homophones 10-98, four three-digit letter pairs 504 ff, 508 ll, 520 tt, 572 ss, and three open code words) was recovered by annealing against Latin five-grams. Inputs included the clear Latin of the letter as context, which was not used to score the key in the second (Codex) recovery; names proposed for 106, 109, 111, 92/20/50, 526 and 49 come from that context and are marked as holes.
+
+What backs the key, and what does not:
+- The held-out test (6 stretches, 119 groups, -2.644 per letter, none of 1,999 draws in each of four controls reached it) was not registered before it was measured (no entry in freeze registry #1023, no RFC 3161 token); it rests on the contributor's record. `tools/holdout/check.py` has nothing to check.
+- The key was afterwards fitted to the whole paragraph, so no text is held out from the final key. The statistical validation (`docs/_validate.py`, -2.086 per letter against at most -2.748 for keys annealed onto shuffled ciphertext) shows the reading is far better Latin than a fit to noise; it does not remove the fit to this text.
+- The reading is also checked by sense: Vyhovsky deposed, Khmelnytsky's son as hetman, the Cossack confederation with Muscovy, a Polish defeat, a request for aid by the old route or through Silesia, all fit the clear Latin around the cipher. The identity of the defeated army and the three party names are not confirmed.
+- Key replay (`replay.py`, `docs/_replay.py`): 413 of 415 units exact, 2 marked emendations, no unmarked difference.
+
+Counting. words.tsv has 73 cipher words: 62 read, 11 holes (5 clerk's slips, 3 open code words, 3 doubtful single-use names). 62/73 = 84.9%. With the five slips counted as read under the one-digit rule (README Conventions, 14 Nov 2026) the share would be 67/73 = 91.8%: read in part either way. Every hole is blocked from outside the session (single-use codes, errors in the original), so it is a stopping point.
+
+Szilagyi's volume: the contributor cites Erdely es az eszaki-keleti haboru II, pp. 565-568 (transcription pp. 567-568); the catalogue vetting gives pp. 595-598 (cipher pp. 597-598). Neither was checked against the volume here (archive.org not reachable from the review environment); the page cites the volume without a page.
+
 ## Transcription doubts
 
 Cyphersolver catalogue 4023, Riksarkivet R0003533_00062. Line numbers are those of `transcription.txt` (L01-L05 left page,
