@@ -1,0 +1,11 @@
+# WORKLOG - Catalogue No. 2218 (`teleki1678`)
+
+- 2026-12-07 | access | Acquired Gergely (1926) Vol. VIII open-access PDF from EME EDA (`10598/15581`), Hegedus (2020), and Lang (2015); quarantined `C.Tel.15` as prior art (`SOLVED_HEGEDUS_2020`).
+- 2026-12-07 | transcription | Transcribed 7 Training letters (`1,908` tokens) and later 5 Holdout letters (`822` tokens; total `2,730` tokens across 12 unread letters).
+- 2026-12-07 | control | Synthetic control test (336-letter random numeric cipher) passed at 336/336 (100.0%) exact recovery.
+- 2026-12-07 | solver | Recovered `K1`, `K2`, and `K3` from Training ciphertext alone; DigiCert RFC 3161 pre-holdout freeze (`PRE_HOLDOUT_SHA256SUMS.txt.tsr`) followed by blind Holdout validation (`tools/holdout/measure.py`: `lex = 0.6792`, `z = 12.5`, `0/9,999`, `VALIDATED`; `check.py`: `result: valid`).
+- 2026-12-07 | solver | Stage 07: Completed full 5-key solution by recovering `K4` (`C.Tel.14, 17, 19`, 748 tokens) with forward-alpha consonants, digraphs, and round-hundred nulls (`100, 500-900`), reaching `2,523 / 2,730 (92.42%)`.
+- 2026-12-07 | transcription | Stage 08: Exhaustive visual audit across all 22 rendered 300-DPI pages corrected 3 confirmed OCR numeral errors (`C.Tel.12` p. 31 `83->88` *szivel*; `C.Tel.11` p. 27 `2->20` twice for printed `2o-umlaut.`) under strict `2,730 == 2,730` parity (`v1_to_v2_diff.tsv`), and documented printed `II.` on p. 32.
+- 2026-12-07 | solver | Stage 08: Expanded `K4` (`34=az`, `37=hogy`, `9=cs`, `41=v`, `55=null`) and `K2` (`51=wesselenyi`, `42=hogy`, `52=gy`, `11=g`, `8=p`, `6=cs`, `19=tj`, `77=d`, `71=z`, `48=sz`), reaching `2,568 / 2,730 (94.07%)` with zero singleton nomenclator guesses; confirmed Hegedus (2020) p. 66 left all nomenclators above `34` unidentified.
+- 2026-12-07 | verification | Stage 08: `docs/_validate.py` (`hu-modern`) passed on combined `K1+K2+K3+K4` (`2,514` tokens, `z = 28.5`, `pass`) and individually on `K1` (`z = 86.9`), `K2` (`z = 14.9`), `K3` (`z = 14.0`), and `K4` (`z = 19.2`); `--control` did not pass (`z = 1.1`, `weak`). `K4` OOS split (`C.Tel.14+17` -> `C.Tel.19`, `9,999` controls) gave `lex = 0.4737`, `z = 12.76`, `0/9,999`.
+- 2026-12-07 | reading | Preserved all 11 Stage-05 frozen `v1` files byte-for-byte untouched; rebuilt final `v2` bundle, `HUMAN_CHECK_PROOF_SHEET.png`, and verified all 6 final gates.
