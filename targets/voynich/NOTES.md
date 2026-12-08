@@ -11,6 +11,35 @@ marked with an asterisk. Two independent baseline scripts (`baseline.py`, `basel
 the agents ran reproduce the a1/a2 headline numbers (h2 2.32 raw EVA without spaces, Zipf slope -1.04,
 adjacent repeats 0.81%).
 
+## 0-. 8 Dec 2026: line-break control for the edge-glyph link (issue #1520, Andreas Jäger)
+
+Contributed by Andreas Jäger (JaegerAndi) in issue #1520 (8 Dec 2026), with Claude and GPT; his bridge files from
+the issue's first comment are in `contributor_jaeger_linebreak/` (README, `cyphersolver_bridge.py`, its test, and the
+recorded output `cyphersolver_bridge.json`; no source texts). The note itself is on Zenodo,
+doi:10.5281/zenodo.24963905 (not opened from here: doi.org, arXiv and voynichswarm.com did not answer this host).
+
+**Claim.** Mutual information between the last glyph of a word and the first glyph of the next, minus the mean of
+100 position-matched word shuffles: within a line, and across a line break inside a paragraph. On ZL3b (this
+repository's `parse_ivtff.py`, 34,774 tokens) the within-line excess is 0.193 bits and the across-break excess
+-0.002 (3,387 break pairs): share retained -0.010; IT2a -0.011. Medieval verse in its native lines drops too:
+the same 34,774 Old Occitan words (TrovaCor) retain 0.139 in native verse lines and 0.647 when recut into the ZL
+line and paragraph layout. So a sharp drop at line breaks is what native-line verse also does; it does not show
+that the text is verse. Zhang and Sheng's 0.679-1.297 for 29 plaintexts (as quoted in the issue) come with no
+native-line comparison.
+
+**Checked here (S: `d1_linebreak.py`).** An independent script (raw EVA last/first character, not his glyph
+grouping; null = shuffling the second word among pairs of the same Currier language, 100 shuffles, seed 1) on
+`data/ZL3b-n.words.tsv`, locus P: within-line MI 0.195, null 0.009, excess 0.186 (30,645 pairs); across-break MI
+0.038, null 0.036, excess 0.002 (3,386 pairs); share retained 0.010. The Voynich half of the claim holds with a
+cruder null. `results/b4.md` section 5 agrees: glyph I 0.195 within ZL lines against 0.171 for all consecutive pairs
+(unshuffled). His `cyphersolver_bridge.json` records `zl_tsv_byte_identical: true` and 5,049 rows, which matches the
+committed TSV. **Not checked:** the TrovaCor and 41 verse-manuscript figures, the Zenodo archive and its hashes,
+and the Zhang and Sheng and Voynich Swarm references.
+
+**Effect on this target.** None on the verdict or on the b5 result: the held-out battery has no cross-break
+edge-glyph item. If a b6 battery adds one, score it with the within-line strength and with both native-line verse
+and recut controls (his suggestion; added to Still open in section 0).
+
 ## 0a. 28 Oct 2026: corrected parse re-run; b5 pre-registered generator bake-off
 
 **Parse fix propagated.** `parse_ivtff.py` now treats `<->` as a word break and keeps `{..}` groups. ZL locus P:
@@ -125,7 +154,8 @@ verse and a formulaic genre; that test is listed as open on the page.
 
 **Still open.** Full re-run on a corrected parser; hybrid generator built to pass the battery; manuscript-length
 human gibberish; RBA's masking test with the missing controls; f/p rules and line effects as alphabet-neutral
-battery items; blind key test for any claimed key.
+battery items; blind key test for any claimed key; cross-line-break edge-glyph link as a battery item, with
+native-line verse and recut controls (#1520).
 
 ## 1. Verdict and confidence
 
@@ -401,4 +431,5 @@ freezes the Italian sample; run it first), `parse_ivtff.py` (IVTFF to TSV; see t
 `c2_charts.py` (writes the inline SVG charts into docs/voynich.html), `data/lb2021_wikipedia_h2.tsv`
 (Lindemann & Bowern 2021 Appendix B), `results/` (JSON and Markdown per analysis and per verification, plus
 generator samples), `NOTES_draft.md` (the synthesis agent's draft this file was edited from), `SOURCES.md`
-(the five literature sweeps with strengths and sources).
+(the five literature sweeps with strengths and sources). `d1_linebreak.py` (the #1520 line-break check) and
+`contributor_jaeger_linebreak/` (Andreas Jäger's bridge files from #1520).
