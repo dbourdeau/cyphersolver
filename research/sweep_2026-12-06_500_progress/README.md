@@ -1,10 +1,10 @@
 # Additional 500 cipher entries
 
-The baseline is commit 08a4e1c83113a057b47373f59e6181df3a6d88ae, with 2,399 catalogue entries. This sweep has added 429 open entries, with 71 promotions remaining. The 407 entries from the previous publication checkpoint are all present. The goal count excludes concurrent work in other chats. Baseline #3835 received a verified scope correction and #2430 received a source and repository tag correction. Neither correction affects the addition count.
+The baseline is commit 08a4e1c83113a057b47373f59e6181df3a6d88ae, with 2,399 catalogue entries. This sweep has added 430 open entries, with 70 promotions remaining. The 407 entries from the previous publication checkpoint are all present. The goal count excludes concurrent work in other chats. Baseline #3835 received a verified scope correction and #2430 received a source and repository tag correction. Neither correction affects the addition count.
 
 Searches use archival originals, institutional finding aids and scholarly editions. The WWI cipher website is not a lead source for this sweep. Existing aggregate records, same-message copies and documented readings are checked before admission. Reviewed downloads are deleted, while source links and descriptions remain in the research records.
 
-Eighty-three additions have online ciphertext examined. These comprise 64 manuscript scan cases and 19 published ciphertext transcription cases. The other 346 use the repository?s archive-access exception. Their source descriptions explicitly identify cipher material. Original scans are still needed to establish passage lengths and check annotations or accompanying plaintext.
+Eighty-four additions have online ciphertext examined. These comprise 64 manuscript scan cases and 20 published ciphertext transcription cases. The other 346 use the repository?s archive-access exception. Their source descriptions explicitly identify cipher material. Original scans are still needed to establish passage lengths and check annotations or accompanying plaintext.
 
 The candidates are in adjacent sweep_2026-12-06_500 folders. The catalogue and merge register give their assigned IDs. Held files record uncertain overlaps, possible parallel readings, broad correspondence groups and inaccessible public facsimiles.
 
@@ -116,3 +116,7 @@ Added #4722, #4723, #4724. The first two are original letters identified by an e
 The anonymous June 6 letter to Mr James Gibson, GD406/1/1976, is mainly in cipher. The calendar lacks its year. It separately suggests the same name and description as a cover for Lanerick in an April 1648 witness. The June manuscript needs dating and comparison with the existing Hamilton group. [Undated item](https://era.ed.ac.uk/server/api/core/bitstreams/1f2c3d58-8030-425f-8a63-167d3167eb78/content#page=1423) [April item](https://era.ed.ac.uk/server/api/core/bitstreams/1f2c3d58-8030-425f-8a63-167d3167eb78/content#page=348)
 
 Deleted five source previews after direct review (2,983,591 bytes).
+
+## Checkpoint 430
+
+Added #4725, the unsigned 15 April 1659 Mordaunt letter with the same open meeting references in two editions. The January pair and the October alias letter stay under review. [Mordaunt letter-book evidence](../sweep_2026-12-07_500_mordaunt_print/README.md)
