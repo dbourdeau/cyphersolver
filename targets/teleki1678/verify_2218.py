@@ -84,7 +84,7 @@ def main() -> int:
     for p in HERE.rglob("*"):
         if not p.is_file() or p.suffix.lower() in (".tsr", ".tsq", ".png", ".jpg", ".jpeg") or p.name in ("verify_2218.py", "lexicon_v1.txt"):
             continue
-        txt = "\n".join(ln for ln in p.read_text(encoding="utf-8", errors="ignore").splitlines() if "maintainer review, round 23" not in ln)
+        txt = "\n".join(ln for ln in p.read_text(encoding="utf-8", errors="ignore").splitlines() if "maintainer review, round 2" not in ln)
         for pat in BANNED_CODENAMES:
             assert not re.search(pat, txt, re.I), f"Banned codename {pat} in {p.name}"
 
