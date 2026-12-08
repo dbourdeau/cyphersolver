@@ -55443,40 +55443,64 @@
    }
   },
   {
-   "id": 2824,
+   "id": 2823,
    "counted": true,
    "score_note": "Scored from catalogue text during the 15 Nov 2026 continental blocked-sources Chrome pass (research/sweep_2026-11-15_continental_blocked_chrome/); not viewed on an image",
    "seen": "catalogue",
    "needs_archive_scan": "yes",
    "prior_art": "open as far as checked (15 Nov 2026): shelfmark and correspondent names searched with known.py (see README); no web, Tomokiyo, Lasry or DECODE search",
-   "year": 1712,
-   "date": "20 Apr 1712 - 23 Aug 1713",
-   "language": "Italian",
-   "region": "Italy",
+   "year": 1705,
+   "date": "1705",
+   "language": "German",
+   "region": "Central Europe",
    "period": "1701-1800",
-   "title": "Vettor Zane at Vienna, 73 despatches to Carlo Rizzini, 1712-13, partly ciphered ('teilw. chiffriert')",
-   "correspondents": "Vettor Zane (Venetian, at Vienna) -> Carlo Rizzini",
-   "place": "Vienna",
-   "shelfmark": "OeNB, Cod. Ser. n. 25702 (I+295 leaves)",
-   "folio_note": "Volume of 73 despatches, paper, parchment binding; catalogue note H 67/82",
-   "cls": "C",
-   "status": "Catalogue title says 'teilw. chiffriert'; no key or plaintext noted; no study found.",
-   "why": "A bound run of 73 Venetian despatches with cipher passages from the imperial court during the Utrecht negotiations; a clear copy may be in the Venetian archive.",
-   "importance": 2,
-   "solvability": 2,
+   "title": "Emperor Joseph I to Count Leopold Schlik, partly ciphered rescript, 1705 (Beilagen zur Oesterreichischen Staatsgeschichte, Bd. 11)",
+   "correspondents": "Emperor Joseph I -> Leopold Schlik (imperial general in Hungary, Rakoczi war)",
+   "place": "Vienna / Grosswardein",
+   "shelfmark": "OeNB, Cod. Ser. n. 1696, fol. 34r-35v and 91r-93v [Joseph I rescripts, with decipherments fol. 36 and 94]",
+   "folio_note": "Fol. 91r-93v, 'Reskript an Graf Leopold Schlik ... Siegel in Resten vorhanden. Teilweise chiffriert. Beilage Nr. 673' (1705). Fol. 34r-35v (Beilage 641) has its decipherment on fol. 36 (Beilage 642) and can serve as the key source for fol. 91-93 if the same imperial cipher was used.",
+   "cls": "B",
+   "status": "Closed 8 Dec 2026, decipherment filed: both partly ciphered rescripts of Joseph I to Schlik in Cod. Ser. n. 1696 (1705) have their contemporary decipherments in the volume: fol. 34r-35v (Beilage 641) -> fol. 36r-36v 'Uebertragung der Chiffrenschrift von fol. 34r - 35v' (Beilage 642, AC13931654); fol. 91r-93v (Beilage 673) -> fol. 94r-94v 'Transsumptio', 'Uebertragung des chiffrierten Textes von fol. 91r - 93v' (Beilage 674, AC13931818). Nothing open to solve.",
+   "why": "A run of original letters of the Rakoczi war with ciphered passages, many by one correspondent, in volumes the OeNB catalogue (Mazal/Unterkircher 1963) treats as documents; enough text to attack one writer's code.",
+   "importance": 3,
+   "solvability": 3,
    "difficulty": 3,
-   "verify": "Page through; check the Venetian state archive for the same despatches (Senato Dispacci Germania).",
+   "verify": "View two letters of this writer; check how long the ciphered passages are and whether a deciphering is pencilled in; check Rakoczi-war ciphers in HHStA Ungarische Akten.",
    "links": [
     {
-     "href": "http://data.onb.ac.at/rec/AC13847637",
-     "label": "OeNB record"
+     "href": "https://search.onb.ac.at/primo-explore/search?query=any,contains,chiffriert&tab=default_tab&search_scope=ONB_gesamtbestand&vid=ONB&facet=rtype,include,Korrespondenz&lang=de_DE&offset=0",
+     "label": "OeNB Primo search chiffriert"
     }
    ],
    "source": "OeNB Primo (search.onb.ac.at) in Chrome, continental blocked-sources pass, 15 Nov 2026",
    "ark": "",
    "access": "archive",
-   "scored": "sweep",
-   "vetting_note": "Vetting pass 15 Nov 2026 (blocked-catalogue Chrome sweeps): OeNB Cod. Ser. n. 25702 (Zane, 73 despatches, 'teilw. chiffriert'): Venetian despatches with ciphered passages; whether the ciphered parts are deciphered inline is not stated. Not vetted further."
+   "scored": "vetted",
+   "vetting_note": "Vetting pass 15 Nov 2026 (blocked-catalogue Chrome sweeps): OeNB Cod. Ser. n. 1696-1698, Joseph I letters: as 2820; an imperial chancery cipher, likely solved in the hand of the recipient.",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "claude session 16 Nov 2026 (Claude Opus 5.5), wave 20 vetting",
+    "seen": {
+     "kind": "not online",
+     "where": "OeNB Alma SRU (https://obv-at-oenb.alma.exlibrisgroup.com/view/sru/43ACC_ONB, open to scripts 16 Nov 2026; script onbsru.py): records AC13931652 and AC13931816 (raw/sru_schlik_chiff.txt), parent AC13931595 (Cod. Ser. n. 1696); no image.",
+     "extent": "Two rescripts, 2 and 3 leaves (fol. 34r-35v, 315 x 205 mm; fol. 91r-93v, 337 x 215 mm); part in cipher.",
+     "cipher": "Archive description: AC13931652 'Mit teilweise zerstoertem Siegel. Schreiben teilweise chiffriert. - Beilage Nr. 641'; AC13931816 'Siegel in Resten vorhanden. Teilweise chiffriert.- Beilage Nr. 673'. No decipherment, translation or key is noted."
+    },
+    "prior_art": {
+     "decode": "known.py on 'Ser. n. 169', Schlik, Palm, Colonna, Saphorin (DECODE dumps, catalogue, leads, targets) 16 Nov 2026: no DECODE record for these letters; the only Palm hits are catalogue palm1727 (a different Palm, imperial resident in London 1727) and the only Schlick hit is lead 1619 (Mathias Schlick, 16th century).",
+     "tomokiyo": "Tomokiyo's unsolved.htm (fetched 15 Nov 2026) searched, tags stripped, for Schlik, Schlick, Joseph, 1705, 1707, Rakoczi: no hit.",
+     "lasry": "Lasry's GL.htm list (fetched 15 Nov 2026) searched, tags stripped, for Schlik, Joseph, 1705, 1707: no hit.",
+     "edition": "No edition found: the letters are Wassenaer's 'Beilagen zur Oesterreichischen Staatsgeschichte' (1798), described in Mazal-Unterkircher 1963 without any decipherment; the OeNB SRU records carry no decipherment note (SRU searches Schlik + dechiffriert / Dechiffrierung / entziffert / Aufloesung: 0 records each).",
+     "literature": "Web search 'Johann David Palm Schlik 1707 chiffriert Briefe Wassenaer Staatsgeschichte Rakoczi' (16 Nov 2026): nothing on these letters; hits were general Rakoczi-cipher items (Bercsenyi, Sieniawska)."
+    },
+    "key_check": "No key for Schlik's correspondents of 1705-07 is held in the repo or on DECODE (known.py); Schlik's own letterbooks in Cod. Ser. n. 1697 (ff. 2-146: to Joseph I, and to Andrezel, Clifford, Pesme de Saint-Saphorin, Salm, Schoenborn, Sutton, Theilliere, Wratislaw, Jan-Jun 1707) are clear outgoing copies that may give context, not a decipherment. Nothing tested. No imperial chancery key of 1705 for Hungary is among the repo's DECODE notes.",
+    "duplicates": "SRU search Schlik + chiffriert lists 28 records: 22 Palm, 2 Colonna zu Fels, 2 Pesme de Saint-Saphorin, 2 Joseph I; each writer is its own lead (2820-2823). known.py: no other lead or catalogue entry for these volumes.",
+    "verdict": "read",
+    "key_in_volume": "Fol. 36r-36v of the same volume (Beilage 642) is the 'Uebertragung der Chiffrenschrift' of the rescript on fol. 34r-35v: if both rescripts of 1705 use one cipher, it gives the key for fol. 91r-93v. Not tested (not online).",
+    "closed": "decipherment_filed: OeNB part records AC13931654 (fol. 36, Uebertragung of fol. 34r-35v) and AC13931818 (fol. 94, Transsumptio of fol. 91r-93v), read through the Alma SRU 8 Dec 2026 (research/sweep_2026-12-08_oenb_sru)."
+   },
+   "access_note": "OeNB Cod. Ser. n. 1696; no Digitalisat link; ONB image routes failed on 15 Nov.",
+   "repository": "oesta"
   },
   {
    "id": 2826,
@@ -55826,7 +55850,7 @@
    "shelfmark": "OeNB, Sammlung von Handschriften und alten Drucken, Autogr. 15/1-3",
    "folio_note": "1 Brief mit Unterschrift und Anschrift, 2 Blatt, 2 Seiten. 'Begleitmaterial: Brief an Ferdinand II. v. e. unbek. Schr.; 3 Briefe in Geheimschrift; 3 latein. Schriftbl.' Source: Alter Autographenkatalog",
    "cls": "B",
-   "status": "Catalogue: three letters in a secret script filed with the letter. Whether the 3 Latin sheets are decipherments is not stated in the record; nothing published found.",
+   "status": "Catalogue: three letters in a secret script filed with the letter. Whether the 3 Latin sheets are decipherments is not stated in the record; nothing published found. 8 Dec 2026 (Alma SRU AC14109257): the record's accompanying-material line reads 'Brief an Ferdinand II. v. e. unbek. Schr.; 3 Briefe in Geheimschrift; 3 latein. Schriftbl.' Three cipher letters with three Latin sheets look like ciphertext with filed decipherments; not promoted until the sheets are seen.",
    "why": "Three cipher letters from the Inner Austrian court; the 3 Latin sheets may be plaintext renderings, which would give a crib or a filed decipherment (to be checked).",
    "importance": 3,
    "solvability": 3,
@@ -55842,7 +55866,8 @@
    "ark": "",
    "access": "archive",
    "scored": "sweep",
-   "vetting_note": "Retry 15 Nov 2026 (wave 6): all ONB image routes failed: onb.digital and data.onb.ac.at/dtl redirect to onb.digital (504 from curl, browser error page), viewer.onb.ac.at loads but api.onb.ac.at/iiif/presentation/v3/manifest/DTL_<id> returns 504 (curl) / the viewer shows 'Fehler 500', for every DTL id tried; iiif.onb.ac.at does not connect. Nothing viewed."
+   "vetting_note": "Retry 15 Nov 2026 (wave 6): all ONB image routes failed: onb.digital and data.onb.ac.at/dtl redirect to onb.digital (504 from curl, browser error page), viewer.onb.ac.at loads but api.onb.ac.at/iiif/presentation/v3/manifest/DTL_<id> returns 504 (curl) / the viewer shows 'Fehler 500', for every DTL id tried; iiif.onb.ac.at does not connect. Nothing viewed.",
+   "vetting": {}
   },
   {
    "id": 2834,
@@ -69965,6 +69990,376 @@
    "repository": "unidentified"
   },
   {
+   "id": 5327,
+   "counted": false,
+   "year": 1897,
+   "date": "1897-01-12",
+   "title": "General Linares cipher telegram no. 10 from Santiago de Cuba, 12 January 1897",
+   "correspondents": "General Linares → Spanish commander-in-chief at Havana",
+   "place": "Santiago de Cuba, Cuba, to Havana, Cuba",
+   "language": "Spanish with numerical cipher",
+   "region": "Americas",
+   "period": "1801-1900",
+   "shelfmark": "AHNOB TORENO,C.7,D.2, PARES 4036122, forms 18–21, service no. 10",
+   "folio_note": "Gallery images 9–11, archive-stamped forms 18–21, service no. 10. The first part includes reports about Cebreco and Periquito Pérez, supply lines, and Toral. Forms 19–21 continue the same signed dispatch.",
+   "cls": "B",
+   "status": "The sole cipher block on forms 18–19 is supplied by the matching published clause describing the other eight companies, 140 mounted men and two artillery pieces.",
+   "why": "The digitized wire preserves secret traffic sent to the Spanish authorities in Havana during Cuba’s War of Independence.",
+   "importance": 3,
+   "solvability": 3,
+   "difficulty": 3,
+   "score_note": "Legible groups and Spanish framing text.",
+   "verify": "Review gallery images 9–11, archive-stamped forms 18–21, service no. 10. Preserve the leading zeroes and check for a contemporary clear copy.",
+   "source": "Archivo Histórico de la Nobleza, Archivo de los Condes de Toreno, TORENO,C.7,D.2. PARES, Spanish Ministry of Culture.",
+   "links": [
+    {
+     "label": "Online archive gallery, image 9–11",
+     "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/4036122"
+    },
+    {
+     "label": "Related archive series for telegraph keys",
+     "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/6051253"
+    },
+    {
+     "label": "Weyler, Mi mando en Cuba, vol. III, p. 511",
+     "href": "https://digitalcollections.library.miami.edu/digital/collection/cubanlaw/id/121529"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "read",
+    "seen": {
+     "kind": "scan",
+     "where": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/4036122",
+     "extent": "Gallery images 9–11, archive-stamped forms 18–21, service no. 10.",
+     "cipher": "The original shows Clave S. A run begins 235 526 863 119 555 886."
+    },
+    "prior_art": {
+     "decode": "No exact indexed record located.",
+     "tomokiyo": "No exact published solution located.",
+     "lasry": "No exact published solution located.",
+     "edition": "The sole cipher block on forms 18–19 is supplied by the matching published clause describing the other eight companies, 140 mounted men and two artillery pieces. https://digitalcollections.library.miami.edu/digital/collection/cubanlaw/id/121529",
+     "literature": "The catalogued military transcriptions of Santiago cipher telegrams date from 1898."
+    },
+    "key_check": "Clave S as marked or inferred by symbol width. The AHN series of telegraph keys dates to 1869–1881. No exact fit has been demonstrated.",
+    "duplicates": "Separate message boundaries and incipit. All continuation forms 18–21 counted together. No matching item in the live working catalogue under PARES 4036122 or TORENO,C.7,D.2.",
+    "searches": [
+     {
+      "query": "\"TORENO,C.7,D.2\" \"Santiago de Cuba\" \"General Linares\" \"12 enero 1897\" telegrama descifrado",
+      "result": "No exact reading located."
+     },
+     {
+      "query": "Compare the original with Weyler, Mi mando en Cuba, vol. III, p. 511.",
+      "result": "The sole cipher block on forms 18–19 is supplied by the matching published clause describing the other eight companies, 140 mounted men and two artillery pieces."
+     }
+    ],
+    "closed": "The sole cipher block on forms 18–19 is supplied by the matching published clause describing the other eight companies, 140 mounted men and two artillery pieces. https://digitalcollections.library.miami.edu/digital/collection/cubanlaw/id/121529"
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "ahnob"
+  },
+  {
+   "id": 5406,
+   "counted": false,
+   "year": 1897,
+   "date": "1897-01-12",
+   "title": "Pin cipher telegram no. 34 from Cienfuegos, 12 January 1897",
+   "correspondents": "Pin (signature) → Spanish commander-in-chief at Havana",
+   "place": "Cienfuegos, Cuba, to Havana, Cuba",
+   "language": "Spanish with numerical cipher",
+   "region": "Americas",
+   "period": "1801-1900",
+   "shelfmark": "AHNOB TORENO,C.7,D.2, PARES 4036122, forms 98–99, service no. 34",
+   "folio_note": "PARES gallery images 50–51, stamped forms 98–99, service no. 34. The dated original gives a report on an attack on Placetas. The cipher sits on its signed continuation, with 23 groups by the header. Other Pin telegrams about the attack cover additional events and give no matching text for the coded movement instructions.",
+   "cls": "B",
+   "status": "Weyler’s entry matches the long clear section of the original and summarizes the closing ciphered movement as the column heading for the enemy’s probable meeting point. The published passage covers the message’s substance. The exact words and values of the 23 cipher groups remain unverified.",
+   "why": "The digitized wire preserves secret traffic sent to the Spanish authorities in Havana during Cuba’s War of Independence.",
+   "importance": 3,
+   "solvability": 3,
+   "difficulty": 3,
+   "score_note": "Legible groups and Spanish framing text.",
+   "verify": "Open PARES gallery images 50–51, stamped forms 98–99, service no. 34. Preserve leading zeroes and compare other traffic using the same key label.",
+   "source": "Archivo Histórico de la Nobleza, Archivo de los Condes de Toreno, TORENO,C.7,D.2. PARES, Spanish Ministry of Culture.",
+   "links": [
+    {
+     "label": "Online source gallery, images 50–51",
+     "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/4036122"
+    },
+    {
+     "label": "Related archive series for telegraph keys",
+     "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/6051253"
+    },
+    {
+     "label": "Weyler, Mi mando en Cuba, vol. III, p. 492",
+     "href": "https://digitalcollections.library.miami.edu/digital/collection/cubanlaw/id/121510"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "partly_read",
+    "seen": {
+     "kind": "scan",
+     "where": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/4036122",
+     "extent": "PARES gallery images 50–51, stamped forms 98–99, service no. 34.",
+     "cipher": "Clave R. A distinct cipher run starts 151 646 324 428 686 633."
+    },
+    "prior_art": {
+     "decode": "No exact indexed record located.",
+     "tomokiyo": "No exact published solution located.",
+     "lasry": "No exact published solution located.",
+     "edition": "Weyler’s entry matches the long clear section of the original and summarizes the closing ciphered movement as the column heading for the enemy’s probable meeting point. The published passage covers the message’s substance. The exact words and values of the 23 cipher groups remain unverified. https://digitalcollections.library.miami.edu/digital/collection/cubanlaw/id/121510",
+     "literature": "The catalogued military transcriptions of Santiago cipher telegrams date from 1898."
+    },
+    "key_check": "Clave R. No fit with a surviving key was established.",
+    "duplicates": "The form and station docket identify this wire. Numbered continuations across forms 98–99 are treated together. Exact scanned forms were checked against the earlier batches and the working catalogue.",
+    "searches": [
+     {
+      "query": "\"TORENO,C.7,D.2\" \"Cienfuegos\" \"Pin (signature)\" 12 enero 1897 telegrama cifrado",
+      "result": "Exact cipher original documented in the Toreno gallery. Targeted catalogue and publication searches surfaced no matching reading."
+     },
+     {
+      "query": "Compare the original with Weyler, Mi mando en Cuba, vol. III, p. 492.",
+      "result": "Weyler’s entry matches the long clear section of the original and summarizes the closing ciphered movement as the column heading for the enemy’s probable meeting point. The published passage covers the message’s substance. The exact words and values of the 23 cipher groups remain unverified."
+     }
+    ],
+    "closed": "Weyler’s entry matches the long clear section of the original and summarizes the closing ciphered movement as the column heading for the enemy’s probable meeting point. The published passage covers the message’s substance. The exact words and values of the 23 cipher groups remain unverified. https://digitalcollections.library.miami.edu/digital/collection/cubanlaw/id/121510"
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "ahnob"
+  },
+  {
+   "id": 5407,
+   "counted": false,
+   "year": 1897,
+   "date": "1897-01-16",
+   "title": "Pin cipher telegram no. 20 from Cienfuegos, 16 January 1897",
+   "correspondents": "Pin (signature), quoting General Luque → Spanish commander-in-chief at Havana",
+   "place": "Cienfuegos, Cuba, to Havana, Cuba",
+   "language": "Spanish with numerical cipher",
+   "region": "Americas",
+   "period": "1801-1900",
+   "shelfmark": "AHNOB TORENO,C.7,D.2, PARES 4036122, forms 108, service no. 20",
+   "folio_note": "PARES gallery image 55, stamped forms 108, service no. 20. Separate signed wire. The clear section concerns the Zaza crossings and movements near Báez and Las Nueces. Both sections of code total twelve groups.",
+   "cls": "B",
+   "status": "Weyler’s account independently gives both strings in the same clear surrounding sequence: eight groups stand for Máximo Gómez and four for Olivas. The original names Zaza, Báez and Las Nueces in clear.",
+   "why": "The digitized wire preserves secret traffic sent to the Spanish authorities in Havana during Cuba’s War of Independence.",
+   "importance": 3,
+   "solvability": 3,
+   "difficulty": 3,
+   "score_note": "Legible groups and Spanish framing text.",
+   "verify": "Open PARES gallery image 55, stamped forms 108, service no. 20. Preserve leading zeroes and compare other traffic using the same key label.",
+   "source": "Archivo Histórico de la Nobleza, Archivo de los Condes de Toreno, TORENO,C.7,D.2. PARES, Spanish Ministry of Culture.",
+   "links": [
+    {
+     "label": "Online source gallery, image 55",
+     "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/4036122"
+    },
+    {
+     "label": "Related archive series for telegraph keys",
+     "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/6051253"
+    },
+    {
+     "label": "Weyler, Mi mando en Cuba, vol. III, p. 494",
+     "href": "https://digitalcollections.library.miami.edu/digital/collection/cubanlaw/id/121512"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "read",
+    "seen": {
+     "kind": "scan",
+     "where": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/4036122",
+     "extent": "PARES gallery image 55, stamped forms 108, service no. 20.",
+     "cipher": "Clave R. A distinct cipher run starts 881 621 113 375 154 796."
+    },
+    "prior_art": {
+     "decode": "No exact indexed record located.",
+     "tomokiyo": "No exact published solution located.",
+     "lasry": "No exact published solution located.",
+     "edition": "Weyler’s account independently gives both strings in the same clear surrounding sequence: eight groups stand for Máximo Gómez and four for Olivas. The original names Zaza, Báez and Las Nueces in clear. https://digitalcollections.library.miami.edu/digital/collection/cubanlaw/id/121512",
+     "literature": "The catalogued military transcriptions of Santiago cipher telegrams date from 1898."
+    },
+    "key_check": "Clave R. No fit with a surviving key was established.",
+    "duplicates": "The form and station docket identify this wire. Numbered continuations across forms 108 are treated together. Exact scanned forms were checked against the earlier batches and the working catalogue.",
+    "searches": [
+     {
+      "query": "\"TORENO,C.7,D.2\" \"Cienfuegos\" \"Pin (signature)\" 16 enero 1897 telegrama cifrado",
+      "result": "Exact cipher original documented in the Toreno gallery. Targeted catalogue and publication searches surfaced no matching reading."
+     },
+     {
+      "query": "Compare the original with Weyler, Mi mando en Cuba, vol. III, p. 494.",
+      "result": "Weyler’s account independently gives both strings in the same clear surrounding sequence: eight groups stand for Máximo Gómez and four for Olivas. The original names Zaza, Báez and Las Nueces in clear."
+     }
+    ],
+    "closed": "Weyler’s account independently gives both strings in the same clear surrounding sequence: eight groups stand for Máximo Gómez and four for Olivas. The original names Zaza, Báez and Las Nueces in clear. https://digitalcollections.library.miami.edu/digital/collection/cubanlaw/id/121512"
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "ahnob"
+  },
+  {
+   "id": 5410,
+   "counted": false,
+   "year": 1897,
+   "date": "1897-01-16",
+   "title": "General Luque cipher telegram no. 25 from Sancti Spíritus, 16 January 1897",
+   "correspondents": "General Luque, commanding the Trocha division → Spanish commander-in-chief at Havana",
+   "place": "Sancti Spíritus, Cuba, to Havana, Cuba",
+   "language": "Spanish with numerical cipher",
+   "region": "Americas",
+   "period": "1801-1900",
+   "shelfmark": "AHNOB TORENO,C.7,D.1, PARES 4036120, forms 108–110, service no. 25",
+   "folio_note": "PARES gallery images 56–57, 127–128, stamped forms 108–110, service no. 25. The opening mentions Solano departing Cabiguán. Three parts close with Luque’s signature, with 198 three-digit groups noted by the telegraph clerk. The second scan run reproduces the same stamped forms. The archive dates the dossier to 1896. The original incoming or outgoing wire date is taken from the form.",
+   "cls": "B",
+   "status": "The running account reproduces the substance and sequence of the original three forms, including Solano’s route, Gómez and Banderas at Juanito, the crossings, the troop movements, and Luque’s assessment of his informants. Exact code values remain unverified.",
+   "why": "The digitized wire preserves secret traffic sent to the Spanish authorities in Havana during Cuba’s War of Independence.",
+   "importance": 3,
+   "solvability": 3,
+   "difficulty": 3,
+   "score_note": "Legible groups and Spanish framing text.",
+   "verify": "Open PARES gallery images 56–57, 127–128, stamped forms 108–110, service no. 25. Preserve leading zeroes and compare other traffic using the same key label.",
+   "source": "Archivo Histórico de la Nobleza, Archivo de los Condes de Toreno, TORENO,C.7,D.1. PARES, Spanish Ministry of Culture.",
+   "links": [
+    {
+     "label": "Online source gallery, images 56–57, 127–128",
+     "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/4036120"
+    },
+    {
+     "label": "Related archive series for telegraph keys",
+     "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/6051253"
+    },
+    {
+     "label": "Weyler, Mi mando en Cuba, vol. III, p. 494",
+     "href": "https://digitalcollections.library.miami.edu/digital/collection/cubanlaw/id/121512"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "read",
+    "seen": {
+     "kind": "scan",
+     "where": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/4036120",
+     "extent": "PARES gallery images 56–57, 127–128, stamped forms 108–110, service no. 25.",
+     "cipher": "three-digit cipher, key label written beside Clave. A distinct cipher run starts 463 512 666 819 702 122."
+    },
+    "prior_art": {
+     "decode": "No exact indexed record located.",
+     "tomokiyo": "No exact published solution located.",
+     "lasry": "No exact published solution located.",
+     "edition": "The running account reproduces the substance and sequence of the original three forms, including Solano’s route, Gómez and Banderas at Juanito, the crossings, the troop movements, and Luque’s assessment of his informants. Exact code values remain unverified. https://digitalcollections.library.miami.edu/digital/collection/cubanlaw/id/121512",
+     "literature": "The catalogued military transcriptions of Santiago cipher telegrams date from 1898."
+    },
+    "key_check": "three-digit cipher, key label written beside Clave. No fit with a surviving key was established.",
+    "duplicates": "The form and station docket identify this wire. Numbered continuations across forms 108–110 are treated together. Exact scanned forms were checked against the earlier batches and the working catalogue.",
+    "searches": [
+     {
+      "query": "\"TORENO,C.7,D.1\" \"Sancti Spíritus\" \"General Luque\" 16 enero 1897 telegrama cifrado",
+      "result": "Exact cipher original documented in the Toreno gallery. Targeted catalogue and publication searches surfaced no matching reading."
+     },
+     {
+      "query": "Compare the original with Weyler, Mi mando en Cuba, vol. III, p. 494.",
+      "result": "The running account reproduces the substance and sequence of the original three forms, including Solano’s route, Gómez and Banderas at Juanito, the crossings, the troop movements, and Luque’s assessment of his informants. Exact code values remain unverified."
+     }
+    ],
+    "closed": "The running account reproduces the substance and sequence of the original three forms, including Solano’s route, Gómez and Banderas at Juanito, the crossings, the troop movements, and Luque’s assessment of his informants. Exact code values remain unverified. https://digitalcollections.library.miami.edu/digital/collection/cubanlaw/id/121512"
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "ahnob"
+  },
+  {
+   "id": 5418,
+   "counted": false,
+   "year": 1897,
+   "date": "1897-01-27",
+   "title": "General Linares cipher telegram no. 64 from Santiago de Cuba, 27 January 1897",
+   "correspondents": "General Linares → Spanish commander-in-chief at Havana",
+   "place": "Santiago de Cuba, Cuba, to Havana, Cuba",
+   "language": "Spanish with numerical cipher",
+   "region": "Americas",
+   "period": "1801-1900",
+   "shelfmark": "AHNOB TORENO,C.7,D.2, PARES 4036122, forms 177–178, service no. 64",
+   "folio_note": "PARES gallery image 111, stamped forms 177–178, service no. 64. The coded section follows the report from Dos Caminos on a party near the railway between Cristo and San Luis. The signed continuation concludes the same wire.",
+   "cls": "B",
+   "status": "The edition gives the clause missing from the only 32-group cipher block. The available force was split into two groups of around twenty each, between the stated plan to take cattle and the clear result of pursuit.",
+   "why": "The digitized wire preserves secret traffic sent to the Spanish authorities in Havana during Cuba’s War of Independence.",
+   "importance": 3,
+   "solvability": 3,
+   "difficulty": 3,
+   "score_note": "Legible groups and Spanish framing text.",
+   "verify": "Open PARES gallery image 111, stamped forms 177–178, service no. 64. Preserve leading zeroes and compare other traffic using the same key label.",
+   "source": "Archivo Histórico de la Nobleza, Archivo de los Condes de Toreno, TORENO,C.7,D.2. PARES, Spanish Ministry of Culture.",
+   "links": [
+    {
+     "label": "Online source gallery, image 111",
+     "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/4036122"
+    },
+    {
+     "label": "Related archive series for telegraph keys",
+     "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/6051253"
+    },
+    {
+     "label": "Weyler, Mi mando en Cuba, vol. III, p. 513",
+     "href": "https://digitalcollections.library.miami.edu/digital/collection/cubanlaw/id/121531"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "read",
+    "seen": {
+     "kind": "scan",
+     "where": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/4036122",
+     "extent": "PARES gallery image 111, stamped forms 177–178, service no. 64.",
+     "cipher": "Clave E. A distinct cipher run starts 644 018 823 414 721 529."
+    },
+    "prior_art": {
+     "decode": "No exact indexed record located.",
+     "tomokiyo": "No exact published solution located.",
+     "lasry": "No exact published solution located.",
+     "edition": "The edition gives the clause missing from the only 32-group cipher block. The available force was split into two groups of around twenty each, between the stated plan to take cattle and the clear result of pursuit. https://digitalcollections.library.miami.edu/digital/collection/cubanlaw/id/121531",
+     "literature": "The catalogued military transcriptions of Santiago cipher telegrams date from 1898."
+    },
+    "key_check": "Clave E. No fit with a surviving key was established.",
+    "duplicates": "The form and station docket identify this wire. Numbered continuations across forms 177–178 are treated together. Exact scanned forms were checked against the earlier batches and the working catalogue.",
+    "searches": [
+     {
+      "query": "\"TORENO,C.7,D.2\" \"Santiago de Cuba\" \"General Linares\" 27 enero 1897 telegrama cifrado",
+      "result": "Exact cipher original documented in the Toreno gallery. Targeted catalogue and publication searches surfaced no matching reading."
+     },
+     {
+      "query": "Compare the original with Weyler, Mi mando en Cuba, vol. III, p. 513.",
+      "result": "The edition gives the clause missing from the only 32-group cipher block. The available force was split into two groups of around twenty each, between the stated plan to take cattle and the clear result of pursuit."
+     }
+    ],
+    "closed": "The edition gives the clause missing from the only 32-group cipher block. The available force was split into two groups of around twenty each, between the stated plan to take cattle and the clear result of pursuit. https://digitalcollections.library.miami.edu/digital/collection/cubanlaw/id/121531"
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "ahnob"
+  },
+  {
    "id": 5446,
    "counted": false,
    "year": 1635,
@@ -71262,6 +71657,406 @@
    "ark": "",
    "scored": "vetted",
    "repository": "bnf"
+  },
+  {
+   "id": 6119,
+   "counted": true,
+   "source": "OeNB Alma SRU sweep (79 + 32 terms) and Primo wildcard pass, 8 Dec 2026 (research/sweep_2026-12-08_oenb_sru)",
+   "score_note": "Scored from the scan (OeNB viewer 131F8C5C, 63 images; 7 viewed), 8 Dec 2026",
+   "seen": "scan",
+   "needs_archive_scan": "no",
+   "prior_art": "open as far as checked (8 Dec 2026): known.py on shelfmark and names: no hit; GL.htm and Tomokiyo index (fetched 8 Dec 2026): no OeNB holdings; web search: nothing",
+   "region": "Italy",
+   "year": 1600,
+   "date": "16th/17th c.",
+   "language": "Italian; Latin",
+   "period": "unknown",
+   "title": "Booklet of lettered 7- and 9-column grids with key rows, numbered reading orders and Latin/Italian mottoes: cipher exercises or a divination game (OeNB Fragm. 1087)",
+   "correspondents": "unknown",
+   "place": "unknown (Italy)",
+   "shelfmark": "OeNB, Sammlung von Handschriften und alten Drucken, Fragm. 1087",
+   "folio_note": "Paper, 2 quires, 150 x 110 mm, paginated to at least 106. Each page has two grids: a capitalised key row (e.g. NIDARVEOE, EDLTVBN, NADLTVGRI), 7-9 rows of single letters and signs (oh, ax, 6, ꝺ), column numbers 1-9 above and a different order below, a margin motto (e.g. 'Fessum habe, adimo', 'Parce nobis uale homo') and an Italian/Latin sentence under the grid. Record: 'Tabellen mit Buchstaben und Zahlen (Geheimschriften?). - Kurze italienische Eintragungen'.",
+   "cls": "C",
+   "status": "Digitised. Not established as cipher: the grids may be a sortes/word game whose answers are the mottoes. Not promoted.",
+   "why": "If the grids are transposition exercises, the mottoes are their plaintexts and the booklet documents a transposition method; if not, it is a game.",
+   "importance": 2,
+   "solvability": 3,
+   "difficulty": 3,
+   "verify": "Test whether each grid, read in the numbered column order, gives its motto or the sentence beneath.",
+   "links": [
+    {
+     "href": "https://viewer.onb.ac.at/131F8C5C",
+     "label": "OeNB viewer (131F8C5C)"
+    }
+   ],
+   "ark": "",
+   "scored": "sweep"
+  },
+  {
+   "id": 6120,
+   "counted": true,
+   "source": "OeNB Alma SRU sweep (79 + 32 terms) and Primo wildcard pass, 8 Dec 2026 (research/sweep_2026-12-08_oenb_sru)",
+   "score_note": "Scored from the OeNB catalogue record (Tabulae codicum entry), 8 Dec 2026; not digitised",
+   "seen": "catalogue",
+   "needs_archive_scan": "yes",
+   "prior_art": "open as far as checked (8 Dec 2026): known.py on shelfmark and names: no hit; GL.htm and Tomokiyo index (fetched 8 Dec 2026): no OeNB holdings; web search: nothing",
+   "region": "Italy",
+   "year": 1650,
+   "date": "17th c.",
+   "language": "Italian",
+   "period": "unknown",
+   "title": "'Ars cryptographica novissima', an Italian cipher method tract ('Primo modo per imparar questa nuova inventione ... con la zifra giunta') (OeNB Cod. 10172)",
+   "correspondents": "anonymous",
+   "place": "unknown",
+   "shelfmark": "OeNB, Sammlung von Handschriften und alten Drucken, Cod. 10172 (olim Rec. 669)",
+   "folio_note": "Paper, 19 leaves, quarto; Tabulae codicum 'Philologia: Graphica'. A treatise; whether it carries a worked ciphertext without its solution is not known.",
+   "cls": "C",
+   "status": "Not online. A cryptography treatise, not a letter: a lead only for a worked example or a key.",
+   "why": "An unpublished 17th-c. Italian cipher manual; may hold a key system used in Italian correspondence.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 2,
+   "verify": "Order a reproduction; record the system; check for worked examples.",
+   "links": [
+    {
+     "href": "https://bilder.manuscripta-mediaevalia.de/hs/katalogseiten/HSK0751f_b0151_jpg.htm",
+     "label": "Tabulae codicum VI p. 151"
+    }
+   ],
+   "ark": "",
+   "access": "archive",
+   "scored": "sweep"
+  },
+  {
+   "id": 6121,
+   "counted": true,
+   "source": "OeNB Alma SRU sweep (79 + 32 terms) and Primo wildcard pass, 8 Dec 2026 (research/sweep_2026-12-08_oenb_sru)",
+   "score_note": "Scored from the OeNB catalogue record (Alma SRU), 8 Dec 2026; not digitised",
+   "seen": "catalogue",
+   "needs_archive_scan": "yes",
+   "prior_art": "open as far as checked (8 Dec 2026): known.py on shelfmark and names: no hit; GL.htm and Tomokiyo index (fetched 8 Dec 2026): no OeNB holdings; web search: nothing",
+   "region": "Central Europe",
+   "year": 1930,
+   "date": "before 1935",
+   "language": "German (presumed)",
+   "period": "1901-1950",
+   "title": "Manon Gropius, notebook 'Fremdsprachen' with notes on languages and secret scripts (OeNB Cod. Ser. n. 56322)",
+   "correspondents": "Manon Gropius (1916-1935)",
+   "place": "Vienna (presumed)",
+   "shelfmark": "OeNB, Sammlung von Handschriften und alten Drucken, Cod. Ser. n. 56322",
+   "folio_note": "Notebook with autograph entries and loose sheets, 30 leaves; 'Notizen zu verschiedenen Sprachen; Geheimschriften; einige Notizen auch zu einem Theaterstueck.' (Rietenauer collection).",
+   "cls": "C",
+   "status": "Not online. Probably a young person's secret alphabets; whether any text is written in them is not known.",
+   "why": "Weak: could hold short ciphered notes by Alma Mahler's daughter.",
+   "importance": 1,
+   "solvability": 4,
+   "difficulty": 1,
+   "verify": "Order a reproduction of the secret-script pages.",
+   "links": [
+    {
+     "href": "https://search.onb.ac.at/primo-explore/search?query=any,contains,Geheimschr*&tab=onb_hanna&search_scope=ONB_hanna&vid=ONB&lang=de_DE",
+     "label": "OeNB Primo, Geheimschr* (HAN scope)"
+    }
+   ],
+   "ark": "",
+   "access": "archive",
+   "scored": "sweep"
+  },
+  {
+   "id": 6150,
+   "counted": false,
+   "year": 1899,
+   "date": "1899-10-24",
+   "title": "Le Figaro personal advertisement (DM), 1899-10-24",
+   "shelfmark": "Le Figaro (Paris), Correspondances personnelles, 1899-10-24, unique DM notice, facsimile 18991024-DM",
+   "correspondents": "Unidentified correspondent using DM",
+   "place": "Paris, France",
+   "language": "French framing and coded groups",
+   "region": "France",
+   "period": "1801-1900",
+   "source": "Bibliothèque nationale de France, Gallica newspaper scan as cropped and indexed by Didier Müller",
+   "folio_note": "The alphabetic cipher groups Rllyd and cridn precede several clear abbreviations.",
+   "cls": "C",
+   "status": "Publisher reads the endearments in the exact notice. The opening remains uncertain.",
+   "why": "Distinct dated notice in the DM sequence.",
+   "importance": 2,
+   "solvability": 3,
+   "difficulty": 4,
+   "score_note": "Compare repeated headings and digit groups across different issues.",
+   "verify": "Compare the full issue on Gallica and other dated notices in this series.",
+   "links": [
+    {
+     "label": "Exact original newspaper facsimile crop",
+     "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/1899/18991024-DM.jpg"
+    },
+    {
+     "label": "Müller’s searchable notice index",
+     "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php"
+    },
+    {
+     "label": "BnF Gallica newspaper run",
+     "href": "https://gallica.bnf.fr/ark:/12148/cb34355551z/date"
+    },
+    {
+     "label": "HistoCrypt discussion",
+     "href": "https://www.apprendre-en-ligne.net/auteur/articles/HistoCrypt_2024.pdf#page=6"
+    },
+    {
+     "label": "Publisher’s combined display of decipherments",
+     "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php"
+    }
+   ],
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "partly_read",
+    "seen": {
+     "kind": "scan",
+     "where": "https://www.apprendre-en-ligne.net/crypto/Figaro/1899/18991024-DM.jpg",
+     "extent": "The complete individual notice is visible between its printed rules.",
+     "cipher": "The alphabetic cipher groups Rllyd and cridn precede several clear abbreviations."
+    },
+    "prior_art": {
+     "decode": "No existing catalogue match on date, heading or image filename.",
+     "tomokiyo": "No exact reading in the date and series searches.",
+     "lasry": "No exact reading in the date and series searches.",
+     "edition": "Publisher reads the endearments in the exact notice. The opening remains uncertain. See the exact notice in Didier Müller’s combined decipherment display.",
+     "literature": "Checked the published HistoCrypt treatment and live unresolved index for exact date and heading."
+    },
+    "key_check": "No published series key located.",
+    "duplicates": "Distinct dated source with unique crop filename; no exact existing catalogue match.",
+    "searches": [
+     {
+      "query": "Le Figaro 1899-10-24 DM cipher Didier Müller",
+      "result": "The live Müller index returned this exact notice under Non décryptées for 1899. No matching continuous reading or usable key was found for DM."
+     },
+     {
+      "query": "Didier Müller, both result statuses with decipherments shown, exact original crop 1899/18991024-DM.jpg",
+      "result": "Publisher reads the endearments in the exact notice. The opening remains uncertain."
+     }
+    ],
+    "closed": "Publisher reads the endearments in the exact notice. The opening remains uncertain."
+   },
+   "access": "image",
+   "seen": "image",
+   "needs_archive_scan": "no",
+   "ark": "",
+   "scored": "vetted",
+   "repository": "bnf"
+  },
+  {
+   "id": 6193,
+   "counted": false,
+   "year": 1921,
+   "date": "9 April 1921",
+   "title": "Sevastopol radiogram containing intelligence report no. 77 dated 9 April 1921, with mixed number groups",
+   "correspondents": "Black Sea intelligence department at Sevastopol to the recipient named Czernobrowemu in the intercept",
+   "place": "Sevastopol",
+   "language": "Russian",
+   "region": "Poland-Lithuania",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW), Division II NDWP, I.301.8.657, part 4: PDF pp. 64–65 (9 April 1921)",
+   "source": "Polish Military Historical Bureau, Central Military Archive",
+   "folio_note": "Part 4, PDF pp. 64–65, pencil labels 481–482. Clear text identifies summary no. 77 dated 9 April 1921, sent as radiogram no. 218 on 10 April and relayed to the Polish Cipher Section on 11 April.",
+   "cls": "C",
+   "importance": 3,
+   "solvability": 2,
+   "difficulty": 4,
+   "access": "image",
+   "needs_archive_scan": "no",
+   "seen": "image",
+   "status": "CAW I.301.8.657 part 3, PDF pp. 55–56, preserves the contemporary Polish translation. The exact date, sender and recipient (Ivanov at Ochakov to Chernobrovyi at Sevastopol) and report no. 77 agree with the paired ciphertext on pp. 57–58 and the part 4 witness.",
+   "why": "Multiple unglossed four-digit groups are set between clear transliterated Russian words. The first block starts 5482 4689 5943 6952 9982 5477 5477 8103 0915 2020. The reverse page contains the final typed line. No running decipherment identified in this witness.",
+   "verify": "Compare message number, routing, date, and first groups against the Polish Cipher Section's translation files and surviving code books before claiming a first reading.",
+   "links": [
+    {
+     "label": "Archived WBH original scan, part 4 p. 64",
+     "href": "https://web.archive.org/web/20200703145000id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_4.pdf#page=64"
+    },
+    {
+     "label": "Archived WBH original scan, part 4 p. 65",
+     "href": "https://web.archive.org/web/20200703145000id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_4.pdf#page=65"
+    },
+    {
+     "label": "Grajek, Documents of Polish-Soviet War Codebreaking, §4.3",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114#page=3"
+    },
+    {
+     "label": "Contemporary Polish translation, part 3 pp. 55–56",
+     "href": "https://web.archive.org/web/20200703134804id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_3.pdf#page=55"
+    }
+   ],
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "read",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200703145000id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_4.pdf#page=64",
+     "extent": "Part 4, PDF pp. 64–65, pencil labels 481–482. Clear text identifies summary no. 77 dated 9 April 1921, sent as radiogram no. 218 on 10 April and relayed to the Polish Cipher Section on 11 April.",
+     "cipher": "Multiple unglossed four-digit groups are set between clear transliterated Russian words. The first block starts 5482 4689 5943 6952 9982 5477 5477 8103 0915 2020. The reverse page contains the final typed line. No running decipherment identified in this witness."
+    },
+    "prior_art": {
+     "edition": "CAW I.301.8.657 part 3, PDF pp. 55–56, preserves the contemporary Polish translation. The exact date, sender and recipient (Ivanov at Ochakov to Chernobrovyi at Sevastopol) and report no. 77 agree with the paired ciphertext on pp. 57–58 and the part 4 witness.",
+     "literature": "Checked Polish, Russian-transliteration and English anchor combinations; published examples identified by UNESCO were other pages.",
+     "decode": "No indexed match surfaced for the CAW unit, exact radiogram number, date, or opening groups.",
+     "tomokiyo": "No exact indexed match in targeted searches by date, location and message number.",
+     "lasry": "No exact indexed match in targeted searches by date, location and message number."
+    },
+    "key_check": "The scan has no attached key or complete plaintext. Known Polish archive Bolshevik cipher books and independent translation volumes remain to be cross-checked by exact dateline, number and sender.",
+    "duplicates": "Examined surrounding witnesses in the same 73-page part and grouped verbatim repetitions. Distinct on date, header and ciphertext opening.",
+    "searches": [
+     {
+      "query": "9 kwietnia 1921 Sewastopol Czernobrow radiowywiad report 77 5482 4689 5943",
+      "result": "No exact edition, catalogue duplicate or reading surfaced in initial public searches. Other archive folders remain to be checked."
+     }
+    ],
+    "closed": "CAW I.301.8.657 part 3, PDF pp. 55–56, preserves the contemporary Polish translation. The exact date, sender and recipient (Ivanov at Ochakov to Chernobrovyi at Sevastopol) and report no. 77 agree with the paired ciphertext on pp. 57–58 and the part 4 witness. https://web.archive.org/web/20200703134804id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_3.pdf#page=55"
+   },
+   "score_note": "Readable numeric groups. A complete reading of this exact message did not surface. Contemporary working annotations on a witness may help where present.",
+   "ark": "",
+   "scored": "vetted",
+   "repository": "unidentified"
+  },
+  {
+   "id": 6195,
+   "counted": false,
+   "year": 1922,
+   "date": "21 February 1922",
+   "title": "Równe intercept of 21 February 1922, 96 groups, forwarded as Gonio K2 report 125/P",
+   "correspondents": "Unidentified Soviet radio station, intercepted by Polish Gonio K2 (Równe) and forwarded to the Polish General Staff",
+   "place": "Równe (Rivne)",
+   "language": "Russian (expected)",
+   "region": "Poland-Lithuania",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW), Division II NDWP, I.301.8.657, part 1: pencil leaf 24. The ingress records 21 February 1922 at 19:19 and the footer gives Równe on 22 February and L.dz. 125/P. (21 February 1922)",
+   "source": "Polish Military Historical Bureau, Central Military Archive",
+   "folio_note": "Part 1 PDF p. 25, pencil leaf 24. The ingress records 21 February 1922 at 19:19 and the footer gives Równe on 22 February and L.dz. 125/P.",
+   "cls": "C",
+   "importance": 3,
+   "solvability": 2,
+   "difficulty": 4,
+   "access": "image",
+   "needs_archive_scan": "no",
+   "seen": "image",
+   "status": "The same 21 February 1922 radiogram is in the Lwów station copy in .657 part 2, PDF p. 31, marked Lwówdok 1165 22/2. It matches the opening 0888 1882 3889 7350 and the mixed text near 524078 670284 464306. Period interlinear reading is visible on the Lwów copy.",
+   "why": "An unglossed radiogram recorded in light purple handwriting has sections of four- and six-digit groups. A middle section begins 524078 and includes 464306 097084 511060. The header records 96 groups. No parallel reading was identified in the same part. Several other sheets carry the same code family's period readings.",
+   "verify": "Check surviving Polish translation and codebook volumes by date, report number and group sequences before claiming a first reading.",
+   "links": [
+    {
+     "label": "Archived WBH original scan, part 1 PDF page 25",
+     "href": "https://web.archive.org/web/20200703150458id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_1.pdf#page=25"
+    },
+    {
+     "label": "Grajek, Documents of Polish-Soviet War Codebreaking, §4.3",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114#page=3"
+    },
+    {
+     "label": "Duplicate with period interlinear wording, part 2 p. 31",
+     "href": "https://web.archive.org/web/20200705120104id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_2.pdf#page=31"
+    }
+   ],
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "partly_read",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200703150458id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_1.pdf#page=25",
+     "extent": "Part 1 PDF p. 25, pencil leaf 24. The ingress records 21 February 1922 at 19:19 and the footer gives Równe on 22 February and L.dz. 125/P.",
+     "cipher": "An unglossed radiogram recorded in light purple handwriting has sections of four- and six-digit groups. A middle section begins 524078 and includes 464306 097084 511060. The header records 96 groups. No parallel reading was identified in the same part. Several other sheets carry the same code family's period readings."
+    },
+    "prior_art": {
+     "edition": "The same 21 February 1922 radiogram is in the Lwów station copy in .657 part 2, PDF p. 31, marked Lwówdok 1165 22/2. It matches the opening 0888 1882 3889 7350 and the mixed text near 524078 670284 464306. Period interlinear reading is visible on the Lwów copy.",
+     "literature": "The codebooks and translation volumes in the same fonds are distinct and have not been fully cross-searched.",
+     "decode": "No indexed match surfaced for the CAW unit, exact radiogram number, date, or opening groups.",
+     "tomokiyo": "No exact indexed match in targeted searches by date, location and message number.",
+     "lasry": "No exact indexed match in targeted searches by date, location and message number."
+    },
+    "key_check": "No key or connected plaintext is attached to this intercept. Period readings on some neighbors could support reconstruction. No exact applicable key project entry or published reading identified in the searches.",
+    "duplicates": "Visually screened all 140 pages in this part, including obvious repeats on different forms. No second witness identified for this relay in the same part.",
+    "searches": [
+     {
+      "query": "21 lutego 1922 Równe radiowywiad Gonio K2 125/P 524078 cipher",
+      "result": "No exact publication, catalogue duplicate or documented plaintext found in initial public searches."
+     }
+    ],
+    "closed": "The same 21 February 1922 radiogram is in the Lwów station copy in .657 part 2, PDF p. 31, marked Lwówdok 1165 22/2. It matches the opening 0888 1882 3889 7350 and the mixed text near 524078 670284 464306. Period interlinear reading is visible on the Lwów copy. https://web.archive.org/web/20200705120104id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_2.pdf#page=31"
+   },
+   "score_note": "Readable numeric groups. A complete reading of this exact message did not surface. Contemporary working annotations on a witness may help where present.",
+   "ark": "",
+   "scored": "vetted",
+   "repository": "unidentified"
+  },
+  {
+   "id": 6409,
+   "counted": false,
+   "year": 1920,
+   "date": "1920-10-04",
+   "title": "Polish military cipher telegram 1682/20/1 to Paris, 4 October 1920",
+   "correspondents": "Polish General Staff → Polish military mission in Paris",
+   "place": "Warsaw → Paris",
+   "language": "Polish with five-digit cipher",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 3, Sz. No. 45467/II",
+   "folio_note": "Official WBH scan, PDF page 71. Dispatch 1682/20/1, Cipher Bureau register 45467/II. The body passes through the military ministry administrative number and the General Staff's independently numbered transmission form. Address is 15 Avenue d’Iéna.",
+   "cls": "B",
+   "status": "Held for comparison with a published same-day Warsaw–Paris telegram.",
+   "why": "The outgoing cipher sheet preserves an independently docketed Polish military dispatch and its numerical payload.",
+   "importance": 3,
+   "solvability": 2,
+   "difficulty": 4,
+   "score_note": "Identifiable sender or route and dated docket with typewritten numerical groups. No tested period key.",
+   "verify": "Open part 3 page 71, match the original route and both registration numbers, and preserve the leading zeroes in the five-digit groups beginning 48299 03249 11859 82344.",
+   "source": "Central Military Archive, Military Historical Bureau, Warsaw. Naczelne Dowództwo Wojska Polskiego, Oddział II, 1919–1921.",
+   "links": [
+    {
+     "label": "Official WBH scan preserved by Internet Archive, PDF page 71",
+     "href": "https://web.archive.org/web/20200703132419id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_3.pdf#page=71"
+    },
+    {
+     "label": "Contemporary correspondence inventory or publication checked",
+     "href": "https://www.pism.pl/konferencje/premiera-32-tomu-polskich-dokumentow-dyplomatycznych"
+    },
+    {
+     "label": "Published same-day Warsaw–Paris wording to compare",
+     "href": "https://kulturaparyska.com/pl/publication/download/14837#page=62"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200703132419id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_3.pdf#page=71",
+     "extent": "WBH part 3, PDF page 71. Dispatch 1682/20/1, Cipher Bureau docket 45467/II.",
+     "cipher": "Five-digit cipher beginning 48299 03249 11859 82344."
+    },
+    "prior_art": {
+     "decode": "No exact indexed matching witness or reading located.",
+     "tomokiyo": "No matching published reading located.",
+     "lasry": "No matching published reading located.",
+     "edition": "Targeted published-source searches used the dispatch number, Cipher Bureau number, route and date. The PISM register lists its July–December 1920 diplomatic edition as in preparation. No exact plaintext surfaced. A published 4 October Warsaw–Paris telegram to Captain Morstin provides a plausible parallel and requires a comparison before promotion.",
+     "literature": "Published studies and editions of the Polish–Soviet War provide historical context. Exact searches for this outgoing Polish staff dispatch did not locate a matching plaintext."
+    },
+    "key_check": "No applicable key was found. The neighbouring country headings or analytical covers do not supply a key mapping for the numerical cipher on this outgoing form.",
+    "duplicates": "Checked the current working catalogue for this shelfmark and exact Cipher Bureau docket 45467/II. Counted one message per independently numbered payload.",
+    "searches": [
+     {
+      "query": "\"45467/II\" \"1682/20/1\" depesza szyfrowa \"Paris\" październik 1920",
+      "result": "Exact original identified in WBH scan. No exact published reading surfaced."
+     }
+    ],
+    "hold": "Same-date delivery route in a printed edition. Exact identity unresolved."
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "unidentified"
   }
  ]
 }

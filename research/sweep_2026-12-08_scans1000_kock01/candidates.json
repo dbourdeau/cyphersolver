@@ -1,0 +1,70 @@
+[
+  {
+    "year": 1655,
+    "date": "1655-09-22",
+    "title": "Johan Kock to Charles X Gustav from Danzig, 22 September 1655, with numerical cipher",
+    "correspondents": "Johan Kock → Charles X Gustav of Sweden",
+    "place": "Danzig (Gdańsk)",
+    "language": "Swedish",
+    "region": "Scandinavia",
+    "period": "1651-1700",
+    "shelfmark": "Riksarkivet, Diplomatica Polonica, Kommissarien Johan Kock, Brev till Kungl. Maj:t, SE/RA/2115/II/3/249, R0003208, 22 September 1655, viewer frames 296r–298r",
+    "source": "Riksarkivet, Sweden",
+    "folio_note": "Frame 296 right through 298 right, from the royal salutation to the Danzig dateline and Kock’s signature. Frame 299 left is the verso and shows the cipher in reverse bleed-through.",
+    "cls": "B",
+    "importance": 3,
+    "solvability": 3,
+    "difficulty": 3,
+    "access": "image",
+    "needs_archive_scan": "no",
+    "seen": "scan",
+    "status": "Open numerical cipher in a signed Swedish diplomatic dispatch.",
+    "why": "Long unglossed mixed Swedish and one- to three-digit dotted numerical runs span the lower portion of 297 left, upper 297 right, several lines of 298 left and three lines before the close on 298 right. Frame 297 left includes 173·440·16·31·70·10; frame 298 right includes 102·31·32·47·73·6·2·18·71·10·9·106. A small numerical correction on 298 right supplies a figure, with the substantive cipher passages otherwise bare. The clear text discusses Danzig’s magistrates and contacts at Elbing.",
+    "score_note": "A different dispatch in the same volume preserves period readings that can support a partial reconstruction.",
+    "verify": "Compare the interlinear readings in neighboring signed letters and test a reconstructed nomenclator against independent passages. Check for an exact deciphered witness.",
+    "links": [
+      {
+        "label": "Riksarkivet scan, frame 296",
+        "href": "https://lbiiif.riksarkivet.se/arkis!R0003208_00296/full/max/0/default.jpg"
+      },
+      {
+        "label": "Riksarkivet scan, frame 297",
+        "href": "https://lbiiif.riksarkivet.se/arkis!R0003208_00297/full/max/0/default.jpg"
+      },
+      {
+        "label": "Riksarkivet scan, frame 298",
+        "href": "https://lbiiif.riksarkivet.se/arkis!R0003208_00298/full/max/0/default.jpg"
+      },
+      {
+        "label": "Riksarkivet volume manifest",
+        "href": "https://lbiiif.riksarkivet.se/arkis!R0003208/manifest"
+      }
+    ],
+    "vetting": {
+      "date": "2026-12-08",
+      "by": "dbourdeau with Codex",
+      "verdict": "open",
+      "seen": {
+        "kind": "scan",
+        "where": "https://lbiiif.riksarkivet.se/arkis!R0003208_00297/full/max/0/default.jpg",
+        "extent": "Frame 296 right through 298 right, from the royal salutation to the Danzig dateline and Kock’s signature. Frame 299 left is the verso and shows the cipher in reverse bleed-through.",
+        "cipher": "Long unglossed mixed Swedish and one- to three-digit dotted numerical runs span the lower portion of 297 left, upper 297 right, several lines of 298 left and three lines before the close on 298 right. Frame 297 left includes 173·440·16·31·70·10; frame 298 right includes 102·31·32·47·73·6·2·18·71·10·9·106. A small numerical correction on 298 right supplies a figure, with the substantive cipher passages otherwise bare. The clear text discusses Danzig’s magistrates and contacts at Elbing."
+      },
+      "prior_art": {
+        "decode": "The archive reference, correspondent and date did not identify a published decrypt or applicable key. DECODE's login-only corpus remains unverified.",
+        "tomokiyo": "Exact date and correspondent searches did not surface a Cryptiana reading.",
+        "lasry": "Exact date and correspondent searches did not surface a Lasry reading.",
+        "edition": "The available campaign study cites other Kock reports in this volume. Searches in the study and for this dispatch did not locate a printed transcript of its cipher.",
+        "literature": "Riksarkivet's archival guide identifies Kock's separately bound 1654–56 original dispatch volume."
+      },
+      "key_check": "The known 1655 Brandenburg–Waldeck letter key uses base values 1–23 and 33, distinct from the Kock groups that run into the hundreds. The published Cantersten 1648 key has letter values 1–115. Interlinear glosses in other Kock dispatches (notably frames 299–301) provide same-family reconstruction material, but no complete matching key or prior exact reading surfaced.",
+      "duplicates": "The signed close and matching catchwords distinguish this dispatch from the preceding report and the separate letter that starts on the opposite side of the next opening. No matching clear copy was seen in the adjacent frames.",
+      "searches": [
+        {
+          "query": "Johan or Johann Kock, Danzig, Charles X Gustav, 22 September 1655, SE/RA/2115/II/3/249, R0003208, chiffer",
+          "result": "No catalogue/lead duplicate or exact edition, decipherment or separately catalogued clear witness found."
+        }
+      ]
+    }
+  }
+]

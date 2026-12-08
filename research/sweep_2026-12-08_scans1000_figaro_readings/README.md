@@ -14,5 +14,6 @@ Müller’s notice index can display a decipherment when both result statuses an
 | 5957 | [1890/18900130-F21.jpg](https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18900130-F21.jpg) | Publisher reads the surrounding text and proposes possible expansions for the uncertain middle word. |
 | 5959 | [1890/18900709-Po.jpg](https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18900709-Po.jpg) | Publisher reads the travel and meeting message, with a few doubtful terms. |
 | 6092 | [1893/18931116.jpg](https://www.apprendre-en-ligne.net/crypto/Figaro/1893/18931116.jpg) | Publisher offers a tentative reconstruction of part of the passage and retains numerical gaps. Hold pending separation of the proposed reading and exact unresolved groups. |
+| 6150 | [1899/18991024-DM.jpg](https://www.apprendre-en-ligne.net/crypto/Figaro/1899/18991024-DM.jpg) | Publisher reads the endearments in the exact notice. The opening remains uncertain. |
 
 [Publisher’s notice index](https://www.apprendre-en-ligne.net/crypto/Figaro/index.php)
