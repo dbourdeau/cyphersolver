@@ -156,13 +156,19 @@
    "kind": "literature search",
    "what": "Zotenberg 1866 (OCR of the archive.org copy) and the BnF notices read after the reading: Zotenberg already gives both incipits in clear and the languages; the BnF notices repeat him. The readings agree with his incipits (882 l. 1-6; 881 l. 1-3).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "Maintainer review of PR #1463: decryption files re-derived from transcription and key.tsv (identical apart from the unvalued signs); word marks recounted (882 p. 1 62 of 74 unmarked = 84 %, 881 p. 33 20 of 26 = 77 %, both under the 95 % bar); noted that the key is fitted on 882 p. 1 and not validated on held-out text, and that two readings use Zotenberg's incipit. Status set to in progress: the open pieces are untranscribed pages, not blocked from outside.",
+   "result": "partial"
   }
  ],
  "outcome": {
   "class": "read in part",
   "key": "partial",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "Values found here from the sign shapes (Hebrew letters keeping their sound) and a crib ('de la pierre des sages'), before Zotenberg's 1866 incipits were seen; those incipits, quoted from OCR, agree with the reading of the first lines of both texts. Zotenberg read the script but published no sign table.",
+  "method_basis": "Values found here from the sign shapes (Hebrew letters keeping their sound) and a crib ('de la pierre des sages'), before Zotenberg's 1866 incipits were seen; those incipits, quoted from OCR, agree with the reading of the first lines of both texts. Zotenberg read the script but published no sign table. Two readings lean on the incipit: the value d of the sign in 'Iersando' (882 l. 1) and M read as t in 'sito' (881 l. 2). The key was fitted on 882 p. 1 and scored on the same page; the only text not used for the fit is 881 p. 33 l. 1-5. No pre-registered held-out test.",
   "first_break": false,
   "contribution": [
    "transcription",
