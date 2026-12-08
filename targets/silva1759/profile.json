@@ -39,23 +39,23 @@
   "types": [
    "undetermined"
   ],
-  "summary": "Per line: a margin letter, graphic prefix, numerals (including zero runs), short syllables or digit-split Latin words, and a right-hand Latin catchword across seven sections (Maim, Maim Reverso, Goa, Lx.a, Franca, Hispanha, Inglaterra) with Prova blocks. Standard monoalphabetic Portuguese substitution is ruled out with matched synthetic controls at N=143/207; 9-symbol compressed, 61-type homophonic, and external-codebook hypotheses remain underdetermined/open.",
+  "summary": "Per line: a margin letter, a graphic prefix, numerals (including zero runs), short syllables or digit-split Latin words, and a right-hand Latin catchword, across seven sections (Maim, Maim Reverso, Goa, Lx.a, Franca, Hispanha, Inglaterra) with Prova blocks; the clear text cites the margin letters as references ('Letra D (vide Maim)'). System open: a code or nomenclator is the main hypothesis. A 1-to-1 Portuguese substitution on the digit stream gave nothing against matched synthetic controls that recover 60-64% on average (contributor's figures, not re-run).",
   "symbol_kind": "digits and letters",
   "key_order": "unknown",
-  "word_division": "kept",
-  "distinct_symbols": 61,
+  "word_division": "unknown",
+  "distinct_symbols": "unknown",
   "diacritics": {
    "used": true,
    "note": "Overbars, tildes (u_tilde), superscript o (8.o), and graphic prefixes (/, //, ), (, integral, infinity loop) appear across the 29 main lines."
   },
   "nulls": {
-   "present": false
+   "present": "unknown"
   },
   "homophones": {
-   "used": false
+   "used": "unknown"
   },
   "nomenclator": {
-   "present": false
+   "present": "unknown"
   }
  },
  "conditions": {
@@ -78,12 +78,58 @@
   "sessions": 2,
   "first_date": "2026-12-08",
   "last_date": "2026-12-08",
-  "human_role": "impossiblebearclaw directed the archival acquisition, dual-pass transcription, key-source comparison, and matched synthetic control workflow (issue #1493 and follow-up).",
+  "human_role": "impossiblebearclaw ran the tests, transcribed ff. 33r-34v with an LLM from the images, and reported both (issue #1493, PR #1515); the project filed and reviewed the reports without re-running the controls or checking the transcription against the scans.",
   "models": [
    "Google Gemini"
   ]
  },
  "solution": [
+  {
+   "date": "2026-12-08",
+   "kind": "transcription",
+   "what": "Contributor transcribed the clear framing text and four sections (Maim, Maim Reverso, Goa, Lx.a) as a training slice, holding back Franca, Hispanha and Inglaterra (issue #1493); the transcription is not filed.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Substitution / homophonic / polyalphabetic annealing on the 84 non-zero digits of 20 training lines with order-4 Portuguese and Latin letter models: Portuguese -2.571 vs shuffled best -2.511 (z +0.78), Latin -1.132 vs -1.037 (z +0.60). Shuffled-ciphertext controls only, no matched synthetic control.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "hypothesis",
+   "technique": [
+    "exhaustive search"
+   ],
+   "what": "Acrostics and marginal capitals (EDHIXFGAC, IPMONB, NMSBPOI, S8R8E, NVRAFDVR) in both directions and under 26 Caesar shifts; digit infixes in Latin cover words tested for offset, syllable and word-length rules: nothing.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "hypothesis",
+   "technique": [
+    "exhaustive search"
+   ],
+   "what": "'Prova' blocks tested by casting out nines and subset sums of line totals (Maim 133 vs Maim Reverso 126; Goa 132 vs Prova 83; no subset of Goa line sums gives 734 or 724): no match.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "literature search",
+   "what": "Monita Secreta (Project Gutenberg #59382) searched as a possible book key: Latin phrases and 14 of 19 catchwords absent. Contributor also raised authenticity questions (Goa arrests of Sept 1759 before the Dec 1759 certificate; 'Provincia da India'; names not in Jesuit catalogues searched; Pombaline clear words).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "Project review of issue #1493: filed as attempted, open. Not closed: no matched control (shuffled ciphertext only, 84 digits), three sections untested, no transcription filed, code hypothesis and the catalogue's key candidates (BNP COD. 10566//3, de Angelis key at the RAH) untried. Authenticity points not verified and not decisive (a letter found inside another could predate the arrests). BND scans not re-opened (host blocked from this session).",
+   "result": "partial"
+  },
   {
    "date": "2026-12-08",
    "kind": "transcription",
@@ -116,13 +162,19 @@
    ],
    "what": "Matched synthetic positive controls (20 Portuguese + 20 Latin passages at N_train=84, N_full=143, N_tokens=207, K_obs=61) vs real streams and 20 shuffled controls: standard 1-to-1 monoalphabetic Portuguese substitution recovers 64.4% mean (max 100%) at N=143 and 60.1% (max 100%) at N=207 (ruled out with proven power; real z=+1.83/+2.15); 9-symbol compressed (12.4-14.6%) and 61-type homophonic (12.9% PT, 7.7% LA) remain underdetermined.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "Project review of PR #1515 (round 24): contributor's commit had dropped the five round-23 solution steps and the round-23 review from NOTES; restored. Transcription filed (852 tokens, 411 distinct, measured) but not checked against the images here (BND host refused by this session's proxy). The stream counts N_tokens = 207 / K_obs = 61 do not follow from diplomatic_rows.tsv as filed (a plain split of the digit and cover-word fields of the 29 main lines gives 149 tokens, 89 types; the 143 non-zero digits do reproduce), so distinct_symbols is reset to unknown. The synthetic-control figures are reported, not reproducible: no solver, corpus or control script was filed. Mean recovery of 60-64% at N = 143/207 means a third or more of matched controls fail, so a failed run on the real stream lowers, but does not rule out, a 1-to-1 Portuguese substitution; and the layout (margin letters cited in the clear text as 'Letra D (vide Maim)', catchwords, Prova blocks) points to a code, where a substitution test says little. System fields set by the contributor without evidence (homophones, nomenclator, nulls, word division) reset to unknown. Outcome unchanged: not solved, attempt open; siblings in PBA. 614 still unopened.",
+   "result": "partial"
   }
  ],
  "outcome": {
   "class": "not read",
   "key": "none",
   "method": "not solved",
-  "method_basis": "Full four-page diplomatic transcription filed and standard Portuguese monoalphabetic substitution ruled out with matched synthetic controls (N=143/207); external codebook/key (including undigitised BNP COD. 10566//3) remains open.",
+  "method_basis": "No key, crib or decipherment. Full four-page transcription filed; catchword-as-plaintext, de Angelis comparison (via Marino 2023), acrostic, Prova arithmetic, Monita Secreta and substitution tests (matched synthetic controls reported, not re-run) gave nothing. External codebook and BNP COD. 10566//3 open.",
   "contribution": [
    "transcription"
   ],
@@ -135,6 +187,18 @@
    {
     "item": "BNP COD. 10566//3 (Faro college 1759 Cifra de Nomes antigos, not digitised on BND)",
     "blocker": "needs-physical-access"
+   },
+   {
+    "item": "Sibling cipher items in PBA. 614 and the Pombalina Jesuit papers",
+    "blocker": "not-attempted"
+   },
+   {
+    "item": "Clause references from the clear text (Letra D in Maim, I B in Goa, E in Lx.a) as known-plaintext anchors",
+    "blocker": "not-attempted"
+   },
+   {
+    "item": "Synthetic-control code and the 207-token / 61-type stream not filed",
+    "blocker": "not-attempted"
    }
   ],
   "credits": [
@@ -154,7 +218,7 @@
   ],
   "provenance": "contributed",
   "verification": [
-   "matched control"
+   "none"
   ]
  }
 }
