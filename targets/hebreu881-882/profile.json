@@ -196,6 +196,12 @@
    "kind": "verification",
    "what": "Hébreu 1294 (third manuscript in the same hand): the unchanged table applied to two blind transcriptions. Two pre-registered tests, timestamped (RFC 3161, DigiCert): p. 7 failed by a badly designed bar, p. 9 indeterminate, one word short of the bar (0.3333 against 0.35; 95th percentile of the controls 0.1212). The unedited decoding of p. 9 is continuous Latin (titles of Postel's works). Files in h1294_validation/.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "Maintainer review of PR #1483 (round 23): RFC 3161 tokens re-read with openssl, imprints match the four stamped files (05:18:57, 05:26:27, 05:31:01, 05:40:10 GMT; chain not verified; result files unstamped). Verdicts kept: PREREG-1294 failed, PREREG-1294b indeterminate; key.tsv not validated on Hébreu 1294. Both 1294 texts re-classed 'decoded, not read' (about 40 % and 57 % of words unmarked, p. 7 only after a post-hoc change). Noted that the p. 7 reading matches the reviewer's recollection of the printed title of Postel's De originibus (Basel 1553), not collated. Status stays in progress.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -296,7 +302,7 @@
     "reading": "reading_1294_p009.md",
     "translation": "translation_1294_p009.md",
     "language": "la",
-    "state": "read in part",
+    "state": "decoded, not read",
     "read_share": 0.57,
     "summary": "End of one title and two more titles from a list of Guillaume Postel's works: a history of the 'enclosed Jews' or ten tribes of Israel under the Turks, and a demonstration that most Aristotelian tenets are against sense and reason.",
     "note": "53 words as divided by the transcriber: about 30 unmarked, the rest supplied, probable or unread (word division, M/K confusion, abbreviations). Pre-registered test PREREG-1294b on this page: 0.3333 of the words of four signs or more end in a Latin ending, bar 0.35, 95th percentile of 1000 permuted tables 0.1212: INDETERMINATE by the bar, one word short. The table of key.tsv was not changed. AI transcription and reading (Fable 5.2), not checked by a person.",
@@ -317,7 +323,7 @@
     "reading": "reading_1294_p007.md",
     "translation": "translation_1294_p007.md",
     "language": "la",
-    "state": "read in part",
+    "state": "decoded, not read",
     "read_share": 0.4,
     "summary": "Title of Guillaume Postel's De originibus (history of the East, of the Tartars, Persians and Turks, of the descendants of Abraham and Noah, unknown to the Latin world).",
     "note": "Pre-registered test PREREG-1294 on this page FAILED by its bar (0.1458 of the words in a closed list of Latin function words, equal to the best of 200 permuted tables; mean of the controls 0.01); the bar was badly designed (short words) and was not moved. The reading was made afterwards with one sign read r instead of l, on a 776 px image; read_share is an estimate. AI transcription and reading (Fable 5.2), not checked by a person.",

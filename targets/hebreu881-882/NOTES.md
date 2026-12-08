@@ -107,18 +107,13 @@ the author's preliminary ones and are to be replaced by the maintainer's.
 ## Transcription doubts
 
 - `?` in *choses* (882 p. 1 l. 8) - read: h; checked: image, decode. One occurrence, unresolved.
-- `M`/`K` (both volumes) - read: by the sense where they are confused (881 p. 33 l. 2 `MO` read *[?to]* of *sito*);
-  checked: image, decode, Zotenberg's incipit (OCR). Shapes not yet separated. This one reading leans on Zotenberg's
-  incipit, so it is not an independent test of the key.
+- `M`/`K` (both volumes) - read: by the sense where they are confused (881 p. 33 l. 2 `MO` read *[?to]* of *sito*); checked: image, decode, Zotenberg's incipit (OCR). Shapes not yet separated. This one reading leans on Zotenberg's incipit, so it is not an independent test of the key.
 - `DANRE` (882 p. 1 l. 12) - read: none (decodes `dainre`, no word); checked: image, decode. Unresolved.
-- `?` in the title (882 p. 1 l. 1) - read: d (*A Iersando*); checked: image, decode, Zotenberg's incipit (OCR). The
-  value d for this sign comes from Zotenberg's incipit, not from the text.
+- `?` in the title (882 p. 1 l. 1) - read: d (*A Iersando*); checked: image, decode, Zotenberg's incipit (OCR). The value d for this sign comes from Zotenberg's incipit, not from the text.
 - `A`, pointed V (882 p. 1 l. 8, 17) - read: ai; checked: image, decode (dirai, apprendrai). Two occurrences.
 - `H` (881 p. 33 l. 4) - read: h (*hoc*); checked: image, decode. One occurrence.
-- `·N·` (881 p. 33 l. 5) - read: none (abbreviation between the Hebrew *baʿal teshuvah* and its gloss *penitens*);
-  checked: image, decode. Not resolved.
-- Right margin of 882 p. 1 (level with l. 15), 5-7 signs beginning `DRVICW` - read: none; checked: image, decode. Not
-  transcribed.
+- `·N·` (881 p. 33 l. 5) - read: none (abbreviation between the Hebrew *baʿal teshuvah* and its gloss *penitens*); checked: image, decode. Not resolved.
+- Right margin of 882 p. 1 (level with l. 15), 5-7 signs beginning `DRVICW` - read: none; checked: image, decode. Not transcribed.
 
 ## Validation of the key (maintainer, 8 Dec 2026)
 
@@ -134,14 +129,19 @@ the author's preliminary ones and are to be replaced by the maintainer's.
   page of 882 and a page of 881 not yet seen, freeze the transcription, decode with key.tsv unchanged, and score the
   result by lexicon against shuffled keys.
 - The read bar is not met (84 % and 77 % of words unmarked in the two passages, about 0.5 % of the sign text).
+- `Z06` (1294 p. 7, every occurrence, 776 px image) - read: r in the reading, l in the decryption; checked: image, decode; the blind transcriber warned it could be the sign R, and the decode reads Latin only with r (oligiuibus / origiuibus). Changed after the failed test; unresolved on a better image.
+- open c with an inner bar (1294 p. 7, four times: Noachi twice, Hanochi, Brachmanum) - read: [?ch]; checked: image, decode. Not in key.tsv; candidate only.
+- tall S with a closed upper loop (1294 p. 7, coded P by the transcriber: patino, pitelalum, piblis, apumnolum) - read: [l]; checked: image, decode. Probably the sign Y of key.tsv (l, probable); candidate only.
+- large barred sign (1294 p. 7, where *per* is expected in Persarum) - read: [?Pe]; checked: image, decode. Unresolved.
+- `T`/`D` (1294 p. 9 l. 5, Iudaeorum) - read: [d]; checked: image, decode; the transcriber noted D as possible. Unresolved.
+- `M` for x (1294 p. 9 l. 17, empressam) - read: expressam (unmarked in the reading's text, noted below it); checked: image, decode. x is not in key.tsv.
 
 ## Remaining gaps
 
-- The rest of both volumes: about 245 pages of 882, and the sign text of 881 from p. 33 l. 6 (with the second
-  pagination 1-24) - blocker: not-attempted; transcription work with key.tsv, not cryptanalysis, images on Gallica.
-- Rare signs: h, x, y, z, and the doubts listed above - blocker: too-short; one or two occurrences each in the passages
-  transcribed, more pages are needed.
+- The rest of both volumes: about 245 pages of 882, and the sign text of 881 from p. 33 l. 6 (with the second pagination 1-24) - blocker: not-attempted; transcription work with key.tsv, not cryptanalysis, images on Gallica.
+- Rare signs: h, x, y, z, and the doubts listed above - blocker: too-short; one or two occurrences each in the passages transcribed, more pages are needed.
 - Zotenberg's quotations on the page image; Vajda, Sirat and Secret - blocker: not-attempted; a library check, not yet done.
+- Hébreu 1294: the sign text of pp. 3-29 except pp. 7 and 9 - blocker: not-attempted; transcription work from Gallica (btv1b105468151); the candidate signs ch, a second l and *per* to be settled there.
 
 ## Files
 
@@ -196,3 +196,23 @@ validated on it in the sense of the pre-registrations. Candidate signs seen on t
 loop for *l* (probably the sign Y); a large barred sign where *per* is expected; a short vertical stroke not resolved.
 The first transcriber opened once a contact sheet of thumbnails of other pages of the volume, outside its
 instructions; it reports no use of it.
+
+### Maintainer review of PR #1483 (round 23, 8 Dec 2026)
+
+- Cherry-picked with its author kept. The four RFC 3161 tokens were re-read with `openssl ts -reply`: each imprint
+  matches the file it stamps (PREREG-1294.sha256 05:18:57, GEL-1294.sha256 05:26:27, PREREG-1294b.sha256 05:31:01,
+  GEL-1294b.sha256 05:40:10 GMT; chain not verified). The two result files carry no token of their own. These are the
+  contributor's own kit, not `tools/holdout`, and no freeze was posted to the registry issue.
+- **Both tests are recorded as they came out: PREREG-1294 failed, PREREG-1294b indeterminate.** Neither validates
+  key.tsv on Hébreu 1294; the bars were not moved and are not moved here.
+- The texts of both pages are re-classed "decoded, not read" (they were "read in part"). P. 7 builds sentences only
+  after a change made after its failed test and has about 40 % of its words unmarked; p. 9 has about 57 % and a
+  restoration in every title. Neither meets "coherent sentences with scattered holes". They stay in the profile for
+  checking.
+- Observation made after the tests, not a test: the reading of p. 7 matches, as far as this reviewer recalls it, the
+  printed title of Postel's *De originibus seu de varia et potissimum orbi Latino ad hanc diem incognita aut
+  inconsyderata historia ... Tartarorum, Persarum, Turcarum et omnium Abrahami et Noachi alumnorum origines et
+  mysteria Brachmanum retegente* (Basel, 1553). That would be a clear text for p. 7 from outside the folder; the
+  printed title has not been collated here (to do, escalation step "print").
+- Status stays in progress: the open pieces are untranscribed pages and unconsulted literature, none blocked from
+  outside.
