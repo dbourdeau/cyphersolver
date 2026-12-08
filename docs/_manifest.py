@@ -477,6 +477,11 @@ PAGES = [
          blurb='A German report on Bethlen, the peace with the Emperor and money for 24,000 men, in a mixed cipher deciphered between the lines at the time. Brice Dudout rebuilt the letter key from those glosses and read four of the six unglossed runs; there is no held-out part, so the key is not validated, and the addressee is probably not the Emperor.',
          quote='the &ldquo;worthy lord&rdquo; who means next January to pursue the enemy to the utmost',
          rights='Letter: Bayerische Staatsbibliothek M&uuml;nchen, Clm 10403 n. 65 (MDZ bsb00116451); key and reading by Brice Dudout, Europe chiffr&eacute;e'),
+    dict(slug='kurtzalthan1624', label='Kurtz to Althan 1624', year='1624', footer_date='December 2026', y=1624.77, place='Buda &rarr; Althan', st='solved', stt='ciphertext-only break',
+         title='Johann Jakob Kurtz to Michael Adolf von Althan, Buda, 8 October 1624',
+         blurb='Three passages in a simple substitution of digits and drawn signs in a German letter of the imperial envoy, held at Buda during the 1624 talks, to one of the commissioners. No plaintext exists; a solver recovered the key from the ciphertext alone, and the same key returns with the parallel letter to the Emperor taken out of its language model. 184 of 189 cipher words read: the Turks hold Kurtz as a hostage, the vizier is perplexed, and Kurtz has secret means to pay damages but advises against it. No person has checked the signs.',
+         quote='&ldquo;mein person als ein pfand und gaisel in handen zu haben&rdquo;',
+         rights='Haus-, Hof- und Staatsarchiv, Vienna, via the QhoD edition (images not reproduced); transcription, key and reading by Andreas J&auml;ger with Claude (issue #1498)'),
     dict(slug='pawel1624', label='Carl Pawel to Frederick V 1624', year='1624', y=1624.9, place='Carl Pawel &rarr; The Hague', st='solved', stt='key rebuilt',
          title='Carl Pawel to Frederick V, 25 November 1624: the key of the letter cipher',
          blurb='A report to the exiled King of Bohemia on Colonel Fuchs&rsquo;s recruiting in W&uuml;rttemberg, its cipher deciphered between the lines at the time. Brice Dudout found that its letter cipher is the alphabet of the Johann Casimir&ndash;Camerarius letters moved by three, fitted the shift on one page and tested it on the next (13 of 13 letters). The content is the period decipherment; the key and the family of keys are the new part.',
@@ -1674,6 +1679,11 @@ PAGES = [
          blurb='Carpi&rsquo;s report from Rome on the Pope&rsquo;s delay in publishing the league against France (the Pope is our inference from the clear text), in a homophonic symbol cipher with no decipherment of the time. A key built from the glosses of his other letters and a later pencil, tested on the 1513 letters in two frozen, time-stamped held-out tests, reads 271 of the 295 words of the passage (0.919), in Latin. The Pope fears the French and doubts the Swiss, so he pays in secret rather than declare himself. No person has checked the signs.',
          quote='&ldquo;timidior tamen ac cautior esse videtur quam par sit&rdquo;',
          rights='Haus-, Hof- und Staatsarchiv, Vienna (images not reproduced); transcription, key and reading by Andrew Beling with AI agents (PR #1327)'),
+    dict(slug='moronus1514', label='The &ldquo;Moronus&rdquo; cipher 1514?', year='1514?', footer_date='December 2026', y=1514.22, place='Milan? &rarr; Rome', st='solved', stt='key from adjacent plaintext',
+         title='The &ldquo;Moronus&rdquo; cipher on Modena and Reggio, 22 March [1514?]',
+         blurb='One page of Italian in invented signs and Latin cover words, filed in Maximilian I&rsquo;s chancery papers with its torn clear-text slip. An envoy is to recommend his master to the Pope, who is said to be trading Parma and Piacenza to the Emperor for Modena and Reggio, and to offer money in place of the Duke of Ferrara&rsquo;s. A key rebuilt from the slip reads 123 of 127 cipher words and restores ten words the slip has lost. No person has checked the signs.',
+         quote='&ldquo;che noi habiamo esse Citta cha che altro cha noi le habia&rdquo;',
+         rights='Haus-, Hof- und Staatsarchiv, Vienna (images not reproduced); transcription, key and reading by Andreas J&auml;ger with Claude (issue #1497)'),
     dict(slug='vich1515', label='Vich 1515', year='1515', y=1515.82, place='Pedrezuela &rarr; Rome', st='stuck', stt='key recovered, not read',
          title='Ferdinand the Catholic to Jer&oacute;nimo de Vich, Pedrezuela, 1515',
          blurb='Ferdinand&rsquo;s letter of 26 October 1515 to his ambassador at Rome, almost all in cipher and with no decipherment (AHN Estado 8715 N.73). It is not in the 1511&ndash;12 nomenclator but in a code of three-letter groups and signs that no deciphered letter shares. Transcribed in full, 3,177 tokens. Michael Brackx recovered its symbol alphabet from the ciphertext alone: the code groups stand for syllables inside spelled words as well as for words. A printed quotation of the letter then confirmed a long stretch; it is still decoded, not read.',
@@ -4463,6 +4473,8 @@ IMAGES['arabe2562'] = ('arabe2562_lead.jpg', 'BnF Arabe 2562 f. 54r, lines 1 to 
 IMAGES['fourquevaux1568'] = None
 IMAGES['maury1864'] = None
 IMAGES['carpi1515'] = None
+IMAGES['moronus1514'] = None
+IMAGES['kurtzalthan1624'] = None
 IMAGES['ruggieri1543'] = None
 IMAGES['forbes1760'] = None
 IMAGES['bazin1573'] = ('bazin1573_p189.jpg', 'P. 189, lines 20-27: runs of cipher signs among clear French and clear Latin cover words, the margin decipherment at the left edge', 'Biblioth&egrave;que nationale de France, Cinq cents de Colbert 338, p. 189 (detail of view f111), via Gallica')

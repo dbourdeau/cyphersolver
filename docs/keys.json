@@ -6259,6 +6259,22 @@
    "note": "About 45 signs, one to five per letter; word signs SS/SB = che, lambda/A = con, < = como; about a dozen nulls. Recovered by CTTS from R5518 alone; an independent key by prabal-rje (PR #825) agrees."
   },
   {
+   "id": "k-moronus1514",
+   "label": "Key of the Moronus cipher (Maximiliana 42-1-9-3): 73 letter signs, 6 group signs, 27 Latin cover words, 5 nulls (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Andreas Jäger with Claude Opus 5.5",
+   "year": 1514,
+   "note": "Read off the alignment of the cipher with the clear-text slip fol. 451 filed with it (identified by Malcolm McBratney, PR #1178); Cesar and the struck-through mag have no value. targets/moronus1514/contributor_jaeger/key.tsv."
+  },
+  {
+   "id": "k-kurtzalthan1624",
+   "label": "Kurtz's second cipher (letter to Althan, 8 Oct 1624): simple substitution, 25 signs (key_system2.tsv)",
+   "kind": "rebuilt here",
+   "by": "Andreas Jäger with Claude",
+   "year": 1624,
+   "note": "Recovered from the ciphertext alone by simulated annealing against a 6-gram model of the clear text of the QhoD Kurtz edition; 30 = y, a word sign (ihr May.?) and an abbreviation mark set from the sense. Not Kurtz's homophonic main key. targets/kurtzalthan1624/contributor_jaeger/key_system2.tsv."
+  },
+  {
    "id": "k-danzay-1557",
    "label": "Danzay's 1557 symbol cipher (Tomokiyo's reconstruction, extended by Craig Vander Galien)",
    "kind": "scholar's key",
@@ -10374,6 +10390,18 @@
    "note": "recovered from R5518 and applied out of sample to R5502-R5506, R5514, R5515, R5517"
   },
   {
+   "key": "k-moronus1514",
+   "target": "moronus1514",
+   "how": "rebuilt from",
+   "note": "123 of 127 cipher words read (0.969); replay 386 of 387 valued signs; the key restores ten words lost at the slip's torn edge"
+  },
+  {
+   "key": "k-kurtzalthan1624",
+   "target": "kurtzalthan1624",
+   "how": "rebuilt from",
+   "note": "184 of 189 cipher words read (0.974); replay 1,031 of 1,033 valued signs; same key with the parallel letter to the Emperor removed from the model"
+  },
+  {
    "key": "k-danzay-1557",
    "target": "danzay1557",
    "how": "adapted",
@@ -12216,6 +12244,14 @@
   {
    "source": "s-cyphersolver",
    "key": "k-brandolini1453"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-moronus1514"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-kurtzalthan1624"
   },
   {
    "source": "s-tomokiyo",
