@@ -1,23 +1,66 @@
-# Memorandum for Francisco de Eraso, probably 21 January 1552: a cipher copy in the Imperial cipher of 1544-1554 (AGS Estado 1380, ff. 151-154)
+# The Imperial cipher of 1544-1554 at Simancas: Figueroa to Alba (Genoa, 20 August 1548) and a memorandum for Eraso (probably 21 January 1552)
 
-Status: in progress
+Status: finished, read in part (written up 8 Dec 2026, round 26; page `docs/eraso1552.html`). The 1548 letter clears the read bar
+(822 of 852 cipher words sure, 96.48%); the memorandum is read in part (2,350 of 2,536, 92.67%); pooled 3,172 of 3,388 (93.62%).
 
-Archivo General de Simancas, Estado, legajo 1380 (Genoa), ff. 151-154, PARES 3567239; catalogue entry 840 ("Copia cifrada de
-una memoria al secretario Francisco de Eraso", 16 images, 15 pages of cipher, no decipherment filed; swept 28 Oct 2026). Tomokiyo
-(`spanish2.htm`) lists the record under the Imperial Cipher of 1544-1554 and dates it 21 January 1549, with trial syllables of the
-opening lines in his page source (see `targets/figueroa1534/NOTES.md`, which records the same). No images are published here
-(AGS: reproduction not allowed); the contributor's edition links to PARES.
+Two documents of Archivo General de Simancas, Estado, legajo 1380 (Genoa), in the same Imperial cipher of 1544-1554 and read with
+one frozen key, as edited together by Craig Vander Galien (GitHub CraigVG, issue #1386; "Two Habsburg cipher documents from
+Simancas", Zenodo 10.5281/zenodo.24907480, CC BY 4.0; repository github.com/CraigVG/simancas-imperial-cipher):
 
-**Contributed by Craig Vander Galien (GitHub CraigVG), issue #1386, 6 Dec 2026**, as part of the edition "Two Habsburg cipher
-documents from Simancas" (Zenodo 10.5281/zenodo.24907480, CC BY 4.0; the other document is Figueroa to Alba, 20 Aug 1548, filed
-in `targets/figueroa1534/cvg_1548/`). Files as downloaded on 7 Dec 2026 are in `contributor_cvg/`: the frozen key and the 1548
-overlay (`key/`, shared by both documents), the sign ledger, the Italian reading text and English translation, the commentary,
-the contested-readings list and the spacing table (`documents/`), his licence note and archive citations.
-Not filed: his code, his README and the reviewers' working notes, which name the AI tools by product; in the three files filed
-that carried such labels (`tokens_consensus.tsv`, `contested_words.tsv`, `CONTESTED.md`) the two readers' names are replaced by
-`reader_a` and `reader_b` and nothing else is changed.
+- **ff. 7-8, PARES 3563861**: Gómez Suárez de Figueroa, imperial ambassador at Genoa, to the Duke of Alba, 20 August 1548, in
+  Spanish; one of the twenty records of catalogue entry 744 (the other nineteen stay in `targets/figueroa1534/`). Files in
+  `figueroa1548/` (moved here from `targets/figueroa1534/cvg_1548/` on 8 Dec 2026: one key, one entry).
+- **ff. 151-154, PARES 3567239**: an unsigned Italian memorandum for the secretary Francisco de Eraso, catalogue entry 840. Files
+  in `contributor_cvg/`.
 
-## What the contributor reports (his figures, not re-run)
+The key, its 1548 Spanish overlay and the ledgers are the contributor's; the published sources of the key are AGS Biblioteca
+D/00203, Aloys Meister (1906), Maria Jose Bertomeu Masia (2009) and Satoshi Tomokiyo's *Cryptiana* (`spanish2.htm`), who also
+identified the cipher family of both records and left trial readings of their opening lines in his page source. AGS images may
+not be reproduced here; the edition links them (`contributor_cvg/IMAGES.md`).
+
+## Round 26 (8 Dec 2026): word counts replayed, images reached, decision
+
+After our comment of 7 Dec (open: a replay from his word lists) the contributor published the word lists and a counter
+(`counts/` at commit 1b3a6d7). Filed: `figueroa1548/counts/figueroa1548.tsv` and `contributor_cvg/counts/eraso1552.tsv`,
+`eraso_punctuation.tsv`, with his README. His counter was not run; our own replays:
+
+- **Figueroa 1548** (`replay/replay_counts_1548.py`, output `.out`): 852 words, 822 sure, 1 probable, 27 restored, 2 unresolved:
+  **96.48%**. Every row's groups equal the signs of `figueroa1548/tokens_final.tsv` over its span (0 differences); 801 of the 822
+  sure words decode under the frozen key plus the 1548 overlay to exactly the printed word, the other 21 are keyed titles and
+  names ({lim} principe, {virun} señor, {ritis} V.S., {dide} su majestad, {mms} para, {sapi} cual, {em} franceses, each the key's
+  value) and one sign spanning two words (del / el). The 30 holes: 27 restored (18 scribal slips the cipher spells and the edition
+  corrects, e.g. *quaanto*, *asba*, *Alteca*, *fure*; 4 words with a supplied letter or ending; 3 supplied words; 2 words with
+  letters lost in tears), the unattested code {am} at 2.30.17, the
+  bare tear at 3.03.18, and *les?* at 3.24.3. Restored and corrected words are counted as holes, so the share is strict.
+- **Eraso memorandum** (`replay/replay_counts.py`, output `.out`): 2,536 cipher words (the standalone comma, token 327, excluded):
+  2,330 sure in his first count (91.88%), **2,350 after his second pass (92.67%)**; 47 probable, 52 restored, 87 unresolved. Every
+  row's groups equal the `final` signs of `contributor_cvg/documents/tokens_consensus.tsv` over its span (0 differences, inserted
+  positions `+n` included); 2,291 of the 2,350 sure words decode to exactly the printed word, the other 59 are the title {dide}
+  counted as *Sua Maestà* (two words each time) and the two contested signs his image re-reading settled (*Mirandola* p04 L06,
+  *armassero* p07 L10). All twenty promotions cite a PARES image crop in their evidence column. Of the 186 holes, 42 are words
+  with a contested sign (two readings printed), 45 other unresolved words (mostly doubtful syllables marked `[?x]`), 47 are probable, 52
+  restored. Holes by page: p01 13, p02 31, p03 32, p04 16, p05 12, p06 2, p07 10, p08 8, p09 9, p10 12, p11 14, p12 12, p13 5,
+  p14 8, p15 2 (pages 2-3, where he marks provisional divisions and damage, carry a third of them).
+- **Images.** PARES answered this time with his recipe (viewer first, then `ViewImage.do` in the same cookie session, over IPv4).
+  Checked by eye, not as a collation: Figueroa image 1 (the clear opening as edited; cipher lines 1, 4 and 5 have the ledger's
+  number of signs, with {lim}, {virun}, {lim}, {mms} where the ledger has them); Eraso image 1 (the clear opening "Per sodisfare a'
+  quesiti, che il S.r Erasso mi hà fatti da parte di S. M.ta dico che" as edited; {dide} where the ledger has it; heavy
+  show-through from the reverse, as his evidence notes say) and image 16 (docket "Genova / Copia de la memoria / dada al Erasso a
+  xxi / de Henº", with "1549" written apart in the margin, as he describes). The images were not filed (AGS reproduction rule).
+
+**Decision.** The counts stand as replayed from his files; the ledgers are his (two AI readers collated, a blind re-reading of the
+images for the contested signs) and were spot-checked here on three images, not collated. Figueroa 1548 meets the read bar (96.48%,
+holes are scribal slips, a tear and one code). The memorandum is read in part: by his account resolving every contested sign would
+give at most 94.32%, and the remaining holes sit on show-through and damage or are codes and syllables met once; both readers and
+the blind re-reading left them open. The target is classed read in part (pooled 93.62%) with the 1548 letter read, and written up.
+The delivery date (probably 21 January 1552) and the attribution to Ferrante Gonzaga or his chancery stay his proposals: the docket
+supports 21 January and a separate 1549; the year 1552 rests on the content (Mahdia held, Parma and Mirandola at war) and Eraso's
+itinerary, which were not checked here.
+
+Method: read with known key (the published Imperial-cipher key, adjusted for Spanish in 1548; Tomokiyo had assigned both records
+to it). Not a first identification; as far as the contributor's searches and ours go, the first full readings.
+
+## Eraso memorandum: what the contributor reports (round 18, 7 Dec 2026; his figures, not re-run)
 
 A collated sign-by-sign ledger of the whole memorandum (16 pages), read with the published key of the Imperial cipher (AGS
 Biblioteca D/00203, Meister 1906, Bertomeu Masia 2009, Tomokiyo), frozen after pages 1-12. On the first transcription of pages
@@ -29,7 +72,7 @@ itinerary point to 1552) and Ferrante Gonzaga or his chancery is proposed as aut
 contested positions. "Vetted" in his edition means review by a different AI tool plus a documented search for earlier readings;
 no specialist has confirmed it.
 
-## Checked here (own code, `replay/replay_ledger.py`, output `replay/replay_ledger.out`)
+## Eraso memorandum: checked here in round 18 (own code, `replay/replay_ledger.py`, output `replay/replay_ledger.out`)
 
 - Ledger: 6,788 rows over 16 pages: 6,639 cipher signs, 65 nulls, 27 nomenclator items, 9 clear, 2 deleted, 46 contested
   positions; 104 distinct cipher signs; 93 signs flagged uncertain. His counts of contested positions hold.
@@ -43,13 +86,7 @@ no specialist has confirmed it.
   randomised-key figures (they need the vocabulary files his scripts download), the dating and the attribution to Gonzaga, his
   search for earlier readings (PARES, Spinola, Calendar of State Papers Spain, Cryptiana, Cyphersolver, DECODE).
 
-## What stays open
-
-The reading text is full, with its doubt marks, but no word has been counted as sure, probable or hole by the 19 Nov rule, so
-the target is not classed as read. After that count the page can be written (entry 840 is the catalogue row; it would be
-removed on read). The contributor's "first full reading" is his candidate wording, not adopted.
-
-## Contributor's recount and a second pass (issue #1386, 7 Dec 2026, round 20; his figures, not re-run)
+## Eraso memorandum: the contributor's recount and a second pass (issue #1386, 7 Dec 2026, round 20; replayed in round 26, above)
 
 After our "recorded" comment Craig Vander Galien posted a sure-word count over the Italian edition's own word divisions (clear opening
 and docket excluded; each word touching a contested sign, a supplied letter or an unparsed passage counted as a hole; some divisions
@@ -63,28 +100,83 @@ he words them: probably delivered 21 January 1552, attributed to Ferrante Gonzag
 taken 1550; the Parma-Mirandola war 1551-52; Eraso at Genoa on 19 January 1552; Charles V's letter of 11 January); the copy is
 unsigned.
 
-Here: recorded, not recomputed (his word divisions and ledger of holes are in his repository, not in this folder; the PARES images
+*Superseded in round 26 (section above): the count was replayed from his word list.* Here, as written in round 20: recorded, not recomputed (his word divisions and ledger of holes are in his repository, not in this folder; the PARES images
 are not reachable from the review environment). It is the first sure-word count this target has, so the "no count" line under *What
 stays open* is superseded: by his count the memorandum is **read in part, 92.67% sure**, under 0.95, and the profile class stays "not
 read" until the count is re-derived here from files we hold (decision for the maintainer: adopt his count as the measured share or
 wait for a replay). The dating and the attribution to Gonzaga remain his candidates. Remaining gaps unchanged; add: a replay of the
 word count from his `1552_italian.md` - blocker: not-attempted.
 
+## Figueroa to Alba, 20 August 1548: the edition as filed (issue #1386, 7 Dec 2026, round 18; written in targets/figueroa1534 and moved here)
+
+Craig Vander Galien (GitHub CraigVG) published, with AI tools under his direction, an edition of this one item of entry 744
+together with the Eraso memorandum (entry 840, now `targets/eraso1552/`), Zenodo 10.5281/zenodo.24907480, CC BY 4.0. His files as
+downloaded on 7 Dec 2026 are in `figueroa1548/` (sign ledger `tokens_final.tsv`, `plaintext_final.txt`, Spanish `spanish.md` and
+English `english.md`, apparatus, commentary, his prior-art search, `metrics_final.json`); the frozen key and the 1548 overlay are
+in `targets/eraso1552/contributor_cvg/key/`. Not filed: his code, README and the review and collation files, which name the AI
+tools by product.
+
+- The letter (Genoa, 20 Aug 1548, to the Duke of Alba) is in the Imperial cipher of 1544-1554, as Tomokiyo's table above has it.
+  The reading weighs Andrea Doria's role in securing Genoa before Philip arrives and the troops for the guard (the King of
+  France at Turin, Prince Maximilian: consistent with August 1548). The Spanish text has a clear opening, closing and address;
+  nine positions carry uncertainty marks (two physical gaps in the paper, one unattested codeword, an uncertain ligature).
+- His account of the key: the published key (AGS D/00203, Meister, Bertomeu Masia, Tomokiyo) with Spanish adaptations (`jo`,
+  `nn` = n tilde, a few expressions); after development on images 1-3 the adaptations were tested on images 4-5, coverage of
+  Spanish words of at least four letters 58.16%, above all 999 shuffled keys (his figures, not re-run).
+- Replay here (`replay/replay_1548.py`, output `replay/replay_1548.out`): his frozen key plus the 1548 overlay applied to his
+  ledger reproduces the printed reading in 100 of 109 lines exactly and 0.996 length-weighted; the unmatched signs are the three
+  `GAP` marks and one codeword. This tests ledger, key and reading against each other, not the ledger against the manuscript
+  (not compared with the images; PARES not reachable here). His key and `validation/K4.tsv` use different sign labels: 23 labels
+  are shared, 19 with the same value; no conclusion is drawn.
+- Nothing else in this folder is a complete text of one letter of entry 744 (the other transcriptions are partial or by shape
+  only); "first reading" is the contributor's candidate wording, not adopted. Two printed works are still to be
+  checked for this letter (his words): the 1952 *Epistolario del III Duque de Alba* and Magdaleno's catalogue, neither digitised.
+- The state is decoded, not read: no word has been counted by the 19 Nov rule. Page owed after the count and after a person's
+  comparison with the images; entry 744 stays a multi-item entry.
+
+## Figueroa to Alba, 1548: the contributor's recount (round 20; replayed in round 26, above)
+
+Craig Vander Galien counted the 1548 letter (clear opening, closing and five embedded clear items excluded; keyed titles at their
+expanded length; the bare tear at 3.03.18 as one unresolved word): 852 cipher words, 822 sure, 1 probable, 27 restored, 2
+unresolved, **96.48%** sure, by his count over the 95% bar. The figure applies only to this letter, not to the other 19 records of
+entry 744.
+
+*Superseded in round 26: replayed from his word list, and the letter moved into this folder.* Here, as written in round 20: recorded. Our replay (above) reproduces the printed reading from his ledger and key, not the ledger from the manuscript, and
+we have not recounted words (his Spanish text and apparatus are in `figueroa1548/`; PARES images not reachable). If a replay confirms
+the share, the 1548 letter would meet the share part of the read bar, but the letter is one item of a 20-item entry whose other
+records are not read, so the target class would not change; a split of the 1548 letter into its own folder (one-key rule: it
+shares the Imperial cipher with Eraso) is the maintainer's decision. The class stays "not read" for now.
+
 ## Remaining gaps
 
-- Word division and a sure/probable/hole count of the Italian reading text - blocker: no-key-material (word division is the editor's; the edition marks 93 uncertain signs and 46 contested positions but gives no sure-word share)
-- Ledger compared with the images by a person - blocker: needs-physical-access (PARES; the reproduction is not allowed to be filed)
-- Delivery date (21 January 1552 proposed) and author (Ferrante Gonzaga as candidate) - blocker: no-key-material
+- Eraso memorandum, 42 words with a contested sign (the edition's 46 contested positions less the three settled; `contributor_cvg/documents/CONTESTED.md`, `contested_words.tsv`) - blocker: illegible; two readers disagree on the ink and a blind re-reading of the PARES images settled only three; show-through from the reverse on most leaves (image 1 checked here)
+- Eraso memorandum, 45 further unresolved, 47 probable and 52 restored words (`contributor_cvg/counts/eraso1552.tsv`, classes per row) - blocker: illegible; damaged and show-through passages (a third of the holes on pages 2-3) and syllables or codes met once; a better image of the leaves or a contemporary clear copy would settle them (contributor's statement; the Gonzaga copybooks and other Simancas bundles are unsearched)
+- Figueroa 1548, the code {am} at 2.30.17 - blocker: open-codes; occurs once, not in the published key or the 1548 overlay
+- Figueroa 1548, the tear at 3.03.18 and the torn letters at 3.04.17 and 3.05.19 - blocker: illegible; paper lost
+- Figueroa 1548, *les?* at 3.24.3 (sign 6- with an uncertain curl) - blocker: illegible
+- Delivery date of the memorandum (21 January 1552 proposed against the separate 1549) and its author (Ferrante Gonzaga or his chancery proposed) - blocker: no-key-material; the docket gives 21 January only, the copy is unsigned
+- Printed sources not seen: the 1952 *Epistolario del III Duque de Alba* and Magdaleno's catalogue for the 1548 letter; Gonzaga copybooks for the memorandum - blocker: needs-physical-access (not digitised)
 
 ## Escalation
 
-- [x] siblings: the Figueroa letter of 20 Aug 1548 (`targets/figueroa1534/cvg_1548/`) uses the same key with Spanish adaptations; the dated Imperial-cipher letters of figueroa1534 use K4.tsv, a different label vocabulary (23 labels shared with the frozen key, 19 with the same value).
-- [x] clear pages: none in the unit (the entry records no clear copy).
-- [x] known keys: the Imperial cipher key is the one applied.
-- [ ] print: the edition's own prior-art search was not repeated here.
-- [ ] retry: a count of sure words, then a held-out check on a page not used for the key.
+- [x] siblings: the two documents are each other's sibling (same key, same edition); the other Imperial-cipher records of entry 744 (`targets/figueroa1534/`, 1379-1383) use the key family with another sign-label vocabulary (23 labels shared with the frozen key, 19 with the same value); none is a copy of either text.
+- [x] clear-pages: none for either document (the memorandum's unit is 16 images of cipher and docket; the 1548 letter has only its own clear opening and closing).
+- [x] known-keys: the published Imperial-cipher key is the one applied; the 1548 Spanish overlay (`contributor_cvg/key/1548-final-changes.json`) was tested by the contributor on images 4-5 after development on 1-3 (his figures).
+- [x] print: the contributor searched PARES and adjacent folios, Spinola, the Calendar of State Papers Spain, the *Corpus documental de Carlos V*, Cryptiana, DECODE and Cyphersolver (and HathiTrust, Internet Archive and Google Books for 1548): no earlier full reading; Tomokiyo's trial readings of the openings are the only earlier text. The Alba *Epistolario* (1952) and Magdaleno's catalogue are not digitised (gap above).
+- [x] key-rebuild: the contributor's second pass promoted twenty words from values attested elsewhere in the memorandum or in the 1548 letter and from image re-readings; no further value can be fixed from the files.
+- [x] retry: the held-out pages 13-15 of the memorandum were read with the key frozen after pages 1-12 (his test; 626 of 1,264 signs inside Italian words of four letters or more, none of 999 randomised keys as high; not re-run here, it needs his vocabulary files); the word lists were replayed here against ledger and key (round 26).
+
+## Transcription doubts
+
+- Eraso memorandum, the 46 contested sign positions (`contributor_cvg/documents/CONTESTED.md`) - read: both readings printed as `[?x|y]`, the word counted as a hole; three (*Mirandola* p04 L06, *armassero* p07 L10, *mura* p13 L17) settled; checked: image (the contributor's blind re-reading of the PARES images, crops cited per row in `counts/eraso1552.tsv`), decode, transcription (two independent readers' ledgers in `tokens_consensus.tsv`, columns reader_a and reader_b); the other 43 positions (42 words) stay open.
+- Eraso memorandum, the 93 signs flagged uncertain in the ledger - read: the key's value with a doubt mark `[?x]`, every word containing one counted as probable or unresolved unless a promotion row cites the image; checked: image (contributor's crops for the 17 promoted), decode (`replay/replay_ledger.py`: same value as the key for all 93), transcription (two readers); the rest stay marked.
+- Figueroa 1548, {am} at 2.30.17 - read: open, printed `⟦{am}?⟧`; checked: image (contributor's collation), decode (no value in the key or the overlay); stays open.
+- Figueroa 1548, `6-_dcurl?` at 3.24.3 - read: *les?*, probable; checked: image (contributor's collation), decode; stays probable.
+- Figueroa 1548, the three GAP positions (3.03.18, 3.04.17, 3.05.19) - read: open, *a* and *-ho* supplied at the second and third; checked: image (paper lost, contributor's apparatus), decode; stay holes.
 
 ## Credits
 
-Craig Vander Galien (CraigVG), with AI tools: ledger, key adaptations, Italian reading text and English translation. Satoshi
-Tomokiyo, Aloys Meister and Maria Jose Bertomeu Masia: the key and the identification of the cipher family (published).
+Craig Vander Galien (CraigVG), with AI tools under his direction: ledgers, the 1548 key overlay, Spanish and Italian reading texts,
+English translations, word counts, the dating and attribution proposals (issue #1386). Satoshi Tomokiyo, Aloys Meister and Maria Jose
+Bertomeu Masia: the key and the identification of the cipher family (published). Brice Dudout: catalogue survey of the Simancas
+records. George Lasry: precedent work on other Simancas dispatches (as the contributor asks to be credited).

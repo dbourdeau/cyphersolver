@@ -6,7 +6,7 @@ side	row	position	token	status	reading
 100L	1	5	485	inherited	ne
 100L	1	6	DELTA	inherited	n
 100L	1	7	468	inherited	mi
-100L	2	1	QLOOP	unmapped	[QLOOP]
+100L	2	1	QLOOP	probable	[QLOOP: t?]
 100L	2	2	339	inherited	de
 100L	2	3	INV_T	inherited	m
 100L	2	4	PSI	inherited	a
@@ -97,9 +97,9 @@ side	row	position	token	status	reading
 100R	2	7	PSI	inherited	a
 100R	2	8	CROSSED_T	inherited	l
 100R	2	9	31	inherited	s
-100R	3	1	339?	uncertain	[339?]
+100R	3	1	339?	probable	[339?: de?]
 100R	3	2	26	inherited	n
-100R	3	3	188	word conjecture	[188: Generalstaaten?]
+100R	3	3	188	probable	[188: Generalstaaten?]
 100R	3	4	340	inherited	di
 100R	3	5	18	inherited	e
 100R	3	6	603	inherited	re
@@ -110,7 +110,7 @@ side	row	position	token	status	reading
 100R	4	2	DELTA	inherited	n
 100R	4	3	14	inherited	a
 100R	4	4	26	inherited	n
-100R	4	5	40	word conjecture	[40: Ihre Königliche Majestät?]
+100R	4	5	40	probable	[40: Ihre Königliche Majestät?]
 100R	4	6	384	inherited	ge
 100R	4	7	31	inherited	s
 100R	4	8	CURL_E	inherited	c
@@ -164,7 +164,7 @@ side	row	position	token	status	reading
 100R	9	9	605	inherited	ro
 100R	9	10	CURL_E	inherited	c
 100R	10	1	399	inherited	he
-100R	10	2	465	unmapped	[465]
+100R	10	2	485	inherited	ne
 100R	10	3	26	inherited	n
 100R	10	4	384	inherited	ge
 100R	10	5	CROSSED_T	inherited	l
@@ -278,7 +278,7 @@ side	row	position	token	status	reading
 100R	22	4	667	inherited	wi
 100R	22	5	339	inherited	de
 100R	22	6	THETA	inherited	r
-100R	22	7	249	word conjecture	[249: Schweden?]
+100R	22	7	249	reviewed word	Schweden
 100R	22	8	14	inherited	a
 100R	22	9	HASH	inherited	u
 100R	22	10	702	inherited	zu
@@ -379,7 +379,7 @@ side	row	position	token	status	reading
 101L	8	4	V	inherited	b
 101L	8	5	31	inherited	s
 101L	8	6	32	inherited	t
-101L	8	7	242	unmapped	[242]
+101L	8	7	242	reviewed word	Frankreich
 101L	8	8	339	inherited	de
 101L	8	9	31	inherited	s
 101L	9	1	619	inherited	se
@@ -501,7 +501,7 @@ side	row	position	token	status	reading
 101L	22	5	603	inherited	re
 101L	22	6	DELTA	inherited	n
 101L	22	7	{H. Meiercrone so nunmehr in Franckreich Audientz gehabt und daselbsten von dem gantzen Hoff mit sonderbahrer Hoffligkeit tractiret worden, berichtet daß}	clear	H. Meiercrone so nunmehr in Franckreich Audientz gehabt und daselbsten von dem gantzen Hoff mit sonderbahrer Hoffligkeit tractiret worden, berichtet daß
-101R	1	1	40	word conjecture	[40: Ihre Königliche Majestät?]
+101R	1	1	40	probable	[40: Ihre Königliche Majestät?]
 101R	1	2	488	inherited	nu
 101R	1	3	DELTA	inherited	n
 101R	1	4	467	inherited	me
@@ -520,7 +520,7 @@ side	row	position	token	status	reading
 101R	2	8	26	inherited	n
 101R	3	1	651	inherited	vo
 101R	3	2	DELTA	inherited	n
-101R	3	3	242	unmapped	[242]
+101R	3	3	242	reviewed word	Frankreich
 101R	3	4	384	inherited	ge
 101R	3	5	384	inherited	ge
 101R	3	6	26	inherited	n
@@ -537,7 +537,7 @@ side	row	position	token	status	reading
 101R	4	9	CROSSED_T	inherited	l
 101R	4	10	CURL_E	inherited	c
 101R	5	1	399	inherited	he
-101R	5	2	343	word conjecture	[343: daß?]
+101R	5	2	343	probable	[343: co?]
 101R	5	3	DELTA	inherited	n
 101R	5	4	340	inherited	di
 101R	5	5	635	inherited	ti
@@ -572,7 +572,7 @@ side	row	position	token	status	reading
 101R	8	7	634	inherited	te
 101R	8	8	26	inherited	n
 101R	9	1	{So schreibet auch der alhier anwesende Königl. Schwed. Ambassadeur mit solchem Eifer auf den Schluß seiner Negotiation daß}	clear	So schreibet auch der alhier anwesende Königl. Schwed. Ambassadeur mit solchem Eifer auf den Schluß seiner Negotiation daß
-101R	9	2	40	word conjecture	[40: Ihre Königliche Majestät?]
+101R	9	2	40	probable	[40: Ihre Königliche Majestät?]
 101R	9	3	33	inherited	u
 101R	9	4	INV_T	inherited	m
 101R	9	5	V	inherited	b
@@ -613,7 +613,7 @@ side	row	position	token	status	reading
 101R	13	4	{vergangene Woche ein Contraproject zustellen lassen wovon Sie allergnädigst für guth befunden daß meinem hochgeehrten Herrn Envoyé extraord.re nebengehende copeÿliche Abschrifft zugefertiget werden solte, damit derselbe}	clear	vergangene Woche ein Contraproject zustellen lassen wovon Sie allergnädigst für guth befunden daß meinem hochgeehrten Herrn Envoyé extraord.re nebengehende copeÿliche Abschrifft zugefertiget werden solte, damit derselbe
 101R	13	5	339	inherited	de
 101R	13	6	INV_T	inherited	m
-101R	13	7	73	unmapped	[73]
+101R	13	7	73	probable	[73: Kaiser (Leopold I.)?]
 101R	13	8	{benöth.}	clear	benöth.
 101R	14	1	339	inherited	de
 101R	14	2	31	inherited	s
@@ -705,7 +705,7 @@ side	row	position	token	status	reading
 102L	4	16	26	inherited	n
 102L	5	1	338	inherited	da
 102L	5	2	31	inherited	s
-102L	5	3	249	word conjecture	[249: Schweden?]
+102L	5	3	249	reviewed word	Schweden
 102L	5	4	666	inherited	we
 102L	5	5	339	inherited	de
 102L	5	6	30	inherited	r
@@ -727,12 +727,12 @@ side	row	position	token	status	reading
 102L	7	5	322	inherited	ci
 102L	7	6	ML	context	p
 102L	7	7	605	inherited	ro
-102L	7	8	530	unmapped	[530]
+102L	7	8	530	reviewed sign	que
 102L	8	1	485	inherited	ne
 102L	8	2	33	inherited	u
 102L	8	3	32	inherited	t
 102L	8	4	602	inherited	ra
-102L	8	5	499	unmapped	[499]
+102L	8	5	499	probable	[499: li?]
 102L	8	6	634	inherited	te
 102L	8	7	32	inherited	t
 102L	8	8	{noch}	clear	noch
@@ -749,7 +749,7 @@ side	row	position	token	status	reading
 102L	10	1	666	inherited	we
 102L	10	2	384	inherited	ge
 102L	10	3	26	inherited	n
-102L	10	4	433	unmapped	[433]
+102L	10	4	433	probable	[433: go?]
 102L	10	5	32	inherited	t
 102L	10	6	636	inherited	to
 102L	10	7	30	inherited	r
@@ -762,7 +762,7 @@ side	row	position	token	status	reading
 102L	11	5	602	inherited	ra
 102L	11	6	26	inherited	n
 102L	11	7	32	inherited	t
-102L	11	8	701"	unmapped	[701"]
+102L	11	8	701"	probable	[701": zö?]
 102L	11	9	620	inherited	si
 102L	12	1	Q_CURS	inherited	s
 102L	12	2	CURL_E	inherited	c
