@@ -55443,6 +55443,66 @@
    }
   },
   {
+   "id": 2823,
+   "counted": true,
+   "score_note": "Scored from catalogue text during the 15 Nov 2026 continental blocked-sources Chrome pass (research/sweep_2026-11-15_continental_blocked_chrome/); not viewed on an image",
+   "seen": "catalogue",
+   "needs_archive_scan": "yes",
+   "prior_art": "open as far as checked (15 Nov 2026): shelfmark and correspondent names searched with known.py (see README); no web, Tomokiyo, Lasry or DECODE search",
+   "year": 1705,
+   "date": "1705",
+   "language": "German",
+   "region": "Central Europe",
+   "period": "1701-1800",
+   "title": "Emperor Joseph I to Count Leopold Schlik, partly ciphered rescript, 1705 (Beilagen zur Oesterreichischen Staatsgeschichte, Bd. 11)",
+   "correspondents": "Emperor Joseph I -> Leopold Schlik (imperial general in Hungary, Rakoczi war)",
+   "place": "Vienna / Grosswardein",
+   "shelfmark": "OeNB, Cod. Ser. n. 1696, fol. 34r-35v and 91r-93v [Joseph I rescripts, with decipherments fol. 36 and 94]",
+   "folio_note": "Fol. 91r-93v, 'Reskript an Graf Leopold Schlik ... Siegel in Resten vorhanden. Teilweise chiffriert. Beilage Nr. 673' (1705). Fol. 34r-35v (Beilage 641) has its decipherment on fol. 36 (Beilage 642) and can serve as the key source for fol. 91-93 if the same imperial cipher was used.",
+   "cls": "B",
+   "status": "Closed 8 Dec 2026, decipherment filed: both partly ciphered rescripts of Joseph I to Schlik in Cod. Ser. n. 1696 (1705) have their contemporary decipherments in the volume: fol. 34r-35v (Beilage 641) -> fol. 36r-36v 'Uebertragung der Chiffrenschrift von fol. 34r - 35v' (Beilage 642, AC13931654); fol. 91r-93v (Beilage 673) -> fol. 94r-94v 'Transsumptio', 'Uebertragung des chiffrierten Textes von fol. 91r - 93v' (Beilage 674, AC13931818). Nothing open to solve.",
+   "why": "A run of original letters of the Rakoczi war with ciphered passages, many by one correspondent, in volumes the OeNB catalogue (Mazal/Unterkircher 1963) treats as documents; enough text to attack one writer's code.",
+   "importance": 3,
+   "solvability": 3,
+   "difficulty": 3,
+   "verify": "View two letters of this writer; check how long the ciphered passages are and whether a deciphering is pencilled in; check Rakoczi-war ciphers in HHStA Ungarische Akten.",
+   "links": [
+    {
+     "href": "https://search.onb.ac.at/primo-explore/search?query=any,contains,chiffriert&tab=default_tab&search_scope=ONB_gesamtbestand&vid=ONB&facet=rtype,include,Korrespondenz&lang=de_DE&offset=0",
+     "label": "OeNB Primo search chiffriert"
+    }
+   ],
+   "source": "OeNB Primo (search.onb.ac.at) in Chrome, continental blocked-sources pass, 15 Nov 2026",
+   "ark": "",
+   "access": "archive",
+   "scored": "vetted",
+   "vetting_note": "Vetting pass 15 Nov 2026 (blocked-catalogue Chrome sweeps): OeNB Cod. Ser. n. 1696-1698, Joseph I letters: as 2820; an imperial chancery cipher, likely solved in the hand of the recipient.",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "claude session 16 Nov 2026 (Claude Opus 5.5), wave 20 vetting",
+    "seen": {
+     "kind": "not online",
+     "where": "OeNB Alma SRU (https://obv-at-oenb.alma.exlibrisgroup.com/view/sru/43ACC_ONB, open to scripts 16 Nov 2026; script onbsru.py): records AC13931652 and AC13931816 (raw/sru_schlik_chiff.txt), parent AC13931595 (Cod. Ser. n. 1696); no image.",
+     "extent": "Two rescripts, 2 and 3 leaves (fol. 34r-35v, 315 x 205 mm; fol. 91r-93v, 337 x 215 mm); part in cipher.",
+     "cipher": "Archive description: AC13931652 'Mit teilweise zerstoertem Siegel. Schreiben teilweise chiffriert. - Beilage Nr. 641'; AC13931816 'Siegel in Resten vorhanden. Teilweise chiffriert.- Beilage Nr. 673'. No decipherment, translation or key is noted."
+    },
+    "prior_art": {
+     "decode": "known.py on 'Ser. n. 169', Schlik, Palm, Colonna, Saphorin (DECODE dumps, catalogue, leads, targets) 16 Nov 2026: no DECODE record for these letters; the only Palm hits are catalogue palm1727 (a different Palm, imperial resident in London 1727) and the only Schlick hit is lead 1619 (Mathias Schlick, 16th century).",
+     "tomokiyo": "Tomokiyo's unsolved.htm (fetched 15 Nov 2026) searched, tags stripped, for Schlik, Schlick, Joseph, 1705, 1707, Rakoczi: no hit.",
+     "lasry": "Lasry's GL.htm list (fetched 15 Nov 2026) searched, tags stripped, for Schlik, Joseph, 1705, 1707: no hit.",
+     "edition": "No edition found: the letters are Wassenaer's 'Beilagen zur Oesterreichischen Staatsgeschichte' (1798), described in Mazal-Unterkircher 1963 without any decipherment; the OeNB SRU records carry no decipherment note (SRU searches Schlik + dechiffriert / Dechiffrierung / entziffert / Aufloesung: 0 records each).",
+     "literature": "Web search 'Johann David Palm Schlik 1707 chiffriert Briefe Wassenaer Staatsgeschichte Rakoczi' (16 Nov 2026): nothing on these letters; hits were general Rakoczi-cipher items (Bercsenyi, Sieniawska)."
+    },
+    "key_check": "No key for Schlik's correspondents of 1705-07 is held in the repo or on DECODE (known.py); Schlik's own letterbooks in Cod. Ser. n. 1697 (ff. 2-146: to Joseph I, and to Andrezel, Clifford, Pesme de Saint-Saphorin, Salm, Schoenborn, Sutton, Theilliere, Wratislaw, Jan-Jun 1707) are clear outgoing copies that may give context, not a decipherment. Nothing tested. No imperial chancery key of 1705 for Hungary is among the repo's DECODE notes.",
+    "duplicates": "SRU search Schlik + chiffriert lists 28 records: 22 Palm, 2 Colonna zu Fels, 2 Pesme de Saint-Saphorin, 2 Joseph I; each writer is its own lead (2820-2823). known.py: no other lead or catalogue entry for these volumes.",
+    "verdict": "read",
+    "key_in_volume": "Fol. 36r-36v of the same volume (Beilage 642) is the 'Uebertragung der Chiffrenschrift' of the rescript on fol. 34r-35v: if both rescripts of 1705 use one cipher, it gives the key for fol. 91r-93v. Not tested (not online).",
+    "closed": "decipherment_filed: OeNB part records AC13931654 (fol. 36, Uebertragung of fol. 34r-35v) and AC13931818 (fol. 94, Transsumptio of fol. 91r-93v), read through the Alma SRU 8 Dec 2026 (research/sweep_2026-12-08_oenb_sru)."
+   },
+   "access_note": "OeNB Cod. Ser. n. 1696; no Digitalisat link; ONB image routes failed on 15 Nov.",
+   "repository": "oesta"
+  },
+  {
    "id": 2826,
    "counted": true,
    "score_note": "Scored from catalogue text during the 15 Nov 2026 continental blocked-sources Chrome pass (research/sweep_2026-11-15_continental_blocked_chrome/); not viewed on an image. Biblissima shows the BnF Archives et manuscrits item list under \"Titres attestes\"",
@@ -69930,6 +69990,376 @@
    "repository": "unidentified"
   },
   {
+   "id": 5327,
+   "counted": false,
+   "year": 1897,
+   "date": "1897-01-12",
+   "title": "General Linares cipher telegram no. 10 from Santiago de Cuba, 12 January 1897",
+   "correspondents": "General Linares → Spanish commander-in-chief at Havana",
+   "place": "Santiago de Cuba, Cuba, to Havana, Cuba",
+   "language": "Spanish with numerical cipher",
+   "region": "Americas",
+   "period": "1801-1900",
+   "shelfmark": "AHNOB TORENO,C.7,D.2, PARES 4036122, forms 18–21, service no. 10",
+   "folio_note": "Gallery images 9–11, archive-stamped forms 18–21, service no. 10. The first part includes reports about Cebreco and Periquito Pérez, supply lines, and Toral. Forms 19–21 continue the same signed dispatch.",
+   "cls": "B",
+   "status": "The sole cipher block on forms 18–19 is supplied by the matching published clause describing the other eight companies, 140 mounted men and two artillery pieces.",
+   "why": "The digitized wire preserves secret traffic sent to the Spanish authorities in Havana during Cuba’s War of Independence.",
+   "importance": 3,
+   "solvability": 3,
+   "difficulty": 3,
+   "score_note": "Legible groups and Spanish framing text.",
+   "verify": "Review gallery images 9–11, archive-stamped forms 18–21, service no. 10. Preserve the leading zeroes and check for a contemporary clear copy.",
+   "source": "Archivo Histórico de la Nobleza, Archivo de los Condes de Toreno, TORENO,C.7,D.2. PARES, Spanish Ministry of Culture.",
+   "links": [
+    {
+     "label": "Online archive gallery, image 9–11",
+     "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/4036122"
+    },
+    {
+     "label": "Related archive series for telegraph keys",
+     "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/6051253"
+    },
+    {
+     "label": "Weyler, Mi mando en Cuba, vol. III, p. 511",
+     "href": "https://digitalcollections.library.miami.edu/digital/collection/cubanlaw/id/121529"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "read",
+    "seen": {
+     "kind": "scan",
+     "where": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/4036122",
+     "extent": "Gallery images 9–11, archive-stamped forms 18–21, service no. 10.",
+     "cipher": "The original shows Clave S. A run begins 235 526 863 119 555 886."
+    },
+    "prior_art": {
+     "decode": "No exact indexed record located.",
+     "tomokiyo": "No exact published solution located.",
+     "lasry": "No exact published solution located.",
+     "edition": "The sole cipher block on forms 18–19 is supplied by the matching published clause describing the other eight companies, 140 mounted men and two artillery pieces. https://digitalcollections.library.miami.edu/digital/collection/cubanlaw/id/121529",
+     "literature": "The catalogued military transcriptions of Santiago cipher telegrams date from 1898."
+    },
+    "key_check": "Clave S as marked or inferred by symbol width. The AHN series of telegraph keys dates to 1869–1881. No exact fit has been demonstrated.",
+    "duplicates": "Separate message boundaries and incipit. All continuation forms 18–21 counted together. No matching item in the live working catalogue under PARES 4036122 or TORENO,C.7,D.2.",
+    "searches": [
+     {
+      "query": "\"TORENO,C.7,D.2\" \"Santiago de Cuba\" \"General Linares\" \"12 enero 1897\" telegrama descifrado",
+      "result": "No exact reading located."
+     },
+     {
+      "query": "Compare the original with Weyler, Mi mando en Cuba, vol. III, p. 511.",
+      "result": "The sole cipher block on forms 18–19 is supplied by the matching published clause describing the other eight companies, 140 mounted men and two artillery pieces."
+     }
+    ],
+    "closed": "The sole cipher block on forms 18–19 is supplied by the matching published clause describing the other eight companies, 140 mounted men and two artillery pieces. https://digitalcollections.library.miami.edu/digital/collection/cubanlaw/id/121529"
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "ahnob"
+  },
+  {
+   "id": 5406,
+   "counted": false,
+   "year": 1897,
+   "date": "1897-01-12",
+   "title": "Pin cipher telegram no. 34 from Cienfuegos, 12 January 1897",
+   "correspondents": "Pin (signature) → Spanish commander-in-chief at Havana",
+   "place": "Cienfuegos, Cuba, to Havana, Cuba",
+   "language": "Spanish with numerical cipher",
+   "region": "Americas",
+   "period": "1801-1900",
+   "shelfmark": "AHNOB TORENO,C.7,D.2, PARES 4036122, forms 98–99, service no. 34",
+   "folio_note": "PARES gallery images 50–51, stamped forms 98–99, service no. 34. The dated original gives a report on an attack on Placetas. The cipher sits on its signed continuation, with 23 groups by the header. Other Pin telegrams about the attack cover additional events and give no matching text for the coded movement instructions.",
+   "cls": "B",
+   "status": "Weyler’s entry matches the long clear section of the original and summarizes the closing ciphered movement as the column heading for the enemy’s probable meeting point. The published passage covers the message’s substance. The exact words and values of the 23 cipher groups remain unverified.",
+   "why": "The digitized wire preserves secret traffic sent to the Spanish authorities in Havana during Cuba’s War of Independence.",
+   "importance": 3,
+   "solvability": 3,
+   "difficulty": 3,
+   "score_note": "Legible groups and Spanish framing text.",
+   "verify": "Open PARES gallery images 50–51, stamped forms 98–99, service no. 34. Preserve leading zeroes and compare other traffic using the same key label.",
+   "source": "Archivo Histórico de la Nobleza, Archivo de los Condes de Toreno, TORENO,C.7,D.2. PARES, Spanish Ministry of Culture.",
+   "links": [
+    {
+     "label": "Online source gallery, images 50–51",
+     "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/4036122"
+    },
+    {
+     "label": "Related archive series for telegraph keys",
+     "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/6051253"
+    },
+    {
+     "label": "Weyler, Mi mando en Cuba, vol. III, p. 492",
+     "href": "https://digitalcollections.library.miami.edu/digital/collection/cubanlaw/id/121510"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "partly_read",
+    "seen": {
+     "kind": "scan",
+     "where": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/4036122",
+     "extent": "PARES gallery images 50–51, stamped forms 98–99, service no. 34.",
+     "cipher": "Clave R. A distinct cipher run starts 151 646 324 428 686 633."
+    },
+    "prior_art": {
+     "decode": "No exact indexed record located.",
+     "tomokiyo": "No exact published solution located.",
+     "lasry": "No exact published solution located.",
+     "edition": "Weyler’s entry matches the long clear section of the original and summarizes the closing ciphered movement as the column heading for the enemy’s probable meeting point. The published passage covers the message’s substance. The exact words and values of the 23 cipher groups remain unverified. https://digitalcollections.library.miami.edu/digital/collection/cubanlaw/id/121510",
+     "literature": "The catalogued military transcriptions of Santiago cipher telegrams date from 1898."
+    },
+    "key_check": "Clave R. No fit with a surviving key was established.",
+    "duplicates": "The form and station docket identify this wire. Numbered continuations across forms 98–99 are treated together. Exact scanned forms were checked against the earlier batches and the working catalogue.",
+    "searches": [
+     {
+      "query": "\"TORENO,C.7,D.2\" \"Cienfuegos\" \"Pin (signature)\" 12 enero 1897 telegrama cifrado",
+      "result": "Exact cipher original documented in the Toreno gallery. Targeted catalogue and publication searches surfaced no matching reading."
+     },
+     {
+      "query": "Compare the original with Weyler, Mi mando en Cuba, vol. III, p. 492.",
+      "result": "Weyler’s entry matches the long clear section of the original and summarizes the closing ciphered movement as the column heading for the enemy’s probable meeting point. The published passage covers the message’s substance. The exact words and values of the 23 cipher groups remain unverified."
+     }
+    ],
+    "closed": "Weyler’s entry matches the long clear section of the original and summarizes the closing ciphered movement as the column heading for the enemy’s probable meeting point. The published passage covers the message’s substance. The exact words and values of the 23 cipher groups remain unverified. https://digitalcollections.library.miami.edu/digital/collection/cubanlaw/id/121510"
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "ahnob"
+  },
+  {
+   "id": 5407,
+   "counted": false,
+   "year": 1897,
+   "date": "1897-01-16",
+   "title": "Pin cipher telegram no. 20 from Cienfuegos, 16 January 1897",
+   "correspondents": "Pin (signature), quoting General Luque → Spanish commander-in-chief at Havana",
+   "place": "Cienfuegos, Cuba, to Havana, Cuba",
+   "language": "Spanish with numerical cipher",
+   "region": "Americas",
+   "period": "1801-1900",
+   "shelfmark": "AHNOB TORENO,C.7,D.2, PARES 4036122, forms 108, service no. 20",
+   "folio_note": "PARES gallery image 55, stamped forms 108, service no. 20. Separate signed wire. The clear section concerns the Zaza crossings and movements near Báez and Las Nueces. Both sections of code total twelve groups.",
+   "cls": "B",
+   "status": "Weyler’s account independently gives both strings in the same clear surrounding sequence: eight groups stand for Máximo Gómez and four for Olivas. The original names Zaza, Báez and Las Nueces in clear.",
+   "why": "The digitized wire preserves secret traffic sent to the Spanish authorities in Havana during Cuba’s War of Independence.",
+   "importance": 3,
+   "solvability": 3,
+   "difficulty": 3,
+   "score_note": "Legible groups and Spanish framing text.",
+   "verify": "Open PARES gallery image 55, stamped forms 108, service no. 20. Preserve leading zeroes and compare other traffic using the same key label.",
+   "source": "Archivo Histórico de la Nobleza, Archivo de los Condes de Toreno, TORENO,C.7,D.2. PARES, Spanish Ministry of Culture.",
+   "links": [
+    {
+     "label": "Online source gallery, image 55",
+     "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/4036122"
+    },
+    {
+     "label": "Related archive series for telegraph keys",
+     "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/6051253"
+    },
+    {
+     "label": "Weyler, Mi mando en Cuba, vol. III, p. 494",
+     "href": "https://digitalcollections.library.miami.edu/digital/collection/cubanlaw/id/121512"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "read",
+    "seen": {
+     "kind": "scan",
+     "where": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/4036122",
+     "extent": "PARES gallery image 55, stamped forms 108, service no. 20.",
+     "cipher": "Clave R. A distinct cipher run starts 881 621 113 375 154 796."
+    },
+    "prior_art": {
+     "decode": "No exact indexed record located.",
+     "tomokiyo": "No exact published solution located.",
+     "lasry": "No exact published solution located.",
+     "edition": "Weyler’s account independently gives both strings in the same clear surrounding sequence: eight groups stand for Máximo Gómez and four for Olivas. The original names Zaza, Báez and Las Nueces in clear. https://digitalcollections.library.miami.edu/digital/collection/cubanlaw/id/121512",
+     "literature": "The catalogued military transcriptions of Santiago cipher telegrams date from 1898."
+    },
+    "key_check": "Clave R. No fit with a surviving key was established.",
+    "duplicates": "The form and station docket identify this wire. Numbered continuations across forms 108 are treated together. Exact scanned forms were checked against the earlier batches and the working catalogue.",
+    "searches": [
+     {
+      "query": "\"TORENO,C.7,D.2\" \"Cienfuegos\" \"Pin (signature)\" 16 enero 1897 telegrama cifrado",
+      "result": "Exact cipher original documented in the Toreno gallery. Targeted catalogue and publication searches surfaced no matching reading."
+     },
+     {
+      "query": "Compare the original with Weyler, Mi mando en Cuba, vol. III, p. 494.",
+      "result": "Weyler’s account independently gives both strings in the same clear surrounding sequence: eight groups stand for Máximo Gómez and four for Olivas. The original names Zaza, Báez and Las Nueces in clear."
+     }
+    ],
+    "closed": "Weyler’s account independently gives both strings in the same clear surrounding sequence: eight groups stand for Máximo Gómez and four for Olivas. The original names Zaza, Báez and Las Nueces in clear. https://digitalcollections.library.miami.edu/digital/collection/cubanlaw/id/121512"
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "ahnob"
+  },
+  {
+   "id": 5410,
+   "counted": false,
+   "year": 1897,
+   "date": "1897-01-16",
+   "title": "General Luque cipher telegram no. 25 from Sancti Spíritus, 16 January 1897",
+   "correspondents": "General Luque, commanding the Trocha division → Spanish commander-in-chief at Havana",
+   "place": "Sancti Spíritus, Cuba, to Havana, Cuba",
+   "language": "Spanish with numerical cipher",
+   "region": "Americas",
+   "period": "1801-1900",
+   "shelfmark": "AHNOB TORENO,C.7,D.1, PARES 4036120, forms 108–110, service no. 25",
+   "folio_note": "PARES gallery images 56–57, 127–128, stamped forms 108–110, service no. 25. The opening mentions Solano departing Cabiguán. Three parts close with Luque’s signature, with 198 three-digit groups noted by the telegraph clerk. The second scan run reproduces the same stamped forms. The archive dates the dossier to 1896. The original incoming or outgoing wire date is taken from the form.",
+   "cls": "B",
+   "status": "The running account reproduces the substance and sequence of the original three forms, including Solano’s route, Gómez and Banderas at Juanito, the crossings, the troop movements, and Luque’s assessment of his informants. Exact code values remain unverified.",
+   "why": "The digitized wire preserves secret traffic sent to the Spanish authorities in Havana during Cuba’s War of Independence.",
+   "importance": 3,
+   "solvability": 3,
+   "difficulty": 3,
+   "score_note": "Legible groups and Spanish framing text.",
+   "verify": "Open PARES gallery images 56–57, 127–128, stamped forms 108–110, service no. 25. Preserve leading zeroes and compare other traffic using the same key label.",
+   "source": "Archivo Histórico de la Nobleza, Archivo de los Condes de Toreno, TORENO,C.7,D.1. PARES, Spanish Ministry of Culture.",
+   "links": [
+    {
+     "label": "Online source gallery, images 56–57, 127–128",
+     "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/4036120"
+    },
+    {
+     "label": "Related archive series for telegraph keys",
+     "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/6051253"
+    },
+    {
+     "label": "Weyler, Mi mando en Cuba, vol. III, p. 494",
+     "href": "https://digitalcollections.library.miami.edu/digital/collection/cubanlaw/id/121512"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "read",
+    "seen": {
+     "kind": "scan",
+     "where": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/4036120",
+     "extent": "PARES gallery images 56–57, 127–128, stamped forms 108–110, service no. 25.",
+     "cipher": "three-digit cipher, key label written beside Clave. A distinct cipher run starts 463 512 666 819 702 122."
+    },
+    "prior_art": {
+     "decode": "No exact indexed record located.",
+     "tomokiyo": "No exact published solution located.",
+     "lasry": "No exact published solution located.",
+     "edition": "The running account reproduces the substance and sequence of the original three forms, including Solano’s route, Gómez and Banderas at Juanito, the crossings, the troop movements, and Luque’s assessment of his informants. Exact code values remain unverified. https://digitalcollections.library.miami.edu/digital/collection/cubanlaw/id/121512",
+     "literature": "The catalogued military transcriptions of Santiago cipher telegrams date from 1898."
+    },
+    "key_check": "three-digit cipher, key label written beside Clave. No fit with a surviving key was established.",
+    "duplicates": "The form and station docket identify this wire. Numbered continuations across forms 108–110 are treated together. Exact scanned forms were checked against the earlier batches and the working catalogue.",
+    "searches": [
+     {
+      "query": "\"TORENO,C.7,D.1\" \"Sancti Spíritus\" \"General Luque\" 16 enero 1897 telegrama cifrado",
+      "result": "Exact cipher original documented in the Toreno gallery. Targeted catalogue and publication searches surfaced no matching reading."
+     },
+     {
+      "query": "Compare the original with Weyler, Mi mando en Cuba, vol. III, p. 494.",
+      "result": "The running account reproduces the substance and sequence of the original three forms, including Solano’s route, Gómez and Banderas at Juanito, the crossings, the troop movements, and Luque’s assessment of his informants. Exact code values remain unverified."
+     }
+    ],
+    "closed": "The running account reproduces the substance and sequence of the original three forms, including Solano’s route, Gómez and Banderas at Juanito, the crossings, the troop movements, and Luque’s assessment of his informants. Exact code values remain unverified. https://digitalcollections.library.miami.edu/digital/collection/cubanlaw/id/121512"
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "ahnob"
+  },
+  {
+   "id": 5418,
+   "counted": false,
+   "year": 1897,
+   "date": "1897-01-27",
+   "title": "General Linares cipher telegram no. 64 from Santiago de Cuba, 27 January 1897",
+   "correspondents": "General Linares → Spanish commander-in-chief at Havana",
+   "place": "Santiago de Cuba, Cuba, to Havana, Cuba",
+   "language": "Spanish with numerical cipher",
+   "region": "Americas",
+   "period": "1801-1900",
+   "shelfmark": "AHNOB TORENO,C.7,D.2, PARES 4036122, forms 177–178, service no. 64",
+   "folio_note": "PARES gallery image 111, stamped forms 177–178, service no. 64. The coded section follows the report from Dos Caminos on a party near the railway between Cristo and San Luis. The signed continuation concludes the same wire.",
+   "cls": "B",
+   "status": "The edition gives the clause missing from the only 32-group cipher block. The available force was split into two groups of around twenty each, between the stated plan to take cattle and the clear result of pursuit.",
+   "why": "The digitized wire preserves secret traffic sent to the Spanish authorities in Havana during Cuba’s War of Independence.",
+   "importance": 3,
+   "solvability": 3,
+   "difficulty": 3,
+   "score_note": "Legible groups and Spanish framing text.",
+   "verify": "Open PARES gallery image 111, stamped forms 177–178, service no. 64. Preserve leading zeroes and compare other traffic using the same key label.",
+   "source": "Archivo Histórico de la Nobleza, Archivo de los Condes de Toreno, TORENO,C.7,D.2. PARES, Spanish Ministry of Culture.",
+   "links": [
+    {
+     "label": "Online source gallery, image 111",
+     "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/4036122"
+    },
+    {
+     "label": "Related archive series for telegraph keys",
+     "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/6051253"
+    },
+    {
+     "label": "Weyler, Mi mando en Cuba, vol. III, p. 513",
+     "href": "https://digitalcollections.library.miami.edu/digital/collection/cubanlaw/id/121531"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-08",
+    "by": "dbourdeau with Codex",
+    "verdict": "read",
+    "seen": {
+     "kind": "scan",
+     "where": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/4036122",
+     "extent": "PARES gallery image 111, stamped forms 177–178, service no. 64.",
+     "cipher": "Clave E. A distinct cipher run starts 644 018 823 414 721 529."
+    },
+    "prior_art": {
+     "decode": "No exact indexed record located.",
+     "tomokiyo": "No exact published solution located.",
+     "lasry": "No exact published solution located.",
+     "edition": "The edition gives the clause missing from the only 32-group cipher block. The available force was split into two groups of around twenty each, between the stated plan to take cattle and the clear result of pursuit. https://digitalcollections.library.miami.edu/digital/collection/cubanlaw/id/121531",
+     "literature": "The catalogued military transcriptions of Santiago cipher telegrams date from 1898."
+    },
+    "key_check": "Clave E. No fit with a surviving key was established.",
+    "duplicates": "The form and station docket identify this wire. Numbered continuations across forms 177–178 are treated together. Exact scanned forms were checked against the earlier batches and the working catalogue.",
+    "searches": [
+     {
+      "query": "\"TORENO,C.7,D.2\" \"Santiago de Cuba\" \"General Linares\" 27 enero 1897 telegrama cifrado",
+      "result": "Exact cipher original documented in the Toreno gallery. Targeted catalogue and publication searches surfaced no matching reading."
+     },
+     {
+      "query": "Compare the original with Weyler, Mi mando en Cuba, vol. III, p. 513.",
+      "result": "The edition gives the clause missing from the only 32-group cipher block. The available force was split into two groups of around twenty each, between the stated plan to take cattle and the clear result of pursuit."
+     }
+    ],
+    "closed": "The edition gives the clause missing from the only 32-group cipher block. The available force was split into two groups of around twenty each, between the stated plan to take cattle and the clear result of pursuit. https://digitalcollections.library.miami.edu/digital/collection/cubanlaw/id/121531"
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "ahnob"
+  },
+  {
    "id": 5446,
    "counted": false,
    "year": 1635,
@@ -71227,66 +71657,6 @@
    "ark": "",
    "scored": "vetted",
    "repository": "bnf"
-  },
-  {
-   "id": 2823,
-   "counted": true,
-   "score_note": "Scored from catalogue text during the 15 Nov 2026 continental blocked-sources Chrome pass (research/sweep_2026-11-15_continental_blocked_chrome/); not viewed on an image",
-   "seen": "catalogue",
-   "needs_archive_scan": "yes",
-   "prior_art": "open as far as checked (15 Nov 2026): shelfmark and correspondent names searched with known.py (see README); no web, Tomokiyo, Lasry or DECODE search",
-   "year": 1705,
-   "date": "1705",
-   "language": "German",
-   "region": "Central Europe",
-   "period": "1701-1800",
-   "title": "Emperor Joseph I to Count Leopold Schlik, partly ciphered rescript, 1705 (Beilagen zur Oesterreichischen Staatsgeschichte, Bd. 11)",
-   "correspondents": "Emperor Joseph I -> Leopold Schlik (imperial general in Hungary, Rakoczi war)",
-   "place": "Vienna / Grosswardein",
-   "shelfmark": "OeNB, Cod. Ser. n. 1696, fol. 34r-35v and 91r-93v [Joseph I rescripts, with decipherments fol. 36 and 94]",
-   "folio_note": "Fol. 91r-93v, 'Reskript an Graf Leopold Schlik ... Siegel in Resten vorhanden. Teilweise chiffriert. Beilage Nr. 673' (1705). Fol. 34r-35v (Beilage 641) has its decipherment on fol. 36 (Beilage 642) and can serve as the key source for fol. 91-93 if the same imperial cipher was used.",
-   "cls": "B",
-   "status": "Closed 8 Dec 2026, decipherment filed: both partly ciphered rescripts of Joseph I to Schlik in Cod. Ser. n. 1696 (1705) have their contemporary decipherments in the volume: fol. 34r-35v (Beilage 641) -> fol. 36r-36v 'Uebertragung der Chiffrenschrift von fol. 34r - 35v' (Beilage 642, AC13931654); fol. 91r-93v (Beilage 673) -> fol. 94r-94v 'Transsumptio', 'Uebertragung des chiffrierten Textes von fol. 91r - 93v' (Beilage 674, AC13931818). Nothing open to solve.",
-   "why": "A run of original letters of the Rakoczi war with ciphered passages, many by one correspondent, in volumes the OeNB catalogue (Mazal/Unterkircher 1963) treats as documents; enough text to attack one writer's code.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "verify": "View two letters of this writer; check how long the ciphered passages are and whether a deciphering is pencilled in; check Rakoczi-war ciphers in HHStA Ungarische Akten.",
-   "links": [
-    {
-     "href": "https://search.onb.ac.at/primo-explore/search?query=any,contains,chiffriert&tab=default_tab&search_scope=ONB_gesamtbestand&vid=ONB&facet=rtype,include,Korrespondenz&lang=de_DE&offset=0",
-     "label": "OeNB Primo search chiffriert"
-    }
-   ],
-   "source": "OeNB Primo (search.onb.ac.at) in Chrome, continental blocked-sources pass, 15 Nov 2026",
-   "ark": "",
-   "access": "archive",
-   "scored": "vetted",
-   "vetting_note": "Vetting pass 15 Nov 2026 (blocked-catalogue Chrome sweeps): OeNB Cod. Ser. n. 1696-1698, Joseph I letters: as 2820; an imperial chancery cipher, likely solved in the hand of the recipient.",
-   "vetting": {
-    "date": "2026-12-08",
-    "by": "claude session 16 Nov 2026 (Claude Opus 5.5), wave 20 vetting",
-    "seen": {
-     "kind": "not online",
-     "where": "OeNB Alma SRU (https://obv-at-oenb.alma.exlibrisgroup.com/view/sru/43ACC_ONB, open to scripts 16 Nov 2026; script onbsru.py): records AC13931652 and AC13931816 (raw/sru_schlik_chiff.txt), parent AC13931595 (Cod. Ser. n. 1696); no image.",
-     "extent": "Two rescripts, 2 and 3 leaves (fol. 34r-35v, 315 x 205 mm; fol. 91r-93v, 337 x 215 mm); part in cipher.",
-     "cipher": "Archive description: AC13931652 'Mit teilweise zerstoertem Siegel. Schreiben teilweise chiffriert. - Beilage Nr. 641'; AC13931816 'Siegel in Resten vorhanden. Teilweise chiffriert.- Beilage Nr. 673'. No decipherment, translation or key is noted."
-    },
-    "prior_art": {
-     "decode": "known.py on 'Ser. n. 169', Schlik, Palm, Colonna, Saphorin (DECODE dumps, catalogue, leads, targets) 16 Nov 2026: no DECODE record for these letters; the only Palm hits are catalogue palm1727 (a different Palm, imperial resident in London 1727) and the only Schlick hit is lead 1619 (Mathias Schlick, 16th century).",
-     "tomokiyo": "Tomokiyo's unsolved.htm (fetched 15 Nov 2026) searched, tags stripped, for Schlik, Schlick, Joseph, 1705, 1707, Rakoczi: no hit.",
-     "lasry": "Lasry's GL.htm list (fetched 15 Nov 2026) searched, tags stripped, for Schlik, Joseph, 1705, 1707: no hit.",
-     "edition": "No edition found: the letters are Wassenaer's 'Beilagen zur Oesterreichischen Staatsgeschichte' (1798), described in Mazal-Unterkircher 1963 without any decipherment; the OeNB SRU records carry no decipherment note (SRU searches Schlik + dechiffriert / Dechiffrierung / entziffert / Aufloesung: 0 records each).",
-     "literature": "Web search 'Johann David Palm Schlik 1707 chiffriert Briefe Wassenaer Staatsgeschichte Rakoczi' (16 Nov 2026): nothing on these letters; hits were general Rakoczi-cipher items (Bercsenyi, Sieniawska)."
-    },
-    "key_check": "No key for Schlik's correspondents of 1705-07 is held in the repo or on DECODE (known.py); Schlik's own letterbooks in Cod. Ser. n. 1697 (ff. 2-146: to Joseph I, and to Andrezel, Clifford, Pesme de Saint-Saphorin, Salm, Schoenborn, Sutton, Theilliere, Wratislaw, Jan-Jun 1707) are clear outgoing copies that may give context, not a decipherment. Nothing tested. No imperial chancery key of 1705 for Hungary is among the repo's DECODE notes.",
-    "duplicates": "SRU search Schlik + chiffriert lists 28 records: 22 Palm, 2 Colonna zu Fels, 2 Pesme de Saint-Saphorin, 2 Joseph I; each writer is its own lead (2820-2823). known.py: no other lead or catalogue entry for these volumes.",
-    "verdict": "read",
-    "key_in_volume": "Fol. 36r-36v of the same volume (Beilage 642) is the 'Uebertragung der Chiffrenschrift' of the rescript on fol. 34r-35v: if both rescripts of 1705 use one cipher, it gives the key for fol. 91r-93v. Not tested (not online).",
-    "closed": "decipherment_filed: OeNB part records AC13931654 (fol. 36, Uebertragung of fol. 34r-35v) and AC13931818 (fol. 94, Transsumptio of fol. 91r-93v), read through the Alma SRU 8 Dec 2026 (research/sweep_2026-12-08_oenb_sru)."
-   },
-   "access_note": "OeNB Cod. Ser. n. 1696; no Digitalisat link; ONB image routes failed on 15 Nov.",
-   "repository": "oesta"
   },
   {
    "id": 6119,
