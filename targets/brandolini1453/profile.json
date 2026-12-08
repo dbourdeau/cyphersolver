@@ -575,7 +575,7 @@
    "date": "2026-12-08",
    "kind": "hypothesis",
    "technique": [
-    "dictionary attack",
+    "beam/DP decoding",
     "language-model scoring"
    ],
    "what": "Pass 4, step 1 (work/p4/wordlat.py): the 933 unread runs of replay.tsv (3,430 tokens) taken through every look-alike value and segmented into words of an Italian lexicon (it-quattrocento-tuscan, it-renaissance, it-nunziature, plus the words already read here). 822 runs segment, 218 with a good per-token score (1,351 tokens), but out of context nearly all are word salad ('la giii ho', 'soi riti', 'e ordi li oome'); only 'meser' (q q 8 2 L, five places in R5502) looks like a real word. Nothing adopted: the unread runs do not resolve by look-alike values alone (work/p4/candidates.tsv).",
