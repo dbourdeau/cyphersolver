@@ -1,0 +1,232 @@
+{
+ "schema_version": 1,
+ "target": "onate1648",
+ "title": "Count of Oñate to Cardinal Gil de Albornoz, Naples, 29 August 1648 (catalogue 4136): no relief for Orbetello until the fleet comes",
+ "documents": [
+  {
+   "id": "osuna-ct8-d5-item44",
+   "read": "read",
+   "shelfmark": "AHNOB, OSUNA,CT.8,D.5(1-91), old item 44 (PARES 3939460), docket frame 151, letter frames 152-153",
+   "date": "29 August 1648",
+   "year": 1648,
+   "country": "Spain",
+   "route": "Naples -> Rome",
+   "places": {
+    "from": "Naples",
+    "to": "Rome"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on or with the letter. The key comes from the contemporary marginal decipherments of other dispatches in the same archival unit (frames 10, 33, 45, 68, 76, 83, 84, 101, 102, 108 and others)."
+   },
+   "length": {
+    "tokens": 140,
+    "distinct": 71,
+    "unit": "symbols",
+    "measured": true,
+    "file": "ciphertext.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Craig Vander Galien's edition (issue #1477): transcribed from the PARES images and compared with an independent Gemini transcription; checked line by line against frame 152 (979 x 1337 px) in the integration review of 8 Dec 2026.",
+    "image_quality": "good",
+    "notes": "Nine cipher lines: seven on frame 152, two on frame 153. Mixed numbers 4-204, two-letter groups (ed, ox, ip, et ...), single letters and drawn signs (joined rings, crossed and tailed forms)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "Syllabic cipher with a small nomenclator: two-letter groups for syllables written in series (ab ta, eb te, ib ti, ob to: consonant changed, vowel kept), numbers for letters, syllables and words (11 n, 65 que, 111 forma, 122 inconveniente, 153 orden), single letters, and drawn signs for words (joined rings armada, underlined H Vuestra Eminencia, crossed m y). An opening mark and a closing dash frame the passage. A different key from Brice Dudout's K2 of the Albornoz embassy (targets/albornoz1648). Tails, wedges and crosses change a sign's value (182 and tailed 182, dul and dul with wedge); the opening mark C+ and the closing o-dash are nulls.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 71,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "where": "Catalogue 4136 (vetted 6 Dec 2026: DECODE, Cryptiana, Lasry, literature: no decipherment); the contributor searched the catalogue, issues and pull requests on 7-8 Dec 2026 and found none; an unindexed clear copy or printed text is not excluded.",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "first_date": "2026-12-07",
+  "last_date": "2026-12-08",
+  "human_role": "Craig Vander Galien directed the work and takes responsibility for it; no person checked each word.",
+  "models": [
+   "Google Gemini (transcription, key extension from the marginal glosses), OpenAI Codex (audit of key and word count, clear-prose collation, check of the new witnesses on full-size images), Anthropic Claude (coordination, identification of two witnesses); integration review by Claude Opus 5.5."
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-07",
+   "kind": "sibling key",
+   "what": "Brice Dudout's K1, K2 and K2b keys for the Albornoz correspondence (targets/albornoz1648) compared with the letter: it uses another key (contributor's statement in issue #1477).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "key from source",
+   "what": "Key rebuilt from the contemporary marginal decipherments of the July-August 1648 dispatches in the same Osuna unit, including the glossed Coloma copy: frame 68 'a Orbitelo no veo forma de podersele embiar' gives 13, 1, 111 and the Orbetello spelling; frame 76 gives tailed 182 + crossed r 'socorrer'; frame 108 gives 72~ 11 ot 'avisando' and 55 hoc 'al Principe'; frame 84 gives dul~ 'muchas'; frame 101 gives rol 'hazer' and 95 H_ 'como V.Em.a'. 47 assignments, each with its witness in KEY_EVIDENCE.tsv.",
+   "result": "worked",
+   "technique": [
+    "plaintext matching",
+    "manual reconstruction"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "reading",
+   "what": "First reading left two words open; frame 83 (122 18 beside the marginal 'inconv.tes') and frames 68 and 45 (the looped sign ril in 'tenerle hecho una', 'hechos estos') supplied 'inconvenientes' and 'hecho'. The crossed m on frame 153, first taken as a null, was corrected to 'y' from frame 10 (Don Juan y sin, Don Juan y ser). 68 of 68 cipher words read.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "verification",
+   "what": "Masked comparison with frame 77 made afterwards; the contributor states the unmasked thumbnail had been seen earlier, so it is not a blind held-out test and no accuracy is claimed. Values 61 and 184 were added after that comparison.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "Integration review (issue #1477): key.json applied mechanically to the nine cipher lines reproduces decryption.txt exactly (140 tokens, no unassigned sign); docs/_replay.py: 138 of 138 units and 70 of 70 reading words exact (V.Em.a expanded), no unmarked difference; the transcription compared line by line with PARES frame 152 at the published resolution, no disagreement seen; the 68 cipher words of the reading recounted, none marked. The witnesses on the other frames (68, 76, 83, 84, 101, 108 ...) were not re-opened in the review.",
+   "result": "worked",
+   "technique": [
+    "other"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 140 tokens, 71 types, es-golden-age order 4: reading -1.972 per letter; random keys -2.979 (z 9.3); key annealed onto shuffled ciphertext best -1.971 (mean -2.036, z 1.5); annealer on the real text -1.985. Verdict: weak.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-08",
+   "model": "es-golden-age",
+   "file": "validation.tsv",
+   "tokens": 140,
+   "types": 71,
+   "tokens_per_type": 1.97,
+   "score": -1.972,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -2.979,
+     "sd": 0.108,
+     "max": -2.721,
+     "z": 9.3,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.036,
+     "sd": 0.043,
+     "max": -1.971,
+     "z": 1.5,
+     "p": 0.2857
+    }
+   },
+   "power": -1.985,
+   "verdict": "weak",
+   "notes": "claimed per-occurrence score -1.972; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -1.985"
+  },
+  "class": "read",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The key was rebuilt from the contemporary marginal decipherments of other July-August 1648 dispatches in the same archival unit (OSUNA,CT.8,D.5), each value tied to a glossed occurrence (KEY_EVIDENCE.tsv); the target letter itself has no gloss and no clear copy, and Dudout's K2 of the Albornoz embassy does not fit it.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "contributor_vandergalien/words.tsv and the bold cipher passage of reading_es.md: 68 cipher words, 68 sure, 0 holes (V.Em.a counted as one word each time); recounted 8 Dec 2026.",
+  "first_break": true,
+  "verification": [
+   "historical consistency",
+   "contemporary decipherment"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "vandergalien",
+    "role": "solution",
+    "note": "key rebuilt from the marginal decipherments of the Osuna unit, transcription, reading and English translation (issue #1477; edition github.com/CraigVG/onate-1648-4136-cipher, Zenodo 10.5281/zenodo.24965253)",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1477",
+    "date": "2026-12-08"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "the marginal decipherments of the 1648 Oñate dispatches in AHNOB OSUNA,CT.8,D.5, from which every key value was taken",
+    "date": "2026-12-07"
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "osuna-ct8-d5-item44",
+    "label": "Count of Oñate to Cardinal Albornoz, Naples, 29 August 1648 (AHNOB OSUNA,CT.8,D.5, item 44)",
+    "transcription": "contributor_vandergalien/transcription.txt",
+    "decryption": "contributor_vandergalien/decryption.txt",
+    "reading": "contributor_vandergalien/reading_es.md",
+    "translation": "contributor_vandergalien/translation_en.md",
+    "language": "es",
+    "state": "read",
+    "summary": "The viceroy of Naples answers Albornoz, the Spanish ambassador in Rome: he sees no way to relieve Orbetello until the fleet comes, approves Albornoz's warning to Pedro de la Puente about dealings with a captain he hopes has been arrested, and repeats the order. The clear continuation offers to raze Pontecorvo, which he calls land of the King usurped by the Church.",
+    "read_share": 1.0,
+    "cipher_words": 68,
+    "holes": 0,
+    "clear_markup": "{}",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude Opus 5.5 (integration review)",
+     "date": "2026-12-08",
+     "reader_kind": "model",
+     "note": "The bold cipher passage of reading_es.md read against decryption.txt and translation_en.md: two continuous sentences of chancery Spanish (no relief for Orbetello before the fleet comes; forestall the difficulties, as Albornoz did in warning Pedro de la Puente of the dealings with a captain, whom the viceroy orders arrested again). No hole; the reading only joins the key's syllables into words."
+    }
+   }
+  ],
+  "key_file": [
+   "key.tsv",
+   "contributor_vandergalien/key.json"
+  ]
+ }
+}
