@@ -11,3 +11,9 @@ The digitized outgoing register was checked at ff. 64v?65r and 109v?110r. The fi
 ## Joseph Bonaparte cross-check
 
 Lerville gives plaintext for both letters dated Alcira, 30 August 1812, and Salamanca, 23 November 1812. He uses ?ind?chiffr?? to describe the status of the specific archival witnesses, while his own text prints the readings in roman type. The Salamanca facsimile also bears clear annotations and an earlier original is mentioned in the docket. Neither letter qualifies for promotion. [Lerville, pp. 117?120](https://files.4in1.ws/Edmond%20Lerville%20-%20Les%20cahiers%20secrets%20de%20la%20cryptographie.pdf#page=115)
+
+## Rosetti correspondence cross-check
+
+The Neam? museum study identifies 14 letters about philately from Mircea to Vintil? Rosetti, 1871?74, in the National Archives of Romania, C.A. Rosetti family fonds, inventory 1294. Most are described as partly enciphered. It does not identify the enciphered folios individually. [Museum study, pp. 114?115](https://www.memantiq-muzeu-neamt.ro/publicatii/pdf/mem-antiq-xxxvi-2020.pdf#page=114)
+
+Andreea Teliban gives a recovered key and several readings in the 2019 article. I matched the eight complete cipher lines in the p. 67 facsimile against the reading on p. 65. The printed wording begins with Mircea's progress in smoking and ends with his reason for avoiding Havana cigars. The image includes the beginning of a further sentence at the bottom, but it is cut off and the visible words can be read with the published key. The caption gives only the fonds. Identifying a separate unread passage requires the original leaves or another facsimile. The 2019 PDF was rendered in memory and the temporary page preview was deleted. [Teliban, key and reading, pp. 64?65](https://caietecritice.fnsa.ro/wordpress/wp-content/uploads/2019/11/CC-09-2019-web2.pdf#page=66) ? [Facsimile, p. 67](https://caietecritice.fnsa.ro/wordpress/wp-content/uploads/2019/11/CC-09-2019-web2.pdf#page=69)
