@@ -55,7 +55,7 @@
   "prior_solution": {
    "exists": "no",
    "found": "not found",
-   "where": "Sándor Szilágyi printed the groups as numbers in 1891, Erdély és az északkeleti háború, II, pp. 565–568. Searches of the catalogue, Cryptiana and the digitized Okmánytár found no earlier reading. Izsépy (1992), Wibling’s full text and the Swedish and Transylvanian chancery registers remain unchecked.",
+   "where": "Sándor Szilágyi printed the groups as numbers in 1891, Erdély és az északkeleti háború, II, pp. 565–568 (confirmed by the contributor in issue #1465; the catalogue vetting's pp. 595–598 was wrong). Searches of the catalogue, Cryptiana and the digitized Okmánytár found no earlier reading. Izsépy (1992), Wibling’s full text and the Swedish and Transylvanian chancery registers remain unchecked.",
    "used": false
   },
   "inputs": [
@@ -107,6 +107,12 @@
     "other"
    ],
    "result": "worked"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "From issue #1465 (Craig Vander Galien, 8 Dec 2026): Szilágyi II (1891), pp. 565–568, confirmed (not 595–598); all 418 groups collated against the print and frame 62, 415 agree, the print's 57, 87, 87 against the scan's 87, 81, 81 at L04, L24, L25. The 11 open words are 5 clerk's slips, 3 single-use code words and 3 single-use letter codes: the print cannot close them. Lead for a second text in the cipher: Izsépy 1992 no. 64 (Mednyánszky to Rákóczi, 6 Nov 1659), not online. Recorded in the maintainer review; the volume was not re-checked here.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -154,23 +160,30 @@
     "who": "vandergalien",
     "role": "solution",
     "note": "Claude Fable 5.2 recovered the key and reading. Codex reviewed the Latin, collated the transcription and independently recovered a key. Claude orchestrated the work. Craig Vander Galien takes responsibility for the submission."
+   },
+   {
+    "who": "vandergalien",
+    "role": "verification",
+    "date": "2026-12-08",
+    "note": "Issue #1465: Szilágyi page numbers confirmed (II, pp. 565–568) and the full print-versus-scan collation (415 of 418 agree); Izsépy 1992 no. 64 as the lead for a second text",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1465"
    }
   ],
   "gaps": [
    {
     "item": "106, 109 and 111",
     "blocker": "no-key-material",
-    "detail": "Each names a party once. The Poles, Muscovites and Cossacks respectively fit the context."
+    "detail": "Three code words, each used once, naming parties; the Poles, Muscovites and Cossacks respectively fit the context. The print agrees with the scan; only a second text in the cipher could close them."
    },
    {
     "item": "92/20/50, 526 and 49",
     "blocker": "too-short",
-    "detail": "Single uses supply the beginning of Vyhovsky, the beginning of Khmelnytsky and the ending of dictam."
+    "detail": "Three letter codes, each used once, supplying the beginning of Vyhovsky, the beginning of Khmelnytsky and the ending of dictam. Not a print problem."
    },
    {
     "item": "concordei, iniurint, iteer, sublimen and ala",
     "blocker": "no-key-material",
-    "detail": "Five clerk’s slips confirmed against the scan. Every corrected word counts as a hole under a reconstructed key."
+    "detail": "Five clerk's slips, plain on the scan and printed the same by Szilágyi. Every corrected word counts as a hole under a reconstructed key."
    }
   ],
   "texts": [

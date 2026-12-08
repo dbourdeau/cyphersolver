@@ -32,7 +32,7 @@ What backs the key, and what does not:
 
 Counting. words.tsv has 73 cipher words: 62 read, 11 holes (5 clerk's slips, 3 open code words, 3 doubtful single-use names). 62/73 = 84.9%. With the five slips counted as read under the one-digit rule (README Conventions, 14 Nov 2026) the share would be 67/73 = 91.8%: read in part either way. Every hole is blocked from outside the session (single-use codes, errors in the original), so it is a stopping point.
 
-Szilagyi's volume: the contributor cites Erdely es az eszaki-keleti haboru II, pp. 565-568 (transcription pp. 567-568); the catalogue vetting gives pp. 595-598 (cipher pp. 597-598). Neither was checked against the volume here (archive.org not reachable from the review environment); the page cites the volume without a page.
+Szilagyi's volume: Erdely es az eszakkeleti haboru II (1891), pp. 565-568 (transcription pp. 567-568), as Craig Vander Galien confirmed on 8 Dec 2026 (from issue #1465); the catalogue vetting's pp. 595-598 (cipher pp. 597-598) was wrong. Not re-checked against the volume here (archive.org not reachable from the review environment).
 
 ## Transcription doubts
 
@@ -64,15 +64,15 @@ The final collation adopts 81 in L24 and L25. A separate reviewer retained 87 as
 
 ## Remaining gaps
 
-- 106, 109 and 111 - blocker: no-key-material; Each names a party once. The Poles, Muscovites and Cossacks respectively fit the context.
-- 92/20/50, 526 and 49 - blocker: too-short; Single uses supply the beginning of Vyhovsky, the beginning of Khmelnytsky and the ending of dictam.
-- concordei, iniurint, iteer, sublimen and ala - blocker: no-key-material; Five clerk’s slips confirmed against the scan. Every corrected word counts as a hole under a reconstructed key.
+- 106, 109 and 111 - blocker: no-key-material; three code words used once each. The Poles, Muscovites and Cossacks respectively fit the context. The print cannot close them (Szilagyi agrees with the scan here); a second text in the same cipher could.
+- 92/20/50, 526 and 49 - blocker: too-short; three letter codes used once each, supplying the beginning of Vyhovsky, the beginning of Khmelnytsky and the ending of dictam. Not a print problem; a second text in the cipher would test them.
+- concordei, iniurint, iteer, sublimen and ala - blocker: no-key-material; five clerk's slips, plain on the scan and printed the same by Szilagyi. Every corrected word counts as a hole under a reconstructed key.
 
 ## Escalation
 
-- [x] siblings — The related 1644 letter uses another alphabet. A second text in the 1659 system would test the single-use values.
+- [x] siblings — The related 1644 letter uses another alphabet. A second text in the 1659 system would test the single-use values. Lead (Craig Vander Galien, from issue #1465, 8 Dec 2026): Izsépy 1992, no. 64, Mednyánszky to Rákóczi, 6 November 1659, said to be in cipher; not online, not seen.
 - [x] clear-pages — The surrounding clear Latin establishes the occasion and the earlier route. Neither frame carries a decipherment.
 - [x] known-keys — The 1644 clavis failed on this paragraph.
-- [x] print — Szilágyi supplies figures and clear Latin. The printed groups were collated with frame 62.
+- [x] print — Szilágyi II (1891), pp. 565–568, supplies figures and clear Latin. All 418 groups were collated with the print and with frame 62 (R0003533_00062): 415 agree; at the other three the print has 57, 87, 87 where the scan shows 87, 81, 81 (L04, L24, L25; Transcription doubts). None of the 11 open words is a print problem, so the print cannot close them (Craig Vander Galien, from issue #1465, 8 Dec 2026).
 - [x] key-rebuild — Latin five-grams recovered the homophones. Changes that repair the five slips damage readings elsewhere or lack a second use.
 - [x] retry — An independent five-gram recovery reproduced the substance of the reading.
