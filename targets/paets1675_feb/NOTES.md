@@ -49,6 +49,7 @@ Written at a pivotal moment of the Franco-Dutch War and the Messina Revolt (Febr
 - [x] known-keys: applied Paets's Alphabets A (`8/6`) and B (`3`) from the 1673–1675 series.
 - [x] print: no published edition or decipherment found.
 - [ ] key-rebuild: check 1674–1675 glossed Paets letters in `inv. 385` (scans `0061–0176`) or Fagel cipher inventories (`1.10.29` / `3.01.18`) for codes `150`, `292`, `301`, `366`, and `392`.
+- [ ] retry: not done (waits on the key-rebuild step)
 - [ ] human-check: have a human paleographer spot-check the 741 transcribed tokens on `0152R–0153R`.
 
 ## Maintainer review (8 Dec 2026)
