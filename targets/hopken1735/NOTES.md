@@ -44,6 +44,35 @@ run without glosses reaches only z +5.06 (weak). Two readers on 9 images, 2,193 
 - Not checked: his transcription against the images (none opened here), his sv17 figures, his segmentation. No word has been
   counted as sure, probable or hole, so nothing is claimed as read.
 
+## Round 28 (9 Dec 2026): his comments of 9 Dec on issue #1312 (Zenodo v2)
+
+He sent a held-out test on a new bare passage, a word division of the 131 bare tokens of 00110-00112L, and an updated
+deposit, **Zenodo v2, 10.5281/zenodo.25002877** (9 Dec 2026, concept record 24869541). The new files, checked against the
+deposit's SHA-256 list, are in `contributor_kvant/v2_2026-12-09/` (the PDF report, the solver and the zip of transcriptions
+not kept here).
+
+- **Held-out test, image 00170 (Constantinople, 3 March 1736, duplicate dispatch opening on 00169R).** Both pages carry no
+  interlinear gloss. Two blind readers (`A_00170.tsv`, `B_00170.tsv`), 258 groups each, 252 the same at the same position.
+- **The key was fixed before the passage was chosen, and this is shown from outside his record:** `nyckel_full.tsv` in v2 is
+  byte for byte the file filed here on 5 Dec 2026 (commit 3b364f57a5e, in main's history) and published in Zenodo v1 the same
+  day. 00170 is not among the nine images of v1. The test was not run through `tools/holdout/` (no protocol or manifest was
+  frozen for it, and the measurement is his), so `tools/holdout/check.py` has nothing to check; the order rests on the
+  commit date of the key and the date of the passage's first appearance (his issue comment of 9 Dec 2026, 06:29 UTC).
+- **Replayed here** (`replay/replay_00170.py`, output `replay/replay_00170.out`, own code): the 5 Dec key values 248 of 258
+  groups (96.1%, his figure). Scored with the repository's `sv-modern` letters model, the real key beats all 1,000
+  shuffles of its values (z = +4.75; his own 1600s model gives +10.75, not re-run). The decode reads as Swedish with no
+  refitting: "han Bonneval för den wör[1001]d han [1708]ser för ... samt wänskap för oss sade sig ei", "Ryssland och det
+  ottomanske riket ... perpetuelle [1684]n förnyad". This is the first held-out test of this key on a bare page.
+- **His count of 00170:** 101 cipher words, 93 sure, 6 probable (each with one code not in the key: 1001, 1708, 1684, 1188,
+  1014, 1099/1669), 2 holes. Under the read bar probables are holes: 93 of 101 = 92.1%. The values he now gives those codes
+  (1001 na, 1708 hy, 1684 fred, 1188 hwar, 1014 tt) come from this passage and are not covered by the test.
+- **The 131 bare tokens of 00110-00112L** (`hopken_1735_00110_00112L_bare131.tsv`): 48 words, 47 sure, 1 probable (1093).
+  Not recounted here; the file gives each span with its groups.
+- Not done: his transcription of 00170 against the image; the rest of the volume.
+
+The target stays in progress: the key is partial (codes still met for the first time in each new passage), and the volume
+has further cipher passages (images 43, 152, 165, 193, 234, 302 and others).
+
 ## What stays open
 
 See Remaining gaps. A fair test is the next bare passage of the volume (leads id 1770 lists cipher lines at about images 43,
@@ -51,7 +80,8 @@ See Remaining gaps. A fair test is the next bare passage of the volume (leads id
 
 ## Remaining gaps
 
-- The 131 bare tokens of 00110-00112L and the bare spans of the other six images: decoded, not cut into words - blocker: no-key-material (needs a reader's word division and a count by the 19 Nov rule; the key itself is partial)
+- The bare spans of the other six images: decoded, not cut into words (00110-00112L now divided by the contributor, 47 of 48 words sure, not recounted here) - blocker: open-codes
+- Image 00170 (3 March 1736): 93 of 101 cipher words read with the frozen key, 6 words each with one code first met there, 2 holes - blocker: open-codes
 - Code values he marks by context only (rare codes shown in brackets in `avkodning_1735_nov17.txt`) - blocker: open-codes
 - The rest of volume I/9/20 (about 390 images, cipher at images 43, 152, 165, 193 and others) - blocker: not-attempted
 - Whether the key of this volume continues into R0003582 (58 of 122 shared groups agree) - blocker: no-key-material
@@ -62,7 +92,7 @@ See Remaining gaps. A fair test is the next bare passage of the volume (leads id
 - [x] siblings: `hopken1739` (R0003582) and `hopken1740` read here; key tables compared (58 of 122 shared groups the same).
 - [x] clear pages: the interlinear gloss of 00110-00111 is already used by the contributor's key (471 tokens).
 - [ ] known keys: none found beyond the sibling volumes; no Riksarkivet key volume checked.
-- [ ] retry: a fresh held-out decode of the bare passages at images 152-193 once the contributor or a reader transcribes them.
+- [x] retry: fresh held-out decode of image 00170 (3 March 1736) with the 5 Dec key unchanged, 248 of 258 groups valued, beats 1,000 shuffles (round 28).
 
 ## Credits
 
