@@ -640,6 +640,16 @@
    "kind": "transcription",
    "what": "Berlin on 27 May. The unchanged key supplies Danois, Scanie and, after independent image correction, Pologne. Courland for 160 and the tsar for 279, proposed from context, are supported by matching words in the contemporary dispatch. The opening score is exploratory. See may/README.md.",
    "result": "worked"
+  },
+  {
+   "kind": "reading",
+   "date": "2026-12-09",
+   "what": "Andrew Beling (PR #1585): three Loss letters of 11, 18 and 25 Aug 1716 decoded with key v1 unchanged under a protocol hashed before decoding (local file times only): strict word cover 0.941, 0.923 and 0.974, each above 1,000 shuffled keys (max 0.660-0.709); two blind AI transcriptions per letter and two later independent ones. verify.py rerun at review with the pinned lexicon: all as recorded. Not counted in the eight-reading word share.",
+   "result": "worked",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ]
   }
  ],
  "outcome": {
@@ -715,6 +725,13 @@
     "date": "2026-12-05",
     "note": "Andrew Beling, with AI agents: two transcriptions of every passage read, settled on the images.",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/1328"
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "date": "2026-12-09",
+    "note": "Andrew Beling, with AI agents: the three Loss letters of August 1716 transcribed and decoded with key v1 (loss-aug1716/)",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1585"
    }
   ],
   "gaps": [
@@ -1173,6 +1190,75 @@
      "date": "2026-12-05",
      "reader_kind": "model",
      "note": "Read as French sentences against september/READING.md: the edited reading of the report on the generals' written opinions and the order to Repnin is coherent and agrees with Whitworth's account quoted from Gillam (not checked here against the British folios). Grade B: opening, a minister's name and several high numbers are uncertain; no counted word share; no person has checked the transcription."
+    }
+   },
+   {
+    "doc": "03-0311",
+    "label": "11 Aug 1716, Loss to Flemming, Copenhagen (chancery copy), Loc. 00695/03 ff. 247r-v",
+    "transcription": [
+     "loss-aug1716/transcription/03-0311_settled.tsv",
+     "loss-aug1716/transcription/raw/03-0311_A.tsv",
+     "loss-aug1716/transcription/raw/03-0311_B.tsv"
+    ],
+    "decryption": "loss-aug1716/decryption/03-0311.txt",
+    "reading": "loss-aug1716/README.md",
+    "translation": "loss-aug1716/README.md",
+    "language": "fr",
+    "state": "read in part",
+    "summary": "Loss fears that the sentence in the Cavanac affair will not seem severe enough to the Czar, that Spinola, slandered as bribed, may give a false report to clear himself, and that the Czar may send new orders to his ambassador in Poland; the English will not have Wismar razed before the Russians leave Mecklenburg.",
+    "note": "Key v1 unchanged (PR #1585, Andrew Beling); strict word cover 0.941 (400/425) against a shuffled maximum of 0.660; no read-bar word share counted. Values outside key v1 and the name code 287 are holes.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 29)",
+     "date": "2026-12-09",
+     "reader_kind": "model",
+     "note": "Read the cipher passages in loss-aug1716/README.md against decryption/03-0311.txt: coherent French ('je crains beaucoup que la sentence susdite, toute juste qu'elle est, ne soit pas assez vigoureuse dans les yeux du Czar'), with scattered holes (yeu[x], asse[z], [287]) and clerk's slips kept. B: the clear text is a single reading and several values are inferred; images not seen by this reviewer."
+    }
+   },
+   {
+    "doc": "03-0399",
+    "label": "18 Aug 1716, Loss, Copenhagen, cipher page (chancery copy), Loc. 00695/03 f. 314v",
+    "transcription": [
+     "loss-aug1716/transcription/03-0399_settled.tsv",
+     "loss-aug1716/transcription/raw/03-0399_A.tsv",
+     "loss-aug1716/transcription/raw/03-0399_B.tsv"
+    ],
+    "decryption": "loss-aug1716/decryption/03-0399.txt",
+    "reading": "loss-aug1716/README.md",
+    "translation": "loss-aug1716/README.md",
+    "language": "fr",
+    "state": "read in part",
+    "summary": "Loss reports discontent among the Czar's ministers against the King of Prussia, whose friendship one of them calls unreliable, and hopes the Czar will help bring the Polish confederates to reason so that the credit is his alone.",
+    "note": "Key v1 unchanged; strict word cover 0.923 (179/194) against a shuffled maximum of 0.676; six groups under a pen stroke unread; the last clause not fully understood.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 29)",
+     "date": "2026-12-09",
+     "reader_kind": "model",
+     "note": "Read the passages in loss-aug1716/README.md against decryption/03-0399.txt: coherent French on the discontent against the King of Prussia ('la conduite du [196] à l'égard du Czar faisait assez juger qu'il y avait peu de fond à faire sur l'amitié de [196]'); the final clause ('pour qu'en [n]ous lu[101] a[x]ions à lu[129] seul l'obligation') stays unclear. B: holes and slips in most sentences."
+    }
+   },
+   {
+    "doc": "04-0078",
+    "label": "25 Aug 1716, [Loss] to Flemming, second letter of that date (chancery copy), Loc. 00695/04 ff. 60v-61r",
+    "transcription": [
+     "loss-aug1716/transcription/04-0078_settled.tsv",
+     "loss-aug1716/transcription/raw/04-0078_A.tsv",
+     "loss-aug1716/transcription/raw/04-0078_B.tsv"
+    ],
+    "decryption": "loss-aug1716/decryption/04-0078.txt",
+    "reading": "loss-aug1716/README.md",
+    "translation": "loss-aug1716/README.md",
+    "language": "fr",
+    "state": "read in part",
+    "summary": "Shafirov admits that during someone's absence [283] may have ordered Dashkov to flatter the Polish confederates; [287] took a great risk in sending General Renne into Poland before the break between the Emperor and the Porte.",
+    "note": "Writer inferred from content. Key v1 unchanged; strict word cover 0.974 (110/113) against a shuffled maximum of 0.709; run 2 group 22 doubtful (26 d or 76 r).",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 29)",
+     "date": "2026-12-09",
+     "reader_kind": "model",
+     "note": "Read the four cipher runs in loss-aug1716/README.md against decryption/04-0078.txt: coherent French ('[283] qui étoit une bête eût donné des ordres à', 'les dispositions où étoient les esprits à la cour du [279] à cet égard') with clerk's slips (ceaucoup, esqrits) and the doubtful group 26/76. B: short passages, name codes unvalued."
     }
    }
   ],
