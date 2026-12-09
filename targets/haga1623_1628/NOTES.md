@@ -1,7 +1,8 @@
 # Cornelis Haga (Constantinople) to the States General, 1623–1628: catalogue 4521–4524, 4543–4546, key R2118
 
-Status: in progress (maintainer review, 9 Dec 2026: the second 1623 unit is sampled only and the 27 Nov 1627 block
-runs on to an unseen scan; both are workable). Contributor's summary: all eight catalogued units transcribed sign by sign and read with the 1620 key (DECODE R2118) exactly as given in
+Status: read in part (write-up sweep, 9 Dec 2026). Seven of the eight catalogued units meet the read bar; 4545 is read in part
+(torn corner). The second 1623 unit (sampled only) and the end of the 27 Nov 1627 block are not transcribed: the Nationaal
+Archief image server refused this session's connections, so both are blocked from outside here (see Remaining gaps). Contributor's summary: all eight catalogued units transcribed sign by sign and read with the 1620 key (DECODE R2118) exactly as given in
 `../haga1620/KEY_ALPHABET.md` and `KEY_NOMENCLATOR.md`. Seven units meet the read bar; 4545 is read in part (a torn corner
 removes the ends of lines 1–10; lines 11–24 read at 96.7 %). No sign outside the 1620 alphabet occurs from 1623 to 1628,
 so there is no key extension. A nomenclator hypothesis on code (43) is given below.
@@ -16,10 +17,10 @@ here).
 |---|---|---|---|---|---|
 | 4543 | 19 Aug 1623 | 6897_0473 r + 0474 l (A), collated with 0474 r – 0475 r (B) | 441 | 98.0 % | read |
 | 4543 (2nd unit) | [Aug 1623] | 6897_0471 r, first 7 lines only | 47 | 100 % | sample |
-| 4521 | 15 May 1625 | 6898_0281 r | 162 | 98.1 % | read |
+| 4521 | 15 May 1625 | 6898_0281 r | 162 | 95.7 % (98.1 % before the 9 Dec recount) | read |
 | 4522 | 15 Nov 1625 | 6898_0273 r (0274 is a second photograph of 0273) | 190 | 97.4 % | read |
 | 4522 (enclosure) | 2 Sep 1625 | 6898_0275 l + r, Latin in cipher: Ferdinand II to Gabriel Bethlen | 253 | 97.6 % | read |
-| 4523 (preceding unit) | [Sep 1626] | 6898_0284 l + r upper (opening on the previous scan) | 357 | 98.9 % | read |
+| 4523 (preceding unit) | [Sep 1626] | 6898_0284 l + r upper (opening on the previous scan) | 357 | 98.3 % (98.9 % before the 9 Dec recount) | read |
 | 4523 | 19 Sep 1626 | 6898_0284 r lower + 0285 l, collated with 0389 r | 217 | 100 % (97.7 % on the main witness alone) | read |
 | 4524 | 3 Oct 1626 | 6898_0390 l | 169 | 99.4 % | read |
 | 4544 | 16 Nov 1627 | 6899_0028 r upper | 183 | 99.5 % | read |
@@ -116,28 +117,37 @@ a safe conduct through Buda, fits either numbering. Offered as a hypothesis for 
 - The (43) hypothesis is not adopted in `../haga1620/KEY_NOMENCLATOR.md`; it needs the uncropped key photograph.
 - Catalogue: the leads stay `partly_read` in `research/leads.json` until the target is finished.
 
+## Write-up sweep (9 Dec 2026)
+
+- The Nationaal Archief image server (service.archief.nl) and www.nationaalarchief.nl were refused by this session's
+  network policy too, so the two untranscribed pieces are blocked from outside here; the target is written up as read
+  in part (`docs/haga1623-1628.html`).
+- Readings compared letter by letter with the transcriptions (the key's output). Unmarked departures now marked as
+  {probable}: 4521 ten {eersten} and {een} (a doubled n dropped twice), {co-}{ncluderen} (a doubtful extra o dropped);
+  4523 unit A {iae-}ren (e supplied) and {christ-}enen (doubled t dropped). Put back to the written form: 4524 *soude*
+  (the reading had *souden*; the subject is singular), 4546 *nietiegenstaende*. The departures in 4523 and 4543 come
+  from their second witnesses and are listed in the collation lines of the transcription files.
+- Recount: 4521 155 of 162 (0.957), 4523 unit A 351 of 357 (0.983); the catalogued units 2,281 of 2,341 sure words
+  (0.974); 37 words marked probable.
+- Leads 4521-4524, 4543-4546 closed in `research/leads.json` with `--close` (read; 4543 and 4545 partly read).
+
 ## Transcription doubts
 
-- `2` plain vs looped (s / l, throughout) - read: by sense; checked: decode; the one frequent look-alike pair, as in
-  1620; not yet checked on enlarged images in review (image server unreachable here).
-- copyists' slips ("ende se porta", "groetilic", "eeffecten", "secundes", "allegder", "gesoecondeert", "princips",
-  "seicentesimo") - read: kept in the transcriptions, normalised as {probable} in the readings; checked: image,
-  decode, transcription (second witness for 4543 and 4523); the contributor's list under Key observations.
+- `2` plain vs looped (s / l, throughout) - read: by sense; checked: image (the contributor's enlarged strips, where in doubt), decode; the one frequent look-alike pair, as in 1620; not re-checked on the images in review (image server unreachable here), so the doubtful ones stay {probable}.
+- copyists' slips ("ende se porta", "groetilic", "eeffecten", "secundes", "allegder", "gesoecondeert", "princips", "seicentesimo") - read: kept in the transcriptions, normalised as {probable} in the readings; checked: image, decode, transcription (second witness for 4543 and 4523); the contributor's list under Key observations.
 
 ## Remaining gaps
 
 - 4545, ends of lines 1-10 - blocker: illegible; the upper-right corner is torn away, no duplicate found.
-- 4543 second cipher unit (6897_0471 r - 0472) - blocker: not-attempted; first 7 lines only, the rest is on the scans.
-- 27 Nov 1627 block below 4544 - blocker: not-attempted; runs on to the next scan of inv. 6899.
-- About 30 words marked {probable} across the set - blocker: open-codes; copyists' slips and look-alike signs.
+- 4543 second cipher unit (6897_0471 r - 0472), all but its first 7 lines - blocker: needs-physical-access; the scans are on the Nationaal Archief IIIF server (service.archief.nl), which refused the connections of the maintainer review and of the write-up sweep on 9 Dec 2026; a session that reaches it can transcribe the rest with the same key.
+- 27 Nov 1627 block below 4544, its continuation - blocker: needs-physical-access; it runs on to the next scan of inv. 6899, on the same unreachable server; Daniel Bourdeau notes a contemporary decipherment of it, not located.
+- 37 words marked {probable} across the catalogued units (copyists' slips kept as written, look-alike 2-signs decided by sense) - blocker: needs-physical-access; the look-alike signs can only be settled on the enlarged scans (unreachable here); the copyists' slips are in the manuscript and stay holes.
 
 ## Escalation
 
 - [x] siblings: 4543 and 4523 collated with their second witnesses; haga1620 (R2113, R2115) in the same key.
-- [x] clear-pages: none found with these units; Daniel notes a contemporary decipherment of the 27 Nov 1627 block,
-  to be located.
+- [x] clear-pages: none found with these units; Daniel notes a contemporary decipherment of the 27 Nov 1627 block, to be located.
 - [x] known-keys: R2118 fits every unit with no change.
 - [x] print: Heeringa and Van Oordt checked by Daniel (none for these blocks); Loketkas 12578.14 has no public scans.
 - [n/a] key-rebuild: no sign outside the 1620 key occurs; the (43) numbering is a hypothesis for the key file.
-- [ ] retry: the second 1623 unit and the end of the 27 Nov 1627 block remain to be transcribed.
-
+- [n/a] retry: no key extension to retry with (the 1620 key fits unchanged); the two untranscribed pieces need the scans, which this session cannot reach (write-up sweep, 9 Dec 2026: service.archief.nl refused by the network policy).
