@@ -231,6 +231,12 @@
    "kind": "reading",
    "what": "Checked 30 code words and values absent or misplaced in the OCR index on the page images of Slater 1890 (e.g. fascinated 8834 -> extending 8634, utensil 23191 -> unfriendly 22991, interchange 12101 -> injured); rewrote the readings from the key output with the cipher words marked.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Maintainer review (round 27, 9 Dec 2026): every code word of the four alignments re-looked up in the index plus patch (all values agree, apart from inflections); four patch ranks checked on the LoC page images (fascinated 8834, paying 16139, utensil 23191; pay 16137); paying 16139 added to the patch (the decryption had paragon+ing for it); three context values in 6206 marked as holes ([?so], [?no] x2): 6206 108/113 (0.956), all four 516/534 (0.966). RFC 3161 token of PREREG-6206.md verified with openssl (hash matches, 2026-12-08 22:58:25 GMT).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -242,9 +248,9 @@
    "transcription"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading_*.md: words inside the cipher marks and the holes among them (6186 272/280, 6193 124/128, 6206 111/113, 6202 12/13), counted by script",
+  "fraction_read_source": "reading_*.md: words inside the cipher marks and the holes among them (6186 272/280, 6193 124/128, 6206 108/113, 6202 12/13), counted by script",
   "fraction_read_unit": "words",
-  "fraction_read": 0.972,
+  "fraction_read": 0.966,
   "verification": [
    "key confirms",
    "historical consistency"
@@ -293,6 +299,11 @@
     "detail": "hamarum is not a Slater word (Ham is 10457); vortex gives vehemence."
    },
    {
+    "item": "6206: [?make], [?If], [?so], [?no] x2",
+    "blocker": "open-codes",
+    "detail": "mastication and Implores give maker and Idyl; sparsley is the copyist's spelling of sparsely (gives so); occultation gives not where the sense wants no (twice). Values taken from context, counted as holes."
+   },
+   {
     "item": "6202: nosbig",
     "blocker": "open-codes",
     "detail": "Not a Slater word; probably a name."
@@ -319,11 +330,11 @@
     "summary": "Hill answers Stephen's cable: the Duluth & Winnipeg line had been pushed east from Crookston towards Superior, it carries no iron traffic, Van Horne paid half a million for worthless stock and has deceived Stephen; the Canadian Pacific plan to reach the Soo line's Regina extension would force the Great Northern to retaliate. 272 of 280 cipher words read (0.971).",
     "reading_review": {
      "grade": "A",
-     "by": "Claude Opus 5.5 (contributor side, to be confirmed by the reviewer)",
+     "by": "Claude Opus 5.5, maintainer review (round 27), a separate session from the contributor's",
      "reader_kind": "model",
-     "independent": false,
+     "independent": true,
      "date": "2026-12-09",
-     "note": "Coherent English throughout, read word for word from the key output; eight holes: six code words whose value gives no sense here or which are not Slater words as copied (render, outbidding, approximately, parleyings, metal, buckle) and two supplied words ([?us] for the typo 'viscious', [?Yankee] where Alice gives Yankee)."
+     "note": "Re-read as sentences against decryption_6186.txt: coherent English with eight scattered holes. paying = 16139 (checked on the LoC page image) gives parallel. Contributor's own grade was A (not independent)."
     }
    },
    {
@@ -341,11 +352,11 @@
     "summary": "Hill recalls that Stephen called Cameron an adventurer, offers proof from a South Shore officer, recalls Van Horne selling the Great Northern's Pacific business behind its back, and proposes that the South Shore and the Canadian Pacific agree not to build the western extension. 124 of 128 cipher words read (0.969).",
     "reading_review": {
      "grade": "A",
-     "by": "Claude Opus 5.5 (contributor side, to be confirmed by the reviewer)",
+     "by": "Claude Opus 5.5, maintainer review (round 27), a separate session from the contributor's",
      "reader_kind": "model",
-     "independent": false,
+     "independent": true,
      "date": "2026-12-09",
-     "note": "Coherent English; four holes: hamarum and vortex (values without sense), [?Sand] before McDonald & Co., [?will] where the copy has Asa (= with)."
+     "note": "Re-read as sentences: coherent English, four holes. Contributor's own grade was A (not independent)."
     }
    },
    {
@@ -358,16 +369,16 @@
     "language": "en",
     "cipher_markup": "⟦⟧",
     "cipher_words": 113,
-    "holes": 2,
-    "read_share": 0.982,
-    "summary": "Hill stands by his statements on the mineral road and its western extension, says the Great Northern's Crookston line is being pushed to Lake Superior, regrets that a long association may end in bitterness and asks Stephen to wire briefly if the matter cannot be arranged between the companies. 111 of 113 cipher words read (0.982).",
+    "holes": 5,
+    "read_share": 0.956,
+    "summary": "Hill stands by his statements on the mineral road and its western extension, says the Great Northern's Crookston line is being pushed to Lake Superior, regrets that a long association may end in bitterness and asks Stephen to wire briefly if the matter cannot be arranged between the companies. 108 of 113 cipher words read (0.956).",
     "reading_review": {
      "grade": "A",
-     "by": "Claude Opus 5.5 (contributor side, to be confirmed by the reviewer)",
+     "by": "Claude Opus 5.5, maintainer review (round 27), a separate session from the contributor's",
      "reader_kind": "model",
-     "independent": false,
+     "independent": true,
      "date": "2026-12-09",
-     "note": "Coherent English; two holes, both copyist's slips seen on the image: Implores ([?If], Implorer = if) and mastication ([?make])."
+     "note": "Re-read as sentences: coherent English. Five holes: [?make], [?If], and three marked in review: [?so] (sparsley, not a Slater spelling) and [?no] twice (occultation gives not). Contributor's own grade was A (not independent)."
     }
    },
    {
@@ -386,11 +397,11 @@
     "summary": "Hill tells Daly that he has seen Conrad's brother at Great Falls, who promises to do what he can; someone (nosbig, unread) will be over in the morning. Montana Senate fight of January 1893.",
     "reading_review": {
      "grade": "A",
-     "by": "Claude Opus 5.5 (contributor side, to be confirmed by the reviewer)",
+     "by": "Claude Opus 5.5, maintainer review (round 27), a separate session from the contributor's",
      "reader_kind": "model",
-     "independent": false,
+     "independent": true,
      "date": "2026-12-09",
-     "note": "Short text read by the floor (13 cipher words, one hole: nosbig, not a Slater word). K = 400 here."
+     "note": "Short text under the floor: 13 cipher words, one hole (nosbig). Contributor's own grade was A (not independent)."
     }
    }
   ],
