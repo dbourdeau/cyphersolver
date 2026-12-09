@@ -1,0 +1,32 @@
+# CV-313d — validation croisée « une dépêche laissée de côté » (apprentissage : toutes les autres unités, départ table v2 + alignement indépendant de zéro ; 12 itérations ; métrique mesure_mono adoptée, graine 1800)
+# N° 17 n'entre dans aucune ligne. 4 variantes de sous-table essayées sur les mêmes 6 blocs (chemins multiples) : sûr+probable, sûr seul, sûr + probable k>=2, ratio>=0,75. Retenue : sûr seul (5 PASS / 5 concluants ; J29 trop court).
+## sûr+probable
+J29	sûr=321	prob=270	down=127	groupes=138 table=591 couverture=0.3188 lettres_clair=397 lettres_decodees=137 S_mono=0.8394 temoins_max=0.2632 temoins_moy=0.1487 ecart_max=+0.5763 -> NON CONCLUANT
+U248	sûr=290	prob=234	down=115	groupes=719 table=524 couverture=0.4993 lettres_clair=2335 lettres_decodees=1084 S_mono=0.8137 temoins_max=0.2328 temoins_moy=0.1931 ecart_max=+0.5808 -> ECHEC
+U500	sûr=297	prob=254	down=125	groupes=509 table=551 couverture=0.5305 lettres_clair=1814 lettres_decodees=897 S_mono=0.9119 temoins_max=0.2273 temoins_moy=0.1944 ecart_max=+0.6846 -> PASS
+U510a	sûr=272	prob=266	down=110	groupes=645 table=538 couverture=0.5116 lettres_clair=2067 lettres_decodees=1065 S_mono=0.8695 temoins_max=0.2197 temoins_moy=0.1882 ecart_max=+0.6498 -> PASS
+U518	sûr=307	prob=263	down=112	groupes=329 table=570 couverture=0.4894 lettres_clair=980 lettres_decodees=481 S_mono=0.8857 temoins_max=0.2315 temoins_moy=0.1663 ecart_max=+0.6542 -> PASS
+U523	sûr=306	prob=267	down=117	groupes=401 table=573 couverture=0.5212 lettres_clair=1306 lettres_decodees=662 S_mono=0.8353 temoins_max=0.2299 temoins_moy=0.1769 ecart_max=+0.6054 -> ECHEC
+## variantes
+sur	J29	table=321 couverture=0.2681 lettres_decodees=109 S_mono=0.8532 temoins_max=0.3223 temoins_moy=0.1463 ecart_max=+0.5309 -> NON CONCLUANT
+sur	U248	table=290 couverture=0.3505 lettres_decodees=781 S_mono=0.8528 temoins_max=0.2716 temoins_moy=0.2233 ecart_max=+0.5812 -> PASS
+sur	U500	table=297 couverture=0.3772 lettres_decodees=655 S_mono=0.9496 temoins_max=0.2772 temoins_moy=0.2291 ecart_max=+0.6724 -> PASS
+sur	U510a	table=272 couverture=0.3178 lettres_decodees=693 S_mono=0.9336 temoins_max=0.2882 temoins_moy=0.2246 ecart_max=+0.6455 -> PASS
+sur	U518	table=307 couverture=0.3040 lettres_decodees=313 S_mono=0.9521 temoins_max=0.2661 temoins_moy=0.1839 ecart_max=+0.6860 -> PASS
+sur	U523	table=306 couverture=0.3117 lettres_decodees=409 S_mono=0.8851 temoins_max=0.2741 temoins_moy=0.2002 ecart_max=+0.6110 -> PASS
+k2	J29	table=437 couverture=0.2971 lettres_decodees=124 S_mono=0.8710 temoins_max=0.3023 temoins_moy=0.1547 ecart_max=+0.5686 -> NON CONCLUANT
+k2	U248	table=373 couverture=0.4659 lettres_decodees=1004 S_mono=0.8386 temoins_max=0.2584 temoins_moy=0.2095 ecart_max=+0.5803 -> ECHEC
+k2	U500	table=401 couverture=0.5088 lettres_decodees=841 S_mono=0.9203 temoins_max=0.2544 temoins_moy=0.2128 ecart_max=+0.6660 -> PASS
+k2	U510a	table=377 couverture=0.4589 lettres_decodees=930 S_mono=0.9032 temoins_max=0.2533 temoins_moy=0.2067 ecart_max=+0.6499 -> PASS
+k2	U518	table=411 couverture=0.4468 lettres_decodees=431 S_mono=0.9026 temoins_max=0.2516 temoins_moy=0.1808 ecart_max=+0.6510 -> PASS
+k2	U523	table=410 couverture=0.4589 lettres_decodees=578 S_mono=0.8356 temoins_max=0.2407 temoins_moy=0.1881 ecart_max=+0.5949 -> ECHEC
+ratio	J29	table=412 couverture=0.1812 lettres_decodees=74 S_mono=0.8649 temoins_max=0.3636 temoins_moy=0.1485 ecart_max=+0.5012 -> NON CONCLUANT
+ratio	U248	table=381 couverture=0.3074 lettres_decodees=686 S_mono=0.8120 temoins_max=0.2813 temoins_moy=0.2128 ecart_max=+0.5307 -> ECHEC
+ratio	U500	table=403 couverture=0.3124 lettres_decodees=571 S_mono=0.9422 temoins_max=0.2748 temoins_moy=0.2171 ecart_max=+0.6674 -> PASS
+ratio	U510a	table=386 couverture=0.3039 lettres_decodees=664 S_mono=0.8991 temoins_max=0.2766 temoins_moy=0.2080 ecart_max=+0.6225 -> PASS
+ratio	U518	table=408 couverture=0.2827 lettres_decodees=305 S_mono=0.9016 temoins_max=0.2529 temoins_moy=0.1744 ecart_max=+0.6487 -> PASS
+ratio	U523	table=428 couverture=0.3342 lettres_decodees=447 S_mono=0.8814 temoins_max=0.2617 temoins_moy=0.1956 ecart_max=+0.6197 -> PASS
+## simulation page manquante (U510a, table sûr seul, v0513 d retirée = 214 groupes)
+complet : S_mono=0.9336 témoins max 0.2882 PASS
+sans bouche-trou : S_mono=0.5894 témoins max 0.3312 ECHEC
+avec 196 bouche-trous 000 : S_mono=0.9335 témoins max 0.3164 PASS
