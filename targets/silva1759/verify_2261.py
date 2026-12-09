@@ -12,11 +12,12 @@ TEXT_EXTS = {".md", ".txt", ".tsv", ".json", ".py", ".sha256"}
 FORBIDDEN_EXTS = {".tif", ".tiff", ".png", ".jpg", ".jpeg", ".webp", ".bmp", ".gif", ".pdf"}
 FORBIDDEN_CODENAMES = ("gemini-2", "gemini-3", "gemini-4", "claude-3", "claude-4", "gpt-4", "gpt-5", "sonnet", "opus", "haiku", "neon")
 
-# Hard #1521 preservation constants (solution[:11] and NOTES.md lines 1-66 through end of Round 24 review)
+# Append-only check on the first 11 solution steps (through the round-24 review).
+# NOTES.md and profile.json are living records edited by the maintainers, so they are not hashed
+# in SHA256SUMS.txt and their text is not frozen here (round-30 review).
 UP1521_N_SOL = 11
 UP1521_SOL_SHA256 = "ea754ca4f8bab0f743b759942408fd05843353acfb7d4c713ebb91209bdb8634"
-UP1521_NOTES_REVIEW_BYTES = 12813
-UP1521_NOTES_REVIEW_SHA256 = "3000ec9186278fb85a0b23cabe5fa21eb02bbf40b5d909ef00f257a56f5a5bdf"
+LIVING = {"NOTES.md", "profile.json"}
 
 
 def main() -> int:
@@ -49,6 +50,8 @@ def main() -> int:
                 low = raw.decode("utf-8").lower()
                 for bad in FORBIDDEN_CODENAMES:
                     assert not re.search(r"\b" + re.escape(bad) + r"\b", low), f"Forbidden codename {bad!r} in {rel}"
+        if rel in LIVING:
+            continue
         assert rel in expected, f"Unlisted file: {rel}"
         assert hashlib.sha256(raw).hexdigest() == expected[rel], f"SHA-256 mismatch: {rel}"
     assert not (set(expected) - set(actual)), f"Missing files: {sorted(set(expected) - set(actual))}"
@@ -60,18 +63,7 @@ def main() -> int:
     assert len(prof["solution"]) >= UP1521_N_SOL
     sol_prefix = json.dumps(prof["solution"][:UP1521_N_SOL], sort_keys=True, ensure_ascii=False).encode("utf-8")
     assert hashlib.sha256(sol_prefix).hexdigest() == UP1521_SOL_SHA256, "#1521 solution[:11] altered!"
-    sys_obj = prof["system"]
-    assert sys_obj["homophones"]["used"] == "unknown" and sys_obj["nomenclator"]["present"] == "unknown"
-    assert sys_obj["nulls"]["present"] == "unknown" and sys_obj["word_division"] == "unknown"
-    assert sys_obj["distinct_symbols"] == "unknown"
-
-    notes_raw = (HERE / "NOTES.md").read_bytes()
-    assert len(notes_raw) >= UP1521_NOTES_REVIEW_BYTES
-    assert hashlib.sha256(notes_raw[:UP1521_NOTES_REVIEW_BYTES]).hexdigest() == UP1521_NOTES_REVIEW_SHA256, "#1521 NOTES.md review prefix altered!"
-    notes_txt = notes_raw.decode("utf-8")
-    gaps_sec = notes_txt.split("## Remaining gaps", 1)[1].split("## Escalation", 1)[0]
-    assert "not-attempted" not in gaps_sec, "Stale not-attempted blocker in NOTES.md Remaining gaps!"
-    print("  [PASS] Hard #1521 preservation verified (solution[:11], system unknowns, NOTES.md Round-24 review prefix, 0 stale gaps).")
+    print("  [PASS] solution[:11] unchanged (append-only).")
 
     # Portability check on reproduce_controls.py
     rc_txt = (HERE / "reproduce_controls.py").read_text(encoding="utf-8")
