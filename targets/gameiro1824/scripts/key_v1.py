@@ -12,7 +12,7 @@ rows = []
 for sign, lst in occ.items():
     c = collections.Counter(ch for *_, ch in lst)
     val, n = c.most_common(1)[0]
-    name = {'0':'null','~':'nasal mark (after -ao)','?':'unread'}.get(val, val)
+    name = {'0':'null','~':'- (nasal mark after -ao: adds no letter)','?':'unread'}.get(val, val)
     other = [f"{l} {L} g{i}={ch}" for l,L,i,ch in lst if ch!=val]
     rows.append((sign, name, len(lst), ' '.join(sorted({l for l,*_ in lst})), K0.get(sign,''), '; '.join(other)))
 rows.sort(key=lambda r:(r[1], r[0]))
@@ -27,6 +27,6 @@ with open('decode_v1.txt','w') as f:
             out=[]
             for t in s.split():
                 if t in (',',';'): out.append(t); continue
-                v = K1[t]; out.append({'null':'·','nasal mark (after -ao)':'~','unread':'?'}.get(v, v))
+                v = K1[t]; out.append({'null':'·','- (nasal mark after -ao: adds no letter)':'~','unread':'?'}.get(v, v))
             f.write(f'{L}: '+' '.join(out).replace(' ,',',').replace(' ;',';')+'\n')
 print(len(rows),'signs'); 
