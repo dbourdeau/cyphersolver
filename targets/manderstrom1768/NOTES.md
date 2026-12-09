@@ -1,7 +1,5 @@
 # Christopher Manderström to Duke Karl, Stockholm, 27 October 1768: Swedish syllabary cipher postscript with its gloss (Riksarkivet K 370)
 
-Status: in progress
-
 Stockholm, Riksarkivet, *Kungliga arkiv, Hertig Karl d.y.*, SE/RA/710003/03/010/K 370 (image series A0073765, Public
 Domain Mark), images 00039-00040. A plain Swedish letter (00039 to 00040 left, dated *Stockh. d. 27. Oct. 1768*, signed
 *C: Manderström*) about a commission at the goldsmith Suther's workshop, run by Hr. Halk; on 00040 right, twelve lines of
@@ -10,8 +8,6 @@ three-digit groups with the decipherment written under every line in another han
 **Contributed by Viktor Kvant (GitHub Precatio, with AI agents), issue #1556, 9 Dec 2026**, with a Zenodo deposit:
 10.5281/zenodo.25002845 (downloaded 9 Dec 2026, SHA256SUMS checked; PDF report not copied). Files in `contributor_kvant/`.
 
-Status reason: the target is read (all 46 cipher words are in the contemporary gloss), but the site write-up is not done in
-this round. It is low priority under README Conventions (a contemporary decipherment transcribed, its table rebuilt).
 
 ## The system (his table, `key.tsv`)
 
@@ -31,7 +27,13 @@ this round. It is low priority under README Conventions (a contemporary decipher
   has it; line 11 begins with 319 (blotted, his reader B saw 399).
 - `decryption.txt` is the table applied to the transcription, unedited: it gives the gloss word for word up to spelling
   (raka/råka, fran/från, namde/nämde, glommer/glömmer, van/vänn, koreset/korset, henn*e/henne).
-- 46 cipher words, all read from the gloss: read share 1.0.
+- 46 cipher words, all given by the gloss. `docs/_replay.py`: the key reproduces the reading with 909 declared as va or
+  wa (*Wanoch*) and two marked letters, *ko[r]set* (the writer's 818, re, where the gloss has r) and *de[t]* (827, see
+  Transcription doubts); `reading.txt` spells *til*
+  and *vän* as the cipher does (the gloss has *till*, *vänn*). Read share 0.962 of 51 words by
+  `research/reading_audit/v10_relabel.py`, the two marked letters counted as holes although the gloss gives both words.
+- Statistical test (`docs/_validate.py`, sv-modern): underdetermined (162 tokens, 2.7 per type); a syllabary this short
+  cannot be told from a fitted key by a letter model. The gloss is the verification.
 
 Outcome: **read from existing decipherment**, class read, key recovered (rebuilt from the gloss), codes open 0.
 
@@ -60,7 +62,11 @@ checked here.
 - 507 (line 6) - read: 507; checked: image, decode, transcription (his reader B: "unmistakably 507"); a writer's slip for 707, the gloss has *henne*
 - 818 (line 7) - read: 818; checked: image, decode; the gloss has *korset*, a writer's slip
 - 319 (line 11, first group) - read: 319; checked: image, decode, transcription (B saw 399, blotted); *frånvarande* wants de = 319
-- struck group (line 10, after 817) - read: left out; checked: image; inked out by the writer
+- 827 (line 9, in *det*) - read: 827; checked: image, decode, transcription (his two readers: 829); on a full-resolution
+  crop (round 28) the last figure is a 7 like the 7s of 817 and 707, not a 9; 319 827 decodes de? where the gloss has *det*.
+  827 is not in the table and occurs once, so it is read de[t], marked, a hole. `transcription.txt` and `decryption.txt`
+  corrected to 827.
+- struck group (line 10, after 817) - read: left out; checked: image, decode (420 817 706 gives fran, the gloss *från*, with nothing missing); inked out by the writer
 
 ## Credits
 
