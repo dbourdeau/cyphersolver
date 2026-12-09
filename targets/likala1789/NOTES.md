@@ -1,7 +1,5 @@
 # Gustav III to Duke Karl, Camp at Likala, 6 July 1789: field apostille in a three- and four-digit nomenclator, with its decipherment and the king's cipher memorandum (Riksarkivet K 368)
 
-Status: in progress
-
 Stockholm, Riksarkivet, *Kungliga arkiv, Hertig Karl d.y.*, SE/RA/710003/03/010/K 368 (image series A0073763, Public
 Domain Mark), fols 316-321 (images 00322-00327):
 
@@ -17,9 +15,6 @@ Domain Mark), fols 316-321 (images 00322-00327):
 `reading.txt` (decipherment of fol. 318 inside ⟦ ⟧ with the clear text around it), `translation.txt` (his) and
 `contemporary_318.txt` are built from them.
 
-Status reason: the text is read from the decipherment of the time, but the write-up is not done this round, and the
-transcription of the two originals has not been compared with the images here.
-
 ## What was checked here (round 28, 9 Dec 2026)
 
 - Fol. 318 opened on the IIIF image: the eight numbered blocks read as he transcribes them, including in block 2 the struck
@@ -32,6 +27,10 @@ transcription of the two originals has not been compared with the images here.
   two words are marked as supplied in `reading.txt` (holes).
 - Read share 0.979 of 142 cipher words (`research/reading_audit/v10_relabel.py`); his figure 142/142 counts the corrected
   words as read.
+
+- Originals spot-checked on the IIIF images (round 28, full-resolution crops): Ex. 1 (00322) C1 and the first two
+  continuation lines of C2, including 125 466 231 614 974 233 (the last figure of 231 sits under a pencil stroke), and Ex. 2
+  (00326) C1 and the C2 line with 125466231614974233 written unbroken: every group agrees with `transcription.txt`.
 
 Outcome: **read from existing decipherment**, class read, key none.
 
@@ -58,9 +57,10 @@ checked here.
 
 ## Transcription doubts
 
-- 46? (C5) - read: 46?; checked: transcription (both originals, his record); third digit hidden in the binding; the decipherment gives *Svälta*
-- block 2 of fol. 318 - read: as transcribed; checked: image (here); struck words and replacement as he gives them
-- the two originals (1,080 digits) - read: as transcribed; checked: transcription (his comparison of Ex. 1 and Ex. 2, 0 differences); not checked on the image here
+- 46? (C5) - read: 46?; checked: image (Ex. 1, image 00323, here: 165 then 4 at the gutter, the rest in the binding), decode (the decipherment gives *Svälta*), transcription (both originals, his record)
+- block 2 of fol. 318 - read: as transcribed; checked: image (here), decode (the replacement reads with the code except *Simva hamn en*, see 231); struck words and replacement as he gives them
+- the two originals (1,080 digits) - read: as transcribed; checked: transcription (his comparison of Ex. 1 and Ex. 2, 0 differences), image (C1 and three lines of C2 on Ex. 1 and Ex. 2, here), decode (the decipherment of fol. 318 matches the blocks); the rest not checked on the image here
+- 231 (C2) - read: 231; checked: image, decode, transcription (both originals); on Ex. 1 the last figure sits under the pencil stroke, Ex. 2 has 231 unbroken; the clerk read *Simva* here
 
 ## Credits
 
