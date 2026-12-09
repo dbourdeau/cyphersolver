@@ -1,7 +1,7 @@
 # Leticia crisis telegrams in the War Ministry's transposition Clave No. 2, Oct-Nov 1932
 
-Status: in progress (maintainer review, 9 Dec 2026, round 28): the nine telegrams are read (302 of 306 cipher words, 0.987); the
-folder was split from `leticia1932` in this review and its write-up is owed (page not yet made).
+Status: read (maintainer review, 9 Dec 2026, round 28): the nine telegrams are deciphered with the Ministry's Clave No. 2,
+302 of 306 cipher words (0.987); split from `leticia1932` in this review and written up: docs/leticia1932-clave2.html.
 
 Contributed by Brice Dudout (Europe chiffrée), with Claude Opus 5.5 agents (PR #1565, 9 Dec 2026). Text only: the AGN DataViva
 images carry no explicit licence and are not reproduced.
@@ -47,4 +47,5 @@ No. 181 and its repeat No. 189 in the 1931 key give the same text.
 ## Maintainer review (9 Dec 2026, round 28)
 
 - Split from `leticia1932` (one key, one entry). The nine readings were read as sentences from reading_lot2.md and
-  translation_lot2.md; the images were not compared here. Finished as a reading; write-up owed.
+  translation_lot2.md; the images were not compared here. Finished as a reading and written up (docs/leticia1932-clave2.html;
+  results.json, SOLVED_CATALOGUE row 514; DECODE: not on DECODE, skip recorded).
