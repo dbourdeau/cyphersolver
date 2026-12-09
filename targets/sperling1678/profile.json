@@ -150,7 +150,7 @@
    "Google Gemini through Google Antigravity (transcription and text analysis), with the contributor's own Python scripts (his statement, issue #1562, 9 Dec 2026); maintainer review and replays by Claude (AI agent) for Daniel Bourdeau, round 28"
   ],
   "first_date": "2026-12-09",
-  "last_date": "2026-12-09"
+  "last_date": "2026-12-10"
  },
  "solution": [
   {
@@ -190,6 +190,15 @@
    "kind": "literature search",
    "what": "Prior art from the catalogue vetting of 8 Dec 2026 (DECODE, Tomokiyo, Lasry, editions): no reading of these letters found; the contributor reports the same on 9 Dec. His claim that the decipherments are first readings rests on that search.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Maintainer review (round 30) of his reading files from PR #1610: groups replay his transcription; his new word division of 00013R line 3 ('flitigt på', 114 t and 72 160 på as the key gives them) removes the 'upå' departure. Per letter: 5519 10 of 10, 5517 15 of 15, 5518 42 of 45 (93.3%, under the bar). Glossed-leaf transcriptions 00019L and 00020R filed.",
+   "technique": [
+    "key matching"
+   ],
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -206,7 +215,7 @@
    "none"
   ],
   "provenance": "contributed",
-  "fraction_read": 0.943,
+  "fraction_read": 0.957,
   "credits": [
    {
     "who": "kvant",
@@ -232,20 +241,14 @@
   ],
   "gaps": [
    {
-    "item": "Codes 189 and 207 before \"2000 tunnor miöl\" (5518); Bonde's table has no word codes in this range in `bonde1676/key.tsv`",
-    "blocker": "open-codes"
+    "item": "Codes 189 and 207 before \"2000 tunnor miöl\" (5518)",
+    "blocker": "open-codes",
+    "detail": "Bonde's table has no word codes in this range in bonde1676/key.tsv"
    },
    {
-    "item": "Two words with a slip (`upå` in 5517, `conser{+v}era` in 5518); the writer wrote another number, and the rebuilt key does not qualify for the one-digit rule",
-    "blocker": "illegible"
-   },
-   {
-    "item": "A reading file per letter tying each word to its groups and marking every departure from the decode (asked of the contributor)",
-    "blocker": "not-attempted"
-   },
-   {
-    "item": "The transcriptions of the glossed leaves 00019L and 00020R (not in the deposit; asked)",
-    "blocker": "not-attempted"
+    "item": "`conser{+v}era` in 5518",
+    "blocker": "illegible",
+    "detail": "the writer wrote another number; the rebuilt key does not qualify for the one-digit rule"
    },
    {
     "item": "Transcription not compared with the images here",

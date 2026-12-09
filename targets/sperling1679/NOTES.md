@@ -86,18 +86,43 @@ reports the same.
 
 ## What stays open
 
-See Remaining gaps. Before a write-up: a reading file per letter with each word's groups and every departure marked; the value
-of 182 decided on the image (5871, 5872, 5974); the glossed-leaf transcriptions so that the table and the 38 filled-in values
-can be checked here.
+See Remaining gaps and the round 30 section below (10 Dec 2026), which supersedes the list that stood here.
+
+## Round 30 (10 Dec 2026): his reading files, corrected key and glossed-leaf transcriptions (PR #1610)
+
+Files: `contributor_kvant/r29_2026-12-09/` (reading_5871/5872/5873/5891/5973/5974.tsv, key_sperling1679_v2.tsv,
+sperling3_glossed_A/B.tsv, sperling3_glossed2_A/B.tsv, sperling3_A/B/D.tsv, sperling3_blind_key.json, sperling3_em_key.json,
+README_r29.md, SHA256SUMS).
+
+- **Code 182.** He reports 182 on all three scans (00108R line 2, 00101R line 2, 00212R line 8) and now gives it *it*,
+  from the glossed leaves 00118L (*myckit*) and 00150R (*öfrigit*): *hit* (5872) and *profitera* (5974) are then the key's
+  output, and *skepp* in 5871 (35 182 264) becomes a writer's slip, `s{+ke}pp`, a hole. The three scans were not opened here.
+- **Replay.** The groups of the six reading files are, in order, the groups of his transcription (188, 33, 795, 31, 154,
+  229). Every departure from the key's output is marked; `uthielpas` (5873) is restored.
+- **Count, per letter (19 Nov rule).** 5871: 65 of 67 (97.0%). 5872: 12 of 12. 5873: 242 of 254 (95.3%). 5891: 9 of 10
+  (under 40 words, one hole, within the floor). 5973: 48 of 51 (**94.1%**, under the bar; `pres{+e}ra`, `fö{+r}`,
+  [?simmf]). 5974: 76 of 80 (95.0%). All: 452 of 474 (95.4%). Because the bar applies per letter, 5973 is read in part.
+- **Values filled in by alphabetical position.** His key file's provenance column marks 256 of 257 values
+  `bare_alphabetical_fill` and only 182 `glossed_10leaves`, which cannot be right (most values come from the glosses),
+  so it does not answer the question asked in round 28. Our own check against his glossed-leaf files: 35 codes used in
+  the readings (two of them the digits 3 and 6) never occur in the glossed leaves he sent, among them 33, 43, 48, 57, 72,
+  100, 102, 116, 118, 120, 137, 161, 166, 178, 180, 183, 189, 192, 193, 197, 207, 209, 225, 228, 235, 238, 245, 263, 283,
+  293, 317, 325, 336. 46 words marked sure use one of them (12 in 5871, 1 in 5872, 21 in 5873, 1 in 5891, 5 in 5973, 6 in
+  5974). Their values rest on alphabetical position and on the sense of the bare letters themselves, so they were fitted
+  to the text they are counted on; a code met in several letters with the same sense is good evidence, a code met once is not.
+  Until each is shown in more than one place or in a gloss, these words are not counted as holes here, but the count
+  above is an upper bound.
+
+The target stays **in progress**: 5973 is under the bar, the positional values need their evidence, and the images were
+not compared.
+
 
 ## Remaining gaps
 
-- Code 182: ke in "skepp" (5871) against "hit" (5872) and "profitera" (5974) - blocker: not-attempted; look at the three places on the images
-- About 38 values filled in from alphabetical position only, met in the bare letters (not in the glosses) - blocker: not-attempted; which they are is in his glossed-leaf files, not in the deposit
-- Eighteen words with the writer's slips across the six letters (as listed in the table above) - blocker: illegible; the signs are on the scan, the writer wrote another number, and the rebuilt key does not qualify for the one-digit rule
-- Six guessed words (`[?så]`, `[?kos]`, `[?ut]`, `[?simfat]`, `[?mäcken]`, `[?däman]`) - blocker: open-codes
-- A reading file per letter tying each word to its groups and marking every departure from the decode - blocker: not-attempted (asked of the contributor)
-- The transcriptions of the ten glossed leaves and the held-out test files - blocker: not-attempted (not in the deposit; asked)
+- Eighteen words with the writer's slips across the six letters (now including `s{+ke}pp` in 5871) - blocker: illegible
+- Guessed words (`[?så]`, `[?kos]`, `[?ut]sände`, `[?simmf]`, `[?mäckn]`, `[?däman]`) - blocker: open-codes
+- 35 codes used in the readings that occur in none of the glossed leaves sent (46 words marked sure depend on them): values from alphabetical position and context, evidence per code not yet set out - blocker: not-attempted
+- Code 182 = it on the scans of 00108R, 00101R and 00212R (his check), not opened here - blocker: not-attempted
 - Transcription not compared with the images here - blocker: not-attempted
 
 ## Escalation

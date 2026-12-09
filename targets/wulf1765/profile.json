@@ -121,7 +121,7 @@
       "AI agents run by the contributor (models not named in his deposit); maintainer review by Claude (AI agent) for Daniel Bourdeau, round 28"
     ],
     "first_date": "2026-12-09",
-    "last_date": "2026-12-09"
+    "last_date": "2026-12-10"
   },
   "solution": [
     {
@@ -148,6 +148,15 @@
         "plaintext matching"
       ],
       "result": "worked"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "verification",
+      "what": "Maintainer review (round 30) of PR #1610: his transcription of the clear copy 00007R-00010R (dated Salée 21 April 1764) filed; lines 1-9 of 00007R agree with the image. His row alignment of the Wenström-trained decode of 00011-00013 against it filed, not re-run: SequenceMatcher 0.7312 (0.7767 with honorifics expanded), 1,748 of 2,482 valued tokens exact and 302 partial; candidate values for the 94 unvalued codes from the clear copy.",
+      "technique": [
+        "plaintext matching"
+      ],
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -175,11 +184,20 @@
     ],
     "gaps": [
       {
-        "item": "Wulf's decode (7.2% of groups without a value) not compared with the clear copy on 00007-00010",
+        "item": "Word-level reading of Wulf's letter (00011-00013) against the clear copy: each cipher word with its groups, the key's output and the copy's word; count by the read bar",
+        "blocker": "not-attempted",
+        "detail": "his row alignment and stats are filed (PR #1610); asked of him"
+      },
+      {
+        "item": "The key extended with the values the clear copy gives for the 94 unvalued codes, and re-tested on Wenström's held-out 00019",
         "blocker": "not-attempted"
       },
       {
-        "item": "the clear copy 00007-00010 not transcribed",
+        "item": "Cipher lines on 00014, 00018, 00022 and 00024 of R0003632 (their clear text is beside them)",
+        "blocker": "not-attempted"
+      },
+      {
+        "item": "Clear copy 00008-00010 not compared with the images here (00007R lines 1-9 agree)",
         "blocker": "not-attempted"
       }
     ],

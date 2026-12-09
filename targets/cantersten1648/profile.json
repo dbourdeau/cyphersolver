@@ -92,7 +92,7 @@
    "Google Gemini through Google Antigravity (transcription and text analysis), with the contributor's own Python scripts (his statement, issue #1562, 9 Dec 2026); maintainer review and replays by Claude (AI agent) for Daniel Bourdeau, round 18"
   ],
   "first_date": "2026-12-06",
-  "last_date": "2026-12-07"
+  "last_date": "2026-12-10"
  },
  "solution": [
   {
@@ -164,6 +164,15 @@
    "kind": "reading",
    "what": "Contributor (issue #1375, 9 Dec 2026): the bare 00032R segments that decoded to no Swedish are tails of the glossed words before them (the gloss runs ahead of the numbers); his new count 00032R 63 of 64 words sure, 13 Oct letter 405 of 433 sure. Word-by-word TSVs on a gist not reachable from the review; not filed or counted.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Maintainer review (round 30) of his reading files from PR #1610: groups replay his transcription in order (letter 1 1,858, letter 2 330 of 330). Count by the 19 Nov rule: letter 1 405 of 433 words (93.5%; 19 holes, 9 probable), letter 2 63 of 64 (98.4%; 63 of 65 with the word [utan] his text supplies).",
+   "technique": [
+    "key matching"
+   ],
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -191,21 +200,21 @@
   ],
   "gaps": [
    {
-    "item": "the 787 bare small groups: decoded as letter strings, not cut into words, not counted by the 19 Nov rule",
-    "blocker": "no-key-material",
-    "detail": "needs a reader's word division and a sure/probable/hole count"
+    "item": "Letter 1 (009_L-012_L): 28 holes of 433 words (19 unread, 9 probable), mostly single nomenclator codes above 115 with no gloss and no second occurrence",
+    "blocker": "open-codes",
+    "detail": "counted from his reading file, round 30"
    },
    {
-    "item": "the 62 groups above 115 (nomenclator): a few values by context only",
-    "blocker": "open-codes"
-   },
-   {
-    "item": "the rest of volume I/5/17 (72 images; the letters at images 36 and 39 look like the same kind of page)",
+    "item": "The rest of volume I/5/17 (72 images; images 36 and 39 look like the same kind of page)",
     "blocker": "not-attempted"
    },
    {
-    "item": "a word-by-word reading of both letters tying each word to its groups and its source (the volume's gloss or the table), so that the 19 Nov count can be made; several bare segments of 00032R decode to no Swedish",
+    "item": "Whether the sibling drafts in I/5/18 (27 images) hold the clear text, which could give the open codes of letter 1",
     "blocker": "not-attempted"
+   },
+   {
+    "item": "Transcription not compared with the images by a person beyond one line",
+    "blocker": "needs-physical-access"
    }
   ],
   "texts": [
@@ -229,6 +238,6 @@
    }
   ],
   "key_file": "contributor_kvant/nyckel_1648.tsv",
-  "notes": "Issue #1375; lead 2259. Contributor claims not adopted: that the +37 row stride 'predates and explains' the Lilliecrona 1657 cipher (not tested here), and that the blind decode 'fills lacunae' of the gloss (not compared word by word)."
+  "notes": "Issue #1375; lead 2259. Contributor claims not adopted: that the +37 row stride 'predates and explains' the Lilliecrona 1657 cipher (not tested here), and that the blind decode 'fills lacunae' of the gloss (not compared word by word). Round 30: reading files of both letters filed (PR #1610); letter 1 405/433 (93.5%), letter 2 63/64."
  }
 }
