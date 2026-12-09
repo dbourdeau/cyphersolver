@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Key replay module for Cyphersolver Catalogue No. 2218 (teleki1678).
-Conforms to docs/_replay.py: applies key.tsv to transcription_v2.txt and
-compares against the 96 ⟦...⟧ cipher spans in reading.md.
+"""Key replay module for Cyphersolver Catalogue No. 2218 (teleki1678, Stage 11).
+Conforms to docs/_replay.py: applies key.tsv to transcription_v3.txt and
+compares against all 106 ⟦...⟧ cipher spans in reading.md.
 """
 from __future__ import annotations
 
@@ -15,7 +15,7 @@ DIVIDED = False
 POLYPHONY: dict[str, list[str]] = {}
 SOURCES = {
     "key": "key.tsv",
-    "transcription": "transcription_v2.txt",
+    "transcription": "transcription_v3.txt",
     "reading": "reading.md",
 }
 
@@ -40,7 +40,7 @@ def _load_key() -> dict[str, str]:
 def _segment_labels() -> list[tuple[str, str, list[str]]]:
     segs: dict[str, list[list[str]]] = collections.defaultdict(list)
     cur_lid = None
-    for ln in (HERE / "transcription_v2.txt").read_text(encoding="utf-8").splitlines():
+    for ln in (HERE / "transcription_v3.txt").read_text(encoding="utf-8").splitlines():
         if ln.startswith("## "):
             cur_lid = ln.split()[1]
         elif ln.strip() and not ln.startswith("#") and cur_lid:
@@ -78,7 +78,6 @@ def mechanical() -> list[tuple[str, list[list[tuple[str, str | None]]]]]:
 
 def reading() -> dict[str, str]:
     txt = (HERE / "reading.md").read_text(encoding="utf-8")
-    # Skip header conventions until first letter heading
     body = txt[txt.index("## C.Tel.04"):]
     spans = re.findall(r"⟦([^⟧]+)⟧", body)
     labels = [lbl for lbl, _, _ in _segment_labels()]
