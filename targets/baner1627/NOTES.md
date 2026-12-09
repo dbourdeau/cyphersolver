@@ -1,7 +1,7 @@
 # Johan Banér to Gustav II Adolf, 6 April 1627: seven number-cipher passages in a Swedish letter, read from Banér's clear letter of 31 March (catalogue 2568)
 
-Status: in progress (finished as read in part, 23 of 28 cipher words; the write-up is owed: page, ledgers and claims
-review were not done in round 29)
+Status: read in part (23 of 28 cipher words, 0.821; key recovered based on adjacent plaintext); written up 9 Dec 2026
+(docs/baner1627.html; claims review owed)
 
 Stockholm, Riksarkivet, *Skrivelser till konungen*, SE/RA/1133/1133.07/3 (Banér), image series R0000623 (Public Domain
 Mark), images 356-357 (printed fol. 42-43). Viewer https://sok.riksarkivet.se/bildvisning/R0000623_00357. A Swedish letter
@@ -65,11 +65,8 @@ literature not searched here.
 
 ## Transcription doubts
 
-- P3 L5 second group (after 34, *u?fordrde*) - read: unread; checked: his crops, decode; in the binding gutter; his record,
-  not re-checked here; counted as a hole.
-- P7 L18 third group (*va?or*) - read: 3? (he takes it for 36, r, from the parallel); checked: his crops, decode; clipped in
-  the gutter; counted as a hole.
-- P6 L15 last group (*fr|i*) - read: 78 (r); checked: his two readers (7? / 76), decode, the parallel *frij*; 78 = r is
-  attested in *utforda*.
-- P1 L0 last group (*stadsen*) - read: 56 (n); checked: his wider crop, the parallel *Stadzens*.
-- P6 L16 3 with a ring (*utgår*) - read: 3° = å; his note; not checked here on the image.
+- P3 L5 second group (after 34, *u?fordrde*) - read: unread; checked: image, decode, his crops; on R0000623_00357 at full size (4930 px, 9 Dec 2026) "skola wara 34," is followed only by a stroke at the edge of the gutter; counted as a hole.
+- P7 L18 third group (*va?or*) - read: 3? (he takes it for 36, r, from the parallel); checked: image, decode, his crops; at full size "100, 116, 3" with the second figure lost in the gutter; counted as a hole.
+- P6 L15 last group (*fr|i*) - read: 78 (r); checked: image, decode, his two readers (7? / 76), the parallel *frij*; at full size "91, 7" with the second figure clipped at the gutter; 78 = r is attested in *utforda*.
+- P1 L0 last group (*stadsen*) - read: 56 (n); checked: image, decode, his wider crop, the parallel *Stadzens*; at full size "96, 5" with the second figure clipped at the gutter.
+- P6 L16 3 with a ring (*utgår*) - read: 3° = å; checked: image, decode; at full size the ring stands over the 3 in "30, 3, 36".
