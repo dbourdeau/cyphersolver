@@ -6529,6 +6529,14 @@
    "by": "Viktor Kvant, with AI agents",
    "year": 1627,
    "note": "Rebuilt by aligning the seven cipher runs of the letter of 6 April 1627 (Riksarkivet R0000623, image 357) with Banér's clear letter of 31 March 1627 in the same volume (images 353-354). Not the 1640 Banér key (2 of 40 shared groups agree). Replayed by the project on all 143 groups; statistical test underdetermined."
+  },
+  {
+   "id": "k-kock1655",
+   "label": "Johan Kock's Swedish letter cipher, 1655: letters 4-109 in three rows of one alphabet order (second row +37, third +28), extra homophones 106-109, nulls 1-3 and every group of 110 and above (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Viktor Kvant, with AI agents",
+   "year": 1655,
+   "note": "Rebuilt from the decipherments on six leaves of Riksarkivet R0003208 (292L, 299R, 300L, 300R among them) and tested frozen by him on leaf 301; applied to three letters without a decipherment (catalogue 6181-6183). The same letter table as his Cantersten 1648 table (targets/cantersten1648/contributor_kvant/nyckel_1648.tsv: 71 of 79 shared groups agree), where the large groups are words, not nulls. Replayed by the project; statistical test underdetermined."
   }
  ],
  "links": [
@@ -10719,6 +10727,12 @@
    "target": "baner1627",
    "how": "rebuilt from",
    "note": "rebuilt from the parallel clear letter of 31 March 1627; five holes, three misspellings and two groups lost in the gutter"
+  },
+  {
+   "key": "k-kock1655",
+   "target": "kock1655",
+   "how": "rebuilt from",
+   "note": "rebuilt from the decipherments on other letters of the same volume; six holes (blots and bleed-through, a missing s, a writer's slip)"
   }
  ],
  "sources": [
@@ -12548,6 +12562,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-baner1627"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-kock1655"
   }
  ],
  "unlinked": {
