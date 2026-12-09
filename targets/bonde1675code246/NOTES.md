@@ -252,6 +252,16 @@ He also states that he holds a transcription of 113 right L19-L33 (301 groups, t
 If it is added it gives the held-out test this target lacks (see Remaining gaps) and should be decoded once with the
 System 2 table, unchanged, before anyone looks at the result against the gloss. `docs/` has no page for this target.
 
+## Round 31 (9 Dec 2026): measure only
+
+Measured against the read bar from the files as they stand: 113 right G01-G20 (the gloss read as sentences) 145 of 161
+words (0.90, `readings/113R_gloss_G01-G20.md`); 114 left with the System 2 table 70 sure words of 128 (0.547,
+`contributor_kvant/replay/114L_sys2_words.md`); 113 right G21-G33 and the cipher of 113 right L19-L33 (301 numbers,
+not transcribed here) not counted. No document reaches 0.95, and the open items (G21-G33 palaeography, L19-L33
+transcription or Brice Dudout's frozen copy, the cells 161-169 and 212-246) are workable, not blocked from outside.
+No escalation step was closed in this round. Status stays **in progress**; the "read in part" in the state line
+above describes the reading so far, not a class.
+
 ## Escalation
 
 - [ ] siblings: not done for this code; the neighbouring leaves 107-112 were looked at under `bonde1676` (see its Escalation), and
