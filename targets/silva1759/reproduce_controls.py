@@ -113,17 +113,29 @@ def anneal_sub(m, seq: list[str], alphabet: str, iters: int = 1800, seed: int = 
     rng = random.Random(seed)
     freq_t = [t for t, _ in collections.Counter(seq).most_common()]
     types = sorted(set(seq))
-    if bijective:
+    active_set = set(types)
+    if bijective and len(freq_t) <= len(alphabet):
+        # Full-alphabet permutation: inactive slots allow any letter in alphabet to swap in or out.
+        all_slots = freq_t + [f"__unused_{j}" for j in range(len(alphabet) - len(freq_t))]
+        key = dict(zip(all_slots, alphabet))
+    elif bijective:
+        all_slots = types
         pool = list(alphabet[:max(len(types), len(alphabet))])
         key = {t: pool[i % len(pool)] for i, t in enumerate(freq_t)}
     else:
+        all_slots = types
         key = {t: alphabet[i % len(alphabet)] for i, t in enumerate(freq_t)}
     cur = score_text(m, "".join(key[t] for t in seq))
     best, best_k = cur, dict(key)
     for i in range(iters):
         T = 0.5 * (1.0 - i / iters) + 1e-3
         k2 = dict(key)
-        if bijective or (rng.random() < 0.55 and len(types) >= 2):
+        if bijective:
+            a, b = rng.sample(all_slots, 2)
+            while a not in active_set and b not in active_set:
+                a, b = rng.sample(all_slots, 2)
+            k2[a], k2[b] = k2[b], k2[a]
+        elif rng.random() < 0.55 and len(types) >= 2:
             a, b = rng.sample(types, 2)
             k2[a], k2[b] = k2[b], k2[a]
         else:
@@ -133,7 +145,7 @@ def anneal_sub(m, seq: list[str], alphabet: str, iters: int = 1800, seed: int = 
             key, cur = k2, sc
             if sc > best:
                 best, best_k = sc, dict(k2)
-    return best, best_k
+    return best, {t: best_k[t] for t in freq_t}
 
 
 def enc_9sym(pt: str) -> list[str]:
