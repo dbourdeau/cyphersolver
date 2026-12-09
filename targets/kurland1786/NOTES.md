@@ -7,8 +7,8 @@ F. Bröderne, angående Hertig Carls Election til Hertig därsammastädes" (his 
 | what | images | notes |
 |---|---|---|
 | key "No 2 Clée pour Déchiffrer" | 00032-00033 | 879 three-digit entries 121-999, French |
-| letter 1, 25 Dec 1786, de Dörper to General Baron P. L. von der Pahlen (extract) | 00030R-00031R | 441 groups, part glossed; Duke Karl's decipherment on 00027-00028 |
-| letter 2, 1790-91 (his dating), to Duke Karl as "mon Grand Maître" | 00029R, 00030L upside down | 164 groups, glosses begun by Duke Karl, never finished |
+| letter 1, 25 Dec 1786, de Dörper to General Baron P. L. von der Pahlen (extract) | 00030R-00031R | 460 active groups (451 in his file plus the 9-group heading added here), part glossed; Duke Karl's decipherment on 00027-00028 |
+| letter 2, 1790-91 (his dating), to Duke Karl as "mon Grand Maître" | 00029R, 00030L upside down | 165 active groups, glosses begun by Duke Karl, never finished |
 
 **Contributed by Viktor Kvant (GitHub Precatio, with AI agents), issue #1558, 9 Dec 2026**, Zenodo 10.5281/zenodo.25002864
 (downloaded 9 Dec 2026, SHA256SUMS checked; PDF report not copied). Files in `contributor_kvant/`.
@@ -44,7 +44,7 @@ Files: `contributor_kvant/r29_2026-12-09/` (reading_letter1_1786.tsv, reading_le
   no value. The sense wants *avec*; 879 is one digit away, but a whole-word group does not qualify for the one-digit rule,
   so *avec* is a hole; corrected in `transcription.txt`. P_08 ends with 622 *Royal* and 00030L (upside down) begins 730
   *ba*, so the first syllable of *Ambassadeur* is not written. The upside-down lines of 00030L were not checked group by group. Duke Karl glossed some groups (*faisant*
-  over 759, *au*, *de*, *que* on P_08) and stopped.
+  under 759, *au*, *de*, *que* on P_08) and stopped.
 - **Count (19 Nov rule).** Letter 1: 234 cipher words, all read (from the key, and from Duke Karl's decipherment where the
   writer slipped). Letter 2: 93 cipher words, 5 holes ([avec] on P_07, [au] [de] [que] on P_08, whose sense is not clear, and
   [Am]bassadeur): 88 read, **0.946**, under the bar: letter 2 is read in part. In all 322 of 327. His count of 89 of 93
@@ -71,7 +71,7 @@ open piece is blocked from outside, see Remaining gaps). Written up as
 - [x] clear-pages: 00027-00028 and 00029L, as above.
 - [x] known-keys: the key No 2 is in the file and replays.
 - [n/a] print: the letters' content is not needed for the reading; an edition of the Courland election papers was not looked for.
-- [n/a] key-rebuild: the key is the period key, complete for every group used; no group is without a value.
+- [n/a] key-rebuild: the key is the period key; every active group has a value except 379 on letter 2 P_07, which the key draws as a dash (no value to rebuild: the sense wants 879 avec).
 - [x] retry: the P_08 holes and P_07 looked at on the image (groups clear; 379 found where 879 was transcribed) and the
   neighbouring key entries; no one-digit change gives better sense on P_08.
 
