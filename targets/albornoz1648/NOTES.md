@@ -1,6 +1,6 @@
 # Albornoz embassy cipher K2, 1648: Philip IV to Cardinal Albornoz, Madrid, 24 July 1648 (catalogue 747), and the Count of Oñate to Albornoz, Naples, 20 October 1648 (catalogue 4139)
 
-Status: read in part (8 Dec 2026: two letters in K2, 177 of 189 cipher words sure, 93.7%, after 74 = como and 124 = ello were found glossed in the Oñate dispatches of OSUNA,CT.8,D.5; the 20 October 1648 Oñate letter, catalogue 4139, added from issue #1478 by Craig Vander Galien, 51 of 56. Before: 18 Nov 2026, recounted over cipher words, sure words only: 123 of 134, 91.8%). Was read (Brice Dudout, 28 Oct 2026; 353 of 359 cipher groups read, about 97% certain, about 1% probable, 6 unresolved (4 of them code signs); restored groups not counted separately; counted in groups, not words; Daniel Bourdeau's 95% rule).
+Status: read in part (8 Dec 2026: two letters in K2, 177 of 189 cipher words sure, 93.7%, after 74 = como and 124 = ello were found glossed in the Oñate dispatches of OSUNA,CT.8,D.5; the 20 October 1648 Oñate letter, catalogue 4139, added from issue #1478 by Craig Vander Galien, 51 of 56. Before: 18 Nov 2026, recounted over cipher words, sure words only: 123 of 134, 91.8%). Was read (Brice Dudout, 28 Oct 2026; 353 of 359 cipher groups read, about 97% certain, about 1% probable, 6 unresolved (4 of them code signs); restored groups not counted separately; counted in groups, not words; Daniel Bourdeau's 95% rule). A third letter in K2, catalogue 4138 (Oñate to Albornoz, Naples, 20 Oct 1648, old item 80), is filed as work in progress and not counted (9 Dec 2026, round 32; section "Third letter in K2: catalogue 4138").
 
 Contributed by Brice Dudout (Europe chiffrée), 28 Oct 2026. Published write-up:
 https://bdudout.github.io/europe-chiffree/en/documents.html#albornoz-1648
@@ -176,6 +176,46 @@ Recount of the royal letter (script over `reading.md`, italic clear text left ou
 so{b}re, Ve{o}, ‹el›, ‹A›s, [de], {Be}atitud, ‹✗11›: **126 of 133 = 94.7%**, still under the bar. Both letters:
 177 of 189 = 0.937. One reviewer, at the published resolution; a sign may have been missed. After the second pass every glossed K2 frame of the unit and both copies had been read; the underlined A and ✗11
 have no further material within reach, and every remaining gap has an outside blocker.
+
+## Third letter in K2: catalogue 4138 (work in progress, not counted)
+
+**Document.** AHNOB, OSUNA,CT.8,D.5(1-91), old item 80 (PARES 3939460): docket frame 270, two cipher passages on frames
+271-272 and 274-275, clear text between them (273) and at the end. Count of Oñate to Cardinal Albornoz, Naples, 20 October
+1648. Not item 83 (catalogue 4139, above), which is another dispatch of the same date.
+
+**Two contributors, independently.** Charles Bartenbach V (GitHub: @cmerchant98) announced work on 4138 in issue #1552
+on 9 Dec 2026 (01:46 UTC; the claim was recorded with `_check_catalogue.py --claim`, until 23 Dec 2026). At 17:26 UTC the
+same day he corrected his first statement that the letter was in the `onate1648` key: two blind transcriptions of the four
+cipher frames (54 lines, 821 tokens) decode as Spanish with K2 and K2b (about 79% of tokens valued; "el estado en que",
+"Su Santidad", "con la espada en la mano") and not with key v8 (58-61%, no Spanish). His files are to come as a PR under
+this folder. Brice Dudout's PR #1641 (19:16 UTC) brings his own work on the same letter, in `contributor_dudout_4138/`:
+two blind model transcriptions and a consensus (798 groups), a pre-registered measurement of K2 + K2b unchanged, a reading
+and a table of signs outside the key. His pre-registration (frozen 18:50 UTC) still cites the #1552 statement that the
+letter was in the `onate1648` key, so he reached K2 without the 17:26 correction. Both found the letter to be in K2;
+Charles Bartenbach V said so first in public. Neither has seen the other's transcription. Both are credited for
+it; the claim stays with Charles Bartenbach V until 23 Dec 2026, and nothing in his announced work is replaced by this
+filing.
+
+**Brice Dudout's result (PR #1641), as filed.**
+- Key: `key_used_K2_K2b.tsv` is `key_K2.tsv` with `key_K2b_additions.tsv` (K2b wins on a duplicate), unchanged: checked
+  here value by value against the two key files (0 differences).
+- Decryption: `scripts/decode.py transcription.txt key_used_K2_K2b.tsv` reproduces `decryption.txt` exactly.
+- Pre-registered measurement (`verification/`, RFC 3161 DigiCert 18:50:24 UTC, one run): lex 0.457 against a best of 200
+  controls 0.261 (z 7.8), NOT VALIDATED at the bar (0.85 and best control + 0.30). It shows K2 is far from random on
+  this letter; it is not a reading count.
+- Reading (`reading.md`, version 2, post hoc, a second model instance, text only, no image): 231 sure of 379 units
+  (0.609), 43 probable, 105 unresolved, by the reader's segmentation. Units are not cipher words counted from the
+  decryption; a count by the read-bar rules would be lower (probable words are holes; words outside his lexicon are
+  counted unresolved even when right). Three new values called sure (144 = mucho, glossed on frame 281 and already in
+  `onate_1648-10-20/KEY_EVIDENCE.tsv`; 24 = u, from context only; mil = mente, glossed on 261); none added to the key
+  files. The English translation is a gist.
+- Not checked here: the transcription against frames 271-275 (no frame opened in this review); the glosses cited for
+  the new values.
+
+**State.** Read in part at most, far under the bar; not counted in this target's figures, and not in `outcome.texts`.
+What would move it: reconciling the two independent transcription sets (Charles Bartenbach V's two blind readings, Brice
+Dudout's A1/A2) sign by sign on the frames, then one decryption and one reading counted in cipher words. Catalogue 4138
+stays in the catalogue, claimed for Charles Bartenbach V.
 
 ## Escalation
 

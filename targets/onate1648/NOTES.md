@@ -347,8 +347,10 @@ restated as a *qui* sign; `4135_v8/scribe_map.json`, the ten-pair homophone map 
 Charles Bartenbach V reports (#1552, 9 Dec 2026) that catalogue 4138 (Oñate to Albornoz, 20 Oct 1648, old item 80) is
 not in this cipher but in Brice Dudout's K2 of the Albornoz embassy (`targets/albornoz1648`): with K2 and K2b about 79%
 of the tokens of two blind transcriptions (f271, f272, f274, f275; 54 lines, 821 tokens) take a value and the text runs
-as Spanish, with key v8 58-61% and no Spanish. Not checked here; the work belongs in `targets/albornoz1648/` (one key,
-one folder). Claimed for Charles Bartenbach V until 23 Dec 2026.
+as Spanish, with key v8 58-61% and no Spanish. The work belongs in `targets/albornoz1648/` (one key, one folder).
+Claimed for Charles Bartenbach V until 23 Dec 2026. Confirmed by independent work (round 32, 9 Dec 2026): Brice Dudout's
+PR #1641 decodes his own two blind transcriptions of the same frames with K2 + K2b unchanged (about 84% of 798 groups
+valued, continuous Spanish); filed in `targets/albornoz1648/contributor_dudout_4138/` as work in progress.
 
 ## Remaining gaps
 
