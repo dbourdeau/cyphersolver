@@ -2244,6 +2244,11 @@ PAGES = [
          blurb='Four circulars of 1897&ndash;1902 and a printed worked example in one Russian bigram key, No. 381, on the same NARA roll as key No. 375, each filed with a clear copy or worksheet. impossiblebearclaw, working with Google Gemini agents, built a table of 294 codes from them (147 in each rank, no conflict); a 190-code table made without the worksheet of the 1897 circular matched 32 of 32 anchors there. No letter is claimed as read: the table is a key recovered from adjacent plaintext, 853 of 1,000 codes per rank are unattested, and the transcriptions were made by models and not re-checked digit by digit.',
          quote='&ldquo;&#1050;&#1083;&#1102;&#1095;&#1098; 381&rdquo; in pencil on frame 0818 &middot; 190-code table: 32 of 32 anchors on the held-out circular &middot; 294 codes, 853 of 1,000 per rank still unseen',
          rights='National Archives (NARA), RG 64, M1486 roll 83 (public domain); transcriptions and table by impossiblebearclaw with Google Gemini agents'),
+    dict(slug='zebid1898', label='Abdullah Pasha from Zebid 1898', year='18 December 1898', footer_date='December 2026', y=1898.96, place='Zebid &rarr; Yemen vilayet', st='partial', stt='read in part',
+         title='Abdullah Pasha from Zebid to the Yemen vilayet, 18 December 1898',
+         blurb='The Marshal of the Ottoman 7th Army answers the order to seize the rebel in a two-digit cipher in which a pair and its reversal give the same letter. The table was rebuilt from the clerk&rsquo;s decipherment of the telegram&rsquo;s second page, HPBK 687. It reads 87 of 92 cipher words: a campaign in Tihama would be doubtful and costly, and the rebel has a secret informer at Beni Mervan.',
+         quote='fakat net&icirc;cesi me&scedil;k&ucirc;k &middot; but its outcome is doubtful',
+         rights='Images: Ko&ccedil; University Library, Hilmi Pasa Belgeleri Koleksiyonu (HPBK), CC BY-NC-ND 3.0; transcription, key and reading by impossiblebearclaw with Google Gemini (PRs #1571 and #1622).'),
     dict(slug='hpbk1896', label='Hilmi Pasha telegrams, Yemen 1898&ndash;1901', year='1898&ndash;1901', footer_date='December 2026', y=1899.0, place='Istanbul &rarr; Yemen', st='partial', stt='read in part',
          title='Hilmi Pasha telegrams to Yemen, System B (1898&ndash;1901)',
          blurb='Palace telegrams to the Yemen vilayet in a numeral cipher, with the receiving clerk&rsquo;s letters over many numerals. A key recovered from those letters reads about two thirds of the words of 24 sheets in part; on six bare telegrams it reads 259 of 414 words, and one of three frozen held-out tests is validated. No person has checked the signs.',
@@ -4596,6 +4601,7 @@ IMAGES['birago1572'] = ('birago1572_lead.jpg', 'No. 87, 8 September 1572: the ci
 IMAGES['boissiran1726'] = None
 IMAGES['oginski1772'] = None
 IMAGES['hpbk1896'] = None
+IMAGES['zebid1898'] = None
 IMAGES['ibarra1560'] = None
 IMAGES['chauni1567'] = None
 IMAGES['beylon1769'] = None
