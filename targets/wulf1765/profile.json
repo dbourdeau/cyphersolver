@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "target": "wulf1765",
+  "title": "Swedish consuls at Salé, 1764 and 1775-1776: the 3-digit consular code of P. C. Wulf and J. M. Wenström (Riksarkivet R0003632 and R0003633, leads 2314 and 2366)",
+  "documents": [
+    {
+      "id": "R0003632_11-13",
+      "read": "not read",
+      "shelfmark": "Stockholm, Riksarkivet, Diplomatica Maroccana, SE/RA/2112/II/I (image series R0003632), images 00011-00013",
+      "date": "Salé, 21 April 1764 (clear copy on 00007-00010; docketed 13 Aug 1764, received 8 Aug); the contributor dates it 1765",
+      "year": 1764,
+      "country": "Morocco",
+      "route": "Peter Christian Wulf (Salé) -> the Kanslipresident (Stockholm)",
+      "places": {
+        "from": "Salé",
+        "to": "Stockholm"
+      },
+      "language": "sv",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "The clear letter on 00007-00010 of the same volume: same opening, same receipt note; checked here on 00007, which carries the text his decode gives",
+        "partial": false
+      },
+      "length": {
+        "tokens": 2790,
+        "unit": "code groups",
+        "measured": false
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "good",
+        "notes": "Two AI readers by the contributor, 14,746/14,753 digits agree (99.95%), adjudicated; not compared with the images here."
+      }
+    },
+    {
+      "id": "R0003633_15-19",
+      "read": "not read",
+      "shelfmark": "Stockholm, Riksarkivet, Diplomatica Maroccana, SE/RA/2112/II/II (image series R0003633), images 00015-00016, 00018-00019",
+      "date": "Salé, 6 Nov 1775 and 20 Feb 1776",
+      "year": 1775,
+      "country": "Morocco",
+      "route": "Johan Magnus Wenström (Salé) -> the Kanslipresident (Stockholm)",
+      "places": {
+        "from": "Salé",
+        "to": "Stockholm"
+      },
+      "language": "sv",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "Decipherment written above the digit rows (lead 2366)",
+        "partial": false
+      },
+      "length": {
+        "tokens": 313,
+        "unit": "code groups",
+        "measured": false
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "good",
+        "notes": "Two AI readers by the contributor, 14,746/14,753 digits agree (99.95%), adjudicated; not compared with the images here."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "nomenclator",
+      "syllabic"
+    ],
+    "summary": "Three-digit groups 100-799 written without separators: a Swedish nomenclator of letters, syllables and words (380 n, 384 r, 157 de, 212 kejsare, 447 fred), no nulls.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 320,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true,
+      "kinds": [
+        "syllables",
+        "common words",
+        "titles"
+      ]
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "digit_groups": {
+      "width": "3",
+      "separation": "contiguous"
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "in archive",
+      "where": "Wenström's letters carry interlinear decipherments; Wulf's letter on 00011-00013 has its clear copy on 00007-00010 (lead 2314 vetting, 6 Nov 2026; checked on 00007 here)",
+      "found": "before attempt",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context"
+    ],
+    "attack": "known plaintext",
+    "tools": [
+      "contributor's semi-Markov EM (not run here)"
+    ],
+    "human_role": "Viktor Kvant (contributor) directed AI agents that transcribed 18 page crops, rebuilt the key from Wenström's glossed pages and applied it to Wulf's letter; the maintainer review (round 28) found the clear copy of Wulf's letter in the volume.",
+    "models": [
+      "AI agents run by the contributor (models not named in his deposit); maintainer review by Claude (AI agent) for Daniel Bourdeau, round 28"
+    ],
+    "first_date": "2026-12-09",
+    "last_date": "2026-12-09"
+  },
+  "solution": [
+    {
+      "date": "2026-12-07",
+      "kind": "transcription",
+      "what": "18 crops of R0003632 and R0003633 transcribed by two AI readers, 99.95% digit agreement (contributor's record, Zenodo 10.5281/zenodo.25002870).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-07",
+      "kind": "key from source",
+      "what": "320-code key rebuilt by EM from Wenström's glossed pages 00015-00016 and Wulf's 00014; scored on Wenström's 00019 against its gloss (SM 0.7798, z +13.58) and applied to Wulf's 00011-00013 (92.8% of groups with a value, his figures).",
+      "technique": [
+        "EM alignment",
+        "plaintext matching"
+      ],
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "what": "Maintainer check (round 28): image 00007 of R0003632 opened: it is the clear text of the letter on 00011-00013 (opening 'Till underdånigst efterlefnad af Eders Excellences', Scheffer in Paris, six Swedish seamen freed for 5,200 pesos duros, Jacob Beneder's request for the vice-consulate at Tangier), docketed 13 Aug 1764, as the lead 2314 vetting of 6 Nov 2026 predicted. The decode can be checked against it; nothing in it is new text.",
+      "technique": [
+        "plaintext matching"
+      ],
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "partial",
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "Key rebuilt from the decipherments written over Wenström's cipher rows in the same series; Wulf's letter has its clear copy in the same volume.",
+    "first_break": false,
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "verification": [
+      "independent clear copy"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "kvant",
+        "role": "solution",
+        "note": "transcription of both volumes' cipher pages, the shared key rebuilt and applied to Wulf's letter, with AI agents",
+        "date": "2026-12-09",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/1559"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Wulf's decode (7.2% of groups without a value) not compared with the clear copy on 00007-00010",
+        "blocker": "not-attempted"
+      },
+      {
+        "item": "the clear copy 00007-00010 not transcribed",
+        "blocker": "not-attempted"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "R0003632_11-13",
+        "label": "Wulf, Salé 1764, 00011-00013 (his raw decode)",
+        "transcription": [
+          "contributor_kvant/D/3632_011_R.tsv",
+          "contributor_kvant/D/3632_012_L_s1.tsv",
+          "contributor_kvant/D/3632_012_L_s2.tsv",
+          "contributor_kvant/D/3632_012_L_s3.tsv",
+          "contributor_kvant/D/3632_012_R_s1.tsv",
+          "contributor_kvant/D/3632_012_R_s2.tsv",
+          "contributor_kvant/D/3632_012_R_s3.tsv",
+          "contributor_kvant/D/3632_013_L.tsv"
+        ],
+        "decryption": "contributor_kvant/avkodning_wulf_1765.txt",
+        "language": "sv",
+        "state": "decoded, not read",
+        "summary": "Wulf reports the peace concluded with Morocco, six Swedish seamen freed for 5,200 pesos, Jacob Beneder's request to be Swedish vice-consul at Tangier, the shortfall of funds sent through Hans Wittfoth, and further matters in his decode (Tetuan, the ship Magdalena, the Sultan's request for Swedish craftsmen) that are still to be checked against the clear copy.",
+        "note": "Raw decode with unvalued groups as ·; the clear copy of the same letter is on 00007-00010."
+      }
+    ],
+    "key_file": "contributor_kvant/nyckel_marocko_1765.tsv",
+    "notes": "Issue #1559 by Viktor Kvant (Precatio), on leads 2314 and 2366 (both closed by vetting on 6 Nov 2026: 2366 read, glossed; 2314 partly read, clear copy probable)."
+  }
+}
