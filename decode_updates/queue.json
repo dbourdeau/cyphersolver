@@ -16964,6 +16964,40 @@
   },
   "kurland1786": {
    "skip": "not on DECODE (no hit for K 376, A0073771, Pahlen or Dörper in the harvested DECODE records, 10 Dec 2026); nothing to correct"
+  },
+  "sophia1689": {
+   "writeup": null,
+   "cite": "N. G. Ustryalov, Istoriya tsarstvovaniya Petra Velikogo, vol. 1 (St Petersburg, 1858), Prilozheniya X, pp. 382-384 (both letters deciphered, note 55; facsimile of letter 1 at the end of the volume); plate in A. Brückner, Illyustrirovannaya istoriya Petra Velikogo, vol. 1 (1902), p. 91. Checked here 9 Dec 2026 (targets/sophia1689/NOTES.md).",
+   "records": {},
+   "new_records": [
+    {
+     "shelfmark": "Original probably RGADA, f. 5 (Correspondence of high persons), op. 1, no. 181 (not verified); facsimile plate in Brückner 1902, vol. 1, p. 91 (archive.org illjustrirovannajaistorijapetravelikogo43, leaf n98; Wikimedia Commons File:Письма Софьи Василию Голицину.gif)",
+     "what": "Tsarevna Sophia Alekseyevna to Prince V. V. Golitsyn, 1689 (second Crimean campaign): two love letters in Russian in a symbol cipher, simple substitution of the Cyrillic alphabet with words separated and titlo abbreviations kept (е/ѣ, и/й, ш/щ share signs; в has two forms). Deciphered without a key by Ustryalov and printed in 1858 (Prilozheniya X); the plate shows letter 1 complete (494 letters) and the first two lines of letter 2. Ustryalov's text matched to the plate word by word here, and the cipher alphabet tabulated (targets/sophia1689/NOTES.md). No DECODE record found (the catalogue vetting of 14 Nov 2026 found no Golitsyn, Sophia or Russian record). Suggested as a new DECODE record; proposed status Decrypted (printed decipherment), with the key table as a key record.",
+     "transcription": [],
+     "sent": false
+    }
+   ]
+  },
+  "ferdinand1478": {
+   "writeup": null,
+   "cite": "M. García Larragan, 'Criptografía (CCCLXXXIV): Carta cifrada de Fernando el Católico a Juan II de Aragón (III)', El blog de García Larragan y Cía, 16 Jul 2026 (full decipherment and nomenclator); S. Tomokiyo, 'Spanish Ciphers before Accession of King Ferdinand: 1470-1479' (Academia.edu, 2018), sect. 2.4 and Fig. 4 (the key family, from BNE MSS/20211). Checked here 9 Dec 2026 (targets/ferdinand1478/NOTES.md).",
+   "records": {},
+   "new_records": [
+    {
+     "shelfmark": "Zaragoza, Archivo Histórico Provincial (Archivo del Reino de Aragón), Colección Zurita, C_CRAR/000001/0024 (DARA i=1055720; PDF AHPZ_C_CRAR_000024.pdf)",
+     "what": "Ferdinand (King of Castile, later Ferdinand II of Aragon) to his father John II of Aragon, Seville, 9 June 1478, countersigned J. Arinyo: 63 lines of cipher on ff. 1r-2r (1,915 signs), Spanish, a syllabic nomenclator (numerals 3-77 as consonant-vowel syllables, homophonic letter signs, word signs du que, di porque, do por, de como, fu del, gi Vuestra Alteza, 82 Rey/Reyna, 84 Conde, 86 Reyno, 95 Sicilia, 96 Cerdenya, 99 Francia). Roussillon and Cerdagne under Ferrante of Naples, the Infante's lieutenancy, the Count of Cardona, Sardinia and Leonardo de Alagón. Deciphered by García Larragan (16 Jul 2026); read here independently from the contemporary interlinear decipherment of sibling C_CRAR/000001/0022 and the published key (726 of 764 cipher words, 0.950). The DARA summary does not mention the cipher. No DECODE record found (catalogue vetting of 15 Nov 2026). Suggested as a new record, proposed status Decrypted, with sibling C_CRAR/000001/0022 (15 Aug 1477, same cipher, contemporary interlinear decipherment) as a second new record or a key source.",
+     "transcription": [
+      "targets/ferdinand1478/transcript_2854.txt"
+     ],
+     "reading": "targets/ferdinand1478/reading_2854.md",
+     "key": {
+      "file": "targets/ferdinand1478/key_ferdinand1478.tsv",
+      "lang": "es",
+      "how": "rebuilt from the CRAR_22 contemporary decipherment, checked against Tomokiyo 2018 Fig. 4 and García Larragan 2026"
+     },
+     "sent": false
+    }
+   ]
   }
  },
  "rauchhaupt1580": {

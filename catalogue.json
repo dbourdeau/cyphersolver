@@ -80620,62 +80620,6 @@
    "repository": "unidentified"
   },
   {
-   "id": 2582,
-   "counted": true,
-   "region": "Other",
-   "language": "Russian (symbol cipher)",
-   "seen": "image",
-   "needs_archive_scan": "partly",
-   "access_note": "print facsimile online, public domain; original not located",
-   "source": "Russia/Ottoman/Nordic sweep (Wikimedia Commons Category:Ciphertexts), 14 Nov 2026",
-   "prior_art": "open as far as checked (14 Nov 2026): known.py gives only a passing note in research/wikisource_commons that the file was in the category list and its description not fetched; two web searches found no decipherment; Brückner, Ustryalov and Lasry not searched",
-   "year": 1689,
-   "date": "1689 (before the 7 Sept fall of the regent)",
-   "title": "Tsarevna Sophia to Prince V. V. Golitsyn: two letters in a symbol cipher, 1689 (facsimile in Brückner 1902)",
-   "correspondents": "Tsarevna Sophia Alekseyevna -> Prince Vasily Golitsyn",
-   "place": "Moscow",
-   "period": "1651-1700",
-   "shelfmark": "Original not located (probably RGADA); facsimile plate \"Dva pisma tsarevny Sofi k knyazyu V. V. Golitsynu v 1689 g.\" in A. Brückner, Illyustrirovannaya istoriya Petra Velikogo, vol. 1 (1902); scan on Wikimedia Commons as File:Письма Софьи Василию Голицину.gif (658x799)",
-   "folio_note": "about 14 lines of ciphertext plus a 2-line second letter, about 20 distinct symbols, no word breaks marked",
-   "cls": "B",
-   "status": "Facsimile viewed 14 Nov 2026: two letters wholly in a symbol script, no clear text. Commons files it under Ciphertexts and History of cryptography; its description carries no decipherment. Two web searches (Russian, English) found no decipherment or study; Brückner's text and the original were not checked.",
-   "why": "Regency-era Muscovite cipher at the moment of the 1689 coup, in a short symbol alphabet that looks like simple substitution: an example of pre-Petrine tainopis.",
-   "importance": 3,
-   "solvability": 4,
-   "difficulty": 2,
-   "verify": "Find the original (RGADA, Golitsyn or Sophia correspondence) and the Brückner caption; transcribe the symbols; try monosubstitution with Old Russian frequencies, Cyrillic-based tainopis alphabets and letter-opening formulas.",
-   "links": [
-    {
-     "href": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B8%D1%81%D1%8C%D0%BC%D0%B0_%D0%A1%D0%BE%D1%84%D1%8C%D0%B8_%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D0%B8%D1%8E_%D0%93%D0%BE%D0%BB%D0%B8%D1%86%D0%B8%D0%BD%D1%83.gif",
-     "label": "Wikimedia Commons file"
-    }
-   ],
-   "score_note": "Scored from the archive description and, where \"seen\" says image, one viewed image during the 14 Nov 2026 sweep (research/sweep_2026-11-14_russia_ottoman_nordic/); not a full transcription",
-   "ark": "",
-   "scored": "vetted",
-   "vetting": {
-    "date": "2026-11-14",
-    "by": "claude (Sonnet 5.5), 14 Nov 2026 vetting pass",
-    "verdict": "open",
-    "seen": {
-     "kind": "facsimile",
-     "where": "Wikimedia Commons File:Письма Софьи Василию Голицину.gif (658x799), from Brückner, Illyustrirovannaya istoriya Petra Velikogo, vol. 1, 1902; viewed 14 Nov 2026",
-     "extent": "two letters wholly in a symbol script: about 14 lines plus a 2-line second letter, about 20 distinct symbols",
-     "cipher": "Symbol-cipher text with no clear text; the Commons description and categories (Ciphertexts, History of cryptography) carry no decipherment, and the plate has no printed solution."
-    },
-    "prior_art": {
-     "decode": "not on DECODE (known.py: no Golitsyn, Sophia or Russian record in the DECODE dumps)",
-     "tomokiyo": "no Cryptiana page on Russian 17th-century ciphers or these letters found (web search 14 Nov 2026)",
-     "lasry": "no Lasry paper or GL.htm entry on Muscovite ciphers of 1689 found (web searches 14 Nov 2026)",
-     "edition": "Brückner (online Russian text of the Sophia chapter, booksite.ru, searched for cipher words) says nothing of a decipherment; the printed originals (Ustryalov, RGADA) not consulted",
-     "literature": "Hughes, Sophia, Regent of Russia (1990) is cited by a search snippet as mentioning two letters to Golitsyn in cipher from the second Crimean campaign, with no decipherment reported; Russian and English web searches found no study; Russian palaeographic literature on tainopis not searched"
-    },
-    "key_check": "No key held or known; short symbol alphabet (about 20 signs) suggests monoalphabetic substitution or a tainopis table.",
-    "duplicates": "known.py on Golitsyn, Golicyn, Sophia, Tsarevna, Brückner, tainopis: only research/wikisource_commons/README.md, which lists the file in the Commons category and says its description was not fetched; no catalogue entry. Original not located (probably RGADA), so a second copy elsewhere is possible."
-   },
-   "repository": "unidentified"
-  },
-  {
    "id": 2583,
    "counted": true,
    "region": "Scandinavia",
@@ -88779,7 +88723,10 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "bav"
+   "repository": "bav",
+   "outcome": "attempted, open",
+   "known": "Nothing read. Title, basmala, lp18 seal-line and closing-star cribs fail; flipped, rotated and mirrored views do not give Solomonic Arabic (targets/sacromonte17, 22 Nov and 9 Dec 2026). All 30 plate photographs are online (figshare 24138933).",
+   "open": "The whole text (fols. 3b-8b, about 90 lines): no full sign transcription yet; Hagerty 1980, Barrios Aguilera 2011 and Harley MS 3500 not seen."
   },
   {
    "id": 2942,
