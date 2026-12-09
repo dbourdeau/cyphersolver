@@ -268,6 +268,18 @@
    ],
    "what": "Decision by Daniel Bourdeau, 1 Dec 2026: Andrew Beling's ten gutter restorations (PR #655 thread, 15 Nov 2026) bracketed as supplied text in reading_fr_206.txt, reading_fr_215.txt and readings/no206_1759-07-03.md, no215_1759-09-17.md: chif[f]re, sévè[re]s, long[u]es, [pas]ser, mili[t]aire, éparg[ne]r, [m]oi, pruden[te], cet[te] (no. 206) and [mo]ment (no. 215). Each of the ten was unbracketed and counted read before, and none was among the slip restorations already counted as holes, so the strict count over the coded text drops by ten: before 558/585 (206 279/295, 207 100/103, 215 179/187), after 548/585 = 0.937 (206 270/295 = 0.915, 207 100/103, 215 178/187 = 0.952). The decision's expected 549/585 is Andrew Beling's nine-word figure (206 271 without chiffre); with chif[f]re, the tenth restoration the decision names, it is 548. measure_reading.py (clear lines included): 718/743 -> 708/743 (206 371 -> 362 of 387, 215 218 -> 217 of 223; reading_measurements.json regenerated). Class unchanged (read in part, already under the read bar).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "access",
+   "what": "Write-up sweep: tried the ANOM IIIF route (recherche-anom.culture.gouv.fr, plain curl, the route that worked on 24 Nov 2026) to transcribe further glossed despatches for codes 107 and 209 and the nine codes on Pusch's values alone; the host was refused by this session's network policy (HTTP 403 from the proxy).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Write-up sweep: counts taken from the record of 1 Dec 2026 (no. 206 270 of 295, no. 207 100 of 103, no. 215 178 of 187; 548 of 585, 0.937). Remaining gaps re-labelled: gutter losses and the open codes need-physical-access (microfilm, leaves, or the ANOM server unreachable here), the 300 group no-key-material; NOTES.md given a Transcription doubts section from readings/RECONCILE.md and DOUBTS.md. Status set to read in part and written up.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -368,17 +380,22 @@
    {
     "item": "Groups lost in the binding gutter at line ends of ff. 81v, 97v and 111v (at least 18, 2 and 7)",
     "blocker": "needs-physical-access",
-    "detail": "No duplicate copy in C13A 41 or 42; the Library of Congress LCRP microfilm (reel 48) or the leaf itself would restore them."
+    "detail": "No duplicate copy in C13A 41 or 42; the Library of Congress LCRP microfilm (reel 48) or the leaf itself would restore them. Each gutter mark counts as one word, its extent unknown."
    },
    {
     "item": "Codes 107 and 209 in no. 206 have no value in the clerks' pairs (12 glossed despatches) or in Pusch's table",
-    "blocker": "open-codes",
-    "detail": "Context suggests surpris and o(ter) (readings/DOUBTS.md); marked as holes. 591 was settled in the follow-up of 14 Nov 2026 (autorite)."
+    "blocker": "needs-physical-access",
+    "detail": "Context suggests surpris and o(ter) (readings/DOUBTS.md); marked as holes. The further glossed despatches listed by Pusch are on the ANOM IIIF server, refused by this session's network policy on 9 Dec 2026."
    },
    {
-    "item": "11 groups of nos. 206/207/215 (9 codes: 61, 225, 253, 368, 486, 513, 540, 580, 666) still rest on Pusch's values alone",
-    "blocker": "not-attempted",
-    "detail": "None of the nine occurs in the ten glossed despatches transcribed so far; Pusch lists about 18 more glossed despatches in C13A 39-43 (key/clerks_followup.md)."
+    "item": "11 groups of nos. 206/207/215 (9 codes: 61, 225, 253, 368, 486, 513, 540, 580, 666) still rest on Pusch's printed values alone (counted as read with that key)",
+    "blocker": "needs-physical-access",
+    "detail": "None of the nine occurs in the ten glossed despatches transcribed so far; the about 18 further glossed despatches (C13A 39-43) are on the same unreachable ANOM server."
+   },
+   {
+    "item": "The group 300 at the end of no. 206 f. 81v l. 8: numeral or code 300 (France)",
+    "blocker": "no-key-material",
+    "detail": "form does not decide (numerals are written plainly among the code groups); no decipherment of no. 206 of the time exists to settle it; counted as a hole."
    }
   ],
   "first_break": "unpublished prior",
@@ -430,6 +447,12 @@
   },
   "fraction_read": 0.9368,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Integration check, 14 Nov 2026, strict count over the coded text of reading_fr_206/207/215.txt: 557 of 585 words (206: 278/295, 207: 100/103, 215: 179/187); a word in brackets, a word with a restored part and a word restored over an encoding slip (readings/DOUBTS.md) are holes; clear lines not counted. The contributor's count, measure_reading.py, is 717 of 744 words with the clear lines included. Follow-up 14 Nov 2026: code 591 filled (autorite), one more word in no. 206: 558 of 585; measure_reading.py now 718 of 743. Decision by Daniel Bourdeau, 1 Dec 2026: Andrew Beling's ten gutter restorations bracketed as supplied text and counted as holes: 548 of 585 (206: 270/295, 207: 100/103, 215: 178/187); measure_reading.py 708 of 743."
+  "fraction_read_source": "Integration check, 14 Nov 2026, strict count over the coded text of reading_fr_206/207/215.txt: 557 of 585 words (206: 278/295, 207: 100/103, 215: 179/187); a word in brackets, a word with a restored part and a word restored over an encoding slip (readings/DOUBTS.md) are holes; clear lines not counted. The contributor's count, measure_reading.py, is 717 of 744 words with the clear lines included. Follow-up 14 Nov 2026: code 591 filled (autorite), one more word in no. 206: 558 of 585; measure_reading.py now 718 of 743. Decision by Daniel Bourdeau, 1 Dec 2026: Andrew Beling's ten gutter restorations bracketed as supplied text and counted as holes: 548 of 585 (206: 270/295, 207: 100/103, 215: 178/187); measure_reading.py 708 of 743.",
+  "fraction_read_unit": "words",
+  "codes_open": {
+   "open": 2,
+   "total": 700,
+   "tokens_open": 2
+  }
  }
 }
