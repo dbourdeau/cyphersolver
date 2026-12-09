@@ -260,7 +260,17 @@ def one_page(w, c, ent, ctx, shell):
         if r['targets'] <= 10: bs.append(('&#9733;', f'Top 10 &middot; targets', f'#{r["targets"]} of {ctx["n_ranked"]}', 'ranked by targets credited', 'gold'))
         if r.get('sol') and r['sol'] <= 10: bs.append(('&#10003;', 'Top 10 &middot; solutions', f'#{r["sol"]} of {ctx["n_sol"]}', 'ranked by targets with a solution credit', 'gold'))
         if r.get('chk') and r['chk'] <= 10: bs.append(('&#10004;', 'Top 10 &middot; checks', f'#{r["chk"]} of {ctx["n_chk"]}', 'ranked by independent checks of readings', 'blue'))
-    sol_targets = [f for f in ent['targets'] if lead or any(cr['role'] in ('solution', 'new cipher with solution') for ff, cr in ent['items'] if ff == f)]
+    # Hero badges (ciphertext-only, oldest solved) count only results this person authored: no earlier solution credit
+    # from anyone else, and not a project result they re-solved or checked (provenance "project").
+    def authored(f):
+        p = profiles.get(f) or {}
+        if CR.provenance_of(p) == 'project': return False
+        mine = [cr for ff, cr in ent['items'] if ff == f and cr['role'] in ('solution', 'new cipher with solution')]
+        if not mine: return False
+        others = [x for x in ((p.get('outcome') or {}).get('credits') or []) if isinstance(x, dict) and x.get('who') != w
+                  and x.get('role') in ('solution', 'new cipher with solution')]
+        return not any(str(o.get('date') or '9') < str(m.get('date') or '0') for o in others for m in mine)
+    sol_targets = [f for f in ent['targets'] if lead or authored(f)]
     if lead: sol_targets = [f for f in sol_targets if ((profiles.get(f) or {}).get('outcome') or {}).get('method') in M.KEY_RECOVERED | {M.EXT_KEY, M.KNOWN}]
     ct = [f for f in sol_targets if (pages_by_folder.get(f, {}).get('method') or ((profiles.get(f) or {}).get('outcome') or {}).get('method')) == M.CT]
     if ct: bs.append(('&#9670;', 'Ciphertext-only breaks', f'&times;{len(ct)}', 'keys recovered from the cipher alone', 'green'))
