@@ -646,6 +646,15 @@
    "kind": "verification",
    "what": "Decrypt audit, marking round: reading_khan1742.md marked at 28 places in 23 words (21 changed values in 16 words as {x/y}, 7 values of groups not in key_1742.tsv as [?y]), each checked against the transcription, key_1742.tsv and marked_khan1742.txt; no letter changed. Conventions stated in the headers of the five readings of 1741-1742 (word codes rendered in French or Latin, editorial accents, 28 respelt words named and left unmarked). reading_sv.txt header now says it is the contemporary decipherment, not the key output (decryption.txt). v2_score hole rate of reading_khan1742.md 0.003 before, 0.029 after. Page: two sentences on marked repairs now name the marked files.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "sibling key",
+   "what": "Issue #1589 (Viktor Kvant, Zenodo 10.5281/zenodo.25009416): his 280-group table, rebuilt from the glossed leaves 8 and 134-136 of I/9/27 without this folder, and his transcription of the bare dispatches of 1/12 Sep 1741 (images 93L-95L, 597 groups). Round 29: key_1741.tsv applied unedited to his transcription gives a value to 579 of 597 groups and the same Swedish text; his table agrees with key_1741 on 159 of 238 shared groups, most of the rest v/w, å/a or EM boundaries. Recount by the read bar, context-only values as holes: 87 of 98 words (94R-95L) and 140 of 148 (93L-93R), 227 of 246 (0.923). Not yet in the texts or the headline (the dispatch continues on 90L-92R, files not in hand).",
+   "technique": [
+    "key matching"
+   ],
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -832,6 +841,13 @@
     "note": "continuation of the reply read in part with key_1741.tsv unchanged (1,894 of 1,961 groups in the key); gloss support for 1605 = ou and 1083 = fle from R0003635 image 149 right",
     "date": "2026-11-16",
     "source": "email from Tommy Marshment-Howell, hopken1740_reply_continuation.zip"
+   },
+   {
+    "who": "kvant",
+    "role": "solution",
+    "note": "bare dispatches of 1/12 Sep 1741 (I/9/27 images 93L-95L): transcription, a table rebuilt from the glossed leaves 8 and 134-136 of the same volume, reading and translation, with AI agents (filed in kvant_1741sep/, not yet in the headline)",
+    "date": "2026-12-09",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1589"
    }
   ],
   "key_file": [
@@ -950,6 +966,11 @@
    {
     "item": "Reply continuation: the human check covers eight rows of 157 and is self-reported; no second reader of the rest",
     "blocker": "needs-physical-access"
+   },
+   {
+    "item": "Bare dispatches of 1/12 Sep 1741 (I/9/27 images 93L-95L, issue #1589): context-only values 1539, 1903, 1772, 1280, 1893, 1773, 1136; 1886 1384 1415 and 1496 1282 1809 give no word; 1075, 1473, 1303 without value",
+    "blocker": "open-codes",
+    "detail": "19 holes in 246 words; the glossed runs of I/9/25-27 would settle most"
    }
   ],
   "texts": [
