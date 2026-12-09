@@ -123,6 +123,12 @@
         "key matching"
       ],
       "result": "partial"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "what": "Brice Dudout (issue #1656, with AI agents; not checked on the image here) reports independently, on a 5,000 px copy of scan 0108, a decipherment of the time over each of the four cipher lines; his reading of the gloss agrees in substance with the contributor's, with spelling differences and a different last word (geextrasoort / geexcuseert). Recorded in round 32; the image check still decides it.",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -163,13 +169,20 @@
         "note": "catalogue 4424: transcription, gloss collation, key aligned from the sibling 0087, word ledger, reading and translation, with AI agents",
         "date": "2026-12-09",
         "source": "https://github.com/dbourdeau/cyphersolver/issues/1601"
+      },
+      {
+        "who": "dudout",
+        "role": "verification",
+        "note": "independent report of the contemporary gloss over the cipher on scan 0108 left, and of a third glossed Van der Tocht letter (scans 0158-0159), with AI agents; not checked on the image here",
+        "date": "2026-12-09",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/1656"
       }
     ],
     "gaps": [
       {
         "item": "the gloss and the digits on scan 0108 left, and the sibling 0087, not seen here",
-        "blocker": "needs-physical-access",
-        "detail": "the Nationaal Archief image server is refused from this session; the catalogue vetting saw no continuous gloss"
+        "blocker": "workable",
+        "detail": "the scans are online but the Nationaal Archief hosts are refused by this session's network proxy (not an outside blocker); the catalogue vetting saw no continuous gloss; Brice Dudout (issue #1656) independently reports the gloss"
       },
       {
         "item": "duysent: first group blotted (?38/58)",

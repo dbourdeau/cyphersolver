@@ -37,6 +37,21 @@ Daniel Jalkut transcribed both from the CEHM images with Claude Code and applied
 
 Checked at the review (PR #831, an AI agent, two rounds): own decoder from `key.tsv` equal to both filed lines; the four groups and the gloss of 1695.1-2 on the CEHM image; entry 113 on scan 21, word for word, and entry 114 blank. The image of 1695.2-2 was not looked at. No person has compared either telegram with the images.
 
+## A telegram of 29 May 1911 in the same card (PR #1654, Brice Dudout)
+
+Brice Dudout (with AI agents) transcribed BNDM 7105 twice from the UNAM images and decoded it with the Clave G.A. card, which
+he filed as sheet v12 in `targets/madero1911/` (PR #1654); the round-32 review (9 Dec 2026) found that sheet equal to
+`key.tsv` pair for pair (150 of 150) and moved the telegram here (`dudout_7105/`; one key, one target).
+
+- **BNDM 7105** (Biblioteca Nacional de México, Archivo Francisco I. Madero, AMA Ms.M/T.1782; catalogue 7105): Madero,
+  Ciudad Juárez, to Dr Francisco Vázquez Gómez, Eliseo 20, Mexico City, 29 May 1911. "No **acepta** [..] **{o}
+  {Ca[r]bre[r]a}** Sub-Secretaría, deseo espere mi llegada, pues tengo un excelente candidato que proponer. Convendría esperar
+  igualmente para **subsecretaría fomento**." The card was chosen by addressee (it is signed "Dr. V.G."). 3 sure of 6 cipher
+  words: the second span builds its sentence, the first does not yet (KM after *acepta*, and G and B left over in
+  *ca?bre?ra*). Decoded, not read; not counted. The contributor's pre-registered measure on a lot of six telegrams with three
+  sheets failed (0.516 against a best control of 0.266, margin under +0.30), and 7105 was picked after it; the card itself
+  is validated on its own traffic (`VALIDATION.md`). The UNAM image was not opened at the review (proxy).
+
 ## Earlier work in this fonds
 
 Catalogue 1462 (Daniel Bourdeau) pointed to the key cards CMXV.16.1557.1 and the typed decipherments CMXV.18.1795.1. Two telegrams of the fonds were read before with other cards of the same box: CMXV.15.1420.3-6 by William Echols with the Hernández card (`../hernandez1911/`, issue #351) and CMXV.18.1770.2-4 by Prabal Gupta with the "Herrera. Moreno." card (`../mexico1911/`, issue #330). This telegram uses neither of those cards.
@@ -48,6 +63,7 @@ Catalogue 1462 (Daniel Bourdeau) pointed to the key cards CMXV.16.1557.1 and the
 - A second reader's check of the transcriptions and of the card against the CEHM images - blocker: needs-physical-access; the images may not be redistributed, and visor.cehm.org.mx failed TLS verification in the integrating session of 12 Nov 2026, so 1432.1-4 and 1561.7-13 were not compared there; the PR #831 review reached the images over plain http and compared 1695.1-2 (a model's comparison, no person's)
 - 1432.1-4: GALEANA (the last pair CA, m for n) and GUERRERO (a stray EB, one pair lost) repaired by the sense - blocker: needs-physical-access; only the original telegram form would show whether the slip is the sender's or the typist's
 - 1695.2-2: the eight coded groups give only fragments with the card - blocker: too-short; 42 coded letters, the pencil gloss of the time stops at the same places and entry 114 of CMXV.18.1795.1, right after 1695.1-2, is blank, so the decipherer of the time did not finish it either; too little text to rebuild what the card does not give
+- BNDM 7105: KM after *acepta* and the stray G and B in *ca?bre?ra* - blocker: needs-physical-access; the two transcriptions agree, so the letters stand in the typed copy; only the sender's form would show the slip (the UNAM image was not opened at the review)
 
 ## Escalation
 
