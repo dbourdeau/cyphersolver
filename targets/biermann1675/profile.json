@@ -354,7 +354,7 @@
   ],
   "sessions": 1,
   "first_date": "2026-10-26",
-  "last_date": "2026-12-07"
+  "last_date": "2026-12-08"
  },
  "solution": [
   {
@@ -647,6 +647,15 @@
    "date": "2026-12-07",
    "kind": "verification",
    "what": "Contributor's sure-word counts for the 26 Liliencron dispatches (issue #1386, 7 Dec 2026): 2,285 of 3,017 sure (75.74%) on v1.0, then 2,474 of 3,017 (82.00%) on the edition's v1.1.0 (18 transcription corrections, 130 code-value decisions); no cipher-bearing dispatch reaches 95% (best 13 April 44/47 = 93.62%); 16 February 12/13 under the short-text exception. Recorded as his figures; v1.1.0 not filed or replayed here.",
+   "technique": [
+    "key matching"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "Round 26 (issue #1386): Craig Vander Galien's Liliencron edition v1.1.0 filed in liliencron_cvg/ (replacing v1.0) with his word ledger; own replays: 2,474 of 3,017 cipher words sure (82.00%), every dispatch agreeing with coverage.tsv (replay/replay_liliencron_words.py); 11,077 slots, 10,694 mapped (96.54%), all inherited slots carrying the key v3.0 value (replay/replay_liliencron.py, adapted to the v1.1.0 statuses). Read in part; no dispatch over 0.95 except 16 February under the short-text floor.",
    "technique": [
     "key matching"
    ],

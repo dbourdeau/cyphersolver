@@ -41,13 +41,38 @@ covered, ratio 0.5432 against a null maximum 0.2276.
   and to the 1712 field-chancery nomenclator. Not searched: DECODE, Tomokiyo, Lasry; the jewel affair in print (the redemption of
   1694, Texeira, Henriques) was not looked up for a printed copy of the inventory.
 
+## Round 26 (8 Dec 2026): his comment of 7 Dec on issue #1376
+
+He sends a word-divided Dutch reading and translation of leaf 00324 (items 17-21: 63 words, 56 sure from the table, 7
+probable where the table had not seen a syllable) and of the Swedish dispatch 00323R (101 words, 95 sure, 4 probable, 2 holes).
+
+- **00324 is read from the writer's own interlinear reading.** Every group on the leaf carries the writer's unit in his
+  transcription, including the 7 syllables the table had not seen (`ing e le yt`, `ro os`, `wa er dy e` three times, `mi d de`,
+  `ke tt ing`). By the 19 Nov rule those words are read from the plain text beside them: 63 of 63. The table's own decode,
+  the held-out test, gives 56; both figures are true and answer different questions.
+- **00323R.** The gloss (GLOS lines of his `avkodning_323R.txt`) has 110 word tokens, 5 faded (`[?]` on lines 12, 15 and 18), so
+  about 95% of the words stand in the gloss; his count of 101 words with 6 holes and probables gives 94.1%. We looked at image
+  00323 at full resolution for the faded words: over 1151 a word beginning with h ("han" fits), over 1152 "händels-" partly
+  legible, over 1286 a word that looks like "kunde"; over 1203 and 1903 nothing legible. Our impression, not adopted.
+- **Neighbouring images.** 00321 is a clear German inventory of the same jewels, items 20-40 (item 20, a pear-shaped pearl "mit
+  dem golt 35 1/4 karat", as in the cipher's item 20; item 21, a gold chain "von 63 grossen und kleinen stücken", where the cipher
+  writes `tsestig`, sixty). 00325 is a clear Swedish "Pro Memoria" dated 7/20 Dec 1694 valuing items 1-10. These are independent
+  clear lists to check the Dutch items against.
+- **The dispatch starts mid-sentence** ("åth dem lefwereras så förseglade ..."): its beginning was not found; until it is, the
+  document is not complete.
+- Still missing for a reading: items 1-16 (00322L-00323L) as words with a translation, and the 19 Nov count of 00323R in a
+  reading file.
+
 ## What stays open
 
 See Remaining gaps. A first reading of 323R as Swedish by the repository's count needs a word division of the combined decode.
 
 ## Remaining gaps
 
-- The Swedish dispatch 323R: decoded by table plus gloss, not cut into words, not counted by the 19 Nov rule - blocker: no-key-material (needs a reader's word division and a count; 54 word codes above 559 are known by context only)
+- The Swedish dispatch 00323R: the contemporary gloss carries about 95% of its words; a reading file with the 19 Nov count is still to be made - blocker: not-attempted
+- Five faded gloss words on 00323R (over 1151, 1203, 1903, 1152/493, 1286) - blocker: illegible
+- The beginning of the dispatch (00323R opens mid-sentence) - blocker: not-attempted
+- Dutch items 1-16 as words with a translation, checked against the clear German list at 00321 (items 20-40) and the Swedish Pro Memoria at 00325 - blocker: not-attempted
 - The other pages of K 99 and of the collection that may use the same table - blocker: not-attempted
 - Transcription compared with the image on one line only - blocker: needs-physical-access
 - Prior art (DECODE, Tomokiyo, Lasry, printed inventories of the jewel redemption) - blocker: not-attempted
@@ -58,7 +83,7 @@ See Remaining gaps. A first reading of 323R as Swedish by the repository's count
 - [x] siblings: `bonde1676` (Lillieroot co-signed the 1676 Paris despatches) is a different table; no comparison attempted here.
 - [x] clear pages: the writer's syllable-by-syllable reading of the Dutch items is the plaintext used; the receipt at 00347 is clear text, not read for the key.
 - [ ] known keys: none found in the repository.
-- [ ] print: not searched.
+- [ ] print: not searched. Clear lists in the volume: 00321 (German, items 20-40), 00325 (Swedish, items 1-10), not yet compared item by item.
 - [ ] retry: word division of 323R and a held-out test on a later K 99 leaf.
 
 ## Credits

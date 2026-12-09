@@ -3,7 +3,7 @@ alignments (liliencron_cvg/documents/*/alignment.tsv) and the frozen key (lilien
 slots by status, recomputes strict coverage per dispatch and in total against the edition's coverage.tsv, and checks that every
 `inherited` slot carries the key's value (an umlaut written as a suprascript mark on the number is the one allowed difference).
 It tests that alignments, key and coverage table agree with one another, not that the witnesses agree with the manuscript.
-Run from the repository root: python -I targets/biermann1675/replay/replay_liliencron.py"""
+Re-run on v1.1.0, 8 Dec 2026 (round 26). Run from the repository root: python -I targets/biermann1675/replay/replay_liliencron.py"""
 import csv, glob, json, collections, os
 L = 'targets/biermann1675/liliencron_cvg/'
 key = json.load(open(L + 'key/v3.0.json', encoding='utf-8'))
@@ -22,8 +22,9 @@ for f in sorted(glob.glob(L + 'documents/1675-*/alignment.tsv')):
                 notkey += 1
             elif k['value'] != r['reading']:
                 diff[(k['value'], r['reading'])] += 1
-    mapped = c['inherited'] + c['context'] + c['row prediction']
-    slots = mapped + c['word conjecture'] + c['unmapped'] + c['uncertain']
+    # v1.1.0 (filed 8 Dec 2026) adds the statuses 'reviewed sign' (a mapped sign), 'reviewed word' and 'probable' (slots not mapped)
+    mapped = c['inherited'] + c['context'] + c['row prediction'] + c['reviewed sign']
+    slots = mapped + c['word conjecture'] + c['unmapped'] + c['uncertain'] + c['probable'] + c['reviewed word']
     row = cov.get(d)
     if row and row['slots'].isdigit() and (int(row['slots']), int(row['mapped'])) != (slots, mapped):
         bad.append((d, slots, mapped, row['slots'], row['mapped']))

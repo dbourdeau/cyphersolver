@@ -4018,7 +4018,7 @@
   {
    "counted": true,
    "ark": "",
-   "folio_note": "4 images: cover 'en Zifra', two leaves of dot-separated numbers (values 2-877), clear closing and signature",
+   "folio_note": "4 images: cover 'en Zifra' (P1), three pages of dot-separated numbers (P4, the first page, 17 lines; P2 and P3, the opening, ending in the clear closing and signature); 520 groups, values 10-877",
    "seen": "image",
    "scored": "cryptoole",
    "prior_art": "open (checked 14 Oct 2026): NoAutopilot/cipher-lab aca-sanfelipe-duran-1718 transcribed, 'blocked' at the key",
@@ -4035,7 +4035,7 @@
    "shelfmark": "Barcelona, Archivo de la Corona de Aragón, Diversos, Legación en Génova y Turín, Cajón 1, leg. 22, doc. 67 (DECODE R10181)",
    "cls": "B",
    "source": "Cryptoole",
-   "status": "Cryptoole XX1718-2 (open). DECODE R10181 'Non-decrypted', public access. Attempted 28 Oct 2026 (targets/duran1718/): 317 groups, 149 distinct, values 2-768 (one 877); NoAutopilot's transcription checked on the images and its missing last line of f2v added. All nine legation keys R10189-R10197 (Cajón 19 leg. 30, 1711-1718) tested: none covers the range (112 groups above 530) and R10194 gives nonsense on the in-range groups. Brice Dudout (email, 27 Oct 2026) suggested an alphabetical word code of about 880 entries ('de' 163, 'del' 164, 'que' 652); a one-part ciphertext-only annealer (control 49-60% of tokens, function words only) gave word salad ascending, descending and with those anchors fixed. Blocked on the key.",
+   "status": "Cryptoole XX1718-2 (open). DECODE R10181 'Non-decrypted', public access. Attempted 28 Oct 2026 (targets/duran1718/) on P2-P3 (317 groups as then counted). The third cipher page, DECODE image P4 (the first page, 204 groups), was found and transcribed by cmerchant98 (issue #1501) and checked on the image on 8 Dec 2026: 520 groups in all, 176 distinct, values 10-877, 187 above 530. All nine legation keys R10189-R10197 (Cajón 19 leg. 30, 1711-1718) tested: none covers the range and R10194 gives nonsense on the in-range groups. Brice Dudout (email, 27 Oct 2026) suggested an alphabetical word code of about 880 entries ('de' 163, 'del' 164, 'que' 652); a one-part ciphertext-only annealer (control 49-60% of tokens, function words only) gave word salad ascending, descending and with those anchors fixed. Blocked on the key.",
    "why": "A war-office despatch to Spain's envoy at Genoa three months after Cape Passaro, during Alberoni's war with the Quadruple Alliance, kept in the legation's own archive with its key sheets.",
    "importance": 3,
    "solvability": 3,
@@ -128735,7 +128735,7 @@
    "shelfmark": "AHNOB, OSUNA,CT.8,D.5(1–91), old item 12, PARES frames 35–38",
    "folio_note": "The clear opening names Secretary Leguía. The subsequent numerals, letter groups and drawn signs occupy almost three pages without a marginal reading. The docket identifies this as a copy to forward to Cardinal Albornoz.",
    "cls": "A",
-   "status": "The cipher survives without an identified decipherment in the surveyed archival unit.",
+   "status": "The cipher survives without an identified decipherment in the surveyed archival unit. It is in the key of catalogue 4136 and 4137 (targets/onate1648/); a key from the glosses of the unit, a transcription and a partial reading were sent by Charles Bartenbach V (GitHub: @cmerchant98), issue #1506, PR #1535, and are held at the contributor's request until a corrected key is sent (8 Dec 2026).",
    "why": "An original or contemporary copy in the correspondence of the viceroy of Naples, with marginal readings in related dispatches.",
    "importance": 3,
    "solvability": 4,
@@ -128782,85 +128782,6 @@
      {
       "query": "Oñate / Secretary Pedro Coloma / 7 July 1648, letter, cipher, Spanish and Italian date forms",
       "result": "Martín Monge, Tiempos Modernos 34, pp. 102–104, and Arriazu García, El cardenal del rey, chapter 5.6, discuss the correspondence without identifying a reading of the exact dispatch."
-     },
-     {
-      "query": "DECODE Oñate, Coloma, Albornoz, 3939460; Cryptiana; Lasry",
-      "result": "No exact record or decipherment returned. Albornoz results refer to another date or shelfmark."
-     }
-    ],
-    "verdict": "open"
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "ahnob",
-   "reserved": {
-    "by": "cmerchant98",
-    "since": "2026-12-08",
-    "until": "2026-12-22",
-    "kind": "claim"
-   }
-  },
-  {
-   "id": 4137,
-   "counted": true,
-   "year": 1648,
-   "date": "29 September 1648",
-   "title": "Count of Oñate to Philip IV, Naples, 29 September 1648 (Osuna item 64)",
-   "correspondents": "Íñigo Vélez de Guevara y Tassis, Count of Oñate → Philip IV",
-   "place": "Naples",
-   "language": "Spanish",
-   "region": "Spain",
-   "period": "1611-1650",
-   "shelfmark": "AHNOB, OSUNA,CT.8,D.5(1–91), old item 64, PARES frames 213, 218–222",
-   "folio_note": "The royal copy retains numerals, letter groups and drawn signs without a gloss. The clear folio numbered 4 at 220–221 begins a separate paragraph about Don Juan's ministers and addresses the king. The copy and this clear leaf share the old item number 64.",
-   "cls": "A",
-   "status": "The cipher survives without an identified decipherment in the surveyed archival unit.",
-   "why": "An original or contemporary copy in the correspondence of the viceroy of Naples, with marginal readings in related dispatches.",
-   "importance": 3,
-   "solvability": 4,
-   "difficulty": 3,
-   "score_note": "Archive images and related contemporary marginal readings are online.",
-   "verify": "Check another copy in the recipient’s papers and compare the cipher against the annotated dispatches.",
-   "links": [
-    {
-     "label": "PARES archival description",
-     "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3939460"
-    },
-    {
-     "label": "PARES images",
-     "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3939460"
-    }
-   ],
-   "seen": "image",
-   "source": "PARES, Osuna diplomatic correspondence page sweep, 6 December 2026",
-   "access": "online",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "date": "2026-12-06",
-    "by": "dbourdeau with Codex",
-    "seen": {
-     "kind": "scan",
-     "where": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3939460, docket 213, ciphertext frames 218–219, 222",
-     "extent": "Two dense pages of about 18 and 20 cipher lines and a five-line continuation slip.",
-     "cipher": "The royal copy retains numerals, letter groups and drawn signs without a gloss. The clear folio numbered 4 at 220–221 begins a separate paragraph about Don Juan's ministers and addresses the king. The copy and this clear leaf share the old item number 64."
-    },
-    "prior_art": {
-     "decode": "DECODE RecordsList queries Oñate, Coloma, Albornoz and 3939460 found no matching record.",
-     "tomokiyo": "Cryptiana and the project's Cryptiana references were searched for Oñate and Philip IV, with no item match.",
-     "lasry": "Searches joining the correspondents, Lasry, DECRYPT and HistoCrypt surfaced no reading. The published Albornoz solution concerns a different letter.",
-     "edition": "The Simancas Nápoles inventory was checked alongside dates and names. La Embajada de España en Roma, PDF p. 308, gives a distinct Council of State consultation of the same date. No edition of this copy was identified.",
-     "literature": "Date and correspondent searches and Arriazu García, El cardenal del rey, chapter 5.6, found related discussions of Don Juan with no reading of this copy."
-    },
-    "key_check": "The manuscript uses signs also visible in the July and August copies which did not read with K1 or K2. The published tables have not been mechanically tested on these lines.",
-    "duplicates": "The 29 September royal docket at 213 and the old item number 64 identify the copy. The Albornoz letter interfiled at 214–217 has a different salutation and printed archival scope. The exact PARES record, shelfmark and dates were checked against the repo. Open GitHub issue and PR searches for 3939460 and Oñate returned no results.",
-    "searches": [
-     {
-      "query": "3939460, OSUNA CT.8 D.5, 29 September 1648, Philip IV",
-      "result": "The 29 September royal docket at 213 and the old item number 64 identify the copy. The Albornoz letter interfiled at 214–217 has a different salutation and printed archival scope."
-     },
-     {
-      "query": "Oñate / Philip IV / 29 September 1648, letter, cipher, Spanish and Italian date forms",
-      "result": "Date and correspondent searches and Arriazu García, El cardenal del rey, chapter 5.6, found related discussions of Don Juan with no reading of this copy."
      },
      {
       "query": "DECODE Oñate, Coloma, Albornoz, 3939460; Cryptiana; Lasry",

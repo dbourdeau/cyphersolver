@@ -14339,7 +14339,7 @@
     "R10181": {
      "decode_status": "Non-decrypted",
      "proposed": "Non-decrypted",
-     "note": "Despatch of Miguel Fernández Durán (war secretariat) to the marqués de San Felipe at Genoa, El Pardo 30 Nov 1718 (cover 'en Zifra', clear closing and signature). Three pages of numerical code groups: images P2 and P3 (317 groups, 149 distinct, values 2-768; transcription attached, after NoAutopilot's two-pass transcription, with the last line of the right leaf added) and image P4, a further page of 17 lines (about 204 groups, beginning 80 40 112 379 652), probably the first page (reported by cmerchant98, issue #1501, 8 Dec 2026; not yet in the attached transcription). The nine keys of the same legation archive on DECODE (R10189-R10197, 1711-1718) were all tested and none fits; a one-part (alphabetical) ciphertext-only attack failed. Attempted 28 Oct 2026, cyphersolver targets/duran1718.",
+     "note": "Despatch of Miguel Fernández Durán (war secretariat) to the marqués de San Felipe at Genoa, El Pardo 30 Nov 1718 (cover 'en Zifra', clear closing and signature). Three pages of numerical code groups, 520 groups (176 distinct, values 10-877): image P4, 17 lines beginning 80 40 112 379 652, is the first page (a cross at its head), then P2 and P3 (found and transcribed by cmerchant98, issue #1501, 8 Dec 2026); transcription of all three pages attached, checked on the images (P4 line by line; P2-P3 against NoAutopilot's two-pass transcription, 14 doubtful groups marked). The record's four images are cover (P1), first page (P4), and the opening P2-P3 with the clear closing and signature. The nine keys of the same legation archive on DECODE (R10189-R10197, 1711-1718) were all tested and none fits; a one-part (alphabetical) ciphertext-only attack failed. Attempted 28 Oct 2026, cyphersolver targets/duran1718.",
      "reading": null,
      "reading_not_needed": true,
      "transcription": [
@@ -16894,7 +16894,7 @@
    "skip": "Not a DECODE record: the letter (HHStA Türkei I Kt. 109 Kv. 3, regest 59173) is not on DECODE, so there is no record to correct."
   },
   "onate1648": {
-   "skip": "Not a DECODE target: AHNOB OSUNA,CT.8,D.5 (PARES 3939460) has no DECODE record, so there is nothing to correct or add there."
+   "skip": "Not a DECODE target: AHNOB OSUNA,CT.8,D.5 (PARES 3939460) has no DECODE record (items 44, 64 and 12, catalogue 4136, 4137 and 4135; DECODE RecordsList searched for Oñate, Coloma, Albornoz and 3939460 in the catalogue vetting of 6 Dec 2026), so there is nothing to correct or add there."
   },
   "qusuny1700": {
    "skip": "Not a DECODE record: Wellcome MS Arabic 449 f. 1a is not on DECODE, so there is no record to correct."
@@ -16917,5 +16917,9 @@
  },
  "delagardie1632": {
   "skip": "Not a DECODE target: catalogue 2567 came from the Riksarkivet paging sweep of 13 Nov 2026, which found no DECODE record for this letter; the profile has no R-number, so there is no DECODE record whose status, language or metadata this work could correct. The transcription and key are in the target folder if DECODE wants them."
+ },
+ "eraso1552": {
+  "writeup": "https://cyphersolver.com/eraso1552.html",
+  "skip": "Not a DECODE target: AGS Estado 1380 ff. 7-8 (PARES 3563861) and ff. 151-154 (PARES 3567239) have no DECODE record (none found in the catalogue vetting of entries 744 and 840), so there is nothing to correct or add there."
  }
 }

@@ -406,7 +406,7 @@
   ],
   "sessions": 1,
   "first_date": "2026-10-26",
-  "last_date": "2026-11-26"
+  "last_date": "2026-12-08"
  },
  "solution": [
   {
@@ -1027,6 +1027,16 @@
     "key matching"
    ],
    "result": "worked"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "Round 26 (issue #1389): the contributor's K 259 87-89 word list (counts/ at commit b5d5deb) filed and replayed with our own code (cvg_87-89/replay/replay_counts.py): 327/411 first count, 392/411 (95.38%) with the contemporary clear's spellings, 389/411 (94.65%) with the earlier ones; 398 of 409 rows match the second-pass transcription over their spans, the 11 others are the announced ink re-reads, an insertion offset and a notation difference. The fair copy (image 86, full size) reads göra (86L.04), gorde (86L.07) and ei (86R.09), as the cipher spells them, so the 95.38% count is adopted; his filed 85-86-swedish_v2.txt has these lines wrong. Values from the System A French letters of the binder accepted as values of the same key.",
+   "technique": [
+    "key matching",
+    "plaintext matching"
+   ],
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -1337,10 +1347,21 @@
     "transcription": "cvg_87-89/documents/87-89_v2.txt",
     "decryption": "cvg_87-89/documents/alignment.tsv",
     "reading": "cvg_87-89/documents/swedish.md",
-    "state": "decoded, not read",
+    "state": "read",
     "language": "sv",
     "summary": "Political discontent in Finland (Ehrensvärd, Rappe, Boije), Ehrensvärd's journey to Stockholm and talk of a change of government, Hats and Caps; the unwitnessed continuation on 88R12-89R05 on the Order of the Sword and Colonel Sinclair's credit (the contributor's reading).",
-    "note": "Witnessed stretch: decode of the repository's key_c02 unchanged agrees with the fair copy in the replay above; no word counted by the 19 Nov rule. The continuation (91 words, 86 sure by his count, 5 marked) is his and not adopted."
+    "note": "Word count replayed 8 Dec 2026 from the contributor's word list (cvg_87-89/counts/k259.tsv; replay cvg_87-89/replay/replay_counts.py): 392 of 411 sure (95.38%), the three spellings göra, gorde, ei checked on image 86; witnessed part 313/320, continuation 79/91. Transcription spot-checked on images 86-87, not collated.",
+    "read_share": 0.954,
+    "cipher_words": 411,
+    "holes": 19,
+    "translation": "cvg_87-89/documents/english.md",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude Opus 5.5 (integration review)",
+     "date": "2026-12-08",
+     "reader_kind": "model",
+     "note": "swedish.md read against the alignment and english.md: the witnessed stretch runs with the fair copy on 85-86 word for word; the continuation forms sentences (Biörnberg's oath over the ribbon, Stackelberg's cross, Colonel Sinclair's credit, the dateline) with the marked doubts listed in NOTES."
+    }
    }
   ],
   "key_file": [

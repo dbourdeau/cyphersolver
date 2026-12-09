@@ -36,6 +36,15 @@ and unstable across seeds. He calls the letter honestly unsolved and underdeterm
 See Remaining gaps. The bare three-digit groups behave like a nomenclator for persons (122 is the subject of most of the letter);
 nothing is read. A key probably needs further letters of the same correspondence.
 
+## Round 26 (8 Dec 2026): dating and attribution (his comment of 7 Dec on issue #1377)
+
+The clear lines he quotes are in his transcription: 076_R L20 ("diete de Ratisbonne, et Dieu vueille que Baniere"), L24
+("l'Electrice"), L27 ("le fort de Schenk a parlementé"), L30 ("Cont d'Arundel y passa"); 077_L L03 ("depuis l'ariué du Cont
+d'Arundel"), L22 "Elizabeth", L23 "de la Haye ce 25 d'Auril"; the address leaf 00078 as quoted above. The weekdays fit an Old
+Style date: 25 April 1636 OS is Monday 5 May NS, so "lundy passé" and "le mecredy" fall on 28 and 30 April NS. That
+Schenkenschans was surrendered on 30 April 1636 NS is general knowledge, not checked against a source here. Year 1636 and the
+sender are accepted as well supported; the recipient rests on the address leaf. The cipher passages stay unread.
+
 ## Remaining gaps
 
 - The key: one letter of 73 blocks, no sister letter or key sheet known - blocker: no-key-material

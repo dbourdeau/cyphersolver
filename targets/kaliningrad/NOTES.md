@@ -134,6 +134,14 @@ Outcome as recorded: method "key recovered based on plaintext from external sour
 check above is done and the read bar is measured on words (holes: probable, corrected and supplied tokens, the 36 absent cells and the
 unknown sign count). No page is written; the maintainer's decision is whether "read in part" is reached once the lyrics are checked.
 
+**Issue #1402, comment of 8 Dec 2026 (round 26).** Craig Vander Galien posted the same key on the issue, with his repository
+github.com/CraigVG/baltiysk-bottle-post-key (commit 7bcfec7; Zenodo 10.5281/zenodo.24912058). Compared with what is filed in
+`contributor_craigvg/`: the same key, figures and caveats (938/978 on the reconstructed wording, 391/402 on the published lyrics plus
+title, the pass-11 deviation); the repository adds control and witness scripts (`code/controls.py`, `witnesses.py`, `synodal.py`),
+not filed and not run (they fetch the lyrics). Nothing new to record; the lyrics host is still refused through the review proxy
+(8 Dec 2026), so the check above stays open. Zaytsev has not answered on the issue; the section-size question put to him is
+answered by the cuts in `alignment.tsv`.
+
 ## Remaining gaps
 
 - Check of the claimed plaintext (lyrics of "Einheitslied" against the six sections) - blocker: not-attempted (lyrics host blocked from the review environment; text copyrighted)

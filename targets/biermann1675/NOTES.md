@@ -192,6 +192,21 @@ and re-run `replay/replay_liliencron.py` is the maintainer's call; nothing was f
 reached). State: read in part by his count (82.00% sure, no dispatch over 0.95 except 16 February under the short-text exception); no
 class change here because we hold neither the word list nor v1.1.0.
 
+**Round 26 (8 Dec 2026): v1.1.0 filed and the word count replayed.** The contributor published the v1.1.0 word ledger and a counter
+(`counts/` at commit a375377). Filed: the v1.1.0 `documents/` (alignments, witnesses, German and English texts, `coverage.tsv`,
+`inventory.tsv`; the 22 May apparatus still left out), `key/` (KEY.md and the new `after-freeze.tsv` of contextual proposals),
+`PRIOR_ART.md`, and `counts/word_ledger.tsv` with his README; the v1.0 files are replaced (git history keeps them). His counter was
+not run. Our replays: `replay/replay_liliencron_words.py` (output `.out`) gives **2,474 of 3,017 cipher words sure (82.00%)**,
+277 probable, 186 restored, 80 unresolved (his first count 2,285, 75.74%, from the `base_grade` column); every dispatch agrees with
+`coverage.tsv`; every span start and end exists in that dispatch's alignment. Best dispatches: 13 April 44/47 (93.62%), 25 May
+54/60, 20 April 93/105; 16 February 12/13 (the short-text floor of README Conventions would admit it, 13 words with one hole;
+the hole is the name code 104). `replay/replay_liliencron.py`, adapted to the new statuses (`reviewed sign` mapped; `reviewed
+word` and `probable` not), gives 11,077 slots, 10,694 mapped (96.54%), agreeing with `coverage.tsv` for all 26 dispatches; all
+10,490 `inherited` slots carry the value of key v3.0 (126 differ only by a written umlaut). This checks the ledger against the
+edition's own files, not the witnesses against the Rigsarkivet images. State: read in part (82.00%) by a replayed count; the
+holes are codes and syllables of the unrecovered Liliencron key (blocker: no-key-material, as he says: a key sheet in TKUA
+Chiffernøgler or the copybook drafts 1-130/1-131 would settle most). The target stays in progress for its other correspondents.
+
 ## Remaining gaps
 
 - Letters under the image-55 key to Gioë in England and Schröder not yet read: Gioë 9 March, 27 April, 4 May, 15 May, 22 May, 1 June, 5 June, 11 June and 24 June (the survey lists cipher on most of them), Schröder 30 January (2 lines) and 6 February (3 lines) - blocker: not-attempted; every Høeg and Meyercron letter of this family is read (eleven here, 26 more in `dudout/`), the Gioë letters of 12, 23, 30 January, 6 and 13 February and the Schröder letters of 19 and 23 January are read in part (below), so these are what is left of it.

@@ -179,6 +179,41 @@ from the review environment, and nine of the promotions rest on values from othe
 **Maintainer decision flagged:** the 95.38% depends on counting the three Swedish spellings as the clear gives them, and on values
 promoted from the French letters; with the older spellings it is 94.65%. The target class (read in part) is unchanged. Page: none yet.
 
+## Riksarkivet K 259 images 87-89: word count replayed and the spelling question checked on the image (issue #1389, 8 Dec 2026, round 26)
+
+After our comment of 7 Dec (open: a replay from his word list; whether values from other letters of the binder and the spelling
+convention are accepted) Craig Vander Galien published the word list and counter (`counts/` at commit b5d5deb). Filed in
+`cvg_87-89/counts/`: `k259.tsv` (411 words, three class columns, the basis and review evidence of each of the 65 promotions),
+`key_attestations.tsv`, `ink_verifications.tsv` and his README. His counter was not run; our own replay is
+`cvg_87-89/replay/replay_counts.py` (output `.out`):
+
+- Tallies: first count 327/411 (79.56%); second pass with the contemporary clear's spellings **392/411 (95.38%)** (9 probable,
+  8 restored, 2 unresolved); with the earlier spellings 389/411 (94.65%). His figures hold.
+- The groups of 409 rows (two are supplied words) were compared with the filed second-pass transcription `documents/87-89_v2.txt`
+  over their spans: 398 agree; the 11 that differ are the announced ink re-reads (87L01.15 212 -> 218; the Ehrensvärd groups
+  257 -> 251 at 87L09, 87R12, 88L11; 88L12.11 563 -> 583, recorded in `ink_verifications.tsv`), five rows offset by our parser
+  dropping the supralinear insertion on 89L05, and one notation difference (111/411). So the word list is the transcription
+  plus the re-reads.
+- Promotions by basis: values attested in the System A French letters of the binder (clear or interlinear gloss) 18 + 6 + 4 + 2;
+  the Swedish clear on 85-86 12; both 13 more in mixed rows; ink re-reads alone 2. The French-letter values are values of the same
+  key (System A) attested by cipher/clear pairs elsewhere in the binder, which is the usual route for a known key; accepted.
+- **The spelling question, checked on the image** (Riksarkivet IIIF A0073297_00086 at full size, 6600 x 4168, fetched 8 Dec 2026):
+  the fair copy reads **"torde göra sina saker"** (86L.04), **"jag gorde om konungens"** (86L.07) and **"nu ei talar om annat än
+  omstöpning af alt"** (86R.09). The three spellings he counts are the clear's own, and the cipher spells them the same way
+  (306 490¨ 107; 306 490 218; 252). Kept as *giöra, giorde, ej* they would be words the manuscript does not write, so the
+  95.38% count is the right one here. Note: his filed `documents/85-86-swedish_v2.txt` has these lines wrong (86L.04 "offra",
+  86L.07 "giorde", 86R.09 "de tala om"); his `swedish.md` parallel and `ink_verifications.tsv` have them right. Also seen on the
+  image of 87 (reduced to half size): 87L03 and 87L11 have 251 before 562 578 as the re-reads say; 87L09.12 looks the same but
+  is not certain at that size.
+
+**Result for images 87-89:** 392 of 411 cipher words sure, **95.38%**, over the read bar on the count; open are *[429°?]* at
+87L01.3 (once, unattested), *emedlertid* at 89L09.14 (first numeral 1 or 4), *Aborfors* and the date numeral 724 in the
+dateline, *plåstret* (565 = re elsewhere), the spelling-only cases *ock*, *blef*, *Överste*, *ej* in the continuation, and the
+restored *att*, *med*, *det*, *Samma*, *lika*, *ej*, *förestälte*, *inför* (each counted as a hole). The witnessed part
+87L01-88R12 has 313 of 320 sure; the unwitnessed continuation 79 of 91 (86.81%). This is one letter of the binder; the target as a
+whole stays in progress (other letters read in part or open), so no page is written now. When the target is written up, this
+letter is "read" on the contributor's word list as replayed here, with the transcription spot-checked on images 86 and 87 only.
+
 ## Remaining gaps
 
 Each line names its blocker (README Conventions; types in `docs/_check_writeup.py`). Rewritten 27 Nov 2026 at the merge of
@@ -222,8 +257,8 @@ PR #759, from the sections below; nothing in it is new evidence.
   `sysA_1616/aug1764/`). English translation of the clear made from its transcription at the PR #1022 integration (27 Nov
   2026, `sysA_1616/aug1764/translation_116-117_en.md`; no image check). Open: no strict count or summary of the letter through
   its clear.
-- Chiffer n:o 1, 87-89 - *Corrected 7 Dec 2026 (issue #1389): it is system A, in Swedish, paired with the fair copy on 85-86 (section at the end); the statement that follows this was wrong.* ~~Not system A (key_c01 and key_c02 give no
-  French on 87L; other hand); no clear identified (94-95 may belong to it)~~; what is open now: a sure-word count of 87-89 by the 19 Nov rule, the continuation 88R12-89R05 with no clear witness, a comparison of the contributor's transcription with the images, and the tables at 218-220 (range-checked only) - blocker: not-attempted.
+- Chiffer n:o 1, 87-89 - *Updated 8 Dec 2026 (round 26): sure-word count replayed, 392 of 411 (95.38%); the open words are listed in the round 26 section; blocker for them: no-key-material (no key sheet of Chiffer n:o 1 and no clear of the continuation 88R12-89R05). The text from here to the end of this item is earlier.* *Corrected 7 Dec 2026 (issue #1389): it is system A, in Swedish, paired with the fair copy on 85-86 (section at the end); the statement that follows this was wrong.* ~~Not system A (key_c01 and key_c02 give no
+  French on 87L; other hand); no clear identified (94-95 may belong to it)~~; what is open now: ~~a sure-word count of 87-89 by the 19 Nov rule~~ (done 8 Dec 2026), the continuation 88R12-89R05 with no clear witness, ~~a comparison of the contributor's transcription with the images~~ (spot-checked on 86 and 87, 8 Dec 2026; not collated), and the tables at 218-220 (range-checked only) - blocker: no-key-material (the tables at 218-220: not-attempted).
 - Other clear pages of the volume - blocker: not-attempted. Read them for any that is a true decipherment (no compositional
   corrections).
 

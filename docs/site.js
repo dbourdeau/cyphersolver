@@ -70,7 +70,7 @@ function renderTiles(el, items){
     if(!navigator.clipboard) return;
     navigator.clipboard.writeText(text).then(()=>{ const was=el.textContent; el.textContent=done; setTimeout(()=>{ el.textContent=was; },1400); },()=>{});
   };
-  document.querySelectorAll('.cite [data-copy]').forEach(b=>b.addEventListener('click',()=>copy(b.dataset.copy,b,'Copied')));
+  document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',()=>copy(b.dataset.copy,b,'Copied')));
   // each section heading carries a link to itself; a click copies the address
   document.querySelectorAll('main h2[id], main h3[id]').forEach(h=>{
     const a=document.createElement('a'); a.className='hlink'; a.href=pageUrl+'#'+h.id; a.textContent='#';
@@ -212,7 +212,7 @@ document.querySelectorAll('.showmore').forEach(b=>b.dataset.label=b.textContent)
 // (writeups.html#kind=ct&q=rome). Same toolbar as catalogue.html: each chip counts the entries it would show given
 // every other facet and the search, empty chips dim, each dropdown button names what is chosen in it.
 (function(){
-  const items=[...document.querySelectorAll('ul.wl li')]; if(!items.length) return;
+  const items=[...document.querySelectorAll('ul.wl li')]; if(!items.length||!document.querySelector('.cfilters')) return;   // only where the filter bar is
   const chips=[...document.querySelectorAll('.cfilters .chip[data-facet]')], q=document.getElementById('wq'),
         count=document.getElementById('wcount')||{}, reset=document.getElementById('wreset'),
         dds=[...document.querySelectorAll('.cfilters details.dd')];
@@ -537,7 +537,7 @@ document.querySelectorAll('.showmore').forEach(b=>b.dataset.label=b.textContent)
 // them (it sets [hidden], this sets .pg-cut), a link to a folded row opens the list as far as that row, and Ctrl+F
 // opens everything so the browser's own search still finds every line.
 (()=>{
-  const SPEC=[['ul.findings',40],['section.wsec > ul.list',50],['table.ctable > tbody',15],['.ccards',10],['ul.cqueue',20],['ul.rqs',15],['#cat tbody',40]];
+  const SPEC=[['ul.findings',40],['section.wsec > ul.list',50],['table.ctable:not(.ledger) > tbody',15],['.ccards',10],['ul.cqueue',20],['ul.rqs',15],['#cat tbody',40]];
   const pagers=[];
   SPEC.forEach(([sel,step])=>document.querySelectorAll('main '+sel).forEach(box=>{
     if(box.closest('.hero')||box.children.length<=step*1.5) return;
