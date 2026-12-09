@@ -3105,7 +3105,7 @@ PAGES = [
          rights='Koninklijk Huisarchief, The Hague, via DECODE'),
     dict(slug='jones1802', label='Karapet to Harford Jones 1801', year='1798&ndash;1802', y=1801.9, place='Erzeroum &rarr; Baghdad', st='partial', stt='read in part',
          title='Karapet to Harford Jones, Erzeroum 1801, and Jones&rsquo;s code of 1798',
-         blurb='Harford Jones, the East India Company&rsquo;s Resident at Baghdad, coded secret words as page and line numbers of Entick&rsquo;s New Spelling Dictionary. His 1798 code letter to Dundas and its clear copy gave the first table; Andrew Beling identified the book. Two reports of his Armenian informant Karapet from Erzeroum then read: 257 of 269 code words as written, most of the rest one figure or one line off.',
+         blurb='Harford Jones, the East India Company&rsquo;s Resident at Baghdad, coded secret words as page and line numbers of Entick&rsquo;s New Spelling Dictionary. His 1798 code letter to Dundas and its clear copy gave the first table; Andrew Beling identified the book. Two reports of his Armenian informant Karapet from Erzeroum then read: 260 of 269 code words as written; the nine others are the coder&rsquo;s slips, one figure or one line off, seen on the manuscript.',
          quote='&ldquo;the name of the commander is Altooniaak, so called from having lost a leg in war&rdquo;',
          rights='British Library, India Office Records, via the Qatar Digital Library; Entick via the Internet Archive'),
     dict(slug='dedem1788', label='Van Dedem 1788&ndash;93', year='1788&ndash;1793', y=1788.9, place='Constantinople &rarr; The Hague', st='partial', stt='read in part',

@@ -1,5 +1,5 @@
 # /212: final reading, 8 Dec 2026 (final.py). Bases as in final.py.
-# read share: 201 of 210 = 0.957; with the proposed values (adjacent, digit, context): 209 of 210 = 0.995; bases: adjacent 3, context 1, digit 4, line 195, open 1, sound 6
+# read share: 204 of 210 = 0.971; with the proposed values (adjacent, digit, context): 210 of 210 = 1.000; bases: adjacent 2, column 2, context 1, digit 3, line 196, sound 6
 n	folio	ms_line	kind	groups	reading	read	basis	evidence
 1	1r	1	spelled	1,1	A	yes	line	
 2	1r	1	word	221,25	letter	yes	context	221,25 is Levigate; Letter is 221,5; heading formula
@@ -8,7 +8,7 @@ n	folio	ms_line	kind	groups	reading	read	basis	evidence
 5	1r	2	word	255,4	november	yes	line	
 6	1r	2	spelled	213,8 1,1 305,25 1,1 266,63	KARAP	yes	line	
 7	1r	2	word	309,26	received	yes	line	
-8	1r	3	word	180,31	january	yes	line	188,31 January, as first transcribed and as blind reader R1 read it (R2, R3: 180,31 Heresy)
+8	1r	3	word	188,31	january	yes	line	188,31 January: the manuscript (8 Dec 2026) shows two looped 8s, as first transcribed and as R1 read it (R2, R3 read 180,31 Heresy)
 9	1r	7	spelled	1,1 28,1 93,66 398,16 215,23 215,23 1,1 174,7 1,1 161,70 1,1	ABDuLLAH x AGA	yes	line	
 10	1r	9	spelled	228,45 123,1 305,25 93,66 187,63 249,48	MERDiN	yes	line	
 11	1r	11	spelled	228,45 123,1	ME	yes	line	
@@ -128,7 +128,7 @@ n	folio	ms_line	kind	groups	reading	read	basis	evidence
 125	3r	5	spelled	187,63	i	yes	line	
 126	3r	5	word	148,76	find	yes	line	
 127	3r	5	word	106,71	difficultly	yes	line	
-128	3r	5	word	295,2 ing	procur+ing	yes	digit	295,2 is Procacious; Procure is 295,41 ("no difficulty in procuring messenger")
+128	3r	5	word	295,2 ing	procur+ing	yes	column	295,2 as written (manuscript 8 Dec 2026): Procure is column b line 2 (295,41) ("no difficulty in procuring messenger")
 129	3r	5	word	237,57	messenger	yes	line	
 130	3r	6	word	436,23	winter	yes	line	
 131	3r	7	word	302,31	put	yes	line	
@@ -201,8 +201,8 @@ n	folio	ms_line	kind	groups	reading	read	basis	evidence
 198	3v	19	word	237,13	merchant	yes	line	
 199	3v	20	word	70,24	commerce	yes	line	
 200	3v	20	word	359,23	spy	yes	line	
-201	3v	22	word	237,18	[messenger?]	no	open	237,18 Mercifully; Messenger is 237,57 (column b line 18), Merchant 237,13
-202	3v	23	word	166,71	difficulty	yes	adjacent	106,71 Difficultly as first transcribed (blind re-read 166,71 Glaver); 106,71 is also the "no difficulty" of 3r line 5
+201	3v	22	word	237,18	messenger	yes	column	237,18 as written (manuscript 8 Dec 2026): Messenger is column b line 18 (237,57) ("treat the messenger very handsomely"); /217 writes 237,57
+202	3v	23	word	106,71	difficult+ly	yes	line	106,71 Dif'ficultly: the manuscript (8 Dec 2026) shows 106,71, the middle 0 heavily inked (the blind re-read 166,71 was a misreading); 106,71 is also the "no difficulty" of 3r line 5
 203	3v	24	spelled	187,63 249,48	iN	yes	line	
 204	3v	24	word	53,36	carry	yes	line	
 205	3v	24	word	275,14	people	yes	line	

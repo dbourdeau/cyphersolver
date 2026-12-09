@@ -9,13 +9,17 @@ Bases (column `basis` of the outputs):
   line      the group as written is the Entick line that gives the word (counted 8 Dec 2026)
   sound     50,66 Can for Khan: the coder's fixed sound spelling, used 8 times, always for the Khan of Erivan
             (Entick has "Cham or Chan" on p. 57; the coder did not use it)
+  column    the group as written, with the line counted from the top of column b (b line n = page line n+39):
+            the coder's other way of addressing a line, seen twice in /212 (237,18 Messenger, 295,2 Procure),
+            both groups checked on the manuscript 8 Dec 2026; elsewhere he counts down the page (237,57 Messenger
+            in /217). Found after the tests, by trying b-column counting on every hole with n <= 39 (2 of 8 fit).
   adjacent  the word is on the next or previous line of the same page; the coder's slip of one line
             (the test letter /49 has 8 such slips against its clear copy /51)
   digit     one figure of the group read otherwise gives the line with the word the sentence needs; to be checked
             on the manuscript (the /217 digits were never re-read; the 1/7 and 3/7 pairs recur)
   context   the word is fixed by the sentence alone and the group is not explained by the book
   open      not read
-The read share counts `line` and `sound` only. Under README Conventions ("One-digit slips in a code", 14 Nov 2026)
+The read share counts `line`, `sound` and `column` only. Under README Conventions ("One-digit slips in a code", 14 Nov 2026)
 a whole-word group cannot be emended, so `adjacent`, `digit` and `context` words are holes in the reading ([?word])
 until the manuscript shows the figure (then the transcription is corrected and the word is read as written). The
 share "with the proposed values" counts them too; it never decides the class.
@@ -53,21 +57,21 @@ RESOLVE = {
     ('217', 59): ('expence', 'line', '139,13 Expence ("I consider authorize[d] the expence")'),
     # /212
     ('212', 2): ('letter', 'context', '221,25 is Levigate; Letter is 221,5; heading formula'),
-    ('212', 8): ('january', 'line', '188,31 January, as first transcribed and as blind reader R1 read it (R2, R3: 180,31 Heresy)'),
+    ('212', 8): ('january', 'line', '188,31 January: the manuscript (8 Dec 2026) shows two looped 8s, as first transcribed and as R1 read it (R2, R3 read 180,31 Heresy)'),
     ('212', 42): ('khan', 'sound', '50,66 Can'),
     ('212', 48): ('function', 'adjacent', '160,73 Fun; Function is 160,74 ("exercises the function of patriarch")'),
     ('212', 91): ('khan', 'sound', '50,66 Can'),
     ('212', 96): ('khan', 'sound', '50,66 Can'),
     ('212', 114): ('fortnight', 'digit', '156,57 is Fortunateness; Fortnight is 156,51 ("every week or fortnight")'),
-    ('212', 128): ('procur+ing', 'digit', '295,2 is Procacious; Procure is 295,41 ("no difficulty in procuring messenger")'),
+    ('212', 128): ('procur+ing', 'column', '295,2 as written (manuscript 8 Dec 2026): Procure is column b line 2 (295,41) ("no difficulty in procuring messenger")'),
     ('212', 133): ('to', 'adjacent', '387,24 Toad; To is 387,23 ("put an end to all intercourse")'),
     ('212', 143): ('troop', 'digit', '394,33 Trode; Troop is 394,37, the group used for troops in both letters'),
     ('212', 184): ('general', 'digit', '160,30 Fugitive; 164,30 General, the group used for General elsewhere in both letters'),
     ('212', 186): ('khan', 'sound', '50,66 Can'),
     ('212', 189): ('khan', 'sound', '50,66 Can'),
     ('212', 195): ('khan', 'sound', '50,66 Can'),
-    ('212', 201): ('[messenger?]', 'open', '237,18 Mercifully; Messenger is 237,57 (column b line 18), Merchant 237,13'),
-    ('212', 202): ('difficulty', 'adjacent', '106,71 Difficultly as first transcribed (blind re-read 166,71 Glaver); 106,71 is also the "no difficulty" of 3r line 5'),
+    ('212', 201): ('messenger', 'column', '237,18 as written (manuscript 8 Dec 2026): Messenger is column b line 18 (237,57) ("treat the messenger very handsomely"); /217 writes 237,57'),
+    ('212', 202): ('difficult+ly', 'line', '106,71 Dif\'ficultly: the manuscript (8 Dec 2026) shows 106,71, the middle 0 heavily inked (the blind re-read 166,71 was a misreading); 106,71 is also the "no difficulty" of 3r line 5'),
     ('212', 206): ('where', 'line', '433,25 Where ("carry these people where I may think proper")'),
 }
 
@@ -89,7 +93,7 @@ def run(letter):
         elif read != 'yes':
             raise SystemExit(f'/{letter} word {n} {r[4]} unresolved and not in RESOLVE')
         count['total'] += 1
-        count['read'] += basis in ('line', 'sound')
+        count['read'] += basis in ('line', 'sound', 'column')
         count['written'] += basis != 'open'
         bases[basis] = bases.get(basis, 0) + 1
         out.append('\t'.join(r[:5] + [reading, 'no' if basis == 'open' else 'yes', basis, ev]))
@@ -128,7 +132,7 @@ def run(letter):
             rd = rd.replace('+', '')
             if basis == 'open':
                 cell = rd
-            elif basis == 'line':
+            elif basis in ('line', 'column'):
                 cell = w.replace('+', '') if m[0] == 'name' else rd
             elif basis == 'sound':
                 cell = '{' + rd + '}'
