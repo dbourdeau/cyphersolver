@@ -1,10 +1,12 @@
 # delastelle1893: Delastelle's final challenge in *Cryptographie nouvelle* (1893), a trifid with two key rounds, read from its own crib
 
-Status: read (18 of 18 cipher words of sentence 2; key recovered from the adjacent plaintext of sentence 1, re-enciphering its 111 signs exactly), 29 Nov 2026. Not yet written up: no site page, no results.json record (status line added 9 Dec 2026).
+Status: read, written up 9 Dec 2026 (docs/delastelle1893.html): key recovered from the adjacent plaintext of sentence 1 (re-enciphers its 111 signs exactly); sentence 2 read, 18 of 18 cipher words.
 
 **AI reading.** AI agents (Claude Opus 5.5, run by Brice Dudout) transcribed the page images, recovered the key and
-read the text. No person has read the page images or checked the transcription against them. The reading has not been
-reviewed: `reading_review` is left for the reviewer.
+read the text. No person has read the page images or checked the transcription against them. On 9 Dec 2026 a second
+AI agent (Claude Opus 5.5, write-up sweep) compared all eight cipher lines with the crops in `images/` sign by sign,
+found no difference, decoded both sentences again with its own trifid routine from `key.tsv`, and recorded the
+`reading_review`.
 
 ## Documents
 
@@ -91,7 +93,9 @@ that both rounds use the same alphabet, so they only permute digits.
 - none: both sentences were read by an AI agent on crops of p. 56 enlarged 2.6× (`images/`). The print is clean and
   no sign was flagged. The decode is a check: one wrong sign in sentence 1 would have broken the exact constraint
   solution, and one in sentence 2 would show as a garbled block of up to 7 signs. Checked: image, decode. Not checked
-  by a person.
+  by a person. Second check, 9 Dec 2026: the eight cipher lines (111 + 104 signs) compared with `images/p56_sentence1.jpg`
+  and `p56_sentence2.jpg` by a second AI agent, no difference; an independent decoder written for the check gives the
+  same two sentences and re-enciphers sentence 1 exactly.
 
 ## Prior work (searched 28-29 Nov 2026)
 

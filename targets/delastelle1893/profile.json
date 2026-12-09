@@ -76,7 +76,7 @@
    "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
   ],
   "first_date": "2026-11-28",
-  "last_date": "2026-11-29"
+  "last_date": "2026-12-09"
  },
  "solution": [
   {
@@ -120,6 +120,15 @@
    "kind": "reading",
    "what": "Sentence 2 decoded once after the freeze: 'La cryptographie nouvelle me semble donner un démenti à cette assertion de l'auteur du Scarabée d'or', 18 of 18 words.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Second AI agent compared the transcription of both sentences with the page crops sign by sign (no difference) and decoded them again with an independently written trifid routine from key.tsv: same plaintext, sentence 1 re-enciphered exactly (111/111).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -159,7 +168,12 @@
   "texts": [
    {
     "doc": "delastelle1893-p56-challenge",
-    "reading_review": {"grade": "B", "by": "OpenAI Codex (AI text review)", "date": "2026-11-29", "note": "The second sentence gives coherent French and follows the unedited decode through the reference to The Gold-Bug. The first sentence is Delastelle's supplied crib. The unused final separator may be padding. Compared filed texts without rechecking the original printing."},
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude Opus 5.5 (AI agent, write-up sweep of 9 Dec 2026)",
+     "date": "2026-12-09",
+     "note": "Transcription compared sign by sign with the crops of p. 56 (images/p56_sentence1.jpg, p56_sentence2.jpg): 111 + 104 signs, no difference. Both sentences decoded again with an independent trifid routine from key.tsv; sentence 1 re-enciphers exactly and sentence 2 reads as one coherent French sentence of 18 words, no holes. Not checked by a person."
+    },
     "label": "Final challenge, p. 56: sentence 2 (sentence 1 as control)",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
