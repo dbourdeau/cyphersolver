@@ -232,6 +232,11 @@
    "kind": "verification",
    "what": "Maintainer review (round 27): the first tokens of the doc. 449 block looked up by hand in key/gimn_zarya_1901.txt with rows from line 2 (10.2 и, 2.2 а, 1.6 я, 2.5 к, 11.4 о: agree); scripts/decode.py rerun, output as in verification/decode_output.txt. The lineation is a choice between two (refrain on one line or two), not a fitted key. Read share corrected from 0.95 to the word count (8 words, 1 hole, short-text floor); decryption_449.txt split out of the reading; key files recorded. Target held in progress: the other three letters are in different, unidentified keys, the Plekhanov 1896 pages for doc. 1319 and Sinelnikov's 2026 revision are unchecked.",
    "result": "worked"
+  },
+  {
+   "kind": "verification",
+   "what": "Maintainer review (round 28) of 12cec5a: doc. 277 comparison rerun (44/47 letters agree with the period reading, 41/47 with the one-line refrain, as decode.py prints); the restored л of Пентонвил[л] counted as a second hole of the 8-word block (6 of 8, short-text floor). Status kept in progress (one key, one entry; Plekhanov 1896 untried).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -284,7 +289,7 @@
     "language": "ru",
     "state": "read",
     "cipher_markup": "‹›",
-    "read_share": 0.875,
+    "read_share": 0.75,
     "summary": "An address in London: Jakob Richter, 30 Holford Square, Pentonville, London W.C. This was Lenin and Krupskaya's address in 1902-1903. It answers the letter's request for the editors' personal address.",
     "reading_review": {
      "grade": "A",
@@ -292,11 +297,11 @@
      "date": "2026-12-09",
      "reader_kind": "model",
      "independent": false,
-     "note": "Every token after the first two gives a letter of a coherent address, matching Lenin's known London address. 38 of 40 letters are certain. The opening ‹иа› is unresolved (possibly dummy fractions). The cipher has one л for the two of Пентонвилл + Лондон; the second is restored. Short passage of 42 characters."
+     "note": "Every token after the first two gives a letter of a coherent address, matching Lenin's known London address. 38 of 40 letters are certain. The opening ‹иа› is unresolved (possibly dummy fractions). The cipher has one л for the two of Пентонвилл + Лондон; the second is restored. Short passage of 42 characters. Maintainer recount (round 28): Пентонвил[л] has a restored letter, so it counts as a second hole: 6 of 8 words, still under the short-text floor (at most 2 holes)."
     },
     "decryption": "decryption_449.txt",
     "cipher_words": 8,
-    "holes": 1,
+    "holes": 2,
     "floor_used": true
    }
   ],
@@ -337,6 +342,11 @@
     "detail": "Possibly dummy fractions, which Lepeshinskii inserted from January 1902 (Sinelnikov; cf. 'Уфу' and 'Жоржу' in the same letter), or a false start at transliterating 'Ja-'."
    },
    {
+    "item": "doc. 449, Пентонвил[л] (one л in the printed cipher for Пентонвилл + Лондон)",
+    "blocker": "needs-physical-access",
+    "detail": "only the manuscript (TsPA IML f. 2, op. 1, d. 769, l. 18v) can show whether the writer or the edition dropped the letter"
+   },
+   {
     "item": "doc. 266 (Basovskii), 152 groups",
     "blocker": "no-key-material",
     "detail": "Row.letter on a key of at least 9 lines (highest letter used per row in NOTES.md). There are 100 distinct groups among 152, so the key text is needed."
@@ -357,7 +367,7 @@
     "detail": "libmonster.ru refuses scripts and browsers; whether the revision reads any of these passages is unknown."
    }
   ],
-  "notes": "One of four letters read: a short block, complete apart from two letters. Sinelnikov's statement that the Gimn key fails on doc. 449's final block comes from the lineation. The body of the letter uses the refrain on one line. The final block uses the printed two-line refrain, which may point to a different encipherer, possibly Krupskaya. Maintainer review (9 Dec 2026): target held in progress. The three unread letters are in other, unidentified keys (one key, one entry): doc. 449 should get its own target before a write-up. Doc. 449 block: 8 cipher words, 1 hole (‹иа›), read under the short-text floor.",
+  "notes": "One of four letters read: a short block, complete apart from two letters. Sinelnikov's statement that the Gimn key fails on doc. 449's final block comes from the lineation. The body of the letter uses the refrain on one line. The final block uses the printed two-line refrain, which may point to a different encipherer, possibly Krupskaya. Maintainer review (9 Dec 2026): target held in progress. The three unread letters are in other, unidentified keys (one key, one entry): doc. 449 should get its own target before a write-up. Doc. 449 block: 8 cipher words, 2 holes (‹иа› and the restored л of Пентонвил[л]), read under the short-text floor.",
   "key_file": [
    "key/gimn_zarya_1901.txt",
    "scripts/decode.py"

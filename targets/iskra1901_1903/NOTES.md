@@ -110,12 +110,13 @@ Also tested without result (9 Dec 2026): the 214 fables of Krylov on Wikisource 
 - The decode was checked by hand on the first tokens of the doc. 449 block (10.2 и, 2.2 а, 1.6 я, 2.5 к, 11.4 о,
   rows from the poem's 2nd line) and `scripts/decode.py` was rerun; the output agrees with
   `verification/decode_output.txt`. The two lineations are the only choice made; the key is not fitted to the block.
-- Contamination: *Perepiska* prints Krupskaya's readings of the seven body words of doc. 449 and of doc. 277, but
+- Contamination: *Perepiska* prints Krupskaya's readings of the nine body words (seven runs of groups) of doc. 449 and of doc. 277, but
   not of the final block, which its editors only guessed at (doc. 450, note: "probably J. Richter's"). Sinelnikov
   says the key fails on the block. No earlier reading of the block is known, apart from Sinelnikov's 2026 revision,
   which could not be opened.
-- Read bar: the block has 8 cipher words with one hole (‹иа›), so it is read under the short-text floor
-  (`floor_used`); the profile had 0.95, now 0.875 with the floor recorded.
+- Read bar: the block has 8 cipher words with two holes (‹иа›, and Пентонвил[л] with its restored letter: round 28
+  recount after 12cec5a), so it is read under the short-text floor (at most 2 holes)
+  (`floor_used`); the profile had 0.95, then 0.875, now 0.75 with the floor recorded.
 - Duplicates: leads 4571-4574 match no existing target or catalogue entry (searched `targets/*/profile.json`,
   `catalogue.json`, `research/leads.json` for the lead ids, Iskra, Lepeshinskii, Basovskii, Bogdanov, Elizarova).
 
@@ -127,8 +128,10 @@ Also tested without result (9 Dec 2026): the 214 fables of Krylov on Wikisource 
 
 ## Remaining gaps
 
-- doc. 449, first two letters ‹иа› - blocker: too-short; two tokens with no context; the manuscript would show
-  whether they are a false start.
+- doc. 449, first two letters ‹иа› - blocker: too-short; two tokens with no context; possibly dummy fractions
+  (Sinelnikov) or a false start; the manuscript would show which.
+- doc. 449, Пентонвил[л] - blocker: needs-physical-access; the printed cipher has one л for Пентонвилл + Лондон; only
+  the manuscript can show whether the edition or the writer dropped it.
 - doc. 266 (Basovskii), 152 groups - blocker: no-key-material; about 25 poem keys and the 214 Krylov fables fail;
   100 distinct groups among 152, so the key text is needed.
 - doc. 517 (Bogdanov), 17 groups - blocker: no-key-material; the 1902 "Tanya" key is not identified, the 1903 one
@@ -148,3 +151,13 @@ Also tested without result (9 Dec 2026): the 214 fables of Krylov on Wikisource 
   key text from the ciphertext alone.
 - [ ] retry: to do once a key text or Sinelnikov's revision is found.
 
+## Maintainer review (9 Dec 2026, round 28)
+
+- 12cec5a (Brice Dudout) integrated: the doc. 277 comparison was rerun (`scripts/decode.py`: 44 of 47 letters agree
+  with the period reading on the printed table, 41 of 47 on the one-line table, the three differences all in
+  Krupskaya's part); the surname credited to the 1969 compilers; nine body words, not seven; ‹иа› as possible dummy
+  fractions; Sinelnikov's 43 fractions and "№ 515" explained.
+- Recount: Пентонвил[л] now carries a restored letter, a second hole; the block reads 6 of 8 words, still under the
+  short-text floor.
+- Still in progress for the reasons of round 27: doc. 449 needs its own target (one key, one entry), and Plekhanov
+  1896 (doc. 1319) and Sinelnikov's 2026 revision are untried.
