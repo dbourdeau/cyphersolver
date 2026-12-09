@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "target": "leticia1932",
- "title": "Leticia crisis cipher telegrams, Amazonas 1932 (catalogue 1526): 1931 day-key telegrams of GARV..2.2.4-2.4.1 read and tested against a contemporary clear, Clave No. 1 and Clave No. 2 (transposition) telegrams read, Presidency-key telegrams read",
+ "title": "Cipher telegrams of the Leticia crisis in the War Ministry's 1931 day key (Sección I), Sept-Nov 1932: 27 telegrams read with the key kept in the same fonds",
  "documents": [
   {
    "id": "garv224",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "AGN Colombia, CO.AGN.AP.GARV..2.2.4, ff. 103-170 (cipher telegrams)",
    "date": "9-27 September 1932",
    "year": 1932,
@@ -37,261 +37,60 @@
    }
   },
   {
-   "id": "garv224-143",
-   "read": "read",
-   "shelfmark": "AGN Colombia, CO.AGN.AP.GARV..2.2.4, f. 151r (telegram No. 143)",
-   "date": "25 September 1932",
    "year": 1932,
    "country": "Colombia",
-   "route": "Lt-Col. Paz, Puerto Asís -> Ministro de Guerra, Bogotá",
-   "places": {
-    "from": "Puerto Asís",
-    "to": "Bogotá"
-   },
    "language": "Spanish",
-   "cleartext_in_document": "separate passages",
-   "plaintext": {
-    "location": [
-     "none"
-    ],
-    "source": "No contemporary decipherment found in GARV..2.2.1-2.4.1.",
-    "partial": false
-   },
-   "length": {
-    "tokens": 144,
-    "unit": "code groups",
-    "measured": true,
-    "file": "transcription_no143.txt"
-   },
    "transcription": {
     "by": "llm from images",
     "source": "AGN Colombia DataViva images (not reproduced)",
     "image_quality": "good"
-   }
-  },
-  {
-   "id": "garv231-55",
+   },
+   "id": "lot2-1931",
    "read": "read",
-   "shelfmark": "AGN Colombia, CO.AGN.AP.GARV..2.3.1, f. 55r (Oficial No. 17)",
-   "date": "14 October 1932",
-   "year": 1932,
-   "country": "Colombia",
-   "route": "2nd Lt. Alberto Lara, Pasto -> Ministro de Guerra, Bogotá",
-   "places": {
-    "from": "Pasto",
-    "to": "Bogotá"
-   },
-   "language": "Spanish",
-   "cleartext_in_document": "interspersed",
-   "plaintext": {
-    "location": [
-     "none"
-    ],
-    "source": "No contemporary decipherment found in GARV..2.2.1-2.4.1.",
-    "partial": false
-   },
-   "length": {
-    "tokens": 360,
-    "unit": "code groups",
-    "measured": true,
-    "file": "transcription_garv231_f55.txt"
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "AGN Colombia DataViva images (not reproduced)",
-    "image_quality": "good"
-   }
-  },
-  {
-   "id": "presidencia1932",
-   "read": "read in part",
-   "shelfmark": "AGN Colombia, CO.AGN.AP.GARV..2.2.1 f. 15r; GARV..2.3.2 ff. 133r, 134r-135r, 165r, 168r; GARV..2.4.1 f. 33r",
-   "date": "15 June - 17 November 1932",
-   "year": 1932,
-   "country": "Colombia",
-   "route": "President Olaya Herrera, Bogotá <-> Gen. Amadeo Rodríguez Vergara, Florencia / Puerto Asís",
-   "places": {
-    "from": "Bogotá",
-    "to": "Puerto Asís"
-   },
-   "language": "Spanish",
-   "cleartext_in_document": "separate passages",
-   "plaintext": {
-    "location": [
-     "none"
-    ],
-    "source": "No contemporary decipherment found in GARV..2.2.1-2.4.1.",
-    "partial": false
-   },
-   "length": {
-    "tokens": 317,
-    "unit": "mixed",
-    "measured": true,
-    "file": "reading_1932b.md"
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "AGN Colombia DataViva images (not reproduced)",
-    "image_quality": "fair"
-   }
-  },
-  {
-   "id": "garv231",
-   "read": "read",
-   "shelfmark": "AGN Colombia, CO.AGN.AP.GARV..2.3.1, ff. 22r, 41r-43r, 48r, 56r, 57r",
-   "date": "7-14 October 1932",
-   "year": 1932,
-   "country": "Colombia",
+   "shelfmark": "AGN Colombia, CO.AGN.AP.GARV..2.3.1 ff. 22r, 41r-43r, 48r, 56r; GARV..2.3.2 ff. 77r, 92r, 169r; GARV..2.4.1 ff. 12r, 22r, 26r",
+   "date": "7 October - 15 November 1932",
    "route": "Ministerio de Guerra, Bogotá <-> Gen. Amadeo Rodríguez Vergara, Florencia / Puerto Asís",
    "places": {
     "from": "Puerto Asís",
     "to": "Bogotá"
    },
-   "language": "Spanish",
    "cleartext_in_document": "interspersed",
    "plaintext": {
     "location": [
      "separate folio"
     ],
-    "source": "Contemporary clear 'Conferencia telegráfica' (ff. 44r-46r) for No. 170 (ff. 41r-43r); none for the others.",
-    "partial": false
+    "source": "Contemporary clears for No. 170 (GARV..2.3.1 ff. 44r-46r) and No. 468 (GARV..2.4.1 f. 27r); none for the other eight.",
+    "partial": true
    },
    "length": {
-    "tokens": 391,
-    "unit": "words",
+    "tokens": 3269,
+    "unit": "letters",
     "measured": true,
-    "file": "reading_lot2.md"
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "AGN Colombia DataViva images (not reproduced)",
-    "image_quality": "good"
-   }
-  },
-  {
-   "id": "garv232",
-   "read": "read",
-   "shelfmark": "AGN Colombia, CO.AGN.AP.GARV..2.3.2, ff. 77r, 92r, 116r, 156r, 158r, 162r, 169r",
-   "date": "16-31 October 1932",
-   "year": 1932,
-   "country": "Colombia",
-   "route": "Ministerio de Guerra, Bogotá <-> Gen. Amadeo Rodríguez Vergara, Puerto Asís",
-   "places": {
-    "from": "Bogotá",
-    "to": "Puerto Asís"
-   },
-   "language": "Spanish",
-   "cleartext_in_document": "interspersed",
-   "plaintext": {
-    "location": [
-     "none"
-    ],
-    "source": "No contemporary decipherment found; No. 189 (f. 77r) repeats No. 181 (2.3.1 f. 57r, other key).",
-    "partial": false
-   },
-   "length": {
-    "tokens": 157,
-    "unit": "words",
-    "measured": true,
-    "file": "reading_lot2.md"
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "AGN Colombia DataViva images (not reproduced)",
-    "image_quality": "good"
-   }
-  },
-  {
-   "id": "garv241",
-   "read": "read",
-   "shelfmark": "AGN Colombia, CO.AGN.AP.GARV..2.4.1, ff. 12r, 14r, 22r, 26r, 28r, 29r",
-   "date": "10-15 November 1932",
-   "year": 1932,
-   "country": "Colombia",
-   "route": "Ministerio de Guerra, Bogotá <-> Gen. Amadeo Rodríguez Vergara, Puerto Asís",
-   "places": {
-    "from": "Puerto Asís",
-    "to": "Bogotá"
-   },
-   "language": "Spanish",
-   "cleartext_in_document": "interspersed",
-   "plaintext": {
-    "location": [
-     "separate folio"
-    ],
-    "source": "Contemporary clear 'CIFRADO N° 468' (f. 27r) for No. 468 (f. 26r); none for the others.",
-    "partial": false
-   },
-   "length": {
-    "tokens": 282,
-    "unit": "words",
-    "measured": true,
-    "file": "reading_lot2.md"
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "AGN Colombia DataViva images (not reproduced)",
-    "image_quality": "good"
-   }
-  },
-  {
-   "id": "garv314",
-   "read": "read",
-   "shelfmark": "AGN Colombia, CO.AGN.AP.GARV..3.1.4, ff. 178r-179r (Oficio #18025, two copies; Orden Público #359)",
-   "date": "17-18 November 1932",
-   "year": 1932,
-   "country": "Colombia",
-   "route": "Ministerio de Guerra, Bogotá / Regimiento Bolívar, Tunja -> Jefatura Civil y Militar, Puerto Asís",
-   "places": {
-    "from": "Bogotá",
-    "to": "Puerto Asís"
-   },
-   "language": "Spanish",
-   "cleartext_in_document": "interspersed",
-   "plaintext": {
-    "location": [
-     "none"
-    ],
-    "source": "No contemporary decipherment found.",
-    "partial": false
-   },
-   "length": {
-    "tokens": 62,
-    "unit": "words",
-    "measured": true,
-    "file": "reading_lot2.md"
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "AGN Colombia DataViva images (not reproduced)",
-    "image_quality": "good"
+    "file": "reading_lot2_marked.txt"
    }
   }
  ],
  "system": {
   "types": [
-   "code",
-   "homophonic",
    "monoalphabetic",
-   "polyalphabetic",
-   "transposition"
+   "polyalphabetic"
   ],
-  "summary": "Three systems. (1) GARV..2.2.4 alphabetic telegrams: seven day-of-week simple-substitution alphabets (Sección I key, 31 Jan 1931), vowels to vowels; day and D/R in clear at the head. (2) No. 143 and Pasto No. 17: Clave No. 1 del Ministerio de Guerra, numbers 1-99 homophonic letters (2-5 per letter, RR, LL, Ñ) plus a 110-word code 100-209 (GARV..2.3.1 ff. 4r-6r). (3) Presidency key of 7 June 1932 (GARV..2.2.1 ff. 6r-10r): periodic substitution with five alphabets, groups of ten letters. (4) Clave No. 2 del Ministerio de Guerra (GARV..2.3.1 f. 24r): a transposition, rows of twenty letters read off in diagonals over pairs of columns, groups of ten (key_clave2.md).",
-  "symbol_kind": "digits and letters",
+  "summary": "Sección I key of 31 Jan 1931 (GARV..1.1.4 f. 44r, rules f. 43r): seven simple-substitution alphabets, one per weekday, vowels to vowels; the day and D (forwards) or R (reversed) in clear at the head of each telegram.",
+  "symbol_kind": "letters",
   "distinct_symbols": 27,
   "diacritics": {
    "used": false
   },
   "homophones": {
-   "used": true
+   "used": false
   },
   "nomenclator": {
-   "present": true
+   "present": false
   },
   "nulls": {
    "present": false
   },
-  "key_order": "alphabetical",
+  "key_order": "random",
   "word_division": "partial"
  },
  "conditions": {
@@ -340,30 +139,6 @@
   },
   {
    "date": "2026-12-09",
-   "kind": "key from source",
-   "technique": [
-    "key matching"
-   ],
-   "what": "Presidency key of 7 June 1932 transcribed (GARV..2.2.1 ff. 6r, 6v, 8r-10r, 9r): a five-alphabet letter cipher, so it cannot apply to the numeric No. 143 (as the frozen draft protocol foresaw). The War Ministry's numeric Clave No. 1 (GARV..2.3.1 ff. 4r-6r) matches No. 143 (numbers 1-99 plus 146, 159, 181) and is transcribed instead, before any decoding.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-12-09",
-   "kind": "control",
-   "technique": [
-    "statistical test"
-   ],
-   "what": "Pre-registered single measurement (protocol, key, transcriptions hashed and RFC 3161-timestamped by DigiCert 07:43:08 GMT before decoding) on No. 143 + Pasto No. 17, 504 numbers: S = 0.994 vs best of 200 permuted keys 0.091.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-12-09",
-   "kind": "reading",
-   "what": "No. 143 deciphered in full (26 words, all certain; a short passage of 167 letters); Pasto No. 17 read (59 words, 96.6% certain); six telegrams in the Presidency key (317 words, 93.1% certain): two read under the rule, one short passage, three read in part. The Presidency decoding variant of each telegram was chosen after the result.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-12-09",
    "kind": "control",
    "technique": [
     "statistical test"
@@ -377,21 +152,27 @@
    "technique": [
     "manual reconstruction"
    ],
-   "what": "Lot 2: ten telegrams in the 1931 key (553 words, 98.9% certain), nine in the War Ministry's transposition Clave No. 2 (306 words, 98.7% certain; the 'almost untranslatable' No. 1639 read once a repeated pair of groups is removed) and Tunja No. 359 in Clave No. 1 (33 words, 87.9% certain after human proofreading).",
+   "what": "Lot 2: ten telegrams in the 1931 key of GARV..2.3.1, 2.3.2 and 2.4.1 read (553 words, 547 certain, 6 probable); No. 189 agrees with No. 181 (Clave No. 2, leticia1932_clave2); No. 468 agrees with its clear f. 27r (0.983). Fifteen doubtful signs proofread by Brice Dudout.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Maintainer review (round 28): the 9 Dec additions split by key (one key, one entry): Clave No. 1 to leticia1932_clave1, Clave No. 2 to leticia1932_clave2, the Presidency key to leticia1932_presidencia; this folder keeps the 1931 day key. Read share recounted with probable words as holes: GARV..2.2.4 759/787, lot 2 547/553, together 1306/1340 = 0.975, read.",
    "result": "worked"
   }
  ],
  "outcome": {
-  "class": "read in part",
-  "key": "partial",
+  "class": "read",
+  "key": "not applicable",
   "method": "read with known key",
-  "method_basis": "Contemporary day-of-week key in the same fonds (GARV..1.1.4 f. 44r), transcribed by Daniel Bourdeau, confirmed and validated on a held-out telegram. No. 143: the War Ministry's Clave No. 1 (GARV..2.3.1 ff. 5r-6r), frozen and validated before decoding. Presidency telegrams: the Presidency key of 7 June 1932 (GARV..2.2.1 ff. 6r-10r). Clave No. 2 telegrams: the War Ministry's transposition key with its worked example (GARV..2.3.1 f. 24r).",
+  "method_basis": "Contemporary day-of-week key in the same fonds (GARV..1.1.4 f. 44r), transcribed by Daniel Bourdeau, confirmed independently; pre-registered held-out tests on No. 82 (0.977 of characters) and against the contemporary clear of No. 170 (0.989).",
   "contribution": [
    "transcription"
   ],
-  "fraction_read": 0.994,
+  "fraction_read": 0.975,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Daniel's rule: alphabetic telegrams of GARV..2.2.4 787 cipher words (759 certain, 24 probable, 4 unresolved, reading.md); added 9 Dec 2026 (reading_1932b.md): No. 143 + Pasto No. 17 85 words (83 certain, 2 probable), Presidency-key telegrams 317 words (295 certain, 15 probable, 7 unresolved). Total 1189 words, 1178 read = 99.1%. Added in lot 2 (reading_lot2.md): 892 words (878 certain, 12 probable, 2 unresolved; after human proofreading of 15 doubtful signs by Brice Dudout, 9 Dec 2026). Total 2081 words, 2068 read = 99.4%.",
+  "fraction_read_source": "Words, probable and unresolved as holes (maintainer recount, round 28): GARV..2.2.4 787 words, 759 certain, 24 probable, 4 unresolved (reading.md); lot 2 in this key 553 words, 547 certain, 6 probable (reading_lot2_marked.txt, scripts/compte_c02.py). 1306 of 1340 = 0.975. The contributor's figures (99.5%, 99.4% overall) counted probable words as read and included the other keys.",
   "verification": [
    "matched control",
    "contemporary decipherment",
@@ -401,7 +182,7 @@
   "validation": {
    "date": "2026-11-04",
    "verdict": "pass",
-   "notes": "Contributor's pre-registered held-out test (not docs/_validate.py): key frozen, one measurement on telegram No. 82 (661 letters): characters 0.977, words 0.854, vs best of 200 permuted keys 0.381 / 0.039. Criterion fixed in advance: >= 0.85 and >= best control + 0.30. Second pre-registered test (validation_c02.txt): key of No. 143 frozen and timestamped before decoding; one measurement on 504 numbers (No. 143 + Pasto No. 17): S = 0.994 vs best of 200 permuted keys 0.091; criterion >= 0.85 and >= best + 0.30. Reference written from the decoding (3 tokens changed), so S near 1 was almost given for the true key: the PASS mainly shows that random keys give nothing; the main evidence is that the transcription of No. 143 was frozen and timestamped (06:49:42 GMT) before the key was found. The Presidency key has no such test; its decoding variants were chosen after the result. Third pre-registered test (validation_c03.txt): the 1931 key against a contemporary clear on another file (GARV..2.3.1 No. 170, clear ff. 44r-46r), frozen and timestamped before applying the key: S = 0.989 vs best of 200 permuted keys 0.351, same criterion. Descriptive check on No. 468 with its clear f. 27r: 0.983."
+   "notes": "Contributor's pre-registered held-out tests (not docs/_validate.py): No. 82 (661 letters), key frozen: characters 0.977, words 0.854 vs best of 200 permuted keys 0.381 / 0.039. No. 170 against its contemporary clear (validation_c03.txt; protocol, key, transcription and clear hashed and RFC 3161-timestamped by DigiCert 08:37:15 GMT before applying the key; the token is kept by the contributor): S = 0.989 vs 0.351. Descriptive: No. 468 vs its clear f. 27r 0.983."
   },
   "credits": [
    {
@@ -424,52 +205,29 @@
     "date": "2026-11-04"
    },
    {
-    "who": "contemporary",
-    "role": "key or decipherment used",
-    "note": "Clave No. 1 del Ministerio de Guerra (GARV..2.3.1 ff. 4r-6r) and the Presidency key of 7 June 1932 with José Rafael Ramírez M.'s explanation (GARV..2.2.1 ff. 6r-10r)",
-    "date": "1932",
-    "published": true
-   },
-   {
     "who": "dudout",
     "role": "solution",
-    "note": "No. 143 (f. 151) and Pasto No. 17 read with the War Ministry's Clave No. 1 after a pre-registered, timestamped validation; six telegrams of the Presidency key transcribed and read; the Presidency's hand-corrected table and Rodríguez's swapped tables identified",
+    "note": "lot 2: ten telegrams of GARV..2.3.1, 2.3.2 and 2.4.1 read in the 1931 key after a pre-registered test against the contemporary clear of No. 170; fifteen doubtful signs proofread by eye",
     "date": "2026-12-09"
    },
    {
     "who": "contemporary",
-    "role": "key or decipherment used",
-    "note": "Clave No. 2 del Ministerio de Guerra with its worked example (GARV..2.3.1 f. 24r); the contemporary clear texts of No. 170 (ff. 44r-46r) and No. 468 (f. 27r)",
+    "role": "verification",
+    "note": "contemporary clear texts of No. 170 (GARV..2.3.1 ff. 44r-46r) and No. 468 (GARV..2.4.1 f. 27r)",
     "date": "1932",
     "published": true
-   },
-   {
-    "who": "dudout",
-    "role": "solution",
-    "note": "lot 2: twenty telegrams of GARV..2.3.1, 2.3.2, 2.4.1 and 3.1.4 read in the 1931 key, Clave No. 2 and Clave No. 1 (892 words, 98.4% certain), after a pre-registered test of the 1931 key against a contemporary clear; key transcription by Daniel Bourdeau",
-    "date": "2026-12-09"
    }
   ],
   "gaps": [
    {
-    "item": "four unresolved words of the alphabetic telegrams (ff. 107, 153, 159, 170)",
-    "blocker": "illegible"
+    "item": "four unresolved words of the GARV..2.2.4 telegrams (zeffe f. 107, pascama f. 153, hsla f. 159, gixhtlo f. 170)",
+    "blocker": "illegible",
+    "detail": "keying or transmission slips; f. 159 to be re-read at full resolution"
    },
    {
-    "item": "GARV..2.2.1 f. 15r (faint) and GARV..2.3.2 f. 133r, Presidency key: 5 unresolved words, read in part",
-    "blocker": "illegible"
-   },
-   {
-    "item": "GARV..2.2.1 f. 4r (4 June 1932): cipher in an unidentified key (not the Presidency, Ramírez or 1931 keys)",
-    "blocker": "no-key-material"
-   },
-   {
-    "item": "lot 2: 'ctra' (2.3.2 f. 116r) and one number of No. 359 (3.1.4 f. 178r); fifteen doubtful signs proofread by Brice Dudout on 9 Dec 2026 (proofreading_c03.txt), one over-strike in 2.4.1 f. 26r ('cincuenta') still two superposed signs",
-    "blocker": "illegible"
-   },
-   {
-    "item": "GARV..2.3.2 ff. 75r-76r and 2.4.1 f. 46r, Clave No. 1 (numeric, about 600 numbers)",
-    "blocker": "not-attempted"
+    "item": "30 probable words (24 in GARV..2.2.4, 6 in lot 2): two or more letters corrected from keying slips",
+    "blocker": "illegible",
+    "detail": "slips of the telegraphists; no second copy for most; counted as holes"
    }
   ],
   "texts": [
@@ -482,122 +240,37 @@
     "translation": "translation.md",
     "language": "es",
     "state": "read",
-    "read_share": 0.995,
+    "read_share": 0.964,
     "summary": "Cipher telegrams between the Ministry of War in Bogotá and Gen. Amadeo Rodríguez Vergara, civil and military chief of the Amazonas, at Puerto Asís, 9-27 September 1932, the first weeks after the Peruvian seizure of Leticia (1 Sept 1932): ammunition from Bofors, the gunboats Cartagena, Santa Marta and Barranquilla, the state of the troops (499 men, corrected to 599), the move to Caucayá, the passage of Güepí, the Napo and the risk of a conflict with Ecuador, Peruvian reinforcements to Loreto, censorship of soldiers' letters.",
     "reading_review": {
      "grade": "B",
      "by": "Claude Opus 5.5 (for Brice Dudout)",
      "date": "2026-11-04",
      "note": "Read as sentences 4 Nov 2026 against translation.md: coherent military Spanish throughout in telegraphic style (troop states, gunboats, Bofors ammunition, the Manaos report on the steamer Nariño, Güepí, the Ecuador/Napo question); keying slips normalised in the reading. Unresolved: zeffe (f. 107), pascama (f. 153), hsla (f. 159), gixhtlo (f. 170); f. 153 does not fully construe around relator/yo. Grade B because the clear words of most telegrams were not transcribed, so the sentences are the cipher parts only."
-    }
+    },
+    "note": "Maintainer recount (round 28): 759 certain of 787 words, probable (24) and unresolved (4) as holes = 0.964; the contributor's 0.995 counted probable words as read."
    },
    {
-    "doc": "garv224-143",
-    "label": "No. 143, Puerto Asís 25 Sept 1932, Lt-Col. Paz to the Minister of War (GARV..2.2.4 f. 151r, numeric Clave No. 1)",
-    "transcription": "transcription_no143.txt",
-    "decryption": "decryption_1932b.txt",
-    "reading": "reading_1932b.md",
-    "translation": "translation_1932b.md",
-    "language": "es",
-    "state": "read",
-    "read_share": 1.0,
-    "summary": "Second-hand intelligence: the commander of the Puerto Ospina garrison reports that on the 17th a Peruvian seaplane landed on the water at Güepí, with orders to put the Güepí-Puerto Pantoja track in order to reinforce Güepí with troops and a gun, and to reconnoitre constantly. Güepí and Puerto Pantoja were Peruvian: the orders are most probably Peruvian, not Paz's.",
-    "reading_review": {
-     "grade": "A",
-     "by": "Claude Opus 5.5 (for Brice Dudout)",
-     "date": "2026-12-09",
-     "note": "Read as a sentence 9 Dec 2026: one coherent telegraphic sentence, every word a Spanish word with the expected code words (comandante, guarnición, tropa); places (Puerto Ospina, Güepí, Puerto Pantoja) are those of the Sept 1932 front. Only slip: 'costantemente'. 26 words; a short passage (167 letters), deciphered in full."
-    }
-   },
-   {
-    "doc": "garv231-55",
-    "label": "Official No. 17, Pasto 14 Oct 1932, 2nd Lt. Alberto Lara to the Minister of War (GARV..2.3.1 f. 55r, numeric Clave No. 1, clear words interspersed)",
-    "transcription": "transcription_garv231_f55.txt",
-    "decryption": "decryption_1932b.txt",
-    "reading": "reading_1932b.md",
-    "translation": "translation_1932b.md",
-    "language": "es",
-    "state": "read",
-    "read_share": 1.0,
-    "summary": "Lara reports a brawl of two drunken soldiers of his platoon in Pasto, the town council's protest, and asks that the Junín battalion, Major Tribiño, the garrison commander and the Contraloría prosecutor report on his conduct.",
-    "reading_review": {
-     "grade": "B",
-     "by": "Claude Opus 5.5 (for Brice Dudout)",
-     "date": "2026-12-09",
-     "note": "Read as sentences 9 Dec 2026 with the clear words: coherent; 'al cas(a)' and 'concejo [pre]sentó' have dropped letters, 'Tribiño' is unattested. Grade B for those two places."
-    }
-   },
-   {
-    "doc": "presidencia1932",
-    "label": "Six telegrams in the Presidency key, June-Nov 1932 (Olaya Herrera <-> Rodríguez)",
-    "transcription": "transcription_presidencia.txt",
-    "decryption": "decryption_1932b.txt",
-    "reading": "reading_1932b.md",
-    "translation": "translation_1932b.md",
-    "language": "es",
-    "state": "read in part",
-    "read_share": 0.978,
-    "summary": "Rodríguez acknowledges the key (June); asks about launches and provisions bought at Manaos; the President limits him to keeping the troops fit and the supply of petrol and food, invites him to Bogotá leaving Colonel Rico in charge; Rodríguez reports supply by launch and the health of the troops; the President rebukes him for sending the Peruvian launch crews to Mocoa without consulting.",
-    "reading_review": {
-     "grade": "B",
-     "by": "Claude Opus 5.5 (for Brice Dudout)",
-     "date": "2026-12-09",
-     "note": "Read as sentences 9 Dec 2026: f. 165r construes in full; ff. 134r-135r keep 2 unresolved words but pass the 95% rule; f. 33r, f. 168r construe with probable words; f. 15r (faint ink) and f. 133r keep 5 unresolved words. The decoding variant of each telegram (f. 9r correction, uncorrected table, tables swapped) was chosen after the result. Grade B."
-    }
-   },
-   {
-    "doc": "garv231",
+    "doc": "lot2-1931",
     "label": "Ten telegrams in the 1931 day key, Oct-Nov 1932 (GARV..2.3.1 ff. 22r, 41r-43r, 48r, 56r; 2.3.2 ff. 77r, 92r, 169r; 2.4.1 ff. 12r, 22r, 26r)",
-    "transcription": "transcription_garv231_f41-43.txt",
+    "transcription": [
+     "transcription_garv231_f41-43.txt",
+     "transcription_1931key_garv231-241.txt"
+    ],
+    "decryption": "decryption_lot2.txt",
+    "reading": "reading_lot2.md",
+    "translation": "translation_lot2.md",
+    "language": "es",
     "state": "read",
-    "read_share": 1.0,
-    "summary": "No. 170 on Peruvian moves to Puerto Arturo and Tarapacá (the held-out piece, with its contemporary clear); the Ecuadorian frontier on the Napo and at Rocafuerte (Nos. 174, 468); reorganising the commissariats under military authority; the gunboats' call letters; a Peruvian spy sent to Bogotá; a Peruvian seaplane on the Putumayo; the crews of the Sinchiroca and Huayna Capac interned at Mocoa. Other transcriptions: transcription_1931key_garv231-241.txt.",
+    "read_share": 0.989,
+    "summary": "Rodríguez's reports of October-November 1932 and two War Ministry telegrams: Peruvian moves to Puerto Arturo and Tarapacá, the Ecuadorian frontier on the Napo, the gunboats' call letters, a Peruvian spy sent to Bogotá, and the crews of the Sinchiroca and Huayna Capac interned at Mocoa.",
     "reading_review": {
      "grade": "A",
-     "by": "Claude Opus 5.5 (for Brice Dudout)",
+     "by": "Claude Opus 5.5 (maintainer review, round 28)",
      "date": "2026-12-09",
-     "note": "Read as sentences 9 Dec 2026: every telegram construes in full with its clear words; No. 170 agrees with its contemporary clear, No. 468 with its clear f. 27r, No. 189 with No. 181 in another key. Six probable words (two-letter corrections), no unresolved word. Doubtful signs proofread by eye by Brice Dudout on 9 Dec 2026 (proofreading_c03.txt): four letters corrected (k->x in No. 170, v/n/n in the handwritten telegram, m in No. 468), no reading class changed."
-    },
-    "language": "es",
-    "decryption": "decryption_lot2.txt",
-    "reading": "reading_lot2.md",
-    "translation": "translation_lot2.md"
-   },
-   {
-    "doc": "garv232",
-    "label": "Nine telegrams in the War Ministry's transposition Clave No. 2, Oct-Nov 1932 (GARV..2.3.1 f. 57r; 2.3.2 ff. 116r, 156r, 158r, 162r; 2.4.1 ff. 14r, 28r, 29r; 3.1.4 ff. 178r-179r)",
-    "transcription": "transcription_clave2.txt",
-    "state": "read",
-    "read_share": 0.997,
-    "summary": "Decrees 1613, 1745/1815, 1814 and 1937 (state of siege asked for Nariño and Huila, the Putumayo detachment, discharge postponed); news of Rodríguez's family; cooperation with the medical officers; provisions for Caucayá and the alarming lack of food in the Putumayo garrisons; two soldiers drowned after an electric eel's shock.",
-    "reading_review": {
-     "grade": "A",
-     "by": "Claude Opus 5.5 (for Brice Dudout)",
-     "date": "2026-12-09",
-     "note": "Read as sentences 9 Dec 2026: the transposition yields plain Spanish rows; all nine construe. Group-count slips (11- or 9-letter groups, repeated groups) are listed in transcription_clave2.txt. One unresolved word ('ctra', f. 116r)."
-    },
-    "language": "es",
-    "decryption": "decryption_lot2.txt",
-    "reading": "reading_lot2.md",
-    "translation": "translation_lot2.md"
-   },
-   {
-    "doc": "garv314",
-    "label": "No. 359, Tunja 18 Nov 1932, ratings of 2nd Lt. Alberto Lara (GARV..3.1.4 f. 178r, Clave No. 1 numbers mixed with clear words)",
-    "transcription": "transcription_garv314_f178_no359.txt",
-    "state": "read",
-    "read_share": 0.97,
-    "summary": "The Bolívar regiment's commander rates 2nd Lt. Alberto Lara (cf. Pasto No. 17): good memory, good shot, disciplined, promises to be a fine officer, deserves promotion.",
-    "reading_review": {
-     "grade": "B",
-     "by": "Claude Opus 5.5 (for Brice Dudout)",
-     "date": "2026-12-09",
-     "note": "Read as sentences 9 Dec 2026 with the clear words: construes; {reglamentos}, {tanto} probable, one number unresolved before 'merece'. Human proofreading by Brice Dudout (9 Dec 2026): '8/' = 8 ('actividad'); '01' confirmed, so the cipher gives 'sirigido' and {dirigido} is probable. Grade B."
-    },
-    "language": "es",
-    "decryption": "decryption_lot2.txt",
-    "reading": "reading_lot2.md",
-    "translation": "translation_lot2.md"
+     "independent": false,
+     "note": "Read the ten sections of reading_lot2.md as sentences against translation_lot2.md: each telegram construes with its clear words in telegraphic Spanish; No. 170 is the held-out piece and agrees with its contemporary clear; No. 189 repeats No. 181 of the Clave No. 2 folder word for word. Six probable words, counted as holes. The contributor's model review: A."
+    }
    }
   ],
   "key_file": "key_garv114_f44.tsv",

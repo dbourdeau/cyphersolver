@@ -1,5 +1,6 @@
 # Mechanical decodings added 9 Dec 2026 (lot 2). <x> = decoded cipher word. Regenerated the same day after the human proofreading of 15 doubtful signs (proofreading_c03.txt).
 # The held-out piece below is decoded from its frozen transcription and is left unchanged; proofreading_c03.txt gives its one corrected letter (f. 41r k -> x: "encanto llevando").
+# Split by key from leticia1932/decryption_lot2.txt in the maintainer review of 9 Dec 2026 (round 28; one key, one entry). Sections unchanged.
 ## Held-out piece GARV..2.3.1 ff. 41r-43r (Lunes D): python3 scripts/dec_words.py key_garv114_f44.tsv transcription_garv231_f41-43.txt lunes
 Acabo llegar conducido por el señor Mayor Boy. Guarniciones El Encanto, Caucayá, La Tagua, Puerto Ospina, Puerto Asís, sin novedad.
 Al verificar ayer <el> señor <mayorboyel> <vueloderec> <onocimient> <oordenadoh> <aciaelenca> <nhollevando> <drogasycor> <espondenc>
@@ -27,7 +28,6 @@ y mordeduras de bichos. Con las drogas que traje en avión los médicos luchan p
 <lcajas> indispensables para atender la acción definitiva. Probablemente no se podrá evitar disminuir algunos <vuelosdeco> <reoelmayor> <boy>
 presentará el proyecto correspondiente. El número <detropasen> <puertoarti> <rosecalcul> <aenseiscien> <toshayobra> <sdefortifi> <cacionamet>
 <ralladorasy> <piezasdear> <tilleria> punto Muy atentamente, General Rodríguez.
-
 ## Other telegrams in the 1931 day key (the '#@ … JOUR=' line of each piece sets the day): python3 scripts/dec_words.py key_garv114_f44.tsv transcription_1931key_garv231-241.txt lunes
 #@ F22 GARV..2.3.1 f. 22r received telegram (handwritten), orig. No. 13301, Bogotá 7 oct. 1932, Minguerra (A. Ángel B.) -> General Rodríguez, Florencia JOUR=viernes D
 mintelégrafos comunica que en lo sucesivo las <letras> <de> <llamadas> para <cañoneros> serán las siguientes: rsee para <cartasena;> rsem para <sarta> <marta;> rsen para <rapor> <nariño;> rseñ para <barranquilla> punto <qetras> <llamadas> hanse transcrito <cifradas> punto Téngalo presente y avise recibo.
@@ -64,137 +64,3 @@ Quince. Rubén Villegas colombiano <residenter> <ocafuertee> <cuddorinfo> <mahab
 <enientemel> <ono> atendió reclamo hízole <miguelmosc> <osojefepol> <iticorocaf> <uere> contestando que esos señores tendrían que <trabajarqu> <incedias> por cuenta
 <degobierno> <peruanoeim> <pusomultad> <ecientocin> <cuentasole> <savillegas> obligándole <regresaral> <gunos> kilos <arroqhabia> <sacadostop> <tenienteme> <lohadescon> <ocidoautor> <idadesecua>
 <torianasvu> <lnerandode> <renhosciud> <adanoscolo> <mbianos> que hállanse amparados por <legislacio> <necuatoria> <nasen> regiones <aguaricost> Creo esta información <tengatrasc> <endenciain> <ternaciona> <l>
-
-## Clave No. 2: python3 scripts/clave2.py decode GROUPS (length, then rows of twenty letters)
-@ F57 | GARV..2.3.1 f. 57r | n° 181, Puerto Asís 14/10/1932 | 26 groups ; "tntmiiiteio" (11 letters) read "tntmiiteio"
-260
-noobstanteddcretomil
-seiscientostrecetrei
-ntasetiembrepresenta
-nseseriasdificultade
-sadquisicionprovisio
-nesejercitoyelemento
-stransporteendeparta
-mentosnariñoyhuyhuil
-aportantoconsideroco
-nvenientegobiernoest
-udieydecreteestadosi
-tiodeelossifuereposi
-blerespetuosamenstkv
-
-@ T116 | GARV..2.3.2 f. 116r | n° 16, Minguerra 20/10/1932 | 18 groups (a struck-out repeated group omitted)
-180
-suseñoraimpresionadi
-simafaltanoticiasfam
-iliasinnovedadmayort
-ellebllevolecartaaer
-eoayerctratelegramas
-sufamiliapongalosofi
-cialescifradosdirigi
-dosministeriosaludol
-okdncsñvcxbreñpijgda
-
-@ T156 | GARV..2.3.2 f. 156r | n° 14869, 26/10/1932 | 22 groups ; "unneeetosel" (11) read "unneetosel"
-220
-Decretomilochocientc
-souinceveintiseiscor
-rientesdisponemandat
-osdecretomilsetecien
-toscuarentaycincoest
-eañosobreorganizacio
-ndestacamentoputumay
-osurtiranefectosdesd
-deprimeronoviembrepr
-oximopunuoaereolleva
-lecopiapuntoservidor
-
-@ T158 | GARV..2.3.2 f. 158r | n° 14671, 26/10/1932 | 12 groups
-120
-Sirvaseoooperarestre
-chamenteoonoficialss
-sanidadensustareaspo
-niendosusordenesnume
-rotropaellosindiquen
-encadacasosaludolokk
-
-@ T162 | GARV..2.3.2 f. 162r | n° 14573, 26/10/1932 | 20 groups ; "eealresea pomrofvamdn" (9 + 11) read "eealreseap omrofvamdn"
-200
-Decretomilochociento
-scatorceaplazaindefi
-nidamentelioenciamie
-ntocontingenteshalla
-nseactualmenteservic
-ioactivoaumentaefect
-ivoejercitoenpersona
-lreclutasdefeingresa
-rpioximoacuartelamie
-ntoaereollevalecopia
-
-@ T14 | GARV..2.4.1 f. 14r | n° 1639, Minguerra 10/11/1932 | 26 groups received; the repeated pair "vzxlaeanao cnviletonv" removed once -> 24 (= "Palabras 24"); 3rd group, first letter over-struck, read e
-240
-Jefecivilymilitarpue
-rtoasissirvasehacerl
-legaratenientepinzon
-estecomunicadopuutot
-enientepinzonlahuaya
-ncapacsirvaseverprob
-abllidadesenviarveve
-resacaucayaporlnncha
-ocanoapuntoesperoinf
-ormesatentamenteearl
-losuribemavlrlaminis
-troguerrakxzcvbnmwqñ
-
-@ T28 | GARV..2.4.1 f. 28r | n° 16783, Minguerra 15/11/1932 | 38 groups ; "mreudamöaoe" (11, over-strike) read "mreudamaoe", "ooplrsalpge" (11) read "ooplrsalpe"
-380
-Comatdanteguarnicion
-stopiomandantedestao
-amentoputumayoencomu
-nicadotelegraficodir
-igidoesteministerioi
-nformaquesituaciontr
-opasguarnioionesregi
-onputumayoesalarmant
-isimaporcarenciavive
-resstopinformesecone
-ncargadostransportes
-ysuninistrmsviveress
-cbrecausaseaejanteir
-fegularidadytelepraf
-icamentedesuconcelto
-esteministeriotaasen
-tidoservidorcarlosur
-ibegaviriaministrogu
-efraknroyjmfosmeplnt
-
-@ T29 | GARV..2.4.1 f. 29r | Puerto Asís Nov 1932, « Veintiocho grupos de diez letras » | 28 groups ; "sooboegpus" (over-strike on b)
-280
-Mayorboytraesiguient
-einformecatorceprese
-nteahogaronsedossold
-adosstopunoenguepiot
-roencaucayastophasta
-hoynohasidoposibleen
-contrarcadaveresstop
-lamentabledesgraciad
-ebeseaccidenteprodqc
-idopezelectricollama
-dotemblonstoptomarei
-nformaciondetalladaq
-ueenviareoportunamen
-testoprespetuosossko
-
-@ T18025 | GARV..3.1.4 f. 179r (reception) | Oficio urgente #18025, Minguerra 17/11/1932 | 16 groups (the copy f. 178r repeats 2 groups and drops a letter)
-160
-jefecivilymilitarpue
-rtoasisstopavionllev
-alecopiadecretomilno
-vecientostreintaysie
-tedequincepresenieav
-isareciboporministro
-aangelbgeneralsecret
-ariokmnbyhlpkgfrtwuz
-
-## No. 359, Tunja (Clave No. 1): python3 scripts/dec_mixte_num.py key_minguerra_clave1.tsv transcription_garv314_f178_no359.txt
-Rgulalr (  <inteligencia> , criterio.  <buenomemoria> , regular espiritu militar muy  <bueno> , es,  <collagrado> , al servicio,  <ama> , su profesión, conoce, regularmente los  <reglamentg> , Los emple bien  <buen>  ginsia  <tirador> , deportiva tomó parte instrucciones  <individual> , compania con resultados  <satisfactorio>  desempeñó varias  <comisione> , orden  <publco> , distinguiendose por  <suabnegacionvalor> , disciplina  <actividad> , buen  <criterio> , concepto general su  <buencritereo> , fuerza,  <caracteronsagracion> , trabajo  <capastanlo> , mando, si toma  <empeño> , su preparación y es bien  <sirigidopromete> , ser  <magnifico> , oficial  <sobrale> , tiempo para  <ascenso> , y  <fmerece> , Atentamente fdo., Comandante Torrente.
-
