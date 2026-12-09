@@ -516,7 +516,7 @@
   ],
   "sessions": 5,
   "first_date": "2026-12-03",
-  "last_date": "2026-12-06"
+  "last_date": "2026-12-09"
  },
  "solution": [
   {
@@ -650,6 +650,25 @@
     "key matching",
     "statistical test"
    ]
+  },
+  {
+   "kind": "reading",
+   "date": "2026-12-09",
+   "what": "Andrew Beling (PR #1617): three Manteuffel papers of 8 and 20 Aug 1716 decoded with key v1 unchanged under a protocol stamped by DigiCert RFC 3161 before transcription (order of transcription on local file times): strict word cover 0.914, 0.924, 0.900, each above 1,000 shuffled keys (max 0.667-0.690); the key-blind second transcription alone 0.898-0.908. verify.py rerun at review with the pinned lexicon: all as recorded. Not counted in the eight-reading word share.",
+   "result": "worked",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ]
+  },
+  {
+   "kind": "sibling key",
+   "date": "2026-12-09",
+   "what": "Andrew Beling (PR #1618): the Loc. 00695/05 items of '131', a gap here, are in DECODE key R5075 (Pultenay, Loss, Kirchmann, Watzdorff) with a struck-number cancel rule, not key v1; split at review into targets/kirchmann1717.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
   }
  ],
  "outcome": {
@@ -732,6 +751,13 @@
     "date": "2026-12-09",
     "note": "Andrew Beling, with AI agents: the three Loss letters of August 1716 transcribed and decoded with key v1 (loss-aug1716/)",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/1585"
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "date": "2026-12-09",
+    "note": "Andrew Beling, with AI agents: three Manteuffel papers of August 1716 (8 Aug letter, extract to 449, 20 Aug Duplicat part 1) transcribed twice and decoded with key v1 under an RFC 3161-stamped protocol (manteuffel-aug1716/); identified the Loc. 00695/05 key as DECODE R5075 (now targets/kirchmann1717).",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1617"
    }
   ],
   "gaps": [
@@ -766,9 +792,9 @@
     "detail": "not compared with key v1: the images need a DECODE login (requested 6 Dec 2026) and Loc. 03233/02 is not online at the archive"
    },
    {
-    "item": "Loc. 00695/05 (Dec 1716-Jan 1717) items of '131' with struck-through groups and glosses",
+    "item": "the rest of the 20 Aug 1716 Duplicat (ff. 255v-258) and its first copy (files 0295-0302)",
     "blocker": "not-attempted",
-    "detail": "a sample did not read with key v1; possibly another correspondent's key"
+    "detail": "same key"
    }
   ],
   "texts": [
@@ -1259,6 +1285,75 @@
      "date": "2026-12-09",
      "reader_kind": "model",
      "note": "Read the four cipher runs in loss-aug1716/README.md against decryption/04-0078.txt: coherent French ('[283] qui étoit une bête eût donné des ordres à', 'les dispositions où étoient les esprits à la cour du [279] à cet égard') with clerk's slips (ceaucoup, esqrits) and the doubtful group 26/76. B: short passages, name codes unvalued."
+    }
+   },
+   {
+    "doc": "03-0249",
+    "label": "8 Aug 1716, Manteuffel to Flemming, Berlin, Loc. 00695/03 ff. 200r-206v",
+    "transcription": [
+     "manteuffel-aug1716/transcription/03-0249_settled.tsv",
+     "manteuffel-aug1716/transcription/raw/03-0249_A.tsv",
+     "manteuffel-aug1716/transcription/raw/03-0249_B.tsv"
+    ],
+    "decryption": "manteuffel-aug1716/decryption/03-0249.txt",
+    "reading": "manteuffel-aug1716/README.md",
+    "translation": "manteuffel-aug1716/README.md",
+    "language": "fr",
+    "state": "read in part",
+    "summary": "Manteuffel reports a long conversation with Ilgen on a Prussian corps entering Poland: Ilgen objects that peace is near at Lublin and that Prussia fears a war with the Poles; Manteuffel answers that the confederates block the negotiation and that Renne is marching, and Ilgen proposes having the Czar sounded.",
+    "note": "Key v1 unchanged (PR #1617, Andrew Beling); strict word cover 0.914 (694/759) against a shuffled maximum of 0.667; no read-bar word share counted. Values outside key v1 and unidentified name codes are holes.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 31)",
+     "date": "2026-12-09",
+     "reader_kind": "model",
+     "note": "Read the cipher passages in manteuffel-aug1716/README.md against decryption/03-0249.txt: coherent French ('la négociation étoi[t] trop avancée à Lublin, que la paix seroit faite presqu'aussitôt que [196] pourroit faire entrer un corps de troupes e[n] [158]'), with scattered holes, unvalued codes and the surplus a of group 11. B: the clear text is a single summarised reading; images not seen by this reviewer."
+    }
+   },
+   {
+    "doc": "03-0257",
+    "label": "'Extrait de la lettre à 449', Berlin, 8 Aug 1716, Loc. 00695/03 ff. 208r-209v",
+    "transcription": [
+     "manteuffel-aug1716/transcription/03-0257_settled.tsv",
+     "manteuffel-aug1716/transcription/raw/03-0257_A.tsv",
+     "manteuffel-aug1716/transcription/raw/03-0257_B.tsv"
+    ],
+    "decryption": "manteuffel-aug1716/decryption/03-0257.txt",
+    "reading": "manteuffel-aug1716/README.md",
+    "translation": "manteuffel-aug1716/README.md",
+    "language": "fr",
+    "state": "read in part",
+    "summary": "Manteuffel asks 449 to get the Czar to tell the King of Prussia that he would welcome a Prussian corps in 'la haute Pologne' to add weight to the Lublin congress, while hiding any prior understanding between Saxony and Berlin.",
+    "note": "Key v1 unchanged (PR #1617, Andrew Beling); strict word cover 0.924 (460/498) against a shuffled maximum of 0.690; no read-bar word share counted. Values outside key v1 and unidentified name codes are holes.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 31)",
+     "date": "2026-12-09",
+     "reader_kind": "model",
+     "note": "Read against decryption/03-0257.txt: coherent French ('voulût envoyer un corps de troupes dans la haute [158] pour donner ... poids au congrès de [L]ublin'), clerk's slips kept (corrps, daos, nublin); one unmarked departure, run 6 '[154]' where the decryption spells les confédérés. B."
+    }
+   },
+   {
+    "doc": "03-0318",
+    "label": "20 Aug 1716, Manteuffel to Flemming, Berlin, Duplicat, first part, Loc. 00695/03 ff. 252r-255r",
+    "transcription": [
+     "manteuffel-aug1716/transcription/03-0318_settled.tsv",
+     "manteuffel-aug1716/transcription/raw/03-0318_A.tsv",
+     "manteuffel-aug1716/transcription/raw/03-0318_B.tsv"
+    ],
+    "decryption": "manteuffel-aug1716/decryption/03-0318.txt",
+    "reading": "manteuffel-aug1716/README.md",
+    "translation": "manteuffel-aug1716/README.md",
+    "language": "fr",
+    "state": "read in part",
+    "summary": "Manteuffel finds the Prussian court too soft to raise the Polish project, pins his hopes on the Czar and on Seckendorff's arrival, agrees reluctantly to send Kirchman to [365] for Ilgen's convention, and reports Ilgen's view that the Emperor would rather lose Silesia than entrust it to Prussia.",
+    "note": "Key v1 unchanged (PR #1617, Andrew Beling); strict word cover 0.900 (557/619) against a shuffled maximum of 0.675; no read-bar word share counted. Values outside key v1 and unidentified name codes are holes.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 31)",
+     "date": "2026-12-09",
+     "reader_kind": "model",
+     "note": "Read against decryption/03-0318.txt: coherent French ('[177] aimeroit mieux voir périr la Silésie que d'en confier la garde au [196]'), German title in cipher, holes at unvalued codes and the group-11 surplus. B."
     }
    }
   ],

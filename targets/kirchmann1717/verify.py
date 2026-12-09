@@ -1,4 +1,4 @@
-"""Replay for targets/flemming1716/kirchmann-1716-17 (standard library only).
+"""Replay for targets/kirchmann1717 (filed as flemming1716/kirchmann-1716-17 in PR #1618) (standard library only).
 
 Without a key file:   python3 verify.py
   - rebuilds every *_settled.tsv of the 0050R-0080R pages from its two readings by the merge rule (merge());

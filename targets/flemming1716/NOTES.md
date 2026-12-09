@@ -195,7 +195,10 @@ What the letters say, in brief:
 - The values of 96, 101-106, 130 and the slip's 97-100 (read as y) - blocker: not-attempted; a new frozen test on an unread letter would settle them; marked as holes meanwhile.
 - 2 doubtful groups of 04-0096, 3 of 04-0248 and 2 of 03-0147, left unsettled after a blind image reading - blocker: illegible; blots or overwriting, or the blind reader disagreed with both transcriptions.
 - DECODE records 7854, 7855, 7856 (Flemming keys of Loc. 03233/02) - blocker: not-attempted; their images need a DECODE login (requested 6 Dec 2026) and Loc. 03233/02 is not online at the archive.
-- Loc. 00695/05 (Dec 1716-Jan 1717) items of "131" with struck-through groups and glosses - blocker: not-attempted; a sample did not read with key v1.
+- Loc. 00695/05 (Dec 1716-Jan 1717) items of "131": not in key v1. Andrew Beling (PR #1618) found them in DECODE key
+  R5075 with its struck-number cancel rule; split at review into `targets/kirchmann1717` (another key, its own folder).
+  Not a gap of this target any more.
+- The rest of the 20 Aug 1716 Duplicat (ff. 255v-258) and its first copy (files 0295-0302) - blocker: not-attempted; same key.
 
 ## Transcription doubts
 
@@ -279,6 +282,30 @@ pinned lexicon: hashes, decryptions and the three scores as recorded. These are 
 out tests of a break, and the strict cover is a dictionary measure, not the read-bar word share, which is not counted for
 them (not in `scripts/count.py`). Values outside key v1 (96, 101, 103, 128-130) and name codes 283, 284, 287, 449 are
 inferred from context and are holes. The clear French around the cipher was read once and is approximate.
+
+## Manteuffel to Flemming, August 1716 (PR #1617, Andrew Beling)
+
+Three papers of Loc. 00695/03 in [manteuffel-aug1716/](manteuffel-aug1716/README.md): Manteuffel to Flemming, Berlin,
+8 Aug 1716 (files 0249-0256, whole letter, 985 groups in the settled file), the "Extrait de la lettre à 449" sent with
+it (files 0257-0259, 588 groups), and the first part of the 20 Aug 1716 Duplicat (files 0318-0321, 812 groups). Key v1
+unchanged; protocol, pass mark (strict word cover 0.85 and above every one of 1,000 shuffled keys) and paper-choice rule
+hashed and stamped by DigiCert's RFC 3161 service (9 Dec 2026 09:52:26 GMT; the receipt's imprint is the SHA-256 of
+`freeze/MANIFEST.sha256`, checked at review); that the transcriptions came after the stamp rests on local file times.
+Two transcriptions per paper (the second reader never saw the key), settled on the image. Strict cover 0.914 (694/759),
+0.924 (460/498) and 0.900 (557/619), shuffled maxima 0.667-0.690; the key-blind second transcription alone also passes
+(0.898, 0.908, 0.906). Applications of the known key, not held-out tests: the first reader knew key v1 and decoded the
+papers one at a time. 41 groups left unread, 19 struck or inked-out groups left out. Later hands have inked out some
+groups in the 8 August letter and written names over them (Ilgen, Pocey, le Czar, a word read as Loss); they give no
+code values.
+
+Review (round 31, 9 Dec 2026): `manteuffel-aug1716/verify.py` rerun with the pinned lexicon (sha256 75e81515...):
+hashes, decryptions and the three scores as recorded; the frozen round-1 scripts match the manifest. Observations kept
+for the next round, not applied (the files are frozen): group 11 (a in key v1) adds a surplus a in all 24 places in
+these papers and may be a null in this period; 713 and 722 read as nulls here, where this file lists them among the
+unresolved name codes; the reading of the extract writes "[154]" in run 6 where the decryption spells
+"lesconfe[?]ere[130]" ("les confédérés" in letters), an unmarked departure. The strict cover is a dictionary measure;
+the read-bar word share of these papers is not counted (not in `scripts/count.py`). Name codes 101, 135, 137/437, 150,
+162, 194, 195, 365, 424, 449, 508, 712, 733 and others are unidentified and are holes.
 
 ## Files
 
