@@ -6537,6 +6537,14 @@
    "by": "Viktor Kvant, with AI agents",
    "year": 1655,
    "note": "Rebuilt from the decipherments on six leaves of Riksarkivet R0003208 (292L, 299R, 300L, 300R among them) and tested frozen by Viktor Kvant on leaf 301; applied to three letters without a decipherment (catalogue 6181-6183). A closely matching letter table to the Cantersten 1648 table (targets/cantersten1648/contributor_kvant/nyckel_1648.tsv: 71 of 77 shared groups agree), where the large groups are words, not nulls. Replayed by the project; statistical test underdetermined."
+  },
+  {
+   "id": "k-kurland-no2",
+   "label": "No 2 Clée pour Déchiffrer: French nomenclator of 879 three-digit groups, 121-999 (Riksarkivet K 376, images 00032-00033)",
+   "kind": "archive key",
+   "by": "unknown (bound in Duke Karl's Courland file)",
+   "year": 1786,
+   "note": "Transcribed by Viktor Kvant with two AI readers (contributor_kvant/nyckel_kurland_1786.tsv); 39 entries are drawn as a dash with no value."
   }
  ],
  "links": [
@@ -10733,6 +10741,12 @@
    "target": "kock1655",
    "how": "rebuilt from",
    "note": "rebuilt from the decipherments on other letters of the same volume; six holes (blots and bleed-through, a missing s, a writer's slip)"
+  },
+  {
+   "key": "k-kurland-no2",
+   "target": "kurland1786",
+   "how": "read unchanged",
+   "note": "applied to both letters; letter 1 also read against Duke Karl's decipherment"
   }
  ],
  "sources": [
