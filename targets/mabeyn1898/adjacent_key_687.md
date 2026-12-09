@@ -29,3 +29,24 @@ The interlinear glosses on `HPBK 687` directly expose the cipher system of `HPBK
 - **Signature & Dates:** `٦ كانون اول ٣١٤ / وصول ٧ م` | `ياور اكرم حضرت پادشاهي و يدنجي اردو همايون مشيري عبده`
 
 > *English summary of `HPBK 687`:* "...will require [further force]... exhausting the existing force and supplies and ultimately causing disarray; since here the affair would run contrary to the Exalted Will, it comes to mind that [he] may be captured by the Province employing and utilizing suitable political and administrative means, covert agents, and stratagem (`خفيه و خدعه`) conducive to achieving the objective; it is respectfully submitted that action be taken accordingly. — Aide-de-Camp of His Imperial Majesty and Marshal of the Seventh Imperial Army, His Servant [Abdullah Pasa]."
+
+## 4. Complete Line-by-Line Attestation Table for `{16, 61} = د / ك` on `HPBK 687` (20x Audit)
+
+Every single occurrence of `16` and `61` across all 8 lines of `HPBK 687` (`146` numeric groups total; `0` occurrences on `L04`, `L05`, or `L08`, and `0` occurrences of `15` or `51` anywhere on the sheet) was re-inspected at 20x native-pixel zoom (`HPBK_687.jpg`, `2264x2888 px`):
+
+| Line | Group Pos. | Raw Ink Digits | Interlinear Clerk Gloss | Full Ottoman Word (Context) | Gloss Role |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `HPBK_687_L01` | `g04` | `61` (`٦١`) | *(unglossed; counting slash only)* | `قوتك` (`98 27 47 61`, before `12 45 84` `جمع`) | `ك` (unattested by gloss; inferred from context) |
+| `HPBK_687_L02` | `g06` | `61` (`٦١`) | **`د`** (clear dark ink above `٦١`) | `موجوده` (`45 27 12 27 61 11`) | **`د`** (*mevcude*) |
+| `HPBK_687_L03` | `g01` | `61` (`٦١`) | **`ك`** (clear dark ink above `٦١`) | `حركت` (`L02` `21 22` + `L03` `61 74`) | **`ك`** (*hareket*) |
+| `HPBK_687_L06` | `g05` | `61` (`٦١`) | **`د`** (clear dark ink above `٦١`) | `خدعه` (`25 61 84 55`) | **`د`** (*hud'a*) |
+| `HPBK_687_L07` | `g07` | `61` (`٦١`) | **`د`** (clear dark ink above `٦١`) | `استخداميله` (`44 24 47 25 61 44 54 95 49 11`) | **`د`** (*istihdamiyla*) |
+| `HPBK_687_L07` | `g15` | `16` (`١٦`) | **`د`** (clear dark ink above `١٦`) | `الده` (`44 94 16 11`) | **`د`** (*elde*) |
+| `HPBK_687_L07` | `g19` | `61` (`٦١`) | **`د`** (clear dark ink above `٦١`) | `ايديله [بيلمسي]` (`44 59 61` + `L08` `95 49 11 ...`) | **`د`** (*edilebilmesi*) |
+
+### Refutation of Directional Split (`16 != 61`)
+
+Testing whether `16` and `61` separate `د` and `ك` directionally (i.e., `16 != 61`) is **refuted directly by the ink of both sheets**:
+1. On `HPBK 687` alone, raw **`61`** (`٦١`) is explicitly glossed by the contemporary clerk as **both** `د` (`L02` `موجوده`, `L06` `خدعه`, `L07` `استخداميله`, `L07` `ايديله`) **and** `ك` (`L03` `حركت`), while raw **`16`** (`١٦`) is explicitly glossed as `د` (`L07` `الده`).
+2. On `HPBK 688` (`16` occurs `17x`, `61` occurs `29x`), **both `16` and `61` independently encode both `د` and `ك` within single words**: `L05` (`45 71 16 27 61`) and `L16` (`45 17 16 72 61`) spell `مشكوك` using **`16 = ك` and `61 = ك`**; `L22` (`74 16 44 22 16` + `L23` `59`) spells `تداركي` using **`16 = د` and `16 = ك`**; `L01` (`45 84 55 27 61 16 44 49 61 11`, `معهودك الده`) and `L18` (`61 16 94 61 22`, `دكلدر`) use `61 = د` and `16 = ك`.
+3. Consequently, `{16, 61}` is a **true reversible-pair polyphone (`16 = 61 = د/ك`)**, matching the strict `ab = ba` symmetry observed across all 14 attested reversible pairs in `key_688.tsv` (`0` asymmetric pairs).
