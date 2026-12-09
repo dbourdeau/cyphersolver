@@ -118,11 +118,11 @@ decipherments of other letters of the same unit), read.
 
 ## Transcription doubts
 
-- D.114 13.04:2 `son` against `san` - read: son (lo); checked: image (contributor; frame 13 seen here), decode, transcription (Gemini blind gives san); with san the count is 63 of 66.
+- D.114 13.04:2 `son` against `san` - read: son (lo); checked: image (contributor, frame 13 seen here), decode, transcription (Gemini blind gives san); with san the count is 63 of 66.
 - D.114 13.09:14 `qu` against `zu` - read: qu (gu, attested in the pairs); checked: image (contributor), decode, transcription; the word stays a hole for `na`.
-- D.114 13.06:10-12 cancelled `12^f 140^ot 37^ot`, 13.05:1 `ed^f` - read: cancelled groups (marks attested in D.115/D.118 and D.112/D.113); checked: image (contributor; frame 13 seen here), decode, transcription.
+- D.114 13.06:10-12 cancelled `12^f 140^ot 37^ot`, 13.05:1 `ed^f` - read: cancelled groups (marks attested in D.115/D.118 and D.112/D.113); checked: image (contributor, frame 13 seen here), decode, transcription.
 - D.114 the repeated *de los de los* (13.06:13-13.07:3) - read: written twice, kept and counted; checked: image (frame 13 seen here: Ycross son xu / Ycross son 37), decode.
-- D.116 19.01:7 final loop (Oslash against D) - read: unvalued; checked: image (contributor; frame 19 seen here), decode, transcription (Gemini blind gives D); a hole either way.
+- D.116 19.01:7 final loop (Oslash against D) - read: unvalued; checked: image (contributor, frame 19 seen here), decode, transcription (Gemini blind gives D); a hole either way.
 - D.116 19.01:6 `il` - read: i or ri (both attested); checked: image, decode; *materia* is a hole.
 
 ## Files
