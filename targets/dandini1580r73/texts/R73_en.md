@@ -8,9 +8,9 @@ f. 89r
 
 […] ordinary between princes, His Holiness [?will intervene] for his […]; by every good means, so that the marriage
 may [?take effect], and for […] […] to the king […] it is necessary that Our Lord [?be] assured whether the gentleman
-who has now spoken of it was moved by [himself?] [866], as loving servants of their masters [?sometimes] do, or
+who has now spoken of it was moved by [himself?], [as] loving servants of their masters sometimes do, or
 whether he had an order [?from] His Holiness [466]. In that case alone would His Majesty move to embrace the
-negotiation, and [766] [324] […] of […]. […] so that the mind […] of His Majesty or […] [300] of [?secrecy] towards
+negotiation, and [when] [324] […] of […]. […] so that the mind […] of His Majesty or […] [300] gave credence to
 the others, so that if he wrote of it here or spoke of it [?at length] to Our Lord, His Holiness would be entirely
 certain of moving on good grounds to treat the negotiation; therefore […]
 

@@ -52,9 +52,41 @@ Work by impossiblebearclaw (PR #1514, one commit, stage 10).
 - **Full 12-letter human visual check (`outcome.human_check`, `documents[0].transcription.by = "mixed"`):** Page-by-page human visual verification of all 12 unread letters in Gergely (1926) Vol. VIII (`pp. 9-11, 19-21, 27, 30-32, 37-39, 42-44, 51-52, 88, 96`) confirmed all 18 typesetter-slip spots verbatim in Gergely (1926), restored 3 dropped `K1` figures on `p. 20` (`40. 43. 43.` -> `mel[?231] iránt lejek, készület`), restored 10 four-digit/hundred `K4` nulls (`1000.`/`800.`, adding `K4_1000` as a null in `key.tsv` and freezing `protocol/key_k1_k4_v4.tsv` + `PRE_HOLDOUT_V4_SHA256SUMS.txt.tsr` via DigiCert RFC 3161 while keeping `v2` and `v3` untouched), restored an omitted 9-group `H15` run on `p. 88` (`46. 30. 15. 47. 15. 10. 16. 22. 28.` -> `[?46] ok [?47] kelöt`; `46`/`47` are not in Hegedus 2020 p. 65-66 and remain open), identified `Fajgyel` = *Faigel* from `p. 30` clear text, and fixed `C.Tel.04` `[l]evő` (*korül [l]evő hadak iránt*). Added `reports/audit_crops_k1_slips/p20_p88_restored_runs.png`.
 - **Exact Stage 11c metrics:** `transcription_v3.txt` now has **`2760` tokens across `94` continuous spans**; `docs/_replay.py --check` passes with **`0` unmarked and `0` dropped**; `v10_relabel.py` measures **`427` cipher words read, `227` marked holes in `654` cipher words (`read_share = 0.653`)**; raw code-token assignment share on `transcription_v3.txt` is `2602 / 2760 (94.28%)` (`158` open codes).
 
+## Maintainer review (round 32, 9 Dec 2026, PR #1633)
+
+Work by impossiblebearclaw (PR #1633, one commit, stage 11).
+
+- **Checks run.** `verify_2218.py` passes (54 hashed files, frozen v1/v2/v3 and the append-only history intact);
+  `_check_profile.py` valid; `_replay.py --check` reproduces (2532 units, 0 unmarked, 158 open codes);
+  `tools/holdout/check.py` valid (the H15 holdout only); `_validate.py` pass (combined -2.566, z 41.4). The new freeze
+  `protocol/PRE_HOLDOUT_V4_SHA256SUMS.txt.tsr` verifies with `openssl ts -verify` against the system CA bundle (DigiCert,
+  2026-12-09 18:05:17 UTC), and the hashes of `protocol/key_k1_k4_v4.tsv` and `verification/lexicon_v1.txt` match it.
+  Nothing has been measured against v4: it is a freeze for a future blind test, as v2 and v3 are.
+- **jő / ző.** Accepted. The crop of Gergely pp. 9-10 and p. 27 shows *jő*, *jö*, *ző*, *zö* printed among the figures
+  and *2ő* printed as such on p. 27. Reading them as 10 and 20 with a mark on the 0 (K1 10 = u, 20 = o, the mark giving
+  ü and ö) is the natural explanation and mends *körmös*, *közé*, *urunk*, *bültetni*. A good find.
+- **Dropped figures.** The p. 88 crop shows the nine-group H15 run (46. 30. 15. 47. 15. 10. 16. 22. 28.) that v2 had
+  dropped. The p. 20 crop does not show the `42. 40. 23. 40. 43. 43.` line end its caption names (the lines visible are
+  `50. 29. 44. ... 39. 30 az ő nagyságán`), so the three restored K1 figures rest on the contributor's word for now.
+- **human_check.** The record says a person compared all twelve letters with the print. A `human_check` is a person's
+  comparison without AI help; that is not stated, and the transcription itself is an AI's. Kept with that caveat.
+- **Read share.** Recounted with `v10_relabel.measure` (cipher_markup ⟦⟧): 427 of 654 cipher words, 227 holes, **0.653**,
+  as the PR says. `_check_reading.py`: 5 of 132 sentences clean (0.038). Unbracketing forms the key gives as written
+  (*aszt*, *evel*, *elég jú*) is right under the rule that a word the key gives is read; *egyeteértene* and *uruunknak*
+  are counted as read but look like slips, not period spellings (not checked against a dictionary). Some cipher words
+  still do not read and are not marked: *kivonyák*, *lóalya*, *fiátak*, *U fejedelemaszony*, *jü[l]eulnek* in part.
+- **Gaps relabelled.** The second gap put all 227 holes under needs-physical-access (the manuscript letter-book). The 227
+  include the 158 open codes of the first gap, and many bracketed letters inside words (*k[a]to[n]ának*, *h[a]dastól*)
+  are not shown to be typesetter slips rather than wrong or missing key values in rebuilt keys. That gap is now
+  `workable`; the target stays in progress (0.653 is under both 0.95 and the 0.80 open-avenues tier).
+- **Hegedüs crop.** `reports/audit_crops_k1_slips/hegedus2020_p66_key.png` is a crop of a 2020 journal page (Hegedüs,
+  *Nyelvvilág* 23) whose licence is not recorded; the owner should decide whether it may stay in the repository.
+- **Outcome.** Unchanged: K1-K4 key recovered from ciphertext-only; C.Tel.21-22 after matching with Hegedüs's key;
+  C.Tel.15 from existing decipherment. Read in part, in progress, no write-up.
+
 ## Remaining gaps
 - **Nomenclator proper-name codes (`158 / 2760 = 5.72%` of tokens across `K1-K4` and `H15`)** - blocker: open-codes; proper-name nomenclator numbers (`K3 53-78/197`, `K4 147..499`, `K2 410..490`, `H15 >34`) and pruned single-use print slips remain marked `[?raw]` without contemporary key sheets.
-- **Unrecoverable 1-off Gergely (1926) typesetter slips (`227` total marked word holes including open codes in `654` cipher words; `read_share = 0.653`)** - blocker: needs-physical-access; verified printed verbatim in Gergely (1926) (`reports/audit_crops_k1_slips/`), requiring consultation of Teleki's original manuscript letter-book (`Pokoly-Nagy G2 506`, Cluj-Napoca / DECODE `R4828-R4833`, `Private Ciphertext`).
+- **Letters and words that do not read as printed (`227` marked word holes in `654` cipher words including the open codes above; `read_share = 0.653`)** - blocker: workable (round 32: not shown to be typesetter slips rather than wrong or missing values of the rebuilt keys; the manuscript letter-book would settle the printed ones); verified printed verbatim in Gergely (1926) (`reports/audit_crops_k1_slips/`), requiring consultation of Teleki's original manuscript letter-book (`Pokoly-Nagy G2 506`, Cluj-Napoca / DECODE `R4828-R4833`, `Private Ciphertext`).
 
 ## Escalation
 - [x] siblings: done. Checked all 13 letters in catalogue 2218 (`C.Tel.04-22`), pre-froze `protocol/key_k1_k4_v2.tsv` (`2026-12-08 12:31:10 GMT`) and `protocol/key_k1_k4_v3.tsv` (`2026-12-08 16:27:49 GMT`) via DigiCert RFC 3161, scanned all 472 remaining PDF pages of Gergely Vol. VIII (`pp. 97-end`: 0 unseen `K1-K4` letters), and checked DECODE `R4828-R4833` (`Pokoly-Nagy G2 506`, all 6 `Private Ciphertext`).

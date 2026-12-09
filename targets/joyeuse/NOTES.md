@@ -112,6 +112,15 @@ What would reopen it: the key, or a second Joyeuse letter in the same cipher (Jo
 BnF fr. 3623-3625 and 500 Colbert 33 passim; not searched), or Viète's own decipherment if it survives elsewhere in the
 volume (the volume is "despatches deciphered by Viète" — f. 539 is an original he apparently did not break).
 
+## Issue #1650 (9 Dec 2026, Jason Alan Merchant) - corrections proposed, pending
+
+Jason Alan Merchant (@jasonm-ai) made a second reading of the Gallica full-resolution image and reports that it
+agrees with `ct_f539.txt` on most lines, with five corrections, on L2, L4, L5, L6 and L7. Only one is in the issue text:
+L4 "3015" should be "30 Lr" (a number 30 and a sign, not a four-digit number). The other four are in a GitHub
+attachment that this session cannot fetch. Not yet checked against `img/c544_f539.jpg` and not applied to
+`ct_f539.txt`. If confirmed, the L4 correction removes the only four-digit number from the transcription. The verdict does
+not change: the attack ran on the letter layer, with numbers as wildcards.
+
 ## Files
 
 - `ct_f539.txt`: the transcription. `solve.py`, `control.py`: solver and control generator; `control_N.txt`,

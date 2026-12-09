@@ -10,4 +10,4 @@
 Nomenclator shared with R73 (Lasry's D3190): 966^ tanto, 266^ che, 366^ per, 388^ quello, 288^ questa, 188^ quanto.
 
 Unread nomenclator groups in R72: 766^, 866^, 030^, 448^ (the clear text gives them as words in context:
-766^ ≈ "come vien detto a V.S.", 866^ ≈ "presuppone"; not pinned).
+766^ = quando and 866^ = come, from the alignment with the clerk's decipherment: "onde <766^> bene [non] fusse vero il fatto <866^> vien detto a V.S." against "onde quando bene non fusse vero il fatto come vien detto a V.S."; the earlier gloss, 766^ ≈ "come vien detto a V.S.", 866^ ≈ "presuppone", was off by one place (corrected 9 Dec 2026 from issue #1650, Jason Alan Merchant)).
