@@ -12,7 +12,9 @@ Marks (from scripts/reading.py over the group-by-group alignment): plain = every
 at least twice; {probable} = a group of the word occurs only once; [restored] = letters the cipher skips, taken from the
 sheet; ‹unresolved› = a group whose value conflicts with the rest of the key (writer's slip or open alignment).
 Words read with our key alone: 44 sure of 93 (284 of 699 letters); 39 probable; 4 restored; 6 unresolved.
-The text itself is not in doubt: the contemporary sheet gives it.
+The text itself is not in doubt where the contemporary sheet gives it. Maintainer recount (round 28): 88 of 94 words read;
+the holes are the four words outside the sheet resting on single groups ({Superioris} and {Inferioris} of Lusatia,
+[Sclavonicae], {penitus}), P8a and the slip in ‹Superioris› of Silesia.
 
 ## Deviations of the cipher from the sheet (text the sheet does not give)
 - P1, v4.L01: the cipher has **ac** (code 43, also *ac Superioris*) where the sheet writes *et*: *Serenissimum ac Potentissimum*.
