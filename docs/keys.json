@@ -6602,6 +6602,23 @@
    "by": "Andrew Beling, with AI agents",
    "year": 1793,
    "note": "206 graded values (92 sure, 15 probable, 97 unsure, 2 conflict) rebuilt from George Taylor Jr.'s and Jefferson's interlinear decipherments of Pinckney's letters of 5, 10 and 27 Apr 1793 and the State Department's clear file copy of Jefferson's letter of 1 Jan 1793; key v1, built from the April letters only, frozen under a FreeTSA stamp and tested on the 1 Jan sentence (33 of 37 keyed groups, p <= 0.001). The Jefferson Papers editors could not reconstruct significant portions. targets/jefferson1793/key.tsv."
+  },
+  {
+   "id": "k-kerlerec1759",
+   "label": "Kerlérec code book, rebuilt from the Marine clerks' decipherments",
+   "kind": "rebuilt here",
+   "by": "Andrew Beling, with AI agents",
+   "year": 1759,
+   "note": "Two-part numerical nomenclator of Louisiana's governor, used 1755-1762: 421 codes from the clerks' interlinear decipherments of twelve Kerlérec despatches (nos. 72, 86, 87, 91, 103, 135, 145, 194, 226, 228, 236, 245), held-out 237 of 253 on no. 228 with no value from Pusch's table."
+  },
+  {
+   "id": "k-pusch2008",
+   "label": "Pusch's reconstruction of Kerlérec's code book",
+   "kind": "scholar's key",
+   "by": "Donald E. Pusch",
+   "year": 1759,
+   "found": 2008,
+   "note": "Louisiana History 49:4 (2008), Table 2: 547 of about 700 entries. Used for the 11 groups of nos. 206, 207 and 215 that no clerk's pair covers, and as the aligner's dictionary in the first round."
   }
  ],
  "links": [
@@ -10852,6 +10869,18 @@
    "target": "haga1623-1628",
    "how": "read unchanged",
    "note": "the 1620 key fits all eight units of 1623-1628 with no change; no sign outside it occurs"
+  },
+  {
+   "key": "k-kerlerec1759",
+   "target": "kerlerec1759",
+   "how": "rebuilt from",
+   "note": "1,057 of the 1,068 groups of nos. 206, 207 and 215 decode with values from the clerks' glosses"
+  },
+  {
+   "key": "k-pusch2008",
+   "target": "kerlerec1759",
+   "how": "partial",
+   "note": "11 groups (9 codes) still rest on Pusch's printed values alone"
   }
  ],
  "sources": [
@@ -12704,6 +12733,9 @@
   {
    "source": "s-cyphersolver",
    "key": "k-jefferson-code15"
+  },
+  {
+   "key": "k-kerlerec1759"
   }
  ],
  "unlinked": {

@@ -2476,6 +2476,11 @@ PAGES = [
          blurb='The cipher paragraphs of Montcalm&rsquo;s report to the war minister and his annexed sheet on the defence of Qu&eacute;bec (SHD GR A1 3457, pi&egrave;ces 179&ndash;180), left out of the New York Colonial Documents edition, transcribed from the Library and Archives Canada copy with the decipherment written between the lines at the time, and translated. An officer&rsquo;s verdict that the body of Louisbourg&rsquo;s fortress is worthless, bread cut to a quarter-pound and horse for beef, and a plan to meet a landing between the Montmorency falls and the Saint-Charles. The War Department code was indexed from the same pairs: 318 numbers, two with unsettled digits kept out. A follow-up on L&eacute;vis&rsquo;s letter of 10 November 1759 in the same code failed its registered held-out test (0.2997 against 0.55) and decoded a passage on Vaudreuil in part. Contributed by Andrew Beling, with AI agents.',
          quote='&ldquo;Qu&eacute;bec sera toujours, quoique l&rsquo;on y fasse, une mauvaise place&rdquo;',
          rights='Manuscript: Service historique de la D&eacute;fense; copy by Library and Archives Canada, via Canadiana H&eacute;ritage'),
+    dict(slug='kerlerec1759', label='Kerl&eacute;rec to the Marine 1759', year='July&ndash;September 1759', footer_date='December 2026', y=1759.6, place='New Orleans &rarr; Versailles', st='partial', stt='read in part',
+         title='Kerl&eacute;rec to the Minister of the Marine, July&ndash;September 1759',
+         blurb='Three coded despatches of the governor of French Louisiana (ANOM COL C13A 41, nos. 206, 207 and 215) that the ministry never deciphered. Andrew Beling, with AI agents, deciphered them with a key cut from the Marine clerks&rsquo; own decipherments of twelve other Kerl&eacute;rec despatches, completed for 11 groups from Donald Pusch&rsquo;s printed code book: 548 of 585 cipher words. The cabal around Rochemore, the Balize post down to two cannon, and the Choctaw turning to English traders.',
+         quote='&ldquo;l&rsquo;&eacute;tendart de la r&eacute;volte et de l&rsquo;ind&eacute;pendance&rdquo;',
+         rights='Manuscript: Archives nationales d&rsquo;outre-mer, COL C13A 41 (not reproduced); transcriptions, key and readings by Andrew Beling with AI agents; code book after D. E. Pusch, Louisiana History 49 (2008).'),
     dict(slug='tremais1759', label='Tr&eacute;mais to the minister 1759', year='1759', y=1759.85, place='Montr&eacute;al &rarr; Versailles', st='partial', stt='read in part',
          title='Tr&eacute;mais to the minister of the Marine, Montr&eacute;al, 6 November 1759',
          blurb='The commissaire sent to Canada to report on the Bigot administration writes to the minister in his own cipher, in the weeks after the fall of Quebec. The key was rebuilt from his letter of 22 September and the ministry&rsquo;s decipherment of it, where he had written both numbers of most units. About three quarters of the cipher words are deciphered as sure: Bigot was not alone to blame, the military ruled the posts, and governor and intendant were phantoms governed by P&eacute;an and Mercier. The microfilm images leave 92 words conjectural and 25 short runs open.',
@@ -4624,6 +4629,7 @@ IMAGES['hpbk1896'] = None
 IMAGES['zebid1898'] = None
 IMAGES['kobe1918'] = None
 IMAGES['haga1623-1628'] = None
+IMAGES['kerlerec1759'] = None
 IMAGES['ibarra1560'] = None
 IMAGES['chauni1567'] = None
 IMAGES['beylon1769'] = None
