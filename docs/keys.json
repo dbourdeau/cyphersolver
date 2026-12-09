@@ -6545,6 +6545,14 @@
    "by": "unknown (bound in Duke Karl's Courland file)",
    "year": 1786,
    "note": "Transcribed by Viktor Kvant with two AI readers (contributor_kvant/nyckel_kurland_1786.tsv); 39 entries are drawn as a dash with no value."
+  },
+  {
+   "id": "k-strasbourg1642",
+   "label": "Triad pair cipher of the Béziers letter to Strasbourg, 1642 (rebuilt by Brice Dudout)",
+   "kind": "rebuilt here",
+   "by": "Brice Dudout, with AI agents",
+   "year": 1642,
+   "note": "Eight triads a-b-o, e-f-s, c-p-r, i-t-x, l-m-z, h-n-w, d-g-q, k-u-y; each letter written as the other two letters of its triad; 39 Strasbourg, 25 Noyers. Rebuilt from the interlinear decipherment of the time. targets/strasbourg1642/key.tsv."
   }
  ],
  "links": [
@@ -10747,6 +10755,12 @@
    "target": "kurland1786",
    "how": "read unchanged",
    "note": "applied to both letters; letter 1 also read against Duke Karl's decipherment"
+  },
+  {
+   "key": "k-strasbourg1642",
+   "target": "strasbourg1642",
+   "how": "rebuilt from",
+   "note": "rebuilt from the decipherment of the time written above every cipher group of AA 1091; it gives the gloss back letter for letter; no other text in this key is known"
   }
  ],
  "sources": [
@@ -12583,6 +12597,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-kock1655"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-strasbourg1642"
   }
  ],
  "unlinked": {

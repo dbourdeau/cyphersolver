@@ -652,6 +652,11 @@ PAGES = [
          blurb='Five cipher pieces of the Emperor Ferdinand III to Field Marshal Hatzfeldt in 1641, among them the ciphered copy of a bond of the city of Aachen. Hermann St&uuml;tzel printed the key in 1963 and no text; Brice Dudout transcribed and read the pieces, 94.1% of 859 cipher words.',
          quote='20,000 reichsthalers, two months, 500 cuirassiers',
          rights='Letters: Hohenlohe-Zentralarchiv Neuenstein, Ni 10 Bd 242; key: H. St&uuml;tzel, W&uuml;rttembergisch Franken 47 (1963); reading by Brice Dudout, Europe chiffr&eacute;e'),
+    dict(slug='strasbourg1642', footer_date='December 2026', label='B&eacute;ziers to Strasbourg 1642', year='8 June 1642', y=1642.44, place='B&eacute;ziers &rarr; Strasbourg', st='solved', stt='existing decipherment',
+         title='A letter from B&eacute;ziers to Strasbourg, 8 June 1642 (AVES Strasbourg, AA 1091)',
+         blurb='A Strasbourg correspondent near the French court at the siege of Perpignan hid six phrases in a triad cipher: each letter is written as the other two letters of its group of three. The reader wrote the plain text above every group, and Brice Dudout&rsquo;s agents rebuilt the key from it, which gives the gloss back letter for letter. 18 of 18 cipher words read.',
+         quote='&ldquo;nous sommes a la veille d&rsquo;un grand changement&rdquo;',
+         rights='Archives de la Ville et de l&rsquo;Eurom&eacute;tropole de Strasbourg, AA 1091; reproductions sent for study (not reproduced here)'),
     dict(slug='genes1643', label='Eraso to Philip IV 1643', year='1643', y=1643.05, place='Genoa &rarr; Madrid', st='solved', stt='key from the ciphertext',
          title='Juan de Eraso to Philip IV, Genoa, 18 January 1643',
          blurb='A short cipher letter of Spain&rsquo;s ambassador at Genoa (AGS Estado leg. 3598 no. 44) whose plain original is not online. Brice Dudout learned the 1643 table on other letters of the bundle and tested it on a held-out pair (0.881 of characters, 0.834 of words; a first test fell below the criterion and is reported), then read 135 of 137 words. The Grand Duke of Tuscany answers the request for troops by referring it to his resident in Madrid, which Eraso calls a way of gaining time. Contributed by Brice Dudout.',
@@ -4615,6 +4620,7 @@ IMAGES['danzay1557'] = ('danzay1557_lead.jpg', 'F. 35r: the cipher begins after 
 IMAGES['qusuny1700'] = ('qusuny1700_lead.jpg', 'F. 1a, top left: the first lines of the numeral column, beginning with the pair &#1637;. &#1636;.. (&#1606;&#1578;) and &#1589;&#1610;&#1601;&#1578; (recipe)', 'Wellcome Collection, MS Arabic 449 f. 1a (b20297191, image 0002), via the Wellcome IIIF service')
 IMAGES['jones1802'] = ('jones1802_lead.jpg', 'Entick&rsquo;s dictionary, p. 221, lines 4&ndash;10: line 5 is <i>Letter</i>, so the group 221,5 means &ldquo;letter&rdquo;', 'John Entick, New Spelling Dictionary (London, 1795), p. 221, via the Internet Archive')
 IMAGES['charles1677'] = None
+IMAGES['strasbourg1642'] = None  # AVES reproductions sent for study only; no licence to publish
 IMAGES['gameiro1824'] = None  # AHI scans not reachable from the review session; crop owed
 IMAGES['bowdoin1806'] = ('bowdoin1806_cipher.jpg', 'Image 0750 of the letter: the groups for Lord Yarmouth, his Lordship and Lord Lauderdale', 'Library of Congress, Thomas Jefferson Papers, series 1, mtj1.036_0745_0752, image 0750, via tile.loc.gov')
 IMAGES['borch1777'] = ('borch1777_lead.jpg', 'Fol. 93v, the cipher lines of the letter of 8 June 1777, after &ldquo;do Cyfry uciekam si&#281;. Kr&oacute;l mi powiedzia&#322;:&rdquo; (842, 683, 18, 184, 360 = si le roi d&rsquo;Espagne)', 'Lviv, Vasyl Stefanyk National Scientific Library of Ukraine, fond 13, rkps 96 p. 161 (fol. 93v), via the Ossolineum digital library')
