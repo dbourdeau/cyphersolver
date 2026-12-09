@@ -165,7 +165,7 @@
     {
       "date": "2026-12-09",
       "kind": "verification",
-      "what": "Maintainer replay (round 28): key.tsv applied to the transcription reproduces the contributor's mechanical decryption on all 94 lines (1,716 groups, none without a value). docs/_replay.py found two letters his reading changed without a mark (regiements written Regiments; abgnpresset read abgepresset); the first restored as written, the second marked. Recount by our rule (probable words, supplied and corrected letters are holes): 5786 0.958 of 252 cipher words, 5787 0.968 of 90. Lines 367R L01-L04 and 369R L01-L04 checked against the IIIF images: all groups agree.",
+      "what": "Maintainer replay (round 28): key.tsv applied to the transcription reproduces the contributor's mechanical decryption on all 94 lines (1,716 groups, none without a value). docs/_replay.py found two letters his reading changed without a mark (regiements written Regiments; abgnpresset read abgepresset); the first restored as written, the second marked. Recount by our rule (probable words, supplied and corrected letters are holes): 5786 0.958, 252 of 263 cipher words read, 5787 0.968, 90 of 93. Lines 367R L01-L04 and 369R L01-L04 checked against the IIIF images: all groups agree.",
       "technique": [
         "key matching",
         "manual reconstruction"
@@ -304,6 +304,6 @@
     ],
     "key_file": "key.tsv",
     "notes": "Issue #1566 by Viktor Kvant (Precatio). The held-out test (key built on 5786, scored on 5787) was not frozen in this repository before it was measured, so the order rests on the contributor's record (README Conventions, 27 Nov 2026); the reading does not depend on it.",
-    "fraction_read_source": "reading_5786.txt and reading_5787.txt, cipher words outside ⟨⟩ (research/reading_audit/v10_relabel.py: 252 words at 0.958, 90 words at 0.968); every [?word] and every supplied or corrected letter a hole"
+    "fraction_read_source": "reading_5786.txt and reading_5787.txt, cipher words outside ⟨⟩ (research/reading_audit/v10_relabel.py: 252 of 263 cipher words read, 0.958; 90 of 93, 0.968); every [?word] and every supplied or corrected letter a hole"
   }
 }

@@ -27,10 +27,10 @@ three-digit groups with the decipherment written under every line in another han
   has it; line 11 begins with 319 (blotted, his reader B saw 399).
 - `decryption.txt` is the table applied to the transcription, unedited: it gives the gloss word for word up to spelling
   (raka/råka, fran/från, namde/nämde, glommer/glömmer, van/vänn, koreset/korset, henn*e/henne).
-- 46 cipher words, all given by the gloss. `docs/_replay.py`: the key reproduces the reading with 909 declared as va or
+- 48 cipher words, all given by the gloss. `docs/_replay.py`: the key reproduces the reading with 909 declared as va or
   wa (*Wanoch*) and two marked letters, *ko[r]set* (the writer's 818, re, where the gloss has r) and *de[t]* (827, see
   Transcription doubts); `reading.txt` spells *til*
-  and *vän* as the cipher does (the gloss has *till*, *vänn*). Read share 0.958 of 46 words by
+  and *vän* as the cipher does (the gloss has *till*, *vänn*). Read share 0.958, 46 of 48 words by
   `research/reading_audit/v10_relabel.py` (the marks "a. C." and "a. D. u" declared as clear markup and not counted), the
   two marked letters counted as holes although the gloss gives both words.
 - Statistical test (`docs/_validate.py`, sv-modern): underdetermined (162 tokens, 2.7 per type); a syllabary this short

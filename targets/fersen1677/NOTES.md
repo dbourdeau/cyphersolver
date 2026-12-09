@@ -38,8 +38,8 @@ deposit also covers three cipher systems of Göran Sperling (Malmö 1677-1679, c
   blocked): reading -2.328 per letter, random keys -6.000 (z 14.9), shuffled refit -4.054 (max -4.016): pass.
 - **Image spot check**: lines 367R L01-L04 and 369R L01-L04 (first four cipher lines of each letter) against the IIIF
   images at full size: every group agrees (98.66.15.74.42.7.32 / 59.23.88.50.41.65.17.44.22.64.76.8.19.48.80.31 / ...).
-- **Recount by the read bar** (probable words, supplied and corrected letters are holes): 5786, 252 cipher words,
-  read share 0.958; 5787, 90 cipher words, 0.968 (`research/reading_audit/v10_relabel.py`). His own counts were 257
+- **Recount by the read bar** (probable words, supplied and corrected letters are holes): 5786, 263 cipher words,
+  252 read, read share 0.958; 5787, 93 cipher words, 90 read, 0.968 (`research/reading_audit/v10_relabel.py`). His own counts were 257
   sure + 7 probable of 264 and 92 + 1 of 93, with the supplied letters counted as read. Both letters stay above 95%.
 - **Held-out claim.** He built the key by annealing on 5786 alone and scored the frozen key on 5787 (z = +17.21 raw,
   +30.33 after regularising the grid). Nothing was frozen in this repository before the measurement, so the order
