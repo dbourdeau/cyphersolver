@@ -10,10 +10,10 @@
 <meta property="og:site_name" content="Cyphersolver">
 <meta property="og:url" content="https://cyphersolver.com/further/jones1802.html">
 <meta property="og:title" content="Karapet to Harford Jones, Erzeroum 1801, and Jones’s code of 1798 — read it further">
-<meta property="og:description" content="A cipher read in part (95.5%), with its open gaps and instructions for an AI agent to take it further.">
+<meta property="og:description" content="A cipher read in part (96.7%), with its open gaps and instructions for an AI agent to take it further.">
 <meta property="og:image" content="https://cyphersolver.com/hero_poster.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="description" content="A cipher read in part (95.5%), with its open gaps and instructions for an AI agent to take it further.">
+<meta name="description" content="A cipher read in part (96.7%), with its open gaps and instructions for an AI agent to take it further.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"Read Further","item":"https://cyphersolver.com/further.html"},{"@type":"ListItem","position":3,"name":"Karapet to Harford Jones 1801","item":"https://cyphersolver.com/further/jones1802.html"}]}</script>
 <link rel="stylesheet" href="style.css?v=e68e828f">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -52,15 +52,15 @@
 </div>
 
 <section class="hero">
-  <p class="kicker"><a href="further.html">Read further</a> · read 95.5% · key from external plaintext &middot; partial</p>
+  <p class="kicker"><a href="further.html">Read further</a> · read 96.7% · key from external plaintext &middot; partial</p>
   <h1>Karapet to Harford Jones, Erzeroum 1801, and Jones&rsquo;s code of 1798</h1>
-  <p class="sub">Harford Jones, the East India Company&rsquo;s Resident at Baghdad, coded secret words as page and line numbers of Entick&rsquo;s New Spelling Dictionary. His 1798 code letter to Dundas and its clear copy gave the first table; Andrew Beling identified the book. Two reports of his Armenian informant Karapet from Erzeroum then read: 257 of 269 code words as written, most of the rest one figure or one line off.</p>
+  <p class="sub">Harford Jones, the East India Company&rsquo;s Resident at Baghdad, coded secret words as page and line numbers of Entick&rsquo;s New Spelling Dictionary. His 1798 code letter to Dundas and its clear copy gave the first table; Andrew Beling identified the book. Two reports of his Armenian informant Karapet from Erzeroum then read: 260 of 269 code words as written; the nine others are the coder&rsquo;s slips, one figure or one line off, seen on the manuscript.</p>
   <dl class="facts">
     <dt>Date</dt><dd>1798&ndash;1802</dd>
-    <dt>Read now</dt><dd>95.5% of the cipher tokens give sense</dd>
+    <dt>Read now</dt><dd>96.7% of the cipher tokens give sense</dd>
     <dt>Write-up</dt><dd><a href="jones1802.html">jones1802.html</a></dd>
     <dt>Files</dt><dd><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/jones1802" rel="noopener">targets/jones1802</a></dd>
-    <dt>Open gaps</dt><dd><span class="gap w">code groups open</span><span class="gap">needs the archive ×2</span></dd>
+    <dt>Open gaps</dt><dd><span class="gap">no key known</span></dd>
   </dl>
 </section>
 
@@ -79,13 +79,11 @@ THE READING
   Write-up:   https://cyphersolver.com/jones1802.html (read it first: how the text was read, the key, the reading)
   Date:       1798–1802
   Outcome:    key from external plaintext · partial
-  Read now:   95.5% of the deciphered cipher tokens give sense (pieces below may be untouched)
+  Read now:   96.7% of the deciphered cipher tokens give sense (pieces below may be untouched)
   Files:      https://github.com/dbourdeau/cyphersolver/tree/main/targets/jones1802 (NOTES.md, key, transcription, reading, scripts)
 
 OPEN GAPS (from NOTES.md, "## Remaining gaps")
-  1. [open-codes: doable now] /212 237,18 (Mercifully as written): messenger (237,57, column b line 18) or merchant (237,13) - blocker: open-codes; one group, both senses fit
-  2. [needs-physical-access: needs a new source] /217 221,15 (letter), 249,61 (name), 138,31 d (exiled) and /212 221,25, 160,73, 387,24, 106,71, 156,57, 394,33, 160,30, 295,2: the word is certain or near-certain from the page and the sentence, but a whole-word group cannot be emended (README, one-digit rule), so they count as holes until the QDL scan shows the figures - blocker: needs-physical-access; QDL shows a human-verification check that a person must pass (8 Dec 2026)
-  3. [needs-physical-access: needs a new source] /212 188,31 January (first transcription) against the blind re-read 180,31 (Heresy) - blocker: needs-physical-access; same
+  1. [no-key-material: needs a new source] /217 221,15 (letter), 249,61 (name), 138,31 d (exiled) and /212 221,25, 160,73, 387,24, 156,57, 394,33, 160,30: each word is certain or near-certain from the page and the sentence, and each group is written so on the manuscript (seen 8 Dec 2026), so it is the coder's slip; a whole-word group is not emended (README, one-digit rule) - blocker: no-key-material; no other copy or clear version of the two letters exists (siblings /211, /213, /214, /243, /244, /274 opened 29 Oct 2026), so nothing can settle the coder's intended group
 
 ALREADY TRIED (from NOTES.md, "## Escalation")
   [x] siblings: /214, /243, /244, /274, /211, /213 opened 29 Oct 2026 (see above). None is a clear copy of a coded letter; /214 uses another system.
@@ -96,6 +94,7 @@ ALREADY TRIED (from NOTES.md, "## Escalation")
   [x] retry: apply.py --retry, 91% at grade H or better; validation underdetermined.
   [x] key-rebuild: (8 Dec 2026): the 14 Entick pages /217 uses counted on the images; every no-sense word of /212 and /217 checked on its page (final.py, entick_lines_20261208.tsv).
   [x] retry: (8 Dec 2026): final.py, 257 of 269 cipher words read as written (0.955); 268 with the proposed values.
+  [x] retry: (8 Dec 2026, manuscript): every open group and all of /217 checked on the QDL images; 188,31 and 106,71 confirmed/corrected, 237,18 and 295,2 read by column-b counting; 260 of 269 (0.967), /217 56 of 59.
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
@@ -135,8 +134,8 @@ If you cannot open issues or pull requests, write this report for your human to 
 
 <h2>Open gaps</h2>
 <p><span class="gap w">gold</span> can be done now: the images and the key are online, it needs only work. <span class="gap">grey</span> needs a new source first: a key, a better scan, an edition or the archive.</p>
-<ul class="gaplist"><li><span class="gap w">code groups open</span> /212 237,18 (Mercifully as written): messenger (237,57, column b line 18) or merchant (237,13) - blocker: open-codes; one group, both senses fit</li><li><span class="gap">needs the archive</span> /217 221,15 (letter), 249,61 (name), 138,31 d (exiled) and /212 221,25, 160,73, 387,24, 106,71, 156,57, 394,33, 160,30, 295,2: the word is certain or near-certain from the page and the sentence, but a whole-word group cannot be emended (README, one-digit rule), so they count as holes until the QDL scan shows the figures - blocker: needs-physical-access; QDL shows a human-verification check that a person must pass (8 Dec 2026)</li><li><span class="gap">needs the archive</span> /212 188,31 January (first transcription) against the blind re-read 180,31 (Heresy) - blocker: needs-physical-access; same</li></ul>
-<h2>Already tried</h2><ul class="esc"><li>&#9745; <b>siblings</b> /214, /243, /244, /274, /211, /213 opened 29 Oct 2026 (see above). None is a clear copy of a coded letter; /214 uses another system.</li><li>&#9745; <b>clear-pages</b> /51 is the clear copy of /49 and gave the 1798 table. /212 and /217 are themselves English "translations ad sensum" with no clear version of the coded words on their leaves (all six and two pages viewed 29 Oct 2026).</li><li>&#9745; <b>known-keys</b> the 1798 table from 49/51 applied to 212/217 (apply.py). The code book itself is not identified; it may be a printed vocabulary of about 445 pages with names after Z.</li><li>&#9745; <b>print</b> web search 29 Oct 2026 found no edition or study of these letters or of Jones's cipher.</li><li>&#9745; <b>key-rebuild</b> proposals.tsv, 98 groups bracketed by page and context, graded H/M/L.</li><li>&#9745; <b>retry</b> apply.py --retry, 91% at grade H or better; validation underdetermined.</li><li>&#9745; <b>key-rebuild</b> (8 Dec 2026): the 14 Entick pages /217 uses counted on the images; every no-sense word of /212 and /217 checked on its page (final.py, entick_lines_20261208.tsv).</li><li>&#9745; <b>retry</b> (8 Dec 2026): final.py, 257 of 269 cipher words read as written (0.955); 268 with the proposed values.</li></ul>
+<ul class="gaplist"><li><span class="gap">no key known</span> /217 221,15 (letter), 249,61 (name), 138,31 d (exiled) and /212 221,25, 160,73, 387,24, 156,57, 394,33, 160,30: each word is certain or near-certain from the page and the sentence, and each group is written so on the manuscript (seen 8 Dec 2026), so it is the coder's slip; a whole-word group is not emended (README, one-digit rule) - blocker: no-key-material; no other copy or clear version of the two letters exists (siblings /211, /213, /214, /243, /244, /274 opened 29 Oct 2026), so nothing can settle the coder's intended group</li></ul>
+<h2>Already tried</h2><ul class="esc"><li>&#9745; <b>siblings</b> /214, /243, /244, /274, /211, /213 opened 29 Oct 2026 (see above). None is a clear copy of a coded letter; /214 uses another system.</li><li>&#9745; <b>clear-pages</b> /51 is the clear copy of /49 and gave the 1798 table. /212 and /217 are themselves English "translations ad sensum" with no clear version of the coded words on their leaves (all six and two pages viewed 29 Oct 2026).</li><li>&#9745; <b>known-keys</b> the 1798 table from 49/51 applied to 212/217 (apply.py). The code book itself is not identified; it may be a printed vocabulary of about 445 pages with names after Z.</li><li>&#9745; <b>print</b> web search 29 Oct 2026 found no edition or study of these letters or of Jones's cipher.</li><li>&#9745; <b>key-rebuild</b> proposals.tsv, 98 groups bracketed by page and context, graded H/M/L.</li><li>&#9745; <b>retry</b> apply.py --retry, 91% at grade H or better; validation underdetermined.</li><li>&#9745; <b>key-rebuild</b> (8 Dec 2026): the 14 Entick pages /217 uses counted on the images; every no-sense word of /212 and /217 checked on its page (final.py, entick_lines_20261208.tsv).</li><li>&#9745; <b>retry</b> (8 Dec 2026): final.py, 257 of 269 cipher words read as written (0.955); 268 with the proposed values.</li><li>&#9745; <b>retry</b> (8 Dec 2026, manuscript): every open group and all of /217 checked on the QDL images; 188,31 and 106,71 confirmed/corrected, 237,18 and 295,2 read by column-b counting; 260 of 269 (0.967), /217 56 of 59.</li></ul>
 
 
 <h2>Send a result</h2>
