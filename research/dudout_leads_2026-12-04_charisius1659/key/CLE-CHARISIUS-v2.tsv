@@ -1,0 +1,70 @@
+# CLE CHARISIUS v2 — Brice Dudout with Claude, 02/12/2026. EXISTING-BASED : tirée UNIQUEMENT des gloses d'époque (déchiffrements
+# interlinéaires de la chancellerie) des pages de construction de Rigsarkivet TKUA Nederlandene 261383 : v200g, v223d, v224d,
+# v238d, v240d, v242g (haag-1660/cle/CLE-CHARISIUS-v1.tsv) + v246d, v251g, v251d (cle/GLOSES-EXTENSION-v2.tsv). Rien de R1 (v247g, v250d).
+# MODÈLE : alphabet de 24 lettres (i=j, u=v) a b c d e f g h i k l m n o p q r s t v w x y z, trois séries décalées :
+#   A : a=5 … z=28 ; B : a=4 … z=27 ; C : a=3 … z=26, mais le a de C s'écrit 34.
+#   Un indicateur (sans valeur de lettre) fixe la série ; la série reste active jusqu'au prochain indicateur (mots suivants inclus).
+#   34 = a et passage en série C (v251d « Skane » 37.21.13.34.15.7).
+# Format : serie<TAB>nom<TAB>valeur_de_a ; indic<TAB>nombre<TAB>serie ; code<TAB>nombre<TAB>gloses séparées par |
+serie	A	5
+serie	B	4
+serie	C	3
+indic	1	A
+indic	2	A
+indic	3	A
+indic	35	B
+indic	36	B
+indic	37	B
+indic	38	B
+indic	30	C
+indic	31	C
+indic	32	C
+indic	33	C
+indic	39	C
+special	34	a	C
+code	91	accorde
+code	92	accorderet
+code	102	af|aff
+code	126	armee
+code	136	assistence
+code	137	assistere
+code	138	at
+code	339	commissarier
+code	343	communicere
+code	366	contribuere
+code	381	korrespondence
+code	403	danske
+code	429	de
+code	431	det|at
+code	432	denne|dens
+code	492	engelland
+code	494	engelske
+code	497	engeland
+code	567	frankrig
+code	569	franske
+code	574	fyen
+code	747	holland
+code	774	haag|haagske
+code	775	land
+code	776	hans
+code	777	sammen
+code	798	der|de
+code	799	sverrig
+code	803	herr|herre
+code	812	jeg
+code	872	jeg
+code	888	ingen
+code	902	interesseret
+code	907	keiser|keiserlige
+code	947	kiobenhaffn
+code	977	kongen|konge
+code	1126	majestet|majestetis
+code	1151	min
+code	1155	ministre
+code	1156	ministros|ministres
+code	1236	om
+code	1354	proviant
+code	1454	regiering
+code	1474	resident
+code	1583	sverrig|sverig
+code	1827	forsikre

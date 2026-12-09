@@ -1,0 +1,146 @@
+[
+  {
+    "year": 1921,
+    "date": "26 March 1921",
+    "title": "Sevastopol cipher-office radiogram no. 53 (unglossed tail)",
+    "correspondents": "Soviet network stations ASA and TPS, copied by Polish Radiotelegraph Platoon No. 7",
+    "place": "Soviet Caucasus–Caspian radio network, endpoints recorded by callsign",
+    "language": "Russian",
+    "region": "Central Europe",
+    "period": "1901-1950",
+    "shelfmark": "Central Military Archive (CAW), Division II NDWP, I.301.8.658, part 3, L.dz. 3839",
+    "source": "Polish Military Historical Bureau, Central Military Archive",
+    "folio_note": "PDF pp. 63–69, folios 341–347, Polish reception file L.dz. 3839, 26 March at 02:10. Upper Polish caption gives ASA to TPS and the in-text address is TPS à ASA. Marked copies 520 through 520f. Scan p. 69 is marked 520e and precedes the conclusion on p. 68 (520f) in message order.",
+    "cls": "C",
+    "importance": 3,
+    "solvability": 3,
+    "difficulty": 4,
+    "access": "image",
+    "needs_archive_scan": "no",
+    "seen": "scan",
+    "status": "Open as far as checked. The original scan preserves the numerical body.",
+    "why": "Long groups of three digits with no continuous interlinear reading. The received opening is marked missing. The first visible run is `463 684 129 267 729 326 425 265 127 729 625 216 572 216 392`. On p. 69 see `935 574 684 127 345 463 265 359 694 689 127 345 265 359 684 689`. The interspersed clear service words and closing on p. 68 are visible alongside the cipher.",
+    "verify": "Check the message identifiers and cipher groups against any additional named archival translations, alternate witnesses and surviving cipher tables.",
+    "links": [
+      {
+        "label": "WBH original scan, part 3 PDF p. 63",
+        "href": "https://web.archive.org/web/20200703141616id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_658_3.pdf#page=63"
+      },
+      {
+        "label": "WBH original scan, part 3 PDF p. 69",
+        "href": "https://web.archive.org/web/20200703141616id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_658_3.pdf#page=69"
+      },
+      {
+        "label": "WBH original scan, part 3 PDF p. 68",
+        "href": "https://web.archive.org/web/20200703141616id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_658_3.pdf#page=68"
+      },
+      {
+        "label": "Grajek, Documents of Polish-Soviet War Codebreaking, §4.4",
+        "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=3"
+      },
+      {
+        "label": "UNESCO selected Polish radio-intelligence readings",
+        "href": "https://media.unesco.org/sites/default/files/webform/mow001/2016-106polishradiointelligence.pdf#page=4"
+      },
+      {
+        "label": "Documents of Soviet Foreign Policy, vol. IV, document index",
+        "href": "https://docs.historyrussia.org/ru/nodes/278589-dokumenty"
+      }
+    ],
+    "score_note": "The dated original intercept and long visible numerical sequences provide exact anchors for comparison with archives and keys.",
+    "vetting": {
+      "date": "2026-12-08",
+      "by": "dbourdeau with Codex",
+      "verdict": "open",
+      "seen": {
+        "kind": "scan",
+        "where": "https://web.archive.org/web/20200703141616id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_658_3.pdf#page=63",
+        "extent": "PDF pp. 63–69, folios 341–347, Polish reception file L.dz. 3839, 26 March at 02:10. Upper Polish caption gives ASA to TPS and the in-text address is TPS à ASA. Marked copies 520 through 520f. Scan p. 69 is marked 520e and precedes the conclusion on p. 68 (520f) in message order.",
+        "cipher": "Long groups of three digits with no continuous interlinear reading. The received opening is marked missing. The first visible run is `463 684 129 267 729 326 425 265 127 729 625 216 572 216 392`. On p. 69 see `935 574 684 127 345 463 265 359 694 689 127 345 265 359 684 689`. The interspersed clear service words and closing on p. 68 are visible alongside the cipher."
+      },
+      "prior_art": {
+        "edition": "Checked the Soviet diplomatic documents index and the indexed Caspian Fleet proceedings and related extracts. No exact March 26 traffic by the two station identifiers or the Polish reception file was located.",
+        "literature": "Grajek §4.4 describes the broader archive unit. Searched the exact message numbers, endpoints and digit runs in historical references and compared period workings in both parts.",
+        "decode": "No exact match in targeted public indexed DECODE searches.",
+        "tomokiyo": "No exact match in targeted indexed Cryptiana searches.",
+        "lasry": "No exact reading in targeted indexed Lasry material."
+      },
+      "key_check": "The screen of the .658/2 and .658/3 workings did not establish a matching key. This wire has a compact, strongly repetitive set of three-digit values and lacks the BURA heading visible on many neighboring examples; its system remains unassigned.",
+      "duplicates": "The shared 520 series, folio sequence and matching pattern group pp. 63–69 as one witness. The p. 70 copy is stamped 508, dated 24 March, and starts a different ciphertext. No exact match by reception ID or numeric anchors in the catalogue.",
+      "searches": [
+        {
+          "query": "ASA–TPS three-digit radiogram copied by Polish radio platoon 7 on 26 March 1921; CAW I.301.8.658/3, dated relay and visible digit groups",
+          "result": "No exact existing catalogue item or full prior reading identified. Both parts were visually screened."
+        }
+      ]
+    }
+  },
+  {
+    "year": 1921,
+    "date": "21 February 1921",
+    "title": "Sevastopol cipher-office radiogram no. 53 (unglossed tail)",
+    "correspondents": "AS? to RAR, addressed in clear routing to the Black Sea Fleet cipher office in Sevastopol; Polish Lwów intercept",
+    "place": "Sevastopol, via Polish Lwów radio station",
+    "language": "Russian",
+    "region": "Central Europe",
+    "period": "1901-1950",
+    "shelfmark": "Central Military Archive (CAW), Division II NDWP, I.301.8.658, part 2, no. 53 / relay 2586",
+    "source": "Polish Military Historical Bureau, Central Military Archive",
+    "folio_note": "PDF p. 100, contemporary folio 238. Network header `rar de as? nr 53 79 gr 1500`, dated 21/2/21 at the end with no. 4325. Polish station Lwów intercepted at 03:15 on the 22nd under no. 291, with Sixth Army relay 2586 at 17:15.",
+    "cls": "C",
+    "importance": 3,
+    "solvability": 3,
+    "difficulty": 4,
+    "access": "image",
+    "needs_archive_scan": "no",
+    "seen": "scan",
+    "status": "Open as far as checked. The later lines remain untranslated in the reviewed witnesses.",
+    "why": "The opening sixteen six-digit groups bear substantial red Russian interlinear reading. The scope here is the continuous unglossed continuation starting on the next line `240421 172436 142531 089694 080407 171808 180901 370892 192910 222423 051417`, followed by three more visible lines mixing five- and six-digit groups. The large red office strokes pass through the later groups, but those lines lack interlinear words.",
+    "verify": "Check the message identifiers and cipher groups against any additional named archival translations, alternate witnesses and surviving cipher tables.",
+    "links": [
+      {
+        "label": "WBH original scan, part 2 PDF p. 100",
+        "href": "https://web.archive.org/web/20200703143237id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_658_2.pdf#page=100"
+      },
+      {
+        "label": "Grajek, Documents of Polish-Soviet War Codebreaking, §4.4",
+        "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=3"
+      },
+      {
+        "label": "UNESCO selected Polish radio-intelligence readings",
+        "href": "https://media.unesco.org/sites/default/files/webform/mow001/2016-106polishradiointelligence.pdf#page=4"
+      },
+      {
+        "label": "Russian Military Emigration, vol. III, Black Sea Fleet February 1921 naval documents",
+        "href": "https://www.docs.historyrussia.org/ru/nodes/281379-russkaya-voennaya-emigratsiya-20-40-h-godov-xx-veka-v-10-t-t-3-vozvraschenie-1921-1924-gg"
+      }
+    ],
+    "score_note": "The dated original intercept and long visible numerical sequences provide exact anchors for comparison with archives and keys.",
+    "vetting": {
+      "date": "2026-12-08",
+      "by": "dbourdeau with Codex",
+      "verdict": "open",
+      "seen": {
+        "kind": "scan",
+        "where": "https://web.archive.org/web/20200703143237id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_658_2.pdf#page=100",
+        "extent": "PDF p. 100, contemporary folio 238. Network header `rar de as? nr 53 79 gr 1500`, dated 21/2/21 at the end with no. 4325. Polish station Lwów intercepted at 03:15 on the 22nd under no. 291, with Sixth Army relay 2586 at 17:15.",
+        "cipher": "The opening sixteen six-digit groups bear substantial red Russian interlinear reading. The scope here is the continuous unglossed continuation starting on the next line `240421 172436 142531 089694 080407 171808 180901 370892 192910 222423 051417`, followed by three more visible lines mixing five- and six-digit groups. The large red office strokes pass through the later groups, but those lines lack interlinear words."
+      },
+      "prior_art": {
+        "edition": "Compared the published February 1921 Black Sea fleet telegram index in Russian Military Emigration, vol. III. Its same-date entries on the Reshid-Pasha use identifiable different endpoints or serials. No exact contemporary continuation or edition located.",
+        "literature": "Grajek §4.4 describes the broader archive unit. Searched the exact message numbers, endpoints and digit runs in historical references and compared period workings in both parts.",
+        "decode": "No exact match in targeted public indexed DECODE searches.",
+        "tomokiyo": "No exact match in targeted indexed Cryptiana searches.",
+        "lasry": "No exact reading in targeted indexed Lasry material."
+      },
+      "key_check": "The archive supplies a crib across the opening only. No exact Sevastopol key table was located. The neighboring Caspian BURA examples use standalone three-digit groups, and no association or usable mapping for this six-digit/five-digit run was established.",
+      "duplicates": "No full duplicate by no. 53, relay 2586, Lwów no. 291, or the visible sequence was located in either reviewed .658 part or in exact catalogue checks. The 21 February published Black Sea Fleet shipment traffic is near in date but has different sender-recipient data and indices.",
+      "searches": [
+        {
+          "query": "Untranslated continuation of Black Sea Fleet cipher radiogram no. 53 to Sevastopol; CAW I.301.8.658/2, dated relay and visible digit groups",
+          "result": "No exact existing catalogue item or full prior reading identified. Both parts were visually screened."
+        }
+      ]
+    }
+  }
+]

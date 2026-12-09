@@ -2,7 +2,7 @@
 
 Status: read in part, five letters. By the README rule (sure words only; the contributor's sure + probable in brackets):
 R9607 (14 May 1522) 72.1 % (79.9 % after the frozen re-check); R9610 (2 June) 60.8 % (82.2 % after the second pass);
-R9614 (18 June, a second copy of R9613) 62.4 % (77.3 %); R9640 (22 Oct) 58.4 % (71.5 %); R9647 (7 Nov) 60.9 % (75.6 %).
+R9614 (18 June, a second copy of R9613) 62.9 % (84.4 %, after the sign plates of 25 Nov 2026, `PROPOSAL-2511.md`; was 62.4 % (77.3 %)); R9640 (22 Oct) 58.4 % (73.1 %, after the independent second reading of ff. 139r-139v by Fable, 3 Dec 2026; was 71.5 %); R9647 (7 Nov) 60.9 % (75.6 %).
 Key unchanged throughout: the lot-3 measure of four proposed code values FAILED, so none is added. The figures in
 the sections below are the contributor's, unless marked; the integrator's recount is in `../NOTES.md`.
 
@@ -84,8 +84,8 @@ word it cannot spell is marked by hand). Markup as R9610. Counts (`scripts/count
 
 | letter | date | words | S | P | P† | I | strict | status |
 |---|---|---|---|---|---|---|---|---|
-| R9614 | 18 June 1522 | 1,258 | 785 | 187 | 131 | 155 | 77.3 % | read in part (copy of R9613) |
-| R9640 | 22 Oct 1522 | 1,203 | 702 | 158 | 104 | 239 | 71.5 % | read in part |
+| R9614 | 18 June 1522 | 1,254 | 789 | 269 | 45 | 151 | 84.4 % | read in part (copy of R9613; sign plates 25 Nov 2026) |
+| R9640 | 22 Oct 1522 | 1,203 | 702 | 177 | 85 | 239 | 73.1 % | read in part (ff. 139r-139v: second reading by Fable, 3 Dec 2026) |
 | R9647 | 7 Nov 1522 | 1,072 | 653 | 157 | 119 | 143 | 75.6 % | read in part |
 
 - **R9614 is a duplicate.** Its clear postscript says it is a copy ("treslado") sent via Genoa to Geronimo Adorno of a
@@ -98,7 +98,12 @@ word it cannot spell is marked by hand). Markup as R9610. Counts (`scripts/count
 - **R9647** (clear date *a vij de noviembre*, DECODE 6 Nov): the Signoria's answer to Sánchez and the English ambassador
   (no obligation left to France, complaints of the detention of its goods), its letter to its nuncio for a universal peace.
 - Most † words come from one label slip of the new transcriptions: the y-sign (g-shape) was often written `9`.
+  For R9614 this is now settled by the sign plate of 25 Nov 2026 (`PROPOSAL-2511.md`): the small g-like sign (label `gp`, y)
+  and the l with a round head on a straight stem (label `9`) were told apart at 78 places; R9647 and R9640 ff. 140r-141r are not yet relabelled.
+  Words that rest only on places the AI agent looked at alone (69 of the 78) are probable, not sure (rule #917).
+  A second plate (2511b) settled the closed figure-eight sign written `oo`: it is the bold `OO` (g) at 22 places (*tregua*, *engaño*
+  at 208v.27 instead of *danyo*, ...); the open `oo` (d) is kept at 208r.07. Again, words on agent-only places (12 of 22) are probable.
 
 ## Not done
 R9603, R9604, R9608, R9609, R9611, R9612, R9618, R9620, R9623, R9628, R9630 are triaged, not read;
-so are the ten lot-1 records other than R9607. No new key value is applied. A second pass on the image for the † words of R9614, R9640, R9647 is not done.
+so are the ten lot-1 records other than R9607. No new key value is applied. A second pass on the image for the † words of R9647, of R9640 ff. 140r-141r (and of R9614's other † classes) is not done; R9640 ff. 139r-139v have an independent second reading by Fable (Anthropic API, 3 Dec 2026, `R9640_signs_pass2_fable.txt`): 19 † words became probable, 15 † words where both passes see the same shape (z/d, xo/x, 3/c) are left as they were.

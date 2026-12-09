@@ -1,6 +1,6 @@
 # Zeschau → Seebach, Dresden → St Petersburg, 1841–1843
 
-Status: in progress (attempted, open: R5005 is segmented into groups of 2, 3 and 4 digits, Brice Dudout, 11 Nov 2026,
+Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked) (attempted, open: R5005 is segmented into groups of 2, 3 and 4 digits, Brice Dudout, 11 Nov 2026,
 and a few values are proposed from the erased decipherment, but there is no key and the letters are not read; next
 steps in `dudout/README.md`).
 

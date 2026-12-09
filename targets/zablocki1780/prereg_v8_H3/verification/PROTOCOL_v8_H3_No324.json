@@ -1,0 +1,32 @@
+{
+ "name": "zablocki1780 key v8, held-out set H3, despatch No 324 (20 Apr 1793)",
+ "manifest": "MANIFEST_v8_H3.sha256",
+ "key": "key_v8_SP.tsv",
+ "holdout": "holdout_H3_No324.txt",
+ "reference": "reference_H3_No324.txt",
+ "metric": "char",
+ "threshold": 0.5,
+ "margin": 0.25,
+ "controls": 1000,
+ "seed": 20261112,
+ "result": "RESULT_v8_H3_No324.json",
+ "_preregistration": "PREREG_H3_v8_v1.0_4Dec2026.md, which carries over PROTOCOL_v7_prereg.md (MANIFEST_v7_prereg.sha256 d5513523...). Binding claim per despatch: scorer A R (S+P strict hit rate) >= 0.65 and rank 1 of 5,001 in all four A14 control runs; this measure.py line is the registry-format figure, reported beside it, never pooled; disagreement = SPLIT.",
+ "_scorer_A": {
+  "script": "scorer_A.py",
+  "md5": "f6159b86220f9c0ecd87148df6452108",
+  "rules": "A1-A16 of FREEZE_v6_2.txt (md5 eb6116b999f58a4d03b4a31ebd233001)",
+  "inputs": "cipher_No324.txt, clear_No324.txt from to_holdout.py v1.0"
+ },
+ "_converter": {
+  "script": "to_holdout.py",
+  "version": "1.0",
+  "md5": "6e08954287ccba71a27a7ef3114c9826"
+ },
+ "_key_export": {
+  "script": "export_key.py",
+  "version": "1.0",
+  "md5": "103fe87b08e55ac33dd585a7fdb521ff",
+  "from": "key_v8.tsv",
+  "values": "S and P only"
+ }
+}

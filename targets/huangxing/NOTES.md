@@ -3,7 +3,14 @@
 Folder moved here from `targets/sunyatsen/` (HUANG_NOTES.md, huang.py) on 21 Oct 2026: the three-kana code is a
 different system from the Swatow condensers, so it gets its own target (one key, one entry). Page: `docs/huangxing.html`.
 
+Status: in progress (8 Dec 2026, owner's decision applied: read in part, 279 of 328 groups read from the cipher as
+written, 0.851; telegram 1 85/108, telegram 2 97/121, the reply 46/46 and Wang Kan's telegram 51/53. The page stays up
+and says so. Workable: a person's check of the 20 May stream on the images, and a search for a third copy. See
+"Owner's decision, 8 Dec 2026" below.)
+
 ## Status (21 Oct 2026)
+
+The counts in this section and the next are the October grading; the 8 Dec 2026 recount below replaces them.
 
 Three telegrams in one code, all decoded with **S. Tomokiyo's three-kana formula** (Cryptiana,
 chinesecrypto_e2.htm, added 23 Sept 2026): the standard Chinese telegraph code c written as three kana,
@@ -71,7 +78,7 @@ there is no outside control beyond five spellings that appear as corrected in th
   107, plus 刪/删 (variant forms): 102/107, as claimed. Differences: 我 only in the print, 慮/憂, 提挈公/教言, 查/察.
 - Their raw romaji run through this decoder unchanged: the stream loses alignment early (a misread kana shifts
   every later group), which is why the corrections matter; 634 of the 687 final kana are in the raw stream in order.
-- B03050731100 fetched: images 24–26 (frames 0030–0031) are consul Ōta's telegram no. 42 from Zhaoqing, 21 May 1916,
+- B03050731100 fetched: images 24–26 (frames 0030–0032) are consul Ōta's telegram no. 42 from Zhaoqing, 21 May 1916,
   forwarding the stream at Cen Chunxuan's request ("（以下支那側暗號）"), romaji beginning *sokahokaet arakotsuka
   atauichire* as in B03050089100.
 
@@ -89,17 +96,64 @@ v4 sweep cannot score (Chinese, unspaced streams). Each now has a punctuated rea
 five print-filled groups; telegram 2 marks the four inferred groups `[?x]`. On the b21 rule (explicit holes, one
 character = one word): 6/6, 7/7 and 11/12 sentences clean. Judged as a reader, all three hold: keep read, grade B.
 
+## Owner's decision, 8 Dec 2026 (maintainer entry)
+
+The owner decided that the read bar is applied strictly here. The October count took the 87 grade-M groups (the
+reply's 1, 43 in each 20 May telegram) as read. Now an M group counts as read only if it meets the 14 Nov 2026
+one-digit-slip rule in full (the period key actually surviving, a single change, the slip seen on the image, the whole
+word spelled by the corrected groups). A misreading made here and corrected in the transcription needs no rule.
+Every other M group is a hole, as are groups still waiting for an image check (the morris1813 precedent).
+
+What was done (Claude Opus 5.5, AI agent, for the maintainers; no person checked):
+
+- **Group by group, not word by word.** The kana of every group were aligned to the raw romaji
+  (`sankana/romaji_raw.txt` with `corrections.csv` applied, compared letter by letter). The contributor graded every
+  group touched by a corrected telegraph word as M. 39 of the stream's 86 M groups have their kana exactly as written
+  and are regraded H. 47 M groups depend on a spelling change. So do two groups graded as written: 78 唐 (needs k → h in
+  word 43) and 195 集 (needs i → e in word 108).
+- **Images.** JACAR was reachable. B03050089100 fr. 0076-0078 (first copy), B03050731100 fr. 0030-0032 (second copy)
+  and B03050731500 fr. 0246 (reply) were fetched and read at 250 dpi.
+- **The reply.** The typed form reads KONUCHIKE, so this project's KONUOHIKE was a misreading of the typed C. That is a
+  correction of our own transcription, with no rule needed. The reply stays at 46/46.
+- **The 49 changed groups of the stream** (`mcheck_2026-12-08.csv`):
+  - 11 read as written. In the second copy: 31 適 (noheenihek, frame 0030, looked at again after the claims review), 38 遺 (kotoakushoh), 82 春 (ietoriasac), 105 炳
+    (coteriatsu), 224 羣 (hemukufunu). On the image of both copies, where the first transcription misread the hand:
+    78 唐 (hifuketaha), 95 光 (aitataitek), 195 集 and 197 部 (eyuniheiso), 220 情 (the small o written above the a),
+    222 源 (omiunanuku).
+  - 38 are holes. In 34 of them, both copies carry the misspelling and the image shows it, so the corrected value is an
+    emendation of what is written. Two of the 34 (115 當, 151 由) turn on an n/u this check could not decide on the image.
+    In the other 4 (35 願, 88 顯, 152 韶, 155 非), a first-place e is taken as the old kana we, which is a second value
+    chosen for the sign.
+  - **None qualifies under the 14 Nov rule.** In the Chinese telegraph code one group is one character and so one word
+    (README, 19 Nov 2026). The rule excludes a group that stands for a whole word (jqa's 669), so condition (3) fails for
+    every group. Several also change more than one letter or insert or delete one. Whether Tomokiyo's formula counts as
+    the "actual surviving key of the period" (condition 1) was not settled, because (3) already decides.
+- **Recount** (kana triples, one group = one word): reply 46/46 (1.0, read). Telegram 1: 85/108 (0.787, read in part;
+  holes: 18 emended plus 5 print-filled). Telegram 2: 97/121 counting the end mark, which is 96/120 characters (0.800,
+  read in part; holes: 20 emended plus 4 inferred). Wang Kan: 51/53 (0.962, read). Target: 279 of 328 (0.851), **read
+  in part**. Grades: H 279, M 39 (18 + 20 + Wang Kan's 內), I 5, and 5 print-filled.
+- In telegram 1, the emended groups agree with the 1916 print. That is why they were made, and it is no test of them.
+  The readings `texts/t1-0520_reading.md` and `t2-0520_reading.md` now mark each hole `[x]`.
+
 ## Remaining gaps
 - telegram 1, groups 48, 49, 50, 52, 58 - blocker: illegible; garbled in transmission (out-of-rule or transposed kana), filled from the 1916 print
+- telegram 1, 16 emended groups (24, 32, 34, 37, 45, 51, 53, 59, 64, 70, 81, 83, 89, 101, 102, 104) - blocker: illegible; both copies carry the misspelling, seen on the image; the emendation is not admitted by the 14 Nov rule (a group is a whole word)
+- telegram 1, groups 35, 88 - blocker: illegible; first-place e read as the old kana we, a second value chosen for the sign
+- telegram 2, 18 emended groups (115, 121, 129, 144, 149, 151, 158, 159, 160, 161, 167, 169, 177, 179, 182, 192, 196, 227) - blocker: illegible; as for telegram 1; 115 and 151 turn on an n/u not decided on the image
+- telegram 2, groups 152, 155 - blocker: illegible; first-place e read as the old kana we
 - telegram 2, groups 164, 211, 223, 225 - blocker: illegible; garbled groups (6381 has no character, others one kana off), inferred from context and the reply, grade I
+- Wang Kan's telegram, groups 29 ([?併]) and 37 (內) - blocker: illegible; see the maintainer review above
+- a person's check of the 20 May stream against the images (the 8 Dec checks are an AI agent's), first of all groups 115 and 151 - blocker: not-attempted
+- a third copy of the 20 May stream (a Tokyo delivery copy, another Gaimusho file) - blocker: not-attempted; a copy that spells a group correctly would make it read as written
 
 ## Escalation
-- [x] siblings: B03050731100 second copy compared (contributor); the reply B03050731500 decoded
+- [x] siblings: B03050731100 second copy compared (contributor), and on 8 Dec 2026 checked on the image group by group (5 groups read as written there); the reply B03050731500 decoded
 - [x] clear-pages: frames 0079-0081 worksheets compared (sankana/worksheet.csv); frame 0247 decode corrected by the cipher
 - [x] known-keys: Tomokiyo's formula; the Swatow condenser family does not apply
-- [x] print: 護國軍紀事 no. 5 (telegram 1), 近代史資料 no. 50 (reply); no print of telegram 2 found (contributor, saberwatchmanga)
+- [x] print: 護國軍紀事 no. 5 (telegram 1), 近代史資料 no. 50 (reply); no print of telegram 2 found (contributor, saberwatchmanga); Chinese printed collections not consulted for telegram 2 (a print would supply plaintext, which counts as a hole here, as for telegram 1)
 - [n/a] key-rebuild: the key is a fixed published formula, nothing to rebuild
-- [x] retry: the four inferred groups tried against one-kana and one-digit neighbours by the contributor (corrections.csv)
+- [x] retry: the four inferred groups tried against one-kana and one-digit neighbours by the contributor (corrections.csv); on 8 Dec 2026 all 49 changed groups re-checked on the images of both copies
+- [ ] a person's check of the images; a search for a third copy (open, see Remaining gaps)
 
 ---
 
@@ -229,3 +283,73 @@ codebook of at most 50³ but presumably 10³ entries), the transmission error, a
 kana triple, listed by `huang.py` alignment). The kana-to-digit table and the rest of the book need a second
 telegram in the same code. `python -c "import huang"`; the alignment table is in the session transcript and
 reproducible from `huang.CT` with kana 106 dropped.
+
+## Wang Kan's telegram of 23 May 1916 (B03050731200 view 30), added 8 Dec 2026
+
+A fourth telegram in the same three-kana code, from the same days and the same relay: JACAR B03050731200, view 30,
+a typed sheet headed by hand "別電 No. 20", 3 columns × 11 rows = 33 groups of romanised kana, stamped 電送第一九五八號.
+The covering minute on view 29 was reported to this project as a telegram of Wang Kan (王侃) to Cen Chunxuan, relayed
+by the Japanese Foreign Ministry through the consul at Zhaoqing, 23 May 1916; the dispatch stamp of view 30
+is transcribed 五年五月廿[二]日 in the frozen transcription (second digit uncertain), which does not confirm 23 May. The minute was not transcribed here. Folder `wangkan0523/`; `python wangkan0523/wangkan.py`.
+
+**The pre-registered test failed.** PREREG-731200 (RFC 3161, DigiCert, 8 Dec 2026 01:21:42 GMT) asked whether the
+sheet is in Huang Xing's three-kana code and fixed as its bar that the decoding must contain at least one of four
+expected terms (張勳, 李烈鈞, 林虎, 江西). A blind transcription was frozen (01:24:05) and decoded once:
+`kana=165 triplets=55 reste=0 avec_caractere=31 part=0.5636 termes=0/4`, controls 0/4 and 0.53 on average. Verdict by
+the bar: **other code**. The bar was badly designed: the telegram uses courtesy names (協和, 隱青) and 贑 for Jiangxi,
+and the decoder had no rule for the syllable "yi". The verdict is kept as it is.
+
+**Reading made afterwards** (`texts/wangkan-0523_reading.md`), with two conventions chosen after the test: "yi" is
+the kana i, and the hand-drawn circle before the first group of the inserted row is the letter o. With them the 33
+groups give 159 kana, 53 triples, 53 characters, none without a value:
+
+> 請轉協和、隱青二公鑒：有贑人陽謀獨立，暗引張軍。萬望二公分途速進，[?併]肩注力萍鄉，準備內應。贑微二公莫治，異口同聲，望風翹企。侃。
+
+The group as typed gives 佛肩; 併 (one letter off) is a conjecture. Wang Kan, in Japan, asks that Li Liejun (協和)
+and Lin Hu (隱青) be told to advance quickly on Pingxiang: men of Jiangxi feign independence while bringing in
+"Zhang's army". This agrees with telegram 2 of 20 May above (協和軍旬內可齊，卽由韶入贑) and with the Japanese summary
+of the minute as reported.
+
+What supports the reading, and its limits:
+- two independent AI transcriptions (`validation/TRANSCRIPTION-frozen-L731200-v30.txt`, made blind before the test,
+  and `validation/TRANSCRIPTION-second-independent.txt`, made afterwards by an agent that had not seen the first)
+  agree on all 33 groups; both leave the circle out of the group and note it as doubtful;
+- the strict run (`python wangkan0523/wangkan.py strict`) is the failed test: 31 of 55 triples have a character;
+- the conventions were chosen after seeing the output; 8 of the 53 characters depend on them, 1 is a conjecture;
+- prior work: the telegram was not found in this repository, in its issues and pull requests, or on Cryptiana
+  (chinesecrypto_e and _e2, as last modified 12 Nov 2026). Chinese printed collections (近代史資料, 護國文獻, the
+  collected papers of Li Liejun) were not consulted, so nothing is claimed about earlier publication;
+- AI only; no person has checked the transcription or the reading. The JACAR image is not reproduced.
+
+### Maintainer review of PR #1481 (round 23, 8 Dec 2026)
+
+- Cherry-picked with its author kept. The three RFC 3161 tokens were re-read with `openssl ts -reply`: each imprint
+  matches the file it stamps (PREREG-731200.sha256 01:21:42, GEL-731200.sha256 01:24:05, RESULTAT-731200.txt
+  01:24:06 GMT); the certificate chain was not verified. These are the contributor's own kit, not `tools/holdout`,
+  and no freeze was posted to the registry issue: a timestamped notice, not a registered held-out test.
+- `python wangkan0523/wangkan.py strict` gives the failed test's run (31 of 55 triples with a character);
+  the default run gives 53 of 53, as in `wangkan_out.txt`.
+- **The test failed and stays failed.** One more flaw in its design: the "same code" branch also required at least 60
+  triples, and the sheet holds 53 to 55, so only "other code" or "indeterminate" could ever have been reached. The
+  identification of the code rests on the reading made afterwards (every triple gives a character, the addressees are
+  named by the courtesy names of telegram 2), not on the test.
+- **Holes, recounted strictly.** The "yi" rule is treated as a stated romanisation: `threekana.py` already reads the
+  typed "ye" as the kana e, "yi" is the same spelling of the kana i, and all 7 characters that use it make sense in
+  place. The circle is not: it is a hand-drawn mark that both transcribers left out of the group, read as o only after
+  the test, so 內 (group 37) counts as unread, with [?併] (group 29). Wang Kan's telegram: 51 of 53 read (0.962,
+  document read); target 317 of 328 (0.9665), recounted the same day to 279 of 328 under the owner's decision (above). Grades H 51, M 1 (內), I 1 (併).
+- Not checked here: the covering minute on view 29, the date (the stamp is transcribed 廿[二], second digit uncertain, so it does not confirm 23 May), and the image itself (JACAR
+  scans kept private by the contributor). "Zhang's army" stays unidentified in the telegram; the minute's summary (Zhang Xun's army, Jiangxi feigning independence) and nine sample groups were known before the test (PREREG-731200), so the reading's agreement with the minute is not an independent check.
+
+## Transcription doubts
+
+Listed for Wang Kan's telegram only (added 8 Dec 2026). The earlier telegrams' doubts are in the sections above and in
+`sankana/corrections.csv`; this page was first built before 21 Nov 2026.
+
+- `s` (typed group 2 `sesakushi`, third letter, view 30 row 1) - read: s (gives 協 in 協和); checked: image, decode, transcription; both AI transcriptions read s and note k, h or t as possible; 協和 is Li Liejun's courtesy name, as in telegram 2. Not seen by a person.
+- `c` (typed group 20 `hikichisa`, fifth letter) - read: c (gives 注 in 注力); checked: image, decode, transcription; both AI transcriptions read c and note o as possible; 注力萍鄉 reads. Not seen by a person.
+- circle (hand-drawn, before typed group 24 `soyikehe`, the inserted row) - read: o (gives 內 in 內應); checked: image, decode, transcription; both AI transcriptions leave it out of the group and note it; without it the triples lose their alignment from character 37. Unresolved: 內 counted as unread.
+- `so` (typed group 19 `yesomuyeta`, triple 29 `a-ye-so`, 佛) - read: [?併] (a-ye-se); checked: image, decode, transcription; both AI transcriptions read so; 佛肩 makes no sense, 併肩 does. Unresolved: conjecture, counted as unread.
+- `n` (20 May stream, word 63 `echinashit`, group 115 當) - read: hole (the reading needs u); checked: image, decode, transcription; both copies transcribed n; on the image of both copies the letter could be n or u (8 Dec 2026, AI check). Unresolved: counted as unread until a person looks.
+- `n` (20 May stream, word 83 `tauhenotae`, group 151 由) - read: hole (the reading needs u); checked: image, decode, transcription; both copies transcribed n; n or u on the image (8 Dec 2026, AI check). Unresolved: counted as unread until a person looks.
+- the other 47 spelling-dependent groups of the 20 May stream - read: 11 as written (second copy or image), 36 holes; checked: image of both copies, decode, transcription (8 Dec 2026, AI check); verdict and evidence per group in `mcheck_2026-12-08.csv`.

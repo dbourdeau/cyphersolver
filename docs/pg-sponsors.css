@@ -1,0 +1,21 @@
+/* sponsors.html: tier cards, the sponsor wall */
+body.pg-sponsors .tiers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.1rem;margin:1.6rem 0 1.2rem}
+body.pg-sponsors .tiercard{display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--rule);border-radius:var(--radius);padding:1.2rem 1.2rem 1.1rem}
+body.pg-sponsors .tiercard.lead{border-color:var(--gold)}
+body.pg-sponsors .tiercard h3{margin:0;font-family:var(--ui);font-size:var(--fs-sm);letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+body.pg-sponsors .tiercard .price{margin:.5rem 0 0;font:600 2rem/1.1 var(--ui);color:var(--head)}
+body.pg-sponsors .tiercard .per{margin:.1rem 0 .8rem;font-family:var(--ui);font-size:var(--fs-sm);color:var(--muted)}
+body.pg-sponsors .tiercard ul{margin:0 0 1rem;padding-left:1.1rem;font-size:.95em;flex:1}
+body.pg-sponsors .tiercard li{margin:.35rem 0}
+body.pg-sponsors .tiercard .go{display:block;text-align:center;font-family:var(--ui);font-size:var(--fs-ui);font-weight:600;padding:.6rem .8rem;border-radius:999px;background:var(--gold);color:var(--gold-ink);text-decoration:none}
+body.pg-sponsors .tiercard .go:hover{filter:brightness(1.08)}
+body.pg-sponsors .friend{background:var(--panel);border:1px dashed var(--rule);border-radius:var(--radius);padding:1rem 1.2rem;margin:0 0 1.4rem}
+body.pg-sponsors .wall{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;margin:1rem 0}
+body.pg-sponsors .wall .empty{color:var(--muted);font-style:italic}
+@media (max-width:640px){body.pg-sponsors .tiers{grid-template-columns:1fr}}
+body.pg-sponsors .tablewrap{overflow-x:auto;margin:1rem 0}
+body.pg-sponsors table.tiercmp{width:100%;border-collapse:collapse;font-family:var(--ui);font-size:var(--fs-ui)}
+body.pg-sponsors .tiercmp th,body.pg-sponsors .tiercmp td{padding:.5rem .6rem;border-bottom:1px solid var(--rule);text-align:center;vertical-align:top}
+body.pg-sponsors .tiercmp tbody th{text-align:left;font-weight:500;color:var(--ink2)}
+body.pg-sponsors .tiercmp thead th{color:var(--gold);font-weight:600}
+body.pg-sponsors .past{color:var(--muted);font-size:var(--fs-ui)}

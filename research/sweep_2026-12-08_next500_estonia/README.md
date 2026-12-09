@@ -1,0 +1,5 @@
+# Cipher files at the National Archives of Estonia
+
+Twelve archive units identify distinct cipher holdings in the National Archives of Estonia AIS finding aid. Six annual files from the Communist Party Russia Bureau count once per explicitly dated unit. Other selections cover the Paris mission, Moscow General Staff wires, cipher minutes, armoured trains, border guards and provincial party radiograms. The records describe ciphertext and no manuscripts were available to signed-out inspection. Keep each group intact until a scan establishes its message boundaries and any plain copies.
+
+The Paris description identifies undeciphered telegrams. The Parnu file explicitly includes keys. That key possibility is recorded without claiming it has been checked against the manuscripts. The prepared case notes retain links to each exact record, and the known partly decoded files, possible duplicate holdings and loosely related clear correspondence remain outside this count. No reviewed source files were retained.

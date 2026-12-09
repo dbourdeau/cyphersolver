@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Do the faint red letters fit? · 1r.2 (f. 1r)</title>
+<style>
+:root { --ink:#26261f; --paper:#faf8f2; --line:#d6cfc1; --red:#b3261e; --muted:#635f54; --acc:#873b2f; --green:#2e7d32; --amber:#b7791f; }
+* { box-sizing:border-box; }
+html, body { height:100%; }
+body { margin:0; background:var(--paper); color:var(--ink); font:15px/1.4 system-ui,sans-serif; display:flex; flex-direction:column; }
+.top { display:flex; align-items:center; gap:14px; padding:8px 16px; background:#efeadf; border-bottom:1px solid var(--line); flex-wrap:wrap; }
+.top h1 { font:normal 1.25rem Georgia,serif; margin:0; }
+.top .prog { flex:1; min-width:200px; height:10px; background:#e2dccf; border-radius:5px; overflow:hidden; }
+.top .prog i { display:block; height:100%; background:var(--green); width:0; }
+.top button { font:inherit; padding:5px 12px; border:1px solid var(--line); border-radius:6px; background:#fff; cursor:pointer; }
+.top button.primary { background:var(--acc); border-color:var(--acc); color:#fff; }
+#chips { display:flex; flex-wrap:wrap; gap:3px; padding:6px 16px; border-bottom:1px solid var(--line); }
+#chips b { font:600 .75rem system-ui; min-width:40px; padding:3px 4px; text-align:center; border-radius:4px; border:1px solid var(--line); background:#fff; cursor:pointer; }
+#chips b.fit { background:#e8f5e9; border-color:#9ccc9f; }
+#chips b.nofit { background:#fde8e6; border-color:#e9a39b; }
+#chips b.cant { background:#fff4dc; border-color:#e5c07b; }
+#chips b.cur { outline:3px solid var(--acc); }
+.main { flex:1; display:grid; grid-template-columns:1fr 400px; min-height:0; }
+.pics { overflow:auto; padding:10px 16px; }
+.pics .ctx { display:block; max-width:100%; height:auto; border:1px solid var(--line); border-radius:6px; background:#fff; }
+.pics .row { display:flex; gap:12px; margin-top:10px; flex-wrap:wrap; align-items:flex-start; }
+.pics figure { margin:0; }
+.pics figure img { height:400px; max-width:100%; object-fit:contain; border:1px solid var(--line); border-radius:6px; background:#fff; display:block; }
+.pics figcaption { font-size:.78rem; color:var(--muted); margin-top:2px; }
+.side { border-left:1px solid var(--line); padding:12px 14px; overflow:auto; background:#fdfcf8; }
+.side h2 { font:normal 1.4rem Georgia,serif; margin:0 0 6px; }
+.q { font-size:.95rem; margin-bottom:10px; }
+.opt { display:grid; grid-template-columns:90px 1fr; gap:10px; align-items:center; width:100%; text-align:left; padding:8px 10px; margin-bottom:8px; border:1px solid var(--line); border-radius:10px; background:#fff; cursor:pointer; font:inherit; }
+.opt:hover { background:#f4efe4; }
+.opt .L { font:3.6rem/1 "Amiri","Noto Naskh Arabic",serif; color:var(--red); text-align:center; }
+.opt .w { font-size:.9rem; }
+.opt .w .tag { font-size:.7rem; color:var(--muted); text-transform:uppercase; letter-spacing:.04em; }
+.opt kbd, .alt kbd { font:.75rem ui-monospace,monospace; color:var(--muted); border:1px solid var(--line); border-radius:4px; padding:0 5px; background:#f7f5ef; }
+.opt.on { outline:3px solid var(--green); background:#e8f5e9; }
+.alt { display:flex; gap:8px; margin:6px 0 10px; }
+.alt button { flex:1; font:inherit; padding:9px 6px; border:1px solid var(--line); border-radius:8px; background:#fff; cursor:pointer; }
+.alt button.on { outline:3px solid var(--acc); }
+.alt .no { background:#fde8e6; } .alt .cant { background:#fff4dc; }
+.side textarea { width:100%; font:inherit; font-size:.85rem; min-height:44px; }
+.nav { display:flex; gap:8px; margin-top:10px; }
+.nav button { flex:1; font:inherit; padding:8px; border:1px solid var(--line); border-radius:8px; background:#fff; cursor:pointer; }
+.hint { color:var(--muted); font-size:.8rem; }
+#help { display:none; position:fixed; inset:0; background:#0007; z-index:20; align-items:center; justify-content:center; }
+#help.on { display:flex; }
+#help div { background:#fff; border-radius:10px; padding:16px 20px; max-width:640px; }
+</style></head>
+<body>
+<div class="top"><h1>Do the faint red letters fit?</h1><div class="prog"><i id="bar"></i></div><span id="count" class="hint"></span>
+<button id="helpb">How</button><button class="primary" id="dl">Download</button></div>
+<div id="chips"></div>
+<div class="main">
+<div class="pics">
+<img class="ctx" id="ctx" alt="the sign in its line">
+<div class="row">
+<figure><img id="r" alt="the red ink only"><figcaption>the red ink only</figcaption></figure>
+<figure><img id="c" alt="the sign and the space above it"><figcaption>in colour (the sign in the blue box)</figcaption></figure>
+</div></div>
+<div class="side">
+<h2 id="title"></h2>
+<div class="q">You marked this red letter faint. A word I found predicts it. <b>Could the faint red mark be this letter?</b></div>
+<div id="opts"></div>
+<div class="alt"><button class="no" id="bno">None of these <kbd>N</kbd></button><button class="cant" id="bcant">Can't tell <kbd>?</kbd></button></div>
+<textarea id="note" placeholder="note (optional): e.g. looks more like ر"></textarea>
+<div class="nav"><button id="prev">← back</button><button id="next">next →</button></div>
+<p class="hint">Keys: <b>1 / 2 / 3 / 4</b> pick that letter · <b>N</b> none fit · <b>?</b> can't tell · <b>←/→</b> move.</p>
+</div></div>
+<div id="help"><div>
+<h3 style="margin-top:0">What to do</h3>
+<p>These are the signs whose red letter you marked faint. For each, the candidate words predict what the letter should be (the big red letters on the right; "strong" means the word fits every letter you confirmed).</p>
+<p>Compare the prediction with the faint red ink (left picture, red only). You do not need to read the mark on its own, only judge whether it <b>could be</b> that letter: the right height, a loop or tooth where the letter has one, dots in the right place.</p>
+<ul><li>If it could be one of them, press its number (or click it).</li><li>If it clearly is not any of them, press <b>N</b>.</li><li>If the mark is too faint to judge even this, press <b>?</b>.</li></ul>
+<p>Saved as you go; press <b>Download</b> and send the file to Claude.</p>
+<button onclick="document.getElementById('help').classList.remove('on')">OK</button></div></div>
+<script>
+const DATA = /*DATA*/null;
+const KEY = 'ljs51-1r2-predict-' + DATA.stamp;
+let st = JSON.parse(localStorage.getItem(KEY) || '{}');
+const save = () => localStorage.setItem(KEY, JSON.stringify(st));
+const $ = id => document.getElementById(id);
+const P = DATA.items;
+let i = 0;
+const cls = a => !a || !a.v ? '' : a.v === 'none' ? 'nofit' : a.v === 'cant' ? 'cant' : 'fit';
+function chips() {
+  $('chips').innerHTML = P.map((p, k) => `<b class="${cls(st[p.id])}${k === i ? ' cur' : ''}" data-k="${k}">${p.id}</b>`).join('');
+  const n = P.filter(p => st[p.id] && st[p.id].v).length;
+  $('bar').style.width = (100 * n / P.length) + '%'; $('count').textContent = `${n} of ${P.length} answered`;
+}
+// the Arabic word on its own, isolated, then the rest (folio numbers) left to right
+const fmt = w => { const m = w.match(/^(.*?)(\s\(.*)?$/); return `<bdi lang="ar" dir="rtl" style="font-size:1.15rem">${m[1]}</bdi><span dir="ltr">${m[2] || ''}</span>`; };
+function show() {
+  const p = P[i], a = st[p.id] || {};
+  $('ctx').src = `../gloss/img/${p.id}_ctx.png`; $('r').src = `../gloss/img/${p.id}_r.png`; $('c').src = `../gloss/img/${p.id}_c.png`;
+  $('title').textContent = `Sign ${p.id}`;
+  $('opts').innerHTML = p.options.map(([l, w, s], k) => `<button class="opt${a.v === l ? ' on' : ''}" data-l="${l}"><span class="L" lang="ar">${l}</span><span class="w"><span class="tag">${s}</span><br>${fmt(w)}<br><kbd>${k + 1}</kbd></span></button>`).join('');
+  $('bno').classList.toggle('on', a.v === 'none'); $('bcant').classList.toggle('on', a.v === 'cant');
+  $('note').value = a.note || '';
+  chips();
+}
+function answer(v) { const p = P[i]; st[p.id] = Object.assign(st[p.id] || {}, { v }); save(); show(); setTimeout(() => { if (i < P.length - 1) { i++; show(); } }, 180); }
+$('opts').onclick = e => { const b = e.target.closest('.opt'); if (b) answer(b.dataset.l); };
+$('bno').onclick = () => answer('none'); $('bcant').onclick = () => answer('cant');
+$('prev').onclick = () => { if (i > 0) { i--; show(); } };
+$('next').onclick = () => { if (i < P.length - 1) { i++; show(); } };
+$('chips').onclick = e => { const b = e.target.closest('b[data-k]'); if (b) { i = +b.dataset.k; show(); } };
+$('note').oninput = e => { const p = P[i]; st[p.id] = Object.assign(st[p.id] || {}, { note: e.target.value }); save(); };
+$('helpb').onclick = () => $('help').classList.add('on');
+addEventListener('keydown', e => {
+  if (e.target.tagName === 'TEXTAREA') return;
+  const p = P[i];
+  if (/^[1-9]$/.test(e.key) && p.options[+e.key - 1]) answer(p.options[+e.key - 1][0]);
+  else if (e.key === 'n' || e.key === 'N') answer('none');
+  else if (e.key === '?' || e.key === '/') answer('cant');
+  else if (e.key === 'ArrowRight') $('next').click();
+  else if (e.key === 'ArrowLeft') $('prev').click();
+});
+$('dl').onclick = () => {
+  const out = { what: '1r.2 (f. 1r): faint red glosses checked against predicted letters', build: DATA.stamp, saved: new Date().toISOString(),
+    items: P.map(p => ({ id: p.id, options: p.options, answer: (st[p.id] || {}).v || null, note: (st[p.id] || {}).note || null })) };
+  const b = new Blob([JSON.stringify(out, null, 1)], { type: 'application/json' });
+  const x = document.createElement('a'); x.href = URL.createObjectURL(b); x.download = 'ljs51-1r2-predictions.json'; x.click();
+  setTimeout(() => URL.revokeObjectURL(x.href), 2000);
+};
+if (!Object.keys(st).length) $('help').classList.add('on');
+show();
+</script>
+</body></html>

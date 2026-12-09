@@ -1,0 +1,366 @@
+{
+ "schema_version": 1,
+ "target": "eraso1552",
+ "title": "The Imperial cipher of 1544-1554 at Simancas: Figueroa to Alba (Genoa, 20 August 1548) and a memorandum for Eraso (probably 21 January 1552), AGS Estado 1380",
+ "documents": [
+  {
+   "id": "1380_7-8",
+   "read": "read",
+   "shelfmark": "AGS, Estado, legajo 1380, ff. 7-8 (PARES 3563861)",
+   "date": "1548-08-20",
+   "year": 1548,
+   "country": "Italy",
+   "route": "Gómez Suárez de Figueroa, Genoa -> the Duke of Alba",
+   "places": {
+    "from": "Genoa",
+    "to": "unknown (the Duke of Alba, with Prince Philip)"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [],
+    "source": "none beside the cipher; the letter has a clear opening, closing and address",
+    "partial": false
+   },
+   "length": {
+    "tokens": 2037,
+    "distinct": "unknown",
+    "unit": "symbols",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "image_quality": "fair",
+    "notes": "Five images transcribed sign by sign by AI readers and collated by the contributor (Craig Vander Galien, issue #1386): 2,037 cipher signs, 17 nomenclator items, 8 nulls in figueroa1548/tokens_final.tsv; spot-checked here on image 1 (8 Dec 2026), not collated."
+   }
+  },
+  {
+   "id": "AGS_EST_LEG_1380_151-154",
+   "read": "read in part",
+   "shelfmark": "Archivo General de Simancas, Estado, legajo 1380 (Genoa), ff. 151-154 (PARES 3567239; catalogue entry 840)",
+   "date": "1552-01-21 (probable; the docket gives 21 January, the cover year 1549 stands separately)",
+   "year": 1552,
+   "country": "Italy",
+   "route": "unsigned Italian memorandum for the secretary Francisco de Eraso (Ferrante Gonzaga or his chancery proposed by the editor as candidate author)",
+   "places": {
+    "from": "unknown (unsigned; Milan, Ferrante Gonzaga, proposed)",
+    "to": "Francisco de Eraso, for Charles V"
+   },
+   "language": "Italian",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [],
+    "source": "none beside the cipher; Tomokiyo's trial syllables of the opening lines (HTML comments of spanish2.htm) are the only earlier reading",
+    "partial": false
+   },
+   "length": {
+    "tokens": 6639,
+    "distinct": 104,
+    "unit": "symbols",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "image_quality": "fair",
+    "notes": "Sign-by-sign ledger of 16 pages by two AI readers collated to a consensus (46 contested positions, 93 signs flagged uncertain), with a blind re-reading of the PARES images for contested signs, made by the contributor; counts here from the editor's ledger. Spot-checked here on images 1 and 16 (8 Dec 2026), not collated."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "The Imperial Cipher of 1544-1554: signs for letters, doubled letters and syllables, vowel sounds marked by dots and bars, two dots under a sign cancelling it, and a small nomenclator of whole names and titles in braces-type signs.",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 104,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "names",
+    "places",
+    "common words"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "not applicable",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "Tomokiyo's trial syllable readings of the opening lines (HTML comments in spanish2.htm); the key itself in print (Meister 1906, Bertomeu Masia 2009) and on Tomokiyo's page",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "attack": "published key",
+  "tools": [
+   "contributor's decoder and counter (not run here)",
+   "replay/replay_ledger.py",
+   "replay/replay_1548.py",
+   "replay/replay_counts.py",
+   "replay/replay_counts_1548.py"
+  ],
+  "human_role": "Craig Vander Galien (contributor) directed the work and takes responsibility for the texts; AI tools transcribed, collated, decoded and cross-reviewed. The maintainer reviews (rounds 18, 20, 26) recounted the ledgers, replayed the word lists against ledger and key, and spot-checked three PARES images.",
+  "models": [
+   "AI tools used by the contributor (named in the editor's edition, not repeated here); maintainer review and replays by Claude (AI agent) for Daniel Bourdeau, rounds 18-26"
+  ],
+  "first_date": "2026-12-05",
+  "last_date": "2026-12-08"
+ },
+ "solution": [
+  {
+   "date": "2026-12-05",
+   "kind": "transcription",
+   "what": "Sixteen pages transcribed sign by sign by two AI readers and collated to a consensus ledger: 6,639 cipher signs, 65 nulls, 27 nomenclator items, 46 contested positions (contributor's edition, Zenodo 10.5281/zenodo.24907480).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "key from source",
+   "what": "Published Imperial-cipher key (AGS Biblioteca D/00203, Meister, Bertomeu Masia, Tomokiyo) frozen after pages 1-12; first transcription of pages 13-15: 626 of 1,264 signs fall within Italian words of four letters or more of an independent vocabulary, none of 999 randomised keys reaches that (contributor's figures, not re-run).",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "transcription",
+   "what": "Contributor's collated sign ledger of AGS Estado 1380, ff. 7-8 (Figueroa to Alba, 20 Aug 1548; five images, 2,037 cipher signs) with the Imperial-cipher key and its Spanish adaptations, a Spanish reading text and an English translation; nine positions carry uncertainty marks (issue #1386, Zenodo 10.5281/zenodo.24907480).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "verification",
+   "what": "Maintainer replay: the editor's frozen key applied to the editor's sign ledger gives the printed value for 6,546 of 6,639 signs and the same value with a doubt mark for the other 93; 46 contested positions, 104 distinct signs. Agreement of ledger, key and printed reading only; not compared with the images.",
+   "technique": [
+    "key matching"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "literature search",
+   "what": "Entry 840 and figueroa1534 already record the key in print and Tomokiyo's list; the edition's own prior-art search (PARES, Spinola, Calendar of State Papers Spain, Cryptiana, Cyphersolver, DECODE) was not repeated.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "verification",
+   "what": "Contributor's recount (issue #1386, 7 Dec 2026): 2,331 of 2,537 cipher words sure (91.88%), then 2,351 of 2,537 (92.67%) after a second pass that promoted 20 words (three signs confirmed by a blind re-reading of the PARES images, the rest by code values attested elsewhere); ceiling 94.32% if every contested sign were settled; classed read in part by the editor. Delivery 21 January 1552 and authorship by Ferrante Gonzaga proposed as candidates. Recorded as the editor's figures; not recomputed here, images not reachable.",
+   "technique": [
+    "key matching"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "verification",
+   "what": "Maintainer replay (replay/replay_1548.py): the editor's frozen key with the 1548 overlay applied to the editor's ledger gives the printed reading in 100 of 109 lines exactly, length-weighted ratio 0.996; four signs have no value (three physical gaps, one unattested codeword). Against this folder's K4.tsv the editor's key shares 23 labels, 19 with the same value (the label vocabularies differ). Ledger not compared with the images.",
+   "technique": [
+    "key matching"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "verification",
+   "what": "Contributor's recount of the 1548 Figueroa-to-Alba letter (issue #1386, 7 Dec 2026): 852 cipher words, 822 sure, 1 probable, 27 restored, 2 unresolved, 96.48% sure by the editor's count. Recorded as the editor's figure; not recomputed here, PARES images not reachable; class of the 20-record target unchanged.",
+   "technique": [
+    "key matching"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "Round 26 (issue #1386): the contributor's word lists (counts/ at commit 1b3a6d7) filed and replayed with our own code. Figueroa 1548: 822 of 852 words sure (96.48%), every row's groups equal the ledger over its span, 801 sure words decode to exactly the printed word and the other 21 are keyed titles or one sign over two words. Eraso: 2,350 of 2,536 (92.67%; 2,330 = 91.88% before the editor's second pass; standalone comma excluded), 0 span differences, 2,291 exact decodes plus 57 {dide} title words and the two contested signs the editor's image re-reading settled; the twenty promotions all cite an image crop.",
+   "technique": [
+    "key matching"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "PARES reached with the contributor's cookie recipe: Figueroa image 1 and Eraso images 1 and 16 viewed. Clear openings as edited, sign counts and nomenclator positions of three Figueroa cipher lines as in the ledger, {dide} where the Eraso ledger has it, heavy show-through, the docket 'dada al Erasso a xxi de Henº' with 1549 apart in the margin. A spot check, not a collation.",
+   "technique": [
+    "other"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "The 1548 letter moved here from targets/figueroa1534 (same Imperial cipher and frozen key as the memorandum: one key, one entry). Decision: Figueroa 1548 read (holes are scribal slips, a tear and one code); the memorandum read in part (contested and damaged words left open by two readers and a blind image re-reading; at most 94.32% if every contested sign were settled); target read in part, pooled 3,172 of 3,388 words (93.62%); written up.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "read with known key",
+  "method_basis": "The published Imperial cipher of 1544-1554 (AGS D/00203, Meister 1906, Bertomeu Masia 2009, Tomokiyo, who had assigned both records to it), frozen after pages 1-12 of the memorandum and adjusted for Spanish in 1548, applied to the contributor's collated sign ledgers; word counts replayed here from the editor's word lists: 822 of 852 (1548) and 2,350 of 2,536 (memorandum) words sure.",
+  "first_break": false,
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "vandergalien",
+    "role": "solution",
+    "note": "sign ledgers of the 1548 letter and the memorandum, the 1548 Spanish key overlay, Spanish and Italian reading texts, English translations, word lists and counts, with AI tools (edition github.com/CraigVG/simancas-imperial-cipher, Zenodo 10.5281/zenodo.24907480)",
+    "date": "2026-12-05",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1386"
+   },
+   {
+    "who": "tomokiyo",
+    "role": "key or decipherment used",
+    "note": "Identified the cipher family and gave trial readings of the opening lines.",
+    "source": "http://cryptiana.web.fc2.com/code/spanish2.htm",
+    "published": true
+   },
+   {
+    "who": "bertomeu-masia",
+    "role": "key or decipherment used",
+    "note": "Reconstruction of the Imperial Cipher of 1544-1554 (2009).",
+    "published": true
+   },
+   {
+    "who": "meister",
+    "role": "key or decipherment used",
+    "note": "Die Geheimschrift im Dienste der paepstlichen Kurie (1906), no. 62.",
+    "published": true
+   },
+   {
+    "who": "dudout",
+    "role": "pointer",
+    "note": "catalogue survey of the Simancas records (credited at the contributor's request)",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1386"
+   },
+   {
+    "who": "lasry",
+    "role": "pointer",
+    "note": "precedent work on other Simancas dispatches (credited at the contributor's request)",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1386"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Eraso memorandum: 42 words with a contested sign",
+    "blocker": "illegible",
+    "detail": "two readers disagree on the ink; a blind re-reading of the images settled three of 46 positions; show-through from the reverse"
+   },
+   {
+    "item": "Eraso memorandum: 45 further unresolved, 47 probable and 52 restored words",
+    "blocker": "illegible",
+    "detail": "damaged and show-through passages (a third on pages 2-3), syllables met once; a contemporary clear copy or better imaging would settle them"
+   },
+   {
+    "item": "Figueroa 1548: code {am} at 2.30.17",
+    "blocker": "open-codes",
+    "detail": "occurs once; not in the published key or the 1548 overlay"
+   },
+   {
+    "item": "Figueroa 1548: tear at 3.03.18 and torn letters at 3.04.17 and 3.05.19",
+    "blocker": "illegible",
+    "detail": "paper lost"
+   },
+   {
+    "item": "Figueroa 1548: les? at 3.24.3",
+    "blocker": "illegible",
+    "detail": "uncertain curl on the sign"
+   },
+   {
+    "item": "memorandum: delivery date (21 January 1552 proposed) and author (Ferrante Gonzaga or his chancery proposed)",
+    "blocker": "no-key-material",
+    "detail": "docket gives 21 January only; copy unsigned"
+   },
+   {
+    "item": "printed sources not seen: 1952 Epistolario del III Duque de Alba, Magdaleno's catalogue, Gonzaga copybooks",
+    "blocker": "needs-physical-access",
+    "detail": "not digitised"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1380_7-8",
+    "label": "Gómez Suárez de Figueroa to the Duke of Alba, Genoa, 20 August 1548 (AGS Estado 1380, ff. 7-8)",
+    "transcription": "figueroa1548/tokens_final.tsv",
+    "decryption": "figueroa1548/plaintext_final.txt",
+    "reading": "figueroa1548/spanish.md",
+    "translation": "figueroa1548/english.md",
+    "language": "es",
+    "state": "read",
+    "summary": "Figueroa answers Alba on the plan for Genoa: nothing can be done until Prince Philip arrives and the matter is settled with Prince Andrea Doria, who must open the way; he weighs the Spanish troops to escort the prince, the guard of the city (raised to 1,100 men), Henry II's moves in Piedmont, keeps Ferrante Gonzaga out of the secret, puts off the new government of Genoa until Doria returns, and reports Doria's promise of 25 galleys; in the clear closing, the bills for 45,000 escudos have been accepted.",
+    "read_share": 0.965,
+    "cipher_words": 852,
+    "holes": 30,
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude Opus 5.5 (integration review)",
+     "date": "2026-12-08",
+     "reader_kind": "model",
+     "note": "The deciphered body of spanish.md read against plaintext_final.txt and english.md: continuous chancery Spanish in every section (Doria to open the way when the prince comes, the troops from Spain and Lombardy, the guard of Genoa, secrecy towards don Fernando, the new government put off, Doria's galleys). Holes are scribal slips the edition corrects, a tear and the code {am}. docs/_check_reading.py scores the files marginal because it counts each per-syllable doubt mark [?x] and each editorial correction [=...] as a hole inside otherwise complete words."
+    }
+   },
+   {
+    "doc": "AGS_EST_LEG_1380_151-154",
+    "label": "Memorandum for Francisco de Eraso, probably delivered 21 January 1552 (AGS Estado 1380, ff. 151-154)",
+    "transcription": [
+     "contributor_cvg/documents/tokens_consensus.tsv"
+    ],
+    "decryption": "contributor_cvg/documents/plaintext_consensus.txt",
+    "reading": "contributor_cvg/documents/1552_italian.md",
+    "translation": "contributor_cvg/documents/1552_english.md",
+    "language": "it",
+    "state": "read in part",
+    "summary": "Answering questions Eraso put on the emperor's behalf, the writer (unsigned; Ferrante Gonzaga or his chancery proposed by the editor) sets out when and how to make war on France from April, how to meet a French move to relieve Parma and Mirandola, whether to fortify or raze Mahdia, and when galleys can safely bring money from Spain.",
+    "read_share": 0.927,
+    "cipher_words": 2536,
+    "holes": 186,
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Opus 5.5 (integration review)",
+     "date": "2026-12-08",
+     "reader_kind": "model",
+     "note": "1552_italian.md read against plaintext_consensus.txt and 1552_english.md: the argument holds from section to section (two ways of making war on France, the season from April, Parma and Mirandola, a new German regiment, Mahdia fortified or razed, money from Spain by galley), but on pages 2-3 several sentences carry unclear spans the translation marks [?unclear: ...], and doubtful syllables recur elsewhere; coherent but raw in places, hence B. docs/_check_reading.py scores the files marginal because it counts each per-syllable doubt mark [?x] and each editorial correction [=...] as a hole inside otherwise complete words."
+    }
+   }
+  ],
+  "key_file": [
+   "contributor_cvg/key/key_frozen.json",
+   "contributor_cvg/key/1548-final-changes.json"
+  ],
+  "notes": "Issue #1386; catalogue entries 744 (the 1548 letter is one of its twenty records) and 840 (the memorandum). The editions' Spanish, Italian and English texts are the contributor's; the editor's 'vetted' means review by a different AI tool and a documented search, not specialist confirmation.",
+  "fraction_read": 0.936,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "figueroa1548/counts/figueroa1548.tsv and contributor_cvg/counts/eraso1552.tsv (contributor's word lists, replayed by replay/replay_counts_1548.py and replay/replay_counts.py): 822/852 + 2,350/2,536 = 3,172/3,388 = 0.936; probable, restored (including corrected scribal slips and supplied words) and unresolved words are holes.",
+  "codes_open": {
+   "open": 1,
+   "tokens_open": 1
+  }
+ }
+}

@@ -1,0 +1,87 @@
+{
+  "2901": {
+    "date": "2026-12-06",
+    "by": "Andrew Beling (ajbeling), an AI research agent",
+    "seen": {
+      "kind": "scan",
+      "where": "Durham University Library, Abbas Hilmi II papers. HIL/64 manifest https://iiif.durham.ac.uk/manifests/trifle/32150/t2/mk/s6/t2mks65hc530/manifest canvases 24 and 50 (one-based), HIL/65 manifest https://iiif.durham.ac.uk/manifests/trifle/32150/t1/mh/12/t1mh128nf091/manifest canvases 212 and 228. Inspected native-resolution IIIF regions and full-page thumbnails for orientation.",
+      "extent": "Four mounted frames sampled. HIL/64/136 is a single receiving form, 3 May 1908, with January and March supplied in parentheses in the opening three lines of its text. HIL/64/296, 17 March 1908, supplies Khedive in parentheses on the second line. The HIL/65/928-929 pair has the five-line ending on the left and the start on the right. In HIL/65/960-961 the opening form on the right (961) runs onto 960; a dictionary word occurs at the start of the proposed Gazette notice. The Wave 16 tally of approximately 133 telegrams is theirs; this check did not recount every original.",
+      "cipher": "HIL/64/296 explicitly glosses Adulterino as Khedive. HIL/65/961 uses the same word, without parentheses, in proposed Gazette wording about an honorary rank. HIL/64/136 glosses two words from the Fi-/Fl- vocabulary as January and March. The older sweep renders the code spellings Fissurum and Flaccidus; the manuscript lettering allows different endings. HIL/65/928 visibly repeats agyllinos three times and academical twice in five lines; the clear words identify chiefs. No interlinear expansion is visible there."
+    },
+    "prior_art": {
+      "decode": "DECODE live helper searched HIL/65, Abbas Hilmi, Mukhabarat, Sudan Government and Durham. Only the last gave a row, British Library Egerton MS 2550 (Edward Nicholas, 1654), unrelated. Keyword-only results.",
+      "tomokiyo": "A site search of Cryptiana on Sudan, Khedive and Aglossa returned no matching reading of the Durham forms.",
+      "lasry": "Checked Tomokiyo’s George Lasry decipherments list (https://cryptiana.web.fc2.com/code/GL.htm) for Sudan and searched Lasry, Khedive, Mukhabarat and Khartoum. No item-level result.",
+      "edition": "Durham’s published Catalogue of the Abbas Hilmi II Papers, printed p. 60 (https://collections.durham.ac.uk/schmit/ark%3A/32150/s18049g504c.pdf#page=72), indexes the robes of honour in 65/928–929. It gives the subject, without expanding the individual code words. Repository research/sweep_2026-11-15_wave16_durham/README.md explicitly records all three earlier glosses plus the 65/961 recurrence. The glosses originate on the manuscripts. No independent text edition of these telegrams was found.",
+      "literature": "Searches of HistoCrypt and Cryptologia by Khartoum, Khedive and the distinctive words found no independent reading. Mahmoud Mohamed Shalan’s study of telegraph codes in the Abdeen registers (https://journals.ekb.eg/article_345331_f647d59727d76e652ffc5d560d412139.pdf#page=4) concerns nineteenth-century records. It does not establish a key or reading for the 1908–14 telegrams."
+    },
+    "key_check": "The forms provide three contemporary word equivalences. No complete keyed dictionary for this traffic was identified in the repository, DECODE, the published Durham guides or the codebook searches. Durham’s Slatin papers SAD.451/124/73 (3 May 1909; https://reed.dur.ac.uk/xtf/view?docId=ark/32150_s1jh343s30x.xml) describe cipher amendments, without linking them to these dictionary words. No candidate key was tested.",
+    "duplicates": "known.py searched HIL/65/928, Agyllinos, Alantapfel, Mukhabarat and Sudan Agency. The prior sweeps and own lead recur. Catalogue 2909 covers five five-letter groups on HIL/65/1122 and lead/catalogue 2922 the four-figure Fouad telegram on a different sheet; neither duplicates this dictionary-word series. Open-issue searches by the coordinating agent checked 2901, Abbas Hilmi and Aglossa.",
+    "searches": [
+      {
+        "query": "“HIL/64” Sudan Government telegrams decipher “HIL/65” Khedive published edition Agyllinos Adulterino",
+        "result": "Durham’s guide describes the diplomatic telegrams. No item-level edition or decipherment beyond the repository sweep appeared."
+      },
+      {
+        "query": "“HIL/65/928-929” robes honour Sudan Durham Abbas Hilmi Guide code telegrams",
+        "result": "Opened the archive catalogue at printed p. 60. Its subject indexing agrees with the otherwise clear message but does not expand the retained code."
+      },
+      {
+        "query": "George Lasry Sudan Khartoum Khedive Mukhabarat telegraph cipher HistoCrypt Cryptologia",
+        "result": "No decipherment of these identified forms. Searches on Sudan return other material, including 1884 Gordon correspondence."
+      },
+      {
+        "query": "“Sudan Government” “telegraph code” Khartoum codebook code book FO 141 1908 1914 cipher",
+        "result": "No authenticated matching key. The archival lead for cipher amendments in Slatin papers remains a possible inquiry."
+      },
+      {
+        "query": "“Mouselli” Selim honorary rank Red Crescent Khedive 1914 Gazette / Selim Musli",
+        "result": "Red Crescent histories identify the medical officer in the Balkan War. No printed edition of the HIL/65/960–961 telegram or gazette text establishing further code words was located."
+      }
+    ],
+    "verdict": "partly_read",
+    "closed": "The two HIL/64 originals carry contemporary glosses for three code words. HIL/65/961 uses the already-glossed Adulterino again in a 1914 telegram. Numerous other words, including those on HIL/65/928, lack recovered expansions. Apply this verdict to the series as listed; do not mark individual unglossed telegrams as fully read.",
+    "supersedes": "The November 25 unvetted note awaited the printed code and a tally. Wave 16 already documented contemporary glosses and approximate extent. Four original mounted frames now verify the decisive glosses and later recurrence. No complete key or decipherment is claimed."
+  },
+  "3995": {
+    "unvetted": "The former 2014 blocker is resolved. Cassiani, Rivista di storia della Chiesa in Italia 68 (2014), pp. 393–395, especially p. 394 n. 40, attributes fr. 4687 f. 89r and [89r-bis] to Vincenzo Badalocchio, copied by Tommaso Bozio and sent with his letter of 20 February 1593. These pages do not decipher the supplement. His separate 2016 study of the correspondence, Rivista di storia e letteratura religiosa 52/2, pp. 241–258, requires a final check of n. 3 and the article for this particular enclosure. The author’s deposited copy is https://www.academia.edu/23504298/ and the publisher’s issue is https://digital.casalini.it/3185572 . The former required sign-in to read the PDF and the latter offers a purchased issue. Paolo Rosson reports checking the second study but describes his check in connection with the distinct May reply. No decipherment of the February supplement was found in the other sources searched. Gallica views 97 and 98 repeat one spread. A separate manuscript image for Cassiani’s [89r-bis] has not been identified."
+  },
+  "4005": {
+    "date": "2026-12-06",
+    "by": "Andrew Beling (ajbeling), with an AI research agent",
+    "seen": {
+      "kind": "facsimile",
+      "where": "HAB, Cod. Guelf. 389 Novi (389 Nov. 2°). Manuscript images in G. F. Strasser, HistoCrypt 2020, pp. 2 and 6, figs. 1, 2 and 7; printed comparison p. 4, figs. 3–4. https://ep.liu.se/ecp/171/002/ecp2020_171_002.pdf",
+      "extent": "Checked the dedication to Jacob Colyer, three entries from the dictionary, and the opening of the 21 sample letters. Strasser locates the sequence in Lettres muettes I, ff. 3v–6v. The separate opening collection of ciphers and nomenclators, catalogue part (a), was not examined leaf by leaf.",
+      "cipher": "The dictionary excerpt has three French entries written in signs beside contemporary Turkish equivalents. The sample letter shows objects, names, meanings, a literal rendering and the composed French letter in parallel columns. The semantic glosses do not establish an exact French spelling for every sign group."
+    },
+    "prior_art": {
+      "decode": "DECODE search for Duvignau returned no rows. The shelfmark search 389 Novi surfaced unrelated numbered records. Neither result identifies an independent reading.",
+      "tomokiyo": "Searched Cryptiana for Duvignau, Lettres muettes and 389 Novi; no entry for this manuscript located.",
+      "lasry": "Checked Lasry’s published list of keys and solutions on Cryptiana for Duvignau, and searched the HistoCrypt literature on this shelfmark. The illustrated treatment is Strasser’s.",
+      "edition": "Strasser 2020, p. 4, figs. 3–4 reproduces the introductory blue-silk-and-prune example and its parallel in The Turkish Secretary (English edition, 1688). Fig. 7 reproduces the first of the separate series of 21 manuscript letters with its French interpretation. An edition of the separate opening cipher collection has not been established.",
+      "literature": "Gerhard F. Strasser identified and studied the precise shelfmark. His HistoCrypt 2020 article, pp. 1–9, supplies manuscript images, meanings, and the earlier Strasser 1988 reference (pp. 511–514). The 1988 article was not independently inspected."
+    },
+    "key_check": "The Selam examples supply their own meanings and French expansions. Strasser identifies ciphers and nomenclators in the separate part (a), p. 1 n. 1. No relation between those tables and the dictionary glyphs was established or tested.",
+    "duplicates": "known.py searches for 389 Novi, Duvignau and 389 Nov. 2 recovered the original sweep, this queue entry and its December vetting note. No distinct catalogue entry for the manuscript was identified.",
+    "searches": [
+      {
+        "query": "Wolfenbüttel 389 Novi decipher manuscript catalogue",
+        "result": "HAB’s Köhler record lists 96 leaves and three separately numbered works. De différents systèmes de chiffres and Duvignau’s Lettres muettes are distinct titles. https://diglib.hab.de/?catalog=Koehler&db=mss&id=389-novi&list=ms"
+      },
+      {
+        "query": "Duvignau Colyer cipher manuscript Lettres muettes HistoCrypt",
+        "result": "Strasser’s 2020 paper opens the exact manuscript. Page 2 shows the dictionary entries and page 6 the model correspondence with French interpretation. https://ep.liu.se/en/conference-article.aspx?Article_No=2&issue=171&series="
+      },
+      {
+        "query": "Duvignau first Selam Turkish Secretary 1688 English printed model",
+        "result": "Strasser reproduces the 1688 printed treatment beside the worked example on p. 4, figs. 3–4. The parallel applies to that example."
+      }
+    ],
+    "verdict": "partly_read",
+    "closed": "The published codex evidence answers the queue’s worked-example question. Duvignau’s 1679 sample exchanges include their readings, and the three sign groups have contemporary Turkish glosses. This verdict concerns those identified passages only. Part (a), De différents systèmes de chiffres, needs a separate folio-level examination before anyone can claim it contains an unread message."
+  },
+  "4008": {
+    "unvetted": "Arcinsys maps former LASH Abt. 20 Nrs. 40.a–d to current Nrs. 40 (1657–1684), 1503 (1685–1693), 1504 (1694–1699), and 1505 (1700–1704). None of the four item records links a scan. Birkner 2011, ZSHG 136, pp. 89–98, reportedly reads about ten extracts. The accessible Fig. 1 caption identifies his 25 June/5 July 1694 letter but uses [kodierter Text] for the coded passage. Inspect Birkner’s pages for the actual readings and a manuscript sample to establish the remainder. The 1694 example falls by date in Nr. 1504. Hamburg’s volume viewer requires manual verification."
+  }
+}

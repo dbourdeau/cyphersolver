@@ -46,6 +46,7 @@ existing 25 May decipherment to transcribe; this was not a ciphertext-only attac
 The syllabic nomenclator uses numbers, letter-shaped and Greek-like signs, modified by bars, strokes and ticks,
 for syllables, letters and names. Alternative values can reflect unresolved glyph distinctions, not proved
 polyphony. Dots separate tokens. The differing 1598 key is not pooled into the 1601 measure.
+The 1598 issue of this nomenclator, rebuilt from the 1598 decipherments of NA 3.01.14 inv. 2016, has its own folder, `targets/aerssen1598/` (linked, not merged; decision of 9 Dec 2026).
 
 - **qF = po** is the foot-barred q in the target and 30 April A10/A16 (*pour resister*, *pour affermir*).
   **qT = qui** is the through-stroked q of 11 May M11u. Source label q_ conflated these shapes; the transcriptions

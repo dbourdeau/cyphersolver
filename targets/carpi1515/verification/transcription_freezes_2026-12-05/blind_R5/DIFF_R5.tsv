@@ -1,0 +1,30 @@
+page	line	op	settled	R5
+106v	1	delete	|	
+106v	2	replace	8	b
+106v	2	delete	i	
+106v	2	replace	q	F
+106v	2	replace	|	C
+106v	2	insert		^~
+106v	3	replace	z	4
+106v	3	insert		|
+106v	4	insert		o
+106v	5	replace	b	BO
+106v	5	replace	o o	s s
+106v	5	replace	o	Q
+106v	7	insert		|
+106v	7	delete	|	
+106v	7	replace	Y1	C
+106v	9	delete	|	
+106r	10.3	same	D i i	D i i
+106r	11.7	same	8 C K1 E z w o o p	8 C K1 E z w o o p
+106r	13.10	differs	C d b	n d b
+106r	14.10	same	C D 3 o o z C w a	C D 3 o o z C w a
+106r	15.2	same	4 Y1 d C	4 Y1 d C
+106r	16.12	same	p V ^o p R Y1 w	p V ^o p R Y1 w
+106r	17.5	same	C o o C a E b	C o o C a E b
+106r	18.6	differs	3 o K1 K1 w z z	o 3 o K1 K1 w z z
+106r	18.9	same	C d b	C d b
+106r	20.7	same	o d Y1 o a	o d Y1 o a
+106r	20.9	same	z p C R p a X1	z p C R p a X1
+106r	21.8	differs	g o H o R C o	g o i H o R X2
+106r	22.9	same	K2 p R q p C w z z p ^~ a	K2 p R q p C w z z p ^~ a

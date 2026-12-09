@@ -111,6 +111,10 @@ Per the coordinator's lesson (the MAP inventory misses cipher), MAP filza LXXIV 
 - Signori / Legazioni e commissarie / Dieci on PAD (ids 20, 21).
 - `targets/medici1425`: MAP I nos. 89-207 (Averardo's Faenza file, 1425) still unviewed; with key sheet LXXII 180 now known they are the next check.
 
+## Note on catalogue 2949
+
+[Francesco Sforza to Cosimo de’ Medici at San Flaviano, 22 July 1438](SFORZA_2949.md), MAP XI, no. 316, image 635.
+
 ## For COVERAGE.md
 - ASF MAP inventory vol. 4 is searchable (page images + local OCR); vols 1-4 done for cipher terms.
 - Carteggio universale di Cosimo I inventory: all 17 volumes online as text PDFs at ASF; PAD images cover filze 330-460 only.

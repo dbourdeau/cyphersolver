@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "R1942",
-   "shelfmark": "Nationaal Archief, 2.01.08, Ministerie van Buitenlandse Zaken 1796-1810, inv. 318; DECODE R1942",
+   "shelfmark": "Nationaal Archief, 2.01.08, Ministerie van Buitenlandse Zaken 1796-1810, inv. 318, scans 0368-0369 (contemporary decipherment on public IIIF scans 0370-0371); DECODE R1942",
    "date": "5 Jul 1803",
    "year": 1803,
    "country": "Batavian Republic",
@@ -15,24 +15,30 @@
    "cleartext_in_document": "interspersed",
    "plaintext": {
     "location": [
+     "separate folio",
      "printed edition"
     ],
-    "source": "J. A. Sillem, Dirk van Hogendorp (1761-1822) (1890), pp. 151-153, paraphrases the argument and identifies its source as the ciphered dispatch no. 12 of the same day.",
-    "partial": true
+    "source": "Contemporary Foreign Ministry decipherment on public Nationaal Archief IIIF scans NL-HaNA_2.01.08_318_0370 and _0371 (Exh. 28 July 1803); middle paragraphs paraphrased in J. A. Sillem, Dirk van Hogendorp (1761-1822) (1890), pp. 151-153.",
+    "partial": false
    },
    "length": {
-    "tokens": 286,
-    "distinct": 218,
+    "tokens": 287,
+    "distinct": 248,
     "unit": "code groups",
     "measured": true,
-    "file": "R1942_numeric_transcription.txt"
+    "file": "R1942_transcription.txt"
    },
    "transcription": {
     "by": "llm from images",
-    "source": "Authenticated DECODE scans; numeric transcription in R1942_numeric_transcription.txt.",
-    "corrections": 0,
-    "image_quality": "fair",
-    "notes": "The numeric values are transcribed, but the superposed marks remain preliminary; R1942_cipher_transcription_draft.txt is not a diplomatic transcription. The measured distinct count treats bare numeric groups as symbols and therefore collapses marked variants."
+    "source": "Nationaal Archief public IIIF scans NL-HaNA_2.01.08_318_0368 and _0369 (committed as R1942_p2_enh.png and R1942_p1_enh.png)",
+    "corrections": 24,
+    "image_quality": "good",
+    "notes": "Re-transcribed with all five superscript series marks and trailing inflectional dashes in R1942_transcription.txt (287 groups across 23 lines, 248 distinct marked types; 24 changed tokens relative to R1942_numeric_transcription.txt: 22 bare-number substitutions on aligned positions plus 1 split of merged 977 on p. 1 line 6 into 97 74 = wel met, together with all series marks)."
+   },
+   "read": "read",
+   "places": {
+    "from": "St. Petersburg",
+    "to": "The Hague"
    }
   }
  ],
@@ -41,23 +47,23 @@
    "nomenclator",
    "code"
   ],
-  "summary": "A numerical Dutch diplomatic nomenclator whose three-digit values are extended by superposed marks; the matching 1803 codebook is DECODE R1035.",
+  "summary": "S. E. Croiset's six-series non-alphabetical Dutch/French numerical dictionary code and syllabary (NA 2.21.045 inv. 34313, St Petersburg Legation phase 1801-1803), with series selected by superscript wave (~), caret (^), double stroke (\"), overbar (=), plus (+), or unmarked figures, and trailing dash (-) for inflection.",
   "symbol_kind": "digits and symbols",
   "digit_groups": {
    "width": "1-3",
-   "separation": "spaces"
+   "separation": "dots"
   },
-  "distinct_symbols": 1849,
+  "distinct_symbols": 248,
   "diacritics": {
    "used": true,
-   "note": "Bars, ticks, dots and wave-like marks over the numbers select distinct codebook entries; the partial R1035 CSV contains 1,849 distinct marked or bare entries."
+   "note": "Superscript ~, ^, \", = (overbar), + and unmarked numbers select six codebook pages; trailing - marks grammatical inflection."
   },
   "homophones": {
-   "used": false
+   "used": true
   },
   "nomenclator": {
    "present": true,
-   "entries": 1849,
+   "entries": 476,
    "kinds": [
     "syllables",
     "word parts",
@@ -66,20 +72,22 @@
     "places",
     "titles",
     "phrases"
-   ],
-   "unread_groups": "unknown"
+   ]
   },
-  "nulls": "unknown",
-  "key_order": "unknown",
-  "word_division": "unknown",
-  "doubled_letters": "unknown",
-  "sibling_key": "DECODE R1035, Nationaal Archief 1.02.13 Legatie Rusland inv. 228, codebook of 1803; found and used to identify the system, but not yet applied group by group.",
-  "notes": "DECODE's downloadable R1035 CSV is explicitly partial. The surviving images of its twenty-page key are needed for a complete decode."
+  "nulls": {
+   "present": true,
+   "count": 17
+  },
+  "key_order": "random",
+  "word_division": "kept",
+  "doubled_letters": "written twice",
+  "sibling_key": "NA 2.21.045 inv. 34313 (shared with DECODE R2034 / targets/toulon1803 and seven other St Petersburg dispatches in NA 2.01.08 inv. 317-318; NOT DECODE R1035 / NA 1.02.13 inv. 228, which was signed on 5 August 1803 and matches R1942 only at chance).",
+  "notes": "7 leading nulls precede 506+ (<start>) and 10 trailing nulls follow 198~ (<end>), with short null or mixed spans at clause/paragraph breaks."
  },
  "conditions": {
   "prior_solution": {
-   "exists": "in print",
-   "where": "Sillem 1890, pp. 151-153, identifies and paraphrases the subject, with an explicit footnote to ciphered dispatch no. 12; no letter-perfect plaintext was found.",
+   "exists": "in archive",
+   "where": "Contemporary Foreign Ministry decipherment on public Nationaal Archief IIIF scans NL-HaNA_2.01.08_318_0370 and _0371 (Exh. 28 July 1803); middle paragraphs paraphrased in Sillem 1890, pp. 151-153.",
    "found": "during attempt",
    "used": true
   },
@@ -89,18 +97,22 @@
    "key from archive",
    "published reading"
   ],
-  "attack": "none",
-  "human_role": "Supplied authenticated DECODE access and posed the target; no target-specific reading or source identification was supplied.",
+  "attack": "archive decipherment",
+  "human_role": "Project session (20 Sept 2026) retrieved the DECODE scans and Sillem's 1890 paraphrase. On 29 Nov 2026, @tttzqw sponsored Gemini 4 Carbon workflows (audited by OpenAI Codex gpt-6.2-astra) that located the contemporary Foreign Ministry decipherment on public Nationaal Archief IIIF scans NL-HaNA_2.01.08_318_0370-0371, re-transcribed all 287 marked cipher groups from scans 0368-0369, corrected the key identification from R1035 to NA 2.21.045 inv. 34313, and aligned all 287 groups.",
   "tools": [
    "DECODE authenticated image viewer",
-   "OCR search of Sillem 1890"
+   "OCR search of Sillem 1890",
+   "Nationaal Archief CC0 IIIF scan sweep (NL-HaNA_2.01.08_318_0368-0371)",
+   "cipher-to-decipherment alignment (R1942_alignment.tsv)"
   ],
   "models": [
-   "gpt-5"
+   "gpt-5",
+   "Gemini 4 Carbon (Google DeepMind; compute and PR via @tttzqw)",
+   "OpenAI Codex (gpt-6.2-astra, adversarial audit)"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-09-20",
-  "last_date": "2026-09-20"
+  "last_date": "2026-11-29"
  },
  "solution": [
   {
@@ -118,8 +130,8 @@
   {
    "date": "2026-09-20",
    "kind": "key from source",
-   "what": "Found DECODE R1035, the 1803 Legatie Rusland codebook, and downloaded its 1,849-entry partial transcription; its marked numeric format matches R1942.",
-   "result": "worked"
+   "what": "Found DECODE R1035 (NA 1.02.13 inv. 228, codebook signed 5 August 1803) and initially assumed it matched R1942 from format alone; subsequent group-by-group testing (22 Sept & 29 Nov 2026) showed coverage at random chance (25% vs 26%), ruling R1035 out.",
+   "result": "ruled out"
   },
   {
    "date": "2026-09-20",
@@ -138,21 +150,101 @@
    "kind": "reading",
    "what": "Identified the hidden subject and argument from Sillem's source citation; did not claim an exact plaintext or code-group alignment.",
    "result": "partial"
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "access",
+   "what": "Located the public Nationaal Archief CC0 IIIF scans of inv. 318: the cipher stands on scans 0368-0369 and the contemporary Foreign Ministry decipherment (Secr N 1, Exh 28 July 1803, N° 12, Petersburg 5 July 1803) immediately follows on scans 0370-0371.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "transcription",
+   "what": "Transcribed the contemporary decipherment from public IIIF scans 0370-0371 (R1942_contemporary.txt) and re-transcribed all 287 cipher groups from scans 0368-0369 with their superscript series marks and trailing inflectional dashes (R1942_transcription.txt, 248 distinct types; 24 changed tokens—22 bare-number substitutions plus 1 split of merged 977 on p. 1 line 6 into 97 74—vs the 286-group unmarked draft).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching",
+    "key matching"
+   ],
+   "what": "Aligned all 287 groups against the contemporary decipherment under Croiset's Correspondentiecijffer NA 2.21.045 inv. 34313 (R1942_alignment.tsv: 219 HIGH [200 active + 19 control/padding], 31 SYLL, 37 LOW; across Hogendorp's three 1803 dispatches, 64/64 = 100% of repeated lexical HIGH base codes agree on stem, and 82/83 = 98.8% of repeated lexical HIGH+SYLL base codes agree on morpheme identity—84/85 including the 2 framing controls—before equating -y-/-tij on 961=), recovering key entries that directly decode Toulon's reply DECODE R2034 of 30 July 1803.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "verification",
+   "what": "Integration of PR #1106 (Claude, AI agent, for Daniel Bourdeau; decisions by Daniel Bourdeau, 1 Dec 2026): R1942 read as sentences by the reviewer (R1942_decryption.md, R1942_reading.md, R1942_translation.md, against R1942_contemporary.txt) and graded A (reading_review); the contributor's own grade A (Gemini 4 Carbon, 30 Nov 2026) kept as an author note. Class unchanged.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "method": "not solved",
-  "method_basis": "The subject of dispatch no. 12 is known only from Sillem's 1890 paraphrase and footnote; the matching 1803 codebook DECODE R1035 was identified but not applied, and no code group was read.",
-  "contribution": ["transcription", "catalogue correction"],
   "class": "already solved",
-  "fraction_read": "unknown",
-  "grades": "unknown",
+  "key": "partial",
+  "method": "read from existing decipherment",
+  "method_basis": "The contemporary Foreign Ministry decipherment (Exh. 28 July 1803) is bound immediately after the cipher on public Nationaal Archief IIIF scans NL-HaNA_2.01.08_318_0370-0371; all 287 marked cipher groups on scans 0368-0369 were also transcribed and aligned to rebuild Croiset item 34313 for DECODE R2034.",
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "catalogue correction"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "R1942_contemporary.txt and R1942_decryption.md: complete contemporary Foreign Ministry decipherment covering the dispatch, with group 12 (893~ = hier, omitted in the clerk's fair copy) restored in R1942_decryption.md and R1942_translation.md.",
   "verification": [
+   "contemporary decipherment",
+   "key confirms",
    "historical consistency"
   ],
-  "notes": "The content is resolved from Sillem's 1890 account and explicit archival footnote. The nomenclator itself is not decoded group by group, so the exact Dutch plaintext remains open.",
+  "provenance": "mixed",
+  "key_file": "../toulon1803/key_item34313_stpetersburg.tsv",
+  "texts": [
+   {
+    "doc": "R1942",
+    "label": "DECODE R1942, Dirk van Hogendorp to Maarten van der Goes, St Petersburg, 5 July 1803 (No. 12)",
+    "transcription": "R1942_transcription.txt",
+    "contemporary": "R1942_contemporary.txt",
+    "decryption": "R1942_decryption.md",
+    "reading": "R1942_reading.md",
+    "translation": "R1942_translation.md",
+    "language": "nl",
+    "state": "read",
+    "read_share": 1.0,
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review",
+     "date": "2026-12-01",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Read as sentences in R1942_decryption.md (diplomatic spelling) and R1942_reading.md (modernised), against R1942_translation.md and the contemporary decipherment transcribed in R1942_contemporary.txt: the dispatch runs as continuous Dutch from 'Alle brieven worden hier geopend' to the request for a new cipher 'door eene secuure gelegenheid', with no unread place; group 12 (hier), left out by the clerk's fair copy, is restored from the alignment. A: coherent sentences. The modernised reading marks two forms as probable ({Suchtelen} for the clerk's Sugtelen, {tort}); they are spelling, not holes. Scans not seen by the reviewer; the 287-group alignment not re-checked."
+    },
+    "summary": "Hogendorp warns that all letters in St Petersburg are opened here, reports that Chancellor Vorontsov favors the British whereas Tsar Alexander I will not break with France, describes opening a secret channel to the Tsar through General Jan Pieter van Suchtelen for the commercial treaty, and warns at the close that he distrusts their cipher ('ons Cyffer')—citing the bribery of the Prussian minister's valet—and advises sending a replacement if a secure opportunity ('eene secuure gelegenheid') arises.",
+    "note": "Author note (the contributor's own model review for PR #1106, kept 1 Dec 2026 as an author note; not the reviewer's): grade A by Gemini 4 Carbon (for PR #1106; not a person), 2026-11-30: Read sentence by sentence against the contemporary Foreign Ministry decipherment on NL-HaNA_2.01.08_318 scans 0370-0371 and the 287-group alignment (R1942_alignment.tsv): all twelve sentences run as complete, grammatically continuous Dutch prose with zero unread lacunae (group 12, 893~ = hier, omitted in the clerk's fair copy, is restored in sentence 1). The automated lexicon score (0.263 on diplomatic-spelling R1942_decryption.md; 0.579 on modernised R1942_reading.md) is a lexicon-coverage artefact: lang/lexicons/nl.json.gz normalises ij -> ii (missing 1803 y-spellings schryven, vry, wonderlyk, dagelyks, by, Hy, my, Cyffer, mogelyk) and lacks standard diplomatic vocabulary (kanselier, minister, onderhandelingen, cijfer, kamerdienaar, traktaat, commercie, indiscretie, couvert)."
+   }
+  ],
   "credits": [
-    {"who": "sillem", "role": "key or decipherment used", "note": "Dirk van Hogendorp (1890) pp. 151-153: paraphrase of the subject, footnoted to ciphered dispatch no. 12", "date": "1890", "source": "J. A. Sillem, Dirk van Hogendorp (1761-1822) (1890), pp. 151-153"}
-  ]
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Foreign Ministry decipherment bound after the cipher (NL-HaNA_2.01.08_318 scans 0370-0371, Exh. 28 July 1803)",
+    "date": "1803-07-28"
+   },
+   {
+    "who": "sillem",
+    "role": "prior solution",
+    "note": "Dirk van Hogendorp (1890), pp. 151-153: paraphrase of the Vorontsov and Van Suchtelen paragraphs, footnoted to ciphered dispatch no. 12",
+    "date": "1890",
+    "source": "J. A. Sillem, Dirk van Hogendorp (1761-1822) (1890), pp. 151-153"
+   },
+   {
+    "who": "gemini4carbon",
+    "role": "transcription",
+    "note": "located and transcribed the contemporary decipherment (scans 0370-0371), re-transcribed all 287 marked cipher groups (scans 0368-0369), corrected the R1035 attribution to item 34313, and aligned the text",
+    "date": "2026-11-29"
+   }
+  ],
+  "notes": "Resolved in full from the contemporary Foreign Ministry decipherment on public Nationaal Archief IIIF scans NL-HaNA_2.01.08_318_0370-0371 (Exh. 28 July 1803), correcting the earlier attribution to DECODE R1035 (signed 5 August 1803) and supplying key entries for Toulon's reply DECODE R2034 of 30 July 1803."
  }
 }

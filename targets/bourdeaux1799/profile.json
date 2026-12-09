@@ -1,0 +1,370 @@
+{
+ "schema_version": 1,
+ "target": "bourdeaux1799",
+ "title": "Bourdeaux (Berlin) to Agent Van der Goes, 1799-1800 (NA 2.01.08 inv. 363): legation code key rebuilt from about 19 cipher/clear-copy pairs; 4 pre-registered tests (3 failed, 1 passed barely); 0224R read in part; identity tests of the Berlin table on letters of Oct 1796, Feb 1797 and Jan 1798 (inv. 252-254), same code by the bar",
+ "documents": [
+  {
+   "id": "na-20108-363-0224R",
+   "shelfmark": "Nationaal Archief, The Hague, 2.01.08 (Ministerie van Buitenlandse Zaken 1796-1810), inv. 363, scan 0224 right page",
+   "date": "1 Jul 1800",
+   "year": 1800,
+   "country": "Batavian Republic",
+   "route": "Berlin -> The Hague",
+   "language": "Dutch",
+   "pages": 1,
+   "read": "not read",
+   "cleartext_in_document": "none",
+   "places": {
+    "from": "Berlin",
+    "to": "The Hague"
+   },
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of this letter in the volume. Scan 0225 is a separate letter in French in invisible ink (lemon), which mentions Lombard and Haugwitz; a link to 0224R is a hypothesis only.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 78,
+    "distinct": 69,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcriptions/L0224-chiffre.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief scans (CC0 per Daniel's catalogue notes; licence not checked on the inventory page), not reproduced",
+    "image_quality": "good",
+    "notes": "Two blind passes by Claude Opus agents and an arbiter, rule frozen first (validation/REGLE-ARBITRAGE.md). Not checked by a person. The raw file has 81 tokens; the measuring script reads 78 because its pattern skips the 3 groups with the double-stroke mark (27\", 275\", 144\")."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "nomenclator",
+   "homophonic",
+   "syllabic"
+  ],
+  "summary": "Dutch legation code, two-part homophonic nomenclator: numbers of 1-3 digits, a superscript mark (= ~ v : + \" or none) naming an alphabetical section (+ A-C, 0 D, = G-M, ~ M-P, v R-V, : W-Z and countries, \" names); roughly 1.3 groups per word; syllables, nulls and several homophones for frequent words.",
+  "symbol_kind": "digits and symbols",
+  "distinct_symbols": "unknown",
+  "diacritics": {
+   "used": true,
+   "note": "Section marks written above the number."
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 509,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names",
+    "phrases"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "unknown",
+  "word_division": "kept",
+  "sibling_key": "Not Croiset item 34313 (12 shared codes, 0 agree). Same Berlin code in inv. 255 (1799) and inv. 256 (1800): held-out test passed barely on 7 Dec 2026 (dudout/berlin-table/). Possibly the same code as R1944 (inv. 257, 1801): the extended table scores 0.77 on 26 words there, not pre-registered; R1946 (toulon1803 alignment) disagrees, unsettled. Not R1941 (Spaen 1808): different system. Same Berlin code in inv. 252 (N° 78, 15 Oct 1796), 253 (N° 13, 25 Feb 1797) and 254 (N° 3, 16 Jan 1798): identity tests passed by the bar, one run each (dudout/berlin-1796-1798/); N° 34 (23 Apr 1796) indeterminate at 0.765. Weiler 1775 cipher book (NA 1.02.20 inv. 686): same dictionary, different edition (53 agreements against 1), not validated as a basis for extending the table."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "catalogue.json, research/leads.json, targets, open and closed PRs and issues of dbourdeau/cyphersolver searched 4 Dec 2026 (origin/main 0bf2c7e342): nothing on inv. 363. Related: targets/R1944 (inv. 257, 1801, read by Daniel). Tomokiyo Cryptiana index checked by a quick fetch: no page on Dutch ciphers found; not checked in depth.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "crib"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout chose the volume, set the rules (frozen rules, blind second passes, held-out letters, pre-registered tests with freetsa timestamps, 95 % rule) and authorised the model runs. AI agents transcribed, aligned, built the key, measured and wrote up. No person has checked the transcriptions, the key or the reading.",
+  "models": [
+   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout: transcription passes, alignments, table v3, measurements, write-up",
+   "Fable 5.2 (via API): independent key proposal (HIGH codes used in the R4 key) and the partial reading of 0224R; not reviewed by a person"
+  ],
+  "first_date": "2026-12-04",
+  "last_date": "2026-12-07"
+ },
+ "solution": [
+  {
+   "date": "2026-12-04",
+   "kind": "access",
+   "what": "Whole volume downloaded from the Nationaal Archief (232 views, 226 OK, 6 missing). Images kept private; none in this PR.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "transcription",
+   "what": "Cipher pages transcribed in two blind passes with an arbiter (agreement 93-99 %), rule frozen first; clear copies transcribed after the key was frozen for each test.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "crib",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "About 19 cipher/clear-copy pairs aligned group by group to the clear copy bound beside each cipher; tables v1 (247), v2 (193), v3 (417 codes).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "PREREG-N09: score 0.614, best of 200 permuted keys 0.351 (gap +0.263); thresholds 0.85 and +0.30.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "PREREG-L0109: score 0.698, best control 0.302 (gap +0.397); 63 words decoded.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "PREREG-L0127 (+ addendum): key v3 + Opus HIGH/MED; score 0.730, best control 0.200 (gap +0.530); 259 words decoded.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "key from source",
+   "what": "Key proposal from Fable 5.2 (API), HIGH codes only, merged with frozen table v3: 509 codes (154 v3, 355 Fable HIGH).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "PREREG-R4 on L0198: score 0.857 (36/42 words), best of 200 controls 0.395 (gap +0.462), 42 words decoded (minimum 40). One more wrong word gives 35/42 = 0.833, below 0.85. Passed barely; one short letter.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "0224R decoded with the validated key: 15 sure words of about 67 units (about 22 %; 31 % in the first 36 groups). The start reads as a notice about lemon-juice writing. Not a reading.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "literature search",
+   "what": "catalogue.json, leads.json, targets, PRs and issues of the repository: free. Cryptiana: quick check, nothing seen, not thorough.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "crib",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Seven more cipher/clear-copy pairs from NA 2.01.08 inv. 255 (1799: N° 1, 4, 28, 30, 41) and inv. 256 (1800: N° 60, 98) aligned and merged with the inv. 363 alignments: TABLE-BERLIN.tsv, 1,103 codes (436 HIGH). Development clear copies transcribed in one pass. dudout/berlin-table/.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "PREREG-BERLIN (+ addendum 'HIGH only', chosen after the leave-one-out development check, timestamped by DigiCert before the table freeze and before the held-out letter was opened; freetsa refused) on N° 26, inv. 256, 4 Mar 1800: score 0.875 (35/40), best of 200 controls 0.392 (gap +0.483), 40 decoded words (minimum 40). Passed barely.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "hypothesis",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Not pre-registered: the HIGH Berlin table on R1944 (inv. 257, 31 Jan 1801; Daniel's transcription, ^ read as v) scores 0.77 on 26 decoded words against the clear copy (best control 0.26-0.33 by seed). A hint that R1944 is in the same code. Counter-check on R1946 (toulon1803 alignment): 24 of 26 shared HIGH codes disagree; unsettled.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "verification",
+   "what": "Maintainer review (round 20): replayed the frozen held-out measurement (mesure_berlin.py on TABLE-BERLIN-H.tsv, N 26): score 0.8750, 40 decoded words, best of 200 controls 0.3922, gap 0.4828; rebuilt TABLE-BERLIN.tsv from the alignments to the frozen hash 7a91ca2f...; the pre-registration and addendum hashes match their DigiCert replies (08:19:53 and 08:41:40 GMT); replayed the R1944 hint (0.7692 on 26 words, gap 0.4615 with seed 1800). The HIGH-only switch was made after development scores (declared). Not checked: the images and the transcriptions.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "PREREG-252 (DigiCert 20:56:34 GMT), identity test of TABLE-BERLIN-H (436 HIGH codes, unchanged) on inv. 252, N° 34, Berlin 23 Apr 1796 (171 groups) against its period clear copy: score 0.7647, 51 decoded words, best of 200 controls 0.4200, gap +0.3447. Indeterminate by the bar (score under 0.85). Not a reading. dudout/berlin-1796-1798/.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "PREREG-252b (DigiCert 21:09:33 GMT) on inv. 252, N° 78, Berlin 15 Oct 1796 (300 groups): score 0.8701, 77 decoded words, best control 0.3143, gap +0.5558. Same code by the bar. Last 11 lines of the original are in clear and outside the measure. Not a reading.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "PREREG-253 (DigiCert 16:21:36 GMT) on inv. 253, N° 13, Berlin 25 Feb 1797 (355 groups): score 0.9208, 101 decoded words, best control 0.3103, gap +0.6104. Same code by the bar. Not a reading.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "PREREG-254b (DigiCert 15:46:56 GMT; PREREG-254 cancelled without a measurement by its own clause) on the end of the cipher of inv. 254, N° 3, Berlin 16 Jan 1798 (265 groups), against the whole clear copy: score 0.8861, 79 decoded words, best control 0.3418, gap +0.5443. Same code by the bar. Not a reading.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "PREREG-254c: extension of the Berlin table by 80 values aligned from nine cipher/clear-copy letters of inv. 254, tested once on held-out N° 76 (4 Sep 1798): score 0.7867 (bar 0.85), gap +0.489, coverage 0.301 -> 0.417, 75 words. Extension not validated; key.tsv unchanged.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "PREREG-254d: stricter extension rule on 11 letters of inv. 254 kept 5 codes; in-sample coverage gain +1.5 points against a bar of +5 on the held-out letter, so the measurement was not run and the extension was abandoned. The 5 codes are kept as candidates, not validated (inv254/CANDIDATES-NOT-VALIDATED-254d.tsv), outside key.tsv.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "sibling key",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Weiler 1775 cipher book (NA 1.02.20 inv. 686, Dutch legation at Constantinople) compared with the Berlin table under a pre-registration: 104 predictions, 53 right, best of 200 permuted books 1; indeterminate by its bar (0.70). Same dictionary, different edition (53 agreements against 1), not validated as a basis for extending the table. Book not in this repository.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "Maintainer review (round 22) of the inv. 252-254 identity tests: the table tested is TABLE-BERLIN-H.tsv (sha256 c6d91053...), the same file in every freeze list, not key.tsv; built on 1799-1800 letters, so the 1796-1798 letters are out of its training data. All 21 RFC 3161 imprints match the stamped files (TSA chain not verified). tools/holdout/check.py does not cover these tests (0 results); the order rests on the tokens, which precede the freezes by 1 to 9 minutes (so 'before any transcription' is the contributor's declaration), and the N° 13 and N° 3 results are not stamped. N° 78 was a second draw after N° 34 missed the bar. The four measurements replay to the stated figures (scores 0.7647, 0.8701, 0.9208, 0.8861). Not checked: the images and the transcriptions.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The clear copy of each letter is bound next to its cipher in inv. 363. Code values were aligned from about 19 pairs (tables v1-v3) and extended with HIGH codes proposed by Fable 5.2. The merged 509-code key was validated by one pre-registered held-out test (L0198: 0.857) after three failed tests.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.224,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "Counted 6 Dec 2026 from reading-0224R.md section 2 (bold = sure, braces = probable, brackets = restored, angle brackets = unresolved; punctuation marks not counted): 15 sure words of 67 word units = 0.224. All 15 are values of the key (key.tsv) that also stand with the same value in validation/TABLE-entrainement-v3.tsv (aligned from the clear copies, rule H): 6 labelled v3 in key.tsv (houden, de x2, troupes, ook, sterk) and 9 labelled fable-HIGH (zyn, met, geschreven, ik, dezelve, te, ter, van, der). Fable-only codes (-grond-) and probable words are holes (19 Nov 2026 rule). The 95 percent bar is not met.",
+  "first_break": false,
+  "verification": [
+   "independent clear copy",
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-04",
+   "verdict": "pass",
+   "notes": "Contributor's pre-registered held-out test on L0198 (not docs/_validate.py): score 0.857 >= 0.85, gap +0.462 over the best of 200 permuted keys (0.395), 42 decoded words >= 40. Passed barely: one wrong word more gives 0.833. Earlier tests failed: N09 0.614, L0109 0.698, L0127 0.730. One letter of 171 groups; not repeated.",
+   "model": "LCS of decoded words against the clear copy",
+   "tokens": 171,
+   "score": 0.857
+  },
+  "provenance": "project",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "date": "2026-12-04",
+    "note": "Found in his sweep of Nationaal Archief 2.01.08 and brought into the repository (PRs #1276, #1436 and #1462): inv. 363 and inv. 252-256 were not in catalogue.json, research/leads.json, any target or DECODE before (DECODE R1943-R1946 are inv. 325 and 257; Cryptoole RU1803-1 is inv. 318). Recorded as \"new cipher\" in the maintainer review of 8 Dec 2026, issue #1516; not \"with solution\", since no document is read."
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "Cipher pages transcribed, key rebuilt, tests pre-registered and measured, 0224R read in part, by Claude agents (Opus 5.5; Fable 5.2 for the key proposal and the 0224R reading) run by Brice Dudout. Not checked by a person. Scans: Nationaal Archief, 2.01.08 inv. 363, not reproduced.",
+    "date": "2026-12-04"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "Berlin table extended with inv. 255 and 256 (seven pairs), one pre-registered held-out test on N° 26 of inv. 256 (passed barely), R1944 hint; by Claude agents run by Brice Dudout. Not checked by a person. Scans: Nationaal Archief, 2.01.08 inv. 255 and 256, not reproduced.",
+    "date": "2026-12-07"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "Identity tests of the Berlin table on inv. 252 (1796), 253 (1797) and 254 (1798): cipher and clear-copy transcriptions, pre-registrations and measurements, by Claude agents run by Brice Dudout. Not checked by a person. Scans: Nationaal Archief, 2.01.08 inv. 252-254, not reproduced.",
+    "date": "2026-12-07"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "0224R: about 78 % of the words are not read; the second part (42 groups) builds no sentence",
+    "blocker": "too-short"
+   },
+   {
+    "item": "The key is validated on one short letter only; a second held-out letter is needed",
+    "blocker": "not-attempted"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "na-20108-363-0224R",
+    "label": "0224R, Berlin, 1 July 1800, Bourdeaux to Van der Goes (no clear copy)",
+    "transcription": "transcriptions/L0224-chiffre.txt",
+    "decryption": "reading-0224R.md",
+    "reading": "reading-0224R.md",
+    "translation": "reading-0224R.md",
+    "cipher_markup": "**",
+    "clear_markup": "{}",
+    "language": "nl",
+    "state": "decoded, not read",
+    "read_share": 0.22,
+    "summary": "A short letter marked Confidentieel. The first 36 groups read as a notice that the two inner faces are written with lemon juice and that the reader should hold them to the heat; the rest is said to be without value. The second part builds no sentence. This fits the neighbouring scan 0225 (a letter in French in lemon ink) but that link is a hypothesis.",
+    "note": "15 sure words of about 67 (0.22): partial reading, not a claim of reading.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Opus 5.5 (for Brice Dudout)",
+     "reader_kind": "model",
+     "independent": false,
+     "date": "2026-12-04",
+     "note": "reading-0224R.md read as Dutch against the key: the first part is coherent, the second part is only isolated words. Grade B: read in part at about 22 %, key validated barely on one letter, no person has checked it. Recorded by the preparing agent; not independent. Review round 10 lowered read_share to 0.09 counting the Fable-HIGH labelled codes as probable; ruled 6 Dec 2026 that the nine codes also stand in the aligned v3 table, so read_share is 0.22."
+    }
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image or derivative in the repository. Clear copies of the period are given as transcriptions (clairs/). Key licence CC BY 4.0."
+ }
+}

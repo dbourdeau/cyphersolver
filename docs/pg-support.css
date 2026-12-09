@@ -1,0 +1,8 @@
+/* support.html: the Ko-fi button and the card-refused box */
+body.pg-support .kofi{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.2rem;margin:1.6rem 0}
+body.pg-support .kofibtn{display:inline-block;font-family:var(--ui);font-weight:600;font-size:1.05rem;padding:.8rem 1.4rem;border-radius:999px;background:var(--gold);color:var(--gold-ink);text-decoration:none}
+body.pg-support .kofibtn:hover{filter:brightness(1.08)}
+body.pg-support .kofi span{font-family:var(--ui);font-size:var(--fs-ui);color:var(--muted);flex:1 1 18rem}
+body.pg-support .sbox{background:var(--panel);border:1px solid var(--rule);border-radius:var(--radius);padding:.9rem 1.2rem;margin:0 0 1.6rem}
+body.pg-support .sbox h3{margin:0 0 .4rem;font-family:var(--ui);font-size:var(--fs-sm);letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+body.pg-support .sbox p{margin:0}

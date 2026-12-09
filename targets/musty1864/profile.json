@@ -1,0 +1,270 @@
+{
+ "schema_version": 1,
+ "target": "musty1864",
+ "title": "Peter H. Musty's diary, Stark County, Ohio, 25 June - 16 Sept 1864 (catalogue 765): 21 entries in a figure code (1-9 = a e i o u l m n r), key recovered from the ciphertext alone",
+ "documents": [
+  {
+   "id": "musty1864",
+   "read": "read",
+   "shelfmark": "William L. Clements Library, University of Michigan, Peter H. Musty papers, 1859-1865 (M-4646.1), second diary, entries of 25 June - 16 Sept 1864 (scan PDF pages 2-12)",
+   "date": "25 June - 16 Sept 1864",
+   "year": 1864,
+   "country": "United States",
+   "route": "private diary, Greensburg, Ohio",
+   "language": "English",
+   "pages": 11,
+   "cleartext_in_document": "interspersed",
+   "length": {
+    "tokens": 828,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription_musty1864.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Scans supplied by the William L. Clements Library (13-page PDF), not online",
+    "image_quality": "good",
+    "notes": "Two blind AI transcriptions (no key, not seeing each other), aligned word by word: of 828 coded words, 718 with the same first reading (84 of them written differently in a noted alternative or the form of s), 32 compatible, 71 different, 7 read by one reader only. Settled: 657 same first reading and unchanged, 58 by a reader's alternative, 75 on the image, 38 by context; 43 words with the same first reading corrected on the image (21 of them Hattie). Counts by scripts/count.py. 913 tokens in all: 828 coded words, 56 plain words, 23 clock times, 6 number figures. length.tokens = coded words (words holding at least one figure 1-9 or the sign ş)."
+   },
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment of the diary found. The Clements Library blog (Jakob Dopp, 14 Feb 2018) decodes two words of Musty's letters of 1863 in the same system."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Nine letters (a e i o u l m n r) replaced by the figures 1-9 inside English words; every other letter, and word division, written plain.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 9,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "kept",
+  "notes": "distinct_symbols counts the nine figures; the other letters are plain. The writer has three forms of s (plain, a 2-like s, and ş), none of them a figure. Figures used as real numbers inside coded entries (clock times, Hattie's age 'an' = 18) are not marked. key_order: the five vowels in order, then l m n r."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "Jakob Dopp, Clements Library blog, 14 Feb 2018: the system ('numbers 1 through 9 corresponded to letters') and two words of a letter of 1863 (Mary Ernsburger, mother), giving 7 of the 9 values; not the diary. Catalogue 765 links the post and quotes the system and five values (1=a, 2=e, 4=o, 7=m, 9=r); our collision check read that catalogue row before the solve. The post itself was read in the Internet Archive copy of 16 Sep 2024, after the key had been recovered.",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling ordered the scans from the Clements Library and set the rules (blind double transcription, the key from the ciphertext, a held-out test). AI agents transcribed, recovered the key, settled and read the diary. No person has checked any of it.",
+  "tools": [
+   "PDFKit (renders and crops)",
+   "Python (scripts/solve.py, decode.py, count.py; verification/heldout_musty.py)",
+   "/usr/share/dict/words (web2)"
+  ],
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-02",
+  "last_date": "2026-12-02"
+ },
+ "solution": [
+  {
+   "date": "2026-12-01",
+   "kind": "access",
+   "what": "Scans of the diary supplied by the William L. Clements Library (13-page PDF; coded entries on pages 2-12).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "transcription",
+   "what": "Two AI readers transcribed pages 2-12 blind (no key, not seeing each other); aligned word by word (914 positions, 793 with the same first reading).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "solver",
+   "technique": [
+    "hill climbing",
+    "language-model scoring"
+   ],
+   "what": "scripts/solve.py: letter for each figure 1-9 hill-climbed over the 591 agreed words holding figures, scored by the number of decoded words in /usr/share/dict/words; 40 random starts. All 40 starts reach a e i o u l m n r, 527 of 591 words in the list; any single change costs 22 to 149 words.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "reading",
+   "what": "First settlement of the readers' differences (by a reader's alternative that decodes to English, by context, and 7 words on the image) and a first reading of all 21 entries. Many readers' errors left in the plain letters (Haltie, hame, fsrst).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "literature search",
+   "what": "Clements Library blog post (Jakob Dopp, 14 Feb 2018), linked from catalogue 765, read in the Internet Archive copy of 16 Sep 2024: the system and seven values (a1 e2 o4 u5 m7 n8 r9) from two words of a letter of 1863. No edition of the diary found. Read after the key was recovered; all seven values agree.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "verification",
+   "what": "Every doubtful word looked at on enlarged crops of the scans: 92 changes, 79 checked on the image; 43 words with the same first reading from both blind readers corrected (21 Hattie, from the writer's unlooped t); 828 coded words, 9 left doubtful.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "prediction",
+   "technique": [
+    "hill climbing",
+    "statistical test"
+   ],
+   "what": "Held-out test H1 (verification/): key recovered by the same hill-climb from pages 2-6 only (271 agreed words), frozen (manifest e2de0b21...9601d66, FreeTSA RFC 3161 stamp 03:05:21 UTC 3 Dec), then measured once on pages 7-12 (320 agreed words): 290 decode to words (0.906); best of the other 362,879 assignments of the nine letters 0.791, median 0.191; pass mark 0.75 and rank one, fixed first. Validated. The answer was known before the test, so it shows the key is not fitted to the text it was found on; it is not a blind solution.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 3447 tokens, 35 types, en-modern order 4: reading -2.184 per letter; random keys -7.21 (z 7.5); key annealed onto shuffled ciphertext best -4.251 (mean -4.296, z 85.4); annealer on the real text -2.208. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Integration of PR #1200 (Claude, AI agent, for Daniel Bourdeau, maintainer review round 5): merged as sent, with commit 457a67ca10 (prior_solution found before attempt; catalogue 765 quoted the system and five values before the solve, none given to the solver). Read bar re-measured with scripts/count.py: 819 of 828 coded words (0.989); with every gloss of a writer's slip or split word also counted as a hole, 795 of 828 (0.960). The decode script reproduces decryption_musty1864.txt. Reading review A recorded.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "verification",
+   "what": "Write-up (docs/musty1864.html), results and catalogue ledgers: catalogue entry 765 removed (read here) and archive request ar-349 closed; the page states the contamination answer (prior_solution found before attempt, not used) and the held-out test with its limits.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-02",
+   "model": "en-modern",
+   "file": "validation.tsv",
+   "tokens": 3447,
+   "types": 35,
+   "tokens_per_type": 98.49,
+   "score": -2.184,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.21,
+     "sd": 0.672,
+     "max": -5.523,
+     "z": 7.5,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -4.296,
+     "sd": 0.025,
+     "max": -4.251,
+     "z": 85.4,
+     "p": 0.1429
+    }
+   },
+   "power": -2.208,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.184; polyphony 0.0; 39 unread tokens left out; annealer on the real text from random keys reached -2.208"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The nine figure values were hill-climbed from the agreed blind transcription against an English word list, with no values given to the solver (the system and five values were already quoted in catalogue 765, which our collision check read before the solve); they agree with the seven values the Clements Library published in 2018 from Musty's letters, and a key recovered from June-July alone read the August-September entries (held-out test H1).",
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read_method": "measured",
+  "fraction_read_source": "scripts/count.py: 819 of 828 coded words read; 9 doubtful coded words counted as holes; clock times, number figures and plain words not counted.",
+  "fraction_read": 0.989,
+  "codes_open": {
+   "open": 0,
+   "total": 9,
+   "tokens_open": 0
+  },
+  "verification": [
+   "key confirms",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "note": "Andrew Beling, with AI agents: key recovered from the ciphertext alone and the 21 coded entries of the diary read",
+    "date": "2026-12-02",
+    "source": "PR #1200 (dbourdeau/cyphersolver)"
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "note": "Andrew Beling, with AI agents: pages 2-12 transcribed twice, blind, and settled on the scans supplied by the Clements Library",
+    "date": "2026-12-02",
+    "source": "PR #1200 (dbourdeau/cyphersolver)"
+   },
+   {
+    "who": "dopp",
+    "role": "prior solution",
+    "note": "Clements Library blog, 14 Feb 2018: the system of Musty's code and two decoded words of a letter of 1863 (seven of the nine values); not the diary",
+    "date": "2018-02-14",
+    "published": true,
+    "source": "https://clements.umich.edu/civil-war-era-valentines-day-print-in-the-peter-h-musty-papers/"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "catalogue 765 (Clements Library sweep, research/us_clements/, Oct 2026)",
+    "date": "2026-10-28"
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "musty1864",
+    "label": "Musty's diary, 25 June - 16 Sept 1864: the 21 coded entries",
+    "transcription": "transcription_musty1864.tsv",
+    "decryption": "decryption_musty1864.txt",
+    "reading": "reading_musty1864.txt",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.989,
+    "cipher_words": 828,
+    "holes": 9,
+    "summary": "A young man at home in Stark County, Ohio, in the summer of 1864 records his courtship of Hattie: rides to Uniontown, East Liberty and Massillon, the Fourth of July at Massillon, an album given on her eighteenth birthday, singing school and woods meetings, Curly's return from Camp Chase, the National Guards' return from the war (late August), Hattie's fever and a war meeting (early September), and the hour he got home most nights.",
+    "note": "read_share = scripts/count.py over coded words; the writer's spellings are kept with the intended word in [ ].",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5)",
+     "reader_kind": "model",
+     "date": "2026-12-03",
+     "note": "Read reading_musty1864.txt entry by entry as English sentences against decryption_musty1864.txt and the transcription: coherent throughout (rides to Uniontown, East Liberty and Massillon, the Fourth of July, the album for Hattie's birthday, woods meetings, Camp Chase, the National Guards' return, Hattie's fever), with the writer's spellings kept and glossed. Re-measured: 819 of 828 coded words read (scripts/count.py); the 9 doubtful words are names or single words. Even counting as holes all 24 further places where the reading glosses the decode (writer's slips such as nee [see], se [see], Ge [Get], an [18], and the words split at line ends), 795 of 828 (0.960) stay above the bar. 113 coded words rest on one agent's settlement with the key in view (75 on the image, 38 by context); no person has checked the scans."
+    }
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No person has checked the transcription or the reading. The system and seven values were published in 2018 (blog post above), read after the key was recovered."
+ }
+}

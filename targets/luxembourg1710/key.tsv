@@ -1,0 +1,206 @@
+# Nomenclator of the chevalier de Luxembourg's letter of 23 May 1710 (Cambrai, Le LABO, Ms 49): key PROPOSED by Claude Fable 5.2
+# (Anthropic), one independent API run on 3 Dec 2026, from the contemporary decipherment read as one continuous text over the whole
+# cipher (C1-U10; see alignment.tsv). Not reviewed by a person. Not tested blind: the whole letter was used to build it.
+# status: sure = N occurrences (count in column 4), same value, consistent with the gloss; single = one occurrence, value = the
+# part of the gloss between two sure groups; uncertain; unresolved; conflict; number in clear (not a code group).
+# u/v and i/j are not distinguished. Values in the spelling of the gloss, without accents. 198 groups: 93 sure, 82 single,
+# 13 uncertain, 7 unresolved, 1 conflict, 2 numbers in clear. Licence CC BY 4.0 (Brice Dudout, L'Europe chiffrée).
+group	value	status	occurrences	lines	note
+1	arm	sure	2	C4,C17	
+2	pas	sure	4	C5,C18,U3,U5	
+4	siege	single	1	U4	
+5	n	sure	5	C24,U1,U2,U6,U9	
+6	ro	sure	3	C7,C12,C16	
+8	l	single	1	C2	
+9	vo	sure	2	U1,U9	vo (U9 l'a-vo-it); so U1 reads 'nous vo-y-ant', not 'croyons'
+12		unresolved	1	U1	
+13	i	uncertain	2	C2,U10	i (l-i-b-e-r-te, C2); sense not confirmed in U10
+15	ag	single	1	C11	
+21	ent	single	1	C21	
+22	x	sure	2	C8,C12	
+26	troup	single	1	C27	
+27	jusques	sure	2	C12,C21	
+32	tion	single	1	C27	
+34	quelque	single	1	C23	
+35	b	single	1	C17	
+36	des	sure	2	C20,C27	des; C27 cipher 'les troupes des ennemies', gloss 'troupes ennemies'
+42	au	sure	4	C5,C7,C12,U6	au/av (au-x, au-jourd'hui, av-ant); u = v
+44	r	sure	3	C3,C9,C16	r (cou-r-er-s, victoi-r, soi-r); in C16 followed by 95 = r (doubled r unexplained)
+46	a	sure	6	C20,C21,C21,C24,U2,U4	
+48	va	single	1	U4	
+49	s	single	1	C19	
+51	fut	uncertain	2	C4,U2	C4 '(armée) fut'; in U2, after 407, sense not confirmed
+52	de	sure	8	C2,C10,C22,C23,C26,U2,U4,U7	
+54	croi	sure	2	C15,U3	
+56	en	sure	2	C19,U9	
+59	quo	single	1	U9	
+62	et	sure	7	C5,C5,C11,C15,C20,U2,U7	
+67	le	sure	2	C2,U4	
+69	grande	sure	2	C17,U2	
+73	ma	sure	2	C7,C12	
+74	lu	single	1	U8	
+76	veu	single	1	C6	
+78	celles	single	1	C20	
+79	de	uncertain	2	C2,C17	end of 'faire' in C2? / '(qu'il y a) de' in C17: uncertain
+80	r	sure	2	C12,U10	
+85	ment	sure	2	C5,C11	
+88	po	single	1	C21	
+92	co	sure	4	C15,C23,C26,U6	
+94	dui	uncertain	1	C15	
+95	r	sure	9	C3,C7,C13,C16,C21,C26,C26,C27,U6	
+96		unresolved	1	C8	C8: one group more than the gloss, between 'espère' and 'une pleine victoire'
+97	s	single	1	C17	
+98	s	sure	4	C15,C20,C23,U8	
+100	u	sure	3	U1,U4,U6	u/v (Do-u-ay, co-u-vert)
+101	estre	single	1	C25	
+102	d	sure	2	C7,C23	
+104	s	sure	2	C3,C13	
+108	ne	sure	7	C9,C10,C18,U2,U8,U9,U10	ne (7 times); in U10 after c-r the value 'ne' does not give 'cru': unresolved there
+111	er	sure	7	C3,C4,C10,C17,C23,C24,U8	
+113	puisse	uncertain	1	C2	C2: 'puisse faire' (113.263.79) not resolved group by group
+114	avec	sure	4	C2,C10,C13,U2	
+116	lle	single	1	C14	
+117	ra	sure	3	C7,C21,U9	
+121	vous	sure	3	C9,C11,C22	
+125	de	sure	2	C3,C10	
+126	nu	single	1	U5	
+127	st	single	1	U7	st (il re-st-e); single if the first group of C18 is 137
+128	assur	single	1	C26	
+131	sa	sure	2	C5,C23	
+132	re	sure	8	C4,C6,C8,C11,C15,C24,U6,U7	
+136	ourd	single	1	C5	
+137	e	sure	4	C4,C18,C21,U7	e; counts the first group of C18 read 137 instead of 127 (ink blot): correction PROPOSED by the key, to check on the original
+138	soi	sure	2	C16,U3	
+139	ce	sure	5	C16,C22,U2,U8,U8	
+141	na	sure	2	C11,C27	
+147	s	sure	2	C8,C11	
+152	pe	sure	2	C8,C18	
+153	encore	single	1	U7	
+154	s	single	1	C11	
+156	156	number in clear	1	C13	NOT a code group: strength written in clear in the cipher (156 battalions)
+157	che	sure	4	C7,C12,C25,U6	
+158	go	single	1	C10	
+159	z	single	1	C26	
+160	vos	single	1	C3	
+163	ve	sure	2	C11,U6	
+165	la	single	1	U8	
+167	l	single	1	C4	
+168	son	single	1	U4	
+169	trouv	single	1	C24	
+170	tra	sure	2	C9,C24	
+171	tra	single	1	U4	
+172	y	sure	3	C21,U1,U4	
+174		unresolved	1	U10	
+175	e	single	1	C3	
+177	nouvelle	single	1	C19	
+178	me	sure	3	C9,C22,C22	
+184	M. le maréchal de Villars	sure	2	C6,C20	name: 'M. le maréchal de Villars' (C6 and C20)
+185	quoy	single	1	C6	
+187	donn	single	1	C21	
+194	en	sure	2	C1,C9	
+200	main	single	1	C6	
+201	par	single	1	C3	
+202	l	sure	2	C22,C24	
+206	aussi	single	1	C17	
+207	icy	single	1	C16	
+208	pres	single	1	C21	
+210	t	sure	4	C5,C10,C22,C25	
+211	plei	single	1	C9	
+212	leur	single	1	U3	
+213	tout	single	1	C25	
+214	su	sure	2	C10,C17	
+216	r	sure	2	C14,U3	
+217	s/es	sure	11	C8,C13,C16,C20,C25,C27,U1,U3,U4,U5,U7	plural or final mark: s or es (bataillon-s, troup-es, leur-s, difficulte-s)
+220	les	sure	6	C5,C14,C16,C24,C27,U3	
+225	blee	single	1	C4	
+226	es	sure	2	C9,C27	
+227	dans	uncertain	2	C1,C27	C1 (before 'en attendant') and C27 ('est 227 les troupes'): 'dans' fits C27, not C1; in effect unresolved
+228	e	single	1	C8	
+230	un	sure	3	C3,C8,U6	un (C3, C8 un-e, U6); U6 gloss 'l'avant', cipher 'un avant-chemin'
+233	a	sure	7	C13,C22,C24,C25,C26,U1,U5	
+234	234	number in clear	1	C13	NOT a code group: strength written in clear in the cipher (234 squadrons)
+235	atten	sure	2	C1,C14	
+239	quilya	uncertain	1	C17	C17: 'qu'il y a' (single, from the gloss)
+242	b	single	1	C2	
+249	je	uncertain	2	C8,C20	C8 gloss 'il', C20 gloss 'je'; 262 = il is sure (5 times), so 'je' is the likelier value
+259	ennemi	sure	5	C8,C12,C20,C27,U5	
+262	il	sure	4	C6,C23,C25,U6	
+263	toi	uncertain	2	C2,C9	C9 vi-c-TOI-r; in C2 inside 'puisse faire': incompatible, the cut of C2 is open
+266	se	sure	5	C15,C18,C21,U5,U9	
+269	plus	sure	3	C2,C10,U9	
+270	que	sure	4	C2,C20,U5,U8	
+271	c	sure	3	C9,C10,U10	
+274	ant	sure	2	U1,U6	ant/an: U6 av-ANT-chemin, U1 vo-y-ANT
+276	te	sure	4	C3,C16,C18,C27	
+279	i	sure	2	C5,C14	
+285	cul	single	1	C16	
+286	mand	single	1	C23	
+289	ent	sure	3	C4,C12,U3	
+291	n	uncertain	1	C15	
+297		unresolved	1	U1	
+307	do	sure	3	C14,C15,U4	
+312	etbeaucoupd	uncertain	1	C13	C13: stands for 'et beaucoup d'' by the gloss (single)
+313		unresolved	1	U10	
+314	ro	single	1	C18	
+319	as	sure	2	C4,C7	
+321	hi	single	1	C3	
+323	ns	sure	3	C12,C14,C27	
+327	dant	single	1	C2	
+330	un	single	1	C17	
+336	ui	sure	2	C5,C9	ui/vi (vi-ctoire, aujourd'h-ui); u = v
+337	tten	single	1	C23	
+340	gu	single	1	U9	
+341	di	single	1	C25	
+342	e	uncertain	1	C4	C4: e (armé-e) or fu(t); not settled
+345	ha	single	1	C25	
+349	je	sure	3	C2,C4,U2	je/ie (je, ent-ie-rement); i = j
+351	on	sure	3	C15,C19,C26	
+356	lon	single	1	U9	
+359	ta	sure	2	C10,U5	
+360	chevaux	single	1	C14	
+364	que	sure	5	C11,C20,C22,C26,U3	
+365	ut	sure	2	C19,U7	l'a-UT-re (U7); bo-UT (C19) if 394 = bo
+368	nt	sure	2	C16,C18	
+369	qui	sure	2	C14,U8	
+373	for	single	1	U2	
+375	ce	single	1	C11	
+376	s	sure	2	C12,C18	
+378	qui	single	1	C9	
+379	e	sure	6	C6,C7,C17,C24,C26,U9	
+380	te	single	1	C23	
+384	ti	sure	2	C14,C18	
+391	d	single	1	C11	
+392	esper	sure	2	C19,U8	
+394	bo/a	uncertain	3	C19,U1,U2	C19 'venir à bout': ven-ir-[a]-BO-ut (365 = ut, as in U7) or a (then 365 = bout/ut in conflict). U1-U2: 394.5 twice = bo-n or a-n; passage not read
+397	ten/ven	conflict	2	C19,C22	CONFLICT: C19 'en VEN-ir' / C22 'rapor-TEN-t'; one of the two glosses is not literal, or the cut is wrong
+400	fe	single	1	U3	
+405	luy	single	1	C21	
+407		unresolved	1	U2	
+408	mais	sure	2	C18,C25	
+410	it	sure	5	C7,C15,C17,U5,U10	it (dro-it, do-it, nu-it, avo-it); C15 cipher 'la do-it conduire', gloss 'doivent'; C17 subs-it-er
+411	i	single	1	C24	
+412	mi	sure	2	U6,U7	
+415	la	sure	6	C6,C15,C26,U5,U7,U9	
+418	de	single	1	C6	
+421	honneur	single	1	C22	
+423	ir	single	1	C19	
+427	et	sure	2	C8,C13	
+428	fait	sure	4	C6,C11,C22,U8	
+432	sur	single	1	C7	
+433	in	sure	2	U3,U4	
+437	diffi	single	1	C16	
+438	escadron	single	1	C13	
+441	quil	sure	4	C7,C15,C23,C24	
+443	nous	sure	5	C12,C14,C19,C26,U1	
+449		unresolved	1	U1	
+452	apres	sure	2	C6,C12	
+460	cau	single	1	C5	
+465	defen	single	1	U8	
+467	resolu	single	1	C25	
+474	ieur	single	1	U3	
+476	cou	single	1	C3	
+478	les	sure	3	C19,U5,U7	les (C19, U5); U7 gloss 'des', cipher 'les demi-lunes'
+487	ti	single	1	C10	
+488	sem	single	1	C4	
+491	bataillon	single	1	C13	
+493	ont	single	1	U5	

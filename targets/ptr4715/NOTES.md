@@ -1,6 +1,30 @@
 # Document in cipher with an English cover, AGS Patronato Real (Unsolved Catalogue no. 625)
 
-Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked)
+Status: no write-up (found already solved: John Stile to Henry VIII, 21 March 1514, deciphered and printed by
+Bergenroth, CSP Spain ii (1866) no. 165; Tomokiyo marks it solved; catalogue 625 removed 30 Nov 2026; nothing
+added here beyond the identification and the corrected date)
+
+## Found already solved (30 Nov 2026)
+
+- **What it is.** AGS PTR,LEG,54,DOC.13 (PARES 2208053) is **John Stile, English ambassador in Spain, to
+  Henry VIII, 21 March 1514**, in an English-language simple-substitution cipher (one sign per letter, words
+  separated). The "sobre inglés" of Paz is the English endorsement; Paz's "Ni descifrado" means only that no
+  decipherment is filed with the leaf.
+- **Printed.** G. A. Bergenroth deciphered it and printed it in English: *Calendar of State Papers, Spain*, vol. 2
+  (1866), no. 165, pp. 208 ff., ref. "S. E. Pat. Re. T. c. I. L. 5. f. 18" (the docket mark T.c.Y.5 seen on 44v)
+  ([BHO, CSP Spain ii pp. 201-214](https://www.british-history.ac.uk/cal-state-papers/spain/vol2/pp201-214)). His
+  note calls the cipher "of the rudest and simplest kind imaginable" and the paper "much mutilated". Also in
+  *Letters and Papers, Henry VIII*, vol. 1 (2nd ed.)
+  ([BHO pp. 1194-1212](https://www.british-history.ac.uk/letters-papers-hen8/vol1/pp1194-1212)).
+- **Tomokiyo.** His unsolved list carries the item under "A Spanish Letter (1504?) Solved": "In 2023, I found this
+  was an English cipher, deciphered in the nineteenth century (John Stile, 21 March 1514)". The repository's own
+  snapshot (`unsolved.htm`, root) has this note; the vetting of 2 Nov 2026 did not grep it, nor Bergenroth vol. 2.
+  His `code/henryvii.htm` links PARES 2208053 to the two calendars.
+- **Date.** 1514, not "late 15th / early 16th c." (Paz's neighbours misled the first estimate).
+- **How it was found.** The lead harness's skeptic stage (Claude Opus 5.5), in a blind test of the harness on
+  already-vetted rows (`research/harness/gold/run_2026-11-30/`, `stages_run1/skeptic/12.json` on branch
+  `harness-mvp`); the main session checked the Tomokiyo note in `unsolved.htm`. Bergenroth's text was not compared
+  with the cipher here.
 
 Blocked on images, for now: PARES (pares.cultura.gob.es) has answered 429 Too Many Requests to every request
 from this machine since 26 Oct 2026 21:00 UTC, in curl and in the built-in browser alike, so the record could not
@@ -54,13 +78,21 @@ cipher piece with an English cover; its only "letter without date ... decipherin
 Spain i itself (1862) was not grepped: no full-text copy turned up on archive.org (the `dli.ministry.01111` file is a
 fragment). Bergenroth calendared only what he could read, so an item Paz still called "Ni descifrado" in 1912 is
 unlikely to be in it, but this is unconfirmed. Not on DECODE; not in the repo before this folder.
+**Overtaken 30 Nov 2026:** the letter is in CSP Spain **vol. 2** (1866), no. 165, as Stile to Henry VIII, 1514 (see
+"Found already solved" above); the 1504 filing and the Puebla neighbours pointed the search at the wrong volume.
 
 ## Remaining gaps
 
-- The whole document: needs-physical-access, temporarily. PARES is rate-limiting this IP; the item is very
-  likely digitised (PTR England legajos are imaged on PARES), so this is a retry, not an archive order.
+- Alignment of Bergenroth's printed text with the cipher (no key rebuilt here): not attempted; the target is closed
+  as found already solved, and the work left would only be transcription against a known plaintext (lowest priority
+  under README Conventions). PARES answered 429 again on 30 Nov 2026.
+
+(Earlier, 27 Oct 2026: "The whole document: needs-physical-access, temporarily", a PARES rate limit. The catalogue
+vetting of 2 Nov 2026 saw images 1-4 from another network.)
 
 ## Escalation
+
+Closed 30 Nov 2026 as found already solved (above); the steps below were the plan while the item looked unread.
 
 - Siblings: map no. 4715 on PARES first, then compare with catalogue 615/616 (PTR 52 DOC.124 and DOC.47).
 - Clear pages: the English cover may carry an address or docket naming writer or recipient.

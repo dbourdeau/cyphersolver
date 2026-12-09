@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "target": "maury1864",
+  "title": "Maury to Beauregard, Mobile to Tuscumbia, 13 November 1864 (Rosenbach AMs 434/16)",
+  "documents": [
+    {
+      "id": "rosenbach-1864-11-13",
+      "read": "read",
+      "shelfmark": "Rosenbach, The telegraphic history of the Civil War, 1861–1865, AMs 434/16, telegram of 13 November 1864",
+      "date": "13 Nov 1864",
+      "year": 1864,
+      "country": "Confederate States",
+      "route": "Mobile to Tuscumbia, Alabama",
+      "places": {
+        "from": "Mobile, Alabama",
+        "to": "Tuscumbia, Alabama"
+      },
+      "language": "English",
+      "pages": 1,
+      "cleartext_in_document": "mostly clear",
+      "plaintext": {
+        "location": [
+          "interlinear",
+          "printed edition"
+        ],
+        "source": "Unattributed interlinear notes on the telegram; partial readings published by the Rosenbach in 2014. A contemporary relay to S. Cooper dated 14 November gives the sense in different words (Official Records, series I, XLV/1, p. 1206).",
+        "partial": true
+      },
+      "length": {
+        "tokens": 34,
+        "distinct": 20,
+        "unit": "letters",
+        "measured": true,
+        "file": "ciphertext.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://civilwar.rosenbach.org/?p=4372",
+        "corrections": 3,
+        "image_quality": "fair",
+        "notes": "The two corrected Xs are independently clear. The last sign of group 4 was K/W to the independent reader, and A/H in the third group was initially read H by that reader."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "polyalphabetic"
+    ],
+    "summary": "Vigenère with the known Confederate keyword COMPLETEVICTORY, continuous across the cipher groups. Only cipher letters advance the key.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 20,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "keyword-derived",
+    "word_division": "partial",
+    "sibling_key": "The same key fits 47 of 57 letters in the first nine groups of the separate Maury–Taylor telegram of 22 November (Rosenbach AMs 434/16)."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "in print",
+      "where": "Beauregard relayed the meaning to Cooper on 14 November 1864. Interlinear pencil and the Rosenbach exhibit preserve earlier readings.",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "known plaintext",
+      "published key"
+    ],
+    "attack": "published key",
+    "human_role": "Andrew Beling directed the search. AI agents transcribed the page, tested the historical keyword and compared an independent reading of the signs.",
+    "models": [
+      "AI agents"
+    ],
+    "tools": [
+      "check.py (Vigenère decryption, re-encryption, independent telegram comparison)"
+    ],
+    "last_date": "2026-12-06"
+  },
+  "solution": [
+    {
+      "date": "2026-12-06",
+      "kind": "transcription",
+      "what": "Compared the five groups with the Rosenbach transcription. Two Xs were independently visible and the W reading was compatible with a second reader’s K/W.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-06",
+      "kind": "verification",
+      "what": "All 34 corrected signs re-encrypt with COMPLETEVICTORY. A relay dated the next day confirms the meaning. On a separate telegram the same rule agrees with an earlier decipherment at 47 of its first 57 positions.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "already solved",
+    "key": "recovered",
+    "method": "read after matching with key from external sources",
+    "first_break": false,
+    "method_basis": "The known Confederate keyword applied to the original fixes the exact five groups. Earlier interlinear handwriting, the published exhibit glosses and the contemporary relay already give the substance.",
+    "contribution": [
+      "transcription"
+    ],
+    "fraction_read": 1.0,
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Seven cipher words in five groups, all readable under the continuous key; the diplomatic reproduction contains 34 cipher letters.",
+    "verification": [
+      "key confirms",
+      "historical consistency"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "ajbeling",
+        "role": "new cipher",
+        "note": "Introduced this already-read Rosenbach telegram to the ledger.",
+        "date": "2026-12-06"
+      },
+      {
+        "who": "ajbeling",
+        "role": "transcription",
+        "note": "Revised transcription with AI agents; checked the keyword and identified the contemporary relay.",
+        "date": "2026-12-06"
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "Beauregard’s dated relay to S. Cooper gives the substance of Maury’s message. The source sheet also has anonymous interlinear notes of undetermined date. The Rosenbach published a transcription and partial plaintext in 2014.",
+        "source": "https://civilwar.rosenbach.org/?p=4372"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "rosenbach-1864-11-13",
+        "label": "Maury to Beauregard, 13 November 1864",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "language": "en",
+        "state": "read",
+        "read_share": 1.0,
+        "cipher_words": 7,
+        "holes": 0,
+        "summary": "A member of the Signal Corps has gone into Memphis on sick leave knowing the cypher key word and signals.",
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 17)",
+          "reader_kind": "model",
+          "date": "2026-12-05",
+          "note": "Read the decryption as sentences: a member of the Signal Corps of the district has gone into Memphis on sick leave and knows the cypher key word and signals. Coherent throughout; every cipher group deciphers under the continuous keyword and the check.py replay reproduces 34/34. The sense was already known (interlinear notes, Rosenbach 2014, Beauregard's relay of 14 Nov), so this is a read with a known key, not a first reading. Letter-level doubts (group 4 W against K, group 3 A against H) are recorded in NOTES and each alternative gives a non-word."
+        }
+      }
+    ],
+    "key_file": "key.md"
+  }
+}

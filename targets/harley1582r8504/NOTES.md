@@ -36,6 +36,15 @@ The texts entry was marked read but points at a one-word file (`plaintext.txt`: 
 sentences. Relabelled **not prose** in `profile.json`, with a note: the letter is clear and its one cipher word is
 deciphered. Class and fraction unchanged.
 
+## Key replay (1 Dec 2026)
+
+`replay.py` lets `python docs/_replay.py harley1582r8504` apply the key rebuilt in
+`targets/harley1582r8500/key.tsv` (one sign, one letter, the first value of a cell) to `ciphertext.txt` and compare it
+with `plaintext.txt`. Five of the seven signs (E, x, h, 6, II) give p, i, n, e, s, all as read. Π and ρ are not in
+key.tsv, so the key gives *p?in?es*; the r and c were read from the word and were not marked. Two brackets added to
+`plaintext.txt` (*p[r]in[c]es*) with a header comment; no letter changed. Replay: reproduces (every difference marked).
+The check is weak: one word, and two of its seven letters come from the word itself.
+
 ## Remaining gaps
 
 None in the cipher. The clear text is only roughly transcribed (not cipher).

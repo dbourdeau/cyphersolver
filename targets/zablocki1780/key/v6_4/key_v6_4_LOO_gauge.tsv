@@ -1,0 +1,8 @@
+# leave-one-out gauge for key v6.4 (training only; no claim; not a held-out test). scorer_A.py md5 f6159b86220f9c0ecd87148df6452108, read-only, python3 -I -B, --no-controls, no --glimpse. cipher/clear = the frozen scorer inputs (No 301: zablocki_test_301/in; No 303: zablocki_test_1793/in). R = S+P hits / scored groups, strict. The reading contexts stay in both leave-one-out keys: the readers never saw No 301 and their key (v6.3) did not hold it, so the No 301 line is clean of No 301; their key did hold No 303, so the No 303 line is not fully clean.
+despatch	key	kind	scored_groups	SP_valued	SP_hits	R_hit_rate	precision	short_out_groups	short_out_valued	short_out_hits	short_out_hit_rate	short_out_precision
+No301	key_v6_3.tsv	baseline(frozen_held-out_result_reproduced)	403	360	347	86.1%	96.4%	220	177	169	76.8%	95.5%
+No301	key_v6_4_LOO_wo301.tsv	leave-one-out(=v6.3+reading_contexts)	403	366	353	87.6%	96.5%	220	183	175	79.5%	95.6%
+No301	key_v6_4.tsv	training_fit(circular,not_a_gauge)	403	378	365	90.6%	96.6%	220	195	187	85.0%	95.9%
+No303	key_v6_3_LOO_wo303.tsv	v6.3_leave-one-out(frozen_gauge_reproduced)	381	329	312	81.9%	94.8%	216	164	154	71.3%	93.9%
+No303	key_v6_4_LOO_wo303.tsv	leave-one-out	381	337	323	84.8%	95.9%	211	167	160	75.8%	95.8%
+No303	key_v6_4.tsv	training_fit(circular,not_a_gauge)	381	348	335	87.9%	96.3%	209	176	170	81.3%	96.6%

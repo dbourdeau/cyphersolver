@@ -1,0 +1,173 @@
+{
+ "4016": {
+  "date": "2026-12-05",
+  "by": "dbourdeau, project session 5 Dec 2026 (Claude Opus 5.5 subagent, batch spanish)",
+  "verdict": "read",
+  "seen": {
+   "kind": "scan",
+   "where": "PARES 3911018 (AHNOB, OSUNA, leg. 14), images 17, 18, 95, 96 and 97 viewed at 2700 x 1960 px (PARES zoom 10, the largest it serves), 5 Dec 2026; images 19-21 downloaded",
+   "extent": "Three royal letters with cipher passages: El Pardo 16 Nov 1617 (original image 17, duplicate image 18, about 8 lines of cipher each), Madrid 11 Apr 1618, Madrid 21 Dec 1619 (second system); copy-book images 95-97",
+   "cipher": "System A: numbers 2-99, three-digit codes (410, 747) and letter groups (ed, hur, fer, ter, gin, pen) inside clear Spanish. System B (21 Dec): numbers with syllable groups zan, gen, ven, fen, san, gon, car, cor. The duplicate of 16 Nov 1617 (image 18) has the decipherment written in its margin, partly in the gutter ('Residente de [Vene]cia para la Princesa de [Sti]llano ... Sabioneda ...')."
+  },
+  "prior_art": {
+   "decode": "decode_search.py 'Osuna', 'Felipe III': 0 records; 'Philip III': one unrelated BNE ms. 994 record (Valle de la Cerda).",
+   "tomokiyo": "cryptiana spanish4.htm (ciphers under Philip III and the 17th century) read: no Osuna, Sabbioneta or Stigliano letters, no reversed-digraph system.",
+   "lasry": "cryptiana GL.htm (Lasry's keys) read in two parts: no Osuna or Philip III to Naples item.",
+   "edition": "Not searched for an edition: the decipherments of the time are in the same unit, which settles the verdict.",
+   "literature": "No paper on these letters found; the finder's issue #1215 (note 2) is the only description."
+  },
+  "key_check": "No key built or tested here; the finder reports about 25 values of system A and that none of Añover 1610, K6A, K_OA1, K4b, K3 or K2 fits.",
+  "key_in_volume": "The decipherments of the time are the key material: margin of image 18 and the 'Descifrado' copies in the copy-book, images 96-97.",
+  "duplicates": "known.py '3911018', 'OSUNA, leg. 14', 'Osuna': only this lead and its sweep files; catalogue entry with OSUNA,C.1981,D.113 is another unit (Philip IV to Infantado).",
+  "closed": "Every cipher passage has its decipherment of the time in the unit: the 16 Nov 1617 duplicate carries it in the margin (image 18); Osuna's copy-book gives a 'Descifrado' after the copies of 16 Nov 1617 and 11 Apr 1618 (image 96, 'Descifrado de carta de S.M. para el Duque mi señor de Madrid a 11 de Abril 1618') and after the copy of the system-B letter (image 97, 'Descifrado de carta de S.M. de Madrid 21 de Diziembre de 1619'). The year of the third letter is 1619 in the copy-book."
+ },
+ "4017": {
+  "date": "2026-12-05",
+  "by": "dbourdeau, project session 5 Dec 2026 (Claude Opus 5.5 subagent, batch spanish)",
+  "verdict": "read",
+  "seen": {
+   "kind": "scan",
+   "where": "PARES 3939341 (AHNOB, OSUNA, CT.11, D.5(1-8)), images 1-34 and 36-49 of 49 viewed at about 1050-1120 x 1550 px (PARES zoom 10, its largest), 5 Dec 2026; image 35 came back empty",
+   "extent": "Three cipher letters of Peñaranda, Brussels: 11 Dec 1649 (images 2-3), 18 Dec 1649 (cover image 8, cipher images 9-18), 25 Dec 1649 (images 26-31); clear copies of letters to and from Contarini in between",
+   "cipher": "Numbers with written syllables (ma, ne, re, mo, na, xa) and a few overbarred signs, running text, signed by Peñaranda. Each cipher letter is followed in the unit by a clear text in a clerk's hand: image 4 after the 11 Dec letter, images 19-25 after the 18 Dec letter, images 32-34 after the 25 Dec letter."
+  },
+  "prior_art": {
+   "decode": "decode_search.py 'Peñaranda', 'Infantado': 0 records.",
+   "tomokiyo": "spanish4.htm checked for Peñaranda and Infantado: no mention; its 1640s-1650s specimens are Cg.49 (1647) and Cg.50 (1653).",
+   "lasry": "GL.htm, both parts: no Peñaranda or Infantado entry.",
+   "edition": "No edition looked for: the decipherments of the time are filed with the letters.",
+   "literature": "Key K2 of targets/albornoz1648 (README Results) is the same family by the finder's report; no other study found."
+  },
+  "key_check": "K2 + K2b of targets/albornoz1648 decodes the first passage of 11 Dec by the finder's report (issue #1215 note 4); not rerun here.",
+  "key_held": "targets/albornoz1648 K2 (key recovered from Luis de Haro to Peñaranda, OSUNA,CT.11,D.1); not tested here.",
+  "duplicates": "known.py '3939341', 'Peñaranda', 'CT.11': this lead, a 1674 Bayona to Peñaranda lead (different letter) and targets/albornoz1648, which uses CT.11 D.1, not D.5.",
+  "closed": "The three cipher letters of 11, 18 and 25 Dec 1649 each have a clear text of the time in the unit (images 4, 19-25 and 32-34), seen on the PARES images; with K2 of albornoz1648 the 11 Dec passage decodes to that text by the finder's report. Key material for the K2 family, not an open cipher."
+ },
+ "4018": {
+  "date": "2026-12-05",
+  "by": "dbourdeau, project session 5 Dec 2026 (Claude Opus 5.5 subagent, batch spanish)",
+  "verdict": "open",
+  "seen": {
+   "kind": "scan",
+   "where": "PARES 3939362 (AHNOB, OSUNA, CT.13, D.6(1-5)), images 2-3 at 1247 x 1739 px, the largest PARES serves for this unit (zoom 10; zoom 20 and 40 return a 347 px thumbnail); every numeral and the space between the lines legible at that size. All 31 images of the unit downloaded and viewed, 5 Dec 2026",
+   "extent": "Two pages, about 40 lines of cipher (about 20 on image 2 after 'Señor mío', about 20 on image 3), roughly 600 number groups, then five lines of clear closing dated 'Madrid 9 de Abril 1650' and the signature",
+   "cipher": "Numbers 2-99 with some three-digit codes (163, 177) and a few overbarred numbers, dots after some groups. Nothing is written between the lines or in the margins of images 2-3. The cover (image 1) has the date 9 Apr 1650, 'el Marq. de Grana', a short endorsement summary and 'Se responde a ...', no decipherment. The one decipherment in the unit (images 9-11, opening 'Es de mi obligación el dar quenta a V.E. como por parecer de la Junta y orden de Su Mag.') belongs to the 28 Apr letter (cover image 4 dated 28 Apr 1650, cipher images 5-8); images 12-31 are clear letters of May 1650 and later."
+  },
+  "prior_art": {
+   "decode": "decode_search.py 'Grana' and 'Infantado 1650': no Grana or Infantado record (one Vienna key record matched the year only).",
+   "tomokiyo": "Cryptiana spanish4.htm (Spanish ciphers of the 17th century): no Grana or Infantado, no 1650 Rome specimen; Cg.49 of 1647 and Cg.50 of 1653 are its nearest.",
+   "lasry": "Lasry's key list (cryptiana GL.htm) read through: no Grana, Infantado or AHN Nobleza item.",
+   "edition": "No edition of Infantado's Rome embassy letters (1649-51) found; the nearest print is four letters of Cardinal Moscoso to Infantado (Chronica Nova, revistaseug.ugr.es cnova 1353), which do not include Grana.",
+   "literature": "Web search for a Cryptologia or HistoCrypt study of a Spanish cipher of 1649-50 at Rome or in the Osuna archive: none."
+  },
+  "searches": [
+   {
+    "query": "\"marqués de la Grana\" OR \"marqués de Grana\" duque del Infantado 1650 Roma cifra carta",
+    "result": "Background only (Grana's Golden Fleece of 1645; Infantado ambassador in Rome 1649-51); no cipher letter or edition."
+   },
+   {
+    "query": "\"Infantado\" embajador Roma 1650 correspondencia edición \"Luis de Haro\" nuncio Inocencio X cifrada",
+    "result": "Chronica Nova article with four Moscoso letters, Spanish embassy history; no edition of Grana's letters, no decipherment."
+   },
+   {
+    "query": "Francesco del Carretto marchese di Grana ambasciatore imperiale Madrid 1650 corrispondenza edizione",
+    "result": "Del Carretto of Finale material only; no edition of Grana's 1650 correspondence."
+   },
+   {
+    "query": "Cryptologia OR HistoCrypt Spanish diplomatic cipher 1649 1650 Rome Infantado Osuna archive Nobleza decipherment",
+    "result": "Unrelated cipher papers (Conti 1649, Pimentel, Charles V); nothing on this letter."
+   }
+  ],
+  "key_check": "Not K2 of targets/albornoz1648 nor the Luque table (PARES 3993075) by the finder's report (issue #1215 note 4); not retested here. No key built.",
+  "key_in_volume": "The 28 Apr 1650 letter of the same writer (images 5-8) with its decipherment of the time (images 9-11) is in the same unit; the finder reads anchors from it (24 28 10 que, 177 V.E., 157 nuncio, 167 Su Santidad). Not tested on the 9 Apr letter here; groups 24 28 10 and 177 occur on images 2-3.",
+  "duplicates": "known.py '3939362', 'Grana', 'CT.13': only this lead and its sweep; the catalogue's Grana entry is letters to the imperial envoy Grana 1679-90 in Vienna, another document; catalogue 730 is Philip IV to Infantado, OSUNA,C.1981,D.113. decode_search 'Grana': 0."
+ },
+ "4019": {
+  "unvetted": "Bundles a glossed letter and unglossed ones in two systems across PARES 3528993 (458 images) and 3688100 (156), of which the finder saw 150 each. Seen 5 Dec 2026: the Hamburg letter of 1 Jan 1675 (3528993 images 10-13) has its decipherment written beside the cipher column, so it is read; Brussels 25 Mar 1675 (3688100 images 63-64) has a short marginal gloss on image 63 and a bare cipher page on image 64. Needs a per-letter list with image numbers (which letters have no gloss) and the rest of both units viewed; printed editions of Ronquillo's 1675 letters not established (CODOIN vol. 67 checked: Valenzuela, no Ronquillo letters; the Nijmegen volumes not identified). Then split: Hamburg letter read, unglossed letters as their own lead."
+ },
+ "3981": {
+  "date": "2026-12-05",
+  "by": "dbourdeau, project session 5 Dec 2026 (Claude Opus 5.5 subagent, batch spanish)",
+  "verdict": "duplicate",
+  "duplicates": "targets/condestable1675/NOTES.md, title line: 'the Constable of Castile to the Duke of Villahermosa, Madrid 1673-1675 (BNE Mss/2408-2410, lead 3981)'.",
+  "closed": "Same letters as targets/condestable1675 (Status: in progress), which was opened on this lead: key recovered from the 11 Sep 1675 translation (vol. 1 f. 118), held-out tests on 9 Oct 1675 (passed) and 25 Oct 1673 (missed), the bare 13 Sep 1673 letter read in draft. The vetting of the remaining letters goes with that target."
+ },
+ "3982": {
+  "date": "2026-12-05",
+  "by": "dbourdeau, project session 5 Dec 2026 (Claude Opus 5.5 subagent, batch spanish)",
+  "verdict": "duplicate",
+  "duplicates": "targets/monterrey1675/NOTES.md, title line: 'the Count of Monterrey to the Duke of Villahermosa, Madrid 1675 (BNE Mss/2408 and Mss/2410, lead 3982)'.",
+  "closed": "Same letters as targets/monterrey1675 (Status: in progress, read in part), opened on this lead: key recovered from the translations of 24 Apr and 25 Sep 1675, held-out test on 20 Nov 1675, and the bare letter of 14 Aug 1675 (Mss/2408 ff. 147r-148r, the lead's ff. 147-149) read in draft at 0.629. The lead's question is being answered in that target."
+ },
+ "3983": {
+  "unvetted": "blocked to scripts at bnedigital.bne.es: needs Chrome. The viewer page for Mss/2408 (id c8c4fef0-4231-43f0-9270-c8a6f84a4215) returns 403 to curl, so ff. 375-377 (1679) and Mss/2409 ff. 1-3 (20 Dec 1673) were not seen. No target exists for Borja's system (condestable1675 and monterrey1675 cover the other two Villahermosa systems); DECODE 'Villahermosa' and 'Borja': 0 records; GL.htm has no Villahermosa item."
+ },
+ "3989": {
+  "date": "2026-12-05",
+  "by": "dbourdeau, project session 5 Dec 2026 (Claude Opus 5.5 subagent, batch spanish)",
+  "verdict": "read",
+  "seen": {
+   "kind": "scan",
+   "where": "PARES 3965987 (AHNOB, FRIAS, C.81, D.23-49), images 23, 24, 26, 27, 28 and 30, at 1110-2114 x 1685 px (PARES zoom 10), 5 Dec 2026",
+   "extent": "Pencil 81/34 (image 23 and its continuation on image 24, about 35 lines of cipher) and 81/36 (image 28, about 10 lines), each a letter of Philip IV to Caracena, Madrid 17 Jan 1664",
+   "cipher": "Two-digit numbers with underlined letters and syllables (L, E, M, O, V) in running lines after a clear opening. Followed by clear texts in the unit: 81/35 (images 26-27) and 81/37 (image 30)."
+  },
+  "prior_art": {
+   "decode": "decode_search.py 'Caracena', 'Frias': 0 records.",
+   "tomokiyo": "spanish4.htm names Caracena (as governor from 1659) but gives no shelfmark and nothing on these 1664 letters.",
+   "lasry": "Searched GL.htm for Caracena and Regensburg: neither appears.",
+   "edition": "Not looked for: the decipherments of the time sit beside the cipher letters in the unit.",
+   "literature": "No study of these letters found; the Frías C.81 items are otherwise known only from leads 1940 (D.101-103) and D.105-137."
+  },
+  "key_check": "No key built or tested here.",
+  "key_in_volume": "The two decipherments of the time (81/35, 81/37) are the key material for this 1664 table.",
+  "duplicates": "known.py and the lead's own search: no entry for 3965987 or D.23-49; lead 1940 is FRIAS C.81 D.101-103, another unit.",
+  "closed": "Both cipher letters have their decipherment of the time in the same unit: 81/35 (images 26-27) opens 'Acerca de la dificultad o imposibilidad que tendrán finanzas de pagar el contingente del Círculo Burgondico ...', 81/37 (image 30) opens 'Mandays al Consejero Stockmans que no se retire ...'. Plain/cipher pairs, not an open cipher."
+ },
+ "3992": {
+  "date": "2026-12-05",
+  "by": "dbourdeau, project session 5 Dec 2026 (Claude Opus 5.5 subagent, batch spanish)",
+  "verdict": "partly_read",
+  "seen": {
+   "kind": "scan",
+   "where": "PARES 4783054 (AGS, Guerra y Marina, leg. 46), images 184, 190 and 206-209, at 1073-1164 x 1548-1626 px (PARES zoom 10), 5 Dec 2026",
+   "extent": "Figueroa 17 May 1552 (image 184, about 18 lines of sign cipher after a clear opening) and its decipherment (image 190); Gonzaga to Charles V copy, Cervere May 1552 (images 206-209, Italian clear with about 85 lines of sign cipher)",
+   "cipher": "Sign cipher of the imperial type (Greek-like letters, digits and symbols, double m marks) in both pieces. Image 190 is headed 'De la carta del embax.or Figueroa de xvij de mayo 1552' and gives the clear text; images 206-209 carry no gloss or decipherment."
+  },
+  "prior_art": {
+   "decode": "decode_search.py 'Figueroa', 'Guerra y Marina': 0 records; 'Gonzaga': only Mantua archive records, not this copy.",
+   "tomokiyo": "Cryptiana index: Charles V pages (spanish2.htm, spanish2C.htm) not opened for this legajo; no page names Guerra y Marina 46.",
+   "lasry": "GL.htm has no Figueroa, Gonzaga or Simancas Guerra y Marina item.",
+   "edition": "No edition searched for the Gonzaga copy; the Figueroa pieces are settled by their own decipherments.",
+   "literature": "targets/figueroa1534 and catalogue 744 (Figueroa in AGS Estado, Génova) are the project's related work; not this legajo."
+  },
+  "key_check": "The finder's imperial cipher key of 1544-1554 agrees with the decipherments of the time on 93-96 % of sure words and reads 44 % of the Gonzaga copy's words sure; not rerun here.",
+  "key_in_volume": "The decipherments of 17 and 21 May 1552 (images 190-193, 200-203) are plain/cipher pairs for the same imperial cipher.",
+  "duplicates": "known.py by shelfmark: only research/pares_ags/screen_ranked.tsv lists the legajo; catalogue 744 is Figueroa in AGS Estado, another series.",
+  "closed": "Figueroa's cipher letters are read by their decipherments of the time in the bundle (seen: image 190 headed 'De la carta del embax.or Figueroa de xvij de mayo 1552'; the finder gives 200-203 for 21 May). The Gonzaga copy (images 206-209) has no decipherment in the bundle and only a partial reading of ours; by the one-key rule it should go back as its own lead, after a search for Gonzaga's original and its decipherment in AGS Estado (Milán)."
+ },
+ "3988": {
+  "date": "2026-12-05",
+  "by": "dbourdeau, project session 5 Dec 2026 (Claude Opus 5.5 subagent, batch spanish)",
+  "verdict": "partly_read",
+  "seen": {
+   "kind": "scan",
+   "where": "DigiVatLib IIIF, Barb. lat. 9848 canvases 57 (f. 27r), 265 (f. 131r), 277 (f. 137r) and Barb. lat. 9849 canvases 143 (f. 70r), 185 (f. 91r), 297 (f. 147r), 301 (f. 149r), at 1600 px wide, 5 Dec 2026",
+   "extent": "Thirty-two decifrati with one to three ciphered exemplars each over the two volumes, by the finder's count; seven leaves seen here",
+   "cipher": "Continuous digit cipher in full pages. f. 27r of 9848 is headed 'Madrid 12 Agosto 1654. Decifrato del S.r Mancini' in clear Italian. 9849 ff. 70r and 147r hold two cipher letters on one page each (Madrid 20 Gennaio 1655 with a second dated letter below it; Madrid 10 Aprile 1655 likewise) and f. 149r ends with a cipher postscript: these are the pieces whose decifrati have not been matched."
+  },
+  "prior_art": {
+   "decode": "decode_search.py 'Mancini' and '9848', '9849': no record for these volumes (Barberini records are ASV and Barb. lat. 6956-6960).",
+   "tomokiyo": "Cryptiana's Italian/papal articles (vatican.htm 1625-28 and the continuous-digit pages) do not cover Mancini's Madrid letters of 1654-55.",
+   "lasry": "No Mancini or Barb. lat. 9848-9849 item in GL.htm.",
+   "edition": "The decifrati in the volumes are the record; no printed edition of Mancini's despatches searched.",
+   "literature": "research/sweep_2026-11-11_vatlib/README.md saw ff. 14r-88v of 9848 paired cipher with decifrato; catalogue 2370's verify field points to these volumes."
+  },
+  "key_check": "The finder's attempt on 9848 f. 131r against f. 137r did not fix the unit length; no key held.",
+  "duplicates": "known.py 'Barb. lat. 9848', 'Barb. lat. 9849', 'Mancini': sweep READMEs and catalogue 2370's verify note only; no entry or target for these volumes.",
+  "closed": "The volumes are cipher-and-decifrato series ('Cifre e decifrati'): decifrati are there (seen: 9848 f. 27r 'Decifrato del S.r Mancini', 12 Aug 1654) and the earlier sweep found every despatch of ff. 14r-88v paired. The date-by-date match is not done, and the second letters and postscripts on 9849 ff. 70r, 91r, 147r and 149r (views 143, 185, 297, 301) may have none. Those should come back as a lead of their own once each cifra is matched to its decifrato by date."
+ },
+ "4020": {
+  "unvetted": "Archive only (Tiroler Landesarchiv, BBÄ MIB Pestarchiv I 187), no online images; the finder's scans are private and were not deposited, so the leaf and the interlinear decipherment he reports were not seen here. DECODE 'Khevenh', 'Innsbruck', 'Tiroler': 0 records; GL.htm has no Khevenhüller item. Needs a scan from the archive (or the finder's) to confirm the interlinear and close it read."
+ }
+}

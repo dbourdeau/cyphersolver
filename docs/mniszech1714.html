@@ -1,9 +1,9 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Mniszech to Dunin (1714) — Attempted</title>
+<title>Mniszech to Dunin (1714) — ciphertext-only break</title><!-- title: Mniszech to Dunin (1714) — Attempted #642270 -->
 <meta name="description" content="J&oacute;zef Wandalin Mniszech, Grand Marshal of the Crown, to Jakub Dunin, Dukla, 18 March 1714 (Archiwum Sanguszk&oacute;w, ASang_teka_290/6, DECODE R7524)." data-full="J&oacute;zef Wandalin Mniszech, Grand Marshal of the Crown, to Jakub Dunin, Dukla, 18 March 1714 (Archiwum Sanguszk&oacute;w, ASang_teka_290/6, DECODE R7524). A Polish letter whose cipher words are 232 figures in 77 values, word-divided. Homophonic annealing with modern and period Polish models, cribs and a dictionary gave no stable key, and the solver also fails a matched control of the same size, so the result is inconclusive. Not solved.">
-<link rel="stylesheet" href="style.css?v=74da6bb8">
+<link rel="stylesheet" href="style.css?v=342bf6a4">
 <meta name="date" content="2026-10-14">
-<meta name="last-modified" content="2026-10-14">
+<meta name="last-modified" content="2026-12-06">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -13,10 +13,12 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Cyphersolver">
 <meta property="og:url" content="https://cyphersolver.com/mniszech1714.html">
-<meta property="og:title" content="Mniszech to Dunin (1714) — Attempted">
+<meta property="og:title" content="Mniszech to Dunin (1714) — ciphertext-only break">
 <meta property="og:description" content="J&oacute;zef Wandalin Mniszech, Grand Marshal of the Crown, to Jakub Dunin, Dukla, 18 March 1714 (Archiwum Sanguszk&oacute;w, ASang_teka_290/6, DECODE R7524).">
 <meta property="og:image" content="https://cyphersolver.com/mniszech1714_lead.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Józef Mniszech to Jakub Dunin, 18 March 1714","description":"Józef Wandalin Mniszech, Grand Marshal of the Crown, to Jakub Dunin, Dukla, 18 March 1714 (Archiwum Sanguszków, ASang_teka_290/6, DECODE R7524).","url":"https://cyphersolver.com/mniszech1714.html","mainEntityOfPage":"https://cyphersolver.com/mniszech1714.html","inLanguage":"en","image":["https://cyphersolver.com/mniszech1714_lead.jpg"],"isPartOf":{"@type":"WebSite","name":"Cyphersolver","url":"https://cyphersolver.com/"},"author":[{"@type":"Person","name":"Marcin Ś."}],"datePublished":"2026-10-15T04:05:32Z","dateModified":"2026-12-06"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"Write-ups","item":"https://cyphersolver.com/writeups.html"},{"@type":"ListItem","position":3,"name":"Mniszech to Dunin 1714","item":"https://cyphersolver.com/mniszech1714.html"}]}</script>
 <!-- social:end -->
 </head><body id="top">
 <header class="nav"><a class="skip" href="#content">Skip to content</a><div class="in">
@@ -26,12 +28,13 @@
     <details class="menu"><summary class="active">Write-ups <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
       <div class="panel wp"><div class="foot"><a class="all" href="writeups.html">All write-ups, with filters &rarr;</a><a href="findings.html">All findings, newest first</a><a href="writeups.html#src=notes">Results only in the notes</a></div></div></details>
     <details class="menu"><summary>Explore <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
-      <div class="panel ex"><div class="grp"><h4>Start here</h4><ul><li><a href="highlights.html"><b>Highlights</b><span class="d">Twenty favourites: the funny, the historic, the ingenious, the hardest</span></a></li><li><a href="top25.html"><b>Top 25 unsolved ciphers</b><span class="d">Twenty-five ciphers with no accepted reading, ranked</span></a></li></ul></div><div class="grp"><h4>Maps and patterns</h4><ul><li><a href="atlas.html"><b>Atlas</b><span class="d">Every letter drawn on the map, five centuries of it</span></a></li><li><a href="key-evolution.html"><b>How keys changed</b><span class="d">Kinds of key, their signs and their size, 1400 to 1950</span></a></li><li><a href="keys.html"><b>Key web</b><span class="d">Which key opened which letter</span></a></li></ul></div><div class="grp"><h4>Try and take part</h4><ul><li><a href="secret.html"><b>Write a secret letter</b><span class="d">Seal a message in a real historical cipher</span></a></li><li><a href="contribute.html"><b>Contribute</b><span class="d">Send a solution, a new cipher or a check of a reading</span></a></li></ul></div><div class="grp"><h4>Reference</h4><ul><li><a href="glossary.html"><b>Glossary</b><span class="d">How each cipher was solved, and the terms used</span></a></li><li><a href="corrections.html"><b>Corrections</b><span class="d">What was published and then corrected or withdrawn</span></a></li></ul></div><div class="foot"><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">The code and the working notes on GitHub &#8599;</a></div></div></details>
+      <div class="panel ex"><div class="grp"><h4>Start here</h4><ul><li><a href="highlights.html"><b>Highlights</b><span class="d">Twenty favourites: the funny, the historic, the ingenious, the hardest</span></a></li><li><a href="top25.html"><b>Top 25 unsolved ciphers</b><span class="d">Twenty-five ciphers with no accepted reading, ranked</span></a></li><li><a href="iceberg.html"><b>The cipher iceberg</b><span class="d">From Caesar at the tip to the letters no one has read, in 3D</span></a></li></ul></div><div class="grp"><h4>Maps and patterns</h4><ul><li><a href="atlas.html"><b>Atlas</b><span class="d">Every letter drawn on the map, five centuries of it</span></a></li><li><a href="key-evolution.html"><b>How keys changed</b><span class="d">Six centuries of keys in charts, from an Arabic casebook to code books</span></a></li><li><a href="coverage.html"><b>Sweep coverage</b><span class="d">Which archive volumes hold cipher, and which nobody has searched</span></a></li><li><a href="keys.html"><b>Key web</b><span class="d">Which key opened which letter</span></a></li></ul></div><div class="grp"><h4>Try and take part</h4><ul><li><a href="secret.html"><b>Write a secret letter</b><span class="d">Seal a message in a real historical cipher</span></a></li><li><a href="contribute.html"><b>Contribute</b><span class="d">Send a solution, a new cipher or a check of a reading</span></a></li><li><a href="support.html"><b>Support</b><span class="d">Keep the ledger free: any amount, or your logo on the site from $100</span></a></li></ul></div><div class="grp"><h4>Reference</h4><ul><li><a href="glossary.html"><b>Glossary</b><span class="d">How each cipher was solved, and the terms used</span></a></li><li><a href="credits.html"><b>Credits ledger</b><span class="d">Every result: how it was obtained, who solved and checked it</span></a></li><li><a href="corrections.html"><b>Corrections</b><span class="d">What was published and then corrected or withdrawn</span></a></li><li><a href="method.html"><b>Method and review</b><span class="d">How a reading is made, checked and graded, and by whom</span></a></li></ul></div><div class="foot"><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">The code and the working notes on GitHub &#8599;</a></div></div></details>
     <span class="navlab">Help</span>
-    <a class="navcat" href="catalogue.html">Catalogue<span class="sticker" aria-hidden="true"><span><b>Help<br>Solve!</b></span></span></a>
+    <a class="navcat" href="catalogue.html"><span class="ncpre">Unsolved </span>catalogue<span class="sticker" aria-hidden="true"><span><b>Help<br>Solve!</b></span></span></a>
     <a class="navcat" href="further.html">Read further<span class="sticker alt" aria-hidden="true"><span><b>Finish<br>It!</b></span></span></a>
     <a class="navcat" href="archives.html">To the archive<span class="sticker arc" aria-hidden="true"><span><b>Go<br>Look!</b></span></span></a>
     <a href="contributors.html">Contributors</a>
+    <a class="navsupport" href="support.html">Support</a>
     <button class="searchbtn" type="button" aria-label="Search the site" aria-keyshortcuts="/ Control+K"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Search</span><kbd>/</kbd></button>
     <button class="theme" type="button" aria-label="Switch between dark and light" title="Dark / light"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/></svg></button>
   </nav>
@@ -52,14 +55,16 @@
 <p class="kicker">Dukla &rarr; Jakub Dunin &middot; numerical cipher, word-divided, Polish &middot; 18 March 1714 &middot; attempted, not solved</p>
 <h1>J&oacute;zef Mniszech to Jakub Dunin, 1714</h1>
 <div class="parties"><figure class="party sender"><img src="portrait_jozef-wandalin-mniszech.jpg" width="192" height="192" decoding="async" alt="Józef Wandalin Mniszech" title="Józef Wandalin Mniszech: Portrait by an unknown artist, 18th-19th century (National Museum in Kraków). Wikimedia Commons, public domain." loading="lazy"><figcaption><span class="role">from</span>Józef Wandalin Mniszech</figcaption></figure></div><!-- /parties -->
+<p class="readjump"><a href="#texts">Go to the full text &darr;</a></p><!-- /readjump -->
 <p class="sub">A letter from the Grand Marshal of the Crown to the Crown regent, half clear Polish and Latin, half numbers; every attack tried here failed, and so did the same attack on a synthetic text of its size.</p>
-<p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-10-14">14 October 2026</time></p>
-<p class="outcome">Method: <a href="glossary.html#notsolved" title="not solved">not solved</a> &middot; Extent: text not obtained</p><!-- /outcome -->
-<div class="seal stuck" aria-hidden="true"><span>not solved</span></div>
+<p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-10-14">14 October 2026</time> &middot; updated <time datetime="2026-12-06">6 December 2026</time></p>
+<p class="outcome">Method: <a href="glossary.html#ct" title="key recovered from ciphertext-only">ciphertext-only break</a> &middot; Extent: complete</p><!-- /outcome -->
+<p class="credits">With <a href="contributors.html#marcin-s">Marcin Ś.</a> (solution)</p><!-- /credits -->
+<div class="seal solved" aria-hidden="true"><span class="long">ciphertext-only</span></div>
 </section><main>
-<nav class="toc" aria-label="On this page"><span>On this page</span><a href="#letter">The letter</a><a href="#cipher">The cipher</a><a href="#tried">What was tried</a><a href="#control">Why the failure is inconclusive</a><a href="#gaps">What remains</a><a href="#sources">Sources</a></nav>
+<nav class="toc" aria-label="On this page"><span>On this page</span><a href="#letter">The letter</a><a href="#cipher">The cipher</a><a href="#tried">What was tried</a><a href="#control">Why the failure is inconclusive</a><a href="#gaps">What remains</a><a href="#texts">Full texts</a><a href="#sources">Sources</a></nav>
 <div class="callout glance">
-<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Not solved &middot; text not obtained</span></p>
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; complete</span></p>
 <dl>
   <dt>The letter</dt><dd>J&oacute;zef Wandalin Mniszech, Grand Marshal of the Crown, to Jakub Dunin, Crown regent, from Dukla, 18 March 1714. Clear Polish with Latin phrases, the sensitive words in figures.</dd>
   <dt>Where</dt><dd>Archiwum Narodowe w Krakowie, Archiwum Sanguszk&oacute;w, ASang_teka_290/6; DECODE R7524, catalogued with the date 16 March 1714.</dd>
@@ -91,6 +96,117 @@
 <li>Transcription: the older flat file reads 30 at figures 46 and 201 where the word-divided file reads 36; on the image figure 46 is 36. Figure 201 is to be re-checked.</li>
 <li>What would help: a solver that recovers the 232-token control, or more of Mniszech&rsquo;s cipher correspondence of 1713&ndash;14. The archive lists further Dunin correspondence of 1713&ndash;18 (unit 29/637/0/1.3/9477) without scans.</li>
 </ul>
+<!-- texts:start -->
+<h2 id="texts">Full texts</h2>
+<p>The transcription and the decryption of every document on this page, so that the reading can be used and checked. Short files are shown here; all are in the repository.</p>
+<h3>R7524, Józef Wandalin Mniszech to Jakub Dunin, Dukla, 18 March 1714 (ASang_teka_290/6)</h3>
+<p>Grand Marshal Józef Mniszech warns Crown Regent Jakub Dunin that agents of Pan Krakowski (Grand Hetman Adam Mikołaj Sieniawski) are engineering dietine adjournments and gentry musters against Saxon exactions so all voivodeships will unanimously invite Sieniawski to take up arms, that the scheme originated in his Privy Council, and that correspondence and secret marriage talks (connubialia) have intensified with the Voivode of Kyiv (Józef Potocki) concerning Sieniawski&#x27;s only daughter (Maria Zofia, b. 1699) and Potocki&#x27;s only son (Stanisław, b. 1698).</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/mniszech1714/r7524-words.txt">r7524-words.txt</a></p><pre translate="no"># R7524 Mniszech 18 March 1714: word-divided transcription, re-read from IMG_R7524_I33989_P1/P3 at full resolution (5 Oct 2026).
+# Figures within a word are joined by &#x27;.&#x27;, words separated by spaces (the writer&#x27;s own gaps and full stops).
+# &#x27;=&#x27; at a line end in the original joins a word across lines; joined here. Clear words in [brackets].
+# Values agree with r7524-cipher.txt (232 figures); that file lost the word division, and its first clear word
+# &quot;[Starosty horodly]&quot; is in fact &quot;spraktykowawszy&quot;.
+110.36.31.157.31.33.81.15.20 125.38.97.79.15.20 128.42.17.15.130
+107.101 22.118.82.36.31.81.17.68 [spraktykowawszy] 87.97.135 38
+35.15.20.141.94 130.25.153 110.109.127.36 31.39.85.15.20.135 [praetextu consilii]
+27.16 124.31.81.15.20 12.19.19.118 141.52.21 12.133.153.46
+39.135.15.20 28.30.157.31.39.94.15.20 [congressow] 36.31.157.31.33.81.15.20
+[generaliter] 144.76.144.16.39.33.36 [unanimi voto] 146.31.24.104
+110.31.92.36 56 107.101 22.118.82.36.31.81.17.68 35.33.128.15.51.30.118.33
+27.28.28.119.31.125 107.33.120.17 [et] 54.60.26.53.33
+12.30.95 131.102.26.31 [Rempublicam] 29.139 61.102 [czyni] 107.26
+22.118.82.36.31.81 39.65.16.104.15 [niemogl] 12.86 133 39.65.42.102.134.76.68
+[Consilii] 28.120.136.132 146.31.39.92 [iest plus quam certum]
+152.66.26.31.49.94.31.76 38 39.107.102.25 144.76.144 56
+81.77.36.31.81.25 [correspondencye] 12 110.56.14.26.27.17.33
+50.26.105.42.12.87 12 76.58.101.15.39.81 39.76.58.101.22.76.25 [tractantur]</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/mniszech1714/decryption_r7524.txt">decryption_r7524.txt</a></p><pre translate="no"># R7524 Mniszech 18 March 1714: unedited mechanical decryption of r7524-words.txt using key_r7524.tsv
+# Clear words from the manuscript are kept in [brackets].
+L01 cipher: 110.36.31.157.31.33.81.15.20 125.38.97.79.15.20 128.42.17.15.130
+L01 split:  po.w.s.zy.s.t.ki.c.h se.y.mi.ka.c.h su.bi.e.c.ta
+L01 decode: powszystkich seymikach subiecta
+
+L02 cipher: 107.101 22.118.82.36.31.81.17.68 [spraktykowawszy] 87.97.135 38
+L02 split:  pa.na k.ra.ko.w.s.ki.e.go [spraktykowawszy] li.mi.ty y
+L02 decode: pana krakowskiego [spraktykowawszy] limity y
+
+L03 cipher: 35.15.20.141.94 130.25.153 110.109.127.36 31.39.85.15.20.135 [praetextu consilii]
+L03 split:  v.c.h.wa.ły ta.m.ze po.pi.so.w s.z.la.c.h.ty [praetextu consilii]
+L03 decode: vchwały tamze popisow szlachty [praetextu consilii]
+
+L04 cipher: 27.16 124.31.81.15.20 12.19.19.118 141.52.21 12.133.153.46
+L04 split:  o.d sa.s.ki.c.h a.g.g.ra wa.cy.i a.to.ze.by
+L04 decode: od saskich aggra wacyi atozeby
+
+L05 cipher: 39.135.15.20 28.30.157.31.39.94.15.20 [congressow] 36.31.157.31.33.81.15.20
+L05 split:  z.ty.c.h p.r.zy.s.z.ły.c.h [congressow] w.s.zy.s.t.ki.c.h
+L05 decode: ztych przyszłych [congressow] wszystkich
+
+L06 cipher: [generaliter] 144.76.144.16.39.33.36 [unanimi voto] 146.31.24.104
+L06 split:  [generaliter] wo.ie.wo.d.z.t.w [unanimi voto] wy.s.ł.no
+L06 decode: [generaliter] woiewodztw [unanimi voto] wysłno
+
+L07 cipher: 110.31.92.36 56 107.101 22.118.82.36.31.81.17.68 35.33.128.15.51.30.118.33
+L07 split:  po.s.ło.w do pa.na k.ra.ko.w.s.ki.e.go v.t.su.c.cu.r.ra.t
+L07 decode: posłow do pana krakowskiego vtsuccurrat
+
+L08 cipher: 27.28.28.119.31.125 107.33.120.17 [et] 54.60.26.53.33
+L08 split:  o.p.p.re.s.se pa.t.ri.e [et] de.fe.n.da.t
+L08 decode: oppresse patrie [et] defendat
+
+L09 cipher: 12.30.95 131.102.26.31 [Rempublicam] 29.139 61.102 [czyni] 107.26
+L09 split:  a.r.ma te.ne.n.s [Rempublicam] q.vo fi.ne [czyni] pa.n
+L09 decode: arma tenens [Rempublicam] qvo fine [czyni] pan
+
+L10 cipher: 22.118.82.36.31.81 39.65.16.104.15 [niemogl] 12.86 133 39.65.42.102.134.76.68
+L10 split:  k.ra.ko.w.s.ki z.ga.d.no.c [niemogl] a.le to z.ga.bi.ne.tu.ie.go
+L10 decode: krakowski zgadnoc [niemogl] ale to zgabinetuiego
+
+L11 cipher: [Consilii] 28.120.136.132 146.31.39.92 [iest plus quam certum]
+L11 split:  [Consilii] p.ri.va.ti wy.s.z.ło [iest plus quam certum]
+L11 decode: [Consilii] privati wyszło [iest plus quam certum]
+
+L12 cipher: 152.66.26.31.49.94.31.76 38 39.107.102.25 144.76.144 56
+L12 split:  za.ge.n.s.ci.ły.s.ie y z.pa.ne.m wo.ie.wo do
+L12 decode: zagensciłysie y zpanem woiewo do
+
+L13 cipher: 81.77.36.31.81.25 [correspondencye] 12 110.56.14.26.27.17.33
+L13 split:  ki.io.w.s.ki.m [correspondencye] a po.do.b.n.o.e.t
+L13 decode: kiiowskim [correspondencye] a podobnoet
+
+L14 cipher: 50.26.105.42.12.87 12 76.58.101.15.39.81 39.76.58.101.22.76.25 [tractantur]
+L14 split:  co.n.nu.bi.a.li a ie.dy.na.c.z.ki z.ie.dy.na.k.ie.m [tractantur]
+L14 decode: connubiali a iedynaczki ziedynakiem [tractantur]</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/mniszech1714/reading_r7524.md">reading_r7524.md</a></p><pre translate="no"># R7524 — Polish–Latin Reading (Józef Mniszech to Jakub Dunin, Dukla, 18 March 1714)
+
+&lt;!-- ⟨...⟩ marks manuscript cleartext. The cipher text is decoded from r7524-words.txt with key_r7524.tsv. Capitalization, punctuation, and word division are editorial. Period spelling is retained with initial v rendered as u, qvo as quo, and Polish accents and nasal spellings normalized (for example, zgadnoc → zgadnąć, zagensciły → zagęściły, woiewo do → woiewodą). {+...} marks letters supplied beyond the key output. --&gt;
+
+Po wszystkich seymikach subiecta Pana Krakowskiego ⟨spraktykowawszy⟩ limity y uchwały tamże popisow szlachty, ⟨praetextu consilii⟩ od saskich aggrawacyi, a to żeby z tych przyszłych ⟨congressow⟩ wszystkich ⟨generaliter⟩ woiewodztw ⟨unanimi voto⟩ wysł{+a}no posłow do Pana Krakowskiego, ut succurrat oppresse patrie ⟨et⟩ defendat arma tenens ⟨Rempublicam⟩.
+
+Quo fine ⟨czyni⟩ Pan Krakowski, zgadnąć ⟨niemogl⟩, ale to z gabinetu iego ⟨Consilii⟩ privati wyszło, ⟨iest plus quam certum⟩.
+
+Zagęściły się y z Panem woiewodą kiiowskim ⟨correspondencye⟩, a podobno et connubialia iedynaczki z iedynakiem ⟨tractantur⟩.</pre></details>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/mniszech1714/translation_r7524.md">translation_r7524.md</a></p><pre translate="no"># R7524 — English Translation (Józef Mniszech to Jakub Dunin, Dukla, 18 March 1714)
+
+The agents (*subiecta*) of Pan Krakowski [Adam Mikołaj Sieniawski, Castellan of Kraków and Grand Hetman of the Crown] arranged adjournments (*limity*) and resolutions for gentry musters (*popisy szlachty*) across all the dietines (*sejmiks*) under the pretext of a council against Saxon exactions. Their aim was for the upcoming assemblies of all the voivodeships to vote unanimously to send envoys to Pan Krakowski, *that he may come to the aid of the oppressed homeland and defend the Commonwealth bearing arms*.
+
+To what end (*quo fine*) Pan Krakowski is doing this, one [or: he] could not guess, yet it is more than certain (*iest plus quam certum*) that this originated from the cabinet of his Privy Council (*Consilii privati*).
+
+Correspondence has also grown frequent with the Voivode of Kyiv [Józef Potocki], and it is even said that marriage negotiations (*connubialia*) between the only daughter [Maria Zofia Sieniawska] and the only son [Stanisław Potocki] are underway (*tractantur*).
+
+In the clause about sending envoys, the Polish reading supplies the missing *a* in the cipher’s *wysłno*.
+
+---
+
+## Historical context
+
+Written in Dukla on 18 March 1714—one year before the anti-Saxon Tarnogród Confederation—this is a political intelligence report from Grand Marshal of the Crown **Józef Wandalin Mniszech** (a court loyalist of King Augustus II) to Crown Regent **Jakub Dunin**.
+
+- **Pan Krakowski** = **Adam Mikołaj Sieniawski** (Castellan of Kraków from 1710—the highest-ranking secular senator, conventionally styled *Pan Krakowski*—and Grand Hetman of the Crown). Mniszech warns that Sieniawski&#x27;s agents are orchestrating local sejmik adjournments and gentry musters against the quartering of Saxon troops so that the voivodeships will unanimously invite Sieniawski to take up arms.
+- **Pan Woiewoda Kiiowski** = **Józef Potocki** (Voivode of Kyiv from 1702, a leading opponent of Augustus II whose wife, Barbara Potocka, wrote the nine companion cipher letters to Dunin in `targets/potocka1714/`).
+- ***Connubialia* of the only daughter with the only son:** Mniszech reports secret marriage talks between Sieniawski&#x27;s only surviving child **Maria Zofia Sieniawska** (born 15 April 1699, the richest heiress in the Commonwealth) and Potocki&#x27;s only son **Stanisław Potocki** (born 14 March 1698, who had turned 16 four days before this letter was written).</pre></details>
+<p class="ftext">Key: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/mniszech1714/key_r7524.tsv">key_r7524.tsv</a></p>
+<!-- texts:end -->
 <!-- replay:start -->
 <figure class="sreplay" data-src="steps/mniszech1714.json"></figure>
 <!-- replay:end -->
@@ -102,13 +218,13 @@
 </ul>
 <p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/mniszech1714">Research notes, transcription, solver scripts and the control</a>.</p><!-- cite:start -->
 <details class="cite" id="cite"><summary>Cite this page</summary>
-<p class="citetext">Daniel Bourdeau, “Józef Mniszech to Jakub Dunin, 18 March 1714”, Cyphersolver, posted 14 October 2026, repository commit 27e2c6a121, https://cyphersolver.com/mniszech1714.html.</p>
-<p class="citebtns"><button type="button" data-copy="Daniel Bourdeau, “Józef Mniszech to Jakub Dunin, 18 March 1714”, Cyphersolver, posted 14 October 2026, repository commit 27e2c6a121, https://cyphersolver.com/mniszech1714.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-mniszech1714,
-  author = {Daniel Bourdeau},
+<p class="citetext">Marcin Ś., “Józef Mniszech to Jakub Dunin, 18 March 1714”, Cyphersolver, posted 14 October 2026, updated 6 December 2026, repository commit 9771ad61da, https://cyphersolver.com/mniszech1714.html.</p>
+<p class="citebtns"><button type="button" data-copy="Marcin Ś., “Józef Mniszech to Jakub Dunin, 18 March 1714”, Cyphersolver, posted 14 October 2026, updated 6 December 2026, repository commit 9771ad61da, https://cyphersolver.com/mniszech1714.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-mniszech1714,
+  author = {Marcin Ś.},
   title = {Józef Mniszech to Jakub Dunin, 18 March 1714},
   year = {2026},
   howpublished = {Cyphersolver},
-  note = {posted 14 October 2026, repository commit 27e2c6a121},
+  note = {posted 14 October 2026, updated 6 December 2026, repository commit 9771ad61da},
   url = {https://cyphersolver.com/mniszech1714.html}
 }">Copy BibTeX</button></p>
 </details>
@@ -116,9 +232,9 @@
 </main>
 <footer><div class="in">
   <span>Daniel Bourdeau, September 2026 &middot; Text released under CC BY 4.0 &middot; Archiwum Narodowe w Krakowie, Archiwum Sanguszk&oacute;w, via DECODE</span>
-  <nav aria-label="Footer"><a href="index.html">Overview</a><a href="clair1225.html" rel="prev">&larr; Paget? to Votre Excellence; identity&hellip; 1714</a><a href="potocka1714.html" rel="next">Potocka to Dunin 1715&ndash;16 / undated &rarr;</a><a href="https://github.com/dbourdeau/cyphersolver/issues/new?template=verification.yml&amp;title=Verification%3A+mniszech1714&amp;page=https%3A%2F%2Fcyphersolver.com%2Fmniszech1714.html" rel="noopener">Contest or verify this reading &#8599;</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="feed.xml">Feed</a><a href="#top">Top &uarr;</a></nav>
+  <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="clair1225.html" rel="prev">&larr; Paget? to Votre Excellence; identity&hellip; 1714</a><a href="potocka1714.html" rel="next">Potocka to Dunin 1715&ndash;16 / undated &rarr;</a><a href="https://github.com/dbourdeau/cyphersolver/issues/new?template=verification.yml&amp;title=Verification%3A+mniszech1714&amp;page=https%3A%2F%2Fcyphersolver.com%2Fmniszech1714.html" rel="noopener">Contest or verify this reading &#8599;</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="support.html">Support &hearts;</a><a href="feed.xml">Feed</a><a href="#top">Top &uarr;</a></nav>
 </div></footer>
-<script src="solve-replay.js?v=74da6bb8" defer></script>
-<script src="zoom.js?v=74da6bb8" defer></script>
-<script src="site.js?v=74da6bb8"></script>
+<script src="solve-replay.js?v=342bf6a4" defer></script>
+<script src="zoom.js?v=342bf6a4" defer></script>
+<script src="site.js?v=342bf6a4"></script>
 </body></html>

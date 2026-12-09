@@ -277,7 +277,7 @@
   },
   {
    "id": "ph1546",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera F, Felipe II, rey de España, sfasc. II, cc. 5-6",
    "date": "25 Jun 1546",
    "year": 1546,
@@ -306,7 +306,7 @@
     "by": "llm from images",
     "source": "Lodovico Media Library IIIF images",
     "image_quality": "good",
-    "notes": "Transcribed by WAINUT (folded in from targets/ferrante1549 on 14 Nov 2026). One rough blind pass (group A of the file)."
+    "notes": "Transcribed by WAINUT (folded in from targets/ferrante1549 on 14 Nov 2026). One rough blind pass (group A of the file). Read in part on 3 Dec 2026 from Brice Dudout's arbitrated shape transcription (two blind readers and a shape-only arbiter, 27 Nov 2026), corrected at the image at the places listed in dudout_philip1546/sign_corrections_1546.tsv."
    }
   },
   {
@@ -514,7 +514,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "partial",
-   "where": "Contemporary: slip c.29 (13 May), c.77 (23 Dec), the clerk's margin notes on c.64v (20 Nov) and c.50r (30 Sep). No decipherment of the 14 Nov letter was found. Bertomeu Masia 2009 studies the Parma and Piacenza cipher correspondence and was not seen; it may print some of these letters. WAINUT's search (3 Nov 2026): Calendar of State Papers Spain IX and Venice V and the Treccani DBI do not print the 14 Nov letter; Corpus documental de Carlos V vol. III, Druffel and the Simancas minutes not opened.",
+   "where": "Contemporary: slip c.29 (13 May), c.77 (23 Dec), the clerk's margin notes on c.64v (20 Nov) and c.50r (30 Sep). No decipherment of the 14 Nov letter was found. Bertomeu Masia 2009 studies the Parma and Piacenza cipher correspondence and was not seen; it may print some of these letters. WAINUT's search (3 Nov 2026): Calendar of State Papers Spain IX and Venice V and the Treccani DBI do not print the 14 Nov letter; Corpus documental de Carlos V vol. III, Druffel and the Simancas minutes not opened. Philip's dispatches (Andrew Beling, PR #828, 19-20 Nov 2026): Spanish sheets beside the cipher on c. 33r-v (6 Oct 1552) and cc. 37r-38r (14 Mar 1553); whether each is a draft, a decipherment or a copy is open.",
    "found": "before attempt",
    "used": true
   },
@@ -538,11 +538,12 @@
   "models": [
    "claude-sonnet-5-5",
    "claude-opus-5-5",
-   "OpenAI Codex (GPT-6, Beling review and replay; individual reader model IDs unrecorded)"
+   "OpenAI Codex (GPT-6, Beling review and replay; individual reader model IDs unrecorded)",
+   "claude-fable-5-2 (Anthropic API; reading A of 25 Jun 1546, dudout_philip1546)"
   ],
   "sessions": "unknown",
   "first_date": "2026-11-02",
-  "last_date": "2026-11-14"
+  "last_date": "2026-11-20"
  },
  "solution": [
   {
@@ -985,6 +986,18 @@
    "result": "worked"
   },
   {
+   "date": "2026-11-18",
+   "kind": "verification",
+   "what": "Contributed (beling_nov1549/, PR #833): value-blind AI readers compared native crops of the disputed signs of 14 Nov 1549 with reference specimens. Eleven of the 23 differences between the two readings have a proposal: apuntar; de at A11.21; no at A13.13, A14.6, A15.19 and B27.21; pretiende; nonbre; dezis; segura; procurar. Twelve stay open. Proposals only: no reading file, key or count is changed.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-11-18",
+   "kind": "verification",
+   "what": "Three tests for the places left open, all missed (beling_nov1549/): the two crosses of Figueroa's 1547 letter against its clear copy, 0 anchored; 44 masked crosses in five Figueroa letters of 1553 against 509 words of clear text, no tt or ct word; a nearest-shape test of the first sign of c. 60v line 22 against 26 specimens (24 of 26 references right, best control 20, thresholds missed).",
+   "result": "failed"
+  },
+  {
    "date": "2026-11-19",
    "kind": "transcription",
    "what": "Independent readings of both sides of the October 1552 Spanish sheet agreed on 295/308 positions. Its repeated 6 August introduction identifies a clear witness. Two readings of the March 1553 Spanish on cc. 37r–38r and six ordered matches connect it to the original.",
@@ -1019,6 +1032,36 @@
    "kind": "verification",
    "what": "October 34r lines 2–3: 30/51 usable signs, 15 matching letters in two ordered fragments, highest score 10 in 1,000 controls. The witness supplies word boundaries. No new free-standing cipher word or key value.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "reading",
+   "what": "Decision by Daniel Bourdeau, 1 Dec 2026 (issue #618), applied by Claude (AI agent) for him: the cross = tt from Meister 1906 no. 62 applied where the project's reading uses it (Ottavio x9, remittimos x2 settled as tt, reading unchanged); of the 23 disputed places of 14 Nov 1549, those where Andrew Beling's (PR #833) and Brice Dudout's (issue #618) image comparisons agree are settled: apuntar and de/no at A11.21, A13.13, A14.6, A15.19 as the project read them; no at B27.21, pretiende, nonbre, dezis, segura, procurar changed in the project's reading (four sign-file changes, decryption rebuilt). hallarse/hallarnos stays open (the comparisons do not agree). Counts and class unchanged (the words were sure before).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "verification",
+   "what": "Issue #618: Brice Dudout's second, non-blind pass over the 23 places of 14 Nov 1549 (2 Dec 2026) agrees with the 22 settled on 1 Dec; his description of the sign at 60v B22 favours hallarnos as probable. Decision by Daniel Bourdeau, 3 Dec 2026: no change, since the look was not blind and his blind shape check of 28 Nov was already weighed; hallarse / hallarnos stays open until a blind comparison by a second reader. His D11.22 note agrees with the change already made (g-1dot ra). Recorded in NOTES and comparison_14nov1549.tsv; no reading, count or class change.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "reading",
+   "what": "25 Jun 1546 (ph1546, dudout_philip1546): two independent readings with WAINUT's key from Brice Dudout's arbitrated shape transcription: A by Fable (Anthropic API, claude-fable-5-2), B by Claude Opus 5.5 written blind to A and hashed (SHA-256 ec1eee2f...). Same word at 182 of 185 places; the same corrections made at the image by both (crossed x with two dots = pri, barred o = ge, y with two dots = si, q = u); seven-2dots = bi and ys-1dot = ua replace the crosswalk of PR #1012. Sure = both agree and every sign has a key value or one confirmed in two contexts: 169 of 185 words (91.4%), 13 probable, 1 restored, 2 unresolved. Reservation: B's reader had seen a summary of A's theme and eight of A's value corrections. Read in part.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "verification",
+   "what": "25 Jun 1546 (ph1546): Brice Dudout's blind letter-by-letter plate on the doubtful signs (8 places and 4 hidden controls; options are shapes from sure signs of the same letter, no value or sense shown; rule, effects and option order hashed before the answers). Controls 4 of 4. manda (dotted L = ma), Ya and ya (one isolated dot, not the cancel dots) become sure; infantes goes from probable to unresolved (small dotted e = ha, against the sense); 7 (y), g-o (hechos), the crossed double stem (sabe) and b-circumflex (havria) keep their class. Author's count: 172 of 185 words sure (93.0%); the maintainer's review of 4 Dec 2026 moved 16 to probable, see the next step. Still read in part.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "verification",
+   "what": "Maintainer review (round 9) of the 25 Jun 1546 reading (ph1546): the request of 3 Dec 2026 to count as probable the words whose signs an AI reader settled between look-alike shapes at the image (owner rule of #917) had not been applied, and the blind plate of 3 Dec covered other places. 16 words moved from sure to probable (principe x2, gente, estrangera, magestad, diligencia, sin, usado, haureys, nauarrens, nauarra, lleuarlos x2, las l. 18, entendido and deste, the last two resting on reader A alone). Now 156 of 185 words sure (84.3%), 26 probable, 1 restored, 2 unresolved. Reading B and reader A raw output not committed; the 182 of 185 agreement is unchecked.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -1072,9 +1115,9 @@
   ],
   "gaps": [
    {
-    "item": "14 Nov 1549: 23 differences between sure words of the two readings stay open (Ottavio / Octauio and remittimos / remictimos, one sign tt or ct; de / no at five places; hallarse / hallarnos; procurar / de curar; apuntar / apontar, pretende / pretiende, dezes / dezis, seguro / segura), and the systematic table differences (R ra / gra outside gratificacion, N p / pl, f / ff)",
-    "blocker": "not-attempted",
-    "detail": "each is one sign on the Estense images, which are open; comparison_14nov1549.tsv lists the places"
+    "item": "14 Nov 1549: hallarse / hallarnos (60v B21-B22), the one difference between sure words of the two readings left open on 1 Dec 2026, and the systematic table differences (R, N, f / ff)",
+    "blocker": "illegible",
+    "detail": "the two image comparisons do not agree at B22 (Andrew Beling's readers split; Brice Dudout reads nos, with a blind human shape check); 22 of the 23 places settled on 1 Dec 2026 (decision by Daniel Bourdeau, issue #618)"
    },
    {
     "item": "14 Nov 1549: the project's reading has 129 tokens of sign values that do not form words (c.60v lines 7-8 and 23-27, c.61r L4-5 and L16-18, c.61v L18 and others); WAINUT's reading gives words at most of them (sure at 36 word places where the project's is not), not yet checked sign by sign against the project's sign files",
@@ -1100,9 +1143,14 @@
     "blocker": "not-attempted"
    },
    {
-    "item": "Philip 25 Jun 1546, 14 Mar 1553 and the letter catalogued 16 Jun 1563: decoded from one rough blind pass, not read",
+    "item": "Philip 14 Mar 1553 and the letter catalogued 16 Jun 1563: decoded from one rough blind pass, not read here (25 Jun 1546 is now read in part, see the next gap)",
     "blocker": "not-attempted",
     "detail": "need a pass in a named sign set; the 14 March 1553 Spanish sheet on cc. 37r–38r supplies six reference passages for a sign-by-sign check"
+   },
+   {
+    "item": "Philip 25 Jun 1546: 29 of 185 words not sure (26 probable, 1 restored, 2 unresolved) after the review of 4 Dec 2026; 20 more sure words would pass 95%",
+    "blocker": "not-attempted",
+    "detail": "16 words moved from sure to probable in review round 9 (signs settled by an AI reader between look-alike shapes, owner rule of #917; a blind plate on them is not done); the rest are key values, not shapes (the plate of 3 Dec 2026 settled the shapes): code ceet = reyno (twice, by sense), 7 used for y (l. 11, b in the key), g-o = ho (hechos, ro in the key), small dotted e in infantes (ha in the key, against the sense), the crossed double stem (sabe) and b with a circumflex (havria), shapes of their own without a key value; to be looked for in another letter in the same hand"
    },
    {
     "item": "Philip, sfasc. I cc. 15-17 (cipher c. 15r, clear slip c. 17r) and cc. 32-34 (Monzon, 6 Oct 1552): full cipher transcriptions open",
@@ -1130,7 +1178,8 @@
    "sign_table.tsv",
    "sign_values.tsv",
    "wainut/key.tsv",
-   "wainut/key_frozen_1547.tsv"
+   "wainut/key_frozen_1547.tsv",
+   "../figueroa1534/validation/K4.tsv"
   ],
   "credits": [
    {
@@ -1198,6 +1247,25 @@
     "note": "With AI agents, identified c. 33r–v as the clear witness for Philip’s 6 October 1552 dispatch by matching the reference to Figueroa’s letters of 6 August at the change to cipher on c. 32v. Also identified cc. 37r–38r as the Spanish companion to six passages in the 14 March 1553 dispatch. The AI tool used for this contribution is recorded under conditions.models.",
     "date": "2026-11-19",
     "source": "https://edl-jarvis.cultura.gov.it/meta/iiif/897e61b7-4957-4f07-b4d2-debae54659a1/manifest"
+   },
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "note": "Composite key K4 (targets/figueroa1534/validation/K4.tsv) used for the sample decodes of Philip's dispatch of 6 Oct 1552 (beling_october1552)",
+    "date": "2026-11-20"
+   },
+   {
+    "who": "ajbeling",
+    "role": "verification",
+    "note": "With AI agents, compared the disputed signs of the 14 Nov 1549 letter on the Estense images and proposed a reading at eleven of the 23 places where the two readings differ (beling_nov1549/); proposals, not applied.",
+    "date": "2026-11-18",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/833"
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "25 Jun 1546 (ph1546) read in part, 156 of 185 words sure (84.3% after the maintainer's review of 4 Dec 2026; the author counted 172, 93.0%, after Brice Dudout's blind plate), from two independent readings with WAINUT's key: Fable (Anthropic API) and Claude Opus 5.5 written blind and hashed; sign corrections at the image (dudout_philip1546)",
+    "date": "2026-12-03"
    }
   ],
   "texts": [
@@ -1378,6 +1446,24 @@
     }
    },
    {
+    "doc": "ph1546",
+    "label": "Brice Dudout's reading: Philip to Ferrante Gonzaga, Madrid, 25 Jun 1546, cc. 5r-5v",
+    "transcription": "dudout_philip1546/25jun1546_words.tsv",
+    "decryption": "dudout_philip1546/25jun1546_decryption.txt",
+    "reading": "dudout_philip1546/25jun1546_reading.md",
+    "translation": "dudout_philip1546/25jun1546_en.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.843,
+    "summary": "Reports say the prince of Albret is gathering artillery and munitions at Navarrens, which he has fortified, to attempt something against Navarre, but he is not known to have foreign troops. Two thousand foot raised for Lombardy wait at Tortosa for the galleys of the Prince (Doria) and of Sicily.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Opus 5.5 (AI agent, for Brice Dudout; a model reading, not a person), as reader B, blind to reader A (Fable, Anthropic API)",
+     "date": "2026-12-03",
+     "note": "Read as sentences 3 Dec 2026. Both paragraphs read throughout as coherent Spanish of the 1540s; the two readings give the same word at 182 of 185 places. Read in part: 156 of 185 words sure (84.3%) after the maintainer's review of 4 Dec 2026 (the author counted 172, 93.0%, after Brice Dudout's blind letter-by-letter plate of 3 Dec 2026; 169 before the plate), counted on sure words only; 26 probable, 1 restored, 2 unresolved, each with its reason in the reading. Weakest: 'y de [lo] que' (l. 11), 'dos mil ‹infantes›', 'lo ‹havria› de veer', 'navios mancos'. Reader B had seen a summary of A's theme and eight of A's value corrections before reading."
+    }
+   },
+   {
     "doc": [
      "ph1546",
      "ph1553",
@@ -1447,7 +1533,7 @@
     "contemporary": "beling_october1552/consensus.txt",
     "language": "es",
     "state": "decoded, not read",
-    "summary": "Philip asks about Siena, the duke’s negotiations and the relief the prince could provide. The accompanying Spanish sheet survives on c. 33. The cipher sample covers only two lines on c. 34r."
+    "summary": "Philip asks about Siena, the duke’s negotiations and the relief the prince could provide. The accompanying Spanish sheet survives on c. 33. The cipher sample covers only two lines on c. 34r. It is decoded with Brice Dudout’s composite key K4 (../figueroa1534/validation/K4.tsv) through beling_october1552/shape_index.tsv and the aliases of continuation34, not with the 1549 tables of this entry. The Spanish sheet is shown as the text of the time; whether it is a draft, a decipherment or a copy is open."
    }
   ],
   "parts": [

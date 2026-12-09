@@ -1,0 +1,7 @@
+# Arxiu Històric de Maó coverage
+
+The [October 1940 telegram packet, DG-198.13/3](https://arxiuhistoricmao.cime.es/index.php/Telegrames-xifrats-corresponents-al-mes-d%E2%80%99octubre) is described as four physical leaves. The [public PDF](https://arxiuhistoricmao.cime.es/uploads/r/objetos/Govern_civil/ES_AHM_DG_GC_DG-198_13_doc3_OCR.pdf) has ten frames. The visual review reached frame 1, a 1940 cover labeled “Telegramas Cifrados.” Thumbnails of frames 2–3 were visible but received no image-level review. Frames 2–10 remain to be checked for ciphertext and clear companions.
+
+The public finding aids were checked for [DG-203.1/2, orders and circulars transmitted by cipher telegram](https://arxiuhistoricmao.cime.es/index.php/Ordres-i-circulars-transmeses-per-telegrama-xifrat) (30 physical leaves) and [DG-203.1/3, copies of circulars, orders and cipher telegrams](https://arxiuhistoricmao.cime.es/index.php/C%C3%B2pies-de-circulars%2C-ordres-i-telegrames-xifrats) (13 physical leaves). Both list original digital objects. Their PDF frames remain unchecked.
+
+The archive permits private research use of these images and restricts redistribution. All three direct downloader requests returned HTTP 403. The October PDF opened in Chrome, but the browser session ended before a local download occurred. No reviewed original ciphertext or clear counterpart was established, no case was admitted, and no Menorca download or render was retained.

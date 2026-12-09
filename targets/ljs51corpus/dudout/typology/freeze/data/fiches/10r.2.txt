@@ -1,0 +1,21 @@
+# UNITÉ 10r.2
+
+## Record chains_all.json : 10r.2
+- style: "geometric simple signs: crowns/'ص'-like combs, 'ل'-like hooks, bars, H shapes, ف-like loops, boxes; dotted-alif dividers; black ink, no red"
+- red_gloss: false
+- technique_note: "10r l.8: 'فحللته والبيتان لابي الفرج الوواء الدمشقي' (I solved it; the two [lines of] verse are by Abu l-Faraj al-Wa'wa' al-Dimashqi). The remark on l.11-13 'ومما ترجم المقر الشريف المخدومي ... وضاع ثم وجدته بتدبير الاوراق فحللته ولم اكتب به اليه واللام الف حرف واحد' (and what the master translated and sent was lost, then I found it by arranging the papers and solved it and did not write [the solution] to him; and lam-alif is one letter) belongs to the next block (10v)"
+- notes: "Known poem of al-Wa'wa' al-Dimashqi; the manuscript text may differ from the printed version."
+- fit_check: "signs > letters: 87 signs vs 77 letters (ratio 1.13, +10); dividers+1 = 18 groups vs 19 words (equal). The word groups fit, the sign count does not: probably the verse as written is longer than the two lines I read (the first-line word 'فيروزج' and the second-line start are doubtful), or two-sign letters. Not forced."
+- answered: "yes"
+- plaintext.text: "ولقد ذكرتك والنجوم كانها درر نثرن على ارض من فيروزج / يلمعن من خلل السحاب كانها شرر تطاير من دخان العرفج"
+
+## Ligne keys_eye/REPORT.md
+| 10r.2 | 78 | 78 | 78 | 28 | 13 | 100.0% / 100.0% (65 occ.) | n/a | consistent: no درر نثرن in the cipher; الفيروزج |
+
+## keys_eye/10r.2.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 78
+- letters: 78
+- measures: {"signs_total": 78, "letters_total": 78, "aligned_pairs": 78, "surplus_signs": 0, "dropped_letters": 0, "shapes": 28, "singleton_shapes": 13, "singletons": ["S2", "S3", "S5", "S12", "S15", "S17", "S19", "S20", "S24", "S25", "S26", "S27", "S28"], "repeated_occurrences": 65, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "shapes_with_two_or_more_letters": {}, "letters_with_two_or_more_shapes": {"و": ["S1", "S19"], "ل": ["S2", "S10"], "ج": ["S12", "S21"], "ع": ["S15", "S22"]}, "dividers": 18, "groups": 18, "words": 18}
+- verdict: "key consistent: 78 signs = 78 letters of the verse as the cipher has it (without درر نثرن, with الفيروزج), 18 groups = 18 words; one letter per shape; ل has two shapes (S10; S2 once), ع two (S15 once, S22), ج two (S12 once, S21), و two (S1, S19 once)"
+- notes: "Rows: 10r segmenter lines 2-7 (the record's 2-7). Measured 15+14+13+13+14+9 = 78 signs (record 87) and 18 dividers (record 17); one divider (10r.3, between على and ارض) has a small x in place of its three dots. Record errors: (1) the cipher does NOT have 'درر نثرن': after كانها (S6 S9 S11 S14 S9) comes على (S15 S10 S16, S16 = ي as in يلمعن, تطاير, الفيروزج), then ارض, من; (2) the cipher has الفيروزج (8 signs: S9 S10 S18 S16 S7 S19 S20 S21, the ال and the ف S18, ج S21 exactly as in العرفج), not فيروزج. The enciphered first hemistich is therefore ولقد ذكرتك والنجوم كأنها على أرض من الفيروزج (short by درر نثرن: the encipherer skipped them or worked from a different text); the second hemistich matches the record. With this text signs = letters and groups = words with no surplus or dropped letter. The ر of الفيروزج (10r.4) is drawn as a d with its top hook detached beside it (z_r4mark.png), counted as one sign S7. S2 (λ, the ل of ولقد) is distinct from S14 (Λ, ه) at 3x."

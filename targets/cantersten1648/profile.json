@@ -1,0 +1,243 @@
+{
+ "schema_version": 1,
+ "target": "cantersten1648",
+ "title": "Lars Cantersten (Warsaw) to Queen Christina, 1648: a periodic-row number cipher with interlinear plaintext (Riksarkivet R0003211, I/5/17)",
+ "documents": [
+  {
+   "id": "R0003211_images_09-12L_32R",
+   "read": "not read",
+   "shelfmark": "Stockholm, Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/5/17 (Sekreteraren L. Cantersten, Brev till Kungl. Maj:t, 1648; image series R0003211), images 00009L, 00009R, 00010L, 00010R, 00011L, 00012L (letter of Warsaw, 13 Oct 1648) and 00032R (letter of 4 Nov 1648)",
+   "date": "1648-10-13 and 1648-11-04",
+   "year": 1648,
+   "country": "Poland",
+   "route": "Lars Cantersten (Warsaw) -> Queen Christina",
+   "places": {
+    "from": "Warsaw",
+    "to": "Stockholm"
+   },
+   "language": "Swedish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "The chancery's interlinear gloss written over the cipher lines (1,377 of 2,188 cipher tokens lie under it); the bare lines (811 tokens) have none",
+    "partial": true
+   },
+   "length": {
+    "tokens": 2188,
+    "distinct": 134,
+    "unit": "code groups",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "image_quality": "fair",
+    "notes": "Two AI readers (A-B ratio 0.9623) adjudicated to a gold corpus D by the contributor; 2,188 tokens counted from his files. One line (00010R L01b) compared with the image here and agrees; the rest not compared with the images by a person. Images are not in the repository."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Small number groups 1-115 (90 distinct in the transcription) standing for single letters with homophones, in three periodic rows over one 25-letter order (row stride +37 for groups 4-13, 31-40 and 41-50, +28 for 63-77, checked here on the contributor's table), plus 62 groups above 115 (three and four digits) for words and syllables (1298 Swerige, 1732 pretension, 3840 Cosacken, 1006 tractat); no word division.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 134,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names",
+    "places"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "not applicable",
+  "word_division": "none",
+  "digit_groups": {
+   "width": "1-4",
+   "separation": "spaces"
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The chancery's interlinear gloss over 1,377 of the 2,188 cipher tokens (no separate key sheet known)",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "attack": "archive decipherment",
+  "tools": [
+   "contributor's solver (not run here)",
+   "replay/replay_key.py"
+  ],
+  "human_role": "Viktor Kvant (contributor) set the task, a locked plan and a held-out letter and filed the result with a Zenodo deposit; AI agents transcribed, built the key and ran the tests. The maintainer review (round 18) re-counted the line types, the table coverage and the row strides, and compared one line with the image.",
+  "models": [
+   "Google Gemini through Google Antigravity (transcription and text analysis), with the contributor's own Python scripts (his statement, issue #1562, 9 Dec 2026); maintainer review and replays by Claude (AI agent) for Daniel Bourdeau, round 18"
+  ],
+  "first_date": "2026-12-06",
+  "last_date": "2026-12-10"
+ },
+ "solution": [
+  {
+   "date": "2026-12-06",
+   "kind": "transcription",
+   "what": "Seven images (00009L, 00009R, 00010L, 00010R, 00011L, 00012L, 00032R) read by two AI readers, 2,188 tokens, adjudicated (contributor's record, Zenodo 10.5281/zenodo.24899808).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "key from source",
+   "what": "Letter table 1-115 rebuilt by EM alignment from the glossed lines of the letter of 13 Oct 1648 only; held out the letter of 4 Nov 1648 (00032R, 320 small groups): ratio 0.7040 against null maximum 0.1883 (contributor's figures, not re-run).",
+   "technique": [
+    "EM alignment",
+    "plaintext matching"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "solver",
+   "what": "Blind run with an n-gram model of 17th-century Swedish and no gloss on 2,126 small groups: 3.75 bits per character against 6.50 for 20 nulls; 65 of 70 frequent symbols agree with the EM table (contributor's figures, not re-run).",
+   "technique": [
+    "hill climbing",
+    "statistical test"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "verification",
+   "what": "Maintainer replay of the counts from his files: 2,188 tokens (2,126 small, 62 above 115), 90 distinct small groups, 811 bare tokens of which 787 small, all 787 with a letter in his table. Row strides of the table: +37 holds for 8 of 9, 9 of 10 and 8 of 9 groups, +28 for 15 of 15. One line of 00010R compared with the image: agrees.",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "literature search",
+   "what": "Lead 2259 of the repository (shelfmark, 5 Nov 2026) already records the volume with its gloss and calls for a key rebuilt from the glossed rows; no edition or decipherment found in the repository. DECODE, Tomokiyo and Lasry not searched here.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "reading",
+   "what": "Contributor's comment on issue #1375: word-divided Swedish reading and English translation of the letter of 4 Nov 1648 (00032R; his count 64 words, 46 sure, 16 probable, 2 holes) and of four passages of the letter of 13 Oct 1648 (his estimate about 340 words, 255 sure). Not adopted as a count here: his 'sure' words come from his table, while most of the words of 00032R stand in the volume's own gloss, and several of his holes (the word over 4093, 'twänkar') are written in that gloss.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "Maintainer check (replay/compare_lilliecrona.py): his 1648 table against his blind 1657 Lilliecrona key (research/kvant_zenodo_2026-12-05/lilliecrona1657), letters folded w=v=u, i=j: 67 of 80 shared codes 4-108 agree, 65 of 69 with frequency 5 or more (64 of 69 for his blind 1648 run); 1,000 random relabellings of the 1657 values give at most 11. The 1657 key applied unchanged to the glossed lines of 1648 gives letter ratios of 0.46-0.60 per page against 0.48-0.60 for the 1648 table (crude, no block alignment). The same letter table was in use in 1648 and 1657; the 1657 key was posted on 5 Dec, before the 1648 table, which was built from the 1648 gloss.",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "Bare segments of 00032R decoded with his table (his avkodning_otolkade.txt) checked against the gloss around them: some continue the glossed words (parter-/terne, Mediat-/orerne, öfverdragit), others give no Swedish ('ilkan', 'amuan', 'asatt', 'stt', 'bågestä'). The letter is not read on his count until each word is tied to its groups and its source (gloss or table).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "reading",
+   "what": "Contributor (issue #1375, 9 Dec 2026): the bare 00032R segments that decoded to no Swedish are tails of the glossed words before them (the gloss runs ahead of the numbers); his new count 00032R 63 of 64 words sure, 13 Oct letter 405 of 433 sure. Word-by-word TSVs on a gist not reachable from the review; not filed or counted.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Maintainer review (round 30) of his reading files from PR #1610: groups replay his transcription in order (letter 1 1,858, letter 2 330 of 330). Count by the 19 Nov rule: letter 1 405 of 433 words (93.5%; 19 holes, 9 probable), letter 2 63 of 64 (98.4%; 63 of 65 with the word [utan] his text supplies).",
+   "technique": [
+    "key matching"
+   ],
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Letter table 1-115 rebuilt from the chancery's interlinear gloss over the cipher lines of the same letter; the 787 bare small groups decode with it to Swedish letter strings (not cut into words, not counted), so nothing is claimed as read.",
+  "first_break": false,
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "none"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "kvant",
+    "role": "new cipher with solution",
+    "note": "seven images transcribed, a letter table 1-115 from the interlinear gloss, a held-out test on the second letter and a decode of the bare lines, with AI agents",
+    "date": "2026-12-06",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1375"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Letter 1 (009_L-012_L): 28 holes of 433 words (19 unread, 9 probable), mostly single nomenclator codes above 115 with no gloss and no second occurrence",
+    "blocker": "open-codes",
+    "detail": "counted from his reading file, round 30"
+   },
+   {
+    "item": "The rest of volume I/5/17 (72 images; images 36 and 39 look like the same kind of page)",
+    "blocker": "not-attempted"
+   },
+   {
+    "item": "Whether the sibling drafts in I/5/18 (27 images) hold the clear text, which could give the open codes of letter 1",
+    "blocker": "not-attempted"
+   },
+   {
+    "item": "Transcription not compared with the images by a person beyond one line",
+    "blocker": "needs-physical-access"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "R0003211_images_09-12L_32R",
+    "label": "both letters: gloss-carrying and bare lines decoded with the letter table",
+    "transcription": [
+     "contributor_kvant/D/009_L.tsv",
+     "contributor_kvant/D/009_R.tsv",
+     "contributor_kvant/D/010_L.tsv",
+     "contributor_kvant/D/010_R.tsv",
+     "contributor_kvant/D/011_L.tsv",
+     "contributor_kvant/D/012_L.tsv",
+     "contributor_kvant/D/032_R.tsv"
+    ],
+    "decryption": "contributor_kvant/avkodning_otolkade.txt",
+    "language": "sv",
+    "state": "decoded, not read",
+    "summary": "Swedish despatches of Oct and Nov 1648 from Warsaw to Queen Christina on the Polish election and Prince John Casimir's demands, in the clear, the gloss and bare cipher spans together.",
+    "note": "Mixed line types: 1,377 of 2,188 cipher tokens lie under the volume's own gloss, 811 are bare. The decode of the bare lines is the contributor's; no word counted."
+   }
+  ],
+  "key_file": "contributor_kvant/nyckel_1648.tsv",
+  "notes": "Issue #1375; lead 2259. Contributor claims not adopted: that the +37 row stride 'predates and explains' the Lilliecrona 1657 cipher (not tested here), and that the blind decode 'fills lacunae' of the gloss (not compared word by word). Round 30: reading files of both letters filed (PR #1610); letter 1 405/433 (93.5%), letter 2 63/64."
+ }
+}

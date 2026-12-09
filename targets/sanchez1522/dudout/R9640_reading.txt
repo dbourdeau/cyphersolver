@@ -5,6 +5,12 @@
 # 3→c, oo→g, P→v, Lo→s, xo→x/m, q→q (ϙ) (listed per word by scratchpad onesub.py) — P in the loose figure, I in the strict count ;
 # [w] = R ; <w> = I (raw decode kept, or a word needing two signs changed or a sign outside those classes) ; «…» = clear, not counted.
 # A word split across two lines is counted once, on the line where it ends. Code values of several words (hid, pad) are written joined with ·.
+# 3 Dec 2026, v2: an independent second reading of ff. 139r-139v by Fable (Anthropic API), blind (no key, no pass 1, no reading),
+# frozen before any computation as R9640_signs_pass2_fable.txt (SHA-256 a30ea56d17229c581ffa461a39b2258646b18a372ab2bdbb9c65b5e79c7c4ff8).
+# 19 words of ff. 139r-139v lose † and become {probable}: the 11 words confirmed by scripts/pass2_check.py (ellos x9, ello, dolerse:
+# Fable reads 9 = l where pass 1 has q) and the 8 short "y" (Fable reads g = (r|y) where pass 1 has 9). Each rests on an AI settling
+# look-alike signs, not checked by a person, so it counts as probable (owner rule #917). Places: R9640_places_fable0312.tsv.
+# Nothing else changed (ff. 140r-141r were not reached by the Fable run). The 12 Nov reading is this file at main ea8775f5dc3.
 139r.01 la {detencion†} de las <galeras> de estos
 139r.02 en Inglaterra los tenia muy <a(f|s)(s|t)idh do s> y ahun los que <do>
 139r.03 <soh(s|t)(r|y)nan> <didan> publicamente que por aquello no son para
@@ -15,44 +21,44 @@
 139r.08 con vuestra magestad pues no {tienen} de quien <(s|t)(r|y)> {fiar}
 139r.09 el <hod> que {havia} de {ser} el {medio†} y que {havia}
 139r.10 de {hazer} {guardar} el concierto <(a|s|c)a(r|y)(m|r)bas> partes <s(p|n)(r|y)o>
-139r.11 <n(p|n)h(a|s|c)> la {fe} en esto de las <galeras> {y†} que
+139r.11 <n(p|n)h(a|s|c)> la {fe} en esto de las <galeras> {y} que
 139r.12 como {havian} de {fiar} del de <pod> que los que
 139r.13 <tioenen> en esta parte {francesa} {todas} cosas {trahen} a su <luf>
-139r.14 por que los de la <nal> son muy <(p|n)(f|s)(d|e)os> {y†} no {osan}
+139r.14 por que los de la <nal> son muy <(p|n)(f|s)(d|e)os> {y} no {osan}
 139r.15 {hablar} ni <de s(d|e)vb(r|y)ig> {se} de mi <muc> el de te-
 139r.16 <tener> las <galeras> en Inglaterra es {a} <luf> por que esta necessidad
 139r.17 con las otras los {reduzira†} mas <led> que por voluntad
-139r.18 ni por <soh(r|y)(s|t)vp> no <seo> en {ellos†} <sen>
+139r.18 ni por <soh(r|y)(s|t)vp> no <seo> en {ellos} <sen>
 139r.19 <l(a|s|c)(s|t) es> de <nof> de estas dos {cosas} hablan publicamente ahun
 139r.20 no los del <sod> mal en el <hod> su {embaxador} fue {a} los
-139r.21 de esta <republica> el otro {dia†} a {dolerse†} que <do (a|s|c)>
+139r.21 de esta <republica> el otro {dia†} a {dolerse} que <do (a|s|c)>
 139r.22 <de (d|e)ian> mal de su rey que lo <p(r|y)ove(r|y)t en>
 139r.23 por que veniendo {a} <nag> de su rey <(s|t)(f|s)> de <s(p|n)(s|t)e>
 139r.24 <zegial> que {hasta} aqui no {havian} venido {a}
 139r.25 con <(s|t) en (d|e)ion> de quien {tenia} {mesor} {fe} su rey o
-139r.26 {ellos†} {y†} que su rey {era} {tan} sabio {y†} {tan}
-139r.27 <poderoso> que con las <(s|t)as> {y†} con <huc> <es (s|t) es>
-139v.01 <ai(r|y)ia> que {tenia} {tan} {buena} {fe} como {ellos†} despues
+139r.26 {ellos} {y} que su rey {era} {tan} sabio {y} {tan}
+139r.27 <poderoso> que con las <(s|t)as> {y} con <huc> <es (s|t) es>
+139v.01 <ai(r|y)ia> que {tenia} {tan} {buena} {fe} como {ellos} despues
 139v.02 de lo {haver} {echo} me lo {dixo†} el dicho {embaxador} res-
-139v.03 {pondieron†} que {ellos†} no {podian†} <tener>
+139v.03 {pondieron†} que {ellos} no {podian†} <tener>
 139v.04 las <(s|t)endv(a|s|c)s> de las <..> {gentes} ni del <soh(s|t)> di-
-139v.05 <dinero> que <nonb(r|y)ate> <mag> mente alguno que {ellos†}
+139v.05 <dinero> que <nonb(r|y)ate> <mag> mente alguno que {ellos}
 139v.06 <(s|t)(d|e)(d|e)as(s|t)ida(r|y)ian> {de} <pod> que {seria} en <s en>
 139v.07 <(p|n)(s|t)o(a|s|c)> otros {dixo†} mas el dicho {embaxador} que
-139v.08 <(a|s|c)> <vug> do que {ellos†} dezian de <(a|s|c)n>
+139v.08 <(a|s|c)> <vug> do que {ellos} dezian de <(a|s|c)n>
 139v.09 {los} principes <cristianos> <(s|t)> se {querian}
-139v.10 contra {ellos†} {y†} que {ellos†} {pornian} al turco
+139v.10 contra {ellos} {y} que {ellos} {pornian} al turco
 139v.11 {ruynar} la <cristiandad> que <mi (r|y)at en>
 139v.12 si esto {era} {ser} si {era} mas <p(r|y)o(p|n)io(r|y)on>
 139v.13 <pe(r|y)l> que <b(r|y)arba> {respondieron†} <(s|t)(d|e)e(r|y)e>
-139v.14 muy tiempo {sentira} {y†} que si su <(p|n)het en> quien de-
-139v.15 {zia} <(s|t)a(r|y)> lo {mendarian} {ahorcar†} {y†} que {ellos†}
+139v.14 muy tiempo {sentira} {y} que si su <(p|n)het en> quien de-
+139v.15 {zia} <(s|t)a(r|y)> lo {mendarian} {ahorcar†} {y} que {ellos}
 139v.16 no <(s|t)esiana> <nad> <feb> como al turco ya {dixe†}
 139v.17 a vuestra magestad lo que estos {havian} {escrito} a <him> al
 139v.18 <mif> sobre el {aposentarse} la gente del {exercito} de vuestra
 139v.19 magestad en <de(r|y)a da cal> fue {verdad†} «que don joan» me escrevi-
 139v.20 <escrevio> lo mesmo estos dizen que {hovieron} muy {buena}
-139v.21 respuesta del <mif> sobre {ello†} la <mag (r|y)i da c> no <e(p|n)>
+139v.21 respuesta del <mif> sobre {ello} la <mag (r|y)i da c> no <e(p|n)>
 139v.22 <dh do> {saber} {pero} no me parecia bien que el <mif>
 139v.23 {responda†} bien a estos en cosa que {toque} a vuestra
 139v.24 magestad al duque de <Sesa> lo {escrivo} «geronimo»

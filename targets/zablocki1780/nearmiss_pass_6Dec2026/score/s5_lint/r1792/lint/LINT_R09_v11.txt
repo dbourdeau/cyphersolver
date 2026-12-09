@@ -1,0 +1,11 @@
+# AI work (Claude Opus 5.5, for Malcolm McBratney), not checked by a person. lint_1792_v11.py v1.1
+# reading readers/batch2/READING_R09.md; copy inputs/copies/CIPHER_No260.txt; key readers/decoy_keys/key_perm_R09_20261206.tsv
+words 1204 (split words joined); groups 1291 (punctuation 102); N3 groups 10
+first-pass alignment: FAILS at word 89 of 1204, line L08: été [?paroî] pieds cin [?go] san [?ber] chambre
+missing lines: 0 
+banned forms: 0 
+corrections (word -> [?word], letters unchanged): 2
+  L08	été
+  L79	séjour
+after corrections: whole piece aligns
+LINT CLEAN

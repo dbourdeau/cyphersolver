@@ -1,0 +1,51 @@
+# Values for the codes of R4339 left open by key.tsv, from the printed decipherment (8 Dec 2026).
+# Source: Rikskansleren Axel Oxenstiernas skrifter och brevväxling II:14, Brev från Johan Adler Salvius,
+#   eds. Per-Gunnar Ottosson and Helmut Backhaus (2012), digital text in Riksarkivet's Oxenstierna database, Reg.nr 4671
+#   (https://sok.riksarkivet.se/dokument/oxenstierna/04671/4671t.xml), read 8 Dec 2026. The edition gives the cipher
+#   groups in 41 numbered textual notes; "Chiffret är tolkat av Per-Gunnar Ottosson med stöd av chifferklav i Riksarkivet,
+#   Chifferklaver, vol. 2". Identified by Craig Vander Galien (issue #1469). Each value is the edition's rendering
+#   (period Swedish or Latin) of the code at the place cited; only the single word is taken, not the edition's text.
+# grade "edition" = value read off the edition's decipherment at the note cited; "R4126 grid" = letter from the
+#   alphabet grid of DECODE R4126 (Chifferklaver låda II:24), seen 8 Dec 2026.
+# Overrides key.tsv for tt. (gloss war; the edition reads oss each time) and 3319 (gloss Salvius; read as jagh).
+code	kind	value	grade	source	aosb_note	edition_context
+2082	nomenclator	kenner	edition	AOSB II:14, Reg.nr 4671	6	jagh kenner
+298	nomenclator	arg	edition	AOSB II:14, Reg.nr 4671	7	desse arger gemüth (298^r)
+2792	nomenclator	praetendera	edition	AOSB II:14, Reg.nr 4671	7	the praetendera altidh
+232	nomenclator	andre	edition	AOSB II:14, Reg.nr 4671	7	altidh andre orsaker
+1823	nomenclator	hiertat	edition	AOSB II:14, Reg.nr 4671	7	än the i hiertat haffva
+2365	nomenclator	mehr	edition	AOSB II:14, Reg.nr 4671	8	Sij the mehr på Chursachsen
+q.	function	på	edition	AOSB II:14, Reg.nr 4671	8	mehr på Chursachsen
+752	nomenclator	Chursachsen	edition	AOSB II:14, Reg.nr 4671	8	på Chursachsen ther medh
+O.	function	Chursachsen	edition	AOSB II:14, Reg.nr 4671	9, 33	Chur Sachsen är öffver oss; Danmark och Chursachsen
+Oo.	function	Danmark	edition	AOSB II:14, Reg.nr 4671	11, 33	giöra Danmark, Holstein; prevenire Danmark
+880	nomenclator	Obersächsische	edition	AOSB II:14, Reg.nr 4671	11	Obersächsische creisen
+881	nomenclator	Nidersächsische	edition	AOSB II:14, Reg.nr 4671	11	Nidersächsische creisen
+b.7.	function	emot	edition	AOSB II:14, Reg.nr 4671	13, 25	balance emot Sverige; emoot oss
+2888	nomenclator	rådhen	edition	AOSB II:14, Reg.nr 4671	14	att rådhen haffva
+936	nomenclator	deliberer	edition	AOSB II:14, Reg.nr 4671	15	delibererat (936^t)
+250	nomenclator	ankomst	edition	AOSB II:14, Reg.nr 4671	17	vidh mijn ankomst condolera
+3376	nomenclator	dödh	edition	AOSB II:14, Reg.nr 4671	18	salige dödh
+794	nomenclator	conclud	edition	AOSB II:14, Reg.nr 4671	18	concluderat (794^erat)
+2066 1/2	nomenclator	kaysaren	edition	AOSB II:14, Reg.nr 4671	20	hoos kaysaren
+r.	function	sitt	edition	AOSB II:14, Reg.nr 4671	23	säya sitt judicium
+2031	nomenclator	judicium	edition	AOSB II:14, Reg.nr 4671	23	sitt judicium
+2633	nomenclator	österrikiske	edition	AOSB II:14, Reg.nr 4671	26	den österrikiske service
+3180	nomenclator	service	edition	AOSB II:14, Reg.nr 4671	26	österrikiske service
+2320	nomenclator	man	edition	AOSB II:14, Reg.nr 4671	26, 33	att man icke råkar; att man motte prevenire
+55	function	under	edition	AOSB II:14, Reg.nr 4671	26	råkar under den svenske; the edition's note shows the sign as ss (see Transcription doubts)
+3144	nomenclator	svensk	edition	AOSB II:14, Reg.nr 4671	26	den svenske (3144^e)
+3841	nomenclator	ordh	edition	AOSB II:14, Reg.nr 4671	27	Lebzelters ordh
+849	nomenclator	kronan	edition	AOSB II:14, Reg.nr 4671	28	nämbna kronan Sverige
+2887	nomenclator	rådh	edition	AOSB II:14, Reg.nr 4671	30	rådhherrar (2887 1807)
+1807	nomenclator	herrar	edition	AOSB II:14, Reg.nr 4671	30	rådhherrar (2887 1807)
+3162	nomenclator	secreto	edition	AOSB II:14, Reg.nr 4671	31	in secreto (t. 3162^o)
+304	nomenclator	argwohn / suspiciosus	edition	AOSB II:14, Reg.nr 4671	32, 34	förmyket argwohn; indulsisse suspiciosus
+3218	nomenclator	curae	edition	AOSB II:14, Reg.nr 4671	35	benigne curæ meæ
+828	nomenclator	consul	edition	AOSB II:14, Reg.nr 4671	37, 40	consulis (828^is)
+2523	nomenclator	neutralitate	edition	AOSB II:14, Reg.nr 4671	39	neutralitatem (2523^m)
+1545	nomenclator	avaritia	edition	AOSB II:14, Reg.nr 4671	41	avaritia et aurum
+1548	nomenclator	aurum	edition	AOSB II:14, Reg.nr 4671	41	avaritia et aurum
+tt.	function	oss	edition	AOSB II:14, Reg.nr 4671	9, 25, 29	öffver oss; emoot oss; med oss; replaces the gloss value war of key.tsv
+3319	nomenclator	jagh	edition	AOSB II:14, Reg.nr 4671	6, 17, 21	jagh kenner; mijn ankomst; the code for Salvius (gloss on R4340: Salvius ahr har), rendered as the first person
+18	letter	m	R4126 grid	DECODE R4126 alphabet grid	37	letter m in the grid of DECODE R4126 (M = 18, 19, 20); 73.62.32.26.19.20.18 printed in aurem

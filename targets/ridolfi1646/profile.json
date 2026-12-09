@@ -182,6 +182,15 @@
    "kind": "verification",
    "what": "Decrypt audit, repair: in reading.md the 12 words that follow a digit confirmed at the blind re-reading of 11 Nov 2026, and not the published transcription v1, are marked with square brackets round the letters concerned (12 places, no letter changed); header states the convention, that they stay counted as certain, and the decrypt forms of {spiagge} and {doppiar}. Page table row for the certain words qualified. Transcription, key and counts unchanged. v2_score hole rate 0.153 before, 0.177 after; decrypt audit 33 of 390 words departing (41 before).",
    "result": "worked"
+  },
+  {
+   "date": "2026-11-24",
+   "kind": "verification",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Issue #421 after the close: Brice Dudout (23 Nov 2026) gives the geographic and 1646 context for 107 = Gran Duca (twelve miles from Forlì is the Tuscan Romagna; Naples' help and the Franco-Spanish contest for the Grand Duke's neutrality before Talamone) and announces his article on the letter (L'Europe chiffrée, rome-1646); Malcolm McBratney (24 Nov 2026) withdraws his 'Duca di Modena?' and accepts the Grand Duke, so the two independent readers agree on 107. Still a value given by the sense; no count changes. Contributors' reports, not checked here.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -207,13 +216,31 @@
    "file": "validation.txt",
    "notes": "Contributor's pre-registered held-out test (not docs/_validate.py): PREREG SHA-256 ce607b24705b4ed2b6106e5a77395f3832429bdcae8c2eae902a42a8f9c2691d; single measurement on p. 5: lexical cover 0.817 vs 0.487 (200 shuffled keys) and 0.600 (200 group shuffles); thresholds calibrated on 51 in-sample windows of 99 groups before the measure. Reservations: small held-out part (99 groups); the reference is a lexical cover, not a clear of the time; nomenclator values not tested. Re-run at integration (PR #403) with identical output. By the contributor's usual rule (>= 0.85 and >= best control + 0.30) page 5 would not pass (0.817; +0.217 over the best group shuffle); the rule applied was calibrated for 99 groups on pp. 1-4 before the measure."
   },
-  "human_check": {
-   "date": "2026-11-11",
-   "by": "Brice Dudout",
-   "passage": "osuna-c3456-d107, the doubtful digit of 19 corrected groups on pp. 1-5 (reading lines 1.01-5.05), plus 2 controls",
-   "result": "corrected",
-   "note": "Blind choice of the digit shape on the PARES images, between two reference shapes from certain words of the letter, in random order, without values or glosses; the sheet (crops and reference thumbnails) was prepared by AI agents, the choices are his alone. Both controls passed; 12 corrections of transcription v1 confirmed (12 words restored -> certain), 6 images show the v1 digit (probable cipher-clerk error, words stay restored), 1 undecided. Rule and answers hashed (frozen/BLIND-REREADING.md). Integration (12 Nov 2026): the rule and answer files are not in the repository, so the order 'rule first, then sheet' is by the contributor's record; an independent transcription (issue #421) has the corrected digit at 7 of the 12 places and the v1 digit at the other 5."
-  },
+  "sign_check": [
+   {
+    "date": "2026-11-11",
+    "checker": "Brice Dudout",
+    "checker_kind": "project",
+    "model_roles": [
+     "rule",
+     "thumbnails",
+     "sheet",
+     "scoring",
+     "remarks"
+    ],
+    "signs_checked": 19,
+    "controls": 2,
+    "controls_passed": 2,
+    "as_transcribed": 6,
+    "corrected": 12,
+    "unresolved": 1,
+    "not_counted": 0,
+    "rule": "frozen/BLIND-REREADING.md (Rule and answers); the integration rule sign_check/REGLE-INTEGRATION.md (French), written and hashed on 11 Nov 2026 at 11:20 CET, before the sheet was built (11:22) and before the answers (13:54)",
+    "rule_hash": "b61a4fd7446559b170195e52c46cb8a83b4834f01e17565350137fba5dfe3adf",
+    "sheet_faults": "none found",
+    "note": "Sheet planche-c06 (osuna-c3456-d107, pp. 1-5): the doubtful digit of 19 corrected groups, each between two reference shapes from certain words of the letter, plus \"other / illegible / don't know\"; 2 controls (2.05 group 15, 1.19 group 10), both passed. 12 corrections of transcription v1 confirmed, 6 images show the v1 digit (probable cipher-clerk error, words stay restored), 1 undecided (answer \"other\", remark \"5 or 9\"). Rule and answers are committed byte-identical in sign_check/ (answers SHA-256 c692c679177bdabd9cd9b80d22018233ade6b89b80eedd90b395aa94f0c46ee6); the thumbnails, the images and the private shape-to-digit map are not. The hashes were taken before the answers but not published before them: that timing rests on the contributor's record. The checker is the contributor of the reading. Recorded until 19 Nov 2026 as outcome.human_check; moved here because AI agents built and scored the sheet (a human_check is a check without AI help)."
+   }
+  ],
   "provenance": "contributed",
   "credits": [
    {
@@ -226,7 +253,7 @@
    {
     "who": "mcbratney",
     "role": "verification",
-    "note": "independent recovery of the same letter, working with Claude (Anthropic): own transcription of the six images and own key from the ciphertext alone, by his record on 11 Nov 2026 without knowledge of PR #403. Compared here: all 71 letter and syllable values identical to key.tsv; 1,393 of 1,412 tokens agree. Open points: 107 (his Duca di Modena?, here Gran Duca) and confino / confine at 1.22. The independence timeline is not checkable from the repository",
+    "note": "independent recovery of the same letter, working with Claude (Anthropic): own transcription of the six images and own key from the ciphertext alone, by his record on 11 Nov 2026 without knowledge of PR #403. Compared here: all 71 letter and syllable values identical to key.tsv; 1,393 of 1,412 tokens agree. Open points: 107 (his Duca di Modena?, here Gran Duca; he accepted Gran Duca on 24 Nov 2026) and confino / confine at 1.22. The independence timeline is not checkable from the repository",
     "date": "2026-11-12",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/421"
    },

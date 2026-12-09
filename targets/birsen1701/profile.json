@@ -1,0 +1,254 @@
+{
+ "schema_version": 1,
+ "target": "birsen1701",
+ "title": "Treaty of Birsen (Biržai), Peter I and Augustus II, March 1701: Danish cipher copy (Rigsarkivet TKUA unit 260610), read with nomenclator S of the same unit; checked against the printed Russian text (PBP vol. 1 no. 365)",
+ "documents": [
+  {
+   "id": "a2",
+   "shelfmark": "Rigsarkivet, TKUA Alm. del 3 nr. 112 'Chiffer' (unit 260610), images 254 right page (48691729), 255 (48691730), 256 (48691731), 259 (48691734), 260 (48691735)",
+   "date": "6 [?] Mar 1701 n.s. (cipher: 'sechsten'; print: 9 Mar n.s.)",
+   "year": 1701,
+   "country": "Denmark (copy); treaty made in Polish-Lithuanian Commonwealth",
+   "route": "Peter I and Augustus II (treaty) -> Danish chancery (cipher copy for the King of Denmark)",
+   "places": {
+    "from": "Birsen (Biržai), castle",
+    "to": "Copenhagen"
+   },
+   "language": "German",
+   "pages": 5,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment of the time found beside the copy. The treaty is printed in Russian (PBP vol. 1 no. 365, from Ustrjalov IV/2).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 2239,
+    "distinct": 446,
+    "unit": "mixed",
+    "measured": true,
+    "file": "texts/a2_signs.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Rigsarkivet image files of unit 260610 (private research copy), full-resolution crops",
+    "image_quality": "good",
+    "notes": "Images good, a few stains. One blind pass by Claude agents before any key was tried, frozen by hash; 7 groups re-read on the image after the print was seen, so not blind: 4 outside image 259 and 3 inside it (259-L10 [?], L24 and L28 '9'), all listed in NOTES.md. Not checked by a human palaeographer; Brice Dudout re-read 10 doubtful signs blind on a shape plate (3/3 hidden controls right): 8 decided, 630/600 not decided (thumbnail badly framed), none inside the counted words changed."
+   },
+   "read": "read in part"
+  }
+ ],
+ "system": {
+  "types": [
+   "nomenclator",
+   "homophonic"
+  ],
+  "summary": "German-French nomenclator: three-digit codes for letters (2-29), names (37-235), syllables and words (236-989), and letter signs (two rows per letter, homophonic) written among the codes; words are built from several groups joined by commas.",
+  "symbol_kind": "digits and symbols",
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "mixed"
+  },
+  "distinct_symbols": 363,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "separator symbol",
+  "notes": "Word division marked: a dot ends each cipher word, commas join the groups of one word (digit_groups separation 'mixed'). distinct_symbols = 363 distinct groups in texts/a2_signs.txt as decode.py reads it (341 numeric codes + 22 cipher signs; struck-through groups, '?', titles and partly illegible groups such as '41?' left out). Key S = images 232 + 231 + 230 of the same unit. Code 33 is empty in the key. The '9' of the transcription covers three shapes (digit 9, g-sign, barred q)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No reading of this copy found. The treaty text is printed in Russian (PBP vol. 1 no. 365). Unit listed by D. Bourdeau as a key lead (biermann1675 keyhunt). The printed Russian text was used only after the reading: for the control article by article and for the restorations marked [ ] in the reading; it is a translation of the treaty, not a reading of this cipher.",
+   "found": "after reading",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "first_date": "2026-12-01",
+  "last_date": "2026-12-01",
+  "human_role": "Brice Dudout chose the target and set the rules (pre-registration, frozen files, hostile audit). Claude agents transcribed the cipher and the keys, tested five keys under pre-registered rules, read, translated and compared with the print. On 1 Dec 2026 Brice Dudout re-read blind 10 doubtful signs and digits plus 3 hidden controls (all 3 right) on a shape plate whose scoring rule was hashed before the thumbnails; he has not re-read the whole transcription.",
+  "tools": [
+   "decode.py",
+   "Python scripts for the pre-registered key tests"
+  ],
+  "models": [
+   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
+  ],
+  "sessions": 1
+ },
+ "solution": [
+  {
+   "date": "2026-12-01",
+   "kind": "transcription",
+   "what": "Blind transcription of A2 (images 254R-260) frozen by hash before any key was tried.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "key from source",
+   "what": "Tuxen's reconstruction (images 087/088/091) and key of images 303-304, pre-registered thresholds.",
+   "result": "failed",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "key from source",
+   "what": "Key S (images 232+231+230) transcribed and frozen; steps 1-2 passed (coverage 99.9 %, 8/8 frequent codes, German sentences).",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "reading",
+   "what": "Key S corrected (49 values, 12 with A2 context outside image 259, plus the 21 cipher-sign values partly calibrated on the neighbouring pages); full reading; image 259 held out and counted.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "verification",
+   "what": "Comparison with PBP vol. 1 no. 365 (Russian): 10 articles identified, 7 without difference, 3 with (mediator, omitted clause, date); 21 figures and names agree. The mediator difference was removed afterwards by the blind plate (153 Brandenburg in the cipher): 8 without difference, 2 with.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "verification",
+   "what": "Blind shape plate for Brice Dudout (10 targets + 3 hidden controls, rule hashed beforehand): controls 3/3; mediator 153 Brandenburg read (agrees with the print); 435 ohngefehr read; 776, 213, 289, 798 confirmed as written; keinerley/Parthey sign = barred ♀ = Y; 630/600 not decided.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "verification",
+   "what": "Maintainer review (round 9): the profile carried the reader's 0.909; set to the independent reviewer's 0.847 (149 of 176 sure on image 259), with 0.909 kept beside it in fraction_read_source and the reading, as decided on 1 Dec 2026. No word recounted. Class unchanged: read in part.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "method": "read after matching with key from external sources",
+  "key": "partial",
+  "method_basis": "Key found by a pre-registered key search in the same archive unit (five keys tested; Tuxen's reconstruction and the key of images 303-304 failed): nomenclator S, transcribed from the images (state of the key: found in the archive, transcribed and corrected); nomenclator S of the same archive unit, transcribed from the images; 49 values corrected, 12 of them (357, 407, 486, 487, 540, 555, 562, 705, 737, 866, 883, 884) with the help of the cipher text outside the counted page; the 21 cipher-sign values were also partly calibrated on those pages.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected",
+   "decipherment with ambiguous key",
+   "sender or date identified"
+  ],
+  "fraction_read": 0.847,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "The profile carries the independent reviewer's count, 149 sure of 176 = 0.847 (maintainer decision of 1 Dec 2026), with the reader's own 160/176 = 0.909 beside it. Image 259 only (held out from key corrections but seen raw before the pre-registration, so not blind), 176 words, two counts. Reader: 160 sure = 0.909, by sense (sure + probable + restored) 175 = 0.994; this count includes 3 image re-readings of 259 made after the print was seen (L10 [?] as a struck-through group, L24 '9' = D, L28 '9' = U), not applied by decode.py; sensitivity with two contestable words downgraded 158/176 = 0.898. Independent reviewer (Claude agent that had not made the reading), from the raw decoding and excluding the key values decided with A2 context (357, 486, 487, 555): 149 sure = 0.847, by sense 174 = 0.989; applying that rule strictly to the 21 cipher signs as well: 109 sure = 0.619. 'Sure' includes key values of status probable (Kurrent). Images 254R-256 and 260 not counted (key partly fitted on them).",
+  "codes_open": {
+   "open": 4,
+   "total": 989
+  },
+  "verification": [
+   "independent clear copy",
+   "historical consistency"
+  ],
+  "key_file": "key.tsv",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Danish chancery nomenclator S (c. 1686-1697), Rigsarkivet TKUA Alm. del 3 nr. 112 'Chiffer' (unit 260610), key images 230-232 (ids 48691705-48691707); the cipher copy is in the same unit, images 254-260 (ids 48691729-48691735)"
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "keyhunt biermann1675: unit 260610 as key lead"
+   },
+   {
+    "who": "pbp",
+    "role": "identification",
+    "note": "Pis'ma i bumagi Petra Velikogo, vol. 1 (1887), no. 365, pp. 435-439, from Ustrjalov IV/2 pp. 15-19: printed Russian text of the treaty, used to identify the articles, to control the reading and for the restorations in [ ]"
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "with Claude Opus 5.5 agents: transcription of key S and of A2, decipherment, reading, translation, comparison with the print",
+    "date": "2026-12-01"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "codes 470, 300, 534, 883",
+    "blocker": "open-codes",
+    "detail": "Kurrent words in the key not read with certainty; to be checked by a Kurrent reader"
+   },
+   {
+    "item": "256-L20 '6?0' in § 6 (630 'oder' or 600 'meldung')",
+    "blocker": "illegible",
+    "detail": "re-read 630 after the print was seen; not decided on the blind plate (thumbnail badly framed); no second plate on the same target"
+   },
+   {
+    "item": "date in § 10 (213 sechs)",
+    "blocker": "needs-physical-access",
+    "detail": "copy reads 'sechsten' (digit 3 confirmed on the blind plate), print 9 March n.s.; the gap is in the copy; only the German original or another copy (Dresden, Moscow) can settle it; '9 read as 6 in the draft' is a hypothesis only"
+   },
+   {
+    "item": "omitted clause in § 9 (260G-L19/20)",
+    "blocker": "needs-physical-access",
+    "detail": "the print adds the King's electoral and hereditary lands; explained as an eye-skip of the copyist, only plausible; another copy of the German text would settle it"
+   },
+   {
+    "item": "♀, '9' and 158* in the frozen transcription",
+    "blocker": "open-codes",
+    "detail": "settled on the blind plate (♀ one bar = Y, two bars = Z; 153 = Brandenburg) and applied in the reading only; decode.py still prints ♀=z?, 9=C and 158"
+   },
+   {
+    "item": "images 254R-256 and 260 not counted",
+    "blocker": "no-key-material",
+    "detail": "read by sense; 12 key values and the sign values were decided with these pages, and no text outside A2 in key S is known to us to test them independently; only image 259 was held out"
+   },
+   {
+    "item": "German print of the treaty",
+    "blocker": "needs-physical-access",
+    "detail": "not found in open-access collections (Lünig, Lamberty, Dumont, Theatrum Europaeum, Google Books); Dresden and Danish/Russian collections in German not seen"
+   }
+  ],
+  "notes": "The key was partly corrected with the text it is used to read (12 code values, 21 sign values); only image 259 was held out. Restorations from the Russian print are in [ ] and said so in the reading. Independent text review done (grade B). Blind plate answered on 1 Dec 2026 (controls 3/3): the mediator is Brandenburg in the cipher (153), keinerley/Parthey use the barred ♀ = Y, 435 ohngefehr read; 630/600 undecided; no count changed. Open codes: 470, 300, 534, 883 (Kurrent word readings in the key); 33 empty. Not gaps of the reading (moved from gaps): clause of § 9 missing from the copy: present in the print (King's electoral lands); probably dropped by eye-skip; images 254R-256, 260: read but not counted: 12 key values and the 21 cipher-sign values were decided with their help. Kapt. A. Tuxen's key reconstruction in the unit (images 087/088/091) was tested and does not fit A2 (negative result, solution step 2; not credited as used). Verification is against the printed Russian text (PBP 1 no. 365), a translation of the treaty, not a clear copy of this German copy. Contribution in the project's words: transcription of the cipher and of key S, decipherment, identification of the text as the treaty of Birsen (March 1701).",
+  "texts": [
+   {
+    "doc": "a2",
+    "label": "A2, treaty of Birsen, March 1701 (images 254R-260)",
+    "transcription": "texts/a2_signs.txt",
+    "decryption": "texts/a2_decryption.txt",
+    "reading": "texts/a2_reading.md",
+    "translation": "texts/a2_reading.md",
+    "language": "de",
+    "state": "read in part",
+    "clear_markup": "⟨⟩",
+    "read_share": 0.847,
+    "summary": "Alliance treaty: Peter I and Augustus II confirm the alliance of Nov 1699, will carry on the war against Sweden without separate peace; the Tsar sends 15-20,000 infantry with artillery to join the King near Dünaburg, pays for magazines, advances 100,000 lb of powder to Vitebsk and 200,000 Reichsthaler (100,000 roubles) at Smolensk; Livonia and Estonia left to the King and the Republic; council of war before the Tsar leaves; mediation of the Emperor, France, England, Brandenburg and Holland accepted if the Spanish succession war breaks out; the King of Denmark to be informed.",
+    "note": "Measured on image 259 only; see fraction_read_source. Not blind. The profile carries the independent reviewer's 0.847 (maintainer decision, 1 Dec 2026). Two counts: reader 0.909 sure / 0.994 by sense; independent reviewer 0.847 sure / 0.989 by sense (0.619 sure with the strict rule applied to the 21 cipher signs).",
+    "reading_review": {
+     "grade": "B",
+     "by": "independent Claude agent that had not made the reading (Claude Opus 5.5, text review, fresh agent; for Brice Dudout)",
+     "date": "2026-12-01",
+     "note": "Running German, identified article by article with the printed Russian text (PBP 1 no. 365); by sense 174/176 on image 259. Reserves: independent raw count gives 149/176 = 0.847 sure (not 0.909): 5 words rest on key values decided with A2 context (357, 486, 487, 555), 3 on image re-readings of 259 made after the print was seen ('9' = D/U, [?]), 'Wie nichts' unread; sign values calibrated on the neighbouring pages; Kurrent word values probable; the blind plate answered afterwards (1 Dec 2026, controls 3/3) settles the mediator (153 Brandenburg), keinerley/Parthey (♀ = Y), 435, 776, 213, 289, 798; 630/600 stays open; the grade is unchanged (the plate touches no counted word except to confirm 607 'nichts' as transcribed)."
+    }
+   }
+  ],
+  "fraction_read_unit": "words"
+ }
+}

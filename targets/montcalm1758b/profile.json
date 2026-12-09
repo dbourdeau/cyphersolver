@@ -26,14 +26,14 @@
       },
       "length": {
         "tokens": 112,
-        "distinct": 73,
+        "distinct": 72,
         "unit": "code groups",
         "measured": true,
         "file": "transcriptions/figures_reconciled.txt"
       },
       "transcription": {
         "by": "llm from images",
-        "source": "Archives nationales image FRAN_0093_0816_L (1699 x 2000 px): first reading 12 Nov 2026 with the code in view; second, blind reading 17 Nov 2026 from the image alone (111 of 112 groups agree)",
+        "source": "Archives nationales image FRAN_0093_0816_L (1699 x 2000 px): first reading 12 Nov 2026 with the code in view; second, blind reading 17 Nov 2026 from the image alone (111 of 112 groups agree). Brice Dudout subsequently reviewed 17 selected figures and supplied the readings at P1L1 g7 and P1L2 g16 (issue #1390).",
         "image_quality": "good"
       }
     }
@@ -87,7 +87,7 @@
       "published reading"
     ],
     "attack": "known plaintext",
-    "human_role": "Andrew Beling directed the research and set the contribution scope; the work was done with AI agents. No person has checked it.",
+    "human_role": "Andrew Beling directed the research and set the contribution scope; the work was done with AI agents. Brice Dudout subsequently checked selected figures on a blind digit plate.",
     "models": [
       "unknown",
       "Claude Opus 5.5"
@@ -203,7 +203,10 @@
       "what": "Read share of the cipher passages, the repository's way (measure_read_share.py, research/reading_audit/v10_relabel.share): 0.686 (48 of 70 words) with every word resting on an inferred value, emended or supplied counted as unread; 0.914 if the 14 inferred values are accepted; 0.986 if the 5 emendations are accepted too. With the strict marks no sentence is clean (docs/_check_reading.py), so the letter stays 'decoded, not read'.",
       "result": "partial"
     },
-    {"date": "2026-11-17", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 95 tokens, 58 types, fr-1750-nospace order 4: reading -2.125 per letter; random keys -3.057 (z 5.8); key annealed onto shuffled ciphertext best -1.945 (mean -2.002, z -3.1); annealer on the real text -1.904. Verdict: underdetermined.", "result": "partial"}
+    {"date": "2026-11-17", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "November statistical validation (docs/_validate.py): 95 tokens, 58 types, fr-1750-nospace order 4: reading -2.125 per letter; random keys -3.057 (z 5.8); key annealed onto shuffled ciphertext best -1.945 (mean -2.002, z -3.1); annealer on the real text -1.904. Verdict: underdetermined.", "result": "partial"},
+   {"date": "2026-12-07", "kind": "verification", "technique": ["manual reconstruction"], "what": "Post hoc person's reading by Brice Dudout (issue #1390, 5 Dec 2026, one blind digit plate of 17 figures of AN 155AP/2 piece 25, 2 hidden controls both right; no image attached, not checked here): P1L1 g7 = 35 not 34; P1L2 g16 = 433+ (la) not 435+, which would remove the lin-to-l'en emendation; P1L2 g7 = 568 without '+' (ra); 11 other figures confirmed. Recorded in NOTES only. At the time it changed no measurement; the contributor accepted both corrections afterwards (next step).", "result": "partial"},
+    {"date": "2026-12-07", "kind": "verification", "technique": ["manual reconstruction"], "what": "The contributor incorporated Brice Dudout’s two corrected figures into the reconciled transcription. P1L2 reads la consoler. Four emendations remain. The repeated word audit yields 48/69 strict, 64/69 with inferred values accepted, and 68/69 with the emendations also accepted. The 17 November statistical test and the blind comparison retain their dated inputs.", "result": "partial"},
+    {"date": "2026-12-06", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 96 tokens, 58 types, fr-1750-nospace order 4: reading -2.107 per letter; random keys -3.08 (z 6.1); key annealed onto shuffled ciphertext best -1.953 (mean -2.016, z -1.9); annealer on the real text -1.953. Verdict: underdetermined.", "result": "partial"}
    ],
   "outcome": {
     "class": "not read",
@@ -214,9 +217,9 @@
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 0.686,
+    "fraction_read": 0.696,
     "fraction_read_method": "measured",
-    "fraction_read_source": "results/read_share.json: 48 of 70 sure cipher words (0.686 strict); 0.914 with inferred values accepted. Separately, results/decode_line_by_line.txt records 96 of 112 cipher tokens with attested values (16 inferred). Token coverage 0.857 is not the cipher-word read share.",
+    "fraction_read_source": "results/read_share.json: 48 of 69 sure cipher words (0.696 strict); 0.928 with inferred values accepted. Separately, results/decode_line_by_line.txt records 96 of 112 cipher tokens with attested values (16 inferred). Token coverage 0.857 is not the cipher-word read share.",
     "codes_open": {
       "open": 14,
       "total": 72,
@@ -229,7 +232,14 @@
         "who": "ajbeling",
         "role": "solution",
         "date": "2026-11-17",
-        "note": "Andrew Beling, with AI agents: code B rebuilt from Casgrain's printed letters with a hold-out test; the 1758 letter transcribed twice (the second time blind) and decoded; 14 values inferred from the code's order and not tested. No person has checked the work."
+        "note": "Andrew Beling, with AI agents: code B rebuilt from Casgrain's printed letters with a hold-out test; the 1758 letter transcribed twice (the second time blind) and decoded; 14 values inferred from the code's order and not tested. Brice Dudout subsequently checked selected figures on the image."
+      },
+      {
+        "who": "dudout",
+        "role": "transcription",
+        "date": "2026-12-05",
+        "source": "issue #1390",
+        "note": "Person's blind digit plate of 17 figures of AN 155AP/2 piece 25 (with AI agents): P1L1 g7 = 35 and P1L2 g16 = 433+ corrected; not checked against the image here."
       },
       {
         "who": "hrcasgrain",
@@ -246,17 +256,12 @@
         "detail": "Values from the code's order and from sense, not tested. The period key ('Pieces militaires No V' in the Levis papers) was not located and no further code B text was found."
       },
       {
-        "item": "P1L1 group 7, 34 (first reading) or 35 (blind reading)",
-        "blocker": "illegible",
-        "detail": "The two readers disagree on the Archives nationales image (1699 x 2000 px); either way the word (suspecte) also rests on the inferred 591."
-      },
-      {
-        "item": "Five words read by emending what Montcalm wrote: 666 vos for vous, 668 vous for votre, 435+ lin for l'en and for in, 325 der for des",
+        "item": "Four words read by emending what Montcalm wrote: 666 vos for vous, 668 vous for votre, 435+ lin for in (paragraph 2), 325 der for des",
         "blocker": "open-codes",
         "detail": "All groups attested in Bougainville's letters with the values written; whether Montcalm's copy of the code differed or he slipped cannot be told without the key or another of his code B letters."
       }
     ],
-    "validation": {"date": "2026-11-17", "model": "fr-1750-nospace", "file": "validation.tsv", "tokens": 95, "types": 58, "tokens_per_type": 1.64, "score": -2.125, "nulls": {"random keys": {"n": 200, "mean": -3.057, "sd": 0.161, "max": -2.665, "z": 5.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.002, "sd": 0.04, "max": -1.945, "z": -3.1, "p": 1.0}}, "power": -1.904, "verdict": "underdetermined", "notes": "claimed per-occurrence score -2.125; polyphony 0.0; 17 unread tokens left out; annealer on the real text from random keys reached -1.904"},
+    "validation": {"date": "2026-12-06", "model": "fr-1750-nospace", "file": "validation.tsv", "tokens": 96, "types": 58, "tokens_per_type": 1.66, "score": -2.107, "nulls": {"random keys": {"n": 200, "mean": -3.08, "sd": 0.16, "max": -2.667, "z": 6.1, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.016, "sd": 0.047, "max": -1.953, "z": -1.9, "p": 1.0}}, "power": -1.953, "verdict": "underdetermined", "notes": "claimed per-occurrence score -2.107; polyphony 0.0; 16 unread tokens left out; annealer on the real text from random keys reached -1.953"},
     "key_file": "key/code_B_table.tsv",
     "texts": [
       {
@@ -269,8 +274,8 @@
         "state": "decoded, not read",
         "language": "fr",
         "summary": "Montcalm writes to Bougainville, who is leaving for France to plead for Canada. In cipher: Bigot will have been suspicious of him; Montcalm will be in Quebec on 1 January and will console his 'commere' (Mme Pean) for Bougainville's going, though Mme de Beaubassin keeps first place. Then the mission: the Carolina project is good and cheap, and the court should order Vaudreuil to prepare in advance a retreat to Louisiana in extremis. Many of these words rest on inferred values (marked).",
-        "read_share": 0.686,
-        "note": "Read share of the cipher words, holes counted the repository's way: 0.686 strict (words resting on an inferred value, emended or supplied counted as unread); 0.914 if the 14 inferred values are accepted (results/read_share.json). Diplomatic text: reading_fr_diplomatic.txt. The translation was made by an AI agent; no person has checked it."
+        "read_share": 0.696,
+        "note": "Read share of the cipher words, holes counted the repository's way: 0.696 strict (words resting on an inferred value, emended or supplied counted as unread); 0.928 if the 14 inferred values are accepted (results/read_share.json). Diplomatic text: reading_fr_diplomatic.txt. The translation was made by an AI agent; no person has checked it."
       }
     ]
   }

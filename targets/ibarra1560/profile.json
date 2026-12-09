@@ -1,0 +1,258 @@
+{
+ "schema_version": 1,
+ "target": "ibarra1560",
+ "title": "Francisco de Ibarra to Cardinal Carlo Borromeo, Milan, 5 April 1560 (Ambrosiana F 100 inf., n. 49, ff. 100r-105v; catalogue 1333)",
+ "documents": [
+  {
+   "id": "F100inf-n49-ff103r-104r",
+   "read": "read",
+   "shelfmark": "Milan, Veneranda Biblioteca Ambrosiana, F 100 inf., n. 49, ff. 103r-104v (enclosed in the same packet with Francisco de Ibarra's signed cover letter on f. 100r, contemporary chancery decipherment on ff. 101r-102v, and outer address/docket leaf on f. 105v; clavisng files 57088-57099)",
+   "date": "5 Apr 1560",
+   "year": 1560,
+   "country": "Spain",
+   "route": "Milan -> Rome",
+   "places": {
+    "from": "Milan",
+    "to": "Rome"
+   },
+   "language": "Italian",
+   "pages": 3,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Complete contemporary chancery decipherment bound immediately before the cipher in the same six-folio packet, Veneranda Biblioteca Ambrosiana, F 100 inf., n. 49, ff. 101r-102v (clavisng files 57092-57095), preceded by Francisco de Ibarra's signed cover letter on f. 100r (file 57088) and docketed on outer leaf f. 105v (file 57090); unlinked in the OPAC item notice for ff. 103r-104v.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 3346,
+    "distinct": 57,
+    "unit": "code groups",
+    "measured": true,
+    "file": "ff103r_104r_cipher_tokens.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Veneranda Biblioteca Ambrosiana public clavisng scans 57096 (f. 103r), 57097 (f. 103v), and 57099 (f. 104r), collated with packet scans 57088-57095 and 57098",
+    "image_quality": "good",
+    "notes": "72 cipher lines across 3 written pages (34 + 31 + 7 lines; f. 104v blank), segmented into 3,346 tokens over 57 distinct symbols in ff103r_104r_cipher_tokens.txt (100% lossless concatenation to ff103r_104r_transcription.txt). Transcribed first in pass1_blind_transcription.txt (SHA-256 f5e62e935517727202d4126066bde696a9425918bfbc398e9a61778aadfc870a; 5,693 digits / 5,707 raw chars, 337 raw '3' chars) and audited on 3x scan strips (105 linewise character Levenshtein edits across 47/72 lines = 98.17% Pass-1 character identity; 359 Pass-2 '3' separators), preserving four scan-supported 1560 encoder slips (desidraria, inteuenga, sigor, siuero) and noting stained 18/28/8 at 104r.06."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "Variable-length straddling numerical homophonic cipher and nomenclator of Spanish military administrator Francisco de Ibarra (1560): single-digit separator 3 (row 3x and ending x3 left vacant), single-digit vowel shorthands 2/4/6/8 alongside two-digit vowels in rows 0x-2x, a twin-row 3x4 consonant grid on even endings (42-98) plus 08=z, and odd-ending two-digit syllable, function-word, and nomenclator codes (including supralinear-dotted :05: for Count Federico Borromeo).",
+  "symbol_kind": "digits and symbols",
+  "digit_groups": {
+   "width": "1-2",
+   "separation": "contiguous"
+  },
+  "distinct_symbols": 57,
+  "diacritics": {
+   "used": true,
+   "note": "Two supralinear dots over 05 (:05:, 7 occurrences) mark the personal nomenclator code for Count Federico Borromeo."
+  },
+  "homophones": {
+   "used": true,
+   "max_per_vowel": 3,
+   "max_per_consonant": 2
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 16,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names",
+    "titles"
+   ],
+   "unread_groups": 0
+  },
+  "nulls": {
+   "present": false,
+   "count": 0
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "separator symbol",
+  "doubled_letters": "usually written once",
+  "sibling_key": "None known in repository or DECODE; unattested odd-ending nomenclator slots on Ibarra's physical key sheet do not occur in ff. 103r-104r.",
+  "notes": "Even-ending consonant columns x2 (b, c, d = 42/52, 62/72, 82/92), x6 (l, m, n = 46/56, 66/76, 86/96), and x8 (p, r, s = 48/58, 68/78, 88/98) progress alphabetically down twin row pairs (4x/5x, 6x/7x, 8x/9x), while column x4 holds f (44/54), g (64/74), and t (84/94), with z = 08. Silent h is omitted; q is written solely through 47=qua, 59=quest-, and 69=quell-. Geminates are usually written once (tute, fato, deto), with doubled ff (44+54) and ss (88+98) in affetionatissimo (103v.03)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Complete contemporary chancery decipherment bound immediately before the cipher in Veneranda Biblioteca Ambrosiana, F 100 inf., n. 49, ff. 101r-102v (clavisng files 57092-57095), with Francisco de Ibarra's signed cover letter on f. 100r (file 57088) and docket on f. 105v (file 57090).",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "known plaintext"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "@tttzqw selected open public-archive targets from catalogue.json and sponsored the Gemini 4 Carbon cryptanalytic and archival workflow and OpenAI Codex pre-submission adversarial audit.",
+  "tools": [
+   "Ambrosiana clavisng scan sequence inspection (files 57088-57099)",
+   "solve_ibarra1560.c (exploratory conditional 5-gram simulated annealing with L1 unigram penalty)",
+   "Bayesian minimum-words Viterbi token alignment",
+   "verify_ibarra1560.py (stdlib verification and 1,000-shuffle permutation test)",
+   "docs/_check_profile.py --measure"
+  ],
+  "models": [
+   "Gemini 4 Carbon (Google DeepMind; compute and PR via @tttzqw)",
+   "OpenAI Codex (gpt-6.2-astra, independent adversarial audit)"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-05",
+  "last_date": "2026-12-05"
+ },
+ "solution": [
+  {
+   "date": "2026-12-05",
+   "kind": "transcription",
+   "what": "Fetched public Ambrosiana clavisng scans 57096 (f. 103r), 57097 (f. 103v), and 57099 (f. 104r) for catalogue 1333 and recorded an initial Pass-1 transcription of all 72 cipher lines (pass1_blind_transcription.txt, 5,693 digits / 5,707 raw characters, 337 raw '3' chars, SHA-256 f5e62e935517727202d4126066bde696a9425918bfbc398e9a61778aadfc870a).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "frequency analysis"
+   ],
+   "what": "Identified single digit 3 (337 raw occurrences in Pass 1; 359 separator tokens in audited Pass 2) as an uncolliding word/phrase divider (row 3x and ending x3 absent), 2/4/6/8 as straddling single-digit vowels alongside two-digit even-ending letter homophones, odd-ending two-digit groups as syllabic/lexical/nomenclator codes, and :05: (7 occurrences) as a marked personal nomenclator.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring",
+    "manual reconstruction"
+   ],
+   "what": "In the contributor's pre-collation workflow, ran exploratory conditional 5-gram simulated annealing (solve_ibarra1560.c) on a pre-segmented Pass-1 candidate stream over a 21-letter repository Renaissance Italian corpus (141,604 letters) to expose the high-frequency vowel homophones and twin-row 3x4 consonant grid, then completed low-frequency twin-row counterparts (52=b, 54=f), 08=z, and core function words (01=et, 75=per, 85=che/chi, 95=non) from grid symmetry and context (45 symbols whose retrospective coverage on the audited Pass-2 stream is 3,262/3,346 = 97.49%).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "access",
+   "what": "Surveyed adjacent Ambrosiana clavisng files 57088-57095 and reconstructed the complete six-folio packet F 100 inf., n. 49 (ff. 100r-105v): Francisco de Ibarra's signed cover letter of 5 April 1560 from Milan on f. 100r (57088, with autograph Spanish postscript), the outer address and reception docket to Cardinal Carlo Borromeo on f. 105v (57090), and the complete contemporary chancery decipherment of ff. 103r-104r on ff. 101r-102v (57092-57095).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching",
+    "beam/DP decoding",
+    "manual reconstruction"
+   ],
+   "what": "Collated ff. 103r-104r token by token against ff. 101r-102v and 3x scan strips, establishing the five institutional/personal nomenclators (:05:=Conte Federico Borromeo, 11=Sua Santita, 15=Duca di Sessa, 41=Re Catolico, 45=Vostra Signoria Illustrissima) and seven remaining syllabic/lexical codes (47=qua, 19=auendo, 27=come, 59=quest-, 69=quell-, 77=essere, 87=essendo; 57/57 adopted symbols, 0 open tokens), resolving 105 linewise character edits in Pass 2 while preserving four scan-supported 1560 encoder slips (desidraria, inteuenga, sigor, siuero).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "verify_ibarra1560.py: verified Pass-1 SHA-256 (337 raw '3' chars), exact 72-line tag sequence and lossless token-to-transcription identity (3,346 tokens, 359 '3' separators), 57/57 adopted key counts, deterministic reproduction of all 72 tagged body lines of ff103r_104r_decryption.md, exact 4,071-letter mechanical alignment of ff103r_104r_reading.md upon reversing the 4 marked encoder slips and 15 marked stem inflections (856/875 = 0.9783 regex; repository scorers: v10_relabel 858/877 = 0.978, v2_score.py it hole rate 0.021 and 69/72 = 0.958 clean sentences), and windowed 4-gram overlap of the 45-symbol alphabetic+function core against ff101r_102v_contemporary_decipherment.md (2,152/3,163 = 68.0% vs 1,000 shuffled keys mean 102.7, SD 48.77, max 312; z = +42.02, p = 0.000999).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "verification",
+   "what": "Maintainer review (round 11): re-read the reading and translation, re-ran verify_ibarra1560.py (passes) and the reading check (no problems); replaced the contributor's preliminary reading_review with an independent one. The method stays 'key recovered based on adjacent plaintext': the Stage-1 annealing was not frozen before the contemporary decipherment was seen, and the five nomenclators and seven syllabic signs came from collation with ff. 101r-102v.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "A complete contemporary chancery decipherment stands on the preceding folios of the same packet (Ambrosiana F 100 inf., n. 49, ff. 101r-102v, clavisng 57092-57095), preceded by Francisco de Ibarra's signed cover letter of 5 April 1560 on f. 100r (57088); using that adjacent decipherment alongside ciphertext analysis, all 57 occurring cipher and nomenclator symbols were reconstructed (key_ibarra1560.tsv) and applied across all 3,346 tokens of ff. 103r-104r (preserving cipher wordings such as discorse where the decipherment paraphrases disposte).",
+  "contribution": [
+   "transcription",
+   "decipherment with ambiguous key",
+   "key recovered",
+   "sender or date identified",
+   "catalogue correction"
+  ],
+  "fraction_read": 0.978,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "ff103r_104r_reading.md measured with research/reading_audit/v10_relabel.py (measure_detail): 858 sure words and 19 holes across 877 cipher words = 0.978 (4 preserved 1560 encoder slips desid[e]raria, inte[r]uenga, Sig[n]or, si[nc]ero plus 15 non-lemma stem inflections quest[a/e/i], quell[i], ch[i]; sentence-level v2_score.py it diagnostic: hole rate 0.021 over 867 scored words, explicit-holes clean sentences 69/72 = 0.958). At token level, 3,346/3,346 adopted Pass-2 tokens (100.0%) across all 57 occurring symbols have verified values in key_ibarra1560.tsv.",
+  "codes_open": {
+   "open": 0,
+   "total": 16,
+   "tokens_open": 0
+  },
+  "verification": [
+   "contemporary decipherment",
+   "key confirms",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "key_file": "key_ibarra1560.tsv",
+  "texts": [
+   {
+    "doc": "F100inf-n49-ff103r-104r",
+    "label": "Francisco de Ibarra to Cardinal Carlo Borromeo, Milan, 5 April 1560 (Ambrosiana F 100 inf., n. 49, ff. 103r-104r, with contemporary decipherment ff. 101r-102v)",
+    "transcription": [
+     "ff103r_104r_cipher_tokens.txt",
+     "ff103r_104r_transcription.txt"
+    ],
+    "contemporary": "ff101r_102v_contemporary_decipherment.md",
+    "decryption": "ff103r_104r_decryption.md",
+    "reading": "ff103r_104r_reading.md",
+    "translation": "ff103r_104r_translation.md",
+    "language": "it",
+    "state": "read",
+    "read_share": 0.978,
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 11)",
+     "date": "2026-12-05",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Read the Italian reading and the English translation as sentences against the mechanical decryption: coherent secretarial Italian of 1560 throughout (Vignola, Andrea Vela, Sessa, Novara/Vigevano/Arona), consistent with the contemporary decipherment on ff. 101r-102v. The 19 bracketed departures are the 4 encoder slips and 15 stem inflections of 59/69/85; the sure-word count (858/877 = 0.978) counts only unbracketed words. Doubtful: the English glosses 'la' in 'quello che la auera uisto' as 'Your Lordship [or he]'; the stained 104r.06 token (18/28/8) decodes to o whichever is read."
+    },
+    "summary": "Writing from Milan on 5 April 1560 (reporting in his postscript that the Duke of Sessa planned to depart within two days for Genoa, where Ibarra intended to attend him), Philip II's military administrator Francisco de Ibarra warns Cardinal Carlo Borromeo that although Andrea Vela asked Sessa on Pope Pius IV's behalf to back granting the State of Novara to Count Federico Borromeo, Sessa privately opposes ceding Novara and has instead proposed Vigevano to Philip II on condition that Federico surrender Arona in exchange; Ibarra reports his own discreet efforts at Court and urges strict secrecy and reliance on loyal servants."
+   }
+  ],
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Contemporary chancery decipherment bound in Ambrosiana F 100 inf., n. 49, ff. 101r-102v (clavisng 57092-57095), with Francisco de Ibarra's signed cover letter on f. 100r (57088) and docket on f. 105v (57090).",
+    "published": false
+   },
+   {
+    "who": "gemini4carbon",
+    "role": "solution",
+    "note": "reconstructed the 57-symbol straddling homophonic and nomenclator key (key_ibarra1560.tsv; 45 alphabetic/separator/function symbols covering 97.49% of Pass-2 tokens retrospectively, completed across all 57 occurring symbols via collation with ff. 101r-102v) and applied it across all 3,346 tokens of ff. 103r-104r",
+    "date": "2026-12-05"
+   },
+   {
+    "who": "gemini4carbon",
+    "role": "identification",
+    "note": "reconstructed the six-folio packet Ambrosiana F 100 inf., n. 49 (ff. 100r-105v, clavisng 57088-57099), identifying the anonymous 1560 cipher (catalogue 1333) as Francisco de Ibarra's enclosure of 5 April 1560 from Milan to Cardinal Carlo Borromeo and locating its unlinked contemporary decipherment on ff. 101r-102v",
+    "date": "2026-12-05"
+   },
+   {
+    "who": "gemini4carbon",
+    "role": "transcription",
+    "note": "transcribed ff. 103r-104r (3,346 tokens across 72 lines), f. 100r & f. 105v (cover letter, Spanish autograph postscript, docket), and ff. 101r-102v (contemporary decipherment), and collated the cipher against the contemporary cancellations",
+    "date": "2026-12-05"
+   }
+  ],
+  "notes": "Catalogue 1333. Resolved by reconstructing the full archival packet Ambrosiana F 100 inf., n. 49, ff. 100r-105v (clavisng 57088-57099): sender Francisco de Ibarra, date Milan, 5 April 1560, contemporary chancery decipherment on ff. 101r-102v, and 57-symbol straddling key verified across all 3,346 adopted Pass-2 cipher tokens."
+ }
+}

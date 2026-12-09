@@ -2,8 +2,8 @@
 
 Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked). Contributed by WAINUT (27 Oct 2026). Located, not deciphered; open work is listed under
 Remaining gaps and Escalation. The ciphertext and a key strip survive as
-photostats in the Bureau of Investigation file. No transcription and no decryption were made. The site page and the
-ledger rows are left to the maintainer.
+photostats in the Bureau of Investigation file. Jacob Houtrouw made blind transcriptions and sealed solver runs in November 2026 (houtrouw2026/); no decryption was
+obtained. Written up 7 Dec 2026.
 
 Catalogue 698. Contributed by WAINUT (https://github.com/WAINUTAI). The work was done with AI language-model agents.
 The frames were downloaded twice, the second time independently, and the message and key strip were looked at on the
@@ -116,6 +116,15 @@ or in MID files 9140-103 and 4131-44, which are not digitised. A web search (Olg
   at this image quality.
 - No glyph-by-glyph transcription was made: the frames are small and the signs are close together. A transcription
   from these frames would need a second, independent reading to be usable.
+- **A sealed attempt that missed (Jacob Houtrouw, GitHub TheLightningCount, with Claude; 14 to 18 Nov 2026).** His
+  report is in [`houtrouw2026/`](houtrouw2026/README.md), sent at our request (issue #542, pull request #874). Tested:
+  a blind transcription from frames 39 and 58 (120 signs, 17 classes), solved as a one-to-one substitution by simulated
+  annealing in Spanish, German and English, under a plan time-stamped before the runs, with the key strip on frame 42
+  as the check. Result: Spanish passed its score bar (p = 0.0010), but the strip gave only two sure signs and the key
+  agrees with neither (five were needed); German (p = 0.0460) and English (p = 0.0030) did not pass; the fallback with
+  the strip could not pass (p = 0.5); the Bureau's word was not found. No reading is offered, and the class and
+  catalogue 698 are unchanged. We checked the file hashes, the DigiCert and Sectigo receipts and the filed figures; the
+  runs were not rerun here and the frames were not compared with his transcription.
 
 ## 6. Corrections to catalogue 698
 
@@ -141,8 +150,10 @@ or in MID files 9140-103 and 4131-44, which are not digitised. A web search (Olg
 - The left half of the key strip - blocker: needs-physical-access. Too faint on the film; the photostats in RG 65 or
   a new scan would settle it.
 - The 1917 Bureau reading in MID 9140-103 / 4131-44 - blocker: needs-physical-access (RG 165, not digitised).
-- The 1917 Bureau reading on badly OCR'd pages of OG 2889 / OG 3410 - not attempted yet. No outside blocker: the
-  frames around 39-61 of roll 302 can be looked through page by page (see retry below).
+- The 1917 Bureau reading on badly OCR'd pages of OG 2889 / OG 3410 - not attempted yet beyond frames 30 to 70 of
+  roll 302, which Jacob Houtrouw read by eye on 18 Nov 2026 with no typed plaintext found
+  (`houtrouw2026/notes/NOTE_roll302_typed_text_search_v1M_2026-11-18_0121Z.md`). No outside blocker: the rest of the
+  case (roll 302 to about frame 250, the end of roll 301) and OG 3410 (roll 308) can be looked through page by page.
 - Authenticity - open. Kolbeck's confession says he wrote it himself; the agent in charge still thought it genuine.
 
 ## Escalation
@@ -154,8 +165,11 @@ or in MID files 9140-103 and 4131-44, which are not digitised. A web search (Olg
 - [ ] print: one web search only; Tuchman and Boghardt (2012, German agents on the Mexican border) not yet checked
 - [ ] key-rebuild: with about 200 signs and simple substitution likely, a transcription plus the legible key pairs
   and the crib "avasteceran" could break it; first a better image or a careful double transcription is needed
-- [ ] retry: look through the OG 2889 frames around 39-61 page by page for a typed plaintext the OCR missed
+- [ ] retry: look through the rest of OG 2889 and OG 3410 page by page for a typed plaintext the OCR missed (frames
+  30-70 of roll 302 read by Houtrouw, 18 Nov 2026: none)
 
 ## Files
 
 - `NOTES.md`, `profile.json`. No images are included; every frame is linked above.
+- `houtrouw2026/`: Jacob Houtrouw's report of a failed attempt (section 5), with its plan, results, blind
+  transcriptions and time-stamp receipts.

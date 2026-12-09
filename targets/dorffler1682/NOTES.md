@@ -1,0 +1,128 @@
+# dorffler1682: Simon Dörffler to King Charles XI of Sweden, Kraków, 6 December 1682 (catalogue 1772)
+
+**Status:** Read with the known original Riksarkivet key (`key_original.json`, transcribed by Mike German / Steps Ventures, CC BY 4.0) and independently blind-verified by an independent AI session (the contributor's tooling) on fresh high-resolution Riksarkivet IIIF crops (`VERIFY.md`). Image 303 right (the page before, same despatch) added from PR #1561 in round 28, files in `p303/`.
+
+This target pairs with `targets/dorffler1689/` (catalogue `#1773`) and responds to the maintainer's 2 Dec 2026 note in `research/dudout_dorffler1773/original_key/README.md` (*"Catalogue 1772 (19/100, 1680-1683) and 1773 (19/102, 1686-1689) record this key in vetting.key_held. With the key held, 19/100-103 become candidates for a reading with the known key; no target has been opened"*).
+
+## Document & Provenance
+
+- **Sender:** Simon Dörffler (Swedish Resident in Poland)
+- **Recipient:** King Charles XI of Sweden
+- **Date & Place:** Kraków (*Crakaw*), 6 December 1682 (dated on `R0003594_00305` left)
+- **Archive:** Riksarkivet (Stockholm), *Diplomatica Polonica*, `SE/RA/2115/I/19/100` (`R0003594`), image `00304` (right) [closing & date on image `00305` left]
+  - Image 304: <https://sok.riksarkivet.se/bildvisning/R0003594_00304>
+  - Image 305: <https://sok.riksarkivet.se/bildvisning/R0003594_00305>
+  - IIIF manifest: <https://lbiiif.riksarkivet.se/arkis!R0003594/manifest>
+  - Licence: Riksarkivet Public Domain Mark (no images committed; linked only).
+- **Contemporary witness:** Carries a contemporary Stockholm chancery interlinear decipherment in pale ink above the cipher lines. Direct mechanical decoding with `key.tsv` reproduces all 23 lines (268 tokens) independently and corrects earlier automated transcription errors (such as `261` *Brandenburg*, previously misread as `201` *ohn*, and `165` *er* in *erreget*, previously misread as `105` *lu*).
+
+## Key Attribution
+
+- **Original key:** *Clavis Positiva et Resolutiva mit Resident Dörfler*, Riksarkivet, Stockholm, Chifferklaver vol. 3, folder III:20 (`1680- S. Dörfler (a=14)`), ordered copy RA-FF 2026/100525 (24 Nov 2026).
+- **Transcription credit:** Mike German (Steps Ventures), <https://github.com/steps-re/dorffler-cipher> (`data/key_original.json`, commit `5916c9a`, CC BY 4.0), copied from `research/dudout_dorffler1773/original_key/key_original.json` (sha256 `c75edf5c2b34e9442dfdc3bd050c8b578627dc32816f8923372ee134999b7db2`) into `key.tsv`.
+
+## Prior-Print Check
+
+Web searches for Simon Dörffler's 6 December 1682 Kraków despatch returned no published edition or transcript. *Svenskt Biografiskt Lexikon* notes only that Dörffler relocated to Kraków in 1682 and began using a cipher key in October 1682.
+
+## Historical Significance
+
+Written from Kraków in December 1682—just two months after Dörffler began encrypting his despatches and nine months before King John III Sobieski led the relief of Vienna (September 1683)—this despatch captures **Great Power diplomatic disinformation on the eve of the Great Turkish War**. Rumors had been circulating in Poland of an imminent Swedish–Polish alliance and Swedish war preparations against Muscovy (`304L`). Dörffler diagnoses the rumors as a deliberate *Eclat* engineered jointly by **Austria** (to alarm **France** and **Brandenburg**) and **Poland** (to pressure **Muscovy** ahead of the *Tractatus Pacis perpetuae* negotiations, which culminated in the 1686 Eternal Peace). He observes that if Warsaw genuinely (*tout de bon*) sought a Swedish alliance, they would have dropped him a discreet hint instead of staging public leaks—especially while *"almost incessantly one courier (`Goniec`) after another arrives from Moscow to spy out what Poland has in mind."*
+
+## Contributor
+
+Transcribed, decoded, and prepared by **minimumnz** (<https://github.com/minimumnz>), with independent blind verification by an independent AI session (the contributor's tooling). Original key transcription by **Mike German (Steps Ventures)** (CC BY 4.0).
+
+## Checked here (maintainer review, round 20, 7 Dec 2026)
+
+- `key.tsv` equals `research/dudout_dorffler1773/original_key/key_original.json` on all 334 values (nulls 1-13, 155, 349 up are in `decode.py`).
+- `decode.py` re-run on a copy reproduces `decryption_1682-12-06.txt` byte for byte; the transcription holds 268 code groups, 100 distinct (the `{}` bridges left out).
+- Image `R0003594_00304` viewed at 1600 px (Riksarkivet IIIF): 23 numeric lines on the right page and the Stockholm clerk's interlinear decipherment above them; the gloss agrees with the reading where legible (nunmehr auf den schluss damit stünde, Politique, Brandenburg, raison, tout de bon, per indirectum, Gesantschafft, rebus sic stantibus, Goniec). Digits were not recounted line by line, and image 305 (date line and clear closing) was not viewed; the closing paragraph of the translation is the contributor's.
+- Class "read" (this passage, image 304 right; the left page of the opening is not read): 94 cipher words (127 words less 33 clear, counted by whitespace, E. K. Mt. as three words; 13 clear bridges), none a hole; the one emended group (line 1, 15 on the image against the 16 the sense wants, `sc[h]lus`) is a one-digit slip against the surviving period key (README Conventions, 14 Nov 2026) and counts as read under that rule although the image shows 15 (the key value 16 is supplied by the rule, not confirmed on the image).
+- The model name and version of the contributor's verifying tool, and a local file path, were removed from `NOTES.md` and `VERIFY.md`; `profile.json` credits the tool generically.
+
+## Image 303 right, the page before (PR #1561, Andrew Aymeloglu, 9 Dec 2026)
+
+The right-hand page of image 303 is the earlier part of the same despatch of 6 Dec 1682 (its last group, 94 ho, is
+completed by the first group of image 304 left; same subject, same key). Andrew Aymeloglu (GitHub: @aaymeloglu) filed it as
+a new folder `dorffler1682p303`; the round-28 review merged it here as document `1682-12-06-p303`, files in `p303/`
+(his notes as `p303/README.md`, method in `p303/VERIFY.md`, the blind passes, edits and person's check in `p303/work/`).
+
+- **What it says:** Dörffler finds it thought-provoking that the Imperial resident Zierowsky keeps the negotiation of an
+  alliance with Poland so secret, while Count Oxenstierna, Swedish plenipotentiary at the Imperial court, reports that
+  when the Brandenburg envoy "Monsieur Krakau" was in Vienna the Imperial ministers gave out freely and openly that a
+  triple alliance of the Emperor, Sweden and Poland was concluded, which alarmed the French minister "Sebbeuille". The
+  identifications (Zierowsky, Gabriel Oxenstierna, Lorenz Georg von Krockow, the marquis de Sébeville) are the
+  contributor's and were not checked against a reference work.
+- **Method:** two blind AI passes of the 27 lines (332 of 352 groups alike), a third on the disputed lines, majority rule
+  fixed and the text frozen and hashed before decoding; a fourth blind pass on a wider crop for the line starts; the key
+  (`p303/key.tsv`, byte for byte this folder's `key.tsv`) applied unchanged. A person (the contributor) read 15 doubted
+  places from crops with no candidate reading (`p303/work/human.tsv`).
+- **Count:** 122 cipher words, 110 as the key gives them, 6 read with a one-digit slip, 6 holes (sews, nuret, fl,
+  gehestall, b, gitt). The six slips (34→32 *Orth*, 149→119 *Plenipotentiarius*, 63→64 *frey*, 62→82 *offentlich*,
+  34→32 *Minister*, 129→139 *worden*) meet the 14 Nov 2026 rule (original period key, one digit, the word's other groups
+  from the key; the digit seen as written by every reader, or not told on the image), so they count as read:
+  **116/122 = 0.951**, the page is read. Both pages together: 210/216 = 0.972.
+
+### Checked here (round 28, 9 Dec 2026)
+
+- `python3 p303/work/verify.py` passes (hash of the frozen text, every edit against it, the word list equal to the key
+  output, the counts); `p303/decode.py` reproduces `p303/decryption_1682-12-06.txt`.
+- Image `R0003594_00303` viewed at full size (Riksarkivet IIIF, 3616 x 2676). The Stockholm clerk's interlinear
+  decipherment is complete above the lines: *an seinen ohrt gestellet seyn lasse*, *nichts suche noch verlange als daß
+  Ew. Königl.*, *secrete*, *Plenipotentiarius am Kayserlichen*, *eine triple alliance zwischen dem Kayser Ew. Königl.
+  Mtt. und Pohlen geschlossen und so weit als klar und richtig wäre*. It confirms the reader alternatives listed as
+  probable below (noch, verlange, secrete, eine, triple, and [An]), so they are not counted as holes, and it gives the
+  intended words at three holes (seyn for *sews*, und for *b*, weit for *gitt*), which stay holes because the cipher
+  as written does not give them. Digits were not recounted line by line.
+- No printed edition of the despatch was searched for by the contributor; `dorffler1682`'s web search (no edition) stands.
+
+## Transcription doubts
+
+- 15 (line 1, 4th group of `150.27.33.16.22.105...`) - read: 16 (c) in *Schluß*; checked: image (the 1600 px view and the blind second pass both lean to 15, giving `sbhlus`), decode (16 gives *schlus*, the gloss reads *schluss*); probable, a one-digit slip by the encipherer against the period key
+- 165 or 105 (line 10, `33.165.122.87...`) - read: 165 (er) in *erreget*; checked: image (blind second pass: a horizontal stroke crosses the middle digit), decode (105 lu gives *slureget*); probable
+- 34 or 54 (line 19, `87.126.28.34.33...`) - read: 34 (t) in *Gesantschaft*; checked: image (blind second pass prefers 34), decode, interlinear gloss (*Gesantschafft*); sure
+- 105 or 103 (lines 12-13, *schlussen*) - read: 105 (lu) as written; checked: image (blind second pass: period spelling, or 103 li), decode; sure as a spelling, the word is *schlüssen* either way
+- 261 (line 5) - read: 261 (brandenburg), not 201 (ohn); checked: image (upper stroke, the interlinear gloss reads Brandenburg), decode, blind second pass; sure
+- [p303] 34 (R01, 8th group) - read: 32 (r) in *Orth*; checked: image, decode, transcription; image (three blind passes and a person read 34), decode (34 gives *ortth*); a one-digit slip against the key, the transcription keeps 34
+- [p303] 149 (R12, 5th group) - read: 119 (po) in *Plenipotentiarius*; checked: image, decode, transcription; image (all passes 149; a person read 49), decode (149 gives *pleni-auch-tentiarius*), interlinear gloss (*Plenipotenti...*); one-digit slip, transcription keeps 149
+- [p303] 63 (R17, 11th group) - read: 64 (y) in *frey*; checked: image, decode, transcription; image (all passes and a person read 63), decode (63 gives *frex*), interlinear gloss (*frey*); one-digit slip, transcription keeps 63
+- [p303] 62 (R18, 1st group) - read: 82 (fe) in *offentlich*; checked: image, decode, transcription; image (all passes 62; a person could not read it), decode (62 gives *of-w-ntlich*), interlinear gloss (*offentlich*); one-digit slip, transcription keeps 62
+- [p303] 34 (R22, 8th group) - read: 32 (r) in *Minister*; checked: image, decode, transcription; image (all passes and a person read 34), decode (34 gives *ministet*), interlinear gloss (*Minister*); one-digit slip, transcription keeps 34
+- [p303] 129 (R24, 1st group) - read: 139 (wo) in *worden*; checked: image, decode, transcription; image (all passes 129; a person read ?9), decode (129 gives *sorden*); one-digit slip, transcription keeps 129
+- [p303] 192 or 197 (R03, 10th group) - read: 197 (noch); checked: image, decode, transcription; image (reader A gave 197 second, reader D first), decode (192 gives *mit*); probable
+- [p303] 191 or 101 (R03, 12th group) - read: 101 (la) in *verlange*; checked: image, decode, transcription; image (readers B and D 101), decode; probable
+- [p303] 107 or 127 (R11, 3rd group) - read: 127 (se) in *secrete*; checked: image, decode, transcription; image (reader A second choice, reader D first), decode (107 gives *mecrete*); probable
+- [p303] 107 or 102 (R12, 3rd group) - read: 102 (le) in *Pleni-*; checked: image, decode, transcription; image (reader A second choice), decode; probable
+- [p303] 94 or 96 (R16, 5th group) - read: 96 (ka) in *Krakau*; checked: image, decode, transcription; image (a person read 96), decode (94 gives *Krahou*); sure
+- [p303] 340 or 346 (R16, 8th group) - read: 346 (wien); checked: image, decode, transcription; image (a person read 346), decode (340 gives *strasburg*), interlinear gloss (*zu wien gewesen*); sure
+- [p303] 132 or 122 (R17, 10th group) - read: 122 (re) in *frey*; checked: image, decode, transcription; image (readers A and C), decode; probable
+- [p303] 31 or 231 (R19, 1st group) - read: 231 (ein) in *eine*; checked: image, decode, transcription; image (reader D on the wider crop: a pale curl before the 3 at the fold; a person saw no digit before the 3), decode (31 gives *qe*); probable, rests on one AI reader
+- [p303] 67 or 60 (R19, 3rd group) - read: 60 (t) in *triple*; checked: image, decode, transcription; image (readers B and D), decode, interlinear gloss (*triple alliance*); probable
+- [p303] 15, 45 or 215 (R20, 1st group) - read: 15 (b), a hole; checked: image, decode, transcription; image (three passes 15; reader D 15, 215 or 45; a person read 45), decode (215 would give *und*, which the gloss has); left as written, not read
+- [p303] 62 or 63, then 59 (R02, 3rd and 4th groups) - read: 62.59 (w s), a hole; checked: image, decode, transcription; image (reader D and a person read 63), decode (neither gives a word; the sense wants *seyn*); not read
+- [p303] 198.18.34 (R03, 3rd to 5th groups) - read: as written (nur e t), a hole; checked: image, decode, transcription; image (a person read 93.18.34), decode; not read
+- [p303] 19 or 29, then 51 (R05, 1st and 2nd groups) - read: 19.51 (f l), a hole; checked: image, decode, transcription; image (a person read ?.51), decode; not read
+- [p303] 87.92.59.131.26 (R11) - read: as written (*gehestall*), a hole; checked: image, decode, transcription; image (a person read the same five groups), decode; the digits are sure, the word is not
+- [p303] 88.34.60 (R20, last groups) - read: as written (*gitt*), a hole; checked: image, decode, transcription; image (a person read the same), decode (the sense wants *gut*, 90); the digits are sure, the word is not
+
+## Remaining gaps
+
+- [p303] six words do not read as written: sews, nuret, fl, gehestall, b (R20), gitt - blocker: illegible for the four with doubtful digits; gehestall and gitt (and b) are as written, the writer's slips; the clerk's line has seyn, und, weit at three of them
+- [p303] a person compared 15 places with image 303, not all 352 groups - blocker: needs-physical-access for a person's full check; the transcription is by AI sessions
+- the left pages of images 303 and 304 (the rest of this despatch) - blocker: none; open under catalogue 1772, the line ends run into the binding
+
+Image 304 right: none that bar the class: every cipher word reads. Not done: a person's comparison of the 268 groups with the images, and the clear closing paragraph (image 304 bottom, 305) is not transcribed here (blocker: needs-physical-access for a person's check; the transcription is by AI sessions only).
+
+## Escalation
+
+- [x] siblings: Diplomatica Polonica 19/100-103 hold more Dörffler despatches (catalogue 1772, 1773); 1773 is read in part in `targets/dorffler1689/`; the rest of the volumes are open, see `research/dudout_dorffler1773/`
+- [x] clear-pages: the despatch has clear bridges and a clear close; the Stockholm interlinear decipherment is on the page and agrees
+- [x] known-keys: the original key (Chifferklaver vol. 3, III:20) is the key applied
+- [x] print: the contributor's web searches found no edition; not repeated here
+- [x] key-rebuild: not needed, the original key reads the cipher
+- [x] retry: the four doubtful digits were retried against the key (see Transcription doubts)
+
+## Credits
+
+Key: Mike German (Steps Ventures), transcription of the original key, CC BY 4.0. Transcription, decipherment, reading and translation: minimumnz, with AI sessions (PR #1439), image 304 right; Andrew Aymeloglu with Claude (PR #1561), image 303 right; contemporary decipherment: the Stockholm chancery.

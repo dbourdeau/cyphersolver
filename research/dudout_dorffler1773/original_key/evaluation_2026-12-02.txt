@@ -1,0 +1,29 @@
+test half        TABLE-C04.json               0.716 | shuffled mean 0.105, best of 200 0.141 | 415 lines, 14482 letters
+test half        + ADDITIONS.tsv              0.739 | shuffled mean 0.114, best of 200 0.148 | 415 lines, 14482 letters
+test half        key_original.json            0.758 | shuffled mean 0.142, best of 200 0.174 | 415 lines, 14482 letters
+fit half         TABLE-C04.json               0.668 | shuffled mean 0.104, best of 200 0.134 | 828 lines, 30965 letters
+fit half         + ADDITIONS.tsv              0.689 | shuffled mean 0.112, best of 200 0.145 | 828 lines, 30965 letters
+fit half         key_original.json            0.703 | shuffled mean 0.139, best of 200 0.174 | 828 lines, 30965 letters
+fresh lines      TABLE-C04.json               0.730 | shuffled mean 0.105, best of 200 0.134 | 813 lines, 28847 letters
+fresh lines      + ADDITIONS.tsv              0.756 | shuffled mean 0.114, best of 200 0.145 | 813 lines, 28847 letters
+fresh lines      key_original.json            0.775 | shuffled mean 0.144, best of 200 0.183 | 813 lines, 28847 letters
+dorffler-19-100  TABLE-C04.json               0.717 | shuffled mean 0.103, best of 200 0.142 | 596 lines, 20730 letters
+dorffler-19-100  + ADDITIONS.tsv              0.751 | shuffled mean 0.111, best of 200 0.141 | 596 lines, 20730 letters
+dorffler-19-100  key_original.json            0.772 | shuffled mean 0.142, best of 200 0.177 | 596 lines, 20730 letters
+dorffler-19-101  TABLE-C04.json               0.753 | shuffled mean 0.107, best of 200 0.148 | 186 lines, 6444 letters
+dorffler-19-101  + ADDITIONS.tsv              0.771 | shuffled mean 0.116, best of 200 0.149 | 186 lines, 6444 letters
+dorffler-19-101  key_original.json            0.791 | shuffled mean 0.142, best of 200 0.181 | 186 lines, 6444 letters
+dorffler-19-102  TABLE-C04.json               0.603 | shuffled mean 0.102, best of 200 0.129 | 384 lines, 15396 letters
+dorffler-19-102  + ADDITIONS.tsv              0.613 | shuffled mean 0.109, best of 200 0.147 | 384 lines, 15396 letters
+dorffler-19-102  key_original.json            0.622 | shuffled mean 0.135, best of 200 0.167 | 384 lines, 15396 letters
+dorffler-19-103  TABLE-C04.json               0.714 | shuffled mean 0.112, best of 200 0.152 | 77 lines, 2877 letters
+dorffler-19-103  + ADDITIONS.tsv              0.716 | shuffled mean 0.118, best of 200 0.164 | 77 lines, 2877 letters
+dorffler-19-103  key_original.json            0.717 | shuffled mean 0.147, best of 200 0.182 | 77 lines, 2877 letters
+
+harder controls (200 draws each): mean, best
+test half    TABLE-C04.json               same-kind shuffle 0.072, 0.097 | wrong line, any 0.115, 0.129 | wrong line, same page-half 0.166, 0.287
+test half    + ADDITIONS.tsv              same-kind shuffle 0.073, 0.099 | wrong line, any 0.116, 0.127 | wrong line, same page-half 0.168, 0.289
+test half    key_original.json            same-kind shuffle 0.075, 0.098 | wrong line, any 0.120, 0.132 | wrong line, same page-half 0.174, 0.286
+fresh lines  TABLE-C04.json               same-kind shuffle 0.072, 0.093 | wrong line, any 0.117, 0.126 | wrong line, same page-half 0.169, 0.220
+fresh lines  + ADDITIONS.tsv              same-kind shuffle 0.075, 0.107 | wrong line, any 0.118, 0.126 | wrong line, same page-half 0.173, 0.230
+fresh lines  key_original.json            same-kind shuffle 0.075, 0.102 | wrong line, any 0.122, 0.130 | wrong line, same page-half 0.178, 0.243

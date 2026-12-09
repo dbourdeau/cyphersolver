@@ -180,12 +180,17 @@
    "kind": "verification",
    "what": "Reading audit, per-document pass (George Lasry's sentence test): decoded_ours_f102v.txt read; no continuous sense in any of its seven lines. The f. 102v entry relabelled decoded, not read; class and fraction_read unchanged (504/623 already counted f. 102v as unread).",
    "result": "failed",
-   "technique": ["language-model scoring", "statistical test"]
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ]
   },
   {
    "date": "2026-10-23",
    "kind": "transcription",
-   "technique": ["manual reconstruction"],
+   "technique": [
+    "manual reconstruction"
+   ],
    "what": "Re-read (REREAD_BRIEF, b24): f. 102v fetched at full size (Gallica view 165, 4211 x 6046, openapi.bnf.fr IIIF) and the seven cipher lines compared with the contributor's sign transcription on zoomed strips; decoded with R5258. Words carried ('a suo genero', 'vostra ecelentia', 'potesseno', 'conformita', 'ancora', 'si aspetta', 'con le risposte di'), no sentence; every line's last signs run into the gutter; R.29, 8?, the open rectangle and o.19 have no key value. Partial reading f102v_partial_reading.md (0.00 clean); stays decoded, not read.",
    "result": "failed"
   },
@@ -194,9 +199,22 @@
    "kind": "verification",
    "what": "Consistency pass (cl): 'read in part' not justified because the ~28 doubtful signs of f. 102r await a human reading of view 164 (not-attempted kept); NOTES already Status: in progress; outcome.gaps mirrors the list.",
    "result": "partial",
-   "technique": ["statistical test"]
+   "technique": [
+    "statistical test"
+   ]
   },
-  {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 1 of 1 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"}
+  {
+   "date": "2026-10-24",
+   "kind": "verification",
+   "what": "Read bar applied per document (v10): 1 of 1 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "verification",
+   "what": "Brice Dudout's blind shape plate 154 (issue #1122, 30 Nov 2026; plate and hashes not in the repository, not checked here): f. 102r l. 17 group 7 superscript is 57 (G.57 = pe, 'per la' stands); f. 102v l. 1 group 1 superscript is 19 (o.19), value still not on the key sheet. Recorded in NOTES; nothing changes. Recorded by Claude (AI agent) for Daniel Bourdeau, maintainer review (round 12).",
+   "result": "worked"
+  }
  ],
  "outcome": {
   "texts": [
@@ -301,6 +319,13 @@
     "date": "2026-10-14",
     "source": "https://github.com/dbourdeau/cyphersolver/tree/main/targets/gilino1527/lasry",
     "published": true
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "note": "blind shape check, plate bilia1527-3011 (issue #1122): superscripts 57 and 19 of f. 102r-v confirmed as figures",
+    "date": "2026-11-30",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1122"
    }
   ],
   "notes": "Contributed result, checked here: the project's own R5258 key agrees with the contributor's values on 440 of 459 signs of f. 102r, and the sheet image supports the contributor on the rest (crossed x = s, θ = o). Coherent share of f. 102r estimated at about 94% (doubtful readings marked by the contributor), not measured. No. 42 of fr. 3013 (to the ambassador Taverna) is another cipher, outside this target. 22 Oct 2026, reading audit: f. 102v decoded, not read (fraction_read already excluded it)."

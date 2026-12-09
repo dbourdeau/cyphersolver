@@ -1,7 +1,6 @@
 """Write validation.tsv for docs/_validate.py: each cipher group of the 1758 letter with its attested code B value.
 
-Groups whose value is inferred (key/code_B_table.tsv, status "inferred") and the one group the two readings of the
-figures do not agree on (34|35) are written as '?' (unread), so the test sees only values the printed letters show.
+Groups whose value is inferred (key/code_B_table.tsv, status "inferred") and any unresolved figure alternatives are written as '?' (unread), so the test sees only values the printed letters show.
 Values are written as the groups give them (vos, lin, der, ra), not as emended in the reading.
 Standard library only:  python make_validation.py
 """
@@ -18,7 +17,7 @@ def letters(s):
 with open(HERE / 'key' / 'code_B_table.tsv', encoding='utf-8') as f:
     tab = {r['group']: r for r in csv.DictReader([l for l in f if not l.startswith('#')], delimiter='\t')}
 out = ['# model: fr-1750-nospace', '# source: transcriptions/figures_reconciled.txt with key/code_B_table.tsv (make_validation.py)',
-       '# note: inferred values and the unsettled group 34|35 are left unread (?)']
+       '# note: the 16 occurrences of inferred values are left unread (?)']
 for line in open(HERE / 'transcriptions' / 'figures_reconciled.txt', encoding='utf-8'):
     m = re.match(r'(P\dL\d):\s*(.*)', line.strip())
     if not m:

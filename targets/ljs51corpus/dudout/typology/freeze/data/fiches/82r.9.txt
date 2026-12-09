@@ -1,0 +1,22 @@
+# UNITÉ 82r.9
+
+## Record chains_all.json : 82r.9
+- style: "angular signs: '=' and H-bars, U, Pi, triangles (single and double), arrows/tridents, a cup on a bar, '<' hooks, 4 with a cross-stroke, ٢; dividers a stroke with three dots above"
+- red_gloss: false
+- technique_note: "82r l.5-8: ولما اردت ارسال المواقيع [?] الشريفة الى الشام وكان لي وصول من بيت المال بدمشق المحروسة مجري على [?] عن جملة ولم يحصل منه شيء فقصدت مثالا شريفا الى نائب غزة بخلاص الوصول ... فكتبت ('when I wanted to send the noble decrees to Syria, and I had a receipt (wusul) on the treasury of Damascus for a sum and nothing had been paid, I sought a noble order to the governor of Gaza for the settlement of the receipt ... so I wrote'). After the block 82v l.2: فحله في الحال لسهولته وهو. A real administrative request sent in cipher."
+- notes: "The cipher is a letter (prose), not verse. Crack across 82r l.11-13."
+- fit_check: "fits: 86 signs vs 84 letters; 23 groups vs 25 words. Equal group by group for يا سيدي (2,4), على غزة وما حصل من وصولي لا (3,3,3,3,2,5,2), من جاهك (2,4), عسى يجي ما يوصلني الى غزة (3,3,2,6,3,3); differences: the doubtful words are grouped 2+7 (page 3+5), ولا رزه is one group of 7 (page 3+3), نحتاج 6 (5), العالي 5 (6), الى همة one group of 6 (no divider)."
+- answered: "yes"
+- plaintext.text: "يا سيدي فدا حالون [?] على غزة وما حصل من وصولي لا ولا رزه / نحتاج من جاهك العالي الى همة عسى يجي ما يوصلني الى غزة"
+
+## Ligne keys_eye/REPORT.md
+| 82r.9 | 85 | 85 | 85 | 19 | 5 | 97.5% / 98.8% (80 occ.) | n/a | partly consistent: two shapes have multiple values: the tall hook ع/غ shares a skeleton, and the dotted stem-bowl ز/م does not. |
+
+## keys_eye/82r.9.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 85
+- letters: 85
+- measures: {"signs_total": 85, "letters_total": 85, "aligned_pairs": 85, "shapes": 19, "singleton_shapes": 5, "repeated_occurrences": 80, "consistency_letter": 0.975, "consistency_skeleton": 0.9875, "letters_with_two_or_more_shapes": {"غ": ["S10", "S11"], "م": ["S12", "S14"]}}
+- verdict: "partly consistent: two shapes have multiple values: the tall hook ع/غ shares a skeleton, and the dotted stem-bowl ز/م does not."
+- notes: "Opening two- and seven-sign groups support قد احالوني (“they have referred me”), against فدا حالون [?] in the record. The first consonant of قد is a singleton, so its value remains tentative. Cipher row 11 has a divider between the groups ولا and رزه; the first two shapes of يحتاج fall on different rows, and the first shape is the ordinary ي. The dotted stem-bowl in همه is visually the same as the ز sign of غزه and رزه; the zoom confirms the dot in both. Final غ uses the ordinary ع sign unlike the first غ. Final ة and ى normalized to ه and ي. No red gloss."
+- fit_against_record_wording: {"note": "Opening word boundaries and wording differ from the record; cipher has يحتاج in place of نحتاج."}

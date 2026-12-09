@@ -1,0 +1,139 @@
+# Thomas Balthasar von Jessen (Cracow) to Frederick IV of Denmark, August 1704: the enciphered Latin "Project eines neuen Tractats zwischen Dania et Polonia" (catalogue 4936; key shared with 4236, 4237)
+
+Status: in progress (read in part, 445 read of 482 cipher words, 92.3%; the unvalued codes may be valued from other
+glossed Jessen despatches, not yet searched; see Remaining gaps)
+
+Copenhagen, Rigsarkivet, Tyske Kancelli, Udenrigske Afdeling (TKUA), Polen B no. 27 (71-27), image set 262319:
+
+| catalogue | what | images | cipher |
+|---|---|---|---|
+| 4936 | unsigned, undated Latin treaty draft in cipher, 3 pages | frame 290 right, 291 left and right (api.rigsarkivet.dk images 49100116, 49100117) | 1,239 groups and signs, 169 clear words (measured, `transcription_4936.txt`) |
+| 4236 | Jessen to Frederick IV, Cracow, 13 Aug 1704 | frames 268-271 (49100094-49100097) | not transcribed here |
+| 4237 | Jessen to Frederick IV, Cracow, 16 Aug 1704 | frames 287-289 (49100113-49100115) | not transcribed here |
+
+One nomenclator (codes 2 to about 1302, letters, syllables in alphabetical order, words and names) across the three, as
+far as the glosses show: one key, one folder.
+
+**From issue #1609 by Precatio (Viktor Kvant, with Google Gemini through Google Antigravity and Python scripts),
+9 Dec 2026.** His issue text and his data comment are kept in `contributor/` unedited (`issue_1609_body.md`,
+`issue_1609_comment.md`, and split out: `4936_D.txt` his transcription, `4936_mechanical_decode.txt`,
+`nyckel_vittnad.tsv` the key from the glosses, `nyckel_tillagg_4936.tsv` his additions, his reading and translation).
+
+## What he reports
+
+- **The duplicates.** The separate duplicate volume of the same series, image set 261461, carries "Duplicata" copies of
+  Jessen's despatches of 13 August (frames 48926766-48926770 left) and 16 August (48926770 right-48926772) with a
+  complete decipherment of the time between the lines. So catalogue 4236 and 4237 are deciphered in their duplicates.
+- **The identification.** In the 16 August despatch (duplicate 48926770 right) Jessen writes that the King will receive
+  "hiebey das jenige Project ... wovon damahls Erwehnung geschehen. Ich habe solches selbst in Ziffern gesetzt und folgl:
+  von Wort zu Wort in die Feder dictiret, damit niemand von meinen Domestiquen etwas erfahren könne". The first line of
+  4936 decodes "Project eines neuen Tractats zwischen Dania et Polonia": 4936 is that enclosure, enciphered by Jessen.
+- **The key** (301 values) from the German and French glosses in 261461, with no value from 4936; 56 more values added
+  from 4936 (syllables of the alphabetical part, names in Latin).
+- **His tests** (contributor's record, not frozen in the repository): a German held-out despatch (87.3% coverage, z +5.98
+  against 1,000 permutations), and on 4936 the gloss-only key (78.0% coverage, la17 z +6.62), plus a five-vowel syllable
+  table (86.7%, z +9.77), and the full key (98.7%, z +11.41).
+- **The reading**: a draft offensive and defensive treaty between Frederick IV and Augustus II with the Republic of Poland,
+  a three-month delay before Denmark declares war on Charles XII, no separate peace, Prussia to be drawn in, the Tsar's
+  guarantee, and separate (by the gloss on 1036: secret) articles on the territories each side has lost to Sweden. His count: 378 sure, 4 probable,
+  15 holes of 397 cipher words, 96.2% (95.2% with probables as holes).
+
+## Checked here (round 30, 9 Dec 2026)
+
+- **The pages are as he says.** Frames 49100116 (right page) and 49100117 seen: three pages of dot-separated groups with
+  clear Latin phrases ("ullo unquam tempore", "sive conjunctim sive separatim", "per expressum"), no gloss. The duplicate
+  48926770 seen: right page headed "Duplicata", "Zu folge meiner allerunterthänigsten relation vom 13 dieses", with
+  929 glossed "Project", 683.2.455.529 "hiebey das jenige", and "solches selbst in Ziffern gesetzt ... von Wort zu Wort
+  in die Feder dictiret ... damit niemand" between the lines, as quoted. The identification holds.
+- **The key was not fitted to 4936.** 301 of the values come from the glosses of other despatches; the Latin of 4936
+  comes out of German-gloss values (Project, Tractat, Dennemarck/Dania, König in Pohlen, Czaar, and the syllables).
+  The 56 added values and the two widened here are from the text read, graded C/I. One of them, 1036 "separat", is contradicted by a gloss (1036 = secret, see Sibling search).
+- **Transcription: seven groups corrected on the image** (Transcription doubts below). Two of them change readings:
+  P1_32 912 (pa) gives *pacem*, P2_04 14[bar] and 944 give *descendet* and *quibuscunque*, P2_29 13 gives *certis*,
+  P3_18 1051 gives *quantum*.
+- **Two key values widened.** 325 glossed "com" stands for *commun-* in all five places in 4936 (communia, communem,
+  communibus, communicabit, communis), and 919 glossed "par" for *part-* in all six (parte four times, altera parte,
+  participes). Both written into `key_jessen1704.tsv`, so the decryption gives the words.
+- **The count does not reach the read bar.** His 378 "sure" words include about twenty where his reading departs from
+  what the key gives for the groups as written: *renovanda* (decode renovandd), *amicabiles* (amic + 18[bar]),
+  *communem* (commun-et), *ab* (ac), *conditiones* (condition-et), *sibique* (s-bi-que), *expromissio* (expromitsio),
+  *sancte* (sacte), *auxilio* twice (auxili-t), *scopum* (cosum), *ut* (ur), *suppetias* (sudpetias), *copiarum*
+  (copiopum), *hos* (hoc), *quae* (qun), *reservatur* (reservaiur), *altera* (altira), and *necessarium* where the key
+  gives *necessum*. Some may be slips of Jessen's pen, some misreadings of the image; until settled they are holes. The
+  two dropped syllables around [30] (*sic s [30] d to huic*) were not marked in his reading.
+- **Recount** (cipher words only, clear words marked ⟨⟩ in `reading_4936.txt`, holes by words): **445 read of 482
+  cipher words, 92.3%** (`research/reading_audit/v10_relabel.py`); 37 holes = 16 unvalued codes, 4 probable words, 17 words with a letter the key does not give.
+  Read in part.
+- **His permutation tests** were run and measured by him; nothing was frozen in the repository before measuring, so they
+  are the contributor's record (README Conventions, held-out tests, 27 Nov 2026). The reading itself is the stronger
+  evidence: coherent treaty Latin, clause by clause, from gloss values.
+- **Prior art.** The catalogue vetting of 4936 (8 Dec 2026) found no reading in DECODE, Cryptiana, Lasry's lists or
+  the literature; nothing further found here. He states that he opened no file in `targets/`. No earlier decipherment
+  of 4936 is known; the Danish chancery's own decipherment of it, if one was made, is not in 261461 by his search.
+
+## Sibling search (round 30, second pass, 9 Dec 2026)
+
+Searched for the 15 unvalued codes (538, 30, 934, 322, 781, 1032, 189, 195, 86, 567, 188, 198, 190, 738) and the
+barred 18, 5, 28, taking a value only where a gloss of the time stands on the same code:
+
+- **Unit 261461** (703 images; "1704, 1711-14, 1733, 1748 Duplicata ... Jessen, Schack, Thomas Wilhelm v. Jessen,
+  Bernstorff, St. Saphorin"): contact sheets of every 12th image, and of every image 1-48; only images 1 to about 140
+  are Jessen's 1704 duplicates (the rest are later envoys and other keys). Glossed cipher pages read group by group:
+  images 9 (both pages), 10 (both), 21 (right), 23 (both), 24 (both), 30 (both), 38 (both), 13 half-pages, about 400
+  glossed groups. None of the codes searched for occurs. Images 11-12, 15-17, 29, 32, 35-37, 39, 44-46 and 49-115,
+  126-140 also carry glossed cipher and were not read.
+- **Unit 261420** (TKUA Polen B Nr. 28, 1705, 459 images): contact sheet of every 20th image; image 21 (left) read in
+  part. It also carries glosses of the time in the same key; not searched further.
+- **Found:** image 24 left (frame 48926674) glosses 1036.2.804 "secrete correspondence", so **1036 = secret**, not the
+  "separat" the contributor took from 4936. The separate articles are *articuli secreti* (P2_27), *articulos secretos*
+  (P2_31), *secretis articulis* (P3_23). Key, decryption, reading and translation corrected; the count does not move.
+- Also seen: 930 glossed "proposition" (image 38 right), so 934 (alphabetically next, between 931 propon- and 936
+  Puissance) is in the propos- range; *propositionibus* stays a guess, not counted.
+
+Result: no unvalued code found in the pages read. The read share stays 445 of 482 cipher words (92.3%).
+
+## Holes
+
+Unvalued codes (16): 538 (P1_18, *est [538]turus*; between 534 defensiv and 541 die, so *denunciaturus* "will declare"
+is possible), 30 (P1_02 in *[?foedera]*, P1_25), 934 (P2_04; between 931 propon- and 936 Puissance, so
+*propositionibus* is possible), 322, 781, 1032 twice, 189, 195, 86, 567, 188, 198, 190, 738. Probable words (4):
+*foedera*, *eorum*, *foederis*, *istarum*. Words with a letter or syllable the key does not give (17): listed above.
+
+## Transcription doubts
+
+- 538 (P1_18) - read: 538 (his 938); checked: image, decode; the first digit is a clear 5 on 49100116.
+- 912 (P1_32, second one) - read: 912 (his 942); checked: image, decode; blotted, but the middle stroke is 1, and *pacem* follows.
+- 367/368 (P1_33) - read: 368 as he has it; checked: image, decode; third digit blotted on 49100116, the sense wants 367 (*ab*); left as transcribed, *a[b]* is a hole.
+- 14[bar] (P2_04) - read: 14[bar] (his 14); checked: image, decode; the stroke is visible on 49100117, *descendet*.
+- 934 (P2_04) - read: 934 (his 938); checked: image; last digit a 4 like the 4s around it.
+- 944 (P2_04) - read: 944 (his 942); checked: image, decode; *quibuscunque*.
+- 13 (P2_29) - read: 13 (his 18); checked: image, decode; *certis*.
+- 1049/1048 (P2_28, last group) - read: 1049 as he has it; checked: image; the group runs into the gutter of 49100117, last digit not legible; *alt[e]ra* is a hole.
+- 1051 (P3_18) - read: 1051 (his 1057); checked: image, decode; *quantum*.
+- 18[bar] (P1_07, P1_15), 5[bar] (P3_01, P3_10), 28[bar] (P3_02), 14 (P3_19), 20 (P3_16), 879 (P3_17), 6 (P3_24) - read: as he has them; checked: image; the image shows what he transcribed, so these are the encipherer's, and the words stay holes.
+- The rest of the 1,239 groups were not compared one by one with the image here; his two-reader comparison (97.9% agreement, 25 differences adjudicated) is his record.
+
+## Remaining gaps
+
+- unvalued codes 538, 30, 934, 322, 781, 1032, 189, 195, 86, 567, 188, 198, 190, 738 - blocker: open-codes; none
+  occurs in the 261461 glosses the contributor used (images 116-125) nor in the 13 glossed half-pages of 261461 read
+  here (images 9, 10, 21, 23, 24, 30, 38); the other glossed pages of 261461 (1704) and of 261420 (1705) not read
+- four probable words (foedera, eorum, foederis, istarum) - blocker: open-codes; depend on 30 and on groups whose
+  value does not fit
+- seventeen words where a group's value does not fit - blocker: open-codes; renovanda, amicabiles, communem, ab,
+  conditiones, sibique, expromissio, sancte, auxilio x2, scopum, ut, suppetias, copiarum, hos, quae, reservatur,
+  altera; the image shows most groups as transcribed (encipherer's slips, or barred values 18[bar], 5[bar], 28[bar] not
+  yet known); P1_33 and P2_28 are blotted or cut
+- 4236 and 4237 - blocker: not-attempted; their deciphered duplicates in 261461 are not transcribed here, and their
+  catalogue entries are not yet closed
+
+## Escalation
+
+- [x] siblings: 261461 images 9, 10, 21, 23, 24, 30, 38 read (no unvalued code; 1036 = secret found); 261420 sampled;
+  the rest of both units not read (see Sibling search).
+- [n/a] clear-pages: 4936 has no clear copy in 261461 by his search; the clear Latin phrases are used.
+- [x] known-keys: the key is the one of the glossed Jessen despatches; lead 3948 (Brice Dudout's table for units 262319
+  and 261420) has the same values where they overlap (151, 175, 1052, 1302).
+- [ ] print: no edition of a Danish-Polish treaty draft of August 1704 searched here.
+- [x] key-rebuild: 325 and 919 widened; alphabetical bracketing suggests 538 denuncia-, 934 proposit- (not counted).
+- [x] retry: reading, decryption and count rerun with 1036 = secret; no hole changes.

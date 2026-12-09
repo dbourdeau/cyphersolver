@@ -1,0 +1,78 @@
+[
+ {
+  "year": 1911,
+  "date": "29 May 1911",
+  "title": "Francisco I. Madero to Venustiano Carranza, 29 May 1911 cipher telegram",
+  "correspondents": "Francisco I. Madero to Venustiano Carranza",
+  "place": "Ciudad Juárez to Saltillo",
+  "language": "Spanish",
+  "region": "Americas",
+  "period": "1901-1950",
+  "shelfmark": "Biblioteca Nacional de México, Archivo Francisco I. Madero, AMA Ms.M/T.1762, system 000074371",
+  "source": "Biblioteca Nacional Digital de México, UNAM",
+  "folio_note": "Front and reverse inspected. The front identifies Ciudad Juárez, 29 May 1911, Carranza at Saltillo and Madero as sender. The reverse carries the collection stamp and show-through.",
+  "cls": "C",
+  "importance": 3,
+  "solvability": 3,
+  "difficulty": 4,
+  "status": "Open as far as checked.",
+  "why": "Several unglossed alphabetic groups interrupt clear Spanish prose. Readable anchors include JEFMP MJRKESIRO KRSISO and JMSLF MJOJL KOSOK BJOFM. Some groups are corrected or struck through.",
+  "verify": "Collate the 29 May original with Carranza's 30 May relay, which repeats the ciphertext with transmission variants. Look for Madero's reply or the separate key used with Julio Madero.",
+  "links": [
+   {
+    "label": "Biblioteca Nacional digital object, both sides",
+    "href": "https://catalogo.iib.unam.mx/F/-/?find_code=SYS&format=999&func=find-b&local_base=bndm&request=000074371&refresh=1938"
+   },
+   {
+    "label": "UNAM manuscript record",
+    "href": "https://repositorio.unam.mx/contenidos/1938"
+   },
+   {
+    "label": "Madero archive inventory, entry 1795",
+    "href": "https://tesiunamdocumentos.dgb.unam.mx/pmig2019/0024437/0024437.pdf#page=180"
+   },
+   {
+    "label": "Carranza's 30 May relay, BNM Ms.M/T.1804, both sides",
+    "href": "https://catalogo.iib.unam.mx/F/-/?func=direct&local_base=BNDM&doc_number=000074489"
+   },
+   {
+    "label": "UNAM record for the relay",
+    "href": "https://repositorio.unam.mx/contenidos/2001"
+   }
+  ],
+  "score_note": "Multiple ciphertext runs and precise sender, date and addressee.",
+  "vetting": {
+   "date": "2026-12-08",
+   "by": "dbourdeau with Codex",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://catalogo.iib.unam.mx/F/-/?find_code=SYS&format=999&func=find-b&local_base=bndm&request=000074371&refresh=1938",
+    "extent": "Front and reverse inspected. The front identifies Ciudad Juárez, 29 May 1911, Carranza at Saltillo and Madero as sender. The reverse carries the collection stamp and show-through.",
+    "cipher": "Several unglossed alphabetic groups interrupt clear Spanish prose. Readable anchors include JEFMP MJRKESIRO KRSISO and JMSLF MJOJL KOSOK BJOFM. Some groups are corrected or struck through."
+   },
+   "prior_art": {
+    "edition": "Exact group and correspondent-date searches yielded no matching printed reading.",
+    "literature": "UNAM inventory entry 1795 identifies the manuscript. The published 1913 Carranza cipher uses numerical groups.",
+    "decode": "No exact matching title, shelfmark or group sequence found.",
+    "tomokiyo": "No exact matching title, shelfmark or group sequence found.",
+    "lasry": "No exact matching title, shelfmark or group sequence found."
+   },
+   "key_check": "The 1913 Carranza numerical table is a different format. PRTIS also occurs within PRTISOPR in an October 1911 letter by Antonio Sirión Sarabia, but no shared key is established. Carranza's 30 May relay explicitly says he lacked the key for this message and requests a decipherment via the separate key shared with Julio Madero. No resulting decipherment was located.",
+   "duplicates": "No exact existing record by BNM system number, shelfmark, correspondent pair and date, or cipher sequence. The San Antonio relay of 30 May (Ms.M/T.1804, system 000074489) repeats the same message, including JEFMP, MJRKE SIROK RSISO, KOSOK BJOFM and JINRO with spacing and transcription variants. It is linked as a witness to this case.",
+   "searches": [
+    {
+     "query": "000074371 / Ms.M/T.1762 / 29 May 1911 / Madero Carranza / JEFMP MJRKESIRO KRSISO",
+     "result": "No exact catalogue match or published reading located."
+    },
+    {
+     "query": "Compared both sides of BNM Ms.M/T.1804 with Ms.M/T.1762",
+     "result": "A matching ciphertext witness with different grouping and spelling. A pencil note over the opening is present, but the relay does not carry a running decipherment."
+    }
+   ]
+  },
+  "access": "image",
+  "seen": "scan",
+  "needs_archive_scan": "no"
+ }
+]

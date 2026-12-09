@@ -12,7 +12,7 @@ checker. Work through the list, then run `python docs/_check_writeup.py <slug>` 
 
 Target: `$ARGUMENTS`. Read `targets/<folder>/NOTES.md` and the reading files first; the write-up is written from the notes,
 not from memory. The slug is the folder name unless a page already exists under another name (check
-`python docs/_check_writeup.py --audit` and the README row's link). Never invent a second page for the same target.
+`python docs/_check_writeup.py --audit` and the `results.json` record's link). Never invent a second page for the same target.
 
 ## 0. Before writing
 
@@ -37,12 +37,17 @@ not from memory. The slug is the folder name unless a page already exists under 
   `python docs/_classify_outcomes.py` proposes one from the profile's fields; decide from NOTES. The extent
   (complete / partial) comes from `outcome.class` and the read bar. The build derives the badge, colour, seal and the
   hero outcome line from the method, so the `st`/`stt` typed in PAGES only matter for pages without a profile.
-  The README row goes in the section of its method (`M.SECTION`); `--audit` section G checks it.
+  The `results.json` record goes in the section of its method (`python docs/_results.py --add <key>`); `--audit` section G checks it.
 - Credit everyone outside the project in `outcome.credits` (profile skill, step 9): whose key or decipherment was
   used, who pointed to a source, who solved it before, who sent a solution, correction or check. The build prints
   them on the page as the hero's credits line and adds them up on `contributors.html` and the front page's top
   contributors; nothing on the page is typed by hand. A result sent in by someone else gets `outcome.provenance`
-  `contributed` (or `mixed`) and a `solution` credit with the PR, issue or email as `source`.
+  `contributed` (or `mixed`) and a `solution` credit with the PR, issue or email as `source`. When the folder comes
+  from someone's lead (its documents are in their lead row, shelfmark and folios, and the lead is older than the
+  folder; citing the number or only the shelfmark makes no difference), the person writing the folder adds the
+  finder's `new cipher` credit with the lead or entry number in `note` (one `new cipher with solution` credit if the
+  finder also read it), unless those documents were already in DECODE, the catalogue, a lead or a target, or
+  deciphered in print or on Cryptiana, before the lead (issue #969).
 - **Full texts (George Lasry, 22 Oct 2026).** A reading (classed "read" or "read in part", or "already solved" with a
   reading method such as read from existing decipherment or read with known key) shows the complete
   transcription and the complete decryption of every document it covers, and the key when the project or a
@@ -100,6 +105,13 @@ go back to the reading whenever a step turns something up:
   bracketing of the nomenclator, or LM context (Dandini, Balbases, Kauderbach, nunzio1718).
 - `retry`: run every unread group and doubtful reading again with the extended key, and regrade them.
 
+A key recovered from the ciphertext is tested on held-out text by `tools/holdout/` (README Conventions, "Held-out
+tests are frozen and published before they are measured"): freeze, publish the freeze, measure once, commit the result,
+and `python tools/holdout/check.py <folder>` prints `result: valid`. The page states the score, best control and
+verdict, and says how the order was shown (git, RFC 3161, issue comment) or that it rests on the contributor's record
+for a test made before 27 Nov 2026. A key extended after its test (`key-rebuild`) is not covered by that test: test it
+on a new passage or say so.
+
 Then record the result in the folder's `NOTES.md`, which the checker parses:
 
 ```
@@ -149,8 +161,11 @@ place agrees. A claim about people or history that the target's sources do not c
 not from the sources and was not checked here.)" or is cut. Credits follow `profile.json` and the contributor's own
 notes, never a guess from git authorship. Required parts, in order:
 
-1. `<head>`: `<title>Short name (dates) — Read / Read in part / Not a cipher / Attempted</title>`, a one-paragraph
-   `<meta name="description">`, `<link rel="stylesheet" href="style.css">`.
+1. `<head>`: `<title>Short name (dates)</title>`, a one-paragraph `<meta name="description">`,
+   `<link rel="stylesheet" href="style.css">`. Do not end the title with "Read" or "Read in part": when the title has
+   no word for a cipher (cipher, code, decipherment ...) the build adds the outcome badge from the profile's
+   `outcome.method`, e.g. "— cipher, known key applied, partial". A title that already names the cipher is left as
+   written; add "— Not a cipher" or "— Attempted" yourself where that is the outcome.
 2. `<!-- site:nav -->` on its own line right after `<body>`.
 3. `<section class="hero">`: optional `<div class="cipherstrip">` (a line of the cipher, a line of its reading,
    a few key equivalences); `<p class="kicker">place → recipient · cipher type · dates · outcome</p>`; `<h1>`;
@@ -303,13 +318,18 @@ three are data files you edit by hand; each is a few lines, and skipping one lea
 
 ## 3. The ledgers in the repository root
 
-- `README.md`: one row in the `## Results` table of the target's outcome method (`docs/_methods.py` SECTION: Key
+- `results.json` (the results ledger; the README `## Results` tables are written from it and are never edited by
+  hand): one record in the section of the target's outcome method (`docs/_methods.py` SECTION: Key
   recovered from ciphertext-only / ... based on plaintext from external sources / ... based on adjacent plaintext /
   Read after matching with key from external sources / Read with known key / Read from existing decipherment / Not
-  solved / Not applicable). Six columns: Target (name, place, dates, shelfmark, catalogue item and class), Date (of
-  the document), Landed (work date), Extent (complete / partial / &mdash;), Result (what was deciphered and what is
-  open), Where: `` [`targets/<folder>/`](targets/<folder>/) · [write-up](https://dbourdeau.github.io/cyphersolver/<slug>.html) ``.
-  The Where link is what marks the row as written up; without it the row lists as "notes only".
+  solved / Not applicable; keys `ct extpt adjpt extkey known deciph notsolved na`, and `active` for In progress).
+  Six fields, each a Markdown table cell: target (name, place, dates, shelfmark, catalogue item and class), Date (of
+  the document), landed (work date), extent (complete / partial / &mdash;), result (what was deciphered and what is
+  open), where: `` [`targets/<folder>/`](targets/<folder>/) · [write-up](https://cyphersolver.com/<slug>.html) ``.
+  The where link is what marks the record as written up; without it the record lists as "notes only". Write the
+  record as one JSON object in a scratch file and run `python docs/_results.py --add <key> <file>`: it puts the
+  record at the head of its section, replaces an earlier record for the same page or folder (in whatever section
+  it was), and rewrites the README tables. `python docs/_results.py --check` must print `result: valid`.
 - `SOLVED_CATALOGUE.md` (solved and partly read only): next number, same columns as the rows above it.
 - `SOLVED_RANKING.md` (solved and partly read only): one row in the single `## Composite ranking` table, inserted
   at its score position and marked `†` (provisional) after the rank: the six axis scores, the score computed with the
@@ -321,7 +341,7 @@ three are data files you edit by hand; each is a few lines, and skipping one lea
   reused) and add its id to the list in `CATALOGUE.md` under "Read or resolved here, and removed". If the entry
   covers several items and only some were read, narrow it to the unread ones (title, date, shelfmark, status)
   and set `"outcome": "attempted, open"`; a target attempted and closed unread keeps its entry with the same
-  outcome. Before deleting, make sure the README row or `SOLVED_CATALOGUE.md` carries everything the entry's
+  outcome. Before deleting, make sure the `results.json` record or `SOLVED_CATALOGUE.md` carries everything the entry's
   status said. Also look for the target under another name: DECODE entries carry `decode_ids`, so match the
   record numbers (`R1234`) in the folder's NOTES against them. Dump with `indent=1, ensure_ascii=False` and a
   trailing newline.
@@ -338,6 +358,13 @@ three are data files you edit by hand; each is a few lines, and skipping one lea
   `python docs/_replay.py <folder>`. It applies the key to the transcription and lists in `replay.tsv` every word where the reading is not the key's output. The
   checker fails a folder that has a replay with unmarked differences: correct the key or the transcription, or mark the emendation in the reading with [ ].
   Give the page the replay's exact rate, not a rate measured another way.
+  Then the reading verdict: `python docs/_reading_verdict.py <folder>` (needs `targets/<folder>/validation.tsv`). It
+  puts the key files, the pairs file, the stored statistical test and the replay together into one verdict. A verdict
+  of "not established" because "the key file or the pairs file is out of date", or a "statistical test is stale", must
+  be fixed before the write-up is reported done: regenerate `validation.tsv` with the target's `mk_validation.py` (then
+  rerun `python docs/_validate.py <folder> --write`), or correct the key file. A "rejected" verdict is a finding to
+  settle in NOTES.md, not to write up as read. `python docs/_check_writeup.py --audit` lists these cases in section T,
+  and `--gate` fails CI on one that is not in `docs/_audit_baseline.json`.
 - `decode_updates/queue.json` (targets read from DECODE records): queue the DECODE edits so they can be sent once
   the account has write access. `python decode_updates/queue.py add <folder>` pre-fills the records from the
   profile and their current DECODE status; fill each TODO: `proposed` status (Decrypted only if the whole letter
@@ -394,7 +421,7 @@ no record yet (a page recorded earlier without one shows a warning on the per-pa
 unnoticed. CI runs `python docs/_check_writeup.py --gate` on every push and pull request: it fails on a head, link
 or markup violation that is not in `docs/_audit_baseline.json`.
 
-The builder prints `note: <slug>.html has no README row`, `note: README links <slug>.html, which is not in the
+The builder prints `note: <slug>.html has no results.json record`, `note: results.json links <slug>.html, which is not in the
 manifest` and `note: <slug>.html has no hero section` when the surfaces drift; fix and rebuild. The checker must
 end with `result: complete` (warn lines are allowed, MISS lines are not). Then check `git diff HEAD -- CATALOGUE.md`
 shows only the intended rows.
@@ -409,7 +436,7 @@ Stage by explicit path: the new page and its images, `_manifest.py`, `_dates.jso
 `docs/*.html`, the ledgers touched, `decode_updates/queue.json`. Never `git add -A`: the shared tree carries other sessions' work. Commit subject
 `Site: write-up for <who to whom>, <dates> (<shelfmark>)`, body listing what each surface got, as in `git log
 --grep='^Site:'`. Push to `main` (`git push origin HEAD:main` from a worktree) and confirm
-`https://dbourdeau.github.io/cyphersolver/<slug>.html` after the Pages build.
+`https://cyphersolver.com/<slug>.html` after the Pages build.
 
 ## 4a. Keeping a finished page true
 

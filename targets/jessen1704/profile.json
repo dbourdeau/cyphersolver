@@ -1,0 +1,255 @@
+{
+ "schema_version": 1,
+ "target": "jessen1704",
+ "title": "Thomas Balthasar von Jessen (Cracow) to Frederick IV of Denmark, August 1704: the enciphered Latin draft of a Danish-Polish treaty (catalogue 4936; key shared with 4236 and 4237; Rigsarkivet TKUA Polen B no. 27)",
+ "documents": [
+  {
+   "id": "4936",
+   "read": "read in part",
+   "shelfmark": "Copenhagen, Rigsarkivet, Tyske Kancelli, Udenrigske Afdeling, Polen B no. 27 (71-27), image set 262319, frame 290 right and 291 left/right (api.rigsarkivet.dk images 49100116, 49100117)",
+   "date": "Cracow, enclosed with Jessen's despatch of 16 Aug 1704",
+   "year": 1704,
+   "country": "Denmark",
+   "route": "Thomas Balthasar von Jessen (Cracow) -> Frederick IV (Copenhagen)",
+   "places": {
+    "from": "Kraków",
+    "to": "Copenhagen"
+   },
+   "language": "la",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "no decipherment on or with 4936; the key comes from the contemporary interlinear decipherments of Jessen's other despatches in the duplicate volume, image set 261461",
+    "partial": false
+   },
+   "length": {
+    "tokens": 1239,
+    "distinct": 211,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_4936.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "image_quality": "good",
+    "notes": "Contributor's two blind AI readers, 25 differences adjudicated on crops (his record); seven groups corrected here on the image (NOTES, Transcription doubts); the rest not compared group by group here."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "nomenclator"
+  ],
+  "summary": "A one-part nomenclator of about 1,300 numbers: low numbers for single letters (some with a barred variant of different value: 10 l / 10-barred n, 14 c / 14-barred s), then two-letter syllables in alphabetical order (367 ab, 368 ac ... 1104 ut), interleaved with whole words and names (929 Project, 1052 Tractat, 151 King of Poland, 175 Tsar), plus a few signs (alpha s, + and x n, t r). Set into clear Latin phrases. Values from the contemporary German and French glosses of Jessen's other despatches; homophones for some letters.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 211,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "digit_groups": {
+   "width": "1-4",
+   "separation": "dots"
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "tools": [
+   "contributor's Python scripts and la17/de17 5-gram scorers (not run here)",
+   "decode.py (key applied group by group)"
+  ],
+  "human_role": "Viktor Kvant (contributor) directed Google Gemini through Google Antigravity: transcription by two blind readers, the key from the 261461 glosses, the decode and the reading. The maintainer review (round 30) checked the pages and the duplicate on the images, corrected seven groups, widened two key values and recounted the holes.",
+  "models": [
+   "Google Gemini via Google Antigravity (contributor)",
+   "maintainer review by Claude (AI agent) for Daniel Bourdeau, round 30"
+  ],
+  "first_date": "2026-12-09",
+  "last_date": "2026-12-09"
+ },
+ "solution": [
+  {
+   "date": "2026-12-09",
+   "kind": "access",
+   "what": "Contributor found the 'Duplicata' copies of Jessen's despatches of 13 and 16 Aug 1704 in the duplicate volume 261461 (frames 48926766-48926772), deciphered between the lines; the 16 Aug despatch announces the enclosed 'Project' that Jessen enciphered himself.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "transcription",
+   "what": "4936 transcribed by two blind AI readers (95 lines, 1,239 groups by his count; 97.9% agreement, 25 differences adjudicated on 4x crops); contributor's record.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "key from source",
+   "what": "Key of 301 values rebuilt from the German and French interlinear glosses in 261461, with no value from 4936; 56 values added from 4936 (alphabetical syllables, names).",
+   "technique": [
+    "plaintext matching",
+    "key-structure hypothesis"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "statistics",
+   "what": "Contributor's tests: held-out German despatch 87.3% coverage, de17 z +5.98; gloss-only key on 4936 78.0% coverage, la17 z +6.62; full key 98.7% coverage, z +11.41 (1,000 permutations each). Not frozen in the repository before measuring: contributor's record.",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "reading",
+   "what": "Contributor's Latin reading and English translation: a draft offensive and defensive treaty between Denmark and Poland with separate articles; his count 378 sure, 4 probable, 15 holes of 397 cipher words.",
+   "technique": [
+    "contextual inference"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Maintainer check (round 30): 49100116-49100117 and the duplicate 48926770 seen; the 'Project' passage and the gloss 929 = Project confirmed; seven groups corrected on the image (538, 912, 14-barred, 934, 944, 13, 1051); 325 widened to commun- and 919 to part- from all their occurrences; the reading marked where it departs from the key; recount 445 read of 482 cipher words (92.3%, v10_relabel).",
+   "technique": [
+    "key matching"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "sibling key",
+   "what": "Sibling search for the 15 unvalued codes and the barred 18, 5, 28 in the glossed Jessen duplicates of 261461: contact sheets of the unit (every 12th image, every image 1-48), then images 9, 10, 21, 23, 24, 30 and 38 read group by group (13 half-pages, about 400 glossed groups). None of the codes occurs. Unit 261420 (1705) sampled (contact sheet every 20th image, image 21 in part): glossed in the same key, not searched further.",
+   "technique": [
+    "plaintext matching"
+   ],
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "key from source",
+   "what": "Gloss on 261461 image 24 left (frame 48926674): 1036.2.804 'secrete correspondence', so 1036 = secret, replacing the contributor's 'separat' taken from 4936; articuli secreti, articulos secretos, secretis articulis. Also 930 glossed 'proposition' (image 38 right), placing 934 in the propos- range (not counted).",
+   "technique": [
+    "plaintext matching"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "reading",
+   "what": "Retry: decryption, reading and translation regenerated with 1036 = secret; recount unchanged at 445 read of 482 cipher words (92.3%).",
+   "technique": [
+    "key matching"
+   ],
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The key was rebuilt by the contributor from the contemporary interlinear decipherments of Jessen's other despatches in the duplicate volume of the same series (261461), with no value taken from 4936, and applied to the unglossed Latin enclosure.",
+  "first_break": true,
+  "contribution": [
+   "transcription",
+   "key extended or corrected",
+   "sender or date identified"
+  ],
+  "verification": [
+   "contemporary decipherment",
+   "historical consistency"
+  ],
+  "provenance": "mixed",
+  "fraction_read": 0.923,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading_4936.txt: 445 read of 482 cipher words (research/reading_audit/v10_relabel.py) (clear words marked and excluded); 37 holes = 16 unvalued codes, 4 probable words, 17 words with a letter or syllable the key does not give",
+  "codes_open": {
+   "open": 15,
+   "total": "unknown",
+   "tokens_open": 16
+  },
+  "credits": [
+   {
+    "who": "kvant",
+    "role": "solution",
+    "note": "duplicates with contemporary decipherment found in 261461, 4936 identified as Jessen's enciphered treaty project, key rebuilt from the glosses, transcription and reading, with Google Gemini",
+    "date": "2026-12-09",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1609"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "unvalued codes 538, 30, 934, 322, 781, 1032 (x2), 189, 195, 86, 567, 188, 198, 190, 738",
+    "blocker": "open-codes",
+    "detail": "not in the 261461 glosses the contributor used (images 116-125) nor in 13 glossed half-pages of 261461 read here (images 9, 10, 21, 23, 24, 30, 38); the other glossed pages of 261461 (1704) and 261420 (1705) not read"
+   },
+   {
+    "item": "four probable words (foedera, eorum, foederis, istarum)",
+    "blocker": "open-codes",
+    "detail": "depend on code 30 and on groups whose value does not fit"
+   },
+   {
+    "item": "seventeen words where a group's value does not fit (renovanda, amicabiles, communem, ab, conditiones, sibique, expromissio, sancte, auxilio x2, scopum, ut, suppetias, copiarum, hos, quae, reservatur, altera)",
+    "blocker": "open-codes",
+    "detail": "the image shows most as transcribed: encipherer's slips or barred values not yet known"
+   },
+   {
+    "item": "4236 and 4237 (Jessen, 13 and 16 Aug 1704)",
+    "blocker": "not-attempted",
+    "detail": "deciphered in their duplicates in 261461; not transcribed here, catalogue entries not yet closed"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "4936",
+    "label": "Project eines neuen Tractats zwischen Dania et Polonia (August 1704)",
+    "transcription": "transcription_4936.txt",
+    "decryption": "decryption_4936.txt",
+    "reading": "reading_4936.txt",
+    "translation": "translation_4936.txt",
+    "language": "la",
+    "state": "read",
+    "clear_markup": "⟨⟩",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude (AI agent), maintainer review round 30",
+     "date": "2026-12-09",
+     "note": "Coherent treaty Latin clause by clause; holes scattered (37 in 482 cipher words), the densest in the secret articles where the place-name codes 188-198 are open."
+    },
+    "summary": "Jessen's own encipherment of a draft treaty between Frederick IV of Denmark and Augustus II with the Republic of Poland, sent with his despatch of 16 August 1704 from Cracow: earlier treaties renewed, Denmark to declare war on Charles XII after three months if mediation fails, no separate peace, Prussia to be invited to accede and the Tsar's guarantee sought; secret articles bind each side to fight on until Poland recovers its lands and Denmark its provinces lost to Sweden."
+   }
+  ],
+  "key_file": "key_jessen1704.tsv",
+  "notes": "Issue #1609 by Viktor Kvant (Precatio). codes_open: 15 distinct unvalued codes (16 occurrences) in 4936. Catalogue 4236 and 4237 share the key and are deciphered in the duplicate volume 261461; they are not yet documents here."
+ }
+}

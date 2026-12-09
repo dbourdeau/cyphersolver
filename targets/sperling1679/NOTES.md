@@ -1,0 +1,157 @@
+# Göran Sperling (Malmö) to Charles XI, November 1678 - June 1679: an alphabetical syllabary of 1-358 (Riksarkivet R0003391; catalogue 5871, 5872, 5873, 5891, 5973, 5974)
+
+Status: in progress
+
+Catalogue 5871, 5872, 5873, 5891, 5973, 5974.
+
+Stockholm, Riksarkivet, *Kollegiers m.fl., landshövdingars, hovrätters och konsistoriers skrivelser till Kungl. Maj:t, Skåne,
+Halland och Blekinge*, SE/RA/1134/12/1/9 (image series R0003391, public domain mark; manifest
+`https://lbiiif.riksarkivet.se/arkis!R0003391/manifest`). Göran Sperling, commandant of Malmö, to Charles XI. Six letters with
+numerical cipher passages, all bare:
+
+| catalogue | date | images | cipher tokens (counted here) |
+|---|---|---|---|
+| 5871 | Malmö, 4 Nov 1678 | 00108R-00109L | 188 |
+| 5872 | Malmö, 13 Nov 1678 | 00101R-00102L (doublet) | 33 |
+| 5873 | Malmö, 27 Dec 1678 | 00120R-00121L (doublet) | 795 |
+| 5891 | Malmö, 29 Mar 1679 | 00172R-00173L (cipher on 173L) | 31 |
+| 5973 | Malmö, 25 May 1679 | 00207R-00208L (doublet) | 154 |
+| 5974 | Malmö, 1 June 1679 | 00212R-00213R (doublet) | 229 |
+
+This is Sperling's **System 3** in the contributor's numbering. His earlier keys have their own folders: `targets/sperling1677`
+(System 2A, 1677-June 1678) and `targets/sperling1678` (System 2B, July 1678). Fabian von Fersen's 1677 dispatches (issue
+#1566) are filed separately. No images are published here.
+
+**Contributed by Viktor Kvant (GitHub Precatio, with AI agents), issue #1569, 9 Dec 2026**, with the Zenodo deposit
+**10.5281/zenodo.25002800** (9 Dec 2026, CC BY 4.0), which covers all four Malmö systems. Files as downloaded on 9 Dec 2026 and
+checked against the deposit's SHA-256 list are in `contributor_kvant/` (his System 3 file `sys3_sperling_1678_79.md`, the four
+keys, the locked plan, his statistics). PDF and scripts not kept; the scripts read transcription files
+(`sperling3_glossed_A.tsv`, `sperling3_glossed2_A/B.tsv`, `sperling3_A/B/D.tsv`) that are not in the deposit. His gist
+(`Precatio/8541b31a460cfbc039d1ceaec34e5408`) is not reachable from this review.
+
+## What the contributor reports (his figures, not re-run)
+
+- Key: 257 values. 3 and 6 stand for themselves; 8-47 single letters a-ö (homophones for a, b, d, e, f, l, o, s, u); 48-332
+  two- and three-letter Swedish syllables in alphabetical order (48 ab ... 288 sa, 289 se ... 332 vä); 335 and up a few words
+  (335 K. M:t, 336 Gref, 349 Landskrona, 350 Christianstad, 358 amunition).
+- Built from ten partly glossed System 3 dispatches in the volume (00104R, 00107R, 00108L, 00111R, 00112R top and bottom,
+  00118L, 00122L, 00122R, 00150R; 990 glossed groups), two blind readers (SM 0.98810 and 0.98267). Held-out glossed page 00111R,
+  table built without it: coverage 93.0%, SM 0.6680, z +9.96 against 1,000 shuffles. About 38 values met only in the six bare
+  letters filled in from their place in the alphabetical order.
+- Bare letters: two blind readers, SM 0.99416 over 1,456 tokens. sv17 against 1,000 shuffles: z +20.8, +7.72, +21.15, +7.61,
+  +17.55, +18.72.
+- His counts: 5871 69 of 69 words; 5872 14 of 14; 5873 265 + 2 probable of 267; 5891 10 + 1 probable of 11; 5973 52 + 1 of 53;
+  5974 78 + 2 of 80; all called read.
+- He calls it Sweden's earliest known strictly alphabetical Swedish syllabary, sixteen years before Nils Lillieroot's of 1694
+  (`targets/lillieroot1694`). Not checked; see below on "strictly".
+- Content: 5871, the King of Denmark ignoring the Elector's safe-conduct and sending twelve ships to take Count Königsmarck;
+  artillerymen and light 3- and 6-pounders needed. 5872, enemy watching whether troops are sent to Malmö. 5873, Danish foraging
+  in Skåne, sickness in the garrison and no money at Christmas 1678. 5891, a messenger expected back from Lübeck. 5973 and
+  5974, the opening of the peace talks at Lund (May-June 1679), Pomeranian troops, and Sperling on the Danish negotiators,
+  whom he names as Count Anton (of Aldenburg) and (Jens) Juel.
+
+## Checked here (own code, `replay/replay_malmo.py`, output `replay/replay_malmo.out`)
+
+- **Decode replayed.** Every cipher line of his transcription (1,430 tokens), decoded with his key, gives his decode line; every
+  token has a value.
+- **The order is not strict.** Of the syllables 48-332, nine pairs break the alphabetical order: 91 dz / 92 dt, 119 fi / 120 ff,
+  131 fy / 132 fu, 168 if / 169 ie, 182 ke / 183 ju, 209 lü / 210 lå, 215 må / 217 me, 227 må / 228 me, 245 of / 247 ock. Some
+  may be homophones placed apart, some wrong values. **182** is the clearest: his key says ke (from "skepp" in 5871), but in
+  5872 and 5974 his readings need it (`folck hke` -> "folck hit", `profkeera` -> "profitera"), and its place between 180 ir and
+  183 ju wants a syllable in i or j, such as it. One of the three is a slip or a misread number; the two readings that need
+  "it" are counted as holes here because the key he filed says ke.
+- **Recount by the read bar** (words of his coherent reading that stand for cipher; holes = his marks and unmarked
+  departures from the decode; the reading's spelling and the inflection of a nomenclator word, `K. M:tz`, are not holes):
+
+| catalogue | cipher words | holes | read | his count |
+|---|---|---|---|---|
+| 5871 | 68 | 1 (`nå{+d}`) | 67 = 98.5% | 69 of 69 |
+| 5872 | 13 | 1 (`hit`, code 182) | 12 = 92.3% | 14 of 14 |
+| 5873 | 257 | 14 (11 slips he marks, `[?så]`, `[?kos]`, and `tilfälen` written `tilfylen`) | 243 = 94.6% | 265 + 2 of 267 |
+| 5891 | 10 | 1 (`[?ut]sände`) | 9 = 90.0% | 10 + 1 of 11 |
+| 5973 | 52 | 3 (`pres{+e}ra`, `fö{+r}`, `[?simfat]`) | 49 = 94.2% | 52 + 1 of 53 |
+| 5974 | 80 | 6 (`dher{+u}ti`, `[?mäcken]`, `[?däman]`, `profitera` code 182, `betyda` written `detyda`, `intet` with an extra a) | 74 = 92.5% | 78 + 2 of 80 |
+| all | 480 | 26 | 454 = 94.6% | |
+
+  One letter is over the bar, five under it; the folder reads in part. The letters build coherent Swedish throughout. His
+  reading of 5873 also drops "ut" from "uthielpas" (the cipher has it); not a hole, but the reading file needs fixing.
+- Not checked: the glossed leaves and their transcriptions (not in the deposit), the held-out test on 00111R, his sv17 figures,
+  the transcription against the images, the historical identifications (Königsmarck, Aldenburg, Juel, Lund 1679), and the
+  claim of the earliest Swedish alphabetical syllabary.
+
+## Prior art
+
+Catalogue vetting of 8 Dec 2026 (DECODE, Tomokiyo, Lasry, editions): no reading of these letters found; the contributor
+reports the same.
+
+## What stays open
+
+See Remaining gaps and the round 30 section below (10 Dec 2026), which supersedes the list that stood here.
+
+## Round 30 (10 Dec 2026): his reading files, corrected key and glossed-leaf transcriptions (PR #1610)
+
+Files: `contributor_kvant/r29_2026-12-09/` (reading_5871/5872/5873/5891/5973/5974.tsv, key_sperling1679_v2.tsv,
+sperling3_glossed_A/B.tsv, sperling3_glossed2_A/B.tsv, sperling3_A/B/D.tsv, sperling3_blind_key.json, sperling3_em_key.json,
+README_r29.md, SHA256SUMS).
+
+- **Code 182.** He reports 182 on all three scans (00108R line 2, 00101R line 2, 00212R line 8) and now gives it *it*,
+  from the glossed leaves 00118L (*myckit*) and 00150R (*öfrigit*): *hit* (5872) and *profitera* (5974) are then the key's
+  output, and *skepp* in 5871 (35 182 264) becomes a writer's slip, `s{+ke}pp`, a hole. The three scans were not opened here.
+- **Replay.** The groups of the six reading files are, in order, the groups of his transcription (188, 33, 795, 31, 154,
+  229). Every departure from the key's output is marked; `uthielpas` (5873) is restored.
+- **Count, per letter (19 Nov rule).** 5871: 65 of 67 (97.0%). 5872: 12 of 12. 5873: 242 of 254 (95.3%). 5891: 9 of 10
+  (under 40 words, one hole, within the floor). 5973: 48 of 51 (**94.1%**, under the bar; `pres{+e}ra`, `fö{+r}`,
+  [?simmf]). 5974: 76 of 80 (95.0%). All: 452 of 474 (95.4%). Because the bar applies per letter, 5973 is read in part.
+- **Values filled in by alphabetical position.** His key file's provenance column marks 256 of 257 values
+  `bare_alphabetical_fill` and only 182 `glossed_10leaves`, which cannot be right (most values come from the glosses),
+  so it does not answer the question asked in round 28. Our own check against his glossed-leaf files: 35 codes used in
+  the readings (two of them the digits 3 and 6) never occur in the glossed leaves he sent, among them 33, 43, 48, 57, 72,
+  100, 102, 116, 118, 120, 137, 161, 166, 178, 180, 183, 189, 192, 193, 197, 207, 209, 225, 228, 235, 238, 245, 263, 283,
+  293, 317, 325, 336. 46 words marked sure use one of them (12 in 5871, 1 in 5872, 21 in 5873, 1 in 5891, 5 in 5973, 6 in
+  5974). Their values rest on alphabetical position and on the sense of the bare letters themselves, so they were fitted
+  to the text they are counted on; a code met in several letters with the same sense is good evidence, a code met once is not.
+  Until each is shown in more than one place or in a gloss, these words are not counted as holes here, but the count
+  above is an upper bound.
+
+The target stays **in progress**: 5973 is under the bar, the positional values need their evidence, and the images were
+not compared.
+
+
+## Remaining gaps
+
+- Eighteen words with the writer's slips across the six letters (now including `s{+ke}pp` in 5871) - blocker: illegible
+- Guessed words (`[?så]`, `[?kos]`, `[?ut]sände`, `[?simmf]`, `[?mäckn]`, `[?däman]`) - blocker: open-codes
+- 35 codes used in the readings that occur in none of the glossed leaves sent (46 words marked sure depend on them): values from alphabetical position and context, evidence per code not yet set out - blocker: not-attempted
+- Code 182 = it on the scans of 00108R, 00101R and 00212R (his check), not opened here - blocker: not-attempted
+- Transcription not compared with the images here - blocker: not-attempted
+
+## Escalation
+
+- [x] siblings: ten glossed System 3 dispatches in the same volume are the key source (contributor); Sperling's earlier systems in `sperling1677`, `sperling1678`.
+- [x] clear-pages: the clear Swedish around each passage is in his transcription; context only.
+- [x] known-keys: Lillieroot's 1694 syllabary (`lillieroot1694`) is a different table; not compared value by value.
+- [x] print: catalogue vetting of 8 Dec 2026, nothing found.
+- [ ] key-rebuild: the nine order breaks, 182 first.
+- [ ] retry: recount once marked reading files arrive.
+
+## Transcription doubts
+
+From his file, settled between his two readers or on his enlarged crops; none checked on the image here:
+
+- `301` vs `304` (5872, 00101R L02) - read: 301 (sä in "sända"); checked: decode, his two readers
+- `16` vs `26` (5873, 00121L L01) - read: 16 (d in "ändan"); checked: decode, his two readers
+- `68` vs `64` (5873, 00121L L21) - read: 68 (bo in "oboteligh"); checked: decode, his two readers
+- `175` vs `145` (5873, 00121L L31) - read: 175 (il in "tilbetrodde"); checked: decode, his two readers
+- `273` vs `279` (5873, 00121L L32) - read: 273 (re in "lärer"); checked: decode, his two readers
+- `197` (5873, 00121L L36) - read: 197, a slip for 297 st in "til{+st}ånd"; checked: his enlarged crop, decode; a hole
+- `32` vs `92` (5973, 00208L L09) - read: 32 (p in "troupper"); checked: decode, his two readers
+- `3` (5973, 00208L L10) - read: 3 after 134, a slip for 34 r in "fö{+r}"; checked: his enlarged crop, decode; a hole
+- `15` vs `25` (5974, 00212R L02) - read: 15 (d in "danske"); checked: decode, his two readers
+- `93` vs `95` (5974, 00213L L06) - read: 93 (dä in "[?däman]"); checked: his enlarged crop, decode; the word stays a guess
+- `182` (5871 00108R L02, 5872 00101R L02, 5974 00212R L08) - read: ke in his key; checked: decode; conflicts with the readings, see above
+
+## Credits
+
+Viktor Kvant (Precatio), with AI agents (Google Gemini, his own Python scripts): transcription, the syllabary from the volume's
+glossed dispatches, the held-out test, the decode, readings and translations. The Swedish chancery's interlinear decipherments
+of other System 3 dispatches are the plaintext the key rests on.

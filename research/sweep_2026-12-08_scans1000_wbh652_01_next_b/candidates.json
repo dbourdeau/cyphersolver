@@ -1,0 +1,66 @@
+[
+  {
+    "year": 1920,
+    "date": "1920-01-11",
+    "title": "Polish military cipher telegram Ew/4 1245/II to Budapest, 11 January 1920",
+    "correspondents": "Polish General Staff → Polish military attaché, Budapest",
+    "place": "Warsaw → Budapest",
+    "language": "Polish with four-digit cipher",
+    "region": "Central Europe",
+    "period": "1901-1950",
+    "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.652, part 1, Sz. No. 1245/II",
+    "folio_note": "Official WBH scan, PDF pages 67–68. Dispatch Ew/4 1245/II, Cipher Bureau register 1245/II. 11/I-20 source form carries the same body and identifiers as the transmitted strip on page 68.",
+    "cls": "B",
+    "status": "Original cipher sheet visually verified. No exact reading was located in the sources checked.",
+    "why": "The outgoing cipher sheet preserves an independently docketed Polish military dispatch and its numerical payload.",
+    "importance": 3,
+    "solvability": 2,
+    "difficulty": 4,
+    "score_note": "Identifiable sender or route and dated docket with typewritten numerical groups. No tested period key.",
+    "verify": "Open part 1 page 67, match the original route and both registration numbers, and preserve the leading zeroes in the four-digit groups beginning 3586 6407 8544 3220.",
+    "source": "Central Military Archive, Military Historical Bureau, Warsaw. Naczelne Dowództwo Wojska Polskiego, Oddział II, 1919–1921.",
+    "links": [
+      {
+        "label": "Official WBH scan preserved by Internet Archive, PDF page 67",
+        "href": "https://web.archive.org/web/20200703165229id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_652_1.pdf#page=67"
+      },
+      {
+        "label": "Related exact witness, PDF page 68",
+        "href": "https://web.archive.org/web/20200703165229id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_652_1.pdf#page=68"
+      },
+      {
+        "label": "Contemporary correspondence inventory or publication checked",
+        "href": "https://archiwa.gov.pl/wp-content/uploads/2022/03/dwa_bratanki.pdf"
+      }
+    ],
+    "seen": "scan",
+    "access": "image",
+    "needs_archive_scan": "no",
+    "vetting": {
+      "date": "2026-12-08",
+      "by": "dbourdeau with Codex",
+      "verdict": "open",
+      "seen": {
+        "kind": "scan",
+        "where": "https://web.archive.org/web/20200703165229id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_652_1.pdf#page=67",
+        "extent": "WBH part 1, PDF page 67 and 68. Dispatch Ew/4 1245/II, Cipher Bureau docket 1245/II.",
+        "cipher": "Four-digit cipher beginning 3586 6407 8544 3220."
+      },
+      "prior_art": {
+        "decode": "No exact indexed matching witness or reading located.",
+        "tomokiyo": "No matching published reading located.",
+        "lasry": "No matching published reading located.",
+        "edition": "Dwa bratanki provides period military and diplomatic correspondence for this route. Checked its full-text references by docket, date and addressee without identifying this exact text.",
+        "literature": "Published studies and editions of the Polish–Soviet War provide historical context. Exact searches for this outgoing Polish staff dispatch did not locate a matching plaintext."
+      },
+      "key_check": "No applicable key was found. The neighbouring country headings or analytical covers do not supply a key mapping for the numerical cipher on this outgoing form.",
+      "duplicates": "Checked the current working catalogue for this shelfmark and exact Cipher Bureau docket 1245/II. Counted one message per independently numbered payload, including the related witness.",
+      "searches": [
+        {
+          "query": "\"1245/II\" \"Ew/4 1245/II\" depesza szyfrowa \"Budapest\" styczeń 1920",
+          "result": "Exact original identified in WBH scan. No exact published reading surfaced."
+        }
+      ]
+    }
+  }
+]

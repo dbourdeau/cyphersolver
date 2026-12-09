@@ -1,0 +1,218 @@
+{
+  "schema_version": 1,
+  "target": "paets1674_oct24",
+  "title": "Adriaan Paets (Madrid) to Grand Pensionary Gaspar Fagel, 24 October 1674 (with 25 October addendum): complete unglossed numeric cipher despatch on scans 0124R-0128R (Nationaal Archief 3.01.18 inv. 385, catalogue 4337)",
+  "documents": [
+    {
+      "id": "1674-10-24",
+      "read": "read",
+      "shelfmark": "Nationaal Archief (The Hague), Raadpensionaris Fagel, NL-HaNA 3.01.18 inv. 385, scans 0124-0128 (complete 24 Oct despatch on 0124R-0128L + 25 Oct addendum on 0128R; 0124L docket of 10 Oct; docketed 24 Oct 1674 on 0132L); catalogue 4337",
+      "date": "1674-10-24",
+      "year": 1674,
+      "country": "Netherlands",
+      "route": "Adriaan Paets (Dutch ambassador, Madrid) -> Gaspar Fagel (Grand Pensionary, The Hague)",
+      "places": {
+        "from": "Madrid",
+        "to": "The Hague"
+      },
+      "language": "Dutch",
+      "pages": 9,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Scans 0124R-0128R carry no contemporary decipherment, and no glossed duplicate exists in inv. 385.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 1818,
+        "distinct": 80,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_1674-10-24.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Nationaal Archief IIIF scans NL-HaNA_3.01.18_385_0124 through 0128 (2000 px high-resolution crops; CC0 1.0 Public Domain)",
+        "image_quality": "good",
+        "notes": "89 numeric runs (1,818 code groups, 80 distinct) covering 100% of all nine pages (0124R-0128R), with 2x-3x zoomed image re-checks on all 13 initial anomalies (VERIFY.md). No human has checked the scans."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "nomenclator"
+    ],
+    "summary": "Four monoalphabetic numeric letter alphabets switched by section via single-digit indicators (6: 10-32 forward; 3: 10-32 shifted; 5: 33-55 forward; 1: newly recovered Alphabet F 70=a, 100=c..109=n, 90=o..99=y) with period-separated words plus 3-digit nomenclator codes. No homophones within a section.",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "1-3",
+      "separation": "mixed"
+    },
+    "distinct_symbols": 80,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true,
+      "entries": 14,
+      "kinds": [
+        "names",
+        "titles",
+        "places",
+        "common words"
+      ],
+      "unread_groups": 1
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "kept",
+    "sibling_key": "Same monoalphabetic-by-section system as targets/paets1673_feb/ (4332), targets/paets1673_mar/ (4333), targets/paets1674_oct/ (4336), targets/paets1675_feb/ (4339), targets/paets1675_mar/ (4340), and targets/paets1675_jun/ (4341), extended here with newly recovered Alphabet F (indicator 1)."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "No contemporary decipherment on scans 0124R-0128R and no glossed duplicate in inv. 385; no printed edition found. Thirteen of the 14 three-digit codes are attested by contemporary glosses on sibling Paets letters in inv. 385.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "minimumnz (contributor) directed the AI sessions that transcribed all nine pages (0124R-0128R), applied Alphabets A-C and 13 sibling-glossed codes, recovered Alphabet F (indicator 1) on 0125R, ran 2x-3x zoomed re-checks, and produced the Dutch reading and English translation.",
+    "tools": [
+      "decode.py (stateful deterministic key application)",
+      "Nationaal Archief IIIF crops"
+    ],
+    "models": [
+      "LLM vision and cryptanalysis sessions"
+    ],
+    "first_date": "2026-12-08",
+    "last_date": "2026-12-08"
+  },
+  "solution": [
+    {
+      "date": "2026-12-08",
+      "kind": "access",
+      "what": "Downloaded Nationaal Archief IIIF scans NL-HaNA_3.01.18_385_0124 through 0128 at 2000 px.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "sibling key",
+      "what": "Applied Paets's Alphabets A (6), B (3), and C (5) plus 13 contemporarily glossed sibling codes from inv. 385 (all 176 scans 0001-0176 inspected).",
+      "technique": [
+        "key matching"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "hypothesis",
+      "what": "Recovered Alphabet F (indicator 1: 70=a, 100=c..109=n, 90=o..99=y) from the 32-word cipher passage on scan 0125R (19 distinct letters attested in continuous Dutch diplomatic prose).",
+      "technique": [
+        "key-structure hypothesis",
+        "contextual inference"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "verification",
+      "what": "Second-pass 2x-3x zoomed image re-checks on all 13 initial anomalies across 0124R-0128R (VERIFY.md).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "verification",
+      "what": "Maintainer review, round 23: 351 cipher words, 2 holes (1 code, 1 slip), 349 sure, 0.9943, recounted from the reading; the reading-audit counter gives 393 words read and 2 holes (393 of 395), 0.995. decode.py reproduces the decryption (89 runs, 1,818 groups, 80 distinct). The inv. 385 sweep rests on the contributor's record (archive not reachable from the review); the code values agree across the seven Paets folders. Read, method read with known key (A, B, C unchanged and 13 code values from sibling glosses; F, about 9% of the cipher words, recovered here from the ciphertext). first_break removed and 'contemporary decipherment' taken off the verification list. The retry line was missing and is added.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "partial",
+    "method": "read with known key",
+    "method_basis": "Paets's Alphabets A, B, and C (indicators 6, 3, 5) and 13 contemporarily glossed sibling codes from inv. 385, extended with newly recovered Alphabet F (indicator 1, 19 attested letters on 0125R), decode 349 of 351 cipher words across all nine pages (0.9943); 1 unglossed 3-digit code (336) and 1 single-letter slip ([h]et) remain holes. All 176 scans of inv. 385 have been checked.",
+    "contribution": [
+      "key extended or corrected",
+      "transcription"
+    ],
+    "verification": [
+      "key confirms",
+      "historical consistency"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "minimumnz",
+        "role": "solution",
+        "note": "complete 9-page transcription of scans 0124R-0128R (89 runs, 1,818 tokens), recovery of Alphabet F (indicator 1), application of Alphabets A-C and 13 sibling-glossed codes, Dutch reading with italic cipher markup, and English translation",
+        "date": "2026-12-08",
+        "source": "https://github.com/minimumnz",
+        "published": false
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "contemporary interlinear glosses on sibling 1673-1675 Paets letters in inv. 385 attesting 13 nomenclator codes (137, 160, 255, 263, 308, 312, 323, 364, 366, 390, 397, 401, 404)",
+        "date": "1673",
+        "published": false
+      }
+    ],
+    "texts": [
+      {
+        "doc": "1674-10-24",
+        "label": "24 October 1674 despatch + 25 October addendum on scans 0124R-0128R (89 cipher runs)",
+        "transcription": "transcription_1674-10-24.txt",
+        "decryption": "decryption_1674-10-24.txt",
+        "reading": "reading_1674-10-24.md",
+        "translation": "translation_1674-10-24.md",
+        "language": "nl",
+        "state": "read",
+        "cipher_markup": "*",
+        "summary": "Paets reports Imperial Ambassador's assessment that peace on the Treaty of the Pyrenees is impossible without settling for Franche-Comte alone, urges cultivating Charles II and Parliament, exposes Spanish judicial corruption and bribery over the confiscated ship de Nathan, defends Tromp's fleet withdrawal from Catalonia, reports Madrid's reaction to the lifting of the siege of Oudenaarde, and adds a 25 Oct postscript on the Queen Regent's complaints.",
+        "read_share": 0.9943,
+        "cipher_words": 351,
+        "holes": 2,
+        "note": "Counted strictly over *italicized* cipher words in reading_1674-10-24.md (each *{code}* counts as 1 cipher word): 349 sure cipher words of 351 (0.9943). Two holes: 1 unglossed 3-digit code ([336]) + 1 single-letter encipherer slip ([h]et). Zero untranscribed pages.",
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude (maintainer review, 8 Dec 2026)",
+          "date": "2026-12-08",
+          "reader_kind": "model",
+          "note": "Read as sentences by the maintainer review (a model): continuous Dutch across 0124R-0128R, the Alphabet F passage included; only one code and one slip are holes."
+        }
+      }
+    ],
+    "key_file": "key.tsv",
+    "notes": "Catalogue 4337 (NL-HaNA 3.01.18 inv. 385, scans 0124-0128). 100% of all nine pages transcribed in full, Alphabet F (indicator 1) newly recovered, and all 176 scans of inv. 385 inspected.",
+    "fraction_read": 0.9943,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "reading_1674-10-24.md: 349 sure *italicized* cipher words of 351 (2 holes: 1 unglossed 3-digit code + 1 encipherer slip)",
+    "codes_open": {
+      "open": 1,
+      "total": 14,
+      "tokens_open": 1
+    },
+    "gaps": [
+      {
+        "item": "1 unglossed 3-digit nomenclator code, 336 (1 occurrence)",
+        "blocker": "open-codes",
+        "detail": "all 176 scans (0001-0176) of inv. 385 inspected; 336 does not appear glossed anywhere in the inventory; probable value stays a hole"
+      }
+    ]
+  }
+}

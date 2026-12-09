@@ -1,0 +1,7 @@
+# 20 April 1675 · fols. 138–139v
+
+Sir, yesterday’s mail brought your two packets of 28 March/7 April and 14/4 April together. Both were endorsed as having reached Hamburg on the 15th of this month. We cannot understand where the one was delayed so long, especially at a season when the mails normally travel well.
+
+The king was pleased with the imperial letters of requisition you sent. He will know how to use them at the proper time and place. Yet the principles maintained in Holland give little reason to think that [188: the States General?] seriously mean to go to war with Sweden. They propose to declare war while reserving the freedom to trade there. Moreover, the Spanish minister at The Hague has let it be known that he has neither instructions nor money to contribute subsidies for His Majesty’s fleet.
+
+As soon as he learned this, the king instructed his ministers at The Hague to explain fully to [the States General] how unreasonable and harmful this would be to the common cause. We should soon hear what [the States General] finally decide. The Swedish ambassador here has handed in another draft, which he calls his ultimatum, though it differs little from the previous one. He is pressing hard for the king’s final terms in return, although he has been told that the counterproposal already contains them. It looks as though his request will be granted. He intends to send another express to Sweden to obtain his king’s final decision. I remain …

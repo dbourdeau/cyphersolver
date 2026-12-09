@@ -1,0 +1,213 @@
+{
+ "schema_version": 1,
+ "target": "menzel1633",
+ "title": "Menzel to Maximilian I of Bavaria, Hamburg, 23/13 September 1633 (BayHStA, Kurbayern Äußeres Archiv 2451, ff. 83-84): letter substitution, key recovered, pre-registered validation failed, 92.5% of the cipher words sure",
+ "documents": [
+  {
+   "id": "bayhsta-kaa2451-f83",
+   "read": "read in part",
+   "shelfmark": "Munich, Bayerisches Hauptstaatsarchiv, Kurbayern Äußeres Archiv 2451 ('Tomus 221'), ff. 83r-84r (enclosure in clear ff. 85-86)",
+   "date": "23/13 September 1633 (received 22 October 1633)",
+   "year": 1633,
+   "country": "Germany",
+   "route": "Menzel, Bavarian correspondent at Hamburg -> Maximilian I, Elector of Bavaria, Munich",
+   "places": {
+    "from": "Hamburg",
+    "to": "Munich"
+   },
+   "language": "German",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment with the letter (Bierther: 'Auflösung fehlt'). A contemporary résumé by Richel is cited by Bierther (Geheimer Rat 195; Kschw 5988/3 fol. 15); not seen.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 413,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "scans ordered from the Bayerisches Hauptstaatsarchiv (order 5878/2026) for private use; not published",
+    "image_quality": "good",
+    "notes": "Two passes (Claude Opus 5.5 agents, the second blind), 5 disagreements arbitrated at x2 (validation/ARBITRAGE.tsv); line ends of f. 83v lost in the gutter. Not checked by a person. tokens = cipher words, not letters."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "homophonic"
+  ],
+  "summary": "Simple substitution: each letter one number of one or two digits (1-9, 10-29), written run together inside each cipher word; cipher words separated by commas among clear words; one homophone (a = 1 or 2); 22 unresolved; no nomenclator, names spelled out.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "1-2",
+   "separation": "contiguous"
+  },
+  "distinct_symbols": 26,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Bierther, Briefe und Akten N.F. II/8 (1982), p. 405 (note): 'größtenteils in Chiffre, deren Auflösung jedoch fehlt'; Richel's résumé (Geheimer Rat 195) not seen. catalogue.json lead 2191 (open, no target), research/leads.json, targets, DECODE: nothing (4 Dec 2026).",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Brice Dudout chose the target, ordered the scans from the BayHStA and set the rules (frozen rule, blind second pass, held-out page, pre-registered measure, 95 % rule). AI agents transcribed, recovered the key, decoded, counted, translated and wrote up. No person has checked the transcription, the key or the reading.",
+  "models": [
+   "Claude Opus 5.5 (Anthropic, claude-opus-5-5), agents run by Brice Dudout: both transcription passes, key, decoding, counts, translation, write-up"
+  ],
+  "first_date": "2026-12-04",
+  "last_date": "2026-12-04"
+ },
+ "solution": [
+  {
+   "date": "2026-12-04",
+   "kind": "access",
+   "what": "Scans of Kurbayern Äußeres Archiv 2451 ff. 83-86 ordered from the BayHStA (order 5878/2026) for private use; not published.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "transcription",
+   "what": "Rule frozen and timestamped (freetsa 12:30:01 GMT) before two passes: A by the main agent, B by a second agent working blind; 382 groups agree exactly, 5 disagreements settled at x2 (ARBITRAGE.tsv); arbitrated transcription frozen (freetsa 12:42:17 GMT). f. 84r set aside for validation before any key.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "beam/DP decoding",
+    "language-model scoring",
+    "contextual inference"
+   ],
+   "what": "Key on ff. 83r-83v only: annealing, then corrections from the clear context; segmentation of the run-together units by beam search with a 5-gram model of 17th-century German.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "One pre-registered measurement (freetsa 12:47:04 GMT) on the 30 groups of f. 84r: share of decodings found in a frozen lexicon M = 0.733 vs 200 permuted keys max 0.100 (mean 0.011); threshold M >= 0.85 and >= max + 0.30 not met. Misses are correct German words absent from the lexicon (Dresden, Landgraff, Hollander, Paderborn, Succurs...). Not re-measured.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Whole letter decoded with the frozen key and counted (sure words only): 413 cipher words, 382 sure, 7 probable, 22 restored (gutter of f. 83v), 2 unresolved = 0.925 (letters 0.935).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "literature search",
+   "what": "Bierther II/8 p. 405 (note, extracts); catalogue.json, leads.json, targets, DECODE, Cryptiana: no decipherment. Richel's résumé not seen.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "verification",
+   "what": "Write-up pass (round 9): page, results, reveal and key-web entries written from NOTES and profile; Transcription doubts section added to NOTES from validation/ARBITRAGE.tsv and decryption.tsv; no new measurement, the failed test stands.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Letter substitution with digits run together inside each cipher word; key recovered on ff. 83r-83v from the cipher with the clear context, frozen, then applied unchanged to f. 84r. The pre-registered validation on f. 84r failed (0.733 < 0.85).",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.925,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decryption.tsv: 413 cipher words, 382 sure, 7 probable, 22 restored, 2 unresolved; sure words only (rule #728). Under 95 %, so read in part. f. 83r alone 157/163 = 0.963 (split made after the counts, information only).",
+  "first_break": false,
+  "verification": [
+   "none"
+  ],
+  "validation": {
+   "date": "2026-12-04",
+   "verdict": "fail",
+   "notes": "Contributor's pre-registered held-out test (not docs/_validate.py): one measurement on f. 84r (30 groups, never decoded before the freeze): M = 0.733 vs 200 permuted keys max 0.100 (mean 0.011); pass required M >= 0.85 and M >= max + 0.30. The misses are correct German absent from the frozen lexicon; not re-measured. A new sample is needed."
+  },
+  "provenance": "project",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "cipher transcribed in two passes (Claude Opus 5.5 agents, one blind), key recovered and the letter decoded (92.5 % of the cipher words sure); pre-registered validation failed (0.733 < 0.85); not checked by a person. Scans: Bayerisches Hauptstaatsarchiv, Kurbayern Äußeres Archiv 2451 (order 5878/2026), not reproduced.",
+    "date": "2026-12-04"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "f. 83v: 22 words at the line ends restored, lost or cut in the gutter; a flat view has been requested from the BayHStA",
+    "blocker": "needs-physical-access"
+   },
+   {
+    "item": "number 22 without a value; group '14' on f. 83r (perhaps 'ad') and '167' on f. 83v unresolved",
+    "blocker": "too-short"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "bayhsta-kaa2451-f83",
+    "label": "Menzel to Maximilian I, Hamburg, 23/13 Sept 1633",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.tsv",
+    "reading": "reading.md",
+    "cipher_markup": "CAPS",
+    "clear_markup": "«»",
+    "translation": "translation.md",
+    "language": "de",
+    "state": "read in part",
+    "read_share": 0.925,
+    "summary": "News from Hamburg for the Elector of Bavaria: Elizabeth Stuart asks the King of Denmark for money for the Palatine cause against Bavaria; England's envoy obtains a Danish promise of 20,000 Reichsthaler a month and asks Hamburg, Lübeck and Bremen for an advance; Oxenstierna and the Upper circles reject the peace points and threaten Saxony; Arnim goes to Oxenstierna at Frankfurt; the convention of Lübeck is closed by Rasche and Salvius; the Landgrave of Hesse receives Westphalia as a Swedish fief and has occupied Paderborn.",
+    "note": "413 cipher words: 382 sure, 7 probable, 22 restored (gutter of f. 83v), 2 unresolved. Key not validated (pre-registered measure 0.733 < 0.85). AI work, not checked by a person.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Opus 5.5 (for Brice Dudout)",
+     "reader_kind": "model",
+     "independent": false,
+     "date": "2026-12-04",
+     "note": "reading.md read as German sentences against the clear context, 4 Dec 2026: f. 83r and f. 84r read fluently; f. 83v coherent but its line ends rest on 21 restored words. Grade B: read in part (0.925), key not validated, no person has checked it. Recorded by the agent that wrote the folder; not independent."
+    }
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image or derivative in the repository: the BayHStA scans (order 5878/2026) are for private use. Credit: Bayerisches Hauptstaatsarchiv, Kurbayern Äußeres Archiv 2451 (order 5878/2026). Transcription and reading by Claude Opus 5.5 agents (claude-opus-5-5), not checked by a person. A view of the gutter of f. 83v has been requested; the folder will be completed when it arrives. Key licence CC BY 4.0."
+ }
+}

@@ -1,0 +1,71 @@
+[
+ {
+  "year": 1663,
+  "date": "1663",
+  "title": "Anonymous letter from Łańcut, partly in cipher",
+  "correspondents": "Unknown sender → unknown recipient",
+  "place": "Łańcut, Poland",
+  "language": "Polish",
+  "region": "Poland-Lithuania",
+  "period": "1651-1700",
+  "repository": "agad",
+  "shelfmark": "Archiwum Główne Akt Dawnych, Archiwum Tyzenhauzów, 1/351/0/7/G 808",
+  "folio_note": "Two pages total. The archive does not specify the length of the cipher portion.",
+  "cls": "C",
+  "status": "The archive describes a letter from Łańcut partly in cipher and lists both correspondents as unknown. The item has no online scans, and no published reading or matching record was found.",
+  "why": "The letter originates in Łańcut in a year when the town appears in the cipher correspondence of the Lubomirski circle. Its sender and subject remain to be established.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 3,
+  "score_note": "The finding aid gives no ciphertext length, alphabet or correspondents. A same-year Polish cipher key survives from a different fonds and can be checked if the manuscript shows similar numerical encipherment.",
+  "verify": "Obtain both pages and check address, dateline, cipher extent and any gloss. If the cipher uses two-digit numbers, compare it with Wąsowicz's 1662–1663 key and check for a duplicate before attempting a fresh reading.",
+  "access": "archive",
+  "source": "Archiwum Główne Akt Dawnych item-level finding aid",
+  "seen": "finding aid",
+  "links": [
+   {
+    "label": "AGAD item record",
+    "href": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17873036"
+   },
+   {
+    "label": "Wąsowicz–Lubomirski readings and key",
+    "href": "https://cyphersolver.com/wasowicz1662.html"
+   }
+  ],
+  "vetting": {
+   "date": "2026-12-06",
+   "by": "dbourdeau, Codex archival research",
+   "seen": {
+    "kind": "not online",
+    "where": "AGAD public item record 17873036, 1/351/0/7/G 808. No scans and no microfilm listed.",
+    "extent": "The archive lists two manuscript pages, in Polish. The ciphered portion is not quantified.",
+    "cipher": "The archive describes it as ‘List pisany w części szyfrem - z Łańcuta’ (letter partly written in cipher, from Łańcut). No decipherment is mentioned. Images were unavailable."
+   },
+   "prior_art": {
+    "decode": "DECODE and indexed DECODE searches by archive shelfmark, Tyzenhauz, Lancut and Łańcut gave no matching record. The known DECODE Wąsowicz letters belong to the Krzeszowice Potocki fonds in the National Archives in Kraków.",
+    "tomokiyo": "Cryptiana and Cryptoole searches for Tyzenhauz, Łańcut and Lancut returned no matching letter or reading.",
+    "lasry": "George Lasry's list GL.htm has no Tyzenhauz match. Searches pairing Lasry with the shelfmark, Łańcut and the year found no study of this letter.",
+    "edition": "Searches for the shelfmark, the archive's description and the 1663 date found the item record and neighbouring inventory entries. No printed edition of this letter was located.",
+    "literature": "Polish and English searches on Łańcut and enciphered correspondence in 1663 found the published project readings of Wąsowicz's different letters and historical context on the Lubomirski family. Neither attributes or quotes this AGAD manuscript."
+   },
+   "key_check": "No key is described for this document. The Wąsowicz–Lubomirski alphabet R7501 is recorded as a comparison candidate from a different fonds with an overlapping place and year. It was not tested on this manuscript.",
+   "duplicates": "known.py found no hit for 1/351/0/7/G 808, Tyzenhauz or Łańcut. The separately published Wąsowicz texts are in ANK AKPot 3227. Their 5 May 1663 letter reports the Marshal at Łańcut while the author writes from the court, and the 9 December letter is dated at Jarosław. No match for a letter originating at Łańcut was found, though comparison of opening words is pending access.",
+   "searches": [
+    {
+     "query": "Tyzenhauzów G 808 Łańcuta 1663 szyfr list",
+     "result": "AGAD item record and the related series finding aid. No edition or decipherment."
+    },
+    {
+     "query": "Łańcut 1663 cipher letter Lubomirski Wąsowicz decipher",
+     "result": "The published Wąsowicz series mentions Łańcut in reports from elsewhere. No match to the AGAD record."
+    },
+    {
+     "query": "site:cryptiana.web.fc2.com Łańcut Lancut Tyzenhauz cipher",
+     "result": "No matching item."
+    }
+   ],
+   "verdict": "open"
+  },
+  "needs_archive_scan": "yes"
+ }
+]

@@ -528,10 +528,11 @@
   ],
   "attack": "key from archive",
   "first_date": "2026-11-05",
-  "last_date": "2026-11-06",
+  "last_date": "2026-12-03",
   "human_role": "Brice Dudout obtained the scans, set the rules (protocols hashed before each step, threshold fixed in advance, clears of the time kept unopened) and answered blind shape plates on single digits (shapes only). AI agents transcribed the key and the despatches, tested the key, read and summarised. No human palaeographer checked the transcription or the readings.",
   "models": [
-   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
+   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout",
+   "Fable (Anthropic API): independent key proposal and measuring tool for table 9933 (dudout/9933/, 11 Nov 2026), counted as probable beyond the measured key"
   ]
  },
  "solution": [
@@ -567,6 +568,39 @@
    "kind": "verification",
    "what": "Full-texts audit: a summary added to each of the 14 outcome.texts entries, condensed from the English summaries of translation.md (5-6 Nov 2026, from the readings); nothing new was read.",
    "result": "worked"
+  },
+  {
+   "date": "2026-11-05",
+   "kind": "transcription",
+   "what": "Table 9933: despatches Z3-48 (30 Nov 1787, 736 groups) and Z3-53 (18 Dec 1787, 2,316 groups) transcribed before the AKP 269 clears were opened; Z3-53 with Brice Dudout's corrections (dudout/9933/transcription/).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-11",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Independent key proposal by Fable (Anthropic API, lot 5) for table 9933 from six learning despatches aligned with their contemporary clears in AGAD AKP 269: 1,513 entries (350 sure, 539 probable, 624 restored by the subscript rule) and a closed list of nulls, frozen (dudout/9933/key/key9933_fable_lot5.tsv, SHA-256 bbe59468...3b73). Z3-48 and Z3-53 were held out from Fable, though both had served to train an earlier key (GEL9933) that was not measured on them.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-11-11",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "One pre-registered measure (dudout/9933/reading/PREREG-FABLE-LOT5.md, SHA-256 522d9483...a89ff7) of the frozen key on Z3-48 and Z3-53 against their AKP 269 clears, 200 shuffled keys per piece: words read strictly S = 0.725 and 0.706 (0.711 overall), characters 0.659, best shuffled S 0.013; threshold for VALIDATED 0.85: verdict PARTIAL. Both pieces are now spent.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "reading",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Reading v2 of Z3-48 and Z3-53 with Fable's extended key (247 more entries, given for reading, not measuring) folded in; words classed against the contemporary clear (sure = every letter under a key value identical to the clear): 2,183 words, 1,553 sure (0.711, the read share under the 19 Nov 2026 rule), 311 probable, 236 restored from the clear, 83 unresolved (README counts; the LECTURE-v2 outputs print 314 and 233). Five extended values that give a wrong letter (1241, 1671, 828, 2749, 483) and Fable's suggestion that tables 3865 and 9933 are one (0 of 263 shared groups agree with K3) were set aside. Read in part; the decryption reproduces from the key with tools/decode9933.py (checked in maintainer review, 3 Dec 2026).",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -579,9 +613,9 @@
    "sender or date identified",
    "catalogue correction"
   ],
-  "fraction_read": 0.818,
+  "fraction_read": 0.781,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Daniel's rule (certain + probable; restored words excluded), counted by script on reading/*.md: 7040 words, 5499 certain, 256 probable, 4 restored, 1281 unresolved = 5755/7036 = 81.8%; per piece 0.696-0.905.",
+  "fraction_read_source": "Sure words only (the 19 Nov 2026 rule; changed from certain + probable = 81.8% on 3 Dec 2026), counted by script on reading/*.md (code 444 pieces only; table 9933 is a separate key, counted apart at 0.711): 7040 words, 5499 certain, 256 probable, 4 restored, 1281 unresolved = 5499/7040 = 78.1%; per piece 0.696-0.905 before this change.",
   "verification": [
    "statistical test",
    "historical consistency"
@@ -611,6 +645,13 @@
     "role": "pointer",
     "note": "catalogue entries 415/416 and the deboli1788-1791 work and texts",
     "date": "2026-10-21"
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "table 9933: Z3-48 and Z3-53 transcribed, Fable's key measured once (PARTIAL, 0.711) and the two despatches read in part (dudout/9933/)",
+    "date": "2026-12-03",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1207"
    }
   ],
   "gaps": [
@@ -627,7 +668,7 @@
    {
     "item": "pieces in tables 9933, 3865, 12282 and code 4000",
     "blocker": "no-key-material",
-    "detail": "no key of the time found; tables being learned on pairs with AKP 269"
+    "detail": "no key of the time found; tables being learned on pairs with AKP 269. Table 9933: Z3-48 and Z3-53 read in part with Fable's partial key (dudout/9933/, 1,553 of 2,183 words sure); the other 17 pieces in 9933 not attempted, and a new key test needs other held-out 9933 despatches with clears in AKP 269"
    }
   ],
   "texts": [

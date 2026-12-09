@@ -1,0 +1,369 @@
+key v6.4 build report, tag v8, order model syll_init, protect 4, P folders asked: 66,83,96,111,121,131,151,160,180,188,214,224,236, ledger despatches left out: none; reading contexts: LEFT OUT (--noread); script scripts/build_v6_4.py (E1-E9 in its head)
+own part transcription/v62parts/No199_p1.txt: ok
+own part transcription/v62parts/No202_p2.txt: ok
+P folders (FREEZE.txt check = md5 of the align file as listed in FREEZE.txt against the file on disk; and against key_v6_2_inputs.txt):
+  P66: FREEZE verifies (md5 d0801ee30cc160a416eba31aae186fa7): ok
+  P71: not in the list given, skipped
+  P83: FREEZE verifies (md5 2a2407a29f73542c652819f974fbd9d6): ok
+  P96: FREEZE verifies (md5 d0eb0440a3201cbcbd77244b938ae34f): ok
+  P111: FREEZE verifies (md5 eef24b30faee7ef0ebbd3384b2b5081e): ok
+  P121: FREEZE verifies (md5 c226cacf33b33916db97ac4f659d4511): ok
+  P131: FREEZE verifies (md5 60019ed5994e3a5cd3c5e6a562ef0e80): ok
+  P151: FREEZE verifies (md5 1505a97aef236b2405edf08e3d19ed0d): ok
+  P160: FREEZE verifies (md5 993bf05431d2fd9a88b13e3f0f73d3d4): ok
+  P180: FREEZE verifies (md5 4b066c7e456280c8801cafb9ed21c1cc): ok
+  P188: FREEZE verifies (md5 38e03c3855ebda2d453f39640c08089b): ok; ADDENDUM.md verifies, 2 tokens applied as X
+  P214: FREEZE verifies (md5 5f324e65c750aef45e5d847095fd076d): ok
+  P224: FREEZE verifies (md5 a78ce3f7a8f72e7c8cae22aed5e5122f): ok
+  P236: FREEZE verifies (md5 d93890d362d7d8387727591cdbfe3642): ok
+token counts by old source (lines; tokens; used S/P/T; X left out; N left out; unsure group left out; malformed):
+  v5                     lines  105  tokens  1382  used  1216  X   45  N  110  unsure  11  malformed 0
+  v61                    lines  151  tokens  2167  used  2097  X   19  N   48  unsure   3  malformed 0
+  own62:No199_p1         lines   20  tokens   286  used   274  X   12  N    0  unsure   0  malformed 0
+  own62:No202_p2         lines   39  tokens   506  used   483  X   11  N   12  unsure   0  malformed 0
+  P66                    lines   89  tokens  1009  used   977  X   30  N    2  unsure   0  malformed 0
+  P83                    lines   52  tokens   703  used   686  X   10  N    7  unsure   0  malformed 0
+  P96                    lines   76  tokens  1022  used   998  X   13  N   11  unsure   0  malformed 0
+  P111                   lines   38  tokens   455  used   437  X   10  N    8  unsure   0  malformed 0
+  P121                   lines   65  tokens   846  used   813  X    9  N   24  unsure   0  malformed 0
+  P131                   lines   38  tokens   472  used   457  X    7  N    8  unsure   0  malformed 0
+  P151                   lines   58  tokens   708  used   678  X   19  N   11  unsure   0  malformed 0
+  P160                   lines   60  tokens   747  used   729  X   12  N    6  unsure   0  malformed 0
+  P180                   lines   32  tokens   437  used   422  X    6  N    9  unsure   0  malformed 0
+  P188                   lines   20  tokens   249  used   239  X    6  N    4  unsure   0  malformed 0
+  P214                   lines   61  tokens   701  used   685  X   11  N    5  unsure   0  malformed 0
+  P224                   lines   69  tokens  1066  used  1040  X    8  N   18  unsure   0  malformed 0
+  P236                   lines   29  tokens   491  used   479  X    4  N    8  unsure   0  malformed 0
+  TOTAL old (v6.2)       lines 1002  tokens 13247  used 12710  X  232  N  291  unsure  14  malformed 0
+not in the token counts above: [del] tokens skipped 2 (P66); P66 unaligned tail dropped 352 tokens. Inside the counts: P96 S tokens read as P 723; P188 addendum tokens set to X 2
+NEW EVIDENCE by despatch (scored groups = all groups less stops and marks; used = hit + slot + hand; left out = unsure + N + X):
+  No 108: scored groups 864 = hit 687 + slot 76 (no v6.2 value 39, valued but unmatched 37) + hand 7 + unsure 46 + N 21 + X 27; stops and marks skipped 53
+     no slot given: no clear text between the hits 6; run before the first or after the last hit 9; run of n groups 33
+  No 162: scored groups 572 = hit 461 + slot 49 (no v6.2 value 19, valued but unmatched 30) + hand 3 + unsure 21 + N 17 + X 21; stops and marks skipped 35
+     no slot given: no clear text between the hits 5; run before the first or after the last hit 7; run of n groups 26
+  No 185: scored groups 733 = hit 615 + slot 57 (no v6.2 value 33, valued but unmatched 24) + hand 2 + unsure 17 + N 20 + X 22; stops and marks skipped 46
+     no slot given: no clear text between the hits 10; run before the first or after the last hit 14; run of n groups 18
+  No 302: scored groups 313 = hit 255 + slot 15 (no v6.2 value 9, valued but unmatched 6) + hand 0 + unsure 13 + N 12 + X 18; stops and marks skipped 20
+     no slot given: inside the An closing cut 1; no clear text between the hits 5; run before the first or after the last hit 3; run of n groups 21
+  No 303: scored groups 381 = hit 325 + slot 24 (no v6.2 value 8, valued but unmatched 16) + hand 0 + unsure 14 + N 11 + X 7; stops and marks skipped 29
+     no slot given: clear text of n letters, over n 1; inside the An closing cut 2; no clear text between the hits 6; run of n groups 9
+  No 301: scored groups 403 = hit 357 + slot 27 (no v6.2 value 12, valued but unmatched 15) + hand 0 + unsure 7 + N 8 + X 4; stops and marks skipped 29
+     no slot given: no clear text between the hits 1; run before the first or after the last hit 4; run of n groups 7
+  No 70: scored groups 1105 = hit 912 + slot 78 (no v6.2 value 25, valued but unmatched 53) + hand 0 + unsure 39 + N 17 + X 59; stops and marks skipped 67
+     no slot given: no clear text between the hits 18; run before the first or after the last hit 3; run of n groups 55
+  No 309: scored groups 699 = hit 580 + slot 49 (no v6.2 value 15, valued but unmatched 34) + hand 0 + unsure 36 + N 8 + X 26; stops and marks skipped 54
+     no slot given: no clear text between the hits 6; run before the first or after the last hit 4; run of n groups 24
+  No 172: scored groups 618 = hit 515 + slot 51 (no v6.2 value 13, valued but unmatched 38) + hand 0 + unsure 20 + N 15 + X 17; stops and marks skipped 46
+     no slot given: no clear text between the hits 6; run before the first or after the last hit 9; run of n groups 16; touches a bracketed (doubtful) clear word 1
+  No 181: scored groups 387 = hit 332 + slot 18 (no v6.2 value 6, valued but unmatched 12) + hand 0 + unsure 3 + N 8 + X 26; stops and marks skipped 21
+     no slot given: no clear text between the hits 3; run before the first or after the last hit 11; run of n groups 20
+  No 187: scored groups 957 = hit 804 + slot 81 (no v6.2 value 24, valued but unmatched 57) + hand 0 + unsure 14 + N 19 + X 39; stops and marks skipped 69
+     no slot given: no clear text between the hits 7; run before the first or after the last hit 12; run of n groups 39
+  No 189: scored groups 563 = hit 488 + slot 45 (no v6.2 value 15, valued but unmatched 30) + hand 0 + unsure 8 + N 6 + X 16; stops and marks skipped 48
+     no slot given: no clear text between the hits 3; run before the first or after the last hit 13; run of n groups 6
+  No 192: scored groups 529 = hit 465 + slot 28 (no v6.2 value 6, valued but unmatched 22) + hand 0 + unsure 2 + N 13 + X 21; stops and marks skipped 35
+     no slot given: no clear text between the hits 4; run before the first or after the last hit 10; run of n groups 20
+  No 206: scored groups 192 = hit 176 + slot 8 (no v6.2 value 3, valued but unmatched 5) + hand 0 + unsure 1 + N 2 + X 5; stops and marks skipped 14
+     no slot given: no clear text between the hits 1; run before the first or after the last hit 2; run of n groups 4
+  No 208: scored groups 866 = hit 791 + slot 42 (no v6.2 value 13, valued but unmatched 29) + hand 0 + unsure 5 + N 9 + X 19; stops and marks skipped 73
+     no slot given: no clear text between the hits 9; run before the first or after the last hit 4; run of n groups 15
+  No 211: scored groups 525 = hit 477 + slot 30 (no v6.2 value 9, valued but unmatched 21) + hand 0 + unsure 1 + N 3 + X 14; stops and marks skipped 31
+     no slot given: no clear text between the hits 5; run of n groups 12
+  No 213: scored groups 368 = hit 326 + slot 28 (no v6.2 value 11, valued but unmatched 17) + hand 0 + unsure 3 + N 4 + X 7; stops and marks skipped 27
+     no slot given: no clear text between the hits 2; run before the first or after the last hit 3; run of n groups 6
+  No 215: scored groups 603 = hit 559 + slot 26 (no v6.2 value 13, valued but unmatched 13) + hand 0 + unsure 2 + N 8 + X 8; stops and marks skipped 44
+     no slot given: no clear text between the hits 1; run before the first or after the last hit 4; run of n groups 11
+  No 216: scored groups 757 = hit 694 + slot 41 (no v6.2 value 16, valued but unmatched 25) + hand 0 + unsure 4 + N 6 + X 12; stops and marks skipped 57
+     no slot given: no clear text between the hits 6; run before the first or after the last hit 2; run of n groups 9; touches a bracketed (doubtful) clear word 1
+  No 218: scored groups 430 = hit 378 + slot 24 (no v6.2 value 5, valued but unmatched 19) + hand 0 + unsure 3 + N 7 + X 18; stops and marks skipped 34
+     no slot given: no clear text between the hits 2; run before the first or after the last hit 8; run of n groups 15
+  No 222: scored groups 403 = hit 365 + slot 20 (no v6.2 value 6, valued but unmatched 14) + hand 0 + unsure 3 + N 4 + X 11; stops and marks skipped 34
+     no slot given: no clear text between the hits 6; run before the first or after the last hit 6; run of n groups 3
+  No 227: scored groups 630 = hit 571 + slot 39 (no v6.2 value 10, valued but unmatched 29) + hand 0 + unsure 3 + N 6 + X 11; stops and marks skipped 53
+     no slot given: no clear text between the hits 1; run before the first or after the last hit 6; run of n groups 10
+  No 228: scored groups 432 = hit 373 + slot 27 (no v6.2 value 9, valued but unmatched 18) + hand 0 + unsure 2 + N 9 + X 21; stops and marks skipped 29
+     no slot given: no clear text between the hits 3; run before the first or after the last hit 9; run of n groups 18
+  No 230: scored groups 666 = hit 602 + slot 42 (no v6.2 value 15, valued but unmatched 27) + hand 0 + unsure 2 + N 4 + X 16; stops and marks skipped 79
+     no slot given: no clear text between the hits 8; run before the first or after the last hit 1; run of n groups 11
+  No 232: scored groups 488 = hit 433 + slot 29 (no v6.2 value 8, valued but unmatched 21) + hand 0 + unsure 4 + N 8 + X 14; stops and marks skipped 34
+     no slot given: no clear text between the hits 7; run before the first or after the last hit 3; run of n groups 12
+  No 235: scored groups 1458 = hit 1301 + slot 86 (no v6.2 value 35, valued but unmatched 51) + hand 0 + unsure 3 + N 16 + X 52; stops and marks skipped 113
+     no slot given: no clear text between the hits 15; run before the first or after the last hit 7; run of n groups 45; touches a bracketed (doubtful) clear word 1
+  No 237: scored groups 860 = hit 777 + slot 51 (no v6.2 value 15, valued but unmatched 36) + hand 0 + unsure 0 + N 11 + X 21; stops and marks skipped 72
+     no slot given: no clear text between the hits 10; run before the first or after the last hit 7; run of n groups 14; touches a bracketed (doubtful) clear word 1
+  No 251: scored groups 548 = hit 485 + slot 41 (no v6.2 value 17, valued but unmatched 24) + hand 0 + unsure 2 + N 5 + X 15; stops and marks skipped 44
+     no slot given: clear text of n letters, over n 1; no clear text between the hits 2; run before the first or after the last hit 1; run of n groups 16
+  No 253: scored groups 679 = hit 626 + slot 29 (no v6.2 value 9, valued but unmatched 20) + hand 0 + unsure 3 + N 7 + X 14; stops and marks skipped 47
+     no slot given: no clear text between the hits 8; run before the first or after the last hit 2; run of n groups 11
+  No 254: scored groups 343 = hit 314 + slot 22 (no v6.2 value 7, valued but unmatched 15) + hand 0 + unsure 0 + N 5 + X 2; stops and marks skipped 25
+     no slot given: no clear text between the hits 2; run before the first or after the last hit 2; run of n groups 3
+  No 256: scored groups 441 = hit 391 + slot 24 (no v6.2 value 7, valued but unmatched 17) + hand 0 + unsure 0 + N 7 + X 19; stops and marks skipped 33
+     no slot given: no clear text between the hits 4; run before the first or after the last hit 2; run of n groups 17; touches a bracketed (doubtful) clear word 3
+  No 257: scored groups 558 = hit 505 + slot 33 (no v6.2 value 7, valued but unmatched 26) + hand 0 + unsure 2 + N 9 + X 9; stops and marks skipped 34
+     no slot given: no clear text between the hits 3; run before the first or after the last hit 14; run of n groups 1
+  No 210: scored groups 246 = hit 216 + slot 14 (no v6.2 value 4, valued but unmatched 10) + hand 0 + unsure 0 + N 5 + X 11; stops and marks skipped 17
+     no slot given: run before the first or after the last hit 10; run of n groups 6
+  No 217: scored groups 329 = hit 296 + slot 12 (no v6.2 value 2, valued but unmatched 10) + hand 0 + unsure 1 + N 9 + X 11; stops and marks skipped 27
+     no slot given: no clear text between the hits 9; run before the first or after the last hit 5; run of n groups 6
+  No 220: scored groups 548 = hit 499 + slot 36 (no v6.2 value 10, valued but unmatched 26) + hand 0 + unsure 6 + N 2 + X 5; stops and marks skipped 47
+     no slot given: run of n groups 7
+  No 234: scored groups 398 = hit 352 + slot 25 (no v6.2 value 5, valued but unmatched 20) + hand 0 + unsure 1 + N 6 + X 14; stops and marks skipped 31
+     no slot given: no clear text between the hits 2; run of n groups 18
+  No 85: scored groups 1662 = hit 1420 + slot 113 (no v6.2 value 47, valued but unmatched 66) + hand 0 + unsure 42 + N 30 + X 57; stops and marks skipped 99
+     no slot given: no clear text between the hits 22; run before the first or after the last hit 14; run of n groups 51
+  No 97: scored groups 660 = hit 570 + slot 40 (no v6.2 value 9, valued but unmatched 31) + hand 0 + unsure 19 + N 8 + X 23; stops and marks skipped 38
+     no slot given: no clear text between the hits 7; run before the first or after the last hit 11; run of n groups 13
+  No 155: scored groups 324 = hit 272 + slot 22 (no v6.2 value 6, valued but unmatched 16) + hand 0 + unsure 8 + N 8 + X 14; stops and marks skipped 20
+     no slot given: no clear text between the hits 3; run before the first or after the last hit 4; run of n groups 14; touches a bracketed (doubtful) clear word 1
+  No 152: scored groups 927 = hit 767 + slot 81 (no v6.2 value 19, valued but unmatched 62) + hand 0 + unsure 35 + N 14 + X 30; stops and marks skipped 52
+     no slot given: no clear text between the hits 8; run before the first or after the last hit 8; run of n groups 28
+  No 157: scored groups 540 = hit 442 + slot 39 (no v6.2 value 9, valued but unmatched 30) + hand 0 + unsure 19 + N 12 + X 28; stops and marks skipped 33
+     no slot given: no clear text between the hits 6; run before the first or after the last hit 8; run of n groups 26
+  No 84: scored groups 608 = hit 507 + slot 40 (no v6.2 value 15, valued but unmatched 25) + hand 0 + unsure 19 + N 11 + X 31; stops and marks skipped 37
+     no slot given: no clear text between the hits 7; run before the first or after the last hit 12; run of n groups 23
+  No 72: scored groups 535 = hit 431 + slot 25 (no v6.2 value 9, valued but unmatched 16) + hand 0 + unsure 29 + N 17 + X 33; stops and marks skipped 39
+     no slot given: no clear text between the hits 10; run before the first or after the last hit 12; run of n groups 28
+  No 106: scored groups 885 = hit 758 + slot 73 (no v6.2 value 17, valued but unmatched 56) + hand 0 + unsure 12 + N 8 + X 34; stops and marks skipped 66
+     no slot given: no clear text between the hits 5; run before the first or after the last hit 5; run of n groups 32
+  No 117: scored groups 451 = hit 386 + slot 32 (no v6.2 value 9, valued but unmatched 23) + hand 0 + unsure 17 + N 5 + X 11; stops and marks skipped 37
+     no slot given: no clear text between the hits 6; run of n groups 10
+  No 149: scored groups 824 = hit 687 + slot 70 (no v6.2 value 21, valued but unmatched 49) + hand 0 + unsure 16 + N 15 + X 36; stops and marks skipped 60
+     no slot given: no clear text between the hits 8; run before the first or after the last hit 13; run of n groups 30
+  No 67: scored groups 304 = hit 246 + slot 12 (no v6.2 value 3, valued but unmatched 9) + hand 0 + unsure 26 + N 6 + X 14; stops and marks skipped 16
+     no slot given: no clear text between the hits 5; run before the first or after the last hit 6; run of n groups 9
+  No 86: scored groups 668 = hit 554 + slot 34 (no v6.2 value 10, valued but unmatched 24) + hand 0 + unsure 26 + N 18 + X 36; stops and marks skipped 48
+     no slot given: inside the An closing cut 2; no clear text between the hits 6; run before the first or after the last hit 5; run of n groups 41
+  No 150: scored groups 698 = hit 570 + slot 53 (no v6.2 value 11, valued but unmatched 42) + hand 0 + unsure 11 + N 22 + X 42; stops and marks skipped 38
+     no slot given: inside the An closing cut 7; no clear text between the hits 3; run before the first or after the last hit 3; run of n groups 51
+  No 153: scored groups 506 = hit 419 + slot 33 (no v6.2 value 7, valued but unmatched 26) + hand 0 + unsure 25 + N 10 + X 19; stops and marks skipped 31
+     no slot given: no clear text between the hits 1; run before the first or after the last hit 11; run of n groups 17
+  No 82: scored groups 599 = hit 506 + slot 38 (no v6.2 value 18, valued but unmatched 20) + hand 0 + unsure 19 + N 12 + X 24; stops and marks skipped 42
+     no slot given: no clear text between the hits 9; run before the first or after the last hit 11; run of n groups 16
+  No 88: scored groups 469 = hit 376 + slot 31 (no v6.2 value 8, valued but unmatched 23) + hand 0 + unsure 27 + N 6 + X 29; stops and marks skipped 21
+     no slot given: no clear text between the hits 4; run before the first or after the last hit 10; run of n groups 21
+  No 115: scored groups 551 = hit 467 + slot 33 (no v6.2 value 10, valued but unmatched 23) + hand 0 + unsure 19 + N 10 + X 22; stops and marks skipped 40
+     no slot given: no clear text between the hits 3; run before the first or after the last hit 5; run of n groups 24
+  No 130: scored groups 598 = hit 531 + slot 43 (no v6.2 value 12, valued but unmatched 31) + hand 0 + unsure 8 + N 1 + X 15; stops and marks skipped 49
+     no slot given: no clear text between the hits 5; run before the first or after the last hit 6; run of n groups 5
+  TOTAL new: scored groups 32701, used 30363 (hit 28212, slot 2139, hand 12), unsure 668, N 540, X 1130
+  ALL counted group tokens: old 13247 + new 32033 (unsure left out of the new count: 668) = 45280; used with a value: 12710 + 30363 = 43073
+hand proposals: entered as T contexts 643=ordonn- (1), 2073=ample (1), 2082=-ance (4), 1023=quo (2), 1377=subsides (1), 2213=-blo- (2), 3372=[stop] (1); not entered: 651 (rests on the doubtful group 645? and an unknown split); 1817 (clear word bracketed as doubtful ([Akerman?]) and the run ends in the doubtful group 373b?)
+READING CONTEXTS: left out (--noread)
+PRE-AUDIT codes (types) 2511: S 412, P 1056, T 765, N 278
+ALPHABETICAL AUDIT: bare S/P codes audited 1248; longest run by order model: plain 925, syll 1041, syll_ij 1055, syll_ij_uv 1051, syll_init 1046, syll_init_names 1007; model used: syll_init; longest run 1046; on no longest run: 143; protect threshold 4 (0 = off): kept and flagged 90; dropped to T: 53
+  out of run but kept (4 agreeing contexts of 5 seen) 1813	à	P
+  out of run but kept (7 agreeing contexts of 8 seen) 2038	cette	P
+  out of run but kept (11 agreeing contexts of 11 seen) 2061	ajout-	S
+  out of run but kept (9 agreeing contexts of 11 seen) 2075	ame	P
+  out of run but kept (6 agreeing contexts of 8 seen) 2114	-ge-	P
+  out of run but kept (4 agreeing contexts of 5 seen) 2181	Allemagne	P
+  out of run but kept (22 agreeing contexts of 23 seen) 2186	Angleterre	S
+  out of run but kept (20 agreeing contexts of 21 seen) 2187	Anglois	S
+  out of run but kept (15 agreeing contexts of 28 seen) 2207	-bou-	P
+  out of run but kept (5 agreeing contexts of 7 seen) 2242	bruit	P
+  out of run but kept (11 agreeing contexts of 12 seen) 2245	but	P
+  out of run but kept (4 agreeing contexts of 4 seen) 2247	Bavière	S
+  out of run but kept (83 agreeing contexts of 88 seen) 2250	Berlin	S
+  out of run but kept (6 agreeing contexts of 7 seen) 2251	Bohême	P
+  out of run but kept (9 agreeing contexts of 20 seen) 2410	la	P
+  out of run but kept (12 agreeing contexts of 12 seen) 2417	commission	P
+  out of run but kept (8 agreeing contexts of 9 seen) 2426	com-	P
+  out of run but kept (8 agreeing contexts of 9 seen) 2718	Constantinople	P
+  out of run but kept (7 agreeing contexts of 7 seen) 2727	z	P
+  out of run but kept (4 agreeing contexts of 4 seen) 2756	de-	P
+  out of run but kept (70 agreeing contexts of 71 seen) 2830	deux	S
+  out of run but kept (46 agreeing contexts of 47 seen) 2845	dis-	S
+  out of run but kept (7 agreeing contexts of 7 seen) 2875	Dantzig	P
+  out of run but kept (5 agreeing contexts of 5 seen) 2880	Dimanche	P
+  out of run but kept (6 agreeing contexts of 7 seen) 2883	Dresde	P
+  out of run but kept (199 agreeing contexts of 235 seen) 3018	-s	S
+  out of run but kept (5 agreeing contexts of 16 seen) 3033	Elle	P
+  out of run but kept (10 agreeing contexts of 15 seen) 3146	évène-	S
+  out of run but kept (7 agreeing contexts of 7 seen) 3147	évêque	P
+  out of run but kept (7 agreeing contexts of 8 seen) 3150	évit-	P
+  out of run but kept (8 agreeing contexts of 10 seen) 3233	faut	P
+  out of run but kept (5 agreeing contexts of 5 seen) 3302	Frédéric	P
+  out of run but kept (12 agreeing contexts of 13 seen) 3303	Finckenstein	P
+  out of run but kept (5 agreeing contexts of 9 seen) 3328	est	P
+  out of run but kept (4 agreeing contexts of 5 seen) 20	He	P
+  out of run but kept (79 agreeing contexts of 83 seen) 53	j'ai	S
+  out of run but kept (245 agreeing contexts of 247 seen) 62	il	S
+  out of run but kept (5 agreeing contexts of 5 seen) 71	il_n'y_a_pas	P
+  out of run but kept (17 agreeing contexts of 17 seen) 115	-im	P
+  out of run but kept (70 agreeing contexts of 75 seen) 116	in-	S
+  out of run but kept (59 agreeing contexts of 61 seen) 134	-ir	S
+  out of run but kept (26 agreeing contexts of 29 seen) 136	Is-	P
+  out of run but kept (19 agreeing contexts of 24 seen) 141	-it	P
+  out of run but kept (6 agreeing contexts of 6 seen) 174	jusqu'à_présent	P
+  out of run but kept (10 agreeing contexts of 14 seen) 266	-li-	P
+  out of run but kept (12 agreeing contexts of 14 seen) 304	Léopol-	P
+  out of run but kept (17 agreeing contexts of 32 seen) 327	Majesté	S
+  out of run but kept (6 agreeing contexts of 10 seen) 420	Mrs	P
+  out of run but kept (10 agreeing contexts of 14 seen) 433	que	S
+  out of run but kept (28 agreeing contexts of 29 seen) 501	n'est	S
+  out of run but kept (18 agreeing contexts of 18 seen) 544	nous	S
+  out of run but kept (67 agreeing contexts of 72 seen) 546	-nt	S
+  out of run but kept (24 agreeing contexts of 25 seen) 632	-oient	S
+  out of run but kept (22 agreeing contexts of 24 seen) 653	os-	P
+  out of run but kept (5 agreeing contexts of 7 seen) 740	par-	S
+  out of run but kept (5 agreeing contexts of 6 seen) 752	perte	P
+  out of run but kept (11 agreeing contexts of 14 seen) 833	Prince	P
+  out of run but kept (22 agreeing contexts of 23 seen) 838	pré-	P
+  out of run but kept (5 agreeing contexts of 5 seen) 851	pré-	P
+  out of run but kept (13 agreeing contexts of 14 seen) 852	pri-	P
+  out of run but kept (6 agreeing contexts of 6 seen) 888	pû	S
+  out of run but kept (13 agreeing contexts of 13 seen) 1011	Potzdam	P
+  out of run but kept (19 agreeing contexts of 21 seen) 1033	-r	P
+  out of run but kept (42 agreeing contexts of 45 seen) 1040	qu'elle	S
+  out of run but kept (4 agreeing contexts of 5 seen) 1111	xion	P
+  out of run but kept (5 agreeing contexts of 5 seen) 1135	-rent	P
+  out of run but kept (26 agreeing contexts of 26 seen) 1158	-res	P
+  out of run but kept (5 agreeing contexts of 7 seen) 1201	réussi-	P
+  out of run but kept (9 agreeing contexts of 9 seen) 1203	-s-	P
+  out of run but kept (5 agreeing contexts of 5 seen) 1208	royaume	P
+  out of run but kept (4 agreeing contexts of 7 seen) 1332	situ-	P
+  out of run but kept (6 agreeing contexts of 26 seen) 1350	Her-	P
+  out of run but kept (34 agreeing contexts of 38 seen) 1368	-ss-	P
+  out of run but kept (30 agreeing contexts of 33 seen) 1371	-sse-	P
+  out of run but kept (5 agreeing contexts of 6 seen) 1372	-ssi-	P
+  out of run but kept (24 agreeing contexts of 24 seen) 1385	sujet	S
+  out of run but kept (12 agreeing contexts of 12 seen) 1413	Sacken	P
+  out of run but kept (26 agreeing contexts of 26 seen) 1414	Saxe	S
+  out of run but kept (20 agreeing contexts of 21 seen) 1420	Silésie	S
+  out of run but kept (10 agreeing contexts of 12 seen) 1424	Suède	P
+  out of run but kept (5 agreeing contexts of 6 seen) 1537	un	P
+  out of run but kept (83 agreeing contexts of 97 seen) 1550	-tz-	P
+  out of run but kept (5 agreeing contexts of 6 seen) 1554	uni-	P
+  out of run but kept (206 agreeing contexts of 211 seen) 1560	une	S
+  out of run but kept (4 agreeing contexts of 4 seen) 1582	-vra	P
+  out of run but kept (4 agreeing contexts of 4 seen) 1583	-vre	P
+  out of run but kept (9 agreeing contexts of 9 seen) 1624	vi	P
+  out of run but kept (13 agreeing contexts of 13 seen) 1720	Varsovie	P
+  out of run but kept (47 agreeing contexts of 47 seen) 1727	Vienne	S
+  out of run but kept (4 agreeing contexts of 6 seen) 1737	W-	P
+  dropped 2032	agi	P -> T	(2 contexts)
+  dropped 2232	d	P -> T	(4 contexts)
+  dropped 2345	cha-	P -> T	(2 contexts)
+  dropped 2412	le	P -> T	(9 contexts)
+  dropped 2720	de_la	P -> T	(8 contexts)
+  dropped 3002	-oel-	P -> T	(4 contexts)
+  dropped 3025	-dez	P -> T	(3 contexts)
+  dropped 3177	ex-	P -> T	(5 contexts)
+  dropped 3330	-gue	P -> T	(5 contexts)
+  dropped 3331	Gui	P -> T	(2 contexts)
+  dropped 3345	être	P -> T	(3 contexts)
+  dropped 3352	eu	P -> T	(2 contexts)
+  dropped 3368	Gd_General	P -> T	(7 contexts)
+  dropped 33	J'ai	S -> T	(3 contexts)
+  dropped 35	ici	P -> T	(4 contexts)
+  dropped 145	Italie	P -> T	(2 contexts)
+  dropped 208	au	P -> T	(5 contexts)
+  dropped 236	les	P -> T	(4 contexts)
+  dropped 237	lettre	P -> T	(12 contexts)
+  dropped 313	to	P -> T	(5 contexts)
+  dropped 346	nt	P -> T	(5 contexts)
+  dropped 357	Mté	P -> T	(2 contexts)
+  dropped 364	Mai	S -> T	(5 contexts)
+  dropped 387	on	P -> T	(7 contexts)
+  dropped 434	mon	S -> T	(3 contexts)
+  dropped 457	mon-	P -> T	(5 contexts)
+  dropped 534	-nonc-	P -> T	(2 contexts)
+  dropped 586	-som-	P -> T	(6 contexts)
+  dropped 621	8bre	P -> T	(2 contexts)
+  dropped 665	Ogiński	P -> T	(4 contexts)
+  dropped 1008	Potemkin	S -> T	(2 contexts)
+  dropped 1010	-cki	P -> T	(8 contexts)
+  dropped 1128	re-	P -> T	(4 contexts)
+  dropped 1138	-res	P -> T	(2 contexts)
+  dropped 1242	-ti-	P -> T	(6 contexts)
+  dropped 1246	savoir	P -> T	(10 contexts)
+  dropped 1258	So	P -> T	(2 contexts)
+  dropped 1262	tant	P -> T	(6 contexts)
+  dropped 1331	très	P -> T	(3 contexts)
+  dropped 1340	trouvé	P -> T	(7 contexts)
+  dropped 1344	soupçonn	P -> T	(5 contexts)
+  dropped 1351	-du	S -> T	(8 contexts)
+  dropped 1370	-ssa-	P -> T	(4 contexts)
+  dropped 1377	ve	P -> T	(8 contexts)
+  dropped 1383	sujet	P -> T	(5 contexts)
+  dropped 1422	Stockolm	P -> T	(3 contexts)
+  dropped 1543	Thorn	P -> T	(2 contexts)
+  dropped 1556	unique-	P -> T	(3 contexts)
+  dropped 1558	uns	P -> T	(3 contexts)
+  dropped 1561	utile	P -> T	(3 contexts)
+  dropped 1562	usage	P -> T	(2 contexts)
+  dropped 1602	-va-	P -> T	(2 contexts)
+  dropped 1617	veuille	P -> T	(4 contexts)
+lettered S/P codes 186; outside the initial letter of their neighbours (report only, not changed): 5: 257c=et 1203a=revo 1804e=zw 2222e=s_bar 2410b=Col-
+KEY AFTER AUDIT codes (types) 2511: S 407, P 1008, T 818, N 278
+codes by where seen (top 12): L85=49, v61=42, L70=28, L235=28, P66=25, L187=22, v5=22, L106=20, P121=20, L152=20, L237=18, L149=18
+AGAINST KEY v6.3 (1703 codes: S 392, P 477, T 710, N 124): v6.4 has 2511 codes: S 407 (+15), P 1008 (+531), T 818 (+108), N 278 (+154); S+P 1415 against 869 (+546)
+still present 1703, no longer present 0 (); new codes 808 (S 0, P 153, T 463, N 192; with a letter under the group 405)
+status changed 419 (raised 415, lowered 4): N->P 17, N->T 21, P->S 1, S->P 4, T->P 358, T->S 18
+S/P in v6.3 that are T or N in v6.4: 0: 
+values changed from v6.3 (normalised value differs): 74, of which S or P in v6.3 or in v6.4: 53 (every one listed):
+  2	v6.3 He-/T (1 contexts now)	-> v6.4 ha/P (2 contexts)	other: he	audit: kept
+  21	v6.3 -eu-/T (3 contexts now)	-> v6.4 heure/P (5 contexts)	other: eu	audit: kept
+  28	v6.3 honnête/T (1 contexts now)	-> v6.4 honnet/P (2 contexts)	other: ho|honne|honnete	audit: kept
+  46	v6.3 jor_Gene/T (1 contexts now)	-> v6.4 Jo/P (4 contexts)	other: jor gene	audit: kept
+  126	v6.3 jointes/T (1 contexts now)	-> v6.4 join-/P (8 contexts)	other: inter|joins|joint|jointes	audit: kept
+  136	v6.3 -mis-/T (2 contexts now)	-> v6.4 Is-/P (26 contexts)	other: mis|pris	audit: kept(out of run, protected)
+  171	v6.3 o-/T (1 contexts now)	-> v6.4 jusque/P (3 contexts)	other: o	audit: kept
+  181	v6.3 -kel/T (1 contexts now)	-> v6.4 Ke-/P (3 contexts)	other: kel	audit: kept
+  326	v6.3 nomm-/T (1 contexts now)	-> v6.4 magazin/P (2 contexts)	other: magazins|nomm|s magazins	audit: kept
+  383	v6.3 mauvaise/T (1 contexts now)	-> v6.4 matiere/P (3 contexts)	other: mauvaise|ni	audit: kept
+  465	v6.3 moyenn-/T (1 contexts now)	-> v6.4 moyen/P (5 contexts)	other: moyenn	audit: kept
+  517	v6.3 -neuf/T (1 contexts now)	-> v6.4 neuve/P (2 contexts)	other: neu|neuf	audit: kept
+  537a	v6.3 -now-/T (1 contexts now)	-> v6.4 -no-/P (2 contexts)	other: now	audit: not_audited
+  582	v6.3 -noi-/T (2 contexts now)	-> v6.4 oi/P (2 contexts)	other: eu|noi|voy	audit: kept
+  588	v6.3 -opér-/T (2 contexts now)	-> v6.4 -op-/P (5 contexts)	other: on|oper|pera	audit: kept
+  723	v6.3 parce_qu'ils/T (2 contexts now)	-> v6.4 parce_qu'il/P (3 contexts)	other: e par ce qu'il|par ce|par ce qu'il|parce qu'ils|parcequ'il|s parcequ'il	audit: kept
+  803	v6.3 Pologne/T (1 contexts now)	-> v6.4 Polonois/P (3 contexts)	other: pologne	audit: kept
+  810	v6.3 possessions/P (3 contexts now)	-> v6.4 possession/P (4 contexts)	other: ion|possessions	audit: kept
+  856	v6.3 prise/P (2 contexts now)	-> v6.4 -pris/P (8 contexts)	other: prise|prix	audit: kept
+  1110	v6.3 réfléchis/T (1 contexts now)	-> v6.4 réfléchi/P (2 contexts)	other: reflechie|reflechir|reflechis	audit: kept
+  1125	v6.3 relatif/P (3 contexts now)	-> v6.4 relati/P (10 contexts)	other: rela|relatif|s relati	audit: kept
+  1137	v6.3 rendu/T (3 contexts now)	-> v6.4 rend/P (7 contexts)	other: rendre|rendu|represente	audit: kept
+  1143	v6.3 répondu/T (1 contexts now)	-> v6.4 répan-/P (6 contexts)	other: repondu	audit: kept
+  1266	v6.3 con-/T (2 contexts now)	-> v6.4 Secrét-/P (3 contexts)	other: con	audit: kept
+  1280	v6.3 sentiment/P (4 contexts now)	-> v6.4 sentimens/P (6 contexts)	other: s sentimens|sent|senti mens|sentiment|sentiments	audit: kept
+  1325	v6.3 soy-/T (4 contexts now)	-> v6.4 soi/P (6 contexts)	other: soy	audit: kept
+  1473	v6.3 -tes/T (1 contexts now)	-> v6.4 terre/P (5 contexts)	other: ter|terres|tes	audit: kept
+  1564	v6.3 -venus/T (1 contexts now)	-> v6.4 us/P (13 contexts)	other: venus	audit: kept
+  1706	v6.3 Votre_Majesté/S (41 contexts now)	-> v6.4 VMté/S (73 contexts)	other: e|ee votre mte|jeste|sa majeste|v mte|votre majeste|votre mte|vraisemblable|vre majeste|vre mte	audit: kept
+  1734	v6.3 We-/T (1 contexts now)	-> v6.4 -wa-/P (7 contexts)	other: e va|we	audit: kept
+  1736	v6.3 -c/T (3 contexts now)	-> v6.4 Wi-/P (6 contexts)	other: c	audit: kept
+  2065	v6.3 aill-/T (1 contexts now)	-> v6.4 alli-/P (3 contexts)	other: agre|aill|s ali	audit: kept
+  2120	v6.3 articles/T (2 contexts now)	-> v6.4 article/P (5 contexts)	other: articles|e	audit: kept
+  2180	v6.3 ayent/T (2 contexts now)	-> v6.4 aye/P (3 contexts)	other: ayent|s aie|s aient	audit: kept
+  2223	v6.3 beau/T (1 contexts now)	-> v6.4 bas/P (2 contexts)	other: base|beau|communi	audit: kept
+  2242	v6.3 -it/T (1 contexts now)	-> v6.4 bruit/P (5 contexts)	other: it|les	audit: kept(out of run, protected)
+  2257	v6.3 Brunswick/P (2 contexts now)	-> v6.4 Brunsvic/S (9 contexts)	other: brunswick	audit: kept
+  2325	v6.3 celui/P (2 contexts now)	-> v6.4 cent/P (3 contexts)	other: 00|celui	audit: kept
+  2375	v6.3 avoir/T (2 contexts now)	-> v6.4 château/P (4 contexts)	other: avoir	audit: kept
+  2383	v6.3 cher-/T (1 contexts now)	-> v6.4 chez/P (7 contexts)	other: cher|s chez	audit: kept
+  2385	v6.3 frère/T (1 contexts now)	-> v6.4 -chiffre-/P (4 contexts)	other: frere	audit: kept
+  2428	v6.3 Comte/S (49 contexts now)	-> v6.4 Cte/P (51 contexts)	other: comte|cte d|le cte	audit: kept
+  2483	v6.3 copies/T (1 contexts now)	-> v6.4 copie/P (7 contexts)	other: copies|corps	audit: kept
+  2836	v6.3 digne/T (1 contexts now)	-> v6.4 dign-/P (3 contexts)	other: digne	audit: kept
+  2840	v6.3 directe/S (5 contexts now)	-> v6.4 direct-/P (22 contexts)	other: directe|direction	audit: kept
+  2848	v6.3 diverse/T (2 contexts now)	-> v6.4 divers/P (3 contexts)	other: diverse	audit: kept
+  3033	v6.3 éclate-/T (3 contexts now)	-> v6.4 Elle/P (5 contexts)	other: eclat|eclate|ecrit|elles|oigne	audit: kept(out of run, protected)
+  3063	v6.3 encore/S (3 contexts now)	-> v6.4 emporté/P (5 contexts)	other: encor|encore	audit: kept
+  3153	v6.3 -eux/P (4 contexts now)	-> v6.4 -euse/P (11 contexts)	other: eus|eux|se	audit: kept
+  3233	v6.3 faute-/T (1 contexts now)	-> v6.4 faut/P (8 contexts)	other: faute	audit: kept(out of run, protected)
+  3354	v6.3 gouverne-/T (1 contexts now)	-> v6.4 grâce/P (3 contexts)	other: eut|gouverne|gracieux	audit: kept
+  3355	v6.3 gracieux/S (2 contexts now)	-> v6.4 graci/P (6 contexts)	other: a gracieu|cieu|gracieu|gracieuses|gracieux	audit: kept
+  3413	v6.3 quatorze/T (1 contexts now)	-> v6.4 12/P (3 contexts)	other: quatorze	audit: not_audited
+values changed, T in both keys: 21: 100 indifférente -> s_in ; 466 Mr -> muni ; 671 -pa- -> Vice_Chancelier ; 744 promi- -> patriot- ; 1146 répon- -> repos ; 1213 -s -> vote ; 1246 sauroit -> savoir ; 1343 e_sort -> sorti ; 1351 très -> -du ; 1377 subsides -> ve ; 1383 succède -> sujet ; 1422 Stockholm -> Stockolm ; 2053 agrandissement -> isse ; 2117 arrêter -> Commission ; 2232 -bon- -> d ; 2752a dan -> den ; 3051 Electo- -> elle ; 3208 froi- -> huit ; 3284 frequente -> requent ; 3368 expédi- -> Gd_General ; 3370 : -> uë
+N in v6.3 with a value in v6.4: 38: 35=ici/T ; 47=-ju-/T ; 236=les/T ; 237=lettre/T ; 346=nt/T ; 387=on/T ; 472=Małachowski/T ; 513=néglig-/T ; 625=officier/P ; 628=ois/P ; 664=Oczakow/T ; 855=princip-/P ; 1284=tion/T ; 1324=Soeur/P ; 1336=somme/P ; 1345=souff/P ; 1357=une/T ; 1432=-ski/T ; 1445=-tra-/P ; 2006=-as-/P ; 2037=ailleurs/T ; 2088=chose/T ; 2103c=appl/T ; 2234=sa/T ; 2415=commende/T ; 2486=correspond-/P ; 2757=dans/P ; 2758=cembre/T ; 2787=dépense/P ; 2853a=-do-/T ; 2873=Dannemarc/T ; 3078=-ente/P ; 3140=étoient/P ; 3236=Femme/P ; 3424=22/P ; 3454=1775/P ; 3734=de/P ; 3803=des/T
+raised to S or P from T or N: 393 (value of one or two letters: 67; longer: 326); new codes that are S or P at once: 153: 16=Haye/P ; 26b=Hongr/P ; 48=jalou/P ; 57=jett-/P ; 60=jeune/P ; 66c=il_n'est/P ; 71d=il_n'y/P ; 80=impos-/P ; 82e=impre/P ; 87h=indé-/P ; 100a=indifferen/P ; 133a=ir/P ; 175=juste/P ; 212=Königsberg/P ; 257c=et/P ; 274=Lithuanie/P ; 376=mardi/P ; 376b=Mar/P ; 423a=mettr/P ; 423b=mett/P ; 437=modér-/P ; 464f=Mou/P ; 502=n'y/P ; 504=naiss-/P ; 603=ot/P ; 631=-oite-/P ; 640c=opin/P ; 682=pla-/P ; 747=pendant/P ; 748=pénétré/P ; 751a=per/P ; 754=perm-/P ; 755b=per/P ; 757=persiste/P ; 776=plaintes/P ; 777b=plais/P ; 801=politesse/P ; 813=posterieur/P ; 814a=pou/P ; 824b=pouv-/P ; 845=prêt/P ; 857=prix/P ; 860b=prob/P ; 862=procur-/P ; 1073=rappel/P ; 1074=ratifi-/P ; 1081b=recev-/P ; 1085b=Rec/P ; 1108a=redu/P ; 1111=xion/P ; 1124=relation/P ; 1134=ren-/P ; 1144=repon/P ; 1150=République/P ; 1154=Résid-/P ; 1165=ressource/P ; 1170=rétabli/P ; 1175=revanche/P ; 1203a=revo/P ; 1253=satisf-/P ; 1261c=scru/P ; 1271=-sel/P ; 1314=si_non/P ; 1315=sistème/P ; 1334=sollicit-/P ; 1337a=So/P ; 1348=Sour-/P ; 1374d=-sta-/P ; 1374e=St-/P ; 1375c=Ste/P ; 1375d=St/P ; 1452=-tru-/P ; 1461=tandis/P ; 1464=témoin/P ; 1468=-tend-/P ; 1482a=tie/P ; 1485=tir-/P ; 1515b=-tra-/P ; 1518a=trai/P ; 1524=tranquil-/P ; 1535=trois/P ; 1580=vœ-/P ; 1581=vu/P ; 1601=vaisseaux/P ; 1616=-vers-/P ; 1622=Vice/P ; 1632=vis/P ; 1633c=visi-/P ; 1708=Votre/P ; 1712=vous/P ; 1733=w-/P ; 1767=y/P ; 1804e=zw/P ; 2042=actes/P ; 2047=affect/P ; 2050=afin/P ; 2051a=ag/P ; 2054=agréable/P ; 2070=Ambassadeur/P ; 2084=année/P ; 2086a=an/P ; 2101=Août/P ; 2140=autant/P ; 2172a=av/P ; 2173=avoir/P ; 2227a=Bell/P ; 2228=besoin/P ; 2234a=Bor/P ; 2276=-cla-/P ; 2303=can/P ; 2318=céde/P ; 2325a=-cen-/P ; 2328=-cer/P ; 2334c=cham/P ; 2388b=cho/P ; 2402a=cin/P ; 2410=la/P ; 2413b=combi/P ; 2427=compt-/P ; 2446=congé/P ; 2471=contrac/P ; 2473=contraire/P ; 2476=contribue/P ; 2724=Czartoryski/P ; 2767=défi-/P ; 2780=demonstr/P ; 2782=dent-/P ; 2826b=dev/P ; 2827=dévoue-/P ; 2831=-dict-/P ; 2853=don/P ; 2862=-dresse/P ; 2880=Dimanche/P ; 3010=-ei-/P ; 3023=ex/P ; 3032=éclair-/P ; 3055=éloigne-/P ; 3062=emplo-/P ; 3100=enten-/P ; 3111=envi-/P ; 3120=erreur/P ; 3144a=etr/P ; 3206=Fre/P ; 3214=facile-/P ; 3231=favorables/P ; 3246=Fils/P ; 3270a=for/P ; 3276=fraix/P ; 3336=garant-/P ; 3360=gros-/P ; 3402=deux/P ; 3426=24/P ; 3430=27/P
+  of the raised codes, 374 had one old agreeing context (or none) and owe the second to the new despatches
+codes with more than one value seen: 782 (S/P among them: 681)
+lettered codes 720 (v6.3: 315)
+hand-proposal codes in the key: 643=ordonn-/P (other: -; v6.3 ordonn-/T) ; 2073=ample/P (other: -; v6.3 ample/T) ; 2082=-ance/P (other: an|ances|ane|ce|ence|fiance|rance|rence|rences; v6.3 -ance/P) ; 1023=quo/P (other: que; v6.3 quo/P) ; 1377=ve/T (other: sive|subsides; v6.3 subsides/T) ; 2213=-blo-/P (other: -; v6.3 -blo-/P) ; 3372=./T (other: -; v6.3 ./T)
+AGAINST KEY v6.4 (2049 codes: S 392, P 628, T 929, N 100): v7 has 2511 codes: S 407 (+15), P 1008 (+380), T 818 (-111), N 278 (+178); S+P 1415 against 1020 (+395)
+v6.4 codes not in v7: 148; new codes against v6.4: 610 (S 0, P 69, T 361, N 180; lettered 372)
+status changed against v6.4: 470: N->P 6, N->T 12, P->N 4, P->S 1, P->T 42, S->P 4, T->N 12, T->P 371, T->S 18
+values changed from v6.4: 94, of which S or P in v6.4 or v7: 55
+INPUT FILES READ: 136 (md5 list in /home/claude/zab_p1/v8/key/key_v8_inputs.tsv)

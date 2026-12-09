@@ -1,0 +1,208 @@
+{
+ "schema_version": 1,
+ "target": "antequera1654",
+ "title": "Dionisio de Antequera Arteaga (Madrid) to Francisco Traña, 22 September 1654: a number and letter syllable code on the recusal of the Duke of Montalto (AHNOB OSUNA CT.18 D.45(2), lead 2707)",
+ "documents": [
+  {
+   "id": "AHNOB_OSUNA_CT18_D45_2",
+   "read": "read in part",
+   "shelfmark": "Archivo Histórico de la Nobleza, OSUNA, CT.18, D.45(2) (PARES 3935263), images 7-8; one of the three records of lead 2707",
+   "date": "1654-09-22",
+   "year": 1654,
+   "country": "Spain",
+   "route": "Dionisio de Antequera Arteaga (Madrid) -> Francisco Traña, secretary to the Duke of the Infantado",
+   "places": {
+    "from": "Madrid",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None found: no decipherment is filed with the letter (catalogue description: not deciphered). The other two records of lead 2707 (CT.15 D.5, CT.18 D.56) are by other writers and the contributor says they carry a decipherment of the time.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 92,
+    "distinct": 47,
+    "unit": "code groups",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "image_quality": "unknown",
+    "notes": "By an AI model from PARES images 7-8, not checked against the images by a person; images are linked in the issue, not attached. The images were not reachable from the review environment, so nothing was compared. Group counts from the contributor's decode as filed (python docs/_check_profile.py --measure)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "Per the contributor: numbers and letters as signs; vowels and some consonants by single signs (0 e, 5 a, 24 n, 25 u, g r, t l), numbered series of five syllables per consonant in vowel order (40-44 c, 45-49 d, 60-64 m, 65-69 p, 70-74 s) and letters that keep the vowel and disguise the consonant (d for r, r for n, s for t, t for l, x for v, n for f); a few names as codes (102 Duque; 141 and 146 unread, probably the King and the Duke of the Infantado). Table of 47 signs, 26 occurring once.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 47,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "names",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "spaces"
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found by the contributor or here",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "attack": "crib",
+  "tools": [
+   "a short Python script for the decode (the contributor's, not filed)",
+   "replay/replay_key.py (own)"
+  ],
+  "human_role": "NikhilAPatel (contributor) directed an AI model that transcribed the passages, built the key by guessing the words the clear Spanish around each passage requires, read and translated; the maintainer review (round 19) re-applied the key table to the filed decode and counted. No person has compared the transcription with the images.",
+  "models": [
+   "AI model used by the contributor (named only as a tool credit in the issue); maintainer review and replay by an AI agent for Daniel Bourdeau, round 19"
+  ],
+  "first_date": "2026-12-07",
+  "last_date": "2026-12-07"
+ },
+ "solution": [
+  {
+   "date": "2026-12-07",
+   "kind": "access",
+   "what": "PARES unit OSUNA CT.18 D.45(2) (images 7-8) is the contributor's source; the images were not reachable from the review environment, so the transcription was not compared with them. The issue links the images and attaches nothing.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "transcription",
+   "what": "Contributor's transcription of the cipher passages of images 7-8 (11 passage lines, 92 groups, 47 distinct signs) taken from the issue body as filed; the AI model's, not compared with the images.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "crib",
+   "what": "The contributor's break (issue #1392), no key and no deciphered sibling: the clear Spanish around the passages fixes 'se dé por entendido' for 68 g et se 24 47 48, which in turn gives por ?-?-?-do-? for 68 g de 44 70 48 15 and the context 'por recusados'; the rest followed. The table is regular: numbered series of five signs in vowel order, and letters that keep the vowel and disguise the consonant (d=r, r=n, s=t, t=l, x=v); all 29 signs of those two kinds obey the rule.",
+   "technique": [
+    "crib testing",
+    "key-structure hypothesis",
+    "contextual inference"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "reading",
+   "what": "Spanish reading and English translation by the contributor: the recusal of the Duke of Montalto, advice to the Duke of Infantado not to let on that he knew of the petition and to thank the King and Don Luis, and that no cause for suspicion was given to Montalto. 35 of the 40 cipher words read; the 5 others are name codes 141 (once) and 146 (four times), proposed as the King and the Duke of the Infantado without evidence beyond the sentences.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "verification",
+   "what": "Maintainer replay (replay/replay_key.py) of the filed decode: the key table (47 signs) gives the contributor's unit for all 92 groups, no group lacks a value, and every sign of the table is used. This tests that table and decode agree; it does not test the transcription against the images or the values of the 26 signs seen once, which rest on context.",
+   "technique": [
+    "key matching"
+   ],
+   "result": "worked"
+  }
+ ],
+ "outcome": {"validation": {"date": "2026-12-07", "verdict": "not applicable", "notes": "92 groups with 26 signs seen once: too short for the control to mean anything (NOTES, Checked here)"}, 
+  "key": "partial",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Per the contributor, the key was built from the letter alone: the words the clear Spanish around the cipher passages requires (por entendido, por recusados) fixed the first values, and the regular structure of the table filled in the rest; no decipherment and no sibling key was used. Taken here as a ciphertext-only recovery with context cribs; 26 of 47 signs occur once and rest on context.",
+  "first_break": false,
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "none"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "nikhilapatel",
+    "role": "new cipher with solution",
+    "note": "transcription of the cipher passages, key table, reading and English translation, with an AI model",
+    "date": "2026-12-07",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1392"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "name codes 141 (once) and 146 (four times): five of the 40 cipher words, proposed as the King and the Duke of the Infantado",
+    "blocker": "no-key-material",
+    "detail": "one letter, no other use of these codes in the repository; the identification is the contributor's inference from the sentences"
+   },
+   {
+    "item": "values of the 26 signs seen once (among them 14, 15, 20, 21, 80, f3 and 102) and the weakest values nu = fu and f3 = que, which support 'fue sabidor de que hubo'",
+    "blocker": "too-short",
+    "detail": "92 groups only; the signs rest on context, with no second occurrence to test"
+   },
+   {
+    "item": "transcription of images 7-8 not compared with the images",
+    "blocker": "needs-physical-access",
+    "detail": "PARES images were not reachable from the review environment; the transcription is an AI model's"
+   },
+   {
+    "item": "the other two records of lead 2707 (CT.15 D.5, CT.18 D.56) by other writers, said by the contributor to carry a decipherment of the time",
+    "blocker": "needs-physical-access",
+    "detail": "not opened here; the lead was not vetted for them"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "AHNOB_OSUNA_CT18_D45_2",
+    "label": "22 September 1654, cipher passages 7a-8h, 40 words",
+    "transcription": "contributor_nikhilapatel/1654-09-22_cipher_decode.txt",
+    "decryption": "contributor_nikhilapatel/1654-09-22_cipher_decode.txt",
+    "reading": "contributor_nikhilapatel/reading_1654-09-22_es.md",
+    "language": "es",
+    "state": "read in part",
+    "summary": "Antequera tells Traña that the Duke of Montalto and the Duke of the Infantado have both been declared recused, and advises the Infantado side not to admit knowing of the petition, to thank the King and Don Luis, and to say that no cause for suspicion was given to Montalto (Madrid, 22 September 1654).",
+    "note": "35 of 40 cipher words read; 5 are the name codes 141 and 146, unread. Taking the two weakest values (nu, f3: fue, que) as probable, 33 of 40 are sure (0.825), under the 0.95 bar. Not a held-out test; AI transcription not compared with the images.",
+    "translation": "contributor_nikhilapatel/reading_1654-09-22_en.md",
+    "reading_review": {
+     "grade": "B",
+     "by": "AI agent for Daniel Bourdeau, maintainer review (round 19)",
+     "date": "2026-12-07",
+     "reader_kind": "model",
+     "note": "Read the Spanish as sentences against the key table and the line-by-line decode: it construes (recusal of Montalto, both dukes recused, do not let on that the petition was known, thank the King and Don Luis, no cause given for suspicion). Grade B, not A: the five name codes stay unread, the translation of empeño as quarrel is loose (the word is closer to pledge or obstinate commitment), 26 of 47 signs occur once, the transcription was not compared with the images, and the break was not a held-out test. The identifications of 141, 146 and Don Luis are the contributor's guesses."
+    }
+   }
+  ],
+  "key_file": "contributor_nikhilapatel/key_table.tsv",
+  "notes": "Issue #1392, lead 2707 (one of its three records). The lead stays a lead: this is a reading of one record, the other two and the vetting are unchanged.",
+  "fraction_read": 0.875,
+  "fraction_read_method": "estimated",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "issue #1392: 40 cipher words, 35 read, 5 name codes unread (0.875); 33 of 40 (0.825) if fue and que are taken as probable; counted from the reading text and the decode here, not from a reading file",
+  "class": "read in part"
+ }
+}

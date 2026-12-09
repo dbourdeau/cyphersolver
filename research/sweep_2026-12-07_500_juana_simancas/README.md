@@ -1,0 +1,14 @@
+# Philip II to Juana of Austria, Simancas Estado
+
+Wanruo Luo indexes the cipher witnesses on printed pp. 107-109. Two dated Philip-to-Juana letters have reproduced cipher panels. Both panels were read visually for the presence and extent of cipher. The article and its cropped views were processed in memory. [Luo, dated index](https://revistas.um.es/estudiosromanicos/article/download/615151/376631/2488961#page=4)
+
+| Witness | Evidence |
+| --- | --- |
+| 30 July 1556, leg. 513, docs. 20-23 | One dated dispatch in Luo's index, with a photographed mixed-cipher block and a reconstructed system G table. The caption gives the document range. The individual leaf number needs collation. [Cipher image](https://revistas.um.es/estudiosromanicos/article/download/615151/376631/2488961#page=9) |
+| 24 April 1559, leg. 518, doc. 24 | About nine rows of cipher in the photographed excerpt. The caption identifies doc. 24 specifically. Doc. 25 is listed alongside it and needs comparison. [Cipher image](https://revistas.um.es/estudiosromanicos/article/download/615151/376631/2488961#page=7) |
+
+Luo identifies reconstructed systems B and G. The two cipher excerpts have no visible interlinear readings. The study supplies no plaintext for those excerpts. A separate study on Juana's letters notes that deciphered texts from this work had not been edited at the time of publication. Gachard's Flanders volume was searched in full OCR. Hume's Spanish State Papers calendar prints a different letter from Philip to Feria on 24 April 1559. [Reconstructed tables](https://revistas.um.es/estudiosromanicos/article/download/615151/376631/2488961#page=5) [Clara Marias, p. 286](https://idus.us.es/server/api/core/bitstreams/24920039-405e-4baf-ab2d-28a120c71e8b/content#page=4) [Gachard](https://archive.org/details/correspondancede01phil) [Hume](https://archive.org/details/cu31924032735098)
+
+The index identifies earlier counterpart readings in leg. 507 docs. 13-14 for doc. 12 and doc. 25 for doc. 24, though its next line also describes doc. 25 as cipher. Collate docs. 24-26 before treating any as a distinct unsolved item. Leg. 507 doc. 27 and leg. 510 docs. 44 and 211 have readings attributed to Nemesio Ruiz de Alday. Leg. 510 doc. 2 is an identified decipherment of doc. 1. Other dated entries without reproduced panels require an exact witness and counterpart check. The clearest next references are leg. 510 doc. 4 and 212, leg. 512 docs. 25 and 32-33 and 49-50, leg. 516 docs. 27 and 28, and the separate Alba dispatch in leg. 513 docs. 232-233. [Simancas fonds in PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4303417)
+
+A subsequent source check found a published excerpt from the 30 July 1556 dispatch. That witness is held for alignment and collation. [Follow-up](../sweep_2026-12-07_500_juana_followup/README.md)

@@ -1,176 +1,395 @@
 {
- "schema_version": 1,
- "target": "rusdorff1628",
- "title": "Johann Joachim von Rusdorff to Axel Oxenstierna, The Hague 1628 (Riksarkivet, DECODE R4333-R4335; from catalogue item 207)",
- "documents": [
-  {
-   "id": "R4333",
-   "read": "not read",
-   "shelfmark": "Riksarkivet, Oxenstiernska samlingen (E 701, Ser. B, Rusdorff), DECODE R4333 (Riksarkivet_Rusdorff_Oxenstierna_1628-1)",
-   "date": "1628",
-   "year": 1628,
-   "country": "Dutch Republic",
-   "route": "Johann Joachim von Rusdorff, The Hague -> Axel Oxenstierna",
-   "language": "German and Latin",
-   "pages": 4,
-   "cleartext_in_document": "interspersed",
-   "plaintext": {
-    "location": [
-     "none"
+  "schema_version": 1,
+  "target": "rusdorff1628",
+  "title": "Johann Joachim von Rusdorff to Axel Oxenstierna (Riksarkivet, DECODE R4333-R4335; from catalogue item 207): London 1624 (R4334, R4335) and an undated German number slip (R4333)",
+  "documents": [
+    {
+      "id": "R4333",
+      "read": "not read",
+      "shelfmark": "Riksarkivet, Oxenstiernska samlingen (E 701, Ser. B, Rusdorff), DECODE R4333 (Riksarkivet_Rusdorff_Oxenstierna_1628-1)",
+      "date": "unknown (DECODE: 1628)",
+      "year": 1628,
+      "country": "Dutch Republic",
+      "route": "Johann Joachim von Rusdorff, The Hague -> Axel Oxenstierna",
+      "language": "German",
+      "pages": 4,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "none seen in the survey",
+        "partial": false
+      },
+      "length": {
+        "tokens": 171,
+        "distinct": 62,
+        "unit": "code groups",
+        "measured": false
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "DECODE photograph of image 3, turned upright and enhanced",
+        "image_quality": "fair",
+        "notes": "one reader, not re-read; doubtful digits listed in r4333/transcription.txt; 171 numbers (62 distinct) as counted by the contributor, not measured"
+      }
+    },
+    {
+      "id": "R4334",
+      "read": "read",
+      "shelfmark": "Riksarkivet, Oxenstiernska samlingen (E 701, Ser. B, Rusdorff), DECODE R4334 (Riksarkivet_Rusdorff_Oxenstierna_1628-2)",
+      "date": "12 Mar 1624",
+      "year": 1624,
+      "country": "England",
+      "route": "London -> Axel Oxenstierna (sender as filed: Rusdorff; the pages are unsigned)",
+      "language": "Latin",
+      "pages": 3,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "margin"
+        ],
+        "source": "The receiving chancery wrote every cipher word of the letter in clear in the margin and at the foot, keyed by letters over the line.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 520,
+        "unit": "letters",
+        "measured": false
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "DECODE photographs (public records), enhanced strips",
+        "image_quality": "fair",
+        "notes": "83 cipher words, 520 cipher letters counted by r4334_r4335/decode.py; first reading by AI sub-readers, then every cipher word re-read by the contributor with the Latin in view; a blind second reading failed (g/q) and is not counted."
+      },
+      "places": {
+        "from": "London",
+        "to": "Stockholm"
+      }
+    },
+    {
+      "id": "R4335",
+      "read": "read",
+      "shelfmark": "Riksarkivet, Oxenstiernska samlingen (E 701, Ser. B, Rusdorff), DECODE R4335 (Riksarkivet_Rusdorff_Oxenstierna_1628-3)",
+      "date": "20 Apr 1624",
+      "year": 1624,
+      "country": "England",
+      "route": "London -> Axel Oxenstierna (sender as filed: Rusdorff; the pages are unsigned)",
+      "language": "Latin",
+      "pages": 3,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "none on the letter; a later archivist's note on the one-letter shift is on key record R4328.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 971,
+        "unit": "letters",
+        "measured": false
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "DECODE photographs (public records), enhanced strips",
+        "image_quality": "fair",
+        "notes": "140 cipher words, 971 cipher letters counted by r4334_r4335/decode.py; first reading by AI sub-readers, then every cipher word re-read by the contributor with the Latin in view; a blind second reading failed (g/q) and is not counted."
+      },
+      "places": {
+        "from": "London",
+        "to": "Stockholm"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "undetermined"
     ],
-    "source": "none seen in the survey",
-    "partial": false
-   },
-   "length": {
-    "tokens": "unknown",
-    "unit": "code groups",
-    "measured": false
-   },
-   "transcription": "unknown"
+    "summary": "Two- and three-digit numbers among clear German and Latin (e.g. 120.65.47.83.56.103.61.77 on R4333 image 1); the archive notes them as unsolved cipher. Not studied.",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "2-3",
+      "separation": "dots"
+    },
+    "distinct_symbols": "unknown",
+    "diacritics": {
+      "used": "unknown"
+    },
+    "homophones": {
+      "used": "unknown"
+    },
+    "nomenclator": {
+      "present": "unknown"
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "unknown",
+    "word_division": "unknown",
+    "doubled_letters": "unknown",
+    "sibling_key": "none",
+    "notes": "Whether the five letters share one key is not established. DECODE gives R4334 and R4335 symbol set 'Alphabet', the others 'Numerical'. Split on 14 Oct 2026 from riksarkivet1628 (catalogue 207)."
   },
-  {
-   "id": "R4334",
-   "read": "not read",
-   "shelfmark": "Riksarkivet, Oxenstiernska samlingen (E 701, Ser. B, Rusdorff), DECODE R4334 (Riksarkivet_Rusdorff_Oxenstierna_1628-2)",
-   "date": "1628",
-   "year": 1628,
-   "country": "Dutch Republic",
-   "route": "Johann Joachim von Rusdorff, The Hague -> Axel Oxenstierna",
-   "language": "German and Latin",
-   "pages": 3,
-   "cleartext_in_document": "interspersed",
-   "plaintext": {
-    "location": [
-     "none"
+  "conditions": {
+    "prior_solution": {
+      "exists": "in archive",
+      "where": "R4334: the receiving chancery's decipherment in the margin and at the foot; key record R4328: a later archivist's note stating the one-letter shift for Rusdorff's letters to Oxenstierna",
+      "found": "during attempt",
+      "used": false
+    },
+    "inputs": [
+      "images"
     ],
-    "source": "none seen in the survey",
-    "partial": false
-   },
-   "length": {
-    "tokens": "unknown",
-    "unit": "code groups",
-    "measured": false
-   },
-   "transcription": "unknown"
+    "attack": "none",
+    "human_role": "Project-level: obtained a DECODE login with privileges and passed its session cookie (from the browser developer tools) to the model, set up Claude Code with Fable 5.1 or Opus 5, and posed the problem with /goal; occasionally offered encouragement or chose which of the model-identified leads to pursue. No target-specific intervention recorded.",
+    "tools": [
+      "decode.py (one-letter shift)",
+      "r4333/ scripts: key sweeps, homophonic number solver, planted control"
+    ],
+    "models": [
+      "claude-opus-5",
+      "claude-opus-5-5"
+    ],
+    "sessions": 2,
+    "first_date": "2026-09-21",
+    "last_date": "2026-10-21"
   },
-  {
-   "id": "R4335",
-   "read": "not read",
-   "shelfmark": "Riksarkivet, Oxenstiernska samlingen (E 701, Ser. B, Rusdorff), DECODE R4335 (Riksarkivet_Rusdorff_Oxenstierna_1628-3)",
-   "date": "1628",
-   "year": 1628,
-   "country": "Dutch Republic",
-   "route": "Johann Joachim von Rusdorff, The Hague -> Axel Oxenstierna",
-   "language": "German and Latin",
-   "pages": 3,
-   "cleartext_in_document": "interspersed",
-   "plaintext": {
-    "location": [
-     "none"
+  "solution": [
+    {
+      "date": "2026-09-21",
+      "kind": "access",
+      "what": "Fetched the 14 DECODE records of catalogue 207 with the project cookie; R4333-R4337 are J. J. von Rusdorff's letters to Axel Oxenstierna from The Hague, 1628, with figures inside clear German and Latin. Surveyed only.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-10-14",
+      "kind": "verification",
+      "what": "Split from the former catalogue-207 group entry riksarkivet1628 under the one-key rule (George Lasry, 14 Oct 2026); the Rusdorff letters are another correspondence and cipher. Image 1 of R4333 viewed again (a cipher sentence of eight figure groups). Not transcribed, not attacked.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-10-21",
+      "kind": "verification",
+      "what": "George Lasry's PR 72 recovered the key of R4336/R4337 (London 1625; homophonic 16-87 with an alphabetical 187-760 nomenclator); they move to rusdorff1625. R4333 image 3 is German with numbers 8-107, outside that table, so R4333-R4335 stay here as a different cipher. Kröger 1876 reports Rusdorf's copybook of his Oxenstierna letters 1624-1628 at Kassel (unprinted then), a probable clear-text source; not consulted.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "access",
+      "what": "Fetched the ten DECODE photographs of R4333-R4335 from the public file route (no login). R4334 and R4335 are Latin letters from London dated 12 March and 20 April 1624, not 1628 and not The Hague.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "hypothesis",
+      "technique": [
+        "crib testing",
+        "contextual inference"
+      ],
+      "what": "A shift of one letter tried on the salutation Hkktrsqhr ds fdmdqnrd Cnlhmd: Illustris et generose Domine.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-06",
+      "kind": "transcription",
+      "what": "Three Latin pages transcribed by AI sub-readers; a second reading of the cipher words by other sub-readers failed (g and q not told apart) and is not counted; the contributor then re-read every cipher word with the Latin in view. Alphabet found to have 23 letters (u = x, i = k).",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-06",
+      "kind": "reading",
+      "what": "decode.py applies the shift: 223 cipher words, 1,491 letters, all decode to Latin that fits (12 letters doubtful or supplied); translation made.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-06",
+      "kind": "verification",
+      "what": "The margin list of R4334 (the chancery's decipherment) agrees with the decode in every word the contributor could read; key record R4328 holds an archivist's note stating the same shift (prior art, credited). The clear Latin was not collated word for word.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-06",
+      "kind": "literature search",
+      "what": "Four web searches and the OCR of Rymer, Foedera vol. 17: no edition of either letter; Rymer prints a commission for the same men dated May 1624 in different words.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "transcription",
+      "what": "R4333 image 3 (a German slip, 171 numbers, 62 distinct) transcribed by one reader.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-06",
+      "kind": "sibling key",
+      "technique": [
+        "key matching",
+        "language-model scoring"
+      ],
+      "what": "R4333 against rusdorff1625, pawel1624 and its family, the Camerarius block key, 758 key-table files in the repository at shifts -40 to +40, and key records R4324, R4325, R4326, R4328: no fit (best -5.0 per letter, or a syllable table giving nonsense).",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-06",
+      "kind": "solver",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ],
+      "what": "German null-aware homophonic solver on the 171 numbers, 24 restarts: 24 different pseudo-German texts. Planted control (German of the slip's size enciphered with the R4328 table) recovered only 34-48 of 167 letters at the same score: the slip is too short for a blind solve.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-06",
+      "kind": "access",
+      "what": "17 of the 21 candidate Chifferklaver key records return a placeholder (\"Insufficient permissions to see the full image\"), also from a newly registered DECODE account; the key box stays untried.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "verification",
+      "what": "Integration check of PR #1337 (round 17): decode.py re-run on both transcriptions reproduces r4334_decoded.txt and r4335_decoded.txt exactly (83 and 140 cipher words); the images were not re-examined here.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-06",
+      "kind": "sibling key",
+      "what": "Escalation: the Bremen 1631 band key (numbers 8-103, four per letter) and the 1633 Salvius-Oxenstierna key (oxenstierna1633/key.tsv) applied to the R4333 slip at shifts -12 to +12; German bigram share 0.08 (144 letters) and 0.12 (99 letters, coverage about 60%), at chance, no German words.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-06",
+      "kind": "literature search",
+      "what": "Print search: Riksarkivet Oxenstierna edition page, DDB/BnF/GUPEA catalogue records of the Skrifter och brefvexling series, Cuhn 1789 catalogue records, archive.org title search (Kroger 1876, Nachrichten), web searches for Lasry, Tomokiyo, Cryptiana on R4333. No Rusdorff volume in the printed series seen; no printed text or decipherment of the R4333 slip found; archive.org full text blocked from this session so Cuhn 1789 and Loen 1725 were not text-searched.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-06",
+      "kind": "verification",
+      "what": "Retry marked n/a: no extended key for R4333. Remaining blocker recorded: 17 key-box records need a DECODE account with image privileges.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-06",
+      "verdict": "not applicable",
+      "notes": "the key is a one-letter alphabet shift on words embedded in clear Latin (no search space to test against random keys); R4333, the only part with a real key search, is not read"
+    },
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "R4334 and R4335: the one-letter shift was found by the contributor on the salutation (Hkktrsqhr ds fdmdqnrd Cnlhmd = Illustris et generose Domine) and then applied to all 223 cipher words; the chancery's own margin decipherment of R4334 and a later archivist's note on R4328 give the same shift. R4333 is a different cipher and is not solved.",
+    "contribution": [
+      "key recovered",
+      "transcription",
+      "sender or date identified",
+      "catalogue correction"
     ],
-    "source": "none seen in the survey",
-    "partial": false
-   },
-   "length": {
-    "tokens": "unknown",
-    "unit": "code groups",
-    "measured": false
-   },
-   "transcription": "unknown"
+    "class": "read in part",
+    "key": "partial",
+    "fraction_read": 0.566,
+    "fraction_read_method": "measured",
+    "fraction_read_source": "cipher words and number groups: 223 cipher words of R4334/R4335 (r4334_r4335/decode.py) read, 171 numbers of R4333 (r4333/transcription.txt, contributor count) not read: 223 / 394 = 0.566",
+    "verification": [
+      "contemporary decipherment",
+      "historical consistency"
+    ],
+    "grades": "unknown",
+    "gaps": [
+      {
+        "item": "R4333, German slip, 171 numbers",
+        "blocker": "no-key-material",
+        "detail": "no key tried fits; 17 of the 21 candidate Chifferklaver key records (list in r4333/README.md) return \"Insufficient permissions to see the full image\" even with a registered DECODE account; planted controls show a blind solve cannot work at 171 numbers"
+      },
+      {
+        "item": "R4334/R4335, clear Latin and the margin list of R4334",
+        "blocker": "illegible",
+        "detail": "the clear Latin between the cipher words was not collated word for word (about 9 words marked [?]); the margin list is in a hard cursive; no Latinist has reviewed the translation"
+      }
+    ],
+    "notes": "Round 17 (6 Dec 2026): R4334 and R4335 are Latin letters from London of 1624, not The Hague 1628, in a one-letter shift (contributed, PR #1337). Under the one-key rule they may want their own folder: left to the maintainers.",
+    "first_break": false,
+    "parts": [
+      {
+        "label": "R4334 and R4335, London 12 Mar and 20 Apr 1624 (words in a one-letter shift)",
+        "records": "R4334, R4335",
+        "method": "key recovered from ciphertext-only",
+        "extent": "complete",
+        "basis": "All 223 cipher words decode to Latin that fits its sentence; the margin list of R4334 agrees where read; 12 letters doubtful or supplied. The clear Latin was not collated word for word."
+      },
+      {
+        "label": "R4333, German slip with numbers (undated)",
+        "records": "R4333",
+        "method": "not solved",
+        "extent": "none",
+        "basis": "Transcribed (171 numbers); no key in the repository, four open key-box records, a blind solve or a family search gives a value; 17 of 21 candidate key records are closed without a DECODE login."
+      }
+    ],
+    "fraction_read_unit": "tokens",
+    "provenance": "contributed",
+    "texts": [
+      {
+        "doc": "R4333",
+        "label": "German slip with numbers (undated)",
+        "transcription": "r4333/transcription.txt",
+        "summary": "A German slip of 15 lines with runs of numbers between clear words; the clear words speak of something done in great secrecy (\"in der aller größten geheim etlich ...\", \"auf ... geführt\"). No key found; not read.",
+        "language": "de",
+        "state": "not prose",
+        "note": "transcribed numbers with clear German words; no decipherment exists, so there is no decryption to show"
+      },
+      {
+        "doc": "R4334",
+        "label": "12 Mar 1624, London",
+        "transcription": "r4334_r4335/r4334_transcription.txt",
+        "decryption": "r4334_r4335/r4334_decoded.txt",
+        "reading": "r4334_r4335/r4334_decoded.txt",
+        "translation": "r4334_r4335/translation.md",
+        "summary": "To Oxenstierna: the writer and Sir James Spens have thwarted Robert Stewart's levy of 8,000 men for Poland; in cipher, the rivalry of King James and Prince Charles over war (contributor).",
+        "language": "la",
+        "state": "read",
+        "read_share": 0.99,
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 17)",
+          "date": "2026-12-05",
+          "note": "Read as sentences: the shifted words fall into the Latin (Sueciae Regis, Iacobi Spencii de Wormiston, Robertum Steuartum, millium, literas sponsionis) and the letter is coherent from salutation to the cipher passage; B because the text keeps its markers (^a, <struck>) and about 3 clear words are marked [?]. Not reviewed by a Latinist."
+        }
+      },
+      {
+        "doc": "R4335",
+        "label": "20 Apr 1624, London",
+        "transcription": "r4334_r4335/r4335_transcription.txt",
+        "decryption": "r4334_r4335/r4335_decoded.txt",
+        "reading": "r4334_r4335/r4335_decoded.txt",
+        "translation": "r4334_r4335/translation.md",
+        "summary": "War is decreed without enemy, place or time; the Spanish treaties are broken off; the Earl of Carlisle leaves for France for the marriage with Henrietta Maria, and a copy of his commission (Westminster, 10 April 1624) follows (contributor).",
+        "language": "la",
+        "state": "read",
+        "read_share": 0.99,
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 17)",
+          "date": "2026-12-05",
+          "note": "Read as sentences: the opening paragraph and the commission read as ordinary diplomatic Latin with the shifted words (Hispano, Palatinatu, nuptiis, Comes Carleolanus Iacobus Haius, Henriettam) in place; B because markers remain and about 6 clear words are marked [?]. Not reviewed by a Latinist."
+        }
+      }
+    ],
+    "key_file": "r4334_r4335/decode.py",
+    "credits": [
+      {
+        "who": "murphy",
+        "role": "new cipher with solution",
+        "date": "2026-12-06",
+        "note": "transcribed and read R4334 and R4335 (London 1624, a one-letter shift) with an AI agent; transcribed R4333 and recorded every key tried without result; PR #1337",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/1337"
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "the chancery's decipherment of R4334 in its margin and at its foot; a later archivist's note on key record R4328 states the shift",
+        "source": "DECODE R4334, R4328"
+      }
+    ]
   }
- ],
- "system": {
-  "types": [
-   "undetermined"
-  ],
-  "summary": "Two- and three-digit numbers among clear German and Latin (e.g. 120.65.47.83.56.103.61.77 on R4333 image 1); the archive notes them as unsolved cipher. Not studied.",
-  "symbol_kind": "digits",
-  "digit_groups": {
-   "width": "2-3",
-   "separation": "dots"
-  },
-  "distinct_symbols": "unknown",
-  "diacritics": {
-   "used": "unknown"
-  },
-  "homophones": {
-   "used": "unknown"
-  },
-  "nomenclator": {
-   "present": "unknown"
-  },
-  "nulls": {
-   "present": "unknown"
-  },
-  "key_order": "unknown",
-  "word_division": "unknown",
-  "doubled_letters": "unknown",
-  "sibling_key": "none",
-  "notes": "Whether the five letters share one key is not established. DECODE gives R4334 and R4335 symbol set 'Alphabet', the others 'Numerical'. Split on 14 Oct 2026 from riksarkivet1628 (catalogue 207)."
- },
- "conditions": {
-  "prior_solution": {
-   "exists": "unknown",
-   "found": "not found",
-   "used": false
-  },
-  "inputs": [
-   "images"
-  ],
-  "attack": "none",
-  "human_role": "Project-level: obtained a DECODE login with privileges and passed its session cookie (from the browser developer tools) to the model, set up Claude Code with Fable 5.1 or Opus 5, and posed the problem with /goal; occasionally offered encouragement or chose which of the model-identified leads to pursue. No target-specific intervention recorded.",
-  "tools": [],
-  "models": [
-   "claude-opus-5",
-   "claude-opus-5-5"
-  ],
-  "sessions": 2,
-  "first_date": "2026-09-21",
-  "last_date": "2026-10-21"
- },
- "solution": [
-  {
-   "date": "2026-09-21",
-   "kind": "access",
-   "what": "Fetched the 14 DECODE records of catalogue 207 with the project cookie; R4333-R4337 are J. J. von Rusdorff's letters to Axel Oxenstierna from The Hague, 1628, with figures inside clear German and Latin. Surveyed only.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-10-14",
-   "kind": "verification",
-   "what": "Split from the former catalogue-207 group entry riksarkivet1628 under the one-key rule (George Lasry, 14 Oct 2026); the Rusdorff letters are another correspondence and cipher. Image 1 of R4333 viewed again (a cipher sentence of eight figure groups). Not transcribed, not attacked.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-10-21",
-   "kind": "verification",
-   "what": "George Lasry's PR 72 recovered the key of R4336/R4337 (London 1625; homophonic 16-87 with an alphabetical 187-760 nomenclator); they move to rusdorff1625. R4333 image 3 is German with numbers 8-107, outside that table, so R4333-R4335 stay here as a different cipher. Kröger 1876 reports Rusdorf's copybook of his Oxenstierna letters 1624-1628 at Kassel (unprinted then), a probable clear-text source; not consulted.",
-   "result": "worked"
-  }
- ],
- "outcome": {
-  "method": "not solved",
-  "method_basis": "Surveyed only: the three letters were opened and their cipher noted, but nothing was transcribed or attacked.",
-  "contribution": [
-   "catalogue correction",
-   "sender or date identified"
-  ],
-  "class": "not read",
-  "key": "none",
-  "fraction_read": 0,
-  "fraction_read_method": "estimated",
-  "fraction_read_source": "No transcription; no group has a value.",
-  "verification": [
-   "none"
-  ],
-  "grades": "unknown",
-  "gaps": [
-   {
-    "item": "R4333-R4335, all cipher passages",
-    "blocker": "not-attempted",
-    "detail": "surveyed only; no transcription, no key search; the rusdorff1625 key does not fit R4333; Rusdorf's Kassel copybook (Kröger 1876) not consulted; Oxenstierna's printed correspondence not searched"
-   }
-  ],
-  "notes": "Split on 14 Oct 2026 from riksarkivet1628; R4336/R4337 moved to rusdorff1625 on 21 Oct 2026. In progress: not yet worked."
- }
 }

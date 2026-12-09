@@ -1,0 +1,175 @@
+{
+ "schema_version": 1,
+ "target": "leticia1932_presidencia",
+ "title": "Telegrams between President Olaya Herrera and Gen. Rodríguez in the Presidency key of 7 June 1932: six telegrams, June-Nov 1932",
+ "documents": [
+  {
+   "id": "presidencia1932",
+   "read": "read in part",
+   "shelfmark": "AGN Colombia, CO.AGN.AP.GARV..2.2.1 f. 15r; GARV..2.3.2 ff. 133r, 134r-135r, 165r, 168r; GARV..2.4.1 f. 33r",
+   "date": "15 June - 17 November 1932",
+   "year": 1932,
+   "country": "Colombia",
+   "route": "President Olaya Herrera, Bogotá <-> Gen. Amadeo Rodríguez Vergara, Florencia / Puerto Asís",
+   "places": {
+    "from": "Bogotá",
+    "to": "Puerto Asís"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No contemporary decipherment found in GARV..2.2.1-2.4.1.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 317,
+    "unit": "mixed",
+    "measured": true,
+    "file": "reading_1932b.md"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "AGN Colombia DataViva images (not reproduced)",
+    "image_quality": "fair"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic"
+  ],
+  "summary": "Clave de la Presidencia de la República con el Coronel Amadeo Rodríguez, Bogotá 7 June 1932 (GARV..2.2.1 ff. 6r, 6v, 9r; explanation ff. 8r-10r): periodic substitution with five alphabets (letter k of each group of five in column k), sent in groups of ten.",
+  "symbol_kind": "letters",
+  "distinct_symbols": "unknown",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "Key in the same fonds (GARV..1.1.4); contemporary clear texts of five telegrams in the file; Daniel Bourdeau's sample reading of ff. 149 and 153 (research/latam_vetting, 28 Oct 2026). No prior reading of No. 143 or of GARV..2.2.1, 2.3.1, 2.3.2, 2.4.1 (catalogue 1526 as of 27 Nov 2026: 'not worked'; no other pull request or issue). Lot 2 (GARV..1.1.4 ff. 33r-46r, 2.2.4, 3.1.4) seen 9 Dec 2026: no other key in 1.1.4; nothing in 2.2.4 not already read.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "first_date": "2026-12-09",
+  "last_date": "2026-12-09",
+  "human_role": "Brice Dudout chose the target from the catalogue and set the rules (frozen key before validation, held-out checks, prior-work search the day of publication); AI agents transcribed, solved, checked and wrote up. Doubtful signs were settled by targeted visual review where stated; on 9 Dec 2026 Brice Dudout proofread by eye the fifteen doubtful signs of lot 2 (proofreading_c03.txt).",
+  "models": [
+   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-09",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Presidency key of 7 June 1932 transcribed (GARV..2.2.1 ff. 6r, 6v, 8r-10r, 9r): a five-alphabet letter cipher, so it cannot apply to the numeric No. 143 (as the frozen draft protocol foresaw). The War Ministry's numeric Clave No. 1 (GARV..2.3.1 ff. 4r-6r) matches No. 143 (numbers 1-99 plus 146, 159, 181) and is transcribed instead, before any decoding.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "reading",
+   "what": "Six telegrams in the Presidency key read (317 words, 295 certain): ff. 134r-135r and 165r pass the 95% rule, f. 168r is short, ff. 15r, 133r and 33r read in part. The decoding variant of each telegram was chosen after the result.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Maintainer review (round 28): split from leticia1932 (one key, one entry); read share 295/317 = 0.931 with probable words as holes; held in progress: no test of the key, variants chosen after decoding, faint leaves not re-read.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "not applicable",
+  "method": "read with known key",
+  "method_basis": "The Presidency key of 7 June 1932 filed in Rodríguez's papers (GARV..2.2.1 ff. 6r-10r), with the telegraphist's explanation; the decoding variant (f. 9r correction, swapped tables) chosen per telegram after decoding.",
+  "contribution": [
+   "transcription",
+   "decipherment with ambiguous key"
+  ],
+  "fraction_read": 0.931,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "Words, probable and unresolved as holes: 317 words, 295 certain, 15 probable, 7 unresolved (reading_1932b.md) = 0.931.",
+  "verification": [
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "the Presidency key of 7 June 1932 with José Rafael Ramírez M.'s explanation (GARV..2.2.1 ff. 6r-10r)",
+    "date": "1932",
+    "published": true
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "Presidency key transcribed, its hand correction and the swapped tables identified, six telegrams read",
+    "date": "2026-12-09"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "presidencia1932",
+    "label": "Six telegrams in the Presidency key, June-Nov 1932 (Olaya Herrera <-> Rodríguez)",
+    "transcription": "transcription_presidencia.txt",
+    "decryption": "decryption_1932b.txt",
+    "reading": "reading_1932b.md",
+    "translation": "translation_1932b.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.931,
+    "summary": "Rodríguez acknowledges the key (June); asks about launches and provisions bought at Manaos; the President limits him to keeping the troops fit and the supply of petrol and food, invites him to Bogotá leaving Colonel Rico in charge; Rodríguez reports supply by launch and the health of the troops; the President rebukes him for sending the Peruvian launch crews to Mocoa without consulting.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Opus 5.5 (maintainer review, round 28)",
+     "date": "2026-12-09",
+     "independent": false,
+     "note": "Read the six P sections of reading_1932b.md against translation_1932b.md: the President's and Rodríguez's telegrams construe (keep the troops fit, supply petrol and food, come to Bogotá; supply by launch; the Peruvian launch crews sent to Mocoa). 295 of 317 words certain; f. 15r (faint) and f. 133r have holes in several sentences. The decoding variant of each telegram was chosen after decoding."
+    }
+   }
+  ],
+  "key_file": "key_presidencia_1932.txt",
+  "gaps": [
+   {
+    "item": "GARV..2.2.1 f. 15r (very faint ink) and GARV..2.3.2 f. 133r: 5 unresolved words; f. 134r line 6 has a group read with 11 letters",
+    "blocker": "illegible",
+    "detail": "a re-read at full resolution may settle them"
+   },
+   {
+    "item": "15 probable words",
+    "blocker": "not-attempted",
+    "detail": "no re-read of the images or retry of the variants after the decode; the variant per telegram was chosen after the result"
+   },
+   {
+    "item": "GARV..2.2.1 f. 4r (Florencia, 4 June 1932): cipher in another, unidentified key (not the Presidency, Ramírez or 1931 keys)",
+    "blocker": "no-key-material",
+    "detail": "a different key; belongs in its own folder if it is ever read"
+   }
+  ]
+ }
+}

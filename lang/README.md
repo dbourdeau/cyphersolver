@@ -37,6 +37,8 @@ are cached; `python -m lang.lm <model> --rebuild` rebuilds.
 | `early` | as modern, plus j→i, v→u | 15th–17th-c. vernacular: the cipher clerks did not distinguish them |
 | `latin` | as early, plus k→c, y→i, w→u | Latin |
 | `enigma` | umlauts ae/oe/ue, ß→sz, ch/ck→q | German Enigma/Wehrmacht traffic |
+| `hebrew` | Hebrew script: points, cantillation and maqqef dropped, final forms folded; 22 consonants | Hebrew letter ciphers |
+| `ja` | Arabic-script text mapped letter by letter to Hebrew letters (th to t, dh to d, kh to h, dad to tsade, za to tet, ghayn to ayin): 22 letters | Judaeo-Arabic in Hebrew script |
 | `arabic` | Arabic script: vowel signs, shadda, tatweel and hamza dropped, alif variants and alif maqṣūra → alif, ta marbūṭa kept; 29 letters | Arabic letter ciphers |
 
 Always normalise candidate plaintext with the same scheme as the model (`models.json` → `norm`).
@@ -53,6 +55,8 @@ Always normalise candidate plaintext with the same scheme as the model (`models.
 | `fr-1600-letters` | French 1570–1640 | Lettres missives de Henri IV, 7.9 M | default for 1570–1640 French |
 | `fr-1650-rome` | French 1600–1670 | Guizot's Bordeaux despatches + Henri IV, order 7, no spaces | code-group work, mid-17th c. |
 | `fr-grand-siecle` | French 1630–1700 | Sévigné, Retz, Pascal, Corneille, quadgram | literary 17th-c. French |
+| `fro-1200` | Old French 1100–1300 | Walloon and Picard prose and verse (Li sermon saint Bernart, Li Dialoge Gregoire lo pape with the Latin lines dropped, Poème moral, Aucassin), the Oxford Roland and Oxford Psalter, Pannier's lapidaries, and two recipe collections at triple weight (Salmon's Cambrai remedies 1891, Meyer's *Recettes médicales en français* 1908), all Internet Archive OCR of pre-1900 editions, 2.65 M; norm `early`. `totes fevres garir et de nostre dame et des sains` scores −1.36 (fr-1600-letters −1.75), gibberish −6.5 | 12th–13th-c. charms and recipes (vienna1134) |
+| `la-recipes` | Latin medical recipes 500–1550 | Antidotarium Nicolai (van den Berg 1917, ×3), Sigerist 1923 receptaria (×2), Theodorus Priscianus, Mesue 1513, Collectio Salernitana I-II, IV, Dispensarium Nicolai Praepositi, Medici antiqui 1547 (with Trotula), Macer 1515, Leechdoms I Latin; Latin-only paragraphs, 8.3 M. Two sources are local files under `targets/vienna1134/work/crib/` (git-ignored): rebuild with `targets/vienna1134/tools/build_la_recipes.py`. Recipe Latin ≈ −1.1/char, Caesar −1.5, gibberish −4.1 | receptaria, antidotaria (vienna1134) |
 | `de-modern` | German 1780–1945 | Gutenberg, 3.2 M | ADFGVX, Abwehr, Orpo |
 | `de-1500s` | German 1470–1610 | DTA prints 1472–1609 | 16th-c. chancery German |
 | `de-1640s` | German 1600–1670 | DTA: Theatrum Europaeum I (1635), Olearius (1647), Simplicissimus (1669) + the 1470–1610 prints | Thirty Years' War letters (baner1640) |
@@ -70,6 +74,8 @@ Always normalise candidate plaintext with the same scheme as the model (`models.
 | `la` | Latin | 27 Gutenberg texts, 6.8 M | papal, imperial, humanist |
 | `la-letters` | Latin letters, classical-1520 | Latin Library (CLTK mirror on GitHub): Piccolomini, Poggio, Petrarch, Erasmus, Cicero letters, 1.9 M | 15th-c. diplomatic Latin; reachable when Gutenberg is not (buda1490) |
 | `ar-mamluk` | Arabic c. 1320–1370 | OpenITI: diwans of Ṣafī al-Dīn al-Ḥillī and Ibn Nubāta, al-Ṣafadī's *Kashf al-ḥāl* and *Alḥān al-sawājiʿ*, al-ʿUmarī's *al-Taʿrīf*, 2.2 M letters, norm `arabic` | Mamluk chancery and adab Arabic (qaysarani1350) |
+| `he-tanakh` | Hebrew, biblical | 24 books of the Hebrew Bible from the Sefaria API (21,800 verses, 1.4 M consonants), norm `hebrew` (22 consonants, finals folded), built by `python -m lang.build_he_tanakh` | Hebrew-script ciphers; rough fit for Geniza prose (tsk2424, tsk2437) |
+| `ja-from-arabic` | Arabic read as Judaeo-Arabic in Hebrew letters | the `ar-mamluk` corpora through the usual Arabic-to-Hebrew letter mapping (28 letters merge into 22), norm `ja` | proxy for Judaeo-Arabic in Hebrew script; real spelling differs (matres lectionis, final alif) (tsk2424, tsk2437) |
 | `pt-`, `da-`, `sv-`, `pl-`, `hu-`, `cy-modern` | | ~1–6 M each | language ID, northern/eastern targets |
 
 ## Known gaps
@@ -87,7 +93,9 @@ Always normalise candidate plaintext with the same scheme as the model (`models.
 ## Adding a corpus or a model
 
 1. Add the source to `sources.json`, with a remote recipe if one exists (so it rebuilds on a fresh clone) and a
-   `local` glob if a target already holds the file. Raw OCR (Internet Archive djvu text) can take `"dehyphenate": true`, which joins words split at line ends.
+   `local` glob if a target already holds the file. Raw OCR (Internet Archive djvu text) can take `"dehyphenate": true`, which joins words split at line ends;
+   `"lines": [a, b]` keeps only lines a..b of the fetched text (one article out of a journal volume, or an edition without its
+   introduction and glossary); `"drop_latin": true` drops OCR lines that read as Latin (an edition printing the Latin original).
 2. Add the model to `models.json`: `language`, `period`, `norm`, `order`, `spaces`, `sources`, `use_for`, `replaces`.
    Set `"language_id": false` for period- or genre-specific models so `best_language()` compares one model per language.
    A source listed twice counts at double weight (`it-venezia` does this with the Relazioni).

@@ -1,0 +1,355 @@
+{
+ "schema_version": 1,
+ "target": "hebreu881-882",
+ "title": "French and Latin in a Hebrew-derived letter alphabet: BnF Hébreu 882 (alchemical treatise), Hébreu 881 p. 33 ff. (Arcanum sacrorum cabalae) and Hébreu 1294 (list of Postel's works), c. 1600",
+ "documents": [
+  {
+   "id": "hebr882",
+   "shelfmark": "BnF, Hébreu 882 (Zotenberg 1866 no. 882; formerly Supplément 154, Saint-Martin-des-Champs no. 105)",
+   "date": "c. 1600 (Zotenberg: same hand as Hébreu 881, dated c. 1600 by the BnF); the BnF notice of Hébreu 882 says 18th century",
+   "year": 1600,
+   "country": "France",
+   "route": "unknown",
+   "language": "French",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy known. Zotenberg (1866) quotes the incipit in clear ('A Iersando... Mon fils, je vous escris sans ambiguité la pratique de la pierre des sages...'); quoted from OCR, to be checked against the page image."
+   },
+   "length": {
+    "tokens": "unknown",
+    "distinct": 24,
+    "unit": "letters",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/btv1b10546350j/f6.item (page 1 only)",
+    "image_quality": "good",
+    "notes": "Only page 1 (Gallica view f6), 17 lines, transcribed sign by sign; the volume has about 246 written pages in the same alphabet, with marginal notes and alchemical and weight signs. Not checked by a person."
+   }
+  },
+  {
+   "id": "hebr881",
+   "shelfmark": "BnF, Hébreu 881, 5th piece, p. 33 ff. (Zotenberg 1866 no. 881; formerly Supplément 152, Saint-Martin-des-Champs)",
+   "date": "c. 1600 (BnF notice)",
+   "year": 1600,
+   "country": "France",
+   "route": "unknown",
+   "language": "Latin",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy known. Zotenberg (1866) quotes the incipit in clear ('Arcanum sacrorum cabal. ... Operare in loco ad orientem sito versa facie ad occidentem...'); quoted from OCR, to be checked against the page image. Pp. 1-32 of the volume are in clear Latin and Hebrew; Hebrew prayers in clear are inserted in the sign text."
+   },
+   "length": {
+    "tokens": "unknown",
+    "distinct": 24,
+    "unit": "letters",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/btv1b10550794r/f38.item (lines 1-5 of page 33 only)",
+    "image_quality": "good",
+    "notes": "Only lines 1-5 of page 33 (Gallica view f38) transcribed sign by sign; the sign text continues, with Hebrew passages in clear, to the end of the volume (second pagination 1-24 on views f51-f79). Not checked by a person."
+   }
+  },
+  {
+   "id": "hebr1294",
+   "shelfmark": "BnF, Hébreu 1294, 1st piece (Zotenberg 1866 no. 1294; formerly Supplément 153, Saint-Martin-des-Champs no. 105 bis)",
+   "date": "c. 1600 (same hand as Hébreu 881 according to Zotenberg)",
+   "year": 1600,
+   "country": "France",
+   "route": "unknown",
+   "language": "Latin",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy known. Zotenberg (1866) describes the piece as 'Guilelmi Postelli opera, ex Bibliotheca Gesneri', a list of Postel's works in Latin 'en caractères cryptographiques'; quoted from OCR. From p. 30 the volume is in clear Latin."
+   },
+   "length": {
+    "tokens": "unknown",
+    "distinct": 24,
+    "unit": "letters",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/btv1b105468151/f14.item (page 9) and /f12.item (page 7)",
+    "image_quality": "fair",
+    "notes": "Pages 7 and 9 only (Gallica views f12 and f14), transcribed blind under neutral sign codes and frozen before decoding; p. 7 from a 776 px image, p. 9 from a 1500 px image. The sign text runs from p. 3 to about p. 29. Not checked by a person."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Letter-for-letter transliteration of French (882) and Latin (881) into an alphabet drawn from Hebrew letters (shin = s, lamed = l, nun = n, tav = t, mem = m, bet = b, gimel = g, dalet = d, pe = p, qof = q, kaf = c, ayin = e, vav = u/v), with vowels written as full signs and a few made-up signs (two dots = i, a stroke = e, a T = a, vav with an accent = o, shin with a bar = st). Written left to right, with European punctuation and line-end hyphens; word division kept. A secret script rather than a cipher in the strong sense: no key beyond the alphabet itself.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 24,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "kept",
+  "doubled_letters": "written twice",
+  "sibling_key": "none",
+  "notes": "Variants rather than deliberate homophones: two signs for e (V, and a stroke often final or mute), two for l, a pointed V for 'ai', a barred shin for 'st'. The Hebrew in clear in 881 is written right to left in the ordinary way. Zotenberg (1866) describes Hébreu 1294 as written in the same hand and the same 'caractères cryptographiques' (not seen here)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "H. Zotenberg, Catalogues des manuscrits hébreux et samaritains de la Bibliothèque impériale (Paris, 1866), nos. 881 and 882: incipits of both texts given in clear, with their languages (Latin, French); no sign table or transcription. The BnF notices (archivesetmanuscrits.bnf.fr, ark:/12148/cc12423b and cc12424k) repeat these incipits.",
+   "found": "after reading",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "The user asked for a diagnosis of the two Gallica volumes; no target-specific intervention on the reading.",
+  "tools": [
+   "python"
+  ],
+  "models": [
+   "claude-fable-5-2"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-07",
+  "last_date": "2026-12-07"
+ },
+ "solution": [
+  {
+   "date": "2026-12-07",
+   "kind": "access",
+   "what": "Gallica images of Hébreu 881 (91 views) and Hébreu 882 (267 views) viewed; physical description of both volumes recorded in NOTES.md.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "Lines and words cut by horizontal and vertical projection (PIL) and read enlarged; Hébreu 882 p. 1 (17 lines, 304 signs in l. 2-16) and Hébreu 881 p. 33 l. 1-5 (110 signs) transcribed in letter codes. A first pass taken right to left (an artefact of bidirectional display of Hebrew letters) was corrected on word crops: both volumes run left to right.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "statistics",
+   "technique": [
+    "frequency analysis"
+   ],
+   "what": "Sign frequencies and short words of 882 p. 1: e (two signs) about 18 %, then s, i, r, a, u, n; final -e and -s dominate; two-sign words fit la, de, ie, ne, ni, et. 881 p. 33: endings -um, -em, ad.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "crib",
+   "technique": [
+    "crib testing",
+    "key-structure hypothesis"
+   ],
+   "what": "Hypothesis that the signs keep the sound of the Hebrew letters they are drawn from; crib 'de la pierre des sages' on the run DV ST P:VRR- DVW WTGVW gave d, e, l, a, p, i, r, s, g, and the rest followed from the short words.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "reading",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "882 p. 1 read as French (preface of an alchemical treatise addressed by a father to his son, on the stone of the sages and the first matter); 881 p. 33 l. 1-5 read as Latin (instructions for a ritual, 'Arcanum sacrorum cabal.'). Key checked by direct reading on 881 views f75, f77, f79 and at the end of 882.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "literature search",
+   "what": "Zotenberg 1866 (OCR of the archive.org copy) and the BnF notices read after the reading: Zotenberg already gives both incipits in clear and the languages; the BnF notices repeat him. The readings agree with his incipits (882 l. 1-6; 881 l. 1-3).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "Maintainer review of PR #1463: decryption files re-derived from transcription and key.tsv (identical apart from the unvalued signs); word marks recounted (882 p. 1 62 of 74 unmarked = 84 %, 881 p. 33 20 of 26 = 77 %, both under the 95 % bar); noted that the key is fitted on 882 p. 1 and not validated on held-out text, and that two readings use Zotenberg's incipit. Status set to in progress: the open pieces are untranscribed pages, not blocked from outside.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "Hébreu 1294 (third manuscript in the same hand): the unchanged table applied to two blind transcriptions. Two pre-registered tests, timestamped (RFC 3161, DigiCert): p. 7 failed by a badly designed bar, p. 9 indeterminate, one word short of the bar (0.3333 against 0.35; 95th percentile of the controls 0.1212). The unedited decoding of p. 9 is continuous Latin (titles of Postel's works). Files in h1294_validation/.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "Maintainer review of PR #1483 (round 23): RFC 3161 tokens re-read with openssl, imprints match the four stamped files (05:18:57, 05:26:27, 05:31:01, 05:40:10 GMT; chain not verified; result files unstamped). Verdicts kept: PREREG-1294 failed, PREREG-1294b indeterminate; key.tsv not validated on Hébreu 1294. Both 1294 texts re-classed 'decoded, not read' (about 40 % and 57 % of words unmarked, p. 7 only after a post-hoc change). Noted that the p. 7 reading matches the reviewer's recollection of the printed title of Postel's De originibus (Basel 1553), not collated. Status stays in progress.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Values found here from the sign shapes (Hebrew letters keeping their sound) and a crib ('de la pierre des sages'), before Zotenberg's 1866 incipits were seen; those incipits, quoted from OCR, agree with the reading of the first lines of both texts. Zotenberg read the script but published no sign table. Two readings lean on the incipit: the value d of the sign in 'Iersando' (882 l. 1) and M read as t in 'sito' (881 l. 2). The key was fitted on 882 p. 1 and scored on the same page; the only text not used for the fit is 881 p. 33 l. 1-5. No pre-registered held-out test.",
+  "first_break": false,
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "catalogue correction"
+  ],
+  "fraction_read": 0.005,
+  "fraction_read_method": "estimated",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "Rough estimate from images: 17 lines of 882 (about 246 written pages) and 5 lines of 881 (sign text from p. 33 to the end, interspersed with Hebrew in clear) are read, out of several thousand lines. Within the passages read, 62 of 74 words (882 p. 1) and 20 of 26 cipher words (881 p. 33 l. 1-5) carry no mark.",
+  "verification": [
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "zotenberg",
+    "role": "prior solution",
+    "note": "Catalogue of 1866, nos. 881 and 882: read the incipits of both sign texts and named their languages (Latin, French); no sign table published",
+    "date": "1866",
+    "source": "H. Zotenberg, Catalogues des manuscrits hébreux et samaritains de la Bibliothèque impériale, Paris 1866"
+   },
+   {
+    "who": "dudout",
+    "role": "new cipher with solution",
+    "note": "PR #1463: target new to this repository, with a sign table and a partial reading (first lines only). The script itself was already read by Zotenberg in 1866 (credit above); no first reading is claimed.",
+    "date": "2026-12-08",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1463"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "sign table of 22 values (key.tsv) and sign-by-sign transcription and reading of 882 p. 1 and 881 p. 33 l. 1-5 (Claude agents, Fable 5.2)",
+    "date": "2026-12-07"
+   },
+   {
+    "who": "dudout",
+    "role": "identification",
+    "note": "contents of Hébreu 882 identified as an alchemical treatise (preface on the stone of the sages and the first matter), where both catalogues call it cabbalistic",
+    "date": "2026-12-07"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "hebr882",
+    "label": "Hébreu 882, p. 1 (Gallica f6), lines 1-17",
+    "transcription": "transcription_882_p001.txt",
+    "decryption": "decryption_882_p001.txt",
+    "reading": "reading_882_p001.md",
+    "translation": "translation_882_p001.md",
+    "language": "fr",
+    "state": "read in part",
+    "read_share": 0.838,
+    "summary": "Opening of an alchemical treatise in French: a father writes to his son 'without ambiguity' the practice of the stone of the sages, promising only what is essential, the true knowledge of 'our first matter', and to teach him to make it.",
+    "note": "74 words: 62 unmarked, 9 probable or supplied ([?word], [x]), 1 word and the closing symbols unread. Only this page of about 246 is transcribed. The incipit agrees with Zotenberg 1866 (quoted from OCR). AI transcription and reading (Fable 5.2), not checked by a person.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Fable 5.2 (AI agent), author's preliminary review, to be replaced by the maintainer's",
+     "date": "2026-12-07",
+     "reader_kind": "model",
+     "independent": false,
+     "note": "Preliminary, by the model that made the reading: reading_882_p001.md read as sentences against translation_882_p001.md. Coherent 17th-century-style French throughout lines 1-16, with scattered marked words; the decryption is raw (u for v, i for j, no accents, 'contiect', 'uree') and is normalised in the reading, hence B. Not independent."
+    }
+   },
+   {
+    "doc": "hebr881",
+    "label": "Hébreu 881, p. 33 (Gallica f38), lines 1-5",
+    "transcription": "transcription_881_p033.txt",
+    "decryption": "decryption_881_p033.txt",
+    "reading": "reading_881_p033.md",
+    "translation": "translation_881_p033.md",
+    "language": "la",
+    "state": "read in part",
+    "read_share": 0.769,
+    "summary": "Opening of 'Arcanum sacrorum cabalae', a Latin ritual: work in a place facing east with the face turned west, being holy or at least a penitent (the Hebrew ba'al teshuvah in clear, glossed 'penitens').",
+    "note": "26 cipher words (the two Hebrew words in clear left out): 20 unmarked, 5 probable or supplied, 1 unread at the line end. Lines 6-25 of the page and the rest of the sign text are not transcribed. The incipit agrees with Zotenberg 1866 (quoted from OCR). AI transcription and reading (Fable 5.2), not checked by a person.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Fable 5.2 (AI agent), author's preliminary review, to be replaced by the maintainer's",
+     "date": "2026-12-07",
+     "reader_kind": "model",
+     "independent": false,
+     "note": "Preliminary, by the model that made the reading: reading_881_p033.md read as sentences against translation_881_p033.md. Coherent Latin over lines 1-5; raw decryption normalised (word split 'occi d entem', 'si s'), hence B. Short passage. Not independent."
+    }
+   },
+   {
+    "doc": "hebr1294",
+    "label": "Hébreu 1294, p. 9 (Gallica f14)",
+    "transcription": "transcription_1294_p009.txt",
+    "decryption": "decryption_1294_p009.txt",
+    "reading": "reading_1294_p009.md",
+    "translation": "translation_1294_p009.md",
+    "language": "la",
+    "state": "decoded, not read",
+    "read_share": 0.57,
+    "summary": "End of one title and two more titles from a list of Guillaume Postel's works: a history of the 'enclosed Jews' or ten tribes of Israel under the Turks, and a demonstration that most Aristotelian tenets are against sense and reason.",
+    "note": "53 words as divided by the transcriber: about 30 unmarked, the rest supplied, probable or unread (word division, M/K confusion, abbreviations). Pre-registered test PREREG-1294b on this page: 0.3333 of the words of four signs or more end in a Latin ending, bar 0.35, 95th percentile of 1000 permuted tables 0.1212: INDETERMINATE by the bar, one word short. The table of key.tsv was not changed. AI transcription and reading (Fable 5.2), not checked by a person.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Fable 5.2 (AI agent), author's preliminary review, to be replaced by the maintainer's",
+     "date": "2026-12-08",
+     "reader_kind": "model",
+     "independent": false,
+     "note": "Preliminary, by the model that made the reading: reading_1294_p009.md read as sentences against translation_1294_p009.md. Two titles build Latin sentences with marked restorations; the first fragment and l. 15 do not, hence B. Not independent."
+    }
+   },
+   {
+    "doc": "hebr1294",
+    "label": "Hébreu 1294, p. 7 (Gallica f12)",
+    "transcription": "transcription_1294_p007.txt",
+    "decryption": "decryption_1294_p007.txt",
+    "reading": "reading_1294_p007.md",
+    "translation": "translation_1294_p007.md",
+    "language": "la",
+    "state": "decoded, not read",
+    "read_share": 0.4,
+    "summary": "Title of Guillaume Postel's De originibus (history of the East, of the Tartars, Persians and Turks, of the descendants of Abraham and Noah, unknown to the Latin world).",
+    "note": "Pre-registered test PREREG-1294 on this page FAILED by its bar (0.1458 of the words in a closed list of Latin function words, equal to the best of 200 permuted tables; mean of the controls 0.01); the bar was badly designed (short words) and was not moved. The reading was made afterwards with one sign read r instead of l, on a 776 px image; read_share is an estimate. AI transcription and reading (Fable 5.2), not checked by a person.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Fable 5.2 (AI agent), author's preliminary review, to be replaced by the maintainer's",
+     "date": "2026-12-08",
+     "reader_kind": "model",
+     "independent": false,
+     "note": "Preliminary, by the model that made the reading: reading_1294_p007.md is a title with many marked restorations and several unread stretches; it depends on one substitution chosen after the failed test, hence B at most. Not independent."
+    }
+   }
+  ],
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "The rest of both volumes (about 245 pages of 882, the sign text of 881 from p. 33 l. 6)",
+    "blocker": "not-attempted",
+    "detail": "Transcription work with the key, not cryptanalysis."
+   },
+   {
+    "item": "Signs for h, x, y, z; the extra sign in 'choses' (882 p. 1 l. 8); the M/K confusion; the group 'DANRE' (882 p. 1 l. 12); the abbreviation ·n· (881 p. 33 l. 5)",
+    "blocker": "too-short",
+    "detail": "One or two occurrences each in the passages transcribed; more pages are needed."
+   }
+  ],
+  "notes": "A secret script, not a cipher in the strong sense: the alphabet is the whole key. Zotenberg (1866) had already read the incipits of both texts; what is new here is the sign table, the sign-by-sign transcription and reading of the first lines, and the identification of 882 as alchemical. Zotenberg's quotations are taken from OCR and must be checked against the page image. Vajda's and Sirat's work and the literature on Postel's circle (F. Secret) were not consulted."
+ }
+}

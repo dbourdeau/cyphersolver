@@ -1,0 +1,19 @@
+# Moroccan diplomatic correspondence
+
+## Anūn and the Saadian cipher, 1600–1601
+
+Colin's 1927 edition, pp. 223–226, publishes the anonymous flyleaf account and a facsimile of the flyleaf. Colin explicitly leaves open whether the document that the anonymous writer worked on was a continuous message or a specimen alphabet. A later thesis labels its reproduction of Colin's figure as Anūn's secret-message note. The primary edition establishes that the reproduced object is the later flyleaf, whose author describes the earlier billet. The original billet remains unlocated and its contents cannot be vetted from the plate. [Colin, pp. 223–226](https://www.hesperis-tamuda.com/Downloads/1921-1929/Hesp%C3%A9ris%20Tamuda%201927.pdf#page=253) · [Later reproduction](https://dspace.univ-tlemcen.dz/bitstream/112/1076/6/chapitre2.pdf#page=11)
+
+An Algerian thesis cites al-Tazi (1983), p. 41, for Anūn's reported use of secret characters in correspondence and notes during the London embassy, and p. 42 for the sultan's diplomatic correspondence. This points to p. 41 for checking whether al-Tazi identifies an independent source, archive or surviving letter. The book was located through the Wadod record and two library catalogues. Its text at p. 41 remains unchecked. [Thesis, p. 155 nn. 3–5](https://bucket.theses-algerie.com/files/repositories-dz/8196154285925675.pdf#page=157) · [Wadod](https://wadod.net/bookshelf/book/2897) · [Meknes holdings](https://formation.flsh.umi.ac.ma/pmb/opac_css/index.php?id=99&lvl=publisher_see)
+
+| Repository or edition | Exact route and evidence |
+|---|---|
+| Archives du Maroc, Fonds de la Section Historique | SH33 (1549–1637), SH34 (1578–1765) and SH45 (1564–1688) are English-series research files assembled for the published edition. The official inventory describes facsimiles and correspondence. These are image retrieval routes, with no item-level cipher identification in the inventory. [Official inventory, p. 7](https://www.archivesdumaroc.ma/fr/wp-content/uploads/2024/02/REPERTOIRE-DU-FONDS-DE-LA-SECTION-HISTORIQUE.pdf#page=7) |
+| Archivo General de la Administración, Clemente Cerdeira papers | An archival-description study identifies this fonds and reports that the catalogue and digitized material were incorporated in PARES. Some items are untranslated Arabic manuscripts. The study gives no evidence that the nine-leaf manuscript consulted by Colin entered this fonds. [AGA description study](https://archivofsierrapambley.wordpress.com/wp-content/uploads/2012/12/ana_naseiro.pdf#page=6) · [PARES authority](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/153840) |
+| *Sources inédites*, Angleterre, vol. II | Colin identifies the published Arabic letters at pp. 150, 157 and 210, the embassy memorandum at pp. 177–179, and an Anūn name reference at p. 202. Pianel identifies the memorandum as a British record of Anūn's oral presentation. Gallica's edition was located, but the reader returned an access error. [Gallica edition](https://gallica.bnf.fr/ark:/12148/bpt6k5679981q) · [Pianel, p. 518](https://www.hesperis-tamuda.com/Downloads/1950-1959/Hesp%C3%A9ris%20Tamuda%201953.pdf#page=536) |
+
+## Later Makhzen
+
+Al-Tazi's 1979 edition *Rasāʾil makhzaniyya* covers correspondence relating to Muḥammad and ʿAbd al-Salām al-Tazi in 1875–1904. Keep it as a comparator alongside the 1983 cryptography monograph. The secondary literature cites Figuig's numerical designation as an example of coded place names, without identifying a particular ciphertext letter. [1979 edition holdings](https://biblio.edhh.ma/opac_css/index.php?id=43974&lvl=notice_display) · [Figuig reference](https://www.ibadou-arrahmane.com/wp-content/uploads/DHOR-NATHIR-LHILALI.pdf#page=14)
+
+No item from these routes qualifies for promotion on the evidence inspected.

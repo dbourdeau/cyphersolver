@@ -1,6 +1,6 @@
 # deboli1787: Deboli and Gołuchowski, St Petersburg, cipher despatches of 1787 in the "older code" (ZbPop 3, key ZbPop 444)
 
-Status: read in part (Brice Dudout, 6 Nov 2026; partial reading explained: 14 pieces read with the key of the time ZbPop 444, 5755 of 7036 words read by sense = 81.8%, no piece at 95%; the key failed our 0.90 test, 0.837 on a held-out pair).
+Status: read in part (Brice Dudout, 6 Nov 2026; partial reading explained: 14 pieces read with the key of the time ZbPop 444, 5499 of 7040 words sure = 78.1% (counting probable words too gives 81.8%; sure only, the 19 Nov 2026 rule, since 3 Dec 2026), no piece at 95%; the key failed our 0.90 test, 0.837 on a held-out pair).
 
 Contributed by Brice Dudout (Europe chiffrée), with Claude Opus 5.5 agents. Catalogue entry **416** (Deboli 1787, AGAD Zbiór
 Popielów sygn. 3; the status of 416 already records our sorting of the systems, 5 Nov 2026). Related: targets/deboli1788
@@ -76,7 +76,8 @@ Blind shape plates answered by Brice Dudout (shape only, no value shown) settled
 - 1,281 unresolved words over the 14 pieces (isolated syllables that do not construe) - blocker: open-codes; partly misread digits of the despatches, partly values of 444 that do not fit, and four places where the key itself is torn or rubbed out (1215, 1216, 1398, 1405)
 - the key fails our 0.90 test (0.837 on the held-out pair) - blocker: no-key-material; a new test on three 1786 despatches with clears in AKP 269 is pre-registered and not yet run
 - digits of the despatches read once, on the scans - blocker: illegible; blind plates were used only where one digit changes the reading
-- the 9933, 3865, 12282 and 4000 pieces - blocker: no-key-material; no key of the time found (AGAD 453/454 checked)
+- the 9933, 3865, 12282 and 4000 pieces - blocker: no-key-material; no key of the time found (AGAD 453/454 checked). For table 9933 only Fable's partial key exists (`dudout/9933/`, 0.711 on its one measure); it has read Z3-48 and Z3-53 in part and has not been applied to the other 17 pieces, which need a validated key first (a new test on other held-out 9933 despatches with clears in AKP 269)
+- Z3-48 and Z3-53: 630 of 2,183 words not sure (probable, restored from the clear, unresolved) - blocker: no-key-material; the key is PARTIAL (0.711 on its one measure) and the two pieces are spent for testing
 
 Not gaps of this reading (scope): the other pieces in code 444 (39, 45-47, 49-51; 56 is reserved as a control), which are not documents of this folder; the clear parts of each piece; Deboli's ZbPop 2 (1786, catalogue 415); the comparison
 with the AKP 269 clears, kept for a later test.
@@ -89,6 +90,28 @@ with the AKP 269 clears, kept for a later test.
 - [x] print: the IH PAN edition of Deboli's reports (Zielińska and Danilczyk) stops at 1782; Zielińska 2003 cites AKP 269 for 1786; no edition of 1786-87 found
 - [x] key-rebuild: not needed for 444 (key of the time); v2 and v3 re-read on the key image only
 - [x] retry: p07 and g3 decoded again with v3; plates Z3a and Z3G applied (v2 files)
+
+Decision, 3 Dec 2026 (maintainer's delegation): table 9933 is a different key from code 444, so under the one-key-one-entry rule it belongs in its own entry. It stays in this folder for now because only two despatches are read and it has no folder of its own; it is counted apart (0.711 on 2 pieces) and never added to the 78.1% of code 444. It becomes its own target when a validated key or further pieces are read.
+
+## Table 9933: Z3-48 and Z3-53 (`dudout/9933/`, PR #1207, 3 Dec 2026)
+
+Brice Dudout's folder `dudout/9933/` (its `README.md` has the detail) reads two despatches in table 9933, a one-part code
+(values in alphabetical order, no digit 5): **Z3-48** (St Petersburg, 30 Nov 1787; Ostermann at the Hermitage on Rumyantsev's
+and Potemkin's forces near Khotyn and the Polish frontier) and **Z3-53** (18 Dec 1787; the proposed treaty, Stackelberg, the
+secrecy of the negotiation). None of the files above changes.
+
+- **Key.** An independent key proposal by Fable (Anthropic API, lot 5, 11 Nov 2026), learned from six other 9933 despatches
+  aligned with their clears in AKP 269: 1,513 entries, frozen. It is a key recovered from external plaintext (the clears
+  of other despatches), not a key of the time.
+- **One measure** (pre-registered, 11 Nov 2026) against the AKP 269 clears of the two pieces: words S = 0.711, best of 200
+  shuffled keys 0.013; VALIDATED needed 0.85, so the key is **PARTIAL**. Both pieces had trained an earlier key (GEL9933)
+  that was not measured on them; they are now spent.
+- **Reading** (3 Dec 2026, with Fable's extended key folded in; a word gained by it is probable at most): 2,183 words of
+  the clear, **1,553 sure = 71.1 %**, the read share under the 19 Nov 2026 rule; 311 probable, 236 restored from the clear,
+  83 unresolved (counts of the folder's README; the `LECTURE-v2-*.out` files print 87/66 and 227/167 for probable/restored,
+  a difference of 3 words not explained in the files). Read in part. The decryption reproduces from the two keys with
+  `tools/decode9933.py`. The contents are known from the clears of the time (prior decipherment in archive); no running
+  reading in sentences is in the folder, so the two pieces are not yet `outcome.texts` entries.
 
 ## Credits
 

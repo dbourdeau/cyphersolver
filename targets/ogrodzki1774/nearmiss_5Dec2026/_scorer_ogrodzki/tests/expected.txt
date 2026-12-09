@@ -1,0 +1,17 @@
+s587R	s587R01 10 21 30	equal counts -> positional; each position 2-of-3
+s587R	s587R02 317^ 503_a 160½	marks agree in A,B; C differs (no dash, _b) -> A/B value stands
+s587R	s587R03 548_b^	mark order and case normalised (548^_B = 548_b^); C's 548_b is a different value
+s587R	s587R04 [...]	664_b / 664_c / 664: same figures, different marks -> no 2 agree -> hole
+s587R	s587R05 88? 77	88? kept (both agreeing readers doubtful); 77 bare (one agreeing reader not doubtful)
+s587R	s587R06 1 2 3 4	counts 4,5,4 -> ref C (median, earlier on tie); B's lone 9: present 1, absent 2 -> dropped
+s587R	s587R07 5 8 6 7	counts 3,4,5 -> ref B; 8 given by B and C -> stands; C's lone 9 dropped
+s587R	s587R08 [...] 12	[...] counts as present: 3 present, values 13/14 -> hole
+s587R	s587R09 40 41	line absent in C; A's extra 42: present 1, absent 2 (B and C) -> dropped
+s587R	s587R10 50 [...]	two readers only, 51/52 -> hole
+s587R	s587R11 60 62	{del:} dropped, {ins:} inline
+s584	# not scored (outside the plan's lines): s584L01 700 701	s584 L01 excluded (plan s.2)
+s584	s584L02 702 703	agreed
+s582L	s582L01 800 801	agreed
+s582L	CW 182	catchword kept (decode.py skips CW)
+s582R	s582R01 Proces 10	counts 2,2,1 -> ref A; a word agreed by 2 stands as text (decode.py class X)
+s582R	# no group left: s582R03	line in A only: every position dropped -> comment, so decode.py gets no empty label

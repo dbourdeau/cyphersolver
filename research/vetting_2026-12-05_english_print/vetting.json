@@ -1,0 +1,241 @@
+{
+ "4014": {
+  "date": "2026-12-05",
+  "by": "dbourdeau, project session 5 Dec 2026 (Claude Opus 5.5 subagent, batch english_print)",
+  "seen": {
+   "kind": "not online",
+   "where": "CSP Foreign Elizabeth vol. 23 (Jan-Jul 1589), pp. 103-119, British History Online page vol23/pp103-119, opened 5 Dec 2026 at the two Morgan entries (Flanders V ff. 12 and 14) and the Morgan-Cassano entry (f. 9). TNA SP 77/5 (Flanders V) is not digitised on Discovery; images only on Gale State Papers Online (subscription).",
+   "extent": "Two holograph letters of Thomas Morgan, Brussels, 26 February 1589, in French, 1 1/2 pp. each: to Bernardino de Mendoza (f. 12), two cipher passages and three cipher symbols; to Cardinal Maurescini, papal legate in France (f. 14), two cipher passages and one symbol.",
+   "cipher": "Calendar text for f. 12: \"[passage in cipher, undeciphered]\" twice and \"[two cipher symbols]\"; for f. 14: \"[passage in cipher, undeciphered]\" twice and \"[Cipher symbol]\". The editor prints no decipherment and no italic readings in either entry."
+  },
+  "prior_art": {
+   "decode": "decode_search.py 5 Dec 2026: \"Maurescini\" 0 records; \"Morgan\" 5 records, all SP 53 (1586) or Harley 6988 (1646), none of SP 77 or 1589; \"Mendoza\" only BRAH 9/31 (Lope Hurtado de Mendoza, 1524).",
+   "tomokiyo": "cryptiana unsolved.htm fetched 5 Dec 2026: the only Morgan hit is SP 53/16 no. 29(2) of 1585 (solved by Tomokiyo, Mary Stuart's French intelligence), not these Brussels letters of 1589; no Maurescini or Flanders V entry.",
+   "lasry": "cryptiana GL.htm (Lasry's decipherments) fetched 5 Dec 2026 and grepped for Morgan, Maurescini, Mendoza 1589: no hit.",
+   "edition": "CSP Foreign vol. 23 opened at the items: both letters calendared with the cipher passages bracketed as undeciphered; the editor's footnote on the neighbouring Morgan letter to the Bishop of Cassano (f. 9) says \"I have been unable to find any key to this cipher. It contains a great number of symbols, rarely recurring.\" No other printing found.",
+   "literature": "Web searches 5 Dec 2026 on Morgan's 1589 Brussels letters to Mendoza and Morosini, on Lasry-Biermann-Tomokiyo and Morgan's keys, and on Morgan and Owen Lewis: only the CSP and CSP Spanish (Simancas, Feb 1590, Morgan's ciphers named in the charges against him) entries and the 2023 Mary Stuart papers (1578-84 letters to Castelnau); no reading of these letters."
+  },
+  "key_check": "No Morgan key of 1588-89 is held here or on DECODE. Morgan's earlier ciphers with Mary Stuart (SP 53, 1585-86, keys read by Tomokiyo and in DECODE) were not tested, since the letters were not seen; the calendar editor found no key for the f. 9 cipher of the same weeks.",
+  "duplicates": "known.py \"Maurescini\", \"Thomas Morgan\", \"Flanders V\" (5 Dec 2026): only this lead and its sweep rows (sweep_2026-11_printed_editions_calendars). Not Sir Thomas Morgan of Bergen (Holland XXXI). The Morgan-Cassano letter f. 9 (24 Feb 1588/9, 3 1/4 pp., long cipher passages) is a separate item with no lead of its own.",
+  "searches": [
+   {
+    "query": "BHO CSP Foreign vol23 pp103-119, Flanders V ff. 9, 12, 14",
+    "result": "Both Morgan letters of 26 Feb 1589 calendared with \"passage in cipher, undeciphered\"; footnote on f. 9: no key found."
+   },
+   {
+    "query": "web: Thomas Morgan 1589 Brussels cipher Mendoza Morosini letter deciphered",
+    "result": "CSP Spanish Feb 1590 charges against Morgan only; no decipherment of these letters."
+   },
+   {
+    "query": "web: Lasry Biermann Tomokiyo Thomas Morgan cipher keys Flanders 1588 1589",
+    "result": "Only the 2023 Mary Stuart letters (1578-84); nothing on Morgan's 1589 letters."
+   },
+   {
+    "query": "decode_search.py Morgan, Mendoza, Maurescini",
+    "result": "No record of SP 77 or of these letters."
+   }
+  ],
+  "verdict": "open"
+ },
+ "4009": {
+  "date": "2026-12-05",
+  "by": "dbourdeau, project session 5 Dec 2026 (Claude Opus 5.5 subagent, batch english_print)",
+  "seen": {
+   "kind": "not online",
+   "where": "targets/guaras1577/NOTES.md (read 5 Dec 2026), which identifies the letter as TNA SP 70/143 f. 93 seen on Gale State Papers Online, and CSP Foreign 1575-77 no. 1264 as cited by the lead.",
+   "extent": "f. 93r 33 cipher lines, f. 93v 14 cipher lines (per the target).",
+   "cipher": "Not looked at in this pass: the target folder transcribed it."
+  },
+  "duplicates": "known.py \"Guaras\", \"Guerras\", \"SP 70/143\" (5 Dec 2026) and a grep of targets/: targets/guaras1577 is Antonio de Guaras to Don John, London, 15 Feb 1577, SP 70/143 f. 93, CSP no. 1264, the same letter; catalogue 303/1001 is the different 1574 letter.",
+  "verdict": "duplicate",
+  "closed": "Same letter as targets/guaras1577 (SP 70/143 f. 93, CSP Foreign 1575-77 no. 1264): Kervyn de Lettenhove IX no. 3359 pp. 200-201 prints Marnix's contemporary decipherment with three gaps, and the target rebuilt the key and passed a held-out test (status: no write-up). The second letter sent by Wilson on 10 Mar 1577 (CSP no. 1326) was checked by the target: no Guaras enclosure in SP 70/144."
+ },
+ "4010": {
+  "unvetted": "CSP Foreign 1575-77 opened at no. 1073 (BHO vol11/pp444-458, 5 Dec 2026): Smith's letter to Burghley (2 1/4 pp., signed) only says the d'Aubigny talk and 'all other particularities he has written in cipher'; the next item, no. 1074 'Intelligence in cipher', endorsed 'from Sir John Smythe's Cypher', 3 pp., is printed in clear by the editor (Calais garrison, Orleans news, code names Bleptis, Colchos etc.). So Smith's cipher is read in print for 1074; whether no. 1073 itself carries any ciphertext (the index lists 1073 as 'undeciphered') or only points to 1074 cannot be told without SP 70/141 (not digitised; Gale State Papers Online or Kew). DECODE 'Smith Burghley': only BL Add MS 4136 (Sir Thomas Smith)."
+ },
+ "4011": {
+  "date": "2026-12-05",
+  "by": "dbourdeau, project session 5 Dec 2026 (Claude Opus 5.5 subagent, batch english_print)",
+  "seen": {
+   "kind": "not online",
+   "where": "Calendar of State Papers Foreign, Elizabeth, 1572-74 (Crosby 1876), no. 1441, archive.org calendarofstatep10grea full text, opened 5 Dec 2026. TNA SP 70 for June 1574 is not digitised on Discovery; images only on Gale State Papers Online or by order.",
+   "extent": "One letter, 29 pages, signed, addressed and endorsed, in Portuguese: Francisco Giraldi to the King of Portugal, London, 4 June 1574.",
+   "cipher": "Calendar: \"A very long letter in cipher, apparently relating to his negociations with the Queen of England, respecting her subjects' traffic with Barbary.\" The editor gives no reading and guesses the subject."
+  },
+  "prior_art": {
+   "decode": "decode_search.py 5 Dec 2026: \"Giraldi\" 0 records; \"Portugal\" and \"Lisbon\" give AGS Estado 496 (1531-36) and 19th-century BL items, nothing of 1574; \"Sebastian\" one Venetian record.",
+   "tomokiyo": "cryptiana unsolved.htm fetched 5 Dec 2026, grepped for Giraldi, Giraldes and Portugal 1574: no entry.",
+   "lasry": "cryptiana GL.htm fetched 5 Dec 2026, grepped for Giraldi and Giraldes: no hit.",
+   "edition": "CSP Foreign 1572-74 opened at no. 1441 (text above) and at the index under Giraldi (letters 240, 1384, 1391, 1402, 1405 to Burghley, in clear; nos. 1385, 1407, 1437 his negotiation and the Queen's reply): no decipherment of 1441 anywhere in the volume.",
+   "literature": "Web search 5 Dec 2026 on Francisco Giraldes as Portuguese ambassador in London, 1574, cifra: Moreta Pedraz, 'Francisco Giraldes, fidalgo portugues de origen florentino', Revista Complutense de Historia de America 51/2 (2025), fetched: biography only, no mention of cipher letters or SP 70; Sederi and Lisbon theses on his embassy: no reading."
+  },
+  "key_check": "No Portuguese diplomatic key of the 1570s is held here or on DECODE; none known in print. Nothing tested, the letter not having been seen.",
+  "duplicates": "known.py \"Giraldi\", \"Giraldo\" (5 Dec 2026): only this lead, its sweep rows, and an unrelated Horatio Giraldi in targets/herbault1626. No catalogue entry or target.",
+  "searches": [
+   {
+    "query": "archive.org calendarofstatep10grea: Giraldi, no. 1441",
+    "result": "Entry 1441 calendared as a 29-page letter in cipher, unread; Giraldi's other letters in clear."
+   },
+   {
+    "query": "web: Francisco Giraldes embaixador Londres 1574 carta cifra D. Sebastiao",
+    "result": "Moreta Pedraz 2025 biography and embassy studies; no decipherment."
+   },
+   {
+    "query": "decode_search.py Giraldi, Portugal, Sebastian, Lisbon",
+    "result": "No record for this letter or its sender."
+   }
+  ],
+  "verdict": "open"
+ },
+ "4012": {
+  "unvetted": "Both calendars opened 5 Dec 2026: CSP Foreign 1572-74 (archive.org calendarofstatep10grea, Killigrew to Burghley 5 Feb 1573, p. 247, and the advices of Feb 1573, p. 251) and CSP Scotland IV (archive.org calendarstatepa00boydgoog, Killigrew's letters of early Feb 1573) only report that a Lethington letter to Huntly 'in cipher taken in Blackness' was 'not yet deciphered', that six James Kirkcaldy letters (two in cipher) went in Mr Secretary's packet, and that the arrow letter of 30-31 Jan was 'so torn that it could not be deciphered'. Neither calendar lists the cipher letters as items, so it is not shown that any ciphertext survives; needs a search of SP 52/24-25 and Cotton Caligula C IV (Gale State Papers Online / BL) for the enclosures."
+ },
+ "4013": {
+  "date": "2026-12-05",
+  "by": "dbourdeau, project session 5 Dec 2026 (Claude Opus 5.5 subagent, batch english_print)",
+  "seen": {
+   "kind": "not online",
+   "where": "Calendar of State Papers Foreign, Elizabeth, 1558-59 (Stevenson 1863), no. 8, archive.org calendarofstatep01grea_1 full text, opened 5 Dec 2026 (pp. 5-6), with the related no. 68 (Strasburg, 6 Dec 1558). The original (State Paper Office, 'R. O.') is not digitised on Discovery.",
+   "extent": "One holograph letter of 3 pp., 18 Nov 1558, signed 'Virtus pro divitiis', endorsed 'To my Lord Admiral'; the place of writing and a postscript are in cipher. Length of the postscript not given.",
+   "cipher": "Calendar: \"From.* .... Nov. 18, 1558. - With a postscript in cypher. Hol. Add. Signed: Virtus pro divitiis.\" The editor's footnote ascribes the letter to Thomas Randolph from the handwriting; no reading of the postscript is printed."
+  },
+  "prior_art": {
+   "decode": "decode_search.py 5 Dec 2026: \"Clinton\", \"Strasburg\" 0 records; \"Randolph\" 5 records, all 1559-72 (Add MS 4136, Add MS 33591, Cotton Caligula C II), none of 1558 or to the Lord Admiral; \"Augsburg\" no 16th-century English record.",
+   "tomokiyo": "cryptiana unsolved.htm fetched 5 Dec 2026, grepped for Virtus, Randolph 1558 and Lord Admiral: no entry.",
+   "lasry": "cryptiana GL.htm fetched 5 Dec 2026, grepped for Randolph and Virtus: no hit.",
+   "edition": "CSP Foreign 1558-59 opened at no. 8: summary of the clear text (Landgrave, Count Palatine, Diet at Augsburg) and the note on the cipher postscript; no decipherment. No. 68 (same signature, Strasburg, 6 Dec 1558, 4 pp.) has no cipher.",
+   "literature": "Web search 5 Dec 2026 on 'Virtus pro divitiis' with Randolph, Strasburg and the Lord Admiral: only BHO calendar pages of 1559-62 (Randolph sending letters in cipher in Oct 1559); no study or reading of the 1558 postscript."
+  },
+  "key_check": "No key of Randolph's of 1558 is held. His later Scottish ciphers (DECODE records of Add MS 33591 and Caligula C II, 1559-72) were not tried, the postscript not having been seen.",
+  "key_held": "Randolph cipher material of 1559-72 on DECODE (e.g. Add MS 33591 ff. 231-232, Caligula C II ff. 75, 277-279): untested against this postscript.",
+  "duplicates": "known.py \"Virtus pro divitiis\", \"Lord Admiral\", \"Strasburg\"+\"1558\" (5 Dec 2026): only this lead and its sweep rows; the Lord Admiral hits are other letters (r8358, cobham1588).",
+  "searches": [
+   {
+    "query": "archive.org calendarofstatep01grea_1: Virtus pro divitiis",
+    "result": "Two letters so signed (nos. 8 and 68); no. 8 has the cipher postscript, unread; footnote ascribes it to Randolph."
+   },
+   {
+    "query": "web: \"Virtus pro divitiis\" Randolph 1558 Strasburg Lord Admiral cipher",
+    "result": "Only later BHO calendar pages; no reading."
+   },
+   {
+    "query": "decode_search.py Clinton, Augsburg, Randolph, Strasburg",
+    "result": "Randolph records of 1559-72 only; nothing for this letter."
+   }
+  ],
+  "verdict": "open"
+ },
+ "2926": {
+  "date": "2026-12-05",
+  "by": "dbourdeau, project session 5 Dec 2026 (Claude Opus 5.5 subagent, batch english_print)",
+  "seen": {
+   "kind": "not online",
+   "where": "HMC, Report on the Manuscripts of the Duke of Portland, vol. VIII (1907), pp. 234-235 and introduction, archive.org manuscriptshisg01wardgoog full text, opened 5 Dec 2026. The Harley (Portland) papers are BL Add MS 70001-70523, not digitised; the volume holding these folios is not identified.",
+   "extent": "\"Eleven small folios of cypher in numbers\" (editor), writer, addressee, date and language unknown, filed after Blencowe's letter of 22 June 1706 and Bobin's keys.",
+   "cipher": "HMC Portland VIII p. 235, editor's note: \"There are eleven small folios of cypher in numbers\", which he tentatively links to the letters Blencowe failed on. Blencowe on those letters: \"I advanced not one step ... forced to quit the work imperfect\". No reading is printed or mentioned."
+  },
+  "prior_art": {
+   "decode": "decode_search.py 5 Dec 2026: \"Blencowe\" gives only BL Add MS 61575 (1709-10, Jaupain intercepts); \"Portland\", \"Bobin\", \"Pellerin\" 0 records; no record of a 1706 number cipher in the Harley papers.",
+   "tomokiyo": "cryptiana unsolved.htm fetched 5 Dec 2026, grepped for Blencowe, Bobin, Harley 1706: no entry. A Cryptiana blog post on 'a great cipher left undeciphered by William Blencowe' concerns Add MS 61575 (1710), another item.",
+   "lasry": "cryptiana GL.htm fetched 5 Dec 2026, grepped for Blencowe, Bobin and Portland: no hit.",
+   "edition": "HMC Portland VIII opened at pp. 234-235: Blencowe read Bobin's transposition letter to Pellerin with Bobin's key; the number folios are only described (text above). The introduction quotes the same Blencowe letter and adds nothing.",
+   "literature": "Web search 5 Dec 2026 on Blencowe 1706, Harley, 'insuperable' cypher: DNB and Wikipedia on Blencowe, De Leeuw on the 1707 Brussels intercepts; nothing on these folios. BL catalogue search 'Blencowe Harley' gave Add MS 4964, 61303, 61607, 61653, none of them the Portland papers."
+  },
+  "key_check": "Two keys of Isaac Bobin are filed just before the folios (HMC p. 235): one read the Pellerin transposition letter; whether either applies to the number folios is not recorded, and they were not tested here (folios not seen).",
+  "key_held": "Bobin's keys in the same Harley file (transposition key and 'another key, apparently to the same cypher'): untested against the number folios.",
+  "duplicates": "known.py \"Blencowe\", \"eleven small folios\" (5 Dec 2026): only this lead, the wave-18 sweep README and the unapplied proposal in vetting_2026-11-16_w20_b05; Blencowe's catalogue hits are other intercepts (1707-12). No catalogue entry or target holds these folios.",
+  "searches": [
+   {
+    "query": "archive.org manuscriptshisg01wardgoog: Blencowe, Bobin, eleven small folios",
+    "result": "pp. 234-235: number cipher folios described, Blencowe failed, no reading."
+   },
+   {
+    "query": "web: William Blencowe decipherer 1706 Harley insuperable cypher Portland papers",
+    "result": "Biographies and the 1710 Add MS 61575 cipher; nothing on these folios."
+   },
+   {
+    "query": "searcharchives.bl.uk: Blencowe Harley; Bobin cypher",
+    "result": "Four Add MS records unrelated to the Portland papers; no entry for Bobin."
+   },
+   {
+    "query": "decode_search.py Blencowe, Harley, Portland, Bobin, Pellerin",
+    "result": "Only Add MS 61575 (1709-10); nothing for the 1706 folios."
+   }
+  ],
+  "verdict": "open"
+ },
+ "2920": {
+  "unvetted": "Recueil des lettres missives de Henri IV, vol. IV (archive.org recueildeslettre04henr) opened at pp. 297-298 on 5 Dec 2026: the letter to Balagny of 15 Jan 1595 (copy, Archives municipales de Saint-Quentin, sent by M. Chauvinet) is printed complete from 'Mon Cousin' to the signatures Henry / Potier, and the footnote 'Le reste de la lettre, ecrit en chiffres, n'a pu etre dechiffre' stands on p. 297 under its opening words, so a ciphered remainder existed in the copy the editor received. Whether that copy and its cipher survive in Saint-Quentin is not known: the municipal archives' inventory was not reached (no online inventory found), so the ciphertext is not shown to exist today."
+ },
+ "4007": {
+  "date": "2026-12-05",
+  "by": "dbourdeau, project session 5 Dec 2026 (Claude Opus 5.5 subagent, batch english_print)",
+  "seen": {
+   "kind": "not online",
+   "where": "Kervyn de Lettenhove, Relations politiques des Pays-Bas et de l'Angleterre, vol. II (1883), no. CCCCLXXIII, pp. 92-94, archive.org relationspolitiq02nethuoft full text, opened 5 Dec 2026; source AGS Secretaria de Estado leg. 812 (folio not given), not on PARES per the lead.",
+   "extent": "One letter, Arras (Granvelle) to the bishop of Aquila, Brussels, 17 Nov 1559, about two printed pages of Spanish; four short gaps of dots where the ciphered words stood (after 'en lo de los', 'advertir a V. S., que es que', 'negocio de', 'las cosas de').",
+   "cipher": "Kervyn's note to the letter: \"Les passages chiffres de l'original sont remplaces par des points.\" The four ciphered passages are not read in print."
+  },
+  "prior_art": {
+   "decode": "decode_search.py 5 Dec 2026: \"Quadra\", \"Aquila\" 0 records; \"Granvelle\" 4 records (BNE 1548 and Brussels SEG keys 1647-98), none of 1559 or of Estado 812.",
+   "tomokiyo": "cryptiana unsolved.htm fetched 5 Dec 2026: Granvelle appears only for the 'Granvelle-Saint Mauris cipher' (AGS Estado 1381, 1551); nothing on Quadra, Aquila or 1559.",
+   "lasry": "cryptiana GL.htm fetched 5 Dec 2026: one Granvelle mention (a Cardinal in Flanders in an unrelated French letter); nothing on Quadra or this letter.",
+   "edition": "Kervyn II opened at the item (gaps of dots, note above). CSP Spanish Elizabeth vol. 1 (Hume 1892, archive.org calendarofspain01greauoft) checked at Nov 1559: nos. 71-77 are Feria and Quadra, no letter of Arras to Aquila of 17 Nov. Weiss, Papiers d'Etat du cardinal de Granvelle vol. V (1844, archive.org bub_gb_fs0NYg_AZNAC), table for Aug-Dec 1559, and vol. VI (1846, bub_gb_bbSLBkhHyVkC, starting Jan 1560): letter not printed.",
+   "literature": "Web search 5 Dec 2026 (Spanish) on Granvela, Quadra, cifra 1559, Estado 812: BHO Simancas calendar pages and Pich-Ponce 2024 (Cuadernos de Historia Moderna) on a Granvelle-Renard cipher letter of 1554 at Besancon; nothing on this letter."
+  },
+  "key_check": "No Granvelle-Quadra key of 1559 is held here or on DECODE. The Granvelle-Saint Mauris cipher of 1551 (Tomokiyo) and Granvelle's 1554 cipher with Renard (Pich-Ponce 2024) are other channels; not tested, the letter not having been seen.",
+  "duplicates": "known.py \"Quadra\", \"legajo 812\", \"Estado 812\" (5 Dec 2026): only this lead and its sweep row for leg. 812; the other Quadra lead is the Boston University Gonzalez papers (Quadra's letters to Philip II and Parma, 1559-63), a different set.",
+  "searches": [
+   {
+    "query": "archive.org relationspolitiq02nethuoft: CCCCLXXIII Arras to Aquila 17 Nov 1559",
+    "result": "Letter printed with four gaps; note that the cipher passages are replaced by dots."
+   },
+   {
+    "query": "archive.org calendarofspain01greauoft and Weiss Papiers d'Etat V-VI: 17 Nov 1559 Arras to Aquila",
+    "result": "Not calendared and not printed in either."
+   },
+   {
+    "query": "web: Granvela obispo de Arras Alvaro de la Quadra cifra 1559 carta descifrada Simancas Estado 812",
+    "result": "Only Simancas calendar pages and a 1554 Granvelle-Renard cipher study; no reading."
+   },
+   {
+    "query": "decode_search.py Granvelle, Quadra, Aquila",
+    "result": "No record of this letter."
+   }
+  ],
+  "verdict": "open"
+ },
+ "4008": {
+  "unvetted": "blocked to scripts at digitalisate.sub.uni-hamburg.de: needs Chrome to open Birkner 2011 (ZGSHG 136, pp. 89-98; resolver PPN770142370_2011 redirects to a bot challenge). Also the originals, LASH Abt. 20 Nr. 40 a-d (500-800 letters, 1676-1703), were not seen and their digitisation in Arcinsys was not checked; with Birkner's sign table in print and about ten extracts read, the series needs one sample bundle seen and Birkner's own list of what he read before it can be called open or partly read. DECODE 'Wolfenbuttel', 'Plon', 'Rudolf': nothing for this correspondence."
+ },
+ "3949": {
+  "unvetted": "CSP Foreign vol. 19 opened at the item (BHO vol19/pp256-267, 5 Dec 2026): Stafford to Burghley, Paris, 25 Jan 1584/5, 1 p. holograph, France XIII. 16, 'Names in cipher, undeciphered', the summary naming 'Batson, Aldred, the mignons' in italics (taken from his letter to Walsingham of the same day, XIII. 14). An AI-only reading of the five runs with Stafford's Burghley key (SP 106/2 ff. 120-121) is recorded in targets/stafford1586/NOTES.md and issue #1042 (closed), and by the maintainers' decision of 1 Dec 2026 it stands only after a person checks it. The leaf is on Gale State Papers Online only: needs a reader's SPO login to check SP 78/13 f. 16r sign by sign."
+ },
+ "3993": {
+  "date": "2026-12-05",
+  "by": "dbourdeau, project session 5 Dec 2026 (Claude Opus 5.5 subagent, batch english_print)",
+  "seen": {
+   "kind": "scan",
+   "where": "BL Cotton MS Caligula B VII, IIIF manifest https://bl.digirati.io/iiif/ark:/81055/vdc_100166743607.0x000001: f. 66r (7071 px native) whole page at 767 px and the cipher block cropped at 2000 px for 5600 px of page (about 0.36 of native), f. 64v whole at 767 px, f. 65r strip cropped at 2000 px; 5 Dec 2026. Printed: State Papers, King Henry the Eighth, vol. IV (1836), no. CXXVIII pp. 360-366, and LP IV(1) no. 1273, both archive.org full text.",
+   "extent": "Magnus to Wolsey, Edinburgh, 19 Apr 1525, ff. 62r-66v; f. 66r carries 14 lines of cipher signs (about 40 signs a line, about 500 signs) between a three-line clear passage at the head and the clear paragraph 'There is grete spiling'. f. 65r is a strip with a cipher alphabet (a-u, w x y z, a sign under each letter, some letters with two).",
+   "cipher": "Sign cipher with letters, digits and invented signs. The passage that the cipher replaces stands in clear in a second, rougher hand on the leaves themselves: the last four lines of f. 64v ('The yong king as he saith to me had lever be in England ... with my poor mynde to be shewed in the same') and the three lines at the head of f. 66r ('Scotland is nothing provided for warre ... wolde be had ayeinst Fraunce'), about 470 letters against about 500 signs. State Papers IV p. 366 prints that text with the note 'In the original this paragraph was written in cypher', and LP IV(1) 1273 says 'Partly in cipher, deciphered by Tuke'."
+  },
+  "duplicates": "known.py \"Caligula B VII\", \"Thomas Magnus\" (5 Dec 2026): only this lead and research/dudout_existing_2026-12-04; DECODE 'Magnus', 'Wolsey', 'Tuke': no record; the Caligula records on DECODE are C II and C V.",
+  "key_in_volume": "f. 65r cipher alphabet strip (a-z less j and v, some letters with two signs): not applied here; a first look shows the cipher also uses Latin letters (m, e, d) absent from the strip, so whether the strip is this letter's key is open.",
+  "verdict": "read",
+  "closed": "Contemporary decipherment, attributed to Brian Tuke by LP IV(1) no. 1273 ('Partly in cipher, deciphered by Tuke'), written in clear on f. 64v (last four lines) and at the head of f. 66r, and printed in State Papers Henry VIII vol. IV p. 366 with the footnote that the paragraph was in cipher. The lead's open question (where the cipher starts) is answered by the leaf: the 14 cipher lines on f. 66r replace the passage from 'The yong king as he saith' to 'ayeinst Fraunce'."
+ },
+ "3994": {
+  "date": "2026-12-05",
+  "by": "dbourdeau, project session 5 Dec 2026 (Claude Opus 5.5 subagent, batch english_print)",
+  "seen": {
+   "kind": "scan",
+   "where": "BL Harley MS 7003, IIIF manifest https://bl.digirati.io/iiif/ark:/81055/vdc_100155077153.0x000001: f. 24r whole at 767 px and its top cropped at 2000 px for 4200 px of page (about 0.48 of native 6768 px), f. 22r whole at 767 px; 5 Dec 2026. Printed: Green, Letters of Queen Henrietta Maria (1857), archive.org lettersofqueenhe00henr full text, the letter of [13] Aug 1643 ('Suffolk, Norfolk, or Huntingdonshire').",
+   "extent": "Copies of the queen's letters to Newcastle, 1643-44: on f. 24r three lines of dotted numbers (8.40.48.62.45.32.15.37.23.25.7.66 ...) inside the French text of the August 1643 letter; f. 22 (7 Oct 1643) and the 10 Feb 1644 letter as described by the lead.",
+   "cipher": "Numbers of one and two digits for letters, with the decipherment written over them in the same copyist's hand: 'En Southfolke', 'Norfolke', 'or', 'Huntington', 'shire'. Green's preface says the cipher passages are in italics in his text, 'with the deciphering generally interlined' in the original, and he prints the passage in English."
+  },
+  "duplicates": "known.py \"Harley 7003\", \"Harley MS 7003\" (5 Dec 2026): catalogue entry 137 is Cowley's letters at ff. 314-316 (DECODE R7768-9), another item; target hm1645 is the 1645 king-queen cipher, a different key per the lead. DECODE 'Henrietta' gives only SP 106/10 records (1645-46); 'Newcastle', 'Cavendish', 'Harley_7003' 0 records.",
+  "verdict": "read",
+  "closed": "Decipherment interlined on the leaf (f. 24r: 'En Southfolke', 'Norfolke', 'Huntington', 'shire' over the numbers; f. 22 likewise per the lead) and the letters printed in Green, Letters of Queen Henrietta Maria (1857), with the cipher passages in italics ('to go into Suffolk, Norfolk, or Huntingdonshire', letter of Aug 1643). The key is not printed but can be rebuilt from the interlined pairs."
+ }
+}

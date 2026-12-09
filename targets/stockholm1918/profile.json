@@ -464,6 +464,15 @@
    "kind": "sibling key",
    "what": "Quoted 18470 groups converted through the double-numbered page lists Mendelsohn prints for 37000, 29000 and 2500, against shuffled page pairs: every family inside the control range. Only those listed pages can be converted, so this tests a fraction of each code.",
    "result": "ruled out"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "literature search",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Willy Nilsson (issue #1161) matched System A (w765, w763, w735; mark 1219) to George Lasry's WWI Cipher Repository records of code 97/9700 with additive, identified in print by van Kampen & Lasry (2026, sect. 6.4.8); w2635 has the same mark. Prior identification found, no plaintext or key. Frames, headers and counts checked against this folder; the paper and records not opened here. Catalogue 2961-2963 (the same three telegrams, imported from Lasry's list) set counted false and linked to 654; SSA IR 4763-4765 added as an archive lead (needs physical access). Recorded 2 Dec 2026 by Claude (AI agent) for Daniel Bourdeau (decision by Daniel Bourdeau, 2 Dec 2026).",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -491,6 +500,40 @@
    {
     "item": "Any MI-8 or Room 40 decode",
     "blocker": "needs-physical-access"
+   },
+   {
+    "item": "System A (code 97/9700 with additive): SSA files IR 4763-4765 (reconstruction, encoding table, worksheets), NARA container 1029",
+    "blocker": "needs-physical-access"
+   }
+  ],
+  "credits": [
+   {
+    "who": "nilsson",
+    "role": "pointer",
+    "note": "matched System A (indicator 1219) to Lasry's code 97/9700 records and checked the headers; with OpenAI ChatGPT / GPT-6 Astra Pro and collaborating AI agents",
+    "date": "2026-12-02",
+    "source": "issue #1161"
+   },
+   {
+    "who": "lasry",
+    "role": "identification",
+    "note": "System A identified as code 97/9700 with additive, indicator 1219 (van Kampen & Lasry 2026; WWI Cipher Repository records of w735, w763, w765)",
+    "date": "2026-12-02",
+    "source": "issue #1161"
+   },
+   {
+    "who": "vankampen",
+    "role": "identification",
+    "note": "code 97/9700 with additive under indicator 1219, documented with George Lasry (Cryptologia 2026, sect. 6.4.8)",
+    "date": "2026-12-02",
+    "source": "issue #1161"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "note": "issue #1161: our own transcription of w763 (Hintze, Berlin, 27 Jul 1918, NARA M367 roll 141 frame 1256), made on 28 Oct 2026 before the issue, ends its header with the 1219 indicator and has C5428 and 194/4/190, as in the match to code 97/9700; the identification is van Kampen and Lasry's",
+    "date": "2026-12-02",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1161#issuecomment-7357530026"
    }
   ]
  }

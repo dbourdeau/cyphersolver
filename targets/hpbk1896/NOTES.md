@@ -1,9 +1,25 @@
 # hpbk1896: Hilmi Pasha telegrams, palace to Yemen, 1896-1902 (Koc University HPBK)
 
-Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked)
+Catalogue entries 2646 (system B), 2647 (system A), 2575 and 2577 (pooled, corrected). **System B: read in part (5 Dec 2026,
+contributed by impossiblebearclaw with Gemini agents, PR #1317); system A: not read.** The section "System B, 5 Dec 2026" below
+summarises the contribution; its files are in `impossiblebearclaw/` (NOTES.md, key.tsv, reading.md, word_audit.tsv, FreeTSA-stamped
+`protocol/` and `verification/`). The rest of this file records the first session (14 Nov 2026): what the pages are, what was
+tried, what stopped it. Brice Dudout's ten-sheet transcriptions and tests (PR #702) are in `dudout/`.
 
-Catalogue entries 2646 (system B), 2647 (system A), 2575 and 2577 (pooled, corrected). Not read. This file records the first
-session (14 Nov 2026): what the pages are, what was tried, what stopped it.
+## System B, 5 Dec 2026 (PR #1317, impossiblebearclaw)
+
+* Key: zero-free reverse-alphabetical letter table, 67 = alif down to 33 = ya (skipping 60, 50, 40; 77 and 87 also alif, 16 and
+  17 also dal), plus 2- and 3-digit codes for words and suffixes (668 -de, 669 -den, 671 -nin ...): 155 of 249 codes anchored,
+  94 open (166 occurrences). It settles Dudout's "49" conflict by separating riq'a 2, 3 and 4 (39 = lam, 49 = sad, 33 = ya).
+  The same table reads 21 sheets of catalogue 2646 and the siblings 533 (2575), 576 and 578 (2577). HPBK 688 (2575) is a different
+  rekeyed 2-digit table and stays unread; the 3-digit codes of 599 are not part of this work.
+* Words (19 Nov rule, word_audit.tsv, recounted here): 1,011 sure, 538 holes, 166 clear on the 21 sheets of 2646 (65.3%); six bare
+  telegrams 259 of 414 (62.6%); siblings 80 of 113 (70.8%); 24 sheets 1,091 of 1,662 (65.6%). Under the 95% bar: read in part. The
+  interlined sheets are partly in-sample (the key was built on them), the bare telegrams are not.
+* Holdout (tools/holdout, FreeTSA stamps, `check.py` valid): v1 interlined 495, 536, 623: 0.6317 against 0.2165, not validated against
+  the 0.70 bar; v2 bare telegrams, independent lexicon: 0.4427 against 0.2665, validated; v3 siblings: 0.4511 against 0.2303, not
+  validated against the group bar. All three beat 9,999 controls.
+* All transcription, key work and readings are by AI agents (Gemini); no person has checked the signs against the images.
 
 ## Material
 
@@ -46,17 +62,28 @@ page is not counted as ours).
 
 ## Remaining gaps
 
-* System B numeral-to-letter and numeral-to-word table: not built; open-codes. Needs a careful hand transcription of 578
-  against the clear 725/748 of the same day, then 599, 546, 562, 575, 577, 580, 585.
-* System A group-to-word table: not built; open-codes, 12 sheets, black glosses on about a third of the groups.
-* Sheets 483, 495, 498, 518, 524, 527, 533, 536, 620, 688, 1761, 1791 did not load in the sweep; retry under the item id.
-* 587 and 602 (B) and the clear same-day crib sheets (725/748, 726/764, 1070, 732, 766, 727) untouched.
+- 94 of 249 catalogued System B codes (166 occurrences) without a value - blocker: open-codes; seen once or twice, no clerk's gloss, no parallel clear text; the clear same-day sheets 725, 748, 726, 764 are a crib source not yet aligned
+- HPBK 688 (cat. 2575), a separate rekeyed 2-digit table, 0 sure words - blocker: no-key-material; no gloss and no System B code on it, shifts and annealing gave no Ottoman
+- the 25 transcriptions, none checked sign by sign by a person - blocker: illegible; pale pencil, riq'a 2, 3 and 4 close; checking needs a reader of the images
+- holdout v1 (interlined) and v3 (siblings) not validated against their bars - blocker: open-codes; both beat 9,999 controls, the key was calibrated on riq'a shapes afterwards
+- HPBK 599 and 483 (System B, cat. 2577) not transcribed - blocker: open-codes; not touched by PR #1317; 599 carries 3-digit codes not in the table
+- System A (cat. 2647, 12 sheets of five-digit groups), a different cipher with its own entry, not attempted and not part of this reading - blocker: no-key-material; no table exists, black glosses on about a third of the groups
 
 ## Escalation
 
-Tried: image route, hand reading of 599/578 (B) and 600 (A), layer separation (failed). Not tried: a per-line hand
-transcription of 578 against 725/748; clustering numeral glyphs; the cipher book HPBK 1791 (needs a re-fetch); Ben-Bassat,
-Turcica 46 (2015), and BOA HR.SFR / DH.SFR for the Yildiz-Yemen code books; asking Koc whether 1791 is a code book.
+- [x] siblings: 533 (cat. 2575) and 576, 578 (cat. 2577) read with the same table (holdout v3); 688 tested and found a different table; 599 and 483 not transcribed; the HPBK sheets are Koc records, not DECODE records
+- [x] clear-pages: the clear same-day sheets 725, 748 (28 Apr 1901) and 726, 764 (5 Jun 1901) identified as cribs (catalogue 2577); only the date of 576 against 726 and 764 was compared, no line alignment yet
+- [x] known-keys: Dudout's gloss tables v1 and v2 (PR #702) superseded by the PR #1317 table, which settles their '49' conflict; no other key of the series is known
+- [x] print: known.py and web searches (14 Nov and 5 Dec 2026) found no edition, study or decipherment of these telegrams; Ben-Bassat (Turcica 46) and BOA HR.SFR / DH.SFR code books not searched
+- [x] key-rebuild: letter table and 155 codes built from the clerk's interlined letters on 12 training sheets, refitted on all; annealing and additive shifts tried on 688 only
+- [x] retry: key applied to the six bare telegrams and the siblings after freezing; unread groups not rerun with a further extended key, so the 94 open codes stand
+
+## Transcription doubts
+
+- riq'a 2, 3 and 4 numerals (39, 49, 33; HPBK 541, 652) - read: 39 = lam, 49 = sad, 33 = ya; checked: decode, image (3x crops by the contributor's AI agents only, no person); the split resolves Dudout's '49' conflict but is not confirmed by a reader
+- 4 and 2, 6 and 7 in the pale pencil hand (all 25 sheets) - read: as arbitrated between two blind AI passes; checked: decode, image not compared by a person; two blind AI passes were arbitrated
+- 684, 695, 946 and other 3-digit codes read once (HPBK 495) - read: as transcribed; checked: decode, image not compared by a person; unresolved
+- one-digit slips inside words (bare telegrams 527, 546) - read: left as the decode gives, counted as holes, not repaired; checked: decode, image not compared; unresolved
 
 ## Contribution: dudout/ (15 Nov 2026), partial
 

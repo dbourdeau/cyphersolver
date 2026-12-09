@@ -467,19 +467,91 @@ transcribed), cross-linked.
 
 ## Two Spanish enclosures in Philip’s correspondence, 19 November 2026
 
+The cipher samples below (32v, 34r) are decoded with Brice Dudout's composite key K4 (`targets/figueroa1534/validation/K4.tsv`), not with the 1549 tables of this entry.
+
 In the dispatch from Monzón of 6 October 1552 the mention of Ambassador Figueroa’s letters of 6 August and the copies they enclosed appears twice. On 32v cipher follows that introduction. On 33r–v a separate sheet in ordinary Spanish continues it with news of Siena and a request for Ferrante’s judgment. Two independent AI readers agreed at 295 of 308 word positions on that sheet. Its relationship to the original can be seen at the change of script. Its origin as a draft, decipherment or other copy remains open. Three initial checks on the cipher missed. A later comparison on 34r lines 2–3 passed with 30/51 usable signs, two exact fragments totalling 15 letters and a maximum control score of 10. Three further comparisons on 32v missed. [Four comparisons, plans and replay](beling_october1552/continuation34/README.md) [Manuscript](https://edl-jarvis.cultura.gov.it/meta/iiif/897e61b7-4957-4f07-b4d2-debae54659a1/manifest) · [Clear text, English rendering and cipher checks](beling_october1552/NOTES.md)
 
 Six passages of the dispatch of 14 March 1553 also have a Spanish witness on 37r–38r. Two agents independently transcribed it. The cipher opening still lacks a verified reading. Two title spellings on October 34r have independent reader agreement. A later image check records the maintainer’s proposed readings in context. [March enclosure](beling_march1553/NOTES.md) · [October titles and May audit](beling_codewords/NOTES.md) · [Follow-up image check](beling_october1552/NOTES.md)
 
+## The November 1549 proposals (PR #833, merged 20 Nov 2026)
+
+[`beling_nov1549/`](beling_nov1549/NOTES.md) (Andrew Beling with AI agents) compares the disputed signs of the 14 Nov 1549 letter on the Estense images and proposes a reading at eleven of the 23 places where the two readings differ: apuntar; de at A11.21; no at A13.13, A14.6, A15.19 and B27.21; pretiende; nonbre; dezis; segura; procurar. Its three tests for the other places (the cross against Figueroa's letters, a lexical test, a nearest-shape test of c. 60v line 22) missed. **Applied on 1 Dec 2026** where Brice Dudout's look at the images agrees, which is at all eleven (decision by Daniel Bourdeau; section "The 23 places of 14 Nov 1549" below). Until then they were not applied, for the reasons that follow. Who decides each kind:
+- pretiende and nonbre follow from the project's own sign file (pre, ti, e, n, de; no, n, b, re), which the rule above already counts: the maintainers can correct the project's reading.
+- The other nine rest on the image, a kind of evidence the rule above does not yet count: the owner decides whether an image settles a difference, and a change to the project's reading needs the second maintainer.
+- Five of them would change WAINUT's reading (apuntar and the four de / no at A11.21, A13.13, A14.6, A15.19): WAINUT is asked on issue #618; its files under `wainut/` stay as filed.
+- `vela` = Roma (seen at c. 32v of Philip's dispatch of 6 Oct 1552, PR #828) is likewise not carried into the 14 Nov reading: a decision for the two maintainers.
+
+`beling_nov1549/goselini_and_the_parma_letters.md` (commit 304fbabd53, merged with #833) was added after the review of #833. Its sources are not checked here (Goselini's *Vita del prencipe don Ferrando Gonzaga*, 1574; cc. 71-75 of the Modena file), with one exception: the Calendar of State Papers Spain IX, pp. 479-480 (british-history.ac.uk, one request, 20 Nov 2026) does print an extract of Gonzaga to the Emperor, Milan, 29 Nov 1549, Simancas E. 1196, with the Count of Lodron's two proposals from Ottavio (the Farnese party for the Emperor in the election; Siena asked for, Parma, Piacenza, Novara and the Naples holdings offered), Gonzaga declining to promise the exchange, and copies of his letters to Diego de Mendoza and the Cardinal of Mantua. The Calendar names the writer Fernando Gonzaga.
+
+## The 23 places of 14 Nov 1549: decision of 1 Dec 2026 (issue #618)
+
+Brice Dudout (with Claude, issue #618, 28 Nov 2026) proposed readings at the 23 places where the project's reading and
+WAINUT's differ on a sure word: the cross is tt in Meister 1906 no. 62 (pp. 212-213, "Cifra di Don Ferrante Gonzaga con
+la M.ta cesarea dell'imperatore Carlo V. Item con Natale suo secretario"; double-letter box ll, rr, ss, tt = +, no ct; a
+later copy, Argenti collection; public domain, archive.org `diegeheimschrift00meis` leaves 228-229), *hallarnos* at B21-B22
+(with a blind human shape check of B22 on 28 Nov 2026), and agreement with Andrew Beling's eleven proposals of PR #833 after
+his own look at the Estense images (not blind: he knew both readings and Beling's results).
+
+**Decision by Daniel Bourdeau, 1 Dec 2026.** (1) + = tt from Meister's table is applied where the project's reading uses
+that sign: the eleven places (Ottavio at nine, remittimos at two) are settled as tt, as the project read them; `sign_table.tsv`
+records the source. (2) Of the 23 places, only those where both image comparisons (Andrew Beling's and Brice Dudout's) agree
+change; the rest stay doubts. Applied by Claude (AI agent) for him:
+- Both agree at Beling's eleven: **apuntar, de at A11.21, no at A13.13, A14.6 and A15.19** are the project's reading already
+  (WAINUT's differ; its files under `wainut/` are not edited); **no at B27.21, pretiende, nonbre, dezis, segura, procurar**
+  change in the project's reading. pretiende and nonbre follow the project's own sign file (no sign changed); the other four
+  change one sign each in the sign files (`14nov1549_60v.tsv` line 27: x-stroke-o de -> x-curl no; `14nov1549_61v.tsv`
+  line 11: crossV-bar ze -> crossV-2dots zi, g-o ro -> g-1dot ra; line 23: x-stroke-o de -> X-o pro), each with a dated
+  header note; `build_texts.py` rebuilt `14nov1549_decryption_signs.txt` and `validation.tsv` (counts.json unchanged).
+- **hallarse / hallarnos stays a doubt**: Beling's readers split there, so the two comparisons do not agree.
+  3 Dec 2026: Brice Dudout's second pass over the 23 places (issue #618, 2 Dec 2026, https://github.com/dbourdeau/cyphersolver/issues/618#issuecomment-7358011010; not blind, by his own account) agrees with the 22 settled; he describes the sign at 60v B22 (a hook into a loop, a fine stroke down to a dab at lower left, a small separate tick above, no crossing stroke as in the *de* at A11.21; compared with the *no* at A13.13, A14.6, A15.19) and still rates *hallarnos* probable. His blind shape check of 28 Nov was already weighed on 1 Dec, so the doubt stays until a blind comparison by a second reader agrees (decision by Daniel Bourdeau, 3 Dec 2026). His note on D11.22 (*segura*: the oval is the g's own head, the separate dot is the mark) agrees with the change already made on the dot (g-1dot ra).
+- `comparison_14nov1549.tsv`: 22 of the 23 verdicts now read "settled 1 Dec 2026" with the basis; hallarse stays open.
+- Counts: the six changed words were sure before and stay sure, so the project's count (837 of 1,007 tokens, 83%) and the
+  class (read in part) do not change.
+- vela = Roma and the open code words are not part of this decision.
+
+## 25 Jun 1546 read in part: two independent readings (Brice Dudout with Claude, 3 Dec 2026)
+
+Status of this letter (`ph1546`): read in part, 156 of 185 words sure (84.3%), counted on sure words only. The author's
+count was 172 (93.0%) after Brice Dudout's blind plate of 3 Dec 2026 (169 before it); the maintainer's review of 4 Dec 2026
+moved 16 words to probable (see the last bullet). Folder
+`dudout_philip1546/` (README, reading, English translation, word table, sign corrections); no image is copied.
+
+- Key: WAINUT's `wainut/key.tsv`, the key confirmed on the held-out portion of 14 Mar 1553 (closed PR #1012). Shapes:
+  Brice Dudout's arbitrated transcription of 27 Nov 2026, corrected at the image where both readers saw it otherwise.
+- Reading A: Fable (Anthropic API, claude-fable-5-2), one request. Reading B: Claude Opus 5.5, written blind to A and
+  hashed before the comparison (SHA-256 `ec1eee2f4b99445c2f59c41ed860482121fd7e35ac6e21460b62517e3e621b44`).
+  Same word at 182 of 185 places. Sure = both agree and every sign has a key value, or a value confirmed in two contexts.
+- Reservation: B's reader had seen our notes summarising A's theme and eight of A's value corrections; B checked each in
+  its own contexts. Both readings start from the same shape transcription and key.
+- Sign values that differ from our crosswalk of PR #1012: seven-2dots = bi, ys-1dot = ua, barred o = ge (not ne),
+  crossed x with two dots = pri, 9 = u in this hand (q with a straight stem), E = ho, ex = he; the joined 6 is the u mark
+  (os = gu, ns = fu, Zj = ju).
+- Contents: the prince of Albret gathers artillery and munitions at Navarrens, which he has fortified, against Navarre, but
+  has no foreign troops known; two thousand foot raised for Lombardy wait at Tortosa for the galleys of the Prince (Doria)
+  and of Sicily.
+- Open: see the plate and review bullets below for the current count (156 sure after review round 9).
+- Plate (3 Dec 2026, evening): Brice Dudout answered a blind letter-by-letter plate on the doubtful signs (8 places, 4 hidden
+  controls, 4 of 4 right; rule, effects and option order hashed before the answers). manda (dotted L = ma), Ya and ya (one
+  isolated dot, not the cancel dots) become sure; infantes goes to unresolved (small dotted e = ha, against the sense); 7 (y),
+  g-o (hechos), the crossed double stem (sabe) and b̂ (havría) keep their class. Now 172 sure, 10 probable, 1 restored,
+  2 unresolved; four more sure words would pass 95%. No second plate on these places.
+- Review round 9 (4 Dec 2026): the maintainer's request of 3 Dec 2026 was to count as probable the words whose signs an AI
+  reader settled between look-alike shapes at the image (owner rule of #917). The plate did not cover them, so 16 words go
+  from sure to probable: principe x2 (x+: = pri), gente, estrangera, magestad, diligencia (barred o = ge), sin, usado,
+  haureys (q = u etc.), nauarrens, nauarra, lleuarlos x2 (ys-1dot = ua), las (l. 18), and entendido and deste (reader A
+  alone). Now 156 sure (84.3%), 26 probable, 1 restored, 2 unresolved: read in part, 20 words short of 95%. Reading B and
+  reader A's raw output, also asked for on 3 Dec, are not in the folder; the 182 of 185 agreement is unchecked.
+
 ## Remaining gaps
-- 14 Nov 1549: 23 differences between sure words of the two readings (Ottavio / Octauio and remittimos / remictimos; de / no at five places; hallarse / hallarnos; procurar / de curar; four vowel marks) and the systematic table differences (R, N, f / ff) - blocker: not-attempted; each is one sign on the Estense images, which are open; `comparison_14nov1549.tsv` lists the places
+- 14 Nov 1549: hallarse / hallarnos (60v B21-B22), the one difference between sure words of the two readings left open on 1 Dec 2026 (22 of the 23 settled, below), and the systematic table differences (R, N, f / ff) - blocker: illegible; the two image comparisons do not agree there (Andrew Beling's two readers split; Brice Dudout reads nos, with a blind human shape check of 28 Nov 2026, and on 2 Dec 2026 described the sign in a second, non-blind pass, still favouring nos as probable; decision by Daniel Bourdeau, 3 Dec 2026: no change); a blind comparison of the sign by a second reader would settle it
 - 14 Nov 1549, reading 1: 129 tokens of sign values that do not form words (c.60v lines 7-8 and 23-27, c.61r L4-5 and L16-18, c.61v L18 and others) - blocker: not-attempted; reading 2 gives words at most of them, not yet checked sign by sign against the sign files of reading 1
 - 14 Nov 1549, reading 2: 53 repairs, 38 proposals, 2 holes (A14 `lalgunte`, A16 `et ud y tu`); differences of WAINUT's blind pass on A08-D23 not all settled; A00-A07 one pass - blocker: not-attempted; reading 1 is sure at 25 of these places; a zoom reading of A00-D13
 - Hints from Brice Dudout (issue #618, 17 Nov 2026), from his study transcription of the Simancas sheet of 1866, **not checked** on the Estense images or on the sheet: `et` is listed among the nulls, beside the sheet's rule that signs with two dots below are nulls; `tu` = lea (doubtful, perhaps liga); `ud` is not on the sheet. Leads only. His own reading file differs from WAINUT's at three code places only (D08, D15, D17), all already carried in `14nov1549_reading_wainut_codes.md`.
 - Code words: vela/bela, et ud, tu, and the letters of nerp / nep - blocker: open-codes; not on the Simancas list of 1866 or not making sense with it
 - 20 Nov 1549, last two lines of c.64r; 30 Sep and 20 Nov not yet editions (reading 1 has the first of seven passages of 30 Sep; WAINUT's blind pass covers all, unrepaired) - blocker: not-attempted; the marginal decipherments give the text, a line-by-line sign pass is owed
 - Philip c. 10r, c. 26r, c. 28r: one primary pass each; the vicariate passage on c. 26r is unsafe - blocker: not-attempted
-- Philip 25 Jun 1546, 14 Mar 1553, the letter catalogued 16 Jun 1563: decoded, not read - blocker: not-attempted; need a pass in a named sign set. For 14 March the Spanish sheet on 37r–38r supplies six reference passages for comparison with the original
+- Philip 14 Mar 1553, the letter catalogued 16 Jun 1563: decoded, not read - blocker: not-attempted; need a pass in a named sign set. For 14 March the Spanish sheet on 37r–38r supplies six reference passages for comparison with the original
+- Philip 25 Jun 1546: read in part (156 of 185 words sure after the review of 4 Dec 2026; the author's count after the blind plate was 172, `dudout_philip1546/`); 29 words not sure - blocker: not-attempted for the 16 words moved to probable (a blind plate on their shapes), open-codes for the rest; key values, not shapes: ceet (reyno, by sense, twice), 7 for y, g-o for ho, small dotted e in infantes, the crossed double stem (sabe), b̂ (havría)
 - Philip, sfasc. I cc. 15-17 (cipher c. 15r, clear slip c. 17r) and cc. 32-34 (Monzón, 6 Oct 1552): full cipher transcriptions open (issue #615) - blocker: not-attempted; the first is a third pair for the key or a second held-out test. The October sheet on 33r–v and the sampled cipher signs are documented in beling_october1552
 - Bertomeu Masia 2009, Corpus documental de Carlos V vol. III, Druffel, the Simancas minutes (Estado 1196) - blocker: needs-physical-access; not online; whether the 14 Nov letter or its minute is printed is unknown
 - 15 Jul 1549 and 11 Aug 1542 numeric, 1 Jul 1552, cc. 131-132 - blocker: no-key-material; other ciphers, not part of this entry (`gonzaga1542`, `renard1549`)

@@ -1,10 +1,11 @@
 # English rendering: Vaudreuil to the minister, Montréal, 13 Aug 1760 (ANOM COL C11A 105 ff.147-152)
 
-Working translation of `reading.md`. `[...]` = lost in the gutter; `[?]` = legible in the cipher but not read.
+Working translation of `reading.md`. `[...]` = lost in the gutter; `[?]` = legible in the cipher but not read. `[?the]` (f.150v.23)
+= a conjecture (473 read as 673, la), 1 Dec 2026. The twelve gutter supplements of 1 Dec 2026 are not marked in the English.
 
 I have dealt by ordinary letters with what has happened in the various parts of the Colony since the last accounts I had the honour
 of giving you. I have kept for this enciphered letter the particulars which it would be dangerous for the enemy to learn at this
-critical moment. You will easily judge, Monseigneur, the danger run by the three ships, the stores and the troops that are coming to
+critical moment. You will easily judge, Monseigneur, the danger run by the three ships, the stores and the troops that are at
 Restigouche under M. d'Angeac's orders. [Given the] preparations, we must indeed fear everything from the extreme superiority of the
 naval forces [which] hold this post and [?] ships, [...]. When M. d'Angeac does his best, I think, to follow to the letter the orders
 I have given him according to what the cases require, but [?] to the test of the enemy's perseverance and obstinacy, who will seize
@@ -46,13 +47,13 @@ defence of the Colony. It is going to be attacked briskly on every side; the Eng
 them? Battalions of which the fullest is not half [...] what it should be, militia and Indian nations, the latter [grow] weary of our extreme destitution; it needs
 nothing less than my care and their attachment to set in motion the smallest of armies. The enemy will be infinitely superior to all our
 forces united, far from having a single man over the number of our battalions; most of the militia and Indians have no part in the design.
-We have only ten [...] thousand pounds of powder in the interior [?] Colony; it will soon be [used up] if we have to use our artillery.
+We have only ten [...] thousand pounds of powder in the interior of [?the] Colony; it will soon be [used up] if we have to use our artillery.
 
 We are no better off for provisions, although the Canadians hasten to supply all they have. General Amherst, who knows our extreme distress,
 seizes the urgent moment of our harvests to make his greatest efforts. The circular letter that M. Bigot wrote jointly with me to the militia
 captains about the delay in paying the bills of exchange would have had all the effect we wished, but you will see, Monseigneur, by the
 enclosed copy of General Murray's circular letter to most of those captains that he has left nothing unsaid to discredit these bills of
-exchange and our paper money entirely. To overcome every obstacle the commissary paid in his bills of exchange on [...] of the inhabitants who
+exchange and our paper money entirely. To overcome every obstacle the commissary paid in his bills of exchange on [produce] of the inhabitants who
 had the least doubt about the coin of the [...]; to put them more at their ease I offered them bills of exchange on my own salary; the
 Intendant and the Chevalier de Lévis have gladly followed my example. Such are the present circumstances, more than critical; the Colony is
 reduced [...]; I shall make every effort that my zeal for the King's service can suggest to preserve it. I [...] you, Monseigneur, to be so good

@@ -65,6 +65,37 @@ the wyte of Murray death"); Morton rumoured on the move; Lord Talbot at hand (in
 - l.1 "[..] your friendl[y] [b][ʃ']" and the "∠ s 3 ɹ" group after "lord" unread; l.4 end under a stain.
 - ǂ standing alone = "and" (also k inside words: kan, spok, lyk, York); εʃ = "me"; б-with-bar = friend.
 
+## Cecil's extract item 4 and proposed readings (issue #1406, Craig Vander Galien, 7 Dec 2026, round 20)
+
+Craig Vander Galien (CraigVG, with AI tools under his direction) reports that f. 74r carries a small 4 above its first line, that the
+endorsement on f. 74v carries a 4 above Norfolk's name, and that the paragraph numbered 4 in Cecil's extracts (f. 76v) follows the same
+letter: it preserves the false report about Morton (Lord Talbot's news from York, Morton "too" gone, then the denial), in the same order
+as ll. 15-16 here, and Mary's request that Banister write to spare the duke the trouble. Cecil's marginal year is 1569 old style; the
+entry gives no month. He proposes (his table, readings not applied here):
+
+| line | now here | proposed |
+|---|---|---|
+| 2 | `{⊕: unless?}` | **whatsomever**: the small plus goes with the crossed loop before *somever*; Tomokiyo's key already has that compound sign as *what* |
+| 5, 11 | `{a-}`, `{o-}` | **enemy** (loop with long horizontal tail): "your enemy and myn" (l. 5), "our enemy Murray" (l. 11, Cecil's marginal Murray) |
+| 9 | unread | **[?Lethington]** (Cecil, after Lady Scrope, seems to write *Lyddyngton*, probably William Maitland of Lethington); his earlier *Lyggyns* / John Liggins withdrawn |
+| 15 | `gon to[..]` | **gone too** (Cecil: Morton also gone); removes the proposed gap after *to* |
+| 17 | `{⊗}` | **Banister** at the crossed-circle name sign after *but caus*; a transcript of the Grafton cipher list (C III f. 104v) puts a crossed circle (upright cross, the letter's is oblique) above *Banister* |
+
+His count for f. 74r: **393 of 435 sure words (90.34%)**, 20 probable, 3 restored, 19 unresolved, read in part; counted with bare gaps
+once, words split across lines rejoined and one possible gap kept for the crossed oval at L13; L09 unresolved. Grading the edition by its
+own uncertainty marks he gets 407 of 434 (93.78%). Both are under 0.95. Credit: Tomokiyo for key and interlinear reading, the
+Cyphersolver contributors for the signs and open groups; his contribution is the match to item 4. He found no earlier explicit match in
+the editions and searchable Edwards passages he examined.
+
+Checked here: the readings fit the sentences they fill (l. 2 "never take anything in hand whatsomever good may come of it", l. 11
+"delivering us of our enemy Murray", ll. 15-16 the Morton report). Not checked: any sign shape (the BL IIIF images at bl.digirati.io
+are not reachable from the review environment, so f. 74r, 74v and 76v were not seen), the pairing of the 4s, the content of Cecil's
+item 4, the Grafton list, and the 393/435 count (his word list is not in this folder). **Nothing was changed in
+`texts/f74r_reading.md`, `f74r_signs.tsv` or the profile class**: each proposal is a new value for a sign that is unkeyed here, and
+this folder's rule is that no key value is adopted from one occurrence without the image. If the match to item 4 holds, three of the
+five unkeyed dash and plus signs (l. 2, 5, 11, 17) would get values, and the dating gains a second witness (Cecil's extract), which a
+page would need. Class unchanged: decoded, not read.
+
 ## Remaining gaps
 
 - f. 74r ll. 11, 15, 17, 20: legible runs transcribed (texts/f74r_signs.tsv) but not resolved - blocker: not-attempted
@@ -73,7 +104,8 @@ the wyte of Murray death"); Morton rumoured on the move; Lord Talbot at hand (in
 
 ## Escalation
 
-- [ ] siblings: ff. 66, 69, 75 of Cotton Caligula C II not searched for the six unkeyed signs
+- [ ] siblings: ff. 66, 69, 75 of Cotton Caligula C II not searched for the six unkeyed signs; f. 76v (Cecil's extract item 4) and f. 104v of C III (Grafton cipher list) named in issue #1406, not seen here
+- [ ] print: Cecil's extracts (f. 76v) against the proposals - needs the BL images
 - [x] clear-pages: f. 66r's decipherment used to check Tomokiyo's key
 - [x] known-keys: Tomokiyo's Mary-Norfolk key applied
 - [x] print: CSP Scotland iii (Boyd 1903) searched 23 Oct 2026: siblings calendared, f. 74 not

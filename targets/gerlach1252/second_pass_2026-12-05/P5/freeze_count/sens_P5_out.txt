@@ -1,0 +1,18 @@
+recount from body: words 523, holes 19, read 504, need ceil(0.95 x 523) = 497
+read words 504
+MM>S3: 21 words; without them 504 - 21 = 483 / 523 = 92.35% (fails, 14 short)
+    155a.06 laset; 155a.08 das; 155a.12 schlise; 156a.05 als; 156a.11 das; 156a.14 das; 156a.16 schliset; 157a.02 laset; 157a.08 waser; 157a.15 ingresus; 157a.19 muset; 158.06 waser; 158.18 waser; 158.19 giset; 158.21 waser; 159.16 daselbige; 159.19 laset; 159.21 fresen; 160.04 giset; 160.07 giset; 160.08 giset
+s call (S3 for MM): 21 words; without them 504 - 21 = 483 / 523 = 92.35% (fails, 14 short)
+    155a.06 laset; 155a.08 das; 155a.12 schlise; 156a.05 als; 156a.11 das; 156a.14 das; 156a.16 schliset; 157a.02 laset; 157a.08 waser; 157a.15 ingresus; 157a.19 muset; 158.06 waser; 158.18 waser; 158.19 giset; 158.21 waser; 159.16 daselbige; 159.19 laset; 159.21 fresen; 160.04 giset; 160.07 giset; 160.08 giset
+moderate: 4 words; without them 504 - 4 = 500 / 523 = 95.60% (passes)
+    157a.14 werden; 157a.15 ingresus; 157a.22 mag; 158.08 ein
+u call (4U for 4L/4R): 3 words; without them 504 - 3 = 501 / 523 = 95.79% (passes)
+    155a.06 guttem; 156a.10 unsers; 156a.12 kugel
+4R>4U: 3 words; without them 504 - 3 = 501 / 523 = 95.79% (passes)
+    155a.06 guttem; 156a.10 unsers; 156a.12 kugel
+RH>SQ: 1 words; without them 504 - 1 = 503 / 523 = 96.18% (passes)
+    155a.09 daumen
+ARW>SIG SEVEN: 1 words; without them 504 - 1 = 503 / 523 = 96.18% (passes)
+    157a.14 werden
+de call (SIG SEVEN for ARW): 1 words; without them 504 - 1 = 503 / 523 = 96.18% (passes)
+    157a.14 werden

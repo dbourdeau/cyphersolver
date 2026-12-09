@@ -1,0 +1,11 @@
+Second pass of one first-pass batch X (gerlach1252), as done for L, K, O on 4 Dec 2026.
+1. python3 -I batch.py X doubts ; python3 -I batch.py X fetch   (full-size IIIF; 3386-3393 px is the ceiling, see K2_ceiling)
+2. python3 -I batch.py X lines   -> pages, scans, BLIND line counts, lines with doubts or judged slips.
+   Check line detection: python3 -I ../scripts/lines.py <scan> 99 out_x 1100 2700 ; if the count differs from BLIND, view
+   python3 -I overlay.py ov.jpg <scans> and give composite2.py a block spec 'a-b:y1-y2;...' (full-size rows = preview y x 5).
+   XR=x0-x1 env var forces the text column when the auto x-range fails.
+3. python3 -I composite2.py <scan> <page> <lines> <X2>/crops/pNNN [spec] ; look; write X2/IMAGE_CHECK_X.tsv rows
+   (page line old_token occurrence new_label class note). Every doubt-marked sign gets a row. Check strip content against BLIND tokens.
+4. python3 -I batch.py X apply ; decode with ../key_v3_1/decode_v3.py X BLIND_X_pass2.tsv X_pass2_v31.tsv ; batch.py X reconcile
+5. manual_X.json, then python3 -I make_reading.py X -> count_X_pass2.md, reading body; freeze (md5 + date -u); stamp.sh X2.
+Batch G has 135 doubts, J 210. Batch L passed only because the judged slips (not just the doubts) were checked on the images too.

@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "target": "dorffler1689",
+  "title": "Simon Dörffler (Warsaw) to King Charles XI of Sweden, 17 May 1689: the Marienburg treasury despatch, read with Dörffler's original key (Riksarkivet 19/102, catalogue 1773)",
+  "documents": [
+    {
+      "id": "1689-05-17",
+      "read": "read in part",
+      "shelfmark": "Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/102 (R0003596), image 502 right (13 cipher lines R01-R13) and image 503 left (11 cipher lines L01-L11); catalogue 1773",
+      "date": "1689-05-17",
+      "year": 1689,
+      "country": "Poland",
+      "route": "Simon Dörffler (Swedish resident, Warsaw) -> Charles XI",
+      "places": {
+        "from": "Warsaw",
+        "to": "Stockholm"
+      },
+      "places": {
+        "from": "Warsaw",
+        "to": "Stockholm"
+      },
+      "language": "German",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "A contemporary Stockholm chancery decipherment in pale ink above the cipher lines (seen on images 502 and 503 in the round-20 review, e.g. 'Misverständnuß grossen und zwar über den Geld Säcken', 'Reisauss genommen haben'); the clerk left dashes over the verb after 'Schatz' (R09). Clipped at the gutter on 503. Not transcribed as a text here.",
+        "partial": true
+      },
+      "length": {
+        "tokens": 414,
+        "distinct": 128,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_1689-05-17.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF images R0003596_00502 and 00503 (high-resolution crops, tight zooms)",
+        "image_quality": "good",
+        "notes": "24 numeric lines; seven groups at the 503 gutter are clipped and marked ~. Digits checked by the maintainer review on 502 R02 only by eye at 1800 px (agree). Not compared with the images by a person. A second blind pass by a separate AI session reproduced all 24 lines; one difference, R09 18 or 16 in the doubtful verb after Schatz."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "syllabic",
+      "nomenclator"
+    ],
+    "summary": "Numeric code of 334 values (14-348): two a-z letter sets 14-39 and 40-65, syllables 66-145, common words 146-249, names and military/diplomatic terms 250-348; nulls 1-13 and 155 and from 349.",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "1-3",
+      "separation": "dots"
+    },
+    "distinct_symbols": 334,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true,
+      "max_per_vowel": 2,
+      "max_per_consonant": 2
+    },
+    "nomenclator": {
+      "present": true,
+      "kinds": [
+        "syllables",
+        "common words",
+        "names",
+        "titles"
+      ]
+    },
+    "nulls": {
+      "present": true,
+      "count": 14
+    },
+    "key_order": "partly alphabetical",
+    "word_division": "none",
+    "sibling_key": "the same key reads the other Dörffler despatches in Diplomatica Polonica 19/100-103 (catalogue 1772, 1773); Mike German's transcription of it is in research/dudout_dorffler1773/original_key/"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "in archive",
+      "where": "The contemporary interlinear decipherment above most cipher lines on images 502-503; the original key is in Riksarkivet (Chifferklaver vol. 3, III:20), transcribed by Mike German; no printed edition found by the contributor (web searches, not repeated here)",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context",
+      "key from archive",
+      "published key"
+    ],
+    "attack": "key from archive",
+    "human_role": "minimumnz (contributor) directed the AI sessions that transcribed the cipher, applied the key, read and translated the despatch; the 2 Dec 2026 maintainer note in research/dudout_dorffler1773/original_key/README.md named the key as held and the despatches as open for a reading with it.",
+    "tools": [
+      "decode.py (key application)",
+      "IIIF crops of the Riksarkivet images"
+    ],
+    "models": [
+      "OpenAI Codex (AI sessions of the contributor minimumnz: transcription, decoding, reading, blind second pass)",
+      "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 20) (profile, replay of decode.py, reading review)"
+    ],
+    "first_date": "2026-12-07",
+    "last_date": "2026-12-07"
+  },
+  "solution": [
+    {
+      "date": "2026-12-07",
+      "kind": "access",
+      "what": "Images R0003596_00502 (right) and 00503 (left) fetched from the Riksarkivet IIIF service, with tight zooms of the lower right of 502 and the right gutter of 503.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-07",
+      "kind": "transcription",
+      "what": "24 numeric lines (R01-R13, L01-L11) transcribed with seven gutter-clipped groups marked; the contemporary gloss consulted for doubtful digits.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-07",
+      "kind": "key from source",
+      "what": "Mike German's transcription of the original Dörffler key applied by decode.py; the decryption reads as German and shows eight places where Dörffler's own enciphering slipped (wied for wird, ga for gar, gemach for gemacht, genimman for genommen, alrr for alter, 112 for 111, 1162 with a null 1, 283 for 238).",
+      "technique": [
+        "key matching"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-07",
+      "kind": "reading",
+      "what": "German reading with 15 supplied or guessed pieces in brackets and an English translation: the Queen's alleged diversion of up to 300,000 thalers from the Marienburg treasury, the steward Ehrenhard's grain losses of over 70,000 gulden, the Queen's plan to use money at the sejmiki.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-07",
+      "kind": "verification",
+      "what": "Blind second pass by a separate AI session on fresh crops, given only the images and the key (VERIFY.md): all 24 lines reproduced; one difference (R09, 18 or 16, the verb after Schatz, left as dashes by the Stockholm clerk).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-07",
+      "kind": "verification",
+      "what": "Maintainer replay: key.tsv equals key_original.json on all 334 values; decode.py re-run on a copy reproduces decryption_1689-05-17.txt byte for byte. Images 502 and 503 viewed at 1800 px: the interlinear gloss agrees with the reading where legible (Geld Säcken, Reisauss genommen haben), the clerk's dashes after 'Schatz' are there, the cipher R02 digits agree, the clear close (Warschau d. 17. Maji 1689) is on 503 left. Digits not recounted line by line.",
+      "technique": [
+        "key matching"
+      ],
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "method": "read with known key",
+    "method_basis": "Dörffler's original key (Riksarkivet Chifferklaver vol. 3, III:20), transcribed by Mike German and held here since 2 Dec 2026, applied to a new transcription of the cipher on images 502-503; the key was already recorded against catalogue 1773 (vetting.key_held).",
+    "first_break": false,
+    "contribution": [
+      "transcription"
+    ],
+    "verification": [
+      "contemporary decipherment",
+      "key confirms"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "mgerman",
+        "role": "key or decipherment used",
+        "note": "transcription of the original key, Clavis Positiva et Resolutiva mit Resident Dörfler (Riksarkivet, Chifferklaver vol. 3, III:20), CC BY 4.0",
+        "date": "2026-11-24",
+        "source": "https://github.com/steps-re/dorffler-cipher",
+        "published": true
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "the Stockholm chancery's interlinear decipherment above the cipher lines (images 502-503), consulted for doubtful digits"
+      },
+      {
+        "who": "minimumnz",
+        "role": "solution",
+        "note": "transcription of images 502-503 (24 lines), decipherment with the original key, the eight encipherer slips, German reading and English translation, with an independent blind second transcription; worked with OpenAI Codex, no person checked the transcription",
+        "date": "2026-12-07",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/1438",
+        "published": false
+      }
+    ],
+    "gaps": [
+      {
+        "item": "seven groups clipped at the right gutter of image 503 (S[te]lle, Senato[re]s, Verka[u]f, [ge]than, [Re]uision, [von], Land[ta]gen)",
+        "blocker": "needs-physical-access",
+        "detail": "the page curves into the binding and the gloss is clipped too; a flatter scan or the volume itself"
+      },
+      {
+        "item": "five words where Dörffler's enciphering slipped by more than one digit or dropped a letter: ga[r], gemach[t], ge[nomme]n, al[te]r, [sieben]zig (283 for 238)",
+        "blocker": "no-key-material",
+        "detail": "the key gives the surviving letters; the missing letter or the second digit is supplied from sense, not from the page"
+      },
+      {
+        "item": "the verb after Schatz on R09 (qwact or qwaet; [?bewacht] or [bewart?])",
+        "blocker": "illegible",
+        "detail": "the Stockholm clerk left dashes there too; the two blind passes differ on one digit"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "1689-05-17",
+        "label": "17 May 1689, cipher passage on images 502 right and 503 left (24 lines)",
+        "transcription": "transcription_1689-05-17.txt",
+        "decryption": "decryption_1689-05-17.txt",
+        "reading": "reading_1689-05-17.md",
+        "translation": "translation_1689-05-17.md",
+        "language": "de",
+        "state": "read in part",
+        "summary": "Court talk in Warsaw that King John III Sobieski and Queen Marie Casimire have quarrelled over the treasury at Marienburg, up to 300,000 thalers allegedly diverted by the Queen through a bribed guard who fled; the steward Ehrenhard's grain sales lost over 70,000 gulden; the Queen is expected to spend some of it at the sejmiki.",
+        "read_share": 0.907,
+        "cipher_words": 140,
+        "holes": 13,
+        "note": "Counted, strict count of 14 Nov and 19 Nov: 140 cipher words (155 words less 15 clear), 13 of them holes (7 clipped at the gutter, [sieben]zig, ga[r], gemach[t], ge[nomme]n, al[te]r, [?bewacht]); wied for wird and 112 for 111 counted as read under the one-digit rule (225 and 17, and 112, are on the image); the contributor's own classing was 'read' without a count.",
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 20)",
+          "date": "2026-12-07",
+          "reader_kind": "model",
+          "note": "Read the German as sentences against decryption and key: it construes throughout and agrees with the interlinear gloss on image 502 where legible. B, not A, because 13 of 140 cipher words are supplied or guessed (under the 0.95 bar). The 24 lines were not recounted digit by digit."
+        }
+      }
+    ],
+    "key_file": "key.tsv",
+    "notes": "PR #1438 (minimumnz), catalogue 1773 is a whole volume (19/102, 1686-1689): this reads one despatch of it.",
+    "fraction_read": 0.907,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "reading_1689-05-17.md: 140 cipher words (155 words less 15 clear), 13 holes"
+  }
+}

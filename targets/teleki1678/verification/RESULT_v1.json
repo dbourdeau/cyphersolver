@@ -1,0 +1,52 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v1.json",
+ "name": "teleki1678 (cat. 2218) H1 - Blind Holdout (C.Tel.21 + C.Tel.22, 74 tokens) with Stage-05a frozen key_v1",
+ "measured_at": "2026-12-07T13:45:09Z",
+ "manifest": "MANIFEST_v1.sha256",
+ "manifest_sha256": "c405c894b4f1b03d659e43f08ff53d31bd9e27648d1650b3efa15f73d41ac316",
+ "frozen_files": {
+  "PROTOCOL_v1.json": "62b0008eb05b9cad5e19615f8ab6597c9d51881d6f1a0bc47de8484bb0c77efd",
+  "key_v1.tsv": "4d824ac143fa16f05e774293e3d7e246b5204beed3093563838099b2394fe6c7",
+  "holdout_v1.txt": "4b35d47d49cf096c5ea08e29c1c87babaa97a6b3077cefeb3a7688b92cd10f44",
+  "lexicon_v1.txt": "9fb3d5e30a10162d225ec529ea0099b3193d291caf6633308a11435d66607847"
+ },
+ "git": {
+  "manifest_commit": "1a227c5f0cf8291f040b082c75a906736ba03365",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v1.sha256.tsr",
+   "time": "2026-12-07T13:45:07Z"
+  },
+  "head_at_measure": "1a227c5f0cf8291f040b082c75a906736ba03365"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.12.10",
+ "metric": "lex",
+ "groups": 74,
+ "coverage": 0.7297,
+ "score": 0.6792,
+ "controls": {
+  "n": 9999,
+  "seed": 2218,
+  "best": 0.3529,
+  "p95": 0.1538,
+  "mean": 0.0325,
+  "sd": 0.0517,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.0001,
+ "z": 12.5,
+ "criterion": {
+  "threshold": 0.45,
+  "margin": 0.25,
+  "bar": 0.6029
+ },
+ "verdict": "VALIDATED"
+}

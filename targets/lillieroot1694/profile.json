@@ -1,0 +1,248 @@
+{
+ "schema_version": 1,
+ "target": "lillieroot1694",
+ "title": "Nils Lillieroot (The Hague) to Charles XI, December 1694: a bilingual syllabary-and-nomenclator on Queen Christina's pawned jewels (Riksarkivet K 99, A0073503)",
+ "documents": [
+  {
+   "id": "A0073503_images_322-324",
+   "read": "not read",
+   "shelfmark": "Stockholm, Riksarkivet, Svenska drottningars arkivaliesamlingar, SE/RA/710003/02/004/g/K 99 (image series A0073503), images 00322L, 00322R, 00323L, 00323R, 00324 (context receipt at 00347)",
+   "date": "1694-12 (The Hague, 11/21 December 1694)",
+   "year": 1694,
+   "country": "Netherlands",
+   "route": "Nils Lillieroot (The Hague) -> King Charles XI (Stockholm), with an inventory of Queen Christina's pawned jewels",
+   "places": {
+    "from": "The Hague",
+    "to": "Stockholm"
+   },
+   "language": "Dutch and Swedish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "The writer's own syllable-by-syllable reading written over the cipher groups (Dutch inventory items 1-21 on 322-324; the Swedish dispatch on 323R carries a word-level gloss over about 187 small groups)",
+    "partial": true
+   },
+   "length": {
+    "tokens": 1252,
+    "distinct": 242,
+    "unit": "code groups",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "image_quality": "fair",
+    "notes": "Two AI readers (A-B ratio 0.9954 over the five pages) adjudicated to a gold corpus D by the contributor; 1,252 tokens counted from his files. The first line of 322L compared with the image here and agrees (groups and syllables); the rest not compared with the images by a person. Images are not in the repository."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "Numbers 10-559 for letters and syllables (about 160 active values, 20 homophone groups, mean 1.87 letters a group, ordered nearly alphabetically), nulls 1-9, 15 and 25, and Swedish word codes 596-2016 in alphabetical order; one table serves Dutch and Swedish text.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 242,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "digit_groups": {
+   "width": "1-4",
+   "separation": "spaces"
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The writer's syllable-by-syllable reading over the Dutch cipher groups and the word gloss on the Swedish page",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "attack": "archive decipherment",
+  "tools": [
+   "contributor's solver (not run here)",
+   "replay/replay_heldout.py"
+  ],
+  "human_role": "Viktor Kvant (contributor) set the task, a locked plan and a held-out leaf and filed the result with a Zenodo deposit; AI agents transcribed, built the key and ran the tests. The maintainer review (round 18) rebuilt the held-out test from his transcription and compared one line with the image.",
+  "models": [
+   "Google Gemini through Google Antigravity (transcription and text analysis), with the contributor's own Python scripts (his statement, issue #1562, 9 Dec 2026); maintainer review and replays by Claude (AI agent) for Daniel Bourdeau, round 18"
+  ],
+  "first_date": "2026-12-06",
+  "last_date": "2026-12-10"
+ },
+ "solution": [
+  {
+   "date": "2026-12-06",
+   "kind": "transcription",
+   "what": "Five images (00322L, 00322R, 00323L, 00323R, 00324) read by two AI readers, 1,252 tokens, A-B ratio 0.9954, 7 adjudicated differences (contributor's record, Zenodo 10.5281/zenodo.24899813).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "key from source",
+   "what": "Table built from the Dutch items 1-16 (322L, 322R, 323L; 815 groups, 161 codes) by alignment with the written syllables; applied to the held-out leaf 324 (items 17-21, 196 groups): 183 seen, 178 exact (contributor's figures).",
+   "technique": [
+    "EM alignment",
+    "plaintext matching"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "solver",
+   "what": "The same table carried to the Swedish dispatch 323R with no Swedish training: 138 of 187 small groups covered, ratio 0.5432 against a null maximum of 0.2276 (contributor's figures, not re-run); 38 Swedish word codes in alphabetical order added.",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "verification",
+   "what": "Maintainer replay from his transcription: a table of 161 groups built from 322L, 322R and 323L alone gives 183 of 196 groups of leaf 324 a value and 178 of those the unit written on the page, the figures he reports. First line of 322L compared with the image: agrees.",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "literature search",
+   "what": "No record of K 99 / A0073503 in the catalogue, leads, targets or sweep notes of the repository (grep). DECODE, Tomokiyo and Lasry not searched here.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "reading",
+   "what": "Contributor's comment on issue #1376: word-divided Dutch reading and English translation of leaf 00324 (items 17-21; his count 63 words, 56 sure from the table, 7 probable) and of the Swedish dispatch 00323R (his count 101 words, 95 sure, 4 probable, 2 holes) with an English translation.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "Maintainer check: on leaf 00324 every cipher group carries the writer's own interlinear unit in the transcription, including the 7 syllables the table had not seen (ing-e-le-yt, ro-os, wa-er-dy-e three times, mi-d-de, ke-tt-ing). By the 19 Nov rule ('the plain text beside it') the 63 words of 00324 are read from the writer's interlinear reading; the table's own decode gives 56. On 00323R the gloss (GLOS lines of his avkodning_323R.txt) has 110 word tokens, 5 of them faded ('[?]', lines 12, 15 and 18), so about 95% of its words stand in the gloss (his count: 94.1%).",
+   "technique": [
+    "plaintext matching"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "Image 00323 (full resolution, lbiiif.riksarkivet.se) looked at for the faded gloss words: over 1151 a word beginning with h ('han' fits), over 1152 'händels-' partly legible, over 1286 a word that looks like 'kunde'; over 1203 and 1903 nothing legible here. Recorded as our impression, not adopted as read.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "Neighbouring images looked at: 00321 is a clear German inventory of the same jewels, items 20-40 (item 20: a pear-shaped pearl 'mit dem golt 35 1/4 karat' as in the cipher's item 20; item 21: a gold chain of 63 pieces, where the cipher writes tsestig, sixty); 00325 is a clear Swedish 'Pro Memoria' of 7/20 Dec 1694 valuing items 1-10. The Swedish dispatch on 00323R starts mid-sentence ('åth dem lefwereras'); where its beginning is (in clear or in cipher) was not found.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "reading",
+   "what": "Contributor's word-by-word reading of 00323R (Zenodo v2 10.5281/zenodo.25002914): 106 words tied to all 241 groups of the transcription in order; 101 sure, 3 probable under faded gloss, 2 holes; counted here 101 of 106 = 95.3% (replay/count_323R.py). Dutch items 1-16 as running text with translation, from the writer's interlinear syllables; not compared with the clear inventories.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Maintainer review (round 30): his comparison of items 1-21 with the four clear lists of K 99 filed (21 of 21 items found; item 21 'tsestig' follows the Dutch list's 'sestigh'). Image 00335R opened: Gideon von Nummers' receipt, The Hague 22 June 1695, under the King's letter of 8 May, for items 22-40, so 00323R falls between Dec 1694 and June 1695. Prior art: known.py (DECODE harvest, ledgers), GL.htm, Cryptiana and web searches: none.",
+   "technique": [
+    "plaintext matching"
+   ],
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Syllable and word table rebuilt from the writer's own interlinear reading of the Dutch items and tested on a held-out leaf; the Swedish dispatch 323R is read only where the writer's gloss carries it, so nothing is counted as read.",
+  "first_break": false,
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "none"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "kvant",
+    "role": "new cipher with solution",
+    "note": "five images transcribed, a syllable and word table from the interlinear reading, a held-out test on leaf 324 and a transfer to the Swedish dispatch, with AI agents",
+    "date": "2026-12-06",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1376"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "The opening leaf of the dispatch whose cipher part is 00323R: not in K 99 images 00305-00340 (his search); Lillieroot's despatches of 1695 in Diplomatica Hollandica not searched (sok.riksarkivet.se answers 403 to scripted requests; needs Chrome)",
+    "blocker": "not-attempted"
+   },
+   {
+    "item": "Two unread words on 00323R (1203 under an illegible gloss, 1903) and three read from alphabetical slots under faded gloss (1151, 1152/493, 1286)",
+    "blocker": "illegible"
+   },
+   {
+    "item": "The other pages of K 99 and of the collection that may use the same table",
+    "blocker": "not-attempted"
+   },
+   {
+    "item": "Items 1-21 against the clear lists: his comparison filed, not redone item by item here",
+    "blocker": "not-attempted"
+   },
+   {
+    "item": "Transcription compared with the image on one line only",
+    "blocker": "needs-physical-access"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "A0073503_images_322-324",
+    "label": "Dutch inventory (items 1-21) and Swedish dispatch on 323R, decoded with the table",
+    "transcription": [
+     "contributor_kvant/D/322_L.tsv",
+     "contributor_kvant/D/322_R.tsv",
+     "contributor_kvant/D/323_L.tsv",
+     "contributor_kvant/D/323_R.tsv",
+     "contributor_kvant/D/324.tsv"
+    ],
+    "decryption": "contributor_kvant/avkodning_323R.txt",
+    "language": "nl",
+    "state": "decoded, not read",
+    "summary": "Inventory of 21 diamond, pearl and gold pieces of Queen Christina's pawned jewels (Dutch) and a Swedish dispatch on the redemption and the sealing of the packages, The Hague, December 1694.",
+    "note": "The Dutch items are written out syllable by syllable over the cipher by the writer himself, so the plaintext of items 1-21 is on the page; the Swedish dispatch is decoded by the contributor with table and gloss. No word counted."
+   }
+  ],
+  "key_file": "contributor_kvant/nyckel_1694.tsv",
+  "notes": "Issue #1376. Contributor's bridge claims (to bonde1676 of 1676 and to the Charles XII field-chancery nomenclator of 1712) are not tested here. Round 30: clear-list comparison filed (PR #1610); receipt 00335R checked (Gideon von Nummers, The Hague 22 June 1695, items 22-40); prior art searched, none found."
+ }
+}

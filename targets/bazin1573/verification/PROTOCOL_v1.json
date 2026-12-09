@@ -1,0 +1,19 @@
+{
+  "name": "bazin1573 H1: key_v1 (built solely on Sire dispatch p. 191 before downloading f111) on held-out Catherine de' Medici letter p. 189 (3-reader blind shape majority vote)",
+  "manifest": "MANIFEST_v1.sha256",
+  "key": "key_v1.tsv",
+  "holdout": "holdout_v1.txt",
+  "lexicon": "lexicon_fr_v1.txt",
+  "metric": "lex",
+  "min_word": 4,
+  "min_groups": 2,
+  "threshold": 0.45,
+  "margin": 0.20,
+  "controls": 200,
+  "seed": 15730915,
+  "result": "RESULT_v1.json",
+  "timestamp": {
+    "rfc3161": "MANIFEST_v1.sha256.tsr"
+  },
+  "_notes": "key_v1.tsv (SHA-256 bdc960fdf2b53ab36a3060fbccb3dcee4683386046709b5edf738baee7355c4f) and shape_guide.md were locked from training page p. 191 (Gallica f112 right) before f111 (p. 189) was downloaded. Three independent read-only blind subagents (reader_A.txt, reader_B.txt, reader_C.txt) transcribed p. 189 from anonymized codes G01-G50 without access to the key or language context; combine_3way.py produced holdout_v1.txt mechanically by 2-of-3 majority vote (410/482 unanimous, 62 majority 2/3, 10 '?' ties). lexicon_fr_v1.txt = upstream lang/lexicons/fr.json.gz flattened in 16th-c. u/v, i/j spelling (j->i, v->u). min_word=4, threshold=0.45, margin=0.20 calibrated on training page p. 191 (0.5647 vs best control 0.1902, z=+14.32)."
+}

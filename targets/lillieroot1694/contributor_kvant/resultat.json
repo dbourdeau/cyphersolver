@@ -1,0 +1,212 @@
+{
+  "ab_stats": {
+    "322_L.tsv": {
+      "rader": 27,
+      "tokens_A": 330,
+      "tokens_B": 330,
+      "tokens_D": 330,
+      "ab_sm": 0.9909,
+      "avgjorda_avvikelser": 3
+    },
+    "322_R.tsv": {
+      "rader": 26,
+      "tokens_A": 272,
+      "tokens_B": 273,
+      "tokens_D": 272,
+      "ab_sm": 0.9945,
+      "avgjorda_avvikelser": 2
+    },
+    "323_L.tsv": {
+      "rader": 22,
+      "tokens_A": 213,
+      "tokens_B": 213,
+      "tokens_D": 213,
+      "ab_sm": 1.0,
+      "avgjorda_avvikelser": 0
+    },
+    "324.tsv": {
+      "rader": 19,
+      "tokens_A": 196,
+      "tokens_B": 196,
+      "tokens_D": 196,
+      "ab_sm": 1.0,
+      "avgjorda_avvikelser": 0
+    },
+    "323_R.tsv": {
+      "rader": 23,
+      "tokens_A": 241,
+      "tokens_B": 241,
+      "tokens_D": 241,
+      "ab_sm": 0.9917,
+      "avgjorda_avvikelser": 2
+    }
+  },
+  "grind_a": {
+    "train_tokens": 815,
+    "train_unique_codes": 161,
+    "test_tokens": 196,
+    "test_seen_in_train": 183,
+    "test_coverage": 0.9337,
+    "exact_token_match": 178,
+    "exact_token_acc_on_seen": 0.9727,
+    "sm_ratio": 0.9463,
+    "null_mean": 0.2326,
+    "null_std": 0.0682,
+    "null_max": 0.3752,
+    "z_score": 10.46,
+    "pass": true,
+    "per_punkt": [
+      {
+        "punkt": "17",
+        "tokens": 20,
+        "sm": 0.9091,
+        "pred": "eengrotediamantmetgoutele",
+        "facit": "eengrotediamantmetgoutingeleyt"
+      },
+      {
+        "punkt": "18",
+        "tokens": 28,
+        "sm": 0.907,
+        "pred": "eenrometnegenklenediamantenuanwenigwaere",
+        "facit": "eenroosmetnegenkleynediamantenvanweynigwaerdye"
+      },
+      {
+        "punkt": "19",
+        "tokens": 54,
+        "sm": 0.9639,
+        "pred": "eenpaerpandantenmetachtentwintigdiamantenrondommeendetweegroteintddevanwenigwaere",
+        "facit": "eenpaerpandantenmetachtentwintigdiamantenrondommendetweegroteintmiddevanweynigwaerdye"
+      },
+      {
+        "punkt": "20",
+        "tokens": 42,
+        "sm": 0.9722,
+        "pred": "eenparelopdewyseuaneenpeerwegendemethetgoutuyfendertigheneenquartcaraten",
+        "facit": "eenparelopdewysevaneenpeerwegendemethetgoutvyfendertigheneenquartcaraten"
+      },
+      {
+        "punkt": "21",
+        "tokens": 52,
+        "sm": 0.939,
+        "pred": "eengovdekemettsestiggrooteenklenestuckenvoorsienmetdiamantendochvanweynigwaere",
+        "facit": "eengoudekettingmettsestiggrooteenkleynestuckenvoorsienmetdiamantendochvanweynigwaerdye"
+      }
+    ]
+  },
+  "grind_b_sv_323R": {
+    "sv_total_tokens": 241,
+    "sv_low_tokens_lt560": 187,
+    "sv_low_covered_by_nl": 138,
+    "sv_low_coverage": 0.738,
+    "sv_high_tokens_ge560": 54,
+    "sm_ratio": 0.5432,
+    "null_sm_mean": 0.1436,
+    "null_sm_max": 0.2276,
+    "z_sm": 9.69,
+    "trigram_hit": 0.5802,
+    "null_tg_mean": 0.2131,
+    "null_tg_max": 0.2863,
+    "z_tg": 10.74
+  },
+  "struktur": {
+    "total_unika_koder_nl": 170,
+    "blindtal": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      15,
+      25
+    ],
+    "icke_null_koder": 160,
+    "snittlangd_bokstaver": 1.87,
+    "antal_homofongrupper": 20,
+    "exempel_homofoner": {
+      "a": [
+        4,
+        11,
+        42
+      ],
+      "c": [
+        33,
+        66
+      ],
+      "d": [
+        71,
+        100
+      ],
+      "e": [
+        76,
+        110
+      ],
+      "f": [
+        90,
+        112
+      ],
+      "g": [
+        129,
+        157
+      ],
+      "s": [
+        167,
+        297,
+        329
+      ],
+      "k": [
+        186,
+        213
+      ],
+      "n": [
+        207,
+        234
+      ],
+      "r": [
+        262,
+        289
+      ],
+      "t": [
+        308,
+        341
+      ],
+      "v": [
+        322,
+        342
+      ],
+      "st": [
+        333,
+        335,
+        522
+      ],
+      "w": [
+        354,
+        384
+      ],
+      "yf": [
+        368,
+        461
+      ]
+    },
+    "monotoni_nl_alla": {
+      "n_koder": 159,
+      "par_totalt": 12561,
+      "par_monotona": 10861,
+      "andel_monoton": 0.8647
+    },
+    "monotoni_nl_under400": {
+      "n_koder": 136,
+      "par_totalt": 9180,
+      "par_monotona": 8786,
+      "andel_monoton": 0.9571
+    },
+    "monotoni_sv_nomenklator": {
+      "n_koder": 38,
+      "par_totalt": 703,
+      "par_monotona": 690,
+      "andel_monoton": 0.9815
+    }
+  }
+}

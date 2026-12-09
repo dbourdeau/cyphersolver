@@ -1,0 +1,52 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v2.json",
+ "name": "mabeyn1898 (cat. 2646) H2 - Bare telegrams holdout (HPBK 527, 546, 580, 587, 602, 644)",
+ "measured_at": "2026-12-05T16:08:45Z",
+ "manifest": "MANIFEST_v2.sha256",
+ "manifest_sha256": "44e7a732875afb3793d62ce6c1b0d80dbfb764067223042c7f3a9f9bf3c3f11d",
+ "frozen_files": {
+  "PROTOCOL_v2.json": "65110650ff08ff694fd7fd0b0ce3c8c3008bdeb01e3408fc3225e6d797410387",
+  "key_v1.tsv": "896d9a01c7b8639b3ae52d6bffae6bc3a1a2d01b88213639737a0856a8c05964",
+  "holdout_v2.txt": "d69df44aa92fcbf3a002656ef37cbce0f37309099935ae16ae13863652799433",
+  "lexicon_v2.txt": "c903977f9508f32afbd0f8d24737764c826b67e177fd712f54459df42a4ae215"
+ },
+ "git": {
+  "manifest_commit": "8e07ca7f7586913cae9c7133fd37a16f94391e7f",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v2.sha256.tsr",
+   "time": "2026-12-05T16:08:21Z"
+  },
+  "head_at_measure": "8e07ca7f7586913cae9c7133fd37a16f94391e7f"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.12.10",
+ "metric": "lex",
+ "groups": 994,
+ "coverage": 0.7334,
+ "score": 0.4427,
+ "controls": {
+  "n": 9999,
+  "seed": 264602,
+  "best": 0.2665,
+  "p95": 0.1396,
+  "mean": 0.0657,
+  "sd": 0.0378,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.0001,
+ "z": 9.97,
+ "criterion": {
+  "threshold": 0.25,
+  "margin": 0.1,
+  "bar": 0.3665
+ },
+ "verdict": "VALIDATED"
+}

@@ -176,31 +176,6 @@ copy, and nothing in the series says Ibn al-Durayhim compiled a book of solved v
 - The tree system: the method is published (the *Miftah*, ed. 1987), and Hammer printed a tree alphabet in 1806. Its use
   in LJS 51 and the decipherment of f. 63v are not reported in anything read.
 
-## Added 30 Nov 2026: a second manuscript on the same rule (Gotha, Ms. orient. A 2758, f. 120v)
-
-Not reviewed by a second reader; the counts are one reader's. Full notes, searches and image route:
-`research/gotha_a2758/README.md`.
-
-- **What it is.** The last leaf of Forschungsbibliothek Gotha, Ms. orient. A 2758 (anonymous tales, 120 leaves, Seetzen), which
-  Pertsch's Gotha catalogue (Bd. 5, 1892, pp. 464-466) calls "ein Stueck Baumalphabet (vgl. Nr. 1373 ...)". It has 16 trees in
-  four rows (5, 3, 3, 5), three Arabic lines above (unread) and two below.
-- **Same rule as f. 63v.** Counted at close range (right strokes = abjad word, left strokes = place in it, plain Y = alif), the
-  trees read, right to left, row by row: ا ل س ا م / ع ل ا / ا م ي / ص ا ل ح ا. The first line under the trees is a run of
-  16 separate letters that reads the same sequence. Every tree decodes; right counts reach 5 (R5L1 = س, R5L2 = ع, R5L4 = ص).
-  It is a short enciphered text with its plaintext beside it, as on f. 63v (79 trees, one red letter each, margin couplet).
-  The sense of the 16 letters is not settled.
-- **Not Dorn's system.** Dorn (Bull. Acad. St-Petersbourg XIV, 1869-70, cols. 144-146, BHL item 27843; OCR read, page image not
-  seen) describes tree signs for the abjad value (right strokes 1-4 = units/tens/hundreds/thousand, left strokes = the digit),
-  from Kazem-Bek and from a Persian Dioscorides copied 1658. That rule cannot give R5, so it is a different variant.
-- **Pertsch no. 1373** (Gotha arab. 810, Bd. 3 p. 34): two leaves with four invented alphabets, two of them tree alphabets
-  of Plato and Dioscorides that Pertsch says differ from Hammer pp. 38 and 46. Tree alphabets vary; at least three kinds are on record.
-- **Burton**, *Ogham-Runes and El-Mushajjar* (Trans. RSL XII, read 22 Jan 1879): six forms, letter and number values under each
-  sign in No. 1, no branch-counting rule for the Arabic signs; cites Munch's left-class / right-rune rule for Maes Howe runes.
-  Mrayati's note above (that only Ibn al-Durayhim describes the rule) still stands for the treatises read.
-- Effect on the answer above: the tree system of f. 63v is now attested in a second manuscript, not only in its description.
-  Whether the Gotha leaf is Ibn al-Durayhim's circle, a copy of the *Miftah* example or an independent use is not known; the
-  leaf's date and hand are unknown (Pertsch: the last leaves do not belong to the book).
-
 ## Not reached
 
 - English *Arabic Origins of Cryptology* vol. 3 (pdfcoffee: 403, then a bot check and 503 in Chrome).

@@ -1,0 +1,345 @@
+{
+ "schema_version": 1,
+ "target": "ruggieri1543",
+ "title": "Bonifacio Ruggieri and Alfonso Rossetto to Ercole II d'Este, Duke of Ferrara, Rome, 17 Feb 1543, on the Reno river dispute with Bologna (Uppsala University Library, Waller Ms it-01133; catalogue 2524): key recovered from the ciphertext alone, 13 cipher lines deciphered in part (contributed by impossiblebearclaw with Google Gemini)",
+ "documents": [
+  {
+   "id": "it01133",
+   "read": "read in part",
+   "shelfmark": "Uppsala universitetsbibliotek, Waller Ms it-01133, ff. 1r-2v (Alvin alvin-record:192068; cipher on f. 1r, 9 lines, and f. 1v, 4 lines)",
+   "date": "Rome, 17 February 1543 ('1543 A di xvij Febraro' on f. 1r; 'Di Roma il dj predetto M D xxxx iij' on f. 1v)",
+   "year": 1543,
+   "country": "Ferrara",
+   "route": "Rome -> Ferrara",
+   "places": {
+    "from": "Rome",
+    "to": "Ferrara"
+   },
+   "language": "Italian (Ferrara chancery)",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No key, contemporary decipherment, interlinear gloss, or printed reading found in Uppsala Alvin (alvin-record:192068 and sibling 192066), Cyphersolver catalogue 2524, DECODE public records, Meister (1902/1906), or Pasini (1889). The 18 clear lines on f. 1r and closing lines on f. 1v are the framing text of the dispatch itself."
+   },
+   "length": {
+    "tokens": 557,
+    "distinct": 73,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_v1.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Uppsala Alvin master uncompressed TIFFs of Waller Ms it-01133 (2714x3671 on f. 1r and f. 1v; 2714x3686 on f. 2v; frames.tsv)",
+    "corrections": 0,
+    "image_quality": "good",
+    "notes": "Measured by `docs/_check_profile.py --measure transcription_v1.txt --drop-first`: 557 tokens, 73 distinct composite symbols across 13 cipher lines (9 on f. 1r, 4 on f. 1v; correcting the 1000-px preview estimate of 14 lines). Blind two-pass model transcription from 3x crops with 4x disagreement arbitration: lines 1-7 transcribed and key frozen before lines 8-13 were sliced or transcribed. One post-decode 4x check on f1v_CL03 seq 22 (`q -> p`, `suspitirne -> suspitione`) is recorded separately in `transcription_v2.txt`; `transcription_v1.txt` (`corrections: 0`) remains the figure of record. No human checked the manuscript scans sign-by-sign."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Compositional Este chancery syllabary: 20 letter-like base shapes represent consonants (or standalone vowels b=a, f=e, g=i, p=o, z=u), while 5 regular superscript diacritics (_bar=a, _gr=e, _ac=i, _up=o, _arch=u) plus stem-cross/tick variants (_x=e, _tk=o, _2up=o) supply the following vowel; crossed F stands for ma (and polyphonically mi twice), and g+z_bar under a single wide overbar is a monogrammatic code for Vostra Eccellentia.",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 73,
+  "diacritics": {
+   "used": true,
+   "note": "Five bijective superscript marks on consonant bases select the vowel (_bar = a, _gr = e, _ac = i, _up = o, _arch = u); stem cross _x selects e on d/S/t/q; right tick _tk selects o on l/S; double tick _2up selects o on d; dot over n_dot (once) leaves l unchanged."
+  },
+  "homophones": {
+   "used": true,
+   "max_per_vowel": 1,
+   "max_per_consonant": 3,
+   "per_letter": {
+    "d": 2,
+    "n": 3,
+    "r": 2
+   }
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 2,
+   "kinds": [
+    "syllables",
+    "titles"
+   ],
+   "unread_groups": 0
+  },
+  "nulls": {
+   "present": false,
+   "count": 0
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "doubled_letters": "written twice (bare consonant sign before marked consonant sign of the same base, e.g. n+n_gr = lle, y+y_up = tto, x+x_up = sso, l+l_tk = nno)",
+  "sibling_key": "Same Este chancery sign-plus-vowel-modifier architectural family as ercole1547 (catalogue 2160) and ariosto1559 (catalogue 2159), using its own distinct base-sign and stroke assignment; adjacent Waller Ms it-01132 (18 May 1542) is written entirely in clear.",
+  "notes": "73 distinct base+mark composite symbols observed in 557 tokens (20 base shapes). Six Holdout-only composite signs (`a=b`, `c_ac=di`, `i_gr=ge`, `i_up=go`, `z=u`, `z_ac=ui`) were predicted compositionally in `key_v1.tsv` before Holdout slicing and confirmed on Holdout (`sarebbe`, `giudi-`, `astrengere`, `negotio`, `cauti/piu/giusta`, `uolerui/ui`)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Searched Uppsala Alvin (alvin-record:192068 and sibling 192066), Cyphersolver catalogue 2524, all 1,033 upstream targets/ folders, SOLVED_CATALOGUE.md, GitHub Issues/PRs, DECODE public records, Meister (1902/1906), and Pasini (1889); no prior key, transcription, or decipherment found. Not checked: physical buste in Archivio di Stato di Modena (Cancelleria ducale, Ambasciatori Roma / Cifrario).",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Operator launched the autonomous workflow; all archival triage, blind two-pass image transcription, key recovery, FreeTSA pre-registration, statistical validation, reading, translation, and self-audit were executed by Google Gemini sessions. No human re-checked the manuscript scans sign-by-sign.",
+  "tools": [
+   "Simulated annealing on homophonic and strict compositional Este syllabary models gated on blind synthetic controls (stage04a, stage04c)",
+   "9.42 MB Cinquecento Italian diplomatic corpus and interpolated 4-gram language model (stage03a)",
+   "Official tools/holdout freeze.py, measure.py (9,999 shuffled controls + FreeTSA RFC 3161), and check.py",
+   "Official docs/_validate.py (it-cinquecento order-4 character n-gram validation) and standalone verify_2524.py"
+  ],
+  "models": [
+   "Google Gemini"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-05",
+  "last_date": "2026-12-06"
+ },
+ "solution": [
+  {
+   "date": "2026-12-05",
+   "kind": "literature search",
+   "what": "Triage of catalogue 2524, Alvin OAI-PMH records 192068 (Waller Ms it-01133) and 192066 (Waller Ms it-01132), upstream targets/ (ercole1547, ariosto1559, ercole1559, francescoeste1546), GitHub Issues/PRs, Meister, and Pasini: zero prior solutions or matching keys.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "access",
+   "what": "Downloaded uncompressed master TIFF scans of Waller Ms it-01133 (f. 1r, f. 1v, f. 2v) and sibling it-01132 from Alvin (frames.tsv). Identified 13 cipher lines total (9 on f. 1r, 4 on f. 1v ending mid-line before 'basiamo le'), transcribed clear Italian framing on f. 1r/1v/2v, and locked positional quarantine split: Training = lines 1-7 (f1r_CL01..07), Holdout = lines 8-13 (f1r_CL08..09 + f1v_CL01..04).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Checked Waller Ms it-01132 (100% clear Italian in Rossetto's hand) and Este cipher targets ercole1547, ariosto1559, ercole1559, francescoeste1546: different cipher tables.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "transcription",
+   "what": "Sliced 3x strips of Training lines 1-7 only (Holdout untouched), ran two independent blind visual passes (91.25% raw DP agreement), arbitrated 28 diffs on 4x crops, and built a 4x glyph comparison atlas (321 refined tokens, 67 Training types).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "statistics",
+   "technique": [
+    "frequency analysis",
+    "repeat/pattern analysis"
+   ],
+   "what": "Contact entropy and base-shape IC on Training (IC 0.0241 composite vs 0.0675 base shapes; m_gr preceded 9/9 times by d; o_up followed 3/3 times by x) pointed to a compositional consonant-base + superscript-vowel syllabary.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Gated solvers on matched-length synthetic controls (97.20% and 90.29% recovery). Pure 1-letter homophonic SA (Mode M1) stalled at -2.298 nats/char, whereas compositional base+diacritic CV annealing (Mode M2) reached -2.042 nats/char on Training, recovering _bar=a, _gr=e, _ac=i, _up=o, _arch=u and phrases 'questi Signor[i]', 'quelle pallificate', 'Sua Santita'.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "beam/DP decoding",
+    "language-model scoring"
+   ],
+   "what": "Unconstrained 64-sign CV refinement (stage04b) allowed bare signs to take 2-letter values and overfit word coverage into gibberish; caught and rejected by audit while confirming bare p = o.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "solver",
+   "technique": [
+    "key-structure hypothesis",
+    "simulated annealing",
+    "contextual inference"
+   ],
+   "what": "Enforced strict Este chancery law (bare signs <= 1 letter + 5-vowel bijection; 100.00% recovery on cold-blind synthetic control) on Training lines 1-7 only, separating 1-stroke v (qu) from minim+dot r (f) on 4x crops and locking the complete base+mark table before touching Holdout.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "prediction",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Froze pre-holdout key (including compositional predictions for unseen base+vowel pairs) and stamped SHA256SUMS_PRE_HOLDOUT.txt via FreeTSA RFC 3161 (2026-12-06T06:29:55Z) before slicing Holdout; then ran two blind Holdout transcription passes (87.71% raw agreement), froze MANIFEST_v1.sha256 + FreeTSA stamp (06:58:30Z), and executed one-shot tools/holdout/measure.py (9,999 controls): lex score 0.5211 vs best control 0.1580 (mean 0.0345, z = 21.37, 0/9,999 controls, VALIDATED; check.py valid).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 557 tokens, 73 types, it-cinquecento order 4: reading -1.99 per letter; random keys -3.476 (z 10.8); key annealed onto shuffled ciphertext best -2.501 (mean -2.52, z 28.2); annealer on the real text -2.421. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "reading",
+   "what": "Assembled word_audit.tsv, reading.md, translation.md, and transcription_v2.txt (1 image-checked Pass-2 fix on f1v_CL03 seq 22: suspitirne -> suspitione). First-pass conservative corpus-verified word share: 153/184 = 0.832 (31 holes, including 1-letter concord slips and Ferrarese spellings outside the corpus lexicon; v2 gives 154/184 = 0.837). Filed as read in part.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-06",
+   "model": "it-cinquecento",
+   "file": "validation.tsv",
+   "tokens": 557,
+   "types": 73,
+   "tokens_per_type": 7.63,
+   "score": -1.99,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -3.476,
+     "sd": 0.138,
+     "max": -3.205,
+     "z": 10.8,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.52,
+     "sd": 0.019,
+     "max": -2.501,
+     "z": 28.2,
+     "p": 0.1429
+    }
+   },
+   "power": -2.421,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -1.99; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.421"
+  },
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The compositional sign-and-vowel key was recovered from cipher lines 1-7 alone, frozen with an RFC 3161 timestamp before Holdout lines 8-13 were sliced or transcribed, and validated in one shot on Holdout (tools/holdout z = 21.37, 0/9,999 controls) and across all 557 tokens (docs/_validate.py z = 28.2 over shuffled refits). Clear framing lines provided topical context ('quelle pallificate', 'Crescentio', 'Sua Santita') and are listed in conditions.inputs.",
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "catalogue correction"
+  ],
+  "fraction_read": 0.832,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "word_audit.tsv and reading.md (verified by verify_2524.py): 153 of 184 cipher words (0.832) match key.tsv verbatim, fit clause grammar, and appear in the corpus-derived Cinquecento lexicon (31 holes: 6 garbled/polyphonic stretches, 2 monogrammatic Vostra Eccellentia codes, 11 one-letter concord/encipherment slips, and 12 Ferrarese dialectal forms outside the reference corpus lexicon). Second pass (`transcription_v2.txt`, 1 image fix `suspitirne -> suspitione`): 154/184 = 0.837, not the figure of record.",
+  "codes_open": {
+   "open": 0,
+   "total": 2,
+   "tokens_open": 0
+  },
+  "verification": [
+   "statistical test",
+   "historical consistency"
+  ],
+  "first_break": true,
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "impossiblebearclaw",
+    "role": "solution",
+    "note": "catalogue 2524: compositional Este syllabary recovered from lines 1-7, FreeTSA pre-registered holdout validation (z = 21.37), reading and historical identification, with Google Gemini",
+    "date": "2026-12-06"
+   },
+   {
+    "who": "impossiblebearclaw",
+    "role": "transcription",
+    "note": "Waller Ms it-01133, ff. 1r-1v (13 cipher lines, 557 symbols, correcting catalogue estimate of 14 lines) and clear framing, from Uppsala Alvin master TIFFs, with Google Gemini",
+    "date": "2026-12-06"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "End of cipher on f. 1v lines 3-4: 'de la [?giudicaessaemente], [?tretando] la cosa [?suererssaemente]'",
+    "blocker": "no-key-material",
+    "detail": "re-checked at 4x on the master TIFF (H16): signs are legible and transcribed as drawn, where rapid closing strokes or an unrecovered special abbreviation/polyphony distort the two -mente adverbs after 'giudica-'"
+   },
+   {
+    "item": "Short unread groups in lines 3 and 10: '[?ceodano]' (L03) and '[?lma]' (L10)",
+    "blocker": "no-key-material",
+    "detail": "4x TIFF check (H05, H13) confirms `d_x p c_bar l_tk` and `n F` on the parchment; single-occurrence scribal enciphering slips or unattested abbreviations"
+   },
+   {
+    "item": "Polyphonic use of crossed `F` (`ma` 6x, `mi` 2x in `[?fulmanrci]` L02 and `[?camano]` L08)",
+    "blocker": "no-key-material",
+    "detail": "because `S` (m) takes `_x` (me) and `_tk` (mo), the scribe used `F` both for `ma` (`mancho`, `manchamo`, `mandate`, `information`, `ma`) and twice for `mi` (*fulminarci*, *camino*); kept single-valued (`ma`) in `key.tsv`"
+   },
+   {
+    "item": "Monogrammatic title code `g + z_bar` under one wide overbar (`[?iua]`, twice: L04 end and L10 mid, sense *Vostra Eccellentia*)",
+    "blocker": "open-codes",
+    "detail": "grammatical feminine singular concord on L10 (`che [?iua] ui fosse stata astretta`) identifies *Vostra Eccellentia*, counted conservatively as 2 holes under compositional `key.tsv`"
+   },
+   {
+    "item": "One-letter encipherment or concord slips left unemended (`alcun`, `entenere`, `signore`, `incoparci`, `fanre`, `reggionre`, `dacano`, `pia`, `sa`, `secure`, plus `v1` `suspitirne` corrected from image to `suspitione` in `v2`)",
+    "blocker": "no-key-material",
+    "detail": "4x TIFF inspection confirms the scribe wrote these signs (except L12 seq 22 looped `p` in `v2`); counted conservatively as holes"
+   },
+   {
+    "item": "Ferrarese chancery spellings absent from Tuscan/Roman print corpora (`scotati`, `stemo`, `manchamo`, `serea`, `recheste`, `screuessimo`, `screuessamo`, `setisfano`, `astrengere`, `persuademo`, `reggione`, `tretando`)",
+    "blocker": "no-key-material",
+    "detail": "transparent northern 1pl `-emo/-amo` and pretonic `e` forms kept conservatively in the hole column so `audit_lexicon_cinquecento.txt` contains zero hand-added words"
+   },
+   {
+    "item": "Archivio di Stato di Modena, Cancelleria ducale, Ambasciatori Roma and Cifrario buste (1543)",
+    "blocker": "needs-physical-access",
+    "detail": "the original 1543 Rome legation cipher sheet or ducal chancery register copy may survive in Modena; not digitized"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "it01133",
+    "label": "f. 1r (cipher lines 1-9) and f. 1v (cipher lines 1-4)",
+    "transcription": "transcription_v1.txt",
+    "decryption": "unedited_decode.txt",
+    "reading": [
+     "reading.md",
+     "reading_cipher_it.md"
+    ],
+    "translation": "translation.md",
+    "language": "it",
+    "state": "read in part",
+    "cipher_markup": "⟦⟧",
+    "read_share": 0.832,
+    "reading_review": {
+      "grade": "B",
+      "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 17)",
+      "date": "2026-12-05",
+      "reader_kind": "model",
+      "independent": false,
+      "note": "Read reading_cipher_it.md and translation.md as Italian against the unedited decode: the thread holds (the Este envoys say they believe as little as they can, having been (sense proposed) burned so many times, want papers on the palisades and the men of Cento, report talks on the partiti, and judge them safer than a formal ruling), with the 31 holes marked in place and several one-letter slips and Ferrarese spellings kept as holes. Coherent but raw in places (the opening clause and the last line), hence B. Not checked against the images; the 6 holdout-only signs and the lexicon audit are the contributor's, not repeated here."
+    },
+    "cipher_words": 184,
+    "holes": 31,
+    "summary": "Bonifacio Ruggieri and Alfonso Rossetto report from Rome to Duke Ercole II d'Este on curial negotiations over the Reno river breach between Ferrara, Cento, and Bologna: distrusting Bolognese accusations (as the clear opening reports them), they say they believe as little as they can, request full documentation on the palisades and on the requests the men of Cento made, and judge the course of the proposals (questi partiti) the safer one. The wider setting (a curial adjudication, who promised what, the Pope's endorsement) is the contributor's inference and was not checked against the sources.",
+    "note": "No `reading_review` is signed by the contributor; maintainers record `reading_review` at merge. Measured on `word_audit.tsv` (`verify_2524.py`): 153/184 = 0.832 sure words (31 holes). Second pass (`transcription_v2.txt`, `decode_v2.txt`, 1 image-checked fix `suspitirne -> suspitione`): 154/184 = 0.837, recorded alongside the first pass of record. All transcription, solving, and checking were performed with Google Gemini; no human re-checked the manuscript scans sign-by-sign."
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "Pre-registered holdout design: lines 8-13 (236 of 557 symbols, 42.4%) were quarantined before slicing or transcription until `key_pre_holdout.tsv` was stamped via FreeTSA RFC 3161 (`2026-12-06T06:29:55Z`). Official `tools/holdout` test (`MANIFEST_v1.sha256.tsr` `06:58:30Z`, `RESULT_v1.json`): `z = 21.37`, `0/9,999` controls (`VALIDATED`). No human re-checked the manuscript scans sign-by-sign."
+ }
+}
