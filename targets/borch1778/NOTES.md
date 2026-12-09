@@ -72,3 +72,6 @@ This 4-page French numerical cipher letter (`Lviv, Vasyl Stefanyk National Scien
 - [x] retry - re-evaluated all 886 tokens with `key_v2.tsv` and left 11 unconfirmed singletons open.
 - [x] review 8 Dec 2026: image check of the 13 marked places (`reports/THIRTEEN_MARKED_PLACES_15X.png`) and line-by-line diplomatic transcription of wrapper p. 589 (`wrapper_p589.txt`).
 - [x] review 8 Dec 2026, round 25: the facsimile downloaded; wrapper, all cipher lines of pp. 585-588 and the 1777 crib glosses checked on the images (see the round-25 section); p. 588 found to be a separate letter from Turin.
+
+## Round 27 (9 Dec 2026): the father's letter
+- The father, Jan Jędrzej Józef Borch, used this key in his letter of 8 June 1777 (rkps 96 fol. 93v, catalogue 4567, issue #1549 by CraigVG): own folder `borch1777`, linked here. There the single group 8 again stands where *Reine* fits (*ou [la] [?Reine] [?336] Hongrie*); it is kept a hole in both letters, so that the two counts agree. Accepting 8 = Reine as a code value would add one word here (283 of 294) and one there. Nothing in this folder changed.

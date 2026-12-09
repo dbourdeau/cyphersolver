@@ -6433,7 +6433,7 @@
    "kind": "rebuilt here",
    "by": "impossiblebearclaw, with AI sessions; review corrections by the project",
    "year": 1778,
-   "note": "Rebuilt from the decipherment of the time on the wrapper of Michał Jan Borch's Naples letter of 17 Feb 1778 (rkps 90 p. 589), the interlinear glosses of his letter of 22 July 1777 (pp. 518-519: 233 Turin, 314 Monsieur, 662 gi, 588 ep) and the alphabetical order of the 680-910 syllables; corrected and extended on the letter of 7 August (borch1778b). The same key.tsv serves both folders. Statistical test on a modern French model: pass.",
+   "note": "Rebuilt from the decipherment of the time on the wrapper of Michał Jan Borch's Naples letter of 17 Feb 1778 (rkps 90 p. 589), the interlinear glosses of his letter of 22 July 1777 (pp. 518-519: 233 Turin, 314 Monsieur, 662 gi, 588 ep) and the alphabetical order of the 680-910 syllables; corrected and extended on the letter of 7 August (borch1778b). The same key.tsv serves both folders. Statistical test on a modern French model: pass. Also used by the father, Jan Jedrzej Jozef Borch, in his letter of 8 June 1777 (rkps 96, borch1777).",
    "image": {
     "src": "borch1778b_crib.jpg",
     "credit": "Lviv, Vasyl Stefanyk National Scientific Library of Ukraine, fond 13, rkps 90 p. 519, via the Ossolineum digital library",
@@ -10571,6 +10571,12 @@
    "target": "borch1778b",
    "how": "adapted",
    "note": "the sibling key applied and extended here: nine corrections, new codes, the 7-prefix nulls, 588=ep from the 1777 gloss"
+  },
+  {
+   "key": "k-borch1777",
+   "target": "borch1777",
+   "how": "adapted",
+   "note": "the father's letter of 8 June 1777 (rkps 96): the shared key applied unchanged, with 360 = Espagne and 531 = ho from the 1777 glosses; 688 and 8 stand where la and Reine fit, so the father's copy may have differed in a few cells"
   },
   {
    "key": "k-denis1795-vienna1134",
