@@ -1,0 +1,34 @@
+Validation C03 (9 Dec 2026): the 1931 Sección I key (key_garv114_f44.tsv) tested once against a CONTEMPORARY clear text, on another file.
+
+Held-out piece: GARV..2.3.1 ff. 41r-43r, telegram No. 170, Puerto Asís 12 Oct 1932, Gen. Rodríguez to the President, headed "Lunes D",
+clear and cipher words mixed (transcription_garv231_f41-43.txt: 141 cipher words, 1282 units; '*word' = cipher, '~word' = ambiguous
+token left out of the measure). Contemporary clear: ff. 44r-46r "Conferencia telegráfica" of the same day
+(contemporary_clear_garv231_f44-46.txt), transcribed after the cipher was frozen. It is a fair copy, not a word-for-word decipherment
+(punctuation, a) b) c) for Primero/Segundo, a few words changed), which lowers S mechanically (declared in advance).
+Exposure declared in advance: while sorting clear from cipher I recognised one token ('im' = 'el' in Lunes). The script was tried once
+with a dummy identity table (not the key): S = 0.193, best control 0.374, which is why the margin is +0.30.
+
+Order (contributor's protocol, frozen before applying the key):
+1. Protocol, key, transcription, contemporary clear, scripts/mesure_c03.py and the decoder it imports hashed in one SHA-256 list;
+   the list itself RFC 3161-timestamped by DigiCert: Dec 9 08:37:15 2026 GMT (status Granted), imprint 82a1a30d7bf561f3...
+   (the .tsq/.tsr pair is kept by the contributor and can be sent on request).
+   Frozen hashes: key 5015a972...edc03f2 (this file's table without the '#' comment lines), transcription 01a36b6b...0aab99,
+   clear e63ab49e...b01d89f, measure script 6ad99ef2...e2c1f4.
+2. One measurement: S = share of cipher units whose decoding falls inside a block matched (difflib, autojunk off) between
+   clear words + decoded cipher and the contemporary clear; 200 controls = the Lunes alphabet permuted (vowels among vowels,
+   consonants among consonants, seed 1932). Criterion fixed in advance: S >= 0.85 AND S >= best control + 0.30.
+
+Result (one run, not repeated):
+  frozen key (lunes, D): 1282 cipher units; S = 0.989
+  200 controls: max S = 0.351
+  PASS
+
+Reproduce: python3 scripts/mesure_c03.py key_garv114_f44.tsv transcription_garv231_f41-43.txt contemporary_clear_garv231_f44-46.txt lunes
+(scripts/decode_1931.py skips the '#' lines of the published key; same table, so same result.)
+
+Descriptive check after the test (not a criterion): No. 468 (GARV..2.4.1 f. 26r) against its contemporary clear f. 27r
+"CIFRADO N° 468" (contemporary_clear_garv241_f27.txt): S = 0.983, best of 200 controls 0.335.
+Cross-key check: No. 181 in Clave No. 2 (2.3.1 f. 57r) and its repeat No. 189 in the 1931 key (2.3.2 f. 77r) give the same text.
+
+The two frozen files (transcription_garv231_f41-43.txt, contemporary_clear_garv231_f44-46.txt) are published byte for byte, so their
+header comments stay in French ('*mot' = cipher word, '~mot' = ambiguous token out of the measure, '?' = letter under a blot).
