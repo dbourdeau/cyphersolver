@@ -1,0 +1,183 @@
+{
+ "schema_version": 1,
+ "target": "michelozzi1483",
+ "title": "Niccolò Michelozzi to Lorenzo de' Medici, Ferrara, 2 November 1483: cipher runs at the foot of c. 349r (ASF MAP LI no. 269), catalogue 2562",
+ "documents": [
+  {
+   "id": "li269",
+   "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza LI, no. 269, old c. 349r",
+   "date": "2 Nov 1483",
+   "year": 1483,
+   "country": "Italy",
+   "route": "Ferrara -> Florence",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on c. 349r, on the dateline page (A0711) or the address leaf (A0713); none found in print or DECODE (catalogue vetting, 13 Nov 2026)."
+   },
+   "length": {
+    "tokens": 196,
+    "distinct": 43,
+    "unit": "symbols",
+    "measured": true,
+    "file": "runs269.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "ASF IIIF 00100051/A0000710 at 1272 px (the server maximum), read from 3-6x crops",
+    "image_quality": "poor",
+    "notes": "Sign by sign, six runs. At 1272 px some signs cannot be told apart reliably (g / 9, o / 0, cross with or without dots); 44 kinds in transcription.txt, 43 in runs269.txt (lam left in the clear context)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Sign substitution with digits, Latin letters and signs, apparently homophonic with nulls, and a numeral nomenclator shared with key sheet MAP LXXII 185 (00 = the Pope).",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 43,
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "word_division": "none",
+  "sibling_key": "MAP LXXII 185 (same code list, different alphabet); MAP LI no. 275 (same cipher, partial contemporary glosses)",
+  "notes": "Not established whether the alphabet is homophonic with nulls; the nulls of LXXII 185 (÷, 7, #, barred a and o, ≈) recur in null-like positions. Nomenclator: 00 (the Pope) in no. 269; 100, 50, H with superscripts and 2 with a superscript in the sibling no. 275, glossed there as the Count (Girolamo Riario), the Duke of Calabria, Monsignor Ascanio.",
+  "diacritics": "unknown"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No decipherment found on the leaf, in DECODE, Tomokiyo or print (vetting 13 Nov 2026). The sibling no. 275 carries partial contemporary glosses, but no. 269 none.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "key from archive",
+   "sibling key",
+   "crib"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Posed the problem with /goal (the catalogue's solve page); asked for a retry when the archive server was down. No target-specific intervention.",
+  "tools": [
+   "solve_sa.py (homophonic annealer with nulls, lang it-cinquecento)"
+  ],
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-09",
+  "last_date": "2026-12-09"
+ },
+ "solution": [
+  {
+   "date": "2026-12-09",
+   "kind": "access",
+   "what": "ASF image server (cultura.gov.it) unreachable from curl, the built-in browser and Chrome for about an hour; no Wayback copy. Fetched filza LI images 708-760 when it returned.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "literature search",
+   "what": "Morandini, Inventario III (archive.org OCR): Michelozzi's letters in filza LI (nos. 187, 269, 270, 275, 277, 279, 341); identification of no. 269 per review round 29.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "transcription",
+   "what": "Transcribed the six cipher runs of c. 349r: 196 signs, 43 kinds.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Tested key sheet MAP LXXII 185 (War of Ferrara names, Papa 00, Conte Hieronymo 100) and the LXXII 183 Milan key: same code list as 185, but neither alphabet gives Italian; nine signs of the letter are not on 185.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Compared the Pandolfini Rome key of March-April 1483 (targets/pandolfini1482): shares c = a, m = e and the nulls ÷ and barred h, but gives no Italian.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "crib",
+   "technique": [
+    "crib testing",
+    "plaintext matching"
+   ],
+   "what": "Found contemporary interlinear glosses on the sibling MAP LI no. 275 (Michelozzi, Milan, 12 Nov 1483) and tried to align them: 'castellani' over 10 signs gives g=c c=a L=s v=t m=e d=l 11=l tt=a 6=n ‡=i; the other glosses (e li Orsini e Co[..], l'acquisto di [..]mano, i modi del S.or di Calavria) contradict it, probably through misread signs at 1272 px and codes inside the runs.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Homophonic annealing with nulls (it-cinquecento 4-grams plus a letter-frequency term) on no. 269 alone and on 269 plus 275 (about 360 signs), unconstrained, with the 185 nulls fixed, and with the castellani crib: restarts never agreed on a key and no output read as Italian.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "crib",
+   "technique": [
+    "crib testing",
+    "plaintext matching",
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Independent agent transcriptions of nine glossed runs on no. 275; whole-run alignment of 'castellani' and 'acquisto' fixed 15 sign values (c=a agrees, v clashes); annealing around them converged across restarts but gave no Italian.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "crib",
+   "technique": [
+    "crib testing",
+    "SAT/constraint solving",
+    "simulated annealing"
+   ],
+   "what": "Transcribed the glossed runs of no. 270; exhaustive whole-run gloss alignment (gloss_csp.py) and gloss-constrained annealing. Glosses render codes ('del s. Re' over two signs, 'co. hieronymo' over one), so the system is alphabet plus superscript-marked codes; no consistent key, no Italian.",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "none",
+  "method": "not solved",
+  "verification": [],
+  "fraction_read": 0,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "no decryption file; 0 of 196 cipher signs given a value",
+  "notes": "Attempted 9 Dec 2026, open. Best route: a careful sign-by-sign transcription of every glossed run on no. 275 to rebuild the alphabet from the contemporary decipherment, then apply it to no. 269.",
+  "gaps": [
+   {
+    "item": "the whole cipher of no. 269 (196 signs)",
+    "blocker": "illegible"
+   }
+  ]
+ }
+}
