@@ -103,7 +103,7 @@ Ministry decipherment on the leaf beneath it, so these are already solved in the
 - Not done: the end of No. 26 (scan 0053 R) and Nos. 2, 14, 31 and 40 (all with decipherments); no 1803 dispatch in
   this code without a decipherment was found, so nothing in inv. 347 is left to read. The 1803 begin control is unknown.
 - `targets/toulon1803/NOTES.md` describes inv. 347 (Dedem 1803) as "a seven-series code with double overbars"; the
-  PREREG-347b pass says it is this five-series code extended. That line in toulon1803 is owed a correction.
+  PREREG-347b pass says it is this five-series code extended. That line in toulon1803 was corrected at review (9 Dec 2026).
 - Lead 7051 closed as read (contemporary decipherments) at review.
 
 ## Transcription doubts
