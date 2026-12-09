@@ -379,6 +379,12 @@
    "kind": "verification",
    "what": "Claims review of the page (separate reader) applied: documented word recount (2,274 of 2,334 sure, 0.974; 41 probable, 2 restored, 17 unresolved; 4543 430/439, 4524 167/168, 4544 180/181, 4545 137/156, 4546 205/211), the contemporary Translaet of the 27 Nov 1627 block located by Daniel Bourdeau at 6899_0030-0031 (not compared), the untranscribed opening of the 5 Sep 1626 unit added as a gap, 'three to eight years later', 4522 wording, key layout, credits; network-blocked gaps say the scans are public and only this session's proxy refused them.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Moved to the 'read in part, open avenues' tier (owner's decision of 9 Dec 2026): cipher_words and holes measured per text with the documented tokeniser (catalogued units 2,274 of 2,334; all blocks 2,405 of 2,470); key evidence from DECODE R2118; the network-blocked gaps relabelled workable.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -394,7 +400,7 @@
    "key confirms",
    "historical consistency"
   ],
-  "notes": "Seven of the eight catalogued units meet the read bar; 4545 is read in part because of a torn corner (physical loss). The second cipher unit of the 1623 packet is sampled only, and the 27 Nov 1627 block below 4544 runs on to a scan not seen. fraction_read = certain words over all words of the catalogued units' reading files. Maintainer review (9 Dec 2026) held it in progress because those two pieces were workable; the write-up sweep of the same day found the Nationaal Archief image server refused by this session's network policy, so both are blocked from outside here and the target is written up as read in part. The decryption fields point at the sign-by-sign key output (the transcription files), the readings at the reading files.",
+  "notes": "Seven of the eight catalogued units meet the read bar; 4545 is read in part because of a torn corner (physical loss). The second cipher unit of the 1623 packet is sampled only, and the 27 Nov 1627 block below 4544 runs on to a scan not seen. fraction_read = certain words over all words of the catalogued units' reading files. Maintainer review (9 Dec 2026) held it in progress because those two pieces were workable; the write-up sweep of the same day found the Nationaal Archief image server refused by this session's network policy, so both are blocked from outside here and the target is written up as read in part. The decryption fields point at the sign-by-sign key output (the transcription files), the readings at the reading files. Claims review and open-avenues tier (9 Dec 2026): the gaps on the public Nationaal Archief scans, which only this session's proxy refused, are workable; status read in part, open avenues.",
   "credits": [
    {
     "who": "contemporary",
@@ -433,7 +439,9 @@
      "independent": false,
      "note": "Sign-by-sign transcription in key letters, segmented and normalised in the reading; every sentence builds. 162 words: 159 certain, 3 probable, 0 restored, 0 unresolved. Write-up sweep (9 Dec 2026): four words the reading had corrected without a mark (ten {eersten} for tenneersten, {een} for neen, {co-}{ncluderen} with a doubtful extra sign dropped) are now marked and counted as holes: 155 of 162 sure."
     },
-    "reading": "4521_reading.txt"
+    "reading": "4521_reading.txt",
+    "cipher_words": 162,
+    "holes": 7
    },
    {
     "doc": "4522",
@@ -452,7 +460,9 @@
      "independent": false,
      "note": "Sign-by-sign transcription in key letters, segmented and normalised in the reading; every sentence builds. 190 words: 185 certain, 5 probable, 0 restored, 0 unresolved."
     },
-    "reading": "4522_reading.txt"
+    "reading": "4522_reading.txt",
+    "cipher_words": 190,
+    "holes": 5
    },
    {
     "doc": "4522",
@@ -471,7 +481,9 @@
      "independent": false,
      "note": "Sign-by-sign transcription in key letters, segmented and normalised in the reading; every sentence builds. 253 words: 247 certain, 6 probable, 0 restored, 0 unresolved."
     },
-    "reading": "4522_latin_reading.txt"
+    "reading": "4522_latin_reading.txt",
+    "cipher_words": 253,
+    "holes": 6
    },
    {
     "doc": "4523",
@@ -490,7 +502,9 @@
      "independent": false,
      "note": "Sign-by-sign transcription in key letters, segmented and normalised in the reading; every sentence builds. 357 words: 353 certain, 4 probable, 0 restored, 0 unresolved. Write-up sweep (9 Dec 2026): {iae-}ren (an e supplied) and {christ-}enen (a doubled t dropped) are now marked and counted as holes: 351 of 357 sure."
     },
-    "reading": "4523_unitA_reading.txt"
+    "reading": "4523_unitA_reading.txt",
+    "cipher_words": 357,
+    "holes": 6
    },
    {
     "doc": "4523",
@@ -509,7 +523,9 @@
      "independent": false,
      "note": "Sign-by-sign transcription in key letters, segmented and normalised in the reading; every sentence builds. 217 words: 217 certain, 0 probable, 0 restored, 0 unresolved."
     },
-    "reading": "4523_reading.txt"
+    "reading": "4523_reading.txt",
+    "cipher_words": 217,
+    "holes": 0
    },
    {
     "doc": "4524",
@@ -528,7 +544,9 @@
      "independent": false,
      "note": "Sign-by-sign transcription in key letters, segmented and normalised in the reading; every sentence builds. 169 words: 168 certain, 1 probable, 0 restored, 0 unresolved."
     },
-    "reading": "4524_reading.txt"
+    "reading": "4524_reading.txt",
+    "cipher_words": 168,
+    "holes": 1
    },
    {
     "doc": "4543",
@@ -547,7 +565,9 @@
      "independent": false,
      "note": "Sign-by-sign transcription in key letters, segmented and normalised in the reading; every sentence builds. 441 words: 432 certain, 6 probable, 1 restored, 2 unresolved."
     },
-    "reading": "4543_reading.txt"
+    "reading": "4543_reading.txt",
+    "cipher_words": 439,
+    "holes": 9
    },
    {
     "doc": "4543",
@@ -566,7 +586,9 @@
      "date": "2026-12-09",
      "independent": false,
      "note": "Read as sentences: one complete sentence over the seven sampled lines (the legate of (62) has left; a chaus goes to (53) with the Sultan's warning), no holes. Read in part only because the unit is sampled, not because the sample fails; the rest of the unit is unread."
-    }
+    },
+    "cipher_words": 47,
+    "holes": 0
    },
    {
     "doc": "4544",
@@ -585,7 +607,9 @@
      "independent": false,
      "note": "Sign-by-sign transcription in key letters, segmented and normalised in the reading; every sentence builds. 183 words: 182 certain, 1 probable, 0 restored, 0 unresolved."
     },
-    "reading": "4544_reading.txt"
+    "reading": "4544_reading.txt",
+    "cipher_words": 181,
+    "holes": 1
    },
    {
     "doc": "4544",
@@ -605,7 +629,9 @@
      "date": "2026-12-09",
      "independent": false,
      "note": "Read as sentences: two complete sentences and a third that runs off the scan; holes are one probable, two restored words and the unresolved last word at the scan edge. Read in part because the block continues on a scan not seen here."
-    }
+    },
+    "cipher_words": 89,
+    "holes": 5
    },
    {
     "doc": "4545",
@@ -625,7 +651,9 @@
      "date": "2026-12-09",
      "independent": false,
      "note": "Read as sentences: lines 11-24 build two complete sentences (96.7 % certain); lines 1-10 lose their ends to the torn corner, so their clauses are fragments around the surviving words. Read in part from physical loss."
-    }
+    },
+    "cipher_words": 156,
+    "holes": 19
    },
    {
     "doc": "4546",
@@ -644,7 +672,9 @@
      "independent": false,
      "note": "Sign-by-sign transcription in key letters, segmented and normalised in the reading; every sentence builds. 212 words: 206 certain, 5 probable, 1 restored, 0 unresolved."
     },
-    "reading": "4546_reading.txt"
+    "reading": "4546_reading.txt",
+    "cipher_words": 211,
+    "holes": 6
    }
   ],
   "key_file": [
@@ -661,23 +691,23 @@
    },
    {
     "item": "4543 second cipher unit (0471 r - 0472), all but the first 7 lines",
-    "blocker": "needs-physical-access",
-    "detail": "the same key applies. The scans are public; only this session's proxy refused the Nationaal Archief image server (9 Dec 2026). Blocker label pending the owner's decision on network-blocked gaps."
+    "blocker": "workable",
+    "detail": "the same key applies. The scans are public; only this session's proxy refused the Nationaal Archief image server (9 Dec 2026)."
    },
    {
     "item": "Block of 27 Nov 1627 below 4544, its continuation",
-    "blocker": "needs-physical-access",
-    "detail": "runs on to the next scan of inv. 6899; a contemporary Translaet of the block survives at 6899_0030-0031 (Daniel Bourdeau's sweep), not compared here. The scans are public; only this session's proxy refused the Nationaal Archief image server (9 Dec 2026). Blocker label pending the owner's decision on network-blocked gaps."
+    "blocker": "workable",
+    "detail": "runs on to the next scan of inv. 6899; a contemporary Translaet of the block survives at 6899_0030-0031 (Daniel Bourdeau's sweep), not compared here. The scans are public; only this session's proxy refused the Nationaal Archief image server (9 Dec 2026)."
    },
    {
     "item": "4523 unit A (5 Sep 1626), its opening on 6898_0283 r, not transcribed",
-    "blocker": "needs-physical-access",
-    "detail": "a duplicate on 0425 r - 0426 r is dated 5 September; a Translaet on 0287 r matches the opening (Daniel Bourdeau's sweep). The scans are public; only this session's proxy refused the Nationaal Archief image server (9 Dec 2026). Blocker label pending the owner's decision on network-blocked gaps."
+    "blocker": "workable",
+    "detail": "a duplicate on 0425 r - 0426 r is dated 5 September; a Translaet on 0287 r matches the opening (Daniel Bourdeau's sweep). The scans are public; only this session's proxy refused the Nationaal Archief image server (9 Dec 2026)."
    },
    {
     "item": "41 words marked {probable} across the catalogued units (40 words and one doubtful code)",
-    "blocker": "needs-physical-access",
-    "detail": "look-alike 2-signs (s / l) decided by sense need the enlarged scans; the copyists' slips among them stay holes. The scans are public; only this session's proxy refused the Nationaal Archief image server (9 Dec 2026). Blocker label pending the owner's decision on network-blocked gaps."
+    "blocker": "workable",
+    "detail": "look-alike 2-signs (s / l) decided by sense need the enlarged scans; the copyists' slips among them stay holes. The scans are public; only this session's proxy refused the Nationaal Archief image server (9 Dec 2026)."
    }
   ],
   "key": "recovered",
@@ -686,6 +716,7 @@
    "total": 116,
    "tokens_open": 0
   },
-  "fraction_read_unit": "words"
+  "fraction_read_unit": "words",
+  "key_evidence": "The key is DECODE R2118, the key sheets filed with Haga's ciphered despatches of 1620 (R2113, R2115) and used to decipher them (targets/haga1620): a key from DECODE, made for this correspondence, applied here unchanged; no sign outside it occurs in 1623-1628. The second witnesses of 4543 (0474 r - 0475 r) and 4523 (0389 r) were transcribed apart and agree."
  }
 }
