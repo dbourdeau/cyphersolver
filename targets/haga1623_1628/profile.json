@@ -329,13 +329,23 @@
    "date": "2026-12-09",
    "kind": "hypothesis",
    "what": "Code (43) reads as the Emperor himself in every occurrence (4521, 4522, 4523, 4524, 4544, 4546), not his extraordinary ambassador as the inferred numbering gives; a one-row offset in the cropped column 37-45 is proposed, untested.",
-   "result": "partial"
+   "result": "partial",
+   "technique": [
+    "key-structure hypothesis",
+    "contextual inference"
+   ]
   },
   {
    "date": "2026-12-09",
    "kind": "verification",
    "what": "Structure checked against the catalogue notes: 4543 is two copies of one text; 6898_0274 repeats 0273 and the Latin enclosure is on 0275; 0389 is the duplicate of 0284-0285; the lower block of 6899_0028 is dated 27 Nov 1627.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Maintainer review (round 27): read shares recounted from the reading files by the marks ({probable}, [restored], ‹unresolved›, doubtful codes as holes): all agree with the profile within 0.01. The Nationaal Archief image server refused this session's connections, so the transcriptions were not compared with the scans here. Target held in progress (the second 1623 unit sampled only; the 27 Nov 1627 block runs on to an unseen scan).",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -351,7 +361,7 @@
    "key confirms",
    "historical consistency"
   ],
-  "notes": "Seven of the eight catalogued units meet the read bar; 4545 is read in part because of a torn corner (physical loss). The second cipher unit of the 1623 packet is sampled only. fraction_read = certain words over all words of the catalogued units' reading files.",
+  "notes": "Seven of the eight catalogued units meet the read bar; 4545 is read in part because of a torn corner (physical loss). The second cipher unit of the 1623 packet is sampled only. fraction_read = certain words over all words of the catalogued units' reading files. Maintainer review (9 Dec 2026): held in progress; the second 1623 unit and the end of the 27 Nov 1627 block are workable and not yet transcribed. The decryption fields now point at the sign-by-sign key output (the transcription files), the readings at the reading files.",
   "credits": [
    {
     "who": "contemporary",
@@ -377,7 +387,7 @@
     "doc": "4521",
     "label": "4521, Haga (attributed), 15 May 1625",
     "transcription": "4521_transcription.txt",
-    "decryption": "4521_reading.txt",
+    "decryption": "4521_transcription.txt",
     "translation": "4521_en.md",
     "state": "read",
     "language": "nl",
@@ -389,13 +399,14 @@
      "date": "2026-12-09",
      "independent": false,
      "note": "Sign-by-sign transcription in key letters, segmented and normalised in the reading; every sentence builds. 162 words: 159 certain, 3 probable, 0 restored, 0 unresolved."
-    }
+    },
+    "reading": "4521_reading.txt"
    },
    {
     "doc": "4522",
     "label": "4522, Haga, Duplicata 15 Nov 1625",
     "transcription": "4522_transcription.txt",
-    "decryption": "4522_reading.txt",
+    "decryption": "4522_transcription.txt",
     "translation": "4522_en.md",
     "state": "read",
     "language": "nl",
@@ -407,13 +418,14 @@
      "date": "2026-12-09",
      "independent": false,
      "note": "Sign-by-sign transcription in key letters, segmented and normalised in the reading; every sentence builds. 190 words: 185 certain, 5 probable, 0 restored, 0 unresolved."
-    }
+    },
+    "reading": "4522_reading.txt"
    },
    {
     "doc": "4522",
     "label": "4522 enclosure, Ferdinand II to Gabriel Bethlen, Wiener Neustadt, 2 Sep 1625 (Latin, in cipher)",
     "transcription": "4522_latin_transcription.txt",
-    "decryption": "4522_latin_reading.txt",
+    "decryption": "4522_latin_transcription.txt",
     "translation": "4522_latin_en.md",
     "state": "read",
     "language": "la",
@@ -425,13 +437,14 @@
      "date": "2026-12-09",
      "independent": false,
      "note": "Sign-by-sign transcription in key letters, segmented and normalised in the reading; every sentence builds. 253 words: 247 certain, 6 probable, 0 restored, 0 unresolved."
-    }
+    },
+    "reading": "4522_latin_reading.txt"
    },
    {
     "doc": "4523",
     "label": "4523, undated unit preceding the 19 Sep 1626 block",
     "transcription": "4523_unitA_transcription.txt",
-    "decryption": "4523_unitA_reading.txt",
+    "decryption": "4523_unitA_transcription.txt",
     "translation": "4523_unitA_en.md",
     "state": "read",
     "language": "nl",
@@ -443,13 +456,14 @@
      "date": "2026-12-09",
      "independent": false,
      "note": "Sign-by-sign transcription in key letters, segmented and normalised in the reading; every sentence builds. 357 words: 353 certain, 4 probable, 0 restored, 0 unresolved."
-    }
+    },
+    "reading": "4523_unitA_reading.txt"
    },
    {
     "doc": "4523",
     "label": "4523, Haga, 19 Sep 1626 (main witness collated with the duplicate 0389)",
     "transcription": "4523_transcription.txt",
-    "decryption": "4523_reading.txt",
+    "decryption": "4523_transcription.txt",
     "translation": "4523_en.md",
     "state": "read",
     "language": "nl",
@@ -461,13 +475,14 @@
      "date": "2026-12-09",
      "independent": false,
      "note": "Sign-by-sign transcription in key letters, segmented and normalised in the reading; every sentence builds. 217 words: 217 certain, 0 probable, 0 restored, 0 unresolved."
-    }
+    },
+    "reading": "4523_reading.txt"
    },
    {
     "doc": "4524",
     "label": "4524, Haga, 3 Oct 1626",
     "transcription": "4524_transcription.txt",
-    "decryption": "4524_reading.txt",
+    "decryption": "4524_transcription.txt",
     "translation": "4524_en.md",
     "state": "read",
     "language": "nl",
@@ -479,13 +494,14 @@
      "date": "2026-12-09",
      "independent": false,
      "note": "Sign-by-sign transcription in key letters, segmented and normalised in the reading; every sentence builds. 169 words: 168 certain, 1 probable, 0 restored, 0 unresolved."
-    }
+    },
+    "reading": "4524_reading.txt"
    },
    {
     "doc": "4543",
     "label": "4543, Haga to the States General, Duplicata of 19 Aug 1623 (witnesses A and B)",
     "transcription": "4543_transcription.txt",
-    "decryption": "4543_reading.txt",
+    "decryption": "4543_transcription.txt",
     "translation": "4543_en.md",
     "state": "read",
     "language": "nl",
@@ -497,7 +513,8 @@
      "date": "2026-12-09",
      "independent": false,
      "note": "Sign-by-sign transcription in key letters, segmented and normalised in the reading; every sentence builds. 441 words: 432 certain, 6 probable, 1 restored, 2 unresolved."
-    }
+    },
+    "reading": "4543_reading.txt"
    },
    {
     "doc": "4543",
@@ -515,7 +532,7 @@
     "doc": "4544",
     "label": "4544, Haga, Duplicata 16 Nov 1627",
     "transcription": "4544_transcription.txt",
-    "decryption": "4544_reading.txt",
+    "decryption": "4544_transcription.txt",
     "translation": "4544_en.md",
     "state": "read",
     "language": "nl",
@@ -527,37 +544,40 @@
      "date": "2026-12-09",
      "independent": false,
      "note": "Sign-by-sign transcription in key letters, segmented and normalised in the reading; every sentence builds. 183 words: 182 certain, 1 probable, 0 restored, 0 unresolved."
-    }
+    },
+    "reading": "4544_reading.txt"
    },
    {
     "doc": "4544",
     "label": "Block of 27 Nov 1627 below 4544 (partial, not part of the lead)",
     "transcription": "4544_27nov_partial_transcription.txt",
-    "decryption": "4544_27nov_partial_reading.txt",
+    "decryption": "4544_27nov_partial_transcription.txt",
     "translation": "4544_27nov_partial_en.md",
     "state": "read in part",
     "language": "nl",
     "summary": "Lower block, 27 Nov 1627 (not part of the lead; continues on the next scan): (63) has no express order against the confirmation of the peace but oral instructions to make it drag; the Administrator of Magdeburg writes to (52) about the purpose of the legation.",
     "read_share": 0.944,
-    "note": "89 words: 84 certain, 2 probable, 2 restored, 1 unresolved. Sample or block continuing off the scan."
+    "note": "89 words: 84 certain, 2 probable, 2 restored, 1 unresolved. Sample or block continuing off the scan.",
+    "reading": "4544_27nov_partial_reading.txt"
    },
    {
     "doc": "4545",
     "label": "4545, Haga, Duplicata 24 Jun 1628 (damaged)",
     "transcription": "4545_transcription.txt",
-    "decryption": "4545_reading.txt",
+    "decryption": "4545_transcription.txt",
     "translation": "4545_en.md",
     "state": "read in part",
     "language": "nl",
     "summary": "Haga has encouraged (62) by letter to hold to the common cause, as has (52); he asks the States how far he may promise, in the allies' name, that the agreed subsidies will follow if Bethlen makes good his past failure by a useful diversion. Ends of lines 1-10 lost (torn corner).",
     "read_share": 0.879,
-    "note": "157 words: 138 certain, 4 probable, 0 restored, 15 unresolved. Ends of lines 1-10 lost to a torn corner; lines 11-24 read at 96.7 %."
+    "note": "157 words: 138 certain, 4 probable, 0 restored, 15 unresolved. Ends of lines 1-10 lost to a torn corner; lines 11-24 read at 96.7 %.",
+    "reading": "4545_reading.txt"
    },
    {
     "doc": "4546",
     "label": "4546, Haga, Duplicata 22 Jul 1628",
     "transcription": "4546_transcription.txt",
-    "decryption": "4546_reading.txt",
+    "decryption": "4546_transcription.txt",
     "translation": "4546_en.md",
     "state": "read",
     "language": "nl",
@@ -569,7 +589,8 @@
      "date": "2026-12-09",
      "independent": false,
      "note": "Sign-by-sign transcription in key letters, segmented and normalised in the reading; every sentence builds. 212 words: 206 certain, 5 probable, 1 restored, 0 unresolved."
-    }
+    },
+    "reading": "4546_reading.txt"
    }
   ],
   "key_file": [
@@ -587,7 +608,12 @@
    {
     "item": "4543 second cipher unit (0471 r - 0472)",
     "blocker": "not-attempted",
-    "detail": "first 7 lines only"
+    "detail": "first 7 lines only; the scans are on the Nationaal Archief IIIF server, so this is workable, not blocked from outside."
+   },
+   {
+    "item": "Block of 27 Nov 1627 below 4544",
+    "blocker": "not-attempted",
+    "detail": "runs on to the next scan of inv. 6899, not yet looked at; Daniel's notes say a contemporary decipherment exists."
    }
   ]
  }

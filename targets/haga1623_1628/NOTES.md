@@ -1,6 +1,7 @@
 # Cornelis Haga (Constantinople) to the States General, 1623–1628: catalogue 4521–4524, 4543–4546, key R2118
 
-Status: all eight catalogued units transcribed sign by sign and read with the 1620 key (DECODE R2118) exactly as given in
+Status: in progress (maintainer review, 9 Dec 2026: the second 1623 unit is sampled only and the 27 Nov 1627 block
+runs on to an unseen scan; both are workable). Contributor's summary: all eight catalogued units transcribed sign by sign and read with the 1620 key (DECODE R2118) exactly as given in
 `../haga1620/KEY_ALPHABET.md` and `KEY_NOMENCLATOR.md`. Seven units meet the read bar; 4545 is read in part (a torn corner
 removes the ends of lines 1–10; lines 11–24 read at 96.7 %). No sign outside the 1620 alphabet occurs from 1623 to 1628,
 so there is no key extension. A nomenclator hypothesis on code (43) is given below.
@@ -100,3 +101,43 @@ a safe conduct through Buda, fits either numbering. Offered as a hypothesis for 
 - About 30 words remain {probable} across the set; no ‹unresolved› word outside 4545 and the 4544 lower block, except two single letters in 4543.
 - Printed parallels: Heeringa and Van Oordt checked by Daniel (none for these blocks); Loketkas 12578.14 has no
   public scans.
+
+## Maintainer review (9 Dec 2026, round 27)
+
+- Existing target: `targets/haga1620` (R2113, R2115, key R2118, written up as haga1620.html). These letters use the
+  same key; they are kept as a sibling target because they are other catalogue leads in other volumes
+  (inv. 6897-6899) five to eight years later, as with other series read with one key (sega1590/sega1591,
+  the paets1673-1675 letters). The two folders point at each other; the key web will link k-r2118 to both.
+- Read shares recounted from the reading files by the marks: all agree with the profile within 0.01.
+- The Nationaal Archief image server (service.archief.nl) refused this session's connections, so the
+  transcriptions were not compared with the scans in review.
+- The decryption fields of `profile.json` now point at the transcription files, which are the sign-by-sign output
+  of the key; the reading files carry the marked emendations.
+- The (43) hypothesis is not adopted in `../haga1620/KEY_NOMENCLATOR.md`; it needs the uncropped key photograph.
+- Catalogue: the leads stay `partly_read` in `research/leads.json` until the target is finished.
+
+## Transcription doubts
+
+- `2` plain vs looped (s / l, throughout) - read: by sense; checked: decode; the one frequent look-alike pair, as in
+  1620; not yet checked on enlarged images in review (image server unreachable here).
+- copyists' slips ("ende se porta", "groetilic", "eeffecten", "secundes", "allegder", "gesoecondeert", "princips",
+  "seicentesimo") - read: kept in the transcriptions, normalised as {probable} in the readings; checked: image,
+  decode, transcription (second witness for 4543 and 4523); the contributor's list under Key observations.
+
+## Remaining gaps
+
+- 4545, ends of lines 1-10 - blocker: illegible; the upper-right corner is torn away, no duplicate found.
+- 4543 second cipher unit (6897_0471 r - 0472) - blocker: not-attempted; first 7 lines only, the rest is on the scans.
+- 27 Nov 1627 block below 4544 - blocker: not-attempted; runs on to the next scan of inv. 6899.
+- About 30 words marked {probable} across the set - blocker: open-codes; copyists' slips and look-alike signs.
+
+## Escalation
+
+- [x] siblings: 4543 and 4523 collated with their second witnesses; haga1620 (R2113, R2115) in the same key.
+- [x] clear-pages: none found with these units; Daniel notes a contemporary decipherment of the 27 Nov 1627 block,
+  to be located.
+- [x] known-keys: R2118 fits every unit with no change.
+- [x] print: Heeringa and Van Oordt checked by Daniel (none for these blocks); Loketkas 12578.14 has no public scans.
+- [n/a] key-rebuild: no sign outside the 1620 key occurs; the (43) numbering is a hypothesis for the key file.
+- [ ] retry: the second 1623 unit and the end of the 27 Nov 1627 block remain to be transcribed.
+
