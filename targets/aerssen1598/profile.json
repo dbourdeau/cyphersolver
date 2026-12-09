@@ -171,6 +171,11 @@
    "kind": "literature search",
    "what": "Haak RGP 80, Vreede 1846, repository targets and pull requests.",
    "result": "worked"
+  },
+  {
+   "kind": "control",
+   "what": "Maintainer review (round 27): RFC 3161 tokens and frozen hashes re-checked (two instruction files edited after freezing); reading recounted (30 Oct about 120/172 sure, 24 Sept 20/23); 1598 key compared with the 1601 key (107 shared labels, 65 same value, about ten conflicts); unedited decryptions generated from the frozen key.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -213,7 +218,8 @@
      "reader_kind": "model",
      "independent": false,
      "note": "Coherent but short (about 38 tokens); three probable words."
-    }
+    },
+    "decryption": "decryption_24sep1598.txt"
    },
    {
     "doc": "30oct1598",
@@ -235,7 +241,8 @@
      "reader_kind": "model",
      "independent": false,
      "note": "Sentences coherent, key validated (S = 0.873), but only 70% of cipher words certain under a strict rule; passage ii and codes 107', 62, 56, 57 open."
-    }
+    },
+    "decryption": "decryption_30oct1598.txt"
    }
   ],
   "key_file": "key1598/KEY-1598.tsv",
@@ -249,8 +256,8 @@
    },
    {
     "who": "bourdeau",
-    "role": "identification",
-    "note": "leads 4557 and 4558: documents found, dated and vetted, first spot readings with the 1601 key",
+    "role": "new cipher",
+    "note": "leads 4557 and 4558 (7 Dec 2026): documents found, dated and vetted, first spot readings with the 1601 key",
     "date": "2026-12-07"
    },
    {
@@ -267,21 +274,26 @@
   ],
   "gaps": [
    {
-    "item": "code 107'",
-    "blocker": "no-key-material",
-    "detail": "Not attested in training; contextually Cambrai."
+    "item": "30 Oct homophones k^ (pe/ri), 60 (u/us), 8 (la/f)",
+    "blocker": "open-codes",
+    "detail": "Values chosen by context are marked probable; the decipherment list for this letter (references a...ss) is not in the file, but more training pairs can separate them."
    },
    {
-    "item": "30 Oct passage ii (start) and codes 62, 56, 57; passage mm",
-    "blocker": "no-key-material",
-    "detail": "No 1598 or 1601 value fits."
+    "item": "30 Oct code 107', start of passage ii, codes 62, 56, 57, passage mm",
+    "blocker": "open-codes",
+    "detail": "Not attested in the 1598 training pairs; 107' is Cambrai by context."
    },
    {
-    "item": "homophones k^ (pe/ri), 60 (u/us), 8 (la/f)",
-    "blocker": "no-key-material",
-    "detail": "Values chosen by context are marked probable; a decipherment list for the 30 Oct letter (reference letters a…ss) is not in the file."
+    "item": "words resting on the 50 labels that fall back to the 1601 key",
+    "blocker": "not-attempted",
+    "detail": "The reserved June letters (now usable as training) and the letters printed by Haak (3 and 11 Sept., 2 Oct. 1598) can attest them."
+   },
+   {
+    "item": "24 Sept: three holes in 23 cipher words",
+    "blocker": "open-codes",
+    "detail": "Over the short-text floor of two holes."
    }
   ],
-  "notes": "Read in part: 70% of cipher words certain, 96% certain or probable, with a 1598 key validated on reserved letters (S = 0.873, controls max 0.090). The earlier test of the unchanged 1601 key failed (0.607) and is kept in measure/. Images are not reproduced (Nationaal Archief, linked)."
+  "notes": "Read in part: 70% of cipher words certain, 96% certain or probable, with a 1598 key validated on reserved letters (S = 0.873, controls max 0.090). The earlier test of the unchanged 1601 key failed (0.607) and is kept in measure/. Images are not reproduced (Nationaal Archief, linked). Maintainer review 9 Dec 2026 (round 27): status in progress (gaps still workable: June letters and Haak's printed letters as further key material); unedited decryption files added; the instruction files of the test were edited after freezing (paths removed), undeclared; the key is the same nomenclator as aerssen1601 with about ten conflicting values, so a merge or a linked split is to be decided before a write-up."
  }
 }
