@@ -9,3 +9,5 @@ All readers were AI sessions (Claude) given only the page images, with no key, n
 5. Two independent AI reviewers (Codex; Gemini 4 Neon through Antigravity) read the files against the images, read-only. Applied from them: one slip of the contributor's withdrawn (the cipher's *bey dem* is right as written), and the last group of L02 recognised as 31 with a further digit in the binding fold, not a writer's error.
 
 `python3 work/verify.py` (run from this folder) checks the hash, every edit against the frozen text, that the letters of `work/words.txt` are exactly the key output, and the word counts (`work/counts.json`). `work/` is the contributor's own count, which takes all ten slips as read (115 of 121); the figures in `profile.json` follow this project's slip rule (113 of 121).
+
+Independent transcription: Mike German's one-pass transcription agrees on 330 of 340 groups (NOTES.md, Transcription doubts).
