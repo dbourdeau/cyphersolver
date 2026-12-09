@@ -107,6 +107,10 @@ Files: `contributor_kvant/r31_2026-12-09/` (`casimir_5mar1632_parallel_proof.md`
   supported from outside. Two corrections to his summary: his frozen set for 52 is {l, w}, not {a, l} (the *a* of
   evangelische, 00163L line 10, is one of his four misses), and 29 is {p, c} in the frozen table but *b* in haubt and
   *i* in feind (two more misses).
+- **Not a held-out measure.** His 84 of 88 counts a hit when the gloss letter is anywhere in the code's polyphone set,
+  so it picks among the sets after the fact; it shows the sets contain the right letter, not that the table predicts the
+  letter, and it is not a held-out score. Brice Dudout's K4 key (PR #1638, integrated separately) was built from this
+  same 5 March pair, so the pair cannot serve as an independent test of K4 either.
 - **Limits.** The 32 words were chosen by him; whether misses were left out of the alignment cannot be told from the
   file. The test is a set test: it shows the right letter is among the code's values, not which one a reader picks in a
   bare letter. Nothing was frozen in the repository before it was measured (README, held-out tests): it stands as his
