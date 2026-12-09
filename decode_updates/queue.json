@@ -4289,39 +4289,25 @@
    }
   },
   "charles1536": {
-   "writeup": null,
+   "writeup": "https://cyphersolver.com/charles1536.html",
    "key": {
-    "decode": "not on DECODE: AGS Estado leg. 1.1.1 doc. 169 (Luo 2021 p. 603) for R9957; Charles V-Prince Philip cipher (Tomokiyo) for R9952",
-    "lang": "ES"
+    "file": "targets/charles1536/texts/R9957_key169.md",
+    "lang": "ES",
+    "how": "The period key AGS Estado leg. 1.1.1 doc. 169 (Isabella-Charles V cipher, 1535-38), as reproduced by Wanruo Luo 2021 pp. 603-606; summarised here, not on DECODE"
    },
-   "cite": "Wanruo Luo, El lenguaje cifrado de Isabel de Portugal (1530-1539), PhD thesis, Universitat de Valencia 2021, p. 287 (R9957)",
+   "cite": "Wanruo Luo, El lenguaje cifrado de Isabel de Portugal (1530-1539), PhD thesis, Universitat de València 2021, pp. 287-290 (R9957) and pp. 603-606 (key)",
    "fields": {},
    "records": {
     "R9957": {
      "decode_status": "Non-decrypted",
      "proposed": "Decrypted",
-     "note": "Printed by Luo 2021 p. 287 (key AGS Estado leg. 1.1.1 doc. 169); pp. 16-17 also deciphered on the leaves (pp. 17-18). Origin: Borgo San Donnino (Italy), not Burgos; date 17 May 1536 (text: 'a xvii de Mayo'), not 8 May.",
-     "reading": [
-      {
-       "file": "targets/charles1536/NOTES.md"
-      }
-     ],
+     "note": "Read sign by sign from the figures with the key AGS Estado leg. 1.1.1 doc. 169 (Luo 2021 pp. 603-606); the last passage from the contemporary decipherment on f. 274r; printed before by Luo 2021 pp. 287-290 (her edition used as a check; 14 places where the figures differ are followed). Origin: Borgo San Donnino (Fidenza, Italy), not Burgos; date 17 May 1536 (text: 'a xvii de Mayo'), not 8 May. DECODE's images are out of archive order (P4 = stamp 0005, P5 = 0007, P6 = 0006, P7 = 0008, P8 = 0011, P11 = 0004). Read share 0.963 of the cipher words; open: run B16 (about 14 signs), two figures with no value, a tear and a faded fold.",
+     "reading": "decode_updates/decryptions/R9957.txt",
      "fields": {
       "origin_region": "Italy",
       "origin_city": "Borgo San Donnino (Fidenza)",
       "start_day": "17"
      },
-     "sent": false
-    },
-    "R9952": {
-     "decode_status": "Partially decrypted",
-     "proposed": "Decrypted",
-     "note": "Deciphered at the time: margins of ff. 10-12 and full decipherment ff. 13-14. The note 'Correspondence between the emperor and the empress 1531-1532' does not apply: this is Charles V to Prince Philip, Cremona, 19 June 1543.",
-     "reading": [
-      {
-       "file": "targets/charles1536/NOTES.md"
-      }
-     ],
      "sent": false
     }
    }
@@ -17112,6 +17098,32 @@
   },
   "grantham1778": {
    "skip": "No DECODE record: TNA SP 94/205 ff. 268r-268v (Grantham to Weymouth, No. 35, 18 June 1778) and the Houghton duplicate (catalogue 1285) are not on DECODE (the profile lists no DECODE id; the catalogue entry cites Houghton and TNA only; checked 9 Dec 2026). Nothing to correct."
+  },
+  "charles1543": {
+   "writeup": "https://cyphersolver.com/charles1543.html",
+   "key": {
+    "none": "The Charles V-Prince Philip cipher (Tomokiyo, cryptiana); no copy of the key in the repository and none on DECODE that was found; the text is the decipherment of the time on the record's own images"
+   },
+   "cite": "S. Tomokiyo, Cryptiana, 'Spanish ciphers during the reign of Charles V': 'Deciphered in the margin. The cipher matches Charles V-Prince Philip Cipher (1545)'",
+   "fields": {},
+   "records": {
+    "R9952": {
+     "decode_status": "Partially decrypted",
+     "proposed": "Decrypted",
+     "note": "Deciphered at the time: in the margins of ff. 10-12 and in full on ff. 13-14 bis ('del Emperador a Su Al.', images P12-P18, P20); that decipherment transcribed and checked against the clear words and code words of the figures (targets/charles1543/texts/R9952_decifrado_ff13-14.txt, reading R9952_reading.md). Charles V to Prince Philip, Cremona, 19 June 1543 (docket f. 10); the note 'Correspondence between the emperor and the empress ... 1531 and 1532' does not apply. Not related to R9957 (different letter, different cipher).",
+     "reading": null,
+     "reading_not_needed": true,
+     "fields": {
+      "origin_region": "Italy",
+      "origin_city": "Cremona",
+      "receiver": "Prince Philip (later Philip II)",
+      "start_year": "1543",
+      "start_month": "6",
+      "start_day": "19"
+     },
+     "sent": false
+    }
+   }
   }
  },
  "rauchhaupt1580": {

@@ -6643,6 +6643,14 @@
    "by": "Andrew Beling, with AI agents",
    "year": 1778,
    "note": "Built from the office's own decipherments of fifteen despatches of 1778 in TNA SP 94/205 (2,314 numbers, 1,209 distinct): 263 firm entries, 761 weak, 185 with no word; about one firm entry in three may be wrong. Not identified with a named code (printed codes K and L of 1759, SP 106/38-39, not seen)."
+  },
+  {
+   "id": "k-isabella1535-169",
+   "label": "Isabella of Portugal - Charles V cipher of 1535-38, AGS Estado leg. 1.1.1 doc. 169 (as reproduced by Luo 2021)",
+   "kind": "archive key",
+   "by": "the chanceries of Charles V and the Empress Isabella",
+   "year": 1535,
+   "note": "Homophonic letters, syllables as a consonant sign with a vowel mark or the numbers 32-91, code numbers 92-211 and graphic code signs, nulls (dotted signs, numbers from 212). Reproduced as images by Wanruo Luo, El lenguaje cifrado de Isabel de Portugal (thesis, Valencia 2021), pp. 603-606; summarised in targets/charles1536/texts/R9957_key169.md."
   }
  ],
  "links": [
@@ -10935,6 +10943,12 @@
    "target": "montcalm1758i",
    "how": "partial",
    "note": "the frozen table decoded on the four letters Casgrain printed in code I: with clear cells only 67.2-74.2% of the words whole; the text is Casgrain's print of the period decipherment"
+  },
+  {
+   "key": "k-isabella1535-169",
+   "target": "charles1536",
+   "how": "read unchanged",
+   "note": "the 52 cipher runs of R9957 read sign by sign with the key; open: run B16, two figures with no value ([43], [6]), the sign 7° and 52/53 in dinero"
   }
  ],
  "sources": [
@@ -12911,7 +12925,8 @@
   "karakhan1921": "Not solved: no key recovered or identified.",
   "sirtori1604": "No key involved: no key is published or held; Valle's 'papel' with the same cipher (shown to Philip II) is not found; only ciphertext-only substitution runs were made (no key rebuilt).",
   "wilkinson1789": "No key read the text: neither dictionary is identified, and the decoder only interpolates between the known values published by Chu, Valenti and Knight (2020); no key was rebuilt here.",
-  "likala1789": "No key: read from the chancery decipherment of the time on fol. 318; no key of this nomenclator is in the file and none was rebuilt."
+  "likala1789": "No key: read from the chancery decipherment of the time on fol. 318; no key of this nomenclator is in the file and none was rebuilt.",
+  "charles1543": "No key: read from the decipherment of the time on ff. 13-14 bis; the cipher (the Charles V-Prince Philip cipher, after Tomokiyo) is not in the repository and no values were rebuilt."
  },
  "tried": [
   {

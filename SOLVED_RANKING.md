@@ -674,6 +674,10 @@ Ranked by how firmly the negative is established and how prominent the item was.
 
 ## Third tier: found already solved by others
 
+**Charles V (Borgo San Donnino) → the Empress Isabella (17 May 1536; AGS Estado leg. 496, DECODE R9957, catalogue 199)**: deciphered and printed by Wanruo Luo (2021) from the period key doc. 169. Re-read here sign by sign from the figures with that key, her edition used as a check (14 places where the figures differ); place and date corrected. Ranked as a check of a printed decipherment, not as a solve. [Write-up](https://cyphersolver.com/charles1536.html).
+
+**Charles V (Cremona) → Prince Philip (19 Jun 1543; AGS Estado leg. 59, DECODE R9952, catalogue 199)**: read at the time, the decipherment written out on ff. 13-14 bis; transcribed and checked against the figures here. Ranked as source identification, not as a solve. [Write-up](https://cyphersolver.com/charles1543.html).
+
 **Massiac and Belle-Isle (Versailles) → Montcalm (1758-59; ANOM COL C11E 10 f. 288, Casgrain 1890, not in the catalogue)**: read at the time and printed with its clear text by Casgrain. Added here: the ministry's deciphering table identified on an unattributed archive sheet, transcribed in two blind passes and matched to the four letters under a frozen plan. Ranked as source identification and key match, not as a solve. Contributed by Andrew Beling, with AI agents (PR #583). [Write-up](https://cyphersolver.com/montcalm1758i.html).
 
 **Lord Grantham (Aranjuez) → Lord Weymouth (No. 35, 18 Jun 1778; TNA SP 94/205 f. 268, catalogue 1285)**: read at the time, the clerk's English written between the lines of numbers on the received original; the Harvard duplicate of catalogue 1285 has the numbers only. Added here: the original located and transcribed, the 62 numbers accounted for, and a preliminary partial table of the office's code from fifteen deciphered despatches with a test fixed beforehand. Ranked as source identification, not as a solve. Contributed by Andrew Beling, with AI agents (PR #674). [Write-up](https://cyphersolver.com/grantham1778.html).
