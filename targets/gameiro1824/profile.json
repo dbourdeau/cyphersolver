@@ -135,6 +135,72 @@
     ],
     "source": "No decipherment found: not in the 1922-25 edition (its index lists Itabayana to Resende from 1 Dec 1827 only) and none on the two pages."
    }
+  },
+  {
+   "id": "AHI-271-4-3-18",
+   "read": "read",
+   "shelfmark": "Arquivo Histórico do Itamaraty, Rio de Janeiro, Legação em Londres, 271-4-3 (18) [AtoM Lon-Desp_271-4-3_1825-05-20], dispatch no. 16; cipher P1 lines 2-20 and P2 line 1",
+   "date": "20 May 1825",
+   "year": 1825,
+   "country": "Brazil",
+   "route": "Manuel Rodrigues Gameiro Pessoa, London -> Marquês de Resende, Vienna",
+   "places": {
+    "from": "London",
+    "to": "Vienna"
+   },
+   "language": "Portuguese",
+   "cleartext_in_document": "separate passages",
+   "length": {
+    "tokens": 422,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription/oficio16_1825/CONS_18.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "AHI digitized PDF on atom.itamaraty.gov.br (taken privately; no image published)",
+    "image_quality": "good",
+    "notes": "Two blind AI readers (Claude Opus); 7 disagreements settled on the full-resolution image."
+   },
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the three pages; not looked for in the 1922-25 edition."
+   }
+  },
+  {
+   "id": "AHI-233-1-3-23",
+   "read": "read",
+   "shelfmark": "Arquivo Histórico do Itamaraty, Rio de Janeiro, Legação em Viena, Ofícios Reservados 233-1-3 (23) [AtoM ComLegEx-Vie-Ofic_233-1-3_1829-10-08], Secreto no. 1, paragraph II cipher on PDF p. 5",
+   "date": "8 Oct 1829",
+   "year": 1829,
+   "country": "Brazil",
+   "route": "Marquês de Maceió, Vienna -> Marquês de Aracati, Rio de Janeiro",
+   "places": {
+    "from": "Vienna",
+    "to": "Rio de Janeiro"
+   },
+   "language": "Portuguese",
+   "cleartext_in_document": "separate passages",
+   "length": {
+    "tokens": 333,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription/vienna_1829/CONS_23.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "AHI digitized PDF on atom.itamaraty.gov.br (taken privately; no image published)",
+    "image_quality": "good",
+    "notes": "Two blind AI readers; one point settled (8.1, not 81)."
+   },
+   "plaintext": {
+    "location": [
+     "PDF pp. 9-10 of the same file, headed Decifrado"
+    ],
+    "source": "Period decipherment of the same paragraph (hand unknown, bleed-through and strike-outs); read after the decode."
+   }
   }
  ],
  "system": {
@@ -264,6 +330,21 @@
    "technique": [
     "statistical test"
    ]
+  },
+  {
+   "kind": "transcription",
+   "date": "2026-12-09",
+   "what": "Blind double transcription of AHI 271-4-3 (18) and 233-1-3 (23) (Claude Opus, no key); disagreements settled on the images.",
+   "result": "worked"
+  },
+  {
+   "kind": "statistics",
+   "date": "2026-12-09",
+   "what": "Registered measure of key_v1 on AHI 271-4-3 (18): word share 0.743 (names mapped) / 0.635 (raw) against a 0.85 bar; best of 200 shuffled keys 0.20. Missed the bar; the text reads as Portuguese. Post hoc check of 233-1-3 (23): 0.717 against 0.29.",
+   "result": "partial",
+   "technique": [
+    "statistical test"
+   ]
   }
  ],
  "outcome": {
@@ -313,12 +394,25 @@
     "method": "key recovered based on adjacent plaintext",
     "extent": "complete",
     "basis": "22 of 30 groups from the frozen 4298 key; 8 from values fixed after the freeze from 4298, 4316 and 4296 (two of them, 3 = c and lb = f, seen only once elsewhere)."
+   },
+   {
+    "label": "AHI 271-4-3 (18), 20 May 1825",
+    "method": "key recovered based on adjacent plaintext",
+    "extent": "partial",
+    "basis": "gameiro1824 key unchanged plus 62 = h and VV = h; the first ten groups and one sign unread. Registered measure missed (0.743 < 0.85)."
+   },
+   {
+    "label": "AHI 233-1-3 (23), 8 Oct 1829, paragraph II",
+    "method": "read from existing decipherment",
+    "extent": "complete",
+    "basis": "Period decipherment on PDF pp. 9-10; the 1824 key decodes the cipher and gives 36 = v, 34 = f, 42 = z."
    }
   ],
   "contribution": [
    "transcription",
    "key recovered",
-   "catalogue correction"
+   "catalogue correction",
+   "key extended or corrected"
   ],
   "first_break": false,
   "fraction_read_method": "measured",
@@ -371,6 +465,18 @@
     "note": "Not shown to be of the time: the pencil decipherment written letter by letter above the cipher of 4298 (hand and date unknown; it agrees with the 1922-25 print and may be the editors' working copy, which is not proven). The key's training data.",
     "published": false,
     "covers": "4298"
+   },
+   {
+    "who": "ajbeling",
+    "role": "key or decipherment used",
+    "date": "2026-12-09",
+    "note": "The gameiro1824 key (PR #1583) was applied unchanged to two more AHI pieces."
+   },
+   {
+    "who": "Brice Dudout",
+    "role": "new cipher",
+    "date": "2026-12-09",
+    "note": "Images of AHI 271-4-3 (18) and 233-1-3 (23) taken at the AHI; not published."
    }
   ],
   "texts": [
