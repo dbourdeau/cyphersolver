@@ -87,22 +87,55 @@ Declared deviations: the lexicon includes the clear text around the cipher in th
 casimir1629 decode of 5436 were seen by the coordinating agent only, not by the transcribers, and K1-K4 were built without them.
 Scripts keep the local paths of our working machine.
 
+## Round 32 (9 Dec 2026): the 5 March 1632 parallel (PR #1636)
+
+Files: `contributor_kvant/r31_2026-12-09/` (`casimir_5mar1632_parallel_proof.md`, `casimir_5mar1632_frozen_test.tsv`).
+
+- **The two copies.** Images R0002222_00163 and 00167 opened here (IIIF, 2600 px). 00163 left is the bare original in this
+  system; 00167 left is the "Doublet" in a separate two-digit cipher with a German gloss of the time. The same sentence
+  stands in both: 00163L "Wie das 61.30.36, 36.82.52.64.28.73.52.35.55.42.27.36 ... zuforderst für 61.36.30.32,
+  27.27.38.29.32 1590, 754, und dem 1206.1244 28.73.28.36.64 50.52.52.36, 38.36.29.64.61. 1537" against the gloss on
+  00167L "die evangelische ... dero haubt zu halten ... Königs Schweden gegen alle feind". So the glossed doublet is a
+  plaintext of the bare copy, from outside the five letters, as he says.
+- **His frozen table on it** (recomputed here from `gustav2adolf_all3_keys.json`, the Zenodo v1 file deposited before
+  this test was proposed): of the 88 letter tokens in his 32 aligned words, 84 have the gloss letter inside the code's
+  frozen set (u/v folded). A random letter would fall in the sets about 10 times in 88 (German letter frequencies over
+  the same sets). The table's sets are far from random on a text they were not built from.
+- **What it shows about polyphony.** In the same sentence one code stands for unrelated letters: 30 is *i* in die,
+  liga, viel, evangelische and *r* in dero, under; 32 *o* in dero, *t* in haubt; 50 *a* in alles, liga and *d* in des,
+  das; 27 *h* and *a* in haubt. These rest on the doublet's gloss, not on a fitted table, so the polyphony is now
+  supported from outside. Two corrections to his summary: his frozen set for 52 is {l, w}, not {a, l} (the *a* of
+  evangelische, 00163L line 10, is one of his four misses), and 29 is {p, c} in the frozen table but *b* in haubt and
+  *i* in feind (two more misses).
+- **Limits.** The 32 words were chosen by him; whether misses were left out of the alignment cannot be told from the
+  file. The test is a set test: it shows the right letter is among the code's values, not which one a reader picks in a
+  bare letter. Nothing was frozen in the repository before it was measured (README, held-out tests): it stands as his
+  result, with the Zenodo date as the proof that the table came first.
+- **Readings.** The five letters are still not counted: no marked reading file was sent, and the decryptions of 5436 and
+  5348 still need sense-correction to give his words. State unchanged: decoded, not read.
+- **Next step.** The doublet gives far more than 32 words: aligning the whole of 00163-00164 with the glossed doublet
+  00166R-00168R gives every code's letters from a text of the time (key recovered from adjacent plaintext), and a marked
+  reading of the five letters with that table could then be counted.
+
 ## Remaining gaps
 
-- the five catalogued dispatches: decoded with K4 (letter sets), not read; held-out test 0.738 against the 0.85 bar -
-  blocker: not-attempted; a key with French values, then a fresh held-out passage (these five are spent for K4)
+- the five catalogued dispatches: decoded with K4 (letter sets), not read; held-out test 0.738 against the 0.85 bar
+  (Dudout); Kvant's frozen v1 table puts 84 of 88 gloss letters in its sets on 32 aligned words of the 5 March doublet
+  (round 32); no marked reading of the five letters - blocker: workable; a key with French values, then a fresh
+  held-out passage (these five are spent for K4)
 - values for the French letters (c, f, p, q, v, x hardly attested in the German construction letter) and numbers 13, 33,
-  34, 48, 56, 63, 94, 95 - blocker: not-attempted; look for a French glossed copy in R0002222, or check Kvant's 5 March
+  34, 48, 56, 63, 94, 95 - blocker: workable; look for a French glossed copy in R0002222, or check Kvant's 5 March
   readings on the gloss
 - the nomenclator groups he lists as open (270, 293, 295, 393, 401, 428, 483, 581, 645, 681, 1021, 1211, 1299, 1326, 1327,
-  1339, 1605 ...) - blocker: not-attempted; about 20 code groups were valued by the 5 March alignment (Dudout), not
+  1339, 1605 ...) - blocker: workable; about 20 code groups were valued by the 5 March alignment (Dudout), not
   checked one by one
 
 ## Escalation
 
 - [x] siblings: the glossed Doublet of 5 March 1632 (frames 166-168) aligned with the bare original (163-164): polyphony
   confirmed, key K4 (Dudout, 9 Dec 2026). Kvant tested his frozen v1 table on the same pair (PR #1636, filed separately).
-  The rest of R0002222 (more Casimir dispatches) not paged.
+  The rest of R0002222 (more Casimir dispatches) not paged. Kvant's frozen table tested on the same doublet (round 32,
+  his alignment, recomputed here).
 - [n/a] clear-pages: the letters are clear apart from the runs.
 - [x] known-keys: the 1629 Casimir-Camerarius key does not fit (catalogue vetting).
 - [ ] print: not searched (Rikskansleren Axel Oxenstiernas skrifter och brevväxling, Gustav II Adolf's received letters).

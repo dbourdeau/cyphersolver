@@ -251,7 +251,7 @@ PR #759, from the sections below; nothing in it is new evidence.
 - Chiffer n:o 1, 90R-93L (undated) - blocker: open-codes; the letter reads, and the open values are still workable (a period
   clear would settle most of them). Read in part with key_c02, no period clear found (`sysA_1616/letter90/check_c02/`; 641
   sure and 93 probable of about 858 words, sure 0.747). Open: words on values read by sense here and never met in a clear, on
-  the 30 conjectured values and on 252, 355, 360, 405; the 30 Jan clear on 94-95 is not its decipherment.
+  the 30 conjectured values and on 252, 355, 360, 405; the 30 Jan clear on 94-95 is not its decipherment. Round 32: his marked reading gives 621 read of 742 words (83.7%); his transcription D and the merged copy differ at 186 places (`kvant_90R-93L/compare_D_merged.tsv`), to be read a third time on the image.
 - Chiffer n:o 1, 20/31 Aug 1764 (cipher 112L, 114R, 115, 112R top) - blocker: not-attempted; workable from the files in the
   folder. The contemporary decipherment 116-117 is transcribed twice and key_c02 was tested on it (FAIL at the 0.85 bar,
   `sysA_1616/aug1764/`). English translation of the clear made from its transcription at the PR #1022 integration (27 Nov
@@ -785,3 +785,26 @@ zip and PDF not copied).
 
 State: unchanged (read in part, open-codes); his files asked for (transcription D, the 490+30 key table, the decryption and
 the marked reading, in a Zenodo deposit or a PR).
+
+## 90R-93L: his files of 9 Dec 2026 (PR #1636, round 32)
+
+Files: `kvant_90R-93L/r31_2026-12-09/` (transcription D, the 490+30 key with provenance, the unedited decryption, the
+marked reading, README, SHA256SUMS).
+
+- **Replay.** The marked reading's groups are exactly the 1,665 groups of his transcription D.
+- **His count:** 742 words, 621 sure (every value witnessed in a gloss), 48 resting on values given only by
+  alphabetical order or the date series, 19 probable, 37 supplied, 17 holes. By the read bar all but the 621 are holes:
+  **621 read of 742 cipher words, 83.7%**. This folder's count with key_c02 was 641 sure of about 858 words (0.747).
+  Either way the letter is under the bar; it stays read in part.
+- **Key provenance.** 447 values witnessed in glosses, 43 witnessed nulls, 28 by alphabetical bracketing, 2 by the date
+  series (727 = 8, 732 = 20). As round 29 found, 727 = huit follows from this folder's clears; 732 = vingt does not.
+- **The two transcriptions differ in many places.** `kvant_90R-93L/compare_D_merged.py` (output `compare_D_merged.tsv`)
+  aligns D with this folder's merged transcription: 1,456 groups agree, 186 places differ (207 groups replaced, 3 added or
+  dropped). Looked at here on the image (IIIF full size, A0073297_00090 right): 90R01 g8 is 583 as in the merged copy,
+  not his 587; 90R01 g3 ends in an open oval, which in this hand can be a 0 or the scribe's open 3 (the merged copy's
+  header: "this scribe writes 3 open (like 0)"), so 170, 171 and 173 are not settled by the shape alone; 90R02 g22 ends in
+  a digit crossed by the scribe's stroke, 709 or 703 not decided. *du 28 février* inside a letter of 28 March fits 709,
+  but the reading should not decide the digit. A third reading of the 186 places, digit by digit on the image, is the
+  next step before either count can be firm.
+
+State: unchanged (read in part, open-codes).

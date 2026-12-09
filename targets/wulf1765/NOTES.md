@@ -112,6 +112,21 @@ the cipher has it, holes `[?]`), `reading/decryption.txt` (the extended key on t
 Status line: **in progress**. Wulf's letter itself is above the read bar (0.972); the target is not, for the passages
 above and Wenström's pages.
 
+## Round 32 (9 Dec 2026): his word-level file (PR #1636)
+
+File: `contributor_kvant/r31_2026-12-09/reading_wulf_1764_words.tsv` (818 words; idx, lines, word, clear-copy word,
+groups, the key's output, source, status).
+
+- **Replay.** Its groups, in order, are the 2,790 groups of `reading/transcription.txt` (exact).
+- **His count:** 800 sure of 818, 12 probable, 6 holes. It is close to ours of round 31 (`wulf_words.py`: 824 read of 848
+  cipher words, 0.972), and the difference is in the salutation and the closing: he counts *Högwälborne* (the key gives
+  HÖYWÄL·RNE), *Herr* (HE·), *wördnad* (WÖ·NAD) and *underdånödmiukaste* (DERDÅNÖDMIUCSTE) as sure because the title is
+  formulaic; by the read bar a letter the key does not give is a hole, so our count stands: **824 read of 848 cipher
+  words**. His file and ours divide the words slightly differently (818 against 848: he joins some title phrases, *samt
+  Riddare*, into one row). Wulf's letter is above the bar either way.
+- The target stays **in progress** for the reasons of round 31 (the other passages in the same code, Wenström's glossed
+  pages and the clear copy not yet compared with the images in full); his file does not change them.
+
 ## Remaining gaps
 
 - Cipher passages in other letters of both volumes, same code (R0003632 00018, 00022, 00024; R0003633 00013, 00023, 00024, 00027), a few rows each, mostly glossed: not transcribed - blocker: not-attempted

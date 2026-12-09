@@ -113,6 +113,28 @@ is possible), 30 (P1_02 in *[?foedera]*, P1_25), 934 (P2_04; between 931 propon-
 - 18[bar] (P1_07, P1_15), 5[bar] (P3_01, P3_10), 28[bar] (P3_02), 14 (P3_19), 20 (P3_16), 879 (P3_17), 6 (P3_24) - read: as he has them; checked: image; the image shows what he transcribed, so these are the encipherer's, and the words stay holes.
 - The rest of the 1,239 groups were not compared one by one with the image here; his two-reader comparison (97.9% agreement, 25 differences adjudicated) is his record.
 
+## Round 32 (9 Dec 2026): the duplicates of 4236 and 4237, and his sibling search (PR #1636)
+
+Files: `contributor/r31_2026-12-09/` (`dup_4236_48926766_48926770L.tsv`, `dup_4237_48926770R_48926772.tsv`,
+`jessen_1704_r31_sibling_search.md`, README, SHA256SUMS).
+
+- **The duplicates.** Passage by passage, cipher and gloss of the time: 4236 (13 Aug 1704), 89 passages, 800 number
+  groups; 4237 (16 Aug 1704), 37 passages, 560 number groups. `dup_check.py` (output `.out`) applies this folder's key to
+  them: mean letter ratio to the gloss 0.88 and 0.83, five passages under 0.6. The key was rebuilt from these same
+  glosses, so this shows his files are consistent, not that the key is right. Neither file was compared with the
+  images here: api.rigsarkivet.dk failed through this session's proxy on 9 Dec 2026 (a session problem, not an outside
+  blocker). Before 4236 and 4237 can leave the catalogue as read from their decipherments of the time, a sample of
+  passages has to be compared with the duplicate images and with the cipher of the originals in 262319 (frames 268-271,
+  287-289), and both letters written up in this folder (one key, one folder).
+- **30 = ae/oe** (his find, 261461 image 44 right, frame 48926694, line 2: `918 30 473 914 1047 x 1048 13` under the gloss
+  "praecipitanter"). If it holds, *foedera* (P1_02) and the word in P1_25 come out of the key, under the stated æ/œ
+  convention. Not seen here (the image would not load); not counted yet.
+- **Bracketing glosses** he reports from images 12-44: 191 Cosaquen, 197 Curland, 534 defensive, 731 jalousie (not 781),
+  939 rechnung, 1031 subsidien, 1034 succes/succurs, 1035 summe(n). They narrow 188-198 and 1032 but give none of the
+  unvalued codes. His negative log: none of 86, 188, 189, 190, 195, 198, 322, 538, 567, 738, 781, 934, 1032 or the barred
+  5, 18, 28 is glossed on images 11, 12, 15-17, 29, 32, 35-37, 39, 44-46.
+- Count unchanged: **445 read of 482 cipher words (92.3%)**.
+
 ## Remaining gaps
 
 - unvalued codes 538, 30, 934, 322, 781, 1032, 189, 195, 86, 567, 188, 198, 190, 738 - blocker: open-codes; none
@@ -124,13 +146,17 @@ is possible), 30 (P1_02 in *[?foedera]*, P1_25), 934 (P2_04; between 931 propon-
   conditiones, sibique, expromissio, sancte, auxilio x2, scopum, ut, suppetias, copiarum, hos, quae, reservatur,
   altera; the image shows most groups as transcribed (encipherer's slips, or barred values 18[bar], 5[bar], 28[bar] not
   yet known); P1_33 and P2_28 are blotted or cut
-- 4236 and 4237 - blocker: not-attempted; their deciphered duplicates in 261461 are not transcribed here, and their
-  catalogue entries are not yet closed
+- 4236 and 4237 - blocker: not-attempted; their deciphered duplicates in 261461 are transcribed by the contributor
+  (round 32, `contributor/r31_2026-12-09/`), not yet compared with the images or with the originals in 262319, not
+  written up; their catalogue entries are not yet closed
+- 30 = ae/oe (contributor, 261461 image 44 right) - blocker: not-attempted; the image would not load through this
+  session's proxy on 9 Dec 2026; check it, then *foedera* (P1_02) and P1_25 can be recounted
 
 ## Escalation
 
-- [x] siblings: 261461 images 9, 10, 21, 23, 24, 30, 38 read (no unvalued code; 1036 = secret found); 261420 sampled;
-  the rest of both units not read (see Sibling search).
+- [x] siblings: 261461 images 9, 10, 21, 23, 24, 30, 38 read (no unvalued code; 1036 = secret found); images 11, 12,
+  15-17, 29, 32, 35-37, 39, 44-46 searched by the contributor (round 32: 30 = ae/oe reported, not yet seen here); 261420
+  sampled; images 49-115 and 126-140 of 261461 not read.
 - [n/a] clear-pages: 4936 has no clear copy in 261461 by his search; the clear Latin phrases are used.
 - [x] known-keys: the key is the one of the glossed Jessen despatches; lead 3948 (Brice Dudout's table for units 262319
   and 261420) has the same values where they overlap (151, 175, 1052, 1302).
