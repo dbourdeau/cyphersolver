@@ -1464,6 +1464,23 @@ cd richelieu && pip install requests && python build_ngrams.py && python solve.p
   scattered code gaps. There is no field standard to borrow: DECODE's status labels are assigned by each record's owner
   (Megyesi et al., HistoCrypt 2019), and computational work calls ~95–98% token accuracy "solved" without fixing a
   cut-off (Ravi & Knight 2011: Zodiac-408 at 97.8%). The bar, and the no-untried-gap condition, are this project's own.
+- **Read in part, open avenues (9 Dec 2026, owner's decision).** A partial reading may be written up while some gaps
+  are still workable when all of these hold: (1) at least 80% of its cipher words are read, measured by the strict
+  count of the read bar (probable, corrected and supplied words, scattered codes and illegible spots are holes;
+  `cipher_words` and `holes` on each counted entry of `outcome.texts`), never estimated; (2) with several documents
+  the 80% is the overall figure over the counted ones and none of them is under 60%: a document under 60% is
+  *decoded, not read*, left out, and the rest must still reach 80%; (3) the key has evidence from outside the text it
+  reads (a held-out passage, a key table, a parallel clear text, a reply or copy, a key from DECODE, print or a
+  sibling; `outcome.key_evidence`); (4) the reading check passes (coherent sentences, an English translation,
+  `reading_review`); (5) every open gap is in `## Remaining gaps` with its blocker, where the blocker `workable`
+  (could still be worked) is allowed only in this tier, `## Escalation` shows siblings, clear-pages, known-keys and
+  print done (key-rebuild and retry may stay open), and the page has an **Open avenues** section with the next steps;
+  (6) every other write-up rule applies (claims review, every ledger, the extent on the page, e.g. "read in part ·
+  412 of 480 words"); (7) the target stays open: its NOTES status is `read in part, open avenues`, the audit lists it
+  in section U instead of E, and closing a gap later means updating the page. The read bar stays at 95%; "read in
+  part" with every gap blocked from outside is still published at any share; under 80% with workable gaps, a target
+  stays in progress (or *decoded, not read*). `python docs/_check_writeup.py <slug>` checks (1), (2), (3), (5) and the
+  section (`open_avenues_ok()`).
 - **A reading must read (George Lasry, 22 Oct 2026).** Either extent needs more than a token score: every document
   counted as read builds into coherent sentences in its own language, with only scattered holes, and has an English
   translation. A token-run measure passes a decode made of short real words strung together, so the sentences are

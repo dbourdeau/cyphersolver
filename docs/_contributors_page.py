@@ -29,7 +29,7 @@ QUEUE_METHODS = (M.CT, M.EXT_PT, M.ADJ_PT, M.EXT_KEY)
 # NOTES.md "## Remaining gaps" blocker types (_check_writeup.BLOCKERS), as a contributor would put them
 GAP_LABEL = {'open-codes': 'code groups open', 'illegible': 'passages hard to read', 'no-key-material': 'no key known',
              'too-short': 'too short to break', 'needs-physical-access': 'needs the archive', 'not-attempted': 'not yet tried',
-             'left-open': 'left open'}
+             'left-open': 'left open', 'workable': 'still workable'}
 
 
 def target_link(folder, pages_by_folder, profiles):
@@ -173,7 +173,7 @@ def further(pages):
         gaps = collections.Counter(m.lower() for f in p['folders'] if f not in FAMOUS
                                    for m in re.findall(r'^\s*[-*].*?blocker:\s*([a-z-]+)', CW.section(CW.read(CW.tdir(f) / 'NOTES.md'), 'Remaining gaps') or '', re.M | re.I))
         out.append((p, gaps))
-    workable = lambda g: -(g['open-codes'] + g['not-attempted'])
+    workable = lambda g: -(g['open-codes'] + g['workable'] + g['not-attempted'])
     return sorted(out, key=lambda pg: (workable(pg[1]) == 0, pg[0]['y']))
 
 
