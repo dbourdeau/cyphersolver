@@ -1,6 +1,6 @@
 # Reading (sure / {probable} / [restored] / ‹unresolved›)
 
-Words counted by the README rule, cipher words only. Percentages are the share of SURE words ("with probable" in brackets).
+Words counted by the README rule, cipher words only. Percentages are the share of SURE words ("with probable" in brackets). 7105 (Clave G.A. card) was moved to targets/mccarty1911/dudout_7105/ in the round-32 review (one key, one target).
 
 ## 7102 - Madero to Alfredo Robles Dominguez, Ciudad Juarez, 24 May 1911 (key v22) - 5/5 = 100 %
 "Procure evitar vaya gobierno **Oaxaca Felix Diaz**. Debemos apoyar **Benito Juarez**."
@@ -11,9 +11,4 @@ Short (54 letters): the sense (names of the 1911 political game, a rival to Feli
 "Numero 4 encarga **barra** ponga su conocimiento **plan {elecciones} [ejecutivo] congreso {iniciativa} convocatoria ‹tre..e› [se expedira] [minimo] ‹legal?› noviembre primarias dos secundarias [diciembre] [declaracion]** ... meses despues ... semanas despues ... revision etc quince ... acepta a Hernandez"
 Sure (8): barra, plan, congreso, convocatoria, noviembre, primarias, dos, secundarias. Probable (2): elecciones, iniciativa (the sheet gives o, 'iniciativo').
 Restored (5): ejecutivo, se expedira, minimo, diciembre, declaracion. Unresolved (2): tre??e, l??ga??.
-Only the first 5 spans were decoded (146 of 271 letters); the rest of the telegram is not read. Typing is very pale (c/o uncertain).
-
-## 7105 - Madero to Dr Francisco Vazquez Gomez, Eliseo 20, Mexico, Ciudad Juarez, 29 May 1911 (key v12, 'Dr. V.G.') - 3/6 = 50 % (83 % with probable)
-"No **acepta ‹..› {o} {Cabrera} ** Sub-Secretaria, deseo espere mi llegada ... Convendria esperar igualmente para **subsecretaria fomento**."
-Sure (3): acepta, subsecretaria, fomento. Probable (2): o, Cabrera ('ca?bre?ra', two stray letters). Unresolved (1): the two letters after 'acepta'.
-Cabrera (Luis Cabrera, later Hacienda) is named in 7108 as well ('Preferiria Cabrera para ...'), which fits.
+Review note (round 32, 9 Dec 2026): the whole cipher of the telegram is decoded: its 271 cipher letters give 147 plain letters (the n=147 of MESURE-0912.txt), and the clear words between the spans (meses despues, cinco, semanas despues, revision etc quince, acepta a Hernandez) complete the calendar. The earlier line "only the first 146 of 271 letters decoded" compared plain with cipher letters. What stays open is the faulty pairs inside elecciones, ejecutivo, expedirase (the contributor's tre..e / se expedira), minimo, legal, diciembre and declaracion, and the doubtful letter of tres (pass A c, pass B o; the card has no row o). Typing is very pale (c/o uncertain).

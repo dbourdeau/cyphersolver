@@ -57,11 +57,27 @@ The gloss on the page, if confirmed, is the decipherment of the time. His search
 Archief inventories, web, Cryptiana, DECODE terms) found no printed reading. The catalogue vetting (6 Dec 2026) found none
 either and saw no gloss.
 
+## Independent report of the gloss (Brice Dudout, issue #1656, 9 Dec 2026)
+
+Brice Dudout (with AI agents; contributor's report, not checked on the image here) read scan 0108 independently on a
+5,000 px copy and also reports a decipherment of the time over each of the four cipher lines on 0108 left. His reading of
+the gloss: *dat Chur-Brand[enburg] om een duysent ryxdaelders hooft mooten aensprooken ymandt van syne bodienen, die haer
+verryckt hebben, wilde dat [het] souden syn geextrasoort* (last word doubtful). It agrees with the contributor's
+`vandergalien/period_gloss.md` in substance; it differs in spellings (*hooft mooten aensprooken* / *heeft moeten aen
+spreeken*, *bodienen* / *bedienden*), in *wilde dat* / *ende dat*, and in the last word (*geextrasoort* / *geexcuseert*).
+Two readers now report the gloss, against the vetting note of 6 Dec 2026; the image check still decides it, and the
+last word and *wilde/ende* are to be settled there. He also reports a third Van der Tocht letter in inv. 270 with a
+gloss, 5 November 1676 (scans 0158-0159), and draws from 0108 and 0158-0159 a table of about 30 codes (377 dat,
+133 den Churfurst, 417 souden, 424 van, 393 hebben; the double-loop sign a form of 0), not the Paets key of inv. 385
+(there 209 = the Elector). His larger table (v4, 173 codes from 14 glossed pages of the volume) and the transcriptions
+of those pages are in `research/dudout_leads_2026-12-09_tamis/working/a1-vandertocht1676/` (PR #1657); the unglossed
+letter of Wittstock, 19/29 June 1676 (scans 0048-0049), is lead 7274.
+
 ## Remaining gaps
 
-- the gloss and the digits on scan 0108 left, and the sibling 0087 - blocker: needs-physical-access; the Nationaal Archief
-  image server is refused from this session; open the scan and compare `vandergalien/period_gloss.md` and
-  `transcription.txt` line by line
+- the gloss and the digits on scan 0108 left, and the sibling 0087 - blocker: workable; the scans are online but the
+  Nationaal Archief hosts are refused by this session's network proxy (not an outside blocker); open the scan and
+  compare `vandergalien/period_gloss.md`, Brice Dudout's reading (issue #1656) and `transcription.txt` line by line
 - *duysent*, first group blotted (?38/58) - blocker: illegible; the gloss gives the word
 
 ## Escalation

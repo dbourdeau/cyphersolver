@@ -1,15 +1,16 @@
 # Thomas Balthasar von Jessen (Cracow) to Frederick IV of Denmark, August 1704: the enciphered Latin "Project eines neuen Tractats zwischen Dania et Polonia" (catalogue 4936; key shared with 4236, 4237)
 
-Status: in progress (read in part, 445 read of 482 cipher words, 92.3%; the unvalued codes may be valued from other
-glossed Jessen despatches, not yet searched; see Remaining gaps)
+Status: in progress (read in part, 445 read of 482 cipher words of 4936, 92.3%; the unvalued codes may be valued from other
+glossed Jessen despatches, not yet searched; 4236 and 4237 decoded with the key by Brice Dudout, PR #1649, not yet read
+as sentences; see Remaining gaps)
 
 Copenhagen, Rigsarkivet, Tyske Kancelli, Udenrigske Afdeling (TKUA), Polen B no. 27 (71-27), image set 262319:
 
 | catalogue | what | images | cipher |
 |---|---|---|---|
 | 4936 | unsigned, undated Latin treaty draft in cipher, 3 pages | frame 290 right, 291 left and right (api.rigsarkivet.dk images 49100116, 49100117) | 1,239 groups and signs, 169 clear words (measured, `transcription_4936.txt`) |
-| 4236 | Jessen to Frederick IV, Cracow, 13 Aug 1704 | frames 268-271 (49100094-49100097) | not transcribed here |
-| 4237 | Jessen to Frederick IV, Cracow, 16 Aug 1704 | frames 287-289 (49100113-49100115) | not transcribed here |
+| 4236 | Jessen to Frederick IV, Cracow, 13 Aug 1704 | frames 268-271 (49100094-49100097) | 769 agreed numeric groups (PR #1649, `contributor_dudout_4236_4237/`) |
+| 4237 | Jessen to Frederick IV, Cracow, 16 Aug 1704 | frames 287-289 (49100113-49100115) | cipher on 49100113 right and 49100114, code 1302 twice on 49100115 (PR #1649) |
 
 One nomenclator (codes 2 to about 1302, letters, syllables in alphabetical order, words and names) across the three, as
 far as the glosses show: one key, one folder.
@@ -92,6 +93,54 @@ barred 18, 5, 28, taking a value only where a gloss of the time stands on the sa
 
 Result: no unvalued code found in the pages read. The read share stays 445 of 482 cipher words (92.3%).
 
+## 4236 and 4237: transcription and decode (PR #1649, Brice Dudout, 9 Dec 2026)
+
+Brice Dudout (with Claude agents) transcribed the cipher of both despatches twice, blind and without the key
+(`contributor_dudout_4236_4237/transcription_pass_A.txt`, `_B.txt`), kept the 1,096 positions where the passes agree and
+left the 72 where they differ as holes (`prereg/transcription_consensus.txt`, RFC 3161 stamp, DigiCert, 9 Dec 2026
+20:30:47 GMT, before the key was applied), then applied `key_jessen1704.tsv` unedited (`decryption_4236_4237.txt`). His
+measure (`measure_out.txt`, one run): 94.3% of the 1,031 agreed numeric groups carry a key value; a letter-bigram score
+against the clear German of the same letters, -2.555 per character against -2.707 for the best of 200 key shuffles (z +4.9).
+He states the caveat himself: the key comes from the deciphered duplicates of these very despatches in 261461, so this is
+no independent test of the key. Glosses of the time stand on 49100095 only (partial); 49100113 left is a clear Latin page.
+
+Checked in the round-32 review (9 Dec 2026):
+
+- Counts recomputed from the consensus file and the key: 1,168 positions = 1,031 numeric groups + 72 disputed + 65 other
+  signs (X, barred groups); 59 numeric groups (51 distinct codes) have no key value; 972 of 1,103 positions (88%) carry a
+  value, as he says.
+- **Not a reading yet.** The decryption is the key output group by group, in syllables, with `?` and `[code]` holes in
+  almost every line ("König in Pohlen mit Patkul gantz über den [629] ge s pa [X] t diese r mit den Muscowitischen ?
+  Trouppen ? den Czaar ? die von ihm ? be e ? ? it ? ? alle ? der [654] ..."). There is no count by words, no reading made
+  into sentences and no English translation (README Conventions, "A reading must read"), so both despatches are filed as
+  decoded, not read, and are outside the target's count; the contributor's "read in part" is not taken over.
+- **The route to a reading is in 261461.** The duplicates of both despatches (frames 48926766-48926770 left for 13 August,
+  48926770 right-48926772 for 16 August) carry the complete decipherment of the time between the lines (issue #1609; the
+  round-30 review saw 48926770). Transcribing those glosses gives the text (read from existing decipherment), settles the
+  72 disputed positions against the key, and may value some of the 51 open codes for 4936 as well. Not done here: the
+  Rigsarkivet image API did not answer this session (connection reset), so neither the 72 disputes nor the duplicates were
+  looked at.
+- The 59 unvalued groups and the 72 disputes are open; the barred groups and X signs are as transcribed.
+
+**Two contributors on 4236 and 4237.** Viktor Kvant transcribed the cipher and the gloss of the time of the two
+*duplicates* (set 261461, passage by passage; issue #1609 follow-up, filed in the same round under
+`contributor/r31_2026-12-09/`, maintainer branch review32-n), and Brice Dudout the cipher of the *originals* (set
+262319, this section). They are different witnesses of the same despatches, so differences can be copying differences
+as well as misreadings. Compared here by sequence alignment (difflib, both files as filed, 9 Dec 2026, not on the images):
+
+- 4236: originals 876 positions, duplicate 868 groups; 791 positions identical in the alignment. 51 of Brice Dudout's 59
+  disputed positions (`?`) in 4236 fall one-to-one on a group of the duplicate, so the duplicate and its gloss can settle
+  them. 21 other one-to-one differences, mostly a 0/3/6/7 or 2/7 digit (1105/1165, both *zu*; 876/816; 523/573; 873/813;
+  658/958; 527/522; 1117/1137); which witness or which reader is right needs the images.
+- 4237: the originals file has 292 positions, the duplicate 560 number groups in 37 passages (608 tokens); 250 positions
+  identical, 9 of the 13 disputes fall on a duplicate group, 21 other differences (again 1105/1165, 560/500, 564/504,
+  1167/1107, 367/307 ...). The duplicate carries about twice as much cipher as the originals file: either part of the
+  original's cipher (49100113 right, 49100114) was not transcribed, or the duplicate holds passages the original has in
+  clear; to be checked on the images.
+- Neither transcription was compared with the images here (Rigsarkivet API refused through this session's proxy). The
+  reading of 4236 and 4237 is best built from the duplicates' glosses (Kvant's files) with Dudout's originals as the
+  second witness for the cipher.
+
 ## Holes
 
 Unvalued codes (16): 538 (P1_18, *est [538]turus*; between 534 defensiv and 541 die, so *denunciaturus* "will declare"
@@ -146,10 +195,10 @@ Files: `contributor/r31_2026-12-09/` (`dup_4236_48926766_48926770L.tsv`, `dup_42
   conditiones, sibique, expromissio, sancte, auxilio x2, scopum, ut, suppetias, copiarum, hos, quae, reservatur,
   altera; the image shows most groups as transcribed (encipherer's slips, or barred values 18[bar], 5[bar], 28[bar] not
   yet known); P1_33 and P2_28 are blotted or cut
-- 4236 and 4237 - blocker: not-attempted; their deciphered duplicates in 261461 are transcribed by the contributor
-  (round 32, `contributor/r31_2026-12-09/`), not yet compared with the images or with the originals in 262319, not
-  written up; their catalogue entries are not yet closed
-- 30 = ae/oe (contributor, 261461 image 44 right) - blocker: not-attempted; the image would not load through this
+- 4236 and 4237 - blocker: workable; duplicates transcribed by Viktor Kvant (round 32, `contributor/r31_2026-12-09/`),
+  originals transcribed and decoded by Brice Dudout (PR #1649); neither compared with the images; not read; their
+  catalogue entries are not yet closed
+- 30 = ae/oe (contributor, 261461 image 44 right) - blocker: workable; the image would not load through this
   session's proxy on 9 Dec 2026; check it, then *foedera* (P1_02) and P1_25 can be recounted
 
 ## Escalation
