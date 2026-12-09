@@ -1,0 +1,74 @@
+[
+ {
+  "year": 1955,
+  "date": "1955-07-27",
+  "title": "Free Europe Committee NYC-128, coded New York–Munich control balances",
+  "correspondents": "Augustine → Koller",
+  "place": "New York → Munich",
+  "language": "English with codeword ciphertext",
+  "region": "Other",
+  "period": "1951-2000",
+  "shelfmark": "Blinken OSA Archivum, HU OSA 298-1-2, Free Europe Committee President’s Office encrypted telex communication, NYC-128, record 45952, digital frame 92/92_0456_01.",
+  "folio_note": "One sheet. Substantive office accounting figures appear as many long runs of coded words, amount by amount through the body. An uncoded 7713 DM figure in a separate credit-memo proposal is a possible check.",
+  "cls": "B",
+  "status": "Original coded payload visually confirmed. No exact running reading identified.",
+  "why": "The original transmission record preserves substantial coded material embedded in clear telegraphic instructions or reporting, with contemporary administrative practice providing context.",
+  "importance": 3,
+  "solvability": 4,
+  "difficulty": 3,
+  "score_note": "Clear surrounding prose provides potential cribs. The degree to which related records use the same word encodings still needs analysis.",
+  "verify": "Compare the baseline sequence DAHL SLAVE CMA OSIER TUAN VARMA AND SLAVE WADE PEREZ and other coded runs against the precise scan. Telex punctuation PD, CMA and QTE is ordinary punctuation in this series.",
+  "source": "Blinken OSA Archivum, Radio Free Europe/Free Europe Committee, Encrypted Telex Communication.",
+  "links": [
+   {
+    "label": "Original telex scan",
+    "href": "https://iiif.archivum.org/iiif/2/fec%2F92%2F92_0456_01.jpg/full/full/0/default.jpg"
+   },
+   {
+    "label": "Archive item and viewer",
+    "href": "https://fec.osaarchivum.org/record/45952/"
+   },
+   {
+    "label": "Archive guide to coded fields",
+    "href": "https://fec.osaarchivum.org/faq/"
+   },
+   {
+    "label": "Coded reward amount in related telex",
+    "href": "https://fec.osaarchivum.org/record/45474/"
+   }
+  ],
+  "seen": "scan",
+  "access": "image",
+  "needs_archive_scan": "no",
+  "vetting": {
+   "date": "2026-12-08",
+   "by": "dbourdeau with Codex",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://iiif.archivum.org/iiif/2/fec%2F92%2F92_0456_01.jpg/full/full/0/default.jpg",
+    "extent": "One sheet. Substantive office accounting figures appear as many long runs of coded words, amount by amount through the body. An uncoded 7713 DM figure in a separate credit-memo proposal is a possible check.",
+    "cipher": "Opaque uppercase word sequences in the original. Sample: DAHL SLAVE CMA OSIER TUAN VARMA AND SLAVE WADE PEREZ."
+   },
+   "prior_art": {
+    "decode": "No matched catalogue or leads item found for the archive domain, record identifier and exact coded opening.",
+    "tomokiyo": "No exact reading found in indexed searches for the fragment and correspondence.",
+    "lasry": "No exact reading found in indexed searches for the fragment and correspondence.",
+    "edition": "4 October 1955 NYC-13 (record 47573) uses overlapping words such as ZABRE, EBAN, OSIER, SMART, MILNE, and ZUST to conceal two salaries. It does not disclose values or duplicate this reconciliation.",
+    "literature": "The archive guide and the related historical sources explain general practices and do not furnish an exact running reading of this dispatch."
+   },
+   "key_check": "The coded amounts suggest a recurring monetary nomenclature, possibly a homophonic numeral code. Accounting relationships and a separate uncoded figure may give constraints. No ready mapping or exact plaintext found. A related coded 25 July reward in record 45474 contains SLAVE and ZUST. The reported DM 10,000 Černák reward offers a possible crib, pending alignment.",
+   "duplicates": "Same-date official archive search returned one NYC-128 record with this serial. The exact coded fragment and portal checks gave no match in the working Cyphersolver catalogue and leads.",
+   "searches": [
+    {
+     "query": "\"DAHL SLAVE CMA OSIER TUAN VARMA AND SLAVE WADE PEREZ\" Radio Free Europe",
+     "result": "No exact match or published reading."
+    },
+    {
+     "query": "NYC-128 1955-07-27 Augustine → Koller Free Europe Committee",
+     "result": "No decipherment of the visible sequences identified."
+    }
+   ]
+  }
+ }
+]

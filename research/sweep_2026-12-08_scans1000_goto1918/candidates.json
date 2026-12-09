@@ -1,0 +1,70 @@
+[
+ {
+  "year": 1918,
+  "date": "23 May 1918",
+  "title": "Foreign Minister Gotō Shinpei’s diplomatic cipher telegram, form No. 120, 23 May 1918",
+  "correspondents": "Gotō Shinpei, Japanese foreign minister → an unidentified Japanese diplomatic minister (apparent routing word KOSHIYE)",
+  "place": "Japan; destination unidentified",
+  "language": "Japanese (likely)",
+  "region": "Other",
+  "period": "1901-1950",
+  "shelfmark": "Japan Ministry of Foreign Affairs Diplomatic Archives, cipher telegram by Gotō Shinpei, form No. 120, 23 May 1918, 25 words; reproduction identified by Tomokiyo",
+  "source": "Japan Ministry of Foreign Affairs Diplomatic Archives, public archival photograph reproduced by Satoshi Tomokiyo",
+  "folio_note": "One incompletely reproduced cable form, No. 120.",
+  "cls": "C",
+  "importance": 3,
+  "solvability": 2,
+  "difficulty": 4,
+  "access": "image",
+  "needs_archive_scan": "no",
+  "seen": "scan",
+  "status": "Open as far as checked. The visible cipher groups have no located reading. A complete photograph and archival call number would assist.",
+  "why": "The surviving photograph shows ten-letter groups written in three columns, including BIANODOJUS FEAJUBEGOL on the first line after an apparent clear KOSHIYE and routing number, and UBILODMEIY and BYESUBILAS lower down. The sender’s Goto signature, form No. 120, 25-word entry and manuscript 23/5/18 at 1:35 p.m. are visible. The editorial overlay hides the bottom left portions and prints 25 May 1918, whereas Tomokiyo’s page text and the handwritten form date support 23 May.",
+  "verify": "Recover the complete archival form and identify the legation from the external routing. Compare the best transcription with alternate two-letter Japanese code assignments and check official outgoing registers for 23 and 25 May 1918.",
+  "links": [
+   {
+    "label": "Exact archival photograph",
+    "href": "https://cryptiana.web.fc2.com/code/meiji1918.jpg"
+   },
+   {
+    "label": "Satoshi Tomokiyo’s edition, An Encoded Telegram from 1918",
+    "href": "https://cryptiana.web.fc2.com/code/meiji.htm"
+   },
+   {
+    "label": "Satoru’s comparison of the 1918 ciphertext with later Japanese systems",
+    "href": "https://satoru.net/crypt/yardley1919/"
+   },
+   {
+    "label": "Japan Foreign Ministry 1918 diplomatic documents date index",
+    "href": "https://www.mofa.go.jp/mofaj/annai/honsho/shiryo/archives/pdfs/taisho7_22_05.pdf#page=28"
+   }
+  ],
+  "score_note": "Recognizable original witness without visible interlinear decoding, with scan resolution and editorial overlay limiting transcription.",
+  "vetting": {
+   "date": "2026-12-08",
+   "by": "dbourdeau with Codex",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://cryptiana.web.fc2.com/code/meiji1918.jpg",
+    "extent": "Public photograph of one original diplomatic cable form. The main rows and sender's signature are visible and the editorial overlay covers part of the bottom-left text.",
+    "cipher": "The surviving photograph shows ten-letter groups written in three columns, including BIANODOJUS FEAJUBEGOL on the first line after an apparent clear KOSHIYE and routing number, and UBILODMEIY and BYESUBILAS lower down. The sender’s Goto signature, form No. 120, 25-word entry and manuscript 23/5/18 at 1:35 p.m. are visible. The editorial overlay hides the bottom left portions and prints 25 May 1918, whereas Tomokiyo’s page text and the handwritten form date support 23 May."
+   },
+   "prior_art": {
+    "edition": "Tomokiyo reproduces the photograph and identifies the author and 23 May date. Japan Foreign Ministry Nippon Gaikō Bunsho Taishō 7 date index includes nearby traffic, but no exact match was established to form No. 120 and the body routing. The recipient remains unidentified.",
+    "literature": "Satoru transcribes eight apparent groups for comparison with a separate 1919 intercept. He observes partial agreement with two Yardley equivalences and provides no reading of this cable.",
+    "decode": "No exact match found by sender, date, image name, or visible ciphertext in indexed DECODE or the current working Cyphersolver catalogue.",
+    "tomokiyo": "Published the exact photograph and suggested resemblance to the Ja/Jb/Jc 10-letter transit format. No plaintext supplied.",
+    "lasry": "No exact published reading located."
+   },
+   "key_check": "Satoru notes that UB and IL are compatible with Yardley’s partial Ja examples; only a few associations are known to apply, and no complete applicable key or exact reading was located. The 1919 Yardley cable clearly differs in its printed body, date and address.",
+   "duplicates": "No exact local catalogue match for Goto/Gotō + 23 May 1918 or BIANODOJUS / FEAJUBEGOL. The 1919 Yardley Japanese intercept and the 1916 Sydney syntax example are separate witnesses.",
+   "searches": [
+    {
+     "query": "Gotō Shinpei May 23/25 1918; meiji1918.jpg; BIANODOJUS FEAJUBEGOL; 大正七年五月二十三日/二十五日 後藤外務大臣 電報 第三五〇号",
+     "result": "Exact ciphertext photograph and limited grouping analysis located. No matching exact edition plaintext."
+    }
+   ]
+  }
+ }
+]
