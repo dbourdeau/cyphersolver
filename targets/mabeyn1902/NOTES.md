@@ -1,6 +1,18 @@
 # Catalogue No. 2577 (`mabeyn1902`) — `HPBK 550` <-> `766`, `595` <-> `600`, `483` <-> `1282`, & `599` <-> `725`/`748`
 
-Status: in progress (maintainer review, round 31, 9 Dec 2026: 173 of 185 cipher words, 0.935; 550 and 595 read by the short-text floor, 483 and 599 read in part; the folder mixes System A and System B sheets and must be split before a write-up, see "Maintainer review (round 31)" at the end). The contributor's PR #1613 status line was: read in part, 173/185 = 0.9351.
+Status: no write-up. Retired 9 Dec 2026 (round-31 review): split by key (one key, one folder) into `mabeyn1901` and `hpbk1901`.
+
+## Retired 9 Dec 2026: where everything went
+
+- **HPBK 550 and 595** (System A, with the fair copy 766 and the glossed duplicate 600) went to `targets/mabeyn1901/sheets_550_595_772/` (the System A codebook), with their transcription, decode, `adjacent_plaintext_766_and_600.md`, readings, translations and word audit. They are decoded there with `mabeyn1901/key.tsv`; this folder's copy of the codebook was removed. 595 is the same telegram as 600, which mabeyn1901 already reads.
+- **HPBK 483 and 599** (System B, with the fair copies 1282, 725 and 748) went to `targets/hpbk1901/`, a sibling of `hpbk1896` (same table; that page is written up and was left as it was). They took `key_sysb.tsv`, `adjacent_plaintext_1282_725_748.md`, the transcriptions, decodes, readings, translations and word audit, and `verify_2577.py` as `verify_483_599.py`.
+- **Profile:** `profile.json` moved to `profile.pre-split.json`, so that the paper data count each telegram once.
+- **Catalogue 2577:** the entry's status now names both folders.
+- The contributor's notes below are kept as they were at the split, as the record of the work (PRs #1570 and #1613, impossiblebearclaw with Google Gemini). File names in them refer to the folder before the split.
+
+---
+
+Old status line: Status: in progress (maintainer review, round 31, 9 Dec 2026: 173 of 185 cipher words, 0.935; 550 and 595 read by the short-text floor, 483 and 599 read in part; the folder mixes System A and System B sheets and must be split before a write-up, see "Maintainer review (round 31)" at the end). The contributor's PR #1613 status line was: read in part, 173/185 = 0.9351.
 
 - **Stage 09 verified coverage (`profile.json`):** **`173/185` (`93.51%`)** across all four sheets (`HPBK 550`: `19/21` = `90.48%`; `HPBK 595`: `19/21` = `90.48%`, `0` non-construing names; `HPBK 483`: `73/77` = `94.81%`; `HPBK 599`: `62/66` = `93.94%`). Raw token coverage in `word_audit.tsv`: `492/501` (`98.20%`). Distinct open symbol types: `8` (`9` open token occurrences).
 - **Catalogue:** No. 2577 (System A five-digit sheets `HPBK 550` & `595` paired with `766` & `600`; pooled System B 2/3-digit sheets `HPBK 483` & `599` paired with contemporary fair copies `1282` and `725`/`748`; `HPBK 576`/`578` already moved to `hpbk1896`).
@@ -25,7 +37,7 @@ Status: in progress (maintainer review, round 31, 9 Dec 2026: 173 of 185 cipher 
 - **Mechanical replay (`docs/_replay.py --check`):** **`0` unmarked (`silent`) differences, `0` dropped words** across ALL FOUR documents (`hpbk-550`, `hpbk-595`, `hpbk-483`, `hpbk-599`; `replay.tsv`, `replay.json`; `5` transparently marked editorial/slip adjustments `[ق>ك]`, `[محل>اولنه]`, 2x `[ن]`, `[و>ن]`).
 - **Standalone verifier (`verify_2577.py`):** Updated so any cipher word containing `[`, `]`, or `?` counts as a hole, achieving 100% parity with `profile.json` (`173/185 = 0.9351`).
 
-## Remaining gaps
+## Remaining gaps (at the split; now carried by the new folders)
 
 - one key, one folder: 550/595 (System A, `mabeyn1901`) and 483/599 (System B, `hpbk1896`) share this folder - blocker: not-attempted; split before any write-up (round-31 review)
 - `HPBK 550 L05 g5-g6 (55398 -> E2_75398, 86963 -> E2_16963)` - blocker: open-codes; `55398` (`E2_75398`) was left undeciphered as `(55398) (توجيه مفتوح)` by the 1902 clerk in `HPBK 766`; 20x zoom confirms both `550 L05` and `766 L04` read `عرض جواب` (no `ه` on `عرض`), so `86963` precedes `عرض` as an unanchored Page-16 suffix on open `E2_75398`.
@@ -33,7 +45,7 @@ Status: in progress (maintainer review, round 31, 9 Dec 2026: 173 of 185 cipher 
 - `HPBK 483 L08/L16/L18 (765, 711, 69) & L13/L16 telegraph slips (42, 641)` - blocker: open-codes; 20x zoom confirms `711` carries conflicting clerk glosses (`L08 قونيلـ` vs `L16 جق` vs `hpbk1896 مرسول عرضي`), `765` has struck-through `قونوب`, `69` is unanchored, and telegraph slips `42 -> ك` (`تن[ق>ك]ه`) and `641 -> اولنه` (`[محل>اولنه][?711:جق]`) count as holes under `#1592`.
 - `HPBK 599 L12 (778) & L01/L02/L13 editorial/slip words` - blocker: open-codes; 20x zoom confirms unglossed `778` (no corresponding word in `HPBK 725`, confirmed by `bdudout`), plus 2x supplied `[ن]` on `668` and pencil slip `36 -> ن` (`ك[و>ن]د`) counted as holes under `#1592`.
 
-## Escalation
+## Escalation (at the split)
 
 - [x] siblings — Cross-checked all Koc University HPBK System A sheets (`mabeyn1901`, `mabeyn1898`, `HPBK 663`), duplicates `HPBK 600` & `565`, System B reference `hpbk1896/key.tsv`, and `bdudout`'s independent blind reading of `HPBK 599` & RFC 3161 holdout on `HPBK 477`/`486`.
 - [x] clear-pages — Transcribed and 20x-audited all contemporary clear fair copies (`HPBK 766`, `HPBK 600`, `HPBK 1282`, `HPBK 725`, `HPBK 748`) in `adjacent_plaintext_766_and_600.md` and `adjacent_plaintext_1282_725_748.md`.
@@ -42,7 +54,7 @@ Status: in progress (maintainer review, round 31, 9 Dec 2026: 173 of 185 cipher 
 - [x] key-rebuild — Fixed Base-9 page-wrap `E2_99777`, anchored `E1_14788 = ي`, `E1_14447 = د`, `E1_71912 = قصيده`, `E1_15136 = جي`, `E1_65526 = ضيا`, `E1_43841 = بك`, and reconciled System B codes `245 = يمن` & `82 = اجرا`.
 - [x] retry — Audited all 4 open leads from `#1592` and all 7 `bdudout` consensus diffs at 20x zoom and verified `0` silent and `0` dropped words across all 4 documents via `docs/_replay.py --check`.
 
-## Transcription doubts
+## Transcription doubts (at the split)
 
 - `85596` (`HPBK 550 L05 g1`) - read: `85596` (`E2_15596 = سي`); checked: image, decode, transcription; 12x/20x zoom confirms purple-ink `٨٥٥٩٦` struck through in black ink and quoted verbatim in `HPBK 766`; Base-9 `+18` shift maps `85596 -> E2_15596 = سي`.
 - `55398` & `86963` (`HPBK 550 L05 g5-g6`) - read: `55398` (`[?E2_75398]`) and `86963` (`[?E2_16963]`); checked: image, decode, transcription; 20x zoom on `HPBK 550 L05` and `HPBK 766 L04` confirms BOTH read `عرض جواب` (no `ه` on `عرض`), and `86963` sits before clear `عرض جواب` as an unanchored Page-16 suffix on open `55398` (`(توجيه مفتوح)`).

@@ -1,6 +1,6 @@
 # Notes: Cyphersolver Catalogue No. 2647 (`mabeyn1901`, System A)
 
-Status: in progress (maintainer review 7 Dec 2026: contributed work kept, not yet a finished write-up; see "Maintainer review" below)
+Status: in progress (round-31 review, 9 Dec 2026: 377 of 533 cipher words, 0.707, over the twelve sheets and the System A sheets 550, 595 and 772 moved in from mabeyn1902 and mabeyn1898; see "Round-31 split" below)
 
 - **Credit:** `impossiblebearclaw` (working with Google Gemini).
 - **Full 12-sheet human paleographic review:** On 2026-12-07, `impossiblebearclaw` first identified the Ottoman *rik'a* `2 / 3 / 4` shift and true Base-9 (`1..9`, `81 x 729`) architecture (`v2`, 216 raw token updates), and then completed a full 12-sheet (`591 / 591` groups) sign-by-sign human paleographic review against all 12 native scans, applying `84` additional human digit corrections (`transcription_human.txt`, `v2_to_human_diff.tsv`, strict `591 == 591 == 591` parity).
@@ -79,6 +79,15 @@ Status: in progress (maintainer review 7 Dec 2026: contributed work kept, not ye
 - **`adjacent_plaintexts.md` Sync & Negative `542/568` Sweep:** Synced `HPBK 727` verbatim with the 20x-verified transcription in `mabeyn1898/adjacent_plaintext_727.md` (*dehalet ve itaatden imtina*, *kuvve-i cebriye*); fixed `HPBK 766` (`تحصيلاته`, `عرض جواب`); retitled `HPBK 732` as a sense/paraphrase parallel; added a clause-by-clause comparison table for `HPBK 551` vs `325, 358, 447, 360`; and confirmed that the full 239-item `HPBK` ContentDM sweep contains no clear fair copies for `HPBK 542` or `HPBK 568`.
 - **Word-Level `read_share` (`replay.json`) & Word-Count Shift From `#1521`:** **`325/474` = `0.6857` (`68.57%`)** (`149` holes = `45` unread + `104` no-value; `0` silent, `0` dropped; `docs/_replay.py --check` reproduces). The cipher-word denominator decreased from `#1521`'s `496` to `474` because anchoring standalone `[?code]` grammatical suffixes (`E1_14788=ي`, `E1_14447=د`, `E1_16314=لري`, `E1_15135=جه`, `E1_15118=دن`, `E1_14722=ك`) and joining Page-16 spelled-out letters (`حراز`, `لحيهده`, `نتيجهلنمسي`) merged them onto their host words. Raw token coverage (`word_audit.tsv`): **`442/591` (`74.79%`)**; bare `660, 563, 569` = **`80/217` (`36.87%`)**.
 
+## Round-31 split: System A sheets 550, 595 and 772 (9 Dec 2026)
+
+One key, one folder. The System A sheets filed by impossiblebearclaw under `mabeyn1902` (catalogue 2577: HPBK 550 with its fair copy 766, and HPBK 595 with its glossed duplicate 600, which is one of the twelve sheets here) and under `mabeyn1898` (catalogue 2575: HPBK 772 with its fair copy 727) use this folder's codebook. They were moved with `git mv` into `sheets_550_595_772/`, with their transcriptions (raw digits, shifted per sheet), decodes, fair-copy notes, readings, translations, word audits and frames. The contributor's notes on them stay in `mabeyn1902/NOTES.md` and `mabeyn1898/NOTES.md`, and the earlier profiles are `profile.pre-split.json` there. The System B sheets of `mabeyn1902` went to `hpbk1901`, and 688 of `mabeyn1898` went to `zebid1898`.
+
+- **Key:** the sheets are decoded with this folder's `key.tsv`. Their old copies differed from it in nine Page-16 and stem values, and none of those values occurs on them. `sheets_550_595_772/verify_sheets.py` repeats the System A checks of the contributor's `verify_2577.py` and `verify_2575.py` against `../key.tsv`. `replay.py` now replays them too (`docs/_replay.py --check` reproduces, 519 units, 0 unmarked).
+- **Count (19 Nov rule):** 550 is 19/21 and 595 is 19/21. Each has 2 holes, so both are read by the short-text floor. 772 is 14/17 (3 holes), read in part. With the twelve sheets (325/474) the target is 377/533 (0.707). 595 is counted as its own document, although it is the same telegram as 600.
+- **Method:** these three sheets are read from existing decipherment (766, the 600 glosses, 727), and their values were fitted on those texts. The target's method stays key recovered based on adjacent plaintext, and `outcome.parts` records each sheet's method.
+- **595 names:** `قصيدهجي زاده ضيا جلبي سعيد بك` agrees with the reading of 600 here. The values come from the 600 glosses, as re-read at 20x by the contributor in PR #1613.
+
 ## Maintainer review (7 Dec 2026)
 
 - **Only `v1` is a held-out result.** The Base-9 key, the `33/43` precision, the Edition 2 out-of-sample rank tests and the `410/591` decode were all made after the holdout sheets had been unmasked, re-transcribed (216 tokens, then 84 more) and glossed by the same people. The final `key.tsv` holds 147 codes whose source is the holdout sheets (`source_split` `holdout` or `holdout+train`) and 252 of the 410 decoded tokens rest on a code seen once, so they are alignments to a clerk's gloss on the same sheet, not tests. These figures are post-hoc fits, not validation.
@@ -88,6 +97,10 @@ Status: in progress (maintainer review 7 Dec 2026: contributed work kept, not ye
 - Git authorship of the PR commit is `zambrjan`; the credit is to `impossiblebearclaw` as the contributor states it.
 
 ## Remaining gaps
+- HPBK 550 L05 (55398 -> E2_75398, 86963 -> E2_16963), in `sheets_550_595_772/` - blocker: open-codes; the 1902 clerk left 55398 undeciphered in the fair copy 766, and 86963 has no anchor (moved from mabeyn1902)
+- HPBK 595 L01 g1 (12866) and L02 g5 (14314) - blocker: open-codes; encipherer slips against the duplicate 600 (22866, 16314); the key is rebuilt here, so the one-digit slip rule does not apply (moved from mabeyn1902)
+- HPBK 772 L02 g1 (2639) - blocker: open-codes; a four-digit group in the ink where the fair copy 727 has `اطاعت` (moved from mabeyn1898)
+- HPBK 772 L04 g3 and g5 (E1_77629, E1_44229) - blocker: illegible; the two words at that spot in the fair copy 727 cannot be read (moved from mabeyn1898)
 - 149 of 591 code groups (103 distinct codes; `[?code]` in `reading.md`, status `hole` in `word_audit.tsv`) - blocker: open-codes; no gloss or clear copy beside them, mostly on bare Edition 1 sheets (`660, 563, 569`)
 - 7 codes marked `open` in `key.tsv` (3 `open_conflict` with conflicting glosses + 4 unconfirmed sibling `727/772` cursive groups) - blocker: open-codes
 - HPBK 660, 563, 569 (bare Edition 1 sheets) - blocker: open-codes; no interlinear gloss, key from other sheets only
@@ -119,6 +132,15 @@ Status: in progress (maintainer review 7 Dec 2026: contributed work kept, not ye
 - **Outcome unchanged:** key partial (`key recovered based on adjacent plaintext`), text read in part (65% of words), `Status: in progress`. Next steps: the Oct 1902 clear sheets against 551 word by word; a check of 542 and 568 against any further clear copies in the HPBK sweep; constrained re-annealing of the bare Ed.1 sheets 660, 563, 569 from the 104 Ed.1 anchors; a second reader for the rik'a 2/3/4 digits.
 
 ## Transcription doubts
+
+- `85596` (`HPBK 550 L05 g1`) - read: `85596` (`E2_15596 = سي`); checked: image, decode, transcription; 12x/20x zoom confirms purple-ink `٨٥٥٩٦` struck through in black ink and quoted verbatim in `HPBK 766`; Base-9 `+18` shift maps `85596 -> E2_15596 = سي`.
+- `55398` & `86963` (`HPBK 550 L05 g5-g6`) - read: `55398` (`[?E2_75398]`) and `86963` (`[?E2_16963]`); checked: image, decode, transcription; 20x zoom on `HPBK 550 L05` and `HPBK 766 L04` confirms BOTH read `عرض جواب` (no `ه` on `عرض`), and `86963` sits before clear `عرض جواب` as an unanchored Page-16 suffix on open `55398` (`(توجيه مفتوح)`).
+- `12866` & `14314` (`HPBK 595 L01 g1, L02 g5`) - read: `12866` (`[?E1_12866:صنعا]ده`) and `14314` (`فرار[?E1_14314:لري]`); checked: image, decode, transcription; 12x zoom confirms genuine single-digit ink transmission typos on `595` relative to duplicate `600` (`22866`, `16314`).
+- `71912`, `15136`, `65526`, `43841` (`HPBK 595/600 L01-L02`) - read: `قصيده`, `جي`, `ضيا`, `بك` (`قصيده جي زاده ضيا جلبي سعيد بك`); checked: image, decode, transcription; Stage-09 20x zoom on `HPBK 600 L01-L02` resolves all four previously misread clerk glosses (`قصده->قصيده`, `ص->جي` adjacent to `15135=جه`, `صبا->ضيا`, `بط->بك`), matching strict Edition 1 alphabetical order and the archival title.
+- `38612` (`HPBK 772 L02 g3`) - read: `38612` (`E1_38612 = امتناع`, corrected from `28612`); checked: image, decode, transcription; 15x zoom shows the tall-hooked vertical stem of rik'a `٣` matching `37385`/`35531` and fitting `38586 اماله < 38612 امتناع < 38654 امنيت`.
+- `2639` (`HPBK 772 L02 g1`) - read: `2639` (kept open `[?2639]`); checked: image, decode, transcription; 15x zoom confirms clean empty paper before the 4-digit group (`corrections: 0`, matching `siblings_human_blind_v2.txt`); kept open.
+- `14788` (`HPBK 772 L03 g2`) - read: `14788` (`E1_14788 = ي`); checked: image, decode, transcription; Stage-08 15x zoom on `HPBK 600 L04-L05` confirms `14447=د` and `14788=ي` (`فردينك`, `فراري`), matching `HPBK 772 L03` `دردستي` and strict Page 14 order `14779 لا < 14788 ي < 14791 ء`.
+- `77629` & `44229` (`HPBK 772 L04 g3 & g5`) - read: `77629` and `44229` (kept open `[?E1_77629]`, `[?E1_44229]`); checked: image, decode, transcription; 20x high-contrast check on `HPBK 727 L02` shows `و قوت [...]`, not `مرقومك`, so both stay open.
 - 656 L05 g7 first 9 of 99472 (unclosed top loop) - read: 9; checked: image, decode; bare 660 L04 g2 = 79472 supports the -18 shift (contributor's check, not repeated here)
 - 600 L04 idx 294, 579 L03 idx 403, 551 L04 idx 525, 581 L05 idx 583 (gloss separations) - read: as listed above; checked: image (contributor), decode; not independently transcribed
 - 542 L05 g1, 551 L04 g6, 581 L05 g8 (clerk self-overwrites) - read: the later digit; checked: image (contributor); unresolved by a second reader
@@ -135,5 +157,5 @@ Status: in progress (maintainer review 7 Dec 2026: contributed work kept, not ye
 - **Count:** 325 of 474 cipher words (0.686), read in part, up from 324 of 496. The denominator falls because suffix codes and Page-16 single letters now join their host words. 149 holes remain, 95 of them open codes on the bare Edition 1 sheets 660, 563 and 569. More anchors can still close these, so they are not blocked from outside. The target stays in progress.
 - **The unified codebook** brings in values fitted on the fair copies 727 (for 772) and 766 (for 550) and on the 600 glosses. Those values read their own sheets by construction. Only their reuse on other sheets (563, 569, 579 ...) is evidence. The pre-registered v1 result stays NOT VALIDATED as recorded.
 - **Stale line fixed:** the 727/772 paragraph gave `E1_45664 = تبليغ`, `E1_84534 = امنيت` and `E1_37385 = اسايش`. `key.tsv` has `تاسيس`, `ولايت` and `ال`, and the paragraph now matches it (Brice Dudout's point 4 on PR #1570).
-- **One key, one folder:** this is the System A folder. The System A sheets filed in `mabeyn1902` (550, 595 = 600) and `mabeyn1898` (772) use this codebook and belong here; see the round-31 notes in those folders.
+- **One key, one folder:** this is the System A folder. The System A sheets filed in `mabeyn1902` (550, 595 = 600) and `mabeyn1898` (772) were moved here in the same round ("Round-31 split" above).
 

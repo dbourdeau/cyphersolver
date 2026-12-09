@@ -1,18 +1,6 @@
-# English Translation — Catalogue No. 2577 (`mabeyn1902`, `HPBK 550`, `595`, `483`, & `599`)
+# English Translation — `hpbk1901` (HPBK 483 and 599)
 
-Conventions: open code markers (`[?code]`) and annotated ink-typo holes match `reading.md` verbatim. All four documents of Catalogue No. 2577 are translated in full below.
-
-## HPBK 550 (13 April 1902 / 31 Mart 1318)
-
-- **Addressee (`L00`):** To the Exalted Province of Yemen and the Marshalcy [of the 7th Army].
-- **Body (`L01–L06`):** Reply to 30 Mart [1]318 [12 Apr 1902]. [Key indicator: *Utarid-sabah* (Edition 2, shift `+18 mod 81`).] Because leaving the customs revenues of Hudeyde to the Province of Yemen has been deemed appropriate, together with His Excellency the Marshal Pasha necessary measures are to be adopted to give vigor to tax collection, and in accordance with the loyalty and exalted foresight of both Your Excellency and the Marshal Pasha, striving to secure the administration [lit. *temin-i idaresiye calismasi olmasi*] is ordered and decreed; and in this matter it is communicated by Imperial Decree of His Majesty the Caliph that a joint `[?E2_75398]` `[?E2_16963]` submission of reply is awaited. Decree.
-- **Signature (`L07–L08`):** First Secretary of His Imperial Majesty, Tahsin.
-
-## HPBK 595 (21 February 1901 / 8 Subat 1316)
-
-- **Addressee (`L00`):** To the Exalted Marshalcy of the 7th Imperial Army.
-- **Body (`L01–L07`):** [Key indicator: *Sems-i sabah* (Edition 1, shift `0`).] It has been submitted and reported that the means of escape`[?E1_14314:-leri]` of Kasidecizade Ziya Celebi [and] Said Bey (`قصيده جي زاده ضيا جلبي سعيد بك`), imprisoned in `[?E1_12866:Sanaa]`, are being facilitated from some quarters; and as the escape of the aforesaid two and of Ferdi (`فردينك`), who is with them, would entail severe responsibility, it is hereby communicated in accordance with the Imperial Decree of His Imperial Majesty that alongside the utmost care in guarding them, attention be paid so that no incident occurs in any quarter. In this matter.
-- **Signature (`L08–L09`):** First Secretary of His Imperial Majesty, Tahsin.
+Moved here from `mabeyn1902` in the round-31 review; text unchanged. Open code markers (`[?code]`) match `reading.md` verbatim.
 
 ## HPBK 483 (23 April 1901 / 10 Nisan 1317; Imperial Yemeni Coffee Order, Sheet 1)
 
