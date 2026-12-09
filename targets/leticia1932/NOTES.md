@@ -129,8 +129,9 @@ Status: still read in part. With lot 2: 2081 cipher words, 2068 read (99.4%).
     Diago's No. 306 (2.3.2 f. 92r): 553 words, 547 certain, 6 probable.
   - Clave No. 2: Nos. 181, 16, 14869, 14671, 14573, 1639, 16783, Rodríguez's 28-group telegram (2.4.1 f. 29r), #18025 (3.1.4
     ff. 178r-179r): 306 words, 302 certain, 3 probable, 1 unresolved.
-  - Clave No. 1: Tunja No. 359 (3.1.4 f. 178r), Lara's ratings: 33 words, 30 certain, 2 probable, 1 unresolved.
+  - Clave No. 1: Tunja No. 359 (3.1.4 f. 178r), Lara's ratings: 33 words, 29 certain, 3 probable, 1 unresolved.
   - No. 181 (Clave No. 2) and its repeat No. 189 (1931 key) give the same text; No. 468 agrees with its clear f. 27r (0.983).
 - Not cipher: 2.4.1 ff. 5r, 9r, 20r, 21r (clear). Not yet done: 2.3.2 ff. 75r-76r and 2.4.1 f. 46r (Clave No. 1), 2.2.1 f. 4r
-  (unidentified key). About fifteen doubtful signs (blots, over-strikes, handwriting) are on a private review sheet; none changes
-  a word's reading class beyond those marked.
+  (unidentified key). Fifteen doubtful signs (blots, over-strikes, handwriting) were proofread by Brice Dudout on
+  9 Dec 2026 (proofreading_c03.txt): ten confirmed, four letters corrected (no change of reading class), one word downgraded:
+  No. 359 '01' is really 01 (= s), so 'dirigido' is now {probable}. Lot 2: 892 words, 878 certain, 12 probable, 2 unresolved.
