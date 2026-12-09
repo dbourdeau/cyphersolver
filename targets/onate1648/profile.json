@@ -115,7 +115,7 @@
   ],
   "attack": "known plaintext",
   "first_date": "2026-12-07",
-  "last_date": "2026-12-08",
+  "last_date": "2026-12-09",
   "human_role": "Craig Vander Galien directed the work and takes responsibility for it; no person checked each word. For 4137 and the 4135 files, Charles Bartenbach V directed the work and checked the doubtful 4135 signs on the images; no person checked the 4137 reading word by word.",
   "models": [
    "Google Gemini (transcription, key extension from the marginal glosses), OpenAI Codex (audit of key and word count, clear-prose collation, check of the new witnesses on full-size images), Anthropic Claude (coordination, identification of two witnesses); integration review by Claude Opus 5.5. Catalogue 4137 and the held-out test: Anthropic Claude (Opus 5.5; Fable for the frames 41-42 transcription passes), Charles Bartenbach V's toolkit; review of 8 Dec 2026 by Claude Opus 5.5."
@@ -213,6 +213,24 @@
     "other"
    ],
    "what": "Claims review of the page: frame 220 re-checked where the cipher (frame 219 l. 5, y es c ri ui d) and the collation (y esto servid) disagreed: the folio reads y escrevid a v.ro tio, so the collation and translation were corrected (eighth correction). The count becomes 368 words, 3 with letters lost at the edge: 365 of 368 (99.2%). Key v7's sources restated in full (glossed margins, syllable grid, Craig Vander Galien's key, 4137 clear-folio values, context)."
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "key from source",
+   "result": "partial",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Issue #1551 (Charles Bartenbach V, cmerchant98): key v8 for catalogue 4135 and a fuller reading (contributor_bartenbach/4135_v8/, two commits pushed to the closed PR #1535 branch, cherry-picked with -x). Five values of #1506 corrected from glossed places in other letters of the unit (lun junta, 162 pues, 166 quando, mal España, long crossed f S. A.) and about twenty new values with glossed witnesses (154 para que, 198 también, 165 quanto, 193 secretario, la^4 rara ...); 26 doubtful signs checked on the images by the contributor. Contributor's count: 537 of 573 words (93.7%), read in part. The regent [?Caca]cho identified by the contributor as Giovan Camillo Cacace (not checked here)."
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "result": "partial",
+   "technique": [
+    "other"
+   ],
+   "what": "Review of the 4135 v8 files: the 1,262 transcription tokens equal the decode's token lines, and every printed piece is the key_v8.json value of its token except 17 li printed ri (no key entry; looped-l row, supported by the 4137 folio). Thirteen signs used in 4135 rest only on 4135's own context or a series place (E_ S. M., fel merced, rd hacer, nil gente, H m, AS d, uu s, HS null, Lle pri, 5 n, ux nu, 36 ye): the 39 words they make are holes. Values from the 4137 clear folio (73, 151, 164, 192, ut, li, the S. A. signs, the caret aunque) are counted as witnessed, each sign standing in the 4137 cipher where the folio has the word. Recount: 588 cipher words (contributor 573), 75 holes, 513 of 588 = 87.2% (498 of 573 = 86.9% on the contributor's base). Read in part, and not a stopping point: most holes can be closed from glosses in the unit or image rechecks. 4135 stays in progress, outside this folder's outcome; catalogue entry kept. The glossed frames cited for the corrections were not re-opened here."
   }
  ],
  "outcome": {
