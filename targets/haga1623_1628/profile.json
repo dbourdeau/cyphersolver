@@ -105,9 +105,10 @@
    "cleartext_in_document": "separate passages",
    "plaintext": {
     "location": [
-     "none"
+     "separate folio"
     ],
-    "source": "No interlinear or marginal decipherment on these blocks (the 27 Nov 1627 block below 4544 has one, per the catalogue note); not found in Heeringa or Van Oordt (Daniel Bourdeau's check, 6 Dec 2026)."
+    "partial": true,
+    "source": "A contemporary Translaet headed 6 September on 6898_0287 r matches the opening of the unit of 5 Sep 1626 (Daniel Bourdeau's sweep, research/sweep_2026-12-06_500_europe_haga/README.md, found before the attempt); not used and not compared here."
    },
    "length": {
     "tokens": 2959,
@@ -121,7 +122,8 @@
     "source": "Nationaal Archief public IIIF scans (max size ~5000 px wide), cut into strips and enlarged",
     "image_quality": "good",
     "notes": "Sign by sign, each sign written as its R2118 key letter; codes in parentheses."
-   }
+   },
+   "read": "read in part"
   },
   {
    "id": "4524",
@@ -165,9 +167,10 @@
    "cleartext_in_document": "separate passages",
    "plaintext": {
     "location": [
-     "none"
+     "separate folio"
     ],
-    "source": "No interlinear or marginal decipherment on these blocks (the 27 Nov 1627 block below 4544 has one, per the catalogue note); not found in Heeringa or Van Oordt (Daniel Bourdeau's check, 6 Dec 2026)."
+    "partial": true,
+    "source": "A contemporary Translaet of the 27 Nov 1627 block below 4544 survives at 6899_0030-0031 (Daniel Bourdeau's sweep, research/sweep_2026-12-06_500_europe_haga_siblings/README.md, found before the attempt); not used and not compared here. No decipherment of 4544 itself."
    },
    "length": {
     "tokens": 862,
@@ -211,7 +214,8 @@
     "source": "Nationaal Archief public IIIF scans (max size ~5000 px wide), cut into strips and enlarged",
     "image_quality": "fair",
     "notes": "Sign by sign, each sign written as its R2118 key letter; codes in parentheses."
-   }
+   },
+   "read": "read in part"
   },
   {
    "id": "4546",
@@ -280,7 +284,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "partial",
-   "where": "Keyed samples (opening, middle, close) by Daniel Bourdeau, research/sweep_2026-12-06_500_europe_haga_siblings/KEY_COMPARISON.md; no edition found by him in Heeringa or Van Oordt",
+   "where": "Keyed samples (opening, middle, close) by Daniel Bourdeau, research/sweep_2026-12-06_500_europe_haga_siblings/KEY_COMPARISON.md; contemporary Translaeten (clear copies made at the time) of the 5 Sep 1626 unit's opening (6898_0287 r) and of the 27 Nov 1627 block (6899_0030-0031), located by Daniel Bourdeau before the attempt and not used; no edition found by him in Heeringa or Van Oordt",
    "found": "before attempt",
    "used": true
   },
@@ -352,6 +356,45 @@
    "kind": "verification",
    "what": "Maintainer review (round 27, CI reading check): the three 'read in part' entries (4543 second unit sample, 27 Nov 1627 block, 4545) read as sentences from their reading files and translations, and given reading_review grade B with the reason each stays partial (sample; block continues off the scan; torn corner). No change to read shares or state.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "access",
+   "what": "Write-up sweep: tried to reach the Nationaal Archief image server (service.archief.nl) and the archive site (www.nationaalarchief.nl) to transcribe the rest of the second 1623 unit (6897_0471 r - 0472) and the continuation of the 27 Nov 1627 block; both refused by this session's network policy (HTTP 403 from the proxy).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Write-up sweep: read shares recounted from the reading files by the marks ({probable}, [restored], ‹unresolved› as holes): 4521 159/162, 4522 185/190, 4522 enclosure 247/253, 4523 unit A 353/357, 4523 217/217, 4524 168/169, 4543 432/441, 4544 182/183, 4546 206/212 meet the bar; 4545 read in part (torn corner). Remaining gaps re-labelled: the two untranscribed pieces and the look-alike signs need-physical-access (image server unreachable), the torn corner illegible. Status set to read in part and written up.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Write-up sweep: the reading files compared letter by letter with the sign-by-sign transcriptions (the key's output). Unmarked departures marked in the readings: 4521 ten {eersten}, {een}, {co-}{ncluderen} (a doubled n twice and a doubtful extra sign dropped); 4523 unit A {iae-}ren, {christ-}enen; 4524 'souden' put back to the transcription's 'soude' (the subject is singular, so no emendation was needed); 4546 'niettegenstaende' put back to the written 'nietiegenstaende'. The departures in 4523 and 4543 come from their second witnesses (collations listed in the transcription files) and stay. Recount: 4521 155 of 162 (0.957), 4523 unit A 351 of 357 (0.983); catalogued units 2,281 of 2,341 sure (0.974); 37 words marked probable.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Claims review of the page (separate reader) applied: documented word recount (2,274 of 2,334 sure, 0.974; 41 probable, 2 restored, 17 unresolved; 4543 430/439, 4524 167/168, 4544 180/181, 4545 137/156, 4546 205/211), the contemporary Translaet of the 27 Nov 1627 block located by Daniel Bourdeau at 6899_0030-0031 (not compared), the untranscribed opening of the 5 Sep 1626 unit added as a gap, 'three to eight years later', 4522 wording, key layout, credits; network-blocked gaps say the scans are public and only this session's proxy refused them.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Moved to the 'read in part, open avenues' tier (owner's decision of 9 Dec 2026): cipher_words and holes measured per text with the documented tokeniser (catalogued units 2,274 of 2,334; all blocks 2,405 of 2,470); key evidence from DECODE R2118; the network-blocked gaps relabelled workable.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Claims re-check applied: key evidence limited to DECODE R2118; the two contemporary Translaeten recorded on documents 4523 and 4544 and in prior_solution (found before the attempt, not used); the 5 Sep 1626 unit and document 4523 set to read in part (six of eight catalogued units meet the bar); notes, retry line and credits rewritten; headline extent 2,274 of 2,334 words (catalogued units).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -362,12 +405,12 @@
    "catalogue correction"
   ],
   "class": "read in part",
-  "fraction_read": 0.977,
+  "fraction_read": 0.974,
   "verification": [
    "key confirms",
    "historical consistency"
   ],
-  "notes": "Seven of the eight catalogued units meet the read bar; 4545 is read in part because of a torn corner (physical loss). The second cipher unit of the 1623 packet is sampled only. fraction_read = certain words over all words of the catalogued units' reading files. Maintainer review (9 Dec 2026): held in progress; the second 1623 unit and the end of the 27 Nov 1627 block are workable and not yet transcribed. The decryption fields now point at the sign-by-sign key output (the transcription files), the readings at the reading files.",
+  "notes": "Six of the eight catalogued units meet the read bar; 4545 is read in part (torn corner) and 4523 is read in part because the opening of its 5 Sep 1626 unit (6898_0283 r) is not transcribed. fraction_read = sure words over all words of the catalogued units' reading files (2,274 of 2,334); over all twelve blocks, with the 47-word 1623 sample (no sign-by-sign file) and the 27 Nov 1627 block, 2,405 of 2,470. Workable (read in part, open avenues, 9 Dec 2026): the rest of the second 1623 unit, the opening of the 5 Sep 1626 unit and the end of the 27 Nov 1627 block, on the Nationaal Archief's public scans, refused only by this session's proxy; contemporary Translaeten of the last two survive and were not compared. The decryption fields point at the sign-by-sign key output (the transcription files), the readings at the reading files.",
   "credits": [
    {
     "who": "contemporary",
@@ -378,13 +421,13 @@
    {
     "who": "bourdeau",
     "role": "pointer",
-    "note": "leads 4521-4524, 4543-4546, scan identification and first keyed samples; R2118 key transcription (targets/haga1620)",
+    "note": "the scan identification, the leads 4521-4524, 4543-4546 and the first keyed samples; R2118 key transcription (targets/haga1620)",
     "date": "2026-12-06"
    },
    {
     "who": "dudout",
     "role": "solution",
-    "note": "full sign-by-sign transcriptions and readings, with Claude Opus 5.5",
+    "note": "Claude Opus 5.5, in Brice Dudout's sessions, made the full sign-by-sign transcriptions and readings",
     "date": "2026-12-09"
    }
   ],
@@ -398,15 +441,17 @@
     "state": "read",
     "language": "nl",
     "summary": "The Transylvanian envoy (63) asks all the ambassadors to help cut off any new treaty prolonging the peace between (43) and the Porte, and obtains a letter of (1) letting (62) join the league; he has full powers to conclude if the ambassadors are authorised too.",
-    "read_share": 0.981,
+    "read_share": 0.957,
     "reading_review": {
      "grade": "B",
      "by": "Claude Opus 5.5",
      "date": "2026-12-09",
      "independent": false,
-     "note": "Sign-by-sign transcription in key letters, segmented and normalised in the reading; every sentence builds. 162 words: 159 certain, 3 probable, 0 restored, 0 unresolved."
+     "note": "Sign-by-sign transcription in key letters, segmented and normalised in the reading; every sentence builds. 162 words: 159 certain, 3 probable, 0 restored, 0 unresolved. Write-up sweep (9 Dec 2026): four words the reading had corrected without a mark (ten {eersten} for tenneersten, {een} for neen, {co-}{ncluderen} with a doubtful extra sign dropped) are now marked and counted as holes: 155 of 162 sure."
     },
-    "reading": "4521_reading.txt"
+    "reading": "4521_reading.txt",
+    "cipher_words": 162,
+    "holes": 7
    },
    {
     "doc": "4522",
@@ -425,7 +470,9 @@
      "independent": false,
      "note": "Sign-by-sign transcription in key letters, segmented and normalised in the reading; every sentence builds. 190 words: 185 certain, 5 probable, 0 restored, 0 unresolved."
     },
-    "reading": "4522_reading.txt"
+    "reading": "4522_reading.txt",
+    "cipher_words": 190,
+    "holes": 5
    },
    {
     "doc": "4522",
@@ -444,7 +491,9 @@
      "independent": false,
      "note": "Sign-by-sign transcription in key letters, segmented and normalised in the reading; every sentence builds. 253 words: 247 certain, 6 probable, 0 restored, 0 unresolved."
     },
-    "reading": "4522_latin_reading.txt"
+    "reading": "4522_latin_reading.txt",
+    "cipher_words": 253,
+    "holes": 6
    },
    {
     "doc": "4523",
@@ -452,18 +501,21 @@
     "transcription": "4523_unitA_transcription.txt",
     "decryption": "4523_unitA_transcription.txt",
     "translation": "4523_unitA_en.md",
-    "state": "read",
+    "state": "read in part",
     "language": "nl",
     "summary": "Undated unit before the 19 Sep block: Haga urges the Kings of Bohemia, Denmark and Sweden to send ambassadors at once; with the Porte's favour and the Bassa of Buda (19), usurped lands would return to their lords; the best road to peace in Germany is to frighten (43) with the Turks so that he withdraws his armies from the Evangelical princes' lands.",
-    "read_share": 0.989,
+    "read_share": 0.983,
     "reading_review": {
      "grade": "B",
      "by": "Claude Opus 5.5",
      "date": "2026-12-09",
      "independent": false,
-     "note": "Sign-by-sign transcription in key letters, segmented and normalised in the reading; every sentence builds. 357 words: 353 certain, 4 probable, 0 restored, 0 unresolved."
+     "note": "Sign-by-sign transcription in key letters, segmented and normalised in the reading; every sentence builds. 357 words: 353 certain, 4 probable, 0 restored, 0 unresolved. Write-up sweep (9 Dec 2026): {iae-}ren (an e supplied) and {christ-}enen (a doubled t dropped) are now marked and counted as holes: 351 of 357 sure."
     },
-    "reading": "4523_unitA_reading.txt"
+    "reading": "4523_unitA_reading.txt",
+    "cipher_words": 357,
+    "holes": 6,
+    "note": "Read in part: its opening on 6898_0283 r is not transcribed (a duplicate on 0425 r - 0426 r is dated 5 September)."
    },
    {
     "doc": "4523",
@@ -482,7 +534,9 @@
      "independent": false,
      "note": "Sign-by-sign transcription in key letters, segmented and normalised in the reading; every sentence builds. 217 words: 217 certain, 0 probable, 0 restored, 0 unresolved."
     },
-    "reading": "4523_reading.txt"
+    "reading": "4523_reading.txt",
+    "cipher_words": 217,
+    "holes": 0
    },
    {
     "doc": "4524",
@@ -501,7 +555,9 @@
      "independent": false,
      "note": "Sign-by-sign transcription in key letters, segmented and normalised in the reading; every sentence builds. 169 words: 168 certain, 1 probable, 0 restored, 0 unresolved."
     },
-    "reading": "4524_reading.txt"
+    "reading": "4524_reading.txt",
+    "cipher_words": 168,
+    "holes": 1
    },
    {
     "doc": "4543",
@@ -512,7 +568,7 @@
     "state": "read",
     "language": "nl",
     "summary": "The Grand Vizier refuses the Bassa of Buda a safe conduct for the imperial envoy (44), since the Porte is open to every ambassador; he will not give up before the King of Bohemia is restored and (62) established in Hungary, 'even if (43) came in person'; Polish Cossacks sent to the Emperor; the Tatar Khan (36) ready with 50,000 men near Ozia. Two witnesses collated (A 0473 r - 0474 l, B 0474 r - 0475 r).",
-    "read_share": 0.98,
+    "read_share": 0.979,
     "reading_review": {
      "grade": "B",
      "by": "Claude Opus 5.5",
@@ -520,7 +576,9 @@
      "independent": false,
      "note": "Sign-by-sign transcription in key letters, segmented and normalised in the reading; every sentence builds. 441 words: 432 certain, 6 probable, 1 restored, 2 unresolved."
     },
-    "reading": "4543_reading.txt"
+    "reading": "4543_reading.txt",
+    "cipher_words": 439,
+    "holes": 9
    },
    {
     "doc": "4543",
@@ -539,7 +597,9 @@
      "date": "2026-12-09",
      "independent": false,
      "note": "Read as sentences: one complete sentence over the seven sampled lines (the legate of (62) has left; a chaus goes to (53) with the Sultan's warning), no holes. Read in part only because the unit is sampled, not because the sample fails; the rest of the unit is unread."
-    }
+    },
+    "cipher_words": 47,
+    "holes": 0
    },
    {
     "doc": "4544",
@@ -550,7 +610,7 @@
     "state": "read",
     "language": "nl",
     "summary": "Haga and the English ambassador (52) have asked the Caimacam to delay the ratification of the imperial peace, as has the Transylvanian envoy (63); (43)'s deputies have had audience of (1); reports from Buda (32) that (43) means first to master Germany.",
-    "read_share": 0.995,
+    "read_share": 0.994,
     "reading_review": {
      "grade": "B",
      "by": "Claude Opus 5.5",
@@ -558,7 +618,9 @@
      "independent": false,
      "note": "Sign-by-sign transcription in key letters, segmented and normalised in the reading; every sentence builds. 183 words: 182 certain, 1 probable, 0 restored, 0 unresolved."
     },
-    "reading": "4544_reading.txt"
+    "reading": "4544_reading.txt",
+    "cipher_words": 181,
+    "holes": 1
    },
    {
     "doc": "4544",
@@ -578,7 +640,9 @@
      "date": "2026-12-09",
      "independent": false,
      "note": "Read as sentences: two complete sentences and a third that runs off the scan; holes are one probable, two restored words and the unresolved last word at the scan edge. Read in part because the block continues on a scan not seen here."
-    }
+    },
+    "cipher_words": 89,
+    "holes": 5
    },
    {
     "doc": "4545",
@@ -589,7 +653,7 @@
     "state": "read in part",
     "language": "nl",
     "summary": "Haga has encouraged (62) by letter to hold to the common cause, as has (52); he asks the States how far he may promise, in the allies' name, that the agreed subsidies will follow if Bethlen makes good his past failure by a useful diversion. Ends of lines 1-10 lost (torn corner).",
-    "read_share": 0.879,
+    "read_share": 0.878,
     "note": "157 words: 138 certain, 4 probable, 0 restored, 15 unresolved. Ends of lines 1-10 lost to a torn corner; lines 11-24 read at 96.7 %.",
     "reading": "4545_reading.txt",
     "reading_review": {
@@ -598,7 +662,9 @@
      "date": "2026-12-09",
      "independent": false,
      "note": "Read as sentences: lines 11-24 build two complete sentences (96.7 % certain); lines 1-10 lose their ends to the torn corner, so their clauses are fragments around the surviving words. Read in part from physical loss."
-    }
+    },
+    "cipher_words": 156,
+    "holes": 19
    },
    {
     "doc": "4546",
@@ -617,7 +683,9 @@
      "independent": false,
      "note": "Sign-by-sign transcription in key letters, segmented and normalised in the reading; every sentence builds. 212 words: 206 certain, 5 probable, 1 restored, 0 unresolved."
     },
-    "reading": "4546_reading.txt"
+    "reading": "4546_reading.txt",
+    "cipher_words": 211,
+    "holes": 6
    }
   ],
   "key_file": [
@@ -625,23 +693,41 @@
    "../haga1620/KEY_NOMENCLATOR.md"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "Word counts of the reading files (bare = certain), catalogued units only.",
+  "fraction_read_source": "Reading files of the ten catalogued blocks, recount of 9 Dec 2026 (claims review): whitespace tokens, holes = inside or touching {probable}, [restored], ‹unresolved› or a doubtful code (n?): 2,274 of 2,334 sure; 60 holes = 41 probable (40 words, one code), 2 restored, 17 unresolved.",
   "gaps": [
    {
     "item": "4545, ends of lines 1-10",
     "blocker": "illegible",
-    "detail": "upper-right corner torn away; no duplicate found"
+    "detail": "upper-right corner torn away; no duplicate found in the checked scan ranges"
    },
    {
-    "item": "4543 second cipher unit (0471 r - 0472)",
-    "blocker": "not-attempted",
-    "detail": "first 7 lines only; the scans are on the Nationaal Archief IIIF server, so this is workable, not blocked from outside."
+    "item": "4543 second cipher unit (0471 r - 0472), all but the first 7 lines",
+    "blocker": "workable",
+    "detail": "the same key applies. The scans are public; only this session's proxy refused the Nationaal Archief image server (9 Dec 2026)."
    },
    {
-    "item": "Block of 27 Nov 1627 below 4544",
-    "blocker": "not-attempted",
-    "detail": "runs on to the next scan of inv. 6899, not yet looked at; Daniel's notes say a contemporary decipherment exists."
+    "item": "Block of 27 Nov 1627 below 4544, its continuation",
+    "blocker": "workable",
+    "detail": "runs on to the next scan of inv. 6899; a contemporary Translaet of the block survives at 6899_0030-0031 (Daniel Bourdeau's sweep), not compared here. The scans are public; only this session's proxy refused the Nationaal Archief image server (9 Dec 2026)."
+   },
+   {
+    "item": "4523 unit A (5 Sep 1626), its opening on 6898_0283 r, not transcribed",
+    "blocker": "workable",
+    "detail": "a duplicate on 0425 r - 0426 r is dated 5 September; a Translaet on 0287 r matches the opening (Daniel Bourdeau's sweep). The scans are public; only this session's proxy refused the Nationaal Archief image server (9 Dec 2026)."
+   },
+   {
+    "item": "41 words marked {probable} across the catalogued units (40 words and one doubtful code)",
+    "blocker": "workable",
+    "detail": "look-alike 2-signs (s / l) decided by sense need the enlarged scans; the copyists' slips among them stay holes. The scans are public; only this session's proxy refused the Nationaal Archief image server (9 Dec 2026)."
    }
-  ]
+  ],
+  "key": "recovered",
+  "codes_open": {
+   "open": 0,
+   "total": 116,
+   "tokens_open": 0
+  },
+  "fraction_read_unit": "words",
+  "key_evidence": "The key is DECODE R2118, the key sheets filed with Haga's ciphered despatches of 1620 (R2113, R2115) and used to decipher them (targets/haga1620): a key from DECODE, made for this correspondence, applied here unchanged; no sign outside it occurs in 1623-1628."
  }
 }

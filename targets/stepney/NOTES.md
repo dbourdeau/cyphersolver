@@ -1,5 +1,7 @@
 # George Stepney to the Earl of Manchester, Vienna 23 March 1702 — NOTES
 
+Status: attempted, open (offline only; status line added 9 Dec 2026). Not deciphered: the 24 groups of an unknown two-part nomenclator; the Manchester THE=454 key is excluded. The key or plaintext is likely in TNA SP 105/106 or BL Add MSS 7058-7078, not online.
+
 **Verdict: OFFLINE-ONLY** (manuscript located and fully transcribed; the key is not the
 THE=454 Manchester cypher; 24 groups of an unknown two-part nomenclator cannot be broken;
 the key / plaintext should exist in TNA or BL material that is not online).

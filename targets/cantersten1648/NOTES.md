@@ -106,11 +106,33 @@ So the target stays **in progress**: letter 1 is under the bar with open codes, 
 volume I/5/18 and an image comparison are not done.
 
 
+## Round 31 (9 Dec 2026): Cantersten's clear draft in I/5/18
+
+- **The draft.** Volume I/5/18 (R0003212, "Koncept", 27 images) holds Cantersten's own drafts. Image 9 right is headed
+  "13 Octob. 1648", and the passage that letter 1 enciphers runs over 10 right to 11 left, in clear Swedish in his hand.
+- **The names stay numbers in the draft too.** The draft writes 121.86.107.95.10.45.35.64 (letter 1's [121] De Bregi),
+  128.111.49... ([128] d'Arpajon) and 266.143 as numbers, with no clear word for them: the codes were in the key before the
+  draft was written, and the draft does not give their values.
+- **Groups with no word in the draft.** Where letter 1 has 148 116 129 (after "prætension på Swerige"), the draft has only
+  ";" ("Swerige; så är migh af"); where it has 297 148 2, the draft reads "Och detta lära de[m] hålla lönt" against the
+  letter's clear "Och detta lära de fullow(?)"; where it has 294, the draft has ";" ("inthet hade att wänta; och där han").
+  The contemporary gloss gives no word for these seven groups either, so they are probably nulls or punctuation. The
+  clerk's gloss on 010_L line 8 shows ":" between Swerige and Sigismundi, where the draft has "; Kong Sigismundi".
+- **A missed clear phrase.** The draft shows that the letter's own clear "så är migh af", between 129 and 121, is missing
+  from the transcription.
+- **[140][622].** The draft reads "prætension. [Jag] sade migh om sådana desiderier" here; 622 may be punctuation (unclear).
+- **Provisional recount.** If the seven groups are nulls, letter 1 is 405 of 426 words read (95.07%) by the reading file;
+  if the six words he supplies in his README running text count as holes, 405 of 432 (93.75%). Neither is adopted: the
+  draft hand is too hard to read reliably here, and a reading of the draft by a paleographer is the next step.
+- Images used: R0003211_00009; R0003212_00009 to 00013 (full size, IIIF).
+
+The target stays **in progress**: letter 1 is under the bar until the draft is read and the seven groups are settled.
+
 ## Remaining gaps
 
-- Letter 1 (009_L-012_L): 28 holes of 433 words (19 unread, 9 probable), mostly single nomenclator codes above 115 with no gloss and no second occurrence - blocker: open-codes
+- Letter 1 (009_L-012_L): 28 holes of 433 words (19 unread, 9 probable), mostly single nomenclator codes above 115 with no gloss and no second occurrence; the draft gives no value for the name codes (121, 128, 266) - blocker: open-codes
 - The rest of volume I/5/17 (72 images; images 36 and 39 look like the same kind of page) - blocker: not-attempted
-- Whether the sibling drafts in I/5/18 (27 images) hold the clear text, which could give the open codes of letter 1 - blocker: not-attempted
+- The clear draft of letter 1 in I/5/18 (R0003212 images 9R-11L, found round 31): it writes the name codes as numbers too, but a full reading of it would settle the seven groups it leaves as punctuation and the supplied words - blocker: not-attempted; needs a reader of the 1648 hand
 - Transcription not compared with the images by a person beyond one line - blocker: needs-physical-access
 
 ## Escalation
@@ -120,6 +142,7 @@ volume I/5/18 and an image comparison are not done.
 - [ ] known keys: DECODE R4160 / R4172 (Chifferklaver, 1648) from the leads record, not opened; no Riksarkivet key volume checked.
 - [ ] print: no edition of these letters searched beyond the repository.
 - [x] sibling key: his blind 1657 Lilliecrona key agrees with the 1648 table on 65 of 69 frequent codes (round 26).
+- [x] drafts: Cantersten's clear draft of 13 Oct 1648 found in I/5/18 (round 31); name codes stay numbers there; seven groups correspond to punctuation.
 - [x] retry: word division and count of both letters by the contributor (PR #1610), counted here: letter 1 405 of 433, letter 2 63 of 64 (round 30).
 
 ## Credits

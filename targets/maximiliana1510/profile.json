@@ -357,6 +357,15 @@
    "kind": "verification",
    "what": "Issue #1202 (Andrew Beling, 6 Dec list of 18 key signs he cannot place). Maintainer review (round 26), by Claude (AI agent) for Daniel Bourdeau: sign_locations.md compiled from bt_alignment.md and key_deburgo.md (page, cipher line, word, gloss, position, grade per sign; locations of the unvalued signs). No image re-opened (AIS host refused, 403; img/ not in the checkout), so no crops. Four inconsistencies in key_deburgo.md found and left uncorrected: control lines 3-4 vs 13-14 of 25-2-27; r aligned to i in sit and consilium x2 but not tallied; C-graded congregationis counted for q, ttt=con and se; viderent r=r in the alignment but r=d? in the key. #1319 pack still not run: no freeze posted; proposed a frozen label crosswalk, the key named by hash, and a skeleton lexicon for the lex metric.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Write-up sweep: counts checked against the read bar. fraction_read 0.99 is a line-count estimate of gloss coverage; no gloss or glossed cipher is transcribed, so no document is measured as read (de Burgo, Fürst: worksheets; de Laude, Gattinara: decoded, not read; Colla, Modena: not transcribed). Retry and transcription of the glosses not possible from the session: no AIS images in the repository and archivinformationssystem.at refused by the session's network. Not written up.",
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -453,6 +462,7 @@
     "summary": "Attempted, not read: the postscript lines give 6 of 19 and 1 of 20 signs (l. 4 ends 'maiore [?]', l. 5 has Maiestas); l. 17 reads 'sit matrimonium principis Caroli' with one group open.",
     "note": "One file holds the sign transcription with positions and the decode with key_gattinara.md (about 25 letter signs); the key is too thin for these lines. The glossed bulk of this writer's cipher lines (read at the time, interlinear) is not transcribed: neither the signs nor the glosses; only the survey tables (survey_batch1.md, survey_batch2.md) quote words from them."
    }
-  ]
+  ],
+  "fraction_read_source": "estimate from line counts of the share of cipher lines carrying a contemporary interlinear gloss (survey_batch1.md, survey_batch2.md); the glosses are not transcribed, so no document is measured against the read bar (write-up sweep, 9 Dec 2026)"
  }
 }

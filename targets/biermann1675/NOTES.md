@@ -1,6 +1,6 @@
 # Biermann copybook 1675 (Unsolved Catalogue no. 465)
 
-Status: in progress (every image-55 letter to Høeg and Meyercron read, eleven here and 26 by Brice Dudout in `dudout/`; Gioë in England: 12 January and five more letters read in part, Schröder 19 and 23 January read in part, and Reetz in Madrid, 24 June, read in part with its own key, see `minimumnz/`; the other Gioë, Schröder and Reetz letters and the letters without a key open)
+Status: in progress (write-up sweep, 9 Dec 2026: no write-up. The profile's fraction_read 0.996 is document A alone, 262 of 263 tokens of the 23 March letter to Meyercron. By document: 27 image-55 (K55) letters to Høeg and Meyercron read (their read_share is the decoder's token share, 0.976-1.000, not yet recounted by words); under the 95% bar: Gioë 12 Jan 44 of 49 words, the six minimumnz letters to Gioë and Schröder 0.796-0.940, Dudout's ten Gioë letters 451 of 515 and Schröder/Meyercrone 79 of 100, Reetz 24 June 203 of 237 (its own working key), Liliencron 2,474 of 3,017 (0.820, the contributor's ledger replayed; decoded, not read here); Gioë 9 March - 24 June and Schröder 30 Jan / 6 Feb not attempted; Lindenow, Gioë in Moscow, Lincker, Meyercron 2 Jan, Høeg and Lente 21 June keyless. The folder holds three keys (K55, the Reetz working key, the Liliencron key): before any write-up it has to be split by key (one key, one entry), the K55 letters being the candidate for a page.)
 
 Conrad Biermann's copybook of outgoing letters from the Danish German Chancery (Tyske Kancelli, Udenrigske
 Afdeling) to Danish envoys abroad, 1675: Rigsarkivet, TKUA Almindelig del, "Conrad Biermanns kopibog over
@@ -382,7 +382,7 @@ For the Reetz letter of 24 June 1675 (issue #1303; read: as the contributor tran
 - [x] print: web searches 26 Oct 2026 (Biermann 1675 cipher; Meyercron 1675 despatches; Just Høeg 1675 letters; Danish diplomatic ciphers): no edition of these letters or their ciphers found. Not on DECODE, Tomokiyo or Lasry.
 - [x] key-rebuild, Reetz family: done in part by the contributor (minimumnz, issue #1303), whose working key reads the 24 June letter at 203 of 237 sure words; the construction from the February and March letters (83, then 106, then 124 entries) was supplied on 5 Dec 2026 and replayed in round 14: `minimumnz/reetz_early/`. Not yet: a key for the other keyless families and a held-out test of the Reetz key on a letter that did not shape it.
 - [ ] key-rebuild: not yet for the other families (image-55 gaps from use, now with six more letters of Gioë and Schröder read in `minimumnz/`: 123, 163, 273, 419, 279 have contexts in `new_values.tsv`; ciphertext-only rebuild for the keyless families).
-- [ ] retry: not yet.
+- [ ] retry: not yet. Write-up sweep, 9 Dec 2026: the open K55 codes (123, 163, 273, 419, 279, the open squares) were not retried: they need the Gioë originals (Rigsarkivet received reports 63-57, legation copybook 63-142) or the untranscribed Gioë letters of 9 March - 24 June, and no scan was at hand in the session (Rigsarkivet hosts refused by the session's network).
 
 ## Files
 

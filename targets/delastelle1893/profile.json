@@ -41,7 +41,7 @@
    "transposition",
    "superencipherment"
   ],
-  "summary": "Delastelle's trifid of 1893: 27 signs (+ A-Z W), each three digits 1-3; in blocks, the digits are written in columns, read along the rows and regrouped by three. Two key rounds with the same alphabet: blocks 5,4 alternating, then 7.",
+  "summary": "Delastelle's trifid of 1893: 27 signs: + and the letters A to Z in the order of the time, with W last (+ A ... V X Y Z W), each three digits 1-3; in blocks, the digits are written in columns, read along the rows and regrouped by three. Two key rounds with the same alphabet: blocks 5,4 alternating, then 7.",
   "symbol_kind": "letters and symbols",
   "word_division": "separator symbol",
   "distinct_symbols": 27,
@@ -62,7 +62,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "No published solution found: this repository (no entry, no PR), web search, Géraud-Steward & Naccache 'On the tracks of Félix-Marie Delastelle'; Les Tablettes du chercheur 1893 (Gallica bpt6k5816309t, first publication of the challenge, only sentence 1 translated) and 1894 (bpt6k5409250b) checked by full-text OCR on 29 Nov 2026; 1895-1896 not checked.",
+   "where": "No published solution found: this repository (no entry, no PR), web search, Géraud-Steward & Naccache 'On the tracks of Félix-Marie Delastelle'; Les Tablettes du chercheur 1893 (Gallica bpt6k5816309t, first publication of the challenge, only sentence 1 translated) and 1894 (bpt6k5409250b) checked by full-text OCR on 29 Nov 2026; 1895-1896 not checked. DECODE basic search on 9 Dec 2026 (de-crypt.org RecordsList, searchtype =) for Delastelle, trifid, trifide, \"Cryptographie nouvelle\" and \"Traité élémentaire\": no record (control: Charost returns R2734).",
    "found": "before attempt",
    "used": false
   },
@@ -76,7 +76,7 @@
    "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
   ],
   "first_date": "2026-11-28",
-  "last_date": "2026-11-29"
+  "last_date": "2026-12-09"
  },
  "solution": [
   {
@@ -120,6 +120,30 @@
    "kind": "reading",
    "what": "Sentence 2 decoded once after the freeze: 'La cryptographie nouvelle me semble donner un démenti à cette assertion de l'auteur du Scarabée d'or', 18 of 18 words.",
    "result": "worked"
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Exercise 8 (p. 56) decoded with its printed key after the pre-registered search was extended to one sign added or left out: it reads in full with one printed sign removed, a declared emendation (exercises.md).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Second AI agent compared the transcription of both sentences with the page crops sign by sign (no difference) and decoded them again with an independently written trifid routine from key.tsv: same plaintext, sentence 1 re-enciphered exactly (111/111).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "literature search",
+   "what": "DECODE basic search on 9 Dec 2026 (de-crypt.org RecordsList, searchtype =) for Delastelle, trifid, trifide, \"Cryptographie nouvelle\" and \"Traité élémentaire\": no record (control: Charost returns R2734).",
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -159,7 +183,12 @@
   "texts": [
    {
     "doc": "delastelle1893-p56-challenge",
-    "reading_review": {"grade": "B", "by": "OpenAI Codex (AI text review)", "date": "2026-11-29", "note": "The second sentence gives coherent French and follows the unedited decode through the reference to The Gold-Bug. The first sentence is Delastelle's supplied crib. The unused final separator may be padding. Compared filed texts without rechecking the original printing."},
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude Opus 5.5 (AI agent, write-up sweep of 9 Dec 2026)",
+     "date": "2026-12-09",
+     "note": "Transcription compared sign by sign with the crops of p. 56 (images/p56_sentence1.jpg, p56_sentence2.jpg): 111 + 104 signs, no difference. Both sentences decoded again with an independent trifid routine from key.tsv; sentence 1 re-enciphers exactly and sentence 2 reads as one coherent French sentence of 18 words, no holes. Not checked by a person."
+    },
     "label": "Final challenge, p. 56: sentence 2 (sentence 1 as control)",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -173,6 +202,6 @@
     "summary": "Sentence 1 (given): Poe said that human ingenuity can hide nothing that human ingenuity cannot discover. Sentence 2 (read): Delastelle's 'new cryptography' gives the lie to this assertion of the author of The Gold-Bug."
    }
   ],
-  "notes": "AI reading: no person has read the page images. Images are public domain (archive.org BR43743, Bibliothèque Sainte-Geneviève); three crops of p. 56 are included. First published in Les Tablettes du chercheur, 1893."
+  "notes": "AI reading: no person has read the page images. Images are public domain (archive.org BR43743, Bibliothèque Sainte-Geneviève); four crops of p. 56 are included. First published in Les Tablettes du chercheur, 1893."
  }
 }

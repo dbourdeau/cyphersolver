@@ -57,20 +57,38 @@ none in the volume. Frederick's letters to Lovisa Ulrika are printed in the Poli
 (vols 24-25 for 1764-65): a late 1764 letter on Prince Gustav's marriage may be printed there from the Prussian draft. Not
 searched here; until it is, U1 is "no decipherment in the volume", not "unpublished".
 
+## Round 31 (9 Dec 2026): the key tables of K 259, and the Politische Correspondenz
+
+- **The key tables bound in K 259 opened** (IIIF, 700 px for all, 2400 px for 00168, 00218, 00219, 00220). None is
+  this cipher:
+  - 00161 is the cover *Chiffre Chiffrant & Dechiffrant ... Numero 1*, pencilled as used in the correspondence of C. W.
+    von Düben; 00162-00168 are a four-digit table (values to about 2,700; 00168 runs 2552 *Secours* to 2724 *tous*).
+  - 00218: an alphabetical three-digit table from 751 (*a* 751, *ab* 752, *Allmagne* 761, *Ambassadeur* 763 ...;
+    *Fersen*, *Sena: Düben* 951).
+  - 00219: a three-digit table laid out by tens (*ab* 121, *ac* 131, *ad* 141 ...).
+  - 00220: a table headed *La marque de ce Chiffre est ###* (*Votre Majesté* 111/112, *Sa Majesté* 113/114, *Le
+    Comte Solms* 122, *berlin* 525, *Bestucheff* 526; *e* = 212, 311, 416, 514, 613; *Majesté* 251, *mei* 257).
+  Frederick's table has *ab* 105, *e* 257/258, *la* 412-414, *le* 415/416: none of the four agrees (spot checks of
+  these values). The 00220 table, with Solms and Bestuzhev, is a Russian-court cipher; whether it is one of Düben's
+  (`duben1764`) was not checked here. So the volume holds no key for Frederick's cipher.
+- **Print.** Vol. 24 of the *Politische Correspondenz* (1765) is on the Internet Archive (`politischecorres24fred`,
+  Google scans `politischecorre10herrgoog`); its text file could not be downloaded from this session (the archive's
+  download host is not reachable here). Not searched.
+
 ## Remaining gaps
 
-- U1 is a decode stream with 26% of numbers unvalued, not cut into words and not counted - blocker: no-key-material (needs a reader's word division and a sure/probable count; the table is partial)
-- Whether U1's content is printed in the Politische Correspondenz (priority and a clear text to test against) - blocker: needs-physical-access
+- U1 is a decode stream with 26% of numbers unvalued, not cut into words and not counted - blocker: no-key-material (no key in K 259, round 31; the table is partial; the word division and count are still to do)
+- Whether U1's content is printed in the Politische Correspondenz (priority and a clear text to test against): vol. 24 is on the Internet Archive (politischecorres24fred), its text not reachable from this session - blocker: needs-physical-access
 - S1 (the Solms dispatch on 00068R, 542 numbers): his decode is not filed here; the table reaches SM 0.72 on it (his figure, not re-run) - blocker: not-attempted
 - Düben's two ciphers: his independent reconstruction (Zenodo 10.5281/zenodo.24869522) not downloaded or compared with Dudout's keys in `duben1764` - blocker: not-attempted
-- Placement of the two misfiled leaves, and the images of K 259 not opened here - blocker: needs-physical-access
+- Placement of the two misfiled leaves (00059R-00060R, 00068R) not checked on the images (IIIF works; only the key tables were opened, round 31) - blocker: not-attempted
 
 ## Escalation
 
 - [x] siblings: `duben1764`, same volume, different cipher family; no key shared.
 - [x] clear pages: the volume's clear copies of F1, F2 and F3 are the plaintext of the table; replayed on F1.
-- [ ] known keys: the key tables bound in K 259 (images 00161-00168, 00218-00220) were kept unopened by the contributor; they might hold this cipher's key and are the first thing to open.
-- [ ] print: Politische Correspondenz, 1764-65, for U1.
+- [x] known keys: the key tables bound in K 259 (images 00161-00168, 00218-00220) opened in round 31: Düben's four-digit Chiffre n° 1, two other three-digit tables and a table naming Solms; none is Frederick's cipher.
+- [ ] print: Politische Correspondenz vol. 24 located on the Internet Archive (round 31); its text not reachable from this session.
 - [ ] retry: S1 and U1 cut into words and counted once the key tables of K 259 are compared.
 
 ## Credits

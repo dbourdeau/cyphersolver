@@ -1,6 +1,8 @@
-# Charles V to the Empress Isabella (1536) and to Prince Philip (1543), AGS Estado (DECODE R9957, R9952) — NOTES
+# Charles V to the Empress Isabella, Borgo San Donnino, 17 May 1536, AGS Estado leg. 496 ff. 270-274 (DECODE R9957) — NOTES
 
-Status: in progress. Both letters read on 23 Oct 2026 (re-read b18, below); the write-up (page, ledgers) is still to do.
+Status: written up 9 Dec 2026 (docs/charles1536.html). R9957 read from its figures with the key AGS Estado leg. 1.1.1 doc. 169 and the f. 274r decipherment, read share 0.963 over the cipher words (1,934 words read and 75 holes, 2,009 in all); the open pieces are illegible or have no key value. Key state: known key (period key, through Luo's reproduction).
+
+**Split, 9 Dec 2026 (one key, one entry).** R9952 (Charles V to Prince Philip, Cremona, 19 June 1543) is a different letter in a different cipher, the Charles V-Prince Philip cipher (Tomokiyo), and was moved to `targets/charles1543/` with its files (`rec9952.htm`, `texts/R9952_*`), where it has its own page. The sections below keep the history of the joint work; the R9952 parts are repeated in that folder's NOTES. The shared re-reading log stays here.
 
 **22 Oct 2026, reading audit** (George Lasry's test): R9957 is here only as fragments of its contemporary decipherment (pp. 17-18; Luo's 2021 print not copied) and R9952 has no text at all; both are *decoded, not read*. Class already solved is kept because R9957 is in print (Luo 2021, p. 287).
 
@@ -90,16 +92,24 @@ transcriptions here are not good enough to check her reading sign by sign.
 
 ## Remaining gaps
 
-- R9957: run 1 (a tear after "bien de"; "se [?gra…] e"), parts of the dense blocks B25 and B28 (stamp 0011), a faded fold in run C2 (stamp 0013), a tear in run C5 (stamp 0014) - blocker: illegible
-- R9957: run B16 (stamp 0009, about 14 signs, no sentence under the key; Luo prints no cipher there), two figures with no value in run C2 ([43], [6]), the sign 7° and the 52/53 value in dinero - blocker: no-key-material
-- R9952: "paresce […]" (f. 13 bis v) and the last word after "scripto" (f. 14 bis r) - blocker: illegible
+- R9957: run 1 (a tear after "bien de"; "se [?gra…] e"), parts of the dense blocks B25 and B28 (stamp 0011, at the resolution of the DECODE photographs), a faded fold in run C2 (stamp 0013), a tear in run C5 (stamp 0014) - blocker: illegible
+- R9957: run B16 (stamp 0009, about 14 signs, no sentence under the key; Luo prints no cipher there), two figures with no value in run C2 ([43], [6]), the sign 7° and the 52/53 value in dinero - blocker: no-key-material (no second text in the doc. 169 key reachable: none on DECODE, searched 9 Dec 2026; Luo 2021's other doc. 169 letters not in this checkout and roderic.uv.es refused by the session network; workable once Luo's letters are at hand)
 - Closed 23 Oct 2026: R9957 Luo's text not in the repository (now read from the figures and the f. 274r decipherment); R9952 decipherment not transcribed (now transcribed and read)
 
 ## Escalation
 
-- [x] siblings: R9952 and R9957 separated (two unrelated letters)
+- [x] siblings: DECODE searched 9 Dec 2026 for other letters in the doc. 169 key (keyword search; records R9950-R9965): none. R9952 and R9957 separated (two unrelated letters in two ciphers; R9952 split to charles1543, 9 Dec 2026)
 - [x] clear-pages: R9957 pp. 16-18 glosses and decipherment found; R9952 ff. 10-14 decipherment found
 - [x] known-keys: Luo's key AGS Estado leg. 1.1.1 doc. 169 identified
 - [x] print: Luo 2021 p. 287 (R9957)
 - [x] key-rebuild: crib alignment on pp. 16-17 did not converge (21 Sept); not needed: the original key doc. 169 (Luo pp. 603-606) read the runs (23 Oct)
 - [x] retry: 23 Oct 2026 (b18): R9957 read from the figures with the doc. 169 key and the f. 274r decipherment; R9952 ff. 13-14 transcribed and read
+
+## Transcription doubts
+
+- run 1, "se [?gra…] e" (stamp 0001; signs 82 r ꝝ) - read: unread; checked: image (DECODE photograph at 1.6-2.4x), decode (no word under doc. 169), Luo's edition; stays a hole
+- run B16 (stamp 0009, about 14 signs: a# L+ 68 1 L ep ·64 4 ŧ# 31 U 9̲ | 50 ŧ+ n ep) - read: unread; checked: image, decode (no sentence), Luo (prints no cipher there); stays a hole, extent in words unknown
+- runs B25 and B28 (stamp 0011, dense blocks) - read: [?word] where partly carried; checked: image, decode, Luo; each [?word] stays marked
+- run C2 figures [43] and [6] (stamp 0013) - read: no value; checked: image, key (no such value in doc. 169), Luo; stay marked
+- sign 7° (a[?yu]da, cu[?yo]) and 52/53 in di[?ne]ro - read: as marked; checked: image, key, decode; not adopted as key changes
+- the f. 274r decipherment ("[?otra]", "[?efecto] […]", "Nasa[?u]", "[que]" under a blot) - read: as marked; checked: image; each stays marked

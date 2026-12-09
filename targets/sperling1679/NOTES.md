@@ -117,13 +117,34 @@ The target stays **in progress**: 5973 is under the bar, the positional values n
 not compared.
 
 
+## Round 31 (9 Dec 2026): code evidence, code 182 on the scans
+
+- **Code 182 on the scans.** Opened here at full size: 00108R line 2 (5871, "35.182.264"), 00101R line 2 (5872,
+  "22.182. huilket") and 00212R line 8 (5974, "182.113.11. elliest"). All three read 182 plainly, as he reports, so 182 =
+  *it* (from the glossed 00118L and 00150R) stands and `s{+ke}pp` in 5871 is a writer's slip. Gap closed.
+- **5973, 00208L line 10.** The "3" after 134 is written plainly ("134.3.183"): `fö{+r}` stays a hole (writer's slip).
+- **Evidence for the codes no gloss gives** (`code_evidence.py`, output `code_evidence.tsv`). Our script finds 34 such
+  codes in the readings (round 30 counted 35 by hand). For each it lists the key value, the nearest glossed codes on either
+  side and their values, whether the value sits between them in alphabetical order, and every word that uses it.
+  - 11 codes are used in two or more letters (3, 6, 100, 183, 193, 197, 207, 209, 235, 245, 263): the value makes sense
+    in each place, which is evidence beyond fitting (193 *ku* in *kunna*, *skule*, *kunne*, *kunde* across four letters).
+  - 23 codes occur in one letter only; their values are fitted to the text they are counted on.
+  - 5 values break the alphabetical order of their glossed neighbours (120 *ff* between 119 *fi* and 126 *fo*; 209 *lü*;
+    228 *me* between 227 *må* and 229 *mä*; 245 *of* between 244 *od* and 247 *ock*; 336 *gref* in the name block): each is
+    either a writer's or the key's irregularity, or a wrong value.
+  - In 5973 the affected words are *nägden* (137 *gd*, one letter only), *ju* twice and *pommerske* (183, 263, met elsewhere),
+    and `fö{+r}` (a hole already). Counting the single-letter words as holes would take 5973 to 47 of 51 (92.2%).
+- **Doublet principals.** No principal copy of 5973 (the doublet 00207R-00208L) was found in the volume thumbnails.
+
+The target stays **in progress**: 5973 is under the bar (48 of 51, 94.1%), the transcription is not compared with the
+images line by line, and the single-letter positional values stand on context only.
+
 ## Remaining gaps
 
-- Eighteen words with the writer's slips across the six letters (now including `s{+ke}pp` in 5871) - blocker: illegible
+- Eighteen words with the writer's slips across the six letters (now including `s{+ke}pp` in 5871; `fö{+r}` in 5973 checked on the image) - blocker: illegible
 - Guessed words (`[?så]`, `[?kos]`, `[?ut]sände`, `[?simmf]`, `[?mäckn]`, `[?däman]`) - blocker: open-codes
-- 35 codes used in the readings that occur in none of the glossed leaves sent (46 words marked sure depend on them): values from alphabetical position and context, evidence per code not yet set out - blocker: not-attempted
-- Code 182 = it on the scans of 00108R, 00101R and 00212R (his check), not opened here - blocker: not-attempted
-- Transcription not compared with the images here - blocker: not-attempted
+- 23 codes used in one letter only and given by no gloss (34 in all, `code_evidence.tsv`): their values are fitted to the text they are counted on; a further glossed System 3 leaf would test them - blocker: open-codes
+- Transcription not compared with the images here, apart from the lines named in rounds 28-31 - blocker: not-attempted
 
 ## Escalation
 
@@ -131,8 +152,9 @@ not compared.
 - [x] clear-pages: the clear Swedish around each passage is in his transcription; context only.
 - [x] known-keys: Lillieroot's 1694 syllabary (`lillieroot1694`) is a different table; not compared value by value.
 - [x] print: catalogue vetting of 8 Dec 2026, nothing found.
-- [ ] key-rebuild: the nine order breaks, 182 first.
-- [ ] retry: recount once marked reading files arrive.
+- [x] key-rebuild: 182 settled on the three scans (round 31); the codes no gloss gives set out with their evidence and order breaks (`code_evidence.tsv`, round 31).
+- [x] retry: recounted on his marked reading files (round 30); 5973 48 of 51, under the bar.
+- [ ] transcription: compare the six transcriptions with the images line by line (not attempted).
 
 ## Transcription doubts
 
@@ -145,10 +167,10 @@ From his file, settled between his two readers or on his enlarged crops; none ch
 - `273` vs `279` (5873, 00121L L32) - read: 273 (re in "lärer"); checked: decode, his two readers
 - `197` (5873, 00121L L36) - read: 197, a slip for 297 st in "til{+st}ånd"; checked: his enlarged crop, decode; a hole
 - `32` vs `92` (5973, 00208L L09) - read: 32 (p in "troupper"); checked: decode, his two readers
-- `3` (5973, 00208L L10) - read: 3 after 134, a slip for 34 r in "fö{+r}"; checked: his enlarged crop, decode; a hole
+- `3` (5973, 00208L L10) - read: 3 after 134, a slip for 34 r in "fö{+r}"; checked: image (round 31), his enlarged crop, decode; a hole
 - `15` vs `25` (5974, 00212R L02) - read: 15 (d in "danske"); checked: decode, his two readers
 - `93` vs `95` (5974, 00213L L06) - read: 93 (dä in "[?däman]"); checked: his enlarged crop, decode; the word stays a guess
-- `182` (5871 00108R L02, 5872 00101R L02, 5974 00212R L08) - read: ke in his key; checked: decode; conflicts with the readings, see above
+- `182` (5871 00108R L02, 5872 00101R L02, 5974 00212R L08) - read: 182 = it; checked: image (all three, round 31), glossed 00118L and 00150R
 
 ## Credits
 

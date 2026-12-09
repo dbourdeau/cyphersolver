@@ -1,5 +1,7 @@
 # Nicolas Potier de Blancmesnil → Duke of Nevers, "ce dernier juin" (BnF Français 3633, f. 24, no. 15)
 
+Status: attempted, open (16 Sept 2026; status line added 9 Dec 2026). Blocked at the ciphertext: BnF fr. 3633 f. 24 is not on Gallica or in DECODE, so nothing has been seen. Reopens with a reader's copy; then try the Potier-Nevers key of fr. 3987 f. 1.
+
 Session 2026-09-16. Blocked at the ciphertext.
 
 ## Source

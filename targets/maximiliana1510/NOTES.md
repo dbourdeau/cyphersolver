@@ -1,6 +1,6 @@
 # Maximilian I's envoys in cipher, 1510-1512 (Unsolved Catalogue 495)
 
-Status: in progress
+Status: in progress (write-up sweep, 9 Dec 2026: no write-up. The profile's fraction_read 0.99 is an estimate from line counts of how much of the ~2,100 cipher lines carries the contemporary interlinear gloss; none of that gloss and none of the glossed cipher is transcribed here, so no document can be counted against the read bar: 0 of 6 writers' documents have a reading file (de Burgo and Fürst: worksheets, not prose; de Laude and Gattinara: decoded, not read; Colla and the Modena letter: nothing transcribed). Of the unglossed residue: Fürst's 59 groups 40 read firmly, 13 in part, 6 open; the de Laude closing paragraph 17% firm; Gattinara's postscript lines 6 of 19 and 1 of 20 signs. The method is read from existing decipherment, so the next step is to transcribe the glosses and the cipher under them (AIS images, git-ignored, not in the repository).)
 
 HHStA Wien, RK Maximiliana: 24 reports catalogued as "Teilweise chiffriert" / "Chiffriert", plus three de Burgo
 siblings noted as glossed (25-2-25, 25-2-27, 25-1-36). The AIS IDs, dates, places and extents are in `items.json`;
@@ -73,7 +73,7 @@ glosses; Penn Libraries (colenda 81431-p35718d9c) holds 1512 letters incl. 13 fr
 - [ ] known-keys: none in DECODE or print found; still to try: ask Andreas Zajic / Herbert Krammer (Vienna), who work on ciphers in Maximilian I's circle; Penn colenda 81431-p35718d9c (de Burgo to Alberto Pio, 1512, some in code).
 - [ ] print: web searches (27 Oct) found no edition of these reports or their cipher; Regesta Imperii XIV printed volumes stop before 1510 and the online database was not searched; Tomokiyo has no Maximilian 1510 page found.
 - [x] key-rebuild: de Burgo/de Laude table 43 rows (control 15/17 letters, 88%), Gattinara 31 signs (control 8/9 then 5/8), Fürst 15 signs; Latin LM used to rank consonant skeletons only.
-- [ ] retry: unread groups retried after each pass (five passes on the Δ. paragraph); a retry after the remaining glossed lines are aligned is still to do.
+- [ ] retry: write-up sweep, 9 Dec 2026: not possible from the session (no AIS images in the repository, archivinformationssystem.at refused by the session's network). Unread groups retried after each pass (five passes on the Δ. paragraph); a retry after the remaining glossed lines are aligned is still to do.
 
 ## 14 Nov 2026 full-texts audit
 

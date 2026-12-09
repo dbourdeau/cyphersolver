@@ -1,6 +1,6 @@
 # kobe1918: Department of State cipher telegrams with the consul at Kobe, 30 Jan - 9 Feb 1918 (Red Code of 1876)
 
-Status: in progress (integration check, 14 Nov 2026: read in part, 109 of 111 tokens read (98.2%); K1, K2, K4 and K5 read, the groups they left open now found in the codebook, K3 read in part (25131 burgy 15761 = "Department's [telegram of] January 30, 5 p.m.: August", "lilum" begins the spelled name THYS..., the rest open). The K3 gap can still be worked from the codebook images in hand, so no page yet.)
+Status: read (write-up sweep, 9 Dec 2026: 109 of 111 code words (0.982); K1 28 of 28, K2 31 of 31, K4 28 of 28, K5 19 of 19, K3 3 of 5 under the short-text floor (fewer than 40 code words, 2 holes). The K3 holes stay open as two spelled code words; write-up docs/kobe1918.html. Earlier status, 14 Nov 2026: read in part, held back because spelling divisions 2-3 had not been tried for K3.)
 
 Contributor's status: read in part (K3: 2 of 5 groups unread; K1, K2, K4, K5 read) (contributed by Brice Dudout, Europe chiffree, with Claude Opus 5.5 agents). Not in the catalogue and not in leads.json; no DECODE record.
 Content EXISTING: the clear texts sit on the same file. What is new: the identification of the code and about 70 reusable group values.
@@ -20,18 +20,37 @@ Weber, Masked Dispatches (NSA) describes the ancestor of the date-time scheme (A
 
 ## Remaining gaps
 
-- K3 "lilum" letter 5 and "eo" (2 tokens) - blocker: not-attempted; "lilum" reads THYS with spelling division 1 and the key 25131 (codebook_check.tsv); spelling divisions 2 and 3 (pages 580-581, image 0578), other choices of key digits and a one-letter mutilation not tried. Frazer's letter of 12 Feb says the undated telegram made the meaning clear
-- K3's clear text (a Department copy) - blocker: not-attempted; the Department's file 763.72/8790-8802 and Frazer's despatch of 12 Feb (roll 81, 763.72/9242 on the image) are where it would be
-- 53 of the 76 values of key.tsv not yet compared with their codebook pages (23 compared, all agree) - blocker: not-attempted; the codebook images are online
+- K3 "lilum" past T H Y S, and "eo" (2 code words) - blocker: open-codes; spelling division 1 tried in every row with the key 25131 (codebook_check.tsv). Divisions 2 and 3 (pages 580-581, image 0578) and a one-letter mutilation are untried: the NARA image host (catalog.archives.gov) refused the 9 Dec 2026 write-up session. K3's clear text, if the Department kept one (763.72/8790-8802; Frazer's despatch of 12 Feb, roll 81, 763.72/9242 on the image), was not located. Frazer's letter of 12 Feb says the undated telegram made the meaning clear, so K3 most likely respells "Thyssen". K3 has 5 code words; with 2 holes it is read under the short-text floor.
+
+Not a gap in the reading, recorded for checking: 53 of the 76 values of key.tsv were not looked up on their codebook pages (23 were, all agree); every one of the 53 is also given by a clerk's clear text.
 
 ## Escalation
 
 - [x] siblings: the sweep of M367 rolls 80-88 found no other ciphered file in this affair; roll 79 (763.72/9001) not swept; roosevelt1903 uses the same codebook
 - [x] clear-pages: the clerks' clear texts of K1, K2, K4, K5 (roll 70) and Frazer's despatches of 7 and 12 Feb (roll 80 0619-0620, roll 81 0703) read
 - [x] known-keys: the Red codebook of 1876 (NARA T1171 roll 1) found online and used: 23 groups and spelling division 1 (integration check, 14 Nov 2026)
-- [ ] print: Weber 1979 (United States Diplomatic Codes and Ciphers) not seen
-- [n/a] key-rebuild: the key is a printed codebook
-- [ ] retry: K3 with spelling divisions 2-3 not yet tried
+- [x] print: Weber, Masked Dispatches (the date-time scheme's ancestor) and FRUS 1918 searched (nothing on the affair); Weber 1979 (United States Diplomatic Codes and Ciphers) not seen (restricted lending)
+- [n/a] key-rebuild: the key is a printed codebook, not rebuilt
+- [x] retry: 9 Dec 2026, decode.py rerun over the whole transcription: 99 of 100 number groups take a key value (53303, mutilated in transmission, is given by the clerk's clear text); K3's spelling divisions 2-3 could not be fetched (catalog.archives.gov refused by the session's network)
+
+## Transcription doubts
+
+The images are NARA M367 roll 80 images 0619 and 0621 and roll 81 images 0703-0706, enlarged with no overlay (integration check, 14 Nov 2026); the independent transcription is the contributor's (PR #561); the decode check is the codebook entry and the clerk's clear text.
+
+- 24338 (K2 group 21) - read: 24338; checked: image, decode, transcription; 6 or 8 on the image in the heavy typeface; the contributor read 24336 (Deceives); the codebook gives 24338 December, and the clear text has December.
+- 50352 (K2 group 29) - read: 50352; checked: image, decode, transcription; 3 or 5 on the image; the contributor read 50552 (Speaker); 50352 Some, as the clear text.
+- 23027 (K5 group 4) - read: 23027; checked: image, decode, transcription; 3 or 5 on the image; the contributor read 25027; 23027 Copied, as the clear text.
+- 31683 (K5 group 10) - read: 31683; checked: image, decode, transcription; 3/5 doubtful on the image; the contributor read 51685 (To supersede); 31683 Got, as the clear text.
+- 57371 (K5 group 1) - read: 57371; checked: image, decode, transcription; the contributor read 57571; the image has 57371, Your.
+- 40810 (K5 group 8) - read: 40810; checked: image, decode, transcription; the contributor read 40910; the image has 40810, Newspaper.
+- 48816 (K5 group 15) - read: 48816; checked: image, decode, transcription; the contributor read 49816; the image has 48816, Scotland (it removed the one inversion of the order test).
+- 41598 (K5 group 16) - read: 41598; checked: image, decode, transcription; the contributor read 41596 (Odiousness); the image has 41598, Of.
+- 53303 (K1 group 2) - read: 53303; checked: image, decode, transcription; as written on the image and by the contributor; one of the groups Frazer reports mutilated in transmission; the clerk's clear text has Thy (53033). Kept as written; no value from the key.
+- COPKY (K5, date-time word) - read: COPKY; checked: image, decode, transcription; the contributor's first OCR had COPY; COPKY on the image, 9 Feb 6 p.m., the date of K5.
+
+## Write-up (9 Dec 2026, sweep)
+
+Recounted from the key output: `decode.py` applies key.tsv to transcription.txt (`decryption_key.txt`), and `reading_key.md` sets the output out as sentences with the count. 109 of 111 code words; every telegram counts as read (K3 under the short-text floor), so the class is read and the K3 holes stay as open spelled code words. `outcome.texts` now lists the key output as the decryption and the clerks' clear texts as the decipherment of the time. Method kept as "read with known key" (the copies are marked "Red" and every group looked up (23 of 76) agrees with the codebook; the contributor's own route was the clear texts). Kept as a folder apart from roosevelt1903 (same printed codebook, different correspondence fifteen years apart); the two pages link each other. No DECODE record exists.
 
 ## Integration check (14 Nov 2026)
 
@@ -43,7 +62,7 @@ Verified for the maintainer before merging PR #561 (Brice Dudout). The PR carrie
 - **Order test.** With the corrected groups the 76 values are in perfect alphabetical order: concordance 1.000 (the PR: 0.9996 over 69 values, its one inversion was the misread 49816); best of 200 shuffles 0.598. Reproduced with an independent script; this tests the structure of a one-part code, not a reading.
 - **K3 and the spelling code.** The codebook's spelling code (pages 579-581) is the table roosevelt1903 used (rows chosen by the digits of the first number group; the rule reads that telegram's U A W C as K I E L, checked here on division 1). With 25131, rows 2 5 1 3, "lilum" gives T H Y S. Frazer's despatch of 12 Feb (roll 81 image 0703) says the undated telegram "made the meaning of the Department's original message of January 30 quite clear", and K1's mutilated groups were the name: K3 respells "Thyssen". M, E, O are unread.
 - **Count.** 111 tokens; read 109 (K3's "lilum", read only in part, and "eo" are holes): 98.2%, the contributor's figure; the groups the PR had read from the clears alone now have their codebook entries. Above 95%, but the K3 gap is workable (spelling divisions 2-3), so in progress, no page.
-- **Outcome method.** The Department's copies are marked "Red", and the Red codebook, applied here, gives every group; four of the five telegrams also have the clerks' clear texts, the existing decipherment the contributor used. Method set to "read with known key"; the PR had "key recovered based on adjacent plaintext" (69 values read off the clears), which describes the contributor's own route. To decide at write-up time.
+- **Outcome method.** The Department's copies are marked "Red", and the Red codebook, applied here, gives every group looked up (23 of 76); four of the five telegrams also have the clerks' clear texts, the existing decipherment the contributor used. Method set to "read with known key"; the PR had "key recovered based on adjacent plaintext" (69 values read off the clears), which describes the contributor's own route. To decide at write-up time.
 - **One key, one entry.** roosevelt1903 (Roosevelt to Hay, 1903) is read with the same codebook. The two are separate correspondences fifteen years apart sharing a printed departmental codebook; they are cross-referenced here and kept as separate folders for now. At write-up the owner decides whether the Red Code gets one entry. roosevelt1903's page says the codebook pages were not reachable: they are now (images listed above; 47372 Request checked on its page), so that page is owed a correction when it is next reviewed (not changed in this check).
 - **Prior art and duplicates.** Kobe, Frazer, Thyssen: nothing in catalogue.json, research/leads.json or targets (14 Nov 2026). Weber 1979 not seen.
 - **Checkers.** `_check_profile.py kobe1918`: valid. `_check_catalogue.py`: valid.

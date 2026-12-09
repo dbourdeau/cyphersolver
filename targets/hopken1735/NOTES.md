@@ -73,6 +73,24 @@ not kept here).
 The target stays in progress: the key is partial (codes still met for the first time in each new passage), and the volume
 has further cipher passages (images 43, 152, 165, 193, 234, 302 and others).
 
+## Round 31 (9 Dec 2026): the 131 bare tokens recounted against the frozen key
+
+His file `hopken_1735_00110_00112L_bare131.tsv` gives, for 22 spans, the groups, the output of the frozen 5 Dec key
+(`frozen_raw_decode`) and his word division. Compared here span by span:
+
+- 57 words by whitespace, 8 of them the ends of words begun in clear (`-llerad`, `-lige`, `-te`, `-nera`, `-ter`,
+  `-körde` ...); his "48 words" is counted another way, not reproduced here.
+- In 9 of the 22 spans the reading drops or changes letters that the frozen key gives, with no mark: *kiörde* left out
+  three times where 1616 (*rtkiörde*) stands for *rt* (*stort*, *wårt* twice); 1249 *klago* and 1512 *giö* read as *kla* and
+  *go* in *klagomål*; *swen* dropped in "honom härifrån. Han"; *sadeurs* dropped in "wid des hof så at"; *ändska* and
+  *sadeuh* dropped in "engelske ambassadeur"; 1093 *nsimam* read as a probable word in "hans [?1093] konung"; 1732, which is
+  not in the key, read *ry* in *ryske*.
+- So the 5 Dec key's long values (1616 *rtkiörde*, 1249 *klago*, 1015 *ftor* and others) were fitted to the glossed lines of
+  00110-00111 and need splitting before the bare spans can be counted as the key's output. His count of 47 of 48 sure is
+  not adopted; under the read bar each of these words is a hole until the key is revised and replayed.
+- Not done: a revised key file with the split values (his to send, or to be rebuilt here from the gloss), and the image
+  comparison.
+
 ## What stays open
 
 See Remaining gaps. A fair test is the next bare passage of the volume (leads id 1770 lists cipher lines at about images 43,
@@ -80,7 +98,8 @@ See Remaining gaps. A fair test is the next bare passage of the volume (leads id
 
 ## Remaining gaps
 
-- The bare spans of the other six images: decoded, not cut into words (00110-00112L now divided by the contributor, 47 of 48 words sure, not recounted here) - blocker: open-codes
+- The bare spans of the other six images: decoded, not cut into words (00110-00112L divided by the contributor; recounted round 31: in 9 of 22 spans the reading departs from the frozen key with no mark) - blocker: open-codes
+- The 5 Dec key's long fitted values (1616 rtkiörde, 1249 klago, 1015 ftor ...) need splitting and the bare spans replaying - blocker: not-attempted
 - Image 00170 (3 March 1736): 93 of 101 cipher words read with the frozen key, 6 words each with one code first met there, 2 holes - blocker: open-codes
 - Code values he marks by context only (rare codes shown in brackets in `avkodning_1735_nov17.txt`) - blocker: open-codes
 - The rest of volume I/9/20 (about 390 images, cipher at images 43, 152, 165, 193 and others) - blocker: not-attempted
@@ -92,6 +111,7 @@ See Remaining gaps. A fair test is the next bare passage of the volume (leads id
 - [x] siblings: `hopken1739` (R0003582) and `hopken1740` read here; key tables compared (58 of 122 shared groups the same).
 - [x] clear pages: the interlinear gloss of 00110-00111 is already used by the contributor's key (471 tokens).
 - [ ] known keys: none found beyond the sibling volumes; no Riksarkivet key volume checked.
+- [x] retry (round 31): the 131 bare tokens of 00110-00112L recounted against the frozen key; departures listed, count not adopted.
 - [x] retry: fresh held-out decode of image 00170 (3 March 1736) with the 5 Dec key unchanged, 248 of 258 groups valued, beats 1,000 shuffles (round 28).
 
 ## Credits

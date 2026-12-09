@@ -6499,6 +6499,22 @@
    "note": "Recovered from the bare cipher of the letter of 4 June 1677 by annealing with a 17th-century German language model and regularised to the shifted grid the annealer's output showed; applied unchanged to the letter of 9 June. Replayed by the project on all 1,716 groups; statistical test on a modern German model: pass."
   },
   {
+   "id": "k-sperling1677",
+   "label": "Göran Sperling's Swedish number table, Malmö 1677-1678 (System 2A): 27-131 in three blocks with a fixed step, 1 or I = och, word codes 170-198, nulls (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Viktor Kvant, with AI agents",
+   "year": 1677,
+   "note": "Rebuilt from the chancery's interlinear decipherments of two other Sperling dispatches in the same volume (R0003390 00028R, 21 Sept 1677; 00354L, 9 June 1678) and applied unchanged to three bare letters. Replayed by the project; statistical test on a modern Swedish model: pass."
+  },
+  {
+   "id": "k-sperling1678",
+   "label": "Göran Sperling's Swedish number table, Malmö July 1678 (System 2B): Carl Bonde's Paris table of 1674-1676 with its numbers lowered by 13, 12 or 11, numbers 6-179, one number a letter, a few doubled letters (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Viktor Kvant, with AI agents",
+   "year": 1678,
+   "note": "Matched to Bonde's table under the shift and confirmed on the chancery's interlinear decipherments of two later Sperling dispatches in the same volume (R0003391 00019L, 17 July 1678; 00020R, 24 July 1678); applied to three bare letters. Replayed by the project; statistical test on a modern Swedish model: pass."
+  },
+  {
    "id": "k-manderstrom1768",
    "label": "Christopher Manderström's Swedish syllabary, 1768: 55 three-digit values (row 1-9, column 01-29) in alphabetical order, separators 000 0x0 x0x xxx (key.tsv)",
    "kind": "rebuilt here",
@@ -6578,6 +6594,63 @@
    "year": 1478,
    "found": 2018,
    "note": "Numerals 3-77 as consonant-vowel syllables, homophonic letter signs and a dozen word codes (Tomokiyo 2018 Fig. 4; García Larragan 2026), checked on the glossed sibling C_CRAR/000001/0022; a few signs recovered here. targets/ferdinand1478/key_ferdinand1478.tsv."
+  },
+  {
+   "id": "k-delastelle1893",
+   "label": "Delastelle's 1893 challenge key: a trifid alphabet of 27 signs, rounds of 5,4 then 7 (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Brice Dudout, with Claude Opus 5.5 agents",
+   "year": 1893,
+   "note": "Recovered from the first sentence of the challenge, printed in clear, by treating the two rounds as one digit permutation; re-enciphers it exactly (111/111) and reads the second sentence (18 of 18 words). targets/delastelle1893/key.tsv."
+  },
+  {
+   "id": "k-delastelle1893-book",
+   "label": "Delastelle's printed trifid alphabets, Cryptographie nouvelle (1893): the fixed alphabet of p. 28 and the decimated alphabets of pp. 37-40",
+   "kind": "contemporary key",
+   "by": "F.-M. Delastelle",
+   "year": 1893,
+   "note": "The alphabets the brochure prints for its examples and exercises; exercises 1, 2, 6 and 7 decode with them."
+  },
+  {
+   "id": "k-jefferson-code15",
+   "label": "Jefferson's Code No. 15 (Jefferson and Thomas Pinckney, 1793), values rebuilt here",
+   "kind": "rebuilt here",
+   "by": "Andrew Beling, with AI agents",
+   "year": 1793,
+   "note": "206 graded values (92 sure, 15 probable, 97 unsure, 2 conflict) rebuilt from George Taylor Jr.'s and Jefferson's interlinear decipherments of Pinckney's letters of 5, 10 and 27 Apr 1793 and the State Department's clear file copy of Jefferson's letter of 1 Jan 1793; key v1, built from the April letters only, frozen under a FreeTSA stamp and tested on the 1 Jan sentence (33 of 37 keyed groups, p <= 0.001). The Jefferson Papers editors could not reconstruct significant portions. targets/jefferson1793/key.tsv."
+  },
+  {
+   "id": "k-kerlerec1759",
+   "label": "Kerlérec code book, rebuilt from the Marine clerks' decipherments",
+   "kind": "rebuilt here",
+   "by": "Andrew Beling, with AI agents",
+   "year": 1759,
+   "note": "Two-part numerical nomenclator of Louisiana's governor, used 1755-1762: 421 codes from the clerks' interlinear decipherments of twelve Kerlérec despatches (nos. 72, 86, 87, 91, 103, 135, 145, 194, 226, 228, 236, 245), held-out 237 of 253 on no. 228 with no value from Pusch's table (its 164 seed codes were cut with his table as the aligner's dictionary)."
+  },
+  {
+   "id": "k-pusch2008",
+   "label": "Pusch's reconstruction of Kerlérec's code book",
+   "kind": "scholar's key",
+   "by": "Donald E. Pusch",
+   "year": 1759,
+   "found": 2008,
+   "note": "Louisiana History 49:4 (2008), Table 2: 547 of about 700 entries. Used for the 11 groups of nos. 206, 207 and 215 that no clerk's pair covers, and as the aligner's dictionary in the first round."
+  },
+  {
+   "id": "k-grantham1778",
+   "label": "two-part code as used in 1778 (Grantham, Spain): preliminary partial table",
+   "kind": "rebuilt here",
+   "by": "Andrew Beling, with AI agents",
+   "year": 1778,
+   "note": "Built from the office's own decipherments of fifteen despatches of 1778 in TNA SP 94/205 (2,314 numbers, 1,209 distinct): 263 firm entries, 761 weak, 185 with no word; about one firm entry in three may be wrong. Not identified with a named code (printed codes K and L of 1759, SP 106/38-39, not seen)."
+  },
+  {
+   "id": "k-isabella1535-169",
+   "label": "Isabella of Portugal - Charles V cipher of 1535-38, AGS Estado leg. 1.1.1 doc. 169 (as reproduced by Luo 2021)",
+   "kind": "archive key",
+   "by": "the chanceries of Charles V and the Empress Isabella",
+   "year": 1535,
+   "note": "Homophonic letters, syllables as a consonant sign with a vowel mark or the numbers 32-91, code numbers 92-211 and graphic code signs, nulls (dotted signs, numbers from 212). Reproduced as images by Wanruo Luo, El lenguaje cifrado de Isabel de Portugal (thesis, Valencia 2021), pp. 603-606; summarised in targets/charles1536/texts/R9957_key169.md."
   }
  ],
  "links": [
@@ -9324,6 +9397,12 @@
    "note": "the 23 groups and the spelled letters read from the codebook entries, as the contributor reports"
   },
   {
+   "key": "k-redcipher1876",
+   "target": "kobe1918",
+   "how": "read unchanged",
+   "note": "the copies are marked Red; 76 group values (23 looked up on the codebook pages, all agreeing with the clerks' clear texts) and spelling division 1 for K3's THYS"
+  },
+  {
    "key": "k-anker1811",
    "target": "anker1814",
    "how": "rebuilt from",
@@ -10746,6 +10825,24 @@
    "note": "recovered from the ciphertext of both letters (4 June the training text, 9 June read with the frozen key); 8 nomenclator values probable"
   },
   {
+   "key": "k-sperling1678",
+   "target": "sperling1678",
+   "how": "rebuilt from",
+   "note": "Bonde's table shifted, confirmed on the glosses of 00019L and 00020R, applied to catalogue 5519, 5517 and 5518; codes 189 and 207 not in it"
+  },
+  {
+   "key": "k-bonde1676",
+   "target": "sperling1678",
+   "how": "adapted",
+   "note": "the Malmö table of July 1678 is Bonde's table with its numbers lowered by 11-13; Malcolm McBratney's key agrees on 101 of 116 values under the shift"
+  },
+  {
+   "key": "k-sperling1677",
+   "target": "sperling1677",
+   "how": "rebuilt from",
+   "note": "rebuilt from the glosses of 00028R and 00354L, applied to catalogue 5665, 5666 and 5704; codes 195 and 198 read from context"
+  },
+  {
    "key": "k-manderstrom1768",
    "target": "manderstrom1768",
    "how": "rebuilt from",
@@ -10804,6 +10901,54 @@
    "target": "ferdinand1478",
    "how": "adapted",
    "note": "the published key plus about ten signs recovered from the letter; 726 of 764 cipher words read (0.950)"
+  },
+  {
+   "key": "k-delastelle1893",
+   "target": "delastelle1893",
+   "how": "rebuilt from",
+   "note": "rebuilt from the given first sentence and applied to the second; replay 37 of 37 cipher words"
+  },
+  {
+   "key": "k-jefferson-code15",
+   "target": "jefferson1793",
+   "how": "rebuilt from",
+   "note": "rebuilt from the decipherments of the time; every word on the page is theirs, the key is checked against them and on the held-out 1 Jan 1793 sentence"
+  },
+  {
+   "key": "k-r2118",
+   "target": "haga1623-1628",
+   "how": "read unchanged",
+   "note": "the 1620 key fits all eight units of 1623-1628 with no change; no sign outside it occurs"
+  },
+  {
+   "key": "k-kerlerec1759",
+   "target": "kerlerec1759",
+   "how": "rebuilt from",
+   "note": "1,055 of the 1,068 groups of nos. 206, 207 and 215 decode with values the clerks wrote; 11 rest on Pusch's printed code book alone and 2 (codes 107, 209) have no value"
+  },
+  {
+   "key": "k-pusch2008",
+   "target": "kerlerec1759",
+   "how": "partial",
+   "note": "11 groups (9 codes) still rest on Pusch's printed values alone"
+  },
+  {
+   "key": "k-grantham1778",
+   "target": "grantham1778",
+   "how": "partial",
+   "note": "the text of No. 35 is the clerk's decipherment of 1778; the table gives 11 firm words of the 62 numbers in order (test A: 11 of 16 covered numbers, shuffled tables at most 6)"
+  },
+  {
+   "key": "k-vaudreuil1757-272",
+   "target": "montcalm1758i",
+   "how": "partial",
+   "note": "the frozen table decoded on the four letters Casgrain printed in code I: with clear cells only 67.2-74.2% of the words whole; the text is Casgrain's print of the period decipherment"
+  },
+  {
+   "key": "k-isabella1535-169",
+   "target": "charles1536",
+   "how": "read unchanged",
+   "note": "the 52 cipher runs of R9957 read sign by sign with the key; open: run B16, two figures with no value ([43], [6]), the sign 7° and 52/53 in dinero"
   }
  ],
  "sources": [
@@ -12619,6 +12764,14 @@
   },
   {
    "source": "s-cyphersolver",
+   "key": "k-sperling1677"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-sperling1678"
+  },
+  {
+   "source": "s-cyphersolver",
    "key": "k-manderstrom1768"
   },
   {
@@ -12648,6 +12801,20 @@
   {
    "source": "s-cyphersolver",
    "key": "k-zebid1898"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-delastelle1893"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-jefferson-code15"
+  },
+  {
+   "key": "k-kerlerec1759"
+  },
+  {
+   "key": "k-grantham1778"
   }
  ],
  "unlinked": {
@@ -12758,7 +12925,8 @@
   "karakhan1921": "Not solved: no key recovered or identified.",
   "sirtori1604": "No key involved: no key is published or held; Valle's 'papel' with the same cipher (shown to Philip II) is not found; only ciphertext-only substitution runs were made (no key rebuilt).",
   "wilkinson1789": "No key read the text: neither dictionary is identified, and the decoder only interpolates between the known values published by Chu, Valenti and Knight (2020); no key was rebuilt here.",
-  "likala1789": "No key: read from the chancery decipherment of the time on fol. 318; no key of this nomenclator is in the file and none was rebuilt."
+  "likala1789": "No key: read from the chancery decipherment of the time on fol. 318; no key of this nomenclator is in the file and none was rebuilt.",
+  "charles1543": "No key: read from the decipherment of the time on ff. 13-14 bis; the cipher (the Charles V-Prince Philip cipher, after Tomokiyo) is not in the repository and no values were rebuilt."
  },
  "tried": [
   {
@@ -14345,6 +14513,16 @@
    "key": "k-hpbk1896-systemb",
    "target": "zebid1898",
    "note": "run over HPBK 688 (decode_688_sysb_test.txt): 267 of 360 lookups, no coherent Ottoman word"
+  },
+  {
+   "key": "k-delastelle1893-book",
+   "target": "delastelle1893",
+   "note": "exhaustive search over the p. 28 alphabet and every decimated alphabet, with uniform, alternating and three-cycle groupings: no key reproduces the first sentence"
+  },
+  {
+   "key": "k-legation-code16",
+   "target": "jefferson1793",
+   "note": "Code No. 15 is not Code No. 16: no upstream key file shares eight of its commonest values (searched 27 Nov 2026)"
   }
  ]
 }
