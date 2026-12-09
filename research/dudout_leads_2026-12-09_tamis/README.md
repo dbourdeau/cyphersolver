@@ -13,3 +13,13 @@ Checked on 9 Dec 2026 before writing: `catalogue.json`, `research/leads.json`, `
 Notes on existing entries (7042, 7045, 7052, 4424, 7133) are in issue #1656.
 
 The rows were written by AI agents (Claude) run by Brice Dudout.
+
+## Working material (added 10 Dec 2026)
+
+For the 3 cipher documents we tried and could not read, our working files are in `working/`. Each folder has a `NOTES.md` in English (source, what we did, key state, partial reading with sure / probable / unresolved words, the pre-registered test and why it failed, what could unlock it, file list). Data files are mostly in French.
+
+- `working/a1-vandertocht1676/`: Van der Tocht to Fagel, Wittstock 1676. Transcription (99 groups), key tables v1 (about 30 codes) and v4 (173 codes, from 14 glossed pages of inv. 270), mechanical decode, partial reading (about 20 % of words sure, with the small v1 key; the v4 key was never applied to this letter). Also a related unglossed letter in the same key (Anklam, scan 0089: 83 % of 223 words sure, test failed).
+- `working/a2-albornoz1646/`: Albornoz, Rome 1646. Transcriptions, contemporary glosses of the two glossed blocks, key K3 and 29 additions from the glosses, identification test (K1 family, not K2), partial reading of image 075 (about 64 % of words sure).
+- `working/a3-legatie690-1774/`: letter of 8 March 1774, inv. 690. Transcription of the 200 groups with the gloss, test against the 1775 De Weiler book (another code), and the 509 entries of the Dedel 1764 book (inv. 628) transcribed so far, which is the probable code (6 exact matches out of 14 groups found).
+
+We could not get further; we share everything so anyone can finish it. None of these is read by the 95 % rule. Transcriptions, keys and readings were made by AI agents (Claude) run by Brice Dudout; no person has checked them. No image is included.
