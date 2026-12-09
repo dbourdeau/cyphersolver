@@ -38,8 +38,8 @@ three-letter groups (`xel` = en, `sat` = ma, `ab` = la), drawn signs (`TH` = a, 
 change a value (`91` que, `91:` qui; `bam` alguno, `bam'` alguna) and null signs written above a group that cancel
 it (`TRI`, `h4`, `END`). Sign names: `vandergalien/keyB/SIGNS.md`.
 
-Key B is not key A of 1629-1632 (`targets/santacruz1630/`, K6A): of the 46 signs both tables value, 2 agree (checked
-here: `11` = r in key B, a in K6A; `47` = re / mente; `91` = que / pa). Nor is it the 1634 key (`targets/santacruz1634/`:
+Key B is not key A of 1629-1632 (`targets/santacruz1630/`, K6A): of the 46 signs both tables value, 2 agree (`4` = a, `ed` = se; checked
+here); the rest differ: `11` = r in key B, a in K6A; `47` = re / mente; `91` = que / pa). Nor is it the 1634 key (`targets/santacruz1634/`:
 `42` = en, `16` = r there; de and y here).
 
 ## Key and how it was obtained
@@ -68,8 +68,8 @@ on a deciphered letter kept apart.
 ## Check made here (9 Dec 2026, maintainer review)
 
 - Images: PARES 12877458 frames 1-5, 36-38, 48-49 downloaded (not committed). Frame numbering matches the
-  contributor's (frame 48 = D.80, docket "SANTA CRUZ, C.51, D.80"). D.80 compared with the whole frame at reduced size: ten
-  lines, the line breaks and the groups legible at that size as transcribed; not checked sign by sign enlarged. D.75 p. 1 lines 1-9 compared with the image: as transcribed; the
+  contributor's (frame 48 = D.80, docket "SANTA CRUZ, C.51, D.80"). D.80 compared with the whole frame at reduced size: the clear address (top line cut), nine cipher
+  lines and the date, the line breaks and the groups legible at that size as transcribed; not checked sign by sign enlarged. D.75 p. 1 lines 1-9 compared with the image: as transcribed; the
   bar through some 4s, 44s and the AE sign is this hand's way of writing them (44 = do gives *creciendo*, *dudo*), not a
   cancellation.
 - Decryption: our own decoder (written here from the rules in `keyB/SIGNS.md` and `code/decode.py`'s docstring, not
@@ -77,11 +77,11 @@ on a deciphered letter kept apart.
   transcriptions: every line of the three `decryption.txt` files reproduced (89 + 55 + 10 lines).
 - Recount by cipher words from `words.tsv` (one row per word): D.61 648 sure, 14 emended, 126 unvalued code or
   unread, 4 clear rows; D.75 359 sure + 4 sure among the six words written twice, 55 inferred, 13 emended, 12 unvalued,
-  6 on a doubtful sign; D.80 78 sure, 11 inferred, 9 unvalued. These match `count.json`. Holes are counted one per word;
+  6 on a doubtful sign (on the 451-word basis with the repeated run: 56 inferred, 14 emended, 12, 6 = 88 holes); D.80 78 sure, 11 inferred, 9 unvalued. These match `count.json`. Holes are counted one per word;
   an unvalued code whose extent is not known counts as one word (the contributor's rule, same as ours).
 - Readings: `reading_es.md` read as sentences for all three; the Spanish holds where the words are sure.
 - Prior art: Lonchay, Cuvelier and Lefèvre, *Correspondance de la Cour d'Espagne sur les affaires des Pays-Bas*, II
-  (1927), p. 630 no. 1896 n. 1 and p. 635 no. 1909, calendar D.61 and D.75 (summaries from other witnesses, not the
+  (1927), p. 630 no. 1896 n. 1 and p. 635 no. 1909, calendar D.61 and D.75 (per the contributor; summaries from other witnesses, not the
   text); the 16 July date of D.75 comes from there. Not seen here (the PDF host refused the connection); taken from the
   contributor. No published text of the three letters is known to the contributor or to us; catalogue entries 4395,
   4396 and 4398 (6 Dec 2026) had none. Issue #183 (Michael Brackx, 28 Oct 2026) listed D.61, D.75, D.76, D.77 and D.80
@@ -101,10 +101,10 @@ the figure of record keeps them as holes, since the marks' function is not attes
 
 ## Remaining gaps
 
-- D.61: about 95 words with a nomenclator code that has no value in key B (172 ×7, Jug ×6, ac ×5, 13 ×5, sul, sam, faf ×4, sut, pin, elt, Lux, 183, 174 ×3 and about 45 single codes) - blocker: open-codes; never in an aligned pair of key B; the clear copies cited by the calendar (Brussels AGR, SEG reg. 205 fol. 64 ff.; AGS Estado leg. 2339) would give them, not consulted.
+- D.61: about 95 words with a nomenclator code that has no value in key B (172 ×7, Jug ×6, ac ×5, 13 ×5, sul, sam, faf ×4, and 44 other codes, 60 words) - blocker: open-codes; never in an aligned pair of key B; the clear copies cited by the calendar (Brussels AGR, SEG reg. 205 fol. 64 ff.; AGS Estado leg. 2339) would give them, not consulted.
 - D.61: 29 marked figures in the cost passage - blocker: open-codes; the arithmetic closes (above), the marks are not attested in a pair.
 - D.61: 14 emended words where the key gives a near-miss (unos/rnos, de/que, maestres/maestris ...) - blocker: needs-physical-access; only a clear copy can check them.
-- D.75: 55 words on values inferred from the grid, a mark or context, 12 unvalued codes (130, 113, 190, nul, Luc, Lin, Lin:, PI, pE, may, pat), 13 emended - blocker: open-codes; the clear copy cited by the calendar (AGR reg. 205 fol. 107 ff.) was not consulted.
+- D.75: 56 words on values inferred from the grid, a mark or context, 12 unvalued codes (130, 113, 190, nul, Luc, Lin, Lin:, PI, pE, may, pat), 14 emended (451-word basis) - blocker: open-codes; the clear copy cited by the calendar (AGR reg. 205 fol. 107 ff.) was not consulted.
 - D.75: 6 words on a doubtful sign or mark (`?16` ×2, `?4`, `fer^CAR` ×2, `?he^"`) - blocker: illegible; the marks' function is not known.
 - D.80: 11 words on inferred values (trate, reformación ×2, ajustalle, gente, presidios, también, gasta, otra, aviseis, vuestro) and 9 unvalued codes (ple, Jan, plu ×2, ven, faf, ilt, saf, vel) - blocker: open-codes; no clear counterpart of D.80 is identified.
 

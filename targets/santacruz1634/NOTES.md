@@ -28,8 +28,8 @@ signs (`Xeq`, `Punder` = e, `DEL`), with word codes (`Cshape` = cardenal) and ma
 (`targets/santacruz1632/`: `42` = de, `16` = y there; en and r here).
 
 `vandergalien/4401/key.json`: 191 signs, each with its evidence, every counted value graded D (aligned with a period
-decipherment): D.96 (marginal decipherment, PARES 12877555 frame 37), D.101/102, D.103/104 (frames 49-56), D.108,
-D.111/112, D.114/115 and D.121. D.113 itself is not among the sources (checked: no evidence line cites D.113 or frame 29).
+decipherment): D.96 (marginal decipherment, PARES 12877555 frame 37), D.101/102, D.103/104 (frames 49-56), D.108/110,
+D.111/112, D.114/115 and D.121/122 (PARES 12877672). D.113 itself is not among the sources (checked: no evidence line cites D.113 or frame 29).
 
 Outcome method: key recovered based on plaintext from external sources (decipherments of other letters of the same
 correspondence). No held-out test.
@@ -59,7 +59,7 @@ the group has two candidate values and no clean pair.
 
 ## Escalation
 
-- [x] siblings: D.96, D.101/102, D.103/104, D.108, D.111/112, D.114/115, D.121 aligned for the key. The undeciphered
+- [x] siblings: D.96, D.101/102, D.103/104, D.108/110, D.111/112, D.114/115, D.121/122 aligned for the key. The undeciphered
   sibling letters D.99 (24 July 1634, catalogue 4399) and D.107 (20 Aug 1634, catalogue 4400) were not tried; they hold
   no decipherment, so they cannot value the five codes.
 - [x] clear-pages: the letter is marked undeciphered; nothing on frame 29 but the clear address and date.
