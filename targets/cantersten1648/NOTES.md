@@ -128,6 +128,39 @@ volume I/5/18 and an image comparison are not done.
 
 The target stays **in progress**: letter 1 is under the bar until the draft is read and the seven groups are settled.
 
+## Round 32 (9 Dec 2026): his reading of letter 1 with the draft, checked on the images (PR #1636)
+
+Files: `contributor_kvant/r31_2026-12-09/` (`koncept_R0003212_verification.md`, `reading_009L_012L_13oct1648_v2.tsv`,
+README, SHA256SUMS).
+
+- **The groups with no word are nulls.** The letter table reads the names letter by letter: 86 107 95 10 45 35 64 is
+  *debregi* (De Bregi), 49 77 10 18 99 36 72 17 32 70 is *dörpangiou* (d'Arpajon). The codes around them (121 before De
+  Bregi, 128 111 before and 266 143 after d'Arpajon) and the codes 148 116 129, 297 148 2, 294 111 3 1, 140 622, 113 622
+  3 2, 153 280, 111 249 3 stand where neither the draft nor the clerk's gloss has a word. Round 31 here took 121, 128 and
+  266 for name codes; that was wrong, the names are spelled out beside them. Image R0003212_00010 (right) opened again:
+  the draft writes "Så är migh af 12[1 or 6]. 86. 107. 95. 10. 45. 35. 64." and "128. 111. 49. 77. 10. 18. 99. 36. 72. 17.
+  32. 70. 266. 143. sade när jagh 4. mijl härifrån staden ..." in Cantersten's hand, so these numbers were written as
+  numbers in the draft too, with no word for them. They are counted as nulls (no cipher word), as he proposes.
+- **The bare phrase on 009R lines 11-12.** Image R0003211_00009 (right) opened at full size: the clerk's gloss over
+  76? 48 10 34 42 17 64 83 reads "fijra mijle ifrån staden", not "sijst skijle från handhon" as in his transcription D,
+  and the line below has 43.37.34.12.45.7[3] (*staden*), not 43 37 37 12 45 78. So *fyra miil*, *härifrån*, *staden* and
+  *på vägen* are given by the gloss itself (misread in D) and by the draft. Letter 2's gloss is misread in D in the same
+  way (image R0003211_00032 right: "enkannerligen" not "nehmmerligen", "Gräntsar" not "Twänkar"; "att uthan" before
+  74 17 12 80 16 is clear text, so the [utan] of his running text is not supplied).
+- **Count of letter 1** (his file; replay exact against D, 1,858 groups, apart from the two clear phrases bracketed in D).
+  413 cipher words (the nulls are no longer words), 408 sure and 5 probable by his marking. Checked here word by word
+  against the key's output and the gloss column: seven words he marks sure are given neither by the key nor by the
+  gloss as transcribed (*inthet* from unthet, *på* from ph, *och* from roch, *är* from ur, *vänskap* from vänrkap,
+  *huaruthinan* from huaruåhinan, *upskiuta* from upsk[1720]t); they are counted as holes until the gloss over them is
+  read on the image. **401 read of 413 cipher words (97.1%)**: letter 1 is read.
+- **Letter 2** stays as counted in round 30: 63 read of 64 cipher words (98.4%), read.
+- **Volume I/5/17.** He reports images 00036 and 00039 to be clear German pages of the Warsaw election diary (fol. 601,
+  604), with no cipher. With the leads vetting (the only cipher of the volume is images 9-12 and 32), nothing else in the
+  volume is in this cipher.
+
+The target is finished: both letters read, the key recovered from the interlinear gloss, the open items scattered.
+Written up in round 32.
+
 ## Remaining gaps
 
 - Letter 1 (009_L-012_L): 28 holes of 433 words (19 unread, 9 probable), mostly single nomenclator codes above 115 with no gloss and no second occurrence; the draft gives no value for the name codes (121, 128, 266) - blocker: open-codes

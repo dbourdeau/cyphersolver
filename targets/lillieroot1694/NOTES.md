@@ -120,9 +120,24 @@ The readings stand as in round 28 (00322-00324 read from the writer's syllables;
 stays **in progress** until the opening leaf has been looked for and the rest of K 99 checked for the same table.
 
 
+## Round 32 (9 Dec 2026): Lillieroot's 1695 volumes are not digitized (PR #1636)
+
+File: `contributor_kvant/r31_2026-12-09/hollandica_1695_digitization_check.md`.
+
+- He lists Lillieroot's series in Diplomatica Hollandica, SE/RA/2109/I/24 (63 volumes, 1692-1703), with the 1695 volumes:
+  166 *Brev till Kungl. Maj:t*, 180 and 181 *Koncept*, 196 *Registratur*, 225 *Kopieböcker*, and reports that none is
+  digitized (Riksarkivet's linked data and IIIF collections).
+- **Checked here:** the Riksarkivet IIIF collections answer for I/24 (`FclwksQqj4QMX5UCzIzhAB`), I/24/166
+  (`0hXykzF3zCdLiCg6k8pV1G`, "166 Brev till Kungl. Maj:t", 1695), I/24/180 and I/24/181, each with an empty list of
+  images. `data.riksarkivet.se` was refused by this session's network proxy, so his linked-data record was not seen;
+  an empty IIIF collection is the archive's own published state, not a refusal here. So the opening leaf of 00323R,
+  if it survives, is in a volume that can only be read in Stockholm: **blocker needs-physical-access**.
+- Still open before a write-up: the rest of K 99 has not been paged for other passages in the same table (one key, one
+  entry). That is work that can still be done online (K 99 is digitized, A0073503). The target stays **in progress**.
+
 ## Remaining gaps
 
-- The opening leaf of the dispatch whose cipher part is 00323R: not in K 99 images 00305-00340 (his search); Lillieroot's despatches of 1695 in Diplomatica Hollandica not searched (sok.riksarkivet.se answers 403 to scripted requests; needs Chrome) - blocker: not-attempted
+- The opening leaf of the dispatch whose cipher part is 00323R: not in K 99 images 00305-00340 (his search); Lillieroot's 1695 volumes in Diplomatica Hollandica (SE/RA/2109/I/24/166, 180, 181, 196, 225) are not digitized (his check; IIIF collections empty, checked here 9 Dec 2026) - blocker: needs-physical-access
 - Two unread words on 00323R (1203 under an illegible gloss, 1903) and three read from alphabetical slots under faded gloss (1151, 1152/493, 1286) - blocker: illegible
 - The other pages of K 99 and of the collection that may use the same table - blocker: not-attempted
 - Items 1-21 against the clear lists: his comparison filed, not redone item by item here - blocker: not-attempted

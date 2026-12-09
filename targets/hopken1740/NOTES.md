@@ -581,7 +581,7 @@ text). On the page, "3 have a marked repair" and "23 carry a marked repair" now 
 - Reply continuation: places that do not give the expected word (tecon and insiconer: 1778 con where tenue and insinuer need 1774 nu, digits clear, twice; la l'accommodement), two doubtful digits read by sense (51L-04 g1, 52L-03 g11), 16 doubtful groups (51R-07 g3 1500? over 1300) - blocker: open-codes; misread digits or slips of the encipherer; "mal ha" now reads malgre with 1496 = gre
 - Reply continuation: the human check is self-reported and covers eight rows of 157 (50R-05, 51L-03, 51R-07, 52L-03, 52R-13, 53L-11, 54L-17, 54R-04); no second reader of the rest, and not run through _check_reading.py (checker share 0.56 earlier, shape reading) - blocker: needs-physical-access
 
-- Bare dispatches of 1/12 Sep 1741, I/9/27 images 93L-95L (issue #1589, round 29): values inferred from the bare context only (1539 sw, 1903 persien, 1772 scha, 1280 bri, 1893 sam, 1773 qua, 1136 sy), the groups 1886 1384 1415 and 1496 1282 1809 that give no word in 94R, and 1075, 1473, 1303 (no value) - blocker: open-codes; 19 holes in 246 words, the glossed runs of I/9/25-27 would settle most
+- Bare dispatches of 1/12 Sep 1741, I/9/27 images 90L-95L (issue #1589, rounds 29 and 32): values inferred from the bare context only (1539 sw, 1903 persien, 1772 scha, 1280 bri, 1893 sam, 1773 qua, 1136 sy and the other context-only groups of his provenance file), the groups 1886 1384 1415 and 1496 1282 1809 that give no word in 94R, and 1075, 1473, 1303 (no value) - blocker: open-codes; 99 holes in 754 words (round 32), his glossed leaves 8 and 134-136 would settle most; the six pages 90L-92R not yet in the texts or on the page
 
 ## Not part of this target (not worked)
 
@@ -756,3 +756,27 @@ president, dated "1/12 Sept. 1741".
 
 Gaps added: the context-only values above (open-codes; the glossed runs of I/9/25-27 would settle them); 1886 1384 1415
 and 1496 1282 1809 (two places in 94R that give no word), 1075, 1473, 1303 (no value) - blocker: open-codes.
+
+## Bare dispatch of 1/12 September 1741, all ten pages 90L-95L (PR #1636, round 32)
+
+Files: `kvant_1741sep/r31_2026-12-09/` (`bare_10pages_D.tsv` 1,825 groups; `glossed_part1.tsv`, `glossed_part2.tsv`, his
+transcription of the glossed leaves 8 and 134-136; `key_hopken_1741_provenance.tsv`; `reading_10pages_marked.tsv`, 754
+words; README, SHA256SUMS).
+
+- **Transcription.** The six new pages 90L-92R (1,228 groups) precede 93L as he said: one dispatch over 90L-93R, then
+  94R-95L. Lines 1 and 2 of 90L compared with the image here (IIIF, R0003636_00090): the 24 groups agree with his file.
+  Nothing else compared.
+- **Replay.** The reading's groups are the transcription's, dispatch by dispatch (the two files order 93L-93R and
+  94R-95L differently).
+- **Count** (`kvant_1741sep/count_r31.py`, output `.out`). His file: 640 sure, 54 context-only, 16 probable, 19
+  supplied, 25 holes. A context-only word is read here when every context-only group in it has a value confirmed in
+  `key_1741.tsv` (built from the 1740 glosses before his work) and the key gives the word: 15 such words (*tilrustningar*,
+  *underrättelse*, *ordres*, *slut*, *sluta* twice, *sluten*, *uti*, *tyckte*, *upskiuta*, *huru* twice, *andre*,
+  *contribuera*, *feck*). **655 read of 754 cipher words (0.869)**; by page 0.83 to 0.90; 93L-93R 133 of 148, 94R-95L 84 of
+  99 (round 29 had 140 of 148 and 87 of 98 from his earlier files, where some words were not yet marked). Under the bar:
+  read in part.
+- **His glossed leaves 8 and 134-136** are the glossed runs this folder's notes named as the material that would confirm
+  the context values. Not yet used here to extend `key_1741.tsv`.
+- **Not done this round:** the dispatch is not yet in `profile.json` texts or on the page; the readings of 90L-92R need a
+  running text and a translation, and the headline share a recount with the whole dispatch. The page is unchanged and
+  still describes 93L-95L as in round 29.
