@@ -1,5 +1,7 @@
 # Cardinal de Joyeuse → Villars, admiral de France, Rome, 15 February 1594 (BnF 500 de Colbert 33, f. 539)
 
+Status: attempted, open (16 Sept 2026; status line added 9 Dec 2026). Not deciphered: 358 tokens transcribed at glyph level; the letter-layer attack failed against matched controls, and no key or second letter in the same cipher was found.
+
 Session 2026-09-16. Fetched, transcribed at glyph level, attacked on the letter layer against three matched controls; **not solved**. Short-list candidate 5 of 2026-09-16
 ("Gallica figure-cipher siblings"), together with `targets/cocquet/` and Blancmesnil (see below).
 

@@ -1,5 +1,7 @@
 # D'Estaing -> Gérard, 30 April 1779 (Clements Library, Clinton Papers 64:14) — tracker item #14
 
+Status: no write-up (status line added 9 Dec 2026). Solved by others: James Zhou located the plaintext in the French archives and Satoshi Tomokiyo reports reconstructing the cipher from it (13 Nov 2026). The local September 2026 attempt read nothing and adds nothing.
+
 Ciphertext (cryptiana transcription, `destaing_cryptiana.txt`): 217 numbers, 105 distinct, max 597 — a ~600-element
 French code (letters/syllables/words), two blocks around a clear passage referring to "le plan envoyé dans les
 chiffres de la lettre … du 9 de mars dernier".

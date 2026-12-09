@@ -1,5 +1,7 @@
 # stubbs1700 — Letter in three ciphers to George Stubbs, University College, Oxford (SAL THO/57/127), c. 1698–1701
 
+Status: in progress (status line added 9 Dec 2026). Keys recovered from the ciphertext, one per page; 1,205 of 1,456 words sure (0.828), so under the read bar. One gap is still workable: a blind sign check of the probable words of pp. 1-2 against the images (see Remaining gaps and Escalation).
+
 Source: Society of Antiquaries of London, archives, THO/57/127 (Thorpe Bequest; THO/57 = original letters mainly to John Thorpe senior, 1684–1768). Catalogue: « Letter or letters in three different cyphers addressed to George Stubbs, University College, Oxford », 18th c. Images © Society of Antiquaries of London, read from its online catalogue (see Conditions of use of the images): **not distributed, no crop or derivative included**. Cite « Society of Antiquaries of London, archives ».
 
 ## Prior art
