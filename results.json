@@ -1612,14 +1612,6 @@
    ],
    "rows": [
     {
-     "target": "**Göran Sperling (Malmö) → Charles XI**, three short cipher passages, Riksarkivet, letters to the King from Skåne, Halland and Blekinge, SE/RA/1134/12/1/9 (R0003391), images 00008L, 00013R and 00016L (catalogue 5519, 5517 and 5518, removed; contributed by Viktor Kvant, issue #1568; not on DECODE)",
-     "date": "4, 11 and 13 July 1678",
-     "landed": "9 Dec 2026",
-     "extent": "partial (67 of 70 cipher words; 10 of 10, 15 of 15, 42 of 45)",
-     "result": "**Key found by Viktor Kvant to be Carl Bonde's Paris number table of 1674-1676 lowered by 11-13** (with AI agents), confirmed on the chancery's interlinear decipherments of two later Sperling dispatches in the same volume (00019L, 00020R) and applied to the three bare letters: numbers 6-179, one a letter, a few doubled letters. Checked here against Malcolm McBratney's independent Bonde key (101 of 116 values agree under the shift), replayed on every group, every cipher line compared with the scans, statistical test pass (−2.350 against −5.949 random, −2.850 shuffled refit). A rumour that Bohus had fallen from hunger, roads watched by the enemy, why 2,000 barrels of flour could not be milled, priests who help the enemy. Open: codes 189 and 207, which no gloss gives, and a word the writer left three letters short; the letter of 13 July stays under the bar.",
-     "where": "[`targets/sperling1678/`](targets/sperling1678/) · [write-up](https://cyphersolver.com/sperling1678.html)"
-    },
-    {
      "target": "**Göran Sperling (Malmö) → Charles XI**, three cipher letters, Riksarkivet, letters to the King from Skåne, Halland and Blekinge, SE/RA/1134/12/1/8 (R0003390), images 00007L-00006R, 00349R (doublet 00351R) and 00361R (catalogue 5665, 5666 and 5704, removed; contributed by Viktor Kvant, issue #1567; not on DECODE)",
      "date": "15 Aug 1677, 8 and 22 June 1678",
      "landed": "9 Dec 2026",
@@ -3745,6 +3737,14 @@
      "extent": "partial (148/166 groups firm)",
      "result": "**Dictionary code (page, column, Nth headword) in Entick's *New Spelling Dictionary*, deciphered with the London 1776 printing**, identified by Burnett (1917) and Tomokiyo; the printing and the counting rule fixed here (court = 108a9 rules out 1773). 148 of 166 groups firm, 14 doubtful, 4 unread; blind re-derivation 43/54; the old interlined decipherment on the received copies of letters 2–4 agrees in 63 of 72 comparable groups; three held-out gloss tests missed their 80% mark, mostly through misread figures. Charges against Franklin, Deane and Gérard; distrust of French troops. Open: 4 groups, received copies of letters 1, 5, 6 not found",
      "where": "[`targets/lee1779/`](targets/lee1779/) · [write-up](https://cyphersolver.com/lee1779.html)"
+    },
+    {
+     "target": "**Göran Sperling (Malmö) → Charles XI**, three short cipher passages, Riksarkivet, letters to the King from Skåne, Halland and Blekinge, SE/RA/1134/12/1/9 (R0003391), images 00008L, 00013R and 00016L (catalogue 5519, 5517 and 5518, removed; contributed by Viktor Kvant, issue #1568; not on DECODE)",
+     "date": "4, 11 and 13 July 1678",
+     "landed": "9 Dec 2026",
+     "extent": "partial (66 of 69 cipher words; 10 of 10, 15 of 15, 41 of 44; the plain figure 2000 not counted)",
+     "result": "**Read after matching with an external key**: Viktor Kvant (with AI agents) matched the letters to Carl Bonde's Paris number table of 1674-1676 lowered by 11-13 row by row, confirmed the shifts on the chancery's interlinear decipherments of two later Sperling dispatches in the same volume (00019L, 00020R) and applied the shifted table to the three bare letters: numbers 6-179, one a letter, a few doubled letters. Checked here against Malcolm McBratney's independent Bonde key (101 of 116 values agree under the shift), replayed on every group, every cipher line compared with the scans, statistical test pass (−2.350 against −5.949 random, −2.850 shuffled refit). A rumour that Bohus had fallen from hunger, roads watched by the enemy, why 2,000 barrels of flour could not be milled, priests who help the enemy. Open: codes 189 and 207, which no gloss gives, and a word the writer left three letters short; the letter of 13 July stays under the bar.",
+     "where": "[`targets/sperling1678/`](targets/sperling1678/) · [write-up](https://cyphersolver.com/sperling1678.html)"
     }
    ]
   },

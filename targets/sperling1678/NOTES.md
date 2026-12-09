@@ -67,9 +67,9 @@ reports the same. Bonde's key itself is in `targets/bonde1676` (read in part, co
 
 ## What stays open
 
-See Remaining gaps and the round 30 section below (10 Dec 2026), which supersedes the list that stood here.
+See Remaining gaps and the round 30 section below (9 Dec 2026), which supersedes the list that stood here.
 
-## Round 30 (10 Dec 2026): his reading files and glossed-leaf transcriptions (PR #1610)
+## Round 30 (9 Dec 2026): his reading files and glossed-leaf transcriptions (PR #1610)
 
 Files: `contributor_kvant/r29_2026-12-09/` (reading_5517.tsv, reading_5518.tsv, reading_5519.tsv, sperling2_glossed_A/B.tsv
 for 00019L and 00020R, README_r29.md, SHA256SUMS).
@@ -99,9 +99,10 @@ The target stays **in progress**: 5518 is under the bar, and the image compariso
   00019L and 00020R (whose code values his file gives); neither occurs again in the three letters. Images 00014 and 00015
   carry clear postscripts, not cipher, and the volume thumbnails show no second copy of 5518 (marked doublet). They stay
   open: no gloss gives them.
-- **The glossed leaves.** The key applied to his transcriptions of 00019L and 00020R gives the chancery's gloss line by
-  line (*försöria oss medh all nödtorft*, *landskronåochhelsingiorg* under "Landscrona och Helsingborg", *incommodera
-  eller hindra*), apart from scattered slips in his transcription of those leaves.
+- **The glossed leaves.** The key applied to his transcriptions of 00019L and 00020R (`replay/glossed_check.py`, output
+  `replay/glossed_check.out`) follows the chancery's gloss line by line (*försöriaosmedal* under "försöria oss medh all",
+  *landskronåochhel* / *singiorg* under "Landscrona och Helsingborg", *incommod* / *eraelerhlndra* under "incommodera eller
+  hindra"), apart from scattered slips in his transcription of those leaves.
 - **Texts.** `build_texts.py` writes key.tsv, transcription, decryption and reading files from his files; the replay
   (`docs/_replay.py sperling1678`) reproduces the readings with every difference marked (66 of 67 words exact, the
   other `cons[erv]era`). Statistical test (`docs/_validate.py`, sv-modern): -2.350 against -5.949 for random keys and
@@ -109,14 +110,15 @@ The target stays **in progress**: 5518 is under the bar, and the image compariso
 - **Other letters.** Further Sperling dispatches of July-October 1678 in R0003391 in the same table, if any, are new
   leads, not gaps in these three letters.
 
-Count: 5519 10 of 10, 5517 15 of 15, 5518 42 of 45 (93.3%; the figure 2000 counted as a word): 67 of 70 (95.7%). 5518 is
+Count (claims review, 9 Dec 2026): 2000 is written as a plain number among the cipher groups, with no key value, and is
+not counted as a cipher word. 5519 10 of 10, 5517 15 of 15, 5518 41 of 44 (93.2%): 66 of 69 (95.7%). 5518 is
 under the bar and too long for the short-text floor. Every remaining hole now has an outside blocker (two codes no gloss
 gives, three letters the writer left out), so the target is **read in part** and written up.
 
 ## Remaining gaps
 
 - Codes 189 and 207 before "2000 tunnor miöl" (5518) - blocker: open-codes; not in Bonde's key or on the glossed leaves 00019L and 00020R, and used nowhere else
-- `cons[erv]era` (his `conser{+v}era`) in 5518 - blocker: illegible; checked on 00016L line 13, the writer's seven groups give consera with no gap, and no second copy was found
+- `cons[erv]era` (his `conser{+v}era`) in 5518 - blocker: illegible; legible but written wrong (00016L line 13: the seven groups give consera with no gap, three letters left out); no second copy
 
 ## Escalation
 
@@ -125,7 +127,7 @@ gives, three letters the writer left out), so the target is **read in part** and
 - [x] known-keys: Bonde's table (`targets/bonde1676/key.tsv`) compared under the shift: 101 of 116 values agree; it has no codes 180-240.
 - [x] print: catalogue vetting of 8 Dec 2026, nothing found.
 - [x] key-rebuild: codes 189 and 207 sought in Bonde's key and the glossed leaves (round 31); no value found. Sense alone would be a guess (a quantity or a place before "2000 tunnor miöl").
-- [x] retry: recounted on his marked reading files (round 30) and after the image comparison (round 31): 67 of 70.
+- [x] retry: recounted on his marked reading files (round 30) and after the image comparison (round 31): 66 of 69, with 2000 not counted.
 
 ## Transcription doubts
 
