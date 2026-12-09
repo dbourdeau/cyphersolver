@@ -144,6 +144,33 @@
     "key matching"
    ],
    "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "sibling key",
+   "what": "Sibling search for the 15 unvalued codes and the barred 18, 5, 28 in the glossed Jessen duplicates of 261461: contact sheets of the unit (every 12th image, every image 1-48), then images 9, 10, 21, 23, 24, 30 and 38 read group by group (13 half-pages, about 400 glossed groups). None of the codes occurs. Unit 261420 (1705) sampled (contact sheet every 20th image, image 21 in part): glossed in the same key, not searched further.",
+   "technique": [
+    "plaintext matching"
+   ],
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "key from source",
+   "what": "Gloss on 261461 image 24 left (frame 48926674): 1036.2.804 'secrete correspondence', so 1036 = secret, replacing the contributor's 'separat' taken from 4936; articuli secreti, articulos secretos, secretis articulis. Also 930 glossed 'proposition' (image 38 right), placing 934 in the propos- range (not counted).",
+   "technique": [
+    "plaintext matching"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "reading",
+   "what": "Retry: decryption, reading and translation regenerated with 1036 = secret; recount unchanged at 445 read of 482 cipher words (92.3%).",
+   "technique": [
+    "key matching"
+   ],
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -184,7 +211,7 @@
    {
     "item": "unvalued codes 538, 30, 934, 322, 781, 1032 (x2), 189, 195, 86, 567, 188, 198, 190, 738",
     "blocker": "open-codes",
-    "detail": "not in the 261461 glosses used; the other glossed Jessen despatches (rest of 261461, unit 261420 of 1705) not yet searched"
+    "detail": "not in the 261461 glosses the contributor used (images 116-125) nor in 13 glossed half-pages of 261461 read here (images 9, 10, 21, 23, 24, 30, 38); the other glossed pages of 261461 (1704) and 261420 (1705) not read"
    },
    {
     "item": "four probable words (foedera, eorum, foederis, istarum)",
@@ -217,9 +244,9 @@
      "grade": "A",
      "by": "Claude (AI agent), maintainer review round 30",
      "date": "2026-12-09",
-     "note": "Coherent treaty Latin clause by clause; holes scattered (37 in 482 cipher words), the densest in the separate articles where the place-name codes 188-198 are open."
+     "note": "Coherent treaty Latin clause by clause; holes scattered (37 in 482 cipher words), the densest in the secret articles where the place-name codes 188-198 are open."
     },
-    "summary": "Jessen's own encipherment of a draft treaty between Frederick IV of Denmark and Augustus II with the Republic of Poland, sent with his despatch of 16 August 1704 from Cracow: earlier treaties renewed, Denmark to declare war on Charles XII after three months if mediation fails, no separate peace, Prussia to be invited to accede and the Tsar's guarantee sought; separate articles bind each side to fight on until Poland recovers its lands and Denmark its provinces lost to Sweden."
+    "summary": "Jessen's own encipherment of a draft treaty between Frederick IV of Denmark and Augustus II with the Republic of Poland, sent with his despatch of 16 August 1704 from Cracow: earlier treaties renewed, Denmark to declare war on Charles XII after three months if mediation fails, no separate peace, Prussia to be invited to accede and the Tsar's guarantee sought; secret articles bind each side to fight on until Poland recovers its lands and Denmark its provinces lost to Sweden."
    }
   ],
   "key_file": "key_jessen1704.tsv",
