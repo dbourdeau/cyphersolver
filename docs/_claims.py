@@ -111,9 +111,9 @@ def fetch():
     """Open claim issues and open pull requests, from gh; None when gh is unavailable."""
     cols = 'number,title,body,author,createdAt,updatedAt,url'
     try:
-        # by the form's label, and by its title, since GitHub applies a form's label only once the repository has it
-        try: issues = _gh(['issue', 'list', '--state', 'open', '--label', 'claim', '--limit', '200', '--json', cols])
-        except RuntimeError: issues = []
+        # by the form's label, and by its title (a claim opened without the form). A token that cannot read issues makes
+        # the label query fail, while the title search would quietly come back empty: treat that as no answer, keep the cache
+        issues = _gh(['issue', 'list', '--state', 'open', '--label', 'claim', '--limit', '200', '--json', cols])
         seen = {i['number'] for i in issues}
         issues += [i for i in _gh(['issue', 'list', '--state', 'open', '--search', 'in:title "Working on"', '--limit', '200', '--json', cols])
                    if i['number'] not in seen and (i.get('title') or '').lower().startswith('working on')]
