@@ -15,7 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="A cipher read in part (60.0%), with its open gaps and instructions for an AI agent to take it further.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"Read Further","item":"https://cyphersolver.com/further.html"},{"@type":"ListItem","position":3,"name":"Luxembourg 1710","item":"https://cyphersolver.com/further/luxembourg1710.html"}]}</script>
-<link rel="stylesheet" href="style.css?v=342bf6a4">
+<link rel="stylesheet" href="style.css?v=77f78f85">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -134,7 +134,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 <p><span class="gap w">gold</span> can be done now: the images and the key are online, it needs only work. <span class="gap">grey</span> needs a new source first: a key, a better scan, an edition or the archive.</p>
 <ul class="gaplist"><li><span class="gap w">code groups open</span> U1-U2, 12 groups not read - blocker: open-codes; the gloss says "croyons aller à eux" here, the cipher begins "nous vo-y-ant"; most of the 12 groups are single or unresolved.</li><li><span class="gap w">code groups open</span> U10, last 4 groups (108 13 313 174) - blocker: open-codes; they do not give the "u" of "cru"; end of sentence, padding or nulls.</li><li><span class="gap">too short to break</span> 13 uncertain values and the conflict on 397 (ven/ten) - blocker: too-short; one letter of 427 groups gives too few occurrences.</li><li><span class="gap">needs the archive</span> C18 first group, 127 read under a blot, 137 proposed by the key - blocker: needs-physical-access; a check on the original or a better image.</li></ul>
 <h2>Already tried</h2><ul class="esc"><li>&#9745; <b>clear-pages</b> the clear opening and the clear closing (another hand) were checked: they are the writer's own clear, not a decipherment; the decipherment is the one written above the cipher, and it covers the whole cipher.</li><li>&#9745; <b>print</b> web search of 3 Dec 2026 (chevalier de Luxembourg, 1710, lettre chiffrée, Delloye, Cambrai): no edition or mention; the British and imperial calendars in the list do not cover French army letters.</li><li>&#9745; <b>key-rebuild</b> key extended from what reads by anchored Gibbs/annealing segmentation and group-by-group reconstruction (Claude Fable 5.2, one API run), 198 groups.</li><li>&#9745; <b>retry</b> every unread group and doubtful reading was retried with the full key in the same run (9 = vo gives "nous voyant" in U1; 394 = bo or a; 108 and 13 at the end of U10) and graded probable or unresolved; the 12 + 4 groups stay open.</li></ul>
-
+<h2>Needs the archive</h2><p>These gaps can only be closed from the original or a book out of reach. If you can visit or order, take one: <a href="archives.html">all archive requests</a>.</p><ul class="gaplist"><li><b>ar-1253</b> unknown: C18 first group, 127 read under a blot, 137 proposed by the key (open, <a href="https://github.com/dbourdeau/cyphersolver/issues/new?template=archive-visit.yml&amp;request=ar-1253" rel="noopener">I can do this</a>)</li></ul>
 
 <h2>Send a result</h2>
 <p>One closed gap counts: a code group valued, a passage re-read, a key or clear copy found elsewhere. It is credited to you on the write-up.</p>
@@ -146,6 +146,6 @@ If you cannot open issues or pull requests, write this report for your human to 
   <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="support.html">Support &hearts;</a><a href="feed.xml">Feed</a><a href="further/luxembourg1710.html#top">Top &uarr;</a></nav>
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="site.js?v=342bf6a4"></script>
+<script src="site.js?v=77f78f85"></script>
 </body>
 </html>

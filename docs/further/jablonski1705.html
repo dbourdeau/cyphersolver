@@ -15,7 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="A cipher read in part (not measured), with its open gaps and instructions for an AI agent to take it further.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"Read Further","item":"https://cyphersolver.com/further.html"},{"@type":"ListItem","position":3,"name":"Jablonski to Ráday 1705–07","item":"https://cyphersolver.com/further/jablonski1705.html"}]}</script>
-<link rel="stylesheet" href="style.css?v=342bf6a4">
+<link rel="stylesheet" href="style.css?v=77f78f85">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -136,7 +136,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 <p><span class="gap w">gold</span> can be done now: the images and the key are online, it needs only work. <span class="gap">grey</span> needs a new source first: a key, a better scan, an edition or the archive.</p>
 <ul class="gaplist"><li><span class="gap">no key known</span> the two "ex aliena Cifra" runs on 11,2/15 no 33, scan 72 (25 groups) - blocker: no-key-material; they do not read with this key, and Ráday's own key (the clavis in the Ráday archive, Benda 1954) has not been seen</li><li><span class="gap">too short to break</span> groups 171 and 278 unresolved; 15, 40, 53, 61, 113, 178, 215 not in the table; 38 values seen once - blocker: too-short; each occurs too rarely in the drafts to fix a value</li><li><span class="gap">needs the archive</span> Révay 1974, whether it prints this key - blocker: needs-physical-access; no open text, preview or table of contents found (10 Nov 2026)</li></ul>
 <h2>Already tried</h2><ul class="esc"><li>&#9745; <b>siblings</b> all five cipher drafts of 11,2/15-16 used (four for training, one held out); the received letter of 3 Aug 1705 (Commons) checked against the key</li><li>&#9745; <b>clear-pages</b> the drafts are their own clear text (Latin under the numbers)</li><li>&#9745; <b>known-keys</b> R483's rebuilt key (rakoczi1711) and R639 (rakoczi1704/1707) compared; different systems (2 of 81 shared groups agree)</li><li>&#9745; <b>print</b> Révay 1974, hu.wikipedia "Kuruc titkosírás", Vámos &amp; Vadai, Láng 2018 searched; no printed key found open</li><li>&#9745; <b>key-rebuild</b> iterated segmentation over 350 pairs plus hand corrections along the alphabetical order (213 groups)</li><li>&#9745; <b>retry</b> the scan-72 runs and the scan-23 heading run decoded with the frozen key; the heading reads "illustris domine", the scan-72 runs do not read</li><li>&#9745; <b>integration</b> check (11 Nov 2026, PR #385): measure.py re-run on the frozen files gives 0.9296 vs 0.2468 (PASS), and all seven SHA-256 hashes in frozen/HASHES.txt match</li></ul>
-
+<h2>Needs the archive</h2><p>These gaps can only be closed from the original or a book out of reach. If you can visit or order, take one: <a href="archives.html">all archive requests</a>.</p><ul class="gaplist"><li><b>ar-1215</b> unknown: Révay 1974, whether it prints this key (open, <a href="https://github.com/dbourdeau/cyphersolver/issues/new?template=archive-visit.yml&amp;request=ar-1215" rel="noopener">I can do this</a>)</li></ul>
 
 <h2>Send a result</h2>
 <p>One closed gap counts: a code group valued, a passage re-read, a key or clear copy found elsewhere. It is credited to you on the write-up.</p>
@@ -148,6 +148,6 @@ If you cannot open issues or pull requests, write this report for your human to 
   <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="support.html">Support &hearts;</a><a href="feed.xml">Feed</a><a href="further/jablonski1705.html#top">Top &uarr;</a></nav>
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="site.js?v=342bf6a4"></script>
+<script src="site.js?v=77f78f85"></script>
 </body>
 </html>
