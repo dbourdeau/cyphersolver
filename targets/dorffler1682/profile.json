@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "dorffler1682",
-  "title": "Simon Dörffler (Kraków) to King Charles XI of Sweden, 6 December 1682: a numeric despatch read with Dörffler's original key (Riksarkivet 19/100, catalogue 1772)",
+  "title": "Simon Dörffler (Kraków) to King Charles XI of Sweden, 6 December 1682: two pages of a numeric despatch (images 303 and 304, right) read with Dörffler's original key (Riksarkivet 19/100, catalogue 1772)",
   "documents": [
     {
       "id": "1682-12-06",
@@ -37,6 +37,42 @@
         "source": "Riksarkivet IIIF image R0003594_00304 (high-resolution crops)",
         "image_quality": "good",
         "notes": "23 numeric lines; counted by removing the {clear} bridges and splitting on dots (268 groups, 100 distinct). Not compared with the images by a person. A second blind pass by a separate AI session on fresh crops reproduced all 23 lines (VERIFY.md); doubtful digits: line 1 (15 on the image, 16 transcribed), line 10 (165 or 105), line 19 (34 or 54), lines 12-13 (105 or 103)."
+      }
+    },
+    {
+      "id": "1682-12-06-p303",
+      "read": "read",
+      "shelfmark": "Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/100 (R0003594), image 303 right (cipher, 27 lines); the despatch runs on over image 304 (the right page read as document 1682-12-06 here) and is dated on image 305 left; catalogue 1772",
+      "date": "1682-12-06",
+      "year": 1682,
+      "country": "Poland",
+      "route": "Simon Dörffler (Swedish resident, Kraków) -> Charles XI",
+      "places": {
+        "from": "Cracow",
+        "to": "Stockholm"
+      },
+      "language": "German",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "A contemporary Stockholm chancery decipherment above the cipher lines of image 303 (read loosely by the blind readers: Plenipotenti..., Brandenburgische Envoyé Mons., frey und offentlich debitiret, triple alliance zwischen dem Kayser, Frantzösische Minister Sebeville). Not transcribed as a text here; the readers' versions are in work/blind/.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 352,
+        "distinct": 104,
+        "unit": "code groups",
+        "measured": true,
+        "file": "p303/transcription_1682-12-06.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF image R0003594_00303 (full size, 3616 x 2676), right-hand page",
+        "image_quality": "good",
+        "notes": "27 lines, 352 groups. Two blind AI passes of the whole page agreed on 332 of 352 groups; a third read the 15 disputed lines; the majority text was frozen and hashed before decoding (work/transcription.txt). A fourth blind pass on a wider crop re-read the line starts at the binding. A person read 15 doubted places from crops (work/human.tsv); the other groups were not compared with the image by a person. See VERIFY.md."
       }
     }
   ],
@@ -96,14 +132,19 @@
     "human_role": "minimumnz (contributor) directed the AI sessions that transcribed the cipher, applied the key, read and translated the despatch; the 2 Dec 2026 maintainer note in research/dudout_dorffler1773/original_key/README.md named the key as held and the despatches as open for a reading with it.",
     "tools": [
       "decode.py (key application)",
-      "IIIF crops of the Riksarkivet images"
+      "IIIF crops of the Riksarkivet images",
+      "decode.py (key application, copied from targets/dorffler1682)",
+      "work/verify.py (hash, edits, word list and counts)",
+      "sign_check.py from aaymeloglu/unsolved-ciphers (crops for a person's check)",
+      "IIIF image from Riksarkivet"
     ],
     "models": [
       "OpenAI Codex (AI sessions of the contributor minimumnz: transcription, decoding, reading, blind second pass)",
-      "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 20) (profile, replay of decode.py, reading review)"
+      "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 20) (profile, replay of decode.py, reading review)",
+      "Claude (Claude Code sessions of the contributor: four blind transcription passes, decoding, reading, translation)"
     ],
     "first_date": "2026-12-06",
-    "last_date": "2026-12-07"
+    "last_date": "2026-12-09"
   },
   "solution": [
     {
@@ -147,13 +188,52 @@
         "key matching"
       ],
       "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "access",
+      "what": "Image 303 right (PR #1561): Image R0003594_00303 fetched at full size from the Riksarkivet IIIF service; the right-hand page holds 27 cipher lines with the clerk's interlinear decipherment.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "transcription",
+      "what": "Image 303 right (PR #1561): Two blind AI passes of the page (332 of 352 groups alike), a third on the 15 disputed lines; majority rule fixed beforehand; text frozen and hashed before any decoding. A fourth blind pass on a wider crop for the line starts at the binding.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "key from source",
+      "what": "Image 303 right (PR #1561): Mike German's transcription of the original key (key.tsv, as in targets/dorffler1682) applied unchanged by decode.py to the 352 groups; the output reads as German between the clear words.",
+      "technique": [
+        "key matching"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "reading",
+      "what": "Image 303 right (PR #1561): German reading and English translation: Dörffler reports Oxenstierna's news from Vienna that the Imperial ministers gave out a triple alliance of the Emperor, Sweden and Poland as concluded, alarming the French minister Sébeville, while Zierowsky keeps the Polish talks secret. 122 cipher words: 110 as the key gives them, 6 with a one-digit slip, 6 holes.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "what": "Image 303 right (PR #1561): A person read 15 doubted places from crops without candidate readings (work/human.tsv): two reader alternatives confirmed (96, 346), three slips and two holes confirmed as written, one proposed reading (215, und) not confirmed and dropped.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "what": "Round-28 maintainer review of PR #1561: p303/work/verify.py passes (hash, edits, word list, counts); image R0003594_00303 viewed at full size (Riksarkivet IIIF): the clerk's interlinear decipherment confirms the probable reader alternatives and [An]; the six slips meet the 14 Nov one-digit rule; the page merged into this target as document 1682-12-06-p303 (same despatch, same key).",
+      "result": "worked"
     }
   ],
   "outcome": {
     "class": "read",
     "key": "recovered",
     "method": "read with known key",
-    "method_basis": "Dörffler's original key (Riksarkivet Chifferklaver vol. 3, III:20), transcribed by Mike German and held here since 2 Dec 2026, applied to a new transcription of the cipher on image 304; the key was already recorded against catalogue 1772 (vetting.key_held).",
+    "method_basis": "Dörffler's original key (Riksarkivet Chifferklaver vol. 3, III:20), transcribed by Mike German and held here since 2 Dec 2026, applied to a new transcription of the cipher on image 304; the key was already recorded against catalogue 1772 (vetting.key_held). The same key, unchanged, reads the right page of image 303 (PR #1561).",
     "first_break": false,
     "contribution": [
       "transcription"
@@ -184,6 +264,14 @@
         "date": "2026-12-07",
         "source": "https://github.com/dbourdeau/cyphersolver/pull/1439",
         "published": false
+      },
+      {
+        "who": "aymeloglu",
+        "role": "solution",
+        "note": "image 303 right: transcription (352 groups, four blind AI passes), decipherment with the original key, German reading and English translation; worked with Claude; a person's check of 15 doubted places (PR #1561)",
+        "date": "2026-12-09",
+        "source": "https://github.com/aaymeloglu/unsolved-ciphers/tree/main/dorffler-1682",
+        "published": true
       }
     ],
     "texts": [
@@ -208,13 +296,36 @@
           "reader_kind": "model",
           "note": "Read the German as sentences against decryption and key: it construes throughout (Ombrage, Eclat, tout de bon, per indirectum, rebus sic stantibus, Goniec) and agrees with the interlinear gloss on image 304 as far as legible at 1600 px. Not seen: the digits of line 1 at full size and image 305 (the date and the clear closing)."
         }
+      },
+      {
+        "doc": "1682-12-06-p303",
+        "label": "6 December 1682, cipher on image 303 right (27 lines)",
+        "transcription": "p303/transcription_1682-12-06.txt",
+        "decryption": "p303/decryption_1682-12-06.txt",
+        "reading": "p303/reading_1682-12-06.md",
+        "translation": "p303/translation_1682-12-06.md",
+        "language": "de",
+        "state": "read",
+        "summary": "Dörffler finds it thought-provoking that the Imperial resident Zierowsky keeps the negotiation of an alliance with Poland so secret, while Count Oxenstierna reports from Vienna that the Imperial ministers, when the Brandenburg envoy was there, openly gave out a triple alliance of the Emperor, Sweden and Poland as concluded, which alarmed the French minister Sébeville; he notices the same way of acting at the Polish court.",
+        "read_share": 0.951,
+        "cipher_words": 122,
+        "holes": 6,
+        "note": "Counted by work/verify.py over work/words.txt (E. K. Mt. as three words, clear words left out): 110 cipher words as the key gives them, 6 that read only with one digit changed against the ink (Orth, Plenipotentiarius, frey, offentlich, Minister, worden, bracketed in the reading; counted as read under the one-digit-slip rule used for dorffler1682, three of the six confirmed as written by a person), 6 holes (sews, nuret, fl, gehestall, b, gitt). If the six slips are counted as holes the share is 110 of 122 (0.902) and the state is read in part. Merged into dorffler1682 in the round-28 review (PR #1561 had filed it as dorffler1682p303). Under the 14 Nov 2026 one-digit-slip rule (original period key, one digit, the word's other groups from the key; the digit not told on the image or seen as written) the six slip words count as read: 116/122 = 0.951. The seven reader-alternative readings listed as probable in NOTES (noch, verlange, secrete, Pleni-, fre-, eine, triple) and [An] agree with the Stockholm clerk's interlinear decipherment (checked on image 303 at full size in the review), so they are not holes.",
+        "reading_review": {
+          "grade": "A",
+          "by": "maintainer review, round 28 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-09",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Read p303/reading_1682-12-06.md as German sentences against p303/decryption_1682-12-06.txt: it construes throughout (an seinen Orth gestellet seyn lasse; Zierowsky's secret treaty talks; Oxenstierna's report from Vienna; the triple alliance given out freely and openly; Sébeville alarmed). Checked against image R0003594_00303 at full size: the clerk's interlinear line has an seinen ohrt gestellet seyn lasse, nichts suche noch verlange, secrete, eine triple alliance ... und Pohlen geschlossen und so weit als klar und richtig wäre, which confirms the probable readings and gives seyn, und, weit at three of the six holes. Six scattered holes; 116/122 = 0.951."
+        }
       }
     ],
     "key_file": "key.tsv",
-    "notes": "PR #1439 (minimumnz), catalogue 1772 is a whole volume (19/100, 1680-1683): this reads one despatch of it.",
-    "fraction_read": 1.0,
+    "notes": "PR #1439 (minimumnz), catalogue 1772 is a whole volume (19/100, 1680-1683): this reads one despatch of it. Image 303 right (the page before, same despatch) added in round 28 from PR #1561 (Andrew Aymeloglu), filed by the contributor as dorffler1682p303 and merged here.",
+    "fraction_read": 0.9722,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "reading_1682-12-06.md: 93 cipher words (127 words less 33 clear, 13 bridges, whitespace count), none a hole"
+    "fraction_read_source": "Both pages of the despatch of 6 Dec 1682 read here: image 304 right (reading_1682-12-06.md, 94 cipher words, none a hole) and image 303 right (p303/reading_1682-12-06.md, 122 cipher words, 6 holes, 6 one-digit slips counted as read under the 14 Nov rule; p303/work/counts.json): 210/216 = 0.9722."
   }
 }
