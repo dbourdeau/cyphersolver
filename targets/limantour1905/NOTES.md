@@ -1,5 +1,8 @@
 # Limantour 1905: three Speyer & Co. code telegrams "sin traducción" (catalogue 1461, the 1905 part)
 
+Status: in progress (maintainer review, 9 Dec 2026, round 28). 12.86 and 12.106 are read from their contemporary decodes;
+12.31 is not, and the searches for its decode listed under Open are not done yet (see Remaining gaps).
+
 Two of the three telegrams are read through their contemporary decodes, which are filed under other numbers in the
 same file; the third (12.31) has no decode in the file and is not read.
 
@@ -69,3 +72,43 @@ English texts are about 415 and 400 characters. 12.31: 11 units, only the clear 
 - 12.31: look for its decode or Limantour's reply elsewhere (file 1905.14 Camacho, 1905.12.33, Speyer letters of April).
 - More glossed Speyer telegrams (1903.7.68/71/95/97, 1904.11.61, 1905.12.26 long telegram, 12.76) would widen the
   frozen key; 12.23 and 12.26 are long code telegrams with no decode in their records.
+
+## Maintainer review (9 Dec 2026, round 28)
+
+- Contributed by Brice Dudout (PR #1564), with Claude agents; lead: catalogue 1461 (Daniel Bourdeau).
+- Sibling: `limantour1909` is a different correspondence (López Portillo and Reyes, 1909, a numeric key); not the same
+  code. `nunez1899` is the 1899 code, which the contributor checked is not this one. No other target on the Speyer code.
+- Outcome method: read from existing decipherment. The text of 12.86 and 12.106 comes from the typed decodes 12.87 doc. 1
+  and 12.102; the frozen key only shows that those decodes belong to these telegrams (5 of 46 code tokens covered, all
+  agree). The held-out test is preregistered with an RFC 3161 token (DigiCert, 07:28:16 GMT), but its coverage is small
+  and it cannot test the other 41 code values, which rest on the decodes alone.
+- Read share recounted on code words only: 45 of 53 (0.849): 12.86 22/22, 12.106 23/24, 12.31 0/7. The contributor's 0.914
+  counted clear words too.
+- The CEHM viewer was not reachable from the review (proxy refusal), so the transcriptions were not compared with the
+  images here. The readings of 12.86 and 12.106 read as English sentences (the contributor's blind review is grade A).
+- Profile fixes: length unit "mixed", plaintext location "none", nomenclator kinds within the schema, the 12.31 text
+  entry removed (no decryption), the "key" credit made a verification credit.
+
+## Transcription doubts
+
+- sardavit (12.106 L06), final -it - read: sardavit; checked: decode (= pence in 12.102); image not checked here.
+- prusions (12.106 L07), p or f - read: prusions; checked: decode (= deliveries in 12.102); image not checked here.
+- amtsname (12.106 L02), squeezed in the margin - read: amtsname; checked: decode (= 250,000); image not checked here.
+- sestermos (12.31 L02), the clerk's correction mark over -t- - read: sestermos; checked: image (contributor); no decode.
+
+## Remaining gaps
+
+- 12.31 (3 Apr 1905), 7 code words - blocker: not-attempted; no decode in 12.1-12.110 and the codebook is not in the
+  fund, but file 1905.14 (Camacho), 12.33, Speyer's letters of April 1905 and Limantour's reply are not searched yet.
+- 12.106, agrefant - blocker: no-key-material; the 1905 decoder wrote "24 (?)"; the word is in no other telegram seen.
+
+## Escalation
+
+- [x] siblings: file 12.1-12.110 searched for decodes (12.87, 12.102 found); 1906.9.9-10 used for the frozen key.
+- [x] clear-pages: the typed decodes are the clear pages; none for 12.31 in this file.
+- [x] known-keys: the Speyer supplements 12.16, 12.77, 12.98 and 1906.9.x (no code word of the three telegrams); the 1899
+  Núñez code (nunez1899) ruled out.
+- [ ] print: no edition of the Limantour-Speyer cables searched.
+- [ ] key-rebuild: more glossed Speyer telegrams (1903.7.68/71/95/97, 1904.11.61, 1905.12.26, 12.76) would widen the
+  frozen key and may cover 12.31's code words.
+- [ ] retry: 12.31 once a decode or more key pairs are found.
