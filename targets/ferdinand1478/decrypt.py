@@ -24,7 +24,7 @@ def load_key(path: pathlib.Path) -> dict[str, str]:
         for row in rows:
             tok = row["token"].strip()
             val = row["value"].strip()
-            km[tok] = "" if val in ("?", "NULL") else val
+            km[tok] = "" if val == "?" else ("<NULL>" if val == "NULL" else val)
     return km
 
 
@@ -50,7 +50,7 @@ def main() -> None:
             v = key.get(t, "")
             if v:
                 mapped += 1
-                pieces.append(v)
+                pieces.append("" if v == "<NULL>" else v)
             else:
                 pieces.append(f"[{t}]")
         out.append(f"{lbl} ({folio}) C  " + " ".join(toks))
