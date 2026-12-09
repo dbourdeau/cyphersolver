@@ -2,6 +2,8 @@
 
 Status: in progress. Read in part (16 read of 20 total cipher words, 80.0%) with Cappelli's sign alphabet rebuilt from the contemporary interlinear decipherment of his letter of 5 May 1494 (MAP XLIX 228), by Andrew Beling with AI agents (PR #1580; filed under `research/cappelli_1494/` and moved here at integration, 9 Dec 2026). Not written up: the code 30 has not been looked for in Cappelli's other glossed letters (nos. 232 and 234), so not every gap has an outside blocker.
 
+Catalogue 2563. One key, one target: Cappelli's own alphabet (not the Milan sheet LXXII 183 of `milan1494`).
+
 ## The document
 
 Archivio di Stato di Firenze, Mediceo avanti il Principato, filza XLIX, doc. 223 (cc. 360-362): Francesco Cappelli, *cancellarius*, to *Magnifico Piero* de' Medici at Florence, dated at Celle, *die prima Augusti* 1494 (c. 362r: *MCCCCLXXXXIIII*, read at review on image A0000693, SHA-256 1bc27b96..., the hash in `sources.tsv`). Morandini II p. 488 (page image seen at review) lists under *Franciscus Cappellus, cancellarius*: Prope Cellas, 1494 lug. 3, n. 219; ago. 1, n. 223; Neapoli, 1494 mag. 5, n. 228; mag. 7, n. 232; Ex Terracina, ott. 11, n. 233; ott. 15, n. 234; and, under Baccio Ugolini and Cappelli, 1494 ago. 6, n. 224. Catalogue 2563 has 1 August 1493 and a doubtful sender: both are wrong (correction proposed in `catalogue_corrections.json`).
@@ -28,11 +30,11 @@ Counts: 20 cipher words; holes 4 (the opening pair, *[l]a*, *c[h]iaritevi*, code
 
 ## Remaining gaps
 
-- Code 30 (one cipher word) - blocker: none yet; the glossed letters 228, 232 and the slip in 234 were searched by the contributor only for 29 and 31 as far as recorded; a full list of Cappelli's glossed code numbers is open
+- Code 30 (one cipher word) - blocker: not-attempted; the glossed letters 228, 232 and the slip in 234 were searched by the contributor only for 29 and 31 as far as recorded; a full list of Cappelli's glossed code numbers is open
 - The opening pair after the two cancellations - blocker: illegible; the second stroke is shorter than the cipher i, and the cancellations cover the context at 1272 px
 - *[l]a* and *c[h]iaritevi* (the l indistinct, the h group retouched) - blocker: illegible; 1272 px is the archive's largest image
-- *che non bisogna* against *ché mi bisogna* (clear words) - blocker: none yet; a person's reading of the clear hand
-- No person has checked the signs; all readers are AI agents - blocker: none yet
+- *che non bisogna* against *ché mi bisogna* (clear words) - blocker: not-attempted; a person's reading of the clear hand
+- No person has checked the signs; all readers are AI agents - blocker: not-attempted
 
 ## Escalation
 
