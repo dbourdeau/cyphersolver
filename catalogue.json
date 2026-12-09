@@ -85950,60 +85950,6 @@
    "repository": "unidentified"
   },
   {
-   "id": 2854,
-   "counted": true,
-   "year": 1478,
-   "date": "9 Jun 1478",
-   "period": "15th century",
-   "language": "Spanish",
-   "region": "Spain",
-   "cls": "B",
-   "title": "Ferdinand to his father John II, Seville, 9 Jun 1478: a letter whose first page is entirely in cipher",
-   "correspondents": "Prince Ferdinand (Fernando II) -> John II of Aragon and Navarre",
-   "place": "Seville",
-   "shelfmark": "Archivo Historico Provincial de Zaragoza (Archivo del Reino de Aragon), Coleccion Zurita, C_CRAR/000001/0024",
-   "folio_note": "1 letter, bifolio; first page about 25 lines of cipher signs",
-   "status": "Online (PDF of the letter on DARA). The DARA summary ('Carta de Fernando II a su padre, el rey Juan II de Aragon y Navarra') does not mention cipher; the first page is written wholly in cipher signs (viewed 15 Nov 2026). No decipherment on the sheet.",
-   "why": "A full cipher letter of the future king to his father in 1478, uncatalogued as cipher: same correspondents and period as the BNE series of targets/ferdinand1473, pre-1497.",
-   "importance": 4,
-   "solvability": 4,
-   "difficulty": 3,
-   "score_note": "Scored from the DARA record and the thumbnail of the first leaf (15 Nov 2026, wave 8); the vetting block says what was viewed",
-   "verify": "Open the record's PDF (DARA 'Archivo adjunto') for every leaf; compare with the Ferdinand-John II ciphers of Tomokiyo 2018 (BNE MSS/20211) and with targets/ferdinand1473.",
-   "links": [
-    {
-     "href": "https://dara.aragon.es/opac/app/item?i=1055720",
-     "label": "DARA record C_CRAR/000001/0024"
-    }
-   ],
-   "source": "DARA (dara.aragon.es) results and item pages, fetched same-origin in Chrome, wave 8, 15 Nov 2026",
-   "ark": "",
-   "needs_archive_scan": "no",
-   "seen": "image",
-   "vetting": {
-    "date": "2026-11-15",
-    "by": "claude session 15 Nov 2026 (Claude Sonnet 5.5), Chrome wave 8 vetting",
-    "seen": {
-     "kind": "scan",
-     "where": "DARA record i=1055720 (C_CRAR/000001/0024), PDF at dara.aragon.es/opac/app/attachment?a=7a/9e/AHPZ_C_CRAR_000024.pdf, opened in the PDF viewer in Chrome 15 Nov 2026.",
-     "extent": "one letter; first page wholly in cipher signs, about 25 lines",
-     "cipher": "Viewed in the PDF viewer 15 Nov 2026: page 1 is covered edge to edge by short lines of non-alphabetic cipher signs under the salutation; no interlinear decipherment and no clear copy on the leaf; the record's summary does not mention cipher."
-    },
-    "prior_art": {
-     "decode": "known.py plus the DECODE dumps (research/catalogue_harvest/decode views.jsonl, views_b, views_c) and the Cryptoole snapshot, 15 Nov 2026: no record for this shelfmark, fonds (Archivo del Reino de Aragon CRAR / Fundacion Alcort) or writers; the dumps are partial, so 'not on DECODE' is as far as they go.",
-     "tomokiyo": "Tomokiyo's 'Spanish Ciphers before Accession of King Ferdinand: 1470-1479' (Academia.edu, 2018) reconstructs four systems of Ferdinand's letters to John II (1470, 1473, 1474-76, 1476-79), sourced to BNE MSS/20211 (the 1470 letter is MSS/20211/56); web search 15 Nov 2026 found no mention of the Archivo del Reino de Aragon or of this letter. The paper's PDF could not be read (Academia login), so whether its 1476-79 system also reads this sheet is NOT checked.",
-     "lasry": "GL.htm (Lasry's list) and Lasry's papers: not searched item by item on 15 Nov 2026; known.py over the repo's copies of the list found nothing for this shelfmark.",
-     "edition": "None known: the CRAR volume (Cartas Reales del Archivo del Reino, collected by the chronicler Zurita) is catalogued in DARA with a one-line summary that does not mention the cipher; no edition of the cipher passages found by web search 15 Nov 2026.",
-     "literature": "Galende Diaz, 'La escritura cifrada durante el reinado de los Reyes Catolicos y Carlos V' is the standard survey; not seen. Web search 15 Nov 2026 (Archivo del Reino de Aragon cartas cifradas Fernando Juan II 1478): nothing on these letters."
-    },
-    "key_check": "No key held. The 1474-76 and 1476-79 systems reconstructed by Tomokiyo (BNE letters) are the first thing to test; targets/ferdinand1473 holds the 1473 and 1474 BNE keys, which were not tried on this sheet.",
-    "duplicates": "known.py 'CRAR', 'Archivo del Reino', 'C_CRAR', 'Zurita', 'Benasque' (15 Nov 2026): no hit in the ledgers; the BNE Ferdinand letters of targets/ferdinand1473 are siblings, not duplicates (different archive, different letters).",
-    "verdict": "open"
-   },
-   "scored": "vetted",
-   "repository": "bne"
-  },
-  {
    "id": 2857,
    "counted": true,
    "year": 1497,
