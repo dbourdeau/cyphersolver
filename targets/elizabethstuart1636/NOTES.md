@@ -45,11 +45,19 @@ Style date: 25 April 1636 OS is Monday 5 May NS, so "lundy passé" and "le mecre
 Schenkenschans was surrendered on 30 April 1636 NS is general knowledge, not checked against a source here. Year 1636 and the
 sender are accepted as well supported; the recipient rests on the address leaf. The cipher passages stay unread.
 
+## Round 28 (9 Dec 2026): Akkerman's edition (his comment of 9 Dec on issue #1377)
+
+He searched the public metadata of Nadine Akkerman's *Correspondence of Elizabeth Stuart*, vol. II (1632-1642, Oxford
+Scholarly Editions Online) around late April and early May 1636: letters of 22 April (to Ferdinand II, the Empress, the King
+and Queen of Hungary), 23 April (to William Avery), 29-30 April (with William Laud) and 5 May (no. 244, Charles Louis to
+Elizabeth), but none of 25 April / 5 May 1636 to Louise Juliana and none citing Riksarkivet K 85. The printed index and the
+paywalled text are not checked, by him or here, so an edition of the letter is not excluded.
+
 ## Remaining gaps
 
 - The key: one letter of 73 blocks, no sister letter or key sheet known - blocker: no-key-material
 - Other cipher letters of the Queen of Bohemia to her mother, or elsewhere in K 85, that could carry the same table - blocker: not-attempted
-- Prior art: editions of her correspondence, DECODE, Tomokiyo, Lasry - blocker: not-attempted
+- Prior art: Akkerman vol. II checked in its public metadata only (no letter of 25 April 1636 to Louise Juliana there, his search of 9 Dec 2026); its printed index, DECODE, Tomokiyo, Lasry - blocker: not-attempted
 - Transcription compared with the image only in outline - blocker: needs-physical-access
 
 ## Escalation
