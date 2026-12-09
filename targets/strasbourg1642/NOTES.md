@@ -99,7 +99,7 @@ cipher letters on the image.
 ## Remaining gaps
 
 - none: every cipher group is read. Open questions outside the reading: the identity of the writer "de L." and of the
-  Strasbourg recipient (blocker: not in the three images; no address leaf photographed), and the 11 unchecked variant
+  Strasbourg recipient (blocker: not in the three images; no address leaf photographed), and the 10 unchecked variant
   bigram forms above (blocker: the images are held by the contributor for study only).
 
 ## Review (round 31, 9 Dec 2026)
