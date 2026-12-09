@@ -55,7 +55,7 @@ Status: in progress (maintainer review 7 Dec 2026: contributed work kept, not ye
 
 ## 6. Stage 12 — Post-#1505 Adjacent-Plaintext Codebook Recovery, Word-Level `reading.md` & `replay.py` (8 Dec 2026)
 - **Same-Day Clear Sheets Transcribed & Aligned (`adjacent_plaintexts.md`):**
-  - **`HPBK 727` (18 Dec 1898) <-> `HPBK 772` (`#2575`, Ed.1 `Sems-sabah` `+0`):** Confirmed verbatim contemporary fair-copy decipherment (*şifre hallidir*); anchored 14 Edition 1 codes including `E1_84534` (`امنيت`), `E1_37385` (`اسايش`), and `E1_45664` (`تبليغ`), which also occur on bare `HPBK 563/569`.
+  - **`HPBK 727` (18 Dec 1898) <-> `HPBK 772` (`#2575`, Ed.1 `Sems-sabah` `+0`):** Confirmed verbatim contemporary fair-copy decipherment (*şifre hallidir*); anchored 14 Edition 1 codes including `E1_84534` (`ولايت`), `E1_37385` (`ال`), and `E1_45664` (`تاسيس`), which also occur on bare `HPBK 563/569` (values as in `key.tsv`; corrected in the round-31 review, they had read `امنيت`, `اسايش` and `تبليغ` here).
   - **`HPBK 766` (13 Apr 1902) <-> `HPBK 550` (`#2577`, Ed.2 `Utarid-sabah` `+18`):** Confirmed verbatim contemporary fair-copy decipherment (quoting `85596` and `(55398)` inline from `550 L05`!); `HPBK 568` (`mabeyn1901`) is a separate same-day telegram on petitions.
   - **`HPBK 732` (9 Apr 1902) <-> `HPBK 579` (`mabeyn1901`, Ed.2 `Utarid-sabah` `+18`):** Confirmed verbatim contemporary fair-copy decipherment of `HPBK 579` (`يمن ده يكرمي درت بيك عساكر شاهانه...`); `HPBK 542` is a companion same-day telegram.
   - **`HPBK 447`, `325`, `358`, `360` (15-17 Oct 1902) <-> `HPBK 551` (`mabeyn1901`):** Parallel same-day administrative correspondence on the Italian ultimatum and warships at Hudeyde.
@@ -128,3 +128,12 @@ Status: in progress (maintainer review 7 Dec 2026: contributed work kept, not ye
 - 579 L01 E2_45552 (`بيك`, matching `HPBK 732` *yirmi dort bin*) - read: بيك; checked: 15x/20x image, decode, clear copy (`HPBK 732`); resolved from earlier misread `ميلي`
 - `HPBK 569 L01 g1` (`84534` vs `84524`) and 17 `563` vs `569` 1-digit diffs - read: `84534` (`E1_84534 = ولايت`); checked: 15x image, decode; pos 4 on `569 L01 g1` shows the curved wave-top of rik'a `٣` matching `15135`; on `569 L03` the 1900 clerk marked `+` above transmission slips `15664`, `15144`, `95323` (`45664`, `85323` on `563`), kept verbatim.
 - `HPBK 600 L01-L02` (`15136=جي`, `65526=ضيا`, `43841=بك`) and `L05 g4` (`62774=شديده`, fixed from `64774`), `HPBK 579 L01` (`E2_45552=بيك` confirmed at 15x zoom matching `732`), and `HPBK 551 L02` / `568 L01` (`E2_13159` smudged, kept open) - checked: 15x image, decode.
+
+## Maintainer review (9 Dec 2026, PR #1629, round 31)
+
+- **Checked:** `docs/_replay.py --check` reproduces (442 units, 0 unmarked); `verify_2647.py` passes; `tools/holdout/check.py mabeyn1901` is valid and the 38 frozen v1/v2 files are unchanged; profile valid. The Koç image server is still refused from the review session.
+- **Count:** 325 of 474 cipher words (0.686), read in part, up from 324 of 496. The denominator falls because suffix codes and Page-16 single letters now join their host words. 149 holes remain, 95 of them open codes on the bare Edition 1 sheets 660, 563 and 569. More anchors can still close these, so they are not blocked from outside. The target stays in progress.
+- **The unified codebook** brings in values fitted on the fair copies 727 (for 772) and 766 (for 550) and on the 600 glosses. Those values read their own sheets by construction. Only their reuse on other sheets (563, 569, 579 ...) is evidence. The pre-registered v1 result stays NOT VALIDATED as recorded.
+- **Stale line fixed:** the 727/772 paragraph gave `E1_45664 = تبليغ`, `E1_84534 = امنيت` and `E1_37385 = اسايش`. `key.tsv` has `تاسيس`, `ولايت` and `ال`, and the paragraph now matches it (Brice Dudout's point 4 on PR #1570).
+- **One key, one folder:** this is the System A folder. The System A sheets filed in `mabeyn1902` (550, 595 = 600) and `mabeyn1898` (772) use this codebook and belong here; see the round-31 notes in those folders.
+

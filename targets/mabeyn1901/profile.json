@@ -231,6 +231,12 @@
       ],
       "what": "Stage 14 20x Page-16 audit & consistency sync: verified and applied 6 gloss fixes with zero digit edits to transcription_human.txt (E1_71912=قصيده, Page-16 E2_16393=ر, E2_16412=ز, E2_16739=ك, E2_15562=نه, E2_71398=تامين -> حراز طريقنه, قولك لحيهده, حقيقتك, نتيجهلنمسي, مخابراتك, تامينه); synced adjacent_plaintexts.md (727 from mabeyn1898, 766 تحصيلاته/عرض جواب, 732 sense/paraphrase title, 551 vs 325/358/447/360 table, negative 542/568 sweep); removed stale 579 L01 E2_45552 doubt and synced Remaining gaps/codes_open; recomputed #1521-basis word-level read_share 325/474 = 0.6857 (149 holes; raw tokens 442/591, bare 80/217); docs/_replay.py --check: 0 silent, 0 dropped.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "what": "Round-31 maintainer review of PR #1629: replay reproduces (442 units, 0 unmarked), verify_2647.py passes, tools/holdout/check.py valid (the frozen v1/v2 files unchanged), profile valid. 325 of 474 cipher words (0.686), read in part; 149 holes, of them 95 open codes on the bare Edition 1 sheets 660, 563, 569 that more anchors could still close. The unified codebook adds values fitted on the fair copies 727 and 766 and on the 600 glosses (decodes of 772 and 550 are fitted, not tested). Corrected a stale NOTES line (E1_45664 تبليغ, E1_84534 امنيت, E1_37385 اسايش) to the key's values, as Brice Dudout pointed out on PR #1570.",
+      "result": "partial"
     }
   ],
   "outcome": {
