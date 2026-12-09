@@ -730,9 +730,9 @@ PAGES = [
          title='Lord Maltravers to the Earl of Ormonde, 1634&ndash;35',
          blurb='Two letters printed by the HMC in 1895 with 59 figures of a numerical cipher and no decipherment. The key was recovered from the adjacent cleartext: a regular alphabet in blocks of three consecutive figures (consonants from 7, vowels from 64), nulls 91&ndash;111 and a small nomenclator. Seven of the nine code numbers were identified from Wentworth&rsquo;s dispatches in Knowler&rsquo;s <i>Strafforde&rsquo;s Letters</i> (1739).',
          quote='&ldquo;he was angry [with the Lord Deputy] &hellip; upon his motion [Ormonde] is to be a councellor&rdquo;'),
-    dict(slug='santacruz1634', label='Philip IV to Santa Cruz 1634', year='1634', y=1634.69, place='Madrid &rarr; the Marquis of Santa Cruz', st='partial', stt='key from external plaintext &middot; partial',
-         title='Philip IV to the Marquis of Santa Cruz, Madrid, 8 September 1634',
-         blurb='A one-page royal cipher letter kept undeciphered in the Santa Cruz papers (AHNOB SANTA CRUZ C.51 D.113), in the cipher of 1634. Craig Vander Galien rebuilt the key from the decipherments of sibling letters of 1634 and read 89 of 94 cipher words as sure (94.7%, one word under the 95% bar): Milan has been stripped of men by the Cardinal-Infante&rsquo;s march, and the King orders Santa Cruz to speed the levies. Contributed by Craig Vander Galien.',
+    dict(slug='santacruz1634', label='Philip IV to Santa Cruz 1634-35', year='1634&ndash;1635', y=1634.9, place='Madrid &rarr; the Marquis of Santa Cruz', st='partial', stt='key from external plaintext &middot; partial',
+         title='Philip IV to the Marquis of Santa Cruz, 1634&ndash;1635: the 1634 key',
+         blurb='Six royal cipher letters kept undeciphered in the Santa Cruz papers (AHNOB SANTA CRUZ C.51 D.99, D.107, D.113, D.118, D.143, D.145), July 1634 to May 1635, all in the cipher of 1634. Craig Vander Galien rebuilt the key from the decipherments of sibling letters and read 590 of 658 cipher words as sure (89.7%): the levies for Milan and Naples, the galleys standing by at Genoa, the Marseille enterprise, and the fleet sent towards Milan after the French took the Valtellina. Contributed by Craig Vander Galien.',
          quote='&ldquo;qu&aacute;n desguarnecido de gente quedaba el estado de Mil&aacute;n&rdquo;',
          rights='Archivo Hist&oacute;rico de la Nobleza (PARES); edition: Craig Vander Galien, CC BY 4.0'),
     dict(slug='ferdinand1634', label='Ferdinand to Trauttmansdorff 1634', year='1634', y=1634.87, place='Ferdinand &rarr; Trauttmansdorff', st='stuck', stt='cipher not seen',
@@ -4321,7 +4321,7 @@ IMAGES['biglia1565'] = None
 IMAGES['genes1643'] = None
 IMAGES['santacruz1630'] = None
 IMAGES['santacruz1632'] = ('santacruz1632_lead.jpg', 'Philip IV to Santa Cruz, 30 September 1632 (D.80): the cipher lines', 'Archivo Hist&oacute;rico de la Nobleza, SANTA CRUZ, C.51, D.80 (PARES 12877458, frame 48)')
-IMAGES['santacruz1634'] = ('santacruz1634_lead.jpg', 'Philip IV to Santa Cruz, 8 September 1634 (D.113): the cipher lines', 'Archivo Hist&oacute;rico de la Nobleza, SANTA CRUZ, C.51, D.113 (PARES 12877594, frame 29)')
+IMAGES['santacruz1634'] = ('santacruz1634_lead.jpg', 'Philip IV to Santa Cruz, 8 September 1634 (D.113), one of six letters in the 1634 key: the cipher lines', 'Archivo Hist&oacute;rico de la Nobleza, SANTA CRUZ, C.51, D.113 (PARES 12877594, frame 29)')
 IMAGES['jafet1400'] = None
 IMAGES['exea1408'] = None
 IMAGES['comuel1415'] = None
