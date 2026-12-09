@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Re-decode and re-align the four witnesses, verifying the published ledgers."""
+"""Re-decode and re-align the witnesses, verifying the published ledgers."""
 import csv, json, subprocess, tempfile, sys
 from pathlib import Path
 from decode_1634 import load_tx, decode_and_count
@@ -64,4 +64,173 @@ def replay(write=False):
         if write: (target/'count.json').write_text(json.dumps(result,indent=2)+'\n')
         else: assert json.loads((target/'count.json').read_text())==result
         print(f'{tag}: {a}/{n} ({a/n:.2%}), read in part')
-if __name__=='__main__': replay('--write' in sys.argv)
+# New edition uses exact D/P-path decoding with editorial word divisions.
+NEW={
+    '4394':(468,528), '4399':(119,134), '4400':(99,110),
+    '4402':(108,117), '4403':(159,182), '4745':(130,160),
+    'existing-decipherments/4424':(25,26), 'existing-decipherments/4742':(23,24),
+}
+COMPARISONS={
+    '4394':{'codex':(458,528),'blind':(460,528)},
+    '4399':{'codex':(119,134),'blind':(116,133)},
+    '4400':{'codex':(99,109)}, '4402':{'codex':(108,117)},
+    '4403':{'codex':(164,182)}, '4745':{'codex':(134,160)},
+    'existing-decipherments/4424':{'sibling-only':(20,26)},
+    'existing-decipherments/4742':{'without-residual-gloss':(22,24)},
+}
+
+def check_reading(d, ledger, language):
+    import re, unicodedata
+    def norm(s):
+        s=unicodedata.normalize('NFD',s.lower())
+        if language=='es': s=s.translate(str.maketrans({'v':'u','b':'u','y':'i'}))
+        return ''.join(c for c in s if c.isalnum())
+    text=(d/f'reading_{language}.md').read_text().split('## Reading\n',1)[1]
+    text=re.sub(r'\*[^*]*\*',' ',text)
+    marked=[]
+    for m in re.finditer(r'\[[^\]]+\]|[A-Za-z]\.[A-Za-z]\.|\b\w+\b',text):
+        v=m.group(0)
+        marked.extend((norm(w),v.startswith('[')) for w in v.strip('[]?').split())
+    expected=[(norm(w),r['status']=='hole') for r in ledger for w in r['word'].split()]
+    assert marked==expected,(d,'reading/ledger mismatch')
+
+def check_new(d, key_doc, expected, language, reading=False, allow_empty_slots=False):
+    plan=[x for ln in (d/'word_plan.txt').read_text().splitlines()
+          if ln.strip() and not ln.startswith('#') for x in ln.split()]
+    tx=load_tx(d/'transcription.txt')
+    decryption,_,count,ledger=decode_and_count(tx,key_doc['key'],plan,language=language,allow_empty_slots=allow_empty_slots)
+    a,n=expected
+    assert (count['sure'],count['cipher_words'])==(a,n),(d,count)
+    assert (d/'decryption.txt').read_text()==decryption.replace('      \t','\t'),(d,'literal decryption')
+    assert rows(d/'words.tsv')==[{k:str(v) for k,v in row.items()} for row in ledger],(d,'ledger')
+    result={'sure':a,'cipher_words':n,'holes':n-a,'status':count['status']}
+    if reading and d.parent.name=='existing-decipherments':
+        result['claim_type']='existing decipherment; candidate catalogue correction'
+    assert json.loads((d/'count.json').read_text())==result,(d,'count file')
+    if reading: check_reading(d,ledger,language)
+    return a,n
+
+def replay_new():
+    for tag,expected in NEW.items():
+        d=ROOT/tag
+        language='nl' if tag.endswith('/4424') else 'es'
+        key=json.loads((d/'key.json').read_text())
+        assert 'DEL+' not in key['key']
+        if tag in ('4394','4745'):
+            assert key['sign_aliases']=={'Je':'le'} and 'Je' not in key['key']
+            assert key['key']['le']['primary']=='pu' and 'G4' not in key['key']
+        counts=[]
+        a,n=check_new(d,key,expected,language,reading=True)
+        for variant,target in COMPARISONS[tag].items():
+            v=d/'comparison'/variant
+            vkey=json.loads((v/'key.json').read_text()) if (v/'key.json').exists() else key
+            va,vn=check_new(v,vkey,target,language)
+            counts.append(f'{variant} {va}/{vn}')
+        status='read from existing decipherment' if tag.startswith('existing-') else 'read in part'
+        print(f'{tag}: {a}/{n} ({a/n:.2%}), {status}; comparison: '+', '.join(counts))
+        # For 4394 and 4399 the image-reconciled reading is not the lower
+        # independently reported count. Expose the latter separately.
+        if tag in ('4394','4399'):
+            low=min(COMPARISONS[tag].values(),key=lambda x:x[0]/x[1])
+            print(f'  conservative provider count: {low[0]}/{low[1]} ({low[0]/low[1]:.2%})')
+    d=ROOT/'existing-decipherments/4742'
+    aligned=rows(d/'alignments.tsv')
+    train=[r for r in aligned if r['alphabet']=='A' and r['source'].startswith('fr2')]
+    test=[r for r in aligned if r['alphabet']=='A' and r['source'].startswith('fr5')]
+    k={}
+    for r in train:
+        for c,p in zip(r['cipher'].replace(' ',''),r['plain'].replace(' ','')):
+            assert c not in k or k[c]==p
+            k[c]=p
+    mapped=unknown=bad=0
+    for r in test:
+        for c,p in zip(r['cipher'].replace(' ',''),r['plain'].replace(' ','')):
+            if c not in k: unknown+=1
+            elif k[c]==p: mapped+=1
+            else: bad+=1
+    receipt={'training':'fr2 7 March only','holdout':'fr5 first annotated block 12 March',
+             'mapped':mapped,'unknown':unknown,'unmapped_mismatch':bad,'total_aligned':mapped+unknown+bad}
+    assert receipt==json.loads((d/'holdout.json').read_text())
+    assert (mapped,unknown,bad)==(73,3,0)
+    print('4742 annotated holdout: 73/76 mapped, 3 unknown, no contradictory characters')
+
+# The five later witnesses use the original general cipher table of 1635.
+# Reconstruct the literal source-cell overlay from the transcribed tables.
+def check_sheet():
+    d=ROOT/'key1635'
+    cells={}
+    uncertain={'ble','blo','171','174','214','215','216','sim'}
+    for filename in ('alphabet_syllables.tsv','nomenclator.tsv'):
+        for r in rows(d/filename):
+            sign=r['sign']
+            assert sign not in cells
+            if sign not in uncertain:
+                cells[sign]=r['value']
+    for r in rows(d/'operator_forms.tsv'):
+        sign,base,op=r['sign'],r['base'],r['operator']
+        v=cells[base]
+        if op.startswith('final_'):
+            assert v[-1].lower() in 'aeiou'
+            val=v[:-1]+op[-1]
+        elif op=='duplicate':
+            val=v+v
+        else:
+            assert op=='literal' and base.isdecimal()
+            val=base
+        assert sign not in cells or cells[sign]==val
+        cells[sign]=val
+    overlay=rows(d/'sheet_extensions.tsv')
+    assert len(overlay)==len(cells)
+    assert all(r['grade']=='D' and cells[r['sign']]==r['value'] for r in overlay)
+    for tag in ('5441','5442','5443','5445','5448'):
+        key=json.loads((ROOT/tag/'key.json').read_text())['key']
+        assert all(key[t]['values'][v]['grade']=='D' for t,v in cells.items()),tag
+    print(f'1635 sheet: {len(cells)} attested cells and operator forms checked against all five late keys')
+
+LATE={'5441':(73,75),'5442':(39,44),'5443':(91,93),
+      '5445':(124,129),'5448':(308,309),'5484':(17,21)}
+
+def replay_late():
+    check_sheet()
+    for tag,expected in LATE.items():
+        d=ROOT/tag
+        key=json.loads((d/'key.json').read_text())
+        a,n=check_new(d,key,expected,'es',reading=True)
+        status='read' if a*100>=95*n else 'read in part'
+        print(f'{tag}: {a}/{n} ({a/n:.2%}), {status}')
+        if tag in ('5441','5442','5443','5484'):
+            # The Opus blind ledger records the independent editorial alignment;
+            # sum its classifications separately from the mechanical final replay.
+            with (d/'comparison/opus/words_opus_blind.tsv').open(encoding='utf-8') as f:
+                op=list(csv.DictReader((ln for ln in f if not ln.startswith('#')),delimiter='\t'))
+            comparisons={'5441':[(None,73,75)],'5442':[(None,39,44)],
+                         '5443':[(None,89,93)],'5484':[('D118',16,21),('D117',16,20)]}
+            for witness,ea,en in comparisons[tag]:
+                ledger=[r for r in op if witness is None or r['witness']==witness]
+                rr=[r for r in ledger if r['opus_status'].startswith('sure')]
+                assert sum(int(r['count']) for r in rr)==ea
+                assert sum(int(r['count']) for r in ledger)==en
+                print(f'  independent review ledger ({witness or tag}): {ea}/{en}')
+        if tag in ('5445','5448'):
+            v=d/'comparison'/'blind'
+            blind={'5445':(117,129),'5448':(298,309)}[tag]
+            ba,bn=check_new(v,key,blind,'es',allow_empty_slots=True)
+            print(f'  unchanged-key raw blind: {ba}/{bn} ({ba/bn:.2%})')
+        if tag=='5448':
+            a,n=check_new(d/'comparison'/'initial',key,(307,309),'es')
+            print(f'  before the independently recovered syllable: {a}/{n} ({a/n:.2%})')
+        if tag=='5484':
+            a,n=check_new(d/'D117',key,(17,20),'es',reading=True)
+            print(f'  duplicate D.117 (not added): {a}/{n} ({a/n:.2%})')
+            for witness,want in ((d,(16,21)),(d/'D117',(15,20))):
+                plan=[x for ln in (witness/'word_plan.txt').read_text().splitlines()
+                      if ln.strip() and not ln.startswith('#') for x in ln.split()]
+                _,_,result,_=decode_and_count(load_tx(witness/'transcription.txt'),key['key'],plan,
+                                               reject_signs={'117','Ccap','ir'})
+                assert (result['sure'],result['cipher_words'])==want,(witness,result)
+                print(f'  without same-letter-only alignments: {want[0]}/{want[1]}')
+
+if __name__=='__main__':
+    replay('--write' in sys.argv)
+    replay_new()
+    replay_late()

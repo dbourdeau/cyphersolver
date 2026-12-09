@@ -1,0 +1,17 @@
+# General cipher table of 1635
+
+Archivo Histórico de la Nobleza (AHNOB), SANTA CRUZ,C.53,D.1, item 46, fol.90; [PARES 12742720, frame 129](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/12742720). The [official archive inventory](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12742720/imprimir) calls this a general cipher table of 1635. It is in the marquis's appointment book, not in the cipher correspondence itself. The full image locator and checksum are in [source.json](source.json).
+
+**Credit:** Juan Carlos Galende Díaz, [*Felipe IV y la escritura cifrada en España*](https://dialnet.unirioja.es/descarga/articulo/6561357.pdf), *Anuario del Instituto de Estudios Zamoranos Florián de Ocampo* (1994), pp. 255–264, previously published the same general cipher system. The prior publication includes the characteristic alphabet, syllabary, vowel-final, number, duplicate and null operators and nomenclator. Credit also Michael Brackx's independent reconstruction from contemporary cipher/decipherment pairs ([Cyphersolver #183](https://github.com/dbourdeau/cyphersolver/issues/183)), and Brice Dudout for the earlier fonds and key inventory. The contribution here is the independent transcription of this surviving recipient-side sheet and the readings of the identified dispatches, not discovery of the cipher system.
+
+- [Alphabet, syllabary and nulls](alphabet_syllables.tsv) and [nomenclator](nomenclator.tsv) transcribe the cells with column references and notes; uncertain names and abbreviated entries are retained as such and not used to credit words.
+- [Operator forms](operator_forms.tsv) and [operator legend](OPERATORS.md) record the well-attested derivatives. The [machine-readable sheet overlay](sheet_extensions.tsv) contains 522 reliable source cells and 11 derived forms; more marked forms in individual letter keys are supported by explicit physical evidence and the period operators.
+- Contemporary pairs D.172/173 (PARES 12878189, frames 64–70) and D.153/154 (PARES 12878118, frames 63–66) independently attest the same key. The exact sheet takes precedence over conflicting reconstructed values. No approximate cipher-number substitutions are credited.
+
+## Two graphical notes
+
+**Qunder / Crunder.** The underlined Q cell in nomenclator column 5 means *infanta*; the adjacent underlined R-like cell, called Crunder on this sheet, is the abbreviation for *Infante Cardenal*. The D.172 exemplar previously called Crunder is graphically the Qunder cell. In D.157, the marked Qunder^ takes the e-final operator and reads *infante*, as independently read by Opus under the alternate label Crunder^. This is a naming clash for that particular graph, not a general merger of the two cells.
+
+**Superposed nulls.** The sheet labels standalone T, Roman I and ampersand Nulas. D.153 frame 63, first cipher block row 3 has 160 o h 80^I 68; 80 is *assi*, but the matching D.154 frame 66 lines 5–6 gives *fortificaciones que se havian hecho*, without *assi*. The I above 80 therefore cancels the entire group. Likewise D.153 frame 63, second block row 3, has a raised T on at where D.154 frame 66 lines 14–15 reads *bolviendo os a advertir que*, without ga. These contemporary comparisons support cancelling the whole visibly marked base group; unmarked awkward groups remain in the text. In D.157 the three marked Roman-I groups are 30^I, 13^I and 17^I.
+
+The earlier 1634–first-half 1635 system, including D.117/118, is distinct. No surviving period sheet for that system was identified.

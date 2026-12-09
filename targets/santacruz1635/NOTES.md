@@ -1,6 +1,9 @@
-# Santa Cruz 1635: Philip IV → II marqués de Santa Cruz (catalogue 725–727)
+# Santa Cruz 1635: Philip IV → II marqués de Santa Cruz, the 1635 general cipher (catalogue 725–727, 5441, 5442, 5443, 5445, 5448)
 
-Status: in progress
+Status: in progress (9 Dec 2026, round 29). Five letters of July-December 1635 contributed by Craig Vander Galien
+(issues #1603-#1607) are checked and read with the 1635 general cipher: 635 of 650 cipher words sure (97.7%), four of
+them above the read bar and D.159 at 88.6%. The folder is not finished: Michael Brackx's D.179 (pp. 3-7) and D.194
+(issue #183) are not yet checked against the images or redone with the period sheet, so no write-up yet.
 
 Source: issue #183 (Michael Brackx, 28 Oct 2026). AHNOB SANTA CRUZ C.51, units D.133–215 on PARES.
 His gist (key_1635.md, D.179/D.194 transcriptions and readings, dec1635.py, signs_d179.md) is copied in `brackxm/` (5 Nov 2026),
@@ -24,8 +27,81 @@ with his permission of 28 Oct 2026 (CC BY 4.0 for text and data, MIT for code), 
 - One difference: his list gives 22 = xe; our key table has 22 = xo (from key_1635.md). Not settled.
 - Still not done: the PARES images. The catalogue split of row 727 waits for that check.
 
+## The five letters of issues #1603-#1607 (Craig Vander Galien, 9 Dec 2026)
+
+Contributed by Craig Vander Galien (GitHub @CraigVG, ORCID 0009-0002-7714-2210), issues #1603 (catalogue 5441),
+#1604 (5442), #1605 (5443), #1606 (5445), #1607 (5448), 9 Dec 2026. Edition:
+https://github.com/CraigVG/santa-cruz-1632-1634-ciphers, commit 5272839 (Zenodo concept DOI 10.5281/zenodo.24999564);
+folders `5441/`, `5442/`, `5443/`, `5445/`, `5448/` and `key1635/` copied into `vandergalien/` unchanged, with the
+contributor's code in `vandergalien/code/` (text and key CC BY 4.0, code MIT). Tools named: OpenAI Codex (key
+alignment, transcription, readings, replay), Anthropic Claude Opus (blind transcription of D.157, D.159, D.161),
+Google Gemini (blind transcription of D.170, D.215), Anthropic Claude (coordination). The 1634-key letters of the
+same batch (D.99, D.107, D.118, D.143, D.145; issues #1596-#1599, #1608) are in a different cipher and are in
+`targets/santacruz1634/`.
+
+| catalogue | shelfmark | date | frames | cipher signs | cipher words | sure | issue |
+|---|---|---|---|---|---|---|---|
+| 5441 | C.51, D.157 (PARES 12878189) | 11 July 1635 | 8 (docket 9) | 177 | 75 | 73 | #1603 |
+| 5442 | C.51, D.159 (PARES 12878189) | 13 July 1635 | 14 (docket 15) | 86 | 44 | 39 | #1604 |
+| 5443 | C.51, D.161 (PARES 12878189) | 29 July 1635 | 18 (docket 19) | 233 | 93 | 91 | #1605 |
+| 5445 | C.51, D.170 (PARES 12878189) | 3 Sept 1635 | 59-60 (docket 61) | 310 | 129 | 124 | #1606 |
+| 5448 | C.51, D.215 (PARES 12878378) | 23 Dec 1635 | 52-53 (docket 54) | 703 | 309 | 308 | #1607 |
+| | | | | 1,509 | 650 | 635 | |
+
+Cipher signs counted here (transcription tokens without clear passages and line labels); words are the rows of each
+`words.tsv`. What they say. D.157: two Genoa galleys, well reinforced with infantry, are to carry money to Genoa in
+secret, touching no French port. D.159: if Cardinal Albornoz asks for men for Milan, Santa Cruz is to give them from
+the fleet. D.161: answer to Santa Cruz's letter from Messina of 13 May on the shortage of officers in Sicily; all
+holders of posts are ordered to them. D.170: men from the galleys (40 a galley, 60 on the flagships) to go to
+Albornoz for Milan, or else a diversion on the French coast. D.215: a long answer on reinforcements, the Pope's
+assurances to Albornoz, and the Marquis of los Balbases' complaints.
+
+The key: the 1635 general cipher table, AHNOB SANTA CRUZ, C.53, D.1, item 46, fol. 90 (PARES 12742720, frame 129),
+in the marquis's appointment book; transcribed by the contributor (`vandergalien/key1635/`: 522 cells and 11 derived
+forms). The same general cipher system was published by J. C. Galende Díaz, "Felipe IV y la escritura cifrada en
+España", Anuario del Instituto de Estudios Zamoranos Florián de Ocampo (1994), pp. 255-264 (contributor's citation,
+not checked here). Each letter's `key.json` (570-582 signs) adds values aligned on the contemporary pairs D.172/173
+(PARES 12878189) and D.153/154 (PARES 12878118) and from Brackx's key (`brackxm/key_1635.md`). It is the key Brackx
+rebuilt (same values: `L` = n, `C` = l, `g` = e, `e` = i, `y` = o, `p`/`v` = a), so these letters belong in this folder.
+
+Check made here (9 Dec 2026):
+- Sheet: every key value of the five letters that the sheet also gives agrees with `key1635/sheet_extensions.tsv` (0
+  conflicts).
+- Fitting: no key cites its own letter as the source of a value (D.215's lines name it only as where a cancel mark is
+  used); the sources are the sheet, D.172/173, D.153/154 and Brackx's pairs (D.182/183, D.189/190, D.196/197).
+- Replay: every sure word reproduced by joining the primary values of its groups (our own script): 73, 39, 91, 124
+  and 308 (two words differ only by ñ written as nn); all values grade D.
+- Images: PARES 12878189 frame 8 (D.157) compared with the transcription here: as transcribed, including the raised I
+  over 30, 13 and 17. The other frames not compared here; each letter has a second blind transcription (Opus or Gemini)
+  reconciled on the images by the contributor (D.170 raw blind 117/129, D.215 298/309, before reconciliation).
+- Readings: the five `reading_es.md` read here as Spanish sentences: coherent, holes scattered.
+- Prior art (contributor's `PRIOR_ART.md`): dockets and clear letters give the subjects (D.162 for D.157; Arriazu
+  García for D.159); the 1500-men fragment of D.215 was already read in the catalogue vetting of 8 Dec 2026; no
+  earlier text of any letter found.
+- Outcome method (provisional): read after matching with key from external sources (the period sheet in the
+  marquis's papers, not filed with these letters, found to fit; values also from sibling decipherments).
+
 ## Remaining gaps
-- D.179 pp.3–7 and the images; D.143, D.145, D.156–157/159/161/164, D.170, D.201, D.212, D.215, D.99/107/113.
+- D.179 pp.3–7 and the images (Brackx's transcription), and D.194 - blocker: not-attempted; redo both with the period sheet (`vandergalien/key1635/`) and check them on PARES 12878263.
+- D.157: *reforçadas* (`OvalSlash`), *destas* (joined `he`) - blocker: open-codes; the slashed oval is not the sheet's crossed D.
+- D.159: *embiare*, *cumplan* (`w`), *de* (joined `he`), *que quedare* (ink blot) - blocker: open-codes / illegible (blot).
+- D.161: *veedor*, *vayan* (`?Fbar`) - blocker: open-codes; Uhook = u proposed, not counted.
+- D.170: *prevenir*, *salen*, *guarnicion*, *las*, *juzgar* - blocker: open-codes; ambiguous glyphs (n/m, ç/z).
+- D.215: *ofrece*, written `y 12 49 29` = oprece - blocker: open-codes; a slip in the cipher, not repaired.
+- D.156, D.164, D.201, D.212 (catalogue 5440, 5444, 5447): not tried.
 
 ## Escalation
-- Check the transcription against PARES images; rebuild the per-page sign conventions; apply the key to D.215 and D.170.
+- [x] known-keys: the period sheet (C.53 D.1 fol. 90) transcribed by the contributor; applied to D.157, D.159, D.161, D.170, D.215.
+- [ ] siblings: apply the sheet to D.179, D.194, D.156, D.164, D.201, D.212; check D.179 on PARES 12878263 images 7-13.
+- [ ] print: Galende Díaz 1994 not seen here; compare its table with `key1635/`.
+
+## Transcription doubts
+- `OvalSlash` (D.157 8.04) - read: slashed oval, not the sheet's crossed D; checked: image (contributor), decode, transcription (Opus blind); a hole.
+- raised `I` over 30, 13, 17 (D.157 8.03, 8.06, 8.10) - read: null marks cancelling the group (D.153/154 comparison); checked: image (here, frame 8), decode, transcription.
+- `Qunder^` (D.157 8.04) - read: underlined Q with e-final, *infante* (Opus labels it Crunder^); checked: image (contributor), decode, transcription; sure either way.
+- `w` (D.159 14.01, 14.05) - read: double-hump sign, no secure M homophone; checked: image (contributor), decode, transcription (Opus blind); holes.
+- `?blot_na` (D.159 14.04) - read: ink blot over one or two groups; checked: image (contributor), decode; two words counted as holes.
+- `?Fbar` (D.161 18.03, 18.11) - read: unresolved, Uhook proposed; checked: image (contributor), decode, transcription (Opus blind); holes.
+- `L` read n/m (D.170 59.02-59.12) - read: unresolved where the glyph differs from the sheet's L; checked: image (contributor), decode, transcription (Gemini blind); five holes.
+- margin `no` (D.215 52.03:1) - read: physically present at the left edge, completes *embiado*; checked: image (contributor), decode, transcription (Gemini blind recovered it).
+- `y 12 49 29` (D.215 52.17:13-16) - read: oprece, kept literal; checked: image (contributor), decode; a hole.
