@@ -9,22 +9,23 @@
 
 ## 1. Cipher System & Archival Key Witnesses (`K1` Family, 1644–1648)
 
-The 6-line cipher passage (82 cipher tokens + closing crescent delimiter `[C]`, 33 words) uses the Spanish royal **`K1`** family key (known previously from `OSUNA,CT.2,D.16` and `D.20`, 1644–1645), which we extended directly from three additional cipher+clear royal dispatches to Cardinal Albornoz and the Count of Siruela in the same fonds:
-- **`OSUNA,CT.2,D.13(1–4)`** (PARES `3939412`, 16 Nov 1644, cipher f02 ↔ clear f08): directly witnesses **`ff = a`** (`admitió`).
-- **`OSUNA,CT.2,D.18(1–4)`** (PARES `3939417`, 31 Dec 1644, cipher f02–f04 ↔ clear f10–f11): directly witnesses **`p+ = b`** four times (`amigable`, `hablar`, `sobre`, `obliga`), **`14 = l`** twice (`aquel`, `en el`), **`ff = a`** (`a ajustar`), **`26 56 8 = querer`** (`a querer`), and **`15 ep A m 55 20 = aseguran-`** (`asegurando`).
-- **`OSUNA,CT.2,D.23(1–2)`** (PARES `3939393`, cipher f02–f04 ↔ clear f06–f07): directly witnesses **`16 = r`** (`Portugal`, `Cardenal`, `escusarse`), **`ff = a`** twice more (`al`, `algo`), and **`250 = Rey`** (anchoring the alphabetical nomenclator spine `235 quanto`, `236 quenta`, ..., `250 Rey`, `257 remedio`, `264 su Santidad`, `266 su Beatitud`, ..., `294 tambien`).
+The 6-line cipher passage (82 cipher tokens + closing crescent delimiter `[C]`, 33 words) uses the Spanish royal **`K1`** family key (previously known from `OSUNA,CT.2,D.16` and `D.20`, 1644–1645), which we extended directly from **four** additional cipher+clear royal dispatches in `OSUNA,CT.2` plus two 1645 Simancas Genoa dispatches (`AGS EST,LEG,3600,184` and `202`, PARES `3681447` and `3681652`), documenting that `K1` was a two-column homophonic general cipher (`K1-A` and `K1-B` used side-by-side in duplicate royal copies of `D.13` and `D.18`):
+- **`OSUNA,CT.2,D.13(1–4)`** (PARES `3939412`, 16 Nov 1644, cipher copies f02–f03 & f05–f06 ↔ clear f08): directly witnesses **`ff = a`** (×2: *admitió*, *ayudar*), **`14 = l`** (×9 in duplicate copy f05: *el* ×5, *del* ×3, *se halla*), **`2§ = dos`** (*y unidos*), `232 = pues`, `257 = remedio`.
+- **`OSUNA,CT.2,D.15(1–2)`** (PARES `3939414`, 10 Dec 1644, cipher f02–f03 ↔ clear f05–f06): directly witnesses **superscript `*`/`✗` = double-`l`** (×3: *allá* ×2, *llegaren*) and **`250 x R = Reyes`** (exact archival witness of pluralizing a 3-digit `K1` nomenclator code with `x R = es`, parallel to `280 x R = Señores`).
+- **`OSUNA,CT.2,D.18(1–4)`** (PARES `3939417`, 31 Dec 1644, cipher copies f02–f04 & f06–f08 ↔ clear f10–f11): directly witnesses **`p+ = b`** (×4: *amigable*, *hablar*, *sobre*, *obliga*), **`14 = l`** (×2: *aquel*, *en el*), **`ff = a`** (*a ajustar*), **`2§ = dos`** (×3: *coligados*), **superscript `*` = double-`l`** (*llegar*), **`26 56 8 = querer`**, **`15 ep A m 55 20 = aseguran-`**, and **`282 = secreto`** (pinpointing `280 = Señor` just two slots before `282 = secreto`!).
+- **`OSUNA,CT.2,D.23(1–2)`** (PARES `3939393`, 7 Sept 1645, cipher f02–f05 ↔ clear f06–f08): directly witnesses **`16 = r`** (*Portugal*, *Cardenal*, *escusarse*), **`ff = a`** (×2: *al*, *algo*), and **`250 = Rey`**.
 
-Out of the **82 cipher tokens (33 words)** in `#4183`:
-- **74 / 82 tokens (90.2%)** and **25 / 33 words (75.8%)** rest **100% on direct archival cipher+clear witnesses** in `OSUNA,CT.2` (`D.13`, `D.16`, `D.18`, `D.20`, `D.23`; full line-by-line references in `witness_table_osuna_ct2.tsv`).
-- Under Cyphersolver's strict 19 Nov 2026 word-count rule (counting any word containing an unglossed structural or contextual sign separately as grade I / non-witnessed), **25 / 33 words (75.8%)** are 100% archive-witnessed, **2 / 33 (`dos`, `llamo`)** use K1 structural rules directly parallel to `D.16`, and **6 / 33 (`quien`, `Señores`, `Cardenales`, `Condestable`, `Excelencia`, `él`)** use contextual/alphabetical K1 extensions — with **33 / 33 words (100.0%, 82 / 82 tokens)** replaying cleanly with 0 mismatches.
-- The remaining **8 tokens** (7 distinct signs across 8 words) are transparent structural/contextual `K1` extensions, all tagged explicitly in `key_k1_1648.tsv` and `reading_4183.tsv`:
-  - `h = e` (forced independently at **two** positions: `h 14 = él` with witnessed `14 = l`, and `88 h s = Cardenales` parallel to `D.16`'s `88 x t`),
-  - `2= = dos` (structural parallel to `D.16` `2§ = dos`, before plural `Señores Cardenales` and plural verb `me aseguran`),
-  - `24* = ll` (structural double-consonant `*` diacritic parallel to `D.16` `ē = ll`: `asi le llamo el criado`),
-  - `280 = Señor` (alphabetical `S` slot between `266 su Beatitud` and `294 tambien`: `dos Señores Cardenales`),
-  - `240 = quien` (alphabetical `Q` slot right after `235 quanto` / `236 quenta`: `a quien`, supplying the required indirect object of `envió recaudo`),
+### Strict Provenance Breakdown (Cyphersolver 19 Nov 2026 Rule)
+- **76 / 82 cipher tokens (92.7%)** and **27 / 33 cipher words (81.8%)** rest **100% on direct archival cipher+clear witnesses** in `OSUNA,CT.2` (`D.13`, `D.15`, `D.16`, `D.18`, `D.20`, `D.23`; line-by-line references in `witness_table_osuna_ct2.tsv`). This includes:
+  - **`dos` (`2=`)**: 7 direct archival witnesses of superscript-marked `2` = *dos* (`D.16` ×3, `D.13` ×1, `D.18` ×3).
+  - **`llamo` (`14* ff 33`)**: high-magnification comparison of L5 t3 against L5 t15 confirms L5 t3 is **`14*`** (witnessed `14 = l` ×10+ in `D.13`/`D.18` + witnessed superscript `✗` double-`l` diacritic ×4 in `D.15`/`D.16`/`D.18`, followed by witnessed `ff = a` ×6 and `33 = mo`).
+- The remaining **6 / 82 tokens** (5 distinct signs across **6 / 33 words**: *quien*, *Señores*, *Cardenales*, *Condestable*, *Excelencia*, *él*) are transparent contextual/alphabetical `K1` extensions, all explicitly flagged as `contextual_k1` in `key_k1_1648.tsv` and `reading_4183.tsv`:
+  - `h = e` (independently forced at **two** positions: `h 14 = él` with witnessed `14 = l`, and `88 h s = Cardenales` parallel to `D.16`'s `88 x t`),
+  - `280 = Señor` (alphabetical `SE-` slot just two numbers before witnessed `282 = secreto`, pluralized via `x R = es` exactly like witnessed `250 x R = Reyes` in `D.15`: *dos Señores Cardenales*),
+  - `240 = quien` (alphabetical `Q` slot right after witnessed `235 = quanto`, `236 = quenta`: *a quien*, supplying the required indirect object of *envió recaudo*),
   - `ser = Conde` (3-letter `K1` word-code class: `y e ser R 35 p+ ec = el Condestable`),
   - `9- = x` (horizontally barred `9`, distinct from plain `9 = p`: `up x 9- 51 ec 20 52 ff = Su Excelencia`).
+- **Full replay:** **82 / 82 cipher tokens (33 / 33 words, 100.0% exact replay, 0 mismatches)** verified by `verify_replay.py`.
 
 ---
 
@@ -32,15 +33,15 @@ Out of the **82 cipher tokens (33 words)** in `#4183`:
 
 1. **Pass 1 (100% Blind Visual Transcription, `blind_pass1_transcription.txt`, SHA-256 `9dbd1c196db8c57a361ddd51f8731ed32edc67bc494bac89ad94d2480e186864`):**
    - Produced from zoomed crops with zero Spanish values or key information supplied.
-   - Applying **archive-witnessed K1 tokens ONLY** (zero values from `#4183`, 67/82 tokens matched) beats all **200 / 200** shuffled-key controls on 17th-century Spanish 5-gram perplexity (`es17-26-n5`: **`3.8541 bpt`** vs control mean `4.8911`, best `4.0645`, **`z = +3.14`**) and scores `0.4196` (`z = +2.29`) on `lang/lexicons/es.json.gz` (min word length 5).
-2. **Adjudicated Transcription + Archive-Witnessed K1 ONLY (74/82 tokens, zero `#4183` values):**
-   - `es.json.gz` (len ≥ 4): **`0.6667`** vs 200 controls (`max 0.6304`, **`z = +3.21`**).
-   - `es.json.gz` (len ≥ 5): **`0.5285`** vs 200 controls (`mean 0.2067`, `max 0.4027`, **`z = +4.38`**).
-   - `es17-26-n5`: **`3.3126 bpt`** vs 200 controls (`mean 4.9403`, `best 4.1863`, **`z = +5.54`**).
+   - Applying **archive-witnessed K1 tokens ONLY** (zero values from `#4183`, 68/82 tokens matched) beats all **200 / 200** shuffled-key controls on 17th-century Spanish 5-gram perplexity (`es17-26-n5`: **`3.8119 bpt`** vs control mean `4.8395`, best `3.9992`, **`z = +3.62`**) and scores `0.4348` (`z = +2.35`) on `lang/lexicons/es.json.gz` (len ≥ 5).
+2. **Adjudicated Transcription + Archive-Witnessed K1 ONLY (76/82 tokens, zero `#4183` values):**
+   - `es.json.gz` (len ≥ 4): **`0.7031`** vs 200 controls (`max 0.5846`, **+11.9 pp above best of 200**, **`z = +3.76`**).
+   - `es.json.gz` (len ≥ 5): **`0.5781`** vs 200 controls (`mean 0.2070`, `max 0.4294`, **`z = +4.83`**).
+   - `es17-26-n5`: **`3.1979 bpt`** vs 200 controls (`mean 5.0576`, `best 4.3053`, **`z = +6.13`**).
 3. **Adjudicated + Full K1 (82/82 tokens = 100.0% exact replay via `verify_replay.py`, 0 mismatches):**
-   - `es.json.gz` (len ≥ 4): **`0.7740`** vs 200 controls (`max 0.6505`, **`z = +4.39`**).
-   - `es.json.gz` (len ≥ 5): **`0.6644`** vs 200 controls (`mean 0.3283`, `max 0.5030`, **`z = +5.06`**).
-   - `es17-26-n5`: **`2.6698 bpt`** vs 200 controls (`mean 4.7057`, `best 3.8843`, **`z = +6.89`**).
+   - `es.json.gz` (len ≥ 4): **`0.7740`** vs 200 controls (`max 0.6753`, **`z = +4.24`**).
+   - `es.json.gz` (len ≥ 5): **`0.6644`** vs 200 controls (`mean 0.3260`, `max 0.5200`, **`z = +4.96`**).
+   - `es17-26-n5`: **`2.6698 bpt`** vs 200 controls (`mean 4.7050`, `best 4.0626`, **`z = +7.03`**).
 
 ---
 
@@ -63,9 +64,9 @@ Albornoz notes in clear that *"Papone is here, and they say he is lodged in a ve
 ---
 
 ## 5. Files in This Bundle
-- `README.md` — Summary, archival key provenance (`D.13`, `D.16`, `D.18`, `D.20`, `D.23`), validation controls, and reading.
+- `README.md` — Summary, archival key provenance (`D.13`, `D.15`, `D.16`, `D.18`, `D.20`, `D.23`, `EST,LEG,3600`), validation controls, and reading.
 - `key_k1_1648.tsv` — Complete provenance-tagged K1 table for all tokens in `#4183`.
-- `witness_table_osuna_ct2.tsv` — Line-by-line archival cipher+clear witness table from `OSUNA,CT.2,D.13`, `D.18`, and `D.23` (PARES `3939412`, `3939417`, `3939393`).
+- `witness_table_osuna_ct2.tsv` — Line-by-line archival cipher+clear witness table from `OSUNA,CT.2,D.13`, `D.15`, `D.16`, `D.18`, `D.23` and `AGS EST,LEG,3600`.
 - `blind_pass1_transcription.txt` — Untouched 100% blind visual transcription (SHA-256 frozen before decoding).
 - `reading_4183.tsv` — Word-by-word 100% exact-replay table (82 cipher tokens, 33 words).
 - `decryption.txt` — Full clear context, line-by-line cipher replay, edited Spanish text, and English translation.
