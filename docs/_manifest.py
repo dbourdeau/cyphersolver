@@ -426,6 +426,11 @@ PAGES = [
          quote='&ldquo;Los de la se&ntilde;ora princesa veo tan bien ataviados que mas no pense ver&rdquo;',
          rights='Archivo General de Simancas, via PARES (Ministerio de Cultura).'),
 
+    dict(slug='trinityo11', label='Trinity O.1.1 recipe book', year='16th&ndash;17th century', footer_date='December 2026', y=1600, place='Trinity College Cambridge, MS O.1.1', st='partial', stt='key from adjacent plaintext · partial',
+         title='Cipher words in a German alchemical recipe book, Trinity College Cambridge MS O.1.1 (16th&ndash;17th century)',
+         blurb='A German and Latin book of alchemical and medical recipes hides the name of a drug or an operation here and there in invented angular letters, one sign per Latin letter. Harumi-Matsuba, with Claude agents, recovered the key from the plain recipe words beside the cipher and read 66 words on 14 pages: calamine, tutty, laudanum, spirit of wine, white arsenic, saltpetre. The plain TARTARI written above the cipher on f. 48r matches it letter for letter. No person has checked the transcription, and the project has not seen the images.',
+         quote='&ldquo;PREPARCIO SPIRITUS UINI&rdquo;',
+         rights='Manuscript: Trinity College Cambridge, MS O.1.1 (images CC BY-NC 4.0, not reproduced here); transcription, key and reading by Harumi-Matsuba with Claude agents (CC BY 4.0).'),
     dict(slug='brandenburg1600', footer_date='December 2026', label='Joachim Friedrich, postscript', year='1598 or 1603', y=1600, place='Brandenburg &rarr; his uncle and brother-in-law', st='partial', stt='read in part',
          title='Elector Joachim Friedrich of Brandenburg, a postscript with 17 cipher words (1598 or 1603)',
          blurb='One sheet in the Jülich-Berg files (Landesarchiv NRW, Jülich-Berg II 4978), catalogued only as a partly ciphered postscript of about 1600. Brice Dudout, with Claude, found its key on a sheet of Cleves-Jülich keys in the same archive (Jülich-Berg II 1938), chosen by a pre-registered rule, and read all 17 cipher words in their German context: the Elector urges his uncle and brother-in-law to leave France after the wedding and have his councillors at Regensburg excuse the journey to the Emperor. Under 300 cipher letters, so a partial reading explained; 14 of 17 words are sure after a blind shape plate. The finding aid&rsquo;s description of the key files was wrong. Contributed by Brice Dudout.',
@@ -4630,6 +4635,7 @@ IMAGES['zebid1898'] = None
 IMAGES['kobe1918'] = None
 IMAGES['haga1623-1628'] = None
 IMAGES['kerlerec1759'] = None
+IMAGES['trinityo11'] = None
 IMAGES['ibarra1560'] = None
 IMAGES['chauni1567'] = None
 IMAGES['beylon1769'] = None

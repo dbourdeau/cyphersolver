@@ -6619,6 +6619,14 @@
    "year": 1759,
    "found": 2008,
    "note": "Louisiana History 49:4 (2008), Table 2: 547 of about 700 entries. Used for the 11 groups of nos. 206, 207 and 215 that no clerk's pair covers, and as the aligner's dictionary in the first round."
+  },
+  {
+   "id": "k-trinityo11",
+   "label": "Invented letter alphabet of Trinity College Cambridge MS O.1.1",
+   "kind": "rebuilt here",
+   "by": "Harumi-Matsuba, with Claude agents",
+   "year": 1600,
+   "note": "One invented angular sign per Latin letter (20 letters, U and V share a sign), recovered from the plain recipe words beside the cipher on ff. 60r and 52r; confirmed by the plain TARTARI and TARTARI CRUDI over the cipher on f. 48r (19 of 19 letters). targets/trinityo11/key.tsv."
   }
  ],
  "links": [
@@ -10881,6 +10889,12 @@
    "target": "kerlerec1759",
    "how": "partial",
    "note": "11 groups (9 codes) still rest on Pusch's printed values alone"
+  },
+  {
+   "key": "k-trinityo11",
+   "target": "trinityo11",
+   "how": "rebuilt from",
+   "note": "key recovered from the plain recipe words beside the cipher; 63 of the 66 transcribed cipher words read sure"
   }
  ],
  "sources": [
@@ -12736,6 +12750,10 @@
   },
   {
    "key": "k-kerlerec1759"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-trinityo11"
   }
  ],
  "unlinked": {
