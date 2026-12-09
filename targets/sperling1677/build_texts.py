@@ -115,7 +115,7 @@ def main():
                     w = words[wi][0]
                     w = re.sub(r'\{\+([^}]*)\}', r'[\1]', w)
                     w = w.replace('Maj:tz', 'Maj:t')
-                    w = w.replace('forde[r]liga[s]t', 'forde[rligas]t')   # one hole word, one mark
+                    # forde[r]liga[s]t: one r left out, 100 (blotted) written for s; one word, counted as one hole
                     if doc == '5665' and w == 'winna' and len(g) == 10:
                         w = 'winne winna'          # the writer repeated (uinne uinna); his file gives one word for both
                     out.append(w)

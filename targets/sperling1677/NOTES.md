@@ -80,9 +80,9 @@ contributor reports the same check on 9 Dec. No edition of Sperling's Malmö let
 
 ## What stays open
 
-See Remaining gaps and the round 30 section below (10 Dec 2026), which supersedes the list that stood here.
+See Remaining gaps and the round 30 section below (9 Dec 2026), which supersedes the list that stood here.
 
-## Round 30 (10 Dec 2026): his reading files and glossed-leaf transcriptions (PR #1610)
+## Round 30 (9 Dec 2026): his reading files and glossed-leaf transcriptions (PR #1610)
 
 Files: `contributor_kvant/r29_2026-12-09/` (reading_5665.tsv, reading_5666.tsv, reading_5666_doublet_00351R.tsv,
 reading_5704.tsv, sperling2_glossed_A/B.tsv for 00028R and 00354L, sperling2_bare_A/B/D.tsv, SHA256SUMS).
@@ -113,7 +113,7 @@ rule) and three context guesses; what keeps the target **in progress** is the im
   `yp{+p}as` (105) and `säkerhete{+n}` (51) are written plainly as transcribed, so they are the writer's slips.
   Four sit on altered figures: in `Ho{+l}sten` the second digit of 97 is overwritten (91 would be l), in
   `snapha{+n}arne` the first digit of 88 is overwritten (58 would be n), in `{+h}wilke` the first digit of 92 is
-  overwritten (72 would be h), and in `forde{+r}liga{+s}t` the 100 is blotted. In `samman{+k}omsten` the group read 38
+  overwritten (72 would be h), and in `forde{+r}liga{+s}t` (written `forde[r]liga[s]t` in the reading) one r is simply missing and only the 100 written for s is blotted. In `samman{+k}omsten` the group read 38
   looks on the scan more like 30, which is k. Which figure lies under an alteration cannot be told on this scan, and
   the 30/38 call is ours, made knowing which figure the sense wants, so all eight stay holes. A reader with the original or a
   better image could settle the five altered or doubtful groups; they would put 5665 over the bar (two are enough).
@@ -131,12 +131,12 @@ rule) and three context guesses; what keeps the target **in progress** is the im
 
 Count: the writer's repeated word in 5665 ("kunne winne winna", the 10-group row) is now kept as both words in the
 reading, so the replay shows no silent difference: 5665 193 of 205 (94.1%), 5666 8 of 8, 5704 28 of 31 (three holes,
-over the short-text floor of two): 229 of 244 (93.9%). Every remaining hole now has an outside blocker (a figure the writer wrote or altered, or a code no gloss
+one more than the short-text floor of two allows): 229 of 244 (93.9%). Every remaining hole now has an outside blocker (a figure the writer wrote or altered, or a code no gloss
 gives), so the target is **read in part** and written up.
 
 ## Remaining gaps
 
-- Five words written with another figure, checked on the image (5665 `nåde{+l}igen` 97, `yp{+p}as` 105, `säkerhete{+n}` 51; 5704 `{+d}es` 97, `{+f}iendens` 94) and `giö{+r}a` (5704, the second 78 struck through, no r) - blocker: illegible; the writer's figures, legible but wrong, and no second copy
+- Five words written with another figure, checked on the image (5665 `nåde{+l}igen` 97, `yp{+p}as` 105, `säkerhete{+n}` 51; 5704 `{+d}es` 97, `{+f}iendens` 94) and `giö{+r}a` (5704, the second 78 struck through, no r) - blocker: illegible; legible but written wrong; no second copy
 - Five words on altered or doubtful figures in 5665 (`Ho{+l}sten` 97 overwritten, `snapha{+n}arne` 88 overwritten, `{+h}wilke` 92 overwritten, `forde{+r}liga{+s}t` 100 blotted, `samman{+k}omsten` 38 or 30) - blocker: illegible; the figure under the alteration cannot be told on the scan
 - Codes 195 and 198 (5665, read [?Landskrona], [?Christianstad] from context) and the 14 read as [?datum] - blocker: open-codes; not in the glossed leaves 00028R and 00354L
 
