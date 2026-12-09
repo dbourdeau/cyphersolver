@@ -36,6 +36,8 @@ The key table, `key/key_v1.tsv`, has 70 signs: 60 letter signs, 2 nasal marks, 7
 
 The polyphony rate is 0.022.
 
+In `validation.tsv` (the sign-by-sign pairs) every place where the reading departs from the sign's value in `key/key_v1.tsv` is marked in brackets: the two occurrences above as `[m]` and `[a]`, and the eight padding groups of 4298 that use letter signs (lb, 55, db, nl at the start; 55, pl, 22, hl at the end) as `[-]`, read as nothing although the key gives them a letter. The nasal marks dx and 11 add no letter; their key value is written `-`. Decoded with the key, those eight padding groups give "f m g r" and "m h d p", which is not Portuguese; that they are padding remains an inference.
+
 ## Readings (spelling normalised as in the edition; cipher words in ⟦ ⟧ in `decryption/<catalogue>.txt`, English in `translation/`)
 - **4298:** "As noticias que recebemos de Lisboa são taes que nos tirão a esperança de reconciliação; El Rei quer ser Imperador do Brasil; que o nosso amo passe a ser Regente; que se destrua a Constituição, e que o Brasil tome a si metade da divida public[a] de Portugal; emfim, Portugal quer guerra, e o Brasil lhe fará a vontade." The final a of "publica" is beyond the edge of the scan.
 - **4316:** "P.S. Contamos de romper amanham a negociação." The print has the same text.
