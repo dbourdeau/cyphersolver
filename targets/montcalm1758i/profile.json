@@ -290,7 +290,8 @@
       "kind": "transcription",
       "what": "Two further blind readings agreed at groups 469, 476 and 685, bringing the total supported by two readings to 158/161. Groups 52, 251 and 638 remain open. See key/levis_second_readings.tsv.",
       "result": "partial"
-    }
+    },
+    {"date": "2026-12-09", "kind": "verification", "what": "Write-up sweep: status checked against the numbers (757 of 757 words read from Casgrain's print of the period decipherment; the in-progress reason, doubtful cells workable from the letters, was met by the settled cells and the Lévis readings); page docs/montcalm1758i.html and ledgers written.", "result": "worked"}
    ],
   "outcome": {"validation": {"date": "2026-11-13", "model": "fr-1750-nospace", "file": "validation.tsv", "tokens": 1292, "types": 273, "tokens_per_type": 4.73, "score": -2.13, "nulls": {"random keys": {"n": 200, "mean": -3.164, "sd": 0.091, "max": -2.929, "z": 11.4, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.212, "sd": 0.01, "max": -2.198, "z": 8.4, "p": 0.1429}}, "power": -2.167, "verdict": "pass", "notes": "claimed per-occurrence score -2.13; polyphony 0.0; 15 unread tokens left out; annealer on the real text from random keys reached -2.167"}, 
     "class": "already solved",
