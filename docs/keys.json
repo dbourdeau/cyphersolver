@@ -6507,6 +6507,14 @@
    "note": "Rebuilt from the chancery's interlinear decipherments of two other Sperling dispatches in the same volume (R0003390 00028R, 21 Sept 1677; 00354L, 9 June 1678) and applied unchanged to three bare letters. Replayed by the project; statistical test on a modern Swedish model: pass."
   },
   {
+   "id": "k-sperling1678",
+   "label": "Göran Sperling's Swedish number table, Malmö July 1678 (System 2B): Carl Bonde's Paris table of 1674-1676 with its numbers lowered by 13, 12 or 11, numbers 6-179, one number a letter, a few doubled letters (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Viktor Kvant, with AI agents",
+   "year": 1678,
+   "note": "Matched to Bonde's table under the shift and confirmed on the chancery's interlinear decipherments of two later Sperling dispatches in the same volume (R0003391 00019L, 17 July 1678; 00020R, 24 July 1678); applied to three bare letters. Replayed by the project; statistical test on a modern Swedish model: pass."
+  },
+  {
    "id": "k-manderstrom1768",
    "label": "Christopher Manderström's Swedish syllabary, 1768: 55 three-digit values (row 1-9, column 01-29) in alphabetical order, separators 000 0x0 x0x xxx (key.tsv)",
    "kind": "rebuilt here",
@@ -10801,6 +10809,18 @@
    "note": "recovered from the ciphertext of both letters (4 June the training text, 9 June read with the frozen key); 8 nomenclator values probable"
   },
   {
+   "key": "k-sperling1678",
+   "target": "sperling1678",
+   "how": "rebuilt from",
+   "note": "Bonde's table shifted, confirmed on the glosses of 00019L and 00020R, applied to catalogue 5519, 5517 and 5518; codes 189 and 207 not in it"
+  },
+  {
+   "key": "k-bonde1676",
+   "target": "sperling1678",
+   "how": "adapted",
+   "note": "the Malmö table of July 1678 is Bonde's table with its numbers lowered by 11-13; Malcolm McBratney's key agrees on 101 of 116 values under the shift"
+  },
+  {
    "key": "k-sperling1677",
    "target": "sperling1677",
    "how": "rebuilt from",
@@ -12711,6 +12731,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-sperling1677"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-sperling1678"
   },
   {
    "source": "s-cyphersolver",

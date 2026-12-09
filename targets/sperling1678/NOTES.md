@@ -1,7 +1,5 @@
 # Göran Sperling (Malmö) to Charles XI, July 1678: Carl Bonde's 1676 number table shifted (Riksarkivet R0003391; catalogue 5517, 5518, 5519)
 
-Status: in progress
-
 Catalogue 5517, 5518, 5519.
 
 Stockholm, Riksarkivet, *Kollegiers m.fl., landshövdingars, hovrätters och konsistoriers skrivelser till Kungl. Maj:t, Skåne,
@@ -88,33 +86,58 @@ for 00019L and 00020R, README_r29.md, SHA256SUMS).
 The target stays **in progress**: 5518 is under the bar, and the image comparison and the other letters are not done.
 
 
+## Round 31 (9 Dec 2026): images, siblings, texts
+
+- **Images.** Every cipher line was compared with the full-size Riksarkivet images: 00008L (5519, five lines), 00013R
+  (5517, five lines), 00016L (5518, nineteen lines). All 366 groups agree with his transcription group for group; the
+  seven doubts of his two readers (below) read as he has them. The 130 of 5517 L02 is written over another figure, and
+  the 13 at the end of 5518 L11 is retouched; both read as transcribed.
+- **conser{+v}era.** On 00016L line 13 the seven groups 36 151 20 110 66 89 148 (c o n s e r a) are written plainly in one
+  run, with no gap or blot: the writer left out three letters (v, e, r). The reading writes it `cons[erv]era`, where the
+  replay aligns the wanting letters. It stays a hole.
+- **Codes 189 and 207.** Neither is in Bonde's key (no codes 180-240 in `bonde1676/key.tsv`) nor on the glossed leaves
+  00019L and 00020R (whose code values his file gives); neither occurs again in the three letters. Images 00014 and 00015
+  carry clear postscripts, not cipher, and the volume thumbnails show no second copy of 5518 (marked doublet). They stay
+  open: no gloss gives them.
+- **The glossed leaves.** The key applied to his transcriptions of 00019L and 00020R gives the chancery's gloss line by
+  line (*försöria oss medh all nödtorft*, *landskronåochhelsingiorg* under "Landscrona och Helsingborg", *incommodera
+  eller hindra*), apart from scattered slips in his transcription of those leaves.
+- **Texts.** `build_texts.py` writes key.tsv, transcription, decryption and reading files from his files; the replay
+  (`docs/_replay.py sperling1678`) reproduces the readings with every difference marked (66 of 67 words exact, the
+  other `cons[erv]era`). Statistical test (`docs/_validate.py`, sv-modern): -2.350 against -5.949 for random keys and
+  -2.850 for keys refitted to shuffled cipher (best -2.807): pass.
+- **Other letters.** Further Sperling dispatches of July-October 1678 in R0003391 in the same table, if any, are new
+  leads, not gaps in these three letters.
+
+Count: 5519 10 of 10, 5517 15 of 15, 5518 42 of 45 (93.3%; the figure 2000 counted as a word): 67 of 70 (95.7%). 5518 is
+under the bar and too long for the short-text floor. Every remaining hole now has an outside blocker (two codes no gloss
+gives, three letters the writer left out), so the target is **read in part** and written up.
+
 ## Remaining gaps
 
-- Codes 189 and 207 before "2000 tunnor miöl" (5518) - blocker: open-codes
-- `conser{+v}era` in 5518 - blocker: illegible
-- Transcription not compared with the images here - blocker: not-attempted
-- Other Sperling letters of July-October 1678 in R0003391 in the same table - blocker: not-attempted
+- Codes 189 and 207 before "2000 tunnor miöl" (5518) - blocker: open-codes; not in Bonde's key or on the glossed leaves 00019L and 00020R, and used nowhere else
+- `cons[erv]era` (his `conser{+v}era`) in 5518 - blocker: illegible; checked on 00016L line 13, the writer's seven groups give consera with no gap, and no second copy was found
 
 ## Escalation
 
-- [x] siblings: glossed dispatches 00019L and 00020R in the same volume (contributor); Sperling's other systems in `sperling1677` and `sperling1679`.
-- [x] clear-pages: the clear Swedish around each passage is in his transcription; context only.
-- [x] known-keys: Bonde's table (`targets/bonde1676/key.tsv`) compared under the shift: 101 of 116 values agree.
+- [x] siblings: glossed dispatches 00019L and 00020R in the same volume (key applied here, round 31: gives the gloss); images 00014 and 00015 (clear postscripts); the volume thumbnails (no second copy of 5518); Sperling's other systems in `sperling1677` and `sperling1679`.
+- [x] clear-pages: the clear Swedish around each passage is in his transcription; context only, it does not give codes 189 and 207.
+- [x] known-keys: Bonde's table (`targets/bonde1676/key.tsv`) compared under the shift: 101 of 116 values agree; it has no codes 180-240.
 - [x] print: catalogue vetting of 8 Dec 2026, nothing found.
-- [ ] key-rebuild: codes 189 and 207 might be filled from Bonde's word codes (his 1675-1678 despatches); not tried.
-- [ ] retry: recount once marked reading files arrive.
+- [x] key-rebuild: codes 189 and 207 sought in Bonde's key and the glossed leaves (round 31); no value found. Sense alone would be a guess (a quantity or a place before "2000 tunnor miöl").
+- [x] retry: recounted on his marked reading files (round 30) and after the image comparison (round 31): 67 of 70.
 
 ## Transcription doubts
 
-From his file, settled between his two readers; none checked on the image here:
+From his file, settled between his two readers; all seven checked on the image here (round 31), each as he reads it:
 
-- `147` vs `144` (5519, 00008L L05) - read: 147 (s in "önskas"); checked: decode, his two readers
-- `130` vs `180` (5517, 00013R L02) - read: 130 (e in "fienden"); checked: decode, his two readers
-- `10, 17` vs `60, 47` (5517, 00013R L03) - read: 10, 17 (e, l); checked: decode, his two readers
-- `110` vs `120` (5517, 00013R L05) - read: 110 (s in "skilige"); checked: decode, his two readers
-- `47` vs `44` (5518, 00016L L02) - read: 47 (m in "miöl"); checked: decode, his two readers
-- `37` vs `97` (5518, 00016L L13) - read: 37 (d in "kunde"); checked: decode, his two readers
-- `137` vs `134` (5518, 00016L L17) - read: 137 (a in "ostadige"); checked: decode, his two readers
+- `147` vs `144` (5519, 00008L L05) - read: 147 (s in "önskas"); checked: image, decode, his two readers
+- `130` vs `180` (5517, 00013R L02) - read: 130 (e in "fienden"); checked: image, decode, his two readers
+- `10, 17` vs `60, 47` (5517, 00013R L03) - read: 10, 17 (e, l); checked: image, decode, his two readers
+- `110` vs `120` (5517, 00013R L05) - read: 110 (s in "skilige"); checked: image, decode, his two readers
+- `47` vs `44` (5518, 00016L L02) - read: 47 (m in "miöl"); checked: image, decode, his two readers
+- `37` vs `97` (5518, 00016L L13) - read: 37 (d in "kunde"); checked: image, decode, his two readers
+- `137` vs `134` (5518, 00016L L17) - read: 137 (a in "ostadige"); checked: image, decode, his two readers
 
 ## Credits
 
