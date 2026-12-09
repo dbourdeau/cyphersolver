@@ -1,0 +1,183 @@
+{
+ "schema_version": 1,
+ "target": "colbert1650",
+ "title": "Colbert to Le Tellier, two relations from the siege of Bordeaux, 8/9 and 12 September 1650, in Le Tellier-Colbert Cipher 1 (BnF Clairambault 460)",
+ "documents": [
+  {
+   "id": "clair460-0809sept1650",
+   "read": "read in part",
+   "shelfmark": "BnF Clairambault 460, pp. 95-101 (cipher on pp. 95-98 and 100); Gallica ark:/12148/btv1b90007103, views f53-f56",
+   "date": "8 and 9 September 1650",
+   "year": 1650,
+   "country": "France",
+   "route": "camp before Bordeaux (faubourg Saint-Seurin) -> Paris (attributed: Colbert to Le Tellier)",
+   "language": "French",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 374,
+    "distinct": 68,
+    "unit": "symbols",
+    "measured": false,
+    "file": "cvg/0809sept/cipher_v1.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Gallica facsimile; contributor's transcription with a second independent model transcription (670 of 721 signs agree over both relations)",
+    "image_quality": "good"
+   }
+  },
+  {
+   "id": "clair460-12sept1650",
+   "read": "read in part",
+   "shelfmark": "BnF Clairambault 460, pp. 133-141 (cipher on pp. 136-140); Gallica ark:/12148/btv1b90007103, views f72-f76",
+   "date": "12 September 1650",
+   "year": 1650,
+   "country": "France",
+   "route": "Bourg -> Paris (attributed: Colbert to Le Tellier)",
+   "language": "French",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 349,
+    "distinct": 61,
+    "unit": "symbols",
+    "measured": false,
+    "file": "cvg/12sept/cipher_v1.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Gallica facsimile; contributor's transcription with a second independent model transcription",
+    "image_quality": "good"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "Satoshi Tomokiyo's Le Tellier-Colbert Cipher 1 (September and November 1650): letters, figures and marked figures for letters and syllables, barred letters for names (S.E., the Grand Master). Six September sign shapes are not on the November reconstruction.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": "unknown",
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "names"
+   ]
+  },
+  "key_order": "unknown",
+  "word_division": "kept",
+  "sibling_key": "Tomokiyo's reconstruction from Colbert to Le Tellier, Amboise, 2 November 1650 (BnF fr. 6885 ff. 6-11), with the interlinear glosses there."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "published key",
+   "crib"
+  ],
+  "attack": "published key",
+  "human_role": "Craig Vander Galien directed AI sessions (transcription, key comparison, reading, recount) and sent the result as issue #1550; the maintainer filed it, reproduced the counts from the word ledger and checked duplicates and prior art in the repository.",
+  "tools": [
+   "contributor's replay (not run here)"
+  ],
+  "models": [
+   "Anthropic Claude",
+   "Google Gemini",
+   "OpenAI Codex"
+  ],
+  "sessions": 2,
+  "first_date": "2026-12-09",
+  "last_date": "2026-12-09"
+ },
+ "solution": [
+  {
+   "date": "2026-12-09",
+   "kind": "key from source",
+   "technique": [
+    "key matching",
+    "crib testing",
+    "contextual inference"
+   ],
+   "what": "Contributor (issue #1550): Tomokiyo's Le Tellier-Colbert Cipher 1 matched to the cipher of two relations in Clairambault 460, checked against the November 1650 glosses in fr. 6885 ff. 6r-8v; six September-only sign shapes valued from repeated words; 96 = re words excluded (the glosses give 96 = ra). 99 of 113 and 82 of 91 cipher words counted sure (181 of 204, 88.7%).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Maintainer review: no duplicate in targets, catalogue or leads (Lasry's Clairambault 460 targets are other pages and ciphers); counts 99/113 and 82/91 reproduced from words.tsv; 38 counted words rest on the six September-only shapes (without them 86/113 and 60/91); Tomokiyo notes the same cipher in Colbert to Le Tellier, Bourg, 17 Sept 1650 (fr. 6884 f. 109), printed in Clément's Lettres de Colbert t. I no. 20, so fr. 6884 and Clément must be checked for these relations before a first-reading claim. Gallica view f55 looked at; no sign-level check yet.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "read after matching with key from external sources",
+  "method_basis": "Tomokiyo's published reconstruction of Le Tellier-Colbert Cipher 1 (from a November 1650 letter) applied to these September relations, with six sign shapes valued here from repeated words.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read_method": "measured",
+  "fraction_read_source": "contributor's words.tsv strict column, reproduced here: 181 of 204 cipher words (99/113 and 82/91); not yet measured from a reading in this project's convention",
+  "fraction_read_unit": "words",
+  "fraction_read": 0.887,
+  "verification": [
+   "none"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "vandergalien",
+    "role": "new cipher with solution",
+    "date": "2026-12-09",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1550",
+    "note": "Identified the cipher of two relations in Clairambault 460 as Le Tellier-Colbert Cipher 1 and read them in part (repository CraigVG/colbert-1650-bordeaux-relations)."
+   },
+   {
+    "who": "tomokiyo",
+    "role": "key or decipherment used",
+    "note": "Le Tellier-Colbert Cipher 1, reconstructed on cryptiana from Colbert to Le Tellier, Amboise, 2 November 1650."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "the holes of the contributor's strict count and the six September-only sign shapes",
+    "blocker": "not-attempted",
+    "detail": "Not yet reviewed sign by sign against the images here."
+   },
+   {
+    "item": "prior reading in Clément t. I or in BnF fr. 6884",
+    "blocker": "not-attempted",
+    "detail": "Tomokiyo: the Bourg letter of 17 Sept 1650 in this cipher (fr. 6884 f. 109) is printed in Clément t. I no. 20. Not checked in this session."
+   }
+  ]
+ }
+}
