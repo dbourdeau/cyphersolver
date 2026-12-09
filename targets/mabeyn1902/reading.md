@@ -1,7 +1,7 @@
 <!-- measure: cipher_markup=⟦⟧ -->
 # Reading — Catalogue No. 2577 (`mabeyn1902`, `HPBK 550`, `HPBK 595`, `HPBK 483`, & `HPBK 599`)
 
-Conventions: clear Ottoman headers, dates, body phrases, and signatures appear unmarked outside `⟦...⟧`; enciphered Ottoman words appear inside `⟦...⟧` with enciphered grammatical suffixes attached to their host stem (word-level grouping, zero silent emendations). Unread or unanchored codes stay visibly marked `[?code]`; genuine ink-typo holes on `HPBK 595` (`12866` for `22866 = صنعا`, `14314` for `16314 = لري`) are marked `[?E1_12866:صنعا]` and `[?E1_14314:لري]`. Any cipher word containing `[?` counts as a `hole`. Marked editorial/orthographic adjustments (`[ق>ك]` for `42` glossed `ك` on `HPBK 483 L13`, and `[ن]` where `668 = ده` is glossed `نده` on `HPBK 599 L01–L02`) are bracketed transparently and verified by `docs/_replay.py --check`.
+Conventions: clear Ottoman headers, dates, body phrases, and signatures appear unmarked outside `⟦...⟧`; enciphered Ottoman words appear inside `⟦...⟧` with enciphered grammatical suffixes attached to their host stem (word-level grouping, zero silent emendations). Under the maintainer read-bar rule (`#1592`), BOTH unread/open codes (`[?code]`) AND editorial letter changes/supplies (`[ق>ك]`, `[محل>اولنه]`, `[ن]`, `[و>ن]`) count as holes in `profile.json` and `verify_2577.py`. Every difference is reproduced and marked transparently in `docs/_replay.py --check`.
 
 ## HPBK 550 (13 Apr 1902 / 31 Mart 1318; System A Ed.2 `Utarid-sabah` `+18`)
 
@@ -18,8 +18,8 @@ Conventions: clear Ottoman headers, dates, body phrases, and signatures appear u
 ## HPBK 595 (21 Feb 1901 / 8 Subat 1316; System A Ed.1 `Sems-i sabah` `+0`)
 
 - **HPBK_595_L00:** يدنجي اردو همايون مشيريت جليله سنه
-- **HPBK_595_L01:** شمس صباح ⟦[?E1_12866:صنعا]ده⟧ ⟦محبوس⟧ بولنان ⟦قصدهص⟧ ⟦زاده⟧
-- **HPBK_595_L02:** ⟦صبا⟧ جلبي ⟦سعيد⟧ ⟦بط⟧ اسباب ⟦فرار[?E1_14314:لري]⟧ بعض طرفدن
+- **HPBK_595_L01:** شمس صباح ⟦[?E1_12866:صنعا]ده⟧ ⟦محبوس⟧ بولنان ⟦قصيدهجي⟧ ⟦زاده⟧
+- **HPBK_595_L02:** ⟦ضيا⟧ جلبي ⟦سعيد⟧ ⟦بك⟧ اسباب ⟦فرار[?E1_14314:لري]⟧ بعض طرفدن
 - **HPBK_595_L03:** ⟦تسهيل⟧ ايدلمكده اولديغي عرض و اخبار قلنمش و ⟦مرقومانك⟧ و ⟦انده⟧
 - **HPBK_595_L04:** ⟦له⟧ برابر بولنان ⟦فردينك⟧ بونلر ⟦فرار⟧
 - **HPBK_595_L05:** ⟦ي⟧ ⟦موجب⟧ ⟦مسيوليت⟧ ⟦شديده⟧ اوله جغندن ⟦محافظهلرينه⟧ صوك
@@ -46,7 +46,7 @@ Conventions: clear Ottoman headers, dates, body phrases, and signatures appear u
 - **HPBK_483_L13:** ⟦تن[ق>ك]ه ايچون معمول قوطي⟧
 - **HPBK_483_L14:** ⟦ايچنه⟧ النه رق و برده ⟦سينته⟧
 - **HPBK_483_L15:** ⟦قوقوسندن محافظه⟧
-- **HPBK_483_L16:** ايدلمك اوزره ⟦تسليم اولنه[?711:جق] وابورك اك محـ⟧
+- **HPBK_483_L16:** ايدلمك اوزره ⟦تسليم [محل>اولنه][?711:جق] وابورك اك محـ⟧
 - **HPBK_483_L17:** ⟦فظه لي و معتنا محلده⟧
 - **HPBK_483_L18:** بوصورتله ⟦خصوصنك اقتضاي د[?69:ره] بـ⟧
 - **HPBK_483_L19:** ⟦الاطراف تبليغي ايله كاب⟧
@@ -58,15 +58,15 @@ Conventions: clear Ottoman headers, dates, body phrases, and signatures appear u
 - **HPBK_599_L02:** ⟦لي⟧ دائر ⟦ه س[ن]ده استكمالي منبع ف⟧
 - **HPBK_599_L03:** ⟦ساد⟧ اولان ⟦شقي معهودك الده⟧ ايدلس ⟦مت⟧
 - **HPBK_599_L04:** ⟦وقف⟧ كورينمكده اولديغندن و بوكا ⟦علمادن⟧
-- **HPBK_599_L05:** ⟦و سائره دن مركب بر هيئ⟧
+- **HPBK_599_L05:** ⟦و سائره دن مركب هيئ⟧
 - **HPBK_599_L06:** ⟦ت⟧ واسطه سيله ⟦نام نامي شري⟧
 - **HPBK_599_L07:** ⟦عته⟧ اوله رق ⟦نصيحت دينيه اجراسيله يمن⟧
 - **HPBK_599_L08:** ⟦دن چيقوب اوراده كي ا⟧
 - **HPBK_599_L09:** ⟦ملاكنه بر خلل كتور⟧
 - **HPBK_599_L10:** ⟦مامك⟧ اوزره ⟦قرق اللي بي⟧
 - **HPBK_599_L11:** ⟦ك غروش معاش تخص⟧
-- **HPBK_599_L12:** ⟦يصيله درسعادت [?778]⟧ و ياخو ⟦ود⟧
-- **HPBK_599_L13:** ⟦ممالك شاهانه دن كند⟧
+- **HPBK_599_L12:** ⟦يصيله درسعادت [?778]⟧ و ياخود
+- **HPBK_599_L13:** ⟦ممالك شاهانه دن ك[و>ن]د⟧
 - **HPBK_599_L14:** ⟦يسنك انتخاب⟧ ايده جكي ديكر ⟦بر⟧
 - **HPBK_599_L15:** ⟦يرده معززا و مر⟧
 - **HPBK_599_L16:** ⟦فها اقعادي تعل⟧
