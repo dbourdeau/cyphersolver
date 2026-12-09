@@ -101,22 +101,12 @@ the figure of record keeps them as holes, since the marks' function is not attes
 
 ## Remaining gaps
 
-- D.61: about 95 words carry a nomenclator code that has no value in key B (172 ×7, Jug ×6, ac ×5, 13 ×5, sul, sam,
-  faf ×4, sut, pin, elt, Lux, 183, 174 ×3 and about 45 single codes) - blocker: open-codes; never in an aligned pair of
-  key B. The clear copies cited by the calendar (Brussels, AGR, Secrétairerie d'État et de Guerre, reg. 205 fol. 64 ff.;
-  AGS Estado leg. 2339) would give them; not consulted.
-- D.61: 29 marked figures in the cost passage - blocker: open-codes; the arithmetic closes (above), the marks are not
-  attested in a pair.
-- D.61: 14 words where the key gives a near-miss (unos/rnos, de/que, maestres/maestris ...) - blocker:
-  needs-physical-access; emendations, only a clear copy can check them.
-- D.75: 55 words on values inferred from the grid, a mark or context, 12 unvalued codes (130, 113, 190, nul, Luc, Lin,
-  Lin:, PI, pE, may, pat), 13 emended - blocker: open-codes; the clear copy cited by the calendar (AGR reg. 205 fol. 107
-  ff.) was not consulted.
-- D.75: 6 words on a doubtful sign or mark (`?16` ×2, `?4`, `fer^CAR` ×2, `?he^"`) - blocker: illegible; the marks'
-  function is not known.
-- D.80: 11 words on inferred values (trate, reformación ×2, ajustalle, gente, presidios, también, gasta, otra, aviseis,
-  vuestro) and 9 unvalued codes (ple, Jan, plu ×2, ven, faf, ilt, saf, vel) - blocker: open-codes; no clear counterpart
-  of D.80 is identified.
+- D.61: about 95 words with a nomenclator code that has no value in key B (172 ×7, Jug ×6, ac ×5, 13 ×5, sul, sam, faf ×4, sut, pin, elt, Lux, 183, 174 ×3 and about 45 single codes) - blocker: open-codes; never in an aligned pair of key B; the clear copies cited by the calendar (Brussels AGR, SEG reg. 205 fol. 64 ff.; AGS Estado leg. 2339) would give them, not consulted.
+- D.61: 29 marked figures in the cost passage - blocker: open-codes; the arithmetic closes (above), the marks are not attested in a pair.
+- D.61: 14 emended words where the key gives a near-miss (unos/rnos, de/que, maestres/maestris ...) - blocker: needs-physical-access; only a clear copy can check them.
+- D.75: 55 words on values inferred from the grid, a mark or context, 12 unvalued codes (130, 113, 190, nul, Luc, Lin, Lin:, PI, pE, may, pat), 13 emended - blocker: open-codes; the clear copy cited by the calendar (AGR reg. 205 fol. 107 ff.) was not consulted.
+- D.75: 6 words on a doubtful sign or mark (`?16` ×2, `?4`, `fer^CAR` ×2, `?he^"`) - blocker: illegible; the marks' function is not known.
+- D.80: 11 words on inferred values (trate, reformación ×2, ajustalle, gente, presidios, también, gasta, otra, aviseis, vuestro) and 9 unvalued codes (ple, Jan, plu ×2, ven, faf, ilt, saf, vel) - blocker: open-codes; no clear counterpart of D.80 is identified.
 
 ## Escalation
 
@@ -133,22 +123,21 @@ the figure of record keeps them as holes, since the marks' function is not attes
 
 ## Transcription doubts
 
-- D.61 (whole letter) - read: the independent Gemini transcription is the published one; checked: transcription
-  (a separate Codex transcription agrees on 1,749 of 1,759 signs; the ten differences in
-  `vandergalien/4395/sign_comparison.json` and `4395/TRANSCRIPTION_DOUBTS.md`), decode; the words they touch are holes.
-  Not compared with the image here.
-- D.61 p2.05 barred K - read: Kbar, unvalued; checked: transcription (both transcribers mark it), decode; a hole.
-- D.75 pp. 1-2 - read: the contributor's single transcription (Claude, not blind to the key); checked: image (p. 1 lines
-  1-9, here), decode; no second complete transcription exists for these two pages. Page 3 was transcribed again
-  independently (`4396/TRANSCRIPTION_DOUBTS.md`).
-- D.75 `?16` ×2, `?4`, `fer^CAR` ×2, `?he^"` - read: as marked; checked: image (contributor), decode; the six words are
-  holes.
-- D.75 `8bar` (p1.05, p1.06, p1.13, p2.01) - read: a figure 8 crossed by a bar, `dios` by inference; checked: image,
-  decode; grade I, holes.
-- D.80 `?uit:` (c8), `?END` (c9) - read: uit: (avise, inferred), END (null); checked: image (contributor), decode; the
-  word on `uit:` is a hole.
-- D.80 the rest - read: as transcribed; checked: image (here, the whole frame at reduced size), decode, transcription
-  (independent re-transcription by Codex, `4398/TRANSCRIPTION_DOUBTS.md`).
+- D.61 p2.09 and p5.04 curled endings (duL/dul, yas/ya) - read: unvalued codes; checked: image (contributor), decode, transcription (two transcripts differ); holes.
+- D.61 p2.05 barred K - read: Kbar, unvalued; checked: image (contributor), decode, transcription (both transcripts mark it); a hole.
+- D.61 p2.11, p2.13 y against barred y - read: y; checked: image (contributor, favours the barred y), decode, transcription; the two words are holes.
+- D.61 p2.12 a4 against 4 - read: a4 (compasion); checked: image (contributor), decode, transcription.
+- D.61 p2.13 superscript PIbar against h4 - read: unclear mark; checked: image (contributor), decode, transcription; a hole.
+- D.61 p3.17 y against g - read: y; checked: image (contributor), decode, transcription; remitieron is a hole.
+- D.61 p4.07 END against q - read: END; checked: image (contributor), decode, transcription (D.62 supports the sense); not counted as a full word.
+- D.61 p4.13 19 against 15 - read: 19 (image favours 15, no value either way); checked: image (contributor), decode, transcription; a hole.
+- D.61 p4.19 g against y - read: g; checked: image (contributor), decode, transcription; not promoted.
+- D.61 the rest - read: the blind Gemini transcription as published; checked: decode, transcription (a separate Codex transcription agrees on 1,749 of 1,759 signs, `vandergalien/4395/sign_comparison.json`), image (contributor; not compared with the image here).
+- D.75 pp. 1-2 - read: the contributor's single transcription (Claude, not blind to the key); checked: image (p. 1 lines 1-9, here), decode; no second complete transcription of these two pages; page 3 transcribed again independently (`4396/TRANSCRIPTION_DOUBTS.md`).
+- D.75 `?16` ×2, `?4`, `fer^CAR` ×2, `?he^"` - read: as marked; checked: image (contributor), decode; the six words are holes.
+- D.75 `8bar` (p1.05, p1.06, p1.13, p2.01) - read: a figure 8 crossed by a bar, `dios` by inference; checked: image (contributor), decode; grade I, holes.
+- D.80 `?uit:` (c8), `?END` (c9) - read: uit: (avise, inferred), END (null); checked: image (contributor), decode; the word on `uit:` is a hole.
+- D.80 the rest - read: as transcribed; checked: image (here, the whole frame at reduced size), decode, transcription (independent re-transcription by Codex, `4398/TRANSCRIPTION_DOUBTS.md`).
 
 ## Files
 

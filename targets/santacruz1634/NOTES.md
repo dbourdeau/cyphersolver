@@ -54,10 +54,8 @@ the group has two candidate values and no clean pair.
 
 ## Remaining gaps
 
-- Codes `49'` (priesa), `han~` (os), `135+` (socorráis), `88` (particular) - blocker: open-codes; never in an aligned
-  sibling pair; the readings are from context only.
-- `DEL+` (encaminar) - blocker: open-codes; the only pair is contradictory (D.112 *encargar* against D.111's spelled
-  *encaminar*).
+- Codes `49'` (priesa), `han~` (os), `135+` (socorráis), `88` (particular) - blocker: open-codes; never in an aligned sibling pair; the readings are from context only.
+- `DEL+` (encaminar) - blocker: open-codes; the only pair contradicts itself (D.112 *encargar* against D.111's spelled *encaminar*).
 
 ## Escalation
 
@@ -72,16 +70,11 @@ the group has two candidate values and no clean pair.
 
 ## Transcription doubts
 
-- `DEL+` (29.07) - read: a taller outline triangle with an attached +, kept apart from DEL; checked: image (here),
-  decode, transcription (blind transcript agrees); hole.
-- `han~` / `han^` (29.08) - read: the forked mark over han; checked: image, decode, transcription (the two transcripts
-  name the mark differently); hole.
-- `33E'`, `49'` (29.05) - read: raised marks kept, not normalised; checked: image (here), decode; `49'` is a hole,
-  `33E'` gives a sure word.
-- `puz3` (29.08, 29.10), `Lloop` (29.02, 29.04) - read: one label each, compared with the sibling instances; checked:
-  image, decode; words sure.
-- The one disagreement of the two blind transcripts (216 of 217 signs agree, `sign_comparison.json`) falls in an
-  already unresolved word.
+- `DEL+` (29.07) - read: a taller outline triangle with an attached +, kept apart from DEL; checked: image (here), decode, transcription (the second transcript agrees); a hole.
+- `han~` / `han^` (29.08) - read: the forked mark over han; checked: image, decode, transcription (the two transcripts name the mark differently); a hole.
+- `33E'`, `49'` (29.05) - read: raised marks kept, not normalised; checked: image (here), decode; `49'` is a hole, `33E'` gives a sure word.
+- `puz3` (29.08, 29.10), `Lloop` (29.02, 29.04) - read: one label each, compared with the sibling instances; checked: image (contributor), decode; words sure.
+- the one sign on which the two blind transcripts differ (216 of 217 agree, `vandergalien/4401/sign_comparison.json`) - read: as in the published transcription; checked: image (contributor), decode, transcription; it falls in a word that is already a hole.
 
 ## Files
 
