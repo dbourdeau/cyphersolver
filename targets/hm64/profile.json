@@ -40,16 +40,16 @@
   "symbol_kind": "digits and letters",
   "distinct_symbols": 4,
   "diacritics": {
-   "used": "no"
+   "used": false
   },
   "homophones": {
-   "used": "no"
+   "used": false
   },
   "nomenclator": {
-   "present": "no"
+   "present": false
   },
   "nulls": {
-   "present": "no"
+   "present": false
   },
   "key_order": "alphabetical",
   "word_division": "kept",
@@ -134,6 +134,15 @@
    "technique": [
     "contextual inference"
    ]
+  },
+  {
+   "kind": "control",
+   "date": "2026-12-09",
+   "what": "Maintainer review of PR #1591: recounted the cipher words under the sure-words rule. 'traveleth' counts as a hole because its first vowel sign (a display form found only on f. 163r) is read 2 from context alone; 7 read of 10 cipher words (0.70), against the contributor's 8 of 10. The short-text floor (2 holes) does not hold. Gaps given outside blockers where they have one; f. 143r and the image check of the 163r sign are still workable, so the target stays in progress.",
+   "result": "partial",
+   "technique": [
+    "manual reconstruction"
+   ]
   }
  ],
  "outcome": {
@@ -145,36 +154,41 @@
   ],
   "class": "read in part",
   "key": "recovered",
-  "fraction_read": 0.8,
+  "fraction_read": 0.7,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "dudout/hm64_reading.md: 8 sure of 10 certain cipher words; 8 of 13 (0.62) with the three doubtful f. 50r words",
+  "fraction_read_source": "dudout/hm64_reading.md, recounted at maintainer review 9 Dec 2026: 7 read of 10 certain cipher words (mesell, ceruse, mesel, charme, stanche, blode, cherme). Holes: 'traveleth' (163r; its first vowel sign, a display form found only here, is read 2 from context alone, marked probable by the contributor), 111r SC6e6NT and 143r 2B2?d2?. The contributor counted 8 of 10, with traveleth read. The three doubtful f. 50r words are not counted (not shown to be cipher).",
   "verification": [
    "historical consistency"
   ],
-  "notes": "Read in part (9 Dec 2026, Brice Dudout): whole volume swept; 111r and 143r unresolved; f. 50r odd words may not be cipher. The Huntington's Verso commentary had already said that vowels are swapped for numbers on f. 163r (no table or reading).",
+  "notes": "Read in part (9 Dec 2026, Brice Dudout, PR #1591; recounted at review: 7 of 10). Whole volume swept; 111r and 143r unresolved; traveleth's display sign probable; f. 50r odd words may not be cipher. The Huntington's Verso commentary had already said that vowels are swapped for numbers on f. 163r (no table or reading).",
   "gaps": [
    {
+    "item": "f. 163r TRɲ63LETH ('traveleth'): the first vowel sign",
+    "blocker": "too-short",
+    "detail": "a display form found only here; read 2 = a from context; an enlarged image check of the sign against the scribe's display 2 could make it sure (images not reachable from the review session)"
+   },
+   {
     "item": "f. 111r SC6e6NT",
-    "blocker": "not-attempted",
-    "detail": "key gives 'scueunt', no word; 'sweven(ing)' fits the sense, not the signs"
+    "blocker": "too-short",
+    "detail": "the key gives 'scueunt', no word; single occurrence, no repeat or parallel; 'sweven(ing)' fits the sense, not the signs"
    },
    {
     "item": "f. 143r 2B2?d2?",
-    "blocker": "not-attempted",
-    "detail": "small cursive after 'kepe the from lecherye'; first sign may be p with stroke; may be a note, not cipher"
+    "blocker": "illegible",
+    "detail": "small cursive after 'kepe the from lecherye'; two signs not read; may be a note, not cipher; a closer reading of the hand is still possible"
    },
    {
     "item": "f. 50r items 35-36, three odd words",
-    "blocker": "not-attempted",
-    "detail": "dots and loops, not the numerals; unclear whether cipher"
+    "blocker": "illegible",
+    "detail": "dots and loops, not the numerals; whether they are cipher at all is open; not counted"
    }
   ],
   "credits": [
    {
     "who": "dudout",
     "role": "solution",
-    "note": "full-volume sweep, transcription, key a=2 e=3 o=5 u=6 and reading of 8 of 10 cipher words (dudout/)",
+    "note": "Brice Dudout, with AI agents: full-volume sweep, transcription, key a=2 e=3 o=5 u=6 and the reading of the cipher words (dudout/); PR #1591",
     "date": "2026-12-09"
    }
   ],
@@ -187,17 +201,18 @@
     "reading": "dudout/hm64_reading.md",
     "language": "en",
     "state": "read in part",
-    "read_share": 0.8,
+    "read_share": 0.7,
     "summary": "Cipher hides the key word of recipe and charm headings: how to make a man seem a leper ('seme a mesell', with ceruse in his pottage), 'a good charme to stanche blode', a charm 'for a woman that traveleth of childe', 'a cherme for wicked wights'.",
-    "note": "8 sure, 0 probable, 2 unresolved of 10 certain cipher words; the ɲ sign of 163r read as 2 is probable.",
+    "note": "Recount at review (9 Dec 2026): 7 read of 10 cipher words; traveleth is a hole because its first vowel sign is read from context only (contributor: 8 of 10). The floor for short texts (2 holes) does not hold with 3 holes.",
     "reading_review": {
-     "grade": "B",
-     "by": "Claude Opus (AI agent) for Brice Dudout, contributor self-assessment; maintainer to confirm",
+     "grade": "A",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 29)",
      "reader_kind": "model",
-     "independent": false,
      "date": "2026-12-09",
-     "note": "Each read word is an ordinary Middle English word that completes its heading ('to seme a mesell', 'take ceruse', 'a good charme to stanche blode', 'a woman that traveleth', 'a cherme for wicked wights'); 158r is backed by the clear charm text that follows. Two words do not read. B: coherent, short corpus, two holes."
-    }
+     "note": "Read the transcription and the reading table: the seven read words each complete their heading as ordinary Middle English ('for to make won to seme a mesell', 'take ceruse & do hit in thy potages', 'a good charme to stanche blode', 'here is a cherme for wicked wights'); 158r is backed by the clear blood charm that follows it. Holes are scattered single words (traveleth probable, 111r and 143r unread). Images not seen by this reviewer."
+    },
+    "cipher_words": 10,
+    "holes": 3
    }
   ]
  }

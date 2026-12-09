@@ -1,4 +1,6 @@
-Status: read in part (9 Dec 2026): key found, 8 of 10 cipher words read
+Status: in progress (maintainer review, 9 Dec 2026): key found (PR #1591, Brice Dudout); 7 read of 10 cipher words by the
+sure-words rule (the contributor counted 8: 'traveleth' rests on a display sign read from context). f. 143r and the
+image check of the 163r sign are still workable, so this is not yet a finished partial.
 
 # HM 64 (catalogue 835): astrological and medical compilation with cipher words
 
@@ -49,10 +51,20 @@ not the numerals; they are left unresolved and may not be cipher. ff. 50v, 102v 
 
 ## Reading status
 
-Sure: 8 of the 10 certain cipher words (0.80); with the three doubtful f. 50r words, 8 of 13 (0.62). The key was fixed
+Contributor's count (see the review count below: 7 of 10): sure 8 of the 10 certain cipher words (0.80); with the three doubtful f. 50r words, 8 of 13 (0.62). The key was fixed
 on ff. 102v and 163r; the f. 158r heading, found later, checks e=3 three times and adds a=2 and o=5. With five vowel
 values and single words in a known context, no statistical test against shuffled keys was run: the evidence is that one
 key gives English words that fit every recipe heading. Not "read" in the 95 % sense because of 111r and 143r.
+
+## Review count (9 Dec 2026, maintainer)
+
+Under the sure-words rule (README Conventions, 19 Nov 2026) a word whose value rests only on the text's own context is a
+hole. In TRɲ63LETH the first vowel sign ɲ is a display form found only here and is read 2 = a from context (the reading
+file itself marks it {probable}), so 'traveleth' is a hole: **7 read of 10 cipher words (0.70)**. The short-text floor
+(at most 2 holes under 40 words) does not hold. The three f. 50r words are not counted either way. The key was fixed on
+102v and 163r and checked on one later-found heading (158r): a small out-of-sample check, no statistical test.
+Prior art: the Huntington's Verso commentary already said that vowels are swapped for numbers on f. 163r (no table, no
+reading), so the system was known before the key was found here.
 
 ## Gaps
 
@@ -61,8 +73,29 @@ key gives English words that fit every recipe heading. Not "read" in the 95 % se
 - f. 143r `2B2?d2?`: small cursive; first sign may be a p with a stroke (pro/per). Needs a better reading of the hand.
 - f. 50r: decide whether the three odd words are a second device or just an unusual hand.
 
+## Remaining gaps
+- f. 163r 'traveleth', the sign ɲ - blocker: too-short; display form found only here; an enlarged image check against the scribe's display 2 may settle it (HDL images not reachable from the review session)
+- f. 111r SC6e6NT - blocker: too-short; single occurrence, the key gives 'scueunt'; no repeat or parallel text
+- f. 143r 2B2?d2? - blocker: illegible; small cursive, two signs unread; a closer reading of the hand is still possible
+- f. 50r items 35-36, three odd words - blocker: illegible; dots and loops, not the numerals; not shown to be cipher
+
+## Escalation
+- [x] siblings: whole volume swept (392 images), every cipher word listed above
+- [n/a] clear-pages: no clear copy of the cipher words exists; the 158r charm text matches the clear 102v charm, used as a check
+- [n/a] known-keys: no other key of this scribe or manuscript is known
+- [x] print: Dutschke catalogue, DS9605, the Huntington's Verso commentary (system named, no table, no reading)
+- [x] key-rebuild: one vowel key from the scribe's numerals (f. 50r); i=4 inferred, unattested
+- [ ] retry: image check of ɲ (163r) and of f. 143r line 2 at full resolution, not done at review
+
+## Transcription doubts
+- ɲ (163r b, heading) - read: 2 (a); checked: decode; display form found only here, context 'traveleth'; image not re-checked at review, stays probable
+- 2B2?d2? (143r a, line 2) - read: unresolved; checked: image (contributor), decode; first sign may be p with a stroke; two signs unread
+- e (111r b, SC6e6NT, the lowercase e) - read: e; checked: image (contributor), decode; the word gives no sense with the key
+- f. 50r items 35-36 - read: not counted; checked: image (contributor); dots and loops unlike the numerals
+
 ## Outcome
 
-Read in part: key recovered from the ciphertext and context (vowel numerals of the scribe), 8 of 10 cipher words read.
+Key recovered from the ciphertext and context (vowel numerals of the scribe); 7 read of 10 cipher words at review
+(contributor: 8 of 10). In progress until 143r and the 163r sign are checked on the image.
 First pass (28 Oct 2026, Claude Sonnet 5.5) located 163r and 111r; this pass (9 Dec 2026, Brice Dudout with Claude Opus
 5.5 in Claude Code, page sweep by Claude Sonnet) found the rest, the key and the reading.
