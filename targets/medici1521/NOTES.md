@@ -1,6 +1,8 @@
-# Cardinal Giulio de’ Medici to Galeotto de’ Medici, 15 May 1521
+# Cardinal Giulio de’ Medici to Galeotto de’ Medici, 15 May 1522
 
 Archivio di Stato di Firenze, Mediceo avanti il Principato, filza 137, document 734, c. 742r. The twelve lines in cipher describe a plan concerning Nicolò Martelli after the interception of letters. The address sheet names Galeotto de’ Medici in Rome. This folder covers the encrypted body of document 734. The separate document 733 uses another cipher and remains open. [Archive catalogue](https://archiviodistatofirenze.cultura.gov.it/map/ricerca/ricerca-su-filza/?f=137&d=734&c=) · [Cipher recto](https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100137/A0001673.ptif/full/full/0/default.jpg) · [Address sheet](https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100137/A0001676.ptif/full/full/0/default.jpg)
+
+**Date.** The close on c. 742r reads *Floren. xv Maij MDXXIJ*, the year under an overbar, and Morandini's inventory (vol. IV, p. 284) gives "Galeocto de Medicis, Romae. Floren(tiae), 1522 mag. 15, n. 734". The letter was first filed here as 15 May 1521; Andrew Beling pointed out the year (PR #1577, with AI agents), and the review of 9 Dec 2026 read the same on the image and in the inventory. The folder keeps its name `medici1521`. The sibling document 733 (catalogue 2395, 14 May) reads *M·D xxij* on the leaf too, against Morandini's 1521, and names no recipient (Morandini: *ad anonimo*).
 
 ## Texts and key
 
@@ -39,8 +41,8 @@ Not a gap in the text but still open: the identity of Nicolò Martelli, Messer A
 - [x] siblings: the neighbouring documents of filza 137 are known: 732 and 735 are clear letters, 733 is a different cipher and stays open in the catalogue
 - [n/a] clear-pages: no clear copy of 734 or reply to it has been located; only the neighbours 732 and 735 were noted, and the rest of the Medici correspondence was not searched
 - [n/a] known-keys: no other key of this correspondent or decade is known to the project, so none was tried
-- [x] print: the pinned dossier's prior-work search found no earlier reading; printed editions of the Medici letters of May 1521 are not exhausted
+- [x] print: the pinned dossier's prior-work search found no earlier reading; printed editions of the Medici letters of May 1522 are not exhausted
 - [x] key-rebuild: the key itself was recovered from the ciphertext by language-model scoring and simulated annealing, then refined on the image (nulls and homophones)
 - [x] retry: the key was replayed on the transcription (all 259 positions reproduce) and compared with Dudout's independent transcription (250 of 259 agree)
 
-Not tried: the original at the archive (only the digitised image was used), a clear copy or reply in the Medici correspondence, the sibling document 733. Retry if a better image of c. 742r or an edition of the Medici letters of May 1521 turns up.
+Not tried: the original at the archive (only the digitised image was used), a clear copy or reply in the Medici correspondence, the sibling document 733. Retry if a better image of c. 742r or an edition of the Medici letters of May 1522 turns up.
