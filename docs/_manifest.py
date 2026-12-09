@@ -113,6 +113,11 @@ PAGES = [
          blurb='Two bare cipher letters from Rome to the Medici in the winter after the Pazzi conspiracy, the first of them warning of a bull annulling the Church&rsquo;s privileges and of a plot named by two Pistoiese. The key was fitted on the contemporary decipherment of a sibling letter and checked by an independent ciphertext-only break: 76.1% of 1,647 signs read, the key partial.',
          quote='&ldquo;aiutatevi l&rsquo;occhio, ch&eacute; ogni cosa fanno per la vostra fine&rdquo;',
          rights='Letters: Archivio di Stato di Firenze, Mediceo avanti il Principato, filza LXXXIX 142 and CXXXVII 252; key and reading by Daniel Bourdeau with Claude agents'),
+    dict(slug='gaddi1482', label='Gaddi to Lorenzo de&rsquo; Medici 1482', year='1482', y=1482.87, place='Roman Campagna &rarr; Florence', st='partial', stt='read in part',
+         title='Francesco Gaddi to Lorenzo de&rsquo; Medici, camp near San Lorenzo in Campania, 13 November 1482',
+         blurb='A copied letter from the Duke of Calabria&rsquo;s camp, with two blocks of sign cipher and no decipherment. The key was recovered from the contemporary interlinear decipherment of another letter by Gaddi in the same cipher (Rome, 22 April 1483) and extended on this text: 36 of 47 words of the cipher are deciphered. Two hundred foot soldiers are sent overnight to recover Marino through a secret understanding, with the Colonnesi named. Catalogue 2561 had dated it 1485 and left the writer unnamed.',
+         quote='&ldquo;tuta nocte vi sono mandati ducento fanti per receperare Marino&rdquo;',
+         rights='Letters: Archivio di Stato di Firenze, Mediceo avanti il Principato, filza XLIX 8 and XLVIII 5; key and reading by Daniel Bourdeau with Claude'),
     dict(slug='pandolfini1482', label='Pandolfini to Lorenzo de’ Medici', year='1483', y=1483, place='Rome', st='partial', stt='read in part', title='Keeping negotiations open from Rome (1483)', blurb='Pierfilippo Pandolfini advises Lorenzo de’ Medici to keep talks alive while pressing for publication of a papal bull. Two dispatches preserve the argument in different degrees of detail.', quote='213 of 441 cipher words', rights='Text edition. See the archival references in the sources.'),
     dict(slug='buda1490', label='Maffeo to Bak&oacute;cz 1490', year='1490', y=1490.91, place='Milan &rarr; Buda', st='partial', stt='read in part',
          title='Maffeo da Treviglio to Tam&aacute;s Bak&oacute;cz, 30 November 1490',
@@ -4645,6 +4650,7 @@ IMAGES['tsk2423'] = ('tsk2423_inscription.png', 'Two lines of Judeo-Arabic besid
 IMAGES['cardona1478'] = None
 IMAGES['spinelli1512'] = None
 IMAGES['pandolfini1482'] = None
+IMAGES['gaddi1482'] = ('gaddi1482_lead.jpg', 'Copy of Gaddi&rsquo;s letter of 13 November 1482: clear text with two blocks of sign cipher', 'Archivio di Stato di Firenze, Mediceo avanti il Principato, filza XLIX 8, recto (image 17), via the ASF MAP site')
 IMAGES['sfondrati1583'] = None
 IMAGES['ornelas1914'] = None
 

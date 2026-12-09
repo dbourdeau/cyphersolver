@@ -6651,6 +6651,14 @@
    "by": "the chanceries of Charles V and the Empress Isabella",
    "year": 1535,
    "note": "Homophonic letters, syllables as a consonant sign with a vowel mark or the numbers 32-91, code numbers 92-211 and graphic code signs, nulls (dotted signs, numbers from 212). Reproduced as images by Wanruo Luo, El lenguaje cifrado de Isabel de Portugal (thesis, Valencia 2021), pp. 603-606; summarised in targets/charles1536/texts/R9957_key169.md."
+  },
+  {
+   "id": "k-gaddi1482",
+   "label": "Francesco Gaddi's sign cipher (1482-83): partial key",
+   "kind": "rebuilt here",
+   "by": "Daniel Bourdeau, with Claude",
+   "year": 1482,
+   "note": "Aligned on the contemporary interlinear decipherment of Gaddi's letter of 22 April 1483 (ASF MAP XLVIII 5) and extended on the copy of 13 November 1482 (XLIX 8): 43 signs with values, several polyphonic (q o/s/a, 6 i/n, 2 a/o); eight rare signs and one code group without value."
   }
  ],
  "links": [
@@ -10949,6 +10957,12 @@
    "target": "charles1536",
    "how": "read unchanged",
    "note": "the 52 cipher runs of R9957 read sign by sign with the key; open: run B16, two figures with no value ([43], [6]), the sign 7° and 52/53 in dinero"
+  },
+  {
+   "key": "k-gaddi1482",
+   "target": "gaddi1482",
+   "how": "rebuilt from",
+   "note": "key from the gloss of XLVIII 5, extended on XLIX 8; 36 of 47 words of XLIX 8 deciphered"
   }
  ],
  "sources": [
@@ -12817,6 +12831,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-grantham1778"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-gaddi1482"
   }
  ],
  "unlinked": {
