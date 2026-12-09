@@ -77,7 +77,7 @@
   ],
   "sessions": 2,
   "first_date": "2026-12-08",
-  "last_date": "2026-12-08",
+  "last_date": "2026-12-09",
   "human_role": "impossiblebearclaw ran the tests, transcribed ff. 33r-34v with an LLM from the images, and reported both (issue #1493, PR #1515); the project filed and reviewed the reports without re-running the controls or checking the transcription against the scans.",
   "models": [
    "Google Gemini"
@@ -168,6 +168,33 @@
    "kind": "verification",
    "what": "Project review of PR #1515 (round 24): contributor's commit had dropped the five round-23 solution steps and the round-23 review from NOTES; restored. Transcription filed (852 tokens, 411 distinct, measured) but not checked against the images here (BND host refused by this session's proxy). The stream counts N_tokens = 207 / K_obs = 61 do not follow from diplomatic_rows.tsv as filed (a plain split of the digit and cover-word fields of the 29 main lines gives 149 tokens, 89 types; the 143 non-zero digits do reproduce), so distinct_symbols is reset to unknown. The synthetic-control figures are reported, not reproducible: no solver, corpus or control script was filed. Mean recovery of 60-64% at N = 143/207 means a third or more of matched controls fail, so a failed run on the real stream lowers, but does not rule out, a 1-to-1 Portuguese substitution; and the layout (margin letters cited in the clear text as 'Letra D (vide Maim)', catchwords, Prova blocks) points to a code, where a substitution test says little. System fields set by the contributor without evidence (homophones, nomenclator, nulls, word division) reset to unknown. Outcome unchanged: not solved, attempt open; siblings in PBA. 614 still unopened.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "control",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Filed deterministic tokenization (token_streams.tsv) and portable reproduce_controls.py (full corpus alphabet including j/y, zero hardcoded paths) deriving plain_149 (149/89 = 1.67 tok/type), decomposed_207 (207/61 = 3.39 tok/type), and non-zero digits (143 full, 84 train). Seeded 20 PT + 20 LA matched controls (>=80% pass rate): plain_149 PT 1-to-1 8/20 (mean 0.571, median 0.584, real z=-1.55), decomposed_207 PT 1-to-1 9/20 (mean 0.657, median 0.732, real z=+0.74) and LA 1-to-1 13/20 (mean 0.725, median 0.988, real z=+1.04), nz_digits_143 PT 5/20 (mean 0.489) and LA 8/20 (mean 0.500); K=89/61 homophonic and 9-symbol compressed 0/20 (underdetermined); K=89/61 also exceed 1-to-1 letter cardinality by pigeonhole principle.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "access",
+   "what": "Swept BNP PBA. 614 (bib 2069015 CONTEM across all 443 folios + neighboring BND scans), BNP Horizon Pombalina + cifra (RESMAN), and Catalogue #2267 (BNP COD. 2356, Goa Vedor da Fazenda 1745-49, not digitised): PBA. 614 ff. 33r-34v is the sole PBA. cipher record; scan pba-614_0065 immediately before f. 33r is a removal slip reading 'Foi retirado um documento / fl. 31-32'.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference",
+    "repeat/pattern analysis"
+   ],
+   "what": "Settled F03 (continuous 876341502 with internal 0/inf loop extracted into zero_blocks), M06 (graphic J prefix and + separator), and MR03 (001 in block row) on 12x crops; documented full Maim (M01-M09) <-> Maim Reverso (MR01-MR07) interleaved clause serialization (MR01=M01+M03+M05, MR02=M02[Letra D]+M04, MR03=M06+M09, MR04=M08, MR05-07=margin index) and mapped clear-text Letra D/I B/E references to M02, G01/G06, and L05 (6/6 Vide Literam pointers external).",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -181,24 +208,12 @@
   "fraction_read": 0,
   "gaps": [
    {
-    "item": "External codebook or nomenclator key for the 29 indexed clauses (ff. 33r-34v)",
+    "item": "External codebook or nomenclator key for the 29 indexed clauses (ff. 33r-34v); ff. 31-32 immediately preceding f. 33r were physically removed from PBA. 614",
     "blocker": "no-key-material"
    },
    {
-    "item": "BNP COD. 10566//3 (Faro college 1759 Cifra de Nomes antigos, not digitised on BND)",
+    "item": "BNP COD. 10566//3 (Faro college 1759 Cifra de Nomes antigos) and Catalogue #2267 (BNP COD. 2356, Goa Vedor da Fazenda 1745-49), not digitised on BND",
     "blocker": "needs-physical-access"
-   },
-   {
-    "item": "Sibling cipher items in PBA. 614 and the Pombalina Jesuit papers",
-    "blocker": "not-attempted"
-   },
-   {
-    "item": "Clause references from the clear text (Letra D in Maim, I B in Goa, E in Lx.a) as known-plaintext anchors",
-    "blocker": "not-attempted"
-   },
-   {
-    "item": "Synthetic-control code and the 207-token / 61-type stream not filed",
-    "blocker": "not-attempted"
    }
   ],
   "credits": [

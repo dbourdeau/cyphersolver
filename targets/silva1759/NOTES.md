@@ -64,28 +64,57 @@ Conclusion offered: either a code that needs a lost key, or a Pombaline fabricat
 - **System fields** set without evidence (homophones, nomenclator, nulls, word division "false"/"kept") are reset to unknown.
 - **Outcome:** not solved, attempt open. Not closed: the sibling cipher items in PBA. 614 are unopened, the control code is not filed, and the clause-reference reading of the clear text (what "Letra D" in Maim says) is not worked out.
 
+
 ## Remaining gaps
-- External codebook / nomenclator key for the 29 indexed clauses - blocker: no-key-material; no key in PBA. 614, de Angelis (Marino 2023) does not match, and Monita Secreta (#59382) has 0 incipit hits
-- BNP COD. 10566//3 (Faro college 1759 *Cifra de Nomes antigos*) - blocker: needs-physical-access; confirmed in BNP Horizon catalogue, not digitised on BND
-- Sibling cipher items in PBA. 614 and the Pombalina Jesuit papers - blocker: not-attempted
-- Clause references from the clear text (Letra D in Maim, I B in Goa, E in Lx.a) as a known-plaintext anchor - blocker: not-attempted
-- Synthetic-control code and token stream (207 / 61) not filed - blocker: not-attempted
+- External codebook / nomenclator key for the 29 indexed clauses (`ff. 33r-34v`; `ff. 31-32` immediately preceding `f. 33r` were physically removed from `PBA. 614`) - blocker: no-key-material; no key in `PBA. 614`, de Angelis (Marino 2023) does not match, and *Monita Secreta* (`#59382`) has 0 incipit hits
+- `BNP COD. 10566//3` (Faro college 1759 *Cifra de Nomes antigos*) and Catalogue `#2267` (`BNP COD. 2356`, Goa Vedor da Fazenda 1745-49) - blocker: needs-physical-access; confirmed in BNP Horizon catalogue, not digitised on BND
 
 ## Escalation
-- [ ] siblings: other cipher items in PBA. 614 and the Pombalina Jesuit papers not opened
-- [x] clear-pages: full clear framing text on ff. 33r, 34r, 34v transcribed; confirms clause indexing (`Letra D (vide Maim)`, `Letras I B (vide Goa)`, `Letra E (vide Lx.a)`)
-- [x] known-keys: Bernardo de Angelis RAH key compared via Marino (2023) (no match); BNP COD. 10566//3 checked in BNP Horizon/BND (not digitised, needs-physical-access)
-- [x] print: Monita Secreta (Project Gutenberg #59382), Marino (2023), and Jesuit catalogues searched (no match)
-- [ ] key-rebuild: catchword-as-plaintext tests and matched synthetic controls reported (1-to-1 Portuguese substitution unlikely, not ruled out; 9-symbol and 61-type homophonic underdetermined); control code not filed; clause-reference anchors not tried
-- [x] retry: dual-pass (Pass A forward, Pass B reverse) + 6x reconciliation completed across all four pages
+- [x] siblings: full 443-folio `PBA. 614` `CONTEM` (`bib/catbnp/2069015`), neighboring BND scans (`ff. 4r, 15r, 30, 31-32, 35v-36r`), BNP Horizon `Pombalina + cifra` (`RESMAN`), and Catalogue `#2267` (`COD. 2356`) checked; `PBA. 614` `ff. 33r-34v` is the sole `PBA.` cipher record, and `pba-614_0065` immediately before `f. 33r` is a removal slip (`Foi retirado um documento / fl. 31-32`)
+- [x] clear-pages: full clear framing text on `ff. 33r, 34r, 34v` transcribed; clause references (`Letra D (vide Maim)`, `Letras I B (vide Goa)`, `Letra E (vide Lx.a)`) mapped to exact rows `M02`, `G01`/`G06`, and `L05`
+- [x] known-keys: Bernardo de Angelis RAH key compared via Marino (2023) (no match); `BNP COD. 10566//3` checked in BNP Horizon/BND (not digitised, `needs-physical-access`)
+- [x] print: *Monita Secreta* (Project Gutenberg `#59382`), Marino (2023), and Jesuit catalogues searched (no match)
+- [x] key-rebuild: deterministic `token_streams.tsv` and portable `reproduce_controls.py` (`j/y` full corpus alphabet) filed; 20 PT + 20 LA matched controls run on both `plain_149` (`149/89`) and `decomposed_207` (`207/61`) plus `143`/`84` digits; full `Maim <-> Maim Reverso` interleaved alignment documented
+- [x] retry: dual-pass (`Pass A` forward, `Pass B` reverse), 6x reconciliation, and 12x crops (`F03`, `M06`, `MR03`) completed across all four pages
 
 ## Transcription doubts
 - `f. 33r` l. 4 (`Sanctos` vs `Secretos`): read: Sanctos; checked: image (6x crop), decode (n/a - not solved), transcription (Pass A and Pass B agree)
-- `f. 33r` `M04` (`/ 51` vs `751`, `dan Hus` vs `dant lus`): read: / 51 dan Hus; checked: image (4x crop), decode (n/a - not solved), transcription (Pass A, Pass B, and MR02 parallel)
+- `f. 33r` `M04` (`/ 51` vs `751`, `dan Hus` vs `dant lus`): read: / 51 dan Hus; checked: image (4x crop), decode (n/a - not solved), transcription (Pass A, Pass B, and MR02 parallel confirming copyist `Hus` for `t lus`)
+- `f. 33r` `M06` (`J` prefix and `+` separator): read: J Das 97 + 8 at 5; checked: image (12x crop), decode (n/a - not solved), transcription (graphic prefix `J` and cross `+` omitted from `latin_cover_tokens` / `nonzero_digits` in `diplomatic_rows.tsv`, consistent with `/`, `//`, `)`, `int`)
+- `f. 33r` `MR03` (`001` vs `ool`): read: 97 Das 001 8 at inf 5 ( 8 ) non 6 R 00; checked: image (12x crop), decode (n/a - not solved), transcription (kept in `zero_blocks` in `diplomatic_rows.tsv`; block row excluded from 29-main-line `token_streams.tsv`)
 - `f. 33v` `GR01` (`97932` vs `97952`): read: 97932; checked: image (4x crop), decode (n/a - not solved), transcription (Pass A and Pass B agree)
 - `f. 33v` `L03` (`D. J. 5. Rex` vs `D. F. 5. Rex` vs `D. F. 3. Rex`): read: D. J. 5. Rex; checked: image (4x crop), decode (n/a - not solved), transcription (Pass A vs Pass B)
 - `f. 33v` `L_right` (`Lowas Civitatis` vs `Loxas`/`Locas`): read: Lowas Civitatis; checked: image (4x crop), decode (n/a - not solved), transcription (Pass A and Pass B agree)
 - `f. 33v` `F02` (`Factum fuit` vs `Fretum fuit`): read: Factum fuit; checked: image (6x crop), decode (n/a - not solved), transcription (Pass A vs Pass B)
+- `f. 33v` `F03` (`876341502` vs `8763415 2`): read: 876341502 (continuous run with internal `0`/`inf` loop between `5` and `2`); checked: image (12x crop), decode (n/a - not solved), transcription (`diplomatic_rows.tsv` extracts internal `0` into `zero_blocks` leaving flanking non-zero runs `8763415` and `2` in `nonzero_digits`)
 - `f. 34r` `H04` (`Nect` vs `Neet` vs `Vect`): read: Nect; checked: image (6x crop), decode (n/a - not solved), transcription (Pass A vs Pass B)
 - `f. 34r` `I01-I02` (`F P Fg` / `P V 2 nei Lg`): read: F P Fg 3 2 V and P V 2 nei Lg 63; checked: image (6x crop), decode (n/a - not solved), transcription (Pass A vs Pass B)
 - `f. 34v` Velloso certificate (`S.r Lute Gor de Maim` vs `Luiz Gordi`): read: S.r Lute Gor de Maim; checked: image (6x crop), decode (n/a - not solved), transcription (Pass A and Pass B agree)
+
+## Follow-up (9 Dec 2026, impossiblebearclaw)
+
+### 12x paleographic settlement (`F03`, `M06`, `MR03`)
+- `F03` (`12x` crop of `pba-614_0068.jpg`): written continuously as `876341502 inf 863` with an internal `0`/`inf` loop between `5` and `2`; `diplomatic_rows.tsv` extracts that `0` into `zero_blocks` (`0 inf`) and records the flanking non-zero runs `8763415` and `2` in `nonzero_digits`, reconciling `transcription_v1.txt`, `diplomatic_rows.tsv`, and `token_streams.tsv` cleanly.
+- `M06` and `MR03` (`12x` crops of `pba-614_0067.jpg`): confirm `J` is a graphic prefix mark and `+` is a cross separator in `M06`, and `001` in `MR03` sits inside the `Maim Reverso` block (not part of the 29-main-line `token_streams.tsv`).
+
+### Complete `Maim` (`M01-M09`) <-> `Maim Reverso` (`MR01-MR07`) interleaved alignment
+- `MR01` = odd lines `M01` + `M03` + `M05`: `E_bar 5 1 inf` <- `/ 2 5 1 0`; `361 Cong` <- `// 361 Cong`; `48 last lus` <- `int 48 tas 2 lui` (dropping infixed `2`).
+- `MR02` = even lines `M02` (`Letra D (vide Maim)`) + `M04`: `8 9 00 cit 112 000` <- `) 8 9 cit 112`; `500 inf dant lus` <- `/ 51 dan Hus` (confirming `Hus` in `M04` is a copyist misreading of `t lus`).
+- `MR03` = `M06` + `M09`: `97 Das 001 8 at inf 5` <- `J Das 97 + 8 at 5`; `( 8 ) non 6 R 00` <- `int 8 ) non 6 R 5 4`.
+- `MR04` = `M08`: `Z 0 1 0 Seda 8 V 2 - 2 2 - 5 2` <- `/ 1 1 0 Sed 8 V`.
+- `MR05-MR07` = exact margin-letter sequence `E D H Z X F G / A / C` of `M01-M09` (`M07` omitted from `MR01-MR04`).
+- This internal parallel establishes three structural facts without altering `#1521` system unknowns: (a) right-hand catchwords (`Vt fiat`, `periculum`, etc.) are omitted when clauses serialize into `Maim Reverso`, (b) `00` / `000` / `inf` vary between parallel copies of the same clause (`M02`/`MR02`, `M04`/`MR02`), and (c) token order (`Das 97` <-> `97 Das`) and infixed digits (`tas 2 lui` <-> `last lus`) shift across parallel copies.
+
+### Deterministic tokenization and reproducible synthetic controls (`token_streams.tsv`, `reproduce_controls.py`)
+- `reproduce_controls.py` (portable relative `lang/` discovery, zero hardcoded Windows paths, dynamic full corpus alphabet including `j` and `y`: `pt-modern` 26 letters, `la-letters` 21 letters) deterministically derives `plain_149` (`149/89` = `1.67` tok/type), `decomposed_207` (`207/61` = `3.39` tok/type), `nz_digits_143` (`143/9`), and `nz_digits_train_84` (`84/9`) from `diplomatic_rows.tsv`.
+- By pigeonhole principle, `K = 89` (`plain_149`) and `K = 61` (`decomposed_207`) exceed 1-to-1 single-letter cardinality (`26` PT / `21` LA).
+- Seeded `20 PT + 20 LA` matched synthetic controls (`>= 80%` accuracy pass rate, mean/median/min/max, vs 20 shuffled negative controls):
+  - `plain_149`: PT 1-to-1 `8/20` (`40%`, mean `0.571`, median `0.584`, max `1.000`, real `z = -1.55`); PT homophonic `K=89` `0/20` (mean `0.092`, underdetermined); LA 1-to-1 `7/20` (mean `0.473`, real `z = -3.01`), LA homophonic `0/20` (mean `0.076`).
+  - `decomposed_207`: PT 1-to-1 `9/20` (`45%`, mean `0.657`, median `0.732`, max `1.000`, real `z = +0.74`); PT homophonic `K=61` `0/20` (mean `0.161`, underdetermined); LA 1-to-1 `13/20` (`65%`, mean `0.725`, median `0.988`, max `1.000`, real `z = +1.04`), LA homophonic `0/20` (mean `0.104`).
+  - `nz_digits_143`: PT 1-to-1 `5/20` (`25%`, mean `0.489`, median `0.420`, real `z = +2.86`); LA 1-to-1 `8/20` (`40%`, mean `0.500`, real `z = +0.35`); 9-symbol compressed `0/20` (PT mean `0.131`, LA mean `0.098`, underdetermined).
+  - Partial-power 1-to-1 controls make simple 1-to-1 substitution unlikely on these streams (not ruled out); homophonic (`K=89/61`) and 9-symbol compressed models remain underdetermined.
+
+### `PBA. 614`, Pombalina (`PBA.`) Jesuit sweep, Catalogue `#2267` (`COD. 2356`), and clear-text clause references
+- Full 443-folio `PBA. 614` `CONTEM` (`bib/catbnp/2069015`) and BNP Horizon `Pombalina + cifra` (`RESMAN`) list `PBA. 614` `ff. 33r-34v` as the sole `PBA.` cipher record; neighboring BND scans (`ff. 4r, 15r, 30, 35v-36r`) are clear French/Italian letters, and `pba-614_0065` immediately before `f. 33r` is a removal slip: `Foi retirado um documento / fl. 31-32`.
+- Catalogue `#2267` (`BNP COD. 2356`, Vedor da Fazenda of Goa, 1745-49, bib `2103014`) is not digitised on BND (`needs-physical-access`) and is Crown fiscal correspondence rather than Jesuit orders.
+- Clear-text clause references on `ff. 34r-34v` map to exact rows: `Letra D (vide Maim)` -> `M02` (`periculum`, frigate dispatch/cargo), `Letras I B (vide Goa)` -> `G01` (`Disponere`) and `G06` (`Profine`, immediate orders), `Letra E (vide Lx.a)` -> `L05` (`Ultimo`, Lisbon project, confirming `L05` margin `E`). All `6/6` right-hand `Vide Literam` pointers target external symbols absent from `ff. 33r-34v`.

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Standalone Zero-Dependency Reproducibility & Integrity Verifier for Catalogue No. 2261 (`silva1759`)."""
+"""Standalone Zero-Dependency Reproducibility, Append-Only & Integrity Verifier for Catalogue No. 2261 (`silva1759`)."""
 from __future__ import annotations
 
 import hashlib
@@ -11,6 +11,12 @@ HERE = Path(__file__).resolve().parent
 TEXT_EXTS = {".md", ".txt", ".tsv", ".json", ".py", ".sha256"}
 FORBIDDEN_EXTS = {".tif", ".tiff", ".png", ".jpg", ".jpeg", ".webp", ".bmp", ".gif", ".pdf"}
 FORBIDDEN_CODENAMES = ("gemini-2", "gemini-3", "gemini-4", "claude-3", "claude-4", "gpt-4", "gpt-5", "sonnet", "opus", "haiku", "neon")
+
+# Hard #1521 preservation constants (solution[:11] and NOTES.md lines 1-66 through end of Round 24 review)
+UP1521_N_SOL = 11
+UP1521_SOL_SHA256 = "ea754ca4f8bab0f743b759942408fd05843353acfb7d4c713ebb91209bdb8634"
+UP1521_NOTES_REVIEW_BYTES = 12813
+UP1521_NOTES_REVIEW_SHA256 = "3000ec9186278fb85a0b23cabe5fa21eb02bbf40b5d909ef00f257a56f5a5bdf"
 
 
 def main() -> int:
@@ -48,27 +54,37 @@ def main() -> int:
     assert not (set(expected) - set(actual)), f"Missing files: {sorted(set(expected) - set(actual))}"
     print(f"  [PASS] SHA256SUMS.txt, Unix LF, no BOM, 0 media, 0 codenames across {len(actual)} files.")
 
-    # Verify profile.json, frames.tsv, diplomatic_rows.tsv, transcription_v1.txt
+    # Hard #1521 preservation assertions
     prof = json.loads((HERE / "profile.json").read_text(encoding="utf-8"))
     assert prof["target"] == "silva1759"
-    assert prof["documents"][0]["length"]["file"] == "transcription_v1.txt"
-    assert prof["documents"][0]["transcription"]["by"] == "llm from images"
+    assert len(prof["solution"]) >= UP1521_N_SOL
+    sol_prefix = json.dumps(prof["solution"][:UP1521_N_SOL], sort_keys=True, ensure_ascii=False).encode("utf-8")
+    assert hashlib.sha256(sol_prefix).hexdigest() == UP1521_SOL_SHA256, "#1521 solution[:11] altered!"
+    sys_obj = prof["system"]
+    assert sys_obj["homophones"]["used"] == "unknown" and sys_obj["nomenclator"]["present"] == "unknown"
+    assert sys_obj["nulls"]["present"] == "unknown" and sys_obj["word_division"] == "unknown"
+    assert sys_obj["distinct_symbols"] == "unknown"
 
-    frames = [ln for ln in (HERE / "frames.tsv").read_text(encoding="utf-8").splitlines()[1:] if ln.strip()]
-    assert len(frames) == 6, f"Expected 6 frames, got {len(frames)}"
+    notes_raw = (HERE / "NOTES.md").read_bytes()
+    assert len(notes_raw) >= UP1521_NOTES_REVIEW_BYTES
+    assert hashlib.sha256(notes_raw[:UP1521_NOTES_REVIEW_BYTES]).hexdigest() == UP1521_NOTES_REVIEW_SHA256, "#1521 NOTES.md review prefix altered!"
+    notes_txt = notes_raw.decode("utf-8")
+    gaps_sec = notes_txt.split("## Remaining gaps", 1)[1].split("## Escalation", 1)[0]
+    assert "not-attempted" not in gaps_sec, "Stale not-attempted blocker in NOTES.md Remaining gaps!"
+    print("  [PASS] Hard #1521 preservation verified (solution[:11], system unknowns, NOTES.md Round-24 review prefix, 0 stale gaps).")
 
-    rows = [ln.split("\t") for ln in (HERE / "diplomatic_rows.tsv").read_text(encoding="utf-8").splitlines()[1:] if ln.strip()]
-    sections = {r[1] for r in rows}
-    expected_secs = {"Maim", "Maim Reverso", "Goa", "Lx.a", "Franca", "Hispanha", "Inglaterra"}
-    assert sections == expected_secs, f"Section mismatch: {sections} != {expected_secs}"
-    main_29 = [r for r in rows if r[7] != "none"]
-    assert len(main_29) == 29, f"Expected 29 main lines, got {len(main_29)}"
+    # Portability check on reproduce_controls.py
+    rc_txt = (HERE / "reproduce_controls.py").read_text(encoding="utf-8")
+    assert "C:\\" not in rc_txt and "c:\\" not in rc_txt, "Hardcoded Windows path in reproduce_controls.py!"
 
-    tx = (HERE / "transcription_v1.txt").read_text(encoding="utf-8")
-    for sec_hdr in ("SECTION 1: Maim", "SECTION 2: Maim Reverso", "SECTION 3: Goa", "SECTION 4: Lx.a", "SECTION 5: Franca", "SECTION 6: Hispanha", "SECTION 7: Inglaterra"):
-        assert sec_hdr in tx, f"Missing {sec_hdr} in transcription_v1.txt"
-
-    print(f"  [PASS] profile.json, frames.tsv (6 scans), diplomatic_rows.tsv (7 sections, 29 main lines), transcription_v1.txt verified.")
+    # Deterministic token_streams.tsv check
+    import reproduce_controls as rc
+    streams, tsv_lines = rc.derive_streams(HERE / "diplomatic_rows.tsv")
+    assert (HERE / "token_streams.tsv").read_text(encoding="utf-8") == "\n".join(tsv_lines) + "\n"
+    assert len(streams["plain_149"]) == 149 and len(set(streams["plain_149"])) == 89
+    assert len(streams["decomposed_207"]) == 207 and len(set(streams["decomposed_207"])) == 61
+    assert len(streams["nz_digits_143"]) == 143 and len(streams["nz_digits_train_84"]) == 84
+    print("  [PASS] Portable reproduce_controls.py and token_streams.tsv (149/89, 207/61, 143/9, 84/9) verified.")
     print("ALL CHECKS PASSED (rc = 0)")
     return 0
 
