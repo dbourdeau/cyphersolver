@@ -164,6 +164,22 @@ both letters (540^i Spagnoli). `cat62/venetian_code.tsv` is left as it was; the 
 them da, da, de), where R664 has ca, ce, ci there and da, de, di at 515-517; 318 co and 319 cu keep their values
 in the same dispatch. `aymeloglu/key-r660.tsv` holds the ten values that differ or occur only there.
 
+## Maintainer review (9 Dec 2026, PR #1554, round 28)
+
+- `python3 aymeloglu/verify.py` reproduces the counts (R664 213 cipher words, 173 sure, 35 probable, 5 open; R660 53, 28,
+  22, 3). Probable words count as holes under the read bar, so R664 is 0.812 and R660 0.528 (0.756 overall): read in part.
+- Both readings were read as Italian sentences against the decryptions and the English: R664 construes throughout as one
+  chancery letter (grade A); R660 is eight short ciphered fragments that construe with the clear words around them
+  (grade B). The images were not re-viewed in this review; the transcription is the contributor's three blind AI passes
+  with his own check of the 34 doubted groups.
+- The blocker on the 57 probable words (needs-physical-access: the Senate's register and Valaresso's dispatch in Venice)
+  is accepted: they rest on values inferred from the grid's layout or the sense, which only the clear text or more of
+  the code can confirm, and no other text in this code survives in the file. With the 8 valueless code groups (open
+  codes) every open piece has an outside blocker, so the entry is finished as read in part and the page is rewritten.
+- The identification against CSP Venetian xviii (nos. 507, 564, 590, 840) is the contributor's reading of the calendar
+  and was not re-checked here. Method stays "read with known key" (the codebreaker's own grid filed with the letters).
+- `cat62/venetian_code.tsv` is left as it was; the corrected and extended table is `aymeloglu/key.tsv`.
+
 ## Transcription doubts
 
 The doubts are those of the three blind passes: every `{a/b}` in the frozen text, every alternative a single reader
