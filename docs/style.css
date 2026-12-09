@@ -1617,7 +1617,8 @@ html.fs-lock{overflow:hidden}
 .ms-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(24,15,7,.95) 0%,rgba(24,15,7,.9) 40%,rgba(24,15,7,.62) 68%,rgba(24,15,7,.25) 100%),linear-gradient(0deg,rgba(24,15,7,.78) 0%,rgba(24,15,7,0) 34%)}
 .ms-in{position:relative;width:100%;max-width:var(--maxw);margin:0 auto;padding:3.2rem 1.2rem 4.6rem;
   --ink:#f3e9d2;--ink2:#e2d3b3;--muted:#b9ad95;--head:#f6ead0;--rule:rgba(246,234,208,.2);
-  --gold:#d9ac52;--gold2:#f0cf86;--gold-ink:#1a1408;--wm-hi:#fff6dc;--amber-bg:rgba(236,194,90,.16);color:var(--ink)}
+  --gold:#d9ac52;--gold2:#f0cf86;--gold-ink:#1a1408;--wm-hi:#fff6dc;--amber-bg:rgba(236,194,90,.16);
+  --panel:rgba(255,255,255,.035);--panel2:rgba(255,255,255,.06);--panel3:rgba(14,10,5,.72);color:var(--ink)}
 .hero:has(.ms-bg) .kicker{color:var(--gold)}
 .hero:has(.ms-bg) h1.wordmark{font-size:clamp(2rem,9.1vw,6.2rem)}
 .hero:has(.ms-bg) .wm{--gold:#ecd49c;--gold2:#fbeecb;--wm-hi:#ffffff}
