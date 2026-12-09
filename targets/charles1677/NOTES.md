@@ -75,23 +75,23 @@ validation/SHA256SUMS also covers em_align.py, align.py, slip.txt and slip_train
 - No image is in the tree (a Riksarkivet reproduction ordered by Brice Dudout); the figures were not compared with
   the images here.
 - English translation added (translation_charles1677.md); profile made valid (method and enum names).
+- Statistical check (`docs/_validate.py`, la-letters model, validation.tsv from the alignment): pass (key -2.424 per
+  letter, random keys at best -3.883, shuffled refits at best -2.527). It shows that the alignment is not chance; it
+  does not replace the failed held-out test, because the key was fitted to the same text.
 
 ## Transcription doubts
 
-- 158 (v4.L05), first read 15θ - read: 158; checked: decode, alignment on the sheet (contributor); image not seen here.
-- groups marked ? in transcription_charles1677.tsv (e.g. 208? in v5.L01, 84? in v5.R03-05) - read: as transcribed;
-  checked: decode (each gives the sheet's letters); image not seen here.
-- 1296 (written without a dot) - read: one group 1296; checked: image (contributor); the alignment takes it as one group.
+- 158 (v4.L05), first read 15θ - read: 158; checked: image (contributor, enlarged crop), decode (gives ge in Regem, as on the sheet); images not seen in the review.
+- 208? (v5.L01, twice) - read: 208 (na); checked: image (contributor, marked ?), decode (Naonis, Salinarum, as on the sheet); images not seen in the review.
+- 84? (v5.R03-05) - read: 84 (er, for et); checked: image (contributor, marked ?), decode (et jura, as on the sheet); images not seen in the review.
+- 1296? (v4.L11, written without a dot) - read: one group valued lan, probably two groups 129.6; checked: image (contributor, marked ?), decode (the lan of Landtgravium, as on the sheet); images not seen in the review.
 
 ## Remaining gaps
 
-- Lusatia clause outside the sheet (P1, v4.L13-v5.L01): the second Superioris, Inferioris, Sclavonicae - blocker:
-  needs-physical-access; each rests on one group seen only once (353, 90, 167); the Swedish chancery key registers
-  (Riksarkivet SE/RA/202, Chifferklaver) are not digitised.
+- Lusatia clause outside the sheet (P1, v4.L13-v5.L01): the second Superioris, Inferioris, Sclavonicae - blocker: needs-physical-access; each rests on one group seen only once (353, 90, 167); the Swedish chancery key registers (Riksarkivet SE/RA/202, Chifferklaver) are not digitised.
 - P7, penitus (318 tu, seen once) - blocker: needs-physical-access; not on the sheet; same key registers.
 - P8a, 185.445 - blocker: needs-physical-access; not on the sheet, 445 occurs once; extent unknown.
-- v4.L08, the first Superioris (179 for 279) - blocker: illegible; a writer's slip, clear on the image; the sheet gives
-  the word.
+- v4.L08, the first Superioris (179 for 279) - blocker: illegible; a writer's slip, clear on the image; the sheet gives the word.
 
 ## Escalation
 
@@ -99,7 +99,7 @@ validation/SHA256SUMS also covers em_align.py, align.py, slip.txt and slip_train
   this key in the folder.
 - [x] clear-pages: the loose sheet with the plaintext of every passage is the clear page, used.
 - [x] known-keys: no Swedish chancery key of the 1670s is online (SE/RA/202 not digitised); none on DECODE.
-- [ ] print: *Actes et mémoires de la paix de Nimègue* (1679-80) and Dumont VII/1 not checked; they would give the clear
-  text of the power, not the values of 353, 90, 167, 318, 185, 445.
+- [n/a] print: a printed text of the power (*Actes et mémoires de la paix de Nimègue*, 1679-80; Dumont VII/1; not
+  checked) would give its clear Latin, which the sheet already gives, not the values of 353, 90, 167, 318, 185 and 445.
 - [x] key-rebuild: the key was rebuilt by EM alignment on the sheet; the partly alphabetical order supports 318 tu.
 - [n/a] retry: no other text in this key survives here to give the single groups a second occurrence.
