@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Christopher Manderström to Duke Karl, Stockholm, 1768</title>
+<meta name="description" content="A plain Swedish letter of Christopher Manderström to Duke Karl, Stockholm, 27 October 1768, with a twelve-line postscript in three-digit syllable groups and its decipherment written under every line. Viktor Kvant rebuilt the 55-value table from that gloss; the key replays on every group and the postscript reads as 0.962 of 51 cipher words.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+<div class="cipherstrip" translate="no">125 &middot; 505. 815 &middot; 514. 427 &middot; 403 &middot; 620. 707. 224<br>B.H. &middot; har &middot; jag &middot; ej &middot; kunnat &middot; 000 0x0 x0x xxx = word breaks</div>
+<p class="kicker">Stockholm &rarr; Duke Karl &middot; Swedish syllabary on three-digit groups &middot; 27 October 1768 &middot; deciphered from the gloss on the page</p>
+<h1>Christopher Manderström to Duke Karl, Stockholm, 1768</h1>
+<p class="sub">A postscript in numbers about a letter sent to &ldquo;B.H.&rdquo; with a cross and a star. The decipherment of the time is written under each line. Viktor Kvant rebuilt the table from it.</p>
+<p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Read from the existing decipherment &middot; complete (0.962 of the cipher words)</span></p>
+<dl>
+<dt>The letter</dt><dd>Christopher Manderström to Duke Karl, Stockholm, 27 October 1768: a plain Swedish letter about a commission at the goldsmith Suther&rsquo;s workshop, with twelve lines of numbers on the facing page.</dd>
+<dt>Where</dt><dd>Stockholm, Riksarkivet, <em>Kungliga arkiv, Hertig Karl d.y.</em>, SE/RA/710003/03/010/K 370 (image series A0073765), images 00039&ndash;00040. Not in the catalogue. The contributor found no DECODE record for it.</dd>
+<dt>The cipher</dt><dd>55 three-digit values, each ending in 01&ndash;29, for syllables and letters, plus two values for persons. The values run in alphabetical order. A separator group stands between every two words.</dd>
+<dt>How it was deciphered</dt><dd>A second hand wrote the Swedish under every cipher line. Viktor Kvant rebuilt the table from that gloss. The project applied his table to every group, compared the lines with the scan and recounted the words.</dd>
+<dt>What it says</dt><dd>Manderström has not been able to meet B.H. He sent her a letter &ldquo;med korset och Stiernan&rdquo;, with the cross and the star, saying only that it came from &ldquo;an absent friend who never forgets his B.H.&rdquo;</dd>
+<dt>Still open</dt><dd>Nothing unread. Two letters the cipher does not give count as holes: a writer&rsquo;s slip in <em>ko[r]set</em>, and a group not in the table in <em>de[t]</em>. Two short marks among the numbers, &ldquo;a. C.&rdquo; and &ldquo;a. D. u&rdquo;, are left as written.</dd>
+<dt>Credit</dt><dd>Viktor Kvant (issue #1556), with AI agents: found the letter, transcribed it, rebuilt the table from the gloss and translated it.</dd>
+</dl>
+</div>
+
+<h2 id="the-letter"><span class="num">01</span> The letter</h2>
+<p>The letter is bound with Duke Karl&rsquo;s papers in the Riksarkivet. It is dated <em>Stockh. d. 27. Oct. 1768</em> and signed <em>C: Manderström</em>. The body is written in plain Swedish on 00039 and the left half of 00040, and concerns a commission at the goldsmith Suther&rsquo;s workshop, run by Hr. Halk. On the right half of 00040 come twelve lines of three-digit groups. Under every line, in another hand, the words they stand for are written out.</p>
+<figure data-credit="Riksarkivet, SE/RA/710003/03/010/K 370 (A0073765), image 00040 right, via the Riksarkivet IIIF service"><img src="manderstrom1768_cipher.jpg" alt="Eleven lines of dotted three-digit numbers, each with a line of Swedish handwriting beneath it" loading="lazy"><figcaption>Image 00040 right: the first eleven cipher lines, with the gloss under them (<em>B.H. har jag ej kunnat råka</em>). The separators look like <em>ooo</em>, <em>oxo</em> and <em>xox</em> on the page.</figcaption></figure>
+<p>Kvant identifies Manderström as a chamberlain, later court marshal to Queen Sofia Magdalena. He takes Duke Karl to be the later Karl XIII, aged twenty in 1768, B.H. to be Brita Margareta Horn, and C. to be Karl himself. These identifications are his and were not checked here.</p>
+
+<h2 id="the-cipher"><span class="num">02</span> The cipher and the key</h2>
+<p>Every value has three digits. The first digit is a row from 1 to 9, and the last two digits are a column from 01 to 29. Rows 2 to 9 run through the alphabet, from 201 <em>a</em>, 213 <em>al</em> and 217 <em>an</em> to 909 <em>va</em>. Row 1 holds two <em>u</em>-syllables (101 <em>Up</em>, 106 <em>ut</em>) and two persons (121 <em>C.</em>, 125 <em>B.H.</em>). Kvant measured the agreement between value order and alphabetical order as Kendall&rsquo;s tau 0.9922. Only one value is out of order: 521 <em>ick</em> stands between 514 <em>ja</em> and 604 <em>in</em>.</p>
+<ul>
+<li>Word breaks: one of 000, 0x0, x0x or xxx between every two words.</li>
+<li><em>å</em>, <em>ä</em>, <em>ö</em>: a ring or two dots over the group (817&deg; <em>rå</em>, 708&uml; <em>nä</em>). Elsewhere the writer leaves the mark off.</li>
+<li>Two writer&rsquo;s slips: 507 for 707 (<em>nn</em>) in <em>henne</em>, and 818 (<em>re</em>) for <em>r</em> in <em>korset</em>. In both places the gloss has the right word.</li>
+</ul>
+<p>The table is in <code>key.tsv</code> in the target folder.</p>
+
+<h2 id="the-reading"><span class="num">03</span> The reading</h2>
+<p>The gloss, joined into sentences, in the cipher&rsquo;s spelling (<em>til</em> and <em>vän</em> where the gloss writes <em>till</em> and <em>vänn</em>). A letter in square brackets is one the cipher does not give.</p>
+<blockquote lang="sv"><p>B.H. har jag ej kunnat råka, men dagen efter min hemkomst från Upsala var jag i Staden och skickade med Wanoch et bref til henne med ko[r]set och Stiernan. [a. C.] Jag nämde intet C., utan at de[t] var från en frånvarande vän som aldrig glömmer sin B.H. [a. D. u]</p></blockquote>
+<p>&ldquo;I have not been able to meet B.H., but the day after my return home from Uppsala I was in town and sent with Wanoch a letter to her with the cross and the star. I did not name C., only that it was from an absent friend who never forgets his B.H.&rdquo;</p>
+
+<h2 id="how-it-was-checked"><span class="num">04</span> How it was checked</h2>
+<ul>
+<li><strong>Scan.</strong> All twelve lines and their gloss were compared with the Riksarkivet image at full size. They agree with the transcription with one exception. In <em>det</em> (line 9), the second group ends in a 7, like the 7s of 817 and 707 on the same page. The transcription and both of Kvant&rsquo;s readers had 829 (<em>t</em>). 827 is not in the table and occurs only here. The transcription now has 827, and the reading marks <em>de[t]</em>. A blotted 319 at the start of line 11 is confirmed by the word <em>frånvarande</em>.</li>
+<li><strong>Replay.</strong> The table applied to the transcription gives the gloss word for word, apart from spelling, the two slips and 827. Every difference is marked in the reading. 909 stands for <em>wa</em> in <em>Wanoch</em>, as the gloss has it.</li>
+<li><strong>Statistical test.</strong> Inconclusive, as expected: 162 tokens, about 2.7 per value, are too few to tell this table from one fitted to the text by a letter model. The gloss on the page is what verifies the reading.</li>
+<li><strong>Count.</strong> 51 cipher words, with the two marked letters counted as holes even though the gloss gives both words: 0.962 read.</li>
+</ul>
+
+<h2 id="what-remains-open"><span class="num">05</span> What remains open</h2>
+<ul>
+<li>&ldquo;a. C.&rdquo; (line 8) and &ldquo;a. D. u&rdquo; (line 12) are written among the numbers but are not values of the table. Each occurs once, and they are left as written.</li>
+<li>No edition or literature was searched for this letter. No other cipher in K 370 was opened here.</li>
+</ul>
+
+<h2 id="sources"><span class="num">06</span> Sources</h2>
+<ul>
+<li>Riksarkivet, SE/RA/710003/03/010/K 370 (A0073765), images <a href="https://lbiiif.riksarkivet.se/arkis!A0073765_00039/full/max/0/default.jpg">00039</a> and <a href="https://lbiiif.riksarkivet.se/arkis!A0073765_00040/full/max/0/default.jpg">00040</a>; viewer <a href="https://sok.riksarkivet.se/bildvisning/A0073765_00040">A0073765_00040</a>.</li>
+<li>Viktor Kvant, <em>Christopher Manderström&rsquo;s 1768 Swedish 9&times;29 Syllabary Cipher to Duke Karl (Riksarkivet K 370)</em>, Zenodo, 9 December 2026, <a href="https://doi.org/10.5281/zenodo.25002845">doi:10.5281/zenodo.25002845</a>, and <a href="https://github.com/dbourdeau/cyphersolver/issues/1556">issue #1556</a>.</li>
+</ul>
+<p class="muted">Transcription, key, decryption, gloss, reading, translation and review notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/manderstrom1768">targets/manderstrom1768/</a>.</p>
+</main>
+<!-- site:footer -->
+</body></html>
