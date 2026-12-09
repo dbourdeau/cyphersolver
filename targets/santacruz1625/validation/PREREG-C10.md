@@ -1,0 +1,9 @@
+# PREREG C10 — validation unique de K8 sur D.28↔D.29 (2026-12-09, fil 🔓, agent Opus)
+Clé testée : working/K8_frozen.tsv, SHA-256 873703cc3a7c7316d0e4124d17fc48e119ecfe6afae89826bec12873a23dee49 (gelée 2026-10-28 15:21:06), INCHANGÉE.
+Pièce : AHNOB SANTA CRUZ,C.49,D.28 (PARES 12820500 img03), carta cifrada 4/5/1625. Jamais employée dans l'apprentissage (K1–K8) ni dans une validation.
+Clair d'époque : D.29 (img05), « probable descifrado de D.30 » selon PARES ; constat du 9/12 : D.29 déchiffre en fait D.28 en entier (début « Por la vía de Barcelona… » = décodage K8 des 4 premières lignes de D.28).
+Contamination déclarée : (a) les 4 premières lignes chiffrées de D.28 (img03, jusqu'à « … 8 96 in 36 ») ont été décodées et comparées au début de D.29 avant ce PREREG → EXCLUES ; (b) la partie de D.29 qui correspond au passage chiffré de D.30 (« pues Francia y Saboya … ») a servi à l'apprentissage (paire D.30↔D.29) → EXCLUE, ainsi que la partie de D.28 qui la chiffre.
+Portion mesurée : D.28 de la 5ᵉ ligne chiffrée jusqu'au dernier jeton qui précède la séquence chiffrant « pues Francia y Saboya » ; clair = D.29 du mot correspondant au premier jeton de la portion jusqu'à « … » précédant « pues Francia ». Bornes fixées sur le CLAIR par l'alignement des débuts/fins seulement (pas de lecture mot à mot avant la mesure). Si la portion < 300 caractères de clair, on l'étend APRÈS la partie D.30 jusqu'à la fin de D.28 (même règle) et on le consigne.
+Procédure : transcription de D.28 (notation v2, F séparé) GELÉE (SHA horodaté) AVANT transcription de D.29 ; puis D.29 gelé ; une seule exécution de cryptanalysis/c02/score_words.py (+ max des 200 témoins, graine 1).
+Mesure S = score MOTS (mots du clair dont toutes les lettres sont retrouvées par LCS).
+Critère : PASS si S ≥ 0,85 ET S ≥ (max des 200 témoins permutés) + 0,30. Sinon FAIL, sans nouvel essai ni ajustement de la clé sur cette paire.
