@@ -1,0 +1,13 @@
+# POSTHOC-313d — APRÈS la mesure, sans valeur de verdict (09/12/2026)
+# Sensibilité au nombre de bouche-trous « 000 » insérés à la place de la page supposée manquante (table v3 sûr, graine 1800) :
+  k=0   S_mono=0.9046 témoins max 0.2613 écart +0.6433 (aurait été PASS)
+  k=50  S_mono=0.9046 témoins max 0.2645 écart +0.6401
+  k=100 S_mono=0.8428 témoins max 0.2662 écart +0.5765
+  k=150 S_mono=0.7420 témoins max 0.2513 écart +0.4908
+  k=196 S_mono=0.7032 témoins max 0.2479 écart +0.4553  <- valeur préenregistrée : ÉCHEC
+  k=250 S_mono=0.6290 témoins max 0.2444 écart +0.3845
+# Lecture : le clair N° 17 (1 817 lettres) correspond à ~3,5 lettres par groupe pour 524 groupes, comme les autres dépêches
+# (3,2-3,5) : il ne manque probablement AUCUN texte. La réclame 110° non suivie serait une erreur du chiffreur (ou de lecture),
+# pas une page perdue. Le bouche-trou, décidé à l'aveugle sur la foi de la réclame, a décalé les positions et fait échouer
+# la mesure. Ce constat est post hoc : il ne change pas le verdict. Leçon : avant de geler, comparer la longueur du clair
+# (comptée sans le lire, p. ex. nombre de lignes × largeur) au nombre de groupes.
