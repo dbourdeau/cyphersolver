@@ -1,0 +1,225 @@
+{
+ "schema_version": 1,
+ "target": "albornoz1646",
+ "title": "Cardinal Gil de Albornoz to the Marquis of Castel-Rodrigo, Rome, January-February 1646: four unglossed lines of the royal cipher on the flight of the Barberini (AHN ESTADO,1153, image 075), read in part with K1/K3",
+ "documents": [
+  {
+   "id": "estado1153-v075",
+   "read": "read in part",
+   "shelfmark": "AHN, ESTADO,1153 (PARES 2210540), image 075",
+   "date": "January-February 1646",
+   "year": 1646,
+   "country": "Spain",
+   "route": "Cardinal Gil de Albornoz (Rome) -> Marquis of Castel-Rodrigo (Madrid)",
+   "places": {
+    "from": "Rome",
+    "to": "Madrid"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No gloss and no plain copy for this block. The two other cipher blocks of the bundle (images 125, 133-134) have marginal decipherments of the time; this one has none."
+   },
+   "length": {
+    "tokens": 52,
+    "distinct": 43,
+    "unit": "symbols",
+    "measured": true,
+    "file": "ciphertext.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "PARES image 075",
+    "image_quality": "poor",
+    "notes": "One pass, Claude Opus, 3 Dec 2026; ink of the verso shows through; not blind (glosses of images 125 and 133-134 seen); no second pass."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Royal cipher of Philip IV, K1/K3 family, variant with the number series shifted by one rank: syllables in series of five (35 = ta, 55 = ra), single letters, marked signs (29÷, 25+), and nomenclator numbers (264 = Su Santidad)",
+  "symbol_kind": "digits and symbols",
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 43,
+  "diacritics": {
+   "used": true,
+   "note": "a stroke-and-dot mark (÷) or a cross (+) after a number picks another value in the same series"
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "titles",
+    "syllables"
+   ],
+   "unread_groups": 4
+  },
+  "nulls": {
+   "present": true,
+   "count": 1
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "sibling_key": "K1 (albornoz1648/key_K1.tsv) and K3 (identification/key_K3.tsv), used; K2 of 1648-49 tested and rejected (0.208).",
+  "notes": "The cross at the start of the block is a null. Number series shifted compared with 1644, as in OSUNA,CT.2,D.20 of 1645."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Not in the catalogue, research/leads.json, the targets, DECODE or Cryptiana (checked by the project, 9 Dec 2026). The identifiers appear only as raw sweep hits in research/sweep_2026-11_pares_fulltext_centuries/hits.jsonl and research/sweep_2026-11_spain_nobility_aca/hits.jsonl.",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "sibling key",
+   "cleartext context"
+  ],
+  "attack": "sibling key",
+  "human_role": "Brice Dudout chose the target from the TAMIS sweep, set the rules (pre-registered identification test timestamped before any computation, no claim beyond the data) and asked for the partial reading to be filed. AI agents transcribed, measured and wrote it. No human palaeographer has checked the transcription or the reading.",
+  "tools": [
+   "scripts/mesure_identification.py (LCS against 200 permuted-value control keys)",
+   "scripts/decrypt.py"
+  ],
+  "models": [
+   "Claude Opus 5.5 (Anthropic), agent run by Brice Dudout",
+   "Claude Sonnet 5.5 (Anthropic), packaging"
+  ],
+  "first_date": "2026-12-03",
+  "last_date": "2026-12-09"
+ },
+ "solution": [
+  {
+   "date": "2026-12-03",
+   "kind": "access",
+   "what": "Inventory of the 150 images of AHN ESTADO,1153 (PARES 2210540): three cipher blocks of Albornoz, images 125 and 133-134 glossed, image 075 not.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "literature search",
+   "what": "Prior work: catalogue, leads, targets, sweep outputs of this repository (raw hits only); DECODE and Cryptiana rechecked 9 Dec 2026.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "transcription",
+   "what": "Image 075 transcribed in one pass (not blind, verso ink showing through); glossed blocks transcribed in the same session.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "statistics",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Pre-registered identification of the key family on the glossed blocks (RFC 3161 timestamp before the computation): K1 0.640 against a best control of 0.536 (identified by the fixed criterion, margin +0.104); K3 0.644 (margin +0.080, not identified); K2 0.208 (rejected). House validation bar (0.85, +0.30) not reached and not the object of the test.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "key from source",
+   "what": "29 values read off the marginal decipherments of images 125 and 133-134 after the test, for the shifted series; 7 of them are used on image 075. No glossed portion left to test them on.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "reading",
+   "what": "Reading of image 075: 22 words, 14 sure (63.6%), 1 probable, 1 restored, 6 unresolved; under 300 characters.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Decryption regenerated from key.tsv and ciphertext.txt (scripts/decrypt.py) and the identification test rerun (scripts/mesure_identification.py): same figures.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The royal-cipher keys K1/K3 (rebuilt from Osuna letters of 1644-45, filed in albornoz1648) were matched to the glossed blocks of the same bundle by a pre-registered test, then applied with seven values from those glosses to the unglossed block.",
+  "key_evidence": "Pre-registered identification on the glossed blocks of images 125 and 133-134: K1 0.640 against controls with median 0.408, p99 0.516, max 0.536. Weak: margin +0.104 against a fixed criterion of +0.10; K3 does not meet it; the key is not validated.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "key_file": "key.tsv",
+  "first_break": true,
+  "provenance": "project",
+  "fraction_read": 0.636,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reading.md: 22 words, sure only (14); probable, restored and unresolved words not counted; 'mala' counted sure although the sign is written ae where the key has ac (13 of 22 without it).",
+  "verification": [
+   "none"
+  ],
+  "texts": [
+   {
+    "doc": "estado1153-v075",
+    "label": "Albornoz, Rome, Jan-Feb 1646 (image 075)",
+    "transcription": "ciphertext.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read in part",
+    "summary": "Four unglossed cipher lines from Cardinal Albornoz in Rome to Castel-Rodrigo, early 1646, in the margin of the Barberini affair: the Pope has felt it greatly and the writer hopes it will not turn out badly; the rest is broken by unread groups."
+   }
+  ],
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "note": "unglossed passage found by the TAMIS sweep (lead A2, PR #1657); absent from the catalogue, leads.json, DECODE and Cryptiana on 9 Dec 2026; due under the rule of issue #969 when the target is written, which this pull request does",
+    "date": "2026-12-03",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1657"
+   },
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "note": "K1 (albornoz1648/key_K1.tsv) and K3 (from OSUNA,CT.2,D.15 and D.16), rebuilt and frozen in October 2026; applied here",
+    "date": "2026-10-28"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "the marginal decipherments of the time on AHN ESTADO,1153 images 125 and 133-134, which gave the identification target and seven added values",
+    "date": "1646"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "codes 121, 167, 569+, 99, 14 and signs ∇ ϰ ϖ ℓ m # w",
+    "blocker": "no-key-material",
+    "detail": "no value in K1/K3 or in the glosses of images 125 and 133-134; 121 = [Dios] is only a restoration; further glossed letters of Albornoz of 1646 (neighbouring items, Osuna C.1978-79) could give values"
+   },
+   {
+    "item": "validation of the shifted series",
+    "blocker": "too-short",
+    "detail": "under 300 characters of plain text; every glossed portion was used to draw values, none held out"
+   },
+   {
+    "item": "independent transcription of image 075",
+    "blocker": "needs-physical-access",
+    "detail": "one LLM pass on an image with verso ink showing through; a second reader of the page is needed"
+   }
+  ],
+  "notes": "Identification of the family is weak (margin +0.104 for K1, K3 below the criterion); no human check."
+ }
+}
