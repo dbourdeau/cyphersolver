@@ -197,7 +197,7 @@
    "technique": [
     "plaintext matching"
    ],
-   "what": "Catalogue 4137: the clear folio (frames 220-221) collated on the PARES download images and corrected in seven places (en el qual, desta voz, aunque naciesen, he lo desestimado, y le dixo, segura noticia, avia dado, todos esos); it runs from 'Haviendo oydo' to 'real serv.o de V.Mg.d', the full extent of the cipher, which ends 'real seruicio de [V.Mg.d]'. Frame 218 compared with the transcription: no disagreement. The key's output (contributor's key v5, built without the folio) follows the folio sentence for sentence; 162 gives digo where the folio has pues, one of the values the contributor has since corrected. 369 words, 3 with letters lost at the edge: 366 of 369 (99.2%)."
+   "what": "Catalogue 4137: the clear folio (frames 220-221) collated on the PARES download images and corrected in seven places (en el qual, desta voz, aunque naciesen, he lo desestimado, y le dixo, segura noticia, avia dado, todos esos); it runs from 'Haviendo oydo' to 'real serv.o de V.Mg.d', the full extent of the cipher, which ends 'real seruicio de [V.Mg.d]'. Frame 218 compared with the transcription: no disagreement. The key's output (contributor's key v5, built before the folio was compared, but four of its values, 190 = señor, 17 = i, 15 = u, iz = li, came from the context of 4135 and 4137, as the contributor disclosed on #1504 on 9 Dec 2026) follows the folio sentence for sentence; 162 gives digo where the folio has pues, one of the values the contributor has since corrected. 369 words, 3 with letters lost at the edge: 366 of 369 (99.2%)."
   },
   {
    "date": "2026-12-08",
@@ -240,6 +240,24 @@
     "plaintext matching"
    ],
    "what": "PR #1555 and issue #1551 comment (Charles Bartenbach V, cmerchant98): the two blind readings (cipher and margin, Claude Opus 5.5 / Fable) of each of the 37 glossed frames behind key v8 filed in contributor_bartenbach/glossed_transcriptions/ (tree hash ed3975e2 as stated). Witnesses checked by decoding each cipher line holding the sign with key_v8.json beside the margin: E_ = S. M. (f057, f058 A,B; f076 K,L), nil = gente (f010, f011 Q,R; f076 K), 5 = n (f010 Q,R; f074-077 K), ux = nu (f011, f057, f044, f101, f087), HS = qui sign (null after 66: f059, f070; ui after 65: f056, f070, f060), fel = merced (f033 S,T, 'vol fel em' = hazer mrdes), H = nasal (f010-011, R H? / Q h?, accepted with a doubt). 36 glossed both ye (f085 I,J) and ze (f076 K,L): creyese stays a hole. rd one reader only; AS, uu, Lle not glossed. The context-only signs are twelve, not thirteen as first written. Recount: 29 of the 39 context-only words now witnessed; 46 holes, 542 of 588 words = 92.2% (527 of 573 on the contributor's base). Read in part; rd, AS, uu, Lle still searchable, so 4135 stays in progress, outside the folder's outcome."
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "result": "partial",
+   "technique": [
+    "other"
+   ],
+   "what": "Issue #1504 comment of 9 Dec 2026 (Charles Bartenbach V, cmerchant98): key v5 behind the 82.1% letter measure on the 4137 clear folio held 4 values inferred from the context of the 4135 and 4137 cipher (190 = señor, 17 = i, 15 = u, iz = li), entered in the same commit as the folio transcription, so not shown to predate the comparison (they are listed in 4135_NOTES.txt). Contributor's rerun, same script and seed, 300 shuffled-key controls: 82.1% (best control 22.3%) as used, 78.6% (22.9%) without the four, 67.4% (16.1%) from margin values only; all rows use the ten-pair homophone map of this hand, now filed as 4135_v8/scribe_map.json. Not repeated here. The 4137 reading rests on the folio, not on the key, so its count and outcome are unchanged; the claim 'built without the folio' is corrected in NOTES, profile and page."
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "result": "partial",
+   "technique": [
+    "other"
+   ],
+   "what": "PR #1630 and issue #1551 comment of 9 Dec 2026 (Charles Bartenbach V, cmerchant98): key_v8.json gains the li entry (li = zi = RI through the hand's homophone map, scribe_map.json) and the HS entry is restated as a qui sign; count_reading.py filed (537 of 573; 552 of 588 with S. M. and S. A. as two words; 36 marked holes either way), ERRATA.md and corrected READMEs of the glossed transcriptions (frames 46, 71, 78 carry no cipher: 34 glossed cipher frames plus the held-out 41-42; CraigVG's KEY_EVIDENCE.tsv cites frames 10, 11, 33, 101, 102, 108, 112, 113, 139). Checked here: every one of the 1,262 tokens now has a key entry except 17 signs printed as marked holes. Recount under the hole rules: [?quisiese] p3 l4 (65 HS = qui, glossed f056, f060, f070) read; 19 further words resting on signs the transcription marks '?' (don, mente, a, fueron, dije, los, ruido, concluir, querer x2, mandando, escrito, Respondíle, cumpliría, tenido, S. M., porque, noticia, muchas; sus and menester were already holes) are holes, each '?' sign located in decryption_lines_v8.txt; the two H words (comformado, comformaua) are holes while H = m is unchecked on the images; the underlined crossed f (S. A., p3 l4) is a hole, as no sign of that form is identified in the 4137 cipher, while the flat-footed caret (aunque) stands at both places of the 4137 cipher where the folio has aunque (l5, l19; transcribed l). 67 holes: 521 of 588 words = 88.6% (506 of 573 = 88.3% on the contributor's base). Read in part, not a stopping point (image checks of the 22 doubtful signs, H, AS still open): 4135 stays in progress, outside the folder's outcome."
   }
  ],
  "outcome": {
@@ -406,7 +424,7 @@
     "records": "item 64",
     "method": "read from existing decipherment",
     "extent": "complete",
-    "basis": "the clear folio numbered 4 (frames 220-221) is the plaintext of the cipher (Charles Bartenbach V (GitHub: @cmerchant98), issue #1504); the key, built without it, reproduces 82.1% of its letters by the contributor's measure; 365 of 368 words, three with letters lost at the edge supplied from the cipher"
+    "basis": "the clear folio numbered 4 (frames 220-221) is the plaintext of the cipher (Charles Bartenbach V (GitHub: @cmerchant98), issue #1504); the key reproduces 82.1% of its letters by the contributor's measure (78.6% without the four values of key v5 taken from the context of 4135 and 4137, 67.4% from margin values only; best of 300 shuffled keys 22.3%, 22.9% and 16.1%; contributor's disclosure on #1504, 9 Dec 2026, not repeated here); 365 of 368 words, three with letters lost at the edge supplied from the cipher"
    }
   ]
  }
