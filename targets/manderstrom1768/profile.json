@@ -116,9 +116,68 @@
         "key matching"
       ],
       "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 162 tokens, 60 types, sv-modern order 4: reading -2.213 per letter; random keys -4.391 (z 7.8); key annealed onto shuffled ciphertext best -2.115 (mean -2.21, z -0.1); annealer on the real text -2.136. Verdict: underdetermined.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "what": "Maintainer replay (round 28, docs/_replay.py): the key reproduces the reading with 909 declared as va/wa (Wanoch) and the slip in korset marked; statistical test on sv-modern underdetermined (162 tokens, 2.7 per type: a syllabary this short cannot be told from a fitted key by the letter model), as expected; the gloss is the verification.",
+      "technique": [
+        "key matching",
+        "statistical test"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "what": "Maintainer image check (round 28): the group in det, line 9, transcribed 829 by the contributor, reads 827 on a full-resolution crop of 00040; 827 is not in the table and occurs once; transcription corrected, reading de[t] marked; replay reproduces with every difference marked (51 words, 2 marked); read share 0.962.",
+      "technique": [
+        "key matching"
+      ],
+      "result": "worked"
     }
   ],
   "outcome": {
+    "validation": {
+      "date": "2026-12-09",
+      "model": "sv-modern",
+      "file": "validation.tsv",
+      "tokens": 162,
+      "types": 60,
+      "tokens_per_type": 2.7,
+      "score": -2.213,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -4.391,
+          "sd": 0.281,
+          "max": -3.642,
+          "z": 7.8,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -2.21,
+          "sd": 0.051,
+          "max": -2.115,
+          "z": -0.1,
+          "p": 0.4286
+        }
+      },
+      "power": -2.136,
+      "verdict": "underdetermined",
+      "notes": "claimed per-occurrence score -2.213; polyphony 0.012; 0 unread tokens left out; annealer on the real text from random keys reached -2.136"
+    },
     "class": "read",
     "key": "recovered",
     "method": "read from existing decipherment",
@@ -133,10 +192,10 @@
       "key confirms"
     ],
     "provenance": "contributed",
-    "fraction_read": 1.0,
+    "fraction_read": 0.962,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "reading.txt: 46 cipher words, all in the gloss; the bracketed a. C. and a. D. u are not cipher numbers and not counted",
+    "fraction_read_source": "reading.txt: 51 words by research/reading_audit/v10_relabel.py; two holes, ko[r]set (the writer's slip 818, re) and de[t] (827, not in the table, line 9); the gloss gives every word",
     "codes_open": {
       "open": 0,
       "total": 55,
@@ -169,13 +228,13 @@
         "translation": "translation.txt",
         "language": "sv",
         "state": "read",
-        "read_share": 1.0,
+        "read_share": 0.962,
         "summary": "Manderström tells the twenty-year-old Duke Karl that he could not meet B.H. (Brita Horn, in the contributor's identification), but sent her by Wanoch a letter with the cross and the star, naming not C. but only an absent friend who never forgets his B.H. The plain letter around it is about a jewel commission at the goldsmith Suther's workshop.",
         "reading_review": {
           "grade": "A",
           "by": "Claude (AI agent), maintainer review round 28",
           "date": "2026-12-09",
-          "note": "Read against the gloss on the image: coherent Swedish, no hole.",
+          "note": "Read against the gloss on the image: coherent Swedish; two marked letters (ko[r]set, a writer's slip the gloss corrects; de[t], where the image has 827, not in the table).",
           "reader_kind": "model",
           "independent": false
         }
