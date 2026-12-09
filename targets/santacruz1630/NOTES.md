@@ -1,6 +1,6 @@
-# Philip IV's cipher A: to the Marquis of Santa Cruz, Madrid, 6 December 1630 (catalogue 725), and to the Infanta Isabel Clara Eugenia, 15 September 1631 and 4 June 1632 (catalogue 4745, 4394)
+# Philip IV's cipher A: to the Marquis of Santa Cruz, Madrid, 30 June 1627, 6 December 1630 and 29 June 1631 (catalogue 5483, 725, 5482), and to the Infanta Isabel Clara Eugenia, 15 September 1631 and 4 June 1632 (catalogue 4745, 4394)
 
-Status: read in part (Brice Dudout; recount of 18 Nov 2026 after the decrypt audit and a blind check of sign shapes: 90.2% of the cipher words sure (1,057 of 1,172; 92.0% if the 21 probable words are counted, which the 19 Nov rule does not), measured on the files of this folder, under the 95% bar; key validated narrowly on a held-out letter, 0.752 of words / 0.857 of characters; a plain-text draft may survive at Simancas, not consulted). Two more letters in the same key A added on 9 Dec 2026 (round 29) from Craig Vander Galien, issues #1600 and #1595: D.214 of 15 Sept 1631, 130 read of 160 total cipher words (0.813), and D.60 of 4 June 1632, 458 read of 528 (0.867); the three letters together 1,645 read of 1,860 (0.884). See the section "Two letters to the Infanta in key A".
+Status: read in part (Brice Dudout; recount of 18 Nov 2026 after the decrypt audit and a blind check of sign shapes: 90.2% of the cipher words sure (1,057 of 1,172; 92.0% if the 21 probable words are counted, which the 19 Nov rule does not), measured on the files of this folder, under the 95% bar; key validated narrowly on a held-out letter, 0.752 of words / 0.857 of characters; a plain-text draft may survive at Simancas, not consulted). Two more letters in the same key A added on 9 Dec 2026 (round 29) from Craig Vander Galien, issues #1600 and #1595: D.214 of 15 Sept 1631, 130 read of 160 total cipher words (0.813), and D.60 of 4 June 1632, 458 read of 528 (0.867); the three letters together 1,645 read of 1,860 (0.884). See the section "Two letters to the Infanta in key A". Two more letters to Santa Cruz in key A added on 9 Dec 2026 (round 31) from Craig Vander Galien, issues #1628 and #1627: D.104 of 30 June 1627, 87 read of 100 total cipher words (0.870), and D.6 of 29 June 1631, 69 read of 78 (0.885); the five letters together 1,801 read of 2,038 (0.884). See the section "Two more letters to Santa Cruz in key A".
 
 Contributed by Brice Dudout (Europe chiffrée), 28 Oct 2026. Write-up prepared for
 https://bdudout.github.io/europe-chiffree/en/documents.html#santacruz-1630 (not yet online: GitHub account suspended at the time of writing).
@@ -282,6 +282,66 @@ the contributor gives as his figure (468 of 528, 0.886, on the reconciled ledger
 of 1,860 (0.884). Outcome unchanged for the folder: key recovered based on plaintext from external sources (K6A and the
 pairs of other letters), read in part.
 
+## Two more letters to Santa Cruz in key A (Craig Vander Galien, round 31, 9 Dec 2026)
+
+**Contributed by Craig Vander Galien (GitHub @CraigVG, ORCID 0009-0002-7714-2210), issues #1628 (catalogue 5483) and #1627
+(catalogue 5482), 9 Dec 2026; filed here by us from the issues.** Edition: https://github.com/CraigVG/santa-cruz-1632-1634-ciphers,
+tag v1.2.0 (commit caa8fed; Zenodo concept DOI 10.5281/zenodo.24999564), folders `5483/` and `5482/` copied into
+`vandergalien/` unchanged (text and key CC BY 4.0, code MIT, per the edition's LICENSE already in `vandergalien/`). Tools
+named by the contributor: OpenAI Codex (key alignment, transcription, draft reading, translation, replay), Google Gemini
+(independent blind transcription, image adjudication, key-source review), Anthropic Claude (coordination).
+
+**One key, one folder.** Both are in Philip IV's cipher A: `key.json` of each starts from K6A of this folder (233 of its
+signs carry the K6A value unchanged; the eight that differ take a value aligned on a pair and keep the K6A one graded P or
+E: spelling variants such as 124 dicha/dico, V muy/mui, and changed values q b, un yu, D h, SL z) and adds values aligned
+on contemporary cipher/decipherment pairs. D.104 shows
+key A already in use in June 1627 (with `olivares1626`, August 1626, the earliest dates for it).
+
+| catalogue | shelfmark | date | from → to | frames | cipher words | read |
+|---|---|---|---|---|---|---|
+| 5483 | AHNOB SANTA CRUZ, C.50, D.104 | 30 June 1627 | Philip IV → the Marquis of Santa Cruz (captain general of the galleys of Sicily) | PARES 12876939, 22 (docket 23) | 100 | 87 (0.870) |
+| 5482 | AHNOB SANTA CRUZ, C.51, D.6 | 29 June 1631 | Philip IV → the Marquis of Santa Cruz (commanding in Flanders); the duplicate | PARES 12742545, 13 (docket 14) | 78 | 69 (0.885) |
+
+What they say. D.104: the Count-Duke writes to the Marquis of [?Castañeda] about the proposals and the journey to Turin of
+the bishop of [?Ventimiglia]; the King does not want to ask for the bishop's coming nor to [?prevent] it if the Duke [of
+Savoy] sends him, and in that case only, if the bishop needs and asks for a galley, Santa Cruz is to give him one and no
+more [?assistance] than the Duke of Savoy owes him. D.6 (two cipher runs inside a clear letter): money sent from Madrid,
+watch [?how] what costs so much is spent; a copy of what is written to Necolalde about the Duke of Orléans is enclosed, so
+that Santa Cruz knows what the King has [?ordered] him and can give his opinion.
+
+Key. `vandergalien/<letter>/key.json` grades every value D (aligned on a contemporary decipherment of the same fonds),
+P (K6A of this folder, at least 2 occurrences and 80% share) or E (never counted); `key_extensions.tsv` lists the
+additions. Pairs: those of round 29 (PARES 12877418, C.51 D.42/43 ... D.57/58/59) and D.7/D.8 (15 July 1631, PARES 12742545
+frames 15-16/18) for both; for D.104 also D.96/D.97 (9 June 1627, PARES 12876939 frames 5-7/9-12), which gives the 1627
+variants gloop a, 19 o, sbar s, Fcross p, x f, p_. None of the pairs is D.104 or D.6.
+
+Transcriptions: each by Codex, then independently blind by Gemini, disagreements ruled on the image
+(`TRANSCRIPTION_DOUBTS.md` of each letter). D.104: 84 of 100 on the blind transcription, 87 after three signs ruled on the
+image (22.01:3 barred I marqués, 22.02:13 x f, 22.02:21 Fcross p). D.6: 68 of 78 blind, 69 with K = l at 13.06:6 (blind
+glyph, matching the donor form in D.57/58/59), which spells Necolalde.
+
+Prior art and contamination. The docket and the PARES description of D.6 give its gist (the enemy re-embarked, watch the
+spending); CCE II nos. 1755-1758 and 1761bis calendar the circumstances, not this letter. For D.104, Andrea Pennini,
+*Politica, Istituzioni e Diplomazia*, pp. 75-79, documents the 1627 mission of Giovanni Francesco Gandolfo, bishop of
+Ventimiglia, and his correspondence with Castañeda; the cipher name is not read (a hole), the identification is context.
+No continuous reading of either letter was found (contributor's `PRIOR_ART.md`; our own search not repeated).
+
+### Checked here (round 31)
+
+- Each sure word of both `words.tsv` rebuilt by script from the D/P values of `key.json` and `key_extensions.tsv` for its
+  groups (any homophone; nulls dropped; i/y and u/v folded): D.104 87 of 87, D.6 69 of 69 agree; none rests on an E value.
+- Images: PARES 12876939 image 22 (D.104) and 12742545 image 13 (D.6) downloaded and compared by eye with
+  `transcription.txt`: every line agrees group for group at the resolution of the download (fine marks such as the
+  superscripts on ter and 28 not judged).
+- The readings (`reading_es.md`) read as Spanish: D.104 one long chancery sentence with twelve holes (eleven bracketed
+  words, *a cargo* two), D.6 two short cipher runs inside the clear letter with nine holes (two unvalued codes, two damaged
+  or cancelled groups, contextual *sobre* twice, *mucho como* from the docket only).
+- Not run: the contributor's `code/replay.py`.
+
+Counts: D.104 **87 read of 100 total cipher words (0.870)**; D.6 **69 read of 78 (0.885)**. Pooled with D.213, D.214 and
+D.60: 1,801 read of 2,038 (0.884). Outcome unchanged for the folder: key recovered based on plaintext from external
+sources, read in part.
+
 ## Remaining gaps
 
 - Five unresolved code groups: ‹29› (in the date of the Vilani dispatch), ‹lor› ‹nat› ("dio cuenta aquí … el senador Vilani"), ‹mur›, ‹28> - blocker: open-codes; never seen in a contemporary pair of key A.
@@ -290,9 +350,12 @@ pairs of other letters), read in part.
 
 - D.214 (catalogue 4745): names and nomenclator codes never seen in a pair (*Dios*, *paz*, *ministros*, *Orange* and others, marked [?]), the disputed signs fan=/fan:, nun/num, Lun/Qun, ner/nen, and the ink blot over the first group - blocker: open-codes; the register witness in Brussels (AGR reg. 204 fol. 112) would check them, not collated
 - D.60 (catalogue 4394): the figures with raised marks (600~, 200~), the codes 168, tol=, N, ll, cancelled groups with superscript marks, three copyist's slips - blocker: open-codes; the register copy (AGR reg. 205 fol. 41) and Simancas are not online
+- D.104 (catalogue 5483): the names Castañeda and Ventimiglia (ter^Dcross, 20^2 not valued), yel Conde, Ibar in mandado, v, Lslash, Lv, cri-, fal-, the 13711 group of huuiere, Tcap, C_ - blocker: open-codes; no pair of key A values these signs; the Turin register witnesses (Pennini) not collated
+- D.6 (catalogue 5482): codes gus and 201:, G4 and C_ (mucho como only from the docket), fos (sobre from context), cro-, cancelled xer^ot, the group under the seal damage - blocker: open-codes; no pair values them; the damaged group is illegible on the image
 
 ## Escalation
 
+- [x] siblings (round 31): D.7/D.8 (PARES 12742545) and D.96/D.97 (PARES 12876939, 1627) aligned by the contributor for D.6 and D.104.
 - [x] siblings (round 29): D.42/43, D.44/45, D.48/49, D.51/52, D.53/54, D.57/58/59 of the same unit (C.51) aligned by the contributor for D.60 and D.214.
 - [x] siblings: the 9 PARES units of catalogue 725-727 (Santa Cruz C.50-51) inventoried; about 30 contemporary decipherments opened, 14 of them used as pairs, plus D.163, D.175, D.31/32 and the held-out D.167/168.
 - [x] clear-pages: the letter is marked "sin descifrar" and its unit holds no decipherment; the plain passages (title, date) are read.
@@ -310,3 +373,5 @@ pairs of other letters), read in part.
 - D.214 disputed signs (40.02:13 fan=/fan:, 40.10:11 nun/num, 40.13:1 Lun/Qun, 40.17:18 ner/nen) - read: holes (aquí, socorro, allá, sucesso held); checked: image, decode, transcription (two independent transcriptions, rulings in `vandergalien/4745/TRANSCRIPTION_DOUBTS.md`; lines 40.02-40.11 seen here)
 - D.214 4stem (two mid-text footed signs) - read: null; checked: image, decode, transcription; as 4stem ends D.51/52 with no word; as words the count is 130 of 162
 - D.60 disputed signs (46 places, `vandergalien/4394/TRANSCRIPTION_DOUBTS.md`) - read: as ruled there (13 blind readings confirmed, three copyist's slips far, le, nun left as holes); checked: image, decode, transcription (two independent transcriptions; lines 50.01-50.07 seen here)
+- D.104 disputed signs (22.01:3 barred I, 22.02:13 x, 22.02:21 Fcross; ter^Dcross, 20^2) - read: I marqués, x f, Fcross p (D.96/D.97 forms); the two marked signs holes; checked: image, decode, transcription (Codex and Gemini blind, rulings in `vandergalien/5483/TRANSCRIPTION_DOUBTS.md`; image 22 seen here)
+- D.6 K at 13.06:6 and the terminal 4x/4stem - read: K = l (Necolalde), 4x/4stem closing nulls; checked: image, decode, transcription (Gemini blind gives K; rulings in `vandergalien/5482/TRANSCRIPTION_DOUBTS.md`; image 13 seen here); without K = l the count is 68 of 78
