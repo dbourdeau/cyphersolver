@@ -52,6 +52,7 @@ NEW_PLACES = {
     'Saint-Aignan': [47.269, 1.376], 'Châlons': [48.957, 4.363], 'Brouage': [45.862, -1.069], 'Randan': [46.017, 3.355],
     'Hof': [50.313, 11.912], 'Monaco': [43.733, 7.417], 'Basle': [47.559, 7.588], 'Bolton Castle': [54.322, -1.954],
     'Greenwich': [51.477, 0.0], 'Nonsuch': [51.35, -0.235], 'Dorking': [51.232, -0.331], 'Jargeau': [47.863, 2.128],
+    'Béziers': [43.344, 3.216],
     'Saumur': [47.26, -0.077], 'Angers': [47.473, -0.554], 'Strasbourg': [48.573, 7.752], 'Noirmoutier': [47.0, -2.25],
     'Sondrio': [46.17, 9.872], 'Compiègne': [49.418, 2.826], 'Agen': [44.203, 0.616], 'Landriano': [45.311, 9.26], 'Locate': [45.351, 9.226],
     'Jackson, Mississippi': [32.299, -90.185], 'Richmond, Virginia': [37.541, -77.436], 'Manassas': [38.751, -77.475],
