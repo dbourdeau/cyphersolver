@@ -85,6 +85,27 @@ Reconstructing `636` distinct rows (`629` lexical/syllabic entries = `584` `HIGH
 
 ---
 
+## 5. The same code in 1803 (`dudout/inv347-1803/`, Brice Dudout, PR #1575, lead 7051)
+
+Brice Dudout (with Claude Opus agents, 9 Dec 2026) found the code still in use at Constantinople in July 1803, in
+NL-HaNA 2.01.08 **inv. 347** (Van Dedem to Van der Goes, 1802-1807). Every 1802-1803 cipher dispatch there has its
+Ministry decipherment on the leaf beneath it, so these are already solved in the archive; what is new is that the
+1799 table, extended, is the 1803 code. Details in `dudout/inv347-1803/NOTES.md`.
+- The unchanged 1799 table failed a pre-registered test on No. 30 (S 0.696 against a bar of 0.85).
+- Table v2 (`dudout/inv347-1803/key/TABLE-V2-1803.tsv`, 754 codes) adds 42 values from No. 30 and 96 from No. 26, both
+  aligned with their decipherments, and drops 387~ and 412.
+- PREREG-347b, frozen 08:59:15 GMT and amended (A1, a mechanical cut of the cipher at 246 groups, because the high-
+  resolution decipherment of No. 29 ends mid-sentence) at 09:01:33 GMT, then measured at 09:02:03 GMT on the blind
+  No. 29: S **0.886**, 35 runs, 200 shuffled tables at most 0.318: PASS. The three times are RFC 3161 DigiCert stamps;
+  at review (9 Dec 2026) every imprint matched its manifest, the manifest hashes matched the files, and the measurement
+  reproduced to the digit. The test is not in the `tools/holdout/` format; a pass shows the table is far from random
+  on that passage, not that every value is right.
+- Not done: the end of No. 26 (scan 0053 R) and Nos. 2, 14, 31 and 40 (all with decipherments); no 1803 dispatch in
+  this code without a decipherment was found, so nothing in inv. 347 is left to read. The 1803 begin control is unknown.
+- `targets/toulon1803/NOTES.md` describes inv. 347 (Dedem 1803) as "a seven-series code with double overbars"; the
+  PREREG-347b pass says it is this five-series code extended. That line in toulon1803 is owed a correction.
+- Lead 7051 closed as read (contemporary decipherments) at review.
+
 ## Transcription doubts
 - `124~` (`R1895` `Duplicaat` P1 L2 group 12, group 24) - read: `124~`; checked: image, decode, transcription; thickened wave `~` on `Duplicaat` (`scan 0651` right), confirmed as clean `124~` (`= der`) on `Prima` P1 L3 group 1 (`scan 0642` right) and in `D3@20`, `D6@43`
 - `658~` (`R1895` `Duplicaat` P1 L3 group 11, group 36) - read: `658~`; checked: image, decode, transcription; thickened wave `~` over an initial stroke on `Duplicaat`, confirmed as clean `658~` (`= -ing` of `aanvoering`) on `Prima` P1 L4 group 2 and `11x` across the corpus
