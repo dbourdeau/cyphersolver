@@ -6472,7 +6472,15 @@
    "kind": "scholar's key",
    "by": "Craig Vander Galien (with Codex, Gemini and Claude)",
    "year": 1625,
-   "note": "Homophonic syllabary of numbers, letter groups and drawn signs with a nomenclator and cancel marks, in use October 1624 to October 1625. 133 signs aligned on the contemporary decipherments D.115/D.118 and D.112/D.113 (AHNOB SANTA CRUZ C.49). Different from key A (K6A), key B, the 1634 key and the 1635 sheet."
+   "note": "Homophonic syllabary of numbers, letter groups and drawn signs with a nomenclator and cancel marks, in use October 1624 to October 1625. 133 signs aligned on the contemporary decipherments D.115/D.118 and D.112/D.113 (AHNOB SANTA CRUZ C.49). Different from key A (K6A), key B, the 1634 key and the 1635 sheet. The same key was rebuilt independently by Brice Dudout (K8, k-dudout-santacruz-k8)."
+  },
+  {
+   "id": "k-dudout-santacruz-k8",
+   "label": "Cipher of Philip IV in the Santa Cruz papers, 1624-1626, rebuilt by Brice Dudout (K8)",
+   "kind": "scholar's key",
+   "by": "Brice Dudout (with Claude agents)",
+   "year": 1625,
+   "note": "The key of k-vandergalien-santacruz-1624, rebuilt independently by monotone EM alignment of 20 contemporary cipher/decipherment pairs of 1624-1625 in AHNOB SANTA CRUZ C.49; 220 groups with at least two attestations and 60% agreement; 83 of the 98 signs shared with Vander Galien's key agree, 10 more up to spelling. Held-out on D.28 against D.29 (pre-registered, RFC 3161): 0.781 of words, under the 0.85 bar. targets/santacruz1624/dudout/key.tsv."
   },
   {
    "id": "k-charles1677",
@@ -10813,6 +10821,12 @@
    "target": "santacruz1624",
    "how": "rebuilt from",
    "note": "rebuilt from the contemporary decipherments of two sibling letters in the unit D.111-131 (D.115/D.118, D.112/D.113); applied to D.114 (the chapter to Feria) and D.116 (Ciriza), neither among its sources"
+  },
+  {
+   "key": "k-dudout-santacruz-k8",
+   "target": "santacruz1624",
+   "how": "rebuilt from",
+   "note": "rebuilt from 20 contemporary cipher/decipherment pairs of the fonds; applied to the second paragraph of D.94 (read in part, 59 of 72 words) and used to identify D.28 with its decipherment D.29 and D.86 with D.92 (deciphered in D.93)"
   },
   {
    "key": "k-charles1677",
