@@ -1,6 +1,6 @@
 # grantham1778: Lord Grantham to Lord Weymouth, No. 35, Aranjuez, 18 June 1778 (catalogue 1285): deciphered at the time; a preliminary partial table of the code
 
-Status: in progress (catalogue 1285 was removed on 24 Nov 2026 as read at the time, issue #895; the despatch was read in 1778; the table of the code is preliminary and partial; folder only, no site page; Daniel is free to write the page or change anything here).
+Status: written up 9 Dec 2026 (docs/grantham1778.html; maintainer write-up sweep). The text is read in full from the period decipherment (54 of 54 words); the table of the code is preliminary and partial (key state: partial). Catalogue 1285 was removed on 24 Nov 2026 as read at the time (issue #895).
 
 Contributed by Andrew Beling, with AI agents. Everything said to be read below was read from images by AI agents. **No
 person has checked any image reading.**
@@ -178,3 +178,7 @@ One page of the right table would replace this one and show which numbers are nu
 | `verification/` | the second agent's blind transcription and comparison |
 | `scripts/` | alignment, table and test scripts (`python scripts/run_test.py --check` from this folder) |
 | `sources.md` | where everything is |
+
+## Transcription doubts
+- 393, 381, 294 (No. 35, f. 268r lines 2 and f. 268v line 2; retouched figures) - read: 393, 381, 294 (2941 not excluded for the last); checked: decode (the clerk's text does not depend on them), transcription (three blind AI readings and the Harvard duplicate agree on all 62 numbers); not checked on the image by a person (licensed images, not in the repository); each stays marked in transcriptions/n35_cipher.txt
+- the clerk's 54 words - read: as in transcriptions/n35_clerk_decipherment.txt; checked: transcription (three blind AI readings agree on 54 of 54); no word in doubt
