@@ -72,6 +72,27 @@ and no gloss of them has been transcribed. Left blank for a future test (by us a
 5. **Duplicate L5a** (views 417-420, same text as L5b, other encipherment, no gloss) is not transcribed: it would give homophones and number values.
 6. The gloss is read by a model; a palaeographer reading the cursive glosses would help most.
 
+## Remaining gaps
+- System A, the five glossed letters (L1, L2, L3, L5b, L6) - blocker: not-attempted; the key is partial (25 sure, 35 probable labels) and no reading file is made: the glosses of the time give the text, but they are a model's reading, not checked by a person.
+- Nomenclator numbers that code whole rare words (25 hapax) - blocker: open-codes; the glosses over them value some once each.
+- Views 430-431 (L7, 4 Oct 1615) - blocker: not-attempted; reserved on purpose for a held-out test once a key is frozen.
+- Duplicate L5a (views 417-420, no gloss) - blocker: not-attempted; not transcribed; it would give homophones and number values.
+- System B letters (views 432-454) - blocker: not-attempted; the 1623 table failed test B (0.626); their own glosses could rebuild the B key.
+- 52 doubtful marks above signs and the two-dot mark - blocker: not-attempted; a person checking the marks on the Gallica views.
+
+## Escalation
+- [x] siblings: the 1616 Du Maurier key (Clair. 369, Cryptiana) is another, all-number cipher; the 1623 table (fr. 15954) tested on system B (failed).
+- [x] clear-pages: the interlinear glosses of the time are the decipherment of L1-L6 and of the B letters; they are the key's training data.
+- [x] known-keys: 1616 and 1623 Du Maurier keys tried (above); none fits system A.
+- [ ] print: no edition of Du Maurier's 1615 Hague dispatches searched (Ouvré's and Aubery du Maurier's memoirs not checked).
+- [ ] key-rebuild: L5a not used; a palaeographer's reading of the glosses would help most.
+- [ ] retry: after a frozen key.
+
+## Transcription doubts
+- 52 marks above signs (bar, tau, c, h, hbar; v5 passes A and B, `cle/v5/ARBITRAGE-v5.tsv`) - read: arbitrated by majority, still doubtful; checked: transcription (two blind passes), decode; not checked on the image by a person.
+- sign shapes (l against hooked C, rho against p-bar, sigma against o-o, circle-dot against theta, a under a bar against bare a, hbar, bar on c) - read: by Brice Dudout's blind choice on five sheets of cropped signs (`cle/v5/REPONSES-P5.tsv`); checked: image (a person, blind), decode; one control of sheet 5 (DM5-13) was faulty.
+- the glosses (1210 words) - read: by a model (Fable) from image tiles; checked: two model readings agree on 37 % of words; not checked by a person.
+
 ## 8. Files
 `key.tsv`; `signs/ALPHABET-V5.md` (+ transcribers' sign notes); `cle/v2/chiffre/` (cipher transcriptions v2: format `page, row, idx, x, y, token, conf`), `cle/v5/` (v5 marks, passes A/B, arbitration, Brice's sheet answers),
 `cle/v4/glose/` (gloss words with positions), `cle/v4/DICO-NOMBRES-v4.tsv`, `cle/ALIAS-A.tsv`, `cle/KEY-A-FABLE-0912-NON-GELEE.tsv` (seed of the aligner, an earlier unfrozen key); `decodings/`; `tools/`; `verification/`.

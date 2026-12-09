@@ -1,6 +1,8 @@
 # wessel1771: Teodor Wessel, cipher letter of 24 March 1771 (six articles), AP Łódź 39/592/0/1.4/142, catalogue 4981
 
-Status: **read in part.** 173 of 252 words are certain (68.7 %); 68 are probable (one lost or extra dot, or a mirrored sign), 10 restored, 1 unresolved. The 95 % bar is not met. The key was learned from clear text written next to the cipher (key recovered based on adjacent plaintext).
+Status: in progress (read in part, under the write-up bar: 68.7 % of words certain, below the 80 % of the "open avenues" tier; maintainer review round 32, 9 Dec 2026).
+
+Contributor's summary: **read in part.** 173 of 252 words are certain (68.7 %); 68 are probable (one lost or extra dot, or a mirrored sign), 10 restored, 1 unresolved. The 95 % bar is not met. The key was learned from clear text written next to the cipher (key recovered based on adjacent plaintext).
 
 **The transcriptions, the key, the decoding and the reading were made by AI agents (Claude Opus 5.5 and Sonnet 5.5) run by Brice Dudout. No person has checked them.** Contributed by Brice Dudout (L'Europe chiffrée), 9 Dec 2026.
 
@@ -23,9 +25,26 @@ Pigpen (Freemason-type) substitution: 13 shapes (box, four open boxes, four corn
 `reading.md` (Polish, certain / {probable} / [restored] / ‹unresolved›), `translation.md` (English), `decryption.txt` (unedited decoding). The reply of 10 April confirms articles 1, 4, 5 and 6. The sense: insist at the Senate against the old opinion; console Dzierżanowski and have him write to Pułaski and Walewski; gather well-meaning people at Preszów with the Ordynat and the voivode's wife of Bełz; keep out of projects and decoys.
 
 ## Remaining gaps
-- 68 probable words: dot counts need a blind human sign check.
-- "kończyńskiemi" (article 6): letters read, referent not identified.
-- The reply of 10 April and the French letter on scans 35-37 (also interlinear) are not read here.
-- Catalogue 4937-4939 and 4980 (Piasecki) are in the same file but are not pigpen: the syllables of a word are dispersed along the line (probable transposition); not treated.
+- 68 probable words (a lost or extra dot, or a mirrored C/D sign) - blocker: not-attempted; the scans are public on szukajwarchiwach.gov.pl, so a blind human check of the dot counts on the doubtful signs can be made from here.
+- 10 restored words (one illegible sign each) and 1 unresolved word ("kończyńskiemi", article 6) - blocker: not-attempted; look at the signs on the full-resolution scans; the referent of the unresolved word is not identified.
+- The reply of 10 April (right column, with its own clear text) and the French letter on scans 35-37 - blocker: not-attempted; same key, not read here.
+- Catalogue 4937-4939 and 4980 (Piasecki, same file) - blocker: not-attempted; not pigpen (syllables of a word dispersed along the line, probable transposition), another system with its own catalogue entries, outside this target.
+
+## Escalation
+- [x] siblings: the reply of 10 April on the same scans gave the key; the Piasecki letters of the file are another system.
+- [x] clear-pages: the reply's clear Polish is a different letter's text, not a decipherment of 24 March.
+- [n/a] known-keys: lasocki1771 (same archive series) uses numerical systems; no other pigpen key known.
+- [ ] print: Konopczyński and Pułaski (Teki Teodora Wessla) not consulted.
+- [ ] key-rebuild: dot-count check on the 68 probable words not made.
+- [ ] retry: after the sign check.
+
+## Transcription doubts
+- dot counts (0/1/2) on the signs of the 68 probable words (listed in reading.md, raw decoding -> expected) - read: as the
+  sense requires, counted as holes; checked: decode, transcription (two AI passes and a targeted third pass); not checked on
+  the image by a person.
+- 10 signs read "?" (illegible) in the consensus transcription - read: restored from the sense, counted as holes; checked:
+  decode, transcription; not checked on the image by a person.
+- three signs outside the frozen key (bare r = p, D** = f, U** = h) were valued after the first reading - read: p, f, h;
+  checked: decode (25+ occurrences of bare r), transcription.
 
 Key licence CC BY 4.0.

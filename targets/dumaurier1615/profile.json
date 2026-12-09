@@ -422,7 +422,7 @@
    "result": "partial"
   }
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-09", "verdict": "not applicable", "notes": "No reading is claimed (class not read, key partial). The statistical tests are the contributor's leave-one-letter-out cross-validation (0.845 pooled, witnesses 0.55-0.62; reproduced here) and the pre-registered test B (0.626, failed), both in verification/."}, 
   "class": "not read",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
@@ -441,7 +441,7 @@
   "verification": [
    "statistical test"
   ],
-  "provenance": "project",
+  "provenance": "contributed",
   "credits": [
    {
     "who": "dudout",
@@ -461,6 +461,13 @@
     "role": "transcription",
     "note": "blind choice of sign shapes on five sheets",
     "date": "2026-12-09"
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "key A partly rebuilt from the glosses of the time, cross-validation, pre-registered test B (failed), reserved portion kept unopened; with Claude Opus and Sonnet agents (Fable for gloss reading)",
+    "date": "2026-12-09",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1644"
    }
   ],
   "key_file": "key.tsv",

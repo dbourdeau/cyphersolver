@@ -24,7 +24,7 @@
    "length": {
     "tokens": 1379,
     "distinct": 31,
-    "unit": "signs",
+    "unit": "symbols",
     "measured": false,
     "file": "transcriptions/consensus_decrypt.txt"
    },
@@ -151,35 +151,37 @@
   "fraction_read_unit": "words",
   "fraction_read_source": "Strict count in reading.md: 173 certain of 252 words (probable, restored and unresolved words are holes); 95.6 % when probable words are counted.",
   "first_break": false,
-  "verification": [
-   "statistical test"
-  ],
+  "verification": [],
   "validation": {
    "date": "2026-12-09",
    "verdict": "not applicable",
    "notes": "No formal pre-registered measure was run (no Polish lexicon, no permuted-key controls); the key comes from the clear text beside the cipher and was not fitted on the 24 March column. See NOTES.md."
   },
-  "provenance": "project",
+  "provenance": "contributed",
   "credits": [
    {
     "who": "dudout",
-    "role": "transcription",
-    "note": "Series, rules and corrections by Brice Dudout; transcription, key, decoding and reading by Claude agents. Not checked by a person. Scans: Archiwum Państwowe w Łodzi, not reproduced.",
-    "date": "2026-12-09"
+    "role": "solution",
+    "note": "Key learned from the glossed reply of 10 April, three-pass transcription, decoding and reading of the 24 March letter, with Claude Opus 5.5 and Sonnet 5.5 agents; not checked by a person. Scans: Archiwum Państwowe w Łodzi, not reproduced.",
+    "date": "2026-12-09",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1643"
    }
   ],
   "gaps": [
    {
-    "item": "Under the 95 % bar: 68 probable words come from one lost or extra dot, or a mirrored C/D sign; dot counts need a blind human sign check",
-    "blocker": "not-attempted"
+    "item": "68 probable words (one lost or extra dot, or a mirrored C/D sign): under the 95 % bar",
+    "blocker": "not-attempted",
+    "detail": "the scans are public (szukajwarchiwach.gov.pl): a blind human check of the dot counts on the doubtful signs"
    },
    {
-    "item": "‹kończyńskiemi› (article 6): letters read, referent not identified",
-    "blocker": "no-key-material"
+    "item": "10 restored words (an illegible sign each) and 1 unresolved word (article 6)",
+    "blocker": "not-attempted",
+    "detail": "check the signs on the full-resolution scans; the referent of the unresolved word is not identified"
    },
    {
     "item": "The reply of 10 April (right column) and the French letter on scans 35-37 are not read here",
-    "blocker": "not-attempted"
+    "blocker": "not-attempted",
+    "detail": "same key; the reply carries its own clear text"
    }
   ],
   "texts": [

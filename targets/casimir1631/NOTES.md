@@ -89,21 +89,29 @@ Scripts keep the local paths of our working machine.
 
 ## Remaining gaps
 
-- the two-digit table, polyphonic or homophonic - blocker: not-attempted; align the glossed and bare copies of 5 March 1632
-  (frames 162-169) and test the table on them
+- the five catalogued dispatches: decoded with K4 (letter sets), not read; held-out test 0.738 against the 0.85 bar -
+  blocker: not-attempted; a key with French values, then a fresh held-out passage (these five are spent for K4)
+- values for the French letters (c, f, p, q, v, x hardly attested in the German construction letter) and numbers 13, 33,
+  34, 48, 56, 63, 94, 95 - blocker: not-attempted; look for a French glossed copy in R0002222, or check Kvant's 5 March
+  readings on the gloss
 - the nomenclator groups he lists as open (270, 293, 295, 393, 401, 428, 483, 581, 645, 681, 1021, 1211, 1299, 1326, 1327,
-  1339, 1605 ...) - blocker: not-attempted; the 5 March gloss may value some
+  1339, 1605 ...) - blocker: not-attempted; about 20 code groups were valued by the 5 March alignment (Dudout), not
+  checked one by one
 
 ## Escalation
 
-- [ ] siblings: the glossed 5 March 1632 copy (frames 162-169) not used as a test.
+- [x] siblings: the glossed Doublet of 5 March 1632 (frames 166-168) aligned with the bare original (163-164): polyphony
+  confirmed, key K4 (Dudout, 9 Dec 2026). Kvant tested his frozen v1 table on the same pair (PR #1636, filed separately).
+  The rest of R0002222 (more Casimir dispatches) not paged.
 - [n/a] clear-pages: the letters are clear apart from the runs.
 - [x] known-keys: the 1629 Casimir-Camerarius key does not fit (catalogue vetting).
-- [ ] print: not searched.
-- [ ] key-rebuild: open, see above.
-- [ ] retry: after the gloss test.
+- [ ] print: not searched (Rikskansleren Axel Oxenstiernas skrifter och brevväxling, Gustav II Adolf's received letters).
+- [ ] key-rebuild: K4 from one German letter; French values open.
+- [ ] retry: after a French key or new gloss.
 
 ## Transcription doubts
 
 - none checked here: the transcriptions are his (two AI readers) and were not compared with the images in round 29; his own
   notes flag 4/9 confusions and blotted digits on 94L L17, 100L, 151L L5, L8, L12, L13.
+- Dudout's blind transcriptions of the five dispatches (two per letter, four agents, 93% agreement) were arbitrated
+  mechanically (`transcriptions/heldout_arbitrated.txt`); the divergent groups were not checked on the images by a person.
