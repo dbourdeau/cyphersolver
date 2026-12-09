@@ -65,11 +65,11 @@ The keys: the Gimn (both lineations); Nadson "Друг мой, брат мой" 
 
 **4574 Elizarova (doc. 1319).**
 - Two-figure tokens are row digit + letter digit. A dot is written when a figure reaches 10 (3.10, 3.20, 10.4).
-- The editors read "Порт-Артур" from 11 24 34 ?.7 15 21 93 12 33 46. That is 10 tokens for портартуръ. Read as row+letter, it fixes these key letters:
+- The editors read "Порт-Артур" from 11 24 34 ?.7 15 21 93 12 33 46. The letter prints the word in the locative, "в Порт-Артуре", so the 10 tokens are most likely портартурѣ (ѣ or е, not ъ). Read as row+letter, it fixes these key letters:
   - row1 = п у ? ? а
   - row2 = р ? ? о
   - row3 = ? ? р р
-  - row4[6] = ъ
+  - row4[6] = ѣ (or е)
   - row9[3] = т
 - Read as letter+row instead:
   - row1 = п р
@@ -77,10 +77,12 @@ The keys: the Gimn (both lineations); Nadson "Друг мой, брат мой" 
   - row3[3] = р, row3[9] = т
   - row4 = ? о р
   - row5 = а
-  - row6[4] = ъ
+  - row6[4] = ѣ (or е)
 - The letter+row reading gives the more natural key-text start ("Пр…").
 - Neither the Tomsk key (Lenin, *Razvitie kapitalizma*, 1899, p. 274), nor "Брожу ли я" (the Ulyanov family key), nor any poem above fits more than 3 of the 9 constraints.
 - Plekhanov's *Obosnovanie narodnichestva…* (1896), pp. 150 and 200, the keys of the Samara Iskra bureau, could not be checked here.
+
+Also tested without result (9 Dec 2026): the 214 fables of Krylov on Wikisource (including Vecheslov's "Пловец и море"), Lermontov "Три пальмы", "Пророк", "К гению", Pushkin "Граф Нулин", Nekrasov "Внимая ужасам войны", "Маша", "Похороны", "Саша", each line taken as a starting row; and, for 4573, Bogdanov's own poem "Мысль человечества" (his 1904 key, text in Sinelnikov). The "Tanya" of 1902 in 4573 is probably Lidiia Kantsel (Martov's sister), not the Tver "Tanya" of 1903.
 
 ## Prior art
 
