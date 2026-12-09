@@ -6497,6 +6497,14 @@
    "by": "Viktor Kvant, with AI agents",
    "year": 1768,
    "note": "Rebuilt from the contemporary interlinear gloss on Riksarkivet K 370, image 00040; replayed by the project on every group (every difference marked); statistical test underdetermined (162 tokens)."
+  },
+  {
+   "id": "k-gameiro1824",
+   "label": "Brazilian legation in London homophonic letter cipher, 1824-1827: numbers, letter pairs and drawn signs for Portuguese letters (key_v1.tsv, 70 signs)",
+   "kind": "rebuilt here",
+   "by": "Andrew Beling, with AI agents",
+   "year": 1824,
+   "note": "Rebuilt from the pencil decipherment written letter by letter over the cipher of dispatch no. 8 (2 Nov 1824; hand and date unknown), frozen and tested (pencil of p. 4 predicted 0.983 on 68 groups), then completed from 4316 and 4296; it reads 4297 (30 Oct 1827), for which no earlier reading is known."
   }
  ],
  "links": [
@@ -10657,6 +10665,12 @@
    "target": "manderstrom1768",
    "how": "rebuilt from",
    "note": "rebuilt from the gloss written under every cipher line; two writer's slips and one group not in the table (827)"
+  },
+  {
+   "key": "k-gameiro1824",
+   "target": "gameiro1824",
+   "how": "rebuilt from",
+   "note": "rebuilt from the pencil decipherment over 4298 and completed from 4316 and 4296 (both in print, 1922-25); 4297 read with it"
   }
  ],
  "sources": [
@@ -12472,6 +12486,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-manderstrom1768"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-gameiro1824"
   }
  ],
  "unlinked": {
