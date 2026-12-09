@@ -271,7 +271,8 @@ def one_page(w, c, ent, ctx, shell):
                   and x.get('role') in ('solution', 'new cipher with solution')]
         return not any(str(o.get('date') or '9') < str(m.get('date') or '0') for o in others for m in mine)
     sol_targets = [f for f in ent['targets'] if lead or authored(f)]
-    if lead: sol_targets = [f for f in sol_targets if ((profiles.get(f) or {}).get('outcome') or {}).get('method') in M.KEY_RECOVERED | {M.EXT_KEY, M.KNOWN}]
+    # the lead's badges count the project's own results only (provenance "project"), not outside solutions it checked or filed
+    if lead: sol_targets = [f for f in sol_targets if CR.provenance_of(profiles.get(f)) == 'project' and ((profiles.get(f) or {}).get('outcome') or {}).get('method') in M.KEY_RECOVERED | {M.EXT_KEY, M.KNOWN}]
     ct = [f for f in sol_targets if (pages_by_folder.get(f, {}).get('method') or ((profiles.get(f) or {}).get('outcome') or {}).get('method')) == M.CT]
     if ct: bs.append(('&#9670;', 'Ciphertext-only breaks', f'&times;{len(ct)}', 'keys recovered from the cipher alone', 'green'))
     # Oldest solved: dated pages only. An "undated" label carries a placeholder sort year (0, 1450, 1600 ...), never a date to show.
