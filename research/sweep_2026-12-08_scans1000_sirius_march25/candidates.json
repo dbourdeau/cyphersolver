@@ -1,0 +1,70 @@
+[
+ {
+  "year": 1921,
+  "date": "25 March 1921",
+  "title": "Chicherin no. 643 to Stockholm, SIRIUS cipher, 25 March 1921",
+  "correspondents": "Georgy Chicherin to the Soviet representation in Stockholm",
+  "place": "Stockholm route, copied by Polish military radio intelligence",
+  "language": "Russian expected",
+  "region": "Central Europe",
+  "period": "1901-1950",
+  "shelfmark": "Central Military Archive (CAW), Division II NDWP, I.301.8.655/4, PDF pp. 79–81, Stockholm relay no. 35, sender no. 643",
+  "source": "Polish Military Historical Bureau, Central Military Archive",
+  "folio_note": "Polish intercept sheets in part 4, PDF pp. 79–81. P. 80 opens the Stockholm relay and carries the main numeral block. P. 81 has the close and the date, sender number and signature.",
+  "cls": "C",
+  "importance": 3,
+  "solvability": 3,
+  "difficulty": 4,
+  "status": "Open as far as checked. The Polish intercept preserves the headed numeric ciphertext and signature.",
+  "why": "Stockholm relay no. 35 opens SIRIUS 01500 26302 55707 01220 60012 02506. The final line ends 10806 89140 30105 15142 80031 32870, then 25 March 1921, no. 643, signed Chicherin. The close records 189 groups.",
+  "verify": "Compare the opening and closing runs with the Soviet originals or contemporary decrypts.",
+  "links": [
+   {
+    "label": "Polish intercept scan, main cipher body",
+    "href": "https://web.archive.org/web/20200703143502id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_655_4.pdf#page=80"
+   },
+   {
+    "label": "Polish intercept scan, signature and date",
+    "href": "https://web.archive.org/web/20200703143502id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_655_4.pdf#page=81"
+   },
+   {
+    "label": "Different March 21 intercept in the U.S. National Archives",
+    "href": "https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-041/M316-041-0543.jpg"
+   },
+   {
+    "label": "Soviet Foreign Policy Documents, volume IV",
+    "href": "https://djvu.online/file/m80sjB5WPlmgo"
+   }
+  ],
+  "score_note": "The headed numeric body and signed, dated close give precise anchors for comparison.",
+  "vetting": {
+   "date": "2026-12-08",
+   "by": "dbourdeau with Codex",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200703143502id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_655_4.pdf#page=80",
+    "extent": "Polish intercept sheets in part 4, PDF pp. 79–81. P. 80 opens the Stockholm relay and carries the main numeral block. P. 81 has the close and the date, sender number and signature.",
+    "cipher": "Stockholm relay no. 35 opens SIRIUS 01500 26302 55707 01220 60012 02506. The final line ends 10806 89140 30105 15142 80031 32870, then 25 March 1921, no. 643, signed Chicherin. The close records 189 groups."
+   },
+   "prior_art": {
+    "edition": "Checked the March 1921 section of Soviet Foreign Policy Documents IV and Russian documentary indexes by date, sender and destination. No matching plaintext found.",
+    "literature": "Checked the project companion article on Kopp and Chicherin and the linked late-March NARA intercept frames. No reading found.",
+    "decode": "Targeted indexed DECODE search found no matching reading.",
+    "tomokiyo": "Targeted indexed Cryptiana search found no matching reading.",
+    "lasry": "Targeted indexed Lasry and HistoCrypt search found no matching reading."
+   },
+   "key_check": "The visible body has no running decipherment. The annotations on adjacent Zvezda traffic apply to another telegram. No exact SIRIUS key found in the sources checked.",
+   "duplicates": "Compared NARA M316-040 frames 0888–0893 and M316-041 frames 0541–0563. The latter includes the chronological late-March intercept enclosure. Its Stockholm SIRIUS on 21 March (frame 0543) starts 30215 82750 15123. No match in those frames or in the catalogue by exact groups or identifiers. Later files and undigitized War Department copies were not checked.",
+   "searches": [
+    {
+     "query": "Chicherin no. 643 / Stockholm / SIRIUS / 25 March 1921 / 01500 26302 55707",
+     "result": "No exact edition, catalogue row or parallel in checked late-March NARA frames."
+    }
+   ]
+  },
+  "access": "image",
+  "seen": "scan",
+  "needs_archive_scan": "no"
+ }
+]

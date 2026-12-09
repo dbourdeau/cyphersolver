@@ -1,0 +1,255 @@
+{
+ "schema_version": 1,
+ "target": "borch1777",
+ "title": "Jan Jędrzej Józef Borch to his son Michał Jan Borch, Warsaw, 8 June 1777: five-line numeric cipher passage in a Polish letter (catalogue 4567)",
+ "documents": [
+  {
+   "id": "borch-1777-06-08",
+   "read": "read in part",
+   "shelfmark": "Lviv, Vasyl Stefanyk National Scientific Library of Ukraine, fond 13 (Archiwum Borchów z Warklan), rkps 96, fols. 93r-94v, cipher on fol. 93v (Ossolineum facsimile pp. 160-163, cipher on p. 161)",
+   "date": "8 June 1777",
+   "year": 1777,
+   "country": "Poland-Lithuania",
+   "route": "Warsaw -> Naples (Jan Jędrzej Józef Borch to Michał Jan Borch)",
+   "places": {"from": "Warsaw", "to": "Naples"},
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 56,
+    "distinct": 43,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Ossolineum digital facsimile rl_f13_rkps_96.pdf, p. 161 (300 dpi); contributor's transcription (OpenAI Codex), checked against an independent blind transcription (Google Gemini, 54 of 56 groups agree, both differences on blotted groups); checked group by group on the facsimile by the maintainer on 9 Dec 2026",
+    "corrections": 0,
+    "image_quality": "good",
+    "notes": "Five lines of comma-separated groups with three clear French bridges (nous ne vous; vous fera; ou on vous enverra au); the rest of the letter is in Polish. Two blotted groups: p161.01 no. 9 (read ?336, a final 6 visible) and p161.05 no. 2 (518, blot over the 5)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "The Borch family numeric nomenclator (one- to three-digit groups for letters, syllables and a few words), the key rebuilt on the son's letters of 1778 (borch1778, borch1778b) and glossed on his letter of 22 July 1777 (rkps 90 pp. 518-519). Here used by the father. 7 is a null, as in borch1778b.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "commas"
+  },
+  "distinct_symbols": 43,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names"
+   ],
+   "unread_groups": 6
+  },
+  "nulls": {
+   "present": true,
+   "count": 1
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "sibling_key": "targets/borch1778 key.tsv (shared with borch1778b), plus 360 = Espagne and the second value 531 = ho from the glosses on rkps 90 p. 519.",
+  "notes": "Three values in this letter differ from or go beyond the son's key: 688 stands twice where 'la' fits (the son's letters give 688 = be three times), the single group 8 where 'Reine' fits (as in borch1778), and 531 = ho, which the glosser of the 1777 letter wrote over 531. Whether the father's copy of the table differed in a few cells is open."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "sibling key",
+   "crib"
+  ],
+  "attack": "sibling key",
+  "human_role": "Craig Vander Galien directed AI sessions (OpenAI Codex for gloss alignment, transcription, reading and replay; Google Gemini for an independent transcription and evidence review; Anthropic Claude for coordination) and sent the result as issue #1549. The maintainer checked the transcription on the facsimile, re-ran the key, recounted by words and filed the target.",
+  "tools": [
+   "contributor's code/replay.py (CraigVG/borch-1777-4567-cipher, commit d4c1af8)",
+   "docs/_replay.py",
+   "research/reading_audit/v10_relabel.measure_detail"
+  ],
+  "models": [
+   "OpenAI Codex",
+   "Google Gemini",
+   "Anthropic Claude"
+  ],
+  "sessions": 2,
+  "first_date": "2026-12-07",
+  "last_date": "2026-12-09"
+ },
+ "solution": [
+  {
+   "date": "2026-12-07",
+   "kind": "literature search",
+   "what": "Catalogue entry 4567 vetted (dbourdeau with Codex): Kurkowski, Analecta XXX/2 (2021) p. 257 n. 155 prints the Polish introduction and says the cipher that follows is unread; DECODE, Cryptiana and Lasry searches found no reading; 17 of about 56 groups matched provisional values from the 1777 interlinear crib, with no continuous reading.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "transcription",
+   "what": "Contributor (issue #1549): blind transcription of the five lines of rkps 96 p. 161 (56 groups and three clear French bridges), checked against an independent transcription (54 of 56 groups agree; the two differences are the blotted groups p161.01 no. 9 and p161.05 no. 2).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "crib testing",
+    "contextual inference"
+   ],
+   "what": "Contributor: the family key values of borch1778/borch1778b (PRs #1496, #1500) and the period glosses on rkps 90 pp. 518-519 applied to the groups; 360 = Espagne and 531 = ho taken from the glosses; reading 'Si le roi d'Espagne ou [la] reine [de] Hongrie [prend] [cette] intrigue, nous ne vous [reverrons] plus, on vous fera encofrer [dans] une [prison] secrète, ou on vous enverra au [fond] de [la] mer'; 15 of 24 cipher words counted sure (62.5%).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Maintainer review: rkps 96 fetched from dbs.ossolineum.pl; the five lines compared group by group with the transcription on p. 161 at full resolution: no digit differs; the two blotted groups seen (?336: a final 6 visible under the blot, 536 not excluded; 518: blot over the 5, 18 clear). The glosses 'd Espagne' over 184.360 and 'ho' over 531 in 'honorable' checked on rkps 90 p. 519 (crop of the earlier round). key.tsv = the shared borch1778 key plus 360 = espagne, with 531 = ho declared as a second value. Replay: reproduces, every difference marked.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "Maintainer recount by words (v10_relabel.measure_detail): 25 cipher words, 15 read, 10 holes (0.600); the measure counts d'Espagne as two words, the contributor as one (15 of 24 with Reine read). One hole more than the contributor's nine: the single group 8 is counted a hole for Reine, as the same group is in the Naples letter (borch1778), where it is kept marked although the wrapper decipherment has Reine. 688 = la (twice here, against be three times in the son's letters) and 946 = prison (fits here and in borch1778b) are not adopted. Read in part; the short-text floor (2 holes) does not hold.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "access",
+   "what": "Siblings: the father's letters of 1776-1780 in rkps 96 (pp. 149-232) looked over at thumbnail size and pp. 160-163 at reading size; no other numeric cipher block was evident at that size. The son's letters with this key in rkps 90 (pp. 518-519, 585-590, 633-634) are already worked in borch1778 and borch1778b.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The key was rebuilt on the son's letters of 1778 (borch1778, from the wrapper decipherment and the 1777 glosses; extended on borch1778b) and is applied here unchanged except for two values read off the period glosses on rkps 90 p. 519 (360 = Espagne, 531 = ho); no value was fitted on this letter.",
+  "contribution": [
+   "transcription",
+   "catalogue correction"
+  ],
+  "fraction_read_method": "measured",
+  "fraction_read_source": "research/reading_audit/v10_relabel.measure_detail on reading.md (cipher words inside the white square brackets): 25 cipher words (d'Espagne counted as two), 15 read, 10 holes, maintainer recount of 9 Dec 2026",
+  "fraction_read_unit": "words",
+  "fraction_read": 0.6,
+  "codes_open": {
+   "open": 6,
+   "total": 56,
+   "tokens_open": 6
+  },
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "vandergalien",
+    "role": "solution",
+    "date": "2026-12-09",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1549",
+    "note": "Transcription, key application with the 1777 glosses, reading and translation of catalogue 4567 (issue #1549; repository CraigVG/borch-1777-4567-cipher)."
+   },
+   {
+    "who": "vandergalien",
+    "role": "transcription",
+    "date": "2026-12-09",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1549",
+    "note": "Transcription of rkps 96 p. 161 with an independent second transcription."
+   },
+   {
+    "who": "impossiblebearclaw",
+    "role": "key or decipherment used",
+    "date": "2026-12-08",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1496",
+    "note": "The family key rebuilt on borch1778 and borch1778b (PRs #1496, #1500, #1511), with the project's review corrections."
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1777",
+    "note": "Interlinear glosses on Michał Jan Borch's letter of 22 July 1777 (rkps 90 p. 519): 360 = Espagne, 531 = ho."
+   }
+  ],
+  "key_file": [
+   "key.tsv"
+  ],
+  "gaps": [
+   {
+    "item": "5 unvalued codes, one word each (563 in [?563]rend, 49, 118 in da[?118]s, 946, 669 in [?669]nd)",
+    "blocker": "no-key-material",
+    "detail": "No key sheet survives; the 1777 glosses (rkps 90 pp. 518-519) carry none of them; all lie outside the alphabetical run 680-910. 946 fits prison here and in borch1778b (nous risquons la [?946]), but two contexts with no gloss are not counted, as in borch1778b."
+   },
+   {
+    "item": "the blotted group p161.01 no. 9 ([?336], 'de' expected)",
+    "blocker": "illegible",
+    "detail": "A heavy ink blot over the first digits; only a final 6 shows on the 300-dpi facsimile. 336 is general in the key, 536 is de; the image does not decide."
+   },
+   {
+    "item": "688 twice ([la] in 'ou la Reine' and 'de la mer') and the single group 8 ([Reine])",
+    "blocker": "no-key-material",
+    "detail": "688 is be three times in the son's letters (chambellan, beaucoup, besoin); la fits both places here but rests on this letter alone. 8 is re in the key; the wrapper of the Naples letter has Reine for the same single group (borch1778, kept marked there). A key sheet or a gloss would settle whether the father's table differed or these are single code values."
+   },
+   {
+    "item": "[?reverrons]: the six groups 828.890.8.838.242.83 give re ve re ro on s",
+    "blocker": "no-key-material",
+    "detail": "The sense wants reverrons; the groups do not spell it as written (seen on the facsimile). No clear copy of the passage is known."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "borch-1777-06-08",
+    "transcription": "transcription.txt",
+    "decryption": "decode.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "fr",
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 25,
+    "holes": 10,
+    "read_share": 0.6,
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude (maintainer review)",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-09",
+     "note": "Read against decode.txt: one coherent French sentence with ten holes; the contributor's reading followed, with the single group 8 marked as in borch1778."
+    },
+    "summary": "Jan Jędrzej Józef Borch, writing from Warsaw, puts into cipher what the King told him: if the King of Spain or the Queen of Hungary [gets wind of] the intrigue (the verb is proposed), his son may be shut up in a secret prison or thrown into the sea. The Polish letter around it urges him to leave Naples for Rome. 15 of 25 cipher words read (0.600)."
+   }
+  ],
+  "notes": "Prior art: Jarosław Kurkowski, Analecta XXX/2 (2021), p. 257 n. 155, prints the Polish introduction and calls the cipher unread. Filed from issue #1549 (Craig Vander Galien). Same family key as borch1778 and borch1778b (key node k-borch1777); kept as its own folder because it is the father's letter, in another volume, and three values (688, 8, 531) suggest the father's copy of the table may have differed in a few cells."
+ }
+}

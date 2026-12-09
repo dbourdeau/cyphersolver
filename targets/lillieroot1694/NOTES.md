@@ -63,20 +63,43 @@ probable where the table had not seen a syllable) and of the Swedish dispatch 00
 - Still missing for a reading: items 1-16 (00322L-00323L) as words with a translation, and the 19 Nov count of 00323R in a
   reading file.
 
+## Round 28 (9 Dec 2026): his comment of 9 Dec on issue #1376 and Zenodo v2
+
+Zenodo **v2, 10.5281/zenodo.25002914** (9 Dec 2026, concept record 24899812) adds a word-by-word reading of 00323R and a README
+with the Dutch items 1-16 and an archival index of K 99. The new files, checked against the deposit's SHA-256 list, are in
+`contributor_kvant/v2_2026-12-09/`; the five transcription files, key, plan, result and decode of v2 are byte for byte those of
+v1 already filed (PDF and solver not kept).
+
+- **00323R counted** (own code, `replay/count_323R.py`, output `.out`): the reading's groups are exactly the 241 groups of his
+  transcription in order. 106 words: 101 sure, 3 probable (1151 "han", 1152/493 "händelse", 1286 "kunde": the gloss faded, the
+  values from the code's alphabetical slot), 2 holes (1203, 1903). Sources: 63 table and gloss agree, 40 gloss only
+  (nomenclator), 2 table only (89 "ey" under faded gloss, 1203). Probables count as holes: **101 of 106 = 95.3%**, just over the
+  read bar. Not checked against the image here beyond the five faded words looked at in round 26.
+- **Dutch items 1-16** (00322L-00323L): a running Dutch text and translation item by item in the README (for example item 1,
+  "Eerstelick een Robijn Balais nae de forme van een tros druyven, dewelke met gout wegt twee oncen schaers"). Every group
+  carries the writer's own syllable, so these words are read from the plain text on the page (as 00324 in round 26). Not yet
+  compared item by item with the clear lists he indexes (`00315R-00316L` Dutch 1-40, `00320R-00321` German 1-40,
+  `00325-00327L` Swedish Pro Memoria 1-40, `00327R-00329` signed Swedish fair copy), none opened here.
+- **The opening of 00323R:** he looked through images 00305-00340 and did not find it; he thinks it is in Lillieroot's
+  despatches of May/June 1695 (Diplomatica Hollandica), not searched by him or here.
+- **Date and "Capitain Nummers":** image 00335R, by his reading, is a receipt signed at The Hague on 22 June 1695 by Gideon von
+  Nummers citing the King's order of 8 May 1695 to receive the jewels sealed by Lillieroot, the appraiser Antoni Grill and the
+  inspector Israel Carelsteen; so the dispatch on 00323R would date from May-June 1695, not December 1694. Not checked here
+  (00335 not opened); the profile keeps December 1694 for the inventory and records the later date as his.
+
 ## What stays open
 
 See Remaining gaps. A first reading of 323R as Swedish by the repository's count needs a word division of the combined decode.
 
 ## Remaining gaps
 
-- The Swedish dispatch 00323R: the contemporary gloss carries about 95% of its words; a reading file with the 19 Nov count is still to be made - blocker: not-attempted
-- Five faded gloss words on 00323R (over 1151, 1203, 1903, 1152/493, 1286) - blocker: illegible
-- The beginning of the dispatch (00323R opens mid-sentence) - blocker: not-attempted
-- Dutch items 1-16 as words with a translation, checked against the clear German list at 00321 (items 20-40) and the Swedish Pro Memoria at 00325 - blocker: not-attempted
+- The opening leaf of the dispatch whose cipher part is 00323R: not in K 99 images 00305-00340 (his search); Lillieroot's despatches of May-June 1695 not searched - blocker: not-attempted
+- Two unread words on 00323R (1203 under an illegible gloss, 1903) and three read from alphabetical slots under faded gloss (1151, 1152/493, 1286) - blocker: illegible
+- Dutch items 1-21 compared with the clear inventories in the volume (00315R-00316L, 00320R-00321, 00325-00329) - blocker: not-attempted
+- The date of 00323R (May-June 1695 by his reading of the receipt at 00335R) - blocker: not-attempted
 - The other pages of K 99 and of the collection that may use the same table - blocker: not-attempted
 - Transcription compared with the image on one line only - blocker: needs-physical-access
 - Prior art (DECODE, Tomokiyo, Lasry, printed inventories of the jewel redemption) - blocker: not-attempted
-- Catalogue or lead entry for the shelfmark (vetting route only, never by hand in `catalogue.json`) - blocker: not-attempted
 
 ## Escalation
 
@@ -84,7 +107,7 @@ See Remaining gaps. A first reading of 323R as Swedish by the repository's count
 - [x] clear pages: the writer's syllable-by-syllable reading of the Dutch items is the plaintext used; the receipt at 00347 is clear text, not read for the key.
 - [ ] known keys: none found in the repository.
 - [ ] print: not searched. Clear lists in the volume: 00321 (German, items 20-40), 00325 (Swedish, items 1-10), not yet compared item by item.
-- [ ] retry: word division of 323R and a held-out test on a later K 99 leaf.
+- [x] retry: word division of 323R by the contributor, counted here (101 of 106, round 28); a held-out test on a later K 99 leaf not made.
 
 ## Credits
 

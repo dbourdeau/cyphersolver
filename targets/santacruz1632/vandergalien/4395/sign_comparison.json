@@ -1,0 +1,270 @@
+{
+  "inputs": {
+    "transcription_4395_sha256": "0e52c322a28954ae262736bbafc266a7d4f3c5dfb2717b842850a97fd9fadb79",
+    "codex_transcription_all_sha256": "11dee41c614c62e323c27ea1ce8aca051ac73f3604d1f4049512fde809d2e9e9",
+    "key_v2_sha256": "2d6ef3f5f2b5733358881ac8332de576a57166cb39b067af18c810fc605e0613",
+    "parallel_values_tsv_sha256": "91f4569ec679df051b82f726d8bb61e9dc11afe825d24d66788341283a659639"
+  },
+  "sign_comparison": {
+    "lines": 89,
+    "carbon_tokens": 1759,
+    "codex_tokens": 1759,
+    "exact_raw_matches": 1749,
+    "exact_stripped_matches": 1749,
+    "agreement_percent": 99.43,
+    "disagreement_count": 10,
+    "by_page": {
+      "p1": {
+        "exact": 323,
+        "total": 323,
+        "percent": 100.0
+      },
+      "p2": {
+        "exact": 428,
+        "total": 433,
+        "percent": 98.85
+      },
+      "p3": {
+        "exact": 454,
+        "total": 455,
+        "percent": 99.78
+      },
+      "p4": {
+        "exact": 448,
+        "total": 451,
+        "percent": 99.33
+      },
+      "p5": {
+        "exact": 96,
+        "total": 97,
+        "percent": 98.97
+      }
+    },
+    "disagreements": [
+      {
+        "index": 1,
+        "line": "p2.09",
+        "token_pos_carbon": 5,
+        "token_pos_codex": 5,
+        "carbon": [
+          "duL"
+        ],
+        "codex": [
+          "dul"
+        ],
+        "carbon_context": "xel Al_ duL xel ob",
+        "codex_context": "xel Al_ dul xel ob"
+      },
+      {
+        "index": 2,
+        "line": "p2.11",
+        "token_pos_carbon": 18,
+        "token_pos_codex": 18,
+        "carbon": [
+          "y"
+        ],
+        "codex": [
+          "y_"
+        ],
+        "carbon_context": "43 41 y 16 xel",
+        "codex_context": "43 41 y_ 16 xel"
+      },
+      {
+        "index": 3,
+        "line": "p2.12",
+        "token_pos_carbon": 19,
+        "token_pos_codex": 19,
+        "carbon": [
+          "a4"
+        ],
+        "codex": [
+          "4"
+        ],
+        "carbon_context": "xaf ip a4 g 42",
+        "codex_context": "xaf ip 4 g 42"
+      },
+      {
+        "index": 4,
+        "line": "p2.13",
+        "token_pos_carbon": 8,
+        "token_pos_codex": 8,
+        "carbon": [
+          "DEL^PIbar"
+        ],
+        "codex": [
+          "DEL^h4"
+        ],
+        "carbon_context": "ep 12 DEL^PIbar e xel",
+        "codex_context": "ep 12 DEL^h4 e xel"
+      },
+      {
+        "index": 5,
+        "line": "p2.13",
+        "token_pos_carbon": 12,
+        "token_pos_codex": 12,
+        "carbon": [
+          "y"
+        ],
+        "codex": [
+          "y_"
+        ],
+        "carbon_context": "xel fer y ye TH",
+        "codex_context": "xel fer y_ ye TH"
+      },
+      {
+        "index": 6,
+        "line": "p3.17",
+        "token_pos_carbon": 15,
+        "token_pos_codex": 15,
+        "carbon": [
+          "y"
+        ],
+        "codex": [
+          "g"
+        ],
+        "carbon_context": "ls 49 y fer bel",
+        "codex_context": "ls 49 g fer bel"
+      },
+      {
+        "index": 7,
+        "line": "p4.07",
+        "token_pos_carbon": 19,
+        "token_pos_codex": 19,
+        "carbon": [
+          "END"
+        ],
+        "codex": [
+          "q"
+        ],
+        "carbon_context": "d e END ub op",
+        "codex_context": "d e q ub op"
+      },
+      {
+        "index": 8,
+        "line": "p4.13",
+        "token_pos_carbon": 2,
+        "token_pos_codex": 2,
+        "carbon": [
+          "19"
+        ],
+        "codex": [
+          "15"
+        ],
+        "carbon_context": "ls 19 7 46",
+        "codex_context": "ls 15 7 46"
+      },
+      {
+        "index": 9,
+        "line": "p4.19",
+        "token_pos_carbon": 5,
+        "token_pos_codex": 5,
+        "carbon": [
+          "g"
+        ],
+        "codex": [
+          "y"
+        ],
+        "carbon_context": "AE moL' g ye fer",
+        "codex_context": "AE moL' y ye fer"
+      },
+      {
+        "index": 10,
+        "line": "p5.04",
+        "token_pos_carbon": 7,
+        "token_pos_codex": 7,
+        "carbon": [
+          "yas"
+        ],
+        "codex": [
+          "ya"
+        ],
+        "carbon_context": "he 18 yas xaf 46",
+        "codex_context": "he 18 ya xaf 46"
+      }
+    ]
+  },
+  "word_counts": {
+    "carbon": {
+      "cipher_words": 788,
+      "sure": 648,
+      "percent": 82.23,
+      "keyB_only_sure": 606,
+      "keyB_only_percent": 76.9,
+      "parallel_dependent_sure": 42,
+      "holes": 140,
+      "status_breakdown": {
+        "sure": 648,
+        "unknown": 126,
+        "emended": 14
+      }
+    },
+    "codex": {
+      "cipher_words": 788,
+      "sure": 651,
+      "percent": 82.61,
+      "keyB_only_sure": 609,
+      "keyB_only_percent": 77.28,
+      "parallel_dependent_sure": 42,
+      "holes": 137,
+      "status_breakdown": {
+        "sure": 651,
+        "inferred": 98,
+        "unknown": 24,
+        "emended": 15
+      }
+    },
+    "net_sure_difference": -3,
+    "sure_status_differences": [
+      {
+        "word_n": 248,
+        "line": "p2.11",
+        "carbon_word": "descomodidad",
+        "carbon_signs": "n4 ye 30 sot 43 41 y",
+        "carbon_status": "emended",
+        "codex_word": "descomodidad",
+        "codex_signs": "n4 ye 30 sot 43 41 y_",
+        "codex_status": "sure"
+      },
+      {
+        "word_n": 256,
+        "line": "p2.12",
+        "carbon_word": "compasion",
+        "carbon_signs": "30 o xaf ip a4 g",
+        "carbon_status": "sure",
+        "codex_word": "compasion",
+        "codex_signs": "30 o xaf ip 4 g",
+        "codex_status": "emended"
+      },
+      {
+        "word_n": 263,
+        "line": "p2.13",
+        "carbon_word": "desamparo",
+        "carbon_signs": "y ye TH o xaf 49",
+        "carbon_status": "emended",
+        "codex_word": "desamparo",
+        "codex_signs": "y_ ye TH o xaf 49",
+        "codex_status": "sure"
+      },
+      {
+        "word_n": 490,
+        "line": "p3.17",
+        "carbon_word": "remitieron",
+        "carbon_signs": "47 sit ix ls 49 y",
+        "carbon_status": "emended",
+        "codex_word": "remitieron",
+        "codex_signs": "47 sit ix ls 49 g",
+        "codex_status": "sure"
+      },
+      {
+        "word_n": 776,
+        "line": "p5.04",
+        "carbon_word": "caueç[yas]",
+        "carbon_signs": "27 he 18 yas",
+        "carbon_status": "unknown",
+        "codex_word": "caveças",
+        "codex_signs": "27 he 18 ya",
+        "codex_status": "sure"
+      }
+    ]
+  }
+}

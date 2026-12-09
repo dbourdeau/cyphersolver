@@ -2,7 +2,7 @@
 
 Status: in progress (key partial: 467 sure values of about 5 000 possible cells; the table passed one pre-registered test on a held-out dispatch, after three tests that did not; eleven pages with no clear copy are **decoded in part**, none of them read by the 95 % rule). Next step: a person checking the transcriptions against the images, the search for the chancery clear copies of the eleven pages elsewhere in the volume (v0498 faces v0497), and a look at Van der Meer's study of Van Haeften's code of 1775-76.
 
-**No claim of priority is made, and nothing is read.** The dispatches N° 23, 26 and 29 to 34 have their chancery clear copy in the same volume: that is where the table comes from. What this folder adds is a partial table rebuilt by alignment, its record of four pre-registered tests (one passed), and the partial decoding of eleven further pages. Everything here was made by AI agents on 8 December 2026 (Claude Fable 5.2 and sub-agents, then Claude Sonnet 5.5) and **nothing was checked by a person**.
+**No claim of priority is made, and nothing is read.** The dispatches N° 23, 26 and 29 to 34 have their chancery clear copy in the same volume: that is where the table comes from. What this folder adds is a partial table rebuilt by alignment, its record of four pre-registered tests (one passed), and the partial decoding of eleven further pages. Everything here was made by AI agents on 8 December 2026 (Claude Fable 5.2 and sub-agents, then Claude Sonnet 5.5) and **nothing was checked by a person**, except 15 contested signs of the eleven pages, answered blind by one person on plate 0812 (see « Blind review plate 0812 »).
 
 ## Maintainer review (8 Dec 2026, round 24)
 
@@ -10,6 +10,14 @@ Status: in progress (key partial: 467 sure values of about 5 000 possible cells;
 - Accepted as filed: `outcome.class` « not read », method « key recovered based on adjacent plaintext » (as for `bourdeaux1799` and `bourdeaux1808`), `first_break` false, credit `new cipher` (no solution claimed), no `outcome.validation` (own kit, fourth test, bars changed in between).
 - Changed: `fraction_read` re-based on the eleven pages without a clear copy (0.516, groups with a sure value), as in the review of `bonnac1753`; the contributor's 0.617 counted the dispatches the table was fitted on.
 - Status stays « in progress »: Van der Meer, De Leeuw 2000, DECODE R2132-R2134, the rest of inv. 241 and the clear copy on v0498 are untried, not blocked from outside.
+
+## Maintainer review (9 Dec 2026, round 27: PR #1541, plate 0812)
+
+- Re-checked in this folder: the two RFC 3161 tokens of the plate (`openssl ts -reply`: status granted, 8 Dec 2026 14:59:35 and 15:00:17 GMT; the hashes they carry are those of `REGLE-SELECTION.sha256` and `ENGAGEMENT-CLE.sha256`; chain not verified); `REGLE-SELECTION.md` matches its stamped hash; `DEPOUILLEMENT-0812.sha256` verifies; `REPONSES-BRICE-0812.txt` has the stated sha256; `CLE-PRIVEE.json` has the stated edited hash d6d0ead3… (not the stamped b48f93dc…, as declared).
+- The 18 answers were scored again against `CLE-PRIVEE.json`: controls K1-K3 correct; M7, M8, D4 confirm the frozen transcription; the other 12 targets give the shapes listed in the table above. The seven corrected transcription files differ from the frozen `validation/src/chiffre-sans-clair/` files in exactly those 13 places (12 signs and the `?` of v0093 L01 g11) and nowhere else.
+- `decode_key.py` re-run on all twenty transcriptions: the seven decryptions touched reproduce byte for byte below their headers; the eleven pages give 630 of 1 213 groups with a sure value (0.519), the twenty files 2 027 of 3 277 (`tokens_open` 1 250), as stated.
+- **Not checked here: the signs themselves.** The Nationaal Archief image service is not reachable from this session, and the plate page, its crop specification and the Fable 5.2 re-transcription that proposed the 12 corrections are withheld. The corrections rest on one blind answer by the contributor, which passed its three controls.
+- Accepted: the corrections, the recount (0.516 → 0.519, share of groups with a sure value, not of text read), class « not read », status « in progress ». No `sign_check` record: the plate checks a transcription, not a reading, and the checker is the contributor. Asked of the contributor: the Fable 5.2 re-transcription of the eleven pages (all 23 disagreements, not only the 15 put on the plate), since it is the second transcription the plate arbitrated.
 
 ## Documents
 
@@ -35,17 +43,17 @@ Eleven pages for which no clear copy was opened (`transcription_v....txt`, `decr
 |---|---|---|---|---|
 | v0021 | 83 | 45 | 0.542 | 30 / 10 / 60 |
 | v0039 | 75 | 38 | 0.507 | 20 / 15 / 65 |
-| v0041 | 117 | 55 | 0.470 | 25 / 10 / 65 |
+| v0041 | 117 | 56 | 0.479 | 25 / 10 / 65 |
 | v0042 | 117 | 56 | 0.479 | 25 / 10 / 65 |
-| v0093 | 91 | 51 | 0.560 | 40 / 10 / 50 |
+| v0093 | 91 | 52 | 0.571 | 40 / 10 / 50 |
 | v0277 | 167 | 99 | 0.593 | 45 / 15 / 40 |
 | v0278 | 83 | 45 | 0.542 | 25 / 10 / 65 |
 | v0484 | 105 | 48 | 0.457 | 35 / 10 / 55 |
-| v0310 | 170 | 86 | 0.506 | 40 / 10 / 50 |
+| v0310 | 170 | 87 | 0.512 | 40 / 10 / 50 |
 | v0311 | 99 | 56 | 0.566 | 50 / 10 / 40 |
-| v0497 | 106 | 47 | 0.443 | 30 / 10 / 60 |
+| v0497 | 106 | 48 | 0.453 | 30 / 10 / 60 |
 
-The reader's estimates are subjective and were not measured. Headings given by the screening and not checked: v0021 « N° 179, Vienna 27 Dec 1797 », v0039-v0042 « 3 Jan 1798 », v0093 « N° 190, 3 Feb 1798 », v0277-v0278 « N° 229, 16 May 1798 », v0484 « N° 282 », v0497 « Weenen den 23 November 179? ». These numbers do not belong to the numbering of the dispatches N° 23-34 of the same minister, and **sender, recipient and series of these pages are not established**: the code matches (coverage 0.44 to 0.59), which is all that is known. v0310 is not tied to N° 31 and may begin another piece; v0311 and v0497 are in the same hand and layout.
+Groups with a sure value are counted on the transcriptions as corrected after plate 0812 (before: v0041 55, v0093 51, v0310 86, v0497 47; the other pages are unchanged); the reader's estimates were made on the decoding before the plate. The reader's estimates are subjective and were not measured. Headings given by the screening and not checked: v0021 « N° 179, Vienna 27 Dec 1797 », v0039-v0042 « 3 Jan 1798 », v0093 « N° 190, 3 Feb 1798 », v0277-v0278 « N° 229, 16 May 1798 », v0484 « N° 282 », v0497 « Weenen den 23 November 179? ». These numbers do not belong to the numbering of the dispatches N° 23-34 of the same minister, and **sender, recipient and series of these pages are not established**: the code matches (coverage 0.44 to 0.59), which is all that is known. v0310 is not tied to N° 31 and may begin another piece; v0311 and v0497 are in the same hand and layout.
 
 Five other pages, by other senders, were decoded in the same way as a control and are **not** entered as documents: v0155-v0157 (Bourdeaux, Berlin, 20 Mar 1798) and v0520-v0521 (Blaauw, Paris, 4 Mar 1798). Coverage 0.025 to 0.065 (v0156: no group decoded): another code, nothing read. Their transcriptions and decodings are in `validation/src/chiffre-sans-clair/LOT-D/` and `validation/src/decodage-sans-clair/`.
 
@@ -82,7 +90,7 @@ As described by the agent that built the table (`validation/src/table/NOTES-TABL
 
 Status rule used by the table agent: « sure » = a new code is sure only if its value is forced (a single word possible) between two sure neighbours that rest on at least two occurrences, or if it is repeated in different contexts; any arbitrary word division stays « probable ». Some promotions rest on one another (134° « andere » → 20 « reden » → 919 « wilde »: the only chain; to be redone if 134° is disputed).
 
-`decryption_<piece>.txt` are the unedited output of `key.tsv` (`decode_key.py`), sure values only, `·` for a group without a sure value. For the 11 pages they are byte for byte the frozen decodings of `validation/src/decodage-sans-clair/`. For the dispatches the table was built on, a high share of valued groups measures the fit and is not a test.
+`decryption_<piece>.txt` are the unedited output of `key.tsv` (`decode_key.py`), sure values only, `·` for a group without a sure value. For the 11 pages they are byte for byte the frozen decodings of `validation/src/decodage-sans-clair/`, except `decryption_v0041.txt`, `decryption_v0093.txt`, `decryption_v0310.txt` and `decryption_v0497.txt`, regenerated from the transcriptions corrected after plate 0812 (one header line added; see « Blind review plate 0812 »). For the dispatches the table was built on, a high share of valued groups measures the fit and is not a test.
 
 ## The pre-registered tests
 
@@ -122,6 +130,51 @@ The reader proposes Dutch for stretches of each page, with holes (`reading_<page
 
 In terms of the schema these pages are `decoded, not read`: holes in most sentences. If the maintainer prefers `read in part`, a person's `reading_review` would be needed; none is entered here.
 
+## Blind review plate 0812 (8 Dec 2026)
+
+After this folder was filed, a Claude Fable 5.2 agent re-transcribed the cipher of the eleven pages from the images (8 Dec 2026; its files are not included) and listed 23 places where its reading differs from the frozen transcriptions or where it doubts a sign. The contested signs were then put to **one person** (the contributor) on a blind plate. The files are in `validation/src/planche-0812/`, in French as written (see « Files of the plate » below for what was withheld).
+
+**Selection rule, written and timestamped before the plate was built** (`REGLE-SELECTION.md`, manifest `REGLE-SELECTION.sha256`, RFC 3161 token of DigiCert `REGLE-SELECTION.sha256.digicert.tsr`, request `.tsq`; re-read with `openssl ts -reply`: status granted, **8 Dec 2026 14:59:35 GMT**, the hash it carries is that of the manifest; chain not verified). A target is one sign (a digit, or the mark above a number) on which our transcription and Fable's differ, or on which both agree but Fable flags it doubtful and its reading changes the decoded value. Result: **15 targets**, 7 digits (4 or 7) and 8 marks; 10 of them change the decoding, 5 do not. The rule also fixed in advance what each answer does (below), that « other / none » and « ? » leave the sign doubtful, the treatment of failed controls, and **one plate only** on these positions.
+
+**Presentation.** One sign per question, boxed, with its line (neighbours visible) and the group enlarged; no value, word or hypothesis on the page. The options are shapes (2 or 3), each shown by two examples cut from the same view, from groups with a sure value that both transcriptions read alike; plus « other / none » and « ? ». Order of the questions and of the options drawn at random (the seed is in the key); our transcription spread over the option places; the controls never first and never consecutive.
+
+**Commitment to the key.** The answer key (which option number is which shape, which option is our transcription, and the expected answers of the controls) and the page as served were hashed after the build and **before any answer**: `ENGAGEMENT-CLE.sha256`, token `ENGAGEMENT-CLE.sha256.digicert.tsr`, status granted, **8 Dec 2026 15:00:17 GMT**.
+
+**Answers.** `REPONSES-BRICE-0812.txt`, the answers as pasted, received on the evening of 8 Dec 2026 (sha256 bcbf820effb748624e27ac53ab178aa2b854a923bc26ba20a217210ee9a307a3; not timestamped). The key was opened after the answers, and its hash checked against the commitment first. Tally: `DEPOUILLEMENT-0812.md` and `TRANSCRIPTION-CORRIGEE-0812/CORRECTIONS-0812.tsv` (manifest `DEPOUILLEMENT-0812.sha256`, not timestamped; it verifies).
+
+**Hidden controls: 3 of 3.** K1 (v0311 L07 g2, second digit of `573`, expected 7), K2 (v0277 L04 g1, first digit of `424`, expected 4), K3 (v0277 L02 g9, mark of `830-`, expected bar): groups with a sure value in a decoded passage, read alike by both transcriptions. All three answered as expected, so by the rule every answer is used.
+
+**15 targets: 3 confirm our transcription, 12 go to Fable's form, none « other », none « ? ».**
+
+Confirmed: v0093 L03 g3 `961"` (two strokes); v0021 L02 g9 `979` (no mark: Fable's « pale ring possible », `979°` = {ende}, is not taken); v0093 L01 g11 `373-` (second digit 7: « aan », sure; the `?` is removed).
+
+Corrected (the transcription files carry the change in a header line; the frozen files in `validation/src/chiffre-sans-clair/` are unchanged):
+
+| target | page, line, group | sign | before → after | effect on the decoding (`key.tsv` v3) |
+|---|---|---|---|---|
+| M5 | v0497 L06 g6 | mark | `358` → `358-` | « geworden » (sure); `358` is not in the table |
+| M6 | v0497 L07 g5 | mark | `960` → `960°` | none (neither in the table) |
+| D5 | v0021 L01 g9 | 1st digit | `470-?` → `770-?` | none (neither in the table); the group stays doubtful |
+| M3 | v0310 L01 g11 | mark | `230` → `230-` | « om » (sure); `230` is not in the table |
+| M2 | v0310 L01 g7 | mark | `835` → `835-` | « zijn » (sure) replaces « waren » (sure): no gain |
+| D7 | v0278 L07 g13 | 3rd digit | `834-` → `837-` | none (neither in the table) |
+| M1 | v0310 L01 g5 | mark | `812` → `812"` | {pre}, probable: no sure value either way |
+| D1 | v0041 L05 g10 | 3rd digit | `684°` → `687°` | « deel » (sure), after « voor » (sure): « voor deel »; whether it is one word (« voordeel ») is not checked |
+| D3 | v0093 L06 g1 | 1st digit | `438"` → `738"` | « is » (sure); `438"` is not in the table |
+| D2 | v0042 L02 g11 | 3rd digit | `334"?` → `337"` | {opzigt} replaces {op een}, both probable: no sure value either way |
+| D6 | v0278 L07 g1 | 2nd digit | `748?°` → `778°` | none (neither in the table) |
+| M4 | v0310 L06 g4 | mark | `600` → `600-` | none (neither in the table) |
+
+By the rule fixed in advance, a word becomes sure only if the code the answer gives has a sure value in v3 and the rest of the word is already sure; **no value of `key.tsv` is changed and no measure is redone** (the tests above stand as stamped). Four groups gain a sure value (geworden, om, is, deel), one sure value is replaced (zijn for waren), two probable ones stay probable ({pre}, {opzigt}).
+
+**Files changed.** `transcription_v0021.txt`, `_v0041`, `_v0042`, `_v0093`, `_v0278`, `_v0310`, `_v0497` (the signs above; a header line lists them); `decryption_v0041.txt`, `_v0093`, `_v0310`, `_v0497` regenerated with `decode_key.py` (the other three pages decode as before); a closing note in `reading_v0041.md`, `_v0093`, `_v0310`, `_v0497` (the reader's text above it is unchanged: it was made on the decoding before the plate). `key.tsv` and everything in `validation/src/` outside `planche-0812/` are unchanged.
+
+**`fraction_read`.** `decode_key.py` over the eleven corrected transcriptions: **630 of 1 213 groups** with a sure value of `key.tsv`, **0.519** (was 626, 0.516): one more on each of v0041, v0093, v0310 and v0497. Over the twenty transcription files: 2 027 of 3 277 (`tokens_open` 1 250, was 1 254). This is still a share of groups given a value, not of text read: no page is read, and nothing comes near the 95 % rule.
+
+**Files of the plate.** `REGLE-SELECTION.sha256` also lists the private specification of the plate (positions of the crops and of the examples) and the three scripts that segmented the images and built the plate; `ENGAGEMENT-CLE.sha256` also lists the page as served. These are **not included**: the page carries crops of the Nationaal Archief images, and the specification and scripts name private paths. Their lines fail `shasum -a 256 -c`; the other lines verify. `CLE-PRIVEE.json` (« private » meaning withheld from the person until the answers) named the absolute private path of the page (field `html`) and the image file of each question (field `image`): these were replaced by the file name of the page and by « v0497 (Nationaal Archief image, not included) » and the like; nothing else was changed. It therefore no longer matches its hash in `ENGAGEMENT-CLE.sha256`: b48f93dc6e6035da8dbcefed21c5dcb95fd9d7f07f818a4af135329c9a49a763 as committed and stamped, d6d0ead38d911d68e9acf89748d90fc20d22364e7d7f60266aebbe3a35dde0d8 as given here. No image and no crop is in this folder.
+
+**Limits.** One person, and that person is the contributor, not an independent reader. 15 signs only, chosen because they were contested: the other signs of the eleven pages are not checked by a person, and that the frozen transcription was wrong on 12 of the 15 suggests it holds more errors elsewhere. The person judged shapes only, not the Dutch, the word division or the pages. One plate only on these positions (rule 5 of the plate). No page is read: `outcome.class` stays « not read » and no `reading_review` is entered (a check of 15 signs is not a review of a reading).
+
 ## What is not claimed
 
 - No priority and no break: the code was read in 1798.
@@ -142,23 +195,23 @@ In terms of the schema these pages are `decoded, not read`: holes in most senten
 - The clear copies of N° 26 (v0086) and of the real N° 27 (v0092) were fetched by hand on 8 December from the archive's public image service, one request each, answer 200; the exact time is not recorded in the working files; the clear copies were not opened by the operating agent before the measure they served.
 - One agent saw by inadvertence the left page of v0091 (cipher of another letter) when transcribing the clear copy of N° 27; it was not used.
 - The reader of the eleven pages saw only decoded strings but nonetheless named historical episodes; these are not reproduced in the reading files.
-- Transcriptions of the cipher of the eleven pages were not re-read by a second agent; 4/7, 2/7 and 0/8 distinctions are the transcribers' own.
+- Transcriptions of the cipher of the eleven pages were not re-read by a second agent before filing; 4/7, 2/7 and 0/8 distinctions are the transcribers' own. After filing, a Claude Fable 5.2 agent re-transcribed them from the images, and 15 contested signs were put to one person on a blind plate (« Blind review plate 0812 »); every other sign is as the transcribers left it.
 - The model of each sub-agent is not recorded in the working files; the statement « Fable 5.2 and sub-agents, then Sonnet 5.5 » is the operator's.
 - **Files changed or kept as they were.** `validation/src/` holds the working files, in French, unchanged byte for byte, laid out so that the paths of the manifests resolve, **with three exceptions**: line 3 of each of `table/NOTES-TABLE.md`, `table-v2/NOTES-TABLE-v2.md` and `table-v3/NOTES-TABLE-v3.md` named a private scratch folder, and that path was replaced by « [private scratch folder, path withheld] ». These three files therefore no longer match their hashes in `GEL-TABLE-VH.sha256`, `GEL-TABLE-VH-v2.sha256` and `GEL-V3-N23.sha256` (sha256 as stamped, then as given here: `table/NOTES-TABLE.md` b9f937ae081628d424f7593202bb2fce50360c6675b610d446aeca48bf0badd0, then 914422a930b75169aaac62145a18eee7b9dc0253af19d2e1dc89992540063e95; `table-v2/NOTES-TABLE-v2.md` 5fd5ad036a30834f49bb1c93c2e493cf2790ece131721d4b0cf8d632268e473b, then bd5c4d3574592b4e15ea62c04e3b9ea761f8736f0286d290297ff10c84d297e5; `table-v3/NOTES-TABLE-v3.md` 0461ee58ce723a6c31bbf246b894bf06f7ca18b251171a751579ef0019ce0043, then fc1f08b593600ab72a01863db4a8e1c198c8090c2ffe6df3bbf9692df270f409); every other file of these manifests verifies. The pre-registrations PREREG-VH-4 and PREREG-VH-5-DECODAGE name the contributor by his given name; they are stamped and are left unchanged. The summary file of the working folder (`BILAN.md`, in French) and a folder of image-segmentation scripts that name a private path are not included.
 
 ## Transcription doubts
 
-- Groups with a 4 / 7 shape, 0 / 8 and 1 / 7 ambiguity - read: as in the transcription files, doubtful ones marked `?`; checked: enlarged crops by the transcriber (no image kept), no second reading by a person; the notes of each transcription (`NOTES-*.md` in `validation/src/`) list them (v0021 g9 `470-?` or 710; v0093 L01 g11 `373-?`; v0278 L07 g1 `748?°`; v0277 L08 g1 `678`; v0042 L02 g11 `334"?`).
+- Groups with a 4 / 7 shape, 0 / 8 and 1 / 7 ambiguity - read: as in the transcription files, doubtful ones marked `?`; checked: enlarged crops by the transcriber (no image kept), no second reading by a person; the notes of each transcription (`NOTES-*.md` in `validation/src/`) list them (v0021 g9 `470-?` or 710; v0093 L01 g11 `373-?`; v0278 L07 g1 `748?°`; v0277 L08 g1 `678`; v0042 L02 g11 `334"?`). Plate 0812 settled four of them by one person's blind answer: v0021 L01 g9 first digit 7 (`770-?`, the group stays doubtful), v0093 L01 g11 `373-` (confirmed), v0278 L07 g1 `778°`, v0042 L02 g11 `337"`; v0277 L08 g1 was not a target.
 - N° 26 continuation, six groups with a 7 of high hook confusable with a 4 (378, 776, 76, 782, 737, 747) - read: as the second reading; checked: second blind transcription, three disagreements arbitrated on the image alone.
 - v0311 L07, three groups struck out by a heavy stroke of ink (265? 195-? 210?) - read: kept in the file with their doubtful marks and counted by the decoder (they are not excluded); checked: image only, by the transcriber, who notes the digits and marks as unsure.
 - Mark of the leaf N° 23 on v0035 (no heading) - read: attached to N° 23; checked: position, hand, agreement with the clear copy.
-- No doubt of the transcribers was checked by a person.
+- 15 contested signs of the eleven pages (7 digits, 8 marks) checked blind by one person on plate 0812: 3 confirmed, 12 corrected (see « Blind review plate 0812 »). No other doubt of the transcribers was checked by a person.
 
 ## Remaining gaps
 
 - Most of the repertoire: about 5 000 possible cells, 964 seen, 467 sure - blocker: no-key-material; more ciphered dispatches with a clear copy are needed, and 416 codes are probable only.
-- The eleven pages without a clear copy - blocker: open-codes; 0.44 to 0.59 of their groups have a sure value, none is read.
-- Cipher transcriptions of the eleven pages - blocker: illegible; no second transcriber, no check by a person; 4/7 and 0/8 distinctions are the transcribers' own.
+- The eleven pages without a clear copy - blocker: open-codes; 0.45 to 0.59 of their groups (after plate 0812) have a sure value, none is read.
+- Cipher transcriptions of the eleven pages - blocker: illegible; a second transcription (Claude Fable 5.2, not included) and one person's blind check of 15 contested signs (plate 0812: 12 corrected out of 15), nothing else checked by a person; 4/7 and 0/8 distinctions elsewhere are the transcribers' own.
 - Sender, recipient and series of the eleven pages - blocker: not-attempted; the numbers N° 179, 190, 229, 282 are not those of N° 23-34.
 - Van der Meer (code of Van Haeften 1775-76), De Leeuw 2000, DECODE R2132-R2134 - blocker: not-attempted; a table or a description of the code may be there.
 - The rest of inv. 241 and the other envoys (Berlin, Paris use another code) - blocker: not-attempted.
@@ -174,7 +227,7 @@ In terms of the schema these pages are `decoded, not read`: holes in most senten
 
 ## Possible next steps
 
-- Check the transcriptions against the images (a person), beginning with the eleven pages and the cipher of the continuation of N° 26.
+- Check the transcriptions against the images (a person), beginning with the eleven pages (beyond the 15 signs of plate 0812: 12 of those 15 were wrong in the frozen transcription, so more errors are likely) and the cipher of the continuation of N° 26.
 - Open v0498 (clear copy facing v0497) and look for the clear copies of the other ten pages in the volume; if found, they are new held-out pieces for v3.
 - Read Van der Meer's study and DECODE R2132-R2134; compare the structure (marks, five tables) with the code of 1776.
 - Re-run the test of v3 on a second dispatch with the bars fixed once and for all, through `tools/holdout` with a freeze posted to the registry issue.
@@ -183,5 +236,5 @@ In terms of the schema these pages are `decoded, not read`: holes in most senten
 
 - `key.tsv`: table v3 (code with its mark, value, status, occurrences, evidence), translated column for column from the frozen `validation/src/table-v3/TABLE-VH-v3.tsv`. `decode_key.py key.tsv transcription_X.txt` gives `decryption_X.txt` without its header lines.
 - `transcription_<piece>.txt`, `decryption_<piece>.txt` for n23, n26, n26b, n29 to n34 and the eleven pages; `cleartext_<piece>.txt` for n23, n26, n29 to n34: the chancery clear copies as transcribed (spelling of the copy, line for line); `reading_<page>.md`, `translation_<page>.md` for the eleven pages. The remarks of the transcribers, after #, are in French as written; the headers are in English.
-- `validation/src/`: the working files, **in French, unchanged except as said above**, laid out as they were (`chiffre/`, `chiffre-ecart/`, `clairs/`, `table/` v1, `table-v2/`, `table-v3/`, `chiffre-n23/`, `chiffre-n26/`, `chiffre-n27/`, `chiffre-n27-relecture/`, `clairs-n23/`, `clairs-n26/`, `clairs-n27/`, `chiffre-sans-clair/` (lots A to D), `decodage-sans-clair/`, `lecture-sans-clair/`, and `validation/` with the pre-registrations PREREG-VH-1798, -2, -3, -4, -5-DECODAGE, the scripts `mesure_vh.py`, `mesure_vh2.py`, `mesure_vh3.py`, `decode_v3.py`, the results `RESULTAT-VH-*.txt`, `COUVERTURE-SANS-CLAIR.txt`, `POSTHOC-N26.txt`, and the manifests, timestamp requests and replies). The scripts read their files by relative paths: run them from `validation/src/validation/` for the measures, e.g.
+- `validation/src/`: the working files, **in French, unchanged except as said above**, laid out as they were (`chiffre/`, `chiffre-ecart/`, `clairs/`, `table/` v1, `table-v2/`, `table-v3/`, `chiffre-n23/`, `chiffre-n26/`, `chiffre-n27/`, `chiffre-n27-relecture/`, `clairs-n23/`, `clairs-n26/`, `clairs-n27/`, `chiffre-sans-clair/` (lots A to D), `decodage-sans-clair/`, `lecture-sans-clair/`, `planche-0812/` (blind review plate 0812: rule, key commitment, answers, key, tally and corrections; see that section), and `validation/` with the pre-registrations PREREG-VH-1798, -2, -3, -4, -5-DECODAGE, the scripts `mesure_vh.py`, `mesure_vh2.py`, `mesure_vh3.py`, `decode_v3.py`, the results `RESULTAT-VH-*.txt`, `COUVERTURE-SANS-CLAIR.txt`, `POSTHOC-N26.txt`, and the manifests, timestamp requests and replies). The scripts read their files by relative paths: run them from `validation/src/validation/` for the measures, e.g.
   `python3 mesure_vh3.py ../table-v3/TABLE-VH-v3.tsv ../chiffre-n23/CHIFFRE-N23.txt ../clairs-n23/CLAIR-N23.txt` (test 4), `python3 mesure_vh.py ../table/TABLE-VH.tsv ../chiffre-ecart/CHIFFRE-N34.txt ../clairs/ECART/CLAIR-N34.txt` (test 1), `python3 mesure_vh2.py ../table-v2/TABLE-VH-v2.tsv ../chiffre-n26/CHIFFRE-N26.txt ../clairs-n26/CLAIR-N26-complet.txt` (test 2), `python3 mesure_vh3.py ../table-v2/TABLE-VH-v2.tsv ../chiffre-n27/CHIFFRE-N27.txt ../clairs-n27/CLAIR-N27-complet.txt` (test 3). `decode_v3.py` is meant to be run from `validation/src/` (it reads `table-v3/...` and `chiffre-sans-clair/LOT-*/`).

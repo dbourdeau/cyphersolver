@@ -72,13 +72,18 @@ MODEL_ROLES = {'solution', 'new cipher with solution', 'new cipher', 'verificati
 
 def models_of(w, ent, profiles):
     """Counter(label -> targets) of the models named for person w: in the notes of their own credits, and in the
-    profile's conditions.models when the whole result is theirs (provenance "contributed")."""
+    profile's conditions.models when the whole result is theirs (provenance "contributed"). Not when someone else's
+    solution credit is older: the folder's models are then the first solver's (bonde1675code246 showed Brice Dudout's
+    Claude models on Viktor Kvant's page, issue #1562)."""
     per = collections.defaultdict(set)
     for f, c in ent['items']:
         if c['role'] not in MODEL_ROLES: continue
         texts = [their_text(c.get('note', ''))]
         p = profiles.get(f) or {}
-        if CR.provenance_of(p) == 'contributed' and c['role'] in ('solution', 'new cipher with solution'):
+        earlier = any(isinstance(x, dict) and x.get('who') != w and x.get('role') in ('solution', 'new cipher with solution')
+                      and str(x.get('date') or '9') < str(c.get('date') or '0')
+                      for x in ((p.get('outcome') or {}).get('credits') or []))
+        if CR.provenance_of(p) == 'contributed' and c['role'] in ('solution', 'new cipher with solution') and not earlier:
             texts += [their_text(m) for m in ((p.get('conditions') or {}).get('models') or []) if isinstance(m, str)]
         for t in texts:
             for l in models_in(t): per[l].add(f)

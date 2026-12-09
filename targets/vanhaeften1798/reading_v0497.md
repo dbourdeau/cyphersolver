@@ -17,3 +17,12 @@ The reader is a model (Claude Sonnet); this is AI work throughout, not checked b
 
 Notes on this page (the reader's, translated from French; « (hist.) » guesses of the reader about events are history and not text, and are left out here):
 - Clear stretches: « burger den minister der buitenlandsche zaken » (citizen the minister of foreign affairs; « buiten · sche » with a hole on « land »), « den keizer van », « geen », « kunnen oordeelen », « in die zaak ». Doubtful: « mijne »; « be[…] ». The clear copy of this piece on v0498 was NOT opened.
+
+## After the blind review of plate 0812 (9 Dec 2026)
+
+The reading above is unchanged: the reader made it on the decoding before the review. One person, answering blind on plate 0812 (see NOTES.md, « Blind review plate 0812 »), corrected or confirmed signs of `transcription_v0497.txt`, and `decryption_v0497.txt` was regenerated. Groups with a sure value on this page: 47 of 106 (0.443) before, 48 of 106 (0.453) after. The changes in the decoded string:
+
+- manuscript L06 g6, `358` read `358-` (bar): the decoded line becomes « den keizer van gedaan · geworden · hij · · · dat » (« geworden », sure value of `358-`, where the reader had a hole: reader's line 6, « den keizer van gedaan […] hij »);
+- manuscript L07 g5, `960` read `960°` (ring): no sure value either way, no change in the decoding.
+
+No word above is read as a result: the page stays decoded in part, not read.

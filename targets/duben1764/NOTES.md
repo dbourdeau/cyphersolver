@@ -202,7 +202,7 @@ convention are accepted) Craig Vander Galien published the word list and counter
   omstöpning af alt"** (86R.09). The three spellings he counts are the clear's own, and the cipher spells them the same way
   (306 490¨ 107; 306 490 218; 252). Kept as *giöra, giorde, ej* they would be words the manuscript does not write, so the
   95.38% count is the right one here. Note: his filed `documents/85-86-swedish_v2.txt` has these lines wrong (86L.04 "offra",
-  86L.07 "giorde", 86R.09 "de tala om"); his `swedish.md` parallel and `ink_verifications.tsv` have them right. Also seen on the
+  86L.07 "giorde", 86R.09 "de tala om"); his `swedish.md` parallel and `ink_verifications.tsv` have them right. (9 Dec 2026, issue #1389: corrected in his release v1.0.1, commit b52dfa8, as `documents/85-86-swedish_v3.txt` with an `ERRATA.md`; both copied into `cvg_87-89/` with the same rewording of the review-file line as v2. v2 stays as the frozen input of his checks; he reports that no count or p-value changes. Our image note above has *talar* at 86R.09 where v2 and v3 have *tala*; one letter of the clear, outside the cipher count, not re-checked.) Also seen on the
   image of 87 (reduced to half size): 87L03 and 87L11 have 251 before 562 578 as the re-reads say; 87L09.12 looks the same but
   is not certain at that size.
 

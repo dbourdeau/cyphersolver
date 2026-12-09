@@ -102,3 +102,12 @@ R2114 (11 May 1620, 6 pp.) is marked Decrypted on DECODE and was not re-read her
 - [x] print: searched 23 Oct 2026, no edition of the 1620 despatches found
 - [x] key-rebuild: m = 4 added from context
 - [x] retry: R2115 re-read in full 23 Oct 2026 (b28)
+
+## Later despatches read with this key (9 Dec 2026)
+
+The same alphabet and nomenclator read Haga's cipher blocks of 1623–1628 (catalogue 4521–4524, 4543–4546) with no
+change: see `../haga1623_1628/`. Those letters bear on code (43): there it is the Emperor himself ("vrede tusschen (43)
+ende dese porta", "brief des (43)" followed by Ferdinand II's titles, "op des (43) bodem"). Since 37–45 above are inferred
+from the order of a cropped column, the numbering may be one row off (43 = the Emperor, 44 = his extraordinary
+ambassador, 45 = his ordinary agent), which would also suit "(44) ende (45) arbeiden bij (4)" in R2113. Hypothesis only;
+KEY_NOMENCLATOR.md is left unchanged.

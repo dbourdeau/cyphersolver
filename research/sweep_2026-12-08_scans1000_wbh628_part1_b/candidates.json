@@ -1,0 +1,66 @@
+[
+ {
+  "year": 1919,
+  "date": "18 July 1919 (station log date)",
+  "title": "British Baltic mission cipher traffic repeated via Riga, 18 July 1919",
+  "shelfmark": "Central Military Archive (CAW), Division II NDWP, I.301.8.628 part 1, p. 54, Riga British mission traffic",
+  "correspondents": "British Baltic mission traffic via Riga; British Helsingfors, Astoria (Paris) and Troopers (War Office, London) named",
+  "place": "Riga relay",
+  "language": "Probably English",
+  "region": "Central Europe",
+  "period": "1901-1950",
+  "source": "Wojskowe Biuro Historyczne / Centralne Archiwum Wojskowe, original station log",
+  "folio_note": "PDF p. 54, folio 52, Field Radio Station No. 6 station log headed 18 July 1919. The first two numeric blocks end with the same British routing line.",
+  "cls": "C",
+  "status": "No exact plaintext or applicable codebook was identified for the intercepted blocks. The routing agrees with published British Baltic mission instructions.",
+  "why": "Distinct diplomatic-military wireless routing survives next to a substantial enciphered body.",
+  "importance": 3,
+  "solvability": 3,
+  "difficulty": 4,
+  "score_note": "Two unglossed blocks of mostly five-digit groups, the first with visible anchors 56313 and 92903. Both end in a service line naming British Helsingfors, Astoria and Troopers.",
+  "verify": "Identify the transmitted dispatch against dated Baltic mission correspondence, matching the relay and exact group sequences.",
+  "links": [
+   {
+    "label": "Original station log scan",
+    "href": "https://web.archive.org/web/20200703154206id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_628_1.pdf#page=54"
+   },
+   {
+    "label": "British Baltic mission routing instructions",
+    "href": "https://www.govinfo.gov/content/pkg/SERIALSET-07610_00_00-018-0105-0000/pdf/SERIALSET-07610_00_00-018-0105-0000.pdf#page=39"
+   },
+   {
+    "label": "Published late-July Allied Baltic correspondence",
+    "href": "https://history.state.gov/historicaldocuments/frus1919Parisv07/d24"
+   }
+  ],
+  "vetting": {
+   "date": "2026-12-08",
+   "by": "Codex",
+   "verdict": "open",
+   "seen": {
+    "where": "https://web.archive.org/web/20200703154206id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_628_1.pdf#page=54",
+    "extent": "PDF p. 54, folio 52, Field Radio Station No. 6 station log headed 18 July 1919. The first two numeric blocks end with the same British routing line.",
+    "cipher": "Two unglossed blocks of mostly five-digit groups, the first with visible anchors 56313 and 92903. Both end in a service line naming British Helsingfors, Astoria and Troopers.",
+    "kind": "scan"
+   },
+   "prior_art": {
+    "decode": "No exact document or sequence match in local catalogue.",
+    "tomokiyo": "No exact indexed reading in public searches.",
+    "lasry": "No exact indexed reading in public searches.",
+    "edition": "Published routing instructions explain the addresses. Related June–July Allied correspondence did not identify the specific intercept.",
+    "literature": "U.S. Serial Set report on the Baltic Provinces p. 39 establishes the British routing convention."
+   },
+   "key_check": "The British instructions identify addressees and no cipher key. The next distinct strip has a different grouped format and a separate heading.",
+   "duplicates": "Two blocks share a routing footer and are counted together pending evidence that they represent distinct telegrams.",
+   "searches": [
+    {
+     "query": "Riga 1919 \"astoria\" \"troopers\" \"helsingfors\"; British military mission Baltic 18 July 1919 Riga telegram",
+     "result": "Found exact address convention and contextual reports, but no matching text."
+    }
+   ]
+  },
+  "access": "image",
+  "seen": "scan",
+  "needs_archive_scan": "no"
+ }
+]

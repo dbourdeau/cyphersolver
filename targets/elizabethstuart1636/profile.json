@@ -83,7 +83,7 @@
   ],
   "human_role": "Viktor Kvant (contributor) found the letter in a sweep of unscreened Riksarkivet volumes, filed a locked plan and a Zenodo deposit; AI agents transcribed and ran the blind test. The maintainer review (round 18) recounted the transcription and looked at the image.",
   "models": [
-   "AI agents run by the contributor (models not named in his deposit); maintainer review and replays by Claude (AI agent) for Daniel Bourdeau, round 18"
+   "Google Gemini through Google Antigravity (transcription and text analysis), with the contributor's own Python scripts (his statement, issue #1562, 9 Dec 2026); maintainer review and replays by Claude (AI agent) for Daniel Bourdeau, round 18"
   ],
   "first_date": "2026-12-06",
   "last_date": "2026-12-07"
@@ -125,6 +125,12 @@
    "kind": "verification",
    "what": "Dating and attribution evidence from the contributor's comment of 7 Dec on issue #1377 checked against his transcription: the clear lines he quotes are in it (076_R L20 Ratisbonne/Baniere, L24 l'Electrice, L27 fort de Schenk, L30 Arundel; 077_L L03 Arundel, L22 'Elizabeth', L23 'de la Haye ce 25 d'Auril'). The weekdays fit an Old Style date: 25 April 1636 OS is Monday 5 May NS, so 'lundy passé' and 'le mecredy' are 28 and 30 April NS; the surrender of Schenkenschans on 30 April 1636 NS is general knowledge, not checked against a source here. The cipher passages are not read.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "literature search",
+   "what": "Contributor (issue #1377): public OSEO metadata of Akkerman, Correspondence of Elizabeth Stuart vol. II, shows no letter of 25 April / 5 May 1636 to Louise Juliana; printed index not checked.",
+   "result": "failed"
   }
  ],
  "outcome": {
