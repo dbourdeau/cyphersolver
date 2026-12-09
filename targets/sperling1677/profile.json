@@ -1,0 +1,253 @@
+{
+ "schema_version": 1,
+ "target": "sperling1677",
+ "title": "Göran Sperling (Malmö) to Charles XI, August 1677 - June 1678: a homophonic number table in three blocks (Riksarkivet R0003390; catalogue 5665, 5666, 5704)",
+ "documents": [
+  {
+   "id": "catalogue_5665",
+   "read": "read in part",
+   "shelfmark": "Stockholm, Riksarkivet, Kollegiers m.fl., landshövdingars, hovrätters och konsistoriers skrivelser till Kungl. Maj:t, Skåne, Halland och Blekinge, SE/RA/1134/12/1/8 (image series R0003390), images 00006R-00007L (opening on 7L, signed close on 6R)",
+   "date": "1677-08-15",
+   "year": 1677,
+   "country": "Sweden",
+   "route": "Göran Sperling, vice-governor and commandant (Malmö) -> King Charles XI (with the army)",
+   "places": {
+    "from": "Malmö",
+    "to": "Charles XI's field army"
+   },
+   "language": "Swedish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on these leaves. The key comes from R0003390_00028R (21 Sept 1677) and R0003390_00354L (9 June 1678), chancery decipherments written over the numbers of other Sperling dispatches in the same volume."
+   },
+   "length": {
+    "tokens": 1030,
+    "distinct": 102,
+    "unit": "code groups",
+    "measured": false,
+    "file": "contributor_kvant/sys2a_sperling_1677_78.md"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Riksarkivet IIIF full-size images (public domain mark)",
+    "image_quality": "good",
+    "notes": "Two blind AI readers, adjudicated by the contributor (his agreement figures in NOTES); cipher tokens counted here from the CT lines of his line-by-line file (nulls and stray letters included). Not compared with the image here."
+   }
+  },
+  {
+   "id": "catalogue_5666",
+   "read": "read",
+   "shelfmark": "Stockholm, Riksarkivet, Kollegiers m.fl., landshövdingars, hovrätters och konsistoriers skrivelser till Kungl. Maj:t, Skåne, Halland och Blekinge, SE/RA/1134/12/1/8 (image series R0003390), image 00349R and the doublet 00351R (the same cipher passage twice)",
+   "date": "1678-06-08",
+   "year": 1678,
+   "country": "Sweden",
+   "route": "Göran Sperling, vice-governor and commandant (Malmö) -> King Charles XI (with the army)",
+   "places": {
+    "from": "Malmö",
+    "to": "Charles XI's field army"
+   },
+   "language": "Swedish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on these leaves. The key comes from R0003390_00028R (21 Sept 1677) and R0003390_00354L (9 June 1678), chancery decipherments written over the numbers of other Sperling dispatches in the same volume."
+   },
+   "length": {
+    "tokens": 79,
+    "distinct": 40,
+    "unit": "code groups",
+    "measured": false,
+    "file": "contributor_kvant/sys2a_sperling_1677_78.md"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Riksarkivet IIIF full-size images (public domain mark)",
+    "image_quality": "good",
+    "notes": "Two blind AI readers, adjudicated by the contributor (his agreement figures in NOTES); cipher tokens counted here from the CT lines of his line-by-line file (nulls and stray letters included). Not compared with the image here."
+   }
+  },
+  {
+   "id": "catalogue_5704",
+   "read": "read in part",
+   "shelfmark": "Stockholm, Riksarkivet, Kollegiers m.fl., landshövdingars, hovrätters och konsistoriers skrivelser till Kungl. Maj:t, Skåne, Halland och Blekinge, SE/RA/1134/12/1/8 (image series R0003390), image 00361R (doublet)",
+   "date": "1678-06-22",
+   "year": 1678,
+   "country": "Sweden",
+   "route": "Göran Sperling, vice-governor and commandant (Malmö) -> King Charles XI (with the army)",
+   "places": {
+    "from": "Malmö",
+    "to": "Charles XI's field army"
+   },
+   "language": "Swedish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on these leaves. The key comes from R0003390_00028R (21 Sept 1677) and R0003390_00354L (9 June 1678), chancery decipherments written over the numbers of other Sperling dispatches in the same volume."
+   },
+   "length": {
+    "tokens": 135,
+    "distinct": 77,
+    "unit": "code groups",
+    "measured": false,
+    "file": "contributor_kvant/sys2a_sperling_1677_78.md"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Riksarkivet IIIF full-size images (public domain mark)",
+    "image_quality": "good",
+    "notes": "Two blind AI readers, adjudicated by the contributor (his agreement figures in NOTES); cipher tokens counted here from the CT lines of his line-by-line file (nulls and stray letters included). Compared with the image here only for #5704 (00361R, lines 1-9: agrees)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Homophonic substitution on numbers 27-131 in three blocks with a fixed stride (27-60 and 61-95 step 9, 96-131 step 8; three to five numbers a letter, Swedish å ä ö included), 1 or a written I for och, a few word codes 170-198 (170 Eders Kongl. Maj:t, 179 Guarnizonen), nulls 10-26, 133-169, 200-305 at the start of a cipher passage; no word division.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 114,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The chancery's interlinear decipherments of other dispatches in the same series (R0003390_00028R (21 Sept 1677) and R0003390_00354L (9 June 1678), chancery decipherments written over the numbers of other Sperling dispatches in the same volume); none of the letters in this folder carries one",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "attack": "archive decipherment",
+  "tools": [
+   "contributor's scripts (malmo_sperling2.py, malmo_sperling3_em.py, malmo_finalize_all.py; not run here)",
+   "replay/replay_malmo.py"
+  ],
+  "human_role": "Viktor Kvant (contributor) chose the targets from the catalogue, locked a plan and filed the result with a Zenodo deposit (10.5281/zenodo.25002800); AI agents transcribed, built the key and ran the tests. The maintainer review (round 28) re-decoded every cipher line with his key, recounted the readings, compared the key with targets/bonde1676 (System 2B) and looked at images 00028 (glossed) and 00361 (System 2A).",
+  "models": [
+   "Google Gemini through Google Antigravity (transcription and text analysis), with the contributor's own Python scripts (his statement, issue #1562, 9 Dec 2026); maintainer review and replays by Claude (AI agent) for Daniel Bourdeau, round 28"
+  ],
+  "first_date": "2026-12-09",
+  "last_date": "2026-12-09"
+ },
+ "solution": [
+  {
+   "date": "2026-12-09",
+   "kind": "transcription",
+   "what": "Contributor: the bare letters read by two blind AI readers and adjudicated (his figures: SM 0.98964 over the three letters); his line-by-line transcription filed in contributor_kvant/.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "key from source",
+   "what": "Contributor: key rebuilt from R0003390_00028R (21 Sept 1677) and R0003390_00354L (9 June 1678), chancery decipherments written over the numbers of other Sperling dispatches in the same volume. Held-out evidence: none for the table itself; the three letters are bare and are decoded with the table unchanged.",
+   "technique": [
+    "EM alignment",
+    "plaintext matching"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "reading",
+   "what": "Contributor: coherent Swedish reading and English translation of each letter, with his counts of sure and probable words; sv17 5-gram score of each decode beats 1,000 shuffles (his figures, not re-run).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Maintainer replay (replay/replay_malmo.py): every cipher line of his transcription re-decoded with his key gives his decode line; recount of his readings by the read bar (marked slips, guesses and unread codes as holes, plus unmarked departures from the decode): 228 of 243 cipher words, 93.8%. Image 00361R lines 1-9 compared with his transcription: agrees (97 in line 1, read as a slip for 37 d, is 97 on the image).",
+   "technique": [
+    "statistical test"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "literature search",
+   "what": "Prior art from the catalogue vetting of 8 Dec 2026 (DECODE, Tomokiyo, Lasry, editions): no reading of these letters found; the contributor reports the same on 9 Dec. His claim that the decipherments are first readings rests on that search.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Table rebuilt from the chancery's interlinear decipherments of other Sperling dispatches in the same volume (00028R, 00354L; image 00028 seen here, glossed), then applied unchanged to the three bare letters, which decode to Swedish line by line (replayed here).",
+  "first_break": true,
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "none"
+  ],
+  "provenance": "contributed",
+  "fraction_read": 0.938,
+  "credits": [
+   {
+    "who": "kvant",
+    "role": "solution",
+    "note": "System 2A: transcription, key and decipherment of catalogue 5665, 5666, 5704, with AI agents; Zenodo 10.5281/zenodo.25002800",
+    "date": "2026-12-09",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1567"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "the Swedish chancery's interlinear decipherments of other Sperling dispatches in the same volume",
+    "date": "1677-1679",
+    "source": "https://lbiiif.riksarkivet.se/arkis!R0003390/manifest"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Ten words with the writer's slips (seven in 5665, three in 5704) and `yppas` (5665, written `ypfas`); the signs are clear on the scan, the writer wrote another number; no second copy, and the rebuilt key does not qualify for the one-digit rule",
+    "blocker": "illegible"
+   },
+   {
+    "item": "Codes 195 and 198 (5665, read [?Landskrona], [?Christianstad] from context) and the null 14 read as [?datum]",
+    "blocker": "open-codes"
+   },
+   {
+    "item": "A reading file per letter tying each word to its groups and marking every departure from the decode (asked of the contributor)",
+    "blocker": "not-attempted"
+   },
+   {
+    "item": "The transcriptions of the glossed leaves 00028R and 00354L from which the key was built (not in the deposit; asked)",
+    "blocker": "not-attempted"
+   },
+   {
+    "item": "Transcription of 5665 and 5666 not compared with the images here",
+    "blocker": "not-attempted"
+   },
+   {
+    "item": "Other Sperling letters of 1677-1678 in R0003390 in the same table",
+    "blocker": "not-attempted"
+   }
+  ]
+ }
+}
