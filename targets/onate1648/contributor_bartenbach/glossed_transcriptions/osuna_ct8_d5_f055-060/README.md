@@ -11,3 +11,4 @@ PR = ')'-like sign, GU = looped g/d joined to u, VR = sign with long rising stro
 XU = underlined/curved X variant, x = unstruck infinity alone. Remaining `<desc:...>` tokens are unharmonised.
 Known convention difference: reader B wrote vowel + looped l as "la" where reader A wrote "al".
 Images are not public domain and are not stored here.
+Token agreement A/B: f055 78.8%, f056 85.7%, f057 87.8%, f058 87.1%, f059 90.4%, f060 89.1%.
