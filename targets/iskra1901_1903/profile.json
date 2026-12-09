@@ -226,6 +226,12 @@
    "kind": "literature search",
    "what": "Sinelnikov (2018 PDF), edition notes and replies (docs 192, 261, 450, 527, 528), repository; Sinelnikov 2026 revision inaccessible.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Maintainer review (round 27): the first tokens of the doc. 449 block looked up by hand in key/gimn_zarya_1901.txt with rows from line 2 (10.2 и, 2.2 а, 1.6 я, 2.5 к, 11.4 о: agree); scripts/decode.py rerun, output as in verification/decode_output.txt. The lineation is a choice between two (refrain on one line or two), not a fitted key. Read share corrected from 0.95 to the word count (8 words, 1 hole, short-text floor); decryption_449.txt split out of the reading; key files recorded. Target held in progress: the other three letters are in different, unidentified keys, the Plekhanov 1896 pages for doc. 1319 and Sinelnikov's 2026 revision are unchecked.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -278,7 +284,7 @@
     "language": "ru",
     "state": "read",
     "cipher_markup": "‹›",
-    "read_share": 0.95,
+    "read_share": 0.875,
     "summary": "An address in London: Jakob Richter, 30 Holford Square, Pentonville, London W.C. This was Lenin and Krupskaya's address in 1902-1903. It answers the letter's request for the editors' personal address.",
     "reading_review": {
      "grade": "A",
@@ -287,7 +293,11 @@
      "reader_kind": "model",
      "independent": false,
      "note": "Every token after the first two gives a letter of a coherent address, matching Lenin's known London address. 38 of 40 letters are certain. The opening ‹иа› is unresolved. Short passage of 42 characters."
-    }
+    },
+    "decryption": "decryption_449.txt",
+    "cipher_words": 8,
+    "holes": 1,
+    "floor_used": true
    }
   ],
   "credits": [
@@ -338,10 +348,19 @@
    },
    {
     "item": "doc. 1319 (Elizarova), 5 + 13 groups",
-    "blocker": "no-key-material",
-    "detail": "Nine key-letter constraints from the editors' reading 'Порт-Артур' (NOTES.md). The Samara keys (Plekhanov 1896, pp. 150 and 200) were not checked."
+    "blocker": "not-attempted",
+    "detail": "Nine key-letter constraints from the editors' reading 'Порт-Артур' (NOTES.md). The Samara keys (Plekhanov 1896, pp. 150 and 200) were not checked. Untried candidate, so this gap is not blocked from outside yet."
+   },
+   {
+    "item": "Sinelnikov, Obojudoostroe oruzhie (2026)",
+    "blocker": "not-attempted",
+    "detail": "libmonster.ru refuses scripts and browsers; whether the revision reads any of these passages is unknown."
    }
   ],
-  "notes": "One of four letters read: a short block, complete apart from two letters. Sinelnikov's statement that the Gimn key fails on doc. 449's final block comes from the lineation. The body of the letter uses the refrain on one line. The final block uses the printed two-line refrain, which may point to a different encipherer, possibly Krupskaya."
+  "notes": "One of four letters read: a short block, complete apart from two letters. Sinelnikov's statement that the Gimn key fails on doc. 449's final block comes from the lineation. The body of the letter uses the refrain on one line. The final block uses the printed two-line refrain, which may point to a different encipherer, possibly Krupskaya. Maintainer review (9 Dec 2026): target held in progress. The three unread letters are in other, unidentified keys (one key, one entry): doc. 449 should get its own target before a write-up. Doc. 449 block: 8 cipher words, 1 hole (‹иа›), read under the short-text floor.",
+  "key_file": [
+   "key/gimn_zarya_1901.txt",
+   "scripts/decode.py"
+  ]
  }
 }
