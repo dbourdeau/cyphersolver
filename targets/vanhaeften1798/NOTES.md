@@ -11,6 +11,14 @@ Status: in progress (key partial: 467 sure values of about 5 000 possible cells;
 - Changed: `fraction_read` re-based on the eleven pages without a clear copy (0.516, groups with a sure value), as in the review of `bonnac1753`; the contributor's 0.617 counted the dispatches the table was fitted on.
 - Status stays « in progress »: Van der Meer, De Leeuw 2000, DECODE R2132-R2134, the rest of inv. 241 and the clear copy on v0498 are untried, not blocked from outside.
 
+## Maintainer review (9 Dec 2026, round 27: PR #1541, plate 0812)
+
+- Re-checked in this folder: the two RFC 3161 tokens of the plate (`openssl ts -reply`: status granted, 8 Dec 2026 14:59:35 and 15:00:17 GMT; the hashes they carry are those of `REGLE-SELECTION.sha256` and `ENGAGEMENT-CLE.sha256`; chain not verified); `REGLE-SELECTION.md` matches its stamped hash; `DEPOUILLEMENT-0812.sha256` verifies; `REPONSES-BRICE-0812.txt` has the stated sha256; `CLE-PRIVEE.json` has the stated edited hash d6d0ead3… (not the stamped b48f93dc…, as declared).
+- The 18 answers were scored again against `CLE-PRIVEE.json`: controls K1-K3 correct; M7, M8, D4 confirm the frozen transcription; the other 12 targets give the shapes listed in the table above. The seven corrected transcription files differ from the frozen `validation/src/chiffre-sans-clair/` files in exactly those 13 places (12 signs and the `?` of v0093 L01 g11) and nowhere else.
+- `decode_key.py` re-run on all twenty transcriptions: the seven decryptions touched reproduce byte for byte below their headers; the eleven pages give 630 of 1 213 groups with a sure value (0.519), the twenty files 2 027 of 3 277 (`tokens_open` 1 250), as stated.
+- **Not checked here: the signs themselves.** The Nationaal Archief image service is not reachable from this session, and the plate page, its crop specification and the Fable 5.2 re-transcription that proposed the 12 corrections are withheld. The corrections rest on one blind answer by the contributor, which passed its three controls.
+- Accepted: the corrections, the recount (0.516 → 0.519, share of groups with a sure value, not of text read), class « not read », status « in progress ». No `sign_check` record: the plate checks a transcription, not a reading, and the checker is the contributor. Asked of the contributor: the Fable 5.2 re-transcription of the eleven pages (all 23 disagreements, not only the 15 put on the plate), since it is the second transcription the plate arbitrated.
+
 ## Documents
 
 Dispatches of R. van Haeften, minister of the Batavian Republic at Vienna (« Weenen »), to the secretary of foreign affairs, Maarten van der Goes (« Burger Secretaris! »). Nationaal Archief, The Hague, 2.01.08 (Ministerie van Buitenlandse Zaken, 1796-1810), inv. 241. The view numbers (« v0223 ») are those of the scans. In each case the chancery clear copy of the dispatch (Dutch) is on a neighbouring page of the cipher; the clear copy is not a reading made here.
