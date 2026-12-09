@@ -1,0 +1,352 @@
+{
+ "schema_version": 1,
+ "target": "sartine1775",
+ "title": "Sartine to consul de La Vallée at Algiers, 26 June 1775: the Spanish armament at Carthagena, read with a key rebuilt from two period decipherments of the same code",
+ "documents": [
+  {
+   "id": "1775-06-26",
+   "read": "read in part",
+   "shelfmark": "Archives diplomatiques (Nantes), Consulat de France à Alger, 22PO/A/6, ff. 136r-148r, cipher ff. 138r-147v (catalogue 7111)",
+   "date": "26 June 1775",
+   "year": 1775,
+   "country": "France",
+   "route": "Antoine de Sartine, secretary of state for the Marine -> de La Vallée, French consul at Algiers",
+   "places": {
+    "from": "Versailles",
+    "to": "Algiers"
+   },
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No period decipherment of this letter was found in the volume."
+   },
+   "length": {
+    "tokens": 3078,
+    "distinct": 427,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcriptions/1775-06-26_cipher_settled.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Archives diplomatiques viewer images 139-149; two blind transcriptions by AI agents of ours per half (ff. 138r-142v, 143r-147v), 12 disagreements settled on the image; 361 groups read a third time from the image by the checking agent, all agreeing",
+    "image_quality": "good"
+   }
+  },
+  {
+   "id": "1775-08-14",
+   "read": "read",
+   "shelfmark": "Archives diplomatiques (Nantes), Consulat de France à Alger, 22PO/A/6, cipher ff. 153r-157v, period decipherment ff. 158r-159v",
+   "date": "14 August 1775",
+   "year": 1775,
+   "country": "France",
+   "route": "Antoine de Sartine, secretary of state for the Marine -> de La Vallée, French consul at Algiers",
+   "places": {
+    "from": "Versailles",
+    "to": "Algiers"
+   },
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "The period decipherment on ff. 158r-159v, paragraph by paragraph (8 paragraphs).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 1176,
+    "distinct": 295,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcriptions/1775-08-14_cipher_settled.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Images 154-161; cipher transcribed twice blind (1165/1187 agree), decipherment transcribed twice blind (718/748 words agree)",
+    "image_quality": "good"
+   }
+  },
+  {
+   "id": "1774-10-24",
+   "read": "read",
+   "shelfmark": "Archives diplomatiques (Nantes), Consulat de France à Alger, 22PO/A/6, cipher ff. 99v-100r, period decipherment on the loose sheet f. 103r",
+   "date": "24 October 1774",
+   "year": 1774,
+   "country": "France",
+   "route": "Antoine de Sartine, secretary of state for the Marine -> de La Vallée, French consul at Algiers",
+   "places": {
+    "from": "Fontainebleau",
+    "to": "Algiers"
+   },
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Loose sheet f. 103r, a period decipherment ending 'nul nul nul'; parts under the archive stamp and a few misreadings by the period decipherer.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 226,
+    "distinct": 144,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcriptions/1774-10-24_cipher_settled.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Image 100 (cipher) and 103 (decipherment); cipher transcribed twice (222/226 agree), decipherment twice (125/145 words agree, mostly word division)",
+    "image_quality": "good"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "Numerical syllabic code with values from 2 to about 680: letters, syllables, common words and a few names, with homophones; nulls (250, 128, 68, 187) at the ends of runs; small figures under some groups shorten the value. The same code serves Sartine's letters to La Vallée of 1774 and 1775, and the sample lines of the 1758 letters to Pérou (catalogue 7109, 7110) also decode with it.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "dots"
+  },
+  "distinct_symbols": 371,
+  "diacritics": {
+   "used": true,
+   "note": "Small figures and strokes written under some groups; figures appear to shorten a word or syllable value (articles -> arti-, negociation -> negoci-); not settled for every case."
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names",
+    "places"
+   ]
+  },
+  "nulls": {
+   "present": true,
+   "count": 4
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Period decipherments of two other letters in the same code in the same volume (f. 103r for 24 Oct 1774; ff. 158r-159v for 14 Aug 1775). None for 26 June 1775 was found.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "key from archive",
+   "cleartext context"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "Andrew Beling directed the research and set the contribution scope; the work was done with AI agents.",
+  "models": [
+   "Claude Opus 5.5"
+  ],
+  "tools": [
+   "image crops",
+   "Python scripts"
+  ],
+  "first_date": "2026-12-09",
+  "last_date": "2026-12-09"
+ },
+ "solution": [
+  {
+   "date": "2026-12-09",
+   "kind": "transcription",
+   "what": "All three cipher passages transcribed twice blind and settled on the image; both period decipherments transcribed twice blind and settled.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "key from source",
+   "technique": [
+    "EM alignment",
+    "manual reconstruction"
+   ],
+   "what": "Key rebuilt by aligning the 14 Aug 1775 cipher with its period decipherment paragraph by paragraph (training key from paragraphs 1-7 only), then with the 1774 pair and paragraph 8.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Pre-registered held-out test of the frozen training key (freeze stamped RFC 3161 at 09:48:23 GMT): 24 Oct 1774 pair S = 0.657 (bar 0.70; best of 1,000 shuffled keys 0.299); 14 Aug paragraph 8 S = 0.677 (best control 0.396). Missed the bar on both, mainly from unknown groups (coverage 0.735 and 0.792).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching",
+    "manual reconstruction"
+   ],
+   "what": "Independent check: 237 sample groups aligned by hand to the period French (agreement with the builder's key 212/234, 0.906); a boundary review against both decipherments corrected 34 values; 361 groups of the 26 June letter re-read from the image (361/361 agree).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "42 further values inferred from context in the 26 June letter alone, each tested on all its occurrences: 35 graded sure, 7 probable.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "reading",
+   "what": "The 26 June letter decoded and word-divided as continuous French; English paraphrase by paragraph.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 2913 tokens, 320 types, fr-1750-nospace order 4: reading -1.961 per letter; random keys -3.054 (z 12.1); key annealed onto shuffled ciphertext best -2.205 (mean -2.219, z 21.2); annealer on the real text -2.161. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-09",
+   "model": "fr-1750-nospace",
+   "file": "validation.tsv",
+   "tokens": 2913,
+   "types": 320,
+   "tokens_per_type": 9.1,
+   "score": -1.961,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -3.054,
+     "sd": 0.09,
+     "max": -2.848,
+     "z": 12.1,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.219,
+     "sd": 0.012,
+     "max": -2.205,
+     "z": 21.2,
+     "p": 0.1429
+    }
+   },
+   "power": -2.161,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -1.961; polyphony 0.0; 165 unread tokens left out; annealer on the real text from random keys reached -2.161"
+  },
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Key rebuilt from the period decipherments of two other letters in the same code in the same volume (24 Oct 1774, f. 103r; 14 Aug 1775, ff. 158r-159v); 88.8% of the target's groups have a value witnessed by them, 94.6% with 42 values inferred from context (35 sure, 7 probable). The registered held-out test of the training key missed (0.657 and 0.677 against 0.70).",
+  "first_break": true,
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "catalogue correction"
+  ],
+  "fraction_read_method": "measured",
+  "fraction_read_source": "decryption/decode_by_line.txt",
+  "fraction_read_unit": "tokens",
+  "fraction_read": 0.946,
+  "codes_open": {
+   "open": 107,
+   "total": 478,
+   "tokens_open": 165
+  },
+  "verification": [
+   "contemporary decipherment",
+   "historical consistency",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "date": "2026-12-09",
+    "note": "Andrew Beling, with AI agents: transcriptions, the key rebuilt from the two period decipherments, the pre-registered held-out test (missed), the inferred values, and the reading of the 26 June 1775 cipher. Checked by a second AI agent of ours that did not build it, not by a person."
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1774-1775",
+    "note": "The decipherers at the Algiers consulate (probably consul de La Vallée or his chancellor) who wrote out the 24 Oct 1774 cipher on the loose sheet f. 103r and the 14 Aug 1775 cipher on ff. 158r-159v; the key rests on their work."
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-08",
+    "note": "Daniel Bourdeau's catalogue entry 7111 (vetted 8 Dec 2026) found the letter, gave its folios and pointed to the 14 August clear text as crib material. Pascal Even's inventory (1988) had listed the letter as partly ciphered, with its subject."
+   }
+  ],
+  "key_file": "key/key.tsv",
+  "texts": [
+   {
+    "doc": "1775-06-26",
+    "label": "Sartine to La Vallée, Versailles, 26 June 1775",
+    "transcription": "transcriptions/1775-06-26_cipher_settled.txt",
+    "decryption": "decryption/decode_by_line.txt",
+    "state": "read in part",
+    "language": "fr",
+    "summary": "Madrid has told Ossun nothing of the Carthagena armament (400 transports, 40 warships, 20,000 infantry, 2,000 cavalry, 4,000 mules; O'Reilly commanding the landing troops); Spain is probably aiming at Morocco or a foothold near Algiers; two armed tartanes are put at La Vallée's orders, and he is to keep wholly clear of the Spaniards.",
+    "read_share": 0.946,
+    "note": "Groups with a value: 2,624 (85.3%) from the training key of 14 Aug paragraphs 1-7; 2,734 (88.8%) witnessed by both period decipherments; 2,894 (94.0%) with 35 inferred values graded sure; 2,913 (94.6%) with 7 more graded probable. 165 groups (107 distinct) unread. In words of reading_fr.md: 1,691 of 1,858 read (91.0%), 167 holes (an unread group or a shortened value).",
+    "reading": "reading_fr.md",
+    "translation": "reading_en.md",
+    "cipher_words": 1858,
+    "holes": 167
+   }
+  ],
+  "gaps": [
+   {
+    "item": "107 distinct groups (165 tokens) unread, among them 349 (in Ossun) and 442 (in Castejón)",
+    "blocker": "open-codes",
+    "detail": "No witness in the two period decipherments and no secure context; 355 (vaisseaux?), 521 (bli?) and 293 (songer, doubled) are candidates listed in NOTES."
+   },
+   {
+    "item": "26 June f. 143r.9 group 8: 361 (both blind readers) or 341 (checker)",
+    "blocker": "illegible",
+    "detail": "Decides Ca-le-te...n or Ca-s-te...n for the fleet commander."
+   },
+   {
+    "item": "The small figures under some groups",
+    "blocker": "not-attempted",
+    "detail": "In several clear cases they shorten a value; no rule fits every case."
+   },
+   {
+    "item": "A second reader for the 42 inferred values and the 34 corrections made after the check",
+    "blocker": "not-attempted",
+    "detail": "Each rests on one agent of ours."
+   },
+   {
+    "item": "A held-out test of the key used for the reading",
+    "blocker": "not-attempted",
+    "detail": "Only the training key was tested, and its test missed."
+   }
+  ]
+ }
+}
