@@ -1,18 +1,22 @@
-"""Adapter for docs/_replay.py: 4-document key replay for Catalogue #2577 (mabeyn1902: HPBK 550 & 595 via key.tsv; HPBK 483 & 599 via key_sysb.tsv)."""
+"""Adapter for docs/_replay.py: key replay for zebid1898 (HPBK 688 via key_688.tsv, the 1898 reversible-pair table rebuilt from HPBK 687). Split from mabeyn1898 in the round-31 review; the HPBK 772 (System A) part moved to mabeyn1901."""
 import os
 import re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DIVIDED = False
 POLYPHONY = {
-    "54": ["dh"],
+    "61": ["ka"],
+    "16": ["da"],
+    "84": ["gh"],
+    "21": ["ji"],
+    "25": ["ch"],
+    "99": ["ya"],
 }
 SOURCES = {
-    "key": "key.tsv + key_sysb.tsv",
-    "transcription": "transcription_v1.txt + transcription_483.txt + transcription_599.txt",
+    "key": "key_688.tsv",
+    "transcription": "transcription_688.txt",
     "reading": "reading.md",
 }
-SHEET_SHIFTS = {"HPBK_550": ("E2", 18), "HPBK_595": ("E1", 0)}
 
 OTTOMAN_TO_ASCII = {
     "ا": "al", "آ": "al", "ب": "ba", "پ": "pa", "ت": "ta", "ث": "th",
@@ -85,18 +89,15 @@ def _load_key(fname):
 
 
 def mechanical():
-    key_sysa = _load_key("key.tsv")
-    key_sysb = _load_key("key_sysb.tsv")
+    key_688 = _load_key("key_688.tsv")
     out = []
-    # 1. HPBK 550 & 595 (System A)
-    with open(os.path.join(HERE, "transcription_v1.txt"), encoding="utf-8") as fh:
+    # 2. HPBK 688 (1898 reversible-pair homophonic 2-digit cipher)
+    with open(os.path.join(HERE, "transcription_688.txt"), encoding="utf-8") as fh:
         for line in fh:
             line = line.strip()
             if not line or line.startswith("#"):
                 continue
             lid, rest = line.split(" ", 1)
-            sheet = "_".join(lid.split("_")[:2])
-            ed, delta = SHEET_SHIFTS[sheet]
             units = []
             for m in re.finditer(r"\{([^}]+)\}|(\S+)", rest):
                 if m.group(1) is not None:
@@ -105,37 +106,13 @@ def mechanical():
                         units.append((None, asc))
                 else:
                     tok = m.group(2)
-                    if _is_raw_sysa(tok):
-                        canon = _shift_base9(tok, ed, delta)
-                        units.append((canon, key_sysa.get(canon)))
+                    if tok.isdigit():
+                        units.append((tok, key_688.get(tok)))
                     else:
                         asc = _to_ascii(tok)
                         if asc:
                             units.append((None, asc))
             out.append((lid, [units]))
-    # 2. HPBK 483 & 599 (System B)
-    for fn in ("transcription_483.txt", "transcription_599.txt"):
-        with open(os.path.join(HERE, fn), encoding="utf-8") as fh:
-            for line in fh:
-                line = line.strip()
-                if not line or line.startswith("#"):
-                    continue
-                lid, rest = line.split(" ", 1)
-                units = []
-                for m in re.finditer(r"\{([^}]+)\}|(\S+)", rest):
-                    if m.group(1) is not None:
-                        asc = _to_ascii(m.group(1))
-                        if asc:
-                            units.append((None, asc))
-                    else:
-                        tok = m.group(2)
-                        if tok.isdigit():
-                            units.append((tok, key_sysb.get(tok)))
-                        else:
-                            asc = _to_ascii(tok)
-                            if asc:
-                                units.append((None, asc))
-                out.append((lid, [units]))
     return out
 
 

@@ -1,20 +1,9 @@
 <!-- measure: cipher_markup=⟦⟧ -->
-# Reading — Catalogue No. 2575 (`mabeyn1898`, `HPBK 772` & `HPBK 688`)
+# Reading — `zebid1898`: Abdullah Pasha (Zebid) to the Yemen vilayet, HPBK 688 (18 Dec 1898)
+
+Moved here from `mabeyn1898` in the round-31 review (one key, one folder); text unchanged.
 
 Conventions: clear Ottoman headers, dates, body phrases, and signatures appear unmarked outside `⟦...⟧`; enciphered Ottoman words appear inside `⟦...⟧` with enciphered grammatical suffixes attached to their host stem (word-level grouping, zero silent emendations). Every unread or truncated code stays visibly marked `[?code]`, editorial supplies/emendations appear inside `[...]`, and unconstruing runs stay bracketed; any cipher word containing `[`, `]`, or `?` counts as a `hole` under the round-28 read bar. On `HPBK 688`, polyphonous reversible pairs attested in contemporary glossed continuation sheet `HPBK 687` (`16/61 = د/ك`, `84 = ع/غ`, `21 = ح/ج`, `25 = خ/چ`, `99 = ء/ئ`) are declared in `replay.py` `POLYPHONY` and verified by `docs/_replay.py --check`.
-
-## HPBK 772 (18 Dec 1898 / 6 Kanun-i evvel 1314; System A Ed.1 `Sems-i sabah` `+0`)
-
-- **HPBK_772_L00:** عن يلديز في ٦ كانون اول ٣١٤ ٧ يمنه وصول عدد ٢٧ ٥٢٤٩ يمن ولايتنه
-- **HPBK_772_L01:** ج ٦ كانون اول ٣١٤ شمس صباح ⟦شقي⟧ ⟦معهودك⟧ ⟦دخالت⟧
-- **HPBK_772_L02:** و ⟦[?2639]دن⟧ ⟦امتناع⟧ ايلديكي عرض و اشعار والالرندن اكلاشلمش و كندوسنك
-- **HPBK_772_L03:** ⟦دردستي⟧ ⟦لازمهدن⟧ بولنمسنه نظراً ⟦قوه⟧
-- **HPBK_772_L04:** ⟦جبريه⟧ استعماليله ⟦[?E1_77629]ك⟧ ⟦[?E1_44229]⟧
-- **HPBK_772_L05:** ⟦الده⟧ ايدلمسي و ⟦ولايتجه⟧ ⟦امنيت⟧
-- **HPBK_772_L06:** و ⟦اسايشك⟧ تماميله ⟦تقرير⟧ ⟦تاسيس⟧ قلنمسي مقتضاي ارادهء
-- **HPBK_772_L07:** سنيهء جناب حضرت خلافتپناهيدن بولنديغي و مشيريت جليله يه ده تبليغ كيفيت ايدلديكي بيان اولنور اولبابده
-- **HPBK_772_L08:** سرياور حضرت شهرياري
-- **HPBK_772_L09:** تحسين
 
 ## HPBK 688 (18 Dec 1898 / 6 Kanun-i evvel 1314; 1898 Reversible-Pair 2-Digit Cipher, Key from `HPBK 687`)
 

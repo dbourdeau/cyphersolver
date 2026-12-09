@@ -1,6 +1,18 @@
 # Catalogue No. 2575 (`mabeyn1898`) — `HPBK 772` <-> `727` & `HPBK 688` <-> `687` (`18 Dec 1898`)
 
-Status: in progress (maintainer review, round 31, 9 Dec 2026: 101 of 109 cipher words, 0.927; 772 14/17 and 688 87/92, both read in part; 772 is System A and 688 the 1898 reversible-pair cipher, so the folder must be split before a write-up, see "Maintainer review (round 31)" at the end).
+Status: no write-up. Retired 9 Dec 2026 (round-31 review): split by key (one key, one folder) into `zebid1898` and `mabeyn1901`.
+
+## Retired 9 Dec 2026: where everything went
+
+- **HPBK 688** (Abdullah Pasha from Zebid, the 1898 reversible-pair table rebuilt from 687) went to `targets/zebid1898/`, which has its own page. It took `key_688.tsv`, `adjacent_key_687.md`, the transcription, the decode, the System B negative test, the 688 reading, translation, word audit and frames, and `verify_2575.py` as `verify_688.py`.
+- **HPBK 772** (System A, with its fair copy 727) went to `targets/mabeyn1901/sheets_550_595_772/` (the System A codebook), with its transcription, decode, `adjacent_plaintext_727.md`, reading, translation and word audit. It is decoded there with `mabeyn1901/key.tsv`; this folder's copy of the codebook was removed.
+- **Profile:** `profile.json` moved to `profile.pre-split.json`, so that the paper data count each telegram once. The two new profiles carry the documents, the solution steps and the outcome.
+- **Catalogue 2575:** the entry's status now names both folders.
+- The contributor's notes below are kept as they were at the split, as the record of the work (PRs #1571 and #1622, impossiblebearclaw with Google Gemini). File names in them refer to the folder before the split.
+
+---
+
+Old status line: Status: in progress (maintainer review, round 31, 9 Dec 2026: 101 of 109 cipher words, 0.927; 772 14/17 and 688 87/92, both read in part; 772 is System A and 688 the 1898 reversible-pair cipher, so the folder must be split before a write-up, see "Maintainer review (round 31)" at the end).
 
 - **Contributor's status (as submitted):** read in part — whole-target word-level coverage **`103/109` cipher words (`94.50%`)** across both sheets of Catalogue No. 2575 (`HPBK 772`: `14/17` = `82.35%`, `3` holes; `HPBK 688`: `89/92` = `96.74%`, `3` holes). Raw token coverage in `word_audit.tsv`: `380/386` (`98.45%`; `HPBK 772`: `23/26` = `88.46%`; `HPBK 688`: `357/360` = `99.17%`). Distinct open symbol types: `5` (`3` on `772` + `2` on `688`; `6` open token occurrences).
 - **Catalogue:** No. 2575 (`HPBK 772` five-digit System A sheet + contemporary fair copy `HPBK 727`; `HPBK 688` 1898 reversible-pair 2-digit sheet + contemporary glossed continuation `HPBK 687`; `HPBK 533` already moved to `hpbk1896`).
@@ -25,7 +37,7 @@ Status: in progress (maintainer review, round 31, 9 Dec 2026: 101 of 109 cipher 
 - **Whole-target word-level coverage (`profile.json`, Stage 09a under round-28 bar):** `101/109` cipher words (`0.9266`, `fraction_read_unit = "words"`): `HPBK 772` `14/17` (`0.8235`, `3` holes) + `HPBK 688` `87/92` (`0.9457`, `5` holes). Raw token coverage: `380/386` (`98.45%`).
 - **Mechanical replay (`docs/_replay.py --check`):** **`0` unmarked (`silent`) differences, `0` dropped words** across BOTH `HPBK 772` and `HPBK 688` (`replay.tsv`, `replay.json`; polyphonous pairs attested in `HPBK 687` declared in `POLYPHONY`).
 
-## Remaining gaps
+## Remaining gaps (at the split; now carried by the new folders)
 
 - one key, one folder: 772 (System A, `mabeyn1901`) and 688 (reversible-pair table of 687) share this folder - blocker: not-attempted; split 688/687 into its own target and 772 into the System A folder before any write-up (round-31 review)
 - `HPBK 772 L02 g1 (2639)` - blocker: open-codes; genuine 4-digit group in the telegraph ink (1-digit drop corresponding to `اطاعت` in `HPBK 727`), kept unread `[?2639]`.
@@ -33,7 +45,7 @@ Status: in progress (maintainer review, round 31, 9 Dec 2026: 101 of 109 cipher 
 - `HPBK 688 L06/L11 (51) & L13 (15)` - blocker: open-codes; 20x native-pixel audit confirms `٥١` (`51`) on `L06` (`كتشا[?51:ف]اتده` -> `ف`) and `L11` (`د[?51]رتن`, unclear) and `١٥` (`15`) on `L13` (`كچه[?15:م]ا` -> `م`); `0` occurrences on `HPBK 687` and direct conflict with strict `ab = ba` symmetry across all 14 attested pairs, so both stay open `[?51]` and `[?15]`.
 - `HPBK 688 L02 ([خونسج]) & L14 (تدا[ب]ير)` - blocker: no-key-material; Stage 09a 20x slip audit resolved `L16` `موكتد` -> `مشكوك` (`27->17`, `74->72`), confirmed `L14` clean parchment across `47 61 44 95 22` (1898 telegraphist drop of `ب` in `تدابير` -> `تدا[ب]ير`), and confirmed `L02` ink `25 27 64 24 12` (`[خونسج]`); both stay marked and counted as holes pending any archival clear draft.
 
-## Escalation
+## Escalation (at the split)
 
 - [x] siblings — Checked all sibling Koc University HPBK System A sheets (`mabeyn1901`, `mabeyn1902`, `HPBK 663`), tested `HPBK 688` against `hpbk1896/key.tsv`, and located `HPBK 686` (duplicate) and `HPBK 687` (glossed Page 2 continuation of `HPBK 688`).
 - [x] clear-pages — Transcribed contemporary fair copy `HPBK 727` (`adjacent_plaintext_727.md`) and contemporary glossed continuation `HPBK 687` (`adjacent_key_687.md`).
@@ -42,7 +54,7 @@ Status: in progress (maintainer review, round 31, 9 Dec 2026: 101 of 109 cipher 
 - [x] key-rebuild — Extended Edition 1 alphabetical bracketing across `14447`–`85323` and reconstructed the complete 1898 reversible-pair homophonic table `key_688.tsv`.
 - [x] retry — Audited all 26 groups of `HPBK 772` and all `360` tokens of `HPBK 688` at 15x/20x zoom and verified `0` silent and `0` dropped words across both sheets via `docs/_replay.py --check`.
 
-## Transcription doubts
+## Transcription doubts (at the split)
 
 - `38612` (`HPBK 772 L02 g3`) - read: `38612` (`E1_38612 = امتناع`, corrected from `28612`); checked: image, decode, transcription; 15x zoom shows the tall-hooked vertical stem of rik'a `٣` matching `37385`/`35531` and fitting `38586 اماله < 38612 امتناع < 38654 امنيت`.
 - `2639` (`HPBK 772 L02 g1`) - read: `2639` (kept open `[?2639]`); checked: image, decode, transcription; 15x zoom confirms clean empty paper before the 4-digit group (`corrections: 0`, matching `siblings_human_blind_v2.txt`); kept open.

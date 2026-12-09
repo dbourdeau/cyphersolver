@@ -5,7 +5,8 @@ import re
 HERE = os.path.dirname(os.path.abspath(__file__))
 DIVIDED = False
 POLYPHONY = {}
-SOURCES = {"key": "key.tsv", "transcription": "transcription_human.txt", "reading": "reading.md"}
+SOURCES = {"key": "key.tsv", "transcription": "transcription_human.txt + sheets_550_595_772/transcription_550_595.txt + sheets_550_595_772/transcription_772.txt", "reading": "reading.md + sheets_550_595_772/reading.md"}
+SRC = {"transcription": "transcription_human.txt", "reading": "reading.md"}
 
 OTTOMAN_TO_ASCII = {
     "ا": "al", "ب": "ba", "پ": "pa", "ت": "ta", "ث": "th",
@@ -45,10 +46,10 @@ def _load_key():
     return key
 
 
-def mechanical():
+def _mechanical_core():
     key = _load_key()
     out = []
-    with open(os.path.join(HERE, SOURCES["transcription"]), encoding="utf-8") as fh:
+    with open(os.path.join(HERE, SRC["transcription"]), encoding="utf-8") as fh:
         for line in fh:
             line = line.strip()
             if not line or line.startswith("#"):
@@ -72,9 +73,9 @@ def mechanical():
     return out
 
 
-def reading():
+def _reading_core():
     out = {}
-    with open(os.path.join(HERE, SOURCES["reading"]), encoding="utf-8") as fh:
+    with open(os.path.join(HERE, SRC["reading"]), encoding="utf-8") as fh:
         for line in fh:
             line = line.strip()
             if not line.startswith("- **HPBK_"):
@@ -91,4 +92,24 @@ def reading():
                 if asc:
                     words.append(asc)
             out[lid] = " ".join(words)
+    return out
+
+
+def _sheets():
+    """The System A sheets 550, 595 and 772 moved here in the round-31 review (sheets_550_595_772/)."""
+    import importlib.util
+    path = os.path.join(HERE, "sheets_550_595_772", "replay_sheets.py")
+    spec = importlib.util.spec_from_file_location("mabeyn1901_sheets", path)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+def mechanical():
+    return _mechanical_core() + _sheets().mechanical()
+
+
+def reading():
+    out = _reading_core()
+    out.update(_sheets().reading())
     return out

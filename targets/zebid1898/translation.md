@@ -1,12 +1,6 @@
-# English Translation — Catalogue No. 2575 (`mabeyn1898`, `HPBK 772` & `HPBK 688`)
+# English Translation — `zebid1898` (HPBK 688)
 
-Conventions: open code markers (`[?code]`) match `reading.md` verbatim. Both documents of Catalogue No. 2575 are translated in full below.
-
-## HPBK 772 (18 December 1898 / 6 Kanun-i evvel 1314)
-
-- **Header (`L00`):** From Yildiz, on 6 Kanun-i evvel [1]314 [18 Dec 1898]; received in Yemen on 7 [Kanun-i evvel]; count 27; [serial] 5249. To the Province of Yemen.
-- **Body (`L01–L07`):** Reply to 6 Kanun-i evvel [1]314. [Key indicator: *Sems-i sabah* (Edition 1, shift 0).] From Your Excellency's report and dispatch it has been understood that the notorious rebel has refused submission and `[?2639]`-from [corresponding to *itaatden*, "obedience", in `HPBK 727`]; and since his arrest is necessary, by employing coercive force, `[?E1_77629]`'s `[?E1_44229]` [being] captured, and security and public order throughout the province being completely established and consolidated, is required by the Imperial Decree of His Majesty the Caliph; and it is hereby communicated that the matter has also been notified to the Exalted Marshalcy [of the 7th Army]. In this matter.
-- **Signature (`L08–L09`):** Chief Aide-de-Camp [scribal slip in telegraph reception copy for First Secretary, *Serkatib*] of His Imperial Majesty, Tahsin.
+Moved here from `mabeyn1898` in the round-31 review; text unchanged. Open code markers (`[?code]`) match `reading.md` verbatim.
 
 ## HPBK 688 (18 December 1898 / 6 Kanun-i evvel 1314; Sheet 1 of Marshal Abdullah Pasa's Dispatch from Zebid)
 

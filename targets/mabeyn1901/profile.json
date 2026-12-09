@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "mabeyn1901",
-  "title": "Mabeyn-i Humayun to Yemen / 7th Army, System A: 12 telegrams in five-digit Base-9 code groups (Dec 1898 - Oct 1902, Koc University HPBK; catalogue 2647)",
+  "title": "Mabeyn-i Humayun to Yemen / 7th Army, System A: 15 telegram sheets in five-digit Base-9 code groups (Dec 1898 - Oct 1902, Koc University HPBK; catalogue 2647, with 550 and 595 from 2577 and 772 from 2575)",
   "documents": [
     {
       "id": "hpbk-system-a",
@@ -40,6 +40,117 @@
         "image_quality": "good",
         "notes": "Blind v1 transcription (591 tokens) frozen via RFC 3161 before Holdout slicing; Stage-08 Base-9 v2 updated 216/591 tokens after impossiblebearclaw spotted the Ottoman rik'a 2/3/4 shift; Stage-09 full 12-sheet (591/591 groups) sign-by-sign human paleographic review by impossiblebearclaw applied 84 further digit corrections (transcription_human.txt, 0 occurrences of digit 0). Stage-11 independent blind inter-rater check on 4 new siblings (550, 595, 772, 663; 680 aligned digits): 631/680 (92.79%) exact digits, 471/471 (100.0%) on non-2/3/4 digits, 0 zeros in both; bare duplicate 595 vs 600: 27/30 groups, 147/150 (98.0%) digits."
       }
+    },
+    {
+      "id": "hpbk-550",
+      "read": "read in part",
+      "shelfmark": "Koc University HPBK 550 (paired with contemporary fair copy HPBK 766; System A sheet of catalogue 2577)",
+      "date": "13 Apr 1902 (31 Mart 1318)",
+      "year": 1902,
+      "country": "Ottoman Empire",
+      "route": "Istanbul (Yildiz) -> Sanaa (Yemen vilayet / 7th Army)",
+      "places": {
+        "from": "Istanbul",
+        "to": "Sanaa"
+      },
+      "language": "Ottoman Turkish",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "Contemporary fair-copy decipherment HPBK 766 (31 Mart 1318) in Koc University HPBK, transcribed with token-by-token alignment in adjacent_plaintext_766_and_600.md.",
+        "partial": true
+      },
+      "length": {
+        "tokens": 28,
+        "distinct": 26,
+        "unit": "code groups",
+        "measured": true,
+        "file": "sheets_550_595_772/transcription_550_595.txt"
+      },
+      "transcription": {
+        "by": "mixed",
+        "source": "Native IIIF scans HPBK_550.jpg (2079x3418 px) and HPBK_766.jpg (2198x2862 px; frames.tsv)",
+        "corrections": 0,
+        "image_quality": "good",
+        "notes": "Raw diplomatic manuscript digits (no pre-shifted E2_ prefixes; all 28 five-digit groups match the 1902 form count '28 groups' and impossiblebearclaw's cold blind digit transcription 100%, 0 zeros); dual 4x passes transcribed all clear Ottoman text verbatim inside {...} and audited L05 g1 (85596) and g5 (55398) at 12x zoom."
+      }
+    },
+    {
+      "id": "hpbk-595",
+      "read": "read in part",
+      "shelfmark": "Koc University HPBK 595 (bare 7th Army duplicate of glossed HPBK 600; System A sheet of catalogue 2577)",
+      "date": "21 Feb 1901 (8 Subat 1316)",
+      "year": 1901,
+      "country": "Ottoman Empire",
+      "route": "Istanbul (Yildiz) -> Sanaa (7th Army Marshalcy)",
+      "places": {
+        "from": "Istanbul",
+        "to": "Sanaa"
+      },
+      "language": "Ottoman Turkish",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "Contemporary clerk interlinear glosses on Yemen Vilayet duplicate HPBK 600 (21 Feb 1901, mabeyn1901), transcribed and compared at 12x/15x zoom in adjacent_plaintext_766_and_600.md.",
+        "partial": true
+      },
+      "length": {
+        "tokens": 30,
+        "distinct": 28,
+        "unit": "code groups",
+        "measured": true,
+        "file": "sheets_550_595_772/transcription_550_595.txt"
+      },
+      "transcription": {
+        "by": "mixed",
+        "source": "Native IIIF scans HPBK_595.jpg (2064x3454 px) and HPBK_600.jpg (2054x3451 px; frames.tsv)",
+        "corrections": 0,
+        "image_quality": "good",
+        "notes": "Raw diplomatic manuscript digits (no pre-shifted E1_ prefixes; all 30 five-digit groups match impossiblebearclaw's cold blind pass 100%, 0 zeros); 12x/15x/20x zoom confirmed 2 genuine ink typos vs HPBK 600 (12866 vs 22866, 14314 vs 16314), proved 62774=شديده on both sheets, confirmed E1_14447=د & E1_14788=ي (فردينك, فراري), and resolved all 4 HPBK 600 L01-L02 proper-name glosses (E1_71912=قصيده, E1_15136=جي, E1_65526=ضيا, E1_43841=بك -> قصيده جي زاده ضيا جلبي سعيد بك)."
+      }
+    },
+    {
+      "id": "hpbk-772",
+      "read": "read in part",
+      "shelfmark": "Koc University HPBK 772 (paired with clear fair copy HPBK 727; System A sheet of catalogue 2575)",
+      "date": "18 Dec 1898 (6 Kanun-i evvel 1314)",
+      "year": 1898,
+      "country": "Ottoman Empire",
+      "route": "Istanbul (Yildiz) -> Sanaa (Yemen vilayet)",
+      "places": {
+        "from": "Istanbul",
+        "to": "Sanaa"
+      },
+      "language": "Ottoman Turkish",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "Contemporary fair-copy decipherment HPBK 727 (6 Kanun-i evvel 1314) in Koc University HPBK, transcribed verbatim with token-by-token alignment in adjacent_plaintext_727.md.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 26,
+        "distinct": 23,
+        "unit": "code groups",
+        "measured": true,
+        "file": "sheets_550_595_772/transcription_772.txt"
+      },
+      "transcription": {
+        "by": "mixed",
+        "source": "Native IIIF scans HPBK_772.jpg (2260x2881 px) and HPBK_727.jpg (2160x2896 px; frames.tsv)",
+        "corrections": 1,
+        "image_quality": "good",
+        "notes": "Raw diplomatic manuscript digits (no pre-shifted E1_/E2_ prefixes, 0 zeros). 25/26 cipher groups match impossiblebearclaw's cold blind digit transcription (siblings_human_blind_v2.txt, 2026-12-08); 1 correction applied at 15x zoom on L02 g3 (28612 -> 38612, tall-hooked rik'a 3 matching 37385/35531). Dual 4x passes transcribed all interspersed clear Ottoman text verbatim inside {...}."
+      }
     }
   ],
   "system": {
@@ -77,7 +188,7 @@
     "key_order": "alphabetical",
     "word_division": "kept",
     "sibling_key": "Four further 5-digit System A sheets in Koc HPBK (550 E2+18, 595 E1+0, 772 E1+0, 663 E2+18; 550 and 595 are already in catalogue 2577 and 772 in 2575, only 663 is new) decoded deterministically from pre-frozen key.tsv (56/140 sure); pre-registered HPBK 663 holdout RESULT_v2.json: 10/15 in-vocab, score 0.1786, z=8.78, 0/9,999 (NOT VALIDATED vs 0.205 bar); post-hoc (not in the frozen protocol) OOV Ed.2 reverse-alphabetical rho=-0.7911 (n=29, 0/9,999).",
-    "notes": "Pure cyclic Base-9 (mod 81) planetary shifts tied to 3 non-base headers (Ed.1 Zuhre-sabah 656 -18; Ed.2 Musteri-sabah 542/568 +12; Ed.2 Utarid-sabah 579/551/581 +18; base Sems-sabah 0 confirmed on 569). Pre-registered v1 Holdout: NOT VALIDATED (0.1317 < 0.1922 bar, z=7.68, 0/9,999). Post-hoc Base-9: max-over-81-shifts Holdout z=19.86 (0/9,999, Bonferroni 0.0081); constrained n>=2 key key_constrained.tsv (34 codes, 121/591 = 20.5%, bare 18/217 = 8.3%); Ed.2 n=1 interval test 57/82 (z=14.99, 0/9,999)."
+    "notes": "Pure cyclic Base-9 (mod 81) planetary shifts tied to 3 non-base headers (Ed.1 Zuhre-sabah 656 -18; Ed.2 Musteri-sabah 542/568 +12; Ed.2 Utarid-sabah 579/551/581 +18; base Sems-sabah 0 confirmed on 569). Pre-registered v1 Holdout: NOT VALIDATED (0.1317 < 0.1922 bar, z=7.68, 0/9,999). Post-hoc Base-9: max-over-81-shifts Holdout z=19.86 (0/9,999, Bonferroni 0.0081); constrained n>=2 key key_constrained.tsv (34 codes, 121/591 = 20.5%, bare 18/217 = 8.3%); Ed.2 n=1 interval test 57/82 (z=14.99, 0/9,999). Round-31 split: the System A sheets HPBK 550, 595 (catalogue 2577, from mabeyn1902) and 772 (catalogue 2575, from mabeyn1898) moved into sheets_550_595_772/ and are decoded with this folder's key.tsv (none of the nine values that differed between the folders' copies occurs on them)."
   },
   "conditions": {
     "prior_solution": {
@@ -237,6 +348,12 @@
       "kind": "verification",
       "what": "Round-31 maintainer review of PR #1629: replay reproduces (442 units, 0 unmarked), verify_2647.py passes, tools/holdout/check.py valid (the frozen v1/v2 files unchanged), profile valid. 325 of 474 cipher words (0.686), read in part; 149 holes, of them 95 open codes on the bare Edition 1 sheets 660, 563, 569 that more anchors could still close. The unified codebook adds values fitted on the fair copies 727 and 766 and on the 600 glosses (decodes of 772 and 550 are fitted, not tested). Corrected a stale NOTES line (E1_45664 تبليغ, E1_84534 امنيت, E1_37385 اسايش) to the key's values, as Brice Dudout pointed out on PR #1570.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "what": "Round-31 split by key (one key, one folder): moved the System A sheets HPBK 550 and 595 (from mabeyn1902) and 772 (from mabeyn1898) into sheets_550_595_772/ with git mv, with their fair-copy transcriptions (766, 600 notes, 727), readings, translations and word audits; replay.py now replays them with this folder's key.tsv (reproduces, 0 unmarked); verify_sheets.py carries the System A checks of the contributor's verify_2577.py and verify_2575.py. Counted per document: 550 19/21 and 595 19/21 (read by the short-text floor), 772 14/17 (read in part); target 377/533 = 0.7073. The contributor's solution steps for these sheets stay in mabeyn1902/profile.pre-split.json and mabeyn1898/profile.pre-split.json.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -245,13 +362,14 @@
     "method": "key recovered based on adjacent plaintext",
     "method_basis": "Recovered canonical zero-free Base-9 codebook entries and cyclic planetary page-shift laws from 8 Training sheets, validated blind on 4 Quarantined Holdout sheets, and verified sign-by-sign across all 12 sheets by impossiblebearclaw. Maintainer review: only the frozen v1 test is held-out (verdict NOT VALIDATED against its own bar, z=7.68 vs shuffled controls); the Base-9 key and its figures are post-hoc, 252 of 410 decoded tokens rest on single-occurrence codes and 151 are 1-2 letter particles.",
     "contribution": [
-      "transcription",
-      "key recovered"
+      "key extended or corrected",
+      "key recovered",
+      "transcription"
     ],
     "fraction_read_method": "measured",
-    "fraction_read_source": "Word-level count on reading.md via replay.json (#1521 basis): 474 cipher words (325 exact, 149 holes = 45 unread + 104 no-value) -> 325/474 = 0.6857 (denominator shifted from #1521's 496 to 474 as anchored grammatical suffixes and Page-16 spelled-out letters merged onto host words). Raw code-group coverage in word_audit.tsv is 442/591 (74.8%; bare 660/563/569: 80/217). docs/_replay.py --check reproduces the reading (0 silent, 0 dropped).",
+    "fraction_read_source": "Round-31 split (one key, one folder): the twelve sheets 325/474 (word count on reading.md via replay.json, #1521 basis) plus the System A sheets moved in from mabeyn1902 and mabeyn1898, counted on sheets_550_595_772/reading.md by cipher words inside the brackets: HPBK 550 19/21, HPBK 595 19/21 (each 2 holes, read by the short-text floor), HPBK 772 14/17 (3 holes). Together 377/533 = 0.7073. 595 is the same telegram as 600 (in the twelve), copied separately with two encipherer slips; it is counted as its own document. Earlier: Word-level count on reading.md via replay.json (#1521 basis): 474 cipher words (325 exact, 149 holes = 45 unread + 104 no-value) -> 325/474 = 0.6857 (denominator shifted from #1521's 496 to 474 as anchored grammatical suffixes and Page-16 spelled-out letters merged onto host words). Raw code-group coverage in word_audit.tsv is 442/591 (74.8%; bare 660/563/569: 80/217). docs/_replay.py --check reproduces the reading (0 silent, 0 dropped).",
     "fraction_read_unit": "words",
-    "fraction_read": 0.6857,
+    "fraction_read": 0.7073,
     "verification": [
       "statistical test"
     ],
@@ -272,6 +390,33 @@
         "role": "transcription",
         "date": "2026-12-07",
         "note": "Identified Ottoman rik'a 2/3/4 shift and completed full 12-sheet (591/591 groups, 84 corrections) sign-by-sign human paleographic review (transcription_human.txt)."
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "date": "1902-04-13",
+        "covers": "HPBK 550",
+        "note": "Contemporary fair-copy decipherment HPBK 766 (31 Mart 1318) in Koc University HPBK."
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "date": "1901-02-21",
+        "covers": "HPBK 595",
+        "note": "Contemporary interlinear clerk glosses on Yemen Vilayet duplicate HPBK 600 (mabeyn1901)."
+      },
+      {
+        "who": "impossiblebearclaw",
+        "role": "transcription",
+        "date": "2026-12-08",
+        "note": "Cold blind digit transcription of HPBK 772 (26 groups, 0 zeros) from native IIIF scan."
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "date": "1898-12-18",
+        "covers": "HPBK 772",
+        "note": "Contemporary fair-copy decipherment HPBK 727 (6 Kanun-i evvel 1314) in Koc University HPBK."
       }
     ],
     "key_file": [
@@ -301,6 +446,83 @@
           "date": "2026-12-07",
           "note": "Full 12-sheet (591/591 groups) sign-by-sign human paleographic verification against all native HPBK scans (transcription_human.txt)."
         }
+      },
+      {
+        "doc": "hpbk-550",
+        "label": "HPBK 550 (13 Apr 1902, System A)",
+        "transcription": "sheets_550_595_772/transcription_550_595.txt",
+        "decryption": "sheets_550_595_772/decode_550_595.txt",
+        "reading": "sheets_550_595_772/reading.md",
+        "reading_section": "HPBK 550",
+        "contemporary": "sheets_550_595_772/adjacent_plaintext_766_and_600.md",
+        "translation": "sheets_550_595_772/translation.md",
+        "state": "read",
+        "language": "ota",
+        "cipher_markup": "⟦⟧",
+        "cipher_words": 21,
+        "holes": 2,
+        "read_share": 0.9048,
+        "summary": "Yildiz Palace cipher telegram of 13 April 1902 approving transfer of Hudeyde customs revenues to Yemen Province and ordering joint administrative and tax-collection measures with the 7th Army Marshal.",
+        "reading_review": {
+          "grade": "B",
+          "by": "maintainer review, round 28 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-09",
+          "note": "Read reading.md HPBK 550 against adjacent_plaintext_766_and_600.md (the contributor's transcription of 766): the bracketed words follow 766 word for word (Hudeyde customs revenue left to Yemen, joint measures with the Marshal, temin-i idare); two open codes at L05; the four groups of L05 (سي يه چالشمسي اولمسي) are as the key gives them, 766 drops اولمسي. Follows the decipherment by construction (15 of 28 codes were fitted on 766). Scans not viewed (Koç image server not reachable from this session). Round 31: 19 of 21 cipher words, 2 holes (the two codes the 1902 clerk also left open); read by the short-text floor. Moved to mabeyn1901 (System A) in the round-31 split; reading unchanged.",
+          "reader_kind": "model",
+          "independent": true
+        },
+        "floor_used": true
+      },
+      {
+        "doc": "hpbk-595",
+        "label": "HPBK 595 (21 Feb 1901, System A)",
+        "transcription": "sheets_550_595_772/transcription_550_595.txt",
+        "decryption": "sheets_550_595_772/decode_550_595.txt",
+        "reading": "sheets_550_595_772/reading.md",
+        "reading_section": "HPBK 595",
+        "contemporary": "sheets_550_595_772/adjacent_plaintext_766_and_600.md",
+        "translation": "sheets_550_595_772/translation.md",
+        "state": "read",
+        "language": "ota",
+        "cipher_markup": "⟦⟧",
+        "cipher_words": 21,
+        "holes": 2,
+        "read_share": 0.9048,
+        "summary": "Yildiz Palace cipher telegram of 21 February 1901 to the 7th Army Marshalcy warning that escape means are being facilitated for prisoners Kasidecizade Ziya, Said, and Ferdi in Sanaa and ordering strict guarding.",
+        "reading_review": {
+          "grade": "A",
+          "by": "maintainer review, round 31 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-09",
+          "note": "Re-read against the glossed duplicate 600 (mabeyn1901) after PR #1613: L01-L02 now construe as قصيدهجي زاده ضيا جلبي سعيد بك (Kasideci-zade Ziya Celebi and Said Bey), the names in the catalogue title; the values come from the clerk's glosses on 600 as the contributor re-read them at 20x (not checked on the scan here). Two encipherer slips (12866, 14314) stay holes: 19 of 21 cipher words, read by the short-text floor (2 holes). Moved to mabeyn1901 (System A) in the round-31 split; reading unchanged.",
+          "reader_kind": "model",
+          "independent": true
+        },
+        "floor_used": true
+      },
+      {
+        "doc": "hpbk-772",
+        "label": "HPBK 772 (18 Dec 1898, System A)",
+        "transcription": "sheets_550_595_772/transcription_772.txt",
+        "decryption": "sheets_550_595_772/decode_772.txt",
+        "reading": "sheets_550_595_772/reading.md",
+        "reading_section": "HPBK 772",
+        "contemporary": "sheets_550_595_772/adjacent_plaintext_727.md",
+        "translation": "sheets_550_595_772/translation.md",
+        "state": "read in part",
+        "language": "ota",
+        "cipher_markup": "⟦⟧",
+        "cipher_words": 17,
+        "holes": 3,
+        "read_share": 0.8235,
+        "summary": "Yildiz Palace cipher telegram of 18 December 1898 ordering the arrest of a notorious rebel who refused submission in Yemen and the restoration of provincial security and order.",
+        "reading_review": {
+          "grade": "B",
+          "by": "maintainer review, round 28 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-09",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Read reading.md HPBK 772 against adjacent_plaintext_727.md: follows the fair copy (the rebel refuses obedience, his arrest by force, security in the province), three open groups (the 4-digit 2639 and the two words at the illegible spot in 727). 8 of the 26 groups were fitted on 727 alone, so the agreement is by construction. Scans not viewed. Moved to mabeyn1901 (System A) in the round-31 split; reading unchanged."
+        }
       }
     ],
     "notes": "Post-hoc human-verified Base-9 Class-A edition (269 anchored codes, 410/591 = 69.4%, bare 54/217 = 24.9%); constrained n>=2 key_constrained.tsv (34 codes, 121/591 = 20.5%). Pre-registered holdouts (all check.py valid): RESULT_v1.json NOT VALIDATED (0.1317 < 0.1922, z=7.68, 0/9,999); RESULT_v2.json on unseen HPBK 663 NOT VALIDATED (0.1786 < 0.205, 10/15 in-vocab, z=8.78, 0/9,999); RESULT_v2_constrained.json NOT VALIDATED (5/5 in-vocab, z=2.89, 410/9,999, p=0.041); post-hoc HPBK 663 OOV Ed.2 reverse-alphabetical rho=-0.7911 (n=29, 0/9,999).",
@@ -326,12 +548,62 @@
         "item": "HPBK 660, 563, 569 bare Edition 1 sheets",
         "blocker": "open-codes",
         "detail": "no interlinear gloss and no clear fair copy in the 239-item HPBK archive; key from other sheets only"
+      },
+      {
+        "item": "HPBK 550 L05 g5-g6 (55398 -> E2_75398, 86963 -> E2_16963)",
+        "blocker": "open-codes",
+        "detail": "55398 (E2_75398) was left open as (55398) (توجيه مفتوح) by the 1902 clerk in HPBK 766; 20x zoom confirms both 550 L05 and 766 L04 read عرض جواب (no ه on عرض), so 86963 sits before عرض as an unanchored Page-16 suffix on open E2_75398"
+      },
+      {
+        "item": "HPBK 595 L01 g1 (12866) & L02 g5 (14314)",
+        "blocker": "open-codes",
+        "detail": "genuine single-digit ink transmission typos on HPBK 595 relative to duplicate HPBK 600 (22866=صنعا and 16314=لري); annotated as unread holes [?E1_12866:صنعا] and [?E1_14314:لري]"
+      },
+      {
+        "item": "HPBK 772 L02 g1 (2639)",
+        "blocker": "open-codes",
+        "detail": "genuine 4-digit group in ink (1-digit drop corresponding to itaat in HPBK 727)"
+      },
+      {
+        "item": "HPBK 772 L04 g3 & g5 (E1_77629, E1_44229)",
+        "blocker": "illegible",
+        "detail": "20x zoom on HPBK 727 L02 confirms the cursive phrase between استعماليله and الده is not securely legible; kept open rather than guessed"
       }
     ],
     "codes_open": {
-      "open": 156,
-      "total": 591,
-      "tokens_open": 149
-    }
+      "open": 162,
+      "total": 675,
+      "tokens_open": 156
+    },
+    "parts": [
+      {
+        "label": "HPBK 542, 551, 560, 563, 565, 568, 569, 579, 581, 600, 656, 660 (the twelve System A sheets of catalogue 2647)",
+        "records": "transcription_human.txt, reading.md",
+        "method": "key recovered based on adjacent plaintext",
+        "extent": "partial",
+        "basis": "325/474 cipher words; codebook rebuilt from clerk glosses and fair copies on 8 training sheets and tested on 4 held-out sheets (pre-registered v1 not validated, see NOTES)."
+      },
+      {
+        "label": "HPBK 550 (13 Apr 1902, System A Ed.2 Utarid-sabah +18)",
+        "records": "HPBK 550 aligned to contemporary fair copy HPBK 766",
+        "method": "read from existing decipherment",
+        "extent": "partial",
+        "basis": "26/28 groups (19/21 cipher words = 0.9048) decoded (10 pre-existing in mabeyn1901, 1 cross-confirmed on HPBK 579/732, 15 fitted solely from HPBK 766); 2 groups remain open (E2_75398 marked open by the 1902 clerk in HPBK 766, and adjacent E2_16963)."
+      },
+      {
+        "label": "HPBK 595 (21 Feb 1901, System A Ed.1 Sems-i sabah +0)",
+        "records": "HPBK 595 bare 7th Army duplicate of glossed HPBK 600",
+        "method": "read from existing decipherment",
+        "extent": "partial",
+        "basis": "28/30 groups (19/21 cipher words = 0.9048) decoded mechanically via the synced Edition 1 key (Stage-09 20x audit on HPBK 600 L01-L02 fixed قصيده جي زاده ضيا جلبي سعيد بك; 0 non-construing names remain); only the 2 genuine single-digit ink typos vs HPBK 600 (12866 and 14314) remain as unread holes."
+      },
+      {
+        "label": "HPBK 772 (18 Dec 1898, System A Ed.1 Sems-i sabah +0)",
+        "records": "HPBK 772 aligned to contemporary fair copy HPBK 727",
+        "method": "read from existing decipherment",
+        "extent": "partial",
+        "basis": "23/26 groups (14/17 cipher words = 0.8235) decoded deterministically (7 pre-existing/refined including E1_14788=ي, 8 cross-confirmed on HPBK 563/569, 8 fitted solely from HPBK 727); 3 groups stay open (2639, E1_77629, E1_44229)."
+      }
+    ]
   }
 }
