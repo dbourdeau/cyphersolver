@@ -3530,6 +3530,11 @@ PAGES = [
          blurb='Twenty-seven cipher telegrams between the Colombian Ministry of War and the military chief of the Amazonas in the weeks after the Peruvian seizure of Leticia, all in the Ministry&rsquo;s own weekday key of 1931. Brice Dudout deciphered them with that key, tested against two contemporary clears: 1306 of 1340 cipher words read. Telegrams of the same files in three other keys have their own folders.',
          quote='gunboats, Bofors ammunition and the move to Cauca&yacute;a',
          rights='Telegrams: Archivo General de la Naci&oacute;n Colombia, Fondo Amadeo Rodr&iacute;guez Vergara, GARV..2.2.4, 2.3.1, 2.3.2, 2.4.1; reading by Brice Dudout, Europe chiffr&eacute;e'),
+    dict(slug='leticia1932-clave2', label='Leticia telegrams in Clave No. 2, 1932', year='1932', y=1932.8, place='Bogot&aacute; &harr; Puerto As&iacute;s', st='solved', stt='known key applied',
+         title='Leticia telegrams in the War Ministry&rsquo;s Clave No. 2, October&ndash;November 1932',
+         blurb='Nine telegrams between the Colombian Ministry of War and General Amadeo Rodr&iacute;guez at Puerto As&iacute;s during the Leticia crisis, in the Ministry&rsquo;s transposition Clave No. 2: the clear written in rows of twenty letters and read down and up each pair of columns. Brice Dudout deciphered them with the key sheet and its worked example kept in the same files: 302 of 306 cipher words read. They ask for a state of siege, pass on decrees and orders for provisions, and report two soldiers drowned after the shock of an electric eel.',
+         quote='&ldquo;the accident was caused by an electric eel called &lsquo;tembl&oacute;n&rsquo;&rdquo;',
+         rights='Telegrams: Archivo General de la Naci&oacute;n Colombia, Fondo Amadeo Rodr&iacute;guez Vergara, GARV..2.3.1, 2.3.2, 2.4.1, 3.1.4 (images not reproduced); reading by Brice Dudout, Europe chiffr&eacute;e'),
     dict(slug='goldbar', label='Gold bars', year='1933', y=1933, place='Shanghai', st='found', stt='no message',
          title='The Chinese gold bar cryptograms, Shanghai 1933',
          blurb='Sixteen Latin-letter strings stamped on seven bars said to certify $300,000,000. They contain almost exactly ten of every letter: chi-squared 1.25 against uniform where random sampling predicts 25, a flatness no encryption of a natural-language text can produce. Not a cipher: the letters were counted out by hand and there is no message.',
@@ -4335,6 +4340,7 @@ IMAGES['dormer1694'] = None
 IMAGES['casimir1629'] = None
 IMAGES['jablonski1705'] = None
 IMAGES['leticia1932'] = None
+IMAGES['leticia1932-clave2'] = None
 IMAGES['hatzfeldt1641'] = None
 IMAGES['olivares1626'] = None
 IMAGES['nassau1620'] = None
