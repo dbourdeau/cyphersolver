@@ -21,7 +21,7 @@
    "length": {
     "tokens": 11,
     "distinct": "unknown",
-    "unit": "words",
+    "unit": "mixed",
     "measured": true,
     "file": "transcription_1905.txt"
    },
@@ -33,7 +33,7 @@
    },
    "plaintext": {
     "location": [
-     "none found"
+     "none"
     ],
     "source": "No decode in CDLIV.2a.1905.12.1-12.110."
    }
@@ -56,7 +56,7 @@
    "length": {
     "tokens": 34,
     "distinct": "unknown",
-    "unit": "words",
+    "unit": "mixed",
     "measured": true,
     "file": "transcription_1905.txt"
    },
@@ -91,7 +91,7 @@
    "length": {
     "tokens": 48,
     "distinct": "unknown",
-    "unit": "words",
+    "unit": "mixed",
     "measured": true,
     "file": "transcription_1905.txt"
    },
@@ -132,12 +132,12 @@
    "kinds": [
     "names",
     "places",
-    "securities",
     "phrases",
-    "numbers"
+    "common words"
    ]
   },
-  "notes": "No codebook found. key_frozen.tsv: 109 code words from glossed telegrams 1905.12.10, 12.17, 12.22, 12.34, 12.35, 12.41, 12.53, 12.81, 12.88 and 1906.9.9/9.10. key.tsv: the 41 distinct code words of 12.86 and 12.106 (5 tokens also in the frozen key)."
+  "notes": "No codebook found. key_frozen.tsv: 109 code words from glossed telegrams 1905.12.10, 12.17, 12.22, 12.34, 12.35, 12.41, 12.53, 12.81, 12.88 and 1906.9.9/9.10. key.tsv: the 41 distinct code words of 12.86 and 12.106 (5 tokens also in the frozen key). Nomenclator kinds also cover securities and numbers (e.g. amtsname = 250,000), which the schema has no word for.",
+  "distinct_symbols": "unknown"
  },
  "conditions": {
   "prior_solution": {
@@ -196,6 +196,11 @@
    "kind": "reading",
    "what": "Remaining code values set by aligning 12.86 with 12.87 doc. 1 and 12.106 with 12.102; 12.31 has no decode in the file and stays unread.",
    "result": "partial"
+  },
+  {
+   "kind": "verification",
+   "what": "Maintainer review (round 28): profile made valid; read share recounted on code words only (45/53 = 0.849); the readings of 12.86 and 12.106 read as sentences from the reading files (CEHM images not reachable from the review, proxy 403); method kept as read from existing decipherment; held in progress because the searches for a decode of 12.31 are not done.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -208,9 +213,9 @@
    "key recovered",
    "catalogue correction"
   ],
-  "fraction_read": 0.914,
+  "fraction_read": 0.849,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Telegram units of the three records: 12.86 34/34, 12.106 47/48 (agrefant open), 12.31 4/11 (clear words only) = 85/93 = 0.914; by document, 2 of 3 read (12.86, 12.106), 12.31 not read.",
+  "fraction_read_source": "Cipher (code) words only, maintainer recount (round 28): 12.86 22/22, 12.106 23/24 (agrefant open), 12.31 0/7 (stralings, headland, heedman, salzhecht, rogueship, scidarum, sestermos; its clear words wires, has, petits bleus are not counted) = 45/53 = 0.849. Contributor's count by telegram units, clear words included: 85/93 = 0.914. By document, 2 of 3 read.",
   "verification": [
    "contemporary decipherment",
    "matched control",
@@ -239,8 +244,8 @@
    },
    {
     "who": "dudout",
-    "role": "key",
-    "note": "Speyer code key frozen from other glossed telegrams of the fund (109 code words); preregistered held-out test 5/5",
+    "role": "verification",
+    "note": "Speyer code key frozen from other glossed telegrams of the fund (109 code words); preregistered held-out test 5/5 (checks that the contemporary decodes are the decodes of these telegrams)",
     "date": "2026-12-09"
    },
    {
@@ -284,14 +289,18 @@
      "note": "Independent blind check against the CEHM images: every word of both code telegrams (12.86, 34 units; 12.106, 48 units) matches the transcription, and the token-by-token alignments with the contemporary decodes 12.87 doc. 1 and 12.102 are exact (same place, date and sender; plain words in step; repeated code words consistent). The only open point, agrefant (decoded \"24 (?)\" by the 1905 clerk), is correctly left unresolved."
     },
     "read_share": 0.979
+   }
+  ],
+  "gaps": [
+   {
+    "item": "12.31 (3 Apr 1905), 7 code words",
+    "blocker": "not-attempted",
+    "detail": "no decode in 12.1-12.110 and no code word in the frozen key; the codebook is not in the fund (no-key-material for the code itself), but the searches the contributor lists are not done: file 1905.14 (Camacho), 12.33, Speyer's letters of April 1905, Limantour's reply"
    },
    {
-    "doc": "31",
-    "label": "Speyer & Co. to Limantour, New York, 3 Apr 1905 (11 words, 'petits bleus')",
-    "transcription": "transcription_1905.txt",
-    "language": "en",
-    "state": "not read",
-    "note": "No decode in CDLIV.2a.1905.12.1-12.110 and no code word in the frozen key; only the clear words wires, has, petits bleus."
+    "item": "12.106, agrefant (a figure before 'thirty one thirty seconds' pence)",
+    "blocker": "no-key-material",
+    "detail": "the 1905 decoder himself wrote '24 (?)'; the code word occurs nowhere else in the fund as far as searched"
    }
   ]
  }
