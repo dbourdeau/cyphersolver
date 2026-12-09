@@ -14,23 +14,31 @@ _atlas = None
 def _load():
     global _land, _atlas
     if _land is None:
-        from shapely.geometry import Polygon, MultiPolygon
-        from shapely import make_valid
-        parts = []
-        for p in json.loads((HERE / '_land50.json').read_text(encoding='utf-8')):
-            g = make_valid(Polygon(p[0], p[1:]))
-            parts += [x for x in getattr(g, 'geoms', [g]) if x.geom_type == 'Polygon']
-        _land = MultiPolygon(parts)
+        _land = json.loads((HERE / '_land50.json').read_text(encoding='utf-8'))      # polygons: [exterior, hole, ...] of [lon, lat]
         _atlas = json.loads((HERE / 'atlas.json').read_text(encoding='utf-8'))
     return _land, _atlas
 
 
-def _path(poly, proj):
-    d = []
-    for r in [poly.exterior] + list(poly.interiors):
-        pts = [proj(x, y) for x, y in r.coords]
-        d.append('M' + 'L'.join(f'{x:.1f},{y:.1f}' for x, y in pts) + 'Z')
-    return ''.join(d)
+def _clip(ring, x0, y0, x1, y1):
+    """Sutherland-Hodgman against a box; enough for filling land, and needs no geometry library."""
+    def side(pts, inside, cut):
+        out = []
+        for i, cur in enumerate(pts):
+            prev = pts[i - 1]
+            if inside(cur):
+                if not inside(prev): out.append(cut(prev, cur))
+                out.append(cur)
+            elif inside(prev): out.append(cut(prev, cur))
+        return out
+    def cx(x):
+        return lambda a, b: (x, a[1] + (b[1] - a[1]) * (x - a[0]) / (b[0] - a[0]))
+    def cy(y):
+        return lambda a, b: (a[0] + (b[0] - a[0]) * (y - a[1]) / (b[1] - a[1]), y)
+    for inside, cut in ((lambda q: q[0] >= x0, cx(x0)), (lambda q: q[0] <= x1, cx(x1)),
+                        (lambda q: q[1] >= y0, cy(y0)), (lambda q: q[1] <= y1, cy(y1))):
+        ring = side(ring, inside, cut)
+        if not ring: return []
+    return ring
 
 
 def snippet(slug):
@@ -54,17 +62,18 @@ def snippet(slug):
     H = W * (hlat * 2) / (hlon * 2 * k)
     sx, sy = W / (lon1 - lon0), H / (lat1 - lat0)
     proj = lambda x, y: ((x - lon0) * sx, (lat1 - y) * sy)
-    from shapely.geometry import box
-    clip = box(lon0 - 1, max(lat0 - 1, -90), lon1 + 1, min(lat1 + 1, 90))
-    sel = []
-    for p in land.geoms:
-        if not p.intersects(clip): continue
-        c = p.intersection(clip)
-        sel += list(c.geoms) if hasattr(c, 'geoms') else [c]
-    landd = ''.join(_path(p, proj) for p in sel if p.geom_type == 'Polygon')
+    box = (lon0 - 1, max(lat0 - 1, -90), lon1 + 1, min(lat1 + 1, 90))
+    d = []
+    for poly in land:
+        for r in poly:
+            xs = [q[0] for q in r]; ys = [q[1] for q in r]
+            if max(xs) < box[0] or min(xs) > box[2] or max(ys) < box[1] or min(ys) > box[3]: continue
+            c = _clip([tuple(q) for q in r], *box)
+            if len(c) > 2: d.append('M' + 'L'.join(f'{x:.1f},{y:.1f}' for x, y in (proj(*q) for q in c)) + 'Z')
+    landd = ''.join(d)
     out = [f'<figure class="mapsnip"><a href="atlas.html#slug={slug}" aria-label="Where these letters travelled: open them on the Atlas">'
            f'<svg viewBox="0 0 {W} {H:.0f}" role="img" aria-label="Map of the routes of this write-up&rsquo;s letters"><rect class="ms-sea" width="{W}" height="{H:.0f}"/>'
-           f'<path class="ms-land" d="{landd}"/>']
+           f'<path class="ms-land" fill-rule="evenodd" d="{landd}"/>']
     for (a, b), n in routes.items():
         (x0, y0), (x1, y1) = proj(places[a][1], places[a][0]), proj(places[b][1], places[b][0])
         dx, dy = x1 - x0, y1 - y0; d = math.hypot(dx, dy)
