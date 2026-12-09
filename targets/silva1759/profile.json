@@ -39,7 +39,7 @@
   "types": [
    "undetermined"
   ],
-  "summary": "Per line: a margin letter, a graphic prefix, numerals (including zero runs), short syllables or digit-split Latin words, and a right-hand Latin catchword, across seven sections (Maim, Maim Reverso, Goa, Lx.a, Franca, Hispanha, Inglaterra) with Prova blocks; the clear text cites the margin letters as references ('Letra D (vide Maim)'). System open: a code or nomenclator is the main hypothesis. A 1-to-1 Portuguese substitution on the digit stream gave nothing against matched synthetic controls that recover 60-64% on average (contributor's figures, not re-run).",
+  "summary": "Per line: a margin letter, a graphic prefix, numerals (including zero runs), short syllables or digit-split Latin words, and a right-hand Latin catchword, across seven sections (Maim, Maim Reverso, Goa, Lx.a, Franca, Hispanha, Inglaterra) with Prova blocks; the clear text cites the margin letters as references ('Letra D (vide Maim)'), and Maim Reverso repeats Maim clauses without their catchwords. System open: a code or nomenclator is the main hypothesis. Substitution tests are underdetermined: cardinality-matched synthetic controls (homophonic K=89/61, 9-symbol) recover 0/20 (PR #1611, re-run).",
   "symbol_kind": "digits and letters",
   "key_order": "unknown",
   "word_division": "unknown",
@@ -75,10 +75,10 @@
    "order-4 character LM simulated annealer (pt-modern, la-letters) with matched synthetic positive controls",
    "Giuseppe Marino (2023) Hispania 83(274) e036 (Bernardo de Angelis RAH key)"
   ],
-  "sessions": 2,
+  "sessions": 3,
   "first_date": "2026-12-08",
   "last_date": "2026-12-09",
-  "human_role": "impossiblebearclaw ran the tests, transcribed ff. 33r-34v with an LLM from the images, and reported both (issue #1493, PR #1515); the project filed and reviewed the reports without re-running the controls or checking the transcription against the scans.",
+  "human_role": "impossiblebearclaw ran the tests, transcribed ff. 33r-34v with an LLM from the images, and reported both (issue #1493, PRs #1515, #1611); the project filed and reviewed the reports, re-ran the PR #1611 control script (figures reproduce), and has not checked the transcription against the scans.",
   "models": [
    "Google Gemini"
   ]
@@ -195,13 +195,19 @@
    ],
    "what": "Settled F03 (continuous 876341502 with internal 0/inf loop extracted into zero_blocks), M06 (graphic J prefix and + separator), and MR03 (001 in block row) on 12x crops; documented full Maim (M01-M09) <-> Maim Reverso (MR01-MR07) interleaved clause serialization (MR01=M01+M03+M05, MR02=M02[Letra D]+M04, MR03=M06+M09, MR04=M08, MR05-07=margin index) and mapped clear-text Letra D/I B/E references to M02, G01/G06, and L05 (6/6 Vide Literam pointers external).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Project review of PR #1611 (round 30). Re-ran reproduce_controls.py --full (39 s): every figure in the PR reproduces exactly (e.g. plain_149 PT 1-to-1 8/20, mean 0.571; decomposed_207 LA 1-to-1 13/20, mean 0.725; homophonic K=89/61 and 9-symbol 0/20); token_streams.tsv reproduces from diplomatic_rows.tsv (149/89, 207/61, 143/9, 84/9). Reading of the controls corrected: the 1-to-1 controls encipher 149/207/143-letter passages with 18-22 cipher types, while the real streams have 89, 61 and 9 types, so they are matched in length only; a 1-to-1 letter substitution of these streams is excluded by cardinality (89 and 61 types are too many, 9 too few), and the 1-to-1 pass rates carry no weight on this document. The cardinality-matched controls (homophonic K=89/61, 9-symbol) recover 0/20: substitution tests on this stream remain underdetermined, no negative result. The bijective search starts from the top-K corpus letters and can never assign a letter outside them (small bias in favour of the controls). Fixes: reproduce_controls.py no longer writes to the repository's data/ folder by default; verify_2261.py no longer freezes NOTES.md and profile.json (maintainer-edited records), keeping the append-only check on solution[:11]. Not checked here (BND host refused by this session's proxy): the 12x crops, the 443-folio CONTEM sweep and the removal slip; frames.tsv labels pba-614_0066 'f. 32v (boundary)' (766x443 px), which does not fit 'ff. 31-32 removed' with the slip on 0065. The Maim / Maim Reverso alignment and the clause references (D -> M02, I B -> G01/G06, E -> L05) check out against diplomatic_rows.tsv; two of the six 'Vide Literam' notes point to symbols that do occur on these pages ('inf in 8': margin 8 of L02/L04; 'O in G e tandem L': margins G of M07 and L of H01), so 'all 6/6 external' is not supported. In the alignment, M06 '+' stands where MR03 has '001', so '+' may be a cipher sign rather than a separator. Outcome unchanged: not solved, attempt open.",
+   "result": "partial"
   }
  ],
  "outcome": {
   "class": "not read",
   "key": "none",
   "method": "not solved",
-  "method_basis": "No key, crib or decipherment. Full four-page transcription filed; catchword-as-plaintext, de Angelis comparison (via Marino 2023), acrostic, Prova arithmetic, Monita Secreta and substitution tests (matched synthetic controls reported, not re-run) gave nothing. External codebook and BNP COD. 10566//3 open.",
+  "method_basis": "No key, crib or decipherment. Full four-page transcription filed; catchword-as-plaintext, de Angelis comparison (via Marino 2023), acrostic, Prova arithmetic, Monita Secreta and substitution tests gave nothing; the substitution controls (reproduce_controls.py, re-run) are underdetermined at matched cardinality, so they give no negative result. External codebook and BNP COD. 10566//3 open.",
   "contribution": [
    "transcription"
   ],
@@ -214,6 +220,15 @@
    {
     "item": "BNP COD. 10566//3 (Faro college 1759 Cifra de Nomes antigos) and Catalogue #2267 (BNP COD. 2356, Goa Vedor da Fazenda 1745-49), not digitised on BND",
     "blocker": "needs-physical-access"
+   },
+   {
+    "item": "Maim / Maim Reverso parallel ('Pro Reverço ad Conversum') and the Prova blocks as levers on the code system (what the reversal does to digits, zeros and syllables)",
+    "blocker": "not-attempted"
+   },
+   {
+    "item": "Second reader check of transcription_v1.txt / diplomatic_rows.tsv against the scans, and of the PBA. 614 sibling sweep and removal slip (frames.tsv labels pba-614_0066 'f. 32v')",
+    "blocker": "not-attempted",
+    "detail": "BND image host refused by the review session's proxy"
    }
   ],
   "credits": [

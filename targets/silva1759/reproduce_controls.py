@@ -286,7 +286,11 @@ def main() -> int:
     if args.full:
         lang_root = find_lang_root(args.lang_root)
         res = run_benchmark(streams, lang_root, n_passages=20, n_shuf=20, iters=1800)
-        out_p = pathlib.Path(args.out_json) if args.out_json else (HERE.parent.parent / "data" / "stage08_controls_repro.json")
+        # Round-30 review: no default file under the repository's data/ folder; print unless --out-json is given.
+        if not args.out_json:
+            print(json.dumps(res, indent=2, ensure_ascii=False))
+            return 0
+        out_p = pathlib.Path(args.out_json)
         out_p.parent.mkdir(parents=True, exist_ok=True)
         out_p.write_text(json.dumps(res, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
         print(f"Wrote {out_p} (alphabets: {res['alphabets']})")
