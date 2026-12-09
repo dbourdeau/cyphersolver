@@ -17,7 +17,7 @@
      "target": "**Fabian von Fersen (Malmö) → Karl XI**, two cipher letters, Riksarkivet, letters to the King from Skåne, Halland and Blekinge, SE/RA/1134/12/1/7 (R0003389), images 00369-00371 and 00367-00368 (catalogue 5786 and 5787, removed; contributed by Viktor Kvant, issue #1566; no DECODE record found in the vetting)",
      "date": "4 and 9 June 1677",
      "landed": "9 Dec 2026",
-     "extent": "complete (0.958 of 252 and 0.968 of 90 cipher words)",
+     "extent": "complete (0.958 and 0.968: 252 of 263 and 90 of 93 cipher words)",
      "result": "**Key recovered from the ciphertext alone by Viktor Kvant** (with AI agents): annealing with a 17th-century German model on the 4 June letter gave a 3×8 letter grid repeated in three blocks shifted five columns (12-99, three homophones a letter), 21 nulls (7, 8, 9 and groups ending in 0 or 1) and a German nomenclator 100-389 (47 codes, 8 probable); the frozen key reads the 9 June letter (his held-out test, not frozen in this repository, so its order rests on his record). Replayed here on all 1,716 groups, two unmarked letter changes fixed, first four cipher lines of each letter checked on the scans, statistical test pass (−2.328 against −6.000 random, −4.054 shuffled refit). Cavalry without horses (207 mounted, 94 dismounted), the Kalmar Castle and the Havsfrun taken, troops from Hesse, Brunswick, Lüneburg and Münster, a design on Halmstad; the Danish army before Malmö, strong in infantry. Open: eight probable codes and six writer's slips counted as holes.",
      "where": "[`targets/fersen1677/`](targets/fersen1677/) · [write-up](https://cyphersolver.com/fersen1677.html)"
     },
@@ -4972,7 +4972,7 @@
      "target": "**Christopher Manderström (Stockholm) → Duke Karl**, syllabary cipher postscript with its interlinear gloss, Riksarkivet, Kungliga arkiv, Hertig Karl d.y., SE/RA/710003/03/010/K 370 (A0073765), images 00039-00040 (not in the catalogue; contributed by Viktor Kvant, issue #1556; not found on DECODE by the contributor)",
      "date": "27 Oct 1768",
      "landed": "9 Dec 2026",
-     "extent": "complete (0.958 of 46 cipher words)",
+     "extent": "complete (0.958, 46 of 48 cipher words)",
      "result": "**Read from the existing decipherment**: the gloss of the time is written under every cipher line; Viktor Kvant (with AI agents) rebuilt the 55-value syllable table from it (three-digit values, row 1-9 and column 01-29, in alphabetical order; separators between words). Replayed here on every group, every difference marked; checked on the scan, one group corrected (827 in *det*, not in the table). A letter sent to \"B.H.\" with a cross and a star \"from an absent friend\". Open: two marked letters; the marks \"a. C.\" and \"a. D. u\" left as written.",
      "where": "[`targets/manderstrom1768/`](targets/manderstrom1768/) · [write-up](https://cyphersolver.com/manderstrom1768.html)"
     },
