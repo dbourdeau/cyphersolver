@@ -148,7 +148,11 @@ its miss means the pre-stated rule does not show that the last lines carry text.
 - Printed sources not opened: HathiTrust and Google Books full-text searches (bot checks), Stevens's Facsimiles,
   Conrotte, Bemis, Dull. No printed text of No. 35 was found in what was searched.
 - SP 94/204 and 206 (more deciphered despatches), Bedfordshire Archives L 30/15/54/161a ("Decyphered messages",
-  22 March 1778 to 21 June 1779) and the British Library letter books (Add MS 24162-24166) were not seen.
+  22 March 1778 to 21 June 1779) and the British Library letter books (Add MS 24162-24166) were not seen. Why: SP 94/204
+  and 206 are on Gale State Papers Online (subscription only, not available to this project) or at Kew; the Bedfordshire
+  and British Library volumes are not online and were not requested. They were not needed for No. 35, whose decipherment
+  of the time is complete; they would only add despatches to the partial table.
+- The code books SP 106/38-39 (codes K and L of 1759) and the 1772 hand-over SP 78/285/84 are not online (at Kew only).
 
 ## What would settle it
 
@@ -160,7 +164,11 @@ One page of the right table would replace this one and show which numbers are nu
 
 - This repository: catalogue 1285 only. No target uses a British Secretary of State's code of the 1770s. Catalogue 1541
   (Robert Walpole, Paris, to Sir John Goodricke) may be in a code of the same office; not examined.
-- DECODE: Cipher D and Cipher E of 1750 (records 653 and 655, SP 106/8) have 3,000 groups; not opened (login).
+- DECODE: Cipher D and Cipher E of 1750 (records 653 and 655, SP 106/8), printed two-part codes of 3,000 groups. Opened
+  9 Dec 2026 through de-crypt.org (full-size images of the deciphering tables): neither is this code. Firm entries of the
+  table against the printed deciphering pages: 1701 of, 1707 to, 1802 a, 2001 or here; Cipher D gives 1701 "Cape
+  St. Vincent", 1707 "in his Name", 1802 "contrar-", 2001 "the Duke of" and a name; Cipher E gives 2001
+  "Countess of; County of", 1802 "on the contrary". No firm entry checked agrees.
 - Tomokiyo's Cryptiana has no page on this code or on Grantham. Its Haldimand page says, citing Kahn pp. 173-174, that
   English diplomatic codes "generally had four-digit code groups and numerous homophones", which fits.
 - SP 106/7 (images 7-94) was paged by a helper: its English numerical codes stop at about 2,100 and none fits.
