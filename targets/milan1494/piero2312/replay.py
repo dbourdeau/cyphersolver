@@ -5,7 +5,7 @@ import sys
 from pathlib import Path
 
 folder = Path(__file__).resolve().parent
-default_key = folder.parents[1] / "targets" / "milan1494" / "aaymeloglu" / "key.json"
+default_key = folder.parent / "aaymeloglu" / "key.json"  # targets/milan1494/aaymeloglu/key.json
 key_path = Path(sys.argv[1]) if len(sys.argv) > 1 else default_key
 existing_key = json.loads(key_path.read_text())["signs"]
 
