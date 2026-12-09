@@ -1,5 +1,9 @@
 # James Bowdoin to Thomas Jefferson, Paris, 22 August 1806: three code groups read in the 1385 code
 
+Status: read in part (27 read of 30 cipher words, 0.90; the three holes are the syllable *der* that Bowdoin left out of
+*Lauderdale*). Contributed by Andrew Beling (PR #1582, filed as `research/bowdoin_jefferson_1806_08_22/`; moved here at
+maintainer review, 9 Dec 2026, as a target: one letter, one key). Write-up: `docs/bowdoin1806.html`.
+
 **Result.** The three code groups that the Jefferson Papers early-access text prints as figures, with no
 decipherment, read in the State Department code in which 1385 = the (Weber's WE028, the code Erving called
 "Mr. Monroe's cypher"), with the historical table unchanged:
@@ -7,7 +11,7 @@ decipherment, read in the State Department code in which 1385 = the (Weber's WE0
 | Group | Numbers | Table readings | Reading |
 |---|---|---|---|
 | A (3 times) | 890.1453.451.804.501 | lord, la, U/V, dal, E | **Lord Lau-dale**: Lauderdale, with *der* not written |
-| B (about 10 times) | 184.890.1096 | his, lord, ship | **his Lordship** |
+| B (11 times) | 184.890.1096 | his, lord, ship | **his Lordship** |
 | C (once) | 890.654.713.157.1382 | lord, ya, R, mou, th | **Lord Yarmouth** |
 
 451 is the single letter U/V on the key sheet, as 1401 is I/J; read so, group A spells *Laudale*. Whether Bowdoin
@@ -27,7 +31,7 @@ plenipotentiary in Paris; Lord Yarmouth had carried the earlier talks.
 
 ## What was checked
 - On the image (one reader, 9 Dec 2026): all 13 distinct numbers, in eleven occurrences on images 0748-0750; they agree
-  with the Founders transcription. Images 0751-0752 (further occurrences of B, by the Founders text) were not opened.
+  with the Founders transcription. Images 0751-0752 were not opened by the contributor (opened at review, below).
 - The table: `targets/morris1813/beling/key/codebook_M97_13_transcription.csv`, column `reading`. All 13 numbers have
   a value there; none was changed.
 - `check.py` decodes the groups and counts shuffled tables (the 1,600 readings permuted among the codes, 1,000 times)
@@ -45,9 +49,42 @@ plenipotentiary in Paris; Lord Yarmouth had carried the earlier talks.
   and the Madison editors decode Erving's private letter of 7 October 1806 in this code (*Papers of James Madison,
   Secretary of State Series* 12:371-72; Founders Madison/02-12-02-0530).
 
+## Maintainer review (9 Dec 2026)
+- Images 0751-0752 opened (LoC tiles): group B four more times on 0751 (lines 1, 8, 10, 17), no code on 0752 (the end
+  of the letter, signed, docketed "Bowdoin James. Paris. Aug. 22. 06. recd. Oct. 22."). 0750 was also checked: B, C, B
+  and A at lines 11, 14-15, 16 and 19-20 as in `groups.tsv`. In all, 15 occurrences: A 3, B 11, C 1.
+- `check.py` reproduces the decode and 0 of 1,000 shuffled tables.
+- Count (`reading.md`, cipher words in ⟦ ⟧, research/reading_audit/v10_relabel with cipher_markup ⟦⟧): **27 read of 30
+  cipher words, 0.90**. The holes are the three occurrences of *Lau[der]dale*: the table has *der* = 828, and Bowdoin
+  wrote la.U.dal.E, so the reading supplies a syllable the cipher does not carry (README Conventions: a letter supplied
+  inside a word is a hole). Fewer than 40 cipher words, but 3 holes exceed the short-text floor of 2: read in part.
+- The last digit of the first A group (0748 line 1) is lost at the edge of the leaf; the other two A groups and
+  Founders give 501.
+- Outcome method: read after matching with key from external sources. The code is the State Department sheet (WE028),
+  not identified on this letter or its record; Erving's 1807 remark that Bowdoin "as I believe" used Mr. Monroe's
+  cypher pointed to it, and the fit was found here. The rule of `check.py` was set before the decode, on local file
+  times only.
+- Prior art: the Jefferson Papers early-access text prints the groups as figures with no decipherment; no reading of
+  them was found. Jefferson's own decipherment, if he made one, is not on these pages.
+
+## Remaining gaps
+- *Lau[der]dale*, three occurrences (0748 lines 1 and 19, 0750 lines 19-20) - blocker: illegible; Bowdoin's own omission: the cipher has no group for *der*, so nothing on the leaf or in any file here can supply it (the checker has no blocker type for a writer's omission; fersen1677 uses the same)
+
+## Escalation
+- [x] siblings: images 0745-0752 of the item read; the other Bowdoin letters to Jefferson and Madison of 1806 not opened
+- [n/a] clear-pages: no clear copy or decipherment of the groups is on the item
+- [x] known-keys: the WE028 sheet (morris1813/beling/key) fits; no other key needed
+- [x] print: Founders Online early access prints the groups undeciphered; the Madison editors' decode of Erving's 7 Oct 1806 letter is in the same code
+- [n/a] key-rebuild: the period sheet is used unchanged
+- [n/a] retry: every group has a value; the holes are the writer's omission, not unread groups
+
+## Transcription doubts
+- 50[1] (0748 line 1, right edge) - read: 501; checked: image, decode, transcription (Founders prints 501; the other two A groups read 501)
+- 1453 (0750 lines 19-20, partly blotted) - read: 1453; checked: image, decode, transcription (Founders; the same group in the other two A occurrences)
+- 804 (0750 line 20, written with an open 0) - read: 804; checked: image, decode, transcription (Founders)
+
 ## Not checked
 - Whether the Madison editors decode the same names in Bowdoin's letters to Madison of the same date (the letter says
   he wrote to Madison "of this day").
-- Images 0751-0752.
 
-`python research/bowdoin_jefferson_1806_08_22/check.py` reproduces the decode and the count.
+`python targets/bowdoin1806/check.py` reproduces the decode and the count.

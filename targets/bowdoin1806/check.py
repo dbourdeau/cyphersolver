@@ -7,7 +7,7 @@ code in which 1385 = the (Weber, WE028), as transcribed from its key sheets (NAR
 Rule (set before the decode was run): the table fits if 890 reads "lord" and group B (184.890.1096) reads "his" +
 "lord" + anything. Null: 1,000 tables made by permuting the 1,600 readings among the codes (seed 18060822).
 
-  python research/bowdoin_jefferson_1806_08_22/check.py
+  python targets/bowdoin1806/check.py
 """
 import csv, pathlib, random
 
