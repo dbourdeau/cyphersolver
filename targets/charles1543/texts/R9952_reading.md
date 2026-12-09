@@ -8,7 +8,7 @@ cosas que tenemos en las manos podeys bien juzgar si nos seria necessaria y la r
 "difficultad dexandolo a las espaldas podrian", "con mas facilidad y mejor se podria hazer", "respondemos al dicho
 principe", "le remitimos que haga tomar en Seçilia y Napoles o donde", "siendo menester se ha de buscar y proveer en
 qualquier manera que se pueda hazer", "Assimismo que provea de algunas naves ... de otra manera") falls in the same
-order and place in the decipherment, and Tomokiyo's code words (go para, pi enemigo, sa este, xu dinero) stand where
+order and place in the decipherment, and three of Tomokiyo's code words (go para, pi enemigo, xu dinero) stand where
 the decipherment has those words. No key of this cipher is in the repository, so the runs between the clear words are
 not checked sign by sign. Where the figures' clear words differ from the decipherer, the figures are followed
 ("dexandolo", decipherer "dexando").

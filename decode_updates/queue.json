@@ -4301,12 +4301,16 @@
     "R9957": {
      "decode_status": "Non-decrypted",
      "proposed": "Decrypted",
-     "note": "Read sign by sign from the figures with the key AGS Estado leg. 1.1.1 doc. 169 (Luo 2021 pp. 603-606); the last passage from the contemporary decipherment on f. 274r; printed before by Luo 2021 pp. 287-290 (her edition used as a check; 14 places where the figures differ are followed). Origin: Borgo San Donnino (Fidenza, Italy), not Burgos; date 17 May 1536 (text: 'a xvii de Mayo'), not 8 May. DECODE's images are out of archive order (P4 = stamp 0005, P5 = 0007, P6 = 0006, P7 = 0008, P8 = 0011, P11 = 0004). Read share 0.963 of the cipher words; open: run B16 (about 14 signs), two figures with no value, a tear and a faded fold.",
+     "note": "Read sign by sign from the figures with the key AGS Estado leg. 1.1.1 doc. 169 (Luo 2021 pp. 603-606); the last passage from the contemporary decipherment on f. 274r; printed before by Luo 2021 pp. 287-290 (that edition used as a check; 14 places where the figures differ are followed). Origin: Borgo San Donnino (Fidenza, Italy), not Burgos; date 17 May 1536 (text: 'a xvii de Mayo'), not 8 May. DECODE's images are out of archive order (P4 = stamp 0005, P5 = 0007, P6 = 0006, P7 = 0008, P8 = 0011, P11 = 0004). Read share 0.963 of the cipher words (1,934 read, 75 holes); open: run B16 (about 14 signs), two figures with no value, the run 1 tear, parts of the dense blocks B25 and B28 (stamp 0011), a faded fold (C2) and a tear (C5).",
      "reading": "decode_updates/decryptions/R9957.txt",
      "fields": {
       "origin_region": "Italy",
       "origin_city": "Borgo San Donnino (Fidenza)",
-      "start_day": "17"
+      "start_day": "17",
+      "plaintext_lang": "Spanish",
+      "cipher_types": "homophonic, nomenclator",
+      "cipher_type_other": "homophonic with syllables and nomenclator (key AGS Estado leg. 1.1.1 doc. 169)",
+      "inline_plaintext": "Yes"
      },
      "sent": false
     }
@@ -17114,12 +17118,8 @@
      "reading": null,
      "reading_not_needed": true,
      "fields": {
-      "origin_region": "Italy",
-      "origin_city": "Cremona",
-      "receiver": "Prince Philip (later Philip II)",
-      "start_year": "1543",
-      "start_month": "6",
-      "start_day": "19"
+      "cipher_types": "homophonic, nomenclator",
+      "cipher_type_other": "Charles V-Prince Philip cipher (Tomokiyo), with code words go, pi, xu"
      },
      "sent": false
     }
