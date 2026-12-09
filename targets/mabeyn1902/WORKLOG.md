@@ -1,0 +1,8 @@
+# Worklog — Catalogue No. 2577 (`mabeyn1902`)
+
+- **2026-12-08 (Stages 01–06):** Verified catalogue entry 2577 (`HPBK 550`, `595`, `766`, `600`, `483`, `599`), confirmed `0` collision and `0` competing GitHub issues/PRs, ran dual 4x/12x transcriptions of `HPBK 550` & `595`, fixed `E2_99777` Base-9 page wrap and `E1_62774`, synced `key.tsv` with `mabeyn1898`, and passed all 6 initial gates.
+- **2026-12-09 (Stage 07):** Converted `transcription_v1.txt` to raw diplomatic manuscript digits (0 `E1_`/`E2_` prefixes), upgraded `replay.py` with Base-9 shifts, probed `HPBK 483` & `599` against `hpbk1896/key.tsv` (`96%`/`98%` hits), and cleaned origin tags.
+- **2026-12-09 (Stage 08):**
+  - Confirmed `E1_14447 = د` and `E1_14788 = ي` at 15x zoom on `HPBK 600 L04–L05` (`فردينك`, `فراري`), resolving 2 holes on `HPBK 595` (`28/30` = `93.33%` raw; `19/21` = `90.48%` words; synced byte-for-byte with `mabeyn1898/key.tsv`).
+  - Located contemporary fair-copy decipherments `HPBK 1282` (for `HPBK 483`) and `HPBK 725`/`748` (for `HPBK 599`), logged all 3 scans in `frames.tsv`, transcribed them in `adjacent_plaintext_1282_725_748.md`, audited all lines of `HPBK 483` (`247` tokens) and `HPBK 599` (`200` tokens) at 12x zoom, built `key_sysb.tsv` (59 anchored / 4 open), added full Ottoman readings & English translations (`HPBK 483`: `74/77` = `96.10%`; `HPBK 599`: `67/68` = `98.53%`), and extended `replay.py` to verify ALL FOUR documents (`0` silent, `0` dropped).
+  - Updated whole-target `outcome.fraction_read = 0.9572` (`"words"`, `179/187`) and fixed `outcome.codes_open.open = 8` distinct open types (`tokens_open = 9`); rebuilt `SHA256SUMS.txt` and zip, passing all 6 final gates (`rc == 0`).
