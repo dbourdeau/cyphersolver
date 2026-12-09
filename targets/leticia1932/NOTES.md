@@ -104,3 +104,26 @@ Also open, not blocking: the historiography of the Colombia-Peru war has not bee
 Daniel Bourdeau: key and sample reading (above); catalogue verdict "open" ("key lookup"). No publication found (catalogue, 3 Nov
 2026: DECODE, Cryptiana, Lasry, FRUS 1932 vol. V, web searches). Contemporary clear texts for five telegrams, as listed. Checked again on 9 Dec 2026: catalogue 1526 (as of 27 Nov) lists No. 143 as
 open and GARV..2.2.1, 2.3.1, 2.3.2, 2.4.1 as not worked; no other pull request or issue on 1526, Leticia or GARV.
+
+## Lot 2 (9 Dec 2026): the 1931 key tested against a contemporary clear; Clave No. 2 and twenty more telegrams read
+
+Status: still read in part. With lot 2: 2080 cipher words, 2067 read (99.4%).
+
+- GARV..1.1.4 ff. 33r-46r seen in full: the 1931 Sección I key (f. 44r, rules f. 43r) is the only key; the rest are Law 5 of 1931
+  and decrees 492, 868, 761 of 1931. GARV..2.2.4 (lot 2) is the same set of images as before: nothing new.
+- **Test C03** (`validation_c03.txt`): the 1931 key (Daniel Bourdeau's transcription, unchanged) frozen with the protocol, a
+  telegram of another file (No. 170, GARV..2.3.1 ff. 41r-43r) and its contemporary clear (ff. 44r-46r), hashed and timestamped
+  (DigiCert, 08:37:15 GMT) before the key was applied. One measurement: S = 0.989 vs best of 200 permuted keys 0.351: PASS.
+- **Clave No. 2** (GARV..2.3.1 f. 24r): a diagonal transposition over rows of twenty letters (`key_clave2.md`, `scripts/clave2.py`,
+  self-checked on the example of f. 24r). Nine telegrams read with it, among them No. 1639 (2.4.1 f. 14r), called "almost
+  untranslatable" on f. 21r: the received copy repeats a pair of groups; removed, it gives the 24 groups announced.
+- Read (`reading_lot2.md`, `translation_lot2.md`, `decryption_lot2.txt`; count in `reading_lot2_marked.txt`):
+  - 1931 key: Nos. 170, 174, 182 (Martes), 189, 383, 446, 463, 468, the handwritten Viernes telegram of 7 Oct (2.3.1 f. 22r) and
+    Diago's No. 306 (2.3.2 f. 92r): 553 words, 547 certain, 6 probable.
+  - Clave No. 2: Nos. 181, 16, 14869, 14671, 14573, 1639, 16783, Rodríguez's 28-group telegram (2.4.1 f. 29r), #18025 (3.1.4
+    ff. 178r-179r): 306 words, 302 certain, 3 probable, 1 unresolved.
+  - Clave No. 1: Tunja No. 359 (3.1.4 f. 178r), Lara's ratings: 33 words, 30 certain, 2 probable, 1 unresolved.
+  - No. 181 (Clave No. 2) and its repeat No. 189 (1931 key) give the same text; No. 468 agrees with its clear f. 27r (0.983).
+- Not cipher: 2.4.1 ff. 5r, 9r, 20r, 21r (clear). Not yet done: 2.3.2 ff. 75r-76r and 2.4.1 f. 46r (Clave No. 1), 2.2.1 f. 4r
+  (unidentified key). About fifteen doubtful signs (blots, over-strikes, handwriting) are on a private review sheet; none changes
+  a word's reading class beyond those marked.
