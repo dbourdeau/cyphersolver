@@ -67,6 +67,19 @@ about 255 sure). Two problems before a count can stand:
 What is needed is a reading file per letter in which each word is tied to its groups and to its source (gloss or table), so
 the count can be made by the rule.
 
+## Round 28 (9 Dec 2026): his comment of 9 Dec on issue #1375
+
+He explains the bare segments of 00032R that decode to no Swedish: his `C` lines are the numbers with no gloss ink directly
+above them, but the clerk's gloss runs one or two lines ahead of the numbers, so each such segment is the tail of the glossed
+word before it (`bågestä` the end of "ringeste", `ilkan` of "tidspillan" glossed `tijdsspilningh`, `amuan` of "sammans",
+`asatt` "hopp-as att", `stt` "me-ste"; also `enkannerlimen` = "enkannerligen", `grnntsar` = "gräntsar"). This fits our copy of
+his transcription: on `D/032_R.tsv` line L01a the gloss "der Jagh hadhe den ringeste ordre" (28 letters) stands over 17
+groups, and the 7 bare groups of L01b follow it. By his new count 00032R has 64 words, 63 sure, 1 probable, 0 holes, and the
+letter of 13 Oct 433 words, 405 sure, 9 probable, 19 holes (93.5%). Each word is tied to its lines, groups, table decode,
+gloss and source in two TSV files, but they are on a GitHub gist (`Precatio/938f1f40c331f66ca3dca08454a73ffa`), which our
+review environment cannot reach, and not in his Zenodo deposit (10.5281/zenodo.24899808, still version 1 on 9 Dec). Not
+filed, not counted here; asked for them in the deposit or a pull request.
+
 ## What stays open
 
 See Remaining gaps. The bare lines decode as Swedish letter strings (`dlyftighetförprinscasimirs`, `hollalöntalt`), but they
@@ -74,7 +87,7 @@ are not cut into words and nothing is counted. No word is claimed as sure, so th
 
 ## Remaining gaps
 
-- A word-by-word reading of both letters tying each word to its groups and to its source (gloss or table); several bare segments of 00032R decode to no Swedish - blocker: not-attempted
+- A word-by-word reading of both letters tying each word to its groups and to its source (gloss or table): made by the contributor (9 Dec 2026) but only on a gist this review cannot reach - blocker: not-attempted
 - The 787 bare small groups: decoded as letter strings, not cut into words - blocker: no-key-material (needs a reader's word division and a count by the 19 Nov rule; the table itself is partial)
 - The nomenclator groups above 115 (62 in the transcription): values by context only for many - blocker: open-codes
 - The rest of volume I/5/17 (72 images; images 36 and 39 look like the same kind of page) - blocker: not-attempted
