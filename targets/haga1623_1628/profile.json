@@ -346,6 +346,12 @@
    "kind": "verification",
    "what": "Maintainer review (round 27): read shares recounted from the reading files by the marks ({probable}, [restored], ‹unresolved›, doubtful codes as holes): all agree with the profile within 0.01. The Nationaal Archief image server refused this session's connections, so the transcriptions were not compared with the scans here. Target held in progress (the second 1623 unit sampled only; the 27 Nov 1627 block runs on to an unseen scan).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Maintainer review (round 27, CI reading check): the three 'read in part' entries (4543 second unit sample, 27 Nov 1627 block, 4545) read as sentences from their reading files and translations, and given reading_review grade B with the reason each stays partial (sample; block continues off the scan; torn corner). No change to read shares or state.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -526,7 +532,14 @@
     "language": "nl",
     "summary": "Second cipher unit of the 1623 packet, first 7 lines: (62)'s envoy has left with his despatches, and a chaus goes to (53) through Transylvania with a letter of the Sultan.",
     "read_share": 1.0,
-    "note": "47 words: 47 certain, 0 probable, 0 restored, 0 unresolved. Sample or block continuing off the scan."
+    "note": "47 words: 47 certain, 0 probable, 0 restored, 0 unresolved. Sample or block continuing off the scan.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Opus 5.5",
+     "date": "2026-12-09",
+     "independent": false,
+     "note": "Read as sentences: one complete sentence over the seven sampled lines (the legate of (62) has left; a chaus goes to (53) with the Sultan's warning), no holes. Read in part only because the unit is sampled, not because the sample fails; the rest of the unit is unread."
+    }
    },
    {
     "doc": "4544",
@@ -558,7 +571,14 @@
     "summary": "Lower block, 27 Nov 1627 (not part of the lead; continues on the next scan): (63) has no express order against the confirmation of the peace but oral instructions to make it drag; the Administrator of Magdeburg writes to (52) about the purpose of the legation.",
     "read_share": 0.944,
     "note": "89 words: 84 certain, 2 probable, 2 restored, 1 unresolved. Sample or block continuing off the scan.",
-    "reading": "4544_27nov_partial_reading.txt"
+    "reading": "4544_27nov_partial_reading.txt",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Opus 5.5",
+     "date": "2026-12-09",
+     "independent": false,
+     "note": "Read as sentences: two complete sentences and a third that runs off the scan; holes are one probable, two restored words and the unresolved last word at the scan edge. Read in part because the block continues on a scan not seen here."
+    }
    },
    {
     "doc": "4545",
@@ -571,7 +591,14 @@
     "summary": "Haga has encouraged (62) by letter to hold to the common cause, as has (52); he asks the States how far he may promise, in the allies' name, that the agreed subsidies will follow if Bethlen makes good his past failure by a useful diversion. Ends of lines 1-10 lost (torn corner).",
     "read_share": 0.879,
     "note": "157 words: 138 certain, 4 probable, 0 restored, 15 unresolved. Ends of lines 1-10 lost to a torn corner; lines 11-24 read at 96.7 %.",
-    "reading": "4545_reading.txt"
+    "reading": "4545_reading.txt",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Opus 5.5",
+     "date": "2026-12-09",
+     "independent": false,
+     "note": "Read as sentences: lines 11-24 build two complete sentences (96.7 % certain); lines 1-10 lose their ends to the torn corner, so their clauses are fragments around the surviving words. Read in part from physical loss."
+    }
    },
    {
     "doc": "4546",
