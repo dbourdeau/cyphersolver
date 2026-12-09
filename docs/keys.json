@@ -6465,6 +6465,14 @@
    "by": "Craig Vander Galien (with Codex, Gemini and Claude)",
    "year": 1634,
    "note": "Syllabary of letter groups, numbers and drawn signs with word codes. 191 signs aligned on the period decipherments of D.96, D.101/102, D.103/104, D.108/110, D.111/112, D.114/115 and D.121/122 (AHNOB SANTA CRUZ C.51). DEL+ left unvalued (its one pair contradicts itself)."
+  },
+  {
+   "id": "k-charles1677",
+   "label": "Charles XI's numbered syllabary of the Nijmegen full power, 1677 (rebuilt by Brice Dudout)",
+   "kind": "rebuilt here",
+   "by": "Brice Dudout, with AI agents",
+   "year": 1677,
+   "note": "Numbers 9-445 for letters and syllables, partly alphabetical (200 m ... 212 nu; 289 r ... 293 ro), with homophones and nulls; rebuilt by alignment on the plaintext sheet kept with the power; its held-out test failed (S 0.581 < 0.85). targets/charles1677/key.tsv."
   }
  ],
  "links": [
@@ -10601,6 +10609,12 @@
    "target": "santacruz1634",
    "how": "rebuilt from",
    "note": "rebuilt from the period decipherments of 1634 sibling letters; applied to D.113, which is not among its sources"
+  },
+  {
+   "key": "k-charles1677",
+   "target": "charles1677",
+   "how": "rebuilt from",
+   "note": "rebuilt from the contemporary plaintext sheet kept with the power (image 0004 left) and applied to the nine passages it was fitted on; no other text in this key is known"
   }
  ],
  "sources": [
@@ -12405,6 +12419,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-borch1777"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-charles1677"
   }
  ],
  "unlinked": {

@@ -144,9 +144,10 @@
    "kind": "verification",
    "what": "Maintainer review (round 28): key.tsv reapplied to the transcription by an independent script (same output as decryption_charles1677.txt); read share recounted with single-occurrence groups outside the sheet, P8a and the writer's slip as holes: 88/94 = 0.936, read in part; gaps blocked by the undigitised chancery key registers; profile made valid.",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-09", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 443 tokens, 168 types, la-letters order 4: reading -2.424 per letter; random keys -4.328 (z 11.9); key annealed onto shuffled ciphertext best -2.527 (mean -2.572, z 4.1); annealer on the real text -2.549. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-09", "model": "la-letters", "file": "validation.tsv", "tokens": 443, "types": 168, "tokens_per_type": 2.64, "score": -2.424, "nulls": {"random keys": {"n": 200, "mean": -4.328, "sd": 0.16, "max": -3.883, "z": 11.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.572, "sd": 0.036, "max": -2.527, "z": 4.1, "p": 0.1429}}, "power": -2.549, "verdict": "pass", "notes": "claimed per-occurrence score -2.424; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.549"}, 
   "class": "read in part",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
@@ -158,9 +159,7 @@
   "fraction_read_method": "measured",
   "fraction_read_source": "Maintainer recount (round 28), words: 94 cipher words (93 aligned on the sheet plus P8a counted as one bare hole). Holes: 6. Four words outside the sheet rest each on one group seen only once, valued from the printed style of Leopold I's title or from the alphabetical order of the key: the second Superioris (353 up), Inferioris (90 f) and Sclavonicae (167 c) of the Lusatia clause, and penitus (318 tu); P8a 185.445 (extent unknown, counted as one word); the first Superioris (v4.L08), written with 179 (in) for 279 (pe), a writer's slip, given by the sheet. 88 of 94 = 0.936. Words the sheet gives and the cipher spells letter for letter count as read even where a group is seen only once (the contributor's 'probable' class is a measure of the key alone: 44 of 93 words sure under it). Contributor's figure: 0.98.",
   "fraction_read": 0.936,
-  "verification": [
-   "contemporary decipherment"
-  ],
+  "verification": ["contemporary decipherment", "statistical test"],
   "provenance": "contributed",
   "credits": [
    {
