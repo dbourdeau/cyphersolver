@@ -162,6 +162,12 @@
    "kind": "verification",
    "what": "Neighbouring images looked at: 00321 is a clear German inventory of the same jewels, items 20-40 (item 20: a pear-shaped pearl 'mit dem golt 35 1/4 karat' as in the cipher's item 20; item 21: a gold chain of 63 pieces, where the cipher writes tsestig, sixty); 00325 is a clear Swedish 'Pro Memoria' of 7/20 Dec 1694 valuing items 1-10. The Swedish dispatch on 00323R starts mid-sentence ('åth dem lefwereras'); where its beginning is (in clear or in cipher) was not found.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "reading",
+   "what": "Contributor's word-by-word reading of 00323R (Zenodo v2 10.5281/zenodo.25002914): 106 words tied to all 241 groups of the transcription in order; 101 sure, 3 probable under faded gloss, 2 holes; counted here 101 of 106 = 95.3% (replay/count_323R.py). Dutch items 1-16 as running text with translation, from the writer's interlinear syllables; not compared with the clear inventories.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -189,24 +195,28 @@
   ],
   "gaps": [
    {
-    "item": "the Swedish dispatch 00323R: the contemporary gloss carries about 95% of its words; a reading file with the 19 Nov count is still to be made",
+    "item": "the opening leaf of the dispatch whose cipher part is 00323R (not in K 99 images 00305-00340; despatches of May-June 1695 not searched)",
     "blocker": "not-attempted"
    },
    {
-    "item": "the rest of K 99 and the other volumes of the collection that may use the same table (the 1695 receipt at image 00347 is clear)",
-    "blocker": "not-attempted"
-   },
-   {
-    "item": "the beginning of the Swedish dispatch of which 00323R is the cipher part (it opens mid-sentence)",
-    "blocker": "not-attempted"
-   },
-   {
-    "item": "a word-divided reading and translation of Dutch items 1-16 (00322L-00323L), from the writer's interlinear syllables, checked against the clear German list at 00321 (items 20-40) and any list of items 1-19",
-    "blocker": "not-attempted"
-   },
-   {
-    "item": "five faded gloss words on 00323R (over 1151, 1203, 1903, 1152/493, 1286)",
+    "item": "two unread words on 00323R (1203, 1903) and three read from alphabetical slots under faded gloss (1151, 1152/493, 1286)",
     "blocker": "illegible"
+   },
+   {
+    "item": "Dutch items 1-21 compared with the clear inventories in the volume (00315R-00316L, 00320R-00321, 00325-00329)",
+    "blocker": "not-attempted"
+   },
+   {
+    "item": "the date of 00323R (May-June 1695 by the contributor's reading of the receipt at 00335R)",
+    "blocker": "not-attempted"
+   },
+   {
+    "item": "the rest of K 99 and the other volumes of the collection that may use the same table",
+    "blocker": "not-attempted"
+   },
+   {
+    "item": "prior art (DECODE, Tomokiyo, Lasry, printed inventories)",
+    "blocker": "not-attempted"
    }
   ],
   "texts": [
