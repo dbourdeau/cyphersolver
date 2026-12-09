@@ -660,6 +660,15 @@
     "key matching"
    ],
    "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Write-up sweep: counts checked per document against the read bar. fraction_read 0.996 covers document A only; 27 K55 letters read by token share (not yet recounted by words); Gioë 12 Jan 0.898, six minimumnz letters 0.796-0.940, Dudout's Gioë ten 451/515 and Schröder/Meyercrone 79/100, Reetz 203/237, Liliencron 0.820 (contributor's ledger); further letters not attempted or keyless. Three keys in one folder; not written up: split by key first. Retry of the open K55 codes not possible without the Gioë originals or further scans (Rigsarkivet refused by the session's network).",
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -674,7 +683,7 @@
   "key": "partial",
   "fraction_read": 0.996,
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading_1675-03-23_meyercron.md, cipher tokens of document A only (the other letters read in the folder are not in this figure)",
+  "fraction_read_source": "reading_1675-03-23_meyercron.md, cipher tokens of document A only (the other letters read in the folder are not in this figure); write-up sweep 9 Dec 2026: per-document counts in NOTES.md status line (most letters under the bar; three keys in the folder)",
   "codes_open": {
    "open": 1,
    "total": 73,
