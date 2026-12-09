@@ -28,7 +28,7 @@
    },
    "length": {
     "tokens": 1915,
-    "distinct": 126,
+    "distinct": 133,
     "unit": "mixed",
     "measured": true,
     "file": "transcript_2854.txt"
@@ -38,7 +38,7 @@
     "source": "DARA Aragón PDF AHPZ_C_CRAR_000024.pdf (https://opacaraimagenes.aragon.es/7a/9e/AHPZ_C_CRAR_000024.pdf; native 160-dpi embedded JPEGs upscaled up to 300 dpi for inspection)",
     "corrections": 4,
     "image_quality": "good",
-    "notes": "63 solid cipher lines across f. 1r (L01-L31), f. 1v (L32-L60), and f. 2r (L61-L63): 1,915 space-separated tokens across 126 distinct types (IC=0.01867); audited across strips and enlarged crops by AI models only (no human check yet), with 4 model-settled scan amendments bracketed in reading_2854.md (L45 tok 13: 91 -> gi, L01 tok 20: 20 -> 10, L03 tok 17: 44 -> 45 = pi, L62 tok 17: 20 -> 10 = ci); clear framing and L21 gloss isolated in diplomatic_2854.txt."
+    "notes": "63 solid cipher lines across f. 1r (L01-L31), f. 1v (L32-L60), and f. 2r (L61-L63): 1,915 space-separated tokens across 133 distinct types since the 9 Dec 2026 re-check split merged signs (126 before; IC=0.01867); audited across strips and enlarged crops by AI models only (no human check yet), with 4 model-settled scan amendments bracketed in reading_2854.md (L45 tok 13: 91 -> gi, L01 tok 20: 20 -> 10, L03 tok 17: 44 -> 45 = pi, L62 tok 17: 20 -> 10 = ci); clear framing and L21 gloss isolated in diplomatic_2854.txt."
    }
   }
  ],
@@ -54,7 +54,7 @@
    "width": "1-2",
    "separation": "spaces"
   },
-  "distinct_symbols": 126,
+  "distinct_symbols": 133,
   "diacritics": {
    "used": true,
    "note": "Overbars, crossbars, double bars, and dot pairs distinguish homophones and letter variants (q_bar/q_dbl, tt/tt_dot, ct/ct_dot, b_bar/b_bar_dot/b_dbl, e_tail/e_dot, gt/gt_dot, d_bar/d_bar_dot, L_dot, k_bar)."
@@ -86,7 +86,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "online",
-   "where": "Mikel García Larragan published a full decipherment and nomenclator of AHPZ C_CRAR/000001/0024 (9 June 1478) on 16 July 2026 in El blog de García Larragan y Cía (Criptografía CCCLXXXIV, https://mikelgarcialarragan.blogspot.com/2026/07/criptografia-ccclxxxiv-carta-cifrada-de.html; syndicated at https://larragan1.rssing.com/chan-20265021/latest.php) using the key family published in Larragan and Tomokiyo (2018, §2.4); found on 26 Nov 2026 after completion of our 20 Nov reading from sibling 0022 (not used).",
+   "where": "Mikel García Larragan published a full decipherment and nomenclator of AHPZ C_CRAR/000001/0024 (9 June 1478) on 16 July 2026 in El blog de García Larragan y Cía (Criptografía CCCLXXXIV, https://mikelgarcialarragan.blogspot.com/2026/07/criptografia-ccclxxxiv-carta-cifrada-de.html; syndicated at https://larragan1.rssing.com/chan-20265021/latest.php) using the key family published in Larragan and Tomokiyo (2018, §2.4); found on 26 Nov 2026 after completion of our 20 Nov reading from sibling 0022; not used for that reading, but his sign tables were used in the image re-check of 9 Dec 2026.",
    "found": "after reading",
    "used": false
   },
@@ -211,7 +211,7 @@
   "key": "partial",
   "method": "read from existing decipherment",
   "first_break": false,
-  "method_basis": "Mikel García Larragan published a full online decipherment of this letter on 16 July 2026 using a key family already published in Larragan and Satoshi Tomokiyo (2018, §2.4); our key and partial reading here were independently rebuilt from the contemporary interlinear decipherment of sibling letter AHPZ C_CRAR/000001/0022 in the same archival file.",
+  "method_basis": "Mikel García Larragan published a full online decipherment of this letter on 16 July 2026 using a key family already published in Larragan and Satoshi Tomokiyo (2018, §2.4); our key was independently rebuilt from the contemporary interlinear decipherment of sibling letter AHPZ C_CRAR/000001/0022 in the same archival file; on 9 Dec 2026 it was checked sign by sign on the images against Tomokiyo's and García Larragan's tables, which supplied six sign values, and the reading reached 726 of 764 cipher words.",
   "contribution": [
    "transcription",
    "key extended or corrected",
@@ -224,31 +224,31 @@
    "historical consistency"
   ],
   "validation": {
-   "date": "2026-11-26",
+   "date": "2026-12-09",
    "verdict": "pass",
    "file": "validation.txt",
    "tokens": 1915,
-   "types": 126,
-   "score": -2.1317,
+   "types": 133,
+   "score": -2.0316,
    "nulls": {
     "shuffled_keys": {
      "n": 200,
-     "mean": -4.0639,
-     "sd": 0.2469,
-     "max": -3.3823,
-     "z": 7.82,
+     "mean": -4.0025,
+     "sd": 0.2416,
+     "max": -3.3433,
+     "z": 8.16,
      "p": 0.005
     },
     "shuffled_streams": {
      "n": 200,
-     "mean": -3.6751,
-     "sd": 0.034,
-     "max": -3.5759,
-     "z": 45.38,
+     "mean": -3.6878,
+     "sd": 0.0307,
+     "max": -3.6066,
+     "z": 53.94,
      "p": 0.005
     }
    },
-   "notes": "Zero-leakage, zero-boost 200-shuffle controls with dynamic PASS/FAIL exit gate in packaged validate.py (built-in es-golden-age-nospace DenseLM + unboosted lang/lexicons/es.json.gz and ca.json.gz; verified FAIL exit=1 on both all-'e' and all-'a'): 1,914/1,915 mapped (99.95%, 3,323 chars, 894 Viterbi words), LM/ch -2.1317 (z=+7.82 keys / +45.38 streams, 0/200 p=0.0050), WordHit 0.9452, Cov>=4 0.5429, Cov>=5 0.4550. Scope caveat: target-inferred types (NEW_IN_2854, SINGLETON) are evaluated in-sample on #2854 and bracketed as holes in reading_2854.md."
+   "notes": "Re-run 9 Dec 2026 on the corrected transcription and key (validation.txt): fixed key, 200 shuffled keys and 200 shuffled streams, built-in es-golden-age-nospace DenseLM plus unboosted es/ca lexicons, PASS gate z_lm >= 5 and p <= 0.01. The 26 Nov run gave LM/ch -2.1317, z +7.82 / +45.38."
   },
   "fraction_read": 0.95,
   "fraction_read_method": "measured",
@@ -275,7 +275,7 @@
    {
     "who": "larragan",
     "role": "prior solution",
-    "note": "published earlier full online decipherment of AHPZ C_CRAR/000001/0024 (Criptografía CCCLXXXIV) in a previously published key family; located after this session's reading and not used",
+    "note": "published the earlier full online decipherment of AHPZ C_CRAR/000001/0024 (Criptografía CCCLXXXIV), found on 26 Nov 2026 after the witness-based key was rebuilt; his published alphabet, syllabary and dictionary were then used in the image re-check of 9 Dec 2026 (oo = qui, the n, u, a, f and m sign forms)",
     "date": "2026-07-16",
     "source": "https://mikelgarcialarragan.blogspot.com/2026/07/criptografia-ccclxxxiv-carta-cifrada-de.html",
     "published": true
@@ -285,6 +285,14 @@
     "role": "solution",
     "note": "63-line transcription, witness alignment and key rebuilt from sibling C_CRAR/000001/0022 in the same file (95=Sicilia checked by AI model on crops, L46 mossen Pachs y Micer Uilanoua, L21 y subiungia, L54 reyno), and statistical validation; compute and PRs via @tttzqw",
     "date": "2026-11-26"
+   },
+   {
+    "who": "tomokiyo",
+    "role": "key or decipherment used",
+    "note": "his table of this cipher (Spanish Ciphers before Accession of King Ferdinand, 2018, Fig. 4, rebuilt from nine BNE letters) used to check the sign forms in the image re-check of 9 Dec 2026",
+    "date": "2018",
+    "source": "https://www.academia.edu/37751652",
+    "published": true
    }
   ],
   "key_file": "key_ferdinand1478.tsv",
@@ -306,10 +314,10 @@
     "label": "AHPZ C_CRAR/000001/0024 (catalogue 2854, King Ferdinand II -> King John II, Seville, 9 June 1478)",
     "transcription": "transcript_2854.txt",
     "reading_review": {
-     "grade": "B",
-     "by": "OpenAI Codex (AI text review)",
-     "date": "2026-11-28",
-     "note": "The discussion of Ferrante’s mediation and the Infante’s lieutenancy forms coherent clauses. The destination in the passage contrasting a summons with return to Sicily remains {oo?}. The names and repairs carried in brackets are editorial; the closing and address are cleartext. This supports the partial reading. Compared the filed decryption, reading and translation; no manuscript image check."
+     "grade": "A",
+     "by": "Claude Opus 5.5 (second reader, AI text review)",
+     "date": "2026-12-09",
+     "note": "Compared reading_2854.md with all 63 decoder lines of decryption_2854.txt, holes.md and the translation; over 60 plain words checked against the key's output, none departs. Coherent Castilian with scattered holes; weak spots only at holes (L41 [?nebe], L45-47 [como]/[fiziessen]); at L61 the smudged sign transcribed gi is read [?lo]. No manuscript image was checked."
     },
     "decryption": "decryption_2854.txt",
     "reading": "reading_2854.md",
@@ -323,6 +331,6 @@
     "summary": "In a 63-line royal cipher dispatch from Seville on 9 June 1478 (21 days before Prince Juan's birth), King Ferdinand II reports to his 79-year-old father King John II on King Ferrante I of Naples's proposal to hold French-occupied Roussillon and Cerdagne in escrow while auditing Louis XI's debt claims (while Ferdinand pursues parallel direct talks with France), endorses the Infante's lieutenancy, questions John II's recall of the Count of Cardona from Sardinia to Sicily, and warns that Viceroy Nicolás Carroz de Arborea is secretly negotiating to marry his daughter to rebel Marquis Leonardo de Alagón's eldest son so that the two would remain lords of Sardinia."
    }
   ],
-  "notes": "Recorded as outcome.method='read from existing decipherment' and Status: no write-up because Mikel García Larragan published a full online decipherment of this letter on 16 July 2026 in a key family already published by Larragan and Tomokiyo (2018, §2.4). Our key (key_ferdinand1478.tsv) was independently rebuilt from sibling AHPZ C_CRAR/000001/0022 in the same file; strict v10 read_share = 656/770 = 0.852 (114 holes, read in part). Catalogue 2856 (C_CRAR/000001/0020) is reported separately in issue #1016."
+  "notes": "Recorded as outcome.method='read from existing decipherment' because Mikel García Larragan published a full online decipherment of this letter on 16 July 2026 in a key family already published by Larragan and Tomokiyo (2018, §2.4). Our key (key_ferdinand1478.tsv) was independently rebuilt from sibling AHPZ C_CRAR/000001/0022 in the same file (28 Nov: 656/770 = 0.852, read in part); the image re-check of 9 Dec 2026 against Tomokiyo 2018 Fig. 4 and García Larragan's tables took it to 726/764 = 0.950 (read), and the write-up page followed. Catalogue 2856 (C_CRAR/000001/0020) is reported separately in issue #1016."
  }
 }
