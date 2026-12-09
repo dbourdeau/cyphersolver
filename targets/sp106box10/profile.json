@@ -335,6 +335,12 @@
       ],
       "what": "Identified against the Calendar of State Papers, Venice, xviii: R664 = no. 590 (Senate to Contarini, 27 Sept 1624), R660 = no. 507 (Valaresso, 19 July 1624). Codex read-only review applied. A person read the 34 doubted places from crops: 19 match the reading taken. R664 173 of 213 cipher words sure, R660 28 of 53.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "what": "Round-28 maintainer review of PR #1554: aymeloglu/verify.py reproduces the counts (R664 173/213 sure, 35 probable, 5 open; R660 28/53, 22, 3); both readings read as Italian sentences and graded (R664 A, R660 B); probable words kept as holes, so read in part (0.756 overall); the 'needs-physical-access' blocker on the probable words (the Venetian registers) accepted; the identification against CSP Venetian xviii nos. 507, 564, 590 rests on the contributor's reading of the calendar, not re-checked here. Page rewritten for the reading.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -425,7 +431,15 @@
         "read_share": 0.812,
         "cipher_words": 213,
         "holes": 5,
-        "summary": "The Senate is pleased that Captain Scot set out at the first order and wants the same of the two colonels Thinen and Ver; Contarini is to ask in the camp for a colonel fit to command a regiment; his dispatches, sent in a large packet under a false name, now arrive unopened, and he is to go on, changing the false names now and then."
+        "summary": "The Senate is pleased that Captain Scot set out at the first order and wants the same of the two colonels Thinen and Ver; Contarini is to ask in the camp for a colonel fit to command a regiment; his dispatches, sent in a large packet under a false name, now arrive unopened, and he is to go on, changing the false names now and then.",
+        "reading_review": {
+          "grade": "A",
+          "by": "maintainer review, round 28 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-09",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Read aymeloglu/reading_R664.md as Italian sentences against decryption_R664.txt and the English: the five blocks construe as one chancery letter (Captain Scot, the colonels Thinen and Ver, the Prince, a colonel for the militia from the camp, the dispatches arriving unopened under a false name), with the five valueless code groups scattered; starred probable words are plausible in context (capitan Scot, haveressimo, dispaci, pacheto). The shape score's weak sentences are the ones carrying the clear «» stretches and the starred words, not breaks in sense. 173/213 sure (0.812). Images not re-viewed."
+        }
       },
       {
         "doc": "R660",
@@ -439,7 +453,15 @@
         "read_share": 0.528,
         "cipher_words": 53,
         "holes": 3,
-        "summary": "The ciphered lines of Valaresso's report on the French marriage: the French want the marriage before any other league, the English press for an offensive and defensive league with it, the Pope's dispensation is granted, the English Catholics are unchangeably Spanish, and Mansfeld's secretary asks what becomes of his master if France goes to war with Spain without him."
+        "summary": "The ciphered lines of Valaresso's report on the French marriage: the French want the marriage before any other league, the English press for an offensive and defensive league with it, the Pope's dispensation is granted, the English Catholics are unchangeably Spanish, and Mansfeld's secretary asks what becomes of his master if France goes to war with Spain without him.",
+        "reading_review": {
+          "grade": "B",
+          "by": "maintainer review, round 28 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-09",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Read aymeloglu/reading_R660.md: eight short ciphered fragments, each construing with the clear words around it (che pasar a altra liga; per ofesiva et difesiva; le arti de Spagna; sono imutabi[l]mente Spagnoli); they follow CSP Venetian xviii no. 507 phrase by phrase. Coherent but fragmentary and much of it probable (22 of 53): 28/53 sure (0.528). Images not re-viewed."
+        }
       },
       {
         "doc": "R658",

@@ -3210,13 +3210,13 @@
   "sp106box10": {
    "writeup": "https://cyphersolver.com/sp106box10.html",
    "key": {
-    "file": "targets/sp106box10/cat62/venetian_code.tsv",
+    "file": "targets/sp106box10/aymeloglu/key.tsv",
     "lang": "Italian",
-    "how": "the codebreaker's own grid R658 of the three-figure 'Venetian Cifer', a systematic syllabary (117 values)"
+    "how": "the codebreaker's own grid R658 of the three-figure 'Venetian Cifer', a systematic syllabary, extended to 148 values (Andrew Aymeloglu, Dec 2026); the London letter R660 differs in ten values (aymeloglu/key-r660.tsv)"
    },
    "cite": null,
    "fields": {
-    "start_year": "1623",
+    "start_year": "1624",
     "end_year": "1624",
     "plaintext_language": "Italian"
    },
@@ -3224,26 +3224,32 @@
     "R664": {
      "decode_status": "Partially decrypted",
      "proposed": "Partially decrypted",
-     "note": "Intercept in the three-figure 'Venetian Cifer' (the codebreaker's name, R701 p.1), half in clear Italian, glossed between the lines; the code is the grid R658, table in targets/sp106box10/cat62/venetian_code.tsv. Phrases deciphered (della loro sicurezza; et hoggi terzo giorno quelle de nuovo senza), not read through. Same file as R657-R725, c. 1623-24.",
-     "reading": null,
-     "reading_not_needed": true,
+     "note": "The Venetian Senate to Alvise Contarini, ambassador at The Hague, [27 September 1624] (identified from CSP Venetian xviii nos. 564 and 590): Captain Scot, the colonels Thinen and Ver, a colonel for the Venetian militia, dispatches arriving unopened under a false name. Half in clear Italian, in the three-figure 'Venetian Cifer' (the codebreaker's name, R701 p.1), glossed between the lines; decoded through with the codebreaker's grid R658 extended to 148 values; 173 of 213 cipher words sure (A. Aymeloglu, Dec 2026). Reading: targets/sp106box10/aymeloglu/reading_R664.md.",
+     "reading": "targets/sp106box10/aymeloglu/reading_R664.md",
+     "reading_not_needed": false,
      "sent": false,
      "fields": {
-      "start_year": "1623",
+      "start_year": "1624",
       "end_year": "1624",
+      "sender": "Doge and Senate of Venice",
+      "receiver": "Alvise Contarini, Venetian ambassador at The Hague",
+      "place": "Venice",
       "cipher type": "Three-figure syllabic code (consonant x a-e-i-o-u)"
      }
     },
     "R660": {
      "decode_status": "Partially decrypted",
      "proposed": "Partially decrypted",
-     "note": "Intercept in the same three-figure 'Venetian Cifer' as R664 (key: grid R658); not read through. c. 1623-24.",
-     "reading": null,
-     "reading_not_needed": true,
+     "note": "Alvise Valaresso, Venetian ambassador in England, to the Doge and Senate, London, 19 July 1624: the ciphered passages only, copied by the English codebreaker (identified from CSP Venetian xviii no. 507; the French marriage, the Pope's dispensation, the English Catholics). Same three-figure code as R664 with ten values different (315-317 d-syllables); 28 of 53 cipher words sure (A. Aymeloglu, Dec 2026). Reading: targets/sp106box10/aymeloglu/reading_R660.md.",
+     "reading": "targets/sp106box10/aymeloglu/reading_R660.md",
+     "reading_not_needed": false,
      "sent": false,
      "fields": {
-      "start_year": "1623",
-      "end_year": "1624"
+      "start_year": "1624",
+      "end_year": "1624",
+      "sender": "Alvise Valaresso, Venetian ambassador in England",
+      "receiver": "Doge and Senate of Venice",
+      "place": "London"
      }
     },
     "R658": {
