@@ -225,6 +225,15 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 2913 tokens, 320 types, fr-1750-nospace order 4: reading -1.961 per letter; random keys -3.054 (z 12.1); key annealed onto shuffled ciphertext best -2.205 (mean -2.219, z 21.2); annealer on the real text -2.161. Verdict: pass.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Maintainer review (round 31, PR #1614): group coverage recounted from the settled transcription and key.tsv (3,078 groups; 2,734 witnessed, 179 inferred, 165 unread; 94.6% reproduced); words recounted in reading_fr.md with doubt-marked words as holes, 1,694 of 1,871 (90.5%), under the 95% bar; the DigiCert RFC 3161 reply verified against the manifest; reading graded B. Status set to in progress: sibling letters in the same code (22PO/A/4) not worked.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -269,9 +278,9 @@
    "catalogue correction"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "decryption/decode_by_line.txt",
-  "fraction_read_unit": "tokens",
-  "fraction_read": 0.946,
+  "fraction_read_source": "reading_fr.md",
+  "fraction_read_unit": "words",
+  "fraction_read": 0.905,
   "codes_open": {
    "open": 107,
    "total": 478,
@@ -313,12 +322,20 @@
     "state": "read in part",
     "language": "fr",
     "summary": "Madrid has told Ossun nothing of the Carthagena armament (400 transports, 40 warships, 20,000 infantry, 2,000 cavalry, 4,000 mules; O'Reilly commanding the landing troops); Spain is probably aiming at Morocco or a foothold near Algiers; two armed tartanes are put at La Vallée's orders, and he is to keep wholly clear of the Spaniards.",
-    "read_share": 0.946,
-    "note": "Groups with a value: 2,624 (85.3%) from the training key of 14 Aug paragraphs 1-7; 2,734 (88.8%) witnessed by both period decipherments; 2,894 (94.0%) with 35 inferred values graded sure; 2,913 (94.6%) with 7 more graded probable. 165 groups (107 distinct) unread. In words of reading_fr.md: 1,691 of 1,858 read (91.0%), 167 holes (an unread group or a shortened value).",
+    "read_share": 0.905,
+    "note": "Groups with a value: 2,624 (85.3%) from the training key of 14 Aug paragraphs 1-7; 2,734 (88.8%) witnessed by both period decipherments; 2,894 (94.0%) with 35 inferred values graded sure; 2,913 (94.6%) with 7 more graded probable. 165 groups (107 distinct) unread. In words of reading_fr.md: 1,691 of 1,858 read (91.0%), 167 holes (an unread group or a shortened value). Review count (9 Dec 2026, round 31): 1,694 read of 1,871 total cipher words (90.5%), counting the doubt-marked words and restored letters as holes; words resting on the 7 inferred-probable values (19 tokens) are not marked and still count, so this is an upper bound.",
     "reading": "reading_fr.md",
     "translation": "reading_en.md",
-    "cipher_words": 1858,
-    "holes": 167
+    "cipher_words": 1871,
+    "holes": 177,
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 31), not the author of the reading",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-09",
+     "note": "Read reading_fr.md paragraph by paragraph against decryption/decode_by_line.txt and reading_en.md: the cipher runs construe as continuous French that joins the clear opening ('en un mot') and the clear close; Madrid's silence to Ossun, the Carthagena armament and its numbers, the Moroccan quarrel, the two tartanes and the order to keep clear of the Spaniards read as sentences. Grade B, not A: holes ([n] unread groups) fall in most sentences (about one word in ten), several restorations are marked (?), and reading_en.md is a close paraphrase, not a line translation. Images not seen."
+    }
    }
   ],
   "gaps": [

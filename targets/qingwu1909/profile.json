@@ -266,6 +266,15 @@
    "kind": "literature search",
    "what": "Searched in Chinese and English for studies or editions of the 午 and 洪 books (午字本, 洪字本, 外務部密電本) and these telegrams. Wang Dong (王东), 《新闻与传播研究》 2025 no. 3 (seen as reposted on Sohu, linked from the catalogue) dates the 午 book to September 1906 and reports that a ring in 1906-08 worked it out from cipher telegrams and newspaper texts; it prints no table. No modern reading of these telegrams found; CNKI not searched. Found in the same volume the Ministry's 咨 (item 10) quoting 7142 as decrypted.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Maintainer review (round 31, PR #1616): figures checked against data/fractions.json and NOTES; no RFC 3161 token or issue comment, so the test order rests on local file times; 7142 reading graded B; status set to in progress (four telegrams decoded, not read).",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -354,7 +363,15 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "summary": "Duanfang forwards the Shanghai taotai's report of the Japanese consul's inquiry about an international opium conference and asks whether the Ministry has been notified and will send a high official (14 Aug 1908); the same text is quoted by the Ministry in item 10.",
-    "note": "K1 alone reads 36% (88 of 247 groups); 87 of them agree with the Ministry's text in item 10 (烟/煙, 于/於 as the same), the 88th stands after the signature. With K3 (taken from the forwarded clear telegram) and K2, 75%. The sense rests on items 8 and 10, not on the key alone."
+    "note": "K1 alone reads 36% (88 of 247 groups); 87 of them agree with the Ministry's text in item 10 (烟/煙, 于/於 as the same), the 88th stands after the signature. With K3 (taken from the forwarded clear telegram) and K2, 75%. The sense rests on items 8 and 10, not on the key alone.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 31), not the author of the reading",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-09",
+     "note": "Read the 7142 section of reading.md and translation.md: with all layers the text builds the sentences of the Shanghai taotai's telegram that Duanfang forwards (the Japanese consul's letter, the conference called by the United States, what the Ministry has arranged) and Duanfang's closing request, which matches the Ministry's quotation in item 10. Grade B: only 88 of 247 groups come from the tested key K1; most of the sentence frame rests on K3, taken from the clear text itself, and on probable K2 values, with many holes. Scans not seen."
+    }
    },
    {
     "doc": "ffa-wqgjhy-7-item109",

@@ -84,5 +84,41 @@
    "shelfmark": "ASF, Mediceo avanti il Principato, filza XI, doc. 298 r (earlier catalogue foliation: c. 300, old 305)"
   },
   "seen": "Checked 7 Dec 2026 round 20: ASF MAP viewer record id 14388 is 'doc. 298 r' and its page carries A0000599.ptif (image 599); Morandini vol. I (s13_inventario.pdf, pdf pp. 207-208 viewed as page images) lists under Pietro Giampaolo Orsini 'Meldola, 1439 lug. 8, n. 298' (and Meldola lug. 6 n. 295, lug. 12 n. 304, lug. 15 n. 309, 20 n. 313) and, on p. 208, 'Lodovico degli Alidosi. Castel del Rio, 1439 lug. 5, n. 300'. The letter image itself was not re-opened, so 'three-line cipher postscript' and 'clear 300 de li fanti' stay as the earlier entry has them; the old c. 300 (old 305) is the carta number, two above the document number as for 2949 (doc. 316, c. 318)."
+ },
+ {
+  "id": 7111,
+  "what": "Sartine to La Vallée, 26 June 1775: cipher extent and the sample line corrected; the letter is worked in targets/sartine1775 (read in part, in progress). Issue #1619 and PR #1614 by ajbeling (Andrew Beling, with AI agents); fields are the contributor's text, shortened.",
+  "fields": {
+   "folio_note": "Archives diplomatiques, Nantes, Consulat de France à Alger, 22PO/A/6, ff. 136r–148r (file described through f. 149). Cipher 3,078 groups in two runs: f. 138r lines 1–5 (after “en un mot”) and f. 138r line 6 to f. 147v.",
+   "why": "The dated opening is on f. 136r. The first cipher run starts on f. 138r after `en un mot`, `108 331 379 156 103 548 388 43 589 418 82 678` (“Alger est la baze”). A long second run begins on the same leaf at `638 390 448 628 283 411 522` and runs to f. 147v before the clear close on ff. 147v–148r. The same volume holds two period decipherments in the same code: the loose sheet f. 103r (of the 24 Oct 1774 cipher, ff. 99v–100r, 226 groups) and ff. 158r–159v (of the 14 Aug 1775 cipher, ff. 153r–157v, 1,187 groups; the “probable clear insert” is this full decipherment).",
+   "status": "In progress: read in part (94.6% of groups with a value; about 90% of words) with a key rebuilt from the two period decipherments in the volume; the pre-registered held-out test of the training key missed (targets/sartine1775)."
+  },
+  "seen": "Round 31 (9 Dec 2026): the settled transcription in targets/sartine1775 has f138r.2 `388 43 589 418 82` and 3,078 groups in the two runs (recounted); key.tsv gives alger est la ba aze. The archive's viewer was not reachable from the review environment, so the leaf images were not opened."
+ },
+ {
+  "id": 7109,
+  "what": "Moras to Pérou, 15 May 1758: the catalogue's sample lines decode with the 1774–75 key of targets/sartine1775, so the code is probably the same. Issue #1619 and PR #1614 by ajbeling (Andrew Beling, with AI agents).",
+  "fields": {
+   "verify": "Transcribe the runs on ff. 75r–78v and decode them with targets/sartine1775/key/key.tsv. With that key the sample `79 589 29 12 638 664` gives “pour la venir et je vous” (pour l'avenir, et je vous), and the f. 75v line `610 196 222 287 615 277 294 178 222 294` gives “s possible de ru[615]ture ou de re…” (… possible de rupture ou de re…, 615 unvalued) (checked at review); only these lines were tried."
+  },
+  "seen": "Round 31: the decodes were checked against key.tsv at review; the leaves were not opened."
+ },
+ {
+  "id": 7110,
+  "what": "Massias to Pérou, 12 June 1758: the catalogue's sample lines decode with the 1774–75 key of targets/sartine1775, so the code is probably the same. Issue #1619 and PR #1614 by ajbeling (Andrew Beling, with AI agents).",
+  "fields": {
+   "verify": "Transcribe the run on f. 91r and decode it with targets/sartine1775/key/key.tsv. With that key `638 666 530 415 563 503 222 565` gives “je ser[530] bien ai se de [565]” (je serai bien aise de …) and `414 387 165 451 110 536 594 393` gives “l peu pre sion que peut avoi fait” (the start unclear; “… que peut avoir fait”); only these lines were tried."
+  },
+  "seen": "Round 31: the decodes were checked against key.tsv at review (387 = peu is an inferred value, 530 and 565 have none); the leaf was not opened."
+ },
+ {
+  "id": 7142,
+  "what": "Duanfang's 午 telegram: the year is Guangxu 34 (1908), not 33; Guangxu 34/7/18 is 14 Aug 1908. Issue #1620 and PR #1616 by ajbeling (Andrew Beling, with AI agents); worked in targets/qingwu1909.",
+  "fields": {
+   "year": 1908,
+   "date": "1908-08-14",
+   "folio_note": "A cover gives an administrative précis; its handwritten date reads 光緒卅四年, against the edition's caption and index (光緒三十三年七月十八日). Guangxu 34/7/18 (14 Aug 1908): the Foreign Ministry's 咨 to Duanfang (item 10, part 01 p. 25) opens 光緒三十四年七月十八日接准電稱… and quotes this telegram; the Shanghai taotai's clear telegram it forwards is dated 光緒三十四年七月十七日 (item 8, pp. 21–22); the Ministry's reply is dated Guangxu 34/7/19 (item 9, p. 23). Three Imperial Chinese Telegraph Administration forms with no. 1456 carry the ciphertext, in the Foreign Ministry's 午 code book (targets/qingwu1909)."
+  },
+  "seen": "Round 31: the contributor's transcriptions (targets/qingwu1909/transcription_C/cover_7142_year.txt, a blind reading of 卅四, about 90%) and NOTES were read; the Commons scans were not opened at review. The Ministry's quotation in item 10 and the forwarded telegram's date line are the contributor's readings."
  }
 ]
