@@ -2,8 +2,9 @@
 
 Status: read in part (write-up sweep, 9 Dec 2026). No. 206 270 of 295 cipher words (0.915), no. 207 100 of 103 (0.971), no. 215 178 of 187
 (0.952); 548 of 585 in all (0.937). What could still be worked online (more glossed despatches for codes 107 and 209, the 11 groups on
-Pusch's values alone) needs the ANOM image server, which this session's network policy refused; the gutter losses need the microfilm
-or the leaves. Every remaining gap is therefore blocked from outside here, and the target is written up (`docs/kerlerec1759.html`).
+Pusch's values alone, the rest of no. 72) needs the ANOM images, which are public but which this session's proxy refused; those gaps keep the
+label needs-physical-access until the owner decides how network-blocked gaps are classed (claims review, 9 Dec 2026). The gutter losses need the
+microfilm or the leaves. Written up (`docs/kerlerec1759.html`).
 
 Next step (integration review, 24 Nov 2026; superseded by the write-up sweep of 9 Dec 2026, Status above): not written up yet, because the open pieces are still workable online. No. 206 stands at 270 of 295 cipher words (91.5%) since the ten gutter restorations were bracketed as holes (decision of 1 Dec 2026, section "Gutter restorations" below; 279 before), under the 95% bar; codes 107 and 209, both in no. 206, would add two words (272, 92.2%), and the rest needs the gutter groups (microfilm or the leaves). Transcribe the glossed despatches not yet done (nos. 117, 127, 138, 141, 143, 144, 146, 150, Aug 1758, 247, 256, 263, 277, 279, 284, 308, 332; C13A 39-43, plain-curl IIIF route below) and look for 107, 209 and the nine Pusch-only codes in the clerks' glosses; then re-measure and write up. Catalogue 829 and 830 (Huntington copies, not seen) stay open, narrowed; checked 24 Nov 2026: their notes agree with this folder (no. 135 transcribed, 105 299 = "toutes"; no. 127 first line only).
 
@@ -265,8 +266,8 @@ without it, with that one exception.
 
 **Effect on nos. 206, 207 and 215** (`scripts/compare_decodes.py`). Of the 220 groups that rested on Pusch alone, 197
 now have a clerk's value from evidence alone, 12 a clerk's piece cut with his table, and 11 still rest on him alone
-(no. 206: 93 / 4 / 4; no. 207: 46 / 5 / 5; no. 215: 58 / 3 / 2). With the seed, 1,057 of the 1,068 groups decode with
-values attested in the clerks' glosses (`key/key_used_1759_followup.tsv`; `readings/no*_side_by_side.txt` regenerated).
+(no. 206: 93 / 4 / 4; no. 207: 46 / 5 / 5; no. 215: 58 / 3 / 2). With the seed, 1,055 of the 1,068 groups decode with
+values attested in the clerks' glosses (11 rest on Pusch's printed code book alone and 2, codes 107 and 209, have no value) (`key/key_used_1759_followup.tsv`; `readings/no*_side_by_side.txt` regenerated).
 Headline words now on clerks' evidence alone: *frégate* (477, no. 226 f. 147r l. 3, "la fregate l'Opalle"), *troupes*
 (138), *infâme cabale* (482 *fa*, 619 *ba*), *indépendance* (337 *dépen*), the *-ville* names (433), *che* of Rochemore
 (95), *or* of d'Orville (582), *forte* (218 *for*), *évacuer* (479 *va*, 208 *cu*), *ordres* (247), *canon* (485), *tant
@@ -391,10 +392,10 @@ From `readings/RECONCILE.md` and `readings/DOUBTS.md`: two passes by the contrib
 ## Remaining gaps
 
 - Groups lost in the binding gutter at the line ends of ff. 81v, 97v and 111v (at least 18, 2 and 7) - blocker: needs-physical-access; no second copy in C13A 41-42; the Library of Congress microfilm (Louisiana Colonial Records Project, reel 48) or the leaves themselves would restore them. Ten words bridging these losses are restored by sense (Andrew Beling, 15 Nov 2026) and, since 1 Dec 2026, bracketed in the readings and counted as holes (no. 206 270 of 295, no. 215 178 of 187); each gutter mark [??] counts as one word, its true extent unknown.
-- Codes 107 and 209 in no. 206 have no value in the clerks' pairs of twelve glossed despatches or in Pusch's table - blocker: needs-physical-access; context suggests *surpris* and *ô(ter)* (`readings/DOUBTS.md`); left as holes. The only further source is the about 18 glossed despatches listed by Pusch (C13A 39-43) on the ANOM IIIF server, which refused this session's connections on 9 Dec 2026 (write-up sweep). (591 was settled in the follow-up: *autorité*.)
-- 9 codes (11 groups) of the three despatches still rest on Pusch's printed table alone (61, 225, 253, 368, 486, 513, 540, 580, 666), counted as read with that published key - blocker: needs-physical-access; none occurs in the ten glossed despatches transcribed in the follow-up; tying them to clerks' pairs needs the further glossed despatches on the same unreachable ANOM server.
+- Codes 107 and 209 in no. 206 have no value in the clerks' pairs of twelve glossed despatches or in Pusch's table - blocker: needs-physical-access; context suggests *surpris* and *ô(ter)* (`readings/DOUBTS.md`); left as holes. The only further source is the about 18 glossed despatches listed by Pusch (C13A 39-43) on the ANOM IIIF server; the images are public, and only this session's proxy refused them on 9 Dec 2026 (write-up sweep). Blocker label pending the owner's decision on network-blocked gaps. (591 was settled in the follow-up: *autorité*.)
+- 9 codes (11 groups) of the three despatches still rest on Pusch's printed table alone (61, 225, 253, 368, 486, 513, 540, 580, 666), counted as read with that published key - blocker: needs-physical-access; none occurs in the ten glossed despatches transcribed in the follow-up; tying them to clerks' pairs needs the further glossed despatches on the ANOM server, public, refused only by this session's proxy. Blocker label pending the owner's decision.
 - The group 300 at the end of no. 206 f. 81v l. 8 (small, cramped, fully visible) may be the numeral 300 or code 300 (*France*, attested five times in the clerks' glosses) - blocker: no-key-material; numerals are also written plainly among the code groups in these letters (5, 15, 23, 40, 600, each followed by a clear word), so form does not decide, and no decipherment of no. 206 of the time exists to settle it.
-- No. 72 (C13A 39 ff. 105v-106v) only half transcribed; the follow-up transcriptions had one full pass plus a digit check on every 3/5/7, not two independent passes (key-building pages, not the three despatches) - blocker: needs-physical-access; ANOM images unreachable from this session (9 Dec 2026).
+- No. 72 (C13A 39 ff. 105v-106v) only half transcribed; the follow-up transcriptions had one full pass plus a digit check on every 3/5/7, not two independent passes (key-building pages, not the three despatches) - blocker: needs-physical-access; the ANOM images are public; only this session's proxy refused them (9 Dec 2026). Blocker label pending the owner's decision.
 
 ## Escalation
 
@@ -402,6 +403,6 @@ From `readings/RECONCILE.md` and `readings/DOUBTS.md`: two passes by the contrib
 - [x] siblings: C13A 41 and 42 paged in full for other copies and coded passages; none of these three found.
 - [x] known-keys: Pusch 2008 Table 2 compared code by code with the clerks' pairs and used for the remaining codes.
 - [x] print: Pusch 2008, Villiers 1904 and the MPA vol. 5 calendar checked; Gourmelon 2003/2004 is search-only on HathiTrust and not readable from here.
-- [x] key-rebuild: 452 group pairs, 164 codes, from the clerks' glosses; held-out test passed.
-- [x] key-rebuild, follow-up: ten more glossed despatches (5,001 groups), pieces cut from clerks' evidence alone; 1,057 of 1,068 groups now on clerks' values; held-out 93.7% with no value from Pusch's table.
+- [x] key-rebuild: 492 code groups in `key/pairs_build.tsv` (473 with the clerk's plain text: 443 aligned as matches, 19 free, 11 in conflict; 19 empty), 164 codes, from the clerks' glosses; held-out test passed.
+- [x] key-rebuild, follow-up: ten more glossed despatches (5,001 groups), pieces cut from clerks' evidence alone; 1,055 of 1,068 groups now on clerks' values (11 on Pusch alone, 2 without value); held-out 93.7% with no value from Pusch's table.
 - [n/a] retry: every group was decoded again with the follow-up key (`scripts/compare_decodes.py`, one word changed: 591 *autorité*); codes 107 and 209 and the gutter losses need another source (more glossed despatches on the unreachable ANOM server, the microfilm or the leaves).
