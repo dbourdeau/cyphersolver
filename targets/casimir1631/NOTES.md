@@ -1,7 +1,7 @@
 # Count Palatine Johan Casimir (Stockholm) to Gustav II Adolf, 1631-1632: two-digit letter cipher with a nomenclator (catalogue 5436, 5437, 5392, 5348, 5349)
 
-Status: in progress (decoded, not read: the proposed polyphonic table is not established and the decryptions do not read
-without sense-correction; see "Checked here")
+Status: in progress (key recovered from adjacent plaintext (glossed duplicate of 5 March 1632), decoded, not yet read: the
+polyphony is confirmed by the gloss, the held-out test of the key failed at 0.738; see the addendum of 9 Dec 2026)
 
 Stockholm, Riksarkivet, *Skrivelser till Gustav II Adolf*, SE/RA/1133/1133.07/27 (image series R0002222, Public Domain
 Mark). Letters of Johan Casimir, Count Palatine (Pfalzgraf Johann Kasimir of Zweibrücken-Kleeburg), from Stockholm, clear
@@ -46,6 +46,46 @@ read (sure + probable), "read in part".
   table is shared by "the neighboring Relation 00107R and 00163"; no test against the gloss of that dispatch is reported. That is the next step.
 
 Outcome: **not solved** (decoded, not read), key partial.
+
+## Key recovered from adjacent plaintext (glossed duplicate of 5 March 1632), decoded, not yet read — Brice Dudout, 9 Dec 2026
+
+Contributed by Brice Dudout (with Claude Opus 5.5 agents). Builds on Viktor Kvant's transcriptions and his polyphony hypothesis (issue #1574),
+and follows the next step named in round 29: the 5 March 1632 dispatch in the same volume. No images are included.
+
+**The glossed duplicate.** The 5 March 1632 dispatch survives twice: the bare original in Casimir's cipher (R0002222 frames 163-164) and a
+"Doublet" (frames 166-168) enciphered in a *second*, nearly monoalphabetic two-digit cipher, over which a contemporary hand wrote the
+plaintext of most runs. We transcribed both (`transcriptions/construction_0305_*.txt`), learned the Doublet's key from its glosses (61 values),
+decoded the Doublet, and aligned the two copies word by word on the clear text (`scripts/align.py`, `alignment_0305_original_doublet.tsv`,
+230 aligned cipher words).
+
+**The polyphony is real.** The alignment gives one number for two or three letters, independently of Kvant's table:
+27 = h/a (haupt = 27.27.38.29.32, haben = 27.27.35.36.64), 30 = i/r, 32 = o/t, 50 = a/d, 55 = l/s, 28 = b/g, 35 = b/i, 73 = e/m/r,
+36 = e/t (vota = 82.39.36.27); words: 36.82.52.64.28.73.52.35.55.42.27.36 = evangelische, 85.30.55.52.73.49 = willen,
+40.36.55.32.30.32.82.30.73.30.36.64 = restituiren, 38.36.29.64.61 = feind. Code groups seen in the same alignment: 1537 zu, 1590 in/zu,
+749 and 796 Haus, 1108 Österreich, 1206 Reich, 1244 Schweden, 543 and 500 Frankreich, 885 König, 754 halten, 227 assistentz, 278/328 Bayern
+(single or double occurrences, by alignment, not checked one by one).
+Key `key_k4.tsv` (23 numbers): K1 from equal-length aligned words, K2 by DP alignment of unequal words, then five values read on construction
+words only (38 f, 52 a, 73 r, 29 i, 36 t). Numbers 13, 33, 34, 48, 56, 63, 94, 95 and most codes remain without value.
+Calibration on the construction letter: 0.914 of words of >= 3 groups readable (controls max 0.406).
+
+**Held-out test: FAIL.** Pre-registered (`verification/PREREG-C1632.md`, frozen hashes timestamped by DigiCert 2026-12-09 19:03:58 GMT;
+blind transcriptions frozen 18:58:04 GMT before any decoding). Two independent blind transcriptions of 5436, 5392, 5349, 5437 and 5348 by
+four fresh agents (agreement 93%), mechanically arbitrated (`transcriptions/heldout_*`). Metric: share of enciphered words of >= 3 groups with
+at least one polyphonic reading in a French + German lexicon (sha256 e33e76b0…, 178,075 forms, not copied here), against 200 keys with the
+letter sets permuted (same freedom). Result: **S = 0.738** (5348 0.809, 5349 1.0, 5392 0.471, 5436 0.842, 5437 0.691; 160 eligible words,
+94 excluded for unknown numbers or '?'), controls max 0.275, margin +0.463 → **FAIL** on the 0.85 bar (margin bar passed). These five letters
+are now spent as a test for this key. The French letters lose most: the key was learned on one German letter, and French needs values
+(c, f, p, v, q, x) that it hardly attests.
+
+**Decodings** (`decoded_k4_heldout.txt`): each word gives every lexicon reading (at most three) or its letter-set pattern; e.g. 5436
+55.32.52.61.50.32.55 = soldats, 52 50.38.36.39.73.64.73 = l'automne. These are decoded, not read; no fraction read is claimed.
+
+Remaining: values for the French letters (a French glossed copy, or Kvant's 5 March readings checked on the gloss); the code groups;
+a fresh held-out passage for any future key (the R0002222 volume has more Casimir dispatches not yet transcribed).
+
+Declared deviations: the lexicon includes the clear text around the cipher in the held-out letters; Kvant's transcriptions and the failed
+casimir1629 decode of 5436 were seen by the coordinating agent only, not by the transcribers, and K1-K4 were built without them.
+Scripts keep the local paths of our working machine.
 
 ## Remaining gaps
 
