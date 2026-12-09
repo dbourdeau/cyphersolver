@@ -308,7 +308,7 @@
   "attack": "key from archive",
   "first_date": "2026-11-04",
   "last_date": "2026-12-09",
-  "human_role": "Brice Dudout chose the target from the catalogue and set the rules (frozen key before validation, held-out checks, prior-work search the day of publication); AI agents transcribed, solved, checked and wrote up. Doubtful signs were settled by targeted visual review where stated.",
+  "human_role": "Brice Dudout chose the target from the catalogue and set the rules (frozen key before validation, held-out checks, prior-work search the day of publication); AI agents transcribed, solved, checked and wrote up. Doubtful signs were settled by targeted visual review where stated; on 9 Dec 2026 Brice Dudout proofread by eye the fifteen doubtful signs of lot 2 (proofreading_c03.txt).",
   "models": [
    "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
   ]
@@ -377,7 +377,7 @@
    "technique": [
     "manual reconstruction"
    ],
-   "what": "Lot 2: ten telegrams in the 1931 key (553 words, 98.9% certain), nine in the War Ministry's transposition Clave No. 2 (306 words, 98.7% certain; the 'almost untranslatable' No. 1639 read once a repeated pair of groups is removed) and Tunja No. 359 in Clave No. 1 (33 words, 90.9% certain).",
+   "what": "Lot 2: ten telegrams in the 1931 key (553 words, 98.9% certain), nine in the War Ministry's transposition Clave No. 2 (306 words, 98.7% certain; the 'almost untranslatable' No. 1639 read once a repeated pair of groups is removed) and Tunja No. 359 in Clave No. 1 (33 words, 87.9% certain after human proofreading).",
    "result": "worked"
   }
  ],
@@ -391,7 +391,7 @@
   ],
   "fraction_read": 0.994,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Daniel's rule: alphabetic telegrams of GARV..2.2.4 787 cipher words (759 certain, 24 probable, 4 unresolved, reading.md); added 9 Dec 2026 (reading_1932b.md): No. 143 + Pasto No. 17 85 words (83 certain, 2 probable), Presidency-key telegrams 317 words (295 certain, 15 probable, 7 unresolved). Total 1189 words, 1178 read = 99.1%. Added in lot 2 (reading_lot2.md): 892 words (879 certain, 11 probable, 2 unresolved). Total 2081 words, 2068 read = 99.4%.",
+  "fraction_read_source": "Daniel's rule: alphabetic telegrams of GARV..2.2.4 787 cipher words (759 certain, 24 probable, 4 unresolved, reading.md); added 9 Dec 2026 (reading_1932b.md): No. 143 + Pasto No. 17 85 words (83 certain, 2 probable), Presidency-key telegrams 317 words (295 certain, 15 probable, 7 unresolved). Total 1189 words, 1178 read = 99.1%. Added in lot 2 (reading_lot2.md): 892 words (878 certain, 12 probable, 2 unresolved; after human proofreading of 15 doubtful signs by Brice Dudout, 9 Dec 2026). Total 2081 words, 2068 read = 99.4%.",
   "verification": [
    "matched control",
    "contemporary decipherment",
@@ -446,7 +446,7 @@
    {
     "who": "dudout",
     "role": "solution",
-    "note": "lot 2: twenty telegrams of GARV..2.3.1, 2.3.2, 2.4.1 and 3.1.4 read in the 1931 key, Clave No. 2 and Clave No. 1 (892 words, 98.5% certain), after a pre-registered test of the 1931 key against a contemporary clear; key transcription by Daniel Bourdeau",
+    "note": "lot 2: twenty telegrams of GARV..2.3.1, 2.3.2, 2.4.1 and 3.1.4 read in the 1931 key, Clave No. 2 and Clave No. 1 (892 words, 98.4% certain), after a pre-registered test of the 1931 key against a contemporary clear; key transcription by Daniel Bourdeau",
     "date": "2026-12-09"
    }
   ],
@@ -464,7 +464,7 @@
     "blocker": "no-key-material"
    },
    {
-    "item": "lot 2: 'ctra' (2.3.2 f. 116r) and one number of No. 359 (3.1.4 f. 178r); about fifteen doubtful signs (blots, over-strikes, handwriting) pending visual review",
+    "item": "lot 2: 'ctra' (2.3.2 f. 116r) and one number of No. 359 (3.1.4 f. 178r); fifteen doubtful signs proofread by Brice Dudout on 9 Dec 2026 (proofreading_c03.txt), one over-strike in 2.4.1 f. 26r ('cincuenta') still two superposed signs",
     "blocker": "illegible"
    },
    {
@@ -556,7 +556,7 @@
      "grade": "A",
      "by": "Claude Opus 5.5 (for Brice Dudout)",
      "date": "2026-12-09",
-     "note": "Read as sentences 9 Dec 2026: every telegram construes in full with its clear words; No. 170 agrees with its contemporary clear, No. 468 with its clear f. 27r, No. 189 with No. 181 in another key. Six probable words (two-letter corrections), no unresolved word."
+     "note": "Read as sentences 9 Dec 2026: every telegram construes in full with its clear words; No. 170 agrees with its contemporary clear, No. 468 with its clear f. 27r, No. 189 with No. 181 in another key. Six probable words (two-letter corrections), no unresolved word. Doubtful signs proofread by eye by Brice Dudout on 9 Dec 2026 (proofreading_c03.txt): four letters corrected (k->x in No. 170, v/n/n in the handwritten telegram, m in No. 468), no reading class changed."
     },
     "language": "es",
     "decryption": "decryption_lot2.txt",
@@ -592,7 +592,7 @@
      "grade": "B",
      "by": "Claude Opus 5.5 (for Brice Dudout)",
      "date": "2026-12-09",
-     "note": "Read as sentences 9 Dec 2026 with the clear words: construes; {reglamentos}, {tanto} probable, one number unresolved before 'merece'. Grade B."
+     "note": "Read as sentences 9 Dec 2026 with the clear words: construes; {reglamentos}, {tanto} probable, one number unresolved before 'merece'. Human proofreading by Brice Dudout (9 Dec 2026): '8/' = 8 ('actividad'); '01' confirmed, so the cipher gives 'sirigido' and {dirigido} is probable. Grade B."
     },
     "language": "es",
     "decryption": "decryption_lot2.txt",
