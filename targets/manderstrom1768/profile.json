@@ -145,6 +145,15 @@
         "key matching"
       ],
       "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "what": "Claims review (round 28): the count had included the marks a. C. and a. D. u as words; declared as clear markup and recounted: 46 cipher words, 2 holes, 0.958. Replay unchanged (reproduces, every difference marked).",
+      "technique": [
+        "key matching"
+      ],
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -192,10 +201,10 @@
       "key confirms"
     ],
     "provenance": "contributed",
-    "fraction_read": 0.962,
+    "fraction_read": 0.958,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "reading.txt: 51 words by research/reading_audit/v10_relabel.py; two holes, ko[r]set (the writer's slip 818, re) and de[t] (827, not in the table, line 9); the gloss gives every word",
+    "fraction_read_source": "reading.txt: 46 cipher words by research/reading_audit/v10_relabel.py (the marks a. C. and a. D. u in ⟨⟩, not counted); two holes, ko[r]set (the writer's slip 818, re) and de[t] (827, not in the table, line 9); the gloss gives every word",
     "codes_open": {
       "open": 0,
       "total": 55,
@@ -228,8 +237,8 @@
         "translation": "translation.txt",
         "language": "sv",
         "state": "read",
-        "read_share": 0.962,
-        "summary": "Manderström tells the twenty-year-old Duke Karl that he could not meet B.H. (Brita Horn, in the contributor's identification), but sent her by Wanoch a letter with the cross and the star, naming not C. but only an absent friend who never forgets his B.H. The plain letter around it is about a jewel commission at the goldsmith Suther's workshop.",
+        "read_share": 0.958,
+        "summary": "Manderström tells Duke Karl that he could not meet B.H. (Brita Horn, in the contributor's identification), but sent her by Wanoch a letter with the cross and the star, naming not C. but only an absent friend who never forgets his B.H. The plain letter around it is about a jewel commission at the goldsmith Suther's workshop.",
         "reading_review": {
           "grade": "A",
           "by": "Claude (AI agent), maintainer review round 28",
@@ -237,7 +246,8 @@
           "note": "Read against the gloss on the image: coherent Swedish; two marked letters (ko[r]set, a writer's slip the gloss corrects; de[t], where the image has 827, not in the table).",
           "reader_kind": "model",
           "independent": false
-        }
+        },
+        "clear_markup": "⟨⟩"
       }
     ],
     "key_file": "key.tsv",
