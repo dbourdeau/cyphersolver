@@ -280,10 +280,12 @@ def one_page(w, c, ent, ctx, shell):
         y = p.get('y')
         return (isinstance(y, (int, float)) and 0 < y < 2000
                 and 'undated' not in str(p.get('year', '')).lower())
-    ys = [(pages_by_folder[f]['y'], f) for f in sol_targets if dated(pages_by_folder.get(f, {}))]
+    # cryptanalytic solutions only (the key was recovered: ciphertext-only, external or adjacent plaintext), not a read with an existing key or decipherment
+    meth = lambda f: pages_by_folder.get(f, {}).get('method') or ((profiles.get(f) or {}).get('outcome') or {}).get('method')
+    ys = [(pages_by_folder[f]['y'], f) for f in sol_targets if meth(f) in M.KEY_RECOVERED and dated(pages_by_folder.get(f, {}))]
     if ys:
         y, f = min(ys)
-        bs.append(('&#8987;', 'Oldest solved', e(pages_by_folder[f]['year']), plain_title(pages_by_folder[f]), ''))
+        bs.append(('&#8987;', 'Oldest solved', pages_by_folder[f]['year'], plain_title(pages_by_folder[f]), ''))
     if n_new: bs.append(('&#10010;', 'New ciphers found', f'&times;{n_new:,}',
                          'found in archive sweeps and vetted into the catalogue' if lead else 'ciphers they brought to the ledger', 'gold' if lead else ''))
     if ds:
