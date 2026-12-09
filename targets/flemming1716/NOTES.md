@@ -268,6 +268,18 @@ read; probably the clerk's slip, inferred), 04-0096 run 4 group 72 (62 = n after
 
 The 601 active cipher groups on folio 133 describe the generals’ written advice on the proposed landing in Scania and the orders to General Repnin. This copy was enclosed with Manteuffel’s letter of 22 September. The 15 September report has its own [reading, source images and British parallel](september/READING.md) and [replay](september/README.md).
 
+## Loss in Copenhagen, August 1716 (PR #1585, Andrew Beling)
+
+Three chancery copies of Loss's letters, [11 Aug](loss-aug1716/README.md) (Loc. 00695/03 ff. 247r-v), 18 Aug (f. 314v)
+and 25 Aug 1716 (Loc. 00695/04 ff. 60v-61r; writer inferred), decoded with key v1 unchanged under a protocol written and
+hashed before decoding (order on local file times only; no timestamp, FreeTSA failed). Two blind AI transcriptions per
+letter, settled on the image; strict word cover 0.941 (400/425), 0.923 (179/194) and 0.974 (110/113), each above every
+one of 1,000 shuffled keys (max 0.660-0.709). At review (9 Dec 2026) `loss-aug1716/verify.py` was rerun with the
+pinned lexicon: hashes, decryptions and the three scores as recorded. These are applications of the known key, not held-
+out tests of a break, and the strict cover is a dictionary measure, not the read-bar word share, which is not counted for
+them (not in `scripts/count.py`). Values outside key v1 (96, 101, 103, 128-130) and name codes 283, 284, 287, 449 are
+inferred from context and are holes. The clear French around the cipher was read once and is approximate.
+
 ## Files
 
 - `key/key_v1.tsv`: the key, with the source of every value (slip or ours).
