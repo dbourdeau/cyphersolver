@@ -124,6 +124,27 @@
    "kind": "literature search",
    "what": "Google Books snippet search found a 1989 Macerata Annali article (p. 872) that transcribes the heading and a second cipher group and calls both undeciphered.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "transcription",
+   "what": "Re-read the heading at 9x and 14x from the IIIF image: glyphs [ligature] f n p f l x f p; the seventh glyph reads as x (u), and the first is a ligature that could be c+n, o+n or m. The top-right group is three separate signs.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search"
+   ],
+   "what": "Searched every 9-letter word of the Latin and Italian corpora for the vowel-shift pattern, then ran all Caesar shifts, reversal and truncations of the heading (r and x readings, several first-glyph guesses) against the word lists. No word. Closest by pattern: Menoetes/Menoeten (substring), 'mentoreo' (similarity 0.82), neither fits.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "literature search",
+   "what": "Web searches on the incipit, the ballad and 'Carmina edita per' with Manoel/Manuel variants found nothing. The stretch n p f l decodes to 'noel' as in a Manoel/Menoello-type name; a guess only, not counted as a reading.",
+   "result": "failed"
   }
  ],
  "outcome": {

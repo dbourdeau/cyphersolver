@@ -46,3 +46,6 @@ The same ballad ("Da poi che te pur piace darmi morte / Morte me day chel martir
 ## Next step
 Compare the heading against attributions of the poem in other witnesses (Poetae latini aevi / Walther, *Initia
 carminum*, Mirabile) and against the glyph shapes of the codex's other headings.
+- Second look at 9x: the glyph before the last two reads as `x` (the standard u cipher: a>b e>f i>k o>p u>x), not `r`, and `l` is then a plain l, since the standard key sends i to k. Heading glyphs: [ligature] f n p f l x f p. Decoded: ?-e-n-o-e-l-u-e-o. The stretch `n p f l` decodes to "noel", as in a Manoel/Manoello/Menoello-type name, which is a guess only: the second glyph is a clear f (e), not b (a), and the tail `u e o` does not fit "-ello/-ellum". Corpus names near it: Manuello, Manolesso, Emanuele.
+- Other searches (the incipit, the ballad, "Carmina edita per" + Manoellum) found nothing. Moggio Moggi da Parma's carmina (Perseus) uses "altisonos", unconnected so far.
+- Still unread.
