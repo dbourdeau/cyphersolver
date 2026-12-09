@@ -33,7 +33,7 @@ Windo (Windau). The group read "III" by the catalogue vetting is 111 (b) and "15
   no a), *stilletandet* for stillestandet, *va?or* for waror (a group clipped in the gutter), *lpggs* for ligga. The
   parallel letter gives every one of these words; the cipher does not spell them.
 - **Statistical test** (`docs/_validate.py`, sv-modern): 138 tokens and 57 types; reading -3.140 per letter, random keys
-  -6.202, a key fitted to shuffled text -2.598: underdetermined. A table with this many single-use groups cannot be judged
+  -6.202, a key fitted to shuffled text -2.452 at best (mean -2.598): underdetermined. A table with this many single-use groups cannot be judged
   by a letter model; the parallel clear letter is the evidence, and it is strong (the same names, places and phrases in the
   same order).
 - The clear text between the runs is his transcription, not checked letter by letter (his "medh daler och dill" stands where
