@@ -20,16 +20,20 @@ Source for all ciphertext: *Perepiska V. I. Lenina i redaktsii gazety „Iskra�
 **Key.** Martov's "Гимн новейшего русского социалиста" (Zarya no. 1, 1901). Rows are counted from the poem's 2nd line. This key and its starting line come from A. V. Sinelnikov, *Shifry i revoliutsionery Rossii*, Appendix 2 no. 14 (leninism.su/images/PDF/sinelnikov.pdf).
 
 **Departure from Sinelnikov.** Sinelnikov says Lepeshinskii counted the refrain "Тише вперед, рабочий народ" as one line, so he worked from a manuscript copy. He reports that the key fails on the final block (Appendix 4 no. 6). Both statements hold, but for different parts of the letter:
-- the seven words in the body that Krupskaya read at the time decrypt only with the one-line refrain;
+- the nine words in the body (seven runs of groups) that Krupskaya deciphered at the time decrypt only with the one-line refrain;
 - the final block decrypts only with the refrain on two lines, as printed in Zarya.
 
 `python3 scripts/decode.py` prints both tables side by side (verification/decode_output.txt).
 
-**Check against a decipherment made at the time.** The printed-lineation table, counted from the 1st line, decrypts doc. 277 (Dimka, i.e. I. G. Leman-Smidovich, Kyiv, 16 Dec 1901). Krupskaya read that letter at the time as "Киев, Большая Житомирская …, Софье Николаевне Афанасьевой". 46 of its 47 letters agree with her reading (12/2 gives к for б). The Gimn was Dimka's key in 1901 (Sinelnikov, Appendix 2 no. 14).
+**Check against a decipherment made at the time.** The printed-lineation table, counted from the 1st line, decrypts doc. 277 (Dimka, i.e. I. G. Leman-Smidovich, Kyiv, 16 Dec 1901). The edition prints the period reading "Киев, Большая Житомирская …, Софье Николаевне Афанасьевой": deciphered by Krupskaya, except the surname, which the 1969 compilers deciphered (footnote ****: "кроме фамилии, расшифрованной подготовителями"). 44 of its 47 enciphered letters agree with that reading. The three differences are all in Krupskaya's part: 3/5 gives к for б (Большая), 6/3 gives с for я (Житомирская), 11/5 gives в for ф (Софье). The surname agrees in full. With the refrain on one line, only 41 of 47 agree. `scripts/decode.py` prints both counts and the differences. The Gimn was Dimka's key in 1901 (Sinelnikov, Appendix 2 no. 14).
 
-**Reading.** See reading_449.md and 449_en.md: "‹Ia› Jakob Richter, Holford Square 30, Pentonville, London W.C.". This was Lenin's address in London, 1902-1903. The edition corroborates it: doc. 450, note "probably J. Richter's", and doc. 528, "JaKOB etc.".
+**Reading.** See reading_449.md and 449_en.md: "‹иа› Якоб Рихтер, Холфорд — сквер 30, Пентонвил[л], Лондон ВС" ("‹Ia› Jakob Richter, Holford Square 30, Pentonville, London W.C."). The cipher has a single л between "Pentonvil-" and "London"; we restore the second one as [л]. This was Lenin's address in London, 1902-1903. The edition corroborates it: doc. 450, note "probably J. Richter's", and doc. 528, "JaKOB etc.".
+
+**The opening ‹иа›.** These two groups (10.2 2.2) may be dummy fractions. Sinelnikov reports that Lepeshinskii began to insert dummy fractions in January 1902; his example is "Уфу" in this same letter, where the one-line table gives ъ у [Ф] у ъ ·. "Жоржу" also has two extra groups (жоржуъъ). We leave ‹иа› unresolved.
 
 **Hypothesis, unproven.** The block may have been written by Krupskaya on Lepeshinskii's letter, as the address to send in reply. That would explain why it uses the printed text of the poem rather than Lepeshinskii's own lineation. The manuscript (TsPA IML f. 2, op. 1, d. 769, l. 18v) would settle the hand.
+
+**Counts in Sinelnikov.** His Appendix 4 no. 6 gives 43 fractions for the block; we count 42 groups, 40 enciphered letters plus "Ф" and "30" (43 if the printed dash is counted). His no. 7 cites Bogdanov's letter as "№ 515"; it is doc. 517.
 
 ## Not read: what we found, for other contributors
 

@@ -49,6 +49,15 @@ if __name__ == '__main__':
         print(f'  {w:26s} {dec(g.split(), oneline2):12s} | {dec(g.split(), printed2)}')
     t277 = tokens('277_control_tokens.txt')
     print('control doc. 277 (printed table from line 1):', dec(t277, printed1))
+    # Period reading of doc. 277 (edition footnote ****): Krupskaya's, except the surname,
+    # deciphered by the 1969 compilers. Modern spelling, so і -> и and ѣ -> е before comparing.
+    ref277 = 'киевбольшаяжитомирская' + 'софьениколаевнеа' + 'анасьевой'
+    enc277 = [t for t in t277 if re.fullmatch(r'\d+[./]\d+', t)]
+    for name, tab in (('printed table', printed1), ('one-line table', table(one_line(L), 1))):
+        got = dec(enc277, tab).replace('і', 'и').replace('ѣ', 'е')
+        diffs = [f'{enc277[i]} {got[i]} for {ref277[i]}' for i in range(len(ref277)) if got[i] != ref277[i]]
+        print(f'  doc. 277 vs period reading, {name}: {len(ref277) - len(diffs)}/{len(ref277)} letters agree;',
+              'differences:', '; '.join(diffs))
     t449 = tokens('449_final_tokens.txt')
     print('doc. 449 final block, one-line table:', dec(t449, oneline2))
     print('doc. 449 final block, printed table :', dec(t449, printed2))
