@@ -2,7 +2,7 @@
 """Deterministic decoder for Simon Dörffler's 17 May 1689 despatch (R0003596_00502R-00503L).
 
 Uses key.tsv (transcribed from Riksarkivet Chifferklaver vol. 3, III:20 by Mike German,
-Steps Ventures, CC BY 4.0). Nulls: 1-13, 155, >=349.
+Steps Ventures, CC BY 4.0), then key_corrections.tsv (223 wie, 225 wir, exchanged in round 32). Nulls: 1-13, 155, >=349.
 """
 import pathlib
 import re
@@ -47,8 +47,9 @@ def decode_line(body: str, key: dict[str, str]) -> str:
 
 def main() -> None:
     key = load_key(HERE / "key.tsv")
+    key.update(load_key(HERE / "key_corrections.tsv"))  # 223 wie, 225 wir (round 32)
     out_lines = [
-        "# Raw mechanical decryption of transcription_1689-05-17.txt via key.tsv",
+        "# Raw mechanical decryption of transcription_1689-05-17.txt via key.tsv and key_corrections.tsv",
         "# Gutter-clipped tokens appear in [brackets]; clear-German bridges in {braces}.",
         "",
     ]

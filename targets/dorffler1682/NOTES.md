@@ -1,6 +1,6 @@
-# dorffler1682: Simon Dörffler to King Charles XI of Sweden, Kraków, 6 December 1682 (catalogue 1772)
+# dorffler1682: Simon Dörffler to King Charles XI of Sweden, Kraków, 6 December 1682, and Warsaw, 18 June 1683 (catalogue 1772)
 
-**Status:** Read with the known original Riksarkivet key (`key_original.json`, transcribed by Mike German / Steps Ventures, CC BY 4.0) and independently blind-verified by an independent AI session (the contributor's tooling) on fresh high-resolution Riksarkivet IIIF crops (`VERIFY.md`). Image 303 right (the page before, same despatch) added from PR #1561 in round 28, files in `p303/`.
+**Status:** Read with the known original Riksarkivet key (`key_original.json`, transcribed by Mike German / Steps Ventures, CC BY 4.0) and independently blind-verified by an independent AI session (the contributor's tooling) on fresh high-resolution Riksarkivet IIIF crops (`VERIFY.md`). Image 303 right (the page before, same despatch) added from PR #1561 in round 28, files in `p303/`. Image 386 right (the closing page of a later despatch, Warsaw, 18 June 1683, same volume and key) added from PR #1639 in round 32, files in `p386/`; read, 118 of 123 cipher words (0.959), with `key_corrections.tsv` (223 *wie*, 225 *wir*). All three pages: 328 of 339 cipher words (0.968).
 
 This target pairs with `targets/dorffler1689/` (catalogue `#1773`) and responds to the maintainer's 2 Dec 2026 note in `research/dudout_dorffler1773/original_key/README.md` (*"Catalogue 1772 (19/100, 1680-1683) and 1773 (19/102, 1686-1689) record this key in vetting.key_held. With the key held, 19/100-103 become candidates for a reading with the known key; no target has been opened"*).
 
@@ -77,6 +77,58 @@ a new folder `dorffler1682p303`; the round-28 review merged it here as document 
   as written does not give them. Digits were not recounted line by line.
 - No printed edition of the despatch was searched for by the contributor; `dorffler1682`'s web search (no edition) stands.
 
+## Image 386 right, the despatch of 18 June 1683 (PR #1639, Andrew Aymeloglu, 9 Dec 2026)
+
+The right-hand page of image 386 is the closing page of Dörffler's despatch from Warsaw of 18 June 1683 (19/100, the
+same volume and key as the despatch of 6 Dec 1682). Andrew Aymeloglu (GitHub: @aaymeloglu) filed it as a new folder
+`dorffler1683p386`; the round-32 review merged it here as document `1683-06-18-p386`, files in `p386/` (his notes as
+`p386/README.md`, method in `p386/VERIFY.md`, the blind passes, edits and counts in `p386/work/`). The earlier pages of
+this despatch, which name the man whose advice is reported, are not read.
+
+- **What it says:** Sapieha, the Lithuanian Master of the Horse, has signed with a clause refusing Swedish troops passage
+  through Lithuania. Dörffler reports advice that Charles XI give out he is coming to Poland's help against the Turk, so
+  that John III can bring the Lithuanians to allow the march; once in Poland the troops would be said to have to turn back
+  against Brandenburg and Denmark, and under that pretext the expedition to Prussia could go forward.
+- **Method:** two AI passes of the page (345 of 352 groups alike), a third on the disputed lines, majority rule fixed and
+  the text frozen and hashed before decoding; `key.tsv` with `key_corrections.tsv`. Mike German's one-pass
+  transcription agrees on 343 of 352 groups. No person compared the transcription with the image.
+- **Count:** 123 cipher words (E. K. Mt. as three, clear words left out), 114 as the key gives them, 4 with a one-digit
+  slip inside a word (*Clausul* 170 for 130, *Littawer* 193 for 103, *Geschrey* 37 for 38, *dem* 47 for 77), 5 holes
+  (*ttausche*, *dortern*, *spargire*, *sake*, and *ta*, where 231 *ein* would be a whole-word slip): **118/123 = 0.959**,
+  the page is read. `p386/work/counts.json` gives 0.967 because `verify.py` counts the whole-word group 131 as a slip; the
+  rule does not take it, so it is a hole here.
+
+### Checked here (round 32, 9 Dec 2026)
+
+- `python3 p386/work/verify.py` passes; `p386/decode.py` reproduces `p386/decryption_1683-06-18.txt`.
+- Image `R0003594_00386` viewed at full size (Riksarkivet IIIF, 3840 x 2744). The clerk's line reads *Littowsche
+  Stallmeister Sapieha sich mit dieser clausul* over R01, *Littower desto leichter* over R11, *das Geschrey* over R14 and
+  *da werde ich vernehmen, wie der König gesinnet sey* over R19. The slip digits 193 (R11) and 47 (R16) are as
+  transcribed; 130 or 170 (R02) cannot be told on the image and counts either way. The five reader alternatives marked
+  probable are the readings that give the word, and Mike German's transcription agrees at four (the fifth, 40 or 48 in
+  *damahls*, gives the word either way), so they are not counted as holes.
+- The 223/225 exchange: accepted (see "The key: 223 and 225").
+- Print: the contributor's Google Books and archive.org searches found no edition (p386/README.md).
+
+## The key: 223 and 225 (round 32, 9 Dec 2026)
+
+Mike German's transcription of the original key (`key.tsv`) has 223 *wir* and 225 *wie*. Andrew Aymeloglu (PRs #1639,
+#1640) found that the two are exchanged, and the round-32 review accepted it: `key_corrections.tsv` (223 *wie*,
+225 *wir*) is applied by `decode.py` after `key.tsv`, here and in `targets/dorffler1689/`. Grounds:
+
+- The word list is alphabetical there: 222 *wer*, 224 *will*, 226 *wür*, so *wie* belongs at 223 and *wir* at 225.
+- Use: in Mike German's transcription of the coded pages of 19/100-103 with the clerk's glosses
+  (`research/dudout_dorffler1773/german2026/transcription/p5_lines.jsonl`), checked here over all 70 places: 223 stands
+  under *wie*, *wieder*, *wider* (223.156 = *wieder*, about 30 times), 225 under *wird* (225.17) and *damit Wir*; no
+  counterexample.
+- Independently, the tables rebuilt from the contemporary decryptions before the key was found (TABLE-C04, C05, C06
+  in `research/dudout_dorffler1773/`) give 223 *wi* and 225 *wir*.
+- In the clear-glossed cipher of image 386, *wie der König gesinnet sey* is 223.156.317.
+
+No image of the key sheet is held, so whether the exchange is the sheet's or the transcription's is not known. Effect:
+no 223 or 225 occurs on images 303 and 304; on 17 May 1689 (`targets/dorffler1689`, R02) 225.17 now gives *wird* as
+written instead of a one-digit slip (count unchanged); on 18 June 1683 (p386) *wieder* three times and *wie* read.
+
 ## Transcription doubts
 
 - 15 (line 1, 4th group of `150.27.33.16.22.105...`) - read: 16 (c) in *Schluß*; checked: image (the 1600 px view and the blind second pass both lean to 15, giving `sbhlus`), decode (16 gives *schlus*, the gloss reads *schluss*); probable, a one-digit slip by the encipherer against the period key
@@ -105,24 +157,42 @@ a new folder `dorffler1682p303`; the round-28 review merged it here as document 
 - [p303] 19 or 29, then 51 (R05, 1st and 2nd groups) - read: 19.51 (f l), a hole; checked: image, decode, transcription; image (a person read ?.51), decode; not read
 - [p303] 87.92.59.131.26 (R11) - read: as written (*gehestall*), a hole; checked: image, decode, transcription; image (a person read the same five groups), decode; the digits are sure, the word is not
 - [p303] 88.34.60 (R20, last groups) - read: as written (*gitt*), a hole; checked: image, decode, transcription; image (a person read the same), decode (the sense wants *gut*, 90); the digits are sure, the word is not
+- [p386] 170 (R02, 3rd group) - read: 130 (su); checked: image, decode, transcription; image (the frozen majority reading is 170), decode (c-la-u-gegen-l > clausul; the clerk's line reads clausul), transcription (Mike German's one-pass transcription has 130); one-digit slip inside a word, transcription keeps 170
+- [p386] 193 (R11, 6th group) - read: 103 (li); checked: image, decode, transcription; image (the frozen majority reading is 193), decode (möcht-t-ta-we-r > Littawer; the clerk's line reads Littower), transcription (Mike German's one-pass transcription has 183); one-digit slip inside a word, transcription keeps 193
+- [p386] 131 (R14, 11th group) - read: 231 (ein); checked: image, decode, transcription; image (the frozen majority reading is 131), decode (ta > ein), transcription (Mike German's one-pass transcription has 131); one digit from the value wanted, but the group is a whole word, so it is counted as a hole; transcription keeps 131
+- [p386] 37 (R14, 17th group) - read: 38 (y); checked: image, decode, transcription; image (the frozen majority reading is 37), decode (ge-s-c-h-re-x > Geschrey), transcription (Mike German's one-pass transcription has 37); one-digit slip inside a word, transcription keeps 37
+- [p386] 47 (R16, 11th group) - read: 77 (de); checked: image, decode, transcription; image (the frozen majority reading is 47), decode (und g-m > und dem; the clerk's line reads dem), transcription (Mike German's one-pass transcription has 77); one-digit slip inside a word, transcription keeps 47
+- [p386] 66 or 67 (R02, 11th group) - read: 67 (be); checked: image, decode, transcription; image (readers B, C), decode (unter-s-c-h-ri-e-be-n), transcription (Mike German's one-pass transcription has 67); probable
+- [p386] 64 or 61 (R02, 23rd group) - read: 61 (u); checked: image, decode, transcription; image (readers A, B, C), decode (t-ro-u-p-pe-n), transcription (Mike German's one-pass transcription has 61); probable
+- [p386] 40 or 48 (R05, 5th group) - read: 48 (h); checked: image, decode, transcription; image (reader A's second reading), decode (da-ma-h-l-s), transcription (Mike German's one-pass transcription has 40); probable
+- [p386] 295 or 95 (R09, 7th group) - read: 95 (hu); checked: image, decode, transcription; image (reader C), decode (zu hu-l-f), transcription (Mike German's one-pass transcription has 95); probable
+- [p386] 78 or 38 (R19, 19th group) - read: 38 (y); checked: image, decode, transcription; image (reader A's second reading), decode (se-y), transcription (Mike German's one-pass transcription has 38); probable
+- [p386] 34.131.35.33.16.92 (R01, 1st to 6th groups) - read: as written (*ttausche*), a hole; checked: image, decode; image (all passes; the facing page ends with 156, *der*, and nothing is visible after it before the binding, though a group hidden in the fold cannot be excluded), decode (the *Li* of *Littausche* is not seen); the digits are sure, the word lacks a syllable
+- [p386] 161.18.32.28 (R04, 3rd to 6th groups) - read: as written (*dortern*), a hole; checked: image, decode; image (all passes and both reviewers read 161.18.32.28), decode (*dorten* with a letter too many); the digits are sure, the word is not
+- [p386] 33.116.58.88.122 (R07, 1st to 5th groups) - read: as written (*spargire*), a hole; checked: image, decode; image (first group 33, 38 or 88 by reader; the rest agreed), decode (the clerk has *spargiren*; the final n is not written); the word lacks a letter
+- [p386] 126 or 176, then 97, 67 or 07 (R12, 1st and 2nd groups) - read: 126.97 (*sake*), a hole; checked: image, decode; image (the readers' alternatives stand in work/transcription.txt), decode (no reading gives a word; the clerk has none here); not read
 
 ## Remaining gaps
 
 - [p303] six words do not read as written: sews, nuret, fl, gehestall, b (R20), gitt - blocker: illegible for the four with doubtful digits; gehestall and gitt (and b) are as written, the writer's slips; the clerk's line has seyn, und, weit at three of them
 - [p303] a person compared 15 places with image 303, not all 352 groups - blocker: needs-physical-access for a person's full check; the transcription is by AI sessions
-- the left pages of images 303 and 304 (the rest of this despatch) - blocker: none; open under catalogue 1772, the line ends run into the binding
+- [p386] five words that do not read as written (ttausche, dortern, spargire, sake, ta) - blocker: no-key-material; ttausche, dortern and spargire have sure digits and lack or add a letter (Dörffler's own enciphering); sake and ta are doubtful digits that give no word either way (the clerk has none at sake and das at ta)
+- [p386] the exchange of 223 and 225 against the key sheet - blocker: needs-physical-access; no image of the key sheet is held here (the exchange is accepted on order and use)
+- [p386] a person's check of the 352 groups against image 386 - blocker: needs-physical-access; the transcription is by AI sessions
+- the left pages of images 303 and 304 (the rest of this despatch) - blocker: none; open under catalogue 1772, the line ends run into the binding (outside the documents counted here)
+- the earlier pages of the despatch of 18 June 1683 (before image 386 right) - blocker: none; outside the documents counted here, open under catalogue 1772
 
 Image 304 right: none that bar the class: every cipher word reads. Not done: a person's comparison of the 268 groups with the images, and the clear closing paragraph (image 304 bottom, 305) is not transcribed here (blocker: needs-physical-access for a person's check; the transcription is by AI sessions only).
 
 ## Escalation
 
-- [x] siblings: Diplomatica Polonica 19/100-103 hold more Dörffler despatches (catalogue 1772, 1773); 1773 is read in part in `targets/dorffler1689/`; the rest of the volumes are open, see `research/dudout_dorffler1773/`
+- [x] siblings: image 386 right (18 June 1683) added in round 32; Diplomatica Polonica 19/100-103 hold more Dörffler despatches (catalogue 1772, 1773); 1773 is read in part in `targets/dorffler1689/`; the rest of the volumes are open, see `research/dudout_dorffler1773/`
 - [x] clear-pages: the despatch has clear bridges and a clear close; the Stockholm interlinear decipherment is on the page and agrees
-- [x] known-keys: the original key (Chifferklaver vol. 3, III:20) is the key applied
+- [x] known-keys: the original key (Chifferklaver vol. 3, III:20) is the key applied, with 223 and 225 exchanged in the transcription (round 32, `key_corrections.tsv`)
 - [x] print: the contributor's web searches found no edition; not repeated here
 - [x] key-rebuild: not needed, the original key reads the cipher
 - [x] retry: the four doubtful digits were retried against the key (see Transcription doubts)
 
 ## Credits
 
-Key: Mike German (Steps Ventures), transcription of the original key, CC BY 4.0. Transcription, decipherment, reading and translation: minimumnz, with AI sessions (PR #1439), image 304 right; Andrew Aymeloglu with Claude (PR #1561), image 303 right; contemporary decipherment: the Stockholm chancery.
+Key: Mike German (Steps Ventures), transcription of the original key, CC BY 4.0. Transcription, decipherment, reading and translation: minimumnz, with AI sessions (PR #1439), image 304 right; Andrew Aymeloglu with Claude (PR #1561), image 303 right, and (PR #1639) image 386 right, with the 223/225 exchange; contemporary decipherment: the Stockholm chancery.

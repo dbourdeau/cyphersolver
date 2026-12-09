@@ -167,3 +167,34 @@ Conclusion offered: either a code that needs a lost key, or a Pombaline fabricat
   - `decomposed_207` (`207/61`): PT 1-to-1 `9/20` (mean `0.613`, median `0.766`, max `1.000`, real `z = +0.74`), PT homophonic `K=61` `0/20` (mean `0.161`); LA 1-to-1 `9/20` (mean `0.566`, median `0.507`, max `1.000`, real `z = +1.04`), LA homophonic `K=61` `0/20` (mean `0.104`).
   - `nz_digits_143` (`143/9`): PT 1-to-1 `4/20` (mean `0.485`, real `z = +2.86`), 9-symbol compressed `0/20` (mean `0.131`); LA 1-to-1 `6/20` (mean `0.405`, real `z = +0.35`), 9-symbol compressed `0/20` (mean `0.098`).
   - All cardinality-matched substitution tests (`K=89`, `K=61`, `9-symbol`) remain **underdetermined** (`0/20` recovery), giving no negative result.
+
+## Review (9 Dec 2026, round 32, PR #1637)
+- **Reproduced.** `verify_2261.py` passes; `reproduce_controls.py --verify` passes; `reproduce_controls.py --full` (30 s
+  here) gives every figure of the follow-up exactly (e.g. `plain_149` PT 1-to-1 5/20, mean 0.460; `decomposed_207` LA
+  9/20, mean 0.566; homophonic `K = 89/61` and 9-symbol 0/20). The bijective change is correct: the key now runs over the
+  whole corpus alphabet with unused slots, a swap always moves at least one active type, and the returned key is
+  restricted to the stream's types. As expected it lowers the length-only 1-to-1 pass rates a little (8/20 to 5/20 on
+  `plain_149` PT); the cardinality-matched controls stay at 0/20, so substitution tests remain underdetermined and there
+  is still no negative result.
+- **Foliation.** The relabelling of `pba-614_0065`/`0066` as the recto and blank verso of one removal slip for ff. 31-32
+  fits the slip's text and removes the round-30 doubt about `f. 32v`. `frames.tsv` now lists `0063`-`0073` with sizes and
+  hashes. Not seen here: the BND host is refused by this session's network proxy, so the frames, the slip and f. 36r are
+  the contributor's report (a proxy refusal is not an outside blocker; the second-reader gap stays open, not blocked).
+- **Louet.** Reading `S.r Lute Gor de Maim` as Louet, Governor of Mahé, from the French letter on f. 36r (`a Maij ce 27.
+  juin 1760`, to the Conde da Ega, signed `Louet`) is a good identification and replaces the catalogue's "Luiz Gordi" at
+  Mahim; it is the contributor's reading of a frame not seen here, and Louet's office was not checked in a reference work.
+- **human_check.** The record says the contributor looked at the scans. A `human_check` is a person's comparison of a
+  passage with the image without AI help; whether that holds here is not stated (the transcription itself is Gemini's).
+  The record is kept with that caveat in its note; it is not a second reader of the transcription and does not close
+  that gap.
+- **Maim / Maim Reverso parity.** The `27 == 27` count rests on three choices made after looking: `M07` left out, the `1`
+  of `001` counted, and `/ 51` rather than `751` in `M04` (with `751` it is 28). The sums (121 against 120) and the
+  digit multisets differ. It is a count match with several free choices, not evidence of a rule; the contributor says as
+  much. `M04` `751` / `dant lus` is a visual alternative to the baseline row and stays a doubt.
+- **Vide Literam / Prova tests.** The four internal pointers were tested for sum, difference and mod-9 rules against the
+  rows they can point to; none holds. With so many candidate rows and moduli a chance hit is likely (`G06` and `Lx.a`
+  share mod 9 = 3), so this is a recorded negative without a control, not a ruling-out.
+- **Outcome:** not solved, attempt open; `Status: in progress` kept. Open: an independent reader of the transcription,
+  the key or covering letter (the removed ff. 31-32, `COD. 10566//3`), and a use of the `Maim` / `Maim Reverso` parallel
+  that goes beyond counts.
+

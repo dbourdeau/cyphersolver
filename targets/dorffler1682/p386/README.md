@@ -1,5 +1,7 @@
 # dorffler1683p386: Simon Dörffler to King Charles XI of Sweden, Warsaw, 18 June 1683, image 386 right (catalogue 1772)
 
+> Round 32 (9 Dec 2026): filed in PR #1639 as its own folder (`dorffler1683p386`) and merged into `targets/dorffler1682/` (one key, one folder); this file is the contributor's NOTES.md, kept as written. The exchange of 223 and 225 was accepted and is now also in `dorffler1682/key_corrections.tsv`; the count and class used by the target are in `dorffler1682/NOTES.md` and `dorffler1682/profile.json`.
+
 **Status:** Read with the known original Riksarkivet key (`key.tsv`, transcribed by Mike German / Steps Ventures, CC BY 4.0), with two of its values exchanged (`key_corrections.tsv`: 223 *wie*, 225 *wir*). 123 cipher words: 114 as the key gives them, 4 with a one-digit slip inside a word, 5 holes. Read share 118 of 123 (0.959). **This depends on the exchange.** With `key.tsv` as transcribed, *wieder* (three times) and *wie* (once) do not read and the share is 114 of 123 (0.927), read in part. The maintainers decide.
 
 This is the last page of the despatch: the cipher ends in the middle of a sentence that runs on in clear to the subscription.

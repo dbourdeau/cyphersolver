@@ -228,6 +228,12 @@
    ],
    "what": "Updated reproduce_controls.py anneal_sub(bijective=True) to swap across the full corpus alphabet (removing top-K bias) while keeping stdout-by-default. Re-ran 20 PT + 20 LA controls: cardinality-matched homophonic (K=89/61) and 9-symbol compressed recover 0/20 (underdetermined); length-only 1-to-1 pass rates drop as expected (plain_149 PT 5/20 mean 0.460, LA 5/20 mean 0.431; decomposed_207 PT 9/20 mean 0.613, LA 9/20 mean 0.566; nz_digits_143 PT 4/20 mean 0.485, LA 6/20 mean 0.405).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Project review of PR #1637 (round 32). verify_2261.py and reproduce_controls.py --verify pass; reproduce_controls.py --full (30 s) reproduces every figure of the follow-up (plain_149 PT 1-to-1 5/20 mean 0.460, decomposed_207 LA 9/20 mean 0.566, homophonic K=89/61 and 9-symbol 0/20). The full-alphabet bijective swap is correct and lowers the length-only 1-to-1 rates slightly; cardinality-matched controls stay 0/20, substitution tests underdetermined. Removal-slip foliation (0065/0066 recto and blank verso, ff. 31-32) accepted as the contributor's report; Louet of Mahé as 'S.r Lute Gor de Maim' recorded as the contributor's identification; neither seen here (BND refused by the proxy). The 27 == 27 parity rests on choices made after looking (M07 omitted, 001's 1 counted, /51 not 751) and is not evidence of a rule; the Vide Literam / Prova mod-9 tests have no control and many candidate rows. Outcome unchanged: not solved, attempt open.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -278,7 +284,7 @@
    "date": "2026-12-09",
    "passage": "BND scans pba-614_0063 to 0073 (ff. 30r-36r, including removal slip 0065-0066 and ff. 33r-34v)",
    "result": "confirmed",
-   "note": "Directly inspected BND scans pba-614_0063..0073: confirmed 0065-0066 are recto/blank verso of the blue-ruled removal slip for ff. 31-32, 0063-0064 are f. 30r-30v, 0071-0072 are f. 35r-35v (Surat, 28 Jan 1760), 0073 is f. 36r (Gov. Louet at Mahe, 27 Jun 1760), and verified ff. 33r-34v doubts (M04 751/dant lus ligature, M06 +, MR04 Z, F03 876341502)."
+   "note": "Directly inspected BND scans pba-614_0063..0073: confirmed 0065-0066 are recto/blank verso of the blue-ruled removal slip for ff. 31-32, 0063-0064 are f. 30r-30v, 0071-0072 are f. 35r-35v (Surat, 28 Jan 1760), 0073 is f. 36r (Gov. Louet at Mahe, 27 Jun 1760), and verified ff. 33r-34v doubts (M04 751/dant lus ligature, M06 +, MR04 Z, F03 876341502). Contributor's report (PR #1637); whether the inspection was made without AI help is not stated, and the frames were not seen in the round-32 review (BND host refused by the review session's proxy). Not a second reader of the transcription."
   }
  }
 }

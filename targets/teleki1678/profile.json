@@ -198,6 +198,12 @@
       "kind": "transcription",
       "what": "Contributor stage 11c (impossiblebearclaw): full 12-letter human visual check against Gergely (1926) Vol. VIII pp. 9-96 restored 3 dropped K1 figures on p. 20 (40. 43. 43. -> lejek, készület), 10 four-digit/hundred K4 nulls (1000./800.; added K4_1000 and froze protocol/key_k1_k4_v4.tsv + DigiCert .tsr), and an omitted 9-group H15 run on p. 88 (46. 30. 15. 47. 15. 10. 16. 22. 28. -> [?46] ok [?47] kelöt) in transcription_v3.txt (2760 tokens, 94 spans), identified Fajgyel = Faigel (p. 30), and fixed C.Tel.04 [l]evő. docs/_replay.py --check passed (0 unmarked, 0 dropped); v10_relabel.py measured 427 read, 227 holes in 654 cipher words (read_share 0.653).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "what": "Project review of PR #1633 (round 32). verify_2218.py, _check_profile, _replay --check (0 unmarked), tools/holdout/check.py (H15 only), _validate (pass, z 41.4) all pass; the v4 RFC 3161 stamp verifies (DigiCert, 2026-12-09 18:05:17 UTC) and its hashes match; nothing measured against v4. jő/ző as K1 10/20 with a mark on the 0 (ü, ö) accepted from the crop of Gergely pp. 9-10 and p. 27. p. 88 crop confirms the restored 9-group H15 run; the p. 20 crop does not show the restored K1 line end. Read share recounted 427/654 = 0.653 (v10_relabel.measure); _check_reading 0.038. The needs-physical-access gap over all 227 holes relabelled workable (it includes the open codes and bracketed letters not shown to be typesetter slips). Outcome unchanged: read in part, in progress.",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -320,8 +326,8 @@
         "blocker": "open-codes"
       },
       {
-        "item": "Unrecoverable 1-off Gergely (1926) typesetter slips (227 total marked word holes including open codes in 654 cipher words; read_share = 0.653) require consultation of Teleki's original manuscript letter-book (Pokoly-Nagy G2 506 / DECODE R4828-R4833, Private Ciphertext).",
-        "blocker": "needs-physical-access"
+        "item": "Letters and words that do not read as printed (227 marked word holes in 654 cipher words, including the 158 open codes; read_share = 0.653): printed slips in Gergely (1926), to be settled on Teleki's manuscript letter-book (Pokoly-Nagy G2 506 / DECODE R4828-R4833, Private Ciphertext), or wrong and missing values of the rebuilt keys K1-K4, not yet told apart.",
+        "blocker": "workable"
       }
     ],
     "texts": [
@@ -352,7 +358,7 @@
       "date": "2026-12-09",
       "result": "corrected",
       "passage": "All 12 unread letters in Gergely (1926) Vol. VIII (pp. 9-11, 19-21, 27, 30-32, 37-39, 42-44, 51-52, 88, 96)",
-      "note": "Page-by-page human visual verification of all 12 letters confirmed all 18 typesetter-slip spots verbatim in Gergely (1926), restored 3 dropped K1 groups on p. 20 (40. 43. 43. -> lejek, keszulet), 10 four-digit/hundred K4 nulls (1000./800.), and an omitted 9-group H15 run on p. 88 (46. 30. 15. 47. 15. 10. 16. 22. 28. -> ... ok ... kelot), and identified Fajgyel = Faigel from p. 30 clear text."
+      "note": "Page-by-page human visual verification of all 12 letters confirmed all 18 typesetter-slip spots verbatim in Gergely (1926), restored 3 dropped K1 groups on p. 20 (40. 43. 43. -> lejek, keszulet), 10 four-digit/hundred K4 nulls (1000./800.), and an omitted 9-group H15 run on p. 88 (46. 30. 15. 47. 15. 10. 16. 22. 28. -> ... ok ... kelot), and identified Fajgyel = Faigel from p. 30 clear text. Contributor's report (PR #1633); whether it was made without AI help is not stated (round-32 review). The p. 20 crop does not show the restored 40. 43. 43. line end."
     }
   }
 }
