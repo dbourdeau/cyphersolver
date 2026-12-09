@@ -6513,6 +6513,14 @@
    "by": "Craig Vander Galien, with AI agents",
    "year": 1817,
    "note": "Rebuilt from the contemporary gloss on AGI ESTADO,100,N.113 (2), frame 5, and the glossed letter of 7 March 1817 (frames 1-2); alphabet A predicts 73 of 76 aligned letters of the 12 March gloss; replayed by the project (23 of 24 words exact)."
+  },
+  {
+   "id": "k-wrangel1628",
+   "label": "Herman Wrangel's German letter cipher, 1628: groups 10-112 in two halves, a-m on even groups and n-z on the odd groups beside them, two to four homophones a letter (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Viktor Kvant, with AI agents",
+   "year": 1628,
+   "note": "Rebuilt from the chancery decipherment written over the other cipher lines of the same letter (Riksarkivet R0002229, images 334 right and 335 left) and applied to the six lines without one. Replayed by the project on all 121 groups; statistical test underdetermined (121 groups)."
   }
  ],
  "links": [
@@ -10691,6 +10699,12 @@
    "target": "alfonso1817",
    "how": "rebuilt from",
    "note": "alphabet B rebuilt from the gloss over rows 3-4 of frame 5; ñ = x from the gloss's excto"
+  },
+  {
+   "key": "k-wrangel1628",
+   "target": "wrangel1628",
+   "how": "rebuilt from",
+   "note": "rebuilt from the decipherment over the other lines of the same letter; two holes, a writer's slip and an overwritten group"
   }
  ],
  "sources": [
@@ -12513,6 +12527,9 @@
   },
   {
    "key": "k-alfonso1817"
+  },
+  {
+   "key": "k-wrangel1628"
   }
  ],
  "unlinked": {
