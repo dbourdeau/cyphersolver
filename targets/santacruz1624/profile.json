@@ -1,0 +1,278 @@
+{
+ "schema_version": 1,
+ "target": "santacruz1624",
+ "title": "Philip IV's key of 1624-1625 in the Santa Cruz papers: Juan de Ciriza to the Marquis of Santa Cruz, 17 October 1624, and Philip IV to the Duke of Feria, 11 October 1625 (catalogue 5453, 5452)",
+ "documents": [
+  {
+   "id": "santa-cruz-c49-d114",
+   "read": "read",
+   "shelfmark": "AHNOB, SANTA CRUZ,C.49,D.114 (PARES 12874471), image 13 (cipher), 14 (docket); catalogue 5452",
+   "date": "Madrid, 11 October 1625 (copied chapter)",
+   "year": 1625,
+   "country": "Spain",
+   "route": "Madrid -> Milan",
+   "places": {
+    "from": "Madrid",
+    "to": "Milan"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment of D.114. The same-day letter to Santa Cruz D.112, deciphered in D.113, says the King is writing to Feria to send 1,500 horse if the Naples cavalry is late (the subject and the figure), and is one of the key's two sources."
+   },
+   "length": {
+    "tokens": 146,
+    "unit": "symbols",
+    "measured": true,
+    "file": "vandergalien/5452/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "PARES images",
+    "image_quality": "good",
+    "notes": "Codex transcription and an independent blind Gemini transcription, disagreements ruled on the image (vandergalien/5452/TRANSCRIPTION_DOUBTS.md); frame 13 compared with the transcription by eye in round 31."
+   }
+  },
+  {
+   "id": "santa-cruz-c49-d116",
+   "read": "read",
+   "shelfmark": "AHNOB, SANTA CRUZ,C.49,D.116 (PARES 12874471), image 19 (letter), 20 (docket); catalogue 5453",
+   "date": "Madrid, 17 October 1624",
+   "year": 1624,
+   "country": "Spain",
+   "route": "Madrid -> the Marquis of Santa Cruz",
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment of the clause; D.118 deciphers D.115 (16 Oct 1624), a different letter, used for the key."
+   },
+   "length": {
+    "tokens": 13,
+    "unit": "symbols",
+    "measured": true,
+    "file": "vandergalien/5453/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "PARES images",
+    "image_quality": "good",
+    "notes": "Codex transcription and an independent blind Gemini transcription: the 10 valued groups agree, the unvalued final loop differs; frame 19 compared with the transcription by eye in round 31."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Philip IV's key of 1624-1625 in the Santa Cruz papers (C.49): a homophonic syllabary of numbers and two- or three-letter groups (fre/fri/fra = que, son = lo, san = la, ha = sa, he = se), single letters and drawn signs (Cbig = n, 8 = a, 37 = s), a nomenclator of numbers and groups (129 Duque de Alba, 207 Napoles, fin caualleria, lar Argel), and marks above a group that cancel it. Different from cipher A (K6A), key B, the 1634 key and the 1635 sheet of the same fonds.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": "unknown",
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names",
+    "places"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "unknown",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No text of either letter found (contributor's PRIOR_ART.md: PARES, CCE II, Patón Roldán on Verrua 1625, web searches). The same-day pair D.112/D.113 gives the subject and the figure of D.114. Catalogue 5452 and 5453 (vetted 8 Dec 2026) open.",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "first_date": "2026-12-09",
+  "last_date": "2026-12-09",
+  "human_role": "Craig Vander Galien directed the work and takes responsibility for the edition; AI agents (Codex, Gemini, Claude) aligned the pairs, transcribed, read and translated. Sent as issues #1625 and #1626; the project checked the key against the ledgers, the transcriptions against the images, the counts and the key's distinctness, and wrote it up.",
+  "models": [
+   "OpenAI Codex, Google Gemini, Anthropic Claude (contributor's agents)",
+   "Claude Opus 5.5 (project review, round 31)"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-09",
+   "kind": "access",
+   "what": "Contributor: PARES unit 12874471 (C.49 D.111-131) opened; two cipher letters with contemporary decipherments identified, D.115/D.118 (16 Oct 1624) and D.112/D.113 (11 Oct 1625). Work done before the issue date; the dates of the steps are the issue date.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching",
+    "manual reconstruction"
+   ],
+   "what": "Contributor: key aligned phrase by phrase on the two pairs (5453/sibling_alignments.tsv), every value graded D with frame and phrase; the pre-target key reads 45 of 66 words of D.114.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "transcription",
+   "what": "Contributor: D.114 (frame 13) and D.116 (frame 19) transcribed by Codex and independently blind by Gemini; D.114 13.04:2 ruled son on the image (blind san).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Contributor: 21 more values aligned on the same two pairs (e.g. fin caualleria, 207 Napoles from D.112/D.113; yloop l from D.115/D.118), looked for after the target was seen; none from D.114 or D.116.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "reading",
+   "what": "Contributor: D.114 64 read of 66 total cipher words (63 on the blind transcription), D.116 3 of 4; Spanish readings and English translations, holes bracketed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Maintainer review (round 31): every sure word rebuilt by script from the D values (64 of 64, 3 of 3); the two letters' keys agree on all 112 shared signs; compared with K6A (0 of 45 shared signs agree), key B (0 of 18), the 1635 sheet (0 of 56) and the 1634 key (4 of 26): a key of its own; frames 13 and 19 compared with the transcriptions by eye. D.116 read under the short-text floor (README, 19 Nov 2026). The contributor's replay not run.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "Key rebuilt by the contributor from two contemporary cipher/decipherment pairs of other letters in the same unit (D.115/D.118 of 1624, D.112/D.113 of 1625), then applied to the undeciphered D.114 and D.116; no value is taken from them.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.957,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "Cipher words, sure words only, from each letter's words.tsv, recounted here (9 Dec 2026): D.114 64 of 66 (63 on the raw blind transcription; 62 of 64 if the code 129 Duque de Alba is one word), D.116 3 of 4 (short-text floor: one hole, two allowed); 67 of 70 = 0.957.",
+  "first_break": true,
+  "verification": [
+   "contemporary decipherment",
+   "historical consistency"
+  ],
+  "codes_open": {
+   "open": 3,
+   "tokens_open": 3
+  },
+  "credits": [
+   {
+    "who": "vandergalien",
+    "role": "solution",
+    "note": "key of 1624-1625 rebuilt from the contemporary decipherments D.118 and D.113 of the unit; D.114 and D.116 transcribed and read, Spanish readings and English translations (edition github.com/CraigVG/santa-cruz-1632-1634-ciphers, tag v1.2.0)",
+    "date": "2026-12-09",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1625 and https://github.com/dbourdeau/cyphersolver/issues/1626"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "D.114 lugar: sun unvalued",
+    "blocker": "open-codes",
+    "detail": "sun occurs in neither pair"
+   },
+   {
+    "item": "D.114 ninguna: the final na unvalued",
+    "blocker": "open-codes",
+    "detail": "the sign occurs in neither pair"
+   },
+   {
+    "item": "D.116 materia: the final loop unvalued",
+    "blocker": "open-codes",
+    "detail": "the loop occurs in neither pair"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "santa-cruz-c49-d114",
+    "label": "Philip IV to the Duke of Feria, Madrid, 11 October 1625, copied chapter (AHNOB SANTA CRUZ,C.49,D.114; catalogue 5452)",
+    "transcription": "vandergalien/5452/transcription.txt",
+    "decryption": "vandergalien/5452/decryption.txt",
+    "reading": "vandergalien/5452/reading_es.md",
+    "translation": "vandergalien/5452/translation_en.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.97,
+    "cipher_words": 66,
+    "holes": 2,
+    "summary": "A chapter of the King's letter to the Duke of Feria, governor of Milan, copied for Santa Cruz during the Verrua campaign of 1625: if the cavalry expected from Naples has not come, Feria is to send him 1,500 horse at once and use in their [?place] the men the Duke of Alba sends, so that his entry is not delayed. Words in brackets are holes of the reading.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude (AI agent), maintainer review round 31",
+     "date": "2026-12-09",
+     "note": "reading_es.md read as Spanish against decryption.txt: two coherent sentences; two holes (lugar, ninguna), both bracketed; the doubled de los de los is in the cipher.",
+     "reader_kind": "model",
+     "independent": false
+    }
+   },
+   {
+    "doc": "santa-cruz-c49-d116",
+    "label": "Juan de Ciriza to the Marquis of Santa Cruz, Madrid, 17 October 1624 (AHNOB SANTA CRUZ,C.49,D.116; catalogue 5453)",
+    "transcription": "vandergalien/5453/transcription.txt",
+    "decryption": "vandergalien/5453/decryption.txt",
+    "reading": "vandergalien/5453/reading_es.md",
+    "translation": "vandergalien/5453/translation_en.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.75,
+    "floor_used": true,
+    "cipher_words": 4,
+    "holes": 1,
+    "summary": "The secretary of state Juan de Ciriza tells Santa Cruz that this courier carries the answer to his letters on the secret [?matter], the only enciphered words, and that the place to beach the Real and the Patrona galleys will be answered soon. Read under the short-text floor: one hole in four cipher words.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude (AI agent), maintainer review round 31",
+     "date": "2026-12-09",
+     "note": "reading_es.md: the four-word clause en la [?materia] segreta fits the clear sentence around it; one hole.",
+     "reader_kind": "model",
+     "independent": false
+    }
+   }
+  ],
+  "key_file": [
+   "vandergalien/5452/key.json",
+   "vandergalien/5452/key_extensions.tsv",
+   "vandergalien/5453/key.json",
+   "vandergalien/5453/key_extensions.tsv",
+   "vandergalien/5453/sibling_alignments.tsv"
+  ],
+  "provenance": "contributed",
+  "validation": {
+   "date": "2026-12-09",
+   "verdict": "not applicable",
+   "notes": "No held-out test: the key was built from all the aligned pairs available (D.115/D.118, D.112/D.113) and not frozen and scored on a deciphered letter kept apart. The project rebuilt every sure word from the graded values; that is a replay, not a test of the key."
+  }
+ }
+}
