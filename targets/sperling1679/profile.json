@@ -253,7 +253,7 @@
    "Google Gemini through Google Antigravity (transcription and text analysis), with the contributor's own Python scripts (his statement, issue #1562, 9 Dec 2026); maintainer review and replays by Claude (AI agent) for Daniel Bourdeau, round 28"
   ],
   "first_date": "2026-12-09",
-  "last_date": "2026-12-09"
+  "last_date": "2026-12-10"
  },
  "solution": [
   {
@@ -292,6 +292,15 @@
    "kind": "literature search",
    "what": "Prior art from the catalogue vetting of 8 Dec 2026 (DECODE, Tomokiyo, Lasry, editions): no reading of these letters found; the contributor reports the same on 9 Dec. His claim that the decipherments are first readings rests on that search.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Maintainer review (round 30) of PR #1610: reading files replay his transcription; 182 now 'it' (his image check), skepp a slip. Per letter: 5871 65/67, 5872 12/12, 5873 242/254, 5891 9/10 (floor), 5973 48/51 (94.1%, under the bar), 5974 76/80; 452 of 474 in all. Glossed leaves checked against the readings: 35 codes used never occur in them, and 46 sure words depend on such positional values; his provenance column marks 256 of 257 values as alphabetical fill and is not usable.",
+   "technique": [
+    "key matching"
+   ],
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -327,27 +336,21 @@
   ],
   "gaps": [
    {
-    "item": "Code 182: ke in \"skepp\" (5871) against \"hit\" (5872) and \"profitera\" (5974); look at the three places on the images",
-    "blocker": "not-attempted"
+    "item": "Eighteen words with the writer's slips across the six letters (now including `s{+ke}pp` in 5871)",
+    "blocker": "illegible",
+    "detail": "the signs are on the scan, the writer wrote another number; the rebuilt key does not qualify for the one-digit rule"
    },
    {
-    "item": "About 38 values filled in from alphabetical position only, met in the bare letters (not in the glosses); which they are is in his glossed-leaf files, not in the deposit",
-    "blocker": "not-attempted"
-   },
-   {
-    "item": "Eighteen words with the writer's slips across the six letters (as listed in the table above); the signs are on the scan, the writer wrote another number, and the rebuilt key does not qualify for the one-digit rule",
-    "blocker": "illegible"
-   },
-   {
-    "item": "Six guessed words (`[?så]`, `[?kos]`, `[?ut]`, `[?simfat]`, `[?mäcken]`, `[?däman]`)",
+    "item": "Guessed words (`[?så]`, `[?kos]`, `[?ut]sände`, `[?simmf]`, `[?mäckn]`, `[?däman]`)",
     "blocker": "open-codes"
    },
    {
-    "item": "A reading file per letter tying each word to its groups and marking every departure from the decode (asked of the contributor)",
-    "blocker": "not-attempted"
+    "item": "35 codes used in the readings that occur in none of the glossed leaves sent (46 words marked sure depend on them): values from alphabetical position and context, evidence per code not yet set out",
+    "blocker": "not-attempted",
+    "detail": "his provenance column marks 256 of 257 values as alphabetical fill and cannot be used"
    },
    {
-    "item": "The transcriptions of the ten glossed leaves and the held-out test files (not in the deposit; asked)",
+    "item": "Code 182 = it on the scans of 00108R, 00101R and 00212R (his check), not opened here",
     "blocker": "not-attempted"
    },
    {

@@ -89,24 +89,51 @@ v1 already filed (PDF and solver not kept).
 
 ## What stays open
 
-See Remaining gaps. A first reading of 323R as Swedish by the repository's count needs a word division of the combined decode.
+See Remaining gaps and the round 30 section below (10 Dec 2026), which supersedes the list that stood here.
+
+## Round 30 (10 Dec 2026): his clear-list comparison (PR #1610), the receipt, prior art
+
+File: `contributor_kvant/r29_2026-12-09/clear_lists_comparison.md` (with SHA256SUMS).
+
+- **Items 1-21 against the clear lists (his comparison, not redone item by item here).** He finds all 21 items of the
+  cipher inventory in the Dutch notarial list of 1694 on 00315R-00316L, often word for word, and in the German memorial
+  (00320R-00321) and the two Swedish lists of 11/21 Dec 1694 (00325-00327L, Pro Memoria with values; 00327R-00329, fair
+  copy signed by Lillieroot, Grill and Carelsteen). Item 21: the Dutch list has *sestigh* (60) as the cipher's *tsestig*,
+  the German and Swedish lists 63, so the cipher follows the Dutch list. If his comparison holds, the Dutch items have a
+  clear text in the volume besides the writer's own interlinear syllables.
+- **Image 00335R opened here.** A receipt signed "Gideon von Nummers", dated at the foot "Haag d 22 Jun 1695", citing
+  the King's letter "af d. 8 Maij" (twice), the seals of Lillieroot, Grill and Carelsteen, and listing the numbers
+  "22, 23, 24, 25, 26, ... 39, 40". So Captain Nummers received items 22-40 in June 1695. 00323R asks for the King's
+  orders in case "Capitain nummers" should arrive before them, so it was written after Nummers was named and before his
+  receipt: between the inventory of December 1694 and June 1695. His dating to May-June 1695 is within that span; the
+  exact date needs the opening leaf.
+- **Prior art searched here (10 Dec 2026).** `research/archive_sweep_2026-10/known.py` on Lillieroot, A0073503, K 99,
+  Nummers (repository ledgers, leads, the harvested DECODE records, Cryptoole): no hit beyond this folder and the Bonde
+  entries of 1674-1678. Local copies of Lasry's GL.htm: no hit for Lillieroot or Christina. Web searches for the jewel
+  redemption of 1694-1695 with Lillieroot, Grill and Carelsteen, and for "Lillieroot" on Tomokiyo's Cryptiana and DECODE:
+  nothing. He reports the same (0 hits in DECODE, Tomokiyo, Lasry). No printed inventory of the redemption was found.
+- **The opening leaf of 00323R.** The Riksarkivet search (sok.riksarkivet.se) answers 403 to this session's scripted
+  requests, and the session has no browser, so Lillieroot's despatches of 1695 (Diplomatica Hollandica) were not
+  searched; the next attempt should use Chrome (CLAUDE.md, archive sweeps blocked by a bot check).
+
+The readings stand as in round 28 (00322-00324 read from the writer's syllables; 00323R 101 of 106, 95.3%). The target
+stays **in progress** until the opening leaf has been looked for and the rest of K 99 checked for the same table.
+
 
 ## Remaining gaps
 
-- The opening leaf of the dispatch whose cipher part is 00323R: not in K 99 images 00305-00340 (his search); Lillieroot's despatches of May-June 1695 not searched - blocker: not-attempted
+- The opening leaf of the dispatch whose cipher part is 00323R: not in K 99 images 00305-00340 (his search); Lillieroot's despatches of 1695 in Diplomatica Hollandica not searched (sok.riksarkivet.se answers 403 to scripted requests; needs Chrome) - blocker: not-attempted
 - Two unread words on 00323R (1203 under an illegible gloss, 1903) and three read from alphabetical slots under faded gloss (1151, 1152/493, 1286) - blocker: illegible
-- Dutch items 1-21 compared with the clear inventories in the volume (00315R-00316L, 00320R-00321, 00325-00329) - blocker: not-attempted
-- The date of 00323R (May-June 1695 by his reading of the receipt at 00335R) - blocker: not-attempted
 - The other pages of K 99 and of the collection that may use the same table - blocker: not-attempted
+- Items 1-21 against the clear lists: his comparison filed, not redone item by item here - blocker: not-attempted
 - Transcription compared with the image on one line only - blocker: needs-physical-access
-- Prior art (DECODE, Tomokiyo, Lasry, printed inventories of the jewel redemption) - blocker: not-attempted
 
 ## Escalation
 
 - [x] siblings: `bonde1676` (Lillieroot co-signed the 1676 Paris despatches) is a different table; no comparison attempted here.
 - [x] clear pages: the writer's syllable-by-syllable reading of the Dutch items is the plaintext used; the receipt at 00347 is clear text, not read for the key.
 - [ ] known keys: none found in the repository.
-- [ ] print: not searched. Clear lists in the volume: 00321 (German, items 20-40), 00325 (Swedish, items 1-10), not yet compared item by item.
+- [x] print: DECODE harvest, known.py, GL.htm, Cryptiana and web searched (round 30): no edition or reading found. Clear lists in the volume compared item by item by the contributor (PR #1610): 21 of 21 items found.
 - [x] retry: word division of 323R by the contributor, counted here (101 of 106, round 28); a held-out test on a later K 99 leaf not made.
 
 ## Credits

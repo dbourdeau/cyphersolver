@@ -69,15 +69,29 @@ reports the same. Bonde's key itself is in `targets/bonde1676` (read in part, co
 
 ## What stays open
 
-See Remaining gaps. Before a write-up: a reading file per letter with each word's groups and every departure marked, and the
-transcription compared with the images.
+See Remaining gaps and the round 30 section below (10 Dec 2026), which supersedes the list that stood here.
+
+## Round 30 (10 Dec 2026): his reading files and glossed-leaf transcriptions (PR #1610)
+
+Files: `contributor_kvant/r29_2026-12-09/` (reading_5517.tsv, reading_5518.tsv, reading_5519.tsv, sperling2_glossed_A/B.tsv
+for 00019L and 00020R, README_r29.md, SHA256SUMS).
+
+- **Replay.** The groups of the three reading files are, in order, the groups of his transcription (61, 93 and 212). No
+  word marked sure differs from the key's output.
+- **5517, `upå`.** His new division reads 00013R line 3 as "aletädes flitigt på vägarne": 114 *t* closes *flitigt* and 72
+  160 is *på*, as the key gives them. The departure counted in round 28 disappears; 5517 is 15 of 15.
+- **Count, per letter.** 5519: 10 of 10. 5517: 15 of 15. 5518: 45 words, 42 sure, 3 holes ([189], [207],
+  `conser{+v}era`): **93.3%**, under the bar, and 45 words is too long for the short-text floor. All: 67 of 70 (95.7%), but
+  the bar applies to each letter, so 5518 is read in part and the target with it.
+- The glossed-leaf transcriptions (00019L, 00020R) are now here; not used for a new check in this round.
+
+The target stays **in progress**: 5518 is under the bar, and the image comparison and the other letters are not done.
+
 
 ## Remaining gaps
 
-- Codes 189 and 207 before "2000 tunnor miöl" (5518) - blocker: open-codes; Bonde's table has no word codes in this range in `bonde1676/key.tsv`
-- Two words with a slip (`upå` in 5517, `conser{+v}era` in 5518) - blocker: illegible; the writer wrote another number, and the rebuilt key does not qualify for the one-digit rule
-- A reading file per letter tying each word to its groups and marking every departure from the decode - blocker: not-attempted (asked of the contributor)
-- The transcriptions of the glossed leaves 00019L and 00020R - blocker: not-attempted (not in the deposit; asked)
+- Codes 189 and 207 before "2000 tunnor miöl" (5518) - blocker: open-codes
+- `conser{+v}era` in 5518 - blocker: illegible
 - Transcription not compared with the images here - blocker: not-attempted
 - Other Sperling letters of July-October 1678 in R0003391 in the same table - blocker: not-attempted
 

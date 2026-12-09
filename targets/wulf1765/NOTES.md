@@ -43,17 +43,34 @@ transcription, 18 crops).
 
 Outcome so far: **key recovered based on adjacent plaintext** (Wenström's glosses), class not read here.
 
-## Next steps
+## Round 30 (10 Dec 2026): his transcription of the clear copy and the alignment (PR #1610)
 
-- Transcribe the clear copy 00007-00010 and align his decode of 00011-00013 against it: share of groups that agree,
-  and the values of the 7.2% unvalued groups, which the clear copy then gives.
-- Check the remaining sections of his decode (Tetuan, *Magdalena*, the Sultan's craftsmen) against 00008-00010.
-- Wenström's letters: his gloss-based test on 00019 is the key's test; the readings themselves are the glosses.
+Files: `contributor_kvant/r29_2026-12-09/` (wulf_1764_clear_00007_00010.txt, wulf_1764_line_alignment.tsv,
+wulf_1764_clear_alignment_stats.json, wulf_1764_unknown_codes_from_clear.tsv, README_r29.md, SHA256SUMS).
+
+- **The clear copy transcribed.** 00007R-00010R in full, docketed "ank: d. 8. Aug." and "Upl: i RådCmr d: 13. Aug 1764",
+  ending "Salée den 21 April 1764". The first nine lines of 00007R were compared with the image here and agree, including
+  "underdånödmiuk", "nådgunstige" and "insända" written over the line.
+- **His alignment (not re-run here).** 86 cipher rows, 2,790 groups, 0 differences from his decode file. His key, built from
+  Wenström's glosses of 1775-1776 without the clear copy, against the clear copy: SequenceMatcher 0.7312 on the body
+  (0.7767 after writing out the honorifics the clear copy abbreviates), and of 2,482 valued body tokens 1,748 exact
+  (70.4%) and 302 partial (12.2%). The 205 groups without a value (94 distinct codes) are given candidate values from the
+  clear copy (`wulf_1764_unknown_codes_from_clear.tsv`, e.g. 617 GU 7 of 7, 440 SVE 5 of 7, 443 MAN 4 of 7).
+- **What this is and is not.** It is a test of the Wenström key against an independent clear text, and it confirms that
+  the cipher letter is the letter of 21 April 1764 (not 1765). It is not yet a reading by the read bar: no file gives
+  each cipher word with its groups and its source (key, or clear copy), and the alignment is by row, with the salutation
+  and honorifics treated apart. With the clear copy beside it, every word the copy covers is read from that plain text
+  (19 Nov rule); what is wanted is a word-level count of where the copy and the cipher differ.
+
+The target stays **in progress**.
+
 
 ## Remaining gaps
 
-- Wulf's decode not compared with the clear copy on 00007-00010 - blocker: not-attempted
-- the clear copy 00007-00010 not transcribed - blocker: not-attempted
+- Word-level reading of Wulf's letter (00011-00013) against the clear copy: each cipher word with its groups, the key's output and the copy's word; count by the read bar - blocker: not-attempted
+- The key extended with the values the clear copy gives for the 94 unvalued codes, and re-tested on Wenström's held-out 00019 - blocker: not-attempted
+- Cipher lines on 00014, 00018, 00022 and 00024 of R0003632 (their clear text is beside them) - blocker: not-attempted
+- Clear copy 00008-00010 not compared with the images here (00007R lines 1-9 agree) - blocker: not-attempted
 
 ## Escalation
 

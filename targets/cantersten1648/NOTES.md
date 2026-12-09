@@ -82,16 +82,35 @@ filed, not counted here; asked for them in the deposit or a pull request.
 
 ## What stays open
 
-See Remaining gaps. The bare lines decode as Swedish letter strings (`dlyftighetförprinscasimirs`, `hollalöntalt`), but they
-are not cut into words and nothing is counted. No word is claimed as sure, so the target stays decoded, not read.
+See Remaining gaps and the round 30 section below (10 Dec 2026), which supersedes the list that stood here.
+
+## Round 30 (10 Dec 2026): his reading files (PR #1610)
+
+Files: `contributor_kvant/r29_2026-12-09/` (reading_009L_012L_13oct1648.tsv, reading_032R_04nov1648.tsv,
+README_cantersten_1648.md, SHA256SUMS). These are the two files of his gist, now in the repository.
+
+- **Replay.** The groups of each reading file, in order, are the groups of his transcription (`D/*.tsv`): letter 1, 1,858
+  groups (the two clear phrases he bracketed in `D/`, "[kan wara att facilitera]" and "[H. K. Maij:t]", are not groups);
+  letter 2 (032_R), 330 of 330.
+- **Count (19 Nov rule, probables and guesses are holes).** Letter 1 (009_L-012_L): 433 cipher words, 405 sure, 9 probable,
+  19 holes: **405 of 433 = 93.5%**, under the bar, so letter 1 is read in part. The holes are mostly single nomenclator
+  codes with no gloss and no second occurrence ([148] [116] [129] [121] [297] [128] [266] [143] [294] [140] [622] [153]
+  [280]) and three short bare spans ([?e], [?sttdef], [?cei]). His running text in the README also supplies words
+  where the cipher has none ([om], [att hon], [möjlighet], [att], [sätta]); those would be further holes.
+  Letter 2 (032_R): 64 words, 63 sure, 1 probable ([?haft]): 63 of 64 = 98.4% by his file; his running text supplies
+  [utan], which makes 63 of 65 (96.9%). Letter 2 is read; 54 of its words are given by gloss and table together, 9 by the
+  gloss alone.
+- His sources column (`both`, `table`, `gloss`) was not compared with the images here beyond what round 28 checked.
+
+So the target stays **in progress**: letter 1 is under the bar with open codes, and the rest of the volume, the sibling
+volume I/5/18 and an image comparison are not done.
+
 
 ## Remaining gaps
 
-- A word-by-word reading of both letters tying each word to its groups and to its source (gloss or table): made by the contributor (9 Dec 2026) but only on a gist this review cannot reach - blocker: not-attempted
-- The 787 bare small groups: decoded as letter strings, not cut into words - blocker: no-key-material (needs a reader's word division and a count by the 19 Nov rule; the table itself is partial)
-- The nomenclator groups above 115 (62 in the transcription): values by context only for many - blocker: open-codes
+- Letter 1 (009_L-012_L): 28 holes of 433 words (19 unread, 9 probable), mostly single nomenclator codes above 115 with no gloss and no second occurrence - blocker: open-codes
 - The rest of volume I/5/17 (72 images; images 36 and 39 look like the same kind of page) - blocker: not-attempted
-- Whether the sibling drafts in I/5/18 (27 images) hold the clear text - blocker: not-attempted
+- Whether the sibling drafts in I/5/18 (27 images) hold the clear text, which could give the open codes of letter 1 - blocker: not-attempted
 - Transcription not compared with the images by a person beyond one line - blocker: needs-physical-access
 
 ## Escalation
@@ -101,7 +120,7 @@ are not cut into words and nothing is counted. No word is claimed as sure, so th
 - [ ] known keys: DECODE R4160 / R4172 (Chifferklaver, 1648) from the leads record, not opened; no Riksarkivet key volume checked.
 - [ ] print: no edition of these letters searched beyond the repository.
 - [x] sibling key: his blind 1657 Lilliecrona key agrees with the 1648 table on 65 of 69 frequent codes (round 26).
-- [ ] retry: word division and count of the bare lines by a reader, then a fresh held-out decode of a later page of the volume.
+- [x] retry: word division and count of both letters by the contributor (PR #1610), counted here: letter 1 405 of 433, letter 2 63 of 64 (round 30).
 
 ## Credits
 

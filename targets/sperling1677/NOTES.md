@@ -82,18 +82,35 @@ contributor reports the same check on 9 Dec. No edition of Sperling's Malmö let
 
 ## What stays open
 
-See Remaining gaps. Before a write-up: a reading file per letter that gives each word with its groups and marks every place
-where the reading departs from the decode, the glossed-leaf transcriptions so that the key can be rebuilt here, and a look at
-5665 on the image.
+See Remaining gaps and the round 30 section below (10 Dec 2026), which supersedes the list that stood here.
+
+## Round 30 (10 Dec 2026): his reading files and glossed-leaf transcriptions (PR #1610)
+
+Files: `contributor_kvant/r29_2026-12-09/` (reading_5665.tsv, reading_5666.tsv, reading_5666_doublet_00351R.tsv,
+reading_5704.tsv, sperling2_glossed_A/B.tsv for 00028R and 00354L, sperling2_bare_A/B/D.tsv, SHA256SUMS).
+
+- **Replay.** The groups of reading_5665 (1,030) and reading_5704 (135) are, in order, the groups of his line
+  transcription (`sys2a_sperling_1677_78.md`). reading_5666 has 40 groups and its doublet 39: the transcription's 79
+  groups for 5666 include six nulls before the passage that the reading folds into its first word.
+- **Every departure is now marked.** In the reading files no word marked sure differs from the key's output except by
+  u/v/w spelling, the nomenclator codes (Eders Kongl. Maj:t) and the two departures already judged not holes in round 28.
+  The doublet copy writes `br[i]nga` (a supplied letter); the passage is counted once, from 00349R.
+- **Count, per letter (19 Nov rule; the bar applies to each document).** 5665: 204 words, 192 sure, 4 probable, 8 holes:
+  **94.1%**, under the bar. 5666: 8 of 8. 5704: 31 words, 28 sure, 3 holes: under 40 words, so the short-text floor allows
+  2 holes; with 3 it is read in part. All: 228 of 243 (93.8%), his figure and ours.
+- The glossed-leaf transcriptions (00028R, 00354L) are now here; the key was not rebuilt from them in this round.
+
+So 5665 and 5704 are read in part. Their holes are the writer's slips (the rebuilt key does not qualify for the one-digit
+rule) and three context guesses; what keeps the target **in progress** is the image comparison and the other letters.
+
 
 ## Remaining gaps
 
-- Ten words with the writer's slips (seven in 5665, three in 5704) and `yppas` (5665, written `ypfas`) - blocker: illegible; the signs are clear on the scan, the writer wrote another number; no second copy, and the rebuilt key does not qualify for the one-digit rule
+- Ten words with the writer's slips (seven in 5665, three in 5704) and `yp{+p}as` (5665, written `ypfas`) - blocker: illegible
 - Codes 195 and 198 (5665, read [?Landskrona], [?Christianstad] from context) and the null 14 read as [?datum] - blocker: open-codes
-- A reading file per letter tying each word to its groups and marking every departure from the decode - blocker: not-attempted (asked of the contributor)
-- The transcriptions of the glossed leaves 00028R and 00354L from which the key was built - blocker: not-attempted (not in the deposit; asked)
 - Transcription of 5665 and 5666 not compared with the images here - blocker: not-attempted
 - Other Sperling letters of 1677-1678 in R0003390 in the same table - blocker: not-attempted
+- The key not rebuilt here from the glossed leaves 00028R and 00354L (his transcriptions now filed) - blocker: not-attempted
 
 ## Escalation
 

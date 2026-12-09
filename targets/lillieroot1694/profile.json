@@ -91,7 +91,7 @@
    "Google Gemini through Google Antigravity (transcription and text analysis), with the contributor's own Python scripts (his statement, issue #1562, 9 Dec 2026); maintainer review and replays by Claude (AI agent) for Daniel Bourdeau, round 18"
   ],
   "first_date": "2026-12-06",
-  "last_date": "2026-12-07"
+  "last_date": "2026-12-10"
  },
  "solution": [
   {
@@ -168,6 +168,15 @@
    "kind": "reading",
    "what": "Contributor's word-by-word reading of 00323R (Zenodo v2 10.5281/zenodo.25002914): 106 words tied to all 241 groups of the transcription in order; 101 sure, 3 probable under faded gloss, 2 holes; counted here 101 of 106 = 95.3% (replay/count_323R.py). Dutch items 1-16 as running text with translation, from the writer's interlinear syllables; not compared with the clear inventories.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Maintainer review (round 30): his comparison of items 1-21 with the four clear lists of K 99 filed (21 of 21 items found; item 21 'tsestig' follows the Dutch list's 'sestigh'). Image 00335R opened: Gideon von Nummers' receipt, The Hague 22 June 1695, under the King's letter of 8 May, for items 22-40, so 00323R falls between Dec 1694 and June 1695. Prior art: known.py (DECODE harvest, ledgers), GL.htm, Cryptiana and web searches: none.",
+   "technique": [
+    "plaintext matching"
+   ],
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -195,28 +204,24 @@
   ],
   "gaps": [
    {
-    "item": "the opening leaf of the dispatch whose cipher part is 00323R (not in K 99 images 00305-00340; despatches of May-June 1695 not searched)",
+    "item": "The opening leaf of the dispatch whose cipher part is 00323R: not in K 99 images 00305-00340 (his search); Lillieroot's despatches of 1695 in Diplomatica Hollandica not searched (sok.riksarkivet.se answers 403 to scripted requests; needs Chrome)",
     "blocker": "not-attempted"
    },
    {
-    "item": "two unread words on 00323R (1203, 1903) and three read from alphabetical slots under faded gloss (1151, 1152/493, 1286)",
+    "item": "Two unread words on 00323R (1203 under an illegible gloss, 1903) and three read from alphabetical slots under faded gloss (1151, 1152/493, 1286)",
     "blocker": "illegible"
    },
    {
-    "item": "Dutch items 1-21 compared with the clear inventories in the volume (00315R-00316L, 00320R-00321, 00325-00329)",
+    "item": "The other pages of K 99 and of the collection that may use the same table",
     "blocker": "not-attempted"
    },
    {
-    "item": "the date of 00323R (May-June 1695 by the contributor's reading of the receipt at 00335R)",
+    "item": "Items 1-21 against the clear lists: his comparison filed, not redone item by item here",
     "blocker": "not-attempted"
    },
    {
-    "item": "the rest of K 99 and the other volumes of the collection that may use the same table",
-    "blocker": "not-attempted"
-   },
-   {
-    "item": "prior art (DECODE, Tomokiyo, Lasry, printed inventories)",
-    "blocker": "not-attempted"
+    "item": "Transcription compared with the image on one line only",
+    "blocker": "needs-physical-access"
    }
   ],
   "texts": [
@@ -238,6 +243,6 @@
    }
   ],
   "key_file": "contributor_kvant/nyckel_1694.tsv",
-  "notes": "Issue #1376. Contributor's bridge claims (to bonde1676 of 1676 and to the Charles XII field-chancery nomenclator of 1712) are not tested here."
+  "notes": "Issue #1376. Contributor's bridge claims (to bonde1676 of 1676 and to the Charles XII field-chancery nomenclator of 1712) are not tested here. Round 30: clear-list comparison filed (PR #1610); receipt 00335R checked (Gideon von Nummers, The Hague 22 June 1695, items 22-40); prior art searched, none found."
  }
 }
