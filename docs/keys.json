@@ -6505,6 +6505,14 @@
    "by": "Andrew Beling, with AI agents",
    "year": 1824,
    "note": "Rebuilt from the pencil decipherment written letter by letter over the cipher of dispatch no. 8 (2 Nov 1824; hand and date unknown), frozen and tested (pencil of p. 4 predicted 0.983 on 68 groups), then completed from 4316 and 4296; it reads 4297 (30 Oct 1827), for which no earlier reading is known."
+  },
+  {
+   "id": "k-alfonso1817",
+   "label": "Alfonso's Lisbon letter cipher, 1817: two letter-substitution alphabets (A and B) with indicator groups (vandergalien/key.json)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien, with AI agents",
+   "year": 1817,
+   "note": "Rebuilt from the contemporary gloss on AGI ESTADO,100,N.113 (2), frame 5, and the glossed letter of 7 March 1817 (frames 1-2); alphabet A predicts 73 of 76 aligned letters of the 12 March gloss; replayed by the project (23 of 24 words exact)."
   }
  ],
  "links": [
@@ -10677,6 +10685,12 @@
    "target": "gameiro1824",
    "how": "rebuilt from",
    "note": "rebuilt from the pencil decipherment over 4298 and completed from 4316 and 4296 (both in print, 1922-25); 4297 read with it"
+  },
+  {
+   "key": "k-alfonso1817",
+   "target": "alfonso1817",
+   "how": "rebuilt from",
+   "note": "alphabet B rebuilt from the gloss over rows 3-4 of frame 5; ñ = x from the gloss's excto"
   }
  ],
  "sources": [
@@ -12496,6 +12510,9 @@
   {
    "source": "s-cyphersolver",
    "key": "k-gameiro1824"
+  },
+  {
+   "key": "k-alfonso1817"
   }
  ],
  "unlinked": {

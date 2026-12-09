@@ -85,14 +85,10 @@ grouped this reference with other records, with no reading. Not checked against 
 
 ## Transcription doubts
 
-- B:s, last letter of *portugueset* (row 5, ninth letter) - read: s (t); checked: image, decode; the short hooked form
-  that is t in *exercito* and *adelanta* (the s of the word is the straight q); the gloss has *P.gueses*; kept as
-  written, the word counted a hole
+- B:s, last letter of *portugueset* (row 5, ninth letter) - read: s (t); checked: image, decode; the short hooked form that is t in *exercito* and *adelanta* (the s of the word is the straight q); the gloss has *P.gueses*; kept as written, the word counted a hole
 - B:ñ (row 5, in *exercito*) - read: ñ (x); checked: image, decode; barred n; the gloss writes *excto*
-- B:k (rows 4-6) - read: k (n); checked: image, decode; the double-stemmed letter, giving *n* in *numero*, *no*,
-  *adelanta*, *ocupacion*
-- B:r after w (row 5, *de* before *ocupacion*) - read: r (d); checked: image, decode; a short stroke the contributor notes
-  could be taken for i; d gives the glossed *de*
+- B:k (rows 4-6) - read: k (n); checked: image, decode; the double-stemmed letter, n in *numero*, *no*, *adelanta* and *ocupacion*
+- B:r after w (row 5, *de* before *ocupacion*) - read: r (d); checked: image, decode; a short stroke the contributor notes could be taken for i; d gives the glossed *de*
 
 ## Sources
 
