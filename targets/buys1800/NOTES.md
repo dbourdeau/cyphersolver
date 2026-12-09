@@ -2,7 +2,8 @@
 
 Status: in progress (maintainer review, 9 Dec 2026, PR #1590). The 16 dispatches transcribed are already solved by
 their clear copies of the time; the open cipher text is No. 26 (March 1800), which has no clear copy and is not yet
-decoded. Method in the profile: read from existing decipherment (the table alone places about half the letters).
+decoded (no image of it in this tree; 9 Dec 2026 sweep). The texts entries, translations and reading reviews of the
+other 15 dispatches are still to do before a page. Method in the profile: read from existing decipherment (the table alone places about half the letters).
 
 **Lead 7050 (issue #1519).** Found in the TAMIS visual sweep on 8 Dec 2026. Class **already solved**: every dispatch tested has a contemporary clear copy inserted next to it in the volume. The contribution is the cipher (new to the catalogue), 16 transcribed dispatches (9,098 groups), and a rebuilt table that passed a pre-registered blind test.
 
@@ -52,7 +53,7 @@ Bar: S ≥ 0.85 and ≥ best of 200 shuffled tables + 0.30. S_mono (metric propo
 - Lead 7050 stays open in `research/leads.json` until No. 26 is decoded or found to have a copy elsewhere.
 
 ## Remaining gaps
-- No. 26 (March 1800, scan 0450 right), no clear copy - blocker: not-attempted; decode it with table v5, then extend the table from what reads
+- No. 26 (March 1800, scan 0450 right), no clear copy - blocker: needs-physical-access (no image or transcription of it in this tree; the Nationaal Archief images are not public and nationaalarchief.nl was refused by this session's network, 9 Dec 2026); with an image, decode it with table v5, then extend the table from what reads
 - One-letter values and many homophones (920 doubtful codes of table v4) - blocker: open-codes; settle them from the 16 pairs
 - Texts entries, translations and reading reviews for the other 15 dispatches with clear copies - blocker: not-attempted; needed before a write-up
 
@@ -62,7 +63,7 @@ Bar: S ≥ 0.85 and ≥ best of 200 shuffled tables + 0.30. S_mono (metric propo
 - [x] known-keys: Berlin 1796-1800 table (PREREG-313: other code), Van Haeften's Vienna 1798 table (PREREG-313b: indeterminate)
 - [ ] print: not searched (Colenbrander's Gedenkstukken for 1795-1840 is the likely edition)
 - [x] key-rebuild: table v1 to v5 from the pairs; blind test PREREG-313e PASS (S_mono 0.949)
-- [ ] retry: No. 26 not decoded
+- [ ] retry: No. 26 not decoded (9 Dec 2026 write-up sweep: no image reachable, see Remaining gaps)
 
 ## Transcription doubts
 - `?` groups in `transcriptions/CHIFFRE-*.txt` (single AI readings) - read: as marked; checked: decode (alignment with the clear copies); not checked on the image at review, no second transcription; each stays marked
