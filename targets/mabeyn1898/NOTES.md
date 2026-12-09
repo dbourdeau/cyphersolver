@@ -1,6 +1,8 @@
 # Catalogue No. 2575 (`mabeyn1898`) — `HPBK 772` <-> `727` & `HPBK 688` <-> `687` (`18 Dec 1898`)
 
-- **Status:** read in part — whole-target word-level coverage **`103/109` cipher words (`94.50%`)** across both sheets of Catalogue No. 2575 (`HPBK 772`: `14/17` = `82.35%`, `3` holes; `HPBK 688`: `89/92` = `96.74%`, `3` holes). Raw token coverage in `word_audit.tsv`: `380/386` (`98.45%`; `HPBK 772`: `23/26` = `88.46%`; `HPBK 688`: `357/360` = `99.17%`). Distinct open symbol types: `5` (`3` on `772` + `2` on `688`; `6` open token occurrences).
+Status: in progress (maintainer review, round 28, 9 Dec 2026: 100 of 109 cipher words, 0.917, below the read bar; see "Maintainer review" at the end). The contributor's status line below is kept as submitted.
+
+- **Contributor's status (as submitted):** read in part — whole-target word-level coverage **`103/109` cipher words (`94.50%`)** across both sheets of Catalogue No. 2575 (`HPBK 772`: `14/17` = `82.35%`, `3` holes; `HPBK 688`: `89/92` = `96.74%`, `3` holes). Raw token coverage in `word_audit.tsv`: `380/386` (`98.45%`; `HPBK 772`: `23/26` = `88.46%`; `HPBK 688`: `357/360` = `99.17%`). Distinct open symbol types: `5` (`3` on `772` + `2` on `688`; `6` open token occurrences).
 - **Catalogue:** No. 2575 (`HPBK 772` five-digit System A sheet + contemporary fair copy `HPBK 727`; `HPBK 688` 1898 reversible-pair 2-digit sheet + contemporary glossed continuation `HPBK 687`; `HPBK 533` already moved to `hpbk1896`).
 - **Prior claim disclosure:** GitHub issue `#1454` (`gokalpselamet`, reserved `2026-12-07` to `2026-12-21`) claims catalogue 2575; per maintainer note on `#1454`, reservations hold back nobody else's result.
 - **Holdout provenance disclosure:** No retroactive `tools/holdout` freeze is claimed here. `HPBK 772` and `HPBK 688` were already rendered and transcribed during `mabeyn1901` (`#2647`) and `hpbk1896` (`#2646`).
@@ -25,6 +27,11 @@
 
 ## Remaining gaps
 
+- 51 (688 L06, L11) and 15 (688 L13) - blocker: none yet; the context asks for ف at L06 and the ab = ba pairing makes 15 and 51 one letter, which L13 does not fit; not exhausted (round-28 review)
+- `خونسج` (688 L02), `موكتد` (L16), `تداير` (L14) - counted as holes; slip analysis not done
+- a person's check of the digits and of the 687 glosses against the Koç scans - blocker: none; not done (the review session could not reach the image server)
+
+
 - `HPBK 772 L02 g1 (2639)` - blocker: open-codes; genuine 4-digit group in the telegraph ink (1-digit drop corresponding to `اطاعت` in `HPBK 727`), kept unread `[?2639]`.
 - `HPBK 772 L04 g3 & g5 (77629 -> E1_77629, 44229 -> E1_44229)` - blocker: open-codes; 20x high-contrast check on `HPBK 727 L02` confirms the two cursive words between `استعماليله` and `الده` remain illegible (`و قوت [...]`), so both codes stay open.
 - `HPBK 688 L06/L11 (51) & L13 (15)` - blocker: open-codes; 2 unglossed reversible-pair symbols (`51` occurs 2x in `كتشا[?51:ف]اتده` and `د[?51]رتن`; `15` occurs 1x in `كچه[?15:م]ا`) absent from continuation `HPBK 687`; kept transparently open `[?51]` and `[?15]`.
@@ -46,3 +53,13 @@
 - `77629` & `44229` (`HPBK 772 L04 g3 & g5`) - read: `77629` and `44229` (kept open `[?E1_77629]`, `[?E1_44229]`); checked: image, decode, transcription; 20x high-contrast check on `HPBK 727 L02` shows `و قوت [...]`, not `مرقومك`, so both stay open.
 - `25 27 64 24 12` (`HPBK 688 L02` left) & `45 27 16 74 61` (`HPBK 688 L16`) - read: `خونسج` and `موكتد` (mechanically decoded without silent emendation); checked: image, decode; 15x zoom confirms exact manuscript digits (`٢٥ ٢٧ ٦٤ ٢٤ ١٢` and `٤٥ ٢٧ ١٦ ٧٤ ٦١`), retained verbatim in `reading.md` rather than silently altering the ink.
 - `51` (`HPBK 688 L06, L11`) & `15` (`HPBK 688 L13`) - read: `51` and `15` (kept open `[?51]`, `[?15]`); checked: image, decode; 15x zoom confirms digits `٥١` and `١٥`, absent from `HPBK 687`, so kept transparently open.
+
+## Maintainer review (9 Dec 2026, PR #1571, round 28)
+
+- **Checked:** `python docs/_replay.py --check mabeyn1898` reproduces (111 words, 0 unmarked); 93 words exact, the other 18 need the declared polyphony of `key_688.tsv` (16/61 د/ك, 84 ع/غ, 21 ح/ج, 25 خ/چ, 99 ء/ئ). ح/ج/خ/چ and ع/غ are the dotting families an undotted table merges; د/ك is not, and rests on the 687 glosses. Profile valid. The Koç image server is not reachable from the review session, so no digit or gloss was checked against the scans.
+- **HPBK 688 is the new result.** The reply of Marshal Abdullah Pasha from Zebid (18 Dec 1898) reads as continuous Ottoman: the order to seize the rebel, the doubtful outcome and cost of a campaign in Tihama, the rebel's single secret informer on the troop movements at Beni Mervan, depots, transport and money, running on into 687. The table was rebuilt from the glosses on 687, the second page of the same despatch: **key recovered based on adjacent plaintext**, the entry's method. 772 is read from its fair copy 727 (**read from existing decipherment**; 8 of its 26 groups were fitted on 727 alone, so the agreement is by construction); the part methods are corrected (688 was labelled "read after matching with key from external sources").
+- **Count:** three words in the brackets do not construe as the key gives them and are counted as holes: `خونسج` (L02), `موكتد` (L16; `مؤكد` with a stray ت?) and `تداير` (L14; `تدابير` without the ب). With the 6 open-code words: **100/109 = 0.917** (772 14/17, 688 86/92), not 103/109; 688 goes from read to read in part.
+- **Not finished:** 51 (twice) and 15 are unglossed on 687, but `كتشا[?51]اتده` (iktişafatda) asks for ف and the reversible-pair rule (ab = ba) makes 15 and 51 one letter, which `كچه[?15]ا` (geçmeme-) does not fit; the three non-construing words want a slip analysis. These can still be worked from the material in hand. 2639 (a 4-digit group) and the two words at the illegible spot of 727 are outside blocks.
+- **Claim:** issue #1454 (gokalpselamet) reserves catalogue 2575 to 21 Dec 2026; a reservation holds back nobody else's result, and this work is recorded as impossiblebearclaw's.
+- Credit to `impossiblebearclaw` (with Google Gemini) as stated; the commit is authored as `zambrjan`. No holdout is claimed.
+- `SHA256SUMS.txt` was refreshed for the files this review changed (NOTES.md, profile.json). `verify_2575.py` now stops at its hole parity check on purpose: it counts only `[?` words as holes, the profile now counts the corrected and non-construing words too.

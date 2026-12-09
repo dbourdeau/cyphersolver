@@ -1,6 +1,8 @@
 # Catalogue No. 2577 (`mabeyn1902`) — `HPBK 550` <-> `766`, `595` <-> `600`, `483` <-> `1282`, & `599` <-> `725`/`748`
 
-- **Status:** read in part — whole-target word-level coverage **`179/187` cipher words (`95.72%`)** across ALL FOUR sheets of Catalogue No. 2577 (`HPBK 550`: `19/21` = `90.48%`; `HPBK 595`: `19/21` = `90.48%`; `HPBK 483`: `74/77` = `96.10%`; `HPBK 599`: `67/68` = `98.53%`). Raw token coverage in `word_audit.tsv`: `496/505` (`98.22%`). Distinct open symbol types: `8` (`9` open token occurrences).
+Status: in progress (maintainer review, round 28, 9 Dec 2026: 176 of 187 cipher words, 0.941, below the read bar; method: read from existing decipherment; see "Maintainer review" at the end). The contributor's status line below is kept as submitted.
+
+- **Contributor's status (as submitted):** read in part — whole-target word-level coverage **`179/187` cipher words (`95.72%`)** across ALL FOUR sheets of Catalogue No. 2577 (`HPBK 550`: `19/21` = `90.48%`; `HPBK 595`: `19/21` = `90.48%`; `HPBK 483`: `74/77` = `96.10%`; `HPBK 599`: `67/68` = `98.53%`). Raw token coverage in `word_audit.tsv`: `496/505` (`98.22%`). Distinct open symbol types: `8` (`9` open token occurrences).
 - **Catalogue:** No. 2577 (System A five-digit sheets `HPBK 550` & `595` paired with `766` & `600`; pooled System B 2/3-digit sheets `HPBK 483` & `599` paired with contemporary fair copies `1282` and `725`/`748`; `HPBK 576`/`578` already moved to `hpbk1896`).
 - **Collision check:** `0` existing `targets/mabeyn1902` folder, `0` competing GitHub issues/PRs on catalogue 2577.
 - **Holdout provenance disclosure:** No retroactive `tools/holdout` freeze is claimed here. `HPBK 550` and `HPBK 595` were already rendered and blind-transcribed (`siblings_human_blind_v2.txt`) during `mabeyn1901` (`#2647`) Stages 11–12.
@@ -23,6 +25,12 @@
 - **Mechanical replay (`docs/_replay.py --check`):** **`0` unmarked (`silent`) differences, `0` dropped words** across ALL FOUR documents (`hpbk-550`, `hpbk-595`, `hpbk-483`, `hpbk-599`; `replay.tsv`, `replay.json`; `3` transparently marked editorial adjustments `[ق>ك]` and 2x `[ن]`).
 
 ## Remaining gaps
+
+- 711 and 765 (483 L08/L16), 778 (599 L12), `E2_16963` (550 L05) - blocker: none yet; the fair copies 1282, 725 and 766 constrain them and were not exhausted (round-28 review)
+- 595 L01-L02 names (`قصدهص`, `صبا`, `بط`) - blocker: none yet; re-read the clerk's glosses on HPBK 600 against the scan (Ziya, Said, Ferdi in the catalogue title)
+- the three corrected or supplied words (`تن[ق>ك]ه`, two `[ن]`) - counted as holes under the read bar; encipherer's slips, outside blocks
+- a person's check of the digits and of the fair-copy transcriptions against the Koç scans - blocker: none; not done (the review session could not reach the image server)
+
 
 - `HPBK 550 L05 g5-g6 (55398 -> E2_75398, 86963 -> E2_16963)` - blocker: open-codes; `55398` (`E2_75398`) was left undeciphered as `(55398) (توجيه مفتوح)` by the 1902 clerk in `HPBK 766`, and adjacent `E2_16963` lacks an independent anchor.
 - `HPBK 595 L01 g1 (12866) & L02 g5 (14314)` - blocker: open-codes; genuine single-digit ink transmission typos on `HPBK 595` relative to duplicate `HPBK 600` (`22866 = صنعا` and `16314 = لري`), annotated as `[?E1_12866:صنعا]ده` and `فرار[?E1_14314:لري]` in `reading.md` and counted as `unread` holes in `replay.json`.
@@ -48,3 +56,13 @@
 - `14447` & `14788` (`HPBK 595/600 L04 g3-g4, L05 g1`) - read: `14447` (`E1_14447 = د`) and `14788` (`E1_14788 = ي`); checked: image, decode, transcription; Stage-08 15x zoom on `HPBK 600 L04-L05` unmistakably shows `د` and `ي` (`فردينك` *Ferdi'nin* and `فراري` *firari*), matching `HPBK 772 L03` `دردستي` and Page 14 order `14779 لا < 14788 ي < 14791 ء`.
 - `42` (`HPBK 483 L13`, `تن[ق>ك]ه`) & `668` (`HPBK 599 L01-L02`, `ولايت[ن]ده`, `س[ن]ده`) - read: raw `42` (`ق`) and `668` (`ده`), marked transparently as `[ق>ك]` and `[ن]` in `reading.md`; checked: image, decode, transcription; 12x zoom confirms the clerk wrote `٤٢` (`42`) in pencil and glossed `ك` in dark ink (`تنكه`), and glossed `٦٦٨` (`ده`) as `نده` on `599 L01-L02`.
 - `69, 711, 765` (`HPBK 483`) & `778` (`HPBK 599 L12`) - read: `69`, `711`, `765`, `778` (kept open); checked: image, decode, transcription; 12x zoom confirms exact pencil numerals, kept transparently open due to conflicting or absent clerk glosses.
+
+## Maintainer review (9 Dec 2026, PR #1570, round 28)
+
+- **Checked:** `python docs/_replay.py --check mabeyn1902` reproduces (183 words, 0 unmarked, 0 dropped); `verify_2577.py` passes; profile valid. The Koç image server is not reachable from the review session, so no digit or gloss was checked against the scans: the transcriptions and the readings of 766, 600, 1282, 725 and 748 are the contributor's (Gemini) and stand on that record.
+- **Count:** 187 cipher words in the brackets of `reading.md`. A word that reads only with a letter changed or supplied is a hole under the read bar, so `تن[ق>ك]ه` (483 L13) and `ولايت[ن]ده`, `س[ن]ده` (599 L01-L02) join the 8 open-code words: **176/187 = 0.941** (550 19/21, 595 19/21, 483 73/77, 599 65/68), not 179/187. On 595, `قصدهص` and `بط` (L01-L02) are the clerk's glosses on 600 taken over and do not construe as written (the catalogue title names Ziya, Said and Ferdi; `صبا` may be the clerk's or the reader's ضيا and `بط` a بك); counted as holes the share is 174/187 = 0.930. Below 95% either way, so the entry is read in part.
+- **Method:** every telegram here has a complete contemporary decipherment: 766 (fair copy of 550, quoting its groups 85596 and 55398), 600 (the glossed duplicate of 595, same deposit number; 600 itself is read in `mabeyn1901`), 1282 (fair copy of 483) and 725/748 (fair copies of 599), and 483/599 also carry the clerk's interlinear glosses. That is **read from existing decipherment**, as the round-24 note in `mabeyn1901/NOTES.md` foresaw for 2575 and 2577; the profile method and the four part methods are changed from "key recovered based on adjacent plaintext" / "read after matching with key from external sources". The table extensions (15 System A codes fitted on 766, the System B word codes from the glosses) are real, but they were fitted on the texts they read, so the agreement of the reading with the fair copies is by construction, not a test.
+- **Not finished, because the open words are not all blocked from outside:** 711 and 765 (483 L08, L16) sit where 1282 has `قونيلوب` and `اولنه جق`, so the fair copy constrains them; 778 (599 L12) sits where 725 has nothing between `در سعادت` and `و ياخود` (a null or a separator?); `E2_16963` stands before `عرض` where 766 has `عرضه`; the 595 names want a second look at the 600 glosses. 55398 (left open by the 1902 clerk himself) and the two encipherer's slips on 595 (12866, 14314) are outside blocks.
+- **Overlap:** 595 is the same telegram as 600, which `mabeyn1901` (catalogue 2647) reads; the two folders should keep one reading of it.
+- Credit to `impossiblebearclaw` (with Google Gemini) as stated; the commit is authored as `zambrjan`. No holdout is claimed.
+- `SHA256SUMS.txt` was refreshed for the files this review changed (NOTES.md, profile.json). `verify_2577.py` now stops at its hole parity check on purpose: it counts only `[?` words as holes, the profile now counts the corrected and non-construing words too.
