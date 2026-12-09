@@ -35,7 +35,7 @@ far as the glosses show: one key, one folder.
   table (86.7%, z +9.77), and the full key (98.7%, z +11.41).
 - **The reading**: a draft offensive and defensive treaty between Frederick IV and Augustus II with the Republic of Poland,
   a three-month delay before Denmark declares war on Charles XII, no separate peace, Prussia to be drawn in, the Tsar's
-  guarantee, and separate articles on the territories each side has lost to Sweden. His count: 378 sure, 4 probable,
+  guarantee, and separate (by the gloss on 1036: secret) articles on the territories each side has lost to Sweden. His count: 378 sure, 4 probable,
   15 holes of 397 cipher words, 96.2% (95.2% with probables as holes).
 
 ## Checked here (round 30, 9 Dec 2026)
@@ -47,7 +47,7 @@ far as the glosses show: one key, one folder.
   in die Feder dictiret ... damit niemand" between the lines, as quoted. The identification holds.
 - **The key was not fitted to 4936.** 301 of the values come from the glosses of other despatches; the Latin of 4936
   comes out of German-gloss values (Project, Tractat, Dennemarck/Dania, König in Pohlen, Czaar, and the syllables).
-  The 56 added values and the two widened here are from the text read, graded C/I.
+  The 56 added values and the two widened here are from the text read, graded C/I. One of them, 1036 "separat", is contradicted by a gloss (1036 = secret, see Sibling search).
 - **Transcription: seven groups corrected on the image** (Transcription doubts below). Two of them change readings:
   P1_32 912 (pa) gives *pacem*, P2_04 14[bar] and 944 give *descendet* and *quibuscunque*, P2_29 13 gives *certis*,
   P3_18 1051 gives *quantum*.
@@ -70,6 +70,27 @@ far as the glosses show: one key, one folder.
 - **Prior art.** The catalogue vetting of 4936 (8 Dec 2026) found no reading in DECODE, Cryptiana, Lasry's lists or
   the literature; nothing further found here. He states that he opened no file in `targets/`. No earlier decipherment
   of 4936 is known; the Danish chancery's own decipherment of it, if one was made, is not in 261461 by his search.
+
+## Sibling search (round 30, second pass, 9 Dec 2026)
+
+Searched for the 15 unvalued codes (538, 30, 934, 322, 781, 1032, 189, 195, 86, 567, 188, 198, 190, 738) and the
+barred 18, 5, 28, taking a value only where a gloss of the time stands on the same code:
+
+- **Unit 261461** (703 images; "1704, 1711-14, 1733, 1748 Duplicata ... Jessen, Schack, Thomas Wilhelm v. Jessen,
+  Bernstorff, St. Saphorin"): contact sheets of every 12th image, and of every image 1-48; only images 1 to about 140
+  are Jessen's 1704 duplicates (the rest are later envoys and other keys). Glossed cipher pages read group by group:
+  images 9 (both pages), 10 (both), 21 (right), 23 (both), 24 (both), 30 (both), 38 (both), 13 half-pages, about 400
+  glossed groups. None of the codes searched for occurs. Images 11-12, 15-17, 29, 32, 35-37, 39, 44-46 and 49-115,
+  126-140 also carry glossed cipher and were not read.
+- **Unit 261420** (TKUA Polen B Nr. 28, 1705, 459 images): contact sheet of every 20th image; image 21 (left) read in
+  part. It also carries glosses of the time in the same key; not searched further.
+- **Found:** image 24 left (frame 48926674) glosses 1036.2.804 "secrete correspondence", so **1036 = secret**, not the
+  "separat" the contributor took from 4936. The separate articles are *articuli secreti* (P2_27), *articulos secretos*
+  (P2_31), *secretis articulis* (P3_23). Key, decryption, reading and translation corrected; the count does not move.
+- Also seen: 930 glossed "proposition" (image 38 right), so 934 (alphabetically next, between 931 propon- and 936
+  Puissance) is in the propos- range; *propositionibus* stays a guess, not counted.
+
+Result: no unvalued code found in the pages read. The read share stays 445 of 482 cipher words (92.3%).
 
 ## Holes
 
@@ -95,8 +116,8 @@ is possible), 30 (P1_02 in *[?foedera]*, P1_25), 934 (P2_04; between 931 propon-
 ## Remaining gaps
 
 - unvalued codes 538, 30, 934, 322, 781, 1032, 189, 195, 86, 567, 188, 198, 190, 738 - blocker: open-codes; none
-  occurs in the glosses of 261461 used so far; the other glossed Jessen despatches (rest of 261461, and unit 261420
-  of 1705, lead 3948) not yet searched for them
+  occurs in the 261461 glosses the contributor used (images 116-125) nor in the 13 glossed half-pages of 261461 read
+  here (images 9, 10, 21, 23, 24, 30, 38); the other glossed pages of 261461 (1704) and of 261420 (1705) not read
 - four probable words (foedera, eorum, foederis, istarum) - blocker: open-codes; depend on 30 and on groups whose
   value does not fit
 - seventeen words where a group's value does not fit - blocker: open-codes; renovanda, amicabiles, communem, ab,
@@ -108,10 +129,11 @@ is possible), 30 (P1_02 in *[?foedera]*, P1_25), 934 (P2_04; between 931 propon-
 
 ## Escalation
 
-- [ ] siblings: the rest of 261461 and the 1705 unit 261420 (lead 3948) not searched for the unvalued codes.
+- [x] siblings: 261461 images 9, 10, 21, 23, 24, 30, 38 read (no unvalued code; 1036 = secret found); 261420 sampled;
+  the rest of both units not read (see Sibling search).
 - [n/a] clear-pages: 4936 has no clear copy in 261461 by his search; the clear Latin phrases are used.
 - [x] known-keys: the key is the one of the glossed Jessen despatches; lead 3948 (Brice Dudout's table for units 262319
   and 261420) has the same values where they overlap (151, 175, 1052, 1302).
 - [ ] print: no edition of a Danish-Polish treaty draft of August 1704 searched here.
 - [x] key-rebuild: 325 and 919 widened; alphabetical bracketing suggests 538 denuncia-, 934 proposit- (not counted).
-- [ ] retry: after the sibling search.
+- [x] retry: reading, decryption and count rerun with 1036 = secret; no hole changes.
