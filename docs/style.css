@@ -1971,3 +1971,15 @@ table.lboard tbody tr:nth-child(-n+3) td.rk{color:var(--gold2);font-weight:600}
 .nav .links > a.navsupport{background:var(--gold);color:var(--gold-ink);font-weight:600;padding:.3rem .8rem;border-radius:999px;white-space:nowrap}
 .nav .links > a.navsupport:hover{background:var(--gold2);color:var(--gold-ink)}
 @media (max-width:900px){.nav .links > a.navsupport{align-self:flex-start;margin:.5rem 0 .2rem;padding:.45rem 1rem}}
+
+/* map snippet at the top of a write-up (_mapsnip.py) */
+.mapsnip{margin:1rem 0 0;max-width:46rem}
+.mapsnip a{display:block;line-height:0;border:1px solid var(--rule);border-radius:6px;overflow:hidden}
+.mapsnip svg{width:100%;height:auto;display:block}
+.mapsnip .ms-sea{fill:var(--bg2,rgba(127,127,127,.08))}
+.mapsnip .ms-land{fill:var(--rule);stroke:none;opacity:.9}
+.mapsnip .ms-rt{fill:none;stroke:var(--gold);stroke-opacity:.75;stroke-linecap:round}
+.mapsnip .ms-dot{fill:var(--gold);stroke:var(--bg,#111);stroke-width:1}
+.mapsnip .ms-lbl{font:11px var(--ui,sans-serif);fill:var(--ink);paint-order:stroke;stroke:var(--bg,#111);stroke-width:3px}
+.mapsnip figcaption{font-family:var(--ui);font-size:var(--fs-sm);color:var(--ink2);margin-top:.3rem}
+.mapsnip figcaption a{display:inline;border:0;line-height:inherit;color:var(--gold);text-decoration:underline dotted;text-underline-offset:3px}

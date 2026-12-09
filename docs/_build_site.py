@@ -1146,6 +1146,7 @@ def footer_html(current):
             f'  <nav aria-label="Footer">{"".join(links)}</nav>\n</div></footer>')
 
 # the write-ups with letters on the Atlas, for the "On the map" link in their outcome line
+import _mapsnip as MS
 ATLAS_SLUGS = {l['slug'] for l in json.loads((HERE / 'atlas.json').read_text(encoding='utf-8'))['letters']}
 # write-ups with a book on the reading-room shelf (library/books/index.json): the outcome line links to it
 def _shelf_books():
@@ -1746,6 +1747,13 @@ def process(path):
     if cl and '<section class="hero">' in s:
         anchor = r'(<section class="hero">.*?<p class="meta">.*?</p>(?:\n<p class="outcome">.*?</p><!-- /outcome -->)?)'
         s = re.sub(anchor, lambda m: m.group(1) + '\n' + cl, s, count=1, flags=re.S)
+    # a small map of the page's letters under the dateline, linked to the Atlas (_mapsnip.py); pages with no placed letters have none
+    s = re.sub(r'\n?<figure class="mapsnip">.*?</figure><!-- /mapsnip -->', '', s, flags=re.S)
+    if slug in ATLAS_SLUGS and '<section class="hero">' in s:
+        fig = MS.snippet(slug)
+        if fig:
+            anchor = r'(<section class="hero">.*?<p class="meta">.*?</p>(?:\n<p class="outcome">.*?</p><!-- /outcome -->)?(?:\n<p class="credits">.*?</p><!-- /credits -->)?)'
+            s = re.sub(anchor, lambda m: m.group(1) + '\n' + fig + '<!-- /mapsnip -->', s, count=1, flags=re.S)
     # the lead figure lies faintly under the right of the hero, as the home page's manuscript lies under its own
     # (style.css .hero-ms); pages with no lead figure keep the plain hero
     s = re.sub(r'\n?<div class="hero-ms"[^>]*>.*?</div><!-- /hero-ms -->', '', s, flags=re.S)
