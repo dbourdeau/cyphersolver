@@ -6,8 +6,8 @@ same day. Edition: https://github.com/CraigVG/onate-1648-4136-cipher (Zenodo 10.
 
 Also in this key, one folder: **catalogue 4137** (Oñate to Philip IV, 29 Sept 1648), read from the decipherment of the
 time, its clear folio on frames 220-221 (365 of 368 words; Charles Bartenbach V, issue #1504 and PR #1535, reviewed
-8 Dec 2026); and **catalogue 4135** (Oñate to Coloma, 7 July 1648), whose contributed reading is held at the
-contributor's request until a corrected key is sent (see the 4135 section). A held-out test of the contributor's key
+8 Dec 2026); and **catalogue 4135** (Oñate to Coloma, 7 July 1648), key v8 and a fuller reading sent in issue #1551,
+read in part (513 of 588 words by this review's count) and in progress (see the 4135 section). A held-out test of the contributor's key
 on a glossed letter (frames 40-42; tested on 41-42), frozen on issue #1023, passed.
 
 ## Document
@@ -31,7 +31,7 @@ offers to raze the place, "tierra del Rey no de la Iglesia".
 | `key.tsv` | flat copy of `contributor_vandergalien/key.json` (sign, value) for the checkers |
 | `replay.py`, `replay.tsv`, `replay.json` | key replay (`docs/_replay.py`) |
 | `mk_validation.py`, `validation.tsv` | pairs for the statistical test (`docs/_validate.py`) |
-| `contributor_bartenbach/` | Charles Bartenbach V's files as sent in PR #1535 (cherry-picked with the contributor's authorship): 4135 transcription, key, decryption, reading, translation, notes; 4137 cipher transcription, decryption, provisional collation of the clear folio, notes; `heldout_f041-042/`, the held-out test frozen on #1023 (manifest, key v7, two blind transcriptions, result, three decoder files); CC BY 4.0; code MIT |
+| `contributor_bartenbach/` | Charles Bartenbach V's files as sent in PR #1535 (cherry-picked with the contributor's authorship): 4135 transcription, key, decryption, reading, translation, notes; 4137 cipher transcription, decryption, provisional collation of the clear folio, notes; `heldout_f041-042/`, the held-out test frozen on #1023 (manifest, key v7, two blind transcriptions, result, three decoder files); `4135_v8/`, key v8 and the fuller 4135 reading from issue #1551 (supersedes the `4135_*` files); CC BY 4.0; code MIT |
 | `ciphertext_4137.txt` | 4137 cipher lines without headers (derived here from `4137_cipher_transcription.txt`; used for the measured length) |
 | `clear_4137_f220-221.txt` | 4137's clear folio collated on the PARES image in the review (eight corrections to the provisional collation, listed in the file) |
 | `translation_4137_en.txt` | English translation of the 4137 passage (review, 8 Dec 2026) |
@@ -182,19 +182,61 @@ transcription passes (O and P, Claude Fable, cipher and margin each), scored sep
   later withdrew, which are in v7. The earlier test of #1506 (frames 67-70) was registered only in a private
   repository and is replaced by this one.
 
-### Catalogue 4135: held at the contributor's request
+### Catalogue 4135: key v8 and fuller reading (issue #1551; review of 9 Dec 2026; in progress)
 
-Files from #1506 (`4135_*`): transcription (two readers), line-by-line decryption (94% of 1,257 signs valued),
-key with sources (margins of five glossed letters fitted by an EM aligner, the syllable grid, CraigVG's 4136 key, the
-4137 clear folio, context holding at every occurrence), Spanish reading, English translation; read in part, 545 of
-595 words (91.6%) by the contributor's count, not recounted here. On 8 Dec 2026 (comment on PR #1535) the
-contributor reported five values contradicted by margins of the unit (lun = junta, not plaza; 162 = pues; 166 =
-quando; mal = España in this hand; F/f = S. A.) and asked that the 4135 reading not be filed as it stands; a
-corrected key (v8) and reading are to follow on the fuller-reading form. Until then 4135 is not counted in this
-folder and has no part in its outcome; the catalogue entry stays, with its claim for cmerchant98. Note for the
-next review: key v6 took values from the 4137 folio and from 4135's own contexts (S. M., S. A., plaza, merced,
-qui, pues ...), so those values are fitted to the text they read and will count as holes unless a gloss supports
-them.
+Files from #1506 (`4135_*`, key v6/v7, 545 of 595 words by the contributor's count) are superseded by
+`contributor_bartenbach/4135_v8/`, sent on 9 Dec 2026 in issue #1551 by Charles Bartenbach V (GitHub: @cmerchant98),
+with Claude, and pushed to the PR #1535 branch after that PR was closed; the two commits (316311ad, 9898e63e) were
+cherry-picked with `-x`, the contributor's authorship kept. Contents: `NOTES_4135_v8.md`, `reading_es.md`,
+`translation_en.md`, `decryption_lines_v8.txt` (unedited key output), `transcription/page1-3.txt` (as now read),
+`key_v8.json` (296 values, most with a source), `IMAGE_CHECKS.md` (26 doubtful signs checked on the images by the
+contributor), `REGENT_ID.md`, and two independent model reviews (`REVIEW.md` on v7, `REVIEW2.md` on v8).
+
+AHNOB OSUNA,CT.8,D.5, old item 12, frames 35-38 (cipher on 36-38): Oñate to Secretary Pedro Coloma, Naples,
+7 July 1648, a copy for Albornoz. Through Secretary Leguía, Don Juan José's side tells Oñate of a junta on the
+privileges to be granted to the towns (Regent Casanate on it, Onofrio de Palma off in favour of Don Gaspar de Soto),
+the Golden Fleece for the Prince of la Roca, rewards for others, and a settlement with a regent so that his journey to
+Spain might be dispensed with; Oñate answers point by point and warns that Don Juan's ministers must use the
+plenipotentiary powers with great moderation (contributor's summary, read against `reading_es.md`).
+
+- **Replay.** The 1,262 tokens of `transcription/` equal the token lines of `decryption_lines_v8.txt` line for line,
+  and every printed piece is the `key_v8.json` value of its token (own script), except 17 tokens of *li* printed *ri*:
+  *li* has no entry in `key_v8.json`; the decoder applies the looped-l row (la ra, le re, lo ro, lu ru). It is
+  supported here by the 4137 clear folio (*au-to-ri-dad*, *Fila-ma-ri-no*, *so-bri-no* at 4137 l3, l7, l12).
+- **Corrections to #1506.** lun = junta, 162 = pues, 166 = quando, mal = España, the long crossed f = S. A.: each now
+  cites glossed places in other letters of the unit (and the 4137 folio for pues and S. A.). The glossed frames
+  (44, 45, 55-60, 67-70, 74-77, 84-88, 10-11, 33) were not re-opened in this review; `REVIEW.md` and `REVIEW2.md`
+  (model reviewers) located them in the contributor's blind transcriptions, which are not in this folder.
+- **Values fitted to 4135 itself.** Thirteen signs used in 4135 rest only on 4135's own context or a series place:
+  E_ = S. M. (8 uses; "holds at all 8 uses in 4135"), fel = merced (6), rd = hacer (3), nil = gente (3, in
+  *regente*), H = m (4), AS = d (3), uu = s (2), HS = null (4), Lle = pri (1), 5 = n (5), ux = nu (1, series only) and
+  36 = ye (1, extrapolated, one gloss against: f076 *hi-36* = *hize*). The words they make are holes until a gloss
+  supports them. Values taken from the 4137 clear folio (73 assi, 151 obligación, 164 quenta, 192 sobre, ut du, the
+  long crossed f and its underlined form S. A., the flat-footed caret aunque, li ri) are counted as read: the folio
+  is the decipherment of the time of a sibling letter in the same cipher, and each of these signs stands in the 4137
+  cipher at the place where the folio has that word (checked for 73, 151, 164, 192, ut, F and li). Values taken from
+  CraigVG's 4136 key (17, 15, 190, 66, ax ...) carry his witnesses.
+- **Count.** The reading has 588 cipher words by this count (the clear opening *Al Secretario Leguía vino a decirme*
+  left out, S. M. and S. A. one word each; the contributor and `REVIEW2.md` count 573, by a script not in the folder).
+  Holes: the contributor's 36 marked words, plus 39 unmarked words that rest on the values above (S. M. x8, merced
+  x6, hacer x3, regente x3, comformado, comformaua, cumpliría, autoridad x2, podría, sus, menester, quitar,
+  quisiese (p3 l11), quiçá, privilegios, don, con (p1 l13), dispensase, mente, mandando, continuase, creyese):
+  **75 holes, 513 of 588 = 87.2%** (on the contributor's base, 498 of 573 = 86.9%). The contributor counts 537 of
+  573 (93.7%). Read in part either way.
+- **Not a stopping point.** Most of the 75 holes have no outside blocker: the 39 context values are common words
+  (S. M., merced, hacer, regente) whose glossed occurrences can be looked for in the 36 glossed frames the
+  contributor has transcribed; AS may be the same sign as CraigVG's pointed crossed A (= d, glossed on 33 and 102);
+  the eight words "one letter away" and the leaning image answers can be rechecked. Only [87], the signs that occur
+  only in 4135, and the n^- / n^' forms look blocked. So 4135 stays in progress: it has no part in this folder's
+  outcome and no text entry (the folder is classed read, and a text "read in part" under that class is refused by
+  `_texts.reading_problems`), and its catalogue entry stays, claimed by cmerchant98.
+- **Held-out test.** The frames 41-42 test (above) is of key v7; v8 has none of its own (the contributor says so).
+  The in-sample v7-to-v8 check (nine of ten readings improve) and `_check_reading.py` clean share 0.584 are the
+  contributor's and were not repeated.
+- **Regent.** "[?Caca]cho" (three times) identified by the contributor as Giovan Camillo Cacace, provided in 1647-48
+  to the Neapolitan regent's seat in the Council of Italy, who declined the journey (DBI, Capecelatro *Diario* II
+  p. 364, Giannone, Toppi; `REGENT_ID.md`). Not checked here; the name stays marked.
+- **Not searched:** the original at Simancas (Secretarías Provinciales, Nápoles).
 
 ## Remaining gaps
 
@@ -208,7 +250,15 @@ them.
   (frame 220), supplied from the cipher
 - 4137: 151 (obligación), 154, 202 with a tilde (202~), 73, nal and the other signs the contributor's key leaves unvalued - blocker:
   no-key-material; the folio gives their sense, so they are not holes in the reading
-- 4135: the whole letter is held for the contributor's corrected key (v8); not a gap of the 4136 or 4137 readings
+- 4135 (in progress, not counted in this folder's outcome): 39 words on values fitted to 4135's own context (E_ S. M.,
+  fel merced, rd hacer, nil gente, H, AS, uu, HS, Lle, 5, ux, 36) - blocker: none yet; a gloss of these signs in the
+  glossed frames of the unit would settle each
+- 4135: [87], [buc]es, [val], [ben]s, [len]nos, [Fil]ego, [197]n, Ob[xw]do, [Y], [4^T] - blocker: no-key-material;
+  signs that occur only in 4135 (contributor)
+- 4135: the eight words one letter away ([?habría], [?embargo] ...), [?ello], [?he], [?resistía], [ui], [2d]tención
+  - blocker: none yet; image recheck and the copyist-slip question
+- 4135: [?Caca]cho x3, [?tres] - blocker: no-key-material; rule only
+- 4135: [?ministro], [?ministros] - blocker: one sign carries S. A. and ministro
 
 ## Escalation
 
@@ -219,6 +269,8 @@ them.
 - [x] print: catalogue vetting and contributor's search, nothing
 - [x] key-rebuild: done from the glosses
 - [n/a] retry: the three holes need a glossed occurrence of 47, ux, up or op, not a new attempt on this text
+- [ ] 4135: look up glosses for the thirteen context-only signs (E_, fel, rd, nil, H, AS, uu, HS, Lle, 5, ux, 36) in
+  the glossed frames; recheck the leaning image answers; search Simancas for the original
 
 ## Transcription doubts
 
