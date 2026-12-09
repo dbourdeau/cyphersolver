@@ -1,5 +1,9 @@
 # buys1800 — W. Buys at Stockholm, 1800 (Nationaal Archief 2.01.08 inv. 313)
 
+Status: in progress (maintainer review, 9 Dec 2026, PR #1590). The 16 dispatches transcribed are already solved by
+their clear copies of the time; the open cipher text is No. 26 (March 1800), which has no clear copy and is not yet
+decoded. Method in the profile: read from existing decipherment (the table alone places about half the letters).
+
 **Lead 7050 (issue #1519).** Found in the TAMIS visual sweep on 8 Dec 2026. Class **already solved**: every dispatch tested has a contemporary clear copy inserted next to it in the volume. The contribution is the cipher (new to the catalogue), 16 transcribed dispatches (9,098 groups), and a rebuilt table that passed a pre-registered blind test.
 
 ## System
@@ -35,3 +39,31 @@ Bar: S ≥ 0.85 and ≥ best of 200 shuffled tables + 0.30. S_mono (metric propo
 - A PASS says the table is right where it decodes; it does not read a dispatch on its own. About half of the letters of No. 46 are placed (0.52); one-letter values and many homophones are open.
 - Single AI transcriptions, no human check. Images (Nationaal Archief) are private and not included.
 - Dispatches whose clear copy is missing (e.g. No. 26, March 1800) are not read here.
+
+## Review (9 Dec 2026, maintainer)
+- The 29 RFC 3161 DigiCert replies in `validation/` were checked with `openssl ts -reply -text`: each imprint equals the
+  SHA-256 of its `GEL-*.sha256` / `RESULTAT-*.sha256` file. PREREG-313e was stamped at 11:16:07 GMT on 9 Dec 2026 and
+  RESULTAT-313e at 11:20:22 GMT, so the order "frozen, then measured" for the 313e PASS rests on the stamps, not only on
+  the contributor's record. The test is not in the `tools/holdout/` format (no MANIFEST/RESULT pair), so
+  `tools/holdout/check.py` does not score it.
+- Profile made valid: method `read from existing decipherment` (was the non-schema "key recovered from adjacent
+  plaintext"; the texts come from the copies, the key is partial), `contemporary` field for the clear copy, an English
+  translation of No. 46 (`translation_U341.md`), credit roles and enum values fixed.
+- Lead 7050 stays open in `research/leads.json` until No. 26 is decoded or found to have a copy elsewhere.
+
+## Remaining gaps
+- No. 26 (March 1800, scan 0450 right), no clear copy - blocker: not-attempted; decode it with table v5, then extend the table from what reads
+- One-letter values and many homophones (920 doubtful codes of table v4) - blocker: open-codes; settle them from the 16 pairs
+- Texts entries, translations and reading reviews for the other 15 dispatches with clear copies - blocker: not-attempted; needed before a write-up
+
+## Escalation
+- [x] siblings: the 16 dispatches of inv. 313 with clear copies transcribed; Buys's St Petersburg dispatches of 1801-02 (inv. 317-318, toulon1803) not compared
+- [x] clear-pages: every clear copy in inv. 313 found by the sweep used; none for No. 26
+- [x] known-keys: Berlin 1796-1800 table (PREREG-313: other code), Van Haeften's Vienna 1798 table (PREREG-313b: indeterminate)
+- [ ] print: not searched (Colenbrander's Gedenkstukken for 1795-1840 is the likely edition)
+- [x] key-rebuild: table v1 to v5 from the pairs; blind test PREREG-313e PASS (S_mono 0.949)
+- [ ] retry: No. 26 not decoded
+
+## Transcription doubts
+- `?` groups in `transcriptions/CHIFFRE-*.txt` (single AI readings) - read: as marked; checked: decode (alignment with the clear copies); not checked on the image at review, no second transcription; each stays marked
+- `=` and short-stroke tokens after some groups - read: kept as separate tokens; checked: decode; role not settled
