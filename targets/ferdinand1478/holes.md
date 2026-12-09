@@ -24,7 +24,7 @@ signs as transcribed. Recount of 9 Dec 2026, after the image re-check described 
 - `L61` `[?lo]` (one sign under an ink smudge before `du`; García Larragan reads *lo que*).
 
 ### A second value chosen for a sign (3)
-- `L11` `[reyna]`: `82` (gam2) is Rey nine times in this letter and Reyna in CRAR_22 L05; García Larragan's table gives
+- `L11` `[reyna]`: `82` (gam2) is Rey eight times in this letter and Reyna in CRAR_22 L05; García Larragan's table gives
   "Rey / Reyna". Choosing Reyna is a choice between two key values.
 - `L57` `[peligro]` (`b_bar`, s in this letter, g in CRAR_22).
 - `L57` `[consiguiente]` (`gam2` where the sense wants `22` gu; the sign is blotted on the image, not settled).
