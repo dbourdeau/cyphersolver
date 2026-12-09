@@ -46,7 +46,7 @@ Slater's introduction illustrates (Example I: add 5555, mod 25000).
 
 `slater1890_index.json` is an index rank → word built by `scripts/build_vocab.py` from the two archive.org OCR texts
 (23 876 of the 25 000 ranks). It has gaps and some off-by-one stretches (e.g. 8634 is *Extending* on the page, the
-OCR index had *extensibility*). `slater1890_patch.json` adds or corrects 62 ranks: 49 read on the page images
+OCR index had *extensibility*). `slater1890_patch.json` adds or corrects 63 ranks: 50 read on the page images
 of the 1890 edition (archive.org, leaves n23-n262), 12 read from the raw OCR text where the parser had dropped them, and rank 1 (A, first word of the vocabulary)
 (listed in `KEY.md`). The page images are not committed.
 
@@ -56,10 +56,10 @@ of the 1890 edition (archive.org, leaves n23-n262), 12 read from the raw OCR tex
 |---|---|---|---|---|---|
 | 6186 (15 Jan) | `reading_6186.md` | 280 | 8 | 0.971 | read |
 | 6193 (16 Jan) | `reading_6193.md` | 128 | 4 | 0.969 | read |
-| 6206 (17 Jan, held-out) | `reading_6206.md` | 113 | 2 | 0.982 | read |
+| 6206 (17 Jan, held-out) | `reading_6206.md` | 113 | 5 | 0.956 | read |
 | 6202 (17 Jan, Daly) | `reading_6202.md` | 13 | 1 | 0.923 | read (short-text floor) |
 
-Together 519 of 534 cipher words (0.972). `alignment_*.tsv` records, for every word of the transcription, whether it
+Together 516 of 534 cipher words (0.966). `alignment_*.tsv` records, for every word of the transcription, whether it
 was taken as clear or code, its rank and its value; `scripts/gen_decryption.py` rebuilds `decryption_*.txt` from it.
 
 Each reading follows the key output (`decryption_*.txt`, line by line against `transcription_*.txt`). Cipher words
@@ -98,13 +98,40 @@ the contributor's own format, not a `tools/holdout` freeze on issue #1023.
 - 6186: `render` (→ *regeneracy*) in "Sir [...] Cameron"; `outbidding`, `approximately` (not Slater words) in
   "as [...] of its [...]"; `parleyings` (→ *owe*) in "twelve [...] seven hundred thousand dollars"; `metal` (→ *matter*)
   in "offered to [...] for much less"; `buckle` (→ *brawling*) in "was told by [...]"; `Alice` (→ *Yankee*) in
-  "This [?Yankee] will prevent my visit"; `utensil` (→ *unfriendly*, by the OCR index); `viscious` (see doubts).
+  "This [?Yankee] will prevent my visit"; `viscious` (see doubts).
 - 6193: `hamarum` (not a Slater word) in "any effort of [...] in London"; `vortex` (→ *vehemence*) in "giving in
   writing [...] reasons"; `scorching` (→ *Sand*) before McDonald & Co.
+- 6206: `mastication` [?make], `Implores` [?If] (see doubts); `sparsley` [?so] (the copyist's spelling of *sparsely*,
+  not a Slater word as written); `occultation` (→ *not*) twice where the sense wants *no*, [?no] in "conscious of
+  [?no] wrong" and "and [?no] action". The last three were marked in the maintainer review of 9 Dec 2026.
 - 6202: `nosbig` (not a Slater word; a name?) in "[...] will be over in morning".
 - The time word of 6202 that the lead mentions is *nicely* → *morning*.
 - Not collated: Hill's outgoing letterpress books and Stephen's papers (a clear copy may exist); MNHS subject file
   20.F.2.3 (undated telegraph codes, not online); Heather Gilbert, *Awakening Continent* (1965).
+
+## Escalation
+
+- [x] siblings: the other Hill cables of 1893-1897 in 00698 were used for the key (the August 1895 clear/code pairs
+  5137, 5140-5142 fix K = 200; `research/sweep_2026-12-07_500_mnhs_hill/1895_pair_trials.md`).
+- [x] clear-pages: none of the four copies carries a decode; the MNHS inventory says "coded (not decoded)".
+- [x] known-keys: Slater 1890 with K = 200 (Stephen) and K = 400 (Daly); the other offset gives scattered words on
+  each document.
+- [x] print: archive.org full-text searches on read phrases; Pyle and Malone checked by date in the vetting.
+- [x] key-rebuild: the OCR index corrected on the page images (63 ranks, `slater1890_patch.json`).
+- [x] retry: every open code word re-looked up in the patched index; the holes left are words that are not Slater
+  words as written, or whose value gives no sense.
+
+## Maintainer review (9 Dec 2026, round 27)
+
+Every code word of the four alignments was looked up again in the index plus patch: all values agree with the
+alignment (inflections apart). `paying` is its own entry, 16139 (seen on the LoC page image, with pay 16137), so it
+gives *parallel* directly: added to the patch and to `decryption_6186.txt`, which had *paragon+ing*. Also seen on the
+images: fascinated 8834, utensil 23191. In 6206, `sparsley` (→ *so*) and `occultation` twice (→ *not*, read *no*) were
+unmarked context values: now `[?so]` and `[?no]`, holes. 6206 is 108/113 (0.956); the four together 516/534 (0.966).
+The RFC 3161 token of `PREREG-6206.md` was checked with openssl: the hash matches, 2026-12-08 22:58:25 GMT. The
+held-out test confirms a key that was already fixed (Slater with K = 200 from the 1895 pairs); it was not fitted on
+6206. Class: read after matching with key from external sources (the published codebook and an offset found from
+Hill's own 1895 clear/code pairs).
 
 ## Prior work
 

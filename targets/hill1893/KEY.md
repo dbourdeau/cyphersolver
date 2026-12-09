@@ -19,9 +19,9 @@ Example: *loquacious* 13539 − 200 = 13339 *line*; *Bosphorus* 24435 − 400 = 
 - `slater1890_index.json`: rank → word, built by `scripts/build_vocab.py` from the two archive.org OCR texts
   (23 876 ranks; some gaps and a few off-by-one stretches). Frozen: it is the `sources/vocab.json` named in the
   pre-registration (SHA-256 8012f9e0bace3a23660641c5319cbfaa698457cbc53837a87b43e00b57d5ea39).
-- `slater1890_patch.json`: 62 ranks added or corrected. 12 come from the first patch, read on the raw OCR text where
+- `slater1890_patch.json`: 63 ranks added or corrected (paying 16139 added in the maintainer review, 9 Dec 2026). 12 come from the first patch, read on the raw OCR text where
   the parser had dropped them (D 6101, W 23501, by 3294, false 8779, hindrance 10811, horn 10940, I 11101, no 15140,
-  Odyssey 15438, of 15439, off 15440, promise 17559). The other 50 were read on the page images of the 1890 edition
+  Odyssey 15438, of 15439, off 15440, promise 17559). The other 51 were read on the page images of the 1890 edition
   (archive.org leaves; rank r is on leaf n = 21 + ⌊(r − 1)/100⌋), except rank 1 (*A*, first word of the
   vocabulary; leaf n21 could not be fetched). Words checked on the pages: accepts 201, aconite 321 / absolute 121,
   Ægis 557, cantharides 3486, extended 8633 / extending 8634 / extensibility 8635 / extension 8636 / fascinate 8833 /
