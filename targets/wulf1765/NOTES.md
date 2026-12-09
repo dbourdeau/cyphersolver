@@ -65,26 +65,76 @@ wulf_1764_clear_alignment_stats.json, wulf_1764_unknown_codes_from_clear.tsv, RE
 The target stays **in progress**.
 
 
+## Round 31 (9 Dec 2026): the word-level count of Wulf's letter
+
+`wulf_words.py` (run from the repository root; it reads only the contributor's files and writes `reading/`):
+
+- **The cipher's own text.** The cipher is not word for word the clear copy: it writes out the Kanslipresident's title
+  (*Eders Riksrådets Cantslipresidentens samt Riddarens och Commendeurens*) ten times where the copy writes *Eders
+  Excellences* or *Ed. Ex:ce*, it has a salutation and a closing the copy leaves out (*Högwälborne Herr Grefwe ...*,
+  *... underdånödmiukaste tienare*), it spells out three sums the copy writes in figures, and in a few places it has
+  other words (*note uppå dess*, *en dito uppå de wid fredsslutet ... accorderade fredspresenterne*, *min
+  underdånödmiuka Specification*, *bekomma* for *erhålla*, *och*/*samt* swapped, *i Gibraltar warande
+  correspondenter*). The script sets the cipher's text up as the copy plus these 23 edits (listed in `EDITS`, each read
+  off the key's output for that stretch), then aligns the key's output to it (banded edit alignment; an unvalued group
+  is a wildcard of 0-6 letters) and gives every word its groups.
+- **The key, extended from the copy** (`reading/key_clearcopy.tsv`): his value is kept unless the copy letters under the
+  code, taken under copy words only, give another value at least twice and in more than half of its occurrences; the
+  same for his 94 unvalued codes. 42 values corrected (557 KOM, not ÄGE; 629 UNDER, not DER; 156 TEN, not CTA; 755 REN,
+  not RENVO; 474 OR, not ORDRE; 312 NÖD, not SULENWARI ...), 34 filled (773 *Kongl. May:t*, 780 AMBASSAD ...), 53 still
+  unvalued. Words found only in the cipher are read with values the copy gives elsewhere in the letter, never from
+  themselves. This key has no held-out test (Remaining gaps).
+- **The count (by words, README read bar).** A copy word with groups under it is read (the plain text beside it gives
+  it, 19 Nov 2026); a word in the cipher only is read when the key's output for its groups is the word (letters folded:
+  w=v, c=k=q, ä=e, å=a, ö=o, y=i=j, doubled letters single); `⟨?⟩` is a word not read. **848 cipher words, 824 read,
+  24 holes: read share 0.972.** 619 words are given by the key exactly, 205 by the copy where the key's output differs.
+  Of the 109 words in the cipher only, 85 are given by the key. Holes: the salutation and closing (*Högwälborne*,
+  *Herr*, *Grefwe(ns)*, *Sweriges*, *Rikes*, *wördnad*, codes 649, 103, 612, 133, 522, 296 unvalued), *fredspresenternes*
+  (786), two variant codes in *Commendeur(ens)* (638 for 633, 729 for 728), and 8 words of unknown extent (3 after
+  *Råd* in the salutation, one each in four places, one after *tienare*). Three copy words have no group (*etc*, *de*,
+  *hos*) and are not cipher words. 83 groups fall between words: 59 of them are the codes 172, 747, 449, 110, 745 and
+  775 at clause ends, which behave as punctuation; two pairs 797 303 end a paragraph.
+- Where the key's output and the copy disagree strongly (32 copy words with a similarity under 0.5), the copy's word
+  stands; most are unvalued codes (*20 December*, *Februarii*, *April*, *Swerige*) or wrong values of the Wenström key
+  (739 for *blomster*); *insända*, *allena* and *Ministren* are the places where the cipher may have had another word.
+- **The clear copy against the images** (lbiiif, 1800 px): 00008 left, and the upper halves of 00008 right, 00009 left
+  and 00010 left. Two misreadings in his transcription, both now agreeing with the cipher: 00008L line 8 *och min
+  Specification* (not *een*), 00010L line 2 *på några åhrs tid* (not *någon wiss*). `COPY_FIXES` in the script.
+- **The other cipher passages in the same code** were opened (IIIF): R0003632 00014 (in his files), 00018 (one row, no
+  gloss), 00022 (two rows on the left, three on the right, glossed), 00024 (four rows, glossed); R0003633 00013, 00023
+  (about eight glossed rows), 00024, 00027. About 25 rows, not transcribed here. By one key, one entry they belong to
+  this target, so it cannot be classed read or read in part until they are done.
+
+Files: `reading/words.tsv` (every word: source, groups, the key's output, status), `reading/reading.txt` (the letter as
+the cipher has it, holes `[?]`), `reading/decryption.txt` (the extended key on the groups, unedited),
+`reading/transcription.txt` (the 2,790 groups by row, from his alignment file), `reading/summary.json`.
+
+Status line: **in progress**. Wulf's letter itself is above the read bar (0.972); the target is not, for the passages
+above and Wenström's pages.
+
 ## Remaining gaps
 
-- Word-level reading of Wulf's letter (00011-00013) against the clear copy: each cipher word with its groups, the key's output and the copy's word; count by the read bar - blocker: not-attempted
-- The key extended with the values the clear copy gives for the 94 unvalued codes, and re-tested on Wenström's held-out 00019 - blocker: not-attempted
-- Cipher lines on 00014, 00018, 00022 and 00024 of R0003632 (their clear text is beside them) - blocker: not-attempted
-- Clear copy 00008-00010 not compared with the images here (00007R lines 1-9 agree) - blocker: not-attempted
+- Cipher passages in other letters of both volumes, same code (R0003632 00018, 00022, 00024; R0003633 00013, 00023, 00024, 00027), a few rows each, mostly glossed: not transcribed - blocker: not-attempted
+- Wenström's glossed pages 00015-00019: the gloss is in his files but not filed or counted as a reading here - blocker: not-attempted
+- The 24 holes of Wulf's letter: salutation and closing words with unvalued codes (649, 103, 612, 133, 522, 296), 786, the variant codes 638 and 729, 8 words of unknown extent - blocker: open-codes
+- The key extended from the clear copy has no held-out test (needs a pushed freeze, tools/holdout) - blocker: not-attempted
+- Clear copy: lower halves of 00008R, 00009L, 00010L and all of 00009R, 00010R not compared with the images - blocker: not-attempted
 
 ## Escalation
 
-- [x] siblings: Wenström's glossed letters (R0003633) give the key; von Stauden's reports (lead 2318) not opened.
-- [x] clear-pages: 00007-00010 found to be the clear copy (00007 opened here).
-- [ ] known-keys: none looked for.
+- [x] siblings: Wenström's glossed letters (R0003633) give the key; the other cipher passages of both volumes opened in round 31 (not transcribed); von Stauden's reports (lead 2318) not opened.
+- [x] clear-pages: 00007-00010 found to be the clear copy; counted word by word in round 31.
+- [ ] known-keys: none looked for beyond Wenström's.
 - [ ] print: not searched.
-- [ ] key-rebuild: fill the unvalued groups from the clear copy.
-- [ ] retry: after the alignment.
+- [x] key-rebuild: Kvant's key corrected and filled from the clear copy (round 31, 42 corrected, 34 filled).
+- [x] retry: every word of the letter re-read with the extended key (round 31): 85 of the 109 cipher-only words now given by the key.
 
 ## Transcription doubts
 
 - the single row whose length is not divisible by 3 (3632_011_R row 1) - read: as transcribed, one digit left out by the writer (his note); checked: transcription (two readers); not checked on the image here
 - the 7 digit disagreements between his two readers - read: adjudicated; checked: transcription; not checked here
+- clear copy 00008L line 8 *een Specification* (his transcription) - read: *min Specification*; checked: image, decode (the cipher has 218 MIN there)
+- clear copy 00010L line 2 *någon wiss tid* (his transcription) - read: *några åhrs tid*; checked: image, decode (the cipher has NÅG R A SA S TID)
 
 ## Credits
 
