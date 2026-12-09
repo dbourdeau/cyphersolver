@@ -89,9 +89,12 @@ the contributor's own format, not a `tools/holdout` freeze on issue #1023.
   is used three lines above for the same phrase "make good"; read [?make].
 - `viscious` (6186 p. 3 l. 9) - read: viscious; checked: image, decode; not in Slater; *vicious* gives *us*; read [?us].
 - `Asa` (6193 p. 2 l. 1) - read: Asa; checked: image, decode; Asa = *with*; the sense wants *will*; read [?will].
-- `overthrewcentennial`, `leavematter` (6193 p. 1 l. 21) - typed without space; read as two words each.
-- Handwritten 6206: every word was read once from the facsimile at 200 dpi before decoding (pre-registration);
-  no reading of the handwriting was changed after the decode.
+- `overthrewcentennial`, `leavematter` (6193 p. 1 l. 21) - read: overthrew centennial, leave matter; checked: image, decode;
+  typed without space on the copy, two words each (overthrew gives *or*, centennial *carry*; "leave matter"
+  is clear).
+- 6206 handwriting (whole copy) - read: as in `transcription_6206.txt`; checked: image, decode; every word was read
+  once from the facsimile at 200 dpi before decoding (pre-registration) and no reading of the handwriting was changed
+  after the decode; page 1 compared again with the facsimile in the maintainer review (9 Dec 2026), no difference.
 
 ## Remaining gaps
 
