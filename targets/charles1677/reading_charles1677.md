@@ -1,9 +1,9 @@
 # charles1677 — reading
 
-Full power of Charles XI for Bengt Oxenstierna and Johan Paulin Olivecrantz, Nääs, 6 May 1677
-(Riksarkivet SE/RA/25.3/4/II/7/B, item b). Latin. Nine cipher passages (443 groups) set inside the clear text.
+Full power of Charles XI for Bengt Oxenstierna and Johan Paulin Olivecrantz ("Olive Krantz" in the document), Nääs, 6 May 1677
+(Riksarkivet SE/RA/25.3/4/II/7/B, item b). Latin. Nine cipher passages (445 groups, 169 distinct; 443 and 168 without P8a) set inside the clear text.
 
-**Where the plaintext comes from.** A loose sheet dated *6 Maij 1677*, kept with the full power (image 0004, left),
+**Where the plaintext comes from.** A loose sheet kept with the full power (image 0004, left; the date *6 Maij 1677* on it is in pencil, in a later hand),
 gives the Latin of every cipher passage, with the clear words of the full power underlined between them
 (*vel*, *et Ejus*, *cum*, *tranquillitate*, *praesertim*, *reducenda*). It is the draft the cipher was made from,
 or a contemporary decipherment. The key (key.tsv) was rebuilt from that sheet; it was not found in the archive.
@@ -38,6 +38,10 @@ Clear text of the full power around each passage in italics.
 **P6** {Legibus} {pacis} {Westphalicae} *praesertim* **P7** qua partem ‹et› jura Nostra {penitus} ‹consentanea› *reducenda* **P8a** ‹185.445› *et* **P8** {reducta} ‹specialique› {foedere} [firmanda] [stabiliendaque]
 *agendi tractandi et concludendi, eaque omnia perficiendi, quae ad exortorum dissidiorum plenam compositionem et dictae Pacis atque amicitiae pristinae sinceram et omnimodam redintegrationem eandemque in futurum roborandam conducere videantur. …
 Dabantur in Castris Nostris ad Nääs die 6 Mensis Maii Anno Millesimo Sexcentesimo Septuagesimo Septimo. Carolus.*
+
+**What the cipher hides.** Not a separate peace as such: the clear text of the same power lets the envoys conclude "vel cum
+Omnibus conjunctim vel cum Singulis seorsim" (with all together or with each one separately). The cipher covers every mention of
+the Emperor, with his title, and the bases of the peace (Westphalia, Sweden's share and rights, a special treaty).
 
 ## Translation of the ciphered clauses (English)
 "… since the fire of that war has spread between Us and **the Most Serene and Most Powerful Prince, Lord Leopold, elected
