@@ -101,6 +101,8 @@ Counts: 726 sure of 764 cipher words, 38 holes, 0.950 (`v10_relabel.measure_deta
 open rather than forced: L36 `7` may carry a small 1 (17 du, *duda*), and L57's blotted sign may be 22 (gu,
 *consiguiente*); either would add a word.
 
+**Counting choices approved by Daniel Bourdeau, 9 Dec 2026:** words the writer left out are not supplied in the reading; `fa` (quanto) and `fo` (quel) count as read although García Larragan reads *carta* and *de*; `82` as Reyna stays a hole. The 0.950 measure rests on these choices.
+
 ## Historical verification (Seville, 9 June 1478)
 
 - **Roussillon and Cerdagne escrow plan (`L01-L33`):** Reveals secret three-way diplomacy in June 1478 whereby King Ferrante I of Naples (*el Rey don Ferrando*) and Ferdinand's sister Queen Juana (*la Reyna mi hermana*, married Sept 1477) proposed placing French-occupied Roussillon and Cerdagne under Ferrante's third-party custody (*intervenidor*) while auditing Louis XI's debt claims, even as Ferdinand pursued parallel direct talks with France that culminated in the Treaty of Saint-Jean-de-Luz (9 October 1478).

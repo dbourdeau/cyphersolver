@@ -2000,12 +2000,14 @@ def check_keys(meta):
         if im and (not (HERE / im['src']).exists() or not im.get('credit')): errs.append(f"{k['id']}: image missing or uncredited")
     for kind, rows in (('link', kw['links']), ('tried', kw.get('tried', []))):
         for l in rows:
+            if not all(f in l for f in ('key', 'target')): errs.append(f"{kind} {l}: needs both 'key' and 'target'"); continue
             if l['key'] not in ids: errs.append(f"{kind} {l['key']} -> {l['target']}: no such key")
             if l['target'] not in slugs: errs.append(f"{kind} {l['key']} -> {l['target']}: no page {l['target']}.html")
             if kind == 'link' and l.get('how') not in KEY_HOWS: errs.append(f"link {l['key']} -> {l['target']}: how {l.get('how')!r}")
     for l in kw.get('source_links', []):
+        if not all(f in l for f in ('source', 'key')): errs.append(f"source link {l}: needs both 'source' and 'key'"); continue
         if l['source'] not in ids or l['key'] not in ids: errs.append(f"source link {l['source']} -> {l['key']}: no such node")
-    hub = {l['key'] for l in kw.get('source_links', []) if l['source'] == 's-cyphersolver'}
+    hub = {l.get('key') for l in kw.get('source_links', []) if l.get('source') == 's-cyphersolver'}
     errs += [f"{k['id']}: rebuilt here but not linked to s-cyphersolver (source_links)" for k in kw['keys'] if k['kind'] == 'rebuilt here' and k['id'] not in hub]
     linked = {l['target'] for l in kw['links']}
     errs += [f'unlinked {t} also has a key link' for t in kw.get('unlinked', {}) if t in linked]

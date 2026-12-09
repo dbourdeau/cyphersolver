@@ -14,6 +14,7 @@ import _methods as M
 from _check_writeup import FAMOUS  # no profile data: kept out of every count here
 import _check_writeup as CW
 import _people_pages as PP
+import _analytics as A
 
 REPO = 'https://github.com/dbourdeau/cyphersolver'
 e = lambda s: html.escape(str(s), quote=True)
@@ -93,11 +94,23 @@ def lead_entry(w, t, profiles):
     return ent
 
 
-def lead_row(c, ent, models='', last=''):
+def who_extra(ent, st):
+    """The second line of a table row's name cell: their contribution mix and highest badges (_analytics)."""
+    return (f'<span class="wx">{A.mix_bar(A.mix_counts(ent), "mixbar mini", legend=False)}'
+            f'{A.medal_strip(st, 4, 18) if st else ""}</span>')
+
+
+def last_cell(last, st, today):
+    """The Last credit cell: the date, and the last twelve weeks under it."""
+    sp = A.sparkline(st['days'], today) if st and st['days'] else ''
+    return f'<td class="n lc">{last or "&middot;"}{sp}</td>'
+
+
+def lead_row(c, ent, models='', last='', st=None, today=''):
     cells = ''.join(f'<td class="n">{counts(ent, roles) or "&middot;"}</td>' for _, roles in MAIN_COLUMNS)
-    return (f'<tr id="row-{c["id"]}"><td class="who">{PP.avatar(c, 28)}<a href="{PP.href(c["id"])}">{e(c["name"])}</a> <span class="cmuted">project lead, with Claude</span></td>'
+    return (f'<tr id="row-{c["id"]}"><td class="who">{PP.avatar(c, 28)}<a href="{PP.href(c["id"])}">{e(c["name"])}</a> <span class="cmuted">project lead, with Claude</span>{who_extra(ent, st)}</td>'
             f'<td class="n"><a href="writeups.html" title="the project&rsquo;s own targets, the targets crediting them, and the outside solutions checked here">{len(ent["targets"])}</a></td>{cells}'
-            f'<td class="mdl">{e(models) or "&middot;"}</td><td class="n">{last or "&middot;"}</td></tr>')
+            f'<td class="mdl">{e(models) or "&middot;"}</td>{last_cell(last, st, today)}</tr>')
 
 
 def lead_card(c, n_own, lc, n_verified):
@@ -113,17 +126,17 @@ def counts(entry, roles):
     return sum(1 for f in entry['targets'] if any(c['role'] in roles for ff, c in entry['items'] if ff == f))
 
 
-def table_html(rows, reg, first='', models=None, last=None):
-    models, last = models or {}, last or {}
+def table_html(rows, reg, first='', models=None, last=None, sts=None, today=''):
+    models, last, sts = models or {}, last or {}, sts or {}
     head = ('<tr><th>Contributor</th><th class="n">Targets</th>' + ''.join(f'<th class="n">{l}</th>' for l, _ in MAIN_COLUMNS)
-            + '<th>Models</th><th class="n">Last credit</th></tr>')
+            + '<th>Models</th><th class="n" title="the date of their latest direct contribution, and their last twelve weeks">Last credit</th></tr>')
     body = [first] if first else []
     for w, ent in rows:
         cells = ''.join(f'<td class="n">{counts(ent, roles) or "&middot;"}</td>' for _, roles in MAIN_COLUMNS)
-        body.append(f'<tr id="row-{w}"><td class="who">{PP.avatar(reg[w], 28)}<a href="{PP.href(w)}">{e(reg[w]["name"])}</a></td>'
+        body.append(f'<tr id="row-{w}"><td class="who">{PP.avatar(reg[w], 28)}<a href="{PP.href(w)}">{e(reg[w]["name"])}</a>{who_extra(ent, sts.get(w))}</td>'
                     f'<td class="n"><a href="writeups.html#by={w}" title="their write-ups">{len(ent["targets"])}</a></td>{cells}'
-                    f'<td class="mdl">{e(PP.models_short(models.get(w) or {})) or "&middot;"}</td><td class="n">{last.get(w) or "&middot;"}</td></tr>')
-    return f'<div class="tw wide"><table class="ctable">\n<thead>{head}</thead>\n<tbody>\n' + '\n'.join(body) + '\n</tbody></table></div>'
+                    f'<td class="mdl">{e(PP.models_short(models.get(w) or {})) or "&middot;"}</td>{last_cell(last.get(w), sts.get(w), today)}</tr>')
+    return f'<div class="tw wide an"><table class="ctable">\n<thead>{head}</thead>\n<tbody>\n' + '\n'.join(body) + '\n</tbody></table></div>'
 
 
 def card_html(w, ent, reg, pages_by_folder, profiles):
@@ -435,6 +448,11 @@ def page(pages, profiles, reg, dates, version, today):
     lead_models = PP.models_short(PP.project_models(real, own))
     lead_last = {c['id']: max((d for f in own if (d := dates.get(pages_by_folder.get(f, {}).get('slug'), {}).get('first'))), default='') for c in lead}
     chk = ctx['checkers']
+    sts = ctx['sts']
+    lead_ents = {c['id']: lead_entry(c['id'], t, real) for c in lead}
+    lead_sts = {c['id']: PP.figures(c['id'], c, lead_ents[c['id']], ctx)['st'] for c in lead}
+    model_counts = collections.Counter(l for w, _ in ranked for l in filter(None, PP.models_short(ctx['models'].get(w) or {}, 99).split(', ')))
+    dash = A.dashboard(ctx, sts, today, reg, PP.href, PP.avatar, model_counts)
     chk_rows = ''.join(
         f'<tr><td class="who">{PP.avatar(reg[w], 28)}<a href="{PP.href(w)}">{e(reg[w]["name"])}</a></td><td class="n">{v or "&middot;"}</td><td class="n">{k or "&middot;"}</td>'
         f'<td class="n">{PP.day(ds[-1], year=False) if (ds := sorted(d for f, c in ent["items"] if c["role"] in PP.CHECK_ROLES and isinstance(d := c.get("date"), str) and len(d) >= 10)) else "&middot;"}</td>'
@@ -493,48 +511,52 @@ def page(pages, profiles, reg, dates, version, today):
 
 <main>
 
-<h2 id="who"><span class="num">01</span> Who has contributed</h2>
+<h2 id="glance"><span class="num">01</span> At a glance</h2>
+{dash}
+
+<h2 id="who"><span class="num">02</span> Who has contributed</h2>
 <p>{"".join(e(c["name"]) + " runs the project (" + str(len(own)) + " of its own targets). " for c in lead)}{len(ranked)} people are credited on {len(credited)} targets; {n_overlap} of those are also among the project&rsquo;s own, credited because a reading there used their key, decipherment or pointer, so the two figures overlap and do not add up to the total. {n_direct} of the credits are direct contributions (a solution, a new cipher, a verification, a key correction, a transcription, an identification or a pointer to a source); the rest record whose key, decipherment or earlier solution a reading used. A count is the number of targets; click it for the write-ups, or a name for that person&rsquo;s page. <i>Models</i> are the AI models their credits name most often; <i>Last credit</i> is the date of their latest direct contribution. Checks and key corrections have their own table below.</p>
-{table_html(ranked, reg, ''.join(lead_row(c, lead_entry(c["id"], t, real), lead_models, PP.day(lead_last[c["id"]], year=False)) for c in lead), ctx['models'], last)}
+{table_html(ranked, reg, ''.join(lead_row(c, lead_ents[c["id"]], lead_models, PP.day(lead_last[c["id"]], year=False), lead_sts[c["id"]], today) for c in lead), ctx['models'], last, sts, today)}
 <p class="cmuted">The project lead is scored in the same columns, from three sources: the credits that name them; the project&rsquo;s {len(own)} own targets, done with Claude (a solution when the key was recovered here or a known or matched key was applied, a key correction, transcription or identification when the profile records one as the project&rsquo;s contribution); and the {n_verified} outside solutions checked and filed here, as verifications. Those outside solutions are also counted under their contributors. Catalogue corrections, and readings taken from an existing decipherment, are not scored in any column.</p>
 {('<h3 class="listhead">Direct contributions by month</h3>' + hist) if hist else ''}
 
-<h2 id="progress"><span class="num">02</span> Progress</h2>
+<h2 id="progress"><span class="num">03</span> Progress</h2>
 <p>Every entry solved since the work began, day by day. The count is the <a href="index.html#scoreboard">landing page&rsquo;s</a>: an entry is a row of the results tables, and it counts as solved when its key was recovered or an existing key or decipherment was applied, so the total equals the landing page&rsquo;s two headline figures added together. The bands say whether an outside contributor had a part in the result. The day is the first step in the solution log that broke or read it, or the day its page went up when the log has no dates. The dashed line is every entry taken on, solved or not. Hover or use the arrow keys to read a day; switch to <i>Per day</i> to see the bursts.</p>
 {pg}
 
-<h2 id="checkers"><span class="num">03</span> Checkers</h2>
+<h2 id="checkers"><span class="num">04</span> Checkers</h2>
 <p>A separate track for checking readings rather than making them. A check takes the images and the key on a write-up, deciphers a passage independently and reports what agrees and what does not; a key correction fixes values in a key already published here. {len(chk)} people have sent at least one. They are ranked by checks, then key corrections. The {len(q)} readings still waiting for one are <a href="#verify">listed below</a>; <a href="contribute.html#verify">how to send a check</a>.</p>
 <div class="tw"><table class="ctable narrow"><thead><tr><th>Checker</th><th class="n">Checks</th><th class="n">Keys corrected</th><th class="n">Last check</th><th>Models</th></tr></thead><tbody>
 {chk_rows}
 </tbody></table></div>
 
-<h2 id="people"><span class="num">04</span> Contributions in detail</h2>
+<h2 id="people"><span class="num">05</span> Contributions in detail</h2>
 <p>Each contributor with every target they are credited on, and for what. An earlier solution that was never published is marked as unpublished and is credited only with the solver&rsquo;s agreement.</p>
 <div class="ccards">
 {cards}
 </div>
 
-<h2 id="project"><span class="num">05</span> The project</h2>
+<h2 id="project"><span class="num">06</span> The project</h2>
 <p>The rest of the work is the project&rsquo;s own: Daniel Bourdeau chose and checked the targets, and the transcription, cryptanalysis and write-ups were done with Anthropic&rsquo;s Claude models in Claude Code ({model_txt}). Of {len(real)} profiled targets, {len(own)} are the project&rsquo;s own results, and {own_keys} of them recovered a key by cryptanalysis.{contrib_txt} The project&rsquo;s share is not ranked above: the table is for contributors.</p>
 
-<h2 id="builds-on"><span class="num">06</span> What the work builds on</h2>
+<h2 id="builds-on"><span class="num">07</span> What the work builds on</h2>
 <p>Keys and decipherments made at the time, earlier editions, and the databases the images and records come from. Most targets were taken from <a href="https://cryptiana.web.fc2.com/code/unsolved.htm">Satoshi Tomokiyo&rsquo;s catalogue</a>, <a href="https://elonka.com/UnsolvedCodes.html">Elonka Dunin&rsquo;s list</a> and <a href="https://scienceblogs.de/klausis-krypto-kolumne/the-top-50-unsolved-encrypted-messages/">Klaus Schmeh&rsquo;s Top 50</a>; a listing alone is not counted as a credit.</p>
 <div class="tw"><table class="ctable narrow"><thead><tr><th>Source</th><th class="n">Targets</th></tr></thead><tbody>{builds_rows}</tbody></table></div>
 
-<h2 id="verify"><span class="num">07</span> Waiting for an independent check</h2>
+<h2 id="verify"><span class="num">08</span> Waiting for an independent check</h2>
 <p>{len(q)} readings whose key was recovered or matched here and that no one outside the project has checked yet. A check means taking the images and the key on the write-up, deciphering a passage independently, and reporting what agrees and what does not. It is the most useful contribution after a solution; <a href="contribute.html#verify">how to send one</a>.</p>
 <ul class="list wl cqueue">
 {queue_rows}
 </ul>
 
-<h2 id="further"><span class="num">08</span> Readings to take further</h2>
+<h2 id="further"><span class="num">09</span> Readings to take further</h2>
 <p>{len(fq)} write-ups are read in part. Each lists what is still open in its notes: code groups with no value yet, passages hard to read on the images, letters for which no key is known, pieces that need the original in the archive. Any of these can be pushed towards a fuller reading: a value for a code group, a better reading of a line, a key found in another volume, a look at the manuscript. Those with open code groups come first, as the most workable from the images alone; <a href="contribute.html#further">how to send it</a>. Each one also has its own page with its gaps and instructions to hand an AI agent: <a href="further.html">Read further</a>. Gaps that need the original or a book out of reach are listed by archive on <a href="archives.html">To the archive</a>, for anyone who can visit or order. The same list, with the summaries, is <a href="writeups.html#extent=partial">on the write-ups page</a>.</p>
 <ul class="list wl cqueue">
 {further_rows}
 </ul>
 
 </main>
+<script>{A.TIP_JS}</script>
 <!-- site:footer -->
 </body>
 </html>
@@ -591,7 +613,7 @@ def leaderboard(pages, profiles, reg, dates, n=10):
                     f'<td class="n">{cnt(("solution", "new cipher with solution")) or "&middot;"}</td><td class="n">{cnt(("verification",)) or "&middot;"}</td>'
                     f'<td class="n">{cnt(("new cipher", "new cipher with solution")) or "&middot;"}</td>'
                     f'<td class="mdl">{e(PP.models_short(ctx["models"].get(w))) or "&middot;"}</td>'
-                    f'<td class="n">{PP.day(ds[-1], year=False) if ds else "&middot;"}</td></tr>')
+                    f'<td class="n">{PP.day(ds[-1], year=False) if ds else "&middot;"}</td><td class="bdg">{A.medal_strip(ctx["sts"].get(w), 3, 20) if ctx["sts"].get(w) else "&middot;"}</td></tr>')
     n_own = len(own_targets(ctx['real']))
     lead_txt = ''.join(f'<a href="{PP.href(c["id"])}">{e(c["name"])}</a> runs the project ({n_own} of its own targets, with Claude). ' for c in leads(reg))
     return f'''<!-- board:start -->
@@ -599,8 +621,9 @@ def leaderboard(pages, profiles, reg, dates, n=10):
 <h2 id="lb-h">Leaderboard</h2>
 <p class="lb-intro">{lead_txt}{ctx["n_ranked"]} people are credited so far, ranked by the targets their name is on. Every name opens their page.</p>
 <div class="tw"><table class="ctable lboard">
-<thead><tr><th class="n">#</th><th>Contributor</th><th class="n">Targets</th><th class="n">Solutions</th><th class="n">Checks</th><th class="n">New ciphers</th><th>Models</th><th class="n">Last credit</th></tr></thead>
+<thead><tr><th class="n">#</th><th>Contributor</th><th class="n">Targets</th><th class="n">Solutions</th><th class="n">Checks</th><th class="n">New ciphers</th><th>Models</th><th class="n">Last credit</th><th>Badges</th></tr></thead>
 <tbody>{"".join(rows)}</tbody></table></div>
+<script>{A.TIP_JS}</script>
 <p class="cs-all"><a href="contributors.html">All {ctx["n_ranked"]} contributors, the checkers and what each added &rarr;</a> &middot; <a href="credits.html">The credits ledger &rarr;</a></p>
 </section>
 <!-- board:end -->'''
