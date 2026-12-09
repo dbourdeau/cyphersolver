@@ -128,6 +128,16 @@
       "kind": "literature search",
       "what": "The issue names catalogue 2245 (volume I/9/24, R0003590) with shelfmark I/8; the volume worked is I/9/20 (R0003581), leads id 1770. No decipherment of the volume found in the repository; the volume's interlinear gloss is the prior reading.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "what": "Held-out test on image 00170 (3 March 1736, no gloss), sent on issue #1312 with Zenodo v2 10.5281/zenodo.25002877: two blind readers, 258 groups, 252 agree; the key filed here on 5 Dec 2026 (commit 3b364f57a5e, unchanged in v2) values 248 of 258 (96.1%). Maintainer replay (replay/replay_00170.py): beats 1,000 of 1,000 value shuffles with the sv-modern model, z = +4.75 (contributor's sv17 figure +10.75, not re-run). His count of 00170: 93 sure of 101 cipher words (92.1%), 6 probable, 2 holes. Not run through tools/holdout; the order rests on the key's commit date.",
+      "technique": [
+        "statistical test",
+        "key matching"
+      ],
+      "result": "worked"
     }
   ],
   "outcome": {
