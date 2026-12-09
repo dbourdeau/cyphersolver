@@ -5,8 +5,11 @@ Telegraphic style kept; [ ] = editorial; (?) = doubtful; ‹…› = unresolved.
 ## No. 143 — Puerto Asís, 25 Sept 1932, Lt-Col. Paz to the Minister of War (GARV..2.2.4 f. 151r)
 
 *I report to Your Lordship:* the commander of the [Puerto] Ospina garrison reports [that on the] seventeenth a Peruvian seaplane
-landed on the water at Güepí; [I am] ordering the track Güepí–Puerto Pantoja to be cleared in order to reinforce Güepí with troops
+landed on the water at Güepí, ordering the track from Güepí to Puerto Pantoja to be put in order so as to reinforce Güepí with troops
 and a gun, and to reconnoitre constantly. *Respectfully, Lieutenant-Colonel Paz.*
+
+(Who orders? Güepí and Puerto Pantoja were Peruvian in 1932: most probably Peruvian orders that came with the seaplane, reported
+second-hand by the Colombian post of Puerto Ospina; not an order of Paz.)
 
 ## Official No. 17 — Pasto, 14 Oct 1932, 2nd Lt. Alberto Lara to the Minister of War (GARV..2.3.1 f. 55r)
 
@@ -18,7 +21,7 @@ prosecutor, *so that* Your Lordship *may know* my conduct *and may* form a calm 
 
 ## Florencia, 15 June 1932, Col. Rodríguez to the telegraphist of the Presidency (GARV..2.2.1 f. 15r; faint, read in part)
 
-Received the key and it is well understood. Tell me whether General Alcázar brought the decipher table of my cipher to
+Received the key and it is well understood. Tell me whether General Balcázar brought the decipher table of my cipher to
 Dr. Olaya Herrera, ‹…› who alone has it ‹…›; [he should] practise it more so that, when the time comes, the deciphering is not
 delayed. Your friend and servant. *Colonel Rodríguez.*
 

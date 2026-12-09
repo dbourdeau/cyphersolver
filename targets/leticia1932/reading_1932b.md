@@ -7,9 +7,10 @@ Decodings: decryption_1932b.txt. Counts made with scripts/compte_c02.py on the s
 
 ## N143: GARV..2.2.4 f. 151r, n° 143, Puerto Asís 25/9/1932, Teniente Coronel Paz -> Ministro Guerra (Clave No. 1, Ministerio de Guerra)
 
-«Informo S.S.:» informa comandante guarnición ospina diecisiete acuatizó hidroavión peruano güepí ordenando arreglar trocha güepí puerto pantoja fin reforzar güepí con tropa i cañón i explorar costantemente «Respetuosamente, Teniente Coronel Paz.»
+«Informo S.S.:» informa comandante guarnición ospina diecisiete acuatizó hidroavión peruano güepí ordenando arreglar trocha güepí a puerto pantoja fin reforzar güepí con tropa i cañón i explorar costantemente «Respetuosamente, Teniente Coronel Paz.»
 
-Notes: Ospina = the garrison of Puerto Ospina; 'diecisiete' = the date (17 Sept); 'i' for 'y' and 'costantemente' (one letter dropped) as keyed. Code words 159 comandante, 146 guarnición, 181 tropa.
+Notes: Ospina = the garrison of Puerto Ospina; 'diecisiete' = the date (the 17th; the month is not written); 'i' for 'y' and 'costantemente' (one letter dropped) as keyed. Code words 159 comandante, 146 guarnición, 181 tropa. 26 cipher words (the 'a' of 'güepí a puerto pantoja' is in the decoding, 'guepiapuerto').
+Sense: this is second-hand intelligence, not an order of Paz. The commander of Puerto Ospina, the first Colombian post upstream of Güepí, reports what he has learnt, without saying how. Güepí and Puerto Pantoja (on the Napo) were Peruvian posts in 1932, so 'ordenando arreglar trocha ...' most probably describes Peruvian orders that came with the seaplane: put the Güepí-Pantoja track back in order ('arreglar') to bring up troops and a gun, and reconnoitre constantly.
 
 ## F55: GARV..2.3.1 f. 55r, Oficial n° 17, Pasto 14/10/1932, Subteniente Alberto Lara -> Ministro Guerra (Clave No. 1, Ministerio de Guerra)
 
@@ -19,9 +20,9 @@ Notes: Code words 122 comando, 202 batallón, 153 Junín, 167 mayor, 159 comanda
 
 ## P15: GARV..2.2.1 f. 15r, Florencia 15/6/1932, Coronel Rodríguez -> Telegrafista Presidencia (Presidencia (tables swapped))
 
-recibí clave y está bien entendida dígame si el {general} alcázar le llevó la traducción en mi cifrado para el dr olaya herrera ‹ef› el cual ‹intece› solo lo tiene practicarla más {para} ‹ra› llegado el caso no demorar traducción amigo y servidor «Coronel Rodríguez.»
+recibí clave y está bien entendida dígame si el {general} balcázar le llevó la traducción en mi cifrado para el dr olaya herrera ‹ef› el cual ‹intece› solo lo tiene practicarla más {para} ‹ra› llegado el caso no demorar traducción amigo y servidor «Coronel Rodríguez.»
 
-Notes: Faint ink: most slips are probably transcription doubts, not keying. 'rrcibi llave' = recibí clave; 'geuel' = general (probable); 'ef', 'intece', 'ra' unresolved; 'e llaso' = el caso. The telegraphist is asked whether General Alcázar brought Dr. Olaya Herrera the 'traducción' (decipher sheet) of Rodríguez's cipher.
+Notes: Faint ink: most slips are probably transcription doubts, not keying. 'rrcibi llave' = recibí clave; 'geuelal' = general (probable), then 'balcazar' = Balcázar (General Balcázar is also in reading.md); 'ef', 'intece', 'ra' unresolved; 'e llaso' = el caso. The telegraphist is asked whether General Balcázar brought Dr. Olaya Herrera the 'traducción' (decipher sheet) of Rodríguez's cipher.
 
 ## P133: GARV..2.3.2 f. 133r, n° 298, Puerto Asís 22/10/1932, General Rodríguez -> Presidente (Presidencia)
 
@@ -57,15 +58,17 @@ Notes: 'du' = su; 'mocoz' = Mocoa; 'peruqha' = peruana (probable); 'consuntado',
 
 | piece | words | certain | probable | restored | unresolved | % certain | letters | « lu » (>=95 % certain et >=300 car.) |
 |---|---|---|---|---|---|---|---|---|
-| N143 | 25 | 25 | 0 | 0 | 0 | 100.0 | 166 | no |
+| N143 | 26 | 26 | 0 | 0 | 0 | 100.0 | 167 | no |
 | F55 | 59 | 57 | 2 | 0 | 0 | 96.6 | 404 | yes |
-| P15 | 43 | 38 | 2 | 0 | 3 | 88.4 | 194 | no |
+| P15 | 43 | 38 | 2 | 0 | 3 | 88.4 | 195 | no |
 | P133 | 24 | 18 | 4 | 0 | 2 | 75.0 | 164 | no |
 | P134 | 81 | 77 | 2 | 0 | 2 | 95.1 | 426 | yes |
 | P165 | 100 | 97 | 3 | 0 | 0 | 97.0 | 631 | yes |
 | P168 | 20 | 19 | 1 | 0 | 0 | 95.0 | 124 | no |
 | P33 | 49 | 46 | 3 | 0 | 0 | 93.9 | 287 | no |
-| TOTAL | 401 | 377 | 17 | 0 | 7 | 94.0 | 2396 | |
+| TOTAL | 402 | 378 | 17 | 0 | 7 | 94.0 | 2398 | |
 
-No. 143 alone has 166 letters (under the 300 of the rule) but every word is certain; with Pasto No. 17, which is in the same key and was in the same frozen measurement, the numeric pieces give 84 words, 82 certain (97.6%), 570 letters.
-Presidency key: 317 words, 295 certain (93.1%); ff. 134r-135r and f. 165r pass the rule on their own; f. 15r (faint) and f. 133r are read in part.
+No. 143 alone has 167 letters (under the 300 of the rule): a short passage, deciphered in full, every word certain; with Pasto No. 17, which is in the same key and was in the same frozen measurement, the numeric pieces give 85 words, 83 certain (97.6%), 571 letters.
+Presidency key: 317 words, 295 certain (93.1%). ff. 134r-135r (2 unresolved words) and f. 165r pass the rule on their own; f. 168r is a short passage (124 letters); f. 15r (faint), f. 133r and f. 33r are read in part. No piece with an unresolved word is read in full.
+
+Presidency key, choice of variant: the decoding mode of each telegram was chosen after decoding, piece by piece, as the one that gives Spanish; it was not fixed in advance, and no pre-registered test covers this key (only the worked example AMADE ORODR of the telegraphist's letter checks it independently). Bogotá's telegrams (ff. 134r-135r, 168r, 33r) are read with the hand correction of f. 9r (column 2, cipher 'q' = t: 9 occurrences, one of which may be j); Rodríguez's October telegrams (ff. 133r, 165r) with the uncorrected table (column 2, 'g' = t: 11 occurrences); his June telegram (f. 15r) with the two tables swapped.
