@@ -1,7 +1,5 @@
 # Göran Sperling (Malmö) to Charles XI, August 1677 - June 1678: a homophonic number table in three blocks (Riksarkivet R0003390; catalogue 5665, 5666, 5704)
 
-Status: in progress
-
 Catalogue 5665, 5666, 5704.
 
 Stockholm, Riksarkivet, *Kollegiers m.fl., landshövdingars, hovrätters och konsistoriers skrivelser till Kungl. Maj:t, Skåne,
@@ -104,28 +102,64 @@ So 5665 and 5704 are read in part. Their holes are the writer's slips (the rebui
 rule) and three context guesses; what keeps the target **in progress** is the image comparison and the other letters.
 
 
+## Round 31 (9 Dec 2026): image comparison, glossed leaves, siblings (maintainer write-up sweep)
+
+- **Transcription against the images, all three letters.** Full-size IIIF images 00006, 00007, 00349 and 00361 of
+  R0003390 opened here. 5665: every cipher line of 00007L (13 lines) and of 00006R (23 lines and the two margin lines)
+  agrees group for group with his transcription; in 00006R line 17 a blotted group between 120 and 110 is left out by
+  him as cancelled. 5666 (00349R, two lines): agrees. 5704 was compared in round 28. The letter of 5666 is dated
+  "Malmö 8 Junÿ 1678" on 00349R.
+- **The holes on the image.** Each of the eight slip words of 5665 was enlarged: `nåde{+l}igen` (97, L05 of 00007L),
+  `yp{+p}as` (105) and `säkerhete{+n}` (51) are written plainly as transcribed, so they are the writer's slips.
+  Four sit on altered figures: in `Ho{+l}sten` the second digit of 97 is overwritten (91 would be l), in
+  `snapha{+n}arne` the first digit of 88 is overwritten (58 would be n), in `{+h}wilke` the first digit of 92 is
+  overwritten (72 would be h), and in `forde{+r}liga{+s}t` the 100 is blotted. In `samman{+k}omsten` the group read 38
+  looks on the scan more like 30, which is k. Which figure lies under an alteration cannot be told on this scan, and
+  the 30/38 call is ours, made knowing which figure the sense wants, so all eight stay holes. A reader with the original or a
+  better image could settle the five altered or doubtful groups; they would put 5665 over the bar (two are enough).
+- **The key against the glossed leaves.** His key applied to his transcriptions of the two glossed dispatches (00028R,
+  21 Sept 1677, and 00354L, 9 June 1678) gives the chancery's gloss line by line (e.g. `tuennzsuenskebåtzmän` under
+  "twenne Swenske båtzmän", `påmagahinet` under "på Magazinet"); the differences are single figures in his
+  transcription of the glossed leaves. Neither leaf has 195, 198 or 14, so the two place codes find no gloss there.
+- **Siblings.** The volume (384 images) was fetched as thumbnails; at that size the cipher pages cannot be told from the
+  clear letters, and the 8 Dec 2026 sweep (`research/sweep_2026-12-08_scans1000_sperling02/03`) lists only these three
+  letters. No second copy of 5665 or 5704 was found. Further System 2A dispatches in the volume, if any, are new leads,
+  not gaps in these three letters.
+- **The 14 in 5665.** On 00006R line 8 the 14 stands at the end of a cipher span, right before the clear "nogh för
+  liten, i dagh", in "sammankomsten til den 14"; it may be a date written in clear figures rather than a cipher group.
+  Left as his `[?datum]` hole; either way 5665 stays under the bar.
+
+Count: the writer's repeated word in 5665 ("kunne winne winna", the 10-group row) is now kept as both words in the
+reading, so the replay shows no silent difference: 5665 193 of 205 (94.1%), 5666 8 of 8, 5704 28 of 31 (three holes,
+over the short-text floor of two): 229 of 244 (93.9%). Every remaining hole now has an outside blocker (a figure the writer wrote or altered, or a code no gloss
+gives), so the target is **read in part** and written up.
+
 ## Remaining gaps
 
-- Ten words with the writer's slips (seven in 5665, three in 5704) and `yp{+p}as` (5665, written `ypfas`) - blocker: illegible
-- Codes 195 and 198 (5665, read [?Landskrona], [?Christianstad] from context) and the null 14 read as [?datum] - blocker: open-codes
-- Transcription of 5665 and 5666 not compared with the images here - blocker: not-attempted
-- Other Sperling letters of 1677-1678 in R0003390 in the same table - blocker: not-attempted
-- The key not rebuilt here from the glossed leaves 00028R and 00354L (his transcriptions now filed) - blocker: not-attempted
+- Five words written with another figure, checked on the image (5665 `nåde{+l}igen` 97, `yp{+p}as` 105, `säkerhete{+n}` 51; 5704 `{+d}es` 97, `{+f}iendens` 94) and `giö{+r}a` (5704, the second 78 struck through, no r) - blocker: illegible; the writer's figures, legible but wrong, and no second copy
+- Five words on altered or doubtful figures in 5665 (`Ho{+l}sten` 97 overwritten, `snapha{+n}arne` 88 overwritten, `{+h}wilke` 92 overwritten, `forde{+r}liga{+s}t` 100 blotted, `samman{+k}omsten` 38 or 30) - blocker: illegible; the figure under the alteration cannot be told on the scan
+- Codes 195 and 198 (5665, read [?Landskrona], [?Christianstad] from context) and the 14 read as [?datum] - blocker: open-codes; not in the glossed leaves 00028R and 00354L
 
 ## Escalation
 
-- [x] siblings: the glossed dispatches 00028R and 00354L of the same volume are the key source; Sperling's later systems are in `sperling1678` and `sperling1679`.
+- [x] siblings: the glossed dispatches 00028R and 00354L of the same volume are the key source; volume thumbnails fetched (round 31), no second copy of 5665 or 5704 found; Sperling's later systems are in `sperling1678` and `sperling1679`.
 - [x] clear-pages: the clear Swedish around each cipher passage is in his transcription; it gives context only.
 - [x] known-keys: the contributor's System 2B (Bonde's table shifted) is a different key, used from July 1678.
 - [x] print: catalogue vetting of 8 Dec 2026, nothing found.
-- [n/a] key-rebuild: the table is complete for the letters here (every letter number has a value); what stays open are slips and two codes.
-- [ ] retry: once marked reading files arrive, recount; look at 5665 on the image.
+- [x] key-rebuild: the key applied to the glossed leaves gives their gloss (round 31); every letter number has a value; 195 and 198 occur in no gloss.
+- [x] retry: every hole enlarged on the image (round 31); five sit on altered figures, the rest are written as transcribed.
 
 ## Transcription doubts
 
-- `75` vs `45` (5665, 00007L L02) - read: 75 (r in "patrioter"); checked: decode, his two readers (B confirmed); not checked on the image here
-- `45` vs `40` (5665, 00006R L01) - read: 45 (a in "snaphanarne"); checked: decode, his two readers; not checked on the image here
-- `89` vs `84` (5665, 00006R margin L02) - read: 89 (e in "sendes"); checked: decode, his two readers; not checked on the image here
+- `75` vs `45` (5665, 00007L L02) - read: 75 (r in "patrioter"); checked: image, decode, his two readers; 75 on the image
+- `45` vs `40` (5665, 00006R L01) - read: 45 (a in "snaphanarne"); checked: image, decode, his two readers; 45 on the image
+- `89` vs `84` (5665, 00006R margin L02) - read: 89 (e in "sendes"); checked: image, decode, his two readers; 89 on the image
+- `97` (5665, 00007L L11, "Ho{+l}sten") - read: 97; checked: image, decode; second digit overwritten, 91 (l) possible; stays a hole
+- `88` (5665, 00006R L01, "snapha{+n}arne") - read: 88; checked: image, decode; first digit overwritten, 58 (n) possible; stays a hole
+- `92` (5665, 00006R L13, "{+h}wilke") - read: 92; checked: image, decode; first digit overwritten, 72 (h) possible; stays a hole
+- `100` (5665, 00006R L22, "forde{+r}liga{+s}t") - read: 100; checked: image, decode; blotted; stays a hole
+- `38` (5665, 00006R L08, "samman{+k}omsten") - read: 38; checked: image, decode; the second digit looks more like 0 (30 = k), not settled; stays a hole
+- blotted group (5665, 00006R L17, between 120 and 110) - read: cancelled, left out; checked: image, decode; the word reads without it
 - `97` (5704, 00361R L01) - read: 97 (f, a slip for d in "des"); checked: image, decode; 97 on the image, so the slip is the writer's and the word is a hole
 - `78` (5704, 00361R L08, second of two) - read: struck through; checked: image, decode; the writer cancelled it, "giöra" lacks its r
 
