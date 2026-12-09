@@ -36,7 +36,7 @@
     "by": "llm from images",
     "source": "Riksarkivet IIIF image R0003594_00386 (full size), right-hand page",
     "image_quality": "good",
-    "notes": "19 cipher lines, 352 groups. Two AI passes of the whole page agreed on 345 of 352 groups; a third read the five disputed lines; the majority text was frozen and hashed before decoding (work/transcription.txt). Two AI reviewers each read twelve groups from the image on their own, all in agreement. Not compared with the image by a person. See VERIFY.md."
+    "notes": "19 cipher lines, 352 groups. Two AI passes of the whole page agreed on 345 of 352 groups; a third read the five disputed lines; the majority text was frozen and hashed before decoding (work/transcription.txt). Two AI reviewers each read twelve groups from the image on their own (Codex's twelve agree; Gemini withdrew three first-pass differences on a second look). Mike German's one-pass transcription agrees on 343 of 352 groups. Not compared with the image by a person. See VERIFY.md."
    }
   }
  ],
@@ -137,7 +137,7 @@
   {
    "date": "2026-12-09",
    "kind": "verification",
-   "what": "Two independent AI reviews (Codex; Gemini 4 Neon through Antigravity) of the files against the image: 24 groups read independently agree with the frozen text; two words moved to holes; the 223/225 exchange found and then checked against every use of the two codes in Mike German's transcription of the four volumes.",
+   "what": "Two independent AI reviews (Codex; Gemini 4 Neon through Antigravity) of the files against the image: twelve groups read independently by each (Codex's agree; Gemini withdrew three first-pass differences); two words moved to holes; the 223/225 exchange found and then checked against every use of the two codes in Mike German's transcription of the four volumes.",
    "result": "partial"
   }
  ],
