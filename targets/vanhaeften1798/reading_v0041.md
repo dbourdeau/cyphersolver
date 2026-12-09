@@ -18,3 +18,11 @@ The reader is a model (Claude Sonnet); this is AI work throughout, not checked b
 
 Notes on this page (the reader's, translated from French; « (hist.) » guesses of the reader about events are history and not text, and are left out here):
 - Clear stretches: « tusschen de twee staat(en) », « zoude », « maar dat […] tegenwoordig », « de staat van ». Doubtful: « be zich de met » (perhaps « bevindt zich »). Line 5 of the decoded string is duplicated in the transcription (one line counted twice, a transcription artefact). Theme: the relation between two states and the republic.
+
+## After the blind review of plate 0812 (9 Dec 2026)
+
+The reading above is unchanged: the reader made it on the decoding before the review. One person, answering blind on plate 0812 (see NOTES.md, « Blind review plate 0812 »), corrected or confirmed signs of `transcription_v0041.txt`, and `decryption_v0041.txt` was regenerated. Groups with a sure value on this page: 55 of 117 (0.470) before, 56 of 117 (0.479) after. The changes in the decoded string:
+
+- manuscript L05 g10, `684°` read `687°`: « deel » (sure value of `687°`) where the reader had « voor[…] » (line 5): the decoded line becomes « · lang · · d s alle de voor deel ». Whether « voor » and « deel » make one word (« voordeel ») is a matter of word division, not checked.
+
+No word above is read as a result: the page stays decoded in part, not read.

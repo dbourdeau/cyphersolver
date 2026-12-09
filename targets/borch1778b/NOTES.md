@@ -86,3 +86,6 @@ On `p633_L20-L21`, `314. 591. 518. 504. [797.7] 645. 130. [79.7] 588. 851` decod
 - [x] retry - re-evaluated all 695 tokens and left all 18 unconfirmed open tokens visibly marked `[?code]`.
 - [x] review 8 Dec 2026: image check of the 5 marked places and of all 12 blotted/smudged groups listed under Transcription doubts completed at 15x zoom (outside-bundle proof sheet `reports/FIVE_MARKED_AND_BLOTS_15X.png`).
 - [x] review 8 Dec 2026, round 25: pp. 633-634 and the 1777 crib glosses checked on the facsimile; 588=ep from the crib.
+
+## Round 27 (9 Dec 2026): the father's letter
+- The father's letter of 8 June 1777 in the same key (`borch1777`, catalogue 4567, issue #1549 by CraigVG) has 946 where *prison* fits (*on vous fera encofrer da[?118]s une [?946] secrète*), as it does here (*nous risquons la [?946]*). Two contexts and no gloss: kept a hole in both, as for the other open codes. Nothing else in this folder changed.

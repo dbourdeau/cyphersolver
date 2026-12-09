@@ -1,6 +1,14 @@
 {
  "keys": [
   {
+   "id": "k-slater1890-hill",
+   "label": "Slater's Telegraphic Code (New York, 1890) with J. J. Hill's additive (200 for George Stephen, 400 for Marcus Daly)",
+   "kind": "contemporary key",
+   "by": "Robert Slater (codebook); additive used in J. J. Hill's office",
+   "year": 1893,
+   "note": "Numbered vocabulary of 25,000 words (LoC HE7675 .S6 1890); code word = word at plain rank + 200 (Stephen) or + 400 (Daly), mod 25000. The offset 200 was found by Daniel Bourdeau from Hill's clear and coded cables of August 1895 (MNHS 00698, 5137, 5140-5142); index built from the archive.org OCR and corrected on the page images (targets/hill1893/slater1890_index.json, slater1890_patch.json)."
+  },
+  {
    "id": "k-humphreys1799",
    "label": "David Humphreys's code, 1791-1801 (Boyd's Code No. 8?): one-part code of about 1,600 numbers, table rebuilt by Andrew Beling",
    "kind": "rebuilt here",
@@ -6425,7 +6433,7 @@
    "kind": "rebuilt here",
    "by": "impossiblebearclaw, with AI sessions; review corrections by the project",
    "year": 1778,
-   "note": "Rebuilt from the decipherment of the time on the wrapper of Michał Jan Borch's Naples letter of 17 Feb 1778 (rkps 90 p. 589), the interlinear glosses of his letter of 22 July 1777 (pp. 518-519: 233 Turin, 314 Monsieur, 662 gi, 588 ep) and the alphabetical order of the 680-910 syllables; corrected and extended on the letter of 7 August (borch1778b). The same key.tsv serves both folders. Statistical test on a modern French model: pass.",
+   "note": "Rebuilt from the decipherment of the time on the wrapper of Michał Jan Borch's Naples letter of 17 Feb 1778 (rkps 90 p. 589), the interlinear glosses of his letter of 22 July 1777 (pp. 518-519: 233 Turin, 314 Monsieur, 662 gi, 588 ep) and the alphabetical order of the 680-910 syllables; corrected and extended on the letter of 7 August (borch1778b). The same key.tsv serves both folders. Statistical test on a modern French model: pass. Also used by the father, Jan Jedrzej Jozef Borch, in his letter of 8 June 1777 (rkps 96, borch1777).",
    "image": {
     "src": "borch1778b_crib.jpg",
     "credit": "Lviv, Vasyl Stefanyk National Scientific Library of Ukraine, fond 13, rkps 90 p. 519, via the Ossolineum digital library",
@@ -6441,9 +6449,31 @@
    "year": 1150,
    "found": 1795,
    "note": "Engraved letter table in Denis, Codices theologici I/3 (1795), col. 3063, from Kollar's alphabet; Ludolf's 17th-c. key is lost. Corrected here against the Vulgate in e, g, n, t, x and the final s (lectionary hand; 653 of 658 letters on fol. 42v and 83v) and rebuilt for the charm hand (targets/vienna1134/readings/alphabet.md, g2_table.md)."
+  },
+  {
+   "id": "k-vandergalien-santacruz-keyb-1632",
+   "label": "Key B of Philip IV for the Marquis of Santa Cruz in Flanders, 1632, rebuilt by Craig Vander Galien",
+   "kind": "scholar's key",
+   "by": "Craig Vander Galien (with Claude and Codex)",
+   "year": 1632,
+   "note": "Homophonic syllabary of numbers, letter groups and drawn signs with a nomenclator, marks and null signs. 164 signs aligned on the contemporary decipherments D.66/67, D.68/69, D.70/71 and D.76 (AHNOB SANTA CRUZ C.51), with parallels from D.73 and D.77. Different from key A (K6A)."
+  },
+  {
+   "id": "k-vandergalien-santacruz-1634",
+   "label": "Cipher of Philip IV for the Marquis of Santa Cruz, 1634, rebuilt by Craig Vander Galien",
+   "kind": "scholar's key",
+   "by": "Craig Vander Galien (with Codex, Gemini and Claude)",
+   "year": 1634,
+   "note": "Syllabary of letter groups, numbers and drawn signs with word codes. 191 signs aligned on the period decipherments of D.96, D.101/102, D.103/104, D.108/110, D.111/112, D.114/115 and D.121/122 (AHNOB SANTA CRUZ C.51). DEL+ left unvalued (its one pair contradicts itself)."
   }
  ],
  "links": [
+  {
+   "key": "k-slater1890-hill",
+   "target": "hill1893",
+   "how": "read unchanged",
+   "note": "all four cables of 15-17 Jan 1893 read with the codebook and the two offsets; 516 of 534 cipher words"
+  },
   {
    "key": "k-humphreys1799",
    "target": "humphreys1799",
@@ -10543,6 +10573,12 @@
    "note": "the sibling key applied and extended here: nine corrections, new codes, the 7-prefix nulls, 588=ep from the 1777 gloss"
   },
   {
+   "key": "k-borch1777",
+   "target": "borch1777",
+   "how": "adapted",
+   "note": "the father's letter of 8 June 1777 (rkps 96): the shared key applied unchanged, with 360 = Espagne and 531 = ho from the 1777 glosses; 688 and 8 stand where la and Reine fit, so the father's copy may have differed in a few cells"
+  },
+  {
    "key": "k-denis1795-vienna1134",
    "target": "vienna1134",
    "how": "adapted",
@@ -10553,6 +10589,18 @@
    "target": "eraso1552",
    "how": "adapted",
    "note": "Craig Vander Galien's frozen table of the published key (AGS D/00203, Meister, Bertomeu Masiá, Tomokiyo), frozen after pages 1-12 of the Eraso memorandum and adjusted for Spanish in the 1548 Figueroa letter (targets/eraso1552/contributor_cvg/key/); 822 of 852 (1548) and 2,350 of 2,536 (memorandum) cipher words sure"
+  },
+  {
+   "key": "k-vandergalien-santacruz-keyb-1632",
+   "target": "santacruz1632",
+   "how": "rebuilt from",
+   "note": "rebuilt from the contemporary decipherments of sibling letters in the unit D.61-84; applied to D.61, D.75 and D.80, with nine values for D.61 from its second encipherment D.62"
+  },
+  {
+   "key": "k-vandergalien-santacruz-1634",
+   "target": "santacruz1634",
+   "how": "rebuilt from",
+   "note": "rebuilt from the period decipherments of 1634 sibling letters; applied to D.113, which is not among its sources"
   }
  ],
  "sources": [
@@ -14043,6 +14091,11 @@
    "key": "k-entick1795-jones",
    "target": "wilkinson1789",
    "note": "checked at the 1096 anchor 163.[28]- glory (7 Dec 2026): p. 163 of this setting is GAR-GAZ, 39 lines in col. 1; not the 1096 book"
+  },
+  {
+   "key": "k-dudout-santacruz1630-k6a",
+   "target": "santacruz1632",
+   "note": "key A (K6A) compared with key B: 2 of 46 shared signs agree; a different key"
   }
  ]
 }
