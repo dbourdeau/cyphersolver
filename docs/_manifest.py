@@ -517,6 +517,11 @@ PAGES = [
          blurb='An intercepted Italian letter of the first half of 1625 (TNA SP 106/10, DECODE R722), half in clear and half in a three-figure syllabic code, with ten worksheets of the English codebreaker who tried to break it, all catalogued as anonymous ciphertexts. The endorsement and the clear text (Spinola before Breda, the Pope and B&eacute;thune) are read and the 420 groups transcribed; the codebreaker&rsquo;s partial key and annealing do not break the code. Split on 14 Oct 2026 from sp106box10.',
          quote='&ldquo;il Spinola sotto Breda&rdquo;',
          rights='Manuscript rights: The National Archives, Kew, via DECODE'),
+    dict(slug='haga1623-1628', label='Haga at the Porte, 1623&ndash;1628', year='1623&ndash;1628', footer_date='December 2026', y=1625.7, place='Constantinople &rarr; The Hague', st='partial', stt='read in part',
+         title='Cornelis Haga at Constantinople to the States General, 1623&ndash;1628',
+         blurb='Eight later ciphered despatches of the Dutch ambassador at the Porte (Nationaal Archief, States General inv. 6897&ndash;6899), deciphered by Brice Dudout with Claude Opus 5.5 with the key of Haga&rsquo;s 1620 letters (DECODE R2118), unchanged. Seven of the eight catalogued units meet the read bar, 2,281 of 2,341 cipher words in all; the eighth lost the ends of ten lines to a torn corner. They follow Gabriel Bethlen&rsquo;s alliance with the Porte against the Emperor, and one encloses Ferdinand II&rsquo;s Latin letter to Bethlen of 2 September 1625, copied in cipher.',
+         quote='&ldquo;den (43) met de turcken vervaert te maecken&rdquo; &middot; to make the Emperor afraid with the Turks',
+         rights='Manuscript: Nationaal Archief, The Hague, 1.01.02 Staten-Generaal, inv. 6897&ndash;6899 (public scans, not reproduced); key DECODE R2118; transcriptions and readings by Brice Dudout with Claude Opus 5.5.'),
     dict(slug='santacruz1624', label='Philip IV, Santa Cruz key 1624&ndash;25', year='1624&ndash;1625', y=1625.78, place='Madrid &rarr; Milan and the Marquis of Santa Cruz', st='solved', stt='key from external plaintext &middot; complete',
          title='Philip IV&rsquo;s key of 1624&ndash;1625 in the Santa Cruz papers: Juan de Ciriza to the Marquis of Santa Cruz, 17 October 1624, and Philip IV to the Duke of Feria, 11 October 1625',
          blurb='Two cipher pieces in the papers of the Marquis of Santa Cruz (AHNOB SANTA CRUZ C.49 D.114, D.116) share a key found in no other letter of the fonds. Craig Vander Galien rebuilt it from two decipherments of the time in the same unit (D.115/D.118 of 1624, D.112/D.113 of 1625) and read 67 of 70 cipher words as sure: a chapter of the King&rsquo;s letter to the Duke of Feria ordering 1,500 horse for Santa Cruz if the Naples cavalry is late, 64 of 66, and the secretary Ciriza&rsquo;s four-word clause on the secret matter, 3 of 4 under the short-text rule.',
@@ -4618,6 +4623,7 @@ IMAGES['oginski1772'] = None
 IMAGES['hpbk1896'] = None
 IMAGES['zebid1898'] = None
 IMAGES['kobe1918'] = None
+IMAGES['haga1623-1628'] = None
 IMAGES['ibarra1560'] = None
 IMAGES['chauni1567'] = None
 IMAGES['beylon1769'] = None

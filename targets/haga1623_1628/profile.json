@@ -352,6 +352,27 @@
    "kind": "verification",
    "what": "Maintainer review (round 27, CI reading check): the three 'read in part' entries (4543 second unit sample, 27 Nov 1627 block, 4545) read as sentences from their reading files and translations, and given reading_review grade B with the reason each stays partial (sample; block continues off the scan; torn corner). No change to read shares or state.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "access",
+   "what": "Write-up sweep: tried to reach the Nationaal Archief image server (service.archief.nl) and the archive site (www.nationaalarchief.nl) to transcribe the rest of the second 1623 unit (6897_0471 r - 0472) and the continuation of the 27 Nov 1627 block; both refused by this session's network policy (HTTP 403 from the proxy).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Write-up sweep: read shares recounted from the reading files by the marks ({probable}, [restored], ‹unresolved› as holes): 4521 159/162, 4522 185/190, 4522 enclosure 247/253, 4523 unit A 353/357, 4523 217/217, 4524 168/169, 4543 432/441, 4544 182/183, 4546 206/212 meet the bar; 4545 read in part (torn corner). Remaining gaps re-labelled: the two untranscribed pieces and the look-alike signs need-physical-access (image server unreachable), the torn corner illegible. Status set to read in part and written up.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Write-up sweep: the reading files compared letter by letter with the sign-by-sign transcriptions (the key's output). Unmarked departures marked in the readings: 4521 ten {eersten}, {een}, {co-}{ncluderen} (a doubled n twice and a doubtful extra sign dropped); 4523 unit A {iae-}ren, {christ-}enen; 4524 'souden' put back to the transcription's 'soude' (the subject is singular, so no emendation was needed); 4546 'niettegenstaende' put back to the written 'nietiegenstaende'. The departures in 4523 and 4543 come from their second witnesses (collations listed in the transcription files) and stay. Recount: 4521 155 of 162 (0.957), 4523 unit A 351 of 357 (0.983); catalogued units 2,281 of 2,341 sure (0.974); 37 words marked probable.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -362,12 +383,12 @@
    "catalogue correction"
   ],
   "class": "read in part",
-  "fraction_read": 0.977,
+  "fraction_read": 0.974,
   "verification": [
    "key confirms",
    "historical consistency"
   ],
-  "notes": "Seven of the eight catalogued units meet the read bar; 4545 is read in part because of a torn corner (physical loss). The second cipher unit of the 1623 packet is sampled only. fraction_read = certain words over all words of the catalogued units' reading files. Maintainer review (9 Dec 2026): held in progress; the second 1623 unit and the end of the 27 Nov 1627 block are workable and not yet transcribed. The decryption fields now point at the sign-by-sign key output (the transcription files), the readings at the reading files.",
+  "notes": "Seven of the eight catalogued units meet the read bar; 4545 is read in part because of a torn corner (physical loss). The second cipher unit of the 1623 packet is sampled only, and the 27 Nov 1627 block below 4544 runs on to a scan not seen. fraction_read = certain words over all words of the catalogued units' reading files. Maintainer review (9 Dec 2026) held it in progress because those two pieces were workable; the write-up sweep of the same day found the Nationaal Archief image server refused by this session's network policy, so both are blocked from outside here and the target is written up as read in part. The decryption fields point at the sign-by-sign key output (the transcription files), the readings at the reading files.",
   "credits": [
    {
     "who": "contemporary",
@@ -398,13 +419,13 @@
     "state": "read",
     "language": "nl",
     "summary": "The Transylvanian envoy (63) asks all the ambassadors to help cut off any new treaty prolonging the peace between (43) and the Porte, and obtains a letter of (1) letting (62) join the league; he has full powers to conclude if the ambassadors are authorised too.",
-    "read_share": 0.981,
+    "read_share": 0.957,
     "reading_review": {
      "grade": "B",
      "by": "Claude Opus 5.5",
      "date": "2026-12-09",
      "independent": false,
-     "note": "Sign-by-sign transcription in key letters, segmented and normalised in the reading; every sentence builds. 162 words: 159 certain, 3 probable, 0 restored, 0 unresolved."
+     "note": "Sign-by-sign transcription in key letters, segmented and normalised in the reading; every sentence builds. 162 words: 159 certain, 3 probable, 0 restored, 0 unresolved. Write-up sweep (9 Dec 2026): four words the reading had corrected without a mark (ten {eersten} for tenneersten, {een} for neen, {co-}{ncluderen} with a doubtful extra sign dropped) are now marked and counted as holes: 155 of 162 sure."
     },
     "reading": "4521_reading.txt"
    },
@@ -455,13 +476,13 @@
     "state": "read",
     "language": "nl",
     "summary": "Undated unit before the 19 Sep block: Haga urges the Kings of Bohemia, Denmark and Sweden to send ambassadors at once; with the Porte's favour and the Bassa of Buda (19), usurped lands would return to their lords; the best road to peace in Germany is to frighten (43) with the Turks so that he withdraws his armies from the Evangelical princes' lands.",
-    "read_share": 0.989,
+    "read_share": 0.983,
     "reading_review": {
      "grade": "B",
      "by": "Claude Opus 5.5",
      "date": "2026-12-09",
      "independent": false,
-     "note": "Sign-by-sign transcription in key letters, segmented and normalised in the reading; every sentence builds. 357 words: 353 certain, 4 probable, 0 restored, 0 unresolved."
+     "note": "Sign-by-sign transcription in key letters, segmented and normalised in the reading; every sentence builds. 357 words: 353 certain, 4 probable, 0 restored, 0 unresolved. Write-up sweep (9 Dec 2026): {iae-}ren (an e supplied) and {christ-}enen (a doubled t dropped) are now marked and counted as holes: 351 of 357 sure."
     },
     "reading": "4523_unitA_reading.txt"
    },
@@ -633,15 +654,27 @@
     "detail": "upper-right corner torn away; no duplicate found"
    },
    {
-    "item": "4543 second cipher unit (0471 r - 0472)",
-    "blocker": "not-attempted",
-    "detail": "first 7 lines only; the scans are on the Nationaal Archief IIIF server, so this is workable, not blocked from outside."
+    "item": "4543 second cipher unit (0471 r - 0472), all but the first 7 lines",
+    "blocker": "needs-physical-access",
+    "detail": "the scans are on the Nationaal Archief IIIF server (service.archief.nl), which refused the connections of the maintainer review and of the write-up sweep on 9 Dec 2026; the same key applies"
    },
    {
-    "item": "Block of 27 Nov 1627 below 4544",
-    "blocker": "not-attempted",
-    "detail": "runs on to the next scan of inv. 6899, not yet looked at; Daniel's notes say a contemporary decipherment exists."
+    "item": "Block of 27 Nov 1627 below 4544, its continuation",
+    "blocker": "needs-physical-access",
+    "detail": "runs on to the next scan of inv. 6899, on the same unreachable server; Daniel Bourdeau's notes say a contemporary decipherment exists, not located"
+   },
+   {
+    "item": "37 words marked {probable} across the catalogued units",
+    "blocker": "needs-physical-access",
+    "detail": "copyists' slips kept as written and look-alike 2-signs (s / l) decided by sense; the look-alike signs need the enlarged scans, unreachable here; the slips stay holes"
    }
-  ]
+  ],
+  "key": "recovered",
+  "codes_open": {
+   "open": 0,
+   "total": 116,
+   "tokens_open": 0
+  },
+  "fraction_read_unit": "words"
  }
 }
