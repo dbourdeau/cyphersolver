@@ -278,9 +278,12 @@ Lévis readings, exploratory. See `targets/montcalm1758c/` and its write-up, doc
 ## Remaining gaps
 
 - The Lévis copy supplies groups 1–20. After an independent follow-up, groups 52, 251 and 638 still lack two unqualified matching readings. The evidence for 151, 355, 437 and 591 is discussed in the close-up comparison below. The 14 November results above record what the earlier ANOM photograph and Casgrain’s text showed at that time.
-- No second text in the code read: the clear text of F3 15 f.194 (1 Sep 1758) is now transcribed above, but its
-  figures, and the 12 Apr 1759 cipher piece, are not online. blocker: needs-physical-access (ANOM scan of COL F3 15
-  f.194).
+- No second text in the code read. F3 15 f.194 (1 Sep 1758) was transcribed, figures included, on 23-24 Nov 2026 in
+  montcalm1758c, and the blind test there was not confirmed (0.8465 against 0.85). The cipher sheet of Montcalm's
+  12 Apr 1759 note is missing from the C11A copy; the original at the SHD (series A1) is not online and was not
+  requested. blocker: needs-physical-access (SHD A1 original).
+- DECODE: keyword search on 9 Dec 2026 (Montcalm, Massiac, Belle-Isle, Moras, Vaudreuil, Bougainville, Canada, Quebec,
+  Levis, Casgrain, C11E, Colonies) found no record of the table or the letters.
 
 ## Transcription doubts
 - doubtful and illegible table cells (138 and 20 in key/table_e001295272.tsv) - read: as frozen; checked: image (two blind passes, 80 cells re-read at integration), decode (Casgrain's letters, results/casgrain_implied_values.tsv), transcription (Lévis copy, key/levis_detail_concordance.tsv); 158 of 161 now have two agreeing readings, 52, 251 and 638 stay marked. The text of the letters does not depend on them (it is Casgrain's)
