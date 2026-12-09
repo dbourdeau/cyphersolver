@@ -1,6 +1,6 @@
-# Philip IV to the Marquis of Santa Cruz, governor of Milan, Madrid, 6 December 1630 (catalogue 725)
+# Philip IV's cipher A: to the Marquis of Santa Cruz, Madrid, 6 December 1630 (catalogue 725), and to the Infanta Isabel Clara Eugenia, 15 September 1631 and 4 June 1632 (catalogue 4745, 4394)
 
-Status: read in part (Brice Dudout; recount of 18 Nov 2026 after the decrypt audit and a blind check of sign shapes: 90.2% of the cipher words sure (1,057 of 1,172; 92.0% if the 21 probable words are counted, which the 19 Nov rule does not), measured on the files of this folder, under the 95% bar; key validated narrowly on a held-out letter, 0.752 of words / 0.857 of characters; a plain-text draft may survive at Simancas, not consulted).
+Status: read in part (Brice Dudout; recount of 18 Nov 2026 after the decrypt audit and a blind check of sign shapes: 90.2% of the cipher words sure (1,057 of 1,172; 92.0% if the 21 probable words are counted, which the 19 Nov rule does not), measured on the files of this folder, under the 95% bar; key validated narrowly on a held-out letter, 0.752 of words / 0.857 of characters; a plain-text draft may survive at Simancas, not consulted). Two more letters in the same key A added on 9 Dec 2026 (round 29) from Craig Vander Galien, issues #1600 and #1595: D.214 of 15 Sept 1631, 130 read of 160 total cipher words (0.813), and D.60 of 4 June 1632, 458 read of 528 (0.867); the three letters together 1,645 read of 1,860 (0.884). See the section "Two letters to the Infanta in key A".
 
 Contributed by Brice Dudout (Europe chiffrée), 28 Oct 2026. Write-up prepared for
 https://bdudout.github.io/europe-chiffree/en/documents.html#santacruz-1630 (not yet online: GitHub account suspended at the time of writing).
@@ -211,18 +211,98 @@ The gap to `research/reading_audit/v2_score.py` (0.885 on the #710 marked copy, 
 
 **Limits.** The blind check had one reviewer. Three of the eleven corrections were seen on the image but not tested blind. The held-out test of the key passed only narrowly (0.752 of words, 0.857 of characters, against 0.75 / 0.85), and the blind check does not re-test it.
 
+## Two letters to the Infanta in key A (Craig Vander Galien, round 29, 9 Dec 2026)
+
+**Contributed by Craig Vander Galien (GitHub @CraigVG, ORCID 0009-0002-7714-2210), issues #1600 (catalogue 4745) and #1595
+(catalogue 4394), 9 Dec 2026.** Edition: https://github.com/CraigVG/santa-cruz-1632-1634-ciphers (commit 5272839, Zenodo
+concept DOI 10.5281/zenodo.24999564), folders `4745/` and `4394/` copied into `vandergalien/` unchanged, with the edition's
+LICENSE (text and key CC BY 4.0, code MIT), CITATION.cff and SOURCES_AND_RIGHTS.md. Tools named by the contributor: OpenAI
+Codex (key alignment, first transcription, draft readings, replay), Google Gemini (blind transcription of D.60), Anthropic
+Claude Opus (blind transcription of D.214), Anthropic Claude (coordination). The same edition's key B letters are in
+`targets/santacruz1632/`, its 1634 key in `targets/santacruz1634/`: different keys, their own folders.
+
+**One key, one folder.** Both letters are in Philip IV's cipher A, the key of D.213 (K6A): the contributor starts from
+`key_K6A.tsv` and its two additions files of this folder (hashes in `vandergalien/4394/key.json`, `extension_source`), and
+adds values aligned on contemporary cipher/decipherment pairs of the same correspondence. So they are filed here, not in a
+folder of their own.
+
+| catalogue | shelfmark | date | from → to | frames | cipher words | read |
+|---|---|---|---|---|---|---|
+| 4745 | AHNOB SANTA CRUZ, C.50, D.214 | [blank] Sept 1631 (docket: 15 Sept) | Philip IV → the Infanta Isabel Clara Eugenia (copy for Santa Cruz) | PARES 12877198, 40 (docket 41) | 160 | 130 (0.813) |
+| 4394 | AHNOB SANTA CRUZ, C.51, D.60 | 4 June 1632 | Philip IV → the Infanta (a copy, marked "Copia" and "Dupp.do") | PARES 12877418, 50-52 | 528 | 458 (0.867); 468 on the reconciled ledger |
+
+What they say. D.214: on the Queen Mother's proposal to the Prince of Orange [the names are holes]; the King asks the
+Infanta's opinion and her ministers' on the design the Marquis of Santa Cruz proposes, if the relief can be kept secure,
+and hopes for Don Antonio de Oquendo's success. D.60: the despatch of 7 April on raising troops in Alsace was too short;
+the King has provided [600] thousand ducats for a diversion against France, split [200] thousand each in Flanders, Milan
+and Germany, at the Infanta's disposal with Gonzalo de Córdoba, Santa Cruz and Aytona, for Monsieur, the Duke of Lorraine
+or Pappenheim, or against Holland or the Swede.
+
+### The key
+
+`vandergalien/<letter>/key.json`: every sign with its values and evidence, graded D (aligned on a contemporary
+decipherment of the same fonds, with the frame and phrase), P (K6A of this folder, at least 2 occurrences and 80% share, or
+a documented addition) and E (EM-only or unresolved; never counted). `key_extensions.tsv` lists the values the pairs add to
+K6A (D.60: 19, among them Doval h, yhook t, HB mente, 122 dinero necesario, 133 enemigo, til rei, L= christiani; D.214:
+55 x, tol reina, SL z, Lan- aña, fan: qui, Π- nuestra, P_ casa/casso, 4stem a null). Pairs: PARES 12877418 (C.51 D.40-60),
+D.42/43, D.44/45, D.48/49, D.51/52, D.53/54 and D.57/58/59. None of the pairs is D.60 or D.214.
+
+Context the pairs and print carry (contamination). D.58 (4 June 1632, to Santa Cruz) with its decipherment D.59 is the
+covering letter of D.60 and summarises it ("de mi carta para S.A. sobre formar en la Alsacia algun grueso de gente");
+its words are in the key evidence. Lonchay, Cuvelier and Lefèvre, *Correspondance de la Cour d'Espagne* II (1927), p. 627
+no. 1889, calendars a closely matching despatch dated 14 June 1632 (AGR, Secrétairerie d'État et de Guerre, reg. 205
+fol. 41): the 600,000 ducats, the three ministers, Monsieur/Lorraine/Pappenheim, the three-way split. The contributor
+found the calendar after his decode (`vandergalien/4394/PRIOR_ART.md`) and counts the amounts as holes all the same. For
+D.214, CCE II no. 1779 n. 2 points to a likely register witness (reg. 204 fol. 112; Manuscrits divers 217 fol. 154), not
+collated.
+
+### Transcriptions
+
+Two independent transcriptions each: D.60 by Codex and by Gemini blind, D.214 by Codex and by Claude Opus blind; the
+disagreements (46 in D.60, 25 in D.214) are ruled sign by sign on the image in each `TRANSCRIPTION_DOUBTS.md`. D.60: Codex
+458, Gemini blind 460, the reconciled ledger 468 (13 words gained where the image confirms the blind reading; three
+copyist's slips, *far* for *fan*, *le* for *he*, *nun* for *num*, left as holes). D.214: 134 before, 130 after holding four
+words on disputed signs (*aquí*, *socorro*, *allá*, *sucesso*); the two footed 4stem signs mid-text are read as nulls (as
+4stem ends D.51/52 without a word); as words the count would be 130 of 162.
+
+### Checked here (round 29)
+
+- Each sure word of both `words.tsv` rebuilt by script from the D/P values of `key.json` and `key_extensions.tsv` for its
+  groups (any homophone; nulls dropped; i/y and u/v folded): D.60 465 of 465 sure rows, D.214 129 of 129 agree. None of the
+  sure words rests on an E value.
+- Images: PARES 12877198 image 40 (D.214) and 12877418 image 50 (D.60, top third) opened; the transcribed lines compared
+  with them by eye: 40.02-40.11 and 50.01-50.07 agree group for group. Not a full collation.
+- The readings (`reading_es.md`) read as sentences: coherent chancery Spanish, holes in most sentences of D.214 (names and
+  disputed signs), fewer in D.60 (figures, a few codes).
+- Not run: the contributor's `code/replay.py` (his code is not executed here); the counts are his ledgers' figures, recounted
+  by status.
+
+Counts: D.214 **130 read of 160 total cipher words (0.813)**; D.60 **458 read of 528 (0.867)** on the lower provider count
+the contributor gives as his figure (468 of 528, 0.886, on the reconciled ledger `words.tsv`). Pooled with D.213: 1,645 read
+of 1,860 (0.884). Outcome unchanged for the folder: key recovered based on plaintext from external sources (K6A and the
+pairs of other letters), read in part.
+
 ## Remaining gaps
 
 - Five unresolved code groups: ‹29› (in the date of the Vilani dispatch), ‹lor› ‹nat› ("dio cuenta aquí … el senador Vilani"), ‹mur›, ‹28> - blocker: open-codes; never seen in a contemporary pair of key A.
 - Group 104 inside "[mira a despedir]" and the J2 sign of 32/5 (where "[despachos]" is restored) - blocker: open-codes; the EM value of 104 (desp-) rests on a 0.224 share, and J2 occurs in no pair.
 - Reader's choices that stay marked (expanded abbreviations, supplied letters and words) and values not attested in the pairs (com[i]sario ×4, [ninguna] ×4) - blocker: needs-physical-access; only the plain-text draft, if it survives at Simancas (AGS Estado, Milán, 1630, not described item by item), could check them.
 
+- D.214 (catalogue 4745): names and nomenclator codes never seen in a pair (*Dios*, *paz*, *ministros*, *Orange* and
+  others, marked [?]), the disputed signs fan=/fan:, nun/num, Lun/Qun, ner/nen, and the ink blot over the first group -
+  blocker: open-codes; the register witness in Brussels (AGR reg. 204 fol. 112) would check them, not collated
+- D.60 (catalogue 4394): the figures with raised marks (600~, 200~), the codes 168, tol=, N, ll, cancelled groups with
+  superscript marks, three copyist's slips - blocker: open-codes; the register copy (AGR reg. 205 fol. 41) and Simancas
+  are not online
+
 ## Escalation
 
+- [x] siblings (round 29): D.42/43, D.44/45, D.48/49, D.51/52, D.53/54, D.57/58/59 of C.51 aligned by the contributor for D.60 and D.214.
 - [x] siblings: the 9 PARES units of catalogue 725-727 (Santa Cruz C.50-51) inventoried; about 30 contemporary decipherments opened, 14 of them used as pairs, plus D.163, D.175, D.31/32 and the held-out D.167/168.
 - [x] clear-pages: the letter is marked "sin descifrar" and its unit holds no decipherment; the plain passages (title, date) are read.
 - [x] known-keys: the three keys of the fonds (A 1629-1632, B 1632, C 1635) compared; the letter is in key A.
-- [x] print: web search for an edition (28 Oct 2026), none found; the Simancas draft is possible but not consulted.
+- [x] print: web search for an edition (28 Oct 2026), none found; the Simancas draft is possible but not consulted. For D.214
+  and D.60, CCE II (1927) nos. 1779 n. 2 and 1889 calendar related despatches (round 29); the registers they cite are not online.
 - [x] key-rebuild: K6A learnt by EM on the pairs; the EM values that `key_K6A.tsv` drops added as `key_K6A_additions_EM.tsv` (18 Nov 2026).
 - [x] retry: every unread group retried with the EM table and the blind check (18 Nov 2026): dol, dul and fri resolved; five groups, 104 and J2 remain.
 
@@ -231,3 +311,6 @@ The gap to `research/reading_audit/v2_score.py` (0.885 on the #710 marked copy, 
 - J_ underlined J (32/10, 32/15, 32/16) - read: J_ (the code of ciudad(ela)); checked: image, decode; 32/10 chosen blind among shapes (18 Nov 2026), 32/15 and 32/16 seen on the image but not tested blind
 - J2 (32/5) - read: a different sign from J_, value unknown; checked: image, decode (the decryption leaves it unread, "[despachos]" is restored there); seen on the image, not tested blind (it was the faulty reference sample of question q08)
 - the other blind-check shapes (33/8, 35/21, 34/3, 36/1, 36/19, 36/21, 33/1, 33/21) - read: as corrected in transcription.txt; checked: image, decode (the decryption was regenerated from the corrected transcription); blind choice by one reviewer, which confirms shapes and not the key
+- D.214 and D.60 (round 29): every doubtful sign is listed and ruled in `vandergalien/4745/TRANSCRIPTION_DOUBTS.md` and
+  `vandergalien/4394/TRANSCRIPTION_DOUBTS.md` (two independent transcriptions, rulings on the image, by the contributor's
+  agents); words on unresolved signs are holes. Checked here: decode (all sure words), image (40.02-40.11, 50.01-50.07 by eye)
