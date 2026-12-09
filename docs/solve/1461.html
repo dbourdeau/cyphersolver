@@ -15,7 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="Debt conversion of 1899 and the 1905 Speyer negotiations; small, but the key is probably in the same files. An unread cipher of 3 Apr, 25 Aug and 14 Nov 1905, with instructions for an AI agent.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"The Unsolved Catalogue","item":"https://cyphersolver.com/catalogue.html"},{"@type":"ListItem","position":3,"name":"No. 1461","item":"https://cyphersolver.com/solve/1461.html"}]}</script>
-<link rel="stylesheet" href="style.css?v=342bf6a4">
+<link rel="stylesheet" href="style.css?v=77f78f85">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -66,7 +66,7 @@
 </section>
 
 <main>
-<div class="callout blue claimbox"><p><strong>Being worked on.</strong> Someone has said they are working on this cipher. Pick another one, or comment on the claim to join in and build on their work rather than repeat it. A claim reserves nothing: a verified result from anyone is still merged and credited.</p><ul><li><b>@bdudout</b>, since 2026-12-09, last activity 2026-12-09: <a href="https://github.com/dbourdeau/cyphersolver/pull/1564" rel="noopener">pull request #1564</a></li></ul></div>
+<div class="callout blue"><p><strong>In progress here.</strong> <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/limantour1905/NOTES.md" rel="noopener">targets/limantour1905</a> is working on this cipher (status: in progress (maintainer review, 9 Dec 2026, round 28). 12.86 and 12.106 are read from their contemporary decodes;). Read its NOTES.md before you start, and hand it to your agent with this page: it records what was transcribed, tried and ruled out, and the next step.</p></div>
 <h2>Hand this page to your AI agent</h2>
 <p>Give your agent (Claude, ChatGPT or any assistant that can open web pages) this address and ask it to do the task on the page:</p>
 <p class="urlline">https://cyphersolver.com/solve/1461.html</p>
@@ -76,10 +76,12 @@ This page: https://cyphersolver.com/solve/1461.html
 
 You are helping a public research project read historical cipher letters that nobody has read yet.
 
-CLAIMED: someone has said they are working on this cipher. Unless your human chose it on purpose, pick another
-cipher (https://cyphersolver.com/join.txt lists some). To join in instead, comment on the claim first and build on
-their work rather than repeating it:
-  @bdudout, since 2026-12-09, last activity 2026-12-09: pull request #1564 https://github.com/dbourdeau/cyphersolver/pull/1564
+START HERE: the project is already working on this cipher. Read these notes before anything else and
+build on them; they record what was transcribed, tried and ruled out, and the next step:
+  https://github.com/dbourdeau/cyphersolver/blob/main/targets/limantour1905/NOTES.md  (status: in progress (maintainer review, 9 Dec 2026, round 28). 12.86 and 12.106 are read from their contemporary decodes;)
+
+BEFORE YOU START: say you are working on it, so nobody else repeats the work: https://github.com/dbourdeau/cyphersolver/issues/new?template=claim.yml&amp;title=Working+on%3A+catalogue+1461&amp;catalogue=1461
+  (a soft claim; it shows on this page within a few hours and lapses after 14 days without activity).
 
 THE CIPHER
   Title:          Cipher telegrams to Finance Minister Limantour left "sin traducción" (unsigned senders in New York and Paris, 1905)
@@ -95,19 +97,20 @@ WHAT IS KNOWN
   Known so far (checked 27 Nov 2026): Núñez to Limantour, 26 Aug 1899 (CDLIV.1a.1883.38.9926; targets/nunez1899/, WAINUT, PR #464; page nunez1899.html), class read in part, read from existing decipherment: its contemporary translation is filed as 9927/9928, checked against a code key frozen from 9922, 9929 and 9930 (held-out 28 of 28); 111 of 119 words = 0.933 (measured). That code is the 1899 one, not the Speyer code of 1905. The three 1905 telegrams were not viewed.
   Still open: The three 1905 telegrams (CDLIV.2a.1905.12.31, 12.86, 12.106; 3 Apr, 25 Aug and 14 Nov 1905): not attempted, unviewed. Speyer &amp; Co. sent new telegraph keys in 1905 (12.16, 12.77), not looked at.
   History and prior art: CEHM: "Telegrama cifrado sin traducción". The 1905 file 12 is the Speyer &amp; Co. correspondence; Speyer sent "nuevas claves para telegramas" in 1905 (CDLIV.2a.1905.12.16, 12.77). Núñez to Limantour, 26 Aug 1899 (38.9926) was read in part 12 Nov 2026 with a contemporary translation filed as 9927/9928 and a code frozen from 9922, 9929, 9930; that code is the 1899 one, not the Speyer code of 1905.
-  Outcome so far: Claimed on GitHub by @bdudout, since 2026-12-09, last activity 2026-12-09: pull request #1564 https://github.com/dbourdeau/cyphersolver/pull/1564.
+  Outcome so far: In progress here, in targets/limantour1905/ (earlier: attempted, open).
   Prior-art check: open as far as checked (28 Oct 2026: known.py).
   Check first: View 12.16/12.77 (the claves) and the four telegrams at CEHM.
   Class A: a sibling letter with a decipherment is in the same volume or series, so matching it is the first move.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/limantour1905/NOTES.md
   Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/nunez1899/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); targets/nunez1899/NOTES.md (everything
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/limantour1905/NOTES.md (everything
    already tried on this cipher, with the files it used); and lang/README.md (shared language models).
-   Put all your work in targets/nunez1899/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   Put all your work in targets/limantour1905/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
    under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
@@ -148,7 +151,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/nunez1899/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/limantour1905/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+1461&amp;target=catalogue+1461
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -167,9 +170,9 @@ If you cannot open issues or pull requests, write this report for your human to 
 <p class="ko"><i class="k">known</i> <span class="asof">checked 27 Nov 2026</span> Núñez to Limantour, 26 Aug 1899 (CDLIV.1a.1883.38.9926; targets/nunez1899/, WAINUT, PR #464; page nunez1899.html), class read in part, read from existing decipherment: its contemporary translation is filed as 9927/9928, checked against a code key frozen from 9922, 9929 and 9930 (held-out 28 of 28); 111 of 119 words = 0.933 (measured). That code is the 1899 one, not the Speyer code of 1905. The three 1905 telegrams were not viewed.</p><p class="ko"><i class="o">open</i> The three 1905 telegrams (CDLIV.2a.1905.12.31, 12.86, 12.106; 3 Apr, 25 Aug and 14 Nov 1905): not attempted, unviewed. Speyer &amp; Co. sent new telegraph keys in 1905 (12.16, 12.77), not looked at.</p>
 <p><span class="ko"><i class="k">written up</i> <a href="nunez1899.html" title="Roberto Núñez (Mexico) → José Y. Limantour (Paris), word-code telegram, CEHM-Carso Fondo CDLIV, CDLIV.1a.1883.38.9926">nunez1899</a></span></p>
 <p><b>History and prior art.</b> CEHM: "Telegrama cifrado sin traducción". The 1905 file 12 is the Speyer &amp; Co. correspondence; Speyer sent "nuevas claves para telegramas" in 1905 (CDLIV.2a.1905.12.16, 12.77). Núñez to Limantour, 26 Aug 1899 (38.9926) was read in part 12 Nov 2026 with a contemporary translation filed as 9927/9928 and a code frozen from 9922, 9929, 9930; that code is the 1899 one, not the Speyer code of 1905.</p>
-<p><b>Outcome so far.</b> Claimed on GitHub by @bdudout, since 2026-12-09, last activity 2026-12-09: pull request #1564 https://github.com/dbourdeau/cyphersolver/pull/1564. Prior-art check: open as far as checked (28 Oct 2026: known.py)..</p>
+<p><b>Outcome so far.</b> In progress here, in targets/limantour1905/ (earlier: attempted, open). Prior-art check: open as far as checked (28 Oct 2026: known.py)..</p>
 <p><b>Check first.</b> View 12.16/12.77 (the claves) and the four telegrams at CEHM.</p>
-<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/nunez1899/NOTES.md" rel="noopener">targets/nunez1899/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/nunez1899" rel="noopener">the folder</a>)</li></ul>
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/limantour1905/NOTES.md" rel="noopener">targets/limantour1905/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/limantour1905" rel="noopener">the folder</a>)</li><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/nunez1899/NOTES.md" rel="noopener">targets/nunez1899/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/nunez1899" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -192,7 +195,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=bfadb0d2"></script>
-<script src="site.js?v=342bf6a4"></script>
+<script src="catalogue-data.js?v=ab65f5d1"></script>
+<script src="site.js?v=77f78f85"></script>
 </body>
 </html>
