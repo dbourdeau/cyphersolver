@@ -141,6 +141,15 @@
       ],
       "what": "Statistical validation (docs/_validate.py): 138 tokens, 57 types, sv-modern order 4: reading -3.14 per letter; random keys -6.202 (z 8.1); key annealed onto shuffled ciphertext best -2.452 (mean -2.598, z -5.5); annealer on the real text -2.689. Verdict: underdetermined.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "technique": [
+        "other"
+      ],
+      "what": "Write-up: the gutter groups re-read on the full-size Riksarkivet image of 357 (4930 px): the group after 'skola wara 34,' is lost; in P1 L0, P6 L15 and P7 L18 only the first figure (5, 7, 3) shows; the ring over the 3 of utgår is visible. Nothing changes in the reading or the count.",
+      "result": "worked"
     }
   ],
   "outcome": {

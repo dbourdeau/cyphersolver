@@ -6521,6 +6521,14 @@
    "by": "Viktor Kvant, with AI agents",
    "year": 1628,
    "note": "Rebuilt from the chancery decipherment written over the other cipher lines of the same letter (Riksarkivet R0002229, images 334 right and 335 left) and applied to the six lines without one. Replayed by the project on all 121 groups; statistical test underdetermined (121 groups)."
+  },
+  {
+   "id": "k-baner1627",
+   "label": "Johan Banér's number cipher, 1627: 57 letter groups 1-116 (one to four homophones, no order found) and four name groups 498-1559 (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Viktor Kvant, with AI agents",
+   "year": 1627,
+   "note": "Rebuilt by aligning the seven cipher runs of the letter of 6 April 1627 (Riksarkivet R0000623, image 357) with Banér's clear letter of 31 March 1627 in the same volume (images 353-354). Not the 1640 Banér key (2 of 40 shared groups agree). Replayed by the project on all 143 groups; statistical test underdetermined."
   }
  ],
  "links": [
@@ -10705,6 +10713,12 @@
    "target": "wrangel1628",
    "how": "rebuilt from",
    "note": "rebuilt from the decipherment over the other lines of the same letter; two holes, a writer's slip and an overwritten group"
+  },
+  {
+   "key": "k-baner1627",
+   "target": "baner1627",
+   "how": "rebuilt from",
+   "note": "rebuilt from the parallel clear letter of 31 March 1627; five holes, three misspellings and two groups lost in the gutter"
   }
  ],
  "sources": [
@@ -12530,6 +12544,10 @@
   },
   {
    "key": "k-wrangel1628"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-baner1627"
   }
  ],
  "unlinked": {
