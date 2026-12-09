@@ -36,15 +36,36 @@ transcription of 19 crops, gloss and digits per line).
 Outcome so far: **read from existing decipherment** (every letter has a glossed copy), key rebuilt (partial); class not
 read here until the glosses are filed as readings and counted.
 
+## Round 31 (9 Dec 2026): replay and the image check
+
+- **Replay with the null rule, own code** (`replay/replay_nulls.py`, output `replay/replay_nulls.out`; his
+  `tunis_1765.py` not run). Codes start with 1-6, so at each boundary a 0 or a 9 is a null and the next three digits
+  are a code; the segmentation is then fixed, with no choice left. His key on his 19 files: 4,182 codes (his 3,108 are
+  those in his aligned sub-blocks); on the glossed pages the decode against the gloss of the same page scores SequenceMatcher 0.87-0.97 (00062R
+  0.971, 00133R 0.940, 00155R 0.942, his held-out 00172L/R 0.917 and 0.928, 00364L 0.851), lower on 00364R (0.749)
+  and 00150L (0.414), where the gloss stops before the digits do (his line-lag finding). The bare duplicates 00138L,
+  00153L, 00158L, 00366R score 0 (no gloss on them). Only 2-9 codes a page lack a value. His figures are reproduced
+  in kind.
+- **The correction of 7 July 1770 checked on the image** (00364R, IIIF region at full resolution): the last row ends
+  `...275,0142,673,123,331,155,517,384,594,557,617,665,364,275`, exactly his digits (the 0 before 142 a null). With his
+  values that is *et que le Bey a toute l'autorité*; the gloss above the cipher ends *et que le Bey manque d'autorité*.
+  The row itself is not glossed (the gloss runs ahead of the cipher), so the clerk's *manque d'autorité* is his
+  rendering of this row. 00366R (the duplicate) was not opened here. The values 384 *to*, 594 *ut*, 557 *e* are
+  rebuilt (his confidence 0.99, 0.86, 0.86), so the correction rests on his key, not on a key of the time.
+- **Not done this round:** the glosses of the glossed pages he did not transcribe (11-12, 64, 70-71, 107, 109-114,
+  116-119, 132, 139-141, by the vetting list) and the count of the glosses he did transcribe. The target therefore
+  stays in progress.
+
 ## Next steps
 
-- File the glosses as the reading of each letter (they are in his D files, one column per line) and count them.
-- Check 00364R line 10 and 00366R line 10 on the image, and the gloss line above, for the *a toute l'autorité* correction.
-- Replay his key with the 0/9 null rule on one glossed page and report the agreement.
+- Transcribe the glosses of the glossed pages not in his files, file every gloss as the reading of its letter, and
+  count by words.
+- Open 00366R row 10 on the image.
 
 ## Remaining gaps
 
-- glosses not filed as counted readings; the correction of 7 July 1770 not checked on the image - blocker: not-attempted
+- glosses of the glossed pages not in his files (11-12, 64, 70-71, 107, 109-114, 116-119, 132, 139-141) not transcribed; no gloss filed as a counted reading - blocker: not-attempted
+- 00366R row 10 (the duplicate of the corrected row) not checked on the image - blocker: not-attempted
 
 ## Escalation
 
@@ -52,13 +73,13 @@ read here until the glosses are filed as readings and counted.
 - [x] clear-pages: the glossed copies are the decipherment.
 - [ ] known-keys: none looked for.
 - [ ] print: not searched.
-- [ ] key-rebuild: n/a while the glosses give the text.
-- [ ] retry: the correction on the image.
+- [n/a] key-rebuild: the glosses give the text; his rebuilt key is replayed (round 31) and used only for the correction.
+- [x] retry: the corrected row checked on the image of 00364R (round 31).
 
 ## Transcription doubts
 
 - the 11 digit disagreements between his two readers (6 of 19 crops) - read: adjudicated; checked: transcription (two readers); not checked on the image here
-- 00364R line 10 (the *autorité* line) - read: as transcribed by him; checked: decode, transcription (the duplicate 00366R, his comparison); not checked on the image here
+- 00364R line 10 (the *autorité* line) - read: as transcribed by him; checked: image (round 31, full-resolution region: the digits agree), decode, transcription (the duplicate 00366R, his comparison)
 
 ## Credits
 
