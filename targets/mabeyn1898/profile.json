@@ -185,6 +185,12 @@
       "kind": "verification",
       "what": "Post-#1592 append-only follow-up: synced key.tsv & SIGN-MAP.tsv byte-for-byte with mabeyn1902 Stage 09 (E1_71912=قصيده, E1_15136=جي, E1_65526=ضيا, E1_43841=بك); audited 51 vs 15, the 3 round-28 non-construing words on HPBK 688, and all 7 occurrences of {16, 61} on HPBK 687 at 20x zoom. Resolved L16 موكتد -> مشكوك (2 ink corrections: 27->17=ش, 74->72=و, matching L05 مشكوك via reversed homophones), verified L14 تدا[ب]ير as a genuine 1898 telegraphist drop of ب (marked transparently as a hole), verified L02 ink 25 27 64 24 12 (kept bracketed [خونسج] as a hole), confirmed 51/15 conflict under strict ab=ba symmetry (kept open), tabulated all 7 HPBK 687 {16, 61} attestations refuting directional 16!=61 split, updated verify_2575.py hole-parity rule to match round-28 convention, raising target-wide read share from 100/109 (0.9174) to 101/109 (0.9266).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "what": "Round-31 maintainer review of PR #1622: replay reproduces (380 units, 0 unmarked), verify_2575.py passes, profile valid. Recount: 772 14/17 (3 holes, above the short-text floor of 2), read in part; 688 87/92 (0.946), read in part; 101/109 (0.927) overall. The L16 fix rests on two digits re-read on the image (27->17, 74->72) to give the same word as L05; the 687 table of 16/61 (7 occurrences: 61 glossed د four times and ك once, 16 glossed د) is in adjacent_key_687.md. Koc images still refused from the review session; nothing checked on the scans here. The folder holds two ciphers (772 System A, 688 reversible-pair), so it cannot be written up as one target.",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -298,11 +304,11 @@
         "summary": "7th Army Marshal Abdullah Pasa's cipher telegram of 18 December 1898 from Zebid explaining why capturing the rebel leader across Tihama and Beni Mervan by overt military operations alone is uncertain, exhausting, and prohibitively costly.",
         "reading_review": {
           "grade": "B",
-          "by": "maintainer review, round 28 (AI agent, for the maintainers); not a person",
+          "by": "maintainer review, round 31 (AI agent, for the maintainers); not a person",
           "date": "2026-12-09",
+          "note": "Re-read after PR #1622: L16 now reads نتيجه سي مشكوك اولان بر مصلحت, the phrase of L05, after the contributor re-read two cells at 20x as 17 and 72 (not 27 and 74); not checked on the scan here. Holes: [خونسج] (L02), تدا[ب]ير (L14, ب dropped by the encipherer), 51 twice (L06, L11) and 15 (L13), unglossed on 687: 87 of 92 cipher words (0.946), read in part. Abdullah Pasha's reply from Zebid reads as continuous Ottoman.",
           "reader_kind": "model",
-          "independent": true,
-          "note": "Read reading.md HPBK 688 as Ottoman prose: Abdullah Pasha's reply from Zebid (the order to seize the rebel, the cost and doubtful outcome of a campaign in Tihama, the rebel's informer, depots, transport, money) builds sentences throughout and runs on into 687. Not sense as given: خونسج (L02), موكتد (L16), تداير (L14); [?51] twice and [?15] once open; 18 words rest on a choice inside a polyphonic pair. 86/92 counted. Scans not viewed (image server not reachable)."
+          "independent": true
         }
       }
     ],
@@ -327,6 +333,11 @@
         "item": "HPBK 688 L02 ([خونسج]) & L14 (تدا[ب]ير)",
         "blocker": "no-key-material",
         "detail": "20x zoom confirms L02 ink is unambiguously 25 27 64 24 12 (non-construing [خونسج]) and L14 has clean parchment with 5 cells 47 61 44 95 22 (1898 telegraphist drop of ب in تدابير -> تدا[ب]ير); without an original clear draft or key sheet, both stay marked and counted honestly as holes"
+      },
+      {
+        "item": "one key, one folder: 772 is System A (the codebook of mabeyn1901); 688 is the 1898 reversible-pair table of 687, a different cipher",
+        "blocker": "not-attempted",
+        "detail": "round-31 review: the folder mixes two keys; 688 (with 687) should become its own target and 772 join the System A folder before a write-up"
       }
     ],
     "codes_open": {

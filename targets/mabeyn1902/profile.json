@@ -259,6 +259,12 @@
       "kind": "verification",
       "what": "Stage-09 post-#1592 append-only 20x follow-up audit: (1) confirmed HPBK 600 L01-L02 glosses at 20x zoom (E1_71912=قصيده, E1_15136=جي, E1_65526=ضيا, E1_43841=بك -> قصيده جي زاده ضيا جلبي سعيد بك, resolving all non-construing names on 595); (2) audited 483 L08/L16 (corrected L16 741->641 telegraph slip [محل>اولنه], confirmed conflicting glosses on 711 & struck-through 765), 599 L12 (confirmed unglossed 778 with nothing in 725), and 550 L05/766 L04 (both read عرض جواب; 86963 sits before عرض as an unanchored suffix on open 55398); (3) audited all 7 bdudout independent consensus diffs on HPBK 599 at 20x zoom (reconciling 8 ink corrections: 2x 395->245, removed phantom 66 55 on L05, 84->82 on L07, removed phantom 36 57 on L12 {و ياخود}, 37->36 on L13 ك[و>ن]د; confirmed 154, 51, and L15-L16 cell counts; recorded bdudout's FreeTSA-frozen 3 Dec 2026 165/180 = 91.67% blind agreement and RFC 3161 blind holdout confirmation of System B on uncatalogued HPBK 477 & 486: 0.890 on 291 tokens vs 0.254 best control); (4) updated verify_2577.py hole-parity rule to count all corrected/supplied words as holes matching #1592 (173/185 = 0.9351 words; 0 silent, 0 dropped in docs/_replay.py --check).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "what": "Round-31 maintainer review of PR #1613: replay reproduces (492 units, 0 unmarked), verify_2577.py passes, profile valid. Recount under the 19 Nov rule: 550 19/21 and 595 19/21 (2 holes each) are read by the short-text floor; 483 73/77 (0.948) and 599 62/66 (0.939) read in part; 173/185 (0.935) overall. Brice Dudout's 599 differences checked against his comment on PR #1570 (they match the list the PR reconciles). The Koc image server (cdm21054.contentdm.oclc.org) is still refused from the review session, so the 20x digit and gloss readings are the contributor's, unchecked here. Found the folder mixes System A and System B sheets (one key, one folder), so no write-up until it is split. Status set back to in progress (the PR had set read in part).",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -365,7 +371,7 @@
         "reading_section": "HPBK 550",
         "contemporary": "adjacent_plaintext_766_and_600.md",
         "translation": "translation.md",
-        "state": "read in part",
+        "state": "read",
         "language": "ota",
         "cipher_markup": "⟦⟧",
         "cipher_words": 21,
@@ -376,10 +382,11 @@
           "grade": "B",
           "by": "maintainer review, round 28 (AI agent, for the maintainers); not a person",
           "date": "2026-12-09",
-          "note": "Read reading.md HPBK 550 against adjacent_plaintext_766_and_600.md (the contributor's transcription of 766): the bracketed words follow 766 word for word (Hudeyde customs revenue left to Yemen, joint measures with the Marshal, temin-i idare); two open codes at L05; the four groups of L05 (سي يه چالشمسي اولمسي) are as the key gives them, 766 drops اولمسي. Follows the decipherment by construction (15 of 28 codes were fitted on 766). Scans not viewed (Koç image server not reachable from this session).",
+          "note": "Read reading.md HPBK 550 against adjacent_plaintext_766_and_600.md (the contributor's transcription of 766): the bracketed words follow 766 word for word (Hudeyde customs revenue left to Yemen, joint measures with the Marshal, temin-i idare); two open codes at L05; the four groups of L05 (سي يه چالشمسي اولمسي) are as the key gives them, 766 drops اولمسي. Follows the decipherment by construction (15 of 28 codes were fitted on 766). Scans not viewed (Koç image server not reachable from this session). Round 31: 19 of 21 cipher words, 2 holes (the two codes the 1902 clerk also left open); read by the short-text floor.",
           "reader_kind": "model",
           "independent": true
-        }
+        },
+        "floor_used": true
       },
       {
         "doc": "hpbk-595",
@@ -390,7 +397,7 @@
         "reading_section": "HPBK 595",
         "contemporary": "adjacent_plaintext_766_and_600.md",
         "translation": "translation.md",
-        "state": "read in part",
+        "state": "read",
         "language": "ota",
         "cipher_markup": "⟦⟧",
         "cipher_words": 21,
@@ -398,13 +405,14 @@
         "read_share": 0.9048,
         "summary": "Yildiz Palace cipher telegram of 21 February 1901 to the 7th Army Marshalcy warning that escape means are being facilitated for prisoners Kasidecizade Ziya, Said, and Ferdi in Sanaa and ordering strict guarding.",
         "reading_review": {
-          "grade": "B",
-          "by": "maintainer review, round 28 (AI agent, for the maintainers); not a person",
+          "grade": "A",
+          "by": "maintainer review, round 31 (AI agent, for the maintainers); not a person",
           "date": "2026-12-09",
-          "note": "Read against the glossed duplicate 600 (mabeyn1901): the order on Ziya, Said and Ferdi's escape reads, but L01-L02 (قصدهص زاده صبا جلبي سعيد بط) are the clerk's glosses on 600 taken over and do not construe as written (صبا for ضيا? بط for بك?); two encipherer slips (12866, 14314) are open. Scans not viewed.",
+          "note": "Re-read against the glossed duplicate 600 (mabeyn1901) after PR #1613: L01-L02 now construe as قصيدهجي زاده ضيا جلبي سعيد بك (Kasideci-zade Ziya Celebi and Said Bey), the names in the catalogue title; the values come from the clerk's glosses on 600 as the contributor re-read them at 20x (not checked on the scan here). Two encipherer slips (12866, 14314) stay holes: 19 of 21 cipher words, read by the short-text floor (2 holes).",
           "reader_kind": "model",
           "independent": true
-        }
+        },
+        "floor_used": true
       },
       {
         "doc": "hpbk-483",
@@ -449,9 +457,9 @@
         "summary": "Yildiz Palace cipher telegram of 28 April 1901 proposing to send a delegation of ulema to persuade the notorious Yemeni rebel to leave Yemen without harm to his properties in exchange for a 40,000-50,000 kurus stipend and residence in Istanbul or another chosen city.",
         "reading_review": {
           "grade": "B",
-          "by": "maintainer review, round 28 (AI agent, for the maintainers); not a person",
+          "by": "maintainer review, round 31 (AI agent, for the maintainers); not a person",
           "date": "2026-12-09",
-          "note": "Read with HPBK 725 beside it: the ulema delegation and the 40-50,000 kuruş stipend for the rebel read as sense; two words need a supplied ن (counted as holes) and [?778] is open (65/68 = 0.956). Scans not viewed.",
+          "note": "Re-read after PR #1613, which adopts four of Brice Dudout's seven blind-pass differences (his comment on PR #1570, 9 Dec 2026): the ulema delegation and the 40-50,000 kurus stipend read as sense with HPBK 725 beside it. Holes: [?778], two words with a supplied ن and ك[و>ن]د at L13 (pencil 36 glossed ن): 62 of 66 cipher words (0.939), read in part. Words split at line ends are counted as two, as in round 28; re-joined, the share is lower, not higher. Scans not viewed.",
           "reader_kind": "model",
           "independent": true
         }
@@ -478,6 +486,11 @@
         "item": "HPBK 599 L12 (778) & L01/L02/L13 editorial/slip words",
         "blocker": "open-codes",
         "detail": "20x zoom confirmed unglossed 778 (nothing between درسعادت and و ياخود in HPBK 725; confirmed by bdudout), plus 2x supplied [ن] on 668 and pencil slip 36->ن (ك[و>ن]د) counted as holes under #1592"
+      },
+      {
+        "item": "one key, one folder: 550 and 595 are System A (the codebook of mabeyn1901, where 595's duplicate 600 is read); 483 and 599 are System B (the hpbk1896 table, whose gaps list them as untranscribed)",
+        "blocker": "not-attempted",
+        "detail": "round-31 review: the folder mixes two keys and cannot be written up as one target; split the System A sheets into mabeyn1901 and the System B sheets into hpbk1896 (or a System B sibling) first"
       }
     ],
     "codes_open": {
