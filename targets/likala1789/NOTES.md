@@ -25,7 +25,7 @@ Domain Mark), fols 316-321 (images 00322-00327):
   confirmed by C7 (*i ryggen*) and C8 (*i porkala*), 974 = hamn by C1 (*Fredicshamn*); 466 = si fits C6 (*sin station*); 231
   and 614 occur only here. The reading makes sense where the clerk's does not, but it rests on values attested once, so the
   two words are marked as supplied in `reading.txt` (holes).
-- Read share 0.979 of 142 cipher words (`research/reading_audit/v10_relabel.py`); his figure 142/142 counts the corrected
+- Read share 0.979: 145 cipher words, 142 of them read, 3 holes (`research/reading_audit/v10_relabel.py`); his figure 142/142 counts the corrected
   words as read.
 
 - Originals spot-checked on the IIIF images (round 28, full-resolution crops): Ex. 1 (00322) C1 and the first two

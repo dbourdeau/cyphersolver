@@ -32,7 +32,7 @@
       "transcription": {
         "by": "llm from images",
         "image_quality": "good",
-        "notes": "Contributor's transcription of both originals (Ex. 1 fols 316-317, Ex. 2 fols 320-321), 0 differences over 1,080 digits by his record; not compared with the images here. Fol. 318 (the decipherment) checked here on the IIIF image: the struck-out and replaced words of block 2 are as he gives them."
+        "notes": "Contributor's transcription of both originals (Ex. 1 fols 316-317, Ex. 2 fols 320-321), 0 differences over 1,080 digits by his record. C1 and three lines of C2 compared with the images of both originals here; the rest not. Fol. 318 (the decipherment) checked here on the IIIF image: the struck-out and replaced words of block 2 are as he gives them."
       }
     }
   ],
@@ -101,7 +101,7 @@
     {
       "date": "2026-12-09",
       "kind": "reading",
-      "what": "Text taken from the chancery decipherment; in block C2 the clerk's 'i Simva hamn en' (after a struck 'i lictet hamnar en') replaced by 'i sielfva hamnen' from the code values 125 466 231 614 974 233 (974 hamn as in Fredricshamn in C1).",
+      "what": "Text taken from the chancery decipherment; in block C2 the clerk's 'i Simva hamn en' (after a struck 'i lictet hamnar en') replaced by 'i sielfva hamnen' from the code values 125 466 231 614 974 233 (974 hamn as in Fredicshamn in C1).",
       "technique": [
         "contextual inference"
       ],
@@ -110,7 +110,7 @@
     {
       "date": "2026-12-09",
       "kind": "verification",
-      "what": "Maintainer check (round 28): fol. 318 on the IIIF image reads as transcribed, including the struck words and 'i Simva hamn en' in block 2. The proposed reading uses values (466 si, 231 el, 614 fva) that occur nowhere else in the text, so it is marked as supplied.",
+      "what": "Maintainer check (round 28): fol. 318 on the IIIF image reads as transcribed, including the struck words and 'i Simva hamn en' in block 2. The proposed reading uses values 231 and 614 that occur nowhere else (125, 466 and 974 are attested elsewhere), so it is marked as supplied.",
       "technique": [
         "key matching"
       ],
@@ -120,6 +120,15 @@
       "date": "2026-12-09",
       "kind": "verification",
       "what": "Maintainer image check (round 28): C1 and three lines of C2 compared on full-resolution crops of Ex. 1 (00322) and Ex. 2 (00326), including 125 466 231 614 974 233; every group agrees with the transcription. C5 checked on Ex. 1 (00323): 165 then 4 at the gutter, the rest of the group in the binding.",
+      "technique": [
+        "key matching"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "what": "Claims review (round 28): count restated as 145 cipher words, 142 read, 3 holes (0.979); the C2 correction described as proposed and kept as supplied; the memorandum's attribution to the king left as the contributor's account.",
       "technique": [
         "key matching"
       ],
@@ -142,7 +151,7 @@
     "fraction_read": 0.979,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "reading.txt, words inside ⟦⟧ (142 by research/reading_audit/v10_relabel.py); holes: the two supplied words of C2 and the letter t the clerk bracketed in debarquera[t]",
+    "fraction_read_source": "reading.txt, words inside ⟦⟧ by research/reading_audit/v10_relabel.py: 145 cipher words, 142 read; holes: the two supplied words of C2 and debarquera[t], the letter the clerk bracketed",
     "codes_open": {
       "open": 0,
       "total": 154,
