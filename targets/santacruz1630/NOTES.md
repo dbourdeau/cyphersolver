@@ -359,7 +359,7 @@ sources, read in part.
 - [x] siblings (round 29): D.42/43, D.44/45, D.48/49, D.51/52, D.53/54, D.57/58/59 of the same unit (C.51) aligned by the contributor for D.60 and D.214.
 - [x] siblings: the 9 PARES units of catalogue 725-727 (Santa Cruz C.50-51) inventoried; about 30 contemporary decipherments opened, 14 of them used as pairs, plus D.163, D.175, D.31/32 and the held-out D.167/168.
 - [x] clear-pages: the letter is marked "sin descifrar" and its unit holds no decipherment; the plain passages (title, date) are read.
-- [x] known-keys: the three keys of the fonds (A 1629-1632, B 1632, C 1635) compared; the letter is in key A.
+- [x] known-keys: the three keys of the fonds (A 1627-1632 in this folder, 1626 with olivares1626; B 1632; C 1635) compared; the letters are in key A.
 - [x] print: web search for an edition (28 Oct 2026), none found; the Simancas draft is possible but not consulted. For D.214
   and D.60, CCE II (1927) nos. 1779 n. 2 and 1889 calendar related despatches (round 29); the registers they cite are not online.
 - [x] key-rebuild: K6A learnt by EM on the pairs; the EM values that `key_K6A.tsv` drops added as `key_K6A_additions_EM.tsv` (18 Nov 2026).
