@@ -1,0 +1,8 @@
+# Hash-frozen material (pre-registered transcriptions, timestamped files, MANIFEST.sha256 folders) is checked out
+# byte for byte: Git's line-ending conversion on Windows (core.autocrlf) would change the files and break their
+# recorded hashes (targets/delastelle1893/frozen stopped the site build, 9 Dec 2026).
+**/frozen/** -text
+**/*[-_]frozen/** -text
+**/timestamps/** -text
+**/stamps/** -text
+**/stamps_*/** -text
