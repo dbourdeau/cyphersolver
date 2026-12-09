@@ -19,7 +19,7 @@ groups (transcription_charles1677.tsv). Without the two groups 185.445 of P8a, w
 168 distinct: the alignment and the counts below use these 443. A syllabic nomenclator with homophones: single letters, two- and three-letter syllables (ss, st, chi, iu, idu, eui,
 yri), many nulls. Large parts follow alphabetical order (200 m, 201 ma, 202 me, 203 mi, 204 mo, 207 n, 208 na, 209 ne, 210 ni,
 211 no, 212 nu; 277 p, 278 pa, 279 pe, 283 po, 284 pr; 289 r, 290 ra, 291 re, 292 ri, 293 ro; 310 te, 311 ti, 312 to, 318 tu),
-with homophones elsewhere in the range (e.g. a = 11, 42; e = 76, 80, 110; u = 322, 342). No Swedish chancery key of the 1670s
+with homophones elsewhere in the range (e.g. a = 11, 42, 72, 137; e = 76, 110; u = 322, 342). No Swedish chancery key of the 1670s
 is online (SE/RA/202 Chifferklaver not digitised), so the key was not checked against an archive key.
 
 **Plaintext of the time.** The loose sheet (0004 left) gives the Latin of every passage, with the clear words of the document
