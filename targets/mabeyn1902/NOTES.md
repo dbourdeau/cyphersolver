@@ -26,10 +26,10 @@ Status: in progress (maintainer review, round 28, 9 Dec 2026: 176 of 187 cipher 
 
 ## Remaining gaps
 
-- 711 and 765 (483 L08/L16), 778 (599 L12), `E2_16963` (550 L05) - blocker: none yet; the fair copies 1282, 725 and 766 constrain them and were not exhausted (round-28 review)
-- 595 L01-L02 names (`قصدهص`, `صبا`, `بط`) - blocker: none yet; re-read the clerk's glosses on HPBK 600 against the scan (Ziya, Said, Ferdi in the catalogue title)
-- the three corrected or supplied words (`تن[ق>ك]ه`, two `[ن]`) - counted as holes under the read bar; encipherer's slips, outside blocks
-- a person's check of the digits and of the fair-copy transcriptions against the Koç scans - blocker: none; not done (the review session could not reach the image server)
+- 711 and 765 (483 L08/L16), 778 (599 L12), `E2_16963` (550 L05) - blocker: open-codes; the fair copies 1282, 725 and 766 constrain them and were not exhausted (round-28 review)
+- 595 L01-L02 names (`قصدهص`, `صبا`, `بط`) - blocker: not-attempted; re-read the clerk's glosses on HPBK 600 against the scan (Ziya, Said, Ferdi in the catalogue title)
+- the three corrected or supplied words (`تن[ق>ك]ه`, two `[ن]`) - blocker: open-codes; counted as holes under the read bar, encipherer's slips
+- a person's check of the digits and of the fair-copy transcriptions against the Koç scans - blocker: not-attempted; not done (the review session could not reach the image server)
 
 
 - `HPBK 550 L05 g5-g6 (55398 -> E2_75398, 86963 -> E2_16963)` - blocker: open-codes; `55398` (`E2_75398`) was left undeciphered as `(55398) (توجيه مفتوح)` by the 1902 clerk in `HPBK 766`, and adjacent `E2_16963` lacks an independent anchor.

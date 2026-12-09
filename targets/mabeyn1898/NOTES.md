@@ -27,9 +27,9 @@ Status: in progress (maintainer review, round 28, 9 Dec 2026: 100 of 109 cipher 
 
 ## Remaining gaps
 
-- 51 (688 L06, L11) and 15 (688 L13) - blocker: none yet; the context asks for ف at L06 and the ab = ba pairing makes 15 and 51 one letter, which L13 does not fit; not exhausted (round-28 review)
-- `خونسج` (688 L02), `موكتد` (L16), `تداير` (L14) - counted as holes; slip analysis not done
-- a person's check of the digits and of the 687 glosses against the Koç scans - blocker: none; not done (the review session could not reach the image server)
+- 51 (688 L06, L11) and 15 (688 L13) - blocker: open-codes; the context asks for ف at L06 and the ab = ba pairing makes 15 and 51 one letter, which L13 does not fit; not exhausted (round-28 review)
+- `خونسج` (688 L02), `موكتد` (L16), `تداير` (L14) - blocker: not-attempted; counted as holes, slip analysis not done
+- a person's check of the digits and of the 687 glosses against the Koç scans - blocker: not-attempted; not done (the review session could not reach the image server)
 
 
 - `HPBK 772 L02 g1 (2639)` - blocker: open-codes; genuine 4-digit group in the telegraph ink (1-digit drop corresponding to `اطاعت` in `HPBK 727`), kept unread `[?2639]`.
