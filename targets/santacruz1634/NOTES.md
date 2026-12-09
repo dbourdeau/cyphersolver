@@ -16,6 +16,9 @@ in `targets/santacruz1632/`; the five 1635 letters of the second batch (issues #
 cipher, also different, in `targets/santacruz1635/`. Tools named by the contributor: OpenAI Codex (key alignment,
 transcription, draft readings, replay), Google Gemini (blind transcription of D.113, D.99, D.107), Anthropic Claude
 Opus (blind transcription of D.143, D.145, D.118), Anthropic Claude (coordination).
+The contributor credits Brice Dudout for the inventory of the Santa Cruz papers and key A (santacruz1630, issue #183).
+Not on DECODE: no record for D.99, D.107, D.113, D.117/118, D.143 or D.145 found in the catalogue vetting (6-8 Dec 2026);
+see the skip in `decode_updates/queue.json`.
 
 ## Documents
 
