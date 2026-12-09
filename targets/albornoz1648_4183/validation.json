@@ -1,0 +1,110 @@
+{
+  "catalogue_id": 4183,
+  "blind_pass1_sha256": "9dbd1c196db8c57a361ddd51f8731ed32edc67bc494bac89ad94d2480e186864",
+  "total_cipher_tokens": 82,
+  "exact_replay_mismatches": 0,
+  "total_cipher_words": 33,
+  "archive_witnessed_words": 25,
+  "k1_extended_words": 8,
+  "blind_pass1_archive_only_exact": {
+    "tokens_matched": 67,
+    "tokens_total": 82,
+    "plain_stream": "ameasegunesCardenalsqueenbiorecaudoelstablepaquerebitaasuecelenciaqueasileamoelcciadouquelseescusoderecebilabita",
+    "score": 0.5714,
+    "covered_chars": 64,
+    "total_chars": 112,
+    "ctrl_200_mean": 0.435,
+    "ctrl_200_max": 0.6694,
+    "ctrl_200_sd": 0.0889,
+    "z_score": 1.53
+  },
+  "blind_pass1_archive_only_bv": {
+    "tokens_matched": 67,
+    "tokens_total": 82,
+    "score": 0.5714,
+    "covered_chars": 64,
+    "total_chars": 112,
+    "ctrl_200_mean": 0.435,
+    "ctrl_200_max": 0.6694,
+    "ctrl_200_sd": 0.0889,
+    "z_score": 1.53
+  },
+  "adjudicated_archive_only_exact": {
+    "tokens_matched": 74,
+    "tokens_total": 82,
+    "plain_stream": "ameaseguranesCardenalsqueenbiorecaudoelstableparaquererbisitarasuecelenciaqueasileamoelcriadoyquelseescusoderecebirlabisita",
+    "score": 0.6667,
+    "covered_chars": 82,
+    "total_chars": 123,
+    "ctrl_200_mean": 0.4227,
+    "ctrl_200_max": 0.6304,
+    "ctrl_200_sd": 0.0759,
+    "z_score": 3.21
+  },
+  "adjudicated_archive_only_bv": {
+    "tokens_matched": 74,
+    "tokens_total": 82,
+    "score": 0.6667,
+    "covered_chars": 82,
+    "total_chars": 123,
+    "ctrl_200_mean": 0.4227,
+    "ctrl_200_max": 0.6304,
+    "ctrl_200_sd": 0.0759,
+    "z_score": 3.21
+  },
+  "adjudicated_full_exact": {
+    "tokens_matched": 82,
+    "tokens_total": 82,
+    "plain_stream": "aquienmeasegurandosSeñoresCardenalesqueenbiorecaudoelCondestableparaquererbisitarasuexcelenciaqueasilellamoelcriadoyqueelseescusoderecebirlabisita",
+    "score": 0.774,
+    "covered_chars": 113,
+    "total_chars": 146,
+    "ctrl_200_mean": 0.4898,
+    "ctrl_200_max": 0.6505,
+    "ctrl_200_sd": 0.0647,
+    "z_score": 4.39
+  },
+  "adjudicated_full_bv": {
+    "tokens_matched": 82,
+    "tokens_total": 82,
+    "score": 0.774,
+    "covered_chars": 113,
+    "total_chars": 146,
+    "ctrl_200_mean": 0.4898,
+    "ctrl_200_max": 0.6505,
+    "ctrl_200_sd": 0.0647,
+    "z_score": 4.39
+  },
+  "extended_controls": {
+    "blind_archive_only": {
+      "lex_len5": 0.4196,
+      "lex_len5_ctrl_mean": 0.2298,
+      "lex_len5_ctrl_max": 0.4676,
+      "lex_len5_z": 2.29,
+      "es17_n5_bpt": 3.8541,
+      "es17_n5_ctrl_mean": 4.8911,
+      "es17_n5_ctrl_best": 4.0645,
+      "es17_n5_z": 3.14
+    },
+    "adjudicated_archive_only": {
+      "lex_len5": 0.5285,
+      "lex_len5_ctrl_mean": 0.2067,
+      "lex_len5_ctrl_max": 0.4027,
+      "lex_len5_z": 4.38,
+      "es17_n5_bpt": 3.3126,
+      "es17_n5_ctrl_mean": 4.9403,
+      "es17_n5_ctrl_best": 4.1863,
+      "es17_n5_z": 5.54
+    },
+    "adjudicated_full": {
+      "lex_len5": 0.6644,
+      "lex_len5_ctrl_mean": 0.3283,
+      "lex_len5_ctrl_max": 0.503,
+      "lex_len5_z": 5.06,
+      "es17_n5_bpt": 2.6698,
+      "es17_n5_ctrl_mean": 4.7057,
+      "es17_n5_ctrl_best": 3.8843,
+      "es17_n5_z": 6.89
+    }
+  }
+}
