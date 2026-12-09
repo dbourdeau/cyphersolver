@@ -229,6 +229,12 @@ def worklist(ent, pages_by_folder, profiles, lead=False):
     return '\n'.join(out)
 
 
+def catalogue_finds():
+    """Catalogue entries the project's own sweeps found: no outside contributor and no DECODE record (those were already known)."""
+    es = json.loads((HERE.parent / 'catalogue.json').read_text(encoding='utf-8'))['entries']
+    return sum(1 for e in es if not e.get('contributed_by') and not e.get('decode_ids'))
+
+
 def one_page(w, c, ent, ctx, shell):
     profiles, pages_by_folder, dates, ranks = ctx['profiles'], ctx['pages_by_folder'], ctx['dates'], ctx['ranks']
     lead = c.get('kind') == 'lead'
@@ -236,6 +242,7 @@ def one_page(w, c, ent, ctx, shell):
     n_sol, n_new = cnt(('solution', 'new cipher with solution')), cnt(('new cipher', 'new cipher with solution'))
     n_chk, n_key = cnt(('verification',)), cnt(('key corrected',))
     n_tr = cnt(('transcription', 'identification'))
+    if lead: n_new = catalogue_finds()
     ds = credit_dates(ent, dates, pages_by_folder)
     first = ds[0] if ds else None
     models = ctx['models'][w]
@@ -252,11 +259,17 @@ def one_page(w, c, ent, ctx, shell):
     if lead: sol_targets = [f for f in sol_targets if ((profiles.get(f) or {}).get('outcome') or {}).get('method') in M.KEY_RECOVERED | {M.EXT_KEY, M.KNOWN}]
     ct = [f for f in sol_targets if (pages_by_folder.get(f, {}).get('method') or ((profiles.get(f) or {}).get('outcome') or {}).get('method')) == M.CT]
     if ct: bs.append(('&#9670;', 'Ciphertext-only breaks', f'&times;{len(ct)}', 'keys recovered from the cipher alone', 'green'))
-    ys = [(pages_by_folder[f]['y'], f) for f in sol_targets if isinstance(pages_by_folder.get(f, {}).get('y'), (int, float))]
+    # Oldest solved: dated pages only. An "undated" label carries a placeholder sort year (0, 1450, 1600 ...), never a date to show.
+    def dated(p):
+        y = p.get('y')
+        return (isinstance(y, (int, float)) and 0 < y < 2000
+                and 'undated' not in str(p.get('year', '')).lower())
+    ys = [(pages_by_folder[f]['y'], f) for f in sol_targets if dated(pages_by_folder.get(f, {}))]
     if ys:
         y, f = min(ys)
         bs.append(('&#8987;', 'Oldest solved', e(pages_by_folder[f]['year']), plain_title(pages_by_folder[f]), ''))
-    if n_new: bs.append(('&#10010;', 'New ciphers found', f'&times;{n_new}', 'ciphers they brought to the ledger', ''))
+    if n_new: bs.append(('&#10010;', 'New ciphers found', f'&times;{n_new:,}',
+                         'found in archive sweeps and vetted into the catalogue' if lead else 'ciphers they brought to the ledger', 'gold' if lead else ''))
     if ds:
         act = len({d[:7] for d in ds})
         bs.append(('&#8734;', 'Active months', str(act), f'months with a direct contribution, {day(ds[0])} to {day(ds[-1])}', ''))
@@ -270,7 +283,7 @@ def one_page(w, c, ent, ctx, shell):
                f'to pass #{pos - 1}, <a href="{href(above[0])}">{e(ctx["reg"][above[0]]["name"])}</a>.') if above else 'First in the table.'
         rank = f'<p class="rk-k">Rank among {ctx["n_ranked"]} contributors</p><p class="rk-n">#{pos}</p><p class="rk-s">by targets credited. {gap}</p>'
     stats = ''.join(f'<div><b>{n:,}</b><span>{l}</span></div>' for n, l in (
-        (len(ent['targets']), 'targets'), (n_sol, 'solutions'), (n_chk, 'checks'), (n_new if not lead else n_tr, 'new ciphers' if not lead else 'transcriptions')))
+        (len(ent['targets']), 'targets'), (n_sol, 'solutions'), (n_chk, 'checks'), (n_new, 'new ciphers')))
     counts = [('solutions', n_sol), ('new ciphers', n_new), ('checks', n_chk), ('key corrections', n_key), ('transcriptions and identifications', n_tr)]
     summ = summary(ent, profiles, pages_by_folder, counts)
     links = ''.join(f'<a href="https://github.com/{e(g)}" rel="noopener">github.com/{e(g)}</a>' for g in gh)
