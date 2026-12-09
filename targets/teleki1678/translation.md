@@ -1,11 +1,11 @@
-# English Translations (Full 5-Key v2 Edition, Stage 09) - Catalogue No. 2218 (`teleki1678`)
+# English Translations (Full 5-Key v3 Edition, Stage 11c) - Catalogue No. 2218 (`teleki1678`)
 
 All 13 catalogued letters are from Transylvanian Chancellor Mihaly Teleki (at Kovar, Jan-Mar 1678), printed in Gergely (1926), *Teleki Mihaly levelezese VIII*, pp. 9-96. Unresolved nomenclator proper-name codes remain marked `[?raw]`.
 
 ## Key Family `K1` (Ciphertext-Only Recovery)
 
 ### `C.Tel.04`: Teleki to Istvan Nalaczi (no. 9, pp. 9-10, Jan 1678)
-- Discusses the movement of the armies (*hadak irant*), notes that `[?166]` and `[?241][?93]` act accordingly, and warns that `[?317][?318]` does not act well and wastes his judgment (*nem jol jar elmeje veszteget*).
+- Discusses the armies stationed around `[?166]` and `[?241][?93]` (*korul [l]evo hadak irant*), and warns that `[?317][?318]` does not act well and wastes his judgment (*nem jol jar elmeje veszteget*).
 
 ### `C.Tel.05`: Teleki to Janos Haller (no. 10, pp. 10-11, 11 Jan 1678)
 - Discusses troop dispositions (*hadat*), reporting that they will not act until orders are issued (*jarni mig nem disponaltatnak*), speaks angrily (*mergesen*), mentions the Udvarhely and Csik Szekely contingents (*Udvarhely, Csikiak, az tobbi [?3]*), and notes that those whose loyalty their Highnesses can trust may take their households there (*cseledgyekew odavihetnek*).
@@ -14,7 +14,7 @@ All 13 catalogued letters are from Transylvanian Chancellor Mihaly Teleki (at Ko
 - Reports on the armies (*az hadak koz[?17][?8]*), cites his letters and what our lord commands (*urunk parancsol[?21]a*, *mikor urunknak*), and criticizes a foolish, sick man who chooses another instead of his faithful servants (*bolond beteg ... mast valaszt ... az o szolgoi*). In the clear closing paragraph on p. 19, Teleki complains that the old clavis has too many gaps and announces he is sending Nalaczi a new clavis (`K4`).
 
 ### `C.Tel.08`: Teleki to Istvan Nalaczi (no. 21, pp. 20-21, Jan 1678)
-- Discusses raising the armies and Szekely seats (*az hadakat, szekeket felvenni*), notes matters concerning `[?231]` (*mel[?231] irant*), and gives his personal assurance (*bizonsag ... magam nem ...*).
+- Discusses raising the armies and Szekely seats (*az hadakat, szekeket felvenni*), notes preparations concerning `[?231]` (*mel[?231] irant lejek, keszulet*), and gives his personal assurance (*bizon[y] ... magam nem [s]odat alutunk vajha eleb kijohetek*).
 
 ### `C.Tel.11`: Teleki to Prince Mihaly I Apafi (no. 25, p. 27, 18 Jan 1678)
 - Brief encrypted clauses concerning `[?402]`, the parties among them (*az kozikben*), and warnings about deceit among them (*csali ugyan kozottok*).
@@ -22,7 +22,7 @@ All 13 catalogued letters are from Transylvanian Chancellor Mihaly Teleki (at Ko
 ## Key Family `K2` (Ciphertext-Only Recovery)
 
 ### `C.Tel.12`: Teleki to Pal Szepesi (no. 30, pp. 30-32, 19 Jan 1678)
-- Teleki writes that he is ordered to dispose the armies (*nekem azt parancsolja hogy disponaljam az hadakat*) and that as soon as he receives the second order he may march inward (*mihelyen masodik parancsolatjat veszem indulhassak befele*). He reports that the Princess sent good word from Jenei (*fejedelemasszony Jeneitul jol izent*), asks Szepesi to write back promptly how Lord Pal Wesselenyi is disposed (*kerlek irja meg Wesselenyi Pal uram micsoda szivel vagyon*), notes that if Pal Wesselenyi agreed with his father-in-law in these movements he answered strongly (*Wesselenyi Pal uram ipaval egyetertene ezekben az motusokban en bizony igen feleltem*), remarks that answers from the Porte are not arriving to their liking (*kedvek szerint valo valaszok*), mentions Laszlo Wesselenyi (*Wesselenyi Laszlo*), states he trusts little in `[?410][?430]` (*keveset bizom az [?410][?430]*), and discusses taking up the armies for the Diet (*az gyulesre az hadakat felvegye*) and marching as soon as he receives a letter (*mihelyen hogy levelet veszem*).
+- Teleki writes that he is ordered to dispose the armies (*nekem azt parancsolja hogy disponaljam az hadakat*) and that as soon as he receives the second order he may march inward (*mihelyen masodik parancsolatjat veszem indulhassak befele*). He reports that the Princess sent good word from Jenei (*fejedelemasszony Jeneitul jol izent*), asks Szepesi to write back promptly how Lord Pal Wesselenyi is disposed (*kerlek irja meg Wesselenyi Pal uram micsoda szivel vagyon*), refers to Faigel's writing (*Az Fajgyel irasa[t]*, attested as *Faigel uram* in clear text on p. 30), notes that if Pal Wesselenyi agreed with his father-in-law in these movements he answered strongly (*Wesselenyi Pal uram ipaval egyetertene ezekben az motusokban en bizony igen feleltem*), remarks that answers from the Porte are not arriving to their liking (*kedvek szerint valo valaszok*), mentions Laszlo Wesselenyi (*Wesselenyi Laszlo*), states he trusts little in `[?410][?430]` (*keveset bizom az [?410][?430]*), and discusses taking up the armies for the Diet (*az gyulesre az hadakat felvegye*) and marching as soon as he receives a letter (*mihelyen hogy levelet veszem*).
 
 ## Key Family `K3` (Ciphertext-Only Recovery, Forward-Alphabetical Clavis)
 
@@ -43,7 +43,7 @@ All 13 catalogued letters are from Transylvanian Chancellor Mihaly Teleki (at Ko
 ## Key Family `H15` (Matched to Gyula Hegedus 2020 Base Key + `dudout` `11=h`)
 
 ### `C.Tel.21`: Teleki to Ferenc Rhedey (no. 79, p. 88, 25 Feb 1678)
-- Reports that Keceli brought messages from `[?65][?66][?76][?130]` (*Keceli hozta [?65][?66][?76][?130] izeneteket*) and warns that they are indicting/proscribing (*notazanak*).
+- Reports that Keceli brought messages from `[?65][?66][?76][?130]` (*Keceli hozta [?65][?66][?76][?130] izeneteket*), adds that if it should be required he would have to declare the matters (*ha ugy kivantatnek [?46] ok [?47] kelot declaralnom az dolgokat*), and warns that they are indicting/proscribing (*notazanak*).
 
 ### `C.Tel.22`: Teleki to Ferenc Rhedey (no. 87, p. 96, 4 Mar 1678)
 - Teleki writes that he would not have believed how they proceed (*en [?76] val[?39] jarjak, nem hitem [hittem] volna*).

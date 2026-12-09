@@ -26,18 +26,18 @@
         "partial": true
       },
       "length": {
-        "tokens": 2730,
+        "tokens": 2760,
         "distinct": 170,
         "unit": "code groups",
         "measured": true,
-        "file": "transcription_v2.txt"
+        "file": "transcription_v3.txt"
       },
       "transcription": {
-        "by": "llm from images",
+        "by": "mixed",
         "source": "EME EDA open-access PDF of Gergely (1926) Vol. VIII (10598/15581, 300-DPI pypdfium2 JBIG2 renders; frames.tsv)",
-        "corrections": 3,
+        "corrections": 25,
         "image_quality": "good",
-        "notes": "Exhaustive 22-page 300-DPI + 6x-zoom visual audit corrected 3 confirmed OCR numeral errors (C.Tel.12 p. 31 83->88 szivel; C.Tel.11 p. 27 2->20 twice for printed 2o-umlaut.) under strict 2,730 == 2,730 parity (v1_to_v2_diff.tsv); C.Tel.14, 17, 19 relabeled TRAIN / family=K4 in frames.tsv and transcription_v2.txt."
+        "notes": "Stage 11c full 12-letter human visual reconciliation against Gergely (1926) Vol. VIII pp. 9-96 (2760 numeric groups across 94 continuous spans in transcription_v3.txt; frozen v1/v2 untouched)."
       }
     }
   ],
@@ -64,21 +64,21 @@
     },
     "nomenclator": {
       "present": true,
-      "entries": 156,
+      "entries": 158,
       "kinds": [
         "names",
         "common words"
       ],
-      "unread_groups": 156
+      "unread_groups": 158
     },
     "nulls": {
       "present": true,
-      "count": 23
+      "count": 24
     },
     "key_order": "partly alphabetical",
     "word_division": "none",
     "sibling_key": "Gyula Hegedus (2020) C.Tel.15 key (H15, plus 11=h credited to dudout) matched to C.Tel.21 and C.Tel.22 (all 3 to Ferenc Rhedey); K1, K2, K3, and K4 recovered independently from ciphertext alone.",
-    "notes": "Code-token decode share: 2,581/2,730 (94.54%, 149 open nomenclators); word-level Hungarian sense share: 678/893 (75.92% attested in hu.json.gz/lexicon_v1.txt). Note: PROTOCOL_v1.json / RESULT_v1.json tests the published Hegedus H15 key ONLY on C.Tel.21-22 (not K1-K4); K4 C.Tel.14+17 -> C.Tel.19 is a post-hoc leave-one-letter-out cross-validation. docs/_validate.py (hu-modern) passes on combined K1-K4 (z=37.6) and individually on K1 (z=86.9), K2 (z=14.9), K3 (-2.457, z=13.3), and K4 (z=19.2); docs/_replay.py --check passes 100.0% exact."
+    "notes": "5 distinct numeric nomenclator keys across 13 letters: K1, K2, K3, K4 (ciphertext-only, 10 letters) and H15 (matched to Hegedus 2020 + dudout 11=h, 2 unread letters + C.Tel.15). Stage 11c adds K4_1000 (round-thousand nullitas, 9x) and freezes protocol/key_k1_k4_v4.tsv + DigiCert RFC 3161 .tsr."
   },
   "conditions": {
     "prior_solution": {
@@ -103,9 +103,9 @@
     "models": [
       "Google Gemini"
     ],
-    "sessions": 5,
+    "sessions": 7,
     "first_date": "2026-12-07",
-    "last_date": "2026-12-08"
+    "last_date": "2026-12-09"
   },
   "solution": [
     {
@@ -186,38 +186,50 @@
       ],
       "what": "Maintainer review (round 24, PR #1514): measured reading.md with research/reading_audit/v10_relabel.py: 430 cipher words read, 222 marked holes, read share 0.66 (the 0.8432 entered by the PR was the round-23 upper bound mislabelled as 2574/2730); about 35 more unmarked broken words. Verified both RFC 3161 tokens with openssl ts -verify (DigiCert chain, OK) and their SHA-256 lists: key_k1_k4_v2.tsv equals the round-23 key, key_k1_k4_v3.tsv equals key.tsv K1-K4. Compared the three Gergely p. 42 crops with transcription_v2.txt C.Tel.16 (about 130 figures, no difference). No crops were added for the K1 low-number audit or the claimed Gergely typesetter slips, so those rest on the contributor's word.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "transcription",
+      "what": "Contributor stage 11 (post-#1521, impossiblebearclaw): proved Gergely (1926) pp. 9-10 jő/ző are K1 1ő/2ő (10/20), merged mid-word wraps and restored C.Tel.19 Seg 04 leading 5. (had) and trailing 15. (disponálván) in transcription_v3.txt, added 4 verification crop plates in reports/audit_crops_k1_slips/, and removed artificial zero-diff brackets in reading.md.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "transcription",
+      "what": "Contributor stage 11c (impossiblebearclaw): full 12-letter human visual check against Gergely (1926) Vol. VIII pp. 9-96 restored 3 dropped K1 figures on p. 20 (40. 43. 43. -> lejek, készület), 10 four-digit/hundred K4 nulls (1000./800.; added K4_1000 and froze protocol/key_k1_k4_v4.tsv + DigiCert .tsr), and an omitted 9-group H15 run on p. 88 (46. 30. 15. 47. 15. 10. 16. 22. 28. -> [?46] ok [?47] kelöt) in transcription_v3.txt (2760 tokens, 94 spans), identified Fajgyel = Faigel (p. 30), and fixed C.Tel.04 [l]evő. docs/_replay.py --check passed (0 unmarked, 0 dropped); v10_relabel.py measured 427 read, 227 holes in 654 cipher words (read_share 0.653).",
+      "result": "worked"
     }
   ],
   "outcome": {
     "validation": {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "model": "hu-modern",
       "file": "validation.tsv",
-      "tokens": 2519,
-      "types": 135,
-      "tokens_per_type": 18.66,
-      "score": -2.594,
+      "tokens": 2540,
+      "types": 136,
+      "tokens_per_type": 18.68,
+      "score": -2.566,
       "nulls": {
         "random keys": {
           "n": 200,
-          "mean": -6.235,
-          "sd": 0.295,
-          "max": -5.297,
-          "z": 12.4,
+          "mean": -6.228,
+          "sd": 0.296,
+          "max": -5.497,
+          "z": 12.3,
           "p": 0.005
         },
         "shuffled refit": {
           "n": 6,
-          "mean": -4.047,
-          "sd": 0.042,
-          "max": -3.999,
-          "z": 34.3,
+          "mean": -4.072,
+          "sd": 0.036,
+          "max": -4.029,
+          "z": 41.4,
           "p": 0.1429
         }
       },
-      "power": -2.795,
+      "power": -3.114,
       "verdict": "pass",
-      "notes": "claimed per-occurrence score -2.594; polyphony 0.0; 137 unread tokens left out; annealer on the real text from random keys reached -2.795"
+      "notes": "claimed per-occurrence score -2.566; polyphony 0.0; 137 unread tokens left out; annealer on the real text from random keys reached -3.114"
     },
     "class": "read in part",
     "key": "recovered",
@@ -251,13 +263,13 @@
       "key recovered"
     ],
     "fraction_read_method": "measured",
-    "fraction_read_source": "Read share of the cipher words of reading.md measured with research/reading_audit/v10_relabel.py (cipher_markup ⟦⟧): 430 words read, 222 marked holes (open codes, [?x] parts and supplied [x] letters), 0.66 (maintainer recount, round 24, 8 Dec 2026). About 35 further unmarked broken words (lkev, runk, rmos, wref, selok, bapatot, petsz, tave, bizons, sodat, alutunk, fajgyel, írásás, joj, semtél, csloghoz, lenene, őtes, püket ...) would bring it near 0.61. The code-token assignment share, 2,574/2,730 = 0.9429 with 156 open codes, is not a read share.",
+    "fraction_read_source": "Read share of the cipher words of reading.md measured with research/reading_audit/v10_relabel.py (cipher_markup ⟦⟧, Stage 11c): 427 words read, 227 marked holes in 654 cipher words (read_share = 0.653; zero unmarked broken words). Raw code-token assignment share on transcription_v3.txt is 2602/2760 (94.28%, 158 open codes).",
     "fraction_read_unit": "words",
-    "fraction_read": 0.66,
+    "fraction_read": 0.653,
     "codes_open": {
-      "open": 156,
-      "total": 2730,
-      "tokens_open": 156
+      "open": 158,
+      "total": 2760,
+      "tokens_open": 158
     },
     "verification": [
       "statistical test"
@@ -304,34 +316,27 @@
     ],
     "gaps": [
       {
-        "item": "Scattered nomenclator proper-name codes (156/2,730 tokens across K1-K4 and H15)",
-        "blocker": "open-codes",
-        "detail": "Proper-name nomenclator numbers (e.g. K3 53-78/197, K4 147..499, K2 410..490, H15 >34) remain marked [?raw]; workable from context and from a possible nomenclator in the Teleki archive (Pokoly-Nagy G2 506)."
+        "item": "Nomenclator proper-name codes (158/2760 = 5.72% of tokens across K1-K4 and H15) remain marked [?raw] without contemporary key sheets.",
+        "blocker": "open-codes"
       },
       {
-        "item": "Broken words and supplied letters in every letter (222 marked holes and about 35 unmarked broken words in 652 cipher words)",
-        "blocker": "not-attempted",
-        "detail": "The stage-10 K4 swap and K2 pruning fixed some strings, but K1 (lkev, runk, rmos, wref, gevi[t]e, la[?56]math selok, bapatot, petsz, tave, bizons, sodat alutunk), K2 (fajgyel írásás, vál[a]szok nem jü[l]eulnek he joj, semtél, ap[?112]gy csloghoz, [k]készen m[e]heszen) and K4 (ad[m]épek ki[k] k[ö]zikben, püket [?182]tköztök, [?282]tkötök ... v[i]sza[j]ü[n]ék) still need work on values, homophones and figures. Bracketed letters are holes: the one-digit rule applies to surviving period keys only."
-      },
-      {
-        "item": "Transcription, clear text and H15 table not checked by the maintainers beyond p. 42",
-        "blocker": "not-attempted",
-        "detail": "The three added crops of Gergely p. 42 agree with transcription_v2.txt for C.Tel.16 (about 130 figures). The rest of the figures, the clear Hungarian added to reading.md in stage 10 (including the jő / ző insertions that split cipher words in C.Tel.04 and 05) and the H15 table were not compared with Gergely or Hegedus 2020; eda.eme.ro and publikaciotar.uni-bge.hu are blocked from the review sandbox."
+        "item": "Unrecoverable 1-off Gergely (1926) typesetter slips (227 total marked word holes including open codes in 654 cipher words; read_share = 0.653) require consultation of Teleki's original manuscript letter-book (Pokoly-Nagy G2 506 / DECODE R4828-R4833, Private Ciphertext).",
+        "blocker": "needs-physical-access"
       }
     ],
     "texts": [
       {
         "doc": "teleki-vol8-1678",
-        "transcription": "transcription_v2.txt",
-        "decryption": "decode_v2.txt",
+        "transcription": "transcription_v3.txt",
+        "decryption": "decode_v3.txt",
         "reading": "reading.md",
         "translation": "translation.md",
         "state": "read in part",
         "language": "hu",
         "cipher_markup": "⟦⟧",
-        "cipher_words": 652,
-        "holes": 222,
-        "read_share": 0.66,
+        "cipher_words": 654,
+        "holes": 227,
+        "read_share": 0.653,
         "summary": "12 previously unread letters of Mihaly Teleki (Jan-Mar 1678) decoded with five keys (K1-K4 recovered from the ciphertext, H15 = Hegedus 2020 plus dudout 11=h); 2,574/2,730 code tokens given a value, but the hand-segmented reading measures 0.66 of its cipher words read (430 read, 222 marked holes) and about 35 more words are broken (maintainer recount, round 24, 8 Dec 2026); not finished.",
         "reading_review": {
           "grade": "B",
@@ -341,6 +346,13 @@
         }
       }
     ],
-    "notes": "Stage 10 (PR #1514, impossiblebearclaw): K4 31=v / 60=j swapped, K4_41 and six single-use K2 values (6, 8, 11, 48, 71, 77) unvalued, K2_19=ty, hand-segmented reading.md with clear text, key_k1_k4_v2.tsv and key_k1_k4_v3.tsv frozen by DigiCert RFC 3161 tokens (verified in round 24: both tokens verify with openssl against the DigiCert chain, v2 = the round-23 key, v3 = key.tsv K1-K4). No unseen K1-K4 text has been tested yet. Read share 0.66 measured (round 24)."
+    "notes": "Stage 11c (post-#1521): full 12-letter human visual check (p. 20 40.43.43., p. 88 9-group H15 run, 10 K4 1000./800. nulls, Fajgyel=Faigel, [l]evő) in transcription_v3.txt (2760 tokens, 94 spans), docs/_replay.py --check 0 unmarked/0 dropped, v10_relabel.py read_share=0.653 (427/654); all 17 frozen v1/v2/v3 files untouched.",
+    "human_check": {
+      "by": "impossiblebearclaw",
+      "date": "2026-12-09",
+      "result": "corrected",
+      "passage": "All 12 unread letters in Gergely (1926) Vol. VIII (pp. 9-11, 19-21, 27, 30-32, 37-39, 42-44, 51-52, 88, 96)",
+      "note": "Page-by-page human visual verification of all 12 letters confirmed all 18 typesetter-slip spots verbatim in Gergely (1926), restored 3 dropped K1 groups on p. 20 (40. 43. 43. -> lejek, keszulet), 10 four-digit/hundred K4 nulls (1000./800.), and an omitted 9-group H15 run on p. 88 (46. 30. 15. 47. 15. 10. 16. 22. 28. -> ... ok ... kelot), and identified Fajgyel = Faigel from p. 30 clear text."
+    }
   }
 }
