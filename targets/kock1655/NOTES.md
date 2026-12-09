@@ -1,7 +1,7 @@
 # Johan Kock (Danzig) to Karl X Gustav, May-September 1655: number-cipher passages in three Swedish letters (catalogue 6181, 6182, 6183)
 
-Status: in progress (finished as read in part, 53 of 59 cipher words; the write-up is owed: page, ledgers and claims
-review were not done in round 29)
+Status: read in part (53 of 59 cipher words, 0.898; key recovered based on adjacent plaintext); written up 9 Dec 2026
+(docs/kock1655.html; claims review owed)
 
 Stockholm, Riksarkivet, *Diplomatica Polonica, Kommissarien Johan Kock, Brev till Kungl. Maj:t*, SE/RA/2115/II/3/249
 (image series R0003208, Public Domain Mark). Viewer https://sok.riksarkivet.se/bildvisning/R0003208_00297. Clear Swedish
@@ -50,6 +50,14 @@ copied). His gist could not be reached from here. Files in `contributor_kvant/`.
   clear sentences (*Gyldenstiernii* after *ex dictamine*, *Pillau och Memel*, *rådhman ifrån Elbingen*, *Thorns
   parlamenterande*).
 
+## Write-up check (9 Dec 2026)
+
+- The doubtful groups were looked at on the full-size Riksarkivet images (R0003208_00297, 00298, 00289; about 5400 px).
+  The blots and bleed-through over 297R L03, L06 and L09 and 298L L14 are as recorded; 297R L04 ends with 73 (n) at the
+  edge, with no group for the s of *defen[s]ion*.
+- 289L L05, the last group of *kruta*: the first figure has a hooked top and a straight descender with no lower bowl, the
+  writer's 7 as in 73 on 297L, so 71 (a) as transcribed; the slip stands. Nothing changes in the reading or the count.
+
 Outcome: **key recovered based on adjacent plaintext** (glosses on other letters of the same volume), class read in part
 (0.898); 6182 read in full.
 
@@ -77,9 +85,9 @@ Cantersten 1648 (issue #1375, Zenodo 10.5281/zenodo.24899808); his claim that it
 
 ## Transcription doubts
 
-- 297R L06 107 in *härmstet* - read: 107 (e); checked: his crops, decode; bleed-through from 298L; his record, not re-checked here.
-- 297R L09 last groups 20? 398 1?5 - read: as given; checked: his crops; bleed-through; the 1?5 group unread, counted as a hole.
-- 298L L14 31 82 8 (*hee*) - read: as given; checked: his crops, decode; bleed-through; counted as a hole.
-- 297R L03 101 in *sin* - read: 101 (n); checked: image 297 (round 29, overview), his crops; under a blot from 298L.
-- 297R L04-05 *defen|ion* - read: no s; checked: his crops; the s may be lost at the right edge of 297R; counted as a hole.
-- 289L L05 71 in *kruta* - read: 71 (a); checked: his crops, decode; his reading kruth; a writer's slip or a misread 31, counted as a hole.
+- 297R L06 107 in *härmstet* - read: 107 (e); checked: image, decode, his crops; at full size the group after 6 is smeared by bleed-through from 298L and cannot be confirmed; counted as a hole.
+- 297R L09 last groups 20? 398 1?5 - read: as given; checked: image, decode, his crops; at full size the group after 107 is blotted and the one after 398 smudged; the 1?5 group unread, counted as a hole.
+- 298L L14 31 82 8 (*hee*) - read: as given; checked: image, decode, his crops; at full size the second group is under a blot of bleed-through; counted as a hole.
+- 297R L03 101 in *sin* - read: 101 (n); checked: image, decode, his crops; at full size the group after 17 is largely covered by a blot from 298L and was not confirmed here; his two readers read 101 on enlarged crops; kept as read on their record.
+- 297R L04-05 *defen|ion* - read: no s; checked: image, decode, his crops; at full size L04 ends with 73 (n) at the edge and L05 begins 64 (i), no group between; counted as a hole.
+- 289L L05 71 in *kruta* - read: 71 (a); checked: image, decode, his crops; at full size the first figure is the writer's hooked 7 (as in 73 on 297L), not a 3; his reading kruth; a writer's slip, counted as a hole.
