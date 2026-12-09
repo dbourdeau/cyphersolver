@@ -26,3 +26,12 @@
 ## Stage 12 — Post-#1505 Adjacent-Plaintext Recovery, Word-Level `reading.md` & `replay.py` (2026-12-08)
 - Transcribed and aligned `HPBK 727` (`#2575 772`), `HPBK 766` (`#2577 550`), `HPBK 732` (`#2647 579`), and Oct 1902 clear sheets in `adjacent_plaintexts.md`.
 - Rebuilt provenance-tagged `key.tsv` (`295` anchored codes); measured word-level `read_share = 0.6333` (`297/469` words, `172` holes) on `reading.md`; added `replay.py` (`docs/_replay.py --check`: `0` silent, `0` dropped).
+
+## Stage 13 — Post-#1521 Unified System A Back-Port & Bare Ed.1 Audit (2026-12-09)
+- Synced strictly append-only from `#1521` baseline; back-ported unified System A codebook (`302` anchored, `7` open) + 15x-verified `600` (`جي`, `ضيا`, `بك`, `62774=شديده`) and `579` (`بيك`) fixes.
+- Recomputed exact `#1521`-basis word-level `read_share = 327/476 = 0.687` (`149` holes; raw tokens `442/591`, bare `80/217`); `docs/_replay.py --check`: `0` silent, `0` dropped.
+
+## Stage 14 — 20x Page-16 Audit, Adjacent Plaintext Fixes & Consistency Sync (9 Dec 2026)
+- Applied 6 20x-verified gloss fixes (`E1_71912=قصيده`, `E2_16393=ر`, `E2_16412=ز`, `E2_16739=ك`, `E2_15562=نه`, `E2_71398=تامين`) with zero edits to `transcription_human.txt`; repaired `⟦قصيدهجي⟧`, `⟦حراز⟧ ⟦طريقنه⟧`, `⟦قولك⟧ ⟦لحيهده⟧`, `⟦حقيقتك⟧`, `⟦نتيجهلنمسي⟧`, `⟦مخابراتك⟧`, `⟦تامينه⟧` in `reading.md`.
+- Synced `adjacent_plaintexts.md` (`727` from `mabeyn1898`, `766` `تحصيلاته`/`عرض جواب`, `732` sense/paraphrase title, `551` <-> `325/358/447/360` table, explicit negative `542/568` sweep) and resolved stale `579 L01 E2_45552` doubt & `Remaining gaps` counts in `NOTES.md` / `profile.json`.
+- Recomputed `#1521`-basis word-level `read_share` via `replay.json`: **`325/474` = `0.6857`** (`149` holes, `0` silent, `0` dropped). Raw tokens: **`442/591` (`74.79%`)**; bare `660, 563, 569`: **`80/217` (`36.87%`)**.
