@@ -6578,6 +6578,22 @@
    "year": 1478,
    "found": 2018,
    "note": "Numerals 3-77 as consonant-vowel syllables, homophonic letter signs and a dozen word codes (Tomokiyo 2018 Fig. 4; García Larragan 2026), checked on the glossed sibling C_CRAR/000001/0022; a few signs recovered here. targets/ferdinand1478/key_ferdinand1478.tsv."
+  },
+  {
+   "id": "k-delastelle1893",
+   "label": "Delastelle's 1893 challenge key: a trifid alphabet of 27 signs, rounds of 5,4 then 7 (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Brice Dudout, with Claude Opus 5.5 agents",
+   "year": 1893,
+   "note": "Recovered from the first sentence of the challenge, printed in clear, by treating the two rounds as one digit permutation; re-enciphers it exactly (111/111) and reads the second sentence (18 of 18 words). targets/delastelle1893/key.tsv."
+  },
+  {
+   "id": "k-delastelle1893-book",
+   "label": "Delastelle's printed trifid alphabets, Cryptographie nouvelle (1893): the fixed alphabet of p. 28 and the decimated alphabets of pp. 37-40",
+   "kind": "contemporary key",
+   "by": "F.-M. Delastelle",
+   "year": 1893,
+   "note": "The alphabets the brochure prints for its examples and exercises; exercises 1, 2, 6 and 7 decode with them."
   }
  ],
  "links": [
@@ -10810,6 +10826,12 @@
    "target": "ferdinand1478",
    "how": "adapted",
    "note": "the published key plus about ten signs recovered from the letter; 726 of 764 cipher words read (0.950)"
+  },
+  {
+   "key": "k-delastelle1893",
+   "target": "delastelle1893",
+   "how": "rebuilt from",
+   "note": "rebuilt from the given first sentence and applied to the second; replay 37 of 37 cipher words"
   }
  ],
  "sources": [
@@ -12654,6 +12676,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-zebid1898"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-delastelle1893"
   }
  ],
  "unlinked": {
@@ -14351,6 +14377,11 @@
    "key": "k-hpbk1896-systemb",
    "target": "zebid1898",
    "note": "run over HPBK 688 (decode_688_sysb_test.txt): 267 of 360 lookups, no coherent Ottoman word"
+  },
+  {
+   "key": "k-delastelle1893-book",
+   "target": "delastelle1893",
+   "note": "exhaustive search over the p. 28 alphabet and every decimated alphabet, with uniform, alternating and three-cycle groupings: no key reproduces the first sentence"
   }
  ]
 }
