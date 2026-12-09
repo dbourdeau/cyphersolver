@@ -246,9 +246,57 @@
    "what": "Cold check by an AI agent that built none of the package: every script rerun twice from clean copies with identical output; the stamp and manifest verified; 4297 re-transcribed from the image by the checker and by a further blind reader (28 of 30 groups identical; all three readings decode alike under K0 once the one disputed sign is settled on the ink); the 4298 correction and the three printed pages checked; one dropped word ('As', 4298 line 1) restored in scripts/reading.py.",
    "result": "worked"
   },
-  {"date": "2026-12-09", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 462 tokens, 69 types, pt-modern order 4: reading -2.136 per letter; random keys -7.05 (z 11.5); key annealed onto shuffled ciphertext best -3.579 (mean -3.671, z 30.1); annealer on the real text -3.127. Verdict: pass.", "result": "worked"}
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 462 tokens, 69 types, pt-modern order 4: reading -2.136 per letter; random keys -7.05 (z 11.5); key annealed onto shuffled ciphertext best -3.579 (mean -3.671, z 30.1); annealer on the real text -3.127. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "kind": "control",
+   "date": "2026-12-09",
+   "what": "Maintainer review of PR #1583 and issue #1584: the DigiCert RFC 3161 reply's imprint equals the SHA-256 of freeze/brazil1825_v1.sha256 (015aee5d...cdf09, 08:57:59 GMT 9 Dec 2026) and the seven repository files it names still match (the two word lists are not committed); test 1 passed and test 2 missed as reported. The four readings read as Portuguese sentences (reading reviews A); 99 read of 100 cipher words. The print (funag.gov.br) and the AHI scans (atom.itamaraty.gov.br) could not be reached from the review session, so the prior-art pages and the transcription were not rechecked on the images here.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  }
  ],
- "outcome": {"validation": {"date": "2026-12-09", "model": "pt-modern", "file": "validation.tsv", "tokens": 462, "types": 69, "tokens_per_type": 6.7, "score": -2.136, "nulls": {"random keys": {"n": 200, "mean": -7.05, "sd": 0.428, "max": -6.02, "z": 11.5, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.671, "sd": 0.051, "max": -3.579, "z": 30.1, "p": 0.1429}}, "power": -3.127, "verdict": "pass", "notes": "claimed per-occurrence score -2.051; polyphony 0.022; 1 unread tokens left out; annealer on the real text from random keys reached -3.127"}, 
+ "outcome": {
+  "validation": {
+   "date": "2026-12-09",
+   "model": "pt-modern",
+   "file": "validation.tsv",
+   "tokens": 462,
+   "types": 69,
+   "tokens_per_type": 6.7,
+   "score": -2.136,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.05,
+     "sd": 0.428,
+     "max": -6.02,
+     "z": 11.5,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.671,
+     "sd": 0.051,
+     "max": -3.579,
+     "z": 30.1,
+     "p": 0.1429
+    }
+   },
+   "power": -3.127,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.051; polyphony 0.022; 1 unread tokens left out; annealer on the real text from random keys reached -3.127"
+  },
   "class": "read",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
@@ -277,7 +325,11 @@
   "fraction_read_unit": "words",
   "fraction_read_source": "Cipher words of the four readings (decryption/4298.txt, 4316.txt, 4296.txt, 4297.txt): 99 of 100 read; the hole is 'publica' (4298), whose last letter is not on the scan. The 15 padding groups of 4298 and the final group of 4296 are not words.",
   "fraction_read": 0.99,
-  "verification": ["contemporary decipherment", "statistical test", "historical consistency"],
+  "verification": [
+   "contemporary decipherment",
+   "statistical test",
+   "historical consistency"
+  ],
   "gaps": [
    {
     "item": "4298: the 15 padding groups at the start (8) and end (7) of the cipher, and 4296: the final group 20",
@@ -295,7 +347,8 @@
     "who": "ajbeling",
     "role": "solution",
     "date": "2026-12-09",
-    "note": "Andrew Beling, with AI agents: transcription, the key rebuilt and tested, the first reading of 4297 (30 Oct 1827), and the passage of 4298 that the 1922-25 print omits."
+    "note": "Andrew Beling, with AI agents: transcription, the key rebuilt and tested, the first reading of 4297 (30 Oct 1827), and the passage of 4298 that the 1922-25 print omits. Prior-art finding for 4298, 4316 and 4296 in issue #1584.",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1583"
    },
    {
     "who": "bourdeau",
@@ -338,7 +391,14 @@
     "holes": 1,
     "cipher_markup": "⟦⟧",
     "summary": "News from Lisbon ends the hope of reconciliation: João VI wants to be Emperor of Brazil, Pedro to be Regent, the Constitution abolished and Brazil to take half of Portugal's public debt; Portugal wants war, and Brazil will oblige.",
-    "note": "The print (ADI vol. 2 p. 137) reads '... de Portugal. Quer guerra ...', leaving out 'emfim, Portugal'."
+    "note": "The print (ADI vol. 2 p. 137) reads '... de Portugal. Quer guerra ...', leaving out 'emfim, Portugal'.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 29)",
+     "date": "2026-12-09",
+     "reader_kind": "model",
+     "note": "Read decryption/4298.txt as Portuguese sentences against the group decode (decode_v1.txt) and the translation: coherent throughout ('As noticias que recebemos de Lisboa são taes que nos tirão a esperança de reconciliação; El Rei quer ser Imperador do Brasil ...; emfim, Portugal quer guerra, e o Brasil lhe fará a vontade'). One hole (public[a], beyond the scan edge); the padding groups are outside the words. The 1922-25 print was not reopened here (funag.gov.br unreachable from the review session); images not seen by this reviewer."
+    }
    },
    {
     "doc": "4316",
@@ -357,7 +417,14 @@
     "holes": 0,
     "floor_used": true,
     "cipher_markup": "⟦⟧",
-    "summary": "Postscript: the legation expects to break off the negotiation with Portugal's plenipotentiary in London the next day (the legation's no. 40 of 10 Feb 1825 to Carvalho e Mello, ADI vol. 2 p. 201, gives the reasons)."
+    "summary": "Postscript: the legation expects to break off the negotiation with Portugal's plenipotentiary in London the next day (the legation's no. 40 of 10 Feb 1825 to Carvalho e Mello, ADI vol. 2 p. 201, gives the reasons).",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 29)",
+     "date": "2026-12-09",
+     "reader_kind": "model",
+     "note": "Read the postscript: 'Contamos de romper amanham a negociação', a complete sentence; the frozen key alone gave 'contamos e romper amanam a egocasao' (RESULT_v1.json), the gaps filled from values of 4298. No hole."
+    }
    },
    {
     "doc": "4296",
@@ -376,7 +443,14 @@
     "holes": 0,
     "floor_used": true,
     "cipher_markup": "⟦⟧",
-    "summary": "The continental powers are jealous of the influence Britain will gain in America, and so now court the Emperor of Brazil."
+    "summary": "The continental powers are jealous of the influence Britain will gain in America, and so now court the Emperor of Brazil.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 29)",
+     "date": "2026-12-09",
+     "reader_kind": "model",
+     "note": "Read decryption/4296.txt: one coherent sentence on the continental powers' jealousy of British influence in America ('e he por isso que desejão agora a amisade do nosso amo'); the frozen key alone gave the skeleton (RESULT_v1.json). The final group 20 is taken as a null."
+    }
    },
    {
     "doc": "4297",
@@ -396,7 +470,14 @@
     "floor_used": true,
     "cipher_markup": "⟦⟧",
     "summary": "Itabayana tells Resende that, without the difficulties the Russian ambassador in Vienna (Tatishchev) raised there, he is about to conclude the business with the Russian ambassador in London, Prince Lieven; his no. 51 of 1 Dec 1827 (ADI vol. 2 p. 417) sends Resende the notes exchanged with Lieven on the recognition of the Empire.",
-    "note": "First reading. 8 of the 30 groups rest on values fixed after the freeze (verification/CHECK_4297.txt)."
+    "note": "First reading. 8 of the 30 groups rest on values fixed after the freeze (verification/CHECK_4297.txt).",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 29)",
+     "date": "2026-12-09",
+     "reader_kind": "model",
+     "note": "Read the two cipher pieces in their clear frame: 'o seu Collega, Tatischeff, estou em vespera de ultimar o negocio com o Principe de Lieven' builds with the clear words around it; 22 of 30 groups from the frozen key, the other 8 from values fixed after the freeze from 4298, 4316 and 4296 (two of them seen only once elsewhere). The names fit the next dispatch printed in ADI vol. 2 p. 417 (not checked here). No hole."
+    }
    }
   ],
   "key_file": [

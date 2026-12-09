@@ -102,6 +102,18 @@ An AI agent (Claude Opus) that built none of the package did the following:
 
 It also restored one dropped word: `scripts/reading.py` had marked the "As" of "As noticias" (4298 L01 g9-10, read "as" by both pencil readings and by the print) as padding. This changes two exception notes in `key/key_v1.tsv` and nothing else.
 
+## Maintainer review (9 Dec 2026)
+- The DigiCert reply's imprint equals the SHA-256 of `verification/freeze/brazil1825_v1.sha256` (08:57:59 GMT); the
+  seven repository files the manifest names still match it (the two word lists are fetched, not committed). The test is
+  not in the `tools/holdout/` format, so `tools/holdout/check.py` does not score it.
+- The four decryptions read as Portuguese sentences (reading reviews in the profile, grade A). Count: 99 read of 100
+  cipher words (4298 58 of 59, 4316 6 of 6, 4296 29 of 29, 4297 6 of 6).
+- Not rechecked here: the print (funag.gov.br) and the AHI scans (atom.itamaraty.gov.br) could not be reached from the
+  review session, so issue #1584's page references rest on the contributor's citations and cold check. The four
+  catalogue entries leave the catalogue on the readings themselves, which do not depend on the print.
+- Outcome: `key recovered based on adjacent plaintext` (the pencil decipherment over 4298), with parts: 4298, 4316 and
+  4296 read from existing decipherment (pencil and print), 4297 read with the key.
+
 ## Reproduce
 From `scripts/`:
 - `python3 fetch_lexicon.py` fetches the two word lists (not committed) to the path `lexicon.py` expects.
