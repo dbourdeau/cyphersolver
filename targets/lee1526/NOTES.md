@@ -1,7 +1,7 @@
 # Edward Lee (and Ghinucci) to Wolsey from Spain, 1526-1529 (BL Cotton MS Vespasian C III-C IV; DECODE R8458-R8587, 17 records)
 
-Status: in progress. Read at the time (Tuke, L&P IV). Read here: R8566 (0.98), R8465 (28 of 28 words), R8473 (221 of
-224 words, 0.987, running reading in `texts/R8473_reading.md`); R8533 read in part (0.938, gaps blocked from outside).
+Status: in progress. Read at the time (Tuke, L&P IV). Read here: R8566 (0.98), R8465 (28 of 28 words), R8473 (224 of
+227 words, 0.987, running reading in `texts/R8473_reading.md`); R8533 read in part (0.938, gaps blocked from outside).
 Not read here: the cipher letters R8582 (one page) and R8575 (six pages), whose full-size DECODE images need a login
 (9 Dec 2026 write-up sweep); that is why there is no page yet.
 
