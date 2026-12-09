@@ -62,7 +62,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "partial",
-   "where": "Key in the same fonds (GARV..1.1.4); contemporary clear texts of five telegrams in the file; Daniel Bourdeau's sample reading of ff. 149 and 153 (research/latam_vetting, 28 Oct 2026). No prior reading of No. 143 or of GARV..2.2.1, 2.3.1, 2.3.2, 2.4.1 (catalogue 1526 as of 27 Nov 2026: 'not worked'; no other pull request or issue). Lot 2 (GARV..1.1.4 ff. 33r-46r, 2.2.4, 3.1.4) seen 9 Dec 2026: no other key in 1.1.4; nothing in 2.2.4 not already read.",
+   "where": "Key sheet with worked example in the same fonds (GARV..2.3.1 f. 24r); no contemporary decipherment; No. 181 repeated as No. 189 in the 1931 key; no prior reading found (catalogue 1526 listed 2.3.1–2.4.1 as not worked).",
    "found": "before attempt",
    "used": true
   },
@@ -73,7 +73,7 @@
   "attack": "key from archive",
   "first_date": "2026-12-09",
   "last_date": "2026-12-09",
-  "human_role": "Brice Dudout chose the target from the catalogue and set the rules (frozen key before validation, held-out checks, prior-work search the day of publication); AI agents transcribed, solved, checked and wrote up. Doubtful signs were settled by targeted visual review where stated; on 9 Dec 2026 Brice Dudout proofread by eye the fifteen doubtful signs of lot 2 (proofreading_c03.txt).",
+  "human_role": "Brice Dudout chose the target from the catalogue; AI agents transcribed, deciphered, checked and wrote up. Doubtful signs were settled by targeted visual review where stated; on 9 Dec 2026 Brice Dudout proofread by eye fifteen doubtful signs of lot 2 (../leticia1932/proofreading_c03.txt), one of them in this key (q10, f. 29r).",
   "models": [
    "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
   ]
@@ -110,15 +110,13 @@
   "method": "read with known key",
   "method_basis": "The War Ministry's Clave No. 2 with its worked example (GARV..2.3.1 f. 24r); the telegrams name it ('Clave número dos'). The script reproduces the period example.",
   "contribution": [
-   "transcription",
-   "decipherment with ambiguous key"
+   "transcription"
   ],
   "fraction_read": 0.987,
   "fraction_read_method": "measured",
   "fraction_read_source": "Words, probable and unresolved as holes: 306 words, 302 certain, 3 probable, 1 unresolved (reading_lot2_marked.txt, scripts/compte_c02.py) = 0.987.",
   "verification": [
-   "historical consistency",
-   "contemporary decipherment"
+   "historical consistency"
   ],
   "provenance": "contributed",
   "credits": [

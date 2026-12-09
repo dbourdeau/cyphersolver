@@ -47,8 +47,8 @@ reading), not an order of Paz.
 
 ## Transcription doubts
 
-- No. 359, '8/' (81 with the 1 struck out) - read: 8 (i, 'actividad'); checked: image (Brice Dudout, by eye), decode.
-- No. 359, '01' before '8,31' - read: 01 (= s), so the cipher gives 'sirigido' and 'dirigido' is probable; checked: image (Brice Dudout), decode.
+- No. 359, '8/' (81 with the 1 struck out; q14 of ../leticia1932/proofreading_c03.txt) - read: 8 (i, 'actividad'), corrected from 'actlvidad'; checked: image (Brice Dudout, by eye, 9 Dec 2026), decode.
+- No. 359, '01' before '8,31' (q15 of ../leticia1932/proofreading_c03.txt) - read: 01 (= s), so the cipher gives 'sirigido' and 'dirigido' is made probable (was certain); checked: image (Brice Dudout, by eye, 9 Dec 2026), decode.
 - No. 143 and Pasto No. 17 - none listed by the contributor; checked: image (contributor's agents), decode (every number gives a letter of a Spanish word); not re-checked in the review.
 
 ## Remaining gaps
