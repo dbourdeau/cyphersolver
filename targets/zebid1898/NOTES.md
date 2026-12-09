@@ -14,7 +14,7 @@ HPBK 688, dated 6 Kanun-i evvel 1314 (18 Dec 1898), is from Zebid, from the Mars
 
 - **System:** two-digit groups over the digits 1, 2 and 4-9 (no 0 and no 3). A pair and its reversal stand for the same letter: 45/54 = م, 49/94 = ل, 59/95 = ي, 47/74 = ت, 27/72 = و, 98/89 = ق, 91/19 = ف, 81/18 = ط, 71/17 = ش, 24/42 = س, 26/62 = ب. 111 = پ. Some groups carry two letters, as an undotted table would: 21 ح/ج, 25 خ/چ, 84 ع/غ, 99 ء/ئ, and 16/61 د/ك.
 - **Not System B:** `decode_688_sysb_test.txt` runs the hpbk1896 System B table over 688. It gives 267 of 360 lookups but no coherent word.
-- **Key source:** the contributor found HPBK 687 by searching the Koç ContentDM for December 1898. 687 is the second page of the same despatch, signed by Abdullah Pasha, with the clerk's letters written over the groups (`adjacent_key_687.md`). `key_688.tsv` has 40 anchored values and 2 open ones (51, 15). Most values are glossed on 687. 14, 75 and 81 are confirmed on 688 alone, and 17, 18 and 19 come from the reversal rule.
+- **Key source:** the contributor found HPBK 687 by searching the Koç ContentDM for December 1898. 687 is the second page of the same despatch, signed by Abdullah Pasha, with the clerk's letters written over the groups (`adjacent_key_687.md`). `key_688.tsv` has 40 anchored values and 2 open ones (51, 15). Most of the 40 anchored values are glossed on 687. 14, 75 and 81 are confirmed on 688 alone. 17, 18, 19, 48, 72 and 89 are reversals of values seen in use on 688 (all glossed on 687 except 81, the partner of 18, which is confirmed on 688), and 42 and 62 are reversals only (neither occurs on 688).
 - **16/61:** this is not one of the usual dotting families. The table in `adjacent_key_687.md` section 4 lists all seven occurrences on 687: 61 is glossed د four times and ك once (L03 `حركت`), and 16 is glossed د once. So ك on this pair rests on one gloss.
 - **Replay:** `docs/_replay.py --check zebid1898` reproduces (357 units, 0 unmarked). 19 words need one of the declared polyphonic pairs, and `تدا[ب]ير` is marked. `verify_688.py` (the contributor's `verify_2575.py`, cut to this sheet) passes.
 
@@ -22,7 +22,7 @@ HPBK 688, dated 6 Kanun-i evvel 1314 (18 Dec 1898), is from Zebid, from the Mars
 
 The count is 92 cipher words inside the brackets with 5 holes, so 87 of 92 (0.946): read in part. The holes are:
 
-- `[خونسج]` at L02, which does not construe.
+- `[خونسج]` (L02, ink `25 27 64 24 12`) - blocker: no-key-material; the encipherer's text does not construe as written: the five cells are clear on the image and each has a value, but they make no word (`25 27 64` can be the suffix `-ichun`, `24 12` stays unexplained). No key material exists to emend it: no other glossed sheet and no copy of this passage, so the closest blocker type is no key material rather than a gap in the table.
 - `كتشا[?51:ف]اتده` at L06 and `د[?51]رتن` at L11 (51 has no value).
 - `كچه[?15:م]ا` at L13 (15 has no value).
 - `تدا[ب]ير` at L14 (the encipherer left out the ب).
