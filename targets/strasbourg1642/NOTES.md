@@ -1,6 +1,7 @@
 # strasbourg1642: letter from Béziers to Strasbourg, 8 June 1642 (AVES Strasbourg, AA 1091), passages in a triad bigram cipher
 
-Status: already solved (the decipherment of the time is written above every cipher group); key recovered here from it.
+Status: read from the decipherment of the time (written above every cipher group); key rebuilt here from it. Written up
+(round 31 review, 9 Dec 2026). Outcome method: read from existing decipherment.
 New cipher, not in `catalogue.json` or `research/leads.json` (checked 9 Dec 2026).
 
 ## The document
@@ -57,8 +58,8 @@ no held-out text.
 
 ## Reading
 
-`reading.md` (cipher words marked ⟦ ⟧) and `translation.md`. 15 cipher words, all read; read by the short-text floor
-(15 words, no hole). Context, from the clear text and not checked against other sources: La Barde is probably Jean de
+`reading.md` (cipher words marked ⟦ ⟧) and `translation.md`. 18 cipher words (two of them the name numbers 39 and 25),
+all read: 18 of 18, no hole, so the short-text floor is not needed (the PR's count of 15 was recounted at review). Context, from the clear text and not checked against other sources: La Barde is probably Jean de
 La Barde, first clerk of Chavigny; Noyers is François Sublet de Noyers, secretary of state for war; the "great change"
 is written five days before Cinq-Mars was arrested at Narbonne (13 June 1642).
 
@@ -68,6 +69,46 @@ is written five days before Cinq-Mars was arrested at Narbonne (13 June 1642).
 (9 Dec 2026): nothing on AVES series AA, AA 1091, La Barde 1642 or a triad cipher. DECODE: no Strasbourg record in the
 repository's dumps (weak evidence; the public API has no field search). Brucker's printed inventory of the Strasbourg
 municipal archives (1878) describes the AA series; it was not re-read for this note. No edition of the letter was found.
+
+## Transcription doubts
+
+The 16 bigrams kept in a first-read form that is not the triad pair (`key.tsv`, status "variant"). Their letters are
+given by the gloss of the time in every case, so none is a hole in the reading; what is open is only the form of the
+cipher letters on the image.
+
+- bv for bo, 5 times (P4 groups 1 and 6, P6 groups 11, 13 and 25) - read: a; checked: image (f. 107r l. 27-28, f. 107v
+  l. 1-2: an open o), decode, gloss.
+- ez for lz, once (P4 group 5, f. 107r l. 28) - read: m; checked: image (lz), decode, gloss.
+- fr for fs, 6 times (P4 group 3, P6 groups 9, 15, 19, 33, 35) - read: e; checked: decode, gloss; not re-checked on the
+  image (r and round s are alike in this hand).
+- gg for gq (P4 group 2), gy for gq (P6 group 27) - read: d; checked: decode, gloss; not re-checked on the image.
+- dg for dq, twice (P6 groups 23 and 32) - read: g; checked: decode, gloss; not re-checked on the image.
+- P4 group 1: its gloss letter is under a blot; the key gives a (bv = bo), which the sentence needs ("il attribue le
+  tout a des mauvais offices").
+
+## Escalation
+
+- [x] siblings: the four key leaves of the same AVES batch (AA 960, AA 983, AA S 890a, AA 1084) were screened; none is
+  linked to this letter.
+- [x] clear-pages: the decipherment of the time is on the letter itself and gives every group.
+- [x] known-keys: not needed; the key is rebuilt from the gloss and reproduces it.
+- [x] print: no edition of the letter found; Brucker's 1878 inventory not re-read.
+- [x] key-rebuild: done (`key.tsv`); six letters absent from the letter are fixed by the triad structure.
+- [x] retry: not needed; nothing is unread.
+
+## Remaining gaps
+
+- none: every cipher group is read. Open questions outside the reading: the identity of the writer "de L." and of the
+  Strasbourg recipient (blocker: not in the three images; no address leaf photographed), and the 11 unchecked variant
+  bigram forms above (blocker: the images are held by the contributor for study only).
+
+## Review (round 31, 9 Dec 2026)
+
+`scripts/check.py` and `scripts/decrypt.py` rerun: 79 bigrams, 23 forms, no bigram with two values, 63 of 79 exact
+triad pairs, `decryption.txt` reproduced. Cipher words recounted (18, not 15). The outcome method is "read from
+existing decipherment": the contemporary gloss covers every cipher group, and the triad key was rebuilt from it here
+(the key is a contribution, not the source of the reading). No person has checked the images; the reproductions were
+sent by the AVES for study and cannot be published, so the page has no cipher crop.
 
 ## The rest of the batch (keys only, nothing linked)
 
