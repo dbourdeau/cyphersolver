@@ -1,0 +1,339 @@
+{
+ "schema_version": 1,
+ "target": "map1443",
+ "title": "Anonymous letter to Giovanni di Cosimo de' Medici, 19 March 1443, with short runs of digit-like cipher, MAP CXXXVII, doc. 40 (catalogue 2374)",
+ "documents": [
+  {
+   "id": "map-cxxxvii-40",
+   "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza CXXXVII, doc. 40 (pencil 49, old 23)",
+   "year": 1443,
+   "date": "19 March 1443 (heading; MAP inventory vol. 4, p. 252)",
+   "country": "Florence",
+   "language": "Italian",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No gloss over the runs on recto or verso (checked again 9 Dec 2026 at native size); neighbours docs. 39 and 41 unrelated."
+   },
+   "length": {
+    "tokens": 41,
+    "distinct": 12,
+    "unit": "symbols",
+    "measured": true,
+    "file": "signs.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "ASF MAP image A0000083 at native 1382 px (QLT=100), enlarged 5-9x; runs.tsv",
+    "image_quality": "fair",
+    "notes": "Seven dot-separated runs. Earlier catalogue/vetting/paging descriptions disagree with each other and are superseded. First sign of run B may differ from the other G signs."
+   },
+   "read": "not read",
+   "route": "anonymous (Florence?) -> Giovanni di Cosimo de' Medici (at the bank, probably Rome)",
+   "pages": 1
+  },
+  {
+   "id": "map-v-513",
+   "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza V, doc. 513 (riproduzione 6890)",
+   "year": 1444,
+   "date": "20 March 1444 (signed G. Macinghi e Jacopo Bini)",
+   "country": "Florence",
+   "language": "Italian",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No gloss; verso holds only the address."
+   },
+   "length": {
+    "tokens": 122,
+    "distinct": 17,
+    "unit": "symbols",
+    "measured": true,
+    "file": "signs_v513.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "ASF MAP image, filza V position 1063, native 1272 px, enlarged 3-4x; sibling_v513.tsv",
+    "image_quality": "fair",
+    "notes": "Sibling letter in the same hand and signs, found 9 Dec 2026; 24 runs, ten of them doubtful. The two long runs first read 7S3/3S3 both start 2S3 on re-reading."
+   },
+   "read": "not read",
+   "route": "Giovanni Macinghi and Jacopo Bini -> Giovanni di Cosimo de' Medici",
+   "pages": 1
+  }
+ ],
+ "system": {
+  "types": [
+   "unknown"
+  ],
+  "summary": "Seven short runs of digit- and letter-like signs inside clear Italian; probably a private substitution, unread.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 12,
+  "diacritics": {
+   "used": "unknown"
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "sibling_key": "Bernardo d'Alamanno de' Medici's 1431 key (targets/lorenzana1432) shares the digit-and-letter style; applied directly it gives nothing."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "found": "not found",
+   "used": false,
+   "where": "Catalogue 2374 vetting (6 Nov 2026): DECODE, Tomokiyo, Lasry GL.htm, MAP inventory vol. 3, Google Books, web: nothing. 9 Dec 2026: MAP inventory vol. 4 p. 252 (entry only, no cipher note) and web searches: no edition or decipherment."
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "sibling key"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Daniel Bourdeau set the goal (solve catalogue 2374).",
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "tools": [
+   "ASF MAP IIIF images",
+   "lang it-quattrocento-tuscan corpus",
+   "lang it-cinquecento 4-gram model",
+   "solve_words.py, solve_homo.py, solve_vc.py, anneal.py, anneal2.py, anneal3.py, solve_skip.py"
+  ],
+  "first_date": "2026-12-09",
+  "last_date": "2026-12-09"
+ },
+ "solution": [
+  {
+   "kind": "access",
+   "what": "Fetch the recto and verso scans and neighbours. ASF and cultura.gov.it timed out for about 15 minutes from curl, both browsers and Google's translate proxy; a retry loop fetched A0000081-86 when the server came back. A QLT=100 FIF fetch at the native 1382 px gave the working image.",
+   "result": "worked",
+   "date": "2026-12-09"
+  },
+  {
+   "kind": "transcription",
+   "what": "Transcribe the seven runs at 5-9x: 41 signs, 12 distinct (runs.tsv, signs.txt). Read the verso address (Giovanni di Cosimo de' Medici) and the inventory entry (1443 mar. 19, n. 40).",
+   "result": "partial",
+   "date": "2026-12-09"
+  },
+  {
+   "kind": "hypothesis",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Apply the 1431 Medici family key (lorenzana1432: 7/3 = a, 8 = o, y = t, 2 = i, C = c ...) to the runs.",
+   "result": "failed",
+   "date": "2026-12-09"
+  },
+  {
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "repeat/pattern analysis"
+   ],
+   "what": "Word-pattern search: each run one Italian word, one sign one letter, candidates from the quattrocento Tuscan corpus (solve_words.py). Run E has no pattern match; without E no key is consistent across all runs.",
+   "result": "failed",
+   "date": "2026-12-09"
+  },
+  {
+   "kind": "solver",
+   "technique": [
+    "exhaustive search"
+   ],
+   "what": "Same search allowing up to three homophone letters (solve_homo.py): no solution.",
+   "result": "failed",
+   "date": "2026-12-09"
+  },
+  {
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "exhaustive search"
+   ],
+   "what": "Digits as vowel homophones and letter signs as consonants, after the 1431 family key (solve_vc.py), several vowel sets and with run B's first sign split off: single runs fit (A = scandalo, trattato) but no consistent key.",
+   "result": "failed",
+   "date": "2026-12-09"
+  },
+  {
+   "kind": "solver",
+   "technique": [
+    "hill climbing",
+    "language-model scoring"
+   ],
+   "what": "Homophonic hill-climb with an Italian 4-gram model and the dots as word breaks, 150 restarts (anneal.py): best -2.00 per character, gibberish.",
+   "result": "failed",
+   "date": "2026-12-09"
+  },
+  {
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "The same hill-climb on shuffled sign order, five runs: -2.12 to -2.16, drifting to strings of i. No usable signal at 41 signs.",
+   "result": "worked",
+   "date": "2026-12-09"
+  },
+  {
+   "kind": "sibling key",
+   "what": "Look for more text in the same signs: MAP inventory vol. 4 pp. 251-255 (letters to Giovanni di Cosimo); docs 35-38 and 43-46 opened. All clear (doc. 35 a short poem); no sibling run, no gloss.",
+   "result": "failed",
+   "date": "2026-12-09"
+  },
+  {
+   "kind": "literature search",
+   "what": "Web searches on the letter, Giovanni di Cosimo's youthful correspondence, Alberti/Tornabuoni names and Florentine private ciphers of the 1440s: nothing on this letter (only Vito 2025, a later diplomatic cipher).",
+   "result": "failed",
+   "date": "2026-12-09"
+  },
+  {
+   "kind": "sibling key",
+   "what": "Matched the hand to MAP V 436 (signed G., 1442), V 444 (1442) and V 513 (G. Macinghi e Jacopo Bini, 20 Mar 1444); V 513 has 24 runs, 122 signs, in the same signs; 436 and 444 are clear. Transcribed V 513 (sibling_v513.tsv).",
+   "result": "partial",
+   "date": "2026-12-09"
+  },
+  {
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "repeat/pattern analysis"
+   ],
+   "what": "Word-pattern search with skipped words on the joint sure runs (solve_skip.py): no consistent key; three runs have no corpus pattern match.",
+   "result": "failed",
+   "date": "2026-12-09"
+  },
+  {
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring",
+    "beam/DP decoding"
+   ],
+   "what": "anneal2.py (4-gram + word frequency) and anneal3.py (free word division by Viterbi segmentation) on the joint text in four models: simple substitution, free homophones, vowel homophones with one sign per consonant, and 2S as one sign. Real text beats shuffled (-539 vs -764) but restarts do not converge and no decode makes sentences.",
+   "result": "failed",
+   "date": "2026-12-09"
+  },
+  {
+   "kind": "crib",
+   "technique": [
+    "crib testing",
+    "contextual inference"
+   ],
+   "what": "X8+28I27 (twice, after clear 'che' and 'ha fatto venire', with 2S3 before it) as 'la figliola': joins egli/el/era/fori but needs 3 and 7 both = a, makes 2374 run A 'la c r a ? a', and annealing the rest with these values fixed reads neither letter. 'Pazzi' for 41227 fails on the frequency of 2.",
+   "result": "failed",
+   "date": "2026-12-09"
+  },
+  {
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "key matching"
+   ],
+   "what": "Compared shapes with the glossed 1431 family page (MAP V 140): a different alphabet; only 3 and 7 (a) and y (t) look alike. Fixing 3=7=a (and y=t) in anneal3.py gives no reading.",
+   "result": "failed",
+   "date": "2026-12-09"
+  },
+  {
+   "kind": "sibling key",
+   "what": "Paged the Macinghi letters in MAP filze V-X (V 576, VI 120, VII 25, VII 320, VIII 104/127/198, IX 44/175, X 141). Only V 576 (8 Apr 1445) has cipher: three runs, 15 signs, after clear 'pigliano per' (sibling_v576.tsv).",
+   "result": "partial",
+   "date": "2026-12-09"
+  },
+  {
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "beam/DP decoding",
+    "language-model scoring"
+   ],
+   "what": "anneal3.py on the joint text with V 576 (178 signs), simple substitution and vowel-homophone models: no reading.",
+   "result": "failed",
+   "date": "2026-12-09"
+  },
+  {
+   "kind": "sibling key",
+   "what": "Visual sweep of MAP V docs 445-610 (163 rectos, contact sheets): the hand recurs in docs 506, 512, 513, 576, 581, 594. V 506 (Giovanni Macinghi, 1444) has about 18 runs, ~110 signs, repeating 41227, 61 41227, gy3T..8227 and +28; the small 3 over 7 is one stacked sign. First reading in sibling_v506.tsv.",
+   "result": "partial",
+   "date": "2026-12-09"
+  },
+  {
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "beam/DP decoding",
+    "language-model scoring"
+   ],
+   "what": "anneal3.py on the joint 287 signs (2374, V 513, 576, 506), simple and vowel-homophone models, four runs: no reading, runs disagree. Hand cribs disse/della/ha fatto for 41227 fail elsewhere.",
+   "result": "failed",
+   "date": "2026-12-09"
+  },
+  {
+   "kind": "crib",
+   "technique": [
+    "crib testing",
+    "simulated annealing"
+   ],
+   "what": "Second reading of V 506 at 5x; crib X3+28 / X8+28I27 = figli / figliola (3=8=i), T+28 = egli, 68227 = villa; annealing the rest with these fixed reads no sentence and makes X3X38 'fifii'.",
+   "result": "failed",
+   "date": "2026-12-09"
+  },
+  {
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Tried the key of the 1478/79 Giovanni Mazzinghi cipher (targets/mazzinghi1478) by shape: same kind of letter-like alphabet but the values do not fit (41227 -> sill?, T+28 -> talm). Web searches found no study of the Macinghi letters.",
+   "result": "failed",
+   "date": "2026-12-09"
+  },
+  {
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "simulated annealing"
+   ],
+   "what": "Letter-shaped signs as plain letters shifted by k (21 shifts), digits free: best -1033 (k=12), worse than the unconstrained model (-930); no shift stands out.",
+   "result": "ruled out",
+   "date": "2026-12-09"
+  },
+  {
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "simulated annealing"
+   ],
+   "what": "Nomenclator hypothesis: dropped the repeated name-like units (61 41227, gy3.., ..8227, 2S3 openings) and annealed the remaining 46 runs: no reading, keys disagree.",
+   "result": "failed",
+   "date": "2026-12-09"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "method": "not solved",
+  "key": "none",
+  "method_basis": "41 signs in seven runs, no key and no sibling text; word-pattern, homophonic and n-gram searches gave no consistent reading, and the n-gram search does not beat shuffled controls.",
+  "contribution": [
+   "none"
+  ],
+  "verification": [
+   "none"
+  ],
+  "gaps": [
+   {
+    "item": "all seven runs (41 signs) and the 24 runs of sibling MAP V 513 (122 signs): no key recovered from the joint text",
+    "blocker": "too-short"
+   }
+  ],
+  "notes": "Attempted, open. Best route: a sibling letter to Giovanni di Cosimo of 1440-45 in the same hand."
+ }
+}
