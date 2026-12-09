@@ -83,7 +83,7 @@ Telegrams in the other keys are listed in their own folders.
 
 ## Transcription doubts
 
-- fifteen doubtful signs of lot 2 (blots, over-strikes, handwriting) - read: as in proofreading_c03.txt; checked: image (Brice Dudout, by eye), decode; ten confirmed, four letters corrected, one over-strike in No. 468 ('cincuenta') left as two superposed signs (the clear f. 27r has 'cincuenta').
+- twelve doubtful signs of lot 2 in this key (q01-q09, q11-q13 of proofreading_c03.txt; blots, over-strikes, handwriting) - read: as in proofreading_c03.txt; checked: image (Brice Dudout, by eye), decode; six confirmed (q01-q03, q05, q06, q08), five corrected (q04, q07, q11-q13), one over-strike in No. 468 (q09, 'cincuenta') left as two superposed signs (the clear f. 27r has 'cincuenta'). Of the fifteen signs in the file, q10 is in Clave No. 2 (leticia1932_clave2) and q14-q15 in Clave No. 1 (No. 359, leticia1932_clave1); over all fifteen: six corrected (q04, q07, q11-q14), one made probable (q15).
 - No. 170 f. 41r k -> x ('encanto llevando') - read: x; checked: image (Brice Dudout), decode, contemporary clear ff. 44r-46r; the frozen held-out transcription keeps k.
 - GARV..2.2.4 doubtful letters marked ? in transcription.txt - read: as in reading.md; checked: image (contributor's agents, 4 Nov 2026), decode; not re-checked in the review (images not reproduced).
 
@@ -102,7 +102,7 @@ open and GARV..2.2.1, 2.3.1, 2.3.2, 2.4.1 as not worked; no other pull request o
   and Diago's No. 306 (2.3.2 f. 92r): 553 words, 547 certain, 6 probable. No. 189 repeats No. 181 (Clave No. 2, leticia1932_clave2)
   word for word; No. 468 agrees with its clear f. 27r (0.983).
 - Not cipher: 2.4.1 ff. 5r, 9r, 20r, 21r (clear).
-- Fifteen doubtful signs proofread by Brice Dudout on 9 Dec 2026 (proofreading_c03.txt).
+- Twelve doubtful signs in this key proofread by Brice Dudout on 9 Dec 2026 (proofreading_c03.txt, q01-q09 and q11-q13; the other three of the fifteen are in Clave No. 2 and Clave No. 1).
 
 ## Maintainer review (9 Dec 2026, round 28)
 
