@@ -32,7 +32,7 @@ The other targets read with this key are not touched by this pull request. The m
 
 ## Prior-Print Check
 
-One web search found no printed edition of the despatch of 18 June 1683. Printed sources were not searched.
+Searched 9 Dec 2026: Google Books full text and archive.org full text for the despatch's distinctive phrases and names (Dörffler with Stallmeister Sapieha, Schwedischen Trouppen, Zierowski, Nostitz, Altona, Karl XI, Warschau). No edition of this despatch found. Dörffler's reports are cited from the archive (RA, Polonica) in Historisk tidskrift 1895, Karolinska förbundets årsbok 1950 and H. Droste, Im Dienst der Krone (2006); Urkunden und Actenstücke zur Geschichte des Kurfürsten Friedrich Wilhelm mentions him in Brandenburg reports. The calendars named in the checker (CSP, Bain, Forbes, Fraknoi, Nuntiaturberichte, Politische Correspondenz) do not cover Swedish despatches from Poland and were not searched.
 
 ## What it says
 
@@ -52,11 +52,11 @@ The clear words of the main hand stand in the lines, are loosely read and are no
 
 ## Transcription doubts
 
-- 170 (R02, 3rd group) - read: 130 (su); checked: image, decode; image (every blind pass read 170), decode (c-la-u-gegen-l > clausul; the clerk's line reads clausul); one-digit slip inside a word, transcription keeps 170
-- 193 (R11, 6th group) - read: 103 (li); checked: image, decode; image (every blind pass read 193), decode (möcht-t-ta-we-r > Littawer; the clerk's line reads Littower); one-digit slip inside a word, transcription keeps 193
-- 131 (R14, 11th group) - read: 231 (ein); checked: image, decode; image (every blind pass read 131), decode (ta > ein); one digit from the value wanted, but the group is a whole word, so it is counted as a hole; transcription keeps 131
-- 37 (R14, 17th group) - read: 38 (y); checked: image, decode; image (every blind pass read 37), decode (ge-s-c-h-re-x > Geschrey); one-digit slip inside a word, transcription keeps 37
-- 47 (R16, 11th group) - read: 77 (de); checked: image, decode; image (every blind pass read 47), decode (und g-m > und dem; the clerk's line reads dem); one-digit slip inside a word, transcription keeps 47
+- 170 (R02, 3rd group) - read: 130 (su); checked: image, decode; image (the frozen majority reading is 170), decode (c-la-u-gegen-l > clausul; the clerk's line reads clausul); one-digit slip inside a word, transcription keeps 170
+- 193 (R11, 6th group) - read: 103 (li); checked: image, decode; image (the frozen majority reading is 193), decode (möcht-t-ta-we-r > Littawer; the clerk's line reads Littower); one-digit slip inside a word, transcription keeps 193
+- 131 (R14, 11th group) - read: 231 (ein); checked: image, decode; image (the frozen majority reading is 131), decode (ta > ein); one digit from the value wanted, but the group is a whole word, so it is counted as a hole; transcription keeps 131
+- 37 (R14, 17th group) - read: 38 (y); checked: image, decode; image (the frozen majority reading is 37), decode (ge-s-c-h-re-x > Geschrey); one-digit slip inside a word, transcription keeps 37
+- 47 (R16, 11th group) - read: 77 (de); checked: image, decode; image (the frozen majority reading is 47), decode (und g-m > und dem; the clerk's line reads dem); one-digit slip inside a word, transcription keeps 47
 - 66 or 67 (R02, 11th group) - read: 67 (be); checked: image, decode; image (readers B, C), decode (unter-s-c-h-ri-e-be-n); probable
 - 64 or 61 (R02, 23rd group) - read: 61 (u); checked: image, decode; image (readers A, B, C), decode (t-ro-u-p-pe-n); probable
 - 40 or 48 (R05, 5th group) - read: 48 (h); checked: image, decode; image (reader A's second reading), decode (da-ma-h-l-s); probable
@@ -80,7 +80,7 @@ Outside this text: the earlier pages of the despatch of 18 June 1683 are open un
 - [x] siblings: `targets/dorffler1682` (two pages) and `targets/dorffler1689` read with the same key; the rest of 19/100-103 is open
 - [x] clear-pages: clear words stand in the lines and the clerk's interlinear decipherment is on the page; compared afterwards
 - [x] known-keys: the original key (Chifferklaver vol. 3, III:20) is the key applied, with two values exchanged (above)
-- [ ] print: one web search, no edition found; printed sources not searched
+- [x] print: Google Books and archive.org full text searched, no edition of the despatch found (see Prior-Print Check)
 - [x] key-rebuild: not needed, the original key reads the cipher
 - [x] retry: the lines where the two blind passes differed were read by a third; two independent AI reviewers read the files against the image
 
