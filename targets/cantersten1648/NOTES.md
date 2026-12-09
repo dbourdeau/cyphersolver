@@ -158,14 +158,19 @@ README, SHA256SUMS).
   604), with no cipher. With the leads vetting (the only cipher of the volume is images 9-12 and 32), nothing else in the
   volume is in this cipher.
 
-The target is finished: both letters read, the key recovered from the interlinear gloss, the open items scattered.
-Written up in round 32.
+Both letters are now over the bar by the count. The target is still **in progress**, for one reason: the repository
+holds only the cipher groups and the clerk's gloss (`D/*.tsv`), not the clear Swedish that runs between the cipher
+passages. The reading files list the cipher words alone ("att Ständerna inthet skola fördiupa sigh ... De Bregi inthet
+låtha honom blifua kong ..."), which do not make sentences without the clear words around them, so no reading text or
+English translation can be built yet (README, "A reading must read"). The next step is a transcription of the clear text
+of 009L-012L and 032R (online, IIIF), then the reading files as running text with the clear words marked, the
+translation and the write-up. While doing so, the seven words counted as holes above should be checked against the
+gloss on the image (his D misreads the gloss in several places).
 
 ## Remaining gaps
 
-- Letter 1 (009_L-012_L): 28 holes of 433 words (19 unread, 9 probable), mostly single nomenclator codes above 115 with no gloss and no second occurrence; the draft gives no value for the name codes (121, 128, 266) - blocker: open-codes
-- The rest of volume I/5/17 (72 images; images 36 and 39 look like the same kind of page) - blocker: not-attempted
-- The clear draft of letter 1 in I/5/18 (R0003212 images 9R-11L, found round 31): it writes the name codes as numbers too, but a full reading of it would settle the seven groups it leaves as punctuation and the supplied words - blocker: not-attempted; needs a reader of the 1648 hand
+- Letter 1 (009_L-012_L): 12 holes of 413 words (round 32): 5 probable, and 7 words the key and the gloss as transcribed do not give (inthet, på, och, är, vänskap, huaruthinan, upskiuta); the gloss over them to be read on the image - blocker: open-codes
+- The clear Swedish between the cipher passages of both letters is not transcribed, so the readings cannot yet be built into sentences and translated - blocker: not-attempted; online (IIIF), the next step before a write-up
 - Transcription not compared with the images by a person beyond one line - blocker: needs-physical-access
 
 ## Escalation
@@ -175,7 +180,7 @@ Written up in round 32.
 - [ ] known keys: DECODE R4160 / R4172 (Chifferklaver, 1648) from the leads record, not opened; no Riksarkivet key volume checked.
 - [ ] print: no edition of these letters searched beyond the repository.
 - [x] sibling key: his blind 1657 Lilliecrona key agrees with the 1648 table on 65 of 69 frequent codes (round 26).
-- [x] drafts: Cantersten's clear draft of 13 Oct 1648 found in I/5/18 (round 31); name codes stay numbers there; seven groups correspond to punctuation.
+- [x] drafts: Cantersten's clear draft of 13 Oct 1648 found in I/5/18 (round 31); round 32: the codes around the spelled names and the groups with no word are nulls (draft and gloss), and the draft gives the bare phrase of 009R lines 11-12.
 - [x] retry: word division and count of both letters by the contributor (PR #1610), counted here: letter 1 405 of 433, letter 2 63 of 64 (round 30).
 
 ## Credits
