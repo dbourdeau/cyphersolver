@@ -6499,6 +6499,14 @@
    "note": "Recovered from the bare cipher of the letter of 4 June 1677 by annealing with a 17th-century German language model and regularised to the shifted grid the annealer's output showed; applied unchanged to the letter of 9 June. Replayed by the project on all 1,716 groups; statistical test on a modern German model: pass."
   },
   {
+   "id": "k-sperling1677",
+   "label": "Göran Sperling's Swedish number table, Malmö 1677-1678 (System 2A): 27-131 in three blocks with a fixed step, 1 or I = och, word codes 170-198, nulls (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Viktor Kvant, with AI agents",
+   "year": 1677,
+   "note": "Rebuilt from the chancery's interlinear decipherments of two other Sperling dispatches in the same volume (R0003390 00028R, 21 Sept 1677; 00354L, 9 June 1678) and applied unchanged to three bare letters. Replayed by the project; statistical test on a modern Swedish model: pass."
+  },
+  {
    "id": "k-manderstrom1768",
    "label": "Christopher Manderström's Swedish syllabary, 1768: 55 three-digit values (row 1-9, column 01-29) in alphabetical order, separators 000 0x0 x0x xxx (key.tsv)",
    "kind": "rebuilt here",
@@ -10793,6 +10801,12 @@
    "note": "recovered from the ciphertext of both letters (4 June the training text, 9 June read with the frozen key); 8 nomenclator values probable"
   },
   {
+   "key": "k-sperling1677",
+   "target": "sperling1677",
+   "how": "rebuilt from",
+   "note": "rebuilt from the glosses of 00028R and 00354L, applied to catalogue 5665, 5666 and 5704; codes 195 and 198 read from context"
+  },
+  {
    "key": "k-manderstrom1768",
    "target": "manderstrom1768",
    "how": "rebuilt from",
@@ -12693,6 +12707,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-fersen1677"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-sperling1677"
   },
   {
    "source": "s-cyphersolver",
