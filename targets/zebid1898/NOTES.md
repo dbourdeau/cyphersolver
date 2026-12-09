@@ -50,7 +50,7 @@ A word broken at a line end (`ا|فناي`, `مق|صد` ...) counts as two words
 - `25 27 64 24 12` (L02) - read: as written; checked: image (contributor, 20x), decode; the cells are clear, and the word still does not construe.
 - `47 61 44 95 22` (L14) - read: as written, with no ب; checked: image (contributor, 20x), decode; the spacing is even, and there is no trace of 26 or 62.
 - 51 (L06, L11) and 15 (L13) - read: 51 and 15; checked: image (contributor, 20x), decode; the digits are clear and have no gloss.
-- The whole transcription - checked: image (contributor only). The Koç image server is refused from the review session, so no digit was checked against the scans by the maintainers.
+- whole transcription (23 lines, 360 groups) - read: transcription_688.txt; checked: image (contributor only), decode; the Koç image server is refused from the review session, so no digit was checked against the scans by the maintainers; the decode builds Ottoman sentences on every line, which leaves little room for misread digits outside the holes
 
 ## Maintainer reviews
 

@@ -6,6 +6,8 @@ summarises the contribution; its files are in `impossiblebearclaw/` (NOTES.md, k
 `protocol/` and `verification/`). The rest of this file records the first session (14 Nov 2026): what the pages are, what was
 tried, what stopped it. Brice Dudout's ten-sheet transcriptions and tests (PR #702) are in `dudout/`.
 
+Sibling (round-31 split, 9 Dec 2026): HPBK 483 and 599 (System B, catalogue 2577), filed by impossiblebearclaw in PRs #1570 and #1613, are read in part in `targets/hpbk1901/` (same table, extended in `key_sysb.tsv`); 688 is a different cipher, written up as `targets/zebid1898/`.
+
 ## System B, 5 Dec 2026 (PR #1317, impossiblebearclaw)
 
 * Key: zero-free reverse-alphabetical letter table, 67 = alif down to 33 = ya (skipping 60, 50, 40; 77 and 87 also alif, 16 and
