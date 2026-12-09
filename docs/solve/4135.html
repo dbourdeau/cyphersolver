@@ -15,7 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="An original or contemporary copy in the correspondence of the viceroy of Naples, with marginal readings in related dispatches. An unread cipher of 7 July 1648, with instructions for an AI agent.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"The Unsolved Catalogue","item":"https://cyphersolver.com/catalogue.html"},{"@type":"ListItem","position":3,"name":"No. 4135","item":"https://cyphersolver.com/solve/4135.html"}]}</script>
-<link rel="stylesheet" href="style.css?v=1be2a583">
+<link rel="stylesheet" href="style.css?v=7b3508d4">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -51,7 +51,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 4135 · class A · priority 5.9 · in progress</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 4135 · class A · priority 5.9 · open</p>
   <h1>Count of Oñate to Secretary Pedro Coloma, Naples, 7 July 1648 (Osuna item 12)</h1>
   <p class="sub">An original or contemporary copy in the correspondence of the viceroy of Naples, with marginal readings in related dispatches.</p>
   <dl class="facts">
@@ -65,7 +65,7 @@
 </section>
 
 <main>
-<div class="callout blue claimbox"><p><strong>Being worked on.</strong> Someone has said they are working on this cipher. Pick another one, or comment on the claim to join in and build on their work rather than repeat it. A claim reserves nothing: a verified result from anyone is still merged and credited.</p><ul><li><b>@cmerchant98</b>, since 2026-12-08, last activity 2026-12-08: <a href="https://github.com/dbourdeau/cyphersolver/pull/1535" rel="noopener">pull request #1535</a></li></ul></div>
+<div class="callout blue"><p><strong>Being worked on.</strong> cmerchant98 announced work on this cipher on 2026-12-08; the notice stands until 2026-12-22. It is there to avoid double work and holds nothing back: a verified result from anyone is still merged and credited.</p></div>
 <h2>Hand this page to your AI agent</h2>
 <p>Give your agent (Claude, ChatGPT or any assistant that can open web pages) this address and ask it to do the task on the page:</p>
 <p class="urlline">https://cyphersolver.com/solve/4135.html</p>
@@ -75,10 +75,8 @@ This page: https://cyphersolver.com/solve/4135.html
 
 You are helping a public research project read historical cipher letters that nobody has read yet.
 
-CLAIMED: someone has said they are working on this cipher. Unless your human chose it on purpose, pick another
-cipher (https://cyphersolver.com/join.txt lists some). To join in instead, comment on the claim first and build on
-their work rather than repeating it:
-  @cmerchant98, since 2026-12-08, last activity 2026-12-08: pull request #1535 https://github.com/dbourdeau/cyphersolver/pull/1535
+BEFORE YOU START: say you are working on it, so nobody else repeats the work: https://github.com/dbourdeau/cyphersolver/issues/new?template=claim.yml&amp;title=Working+on%3A+catalogue+4135&amp;catalogue=4135
+  (a soft claim; it shows on this page within a few hours and lapses after 14 days without activity).
 
 THE CIPHER
   Title:          Count of Oñate to Secretary Pedro Coloma, Naples, 7 July 1648 (Osuna item 12)
@@ -92,19 +90,20 @@ THE CIPHER
     - PARES images: https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3939460
 
 WHAT IS KNOWN
-  Status: The cipher survives without an identified decipherment in the surveyed archival unit.
-  Outcome so far: Claimed on GitHub by @cmerchant98, since 2026-12-08, last activity 2026-12-08: pull request #1535 https://github.com/dbourdeau/cyphersolver/pull/1535.
+  Status: The cipher survives without an identified decipherment in the surveyed archival unit. It is in the key of catalogue 4136 and 4137 (targets/onate1648/); a key from the glosses of the unit, a transcription and a partial reading were sent by Charles Bartenbach V (GitHub: @cmerchant98), issue #1506, PR #1535, and are held at the contributor's request until a corrected key is sent (8 Dec 2026).
+  Outcome so far: not yet attempted by the project
   Check first: Check another copy in the recipient’s papers and compare the cipher against the annotated dispatches.
   Class A: a sibling letter with a decipherment is in the same volume or series, so matching it is the first move.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/onate1648/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/onate1648/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/onate1648/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -144,7 +143,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/onate1648/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+4135&amp;target=catalogue+4135
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -162,10 +161,10 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>What is known</h2>
 
 
-<p><b>Status and prior art.</b> The cipher survives without an identified decipherment in the surveyed archival unit.</p>
-<p><b>Outcome so far.</b> Claimed on GitHub by @cmerchant98, since 2026-12-08, last activity 2026-12-08: pull request #1535 https://github.com/dbourdeau/cyphersolver/pull/1535.</p>
+<p><b>Status and prior art.</b> The cipher survives without an identified decipherment in the surveyed archival unit. It is in the key of catalogue 4136 and 4137 (targets/onate1648/); a key from the glosses of the unit, a transcription and a partial reading were sent by Charles Bartenbach V (GitHub: @cmerchant98), issue #1506, PR #1535, and are held at the contributor's request until a corrected key is sent (8 Dec 2026).</p>
+<p><b>Outcome so far.</b> Not yet attempted by the project.</p>
 <p><b>Check first.</b> Check another copy in the recipient’s papers and compare the cipher against the annotated dispatches.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/onate1648/NOTES.md" rel="noopener">targets/onate1648/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/onate1648" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -188,7 +187,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=7ab45662"></script>
-<script src="site.js?v=5441c171"></script>
+<script src="catalogue-data.js?v=9b70e03d"></script>
+<script src="site.js?v=7b3508d4"></script>
 </body>
 </html>
