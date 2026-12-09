@@ -1,7 +1,7 @@
 # Herman Wrangel to Gustav II Adolf, 20 August 1628: six unglossed cipher lines in a German letter from the Prussian campaign (catalogue 5304)
 
-Status: in progress (finished as read in part, 23 of 25 cipher words; the write-up is owed: page, ledgers and claims
-review were not done in round 29)
+Status: read in part (23 of 25 cipher words, 0.92; key recovered based on adjacent plaintext); written up 9 Dec 2026
+(docs/wrangel1628.html; claims review owed)
 
 Stockholm, Riksarkivet, *Skrivelser till Gustav II Adolf*, SE/RA/1133/1133.07/34, fol. 56r-v (image series R0002229,
 Public Domain Mark), images 334 right and 335 left. Viewer: https://sok.riksarkivet.se/bildvisning/R0002229_00334;
@@ -78,6 +78,6 @@ folder or PR for the item on 9 Dec 2026.
   over it not certain; the sense wants o (17, 19 or 21); counted as a hole.
 - 36 in line 4 (*einten*) - read: 36 (e); checked: image, decode; clearly 36 on the image; the sense wants h (60, 62, 63);
   a writer's slip, counted as a hole.
-- 94·98 in line 5 (*hulle*) - read: 94 98 (his); checked: image; the second group looks like 94 on the image; both are l,
+- 94·98 in line 5 (*hulle*) - read: 94 98 (his); checked: image, decode (94 and 98 are both l); the second group looks like 94 on the image; both are l,
   no change to the text.
 - 70 in line 4 (*in einer*) - read: 70 (i); checked: image, decode; the 7 is open at the top; i by the sense and the key.
