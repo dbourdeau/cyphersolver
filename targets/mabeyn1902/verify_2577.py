@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Standalone Zero-Dependency Reproducibility & Integrity Verifier for Catalogue No. 2577 (mabeyn1902)."""
+"""Standalone Zero-Dependency Reproducibility & Integrity Verifier for Catalogue No. 2577 (mabeyn1902, Stage 09)."""
 from __future__ import annotations
 
 import hashlib
@@ -12,7 +12,7 @@ TEXT_EXTS = {".md", ".txt", ".tsv", ".json", ".py", ".sha256"}
 MEDIA_EXTS = {".tif", ".tiff", ".png", ".jpg", ".jpeg", ".webp", ".bmp", ".gif", ".pdf"}
 FORBIDDEN_AI_RE = re.compile(r"\b(antigravity|neon|flash_lite|claude|opus|sonnet|gpt-4|gpt-5|chatgpt)\b", re.I)
 SHEET_SHIFTS = {'HPBK_550': ('E2', 18), 'HPBK_595': ('E1', 0)}
-EXPECTED_EXTRA_TX = {'transcription_483.txt': 247, 'transcription_599.txt': 200}
+EXPECTED_EXTRA_TX = {'transcription_483.txt': 247, 'transcription_599.txt': 196}
 EXPECTED_EXTRA_KEYS = ['key_sysb.tsv']
 EXPECTED_ADJ = ['adjacent_plaintext_766_and_600.md', 'adjacent_plaintext_1282_725_748.md']
 
@@ -105,6 +105,7 @@ def main() -> int:
         assert len(btoks) == exp_n, f"{fn} token count mismatch: {len(btoks)} != {exp_n}"
     print(f"  [PASS] Companion transcriptions verified ({EXPECTED_EXTRA_TX}).")
 
+    # Strict #1592 hole-parity check: BOTH open-code words AND corrected/supplied words ([ق>ك], [محل>اولنه], [ن], [و>ن]) count as holes!
     prof = json.loads((HERE / "profile.json").read_text(encoding="utf-8"))
     rmd = (HERE / "reading.md").read_text(encoding="utf-8")
     tot_w = tot_h = 0
@@ -114,16 +115,16 @@ def main() -> int:
         for seg in re.findall(r"⟦([^⟧]+)⟧", ln):
             for w in seg.split():
                 tot_w += 1
-                if "[?" in w:
+                if "[" in w or "]" in w or "?" in w:
                     tot_h += 1
     read_texts = [t for t in prof["outcome"]["texts"] if t.get("state") in ("read", "read in part")]
     prof_w = sum(t["cipher_words"] for t in read_texts)
     prof_h = sum(t["holes"] for t in read_texts)
     assert tot_w == prof_w and tot_h == prof_h, f"Hole/word parity mismatch: reading=({tot_w},{tot_h}) vs profile=({prof_w},{prof_h})"
-    assert abs(prof["outcome"]["fraction_read"] - 0.9572) < 1e-6, "Whole-target outcome.fraction_read mismatch"
+    assert abs(prof["outcome"]["fraction_read"] - 0.9351) < 1e-6, "Whole-target outcome.fraction_read mismatch"
     assert prof["outcome"]["fraction_read_unit"] == "words", "fraction_read_unit must be 'words'"
     assert prof["outcome"]["codes_open"]["open"] == 8, f"Distinct open symbol count mismatch: {prof['outcome']['codes_open']['open']} != 8"
-    print(f"  [PASS] reading.md word/hole parity ({tot_w - tot_h}/{tot_w} = {prof['outcome']['fraction_read']:.4f} words) & distinct codes_open.open ({prof['outcome']['codes_open']['open']}) verified.")
+    print(f"  [PASS] reading.md strict #1592 hole parity ({tot_w - tot_h}/{tot_w} = {prof['outcome']['fraction_read']:.4f} words, incl. editorial corrections/supplies) & distinct codes_open.open ({prof['outcome']['codes_open']['open']}) verified.")
 
     rj = json.loads((HERE / "replay.json").read_text(encoding="utf-8"))
     assert rj["words"]["silent"] == 0 and rj["words"]["dropped"] == 0

@@ -32,7 +32,7 @@ Both `HPBK 725` and `HPBK 748` preserve the complete contemporary clear decipher
 | Code | Gloss / Fair Copy | Sheet(s) | Status |
 |---|---|---|---|
 | `79` | `تبليغ` | `483 L19`, `hpbk1896`, `1282` | anchored |
-| `84` | `اجرا` | `599 L07`, `hpbk1896`, `725/748` | anchored |
+| `82` | `اجرا` *(20x confirms pencil `82`, glossed `اجرا`; `hpbk1896` has `82=ايفا`, `84=اجرا`)* | `599 L07`, `725/748` | anchored |
 | `112` | `نصيحت` | `599 L07`, `725/748` | anchored |
 | `122` | `ولايت` | `599 L01`, `hpbk1896`, `725/748` | anchored |
 | `154` | `شقي معهود` | `599 L03`, `hpbk1896`, `725/748` | anchored |
@@ -40,10 +40,14 @@ Both `HPBK 725` and `HPBK 748` preserve the complete contemporary clear decipher
 | `171` | `اسايش` | `599 L01`, `hpbk1896`, `725/748` | anchored |
 | `255` | `حيمه` (*Hayme* coffee) | `483 L04`, `1282` | anchored |
 | `258` | `وابور` | `483 L16`, `1282` | anchored |
-| `395` | `يمن` | `599 L01 & L07`, `hpbk1896`, `725/748` | anchored |
+| `245` | `يمن` *(20x confirms pencil `٢٤٥` twice on `599 L01 & L07`, matching `bdudout`)* | `599 L01 & L07`, `725/748` | anchored |
 | `511` | `استكمال` | `599 L02`, `725/748` | anchored |
 | `578` | `تسليم` | `483 L16`, `1282` | anchored |
 | `641` | `محل` | `483 L17`, `hpbk1896`, `1282` | anchored |
 | `668`–`695` | `ده, دن, نك, نه, له, ايله, ايچون, سنك, سيله, سندن, لر, لره` | `483`, `599`, `hpbk1896` | anchored |
-| `741` | `اولنه` | `483 L16`, `hpbk1896`, `1282` | anchored |
 | `69, 711, 765, 778` | *(conflicting / unglossed)* | `483 L08/L16/L18`, `599 L12` | **open** |
+
+### Stage 09 20x Paleographic Audit Notes (`483 L08/L16` & `599 L12`)
+- **`HPBK 483 L16` (`578 641 711 258`):** 20x zoom directly comparing `L16` token 2 with `L17` (`641 = محل`) proves the pencil digits on `L16` are genuinely **`641`** (`741 -> 641` telegraphist slip). The receiving clerk initially glossed `641` as `محل`, struck through `محل`, and wrote `اولنه` above it, followed by `711` glossed `جق`.
+- **`HPBK 483 L08` (`765 711 {اولوب}`):** 20x zoom shows `765` with struck-through `قونوب` and `711` with `قونيلـ`/`قونمه` before pencil `{اولوب}` — conflicting directly with `711 = جق` on `L16` and with `hpbk1896`'s `711 = مرسول عرضي` (10x). Both `765` and `711` remain transparently open.
+- **`HPBK 599 L12` (`778`):** 20x zoom confirms sharp pencil `٧٧٨` (`778`, distinct from curved `٦` in `669` directly below it) with zero clerk gloss (independently confirmed by `bdudout`) and nothing between `درسعادت` and `و ياخود` in `HPBK 725`. Kept transparently open `[?778]` (possible unglossed telegraph slip for `668 = ده` or System B separator/null).
