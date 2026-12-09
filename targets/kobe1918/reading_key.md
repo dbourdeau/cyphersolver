@@ -44,6 +44,6 @@ Glasgow Post, Scotland, of unknown date. Frazer.
 
 ## Count
 
-111 code words: 100 number groups, 8 date-time words, and K3's two spelled groups *lilum* and *eo*, one word each
+111 code words: 100 number groups, 9 date-time words, and K3's two spelled groups *lilum* and *eo*, one word each
 (K1 28, K2 31, K3 5, K4 28, K5 19). Read 109; holes 2 (K3 *lilum*, read only as THYS, and *eo*): 0.982. K1, K2, K4
 and K5 have no hole; K3 reads 3 of 5, within the short-text floor (fewer than 40 cipher words, at most 2 holes).
