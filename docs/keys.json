@@ -6489,6 +6489,14 @@
    "by": "Viktor Kvant, with AI agents",
    "year": 1677,
    "note": "Recovered from the bare cipher of the letter of 4 June 1677 by annealing with a 17th-century German language model and regularised to the shifted grid the annealer's output showed; applied unchanged to the letter of 9 June. Replayed by the project on all 1,716 groups; statistical test on a modern German model: pass."
+  },
+  {
+   "id": "k-manderstrom1768",
+   "label": "Christopher Manderström's Swedish syllabary, 1768: 55 three-digit values (row 1-9, column 01-29) in alphabetical order, separators 000 0x0 x0x xxx (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Viktor Kvant, with AI agents",
+   "year": 1768,
+   "note": "Rebuilt from the contemporary interlinear gloss on Riksarkivet K 370, image 00040; replayed by the project on every group (every difference marked); statistical test underdetermined (162 tokens)."
   }
  ],
  "links": [
@@ -10643,6 +10651,12 @@
    "target": "fersen1677",
    "how": "rebuilt from",
    "note": "recovered from the ciphertext of both letters (4 June the training text, 9 June read with the frozen key); 11 nomenclator values probable"
+  },
+  {
+   "key": "k-manderstrom1768",
+   "target": "manderstrom1768",
+   "how": "rebuilt from",
+   "note": "rebuilt from the gloss written under every cipher line; two writer's slips and one group not in the table (827)"
   }
  ],
  "sources": [
@@ -12454,6 +12468,10 @@
   },
   {
    "key": "k-fersen1677"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-manderstrom1768"
   }
  ],
  "unlinked": {
