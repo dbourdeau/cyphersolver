@@ -34,12 +34,12 @@
     "by": "llm from images",
     "source": "Riksarkivet IIIF full-size images (public domain mark)",
     "image_quality": "good",
-    "notes": "Two blind AI readers, adjudicated by the contributor (his agreement figures in NOTES); cipher tokens counted here from the CT lines of his line-by-line file (nulls and stray letters included). Not compared with the image here."
+    "notes": "Two blind AI readers, adjudicated by the contributor (his agreement figures in NOTES). Every cipher line compared with the full-size IIIF image here (round 31, 9 Dec 2026): 5519 the five lines of 00008L, 5517 the five lines of 00013R, 5518 the nineteen lines of 00016L; all agree group for group, the seven doubts of his readers settled as he has them."
    }
   },
   {
    "id": "catalogue_5517",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Stockholm, Riksarkivet, Kollegiers m.fl., landshövdingars, hovrätters och konsistoriers skrivelser till Kungl. Maj:t, Skåne, Halland och Blekinge, SE/RA/1134/12/1/9 (image series R0003391), images 00013R-00014L (cipher on 13R)",
    "date": "1678-07-11",
    "year": 1678,
@@ -68,7 +68,7 @@
     "by": "llm from images",
     "source": "Riksarkivet IIIF full-size images (public domain mark)",
     "image_quality": "good",
-    "notes": "Two blind AI readers, adjudicated by the contributor (his agreement figures in NOTES); cipher tokens counted here from the CT lines of his line-by-line file (nulls and stray letters included). Not compared with the image here."
+    "notes": "Two blind AI readers, adjudicated by the contributor (his agreement figures in NOTES). Every cipher line compared with the full-size IIIF image here (round 31, 9 Dec 2026): 5519 the five lines of 00008L, 5517 the five lines of 00013R, 5518 the nineteen lines of 00016L; all agree group for group, the seven doubts of his readers settled as he has them."
    }
   },
   {
@@ -102,7 +102,7 @@
     "by": "llm from images",
     "source": "Riksarkivet IIIF full-size images (public domain mark)",
     "image_quality": "good",
-    "notes": "Two blind AI readers, adjudicated by the contributor (his agreement figures in NOTES); cipher tokens counted here from the CT lines of his line-by-line file (nulls and stray letters included). Not compared with the image here."
+    "notes": "Two blind AI readers, adjudicated by the contributor (his agreement figures in NOTES). Every cipher line compared with the full-size IIIF image here (round 31, 9 Dec 2026): 5519 the five lines of 00008L, 5517 the five lines of 00013R, 5518 the nineteen lines of 00016L; all agree group for group, the seven doubts of his readers settled as he has them."
    }
   }
  ],
@@ -150,7 +150,7 @@
    "Google Gemini through Google Antigravity (transcription and text analysis), with the contributor's own Python scripts (his statement, issue #1562, 9 Dec 2026); maintainer review and replays by Claude (AI agent) for Daniel Bourdeau, round 28"
   ],
   "first_date": "2026-12-09",
-  "last_date": "2026-12-10"
+  "last_date": "2026-12-09"
  },
  "solution": [
   {
@@ -199,9 +199,85 @@
     "key matching"
    ],
    "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 363 tokens, 123 types, sv-modern order 4: reading -2.35 per letter; random keys -5.949 (z 16.3); key annealed onto shuffled ciphertext best -2.807 (mean -2.85, z 17.4); annealer on the real text -2.743. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "transcription",
+   "what": "Every cipher line of the three letters compared with the full-size Riksarkivet images (R0003391 00008L 5 lines, 00013R 5 lines, 00016L 19 lines): all 366 groups agree with the contributor's transcription; his readers' seven doubts (147/144, 130/180, 10 17/60 47, 110/120, 47/44, 37/97, 137/134) read as he has them. 00016L line 13 shows conser-a written with no gap (writer's omission).",
+   "technique": [
+    "other"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "access",
+   "what": "Codes 189 and 207 sought in the sibling material: Bonde's key in bonde1676/key.tsv and the glossed leaves 00019L and 00020R have no codes 180-240 with a value; images 00014 and 00015 of R0003391 carry clear postscripts, not cipher; the volume thumbnails show no other copy of 5518. Not found.",
+   "technique": [
+    "other"
+   ],
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Key applied to the contributor's transcriptions of the glossed leaves 00019L (17 July 1678) and 00020R (24 July 1678): the output follows the chancery gloss line by line (försöria oss medh all nödtorft, landskronåochhel-singiorg under \"Landscrona och Helsingborg\", incommodera eller hindra), with scattered transcription slips.",
+   "technique": [
+    "key matching"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Texts built (build_texts.py: key.tsv, transcriptions, decryptions, readings; his conser{+v}era written cons[erv]era, three letters wanting); key replay reproduces the readings with every difference marked (docs/_replay.py, 66 of 67 words exact). Count: 5519 10 of 10, 5517 15 of 15, 5518 42 of 45 (93.3%).",
+   "technique": [
+    "key matching"
+   ],
+   "result": "worked"
   }
  ],
  "outcome": {
+  "validation": {
+   "date": "2026-12-09",
+   "model": "sv-modern",
+   "file": "validation.tsv",
+   "tokens": 363,
+   "types": 123,
+   "tokens_per_type": 2.95,
+   "score": -2.35,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -5.949,
+     "sd": 0.221,
+     "max": -5.243,
+     "z": 16.3,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.85,
+     "sd": 0.029,
+     "max": -2.807,
+     "z": 17.4,
+     "p": 0.1429
+    }
+   },
+   "power": -2.743,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.35; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.743"
+  },
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
@@ -212,7 +288,8 @@
    "key recovered"
   ],
   "verification": [
-   "none"
+   "statistical test",
+   "key confirms"
   ],
   "provenance": "contributed",
   "fraction_read": 0.957,
@@ -243,21 +320,91 @@
    {
     "item": "Codes 189 and 207 before \"2000 tunnor miöl\" (5518)",
     "blocker": "open-codes",
-    "detail": "Bonde's table has no word codes in this range in bonde1676/key.tsv"
+    "detail": "not in the Bonde key (bonde1676/key.tsv and the contributor's reconstruction have no codes 180-240), not on the glossed leaves 00019L and 00020R; they occur nowhere else in the three letters"
    },
    {
-    "item": "`conser{+v}era` in 5518",
+    "item": "cons[erv]era (his conser{+v}era) in 5518",
     "blocker": "illegible",
-    "detail": "the writer wrote another number; the rebuilt key does not qualify for the one-digit rule"
-   },
-   {
-    "item": "Transcription not compared with the images here",
-    "blocker": "not-attempted"
-   },
-   {
-    "item": "Other Sperling letters of July-October 1678 in R0003391 in the same table",
-    "blocker": "not-attempted"
+    "detail": "checked on 00016L line 13: the seven groups 36 151 20 110 66 89 148 are written plainly with no gap; the writer left out three letters, and no second copy was found"
    }
-  ]
+  ],
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading_5519.txt, reading_5517.txt, reading_5518.txt, cipher words outside ⟨⟩, the figure 2000 counted as a word: 5519 10 of 10, 5517 15 of 15, 5518 42 of 45; the codes [?189], [?207] and cons[erv]era are holes. 67 of 70 in all.",
+  "codes_open": {
+   "open": 2,
+   "total": 2,
+   "tokens_open": 2
+  },
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "catalogue_5519",
+    "label": "Catalogue 5519, Malmö, 4 July 1678 (00008L, copy)",
+    "transcription": "transcription_5519.txt",
+    "decryption": "decryption_5519.txt",
+    "reading": "reading_5519.txt",
+    "translation": "translation_5519.txt",
+    "language": "sv",
+    "state": "read",
+    "clear_markup": "⟨⟩",
+    "read_share": 1.0,
+    "floor_used": false,
+    "summary": "Reports from the enemy side that Bohus has surrendered from famine, which Sperling hopes is not so: \"contrarium hoppas och önskas\".",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude (AI agent), maintainer write-up sweep round 31",
+     "date": "2026-12-09",
+     "note": "Every letter from the key; joins the clear text on both sides into one sentence (\"wille de medh wisshet föregifwa, Båhus för hungersnöd skal vara öfvergångit\").",
+     "reader_kind": "model",
+     "independent": false
+    }
+   },
+   {
+    "doc": "catalogue_5517",
+    "label": "Catalogue 5517, Malmö, 11 July 1678 (00013R)",
+    "transcription": "transcription_5517.txt",
+    "decryption": "decryption_5517.txt",
+    "reading": "reading_5517.txt",
+    "translation": "translation_5517.txt",
+    "language": "sv",
+    "state": "read",
+    "clear_markup": "⟨⟩",
+    "read_share": 1.0,
+    "floor_used": false,
+    "summary": "Correspondence grows very hard because the enemy watches the roads everywhere, so Sperling must use all manner of different routes.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude (AI agent), maintainer write-up sweep round 31",
+     "date": "2026-12-09",
+     "note": "Every letter from the key; two coherent sentences joined to the clear text (\"Derföre måste jagh nu bruka alehanda och åtskilige vägar\").",
+     "reader_kind": "model",
+     "independent": false
+    }
+   },
+   {
+    "doc": "catalogue_5518",
+    "label": "Catalogue 5518, Malmö, 13 July 1678 (00016L, doublet)",
+    "transcription": "transcription_5518.txt",
+    "decryption": "decryption_5518.txt",
+    "reading": "reading_5518.txt",
+    "translation": "translation_5518.txt",
+    "language": "sv",
+    "state": "read in part",
+    "clear_markup": "⟨⟩",
+    "read_share": 0.933,
+    "floor_used": false,
+    "summary": "Why the 2,000 barrels of flour the King ordered milled could not be ready (the order never arrived, and calm weather stopped the mills), the harvest due in about fourteen days, and the priests unreliable and helping the enemy.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude (AI agent), maintainer write-up sweep round 31",
+     "date": "2026-12-09",
+     "note": "Coherent Swedish joined to the clear text throughout; every letter from the key except the three wanting in cons[erv]era; codes 189 and 207 unread.",
+     "reader_kind": "model",
+     "independent": false
+    }
+   }
+  ],
+  "notes": "Issue #1568 and PR #1610 by Viktor Kvant (Precatio). Round 31 (9 Dec 2026): all three transcriptions compared with the images, the key applied to the glossed leaves 00019L and 00020R, texts built and replayed; written up as read in part (5519 and 5517 read; 5518 42 of 45, with two codes no gloss gives and a word the writer left short)."
  }
 }
