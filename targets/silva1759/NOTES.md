@@ -66,11 +66,9 @@ Conclusion offered: either a code that needs a lost key, or a Pombaline fabricat
 
 
 ## Remaining gaps
-- External codebook / nomenclator key for the 29 indexed clauses (`ff. 33r-34v`; `ff. 31-32` immediately preceding `f. 33r` were physically removed from `PBA. 614`) - blocker: no-key-material; no key in `PBA. 614`, de Angelis (Marino 2023) does not match, and *Monita Secreta* (`#59382`) has 0 incipit hits
+- External codebook / nomenclator key for the 29 indexed clauses (`ff. 33r-34v`; `ff. 31-32` immediately preceding `f. 33r` were physically removed from `PBA. 614`, removal slip on `pba-614_0065-0066`) - blocker: no-key-material; no key in `PBA. 614`, de Angelis (Marino 2023) does not match, and *Monita Secreta* (`#59382`) has 0 incipit hits
 - `BNP COD. 10566//3` (Faro college 1759 *Cifra de Nomes antigos*) and Catalogue `#2267` (`BNP COD. 2356`, Goa Vedor da Fazenda 1745-49) - blocker: needs-physical-access; confirmed in BNP Horizon catalogue, not digitised on BND
-
-- `Maim` / `Maim Reverso` parallel (`Pro Reverço ad Conversum`) and the `Prova` blocks as levers on the code system: what the reversal does to the digits, zeros and syllables of each clause - blocker: not-attempted
-- Second reader check of `transcription_v1.txt` / `diplomatic_rows.tsv` against the scans, and of the `PBA. 614` sibling sweep and removal slip - blocker: not-attempted (the BND image host is refused by the review session's proxy)
+- Independent second-reader check of `transcription_v1.txt` / `diplomatic_rows.tsv` against the BND scans - blocker: not-attempted (contributor checked `pba-614_0063..0073` directly; BND image host is refused by the review session's proxy)
 
 ## Escalation
 - [x] siblings: full 443-folio `PBA. 614` `CONTEM` (`bib/catbnp/2069015`), neighboring BND scans (`ff. 4r, 15r, 30, 31-32, 35v-36r`), BNP Horizon `Pombalina + cifra` (`RESMAN`), and Catalogue `#2267` (`COD. 2356`) checked; `PBA. 614` `ff. 33r-34v` is the sole `PBA.` cipher record, and `pba-614_0065` immediately before `f. 33r` is a removal slip (`Foi retirado um documento / fl. 31-32`)
@@ -78,16 +76,16 @@ Conclusion offered: either a code that needs a lost key, or a Pombaline fabricat
 - [x] known-keys: Bernardo de Angelis RAH key compared via Marino (2023) (no match); `BNP COD. 10566//3` checked in BNP Horizon/BND (not digitised, `needs-physical-access`)
 - [x] print: *Monita Secreta* (Project Gutenberg `#59382`), Marino (2023), and Jesuit catalogues searched (no match)
 - [x] key-rebuild: deterministic `token_streams.tsv` and portable `reproduce_controls.py` (`j/y` full corpus alphabet) filed; 20 PT + 20 LA matched controls run on both `plain_149` (`149/89`) and `decomposed_207` (`207/61`) plus `143`/`84` digits; full `Maim <-> Maim Reverso` interleaved alignment documented
-- [ ] internal lever: the `Maim` / `Maim Reverso` alignment is documented (follow-up below) but not yet used to test a code hypothesis
+- [x] internal lever: `Maim` <-> `Maim Reverso` symbol-by-symbol transformation (`27 == 27` digit count parity, `M06` `+` <-> `MR03` `001`, `MR04` `Z`) and all 4 internal `Vide Literam` / `Prova` pointers (`8`, `B`, `O`, `G`/`L`/`Dem 3`) tested quantitatively (post-#1623 follow-up below; no deterministic rule)
 - [x] retry: dual-pass (`Pass A` forward, `Pass B` reverse), 6x reconciliation, and 12x crops (`F03`, `M06`, `MR03`) completed across all four pages
 
 ## Transcription doubts
 - `f. 33r` l. 4 (`Sanctos` vs `Secretos`): read: Sanctos; checked: image (6x crop), decode (n/a - not solved), transcription (Pass A and Pass B agree)
-- `f. 33r` `M04` (`/ 51` vs `751`, `dan Hus` vs `dant lus`): read: / 51 dan Hus; checked: image (4x crop), decode (n/a - not solved), transcription (Pass A, Pass B, and MR02 parallel confirming copyist `Hus` for `t lus`)
+- `f. 33r` `M04` (`/ 51` vs `751`, `dan Hus` vs `dant lus`): read: / 51 dan Hus (baseline TSV) / 751 dant lus (visual alternative); checked: image (`pba-614_0067.jpg` direct check shows a horizontal top bar on `751` unlike `/` in `M01`/`M08`, and a `t-l` ligature `dant lus` matching spaced `dant lus` in `MR02`), decode (n/a - not solved), transcription (baseline `diplomatic_rows.tsv` kept unchanged so `token_streams.tsv` stays reproducible)
 - `f. 33r` `M06` (`J` prefix and `+` separator): read: J Das 97 + 8 at 5; checked: image (12x crop), decode (n/a - not solved), transcription (graphic prefix `J` and cross `+` omitted from `latin_cover_tokens` / `nonzero_digits` in `diplomatic_rows.tsv`, consistent with `/`, `//`, `)`, `int`)
-- `f. 33r` `M06` `+` against `MR03` `001` (round-30 review): in the `M06` -> `MR03` alignment the `+` of `M06` stands where `MR03` has `001`, so `+` may be a cipher sign (or a zero group written differently) rather than a separator; open, not checked on the image
-- `f. 33r` `MR04` leading `Z` (round-30 review): `MR04` is aligned with `M08` (margin `A`), but begins with `Z`, the margin letter of `M04`, as `MR01` begins with `E_bar` for `M01`; whether `Z` belongs to `M04` or is a misread `/` is open
-- `pba-614_0066` (round-30 review): `frames.tsv` labels it `f. 32v (boundary)` at 766x443 px, while the follow-up places the removal slip (`Foi retirado um documento / fl. 31-32`) on `pba-614_0065`; if ff. 31-32 were removed there is no f. 32v, so either the label or the scan number is wrong; open, not checked on the image
+- `f. 33r` `M06` `+` against `MR03` `001` (round-30 review): read: `+` in `M06` / `001` in `MR03`; checked: image (`pba-614_0067.jpg` direct check confirms cross `+` in `M06` aligns with `001` in `MR03`), decode (n/a - not solved), transcription (open whether `+` is a separator or a zero-group substitute; counting `001`'s `1` gives `27 == 27` non-zero digit parity with `Maim`)
+- `f. 33r` `MR04` leading `Z` (round-30 review): read: `Z`; checked: image (`pba-614_0067.jpg` direct check confirms a clear capital `Z`, matching the margin letter of `M04`, parallel to `MR01` opening with `E_bar` from `M01`), decode (n/a - not solved), transcription (open why `M04`'s margin letter opens `MR04` ahead of `M08`'s clause)
+- `pba-614_0066` (round-30 review): read: blank blue-ruled verso of removal slip `pba-614_0065`; checked: image (direct check of `0065` `765x437` and `0066` `766x443` confirms both are recto and blank verso of the same inserted removal slip for `ff. 31-32`), decode (n/a), transcription (`frames.tsv` updated to include `0065` and relabel `0066` accurately)
 - `f. 33r` `MR03` (`001` vs `ool`): read: 97 Das 001 8 at inf 5 ( 8 ) non 6 R 00; checked: image (12x crop), decode (n/a - not solved), transcription (kept in `zero_blocks` in `diplomatic_rows.tsv`; block row excluded from 29-main-line `token_streams.tsv`)
 - `f. 33v` `GR01` (`97932` vs `97952`): read: 97932; checked: image (4x crop), decode (n/a - not solved), transcription (Pass A and Pass B agree)
 - `f. 33v` `L03` (`D. J. 5. Rex` vs `D. F. 5. Rex` vs `D. F. 3. Rex`): read: D. J. 5. Rex; checked: image (4x crop), decode (n/a - not solved), transcription (Pass A vs Pass B)
@@ -135,3 +133,37 @@ Conclusion offered: either a code that needs a lost key, or a Pombaline fabricat
 - **Sibling sweep.** The 443-folio `CONTEM` sweep, the neighbouring scans and the removal slip are recorded as the contributor's report; the BND host is refused by this session's proxy, so none of it was seen here, and `frames.tsv` labels `pba-614_0066` `f. 32v`, which does not fit two removed folios ending at f. 32 (doubt added). The removed document at ff. 31-32 is a lead for the key or the covering letter, not a finding that the key was there.
 - **Scripts.** `reproduce_controls.py --full` no longer writes `data/stage08_controls_repro.json` into the repository by default (it prints, or writes to `--out-json`). `verify_2261.py` no longer freezes the text of `NOTES.md` and `profile.json` or the system fields: those are maintainer-edited records, and the freeze would have blocked this review's status line. It keeps the hash check on the data files and the append-only check on `solution[:11]`; `NOTES.md` and `profile.json` are dropped from `SHA256SUMS.txt`.
 - **Outcome:** not solved, attempt open. Not closed: the transcription has no second reader, and the `Maim` / `Maim Reverso` parallel is an internal lever not yet used.
+
+## Follow-up (9 Dec 2026, post-#1623, impossiblebearclaw)
+
+### Foliation settlement (`pba-614_0063` to `0073`) and `frames.tsv`
+- Direct inspection of BND native scans `pba-614_0063.jpg` to `pba-614_0073.jpg` (recorded in `outcome.human_check` and `frames.tsv`) settles the foliation around `ff. 33r-34v`:
+  - `0063`–`0064` (`1089x1320`, `1068x1311`): penciled `30` = `ff. 30r-30v`, French Austro-Russian/Ottoman manifesto (`fin de 1783`).
+  - `0065`–`0066` (`765x437`, `766x443`): recto (`Foi retirado um documento / fl. 31-32`) and blank verso of the same blue-ruled archival removal slip (replacing the earlier mislabel `f. 32v` on `0066`).
+  - `0067`–`0070`: penciled `33` = `ff. 33r-34v` (the coded Silva–Barredo letter).
+  - `0071`–`0072` (`1174x1869`, `1164x1841`): penciled `35` = `ff. 35r-35v`, Italian letter from Fr. Giacinto di S.ta Teresa (Carmelite Vicar Provincial of Persia), `Suratte a 28 Gennaro 1760`.
+  - `0073` (`1174x1814`): penciled `36` = `f. 36r`, French letter headed `a Maij [Mahe] ce 27. juin 1760`, addressed to `Monsieur le Comte de Ega Vice Roy de Goa` and signed `Louet` — directly identifying `S.r Lute Gor de Maim` in Velloso's `f. 34v` certificate as Governor Louet of Mahe (*Maim*).
+
+### `Maim` <-> `Maim Reverso` transformation table and `27 == 27` digit parity
+- Direct inspection of `pba-614_0067.jpg` confirms: (1) `M04`'s first glyph after `Z —` carries a horizontal top bar (`751`, unlike `/` in `M01`/`M08`) and a `t-l` ligature (`dant lus`) matching `MR02` (baseline `diplomatic_rows.tsv` tokenization is kept unchanged so `token_streams.tsv` stays reproducible); (2) `M06` `+` aligns with `MR03` `001`; (3) `MR04` opens with a clear capital `Z` (the margin letter of `M04`, parallel to `MR01` opening with `E_bar` from `M01`).
+- Clause-by-clause transformation (`M01..M09` excluding `M07` -> `MR01..MR04`):
+  - `MR01` (`7` non-zero digits) <- `M01` (`/` -> `E_bar`, drops `2`, `0` -> `inf`) + `M03` (`361 Cong` verbatim) + `M05` (`tas 2 lui` -> `last lus`, drops infixed `2`).
+  - `MR02` (`6` digits) <- `M02` (inserts `00` and `000`) + `M04` (`/ 51` or `751` -> `500 inf`, drops `1` or `7,1`).
+  - `MR03` (`7` digits counting `1` in `001`; `6` without) <- `M06` (`Das 97 +` -> `97 Das 001`, inserts `inf`) + `M09` (`int 8 ) non 6 R 5 4` -> `( 8 ) non 6 R 00`, drops `5 4`).
+  - `MR04` (`2` head digits + `5` tail digits `2 — 2 2 — 5 2`) <- `M08` (`/ 1 1 0 Sed 8 V` -> `Z 0 1 0 Seda 8 V`, replaces first `1` with `0`, appends `2 2 2 5 2`).
+- Digit parity: `M01..M09 \ {M07}` has `27` non-zero digits under baseline `/ 51` (sum `121`, mod 9 = `4`; `28` digits / sum `128` if `M04` = `751`). `MR01..MR03` + `MR04` head has `22` digits when `001`'s `1` is counted (`21` without), and `MR04`'s trailing `2 — 2 2 — 5 2` restores `22 + 5 = 27` (`26` without `001`'s `1`). However, the total digit sum (`120` vs `121`, mod 9 = `3` vs `4`) and multiset (difference `{1, 4}` in `Maim` vs `{2, 2}` in `Maim Reverso`) do not match identically, so the `27 == 27` parity is a count match rather than an exact checksum or multiset permutation.
+
+### Internal `Vide Literam` and `Prova` pointer tests
+- All 4 right-hand notes referencing symbols that occur on `ff. 33r-34v` were tested quantitatively against their target rows:
+  - `F03` (`inf in 8 / Ludovicus - 142 / Prova`) vs `L02` (margin `8`, `893`, digit sum `20`, mod 9 = `2`), `L04` (margin `8.o`, `1 5 86521`, sum `28`, mod 9 = `1`), `L02+L04` (sum `48`, mod 9 = `3`), and `Franca` `F01-F03` (sum `98`, mod 9 = `8`): `0` exact or mod-9 matches to `142` (`142 % 9 = 7`).
+  - `L05` (`B. in Lowas Civitatis / Prova`) vs `G06` (margin `B`, `3 9`, sum `12`, mod 9 = `3`), `I01` (margin `B`, `3 2 53`, sum `13`, mod 9 = `4`), and `Lx.a` `L01-L05` (sum `129`, mod 9 = `3`): `G06` and `Lx.a` share mod-9 = `3` (expected random `1/9`), with no exact sum/difference rule; `L01` right note `N. M S B J / O I` shares `5/6` letters with Goa's margins `I P M O N B`.
+  - `H04` (`V. in anno ... 1757 / Et erit Ipsa Prova in O`) vs `G04` (margin `O`, `2 6 26`, sum `16`, mod 9 = `7`) and `Hispanha` `H01-H04` (sum `127`, mod 9 = `1`), `1757 % 9 = 2`: no match.
+  - `I02` (`O in G e tandem L Prova eam / Dem 3`) vs `G04` (`O`, sum `16`), `M07` (`G`, sum `16`, shares `53` with `I01` and is the sole `Maim` row omitted from `MR01-MR04`), `H01` (`L`, sum `27`), chain `G04+M07+H01` (sum `59`, mod 9 = `5`, mod 3 = `2`), and `Inglaterra` `I01-I02` (sum `24`, mod 9 = `6`, mod 3 = `0`): no arithmetic, mod-9, or `Dem 3` rule.
+
+### Full-alphabet bijective swap fix in `reproduce_controls.py`
+- Updated `anneal_sub(..., bijective=True)` in `reproduce_controls.py` to swap across a full permutation of `corpus_alpha` (padding active types with inactive slots so any letter in the alphabet can swap in or out, removing the top-K restriction noted in round-30 review), while keeping `--full` printing JSON to stdout by default.
+- Updated seeded `20 PT + 20 LA` control figures (`>= 80%` pass threshold):
+  - `plain_149` (`149/89`): PT 1-to-1 `5/20` (mean `0.460`, median `0.336`, max `1.000`, real `z = -1.55`), PT homophonic `K=89` `0/20` (mean `0.092`); LA 1-to-1 `5/20` (mean `0.431`, real `z = -3.01`), LA homophonic `K=89` `0/20` (mean `0.076`).
+  - `decomposed_207` (`207/61`): PT 1-to-1 `9/20` (mean `0.613`, median `0.766`, max `1.000`, real `z = +0.74`), PT homophonic `K=61` `0/20` (mean `0.161`); LA 1-to-1 `9/20` (mean `0.566`, median `0.507`, max `1.000`, real `z = +1.04`), LA homophonic `K=61` `0/20` (mean `0.104`).
+  - `nz_digits_143` (`143/9`): PT 1-to-1 `4/20` (mean `0.485`, real `z = +2.86`), 9-symbol compressed `0/20` (mean `0.131`); LA 1-to-1 `6/20` (mean `0.405`, real `z = +0.35`), 9-symbol compressed `0/20` (mean `0.098`).
+  - All cardinality-matched substitution tests (`K=89`, `K=61`, `9-symbol`) remain **underdetermined** (`0/20` recovery), giving no negative result.
