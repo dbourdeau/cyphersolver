@@ -125,6 +125,15 @@
    ],
    "what": "Offline review check: transcript SHA-256 equals the filed copy; a key written from his description reproduces index_in_square of all 1,014 cells in alignment.tsv with the deviation (36 cells differ without); the match flags add to his table (402 and 938 of 978); his section sizes are reproduced as cuts inside lines (the earlier mismatch came from cutting at the underlines). The lyrics host returns 403 and verify.py was not run, so the match against the song is not re-run here.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "result": "partial",
+   "what": "Issue #1402 comment (Craig Vander Galien, 9 Dec 2026): verify.py run unchanged on the fetched lyrics, exit 0 (verse digest as pinned; 402/978 published, 938/978 reconstructed, as filed). Retrospective held-out test: route, training gaps and one stride deviation fitted on S1-S3 alone (320/497 on the published text) give the filed corrected key; S4-S6 at fixed positions 66, 17, 11 (5 with the filed S6 gap), 94/481 against a control maximum of 69; local alignment of the frozen decipherment against the whole published song S4 157/169, S5 163/169 (above all 10,000 controls), S6 only with the filed damage placement. Checked here offline: the SHA-256 of the corrected key's 169 cell indices equals his frozen-permutation hash (34456ea2...); the fixed-position S4-S6 figures are those verify.py asserts. Not checked: the fit, controls and alignments (scripts not filed); lyrics host still 403. Class stays not read; read bar on words owed."
   }
  ],
  "outcome": {
@@ -137,7 +146,7 @@
   "verification": [
    "none"
   ],
-  "notes": "Transcription exists (v3.4, Zaytsev); key proposed by Vander Galien, fitted on the same text and scored against a reconstructed wording; read bar not measured; class stays not read until the lyrics check.",
+  "notes": "Transcription exists (v3.4, Zaytsev); key proposed by Vander Galien, fitted on the same text and scored against a reconstructed wording; on 9 Dec 2026 he reported a run of the filed verifier on the published lyrics and a retrospective held-out test on S4-S6 (not repeated here, lyrics host blocked); read bar not measured on words; class stays not read until then.",
   "credits": [
    {
     "who": "zaytsev",
