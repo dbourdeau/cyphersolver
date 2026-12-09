@@ -755,3 +755,33 @@ letter 91L10.
 still lists 87-89 as open ("attempted, open"); with this the entry narrows to 90R-93L, 104R-105L and the continuation of 87-89
 (entry text is the owner's to change; not changed here). A page would be owed on closing the target.
 
+
+## 90R-93L: Viktor Kvant's reading of 9 Dec 2026 (issue #1594, round 29)
+
+**Contributed by Viktor Kvant (GitHub Precatio, with AI agents, Gemini by his credit line), issue #1594, 9 Dec 2026**: a
+full reading of the undated Chiffer n:o 1 letter 90R-93L (catalogue 1616), made without opening this folder. His files are in
+a gist (gist.github.com/Precatio/0f96b398...) that could not be reached from here; no Zenodo deposit for this reading yet. His
+earlier deposit 10.5281/zenodo.24869522 (5 Dec 2026, Chiffre n:o 1 and n:o 2 keys of K 259, CC BY 4.0) was downloaded and
+its key, plan and result files are now in `kvant_90R-93L/zenodo_24869522/` (SHA256SUMS of the deposit; scripts, transcription
+zip and PDF not copied).
+
+- **Which system.** System A (Chiffer n:o 1), the system of `sysA_1616/letter90/` and key_c02. His 5 Dec key
+  (`c1_nyckel_full.tsv`, 453 groups) applied to this folder's merged transcription `sysA_1616/letter90/c90R-93L_merged.txt`:
+  1,508 of 1,664 groups have a value (0.906); where both keys give a value, the same value at 1,275 of 1,455 (0.876), most
+  differences being where the boundaries of a syllable value were cut (445 mon/n, 678 evous/vous, 590 sue/svede)
+  (`kvant_90R-93L/check_c1_dec5.py`, output `.out`). His new key (490 groups witnessed in 11 letters, plus 30 values by
+  alphabetical order and the 708-733 date series) is not in hand.
+- **His claims.** Two readers of the six pages (1,665 groups); held-out letter 112L+114R-115+112R against its clear
+  116-117: SM 0.911; key from witnessed letters only: 1,614 of 1,665 groups (96.9%), with the 30 additions 1,657 (99.5%);
+  737 sure, 25 probable, 12 holes of 774 cipher words (95.2% sure). Translation and summary in the issue.
+- **The date.** He reads 170.732.727.710 (90R01) as *ce 28 mars* and 221.732.727.709 (90R02) as *du 28 févr.*, so the
+  letter of 28 March 1765. This folder's clears give 720 premier, 721 deux, 726 sept, 729 dix, 709 février, 713 juin
+  (`sysA_1616/letter90/check_c02/README.md`): 727 = huit and 710 = mars follow from those series, and the letter answers one
+  of 28 February. 732 (vingt in his reading) is not met in a clear. Transcription differences to settle on the image: this
+  folder has 171 where he has 170 (90R01 g3) and 703 where he has 709 (90R02); a crop of 90R01 (round 29, IIIF full size)
+  shows the third group as 1-10 or 170 with an unusual 7, not decided.
+- **Count.** This folder's count with key_c02 is 641 sure and 93 probable of about 858 words (0.747 sure). His 737 of 774
+  cannot be checked without his transcription, key and marked reading. Not changed here.
+
+State: unchanged (read in part, open-codes); his files asked for (transcription D, the 490+30 key table, the decryption and
+the marked reading, in a Zenodo deposit or a PR).
