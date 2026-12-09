@@ -15,10 +15,11 @@ digitized items (public PDFs; images not committed, see `SOURCES.md`):
 The MNHS inventory describes all four as "coded (not decoded)". They belong to the quarrel of January 1893 between
 Hill's Great Northern and the Canadian Pacific of W. C. Van Horne over the Duluth & Winnipeg railroad ("D. and W.")
 and the Soo line / South Shore western extension. Stephen (Lord Mount Stephen), Hill's partner and a founder of the
-Canadian Pacific, had cabled that he had been told the D. & W. was a local mineral road. Hill answers that Van Horne
-has deceived him: the line was being pushed to Superior in opposition to the Great Northern, Van Horne had already
-sold the Great Northern's Pacific business behind its back, and if the plan went on Hill would make the Canadian
-Pacific "pay most dearly". On the 17th he asks Stephen to wire him briefly if the matter cannot be arranged between
+Canadian Pacific, had cabled that he had been told the D. & W. was a local mineral road. Hill answers that the
+Duluth & Winnipeg was a road with no iron traffic, started to force the Great Northern to buy it; that Stephen's
+people planned to extend it west to the Soo line; that Van Horne "has deceived you"; that Hill was told Van Horne was
+paying half a million for half its stock; that Van Horne had already sold the Great Northern's Pacific business
+behind its back; and that if the plan went on Hill would make the Canadian Pacific "pay most dearly". On the 17th he asks Stephen to wire him briefly if the matter cannot be arranged between
 the companies. The telegram to Marcus Daly belongs to the Montana Senate fight of the same week: Hill has seen
 Conrad's brother at Great Falls.
 
@@ -33,7 +34,9 @@ Slater's introduction illustrates (Example I: add 5555, mod 25000).
 
 - Word for word: code word = vocabulary word at rank n(plain) + K, mod 25000. **K = 200** in the three cables to
   Stephen, **K = 400** in the telegram to Daly. Identification of Slater and of the offsets: Daniel Bourdeau's Gate-1
-  vetting of 7 Dec 2026 (with Codex), which read connected clauses.
+  vetting of 7 Dec 2026 (with Codex), which read connected clauses: the book identified from the MNHS card of
+  23 May 1892 (Nichols sends Hill a copy of Slater's code), the offset 200 fixed from Hill's clear and coded cables
+  of August 1895 (5137, 5140-5142).
 - Clear words are mixed with the code words throughout (`cleartext_in_document: interspersed`).
 - The name section is used like the rest: Asa = with, Louisa = your, Jane = you, Joshua = would, Jonathan =
   worthless, Caroline = year, Margaret = (Dul)uth, John = what, Hannah = will.
@@ -77,7 +80,9 @@ Measure (`scripts/measure.py`, single run, `verification/RESULTAT-6206.txt`): of
 (seed 20261208): max 0.347, median 0.179. Bar: S ≥ 0.85 and S ≥ max + 0.30 = 0.647 → **pass**. The run used the OCR
 index as frozen (`slater1890_index.json`, same SHA-256 as `sources/vocab.json` in the PREREG) and
 `verification/vocab_patch_prereg.json`; the later page-image corrections were not used in it. This is a notice in
-the contributor's own format, not a `tools/holdout` freeze on issue #1023.
+the contributor's own format, not a `tools/holdout` freeze on issue #1023. It confirms a key already fixed from the 1895
+cables on a cable the contributor transcribed only after the rule was registered; the key was not fitted to 6206,
+though the vetting had already tried short excerpts of it at 200 (`slater_1893_trials.md`, MNHS 6206 table).
 
 ## Transcription doubts
 
@@ -132,8 +137,8 @@ gives *parallel* directly: added to the patch and to `decryption_6186.txt`, whic
 images: fascinated 8834, utensil 23191. In 6206, `sparsley` (→ *so*) and `occultation` twice (→ *not*, read *no*) were
 unmarked context values: now `[?so]` and `[?no]`, holes. 6206 is 108/113 (0.956); the four together 516/534 (0.966).
 The RFC 3161 token of `PREREG-6206.md` was checked with openssl: the hash matches, 2026-12-08 22:58:25 GMT. The
-held-out test confirms a key that was already fixed (Slater with K = 200 from the 1895 pairs); it was not fitted on
-6206. Class: read after matching with key from external sources (the published codebook and an offset found from
+held-out test confirms a key already fixed from the 1895 cables on a cable the contributor transcribed only after the
+rule was registered; the key was not fitted to 6206, though the vetting had already tried short excerpts of it at 200. Class: read after matching with key from external sources (the published codebook and an offset found from
 Hill's own 1895 clear/code pairs).
 
 ## Prior work
