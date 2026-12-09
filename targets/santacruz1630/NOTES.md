@@ -205,7 +205,7 @@ Three of the eleven corrections were seen on the image but not tested blind. `de
 | corrected copy, `key_K6A.tsv` only | 1,172 | 1,009 (86.1%) | 1,030 (87.9%) |
 | **this folder: corrected copy, both key files** | 1,172 | 1,057 (90.2%) | **1,078 (92.0%)** |
 
-The figure of record is 90.2% sure words (1,057 of 1,172; `fraction_read` 0.902). The 92.0% (1,078) counts the 21 probable `{x}` words as read, which the 19 Nov 2026 rule does not allow (a probable word is a hole); the maintainer review of 7 Dec 2026 recomputed 1,056 unmarked + 21 probable of 1,172 from `reading.md`. It is under the 95% bar however it is counted, so the class is "read in part". The 87.9% quoted on #710 is the sure-words rule on the corrected copy without the EM additions; 1,009 words is the sure-only count of that copy (86.1%).
+The figure of record for D.213 alone is 90.2% sure words (1,057 of 1,172; it was `fraction_read` 0.902 until 9 Dec 2026). With the two Infanta letters added in round 29 the three letters give 1,645 of 1,860, `fraction_read` 0.884. The 92.0% (1,078) counts the 21 probable `{x}` words as read, which the 19 Nov 2026 rule does not allow (a probable word is a hole); the maintainer review of 7 Dec 2026 recomputed 1,056 unmarked + 21 probable of 1,172 from `reading.md`. It is under the 95% bar however it is counted, so the class is "read in part". The 87.9% quoted on #710 is the sure-words rule on the corrected copy without the EM additions; 1,009 words is the sure-only count of that copy (86.1%).
 
 The gap to `research/reading_audit/v2_score.py` (0.885 on the #710 marked copy, 0.927 on this `reading.md`, kept as `read_share`) comes from what it counts: it adds the 69 plain-text words of the title and date, which are all read, to the denominator; it counts a capitalised restoration as read; it counts one hole per word inside a bracket of several words; and, when a file has no "## Reading" header, it also scores the conventions paragraph (this `reading.md` now has the header).
 
@@ -244,7 +244,7 @@ or Pappenheim, or against Holland or the Swede.
 decipherment of the same fonds, with the frame and phrase), P (K6A of this folder, at least 2 occurrences and 80% share, or
 a documented addition) and E (EM-only or unresolved; never counted). `key_extensions.tsv` lists the values the pairs add to
 K6A (D.60: 19, among them Doval h, yhook t, HB mente, 122 dinero necesario, 133 enemigo, til rei, L= christiani; D.214:
-55 x, tol reina, SL z, Lan- aña, fan: qui, Π- nuestra, P_ casa/casso, 4stem a null). Pairs: PARES 12877418 (C.51 D.40-60),
+55 x, tol reina, SL z, Lan- aña, fan: qui, Π- nuestra, P_ casa/casso, 4stem a null). Pairs: PARES 12877418 (C.51 D.40-60, the same unit),
 D.42/43, D.44/45, D.48/49, D.51/52, D.53/54 and D.57/58/59. None of the pairs is D.60 or D.214.
 
 Context the pairs and print carry (contamination). D.58 (4 June 1632, to Santa Cruz) with its decipherment D.59 is the
@@ -293,7 +293,7 @@ pairs of other letters), read in part.
 
 ## Escalation
 
-- [x] siblings (round 29): D.42/43, D.44/45, D.48/49, D.51/52, D.53/54, D.57/58/59 of C.51 aligned by the contributor for D.60 and D.214.
+- [x] siblings (round 29): D.42/43, D.44/45, D.48/49, D.51/52, D.53/54, D.57/58/59 of the same unit (C.51) aligned by the contributor for D.60 and D.214.
 - [x] siblings: the 9 PARES units of catalogue 725-727 (Santa Cruz C.50-51) inventoried; about 30 contemporary decipherments opened, 14 of them used as pairs, plus D.163, D.175, D.31/32 and the held-out D.167/168.
 - [x] clear-pages: the letter is marked "sin descifrar" and its unit holds no decipherment; the plain passages (title, date) are read.
 - [x] known-keys: the three keys of the fonds (A 1629-1632, B 1632, C 1635) compared; the letter is in key A.
