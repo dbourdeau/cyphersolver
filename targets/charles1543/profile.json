@@ -136,6 +136,12 @@
    "kind": "verification",
    "what": "Write-up sweep: split from charles1536 (R9957 is in the doc. 169 cipher of 1535-38, R9952 in the Charles V-Prince Philip cipher; one key, one entry). Read share measured on texts/R9952_reading.md with research/reading_audit/v10_relabel.measure_text: 1,922 words, 8 holes, 0.996.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Claims review applied: count restated as 1,922 words read and 8 holes (1,930 in all, 0.996); code word sa dropped from the checks (its place is not recorded), leaving go, pi and xu.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -176,7 +182,9 @@
      "date": "2026-10-22",
      "note": "Read 23 Oct 2026 (b18): the contemporary decipherment on ff. 13-14 bis ('del Emperador a Su Al.') transcribed line by line (texts/R9952_decifrado_ff13-14.txt) and checked against the figures of ff. 10-12: every clear word left inside the cipher runs and Tomokiyo's code words (go para, pi enemigo, xu dinero) stand in the same order and place; one disagreement (figures 'dexandolo', decipherer 'dexando'), the figures followed. No key of this cipher in the repository, so the runs between the clear words are not checked sign by sign. Reading body 0.683 clean sentences, 1.00 on explicit holes."
     },
-    "read_share": 0.996
+    "read_share": 0.996,
+    "cipher_words": 1930,
+    "holes": 8
    }
   ],
   "gaps": [

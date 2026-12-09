@@ -1,7 +1,7 @@
 # Charles V to Prince Philip, Cremona, 19 June 1543, AGS Estado leg. 59 ff. 10-14 (DECODE R9952) — NOTES
 
 Status: written up 9 Dec 2026 (docs/charles1543.html). Read from the decipherment of the time on ff. 13-14 bis
-(1,917 of 1,919 words carried, read share 0.996); two cramped words open (illegible). Key state: none (no key of this
+(measured on texts/R9952_reading.md: 1,922 words read and 8 holes, 1,930 in all, read share 0.996); two cramped words open (illegible). Key state: none (no key of this
 cipher in the repository; the cipher is not checked sign by sign).
 
 **Split from charles1536 on 9 Dec 2026 (one key, one entry).** R9952 and R9957 were filed together as catalogue entry
@@ -44,7 +44,7 @@ The work on R9952 below was done in that folder (21 Sept and 22-23 Oct 2026); th
    para, pi enemigo, xu dinero) stand where the decipherment has those words. One difference: figures "dexandolo",
    decipherer "dexando"; the figures are followed. Reading `texts/R9952_reading.md` (0.683 clean sentences; 1.00 on
    explicit holes), English `texts/R9952_en.md`.
-4. 9 Dec 2026: split from charles1536; read share measured on `texts/R9952_reading.md`: 1,922 words, 8 holes, 0.996.
+4. 9 Dec 2026: split from charles1536; read share measured on `texts/R9952_reading.md`: 1,922 words read and 8 holes (1,930 in all), 0.996.
 
 ## Remaining gaps
 

@@ -674,7 +674,7 @@ Ranked by how firmly the negative is established and how prominent the item was.
 
 ## Third tier: found already solved by others
 
-**Charles V (Borgo San Donnino) → the Empress Isabella (17 May 1536; AGS Estado leg. 496, DECODE R9957, catalogue 199)**: deciphered and printed by Wanruo Luo (2021) from the period key doc. 169. Re-read here sign by sign from the figures with that key, her edition used as a check (14 places where the figures differ); place and date corrected. Ranked as a check of a printed decipherment, not as a solve. [Write-up](https://cyphersolver.com/charles1536.html).
+**Charles V (Borgo San Donnino) → the Empress Isabella (17 May 1536; AGS Estado leg. 496, DECODE R9957, catalogue 199)**: deciphered and printed by Wanruo Luo (2021) from the period key doc. 169. Re-read here sign by sign from the figures with that key, the edition used as a check (14 places where the figures differ); place and date corrected. Ranked as a check of a printed decipherment, not as a solve. [Write-up](https://cyphersolver.com/charles1536.html).
 
 **Charles V (Cremona) → Prince Philip (19 Jun 1543; AGS Estado leg. 59, DECODE R9952, catalogue 199)**: read at the time, the decipherment written out on ff. 13-14 bis; transcribed and checked against the figures here. Ranked as source identification, not as a solve. [Write-up](https://cyphersolver.com/charles1543.html).
 
