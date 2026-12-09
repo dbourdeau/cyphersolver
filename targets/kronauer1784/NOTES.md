@@ -55,9 +55,11 @@ The coverage count in reading_f28r.md is 72/85 secure, 11 probable and 2 unresol
 
 ## Remaining gaps
 
-- fol. 28r, the 11 probable and 2 unresolved words (among them the presumed `wenige`, which has an unread sign in the raw decryption) - blocker: not-attempted; a sign check of those places against the image has not been done after the arbitration of the two passes
-- fol. 28r, the signer's surname - blocker: not-attempted; unidentified, and no search for it is recorded (the album's member register, canvases 160-169, is the first place to look)
-- fol. 31r (square-sign name of 5 + 7 signs) and fol. 24r (three short lines of signs) - blocker: not-attempted; separate entries, not worked
+- fol. 28r, the signer's surname ('Paul M…ll…ieur', 9 signs) - blocker: open-codes; eight of nine letters are proposed from the transcription; the raw decryption does not recover the surname, and the signer remains unidentified (no search of the album's member register, canvases 160-169, is recorded)
+- fol. 28r, the year 178? - blocker: illegible; digits disguised (7 turned, 8 plain); first and last signs alike
+- fol. 28r, the fifth sign of weni?e - blocker: illegible; the reading proposes wenige; the sign, a flourished 8 between t and g, remains open in the raw decryption
+- fol. 28r, the probable words not listed above (the page has 11 probable and 2 unresolved words in all) - blocker: not-attempted; a sign check of those places against the image has not been done after the arbitration of the two passes
+- fol. 31r (square-sign name of 5 + 7 signs) and fol. 24r (three short lines of signs) - blocker: not-attempted; separate entries in the album, not worked
 - fol. 37r, 51r, 78v - blocker: not-attempted; not yet located among the canvases
 
 ## Escalation

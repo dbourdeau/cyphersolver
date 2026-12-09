@@ -154,15 +154,14 @@ verbatim for 114, 4 of 4 for 104.
 
 ## Remaining gaps
 
-- The five gutter holes in 114 - blocker: needs-physical-access; they need the original or a better scan; the groups run into the fold.
-- Codes 15, 93 (or 97), 97 (once each), 108 (once, after Ragocy) and 2 (gutter) - blocker: open-codes; unidentified.
-- 79 (t or m) - blocker: not-attempted; to be settled on more glossed pages, or on a better view of the image-22 group at the fold.
-- 67 p and 7 z - blocker: not-attempted; they rest on one bare-run word each.
-- The rest of the volume's bare runs (see the table above) - blocker: not-attempted; the frozen key should read most of them.
-- Image 115 (the end of the 114 letter) - blocker: not-attempted; not read.
-- Comparison with the Rákóczi cipher of 2119.5/4 (lead 2243), Cantersten 1648, or DECODE R4201 - blocker: not-attempted;
-  any of them (R4201 is Chifferklaver låda II 82, 1657) may be this key.
-- Sign check - blocker: not-attempted; only one blind second reader, on a sample; no human has checked any sign.
+- Five runs of image 114 that go into the fold (L02, L03, L06, L09, L14) - blocker: needs-physical-access; groups lost in the binding; the original or a better scan is needed
+- Codes 15, 93 (or 97), 97 (once each), 108 (once, after Ragocy) and 2 (gutter) - blocker: open-codes; each occurs once in the passages worked; proposals from context only (inweckla, uplopp, orden)
+- 79 = t or m - blocker: too-short; one place in the key pairs (at the fold, could be 74) against two in the held-out gloss; needs more glossed pages or a better view of the image-22 group at the fold
+- Context values 67 p and 7 z - blocker: too-short; each rests on one bare-run word (passa silistrie, uiziren); the clear spelling 'Passa Silistriensi' in the clear text of image 22 (noted in key.tsv) supports 67 p
+- The rest of the volume's bare runs (number runs on about 30 images; contact sheets of images 49-72, 85-103 and 121-132 not inspected) and image 115, the end of the 114 letter - blocker: not-attempted; the frozen key should read most of the bare runs; the glossed letters (18, 74, 77, 87-88 per the catalogue vetting) would confirm more values
+- Comparison with DECODE R4201 (Chifferklaver låda II 82, 1657), the Rákóczi cipher of 2119.5/4 (lead 2243) and Cantersten 1648 - blocker: not-attempted; R4201 may be this key
+- Prior art in print - blocker: not-attempted; Callmer's edition of Rålamb's diary (1963) not opened; an appendix of despatches is not ruled out
+- Sign check - blocker: not-attempted; only one blind second reader, on a sample; no human has checked any sign
 
 ## Escalation
 
