@@ -3575,6 +3575,11 @@ PAGES = [
          title='Twenty-two garbled ADFGVX messages of November 1918',
          blurb='German radio messages from the Eastern Front on Schmeh&rsquo;s list of ADFGVX messages that would not decrypt. The keys were published in 2017; the messages fail because letters were lost in transmission. The known keys were applied with a search for up to two garbled blocks: nine messages decrypt (as in the 2017 comment thread), three in part, and ten give nothing under any of the fifteen keys.',
          quote='9 solved &middot; 3 partial &middot; 10 open &middot; best open score &minus;6.9 against &minus;4.4 to &minus;6.0 solved'),
+    dict(slug='kobe1918', label='State Department and Kobe 1918', year='30 Jan&ndash;9 Feb 1918', footer_date='December 2026', y=1918.09, place='Washington &harr; Kobe', st='solved', stt='known key',
+         title='The State Department and the consul at Kobe, Red Code telegrams, January&ndash;February 1918',
+         blurb='Five numerical telegrams between the Department of State and Robert Frazer Jr., consul at Kobe, on a Japan Chronicle article about a German named August Thyssen. Brice Dudout found them in a sweep of the NARA microfilm and identified the code from the &ldquo;Red&rdquo; marks as the Department&rsquo;s Red Code of 1876; with the codebook and the clerks&rsquo; clear copies 109 of 111 code words read, and two spelled words of the short correction K3 stay open.',
+         quote='&ldquo;Chronicle copied article from a Hong Kong newspaper which got it from the Glasgow Post&rdquo;',
+         rights='National Archives (NARA), RG 59, 763.72/8789a-8802, microfilm M367 rolls 70, 80-81 (public domain); codebook NARA T1171 roll 1; transcription and code identification by Brice Dudout (PR #561)'),
     dict(slug='auckland1918', label='Auckland cables 1918', year='Feb&ndash;Mar 1918', y=1918.14, place='Auckland &harr; Washington', st='solved', stt='key recovered from ciphertext-only',
          title='The Auckland cables, February 1918',
          blurb='Two cables between the American Consul-General at Auckland and Washington about an unknown automatic wireless transmitter heard in New Zealand. Both are a Vigen&egrave;re with the key FEBRUARY, found from the repeats in the reply by Brice Dudout and confirmed on the outgoing cable; every word is read.',
@@ -4602,6 +4607,7 @@ IMAGES['boissiran1726'] = None
 IMAGES['oginski1772'] = None
 IMAGES['hpbk1896'] = None
 IMAGES['zebid1898'] = None
+IMAGES['kobe1918'] = None
 IMAGES['ibarra1560'] = None
 IMAGES['chauni1567'] = None
 IMAGES['beylon1769'] = None
