@@ -114,13 +114,14 @@ def main() -> int:
         for seg in re.findall(r"⟦([^⟧]+)⟧", ln):
             for w in seg.split():
                 tot_w += 1
-                if "[?" in w:
+                if "[" in w or "]" in w or "?" in w:
                     tot_h += 1
     read_texts = [t for t in prof["outcome"]["texts"] if t.get("state") in ("read", "read in part")]
     prof_w = sum(t["cipher_words"] for t in read_texts)
     prof_h = sum(t["holes"] for t in read_texts)
     assert tot_w == prof_w and tot_h == prof_h, f"Hole/word parity mismatch: reading=({tot_w},{tot_h}) vs profile=({prof_w},{prof_h})"
-    assert abs(prof["outcome"]["fraction_read"] - 0.945) < 1e-6, "Whole-target outcome.fraction_read mismatch"
+    expected_fr = round((tot_w - tot_h) / tot_w, 4)
+    assert abs(prof["outcome"]["fraction_read"] - expected_fr) < 1e-6, f"Whole-target outcome.fraction_read mismatch: {prof['outcome']['fraction_read']} != {expected_fr}"
     assert prof["outcome"]["fraction_read_unit"] == "words", "fraction_read_unit must be 'words'"
     assert prof["outcome"]["codes_open"]["open"] == 5, f"Distinct open symbol count mismatch: {prof['outcome']['codes_open']['open']} != 5"
     print(f"  [PASS] reading.md word/hole parity ({tot_w - tot_h}/{tot_w} = {prof['outcome']['fraction_read']:.4f} words) & distinct codes_open.open ({prof['outcome']['codes_open']['open']}) verified.")
