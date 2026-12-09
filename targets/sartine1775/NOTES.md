@@ -1,5 +1,7 @@
 # sartine1775: Sartine to consul de La Vallée at Algiers, 26 June 1775 (catalogue 7111)
 
+Status: in progress. Read in part, about 1,694 read of 1,871 total cipher words (90.5%, review count of 9 Dec 2026, doubt-marked words counted as holes; 94.6% of the 3,078 groups have a value) with a key rebuilt from the period decipherments of the 1774 and 14 Aug 1775 letters (Andrew Beling with AI agents, PR #1614). Not written up: the read bar is not met, the held-out test of the training key missed, and sibling material in the same fonds (22PO/A/4, 1758, whose sample lines decode with this key; 22PO/A/5, 1762, a cipher with an adjacent clear text, code not checked) has not been worked, so not every gap has an outside blocker.
+
 Archives diplomatiques (Nantes), Consulat de France à Alger, 22PO/A/6, ff. 136r-148r, cipher ff. 138r-147v. Image links
 by folio: `sources.md`. Work of 9 Dec 2026 by AI agents of ours (Claude Opus 5.5): one agent built the reading; a second
 agent, which built none of it, re-checked it and made the corrections recorded below. No person has checked it.
@@ -95,12 +97,26 @@ forms.
 - 26 June tokens with an undecided digit: 831 (probably 331 = ex, "exactement"), 4x8, 2x7, xxx.
 
 ## Remaining gaps
-- 107 distinct groups (165 tokens) unread (open codes), among them 349 (in Ossun) and 442 (in Castejón); candidates:
-  355 (vaisseaux?), 521 (bli: établie, établissement, établis), 293 (doubled, "songer"; the single value open).
-- 26 June f. 143r.9 group 8: 361 or 341 (see Transcription doubts).
-- The rule of the small figures under groups is not settled.
-- The 42 inferred values and the 34 corrections after the check each rest on one agent; no second reader yet.
-- The key used for the reading has had no held-out test of its own; only the training key was tested, and it missed.
+- 107 distinct groups (165 tokens) unread, among them 349 (in Ossun) and 442 (in Castejón); candidates: 355
+  (vaisseaux?), 521 (bli: établie, établissement, établis), 293 (doubled, "songer"; the single value open) - blocker:
+  open-codes; more cipher/clear pairs in the same code (22PO/A/4, 22PO/A/5) may give them
+- 26 June f. 143r.9 group 8: 361 or 341 (see Transcription doubts) - blocker: illegible; the two blind readers and the
+  checker disagree on the scan; images not seen at review
+- The rule of the small figures under groups is not settled - blocker: not-attempted
+- The 42 inferred values and the 34 corrections after the check each rest on one agent; no second reader yet - blocker:
+  not-attempted
+- The key used for the reading has had no held-out test of its own; only the training key was tested, and it missed -
+  blocker: not-attempted; a new pair (the 1758 or 1762 letters) would test it
+
+## Escalation
+- [ ] siblings: 22PO/A/4 (catalogue 7109, 7110, 1758): three sample lines and a fourth (f. 75v, "s possible de
+  ru[615]ture ou de re", i.e. rupture with 615 unvalued, checked at review) decode with this key; not transcribed. 22PO/A/5 ff. 139r-141v
+  (Choiseul, 1762, adjacent clear text per the catalogue): not opened
+- [x] clear-pages: the 14 Aug 1775 ff. 158r-159v and the loose f. 103r are the period decipherments and are used
+- [ ] known-keys: no key of the Marine/Algiers consulate series in print or on DECODE was looked for
+- [x] print: Plantet, Even's inventory, web searches; nothing prints this dispatch (Touili's inventory not seen)
+- [x] key-rebuild: 42 values inferred from context, 34 corrected by the boundary review
+- [ ] retry: to run after the siblings give new pairs
 
 ## Untried material in the same fonds
 - 22PO/A/5 ff. 139r-141v: Choiseul's 1762 cipher with an adjacent clear text (per the catalogue entry).
@@ -122,3 +138,20 @@ forms.
   09:48:01 GMT); the freeze and its time are fixed by the RFC 3161 stamp.
 - `scripts/run_all.sh` rebuilds the training key, the test results, the key and the decodes and compares them with the
   committed files (`--refit` also reruns the boundary review, about an hour).
+
+## Review (maintainer, round 31, 9 Dec 2026)
+- Integrated from PR #1614 (Andrew Beling, ajbeling, with AI agents); the corrections of issue #1619 are filed as
+  proposals in `research/catalogue_corrections_2026-12-07_ajbeling/catalogue_corrections.json` (7111, 7109, 7110).
+- Recounted from `transcriptions/1775-06-26_cipher_settled.txt` and `key/key.tsv`: 3,078 groups; 2,734 witnessed
+  (88.8%), 160 inferred-sure tokens, 19 inferred-probable, 165 unread: the stated 94.6% reproduces exactly.
+- Words: the 1,691 of 1,858 above did not count the 21 doubt-marked words as holes. Counted with them (and with the
+  restored letters in [ ] and { }) the review's tally of `reading_fr.md` is 1,694 read of 1,871 total cipher words
+  (90.5%); the words that rest on the 7 inferred-probable values (19 tokens) are not marked in the reading and still
+  count as read, so the figure is an upper bound. Either way it is under the 95% bar: read in part.
+- The RFC 3161 reply `verification/frozen/MANIFEST_digicert.tsr` verifies against the system roots (OpenSSL,
+  "Verification: OK"); its imprint is the SHA-256 of `MANIFEST.txt` (666e1f28...), and every file listed in the manifest
+  matches. The test is not in `tools/holdout/` form (`check.py` finds no result to check). The order of plan and freeze
+  rests on local file times, as stated.
+- Outcome method kept: key recovered based on adjacent plaintext (period decipherments of two letters in the same code,
+  in the same volume). The archive's viewer was not reachable from the review environment, so no image was seen.
+- Status set to in progress (see the head of this file).

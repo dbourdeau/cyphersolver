@@ -1,6 +1,6 @@
 # qingwu1909: the Qing Foreign Ministry 午 (Wu) code book, partly recovered, and five Shanghai Opium Commission telegrams (catalogue 7142, 7146, 7147, 7151, 7152)
 
-Status: read in part. The key is a partial reconstruction of the 午 book, a re-ordered four-figure telegraph code book
+Status: in progress (not written up: four of the five telegrams are decoded, not read, and 7142 is read in part, 88 read of 247 total cipher groups with the frozen key K1, 35.6%; its full text is known only from the Ministry's quotation in item 10). The key is a partial reconstruction of the 午 book, a re-ordered four-figure telegraph code book
 of the Qing Foreign Ministry; it is not a shift or digit substitution of the public standard telegraph code. Catalogue
 7142 is known in full from the Ministry's own decipherment, quoted in its 咨 of Guangxu 34/7 (item 10); our key decodes
 36% of its groups (88), and 87 of them agree with that text, counting 烟/煙 and 于/於 as the same; the 88th, 口, stands
@@ -251,3 +251,19 @@ All of these were run twice from a clean copy by the independent check, with ide
 
 Public code table: Unicode Unihan (kTaiwanTelegraph, kMainlandTelegraph), data/ctc_unihan.json, built from Unihan.zip
 (SHA-256 4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e).
+
+## Review (maintainer, round 31, 9 Dec 2026)
+- Integrated from PR #1616 (Andrew Beling, ajbeling, with AI agents); the 7142 date correction of issue #1620 is filed
+  as a proposal in `research/catalogue_corrections_2026-12-07_ajbeling/catalogue_corrections.json`. The new
+  `contributors.json` entry `fhac` (First Historical Archives of China) is kept.
+- Not finished, so not written up: 7151, 7146, 7147 and 7152 are decoded, not read (32-47% of groups with K1); 7142 is
+  read in part and its sentences rest largely on K3, which was taken from the clear telegram it forwards (item 8), so
+  those characters are probable, not read. Gaps such as the collation of 7142 with item 10 and of 7146 with item 128 are
+  work not yet done, not outside blockers.
+- Test order: no RFC 3161 token (FreeTSA failed) and no issue comment, so the order of freeze and run rests on local
+  file times only; the test 2 plan entered the manifest after its run. A later result needs a second proof (README
+  Conventions, held-out tests); neither test is in `tools/holdout/` form.
+- Outcome method kept for the key: key recovered based on adjacent plaintext (no. 267 and its clear copy, item 134, in
+  the same volume). For 7142 the text itself is the Ministry's decipherment (item 10); when written up, 7142's entry
+  should say so.
+- Wikimedia Commons scans were not opened at review; transcriptions are AI readers' only.

@@ -1,6 +1,6 @@
 # Four cipher letters from Rome to Francesco Sforza, May-October 1455, read with Prabal Gupta's R5523 key (ASMi cart. 1598; catalogue 2632, family E of catalogue 1311)
 
-Status: read in part (read with a key recovered from a sister letter, tested unchanged on these letters first).
+Status: in progress. Read in part, 649 read of 743 total cipher words (87.3%, an upper bound: see Review) with Prabal Gupta's R5523 key, tested unchanged on these letters first (Andrew Beling with AI agents, PR #1621). Not written up: under the 95% bar, and the gaps at two-valued signs are open codes, not outside blockers; ASMi Potenze Estere, Roma, cart. 41-42, which may hold clear copies, has not been looked for online.
 Key state: recovered (Prabal Gupta's R5523 key; 20 values added or corrected here after the frozen test, graded).
 
 Family E of `targets/sforza1598` (catalogue 2632: R5520, R5523, R5535, R5537, R5541; grouping by Daniel Bourdeau, 14 Nov 2026).
@@ -130,8 +130,15 @@ Visconteo-Sforzesco, Potenze Estere, Roma, cart. 41 (1454 - June 1455) and 42 (J
   1455, and the editions named above).
 
 ## Escalation
-- Check ASMi Potenze Estere, Roma, cart. 41 and 42 (1454 - November 1455) for clear copies or decipherments of these letters.
-- Decide with the maintainers whether R5523 moves into this folder.
+- [x] siblings: R5523 (Prabal Gupta's key letter) used as the key source; the other family-E records are these four
+- [x] clear-pages: none on the leaves (clear text only in the addresses and subscriptions)
+- [x] known-keys: Prabal Gupta's R5523 key applied unchanged and tested (two frozen tests, RFC 3161)
+- [ ] print: Pastor, Ungedruckte Akten I and CSP Milan searched; Margaroli (1992), Senatore's guide to the Calixtus III
+  correspondence and ASMi Potenze Estere, Roma, cart. 41-42 (1454 to November 1455) not seen
+- [x] key-rebuild: 20 values added or corrected after the tests and graded (key.json post_freeze)
+- [ ] retry: the three settled signs a later blind check found probably wrong (R5537 L06, R5520 L01, R5541 L19) are
+  left as frozen; to re-decode with them, and with the two-valued signs regraded word by word
+- Open: whether R5523 moves into this folder (one key, one target) is decided at write-up.
 
 ## Transcription doubts
 - y (R5535-R5541, 9 tokens) - read: r, u or o by context; checked: image, decode, transcription; probably two or three
@@ -147,3 +154,20 @@ Visconteo-Sforzesco, Potenze Estere, Roma, cart. 41 (1454 - June 1455) and 42 (J
   "vescovo" without the p = o second value.
 - Every other difference between the two readers: settled on the image, listed in `test/SETTLEMENT_*.tsv` and
   `test/settleAB_*_decisions.tsv`.
+
+## Review (maintainer, round 31, 9 Dec 2026)
+- Integrated from PR #1621 (Andrew Beling, ajbeling, with AI agents). Both RFC 3161 replies (`test/MANIFEST.tsr`,
+  11:13:27 GMT; `test/MANIFEST_add1.tsr`, 12:52:45 GMT) verify against their manifests with OpenSSL ("Verification:
+  OK"), and `test/verify_freeze.py` reports 0 differences. The tests are not in `tools/holdout/` form (`check.py` finds
+  no result to check). The order of stamp and decoding rests on the stamps plus the contributor's record.
+- The read share counts words that rest on post-freeze values graded probable or guess (2 = b, k^ = g, gam/gam^ = t,
+  B^, a, H, phi probable; gl = r and p = t guesses) and on the probable second values (s = h, u = h, bt = l, q = b,
+  p = o, dd = p) as read. Under README Conventions a probable value is a hole. The transcriptions hold about 110 tokens
+  of the probable/guess-graded signs in the four letters (35, 20, 15, 39 in R5520, R5535, R5537, R5541; sign 2 is also
+  counted where it stands with o for u/v, so this overstates), plus the second-value tokens, so 649 of 743 (0.873) is an
+  upper bound. `count_words.py` should mark those words before the share is final.
+- Outcome method kept: read after matching with key from external sources (Prabal Gupta's key, recovered from the
+  ciphertext of the sister letter R5523, had not been connected with these four letters). Prior art: Prabal Gupta's
+  page-fitted decodes of R5520 and R5541 (PRs 825, 929) predate this work; stated above and in the profile credits.
+- Images (DECODE) were not opened at review.
+- Status set to in progress (see the head of this file).

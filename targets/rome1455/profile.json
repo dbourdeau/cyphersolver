@@ -219,9 +219,57 @@
    "what": "Print and online editions of the Milanese despatches from Rome, 1455, and Pastor: no edition of these letters found.",
    "result": "partial"
   },
-  {"date": "2026-12-09", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 3225 tokens, 57 types, it-cinquecento order 4: reading -2.245 per letter; random keys -4.473 (z 6.8); key annealed onto shuffled ciphertext best -3.029 (mean -3.048, z 59.3); annealer on the real text -2.342. Verdict: pass.", "result": "worked"}
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 3225 tokens, 57 types, it-cinquecento order 4: reading -2.245 per letter; random keys -4.473 (z 6.8); key annealed onto shuffled ciphertext best -3.029 (mean -3.048, z 59.3); annealer on the real text -2.342. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Maintainer review (round 31, PR #1621): both RFC 3161 replies verified against their manifests (OpenSSL OK) and verify_freeze.py reports 0 differences; readings read as Italian and graded B; the word share 649 of 743 (0.873) found to count words resting on probable/guess-graded values and probable second values as read (about 110 tokens of probable/guess signs), so it is an upper bound. Status set to in progress.",
+   "result": "partial"
+  }
  ],
- "outcome": {"validation": {"date": "2026-12-09", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 3225, "types": 57, "tokens_per_type": 56.58, "score": -2.245, "nulls": {"random keys": {"n": 200, "mean": -4.473, "sd": 0.326, "max": -3.626, "z": 6.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.048, "sd": 0.014, "max": -3.029, "z": 59.3, "p": 0.1429}}, "power": -2.342, "verdict": "pass", "notes": "claimed per-occurrence score -2.245; polyphony 0.0; 33 unread tokens left out; annealer on the real text from random keys reached -2.342"},
+ "outcome": {
+  "validation": {
+   "date": "2026-12-09",
+   "model": "it-cinquecento",
+   "file": "validation.tsv",
+   "tokens": 3225,
+   "types": 57,
+   "tokens_per_type": 56.58,
+   "score": -2.245,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -4.473,
+     "sd": 0.326,
+     "max": -3.626,
+     "z": 6.8,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.048,
+     "sd": 0.014,
+     "max": -3.029,
+     "z": 59.3,
+     "p": 0.1429
+    }
+   },
+   "power": -2.342,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.245; polyphony 0.0; 33 unread tokens left out; annealer on the real text from random keys reached -2.342"
+  },
   "class": "read in part",
   "key": "recovered",
   "method": "read after matching with key from external sources",
@@ -235,7 +283,11 @@
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
   "fraction_read_source": "read words over cipher words of reading_*.md (count_words.py, COUNTS.json): 649 of 743; holes are unread words, doubtful words and words with a supplied or changed letter",
-  "verification": ["matched control", "statistical test", "historical consistency"],
+  "verification": [
+   "matched control",
+   "statistical test",
+   "historical consistency"
+  ],
   "key_file": "key.json",
   "texts": [
    {
@@ -250,7 +302,15 @@
     "read_share": 0.85,
     "cipher_words": 127,
     "holes": 19,
-    "summary": "the writer reports that the marquis of Ventimiglia and Antonio da Pesaro have arrived and that Antonio is pressing to have Count Jacopo Piccinino taken into the Church's pay, warns that Piccinino is eager to face the Duke's men-at-arms and that the Catalans hope to make themselves lords of Italy, and advises the Duke to stay on guard."
+    "summary": "the writer reports that the marquis of Ventimiglia and Antonio da Pesaro have arrived and that Antonio is pressing to have Count Jacopo Piccinino taken into the Church's pay, warns that Piccinino is eager to face the Duke's men-at-arms and that the Catalans hope to make themselves lords of Italy, and advises the Duke to stay on guard.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 31), not the author of the reading",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-09",
+     "note": "Read reading_R5535.md line by line against translation_R5535.md: the letter construes as Italian from the arrival of the marquis of Ventimiglia and Antonio da Pesaro to the date 'Data a Roma, .vi. maii ... M.CCCC.LV.'; the Piccinino affair and 'Catelani ... sperano de farse signori d'Italia' read as sentences. Holes: eight unread words (a run of four in L10), ten words with a supplied letter, 'labirinthi?' doubtful. Grade B: coherent, but holes in most lines and words resting on probable or guess values are not marked (see NOTES Review). Images not seen."
+    }
    },
    {
     "doc": "R5537",
@@ -264,7 +324,15 @@
     "read_share": 0.837,
     "cipher_words": 123,
     "holes": 20,
-    "summary": "the writer suggests that the Duke secretly open talks with Jacopo Piccinino, who is disappointed in his affairs, through Antonio da Pesaro, and warns him of the plots that can be laid every day against his state and his sons."
+    "summary": "the writer suggests that the Duke secretly open talks with Jacopo Piccinino, who is disappointed in his affairs, through Antonio da Pesaro, and warns him of the plots that can be laid every day against his state and his sons.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 31), not the author of the reading",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-09",
+     "note": "Read reading_R5537.md against translation_R5537.md: the advice to open talks with Piccinino through Antonio da Pesaro and the warning of plots against the state and the sons construe as Italian; L08-L10 ('discaricando la somma ... S.N.?') stay obscure. Holes: five unread words, five doubtful, ten with a supplied letter, the day vii/xvii. Grade B: coherent, but holes in most lines and words resting on probable or guess values are not marked (see NOTES Review). Images not seen."
+    }
    },
    {
     "doc": "R5520",
@@ -278,7 +346,15 @@
     "read_share": 0.89,
     "cipher_words": 209,
     "holes": 23,
-    "summary": "the writer warns that the Pope is ruled by the Camerlengo and by the King of Aragon's secretary, who with the Venetians' consent are working to have Piccinino hired by the Church as a standing adversary of the Duke and to keep the Duke's and the Florentines' troops from moving, and advises that, if Siena comes to terms with Florence, those troops should openly feign attacks on Piccinino to expose the fraud."
+    "summary": "the writer warns that the Pope is ruled by the Camerlengo and by the King of Aragon's secretary, who with the Venetians' consent are working to have Piccinino hired by the Church as a standing adversary of the Duke and to keep the Duke's and the Florentines' troops from moving, and advises that, if Siena comes to terms with Florence, those troops should openly feign attacks on Piccinino to expose the fraud.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 31), not the author of the reading",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-09",
+     "note": "Read reading_R5520.md against translation_R5520.md: the Pope ruled by the Camerlengo and the King of Aragon's secretary, the plan to put Piccinino in the Church's pay, and the feint against him construe as sentences, with the date Rome, 10 July. Holes are scattered: five unread words and eighteen with a supplied letter. Grade B: coherent, but holes in most lines and words resting on probable or guess values are not marked (see NOTES Review). Images not seen."
+    }
    },
    {
     "doc": "R5541",
@@ -292,7 +368,15 @@
     "read_share": 0.887,
     "cipher_words": 284,
     "holes": 32,
-    "summary": "the writer reports that the Venetians at Rome resent the Duke's marriage alliance with the King of Aragon, say they will begin the war within eight months if the King lives, are seeking a pact with the King of France and passage through Savoy into Lombardy, and joke that the Duke's son Galeazzo is to go to Venice, and that the Bishop of Pavia confirms their discontent."
+    "summary": "the writer reports that the Venetians at Rome resent the Duke's marriage alliance with the King of Aragon, say they will begin the war within eight months if the King lives, are seeking a pact with the King of France and passage through Savoy into Lombardy, and joke that the Duke's son Galeazzo is to go to Venice, and that the Bishop of Pavia confirms their discontent.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 31), not the author of the reading",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-09",
+     "note": "Read reading_R5541.md against translation_R5541.md: the Venetians' resentment of the Aragon marriage alliance, messer Petro da Vicenza, war within eight months and the French pact construe as Italian. Holes: unread signs inside several words ('[·][·][·]geno', '[·][·][·]tamente'), supplied letters, the day and the month read with two letters supplied. Grade B: coherent, but holes in most lines and words resting on probable or guess values are not marked (see NOTES Review). Images not seen."
+    }
    }
   ],
   "provenance": "mixed",
