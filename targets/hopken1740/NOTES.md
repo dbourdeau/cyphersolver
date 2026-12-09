@@ -581,6 +581,8 @@ text). On the page, "3 have a marked repair" and "23 carry a marked repair" now 
 - Reply continuation: places that do not give the expected word (tecon and insiconer: 1778 con where tenue and insinuer need 1774 nu, digits clear, twice; la l'accommodement), two doubtful digits read by sense (51L-04 g1, 52L-03 g11), 16 doubtful groups (51R-07 g3 1500? over 1300) - blocker: open-codes; misread digits or slips of the encipherer; "mal ha" now reads malgre with 1496 = gre
 - Reply continuation: the human check is self-reported and covers eight rows of 157 (50R-05, 51L-03, 51R-07, 52L-03, 52R-13, 53L-11, 54L-17, 54R-04); no second reader of the rest, and not run through _check_reading.py (checker share 0.56 earlier, shape reading) - blocker: needs-physical-access
 
+- Bare dispatches of 1/12 Sep 1741, I/9/27 images 93L-95L (issue #1589, round 29): values inferred from the bare context only (1539 sw, 1903 persien, 1772 scha, 1280 bri, 1893 sam, 1773 qua, 1136 sy), the groups 1886 1384 1415 and 1496 1282 1809 that give no word in 94R, and 1075, 1473, 1303 (no value) - blocker: open-codes; 19 holes in 246 words, the glossed runs of I/9/25-27 would settle most
+
 ## Not part of this target (not worked)
 
 The following were surveyed or left aside and are not unread pieces of the documents above: (the rest of the Castellane exchange, image 50 right page and images 51-54, is no longer listed here: contributed and integrated on 16 Nov 2026, see the continuation below); the first-code pages of I/9/24 (images 40, 106 glossed, 139 bare; image 40 would be a held-out page for the hopken1739 key) and the glossed second-code runs of I/9/25-27 (images 8, 54, 100, 240, 286, 329, 135), which are the material that would confirm the context values above; the three-digit number code of I/9/25 image 99 (a different system); the continuation of Lit. A beyond image 147; catalogue 2241 (volume I/9/23, not opened) and the rest of 2244 (volume I/9/28 beyond images 227-229: bare runs at 198, 246, 342 and others, glossed passages at 29, 86, 114, 397, 539, not opened; image 482 is in another code); in I/9/29 (catalogue 2242), the pages around Lit. B: images 78-80 (French cipher with clear words; image 79 right headed "2. Lit. [?]"), 82 right (headed "Doublette") and 83-85 (further bare pages), none transcribed, and image 56 (a small-number cipher with a Swedish gloss, another system), not worked. The original (non-duplicate) copy of Lit. B, and any Lit. A beside it, was not looked for beyond images 78-86 of I/9/29; a second copy would be a separate witness that could settle the doubtful digits of Lit. B.
@@ -717,3 +719,40 @@ read here on the full-size image (R0003636 image 51, row 7: 1248 1227 1500 1408 
 **Human check.** The contributor reports having checked eight rows digit by digit against the images, all matching: 50R-05, 51L-03, 51R-07, 52L-03, 52R-13, 53L-11, 54L-17 and 54R-04 (self-reported; recorded as outcome.human_check).
 
 Caveats: about 20 values are new guesses; 1428 is [?ee], [?e] or [?e'] by context, so its value is not fixed by this text; the check_marks.py count is the contributor's marking run here, not an independent one.
+
+## Bare dispatches of 1/12 September 1741, vol. I/9/27 images 93L-95L (issue #1589, Viktor Kvant, round 29)
+
+**Contributed by Viktor Kvant (GitHub Precatio, with AI agents), issue #1589, 9 Dec 2026**, with a Zenodo deposit
+10.5281/zenodo.25009416 (CC BY 4.0; downloaded 9 Dec 2026, SHA256SUMS checked for the files copied; PDF report not
+copied). Files in `kvant_1741sep/` (his files in `kvant_1741sep/contributor_kvant/`). His gist could not be reached from
+here. Same volume as the Castellane exchange (I/9/27 = R0003636, catalogue 2248), Höpken and Carlson to the chancery
+president, dated "1/12 Sept. 1741".
+
+- **Which key.** He rebuilt a 280-group table from the glossed leaves of R0003636 (images 8, 134-136; 2,019 glossed
+  groups), without opening this folder. Compared here: it shares 238 groups with `key_1741.tsv` and agrees on 159; most
+  of the rest differ only by v/w, å/a, ö/o or by where his EM cut a value (skri/skrif, medbrag/bra). Applied unedited to his
+  transcription of images 93L-95L, `key_1741.tsv` gives a value to 579 of the 597 groups and the same Swedish text
+  (`kvant_1741sep/decryption_key_1741.txt`, ours and his line by line). **This folder's second code; the dispatches belong
+  here.** His glossed leaves 8 and 134-136 are among the glossed runs of I/9/25-27 that "Not part of this target" names as
+  the material that would confirm the context values: his table is new key material from them (not filed here: his glossed
+  transcription is not in the deposit).
+- **Two texts.** 94R-95L (233 groups): the Grand Vizier's answer on a Swedish minister to Persia; Castellane gives leave to
+  use "the said person". 93L-93R (364 groups): the Porte's haste to have Azov demolished, Russia dropping the restitution
+  of slaves for the imperial title ("en munfull wäder"); the convention means nothing, "hwardera parten hafwa i sinnet at
+  bedraga den andra". 93L begins mid-sentence: his later comment (9 Dec 2026, issue #1589) says 90L-92R (6 more bare pages,
+  1,228 groups) precede it as one dispatch; those files (gist and a Zenodo v2 "staged") are not in hand.
+- **Recount** by the read bar, with values he inferred from the bare text's own context counted as holes unless a gloss
+  (his EM table, or `key_1741.tsv` and this folder's notes) gives them: 94R-95L 87 of 98 words (0.888), 93L-93R 140 of 148
+  (0.946); together 227 of 246 (0.923). His counts were 93 of 101 and 150 of 154 sure. Context-only values counted as
+  holes: 1539 sw (Swensk, twice), 1903 persien, 1772 scha, 1280 bri, 1893 sam (ny in key_1741, confirmed), 1773 qua, 1136
+  sy (twice). From key_1741: 1713 grefwen (his hole: "grefwen Castelane"), 1667 dr (ändr[i]ng), 1127 ft (haft, where he
+  reads hafwa from context). Readings `kvant_1741sep/reading_*.txt`, translations beside them.
+- **His validation** (his figures, not re-run): frozen EM on the held-out glossed leaf 136R, coverage 95.0%, SM 0.771;
+  sv18 permutation tests on the bare pages z +7.88 and +9.99. The independent check here is stronger: a key built
+  elsewhere, before his work, gives the same text.
+- **Not done in round 29:** the transcription was not compared with the images; these two texts are not yet in
+  `profile.json` texts or in the headline share (the three bare documents of 1741 above), because the full dispatch
+  (90L-93R) is expected; when it arrives, add both as texts, recount the headline and update the page.
+
+Gaps added: the context-only values above (open-codes; the glossed runs of I/9/25-27 would settle them); 1886 1384 1415
+and 1496 1282 1809 (two places in 94R that give no word), 1075, 1473, 1303 (no value) - blocker: open-codes.

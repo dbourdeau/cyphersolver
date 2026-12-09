@@ -1,0 +1,97 @@
+{
+  "seed": 20261209,
+  "n_perm": 1000,
+  "ab_bare_sm": 0.99581,
+  "gate1_heldout_00136R": {
+    "cov": 0.9504,
+    "sm": 0.7708
+  },
+  "dispatch_A": {
+    "raw_em": {
+      "n_total": 233,
+      "n_mapped": 220,
+      "cov": 0.9442,
+      "bpt": 3.739,
+      "null_mean": 5.0342,
+      "null_sd": 0.1835,
+      "z": 7.06,
+      "beaten": 1000,
+      "n_perm": 1000
+    },
+    "full_key": {
+      "n_total": 233,
+      "n_mapped": 228,
+      "cov": 0.9785,
+      "bpt": 3.675,
+      "null_mean": 5.0936,
+      "null_sd": 0.1801,
+      "z": 7.88,
+      "beaten": 1000,
+      "n_perm": 1000
+    },
+    "word_count": {
+      "sure": 93,
+      "probable": 3,
+      "holes": 5,
+      "total": 101,
+      "andel_last": 0.9505,
+      "status": "READ"
+    }
+  },
+  "dispatch_B": {
+    "raw_em": {
+      "n_total": 364,
+      "n_mapped": 350,
+      "cov": 0.9615,
+      "bpt": 3.8967,
+      "null_mean": 5.1483,
+      "null_sd": 0.1821,
+      "z": 6.87,
+      "beaten": 1000,
+      "n_perm": 1000
+    },
+    "full_key": {
+      "n_total": 364,
+      "n_mapped": 361,
+      "cov": 0.9918,
+      "bpt": 3.6485,
+      "null_mean": 5.3543,
+      "null_sd": 0.1708,
+      "z": 9.99,
+      "beaten": 1000,
+      "n_perm": 1000
+    },
+    "word_count": {
+      "sure": 150,
+      "probable": 1,
+      "holes": 3,
+      "total": 154,
+      "andel_last": 0.9805,
+      "status": "READ"
+    }
+  },
+  "combined": {
+    "raw_em": {
+      "n_total": 597,
+      "n_mapped": 570,
+      "cov": 0.9548,
+      "bpt": 3.8352,
+      "null_mean": 5.1287,
+      "null_sd": 0.1707,
+      "z": 7.58,
+      "beaten": 1000,
+      "n_perm": 1000
+    },
+    "full_key": {
+      "n_total": 597,
+      "n_mapped": 589,
+      "cov": 0.9866,
+      "bpt": 3.6605,
+      "null_mean": 5.2838,
+      "null_sd": 0.1791,
+      "z": 9.07,
+      "beaten": 1000,
+      "n_perm": 1000
+    }
+  }
+}
