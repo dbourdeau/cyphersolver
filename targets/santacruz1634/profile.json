@@ -1,0 +1,198 @@
+{
+ "schema_version": 1,
+ "target": "santacruz1634",
+ "title": "Philip IV to the Marquis of Santa Cruz, Madrid, 8 September 1634 (catalogue 4401): the levies for Milan, in the 1634 key",
+ "documents": [
+  {
+   "id": "santa-cruz-c51-d113",
+   "read": "read in part",
+   "shelfmark": "AHNOB, SANTA CRUZ,C.51,D.113 (PARES 12877594, frame 29)",
+   "date": "8 September 1634",
+   "year": 1634,
+   "country": "Spain",
+   "route": "Madrid -> the Marquis of Santa Cruz",
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Marked '[Sin descifrar]' in the PARES inventory of unit D.106-116; no clear copy identified."
+   },
+   "length": {
+    "tokens": 217,
+    "unit": "symbols",
+    "measured": true,
+    "file": "vandergalien/4401/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "PARES images, frame 29",
+    "image_quality": "good",
+    "notes": "Blind transcription (Gemini) from 2.4-8x crops, frozen before decoding; a second independent transcription agrees on 216 of 217 signs. Lines 29.00-29.08 compared with the image here (9 Dec 2026): as transcribed."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "The 1634 cipher of Philip IV's letters to Santa Cruz: a syllabary of two- and three-letter groups (tin, cel, pan, ton), numbers (13, 16, 42 = en) and drawn signs (Punder = e, Xeq, DEL), with word codes (Cshape = cardenal, 104 = republica) and marks. Different from key B of 1632.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 191,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No published text or clear copy known; catalogue 4401 (6 Dec 2026) open.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "sibling key"
+  ],
+  "attack": "known plaintext",
+  "first_date": "2026-12-09",
+  "last_date": "2026-12-09",
+  "human_role": "Craig Vander Galien directed the work and takes responsibility for the edition; AI agents (Codex, Gemini, Claude) rebuilt the key, transcribed, read and translated. Sent as issue #1548; the project checked the key against the sure words, the count and the transcription against the image.",
+  "models": [
+   "OpenAI Codex, Google Gemini, Anthropic Claude (contributor's agents)",
+   "Claude Opus 5.5 (project review)"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-09",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching",
+    "manual reconstruction"
+   ],
+   "what": "Contributor: 1634 key built from the period decipherments of sibling letters (D.96 margin, D.101/102, D.103/104, D.108, D.111/112, D.114/115, D.121): 191 signs, grade D. Work done before the issue date.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "transcription",
+   "what": "Contributor: D.113 transcribed blind (sign names only, no values) and frozen; a second transcription agrees on 216 of 217 signs.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Contributor: 90 of 94 words read with the key including DEL+ = carga (from D.108/D.112).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "control",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Contributor: DEL+ = carga rejected: D.112 reads encargar where its own cipher D.111 spells encaminar; 89 of 94.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Project: all 89 sure words reproduced from the primary values of key.json (all grade D); D.113 not cited in the key's evidence; recount 89/94; frame 29 lines 29.00-29.08 compared with the transcription.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "Key rebuilt by the contributor from period decipherments of other 1634 letters of the same correspondence (D.96-D.121), then applied to the undeciphered D.113; D.113 is not among the key's sources.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.947,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "vandergalien/4401/words.tsv, recounted here (9 Dec 2026): 94 cipher words, 89 sure, 5 holes; 89/94 = 0.947.",
+  "first_break": true,
+  "verification": [
+   "contemporary decipherment",
+   "historical consistency"
+  ],
+  "credits": [
+   {
+    "who": "vandergalien",
+    "role": "solution",
+    "note": "1634 key rebuilt from the sibling decipherments; D.113 transcribed and read in part, Spanish reading and English translation (edition github.com/CraigVG/santa-cruz-1632-1634-ciphers)",
+    "date": "2026-12-09",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1548"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "codes 49' (priesa), han~ (os), 135+ (socorrais), 88 (particular)",
+    "blocker": "open-codes"
+   },
+   {
+    "item": "DEL+ (encaminar): the only pair contradicts itself",
+    "blocker": "open-codes"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "santa-cruz-c51-d113",
+    "label": "Philip IV to the Marquis of Santa Cruz, Madrid, 8 September 1634 (AHNOB SANTA CRUZ,C.51,D.113; catalogue 4401)",
+    "transcription": "vandergalien/4401/transcription.txt",
+    "decryption": "vandergalien/4401/decryption.txt",
+    "reading": "vandergalien/4401/reading_es.md",
+    "translation": "vandergalien/4401/translation_en.md",
+    "language": "es",
+    "state": "read in part",
+    "summary": "Cardinal Albornoz has reported that the State of Milan was left short of men by the troops the Cardinal-Infante Ferdinand took with him; Philip orders Santa Cruz to speed the passage of the levies and to succour the state, and to acknowledge receipt.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude Opus 5.5 (maintainer review)",
+     "reader_kind": "model",
+     "date": "2026-12-09",
+     "note": "One coherent paragraph; the five holes sit inside sentences whose frame is sure."
+    },
+    "read_share": 0.947
+   }
+  ],
+  "key_file": [
+   "vandergalien/4401/key.json",
+   "vandergalien/4401/rejected_value.json"
+  ],
+  "provenance": "contributed",
+  "validation": {
+   "date": "2026-12-09",
+   "verdict": "not applicable",
+   "notes": "No held-out test: the key was built from all the sibling pairs and not scored on a deciphered letter kept apart. The project's check reproduces the sure words from the key; it is a replay, not a test."
+  }
+ }
+}
