@@ -3,8 +3,7 @@ import json
 from pathlib import Path
 
 here = Path(__file__).resolve().parent
-repository = here.parents[1]
-key_file = repository / "targets/milan1494/aaymeloglu/key.json"
+key_file = here.parent / "aaymeloglu" / "key.json"  # targets/milan1494/aaymeloglu/key.json
 signs = json.loads(key_file.read_text())["signs"]
 
 
