@@ -553,6 +553,11 @@ PAGES = [
          blurb='A seven-page royal cipher letter to the governor of Milan, marked &ldquo;sin descifrar&rdquo; in the Archivo Hist&oacute;rico de la Nobleza (SANTA CRUZ C.50 D.213). Brice Dudout rebuilt the key from fourteen cipher and decipherment pairs of the same correspondence and tested it once on a held-out letter (0.752 of words, 0.857 of characters, passed by one word), then read 1,057 of 1,172 cipher words as sure (90.2%, under the 95% bar). The King approves the Casale agreement obtained by Mazarini, wants peace by March and orders a secret inquiry into the army. Contributed by Brice Dudout.',
          quote='&ldquo;con el Emperador en estado tan quebrado y desacreditado, se ha soldado la reputaci&oacute;n con ventaja&rdquo;',
          rights='Archivo Hist&oacute;rico de la Nobleza (PARES); text and translation: Brice Dudout, CC BY 4.0'),
+    dict(slug='santacruz1632', label='Philip IV to Santa Cruz 1632 (key B)', year='1632', y=1632.48, place='Madrid &rarr; Flanders', st='partial', stt='key from external plaintext &middot; partial',
+         title='Philip IV to the Marquis of Santa Cruz and to Fray Diego de Quiroga, June&ndash;September 1632',
+         blurb='Three royal cipher letters of 1632 kept undeciphered in the Santa Cruz papers (AHNOB SANTA CRUZ C.51 D.61, D.75, D.80), all in key B, a cipher different from the key A of 1629&ndash;32. Craig Vander Galien rebuilt key B from contemporary decipherments of other letters in the same file and read 1,089 of 1,337 cipher words as sure (81.5%), under the 95% bar: the quarrel of the army commanders in Flanders and the soldiers&rsquo; pay, imperial help against the Dutch at Maastricht, and the reform of the army after Maastricht fell. Contributed by Craig Vander Galien.',
+         quote='&ldquo;en todo lo militar se guarde lo acostumbrado sin admitir r&eacute;plica&rdquo;',
+         rights='Archivo Hist&oacute;rico de la Nobleza (PARES); edition: Craig Vander Galien, CC BY 4.0'),
     dict(slug='sabran1633', label='Louis XIII&ndash;Sabran cipher 1631&ndash;35', year='1631&ndash;1635', y=1631.24, place='Dijon and Genoa &rarr; Paris', st='partial', stt='read in part',
          title='The Louis XIII&ndash;Sabran cipher, 1631&ndash;1635',
          blurb='Louis XIII&rsquo;s letter of 1631 to his resident at Genoa and the cipher passages of Melchior de Sabran&rsquo;s letter-books of 1633 and 1635 (BnF Baluze 155, fr. 4134, fr. 4135) share one cipher. George Lasry recovered its key with CTTS in 2022 and in 2026 deciphered 18 letters from 43 images: the Prince of Monaco, a plot to seize Savona for Savoy, Genoa in the war of 1635. One code and seven listed leaves are open.',
@@ -715,6 +720,11 @@ PAGES = [
          title='Lord Maltravers to the Earl of Ormonde, 1634&ndash;35',
          blurb='Two letters printed by the HMC in 1895 with 59 figures of a numerical cipher and no decipherment. The key was recovered from the adjacent cleartext: a regular alphabet in blocks of three consecutive figures (consonants from 7, vowels from 64), nulls 91&ndash;111 and a small nomenclator. Seven of the nine code numbers were identified from Wentworth&rsquo;s dispatches in Knowler&rsquo;s <i>Strafforde&rsquo;s Letters</i> (1739).',
          quote='&ldquo;he was angry [with the Lord Deputy] &hellip; upon his motion [Ormonde] is to be a councellor&rdquo;'),
+    dict(slug='santacruz1634', label='Philip IV to Santa Cruz 1634', year='1634', y=1634.69, place='Madrid &rarr; the Marquis of Santa Cruz', st='partial', stt='key from external plaintext &middot; partial',
+         title='Philip IV to the Marquis of Santa Cruz, Madrid, 8 September 1634',
+         blurb='A one-page royal cipher letter kept undeciphered in the Santa Cruz papers (AHNOB SANTA CRUZ C.51 D.113), in the cipher of 1634. Craig Vander Galien rebuilt the key from the decipherments of sibling letters of 1634 and read 89 of 94 cipher words as sure (94.7%, one word under the 95% bar): Milan has been stripped of men by the Cardinal-Infante&rsquo;s march, and the King orders Santa Cruz to speed the levies. Contributed by Craig Vander Galien.',
+         quote='&ldquo;qu&aacute;n desguarnecido de gente quedaba el estado de Mil&aacute;n&rdquo;',
+         rights='Archivo Hist&oacute;rico de la Nobleza (PARES); edition: Craig Vander Galien, CC BY 4.0'),
     dict(slug='ferdinand1634', label='Ferdinand to Trauttmansdorff 1634', year='1634', y=1634.87, place='Ferdinand &rarr; Trauttmansdorff', st='stuck', stt='cipher not seen',
          title='Ferdinand to Trauttmansdorff, 1634',
          blurb='A copy of a cipher letter of 13 November 1634 from Ferdinand, King of Hungary and Bohemia, to his high steward Maximilian von Trauttmansdorff, during the Pirna talks with Saxony (SOA Plze&#328;, RA Trauttmansdorff&#367;, kart. 6, inv. &#269;. 68). M&iacute;rka (2012) describes a cipher of two- and three-digit numbers that he could not break. No image is online or in print, so the ciphertext was not seen; Ferdinand&rsquo;s graphic-sign cipher of October 1634 is a different system.',
@@ -4270,6 +4280,8 @@ IMAGES['santacruz1399'] = None
 IMAGES['biglia1565'] = None
 IMAGES['genes1643'] = None
 IMAGES['santacruz1630'] = None
+IMAGES['santacruz1632'] = ('santacruz1632_lead.jpg', 'Philip IV to Santa Cruz, 30 September 1632 (D.80): the cipher lines', 'Archivo Hist&oacute;rico de la Nobleza, SANTA CRUZ, C.51, D.80 (PARES 12877458, frame 48)')
+IMAGES['santacruz1634'] = ('santacruz1634_lead.jpg', 'Philip IV to Santa Cruz, 8 September 1634 (D.113): the cipher lines', 'Archivo Hist&oacute;rico de la Nobleza, SANTA CRUZ, C.51, D.113 (PARES 12877594, frame 29)')
 IMAGES['jafet1400'] = None
 IMAGES['exea1408'] = None
 IMAGES['comuel1415'] = None

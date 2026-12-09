@@ -6449,6 +6449,22 @@
    "year": 1150,
    "found": 1795,
    "note": "Engraved letter table in Denis, Codices theologici I/3 (1795), col. 3063, from Kollar's alphabet; Ludolf's 17th-c. key is lost. Corrected here against the Vulgate in e, g, n, t, x and the final s (lectionary hand; 653 of 658 letters on fol. 42v and 83v) and rebuilt for the charm hand (targets/vienna1134/readings/alphabet.md, g2_table.md)."
+  },
+  {
+   "id": "k-vandergalien-santacruz-keyb-1632",
+   "label": "Key B of Philip IV for the Marquis of Santa Cruz in Flanders, 1632, rebuilt by Craig Vander Galien",
+   "kind": "scholar's key",
+   "by": "Craig Vander Galien (with Claude and Codex)",
+   "year": 1632,
+   "note": "Homophonic syllabary of numbers, letter groups and drawn signs with a nomenclator, marks and null signs. 164 signs aligned on the contemporary decipherments D.66/67, D.68/69, D.70/71 and D.76 (AHNOB SANTA CRUZ C.51), with parallels from D.73 and D.77. Different from key A (K6A)."
+  },
+  {
+   "id": "k-vandergalien-santacruz-1634",
+   "label": "Cipher of Philip IV for the Marquis of Santa Cruz, 1634, rebuilt by Craig Vander Galien",
+   "kind": "scholar's key",
+   "by": "Craig Vander Galien (with Codex and Gemini)",
+   "year": 1634,
+   "note": "Syllabary of letter groups, numbers and drawn signs with word codes. 191 signs aligned on the period decipherments of D.96, D.101/102, D.103/104, D.108, D.111/112, D.114/115 and D.121 (AHNOB SANTA CRUZ C.51). DEL+ left unvalued (its one pair contradicts itself)."
   }
  ],
  "links": [
@@ -10567,6 +10583,18 @@
    "target": "eraso1552",
    "how": "adapted",
    "note": "Craig Vander Galien's frozen table of the published key (AGS D/00203, Meister, Bertomeu Masiá, Tomokiyo), frozen after pages 1-12 of the Eraso memorandum and adjusted for Spanish in the 1548 Figueroa letter (targets/eraso1552/contributor_cvg/key/); 822 of 852 (1548) and 2,350 of 2,536 (memorandum) cipher words sure"
+  },
+  {
+   "key": "k-vandergalien-santacruz-keyb-1632",
+   "target": "santacruz1632",
+   "how": "rebuilt from",
+   "note": "rebuilt from the contemporary decipherments of sibling letters in the unit D.61-84; applied to D.61, D.75 and D.80, with nine values for D.61 from its second encipherment D.62"
+  },
+  {
+   "key": "k-vandergalien-santacruz-1634",
+   "target": "santacruz1634",
+   "how": "rebuilt from",
+   "note": "rebuilt from the period decipherments of 1634 sibling letters; applied to D.113, which is not among its sources"
   }
  ],
  "sources": [
@@ -14057,6 +14085,11 @@
    "key": "k-entick1795-jones",
    "target": "wilkinson1789",
    "note": "checked at the 1096 anchor 163.[28]- glory (7 Dec 2026): p. 163 of this setting is GAR-GAZ, 39 lines in col. 1; not the 1096 book"
+  },
+  {
+   "key": "k-dudout-santacruz1630-k6a",
+   "target": "santacruz1632",
+   "note": "key A (K6A) compared with key B: 2 of 46 shared signs agree; a different key"
   }
  ]
 }
