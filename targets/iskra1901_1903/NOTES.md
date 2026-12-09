@@ -1,5 +1,9 @@
 # iskra1901_1903: cipher passages in letters to the Iskra editors, 1901-1903 (leads 4571-4574)
 
+Status: in progress (maintainer review, 9 Dec 2026). The doc. 449 block is deciphered with the Gimn key; the other
+three letters are in other keys that are not identified, so under "one key, one entry" doc. 449 should become its own
+target before it is written up, and the three unread letters stay open (see Remaining gaps and Escalation).
+
 Source for all ciphertext: *Perepiska V. I. Lenina i redaktsii gazety „Iskra“ s sotsial-demokraticheskimi organizatsiiami v Rossii, 1900-1903*, 3 vols (Moscow, 1969-1970). PDFs: leninism.su/images/PDF/perepiska11.pdf, perepiska2.pdf, perepiska3.pdf. The ciphertexts are transcribed from the printed pages. No manuscript was seen and no page images are reproduced.
 
 | lead | doc. | letter | tokens | state |
@@ -96,3 +100,47 @@ Also tested without result (9 Dec 2026): the 214 fables of Krylov on Wikisource 
 - Control: N. K. Krupskaya's decipherments made at the time, as printed by the 1969 editors.
 - Lead: Daniel Bourdeau (4571-4574).
 - Work: Claude agents run by Brice Dudout.
+
+## Maintainer review (9 Dec 2026, round 27)
+
+- The decode was checked by hand on the first tokens of the doc. 449 block (10.2 и, 2.2 а, 1.6 я, 2.5 к, 11.4 о,
+  rows from the poem's 2nd line) and `scripts/decode.py` was rerun; the output agrees with
+  `verification/decode_output.txt`. The two lineations are the only choice made; the key is not fitted to the block.
+- Contamination: *Perepiska* prints Krupskaya's readings of the seven body words of doc. 449 and of doc. 277, but
+  not of the final block, which its editors only guessed at (doc. 450, note: "probably J. Richter's"). Sinelnikov
+  says the key fails on the block. No earlier reading of the block is known, apart from Sinelnikov's 2026 revision,
+  which could not be opened.
+- Read bar: the block has 8 cipher words with one hole (‹иа›), so it is read under the short-text floor
+  (`floor_used`); the profile had 0.95, now 0.875 with the floor recorded.
+- Duplicates: leads 4571-4574 match no existing target or catalogue entry (searched `targets/*/profile.json`,
+  `catalogue.json`, `research/leads.json` for the lead ids, Iskra, Lepeshinskii, Basovskii, Bogdanov, Elizarova).
+
+## Transcription doubts
+
+- none: the ciphertext is transcribed from the printed edition (no manuscript seen), not from handwriting; each
+  token of the doc. 449 block gives a letter of the address under the key, and the clear "Ф" and "30" are printed as
+  such. The manuscript (TsPA IML f. 2, op. 1, d. 769, l. 18v) was not seen.
+
+## Remaining gaps
+
+- doc. 449, first two letters ‹иа› - blocker: too-short; two tokens with no context; the manuscript would show
+  whether they are a false start.
+- doc. 266 (Basovskii), 152 groups - blocker: no-key-material; about 25 poem keys and the 214 Krylov fables fail;
+  100 distinct groups among 152, so the key text is needed.
+- doc. 517 (Bogdanov), 17 groups - blocker: no-key-material; the 1902 "Tanya" key is not identified, the 1903 one
+  fails, and Krupskaya could not read it either (doc. 527).
+- doc. 1319 (Elizarova), 5 + 13 groups - blocker: not-attempted; Plekhanov's *Obosnovanie narodnichestva* (1896),
+  pp. 150 and 200, named as the Samara bureau's keys, has not been tried.
+- Sinelnikov, *Obojudoostroe oruzhie* (2026) - blocker: not-attempted; the libmonster.ru copy refuses scripts and
+  browsers; whether it reads any of these passages is unknown.
+
+## Escalation
+
+- [x] siblings: doc. 277 (Dimka, same poem) used as a control; doc. 450 and 528 corroborate the address.
+- [x] clear-pages: the edition prints Krupskaya's readings where they exist; none for the four passages.
+- [x] known-keys: Sinelnikov's keys for the period, about 25 poems and the 214 Krylov fables tried.
+- [ ] print: Sinelnikov's 2026 revision not opened; the 1896 Plekhanov edition not found.
+- [n/a] key-rebuild: the unread passages are too short and too varied (100 distinct groups in 152) to rebuild a
+  key text from the ciphertext alone.
+- [ ] retry: to do once a key text or Sinelnikov's revision is found.
+
