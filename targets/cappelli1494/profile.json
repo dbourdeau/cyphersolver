@@ -1,0 +1,190 @@
+{
+ "schema_version": 1,
+ "target": "cappelli1494",
+ "title": "Francesco Cappelli to Piero de' Medici, near Celle, 1 August 1494 (ASF MAP XLIX 223)",
+ "documents": [
+  {
+   "id": "map49-223",
+   "read": "read in part",
+   "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza XLIX, doc. 223, c. 362r",
+   "date": "1494-08-01",
+   "year": 1494,
+   "country": "Italy",
+   "route": "Francesco Cappelli, chancellor (camp near Celle) -> Piero di Lorenzo de' Medici (Florence)",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No gloss on 223; the key comes from the contemporary interlinear decipherment of Cappelli's letter of 5 May 1494 (XLIX 228)."
+   },
+   "length": {
+    "tokens": 78,
+    "unit": "symbols",
+    "measured": false,
+    "file": "august.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Andrew Beling's AI agents from the ASF image (1272 px; PR #1580); a further agent compared the word groups of the first two lines with the original; the review compared word divisions and sign counts of all three lines with the image",
+    "image_quality": "fair",
+    "notes": "Three lines, 78 signs in 20 cipher words, with the clear 'che non bisogna' inside (--measure on august.tsv gives 104 tokens, which include the column header, line numbers, separators and the three clear words)."
+   },
+   "places": {
+    "from": "Celle",
+    "to": "Florence"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "A sign alphabet, one sign a letter as far as seen, with a joined sign for ct and code numbers (29, 30, 31) followed by a separate crossed marker; words spaced.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": "unknown",
+  "diacritics": {
+   "used": "unknown"
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No earlier reading of the August cipher found; the key source is the contemporary gloss of a different letter (XLIX 228). Catalogue 2563 (13 Nov 2026) recorded the cipher as bare.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Andrew Beling directed AI agents (Claude Opus models); no person checked the signs.",
+  "models": [
+   "Claude Opus"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-06",
+   "kind": "crib",
+   "technique": [
+    "repeat/pattern analysis"
+   ],
+   "what": "A word-pattern search on the August cipher proposed intendere or variabili for a nine-sign group; intendere, cose, strane, tanti gave a ten-sign table, frozen locally before the companion letters were opened (verification/first-key.md).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "control",
+   "what": "Pre-declared test of the frozen ten-sign table on the first two cipher lines of XLIX 228: at least two adjacent fully read Italian words needed; observed 0 pairs (every group has a sign outside the table), 999 of 999 shuffles also 0 (prespecified-result.txt). XLIX 224 has no cipher.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "key from source",
+   "what": "Sign table rebuilt from the contemporary interlinear decipherment of Cappelli's letter of 5 May 1494 (XLIX 228, c. 375r-v; also 232 c. 380v and the slip in 234) by one reader before seeing August; the gloss 'Dionigi et Maestrino' over 29 and 31 (key.tsv).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "reading",
+   "what": "The rebuilt table applied to the August cipher (replay.py -> replayed.tsv): '[di?] 29 come di 31 intendere a [l]a giornata cose strane. C[h]iaritevi ora di tucto da 30, che non bisogna avere tanti rispecti.' The Milan/Soderini sheet LXXII 183 gives no continuous reading of the same groups.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "verification",
+   "what": "Retrospective letter comparison on eight glossed groups of 228 with the first table: 35 of 39 sign instances agree with the gloss, best of 999 permutations 21 (aligned with the gloss; descriptive only).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Review round 29: image A0000693 fetched (SHA-256 as in sources.tsv); dateline MCCCCLXXXXIIII and Morandini II p. 488 (ago. 1, n. 223) confirm 1 Aug 1494 and Cappelli; word divisions and sign counts of the three cipher lines agree with august.tsv; scripts re-run with identical output. 16 read of 20 total cipher words.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The alphabet was rebuilt from the contemporary interlinear decipherment of a sibling letter of the same writer in the same filza (XLIX 228, 5 May 1494) and applied to the bare August letter; an earlier table built from the August text alone failed its planned test and is not used.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.8,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.md: 16 read of 20 total cipher words; holes: the opening pair, [l]a, c[h]iaritevi, code 30.",
+  "verification": [
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "note": "transcription, sign table from the May gloss, reading, controls, with AI agents (Claude Opus models)",
+    "date": "2026-12-09",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1580",
+    "published": true
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "the interlinear decipherment of Cappelli's letter of 5 May 1494 (MAP XLIX 228)",
+    "source": "https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=61134"
+   }
+  ],
+  "texts": [
+   {
+    "doc": [
+     "map49-223"
+    ],
+    "label": "Cappelli to Piero de' Medici, near Celle, 1 August 1494",
+    "transcription": "august.tsv",
+    "decryption": "replayed.tsv",
+    "reading": "reading.md",
+    "translation": "reading.md",
+    "language": "it",
+    "state": "read in part",
+    "read_share": 0.8,
+    "summary": "Cappelli tells Piero that he hears strange things from day to day about 29 (Dionigi) and 31 (Maestrino), and urges him to get the whole matter clear from 30, without so many scruples.",
+    "reading_review": {
+     "grade": "B",
+     "by": "project (maintainer session for Daniel Bourdeau, review round 29), not the author of the reading",
+     "date": "2026-12-09",
+     "note": "Read the key output and reading.md as Italian: 'intendere a la giornata cose strane' and 'chiaritevi ora di tucto da 30, che non bisogna avere tanti rispecti' are idiomatic and join the clear words on the leaf; the code numbers fit the May gloss. Grade B: four of twenty cipher words are holes (the opening pair, la, chiaritevi's h, code 30) and the clear 'non' / 'mi' is disputed. 16 read of 20 total cipher words."
+    }
+   }
+  ],
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "code 30 (no value)",
+    "blocker": "not-attempted"
+   },
+   {
+    "item": "the opening pair after two cancellations",
+    "blocker": "illegible"
+   },
+   {
+    "item": "[l]a and c[h]iaritevi",
+    "blocker": "illegible"
+   }
+  ]
+ }
+}
