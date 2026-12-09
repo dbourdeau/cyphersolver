@@ -301,6 +301,33 @@
     "key matching"
    ],
    "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "transcription",
+   "what": "Code 182 checked on the full-size scans 00108R line 2, 00101R line 2 and 00212R line 8: written 182 on all three, so 182 = it (from the glossed 00118L, 00150R) stands; the 3 of 5973 00208L line 10 (134.3.183) is written plainly, fö{+r} stays a writer's slip.",
+   "technique": [
+    "other"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Evidence table for the codes the readings use that no glossed leaf gives (code_evidence.py, code_evidence.tsv): 34 codes; 11 used in two or more letters with a value that makes sense in each, 23 in one letter only (fitted to their text); 5 values break the alphabetical order of their glossed neighbours (120, 209, 228, 245, 336). In 5973, counting single-letter values as holes would give 47 of 51.",
+   "technique": [
+    "key matching"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "access",
+   "what": "Principal copy of the doublet 5973 (00207R-00208L) sought in the R0003391 thumbnails: not found.",
+   "technique": [
+    "other"
+   ],
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -336,25 +363,21 @@
   ],
   "gaps": [
    {
-    "item": "Eighteen words with the writer's slips across the six letters (now including `s{+ke}pp` in 5871)",
+    "item": "Eighteen words with the writer's slips across the six letters (s{+ke}pp in 5871; fö{+r} in 5973 checked on the image)",
     "blocker": "illegible",
-    "detail": "the signs are on the scan, the writer wrote another number; the rebuilt key does not qualify for the one-digit rule"
+    "detail": "the writer's figures, written plainly but wrong"
    },
    {
-    "item": "Guessed words (`[?så]`, `[?kos]`, `[?ut]sände`, `[?simmf]`, `[?mäckn]`, `[?däman]`)",
+    "item": "Guessed words ([?så], [?kos], [?ut]sände, [?simmf], [?mäckn], [?däman])",
     "blocker": "open-codes"
    },
    {
-    "item": "35 codes used in the readings that occur in none of the glossed leaves sent (46 words marked sure depend on them): values from alphabetical position and context, evidence per code not yet set out",
-    "blocker": "not-attempted",
-    "detail": "his provenance column marks 256 of 257 values as alphabetical fill and cannot be used"
+    "item": "23 codes used in one letter only and given by no gloss (34 in all, code_evidence.tsv)",
+    "blocker": "open-codes",
+    "detail": "values fitted to the text they are counted on; a further glossed System 3 leaf would test them"
    },
    {
-    "item": "Code 182 = it on the scans of 00108R, 00101R and 00212R (his check), not opened here",
-    "blocker": "not-attempted"
-   },
-   {
-    "item": "Transcription not compared with the images here",
+    "item": "Transcription not compared with the images line by line",
     "blocker": "not-attempted"
    }
   ]
