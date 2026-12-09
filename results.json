@@ -14,6 +14,14 @@
    ],
    "rows": [
     {
+     "target": "**Fabian von Fersen (Malmö) → Karl XI**, two cipher letters, Riksarkivet, letters to the King from Skåne, Halland and Blekinge, SE/RA/1134/12/1/7 (R0003389), images 00369-00371 and 00367-00368 (catalogue 5786 and 5787, removed; contributed by Viktor Kvant, issue #1566; not on DECODE)",
+     "date": "4 and 9 June 1677",
+     "landed": "9 Dec 2026",
+     "extent": "complete (0.958 of 252 and 0.968 of 90 cipher words)",
+     "result": "**Key recovered from the ciphertext alone by Viktor Kvant** (with AI agents): annealing with a 17th-century German model on the 4 June letter gave a 3×8 letter grid repeated in three blocks shifted five columns (12-99, three homophones a letter), 21 nulls (7, 8, 9 and groups ending in 0 or 1) and a German nomenclator 100-389 (47 codes, 11 probable); the frozen key reads the 9 June letter (his held-out test, not frozen in this repository, so its order rests on his record). Replayed here on all 1,716 groups, two unmarked letter changes fixed, first four cipher lines of each letter checked on the scans, statistical test pass (−2.328 against −6.000 random, −4.054 shuffled refit). Cavalry without horses (207 mounted, 94 dismounted), the Kalmar Castle and the Havfru taken, troops from Hesse, Brunswick, Lüneburg and Münster, a design on Halmstad; the Danish army before Malmö, strong in infantry. Open: seven probable codes and six writer's slips counted as holes.",
+     "where": "[`targets/fersen1677/`](targets/fersen1677/) · [write-up](https://cyphersolver.com/fersen1677.html)"
+    },
+    {
      "target": "**Johann Jakob Kurtz von Senftenau (Buda) → Count Michael Adolf von Althan**, three cipher passages in a German letter, HHStA Wien, Staatenabteilungen, Türkei I, Kt. 109, Kv. 3, fol. 64r–65v (Hungaricana regest 59173; QhoD o:kuse.l.hbg.16241008a); part of catalogue item 1227, class A",
      "date": "8 Oct 1624",
      "landed": "8 Dec 2026",

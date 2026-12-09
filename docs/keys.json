@@ -6481,6 +6481,14 @@
    "by": "Ministerio de Guerra, Bogotá",
    "year": 1932,
    "note": "A route transposition with no substitution: the clear in rows of twenty letters, read down and up each pair of columns, sent in groups of ten; padding from K. The sheet carries a worked example (in use 1932; sheet undated). targets/leticia1932_clave2/key_clave2.md, scripts/clave2.py."
+  },
+  {
+   "id": "k-fersen1677",
+   "label": "Fabian von Fersen's German letter cipher, 1677: a 3x8 letter grid in three blocks shifted five columns (12-99), 21 nulls, nomenclator 100-389 (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Viktor Kvant, with AI agents",
+   "year": 1677,
+   "note": "Recovered from the bare cipher of the letter of 4 June 1677 by annealing with a 17th-century German language model and regularised to the shifted grid the annealer's output showed; applied unchanged to the letter of 9 June. Replayed by the project on all 1,716 groups; statistical test on a modern German model: pass."
   }
  ],
  "links": [
@@ -10629,6 +10637,12 @@
    "target": "leticia1932-clave2",
    "how": "read unchanged",
    "note": "the route of the key sheet, checked against its worked example; No. 181 gives the same text as No. 189 in the 1931 key"
+  },
+  {
+   "key": "k-fersen1677",
+   "target": "fersen1677",
+   "how": "rebuilt from",
+   "note": "recovered from the ciphertext of both letters (4 June the training text, 9 June read with the frozen key); 11 nomenclator values probable"
   }
  ],
  "sources": [
@@ -12437,6 +12451,9 @@
   {
    "source": "s-cyphersolver",
    "key": "k-charles1677"
+  },
+  {
+   "key": "k-fersen1677"
   }
  ],
  "unlinked": {

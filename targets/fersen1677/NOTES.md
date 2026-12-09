@@ -36,8 +36,8 @@ deposit also covers three cipher systems of Göran Sperling (Malmö 1677-1679, c
   in the reading) and `abgnpresset` (read `abg[e]presset`, now marked). After that: reproduces, every difference marked.
 - **Statistical test** (`docs/_validate.py`, model de-modern; de-1640s could not be built here, its corpus host is
   blocked): reading -2.328 per letter, random keys -6.000 (z 14.9), shuffled refit -4.054 (max -4.016): pass.
-- **Image spot check**: lines 367R L01-L04 (first four cipher lines of 5787) against the IIIF image at full size: every
-  group agrees (98.66.15.74.42.7.32 / 59.23.88.50.41.65.17.44.22.64.76.8.19.48.80.31 / ...).
+- **Image spot check**: lines 367R L01-L04 and 369R L01-L04 (first four cipher lines of each letter) against the IIIF
+  images at full size: every group agrees (98.66.15.74.42.7.32 / 59.23.88.50.41.65.17.44.22.64.76.8.19.48.80.31 / ...).
 - **Recount by the read bar** (probable words, supplied and corrected letters are holes): 5786, 252 cipher words,
   read share 0.958; 5787, 90 cipher words, 0.968 (`research/reading_audit/v10_relabel.py`). His own counts were 257
   sure + 7 probable of 264 and 92 + 1 of 93, with the supplied letters counted as read. Both letters stay above 95%.
@@ -80,8 +80,8 @@ the day after the entries were published.
 - 75 (368L L13) - read: 75 (t in *sturtze*); checked: image (his enlarged crop), decode; his record, not re-checked here
 - 35 (367R L06) - read: 35 (p), as written; checked: image (his crop), decode; the sense wants m (*meine*): a writer's slip, a hole
 - 28 (370 L07), 64 (370 L54), 54 (368L L02) - read: as written; checked: image (his crops), decode; slips for *so*, *hoffen*, *wolle*, holes
-- three A/B one-token differences (369R-370) - read: as adjudicated; checked: image (his crops), transcription (two readers)
-- 367R L01-L04 - read: as transcribed; checked: image (IIIF full size, here); all groups agree
+- three A/B one-token differences (369R-370) - read: as adjudicated; checked: image (his crops), decode (the replayed words read), transcription (two readers)
+- 367R L01-L04, 369R L01-L04 - read: as transcribed; checked: image (IIIF full size, here), decode (schwanwedel als er am mitwoche; sindt sehr starck an infanterie); all groups agree
 
 ## Credits
 
