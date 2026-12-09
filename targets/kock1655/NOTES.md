@@ -26,9 +26,8 @@ copied). His gist could not be reached from here. Files in `contributor_kvant/`.
   on the six glossed leaves. They stand in pairs and threes round the cipher words (2 190 *poloni* 2092).
 - Rebuilt by him from the glosses on 292L, 299R, 300L, 300R and tested frozen on 301L+301R (his figures: coverage 93.5%,
   SM 0.913).
-- **Same letter table as cantersten1648.** Compared here with his Cantersten 1648 table
-  (`targets/cantersten1648/contributor_kvant/nyckel_1648.tsv`): 71 of 79 shared groups agree; the others are w/v (19, 33,
-  66, 94), i/j (27) and 48 (y here, s there). Cantersten's groups above 115 are words; here the large groups are nulls. A
+- **A closely matching letter table to cantersten1648.** Compared here with the Cantersten 1648 table
+  (`targets/cantersten1648/contributor_kvant/nyckel_1648.tsv`): the two files share 77 letter groups and 71 agree; the 6 that differ are 19, 66 and 94 (w/v), 33 (u/v), 27 (i/j) and 48 (y here, s there); 14 (q) and 109 (ö) are not in nyckel_1648.tsv. Cantersten's groups above 115 are words; here the large groups are nulls. A
   sibling target, not the same key: the two pages should link each other.
 
 ## Checked here (round 29, 9 Dec 2026)
