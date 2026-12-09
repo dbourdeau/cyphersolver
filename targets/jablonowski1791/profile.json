@@ -234,6 +234,18 @@
    "kind": "verification",
    "result": "partial",
    "what": "Should-fix items of the PR #1238 audit (4 Dec 2026), notes only; no figure, key, test or verdict changed. (S1) NOTES.md now says where the 65% line was set: step 7 of the project's common decode brief (BRIEF_DECODE_COMMON v1.0, SHA-256 a6dea2f1...), in a manifest stamped by Sectigo and FreeTSA at 15:25:10 UTC on 3 Dec 2026, before the key v3 freeze (15:33:59 UTC) and the scores (16:03:19 UTC); the brief and that stamp are not in the folder, so the order rests on the contributor's record. (S3) The 13 lines in 12 frozen files that keep the working path are listed with their stamps and left unedited; the unfrozen scripts carry none. (S4) A Transcription doubts section: 52 '?' groups in 3,521 blind cipher groups (28 + 9 + 8 + 4 + 3), 10 '?' words in the blind clear copies, 2 in No 12, 1 in the 18 training pages; none rechecked on the image; the scorer gives a '?' group no value, so doubts can only lower the rates. (S5) The tests are not in the 27 Nov 2026 tools/holdout protocol; their order rests on the RFC 3161 stamps. Result partial: the doubts are counted, not settled."
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "access",
+   "what": "Write-up sweep: tried to reach the AGAD scans of ZbPop 63 on szukajwarchiwach.gov.pl (for No 11, the unsurveyed scans and a second check of the ? groups); the proxy of the project environment refused the host.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Write-up sweep: status checked against the figures (key v3 blind 63.9%-72.5% per despatch, far under the 95% read bar; class not read, no page); sibling route checked (targets/zablocki1780 holds the later 1789-1793 code, a different system); local copies of Tomokiyo's undeciphered list and Lasry's GL.htm have no Polish or Jabłonowski entry; gaps given outside blockers where the scans are needed.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -258,16 +270,28 @@
     "blocker": "open-codes"
    },
    {
-    "item": "No 11 (15 May 1792, scans 181-182): no Warsaw copy found",
-    "blocker": "not-attempted"
+    "item": "No 11 (15 May 1792, scans 181-182): no Warsaw copy found; not transcribed",
+    "blocker": "needs-physical-access",
+    "detail": "AGAD scans (szukajwarchiwach.gov.pl unit 17715882) refused by the proxy from the write-up session, 9 Dec 2026; no image in the folder"
    },
    {
     "item": "1791 bare cipher pages (scans 28-78) and scans 193-277 not surveyed in full",
-    "blocker": "not-attempted"
+    "blocker": "needs-physical-access",
+    "detail": "same host refused, 9 Dec 2026"
+   },
+   {
+    "item": "the small letters under groups: function not established",
+    "blocker": "open-codes"
+   },
+   {
+    "item": "Kucharski (2000) not seen",
+    "blocker": "needs-physical-access",
+    "detail": "library copy only"
    },
    {
     "item": "Transcription doubts: 52 ? groups in the blind cipher D1-D5, 10 ? words in the blind clear copies K1-K5, 2 in No 12, not rechecked on the image; training pages read with the gloss in view, doubts unmarked",
-    "blocker": "not-attempted"
+    "blocker": "needs-physical-access",
+    "detail": "a second reader needs the AGAD scans, refused from the write-up session, 9 Dec 2026"
    }
   ],
   "key_file": "key/key_B_v3.tsv",
