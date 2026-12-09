@@ -1,0 +1,116 @@
+{
+ "schema_version": 1,
+ "target": "charles1677",
+ "title": "Charles XI's full power for the Swedish envoys at Nijmegen (Nääs, 6 May 1677), partly in cipher: transcribed, key rebuilt from the contemporary plaintext sheet kept with it",
+ "documents": [
+  {
+   "id": "charles1677",
+   "read": "read",
+   "shelfmark": "Riksarkivet, Originaltraktater, Tyskland II (Kejsaren), SE/RA/25.3/4/II/7/B, item b (images 0004 right, 0005; plaintext sheet 0004 left)",
+   "date": "6 May 1677",
+   "year": 1677,
+   "country": "Sweden",
+   "route": "Charles XI, camp at Nääs -> Bengt Oxenstierna and Johan Paulin Olivecrantz, Nijmegen",
+   "places": {"from": "Nääs", "to": "Nijmegen"},
+   "language": "Latin",
+   "pages": 3,
+   "cleartext_in_document": "mostly clear",
+   "length": {"tokens": 443, "distinct": 168, "unit": "code groups", "measured": true, "file": "transcription_charles1677.tsv"},
+   "transcription": {
+    "by": "llm from images",
+    "source": "Riksarkivet reproduction (6 TIFF, 5744 x 4216), ordered by Brice Dudout, received 9 Dec 2026; full-resolution crops",
+    "image_quality": "good",
+    "notes": "One AI reading of the figures, doubtful groups marked ? and re-zoomed; one correction from the alignment (v4.L05 '15θ' read 158). Not a blind double transcription. 1296 written without a dot."
+   },
+   "plaintext": {
+    "location": ["loose sheet"],
+    "source": "Loose sheet dated '6 Maij 1677' kept with the power (image 0004 left): the Latin of every cipher passage, with the clear words underlined between them.",
+    "partial": false
+   }
+  }
+ ],
+ "system": {
+  "types": ["nomenclator", "homophonic"],
+  "summary": "Numbered syllabary 9-445 (letters, two- and three-letter syllables), largely in alphabetical order with homophones and many nulls, enciphering whole words and the Emperor's title inside clear Latin.",
+  "symbol_kind": "digits",
+  "digit_groups": {"width": "1-3", "separation": "dots"},
+  "distinct_symbols": 168,
+  "homophones": {"used": true},
+  "nomenclator": {"present": true, "kinds": ["syllables"], "unread_groups": 2},
+  "nulls": {"present": true},
+  "key_order": "partly alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The plaintext sheet of 6 May 1677 kept with the power (image 0004 left). No key in the folder; no edition checked.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": ["images", "contemporary plaintext", "cleartext context"],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout ordered and paid for the reproduction and set the protocol (held-out test chosen before alignment, pre-registration, one measurement). An AI agent transcribed, aligned, measured and wrote up. No person has checked the transcription.",
+  "tools": ["sips (crops)", "Python (scripts/em_align.py, em_full.py, reading.py, validation/measure.py)", "openssl ts (RFC 3161, DigiCert)"],
+  "models": ["claude-opus-5-5"],
+  "sessions": 1,
+  "first_date": "2026-12-09",
+  "last_date": "2026-12-09"
+ },
+ "solution": [
+  {"date": "2026-10-28", "kind": "access", "what": "Riksarkivet open data API: item 7/B not digitised; reproduction to be ordered.", "result": "failed"},
+  {"date": "2026-12-09", "kind": "access", "what": "Reproduction ordered from Riksarkivet by Brice Dudout received (6 TIFF).", "result": "worked"},
+  {"date": "2026-12-09", "kind": "transcription", "what": "443 groups in nine passages transcribed from full-resolution crops; loose plaintext sheet transcribed.", "result": "worked"},
+  {"date": "2026-12-09", "kind": "verification", "what": "Held-out portion (v5.L01-L02 and P2-P8, 156 groups, 222 letters) fixed before alignment and timestamped (RFC 3161, DigiCert, 07:01:53 GMT).", "result": "worked"},
+  {"date": "2026-12-09", "kind": "known plaintext", "what": "Key built on v4.L01-L14 by alignment on the sheet; pre-registration frozen and timestamped (07:14:18 GMT); one measurement: S = 0.581, best of 200 shuffled keys 0.131. Threshold 0.85 not met.", "result": "failed"},
+  {"date": "2026-12-09", "kind": "known plaintext", "what": "Full key aligned on all passages (443 groups): 345 groups with a value seen twice or more, 63 once, 28 nulls, 7 conflicts. Deviations from the sheet found: ac for et, the Lusatia / Marchia Sclavonica clause, penitus, 185.445.", "result": "partial"}
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "partial",
+  "method": "key recovered from adjacent plaintext",
+  "method_basis": "The contemporary sheet gives the plaintext of every passage; the key was rebuilt from it. Our own held-out test of the key failed (S 0.581 < 0.85), so the reading rests on the sheet, not on the key.",
+  "contribution": ["transcription", "key"],
+  "fraction_read_method": "measured",
+  "fraction_read_source": "The sheet covers all nine passages except the two groups 185.445 (P8a); the cipher adds about 60 letters the sheet omits, read with the key (probable). Under the sure-words rule with our key alone: 44 of 93 words.",
+  "fraction_read": 0.98,
+  "verification": ["contemporary decipherment"],
+  "provenance": "contributed",
+  "credits": [
+   {"who": "dudout", "role": "new cipher", "note": "Brice Dudout, with AI agents: reproduction ordered from Riksarkivet and paid by Brice Dudout (received 9 Dec 2026); cipher seen for the first time", "date": "2026-12-09"},
+   {"who": "dudout", "role": "transcription", "note": "Brice Dudout, with an AI agent: 443 groups and the plaintext sheet", "date": "2026-12-09"},
+   {"who": "dudout", "role": "key", "note": "Brice Dudout, with an AI agent: key rebuilt by alignment on the contemporary sheet; held-out test failed (S 0.581)", "date": "2026-12-09"},
+   {"who": "contemporary", "role": "key or decipherment used", "note": "the plaintext sheet dated 6 Maij 1677 kept with the power", "date": "1677"},
+   {"who": "bourdeau", "role": "identification", "note": "catalogue entry 454 (Riksarkivet sweep, 24 Oct 2026)", "date": "2026-10-24"}
+  ],
+  "gaps": [
+   {"item": "P8a, 185.445 between clear 'reducenda' and 'et'", "blocker": "open-codes", "detail": "not on the sheet; 185 aligned once as 'west' in P6, 445 occurs once"},
+   {"item": "v4.L08 code 179 in 'Superioris'", "blocker": "illegible", "detail": "writer's slip, clear on the image: 179 (in) where 279 (pe) is wanted"}
+  ],
+  "texts": [
+   {
+    "doc": "charles1677",
+    "label": "Full power of 6 May 1677: the nine cipher passages with their clear frame",
+    "transcription": "transcription_charles1677.tsv",
+    "decryption": "decryption_charles1677.txt",
+    "reading": "reading_charles1677.md",
+    "language": "la",
+    "state": "read",
+    "read_share": 0.98,
+    "cipher_words": 93,
+    "holes": 1,
+    "summary": "The cipher hides the Emperor Leopold I's name and full title and the clauses that let the Swedish envoys make peace with the Emperor alone or with his allies, on the laws of the Peace of Westphalia, confirmed by a special treaty.",
+    "note": "Plaintext from the contemporary sheet; deviations of the cipher from the sheet listed in the reading. read_share counts the sheet plus the probable additions; the key alone gives 44 sure words of 93.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Brice Dudout",
+     "reader_kind": "model",
+     "date": "2026-12-09",
+     "note": "Read reading_charles1677.md as Latin with its clear frame: every passage makes a grammatical clause in its sentence (inter Nos et [Leopold's title] Caeterosque eorum Confoederatos; vel [cum Imperatore solum] vel [simul cum Imperatore] et Ejus [Confoederatis]; tranquillitate [Legibus pacis Westphalicae] praesertim [qua partem et jura Nostra penitus consentanea] reducenda). Grade B: the text comes from the contemporary sheet, the key fails our own held-out bar, and the transcription is a single AI reading."
+    }
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "Class 'already solved / key recovered based on adjacent plaintext'. Validation files in validation/ (FAIL recorded). No image in this tree; original in the Swedish National Archives (Riksarkivet), SE/RA/25.3/4/II/7/B."
+ }
+}
