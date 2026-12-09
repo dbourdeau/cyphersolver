@@ -1,6 +1,9 @@
 # Jefatura civil y militar del Amazonas: cipher telegrams of the Leticia crisis, Sept 1932 (catalogue 1526)
 
-Status: read in part (Brice Dudout, 4 Nov 2026; the alphabetic telegrams are read, 787 cipher words, 99.5%; the numeric telegram No. 143, f. 151, is open).
+Status: read in part (Brice Dudout). 4 Nov 2026: the alphabetic telegrams of GARV..2.2.4 are read (787 cipher words, 99.5%).
+9 Dec 2026: the numeric telegram No. 143 (f. 151) is read with the War Ministry's Clave No. 1 found in GARV..2.3.1, after a
+pre-registered, timestamped test; the Presidency key of June 1932 (GARV..2.2.1) is transcribed and six telegrams in it are read.
+Overall 1188 cipher words, 1177 read (99.1%).
 
 Contributed by Brice Dudout (Europe chiffrée), with Claude Opus 5.5 agents, building on Daniel Bourdeau's vetting of 28 Oct 2026:
 he transcribed the key (`research/latam_vetting/1526_key_garv114.tsv`) and read ff. 149 and 153 first (`1526_sample.txt`). Not
@@ -16,6 +19,14 @@ Five of them have a contemporary clear text in the same file (f. 117 for No. 57,
 No. 110, f. 139 for No. 12599, f. 157 for No. 12.441) and f. 141 carries a pencil gloss of its last sentence: for those, this is a
 verification of the period decipherment, not a new reading. The other eleven have no decipherment in the file.
 
+## Documents added on 9 Dec 2026
+
+- GARV..2.2.4 f. 151r, telegram No. 143, Lt-Col. Paz, Puerto Asís 25 Sept 1932 (144 numbers): `transcription_no143.txt`.
+- GARV..2.3.1 f. 55r, Official No. 17 "Defensa Nacional", 2nd Lt. Alberto Lara, Pasto 14 Oct 1932 (360 numbers with clear words): `transcription_garv231_f55.txt`.
+- Six telegrams in the Presidency key (`transcription_presidencia.txt`): GARV..2.2.1 f. 15r (Florencia, 15 June 1932, Col. Rodríguez to the
+  Presidency telegraphist); GARV..2.3.2 f. 133r (No. 298, 22 Oct), ff. 134r-135r (Olaya Herrera, 23 Oct), f. 165r (No. 359, 27 Oct),
+  f. 168r (the President, 30 Oct); GARV..2.4.1 f. 33r (Olaya Herrera, 17 Nov 1932). No contemporary decipherment of these was found.
+
 ## System and key
 
 Sección I key of 31 Jan 1931 (GARV..1.1.4 f. 44r; rules f. 43r): seven simple-substitution alphabets, one per weekday, vowels to
@@ -23,10 +34,34 @@ vowels; day name and D (forwards) or R (reversed) in clear at the head. All tele
 enciphered with the Lunes alphabet; ff. 109, 141, 170 have no heading (Lunes, Lunes, Martes). Many keying or transmission slips
 (b/h, i/e/a, dropped letters). `key_garv114_f44.tsv` is Daniel's transcription, confirmed independently.
 
+No. 143 and Pasto No. 17: "Clave No. 1 del Ministerio de Guerra para los Comandos superiores y demás Comandos de Unidades del
+Ejército" (GARV..2.3.1 f. 5r: numbers 1-99 = letters, 2 to 5 homophones each, with RR, LL, Ñ; the "Para transmitir" and "Para
+descifrar" tables agree to the last number; f. 6r: "Clave número 1 - Palabras", 100-209 = words, 166 blank and 178 missing; f. 4r is
+the same word list in alphabetical order). `key_minguerra_clave1.tsv`.
+
+Presidency key, "Clave de la Presidencia de la República con el Coronel Amadeo Rodríguez", Bogotá 7 June 1932 (GARV..2.2.1 f. 6r
+"Para transmitir", f. 6v "Para traducir", f. 9r both, ff. 8r-10r the letter of the Presidency telegraphist José Rafael Ramírez M.
+explaining its use): a periodic substitution with five alphabets (letter k of each group of five in column k), sent in groups of
+ten. It is a letter cipher, not the key of No. 143. `key_presidencia_1932.txt`. Three findings: the "Para traducir" table has four
+typing slips (F3, Q2, X2, Y2); on f. 9r the cell T/column 2 is corrected by hand from g to q, and Bogotá's telegrams follow that
+correction (mode f9r in `scripts/dec_pres.py`); in June Rodríguez enciphered with the "Para traducir" table (the two tables
+swapped, mode inverse), in October with the right one.
+
+A third key, "Clave con el telegrafista de la Presidencia ... José Rafael Ramírez M." (Florencia, 21 June 1932, GARV..2.2.1 f. 27r),
+is a simple substitution on 27 letters (`key_ramirez_1932-06-21.tsv`); no telegram in it was found.
+
 ## Validation
 
 `validation.txt`: one pre-registered measurement on a held-out telegram (No. 82, 661 letters): characters 0.977, words 0.854,
 against 0.381 / 0.039 for the best of 200 permuted keys.
+
+`validation_c02.txt` (9 Dec 2026): the transcription of No. 143 was frozen and RFC 3161-timestamped (DigiCert, 06:49:42 GMT) before
+the key was found; the protocol, the key, the transcription of Pasto No. 17 and the scripts were then hashed and timestamped
+(07:43:08 GMT) before any number was decoded. One measurement on the 504 numbers of both telegrams: S = 0.994 (f. 151: 144/144)
+against 0.091 for the best of 200 keys with the plaintexts permuted among the numbers; criterion >= 0.85 and >= best + 0.30: PASS.
+The reference (`validation_c02_reference.txt`) was written from the decoding (3 tokens changed): it is weaker than a contemporary
+clear, and the test shows that the key gives readable Spanish, which a wrong key does not. The timestamp tokens are kept by the
+contributor and can be supplied.
 
 ## Reading
 
@@ -34,24 +69,38 @@ against 0.381 / 0.039 for the best of 200 permuted keys.
 the count per telegram), `translation.md` (English). 787 cipher words: 759 certain, 24 probable, 4 unresolved = 99.5%.
 f. 138 was transcribed for this pull request; the other transcriptions date from the reading session.
 
+Added on 9 Dec 2026: `decryption_1932b.txt`, `reading_1932b.md`, `translation_1932b.md`. No. 143: 25 words, all certain (166
+letters); Pasto No. 17: 59 words, 57 certain; together 84 words, 97.6% certain, 570 letters. Presidency key: 317 words, 295 certain,
+15 probable, 7 unresolved; ff. 134r-135r and 165r pass the 95% rule on their own, ff. 15r and 133r are read in part.
+No. 143 reads: the commander of the [Puerto] Ospina garrison reports that on the 17th a Peruvian seaplane landed on the water at
+Güepí; Paz orders the Güepí-Puerto Pantoja track cleared to reinforce Güepí with troops and a gun, and constant reconnaissance.
+
 ## Remaining gaps
 
-- f. 151, telegram No. 143 (Lt-Col. Paz, 25 Sept 1932), about 160 numbers 1-181 in another (numeric) system - blocker: no-key-material; the 1931 day key does not apply and no key for it is in hand; candidate: the Presidency key, GARV..2.2.1 ff. 6v, 8, 10 (not yet fetched or tested).
-- Four unresolved words (zeffe f. 107, pascama f. 153, hsla f. 159, gixhtlo f. 170); f. 153 does not fully construe around "relator ... yo" - blocker: illegible; keying slips, f. 159 to re-read at full resolution.
+- Four unresolved words of the alphabetic telegrams (zeffe f. 107, pascama f. 153, hsla f. 159, gixhtlo f. 170) - blocker: illegible.
+- Presidency key: GARV..2.2.1 f. 15r (very faint ink) and GARV..2.3.2 f. 133r keep 5 unresolved words; f. 134r line 6 has a group read
+  with 11 letters - blocker: illegible; a re-read at full resolution may settle them.
+- Not attempted on 9 Dec: the other cipher telegrams of these files - in the 1931 day key (GARV..2.3.1 ff. 41r-43r No. 170 with its
+  contemporary clear ff. 44r-46r, 48r, 56r, 57r; GARV..2.3.2 ff. 77r, 169r; GARV..2.4.1 ff. 12r, 22r, 26r with its clear f. 27r, and
+  others), in Clave No. 1 (GARV..2.3.2 ff. 75r-76r, Pasto 16 Oct, about 600 numbers; GARV..2.4.1 f. 46r), and in the War Ministry's
+  transposition "Clave número 2" (GARV..2.3.1 ff. 24r-25r; GARV..2.3.2 ff. 92r, 116r, 156r, 158r, 162r; GARV..2.4.1 ff. 14r, 28r, 29r).
+- GARV..2.2.1 f. 4r (Florencia, 4 June 1932, before the Presidency key): another key, not identified - blocker: no-key-material.
 
-Also open, not blocking: the clear words of most telegrams were left out of the transcriptions (the reading gives the cipher
-parts), and the historiography of the Colombia-Peru war has not been searched beyond the catalogue's searches of 3 Nov.
+Also open, not blocking: the historiography of the Colombia-Peru war has not been searched beyond the catalogue's searches of 3 Nov.
 
 ## Escalation
 
-- [x] siblings: the file's other telegrams were read; GARV..2.3.1, 2.3.2, 2.4.1 ("con traducción") not opened.
+- [x] siblings: the file's other telegrams were read; GARV..2.2.1, 2.3.1, 2.3.2, 2.4.1 opened on 9 Dec 2026 (keys found, Presidency
+  telegrams and two numeric telegrams read, the rest inventoried above).
 - [x] clear-pages: five contemporary clear texts in the file used as checks (ff. 117, 127, 137, 139, 157; gloss f. 141).
-- [x] known-keys: the Sección I key of 1931 (GARV..1.1.4 f. 44r) is the key and was applied.
+- [x] known-keys: the Sección I key of 1931 (GARV..1.1.4 f. 44r) for the alphabetic telegrams; the War Ministry's Clave No. 1
+  (GARV..2.3.1 ff. 4r-6r) for No. 143; the Presidency key (GARV..2.2.1 ff. 6r-10r) for its telegrams.
 - [x] print: no edition or study of these telegrams found (catalogue, 3 Nov 2026).
-- [n/a] key-rebuild: not needed for the alphabetic system; f. 151 would need the Presidency key first.
+- [n/a] key-rebuild: not needed; every key is in the fonds.
 - [x] retry: every unresolved or probable word re-decoded with the frozen key and regraded (notes in reading.md); f. 151 is outside this key.
 
 ## Prior work
 
 Daniel Bourdeau: key and sample reading (above); catalogue verdict "open" ("key lookup"). No publication found (catalogue, 3 Nov
-2026: DECODE, Cryptiana, Lasry, FRUS 1932 vol. V, web searches). Contemporary clear texts for five telegrams, as listed.
+2026: DECODE, Cryptiana, Lasry, FRUS 1932 vol. V, web searches). Contemporary clear texts for five telegrams, as listed. Checked again on 9 Dec 2026: catalogue 1526 (as of 27 Nov) lists No. 143 as
+open and GARV..2.2.1, 2.3.1, 2.3.2, 2.4.1 as not worked; no other pull request or issue on 1526, Leticia or GARV.

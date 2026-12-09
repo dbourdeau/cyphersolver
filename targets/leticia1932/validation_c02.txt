@@ -1,0 +1,28 @@
+# Validation C02 of the numeric key on No. 143: ONE measurement, protocol frozen before decoding.
+# Protocol PROTOCOLE-C02.md (contributor's file) and every input hashed in PREREG-C02.sha256 (SHA-256 of the list:
+#   see below) and RFC 3161-timestamped by DigiCert on 9 Dec 2026 07:43:08 GMT (status Granted), BEFORE any number of
+#   f. 151 or f. 55r was converted to a letter. The transcription of f. 151 had been frozen and timestamped at 06:49:42 GMT, before the key was found.
+# Key: Clave No. 1 del Ministerio de Guerra (GARV..2.3.1 ff. 5r-6r), key_minguerra_clave1.tsv. The Presidency key of June 1932,
+#   first designated, turned out to be a letter cipher and could not apply (declared in the protocol).
+# Portion fixed in advance: No. 143 (144 numbers) + GARV..2.3.1 f. 55r (360 numbers) = 504 numbers (validation_c02_portion.txt); no contemporary clear for either.
+# Reference: one token per number, written from the decoding by reading the Spanish (validation_c02_reference.txt); it departs from
+#   the decoding on 3 tokens only (personales, fiscal, actuación; one-letter slips). It is a modern reading, weaker than a contemporary clear.
+# Controls: 200 keys with the plaintexts permuted among the numbers (seed 1932), same reference.
+# Criterion fixed in advance: S >= 0.85 and S >= best control + 0.30.
+frozen key: 504 numbers; S = 0.994
+200 controls (plaintexts permuted among numbers, seed 1932): best S = 0.091
+RESULT: PASS. Per piece (same reference): f. 151 = 144/144 = 1.000; f. 55r = 357/360 = 0.992.
+43ea6766a075fb86fa959ce711b469d6c9433219d4c65d9e05eb1cf0f1e100b2  PROTOCOLE-C02.md
+64548083c1136ebc4dc7ca54278f62bb9275beaabce613be08cd0516f6905a3a  PROTOCOLE-C02-BROUILLON.md
+5bc24c285d0f1d8ecd56fe657ab3f059e923efd386f22ae7157c181980a31f38  cle/c02/clave1_minguerra_garv231.tsv
+dcd22f99777f447e758311a5c9d29ddb7a7e84dff11c3333d6b1b75f2fa3ebd4  cle/c02/clave_presidencia_1932_garv221.txt
+b94cd5ce3279d68a28e5e931d7454f895c9f65ae6504b13962475d4b4a2960c1  f151/f151_transcription.txt
+e7f33d4e1b0210f87cdf0fda8827493cb9eb97003ded85e928e2698dd3900f1b  c02/f231-055_transcription.txt
+fa86ae553da80cf35499b3b156c48aa26fb7c48a6b3406d4d093cd4250e8febf  c02/f231-055_nombres.txt
+1dd13ee76bf16de54d38b6346022fd1535adbe8f1db9f333be3548968fad0c62  c02/portion_C02.txt
+c279d5200b34ef6dec2f7dfa6447106d7fd587fe441d24e371075ce05f0e8cc0  scripts/c02/decode_num.py
+541293e09edf5d02120e435ceb9410948c885cb6253e1d66a72015e52798cb16  scripts/c02/mesure_num.py
+b72e1e3632bf82964ffe14eedeeb2e3090270a93e88deee8a4bf5bdeb7194102  scripts/c02/extrait_nombres.py
+8d5dc6153052fa5584b8457907b714b79c04a0c9c8d9e6583accb0df4019af7b  scripts/c02/presidencia.py
+29480a08e3a854dd98dd5e15cde5010db40c3a45f92b285bfcbd1aad99ece2e1  scripts/c02/crop.py
+7d9f2ee65eea8c3db5edc1f7e23f4ff3f6807ee6bdfdee9c21abc4d8393fe91b  scripts/c02/planche.py
