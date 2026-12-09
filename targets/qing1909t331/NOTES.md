@@ -1,0 +1,114 @@
+# Qing telegram 331: Liu Yulin and the Opium Commission delegates (Shanghai) to the Foreign Ministry, 26 February 1909 (catalogue 7153)
+
+First Historical Archives of China, Shanghai International Opium Commission papers, published in facsimile in
+*晚清國際會議檔案* (Guangling shushe, 2008), vol. 7, item 138, pp. 3843-3845: receiving docket (p. 3843) and two
+Imperial Chinese Telegraph Administration forms marked 331 (pp. 3844-3845). Public PDF on Wikimedia Commons
+(`SSID-12447211_晚清國際會議檔案_7_part_07.pdf`, PDF pp. 6-8). Catalogue 7153 (vetted 8 Dec 2026, "open"); also held in
+`research/sweep_2026-12-07_500_qing_shanghai_followup/held_candidates.json` (same telegram, rougher transcription).
+
+Shanghai, "7/2" [Xuantong 1, 2nd month, 7th day = 26 Feb 1909], given in 4.30 pm, to 外務部 Peking. The docket:
+第三三一號 申(?)海寄來一等電報錄呈 / 會議禁煙劉玉麟等 / 外務部衙門鈞鑒 / 宣統元年二月初七日午十二鐘廿分 外務部官電局謹識,
+with a cursive summary (below). Edition caption: 為禁煙會議已畢俟美國會員到京請慰勞事（電碼）.
+
+## Result
+
+Key recovered from adjacent plaintext. The body is in the 洪 book, the Foreign Ministry's code book of 1902 (book
+marker 洪 = 3163 in clear after the address). The same delegates sent a 洪 telegram to the Liangjiang viceroy Duanfang
+the same day, and its decode is filed next to ours (item 139, a 督院電報 form of the viceroy's office, written out on receipt). Our body
+repeats item 139's list of China's three proposals word for word, which fixes 50 groups; the delegates' clear letter
+of the 10th day (item 143) and the docket summary fix about 25 more. The book turns out to be a one-part code in
+radical order (stroke count within each radical rises with the code), so code position narrows the rest.
+
+113 of 118 body groups read (75 fixed by a parallel text, 38 probable from context and code position), 95.8%;
+5 open. Full reading in `reading.md`, decode in `decryption.txt` (`decode.py` from `key.tsv` and `transcription.txt`).
+
+> 各國陸續提議，共計決議九款。麟等[…]稟承堂憲[…]示，擇要提議之三款：一、各租界禁止烟館；二、各租界禁售參入嗎啡鴉片丸藥；三、公定私販嗎啡及打針科罰律例。均經允從。明日會事告竣。[…]次美主席布倫德盡力贊助甚多，到京接見時，請慰勞，以表其意。先陳大略，[…]代回堂。餘俟彙案報告。玉麟等[…]。
+
+The countries made their proposals; nine articles were resolved. Following the Ministry's instructions the delegates
+proposed three (opium dens banned in the settlements; sale of morphine-laced opium pills banned there; joint penal
+statutes against smuggling morphine and syringes); all were accepted. The conference ends tomorrow. The American
+president Brent helped greatly: please receive him in Peking with appreciation. Fuller report to follow.
+
+## Steps (9 Dec 2026)
+
+1. Transcription from the facsimile (renders at 150-500 dpi of PDF pp. 6-8): address 外務部丞參堂均鑒 and marker 洪
+   in public code, 118 body groups, "Seal". Two struck lines at the foot of form 1 repeat the start of form 2 and give
+   `7182` for the doubtful first group of form 2 line 4.
+2. Public Chinese Telegraph Code on the body: nonsense (as the vetting said).
+3. Constant additive keys (all 10,000, digitwise and mod 10,000) scored with a Chinese unigram model (`brute.py`):
+   nothing. Repeats at distances 8, 11, 15, 16 and 19 (0751 4633 4413 4508 twice, 7831 7071 twice) rule out a
+   periodic additive: the book is a code with fixed values.
+4. Per-position digit substitution (with digit transposition) hill-climbed with the same model (`hill.py`): nothing.
+5. Neighbouring pages: item 139 (p. 3846) is the decode of the same delegates' 洪 telegram to Duanfang of the same day;
+   item 141 is Duanfang's reply calling it the 寒 telegram; item 143 (pp. 3849-3852) is the delegates' clear letter of
+   the 10th day to the Ministry's vice-presidents with the conference results.
+6. Crib: our repeated 0751 4633 4413 4508 is 各租界禁 of item 139's list. The 34 groups 0001 ... 1422 match item 139's
+   一各租界禁止烟館二各租界禁售參入嗎啡鴉片丸藥三公定私販嗎啡及打針科罰律 one for one; 0751 各 also opens the body
+   (各國陸續提議, item 143's wording), and 共計決議九款 follows (item 143 共計決定九款, docket 計決議九款).
+7. Book structure: sorted by code, the fixed values run through the radicals in a fixed sequence, and inside each
+   radical the residual stroke count rises with the code (八: 公0213 共0215 其0240; 亻: 代0388 以0392 例0460 俟0481
+   倫0517; 力: 力0601 助0610 勞0631; 土: 均1734 堂1781 報1800; 扌: 打1975 承2004 接2102 提2121 擇2217; 心: 意3649
+   慰3675 憲3727). The radical sequence is not the Kangxi order of the public code (彳 before 巾 and 囗; 貝 before 言;
+   日 after 止 and 欠), and a few common characters sit in a front section (參0083 入0091 售0133). Rare characters
+   (啡7071, 嗎7831) sit at the end. Candidate lists from this (`cand.py`, Unihan kRSUnicode radicals).
+8. Tail and middle from item 139 (均經允從 明日會事告竣), item 143 (本會主席美國議員布倫德, 來京會晤時尚望慰勞,
+   彙案詳細報告, names) and the docket summary (美...布倫德 贊助... 到京時請慰勞 先陳大略 餘候...), each placed only
+   where the code position agrees.
+
+## The book (key state)
+
+`key.tsv`: 104 code values, one row per distinct code as transcribed (the doubtful pairs 0004/0007 and 7520/7530 keep a row each). Grades:
+C fixed by a parallel text, P probable (context and code position agree), U guess. The 洪 book is named in Wang Dong,
+信息传播与权力格局——晚清政府电报文书的保密与泄密, 新闻与传播研究 2025 no. 3 (Sohu reprint): issued by the
+Foreign Ministry to governors-general and governors in 1902 with the 宙 book for routine business; ordinary matters
+stayed in 洪 after the 辰 book of 1904. The article gives no description of its layout and no copy is known to us.
+What is said here about its order comes only from the values recovered.
+
+## Transcription doubts
+
+- 0007 (body group 27, form 1 line 5) - read: 0007; checked: image, decode; the last figure is the writer's open crossed
+  glyph used for both 4 and 7; 0004 (group 51) has the same glyph and both stand for 三 in the reading: probably one code,
+  left as written.
+- 7530 / 7520 (groups 13 and 115) - read: 7530 on form 1, 7520 on form 2; checked: image, decode; third figure unclear on
+  both; both are followed by 5878 and read 麟 (麟等 twice): probably one code.
+- 3720 (group 104, form 2 line 4) - read: 3720 (2720 possible); checked: image, decode; first figure faint; unread (懇 guessed).
+- 6931 (group 6) - read: 6931; checked: image, decode; third figure faint, could be 6921; 提議 again at groups 24-25 has 6931.
+- 2228 (group 9) - read: 2228; checked: image, decode, independent transcription (sweep followup reads 2328); the decode gives 決 in 決議, fixed by the item 139 decode; 2328 is not used elsewhere in the body, so the reading is the same either way.
+- 6611 (group 91, form 2 line 1) - read: 6611; checked: image, decode, independent transcription (sweep followup reads 6611); the
+  first figure is the writer's 6; the decode gives 見 in 接見 (receive him in audience), which fits the sentence.
+- 6853 (group 93) - read: 6853; checked: image, decode, independent transcription (sweep followup reads 6453); the decode with 6853 gives 請 (請慰勞, please thank him), which the sentence needs; 6453 would fall among different radicals.
+- 7182 (group 101) - read: 7182; checked: image, decode (the struck repeat at the foot of form 1 reads 7182; the decode gives 陳 in 先陳大略, as in the docket summary).
+- 0148 struck after 5878 (form 1 line 3) - read: struck by the clerk; checked: image, decode; left out of the body: 0148 is 先, which has no place after 麟等 here, and it recurs in form 2 in 先陳大略 (probably written too early and struck).
+
+## Remaining gaps
+
+- group 1424 (after 麟等, before 稟承): candidates 得, 後, 徑 from its code position (彳+6..8) - blocker: open-codes
+- group 6981 (堂憲[…]示): 訓 fits the sense but not the code position (after 議, 言+13) - blocker: open-codes
+- group 2133 ([…]次美主席): 此 fits the sense but not the code position (扌+9..13) - blocker: open-codes
+- group 3720 ([…]代回堂): 懇 guessed; first figure doubtful - blocker: illegible
+- group 4749 (closing group after 玉麟等): 叩 or a day character, neither fits the code position - blocker: open-codes
+
+## Escalation
+
+- [x] siblings: items 139, 140, 141, 143 of the same file read; item 139 is the decode of the same-day 洪 telegram and gives
+  the crib. Other 洪 telegrams of the delegation (items 109, 120, 122, 131) were not opened here; the sweep notes record no reading filed with them.
+- [x] clear-pages: the docket summary and item 143 (clear letter) used for the middle and tail.
+- [x] known-keys: public Chinese Telegraph Code, constant additives and digit substitutions tried and ruled out; no copy of
+  the 洪 book found (Wang Dong 2025 names it only).
+  Also tested the form of the 1916 共密/容密/辰密 codes (a public code book with pages, columns and rows renumbered by hand,
+  Dudout and Tomokiyo; `targets/chenmi1916/key.md`): for the 洪 values a public-code page does not map to one 洪 page
+  (page 17 -> 14 and 16, 39 -> 41 and 44, 71 -> 61 and 71), so the 洪 book is not such a renumbering.
+- [x] print: web searches for a printed decode (edition caption, names, 清季外交史料): none found.
+- [x] key-rebuild: code-position bracketing by radical and stroke count (cand.py) placed the probable groups.
+- [x] retry: every unread group rerun against the extended book; five stay open (each occurs once).
+
+## Credits
+
+Catalogue 7153 and the sweep rows were vetted by Daniel Bourdeau with Codex (8 Dec 2026). The decode of item 139 (a 督院電報 form of
+Duanfang's office, the viceroy's yamen, written out on receipt) is the plaintext used.
+
+## Files
+
+`transcription.txt`, `key.tsv`, `decode.py` -> `decryption.txt`, `reading.md`; work scripts `ctc.py`, `rad.py`, `anchors.py`,
+`reading.py`, `brute.py`, `hill.py`, `cand.py` (brute/hill/cand need `targets/sunyatsen/lm_zh.json`, untracked, and the
+Unihan file in `unihan/`, git-ignored). Scans in `src/` (git-ignored).
