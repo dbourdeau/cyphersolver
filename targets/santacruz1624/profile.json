@@ -330,7 +330,7 @@
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered based on plaintext from external sources",
-  "method_basis": "Key rebuilt by the contributor from two contemporary cipher/decipherment pairs of other letters in the same unit (D.115/D.118 of 1624, D.112/D.113 of 1625), then applied to the undeciphered D.114 and D.116; no value is taken from them.",
+  "method_basis": "Key rebuilt by the contributor from two contemporary cipher/decipherment pairs of other letters in the same unit (D.115/D.118 of 1624, D.112/D.113 of 1625), then applied to the undeciphered D.114 and D.116; no value is taken from them. Brice Dudout's K8 for the same key was rebuilt from 20 pairs of the fonds, among them the first paragraph of D.94 with its partial decipherment D.95 (which also gives three words of the D.94 second paragraph read here: ha, ofrecido, gran); K8 reads the rest of that paragraph.",
   "contribution": [
    "transcription",
    "key recovered"
@@ -477,7 +477,7 @@
     "decryption": "dudout/decryption.txt",
     "language": "es",
     "state": "decoded, not read",
-    "summary": "Decoded with K8 to identify it: its text is D.29, the decipherment of the time filed with it (route by Barcelona, the arrival of the Sicilian galleys, France and Savoy against the Republic of Genoa). D.29 is not transcribed here; the decode is not counted."
+    "summary": "Decoded with K8 to identify it: its text is D.29, the decipherment of the time filed with it (route by Barcelona, the arrival of the Sicilian galleys, France and Savoy against the Republic of Genoa). D.29 is transcribed only for the held-out passage (dudout/validation/D29_holdout_clear.txt); the decode is not counted."
    },
    {
     "doc": "santa-cruz-c49-d86",
@@ -492,8 +492,6 @@
   "key_file": [
    "vandergalien/5452/key.json",
    "vandergalien/5452/key_extensions.tsv",
-   "vandergalien/5453/key.json",
-   "vandergalien/5453/key_extensions.tsv",
    "vandergalien/5453/sibling_alignments.tsv",
    "dudout/key.tsv"
   ],
