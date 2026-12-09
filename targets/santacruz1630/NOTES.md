@@ -288,12 +288,8 @@ pairs of other letters), read in part.
 - Group 104 inside "[mira a despedir]" and the J2 sign of 32/5 (where "[despachos]" is restored) - blocker: open-codes; the EM value of 104 (desp-) rests on a 0.224 share, and J2 occurs in no pair.
 - Reader's choices that stay marked (expanded abbreviations, supplied letters and words) and values not attested in the pairs (com[i]sario ×4, [ninguna] ×4) - blocker: needs-physical-access; only the plain-text draft, if it survives at Simancas (AGS Estado, Milán, 1630, not described item by item), could check them.
 
-- D.214 (catalogue 4745): names and nomenclator codes never seen in a pair (*Dios*, *paz*, *ministros*, *Orange* and
-  others, marked [?]), the disputed signs fan=/fan:, nun/num, Lun/Qun, ner/nen, and the ink blot over the first group -
-  blocker: open-codes; the register witness in Brussels (AGR reg. 204 fol. 112) would check them, not collated
-- D.60 (catalogue 4394): the figures with raised marks (600~, 200~), the codes 168, tol=, N, ll, cancelled groups with
-  superscript marks, three copyist's slips - blocker: open-codes; the register copy (AGR reg. 205 fol. 41) and Simancas
-  are not online
+- D.214 (catalogue 4745): names and nomenclator codes never seen in a pair (*Dios*, *paz*, *ministros*, *Orange* and others, marked [?]), the disputed signs fan=/fan:, nun/num, Lun/Qun, ner/nen, and the ink blot over the first group - blocker: open-codes; the register witness in Brussels (AGR reg. 204 fol. 112) would check them, not collated
+- D.60 (catalogue 4394): the figures with raised marks (600~, 200~), the codes 168, tol=, N, ll, cancelled groups with superscript marks, three copyist's slips - blocker: open-codes; the register copy (AGR reg. 205 fol. 41) and Simancas are not online
 
 ## Escalation
 
@@ -311,6 +307,6 @@ pairs of other letters), read in part.
 - J_ underlined J (32/10, 32/15, 32/16) - read: J_ (the code of ciudad(ela)); checked: image, decode; 32/10 chosen blind among shapes (18 Nov 2026), 32/15 and 32/16 seen on the image but not tested blind
 - J2 (32/5) - read: a different sign from J_, value unknown; checked: image, decode (the decryption leaves it unread, "[despachos]" is restored there); seen on the image, not tested blind (it was the faulty reference sample of question q08)
 - the other blind-check shapes (33/8, 35/21, 34/3, 36/1, 36/19, 36/21, 33/1, 33/21) - read: as corrected in transcription.txt; checked: image, decode (the decryption was regenerated from the corrected transcription); blind choice by one reviewer, which confirms shapes and not the key
-- D.214 and D.60 (round 29): every doubtful sign is listed and ruled in `vandergalien/4745/TRANSCRIPTION_DOUBTS.md` and
-  `vandergalien/4394/TRANSCRIPTION_DOUBTS.md` (two independent transcriptions, rulings on the image, by the contributor's
-  agents); words on unresolved signs are holes. Checked here: decode (all sure words), image (40.02-40.11, 50.01-50.07 by eye)
+- D.214 disputed signs (40.02:13 fan=/fan:, 40.10:11 nun/num, 40.13:1 Lun/Qun, 40.17:18 ner/nen) - read: holes (aquí, socorro, allá, sucesso held); checked: image, decode, transcription (two independent transcriptions, rulings in `vandergalien/4745/TRANSCRIPTION_DOUBTS.md`; lines 40.02-40.11 seen here)
+- D.214 4stem (two mid-text footed signs) - read: null; checked: image, decode, transcription; as 4stem ends D.51/52 with no word; as words the count is 130 of 162
+- D.60 disputed signs (46 places, `vandergalien/4394/TRANSCRIPTION_DOUBTS.md`) - read: as ruled there (13 blind readings confirmed, three copyist's slips far, le, nun left as holes); checked: image, decode, transcription (two independent transcriptions; lines 50.01-50.07 seen here)
