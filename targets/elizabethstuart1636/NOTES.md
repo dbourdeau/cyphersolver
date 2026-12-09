@@ -53,16 +53,28 @@ and Queen of Hungary), 23 April (to William Avery), 29-30 April (with William La
 Elizabeth), but none of 25 April / 5 May 1636 to Louise Juliana and none citing Riksarkivet K 85. The printed index and the
 paywalled text are not checked, by him or here, so an edition of the letter is not excluded.
 
+## Round 31 (9 Dec 2026): a sibling letter of the same day in K 85
+
+- The K 85 folder "Elisabet af Böhmen" (images 00073-00078; 00079 starts the Danish section) was opened image by image
+  (IIIF, thumbnails 00050-00110, then 00073-00075 at 1400 px). Besides this letter (00076-00078) it holds **a second
+  letter of Elizabeth on 00074-00075**, in her hand, opening *Madame ma chere Seur*, dated *de la Haye ce 25 de Auril*
+  (the same day), signed *Elizabeth*, pencilled *Elisabeth af Böhmen*. It is mostly clear French and tells the same
+  news (*la rendition du fort de Schenck, qui a esté mecredy passé*, the garrison's passport to Gelderland), with at
+  least three bare cipher numbers of the same kind: *c'est 118 de 116 qui va a 113 qui me le dit* (00074, lines
+  13-14). 116 also occurs in this letter. Not transcribed beyond these lines; whom *ma chere Seur* means was not settled.
+- What it gives: a second text of the same nomenclator (three persons' numbers) and a clear account of the same week,
+  which can serve as context for cribs. It does not give a key.
+
 ## Remaining gaps
 
 - The key: one letter of 73 blocks, no sister letter or key sheet known - blocker: no-key-material
-- Other cipher letters of the Queen of Bohemia to her mother, or elsewhere in K 85, that could carry the same table - blocker: not-attempted
+- The sibling letter of the same day on 00074-00075 (to *ma chere Seur*, codes 118, 116, 113) not transcribed or used for cribs; other volumes of the Swedish queens' archive not searched - blocker: not-attempted
 - Prior art: Akkerman vol. II checked in its public metadata only (no letter of 25 April 1636 to Louise Juliana there, his search of 9 Dec 2026); its printed index, DECODE, Tomokiyo, Lasry - blocker: not-attempted
 - Transcription compared with the image only in outline - blocker: needs-physical-access
 
 ## Escalation
 
-- [x] siblings: no other cipher of this correspondent in the repository.
+- [x] siblings: no other cipher of this correspondent in the repository; in K 85 a second letter of 25 April with codes 118, 116, 113 found on 00074-00075 (round 31), not yet transcribed.
 - [x] clear pages: the clear French around the cipher passages is transcribed; it gives context only, no plaintext of the cipher.
 - [ ] known keys: none found; no key volume checked.
 - [ ] print: editions of the Queen of Bohemia's letters not searched.

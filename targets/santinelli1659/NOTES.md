@@ -43,16 +43,26 @@ The clear closing he quotes is in his transcription: 195_R L15 "Di Vienna li 19.
 "Humil.mo devot.mo obb.mo servo Fr.co Maria Santinelli". Date, place and sender are therefore written on the letter; the
 addressee, Queen Christina, rests on the form of address and the collection (Azzolino, K 413 Nr 20). The cipher stays unread.
 
+## Round 31 (9 Dec 2026): the Santinelli dossier of K 413 looked through
+
+- K 413 (R0003475) images 00170-00215 opened (IIIF, 360 px, then 00183-00215 at 600 px). The letter sits in a dossier
+  of its own: 00181 a wrapper *Santinelli F. M.*, 00182 *Papiers divers regardant le marquis F. M. Santinelli
+  1657-1659*, then about thirty letters and papers in French and Italian to 00215 (00209 a copy noted *cavato
+  dall'originale*, 00211 a letter naming the *Marchese Francesco Maria Santinelli*). At 600 px only 00194-00195 (this
+  letter) show runs of cipher numbers; the other pages read as clear writing. Not checked at full resolution, so a
+  short cipher passage could have been missed.
+- So no sister dispatch in the same numbers was found in the dossier; the key stays without material.
+
 ## Remaining gaps
 
 - The key: one short letter, no sister dispatches known here - blocker: no-key-material
-- Other Santinelli letters in K 413 or the Azzolino collection (the volume was sampled by sheets, not read page by page) - blocker: not-attempted
+- Other Santinelli letters in the Azzolino collection outside the K 413 dossier (00181-00215 looked through at 600 px in round 31: no other cipher seen) - blocker: not-attempted
 - Prior art: DECODE, Tomokiyo, Lasry, literature on Santinelli and Monaldeschi - blocker: not-attempted
 - Transcription compared with the image only on one page - blocker: needs-physical-access
 
 ## Escalation
 
-- [x] siblings: no other Santinelli cipher in the repository.
+- [x] siblings: no other Santinelli cipher in the repository; the K 413 Santinelli dossier (00181-00215) looked through in round 31: no other cipher seen at 600 px.
 - [x] clear pages: the clear Italian around the cipher is transcribed; no plaintext of the cipher.
 - [ ] known keys: none found; no key volume checked.
 - [ ] print: not searched.
