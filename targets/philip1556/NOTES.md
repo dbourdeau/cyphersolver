@@ -1,6 +1,8 @@
 # Philip II to Juana of Austria, Brussels, 30 July 1556: the cipher panel aligned with Lobo Cabrera, opening and close read
 
-Status: read in part (Brice Dudout, 9 Dec 2026). About 93 cipher words: 76 certain (0.82), 8 probable, 9 unresolved. About 47 of the certain words are controlled by Lobo Cabrera's printed quotation. Key G is identified but NOT validated: one pre-registered measurement failed (0.747), and a second was not run (holdout too short). No reading_review is proposed.
+Status: in progress (maintainer review of 9 Dec 2026, round 27: the reading stands as read in part, but the folder still lacks the unedited decryption, a consistent key file and the timestamp files; see « Maintainer review » and « Remaining gaps »).
+
+Contributor's summary: read in part (Brice Dudout, 9 Dec 2026). About 93 cipher words: 76 certain (0.82), 8 probable, 9 unresolved. About 47 of the certain words are controlled by Lobo Cabrera's printed quotation. Key G is identified but NOT validated: one pre-registered measurement failed (0.747), and a second was not run (holdout too short). No reading_review is proposed.
 
 Lead #4733 (Daniel Bourdeau, catalogue of 8 Dec 2026).
 
@@ -37,3 +39,34 @@ Digits with dot or stroke positions: "8." dot right, ".8" dot left, "8̇" dot ab
 
 ## Images
 No images are included. PARES images (Archivos Estatales) are cited only. Luo's facsimile is in the open-access article.
+
+## Maintainer review (9 Dec 2026, round 27: PR #1542)
+
+- Not checked on the image: Luo's article (revistas.um.es) and PARES were not reachable from the maintainer's session, so the transcription of the panel and the alignment with Lobo Cabrera were not compared with the facsimile or the book here.
+- Recount of `reading.md` (sure words; `{x}`, `‹x›` and the restored `[s]` of « fronteras » are holes; split words counted once; « {y de lo} » three words; each unresolved run one word, extent unknown): about 80 sure of about 95 cipher words (0.84). The contributor's 76 of 93 (0.82) is kept as the stated, more cautious figure. About 47 of the sure words (c05-c10) are aligned with Lobo Cabrera's printed text rather than read from the key alone.
+- Method changed from « read after matching with key from external sources » to **« read with known key »**: Luo's table of cipher G is the key already identified for Juana's regency correspondence, and Luo prints this panel with it; Lobo Cabrera's quotation is known plaintext for half the panel. `first_break` changed from « unpublished prior » to false: part of the text (c05-c10) was printed in 2020.
+- `key_G_working.tsv` is not consistent: `tt` is listed twice (« ? » unresolved and « no » certain) and `θ` twice (« no » and « pro », both probable). The key used by the reading has to be one file with one value (or stated alternatives) per sign.
+- No unedited decryption (the key applied sign by sign to `transcription.txt`), so the reading cannot be replayed against the key (README Conventions, 16 Nov 2026); no `outcome.texts`; no `reading_review`.
+- `validation.txt` quotes hashes truncated and keeps the `.tsq`/`.tsr` files « in the contributor's dossier »: the stamps cannot be checked from the repository. The failed measurement (S = 0.747 < 0.85) stays as a failure.
+- Lead #4733 is in `research/leads.json` (not in `catalogue.json`); no catalogue change.
+
+## Remaining gaps
+
+- c03 unresolved run « s ti pi de s :8 me s re », c01 « cüy+ » and « ∓ », c03 « ra », c05 « ẋ » - blocker: illegible; the only image is Luo's printed panel (about 22 px per line); leg. 513 is not on PARES. Extent unknown.
+- Probable words {y de lo}, {verá}, {tenido}, {Mosiur}, {quantidad}, {intentar}, {fronteras}, {inconveniente} - blocker: illegible; resolution of the printed panel; also needs the key file made consistent.
+- Docs. 20-23 beyond the panel, and whether they hold a contemporary decipherment (Lobo Cabrera quotes the dispatch in clear) - blocker: needs-physical-access; AGS Estado leg. 513 is not digitised.
+- Unedited decryption, consistent key file, timestamp files - blocker: not-attempted; asked of the contributor.
+
+## Escalation
+
+- [ ] siblings: Luo's other panels and the other letters of leg. 513 not examined here.
+- [n/a] clear-pages: only the printed panel is available; the dispatch's clear salutation and closing are outside the cipher.
+- [x] known-keys: Luo's cipher G, Tomokiyo's Suárez de Figueroa reconstruction and Meister p. 217; the Imperial ciphers of 1544-1554 and 1555 ruled out.
+- [x] print: Lobo Cabrera 2020 p. 165 n. 644 (c05-c10 in clear), Luo 2025, Tomokiyo, DECODE, Lasry: no reading of the opening and close.
+- [x] key-rebuild: Luo's table corrected by alignment with Lobo Cabrera and with Figueroa's glossed letters (one pre-registered measurement failed, one not run).
+- [ ] retry: once the key file is consistent, decode the panel sign by sign and regrade the probable words against that decryption.
+
+## Transcription doubts
+
+- Unresolved signs listed above (c01, c03, c05) - read: kept as ‹x›; checked: image (printed panel, by the contributor's agents), decode; not checked by the maintainer (no access to the facsimile from this session).
+- 8 / 8. / 8' and 9 (pa or ta) - read: by context and by Lobo's text where it overlaps; checked: decode, Lobo Cabrera (c05-c10); outside c05-c10 no independent transcription exists.

@@ -133,13 +133,18 @@
    ],
    "what": "Key G2 (Figueroa hand) frozen and timestamped for AGS Estado 1385/45; not run, the held-out gloss had only 115 characters (minimum 150 fixed in advance).",
    "result": "failed"
+  },
+  {
+   "kind": "control",
+   "what": "Maintainer review (round 27): reading recounted (about 80 of 95 sure, 0.84); key file found inconsistent (tt and θ each listed twice with different values); method and first_break corrected; facsimile not reachable, so transcription not checked on the image.",
+   "result": "partial"
   }
  ],
  "outcome": {
   "class": "read in part",
   "key": "partial",
-  "method": "read after matching with key from external sources",
-  "method_basis": "Luo's published table of cipher G applied to the panel, corrected by alignment with Lobo Cabrera's printed quotation; the key is not validated by a held-out test.",
+  "method": "read with known key",
+  "method_basis": "Luo's published table of cipher G, the key identified for Juana of Austria's regency correspondence and printed with this panel, applied to the panel; half the panel (c05-c10) aligned with Lobo Cabrera's printed quotation. The key is not validated by a held-out test (one measurement failed).",
   "contribution": [
    "transcription",
    "key extended or corrected"
@@ -147,7 +152,7 @@
   "fraction_read": 0.82,
   "fraction_read_method": "estimated",
   "fraction_read_source": "Daniel's rule: about 93 cipher words, 76 certain, 8 probable, 9 unresolved (0.82). About 47 of the certain words are controlled by Lobo Cabrera's known plaintext (c05-c10); the blind share elsewhere is about 29 of 46 (0.63).",
-  "first_break": "unpublished prior",
+  "first_break": false,
   "verification": [
    "historical consistency",
    "key confirms"
@@ -189,6 +194,29 @@
     "note": "Cardinal of Burgos–Philip II cipher fragment, same system",
     "source": "A. Meister, Die Geheimschrift im Dienste der päpstlichen Kurie (1906), p. 217"
    }
-  ]
+  ],
+  "gaps": [
+   {
+    "item": "c01 cüy+ and ∓, c03 unresolved run and ra, c05 ẋ",
+    "blocker": "illegible",
+    "detail": "Only Luo's printed panel (about 22 px per line); leg. 513 not on PARES; extent unknown."
+   },
+   {
+    "item": "eight probable words (y de lo, verá, tenido, Mosiur, quantidad, intentar, fronteras, inconveniente)",
+    "blocker": "illegible",
+    "detail": "Resolution of the printed panel; the key file must also be made consistent."
+   },
+   {
+    "item": "docs. 20-23 beyond the panel, possible contemporary decipherment",
+    "blocker": "needs-physical-access",
+    "detail": "AGS Estado leg. 513 is not digitised."
+   },
+   {
+    "item": "unedited decryption, consistent key file, timestamp files",
+    "blocker": "not-attempted",
+    "detail": "Asked of the contributor (round 27)."
+   }
+  ],
+  "notes": "Maintainer review 9 Dec 2026 (round 27): status in progress; method set to read with known key and first_break to false; recount about 80/95 sure (0.84), the contributor's 0.82 kept; key file has duplicate signs with different values (tt, θ); no unedited decryption; timestamp files not in the repository."
  }
 }
