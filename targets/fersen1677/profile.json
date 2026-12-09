@@ -13,7 +13,7 @@
       "route": "Fabian von Fersen (Malmö) -> Karl XI",
       "places": {
         "from": "Malmö",
-        "to": "Lund"
+        "to": "unknown"
       },
       "language": "de",
       "cleartext_in_document": "interspersed",
@@ -46,7 +46,7 @@
       "route": "Fabian von Fersen (Malmö) -> Karl XI",
       "places": {
         "from": "Malmö",
-        "to": "Lund"
+        "to": "unknown"
       },
       "language": "de",
       "cleartext_in_document": "interspersed",
@@ -164,7 +164,7 @@
     {
       "date": "2026-12-09",
       "kind": "verification",
-      "what": "Maintainer replay (round 28): key.tsv applied to the transcription reproduces the contributor's mechanical decryption on all 94 lines (1,716 groups, none without a value). docs/_replay.py found two letters his reading changed without a mark (regiements written Regiments; abgnpresset read abgepresset); the first restored as written, the second marked. Recount by our rule (probable words, supplied and corrected letters are holes): 5786 0.958 of 252 cipher words, 5787 0.968 of 90. Lines 367R L01-L04 checked against the IIIF image: all groups agree.",
+      "what": "Maintainer replay (round 28): key.tsv applied to the transcription reproduces the contributor's mechanical decryption on all 94 lines (1,716 groups, none without a value). docs/_replay.py found two letters his reading changed without a mark (regiements written Regiments; abgnpresset read abgepresset); the first restored as written, the second marked. Recount by our rule (probable words, supplied and corrected letters are holes): 5786 0.958 of 252 cipher words, 5787 0.968 of 90. Lines 367R L01-L04 and 369R L01-L04 checked against the IIIF images: all groups agree.",
       "technique": [
         "key matching",
         "manual reconstruction"
@@ -269,7 +269,7 @@
         "state": "read",
         "clear_markup": "⟨⟩",
         "read_share": 0.958,
-        "summary": "Von Fersen, commanding Malmö, reports a Danish raid on Ystad, the unmounted state of the newly arrived Ascheberg and Gyllenstierna cavalry (207 mounted, 94 dismounted), and the naval battle off Møn of 1 June 1677 in which the Kalmar Kastell and the Havfru were taken; the Danes are bringing troops from Hesse, Brunswick, Lüneburg and Münster and have a design on Halmstad.",
+        "summary": "Von Fersen, commanding Malmö, reports a raid on Ystad, the unmounted state of the newly arrived Ascheberg and Gyllenstierna cavalry (207 mounted, 94 dismounted), the loss at sea of the Kalmar Castle and the Havfru (the contributor places it at the battle off Møn, 1 June 1677), and Danish reinforcements from Hesse, Brunswick, Lüneburg and Münster with a design on Halmstad.",
         "reading_review": {
           "grade": "A",
           "by": "Claude (AI agent), maintainer review round 28",
@@ -290,7 +290,7 @@
         "state": "read",
         "clear_markup": "⟨⟩",
         "read_share": 0.968,
-        "summary": "Five days later the Danish army stands from Kirseberg (?) to Hyllie, strong in infantry; von Fersen expects an attack on the castle and the town together, commends his small garrison to God and notes two Danish warships blockading the roadstead.",
+        "summary": "Five days later the Danish army stands from 'Ließberge' to Hyllie, strong in infantry; von Fersen expects an attack on the castle and the town together, commends his small garrison to God and notes two Danish warships blockading the roadstead.",
         "reading_review": {
           "grade": "A",
           "by": "Claude (AI agent), maintainer review round 28",
