@@ -6594,6 +6594,14 @@
    "by": "F.-M. Delastelle",
    "year": 1893,
    "note": "The alphabets the brochure prints for its examples and exercises; exercises 1, 2, 6 and 7 decode with them."
+  },
+  {
+   "id": "k-jefferson-code15",
+   "label": "Jefferson's Code No. 15 (Jefferson and Thomas Pinckney, 1793), values rebuilt here",
+   "kind": "rebuilt here",
+   "by": "Andrew Beling, with AI agents",
+   "year": 1793,
+   "note": "206 graded values (92 sure, 15 probable, 97 unsure, 2 conflict) rebuilt from George Taylor Jr.'s and Jefferson's interlinear decipherments of Pinckney's letters of 5, 10 and 27 Apr 1793; key v1 frozen under a FreeTSA stamp and tested on Jefferson's sentence of 1 Jan 1793 (33 of 37 keyed groups, p <= 0.001). The Jefferson Papers editors could not reconstruct significant portions. targets/jefferson1793/key.tsv."
   }
  ],
  "links": [
@@ -10832,6 +10840,12 @@
    "target": "delastelle1893",
    "how": "rebuilt from",
    "note": "rebuilt from the given first sentence and applied to the second; replay 37 of 37 cipher words"
+  },
+  {
+   "key": "k-jefferson-code15",
+   "target": "jefferson1793",
+   "how": "rebuilt from",
+   "note": "rebuilt from the decipherments of the time; every word on the page is theirs, the key is checked against them and on the held-out 1 Jan 1793 sentence"
   }
  ],
  "sources": [
@@ -12680,6 +12694,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-delastelle1893"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-jefferson-code15"
   }
  ],
  "unlinked": {
@@ -14382,6 +14400,11 @@
    "key": "k-delastelle1893-book",
    "target": "delastelle1893",
    "note": "exhaustive search over the p. 28 alphabet and every decimated alphabet, with uniform, alternating and three-cycle groupings: no key reproduces the first sentence"
+  },
+  {
+   "key": "k-legation-code16",
+   "target": "jefferson1793",
+   "note": "Code No. 15 is not Code No. 16: no upstream key file shares eight of its commonest values (searched 27 Nov 2026)"
   }
  ]
 }
