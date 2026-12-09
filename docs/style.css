@@ -1966,3 +1966,7 @@ table.lboard tbody tr:nth-child(-n+3) td.rk{color:var(--gold2);font-weight:600}
 .sp.empty:hover{background:var(--panel2)}
 .wall .spm{flex-basis:100%;font-style:italic;color:var(--ink2)}
 .spband .sp-top{flex-basis:100%;display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.4rem;padding-bottom:.7rem;border-bottom:1px solid var(--rule)}
+/* the Support button at the end of the site menu (support.html) */
+.nav .links > a.navsupport{background:var(--gold);color:var(--gold-ink);font-weight:600;padding:.3rem .8rem;border-radius:999px;white-space:nowrap}
+.nav .links > a.navsupport:hover{background:var(--gold2);color:var(--gold-ink)}
+@media (max-width:900px){.nav .links > a.navsupport{align-self:flex-start;margin:.5rem 0 .2rem;padding:.45rem 1rem}}
