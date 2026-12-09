@@ -427,7 +427,7 @@ PAGES = [
          rights='Archivo General de Simancas, via PARES (Ministerio de Cultura).'),
 
     dict(slug='trinityo11', label='Trinity O.1.1 recipe book', year='16th&ndash;17th century', footer_date='December 2026', y=1600, place='Trinity College Cambridge, MS O.1.1', st='partial', stt='key from adjacent plaintext · partial',
-         title='Cipher words in a German alchemical recipe book, Trinity College Cambridge MS O.1.1 (16th&ndash;17th century)',
+         title='Cipher words in a German and Latin alchemical recipe book, Trinity College Cambridge MS O.1.1 (16th&ndash;17th century)',
          blurb='A German and Latin book of alchemical and medical recipes hides the name of a drug or an operation here and there in invented angular letters, one sign per Latin letter. Harumi-Matsuba, with Claude agents, recovered the key from the plain recipe words beside the cipher and read 66 words on 14 pages: calamine, tutty, laudanum, spirit of wine, white arsenic, saltpetre. The plain TARTARI written above the cipher on f. 48r matches it letter for letter. No person has checked the transcription, and the project has not seen the images.',
          quote='&ldquo;PREPARCIO SPIRITUS UINI&rdquo;',
          rights='Manuscript: Trinity College Cambridge, MS O.1.1 (images CC BY-NC 4.0, not reproduced here); transcription, key and reading by Harumi-Matsuba with Claude agents (CC BY 4.0).'),
