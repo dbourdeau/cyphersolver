@@ -157,8 +157,8 @@ The letter of lead 2312 is Mediceo avanti il Principato **XVIII** doc. 211 (mark
 - Higher-resolution images - blocker: needs-physical-access; the ASF server serves 1272 px at most
 - Niccolini 2380 (docs 42, 49, 81, 90) attempted, not read with the 1494 key (`niccolini/README.md`) - blocker: not-attempted: a key from Niccolini's own glossed letters of 1492-93 in this filza (docs 6, 21, 32, 35-37, 59, 62, 72, 78, 81 c. 176r, 97), then a declared second pass on docs 42 and 81; docs 49 and 90 are too short for the shuffle control.
 - Gabbrielli key no. 25 (K_G25, Alamanni 1492) on Niccolini's glossed letters: failed (P05 0.4987 against 0.85; `niccolini/gabbrielli25/README.md`); doc. 97 pos. 443-444 and pos. 158, 159, 161, 167, 254, 299, 300, 351 are used up - blocker: not-attempted: Dieci di Balìa, Responsive, filza 39 (not online) and higher-resolution images; K_G25 not compared sign by sign with `aaymeloglu/key.json`
-- Alamanni 1492 (catalogue 2216): insert A and the first signs of [b]aroni and [m]ortui - blocker: none yet; the BNCF serves 879 px here and a larger image was not tried; a blind re-read and a person's look at the altered signs are open
-- MAP XVIII 211 (lead 2312): 9 holes in lines 3, 4, 6, 7 and 8; lines 1, 3-6 and 8 have no blind second reading; the clear text is summarised, not transcribed; date and recipient (Pontano points to Naples) - blocker: none yet
+- Alamanni 1492 (catalogue 2216): insert A and the first signs of [b]aroni and [m]ortui - blocker: not-attempted; the BNCF serves 879 px here and a larger image was not tried; a blind re-read and a person's look at the altered signs are open
+- MAP XVIII 211 (lead 2312): 9 holes in lines 3, 4, 6, 7 and 8; lines 1, 3-6 and 8 have no blind second reading; the clear text is summarised, not transcribed; date and recipient (Pontano points to Naples) - blocker: not-attempted
 
 ## Escalation
 
