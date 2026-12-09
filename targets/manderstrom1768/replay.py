@@ -43,6 +43,6 @@ def mechanical():
 
 def reading():
     txt = open(os.path.join(HERE, 'reading.txt'), encoding='utf8').read()
-    txt = '\n'.join(l for l in txt.splitlines() if not l.startswith('#'))
-    txt = txt.replace('[a. C.]', 'a. C.').replace('[a. D. u]', 'a. D. u')
+    txt = '\n'.join(l for l in txt.splitlines() if not l.startswith(('#', '<!--')))
+    txt = txt.replace('⟨a. C.⟩', 'a. C.').replace('⟨a. D. u⟩', 'a. D. u')
     return {'00040R': txt}

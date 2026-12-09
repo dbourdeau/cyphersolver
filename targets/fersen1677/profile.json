@@ -33,7 +33,7 @@
       "transcription": {
         "by": "llm from images",
         "image_quality": "good",
-        "notes": "Two blind AI readers by the contributor (1,716 and 1,715 tokens, SequenceMatcher 0.99854, three one-token differences settled on enlarged crops). Spot check here (round 28): lines 367R L01-L04 against the IIIF image, all groups agree."
+        "notes": "Two blind AI readers by the contributor (1,716 and 1,715 tokens, SequenceMatcher 0.99854, three one-token differences settled on enlarged crops). Spot check here (round 28): lines 369R L01-L04 against the IIIF image, all groups agree."
       }
     },
     {
@@ -95,7 +95,7 @@
     "nulls": {
       "present": true
     },
-    "key_order": "keyword-derived",
+    "key_order": "unknown",
     "word_division": "separator symbol",
     "digit_groups": {
       "width": "1-3",
@@ -116,7 +116,8 @@
     "attack": "ciphertext-only",
     "tools": [
       "contributor's de17 5-gram annealer and malmo_fersen_1677.py (not run here)",
-      "fersen_replay.py (round 28 replay of the key on the transcription)"
+      "replay.py with docs/_replay.py (round 28 replay of the key on the transcription)",
+      "mk_validation.py with docs/_validate.py (round 28 statistical test)"
     ],
     "human_role": "Viktor Kvant (contributor) chose the targets from the catalogue, wrote a locked plan and directed AI agents that transcribed and solved; the maintainer review (round 28) replayed the key on the transcription, spot-checked the transcription on the image and recounted the holes.",
     "models": [
@@ -145,7 +146,7 @@
     {
       "date": "2026-12-09",
       "kind": "hypothesis",
-      "what": "The annealer's letter assignment shows a regular structure: three blocks of the same 3x8 grid, shifted five columns per block, with 21 nulls; the key was regularised to that grid and a nomenclator of 47 three-digit codes filled from context (11 graded probable by him).",
+      "what": "The annealer's letter assignment shows a regular structure: three blocks of the same 3x8 grid, shifted five columns per block, with 21 nulls; the key was regularised to that grid and a nomenclator of 47 three-digit codes filled from context (8 graded probable by him).",
       "technique": [
         "key-structure hypothesis",
         "contextual inference"
@@ -247,7 +248,7 @@
     ],
     "gaps": [
       {
-        "item": "11 probable nomenclator values (123 ent, 135 Braunschweig, 164 Dessein, 173 Express, 255 Lüneburg, 259 Major, 323 Resolution, 381 wohl, ...) each seen once or twice; 7 of them make the holes in the readings",
+        "item": "8 probable nomenclator values (123 ent, 135 Braunschweig, 164 Dessein, 173 Express, 255 Lüneburg, 259 Major, 323 Resolution, 381 wohl), each seen once or twice; all eight are holes in the readings (seven in 5786, one in 5787)",
         "blocker": "open-codes",
         "detail": "no other letter in this key is known; context alone narrows them"
       },
@@ -269,12 +270,12 @@
         "state": "read",
         "clear_markup": "⟨⟩",
         "read_share": 0.958,
-        "summary": "Von Fersen, commanding Malmö, reports a raid on Ystad, the unmounted state of the newly arrived Ascheberg and Gyllenstierna cavalry (207 mounted, 94 dismounted), the loss at sea of the Kalmar Castle and the Havfru (the contributor places it at the battle off Møn, 1 June 1677), and Danish reinforcements from Hesse, Brunswick, Lüneburg and Münster with a design on Halmstad.",
+        "summary": "Von Fersen, commanding Malmö, reports a raid on Ystad, the unmounted state of the newly arrived Ascheberg and Gyllenstierna cavalry (207 mounted, 94 dismounted), the loss at sea of the Kalmar Castle and the Havsfrun (the contributor places it at the battle off Møn, 1 June 1677), and Danish reinforcements from Hesse, Brunswick, Lüneburg and Münster with a design on Halmstad.",
         "reading_review": {
           "grade": "A",
           "by": "Claude (AI agent), maintainer review round 28",
           "date": "2026-12-09",
-          "note": "Read the reading against the replayed decryption: coherent German military prose; holes are seven probable words (mostly names and nomenclator codes) and three letters the writer left out.",
+          "note": "Read the reading against the replayed decryption: coherent German military prose; holes are seven probable words (mostly names and nomenclator codes) and four letters the writer left out or miswrote (s[o], h[o]ffen, [ge]fochten, abg[e]presset).",
           "reader_kind": "model",
           "independent": false
         }

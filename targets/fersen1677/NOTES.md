@@ -23,7 +23,7 @@ deposit also covers three cipher systems of Göran Sperling (Malmö 1677-1679, c
   (triplets QRS GHI XYZ NOP DEF TUW KLM ABC by column), the same grid in every block shifted cyclically by five columns.
   Every letter has three homophones (e.g. e = 26, 59, 84).
 - Nulls: 7, 8, 9 and every two-digit group ending in 0 or 1 (21 in all); they stand mostly between words.
-- Three-digit groups 100-389: a German word nomenclator, 47 codes used, 11 graded probable by him; homophones for
+- Three-digit groups 100-389: a German word nomenclator, 47 codes used, 8 graded probable by him (all eight holes in the readings); homophones for
   *undt* (115, 365), *uns* (112, 372), *zu* (108, 389).
 - `key.tsv` is his key in one file (letters, nulls, codes with his grade).
 
@@ -46,7 +46,7 @@ deposit also covers three cipher systems of Göran Sperling (Malmö 1677-1679, c
   rests on his record (README Conventions, 27 Nov 2026); the reading does not depend on it. The regular grid structure
   that came out of the annealer, and the German prose on both letters, are the evidence.
 
-Outcome: **key recovered from ciphertext-only**, class read (both letters), key recovered, codes open 0 (11 probable).
+Outcome: **key recovered from ciphertext-only**, class read (both letters), key recovered, codes open 0 (8 probable).
 
 ## Prior art
 
@@ -58,8 +58,8 @@ the day after the entries were published.
 
 ## Remaining gaps
 
-- 11 probable nomenclator values (123 ent, 135 Braunschweig, 164 Dessein, 173 Express, 255 Lüneburg, 259 Major, 323
-  Resolution, 381 wohl and others), each seen once or twice; seven of them are holes in the readings - blocker:
+- 8 probable nomenclator values (123 ent, 135 Braunschweig, 164 Dessein, 173 Express, 255 Lüneburg, 259 Major, 323
+  Resolution, 381 wohl), each seen once or twice; all eight are holes in the readings (seven in 5786, one in 5787) - blocker:
   open-codes; no other letter in this key is known, context alone narrows them
 - Six letters the writer left out or miswrote (s[o], h[o]ffen, [ge]fochten, abg[e]presset, [m]eine, woll[e]) - blocker:
   illegible; read as written on the manuscript, counted as holes

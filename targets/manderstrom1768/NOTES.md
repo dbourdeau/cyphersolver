@@ -30,8 +30,9 @@ three-digit groups with the decipherment written under every line in another han
 - 46 cipher words, all given by the gloss. `docs/_replay.py`: the key reproduces the reading with 909 declared as va or
   wa (*Wanoch*) and two marked letters, *ko[r]set* (the writer's 818, re, where the gloss has r) and *de[t]* (827, see
   Transcription doubts); `reading.txt` spells *til*
-  and *vän* as the cipher does (the gloss has *till*, *vänn*). Read share 0.962 of 51 words by
-  `research/reading_audit/v10_relabel.py`, the two marked letters counted as holes although the gloss gives both words.
+  and *vän* as the cipher does (the gloss has *till*, *vänn*). Read share 0.958 of 46 words by
+  `research/reading_audit/v10_relabel.py` (the marks "a. C." and "a. D. u" declared as clear markup and not counted), the
+  two marked letters counted as holes although the gloss gives both words.
 - Statistical test (`docs/_validate.py`, sv-modern): underdetermined (162 tokens, 2.7 per type); a syllabary this short
   cannot be told from a fitted key by a letter model. The gloss is the verification.
 
