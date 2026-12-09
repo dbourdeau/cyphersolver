@@ -1,5 +1,7 @@
 # Catalogue 3890 · Repslagaren cattle bone
 
+Status: attempted, open (status line added 9 Dec 2026). Not read: the ten positions on face B yield no established word; three shapes have published rune values.
+
 **Method: not solved. Extent: none (text not read).** The ten positions on face B yield no established word. Three shapes have published rune values. No complete decipherment surfaced in the sources below.
 
 ## Object and witnesses

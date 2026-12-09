@@ -1,5 +1,7 @@
 # Clas Rålamb and Gotthard Vellingk, Constantinople 1657: the number code and two bare passages (catalogue 2258)
 
+Status: in progress (status line added 9 Dec 2026). Key rebuilt from the glossed letters (images 22-23, 75) and applied to two bare passages: image 104, 4 of 4 words; image 114, 31 of 40 words verbatim (77.5%). The rest of the volume's bare runs are not yet read (see Remaining gaps and Escalation).
+
 WAINUT, 6 November 2026. Work done with AI language-model agents viewing the images; no human palaeographer has checked
 the signs. An independent AI language-model agent that took no part in the solve checked the folder (`VERIFY.md`); the
 fixes it asked for are listed under "Independent verification and what changed".
@@ -152,15 +154,24 @@ verbatim for 114, 4 of 4 for 104.
 
 ## Remaining gaps
 
-- The five gutter holes in 114 need the original or a better scan; the groups run into the fold.
-- Codes 15, 93 (or 97), 97 (once each), 108 (once, after Ragocy) and 2 (gutter) are unidentified.
-- 79 (t or m) to be settled on more glossed pages, or on a better view of the image-22 group at the fold.
-- 67 p and 7 z rest on one bare-run word each.
-- The rest of the volume has many more bare runs (see the table above); the frozen key should read most of them.
-- Image 115 (the end of the 114 letter) was not read.
-- Not compared with the Rákóczi cipher of 2119.5/4 (lead 2243), Cantersten 1648, or DECODE R4201 (Chifferklaver låda II 82,
-  1657), which may be this key.
-- Only one blind second reader, on a sample; no human has checked any sign.
+- The five gutter holes in 114 - blocker: needs-physical-access; they need the original or a better scan; the groups run into the fold.
+- Codes 15, 93 (or 97), 97 (once each), 108 (once, after Ragocy) and 2 (gutter) - blocker: open-codes; unidentified.
+- 79 (t or m) - blocker: not-attempted; to be settled on more glossed pages, or on a better view of the image-22 group at the fold.
+- 67 p and 7 z - blocker: not-attempted; they rest on one bare-run word each.
+- The rest of the volume's bare runs (see the table above) - blocker: not-attempted; the frozen key should read most of them.
+- Image 115 (the end of the 114 letter) - blocker: not-attempted; not read.
+- Comparison with the Rákóczi cipher of 2119.5/4 (lead 2243), Cantersten 1648, or DECODE R4201 - blocker: not-attempted;
+  any of them (R4201 is Chifferklaver låda II 82, 1657) may be this key.
+- Sign check - blocker: not-attempted; only one blind second reader, on a sample; no human has checked any sign.
+
+## Escalation
+
+- [x] siblings: the glossed letters of images 22-23 and 75 in the same volume used as key source and held-out test
+- [x] clear-pages: the interlinear decipherments of images 22-23 and 75 are the key source; they are not claimed as read
+- [ ] known-keys: not compared with the Rákóczi cipher (lead 2243), Cantersten 1648 or DECODE R4201
+- [ ] print: web searches and the 5 Nov 2026 vetting found no edition; Callmer's edition of Rålamb's diary (1963) not opened
+- [x] key-rebuild: key rebuilt from the contemporary glosses, frozen and tested on image 75
+- [ ] retry: the rest of the volume's bare runs and image 115 not yet read with the frozen key
 
 ## Prior art (checked 6 Nov 2026)
 

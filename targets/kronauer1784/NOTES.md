@@ -1,5 +1,7 @@
 # kronauer1784 — Kronauer's Masonic album, OeNB Cod. Ser. n. 4832
 
+Status: in progress (status line added 9 Dec 2026). fol. 28r: key recovered from the ciphertext; 72 of 85 words secure (0.847), 11 probable and 2 unresolved, so under the read bar. The other cipher entries of the album are not read (fol. 31r, 24r; fol. 37r, 51r, 78v not yet located).
+
 Lead: catalogue 2836 (Daniel Bourdeau, OeNB deep sweep). Album ('Stammbuch für einen Freimaurer', Johann Georg Kronauer), Vienna 1783-91, II+82+1 leaves, 110 x 166 mm; contributors include Mozart (fol. 41r), Gemmingen, Born, Alxinger, Blumauer, Ratschky (Nettl 1957).
 
 ## Images
@@ -50,3 +52,19 @@ The coverage count in reading_f28r.md is 72/85 secure, 11 probable and 2 unresol
 - fol. 31r (25 Sep 1784): 'Hier liegt der Hund begraben … Seinem Freund und B.: gewidmet von' + a name of 5 + 7 square signs (pigpen family with inner strokes, not the dotted standard pigpen) + 'L.: M.: der ☐ …, K.K. Börse u. Wechsel Censal'.
 - fol. 24r: three short vertical lines of angle, triangle, circle-dot, cross and division signs, beside a drawing of an obelisk.
 - fol. 37r, 51r (Epstein von Ankersberg's signature), 78v: not yet located among the canvases.
+
+## Remaining gaps
+
+- fol. 28r, the 11 probable and 2 unresolved words (among them the presumed `wenige`, which has an unread sign in the raw decryption) - blocker: not-attempted; a sign check of those places against the image has not been done after the arbitration of the two passes
+- fol. 28r, the signer's surname - blocker: not-attempted; unidentified, and no search for it is recorded (the album's member register, canvases 160-169, is the first place to look)
+- fol. 31r (square-sign name of 5 + 7 signs) and fol. 24r (three short lines of signs) - blocker: not-attempted; separate entries, not worked
+- fol. 37r, 51r, 78v - blocker: not-attempted; not yet located among the canvases
+
+## Escalation
+
+- [ ] siblings: the other cipher entries of the album (fol. 31r, 24r, 37r, 51r, 78v) are not worked
+- [n/a] clear-pages: no clear copy of the fol. 28r text is known in the album
+- [n/a] known-keys: an invented alphabet of Georgian-looking letters; no key sheet is known
+- [x] print: catalogue 2836 vetting (DECODE, Tomokiyo, Lasry, Nettl, Mozart documents) and this repository: no reading
+- [x] key-rebuild: key built by word patterns, then confirmed by a blind second pass reaching the same key and text
+- [ ] retry: the probable and unresolved words not yet retried against the image

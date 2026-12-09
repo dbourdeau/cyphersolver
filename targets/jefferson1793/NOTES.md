@@ -1,5 +1,7 @@
 # jefferson1793: Jefferson's Code No. 15 (Jefferson and Thomas Pinckney, London, January-April 1793), with Code No. 14 (Thomas Barclay, Cadiz, 27 Dec 1792)
 
+Status: read from existing decipherment (Code No. 15: every passage reads in full from the decipherments of the time and the clear file copy; key rebuilt and passed a frozen held-out test), 28 Nov 2026. Not yet written up: no site page, no results.json record (status line added 9 Dec 2026).
+
 AI agents (Claude Opus 5.5) did all of this work on 27-28 Nov 2026 for Andrew Beling. No person has checked the
 transcription, the alignment or the key against the images. A fresh AI agent of ours (Claude Opus 5.5, its own
 context, given file paths only) cold-checked the folder on 28 Nov 2026; what it found and what was changed is under

@@ -1,5 +1,7 @@
 # delastelle1893: Delastelle's final challenge in *Cryptographie nouvelle* (1893), a trifid with two key rounds, read from its own crib
 
+Status: read (18 of 18 cipher words of sentence 2; key recovered from the adjacent plaintext of sentence 1, re-enciphering its 111 signs exactly), 29 Nov 2026. Not yet written up: no site page, no results.json record (status line added 9 Dec 2026).
+
 **AI reading.** AI agents (Claude Opus 5.5, run by Brice Dudout) transcribed the page images, recovered the key and
 read the text. No person has read the page images or checked the transcription against them. The reading has not been
 reviewed: `reading_review` is left for the reviewer.
