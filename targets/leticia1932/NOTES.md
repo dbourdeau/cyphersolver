@@ -3,7 +3,7 @@
 Status: read in part (Brice Dudout). 4 Nov 2026: the alphabetic telegrams of GARV..2.2.4 are read (787 cipher words, 99.5%).
 9 Dec 2026: the numeric telegram No. 143 (f. 151) is read with the War Ministry's Clave No. 1 found in GARV..2.3.1, after a
 pre-registered, timestamped test; the Presidency key of June 1932 (GARV..2.2.1) is transcribed and six telegrams in it are read.
-Overall 1188 cipher words, 1177 read (99.1%).
+Overall 1189 cipher words, 1178 read (99.1%).
 
 Contributed by Brice Dudout (Europe chiffrée), with Claude Opus 5.5 agents, building on Daniel Bourdeau's vetting of 28 Oct 2026:
 he transcribed the key (`research/latam_vetting/1526_key_garv114.tsv`) and read ff. 149 and 153 first (`1526_sample.txt`). Not
@@ -45,7 +45,8 @@ explaining its use): a periodic substitution with five alphabets (letter k of ea
 ten. It is a letter cipher, not the key of No. 143. `key_presidencia_1932.txt`. Three findings: the "Para traducir" table has four
 typing slips (F3, Q2, X2, Y2); on f. 9r the cell T/column 2 is corrected by hand from g to q, and Bogotá's telegrams follow that
 correction (mode f9r in `scripts/dec_pres.py`); in June Rodríguez enciphered with the "Para traducir" table (the two tables
-swapped, mode inverse), in October with the right one.
+swapped, mode inverse), in October with the right one. These modes were chosen telegram by telegram after decoding, as the
+one that gives Spanish; they were not fixed in advance.
 
 A third key, "Clave con el telegrafista de la Presidencia ... José Rafael Ramírez M." (Florencia, 21 June 1932, GARV..2.2.1 f. 27r),
 is a simple substitution on 27 letters (`key_ramirez_1932-06-21.tsv`); no telegram in it was found.
@@ -59,8 +60,11 @@ against 0.381 / 0.039 for the best of 200 permuted keys.
 the key was found; the protocol, the key, the transcription of Pasto No. 17 and the scripts were then hashed and timestamped
 (07:43:08 GMT) before any number was decoded. One measurement on the 504 numbers of both telegrams: S = 0.994 (f. 151: 144/144)
 against 0.091 for the best of 200 keys with the plaintexts permuted among the numbers; criterion >= 0.85 and >= best + 0.30: PASS.
-The reference (`validation_c02_reference.txt`) was written from the decoding (3 tokens changed): it is weaker than a contemporary
-clear, and the test shows that the key gives readable Spanish, which a wrong key does not. The timestamp tokens are kept by the
+Scope of that PASS: the reference (`validation_c02_reference.txt`) was written from the decoding (3 tokens changed), so a score
+near 1 for the true key was almost given; S mainly shows that random keys give nothing. The main evidence is the order of
+operations: the 144 numbers of No. 143 were frozen at 06:49:42 GMT, before the key was found, and the Clave No. 1 found afterwards
+fits them (numbers 1-99 plus 146, 159, 181 from the word range) and decodes them into connected Spanish with the names of the
+front's posts. The Presidency key has no test of this kind; its decoding variants were chosen after the result (reading_1932b.md). The timestamp tokens are kept by the
 contributor and can be supplied.
 
 ## Reading
@@ -69,11 +73,14 @@ contributor and can be supplied.
 the count per telegram), `translation.md` (English). 787 cipher words: 759 certain, 24 probable, 4 unresolved = 99.5%.
 f. 138 was transcribed for this pull request; the other transcriptions date from the reading session.
 
-Added on 9 Dec 2026: `decryption_1932b.txt`, `reading_1932b.md`, `translation_1932b.md`. No. 143: 25 words, all certain (166
-letters); Pasto No. 17: 59 words, 57 certain; together 84 words, 97.6% certain, 570 letters. Presidency key: 317 words, 295 certain,
-15 probable, 7 unresolved; ff. 134r-135r and 165r pass the 95% rule on their own, ff. 15r and 133r are read in part.
+Added on 9 Dec 2026: `decryption_1932b.txt`, `reading_1932b.md`, `translation_1932b.md`. No. 143: 26 words, all certain (167
+letters, a short passage deciphered in full); Pasto No. 17: 59 words, 57 certain; together 85 words, 97.6% certain, 571 letters.
+Presidency key: 317 words, 295 certain, 15 probable, 7 unresolved; ff. 134r-135r (2 unresolved) and 165r pass the 95% rule on their
+own, f. 168r is a short passage, ff. 15r, 133r and 33r are read in part. No piece with an unresolved word is read in full.
 No. 143 reads: the commander of the [Puerto] Ospina garrison reports that on the 17th a Peruvian seaplane landed on the water at
-Güepí; Paz orders the Güepí-Puerto Pantoja track cleared to reinforce Güepí with troops and a gun, and constant reconnaissance.
+Güepí, "ordering the track from Güepí to Puerto Pantoja put in order to reinforce Güepí with troops and a gun, and constant
+reconnaissance". Güepí and Puerto Pantoja were Peruvian in 1932: this is second-hand intelligence on Peruvian orders, most probably
+brought by the seaplane, not an order of Paz.
 
 ## Remaining gaps
 
@@ -107,7 +114,7 @@ open and GARV..2.2.1, 2.3.1, 2.3.2, 2.4.1 as not worked; no other pull request o
 
 ## Lot 2 (9 Dec 2026): the 1931 key tested against a contemporary clear; Clave No. 2 and twenty more telegrams read
 
-Status: still read in part. With lot 2: 2080 cipher words, 2067 read (99.4%).
+Status: still read in part. With lot 2: 2081 cipher words, 2068 read (99.4%).
 
 - GARV..1.1.4 ff. 33r-46r seen in full: the 1931 Sección I key (f. 44r, rules f. 43r) is the only key; the rest are Law 5 of 1931
   and decrees 492, 868, 761 of 1931. GARV..2.2.4 (lot 2) is the same set of images as before: nothing new.

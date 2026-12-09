@@ -359,7 +359,7 @@
   {
    "date": "2026-12-09",
    "kind": "reading",
-   "what": "No. 143 read in full (25 words, all certain); Pasto No. 17 read (59 words, 96.6% certain); six telegrams in the Presidency key read (317 words, 93.1% certain; two telegrams in part).",
+   "what": "No. 143 deciphered in full (26 words, all certain; a short passage of 167 letters); Pasto No. 17 read (59 words, 96.6% certain); six telegrams in the Presidency key (317 words, 93.1% certain): two read under the rule, one short passage, three read in part. The Presidency decoding variant of each telegram was chosen after the result.",
    "result": "worked"
   },
   {
@@ -391,7 +391,7 @@
   ],
   "fraction_read": 0.994,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Daniel's rule: alphabetic telegrams of GARV..2.2.4 787 cipher words (759 certain, 24 probable, 4 unresolved, reading.md); added 9 Dec 2026 (reading_1932b.md): No. 143 + Pasto No. 17 84 words (82 certain, 2 probable), Presidency-key telegrams 317 words (295 certain, 15 probable, 7 unresolved). Total 1188 words, 1177 read = 99.1%. Added in lot 2 (reading_lot2.md): 892 words (879 certain, 11 probable, 2 unresolved). Total 2080 words, 2067 read = 99.4%.",
+  "fraction_read_source": "Daniel's rule: alphabetic telegrams of GARV..2.2.4 787 cipher words (759 certain, 24 probable, 4 unresolved, reading.md); added 9 Dec 2026 (reading_1932b.md): No. 143 + Pasto No. 17 85 words (83 certain, 2 probable), Presidency-key telegrams 317 words (295 certain, 15 probable, 7 unresolved). Total 1189 words, 1178 read = 99.1%. Added in lot 2 (reading_lot2.md): 892 words (879 certain, 11 probable, 2 unresolved). Total 2081 words, 2068 read = 99.4%.",
   "verification": [
    "matched control",
    "contemporary decipherment",
@@ -401,7 +401,7 @@
   "validation": {
    "date": "2026-11-04",
    "verdict": "pass",
-   "notes": "Contributor's pre-registered held-out test (not docs/_validate.py): key frozen, one measurement on telegram No. 82 (661 letters): characters 0.977, words 0.854, vs best of 200 permuted keys 0.381 / 0.039. Criterion fixed in advance: >= 0.85 and >= best control + 0.30. Second pre-registered test (validation_c02.txt): key of No. 143 frozen and timestamped before decoding; one measurement on 504 numbers (No. 143 + Pasto No. 17): S = 0.994 vs best of 200 permuted keys 0.091; criterion >= 0.85 and >= best + 0.30. Reference written from the decoding (declared weaker than a contemporary clear). Third pre-registered test (validation_c03.txt): the 1931 key against a contemporary clear on another file (GARV..2.3.1 No. 170, clear ff. 44r-46r), frozen and timestamped before applying the key: S = 0.989 vs best of 200 permuted keys 0.351, same criterion. Descriptive check on No. 468 with its clear f. 27r: 0.983."
+   "notes": "Contributor's pre-registered held-out test (not docs/_validate.py): key frozen, one measurement on telegram No. 82 (661 letters): characters 0.977, words 0.854, vs best of 200 permuted keys 0.381 / 0.039. Criterion fixed in advance: >= 0.85 and >= best control + 0.30. Second pre-registered test (validation_c02.txt): key of No. 143 frozen and timestamped before decoding; one measurement on 504 numbers (No. 143 + Pasto No. 17): S = 0.994 vs best of 200 permuted keys 0.091; criterion >= 0.85 and >= best + 0.30. Reference written from the decoding (3 tokens changed), so S near 1 was almost given for the true key: the PASS mainly shows that random keys give nothing; the main evidence is that the transcription of No. 143 was frozen and timestamped (06:49:42 GMT) before the key was found. The Presidency key has no such test; its decoding variants were chosen after the result. Third pre-registered test (validation_c03.txt): the 1931 key against a contemporary clear on another file (GARV..2.3.1 No. 170, clear ff. 44r-46r), frozen and timestamped before applying the key: S = 0.989 vs best of 200 permuted keys 0.351, same criterion. Descriptive check on No. 468 with its clear f. 27r: 0.983."
   },
   "credits": [
    {
@@ -501,12 +501,12 @@
     "language": "es",
     "state": "read",
     "read_share": 1.0,
-    "summary": "The commander of the Puerto Ospina garrison reports that on the 17th a Peruvian seaplane landed on the water at Güepí; Paz orders the Güepí-Puerto Pantoja track cleared to reinforce Güepí with troops and a gun, and constant reconnaissance.",
+    "summary": "Second-hand intelligence: the commander of the Puerto Ospina garrison reports that on the 17th a Peruvian seaplane landed on the water at Güepí, with orders to put the Güepí-Puerto Pantoja track in order to reinforce Güepí with troops and a gun, and to reconnoitre constantly. Güepí and Puerto Pantoja were Peruvian: the orders are most probably Peruvian, not Paz's.",
     "reading_review": {
      "grade": "A",
      "by": "Claude Opus 5.5 (for Brice Dudout)",
      "date": "2026-12-09",
-     "note": "Read as a sentence 9 Dec 2026: one coherent telegraphic sentence, every word a Spanish word with the expected code words (comandante, guarnición, tropa); places (Puerto Ospina, Güepí, Puerto Pantoja) are those of the Sept 1932 front. Only slip: 'costantemente'."
+     "note": "Read as a sentence 9 Dec 2026: one coherent telegraphic sentence, every word a Spanish word with the expected code words (comandante, guarnición, tropa); places (Puerto Ospina, Güepí, Puerto Pantoja) are those of the Sept 1932 front. Only slip: 'costantemente'. 26 words; a short passage (167 letters), deciphered in full."
     }
    },
    {
@@ -542,7 +542,7 @@
      "grade": "B",
      "by": "Claude Opus 5.5 (for Brice Dudout)",
      "date": "2026-12-09",
-     "note": "Read as sentences 9 Dec 2026: ff. 134r-135r and 165r construe in full; f. 33r, f. 168r construe with probable words; f. 15r (faint ink) and f. 133r keep 5 unresolved words. Grade B."
+     "note": "Read as sentences 9 Dec 2026: f. 165r construes in full; ff. 134r-135r keep 2 unresolved words but pass the 95% rule; f. 33r, f. 168r construe with probable words; f. 15r (faint ink) and f. 133r keep 5 unresolved words. The decoding variant of each telegram (f. 9r correction, uncorrected table, tables swapped) was chosen after the result. Grade B."
     }
    },
    {
