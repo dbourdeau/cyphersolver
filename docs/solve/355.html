@@ -15,7 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="A war-office despatch to Spain&#x27;s envoy at Genoa three months after Cape Passaro, during Alberoni&#x27;s war with the Quadruple Alliance, kept in the legation&#x27;s own archive with its key sheets. An unread cipher of 30 Nov 1718, with instructions for an AI agent.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"The Unsolved Catalogue","item":"https://cyphersolver.com/catalogue.html"},{"@type":"ListItem","position":3,"name":"No. 355","item":"https://cyphersolver.com/solve/355.html"}]}</script>
-<link rel="stylesheet" href="style.css?v=1be2a583">
+<link rel="stylesheet" href="style.css?v=7b3508d4">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -59,7 +59,7 @@
     <dt>Correspondents</dt><dd>Miguel Fernández Durán (Secretario del Despacho de Guerra) → Vicente Bacallar y Sanna, marqués de San Felipe (Spanish envoy at Genoa)</dd>
     <dt>Place</dt><dd>El Pardo → Genoa</dd>
     <dt>Language</dt><dd>Spanish (clear closing); plaintext unknown</dd>
-    <dt>Held at</dt><dd>Barcelona, Archivo de la Corona de Aragón, Diversos, Legación en Génova y Turín, Cajón 1, leg. 22, doc. 67 (DECODE R10181) · 4 images: cover 'en Zifra', two leaves of dot-separated numbers (values 2-877), clear closing and signature</dd>
+    <dt>Held at</dt><dd>Barcelona, Archivo de la Corona de Aragón, Diversos, Legación en Génova y Turín, Cajón 1, leg. 22, doc. 67 (DECODE R10181) · 4 images: cover 'en Zifra' (P1), three pages of dot-separated numbers (P4, the first page, 17 lines; P2 and P3, the opening, ending in the clear closing and signature); 520 groups, values 10-877</dd>
     <dt>Images</dt><dd><a href="https://de-crypt.org/decrypt-web/RecordsView/10181" rel="noopener">DECODE R10181</a> · <a href="https://de-crypt.org/decrypt-web/RecordsView/10196" rel="noopener">DECODE R10196</a> · <a href="https://github.com/NoAutopilot/cipher-lab/tree/main/ciphers/aca-sanfelipe-duran-1718" rel="noopener">source</a> · <a href="https://cryptoole.satoru.net/case.html?id=XX1718-2" rel="noopener">Cryptoole XX1718-2</a></dd>
   </dl>
 </section>
@@ -83,7 +83,7 @@ THE CIPHER
   Correspondents: Miguel Fernández Durán (Secretario del Despacho de Guerra) → Vicente Bacallar y Sanna, marqués de San Felipe (Spanish envoy at Genoa)
   Place:          El Pardo → Genoa
   Language:       Spanish (clear closing); plaintext unknown (expected)
-  Held at:        Barcelona, Archivo de la Corona de Aragón, Diversos, Legación en Génova y Turín, Cajón 1, leg. 22, doc. 67 (DECODE R10181); 4 images: cover 'en Zifra', two leaves of dot-separated numbers (values 2-877), clear closing and signature
+  Held at:        Barcelona, Archivo de la Corona de Aragón, Diversos, Legación en Génova y Turín, Cajón 1, leg. 22, doc. 67 (DECODE R10181); 4 images: cover 'en Zifra' (P1), three pages of dot-separated numbers (P4, the first page, 17 lines; P2 and P3, the opening, ending in the clear closing and signature); 520 groups, values 10-877
   Images/records:
     - DECODE R10181: https://de-crypt.org/decrypt-web/RecordsView/10181
     - DECODE R10196: https://de-crypt.org/decrypt-web/RecordsView/10196
@@ -93,7 +93,7 @@ THE CIPHER
 WHAT IS KNOWN
   Known so far (checked 28 Oct 2026): Nothing deciphered. Transcribed (317 groups, targets/duran1718/ciphertext.tsv); the nine legation keys R10189-R10197 tested and ruled out (28 Oct 2026); a one-part ciphertext-only attack failed.
   Still open: R10181 (30 Nov 1718), all cipher: the 1718 war-office code is not on DECODE or in print.
-  History and prior art: Cryptoole XX1718-2 (open). DECODE R10181 'Non-decrypted', public access. Attempted 28 Oct 2026 (targets/duran1718/): 317 groups, 149 distinct, values 2-768 (one 877); NoAutopilot's transcription checked on the images and its missing last line of f2v added. All nine legation keys R10189-R10197 (Cajón 19 leg. 30, 1711-1718) tested: none covers the range (112 groups above 530) and R10194 gives nonsense on the in-range groups. Brice Dudout (email, 27 Oct 2026) suggested an alphabetical word code of about 880 entries ('de' 163, 'del' 164, 'que' 652); a one-part ciphertext-only annealer (control 49-60% of tokens, function words only) gave word salad ascending, descending and with those anchors fixed. Blocked on the key.
+  History and prior art: Cryptoole XX1718-2 (open). DECODE R10181 'Non-decrypted', public access. Attempted 28 Oct 2026 (targets/duran1718/) on P2-P3 (317 groups as then counted). The third cipher page, DECODE image P4 (the first page, 204 groups), was found and transcribed by cmerchant98 (issue #1501) and checked on the image on 8 Dec 2026: 520 groups in all, 176 distinct, values 10-877, 187 above 530. All nine legation keys R10189-R10197 (Cajón 19 leg. 30, 1711-1718) tested: none covers the range and R10194 gives nonsense on the in-range groups. Brice Dudout (email, 27 Oct 2026) suggested an alphabetical word code of about 880 entries ('de' 163, 'del' 164, 'que' 652); a one-part ciphertext-only annealer (control 49-60% of tokens, function words only) gave word salad ascending, descending and with those anchors fixed. Blocked on the key.
   Outcome so far: attempted, open
   Prior-art check: open (checked 14 Oct 2026): NoAutopilot/cipher-lab aca-sanfelipe-duran-1718 transcribed, 'blocked' at the key
   Check first: Find the 1718 war-office code: ACA Diversos, Legación en Génova y Turín, Cajón 19 leg. 30 docs 4, 7, 9-14, 17, 18 (not on DECODE); AGS Guerra Moderna / Estado; or San Felipe's deciphered register at Genoa.
@@ -165,7 +165,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>What is known</h2>
 <p class="ko"><i class="k">known</i> <span class="asof">checked 28 Oct 2026</span> Nothing deciphered. Transcribed (317 groups, targets/duran1718/ciphertext.tsv); the nine legation keys R10189-R10197 tested and ruled out (28 Oct 2026); a one-part ciphertext-only attack failed.</p><p class="ko"><i class="o">open</i> R10181 (30 Nov 1718), all cipher: the 1718 war-office code is not on DECODE or in print.</p>
 
-<p><b>History and prior art.</b> Cryptoole XX1718-2 (open). DECODE R10181 'Non-decrypted', public access. Attempted 28 Oct 2026 (targets/duran1718/): 317 groups, 149 distinct, values 2-768 (one 877); NoAutopilot's transcription checked on the images and its missing last line of f2v added. All nine legation keys R10189-R10197 (Cajón 19 leg. 30, 1711-1718) tested: none covers the range (112 groups above 530) and R10194 gives nonsense on the in-range groups. Brice Dudout (email, 27 Oct 2026) suggested an alphabetical word code of about 880 entries ('de' 163, 'del' 164, 'que' 652); a one-part ciphertext-only annealer (control 49-60% of tokens, function words only) gave word salad ascending, descending and with those anchors fixed. Blocked on the key.</p>
+<p><b>History and prior art.</b> Cryptoole XX1718-2 (open). DECODE R10181 'Non-decrypted', public access. Attempted 28 Oct 2026 (targets/duran1718/) on P2-P3 (317 groups as then counted). The third cipher page, DECODE image P4 (the first page, 204 groups), was found and transcribed by cmerchant98 (issue #1501) and checked on the image on 8 Dec 2026: 520 groups in all, 176 distinct, values 10-877, 187 above 530. All nine legation keys R10189-R10197 (Cajón 19 leg. 30, 1711-1718) tested: none covers the range and R10194 gives nonsense on the in-range groups. Brice Dudout (email, 27 Oct 2026) suggested an alphabetical word code of about 880 entries ('de' 163, 'del' 164, 'que' 652); a one-part ciphertext-only annealer (control 49-60% of tokens, function words only) gave word salad ascending, descending and with those anchors fixed. Blocked on the key.</p>
 <p><b>Outcome so far.</b> attempted, open Prior-art check: open (checked 14 Oct 2026): NoAutopilot/cipher-lab aca-sanfelipe-duran-1718 transcribed, 'blocked' at the key.</p>
 <p><b>Check first.</b> Find the 1718 war-office code: ACA Diversos, Legación en Génova y Turín, Cajón 19 leg. 30 docs 4, 7, 9-14, 17, 18 (not on DECODE); AGS Guerra Moderna / Estado; or San Felipe's deciphered register at Genoa.</p>
 <ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/duran1718/NOTES.md" rel="noopener">targets/duran1718/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/duran1718" rel="noopener">the folder</a>)</li></ul>
@@ -191,7 +191,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=7ab45662"></script>
-<script src="site.js?v=5441c171"></script>
+<script src="catalogue-data.js?v=9b70e03d"></script>
+<script src="site.js?v=7b3508d4"></script>
 </body>
 </html>

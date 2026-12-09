@@ -292,6 +292,16 @@
       ],
       "what": "Hand-1 letter classifier (small CNN; HOG+SVM baseline) trained on 1,238 letters cut from 44 Vulgate-aligned lectionary lines (fol. 1r, 42v, 83v), cuts re-estimated three times; held-out page top-1 52% (CNN), 44-46% (SVM), under the 70% bar set before use. Trial decodes of 86r-87r were the word model talking; word spotting misplaced known electuary words. No reading changed (readings/read5_latin.txt). Cause: joined hand, cuts fall inside letters; on the recipe pages word gaps are not wider than letter gaps.",
       "result": "failed"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "solver",
+      "technique": [
+        "other",
+        "language-model scoring"
+      ],
+      "what": "Hand-2 letter classifier (small CNN) trained on 401 hand-checked letters cut from the cribbed passages on 88v (Salve mater) and 89r (Isidore); tested on the 85r/85v census signs it scores e/d 78% (census 62-68%), o/e 78% (73%), l/d 89%, t/s 79%, l/t/s 70%. Automatic decodes of lines already read stay garbled (85v L09), so it ranks candidates but cannot read alone. Re-read of 85v L01, L09, L25, L27 and 89v L23-L25: one candidate, 85v L25 'eras' (each letter the classifier's first choice), not adopted because the line's sense does not confirm it; 88r, 87v and the rest of 85v not re-read (line tracer failed on 88r). No reading changed (readings/read5_hand2.txt). 61 census signs where the classifier confidently disagrees are listed for a word-by-word check against the crop.",
+      "result": "failed"
     }
   ],
   "outcome": {
