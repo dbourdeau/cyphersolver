@@ -1938,6 +1938,11 @@ PAGES = [
          blurb='Three shorthand letters from the Madrid chart office to Fortuny at the Navy Ministry (July and August 1854), and the office&rsquo;s notes, partly in shorthand, on a plan to survey the Philippines. The script is Mart&iacute;&rsquo;s printed Spanish shorthand. Phrases and some sentences come out, but no document is read.',
          quote='&ldquo;desvirtuando el prestigio con mis subordinados&rdquo;',
          rights='Newberry Library, Chicago, VAULT Ayer MS 1425; no image of the manuscript reproduced here'),
+    dict(slug='hill1893', label='James J. Hill to Stephen and Daly 1893', year='1893', y=1893.04, place='Hill &rarr; Stephen and Daly', st='solved', stt='external key',
+         title='James J. Hill&rsquo;s coded cables to George Stephen and Marcus Daly, January 1893',
+         blurb='Four cables of 15&ndash;17 January 1893 in the James J. Hill Papers, listed as coded and not decoded. They are in Robert Slater&rsquo;s Telegraphic Code of 1890 with 200 added to each word&rsquo;s number (400 for Marcus Daly), an offset Daniel Bourdeau found from Hill&rsquo;s clear and coded cables of 1895. Brice Dudout decoded all four: Hill accuses Van Horne of deceiving Stephen over the Duluth &amp; Winnipeg line. 516 of 534 cipher words read.',
+         quote='&ldquo;If carried out I [?will] make Canadian Pacific pay most dearly&rdquo;',
+         rights='Cables: Minnesota Historical Society, James J. Hill Papers, 00698 items 6186, 6193, 6202, 6206; code book: Slater 1890, Library of Congress'),
     dict(slug='meza1901', footer_date='November 2026', label='Meza Salinas to Bernardo Reyes', year='12 October 1901', y=1901, place='Mexico', st='solved', stt='read',
          title='Meza Salinas to Bernardo Reyes', blurb='Meza Salinas warns Bernardo Reyes that the Flores Magón brothers plan to distribute a pamphlet.', quote='', rights='Archive images linked in Sources'),
     dict(slug='ornelas1914', label='Ornelas to González Garza', year='1914', y=1914, place='Ciudad Juárez', st='read', stt='read', title='Was Villa coming to Ciudad Juárez? (1914)', blurb='On 24 August 1914 General Tomás Ornelas asked Federico González Garza whether a newspaper rumour about Villa’s arrival was true. One defective cipher group interrupts the courtesy formula.', quote='23 of 24 cipher words', rights='Text edition. See the archival references in the sources.'),
@@ -4288,6 +4293,7 @@ IMAGES['hernandez1911'] = ('hernandez1911_lead.jpg', 'The telegram as typed: the
 IMAGES['mccarty1911'] = ('mccarty1911_lead.jpg', 'The cipher as typed on the Texas Telegraph Company form: the coded words are the letter strings among clear Spanish', 'Centro de Estudios de Historia de M&eacute;xico (CEHM), Fundaci&oacute;n Carlos Slim, Archivo Federico Gonz&aacute;lez Garza, CMXV.15.1432.1-4, public image on the CEHM viewer (crop)')
 IMAGES['nuevaclave1911'] = ('nuevaclave1911_lead.jpg', 'The cipher as typed: five-letter groups, ending with the clear words &ldquo;nueva clave&rdquo; (the telegram of 18 April 1911)', 'Centro de Estudios de Historia de M&eacute;xico (CEHM), Fundaci&oacute;n Carlos Slim, Archivo Federico Gonz&aacute;lez Garza, CMXV.16.1551.3-4, public image on the CEHM viewer (crop)')
 IMAGES['setembrino1914'] = None
+IMAGES['hill1893'] = ('hill1893_lead.jpg', 'Hill to Estevan (George Stephen), London, 15 January 1893, typed office copy: Cable received am both tarnished apologue quoin our loquacious herring betray fascinate = Am both surprised and puzzled. Our line has been extended', 'Minnesota Historical Society, James J. Hill Papers, 00698 item 6186, p. 1')
 IMAGES['roosevelt1903'] = None
 IMAGES['piccolomini1646'] = None
 IMAGES['claudiamedici1646'] = None

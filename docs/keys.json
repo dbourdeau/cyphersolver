@@ -1,6 +1,14 @@
 {
  "keys": [
   {
+   "id": "k-slater1890-hill",
+   "label": "Slater's Telegraphic Code (New York, 1890) with J. J. Hill's additive (200 for George Stephen, 400 for Marcus Daly)",
+   "kind": "contemporary key",
+   "by": "Robert Slater (codebook); additive used in J. J. Hill's office",
+   "year": 1893,
+   "note": "Numbered vocabulary of 25,000 words (LoC HE7675 .S6 1890); code word = word at plain rank + 200 (Stephen) or + 400 (Daly), mod 25000. The offset 200 was found by Daniel Bourdeau from Hill's clear and coded cables of August 1895 (MNHS 00698, 5137, 5140-5142); index built from the archive.org OCR and corrected on the page images (targets/hill1893/slater1890_index.json, slater1890_patch.json)."
+  },
+  {
    "id": "k-humphreys1799",
    "label": "David Humphreys's code, 1791-1801 (Boyd's Code No. 8?): one-part code of about 1,600 numbers, table rebuilt by Andrew Beling",
    "kind": "rebuilt here",
@@ -6444,6 +6452,12 @@
   }
  ],
  "links": [
+  {
+   "key": "k-slater1890-hill",
+   "target": "hill1893",
+   "how": "read unchanged",
+   "note": "all four cables of 15-17 Jan 1893 read with the codebook and the two offsets; 516 of 534 cipher words"
+  },
   {
    "key": "k-humphreys1799",
    "target": "humphreys1799",
