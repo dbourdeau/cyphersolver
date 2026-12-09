@@ -17,10 +17,10 @@ HERE = pathlib.Path(__file__).parent
 SITE = 'https://cyphersolver.com/'
 REPO = 'https://github.com/dbourdeau/cyphersolver'
 # blocker types as a contributor would put them; the first three can be done now from what is online, the rest need a new source
-GAP_LABEL = {'open-codes': 'code groups open', 'not-attempted': 'not yet tried', 'left-open': 'left open',
+GAP_LABEL = {'open-codes': 'code groups open', 'workable': 'still workable', 'not-attempted': 'not yet tried', 'left-open': 'left open',
              'illegible': 'hard to read on the scan', 'no-key-material': 'no key known', 'too-short': 'too short to break',
              'needs-physical-access': 'needs the archive'}
-WORKABLE = {'open-codes', 'not-attempted', 'left-open'}
+WORKABLE = {'open-codes', 'workable', 'not-attempted', 'left-open'}
 
 
 def esc(t):

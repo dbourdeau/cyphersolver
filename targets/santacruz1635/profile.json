@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "santacruz1635",
-  "title": "Philip IV to the Marquis of Santa Cruz, July-December 1635: letters in the 1635 general cipher",
+  "title": "Philip IV and the Cardinal-Infante to the Marquis of Santa Cruz, July-December 1635: letters in the 1635 general cipher",
   "documents": [
     {
       "id": "santa-cruz-c51-d157",
@@ -212,6 +212,36 @@
         "image_quality": "good",
         "notes": "Five lines; Brackx's reading reproduced mechanically here on 28 Oct 2026 with his working key; not checked on the image."
       }
+    },
+    {
+      "id": "santa-cruz-c51-d201",
+      "read": "read",
+      "shelfmark": "AHNOB, SANTA CRUZ,C.51,D.201 (PARES 12878378), image 8 (cipher), 9 (address); catalogue 5447",
+      "date": "Brussels, 29 November 1635",
+      "year": 1635,
+      "country": "Spanish Netherlands",
+      "route": "Brussels -> the Marquis of Santa Cruz",
+      "language": "Spanish",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment; PARES lists the letter without one. CCE III nos. 219, 226, 229 calendar Axpe's reports on the same talks (context, not this text)."
+      },
+      "length": {
+        "tokens": 404,
+        "unit": "symbols",
+        "measured": true,
+        "file": "vandergalien/5447/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "PARES images",
+        "image_quality": "good",
+        "notes": "Codex transcription and an independent blind Gemini transcription; five disputed signs ruled on the frame by the contributor (vandergalien/5447/TRANSCRIPTION_DOUBTS.md); frame 8 compared with the transcription by eye in round 31."
+      }
     }
   ],
   "system": {
@@ -259,7 +289,7 @@
     "attack": "key from archive",
     "first_date": "2026-10-28",
     "last_date": "2026-12-09",
-    "human_role": "Michael Brackx rebuilt a working key from contemporary pairs and transcribed D.179 and D.194 (issue #183). Craig Vander Galien directed the transcription of the period table and the reading of D.157, D.159, D.161, D.170, D.215 by AI agents (Codex, Claude Opus, Gemini) and sent them as issues #1603-#1607; the project checked keys, counts and fitting.",
+    "human_role": "Michael Brackx rebuilt a working key from contemporary pairs and transcribed D.179 and D.194 (issue #183). Craig Vander Galien directed the transcription of the period table and the reading of D.157, D.159, D.161, D.170, D.215 by AI agents (Codex, Claude Opus, Gemini) and sent them as issues #1603-#1607; the project checked keys, counts and fitting. He also sent D.201 of the Cardinal-Infante (issue #1624, round 31).",
     "models": [
       "OpenAI Codex, Anthropic Claude Opus, Google Gemini, Anthropic Claude (contributor's agents)",
       "Claude Opus 5.5 (project review)"
@@ -344,6 +374,24 @@
       "technique": [
         "key-structure hypothesis"
       ]
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "reading",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Craig Vander Galien (issue #1624): D.201 (PARES 12878378 frame 8) transcribed by Codex and independently blind by Gemini, five disputed signs ruled on the frame, read with the 1635 sheet: 151 read of 157 total cipher words (146 on the raw blind transcription).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Maintainer review (round 31): 533 sheet values of 5447/key.json agree with key1635/sheet_extensions.tsv (0 conflicts); no value cites D.201; every sure word rebuilt from the D values (151 of 151); frame 8 compared with the transcription by eye.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -355,10 +403,10 @@
       "transcription",
       "key extended or corrected"
     ],
-    "fraction_read": 0.928,
+    "fraction_read": 0.93,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "Recounted here 9 Dec 2026: five letters of issues #1603-#1607 635/650 words (words.tsv); D.194 69/71 and D.179 1384/1530 (d179/reading_es.md, d194/reading_es.md, holes bracketed; counted with d179/tools/count.py). Total 2088/2251.",
+    "fraction_read_source": "Recounted here 9 Dec 2026: five letters of issues #1603-#1607 635/650 words (words.tsv); D.194 69/71 and D.179 1384/1530 (d179/reading_es.md, d194/reading_es.md, holes bracketed; counted with d179/tools/count.py). Round 31: D.201 151/157 (vandergalien/5447/words.tsv; 146/157 on the raw blind transcription). Total 2239/2408.",
     "verification": [
       "key confirms",
       "contemporary decipherment",
@@ -375,9 +423,9 @@
       {
         "who": "vandergalien",
         "role": "solution",
-        "note": "1635 period table transcribed; D.157, D.159, D.161, D.170, D.215 transcribed and read, Spanish readings and English translations (edition github.com/CraigVG/santa-cruz-1632-1634-ciphers, Zenodo 10.5281/zenodo.24999564)",
+        "note": "1635 period table transcribed; D.157, D.159, D.161, D.170, D.215 transcribed and read, Spanish readings and English translations (edition github.com/CraigVG/santa-cruz-1632-1634-ciphers, Zenodo 10.5281/zenodo.24999564); D.201 of the Cardinal-Infante (catalogue 5447, issue #1624, round 31) transcribed and read with the sheet",
         "date": "2026-12-09",
-        "source": "https://github.com/dbourdeau/cyphersolver/issues/1603"
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/1603 ; https://github.com/dbourdeau/cyphersolver/issues/1624"
       }
     ],
     "provenance": "contributed",
@@ -514,6 +562,26 @@
         },
         "read_share": 0.972,
         "translation": "d194/translation_en.md"
+      },
+      {
+        "doc": "santa-cruz-c51-d201",
+        "label": "The Cardinal-Infante Ferdinand to the Marquis of Santa Cruz, Brussels, 29 November 1635 (AHNOB SANTA CRUZ,C.51,D.201; catalogue 5447)",
+        "transcription": "vandergalien/5447/transcription.txt",
+        "decryption": "vandergalien/5447/decryption.txt",
+        "reading": "vandergalien/5447/reading_es.md",
+        "translation": "vandergalien/5447/translation_en.md",
+        "language": "es",
+        "state": "read",
+        "read_share": 0.962,
+        "summary": "The Cardinal-Infante tells Santa Cruz of a truce talk with the Dutch opened through a captain at Goch close to the Prince of Orange: Don Cristóbal Benavente and Don Martín de Axpe met a member of the Dutch Council of State (probably Cornelis Musch) at a neutral place, and Axpe has gone on alone; a copy of his last report from Cranenburg is enclosed.",
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude (AI agent), maintainer review round 31",
+          "reader_kind": "model",
+          "date": "2026-12-09",
+          "note": "reading_es.md read as Spanish against decryption.txt: four coherent sentences; six scattered holes, two of them foreign names.",
+          "independent": false
+        }
       }
     ]
   }

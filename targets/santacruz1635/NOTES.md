@@ -1,10 +1,12 @@
-# Santa Cruz 1635: Philip IV → II marqués de Santa Cruz, the 1635 general cipher (catalogue 725–727, 5441, 5442, 5443, 5445, 5448)
+# Santa Cruz 1635: Philip IV → II marqués de Santa Cruz, the 1635 general cipher (catalogue 725–727, 5441, 5442, 5443, 5445, 5447, 5448)
 
 Status: in progress (9 Dec 2026, round 29). Five letters of July-December 1635 contributed by Craig Vander Galien
 (issues #1603-#1607) are checked and deciphered with the 1635 general cipher sheet: 635 of 650 cipher words sure
 (97.7%). D.194 and D.179 (issue #183, Michael Brackx) are now redone with the sheet: D.194 69/71 (97.2%), D.179
-1384/1530 (90.5%). The folder stands at 2088/2251 words (92.8%), below the read bar, and the D.179 gaps on pages 5-7
-are still workable from our side (see Remaining gaps), so no write-up yet.
+1384/1530 (90.5%). Round 31 (9 Dec 2026): the Cardinal-Infante's letter D.201 of 29 November 1635 (issue #1624, Craig
+Vander Galien), also in the sheet, 151 read of 157 total cipher words. The folder stands at 2239/2408 words (93.0%),
+below the read bar, and the D.179 gaps on pages 5-7 are still workable from our side (see Remaining gaps), so no
+write-up yet.
 
 Source: issue #183 (Michael Brackx, 28 Oct 2026). AHNOB SANTA CRUZ C.51, units D.133–215 on PARES.
 His gist (key_1635.md, D.179/D.194 transcriptions and readings, dec1635.py, signs_d179.md) is copied in `brackxm/` (5 Nov 2026),
@@ -112,6 +114,49 @@ scripts in `d179/tools/`). Frames: PARES 12878263, images 7-13 (D.179) and 59 (D
   *breve*, *esperando*, *favorablemente*, *pedira*, *convento*, *bolverse*, *deve* need be/pe/ve. Words read
   through it are counted as holes.
 
+## The Cardinal-Infante to Santa Cruz, 29 November 1635 (Craig Vander Galien, round 31, 9 Dec 2026)
+
+**Contributed by Craig Vander Galien (GitHub @CraigVG, ORCID 0009-0002-7714-2210), issue #1624 (catalogue 5447), 9 Dec
+2026; filed here by us from the issue.** Edition: https://github.com/CraigVG/santa-cruz-1632-1634-ciphers, tag v1.2.0
+(commit caa8fed), folder `5447/` copied into `vandergalien/` unchanged (CC BY 4.0; its `key1635/` is identical to the
+copy already here). Tools named: OpenAI Codex (key alignment, transcription, reading, translation, replay), Google
+Gemini (independent blind transcription, image adjudication, key-source review), Anthropic Claude (coordination).
+
+Document: AHNOB SANTA CRUZ, C.51, D.201 (unit D.198-215, PARES 12878378), frame 8 (cipher), 9 (address). Brussels,
+29 November 1635; the Cardinal-Infante Ferdinand to the Marquis of Santa Cruz, signed by him and countersigned by Don
+Martín de Axpe; one page of cipher between the clear titles and the clear date. 404 symbols (measured), 157 cipher words.
+
+**One key, one folder.** The letter is in the 1635 general cipher: `5447/key.json` (551 signs) takes 533 values from the
+sheet (C.53 D.1 fol. 90) with no conflict against `key1635/sheet_extensions.tsv` (checked here), the rest from the pairs
+D.172/173 and D.153/154 already used for the July-December letters. Four values are derived from the sheet's own cells
+(`key_extensions.tsv`): `Dunder<` justa (Dunder justo with the sheet's final-vowel wedge), `Za^loop` baba and `no^loop`
+dodo (the sheet's doubling loop), `ble` Don Cristoval Benavente (written D. Xpoual Bena[ven]te in the sheet's
+nomenclator). No value cites D.201 itself as its source (checked here).
+
+What it says. A truce talk was opened through a captain [?Uitenholts] at Goch, who had served the enemy and was a
+friend of the Prince of Orange; the Cardinal-Infante admitted it; Don Cristóbal Benavente and Don Martín de Axpe met at
+a neutral place with [?Mucc] (probably Cornelis Musch), of the Council of State, griffier and keeper of the seals of the
+rebel [?provinces]; the talk was not broken off, Axpe went on alone, and a copy of his last report from Cranenburg is
+enclosed (not in the frames).
+
+Counts: **151 read of 157 total cipher words (0.962)** on the transcription reconciled with the image (five signs where
+the blind transcription differs ruled on the frame: 8.05:18, 8.08:19, 8.09:2 footed 1 = r; 8.12:22 6 = r; 8.17:9 tall
+L = n); 146 of 157 (0.930) on the raw blind transcription. Holes: the names Uitenholts (spelled by sheet values but
+not identified) and Mucc, *provincias* (written provincia + c), *etc* (e c t), *despidió* (damaged n_under), *todo*
+(clipped ne/no).
+
+Prior art (contributor's `PRIOR_ART.md`): CCE III nos. 219, 226 and 229 calendar Axpe's reports on the talks with
+Musch (27 Oct and 22-23 Nov 1635); Lefèvre (1934) pp. 112-114 and a Univ. of Amsterdam thesis (pp. 178-179) name
+Benavente and Axpe as delegates with Musch. The subject is known; no reading of this letter was found.
+
+Checked here (round 31):
+- Every sure word of `words.tsv` rebuilt by script from the D values of `key.json` and `key_extensions.tsv`: 151 of 151.
+- Sheet agreement and no self-citation, as above.
+- Image: PARES 12878378 frame 8 downloaded and compared by eye with `transcription.txt`: the 18 lines agree group for
+  group at the resolution of the download (the five ruled signs not re-judged).
+- The reading (`reading_es.md`) reads as Spanish: four sentences, six scattered holes, two of them names.
+- Not run: the contributor's replay.
+
 ## Remaining gaps
 - D.179 pp. 5-7 (images 11-13), 80 of the 146 D.179 holes - blocker: none yet (ours); re-transcribe the lines not yet checked on the frames (strips ready), as done for pp. 1-3, then recount.
 - D.179 looped sign `L c` (about 30 groups) - blocker: open-codes; not on the sheet; test be/pe/ve against every occurrence.
@@ -122,12 +167,14 @@ scripts in `d179/tools/`). Frames: PARES 12878263, images 7-13 (D.179) and 59 (D
 - D.161: *veedor*, *vayan* (`?Fbar`) - blocker: open-codes; Uhook = u proposed, not counted.
 - D.170: *prevenir*, *salen*, *guarnicion*, *las*, *juzgar* - blocker: open-codes; ambiguous glyphs (n/m, ç/z).
 - D.215: *ofrece*, written `y 12 49 29` = oprece - blocker: open-codes; a slip in the cipher, not repaired.
-- D.156, D.164, D.201, D.212 (catalogue 5440, 5444, 5447): not tried.
+- D.201 (catalogue 5447): the names Uitenholts and Mucc (Musch), *provincias*, *etc*, *despidió*, *todo* - blocker: open-codes; names spelled as written, not identified in the cipher; damaged or clipped groups.
+- D.156, D.164, D.212 (catalogue 5440, 5444): not tried.
 
 ## Escalation
 - [x] known-keys: the period sheet (C.53 D.1 fol. 90) transcribed by the contributor; applied to D.157, D.159, D.161, D.170, D.215.
 - [x] siblings: sheet applied to D.194 (read) and D.179 (pp. 1-3 and image 10 checked on the frames; 90.5%).
-- [ ] siblings: finish D.179 images 11-13 on the frames; apply the sheet to D.156, D.164, D.201, D.212.
+- [x] siblings (round 31): D.201, the Cardinal-Infante's letter from Brussels, read with the sheet by Craig Vander Galien (151 of 157).
+- [ ] siblings: finish D.179 images 11-13 on the frames; apply the sheet to D.156, D.164, D.212.
 - [ ] key rebuild: value the looped `L c` sign from its ~30 occurrences.
 - [ ] print: Galende Díaz 1994 not seen here; compare its table with `key1635/`.
 
@@ -143,3 +190,5 @@ scripts in `d179/tools/`). Frames: PARES 12878263, images 7-13 (D.179) and 59 (D
 - `L` read n/m (D.170 59.02-59.12) - read: unresolved where the glyph differs from the sheet's L; checked: image (contributor), decode, transcription (Gemini blind); five holes.
 - margin `no` (D.215 52.03:1) - read: physically present at the left edge, completes *embiado*; checked: image (contributor), decode, transcription (Gemini blind recovered it).
 - `y 12 49 29` (D.215 52.17:13-16) - read: oprece, kept literal; checked: image (contributor), decode; a hole.
+- D.201 footed 1 / 6 / tall L (8.05:18, 8.08:19, 8.09:2, 8.12:22, 8.17:9) - read: r, r, r, r, n; checked: image (contributor), decode, transcription (Gemini blind differs; ruled on the frame, `vandergalien/5447/TRANSCRIPTION_DOUBTS.md`); without them 146 of 157.
+- D.201 `n_under` in *despidió* (8.11:1) and clipped `ne` in *todo* (8.15:24) - read: holes; checked: image (contributor), decode, transcription.

@@ -6467,6 +6467,14 @@
    "note": "Syllabary of letter groups, numbers and drawn signs with word codes, in use July 1634 to May 1635. About 205 signs aligned on the period decipherments of D.96, D.101/102, D.103/104, D.108/110, D.111/112, D.114/115, D.121/122, D.124/125 (AHNOB SANTA CRUZ C.51), D.134/135 and D.148/149. DEL+ left unvalued (its one pair contradicts itself)."
   },
   {
+   "id": "k-vandergalien-santacruz-1624",
+   "label": "Cipher of Philip IV in the Santa Cruz papers, 1624-1625, rebuilt by Craig Vander Galien",
+   "kind": "scholar's key",
+   "by": "Craig Vander Galien (with Codex, Gemini and Claude)",
+   "year": 1625,
+   "note": "Homophonic syllabary of numbers, letter groups and drawn signs with a nomenclator and cancel marks, in use October 1624 to October 1625. 133 signs aligned on the contemporary decipherments D.115/D.118 and D.112/D.113 (AHNOB SANTA CRUZ C.49). Different from key A (K6A), key B, the 1634 key and the 1635 sheet."
+  },
+  {
    "id": "k-charles1677",
    "label": "Charles XI's numbered syllabary of the Nijmegen full power, 1677 (rebuilt by Brice Dudout)",
    "kind": "rebuilt here",
@@ -6545,6 +6553,22 @@
    "by": "unknown (bound in Duke Karl's Courland file)",
    "year": 1786,
    "note": "Transcribed by Viktor Kvant with two AI readers (contributor_kvant/nyckel_kurland_1786.tsv); 39 entries are drawn as a dash with no value."
+  },
+  {
+   "id": "k-strasbourg1642",
+   "label": "Triad pair cipher of the Béziers letter to Strasbourg, 1642 (rebuilt by Brice Dudout)",
+   "kind": "rebuilt here",
+   "by": "Brice Dudout, with AI agents",
+   "year": 1642,
+   "note": "Eight triads a-b-o, e-f-s, c-p-r, i-t-x, l-m-z, h-n-w, d-g-q, k-u-y; each letter written as the other two letters of its triad; 39 Strasbourg, 25 Noyers. Rebuilt from the interlinear decipherment of the time. targets/strasbourg1642/key.tsv."
+  },
+  {
+   "id": "k-zebid1898",
+   "label": "Abdullah Pasha's reversible-pair table, Zebid 1898 (key_688.tsv): two-digit letter groups, a pair and its reversal the same letter",
+   "kind": "rebuilt here",
+   "by": "impossiblebearclaw, with Google Gemini",
+   "year": 1898,
+   "note": "40 values anchored, 51 and 15 open; rebuilt from the receiving clerk's letters over the groups of HPBK 687, the second page of the despatch, and applied to HPBK 688 (87 of 92 cipher words). targets/zebid1898/key_688.tsv."
   }
  ],
  "links": [
@@ -6756,7 +6780,7 @@
    "key": "k-dudout-santacruz1630-k6a",
    "target": "santacruz1630",
    "how": "rebuilt from",
-   "note": "learned on 14 cipher/decipherment pairs of Philip IV to Santa Cruz and the Infanta's letter of 1631, tested on D.167; applied to D.213, marked sin descifrar; extended by Craig Vander Galien (round 29) with values aligned on the pairs D.42/43-D.57/59 of the same unit (C.51, D.42-59) and applied to D.214 (1631) and D.60 (1632), letters to the Infanta"
+   "note": "learned on 14 cipher/decipherment pairs of Philip IV to Santa Cruz and the Infanta's letter of 1631, tested on D.167; applied to D.213, marked sin descifrar; extended by Craig Vander Galien (round 29) with values aligned on the pairs D.42/43-D.57/59 of the same unit (C.51, D.42-59) and applied to D.214 (1631) and D.60 (1632), letters to the Infanta; extended again (round 31) with the pairs D.7/D.8 (1631) and D.96/D.97 (1627) and applied to D.104 (1627) and D.6 (1631), letters to Santa Cruz"
   },
   {
    "key": "k-dudout-biglia1565-k5d",
@@ -10689,6 +10713,12 @@
    "note": "rebuilt from the period decipherments of 1634-1635 sibling letters; applied to D.113, D.99, D.107, D.118, D.143 and D.145, none among its sources (three D.118 values from its own other copy counted as holes)"
   },
   {
+   "key": "k-vandergalien-santacruz-1624",
+   "target": "santacruz1624",
+   "how": "rebuilt from",
+   "note": "rebuilt from the contemporary decipherments of two sibling letters in the unit D.111-131 (D.115/D.118, D.112/D.113); applied to D.114 (the chapter to Feria) and D.116 (Ciriza), neither among its sources"
+  },
+  {
    "key": "k-charles1677",
    "target": "charles1677",
    "how": "rebuilt from",
@@ -10747,6 +10777,18 @@
    "target": "kurland1786",
    "how": "read unchanged",
    "note": "applied to both letters; letter 1 also read against Duke Karl's decipherment"
+  },
+  {
+   "key": "k-strasbourg1642",
+   "target": "strasbourg1642",
+   "how": "rebuilt from",
+   "note": "rebuilt from the decipherment of the time written above every cipher group of AA 1091; it gives the gloss back letter for letter; no other text in this key is known"
+  },
+  {
+   "key": "k-zebid1898",
+   "target": "zebid1898",
+   "how": "rebuilt from",
+   "note": "read off the glosses of HPBK 687 and applied to the unglossed first page HPBK 688; replay 357 groups, 0 unmarked differences"
   }
  ],
  "sources": [
@@ -12583,6 +12625,14 @@
   {
    "source": "s-cyphersolver",
    "key": "k-kock1655"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-strasbourg1642"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-zebid1898"
   }
  ],
  "unlinked": {
@@ -14275,6 +14325,11 @@
    "key": "k-dudout-santacruz1630-k6a",
    "target": "santacruz1632",
    "note": "key A (K6A) compared with key B: 2 of 46 shared signs agree; a different key"
+  },
+  {
+   "key": "k-hpbk1896-systemb",
+   "target": "zebid1898",
+   "note": "run over HPBK 688 (decode_688_sysb_test.txt): 267 of 360 lookups, no coherent Ottoman word"
   }
  ]
 }

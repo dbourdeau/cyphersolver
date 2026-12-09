@@ -268,7 +268,7 @@
    "piece": "",
    "p": 0.85,
    "count": 0,
-   "source": "context: null after 66 (qui-tar, qui-siese), both uses"
+   "source": "a qui sign, not a plain null: after 66 (qui) it adds nothing (cipher lines: qui-tar p2 l10, qui-siese p3 l11, qui-ca p3 l19); after 65 (q) the pair reads qui (que quisiese, p3 l4). Glossed after 66: f059 'quiten', f070 'quisieren'; after 65: f070 'Aqui andamos', f112 'q.do quisimos', f060 'quietud'. The decoder prints nothing for HS, so p3 l4 needs the rule 65 HS = qui (note updated 9 Dec 2026)"
   },
   "oz": {
    "piece": "LO",
@@ -1642,6 +1642,12 @@
    "p": 0.75,
    "count": 0,
    "source": "f010 l12 \"desconfianza\" and l13 \"confia de la gracia\" (readers Q and R)."
+  },
+  "li": {
+   "piece": "RI",
+   "p": 0.3588,
+   "count": 0,
+   "source": "scribe map of this hand: li is written for the r-row sign zi (scribe_map.json, li -> zi), so li = zi = RI. The decoder applied this map; the entry was missing (added 9 Dec 2026 at the maintainer's request, #1551)"
   }
  }
 }

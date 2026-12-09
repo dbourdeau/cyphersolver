@@ -16950,8 +16950,11 @@
   "alfonso1817": {
    "skip": "not found on DECODE (catalogue vetting of entry 4742, 7 Dec 2026: no DECODE reading for Zorrilla, Alfonso, Lisbon or AGI ESTADO,100,N.113); nothing to correct"
   },
+  "santacruz1624": {
+   "skip": "not on DECODE: AHNOB Santa Cruz C.49 D.114 and D.116 have no DECODE records (catalogue vetting of entries 5452 and 5453, 8 Dec 2026: no indexed record); nothing to correct"
+  },
   "santacruz1630": {
-   "skip": "not on DECODE: AHNOB Santa Cruz letters D.213, D.214 and D.60 have no DECODE records (catalogue vetting of entries 725, 4745 and 4394); nothing to correct"
+   "skip": "not on DECODE: AHNOB Santa Cruz letters D.213, D.214, D.60, D.104 and D.6 have no DECODE records (catalogue vetting of entries 725, 4745, 4394, 5483 and 5482); nothing to correct"
   },
   "wrangel1628": {
    "skip": "not on DECODE (Riksarkivet R0002229, catalogue 5304; DECODE searched in the catalogue vetting of 8 Dec 2026, no record); nothing to correct"
@@ -16998,6 +17001,90 @@
      "sent": false
     }
    ]
+  },
+  "strasbourg1642": {
+   "skip": "not on DECODE (no Strasbourg AVES record found by the contributor, 9 Dec 2026); no record to correct"
+  },
+  "kirchmann1717": {
+   "writeup": null,
+   "key": {
+    "decode": "R5075 (the key record itself)"
+   },
+   "cite": null,
+   "fields": {},
+   "records": {
+    "R5075": {
+     "decode_status": "unknown (key record)",
+     "proposed": "(no change)",
+     "note": "9 Dec 2026 (Andrew Beling, PR #1618; cyphersolver kirchmann1717): this key, 'Chiffre de Monsr. Pultenay et Loss, Kirchmann, Watzdorff' (HStA Dresden 10026 Loc. 03233/02, about f. 135), with its rule that a struck number is significant and cancels the one before it, is the key of the Kirchmann-Manteuffel letters of Dec 1716 - Jan 1717 in HStA Dresden 10026 Geheimes Kabinett Loc. 00695/05 (frames 0046-0080): four of five tests against the Saxon office's clear versions pass (0.805-0.842). Kirchmann's letter from The Hague of 3 Jan 1717 (frames 0059-0062), which has no decipherment of the time, is read in part with it.",
+     "reading": null,
+     "sent": false,
+     "reading_not_needed": true
+    }
+   }
+  },
+  "rome1455": {
+   "writeup": null,
+   "key": {
+    "file": "targets/rome1455/key.json",
+    "lang": "it",
+    "how": "Prabal Gupta's key recovered from the ciphertext of the sister letter R5523 (pull request 825), carried to sign shapes and applied unchanged; 20 values added after two frozen tests"
+   },
+   "cite": null,
+   "fields": {
+    "date_and_place": "R5535 Rome, 6 May 1455; R5537 [Rome], 7 or 17 May [1455]; R5520 Rome, 10 July [1455]; R5541 Rome, October [1455] (dates read in the cipher; years after R5535 inferred)",
+    "receiver": "Francesco Sforza, duke of Milan",
+    "plaintext_language": "Italian"
+   },
+   "records": {
+    "R5535": {
+     "decode_status": "N/A",
+     "proposed": "N/A",
+     "note": "cart. 1598 no. 61; Rome, 6 May 1455. Same sign family (E) and key as R5523. Partly deciphered (in progress, not yet proposed as Partially decrypted) with Prabal Gupta's R5523 key, by Andrew Beling with AI agents, cyphersolver PR #1621, 9 Dec 2026: an unnamed writer at Rome to Francesco Sforza on Jacopo Piccinino and the Church's pay. Status to be proposed when the reading is finished.",
+     "reading": null,
+     "sent": false,
+     "reading_not_needed": true,
+     "transcription": [
+      "targets/rome1455/transcription_R5535.txt"
+     ]
+    },
+    "R5537": {
+     "decode_status": "N/A",
+     "proposed": "N/A",
+     "note": "cart. 1598 no. 63; [Rome], 7 or 17 May [1455]. Same sign family (E) and key as R5523. Partly deciphered (in progress, not yet proposed as Partially decrypted) with Prabal Gupta's R5523 key, by Andrew Beling with AI agents, cyphersolver PR #1621, 9 Dec 2026: an unnamed writer at Rome to Francesco Sforza on Jacopo Piccinino and the Church's pay. Status to be proposed when the reading is finished.",
+     "reading": null,
+     "sent": false,
+     "reading_not_needed": true,
+     "transcription": [
+      "targets/rome1455/transcription_R5537.txt"
+     ]
+    },
+    "R5520": {
+     "decode_status": "N/A",
+     "proposed": "N/A",
+     "note": "cart. 1598 no. 46; Rome, 10 July [1455]. Same sign family (E) and key as R5523. Partly deciphered (in progress, not yet proposed as Partially decrypted) with Prabal Gupta's R5523 key, by Andrew Beling with AI agents, cyphersolver PR #1621, 9 Dec 2026: an unnamed writer at Rome to Francesco Sforza on Jacopo Piccinino and the Church's pay. Status to be proposed when the reading is finished.",
+     "reading": null,
+     "sent": false,
+     "reading_not_needed": true,
+     "transcription": [
+      "targets/rome1455/transcription_R5520.txt"
+     ]
+    },
+    "R5541": {
+     "decode_status": "N/A",
+     "proposed": "N/A",
+     "note": "cart. 1598 no. 67; Rome, October [1455]. Same sign family (E) and key as R5523. Partly deciphered (in progress, not yet proposed as Partially decrypted) with Prabal Gupta's R5523 key, by Andrew Beling with AI agents, cyphersolver PR #1621, 9 Dec 2026: an unnamed writer at Rome to Francesco Sforza on Jacopo Piccinino and the Church's pay, the Venetians and the Sforza-Aragon marriage alliance. Status to be proposed when the reading is finished.",
+     "reading": null,
+     "sent": false,
+     "reading_not_needed": true,
+     "transcription": [
+      "targets/rome1455/transcription_R5541.txt"
+     ]
+    }
+   }
+  },
+  "zebid1898": {
+   "skip": "no DECODE record exists for the Koc University HPBK sheets 688 and 687 (catalogue 2575 names none), so there is no status, metadata or sibling record to correct; the transcription (transcription_688.txt), the rebuilt key (key_688.tsv) and the 687 glosses (adjacent_key_687.md) are in targets/zebid1898/ and linked from the write-up, for DECODE if it ever opens records for the HPBK items"
   }
  },
  "rauchhaupt1580": {

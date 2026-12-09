@@ -91,7 +91,7 @@ not from memory. The slug is the folder name unless a page already exists under 
 ## 0a. Before writing up "read in part": push for the full reading
 
 A partial outcome is a stopping point, not a default. It is allowed only when every unread piece is blocked by
-something outside the session. Before choosing `partial`/`read in part`, work through each escalation step, and
+something outside the session, or when the reading meets the "read in part, open avenues" tier (below). Before choosing `partial`/`read in part`, work through each escalation step, and
 go back to the reading whenever a step turns something up:
 
 - `siblings`: open the neighbouring and sibling DECODE records, and the leaves next to the cipher in the volume
@@ -141,10 +141,32 @@ page where it could change the class). On a target read with its surviving perio
 word counts as read only under the one-digit rule of README Conventions (slip seen on the image, whole word spelled).
 
 Blockers: `no-key-material`, `too-short`, `illegible`, `needs-physical-access` count as outside the session.
-`open-codes` is allowed but keeps the target on the audit's list of workable partials (section E), and
-`not-attempted` is refused. Mirror the list into `profile.json` `outcome.gaps` and set `outcome.fraction_read`.
+`open-codes` is allowed but keeps the target on the audit's list of workable partials (section E), `workable` is
+allowed only in the open-avenues tier below, and `not-attempted` is refused. Mirror the list into `profile.json` `outcome.gaps` and set `outcome.fraction_read`.
 `python docs/_check_writeup.py <slug>` fails a partial write-up until all of this is present. The Stop hook
 blocks once on any partial target the session worked on that is still unjustified or has open-codes gaps.
+
+**Read in part, open avenues (README Conventions, 9 Dec 2026).** A partial reading with gaps that are still workable
+may be written up, and is not owed in section E, when all of this holds (`open_avenues_ok()` in `_check_writeup.py`):
+
+- at least 80% of the cipher words read, measured with the read bar's strict count: each counted `outcome.texts`
+  entry (state read or read in part) carries `cipher_words` and `holes`, and `outcome.fraction_read_method` is
+  `measured`; token shares and line-count estimates do not qualify;
+- no counted entry under 60%: mark such a document `decoded, not read`; it leaves the count, and the rest must
+  still reach 80%;
+- `outcome.key_evidence`: evidence for the key from outside the text it reads (a held-out passage, a key table, a
+  parallel clear text, a reply or copy, a key from DECODE, print or a sibling);
+- the reading check passes (sentences, translation, `reading_review`) like any reading;
+- every open gap in `## Remaining gaps`; `blocker: workable` (could still be worked) is allowed only in this tier;
+  in `## Escalation`, siblings, clear-pages, known-keys and print are `[x]` or `[n/a]` with a reason, while
+  key-rebuild and retry may stay `[ ]`;
+- NOTES.md status `Status: read in part, open avenues` in the first forty lines (the target stays open).
+
+The page needs, besides everything in sections 1-4: the extent in words ("read in part · 412 of 480 words", the
+numbers from the counted texts; the checker looks for "412 of 480"), and an `<h2>Open avenues</h2>` section that lists
+each workable gap with its next step (the key rebuild to run, the sibling to transcribe ...). Audit section U lists
+these targets so they can be reopened; when a gap closes, update NOTES, profile and the page (section 4a). Under 80%
+with workable gaps, the target stays `Status: in progress` (or the document is `decoded, not read`).
 
 ## 1. The page: `docs/<slug>.html`
 

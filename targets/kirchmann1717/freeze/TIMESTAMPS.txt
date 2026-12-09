@@ -1,0 +1,15 @@
+RFC 3161 time-stamp receipts for the freeze files of this folder (9 Dec 2026, GMT). Each .tsr imprints the SHA-256 of
+the file named; verify with
+  openssl ts -verify -data <file> -in <receipt>.tsr -CAfile <system roots> -untrusted <certificates in the receipt>
+
+manifest.tsr     10:10:23  MANIFEST.sha256           (protocol, key reading A, scripts, clears of G1/G2)   verifies
+addendum.tsr     10:17:11  MANIFEST_addendum.sha256  (settled key; settled 0046R, 0047L, 0052R, 0059R)    verifies
+addendum2.tsr    10:57:49  an earlier version of MANIFEST_addendum2.sha256, later overwritten           cannot be checked
+addendum2b.tsr   11:33:04  MANIFEST_addendum2.sha256 (merge rule; all readings and settled files of
+                           0050R-0051R, 0060L-0062R, 0063R-0064L; clears of G3/G4)                      verifies
+addendum3.tsr    11:38:14  MANIFEST_addendum3.sha256 (G5: readings, settled 0080R, clear 0080L)         verifies
+
+The manifests list some files by their path in the working folder, including the key table, which is not included here
+(licensed). A stamp shows that a file existed by that time. That each test was run after its stamp rests on local file
+times only. The test of 0060L-0062R was run at 10:58 by local file times; its readings and settled files are covered
+only by the 11:33:04 stamp.

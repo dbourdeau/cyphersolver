@@ -517,6 +517,11 @@ PAGES = [
          blurb='An intercepted Italian letter of the first half of 1625 (TNA SP 106/10, DECODE R722), half in clear and half in a three-figure syllabic code, with ten worksheets of the English codebreaker who tried to break it, all catalogued as anonymous ciphertexts. The endorsement and the clear text (Spinola before Breda, the Pope and B&eacute;thune) are read and the 420 groups transcribed; the codebreaker&rsquo;s partial key and annealing do not break the code. Split on 14 Oct 2026 from sp106box10.',
          quote='&ldquo;il Spinola sotto Breda&rdquo;',
          rights='Manuscript rights: The National Archives, Kew, via DECODE'),
+    dict(slug='santacruz1624', label='Philip IV, Santa Cruz key 1624&ndash;25', year='1624&ndash;1625', y=1625.78, place='Madrid &rarr; Milan and the Marquis of Santa Cruz', st='solved', stt='key from external plaintext &middot; complete',
+         title='Philip IV&rsquo;s key of 1624&ndash;1625 in the Santa Cruz papers: Juan de Ciriza to the Marquis of Santa Cruz, 17 October 1624, and Philip IV to the Duke of Feria, 11 October 1625',
+         blurb='Two cipher pieces in the papers of the Marquis of Santa Cruz (AHNOB SANTA CRUZ C.49 D.114, D.116) share a key found in no other letter of the fonds. Craig Vander Galien rebuilt it from two decipherments of the time in the same unit (D.115/D.118 of 1624, D.112/D.113 of 1625) and read 67 of 70 cipher words as sure: a chapter of the King&rsquo;s letter to the Duke of Feria ordering 1,500 horse for Santa Cruz if the Naples cavalry is late, 64 of 66, and the secretary Ciriza&rsquo;s four-word clause on the secret matter, 3 of 4 under the short-text rule.',
+         quote='&ldquo;le embiareis luego al mismo punto mil y 500 caballos de los que ah&iacute; teneis&rdquo;',
+         rights='Archivo Hist&oacute;rico de la Nobleza (PARES); edition: Craig Vander Galien, CC BY 4.0'),
     dict(slug='olivares1626', label='Olivares to the Duke of Alba 1626', year='1626', y=1626.64, place='Madrid &rarr; Naples', st='partial', stt='read in part',
          title='Olivares to the Duke of Alba, Madrid, 22 August 1626',
          blurb='A letter of the Count-Duke of Olivares, wholly in cipher, to the Duke of Alba, viceroy of Naples, on the deaths in his family and the future of his son-in-law. Brice Dudout deciphered it with Philip IV&rsquo;s cipher A plus 20 values learnt on its first part: 875 of 1,001 cipher words sure (87.4%; 95.2% with the probable words), so read in part, with the key only partly confirmed.',
@@ -573,11 +578,11 @@ PAGES = [
          quote='&ldquo;von drey taussent man starckh, empfangen worden&rdquo;',
          author='WAINUT',
          rights='ELTE University Library, Budapest, Manuscripts, G. 4 Fol. Tom. V, p. 1461; plate in Donath, Magyar K&ouml;nyvszemle 80 (1964), p. 57, via EPA'),
-    dict(slug='santacruz1630', label='Philip IV, cipher A 1630&ndash;32', year='1630&ndash;1632', y=1630.93, place='Madrid &rarr; Milan, Brussels', st='partial', stt='key from external plaintext &middot; partial',
-         title='Philip IV&rsquo;s cipher A: to the Marquis of Santa Cruz, Madrid, 6 December 1630, and to the Infanta Isabel Clara Eugenia, September 1631 and 4 June 1632',
-         blurb='A seven-page royal cipher letter to the governor of Milan, marked &ldquo;sin descifrar&rdquo; in the Archivo Hist&oacute;rico de la Nobleza (SANTA CRUZ C.50 D.213). Brice Dudout rebuilt the key from fourteen cipher and decipherment pairs of the same correspondence and tested it once on a held-out letter (0.752 of words, 0.857 of characters, passed by one word), then read 1,057 of 1,172 cipher words as sure (90.2%). The King approves the Casale agreement obtained by Mazarini, wants peace by March and orders a secret inquiry into the army. Two copies of the King&rsquo;s letters to the Infanta in the same key (C.50 D.214, September 1631; C.51 D.60, 4 June 1632) were read in part by Craig Vander Galien with the key extended from further pairs: 130 of 160 and 458 of 528 cipher words.',
+    dict(slug='santacruz1630', label='Philip IV, cipher A 1627&ndash;32', year='1627&ndash;1632', y=1630.93, place='Madrid &rarr; Milan, Brussels, Sicily', st='partial', stt='key from external plaintext &middot; partial',
+         title='Philip IV&rsquo;s cipher A: to the Marquis of Santa Cruz, Madrid, 30 June 1627, 6 December 1630 and 29 June 1631, and to the Infanta Isabel Clara Eugenia, September 1631 and 4 June 1632',
+         blurb='A seven-page royal cipher letter to the governor of Milan, marked &ldquo;sin descifrar&rdquo; in the Archivo Hist&oacute;rico de la Nobleza (SANTA CRUZ C.50 D.213). Brice Dudout rebuilt the key from fourteen cipher and decipherment pairs of the same correspondence and tested it once on a held-out letter (0.752 of words, 0.857 of characters, passed by one word), then read 1,057 of 1,172 cipher words as sure (90.2%). The King approves the Casale agreement obtained by Mazarini, wants peace by March and orders a secret inquiry into the army. Two copies of the King&rsquo;s letters to the Infanta in the same key (C.50 D.214, September 1631; C.51 D.60, 4 June 1632) were read in part by Craig Vander Galien with the key extended from further pairs: 130 of 160 and 458 of 528 cipher words. Two more letters to Santa Cruz (C.50 D.104, 30 June 1627; C.51 D.6, 29 June 1631) followed the same way: 87 of 100 and 69 of 78.',
          quote='&ldquo;con el Emperador en estado tan quebrado y desacreditado, se ha soldado la reputaci&oacute;n con ventaja&rdquo;',
-         rights='Archivo Hist&oacute;rico de la Nobleza (PARES); D.213 text and translation: Brice Dudout, CC BY 4.0; D.214 and D.60 edition: Craig Vander Galien, CC BY 4.0'),
+         rights='Archivo Hist&oacute;rico de la Nobleza (PARES); D.213 text and translation: Brice Dudout, CC BY 4.0; D.214, D.60, D.104 and D.6 edition: Craig Vander Galien, CC BY 4.0'),
     dict(slug='santacruz1632', label='Philip IV to Santa Cruz 1632 (key B)', year='1632', y=1632.48, place='Madrid &rarr; Flanders', st='partial', stt='key from external plaintext &middot; partial',
          title='Philip IV to the Marquis of Santa Cruz and to Fray Diego de Quiroga, June&ndash;September 1632',
          blurb='Three royal cipher letters of 1632 kept undeciphered in the Santa Cruz papers (AHNOB SANTA CRUZ C.51 D.61, D.75, D.80), all in key B, a cipher different from the key A of 1629&ndash;32. Craig Vander Galien rebuilt key B from contemporary decipherments of other letters in the same file and read 1,089 of 1,337 cipher words as sure (81.5%), under the 95% bar: the quarrel of the army commanders in Flanders and the soldiers&rsquo; pay, imperial help against the Dutch at Maastricht, and the reform of the army after Maastricht fell. Contributed by Craig Vander Galien.',
@@ -652,6 +657,11 @@ PAGES = [
          blurb='Five cipher pieces of the Emperor Ferdinand III to Field Marshal Hatzfeldt in 1641, among them the ciphered copy of a bond of the city of Aachen. Hermann St&uuml;tzel printed the key in 1963 and no text; Brice Dudout transcribed and read the pieces, 94.1% of 859 cipher words.',
          quote='20,000 reichsthalers, two months, 500 cuirassiers',
          rights='Letters: Hohenlohe-Zentralarchiv Neuenstein, Ni 10 Bd 242; key: H. St&uuml;tzel, W&uuml;rttembergisch Franken 47 (1963); reading by Brice Dudout, Europe chiffr&eacute;e'),
+    dict(slug='strasbourg1642', footer_date='December 2026', label='B&eacute;ziers to Strasbourg 1642', year='8 June 1642', y=1642.44, place='B&eacute;ziers &rarr; Strasbourg', st='solved', stt='existing decipherment',
+         title='A letter from B&eacute;ziers to Strasbourg, 8 June 1642 (AVES Strasbourg, AA 1091)',
+         blurb='A Strasbourg correspondent near the French court at the siege of Perpignan hid six phrases in a triad cipher: each letter is written as the other two letters of its group of three. The reader wrote the plain text above every group, and Brice Dudout&rsquo;s agents rebuilt the key from it, which gives the gloss back letter for letter. 18 of 18 cipher words read.',
+         quote='&ldquo;nous sommes a la veille d&rsquo;un grand changement&rdquo;',
+         rights='Archives de la Ville et de l&rsquo;Eurom&eacute;tropole de Strasbourg, AA 1091; reproductions sent for study (not reproduced here)'),
     dict(slug='genes1643', label='Eraso to Philip IV 1643', year='1643', y=1643.05, place='Genoa &rarr; Madrid', st='solved', stt='key from the ciphertext',
          title='Juan de Eraso to Philip IV, Genoa, 18 January 1643',
          blurb='A short cipher letter of Spain&rsquo;s ambassador at Genoa (AGS Estado leg. 3598 no. 44) whose plain original is not online. Brice Dudout learned the 1643 table on other letters of the bundle and tested it on a held-out pair (0.881 of characters, 0.834 of words; a first test fell below the criterion and is reported), then read 135 of 137 words. The Grand Duke of Tuscany answers the request for troops by referring it to his resident in Madrid, which Eraso calls a way of gaining time. Contributed by Brice Dudout.',
@@ -2234,6 +2244,11 @@ PAGES = [
          blurb='Four circulars of 1897&ndash;1902 and a printed worked example in one Russian bigram key, No. 381, on the same NARA roll as key No. 375, each filed with a clear copy or worksheet. impossiblebearclaw, working with Google Gemini agents, built a table of 294 codes from them (147 in each rank, no conflict); a 190-code table made without the worksheet of the 1897 circular matched 32 of 32 anchors there. No letter is claimed as read: the table is a key recovered from adjacent plaintext, 853 of 1,000 codes per rank are unattested, and the transcriptions were made by models and not re-checked digit by digit.',
          quote='&ldquo;&#1050;&#1083;&#1102;&#1095;&#1098; 381&rdquo; in pencil on frame 0818 &middot; 190-code table: 32 of 32 anchors on the held-out circular &middot; 294 codes, 853 of 1,000 per rank still unseen',
          rights='National Archives (NARA), RG 64, M1486 roll 83 (public domain); transcriptions and table by impossiblebearclaw with Google Gemini agents'),
+    dict(slug='zebid1898', label='Abdullah Pasha from Zebid 1898', year='18 December 1898', footer_date='December 2026', y=1898.96, place='Zebid &rarr; Yemen vilayet', st='partial', stt='read in part',
+         title='Abdullah Pasha from Zebid to the Yemen vilayet, 18 December 1898',
+         blurb='The Marshal of the Ottoman 7th Army answers the order to seize the rebel in a two-digit cipher in which a pair and its reversal give the same letter. The table was rebuilt from the clerk&rsquo;s decipherment of the telegram&rsquo;s second page, HPBK 687. It reads 87 of 92 cipher words: a campaign in Tihama would be doubtful and costly, and the rebel has a secret informer on the troop movements at Beni Mervan.',
+         quote='fakat net&icirc;cesi me&scedil;k&ucirc;k &middot; but its outcome is doubtful',
+         rights='Images: Ko&ccedil; University Library, Hilmi Pasa Belgeleri Koleksiyonu (HPBK), CC BY-NC-ND 3.0; transcription, key and reading by impossiblebearclaw with Google Gemini (PRs #1571 and #1622).'),
     dict(slug='hpbk1896', label='Hilmi Pasha telegrams, Yemen 1898&ndash;1901', year='1898&ndash;1901', footer_date='December 2026', y=1899.0, place='Istanbul &rarr; Yemen', st='partial', stt='read in part',
          title='Hilmi Pasha telegrams to Yemen, System B (1898&ndash;1901)',
          blurb='Palace telegrams to the Yemen vilayet in a numeral cipher, with the receiving clerk&rsquo;s letters over many numerals. A key recovered from those letters reads about two thirds of the words of 24 sheets in part; on six bare telegrams it reads 259 of 414 words, and one of three frozen held-out tests is validated. No person has checked the signs.',
@@ -4344,6 +4359,7 @@ IMAGES['arabia1916'] = ('arabia1916_lead.jpg', 'Grew&rsquo;s telegram 4691, 5 De
 IMAGES['santacruz1399'] = None
 IMAGES['biglia1565'] = None
 IMAGES['genes1643'] = None
+IMAGES['santacruz1624'] = ('santacruz1624_lead.jpg', 'Philip IV to the Duke of Feria, 11 October 1625 (D.114), the chapter copied for Santa Cruz: the first cipher lines', 'Archivo Hist&oacute;rico de la Nobleza, SANTA CRUZ, C.49, D.114 (PARES 12874471, frame 13)')
 IMAGES['santacruz1630'] = None
 IMAGES['santacruz1632'] = ('santacruz1632_lead.jpg', 'Philip IV to Santa Cruz, 30 September 1632 (D.80): the cipher lines', 'Archivo Hist&oacute;rico de la Nobleza, SANTA CRUZ, C.51, D.80 (PARES 12877458, frame 48)')
 IMAGES['santacruz1634'] = ('santacruz1634_lead.jpg', 'Philip IV to Santa Cruz, 8 September 1634 (D.113), one of six letters in the 1634 key: the cipher lines', 'Archivo Hist&oacute;rico de la Nobleza, SANTA CRUZ, C.51, D.113 (PARES 12877594, frame 29)')
@@ -4585,6 +4601,7 @@ IMAGES['birago1572'] = ('birago1572_lead.jpg', 'No. 87, 8 September 1572: the ci
 IMAGES['boissiran1726'] = None
 IMAGES['oginski1772'] = None
 IMAGES['hpbk1896'] = None
+IMAGES['zebid1898'] = None
 IMAGES['ibarra1560'] = None
 IMAGES['chauni1567'] = None
 IMAGES['beylon1769'] = None
@@ -4615,6 +4632,7 @@ IMAGES['danzay1557'] = ('danzay1557_lead.jpg', 'F. 35r: the cipher begins after 
 IMAGES['qusuny1700'] = ('qusuny1700_lead.jpg', 'F. 1a, top left: the first lines of the numeral column, beginning with the pair &#1637;. &#1636;.. (&#1606;&#1578;) and &#1589;&#1610;&#1601;&#1578; (recipe)', 'Wellcome Collection, MS Arabic 449 f. 1a (b20297191, image 0002), via the Wellcome IIIF service')
 IMAGES['jones1802'] = ('jones1802_lead.jpg', 'Entick&rsquo;s dictionary, p. 221, lines 4&ndash;10: line 5 is <i>Letter</i>, so the group 221,5 means &ldquo;letter&rdquo;', 'John Entick, New Spelling Dictionary (London, 1795), p. 221, via the Internet Archive')
 IMAGES['charles1677'] = None
+IMAGES['strasbourg1642'] = None  # AVES reproductions sent for study only; no licence to publish
 IMAGES['gameiro1824'] = None  # AHI scans not reachable from the review session; crop owed
 IMAGES['bowdoin1806'] = ('bowdoin1806_cipher.jpg', 'Image 0750 of the letter: the groups for Lord Yarmouth, his Lordship and Lord Lauderdale', 'Library of Congress, Thomas Jefferson Papers, series 1, mtj1.036_0745_0752, image 0750, via tile.loc.gov')
 IMAGES['borch1777'] = ('borch1777_lead.jpg', 'Fol. 93v, the cipher lines of the letter of 8 June 1777, after &ldquo;do Cyfry uciekam si&#281;. Kr&oacute;l mi powiedzia&#322;:&rdquo; (842, 683, 18, 184, 360 = si le roi d&rsquo;Espagne)', 'Lviv, Vasyl Stefanyk National Scientific Library of Ukraine, fond 13, rkps 96 p. 161 (fol. 93v), via the Ossolineum digital library')

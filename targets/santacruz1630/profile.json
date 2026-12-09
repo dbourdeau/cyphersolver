@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "santacruz1630",
-  "title": "Philip IV's cipher A: to the Marquis of Santa Cruz, Madrid, 6 December 1630 (catalogue 725): Mazarin at Casale and the peace of Italy; and to the Infanta Isabel Clara Eugenia, 15 September 1631 and 4 June 1632 (catalogue 4745, 4394)",
+  "title": "Philip IV's cipher A: to the Marquis of Santa Cruz, Madrid, 6 December 1630 (catalogue 725): Mazarin at Casale and the peace of Italy; to the Infanta Isabel Clara Eugenia, 15 September 1631 and 4 June 1632 (catalogue 4745, 4394); and to Santa Cruz, 30 June 1627 and 29 June 1631 (catalogue 5483, 5482)",
   "documents": [
     {
       "id": "santa-cruz-c50-d213",
@@ -137,6 +137,70 @@
         "image_quality": "good",
         "notes": "Two independent transcriptions by the contributor's agents (OpenAI Codex; Google Gemini blind), 46 disagreements ruled on the image (vandergalien/4394/TRANSCRIPTION_DOUBTS.md); lines 50.01-50.07 compared with the image by eye in round 29."
       }
+    },
+    {
+      "id": "santa-cruz-c50-d104",
+      "read": "read in part",
+      "shelfmark": "AHNOB, SANTA CRUZ,C.50,D.104 (PARES 12876939), image 22 (cipher), 23 (docket); catalogue 5483",
+      "date": "Madrid, 30 June 1627",
+      "year": 1627,
+      "country": "Spain",
+      "route": "Madrid -> Palermo",
+      "language": "Spanish",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment of D.104 in the unit; D.96/D.97 of 9 June 1627 is a separate letter with its decipherment, used for the key. Pennini, Politica, Istituzioni e Diplomazia, pp. 75-79, documents the bishop of Ventimiglia's 1627 mission (context, not a text)."
+      },
+      "length": {
+        "tokens": 221,
+        "unit": "symbols",
+        "measured": true,
+        "file": "vandergalien/5483/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "PARES images",
+        "image_quality": "good",
+        "notes": "Two independent transcriptions by the contributor's agents (OpenAI Codex; Google Gemini blind), disagreements ruled on the image (vandergalien/5483/TRANSCRIPTION_DOUBTS.md); image 22 compared with the transcription by eye in round 31."
+      }
+    },
+    {
+      "id": "santa-cruz-c51-d6",
+      "read": "read in part",
+      "shelfmark": "AHNOB, SANTA CRUZ,C.51,D.6 (PARES 12742545), image 13 (cipher), 14 (docket); catalogue 5482",
+      "date": "Madrid, 29 June 1631 (the duplicate)",
+      "year": 1631,
+      "country": "Spain",
+      "route": "Madrid -> Brussels",
+      "places": {
+        "from": "Madrid",
+        "to": "Brussels"
+      },
+      "language": "Spanish",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment of D.6; the docket and the PARES description give its gist. D.7/D.8 (15 July 1631) is a separate letter with its decipherment, used for the key."
+      },
+      "length": {
+        "tokens": 153,
+        "unit": "symbols",
+        "measured": true,
+        "file": "vandergalien/5482/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "PARES images",
+        "image_quality": "good",
+        "notes": "Two independent transcriptions by the contributor's agents (OpenAI Codex; Google Gemini blind), disagreements ruled on the image (vandergalien/5482/TRANSCRIPTION_DOUBTS.md); image 13 compared with the transcription by eye in round 31."
+      }
     }
   ],
   "system": {
@@ -183,10 +247,10 @@
     "attack": "known plaintext",
     "first_date": "2026-10-28",
     "last_date": "2026-12-09",
-    "human_role": "Brice Dudout chose the target from the catalogue and set the rules (frozen key before validation, held-out checks, prior-work search the day of publication); AI agents transcribed, solved, checked and wrote up. Doubtful signs were settled by targeted visual review where stated. Craig Vander Galien (round 29) directed the agents that transcribed, aligned and read D.214 and D.60.",
+    "human_role": "Brice Dudout chose the target from the catalogue and set the rules (frozen key before validation, held-out checks, prior-work search the day of publication); AI agents transcribed, solved, checked and wrote up. Doubtful signs were settled by targeted visual review where stated. Craig Vander Galien (round 29) directed the agents that transcribed, aligned and read D.214 and D.60. He also directed the agents for D.104 and D.6 (round 31).",
     "models": [
       "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout",
-      "OpenAI Codex, Google Gemini, Claude Opus and Claude (agents run by Craig Vander Galien, D.214 and D.60); maintainer review by Claude (AI agent) for Daniel Bourdeau, round 29"
+      "OpenAI Codex, Google Gemini, Claude Opus and Claude (agents run by Craig Vander Galien, D.214 and D.60); maintainer review by Claude (AI agent) for Daniel Bourdeau, round 29; OpenAI Codex and Google Gemini (agents run by Craig Vander Galien, D.104 and D.6, round 31)"
     ]
   },
   "solution": [
@@ -283,20 +347,50 @@
       ],
       "what": "Maintainer review (round 29): every sure word of both ledgers rebuilt by script from the D/P values of key.json and key_extensions.tsv (D.60 465 of 465 rows, D.214 129 of 129); PARES images 12877198/40 and 12877418/50 compared by eye with lines 40.02-40.11 and 50.01-50.07: agree. Contamination noted: D.58/59 summarises D.60; CCE II no. 1889 calendars it. The contributor's replay was not run.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "transcription",
+      "what": "Craig Vander Galien (issues #1628, #1627): D.104 (PARES 12876939 image 22) and D.6 (12742545 image 13) transcribed by Codex and independently blind by Gemini, disagreements ruled on the image.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "key from source",
+      "technique": [
+        "plaintext matching"
+      ],
+      "what": "Craig Vander Galien: K6A with the round-29 pairs, plus D.7/D.8 (1631) and D.96/D.97 (9 June 1627) aligned for the 1627 variants (gloop a, 19 o, sbar s, Fcross p, x f).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "reading",
+      "what": "Craig Vander Galien: D.104 87 read of 100 total cipher words (84 on the blind transcription), D.6 69 of 78 (68 without K = l); readings and translations with every unsure word bracketed.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Maintainer review (round 31): every sure word of both ledgers rebuilt by script from the D/P values (87 of 87, 69 of 69); PARES images 12876939/22 and 12742545/13 downloaded and compared by eye with the transcriptions: agree. The contributor's replay not run.",
+      "result": "worked"
     }
   ],
   "outcome": {
     "class": "read in part",
     "key": "recovered",
     "method": "key recovered based on plaintext from external sources",
-    "method_basis": "Key rebuilt from contemporary cipher/decipherment pairs of the same correspondence, validated on a held-out pair, then applied to an undeciphered letter. D.214 and D.60 (round 29): the same key, extended by values aligned on further cipher/decipherment pairs of the same correspondence (PARES 12877418).",
+    "method_basis": "Key rebuilt from contemporary cipher/decipherment pairs of the same correspondence, validated on a held-out pair, then applied to an undeciphered letter. D.214 and D.60 (round 29): the same key, extended by values aligned on further cipher/decipherment pairs of the same correspondence (PARES 12877418). D.104 and D.6 (round 31): the same key, extended by pairs of the same fonds including D.7/D.8 (1631) and D.96/D.97 (1627).",
     "contribution": [
       "transcription",
       "key recovered"
     ],
     "fraction_read": 0.884,
     "fraction_read_method": "measured",
-    "fraction_read_source": "Three letters, sure words only. D.213: 1,057 of 1,172 cipher words sure (90.2%), measured on the repository files of this folder (reading.md, with key_K6A.tsv and key_K6A_additions_EM.tsv; probable words are holes under the 19 Nov 2026 rule); earlier figures and the v2_score difference in NOTES.md. D.214 (round 29): 130 read of 160 total cipher words (0.813), vandergalien/4745/words.tsv. D.60 (round 29): 458 read of 528 (0.867), the contributor's lower provider count (vandergalien/4394/comparison/codex/count.json); 468 of 528 on the reconciled ledger vandergalien/4394/words.tsv. Together 1,645 of 1,860 = 0.884.",
+    "fraction_read_source": "Five letters, sure words only. D.213: 1,057 of 1,172 cipher words sure (90.2%), measured on the repository files of this folder (reading.md, with key_K6A.tsv and key_K6A_additions_EM.tsv; probable words are holes under the 19 Nov 2026 rule); earlier figures and the v2_score difference in NOTES.md. D.214 (round 29): 130 read of 160 total cipher words (0.813), vandergalien/4745/words.tsv. D.60 (round 29): 458 read of 528 (0.867), the contributor's lower provider count (vandergalien/4394/comparison/codex/count.json); 468 of 528 on the reconciled ledger vandergalien/4394/words.tsv. D.104 (round 31): 87 read of 100 total cipher words (0.870), vandergalien/5483/words.tsv (84 on the blind transcription). D.6 (round 31): 69 read of 78 (0.885), vandergalien/5482/words.tsv (68 without K = l). Five letters together 1,801 of 2,038 = 0.884.",
     "first_break": true,
     "verification": [
       "matched control",
@@ -313,9 +407,9 @@
       {
         "who": "vandergalien",
         "role": "solution",
-        "note": "catalogue 4745 and 4394: D.214 (15 Sept 1631) and D.60 (4 June 1632) transcribed and read in part with K6A extended from further pairs of the fonds, with AI agents",
+        "note": "catalogue 4745 and 4394: D.214 (15 Sept 1631) and D.60 (4 June 1632) transcribed and read in part with K6A extended from further pairs of the fonds, with AI agents; catalogue 5483 and 5482 (round 31): D.104 (30 June 1627) and D.6 (29 June 1631) transcribed and read in part with the same extended key",
         "date": "2026-12-09",
-        "source": "https://github.com/dbourdeau/cyphersolver/issues/1600 and https://github.com/dbourdeau/cyphersolver/issues/1595"
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/1600 and https://github.com/dbourdeau/cyphersolver/issues/1595 ; https://github.com/dbourdeau/cyphersolver/issues/1628 and https://github.com/dbourdeau/cyphersolver/issues/1627"
       }
     ],
     "gaps": [
@@ -343,6 +437,16 @@
         "item": "D.60 (catalogue 4394): figures with raised marks (600~, 200~), codes 168, tol=, N, ll, cancelled groups, three copyist's slips",
         "blocker": "open-codes",
         "detail": "the register copy (AGR reg. 205 fol. 41) is calendared in CCE II no. 1889 but not online"
+      },
+      {
+        "item": "D.104 (catalogue 5483): the names Castañeda and Ventimiglia (ter^Dcross, 20^2), yel Conde, Ibar, v, Lslash, Lv, cri-, fal-, 13711 in huuiere, Tcap, C_",
+        "blocker": "open-codes",
+        "detail": "no pair of key A values these signs; Turin witnesses cited by Pennini not collated"
+      },
+      {
+        "item": "D.6 (catalogue 5482): codes gus and 201:, G4 and C_ (mucho como only from the docket), fos (sobre from context), cro-, cancelled xer^ot, the group under the seal damage",
+        "blocker": "open-codes",
+        "detail": "no pair values them; the damaged group is illegible on the image"
       }
     ],
     "texts": [
@@ -412,6 +516,46 @@
           "reader_kind": "model",
           "independent": false
         }
+      },
+      {
+        "doc": "santa-cruz-c50-d104",
+        "label": "Philip IV to the Marquis of Santa Cruz, Madrid, 30 June 1627 (AHNOB SANTA CRUZ,C.50,D.104; catalogue 5483)",
+        "transcription": "vandergalien/5483/transcription.txt",
+        "decryption": "vandergalien/5483/decryption.txt",
+        "reading": "vandergalien/5483/reading_es.md",
+        "translation": "vandergalien/5483/translation_en.md",
+        "language": "es",
+        "state": "read in part",
+        "read_share": 0.87,
+        "summary": "The King tells Santa Cruz, then captain general of the galleys of Sicily, that the Count-Duke is writing to the Marquis of [?Castañeda] about the journey to Turin of the bishop of [?Ventimiglia]: the King will neither ask for the bishop to come nor [?prevent] it, and if the Duke of Savoy sends him and he asks for a galley, Santa Cruz is to give it and no more [?assistance]. Words in brackets are holes of the reading.",
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude (AI agent), maintainer review round 31",
+          "date": "2026-12-09",
+          "note": "reading_es.md read as Spanish against decryption.txt: one long chancery sentence that holds; twelve holes (two names, several verbs and the closing phrase a cargo), all bracketed.",
+          "reader_kind": "model",
+          "independent": false
+        }
+      },
+      {
+        "doc": "santa-cruz-c51-d6",
+        "label": "Philip IV to the Marquis of Santa Cruz, Madrid, 29 June 1631 (AHNOB SANTA CRUZ,C.51,D.6; catalogue 5482)",
+        "transcription": "vandergalien/5482/transcription.txt",
+        "decryption": "vandergalien/5482/decryption.txt",
+        "reading": "vandergalien/5482/reading_es.md",
+        "translation": "vandergalien/5482/translation_en.md",
+        "language": "es",
+        "state": "read in part",
+        "read_share": 0.885,
+        "summary": "Two cipher runs inside a clear letter to Santa Cruz in Flanders: the King charges him to watch [?how] what costs so much is spent, and encloses a copy of what is written to Necolalde about the Duke of Orléans, so that Santa Cruz knows what he has [?ordered] and can give his opinion. Words in brackets are holes of the reading.",
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude (AI agent), maintainer review round 31",
+          "date": "2026-12-09",
+          "note": "reading_es.md read as Spanish against decryption.txt: both runs continue the clear sentences around them; nine holes (two codes, damaged and cancelled groups, contextual sobre, mucho como from the docket).",
+          "reader_kind": "model",
+          "independent": false
+        }
       }
     ],
     "key_file": [
@@ -421,7 +565,11 @@
       "vandergalien/4745/key.json",
       "vandergalien/4745/key_extensions.tsv",
       "vandergalien/4394/key.json",
-      "vandergalien/4394/key_extensions.tsv"
+      "vandergalien/4394/key_extensions.tsv",
+      "vandergalien/5483/key.json",
+      "vandergalien/5483/key_extensions.tsv",
+      "vandergalien/5482/key.json",
+      "vandergalien/5482/key_extensions.tsv"
     ],
     "provenance": "contributed",
     "validation": {

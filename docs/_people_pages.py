@@ -271,7 +271,8 @@ def one_page(w, c, ent, ctx, shell):
                   and x.get('role') in ('solution', 'new cipher with solution')]
         return not any(str(o.get('date') or '9') < str(m.get('date') or '0') for o in others for m in mine)
     sol_targets = [f for f in ent['targets'] if lead or authored(f)]
-    if lead: sol_targets = [f for f in sol_targets if ((profiles.get(f) or {}).get('outcome') or {}).get('method') in M.KEY_RECOVERED | {M.EXT_KEY, M.KNOWN}]
+    # the lead's badges count the project's own results only (provenance "project"), not outside solutions it checked or filed
+    if lead: sol_targets = [f for f in sol_targets if CR.provenance_of(profiles.get(f)) == 'project' and ((profiles.get(f) or {}).get('outcome') or {}).get('method') in M.KEY_RECOVERED | {M.EXT_KEY, M.KNOWN}]
     ct = [f for f in sol_targets if (pages_by_folder.get(f, {}).get('method') or ((profiles.get(f) or {}).get('outcome') or {}).get('method')) == M.CT]
     if ct: bs.append(('&#9670;', 'Ciphertext-only breaks', f'&times;{len(ct)}', 'keys recovered from the cipher alone', 'green'))
     # Oldest solved: dated pages only. An "undated" label carries a placeholder sort year (0, 1450, 1600 ...), never a date to show.
@@ -279,10 +280,12 @@ def one_page(w, c, ent, ctx, shell):
         y = p.get('y')
         return (isinstance(y, (int, float)) and 0 < y < 2000
                 and 'undated' not in str(p.get('year', '')).lower())
-    ys = [(pages_by_folder[f]['y'], f) for f in sol_targets if dated(pages_by_folder.get(f, {}))]
+    # cryptanalytic solutions only (the key was recovered: ciphertext-only, external or adjacent plaintext), not a read with an existing key or decipherment
+    meth = lambda f: pages_by_folder.get(f, {}).get('method') or ((profiles.get(f) or {}).get('outcome') or {}).get('method')
+    ys = [(pages_by_folder[f]['y'], f) for f in sol_targets if meth(f) in M.KEY_RECOVERED and dated(pages_by_folder.get(f, {}))]
     if ys:
         y, f = min(ys)
-        bs.append(('&#8987;', 'Oldest solved', e(pages_by_folder[f]['year']), plain_title(pages_by_folder[f]), ''))
+        bs.append(('&#8987;', 'Oldest solved', pages_by_folder[f]['year'], plain_title(pages_by_folder[f]), ''))
     if n_new: bs.append(('&#10010;', 'New ciphers found', f'&times;{n_new:,}',
                          'found in archive sweeps and vetted into the catalogue' if lead else 'ciphers they brought to the ledger', 'gold' if lead else ''))
     if ds:
