@@ -373,6 +373,12 @@
    ],
    "what": "Write-up sweep: the reading files compared letter by letter with the sign-by-sign transcriptions (the key's output). Unmarked departures marked in the readings: 4521 ten {eersten}, {een}, {co-}{ncluderen} (a doubled n twice and a doubtful extra sign dropped); 4523 unit A {iae-}ren, {christ-}enen; 4524 'souden' put back to the transcription's 'soude' (the subject is singular, so no emendation was needed); 4546 'niettegenstaende' put back to the written 'nietiegenstaende'. The departures in 4523 and 4543 come from their second witnesses (collations listed in the transcription files) and stay. Recount: 4521 155 of 162 (0.957), 4523 unit A 351 of 357 (0.983); catalogued units 2,281 of 2,341 sure (0.974); 37 words marked probable.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Claims review of the page (separate reader) applied: documented word recount (2,274 of 2,334 sure, 0.974; 41 probable, 2 restored, 17 unresolved; 4543 430/439, 4524 167/168, 4544 180/181, 4545 137/156, 4546 205/211), the contemporary Translaet of the 27 Nov 1627 block located by Daniel Bourdeau at 6899_0030-0031 (not compared), the untranscribed opening of the 5 Sep 1626 unit added as a gap, 'three to eight years later', 4522 wording, key layout, credits; network-blocked gaps say the scans are public and only this session's proxy refused them.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -399,13 +405,13 @@
    {
     "who": "bourdeau",
     "role": "pointer",
-    "note": "leads 4521-4524, 4543-4546, scan identification and first keyed samples; R2118 key transcription (targets/haga1620)",
+    "note": "the scan identification, the leads 4521-4524, 4543-4546 and the first keyed samples; R2118 key transcription (targets/haga1620)",
     "date": "2026-12-06"
    },
    {
     "who": "dudout",
     "role": "solution",
-    "note": "full sign-by-sign transcriptions and readings, with Claude Opus 5.5",
+    "note": "Claude Opus 5.5, in Brice Dudout's sessions, made the full sign-by-sign transcriptions and readings",
     "date": "2026-12-09"
    }
   ],
@@ -533,7 +539,7 @@
     "state": "read",
     "language": "nl",
     "summary": "The Grand Vizier refuses the Bassa of Buda a safe conduct for the imperial envoy (44), since the Porte is open to every ambassador; he will not give up before the King of Bohemia is restored and (62) established in Hungary, 'even if (43) came in person'; Polish Cossacks sent to the Emperor; the Tatar Khan (36) ready with 50,000 men near Ozia. Two witnesses collated (A 0473 r - 0474 l, B 0474 r - 0475 r).",
-    "read_share": 0.98,
+    "read_share": 0.979,
     "reading_review": {
      "grade": "B",
      "by": "Claude Opus 5.5",
@@ -571,7 +577,7 @@
     "state": "read",
     "language": "nl",
     "summary": "Haga and the English ambassador (52) have asked the Caimacam to delay the ratification of the imperial peace, as has the Transylvanian envoy (63); (43)'s deputies have had audience of (1); reports from Buda (32) that (43) means first to master Germany.",
-    "read_share": 0.995,
+    "read_share": 0.994,
     "reading_review": {
      "grade": "B",
      "by": "Claude Opus 5.5",
@@ -610,7 +616,7 @@
     "state": "read in part",
     "language": "nl",
     "summary": "Haga has encouraged (62) by letter to hold to the common cause, as has (52); he asks the States how far he may promise, in the allies' name, that the agreed subsidies will follow if Bethlen makes good his past failure by a useful diversion. Ends of lines 1-10 lost (torn corner).",
-    "read_share": 0.879,
+    "read_share": 0.878,
     "note": "157 words: 138 certain, 4 probable, 0 restored, 15 unresolved. Ends of lines 1-10 lost to a torn corner; lines 11-24 read at 96.7 %.",
     "reading": "4545_reading.txt",
     "reading_review": {
@@ -646,27 +652,32 @@
    "../haga1620/KEY_NOMENCLATOR.md"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "Word counts of the reading files (bare = certain), catalogued units only.",
+  "fraction_read_source": "Reading files of the ten catalogued blocks, recount of 9 Dec 2026 (claims review): whitespace tokens, holes = inside or touching {probable}, [restored], ‹unresolved› or a doubtful code (n?): 2,274 of 2,334 sure; 60 holes = 41 probable (40 words, one code), 2 restored, 17 unresolved.",
   "gaps": [
    {
     "item": "4545, ends of lines 1-10",
     "blocker": "illegible",
-    "detail": "upper-right corner torn away; no duplicate found"
+    "detail": "upper-right corner torn away; no duplicate found in the checked scan ranges"
    },
    {
     "item": "4543 second cipher unit (0471 r - 0472), all but the first 7 lines",
     "blocker": "needs-physical-access",
-    "detail": "the scans are on the Nationaal Archief IIIF server (service.archief.nl), which refused the connections of the maintainer review and of the write-up sweep on 9 Dec 2026; the same key applies"
+    "detail": "the same key applies. The scans are public; only this session's proxy refused the Nationaal Archief image server (9 Dec 2026). Blocker label pending the owner's decision on network-blocked gaps."
    },
    {
     "item": "Block of 27 Nov 1627 below 4544, its continuation",
     "blocker": "needs-physical-access",
-    "detail": "runs on to the next scan of inv. 6899, on the same unreachable server; Daniel Bourdeau's notes say a contemporary decipherment exists, not located"
+    "detail": "runs on to the next scan of inv. 6899; a contemporary Translaet of the block survives at 6899_0030-0031 (Daniel Bourdeau's sweep), not compared here. The scans are public; only this session's proxy refused the Nationaal Archief image server (9 Dec 2026). Blocker label pending the owner's decision on network-blocked gaps."
    },
    {
-    "item": "37 words marked {probable} across the catalogued units",
+    "item": "4523 unit A (5 Sep 1626), its opening on 6898_0283 r, not transcribed",
     "blocker": "needs-physical-access",
-    "detail": "copyists' slips kept as written and look-alike 2-signs (s / l) decided by sense; the look-alike signs need the enlarged scans, unreachable here; the slips stay holes"
+    "detail": "a duplicate on 0425 r - 0426 r is dated 5 September; a Translaet on 0287 r matches the opening (Daniel Bourdeau's sweep). The scans are public; only this session's proxy refused the Nationaal Archief image server (9 Dec 2026). Blocker label pending the owner's decision on network-blocked gaps."
+   },
+   {
+    "item": "41 words marked {probable} across the catalogued units (40 words and one doubtful code)",
+    "blocker": "needs-physical-access",
+    "detail": "look-alike 2-signs (s / l) decided by sense need the enlarged scans; the copyists' slips among them stay holes. The scans are public; only this session's proxy refused the Nationaal Archief image server (9 Dec 2026). Blocker label pending the owner's decision on network-blocked gaps."
    }
   ],
   "key": "recovered",
