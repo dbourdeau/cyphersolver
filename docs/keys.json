@@ -6653,6 +6653,14 @@
    "note": "Homophonic letters, syllables as a consonant sign with a vowel mark or the numbers 32-91, code numbers 92-211 and graphic code signs, nulls (dotted signs, numbers from 212). Reproduced as images by Wanruo Luo, El lenguaje cifrado de Isabel de Portugal (thesis, Valencia 2021), pp. 603-606; summarised in targets/charles1536/texts/R9957_key169.md."
   },
   {
+   "id": "k-qing-hong1902",
+   "label": "Qing Foreign Ministry Hong (洪) code book of 1902 (values rebuilt from telegram 331)",
+   "kind": "rebuilt here",
+   "by": "the Qing Ministry of Foreign Affairs",
+   "year": 1902,
+   "note": "One four-digit group per character, laid out by radical and stroke count in an order of its own. 104 codes of telegram 331 valued here from the decode of a same-day Hong telegram (item 139) and a clear letter (item 143); targets/qing1909t331/key.tsv."
+  },
+  {
    "id": "k-gaddi1482",
    "label": "Francesco Gaddi's sign cipher (1482-83): partial key",
    "kind": "rebuilt here",
@@ -10959,6 +10967,12 @@
    "note": "the 52 cipher runs of R9957 read sign by sign with the key; open: run B16, two figures with no value ([43], [6]), the sign 7° and 52/53 in dinero"
   },
   {
+   "key": "k-qing-hong1902",
+   "target": "qing1909t331",
+   "how": "rebuilt from",
+   "note": "75 groups fixed by the decode of item 139 and the letter of item 143, 38 probable from context and code position; 5 of 118 body groups open"
+  },
+  {
    "key": "k-gaddi1482",
    "target": "gaddi1482",
    "how": "rebuilt from",
@@ -12834,6 +12848,10 @@
   },
   {
    "source": "s-cyphersolver",
+   "key": "k-qing-hong1902"
+  },
+  {
+   "source": "s-cyphersolver",
    "key": "k-gaddi1482"
   }
  ],
@@ -14543,6 +14561,11 @@
    "key": "k-legation-code16",
    "target": "jefferson1793",
    "note": "Code No. 15 is not Code No. 16: no upstream key file shares eight of its commonest values (searched 27 Nov 2026)"
+  },
+  {
+   "key": "k-ctc-standard",
+   "target": "qing1909t331",
+   "note": "public code direct, with constant additives, digit substitutions, and as a book with pages, columns and rows renumbered (the 1916 Mingmi form): none fits the Hong values"
   }
  ]
 }

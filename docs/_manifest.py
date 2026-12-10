@@ -3286,6 +3286,11 @@ PAGES = [
          blurb='A one-page letter in Croiset&rsquo;s six-series numerical word code (DECODE R2034), answering Hogendorp&rsquo;s request for a new cipher. tttzqw, with Gemini 4 Carbon, rebuilt 457 entries of the code from St Petersburg dispatches whose decipherments of the time survive, tested them on a dispatch kept apart, and decoded 27 of the 67 text groups; 30 groups occur nowhere else, so the letter is decoded, not read. The three words once taken from Berlin letters are withdrawn.',
          quote='&hellip; Rusland &hellip; Nieuw Cijffer &hellip; secuure &hellip; te maaken &hellip;',
          rights='Nationaal Archief, The Hague, via DECODE R2034'),
+    dict(slug='qing1909t331', label='Liu Yulin to the Foreign Ministry 1909', year='26 February 1909', footer_date='December 2026', y=1909.15, place='Shanghai &rarr; Peking', st='solved', stt='key recovered from adjacent plaintext',
+         title='Liu Yulin and the Opium Commission delegates to the Qing Foreign Ministry, Hong code telegram, 26 February 1909',
+         blurb='A numerical telegram from the Chinese delegates at the International Opium Commission in Shanghai to the Foreign Ministry in Peking, in the Ministry&rsquo;s Hong code book of 1902. The decode of a Hong telegram the same delegates sent to Duanfang that day, filed beside it, repeats its list of China&rsquo;s three proposals; with their clear letter of the 10th day and the docket summary, and the radical order of the book, 113 of 118 groups read and five stay open.',
+         quote='&ldquo;&#32654;&#20027;&#24109;&#24067;&#20523;&#24503;&#30433;&#21147;&#36106;&#21161;&#29978;&#22810;&rdquo; &middot; the American president, Brent, helped greatly',
+         rights='First Historical Archives of China, &#26202;&#28165;&#22283;&#38555;&#26371;&#35696;&#27284;&#26696; vol. 7, items 138, 139 and 143 (facsimile PDF on Wikimedia Commons)'),
     dict(slug='limantour1909', label='L&oacute;pez Portillo to Reyes 1909', year='1909', y=1909.54, place='Mexico City &rarr; Galeana', st='partial', stt='read in part',
          title='L&oacute;pez Portillo y Rojas to General Bernardo Reyes, July 1909',
          blurb='A cipher letter from a friend of General Reyes, governor of Nuevo Le&oacute;n, at the moment he was being pushed aside before the 1910 election. Alberto Garv&iacute;a Garc&iacute;a found the numerical key from two telegrams with plaintext (28 values), checked here on the images: the letter reads as Spanish (enemigo, te pronuncies, temor, calma y prudencia, clubs de Guadalajara) and the note of 29 July names Limantour. 88.8% of the groups read.',
@@ -4673,6 +4678,7 @@ IMAGES['oginski1772'] = None
 IMAGES['hpbk1896'] = None
 IMAGES['zebid1898'] = None
 IMAGES['kobe1918'] = None
+IMAGES['qing1909t331'] = ('qing1909t331_lead.jpg', 'Telegram 331, form 1: the address to the Foreign Ministry in the public code, then the Hong code body', 'First Historical Archives of China, &#26202;&#28165;&#22283;&#38555;&#26371;&#35696;&#27284;&#26696; vol. 7, item 138, p. 3844, via Wikimedia Commons')
 IMAGES['haga1623-1628'] = None
 IMAGES['kerlerec1759'] = None
 IMAGES['ibarra1560'] = None
