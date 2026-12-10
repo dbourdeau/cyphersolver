@@ -29,7 +29,7 @@ passed Jacques-Cartier; it is announced that fifteen other [vessels?] laden [?] 
 Cap Rouge. Everything proves to me that the English mean to make a diversion from our [forces], however weak, but the main object being to
 keep the heart of the Colony, I am drawing in M. [...], I keep my forces re[united] and ready to seize the favourable moment to give battle.
 
-The English have begun landing on the north shore; they behave there as on the south: they make seductive speeches to the Canadians; they
+The English have begun landing on the north shore; they behave there as on the south: they make [?seductive] speeches to the Canadians; they
 make a marked point of paying them for the refreshments they need, in salt, brandy and other essential articles of which the Colony is
 quite bare. They give them everything cheaper than they have ever had it in time of peace. They seize the arms the people have, gently;
 they make much of being alone able to relieve their misery, but warn them at the same time that the houses and farms of men who are absent will

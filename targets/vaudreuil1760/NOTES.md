@@ -16,12 +16,12 @@ prefixed with the catalogue number) and removed. The old folder names had no pag
 
 | Doc | Cat. | Date | Shelfmark (ANOM COL) | LAC images | Groups | Unread groups | Words (README measure) | Holes | read_share | State |
 |---|---|---|---|---|---|---|---|---|---|---|
-| B | 1388 | 8 Apr 1759 | C11A 104 ff.54-66 | e000874955-67 (13) | 3633 | 7 | 2051 | 14 | 0.993 | read |
-| C | 1389 | 10 Apr 1759 | C11A 104 ff.68-72 | e000874969-73 (5) | 1221 | 10 | 706 | 12 | 0.983 | read |
+| B | 1388 | 8 Apr 1759 | C11A 104 ff.54-66 | e000874955-67 (13) | 3632 | 0 | 2055 | 7 | 0.997 | read |
+| C | 1389 | 10 Apr 1759 | C11A 104 ff.68-72 | e000874969-73 (5) | 1221 | 1 legible + 8 supplied | 707 | 9 | 0.987 | read |
 | D | 1390 | 16 Apr 1759 | C11A 104 ff.75-76 | e000874976-77 (2) | 354 | 0 | 237 | 3 | 0.988 | read |
-| A | 1391 | 13 Aug 1760 | C11A 105 ff.147-152 | e000875753-58 (6) | 2424 | 23 legible + 47 gutter (12 supplemented) | 1375 (body) | 107 | 0.928 | read in part |
+| A | 1391 | 13 Aug 1760 | C11A 105 ff.147-152 | e000875753-58 (6) | 2424 | 24 legible + 47 gutter (12 supplemented) | 1374 (body) | 108 | 0.927 | read in part |
 
-The word measures are `research/reading_audit/v10_relabel.measure_text` on each `reading.md`, recounted from the files on 6 Dec 2026
+The word measures are `research/reading_audit/v10_relabel.measure_text` on each `reading.md`, recounted from the files on 10 Dec 2026
 (see "Digit corrections applied and the readings remade" below; the figures of 24 Nov 2026 and 14 Nov 2026 are in the sections that give them). The 1759 figures recorded on 5 Nov 2026 (99.4%, 99.2%, 99.4%) were shares of groups.
 The three 1759 letters: 1388 reports on the winter and the defence plan (famine, the census of the three governments, the four
 points to defend, the plan to fight at Québec, requests for battalions, munitions and provisions); 1389 sends Montcalm's letter of
@@ -224,15 +224,29 @@ The May dispatch provides a control on the 1757 key. At p. 78, after a clear *M.
 
 Prabal Gupta's Undeciphered.ca entry already linked the April letter's enclosures to Casgrain and cited the March memorandum in print by 24 November. The December comparison above adds the signed memorandum's LAC inventory record and the two-way codebook and manuscript checks. [Earlier published entry](https://undeciphered.ca/ciphers/anom-vaudreuil-1759-apr10-complete/) · [24 November version](https://github.com/prabal-rje/undeciphered-canada/blob/54fd2ea0/ciphers/anom-vaudreuil-1759-apr10-complete/index.html)
 
+## The three April 8 passages and code 161, 10 December 2026
+
+Brice Dudout’s earlier [separate reading](cat1388/dudout/reading_1388.md) gives all three passages. Two figures he subsequently read on [blind comparison plates](REREAD_dudout_20261205.md) were hidden controls in that exercise. Both corrections were still missing from the working transcription. A fresh model reader copied the manuscript lines and checked both directions of the key. The reader had the three numbers to look up and had not been given their proposed words.
+
+| Location | Groups | Reading |
+|---|---|---|
+| f.60v.5–6 | 249 509 / 471 683 | *ap-provision-e-ment*, in *le transport des approvisionement de leur armée*. The manuscript spells the noun with one *n* and gives no plural *s*. [Scan, left page](https://central.bac-lac.gc.ca/.item?id=e000874962&op=img&app=nf) |
+| f.63v.9 | 453 604 235 586 | *des munition-s, artillerie*. The following written mark remains indistinct. Dudout proposes *&c.* [Scan, left page](https://central.bac-lac.gc.ca/.item?id=e000874965&op=img&app=nf) |
+| f.66r.3–4 | 544 161 547 / 44 328 179 386 107 | *d’obstacle que je ne surmonte*. The numerical table and the alphabetical entry under O both give *obstacle* for 161. [Scan, right page](https://central.bac-lac.gc.ca/.item?id=e000874967&op=img&app=nf) · [Numerical key](https://central.bac-lac.gc.ca/.item?id=e001295274&op=img&app=nf) · [Alphabetical key](https://central.bac-lac.gc.ca/.item?id=e001295269&op=img&app=nf) |
+
+The other two occurrences of 161 are in the August 13 letter. At f.151v.4, *161 235* gives *obstacles* after *pour surmonter tous*. At f.149r.7, group 8, the hand also wrote **161**. The proposed adjective *séduisantes* would require 661, the alphabet’s code for *i*. A one-digit writing error fits the passage but remains conjectural. Both figures were checked directly on the scans. The former global override of 161 to *i* hid the conflict in this word and obscured the two instances of *obstacle*. [August f.149r, right page](https://central.bac-lac.gc.ca/.item?id=e000875755&op=img&app=nf) · [August f.151v, left page](https://central.bac-lac.gc.ca/.item?id=e000875758&op=img&app=nf)
+
+The April 8 numeric export had retained the old pair *65 1* at f.63r.5 after the manuscript transcription was corrected to a single 55, *Colonie*. Re-exporting the accepted transcription gives 3,632 numerical groups. The separate word measure yields 2,055 read words and seven holes. Those holes include editorial supplements and nonnumerical marks. Across the four letters the group count is now 7,526/7,631.
+
 ## Remaining gaps
 - groups cut by the binding at the right edge of ff.147v-151v (20 partly visible and not restored, 27 wholly lost; 12 of the 47 carry a bracketed supplement since 1 Dec 2026, counted as holes) - blocker: illegible; microfilm image, a clear copy would restore them
 - f.147v.4 "et i" after "tiennent ce poste" and f.147v.9 "mais son se le pour-ra-t" (8 groups: 2 at f.147v.4 and 6 at f.147v.9, as in gaps.json) - blocker: open-codes; cells confirmed on the alphabetical sheet, the words are not identified
 - f.147v.24-25 "au pre[..] / i si un instant favorable" (3 groups) - blocker: open-codes; the order given for the Machault, words not identified
 - f.148r.13-14 "fin-i-ra bateau campagne" (5 groups) - blocker: open-codes; the officer Villemont, "fin i ra" and "bateau" confirmed, the phrase is not
 - f.148v.17 "de b l[..]" (2 groups) after "quinze autres chargés du" - blocker: open-codes; the word is not identified
+- f.149r.7 group 8 is 161, *obstacle*, where *séduisantes* requires *i* (661). The manuscript gives 161. See the April 8 comparison above.
 - f.149v.17-18 "ceux un | ton" (2 groups) - blocker: open-codes; cells 494 and 152 (ton) confirmed on the alphabetical sheet, the sense is not
 - f.150v.23 "moyen" (1 group; read "de [?la] Colonie" as a marked conjecture since 1 Dec 2026) and f.151v.19-20 "je vous ent[..] e" (3 hole marks: 350 ent and 471 e are legible groups, the 5~ between them is cut by the binding; 350 is held against the patch's 353) - blocker: open-codes; cell 473 = moyen confirmed, the words are not identified
-- cat. 1388 f.60v "des ap se e ment" (4 groups), f.66r "point d i que" (2) and f.63v "munitions ta" (686, 1) (7 groups) - blocker: open-codes; scattered, none leaves a sentence unread (the other 16 groups listed here until 5 Dec 2026 read since the digit corrections of 6 Dec 2026)
 - cat. 1389: eight groups partly lost at the binding, including 47~ in *répo[n]ses* at f.68v.1 (see cat1389/reading_notes.md) - blocker: illegible; a second image showing the cut digits would settle these supplements
 - cat. 1389 f.71v.2: 141 *ob* after *bien*, where the reading proposes *loin* (441) - blocker: open-codes; both working transcriptions give 141
 

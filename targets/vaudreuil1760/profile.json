@@ -58,8 +58,8 @@
     "partial": true
    },
    "length": {
-    "tokens": 3633,
-    "distinct": 385,
+    "tokens": 3632,
+    "distinct": 388,
     "unit": "code groups",
     "measured": true,
     "file": "cat1388/ct.txt"
@@ -634,13 +634,13 @@
    "transcription",
    "key extended or corrected"
   ],
-  "fraction_read": 0.985,
+  "fraction_read": 0.986,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Cipher groups across four letters: 1391 2329/2424, 1388 3626/3633, 1389 1212/1221 (eight supplied edge groups and 141 at f.71v.2 excluded), 1390 354/354. Total 7521/7632. The class follows the word measure per letter.",
+  "fraction_read_source": "Cipher groups across four letters: 1391 2328/2424, 1388 3632/3632, 1389 1212/1221 (eight supplied edge groups and 141 at f.71v.2 excluded), 1390 354/354. Total 7526/7631. The April 8 numeric export now counts the single group 55 at f.63r.5. The class follows the word measure per letter.",
   "codes_open": {
-   "open": 33,
-   "total": 33,
-   "tokens_open": 40
+   "open": 22,
+   "total": 22,
+   "tokens_open": 25
   },
   "verification": [
    "key confirms",
@@ -653,14 +653,9 @@
     "detail": "microfilm image; a clear copy would restore them; 12 carry a bracketed supplement (Chen-Yu Chu, issue #1031, adopted 1 Dec 2026), still counted as holes"
    },
    {
-    "item": "23 legible groups in 8 places (gaps.json): f.147v.4/9/24-25, 148r.13-14, 148v.17, 149v.17-18, 150v.23 (473, read as a marked conjecture), 151v.19-20",
+    "item": "24 legible groups in 9 places (gaps.json): f.147v.4/9/24-25, 148r.13-14, 148v.17, 149r.7 (161 where séduisantes needs i), 149v.17-18, 150v.23 (473, read as a marked conjecture), 151v.19-20",
     "blocker": "open-codes",
     "detail": "cells confirmed on the alphabetical sheet where checked; the words are not identified; scattered, none leaves a sentence unreadable"
-   },
-   {
-    "item": "cat. 1388: 7 groups: f.60v 'des ap se e ment' (4), f.66r 'point d i que' (2), f.63v 'munitions ta' (686, 1)",
-    "blocker": "open-codes",
-    "detail": "the groups do not spell the word the sense wants; scattered, no sentence is lost; 16 of the 23 listed until 5 Dec 2026 read since the digit corrections of 6 Dec 2026"
    },
    {
     "item": "cat. 1389: 141 at f.71v.2 gives ob after bien",
@@ -685,8 +680,8 @@
     "state": "read in part",
     "summary": "Vaudreuil reports to the minister on the eve of the capitulation: three ships and troops bound for Restigouche under d'Angeac, the frigate Machault (La Giraudais) to run the British blockade, the lake Champlain and Ontario flotillas lost, no powder or food, Amherst, Murray and the British fleet converging on Montréal, Murray's circular letter against the paper money, and a request that the King be told the colony will fall only at the last extremity.",
     "language": "fr",
-    "read_share": 0.928,
-    "note": "read_share is the README word measure on the reading body (ff.147r-152r), recounted from the file on 6 Dec 2026 after the digit corrections of that day: 1,375 words read, 107 holes (supplied, restored and unread), 0.928 (1 Dec 2026: 1,374 and 109, 0.927; 14 Nov 2026: 1,383 and 100, 0.933). Changes of 6 Dec: 104 son read where 404 gave 'viennent' (one [?] gone) and 194 roit read as written (one bracket gone); 19 reads '[denrées]' as a bracketed word. The former 0.96 was the share of groups (tools/stats.py), which stays in fraction_read.",
+    "read_share": 0.927,
+    "note": "10 Dec 2026: 1,374 read words and 108 holes. The written 161 at f.149r.7 gives obstacle, leaving séduisantes conjectural. read_share is the README word measure on the reading body (ff.147r-152r), recounted from the file on 6 Dec 2026 after the digit corrections of that day: 1,375 words read, 107 holes (supplied, restored and unread), 0.928 (1 Dec 2026: 1,374 and 109, 0.927; 14 Nov 2026: 1,383 and 100, 0.933). Changes of 6 Dec: 104 son read where 404 gave 'viennent' (one [?] gone) and 194 roit read as written (one bracket gone); 19 reads '[denrées]' as a bracketed word. The former 0.96 was the share of groups (tools/stats.py), which stays in fraction_read.",
     "translation": "reading_en.md",
     "reading": "reading.md",
     "reading_review": {
@@ -709,14 +704,14 @@
     "language": "fr",
     "translation": "cat1388/reading_en.md",
     "reading": "cat1388/reading.md",
-    "read_share": 0.993,
+    "read_share": 0.997,
     "reading_review": {
      "grade": "A",
      "by": "integration review of 24 Nov 2026 (AI agent, for the maintainers); not a person",
      "date": "2026-11-24",
      "note": "Read cat1388/reading.md as French sentences from f.54r to f.66r, checking it against cat1388/decode.txt (the syllable decode) paragraph by paragraph. It builds one coherent despatch: the famine and the loss of the draught animals, the census of the three governments (6356 + 5455 + 1313), the four points to defend numbered 1o-4o, the plan to fall back on Québec and give battle, the requests for battalions, munitions and provisions. Holes are scattered (23 groups, the longest the 10 groups on f.64r) and none leaves a sentence unreadable; a few readings are strained where the groups are kept as written ('par cette représaille j'équivale', 'car poudre, bombes, boulets', 's-in-d-re' read 'moindre'), and seven words are supplied from the sense. Independent outside check found in this review: Francis Parkman, Montcalm and Wolfe (1884), ch. 23, translates the Québec passage of f.62r-62v ('If the English attack Quebec, I shall always hold myself free to go thither myself ... give battle ... again and again') and cites this date for the census of a little over 13,000 men; both agree with this reading. Images not compared group by group in this review. Not a person; I did not make this reading. Replaces the solver-side review of 5 Nov 2026 (Claude Sonnet 5.5, the model that made the reading)."
     },
-    "note": "read_share is the README word measure on cat1388/reading.md (v10_relabel.measure_text), recounted from the file on 6 Dec 2026 after the digit corrections of that day: 2051 words, 14 holes (unread, supplied and restored words), 0.993. Before: 2154 words, 38 holes, 0.983, 24 Nov 2026. The 24 Nov count included the reading's header paragraph (about 100 words and its legend marks); that paragraph is now marked 'Conventions:' and left out. The 5 Nov 2026 figure was a share of cipher groups."
+    "note": "10 Dec 2026: 2,055 read words and seven holes, measured on cat1388/reading.md. All seven previously unplaced number groups are accounted for. Supplied words and marks outside the numerical cipher remain bracketed. read_share is the README word measure on cat1388/reading.md (v10_relabel.measure_text), recounted from the file on 6 Dec 2026 after the digit corrections of that day: 2051 words, 14 holes (unread, supplied and restored words), 0.993. Before: 2154 words, 38 holes, 0.983, 24 Nov 2026. The 24 Nov count included the reading's header paragraph (about 100 words and its legend marks); that paragraph is now marked 'Conventions:' and left out. The 5 Nov 2026 figure was a share of cipher groups."
    },
    {
     "doc": "C",
@@ -767,7 +762,7 @@
    "key/key274.json",
    "key/overrides.json"
   ],
-  "notes": "No control run: the key was found, not recovered from the ciphertext. Brice Dudout's pre-registered validation of his own transcription of the table (0.972 against 0.185 for permuted keys, cat1388/dudout/validation.txt) is recorded as a step. The class is read in part because the letter of 13 Aug 1760 is under the word bar (0.933); the three letters of April 1759 are each read (0.979-0.983).",
+  "notes": "No control run: the key was found, not recovered from the ciphertext. Brice Dudout's pre-registered validation of his own transcription of the table (0.972 against 0.185 for permuted keys, cat1388/dudout/validation.txt) is recorded as a step. The class is read in part because the letter of 13 Aug 1760 is under the word bar (0.927); the April 1759 letters give word shares of 0.997, 0.987 and 0.988.",
   "credits": [
    {
     "who": "contemporary",
@@ -805,7 +800,7 @@
     "who": "minimumnz",
     "role": "verification",
     "date": "2026-12-10",
-    "covers": "139 in three letters and ff. 68v–69r of the April 10 letter",
+    "covers": "139 in three letters and ff. 68v–69r of the April 10 letter; seven previously open groups in the April 8 letter; the three occurrences of 161",
     "note": "With OpenAI Codex. Reconciled Dudout’s reading with both 1757 key tables, the cipher pages and the separately preserved March memorandum.",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1693"
    }
