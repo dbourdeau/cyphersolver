@@ -326,10 +326,13 @@ def one_page(w, c, ent, ctx, shell):
     pio = ctx.get('pioneers', {}).get(w)
     if pio: hon.append(('pioneer', 'Pioneer', f'#{pio} to be credited', f'Among the first ten contributors, by the date of their first direct contribution ({day(first)})'))
     dated_p = A.dated
-    ys = [(pages_by_folder[f]['y'], f) for f in sol_targets if dated_p(pages_by_folder.get(f, {}))]
+    # Oldest solved counts cryptanalysis only: a key recovered here (M.KEY_RECOVERED), not a text read with an existing
+    # key or from an existing decipherment (9 Dec 2026, bdd9f4cb53b; lost in the badge-cabinet rewrite, restored 10 Dec).
+    meth = lambda f: pages_by_folder.get(f, {}).get('method') or ((profiles.get(f) or {}).get('outcome') or {}).get('method')
+    ys = [(pages_by_folder[f]['y'], f) for f in sol_targets if dated_p(pages_by_folder.get(f, {})) and meth(f) in M.KEY_RECOVERED]
     if ys:
         y, f = min(ys)
-        hon.append(('oldest', 'Oldest solved', e(pages_by_folder[f]['year']), 'Oldest solved: ' + plain_title(pages_by_folder[f])))
+        hon.append(('oldest', 'Oldest solved', e(pages_by_folder[f]['year']), 'Oldest key recovered by cryptanalysis: ' + plain_title(pages_by_folder[f])))
     if st['streak'] >= 3: hon.append(('streak', 'Streak', f'{st["streak"]} weeks running', 'Their longest run of consecutive weeks with a direct contribution'))
     # rank card
     if lead:
