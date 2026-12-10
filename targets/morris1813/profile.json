@@ -146,7 +146,7 @@
   {
    "id": "1814-06-21_No17",
    "read": "read",
-   "shelfmark": "NARA RG 59, Despatches from US Ministers to Spain vol. 12, microfilm M31 roll 14 (naId 188606645), frames 0107-0111 ('No 17 duplicate'): nine pages in clear, the date in code on 0107, three coded lines and the coded signature on 0111",
+   "shelfmark": "NARA RG 59, Despatches from US Ministers to Spain vol. 12, microfilm M31 roll 14 (naId 188606645), frames 0107-0111 ('No 17 duplicate'): nine pages in clear, the date in code on 0107, three coded lines and the coded signature on 0111; triplicate on frames 0102-0106, interlinear heading and closing",
    "date": "21 June 1814",
    "year": 1814,
    "country": "United States",
@@ -159,9 +159,9 @@
    "cleartext_in_document": "mostly clear",
    "plaintext": {
     "location": [
-     "none"
+     "interlinear"
     ],
-    "source": "No contemporary decipherment on the frame. The clear text of the letter is not transcribed here."
+    "source": "Ordinary handwriting above the coded heading on frame 0102 and the entire coded closing and signature on 0106. Both belong to No. 17 Triplicate. See triplicate_interlinear.txt in the No. 17 folder."
    },
    "length": {
     "tokens": 53,
@@ -172,9 +172,9 @@
    },
    "transcription": {
     "by": "llm from images",
-    "source": "NARA M31 roll 14 frame 0111 (full-resolution crop); the coded heading on 0107 at reduced size",
+    "source": "NARA M31 roll 14 frame 0111 (full-resolution crop); the coded heading on 0107 at reduced size; the duplicate heading was subsequently checked at full resolution and the triplicate transcribed separately from 0102 and 0106",
     "image_quality": "good",
-    "notes": "Transcribed 12 Nov 2026 at the integration of PR #415, before decoding. One reader. The third digit of one group is blotted (1310 or 1320). Groups counted with beling/scripts/decode650.py (heading, body and signature)."
+    "notes": "Transcribed 12 Nov 2026 at the integration of PR #415, before decoding. One reader. The third digit of one group is blotted (1310 or 1320). Groups counted with beling/scripts/decode650.py (heading, body and signature). Frame 0106 gives 1310 clearly."
    }
   },
   {
@@ -604,7 +604,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "partial",
-   "where": "Clerks' decipherments on other copies: No. 24 (frame 0196), No. 25 (frame 0174), the Cevallos note (frames 0169-0170), and the letter of 24 March 1815 (frames 0206-0207, compared at disputed places on 11 Dec 2026). None on the frames of Nos. 17, 18, 19 and 28 or on frame 0039, whose text has clear copies (M37 roll 2 frames 395-396; M31 roll 14 frames 0059-0060). H. L. Dufour Woolfley, A Quaker Goes to Spain (2013), quotes coded passages of 4 and 11 April 1814 (Ebook Central p. 78) and parts of Nos. 18, 19 and 24 (pp. 98-99, 100, 106); all found after the readings; the page references were not checked at integration. W. R. Manning (1925) vol. 3 searched: none found. Papers of James Monroe vol. 7 searched by Google Books snippets only (catalogue vetting, 3 Nov 2026: 20 September 1814 and 12 May 1815 not printed there as far as snippets show). American State Papers, Foreign Relations, not searched beyond two web searches on 12 Nov 2026. The Anthony Morris Family Papers at the Historical Society of Pennsylvania (2018-A) not seen. Claiborne's three letters (claiborne/): Jacob Wagner's decipherments stand between the lines and are printed in the Papers of James Madison, Secretary of State series, with the note 'State Department code; key not found' (by the contributor's record and search snippets; Founders Online was not opened); known before the work and used as the plaintext.",
+   "where": "Clerks' decipherments on other copies: No. 17 (frames 0102, 0106), No. 24 (frame 0196), No. 25 (frame 0174), the Cevallos note (frames 0169-0170), and the letter of 24 March 1815 (frames 0206-0207, compared at disputed places on 11 Dec 2026). None on the frames of Nos. 18, 19 and 28 or on frame 0039, whose text has clear copies (M37 roll 2 frames 395-396; M31 roll 14 frames 0059-0060). H. L. Dufour Woolfley, A Quaker Goes to Spain (2013), quotes coded passages of 4 and 11 April 1814 (Ebook Central p. 78) and parts of Nos. 18, 19 and 24 (pp. 98-99, 100, 106); all found after the readings; the page references were not checked at integration. W. R. Manning (1925) vol. 3 searched: none found. Papers of James Monroe vol. 7 searched by Google Books snippets only (catalogue vetting, 3 Nov 2026: 20 September 1814 and 12 May 1815 not printed there as far as snippets show). American State Papers, Foreign Relations, not searched beyond two web searches on 12 Nov 2026. The Anthony Morris Family Papers at the Historical Society of Pennsylvania (2018-A) not seen. Claiborne's three letters (claiborne/): Jacob Wagner's decipherments stand between the lines and are printed in the Papers of James Madison, Secretary of State series, with the note 'State Department code; key not found' (by the contributor's record and search snippets; Founders Online was not opened); known before the work and used as the plaintext.",
    "found": "after reading",
    "used": true
   },
@@ -996,6 +996,12 @@
    "kind": "verification",
    "what": "Compared Nos. 19 and 28 on five frames. For cautiously, 515 (cause) minus two letters gives cau before ti-ous-ly. For actual, 1150 in October and 1151/1153 in May each differ by one digit from 1154 (val, with U/V equivalence). The bounded key and dictionary searches yield these words alone. See beling/letters/1814-10-27_No19/october_may_checks.md.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "Located No. 17 Triplicate on 0102–0106. On 0106 the annotator gives present for a clear 1310, and prudent for pr + ved less e (vd = ud) + ent. March’s gloss loudly on 0207 confirms the same marked syllable. The heading and 53 groups were collated against the duplicate.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -1008,7 +1014,7 @@
    "key extended or corrected"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "Over the thirteen texts worked: 2,610 coded words in the readings, 35 of them holes (word_share.py for the twelve letters in beling/letters/, 2,260 words and 25 holes, and the same rule by hand for frame 0039: 350 words, 10 holes). A hole is an unread group, a guessed [?word] or a word with supplied letters. The 11 Dec 2026 collation of No. 27 resolved 14 of the 62 holes recorded on 22 Nov. The two Spanish enclosures of Erving’s December dispatch resolved six more for the Cevallos note. The No. 24 clerk and the explanation of 842.145[3] resolved four further places in Nos. 18 and 24. Expanding the bracketed country name added one counted word. The manuscript and key checks for cautiously and both occurrences of actual resolved three more holes in Nos. 19 and 28. Since 22 Nov 2026 three one-digit slips seen on the film are counted as read under the one-digit rule (No. 13 sour{+ce}, vis{+it}; No. 24 {+Si}r; before that 65 holes, 0.975). Since 14 Nov 2026 the sign 370 is counted as punctuation, neither word nor hole (22 places; before that 2,631 words, 87 holes, 0.967). This is a share of words, not of groups, and it does not cover the other coded frames of the roll, which are further copies or carry a clerk's decipherment and were not worked here.",
+  "fraction_read_source": "Over the thirteen texts worked: 2,610 coded words in the readings, 33 of them holes (word_share.py for the twelve letters in beling/letters/, 2,260 words and 23 holes, and the same rule by hand for frame 0039: 350 words, 10 holes). A hole is an unread group, a guessed [?word] or a word with supplied letters. The 11 Dec 2026 collation of No. 27 resolved 14 of the 62 holes recorded on 22 Nov. The two Spanish enclosures of Erving’s December dispatch resolved six more for the Cevallos note. The No. 24 clerk and the explanation of 842.145[3] resolved four further places in Nos. 18 and 24. Expanding the bracketed country name added one counted word. The manuscript and key checks for cautiously and both occurrences of actual resolved three more holes in Nos. 19 and 28. No. 17 Triplicate resolves two more on frame 0106. Since 22 Nov 2026 three one-digit slips seen on the film are counted as read under the one-digit rule (No. 13 sour{+ce}, vis{+it}; No. 24 {+Si}r; before that 65 holes, 0.975). Since 14 Nov 2026 the sign 370 is counted as punctuation, neither word nor hole (22 places; before that 2,631 words, 87 holes, 0.967). This is a share of words, not of groups, and it does not cover the other coded frames of the roll, which are further copies or carry a clerk's decipherment and were not worked here.",
   "fraction_read": 0.987,
   "parts": [
    {
@@ -1045,7 +1051,7 @@
     "label": "No. 17 (21 June 1814): the three coded lines on frame 0111",
     "method": "read after matching with key from external sources",
     "extent": "complete",
-    "basis": "53 groups; one sentence, two words inferred (34 cipher words, 2 holes, 0.941); read under the short-text floor (owner's decision, 23 Nov 2026)"
+    "basis": "53 groups including heading and signature. Triplicate 0102/0106 supplies an interlinear decipherment. 34/34 coded words supported, previously 32/34."
    },
    {
     "label": "Claiborne to Madison, 24 Oct 1805, 13 Jan and 25 Nov 1806 (NARA T260 rolls 7-8; claiborne/): the same reversed-block numbering; in progress",
@@ -1202,7 +1208,7 @@
     "who": "minimumnz",
     "role": "verification",
     "date": "2026-12-11",
-    "note": "Collation with the contemporary decipherment of No. 27 on frames 0206-0207, with OpenAI Codex. Compared two Spanish copies and their period translations with the coded Cevallos note of 20 November 1814. Rechecked the No. 24 clerk, accounted for the three occurrences of relative, and identified the commanders in the Spanish army list. Compared the October and May digits with the two halves of the surviving key."
+    "note": "Collation with the contemporary decipherment of No. 27 on frames 0206-0207, with OpenAI Codex. Compared two Spanish copies and their period translations with the coded Cevallos note of 20 November 1814. Rechecked the No. 24 clerk, accounted for the three occurrences of relative, and identified the commanders in the Spanish army list. Compared the October and May digits with the two halves of the surviving key. Located and collated the interlinear triplicate of No. 17."
    }
   ],
   "gaps": [
@@ -1212,14 +1218,9 @@
     "detail": "its meaning as punctuation is settled: on both halves of the code sheet (NARA M97 roll 13 frames 1056 and 1057, seen 14 Nov 2026) it is the last entry of the list of punctuation marks, and it is not counted as a word. The mark itself, a small S-like sign with a second curl under it, like a section sign, cannot be named with certainty on the bitonal film; Weber's print of WE028 was not seen"
    },
    {
-    "item": "words where Morris's group does not give the word wanted, read from context and counted as holes: 1569 for United States (No. 26), 131 for re (No. 18), 1457, 1040, 780.400.35 (No. 18), 209.13, 572.1101 (No. 19), 1159 (No. 17), and the inferred words of the PR #200 letters and frame 0039",
+    "item": "words where Morris's group does not give the word wanted, read from context and counted as holes: 1569 for United States (No. 26), 131 for re (No. 18), 1457, 1040, 780.400.35 (No. 18), 209.13, 572.1101 (No. 19), and the inferred words of the PR #200 letters and frame 0039",
     "blocker": "open-codes",
     "detail": "the key sheet is complete for these numbers; they are slips or private usages of the writer, and each needs another occurrence or a clear copy to settle"
-   },
-   {
-    "item": "one blotted group on frame 0111 (1310 or 1320)",
-    "blocker": "illegible",
-    "detail": "the figures cannot be distinguished on the film"
    },
    {
     "item": "Anthony Morris Family Papers, Historical Society of Pennsylvania, Collection 2018-A: copybook of letters 1813-1816",
@@ -1326,18 +1327,18 @@
     "reading": "beling/letters/1814-06-21_No17/reading.txt",
     "language": "en",
     "state": "read",
-    "read_share": 0.941,
-    "floor_used": true,
+    "read_share": 1.0,
     "cipher_words": 34,
-    "holes": 2,
-    "note": "Read under the short-text floor (README Conventions, 19 Nov 2026; owner's decision of 23 Nov 2026 on PR #901): 34 cipher words, 2 holes ([?present], [?prudent]), 0.941. Under 95%, but a text of fewer than 40 cipher words with at most 2 holes counts as read. The two inferred words stay marked and stay in the gaps.",
+    "holes": 0,
+    "note": "34 of 34 cipher words read. The two places previously inferred are confirmed by the interlinear on 0106. The short-text exception used in November is no longer needed.",
     "reading_review": {
      "grade": "A",
      "by": "integration review of PR #415 (a model reading, not a person)",
      "date": "2026-11-12",
      "note": "One sentence, coherent; two words inferred (a blotted group and a syllable that misfits). Transcribed and read by the same reviewer on 12 Nov 2026. With the sign 370 no longer counted (14 Nov 2026) two of 34 coded words are holes, 0.941: still under the 95% bar. 24 Nov 2026: state set to read by the short-text floor (34 cipher words, 2 holes; owner's decision of 23 Nov 2026); the sentence was not read again and the frame not re-opened."
     },
-    "summary": "After nine pages in clear on the king's return, Morris ends in code: in this unexpected state of things he thinks it best to stay quiet until he hears from Monroe."
+    "summary": "After nine pages in clear on the king's return, Morris ends in code: in this unexpected state of things he thinks it best to stay quiet until he hears from Monroe.",
+    "contemporary": "beling/letters/1814-06-21_No17/triplicate_interlinear.txt"
    },
    {
     "doc": "1814-09-20_No18",

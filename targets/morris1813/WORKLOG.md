@@ -11,3 +11,5 @@
 - 2026-12-11. Rechecked the two contested words in No. 24 on frame 0196 right. Tested every single-letter withdrawal from June against the clerk’s ending, checked the identical marked pair at both September sites, and identified both officers in the 3 December Madrid troop lists. The spellings of the two cipher names remain as transcribed. [Images, exact groups and historical order](beling/letters/1814-12-30_No24/december_checks.md).
 
 - 11 Dec 2026 (minimumnz with OpenAI Codex). Compared the three October copies and two May copies with both halves of WE028. Tested every one-substitution neighbour of 575 with two withdrawals, and neighbours of 1150/1151/1153 after act. The dictionary controls gave only cautiously and actual. Approbation lacks a digit and carefully still has more than one difficulty. Three gaps resolved, 35 remain across the thirteen texts.
+
+- 11 Dec 2026 (minimumnz with OpenAI Codex). Located the interlinear triplicate of No. 17 on 0102 and 0106. Collated the blotted 1310 and the marked 1159 against 0111, the U/V column and the March gloss loudly on 0207. Both June conjectures are confirmed.
