@@ -1,0 +1,242 @@
+# The 洪 (Hong) book of 1902, partial: values recovered from catalogue 7150 (Sheng Xuanhuai, 27-28 Jan 1909) aligned with its print in 愚齋存稿 卷23 附 電奏補遺 (1939). Andrew Beling, with AI agents, 9 Dec 2026. See README.md.
+# character: the frozen H1 value (frozen/H1_hong_key.tsv), or the H1r value (data/H1r_hong_key.tsv). source_7150: every place the round-2 alignment gave this code, with the printed character there.
+# upstream: the value and grade in ../key.tsv (C fixed by a parallel text, P probable, U open), for comparison only. order: "out of place" when both code neighbours in H1 share a radical this character lacks (tests_2026-12-09/results/t2_order.json).
+# after_test: the value proposed after the tests by a one-for-one re-alignment (data/corrections_after_test.tsv); not tested. "open" and "withdrawn" mean H1's value should not be used.
+code	character	layer	source_7150	check	upstream	compare	order	after_test	after_test_basis
+0001	一	H1-A (frozen)	04/44 r5 c3 一; 04/45 r12 c2 一; 05/1 r9 c5 去; 05/1 r10 c2 增; 05/1 r11 c5 一	3 occurrence(s) in 7150; confirmed by the settled transcription; collision dropped: 增,去	一 (C)	same			
+0002	丁	H1-A (frozen)	04/44 r12 c1 丁; 05/2 r3 c8 丁	2 occurrence(s) in 7150; confirmed by the settled transcription					
+0003	七	H1-B (frozen)	04/45 r8 c5 七	1 occurrence(s) in 7150; confirmed by the settled transcription					
+0004	三	H1-A (frozen)	04/45 r12 c7 三; 05/1 r12 c5 三; 05/1 r13 c8 三	3 occurrence(s) in 7150; confirmed by the settled transcription	三 (C)	same			
+0005	球	H1-B (frozen)	04/44 r5 c6 上; 04/46 r13 c2 球	1 occurrence(s) in 7150; confirmed by the settled transcription; collision dropped: 上; DOUBTFUL: in 上海 (7150 p. 44 row 5) the print has 上; H1 keeps 球 from one misaligned place			out of place	上	上 at both places (上海; 地球上), as the cold check of 9 Dec 2026 found. Order: 一.2 among 一 0001, 丁 0002, 七 0003, 三 0004.
+0009	不	H1-A (frozen)	04/45 r5 c1 不; 04/45 r7 c3 不; 05/1 r4 c4 不; 05/1 r7 c8 不; 05/1 r8 c8 不	5 occurrence(s) in 7150; confirmed by the settled transcription					
+0024	主	H1-B (frozen)	04/45 r2 c1 主	1 occurrence(s) in 7150; confirmed by the settled transcription	主 (C)	same			
+0033	事	H1-B (frozen)	05/1 r2 c8 事	1 occurrence(s) in 7150; confirmed by the settled transcription					
+0044	之	H1-A (frozen)	04/44 r11 c2 之; 04/45 r13 c5 之; 05/1 r2 c2 之; 05/2 r4 c8 之	4 occurrence(s) in 7150; confirmed by the settled transcription	之 (P)	same			
+0051	乘	H1-B (frozen)	05/1 r2 c4 乘	1 occurrence(s) in 7150; confirmed by the settled transcription					
+0075	中	H1-A (frozen)	04/45 r1 c2 中; 04/46 r12 c5 中; 05/1 r5 c1 中	3 occurrence(s) in 7150; confirmed by the settled transcription					
+0083	參	H1-B (frozen)	04/44 r11 c7 參	1 occurrence(s) in 7150; confirmed by the settled transcription	參 (C)	same			
+0125	出	H1-A (frozen)	04/44 r13 c2 出; 05/1 r3 c1 出	2 occurrence(s) in 7150; confirmed by the settled transcription					
+0144	遽	H1-B (frozen)	04/46 r8 c5 亦; 05/2 r2 c2 遽	1 occurrence(s) in 7150; confirmed by the settled transcription; DOUBTFUL: aligned to 亦 at part 04 p. 46 row 8 (亦允行); 遽 rests on one place	允 (C)	differs		允	Print 德法亦允行 and 雖未必遽允然: after re-alignment 0144 stands on 允 at both places. Order: 儿.2 before 先 0148 (儿.4) and 充 0150 (儿.4). Upstream (C) has 允.
+0150	充	H1-B (frozen)	04/44 r8 c8 充	1 occurrence(s) in 7150; confirmed by the settled transcription					
+0153	—	after test (not tested)	04/46 r10 c1 -					免	Cold check (10 Dec 2026), after the tests. Print 實行免釐辦法此次開會; cipher 1376 5511 0153 0231 6756 2379 2933 2772 7086 3493: one for one; the round-2 alignment skipped 0153. Order: 儿.5 after 先 0148 and 充 0150 (儿.4).
+0161	又	H1-B (frozen)	05/1 r3 c4 又	1 occurrence(s) in 7150; confirmed by the settled transcription					
+0181	卮	H1-B (frozen)	05/1 r9 c8 卮	1 occurrence(s) in 7150; confirmed by the settled transcription					
+0183	—	after test (not tested)	05/2 r6 c4 -		及 (C)	upstream only here		及	Same stretch (cold check). Upstream has 及 = 0183 (C).
+0213	公	H1-B (frozen)	05/1 r6 c3 公	1 occurrence(s) in 7150; confirmed by the settled transcription	公 (C)	same			
+0231	免	H1-B (frozen)	04/46 r10 c2 免	1 occurrence(s) in 7150; confirmed by the settled transcription				釐	Same stretch (cold check). 釐 (里 166) does not fit the code order here (between 共 0215 and 0240/0440); left as the print gives it, flagged.
+0240	優	H1-B (frozen)	04/46 r12 c2 優	1 occurrence(s) in 7150; not confirmed: group unsettled in the second transcription	其 (P)	differs		withdrawn	Same stretch: this group is 厚. Reader B read 0240, reader D and the blind helper 0440 (the writer's open 4), the cold check's helper 0140 or 0240. If 0240, 厚 = 0240 and telegram 331 reads 以答厚意; if 0440, 0240 stays unknown here and upstream 其 (P) is untouched. Open on this image.
+0299	到	H1-A (frozen)	04/44 r7 c2 到; 04/45 r4 c1 到	2 occurrence(s) in 7150; confirmed by the settled transcription	到 (P)	same			
+0345	漏	H1-A (frozen)	05/1 r9 c7 漏; 05/1 r10 c4 漏	2 occurrence(s) in 7150; confirmed by the settled transcription					
+0347	—	after test (not tested)	05/2 r5 c4 -					即	Cold check. Print 可否即請電飭南洋大臣及所派各員; cipher 0738 0765 0347 6853 6981 7620 0701 2397 1211 5331 0183 1907 2420 0757 0812: one for one; the round-2 alignment skipped 0347 and 0183.
+0348	債	H1-B (frozen)	04/46 r5 c3 債	1 occurrence(s) in 7150; confirmed by the settled transcription					
+0371	人	H1-A (frozen)	04/44 r7 c1 人; 04/45 r2 c2 人; 04/45 r3 c3 人	3 occurrence(s) in 7150; confirmed by the settled transcription					
+0385	他	H1-B (frozen)	04/46 r3 c2 他	1 occurrence(s) in 7150; confirmed by the settled transcription					
+0388	—	after test (not tested)	05/2 r8 c2 請		代 (P)	upstream only here		代	Same stretch (cold check). Read 0388 by reader B, 0384 by reader D. Upstream has 代 = 0388 (P). Order: 人.3 beside 他 0385 (人.3).
+0392	以	H1-A (frozen)	04/44 r10 c3 以; 04/45 r6 c1 以; 05/1 r1 c1 以; 05/2 r4 c3 以	4 occurrence(s) in 7150; confirmed by the settled transcription	以 (P)	same			
+0401	—	after test (not tested)	05/2 r7 c5 -					伏	Cold check. Print 相機辦理伏候聖裁請代奏, then the signature 宣懷 (1343 3744, as in 宣懷答以 at 04/45 r5); cipher 4030 3259 6756 4154 0401 0508 5490 4875 6853 0388 1227 1343 3744: one for one; the round-2 alignment skipped 0401. Order: 人.4 between 他 0385 (人.3) and 但 0419 (人.5).
+0419	—	after test (not tested)	04/46 r8 c7 行					但	Same stretch. Order: 人.5 beside 何 0421 (人.5).
+0421	何	H1-A (frozen)	04/45 r2 c4 何; 04/46 r4 c7 何	2 occurrence(s) in 7150; confirmed by the settled transcription					
+0426	似	H1-B (frozen)	05/1 r10 c5 似	1 occurrence(s) in 7150; confirmed by the settled transcription					
+0441	德	H1-B (frozen)	04/46 r8 c3 德	1 occurrence(s) in 7150; confirmed by the settled transcription			out of place	open	Written 0441 (closed 4s; readers B, D, helper agree). It is 德 or 法 by the print; upstream has 德 = 1441 (C, 布倫德), which a one-part code cannot repeat; 法 (水) does not fit the 人 block around 0441. Left open.
+0456	來	H1-A (frozen)	04/44 r8 c7 來; 04/44 r12 c4 來; 05/1 r6 c6 來; 05/1 r12 c7 來	4 occurrence(s) in 7150; confirmed by the settled transcription					
+0469	係	H1-A (frozen)	04/46 r11 c4 係; 05/1 r12 c1 係	2 occurrence(s) in 7150; confirmed by the settled transcription					
+0474	後	H1-B (frozen)	04/45 r13 c1 後	1 occurrence(s) in 7150; confirmed by the settled transcription			out of place		
+0508	伏	H1-B (frozen)	05/2 r7 c6 伏	1 occurrence(s) in 7150; confirmed by the settled transcription				候	Same stretch (cold check). Order: 人.8 beside 倫 0517 (人.8, upstream).
+0532	偷	H1-B (frozen)	04/46 r2 c7 偷	1 occurrence(s) in 7150; confirmed by the settled transcription					
+0553	催	H1-B (frozen)	05/1 r2 c6 催	1 occurrence(s) in 7150; not confirmed: group unsettled in the second transcription					
+0589	心	H1-B (frozen)	04/46 r12 c1 心	1 occurrence(s) in 7150; confirmed by the settled transcription; DOUBTFUL: one place; at part 04 p. 44 row 8 (助我之心) both readers read 3?51/3?71 for 心			out of place	優	Same stretch. Order: 人.15 beside 儘 0590 (人.14).
+0590	儘	H1-B (frozen)	04/45 r2 c7 儘	1 occurrence(s) in 7150; confirmed by the settled transcription					
+0602	加	H1-A (frozen)	04/46 r6 c2 加; 04/46 r7 c3 加; 05/1 r1 c2 加; 05/1 r4 c7 加; 05/1 r8 c2 加	5 occurrence(s) in 7150; confirmed by the settled transcription					
+0610	助	H1-A (frozen)	04/44 r10 c8 助; 04/45 r1 c1 助	2 occurrence(s) in 7150; confirmed by the settled transcription	助 (P)	same			
+0624	動	H1-B (frozen)	04/44 r10 c5 動	1 occurrence(s) in 7150; confirmed by the settled transcription					
+0664	准	H1-B (frozen)	04/45 r13 c7 准	1 occurrence(s) in 7150; confirmed by the settled transcription					
+0674	外	H1-B (frozen)	05/2 r2 c6 外	1 occurrence(s) in 7150; confirmed by the settled transcription				交	Same stretch. Order: 亠.4 beside 亦 0676 and 京 0678.
+0676	法	H1-B (frozen)	04/45 r7 c8 亦; 04/46 r8 c4 法	1 occurrence(s) in 7150; confirmed by the settled transcription; collision dropped: 亦; DOUBTFUL: aligned to 亦 in 7150 (part 04 p. 45 row 7)				亦	Stretch 0441 0676 0144 5511 0419 2774 6726 8091 = 德(or 法) 亦 允 行 但 欲 邀 齊; print 德法亦允行但欲邀齊 has one character more (法 or 德 not coded). Order: 亠.4 beside 京 0678 (亠.6, upstream) and 交 0674.
+0691	十	H1-A (frozen)	04/45 r9 c5 十; 04/46 r7 c8 十	2 occurrence(s) in 7150; confirmed by the settled transcription					
+0701	飭	H1-B (frozen)	05/2 r5 c8 飭	1 occurrence(s) in 7150; confirmed by the settled transcription				南	Same stretch (cold check).
+0711	二	H1-B (frozen)	04/46 r8 c1 二	1 occurrence(s) in 7150; confirmed by the settled transcription	二 (C)	same			
+0714	五	H1-B (frozen)	04/46 r8 c2 五	1 occurrence(s) in 7150; confirmed by the settled transcription					
+0715	云	H1-B (frozen)	04/44 r12 c7 云	1 occurrence(s) in 7150; confirmed by the settled transcription					
+0731	口	H1-B (frozen)	04/46 r7 c6 口	1 occurrence(s) in 7150; confirmed by the settled transcription					
+0733	只	H1-B (frozen)	05/1 r5 c3 只	1 occurrence(s) in 7150; confirmed by the settled transcription					
+0738	可	H1-A (frozen)	04/45 r2 c8 可; 04/45 r3 c7 可; 04/45 r5 c2 可; 04/46 r2 c2 可; 05/1 r10 c6 可; 05/1 r13 c4 可; 05/2 r3 c1 可; 05/2 r5 c2 可	8 occurrence(s) in 7150; confirmed by the settled transcription					
+0751	各	H1-A (frozen)	04/44 r6 c5 各; 04/44 r10 c6 各; 04/44 r13 c4 各; 04/45 r4 c2 各; 04/46 r9 c3 各; 04/46 r11 c5 各; 05/1 r3 c6 各	7 occurrence(s) in 7150; confirmed by the settled transcription	各 (C)	same			
+0752	名	H1-B (frozen)	04/46 r13 c6 名	1 occurrence(s) in 7150; confirmed by the settled transcription					
+0754	同	H1-B (frozen)	05/1 r5 c7 同	1 occurrence(s) in 7150; confirmed by the settled transcription					
+0765	否	H1-A (frozen)	04/45 r11 c3 否; 05/2 r5 c3 否	2 occurrence(s) in 7150; confirmed by the settled transcription					
+0812	員	H1-B (frozen)	05/2 r6 c8 員	1 occurrence(s) in 7150; confirmed by the settled transcription					
+0839	商	H1-A (frozen)	04/45 r11 c4 商; 04/46 r5 c8 商	2 occurrence(s) in 7150; confirmed by the settled transcription					
+0948	或	H1-B (frozen)	04/45 r12 c6 或	1 occurrence(s) in 7150; confirmed by the settled transcription					
+0949	強	H1-B (frozen)	04/44 r5 c1 強	1 occurrence(s) in 7150; confirmed by the settled transcription					
+1026	將	H1-A (frozen)	04/46 r4 c6 將; 05/1 r6 c5 將	2 occurrence(s) in 7150; confirmed by the settled transcription	多 (P)	differs			
+1031	對	H1-B (frozen)	04/45 r3 c1 對	1 occurrence(s) in 7150; confirmed by the settled transcription					
+1074	如	H1-B (frozen)	04/45 r10 c1 如	1 occurrence(s) in 7150; confirmed by the settled transcription					
+1077	好	H1-B (frozen)	04/44 r7 c6 好	1 occurrence(s) in 7150; confirmed by the settled transcription					
+1121	土	H1-B (frozen)	04/45 r7 c6 土	1 occurrence(s) in 7150; not confirmed: group unsettled in the second transcription					
+1175	院	H1-B (frozen)	04/45 r4 c7 院	1 occurrence(s) in 7150; confirmed by the settled transcription					
+1180	進	H1-B (frozen)	04/46 r4 c4 進	1 occurrence(s) in 7150; confirmed by the settled transcription					
+1211	大	H1-A (frozen)	04/44 r7 c5 大; 04/44 r8 c5 大; 04/46 r13 c5 大; 05/1 r7 c3 大; 05/1 r11 c1 大; 05/2 r6 c2 大	6 occurrence(s) in 7150; confirmed by the settled transcription					
+1218	失	H1-B (frozen)	04/45 r5 c3 失	1 occurrence(s) in 7150; confirmed by the settled transcription					
+1225	奉	H1-B (frozen)	04/45 r9 c1 奉	1 occurrence(s) in 7150; confirmed by the settled transcription					
+1227	代	H1-B (frozen)	05/2 r8 c3 代	1 occurrence(s) in 7150; confirmed by the settled transcription				奏	Same stretch (cold check). Order: 大.6 after 大 1211.
+1253	年	H1-A (frozen)	04/45 r9 c6 年; 04/45 r12 c8 年	2 occurrence(s) in 7150; confirmed by the settled transcription					
+1272	府	H1-B (frozen)	04/45 r4 c5 府	1 occurrence(s) in 7150; confirmed by the settled transcription					
+1332	官	H1-A (frozen)	04/46 r1 c1 官; 04/46 r1 c3 官	2 occurrence(s) in 7150; confirmed by the settled transcription					
+1334	定	H1-B (frozen)	04/46 r7 c2 定	1 occurrence(s) in 7150; confirmed by the settled transcription	定 (C)	same			
+1343	宣	H1-A (frozen)	04/45 r3 c4 宣; 04/45 r5 c6 宣; 05/2 r8 c4 奏	2 occurrence(s) in 7150; confirmed by the settled transcription; collision dropped: 奏; DOUBTFUL: aligned to 奏 at part 05 p. 2 row 8					
+1347	家	H1-A (frozen)	04/44 r12 c2 家; 05/2 r4 c1 家	2 occurrence(s) in 7150; confirmed by the settled transcription					
+1353	宗	H1-B (frozen)	04/45 r2 c5 宗	1 occurrence(s) in 7150; confirmed by the settled transcription					
+1358	總	H1-B (frozen)	05/2 r3 c5 總	1 occurrence(s) in 7150; confirmed by the settled transcription			out of place	宜	Same stretch (cold check). Order: 宀.5 beside 宗 1353 (宀.5) and before 實 1376 (宀.11).
+1376	實	H1-A (frozen)	04/45 r6 c8 實; 04/46 r5 c6 實; 04/46 r9 c7 實	3 occurrence(s) in 7150; confirmed by the settled transcription					
+1392	少	H1-B (frozen)	04/46 r3 c8 少	1 occurrence(s) in 7150; confirmed by the settled transcription					
+1402	律	H1-B (frozen)	04/45 r12 c3 律	1 occurrence(s) in 7150; not confirmed: group unsettled in the second transcription					
+1453	布	H1-B (frozen)	04/45 r3 c5 布	1 occurrence(s) in 7150; confirmed by the settled transcription					
+1462	尤	H1-B (frozen)	04/44 r10 c1 尤	1 occurrence(s) in 7150; confirmed by the settled transcription					
+1472	廷	H1-B (frozen)	04/44 r8 c2 廷	1 occurrence(s) in 7150; confirmed by the settled transcription					
+1672	—	after test (not tested)	05/2 r2 c5 辦					外	Same stretch.
+1682	已	H1-A (frozen)	04/45 r6 c7 已; 04/45 r8 c7 已; 04/46 r6 c8 已; 05/1 r1 c4 已	4 occurrence(s) in 7150; confirmed by the settled transcription					
+1695	因	H1-B (frozen)	05/1 r3 c3 因	1 occurrence(s) in 7150; confirmed by the settled transcription					
+1696	政	H1-B (frozen)	04/44 r4 c4 政	1 occurrence(s) in 7150; not confirmed: group unsettled in the second transcription			out of place		
+1709	國	H1-A (frozen)	04/44 r6 c6 國; 04/44 r10 c7 國; 04/44 r11 c6 國; 04/44 r13 c5 國; 04/45 r1 c3 國; 04/45 r4 c3 國; 04/45 r6 c5 國; 04/45 r11 c7 國; 04/46 r3 c3 國; 04/46 r9 c4 國; 04/46 r11 c6 國; 04/46 r12 c6 國; 05/1 r3 c7 國; 05/1 r5 c2 國; 05/1 r8 c6 國; 05/1 r12 c6 國; 05/1 r13 c2 國; 05/2 r1 c1 國	18 occurrence(s) in 7150; confirmed by the settled transcription	國 (C)	same			
+1721	土	H1r (rebuilt, not tested)	04/45 r10 c3 土	added when H1 was re-derived from the settled transcription (replaces a one-digit misreading in H1)					
+1730	—	after test (not tested)	04/46 r12 c8 -					地	Print 為地球上絕大名譽 (8 characters); cipher 2965 1730 3149 0005 2872 5180 1211 0752 6935 (9 groups): 2872, 收 at two other places in 7150, has no counterpart in the print (a word the telegram has and the print lacks); the rest is one for one. The round-2 alignment skipped 1730. Order: 土.3 before 均 1734 (土.4, upstream).
+1734	均	H1-B (frozen)	04/44 r6 c7 均	1 occurrence(s) in 7150; confirmed by the settled transcription	均 (C)	same			
+1810	場	H1-B (frozen)	05/1 r7 c6 場	1 occurrence(s) in 7150; confirmed by the settled transcription					
+1907	及	H1-B (frozen)	05/2 r6 c5 及	1 occurrence(s) in 7150; confirmed by the settled transcription				所	Same stretch (cold check).
+1946	我	H1-A (frozen)	04/44 r11 c1 我; 04/46 r12 c4 我	2 occurrence(s) in 7150; confirmed by the settled transcription					
+1950	成	H1-A (frozen)	05/1 r2 c1 成; 05/1 r13 c6 成	2 occurrence(s) in 7150; confirmed by the settled transcription					
+2015	抽	H1-B (frozen)	05/1 r5 c8 抽	1 occurrence(s) in 7150; confirmed by the settled transcription					
+2019	抵	H1-B (frozen)	04/46 r4 c8 抵	1 occurrence(s) in 7150; confirmed by the settled transcription					
+2049	按	H1-B (frozen)	04/45 r13 c2 按	1 occurrence(s) in 7150; confirmed by the settled transcription					
+2121	提	H1-A (frozen)	04/45 r10 c6 提; 04/45 r12 c4 提; 05/1 r11 c4 提; 05/2 r3 c6 提	4 occurrence(s) in 7150; confirmed by the settled transcription	提 (C)	same			
+2215	操	H1-B (frozen)	04/46 r2 c3 操	1 occurrence(s) in 7150; confirmed by the settled transcription					
+2221	據	H1-B (frozen)	04/44 r12 c6 據	1 occurrence(s) in 7150; confirmed by the settled transcription					
+2225	擬	H1-B (frozen)	04/46 r5 c4 擬	1 occurrence(s) in 7150; confirmed by the settled transcription					
+2324	決	H1-B (frozen)	04/45 r7 c2 決	1 occurrence(s) in 7150; not confirmed: group unsettled in the second transcription				open	The one 決 group of 7150 is hard to read: reader B 2324, reader D 2824, the two blind helpers 28?4 and 2324 (2328 is only an alternative). Its second figure is 3 or 8, its last 4 or 8. Whether 決 is 2324 or 2328 is open here; it does not decide 2228 against 2328 in telegram 331 (cold check, 10 Dec 2026).
+2328	決	H1r (rebuilt, not tested)	settled transcription of 7150, see data/corrections_after_test.tsv	added when H1 was re-derived from the settled transcription (replaces a one-digit misreading in H1)				open	Same group: H1r took 2328 from the readers' alternatives. Open (cold check).
+2379	—	after test (not tested)	04/46 r10 c4 法					法	Same stretch (cold check). Order: 水.5 before 洋 2397 (水.6) in the 水 block.
+2397	洋	H1-A (frozen)	04/45 r9 c3 洋; 04/45 r11 c8 洋; 04/46 r4 c1 洋; 04/46 r5 c2 洋; 05/2 r6 c1 洋	5 occurrence(s) in 7150; confirmed by the settled transcription					
+2410	派	H1-B (frozen)	04/44 r8 c4 派	1 occurrence(s) in 7150; confirmed by the settled transcription					
+2420	所	H1-B (frozen)	05/2 r6 c6 所	1 occurrence(s) in 7150; confirmed by the settled transcription			out of place	派	Same stretch (cold check). Order: 水.6 between 派 2410 (H1, 04/44 r8 c4) and 海 2447; a one-part code gives 派 one code, so 2410 or 2420 is a misreading. Open which.
+2447	海	H1-B (frozen)	04/44 r5 c7 海	1 occurrence(s) in 7150; confirmed by the settled transcription					
+2497	減	H1-A (frozen)	04/45 r9 c8 減; 04/45 r13 c4 減	2 occurrence(s) in 7150; confirmed by the settled transcription					
+2659	激	H1-B (frozen)	04/44 r10 c4 激	1 occurrence(s) in 7150; confirmed by the settled transcription					
+2772	次	H1-B (frozen)	04/46 r10 c6 次	1 occurrence(s) in 7150; confirmed by the settled transcription	次 (P)	same			
+2774	但	H1-B (frozen)	04/46 r8 c8 但	1 occurrence(s) in 7150; confirmed by the settled transcription				欲	Same stretch. Order: 欠.7 after 次 2772 (欠.2).
+2823	特	H1-A (frozen)	04/44 r5 c8 特; 05/1 r4 c5 特; 05/1 r8 c1 特; 05/1 r11 c3 特	4 occurrence(s) in 7150; confirmed by the settled transcription					
+2842	有	H1-A (frozen)	04/44 r6 c8 有; 04/45 r2 c3 有; 05/1 r3 c2 有	3 occurrence(s) in 7150; confirmed by the settled transcription					
+2851	朝	H1-B (frozen)	04/44 r8 c1 朝	1 occurrence(s) in 7150; confirmed by the settled transcription					
+2872	收	H1-A (frozen)	04/46 r1 c2 收; 04/46 r13 c3 上; 05/1 r4 c8 收	2 occurrence(s) in 7150; confirmed by the settled transcription; DOUBTFUL: aligned to 上 at part 04 p. 46 row 13					
+2876	政	H1r (rebuilt, not tested)	04/45 r4 c4 政	added when H1 was re-derived from the settled transcription (replaces a one-digit misreading in H1)					
+2877	放	H1-B (frozen)	04/45 r7 c4 放	1 occurrence(s) in 7150; confirmed by the settled transcription					
+2900	數	H1-B (frozen)	04/45 r13 c6 數	1 occurrence(s) in 7150; confirmed by the settled transcription					
+2933	此	H1-A (frozen)	04/44 r12 c8 此; 04/46 r10 c5 此; 05/1 r10 c8 此	3 occurrence(s) in 7150; confirmed by the settled transcription					
+2940	歸	H1-B (frozen)	04/45 r13 c8 歸	1 occurrence(s) in 7150; confirmed by the settled transcription					
+2942	於	H1-A (frozen)	04/44 r13 c3 於; 04/46 r12 c3 於; 05/2 r2 c7 於	3 occurrence(s) in 7150; confirmed by the settled transcription					
+2965	為	H1-A (frozen)	04/45 r1 c4 為; 04/46 r12 c7 為; 05/1 r7 c2 為; 05/2 r4 c4 為	4 occurrence(s) in 7150; confirmed by the settled transcription					
+2972	本	H1-B (frozen)	04/45 r6 c4 本	1 occurrence(s) in 7150; confirmed by the settled transcription					
+2974	雖	H1-B (frozen)	05/1 r8 c5 本; 05/2 r1 c3 雖	1 occurrence(s) in 7150; confirmed by the settled transcription; DOUBTFUL: aligned to 本 at part 05 p. 1 row 8			out of place	未	Stretch 7051/7054 2974 3502 6728 0144 3861 6757 1672 0674 = 雖 未 必 遽 允 然 辦 外 交, one for one with the print; the round-2 alignment skipped the unsettled first group. Order: 木.1 beside 本 2972 (木.1).
+3008	果	H1-A (frozen)	04/44 r9 c3 果; 04/45 r10 c2 果	2 occurrence(s) in 7150; confirmed by the settled transcription					
+3053	查	H1-B (frozen)	05/1 r3 c5 查	1 occurrence(s) in 7150; confirmed by the settled transcription					
+3149	地	H1-B (frozen)	04/46 r13 c1 地	1 occurrence(s) in 7150; confirmed by the settled transcription			out of place	球	Same stretch. 球 (玉.7) does not fit the 木 block around 3149: left as the print gives it, flagged.
+3190	業	H1-B (frozen)	04/45 r6 c6 業	1 occurrence(s) in 7150; confirmed by the settled transcription					
+3259	機	H1-A (frozen)	04/44 r7 c7 機; 04/45 r4 c8 機; 05/2 r7 c2 機	3 occurrence(s) in 7150; confirmed by the settled transcription					
+3288	別	H1-B (frozen)	05/1 r4 c6 別	1 occurrence(s) in 7150; confirmed by the settled transcription					
+3340	殊	H1-B (frozen)	05/1 r6 c1 殊	1 occurrence(s) in 7150; confirmed by the settled transcription					
+3381	日	H1-A (frozen)	04/46 r6 c6 日; 05/1 r12 c4 日	2 occurrence(s) in 7150; confirmed by the settled transcription	日 (C)	same			
+3383	旨	H1-B (frozen)	04/45 r2 c6 旨	1 occurrence(s) in 7150; confirmed by the settled transcription					
+3384	早	H1-A (frozen)	04/45 r10 c7 早; 04/45 r12 c5 早	2 occurrence(s) in 7150; confirmed by the settled transcription					
+3402	愚	H1-B (frozen)	05/2 r4 c7 愚	1 occurrence(s) in 7150; confirmed by the settled transcription			out of place	昧	Same stretch. Order: 日.5 beside 是 3419 (日.5) and 明 3397 (日.4, upstream).
+3419	是	H1-A (frozen)	04/44 r4 c7 是; 04/44 r7 c4 是; 04/46 r11 c3 是	3 occurrence(s) in 7150; confirmed by the settled transcription					
+3484	更	H1-B (frozen)	05/1 r8 c7 更	1 occurrence(s) in 7150; confirmed by the settled transcription					
+3489	曾	H1-B (frozen)	04/46 r3 c4 曾	1 occurrence(s) in 7150; confirmed by the settled transcription; DOUBTFUL: the print has 會 here (three readers of the image; 會 is 3493 elsewhere), not 曾; 曾 is inferred from the different code					
+3493	會	H1-A (frozen)	04/44 r7 c8 會; 04/44 r9 c1 會; 04/44 r13 c1 會; 04/46 r9 c5 會; 04/46 r10 c8 會; 05/1 r11 c2 會	6 occurrence(s) in 7150; confirmed by the settled transcription	會 (C)	same			
+3501	熱	H1-B (frozen)	04/46 r11 c8 熱	1 occurrence(s) in 7150; confirmed by the settled transcription				心	Same stretch. Order: the radical character 心 before 必 3502 (心.1). Also fits the doubtful 3?51 at 之心 (04/44 r8 c3).
+3502	必	H1-A (frozen)	04/45 r3 c6 必; 05/1 r7 c1 必; 05/2 r1 c4 未	2 occurrence(s) in 7150; confirmed by the settled transcription; collision dropped: 未; DOUBTFUL: aligned to 未 at part 05 p. 2 row 1 (the checker reads 3502 = 必 in 必可達到)					
+3589	者	H1-B (frozen)	05/2 r3 c4 者	1 occurrence(s) in 7150; not confirmed: group unsettled in the second transcription			out of place	open	Same stretch (cold check): this group is 總, but it is unsettled (reader B 3589, reader D 5089) and neither reading fits the 糸 block near 紙 5147. Open.
+3654	—	after test (not tested)	05/2 r4 c6 然					愚	Print 丁家立以為然愚昧之見; cipher 0002 1347 4271 0392 2965 3?61 3654 3402 0044 6611: one for one (3?61, read 3661 by reader B and 3861 by reader D and the cold check's helper, is 然, as 3861 is at 05/2 r2 c3). Order: 心.9 beside 意 3649 (心.9, upstream).
+3744	懷	H1-B (frozen)	04/45 r5 c7 懷; 05/2 r8 c5 -	1 occurrence(s) in 7150; confirmed by the settled transcription					
+3861	—	after test (not tested)	05/2 r2 c3 允					然	Same stretch. Also 然 at 05/2 r4 c5 (丁家立以為然愚昧, read 3661/3861). Order: 火.8 before 煙 3883 (火.9).
+3883	煙	H1-A (frozen)	04/45 r6 c3 煙; 04/46 r11 c2 煙; 05/1 r4 c1 煙; 05/1 r6 c8 煙; 05/1 r11 c8 煙	5 occurrence(s) in 7150; confirmed by the settled transcription	烟 (C)	same word (variant character)			
+3906	—	after test (not tested)	04/46 r11 c7 -					熱	Print 係各國熱心優厚於我中國; cipher 0469 0751 1709 3906 3501 0589 [0240 or 0440] 2942: one for one. The round-2 alignment skipped 3906. Order: 火.11 after 煙 3883 (火.9).
+4006	短	H1-B (frozen)	04/46 r3 c7 短	1 occurrence(s) in 7150; confirmed by the settled transcription					
+4030	相	H1-A (frozen)	04/44 r13 c8 相; 05/2 r7 c1 相	2 occurrence(s) in 7150; confirmed by the settled transcription					
+4033	省	H1-B (frozen)	04/45 r8 c6 省	1 occurrence(s) in 7150; confirmed by the settled transcription					
+4055	眾	H1-B (frozen)	04/45 r3 c2 眾	1 occurrence(s) in 7150; confirmed by the settled transcription					
+4152	現	H1-B (frozen)	04/44 r4 c1 現	1 occurrence(s) in 7150; confirmed by the settled transcription	甚 (P)	differs			
+4154	理	H1-A (frozen)	05/1 r6 c4 理; 05/2 r2 c8 理; 05/2 r7 c4 理	3 occurrence(s) in 7150; confirmed by the settled transcription					
+4252	百	H1-B (frozen)	05/1 r5 c5 百	1 occurrence(s) in 7150; confirmed by the settled transcription					
+4271	立	H1-A (frozen)	04/44 r9 c7 立; 04/44 r12 c3 立; 05/2 r4 c2 立	3 occurrence(s) in 7150; confirmed by the settled transcription					
+4334	確	H1-B (frozen)	04/44 r7 c3 確	1 occurrence(s) in 7150; confirmed by the settled transcription					
+4508	禁	H1-A (frozen)	04/44 r6 c2 禁; 04/45 r6 c2 禁; 04/45 r8 c3 禁; 04/45 r10 c8 禁; 04/46 r11 c1 禁	5 occurrence(s) in 7150; confirmed by the settled transcription	禁 (C)	same			
+4656	稅	H1-A (frozen)	04/46 r6 c3 稅; 04/46 r7 c7 稅; 05/1 r1 c3 稅; 05/1 r4 c2 稅; 05/1 r8 c4 稅	5 occurrence(s) in 7150; confirmed by the settled transcription					
+4662	種	H1-B (frozen)	04/45 r8 c4 種	1 occurrence(s) in 7150; confirmed by the settled transcription					
+4801	而	H1-B (frozen)	04/46 r2 c5 而	1 occurrence(s) in 7150; confirmed by the settled transcription					
+4814	說	H1-B (frozen)	05/2 r3 c3 說	1 occurrence(s) in 7150; confirmed by the settled transcription				者	Same stretch (cold check).
+4833	美	H1-A (frozen)	04/44 r11 c5 美; 04/46 r6 c5 美; 05/1 r12 c3 美	3 occurrence(s) in 7150; confirmed by the settled transcription	美 (P)	same			
+4875	聖	H1-B (frozen)	05/2 r7 c8 聖	1 occurrence(s) in 7150; confirmed by the settled transcription				裁	Same stretch (cold check).
+4990	杜	H1-B (frozen)	04/46 r2 c6 杜	1 occurrence(s) in 7150; not confirmed: group unsettled in the second transcription					
+5007	與	H1-B (frozen)	05/1 r5 c4 與	1 occurrence(s) in 7150; confirmed by the settled transcription					
+5009	舉	H1-B (frozen)	04/44 r5 c5 舉	1 occurrence(s) in 7150; confirmed by the settled transcription					
+5043	要	H1-B (frozen)	04/44 r5 c4 要	1 occurrence(s) in 7150; confirmed by the settled transcription	要 (C)	same			
+5111	自	H1-A (frozen)	04/44 r4 c8 自; 04/44 r13 c6 自; 05/1 r9 c2 自	3 occurrence(s) in 7150; confirmed by the settled transcription					
+5134	約	H1-B (frozen)	04/46 r6 c1 約	1 occurrence(s) in 7150; confirmed by the settled transcription					
+5147	紙	H1-A (frozen)	05/1 r3 c8 紙; 05/1 r6 c7 紙; 05/1 r11 c7 紙	3 occurrence(s) in 7150; confirmed by the settled transcription					
+5180	絕	H1-A (frozen)	04/45 r11 c1 絕; 04/46 r13 c4 絕	2 occurrence(s) in 7150; confirmed by the settled transcription					
+5209	經	H1-B (frozen)	04/45 r8 c8 經	1 occurrence(s) in 7150; confirmed by the settled transcription	經 (C)	same			
+5271	縱	H1-B (frozen)	04/46 r2 c4 縱	1 occurrence(s) in 7150; confirmed by the settled transcription					
+5318	續	H1-B (frozen)	04/45 r8 c2 續	1 occurrence(s) in 7150; confirmed by the settled transcription	續 (C)	same			
+5331	臣	H1-A (frozen)	04/44 r8 c6 臣; 05/2 r6 c3 臣	2 occurrence(s) in 7150; confirmed by the settled transcription					
+5396	能	H1-A (frozen)	04/44 r9 c4 能; 04/45 r10 c5 能; 04/45 r11 c2 能; 05/1 r9 c1 能	4 occurrence(s) in 7150; confirmed by the settled transcription					
+5471	至	H1-B (frozen)	04/46 r3 c1 至	1 occurrence(s) in 7150; confirmed by the settled transcription					
+5490	候	H1-B (frozen)	05/2 r7 c7 候	1 occurrence(s) in 7150; confirmed by the settled transcription				聖	Same stretch (cold check).
+5511	行	H1-A (frozen)	04/45 r7 c1 行; 04/45 r9 c2 行; 04/46 r8 c6 允; 04/46 r9 c8 行	3 occurrence(s) in 7150; confirmed by the settled transcription; collision dropped: 允; DOUBTFUL: 行 at 現行 (two readers) but aligned to 允 in 亦允行					
+5575	英	H1-A (frozen)	04/45 r11 c6 英; 04/46 r6 c4 英; 05/1 r12 c2 英	3 occurrence(s) in 7150; confirmed by the settled transcription					
+5578	若	H1-B (frozen)	04/46 r13 c8 若	1 occurrence(s) in 7150; confirmed by the settled transcription					
+5645	莫	H1-B (frozen)	05/1 r4 c3 莫	1 occurrence(s) in 7150; confirmed by the settled transcription					
+5691	葡	H1-B (frozen)	04/46 r6 c7 葡	1 occurrence(s) in 7150; confirmed by the settled transcription					
+5819	藉	H1-B (frozen)	04/46 r2 c1 藉	1 occurrence(s) in 7150; confirmed by the settled transcription					
+5822	藥	H1-A (frozen)	04/45 r7 c7 藥; 04/45 r9 c4 藥; 04/45 r10 c4 藥; 04/45 r12 c1 藥; 04/46 r4 c2 藥	5 occurrence(s) in 7150; confirmed by the settled transcription	藥 (C)	same			
+5823	第	H1-B (frozen)	04/44 r5 c2 第	1 occurrence(s) in 7150; not confirmed: group unsettled in the second transcription					
+5833	第	H1r (rebuilt, not tested)		added when H1 was re-derived from the settled transcription (replaces a one-digit misreading in H1)					
+5878	等	H1-B (frozen)	04/45 r5 c4 等	1 occurrence(s) in 7150; confirmed by the settled transcription	等 (P)	same			
+5893	答	H1-B (frozen)	04/45 r5 c8 答	1 occurrence(s) in 7150; confirmed by the settled transcription	表 (P)	differs			
+5952	簡	H1-B (frozen)	04/44 r8 c3 簡	1 occurrence(s) in 7150; confirmed by the settled transcription					
+6107	趁	H1-B (frozen)	05/1 r10 c7 趁	1 occurrence(s) in 7150; confirmed by the settled transcription					
+6122	重	H1-B (frozen)	05/1 r8 c3 重	1 occurrence(s) in 7150; confirmed by the settled transcription					
+6151	足	H1-A (frozen)	04/44 r10 c2 足; 04/46 r7 c4 足	2 occurrence(s) in 7150; confirmed by the settled transcription					
+6369	貨	H1-A (frozen)	05/1 r5 c6 貨; 05/1 r12 c8 貨	2 occurrence(s) in 7150; confirmed by the settled transcription					
+6408	賣	H1-B (frozen)	04/46 r1 c4 賣	1 occurrence(s) in 7150; confirmed by the settled transcription					
+6421	贊	H1-A (frozen)	04/44 r11 c8 贊; 05/1 r13 c5 贊	2 occurrence(s) in 7150; confirmed by the settled transcription					
+6611	見	H1-A (frozen)	04/44 r12 c5 見; 05/2 r5 c1 見	2 occurrence(s) in 7150; confirmed by the settled transcription	見 (P)	same			
+6672	造	H1-B (frozen)	05/1 r9 c3 造	1 occurrence(s) in 7150; confirmed by the settled transcription					
+6701	達	H1-B (frozen)	04/45 r3 c8 達	1 occurrence(s) in 7150; confirmed by the settled transcription					
+6708	遞	H1-A (frozen)	04/45 r9 c7 遞; 04/45 r13 c3 遞	2 occurrence(s) in 7150; confirmed by the settled transcription					
+6726	欲	H1-B (frozen)	04/46 r9 c1 欲	1 occurrence(s) in 7150; confirmed by the settled transcription			out of place	邀	Same stretch. Order: 辵.13 beside 還 6729 (辵.13).
+6728	—	after test (not tested)	05/2 r2 c1 必					遽	Same stretch. Order: 辵.13 beside 還 6729.
+6729	還	H1-B (frozen)	04/46 r5 c1 還	1 occurrence(s) in 7150; confirmed by the settled transcription					
+6756	辦	H1-A (frozen)	04/46 r10 c3 辦; 05/1 r2 c7 辦; 05/2 r7 c3 辦	3 occurrence(s) in 7150; confirmed by the settled transcription					
+6757	然	H1-B (frozen)	05/2 r2 c4 然	1 occurrence(s) in 7150; confirmed by the settled transcription				open	Same stretch: the print has 辦 here, but 辦 is 6756 at three other places in 7150 and a one-part code gives it one code. The group (read 6757 by readers B and D, 6727 or 6737 by both blind helpers) is a misreading or the clerk's slip for 6756. H1's 然 is withdrawn; 6757 has no value.
+6762	訂	H1-B (frozen)	04/46 r7 c1 訂	1 occurrence(s) in 7150; confirmed by the settled transcription					
+6803	詢	H1-B (frozen)	04/46 r3 c5 詢	1 occurrence(s) in 7150; confirmed by the settled transcription					
+6811	該	H1-B (frozen)	05/1 r13 c7 該	1 occurrence(s) in 7150; confirmed by the settled transcription					
+6831	語	H1-B (frozen)	04/45 r5 c5 語	1 occurrence(s) in 7150; confirmed by the settled transcription					
+6832	誠	H1-B (frozen)	04/44 r9 c6 誠	1 occurrence(s) in 7150; confirmed by the settled transcription					
+6841	—	after test (not tested)	05/2 r3 c2 -					說	Cold check. Print 於理可說者總宜提議丁; cipher 2942 4154 0738 6841 4814 [3589 or 5089] 1358 2121 6931 0002: one for one; the round-2 alignment skipped 6841. Order: 言.7 before 議 6931 (言.13).
+6851	論	H1-B (frozen)	04/44 r9 c8 論	1 occurrence(s) in 7150; confirmed by the settled transcription					
+6853	請	H1-A (frozen)	04/45 r11 c5 請; 04/46 r5 c5 請; 05/2 r5 c5 即; 05/2 r8 c1 裁	2 occurrence(s) in 7150; confirmed by the settled transcription; collision dropped: 裁,即; DOUBTFUL: aligned to 即 and 裁 elsewhere in 7150	請 (P)	same			
+6855	諒	H1-B (frozen)	05/1 r13 c3 諒	1 occurrence(s) in 7150; confirmed by the settled transcription					
+6931	議	H1-A (frozen)	04/45 r4 c6 議; 04/46 r9 c6 議; 05/1 r2 c3 議; 05/1 r11 c6 議; 05/2 r3 c7 議	5 occurrence(s) in 7150; confirmed by the settled transcription	議 (C)	same			
+6935	譽	H1-B (frozen)	04/46 r13 c7 譽	1 occurrence(s) in 7150; confirmed by the settled transcription					
+6981	—	after test (not tested)	05/2 r5 c6 請		訓 (U)	upstream only here		電	Same stretch (cold check). Read 6981 by readers B and D (the last figure could be 4). Telegram 331 has 6981 (upstream open) in 稟承堂憲[…]示, which would read 稟承堂憲電示. Order: 雨 (173) among 7051 雖 (隹 172), 7071 非 (175) and 7086 開 (門 169), a stretch not in Kangxi order: no check.
+7021	長	H1-B (frozen)	04/44 r9 c2 長	1 occurrence(s) in 7150; confirmed by the settled transcription					
+7071	非	H1-B (frozen)	05/1 r6 c2 非	1 occurrence(s) in 7150; confirmed by the settled transcription	啡 (C)	same word (variant character)			
+7086	開	H1-A (frozen)	04/44 r9 c5 開; 04/46 r10 c7 開	2 occurrence(s) in 7150; confirmed by the settled transcription					
+7174	陸	H1-B (frozen)	04/45 r8 c1 陸	1 occurrence(s) in 7150; confirmed by the settled transcription					
+7269	銷	H1-B (frozen)	05/1 r7 c5 銷	1 occurrence(s) in 7150; confirmed by the settled transcription					
+7452	頃	H1-B (frozen)	04/44 r11 c4 頃	1 occurrence(s) in 7150; confirmed by the settled transcription					
+7457	項	H1-B (frozen)	04/46 r4 c5 項	1 occurrence(s) in 7150; confirmed by the settled transcription					
+7488	願	H1-B (frozen)	04/44 r13 c7 願	1 occurrence(s) in 7150; confirmed by the settled transcription					
+7620	電	H1-B (frozen)	05/2 r5 c7 電	1 occurrence(s) in 7150; confirmed by the settled transcription				飭	Same stretch (cold check). Order: 食.4 before 餘 7636 (食.7) and 館 7644 (食.8, upstream).
+7767	鬆	H1-B (frozen)	04/45 r7 c5 鬆	1 occurrence(s) in 7150; confirmed by the settled transcription					
+8091	邀	H1-B (frozen)	04/46 r9 c2 邀	1 occurrence(s) in 7150; confirmed by the settled transcription				齊	Same stretch. Order: 齊 (radical 210) near the end of the book.
