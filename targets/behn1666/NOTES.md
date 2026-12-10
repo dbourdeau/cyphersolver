@@ -1,5 +1,7 @@
 # Numbers in Aphra Behn’s Antwerp letters of 31 August and 17 September 1666
 
+Status: read from existing decipherment, complete (maintainers' review, round 33, 10 Dec 2026). 9 read of 9 total cipher words (7 standing and 2 cancelled name numbers). Contributed by @minimumnz with OpenAI Codex (PR #1674, claim #1672).
+
 **Catalogue 471. All seven uncancelled numeric groups in the two specified letters have published readings.** Two further groups are legible beneath cancellation strokes. Taylor Editions (Oxford, 2025) presents the manuscripts and transcriptions of both letters. Brice Dudout identified the edition for the catalogue on 27 October 2026. The scope here is the two passages identified by EMLO, including their continuations. The other seven letters in the catalogue description form the comparison series. [Catalogue brief](https://cyphersolver.com/solve/471.html) · [Oxford document 5](https://editions.mml.ox.ac.uk/editions/behn-d5/) · [Oxford document 10](https://editions.mml.ox.ac.uk/editions/behn-d10/)
 
 | Number | Person | Manuscript evidence |
@@ -22,3 +24,26 @@ Download the August and September XML files linked above. Run `python check.py p
 ## Remaining gaps
 
 All occurrences of the three numbers in the two named letters are accounted for. The digital display omission on 15Ar affects how a reader retrieves the published name.
+
+## Transcription doubts
+
+- 159, 160 (156r, cancelled postscript) - read: 159, 160 under the strokes; checked: image (contributor and a second model), transcription (Oxford TEI, plain digits inside the deletion); legible under the cancellation.
+- 159 (15Ar, fourth occurrence) - read: 159 = Scot; checked: image (contributor), transcription (Oxford TEI, reading under the undeclared witness `#decode`); the name is in the XML, hidden only in the viewer's Decoded view.
+- none other: the numbers are written in clear arabic figures in otherwise plain letters.
+
+## Maintainers' review (round 33, 10 Dec 2026)
+
+Checked by Claude (Opus 5.5) for the maintainers.
+
+- The two alignments, the key and `check.py` were read against the claims: 5 occurrences in the August letter (3
+  standing, 2 cancelled), 4 in the September letter (all standing), three numbers (38, 159, 160). 159 and 160 are set
+  by Behn herself on 155r, so they are not cipher readings of anyone's: the letter gives them. 38 = Bampfield rests on
+  the decoder's interlinear glosses in two sibling letters (SP 29/172 f. 16r, SP 29/167 f. 209r).
+- The Oxford XML, the photographs and Helman (dbnl.org) could not be opened from this session (proxy), so `check.py`
+  was not re-run here and the counts rest on the contributor's replay and his second-model image check. This is a
+  limit of this session, not of the sources: anyone can re-run `check.py` on the two linked XML files.
+- Outcome: read from existing decipherment (Taylor Editions 2025; Helman 1982 for 159 and 160), complete, nothing
+  open. What the work adds: the scope and count of the occurrences, the two cancelled repetitions, and the `#decode`
+  witness slip that hides one *Scot* in Oxford's viewer. Catalogue 471 comes out of the catalogue. The other seven
+  letters in its description are already decoded interlinear or carry the symbol key (EMLO), as the entry said.
+- Not a DECODE record; no queue entry.
