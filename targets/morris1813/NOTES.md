@@ -11,7 +11,7 @@ added at the integration of 12 Nov 2026. The state of each text, the counts and 
 The word counts and the state of each text were changed once more on 14 Nov 2026, when the sign 370 was taken as
 punctuation: the November figures are in "The sign 370 on the image (14 Nov 2026)", as amended on 22 Nov 2026 (three
 one-digit slips seen on the film: 2,609 words, 62 holes, 0.976) and on 24 Nov 2026 (No. 17 read under the short-text
-floor; "Integration of PR #901" at the end of that section). The [11 December comparison of No. 27](#no-27-compared-with-the-third-copy-10-december-2026) brought the thirteen texts to 48 holes. The [Spanish enclosures](#cevallos-and-the-spanish-enclosures-10-december-2026) reduced that to 42. [Nos. 18 and 24](#relative-and-the-commanders-in-no-24-10-december-2026) brought the count to 38 in 2,610. [Nos. 19 and 28](#the-post-office-and-actual-in-nos-19-and-28-10-december-2026) brought it to 35. The [June triplicate](#the-interlinear-copy-of-no-17-10-december-2026) brought it to 33. The [May dispatch](#two-one-digit-slips-in-no-14-10-december-2026) brought it to 31. The [April duplicate and extract](#two-cipher-slips-in-no-12-10-december-2026) bring it to 29 by the contributor's count; the [round 34 review](#maintainers-review-round-34-10-dec-2026) puts two of those back, so the figure is **2,579 of 2,610 (0.988), 31 holes**.
+floor; "Integration of PR #901" at the end of that section). The [11 December comparison of No. 27](#no-27-compared-with-the-third-copy-10-december-2026) brought the thirteen texts to 48 holes. The [Spanish enclosures](#cevallos-and-the-spanish-enclosures-10-december-2026) reduced that to 42. [Nos. 18 and 24](#relative-and-the-commanders-in-no-24-10-december-2026) brought the count to 38 in 2,610. [Nos. 19 and 28](#the-post-office-and-actual-in-nos-19-and-28-10-december-2026) brought it to 35. The [June triplicate](#the-interlinear-copy-of-no-17-10-december-2026) brought it to 33. The [May dispatch](#two-one-digit-slips-in-no-14-10-december-2026) brought it to 31. The [April duplicate and extract](#two-cipher-slips-in-no-12-10-december-2026) bring it to 29 by the contributor's count; the [round 34 review](#maintainers-review-round-34-10-dec-2026) puts two of those back, so the figure is **2,579 of 2,610 (0.988), 31 holes**. The [closing words of No. 26](#the-closing-words-of-no-26-11-december-2026), checked at the [round 35 review](#maintainers-review-round-35-10-dec-2026), bring it to **2,581 of 2,611 (0.989), 30 holes**.
 Sections 1 to 6 are the record of the first contribution (27 Oct 2026), which used the table rebuilt in
 [`../jqa`](../jqa/NOTES.md) and read frame 0039 at 0.678; the reading of frame 0039 was replaced on 31 Oct 2026
 (PR #200, 0.965 of the words).
@@ -649,9 +649,10 @@ These are not gaps in the reading (12 Nov 2026):
   proxy, 1 Dec 2026).
 
 - Frames 0036-0038 and 0050-0057 are further coded copies of the letter of 4 January 1814 and its proposal, whose text
-  is known from the clear copies (section 1). Their numerals are not in the repository (working numerals for 0050 and
+  is known from the clear copies (section 1). Their full numerals are not in the repository (working numerals for 0050 and
   0052-0057 still have misreads; 0051 is not transcribed), so the proposal has not been decoded from the code beyond
-  frame 0039.
+  frame 0039, except for the selected passages of 0050, 0054 right and 0055 left collated on 11 Dec 2026
+  (`beling/frame39/collated_groups.txt`, `agents_groups.txt`; minimumnz, PR #1763).
 - Other coded frames of the roll carry a clerk's words above the groups (the catalogue's vetting lists 0028, 0033,
   0066, 0069-0070, 0077-0079, 0206-0207, 0293 and 0316). They were not worked here.
 - The digit rereads on frame 0039 were made with the clear text in view (`beling/frame39/frame0039_rereads.md`); no
@@ -883,3 +884,34 @@ The January triplicate closes with 418 490 1554 364, “peace with Great Britain
 ## The annexation clause in the 4 January 1814 enclosure (11 December 2026)
 
 Frames 0050 and 0055 retain thirteen groups missing at the join between lines 22 and 23 of frame 0039. They include 1416 (*Congress*), the four syllables of *authority*, and 1549 (*United States*). On 0059 and 0060 the writer abbreviates the name *U States*. The plain copy uses singular *province* where the cipher gives plural *provinces*. Other numerical copies also preserve *facilitated*, *intentions*, *Peninsula* and the end of *similar*. The ten marked places and word count on 0039 remain specific to that frame. [Collation, competing digit readings and decoder input](beling/frame39/copies_0039.md).
+
+## Maintainers' review (round 35, 10 Dec 2026)
+
+PR #1763 (minimumnz with OpenAI Codex; it closes the "Working on" notices #1762 and #1768) was integrated with its three
+commits. Checked:
+
+- **No. 26.** The codebook transcription (`beling/key/codebook_M97_13_transcription.csv`) gives sheet entry 54 = Morris
+  1554 = *Great Britain*, both halves agreeing, and entry 254 = Morris 1354 = *sp*; 1569 is *December* and 1549 *United
+  States*. `word_share.py` reproduces `word_share.txt`: No. 26 is 47 coded words, 1 hole (0.979); the twelve letters
+  2,261 words, 20 holes; with frame 0039 (350, 10) the thirteen texts are **2,581 of 2,611 (0.9885, given as 0.989), 30
+  holes**. The denominator grows by one because *Great Britain*, no longer bracketed, counts as two words, as *United
+  States* did at the round 34 review. The digit 5 in 1554 rests on the contributor's comparison with 1356 on the same
+  line and a model reader working without the key; the project did not see frame 0075 (catalog.archives.gov refused
+  by this session's proxy).
+- **Frame 0039, lines 22-23.** The thirteen groups 1416 285 766 300 164 876 1069 49 1389 1069 285 1549 285 on 0050 and
+  0055 left decode with `beling/scripts/decode650.py` to *Congress the au-tho-ri-ty to an[n]-ex to the United States the*,
+  as claimed; 0050 has doubtful digits in 49 and 1389. These groups are not on frame 0039, so they are outside its
+  count (340 of 350, unchanged), and the omission on 0039 is not a hole in that witness. The same holds for the other
+  copies' support of *facilitated*, *intentions*, *Peninsula*, *M and* (L19), *vicinity* and *troops* (0054 right has
+  1167 for 0039's 1187, and 1519 for 1579): they support the context readings of 0039, but the 0039 groups still do not
+  give the words, so those holes stay.
+- **The agents list.** 0055 left spells *king-st-on* and *low-ry*; 0050 has 703 (*dai*) for 793. The clear-text working
+  reading now has commas between the six surnames and follows the manuscript spellings *Pointsett* and *cheli*. The
+  identifications of Stephen Kingston (Bayard papers) and Robert Kelly Lowry (AFSA list) were not checked by the
+  project (govinfo.gov and afsa.org were not fetched here).
+- **Checksums.** `beling/SHA256SUMS.txt` (a working inventory, not one of the frozen manifests read by
+  `tools/frozen_attributes.py`) was updated for the two edited files; the two older mismatches it shows (the readings
+  of 11 April 1814 and 24 March 1815) predate this PR. `tools/frozen_attributes.py --verify`: 0 new mismatches.
+
+Class and method unchanged: read in part (frame 0039 at 0.971 and the open places of section "Remaining gaps"), read
+after matching with key from external sources.

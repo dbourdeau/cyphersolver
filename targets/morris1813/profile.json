@@ -1032,6 +1032,12 @@
    "kind": "verification",
    "what": "Collated the 4 January 1814 enclosure on 0039, 0050 and 0055 with the plain manuscript. The latter two coded copies preserve thirteen groups in the congressional annexation clause missing on 0039. The manuscript has U States on 0059 and 0060. See beling/frame39/copies_0039.md.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Maintainers' review of PR #1763 (round 35): codebook entry 54 (Morris 1554) = Great Britain and 254 (1354) = sp confirmed in beling/key/codebook_M97_13_transcription.csv; word_share.py reproduced (No. 26 47 words, 1 hole; thirteen texts 2,581/2,611, 30 holes, 0.989); the thirteen 0050/0055 groups at the L22-23 break of frame 0039 decoded with decode650.py as claimed (Congress the authority to annex to the United States the). These groups and the other copies' support for vicinity, troops, intentions, facilitated and M and are outside frame 0039's own count (340/350, unchanged). Frame 0075 and the Kingston and Lowry sources not seen by the project (hosts refused by the session's proxy).",
+   "result": "worked"
   }
  ],
  "outcome": {
