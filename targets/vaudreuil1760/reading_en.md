@@ -56,8 +56,7 @@ exchange and our paper money entirely. To overcome every obstacle the commissary
 had the [slightest] doubt about the currency of the [...]; to put them more at their ease I offered them bills of exchange on my own salary; the
 Intendant and the Chevalier de Lévis have gladly followed my example. Such are the present circumstances, more than critical; the Colony is
 reduced [...]; I shall make every effort that my zeal for the King's service can suggest to preserve it. I [beg] you, Monseigneur, to be so good
-as to [assure] His Majesty that if we succumb it will only be at the last extremity. The Chevalier de L[évis] is animated by the same zeal [...]
-with me. I should have the greatest hopes from our close union and our perfect understanding if we were less overwhelmed.
+as to [assure] His Majesty that if the colony [succumbs], it will do so only at the last extremity. The Chevalier de L[évis] is animated by the same zeal [as] I am. I should have the greatest hopes from our close union and our perfect understanding if we were less overwhelmed.
 
 In short, if the English complete the conquest of the Colony they will owe it only to the exhaustion of our forces and our last resources, for if
 I had only the provisions and munitions that are in danger of being taken at Restigouche, that together with the precautions I should otherwise
