@@ -9,9 +9,9 @@ reversal and frame 0039; Andrew Beling, PR #200 and PR #415: the key sheet and t
 added at the integration of 12 Nov 2026. The state of each text, the counts and the corrections are in
 "Integration check (12 Nov 2026)" below; that section is the latest word where it differs from the older ones.
 The word counts and the state of each text were changed once more on 14 Nov 2026, when the sign 370 was taken as
-punctuation: the figures in force are in "The sign 370 on the image (14 Nov 2026)", as amended on 22 Nov 2026 (three
+punctuation: the November figures are in "The sign 370 on the image (14 Nov 2026)", as amended on 22 Nov 2026 (three
 one-digit slips seen on the film: 2,609 words, 62 holes, 0.976) and on 24 Nov 2026 (No. 17 read under the short-text
-floor; "Integration of PR #901" at the end of that section).
+floor; "Integration of PR #901" at the end of that section). The [11 December comparison of No. 27](#no-27-compared-with-the-third-copy-11-december-2026) brings the thirteen texts to 2,609 words and 48 holes.
 Sections 1 to 6 are the record of the first contribution (27 Oct 2026), which used the table rebuilt in
 [`../jqa`](../jqa/NOTES.md) and read frame 0039 at 0.678; the reading of frame 0039 was replaced on 31 Oct 2026
 (PR #200, 0.965 of the words).
@@ -609,9 +609,8 @@ project's. Andrew Beling's transcription of the sheet and WAINUT's block reversa
   1167 and 1060.1046 (Cevallos note), 1159 (No. 17), and the inferred words of the PR #200 letters and frame 0039. The
   key sheet is complete for these numbers: they are slips or private usages of the writer, and each needs another
   occurrence or a clear copy to settle.
-- Despatch number of the letter of 24 March 1815; one blotted group on frame 0111 - blocker: illegible; the group is
-  1310 or 1320. Copy A's coded number reads seventeen, Copy B's is overwritten. The catalogue's vetting reports a copy on
-  frames 0206-0207 headed No. 27, not compared here.
+- No. 27 (24 March 1815). The third copy leaves 1466 without a gloss after “arrangement of” and marks the passage at 1407 “cypher unintelligible.” The first word after “while,” provisionally “those,” is heavily inked. See the [manuscript comparison](beling/letters/1815-03-24/third_copy.md).
+- One blotted group on frame 0111 could be 1310 or 1320.
 - Anthony Morris Family Papers, Historical Society of Pennsylvania, Collection 2018-A - blocker: needs-physical-access;
   HSP's catalogue lists a copybook of letters, 1813-1816, to Monroe and with Erving, and Woolfley cites the collection
   for nearly every dispatch. It may hold clear copies, which would test the readings of Nos. 18, 19 and 28 line by
@@ -816,3 +815,9 @@ and is not the key of this target.
 Blocked from outside: 1077 for tro- (open-codes), "arrival" and "leather" (illegible); both are under Remaining gaps.
 Workable, listed under Checks not made: the two letters at the Library of Congress, the editors' notes and printed texts
 in a browser, the sheet image at 577, the rest of T260 rolls 7-8. Until those are done this part stays in progress.
+
+## No. 27 compared with the third copy, 11 December 2026
+
+Andrew Beling's reading of 24 March 1815 used copies A and B. The third copy identified by the catalogue has a contemporary decipherment between the lines. Its heading reads “No. 27.” In Erving's instructions the annotator writes “under your care until my arrival.” The two other copies both have 572.1001 at “care.” The third copy also supplies “no” in “lose no time” and has 1515 and 1519 where the other copies appeared to have 1575 and 1579. These readings support “ordinary” and “troops” with the existing key. The date of Brent's departure reads 13th in A and 12th in B and C.
+
+The revised reading has 775 of 778 counted words supported (previously 761). Two groups and one conjectural word remain. Across all thirteen Morris texts the existing count is now 2,561 of 2,609. The manuscript references, variants and limits are in the [third-copy comparison](beling/letters/1815-03-24/third_copy.md).
