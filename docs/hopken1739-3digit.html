@@ -1,21 +1,73 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>H&ouml;pken and Carlson&rsquo;s three-digit postscript (1739)</title>
-<meta name="description" content="A postscript of 17/28 February 1739 from the Swedish envoys at the Porte, Carl Fredrik von H&ouml;pken and Edvard Carlson (Riksarkivet, Diplomatica Turcica I/9/23, image 265), with eight short runs in a three-digit letter cipher unlike their four-digit code. Viktor Kvant rebuilt the letter key from the page: the Polish colonel Gurowski promises a confederation in Poland if Sweden moves, and reports Russian losses of 120,000 men. 24 of 26 cipher words read; two code numbers open.">
-<link rel="stylesheet" href="style.css">
+<title>H&ouml;pken and Carlson&rsquo;s three-digit postscript (1739) — ciphertext-only break</title><!-- title: H&ouml;pken and Carlson&rsquo;s three-digit postscript (1739) #a4578d -->
+<meta name="description" content="A postscript of 17/28 February 1739 from the Swedish envoys at the Porte, Carl Fredrik von H&ouml;pken and Edvard Carlson (Riksarkivet, Diplomatica Turcica I/9/23, image 265), with eight short runs&hellip;" data-full="A postscript of 17/28 February 1739 from the Swedish envoys at the Porte, Carl Fredrik von H&ouml;pken and Edvard Carlson (Riksarkivet, Diplomatica Turcica I/9/23, image 265), with eight short runs in a three-digit letter cipher unlike their four-digit code. Viktor Kvant rebuilt the letter key from the page: the Polish colonel Gurowski promises a confederation in Poland if Sweden moves, and reports Russian losses of 120,000 men. 24 of 26 cipher words read; two code numbers open.">
+<link rel="stylesheet" href="style.css?v=08b955d0">
+<meta name="date" content="2026-12-10">
+<meta name="last-modified" content="2026-12-10">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<!-- social:start -->
+<link rel="canonical" href="https://cyphersolver.com/hopken1739-3digit.html">
+<link rel="alternate" type="application/atom+xml" title="Cyphersolver: new write-ups" href="https://cyphersolver.com/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Cyphersolver">
+<meta property="og:url" content="https://cyphersolver.com/hopken1739-3digit.html">
+<meta property="og:title" content="H&ouml;pken and Carlson&rsquo;s three-digit postscript (1739) — ciphertext-only break">
+<meta property="og:description" content="A postscript of 17/28 February 1739 from the Swedish envoys at the Porte, Carl Fredrik von H&ouml;pken and Edvard Carlson (Riksarkivet, Diplomatica Turcica I/9/23, image 265), with eight short runs&hellip;">
+<meta property="og:image" content="https://cyphersolver.com/hopken1739-3digit_lead.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Höpken and Carlson’s postscript of 17/28 February 1739 in a three-digit cipher","description":"A postscript of 17/28 February 1739 from the Swedish envoys at the Porte, Carl Fredrik von Höpken and Edvard Carlson (Riksarkivet, Diplomatica Turcica I/9/23, image 265), with eight short runs…","url":"https://cyphersolver.com/hopken1739-3digit.html","mainEntityOfPage":"https://cyphersolver.com/hopken1739-3digit.html","inLanguage":"en","image":["https://cyphersolver.com/hopken1739-3digit_lead.jpg"],"isPartOf":{"@type":"WebSite","name":"Cyphersolver","url":"https://cyphersolver.com/"},"author":[{"@type":"Person","name":"Viktor Kvant"}],"datePublished":"2026-12-10T14:30:34Z","dateModified":"2026-12-10"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"Write-ups","item":"https://cyphersolver.com/writeups.html"},{"@type":"ListItem","position":3,"name":"Höpken and Carlson, postscript 1739","item":"https://cyphersolver.com/hopken1739-3digit.html"}]}</script>
+<!-- social:end -->
 </head>
-<body>
-<!-- site:nav -->
+<body id="top">
+<header class="nav"><a class="skip" href="#content">Skip to content</a><div class="in">
+  <a class="brand" href="index.html"><span class="glyph">972</span><span>Cyphersolver</span></a>
+  <button class="navtoggle" type="button" aria-expanded="false" aria-controls="sitemenu"><span></span><span></span><span></span><i>Menu</i></button>
+  <nav id="sitemenu" class="links" aria-label="Site">
+    <details class="menu"><summary class="active">Write-ups <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
+      <div class="panel wp"><div class="foot"><a class="all" href="writeups.html">All write-ups, with filters &rarr;</a><a href="findings.html">All findings, newest first</a><a href="writeups.html#src=notes">Results only in the notes</a></div></div></details>
+    <details class="menu"><summary>Explore <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
+      <div class="panel ex"><div class="grp"><h4>Start here</h4><ul><li><a href="highlights.html"><b>Highlights</b><span class="d">Twenty favourites: the funny, the historic, the ingenious, the hardest</span></a></li><li><a href="top25.html"><b>Top 25 unsolved ciphers</b><span class="d">Twenty-five ciphers with no accepted reading, ranked</span></a></li><li><a href="iceberg.html"><b>The cipher iceberg</b><span class="d">From Caesar at the tip to the letters no one has read, in 3D</span></a></li></ul></div><div class="grp"><h4>Maps and patterns</h4><ul><li><a href="atlas.html"><b>Atlas</b><span class="d">Every letter drawn on the map, five centuries of it</span></a></li><li><a href="key-evolution.html"><b>How keys changed</b><span class="d">Six centuries of keys in charts, from an Arabic casebook to code books</span></a></li><li><a href="coverage.html"><b>Sweep coverage</b><span class="d">Which archive volumes hold cipher, and which nobody has searched</span></a></li><li><a href="keys.html"><b>Key web</b><span class="d">Which key opened which letter</span></a></li></ul></div><div class="grp"><h4>Try and take part</h4><ul><li><a href="secret.html"><b>Write a secret letter</b><span class="d">Seal a message in a real historical cipher</span></a></li><li><a href="contribute.html"><b>Contribute</b><span class="d">Send a solution, a new cipher or a check of a reading</span></a></li><li><a href="support.html"><b>Support</b><span class="d">Keep the ledger free: any amount, or your logo on the site from $100</span></a></li></ul></div><div class="grp"><h4>Reference</h4><ul><li><a href="glossary.html"><b>Glossary</b><span class="d">How each cipher was solved, and the terms used</span></a></li><li><a href="credits.html"><b>Credits ledger</b><span class="d">Every result: how it was obtained, who solved and checked it</span></a></li><li><a href="corrections.html"><b>Corrections</b><span class="d">What was published and then corrected or withdrawn</span></a></li><li><a href="method.html"><b>Method and review</b><span class="d">How a reading is made, checked and graded, and by whom</span></a></li></ul></div><div class="foot"><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">The code and the working notes on GitHub &#8599;</a></div></div></details>
+    <span class="navlab">Help</span>
+    <a class="navcat" href="catalogue.html"><span class="ncpre">Unsolved </span>catalogue<span class="sticker" aria-hidden="true"><span><b>Help<br>Solve!</b></span></span></a>
+    <a class="navcat" href="further.html">Read further<span class="sticker alt" aria-hidden="true"><span><b>Finish<br>It!</b></span></span></a>
+    <a class="navcat" href="archives.html">To the archive<span class="sticker arc" aria-hidden="true"><span><b>Go<br>Look!</b></span></span></a>
+    <a href="contributors.html">Contributors</a>
+    <a class="navsupport" href="support.html">Support</a>
+    <button class="searchbtn" type="button" aria-label="Search the site" aria-keyshortcuts="/ Control+K"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Search</span><kbd>/</kbd></button>
+    <button class="theme" type="button" aria-label="Switch between dark and light" title="Dark / light"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/></svg></button>
+  </nav>
+</div><span id="content" tabindex="-1"></span></header>
+<div class="search" id="search" hidden>
+  <div class="sbox" role="dialog" aria-modal="true" aria-label="Search the site">
+    <form class="sform" role="search" onsubmit="return false">
+      <svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <input type="search" id="sq" placeholder="Search names, places, shelfmarks, words of the cipher&hellip;" autocomplete="off" spellcheck="false" aria-label="Search" aria-controls="sres">
+      <button type="button" class="sclose" aria-label="Close search">Esc</button>
+    </form>
+    <div class="sres" id="sres" role="listbox" aria-label="Results"></div>
+    <div class="shint"><span><kbd>&uarr;</kbd><kbd>&darr;</kbd> move</span><span><kbd>&crarr;</kbd> open</span><span><kbd>Esc</kbd> close</span><span class="sn" id="sn"></span></div>
+  </div>
+</div>
 <section class="hero">
+<div class="hero-ms" aria-hidden="true" style="--fl:1;--fd:1"><img src="hopken1739-3digit_lead.jpg" width="800" height="81" decoding="async" alt=""></div><!-- /hero-ms -->
 <div class="cipherstrip" translate="no">104 181 108 116 123 154 &middot; 100 121 181 111 181 &middot; 100 181 155 135 108 &middot; 152 154 108<br>hundra tiugu tusen man<br>154 = a &middot; 135 = e &middot; 181 = u/v/w &middot; 100 = t</div>
 <p class="kicker">Constantinople &rarr; Stockholm &middot; three-digit letter cipher &middot; 17/28 February 1739 &middot; key recovered from the ciphertext</p>
 <h1>H&ouml;pken and Carlson&rsquo;s postscript of 17/28 February 1739</h1>
+<p class="readjump"><a href="#texts">Go to the full text &darr;</a></p><!-- /readjump -->
 <p class="sub">Eight short runs of three-digit numbers in a postscript from Constantinople carry what a Polish colonel told the Swedish envoys about Poland and the Russian army; the letter key was rebuilt from the page and all but two code numbers read.</p>
-<p class="meta">Daniel Bourdeau</p>
+<p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-12-10">10 December 2026</time></p>
+<p class="outcome">Method: <a href="glossary.html#ct" title="key recovered from ciphertext-only">ciphertext-only break</a> &middot; Extent: complete</p><!-- /outcome -->
+<p class="credits">Contributed by <a href="contributors.html#kvant">Viktor Kvant</a> (solution)</p><!-- /credits -->
+<div class="seal solved" aria-hidden="true"><span class="long">ciphertext-only</span></div>
 </section>
 <main>
+<nav class="toc" aria-label="On this page"><span>On this page</span><a href="#letter">The postscript</a><a href="#cipher">The cipher</a><a href="#reading">The reading</a><a href="#method">How it was checked</a><a href="#open">What remains open</a><a href="#texts">Full texts</a><a href="#sources">Sources</a></nav>
 <div class="callout glance">
-<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from the ciphertext &middot; 24 of 26 cipher words (short-text rule)</span></p>
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; complete</span></p>
 <dl>
 <dt>The letter</dt><dd>A postscript by Carl Fredrik von H&ouml;pken and Edvard Carlson, Swedish envoys at the Porte, to their despatch of 17/28 February 1739 to the Chancery College in Stockholm. It is in clear Swedish except for eight runs of numbers.</dd>
 <dt>Where</dt><dd>Riksarkivet, Stockholm, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/23 (R0003592), image 265; the clear continuation is image 266. Part of catalogue 2241, which covers the volume.</dd>
@@ -28,7 +80,7 @@
 </div>
 
 <h2 id="letter"><span class="num">01</span> The postscript</h2>
-<figure data-credit="Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/23 (R0003592), image 265, via the Riksarkivet IIIF service"><img src="hopken1739-3digit_ps.jpg" alt="Lower half of a Swedish postscript with lines of three-digit numbers among clear text" loading="lazy"><figcaption>Image 265, lower half: the eight cipher runs, from &ldquo;om 168 106 135&hellip;&rdquo; to &ldquo;&hellip;123 108 135.&rdquo;</figcaption></figure>
+<figure data-credit="Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/23 (R0003592), image 265, via the Riksarkivet IIIF service"><img src="hopken1739-3digit_ps.jpg" width="1100" height="756" decoding="async" alt="Lower half of a Swedish postscript with lines of three-digit numbers among clear text" loading="lazy"><figcaption>Image 265, lower half: the eight cipher runs, from &ldquo;om 168 106 135&hellip;&rdquo; to &ldquo;&hellip;123 108 135.&rdquo; <span class="credit">Image: Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/23 (R0003592), image 265, via the Riksarkivet IIIF service.</span></figcaption></figure>
 <p>The page is headed, in a later hand, &ldquo;H&ouml;r till H&ouml;pkens o. Carlsons dep. 17/28 Febr. 1739&rdquo;. In clear the envoys thank the chancery president for three private letters and for his warning about Poland, and introduce their source: the Polish <em>stolnik</em> and colonel Gurowski, &ldquo;our old intimate friend&rdquo;, who had obtained leave from the Porte to visit them. What Gurowski told them is the part in cipher. The postscript goes on in clear on image 266 about the envoys&rsquo; surprise at their own new negotiation.</p>
 <p>H&ouml;pken and Carlson&rsquo;s other despatches of these years use four-digit codes, three of which have their own pages here (<a href="hopken1740.html">the second code of 1740&ndash;42</a> among them). This postscript uses a different cipher, with its own page.</p>
 
@@ -36,6 +88,7 @@
 <p>Eighteen numbers stand for letters: 100 t, 103 f, 104 h, 106 b, 108 n, 111 g, 115 p, 116 d, 119 o, 121 i/j, 123 r, 125 l, 135 e, 140 k, 152 m, 154 a, 155 s, 181 u/v/w. They are not in alphabetical order. A bar over a number doubles the letter (100&#772; tt, 108&#772; nn, 115&#772; pp); a ring over 154 gives &aring;, a double tick over 154, 119 or 181 gives &auml;, &ouml; or y. Words are spaced. Two numbers, 168 and 105, occur once each and fit no letter; they are read as code words for names.</p>
 
 <h2 id="reading"><span class="num">03</span> The reading</h2>
+<figure class="creveal" data-src="reveal/hopken1739-3digit.json"></figure>
 <p>Cipher words in bold, the clear text around them as written; the two code numbers are marked [?&hellip;].</p>
 <blockquote><p>&hellip; och har han l&aring;tit oss f&ouml;rst&aring; at om <b>[?Sverige] begynner n&aring;get</b>, s&aring; kan man <b>r&auml;kna p&aring; en konfederation i [?Polen]</b>, som l&auml;r d&aring; taga samma mesures. Eljest har han confirmerat at <b>Ryssarne f&ouml;rlorat</b> ansenl: <b>detta kriget</b>, hwilket han har sig ganska w&auml;l bekant, och p&aring;st&aring;r han at ifr&aring;n <b>b&ouml;rjan</b> hafwa <b>de wist mist ett hundra tiugu tusen man</b>, och det af <b>de b&auml;sta</b> och <b>gamle triupperne</b>.</p></blockquote>
 <p>&ldquo;&hellip; and he has given us to understand that if [?Sweden] begins anything, one can count on a confederation in [?Poland], which will then take the same measures. He has also confirmed that the Russians have lost considerably in this war, which he knows very well, and he asserts that since the beginning they have certainly lost a hundred and twenty thousand men, and that of the best and old troops.&rdquo;</p>
@@ -52,12 +105,74 @@
 </ul>
 <p>Count: 26 cipher words, 24 read from the key, 2 holes. A text of fewer than 40 cipher words counts as read with at most two holes (the project&rsquo;s short-text rule). The rest of volume I/9/23 was not searched for more passages in this cipher. The clear text of the postscript is the contributor&rsquo;s transcription and was not checked word by word.</p>
 
+<!-- texts:start -->
+<h2 id="texts">Full texts</h2>
+<p>The transcription and the decryption of every document on this page, so that the reading can be used and checked. Short files are shown here; all are in the repository.</p>
+<h3>Postscript of 17/28 February 1739</h3>
+<p>In a postscript to their despatch of 17/28 February 1739 the Swedish envoys at the Porte report what the Polish colonel Gurowski told them: if Sweden starts anything, a confederation in Poland would follow, and the Russians had lost 120,000 men, of their best and oldest troops, since the start of the war. Only these passages are enciphered.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hopken1739_3digit/transcription_img265.txt">transcription_img265.txt</a></p><pre translate="no"># Höpken &amp; Carlson postscript, 17/28 Feb 1739 (#2241, System 2, R0003592_00265)
+# Verified 121/121 (100.0%) exact base-code match across Blind Reader A and Blind Reader B (0 relabels)
+
+R1: 168 106 135 111 181&quot; 108¯ 135 123 108 154° 111 135 100
+R2: 123 154&quot; 140 108 154 115 154° 135 108 140 119 108 103 135 116 135 123 154 100 121 119 108 121 105
+R3: 123 181&quot; 155 155 154 123 108 135 103 119&quot; 123 125 119 123 154 100
+R4: 116 135 100¯ 154 140 123 121 111 135 100
+R5: 106 119&#x27; 123 121 154 108
+R6: 116 135 181 121 155 100 152 121 155 100 135 100¯ 104 181 108 116 123 154 100 121 181 111 181 100 181 155 135 108 152 154 108
+R7: 116 135 106 154&quot; 155 100 154
+R8: 111 154 152 125 135 100 123 121 181 115¯ 135 123 108 135</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hopken1739_3digit/decryption_img265.txt">decryption_img265.txt</a></p><pre translate="no"># Mechanical replay of transcription_img265.txt via key_sys2.tsv + deterministic Swedish diacritic rule
+# Single-occurrence nomenclator holes 168 and 105 are excluded from key_sys2.tsv and shown as [168], [105].
+
+R1: [168]begynnernåget
+R2: räknapåenkonfederationi[105]
+R3: ryssarneförlorat
+R4: dettakriget
+R5: börian
+R6: deuistmistetthundratiugutusenman
+R7: debästa
+R8: gamletriupperne</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hopken1739_3digit/reading_marked.txt">reading_marked.txt</a></p><pre translate="no"># Höpken and Carlson, postscript to the despatch of 17/28 February 1739, Riksarkivet, Diplomatica Turcica
+# SE/RA/2119/2119.1/I/9/23 (R0003592), image 265. Viktor Kvant&#x27;s reading (reading.md, reading_img265.tsv), cipher words
+# marked at the round-33 review (10 Dec 2026). Words written in cipher are inside ⟦ ⟧; the rest is the clear text of the
+# postscript (Kvant&#x27;s transcription, not counted and not checked word by word here).
+# [?x] = a code group with no value in key_sys2.tsv (168, 105), supplied from the sentence; a hole.
+# Spelling as the key gives it: u/v/w are one number (181), i/j one (121); the overbar doubles a letter, the ring makes
+# a å, the double tick ä/ö/y (stated once here, not marked). &quot;triupperne&quot; is as written (121 i where troupperne wants o).
+# 26 cipher words, 24 read from the key, 2 holes (short-text floor: under 40 words, at most 2 holes).
+
+P.S. Wij hafwe förutan de publique brefwen, också haft den äran at bekomma Wälb: Hr: Cantzlie Rådets 3ne particuliere skrifwelser af d. 24, 27 Octobr samt d. 19 Decembr. Af Wälb: Hr: Cantzlie Rådets avertisement ang:de Polen, hafwe wij giordt god usage. Den hijt ankomne Polske Stolniken och öfwersten Gurowski är wår gamla intime wän, som har begärat exprés lof af Porten at få komma til oss, emedan som han blifwit logerad i Constantinople. Han har ock fått samma permission och har han låtit oss förstå at om ⟦[?Sverige] begynner någet⟧, så kan man ⟦räkna på en konfederation i [?Polen]⟧, som lär då taga samma mesures. Eljest har han confirmerat at ⟦Ryssarne förlorat⟧ ansenl: ⟦detta kriget⟧, hwilket han har sig ganska wäl bekant, och påstår han at ifrån ⟦början⟧ hafwa ⟦de wist mist ett hundra tiugu tusen man⟧, och det af ⟦de bästa⟧ och ⟦gamle triupperne⟧.</pre></details>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hopken1739_3digit/translation_en.txt">translation_en.txt</a></p><pre translate="no"># English translation of reading_marked.txt (round-33 review, 10 Dec 2026, from Viktor Kvant&#x27;s translation).
+# [?x] = the two code groups with no value (168, 105), supplied from the sentence.
+
+P.S. Besides the public letters, we have also had the honour of receiving Your Worship&#x27;s three private letters of 24 and 27 October and 19 December. We have made good use of Your Worship&#x27;s intelligence regarding Poland. The Polish stolnik and colonel Gurowski, who has arrived here, is our old intimate friend; he asked the Porte for express leave to visit us, since he has been lodged in Constantinople. He has received that permission, and he has given us to understand that if [?Sweden] begins anything, one can count on a confederation in [?Poland], which will then take the same measures. He has also confirmed that the Russians have lost considerably in this war, which he knows very well, and he asserts that since the beginning they have certainly lost a hundred and twenty thousand men, and that of the best and old troops.</pre></details>
+<p class="ftext">Key: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hopken1739_3digit/key_sys2.tsv">key_sys2.tsv</a></p>
+<!-- texts:end -->
 <h2 id="sources"><span class="num">06</span> Sources</h2>
 <ul>
 <li>Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/23, Brev till Kanslikollegium 1738&ndash;1741 (R0003592), images 264&ndash;266: <a href="https://sok.riksarkivet.se/bildvisning/R0003592_00265">image 265</a>, <a href="https://lbiiif.riksarkivet.se/arkis!R0003592/manifest">IIIF manifest</a>.</li>
 <li>Viktor Kvant&rsquo;s files: transcription, blind passes, key, decryption and reading, in the repository folder; the four-digit passage of image 37 he sent with it is in <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/hopken1739_2241">targets/hopken1739_2241</a>, still in progress.</li>
 </ul>
 <p class="muted">Files: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/hopken1739_3digit">targets/hopken1739_3digit</a>.</p>
+<!-- cite:start -->
+<details class="cite" id="cite"><summary>Cite this page</summary>
+<p class="citetext">Viktor Kvant, “Höpken and Carlson’s postscript of 17/28 February 1739 in a three-digit cipher”, Cyphersolver, posted 10 December 2026, repository commit 8af5ea2865, https://cyphersolver.com/hopken1739-3digit.html.</p>
+<p class="citebtns"><button type="button" data-copy="Viktor Kvant, “Höpken and Carlson’s postscript of 17/28 February 1739 in a three-digit cipher”, Cyphersolver, posted 10 December 2026, repository commit 8af5ea2865, https://cyphersolver.com/hopken1739-3digit.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-hopken1739-3digit,
+  author = {Viktor Kvant},
+  title = {Höpken and Carlson’s postscript of 17/28 February 1739 in a three-digit cipher},
+  year = {2026},
+  howpublished = {Cyphersolver},
+  note = {posted 10 December 2026, repository commit 8af5ea2865},
+  url = {https://cyphersolver.com/hopken1739-3digit.html}
+}">Copy BibTeX</button></p>
+</details>
+<!-- cite:end -->
 </main>
-<!-- site:footer -->
+<footer><div class="in">
+  <span>Daniel Bourdeau, September 2026 &middot; Text released under CC BY 4.0 &middot; Riksarkivet, Stockholm, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/23 (R0003592), via Riksarkivet IIIF; key and reading by Viktor Kvant</span>
+  <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="ostermann1737.html" rel="prev">&larr; Ostermann to Kalushkin 1737 1737</a><a href="hopken1740-code3.html" rel="next">H&ouml;pken and Carlson, third code 1740 1740 &rarr;</a><a href="https://github.com/dbourdeau/cyphersolver/issues/new?template=verification.yml&amp;title=Verification%3A+hopken1739-3digit&amp;page=https%3A%2F%2Fcyphersolver.com%2Fhopken1739-3digit.html" rel="noopener">Contest or verify this reading &#8599;</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="support.html">Support &hearts;</a><a href="feed.xml">Feed</a><a href="#top">Top &uarr;</a></nav>
+</div></footer>
+<script src="cipher-reveal.js?v=2ca93935" defer></script>
+<script src="zoom.js?v=08b955d0" defer></script>
+<script src="site.js?v=08b955d0"></script>
 </body></html>
