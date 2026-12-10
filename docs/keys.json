@@ -6701,9 +6701,6 @@
    "note": "a/o, b/w, c/x, d/p, e/k, f/i, g/y, h/z, l/r, m/n, s/t, u/q, ä/ö, with code numbers 3, 6, 7, 8, 9, 11, 15 and a sign for Prague; rebuilt by Andrew Beling with AI agents from letter 1 and its decipherment of the time, frozen 28 Nov 2026; targets/prague1611/key/key.tsv."
   },
   {
-   "note": "One four-digit group per character, laid out by radical and stroke count in an order of its own. 104 codes of telegram 331 valued here from the decode of a same-day Hong telegram (item 139) and a clear letter (item 143); targets/qing1909t331/key.tsv."
-  },
-  {
    "id": "k-uchtritz-diary1805",
    "label": "Emil Üchtritz's diary cipher, 1805 (letters rebuilt from the entry of 28 May)",
    "kind": "rebuilt here",
@@ -11079,9 +11076,6 @@
    "note": "table rebuilt from letter 1's decipherment of the time and frozen; carries over to letters 2-3 (registered test against the decipherments passed, against a word list missed); every word also has the decipherment of the time beside it"
   },
   {
-   "note": "75 groups fixed by the decode of item 139 and the letter of item 143, 38 probable from context and code position; 5 of 118 body groups open"
-  },
-  {
    "key": "k-we028",
    "target": "seward1867",
    "how": "read unchanged",
@@ -13012,7 +13006,16 @@
    "key": "k-prague1611-swap"
   },
   {
+   "source": "s-cyphersolver",
    "key": "k-uchtritz-diary1805"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-baldovino1555"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-cantersten1648"
   },
   {
    "source": "s-cyphersolver",

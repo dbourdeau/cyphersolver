@@ -108,7 +108,7 @@ def load():
             x = parent[x]
         return x
     for l in web['links']:
-        if l['how'] in ('read unchanged', 'rebuilt from', 'partial'):
+        if l.get('how') in ('read unchanged', 'rebuilt from', 'partial'):
             parent[find('t:' + l['target'])] = find(l['key'])
     del SKIPPED[:]
     groups, n_targets = collections.defaultdict(list), 0
