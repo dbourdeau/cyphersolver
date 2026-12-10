@@ -94,3 +94,31 @@ PY3
 ~~~
 
 Omission 0 uses all 25 documents. Omissions 2 and 19 put the manuscript pair second. Every other omission puts it first.
+
+## Testing the sign in Nicaragua and cómo
+
+From the target directory use the corrected text and numbered files from the first recipe. The third run excludes complete source documents containing the normalized string `nicaragua`, including matches in the edition’s headings. The six omitted documents are II, XIV, XV, XVI, XXI and XXIV.
+
+~~~sh
+python loop_check.py --two-values kinkTwo
+python loop_check.py --two-values kinkTwo --corpus "$sample/corrected.txt"
+python - "$sample" <<'PY3'
+import sys
+from pathlib import Path
+from trial import lm
+
+folder = Path(sys.argv[1])
+corrected = (folder / "corrected.txt").read_text()
+kept = []
+offset = 0
+for number in range(1, 26):
+    raw = (folder / f"{number:02}.txt").read_text()
+    part = corrected[offset:offset + len(raw)]
+    offset += len(raw)
+    if "nicaragua" not in lm.norm(part, "early", False):
+        kept.append(part)
+assert offset == len(corrected) and len(kept) == 19
+(folder / "without-name-documents.txt").write_text("".join(kept))
+PY3
+python loop_check.py --two-values kinkTwo --corpus "$sample/without-name-documents.txt"
+~~~
