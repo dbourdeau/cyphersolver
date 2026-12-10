@@ -53,14 +53,33 @@ reading of every value on image 37.
 - Image 37 opened (Riksarkivet IIIF, 2400 px): a bare spread of four-digit groups with clear Swedish words between the
   runs, no gloss. The transcription was not compared group by group with the image.
 
+## Round 34 (10 Dec 2026): word count and key provenance (PR #1733)
+
+- Viktor Kvant added `reading_img037_words.tsv`, one row per cipher word of image 37, and `verify_replay.py` now
+  replays it (0 mismatches, every group used once). **Count by the read bar: 86 of 115 cipher words (74.8%)**: 86 decode
+  as written, 6 are emended (W_typo) and 23 have an unattested group or are read by sense (HOLE). Groups: 282 of 308.
+  The words build Swedish sentences with holes: the Grand Vizier's ultimatum to the Emperor (restitution of Belgrade,
+  the Passarowitz and Carlowitz treaties as the basis), couriers from France and England, the Queen of England's
+  death not yet confirmed, the Porte's enemies' eagerness for peace. No reading file or English translation was sent,
+  so image 37 is not yet a text entry; it stays "not read" in `profile.json` until they exist.
+- `key_sys1.tsv` now gives the source volume of each of its 248 codes (I/9/20 hopken1735, I/9/21 hopken1739, I/9/23
+  glossed leaves).
+- **The merge question.** The contributor answers that I/9/20, I/9/21 and I/9/23 share one bilingual first code of
+  1735-1739, the apparent 1735/1739 differences being splices in the hopken1735 decode or Swedish/French glosses of one
+  concept (1280 = Keijsaren / l'Empereur), and that image 37 (1738) belongs chronologically with hopken1739, or in one
+  1735-39 folder. If it holds, hopken1735, hopken1739 and this passage are one key and belong in one folder (one key,
+  one folder). Not checked in review: the pooled key was built from those same volumes, so its agreement with them is
+  partly circular; a code-by-code comparison of the hopken1735 and hopken1739 keys as filed, each from its own glosses,
+  is needed before folders are merged (owner's decision).
+
 ## Remaining gaps
 
-- Word-level count of image 37 - blocker: workable; a reading file with one row per cipher word, holes marked, is needed
+- Reading file and English translation for image 37 (86 of 115 words read; word table in `reading_img037_words.tsv`) - blocker: workable
 - Values used on image 37 that are attested in only one volume or disagree between the hopken1735 and hopken1739 keys -
-  blocker: workable; record the source volume of each value and settle the key state of 1738
+  blocker: workable; source volumes now recorded in `key_sys1.tsv` (round 34); the key state of 1738 is still to settle
 - Transcription of image 37 against the image (contributor's two blind readers agree on 305 of 308) - blocker: workable
 - The rest of the volume: other bare passages, and the glossed ones read from their gloss - blocker: not-attempted
-- Merge: whether image 37 belongs in `hopken1735` or `hopken1739` (same code family) - blocker: workable; owner's decision
+- Merge: the contributor holds that hopken1735, hopken1739 and image 37 share one 1735-39 code, and puts image 37 with hopken1739 - blocker: workable; compare the two filed keys code by code, then owner's decision
 
 ## Escalation
 

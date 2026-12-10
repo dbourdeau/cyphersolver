@@ -65,9 +65,28 @@ a different key, with its own folder. azuares1837 (N.2) is a different system.
 - Contamination: Brice Dudout's key and partial reading (9 Nov, unpublished); no edition of these dispatches is known
   (catalogue vetting). The contributor names no AI model.
 
+## Round 34 (10 Dec 2026): BABILONICO's source and a second pass at the images (PR #1733)
+
+- **How BABILONICO was found** (contributor's answer to round 33): by ciphertext-only cryptanalysis of no. 728, period
+  10 by Kasiski and index of coincidence over the 25-letter alphabet without w and ñ; no clear statement or riddle in
+  the dossier names it. Corroborated by the decoded close of no. 728, which announces AMABILISIMO, and by the
+  triplicate of no. 728 (images 42-43, enclosed in no. 748), whose second half is enciphered again under BABILONICO at
+  a shifted phase ending with AMABILISIMO (contributor's report; the triplicate is not transcribed in this folder).
+  Brice Dudout had recovered no. 728's key earlier (issue #367, unpublished), so this is an independent recovery.
+- **Second pass at the images.** The contributor re-read the 62 emended words and the unread one at the PARES images
+  (2.5x) and changed 64 letters in `transcription.txt` (`relabel_checks.md` section 3), so 49 more words now decode as
+  written: their count is 218 of 232 (94.0%; no. 728 75/77, no. 746 page 1 61/62, 14 Sept 27/28, 15 Sept 55/65), with
+  13 words kept as the writer's slips and 1 unread. `verify_replay.py`: 0 mismatches; holdout check valid (files
+  unchanged).
+- **Count kept at 169 of 232 (72.8%) until a second reader.** The re-read was made by the first transcriber with the
+  decode in view, and every one of the 64 changes goes toward the expected word. Under the standard of this folder and
+  of villafranca1837 (jeanfrrr's 24 re-read signs), a sign changed after decryption is settled by a second reader at
+  the image; until then the 49 words stay holes. The changes are recorded, and the contributor's 218 of 232 is given
+  beside the strict count.
+
 ## Outcome so far
 
-Method: key recovered from ciphertext-only for BABILONICO (source to be confirmed with the contributor), AMABILISIMO
+Method: key recovered from ciphertext-only for BABILONICO (period-10 analysis of no. 728, contributor's answer of round 34), AMABILISIMO
 from the plaintext of no. 728. Class: read in part over four passages (169 of 232 words strictly, 72.8%); the dossier
 as a whole is mostly untranscribed. Key: recovered (both keywords). No write-up until the remaining pages are
 transcribed and the emended words checked at the images.
@@ -75,10 +94,9 @@ transcribed and the emended words checked at the images.
 ## Remaining gaps
 
 - Images 22-32 (no. 746 after page 1), 34-36, 47 lines 8 onward, 48 and 49-58 - blocker: workable; not transcribed; both keys known.
-- The 62 emended words (W_typo in `reading_words.tsv`) - blocker: workable; each letter to be checked at the PARES image by a second reader.
+- The 62 emended words of round 33: 49 re-read by the contributor at the images (64 letters changed in `transcription.txt`, round 34) and 13 kept as the writer's slips - blocker: workable; a second reader at the PARES images.
 - The unread word of the 15 Sept dispatch (image 60 line 9, "qfrl", read by sense as "mano del") - blocker: workable; recheck at the image.
 - The triplicate of no. 728 (images 42-43) - blocker: workable; not transcribed (a control on no. 728's transcription).
-- Source of BABILONICO - blocker: workable; to be asked of the contributor.
 
 ## Escalation
 
@@ -91,7 +109,8 @@ transcribed and the emended words checked at the images.
 
 ## Transcription doubts
 
-- the 62 W_typo words (`reading_words.tsv`, column note) - read: the letter that gives the word; checked: decode only (contributor's two blind readers agree 95-98% by letter, `relabel_checks.md`); pairs g/q, m/u, r/v, n/u, e/c, x/p most often.
+- the 64 letters changed in round 34 (`relabel_checks.md` section 3) - read: the letter that gives the word; checked: image (contributor, 2.5x, decode in view), decode; not by a second reader
+- the 62 W_typo words of round 33 (`reading_words.tsv`, column note) - read: the letter that gives the word; checked: decode only (contributor's two blind readers agree 95-98% by letter, `relabel_checks.md`); pairs g/q, m/u, r/v, n/u, e/c, x/p most often.
 - image 60 line 1 right margin - read: as `transcription.txt`; checked: decode; the contributor reports a curl that shifted H1's lines 2-5 by one letter.
 
 ## Credits

@@ -32,6 +32,11 @@ F. W. Bradley (San Francisco) and Alexander Granger. Catalogue 5468 (bunkerhill7
   identification of McNeill's as the company's code is the contributor's; catalogue lead 1425 had found no match on
   Cryptiana.
 
+## Round 34 (10 Dec 2026): imprint corrected (PR #1733)
+
+- Viktor Kvant corrected the imprint in `KEY.md`, `SOURCES.md`, `README.md` and the `key.tsv` header to New York,
+  American Code Company, 1895, as asked in round 33. No value, count or class changes.
+
 ## Count at the review (read bar: only sure words count)
 
 Cipher words are the code words (clear words not counted). A garbled code word corrected by a period source (a

@@ -99,6 +99,19 @@ README with readings and translations) and `verification/` (two RFC 3161 frozen 
   Views 11-16 and 19 lines 1-13 lie between the two contributors' passages, so the phase link between view 11 and
   jeanfrrr's view 17 (phase 10) is not testable until they are transcribed.
 
+## Round 34 (10 Dec 2026): second pass at the images (PR #1733)
+
+- Viktor Kvant re-read the 70 emended words at the PARES images (2x-2.5x; `contributor_tydverk/relabel_checks.md`
+  section 4): 9 glyphs in 8 words were misreadings and are corrected in `contributor_tydverk/transcription.txt`, and
+  `smy` (word 93) is reclassified as S.M.Y. (Su Magestad Ymperial), giving their count of 159 of 222 (71.6%). The other
+  61 are, in the contributor's view, Villafranca's own lookup slips and stay emended (holes either way).
+  `verify_replay.py`: 0 mismatches.
+- **Count kept at 150 of 222 (67.6%)** until a second reader confirms the 9 changed glyphs and the reading of `smy`, as
+  for jeanfrrr's 24 re-read signs: the re-read is the first transcriber's, with the decode in view. "The scans confirm
+  the 61 are the writer's slips" is the same reader's judgement and does not change the count.
+- Not done since round 33: views 12-16 and view 19 lines 1-13, which close the sheet and test the phase link to
+  view 17.
+
 ## Outcome so far
 
 Method: read with known key (the writer's 27-unit alphabet and Pythagorean table, view 7 and view 6, and the keyword
@@ -110,7 +123,7 @@ the emended letters are checked at the images.
 ## Remaining gaps
 
 - Views 12-16 and view 19 lines 1-13 - blocker: workable; not transcribed; key and running rule known.
-- The 70 emended words of views 10-11, 19-20 and the 24 re-read signs of views 17-18 (`sign_changes.tsv`) - blocker: workable; a second reader at the PARES images (1031-1049 px; the archive's higher-resolution scans would help).
+- The 70 emended words of views 10-11, 19-20 (9 glyphs in 8 words re-read and changed by the contributor in round 34, `smy` read S.M.Y.) and the 24 re-read signs of views 17-18 (`sign_changes.tsv`) - blocker: workable; a second reader at the PARES images (1031-1049 px; the archive's higher-resolution scans would help).
 - The 2 unread words (view 10 line 10, view 19 lines 14-15) and one unit of view 18 line 10 - blocker: illegible; blots and a heavy pencil slash.
 - View 6 riddle and view 7 alphabet - blocker: workable; reported by Viktor Kvant, not seen in review (PARES 429/502 to the review sessions).
 - The link with the Azuares notation (N.2) - blocker: workable; not attempted.

@@ -1,7 +1,7 @@
 # capponi1486: Piero Capponi to Lorenzo de' Medici, League camp, 22 June 1486 (ASF MAP XLIII doc. 8; catalogue 2554)
 
 Status: in progress (key from the glosses of the sister letters; 13 of the letter's about 110 cipher lines
-transcribed and word-divided, 141 of 179 words decoded as written; the rest of the letter not transcribed).
+transcribed and word-divided, 143 of 179 words counted as read (round 34); the rest of the letter not transcribed).
 Filed 10 Dec 2026 by the maintainer review (round 33) from PR #1715 / issue #1716 by Viktor Kvant (@Precatio).
 
 ## Document
@@ -58,10 +58,25 @@ a division-like sign, a k-like sign) are left unvalued.
   not read on paper). McBratney's unfiled decode of 14 Nov and Gabbrielli key 21 exist; the contributor does not cite
   either. The contributor names no AI model.
 
+## Round 34 (10 Dec 2026): Gabbrielli key 21 (PR #1733)
+
+- Viktor Kvant compared the 32 gloss-extracted signs with Gabbrielli key 21 (ASF, Dieci di Balìa key volume 1, Ilardi
+  reel 58 frame 58-25, Yale Dataverse doi:10.60600/YU/XKVOWE, CC0; the identification is Malcolm McBratney's): no
+  contradiction. Two signs added to `key.tsv` from key 21: the downward triangle `S_TRI` = e (column E, row 2; the two
+  UNK of pos 31 line 5, now "et" twice), and a straight-stemmed q, `q_n` = n (column N, row 2, against the curled q = r
+  of column R). Five q of "non" were relabelled `q_n` in `transcription.txt` (pos 31 lines 1, 3, 7; pos 30 line 4
+  twice). The division-like and k-like signs of pos 30 lines 5-6 are not on the key's alphabet and stay unvalued.
+  Their count: 148 of 179 (82.7%). `verify_replay.py`: 0 mismatches; holdout check valid.
+- Frame 58-25 was not opened in review (the Dataverse host was refused by this session's network proxy).
+- **Count: 143 of 179 (79.9%).** The two "et" are read from an external key value and count. The five "non" were
+  emended in round 33 and are now decoded by relabelling a sign already transcribed, a change made by the first
+  transcriber after decryption; they stay holes until a second reader sees the two q shapes at the image (the same
+  standard as alcudia1837 and villafranca1837). pos 30 46/60, pos 31 97/119.
+
 ## Outcome so far
 
 Method: key recovered based on adjacent plaintext (the contemporary glosses of the sister letters in the same filza;
-the same key as Gabbrielli key 21 per McBratney). Class: read in part over 13 lines (141 of 179 words strictly, 78.8%);
+the same key as Gabbrielli key 21 per McBratney). Class: read in part over 13 lines (143 of 179 words strictly, 79.9%, round 34);
 most of the letter untranscribed. Key: recovered (32 signs; 3 signs of doc. 8 unvalued). No write-up until the letter
 is transcribed.
 
@@ -69,13 +84,14 @@ is transcribed.
 
 - pos 30 lines 1-3 and 9 onward, pos 31 lines 9 onward, pos 32-33 (about 97 of 110 lines) - blocker: workable; not transcribed; the key is in hand.
 - 25 unread and 13 emended words of the 13 lines - blocker: workable; recheck at the 1272-px IIIF images; compare with Gabbrielli key 21.
-- The three unglossed signs (triangle, division-like, k-like) - blocker: workable; Gabbrielli key 21 may value them.
+- The division-like and k-like signs (pos 30 lines 5, 6) - blocker: workable; not on key 21's alphabet per the contributor; nomenclator columns of key 21 to check.
+- The five q relabelled q_n in "non" (round 34) - blocker: workable; a second reader at the IIIF images for the straight against curled q.
 
 ## Escalation
 
 - [x] siblings: docs 6 and 13 (glossed) give the key; doc. 3 used by McBratney; docs 10, 12, 14 are other keys (entries 2555-2557).
 - [n/a] clear-pages: only a short clear salutation on doc. 8; no decipherment on the leaves.
-- [ ] known-keys: Gabbrielli key 21 (Ilardi reel 58 frame 58-25) not compared sign by sign with `key.tsv` in review.
+- [x] known-keys: Gabbrielli key 21 (Ilardi reel 58 frame 58-25) compared sign by sign by the contributor (round 34): no contradiction, two values added; not opened in review.
 - [ ] print: Lettere di Lorenzo IX notes not read on paper; Pontieri prints only the glossed letters.
 - [ ] key-rebuild: the three unvalued signs.
 - [ ] retry: emended and unread words at the images.
@@ -84,7 +100,8 @@ is transcribed.
 
 - e / c crescents (throughout) - read: as `transcription.txt`; checked: decode, independent transcription (21 of the 51 disagreements between the blind readers on pos 31 lines 1-6 are this pair).
 - the three unglossed signs (pos 31 line 5 twice, pos 30 lines 5 and 6) - read: UNK; checked: image (contributor); no value.
-- q in "non" - read: q; checked: decode; value r in the key, n by sense here.
+- q in "non" (pos 31 lines 1, 3, 7; pos 30 line 4 twice) - read: q_n = n (round 34, straight stem, key 21 column N); checked: image (contributor, decode in view), decode, external key; not by a second reader
+- triangle (pos 31 line 5 twice) - read: S_TRI = e (key 21 column E); checked: image (contributor), external key (contributor), decode
 
 ## Credits
 
