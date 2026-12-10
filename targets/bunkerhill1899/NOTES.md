@@ -1,6 +1,8 @@
 # Bunker Hill and Sullivan Mining Co., coded telegrams of May-August 1899 in McNeill's Code (University of Idaho, MG 367; catalogue 5468-5472)
 
-Status: in progress (round-33 review, 10 Dec 2026). The five telegrams decode with McNeill's Code (1895) and three
+Status: in progress. The 11 December source check confirms all eight code words of #5469 and “interests” in #5471, bringing the total to **48/59 (81.4%)**. See [the August witnesses](august_witnesses.md) for the manuscript decoding, the Carlin correspondence and the two proceedings in #5470.
+
+At the round-33 review (10 Dec 2026): The five telegrams decode with McNeill's Code (1895) and three
 glossed words of the company's private addenda; by the read bar four are read (three of them under the short-text
 floor) and the fifth (5470, 7 Aug 1899) is under 60%. Nothing could be compared with the originals or the codebook
 pages from here: objects.lib.uidaho.edu and the Internet Archive's page servers are refused by this session's network
@@ -13,7 +15,7 @@ F. W. Bradley (San Francisco) and Alexander Granger. Catalogue 5468 (bunkerhill7
 21 May). One codebook for all five, so one folder.
 
 **Contributed by Viktor Kvant (GitHub Precatio, ORCID 0009-0005-3886-6007, Tydverk), PR #1695 and issue #1696,
-10 Dec 2026**, with AI agents. Files kept as sent: `README.md`, `KEY.md`, `SOURCES.md`, `relabel_checks.md`,
+10 Dec 2026**, with AI agents. Files originally contributed: `README.md`, `KEY.md`, `SOURCES.md`, `relabel_checks.md`,
 `key.tsv` (49 entries), `alignment_5468.tsv` ... `alignment_5472.tsv`, `alignment_5472_sister268.tsv`,
 `reading_5468.md` ... `reading_5472.md`, `blind_pass1_reader_a.txt`, `blind_pass1_reader_b.txt`, `verify_replay.py`,
 `verification/` (four pre-registered held-out tests of an OCR index of the codebook, all not validated).
@@ -37,7 +39,7 @@ F. W. Bradley (San Francisco) and Alexander Granger. Catalogue 5468 (bunkerhill7
 - Viktor Kvant corrected the imprint in `KEY.md`, `SOURCES.md`, `README.md` and the `key.tsv` header to New York,
   American Code Company, 1895, as asked in round 33. No value, count or class changes.
 
-## Count at the review (read bar: only sure words count)
+## Current count (read bar: only sure words count)
 
 Cipher words are the code words (clear words not counted). A garbled code word corrected by a period source (a
 pencil correction on the form, the same word typed in the same-day cover letter, the amount stated in a clear follow-up
@@ -47,14 +49,13 @@ rule does not cover a group that stands for a whole word). Unglossed private add
 | Item | Words | Holes | Read | Notes |
 |---|---|---|---|---|
 | 5468 (bunkerhill72) | 8 | 2 | 6 | Annatestic (addenda, unglossed); supiness (two letters short of Supineness). billor -> debir read (period pencil correction). Short-text floor. |
-| 5469 (bunkerhill92) | 8 | 1 | 7 | Naimonetes (one letter from Maimonetes). Short-text floor. |
+| 5469 (bunkerhill92) | 8 | 0 | 8 | Naimonetes = protest, confirmed by the full handwritten decoding on bunkerhill93. |
 | 5470 (bunkerhill97) | 18 | 8 | 10 | Hannibal, Judah, consolations x2, Edward, dumah x2 (addenda, unglossed; referents suggested by the clear letter bunkerhill94); hauteuer. 55.6%. |
-| 5471 (bunkerhill262) | 17 | 2 | 15 | erkundigem, despasajas. vermifugel -> vermifugal read ($10,000 in the clear letter bunkerhill284). Short-text floor. |
+| 5471 (bunkerhill262) | 17 | 1 | 16 | despasajas remains open. Burbidge restates “remaining interests” (erkundigem) in the same sentence that confirms the amount. vermifugel -> vermifugal read ($10,000 in the clear letter bunkerhill284). Short-text floor. |
 | 5472 (bunkerhill280) | 8 | 0 | 8 | decolletea -> Decolleter read (typed so in the cover letter bunkerhill268). |
 | 5472 sister wire (bunkerhill268) | 3 | 0 | 3 | |
 
-Five catalogue items: 46 of 59 code words (78.0%); the contributor's 51 of 59 counts the five one-letter corrections as
-read.
+The five catalogue items have 48 of 59 code words read (81.4%). Round 33 counted 46. The original key replay accepts three additional spelling corrections by similarity.
 
 ## Checked at the review
 
@@ -73,10 +74,9 @@ read.
 
 - Unglossed private addenda words (Annatestic; Hannibal, Judah, consolations, Edward, dumah) - blocker: no-key-material;
   the company's addenda list does not survive in the digitised collection as far as the contributor searched
-- Code words one or two letters off the codebook (supiness, Naimonetes, hauteuer, erkundigem, despasajas) - blocker:
+- Code words one or two letters off the codebook (supiness, hauteuer, despasajas) - blocker:
   workable; holes by the read bar unless a period source confirms them; owner's ruling on telegraph garbles possible
-- Forms, glosses, clear letters and codebook pages against the images - blocker: workable; hosts refused by this
-  session's network proxy
+- Image checks beyond the August wires, their cited correspondence and the five disputed printed forms are still open.
 
 ## Escalation
 

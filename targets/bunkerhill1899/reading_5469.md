@@ -14,5 +14,6 @@
 ## Edited Reading
 > **⟦Beale⟧** filed **⟦protest⟧ ⟦last November⟧**; **⟦has not been heard of since⟧**. **⟦Beale⟧ ⟦went to⟧** Coeur d'Alene today **⟦to investigate⟧**; **⟦will telegraph again as soon as possible⟧** [as soon as I] hear from him.
 
-## Historical Note
-Fully corroborated two days later by Burbidge's clear letter from Hotel Spokane (`bunkerhill94`, 7 August 1899): *"Our protest filed Nov. 3/98 is still in the local office... Beale had already started for Coeur d'Alene to ascertain the present situation, as it is impossible to get any satisfactory information by correspondence with the Land Office."*
+## Manuscript evidence
+
+The separate handwritten decoding gives “Beale filed Protest last November” and repeats Beale later in the message. On the telegram itself, only the first Abash has the pencil gloss. Burbidge’s August 7 letter dates the filing to November 21, 1898. [Manuscript decoding](https://objects.lib.uidaho.edu/bunkerhill/bunkerhill93.pdf) · [August 7 letter](https://objects.lib.uidaho.edu/bunkerhill/bunkerhill94.pdf) · [Phrase alignment and sources](august_witnesses.md)
