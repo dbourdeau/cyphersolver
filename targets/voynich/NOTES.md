@@ -11,6 +11,21 @@ marked with an asterisk. Two independent baseline scripts (`baseline.py`, `basel
 the agents ran reproduce the a1/a2 headline numbers (h2 2.32 raw EVA without spaces, Zipf slope -1.04,
 adjacent repeats 0.81%).
 
+## 0--. 10 Dec 2026: label loci restored in the IVTFF parser (issue #1756, Youngwoo Yoon)
+
+Reported by Youngwoo Yoon (yyw0220-rgb) in issue #1756, with ChatGPT. `parse_ivtff.py` accepted only the locus
+position codes `@ + * =`; IVTFF 2.0.1 (Table 8) also uses `&`, `~` and `/` (an `&` separates two entries on one
+circular line), so those loci were dropped. Fixed (the class is now `[@+*=&~/]`; `!` is still skipped) with a unit test,
+`tests/test_parse_ivtff.py`, which fails on the old pattern. **Reported, not reproduced here** (voynich.nu and his
+copy of ZL3b-n.txt are refused by this review environment's network proxy): on ZL3b-n the fix adds 336 label loci
+(5,049 to 5,385 loci, 38,592 to 39,020 tokens; L 693 to 1,029; 270 of the 299 zodiac labels Lz), leaves the 4,130 P loci
+unchanged, and dropping the new IDs gives back the committed TSV byte for byte. **Effect here:** none on any figure.
+Every analysis in this folder reads locus P only, and the private parsers in `b1_segmentation.py`, `v_a2.py` and
+`v_a5.py` also keep P only. The committed `data/ZL3b-n.words.tsv` is left as it is (its hash is pinned by
+`contributor_jaeger_linebreak/`); a run of `parse_ivtff.py` on the raw file now includes the labels. His a/e split
+across the zodiac panels (more a from Pisces to Cancer, more e from Leo to Sagittarius) is recorded in the issue,
+not checked here, and chosen after inspection by his own account.
+
 ## 0-. 8 Dec 2026: line-break control for the edge-glyph link (issue #1520, Andreas Jäger)
 
 Contributed by Andreas Jäger (JaegerAndi) in issue #1520 (8 Dec 2026), with Claude and GPT; his bridge files from

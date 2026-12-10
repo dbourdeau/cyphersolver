@@ -9,6 +9,9 @@ where line_words is the space-separated list of words after cleaning:
   - alternatives [a:b] -> first reading a;  uncertain glyph ? kept as ? (words containing ? are flagged)
   - '.' = word break; ',' = uncertain word break, treated as a break
 Page metadata comes from the page header  <f1r> <! $Q=A $P=A $F=a $B=1 $I=T $L=A $H=1 ...>
+The committed data/ZL3b-n.words.tsv (5,049 loci, hash pinned by contributor_jaeger_linebreak/) was written before the
+10 Dec 2026 locus-code fix and lacks those label loci; its paragraph (P) rows, the only ones the analyses here read,
+are unaffected.  Re-running this script on the raw file adds the labels.
 usage: python parse_ivtff.py data/ZL3b-n.txt [more files]
 """
 import re, sys, pathlib, collections
@@ -19,7 +22,10 @@ def parse(path):
         m = re.match(r'<(f\d+[rv]\d?|[a-z]\w*)>\s*<!([^>]*)>', raw)
         if m and '.' not in m.group(1):
             cur = m.group(1); vars_ = dict(re.findall(r'\$(\w)=(\w+)', m.group(2))); meta[cur] = vars_; continue
-        m = re.match(r'<(f\d+[rv]\d?|\w+)\.(\d+),([@+*=])([A-Za-z])(\w*)>\s*(.*)$', raw)
+        # locus position codes (IVTFF 2.0.1, Table 8): @ + * = & ~ / are text loci; ! is still skipped, as before.
+        # Before 10 Dec 2026 the class was [@+*=], which dropped every & ~ / locus: 336 label loci of ZL3b-n,
+        # among them 270 of the 299 zodiac labels (issue #1756, Youngwoo Yoon, who found the 4,130 P loci unchanged).
+        m = re.match(r'<(f\d+[rv]\d?|\w+)\.(\d+),([@+*=&~/])([A-Za-z])(\w*)>\s*(.*)$', raw)
         if not m: continue
         folio, ln, tag, ltype, sub, text = m.groups()
         pstart = '<%>' in text; pend = '<$>' in text
