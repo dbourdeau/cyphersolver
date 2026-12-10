@@ -6,7 +6,7 @@
 *à Varsovie le 1. Aout. 1733.*
 
 - `p194_L01`: ⟦[?CRESC] doit aller demain⟧ trouver ⟦asie miatycze⟧ E. ⟦p⟧
-- `p194_L02`: ⟦our lui persu aderde destem⟧ etc.
+- `p194_L02`: ⟦our lui persu aderde destem[?]⟧ etc.
 - `p194_L03`: tr. ⟦et la hollande ont déclaré à [?MARS] que s'il vient à⟧
 - `p194_L04`: ⟦la ruptu re entre [?MARS] et la [?VENUS] au sujet de la polo⟧
 - `p194_L05`: ⟦gne ils ne la regar deront pas comme un cas⟧
