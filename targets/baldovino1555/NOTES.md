@@ -1,6 +1,6 @@
 # Baldovino del Monte to Cosimo I, Rome, 14 March 1555 (catalogue 2345): figure cipher with a two-layer nomenclator, deciphered with the key of his earlier deciphered letters
 
-Status: read (maintainer review of 10 Dec 2026, round 33: 133 of 138 cipher words read, 96.4%; two codes with no witness, one word at the gutter and two writer's slips open)
+Status: read in part (maintainer review of 10 Dec 2026, round 33: 128 of 138 cipher words read, 92.8%; two codes with no witness, one word at the gutter, two writer's slips and five words on signs the contributor relabelled after decoding that the 2000-px scan does not settle; every gap is blocked from outside)
 
 Archivio di Stato di Firenze (ASF), *Mediceo del Principato* 443, cc. 678r-679v (ASF PAD images 602630-602633, 2000 x
 2829 px, `mdp_carteggio_universale/443/1362_C_678_R.ptif` to `1365_C_679_V.ptif`). Baldovino Ciocchi del Monte, brother of
@@ -43,17 +43,25 @@ the time of two other letters, then applied to this one, which has none).
   lexicon share 0.6317, best control 0.2563 (bar 0.5063), validated. The final `key.tsv` equals `key_v2.tsv` except that it
   splits dotted 42. (sanesi) from undotted 42 and drops four undotted forms (12, 22, 32, 54) that the dotted layer replaces: it
   only removes values after the test, it adds none.
-- **Image.** c. 679r fetched from ASF PAD (DeepZoom tiles, 2000 px). Line 1 of block 1 (`03 5 b 01 b 04 7 b 02 39 45 3 12. 29
-  9 01 9 22. 49 5 29 7 b 9 ...`, *di cauarne quello poco che si puo*) and line P01 of the postscript (`5 45 b 59 3 45 b 03 9 b 03
-  9 b 08 9 45 5 b 49 5 35 b 9 25 9 01 ...`, *intendo do bonisimo loco*) agree with the transcription, including the 2 of 29
-  in *poco* that blind reader A missed (relabel 3) and the writer's *do* for *da*. The other relabels in `relabel_checks.md`
-  (8 digit or dot changes, 16 regroupings that change no digit) were not each compared here; the dots over the first digit
-  are hard to see at 2000 px.
+- **Image.** cc. 678v and 679r fetched from ASF PAD (DeepZoom tiles, 2000 px, the largest the viewer serves). Line 1 of
+  block 1 (`03 5 b 01 b 04 7 b 02 39 45 3 12. 29 9 01 9 22. 49 5 29 7 b 9 ...`, *di cauarne quello poco che si puo*) and line
+  P01 of the postscript (`5 45 b 59 3 45 b 03 9 b 03 9 b 08 9 45 5 ...`, *intendo do bonisimo loco*) agree with the
+  transcription, including the writer's *do* for *da*. The clear text of c. 678v was read against his transcription for
+  its first lines and agrees. Each of the eight digit or dot relabels of `relabel_checks.md` was then looked at, enlarged,
+  with no overlay: two are confirmed (the 2 of 29 in *poco*, which blind reader B also has; 04 39 in *star*, where a small
+  0 stands between 9 and 4); one is the gutter (*cercato*, counted as a hole by him too); five are not settled by the
+  scan and are counted as holes: 37 for 57 (*et*, c. 678v l. 20, the image reads 57 as well as 37), 13 for 03 at the end
+  of *solamente* (c. 679r l. 1), 59 for 19 (*ostination*, l. 3, the sign is a narrow stroke with a hook), and 22. for 12.
+  twice (*che*, l. 3 and P01: both blind readers read 12, and the image shows a first digit like 1). In each the sense
+  needs the relabelled value; the sign may be the writer's slip or a 2/5 form of this hand, which a sharper photograph
+  of the original could settle. The 16 regroupings change no digit and need no image check.
 - **Two blind readers.** 99.55% agreement on 1,116 glyphs by his record (5 single-character differences); not re-measured.
-- **Recount by the read bar** (supplied or corrected letters are holes): 138 cipher words; holes the codes 42 and 72 (no
-  witness), *cerca[to]* (the last groups run into the gutter; he counts it as a hole too), *d[a]* (written 03 9, *do*) and
-  *d[e]l* (written 03 25, *dl*; he counts it as read). **133 of 138 read, 96.4%** (block 1: 57 of 60; block 2: 76 of 78). His
-  own figure, 134 of 138, counts *dl* as read. The letter is read.
+- **Recount by the read bar** (supplied or corrected letters and unsettled signs are holes): 138 cipher words; holes the
+  codes 42 and 72 (no witness), *cerca[to]* (the last groups run into the gutter; he counts it as a hole too), *d[a]*
+  (written 03 9, *do*), *d[e]l* (written 03 25, *dl*; he counts it as read) and the five words on unsettled relabels (*et*,
+  *solamente*, *ostination*, *che* twice). **128 of 138 read, 92.8%** (block 1: 54 of 60; block 2: 74 of 78), under the 95%
+  bar: read in part. His own figure, 134 of 138, counts *dl* and the relabelled words as read. Every open piece is blocked
+  from outside (codes with no key material; signs the only scan does not settle), so the target is finished as read in part.
 - **Prior art.** Catalogue vetting of 6 Nov 2026 (known.py and DECODE, Cryptiana, Lasry's GL.htm, Desjardins III, the ASF
   inventory, web searches): no key or decipherment of this letter; the ASF key attributed to Baldovino (Cifrari II serie)
   is not online and, per the inventory, does not fit 443 c. 78. No reading existed before this one (first break).
@@ -73,6 +81,7 @@ for [72]; the text does not give them.
 - code 72 undotted (postscript, l. 2, *l' [72]*) - blocker: no-key-material; occurs once, in neither sibling
 - *cerca[to]* (c. 678v l. 20): the last groups run into the binding - blocker: illegible; the gutter on the PAD scan; the original could settle it
 - *d[a]* written *do* and *d[e]l* written *dl* - blocker: illegible; the writer's own slip and abbreviation, read as written
+- five words on relabelled signs, *[?et]* (c. 678v l. 20, 57/37), *[?solamente]* (c. 679r l. 1, final 03/13), *[?ostination]* (l. 3, 19/59), *[?che]* (l. 3 and P01, 12./22.) - blocker: illegible; the 2000-px PAD scan (the only image) does not decide; a sharper photograph of the original could
 
 ## Escalation
 
@@ -81,14 +90,18 @@ for [72]; the text does not give them.
 - [x] known-keys: the key of the two deciphered siblings applied; the ASF Cifrari key is not online
 - [x] print: Desjardins III, the ASF inventory, Cryptiana, GL.htm (vetting): nothing for this letter
 - [n/a] key-rebuild: 42 and 72 occur once each and in no sibling; context alone would fill them, which our rule does not count
-- [n/a] retry: every word was replayed with the key (round 33); nothing left to retry
+- [x] retry: every word replayed with the key and every relabel looked at on the image (round 33): two confirmed, five left as holes
 
 ## Transcription doubts
 
 - 29 (c. 679r l. 1, *poco*) - read: 29; checked: image, decode, transcription; blind reader A missed the 2, reader B and the image have it
 - 03 9 (c. 679r P01, *da*) - read: 03 9 = do; checked: image, decode, transcription; the writer wrote do; counted as a hole
-- the other relabels of `relabel_checks.md` (37 for 57, 59 9 at the gutter, 13 for 03, 59 for 19, 22. for 12 twice, 04 39 for 4 39) - read: the contributor's adjudication; checked: decode, transcription; not each compared with the image here (only lines 1 and P01 were)
-- 59 9 (c. 678v l. 20, *cercato*) - read: the gutter; checked: decode; counted as a hole
+- 04 39 (c. 679r l. 5, *star*) - read: 04 39; checked: image, decode, transcription; a small 0 between 9 and 4 (reader A had b 4 39)
+- 37 (c. 678v l. 20, *et*) - read: unsettled, 57 or 37; checked: image, decode, transcription (both readers 57); hole
+- 13 (c. 679r l. 1, end of *solamente*) - read: unsettled, 03 or 13; checked: image, decode, transcription (both readers 03); hole
+- 59 (c. 679r l. 3, *ostination*) - read: unsettled, 19 or 59; checked: image, decode, transcription (both readers 19); hole
+- 22. (c. 679r l. 3 and P01, *che*) - read: unsettled, the image shows 12. as both readers read it, the sense needs 22.; checked: image, decode, transcription; holes
+- 59 9 (c. 678v l. 20, *cercato*) - read: unsettled at the gutter; checked: image, decode; hole
 
 ## Credits
 
