@@ -410,7 +410,7 @@ only; 30 of the 82 numbers carry context values (F, P, Q) and 11 of the 12 read 
 as holes gives 8 of 12 = 66.67%. **Prior art: RISK on content.** Wimarson II pp.176 and 305 summarise the envoys' talks of
 July-August 1676 from their despatches to the King; no decipherment of these figures was found (`vol31_a001/PRIOR_ART.md`).
 
-Integration check (round 36, 11 Dec 2026; by an AI agent for the maintainer, not a person). KEY_v10 md5 f780c0f3 is the file
+Integration check (round 36, 10 Dec 2026; by an AI agent for the maintainer, not a person). KEY_v10 md5 f780c0f3 is the file
 on main since 13 Nov 2026 (git), so the key predates the letter. The Sectigo token of 12:38:06 UTC verifies against
 `timestamps/freeze_tx_*/MANIFEST.sha256`, whose sha256 values match `transcription/a001_V31-01.txt`, `FREEZE_a001.txt` and
 `despatches/keys/KEY_v10.tsv`; the decode token (12:39:48 UTC) is later. `scripts/decode_a001.py` re-run with `python3 -I`:
