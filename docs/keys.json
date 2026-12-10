@@ -6727,6 +6727,14 @@
    "year": 1910,
    "found": 2021,
    "note": "Each letter shifted by the next digit of a repeating four-digit key over A-N, Ñ, O-Z, ignoring spaces and groups. Published by Narváez in the technical note of the Madero Epistolario, t. II (INEHRM 2021), for April 1910 correspondents, with worked examples SALIO = UDÑJQ (+2331) and FELIXDIAZ = DBIHVAFZX (-2331). The family messages of May-June 1910 use +2331, -2331 and -1323 (the last order found here, PR #1677)."
+  },
+  {
+   "id": "k-baldovino1555",
+   "label": "Baldovino del Monte's figure cipher, 1554-1555: two-digit letters, one-digit vowels, a 6/b null, nomenclator in undotted and dotted codes (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Viktor Kvant, with AI agents",
+   "year": 1555,
+   "note": "Rebuilt from two of Baldovino's letters to Cosimo I with decipherments of the time, Mediceo 436 cc. 849r-850r with c. 851r (21 Dec 1554) and 443 c. 78r-v with c. 79r (6 Jan 1555); 49 entries, none taken from catalogue 2345; two frozen held-out tests (RFC 3161) passed."
   }
  ],
  "links": [
@@ -11094,6 +11102,12 @@
    "target": "madero1910",
    "how": "adapted",
    "note": "+2331 (19 May) and -2331 (25 May) read unchanged; the June order -1323 found by a ciphertext-only search; 48 of 79 cipher words read, the rest carry slips in the printed letters"
+  },
+  {
+   "key": "k-baldovino1555",
+   "target": "baldovino1555",
+   "how": "read unchanged",
+   "note": "the frozen key applied to catalogue 2345; codes 42 and 72 have no value"
   }
  ],
  "sources": [
