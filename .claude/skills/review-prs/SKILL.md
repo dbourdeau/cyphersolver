@@ -25,7 +25,8 @@ their approval, for this round only, of:
   the fast-forward `git push origin HEAD:main` that waives the code-owner review (step 5);
 - closing a contributor's thread that is stale under the four-day rule, with the closing comment;
 - pushing a maintainer commit to a PR branch (a `reading_review` block, a merge of main) when that is all the PR lacks;
-- the integration branch and PR of step 6.
+- the integration branch and PR of step 6;
+- the close-outs of step 0b and step 5 (closing what is finished, each with its comment).
 
 Even with `auto`, stop and ask (one AskUserQuestion with all of them together, at the step-4 point) for:
 
@@ -49,7 +50,7 @@ chosen: merges included). In this mode:
   If it exists and its mtime is under 8 hours old, print "previous round still running" and stop. Otherwise write
   the current time and session into it, and delete it at the end of step 8, also when the round stops early or
   fails (an older lock is a crashed run: take it over and say so in the report).
-- **Nothing new, nothing done.** If triage shows no "our move" and no "stale" item, and there is nothing in the
+- **Nothing new, nothing done.** Always run the step-0b close-out first. Then, if triage shows no "our move" and no "stale" item, and there is nothing in the
   open integration PR to refresh, write a two-line report, release the lock and stop.
 - **One integration PR.** Before step 6, look for an open PR by dbourdeau whose head branch starts with `review-`
   (`gh pr list --author dbourdeau --search "head:review-"`). If there is one, work on that branch (merge
@@ -78,6 +79,29 @@ each comment, and still ask for the list above.
 Do nothing with "waiting on author" threads under four days (unless the author pushed and the bucket is wrong:
 spot-check the newest few). "Waiting on bdudout": list them in the report only.
 
+## 0b. Close out what finished
+
+Every round, before reviewing anything new, close the threads whose work has landed. Nothing stays open on GitHub
+to carry open items: they go in the target's NOTES.md (`## Remaining gaps`, `## Escalation`) and profile.json
+(README Conventions, "Open items, and closing issues").
+
+1. **Landed integration PRs.** List the integration PRs merged in the last 30 days:
+   `gh pr list --state merged --author dbourdeau --search "head:review-" --json number,body,mergedAt,mergeCommit`.
+   Each body carries a `## Carries` section (step 6) with one line per thread: `Closes #N`, `Supersedes #N` or
+   `Records #N`. For every one of those threads still open, close it with a comment: "Landed on main in #<int>
+   (<merge commit short sha>): <what of theirs went in, and the page link if written up>. Still open: <list, or
+   'nothing'>; recorded in `targets/<folder>/NOTES.md`. Thank you, <name>. Reopen at any time." Use `gh pr close`
+   for a superseded PR, `gh issue close --reason completed` for an issue.
+2. **Merged PRs and their issues.** For PRs merged in the last 7 days
+   (`gh pr list --state merged --search "merged:>=<date>" --json number,body,closingIssuesReferences`): any issue
+   in `closingIssuesReferences`, or named as the PR's subject in its body ("solution for #N", "for issue N") and
+   fully answered by it, that is still open: close it with a comment linking the PR. Partly answered: comment what
+   is left, and leave it open.
+3. **Integration PR closed unmerged**: its threads are not done. Reopen nothing; note them for this round's review.
+4. Brice's threads (author `bdudout`) are never closed here: list them under "Needs Daniel" (or ask, without
+   `unattended`).
+5. Then run triage again (step 0.3) so the buckets reflect the closes.
+
 ## 1. Read every "our move" and "stale" thread in full
 
 `gh pr view N --comments` / `gh issue view N --comments`. For each, write one line in `<sp>/review/plan.md`:
@@ -90,9 +114,15 @@ what is asked, what we promised last, and what kind it is:
 - **Issue, lead or vetting**: check against the vetting bar; a passing lead is promoted only by
   `python docs/_check_catalogue.py --promote <id>` in the integration branch, never by hand.
 - **Issue, correction or question**: check the claim against the sources and the repo, answer, fix in step 6.
+  A question fully answered in our comment, with nothing left for the author or for us, is closed with that
+  comment (step 5). A correction we decline is closed with the reason. A correction we make goes in the
+  integration PR's `## Carries` as `Closes #N`.
 - **Stale** (four-day rule): no review; draft the closing comment (step 3, last bullet).
 - "Working on: catalogue N" notices: check `python docs/_check_catalogue.py --claim` rules (3 live claims each,
-  14 days) and record the claim in the integration branch; reply in one line.
+  14 days) and record the claim in the integration branch; reply in one line, and list it as `Records #N` in the
+  integration PR (it closes when that lands; the claim itself lives in the catalogue).
+- Whatever a thread leads to, write its closing route in `plan.md`: merged directly, carried by the integration PR
+  (`Closes` / `Supersedes` / `Records`), answered and closed now, stale close, or left open with who owes the move.
 
 ## 2. Verify (parallel reviewers)
 
@@ -180,8 +210,10 @@ In this order, each from the scratch worktrees, never the shared checkout:
      `git push origin HEAD:main` as a fast-forward. GitHub marks the PR merged. Main moves often: expect to repeat.
    - If the push is refused by the permission classifier, stop merging, and give Daniel the exact commands.
    - A branch carrying a commit that must stay out of main: open a fresh PR from a new branch with the good commits.
+   - After each merge, close the issues it answers (as in step 0b.2), with a comment linking the PR.
 5. **Close** stale threads with their comment (`gh pr close N --comment` / `gh issue close N --comment`), and
-   superseded or duplicate ones.
+   superseded or duplicate ones, and questions fully answered this round (closing comment = the answer, plus
+   "reopen if this doesn't settle it").
 
 ## 6. Integrate what landed
 
@@ -209,8 +241,13 @@ In `<sp>/rv-main` on `review-<date>`, after `git merge --ff-only origin/main`:
 - Edit `profile.json` and `docs/keys.json` by text insertion, never a JSON re-dump. Files are CRLF
   (`core.autocrlf=true`): scripts read with `newline=''`.
 - Stage by explicit path; commit with `git commit -m ... -- <paths>`.
-- Open the integration PR (`gh pr create`, body lists every PR/issue it carries and closes, ending with the
-  attribution line) and request `bdudout`. Daniel's own result changes need Brice's review. If an earlier
+- Open the integration PR (`gh pr create`, ending with the attribution line) and request `bdudout`. Its body has a
+  `## Carries` section, one line per thread it settles, so a later round can close them (step 0b):
+  `Closes #N` for an issue it resolves (solution added, lead promoted, correction made); `Supersedes #N` for an
+  original PR whose content it applies instead of merging it; `Records #N` for a claim notice or a stale thread
+  whose open items it writes into NOTES. GitHub closes `Closes #N` issues by itself on a normal merge, but not
+  always on the fast-forward push, and never closes superseded PRs: step 0b does both. When stacking onto an open
+  integration PR, add lines to its `## Carries` (`gh pr edit --body-file`), never drop one. Daniel's own result changes need Brice's review. If an earlier
   integration PR is still open, stack onto it rather than opening a competing one, and say so.
 
 ## 7. Checks before reporting
@@ -219,11 +256,13 @@ In `<sp>/rv-main` on `review-<date>`, after `git merge --ff-only origin/main`:
 - `python docs/_check_writeup.py --gate`, `python docs/_check_catalogue.py` and `_check_profile.py` on each touched
   folder pass in the integration worktree.
 - Re-run `triage.py` and confirm every "our move" item moved to another bucket or is listed as left, with why.
+- Every thread in `plan.md` has its closing route carried out: closed, in `## Carries`, or listed as left.
 
 ## 8. Report and clean up
 
 Write `<sp>/review/REPORT.md`: counts per bucket; a table of every item handled (number linked, author, verdict,
-what was done); merged PRs; written-up targets with their pages; closed threads; the integration PR link; what is
+what was done); merged PRs; written-up targets with their pages; closed threads (step 0b close-outs listed
+separately); the integration PR link; what is
 left and who owes it; anything refused or blocked, with the command for Daniel; and, at the top, a **Needs Daniel**
 section (empty if nothing). Send it with SendUserFile and give the short version in the reply. Release the run lock.
 
