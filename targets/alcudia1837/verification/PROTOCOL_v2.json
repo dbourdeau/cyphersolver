@@ -1,0 +1,20 @@
+{
+  "name": "alcudia1837 (cat. 2425) H2: unchanged AMABILISIMO key_amabilisimo_v1 on fresh untouched img_22 L01-L10 (175 tokens, 10/10 line-length verified by 2 blind readers, ph0=9 locked from img_21 L17)",
+  "supersedes": "MANIFEST_v1.sha256 (06a172fa2ae6da72ec814bdc25c4157cc5b2d1cdb7f8f4f5f7470d10b2090724)",
+  "manifest": "MANIFEST_v2.sha256",
+  "key": "key_amabilisimo_v1.tsv",
+  "holdout": "holdout_v2.txt",
+  "lexicon": "lexicon_es_v1.txt",
+  "metric": "lex",
+  "min_word": 4,
+  "min_groups": 2,
+  "threshold": 0.45,
+  "margin": 0.25,
+  "controls": 200,
+  "seed": 18370902,
+  "result": "RESULT_v2.json",
+  "timestamp": {
+    "rfc3161": "MANIFEST_v2.sha256.tsr"
+  },
+  "_notes": "Supersedes H1 (MANIFEST_v1.sha256 / RESULT_v1.json kept intact: img_60 L01-L11 scored 0.2240 vs best 0.1366, z=5.99, 0/200 controls, due to a right-margin curl on L01 shifting L02-L05 by -1). key_amabilisimo_v1.tsv (024dca6e...) and lexicon_es_v1.txt (669fd25b...) are 100% unchanged. Fresh untouched continuation page img_22 L01-L10 (Dispatch No. 746 p. 2, never opened or decrypted before freezing) transcribed blindly on a 2.5x crop by two isolated readers (F and G: 10/10 identical line lengths, 165/173 = 95.4% exact match); Reader G's verbatim blind output frozen without peeking. Starting phase ph0=9 locked strictly from img_21 L17 ('...Austria Prusia y Rusia en Paris para que' ending at ph=8)."
+}
