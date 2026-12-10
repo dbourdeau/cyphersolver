@@ -3793,6 +3793,11 @@ PAGES = [
          blurb='Two short ciphered passages in the regent&rsquo;s letters of 15 September and 10 November 1610 (BnF fr. 3789 ff. 17r, 19r). Brice Dudout deciphered them with Henri IV&rsquo;s 1610 key for Br&egrave;ves, which is on BnF fr. 3462 view 112 (R2077&rsquo;s note mistypes it as 3642). Checked here sign by sign: 96 of 98 glyphs supported, two signs conflict with the table. George Lasry contributed his CTTS key, with a repeat sign, and a second document in the same key (PR #61).',
          quote='&ldquo;que le pape recognoissant leurs arogance et sentant sa timidite&rdquo; &middot; 10 November 1610',
          rights='Manuscript images: Biblioth&egrave;que nationale de France'),
+    dict(slug='prague1611', footer_date='December 2026', label='From Prague to Archduke Ferdinand 1611', year='1611', y=1611.4, place='Prague &rarr; Graz', st='partial', stt='read in part',
+         title='Three ciphered letters from Prague to Archduke Ferdinand, 1611 (HHStA Familienakten 2-3)',
+         blurb='Three unsigned letters from the court at Prague to Archduke Ferdinand of Inner Austria during the quarrel of Rudolf II and Matthias, in a reciprocal letter-swap alphabet with code numbers for the Emperor, the King and others. Each carries its decipherment of the time; Hurter printed the first two in 1853. Andrew Beling transcribed the cipher, rebuilt and tested the table, and transcribed the third letter&rsquo;s decipherment, not found in print: 343 of 360 cipher words read, 15 doubtful words of letter 3 still open.',
+         quote='&ldquo;malitia vel imprudentia in causa est&rdquo; &middot; letter 3, on the Emperor&rsquo;s ministers',
+         rights='&Ouml;sterreichisches Staatsarchiv, HHStA, Hausarchiv, Familienakten 2-3; letters 1 and 2 printed by Hurter (1853)'),
     dict(slug='bianchi', label='Antonio Bianchi', year='1610', y=1610.0, place='BnF Italien 2061', st='solved', stt='key from the ciphertext',
          title='Antonio Bianchi',
          blurb='Italian diplomatic correspondence on Spanish funds and troops, papal involvement, France and Venice, ambassadors, and the Duke of Savoy.',
@@ -4706,6 +4711,7 @@ IMAGES['qusuny1700'] = ('qusuny1700_lead.jpg', 'F. 1a, top left: the first lines
 IMAGES['jones1802'] = ('jones1802_lead.jpg', 'Entick&rsquo;s dictionary, p. 221, lines 4&ndash;10: line 5 is <i>Letter</i>, so the group 221,5 means &ldquo;letter&rdquo;', 'John Entick, New Spelling Dictionary (London, 1795), p. 221, via the Internet Archive')
 IMAGES['charles1677'] = None
 IMAGES['strasbourg1642'] = None  # AVES reproductions sent for study only; no licence to publish
+IMAGES['prague1611'] = None  # AIS images not reachable from the review session (proxy); crop owed from image 3 or 11 of AIS 3483953
 IMAGES['gameiro1824'] = None  # AHI scans not reachable from the review session; crop owed
 IMAGES['bowdoin1806'] = ('bowdoin1806_cipher.jpg', 'Image 0750 of the letter: the groups for Lord Yarmouth, his Lordship and Lord Lauderdale', 'Library of Congress, Thomas Jefferson Papers, series 1, mtj1.036_0745_0752, image 0750, via tile.loc.gov')
 IMAGES['borch1777'] = ('borch1777_lead.jpg', 'Fol. 93v, the cipher lines of the letter of 8 June 1777, after &ldquo;do Cyfry uciekam si&#281;. Kr&oacute;l mi powiedzia&#322;:&rdquo; (842, 683, 18, 184, 360 = si le roi d&rsquo;Espagne)', 'Lviv, Vasyl Stefanyk National Scientific Library of Ukraine, fond 13, rkps 96 p. 161 (fol. 93v), via the Ossolineum digital library')
