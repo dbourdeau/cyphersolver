@@ -194,8 +194,7 @@ checked the work.
   `targets/*`). Chiesi's essay on the Capilupi-Gonzaga letters, named in the catalogue's `verify`, is still unseen.
 
 **Outcome for 2188.** The documents are decoded with a key recovered from other letters of the same system (this
-folder's key) and are read in part (90.5% strict). 46r-46v are a held-out decode, with the limits above. 2188 is
-claimed for Jason Alan Merchant in `catalogue.json` (`--claim`). The target as a whole stays in progress, and no page
+folder's key) and are read in part (90.5% strict). 46r-46v are a held-out decode, with the limits above. No claim on 2188 is recorded in `catalogue.json` (he did not ask for one). The target as a whole stays in progress, and no page
 is made.
 
 **His other two notes**, kept in `merchant_2188/`:
