@@ -1,6 +1,6 @@
 # Cornelis Haga (Constantinople) to the States General, 1623–1628: catalogue 4521–4524, 4543–4546, key R2118
 
-Status: read in part, open avenues. Six of the eight catalogued units meet the read bar, with 2,274 of 2,334 words certain across the catalogued units. The 5 September 1626 unit lacks its opening, and the 24 June 1628 dispatch has a torn corner. Counting the 47-word 1623 sample and the 218-word cipher block of 27 November 1627 gives 2,535 of 2,599 words certain. The 1623 sample was read from the scan and has no sign-by-sign file.
+Status: read in part, open avenues. Seven of the eight catalogued units meet the read bar, with 2,549 of 2,604 word tokens certain. The 24 June 1628 dispatch has a torn corner. Counting the 47-word 1623 sample and the 218-word cipher block of 27 November 1627 gives 2,810 of 2,869 words certain. The 1623 sample was read from the scan and has no sign-by-sign file.
 
 Leads and first keyed samples: Daniel Bourdeau, `research/sweep_2026-12-06_500_europe_haga*` (KEY_COMPARISON.md).
 Images: Nationaal Archief, The Hague, 1.01.02 (Staten-Generaal), inv. 6897, 6898, 6899, public IIIF scans (not reproduced
@@ -15,7 +15,7 @@ here).
 | 4521 | 15 May 1625 | 6898_0281 r | 162 | 95.7 % (98.1 % before the 9 Dec recount) | read |
 | 4522 | 15 Nov 1625 | 6898_0273 r (0274 is a second photograph of 0273) | 190 | 97.4 % | read |
 | 4522 (enclosure) | 2 Sep 1625 | 6898_0275 l + r, Latin in cipher: Ferdinand II to Gabriel Bethlen | 253 | 97.6 % | read |
-| 4523 (preceding unit) | [5 Sep 1626] | 6898_0284 l + r upper (opening on 0283 r, not transcribed; duplicate on 0425 r – 0426 r dated 5 September, `research/sweep_2026-12-06_500_europe_haga/README.md`) | 357 | 98.3 % (98.9 % before the 9 Dec recount) | read |
+| 4523 (preceding unit) | 5 Sep 1626 | 6898_0283 r + 0284 l and upper r, collated with 0425 r–0426 r and the Dutch Translaet, 0287 r–0288 r (headed 6 September) | 627 | 99.8 % | read |
 | 4523 | 19 Sep 1626 | 6898_0284 r lower + 0285 l, collated with 0389 r | 217 | 100 % (97.7 % on the main witness alone) | read |
 | 4524 | 3 Oct 1626 | 6898_0390 l | 168 | 99.4 % | read |
 | 4544 | 16 Nov 1627 | 6899_0028 r upper | 181 | 99.4 % | read |
@@ -26,7 +26,7 @@ here).
 Words are counted (recount of 9 Dec 2026, claims review) as the whitespace tokens of the non-comment lines of each reading file that hold a
 letter, digit, ? or ‹; a token is a hole when it is inside or touches {probable}, [restored] or ‹unresolved› (a span may run
 over several tokens) or is a doubtful code (n?); a word split at a line end counts twice (inflates totals slightly, not
-the share). Catalogued units: 2,274 of 2,334 sure (0.974); the 60 holes are 41 probable (40 words, one doubtful code),
+the share). Catalogued units: 2,549 of 2,604 sure (0.979); the 55 holes are 36 probable (35 words, one doubtful code),
 2 restored and 17 unresolved. Read bar: ≥ 95 % certain
 words over ≥ 300 characters.
 
@@ -80,7 +80,7 @@ a safe conduct through Buda, fits either numbering. The contemporary Dutch decip
 - **15 Nov 1625 (4522)**: (62), through his agent (64), shows Haga the Emperor's letter styling him "Serenissimus";
   Spanish and papal visits to his envoys at Vienna; Bethlen's march on Cassovia (Košice). Enclosure: Ferdinand II to
   Bethlen, Wiener Neustadt, 2 Sep 1625, on the return of his envoys István Kovacsóczy and Ferenc {Mikó}.
-- **Sep 1626 (4523 A)**: Haga argues for a Protestant coalition backed by the Porte: frighten (43) with the Turks so he
+- **5 Sep 1626 (4523 A)**: Haga describes orders reissued to Mortaza Pasha after Mehemet Pasha’s death, consultation with the prince of Transylvania, and the disputed standing of the existing truce. Haga argues for a Protestant coalition backed by the Porte: frighten (43) with the Turks so he
   withdraws his armies from the Evangelical princes' lands.
 - **19 Sep 1626 (4523)**: the Sultan's letters to the Evangelical kings and princes; doubts that the legation will come
   because of hindrances in France and England; the Caimacam gives (62) the conduct of the whole Hungarian border.
@@ -97,8 +97,7 @@ a safe conduct through Buda, fits either numbering. The contemporary Dutch decip
 
 - 4545, ends of lines 1–10 (physical loss); a duplicate has not been found.
 - 4543 second unit (0471 r – 0472, with a Latin passage): only the first 7 lines transcribed.
-- 4523 unit A (5 Sep 1626): its opening on 6898_0283 r is not transcribed; duplicate on 0425 r - 0426 r.
-- 41 words remain {probable} across the catalogued units (40 words and one doubtful code); no ‹unresolved› word outside 4545 except two single letters in 4543.
+- 36 tokens remain {probable} across the catalogued units (35 words and one doubtful code); no ‹unresolved› word outside 4545 except two single letters in 4543.
 - Printed parallels: Heeringa's edition and Van Oordt's study checked by Daniel Bourdeau (none for these blocks); Loketkas 12578.14 has no
   public scans.
 
@@ -140,21 +139,23 @@ a safe conduct through Buda, fits either numbering. The contemporary Dutch decip
 - 27 Nov, 12–13 — the last four signs on 0028 read *sien*. The first four on 0029 read *de de*. The copy on 0030 has *siende de contrarie genegentheijt*. The repeated *de* at the top of the new scan is genuine.
 - 27 Nov, 16, 18, 20, 26, 29 — the name spells *hvssain afendi*. The ink-heavy beginning of 18 reads *ende*. In *raigon de stat* the x-shaped sign matches the g in *eygen*, supporting the diplomatic spelling of “reason of state”. The 8-shaped sign in *mocht* is c. The cipher writes *pennigen* and the clerk writes *penningen*. The reading keeps the cipher spellings.
 
+- 5 Sep, P02, P07, P12, P17 — *chrichlievende* and *accuperen* are the main witness's spellings. The duplicate has *occuperen*. Both ciphers have *genige*, and the clear copy also begins that word with g. The last long sign on P17 gives *trant-|laet*. The reading marks {trans-}, supplied by both other witnesses.
+- 5 Sep, L04–05, L15, R03, R14–15, R17 — new inspection of 0284 resolves all six formerly marked tokens. The e in *iae-|ren* is visible. The retouched looped sign gives l in *eerlyck*. Both ciphers divide *veel min de*. The page edge has *chris-|tenen*, with the only t at the start of R15. The figure 4 in *om neffens* gives m. The final word division is *om neffens andre*. The other witnesses add the article before *andre/andere*.
+
 ## Remaining gaps
 
 - 4545, ends of lines 1-10 - blocker: illegible; the upper-right corner is torn away, no duplicate found in the checked scan ranges.
 - 4543 second cipher unit (6897_0471 r - 0472), all but its first 7 lines - blocker: workable; the scans are public; only this session's proxy refused the Nationaal Archief image server (service.archief.nl, www.nationaalarchief.nl, 9 Dec 2026); a session that reaches it can transcribe the rest with the same key.
-- 4523 unit A (5 Sep 1626), its opening on 6898_0283 r - blocker: workable; not transcribed; the scans are public; only this session's proxy refused the Nationaal Archief image server (service.archief.nl, www.nationaalarchief.nl, 9 Dec 2026); a duplicate on 0425 r - 0426 r and a Translaet on 0287 r (Daniel Bourdeau's sweep).
-- 41 words marked {probable} across the catalogued units (40 words and one doubtful code; look-alike 2-signs decided by sense) - blocker: workable; the look-alike signs can only be settled on the enlarged scans; the scans are public; only this session's proxy refused the Nationaal Archief image server (service.archief.nl, www.nationaalarchief.nl, 9 Dec 2026). The copyists' slips among them are in the manuscript and stay holes; they need no blocker.
+- 36 tokens marked {probable} across the catalogued units (35 words and one doubtful code; look-alike 2-signs decided by sense) - blocker: workable; the look-alike signs can only be settled on the enlarged scans; the scans are public; only this session's proxy refused the Nationaal Archief image server (service.archief.nl, www.nationaalarchief.nl, 9 Dec 2026). The copyists' slips among them are in the manuscript and stay holes; they need no blocker.
 
 ## Escalation
 
 - [x] siblings: 4543 and 4523 collated with their second witnesses; haga1620 (R2113, R2115) in the same key.
-- [x] clear-pages: none filed with the catalogued units; Daniel Bourdeau's sweep located contemporary Translaeten of the 27 Nov 1627 block (6899_0030-0031) and of the 5 Sep 1626 unit's opening (0287 r). The November 1627 copy was collated in the extension below.
+- [x] clear-pages: none filed with the catalogued units; Daniel Bourdeau's sweep located contemporary Translaeten of the 27 Nov 1627 block (6899_0030-0031) and of the 5 Sep 1626 unit's opening (0287 r). Both contemporary decipherments have now been collated, including the September continuation on 0288.
 - [x] known-keys: R2118 fits every unit with no change.
 - [x] print: Heeringa's edition and Van Oordt's study checked by Daniel Bourdeau (none for these blocks); Loketkas 12578.14 has no public scans.
 - [n/a] key-rebuild: no sign outside the 1620 key occurs; the (43) numbering is a hypothesis for the key file.
-- [ ] retry: no key extension to retry with (the 1620 key fits unchanged); two transcription gaps remain workable (the rest of the second 1623 unit and the opening of the 5 Sep 1626 unit), on the Nationaal Archief's public scans, refused only by this session's proxy (9 Dec 2026).
+- [ ] retry: no key extension to retry with (the 1620 key fits unchanged); the rest of the second 1623 unit remains workable on the Nationaal Archief's public scans, refused only by this session's proxy (9 Dec 2026).
 
 ## Collation of the block of 27 November 1627
 
@@ -172,3 +173,23 @@ Daniel Bourdeau located the contemporary decipherment. Claude Opus 5.5 supplied 
 | 28–30 | The clear final sentence also describes suspension of the payment order until further notice. It names the prince of Transylvania where 29 uses (62). |
 
 Across the thirty lines, 214 of 218 word tokens are certain by the target's counting convention. All thirty lines are present. The four marked tokens are listed under Transcription doubts. The existing filenames retain “partial” so earlier links still resolve.
+
+## Collation of the dispatch of 5 September 1626
+
+Nationaal Archief, Den Haag, Staten-Generaal, 1.01.02, inv. 6898. The cipher marked *Duplicata* starts on [0283 right](https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02/invnr/%406898/file/NL-HaNA_1.01.02_6898_0283) and ends on [0284 upper right](https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02/invnr/%406898/file/NL-HaNA_1.01.02_6898_0284), above a separately dated 19 September dispatch. The other cipher starts on [0425 right](https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02/invnr/%406898/file/NL-HaNA_1.01.02_6898_0425) and ends three lines into [0426 right](https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02/invnr/%406898/file/NL-HaNA_1.01.02_6898_0426). Both headings read **5 September 1626**. The contemporary Dutch *Translaet* has **6 September** in its heading, and its opening, the sentence across the page turn, and its last clause agree with the ciphers. It runs from [0287 right](https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02/invnr/%406898/file/NL-HaNA_1.01.02_6898_0287) through both sides of [0288](https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02/invnr/%406898/file/NL-HaNA_1.01.02_6898_0288). The dispatch date follows the cipher dockets. The reason for the difference is unknown.
+
+Daniel Bourdeau identified these witnesses. The December 9 reading covered the last 51 cipher lines. In the extension by minimumnz with OpenAI Codex, three readers separately read the two cipher openings with R2118 and the contemporary decipherment before comparing them. P, L and R are the 35, 32 and 19 physical lines of the main witness. The [second cipher opening](4523_unitA_duplicate_opening.txt) is filed with its own lineation. Its 42 lines extend into the main witness's second page. The Dutch reading follows the main witness, with variants documented below.
+
+| Main witness | Evidence from the other copies |
+|---|---|
+| P01–08 | The new (19) is the pasha of Buda and (62) the prince of Transylvania. Both ciphers describe the men as sharing a martial temperament. The clear copy splits *gelyck ende*, confirming the word division. |
+| P09–16 | The twenty-year truce has expired in the Ottoman reckoning as reported by Haga. Both ciphers give *genige* in the comment on subsequent treaties. The clear copy writes *geenige*. The negative sense has a contemporary parallel in Vondel’s *Lof der zee-vaert*, verse 424, where the editor glosses *geenig* as “geen enkel”. [Text and commentary](https://www.dbnl.org/tekst/vond001dewe02_01/vond001dewe02_01_0077.php) |
+| P17–25 | The clear copy gives *den Grooten Heer* where the cipher has (1). Both ciphers spell the names Mehemet and Mortaza. In the second order, 0425 line 24 adds *aen (19)* after *commandament*, and 0287 writes *aenden Bassa van Buda*. The main cipher leaves the addressee implicit there. |
+| P32–35 / L01 | The condition on passage for imperial ambassadors extends across the scan boundary, through the making of peace and the restitution of lands. The clear copy has the same continuous sentence on 0288 left. |
+| L04 | Main *van my* corresponds to *van (59)* in 0425 line 39. The code denotes the States General’s ordinary ambassador, Haga himself in this sentence. |
+| L15–16 | Main *de vrintschap aen te soucken*. The other cipher inserts *vande Turcken* and the contemporary decipherment explicitly names the Turks. These extra words identify whose friendship the emperor and king of Spain seek. |
+| R10–11 / R17–19 | The other cipher and the clear copy have *veel eer* before the comparison about friendship and enmity. The main copy leaves this comparative implicit. All three close with checking their power and progress. |
+
+An independent diplomatic source confirms the names. An Ottoman letter to Mürteza Pasha, dated by its editors to mid-September 1626, mentions Sufi Mehmed's death, his successor at Buda and contact with Gábor Bethlen. It is a separate document. See Gábor Kármán, ed., *The Correspondence of the Beylerbeys of Buda 1617–1630* (2022), no. 191, pp. 314–315, Vienna, HHStA, HS Or. 130, ff. 59–62. [Edition](https://real.mtak.hu/160626/1/2247.pdf#page=314)
+
+The earlier fragment contained 351 certain tokens out of 357. The complete 86-line cipher has 626 out of 627 under the same counting convention. The marked token supplies s for the written t in *trant-|laet*. For the combined catalogue entry 4523, the profile's sign count uses 3,092 values from the September 5 transcription and 1,131 from the collated September 19 reading. Each alphabetic letter and each parenthesized number counts once, after removing line labels and equating u/v and i/j. Additional witnesses are excluded from the totals.
