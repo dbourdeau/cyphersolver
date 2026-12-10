@@ -331,7 +331,7 @@ PAAA and online in the Repository; the 27 Oct and 2 Nov passes did not see them 
 ## Transcription doubts
 
 - 9762 / 9782 (groups 152, 217, No. 206) - read: 9762; checked: transcription (Repository 9782), decode (FO meine; 9762 = Brief in No. 209); image not seen this session, Repository reading probable
-- 2876 / 2878 (group 202, No. 206) - read: 2876; checked: transcription (Repository 2878), decode (FO Euerer Exzellenz = 2878 at 110); image not seen this session
+- 2876 / 2878 (group 202, No. 206) - read: 2876; checked: transcription (Repository 2878), decode (2878 = Euerer Exzellenz at 110 in No. 205, the printed text, and in No. 208; not an FO text); image not seen this session
 - 89861 / 89881 (group 469, No. 209) - read: 89861; checked: transcription (Repository and #1767 89881), decode (FO aufgehoben); image not seen this session
 - 5446 / 5448 (group 538, No. 209) - read: 5446; checked: transcription (Repository and #1767 5448), decode (FO Kosten); image not seen this session
 - pencil 6064 5756 at 429-430 - read: an insertion between 5965 and 4003 (Repository note; FO "„Nr. 3. 1."); checked: transcription, decode; image not seen this session. 3043 / 3041 at 444 (pencil 1 over the last figure): the Repository takes 3041
