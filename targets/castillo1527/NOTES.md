@@ -1,6 +1,6 @@
 # Rodrigo del Castillo to Charles V, León, 12 May 1527
 
-Status: in progress (maintainers' review, round 33, 10 Dec 2026). 115 read of 142 total cipher words (81.0%) with a partial key recovered here from the ciphertext alone; no frozen held-out test of the key yet, so not written up. Contributed by @minimumnz with OpenAI Codex (PR #1671, claim #1670).
+Status: in progress (maintainers' review, round 33, 10 Dec 2026). 115 read of 142 total cipher words (81.0%) with a partial key recovered here from the ciphertext alone; the original key used both faces. A subsequent frozen test of a fresh recto-only fit missed both validation criteria (see below). Contributed by @minimumnz with OpenAI Codex (PR #1671, claim #1670).
 
 **Catalogue 4375. Work in progress.** The royal treasurer describes the passage from Hispaniola to Cape Honduras. He and the factor took a vessel for *quinientos e veinte pesos de oro*. He recalls the danger of the voyage, names the port of Trujillo, and says the governor had left two months earlier with seventy men on horseback. The later passage names León and Granada. A subsequent clause mentions the death of Hernández. Several words in that passage still depend on reconstruction.
 
@@ -115,6 +115,8 @@ Run `python town_check.py` in the target directory. The check excludes body posi
 Across the twelve town-list positions, *León e Granada* fits without an edit. Of the other five ordered pairs from Salcedo’s list, *León e Bruxelas* comes closest, at five edits. The comparison fixes the outer ends of the passage and allows the internal word boundaries to move. Its result identifies the pair among those three names. Other read words supply neither the *e* of *León* nor the initial *g* of *Granada*. The conjunction has five examples elsewhere. A second model independently obtained the same twelve-letter pattern and ordering while excluding just the town list.
 
 The mark at v.14.1, immediately before the second surname, carries more writing than the previously printed initial *F.*. In the publisher’s 530 × 735 verso plate, compare the short form at (23,324)–(70,364) with the longer cursive entry before the first surname at (380,141)–(447,178). The short form has a tall crossed *f*, a smaller *r*-like stroke and a raised loop, possibly preceded by a small *c*. A reader given the crops alone proposed *françis…* for the longer entry. For the short form the reader considered a personal name and *fray*. Shown eight unlabelled handbook examples, the reader preferred nos. 229, 225 and 233, all contractions of *Francisco*. The example of *fray*, no. 234, lacks a comparable raised ending. The working reading expands the short form as *[?Francisco]*. The exact superscript and the ending of the longer form remain uncertain. The handbook reproduces other hands, and neither expansion counts as a read word. [Publisher’s verso plate](https://journals.openedition.org/caravelle/docannexe/image/672/img-2.png) · [*Estilo y paleografía de los documentos chilenos*, printed p. 91, examples 225–234](https://www.bibliotecanacional.gob.cl/sites/www.bibliotecanacional.gob.cl/files/2022-08/Estilo%20y%20paleograf%C3%ACa.pdf#page=70)
+
+Castillo’s letter of 26 May describes these same settlements with the words *que Francisco Hernandez poblo*. The cipher appears to put the verb before the name. Excluding positions 417–498, other accepted words supply `po?lo` and give 7, 7, 0, 4 and 9 examples for its five signs respectively. The middle sign occurs just once in the entire transcription. *Por lo* also fits the four letters, but would leave the relative clause without an evident verb before the towns are named. The 26 May wording supports *pobló* as a contextual reading. The key value for this sign remains unconfirmed. [26 May, f. 133, first paragraph](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2047.pdf#page=1)
 
 ## Remaining gaps
 
@@ -246,3 +248,21 @@ Checked by Claude (Opus 5.5) for the maintainers.
   positions, r.6.7-8, r.7.1-4) stay open in this transcription. His files are not in this repository; a separate PR from
   him with the two passes, consensus, timestamps and replay was invited on PR #1671.
 - Not checked here: the plates themselves (proxy), the sajurin.enriquebolanos.org documents, the handbook comparisons.
+
+
+## Frozen transfer test from recto to verso
+
+An automatic key fitted to the 365 signs on the recto placed 96 of 229 mapped verso letters in Spanish words of at least four letters (41.92%). The best of 200 shuffled keys covered 64 (27.95%). The preregistered test required 85% coverage and a lead of 30 percentage points. The lead was 13.97 points. **The fit failed both criteria.** Twelve of the verso’s 241 signs had no training value. They break the decoded text into runs and are excluded from the coverage denominator. The lexical score measures dictionary coverage. It gives no count of correctly deciphered letters.
+
+The split, original sign labels, language model, fitting settings and decision rule were published before fitting. The 83-value key came from the highest recto training score across 200 restarts (seed 84). The fitter received no proposed words or later sign corrections. The original transcription and the solver design came from earlier work on the whole letter, so the verso was unseen by this fit but familiar to the investigators. The published editorial key still lacks a test on a previously unseen document. [Protocol](verification/PROTOCOL_v1.json) · [Project freeze registry](https://github.com/dbourdeau/cyphersolver/issues/1023#issuecomment-7590967207) · [Result and control distribution summary](verification/RESULT_v1.json)
+
+A second implementation independently recovered the numerator, denominator and all control summary statistics from the frozen files. It used the same maximum of eight signs per dictionary word.
+
+To reproduce the training key from the repository root, run the following commands with NumPy and Numba. The committed result can be checked without scoring the passage a second time.
+
+~~~sh
+d=targets/castillo1527
+python "$d/trial.py" real --transcription "$d/verification/recto_v1.tsv" --runs 200 --steps 280000 > /tmp/castillo-recto-fit.log
+python "$d/verification/extract_recto_key_v1.py" /tmp/castillo-recto-fit.log | diff - "$d/verification/recto_key_v1.tsv"
+python tools/holdout/check.py --online castillo1527
+~~~

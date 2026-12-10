@@ -137,6 +137,11 @@
       "kind": "control",
       "what": "Maintainers' review (round 33, 10 Dec 2026): replay.py --check reproduces 115/142 cipher words; 24 of 93 sign labels are singletons and 40 occur at most twice, so the key is fitted to its only text; Dudout's pre-registered blind replay on an independent recto transcription gave 81.6% (bar 85%, best control 11.1%). Kept in progress pending a frozen held-out test.",
       "result": "partial"
+    },
+    {
+      "kind": "control",
+      "what": "Frozen verification v1 on the 241 verso signs. Fresh automatic key fitted to the original recto transcription only. Lexical coverage 0.4192, best shuffled control 0.2795, z 6.43, 0 of 200 controls at or above it. Verdict NOT VALIDATED (threshold 0.85, margin 0.30). Manifest SHA-256 cc5290e0f292101c316474851cc7f4ff6ebca1ba5d9029dec17b64abf5c4657b. The original editorial key was previously fitted on both faces.",
+      "result": "failed"
     }
   ],
   "outcome": {
