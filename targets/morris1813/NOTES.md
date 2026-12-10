@@ -11,7 +11,7 @@ added at the integration of 12 Nov 2026. The state of each text, the counts and 
 The word counts and the state of each text were changed once more on 14 Nov 2026, when the sign 370 was taken as
 punctuation: the November figures are in "The sign 370 on the image (14 Nov 2026)", as amended on 22 Nov 2026 (three
 one-digit slips seen on the film: 2,609 words, 62 holes, 0.976) and on 24 Nov 2026 (No. 17 read under the short-text
-floor; "Integration of PR #901" at the end of that section). The [11 December comparison of No. 27](#no-27-compared-with-the-third-copy-11-december-2026) brought the thirteen texts to 48 holes. The [Spanish enclosures](#cevallos-and-the-spanish-enclosures-11-december-2026) reduced that to 42. [Nos. 18 and 24](#relative-and-the-commanders-in-no-24-11-december-2026) brought the count to 38 in 2,610. [Nos. 19 and 28](#the-post-office-and-actual-in-nos-19-and-28-11-december-2026) brought it to 35. The [June triplicate](#the-interlinear-copy-of-no-17-11-december-2026) brought it to 33. The [May dispatch](#two-one-digit-slips-in-no-14-11-december-2026) brought it to 31. The [April duplicate and extract](#two-cipher-slips-in-no-12-11-december-2026) bring it to 29.
+floor; "Integration of PR #901" at the end of that section). The [11 December comparison of No. 27](#no-27-compared-with-the-third-copy-11-december-2026) brought the thirteen texts to 48 holes. The [Spanish enclosures](#cevallos-and-the-spanish-enclosures-11-december-2026) reduced that to 42. [Nos. 18 and 24](#relative-and-the-commanders-in-no-24-11-december-2026) brought the count to 38 in 2,610. [Nos. 19 and 28](#the-post-office-and-actual-in-nos-19-and-28-11-december-2026) brought it to 35. The [June triplicate](#the-interlinear-copy-of-no-17-11-december-2026) brought it to 33. The [May dispatch](#two-one-digit-slips-in-no-14-11-december-2026) brought it to 31. The [April duplicate and extract](#two-cipher-slips-in-no-12-11-december-2026) bring it to 29 by the contributor's count; the [round 34 review](#maintainers-review-round-34-10-dec-2026) puts two of those back, so the figure is **2,579 of 2,610 (0.988), 31 holes**.
 Sections 1 to 6 are the record of the first contribution (27 Oct 2026), which used the table rebuilt in
 [`../jqa`](../jqa/NOTES.md) and read frame 0039 at 0.678; the reading of frame 0039 was replaced on 31 Oct 2026
 (PR #200, 0.965 of the words).
@@ -606,7 +606,9 @@ project's. Andrew Beling's transcription of the sheet and WAINUT's block reversa
   131 for re (No. 18), 1457, 1040 and 780.400.35 (No. 18), 209.13 and 572.1101 (No. 19), and the inferred words of the PR #200 letters and frame 0039. The
   key sheet is complete for these numbers: they are slips or private usages of the writer, and each needs another
   occurrence or a clear copy to settle.
-- No. 27 (24 March 1815). The third copy leaves 1466 without a gloss after “arrangement of” and marks the passage at 1407 “cypher unintelligible.” The first word after “while,” provisionally “those,” is heavily inked. See the [manuscript comparison](beling/letters/1815-03-24/third_copy.md).
+- No. 27 (24 March 1815): 1466 after “arrangement of” (key *mut*, no gloss in copy C) and 1407[555]^ (C writes “cypher unintelligible”) - blocker: open-codes; the groups are clear in all copies and no key value or one-digit neighbour gives sense. See the [manuscript comparison](beling/letters/1815-03-24/third_copy.md).
+- No. 27: the first word after “while”, provisionally “those”, overinked in C and not settled by A/B - blocker: illegible.
+- No. 27: “lose [no] time” has no group in A, B or C (the word is confirmed by Erving's own copy but Morris coded nothing for it), and the coded number 1520 gives “seventeen” where C's clear heading gives No. 27 - blocker: open-codes; both are slips of the encoder and stay holes.
 - Anthony Morris Family Papers, Historical Society of Pennsylvania, Collection 2018-A - blocker: needs-physical-access;
   HSP's catalogue lists a copybook of letters, 1813-1816, to Monroe and with Erving, and Woolfley cites the collection
   for nearly every dispatch. It may hold clear copies, which would test the readings of Nos. 18, 19 and 28 line by
@@ -818,7 +820,7 @@ Andrew Beling's reading of 24 March 1815 used copies A and B. The third copy ide
 
 Erving enclosed a copy of his 20 February letter with his dispatch of 28 February. It independently confirms “care,” the otherwise missing “no,” and “suitable instructions.” [James Monroe Papers, reel 5, image 1099](https://www.loc.gov/resource/mss33217.005/?sp=1099), [image 1100](https://www.loc.gov/resource/mss33217.005/?sp=1100).
 
-The revised reading has 775 of 778 counted words supported (previously 761). Two groups and one conjectural word remain. Across all thirteen Morris texts the existing count is now 2,561 of 2,609. The manuscript references, variants and limits are in the [third-copy comparison](beling/letters/1815-03-24/third_copy.md).
+The revised reading has 775 of 778 counted words supported (previously 761); 773 of 778 after the round 34 review (below). Two groups and one conjectural word remain. Across all thirteen Morris texts the existing count is now 2,561 of 2,609. The manuscript references, variants and limits are in the [third-copy comparison](beling/letters/1815-03-24/third_copy.md).
 
 ## Cevallos and the Spanish enclosures, 11 December 2026
 
@@ -838,7 +840,7 @@ No. 19 says the post office “cautiously guards against the introduction of for
 
 ## Transcription doubts
 
-- 515 or 575 (No. 19, frame 0149, corresponding to 139.08). Its middle digit resembles 1. The duplicate on 0147 favours 7. The earlier transcription has 575 in all copies. The base reading remains 575, with 515 recorded as a possible variant on 0149. Both routes give *cautiously* under the one-digit rule.
+- 515 or 575 (No. 19, frame 0149, corresponding to 139.08) - read: 575 (515 possible on 0149), *cau* in *cautiously*; checked: image, decode. Its middle digit resembles 1 on 0149; the duplicate on 0147 favours 7; the earlier transcription has 575 in all copies. Both routes give *cautiously* under the one-digit rule.
 
 ## The interlinear copy of No. 17, 11 December 2026
 
@@ -851,3 +853,25 @@ In the 11 May dispatch the key gives *thr-eat-en* after a one-digit correction o
 ## Two cipher slips in No. 12 (11 December 2026)
 
 The two copies of the 4 April dispatch repeat 767 in *expectation* and 729 in *rendering*. The postscript supplies the intended 764. In March 1815 the clerk glossed the complete sequence with 728 as *rendering*. The whole-word reading *here* remains conjectural. The April reading is 178/179 and the thirteen texts total 2,581/2,610. The Spanish parliamentary minutes identify the 13 March tobacco vote described just before the cipher. [Figures, parallel passages and minutes](beling/letters/1814-04-04_No12/april_checks.md).
+
+## Maintainers' review (round 34, 10 Dec 2026)
+
+PR #1740 (minimumnz with OpenAI Codex) was integrated with its eight commits. Checked: `word_share.py` reproduces the
+per-letter counts; the six Cevallos words, *relative*, *United States* (No. 24), *present*/*prudent* (No. 17) and
+eleven of the No. 27 words now count as read on a clear copy or a contemporary decipherment, as the open-codes gap above has
+asked since 12 Nov ("each needs another occurrence or a clear copy to settle"); the one-digit corrections (*threaten*,
+*Louisianna*, *cautiously*, *actual* x2, *expectation*, *rendering*, *care*) meet the three conditions of the README rule
+(surviving period key, one digit, other groups of the word read) and are marked `{+...}`.
+
+Two changes at review, both in No. 27:
+
+- “lose no time”: no coded copy has a group for the negative. Erving's own copy shows the word was in his letter, but a
+  word supplied where the cipher has nothing is a hole under the read bar; it is now `[no]`.
+- The despatch number: copy A's coded group 1520 is “seventeen”; 27 comes from C's clear heading, not from a group. It
+  stays a hole, now marked with both figures.
+- Also marked *care* as `{+car}e` (572 for 512, the one-digit rule) and restored the `[?word]` convention line that the
+  markdown had stripped of its brackets.
+
+No. 27 is 773 of 778 (0.994). The thirteen texts are **2,579 of 2,610 coded words (0.988), 31 holes**. Class and method
+unchanged: read in part (frame 0039 and the open places of section "Remaining gaps"), read after matching with key from
+external sources.
