@@ -50,3 +50,5 @@
 - 11 Dec 2026 — Two separate readings of 498 at f.151v.21, including a blind eight-group plate, identify the colony as the subject of the closing conditional. The April 8 verb and the April 10 phrase confirm the proposed restorations [su] and [la]. Only the initial 5 survives before moy at the next folio break. August now has 1,364 read words and 96 holes.
 
 - 11 Dec 2026 — The April cipher confirms the idiom n’en ont point du tout and the spelling of triste. The August figures preserve 284 where tout would require 224. Fusil and the full powder figure remain uncertain. Marked the supplied letters in intérieur, ferai and suggérer.
+
+- 11 Dec 2026 — Reconciled the Champlain and Ontario passage with the two separate letters of 7 August, Pouchot’s report of the Iroquoise grounding and Amherst’s dispatch. Corrected the summary of the fleets and supplies, kept the comparison after à beaucoup près open, and marked three missing word parts or groups in the French.

@@ -1,6 +1,6 @@
 # Vaudreuil to the minister (Berryer), four cipher letters in his 1757 table, Montréal, Apr 1759 and Aug 1760
 
-The four letters were written in Montréal. The April 1759 letters (catalogue 1388–1390) reach the project's word threshold, at 0.997, 0.987 and 0.988. Vaudreuil's report of 13 August 1760 (1391) is **read in part**, at 0.933. Across the four letters 7,534 of 7,631 numerical groups give sense as written. These figures were checked on 11 December 2026.
+The four letters were written in Montréal. The April 1759 letters (catalogue 1388–1390) reach the project's word threshold, at 0.997, 0.987 and 0.988. Vaudreuil's report of 13 August 1760 (1391) is **read in part**, at 0.931. Across the four letters 7,534 of 7,631 numerical groups give sense as written. These figures were checked on 11 December 2026.
 
 ## The merge (24 Nov 2026)
 
@@ -17,7 +17,7 @@ prefixed with the catalogue number) and removed. The old folder names had no pag
 | B | 1388 | 8 Apr 1759 | C11A 104 ff.54-66 | e000874955-67 (13) | 3632 | 0 | 2057 | 7 | 0.997 | read |
 | C | 1389 | 10 Apr 1759 | C11A 104 ff.68-72 | e000874969-73 (5) | 1221 | 1 legible + 8 supplied | 707 | 9 | 0.987 | read |
 | D | 1390 | 16 Apr 1759 | C11A 104 ff.75-76 | e000874976-77 (2) | 354 | 0 | 237 | 3 | 0.988 | read |
-| A | 1391 | 13 Aug 1760 | C11A 105 ff.147-152 | e000875753-58 (6) | 2424 | 18 legible + 46 gutter | 1361 (body) | 98 | 0.933 | read in part |
+| A | 1391 | 13 Aug 1760 | C11A 105 ff.147-152 | e000875753-58 (6) | 2424 | 18 legible + 46 gutter | 1358 (body) | 101 | 0.931 | read in part |
 
 The word measures are `research/reading_audit/v10_relabel.measure_text` on each `reading.md`, recounted from the files on 11 Dec 2026
 (see "Digit corrections applied and the readings remade" below; the figures of 24 Nov 2026 and 14 Nov 2026 are in the sections that give them). The 1759 figures recorded on 5 Nov 2026 (99.4%, 99.2%, 99.4%) were shares of groups.
@@ -59,8 +59,8 @@ capitulation of Montréal (8 Sept 1760). French. 2424 number groups, 35 words in
 A whole letter in number groups, with names, titles and the closing formula in clear. Spread over f.147r-152r; f.152r ends with
 the clear formula "Je suis avec un très profond respect, Monsieur, votre très humble et très obéissant serviteur, Vaudreuil".
 It is a war report: the British fleet and Amherst's army converging on Montréal, the three French ships bound for Ristigouche
-under M. Danjac, the frigate Machault (Sr Lagirauday), the goélette l'Extravagante in the baie des Chaleurs, the loss of the lake
-Champlain flotilla, no powder, no food, Murray's circular letter to the militia captains (copy enclosed) against the paper money, the
+under M. Danjac, the frigate Machault (Sr Lagirauday), the goélette l'Extravagante in the baie des Chaleurs, the lack of repair supplies on Lake Champlain, a grounded corvette and an unfinished hull on Lake Ontario,
+shortages of powder and provisions, Murray's circular letter to the militia captains (copy enclosed) against the paper money, the
 Intendant and Lévis following Vaudreuil's example, and the request that the minister assure the King that the colony will
 fall only at the last extremity. Full French reading in [reading.md](reading.md).
 
@@ -296,7 +296,7 @@ The supplier paid for the inhabitants’ produce with his own bills drawn on Fra
 
 Two circulars explain why the inhabitants doubted payment. In Montréal on 15 June 1760, Vaudreuil and Bigot told the militia captains that the 1759 bills would be paid eighteen months after peace. At Québec on 27 June, Murray answered that the royal decree promised only to examine those bills at that time. Both circulars direct that their contents be read at the church door after Mass. Their certified copies identify the exchange discussed on f.151r. They give no wording for the lost end of f.151v.7. [Murray’s reply, printed pp. 50–52](https://archive.org/details/1919v54i9p29a_1444/page/n49/mode/1up) · [Vaudreuil and Bigot’s circular, p. 52](https://archive.org/details/1919v54i9p29a_1444/page/n51/mode/1up)
 
-Separate model readers checked the August figures, the May copy and the codebook. The August reader recognized 353 and 174 and could establish only the leading 5 in the intervening damaged group. To reproduce the keyed lines and counts, run `python tools/lines.py f151v` and `python tools/stats.py` here. Of 2,424 August groups, 2,336 now give sense without the 24 contextual digit restorations. Eighteen complete groups remain unresolved and 46 are partly or wholly lost. The subsequent folio checks bring the marked French to 1,361 read words and 98 holes (93.3%).
+Separate model readers checked the August figures, the May copy and the codebook. The August reader recognized 353 and 174 and could establish only the leading 5 in the intervening damaged group. To reproduce the keyed lines and counts, run `python tools/lines.py f151v` and `python tools/stats.py` here. Of 2,424 August groups, 2,336 now give sense without the 24 contextual digit restorations. Eighteen complete groups remain unresolved and 46 are partly or wholly lost. After the lake passages below were checked, the marked French has 1,358 read words and 101 holes (93.1%).
 
 ### Who might succumb? August f.151v.21–24
 
@@ -320,6 +320,18 @@ The manuscript preserves *circonstances t…tes et plus que critiques*. The figu
 
 In the following two lines *je fera[i]* has **568 653** before the fold. The earlier *leur zèle pour le service du Roy* at f.149v.11–12 supports *mon zèle [pour le] service du Roy*. Only the initial 1 is clear in the last group on f.151v.17. At f.151v.18 the surviving *su-g-ge* supports *suggé[rer]*. The supplied letters in these words count as holes. To check the lines and counts, run `python tools/lines.py f150v`, `python tools/lines.py f151v` and `python tools/stats.py` from this directory.
 
+### The two lake flotillas on 13 August
+
+Vaudreuil still had vessels on both lakes when he wrote. On Champlain he says the small French flotilla lacked supplies for repairs. On Ontario one corvette had run aground, a second was still afloat, and a third vessel was unfinished. The earlier English rendering correctly gives the Ontario comparison as “no better.” Vaudreuil’s earlier dispatches and records from the French and British commanders help identify the ships.
+
+| Passage | What the other sources establish |
+| --- | --- |
+| F.149v.18–150r.1, *la pe[ti]te marine … [pour] la réparer* | In his unciphered Champlain dispatch of 7 August (ff.142–143), Vaudreuil reports enemy vessels on the lake and an attack expected at Île aux Noix. The damaged comparison at f.149v.17–18 remains uncertain. An independent model reader copied **79 494 … / 152** (*ceux un … ton*). Reading *sur un [bon]* or *sur un [meilleur] ton* would require changing 79 to 179 (*sur*) and supplying the adjective. The clear letter gives no wording for that gap. [Cipher and folio break](https://central.bac-lac.gc.ca/.item?id=e000875756&op=img&app=nf) · [Vaudreuil, 7 August, ff.142v–143r](https://central.bac-lac.gc.ca/.item?id=e000875749&op=img&app=nf) |
+| F.150r.5–8, *nos deux corvettes … leurs deux frégates* | In a separate letter of 7 August Vaudreuil tells the minister that on 22 July his two corvettes encountered two enemy frigates off Choueguen (Oswego). On the same page he calls the French pair *goélettes*. Amherst’s dispatch of 26 August names the British vessels *Onondaga* and *Mohawk*. An independent image reader checked the French terminology and distinguished the 22 July episode from the gunboats reported on 14 July. [Vaudreuil, ff.144v–145r](https://central.bac-lac.gc.ca/.item?id=e000875751&op=img&app=nf) · [22 July encounter, f.145v](https://central.bac-lac.gc.ca/.item?id=e000875752&op=img&app=nf) · [Amherst’s dispatch](https://slcha.org/wp-content/uploads/quarterly/SLCHA_Quarterly_v046_no3.pdf#page=20) |
+| F.150r.8–12, the damaged corvette and the third vessel | Pouchot records that on 1 August La Force reported the *Iroquoise* aground above Pointe au Baril. After she was refloated he described a broken keel and repairs. The other corvette, *Outaouaise*, was captured on 17 August, four days after the dispatch. The governor had already reported building two corvettes in his cipher of 8 April 1759, f.58v. The 1760 dispatch itself gives no names. Robert J. Andrews traces the unfinished third hull to the vessel the British later rigged and named *Johnson*. [Pouchot, *Mémoires*, II, pp. 252–253](https://archive.org/details/mmoiressurlade02pouc/page/252/mode/2up) · [Parks Canada, Pointe au Baril](https://www.pc.gc.ca/apps/dfhd/page_nhs_eng.aspx?id=420) · [April cipher, left page](https://central.bac-lac.gc.ca/.item?id=e000874960&op=img&app=nf) · [Andrews, p. 46](https://www.cnrs-scrn.org/northern_mariner/vol14/tnm_14_3_41-%2055.pdf#page=6) |
+
+For the cipher itself, f.149v.18–20 gives **419… / 107** (*pe…te*) and f.149v.20–21 gives **639… / 333** (*com…raison*). The middles of *pe[ti]te* and *com[pa]raison* are supplied at the fold. The **26…** after *mais même* supports the existing numerical restoration **269**, *[nous]*. At the next line end **14…** supports **144**, *[pour]*. The facing page opens with **673 674 12 85**, *la re-par-er*, before the new paragraph on Ontario. The small trace following *avons* is compatible with the initial 3 of Chen-Yu Chu’s previously proposed **328**, *[ne]*. The full group stays conjectural. Run `python tools/lines.py f149v` and `python tools/lines.py f150r` to compare the keyed groups with these proposed words.
+
 ## Remaining gaps
 - groups cut by the binding at the right edge of ff.147v-151v (19 partly visible and not restored, 27 wholly lost; 12 of the 46 carry a bracketed supplement since 1 Dec 2026, counted as holes) - blocker: illegible; microfilm image, a clear copy would restore them
 - f.147v.4 has 661 (*i*) before *navires*. At f.147v.9, groups 5–6 give *se-le* for conjectural *zèle* and group 9 is *t* before the gutter. These four intact groups remain open - blocker: open-codes; cells confirmed on the key sheets, the words are not identified.
@@ -327,7 +339,7 @@ In the following two lines *je fera[i]* has **568 653** before the fold. The ear
 - f.148r.13 group 11 reads 671 (*bateau*) in *finira [?sa] campagne ici*. A new witness could establish the intended determiner - blocker: open-codes; 671 is *bateau* on both sheets and does not fit the phrase.
 - f.148v.17 "de b l[..]" (2 groups) after "quinze autres chargés du" - blocker: open-codes; the word is not identified
 - f.149r.7 group 8 is 161, *obstacle*, where *séduisantes* requires *i* (661). The manuscript gives 161. See the April 8 comparison above - blocker: open-codes; a writing slip for 661 fits the sense but stays conjectural.
-- f.149v.17-18 "ceux un | ton" (2 groups) - blocker: open-codes; cells 494 and 152 (ton) confirmed on the alphabetical sheet, the sense is not
+- f.149v.17–18 has three intact groups, 79, 494 and 152, separated by a fold loss. The comparison still requires an emendation and a supplied word. Blocker: open-codes.
 - f.150v.20 has 284 (*dessein*) in the phrase provisionally read *point du [?tout]*. At f.150v.23 the clerk wrote 473 (*moyen*) where the reading supplies *[?la]*. At f.151v.19–21 the fold still hides the middle of *su[ppli]e* and the start of *[a]ssurer*.
 - cat. 1389: eight groups partly lost at the binding, including 47~ in *répo[n]ses* at f.68v.1 (see cat1389/reading_notes.md) - blocker: illegible; a second image showing the cut digits would settle these supplements
 - cat. 1389 f.71v.2: 141 *ob* after *bien*, where the reading proposes *loin* (441) - blocker: open-codes; both working transcriptions give 141
