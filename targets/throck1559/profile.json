@@ -191,6 +191,18 @@
    "technique": ["other"],
    "what": "Method restored: key obtained by Tomokiyo's Cipher 1 key image for Throckmorton's correspondence, seven values corrected (read with known key); text not read, class stays not read. The 22-24 Oct reading audit had set the method to not solved because the class was not read; George Lasry (24 Oct 2026) separates the two.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "literature search",
+   "what": "Issue #1766 (Youngwoo Yoon, with OpenAI ChatGPT GPT-6): CSP Foreign, Elizabeth, i no. 969 (p. 369, filed under 11-15 July) calendars this 10 July letter, the R.O. original 'Entirely in cipher, deciphered', with an abstract; no. 972 names the 10 July bearer, Mr Killigrew; the BL catalogue reportedly lists ff. 1-171 of Add MS 4136 as tracings or facsimiles. Calendar and catalogue not opened here (hosts refused by the session's network).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "reading",
+   "what": "From the abstract's sense (contributor): l. 5 t-dot = not, l. 6 1k = such things, l. 2 T = by (last sign a null), entered as [?not], [?such things], [?by]; l. 7 V = can kept as an alternative to [?I]. Checked against R2988_signs.tsv and the reading only; no letter value changed, the look-alike share (30 of 496) unchanged, class stays not read.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -213,17 +225,17 @@
    "key confirms",
    "historical consistency"
   ],
-  "notes": "Unpublished letter: Throckmorton sends a gentleman to report the French King's state, asks credit and reward for him, signs off at Paris the tenth of July. The starred note keyed to line 13 is in the margin word code (throck1559margin). Split 14 Oct 2026 from wod1568. 22 Oct 2026, reading audit: relabelled decoded, not read. 23 Oct 2026 (re-read b36): lines 5-15 re-transcribed and decoded with the key's code list; partial reading texts/R2988_reading.md (b17 0.35 plain / 0.60 explicit holes); kept decoded, not read on the look-alike share (6%).",
+  "notes": "Letter not printed in full (calendared as an abstract, see 10 Dec 2026): Throckmorton sends a gentleman to report the French King's state, asks credit and reward for him, signs off at Paris the tenth of July. The starred note keyed to line 13 is in the margin word code (throck1559margin). Split 14 Oct 2026 from wod1568. 22 Oct 2026, reading audit: relabelled decoded, not read. 23 Oct 2026 (re-read b36): lines 5-15 re-transcribed and decoded with the key's code list; partial reading texts/R2988_reading.md (b17 0.35 plain / 0.60 explicit holes); kept decoded, not read on the look-alike share (6%). 10 Dec 2026 (issue #1766): the letter is reportedly calendared in CSP For. Eliz. i no. 969 (R.O. original 'Entirely in cipher, deciphered'), and no. 972 names the bearer, Mr Killigrew; the BL leaf may be a tracing (ff. 1-171). Not checked here (BHO refused by the session's network).",
   "gaps": [
    {
     "item": "30 of 496 letters of lines 5-15 rest on look-alike choices (6%)",
     "blocker": "not-attempted",
-    "detail": "No text of the letter exists; the sibling letters in the same cipher (DECODE R2986, R2987 of 9 July, R2990 of 13 July 1559) against Forbes I pp. 157-160 could show whether rho serves for both d and t (a key homophone, not a look-alike) and confirm q-bar hath, o-bar good, g-dot letters."
+    "detail": "No text of the letter exists; the sibling letters in the same cipher (DECODE R2986, R2987 of 9 July, R2990 of 13 July 1559) against Forbes I pp. 157-160 could show whether rho serves for both d and t (a key homophone, not a look-alike) and confirm q-bar hath, o-bar good, g-dot letters. Also: the R.O. original with its contemporary decipherment (TNA, State Papers Foreign; CSP For. Eliz. i no. 969, reported in issue #1766), not online."
    },
    {
     "item": "code signs 1k (l. 6), t-dot (l. 5), r-underline (l. 8), v-underline (l. 14), l-bar (l. 15) and the groups 'i a i' (l. 4) and 'L T 8' (l. 2)",
     "blocker": "no-key-material",
-    "detail": "Not in Tomokiyo's key list (r-underline is 'then' there, which does not fit); one context each."
+    "detail": "Not in Tomokiyo's key list (r-underline is 'then' there, which does not fit); one context each. Issue #1766 proposes from the calendared abstract t-dot = not, 1k = such things, V = can, and T = by with a null in l. 2 (sense only)."
    },
    {
     "item": "the starred note keyed to line 13",
@@ -237,6 +249,13 @@
     "role": "key or decipherment used",
     "note": "Cipher 1 key image for Throckmorton's correspondence, seven values corrected",
     "source": "https://cryptiana.web.fc2.com/"
+   },
+   {
+    "who": "yoon",
+    "role": "pointer",
+    "date": "2026-12-10",
+    "note": "issue #1766: the calendared decipherment of this letter, CSP Foreign, Elizabeth, i no. 969, and the bearer Mr Killigrew (no. 972); sense proposals not, such things, can and by; with OpenAI ChatGPT (GPT-6)",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1766"
    }
   ],
   "texts": [
@@ -245,10 +264,10 @@
     "label": "R2988, Add MS 4136 f. 32, Throckmorton to Elizabeth I, Paris, 10 July 1559",
     "transcription": ["main_decrypt.txt", "texts/R2988_signs.tsv"],
     "decryption": ["texts/R2988_reading.md", "main_decrypt.txt"],
-    "summary": "Throckmorton sends a gentleman, the bearer, to report the French King's state by word of mouth after his two despatches of 8 July (by Gray and, at midnight, by Carew); he asks the Queen to give the bearer credit, praises his diverse and sundry service and asks that it be rewarded. An unpublished letter, not in Forbes or CSP Foreign.",
+    "summary": "Throckmorton sends a gentleman, the bearer, to report the French King's state by word of mouth after his two despatches of 8 July (by Gray and, at midnight, by Carew); he asks the Queen to give the bearer credit, praises his diverse and sundry service and asks that it be rewarded. Not in Forbes; calendared, as deciphered, in CSP Foreign, Elizabeth, vol. I no. 969, where the next day's despatch names the bearer as Mr Killigrew (reported in issue #1766, not checked here).",
     "language": "en",
     "state": "decoded, not read",
-    "note": "Re-read b36 (23 Oct 2026): lines 5-15 re-transcribed sign by sign at full size (texts/R2988_signs.tsv) and decoded with Tomokiyo's Cipher 1 including its code list, which the September passes had not used (have, had, as, so, whom, upon, this, your Majesty ...); the letter now builds into sentences (texts/R2988_reading.md, partial reading; b17 0.35 plain, 0.60 explicit holes). Kept decoded, not read: 30 of 496 letters (6%) rest on look-alike choices (rho t/d, 7 r/g, mu h/b, x i/y, o/a), above 3%, and no contemporary or printed text of the letter exists to confirm them; codes 1k (l. 6), t-dot, r-underline, v-underline, l-bar and two sign groups open. Next: the sibling letters in the same cipher (R2986, R2987 of 9 July, R2990 of 13 July) against Forbes I pp. 157-160, to test whether rho serves for both d and t and to confirm q-bar hath, o-bar good."
+    "note": "Re-read b36 (23 Oct 2026): lines 5-15 re-transcribed sign by sign at full size (texts/R2988_signs.tsv) and decoded with Tomokiyo's Cipher 1 including its code list, which the September passes had not used (have, had, as, so, whom, upon, this, your Majesty ...); the letter now builds into sentences (texts/R2988_reading.md, partial reading; b17 0.35 plain, 0.60 explicit holes). Kept decoded, not read: 30 of 496 letters (6%) rest on look-alike choices (rho t/d, 7 r/g, mu h/b, x i/y, o/a), above 3%, and no contemporary or printed text of the letter exists to confirm them; codes 1k (l. 6), t-dot, r-underline, v-underline, l-bar and two sign groups open. Next: the sibling letters in the same cipher (R2986, R2987 of 9 July, R2990 of 13 July) against Forbes I pp. 157-160, to test whether rho serves for both d and t and to confirm q-bar hath, o-bar good. 10 Dec 2026 (issue #1766, Youngwoo Yoon, from the calendared abstract, CSP For. Eliz. i no. 969, as he reports it): [?not] (l. 5), [?such things] (l. 6) and [?by] (l. 2) entered from sense; V = can (l. 7) noted as an alternative. No letter value changed."
    }
   ],
   "key_file": "texts/key.md"

@@ -291,7 +291,7 @@ PAGES = [
          rights='Images: British Library, via DECODE'),
     dict(slug='throck1559', label='Throckmorton 1559', year='1559', y=1559.52, place='Paris &rarr; Elizabeth I', st='stuck', stt='key applied, not read',
          title='Throckmorton to Elizabeth I, 10 July 1559',
-         blurb='Throckmorton&rsquo;s own ciphered letter of 10 July 1559 on BL Add MS 4136 f. 32 (DECODE R2988), not printed in Forbes or the Calendar, deciphered at about 85&ndash;90% with Tomokiyo&rsquo;s key for his Cipher 1 and seven corrections. He sends a gentleman to report the French King&rsquo;s state by word of mouth and asks the Queen to give him credit and reward his service. Twelve code signs stay open.',
+         blurb='Throckmorton&rsquo;s ciphered letter of 10 July 1559 on BL Add MS 4136 f. 32 (DECODE R2988), not in Forbes and calendared only as an abstract, decoded with Tomokiyo&rsquo;s key for his Cipher 1 and seven corrections; it builds sentences but rests on look-alike signs, so it stays decoded, not read. He sends a gentleman, Mr Killigrew by the next day&rsquo;s despatch, to report the French King&rsquo;s state by word of mouth and asks the Queen to give him credit and reward his service.',
          quote='&ldquo;I judge your Majesty will be desirous to be further enformed thereof&rdquo;',
          rights='British Library, Add MS 4136, via DECODE R2988'),
     dict(slug='throck1559margin', label='Throckmorton margin 1559', year='1559', y=1559.521, place='Paris', st='stuck', stt='not solved',
