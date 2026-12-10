@@ -6699,6 +6699,25 @@
    "by": "unnamed writer at Prague (Hurter: probably Maximilian von Trauttmansdorff)",
    "year": 1611,
    "note": "a/o, b/w, c/x, d/p, e/k, f/i, g/y, h/z, l/r, m/n, s/t, u/q, ä/ö, with code numbers 3, 6, 7, 8, 9, 11, 15 and a sign for Prague; rebuilt by Andrew Beling with AI agents from letter 1 and its decipherment of the time, frozen 28 Nov 2026; targets/prague1611/key/key.tsv."
+  },
+  {
+   "note": "One four-digit group per character, laid out by radical and stroke count in an order of its own. 104 codes of telegram 331 valued here from the decode of a same-day Hong telegram (item 139) and a clear letter (item 143); targets/qing1909t331/key.tsv."
+  },
+  {
+   "id": "k-uchtritz-diary1805",
+   "label": "Emil Üchtritz's diary cipher, 1805 (letters rebuilt from the entry of 28 May)",
+   "kind": "rebuilt here",
+   "by": "Emil Üchtritz",
+   "year": 1805,
+   "note": "Two-digit letters in alphabetical order (a 13 ... z 57), a second e (79), a null (8); rebuilt by Viktor Kvant from the 53 groups of the entry. The original key is reported in the Amade-Üchtritz family archive (Antal et al. 2023); targets/uchtritz1805/key.tsv."
+  },
+  {
+   "id": "k-hopken-3digit1739",
+   "label": "Höpken and Carlson's three-digit letter cipher, 1739 (rebuilt from the postscript of 17/28 Feb)",
+   "kind": "rebuilt here",
+   "by": "Carl Fredrik von Höpken and Edvard Carlson",
+   "year": 1739,
+   "note": "18 letters as numbers 100-181, bar for a double letter, ring and ticks for å, ä, ö, y; rebuilt by Viktor Kvant from the 121 groups of image 265; targets/hopken1739_3digit/key_sys2.tsv."
   }
  ],
  "links": [
@@ -11048,6 +11067,18 @@
    "target": "maury1864b",
    "how": "read unchanged",
    "note": "Maury to Taylor, 19 and 22 Nov 1864 (Brent Collection, LSM 8932.1 items 95-96): the keyword from C, carried across the clear words; 19 Nov gives FORTY FOUR HUNDR[E]D AN[D] TWO with one keyed letter missing; the 22 Nov copy agrees with the key at 87 of 98 letters; the frozen test missed for both"
+  },
+  {
+   "key": "k-uchtritz-diary1805",
+   "target": "uchtritz1805",
+   "how": "rebuilt from",
+   "note": "15 letters, a second e and a null from the entry itself; code numbers 77 and 68 open"
+  },
+  {
+   "key": "k-hopken-3digit1739",
+   "target": "hopken1739-3digit",
+   "how": "rebuilt from",
+   "note": "18 letters from the postscript itself; code numbers 168 and 105 open"
   }
  ],
  "sources": [
@@ -12936,6 +12967,13 @@
   {
    "source": "s-cyphersolver",
    "key": "k-prague1611-swap"
+  },
+  {
+   "key": "k-uchtritz-diary1805"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-hopken-3digit1739"
   }
  ],
  "unlinked": {
