@@ -1,6 +1,6 @@
 # Cornelis Haga (Constantinople) to the States General, 1623–1628: catalogue 4521–4524, 4543–4546, key R2118
 
-Status: read in part, open avenues. Seven of the eight catalogued units meet the read bar, with 2,549 of 2,604 word tokens certain. The 24 June 1628 dispatch has a torn corner. Including the two separately counted dispatches of 30 July 1623 and 27 November 1627 gives 3,188 certain tokens out of 3,253. Both now have complete line-by-line transcriptions.
+Status: read in part, open avenues. Seven of the eight catalogued units meet the read bar, with 2,558 of 2,609 word tokens certain. The 24 June 1628 dispatch has a torn corner. Including the two separately counted dispatches of 30 July 1623 and 27 November 1627 gives 3,197 certain tokens out of 3,258. Both now have complete line-by-line transcriptions.
 
 Leads and first keyed samples: Daniel Bourdeau, `research/sweep_2026-12-06_500_europe_haga*` (KEY_COMPARISON.md).
 Images: Nationaal Archief, The Hague, 1.01.02 (Staten-Generaal), inv. 6897, 6898, 6899, public IIIF scans (not reproduced
@@ -20,14 +20,14 @@ here).
 | 4524 | 3 Oct 1626 | 6898_0390 l | 168 | 99.4 % | read |
 | 4544 | 16 Nov 1627 | 6899_0028 r upper | 181 | 99.4 % | read |
 | (4544 lower) | 27 Nov 1627 | 6899_0028 r lower + 0029 l, collated with the Translaet, 0030 r + 0031 l; outside the lead | 218 | 98.2 % | read |
-| 4545 | 24 Jun 1628 | 6899_0112 r | 156 | 87.8 % | read in part |
+| 4545 | 24 Jun 1628 | 6899_0112 r | 161 | 90.7 % | read in part |
 | 4546 | 22 Jul 1628 | 6899_0118 r | 211 | 97.2 % | read |
 
 Words are counted (recount of 9 Dec 2026, claims review) as the whitespace tokens of the non-comment lines of each reading file that hold a
 letter, digit, ? or ‹; a token is a hole when it is inside or touches {probable}, [restored] or ‹unresolved› (a span may run
 over several tokens) or is a doubtful code (n?); a word split at a line end counts twice (inflates totals slightly, not
-the share). Catalogued units: 2,549 of 2,604 sure (0.979); the 55 holes are 36 probable (35 words, one doubtful code),
-2 restored and 17 unresolved. Read bar: ≥ 95 % certain
+the share). Catalogued units: 2,558 of 2,609 sure (0.980); the 51 holes are 33 probable (32 words, one doubtful code),
+3 restored and 15 unresolved. Read bar: ≥ 95 % certain
 words over ≥ 300 characters.
 
 Files per unit: `<unit>_transcription.txt` (each sign written as its key letter, line by line; codes in parentheses),
@@ -90,14 +90,14 @@ a safe conduct through Buda, fits either numbering. The contemporary Dutch decip
 - **16 Nov 1627 (4544)**: Haga and the English ambassador (52) work to delay the ratification of the imperial peace;
   (43)'s deputies have had audience of (1).
 - **27 Nov 1627 (below 4544)**: the British ambassador and Haga seek time for news from the grand vizier. Hussain Afendi attributes the need for peace on the Hungarian frontier to disorder and war in Asia. The king of Denmark has suspended the order to pay the prince of Transylvania until further notice.
-- **24 Jun 1628 (4545)**: Haga asks the States how far he may promise (62) the allies' subsidies.
+- **24 Jun 1628 (4545)**: Haga urges (62) to honour promises. The English ambassador (52) undertakes to press the matter with his king. Haga asks the States how far he may promise (62) the allies' subsidies.
 - **22 Jul 1628 (4546)**: the Caimacam's letter to (62); orders to oppose (43) despite the Persian war; a diversion
   that could relieve Denmark and the Evangelical princes from "the infernal papist League".
 
 ## Open
 
-- 4545, ends of lines 1–10 (physical loss); the Swedish newsletter listed under this date fits an identifiable passage of the clear cover. A second witness to the torn cipher remains unidentified.
-- 36 tokens remain {probable} across the catalogued units (35 words and one doubtful code); no ‹unresolved› word outside 4545 except two single letters in 4543.
+- 4545, parts of lines 1–10 lost to the tear, with four endings preserved on a narrow strip; the Swedish newsletter listed under this date fits an identifiable passage of the clear cover. A second witness to the torn cipher remains unidentified.
+- 33 tokens remain {probable} across the catalogued units (32 words and one doubtful code); no ‹unresolved› word outside 4545 except two single letters in 4543.
 - Printed parallels: Heeringa's edition and Van Oordt's study checked by Daniel Bourdeau (none for these blocks); Loketkas 12578.14 has no
   public scans.
 
@@ -147,8 +147,8 @@ a safe conduct through Buda, fits either numbering. The contemporary Dutch decip
 
 ## Remaining gaps
 
-- 4545, ends of lines 1-10 - blocker: illegible; the upper-right corner is torn away, no duplicate found in the checked scan ranges.
-- 36 tokens marked {probable} across the catalogued units (35 words and one doubtful code; look-alike 2-signs decided by sense) - blocker: workable; the look-alike signs can only be settled on the enlarged scans; the scans are public; only this session's proxy refused the Nationaal Archief image server (service.archief.nl, www.nationaalarchief.nl, 9 Dec 2026). The copyists' slips among them are in the manuscript and stay holes; they need no blocker.
+- 4545, parts of lines 1–10 lost to a tear. Four endings survive on the far side. No duplicate found in the checked scan ranges. Line 18 has a separate fold and line 20 has an unexplained mark.
+- 33 tokens marked {probable} across the catalogued units (32 words and one doubtful code; look-alike 2-signs decided by sense) - blocker: workable; the look-alike signs can only be settled on the enlarged scans; the scans are public; only this session's proxy refused the Nationaal Archief image server (service.archief.nl, www.nationaalarchief.nl, 9 Dec 2026). The copyists' slips among them are in the manuscript and stay holes; they need no blocker.
 
 ## Escalation
 
@@ -205,3 +205,16 @@ The dates have three different functions. Bethlen wrote on 12 July. He proposed 
 The early sweep tentatively identified a Latin address, *Serenissime Princeps nobis honorande*, on 0472. Reading the full sequence gives connected Dutch prose. The Latin phrases include *nomine sultani*, the gifts *gladium, vestem et equum* and the word *feuda* in the explanation of *tymaer-spahyen*. Haga also uses Italian *alla drittura* in his request for correspondence. He attributes the estimate of 24,000 Transylvanian troops to Count Thurn. The closing five lines clarify a diplomatic distinction. A proclamation had called men into service, and a rumour spread that war against the emperor had been declared. Haga says that the proclamation never named him.
 
 An independent calendar describes a Constantinople newsletter of 30 July 1623 reporting the departure of Bethlen’s envoy with a letter of Sultan Mustafa. It is item 23 in the Swedish Riksarkivet, Extranea-samlingen, Turkiet, XV b, vol. 172 (SE/RA/2415/XV b/172). This supports the event and date. The item has several newsletters, the calendar names no author for this report, and the manuscript has yet to be compared. Item 98 in the same volume lists a report of 24 June 1628 on the departure of a Transylvanian envoy. On the left page facing the torn cipher, Haga’s dated clear report says “Den Ambassadeur van Transilvanie is al over twaelft dagen met goet contentement vertrocken.” The ambassador had departed over twelve days earlier. This is a closer match to the Swedish description than the surviving cipher, which asks how far Haga may promise allied subsidies. Whether item 98 includes the cipher passage as well remains unknown. No lost words have been supplied from the inventory. [Clear report and damaged cipher, facing pages](https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02/invnr/%406899/file/NL-HaNA_1.01.02_6899_0112) [1975 inventory, item 23, p. 95](https://real-eod.mtak.hu/16644/1/AkademiaiKiado_003080.pdf#page=97) · [Item 98, p. 98](https://real-eod.mtak.hu/16644/1/AkademiaiKiado_003080.pdf#page=100) · [Riksarkivet volume record](https://sok.riksarkivet.se/arkiv/ZnM3mR5nwqcYQE4zx4cgzB)
+
+## The damaged dispatch of 24 June 1628
+
+Haga urges Bethlen to honour promises made to his confederates. The English ambassador has undertaken to press the matter with his king. Haga asks how far the States General will allow him to assure Bethlen that the agreed subsidies will follow if he makes good his previous failure. The sheet is labelled *Duplicata*. The surviving paper supplies parts of four lines formerly counted as lost. [Cipher, 6899_0112 right](https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02/invnr/%406899/file/NL-HaNA_1.01.02_6899_0112) · [Reverse, 0113 left](https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02/invnr/%406899/file/NL-HaNA_1.01.02_6899_0113)
+
+| Lines | What survives and what it supports |
+|---|---|
+| 03–05 | The key gives *beloften*, *soemere…* and *en nae te comen*. The last phrase means to fulfil the promises. The loss leaves the position of “this summer” in the clause uncertain. Compare Baudartius’s *nae te comen t’ghene hy beloeft heeft*. [Contemporary Dutch usage](https://www.dbnl.org/tekst/baud002morg01_01/baud002morg01_01_0002.php) |
+| 07–11 | Follow the same four descending baselines across the tear. The strip retains *…lvi*, *…sy=*, *…,op* and *…ene*. The next lines start with *ge heeft*, *nen coninck*, *hoepe* and *besten*. These give *synen coninck* and *op hoepe*. The English supplies “[common]” from the sense of *ge[…]ene besten*. The ending of *procurer[en]* falls in the loss. |
+| 12, 16–17, 21–22 | The key gives *otmoedich*, *wyders Syne*, *geallieerdens sal*, *met*, and *geconfede- / reerdens selfs*. Each repeated s at a word boundary is counted as written. |
+| 18–20 | Three incomplete sign bases lie at a separate fold before *sidien*. Ink on the turned edge is visible on the reverse. The traces and the sentence support probable *sub-* without settling all three letters. A connected mark after *sulcx* remains unexplained. |
+
+The revised reading yields 146 certain tokens of 161. Thirteen remain unresolved, one is probable and one is partly restored. The previous reading gave 137 of 156. The token count follows physical lines, so *sy-* and *nen* count separately. Minimumnz with OpenAI Codex revised the earlier transcription by Claude Opus 5.5 in Brice Dudout’s session. A second AI reader independently applied the archival key to the upper lines and recovered *en nae te comen*, *sy- / nen*, *op / hoepe* and the three letters *lvi* beyond the tear on line 7.

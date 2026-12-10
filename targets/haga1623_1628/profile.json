@@ -203,8 +203,8 @@
     "source": "No interlinear or marginal decipherment on these blocks (the 27 Nov 1627 block below 4544 has one, per the catalogue note); not found in Heeringa or Van Oordt (Daniel Bourdeau's check, 6 Dec 2026)."
    },
    "length": {
-    "tokens": 747,
-    "distinct": 26,
+    "tokens": 751,
+    "distinct": 25,
     "unit": "mixed",
     "measured": true,
     "file": "4545_transcription.txt"
@@ -213,7 +213,7 @@
     "by": "llm from images",
     "source": "Nationaal Archief public IIIF scans (max size ~5000 px wide), cut into strips and enlarged",
     "image_quality": "fair",
-    "notes": "Sign by sign, each sign written as its R2118 key letter; codes in parentheses."
+    "notes": "Sign by sign, each sign written as its R2118 key letter; codes in parentheses. Checked both sides of the torn and folded sheet. Length counts keyed letters and complete numeric codes, excluding partial strokes and loss markers. U and v represent the same key sign."
    },
    "read": "read in part"
   },
@@ -296,11 +296,11 @@
   "human_role": "Brice Dudout's project setup: the leads were taken from the catalogue and assigned to Claude Code; no target-specific intervention.",
   "tools": [
    "sips (crops)",
-   "Pillow (scan crops, July 1623, September 1626 and November 1627)"
+   "Pillow (scan crops, July 1623, September 1626, November 1627 and June 1628)"
   ],
   "models": [
    "claude-opus-5-5",
-   "OpenAI Codex (July 1623, September 1626 and November 1627 extensions)"
+   "OpenAI Codex (July 1623, September 1626, November 1627 and June 1628 extensions)"
   ],
   "sessions": 2,
   "first_date": "2026-12-08",
@@ -415,6 +415,12 @@
    "kind": "verification",
    "what": "Extended the seven-line sample to all 66 lines on 6897_0471 right and 0472. Independently checked the closing trigesimo Iuly against the manuscript, distinguished the nearby reports of 22 July and 19 August, and located a Swedish inventory entry with the same date and envoy departure.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "Inspected 6899_0112 right and its reverse on 0113 left. Four terminal fragments survive across the upper tear on lines 7–10. They give synen coninck and op hoepe across two line boundaries. Line 5 reads en nae te comen, to honour the promises. Three incomplete sign bases at a separate fold support probable sub- before sidien.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -425,12 +431,12 @@
    "catalogue correction"
   ],
   "class": "read in part",
-  "fraction_read": 0.979,
+  "fraction_read": 0.98,
   "verification": [
    "key confirms",
    "historical consistency"
   ],
-  "notes": "Seven of the eight catalogued units meet the read bar. The damaged 24 June 1628 dispatch remains partly read. The ten catalogued blocks have 2,549 certain word tokens of 2,604. Including the separately counted 30 July 1623 enclosure and 27 November 1627 dispatch gives 3,188 certain words out of 3,253.",
+  "notes": "Seven of the eight catalogued units meet the read bar. The damaged 24 June 1628 dispatch remains partly read. The ten catalogued blocks have 2,558 certain word tokens of 2,609. Including the separately counted 30 July 1623 enclosure and 27 November 1627 dispatch gives 3,197 certain words out of 3,258.",
   "credits": [
    {
     "who": "contemporary",
@@ -453,7 +459,7 @@
    {
     "who": "minimumnz",
     "role": "transcription",
-    "note": "OpenAI Codex, transcriptions and readings extending the dispatches of 5 Sep 1626 and 27 Nov 1627, compared with their contemporary decipherments; completed and dated the 30 July 1623 enclosure and identified a Swedish inventory parallel",
+    "note": "OpenAI Codex, transcriptions and readings extending the dispatches of 5 Sep 1626 and 27 Nov 1627, compared with their contemporary decipherments; completed and dated the 30 July 1623 enclosure and identified a Swedish inventory parallel. Re-examined both sides of the damaged 24 June 1628 dispatch and transcribed four surviving line endings.",
     "date": "2026-12-11"
    }
   ],
@@ -679,19 +685,19 @@
     "translation": "4545_en.md",
     "state": "read in part",
     "language": "nl",
-    "summary": "Haga has encouraged (62) by letter to hold to the common cause, as has (52); he asks the States how far he may promise, in the allies' name, that the agreed subsidies will follow if Bethlen makes good his past failure by a useful diversion. Ends of lines 1-10 lost (torn corner).",
-    "read_share": 0.878,
-    "note": "157 words: 138 certain, 4 probable, 0 restored, 15 unresolved. Ends of lines 1-10 lost to a torn corner; lines 11-24 read at 96.7 %.",
+    "summary": "Haga urges Bethlen (62) to honour promises made to his confederates. The English ambassador (52) undertakes to press the matter with his king. Haga asks how far he may promise the agreed subsidies if Bethlen makes good his past failure by a useful diversion.",
+    "read_share": 0.907,
+    "note": "146 of 161 certain word tokens. Thirteen unresolved, one probable, one partly restored. Lines 7–10 retain their endings across the tear. Lines 11–24 have 89 of 91 certain tokens.",
     "reading": "4545_reading.txt",
     "reading_review": {
      "grade": "B",
-     "by": "Claude Opus 5.5",
-     "date": "2026-12-09",
+     "by": "OpenAI Codex, revising the reading by Claude Opus 5.5",
+     "date": "2026-12-11",
      "independent": false,
-     "note": "Read as sentences: lines 11-24 build two complete sentences (96.7 % certain); lines 1-10 lose their ends to the torn corner, so their clauses are fragments around the surviving words. Read in part from physical loss."
+     "note": "The upper tear still interrupts the sentences. Four ends survive across it, yielding synen coninck and op hoepe. A separate fold leaves sub- probable before sidien. The connected mark after sulcx remains unresolved."
     },
-    "cipher_words": 156,
-    "holes": 19
+    "cipher_words": 161,
+    "holes": 15
    },
    {
     "doc": "4546",
@@ -720,15 +726,15 @@
    "../haga1620/KEY_NOMENCLATOR.md"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "Ten catalogued reading files, 2,549 of 2,604 word tokens certain. The 55 holes comprise 36 probable (35 words and one doubtful code), 2 restored and 17 unresolved. Non-comment whitespace tokens containing a letter, digit, ? or ‹ count once. Tokens touching a marked span or a doubtful code count as holes. Physical line splits count twice.",
+  "fraction_read_source": "Ten catalogued reading files, 2,558 of 2,609 word tokens certain. The 51 holes comprise 33 probable (32 words and one doubtful code), 3 restored and 15 unresolved. Non-comment whitespace tokens containing a letter, digit, ? or ‹ count once. Tokens touching a marked span or a doubtful code count as holes. Physical line splits count twice.",
   "gaps": [
    {
-    "item": "4545, ends of lines 1-10",
+    "item": "4545, missing portions of lines 1–10",
     "blocker": "illegible",
-    "detail": "upper-right corner torn away; no duplicate found in the checked scan ranges; the same-date Swedish newsletter (Turkiet XV b, vol. 172, item 98) is described by the subject of the clear cover on 0112 left, the departure of the Transylvanian ambassador. Whether it includes the torn cipher passage is unknown"
+    "detail": "Four line endings survive on a narrow strip across the upper-right tear. Other words are physically missing. Line 18 has a separate folded edge and the connected mark on line 20 is unresolved. No duplicate found in the checked scan ranges. The same-date Swedish newsletter (Turkiet XV b, vol. 172, item 98) fits the subject of the facing clear report. Its coverage of the cipher is unknown."
    },
    {
-    "item": "36 tokens marked {probable} across the catalogued units (35 words and one doubtful code)",
+    "item": "33 tokens marked {probable} across the catalogued units (32 words and one doubtful code)",
     "blocker": "workable",
     "detail": "look-alike 2-signs (s / l) decided by sense need the enlarged scans; the copyists' slips among them stay holes. The scans are public; only this session's proxy refused the Nationaal Archief image server (9 Dec 2026)."
    }
