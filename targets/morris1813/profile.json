@@ -250,7 +250,7 @@
   {
    "id": "1814-11-20_Cevallos",
    "read": "read",
-   "shelfmark": "NARA RG 59, Despatches from US Ministers to Spain vol. 12, microfilm M31 roll 14 (naId 188606645), frames 0115-0116 (a copy, headed 'Copia', wholly in code; the base text), with further copies on 0169-0170 (a clerk's Spanish decipherment between the lines) and 0201 (first page)",
+   "shelfmark": "NARA RG 59, Despatches from US Ministers to Spain vol. 12, microfilm M31 roll 14 (naId 188606645), frames 0115-0116 (a copy, headed 'Copia', wholly in code; the base text), with further copies on 0169-0170 (a clerk's Spanish decipherment between the lines) and 0201-0202",
    "date": "20 November 1814",
    "year": 1814,
    "country": "United States",
@@ -263,9 +263,11 @@
    "cleartext_in_document": "none",
    "plaintext": {
     "location": [
-     "interlinear"
+     "interlinear",
+     "separate folio",
+     "separate collection"
     ],
-    "source": "A State Department clerk wrote the Spanish between the lines of the copy on frames 0169-0170. It was seen at reduced size before the numerals on 0115-0116 were transcribed, and looked at closely at four places afterwards (elev son, ep for, particulares, 17). The clerk's text is not transcribed here. By a web search result of 12 Nov 2026, an annotation in the Papers of James Madison (Founders Online, Madison/03-08-02-0355) says Erving's letter to Monroe of 4 December 1814 enclosed a copy and translation of this note; the page could not be opened here.",
+    "source": "A State Department clerk wrote the Spanish between the lines of the copy on frames 0169-0170. It was seen at reduced size before the numerals on 0115-0116 were transcribed, and looked at closely at four places afterwards (elev son, ep for, particulares, 17). The clerk's text is not transcribed here. Two uncoded Spanish copies and their contemporary translations were checked at the disputed places on 11 Dec 2026. See NARA M31 roll 15, frames 0099-0100, and James Monroe Papers, series 1, reel 5, images 916-917.",
     "partial": false
    },
    "length": {
@@ -976,6 +978,12 @@
    "kind": "verification",
    "what": "minimumnz with OpenAI Codex compared the contemporary interlinear decipherment of No. 27 (0206-0207) with the existing A/B reading. C supplies care and confirms twelve previously inferred words. The heading gives No. 27. The word those is overinked, 1466 has no gloss and 1407 is marked cypher unintelligible. The third-copy comparison records the evidence and variants. The historical key and A/B transcriptions are unchanged. Erving’s separately transmitted enclosure on Library of Congress reel 5, images 1099-1100, confirms care, no and suitable instructions.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "minimumnz with OpenAI Codex located the duplicate of Erving’s December dispatch in the James Monroe Papers (reel 5, images 908, 916-917) and compared it with the uncoded Spanish enclosure in NARA M31 roll 15, frame 0099, and the coded Cevallos note. Both Spanish copies confirm the six marked readings. Both have efectivo and confidencialmente at positions where Morris’s cipher goes directly to the next word. See beling/letters/1814-11-20_Cevallos/enclosures.md. Cevallos reading 300/306 to 306/306.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -988,8 +996,8 @@
    "key extended or corrected"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "Over the thirteen texts worked: 2,609 coded words in the readings, 48 of them holes (word_share.py for the twelve letters in beling/letters/, 2,259 words and 38 holes, and the same rule by hand for frame 0039: 350 words, 10 holes). A hole is an unread group, a guessed [?word] or a word with supplied letters. The 11 Dec 2026 collation of No. 27 resolved 14 of the 62 holes recorded on 22 Nov. Since 22 Nov 2026 three one-digit slips seen on the film are counted as read under the one-digit rule (No. 13 sour{+ce}, vis{+it}; No. 24 {+Si}r; before that 65 holes, 0.975). Since 14 Nov 2026 the sign 370 is counted as punctuation, neither word nor hole (22 places; before that 2,631 words, 87 holes, 0.967). This is a share of words, not of groups, and it does not cover the other coded frames of the roll, which are further copies or carry a clerk's decipherment and were not worked here.",
-  "fraction_read": 0.982,
+  "fraction_read_source": "Over the thirteen texts worked: 2,609 coded words in the readings, 42 of them holes (word_share.py for the twelve letters in beling/letters/, 2,259 words and 32 holes, and the same rule by hand for frame 0039: 350 words, 10 holes). A hole is an unread group, a guessed [?word] or a word with supplied letters. The 11 Dec 2026 collation of No. 27 resolved 14 of the 62 holes recorded on 22 Nov. The two Spanish enclosures of Erving’s December dispatch resolved six more for the Cevallos note. Since 22 Nov 2026 three one-digit slips seen on the film are counted as read under the one-digit rule (No. 13 sour{+ce}, vis{+it}; No. 24 {+Si}r; before that 65 holes, 0.975). Since 14 Nov 2026 the sign 370 is counted as punctuation, neither word nor hole (22 places; before that 2,631 words, 87 holes, 0.967). This is a share of words, not of groups, and it does not cover the other coded frames of the roll, which are further copies or carry a clerk's decipherment and were not worked here.",
+  "fraction_read": 0.984,
   "parts": [
    {
     "label": "Code identification: the JQA table with Morris's sixteen blocks of 100 in reverse order (block_map.tsv)",
@@ -1019,7 +1027,7 @@
     "label": "Nos. 24 and 25 (30 December 1814, 6 January 1815) and the Cevallos note of 20 November 1814: a clerk's decipherment on another copy",
     "method": "read after matching with key from external sources",
     "extent": "partial",
-    "basis": "the readings confirm contemporary decipherments: key-only decode against the clerk's words 0.904 (No. 24, frame 0196) and 0.945 (No. 25, frame 0174), shuffled keys at most 0.343, neither test blind; word shares 0.985, 1.000 and 0.980; the Cevallos numerals were transcribed with the clerk's copy already seen"
+    "basis": "the readings confirm contemporary decipherments: key-only decode against the clerk's words 0.904 (No. 24, frame 0196) and 0.945 (No. 25, frame 0174), shuffled keys at most 0.343, neither test blind; word shares 0.985, 1.000 and 1.000; the Cevallos numerals were transcribed with the clerk's copy already seen. Its six uncertain words were subsequently confirmed against two uncoded Spanish copies"
    },
    {
     "label": "No. 17 (21 June 1814): the three coded lines on frame 0111",
@@ -1182,7 +1190,7 @@
     "who": "minimumnz",
     "role": "verification",
     "date": "2026-12-11",
-    "note": "Collation with the contemporary decipherment of No. 27 on frames 0206-0207, with OpenAI Codex."
+    "note": "Collation with the contemporary decipherment of No. 27 on frames 0206-0207, with OpenAI Codex. Compared two Spanish copies and their period translations with the coded Cevallos note of 20 November 1814."
    }
   ],
   "gaps": [
@@ -1197,7 +1205,7 @@
     "detail": "se with two strokes + ti; no reading established; the three copies agree"
    },
    {
-    "item": "words where Morris's group does not give the word wanted, read from context and counted as holes: 1569 for United States (No. 24, No. 26), 145 with a stroke for relative and 131 for re (No. 18), 1457, 1040, 780.400.35 (No. 18), 209.13, 1150, 572.1101 (No. 19), 1351, 681, 1450, 1037, 1167, 1060.1046 (Cevallos note), 1159 (No. 17), and the inferred words of the PR #200 letters and frame 0039",
+    "item": "words where Morris's group does not give the word wanted, read from context and counted as holes: 1569 for United States (No. 24, No. 26), 145 with a stroke for relative and 131 for re (No. 18), 1457, 1040, 780.400.35 (No. 18), 209.13, 1150, 572.1101 (No. 19), 1159 (No. 17), and the inferred words of the PR #200 letters and frame 0039",
     "blocker": "open-codes",
     "detail": "the key sheet is complete for these numbers; they are slips or private usages of the writer, and each needs another occurrence or a clear copy to settle"
    },
@@ -1363,13 +1371,13 @@
    },
    {
     "doc": "1814-11-20_Cevallos",
-    "label": "Pedro de Cevallos to Morris, Palacio, 20 November 1814, a copy in Spanish put into the code, M31 roll 14 frames 0115-0116 (copies 0169-0170, 0201)",
+    "label": "Pedro de Cevallos to Morris, Palacio, 20 November 1814, a copy in Spanish put into the code, M31 roll 14 frames 0115-0116 (copies 0169-0170, 0201-0202)",
     "transcription": "beling/letters/1814-11-20_Cevallos/transcription.txt",
     "decryption": "beling/letters/1814-11-20_Cevallos/line_by_line_decode.txt",
     "reading": "beling/letters/1814-11-20_Cevallos/reading.txt",
     "language": "es",
     "state": "read",
-    "read_share": 0.98,
+    "read_share": 1.0,
     "reading_review": {
      "grade": "A",
      "by": "integration review of PR #415 (a model reading, not a person)",
