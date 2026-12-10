@@ -247,6 +247,12 @@
    ],
    "what": "Compared bunkerhill92 with the separate handwritten decoding bunkerhill93 and McNeill entry 28327. Confirmed protest. The August 2 covering letter and its enclosure identify Carlin as the subject of #5468. The August 7 and 11 letters distinguish the two proceedings in #5470. Private word assignments remain conjectural. The July 9 sender’s explicit recap of the July 3 wire confirms remaining interests at the disputed erkundigem.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Round-36 integration (PR #1777): counts recomputed from alignment_*.tsv (6/8, 8/8, 10/18, 16/17, 8/8 = 48/59, 81.4%); Naimonetes accepted on bunkerhill93 and erkundigem on the bunkerhill284 recap, the same footing as vermifugel; verify_replay.py 0 mismatches; holdout records valid. Images and codebook pages not seen (hosts refused by this session's proxy). Not eligible for the open-avenues tier: 5470 is under 60%.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -298,7 +304,17 @@
    {
     "item": "forms, glosses, clear letters and codebook pages against the images",
     "blocker": "workable",
-    "detail": "August telegrams, cited correspondence and the five disputed printed forms checked. Other image checks remain open."
+    "detail": "minimumnz compared the August wires, bunkerhill93, the cited letters and the five disputed printed forms (11 Dec 2026); not seen at integration: objects.lib.uidaho.edu and the archive.org data servers are refused by this session's network proxy"
+   },
+   {
+    "item": "5470 (bunkerhill97) at 10 of 18 code words, under the 60% per-document floor of the open-avenues tier",
+    "blocker": "no-key-material",
+    "detail": "seven unglossed addenda occurrences (Hannibal, Judah, consolations x2, Edward, dumah x2); hauteuer is workable"
+   },
+   {
+    "item": "filing date of the protest in bunkerhill94 (Nov. 3/98 in Kvant's quotation, 21 Nov 1898 in minimumnz's)",
+    "blocker": "workable",
+    "detail": "two AI readings disagree; the letter was not seen here"
    }
   ]
  }

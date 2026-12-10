@@ -69,20 +69,40 @@ The five catalogue items have 48 of 59 code words read (81.4%). Round 33 counted
 
 - the eight garbled code words listed in `relabel_checks.md` - read: as typed on the forms; checked: decode,
   transcription (two blind readers); not seen on the images here.
+- the protest filing date in bunkerhill94 - read: "Nov. 3/98" (Kvant) or 21 November 1898 (minimumnz); checked: neither seen here.
 
 ## Remaining gaps
 
-- Unglossed private addenda words (Annatestic; Hannibal, Judah, consolations, Edward, dumah) - blocker: no-key-material;
-  the company's addenda list does not survive in the digitised collection as far as the contributor searched
-- Code words one or two letters off the codebook (supiness, hauteuer, despasajas) - blocker:
-  workable; holes by the read bar unless a period source confirms them; owner's ruling on telegraph garbles possible
-- Image checks beyond the August wires, their cited correspondence and the five disputed printed forms are still open.
+- Unglossed private addenda words (Annatestic; Hannibal, Judah, consolations, Edward, dumah) - blocker: no-key-material; the company's addenda list does not survive in the digitised collection as far as the contributors searched; the letters of 2, 7 and 11 August suggest referents (Carlin, McBride, Heyburn, the Shoshone/Summit and Miles claims) but do not gloss the words
+- Code words one or two letters off the codebook (supiness, hauteuer, despasajas) - blocker: workable; holes by the read bar unless a period source gives the word at that position (as bunkerhill93 does for Naimonetes and bunkerhill284 for erkundigem)
+- 5470 at 10 of 18 (55.6%), under the 60% floor of the open-avenues tier - blocker: no-key-material for its seven addenda words; workable for hauteuer
+- Forms, glosses, clear letters and codebook pages against the images, from this repository - blocker: workable; minimumnz compared the August wires, bunkerhill93, the cited letters and the five disputed printed forms (11 Dec 2026), but objects.lib.uidaho.edu and the Internet Archive's data servers are still refused by this session's network proxy, so no image was seen at integration
+- Filing date of the protest (Kvant quoted bunkerhill94 as "Nov. 3/98"; minimumnz reads the 7 August manuscript as 21 November 1898) - blocker: workable; one of the two AI readings is wrong, needs a look at bunkerhill94
 
 ## Escalation
 
 - [x] siblings: the contributor used the glossed and clear items of MG 367 (13, 14, 79, 92, 94, 122, 134, 200, 225, 255, 267, 268, 270, 282, 284)
-- [x] clear-pages: the clear follow-up letters 94, 255, 268, 284 used
+- [x] clear-pages: the clear follow-up letters 94, 255, 268, 284 used; the decoding sheet bunkerhill93 and the letters 80, 81, 106 added by minimumnz (11 Dec 2026)
 - [x] known-keys: McNeill's Code (1895) identified and applied
-- [ ] print: other editions and supplements of McNeill's not compared
+- [ ] print: other editions and supplements of McNeill's not compared (the five disputed printed forms were checked in the 1895 New York issue by minimumnz, 11 Dec 2026)
 - [ ] key-rebuild: the addenda words could be narrowed from further glossed items of MG 367
 - [ ] retry: after the image check
+
+## Round 36 (10 Dec 2026): August witnesses (PR #1777, issue #1775, minimumnz with OpenAI Codex)
+
+- New: `august_witnesses.md`. bunkerhill93, an undated handwritten decoding signed Frederick Burbidge, follows the wire
+  bunkerhill92 in the collection and gives "Beale filed Protest last November ..." in the same order as the wire, so
+  Naimonetes (printed Maimonetes, 28327) is read from a period source. The July 9 letter bunkerhill284 opens by
+  restating the July 3 wire ("I wired you on 3rd inst. that Jacquot demanded $10,000 ... remaining interests"), the
+  same sentence that already made vermifugel read in round 33, so erkundigem (Erkundigen, 18175) is read on the same
+  footing. MG 367 item numbers of bunkerhill72, 92 and 268 corrected in `SOURCES.md`. The August 2 letter and
+  enclosure (bunkerhill80, 81) point to Mike Carlin as the man in 5468; the August 7 and 11 letters fit dumah to
+  McBride and consolations to Heyburn. None of these glosses a private word, so they stay holes.
+- Count, recounted at integration from the alignment files: 6/8, 8/8, 10/18, 16/17, 8/8, **48 of 59 code words read
+  (81.4%)**, up from 46. The contributors' replay (`verify_replay.py`, 0 mismatches) still counts the codebook-only
+  corrections as read (51/59); the review count does not.
+- Checked here: `_check_profile.py` valid; `tools/holdout/check.py` 4 results valid (unchanged, all not validated);
+  the count. Not checked here: every image claim (bunkerhill92, 93, 94, 97, 106, 262, 284, 80, 81 and the McNeill
+  pages) - objects.lib.uidaho.edu and the archive.org data servers are refused by this session's network proxy.
+- Outcome unchanged: in progress. The total passes 80%, but the open-avenues tier needs every counted document at 60%
+  or more, and 5470 stands at 55.6%; the four other telegrams are read by the bar (three under the short-text floor).
