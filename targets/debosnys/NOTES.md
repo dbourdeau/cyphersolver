@@ -26,7 +26,16 @@ machine-readable text. Separately, Schmeh's page *Henry Debosnys was a
 copyist* documents the plagiarism of his clear poems (Matthew Brown, 2021: Thomas Moore, *Peterson's
 Magazine*).
 
-## New here: the "monographe verse" is twenty lines of rhyming couplets
+## The "monographe verse" is twenty lines of rhyming couplets (Sektu reported it first, June 2017)
+
+**Priority (added 10 Dec 2026).** These notes first presented the couplet pattern as new. It is not: Youngwoo Yoon
+(issue #1753, 10 Dec 2026) points out that Brian of the *Sektu* blog reported it in June 2017, in
+[A shiny thing](https://sektu.blogspot.com/2017/06/a-shiny-thing.html) (8 June 2017), with a follow-up on
+[feminine and masculine rhymes](https://sektu.blogspot.com/2017/06/feminine-and-masculine-rhymes-in.html) (13 June 2017),
+including the return of the couplet-1 rhyme at couplet 9. The pattern is credited to him. Not checked here: the blog
+refuses this project's review environment, so what exactly the two posts say is taken from Youngwoo Yoon's report.
+What follows is this project's own recount from the images (9 of 10 within couplets, 0 of 9 across), which Youngwoo
+Yoon reproduced from `verse_transcription.py`, and the tests built on it.
 
 The passage headed *monographe verse* (`c4a.png`, 15 lines, continued on `c4b.png`, 5 lines, signed
 *Hênêcos Debosnostys*) is the 20-line cipher poem. Read line by line at three times scale

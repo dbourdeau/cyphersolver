@@ -96,6 +96,14 @@ His file `hopken_1735_00110_00112L_bare131.tsv` gives, for 22 spans, the groups,
 See Remaining gaps. A fair test is the next bare passage of the volume (leads id 1770 lists cipher lines at about images 43,
 152, 165, 193, 234, 302, 315, 370, 383), decoded once with the full key before it is read.
 
+
+## Merge with hopken1739 considered (10 Dec 2026)
+
+The maintainer asked whether `hopken1735` (R0003581) and `hopken1739` (R0003582) should be one target, on the rule
+one key, one folder: merge only if they share a key. They do not, on present evidence: of the 122 groups valued in
+both key tables, 58 agree (his 1000 = k, ours c; 1021 = f, ours fensive). Same code family, different key state, so the
+two folders stay separate. Revisit if a revised key shows the disagreements are fitting errors.
+
 ## Remaining gaps
 
 - The bare spans of the other six images: decoded, not cut into words (00110-00112L divided by the contributor; recounted round 31: in 9 of 22 spans the reading departs from the frozen key with no mark) - blocker: open-codes
