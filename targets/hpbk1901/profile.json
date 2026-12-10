@@ -195,6 +195,15 @@
       "kind": "verification",
       "what": "Round-31 split by key (one key, one folder): the System B sheets HPBK 483 and 599, with key_sysb.tsv, the 1282/725/748 fair-copy notes, transcriptions, decodes, reading, translation and word audit, moved from mabeyn1902 into hpbk1901 with git mv; replay.py and verify_483_599.py (the contributor's verify_2577.py) cut to these two sheets. Replay reproduces (438 units, 0 unmarked). Steps above this one were recorded for mabeyn1902 and also cover HPBK 550 and 595, now in mabeyn1901. Kept as a sibling of hpbk1896 (same table) because that page is written up. 135/143 = 0.9441: read in part; in progress.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "verification",
+      "technique": [
+        "repeat/pattern analysis"
+      ],
+      "what": "PR #1776 (gokalpselamet): HPBK 483 is a two-page item; its page 2 (Koç 482) carries three lines of numerals with letters, and its codes 568 and 674 occur nowhere in transcription_483.txt (checked in review). Not transcribed.",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -240,6 +249,13 @@
         "role": "verification",
         "date": "2026-12-03",
         "note": "Independent blind two-pass transcription of HPBK 599, frozen with FreeTSA on 3 Dec 2026 (comment on PR #1570); four of its seven differences adopted at 20x by the contributor."
+      },
+      {
+        "who": "selamet",
+        "role": "pointer",
+        "date": "2026-12-10",
+        "covers": "HPBK 483 page 2",
+        "note": "PR #1776: found the untranscribed second page of HPBK 483."
       }
     ],
     "key_file": [
@@ -308,6 +324,11 @@
         "item": "HPBK 599 L12 (778) & L01/L02/L13 editorial/slip words",
         "blocker": "open-codes",
         "detail": "20x zoom confirmed unglossed 778 (nothing between درسعادت and و ياخود in HPBK 725; confirmed by bdudout), plus 2x supplied [ن] on 668 and pencil slip 36->ن (ك[و>ن]د) counted as holes under #1592"
+      },
+      {
+        "item": "HPBK 483 page 2 (Koç image 482)",
+        "blocker": "workable",
+        "detail": "round 36: three lines of numerals with the clerk's letters, not transcribed or counted (gokalpselamet, PR #1776); the image is public, refused only to the review session"
       }
     ],
     "codes_open": {
