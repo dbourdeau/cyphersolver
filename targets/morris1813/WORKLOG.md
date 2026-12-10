@@ -13,3 +13,5 @@
 - 11 Dec 2026 (minimumnz with OpenAI Codex). Compared the three October copies and two May copies with both halves of WE028. Tested every one-substitution neighbour of 575 with two withdrawals, and neighbours of 1150/1151/1153 after act. The dictionary controls gave only cautiously and actual. Approbation lacks a digit and carefully still has more than one difficulty. Three gaps resolved, 35 remain across the thirteen texts.
 
 - 11 Dec 2026 (minimumnz with OpenAI Codex). Located the interlinear triplicate of No. 17 on 0102 and 0106. Collated the blotted 1310 and the marked 1159 against 0111, the U/V column and the March gloss loudly on 0207. Both June conjectures are confirmed.
+
+- 11 Dec 2026 (minimumnz with OpenAI Codex). Checked the six May conjectures on 0086–0087. Compared 1058 with its one-digit neighbours, the Louisiana sequence with Nos. 18 and 24, and the January cover letter with Noah’s 1813 agreement. Two readings meet the one-digit rule. Four remain open. [Evidence](beling/letters/1814-05-11_No14/may_checks.md).
