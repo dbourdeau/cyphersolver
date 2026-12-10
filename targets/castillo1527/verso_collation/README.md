@@ -41,3 +41,5 @@ For the follow-up on v.14.4, crop the source PNG around the following centres in
 | (x,y) | 247,224 | 247,140 | 118,338 | 69,277 | 225,226 | 356,263 | 140,77 | 171,58 | 171,98 |
 
 The reader grouped A/B/D/G (editorial 45), E/F/I and tentatively H (editorial 15). C was the clearest borderline case. The original independent transcription and test results include the initial 45 reading. The 116/142 word count is the editorial count accepted in round 34. This collation gives no new plaintext or archival key.
+
+A subsequent [four-plate comparison of all twenty 8-shaped signs](eight_forms.md) tests the landing-day sign and the second *causa* directly against examples read as *a*.
