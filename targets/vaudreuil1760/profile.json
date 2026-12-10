@@ -606,6 +606,12 @@
    "kind": "reading",
    "what": "Readings, gaps.json and measures re-made from the corrected transcriptions and the key (key274.json + overrides.json), by Claude (AI agent), with each reading compared line by line to the regenerated decode at the 40 changed groups. cat1388: 7 groups unread (23 before); read now 589 frontiere, 51 t (mettre), 179+658 (surete), 541 doi, 55 Colonie and the ten groups of f.64r (255 mo, 254 nu: 'toutes les moutures des moulins'); changed words: plus question, faire entrer, maintient, arrangement (405), doivent envoyer, demarches sur ce lac, dans cette position, dans les trois gouvernements, tres bon printemps, moindre. cat1389: voies de la douceur read (451); f.69r 254 nu does not give 'que', so two groups are marked [?] [?]; 10 unread as before. cat1390: 354 vous, 405 arrangement, 523 risque read; nothing unread. cat1391: 104 son replaces 'viennent' (three places, one [?] gone); 194 roit read as written (the override holds at all 18 places in the four letters (17 besides f.152r): decision, a reviewer may rule it a context value); 19 gives donnee? on a doubtful cell, read '[denrees]' as a bracketed word, its two groups leave gaps.json (23 legible unread in 8 places); 350 at f.151v l19 held. Counts from the files: cat1388 2051 words, 14 holes, 0.993; cat1389 706, 12, 0.983; cat1390 237, 3, 0.988; cat1391 body 1375, 107, 0.928. The header paragraphs of the four readings are now marked Conventions: so the tool leaves out their legend words (the 24 Nov counts included them). Groups read: 7520 of 7632 (0.985). Class unchanged: three letters read, cat1391 read in part, target read in part. No image looked at again.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Verified Dudout’s 139 = autre in the numerical and alphabetical key sheets and checked all ten occurrences. Rejoined connue across the folio break. The two-column March memorandum independently supports the April enclosure wording. One gutter digit in réponses remains supplied.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -624,7 +630,7 @@
   ],
   "fraction_read": 0.985,
   "fraction_read_method": "measured",
-  "fraction_read_source": "cipher groups over the four letters: cat. 1391 2329 of 2424 (2327 before 6 Dec 2026; tools/stats.py, gutter-restored groups not counted), cat. 1388 3626 of 3633 (23 unread before, 7 now), cat. 1389 1211 of 1221, cat. 1390 354 of 354 (the [?] marks of each reading.md, 6 Dec 2026); 7520 of 7632. The class follows the word measure per letter (outcome.texts read_share).",
+  "fraction_read_source": "Cipher groups across four letters: 1391 2329/2424, 1388 3626/3633, 1389 1212/1221 (eight supplied edge groups and 141 at f.71v.2 excluded), 1390 354/354. Total 7521/7632. The class follows the word measure per letter.",
   "codes_open": {
    "open": 33,
    "total": 33,
@@ -651,9 +657,14 @@
     "detail": "the groups do not spell the word the sense wants; scattered, no sentence is lost; 16 of the 23 listed until 5 Dec 2026 read since the digit corrections of 6 Dec 2026"
    },
    {
-    "item": "cat. 1389: 10 groups: f.68v 'de l diver m es re po c es' (8), f.69r 'nu e' before 'malheureusement' (254 471, 2)",
+    "item": "cat. 1389: 141 at f.71v.2 gives ob after bien",
     "blocker": "open-codes",
-    "detail": "cell 139 does not give the words; at f.69r the person-chosen 254 is 'nu', which the sense does not take; scattered, no sentence is lost"
+    "detail": "The contextual loin would require 441. Both transcriptions give 141."
+   },
+   {
+    "item": "cat. 1389: eight short gutter groups, including 47~ in réponses, f.68v.1",
+    "detail": "See cat1389/reading_notes.md for all eight. Restorations from the visible digits and sense are marked in the French reading.",
+    "blocker": "illegible"
    }
   ],
   "texts": [
@@ -714,14 +725,14 @@
     "language": "fr",
     "translation": "cat1389/reading_en.md",
     "reading": "cat1389/reading.md",
-    "read_share": 0.983,
+    "read_share": 0.987,
     "reading_review": {
      "grade": "A",
      "by": "integration review of 24 Nov 2026 (AI agent, for the maintainers); not a person",
      "date": "2026-11-24",
      "note": "Read cat1389/reading.md as French sentences from f.68r to f.72r against cat1389/decode.txt. Coherent throughout: the enclosures (Montcalm's letter of 27 February, a memorandum, the plan of operations), the spread of Montcalm's opinions among officers and people, the threat to send the officers to France, the order that Montcalm command at Carillon. Holes are scattered (the 8 groups describing the memorandum on f.68v and 2 on f.70v); seven gutter-cut groups are supplied from visible digits and the sense. Outside check found in this review: Parkman, Montcalm and Wolfe (1884), ch. 23, quotes 'Vaudreuil au Ministre, 10 Avril, 1759' for 'the people are alarmed and would lose courage if my firmness did not rekindle their zeal to serve the King', which is the end of f.69r here. Images not compared in this review. Not a person; I did not make this reading. Replaces the solver-side review of 5 Nov 2026."
     },
-    "note": "read_share is the README word measure on cat1389/reading.md (v10_relabel.measure_text), recounted from the file on 6 Dec 2026 after the digit corrections of that day: 706 words, 12 holes (unread, supplied and restored words), 0.983. Before: 804 words, 14 holes, 0.983, 24 Nov 2026. The 24 Nov count included the reading's header paragraph (about 100 words and its legend marks); that paragraph is now marked 'Conventions:' and left out. The 5 Nov 2026 figure was a share of cipher groups."
+    "note": "10 Dec 2026: v10_relabel.measure_text on cat1389/reading.md gives 707 read words and 9 holes. The two open passages were reconciled with Dudout’s reading, the key and the image. Eight supplied gutter groups and conjectural loin for 141 are explicitly marked."
    },
    {
     "doc": "D",
@@ -783,6 +794,14 @@
     "date": "2026-12-05",
     "note": "48 disputed digits re-read on blind digit plates (REREAD_dudout_20261205.md): 8 places for transcription.txt, 40 for the dudout transcriptions; 39 of the 40 proposed changes to transcription.txt applied on 6 Dec 2026, one held (VC 8)",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/1290"
+   },
+   {
+    "who": "minimumnz",
+    "role": "verification",
+    "date": "2026-12-10",
+    "covers": "139 in three letters and ff. 68v–69r of the April 10 letter",
+    "note": "With OpenAI Codex. Reconciled Dudout’s reading with both 1757 key tables, the cipher pages and the separately preserved March memorandum.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1693"
    }
   ]
  }

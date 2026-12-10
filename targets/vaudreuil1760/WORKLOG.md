@@ -33,3 +33,5 @@
 - Measured with tools/stats.py: 2328 of 2424 (96.0%) as written, 97.1% with the 25 restored groups; 24 legible unread in 9 places; 47 gutter-lost. Read bar met.
 - Reader pass: read reading.md as French sentences against reading_en.md (Claude Sonnet 5.5, 5 Nov): every paragraph builds sentences; holes are scattered (about one in 4-5 lines), none leaves a sentence unreadable.
 - 5 Nov (cat. 1388 reader review): cells settled from the sibling: 656 = q, 505 = am, 9 = possession, 289 = os (added to key/overrides.json, copied to 1388-1390). The hand's 5 is taken for 3 in the transcriptions (301 trou is 501 ois where the sense is -ois; 21 groups corrected in 1388, 4 in 1389, 1 in 1390): not yet checked line by line on this letter.
+
+- 10 Dec 2026 (minimumnz, OpenAI Codex): Rechecked Dudout’s *autre* on both manuscript tables, replayed all ten uses of 139 and joined *con | nu e* across 68v–69r. Matched the two-column enclosure in the Lévis fonds. Kept 478 in *répo[n]ses* supplied and recounted the marked April reading. Independent image-only checks on the codebook and manuscript.

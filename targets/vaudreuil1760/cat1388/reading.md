@@ -15,8 +15,8 @@ développées; il n'y aura bientôt plus à se flatter de trouver des ressources
 Monseigneur, à plusieurs des habitants les plus aisés que les animaux d'une seule charrue; la majeure
 
 ## f.55r
-partie des divers habitants n'en ont point du tout. Ces animaux ont servi à suppléer au pain retranché aux troupes; le peuple n'a que quatre onces de pain par jour, sans diverse matière pour se substanter.
-Les Anglois n'en ignorent point; ils se hâtent de saisir une aussi belle occasion pour envahir cette Colonie. Les comestibles, munitions de guerre et toutes diverses choses sont aussi abondantes
+partie des autres habitants n'en ont point du tout. Ces animaux ont servi à suppléer au pain retranché aux troupes; le peuple n'a que quatre onces de pain par jour, sans autre matière pour se substanter.
+Les Anglois n'en ignorent point; ils se hâtent de saisir une aussi belle occasion pour envahir cette Colonie. Les comestibles, munitions de guerre et toutes autres choses sont aussi abondantes
 chez eux que nous en sommes dépourvus; les attaques dont ils nous menacent paroissent des plus assurées. Il n'est
 
 ## f.55v
@@ -29,7 +29,7 @@ J'ai fait faire un recensement très exact des trois gouvernements. Celui de Qu�
 
 ## f.56r
 quante-six hommes; celui de Montréal cinq mille quatre cent cinquante-cinq; celui des Trois-Rivières mille trois cent treize. Encore ne restera-t-il que les infirmes et gens hors d'âge de servir; il faut même
-déduire sur le nombre des milices propres à la guerre les hommes indispensablement nécessaires pour les transports et divers besoins du service.
+déduire sur le nombre des milices propres à la guerre les hommes indispensablement nécessaires pour les transports et autres besoins du service.
 
 Nous avons de plus les huit bataillons des troupes de terre, les quarante compagnies des troupes de la marine qui ne sont pas complètes.
 
@@ -45,7 +45,7 @@ le désir qu'ils avoient d'aller à la poursuite de l'ennemi, rien ne fut capabl
 prit le parti le plus sage en évacuant, faisant sauter ce fort à l'approche de six à sept
 
 ## f.57v
-mille Anglois, et se retirant au poste Machault; il s'y maintient; j'ai les forces et divers secours qui sont à sa proximité pour le soutenir, mais la chose paroît bien difficile.
+mille Anglois, et se retirant au poste Machault; il s'y maintient; j'ai les forces et autres secours qui sont à sa proximité pour le soutenir, mais la chose paroît bien difficile.
 
 3o à la défense de Niagara, qui doit être assiégé par dix mille hommes. Vous avez vu que ce poste et ceux de la belle rivière doivent se secourir mutuellement et s'attacher de préférence à la défense de Niagara
 comme la principale et plus essentielle clef des pays d'en haut.

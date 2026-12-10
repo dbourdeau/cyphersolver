@@ -189,16 +189,42 @@ Groups read as written over the four letters: 2329 + 3626 + 1211 + 354 = 7520 of
 the target stays **read in part**. Not checked: the other ~69 differences at the binding or of alignment (not tested on the plates), and the same 3/5 slips that may remain in
 cat. 1391 outside f.152r and seven lines of f.151v.
 
+## The two sides of the memorandum, 10 Dec 2026
+
+On 10 April 1759 Vaudreuil describes a memorandum setting Montcalm's reflections on one side and his own replies on the other. Brice Dudout already gave this reading in [his transcription and decipherment](cat1389/dudout/reading_1389.md). Three checks establish how it belongs in the shared key and reading.
+
+1. The 1757 numerical sheet gives **139 = autre**. Rotate the scan 90° counterclockwise and read the entry between 129 and 149. The alphabetical sheet gives the converse, *autre … 139*, between *aussi* and *aux*. An independent model reader transcribed the two entries from image crops without the letter or the proposed word. The former override *diver* came from the sense of f.149r.13, where *autres articles essentiels* also makes sense. [Numerical sheet](https://central.bac-lac.gc.ca/.item?id=e001295274&op=img&app=nf) · [Alphabetical sheet](https://central.bac-lac.gc.ca/.item?id=e001295269&op=img&app=nf)
+2. The foot of f.68r has an ampersand after 389. The next page begins `642 67 139 389 123 674 685 47~ / 283 123`, giving *de l’autre mes répo[n]ses* (the last two groups spell *c-es*). A second reading of the photograph reproduced all nine complete groups. It could see the initial 4 of the gutter group and part of the following stroke. Dudout supplies 478 = *n*. The bracket stays. At the second boundary, f.68v ends in **533**, and f.69r opens **254 471 81**. The first three values across the boundary spell *con-nu-e*. Group 81 starts *malheureusement*. The two groups once printed as holes at the start of f.69r had already been translated in the previous sentence. [f.68r](https://central.bac-lac.gc.ca/.item?id=e000874969&op=img&app=nf) · [ff.68v–69r](https://central.bac-lac.gc.ca/.item?id=e000874970&op=img&app=nf)
+3. The François de Lévis fonds preserves a two-column memorandum with Montcalm's reflections dated 20 March and Vaudreuil's replies dated 21 March. It is signed by Vaudreuil and catalogued as MG18-K8, vol. 14, pp. 363–373, item 2667013. Casgrain prints the headings side by side on p. 144. This corroborates the two speakers and the layout of the enclosure. The missing digit in the covering letter remains out of view. [LAC inventory, p. 99](https://data2.archives.ca/pdf/pdf001/p000000024.pdf#page=99) · [Casgrain, vol. IV, p. 144](https://archive.org/details/lettresetpices00casg/page/144/mode/2up)
+
+All ten occurrences of **139** in the four working transcriptions are below. The position counts tokens on the manuscript line, including words written in the clear. The 16 April letter has no occurrence.
+
+| Letter | Folio.line.group | Reading with the table value |
+| --- | --- | --- |
+| 8 Apr 1759 | 55r.1.5 | des autres habitants |
+| 8 Apr 1759 | 55r.8.6 | sans autre matière |
+| 8 Apr 1759 | 55r.17.5 | toutes autres choses |
+| 8 Apr 1759 | 56r.16.5 | transports et autres besoins |
+| 8 Apr 1759 | 57v.4.5 | forces et autres secours |
+| 10 Apr 1759 | 68v.1.3 | de l’autre mes répo[n]ses |
+| 10 Apr 1759 | 69v.9.4 | tous ses autres besoins |
+| 10 Apr 1759 | 70r.21.3 | qu’autrement (234 139 683) |
+| 13 Aug 1760 | 148v.17.3 | qui[n]ze autres chargés du … (the preceding sentence names ships, the cargo remains open) |
+| 13 Aug 1760 | 149r.13.2 | et autres articles essentiels |
+
+For the 10 April letter the French word measure now gives **707 read, 9 holes (98.7%)**, previously 706 read and 12 holes (98.3%). The difference also reflects explicit marking of the earlier gutter supplements and *[?loin]* for written 141 (*ob*) at f.71v.2. At the group level 1,212 of 1,221 count as read. Eight short edge groups depend on a supplied digit and one complete group (141) has a conjectural reading. The previous figure of 1,211 subtracted the ten reported unread groups without deducting the earlier gutter restorations. With the other three letter subtotals carried forward, the four-letter count is 7,521/7,632. The August letter remains partial. [April reading notes and excluded positions](cat1389/reading_notes.md)
+
 ## Remaining gaps
 - groups cut by the binding at the right edge of ff.147v-151v (20 partly visible and not restored, 27 wholly lost; 12 of the 47 carry a bracketed supplement since 1 Dec 2026, counted as holes) - blocker: illegible; microfilm image, a clear copy would restore them
 - f.147v.4 "et i" after "tiennent ce poste" and f.147v.9 "mais son se le pour-ra-t" (8 groups: 2 at f.147v.4 and 6 at f.147v.9, as in gaps.json) - blocker: open-codes; cells confirmed on the alphabetical sheet, the words are not identified
 - f.147v.24-25 "au pre[..] / i si un instant favorable" (3 groups) - blocker: open-codes; the order given for the Machault, words not identified
 - f.148r.13-14 "fin-i-ra bateau campagne" (5 groups) - blocker: open-codes; the officer Villemont, "fin i ra" and "bateau" confirmed, the phrase is not
-- f.148v.17 "de b l[..]" (2 groups) after "quinze diverses charges du" - blocker: open-codes; the word is not identified
+- f.148v.17 "de b l[..]" (2 groups) after "quinze autres chargés du" - blocker: open-codes; the word is not identified
 - f.149v.17-18 "ceux un | ton" (2 groups) - blocker: open-codes; cells 494 and 152 (ton) confirmed on the alphabetical sheet, the sense is not
 - f.150v.23 "moyen" (1 group; read "de [?la] Colonie" as a marked conjecture since 1 Dec 2026) and f.151v.19-20 "je vous ent[..] e" (3 hole marks: 350 ent and 471 e are legible groups, the 5~ between them is cut by the binding; 350 is held against the patch's 353) - blocker: open-codes; cell 473 = moyen confirmed, the words are not identified
 - cat. 1388 f.60v "des ap se e ment" (4 groups), f.66r "point d i que" (2) and f.63v "munitions ta" (686, 1) (7 groups) - blocker: open-codes; scattered, none leaves a sentence unread (the other 16 groups listed here until 5 Dec 2026 read since the digit corrections of 6 Dec 2026)
-- cat. 1389 f.68v "de l diver m es re po c es" (8 groups) and f.69r "nu e" before "malheureusement" (2 groups, 254 471) - blocker: open-codes; cell 139 does not give the words; Dudout's transcription of f.68v differs, a side-by-side look at the image is owed; at f.69r the person-chosen 254 is *nu*, which the sense does not take
+- cat. 1389: eight groups partly lost at the binding, including 47~ in *répo[n]ses* at f.68v.1 (see cat1389/reading_notes.md) - blocker: illegible; a second image showing the cut digits would settle these supplements
+- cat. 1389 f.71v.2: 141 *ob* after *bien*, where the reading proposes *loin* (441) - blocker: open-codes; both working transcriptions give 141
 
 ## Escalation
 - [x] siblings: neighbouring records of C11A 105 (ff.136-146, 153-155: clear letters of 7 and 13 Aug 1760) opened, they confirm the names and facts; the four cipher letters of the same hand and office (cat. 1388, 1389, 1390 of April 1759 and 1392 of Nov 1759, C11A 104) fetched and tested with the same table: 1390 (354 groups) decodes as French in full with it, 1389 and 1388 use the same groups (1389 sample f.68v-69v reads: "j'ai l'honneur de vous envoyer ci-joint copie de la lettre que M. le marquis de Montcalm m'écrivit ... février dernier"); 1392 (Trémais, 6 Nov 1759) does not: its numbers are a different, smaller code mixed with clear French

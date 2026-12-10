@@ -21,3 +21,9 @@ Unread (10 groups, recounted 6 Dec 2026): f.69r line 1 "nu e malheureusement" (2
 f.70v "j au r ois [Monseigneur] effectué" is read: the group is 501 (ois) on the image, not 301 (trou) as first transcribed (corrected 5 Nov, with six like cases in cat. 1388); f.70v "j employ e les voye s de la douceur" is read since 6 Dec 2026 (451 voye + 235 s on the plates; 431 "sans" was a 3/5 slip).
 Other oddities left as written: "qu diver ment" (139, f.70r) read "qu'autrement"; f.70r "bien ob de lui en faire paraître" (141 "ob") read "bien loin de ..."; f.71r "m r s" = Messieurs.
 Marks on the page not read: a flourish "&" at the end of f.68r line 11 and f.68v line 12/ f.70v, and two crossed-out clear words on f.69r (lines 4 and 9).
+
+## Image and key check, 10 Dec 2026
+
+The clear ampersands after 389 on f.68r.11 and 628 on f.68v.21 are entered in the working transcription. At f.68v.1–2 Dudout’s *de l’autre mes réponses* follows the two original key tables and the facing-page scan. The complete groups give *de l autre m es re po* and *c es*. His supplied 478 = *n* accounts for the intervening cut group. At f.68v.23–69r.1, *con | nu e* is a single word, *connue*. Compare the image and full ten-site concordance in the [joint notes](../NOTES.md#the-two-sides-of-the-memorandum-10-dec-2026).
+
+Eight words retain a supplied gutter group. They occur at 68v.1 (47~), 68v.12 (38~), 69v.8 (64~), 69v.18 (47~), 69v.23 (32~), 70v.1 (46~), 70v.4 (24~) and 71v.21 (48~). The other short groups marked at the edge give sense at their written values: 26 = *b*, 52 = *ma*, 65 = *pre*, 30 = *enfin*. Twenty further edge groups show three digits. At 71v.2.4 both transcriptions give the complete group 141 = *ob*. The contextual *loin* would require 441 and remains bracketed. The revised French reading marks all nine places. The regenerated numeric-only ct.txt also includes the five digit changes already present in transcription.txt since 6 Dec.
