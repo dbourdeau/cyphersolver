@@ -879,3 +879,7 @@ external sources.
 ## The closing words of No. 26 (11 December 2026)
 
 The January triplicate closes with 418 490 1554 364, “peace with Great Britain.” The shapes of 3 and 5 in the line above distinguish the two earlier transcriptions. Both halves of the codebook give this country for 1554. No. 26 now has 46/47 coded words supported. The thirteen-text total moves from the reviewed 2,579/2,610 to 2,581/2,611, with 30 gaps. [Manuscript, earlier readings and key](beling/letters/1815-01-27_No26/january_checks.md).
+
+## The annexation clause in the 4 January 1814 enclosure (11 December 2026)
+
+Frames 0050 and 0055 retain thirteen groups missing at the join between lines 22 and 23 of frame 0039. They include 1416 (*Congress*), the four syllables of *authority*, and 1549 (*United States*). On 0059 and 0060 the writer abbreviates the name *U States*. The plain copy uses singular *province* where the cipher gives plural *provinces*. Other numerical copies also preserve *facilitated*, *intentions*, *Peninsula* and the end of *similar*. The ten marked places and word count on 0039 remain specific to that frame. [Collation, competing digit readings and decoder input](beling/frame39/copies_0039.md).
