@@ -43,8 +43,9 @@ every sign transcribed as its plain letter under R2118, then the text segmented 
 
 - Alphabet: identical to 1620. m = the 4-shaped sign everywhere; plain 2 = s, looped 2 = l (the only frequent
   look-alike pair, decided by sense); ɛ with tail = i and j; p sometimes has a leading ɛ-stroke (as noted in 1620).
-- Copyists' slips (kept in the transcriptions, normalised in the readings as {probable}): "groetilic", "eeffecten", "secundes" (4522), "allegder" (4523 main; 0389 has
-  "allegader"), "gesoecondeert" (4543 A), "princips", "seicentesimo" (4522 Latin).
+- Copyists' slips are kept in the transcriptions and marked {probable} in the readings: "groetilic", "eeffecten", "secundes" (4522),
+  "princips" and "seicentesimo" (the Latin enclosure). "allegder" (4523) and "gesoecondeert" (4543) are read from the second
+  witness ("allegader", "gesecondeert").
 
 ## Code (43) in the dispatches and the cropped key
 
