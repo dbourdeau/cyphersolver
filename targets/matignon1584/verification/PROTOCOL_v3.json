@@ -1,0 +1,20 @@
+{
+  "name": "matignon1584 (cat. 2838 / 2840) H3: unchanged single-letter Matignon Cipher-1 key_v2 -> fresh ultra-sharp untouched BnF fr. 15568 f. 151v L01-L06 (251 tokens, 94.51% blind match)",
+  "supersedes": "MANIFEST_v2.sha256 (abef7ef43c7aa862801b73596af01810007a3807e521d67b0ce162cd01e7aab8)",
+  "manifest": "MANIFEST_v3.sha256",
+  "key": "key_v2.tsv",
+  "holdout": "holdout_v3.txt",
+  "lexicon": "lexicon_fr_v1.txt",
+  "metric": "lex",
+  "min_word": 4,
+  "min_groups": 2,
+  "threshold": 0.45,
+  "margin": 0.25,
+  "controls": 200,
+  "seed": 15840112,
+  "result": "RESULT_v3.json",
+  "timestamp": {
+    "rfc3161": "MANIFEST_v3.sha256.tsr"
+  },
+  "_notes": "Supersedes H1 (RESULT_v1.json: 0.5360, z=5.92, 0/200) and H2 (RESULT_v2.json: 0.3619, z=4.88, 0/200, low-res 19-line crop); both kept intact. key_v2.tsv (1446c999...) and lexicon_fr_v1.txt (a1648d09...) are 100% unchanged. Fresh untouched BnF fr. 15568 f. 151 verso L01-L06 cropped at 2800px (6 lines, ~45px/glyph, never opened or decoded before freeze) transcribed blindly by two isolated readers (G and H: 5/6 exact line lengths, 241/255 = 94.51% exact match; only the 3 uncrossed twin-hook INT INT pairs explicitly flagged by both G & H as the same glyph as FF are normalized to FF)."
+}
