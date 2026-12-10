@@ -1,6 +1,8 @@
 # dorffler1690: Simon Dörffler to King Charles XI of Sweden, Warsaw, 14 February 1690, image 17 right (Riksarkivet 19/103)
 
 > Round 34 (10 Dec 2026): filed in PR #1750 as its own folder (`dorffler1690`) and merged into `targets/dorffler1689/` as document `1690-02-14-v103p17` (one key, one folder); this file is the contributor's NOTES.md, kept as written. Paths below that start `targets/dorffler1690/` are now `targets/dorffler1689/v103p17/`. The review is in `../NOTES.md`; the placement of the marginal groups is accepted there (50 of 50, read).
+>
+> 10 Dec 2026: `targets/dorffler1689/` was merged into `targets/dorffler1682/` (the maintainer's decision: one key, one folder); this folder is now `targets/dorffler1682/v103p17/`, so `targets/dorffler1689/...` above and below means `targets/dorffler1682/...`.
 
 **Status:** Read with the known original Riksarkivet key (`key.tsv`, transcribed by Mike German / Steps Ventures, CC BY 4.0) and `key_corrections.tsv` (223 *wie*, 225 *wir*), both byte for byte the files of `targets/dorffler1682/`. 50 cipher words: 50 as the key gives them, no slip, no hole. Read share 50 of 50 (1.0). No digit of the transcription is changed. The class is the reviewer's to set.
 
