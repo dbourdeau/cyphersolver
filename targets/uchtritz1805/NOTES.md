@@ -58,8 +58,9 @@ Read under the short-text floor (README Conventions, 19 Nov 2026: under 40 ciphe
 
 - 79 (RUN1 groups 17, RUN2 group 4) - read: 79 (e); checked: image, decode, transcription; hooked 7 + 9 on fig. 10, both
   blind readers; a 19 here would also give e, so the reading does not depend on it.
-- extra 1 in RUN1 (reader A, "825719") - read: absent; checked: image, transcription; reader B and the figure show 8 2 5
-  7 9 with no further stem.
+- extra 1 in RUN1 (reader A, "825719") - read: absent; checked: image, decode, transcription; reader B and the figure
+  show 8 2 5 7 9 with no further stem; without it the run splits as 8 (null) 25 h 79 e 43 r and gives
+  "unzertrennlicher", with it the pairs after the null shift and the word breaks.
 - 8 (RUN1 between 15 and 25) - read: 8, a null; checked: image, decode; clear loop-over-loop 8; 15 = c and 25 = h are
   fixed by "mich" (33 27 15 25).
 

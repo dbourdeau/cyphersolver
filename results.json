@@ -14,6 +14,22 @@
    ],
    "rows": [
     {
+     "target": "**Höpken and Carlson (Constantinople) → the Chancery College**, postscript to the despatch of 17/28 February 1739, three-digit cipher, Riksarkivet, Diplomatica Turcica SE/RA/2119/2119.1/I/9/23 (R0003592), image 265 (part of catalogue 2241; contributed by Viktor Kvant, PR #1706)",
+     "date": "17/28 Feb 1739",
+     "landed": "10 Dec 2026",
+     "extent": "complete (short-text rule: 24 of 26 cipher words, 2 holes)",
+     "result": "**Key recovered from the ciphertext alone by Viktor Kvant** (with AI agents): a letter cipher of three-digit numbers 100-181 (18 letters, bar for a double letter, ring and ticks for å, ä, ö, y), not the envoys' four-digit code; groups checked here on the image. The Polish colonel Gurowski: a confederation in [?Poland] if [?Sweden] begins anything, and Russian losses of 120,000 men, \"de bästa och gamle triupperne\". Open: code numbers 168 and 105.",
+     "where": "[`targets/hopken1739_3digit/`](targets/hopken1739_3digit/) · [write-up](https://cyphersolver.com/hopken1739-3digit.html)"
+    },
+    {
+     "target": "**Emil Üchtritz, diary entry of 28 May 1805**, Slovak National Archives, Bratislava, Amade-Üchtritz family archive, box 150 (photograph in Antal et al., HistoCrypt 2023, p. 4, fig. 10; catalogue 5301, removed; contributed by Viktor Kvant, PR #1701)",
+     "date": "28 May 1805",
+     "landed": "10 Dec 2026",
+     "extent": "complete (short-text rule: 7 of 9 cipher words, 2 holes)",
+     "result": "**Key recovered from the ciphertext alone by Viktor Kvant** (with AI agents): three runs of two-digit numbers, letters in alphabetical order (a 13 ... z 57, 15 letters seen), a second e (79), a one-digit null (8); digits checked here on the photograph. \"ich bin jetzt wieder [?ihr] unzertrennlicher Satellit und der General ladet mich [?zu] allen ihren Parthien ein\". Open: code numbers 77 and 68 (the diary's key is in the family archive, not online).",
+     "where": "[`targets/uchtritz1805/`](targets/uchtritz1805/) · [write-up](https://cyphersolver.com/uchtritz1805.html)"
+    },
+    {
      "target": "**Warsaw (Piotr Hiacynt Śliwicki C.M., per the contributor) → Józef Julian Stanisław Sapieha**, two French cipher entries in a copybook, Archiwum Główne Akt Dawnych, Archiwum Warszawskie Radziwiłłów, 1/354/0/35/172, pp. 194-195 and 197-198 (szukajwarchiwach 25262847; catalogue 4833 and 4834, class B; contributed by impossiblebearclaw, PR #1692)",
      "date": "1 and 15 August 1733",
      "landed": "10 Dec 2026",
