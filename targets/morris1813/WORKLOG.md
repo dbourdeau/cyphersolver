@@ -7,3 +7,5 @@
 
 - 2026-12-11. Rechecked the NARA Spanish copy on M31 roll 15 frame 0099 and its contemporary translation, and located the corresponding Spanish and English copies on Library of Congress reel 5, images 916–917. Compared the six marked words with both Spanish texts.
 - 2026-12-11. Checked the two qualifiers against the cipher sequences on lines 115.19–20 and 116.02. Compared the final punctuation on roll 14 frames 0116, 0170 and 0202. Reran the historical decoder and word count for the Cevallos note. [Manuscripts, readings and limits](beling/letters/1814-11-20_Cevallos/enclosures.md).
+
+- 2026-12-11. Rechecked the two contested words in No. 24 on frame 0196 right. Tested every single-letter withdrawal from June against the clerk’s ending, checked the identical marked pair at both September sites, and identified both officers in the 3 December Madrid troop lists. The spellings of the two cipher names remain as transcribed. [Images, exact groups and historical order](beling/letters/1814-12-30_No24/december_checks.md).

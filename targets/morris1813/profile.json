@@ -984,6 +984,12 @@
    "kind": "verification",
    "what": "minimumnz with OpenAI Codex located the duplicate of Erving’s December dispatch in the James Monroe Papers (reel 5, images 908, 916-917) and compared it with the uncoded Spanish enclosure in NARA M31 roll 15, frame 0099, and the coded Cevallos note. Both Spanish copies confirm the six marked readings. Both have efectivo and confidencialmente at positions where Morris’s cipher goes directly to the next word. See beling/letters/1814-11-20_Cevallos/enclosures.md. Cevallos reading 300/306 to 306/306.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "Checked 1569 and 842.145[3] against the clerk on 0196. The latter gives relat + June less n (Jue = ive under I/J and U/V), also explaining the two September occurrences. The December 3 Gaceta de Madrid names Pablo Morillo and Pascual Liñan together. No. 18 has 7 holes in 308 words, No. 24 none in 131. The new word in the denominator comes from the expansion of the single bracketed guess for United States. See beling/letters/1814-12-30_No24/december_checks.md.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -996,8 +1002,8 @@
    "key extended or corrected"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "Over the thirteen texts worked: 2,609 coded words in the readings, 42 of them holes (word_share.py for the twelve letters in beling/letters/, 2,259 words and 32 holes, and the same rule by hand for frame 0039: 350 words, 10 holes). A hole is an unread group, a guessed [?word] or a word with supplied letters. The 11 Dec 2026 collation of No. 27 resolved 14 of the 62 holes recorded on 22 Nov. The two Spanish enclosures of Erving’s December dispatch resolved six more for the Cevallos note. Since 22 Nov 2026 three one-digit slips seen on the film are counted as read under the one-digit rule (No. 13 sour{+ce}, vis{+it}; No. 24 {+Si}r; before that 65 holes, 0.975). Since 14 Nov 2026 the sign 370 is counted as punctuation, neither word nor hole (22 places; before that 2,631 words, 87 holes, 0.967). This is a share of words, not of groups, and it does not cover the other coded frames of the roll, which are further copies or carry a clerk's decipherment and were not worked here.",
-  "fraction_read": 0.984,
+  "fraction_read_source": "Over the thirteen texts worked: 2,610 coded words in the readings, 38 of them holes (word_share.py for the twelve letters in beling/letters/, 2,260 words and 28 holes, and the same rule by hand for frame 0039: 350 words, 10 holes). A hole is an unread group, a guessed [?word] or a word with supplied letters. The 11 Dec 2026 collation of No. 27 resolved 14 of the 62 holes recorded on 22 Nov. The two Spanish enclosures of Erving’s December dispatch resolved six more for the Cevallos note. The No. 24 clerk and the explanation of 842.145[3] resolved four further places in Nos. 18 and 24. Expanding the bracketed country name added one counted word. Since 22 Nov 2026 three one-digit slips seen on the film are counted as read under the one-digit rule (No. 13 sour{+ce}, vis{+it}; No. 24 {+Si}r; before that 65 holes, 0.975). Since 14 Nov 2026 the sign 370 is counted as punctuation, neither word nor hole (22 places; before that 2,631 words, 87 holes, 0.967). This is a share of words, not of groups, and it does not cover the other coded frames of the roll, which are further copies or carry a clerk's decipherment and were not worked here.",
+  "fraction_read": 0.985,
   "parts": [
    {
     "label": "Code identification: the JQA table with Morris's sixteen blocks of 100 in reverse order (block_map.tsv)",
@@ -1021,13 +1027,13 @@
     "label": "Nos. 18, 19 and 28 (20 September and 27 October 1814, 12 May 1815): no decipherment on the frames",
     "method": "read after matching with key from external sources",
     "extent": "partial",
-    "basis": "word shares 0.971, 0.962 and 0.986 (word_share.py); all groups reproduce with an independent decoder; one reader; Woolfley (2013) quotes parts of Nos. 18 and 19"
+    "basis": "word shares 0.977, 0.962 and 0.986 (word_share.py); all groups reproduce with an independent decoder; one reader; Woolfley (2013) quotes parts of Nos. 18 and 19"
    },
    {
     "label": "Nos. 24 and 25 (30 December 1814, 6 January 1815) and the Cevallos note of 20 November 1814: a clerk's decipherment on another copy",
     "method": "read after matching with key from external sources",
     "extent": "partial",
-    "basis": "the readings confirm contemporary decipherments: key-only decode against the clerk's words 0.904 (No. 24, frame 0196) and 0.945 (No. 25, frame 0174), shuffled keys at most 0.343, neither test blind; word shares 0.985, 1.000 and 1.000; the Cevallos numerals were transcribed with the clerk's copy already seen. Its six uncertain words were subsequently confirmed against two uncoded Spanish copies"
+    "basis": "the readings confirm contemporary decipherments: key-only decode against the clerk's words 0.904 (No. 24, frame 0196) and 0.945 (No. 25, frame 0174), shuffled keys at most 0.343, neither test blind; word shares 1.000, 1.000 and 1.000; the Cevallos numerals were transcribed with the clerk's copy already seen. Its six uncertain words were subsequently confirmed against two uncoded Spanish copies"
    },
    {
     "label": "No. 17 (21 June 1814): the three coded lines on frame 0111",
@@ -1190,7 +1196,7 @@
     "who": "minimumnz",
     "role": "verification",
     "date": "2026-12-11",
-    "note": "Collation with the contemporary decipherment of No. 27 on frames 0206-0207, with OpenAI Codex. Compared two Spanish copies and their period translations with the coded Cevallos note of 20 November 1814."
+    "note": "Collation with the contemporary decipherment of No. 27 on frames 0206-0207, with OpenAI Codex. Compared two Spanish copies and their period translations with the coded Cevallos note of 20 November 1814. Rechecked the No. 24 clerk, accounted for the three occurrences of relative, and identified the commanders in the Spanish army list."
    }
   ],
   "gaps": [
@@ -1205,7 +1211,7 @@
     "detail": "se with two strokes + ti; no reading established; the three copies agree"
    },
    {
-    "item": "words where Morris's group does not give the word wanted, read from context and counted as holes: 1569 for United States (No. 24, No. 26), 145 with a stroke for relative and 131 for re (No. 18), 1457, 1040, 780.400.35 (No. 18), 209.13, 1150, 572.1101 (No. 19), 1159 (No. 17), and the inferred words of the PR #200 letters and frame 0039",
+    "item": "words where Morris's group does not give the word wanted, read from context and counted as holes: 1569 for United States (No. 26), 131 for re (No. 18), 1457, 1040, 780.400.35 (No. 18), 209.13, 1150, 572.1101 (No. 19), 1159 (No. 17), and the inferred words of the PR #200 letters and frame 0039",
     "blocker": "open-codes",
     "detail": "the key sheet is complete for these numbers; they are slips or private usages of the writer, and each needs another occurrence or a clear copy to settle"
    },
@@ -1343,7 +1349,7 @@
     "reading": "beling/letters/1814-09-20_No18/reading.txt",
     "language": "en",
     "state": "read",
-    "read_share": 0.971,
+    "read_share": 0.977,
     "summary": "The Inquisition restored in July against the wishes of all the ministers, through the king's confessor and the papal nuncio; the Cortes' decrees on the tobacco and other monopolies repealed; arrests, discontent and disturbances at Cadiz; benevolences and forced loans; the king in the arms of the nobility and clergy; no change on Florida and Louisiana; Casa Yrujo reported as the next secretary of state.",
     "reading_review": {
      "grade": "A",
@@ -1396,13 +1402,13 @@
     "contemporary": "beling/letters/1814-12-30_No24/clerk_decipherment_0196.txt",
     "language": "en",
     "state": "read",
-    "read_share": 0.985,
+    "read_share": 1.0,
     "summary": "From a source he trusts: the Council of State is preparing a report to the king recommending a declaration of war on the United States over Louisiana and Florida; 47,000 soldiers and 5,000 officers back from France, at least 160,000 under arms, and two expeditions of ten thousand fitting out at Cadiz for Mexico and Buenos Aires, to sail early in January.",
     "reading_review": {
      "grade": "A",
      "by": "integration review of PR #415 (a model reading, not a person)",
      "date": "2026-11-12",
-     "note": "Read as sentences against the decode and the clerk's words on frame 0196: coherent. 'United States' is group 1569 (December in the key) and stays marked as inferred. Andrew Beling recorded his own review on 12 Nov 2026 (grade A, with two independent AI-agent readings): reads in full and agrees with the clerk's decipherment on frame 0196, which was read after the decode, so the agreement supports and is not independent; he leaves the opening groups 593.813 as numbers, where this reading has [?Sir] (593 probably a slip for 598) and counts it as a hole. Added by Andrew Beling in PR #901, 22 Nov 2026, not by the reviewer of PR #415: 593 is on all three copies (frames 0220, 0205, 0196), a one-digit slip for 598 si before 813 R, counted as read under the one-digit rule ({+Si}r): 128 of 130 (0.985). Integration review of PR #901 (AI agent, for the maintainers; not a person), 24 Nov 2026, grade B for these places only: 593 seen on the film as written, clearly on frame 0220 and less clearly on the dark frame 0196 (our own crops, round 4 of the review); the one-digit rule applies; frame 0205 and the rest of the text were not re-read."
+     "note": "Read as sentences against the decode and the clerk's words on frame 0196: coherent. 'United States' is group 1569 (December in the key) and was marked as inferred in this November review. On 11 Dec the recheck of frame 0196 confirmed the clerk wrote U States over it. Andrew Beling recorded his own review on 12 Nov 2026 (grade A, with two independent AI-agent readings): reads in full and agrees with the clerk's decipherment on frame 0196, which was read after the decode, so the agreement supports and is not independent; he leaves the opening groups 593.813 as numbers, where this reading has [?Sir] (593 probably a slip for 598) and counts it as a hole. Added by Andrew Beling in PR #901, 22 Nov 2026, not by the reviewer of PR #415: 593 is on all three copies (frames 0220, 0205, 0196), a one-digit slip for 598 si before 813 R, counted as read under the one-digit rule ({+Si}r): 128 of 130 (0.985). Integration review of PR #901 (AI agent, for the maintainers; not a person), 24 Nov 2026, grade B for these places only: 593 seen on the film as written, clearly on frame 0220 and less clearly on the dark frame 0196 (our own crops, round 4 of the review); the one-digit rule applies; frame 0205 and the rest of the text were not re-read."
     }
    },
    {
