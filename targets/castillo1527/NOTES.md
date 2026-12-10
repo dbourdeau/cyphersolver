@@ -553,3 +553,7 @@ A fresh reader transcribed the fourteen lines from Mena García’s verso plate.
 ### The date sign on two recto reproductions
 
 Two enclosed spaces appear in the fourth sign of the proposed *cinco* at three consecutive midrange contrast settings on both recto reproductions. None of the other eleven recto examples has both enclosures at those settings. On the printed verso the sign opening the second *causa* and the ordinary *a* at v.2.16 in *cavallo* both have two enclosures. A letter value still needs support from its word. The day’s initial sign occurs only once, and the date remains conjectural. [All twenty positions, threshold test and plate coordinates](verso_collation/eight_forms.md).
+
+### The missing vowel in the governor’s title
+
+The cipher gives *gobrnador* after *sin* in the report about the towns. With both appearances of the title withheld, its nine letters are supplied by other read words. A printed edition of testimony taken in León in 1537 uses *govrnador* and *governador* on the same page. The shorter form shares the missing vowel. The manuscript behind that edition and the reason for either omission remain open. [Sources and tests of the two least-witnessed letters](verso_collation/README.md#the-governor-in-the-report-about-león-and-granada).
