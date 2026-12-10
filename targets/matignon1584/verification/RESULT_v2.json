@@ -1,0 +1,52 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v2.json",
+ "name": "matignon1584 (cat. 2838 / 2840) H2: calibrated single-letter Matignon Cipher-1 key_v2 -> fresh untouched bare BnF fr. 15568 f. 151 bottom half L01-L08 (334 tokens)",
+ "measured_at": "2026-12-10T13:44:21Z",
+ "manifest": "MANIFEST_v2.sha256",
+ "manifest_sha256": "abef7ef43c7aa862801b73596af01810007a3807e521d67b0ce162cd01e7aab8",
+ "frozen_files": {
+  "key_v2.tsv": "1446c9990e16185565642d3d3e8d16c3cba36a17601a14743c5b5e923c7f008b",
+  "holdout_v2.txt": "89993ed57f64d69ac529ffb5849e37a7cf727fb208ecb15a57f9511e4fdc6932",
+  "lexicon_fr_v1.txt": "a1648d09f92da4c901beadc0579618a368259f4ac33ccde32fa7c5b2cac10ae4",
+  "PROTOCOL_v2.json": "cb1f1cfcd03787a288514a5053d11c17c7c2e237808f3b17b5c7e2c06c4e3ef4"
+ },
+ "git": {
+  "manifest_commit": "1c28f98a4ddb66ae70e255ee28f8ea0653518a62",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v2.sha256.tsr",
+   "time": "2026-12-10T13:44:19Z"
+  },
+  "head_at_measure": "1c28f98a4ddb66ae70e255ee28f8ea0653518a62"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.15.2",
+ "metric": "lex",
+ "groups": 334,
+ "coverage": 0.9641,
+ "score": 0.3619,
+ "controls": {
+  "n": 200,
+  "seed": 15840111,
+  "best": 0.2449,
+  "p95": 0.2032,
+  "mean": 0.1251,
+  "sd": 0.0485,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 4.88,
+ "criterion": {
+  "threshold": 0.45,
+  "margin": 0.25,
+  "bar": 0.4949
+ },
+ "verdict": "NOT VALIDATED"
+}
