@@ -59,3 +59,24 @@ The [doublet and null comparison](DOUBLETS.md) corrects the two joins on r12, gi
 - [ ] print: not searched beyond the inventory and Beling's dating
 - [ ] key-rebuild: open
 - [ ] retry: open
+
+## Finding contemporary cipher and cleartext pairs
+
+The letter is dated Florence, 14 May 1522. Galeotto is named on the neighboring document 734. The recipient of 733 remains unidentified. The following dispatches from Galeotto in Rome provide comparison material. The 2025 inventory pairs the ciphertext with the contemporary decipherment for each dispatch, sometimes several folios away. [Dating and adjacent document](CLEAR-PASSAGES.md) · [Otto di Pratica, Responsive, filza 25, printed pp. 398–399](https://dgagaeta.cultura.gov.it/public/uploads/documents/Strumenti/69206049580e4.pdf#page=456)
+
+| Item | From Rome | Cipher folios | Decipherment folio | Inventory note |
+|---|---|---|---|---|
+| 43 | 13 May 1522 | 96–97 | 66 | p. 399, n. 16 |
+| 45 | 15 May 1522 | 100–101, partly in cipher | 102 | p. 399, n. 18 |
+| 46 | 15 May 1522 | 106–107 | 94 | p. 399, n. 19 |
+| 31 | 16 May 1522 | 68–69 | 103 | p. 398, n. 11 |
+
+In particular, folios 102 and 103 give decipherments for two different *days*. For the two dispatches singled out in the maintainer review, the folios to obtain are 94, 100–102 and 106–107. These identifications are from the inventory. Images of those leaves and a key shared with 733 remain to be established. [Inventory entries and notes 18–19](https://dgagaeta.cultura.gov.it/public/uploads/documents/Strumenti/69206049580e4.pdf#page=457)
+
+Vincent Ilardi identifies the second volume of Pietro Domenico Gabbrielli's cipher alphabets at the Archivio di Stato di Firenze as covering the Otto di Pratica correspondence from 1482 to 1530. Yale's public scans of reel 58 cover part of volume I, for the Dieci di Balia. Volume II can be searched through the public DECODE2LOD metadata. [Ilardi, p. 374, n. 1](https://dgagaeta.cultura.gov.it/public/uploads/documents/Rassegna/665d5211994db.pdf#page=46) · [Yale Dataverse, reel 58](https://doi.org/10.60600/YU/XKVOWE)
+
+Of the 111 records named `ASFi_SIVol2_` followed by a number in Palma and Megyesi's public export, two have a start year of 1522. Each describes a one-page Italian key. The neighboring entries, nos. 14 and 17, begin in 1518 and 1523. Earlier keys could have continued in use. The two live record pages give no correspondent. Their public 200 × 266 pixel previews show the alphabet and three columns of entries below. The headings and individual signs are too small to transcribe securely. DECODE's image viewer requires sign-in. The connection to Galeotto and the use of either alphabet on 733 are both open. [No. 15, DECODE R5899](https://de-crypt.org/decrypt-web/RecordsView/5899) · [No. 16, DECODE R5900](https://de-crypt.org/decrypt-web/RecordsView/5900) · [Public metadata, pinned version](https://github.com/Glottocrisio/Decode2LOD/blob/1ab5dac5da1fbb65b3b851b31e21f2257f715c6d/populated_decryptontology.ttl)
+
+The catalogue links can be checked against a known case. Entry 23 in the same series, R5907, is the key Andrew Aymeloglu identified for Domenico Canigiani in issue #1103. The state inventory independently cites Canigiani's key as *Cifrari, 2, n. 23 (c. 51rv)*. This supports the volume and entry numbering. Canigiani's identification applies to entry 23 alone. [Cyphersolver's Canigiani brief](https://cyphersolver.com/solve/3798.html) · [Inventory, filza 37, n. 47](https://dgagaeta.cultura.gov.it/public/uploads/documents/Strumenti/6920605475308.pdf#page=116)
+
+A possible alphabet has two checks here. First reconstruct its values from one paired dispatch, then use the other dispatch and its filed decipherment to check each proposed value where the signs recur. Only matching distinctive forms and a coherent new reading on 741r or 741v would support transferring it to Giulio's letter. The [twelve-sign alignment](BASE-PASSAGES.md#a-twelve-sign-passage-across-the-first-line-break) gives an additional test for a proposed key on 733 itself.
