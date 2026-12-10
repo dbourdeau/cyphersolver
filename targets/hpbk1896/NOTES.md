@@ -64,7 +64,7 @@ is claimed. The held-out test of 587 and 602 was not run (no table to test). The
 1070, 732, 766, 727) were not transcribed. Percent read: system A 0%, system B 0% (the clerk's partial reading on the
 page is not counted as ours).
 
-## Second pages and a second reader (gokalpselamet, 11 Dec 2026)
+## Second pages and a second reader (gokalpselamet, 10 Dec 2026)
 
 `gokalpselamet/NOTES.md` reports two things.
 - **Missing second pages.** Nine two-page telegrams have cipher on their second page, which `frames.tsv` and the
@@ -102,8 +102,8 @@ Review (round 36, 10 Dec 2026): the row counts were checked against `transcripti
 - 4 and 2, 6 and 7 in the pale pencil hand (all 25 sheets) - read: as arbitrated between two blind AI passes; checked: decode, image not compared by a person; two blind AI passes were arbitrated
 - 684, 695, 946 and other 3-digit codes read once (HPBK 495) - read: as transcribed; checked: decode, image not compared by a person; unresolved
 - one-digit slips inside words (bare telegrams 527, 546) - read: left as the decode gives, counted as holes, not repaired; checked: decode, image not compared; unresolved
-- riq'a 2/3 (HPBK 533 front, 53 two-digit cells), second reader (gokalpselamet, 11 Dec 2026) - read: 2x where this folder reads 3x in 52 of 53 cells; checked: image (Koç 531 at native size), decode, transcription; the same shapes are read, so only the digit assigned differs; unresolved, which digit the clerk meant (`gokalpselamet/NOTES.md` section 3); round-36 review: decode not affected, because `key.tsv` is indexed in this folder's convention and `convert_533.py` maps the second reader's digits onto it, so the letters do not change; Brice Dudout's two passes (comment on PR #1776) also read ٢
-- 10 cells of HPBK 533 front (L01 c1, L02 c1, L03 c2 and c5, L05 c4, L07 c2, L08 c3 and c4, L12 c6, L13 c6), second reader (gokalpselamet, 11 Dec 2026) - read: 557, 42, 622?, 41, 39?, 694, 188?, 445?, 226, 224 against this folder's 142, 36, 682, 40, 79, 692, 288, 245, 206, 206; checked: image, decode, transcription; decode (round-36 review): 692 and 694 are both لر in `key.tsv`; 36 = و against 42 = ق; 79 = تبليغ against 39 = ل; 245 = سه against 445 (no value); 40, 142, 206 and the alternatives 557, 622, 188, 226 have no value, 224 is open, 41 = ك; L12 c6 and L13 c6 carry different clerk words (`خلافت مظاهره`, `سلطنتسنه`), so one code 206 for both is doubtful; unresolved
+- riq'a 2/3 (HPBK 533 front, 53 two-digit cells), second reader (gokalpselamet, 10 Dec 2026) - read: 2x where this folder reads 3x in 52 of 53 cells; checked: image (Koç 531 at native size), decode, transcription; the same shapes are read, so only the digit assigned differs; unresolved, which digit the clerk meant (`gokalpselamet/NOTES.md` section 3); round-36 review: decode not affected, because `key.tsv` is indexed in this folder's convention and `convert_533.py` maps the second reader's digits onto it, so the letters do not change; Brice Dudout's two passes (comment on PR #1776) also read ٢
+- 10 cells of HPBK 533 front (L01 c1, L02 c1, L03 c2 and c5, L05 c4, L07 c2, L08 c3 and c4, L12 c6, L13 c6), second reader (gokalpselamet, 10 Dec 2026) - read: 557, 42, 622?, 41, 39?, 694, 188?, 445?, 226, 224 against this folder's 142, 36, 682, 40, 79, 692, 288, 245, 206, 206; checked: image, decode, transcription; decode (round-36 review): 692 and 694 are both لر in `key.tsv`; 36 = و against 42 = ق; 79 = تبليغ against 39 = ل; 245 = سه against 445 (no value); 40, 142, 206 and the alternatives 557, 622, 188, 226 have no value, 224 is open, 41 = ك; L12 c6 and L13 c6 carry different clerk words (`خلافت مظاهره`, `سلطنتسنه`), so one code 206 for both is doubtful; unresolved
 
 ## Contribution: dudout/ (15 Nov 2026), partial
 
