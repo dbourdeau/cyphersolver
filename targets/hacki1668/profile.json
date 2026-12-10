@@ -88,7 +88,7 @@
   ],
   "attack": "archive decipherment",
   "first_date": "2026-12-01",
-  "last_date": "2026-12-09",
+  "last_date": "2026-12-10",
   "human_role": "Brice Dudout found the series online and reported the glosses and two failed tests of his own key (#1135); Viktor Kvant (contributor) filed a key from the glosses and clear copies and a decode of the unglossed letters, made with AI agents (PR #1645). The maintainer review (round 32) checked the files only.",
   "models": [
    "contributor's AI agents (not named in the PR)",
@@ -140,6 +140,16 @@
    "date": "2026-12-09",
    "kind": "verification",
    "what": "Maintainer review (round 32): replay of every run against the key consistent; 103 decoded tokens rest on AC values (94 nomenclator words); README validation figures differ from lolo_validation.json for three letters; manuscript not checked (Folia refused by this session's network proxy). Not counted by the read bar yet: no word-level file.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Round 33 (PR #1673): word-level file words_13_letters.tsv and verify_and_validate.py run here: 537 runs and 870 words replay with 0 mismatches; LOLO pooled 0.8448, lexicon coverage 0.814 vs 0.431. Count 753 of 870 (86.6%) witnessed, 102 AC, 4 P, 5 U, 6 gutter as holes. His image check: 16 Nov 1668 has a period clear copy (329r-v) covering 328r l. 1 to 328v l. 10. Folia refused by the session's network proxy, so nothing compared with the manuscript.",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
    "result": "partial"
   }
  ],
