@@ -23,14 +23,14 @@ here).
 | 4545 | 24 Jun 1628 | 6899_0112 r | 161 | 90.7 % | read in part |
 | 4546 | 22 Jul 1628 | 6899_0118 r | 212 | 99.5 % | read |
 
-Words are counted (recount of 9 Dec 2026, claims review) as the whitespace tokens of the non-comment lines of each reading file that hold a
+Words are counted (recount of 11 Dec 2026) as the whitespace tokens of the non-comment lines of each reading file that hold a
 letter, digit, ? or ‹; a token is a hole when it is inside or touches {probable}, [restored] or ‹unresolved› (a span may run
 over several tokens) or is a doubtful code (n?); a word split at a line end counts twice (inflates totals slightly, not
 the share). Catalogued units: 2,542 of 2,573 sure (0.988); the 31 holes are 13 probable (12 words, one doubtful code),
 4 restored and 14 unresolved. Read bar: ≥ 95 % certain
 words over ≥ 300 characters.
 
-Run `python targets/haga1623_1628/recount.py` from the project root to reproduce all twelve file counts. Round 33 counted 2,570 of 2,610 catalogued tokens. The revised count removes 75 editorial line numbers in the two November 1625 reading files and restores manuscript line divisions. The main August transcription also gains one token. Together these changes reduce the denominator by 49.
+Run `python targets/haga1623_1628/recount.py` from the project root to reproduce all twelve file counts. Round 33 counted 2,570 of 2,610 catalogued tokens. The revised count removes 75 editorial line numbers in the two November 1625 reading files; restoring the manuscript line divisions there adds back 25 tokens. The restored eighth line of 4544 adds 11, *te* in 4524 one, and the main August transcription one. Together these changes reduce the denominator by 37 (2,610 to 2,573).
 
 Files per unit: `<unit>_transcription.txt` (each sign written as its key letter, line by line; codes in parentheses),
 `<unit>_reading.txt` (segmented Dutch or Latin, same lines), `<unit>_en.md` (English translation).
