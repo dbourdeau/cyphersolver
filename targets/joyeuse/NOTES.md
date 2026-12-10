@@ -112,7 +112,7 @@ What would reopen it: the key, or a second Joyeuse letter in the same cipher (Jo
 BnF fr. 3623-3625 and 500 Colbert 33 passim; not searched), or Viète's own decipherment if it survives elsewhere in the
 volume (the volume is "despatches deciphered by Viète" — f. 539 is an original he apparently did not break).
 
-## Issue #1650 (9 Dec 2026, Jason Alan Merchant) - corrections proposed, pending
+## Issue #1650 (9 Dec 2026, Jason Alan Merchant) - five corrections, applied 10 Dec 2026
 
 Jason Alan Merchant (@jasonm-ai) made a second reading of the Gallica full-resolution image and reports that it
 agrees with `ct_f539.txt` on most lines, with five corrections, on L2, L4, L5, L6 and L7. Only one is in the issue text:
@@ -120,6 +120,20 @@ L4 "3015" should be "30 Lr" (a number 30 and a sign, not a four-digit number). T
 attachment that this session cannot fetch. Not yet checked against `img/c544_f539.jpg` and not applied to
 `ct_f539.txt`. If confirmed, the L4 correction removes the only four-digit number from the transcription. The verdict does
 not change: the attack ran on the letter layer, with numbers as wildcards.
+
+**Round 34 (10 Dec 2026).** His file `4-joyeuse-f539-corrections.md` (gist jasonm-ai/6c93e7522cd52beba7e2b4f5de5061a1,
+revision 6d2b7c6) gives all five corrections. Each was checked here on the full-size view 544 (openapi.bnf.fr IIIF,
+3790 px), and each was confirmed:
+- L2 `Ez#pi` -> `pi`: the cross-stroke above π is the descender of the line-1 `dia_` above it.
+- L5 `al#` -> `al` and L6 final `Ez` dropped: the same effect, descenders from the `dia_` of the line above.
+- L4 `3015` -> `30 Lr`: the digits 30, then an L-stroke joined to a hook, as after `30` on L5.
+- L7 opening `3:` -> `3#`: the marks are crosses, not dots.
+
+The corrections are applied to `ct_f539.txt`, and the net token count is unchanged (358). His uncertain points are
+left as they were (L1 `dia obar` / `dia v obar`, L4 `b:`, the L4 `dia# W7 ... Zi` span, L10 `H`/`H+` and `x#`/`lam#`,
+L8 final `Lg`/`u`). The solver runs were not repeated. The changed tokens are one number and four marks, and the
+attack treated numbers as wildcards, so the verdict stands. His untested observation is recorded: 209 occurs here and
+on f. 553 (ij^c ix), which may mean the two letters share a nomenclature.
 
 ## Files
 
