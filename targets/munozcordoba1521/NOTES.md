@@ -1,6 +1,8 @@
 # munozcordoba1521 — Pedro Muñoz de Córdoba to the Duke of Arcos, 1521 (catalogue 7099; 7100 same sign set)
 
-**Status: decoded, read in part by hand, key NOT validated.** Nothing here claims a decipherment.
+Status: in progress (10 Dec 2026, round 33): decoded, not read; key NOT validated. Nothing here claims a decipherment.
+
+Contributed by Brice Dudout (GitHub @bdudout), PR #1687, 10 Dec 2026; the work was done by AI agents (Claude Opus 5.5, Claude Sonnet 5.5) run by him.
 
 ## Documents
 - AHNOB OSUNA,C.1635,D.133 (PARES 5608534, images 16-18; dateline and signature "P° Muñoz de Córdoba" on image 19, "… de abril de 1521"): about 25 cipher lines.
@@ -35,3 +37,34 @@ The records in measurement/ are in French and kept byte-identical for their RFC 
 - An independent human transcription of the cipher lines.
 
 Credits: Brice Dudout (shape plates MC1-MC3, the barred circle ø = p, rules of the protocol). AI agents (Claude Opus 5.5, Claude Sonnet 5.5) transcribed, measured and wrote this up. The recipient's gloss of 1521 on D.131 gave the crib.
+
+## Maintainer review (round 33, 10 Dec 2026)
+- Files read: NOTES, profile, key.tsv, reading.md, translation.md, the MC1 records. `scripts/measure.py` re-run on the two
+  shipped held-out transcriptions: T1 S = 0.522 (best control 0.304), T2 S = 0.607 (0.393), FAIL, as recorded.
+- reading.md recounted: 40 lines, 263 words, 75 unresolved, about 15 probable and 5 restored, the rest sure (169-172
+  depending on how abbreviations such as q[ue] are classed). The sure words are on the text the key was built from
+  (the crib line D.131 and D.133 images 16-18), except the burned held-out lines; so the 64% is not evidence for the key.
+- The key is fitted to the text it is scored on (V3 0.841 on its own training text); the only held-out test failed, though
+  well above every control. Outcome: not read; the key method (from the recipient's interlinear gloss, adjacent
+  plaintext) is kept, with key "partial".
+- Not checked here: the transcription against the PARES images, the RFC 3161 tokens, the lexicon build.
+- Prior art: catalogue 7099 vetting of 8 Dec 2026 (no edition, DECODE, Tomokiyo or Lasry hit); no earlier target.
+
+## Remaining gaps
+- Validation of the key - blocker: workable; views 23-66 of OSUNA,C.1635,D.165-193 and other Arcos bundles of 1520-21 not yet screened for a new held-out portion of this hand.
+- Value of q (t or g), "6 6" in *condestable*, the X signs (grand S, curled o, 4-like sign, open a) - blocker: workable; more text of the hand.
+- Independent transcription - blocker: workable; the PARES images are online; only one model transcription, arbitrated by shape plates.
+- D.164 (catalogue 7100), two lines in the same sign set - blocker: workable; signs outside the key.
+- 75 unresolved and 20 probable or restored words of reading.md - blocker: workable; depend on the three gaps above.
+
+## Escalation
+- [x] siblings: D.131 (crib line) and D.164 (catalogue 7100) found with the same sign set; D.165-193 views 1-22 screened.
+- [x] clear pages: the recipient's interlinear gloss on D.131 used as the crib.
+- [ ] known-keys: no key of Muñoz de Córdoba or of the Arcos correspondence of 1520-21 searched for in DECODE, the Osuna fonds or print.
+- [ ] print: no edition of the Arcos correspondence of the Comunidades (Danvila, MHE 35-40) checked for this letter.
+- [ ] retry: a new held-out portion of 250+ signs, sealed, two blind transcriptions, one measurement.
+
+## Transcription doubts
+- ø vs o (barred and plain circle; D.133 throughout) - read: ø = p, o = t; checked: image (contributor's shape plates MC2/MC3 answered by Brice Dudout), decode, transcription (blind model re-read of 50 round signs: 16/17 and 22/22).
+- small signs crossed by long strokes (+, ‡, tt, ttt, ii; D.133 images 16-18) - read: as in ciphertext.txt (V3); checked: transcription (two blind model transcriptions, sign agreement 0.77-0.93 per image), shape plates; not compared with the images here.
+- X signs (grand S, curled o, 4-like sign, open a; D.133, D.164) - read: no value; checked: image (contributor), transcription.
