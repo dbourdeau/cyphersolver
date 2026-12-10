@@ -160,7 +160,7 @@
     },
     {
       "id": "img454ps",
-      "read": "read",
+      "read": "read in part",
       "shelfmark": "Stockholm, Riksarkivet, Diplomatica Hollandica, SE/RA/2109/I/5/7 (series R0003234), image 454 (left page, postscript)",
       "date": "13/23 Oct 1630",
       "year": 1630,
@@ -177,14 +177,14 @@
         "by": "llm from images",
         "source": "Riksarkivet IIIF R0003234_00454, full resolution (Public Domain Mark 1.0)",
         "image_quality": "good",
-        "notes": "Postscript, 10 lines, 7 cipher words; two blind passes, mechanical arbitration; no glossed copy (the duplicate 455R-456L has no postscript)."
+        "notes": "Postscript, 10 lines, 7 cipher words; two blind passes, mechanical arbitration; no glossed copy (the duplicate 455R-456L has no postscript). Cipher groups checked on the image at review (10 Dec 2026): all agree; the superscript after 1370 looks like a single r."
       },
       "plaintext": {
         "location": [
-          "separate folio"
+          "none"
         ],
-        "source": "Read here with key.tsv and the code list of the time (reading_454ps.md); grade B.",
-        "partial": false
+        "source": "No decipherment of the time: the duplicate 455R-456L glosses the body of the letter but has no postscript. Decoded in PR #1769 with key.tsv and the code list learned from the glosses of other letters (reading_454ps.md); 4 of 7 cipher words sure.",
+        "partial": true
       },
       "length": "unknown"
     }
@@ -325,13 +325,49 @@
       ],
       "what": "Brice Dudout's report (PR #549 comment, 2 Dec 2026), not checked here: a second system in May-Aug 1627 (R0003234 images 99, 103, 106-107, 109-111), a two-digit letter table and a 3-4 digit nomenclator; a 47-code list from the ink glosses of 106-107 tested once on the pencil glosses of 109-111: 0.353 against 0.118, fail. Added to Remaining gaps (decision by Daniel Bourdeau, 3 Dec 2026).",
       "result": "failed"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "access",
+      "technique": [
+        "plaintext matching"
+      ],
+      "what": "Brice Dudout (PR #1769): images 425-470 surveyed at 1000 px for the originals of the bare letters. 432 (Duplicata 13/23 Sept 1630) has its glossed original on 431R; 460 (19/29 Oct 1630) on 457R-458; the body of 454 (13/23 Oct) is glossed on its duplicate 455R-456L, which has no postscript. Checked on the images at review (431, 432, 454, 456-458, 460 at 1600 px): same text and groups, glosses present.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "transcription",
+      "technique": [
+        "other"
+      ],
+      "what": "Postscript on 454 (lines 23-32, 10 lines, 63 words, 7 cipher words) transcribed in two blind passes by Brice Dudout's agents (PR #1769); cipher groups identical in both. Checked here on a full-resolution crop: all groups agree.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "reading",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Postscript on 454 decoded with key.tsv and the code list (codes.tsv, codes_438-444.tsv): foedere (1370^re) cum Ordinibus Gen. (aa 1572), subsidio (spelled, 71 = b), copiis (3412.79), Comitis Wilhelmi (1659 + the spelled string glossed on 439R). Contributor's count 60/63 words sure; counted here as cipher words, 4 read of 7 (0.571), 3 probable. Hostile second reading by a fresh agent: grade B.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "sibling key",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Brice Dudout's report (PR #1769), not checked here: Riksarkivet Chifferklaver I:22 is a modern copy of a 1625 Camerarius -> Oxenstierna cipher and fails the held-out tests; I:19 A holds no table of the 1630 system. Neither used.",
+      "result": "ruled out"
     }
   ],
   "outcome": {
     "class": "read in part",
     "key": "partial",
     "method": "read from existing decipherment",
-    "method_basis": "Every text read here carries a decipherment of the time: the glossed letters on their own leaves, and image 442 through its glossed original on 438-440 (found 13 Nov 2026, after the code-list test). The letter table and the code list were learned from the glosses of other letters and passed the contributor's held-out tests (498, 442), but no letter without a decipherment of the time has been read yet (432, 460, the postscript on 454). Update 10 Dec 2026: 432 (Duplicata 13/23 Sept) has its glossed original on 431R and 460 (19/29 Oct) on 457R-458, so both are existing; the body of 454 is glossed on its duplicate 455R-456L. The postscript on 454 has no copy and is read here with key.tsv and the code list (grade B).",
+    "method_basis": "Every text read here carries a decipherment of the time: the glossed letters on their own leaves, and image 442 through its glossed original on 438-440 (found 13 Nov 2026, after the code-list test). The letter table and the code list were learned from the glosses of other letters and passed the contributor's held-out tests (498, 442), but no letter without a decipherment of the time has been read yet (432, 460, the postscript on 454). Update 10 Dec 2026: 432 (Duplicata 13/23 Sept) has its glossed original on 431R and 460 (19/29 Oct) on 457R-458, so both are existing; the body of 454 is glossed on its duplicate 455R-456L. The postscript on 454 has no copy and is decoded with key.tsv and the code list learned from the glosses of other letters (key recovered based on adjacent plaintext for that piece): 4 of 7 cipher words sure, 3 probable (grade B). The target's method stays 'read from existing decipherment' until the bare texts outweigh the glossed ones; to be settled at the write-up.",
     "contribution": [
       "transcription",
       "key recovered"
@@ -357,7 +393,7 @@
       {
         "who": "dudout",
         "role": "transcription",
-        "note": "glossed code groups (codes.tsv), letter table (key.tsv), held-out tests (validation.txt), image 442 transcribed and read in part (reading.md); 13 Nov (second part): glossed original 438-440 and letter 444 transcribed, 116 code groups added (codes_438-444.tsv), alignment 439/442, 442 read 0.988 (reading_442_v2.md)",
+        "note": "glossed code groups (codes.tsv), letter table (key.tsv), held-out tests (validation.txt), image 442 transcribed and read in part (reading.md); 13 Nov (second part): glossed original 438-440 and letter 444 transcribed, 116 code groups added (codes_438-444.tsv), alignment 439/442, 442 read 0.988 (reading_442_v2.md); 10 Dec (PR #1769): originals of 432 (431R) and 460 (457R-458) and the glossed duplicate of the body of 454 (455R-456L) found; postscript on 454 transcribed and decoded (4 of 7 cipher words sure)",
         "date": "2026-11-13"
       },
       {
@@ -387,6 +423,22 @@
       {
         "item": "one AI reader on the images (two passes); 3/7, 1/7, 0/9 and 5/8 easy to confuse; no human palaeographic check",
         "blocker": "not-attempted"
+      },
+      {
+        "item": "postscript on 454: 3 of 7 cipher words probable (1370 with superscript ending as foedere; subsidio, 71 = b not glossed and first digit not clean; 3412.79 copiis, role of 79); no copy with glosses exists in images 445-470",
+        "blocker": "open-codes"
+      },
+      {
+        "item": "first part of the letter on 438R and letter 444R: decoded with the glosses, no reading or translation written",
+        "blocker": "workable"
+      },
+      {
+        "item": "postscript of 431R ('Inter alias 1949 ...', partly glossed) not transcribed",
+        "blocker": "not-attempted"
+      },
+      {
+        "item": "Riksarkivet Chifferklaver I:22 and I:19 A: the contributor reports (PR #1769) that I:22 is a modern copy of a 1625 cipher to Oxenstierna and I:19 A holds no table of this system; how they were seen, and the test files, are not in the repository",
+        "blocker": "workable"
       }
     ],
     "texts": [
@@ -455,16 +507,16 @@
         "decryption": "decryption_454ps.txt",
         "reading": "reading_454ps.md",
         "translation": "translation_454ps.txt",
-        "state": "read",
+        "state": "read in part",
         "language": "la",
-        "read_share": 1.0,
+        "read_share": 0.571,
         "reading_review": {
           "grade": "B",
           "by": "Claude Opus 5.5 (fresh agent, hostile second reading, independent of the reading session)",
           "date": "2026-12-10",
           "reader_kind": "model",
           "independent": true,
-          "note": "Accepted with corrections (Erico, addressee Grubbe, Wilhelmi glossed on 439R, superscript re). 63 words, 7 in cipher: sure 60/63, probable 3 (foedere ending, subsidio with 71 = b not glossed, copiis), none restored or unresolved."
+          "note": "Accepted with corrections (Erico, addressee Grubbe, Wilhelmi glossed on 439R, superscript re). 63 words, 7 in cipher: sure 60/63, probable 3 (foedere ending, subsidio with 71 = b not glossed, copiis), none restored or unresolved. Review 10 Dec 2026: counted as cipher words (README), 4 read of 7 total cipher words (0.571); the 3 probable words are holes. The clear words instar, fuerint, reddita are marked uncertain in decryption_454ps.txt (transcription doubts, not counted)."
         }
       }
     ],
