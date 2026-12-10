@@ -1,6 +1,6 @@
 # Partyet 1721: the consul at Cadiz to the Conseil de Marine, 7 April 1721 (catalogue 541)
 
-Status: read, by the floor for short texts (19 Nov 2026; recounted 18 Nov 2026 over cipher words, sure words only: 33 of 35, 94.3%). Before the recount: read (Brice Dudout, 28 Oct 2026; 35 of 35 words read in their sense, 33 certain, 2 probable; Daniel Bourdeau's 95% rule).
+Status: read, by the floor for short texts (19 Nov 2026; recounted 18 Nov 2026 over cipher words, sure words only: 33 of 35, 94.3%). Before the recount: read (Brice Dudout, 28 Oct 2026; 35 of 35 words read in their sense, 33 certain, 2 probable; Daniel Bourdeau's 95% rule). Open since 10 Dec 2026: the replay found two letters supplied without a mark (ayant, incessamment); counted as holes they would make the class read in part (section "Replay with key.tsv").
 
 Contributed by Brice Dudout (Europe chiffrée), 28 Oct 2026. Published write-up:
 https://bdudout.github.io/europe-chiffree/en/documents.html#partyet-1721
@@ -86,9 +86,44 @@ Brice Dudout (with Claude, no person has re-read the image for this) answered th
   made. The author's list of what such a proof does not cover (the Python hand-over, the transcription made by an AI
   agent from the images, how the key was obtained, the language, finiteness) belongs with any report of it.
 
+## Replay with key.tsv, and the segmentation (10 Dec 2026)
+
+`replay/replay.py` (output `replay/replay.out`), written here, applies `key.tsv` (SHA-256 675e41bd...a6cc) to the 77
+legible groups of `transcription.txt` and aligns the result with the cipher passage of `reading.md`.
+
+- **Count with the published key: 71 of 77 legible groups** have a key value and sit in a word read exactly. The 6 others
+  are the 4 legible groups of dernie{r} and the 2 of déci{dé}; no legible group lacks a value. This is Brice Dudout's
+  expected 71 (he wrote "71 of 78"; the damaged `4?` is outside the denominator under the maintainer's label).
+- **Count with the rows above the line "values attested after the freeze"** in `key.tsv`: **68 of 77**; the three
+  more groups are 212 (gi), 106 (comme) and 392 (service). These rows are our approximation of the table frozen on
+  28 Oct (`key_v1.tsv`, SHA-256 bf94d6f5...0efb, not in the repository), not the frozen file; 80 = bien sits in both
+  parts of `key.tsv`. The 68 matches the maintainer's label, which supports the author's explanation that the 68 came
+  from the frozen table; it does not prove which key that replay used.
+- **Segmentation.** The reading's letters (accents and punctuation dropped, v = u) were aligned with the 77 groups, each
+  group taking any of its values (9 i/oi/y, 11 u/ou/v, 96 ci/cy, 385 la/sa, 386 s/se and so on), every alignment
+  counted by dynamic programming. No alignment is exact. The best leave **2 letters of the reading that no group gives**,
+  and there is **exactly one** such alignment: the second m of *incessamment* (`385.285` sa + ment gives *incessament*)
+  and the second a of *ayant* (`7.240.38.44` a y n t gives *aynt*). With those two letters allowed, the division of the
+  passage into groups is unique, multi-valued groups included.
+- **The two letters are supplied without a mark.** Under the decryption rule (16 Nov 2026) a letter the key does not give
+  is marked and counts as a hole. *incessament* may be the writer's spelling (the reading keeps old spellings such as
+  *devroit*, so it should then print it); *aynt* is either a slip of the writer or a group missed in the transcription
+  (a 7 between 240 and 38), which only the image can tell. If both count as holes, the strict count is 31 of 35 words
+  (4 holes), and the floor for short texts (at most 2 holes under 40 words) no longer holds: the class would become
+  **read in part**. Not reclassed in this round: the image check is workable (the Archives nationales viewer is refused
+  by this session's network only), and the spelling question is the maintainer's to rule. Flagged for him.
+- No `replay.py` adapter for `docs/_replay.py` was added. That tool takes one value per sign and counts only same-length
+  polyphony, so it would class 9 = oi (*devroit*), 385 = sa and 386 = se as unmarked as well. It would also fail the
+  write-up check on the two letters above until they are settled. `replay/replay.py` handles cells with several values.
+
 ## Remaining gaps
 
 - the binding group after 141.96 and the damaged 4? (42 or 44) - blocker: illegible; the binding hides them
-- replay with the frozen and with the published key, and whether segmentation is unique - blocker: not-attempted; the
-  replay tool is not committed
+- the frozen table `key_v1.tsv` itself (SHA-256 bf94d6f5...0efb), for a replay with the frozen key rather than our
+  approximation - blocker: not in the repository; the author's file
+- *ayant* (`7.240.38.44` gives *aynt*) and *incessamment* (`385.285` gives *incessament*): two letters supplied without
+  a mark, found by the replay of 10 Dec 2026; whether a group was missed after 240 needs the image, and the class
+  (read by the floor, or read in part with 4 holes) waits on it and on the maintainer's ruling on the spelling -
+  blocker: workable; the Archives nationales viewer (siv.archives-nationales.culture.gouv.fr) is refused by this
+  session's network only
 
