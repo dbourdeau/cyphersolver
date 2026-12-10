@@ -247,6 +247,12 @@
    "kind": "verification",
    "what": "Sibling /56: applied ten numerical sign values published by María José Bertomeu and collated the 1470 transcript with Paz y Meliá, document 35. The 33-value trial yields manda twice, otro twice and servicio from signs valued elsewhere. Other groups disagree. See decryption/d56_print.md. The counted target documents remain /64 and /73.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Maintainers' review of PR #1771 (round 36): dec1474.py and dec1474.py --print-test reproduce d73_decode.txt and d73_print_test.txt; 20 // and 8 undotted A tokens counted in the main transcription; dec1470.py reproduces d56_decode_trial.txt. Recount: d73 77/80, d64 94/97 cipher words (171/177, 96.6%). Paz y Meliá 1914 recorded as prior solution (in print). Class kept read in part; known-keys (Tomokiyo figs. 2-3) still open; /98 identified as an untranscribed sibling in the 1474 cipher.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -271,8 +277,8 @@
    "key recovered"
   ],
   "fraction_read": 0.97,
-  "fraction_read_method": "estimated",
-  "fraction_read_source": "October estimate for /64 and /73. The December print collation corrects the interpretation and tests two sign values. It does not remeasure the share.",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "Cipher words of the two reading files, brackets as holes (maintainers' recount, 10 Dec 2026): d64 94 of 97 (holes [mios], [juntos], c[...]o), d73 77 of 80 (holes [recuerde], [prometido], [Rey]); 171 of 177 together (96.6%). The 13 d64 values chosen by sense are not counted as holes.",
   "verification": [
    "contemporary decipherment",
    "independent clear copy"
@@ -301,6 +307,13 @@
     "role": "verification",
     "date": "2026-12-11",
     "note": "With OpenAI Codex, collated the 1914 printed text and tested revised readings against the project transcriptions."
+   },
+   {
+    "who": "pazymelia",
+    "role": "prior solution",
+    "note": "Printed the plaintext of /61, /64, /73 and /98 in El cronista Alonso de Palencia (Madrid, 1914), docs. 46, 52, 70 and 111; found after the October reading, used for the December correction of /73.",
+    "date": "1914",
+    "source": "A. Paz y Meliá, El cronista Alonso de Palencia, Madrid 1914, pp. 126-127, 132-133, 170-171, 233"
    }
   ],
   "gaps": [
@@ -315,14 +328,19 @@
     "detail": "the 1085-px scan does not separate the forms"
    },
    {
-    "item": "d73: K03 and K04 double strokes and the first consonant of prometido in K06",
-    "blocker": "illegible",
-    "detail": "18 of 20 double strokes fit o elsewhere. K06 reads initial b with the transcribed 3, where the edition gives p. The singleton fi fits Rey in context."
+    "item": "d73: [prometido] (K06 first sign 3 = b), [recuerde] (K05, no u in the decode) and the K03 and K04 double strokes",
+    "blocker": "needs-physical-access",
+    "detail": "18 of 20 double strokes fit o elsewhere; the 1114-px BNE scan does not separate the shapes, a better reproduction would."
    },
    {
     "item": "d61 (MSS/20211/61): 18 cipher runs decoded by machine with the 1473 key, not read",
     "blocker": "illegible",
-    "detail": "the 120-ppi image does not settle the signs (0.68 of the note letters recovered); the interlinear notes are a decipherment of the time Paz y Meliá prints Caliz for R09a–R10a; the last doubtful sign still needs a manuscript check."
+    "detail": "the 120-ppi image does not settle the signs (0.68 of the note letters recovered); the interlinear notes are a decipherment of the time. Paz y Meliá prints Caliz for R09a-R10a; the last doubtful sign still needs a manuscript check."
+   },
+   {
+    "item": "d73: the singleton fi read [Rey] from the edition",
+    "blocker": "workable",
+    "detail": "MSS/20211/98 (Bilbao 1476), in the same cipher, is not yet transcribed; it could test fi and the two December values."
    }
   ],
   "texts": [
@@ -342,7 +360,9 @@
      "by": "Claude (Sonnet 5.5), maintainer review",
      "date": "2026-10-30",
      "note": "Read the reading file as sentences in Spanish and checked it against the English translation; coherent, with the holes the NOTES list. Not checked against the page image by a person."
-    }
+    },
+    "cipher_words": 97,
+    "holes": 3
    },
    {
     "doc": "d73",
@@ -354,20 +374,24 @@
     "contemporary": "decryption/d73_clear.md",
     "language": "es",
     "state": "read",
-    "read_share": 0.98,
+    "read_share": 0.96,
     "summary": "Ferdinand is astonished that his sister’s marriage has yet to be concluded as negotiated. He recalls his father’s promise and wants Mossèn Santcliment sent if anyone goes to the king of Naples, so that his own affairs can be handled on the same journey.",
     "reading_review": {
      "grade": "B",
-     "by": "Claude (Sonnet 5.5), maintainer review",
-     "date": "2026-10-30",
-     "note": "Read the reading file as sentences in Spanish and checked it against the English translation; coherent, with the holes the NOTES list. Not checked against the page image by a person."
-    }
+     "by": "Claude (Opus 5.5), maintainers' review round 36",
+     "date": "2026-12-10",
+     "note": "Revised reading (PR #1771) read as Spanish sentences against print_1914.md, d73_print_test.txt and the new translation: coherent, and the cipher gives concluydo, como el, Napols, de los with the two December values; 77 of 80 words, holes [recuerde], [prometido], [Rey]. Not checked against the 1914 page or the image by a person."
+    },
+    "cipher_words": 80,
+    "holes": 3
    }
   ],
   "key_file": [
    "key_1473.md",
    "key_1474.md"
   ],
-  "notes": "The October reading reviews apply to the original readings. The 1914 printed plaintext predates the project and was consulted for the December collation. No first break is claimed."
+  "notes": "The October reading reviews apply to the original readings. The 1914 printed plaintext predates the project and was consulted for the December collation. No first break is claimed.",
+  "key_evidence": "d73: the clear paragraph at the foot of the same page is the plaintext of the cipher passage, and Paz y Meliá 1914 prints it; d64: the contemporary interlinear notes over the signs. Both are outside the cipher text, though the keys were built from them (not a held-out test).",
+  "fraction_read_unit": "words"
  }
 }

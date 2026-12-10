@@ -129,15 +129,22 @@ reading), `check61/` (runs, notes, `score61.py`, result).
 
 - d64 L05, two signs `H C` in `P H C qo` after *de Castilla* (*c-m-?-o*; `C` occurs only here) - blocker: open-codes; sense wants *con migo* or similar
 - d64, the σ-like `6` (*a* in four words, *i/j* in *mios* and *juntos*) and the plain `p` (*c*, *o*, once *a*): values chosen by sense - blocker: illegible; the 1085-px scan does not separate the forms
-- d73, the edition supports *concluido* and *prometido*. The initial sign of *prometido* is transcribed `3` (*b* in the working key). Two of the 20 double strokes resist *o*. A sharper image would test the shapes.
-- d73, `fi` fits *Rey* in *al Rey de Napoles* but occurs just once. The 1476 Bilbao letter could test it and the revised letter values.
-- d61, R09a–R10a: the printed name *Caliz* identifies the marquis. The final sign `FI?` remains unresolved. The original blind test recovered 0.68 of the note letters.
+- d73, *[prometido]* at K06: the first sign is transcribed `3` (*b* in the working key; `3°` is *p* elsewhere), so the cipher gives *mebrome{i|t}ido* where the clear paragraph and the 1914 edition have *prometido*; and *[recuerde]* at K05, where the decode has *rec{i|t}erde* (no *u*). Two of the 20 double strokes (after *praticado* in K03 and after *admirado* in K04) do not fit *o* - blocker: needs-physical-access; the 1114-px BNE scan does not separate the shapes, a better reproduction from BNE would
+- d73, `fi` read *[Rey]* in *al [Rey] de Napols* from the edition's wording; it occurs once - blocker: workable; MSS/20211/98 (Bilbao, 5 Aug 1476), in the same cipher by Tomokiyo §2.3 and Bertomeu, is not yet transcribed and could test it and the two December values (`//` = *o*, undotted `A` = *l*)
+- d61 (MSS/20211/61), the 18 cipher runs: decoded by machine with the 1473 key, not read; Paz y Meliá's doc. 46 prints *Caliz* for R09a-R10a, but the last sign (`FI?`) gives *barcelona* with the /64 key where the print needs *z* - blocker: illegible; the 120-ppi image does not settle the signs (0.68 of the note letters recovered in the blind test), and the notes above the runs are a decipherment of the time
+
+## Transcription doubts
+
+- `3` at K06 (first sign of *[prometido]*) - read: `3` (*b*); checked: decode, edition (contributor's collation, Dec 2026); the edition and the clear paragraph need *p* (`3°`), image not re-checked
+- `//` at K03 (after *praticado*) and K04 (after *admirado*) - read: separator; checked: decode; the other 18 double strokes fit *o*; whether all 20 have one shape is open
+- `11` at K01 - read: `11`; checked: transcription; Bertomeu gives 9 and 11 = *o* for this cipher, so it may be the same sign as `//`; image not re-checked
+- d64 σ-like `6` and plain `p` - read: values by sense (13 places); checked: image at 12x, decode; see Remaining gaps
 
 ## Escalation
 
-- [x] siblings: /56 and /73 (Galende 1994) found and transcribed; /73 read
+- [x] siblings: /56 and /73 (Galende 1994) found and transcribed; /73 read; /98 (Bilbao 1476, the /73 cipher) identified in Dec 2026 and not yet transcribed (BNE Digital answered 403 to the contributor)
 - [x] clear-pages: /73's clear paragraph found to be the plaintext; /64 has no clear copy on its three images
-- [ ] known-keys: Tomokiyo 2018, figs. 2 and 3 identified for these letters. Comparison of the drawn signs remains open.
+- [ ] known-keys: Tomokiyo 2018 treats /64 (§2.2, fig. 2) and /73 with /98 (§2.3, fig. 3); his drawn keys have not been compared sign by sign with `key_1473.md` and `key_1474.md`. Bertomeu (pp. 210-212) gives some values for /73 and /98 (2 = *c*, 9 and 11 = *o*), consistent with the December revision
 - [x] print: Paz y Meliá 1914, documents 46, 52, 70 and 111, identified by Bautista’s concordance.
 - [x] key-rebuild: d64 from the notes; d73 aligned on the clear text
 - [x] retry: transcription re-read at 8-16x after each round; decodes re-run without hand corrections
@@ -170,3 +177,30 @@ interlinear notes); `key_1473.md`, `key_1474.md`; `dec1473.py`, `dec1474.py`, `a
 - `docs/_check_writeup.py ferdinand1473`: INCOMPLETE. Missing: the docs/ write-up surfaces (page, manifest, README
   row, portrait, snip, reveal, keys.json), which are for the maintainer on merge, and the `reading_review` of each
   reading, which is the reviewer's.
+
+## Maintainers' review (round 36, 10 Dec 2026)
+
+PR #1771 (two commits, minimumnz with OpenAI Codex; closes issue #1770) integrated as submitted, with this fixup.
+
+- Reproduced: `dec1474.py` on `transcription/d73_transcription.md` gives `decryption/d73_decode.txt` unchanged, and
+  `dec1474.py --print-test` gives `decryption/d73_print_test.txt`; K02 comes out `concl{u|v}ydo`. The main transcription
+  has 20 `//` tokens and 8 undotted `A` tokens (counted here), and the per-line table in `decryption/print_1914.md`
+  agrees. `dec1470.py` reproduces `decryption/d56_decode_trial.txt`.
+- What changes: the October reading of the clear paragraph (*rompido*, *remede*, *promendo*, *si a ye*) was wrong in
+  places; with `//` = *o* and undotted `A` = *l* the cipher itself gives *concluydo*, *como el*, *Napols*, *de los*,
+  and the sense of the passage reverses (the marriage is not yet concluded). This is a correction of the reading,
+  not of the method: the d73 key was always recovered from the adjacent clear paragraph, and the two new values were
+  set by comparison with the 1914 print and then checked on every other occurrence (18 of 20, 8 of 8).
+- Prior art: Paz y Meliá (1914) printed the plaintext of /61, /64, /73 and /98, so a reading of both passages existed
+  in print 112 years before this one. It was found after the October reading and used only for the December
+  correction. Credited in `profile.json` as a prior solution.
+- Recount (cipher words of the reading files, brackets as holes): d73 77 of 80 (96.3%; holes *[recuerde]*,
+  *[prometido]*, *[Rey]*); d64 94 of 97 (96.9%; holes *[mios]*, *[juntos]*, *c[...]o*); together 171 of 177 (96.6%).
+  The 13 d64 values chosen by sense are not counted as holes (unchanged from the October count). The class stays
+  read in part: d64 has two unread signs and d73 three supplied words, and the known-keys step (Tomokiyo's figures)
+  has been open since November, so `_check_writeup.py` still reports the read-in-part justification incomplete, as
+  it did before this PR.
+- The /56 trial is sign coverage only (288 of 373 positions given a value, 23 of the 33 values inferred from the
+  print); no reading of /56 is claimed or counted.
+- Not checked here: the 1914 edition (Wikimedia answered 429), Bautista (host not reachable from this session),
+  Bertomeu (Scribd) and Tomokiyo; the BNE images were not re-opened.
