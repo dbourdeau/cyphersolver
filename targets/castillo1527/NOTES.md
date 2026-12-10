@@ -218,6 +218,37 @@ pdftotext -layout "$sample/838.pdf" "$sample/838.txt"
 python capacity_check.py "$sample"/{0[1-9],1[0-9],2[0-5],46,838}.txt
 ~~~
 
+### Are two marks in the capacity figure a single sign?
+
+The manuscript spacing favours keeping the looped mark and the following 3 separate at r.11.10–11. An independent reader measured both published reproductions of the same page. Treating grayscale values below 160 as ink gives four blank pixel columns between the marks on each reproduction. Across all 34 two-digit groups on r.10–16, the largest internal gap is two columns and the median is zero on both images. The next sign begins five columns after the dotted 3 on both. Faint ink matters. At cutoff 130 three numeral groups on the printed plate have gaps at least as wide as the disputed gap. The comparison uses digits as controls for a possible composite of a mark and a digit. [Catalogue colour plate, PDF p. 60](https://www.archivonacional.go.cr/web/educativo/catalogo_pacifico.pdf#page=60) · [Mena García, fig. 1](https://journals.openedition.org/caravelle/docannexe/image/672/img-1.png)
+
+With the number and unit withheld together, other read words give `q?in?ae?oneladas`. Both proposed spellings of “fifteen tons” are one letter shorter. Of all single omissions, only omitting position 191, the 3, accommodates either spelling. Of all adjacent pairs treated as one fresh sign with unknown value, only 190–191 and 191–192 do so. Position 190 occurs only once in the letter. Joining 190–191 therefore produces exactly the same sequence of sign identifiers across all 605 positions as omitting 191, once identifiers are assigned in order of appearance. A solver working from this sequence cannot tell which treatment produced it.
+
+| Change to the reviewed transcription | Project model, runs giving *quince* / *quinze* | Regional model, runs giving *quince* / *quinze* |
+| --- | ---: | ---: |
+| Join 190–191 (equivalent to omitting the 3) | 2 / 0 | 0 / 13 |
+| Omit the looped mark at 190 | 0 / 0 | 0 / 0 |
+| Join 191–192 | 0 / 0 | 0 / 4 |
+
+Each cell covers 200 restarts. When 190–191 are joined, the highest-scoring run of each model gives *quinie*. Across the 1,200 restarts in the table, none gives *quince* or *quinze* immediately followed by *toneladas*. The proposed fifteen remains conjectural.
+
+To replay from the target directory, use Pillow, Poppler and the [corrected regional training text](regional_trial.md#reproduce). The measurement script gives the crop coordinates and results for four ink thresholds.
+
+~~~sh
+work=$(mktemp -d)
+curl -fsSL 'https://www.archivonacional.go.cr/web/educativo/catalogo_pacifico.pdf' -o "$work/catalogue.pdf"
+pdfimages -f 60 -l 60 -j "$work/catalogue.pdf" "$work/embedded"
+curl -fsSL 'https://journals.openedition.org/caravelle/docannexe/image/672/img-1.png' -o "$work/fig1.png"
+python capacity_spacing.py "$work/embedded-006.jpg" "$work/fig1.png"
+python capacity_grouping.py "$work"
+for variant in join drop190 join191; do
+    python trial.py real --transcription "$work/$variant.tsv" --runs 200 --all-runs > "$work/$variant-project.txt"
+    python trial.py real --transcription "$work/$variant.tsv" --runs 200 --all-runs --corpus "$sample/corrected.txt" > "$work/$variant-regional.txt"
+done
+~~~
+
+In the shortened transcriptions, the last field of each output line contains the number at positions 186–191 and the unit at 192–200, counting from one.
+
 ### Does the sign for the unit also recover the freight word?
 
 One sign occurs twice, at r.9.3 in the proposed freight word and at r.11.13 in the proposed unit of capacity. Hold out the two passages together (positions 142–158 and 179–204), then rebuild the key from words marked read elsewhere. This gives `?le?_e` for the freight word, `q?in?ae` for the number and `_oneladas` for the unit. The underscore is the shared sign. At the freight site every five-letter window touching the sign contains another unknown. All the model evidence in this test comes from the unit site. With spaces removed, only `_onel` tests its initial letter inside the unit. Supplying a space at the start adds a second window, ` _one`.
