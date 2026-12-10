@@ -1,5 +1,7 @@
 """Replay the original sign labels and the image-based refinements on both faces."""
 import csv
+import json
+import re
 from collections import Counter
 from pathlib import Path
 
@@ -44,6 +46,8 @@ if __name__ == '__main__':
                      for i in range(1, len(row[1].split())+1)]
         end = 0
         statuses = Counter()
+        cipher_positions = 0
+        clear_words = []
         for r in rows('word_alignment.tsv'):
             start = int(r['first']) - 1
             assert start == end
@@ -51,11 +55,31 @@ if __name__ == '__main__':
             assert (locations[start], locations[end-1]) == (r['from'], r['to'])
             assert plain[start:end] == r['working_decode']
             statuses[r['status']] += 1
-            if r['status'] == 'read':
+            status = r['status']
+            if status in ('read', 'probable', 'unread'):
+                cipher_positions += end - start
+            elif status in ('clear', 'clear-probable'):
+                word = r['reading']
+                clear_words.append(word if status == 'clear' else f'[?{word}]')
+            else:
+                assert status == 'mark', status
+            if status == 'read':
                 word = unicodedata.normalize('NFKD', r['reading'].lower())
                 word = ''.join(c for c in word if not unicodedata.combining(c))
                 assert word.replace('v','u').replace('y','i') == plain[start:end]
         assert end == len(plain) == len(locations)
+        profile = json.loads((HERE / 'profile.json').read_text())
+        outcome = profile['outcome']
+        entry = outcome['texts'][0]
+        assert profile['documents'][0]['length']['tokens'] == cipher_positions
+        holes = statuses['probable'] + statuses['unread']
+        cipher_words = statuses['read'] + holes
+        assert (entry['cipher_words'], entry['holes']) == (cipher_words, holes)
+        assert entry['read_share'] == outcome['fraction_read'] == round(statuses['read'] / cipher_words, 6)
+        assert entry['clear_markup'] == '⟨⟩'
+        reading = (HERE / entry['reading']).read_text()
+        body = '\n'.join(line for line in reading.splitlines() if not line.startswith('#'))
+        assert re.findall(r'⟨([^⟩]+)⟩', body) == clear_words
         reviewed_lines = {row[0]: list(zip(row[3].split(), row[-1])) for row in data}
         heading = []
         for i, sign in enumerate(rows('heading.tsv'), 1):
@@ -67,6 +91,7 @@ if __name__ == '__main__':
             heading.append(value)
         assert ''.join(heading) == 'sccm'
         print('OK:', len(data), 'lines,', end, 'body positions;', dict(statuses))
+        print(f"{statuses['read']}/{cipher_words} cipher words read, {holes} holes, {cipher_positions} cipher positions")
         print('Separate recto heading:', '.'.join(heading).upper())
     else:
         writer = csv.writer(sys.stdout, delimiter='\t', lineterminator='\n')
