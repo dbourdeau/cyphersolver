@@ -36,3 +36,5 @@
 
 - 10 Dec 2026 (minimumnz, OpenAI Codex): Rechecked Dudout’s *autre* on both manuscript tables, replayed all ten uses of 139 and joined *con | nu e* across 68v–69r. Matched the two-column enclosure in the Lévis fonds. Kept 478 in *répo[n]ses* supplied and recounted the marked April reading. Independent image-only checks on the codebook and manuscript.
 - 10 Dec 2026, Canadian transcripts: C-2401 images 1394–1397 and C-2402 images 618–626 checked at the expected positions. Both runs pass over the target cipher dispatches. The interlined 8 May dispatch verifies the Bigot opening and records 50 beside *augmentera*, where the table would require 504. All three target uses of 50 fit *flotte*. Added credit for the earlier Casgrain link. No target groups restored.
+
+- 10 Dec 2026 — Checked Dudout’s readings at ff.60v, 63v and 66r against the manuscript and both key tables. Adopted 509 and 586 in the transcription and restored 161 = obstacle in the shared key. The August occurrence in séduisantes remains conjectural. Regenerated the April 8 numeric export from the accepted transcription.
