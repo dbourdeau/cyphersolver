@@ -28,14 +28,14 @@ def main():
     parser.add_argument("output", type=Path)
     parser.add_argument("positions", nargs="*", help="e.g. r7.28 v2.20")
     group = parser.add_mutually_exclusive_group()
-    group.add_argument("--family", help="exemplar in the original or extended concordance, e.g. v2.20")
+    group.add_argument("--family", help="exemplar in the latest concordance, e.g. v2.20")
     group.add_argument("--passage", help="comparison name in the passage tables")
     args = parser.parse_args()
     positions = list(args.positions)
     signs = {r["face"] + r["line"] + "." + r["position"]: r for r in read_table("signs.tsv")}
     passage_rows = []
     if args.family:
-        matches = [ref for ref, exemplar in family_index(True).items() if exemplar == args.family]
+        matches = [ref for ref, exemplar in family_index(latest=True).items() if exemplar == args.family]
         if not matches:
             parser.error("unknown family: " + args.family)
         positions.extend(matches)
