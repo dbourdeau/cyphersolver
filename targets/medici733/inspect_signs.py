@@ -30,6 +30,7 @@ def main():
     group.add_argument("--passage", help="comparison name in passages.tsv")
     args = parser.parse_args()
     positions = list(args.positions)
+    signs = {r["face"] + r["line"] + "." + r["position"]: r for r in read_table("signs.tsv")}
     passage_rows = []
     if args.family:
         families = {r["exemplar"]: r["checked_positions"].split() for r in read_table("concordance.tsv")}
@@ -43,11 +44,11 @@ def main():
         for s in spans:
             row = [s["face"] + s["line"] + "." + str(p)
                    for p in range(int(s["first_position"]), int(s["last_position"]) + 1)]
+            row = [pos for pos in row if signs[pos]["surface"] == "candidate"]
             passage_rows.append(row)
             positions.extend(row)
     if not positions:
         parser.error("supply sign positions, --family or --passage")
-    signs = {r["face"] + r["line"] + "." + r["position"]: r for r in read_table("signs.tsv")}
     if any(pos not in signs for pos in positions):
         parser.error("unknown sign position")
     scans = {}

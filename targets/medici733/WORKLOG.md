@@ -1,6 +1,6 @@
 # Document 733 · Florence, 14 May 1522
 
-All 38 cipher-bearing lines on folio 741 have a first-pass sign-by-sign description. The ledger contains 1,112 candidate positions, with uncertain joins and splits preserved. A seven-sign group recurs across the leaf. Two longer passages share six consecutive marked signs, diverge for two or three signs, then share another five. These comparisons can test a proposed key. The plaintext remains unknown.
+All 38 cipher-bearing lines on folio 741 have a first-pass sign-by-sign description. The ledger contains 1,110 foreground sign units, with uncertain joins and splits preserved. A seven-sign group recurs across the leaf. Two longer passages share six consecutive marked signs, diverge for two or three signs, then share another five. These comparisons can test a proposed key. The plaintext remains unknown.
 
 ## Manuscript
 
@@ -35,9 +35,21 @@ Recto line 10 and verso line 5 have two matching groups in the same order. The m
 
 The search ranked neighboring sign windows by image similarity. An independent model reading checked candidate groups, detached marks and neighboring signs on the original images and their registered reverses. The table reports the visual comparisons. The search scores do not establish readings or word boundaries. [Position spans](passages.tsv)
 
-## First sign concordance
+## Three occurrences of a longer passage
 
-The four entries in `concordance.tsv` group 56 checked positions under an exemplar drawn from the manuscript. They cover a bracket with rising curl, a squared loop with descending stroke, a right-terminal bar with an angular seven above, and a double cup with two upper ticks. The list is selective. It gives checkable instances for extending the sign inventory. It supplies neither a complete frequency count nor any plaintext value.
+[The full three-way alignment](three-way.tsv) begins at r9.19, r19.2 and v8.7. All three copies begin with the same three marked signs. The middle differs. A group of four marked signs then recurs on all three lines. Two recto occurrences also share the preceding P-shaped sign. The following overbarred sign may extend the three-way match to five, but the lower stroke is obscured at r19.11. A pair of ticks on the next sign at r19.12 belongs to the recto. Farther along, all three passages have a horizontal crossed by a slant and ending in an upturned hook. Several intervening or following signs differ. As a check, v1.10 and v4.16 also begin with the same arch and share isolated downstream signs, but two intermediate base shapes visibly differ.
+
+The first pass had divided the corner and its short footed stroke at v8.8–9. These occupy one sign width in all three copies. The separately numbered apparent cup and ticks at v8.11 appear darker on the recto after reflection and alignment. The derived sign stream joins the corner and omits the show-through. The original positions remain available for comparison.
+
+## Sign concordance and transliteration
+
+The 83 exemplars in `concordance.tsv` identify 771 of the 1,110 foreground sign units (69.5%). The recto contributes 493 of 692 units and the verso 278 of 418. Each occurrence was examined in the manuscript. Image similarity and the first-pass descriptions nominated additional occurrences. Marks above and below count separately, as do curls, bars and ticks. The exemplars are provisional visual equivalences with no letter values.
+
+An independent scan of the first-pass ledger identified 44 simple rings with confidently assigned marks or confidently bare, 21 plain numeral-three forms and 19 unmarked angular zigzags. Mark variants are tabulated separately. The [shape check](shape-check.tsv) includes the doubtful instances and near misses. On comparison, r9.24 has an attached lower crossing stroke and v2.11 has an angular middle bend. The concordance separates the former from the open-left curl and the latter from the lobed uprights.
+
+`transliteration.tsv` preserves the 38 lines. A reference such as `v2.20` means the sign matches the shape at verso line 2, position 20. Each of the 339 question marks occupies exactly one foreground unit. A family may be undercounted until the remaining signs have been classified. To regenerate the file, run `python sign_stream.py > transliteration.tsv`.
+
+The [first letter-model tests](LETTER-TESTS.md) used this partial stream to try a one-letter-per-form key. The trial produced no verified Italian reading.
 
 ## Reproducing the comparison
 
@@ -56,8 +68,8 @@ The ruler uses the full 1272 × 1778 image with the origin at upper left. To exa
 ## Transcription and independent checks · 10 December 2026
 
 - `cipher-lines.tsv` locates all 38 cipher-bearing rows. Rows are numbered separately on each face. Clear-only rows are skipped. On verso cipher row 12, the alphabetic passage extends to approximately x760 and the cipher begins near x789.
-- `signs.tsv` preserves 692 numbered positions on the recto and 421 on the verso. One numbered verso position (v2.15) is now identified as opposite-side ink. Its position remains in the table to keep the references stable. A further 22 pale left-margin bases on verso lines 1–8 correspond to darker shapes on the recto. Their P identifiers and descriptions are retained. Detached dots may require separate attribution. The y coordinate can be a line guide rather than the center of an individual shape. H, M and L indicate confidence in the mark's description or boundary. Neither confidence nor similar descriptions define a shared symbol ID.
+- `signs.tsv` preserves 692 numbered positions on the recto and 421 on the verso. Two numbered verso positions (v2.15 and v8.11) are now attributed to the recto. The separate v8.9 position is part of the v8.8 compound sign. All three references remain in the ledger. A further 22 pale left-margin bases on verso lines 1–8 correspond to darker shapes on the recto. Their P identifiers and descriptions are retained. Detached dots may require separate attribution. The y coordinate can be a line guide rather than the center of an individual shape. H, M and L indicate confidence in the mark's description or boundary. Neither confidence nor similar descriptions define a shared symbol ID.
 - For the lower seven verso lines, an independent model pass marked centers on the source image before seeing the corresponding transcription. The two passes give 184 and 185 candidates. An ordered one-to-one comparison matches 172 centers within eight pixels and 180 within twelve. The strokes around v11 x618 and v14 x640 split into two candidates in the independent pass. The lower-right part of v15 has competing joins and splits. Both sets of centers are available in `signs.tsv` and `verso-center-check.tsv`.
 - For recto lines 15–23 the detailed reading identifies 266 positions. A second independent segmentation gives 280. Ordered one-to-one matching pairs 256 centers within eight pixels and 264 within twelve. The separate passes expose uncertainty, especially in the densely overlapped r18 x415–460 and r20 x550–740. At r20 x161, for instance, the apparent second position lies on the terminal of the long foreground bar. Near x721 several apparent outlines belong to clear writing on the opposite face. The final line stays in cipher through the crossed seven at x1115 before the oblique edge of the visible sheet. [Other segmentation](recto-center-check.tsv)
 - A separate check compared the seven-sign reading and its two differing left neighbors on independently aligned images of both faces. The first three signs of the longer run recur without detached marks. The rising curls on the fourth and fifth and the angular seven on the final sign are visible on both faces. The other surface accounts for several apparent extra marks.
-- OpenAI Codex (GPT-6) prepared the transcription and used an independent model pass for the indicated checks. A solver-ready transcription still requires a fuller sign concordance and resolution of the doubtful boundaries. The working count can change when overlapping forms are reassessed. Document 734 has its own project folder and its own cipher.
+- OpenAI Codex (GPT-6) prepared the transcription and used an independent model pass for the indicated checks. The trial solver can use the partial sign stream. Further reading requires extending the concordance and checking the remaining disputed boundaries. The working count can change when overlapping forms are reassessed. Document 734 has its own project folder and its own cipher.
