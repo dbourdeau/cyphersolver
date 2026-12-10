@@ -820,4 +820,6 @@ in a browser, the sheet image at 577, the rest of T260 rolls 7-8. Until those ar
 
 Andrew Beling's reading of 24 March 1815 used copies A and B. The third copy identified by the catalogue has a contemporary decipherment between the lines. Its heading reads “No. 27.” In Erving's instructions the annotator writes “under your care until my arrival.” The two other copies both have 572.1001 at “care.” The third copy also supplies “no” in “lose no time” and has 1515 and 1519 where the other copies appeared to have 1575 and 1579. These readings support “ordinary” and “troops” with the existing key. The date of Brent's departure reads 13th in A and 12th in B and C.
 
+Erving enclosed a copy of his 20 February letter with his dispatch of 28 February. It independently confirms “care,” the otherwise missing “no,” and “suitable instructions.” [James Monroe Papers, reel 5, image 1099](https://www.loc.gov/resource/mss33217.005/?sp=1099), [image 1100](https://www.loc.gov/resource/mss33217.005/?sp=1100).
+
 The revised reading has 775 of 778 counted words supported (previously 761). Two groups and one conjectural word remain. Across all thirteen Morris texts the existing count is now 2,561 of 2,609. The manuscript references, variants and limits are in the [third-copy comparison](beling/letters/1815-03-24/third_copy.md).
