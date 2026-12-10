@@ -1,7 +1,7 @@
 ---
 name: review-prs
-description: Run a full review round over every open pull request and issue in dbourdeau/cyphersolver - triage by who owes the next move, verify each submission in a scratch worktree, decide, post comments, merge, close stale threads, write up what landed and report. Use when the user types /review-prs. Arguments, any order - `auto` (the user pre-approves the routine outward steps listed below), PR or issue numbers to limit the round, `prs` or `issues` to do only one kind, `dry` to stop after the review drafts.
-argument-hint: "[auto] [dry] [prs|issues] [N ...]"
+description: Run a full review round over every open pull request and issue in dbourdeau/cyphersolver - triage by who owes the next move, verify each submission in a scratch worktree, decide, post comments, merge, close stale threads, write up what landed and report. Use when the user types /review-prs. Arguments, any order - `auto` (the user pre-approves the routine outward steps listed below), PR or issue numbers to limit the round, `prs` or `issues` to do only one kind, `dry` to stop after the review drafts, `unattended` for a scheduled run that never asks (implies `auto`).
+argument-hint: "[auto] [unattended] [dry] [prs|issues] [N ...]"
 disable-model-invocation: true
 ---
 
@@ -36,6 +36,27 @@ Even with `auto`, stop and ask (one AskUserQuestion with all of them together, a
 - a repository-setting change (rulesets, merge methods, secrets, workflows' permissions), a force-push (never), a
   push refused by the permission classifier (report it with the exact command; do not retry another way);
 - closing an issue that carries a contributor's unanswered question.
+
+## `unattended` (scheduled runs)
+
+A scheduled task starts `/review-prs auto unattended` four times a day (set up by Daniel on 10 Dec 2026, full auto
+chosen: merges included). In this mode:
+
+- **Never call AskUserQuestion** and never wait for an answer. Everything on the stop-and-ask list above is left
+  undone and listed in the report under **"Needs Daniel"**, with the proposed action and the exact command. Do the
+  rest of the round.
+- **One run at a time.** First thing, before setup: the lock is `$(git rev-parse --git-common-dir)/review-prs.lock`.
+  If it exists and its mtime is under 8 hours old, print "previous round still running" and stop. Otherwise write
+  the current time and session into it, and delete it at the end of step 8, also when the round stops early or
+  fails (an older lock is a crashed run: take it over and say so in the report).
+- **Nothing new, nothing done.** If triage shows no "our move" and no "stale" item, and there is nothing in the
+  open integration PR to refresh, write a two-line report, release the lock and stop.
+- **One integration PR.** Before step 6, look for an open PR by dbourdeau whose head branch starts with `review-`
+  (`gh pr list --author dbourdeau --search "head:review-"`). If there is one, work on that branch (merge
+  `origin/main` into it, plain push) instead of opening another.
+- **Merge waits are bounded.** Wait at most 30 minutes for a PR's checks; if they are still pending, leave it for
+  the next run and say so.
+- Send the report with SendUserFile, `status: "proactive"`, so it reaches Daniel's phone.
 
 The user may also say "make these decisions for me" mid-round: then decide conservatively, write the reason into
 each comment, and still ask for the list above.
@@ -137,6 +158,7 @@ Show one table: number, author, kind, verdict, the outward action proposed, and 
 - without `auto`: one AskUserQuestion — "Approve all recommended" (Recommended) / "Approve all but the
   bdudout and doubtful items" / "Let me pick" / "Post nothing". On "Let me pick", ask per group, not per item.
 - with `auto`: ask only about the stop-and-ask list, in one AskUserQuestion; carry on with the rest meanwhile.
+- with `unattended`: ask nothing; the stop-and-ask items go to the report's "Needs Daniel" section.
 
 ## 5. Act
 
@@ -202,8 +224,8 @@ In `<sp>/rv-main` on `review-<date>`, after `git merge --ff-only origin/main`:
 
 Write `<sp>/review/REPORT.md`: counts per bucket; a table of every item handled (number linked, author, verdict,
 what was done); merged PRs; written-up targets with their pages; closed threads; the integration PR link; what is
-left and who owes it; anything refused or blocked, with the command for Daniel. Send it with SendUserFile and give
-the short version in the reply.
+left and who owes it; anything refused or blocked, with the command for Daniel; and, at the top, a **Needs Daniel**
+section (empty if nothing). Send it with SendUserFile and give the short version in the reply. Release the run lock.
 
 Then `git worktree remove` every `<sp>/rv-*` worktree you created (keep the integration worktree until its PR is
 pushed), and delete the `refs/remotes/pr/*` refs (`git for-each-ref --format='%(refname)' refs/remotes/pr |
