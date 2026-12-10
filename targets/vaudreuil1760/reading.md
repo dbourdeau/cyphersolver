@@ -76,9 +76,9 @@ La faim nous presse; les Canadiens ont leur récolte à faire, mais ils ne
 peuvent se distraire de [...] défense de la Colonie; elle va être attaquée vivement de tout côté; les Anglois ont environ quarante [mille]
 hommes; pour cela que puis-je leur [oppo]ser? Des bataillons dont le plus com[p]let n'est pas à moitié [...] de ce qu'il devroit être, des milices
 et des nations sauvages, ces derniers [se] lassent de notre extrême indigence; il ne faut rien moins que mes soins et leur attachement pour [les]
-faire mouvoir. La plus petite des armées [de] l'ennemi sera infiniment supérieur [à] toutes nos forces réunies. Bien loin d'avoir un seul [...]
-d'excédent au nombre de nos [com]battans; la plus part des [mi]liciens et sauvages n'en [...] point du [?dessein]. Nous n'avons que dix[...]
-[mi]lliers de poudre dans l'intérieur de [?la] Colonie; elle sera bien vi[te]
+faire mouvoir. La plus petite des armées [de] l'ennemi sera infiniment supérieur [à] toutes nos forces réunies. Bien loin d'avoir un seul [?fusil]
+d'excédent au nombre de nos [com]battans, la plus part des [mi]liciens et sauvages n'en [ont] point du [?tout]. Nous n'avons que dix[...]
+[mi]lliers de poudre dans l'intéri[eu]r de [?la] Colonie; elle sera bien vi[te]
 
 ## f.151r
 consommée pour peu que nous soyons obligés de faire usage de notre artillerie. Nous ne sommes pas plus à notre aise pour les vivres, quoique les
@@ -91,8 +91,8 @@ par la copie ci-jointe de la lettre circulaire du Général Murray à la plus pa
 entièrement ces [lettres] de change et nos billets de caisse. Pour surmonter tous obstacles, le munitionnaire a pay[é] en ses lettres de change sur Fran[ce]
 [les] denrées des habitants qui ont eu le mo[in]dre doute sur la monnoye du [...]; pour les mettre plus à leur aise [je] leur ai fait offrir des lettres
 de change sur mes appointements; l'Intendant et M. le Chevalier de Lévis se so[nt] portés avec plaisir à suivre mon exemple.
-Telles sont les circonstances [...] [pré]sentes et plus que critiques; la Colonie est réduite [...]; je ferai tous les efforts que mon zèle [pour le]
-service du Roy pourra me suggérer pour la conserver. Je vous su[ppli]e, Monseigneur, de vouloir bien [a]ssurer Sa Majesté que si elle
+Telles sont les circonstances t[ris]tes et plus que critiques [où] la Colonie est réduite. Je fera[i] tous les efforts que mon zèle [pour le]
+service du Roy pourra me suggé[rer] pour la conserver. Je vous su[ppli]e, Monseigneur, de vouloir bien [a]ssurer Sa Majesté que si elle
 [su]ccombe, ce ne sera qu'à [la] dernière extrémité. M. le Chevalier de L[évis] est animé du même zèle
 
 ## f.152r

@@ -45,8 +45,8 @@ summary of our sad position. Hunger presses us; the Canadians have their harvest
 defence of the Colony. It is going to be attacked briskly on every side; the English have about forty [thousand] men; what can I [set against]
 them? Battalions of which the fullest is not half [...] what it should be, militia and Indian nations, the latter [grow] weary of our extreme destitution; it needs
 nothing less than my care and their attachment to get [them] moving. The smallest of the enemy’s armies will vastly outweigh all our
-forces combined. Far from having a single [...] beyond the number of our [fighting men], most of the militia and Indigenous fighters [...] (the surviving words read “none of the design”).
-We have only ten [...] thousand pounds of powder in the interior of [?the] Colony; it will soon be [used up] if we have to use our artillery.
+forces combined. Far from having a single spare [?musket] beyond the number of our [fighting men], most of the militia and Indigenous fighters [have] none [?at all].
+We have only ten [...] thousand French pounds of powder in the [interior] of [?the] Colony; it will soon be [used up] if we have to use our artillery.
 
 We are no better off for provisions, although the Canadians hasten to supply all they have. General Amherst, who knows our extreme distress,
 seizes the urgent moment of our harvests to make his greatest efforts. The circular letter that M. Bigot wrote jointly with me to the militia
@@ -54,8 +54,8 @@ captains about the delay in paying the bills of exchange would have had all the 
 enclosed copy of General Murray's circular letter to most of those captains that he has left nothing unsaid to discredit these bills of
 exchange and our paper money entirely. To overcome every obstacle the commissary used his own bills of exchange drawn on Fran[ce] to pay for the produce of inhabitants who
 had the [slightest] doubt about the currency of the [...]; to put them more at their ease I offered them bills of exchange on my own salary; the
-Intendant and the Chevalier de Lévis have gladly followed my example. Such are the present circumstances, more than critical; the Colony is
-reduced [...]; I shall make every effort that my zeal for the King's service can suggest to preserve it. I [beg] you, Monseigneur, to be so good
+Intendant and the Chevalier de Lévis have gladly followed my example. These are the [sad] and more than critical circumstances [to which] the Colony is reduced.
+I [shall] make every effort that my zeal [for] the King's service can [suggest] to preserve it. I [beg] you, Monseigneur, to be so good
 as to [assure] His Majesty that if the colony [succumbs], it will do so only at the last extremity. The Chevalier de L[évis] is animated by the same zeal [as] I am. I should have the greatest hopes from our close union and our perfect understanding if we were less overwhelmed.
 
 In short, if the English complete the conquest of the Colony they will owe it only to the exhaustion of our forces and our last resources, for if

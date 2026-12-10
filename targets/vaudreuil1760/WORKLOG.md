@@ -48,3 +48,5 @@
 - 11 Dec 2026 — Confirmed Dudout’s August appeal against the April cipher and the interlined May copy. Recovered the two words omitted in the April French and confirmed 19 against the alphabetical D column. Identified the two June circulars. The August group count gains three, with 18 complete groups still open.
 
 - 11 Dec 2026 — Two separate readings of 498 at f.151v.21, including a blind eight-group plate, identify the colony as the subject of the closing conditional. The April 8 verb and the April 10 phrase confirm the proposed restorations [su] and [la]. Only the initial 5 survives before moy at the next folio break. August now has 1,364 read words and 96 holes.
+
+- 11 Dec 2026 — The April cipher confirms the idiom n’en ont point du tout and the spelling of triste. The August figures preserve 284 where tout would require 224. Fusil and the full powder figure remain uncertain. Marked the supplied letters in intérieur, ferai and suggérer.
