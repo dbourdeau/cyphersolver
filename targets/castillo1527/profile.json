@@ -184,6 +184,12 @@
       "kind": "verification",
       "what": "Independent image-only verso transcription with its own sign inventory, 14 lines and 241 substantive groups. Rule registered on #1764 mapped lines 1–7 and compared lines 8–14, giving 97/120 matching signs and 97/120 matching key values, with 20 abstentions. See verso_collation/README.md for three graphic disagreements. This checks the transcription of the same document.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "verification",
+      "what": "Maintainers' review of PR #1765 (round 35): compare.py reproduces 241 groups, equal line lengths on all 14 lines, 97/120 held-out signs and key values (80.83%), 20 abstentions; calendar_check.py and town_check.py reproduce; reader TSV hash matches; replay.py --check 116/142 (81.7%). Transcription check only, not key evidence; second causa kept but its graphic split is weaker (115/142 if demoted). Status kept in progress.",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -250,7 +256,7 @@
       {
         "item": "Unresolved cipher words and three conjectural expansions of ordinary cursive",
         "blocker": "workable",
-        "detail": "Compare remaining look-alikes with higher-resolution PARES images. See word_alignment.tsv for every probable or unread span. A frozen held-out test of the key (tools/holdout) is still owed."
+        "detail": "Compare remaining look-alikes with higher-resolution PARES images. See word_alignment.tsv for every probable or unread span. A frozen recto-to-verso test of a fresh fit was run (issue #1023, round 34) and missed its bar (41.92% against 85%). An independent image-only verso transcription (PR #1765) checks the transcription, not the key; v.8.2, v.12.18 and v.14.4 remain graphic doubts."
       },
       {
         "item": "Ending after que [?lo]",
