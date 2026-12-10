@@ -106,6 +106,21 @@ GitHub attachments, which this session cannot fetch, so the per-token evidence w
   He is right that the two rules conflict for 26. Not resolved here.
 - R5640 stays as it is in the Remaining gaps below; the proposals are a lead for the open-codes gap.
 
+Cross-check by Brice Dudout (@bdudout), issue #1650 comment of 10 Dec 2026 (round 33), recorded from the comment,
+not re-run here. On his own transcription of R5640 f. 237v (frozen before these values were known; the "99" line
+re-checked on the image), decoded with Lasry's key as in `ceva1632/cipher.py` (2x pairs as nulls, 6 as separator), he
+forced each value at every token boundary where it can sit and compared parse costs:
+- Fit in every viable context, no conflict with his nomenclator: 99 nel (1 place, "che non si tronchi nel bel
+  principio"), 494 quando (2; "se" also fits, but quando sits between 493 questa and 495 quanto), 898 lettere (1),
+  130 Pinerolo (1), 330 Sig.r (1; his earlier parse read 33 = gli there, without sense), 458 havendo (2, both before
+  "io"), 480 onde (1).
+- Doubtful or not testable: 457 haver (an infinitive does not fit one of its two places; the other leaves a residue),
+  718 lettera (the preceding residue stays unread), 878 heretici and 943 ministri (each needs an extra null), 448 esser
+  (no viable place in R5640).
+- With the seven fitting values counted as probable, his share of R5640 read rises from 86.3% to about 90.3% (205/227),
+  under 95%. None is confirmed by a contemporary decipherment, so nothing changes in the key files or counts here.
+- His transcription of R5640 is not in this repository; it would let the cross-check be re-run.
+
 ## Remaining gaps
 
 - 639 three-digit tokens have no value after the second pass (803 after the first) - blocker: no-key-material; the published key and the ledger give no value for these codes.
