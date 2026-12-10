@@ -91,7 +91,8 @@ in part**.
 - R9767 *[?diversas]* (one sign unmatched, the decipherment torn there) - blocker: illegible
 - R9769 one numeral before *ducados de oro* (f. 569v l. 1) and *[?possessiones]* - blocker: illegible
 - R9770 clear text not collated word by word with R9769 (a duplicate; nothing rests on it) - blocker: not-attempted
-- `pem` = *-mos* not yet written to `../sanchez1522/key_codes.tsv` (proposed in b34)
+
+December check: the shared key now includes `pem` = *-mos*. Nine further occurrences in the 1522 transcripts and independent parallels for the three disputed August readings are documented in [the comparison](august_key_check.md).
 
 ## Escalation
 - [x] siblings: R9670-R9770 tabulated; neighbours R9764-R9772 fetched 23 Oct (R9768 = R9767's copy + decipherment)

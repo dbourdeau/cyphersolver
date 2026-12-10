@@ -824,7 +824,8 @@
       ],
       "what": "Maintainer review round 5 of PR #1204: SHA256SUMS-2511 all 18 match; plate 2511 answers rescored from its key reproduce results.tsv (controls 3/3, A 5/5, B 4/4); both patches apply in order and count_reading.py gives 789/269/45/0/151 of 1,254 (R9614) and 702/177/85/0/239 of 1,203 (R9640); cmp9613.py 682 of 789 sure words equal. The two patches were applied to R9614_signs.txt, R9614_decode.txt, R9614_reading.txt, R9614_vs_R9613.txt, README.md and scripts/decode_lot3.py. The frozen versions of R9614_signs.txt and decode_lot3.py (both in dudout/protocol/SHA256SUMS) are kept byte for byte in dudout/protocol/frozen/. No word moved to sure on an agent-only place or on Fable's reading. Not checked: the signs on the DECODE images.",
       "result": "worked"
-    }
+    },
+    {"date": "2026-12-11", "kind": "verification", "what": "Applied pem = mos from the two August 1523 court copies to Dudout’s deposited sign transcriptions. The 116-line R9647 decode has 50 unknown tokens (previously 54). Updated R9640 and R9647 raw decodes and two R9647 Spanish readings, haviamos and sabiamos. The original November benchmark remains a historical measurement. See ../sanchez1523/august_key_check.md for all nine 1522 occurrences.", "result": "worked", "technique": ["key matching", "plaintext matching"]}
   ],
   "outcome": {
     "method": "read from existing decipherment",
@@ -1169,7 +1170,7 @@
           "date": "2026-11-12",
           "note": "dudout/R9647_reading.txt read as Spanish sentences from a blind sign transcription decoded with key_codes.tsv unchanged: 653 sure, 157 probable, 119 probable after a label correction, 143 unresolved of 1,072 words: 60.9 % sure only by the README rule (75.6 % in the contributor's sure + probable count). Its f. 257r is the held-out portion of the failed lot-3 measure (not used to adjust anything). The English file is a summary, not a translation."
         },
-        "note": "Key unchanged. No decipherment imaged on the record; not in CSP Spain 2."
+        "note": "The December 2026 supplement applies pem = mos on f. 257r. The reading review and read_share describe the November edition. No decipherment imaged on the record."
       }
     ],
     "key_file": [
