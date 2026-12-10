@@ -393,6 +393,37 @@ The cipher has *que* followed by `po?lo` and a cursive sign provisionally read a
 
 The regional text gives *pobló* as the only single-word fit. All three instances come from one report, which uses it for Bruselas, Granada and León. Removing that report leaves zero single-word fits. Allowing a break inside the five letters also admits *por lo*, which occurs seven times in the regional text layers, once in an editorial note. Document XVIII, for example, has *que por lo que*. The words following the disputed verb matter more than its bare frequency. Keep the manuscript reading *[?pobló]*. Run `python opening_and_repeats.py` with the project lexicon, then with `--corpus "$sample/corrected.txt"` and `--corpus "$sample/no21.txt"` prepared by the regional recipe. A separate reconstruction reproduced the four sign counts and the single-word alternatives. [Pedrarias’s report, pp. 1–2](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2021.pdf) · [Document XVIII, p. 2](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2018.pdf#page=2) · [Regional corpus](regional_trial.md#reproduce)
 
+## The seven place-names against Alcedo’s gazetteer, 11 December 2026
+
+With all seven geographical names withheld together, the other accepted words give the patterns below. In Alcedo’s eighteenth-century dictionary, *Nicaragua* is the only name one edit from the province pattern. The next names cost three edits. The evidence identifies the province while leaving the third sign, which gives *e*, and the value of the seventh sign open in this test. In his sixteenth-century account Pascual de Andagoya calls the land *Nicarao* and names León and Granada together in describing what Francisco Hernández settled. *Nicarao* is three edits from the cipher pattern. [Cipher verso](https://journals.openedition.org/caravelle/docannexe/image/672/img-2.png) · [Andagoya, printed p. 44](https://www.enriquebolanos.org/media/archivo/CCBA%20-%20SERIE%20CRONISTAS%20-%2001%20-%2002.pdf#page=5)
+
+| Cipher positions | Other words give | Closest name or names, including printed variants | Edits | Next distinct cost |
+|---|---|---|---:|---:|
+| 52–59, first cape mention | `?on?usa?` | Confuso, Honduras | 1 | 2 |
+| 115–122, island | `espanola` | Española | 0 | 2 |
+| 297–304, port | `tr?xillo` | Truxillo | 0 | 2 |
+| 321–328, second cape mention | `honduras` | Honduras | 0 | 2 |
+| 417–425, province | `nieara?ua` | Nicaragua | 1 | 3 |
+| 487–490, first city | `l?on` | León | 0 | 1 |
+| 492–498, second city | `?ranada` | Granada | 0 | 1 |
+
+The tie in the opening is informative. Alcedo refers *Confuso* to *Fogones*, a river in the Chaco flowing into the Paraguay. His entry for *Truxillo* includes a city in Honduras. Much closer to Castillo’s time, the accountant Andrés de Cereceda reported a vessel taken from his port to the point of Cabo de Honduras, a distance he gives as three leagues from the town. He dated the letter at Trujillo del Pinar on 31 March 1530. It concerns another vessel and locates the cape independently of Castillo’s figures for his own voyage. Together with the eight letters recovered at the second *Honduras*, this distinguishes the intended place. It does not settle the ambiguous signs at the first occurrence. [Confuso](https://github.com/PSIG-EHESS/TopUrbiProject/blob/66d84d15213953563603e69f0506f35106b318b2/TEI/Alcedo_vol_1.xml#L26600) · [Fogones](https://github.com/PSIG-EHESS/TopUrbiProject/blob/66d84d15213953563603e69f0506f35106b318b2/TEI/Alcedo_vol_2.xml#L4535) · [Cereceda, incident, PDF p. 32](https://sajurin.enriquebolanos.org/docs/AVB-CS-T2-DOCUMENTO%20142.pdf#page=32) · [dateline, p. 37](https://sajurin.enriquebolanos.org/docs/AVB-CS-T2-DOCUMENTO%20142.pdf#page=37)
+
+The TopUrbi index gives 10,703 distinct normalized single-word names from geographical entries and cross-references. In that list *España* and *Espinosa* tie at cost two for a pattern which already spells *Española*. The printed heading of the island entry gives the missing variant, *Santo Domingo o Española*. Adding word components, correction entries, and the spellings in the five volumes’ headword fields expands the comparison to 13,354 distinct normalized forms. The island becomes an exact match and all six other minimum-cost results stay the same. The comparison uses no geographic filter. A question mark matches one letter for free, so zero edits can still leave a sign unresolved. The place labels and the division into words come from the editorial reading. This is a check on the identifications, not a frozen test of the key. The count remains 116/142. [Alcedo’s island heading](https://github.com/PSIG-EHESS/TopUrbiProject/blob/66d84d15213953563603e69f0506f35106b318b2/TEI/Alcedo_vol_2.xml#L1135) · [TopUrbi edition and data](https://github.com/PSIG-EHESS/TopUrbiProject/tree/66d84d15213953563603e69f0506f35106b318b2)
+
+To reproduce from this target directory with Python 3, fetch the pinned index and volumes into a temporary directory.
+
+~~~sh
+sample=$(mktemp -d)
+base=https://raw.githubusercontent.com/PSIG-EHESS/TopUrbiProject/66d84d15213953563603e69f0506f35106b318b2
+curl -fsSL "$base/input/entry-meta.csv" -o "$sample/entry-meta.csv"
+for i in 1 2 3 4 5; do
+    curl -fsSL "$base/TEI/Alcedo_vol_$i.xml" -o "$sample/vol$i.xml"
+done
+python place_check.py "$sample/entry-meta.csv"
+python place_check.py "$sample/entry-meta.csv" --volumes "$sample"/vol[1-5].xml
+~~~
+
 ## Maintainers' review (round 33, 10 Dec 2026)
 
 Checked by Claude (Opus 5.5) for the maintainers.
