@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "2345",
-      "read": "read",
+      "read": "read in part",
       "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 443, cc. 678r-679v (ASF PAD images 602630-602633); cipher on c. 678v l. 20, c. 679r ll. 1-6 and the postscript (10 lines) (catalogue 2345)",
       "date": "Rome, 14 March 1555",
       "year": 1555,
@@ -141,16 +141,16 @@
     {
       "date": "2026-12-10",
       "kind": "verification",
-      "what": "Maintainer review (round 33): verify_replay.py 0 mismatches; docs/_replay.py reproduces with every difference marked; c. 679r lines 1 and P01 compared with the ASF image, groups agree; recount by the read bar with supplied or corrected letters as holes: 133 of 138 cipher words (96.4%); holes codes 42 and 72, cerca[to] at the gutter, d[a] (written do), d[e]l (written dl).",
+      "what": "Maintainer review (round 33): verify_replay.py 0 mismatches; docs/_replay.py reproduces with every difference marked; c. 679r lines 1 and P01 compared with the ASF image, groups agree; each of the 8 relabels looked at enlarged on the image: 2 confirmed (29 in poco, 04 39 in star), 1 at the gutter, 5 not settled (et, solamente, ostination, che twice). Recount by the read bar with supplied or corrected letters and unsettled signs as holes: 128 of 138 cipher words (92.8%), read in part; every gap blocked from outside.",
       "technique": [
         "key matching",
         "manual reconstruction"
       ],
-      "result": "worked"
+      "result": "partial"
     }
   ],
   "outcome": {
-    "class": "read",
+    "class": "read in part",
     "key": "recovered",
     "method": "key recovered based on plaintext from external sources",
     "method_basis": "The letter has no decipherment; the key was rebuilt by the contributor from the decipherments of the time of two other Baldovino letters (Mediceo 436 c. 851r, 443 c. 79r), with no value taken from this letter, and tested on it blind before the reading (H2).",
@@ -165,10 +165,10 @@
       "historical consistency"
     ],
     "provenance": "contributed",
-    "fraction_read": 0.964,
+    "fraction_read": 0.928,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "reading.txt over words_c678v_c679r.tsv: 138 cipher words, 5 holes (codes 42 and 72, cerca[to], d[a], d[e]l), 133 read, counted 10 Dec 2026 (round 33).",
+    "fraction_read_source": "reading.txt over words_c678v_c679r.tsv: 138 cipher words, 10 holes (codes 42 and 72, cerca[to], d[a], d[e]l, and five words on relabelled signs the scan does not settle: et, solamente, ostination, che twice), 128 read, counted 10 Dec 2026 (round 33).",
     "codes_open": {
       "open": 2,
       "tokens_open": 2
@@ -209,6 +209,11 @@
         "item": "d[a] written do, d[e]l written dl",
         "blocker": "illegible",
         "detail": "the writer's slip and abbreviation, read as written"
+      },
+      {
+        "item": "five words on relabelled signs: et (c. 678v l. 20, 57/37), solamente (c. 679r l. 1, final 03/13), ostination (l. 3, 19/59), che (l. 3 and P01, 12./22.)",
+        "blocker": "illegible",
+        "detail": "the 2000-px ASF PAD scan, the only image, does not decide; both blind readers read the first value; the sense needs the second"
       }
     ],
     "texts": [
@@ -222,15 +227,15 @@
         "language": "it",
         "state": "read",
         "clear_markup": "⟨⟩",
-        "read_share": 0.964,
+        "read_share": 0.928,
         "cipher_words": 138,
-        "holes": 5,
+        "holes": 10,
         "summary": "Writing nine days before Julius III's death, Baldovino tells Cosimo what the French ambassadors told Ascanio della Corgna of their plans to relieve Siena; in cipher, Ascanio's view that the show of preparations only aims to keep the Sienese obstinate and the [42] tied down in Tuscany away from Piedmont, and, in the postscript, news from Montalcino that the [72] distrusts mastro Ambrosio, to whom he had told a plot in Piombino, whose garrison was reinforced after Ambrosio's return from Florence.",
         "reading_review": {
           "grade": "A",
           "by": "Claude (AI agent), maintainer review round 33",
           "date": "2026-12-10",
-          "note": "Read reading.txt against decryption_key_output.txt: both cipher blocks are coherent Italian of the period; holes are two single codes, one word at the gutter and two writer's slips.",
+          "note": "Read reading.txt against decryption_key_output.txt: both cipher blocks are coherent Italian of the period; holes are two single codes, one word at the gutter, two writer's slips and five words on signs relabelled after decoding that the scan does not settle.",
           "reader_kind": "model",
           "independent": false
         }
