@@ -646,3 +646,23 @@ PR #1765 (four commits, minimumnz with OpenAI Codex; closes issue #1764) integra
 - Not checked here: `eight_forms.py` was not rerun (it needs the four plate images); the sajurin.enriquebolanos.org,
   academia.edu and PARES documents were not opened; the second implementations the PR cites were not rerun.
 
+
+## Short-distance sign reuse and the first town word (11 December 2026)
+
+The first proposed *pueblos* begins and ends with the same sign, `24`, six positions apart (431 and 437). Did the writer normally avoid repeating a sign over that distance? A control occurs on the same face in two accepted words. Positions **516 and 520** use `24` for the *s* in *ciertas* and *personas*. There are also two instances of sign `S` for *a* just two positions apart (369 and 371, *hera partido*). Close repetition was possible, including for the disputed sign itself. Sign choice alone cannot resolve the conflict between the two `24`s in *[?pueblos]*. [Word alignment](word_alignment.tsv) · [Verso image](https://journals.openedition.org/caravelle/docannexe/image/672/img-2.png)
+
+Across the accepted words there is a measurable preference. Take consecutive occurrences of each plaintext letter within uninterrupted runs of read words on one face. Compare how often both occurrences use the same cipher sign. The control exchanges sign assignments only within the same face and letter. It swaps the complete series for a given word and letter position with that for another position occurring equally often. For example, whatever pattern of repeated signs occurs at the end of a recurrent word travels together in every shuffle.
+
+| Distance in manuscript positions | Same sign / eligible pairs | Mean same-sign count in 9,999 shuffles |
+|---|---:|---:|
+| All distances | 40/238 | 59.77 |
+| 1–6 | 12/125 | 28.10 |
+| 7 or more | 28/113 | 31.67 |
+
+Both faces show the short-distance effect (6/68 on the recto and 6/57 on the verso). As a separate prediction check, fit a single multiplier on the odds of reusing a sign on one face and score it on the other face. Test only pairs whose second word type is absent from the training face. Compared with the training face’s smoothed letter-specific sign frequencies, the repeat penalty gains 0.042 bits per pair on 66 verso pairs and 0.055 on 112 recto pairs. Both models use the edition’s shared sign inventory. The distance split was exploratory. The transcription, word boundaries and accepted readings were already known. These tests concern the choice of sign given a letter and supply no new key assignment. The word count remains 116/142. Run `python3 sign_reuse.py` here. An independent implementation recovered the pair counts and both transfer gains.
+
+The clearest exception comes from the opening formula. In accepted words the letter *e* changes sign on all 35 opportunities at distances of six or less. Apply sign values witnessed in those accepted words to the whole transcription, breaking a run at any unrecognized label. This gives 41 short-distance opportunities for *e* and one repeat: **r.1.5 and r.1.7**. On the colour image the two double-stem signs with cross strokes visibly match, with `13` between them. Under the working key they give *e … e* in *[?presente]*. This tests the selection of accepted words and shows why an absolute no-repeat rule would damage the opening. Both signs have the same reading regardless of how the surrounding word is restored. [Colour recto, PDF p. 60](https://www.archivonacional.go.cr/web/educativo/catalogo_pacifico.pdf#page=60)
+
+## A microfilm route to the freight account (11 December 2026)
+
+The published author index for the Obadiah Rich microfilm locates **both** Castillo’s undated memorial and Cereceda’s letter from León dated 20 January 1529 on **reel 15**. For Castillo the entry gives Rich 34, ff. 126r–131r, Muñoz no. 718. For Cereceda it gives Rich 34, ff. 102r–111r, Muñoz no. 699. The freight passage is at the opening of Castillo’s account. The index supplies the reel and leaves for a direct comparison with Somoza’s 530 pesos. I checked the printed index. The numeral on the film remains unverified. [Microfilm author index, PDF p. 27](https://assets.cengage.com/gale/psm/3011000A.pdf#page=27) · [NYPL collection](https://archives.nypl.org/mss/2570) · [Printed freight passage](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2068.pdf#page=1)
