@@ -464,9 +464,9 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
-      "where": "Not found as far as checked (12 Nov 2026): LIBRIS; archive.org metadata and full text (32 queries); Google Books feed; Runeberg; Litteraturbanken; Recueil des instructions II, Suede (1885); Varenius on Trolle-Bonde D.2 (Historisk tidskrift 1901); Wimarson, Historisk tidskrift 1903, and Sveriges krig i Tyskland II (complete OCR: no citation of the 6/16 Oct 1676 despatch or memorial). NOT seen: Trolle-Bonde, Kongliga radet och ambassadoren grefve Carl Bonde D.1 (Lund 1910), no online copy; Archives des Affaires etrangeres, Correspondance politique Suede 1676, where the clear original handed to the French court may be. Priority not established. Despatch of 24 Nov/4 Dec 1677: Wimarson, Sveriges krig i Tyskland 1675-1679 I-III (vols II and III by KB OCR) cites Bonde's despatches up to 21/31 Jul 1677 and from 12/22 Jan 1678, not this one; not seen: Hojer 1875, Grauers 1926. Despatches added 13 Nov 2026 (despatches/PRIOR_ART.md): Wimarson II p.176 n.3 and p.305 n.1 paraphrase the despatch of 12/22 Aug 1676 (not first, except the Feuquieres passage); no citation found of the other nine; Hojer 1875 not seen.",
-      "found": "not found",
+      "exists": "in archive",
+      "where": "Memorial of 6/16 Oct 1676 (corrected 10 Dec 2026): a copy with a contemporary interlinear French decipherment is in Riksarkivet, Allmanna Fredskongresser vol 31, pp. 69-76 of the scan (order RA-FF 2026/099360), same figures; found after our reading, not used for the key or the reading; compared word by word in gloss_vol31/ (877 of 926 gloss words agree). Our earlier wording, kept below, was: Not found as far as checked (12 Nov 2026): LIBRIS; archive.org metadata and full text (32 queries); Google Books feed; Runeberg; Litteraturbanken; Recueil des instructions II, Suede (1885); Varenius on Trolle-Bonde D.2 (Historisk tidskrift 1901); Wimarson, Historisk tidskrift 1903, and Sveriges krig i Tyskland II (complete OCR: no citation of the 6/16 Oct 1676 despatch or memorial). NOT seen: Trolle-Bonde, Kongliga radet och ambassadoren grefve Carl Bonde D.1 (Lund 1910), no online copy; Archives des Affaires etrangeres, Correspondance politique Suede 1676, where the clear original handed to the French court may be. Priority not established (withdrawn 10 Dec 2026: see the start of this entry). Despatch of 24 Nov/4 Dec 1677: Wimarson, Sveriges krig i Tyskland 1675-1679 I-III (vols II and III by KB OCR) cites Bonde's despatches up to 21/31 Jul 1677 and from 12/22 Jan 1678, not this one; not seen: Hojer 1875, Grauers 1926. Despatches added 13 Nov 2026 (despatches/PRIOR_ART.md): Wimarson II p.176 n.3 and p.305 n.1 paraphrase the despatch of 12/22 Aug 1676 (not first, except the Feuquieres passage); no citation found of the other nine; Hojer 1875 not seen.",
+      "found": "after reading",
       "used": false
     },
     "inputs": [
@@ -705,7 +705,8 @@
     "verification": [
       "key confirms",
       "statistical test",
-      "historical consistency"
+      "historical consistency",
+      "contemporary decipherment"
     ],
     "validation": {
       "date": "2026-11-12",
