@@ -1,0 +1,20 @@
+{
+  "name": "villafranca1837 (cat. 2422) H2: unchanged VILLAVICENCIO key_v1 on fresh untouched img_11.jpg L01-L09 (228 tokens, 227/228 blind consensus at 2.5x zoom, ph0=6 locked from img_10 L13-L15)",
+  "supersedes": "MANIFEST_v1.sha256 (cc3709e7dbcc0a721c0af991be33050e660bda21a670b3367683814a6844e806)",
+  "manifest": "MANIFEST_v2.sha256",
+  "key": "key_v1.tsv",
+  "holdout": "holdout_v2.txt",
+  "lexicon": "lexicon_es_v1.txt",
+  "metric": "lex",
+  "min_word": 4,
+  "min_groups": 2,
+  "threshold": 0.45,
+  "margin": 0.25,
+  "controls": 200,
+  "seed": 18370822,
+  "result": "RESULT_v2.json",
+  "timestamp": {
+    "rfc3161": "MANIFEST_v2.sha256.tsr"
+  },
+  "_notes": "Supersedes H1 (MANIFEST_v1.sha256 / RESULT_v1.json kept intact: 0.4507 vs best 0.2394, z=8.34, 0/200 controls, missed 0.4894 bar by 0.0387 due to 7 single-letter visual ambiguities at raw 1x resolution on img_20). key_v1.tsv (287913ad...) and lexicon_es_v1.txt (669fd25b...) are 100% unchanged. Fresh untouched page img_11.jpg L01-L09 (228 tokens, zero [X] blots) transcribed at 2.5x zoom by independent blind readers with stroke-shape guide (227/228 = 99.56% unanimous; single tie L03 #16 handled mechanically). Starting phase ph0=6 locked strictly from img_10 L13-L15 (...no venir a la capital sino dos dias ant ending at ph=5)."
+}
