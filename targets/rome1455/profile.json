@@ -298,6 +298,15 @@
    ],
    "what": "Planned test B: the four unsorted letters next to these in cart. 1598 (nos. 62 and 64-66) looked at whole and enlarged for family E's alphabet; all four are in other ciphers (one dated 1452), so no held-out letter was found and nothing was decoded.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Maintainers' review of PR #1685 (round 33): the strict count (584 of 743, 78.6%) and the upper bound (650 of 743) reproduced with count_words_strict.py --check and count_words.py --check; both RFC 3161 replies of the follow-up verify. Under the 80% of the open-avenues tier; status in progress kept, no page.",
+   "technique": [
+    "statistical test"
+   ],
+   "result": "worked"
   }
  ],
  "outcome": {

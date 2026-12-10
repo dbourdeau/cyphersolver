@@ -167,3 +167,13 @@ a sign too many) the decipherment's word is used and marked `[word]`. Code value
   archive record, fol. 5r, lines G01-G16) and settle the 15 doubtful words; each settled word is then read.
 - Identify code 15 ("Malart"/"Malors"): a Mollart (Molart) of the imperial court is a guess to test, not a finding.
 - Look for letter 3 in the archival calendars and in Stieve's and Chroust's works not yet searched (`sources.md`).
+
+## Review (maintainer, round 33, 10 Dec 2026)
+- Integrated from PR #1686 (Andrew Beling, with AI agents). `scripts/words.py` reproduces the counts (102/102, 154/154,
+  87/104 by the key or the decipherment beside it; 72, 118 and 66 by the key alone). The three readings were read as
+  German sentences and graded A, A and B (`reading_review` in the profile); letter 3's 17 holes are as listed above.
+  The images were not re-checked: the archive information system host is not reachable from the review session.
+- Outcome method kept: read from existing decipherment. Class read in part, written up under the open-avenues tier
+  (343 of 360, 95.3%; letter 3 83.7%; key evidence: the frozen table against Hurter's print of letter 2).
+- Lead 884 is closed as read (decipherments of the time under all three letters), with its date corrected to 1611; it
+  does not go into the catalogue, since a lead is promoted only with verdict open. Not on DECODE: nothing queued.

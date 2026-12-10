@@ -1,6 +1,6 @@
 # Four cipher letters from Rome to Francesco Sforza, May-October 1455, read with Prabal Gupta's R5523 key (ASMi cart. 1598; catalogue 2632, family E of catalogue 1311)
 
-Status: in progress. Read in part, 584 read of 743 cipher words by the strict count (78.6%; words resting on probable or guess values, or with a value-bearing or unvalued sign left out, are holes, `count_words_strict.py`), with Prabal Gupta's R5523 key, tested unchanged on these letters first (Andrew Beling with AI agents, PRs #1621 and this follow-up). Not written up: under the 80% of the open-avenues tier by 11 words and under the 95% bar; the probable values rest on these four letters only: none of the 208 Sforza key records of ASMi cart. 1591, 1597 and 1598 on DECODE carries this family's alphabet, and the four unsorted letters next to these in cart. 1598 are in other ciphers (planned and stamped tests, 10 Dec 2026, `test/followup_2026-12-10/KEYSHEET_SCREEN.md`).
+Status: in progress. Read in part, 584 read of 743 cipher words by the strict count (78.6%; words resting on probable or guess values, or with a value-bearing or unvalued sign left out, are holes, `count_words_strict.py`), with Prabal Gupta's R5523 key, tested unchanged on these letters first (Andrew Beling with AI agents, PRs #1621 and #1685). Not written up: under the 80% of the open-avenues tier by 11 words and under the 95% bar; the probable values rest on these four letters only: none of the 208 Sforza key records of ASMi cart. 1591, 1597 and 1598 on DECODE carries this family's alphabet, and the four unsorted letters next to these in cart. 1598 are in other ciphers (planned and stamped tests, 10 Dec 2026, `test/followup_2026-12-10/KEYSHEET_SCREEN.md`).
 Key state: recovered (Prabal Gupta's R5523 key; 20 values added or corrected here after the frozen test, graded).
 
 Family E of `targets/sforza1598` (catalogue 2632: R5520, R5523, R5535, R5537, R5541; grouping by Daniel Bourdeau, 14 Nov 2026).
@@ -210,3 +210,13 @@ sentences with scattered holes, as graded at review.
   page-fitted decodes of R5520 and R5541 (PRs 825, 929) predate this work; stated above and in the profile credits.
 - Images (DECODE) were not opened at review.
 - Status set to in progress (see the head of this file).
+
+## Review (maintainer, round 33, 10 Dec 2026)
+- Integrated from PR #1685 (Andrew Beling, with AI agents). `count_words_strict.py --check` and `count_words.py --check`
+  reproduce `COUNTS_strict.json` (584 of 743, 78.6%) and `COUNTS.json` (650 of 743, the upper bound);
+  `test/followup_2026-12-10/verify_v2.py` verifies both RFC 3161 replies (04:07:33 and 04:43:54 GMT) and the hashes;
+  `test/verify_freeze.py` 0 differences. The key-sheet screen and the neighbouring letters are recorded misses; known-keys
+  is done for the DECODE key records of cart. 1591, 1597 and 1598, except R5380 (`targets/sforza1597`), not screened.
+- The strict count is the one that stands: 584 of 743, 11 words under the 80% of the open-avenues tier, so the target
+  stays `Status: in progress` with no page. The escalation step print stays open (Margaroli 1992, Senatore's guide to
+  the Calixtus III correspondence and Cerioni 1970 not read). The readings were not regraded (B, round 31).

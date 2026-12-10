@@ -6666,7 +6666,15 @@
    "kind": "rebuilt here",
    "by": "the Qing Ministry of Foreign Affairs",
    "year": 1902,
-   "note": "One four-digit group per character, laid out by radical and stroke count in an order of its own. 104 codes of telegram 331 valued here from the decode of a same-day Hong telegram (item 139) and a clear letter (item 143); targets/qing1909t331/key.tsv."
+   "note": "One four-digit group per character, laid out by radical and stroke count in an order of its own. 103 codes of telegram 331 valued here from the decode of a same-day Hong telegram (item 139) and a clear letter (item 143), 13 of them confirmed or corrected by the second key from catalogue 7150; targets/qing1909t331/key.tsv."
+  },
+  {
+   "id": "k-qing-hong7150",
+   "label": "Qing Foreign Ministry Hong (洪) code book of 1902 (values recovered from catalogue 7150 and its print)",
+   "kind": "rebuilt here",
+   "by": "the Qing Ministry of Foreign Affairs",
+   "year": 1902,
+   "note": "218 values recovered by Andrew Beling with AI agents from Sheng Xuanhuai's telegram of 27-28 Jan 1909 (catalogue 7150), aligned with its clear text in 愚齋存稿 卷23 (1939); frozen and time-stamped 9 Dec 2026; targets/qing1909t331/hong7150/key_hong7150.tsv."
   }
  ],
  "links": [
@@ -10976,7 +10984,13 @@
    "key": "k-qing-hong1902",
    "target": "qing1909t331",
    "how": "rebuilt from",
-   "note": "75 groups fixed by the decode of item 139 and the letter of item 143, 38 probable from context and code position; 5 of 118 body groups open"
+   "note": "76 groups fixed by the decode of item 139, the letter of item 143 and the docket, 13 by the 7150 key; 24 probable from context and code position; 5 of 118 body groups open"
+  },
+  {
+   "key": "k-qing-hong7150",
+   "target": "qing1909t331",
+   "how": "partial",
+   "note": "agrees on 28 of the 29 fixed groups it covers; confirms 10 probable groups and gives 1026 將, 4152 現 and 5893 答, taken here"
   }
  ],
  "sources": [
@@ -12849,6 +12863,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-qing-hong1902"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-qing-hong7150"
   }
  ],
  "unlinked": {

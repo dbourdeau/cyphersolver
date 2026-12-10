@@ -19,15 +19,19 @@ repeats item 139's list of China's three proposals word for word, which fixes 50
 of the 10th day (item 143) and the docket summary fix about 25 more. The book turns out to be a one-part code in
 radical order (stroke count within each radical rises with the code), so code position narrows the rest.
 
-113 of 118 body groups read (75 fixed by a parallel text, 38 probable from context and code position), 95.8%;
-5 open. Full reading in `reading.md`, decode in `decryption.txt` (`decode.py` from `key.tsv` and `transcription.txt`).
+**Read in part: 89 of 118 body groups read (75.4%)** by the read bar (README Conventions, 19 Nov 2026: a probable
+value is a hole), after the 10 Dec 2026 review: 76 fixed by a parallel text, 10 probable values confirmed by the
+independent key from catalogue 7150 (Andrew Beling, PR #1682; section "Second key" below) and 3 values taken from it;
+24 groups are probable from context and code position (holes, `{x}` in the reading) and 5 are open. The write-up of
+9 Dec counted 113 of 118 (95.8%, class read), with the 38 probable groups as read; that was against the rule.
+Full reading in `reading.md`, decode in `decryption.txt` (`decode.py` from `key.tsv` and `transcription.txt`).
 
-> 各國陸續提議，共計決議九款。麟等[…]稟承堂憲[…]示，擇要提議之三款：一、各租界禁止烟館；二、各租界禁售參入嗎啡鴉片丸藥；三、公定私販嗎啡及打針科罰律例。均經允從。明日會事告竣。[…]次美主席布倫德盡力贊助甚多，到京接見時，請慰勞，以表其意。先陳大略，[…]代回堂。餘俟彙案報告。玉麟等[…]。
+> 各國陸續提議，共計決議九款。{麟}等[…]{稟}{承}{堂}{憲}[…]{示}，擇要提議之三款：一、各租界禁止烟館；二、各租界禁售參入嗎啡鴉片丸藥；三、公定私販嗎啡及打針科罰律{例}。均經允從。明日會事告竣。[…]次美主席布倫德{盡}{力}贊助，現將到{京}，{接}見{時}請慰勞，以答{其}{意}。先陳大略，[…]{代}{回}{堂}。{餘}{俟}{彙}{案}{報}告。{玉}{麟}等[…]。
 
 The countries made their proposals; nine articles were resolved. Following the Ministry's instructions the delegates
 proposed three (opium dens banned in the settlements; sale of morphine-laced opium pills banned there; joint penal
 statutes against smuggling morphine and syringes); all were accepted. The conference ends tomorrow. The American
-president Brent helped greatly: please receive him in Peking with appreciation. Fuller report to follow.
+president Brent gave his full help and is now on his way to Peking: please receive him with appreciation. Fuller report to follow.
 
 ## Steps (9 Dec 2026)
 
@@ -57,8 +61,9 @@ president Brent helped greatly: please receive him in Peking with appreciation. 
 
 ## The book (key state)
 
-`key.tsv`: 104 code values, one row per distinct code as transcribed (the doubtful pairs 0004/0007 and 7520/7530 keep a row each). Grades:
-C fixed by a parallel text, P probable (context and code position agree), U guess. The 洪 book is named in Wang Dong,
+`key.tsv`: 103 code values, one row per distinct code as transcribed (the doubtful pair 7520/7530 keeps a row each; 0007
+was corrected to 0004 on 10 Dec 2026). Grades: C fixed by a parallel text (since 10 Dec 2026 also: confirmed by or taken
+from the independent 7150 key, as the row's note says), P probable (context and code position agree), U guess. The 洪 book is named in Wang Dong,
 信息传播与权力格局——晚清政府电报文书的保密与泄密, 新闻与传播研究 2025 no. 3 (Sohu reprint): issued by the
 Foreign Ministry to governors-general and governors in 1902 with the 宙 book for routine business; ordinary matters
 stayed in 洪 after the 辰 book of 1904. The article gives no description of its layout and no copy is known to us.
@@ -66,15 +71,17 @@ What is said here about its order comes only from the values recovered.
 
 ## Transcription doubts
 
-- 0007 (body group 27, form 1 line 5) - read: 0007; checked: image, decode; the last figure is the writer's open crossed
-  glyph used for both 4 and 7; 0004 (group 51) has the same glyph and both stand for 三 in the reading: probably one code,
-  left as written.
+- 0004 (body group 27, form 1 line 5) - read: 0004 (corrected from 0007 on 10 Dec 2026); checked: image, decode, transcription; the last figure is the writer's open crossed
+  glyph used for both 4 and 7; 0004 (group 51) has the same glyph and both stand for 三 in the reading; PR #1682's two
+  blind readers and its first helper read 0004 here (its second helper 0007), and 三 is 0004 at three places in 7150.
+- 6421 (body line 11, 贊) - read: 6421 (corrected from 6422 on 10 Dec 2026); checked: image (PR #1682's readers), decode, transcription; both blind readers and the helper of PR #1682 read 6421; the 7150 key has 贊 = 6421; the decode is 贊 either way.
+- 1211 (form 2 line 2, 大) - read: 1211 (corrected from 1215 on 10 Dec 2026); checked: image (PR #1682's readers), decode, transcription; PR #1682's readers and helper read 1211; the 7150 key has 大 = 1211 (grade A, many places); the decode is 大 either way.
 - 7530 / 7520 (groups 13 and 115) - read: 7530 on form 1, 7520 on form 2; checked: image, decode; third figure unclear on
   both; both are followed by 5878 and read 麟 (麟等 twice): probably one code.
 - 3720 (group 104, form 2 line 4) - read: 3720 (2720 possible); checked: image, decode; first figure faint; unread (懇 guessed).
 - 6931 (group 6) - read: 6931; checked: image, decode; third figure faint, could be 6921; 提議 again at groups 24-25 has 6931.
-- 2228 (group 9) - read: 2228; checked: image, decode, independent transcription (sweep followup reads 2328); the decode gives 決 in 決議, fixed by the item 139 decode; 2328 is not used elsewhere in the body, so the reading is the same either way.
-- 6611 (group 91, form 2 line 1) - read: 6611; checked: image, decode, independent transcription (sweep followup reads 6611); the
+- 2228 (group 9) - read: 2228; checked: image, decode, independent transcription (sweep followup and PR #1682's readers read 2328; 7150's own 決 group is unsettled, 2324 or 2328); the decode gives 決 in 決議, fixed by the item 139 decode; 2328 is not used elsewhere in the body, so the reading is the same either way.
+- 6611 (group 91, form 2 line 1) - read: 6611; checked: image, decode, independent transcription (sweep followup reads 6611, PR #1682's readers 4611; the 7150 key has 見 = 6611); the
   first figure is the writer's 6; the decode gives 見 in 接見 (receive him in audience), which fits the sentence.
 - 6853 (group 93) - read: 6853; checked: image, decode, independent transcription (sweep followup reads 6453); the decode with 6853 gives 請 (請慰勞, please thank him), which the sentence needs; 6453 would fall among different radicals.
 - 7182 (group 101) - read: 7182; checked: image, decode (the struck repeat at the foot of form 1 reads 7182; the decode gives 陳 in 先陳大略, as in the docket summary).
@@ -82,8 +89,9 @@ What is said here about its order comes only from the values recovered.
 
 ## Remaining gaps
 
+- 24 probable groups (麟 7530 and 7520, 稟 承 堂 憲 示, 例, 盡 力, 京 接 時, 其 意, 代 回 堂, 餘 俟 彙 案 報, 玉) - blocker: open-codes; each fits the context and the code order but rests on no parallel text and is not in the 7150 key; another 洪 telegram with a clear text (items 109, 120, 122, 131 not opened) could fix some
 - group 1424 (after 麟等, before 稟承): candidates 得, 後, 徑 from its code position (彳+6..8) - blocker: open-codes
-- group 6981 (堂憲[…]示): 訓 fits the sense but not the code position (after 議, 言+13) - blocker: open-codes
+- group 6981 (堂憲[…]示): 訓 fits the sense but not the code position (after 議, 言+13); the 7150 key re-aligned after its tests gives 電 (稟承堂憲電示), not tested - blocker: open-codes
 - group 2133 ([…]次美主席): 此 fits the sense but not the code position (扌+9..13) - blocker: open-codes
 - group 3720 ([…]代回堂): 懇 guessed; first figure doubtful - blocker: illegible
 - group 4749 (closing group after 玉麟等): 叩 or a day character, neither fits the code position - blocker: open-codes
@@ -120,7 +128,13 @@ hour before the stamp, without a plan, so test 1 is a measurement, not a blind t
 - Missed: the upstream values it lacks do not make catalogue 7144, 7145 or 7148 read (1 hit in 19 new pairs against a
   shuffled 99th percentile of 2); they stay decoded, not read.
 
-For the maintainers' decision (evidence in `hong7150/README.md`, "The five disagreements"):
+**Decision (maintainers' review, 10 Dec 2026, round 33).** 1026 將, 4152 現 and 5893 答 are adopted in `key.tsv`
+(grade C, from the 7150 key, which was frozen before this key existed; each fits the code order and the sentence, and
+item 143 has 以答協助美意); the nine probable values the 7150 key confirms (之 到 以 助 次 美 等 見 請) are regraded C;
+0144 允 and 0240 其 stay; 6981 stays open (電 not tested). The transcription takes 0004, 6421 and 1211 (Transcription
+doubts). The recount is in "Result". `hong7150/` is kept as sent.
+
+As sent (evidence in `hong7150/README.md`, "The five disagreements"):
 - 0144: the 7150 key's 遽 was an alignment slip; 7150 re-aligned gives 允 at both places.
 - 1026 將, 4152 現, 5893 答 for 多, 甚, 表 (grade P): each given by 7150 and its print, and each fits the code order
   (將 before 對 1031, 現 beside 理 4154, 答 beside 等 5878): 盡力贊助，現將到京，接見時請慰勞，以答其意.
