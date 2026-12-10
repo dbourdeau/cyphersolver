@@ -1,6 +1,6 @@
 # Cornelis Haga (Constantinople) to the States General, 1623–1628: catalogue 4521–4524, 4543–4546, key R2118
 
-Status: read in part, open avenues. Seven of the eight catalogued units meet the read bar, with 2,531 of 2,561 word tokens certain. The 24 June 1628 dispatch has a torn corner. Including the two separately counted dispatches of 30 July 1623 and 27 November 1627 gives 3,170 certain tokens out of 3,210. Both now have complete line-by-line transcriptions.
+Status: read in part, open avenues. Seven of the eight catalogued units meet the read bar, with 2,532 of 2,562 word tokens certain. The 24 June 1628 dispatch has a torn corner. Including the two separately counted dispatches of 30 July 1623 and 27 November 1627 gives 3,171 certain tokens out of 3,211. Both now have complete line-by-line transcriptions.
 
 Leads and first keyed samples: Daniel Bourdeau, `research/sweep_2026-12-06_500_europe_haga*` (KEY_COMPARISON.md).
 Images: Nationaal Archief, The Hague, 1.01.02 (Staten-Generaal), inv. 6897, 6898, 6899, public IIIF scans (not reproduced
@@ -17,7 +17,7 @@ here).
 | 4522 (enclosure) | 2 Sep 1625 | 6898_0275 l + r, Latin in cipher: Ferdinand II to Gabriel Bethlen | 221 | 99.1 % | read |
 | 4523 (preceding unit) | 5 Sep 1626 | 6898_0283 r + 0284 l and upper r, collated with 0425 r–0426 r and the Dutch Translaet, 0287 r–0288 r (headed 6 September) | 627 | 99.8 % | read |
 | 4523 | 19 Sep 1626 | 6898_0284 r lower + 0285 l, collated with 0389 r | 217 | 100 % (97.7 % on the main witness alone) | read |
-| 4524 | 3 Oct 1626 | 6898_0390 l | 168 | 99.4 % | read |
+| 4524 | 3 Oct 1626 | 6898_0390 l | 169 | 99.4 % | read |
 | 4544 | 16 Nov 1627 | 6899_0028 r upper | 181 | 99.4 % | read |
 | (4544 lower) | 27 Nov 1627 | 6899_0028 r lower + 0029 l, collated with the Translaet, 0030 r + 0031 l; outside the lead | 218 | 98.2 % | read |
 | 4545 | 24 Jun 1628 | 6899_0112 r | 161 | 90.7 % | read in part |
@@ -26,7 +26,7 @@ here).
 Words are counted (recount of 9 Dec 2026, claims review) as the whitespace tokens of the non-comment lines of each reading file that hold a
 letter, digit, ? or ‹; a token is a hole when it is inside or touches {probable}, [restored] or ‹unresolved› (a span may run
 over several tokens) or is a doubtful code (n?); a word split at a line end counts twice (inflates totals slightly, not
-the share). Catalogued units: 2,531 of 2,561 sure (0.988); the 30 holes are 12 probable (11 words, one doubtful code),
+the share). Catalogued units: 2,532 of 2,562 sure (0.988); the 30 holes are 12 probable (11 words, one doubtful code),
 4 restored and 14 unresolved. Read bar: ≥ 95 % certain
 words over ≥ 300 characters.
 
@@ -292,3 +292,11 @@ Johann Jakob Kurtz von Senftenau reported his arrival at *Comorn* on 16 July. On
 At A22–24 the king of Bohemia is to be established *in syne rycken ende landen*, in his kingdoms and lands. Copy B skips from *voor dat den* to *ende landen*. Both write *in Hungariam*, including final m. At A31 the letters allow *wel ken* in the sense “knows well”. This division remains probable. At A33 the overwritten (2?) has a clear counterpart in B. Both copies support *Chosacken*, *nae de advertentie*, *sal wesen*, and *Ozia*. The name corresponds to Ottoman Özi, modern Ochakiv. Haga reports an order to hold troops ready there. [Finkel and Ostapchuk on Özi, p. 150](https://s3.amazonaws.com/media.archnet.org/system/publications/contents/5424/original/DPC2169.pdf)
 
 The primary reading has 435 certain tokens of 440. Five remain marked. A09 supplies the missing n in *e[n]de* from B. A23 preserves an isolated l-shaped sign absent in B. A31 marks the verb division. A33 keeps the uncertainty in A’s numeral. At A63 both copies give *nien te*, emended to *niet te* in the reading.
+
+## 3 October 1626, the imperial envoy and the princess
+
+On scan 0390 left the separately dated cipher occupies 24 lines. A reader who had only the image and R2118 transcribed them before comparison with the existing reading. On line 21 the four signs after *tot* give **dese**. The first and third are the *d* and *s* used at the start of *deselvige* on line 24. Both remaining signs are the angular 7 for *e*. The five-letter reading *diese* had introduced an *i*. After discarding punctuation, capitalization and editorial word divisions, all 24 lines of the revised reading agree with the independent transcription, including all six occurrences of numerical codes. The title earlier in line 21 spells *Cahimacham*. Line 16 gives *aende Porta te senden*. The missing word *te* brings the line-based total to 169. The two readings also agree on *personelyck* (4), *beloevende* (10 and 23), *verhoepe* (12) and *versoucken* (22). On line 9 the last sign in *bodem* is retraced. Its shape matches the two clear examples of 4 for *m* in the following *met hem*. We mark *bodem* probable and count 168 of 169 tokens as certain. [Manuscript, 0390 left](https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02/invnr/%406898/file/NL-HaNA_1.01.02_6898_0390)
+
+Thomas Roe’s letter to Lord Conway, dated 22 September 1626 in the English edition, explains two requests in the cipher. Roe, the Venetian bailo and the Dutch ambassador discussed the Transylvanian agent’s proposals. Article III requests winter quarters on imperial territory, identifying the owner of the land denoted by **(43)**. Roe says he and the bailo favoured limiting the request to the frontier. Asked about an imperial peace envoy, the Ottoman deputy told Roe that Bethlen and Morteza, pasha of Buda, would hear his proposals. An envoy insisting on proceeding to the Porte would be held at Buda pending Bethlen’s advice and consent. This identifies **(19)** in the passage. Haga reports what the prince requested. Roe distinguishes the request from the ambassadors’ response. [Roe to Conway, pp. 559–560](https://books.google.com/books?id=YMBIAAAAcAAJ&pg=PA559) · [Enclosed Latin articles III–V, p. 561](https://books.google.com/books?id=YMBIAAAAcAAJ&pg=PA561)
+
+Immediately beneath the cipher the Dutch clerk writes *geconsenteert*. The Porte had assented to the confirmation of Catherine of Brandenburg, Bethlen’s elected successor. Haga records that a formal embassy would send her a crown, sceptre and standard. Article VIII of the demands sent by Roe asks for a charter with a banner and sceptre. In a letter dated 7 July 1627 Bethlen describes the envoy’s arrival at Alba Iulia on 18 June and the audience the following day. He assigns the banner, sword and baton to named recipients or officers and says the princess received the charter. His inventory supplies no confirmation that a crown was delivered. [Roe’s enclosure, p. 562](https://books.google.com/books?id=YMBIAAAAcAAJ&pg=PA562) · [Bethlen’s letter CCCCXLIII, pp. 435–437](https://real-eod.mtak.hu/1224/1/bethlengborfej00beth.pdf#page=453)
