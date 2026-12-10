@@ -696,7 +696,68 @@
           "note": "reading_es.md read as Spanish against decryption.txt: four coherent sentences; six scattered holes, two of them foreign names.",
           "independent": false
         }
+      },
+      {
+        "doc": "santa-cruz-c51-d156",
+        "label": "Philip IV to the Marquis of Santa Cruz, Madrid, 11 July 1635 (AHNOB SANTA CRUZ,C.51,D.156; catalogue 5440)",
+        "transcription": [
+          "dudout/d156_d164/D156_transcription_pass1.txt",
+          "dudout/d156_d164/D156_transcription_pass2.txt"
+        ],
+        "decryption": "dudout/d156_d164/D156_reading_marked.txt",
+        "language": "es",
+        "state": "decoded, not read",
+        "summary": "Decode by Brice Dudout (PR #1689), cut into words by a lexicon segmentation; not read by sense. Contributor's summary in dudout/d156_d164/NOTES.md."
+      },
+      {
+        "doc": "santa-cruz-c51-d164",
+        "label": "Philip IV to the Marquis of Santa Cruz, Madrid, 14 August 1635 (AHNOB SANTA CRUZ,C.51,D.164; catalogue 5444)",
+        "transcription": [
+          "dudout/d156_d164/D164_transcription_pass1.txt",
+          "dudout/d156_d164/D164_transcription_pass2.txt"
+        ],
+        "decryption": "dudout/d156_d164/D164_reading_marked.txt",
+        "language": "es",
+        "state": "decoded, not read",
+        "summary": "Decode by Brice Dudout (PR #1689), cut into words by a lexicon segmentation; not read by sense. Contributor's summary in dudout/d156_d164/NOTES.md."
       }
+    ],
+    "gaps": [
+      {
+        "item": "D.179, 56 holes",
+        "blocker": "open-codes",
+        "detail": "24 reader disagreements, 15 clerk's slips, 15 signs not settled by the image, 2 other (vandergalien/D179/holes.md); scattered"
+      },
+      {
+        "item": "D.157, D.159, D.161, D.170, D.215, D.194, D.201: scattered holes",
+        "blocker": "open-codes",
+        "detail": "unlisted or damaged glyphs, an ink blot in D.159, a cipher slip in D.215, two unidentified names in D.201"
+      },
+      {
+        "item": "D.156, D.164 (catalogue 5440, 5444)",
+        "blocker": "workable",
+        "detail": "decoded, not read (PR #1689); re-transcribe in the key1635/ labels, decode with the sheet, read by sense"
+      },
+      {
+        "item": "D.212 (lead 4409)",
+        "blocker": "workable",
+        "detail": "not seen"
+      },
+      {
+        "item": "D.202, D.205, D.208, D.213",
+        "blocker": "workable",
+        "detail": "letters of the same cipher in Brice Dudout's working files (D.203 and D.209 are clear copies), not filed here"
+      },
+      {
+        "item": "print: Galende Díaz 1994",
+        "blocker": "workable",
+        "detail": "not seen; compare its table with key1635/"
+      }
+    ],
+    "key_file": [
+      "vandergalien/key1635/sheet_extensions.tsv",
+      "vandergalien/key1635/nomenclator.tsv",
+      "vandergalien/key1635/operator_forms.tsv"
     ]
   }
 }

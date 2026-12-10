@@ -237,9 +237,10 @@ Review (round 33): **decoded, not read.**
 - [x] siblings: sheet applied to D.194 (read) and D.179 (pp. 1-3 and image 10 checked on the frames; 90.5%).
 - [x] siblings (round 31): D.201, the Cardinal-Infante's letter from Brussels, read with the sheet by Craig Vander Galien (151 of 157).
 - [x] siblings (round 33): D.179 images 7-13 checked on the frames by Craig Vander Galien (1476 of 1532); D.156 and D.164 decoded by Brice Dudout.
-- [x] key rebuild (round 33): the looped `1c`/`L c` sign is three sheet signs (Ze, le, L + c); no new value.
-- [x] clear pages (round 33): D.181 is the clear copy of D.179 (compared word by word, not used for the count).
+- [x] key-rebuild (round 33): the looped `1c`/`L c` sign is three sheet signs (Ze, le, L + c); no new value.
+- [x] clear-pages (round 33): D.181 is the clear copy of D.179 (compared word by word, not used for the count).
 - [ ] siblings: read D.156 and D.164 in the `key1635/` labels; see D.212; file D.202, D.205, D.208, D.213.
+- [ ] retry: rule the six one-digit D.179 holes and the 24 reader disagreements on the images.
 - [ ] print: Galende Díaz 1994 not seen here; compare its table with `key1635/`.
 
 ## Transcription doubts
