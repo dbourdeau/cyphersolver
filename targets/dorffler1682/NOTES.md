@@ -1,6 +1,6 @@
-# dorffler1682: Simon Dörffler to King Charles XI of Sweden, Kraków, 6 December 1682, and Warsaw, 18 June 1683 (catalogue 1772)
+# dorffler1682: Simon Dörffler to King Charles XI of Sweden, Kraków, 6 December 1682, Warsaw, 18 June 1683, and Kraków, 9 December 1684 (catalogue 1772; 19/101)
 
-**Status:** Read with the known original Riksarkivet key (`key_original.json`, transcribed by Mike German / Steps Ventures, CC BY 4.0) and independently blind-verified by an independent AI session (the contributor's tooling) on fresh high-resolution Riksarkivet IIIF crops (`VERIFY.md`). Image 303 right (the page before, same despatch) added from PR #1561 in round 28, files in `p303/`. Image 386 right (the closing page of a later despatch, Warsaw, 18 June 1683, same volume and key) added from PR #1639 in round 32, files in `p386/`; read, 118 of 123 cipher words (0.959), with `key_corrections.tsv` (223 *wie*, 225 *wir*). All three pages: 328 of 339 cipher words (0.968).
+**Status:** Read with the known original Riksarkivet key (`key_original.json`, transcribed by Mike German / Steps Ventures, CC BY 4.0) and independently blind-verified by an independent AI session (the contributor's tooling) on fresh high-resolution Riksarkivet IIIF crops (`VERIFY.md`). Image 303 right (the page before, same despatch) added from PR #1561 in round 28, files in `p303/`. Image 386 right (the closing page of a later despatch, Warsaw, 18 June 1683, same volume and key) added from PR #1639 in round 32, files in `p386/`; read, 118 of 123 cipher words (0.959), with `key_corrections.tsv` (223 *wie*, 225 *wir*). All three pages: 328 of 339 cipher words (0.968). The cipher passage of the despatch of Kraków, 9 December 1684 (volume 19/101, image 209 right; same key) added from PR #1734 in round 34, files in `v101p209/`: read, 45 of 46 cipher words (0.978). All four pages: 373 of 385 cipher words (0.969).
 
 This target pairs with `targets/dorffler1689/` (catalogue `#1773`) and responds to the maintainer's 2 Dec 2026 note in `research/dudout_dorffler1773/original_key/README.md` (*"Catalogue 1772 (19/100, 1680-1683) and 1773 (19/102, 1686-1689) record this key in vetting.key_held. With the key held, 19/100-103 become candidates for a reading with the known key; no target has been opened"*).
 
@@ -110,6 +110,38 @@ this despatch, which name the man whose advice is reported, are not read.
 - The 223/225 exchange: accepted (see "The key: 223 and 225").
 - Print: the contributor's Google Books and archive.org searches found no edition (p386/README.md).
 
+## 19/101 image 209 right, the despatch of 9 December 1684 (PR #1734, Andrew Aymeloglu, 10 Dec 2026)
+
+The right-hand page of image 209 of volume 19/101 (R0003595, 1684-1685) is the first page of Dörffler's despatch from
+Kraków of 9 December 1684, and holds its one cipher passage (7 lines, 138 groups); the despatch closes in clear on image
+211 left. Andrew Aymeloglu (GitHub: @aaymeloglu) filed it as a new folder `dorffler1684`; the round-34 review merged it
+here as document `1684-12-09-v101p209`, files in `v101p209/` (his notes as `v101p209/README.md`, method in
+`v101p209/VERIFY.md`, the blind passes, counts and the witness of image 206 in `v101p209/work/`). Volume 19/101 has no
+catalogue entry; the key is the one this folder reads, so the page belongs here (one key, one folder) and not in a
+folder of its own. A despatch of the same day to the Chancellor (image 206 right) carries the same passage; it was
+transcribed separately as a witness and gives the same 138 groups.
+
+- **What it says:** the court has moved the day the ordinary post leaves Lemberg; it is held that this is done so that
+  the correspondence of the foreign ministers staying at Lemberg is somewhat delayed and the court has the advantage,
+  because the court is unwilling that what is done at Jaworów or Żółkiew comes out in Vienna at once.
+- **Method:** two blind AI passes of image 209 (first readings alike at all 138 groups), two more of image 206, rule
+  fixed and text frozen and hashed before decoding; `key.tsv` with `key_corrections.tsv` (only 225 occurs, once, in
+  225.17 *wird*). Mike German's one-pass transcription agrees on 132 of 138 groups. No person compared the
+  transcription with the image.
+- **Count:** 46 cipher words (*so forth* as two, clear words left out), 45 as the key gives them, no slip, 1 hole
+  (*correrpondenhabe* for *Correspondence*: 58 for 59 is one digit off, but 172 for 72 has a digit too many, so the word
+  stays a hole): **45/46 = 0.978**, the page is read.
+
+### Checked here (round 34, 10 Dec 2026)
+
+- `python3 v101p209/work/verify.py` passes; `v101p209/decode.py` reproduces `v101p209/decryption_1684-12-09.txt`.
+- Image `R0003595_00209` viewed at 2000 px (Riksarkivet IIIF). R03 ends `...74.32.122.58.119.28.157.172` as transcribed,
+  with *correspondentz* in the interlinear hand above; *Iaworow oder Zolkiew*, *esclatire* and *retardirt werde* stand
+  over R04-R07 as the key gives them. The digits were not recounted group by group.
+- The hole's blocker is relabelled no-key-material (the writer's enciphering, as in round 32), not illegible: the
+  digits are sure on both pages.
+- Print: the contributor's Google Books and archive.org searches found no edition (`v101p209/README.md`); not repeated.
+
 ## The key: 223 and 225 (round 32, 9 Dec 2026)
 
 Mike German's transcription of the original key (`key.tsv`) has 223 *wir* and 225 *wie*. Andrew Aymeloglu (PRs #1639,
@@ -171,6 +203,15 @@ written instead of a one-digit slip (count unchanged); on 18 June 1683 (p386) *w
 - [p386] 161.18.32.28 (R04, 3rd to 6th groups) - read: as written (*dortern*), a hole; checked: image, decode; image (all passes and both reviewers read 161.18.32.28), decode (*dorten* with a letter too many); the digits are sure, the word is not
 - [p386] 33.116.58.88.122 (R07, 1st to 5th groups) - read: as written (*spargire*), a hole; checked: image, decode; image (first group 33, 38 or 88 by reader; the rest agreed), decode (the clerk has *spargiren*; the final n is not written); the word lacks a letter
 - [p386] 126 or 176, then 97, 67 or 07 (R12, 1st and 2nd groups) - read: 126.97 (*sake*), a hole; checked: image, decode; image (the readers' alternatives stand in work/transcription.txt), decode (no reading gives a word; the clerk has none here); not read
+- [v101p209] 58 (R03, 18th group) - read: 58 (r), a hole with 172; checked: image, decode, transcription; image (both readers of 209 and both of 206 read 58; both reviewers read 58 on both pages), decode (co-r-re-r-po-n-den > the s of Correspondence wants 59), transcription (Mike German has 58 on both pages); the digits are sure, the word is not
+- [v101p209] 172 or 112 (R03, 22nd group) - read: 172 (habe), a hole with 58; checked: image, decode, transcription; image (reader A of 209 allows 112; reader B and both readers of 206 read 172; both reviewers read 172 on both pages), decode (neither 172 habe nor 112 ne ends the word; ce is 72), transcription (Mike German has 172 on both pages); the digits are sure, the word is not
+- [v101p209] 151 or 157 (R03, 1st group) - read: 151 (auss); checked: image, decode, transcription; image (both readers of 209 read 151 first; both readers of 206 read 151 with no alternative), decode (auss-wa-r-ti-ge-n), transcription (Mike German has 151); sure on the second page
+- [v101p209] 33 or 133 (R03, 9th group) - read: 33 (s); checked: image, decode, transcription; image (reader A allows 133 for a pale stroke before it; reader B and both readers of 206 read 33), decode (mi-ni-s-t-re-s), transcription (Mike German has 33); sure on the second page
+- [v101p209] 212 or 112 (R04, 17th group) - read: 212 (vor); checked: image, decode, transcription; image (both readers of 209 read 212 first; both readers of 206 read 212 with no alternative), decode (vor-zu-g), transcription (Mike German has 122 on 209 and 212 on 206); sure on the second page
+- [v101p209] 109 or 119 (R05, 5th group) - read: 109 (mo); checked: image, decode, transcription; image (reader B allows 119; reader A and both readers of 206 read 109), decode (mo-ge), transcription (Mike German has 109); sure on the second page
+- [v101p209] 22 or 27 (R05, 12th group) - read: 22 (h); checked: image, decode, transcription; image (reader B allows 27; reader A and both readers of 206 read 22), decode (me-h-r), transcription (Mike German has 22); sure on the second page
+- [v101p209] 215 or 115 (R07, 13th group) - read: 215 (und); checked: image, decode, transcription; image (both readers of 209 read 215 first; both readers of 206 read 215 with no alternative), decode (gethan und gehandelt), transcription (Mike German has 215); sure on the second page
+- [v101p209] 346 or 34 and 6 (R06, 3rd group) - read: 346 (wien); checked: image, decode, transcription; image (all four readers note the digits stand close with no dot they can see, and all four read 346; both reviewers read 346), decode (in Wien; 34 and 6 would give t and a null), transcription (Mike German has 346 on both pages); probable
 
 ## Remaining gaps
 
@@ -183,10 +224,13 @@ written instead of a one-digit slip (count unchanged); on 18 June 1683 (p386) *w
 - the earlier pages of the despatch of 18 June 1683 (before image 386 right) - blocker: none; outside the documents counted here, open under catalogue 1772
 
 Image 304 right: none that bar the class: every cipher word reads. Not done: a person's comparison of the 268 groups with the images, and the clear closing paragraph (image 304 bottom, 305) is not transcribed here (blocker: needs-physical-access for a person's check; the transcription is by AI sessions only).
+- [v101p209] one word that does not read as written (correrpondenhabe, for Correspondence) - blocker: no-key-material; the digits are sure on images 209 and 206 (58 and 172) and the word wants 59 and 72: Dörffler's own enciphering
+- [v101p209] a person's check of the 138 groups against image 209 - blocker: needs-physical-access for a person's check; the transcription is by AI sessions
+- the other coded pages of 19/101 (1684-1685) - blocker: none; outside the documents counted here, no catalogue entry for the volume
 
 ## Escalation
 
-- [x] siblings: image 386 right (18 June 1683) added in round 32; Diplomatica Polonica 19/100-103 hold more Dörffler despatches (catalogue 1772, 1773); 1773 is read in part in `targets/dorffler1689/`; the rest of the volumes are open, see `research/dudout_dorffler1773/`
+- [x] siblings: image 386 right (18 June 1683) added in round 32; the despatch of 9 Dec 1684 (19/101, image 209 right) added in round 34, with its copy to the Chancellor (image 206 right) as a witness; Diplomatica Polonica 19/100-103 hold more Dörffler despatches (catalogue 1772, 1773); 1773 is read in part in `targets/dorffler1689/`; the rest of the volumes are open, see `research/dudout_dorffler1773/`
 - [x] clear-pages: the despatch has clear bridges and a clear close; the Stockholm interlinear decipherment is on the page and agrees
 - [x] known-keys: the original key (Chifferklaver vol. 3, III:20) is the key applied, with 223 and 225 exchanged in the transcription (round 32, `key_corrections.tsv`)
 - [x] print: the contributor's web searches found no edition; not repeated here
@@ -195,4 +239,4 @@ Image 304 right: none that bar the class: every cipher word reads. Not done: a p
 
 ## Credits
 
-Key: Mike German (Steps Ventures), transcription of the original key, CC BY 4.0. Transcription, decipherment, reading and translation: minimumnz, with AI sessions (PR #1439), image 304 right; Andrew Aymeloglu with Claude (PR #1561), image 303 right, and (PR #1639) image 386 right, with the 223/225 exchange; contemporary decipherment: the Stockholm chancery.
+Key: Mike German (Steps Ventures), transcription of the original key, CC BY 4.0. Transcription, decipherment, reading and translation: minimumnz, with AI sessions (PR #1439), image 304 right; Andrew Aymeloglu with Claude (PR #1561), image 303 right, and (PR #1639) image 386 right, with the 223/225 exchange; contemporary decipherment: the Stockholm chancery. The despatch of 9 December 1684 (v101p209/): Andrew Aymeloglu with Claude, reviewed by Codex and Gemini (PR #1734).
