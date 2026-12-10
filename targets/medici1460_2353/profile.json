@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "target": "medici1460_2353",
+  "title": "Anonymous diplomatic letter to a son of Cosimo de' Medici (pre-August 1464): full page of homophonic sign cipher, broken ciphertext-only (ASF Mediceo avanti il Principato CXIX 126, catalogue 2353)",
+  "documents": [
+    {
+      "id": "2353",
+      "read": "read in part",
+      "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza CXIX, doc. 126 (old c. 127), recto (IIIF A0000296.ptif, 1120x827 px; 19 lines, bare) (catalogue 2353)",
+      "date": "pre-August 1464 (c. 1450s-1464; earlier catalogued c. 1478-1492)",
+      "year": 1460,
+      "country": "Italy",
+      "route": "Anonymous correspondent -> Piero or Giovanni di Cosimo de' Medici (Florence)",
+      "places": {
+        "from": "unknown (Italy)",
+        "to": "Florence"
+      },
+      "language": "it",
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "None: bare sign cipher leaf with no gloss, no filed clear text, and no matching key sheet in MAP CXIX 115-125/127, MAP LXXII 178-188, or Gabbrielli Vol. 1.",
+        "partial": true
+      },
+      "length": {
+        "tokens": 695,
+        "unit": "cipher signs",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "fair",
+        "notes": "Transcribed from 5x/6x/9x zoomed strips of ASF IIIF A0000296.ptif; two independent blind AI readers transcribed L12-L19 (91.5% raw agreement, 238/260) with no plaintext or key access. All relabels and preserved manuscript slips documented in relabel_checks.md."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "nomenclator"
+    ],
+    "summary": "15th-century Florentine homophonic sign cipher over the 20-letter Renaissance Italian alphabet (V=U, J=I), 1-3 homophones per letter, digraph signs (ox=et, zo=qu), geminate signs (a9=ss, an/u=tt), nulls (ac, sic, X), and at least one unmapped nomenclator code (Eu, contextually Cosimo de' Medici).",
+    "symbol_kind": "signs",
+    "distinct_symbols": 57,
+    "diacritics": {
+      "used": true
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true,
+      "kinds": [
+        "names",
+        "digraphs"
+      ]
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "unknown",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "Catalogue #2353 (Class A, open). Brice Dudout's 6 Nov 2026 homophonic attempt did not crack it (0.685 vs 0.655 random).",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "transcription"
+    ],
+    "attack": "ciphertext-only",
+    "tools": [
+      "Tydwerk directed left-vs-right spectral bipartite barrier detector + broken-window unigram-anchored simulated annealing (20-letter Renaissance Italian 4-gram LM)",
+      "standalone replay verifier (verify_replay.py)",
+      "tools/holdout freeze/measure/check (RFC 3161 DigiCert)"
+    ],
+    "human_role": "Viktor Kvant (ORCID 0009-0005-3886-6007, Tydwerk) directed the search, visual verification, blind cross-reader check, and submission."
+  },
+  "solution": {
+    "status": "partial",
+    "words_total": 161,
+    "words_strict_W": 140,
+    "words_W_typo": 7,
+    "words_HOLE": 14,
+    "tokens_total": 695,
+    "tokens_mapped": 683,
+    "key_entries": 47,
+    "context_inferred_entries": 0,
+    "permutation_test": {
+      "trials": 1000,
+      "seed": 2353,
+      "bpt4_real": 2.9181,
+      "bpt4_null_mean": 6.087,
+      "bpt4_null_sd": 0.15,
+      "bpt4_z": -21.13,
+      "lex_dp_real": 0.8706,
+      "lex_dp_null_mean": 0.192,
+      "lex_dp_null_sd": 0.0528,
+      "lex_dp_z": 12.84
+    },
+    "holdout_v1": {
+      "file": "verification/RESULT_v1.json",
+      "manifest_sha256": "7335421565b7806dcc1b86e38f91aa3fe207921230516c2ab58cc5f8f5353b45",
+      "rfc3161_time": "2026-12-10T18:33:29Z",
+      "metric": "lex",
+      "groups": 259,
+      "score": 0.7529,
+      "best_control": 0.344,
+      "z": 10.59,
+      "verdict": "VALIDATED"
+    }
+  }
+}
