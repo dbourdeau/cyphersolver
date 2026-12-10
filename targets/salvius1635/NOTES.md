@@ -111,7 +111,7 @@ Closed: catalogue, done 8 Dec 2026, entry 1614 narrowed to R4341 when R4338-R434
 - `4025` gloss (page 1 line 14) - read: Roo; checked: image, decode.
 - gloss over `633. p.39. 3342.` (page 1 line 15) - read: alle wåre grannar; checked: image, decode; one or two letters struck out after "alle".
 - `1974` (page 1 line 28) - read: 1974, glossed finland; checked: image, decode; the same code is glossed fiscus on lines 17 and 24.
-- `[?br:tn]` (page 1 line 10, clear text) - read: an abbreviation before "Swar", not expanded; checked: transcription only; not a cipher group.
+- `[?br:tn]` (page 1 line 10, clear text, before "Swar") - read: b with superscript letters and a colon, an abbreviation not expanded; checked: image (400 dpi, review), decode; outside the cipher, no code group involved.
 
 ## Files
 

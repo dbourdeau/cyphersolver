@@ -5823,6 +5823,14 @@
    "note": "116 rows rebuilt from the contemporary interlinear glosses on R4338 (pp. 1-2) and R4340 (p. 3): 29 letters and 4 nulls glossed, 20 letters and 8 nulls inferred from their blocks, 55 glossed codes. targets/oxenstierna1633/key.tsv."
   },
   {
+   "id": "k-salvius1635",
+   "label": "Johan Adler Salvius to Oxenstierna, 1635: whole-word nomenclator, table from the glosses of the time",
+   "kind": "rebuilt here",
+   "by": "Viktor Kvant, after Prabal Gupta's gloss table",
+   "year": 1635,
+   "note": "34 codes tabulated from the contemporary interlinear glosses on R4341 (31 transcribed by Prabal Gupta, 25 Nov 2026; the rest and the full table by Viktor Kvant, 10 Dec 2026). targets/salvius1635/key.tsv."
+  },
+  {
    "id": "k-landsberg1677",
    "label": "Key of Landsberg's letters to the Westphalian envoys at Vienna, 1677: letter-number alphabet and 101 numbered words",
    "kind": "contemporary key",
@@ -10379,6 +10387,12 @@
    "note": "rebuilt from the glosses on R4338 and R4340; applied to the unglossed R4339: 62 of 106 cipher groups, decoded, not read"
   },
   {
+   "key": "k-salvius1635",
+   "target": "salvius1635",
+   "how": "rebuilt from",
+   "note": "tabulated from the glosses over every code group of R4341: 36 of 37 groups as key and gloss give them, 1974 at line 28 glossed Finland"
+  },
+  {
    "key": "k-landsberg1677",
    "target": "landsberg1677",
    "how": "read unchanged",
@@ -12650,6 +12664,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-salvius1633"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-salvius1635"
   },
   {
    "source": "s-cyphersolver",
