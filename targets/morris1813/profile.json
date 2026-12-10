@@ -1014,6 +1014,12 @@
    "kind": "verification",
    "what": "No. 12: 0083 and 0087–0088 repeat the slips 767 for 764 in expectation and 729 for 728 in rendering. Checked the postscript, September parallel and March 1815 clerk. The whole-word conjecture here remains. Verified the 13 March tobacco duties in the Cortes minutes. See beling/letters/1814-04-04_No12/april_checks.md.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Maintainers' review of PR #1740 (round 34): word_share.py reproduced; one-digit corrections checked against the README rule and marked {+...}; in No. 27 the negative in 'lose no time' (no group in any coded copy) and the despatch number (group 1520 = seventeen, 27 from C's clear heading) kept as holes. No. 27 773/778; thirteen texts 2,579/2,610 (0.988), 31 holes.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -1026,8 +1032,8 @@
    "key extended or corrected"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "Over the thirteen texts worked: 2,610 coded words in the readings, 29 of them holes (word_share.py for the twelve letters in beling/letters/, 2,260 words and 19 holes, and the same rule by hand for frame 0039: 350 words, 10 holes). A hole is an unread group, a guessed [?word] or a word with supplied letters. The 11 Dec 2026 collation of No. 27 resolved 14 of the 62 holes recorded on 22 Nov. The two Spanish enclosures of Erving’s December dispatch resolved six more for the Cevallos note. The No. 24 clerk and the explanation of 842.145[3] resolved four further places in Nos. 18 and 24. Expanding the bracketed country name added one counted word. The manuscript and key checks for cautiously and both occurrences of actual resolved three more holes in Nos. 19 and 28. No. 17 Triplicate resolves two more on frame 0106. Two one-digit corrections in No. 14 resolve threaten and Louisianna. The postscript and the March 1815 clerk support two further one-digit corrections in No. 12. Since 22 Nov 2026 three one-digit slips seen on the film are counted as read under the one-digit rule (No. 13 sour{+ce}, vis{+it}; No. 24 {+Si}r; before that 65 holes, 0.975). Since 14 Nov 2026 the sign 370 is counted as punctuation, neither word nor hole (22 places; before that 2,631 words, 87 holes, 0.967). This is a share of words, not of groups, and it does not cover the other coded frames of the roll, which are further copies or carry a clerk's decipherment and were not worked here.",
-  "fraction_read": 0.989,
+  "fraction_read_source": "Over the thirteen texts worked: 2,610 coded words in the readings, 31 of them holes (word_share.py for the twelve letters in beling/letters/, 2,260 words and 21 holes, and the same rule by hand for frame 0039: 350 words, 10 holes). A hole is an unread group, a guessed [?word] or a word with supplied letters. The 11 Dec 2026 collation of No. 27 resolved 12 of the 62 holes recorded on 22 Nov (the contributor counted 14; at review the negative in 'lose no time', which has no group in any coded copy, stays a supplied word, and the despatch number stays a hole because the coded group 1520 gives 'seventeen' and 27 comes from C's clear heading). The two Spanish enclosures of Erving’s December dispatch resolved six more for the Cevallos note. The No. 24 clerk and the explanation of 842.145[3] resolved four further places in Nos. 18 and 24. Expanding the bracketed country name added one counted word. The manuscript and key checks for cautiously and both occurrences of actual resolved three more holes in Nos. 19 and 28. No. 17 Triplicate resolves two more on frame 0106. Two one-digit corrections in No. 14 resolve threaten and Louisianna. The postscript and the March 1815 clerk support two further one-digit corrections in No. 12. Since 22 Nov 2026 three one-digit slips seen on the film are counted as read under the one-digit rule (No. 13 sour{+ce}, vis{+it}; No. 24 {+Si}r; before that 65 holes, 0.975). Since 14 Nov 2026 the sign 370 is counted as punctuation, neither word nor hole (22 places; before that 2,631 words, 87 holes, 0.967). This is a share of words, not of groups, and it does not cover the other coded frames of the roll, which are further copies or carry a clerk's decipherment and were not worked here.",
+  "fraction_read": 0.988,
   "parts": [
    {
     "label": "Code identification: the JQA table with Morris's sixteen blocks of 100 in reverse order (block_map.tsv)",
@@ -1045,7 +1051,7 @@
     "label": "Letters of 4 and 11 April and 11 May 1814, 27 January and 24 March 1815 (PR #200)",
     "method": "read after matching with key from external sources",
     "extent": "partial",
-    "basis": "beling/letters/: word shares 0.994, 1.000, 0.975, 0.957 and 0.996 (word_share.py); two readers on the first four, one on the initial transcription of the last, with its contested words checked against the third copy in December; Woolfley (2013) quotes the two April passages"
+    "basis": "beling/letters/: word shares 0.994, 1.000, 0.975, 0.957 and 0.994 (word_share.py); two readers on the first four, one on the initial transcription of the last, with its contested words checked against the third copy in December; Woolfley (2013) quotes the two April passages"
    },
    {
     "label": "Nos. 18, 19 and 28 (20 September and 27 October 1814, 12 May 1815): no decipherment on the frames",
@@ -1468,7 +1474,7 @@
     "reading": "beling/letters/1815-03-24/reading.txt",
     "language": "en",
     "state": "read",
-    "read_share": 0.996,
+    "read_share": 0.994,
     "reading_review": {
      "grade": "A",
      "by": "integration review of PR #415 (a model reading, not a person)",
