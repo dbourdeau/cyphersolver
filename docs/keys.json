@@ -6735,6 +6735,14 @@
    "by": "Viktor Kvant, with AI agents",
    "year": 1555,
    "note": "Rebuilt from two of Baldovino's letters to Cosimo I with decipherments of the time, Mediceo 436 cc. 849r-850r with c. 851r (21 Dec 1554) and 443 c. 78r-v with c. 79r (6 Jan 1555); 49 entries, none taken from catalogue 2345; two frozen held-out tests (RFC 3161) passed."
+  },
+  {
+   "id": "k-cantersten1648",
+   "label": "Swedish chancery letter table of 1648 (Cantersten, Warsaw): numbers 1-115 for letters in periodic rows, three- and four-digit word codes (nyckel_1648.tsv)",
+   "kind": "rebuilt here",
+   "by": "Viktor Kvant, with AI agents",
+   "year": 1648,
+   "note": "Rebuilt from the chancery's interlinear gloss over the letter of 13 Oct 1648 (R0003211, I/5/17) and tested on the held-out letter of 4 Nov 1648; agrees with his 1657 Lilliecrona table on 65 of 69 frequent codes."
   }
  ],
  "links": [
@@ -11108,6 +11116,12 @@
    "target": "baldovino1555",
    "how": "read unchanged",
    "note": "the frozen key applied to catalogue 2345; codes 42 and 72 have no value"
+  },
+  {
+   "key": "k-cantersten1648",
+   "target": "cantersten1648",
+   "how": "rebuilt from",
+   "note": "the bare lines read with the table, the glossed ones from the gloss; 8 single words open"
   }
  ],
  "sources": [
