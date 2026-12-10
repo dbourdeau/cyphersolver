@@ -1,0 +1,3 @@
+The keyword is **COMPLETEVICTORY**, as in `targets/maury1864`. With A = 0 through Z = 25, subtract the key letter modulo 26 to decipher. Each telegram starts at C and advances only at a cipher letter, carrying the position across clear words, word divisions and line breaks. Where a keyed letter is missing from the sheet, the key position it used is skipped; `check.py` lists each place.
+
+Group start positions in the key (0 = C), 19 November: 0, 5, 9, and 4 for the last group (one keyed letter missing before it). 22 November, from the word lengths of the period decoded copy: 0, 9, 13, 7, 12, 2, 10, 3, 8, 12, 11, 0, 4, 6, 14, 8, 13, then 4 and 9 after the omitted groups.
