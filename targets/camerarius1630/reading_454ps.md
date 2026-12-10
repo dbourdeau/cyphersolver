@@ -19,6 +19,9 @@ therefore existing and are not claimed here.
 **Count (Daniel's rule).** 63 words: 56 in clear, 7 in cipher. Sure 60/63 = 95.2 %; sure + probable 63/63 = 100 %; nothing restored,
 nothing unresolved. Probable: foedere (ending), subsidio (71 = b not glossed, digit not clean), copiis (role of 79).
 
+**Count by cipher words (README; review 10 Dec 2026).** 4 read of 7 total cipher words (0.571): aa, 1572, 1659 and the Wilhelmi string are
+sure; the 3 probable words are holes. The clear words are not cipher and do not count.
+
 **Text.** « Ericus Laurentii is the bearer. In certain matters I await orders from His Royal Majesty, above all about the alliance with the States General, about their
 subsidy, and lastly about the troops of Count Wilhelm. »
 
