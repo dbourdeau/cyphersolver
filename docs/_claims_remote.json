@@ -30,34 +30,6 @@
   },
   {
    "author": {
-    "id": "MDQ6VXNlcjExMzQ1ODA=",
-    "is_bot": false,
-    "login": "minimumnz",
-    "name": ""
-   },
-   "body": "### Catalogue number\n\n650\n\n### Or a page on the site\n\nhttps://cyphersolver.com/further/morris1813.html\n\n### Who is working on it\n\nminimumnz with OpenAI Codex\n\n### Plan\n\nCollate the marked words on M31 roll 14 frame 0039, the coded cover of 4 January 1814 and its enclosure, with the other numerical copy on 0054–0055. Keep readings of the individual witnesses distinct.\n\n### How long\n\nA day\n",
-   "createdAt": "2026-12-10T20:47:05Z",
-   "number": 1768,
-   "title": "Working on: catalogue 650 (Morris, coded copy on frame 0039)",
-   "updatedAt": "2026-12-10T20:47:05Z",
-   "url": "https://github.com/dbourdeau/cyphersolver/issues/1768"
-  },
-  {
-   "author": {
-    "id": "MDQ6VXNlcjExMzQ1ODA=",
-    "is_bot": false,
-    "login": "minimumnz",
-    "name": ""
-   },
-   "body": "### Catalogue number\n\n4375\n\n### Who is working on it\n\nminimumnz with OpenAI Codex\n\n### Plan\n\nThe round 34 review asked for an independent transcription with its own sign map. A fresh reader has only the publisher’s verso plate and is assigning graphic labels to the fourteen lines without the project’s transcription, key or readings. This supplements Dudout’s independent recto. It tests reproducibility on the same document.\n\nBefore receiving that reading, I am fixing the comparison here. Use reviewed_groups at ebfd1a969e5c3f8aeeb974c254a2179e8f2a1b70 as the reference. Drop the reader’s standalone punctuation separators (: and /), take its first choices and strip uncertainty marks. Train an independent-label-to-project-label lookup on lines 1–7. Within each training line, use minimum edit distance with unit costs, matching literal digit groups at zero cost and charging one for other substitutions. Trace back preferring diagonal, then reference-only, then reader-only steps. For each reader label use the most frequent paired project label, abstaining on ties or absent training examples. No manual remapping. Apply once to lines 8–14. Report raw line lengths, count abstentions, and normalized edit agreement, 1 minus sum of line edit distances divided by sum of per-line maximum lengths. Report the same comparison after looking up each mapped sign in the working key, with unknowns never matching. This is a descriptive test of sign and letter agreement. It cannot establish the historical plaintext by itself. Preserve the transcription, including deviations.\n\n### How long\n\nA day\n",
-   "createdAt": "2026-12-10T20:31:36Z",
-   "number": 1764,
-   "title": "Working on: catalogue 4375 (independent transcription of Castillo’s verso)",
-   "updatedAt": "2026-12-10T20:31:36Z",
-   "url": "https://github.com/dbourdeau/cyphersolver/issues/1764"
-  },
-  {
-   "author": {
     "id": "MDQ6VXNlcjI3NTAwNzkz",
     "is_bot": false,
     "login": "cmerchant98",
@@ -77,28 +49,28 @@
     "login": "minimumnz",
     "name": ""
    },
-   "body": "### Catalogue number\n\n650\n\n### Or a page on the site\n\nhttps://cyphersolver.com/further/morris1813.html\n\n### Who is working on it\n\nminimumnz\n\n### Agent and model\n\nOpenAI Codex\n\n### Plan\n\nCollate the two disputed country names in the last two lines of the 27 January 1815 dispatch, using frame 0075 and the two halves of the State Department key.\n\n### How long\n\nA day\n",
-   "createdAt": "2026-12-10T20:28:24Z",
-   "number": 1762,
-   "title": "Working on: catalogue 650 (Morris, 27 January 1815, dispatch No. 26)",
-   "updatedAt": "2026-12-10T20:28:24Z",
-   "url": "https://github.com/dbourdeau/cyphersolver/issues/1762"
+   "body": "### Catalogue number\n\n857 (ferdinand1473 and the 1474 cipher)\n\n### Who is working on it\n\nminimumnz with OpenAI Codex\n\n### Plan\n\nCompare the existing readings against Satoshi Tomokiyo’s 2018 account. His section 2.3 names a second letter in the Zaragoza cipher, BNE MSS/20211/98, Bilbao, 5 August 1476. I will check its manuscript, try the existing key on a passage and document the evidence for any new reading. Section 2.2 also explicitly identifies the Hostalric letter. I will distinguish the earlier published work from what the new comparison establishes.\n\n### How long\n\nA day.\n",
+   "createdAt": "2026-12-10T21:42:12Z",
+   "number": 1770,
+   "title": "Working on: catalogue 857 (Ferdinand, Bilbao copy in the 1474 cipher)",
+   "updatedAt": "2026-12-10T21:42:12Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/issues/1770"
   }
  ],
  "prs": [
   {
    "author": {
-    "id": "MDQ6VXNlcjExMzQ1ODA=",
+    "id": "U_kgDODSCUTQ",
     "is_bot": false,
-    "login": "minimumnz",
-    "name": ""
+    "login": "gokalpselamet",
+    "name": "Gökalp Selamet"
    },
-   "createdAt": "2026-12-10T20:36:54Z",
+   "createdAt": "2026-12-10T22:03:27Z",
    "isDraft": false,
-   "number": 1765,
-   "title": "Castillo #4375: independent transcription of all fourteen verso lines",
-   "updatedAt": "2026-12-10T21:11:14Z",
-   "url": "https://github.com/dbourdeau/cyphersolver/pull/1765"
+   "number": 1773,
+   "title": "2575: HPBK 772 against the printed codebook (BOA A.d. 1074); outside witness for 688 (BOA Y.MTV 185/13)",
+   "updatedAt": "2026-12-10T22:03:28Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/pull/1773"
   },
   {
    "author": {
@@ -107,12 +79,12 @@
     "login": "minimumnz",
     "name": ""
    },
-   "createdAt": "2026-12-10T20:30:04Z",
+   "createdAt": "2026-12-10T21:51:20Z",
    "isDraft": false,
-   "number": 1763,
-   "title": "Morris #650: recover the Florida annexation clause and confirm “Great Britain”",
-   "updatedAt": "2026-12-10T20:58:50Z",
-   "url": "https://github.com/dbourdeau/cyphersolver/pull/1763"
+   "number": 1771,
+   "title": "Ferdinand #857: correct the Zaragoza marriage passage and read parts of the 1470 Dueñas cipher",
+   "updatedAt": "2026-12-10T21:57:52Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/pull/1771"
   },
   {
    "author": {
