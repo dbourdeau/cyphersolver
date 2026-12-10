@@ -76,7 +76,7 @@ C14 z s- 92 37 V B V y 13 / 90 91 / y 9 pi 20 A 16 o- q bu / 92 9 7 / V
 C15 17 V / B 7 B 16 r. L / 8 o- 18 17 B 9 = 12 16 8 Y R 7 16 1. 9 A
 ```
 
-About 330 signs. Repeated runs that look like words or names: `H 9 = 13 X` (C05, C07; `H 9 = 13 Y` C12),
+There are 373 positions in this block, counting the blot and excluding separators and the clear word. See the [1470 trial decode](../decryption/d56_print.md). Repeated runs that look like words or names: `H 9 = 13 X` (C05, C07; `H 9 = 13 Y` C12),
 `22 20 r. 18 19` / `20 22 r. 18 19` (C05, C07, C12), `r. 37 V` (C03, C08), `@ 9 pi` (C02, C08).
 
 Uncertain: 13/12 and 16/10 in several places; `Y`/`y`; `s`/`s-`/`o-`; `L`/`A`; which signs carry a colon.
