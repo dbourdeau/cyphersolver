@@ -59,25 +59,25 @@ chez eux; ils leur font beaucoup sonner qu'ils sont seuls en état de les secour
 les maisons, habitations d'où les hommes seront absens seront incendiées. C'est un mal, Monseigneur, auquel je
 
 ## f.149v (right edge lost)
-ne scaurois remé[dier]. Les Anglois, maîtres des eaux, sont toujours en état de [...] [ge]ner nos détachements s'ils [...] noyent nos petites force[s]
-en détail; tout le reste ne leur [co]ûteroit plus rien. Si j'avois eu des vivres, il m'auroit été fort aisé de rassembler tous les Canadi[en]s
+ne scaurois remé[dier]. Les Anglois, maîtres des eaux, sont toujours en état de [tour]ner nos détachements. S'ils [pre]noient nos petites force[s]
+en détail, tout le reste ne leur [co]ûteroit plus rien. Si j'avois eu des vivres, il m'auroit été fort aisé de rassembler tous les Canadi[en]s
 du gouvernement de Québec; leur zèle pour le service du Roy leur auroit fait [mé]priser les risques et la certitude où ils auroient été de
-la perte de leurs habitations. Notre frontière du lac Champlain ne [...] [?] [?] pas à beaucoup près [?] [?] quoique ce soit notre meilleur poste, la petite
+la perte de leurs habitations. Notre frontière du lac Champlain n'[es]t pas à beaucoup près [?] [?] [...] [?]. Quoique ce soit notre meilleur poste, la petite
 marine que nous y avons [ne] peut non seulement entrer en comparaison avec celle de l'ennemi mais même nous n'avons pas l'indispensable nécessaire [pour]
 
 ## f.150r
 la réparer. Je ne suis dans une situation moins fâcheuse pour la partie du lac Ontario: la marine angloise y domine; nos deux corvettes
-ne scauroient faire tête ni résister à ses deux frégates; l'une de nos corvettes s'est même échouée et endommagée; nous en avons une
+ne scauroient faire tête ni résister à leurs deux frégates; l'une de nos corvettes s'est même échouée et endommagée; nous en avons une
 troisième en chantier qui auroit pu nous mettre en état de disputer la supériorité sur le lac, mais nous n'avons pas un seul des articles
 qu'il faudroit pour la finir et la mettre en état de naviguer. Voilà, Monseigneur, un abrégé très exact de notre triste position.
 La faim nous presse; les Canadiens ont leur récolte à faire, mais ils ne
 
 ## f.150v (right edge lost)
 peuvent se distraire de [...] défense de la Colonie; elle va être attaquée vivement de tout côté; les Anglois ont environ quarante [mille]
-hommes; pour cela que puis-je leur [...]ser? Des bataillons dont le plus com[p]let n'est pas à moitié [...] de ce qu'il devroit être, des milices
-et des nations sauvages, ces derniers [se] lassent de notre extrême indigence; il ne faut rien moins que mes soins et leur attachement pour [...]
-faire mouvoir la plus petite des armées. L'ennemi sera infiniment supérieur à toutes nos forces réunies, bien loin d'avoir un seul
-d'excédent au nombre de nos bataillons; la plus part des [mi]liciens et sauvages n'en [...] point du dessein. Nous n'avons que dix[...]
+hommes; pour cela que puis-je leur [oppo]ser? Des bataillons dont le plus com[p]let n'est pas à moitié [...] de ce qu'il devroit être, des milices
+et des nations sauvages, ces derniers [se] lassent de notre extrême indigence; il ne faut rien moins que mes soins et leur attachement pour [les]
+faire mouvoir. La plus petite des armées [de] l'ennemi sera infiniment supérieur [à] toutes nos forces réunies. Bien loin d'avoir un seul [...]
+d'excédent au nombre de nos [com]battans; la plus part des [mi]liciens et sauvages n'en [...] point du [?dessein]. Nous n'avons que dix[...]
 [mi]lliers de poudre dans l'intérieur de [?la] Colonie; elle sera bien vi[te]
 
 ## f.151r

@@ -32,20 +32,20 @@ The English have begun landing on the north shore; they behave there as on the s
 make a marked point of paying them for the refreshments they need, in salt, brandy and other essential articles of which the Colony is
 quite bare. They give them everything cheaper than they have ever had it in time of peace. They seize the arms the people have, gently;
 they make much of being alone able to relieve their misery, but warn them at the same time that the houses and farms of men who are absent will
-be burnt. It is an evil, Monseigneur, which I cannot remedy. The English, masters of the waters, are always in a position to [...] our
-detachments if they [...] drown our small forces piecemeal; all the rest would cost them nothing. If I had had provisions it would have been
+be burnt. It is an evil, Monseigneur, which I cannot remedy. The English, masters of the waters, are always in a position to [outflank] our
+detachments. If they [took] our small forces piecemeal, the rest would cost them nothing. If I had had provisions it would have been
 easy to gather all the Canadians of the government of Québec; their zeal for the King's service would have made them despise the risks and
-the certainty of losing their farms. Our frontier on Lake Champlain [...] by far [?] although it is our best post, the little navy we have there
+the certainty of losing their farms. Our frontier on Lake Champlain [is] nowhere near [...]. Although it is our best post, the little navy we have there
 cannot even be compared with the enemy's, and we lack the indispensable necessities [to] repair it.
 
-I am in no better a situation on Lake Ontario: the English navy dominates there; our two corvettes cannot face or resist its two frigates;
+I am in no better a situation on Lake Ontario: the English navy dominates there; our two corvettes cannot face or resist their two frigates;
 one of our corvettes has even run aground and is damaged; we have a third on the stocks which could have put us in a state to dispute the
 mastery of the lake, but we have not one of the articles needed to finish it and make it fit to sail. That, Monseigneur, is a very exact
 summary of our sad position. Hunger presses us; the Canadians have their harvest to bring in, but they cannot be drawn away from [...] the
-defence of the Colony. It is going to be attacked briskly on every side; the English have about forty [thousand] men; what can I set against
+defence of the Colony. It is going to be attacked briskly on every side; the English have about forty [thousand] men; what can I [set against]
 them? Battalions of which the fullest is not half [...] what it should be, militia and Indian nations, the latter [grow] weary of our extreme destitution; it needs
-nothing less than my care and their attachment to set in motion the smallest of armies. The enemy will be infinitely superior to all our
-forces united, far from having a single man over the number of our battalions; most of the militia and Indians have no part in the design.
+nothing less than my care and their attachment to get [them] moving. The smallest of the enemy’s armies will vastly outweigh all our
+forces combined. Far from having a single [...] beyond the number of our [fighting men], most of the militia and Indigenous fighters [...] (the surviving words read “none of the design”).
 We have only ten [...] thousand pounds of powder in the interior of [?the] Colony; it will soon be [used up] if we have to use our artillery.
 
 We are no better off for provisions, although the Canadians hasten to supply all they have. General Amherst, who knows our extreme distress,
