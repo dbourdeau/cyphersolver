@@ -45,6 +45,10 @@ def main():
         print(f"other {name}:", sum(cost > 2 for cost, _ in scores))
     for word in ("primero", "quince", "fin", "fines"):
         print(word, distance(day, word))
+    print("With the second causa (575–579) also excluded:")
+    without_causa = [w for w in outside if int(w["first"]) != 575]
+    double_holdout = outside_reading(signs, without_causa, 62, 66)
+    print("Exact numbered days:", [word for cost, word in rank(double_holdout, DAYS) if cost == 0])
 
 
 if __name__ == "__main__":
