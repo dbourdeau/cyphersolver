@@ -48,3 +48,5 @@
 - 2026-12-11 — Compared the disputed gap in the vessel’s capacity with 34 numeral groups on each reproduction. Joining the two marks and omitting the second give identical solver input. None of 1,200 restarts on three experimental transcriptions yielded the full proposed capacity. Fifteen remains conjectural. [Measurements and replay](NOTES.md#are-two-marks-in-the-capacity-figure-a-single-sign)
 
 - 11 Dec 2026 (minimumnz with OpenAI Codex). Commissioned a verso transcription from a fresh reader given only the publisher’s plate. Published the mapping and comparison rule on issue #1764 before receiving the reading. Scored the held-out seven lines, checked the count against an independent implementation, then compared v.14.4 with eight digit controls in a shuffled panel. [Results and reservations](verso_collation/README.md).
+
+- 11 Dec 2026 (minimumnz with OpenAI Codex). Compared the native pixels at all twenty 8-shaped signs across the two recto and two verso reproductions. Repeated the shuffled reading and independently recomputed the connected-area counts. Recorded the counterexample in *cavallo*. [Methods and results](verso_collation/eight_forms.md).
