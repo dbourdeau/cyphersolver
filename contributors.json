@@ -2,6 +2,13 @@
  "_about": "Everyone credited on a target (profile.json outcome.credits[].who is an id here). kind: project = this project; lead = the person who runs it (shown first on the Contributors page and the landing strip, not counted from credits); person = a living or modern contributor, scholar or organisation (ranked on the Contributors page); historical = earlier scholarship whose keys or editions are used (listed, not ranked); archive = contemporary keys and decipherments, chanceries, deciphering offices; database = DECODE and similar. github: logins, for matching pull requests and issues. aliases: other spellings found in the notes. Add a contributor here before crediting them; docs/_check_profile.py rejects an unknown id.",
  "contributors": [
   {
+   "id": "taylor-editions-behn",
+   "name": "Taylor Editions, The Letters of Aphra Behn (2025)",
+   "kind": "historical",
+   "url": "https://editions.mml.ox.ac.uk/editions/behn-d5/",
+   "note": "Taylor Institution Library, University of Oxford. The digital edition credits its editor as 1092910 and identifies W. J. Cameron (1961) as the transcription base."
+  },
+  {
    "id": "allen",
    "name": "Ashton Allen",
    "kind": "person",
