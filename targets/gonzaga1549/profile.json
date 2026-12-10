@@ -378,12 +378,12 @@
   },
   {
    "id": "ph15xx-c24",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera F, Felipe II, rey de España, sfasc. II, cc. 24-25",
-   "date": "catalogued 16 Jun 1563; opens \"El Principe\", so before January 1556",
-   "year": 1551,
+   "date": "1553-06-16 per the ink date as read by Youngwoo Yoon (\"del Pardo, a xvj de junio 1553\", not seen here); catalogued 16 Jun 1563; opens \"El Principe\", so before January 1556",
+   "year": 1553,
    "country": "Spain",
-   "route": "unread place -> Milan",
+   "route": "El Pardo(?) -> Milan",
    "places": {
     "from": "Madrid",
     "to": "Milan"
@@ -395,7 +395,7 @@
     "location": [
      "none"
     ],
-    "source": "No decipherment seen."
+    "source": "No decipherment seen. The clear Spanish between the cipher passages is not transcribed."
    },
    "length": {
     "tokens": 895,
@@ -407,7 +407,7 @@
     "by": "llm from images",
     "source": "Lodovico Media Library IIIF images",
     "image_quality": "fair",
-    "notes": "Transcribed by WAINUT (folded in from targets/ferrante1549 on 14 Nov 2026). One rough blind pass (group C of the file), bleed-through, unreliable."
+    "notes": "Transcribed by WAINUT (folded in from targets/ferrante1549 on 14 Nov 2026). One rough blind pass (group C of the file), bleed-through, unreliable. Second transcription of all 30 cipher lines by Youngwoo Yoon with OpenAI ChatGPT (issue #1752, 10 Dec 2026), yoon_philip1553/transcription.txt: 874 units by the contributor's count; not checked on the images by the maintainers."
    }
   },
   {
@@ -1062,6 +1062,22 @@
    "kind": "verification",
    "what": "Maintainer review (round 9) of the 25 Jun 1546 reading (ph1546): the request of 3 Dec 2026 to count as probable the words whose signs an AI reader settled between look-alike shapes at the image (owner rule of #917) had not been applied, and the blind plate of 3 Dec covered other places. 16 words moved from sure to probable (principe x2, gente, estrangera, magestad, diligencia, sin, usado, haureys, nauarrens, nauarra, lleuarlos x2, las l. 18, entendido and deste, the last two resting on reader A alone). Now 156 of 185 words sure (84.3%), 26 probable, 1 restored, 2 unresolved. Reading B and reader A raw output not committed; the 182 of 185 agreement is unchecked.",
    "result": "partial"
+  },
+  {
+   "kind": "reading",
+   "date": "2026-12-10",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "Youngwoo Yoon (issue #1752, with OpenAI ChatGPT): fresh sign transcription of all 30 cipher lines of cc. 24r-24v, decoded with WAINUT's key and Brice Dudout's K4 (88 of 101 labels shared, none differing) plus 13 local labels; reading and translation; ink date read as 16 Jun 1553, supported by the siege of Montalcino and the Turkish fleet in the contents.",
+   "result": "partial"
+  },
+  {
+   "kind": "verification",
+   "date": "2026-12-10",
+   "what": "Maintainers' review of issue #1752: decode.py reproduces the contributor's decoder lines at all 30 lines; shared labels agree in value with wainut/key.tsv and K4; WAINUT's blind pass of the same letter is unreadable except 'Embaxador figueroa', so the reading is new; strict count 287 of 328 words (87.5%, word total an estimate). Signs and ink date not checked on the images (host refused by the session's network).",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -1143,7 +1159,7 @@
     "blocker": "not-attempted"
    },
    {
-    "item": "Philip 14 Mar 1553 and the letter catalogued 16 Jun 1563: decoded from one rough blind pass, not read here (25 Jun 1546 is now read in part, see the next gap)",
+    "item": "Philip 14 Mar 1553: decoded from one rough blind pass, not read here (25 Jun 1546 is now read in part, see the next gap)",
     "blocker": "not-attempted",
     "detail": "need a pass in a named sign set; the 14 March 1553 Spanish sheet on cc. 37r–38r supplies six reference passages for a sign-by-sign check"
    },
@@ -1165,6 +1181,11 @@
    {
     "item": "15 Jul 1549 and 11 Aug 1542 (numeric), 1 Jul 1552, cc. 131-132: other ciphers, not part of this entry (gonzaga1542, renard1549)",
     "blocker": "no-key-material"
+   },
+   {
+    "item": "The letter catalogued 16 Jun 1563 (cc. 24-25, dated 16 Jun 1553): read in part by Youngwoo Yoon, 287 of 328 words; 41 holes; signs and ink date not checked on the images by the maintainers",
+    "blocker": "workable",
+    "detail": "edl-jarvis.cultura.gov.it refused by the review session's network on 10 Dec 2026; the doubts are listed in NOTES.md, section of 10 Dec 2026"
    }
   ],
   "notes": "Read by eye with the sense in view; values were chosen knowing what would make Spanish, so the readings are not a controlled test. The validation tests that a fitted key on shuffled text does worse; it does not check single words. No person has checked a passage against the image. Since 14 Nov 2026 the entry holds two readings made apart (the project's and WAINUT's); their comparison is the first cross-check either has had, and it was done on the files, not on the images.",
@@ -1266,6 +1287,14 @@
     "role": "solution",
     "note": "25 Jun 1546 (ph1546) read in part, 156 of 185 words sure (84.3% after the maintainer's review of 4 Dec 2026; the author counted 172, 93.0%, after Brice Dudout's blind plate), from two independent readings with WAINUT's key: Fable (Anthropic API) and Claude Opus 5.5 written blind and hashed; sign corrections at the image (dudout_philip1546)",
     "date": "2026-12-03"
+   },
+   {
+    "who": "yyw0220-rgb",
+    "role": "solution",
+    "note": "Transcription, reading and translation of the letter on cc. 24-25, and its date (16 June 1553), with OpenAI ChatGPT (GPT-6).",
+    "date": "2026-12-10",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1752",
+    "covers": "the letter catalogued 16 Jun 1563 (cc. 24-25)"
    }
   ],
   "texts": [
@@ -1461,6 +1490,26 @@
      "by": "Claude Opus 5.5 (AI agent, for Brice Dudout; a model reading, not a person), as reader B, blind to reader A (Fable, Anthropic API)",
      "date": "2026-12-03",
      "note": "Read as sentences 3 Dec 2026. Both paragraphs read throughout as coherent Spanish of the 1540s; the two readings give the same word at 182 of 185 places. Read in part: 156 of 185 words sure (84.3%) after the maintainer's review of 4 Dec 2026 (the author counted 172, 93.0%, after Brice Dudout's blind letter-by-letter plate of 3 Dec 2026; 169 before the plate), counted on sure words only; 26 probable, 1 restored, 2 unresolved, each with its reason in the reading. Weakest: 'y de [lo] que' (l. 11), 'dos mil ‹infantes›', 'lo ‹havria› de veer', 'navios mancos'. Reader B had seen a summary of A's theme and eight of A's value corrections before reading."
+    }
+   },
+   {
+    "doc": "ph15xx-c24",
+    "label": "Youngwoo Yoon's reading: Philip to Ferrante Gonzaga, 16 Jun 1553 (catalogued 1563), cc. 24r-24v",
+    "transcription": "yoon_philip1553/transcription.txt",
+    "decryption": "yoon_philip1553/decryption.txt",
+    "reading": "yoon_philip1553/reading_es.md",
+    "translation": "yoon_philip1553/translation_en.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.875,
+    "cipher_words": 328,
+    "holes": 41,
+    "summary": "Philip, as prince, tells Ferrante that Figueroa's bill of 50,000 escudos for the troops in Piedmont is accepted and that, for lack of ready money in Spain, a bill of 150,000 payable in Genoa goes with don Antonio de Bivero; on Siena, the assault on Montalcino had not yet been made in May and the Turkish fleet is feared; the loss of the viceroy of Naples and of the Marquis don Pero González.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Opus 5.5 (maintainers' review)",
+     "date": "2026-12-10",
+     "note": "Coherent Spanish chancery prose throughout; one passage (F01, haziendole) does not connect; 41 holes, most of them a single tentative syllable. Read from the decryption; the signs were not checked on the images."
     }
    },
    {
