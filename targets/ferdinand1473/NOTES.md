@@ -51,8 +51,8 @@ values both are printed) -> `decryption/d64_decode.txt`. Reading `decryption/d64
 `decryption/d64_en.md`.
 
 **Content.** Ferdinand reports the troops he brings for the relief of Perpignan: his *continos* and men from
-Castile, more than 500 horse from Aragon, the Valencians (some already at Barcelona, the rest within the week),
-800 horse in all with 100 men-at-arms.
+Castile and from Aragon, more than 500 horse in all, and the Valencians (some already at Barcelona, the rest within
+the week), 800 horse in all with 100 men-at-arms.
 
 ## d73 (1474)
 
@@ -67,7 +67,7 @@ signs with the paragraph's 325 letters and re-estimates the key (`decryption/d73
 decodes with it (`decryption/d73_decode.txt`). Reading `decryption/d73_reading.md`, English
 `decryption/d73_en.md`.
 
-**Content.** Ferdinand is astonished that his sister's marriage has yet to be concluded as negotiated. He reminds his father of a promise and asks that Mossèn Santcliment be sent if anyone is to go to the king of Naples on this business. The edition gives *concluido*. K02 reads `concl{u|v}ydo` in the revised trial.
+**Content.** Ferdinand is astonished that his half-sister Juana's marriage has yet to be concluded as negotiated. He reminds his father of a promise and asks that Mossèn Santcliment be sent if anyone is to go to the king of Naples on this business. The edition gives *concluido*. K02 reads `concl{u|v}ydo` in the revised trial.
 
 ## d61 (Alcalá, 13 March 1473): a sibling in the 1473 cipher (added 14 Nov 2026, Brice Dudout's session)
 
@@ -171,6 +171,8 @@ interlinear notes); `key_1473.md`, `key_1474.md`; `dec1473.py`, `dec1474.py`, `a
 ## Checker output (29 Oct 2026)
 
 - `docs/_check_profile.py ferdinand1473`: valid (4 unknown fields: homophones per letter, nomenclator size, nulls).
+- `docs/_check_reading.py ferdinand1473`, re-run 10 Dec 2026 on the December d73 revision: d64 reading 7/8 sentences clean
+  (readable, holes 0.092); d73 reading 5/8 sentences clean (marginal, holes 0.15). October result below.
 - `docs/_check_reading.py ferdinand1473`: d64 reading 7/8 sentences clean, holes 0.11; d73 reading 3/7 sentences
   clean, holes 0.19 (probably the Catalan-Aragonese spellings *senyor*, *fechos*, *facan*, *bueltas* against
   the Spanish model; not checked). Both translated.
