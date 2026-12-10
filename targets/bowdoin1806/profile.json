@@ -132,6 +132,15 @@
    ],
    "what": "Andrew Beling: Bowdoin's retained copy in his letterbook (Bowdoin College M015.1 vol. 2, pp. 88-92), read on a library scan by two AI readers (one blind): at 11 of the 15 code places it has the words in clear, 10 of them at the same place and with the words the key gives (his Lordship 8, Lord Yarmouth 1, Lord Lauderdale 1) and 1 two words earlier in the same sentence, inside a parenthesis the copy revises; at the other 4 it has the same figures. A third AI reader, who had not built the files, read the pages again before seeing letterbook.tsv and agrees. letterbook.tsv, letterbook_check.py.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Maintainer review of PR #1665: letterbook_check.py and check.py rerun (4 places with the same figures, 11 in clear, 10 at the same place; decode unchanged); the count stays 27 read of 30 cipher words (the letterbook writes der in clear but adds no group). The scan was not seen at review. Page updated.",
+   "result": "worked"
   }
  ],
  "outcome": {

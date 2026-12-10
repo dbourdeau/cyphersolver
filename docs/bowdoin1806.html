@@ -72,12 +72,12 @@
 <p class="gl-top"><strong>At a glance</strong><span class="gl-res">External key matched &middot; partial (90% of cipher words sure, not the sign count)</span></p>
 <dl>
 <dt>The letter</dt><dd>James Bowdoin to President Thomas Jefferson, Paris, 22 August 1806: a clear letter in which three names stand in figures, fifteen times in all.</dd>
-<dt>Where</dt><dd>Library of Congress, Thomas Jefferson Papers, series 1, item mtj1.036_0745_0752, images 0748&ndash;0751. Not in the catalogue; not on DECODE. The Jefferson Papers early-access text prints the figures with no decipherment.</dd>
+<dt>Where</dt><dd>Library of Congress, Thomas Jefferson Papers, series 1, item mtj1.036_0745_0752, images 0748&ndash;0751. Not in the catalogue; not on DECODE. The Jefferson Papers early-access text prints the figures with no decipherment. Bowdoin&rsquo;s own copy is in his letterbook at Bowdoin College (Bowdoin Family Papers, M015.1 vol. 2, pp. 88&ndash;92).</dd>
 <dt>The cipher</dt><dd>The State Department&rsquo;s numerical code of 1,600 groups for words, syllables and letters, in which 1385 is <em>the</em> (Weber&rsquo;s WE028, the code Erving called &ldquo;Mr. Monroe&rsquo;s cypher&rdquo;).</dd>
 <dt>How it was read</dt><dd>With the surviving code sheet, unchanged. 890 is <em>lord</em> and 184 <em>his</em>; 1,000 shuffled tables never give both.</dd>
 <dt>What it says</dt><dd>Bowdoin sent his secretary to &ldquo;Lord Lau[der]dale&rdquo;, met &ldquo;his Lordship&rdquo; and heard of projets &ldquo;forwarded by Lord Yarmouth&rdquo;.</dd>
-<dt>Still open</dt><dd>The three holes are the syllable <em>der</em>, which Bowdoin did not write in any of the three <em>Lauderdales</em>.</dd>
-<dt>Credit</dt><dd>Andrew Beling (PR #1582), with AI agents: the groups transcribed and read with Andrew Beling&rsquo;s own transcription of the code sheet, and the shuffled-table check.</dd>
+<dt>Still open</dt><dd>The three holes are the syllable <em>der</em>, which Bowdoin did not write in any of the three <em>Lauderdales</em>. His letterbook copy writes the name in full, so the omission is in the cipher only.</dd>
+<dt>Credit</dt><dd>Andrew Beling (PR #1582), with AI agents: the groups transcribed and read with Andrew Beling&rsquo;s own transcription of the code sheet, and the shuffled-table check; Bowdoin&rsquo;s letterbook copy compared (PR #1665).</dd>
 </dl>
 </div>
 
@@ -99,6 +99,7 @@
 <h2 id="how-it-was-checked"><span class="num">03</span> How it was checked</h2>
 <ul>
 <li><strong>Images.</strong> An AI agent working for the contributor read all 13 different numbers on images 0748&ndash;0750, in eleven places; they agree with the Founders transcription. For this review images 0750&ndash;0752 were opened: 0750 agrees, 0751 has group B four more times, and 0752, the end of the letter, has no figures (also read by an AI agent). No person has checked the groups against the images.</li>
+<li><strong>Bowdoin&rsquo;s own copy.</strong> Bowdoin&rsquo;s retained copy of the letter, in his letterbook of 1806&ndash;1811 (Bowdoin College, George J. Mitchell Department of Special Collections &amp; Archives, Bowdoin Family Papers, M015.1 vol. 2, pp. 88&ndash;92), keeps the same figures at 4 of the 15 places and writes the words in clear at the other 11: &ldquo;his Lordship&rdquo; eight times and &ldquo;Lord Yarmouth&rdquo; and &ldquo;Lord Lauderdale&rdquo; once each, at the same places; the eleventh &ldquo;his Lordship&rdquo; stands two words earlier in the same sentence, inside a parenthesis the copy revises. These are the words the code sheet gives. The copy comes from Bowdoin&rsquo;s own office, so it shows what he meant rather than checking him; it is independent of the decoding, which was posted in PR #1582 before the copy was seen (an order resting on the PR&rsquo;s time and the time of the library&rsquo;s e-mail). The pages were read by AI agents working for the contributor, on a scan the library made on request; the scan is not public and was not seen at review (<code translate="no">letterbook.tsv</code>, <code translate="no">letterbook_check.py</code>).</li>
 <li><strong>The key.</strong> The code sheet is NARA M97 roll 13 frames 1056&ndash;1057, as transcribed by Andrew Beling for <a href="morris1813.html">Morris&rsquo;s letters</a>. All 13 numbers have a value there, and none was changed.</li>
 <li><strong>Control.</strong> <code translate="no">check.py</code> permutes the 1,600 readings among the codes 1,000 times and counts the tables in which 890 reads <em>lord</em> and 184 reads <em>his</em>: none does. The contributor set this rule before running the decode; that order rests on local file times. Three groups and 13 numbers are a small sample: the check says the table fits these groups far better than chance, and no more.</li>
 <li><strong>Count.</strong> 30 cipher words in 15 places, 27 read; the three holes are the missing <em>der</em>. The text has fewer than 40 cipher words, but the short-text floor allows only two holes, so the letter counts as read in part.</li>
@@ -109,9 +110,9 @@
 
 <h2 id="what-remains-open"><span class="num">05</span> What remains open</h2>
 <ul>
-<li>The syllable <em>der</em> in the three <em>Lauderdales</em> (images 0748 lines 1 and 19, 0750 lines 19&ndash;20): Bowdoin&rsquo;s omission, which no file can supply.</li>
+<li>The syllable <em>der</em> in the three <em>Lauderdales</em> (images 0748 lines 1 and 19, 0750 lines 19&ndash;20): Bowdoin&rsquo;s omission in the cipher, which no group on the leaf can supply. His letterbook copy writes &ldquo;Lord Lauderdale&rdquo; in full at the third place, which shows the name meant but adds no group, so the three stay holes.</li>
 <li>The last digit of the first A group (0748, line 1) is lost at the edge of the leaf; the other two A groups and Founders give 501.</li>
-<li>Bowdoin&rsquo;s letters to Madison of the same day, which he mentions, were not checked for the same names.</li>
+<li>Bowdoin&rsquo;s letters to Madison of the same day, which he mentions, were not checked for the same names; nor was the rest of Bowdoin&rsquo;s letterbook.</li>
 </ul>
 
 <!-- texts:start -->
@@ -191,7 +192,8 @@
 <li>Library of Congress, Thomas Jefferson Papers, series 1, <a href="https://www.loc.gov/resource/mtj1.036_0745_0752/">mtj1.036_0745_0752</a>; images <a href="https://tile.loc.gov/storage-services/master/mss/mtj/mtj1/036/0700/0748.jpg">0748</a>, <a href="https://tile.loc.gov/storage-services/master/mss/mtj/mtj1/036/0700/0749.jpg">0749</a>, <a href="https://tile.loc.gov/storage-services/master/mss/mtj/mtj1/036/0700/0750.jpg">0750</a>, <a href="https://tile.loc.gov/storage-services/master/mss/mtj/mtj1/036/0700/0751.jpg">0751</a>, <a href="https://tile.loc.gov/storage-services/master/mss/mtj/mtj1/036/0700/0752.jpg">0752</a>.</li>
 <li>Founders Online, early access, <a href="https://founders.archives.gov/documents/Jefferson/99-01-02-4192">&ldquo;To Thomas Jefferson from James Bowdoin, 22 August 1806&rdquo;</a>: the groups printed as figures.</li>
 <li>Ralph E. Weber, <em>United States Diplomatic Codes and Ciphers, 1775&ndash;1938</em> (1979), WE028; NARA M97 roll 13 frames 1056&ndash;1057, transcribed in <code translate="no">targets/morris1813/beling/key/</code>.</li>
-<li>Andrew Beling, <a href="https://github.com/dbourdeau/cyphersolver/pull/1582">PR #1582</a>, 9 December 2026.</li>
+<li>Andrew Beling, <a href="https://github.com/dbourdeau/cyphersolver/pull/1582">PR #1582</a>, 9 December 2026; Bowdoin&rsquo;s letterbook copy, <a href="https://github.com/dbourdeau/cyphersolver/pull/1665">PR #1665</a>, 10 December 2026.</li>
+<li>Bowdoin College, George J. Mitchell Department of Special Collections &amp; Archives, Bowdoin Family Papers, M015.1 (James Bowdoin III letterbook, 1806&ndash;1811), vol. 2, pp. 88&ndash;92: library scan, research copy, not public.</li>
 </ul>
 <p class="muted">Groups, decryption, reading, check script and review notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/bowdoin1806">targets/bowdoin1806/</a>.</p>
 <!-- cite:start -->
