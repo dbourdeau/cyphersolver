@@ -11,7 +11,7 @@ added at the integration of 12 Nov 2026. The state of each text, the counts and 
 The word counts and the state of each text were changed once more on 14 Nov 2026, when the sign 370 was taken as
 punctuation: the November figures are in "The sign 370 on the image (14 Nov 2026)", as amended on 22 Nov 2026 (three
 one-digit slips seen on the film: 2,609 words, 62 holes, 0.976) and on 24 Nov 2026 (No. 17 read under the short-text
-floor; "Integration of PR #901" at the end of that section). The [11 December comparison of No. 27](#no-27-compared-with-the-third-copy-11-december-2026) brought the thirteen texts to 48 holes. The [Spanish enclosures](#cevallos-and-the-spanish-enclosures-11-december-2026) reduced that to 42. [Nos. 18 and 24](#relative-and-the-commanders-in-no-24-11-december-2026) brought the count to 38 in 2,610. [Nos. 19 and 28](#the-post-office-and-actual-in-nos-19-and-28-11-december-2026) brought it to 35. The [June triplicate](#the-interlinear-copy-of-no-17-11-december-2026) brought it to 33. The [May dispatch](#two-one-digit-slips-in-no-14-11-december-2026) brings it to 31.
+floor; "Integration of PR #901" at the end of that section). The [11 December comparison of No. 27](#no-27-compared-with-the-third-copy-11-december-2026) brought the thirteen texts to 48 holes. The [Spanish enclosures](#cevallos-and-the-spanish-enclosures-11-december-2026) reduced that to 42. [Nos. 18 and 24](#relative-and-the-commanders-in-no-24-11-december-2026) brought the count to 38 in 2,610. [Nos. 19 and 28](#the-post-office-and-actual-in-nos-19-and-28-11-december-2026) brought it to 35. The [June triplicate](#the-interlinear-copy-of-no-17-11-december-2026) brought it to 33. The [May dispatch](#two-one-digit-slips-in-no-14-11-december-2026) brought it to 31. The [April duplicate and extract](#two-cipher-slips-in-no-12-11-december-2026) bring it to 29.
 Sections 1 to 6 are the record of the first contribution (27 Oct 2026), which used the table rebuilt in
 [`../jqa`](../jqa/NOTES.md) and read frame 0039 at 0.678; the reading of frame 0039 was replaced on 31 Oct 2026
 (PR #200, 0.965 of the words).
@@ -847,3 +847,7 @@ The triplicate of the 21 June 1814 dispatch, filed immediately before the duplic
 ## Two one-digit slips in No. 14 (11 December 2026)
 
 In the 11 May dispatch the key gives *thr-eat-en* after a one-digit correction of 1058. Two later dispatches repeat the marked sequence for *Louisianna* with 1527 where May has 1327. Noah’s published agreement identifies the agent for the captives at Algiers. The May count is 153/157 and the thirteen-text count is 2,579/2,610. [Manuscript lines, key test, agreement and remaining conjectures](beling/letters/1814-05-11_No14/may_checks.md).
+
+## Two cipher slips in No. 12 (11 December 2026)
+
+The two copies of the 4 April dispatch repeat 767 in *expectation* and 729 in *rendering*. The postscript supplies the intended 764. In March 1815 the clerk glossed the complete sequence with 728 as *rendering*. The whole-word reading *here* remains conjectural. The April reading is 178/179 and the thirteen texts total 2,581/2,610. The Spanish parliamentary minutes identify the 13 March tobacco vote described just before the cipher. [Figures, parallel passages and minutes](beling/letters/1814-04-04_No12/april_checks.md).
