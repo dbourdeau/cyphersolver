@@ -390,7 +390,7 @@
   {
    "id": "1815-03-24",
    "read": "read",
-   "shelfmark": "NARA RG 59, Despatches from US Ministers to Spain vol. 12, microfilm M31 roll 14 (naId 188606645), frames 0124-0125 (Copy A) and 0191-0193 (Copy B); the despatch number is unresolved (coded 'seventeen' on Copy A)",
+   "shelfmark": "NARA RG 59, Despatches from US Ministers to Spain vol. 12, microfilm M31 roll 14 (naId 188606645), frames 0124-0125 (Copy A), 0191-0193 (Copy B) and 0206-0207 (Copy C, No. 27)",
    "date": "24 March 1815",
    "year": 1815,
    "country": "United States",
@@ -403,9 +403,9 @@
    "cleartext_in_document": "interspersed",
    "plaintext": {
     "location": [
-     "none"
+     "interlinear"
     ],
-    "source": "No contemporary decipherment on the two copies used (PR #200). Catalogue 650's vetting of 3 Nov 2026 reports a further copy on frames 0206-0207, headed No. 27, with a clerk's words above the groups; it was not compared with this reading. Not found in what was read of Woolfley (2013)."
+    "source": "The contemporary interlinear decipherment on frames 0206-0207 was located by the catalogue and compared with the disputed passages of the two-copy reading on 11 Dec 2026. See beling/letters/1815-03-24/third_copy.md."
    },
    "length": {
     "tokens": 819,
@@ -602,9 +602,9 @@
  "conditions": {
   "prior_solution": {
    "exists": "partial",
-   "where": "Clerks' decipherments on other copies: No. 24 (frame 0196), No. 25 (frame 0174), the Cevallos note (frames 0169-0170), and by the catalogue's vetting the letter of 24 March 1815 (frames 0206-0207, not compared). None on the frames of Nos. 17, 18, 19 and 28 or on frame 0039, whose text has clear copies (M37 roll 2 frames 395-396; M31 roll 14 frames 0059-0060). H. L. Dufour Woolfley, A Quaker Goes to Spain (2013), quotes coded passages of 4 and 11 April 1814 (Ebook Central p. 78) and parts of Nos. 18, 19 and 24 (pp. 98-99, 100, 106); all found after the readings; the page references were not checked at integration. W. R. Manning (1925) vol. 3 searched: none found. Papers of James Monroe vol. 7 searched by Google Books snippets only (catalogue vetting, 3 Nov 2026: 20 September 1814 and 12 May 1815 not printed there as far as snippets show). American State Papers, Foreign Relations, not searched beyond two web searches on 12 Nov 2026. The Anthony Morris Family Papers at the Historical Society of Pennsylvania (2018-A) not seen. Claiborne's three letters (claiborne/): Jacob Wagner's decipherments stand between the lines and are printed in the Papers of James Madison, Secretary of State series, with the note 'State Department code; key not found' (by the contributor's record and search snippets; Founders Online was not opened); known before the work and used as the plaintext.",
+   "where": "Clerks' decipherments on other copies: No. 24 (frame 0196), No. 25 (frame 0174), the Cevallos note (frames 0169-0170), and the letter of 24 March 1815 (frames 0206-0207, compared at disputed places on 11 Dec 2026). None on the frames of Nos. 17, 18, 19 and 28 or on frame 0039, whose text has clear copies (M37 roll 2 frames 395-396; M31 roll 14 frames 0059-0060). H. L. Dufour Woolfley, A Quaker Goes to Spain (2013), quotes coded passages of 4 and 11 April 1814 (Ebook Central p. 78) and parts of Nos. 18, 19 and 24 (pp. 98-99, 100, 106); all found after the readings; the page references were not checked at integration. W. R. Manning (1925) vol. 3 searched: none found. Papers of James Monroe vol. 7 searched by Google Books snippets only (catalogue vetting, 3 Nov 2026: 20 September 1814 and 12 May 1815 not printed there as far as snippets show). American State Papers, Foreign Relations, not searched beyond two web searches on 12 Nov 2026. The Anthony Morris Family Papers at the Historical Society of Pennsylvania (2018-A) not seen. Claiborne's three letters (claiborne/): Jacob Wagner's decipherments stand between the lines and are printed in the Papers of James Madison, Secretary of State series, with the note 'State Department code; key not found' (by the contributor's record and search snippets; Founders Online was not opened); known before the work and used as the plaintext.",
    "found": "after reading",
-   "used": false
+   "used": true
   },
   "inputs": [
    "images",
@@ -970,6 +970,12 @@
    ],
    "what": "Decision by Daniel Bourdeau, 1 Dec 2026, on Andrew Beling's proposal of PR #200: ../jqa/code_table.tsv set to 251 = son (was u (universally), grade M) and 257 = speci (was soon, grade C), both grade H from the M97 roll 13 code sheet (frames 1056-1057, Beling's transcription), entered in ../jqa/overrides.tsv as well so that consolidate.py keeps them (the table is not hash-frozen; consolidate.py was not re-run because it does not reproduce the committed table exactly: five unrelated rows change form). NARA frames M97 roll 13 1056-1057 and M35 roll 3 0198 not seen: catalog.archives.gov was refused by this session's network proxy (403). morris1813_decryption.txt regenerated with decode.py, now from beling/frame39/frame0039_transcription_updated_2026-11-01.txt (the digits the reading rests on; Daniel Bourdeau asked on #200 for the decryption to match the reading) instead of the 27 Oct morris1813_transcription.txt, which is kept unchanged; decode.py now names its input file in the header. Groups with a table value: 506/554 (0.913, 27 Oct digits, old table) -> 514/557 (0.923, 1 Nov digits, new table); the 27 Oct digits with the new table stay 506/554. 1357/1351 now decode ie-fer-son, [904]-i-son, as son as (soon by the doubling hook) instead of soon or speci. Word counts unchanged: word_share.py identical before and after (the letter readings use the key sheet file, which already had 251 son, 257 speci), frame 0039 350 words, 10 holes by hand (reading not changed); all thirteen texts 2,609 words, 62 holes, 0.976. Class unchanged.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "minimumnz with OpenAI Codex compared the contemporary interlinear decipherment of No. 27 (0206-0207) with the existing A/B reading. C supplies care and confirms twelve previously inferred words. The heading gives No. 27. The word those is overinked, 1466 has no gloss and 1407 is marked cypher unintelligible. The third-copy comparison records the evidence and variants. The historical key and A/B transcriptions are unchanged.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -982,8 +988,8 @@
    "key extended or corrected"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "Over the thirteen texts worked: 2,609 coded words in the readings, 62 of them holes (word_share.py for the twelve letters in beling/letters/, 2,259 words and 52 holes, and the same rule by hand for frame 0039: 350 words, 10 holes). A hole is an unread group, a guessed [?word] or a word with supplied letters. Since 22 Nov 2026 three one-digit slips seen on the film are counted as read under the one-digit rule (No. 13 sour{+ce}, vis{+it}; No. 24 {+Si}r; before that 65 holes, 0.975). Since 14 Nov 2026 the sign 370 is counted as punctuation, neither word nor hole (22 places; before that 2,631 words, 87 holes, 0.967). This is a share of words, not of groups, and it does not cover the other coded frames of the roll, which are further copies or carry a clerk's decipherment and were not worked here.",
-  "fraction_read": 0.976,
+  "fraction_read_source": "Over the thirteen texts worked: 2,609 coded words in the readings, 48 of them holes (word_share.py for the twelve letters in beling/letters/, 2,259 words and 38 holes, and the same rule by hand for frame 0039: 350 words, 10 holes). A hole is an unread group, a guessed [?word] or a word with supplied letters. The 11 Dec 2026 collation of No. 27 resolved 14 of the 62 holes recorded on 22 Nov. Since 22 Nov 2026 three one-digit slips seen on the film are counted as read under the one-digit rule (No. 13 sour{+ce}, vis{+it}; No. 24 {+Si}r; before that 65 holes, 0.975). Since 14 Nov 2026 the sign 370 is counted as punctuation, neither word nor hole (22 places; before that 2,631 words, 87 holes, 0.967). This is a share of words, not of groups, and it does not cover the other coded frames of the roll, which are further copies or carry a clerk's decipherment and were not worked here.",
+  "fraction_read": 0.982,
   "parts": [
    {
     "label": "Code identification: the JQA table with Morris's sixteen blocks of 100 in reverse order (block_map.tsv)",
@@ -1001,7 +1007,7 @@
     "label": "Letters of 4 and 11 April and 11 May 1814, 27 January and 24 March 1815 (PR #200)",
     "method": "read after matching with key from external sources",
     "extent": "partial",
-    "basis": "beling/letters/: word shares 0.983, 1.000, 0.962, 0.957 and 0.978 (word_share.py); two readers on the first four, one on the last; Woolfley (2013) quotes the two April passages"
+    "basis": "beling/letters/: word shares 0.983, 1.000, 0.962, 0.957 and 0.996 (word_share.py); two readers on the first four, one on the initial transcription of the last, with its contested words checked against the third copy in December; Woolfley (2013) quotes the two April passages"
    },
    {
     "label": "Nos. 18, 19 and 28 (20 September and 27 October 1814, 12 May 1815): no decipherment on the frames",
@@ -1171,6 +1177,12 @@
     "role": "key corrected",
     "date": "2026-11-02",
     "note": "JQA table 251 = son, 257 = speci from the M97 code sheet (PR #200); applied by decision of Daniel Bourdeau, 1 Dec 2026"
+   },
+   {
+    "who": "minimumnz",
+    "role": "verification",
+    "date": "2026-12-11",
+    "note": "Collation with the contemporary decipherment of No. 27 on frames 0206-0207, with OpenAI Codex."
    }
   ],
   "gaps": [
@@ -1190,9 +1202,9 @@
     "detail": "the key sheet is complete for these numbers; they are slips or private usages of the writer, and each needs another occurrence or a clear copy to settle"
    },
    {
-    "item": "the despatch number of the letter of 24 March 1815, and one blotted group on frame 0111 (1310 or 1320)",
+    "item": "one blotted group on frame 0111 (1310 or 1320)",
     "blocker": "illegible",
-    "detail": "Copy A's coded number reads seventeen, Copy B's is overwritten; the catalogue's vetting reports a copy on 0206-0207 headed No. 27, not compared here"
+    "detail": "the figures cannot be distinguished on the film"
    },
    {
     "item": "Anthony Morris Family Papers, Historical Society of Pennsylvania, Collection 2018-A: copybook of letters 1813-1816",
@@ -1208,6 +1220,11 @@
     "item": "Claiborne, 24 Oct 1805: 'arrival' (980 1?0 35) and 'leather' (1?37) on T260 roll 7 image 0224",
     "blocker": "illegible",
     "detail": "the digit is a blot under Wagner's gloss; 179 riv and 1087 lea would fit"
+   },
+   {
+    "item": "No. 27 (24 March 1815): 1466, marked 1407 and the word after while",
+    "blocker": "open-codes",
+    "detail": "C leaves the first group unglossed, labels the second cypher unintelligible and has heavy ink over the proposed those. See beling/letters/1815-03-24/third_copy.md."
    }
   ],
   "texts": [
@@ -1417,13 +1434,13 @@
    },
    {
     "doc": "1815-03-24",
-    "label": "Madrid, 24 March 1815, M31 roll 14 frames 0124-0125 and 0191-0193",
+    "label": "No. 27, Madrid, 24 March 1815, M31 roll 14 frames 0124-0125, 0191-0193 and 0206-0207",
     "transcription": "beling/letters/1815-03-24/transcription.txt",
     "decryption": "beling/letters/1815-03-24/line_by_line_decode.txt",
     "reading": "beling/letters/1815-03-24/reading.txt",
     "language": "en",
     "state": "read",
-    "read_share": 0.978,
+    "read_share": 0.996,
     "reading_review": {
      "grade": "A",
      "by": "integration review of PR #415 (a model reading, not a person)",
