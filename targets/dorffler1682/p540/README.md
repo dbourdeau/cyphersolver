@@ -1,6 +1,8 @@
 # dorffler1689p540: Simon Dörffler to King Charles XI of Sweden, Warsaw, 22 July 1689, images 540 right and 541 left (catalogue 1773)
 
 > Round 32 (9 Dec 2026): filed in PR #1640 as its own folder (`dorffler1689p540`) and merged into `targets/dorffler1689/` (one key, one folder); this file is the contributor's NOTES.md, kept as written. The exchange of 223 and 225 was accepted and is now also in `dorffler1689/key_corrections.tsv`; the count and class used by the target are in `dorffler1689/NOTES.md` and `dorffler1689/profile.json`.
+>
+> 10 Dec 2026: `targets/dorffler1689/` was merged into `targets/dorffler1682/` (the maintainer's decision: one key, one folder); this folder is now `targets/dorffler1682/p540/`, and `dorffler1689/...` above and below means `dorffler1682/...` (the key files were identical and were kept once).
 
 **Status:** Read in part with the known original Riksarkivet key (`key.tsv`, transcribed by Mike German / Steps Ventures, CC BY 4.0), with two of its values exchanged (`key_corrections.tsv`: 223 *wie*, 225 *wir*). 121 cipher words: 105 as the key gives them, 8 with a one-digit slip inside a word, 8 holes. Read share 113 of 121 (0.934), under the read bar. The sense is continuous and the clerk's line has the word wanted at seven of the eight holes.
 
