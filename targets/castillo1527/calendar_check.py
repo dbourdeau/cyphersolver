@@ -1,5 +1,5 @@
 """Test the proposed landing date with sign values from outside the date clause."""
-from capacity_check import distance, normalize, outside_reading
+from capacity_check import distance, normalize, outside_reading, pattern_at, sign_evidence
 from replay import rows
 
 
@@ -49,6 +49,14 @@ def main():
     without_causa = [w for w in outside if int(w["first"]) != 575]
     double_holdout = outside_reading(signs, without_causa, 62, 66)
     print("Exact numbered days:", [word for cost, word in rank(double_holdout, DAYS) if cost == 0])
+
+    print("Recto alone, withholding both the landing date and elapsed time:")
+    recto = [w for w in outside if w["to"].startswith("179r") and
+             (int(w["last"]) < 343 or int(w["first"]) > 350) and w["status"] == "read"]
+    evidence = sign_evidence(signs, recto)
+    print("Training words:", len(recto))
+    for start, end in ((62, 66), (69, 73), (343, 350), (386, 402)):
+        print(f"{start}-{end}:", *pattern_at(signs, evidence, start, end))
 
 
 if __name__ == "__main__":
