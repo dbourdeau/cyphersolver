@@ -1,6 +1,6 @@
 # Cornelis Haga to the States General, Constantinople, 27 November 1627
 
-The extraordinary ambassador of the prince of Transylvania (63) says he has no express orders to make representations against confirmation of the peace. The prince (62) has, however, instructed him orally to advise these ministers, in conversation, to draw the matter out as long as possible.
+Ferenc Mikó, the extraordinary ambassador of the prince of Transylvania (63), says he has no express orders to make representations against confirmation of the peace. The prince (62) has, however, instructed him orally to advise these ministers, in conversation, to draw the matter out as long as possible.
 
 The administrator of Magdeburg writes to the ordinary British ambassador (52) that the prince (62) arranged this embassy partly to help prevent peace with the German emperor (43) and to work towards a settlement with Persia. But we see that things stand quite otherwise. Seeing the Turks’ contrary disposition, the Transylvanian envoy (63) is unwilling to speak openly even to the British ambassador (52) and me, for fear of offending the emperor (43).
 
