@@ -62,8 +62,8 @@ les maisons, habitations d'où les hommes seront absens seront incendiées. C'es
 ne scaurois remé[dier]. Les Anglois, maîtres des eaux, sont toujours en état de [tour]ner nos détachements. S'ils [pre]noient nos petites force[s]
 en détail, tout le reste ne leur [co]ûteroit plus rien. Si j'avois eu des vivres, il m'auroit été fort aisé de rassembler tous les Canadi[en]s
 du gouvernement de Québec; leur zèle pour le service du Roy leur auroit fait [mé]priser les risques et la certitude où ils auroient été de
-la perte de leurs habitations. Notre frontière du lac Champlain n'[es]t pas à beaucoup près [?] [?] [...] [?]. Quoique ce soit notre meilleur poste, la petite
-marine que nous y avons [ne] peut non seulement entrer en comparaison avec celle de l'ennemi mais même nous n'avons pas l'indispensable nécessaire [pour]
+la perte de leurs habitations. Notre frontière du lac Champlain n'[es]t pas à beaucoup près [?] [?] [...] [?]. Quoique ce soit notre meilleur poste, la pe[ti]te
+marine que nous y avons [ne] peut non seulement entrer en com[pa]raison avec celle de l'ennemi mais même [nous] n'avons pas l'indispensable nécessaire [pour]
 
 ## f.150r
 la réparer. Je ne suis dans une situation moins fâcheuse pour la partie du lac Ontario: la marine angloise y domine; nos deux corvettes
