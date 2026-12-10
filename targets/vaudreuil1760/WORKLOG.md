@@ -46,3 +46,5 @@
 - 11 Dec 2026 — Compared ff.148r–v with the Lévis campaign account, printed pp. 249–251. It corroborates Dumas and the Louisbourg reinforcements, gives a different ship count and places the proposed obstruction at Lake Saint-Pierre. Kept St François as written, marked the referent of alliées and the p of Cap-Rouge uncertain, and confirmed all three digits of 159 at f.148v.20. The first cargo remains open. Reconciled five earlier accepted digit corrections with the August numeric export.
 
 - 11 Dec 2026 — Confirmed Dudout’s August appeal against the April cipher and the interlined May copy. Recovered the two words omitted in the April French and confirmed 19 against the alphabetical D column. Identified the two June circulars. The August group count gains three, with 18 complete groups still open.
+
+- 11 Dec 2026 — Two separate readings of 498 at f.151v.21, including a blind eight-group plate, identify the colony as the subject of the closing conditional. The April 8 verb and the April 10 phrase confirm the proposed restorations [su] and [la]. Only the initial 5 survives before moy at the next folio break. August now has 1,364 read words and 96 holes.

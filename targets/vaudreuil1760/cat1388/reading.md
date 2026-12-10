@@ -79,7 +79,7 @@ La sûreté de cette capitale occupe beaucoup les personnes qui n'entrent point 
 ## f.60r
 ont dans ce moment les plus pressants.
 
-En effet, Monseigneur, il est bien certain que nos frontières et les postes que je veux défendre seront attaqués; il est même à craindre que la plupart succombent à la trop grande supériorité de l'ennemi; mais il est
+En effet, Monseigneur, il est bien certain que nos frontières et les postes que je veux défendre seront attaqués; il est même à craindre que la plupart succomberont à la trop grande supériorité de l'ennemi; mais il est
 de ma politique de faire de mon mieux pour les conserver: leur abandon sonneroit mal à tous égards. 1o Tous nos sauvages, ne voyant plus de François, se verroient dans la nécessité de se joindre aux Anglois; 2o ceux-ci n'étant plus
 occupés au loin, ne seroient plus assujettis à des
 
