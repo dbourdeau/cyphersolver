@@ -13,8 +13,7 @@ The [1914 edition and sign comparison](decryption/print_1914.md) identify the ma
   cipher passage (eleven lines, 310 signs, a different cipher) is read. Its plaintext is the clear paragraph at
   the foot of the same page; the key was first read from the interlinear letters, then aligned on that paragraph.
 - **d56**, MSS/20211/56 (bdh0000186631), Dueñas, 12 Nov 1470: a third cipher (numbers and signs, probably
-  syllabic) with a faint modern pencil decipherment; transcribed (`transcription/d56_transcription.md`), not
-  attacked. Not in `profile.json` documents.
+  syllabic) with a faint modern pencil decipherment. The [December trial](decryption/d56_print.md) applies Bertomeu’s numerical values and a new collation of document 35 to the fifteen recto lines. Not in `profile.json` documents.
 - **d61**, MSS/20211/61, the same to the same, Alcalá, 13 March 1473: a sibling in the 1473 cipher of /64, found
   by Brice Dudout (PR #619, 14 Nov 2026). Eighteen runs (279 signs) under interlinear notes; the 1473 key recovers
   0.68 of the note letters against at most 0.40 for shuffled keys, under the 0.85 set beforehand, so the key is
@@ -94,7 +93,7 @@ key.
 would need a better image to settle the signs. The sign transcribed `FI?` in `R10a` (decoded *barcelona*) stands
 where a struck note seems to read *cadiz* after `p 2 + h` (*cal...*), next to *marques* (the marqués de Cádiz?):
 open. /56 (1470): only 95 of its 372 transcribed signs have a value in the 1473 key (0.26, numbers 8-93 absent), so
-the key does not apply; not decoded.
+the 1473 key does not apply. The [December 1470 trial](decryption/d56_print.md) uses different values.
 
 Files: `transcription/d61_transcription.md` (runs and notes), `decryption/d61_decode.txt` (machine decode, not a
 reading), `check61/` (runs, notes, `score61.py`, result).
@@ -151,7 +150,7 @@ reading), `check61/` (runs, notes, `score61.py`, result).
 0. Compare the signs of Tomokiyo 2018, figs. 2 and 3, with the project keys; open R1183 and R1177 logged in on DECODE.
 1. Ask BNE for better images of /64 (L05 and the σ- and p-signs) and /73 (K03 and K04 double strokes, K06 initial consonant of *prometido*).
 2. Transcribe MSS/20211/98 and test it against the /73 key using doc. 111 as a check.
-3. /56 (not part of this target's reading): read its pencil decipherment on a better image and rebuild its key.
+3. /56: check the remaining glyphs against the pencil decipherment and Tomokiyo’s fig. 1. The [partial key and trial decode](decryption/d56_print.md) give word-level checks.
 
 ## Files
 

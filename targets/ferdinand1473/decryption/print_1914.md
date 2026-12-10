@@ -2,6 +2,8 @@
 
 In the Zaragoza letter Ferdinand is surprised that his sister's marriage has yet to be concluded. He asks his father to remember his promise to send Mossèn Sanct Climent if a man goes to the king of Naples on this business. The October project reading gave the opposite sense for the marriage. Antonio Paz y Meliá printed the passage in 1914. Two changes to the project's mechanical decode recover the marriage verb and can be checked in other words of the same letter.
 
+The same volume prints a fifth letter in another cipher. The [Dueñas collation and trial key](d56_print.md) compare that text directly with the 1470 transcript.
+
 ## Which manuscripts the edition prints
 
 Francisco Bautista's Appendix 2 connects the document numbers in Paz y Meliá's *El cronista Alonso de Palencia* (Madrid, 1914) to the current Biblioteca Nacional de España shelfmarks. The edition uses manuscripts from the papers of Jerónimo Zurita. Its plaintext may come from notes or clear text on the very same sheet. It supplies an earlier editorial reading, with no implication of an independent manuscript copy. [Bautista, pp. 183–186](https://ifc.dpz.es/recursos/publicaciones/38/91/06bautista.pdf#page=35)
@@ -13,7 +15,7 @@ Francisco Bautista's Appendix 2 connects the document numbers in Paz y Meliá's 
 | /73 | Zaragoza, 3 November 1474 | [70, pp. 170–171](https://upload.wikimedia.org/wikipedia/commons/6/65/El_cronista_Alonso_de_Palencia_-_bdh0000175615.pdf#page=288) | Notes 1 and 2 on p. 170 mark both ends. The next paragraph about a galley and Rome is outside the cipher. |
 | /98 | Bilbao, 5 August 1476 | [111, p. 233](https://upload.wikimedia.org/wikipedia/commons/6/65/El_cronista_Alonso_de_Palencia_-_bdh0000175615.pdf#page=351) | Note 1 marks the start immediately before Ferdinand appeals to his father's honour. No end is marked. |
 
-Tomokiyo explicitly identifies /64 in §2.2 (fig. 2) and groups /73 and /98 together in §2.3 (fig. 3). This resolves which letters he studied. A comparison of his drawn signs with the project's transcription labels remains open. [Satoshi Tomokiyo, 2018](https://www.academia.edu/37751652/Spanish_Ciphers_before_Accession_of_King_Ferdinand_1470_1479)
+Tomokiyo explicitly identifies /64 in §2.2 (fig. 2) and groups /73 and /98 together in §2.3 (fig. 3). This resolves which letters he studied. A comparison of his drawn signs with the project's transcription labels remains open. Bertomeu had already grouped /61 with /64 and /73 with /98 on pp. 211–212. She gives 2 = *c* and 9 and 11 = *o* in the latter pair. This also gives a possible explanation for the double strokes discussed below. The project separately transcribes a sign as `11` in K01, and its equivalence to `//` still needs a manuscript check. [Bertomeu, “Las cifras españolas en el siglo XV”](https://es.scribd.com/document/1049899710/Plaza-y-Valdes-Congreso-2-Cultura-de-Inteligencia-INTERIOR) [Satoshi Tomokiyo, 2018](https://www.academia.edu/37751652/Spanish_Ciphers_before_Accession_of_King_Ferdinand_1470_1479)
 
 ## Zaragoza, K02 and K06
 
