@@ -1920,6 +1920,10 @@ body.pg-person .phero{padding-bottom:1.6rem}
 .pbadges .green{border-color:color-mix(in srgb,var(--green) 55%,transparent);background:var(--green-bg)}.pbadges .green i{background:var(--green);color:var(--bg)}
 .pshare{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.8rem}
 .pshare .btn{padding:.45rem .9rem;font-size:var(--fs-sm)}
+.pbio{max-width:70ch}
+.plog{margin:1.6rem 0 0;font-size:var(--fs-sm);color:var(--muted)}
+.plog summary{cursor:pointer;color:var(--ink2)}
+.plog p{margin:.5rem 0 0;max-width:80ch;line-height:1.5}
 .pshare .btn.alt{background:transparent;color:var(--gold2);box-shadow:inset 0 0 0 1px var(--gold);border:0;cursor:pointer}
 .prank{background:var(--panel);border:1px solid var(--rule);border-radius:var(--radius);padding:1rem 1.1rem;font-family:var(--ui)}
 .prank p{margin:0}

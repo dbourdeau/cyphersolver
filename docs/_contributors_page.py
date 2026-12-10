@@ -118,7 +118,7 @@ def lead_row(c, ent, models='', last='', st=None, today=''):
 def lead_card(c, n_own, lc, n_verified):
     bits = ''.join(f'{l.lower()} &times;{n} &middot; ' for l, n in lc.items() if n)
     return (f'<article class="ccard" id="{c["id"]}">\n<h3>{name_html(c)}</h3>\n'
-            + (f'<p class="cnote">{e(c["note"])}</p>\n' if c.get('note') else '')
+            + (f'<p class="cnote">{e(PP.short_desc(c))}</p>\n' if PP.short_desc(c) else '')
             + f'<p class="ckinds">project lead &middot; {n_own} of the project&rsquo;s own targets: {bits}'
               f'besides these, {n_verified} outside solutions checked and filed &middot; '
               f'<a href="{PP.href(c["id"])}">profile &rarr;</a> &middot; <a href="writeups.html">all write-ups &rarr;</a> &middot; <a href="#project">the project&rsquo;s share</a></p>\n</article>')
@@ -163,7 +163,7 @@ def card_html(w, ent, reg, pages_by_folder, profiles):
         more = (f'<details class="cmore"><summary>{len(items) - 5} more</summary><ul>' + ''.join(items[5:]) + '</ul></details>')
         items = items[:5]
     return (f'<article class="ccard" id="{w}">\n<h3>{name_html(c)}{gh}</h3>\n'
-            + (f'<p class="cnote">{e(c["note"])}</p>\n' if c.get('note') else '')
+            + (f'<p class="cnote">{e(PP.short_desc(c))}</p>\n' if PP.short_desc(c) else '')
             + f'<p class="ckinds">{" &middot; ".join(bits)} &middot; <a href="{PP.href(w)}">profile &rarr;</a> &middot; <a href="writeups.html#by={w}">their write-ups &rarr;</a></p>\n'
             + '<ul>' + ''.join(items) + '</ul>' + more + '\n</article>')
 
@@ -486,7 +486,7 @@ def page(pages, profiles, reg, dates, version, today):
     n_overlap = len(credited & set(own))
     cards = '\n'.join([lead_card(c, len(own), lc, n_verified) for c in lead] + [card_html(w, ent, reg, pages_by_folder, profiles) for w, ent in ranked])
     builds_rows = ''.join(
-        f'<tr id="{w}"><td>{name_html(reg[w])}<span class="cmuted"> {e(reg[w].get("note", ""))}</span></td>'
+        f'<tr id="{w}"><td>{name_html(reg[w])}<span class="cmuted"> {e(PP.short_desc(reg[w]))}</span></td>'
         f'<td class="n"><a href="writeups.html#by={w}">{len(ent["targets"])}</a></td></tr>' for w, ent in builds)
     model_txt = ', '.join(f'{e(m)}' for m, _ in models.most_common(4))
     contrib_txt = (f' {len(contrib)} target{"s" if len(contrib) != 1 else ""} came wholly or partly from outside contributors '

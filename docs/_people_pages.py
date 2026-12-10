@@ -16,6 +16,23 @@ REPO = 'https://github.com/dbourdeau/cyphersolver'
 e = lambda s: html.escape(str(s), quote=True)
 MONTHS = 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split()
 
+BIO_MAX = 200
+
+
+def short_desc(c):
+    """The one line shown under a contributor's name: their bio (contributors.json), or the note when it is already short.
+    The note is the full credit log and grows with every contribution; a long note with no bio falls back to its first
+    sentence, clipped (python docs/_people_pages.py --missing-bios lists the entries that need a bio written)."""
+    if c.get('bio'): return c['bio']
+    note = (c.get('note') or '').strip()
+    if len(note) <= BIO_MAX: return note
+    first = re.split(r'(?<=[a-z0-9)])\. (?=[A-Z])', note, maxsplit=1)[0].rstrip('.')
+    return first if len(first) <= BIO_MAX else first[:BIO_MAX - 1].rsplit(' ', 1)[0] + '…'
+
+
+def missing_bios(reg):
+    return sorted(w for w, c in reg.items() if not c.get('bio') and len((c.get('note') or '').strip()) > BIO_MAX)
+
 
 def day(d, year=True):
     """'2026-11-03' -> '3 Nov 2026' (or '3 Nov')."""
@@ -372,7 +389,7 @@ def one_page(w, c, ent, ctx, shell):
   <div class="pmain">
     <div class="pid">{avatar(c, 88, "pav")}<div><h1>{e(c["name"])}</h1><p class="plinks">{links}</p></div></div>
     <p class="psum">{summ}</p>
-    {f'<p class="sub">{e(c["note"])}</p>' if c.get('note') else ''}
+    {f'<p class="sub pbio">{e(short_desc(c))}</p>' if short_desc(c) else ''}
     <a class="pmedals" href="#badges" aria-label="Their badges">{A.medal_strip(st, 6, 30)}<span class="pml">{sum(1 for b in A.badges(st) if b[2])} of {len(A.TRACKS)} badges &rarr;</span></a>
     <div class="pshare"><a class="btn alt" href="writeups.html#by={w}">Their write-ups, filtered</a><button type="button" class="btn alt" data-copy="{url}">Copy link</button><a class="btn alt" href="{e(share)}" rel="noopener">Share on X</a></div>
   </div>
@@ -397,6 +414,7 @@ def one_page(w, c, ent, ctx, shell):
 <p>Every target {"the project took on or that credits them" if lead else "their name is on"}, grouped by how its text was obtained (<a href="glossary.html">the methods</a>), oldest cipher first. The grey line under each says what the credit is for.</p>
 {worklist(ent, pages_by_folder, profiles, lead)}
 
+{f'<details class="plog"><summary>Full credit record</summary><p>{e(c["note"])}</p></details>' if (c.get('note') or '').strip() not in ('', short_desc(c)) else ''}
 <h2 id="correct">Is this you?</h2>
 <p>Credits come from each target&rsquo;s profile. If one is missing or wrong, or you want your name, link or picture shown differently, <a href="{e(issue)}" rel="noopener">open an issue</a> or write through <a href="contribute.html#email">the contact address</a>. Your picture is your GitHub avatar, shown only when your GitHub login is on record.</p>
 </main>
@@ -498,3 +516,12 @@ def build_pages(pages, profiles, reg, dates):
     for f in out.glob('*.html'):
         if f.name not in keep: f.unlink()
     return len(keep)
+
+
+if __name__ == '__main__':
+    import sys
+    if '--missing-bios' in sys.argv:
+        reg = {c['id']: c for c in json.load(open(HERE.parent / 'contributors.json', encoding='utf-8'))['contributors']}
+        miss = missing_bios(reg)
+        for w in miss: print(w)
+        print(f'result: {len(miss)} long notes without a bio')
