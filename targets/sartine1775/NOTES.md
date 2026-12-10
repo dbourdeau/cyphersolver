@@ -228,3 +228,17 @@ forms.
 - Outcome method kept: key recovered based on adjacent plaintext (period decipherments of two letters in the same code,
   in the same volume). The archive's viewer was not reachable from the review environment, so no image was seen.
 - Status set to in progress (see the head of this file).
+
+## Review (maintainer, round 33, 10 Dec 2026)
+- Integrated from PR #1684 (Andrew Beling, with AI agents). `sh scripts/run_1758.sh` reruns clean: the freeze
+  manifest matches, the DigiCert stamp reads 10 Dec 2026 04:33:42 GMT, the settled 1758 transcription, the held-out
+  result (S = 0.216 against 0.20), `key/key_v2.tsv`, both decodes, `reading_fr_v2.md` and the after-the-fact controls
+  are reproduced, and the strict count of `reading_fr_v2.md` is 1,683 of 1,858 (90.6%). The test was made after
+  27 Nov 2026 outside `tools/holdout/` (`check.py` finds no result); its order rests on the RFC 3161 stamp. The pass is
+  narrow against a mark set by judgment, as the contributor says; the comparison with the controls carries it.
+- Status stays in progress: the known-keys step is open (the after-the-fact control with five other French codes of
+  the repository is a control, not a search for this code's own key), two gaps are marked not-attempted, and four lines
+  of `## Transcription doubts` are not in the checked form. The 1758 letters are documents of this target (one code, one
+  folder); catalogue 7109 and 7110 stay in the catalogue while it is in progress, and their corrections (extent of
+  7109's runs; 7110's writer is Massiac, signed on f. 91r) are filed as proposals in
+  `research/catalogue_corrections_2026-12-07_ajbeling/catalogue_corrections.json`. Leaves not opened at review.

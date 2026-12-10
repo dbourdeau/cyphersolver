@@ -11,7 +11,6 @@
    "year": 1909,
    "country": "China",
    "route": "Liu Yulin and fellow delegates (Shanghai) -> Ministry of Foreign Affairs (Peking)",
-   "places": {"from": "Shanghai", "to": "Beijing"},
    "places": {
     "from": "Shanghai",
     "to": "Beijing"
@@ -211,10 +210,25 @@
     "key-structure hypothesis"
    ],
    "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Maintainers' review of PR #1682 (round 33): the three values of the 7150 key that differ from probable values here adopted (1026 將, 4152 現, 5893 答 for 多, 甚, 表; grade C), the nine probable values it confirms regraded C, and three transcription corrections taken on the blind readings and the 7150 key (group 27 0007 -> 0004 三; 6422 -> 6421 贊; 1215 -> 1211 大; the decode is unchanged at those places). Recounted by the read bar, with probable values as holes: 89 of 118 body groups (75.4%), read in part; the 9 Dec count of 113 of 118 had counted the 38 probable groups as read. 0240 其 stays probable; 6981 電 from the 7150 stretches re-aligned after the tests is not counted.",
+   "technique": [
+    "plaintext matching",
+    "key-structure hypothesis"
+   ],
+   "result": "partial"
   }
  ],
- "outcome": {"validation": {"date": "2026-12-09", "verdict": "not applicable", "notes": "no Chinese model in lang/; a one-part code where each group carries one character, and 75 of the 113 values are fixed by the parallel decoded telegram (item 139), not fitted, so a permutation test on a character model would not add to that check"}, 
-  "class": "read",
+ "outcome": {
+  "validation": {
+   "date": "2026-12-09",
+   "verdict": "not applicable",
+   "notes": "no Chinese model in lang/; a one-part code where each group carries one character, and 75 of the 113 values are fixed by the parallel decoded telegram (item 139), not fitted, so a permutation test on a character model would not add to that check"
+  },
+  "class": "read in part",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "The Hong book values were rebuilt from the decode of the delegates' same-day Hong telegram to Duanfang filed next to it (item 139), whose list of proposals the body repeats word for word, with the delegates' clear letter (item 143) and the docket summary for the rest, checked against the code's radical order.",
@@ -223,19 +237,20 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.958,
+  "fraction_read": 0.754,
   "fraction_read_method": "measured",
   "fraction_read_unit": "tokens",
-  "fraction_read_source": "decryption.txt: 113 of 118 body groups read (75 fixed by a parallel text, 38 probable), 5 unread.",
+  "fraction_read_source": "decryption.txt and reading.md (10 Dec 2026 review): 89 of 118 body groups read (grade C: 76 fixed by a parallel text, 10 probable values confirmed by the independent 7150 key, 3 values taken from it); 24 probable groups (grade P, context and code position) and 5 open groups are holes. The 9 Dec count, 113 of 118, counted the probable groups as read.",
   "codes_open": {
    "open": 5,
-   "total": 104,
+   "total": 103,
    "tokens_open": 5
   },
   "verification": [
    "independent clear copy",
    "key confirms",
-   "historical consistency"
+   "historical consistency",
+   "independent verification"
   ],
   "provenance": "project",
   "credits": [
@@ -267,20 +282,26 @@
     "reading": "reading.md",
     "translation": "reading.md",
     "language": "zh",
-    "state": "read",
-    "read_share": 0.958,
-    "summary": "On the last day of the International Opium Commission at Shanghai, the Chinese delegates report that nine resolutions were passed and that China's three proposals (opium dens and morphine-laced opium pills banned in the foreign settlements, joint penal statutes on morphine and syringe smuggling) were all accepted, and ask the Ministry to receive the American president, Bishop Brent, with thanks when he reaches Peking.",
+    "state": "read in part",
+    "read_share": 0.754,
+    "summary": "On the last day of the International Opium Commission at Shanghai, the Chinese delegates report that nine resolutions were passed and that China's three proposals (opium dens and morphine-laced opium pills banned in the foreign settlements, joint penal statutes on morphine and syringe smuggling) were all accepted, and ask the Ministry to receive the American president, Bishop Brent, with thanks: he is now on his way to Peking.",
     "reading_review": {
      "grade": "B",
-     "by": "Claude (AI agent, this session, also the author of the reading)",
+     "by": "Claude (AI agent, maintainers' review of 10 Dec 2026, round 33; did not build the reading)",
      "reader_kind": "model",
-     "date": "2026-12-09",
-     "note": "Read the key output as classical Chinese telegraph prose: every sentence forms and agrees with items 139 and 143 and the docket summary; five single-character holes (1424, 6981, 2133, 3720, 4749), one in a sentence each. Grade B because 38 of the 113 read groups rest on context and code position, not on a parallel text. No person has read it yet."
-    }
+     "date": "2026-12-10",
+     "note": "Re-read after the 10 Dec changes (three values from the 7150 key, three transcription corrections): every sentence forms and agrees with items 139 and 143 and the docket summary; 現將到京 ... 以答其意 reads better than the 9 Dec 甚多 ... 以表其意. Grade B: 24 of the 118 groups are probable values (holes) and 5 are open, so most sentences carry a hole. No person has read it."
+    },
+    "cipher_words": 118,
+    "holes": 29
    }
   ],
   "key_file": "key.tsv",
   "gaps": [
+   {
+    "item": "24 probable groups (grade P: context and code position; 麟 7520/7530, 稟 承 堂 憲 示, 例, 盡 力, 京 接 時, 其 意, 代 回 堂, 餘 俟 彙 案 報, 玉), not in the 7150 key; 0240 其 has no 7150 value",
+    "blocker": "open-codes"
+   },
    {
     "item": "group 1424 (after 麟等): 得, 後 or 徑 by code position",
     "blocker": "open-codes"
@@ -302,6 +323,7 @@
     "blocker": "open-codes"
    }
   ],
-  "notes": "One key (the Hong book); the plaintext comes from a different telegram in the same book. Other Hong telegrams of the delegation (items 109, 120, 122, 131 of vol. 7) remain catalogue leads."
+  "notes": "One key (the Hong book); the plaintext comes from a different telegram in the same book. Other Hong telegrams of the delegation (items 109, 120, 122, 131 of vol. 7) remain catalogue leads. Catalogue 7150 (Sheng Xuanhuai, item 108), in the same 洪 book, has its clear text in print (愚齋存稿 卷23 附 電奏補遺, 1939; Andrew Beling, issue #1683): the source of the second key in hong7150/; removed from the catalogue on 10 Dec 2026.",
+  "key_evidence": "An independent key to the same 洪 book, recovered by Andrew Beling with AI agents from catalogue 7150 (Sheng Xuanhuai, item 108) aligned with its clear text printed in 愚齋存稿 卷23 (1939), frozen and RFC 3161 time-stamped (DigiCert, 9 Dec 2026 10:18 GMT) before this target was first committed (23:34 GMT): it gives this reading for 28 of the 29 grade C groups it covers (1,000 shuffled keys at most 4) and 10 of the 14 probable groups (PR #1682, hong7150/)."
  }
 }

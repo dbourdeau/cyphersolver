@@ -345,6 +345,15 @@
    ],
    "what": "After the fact (independent check, not pre-registered): the frozen 1758 measure with five other French codes' keys from this repository on the 1758 groups scores 0.000-0.078, and with this key on four of those codes' texts 0.000-0.062; those codes' own keys score 0.10-0.41 on their own texts (scripts/control_other_codes.py). Taking the 43 doubtful groups of complete digits at their first reading raises S slightly (0.224). 232 = mer regraded probable (no 1774-1775 occurrence).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Maintainers' review of PR #1684 (round 33): scripts/run_1758.sh reruns clean (freeze manifest, DigiCert stamp 10 Dec 2026 04:33:42 GMT, held-out S = 0.216 against 0.20, key_v2, decodes, reading_fr_v2.md, controls); strict count 1,683 of 1,858 (90.6%). Status in progress kept (known-keys open, two not-attempted gaps, doubts not all in checked form); catalogue corrections for 7109 and 7110 filed as proposals.",
+   "technique": [
+    "statistical test"
+   ],
+   "result": "worked"
   }
  ],
  "outcome": {
