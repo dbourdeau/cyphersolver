@@ -6192,6 +6192,14 @@
    "note": "Recovered on the heading and lines 1-15 with the clear Polish around the cipher words as constraints, frozen with a FreeTSA timestamp and measured once on lines 16-22 (0.3704 against a best of 0.1852 for 9,999 shuffled keys); extended to the whole page by the contributor's sign-by-sign review; one cursive sign split into d (s) and ó (n) on 10 Dec 2026 (PR #1705). targets/forbes1760/key.tsv."
   },
   {
+   "id": "k-sapieha1733-warsaw",
+   "label": "French numerical alphabet with planetary symbols, Warsaw to Sapieha 1733: 23 numbers, 8 symbols unvalued (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "impossiblebearclaw with an AI model",
+   "year": 1733,
+   "note": "Recovered from the cipher of p. 197 alone (20 values), frozen with an RFC 3161 time-stamp and measured once on p. 198 (0.7033 against a best of 0.1900 for 9,999 shuffled keys, VALIDATED); a second test on the letter of 1 August fell under its bar; 95 = b, 18 = z and 22 = ll added later. targets/sapieha1733/key.tsv."
+  },
+  {
    "id": "k-timesfanny1853-clay",
    "label": "Willie and Fanny reciprocal letter key, The Times 1853-56: a-g with h-n, o-t with u-z, apostrophe doubles a letter, cipher c also l (decode.py)",
    "kind": "rebuilt here",
@@ -10620,7 +10628,13 @@
    "key": "k-forbes1760-warsaw",
    "target": "forbes1760",
    "how": "rebuilt from",
-   "note": "key recovered from lines H01 and L01-L15 with the clear Polish as a guide, frozen, and measured once on L16-L22 (z = 11.55); the 66.0% is from the reviewed edition, made after that test"
+   "note": "key recovered from lines H01 and L01-L15 with the clear Polish as a guide, frozen, and measured once on L16-L22 (z = 11.55); the 85.3% is from the edition of 10 Dec 2026 (d split in two), made after that test"
+  },
+  {
+   "key": "k-sapieha1733-warsaw",
+   "target": "sapieha1733",
+   "how": "rebuilt from",
+   "note": "key recovered from p. 197 alone and measured once on p. 198 (z = 25.97); 273 of 307 cipher words of both letters read with the completed key"
   },
   {
    "key": "k-timesfanny1853-clay",
@@ -12760,6 +12774,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-forbes1760-warsaw"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-sapieha1733-warsaw"
   },
   {
    "source": "s-cyphersolver",
