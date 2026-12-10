@@ -237,6 +237,67 @@
    ],
    "what": "Maintainer review (round 31, PR #1621): both RFC 3161 replies verified against their manifests (OpenSSL OK) and verify_freeze.py reports 0 differences; readings read as Italian and graded B; the word share 649 of 743 (0.873) found to count words resting on probable/guess-graded values and probable second values as read (about 110 tokens of probable/guess signs), so it is an upper bound. Status set to in progress.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Three settled signs that a sampled check had found probably wrong were re-read on 3x crops of the DECODE images by the lead agent and a blind helper agent (crops and sign list only): R5537 L06 sign 39 is s, not o (both; helper 88%); R5520 L01 sign 26 is the divider sl, not 1 (both lean sl; helper 60%); R5541 L19 sign 61 stays p (both; helper 75%), not e. The two corrections are in transcription_corrections.tsv; the frozen transcriptions are unchanged.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "reading",
+   "technique": [
+    "other"
+   ],
+   "what": "Strict recount (count_words_strict.py): each reading line aligned with its signs under key.json; words resting on a value graded probable or guess, or on a probable second value, or leaving out a sign with a letter value or with no value, marked [?word] and counted as holes: 584 of 743 cipher words (R5535 94/127, R5537 94/123, R5520 169/209, R5541 227/284), against 650 by the earlier count.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "technique": [
+    "language-model scoring"
+   ],
+   "what": "Check of the two probable values that also occur in the sister letter R5523 (not a held-out test: R5523's decode had been seen): with every other sign at key.json values, 2 alone = b ranks 12th of 20 letters on its 4 R5523 tokens (n, m, r ahead) and s = h after a c-sign ranks 4th (i, o, e ahead); on the four letters both rank first (internal). Neither value is promoted.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "literature search",
+   "what": "Searched for clear copies and print: no online reproduction of ASMi Potenze Estere, Roma, cart. 41-42 found (the archive's own site did not answer on 10 Dec 2026); no edition or calendar of the Milanese despatches from Rome under Calixtus III found (Pastor's Ungedruckte Akten prints others; the Carteggio degli oratori sforzeschi alla corte pontificia reaches Nicholas V); F. Senatore's guide to the Calixtus III correspondence (Revista Borja 2) not read. The 208 Sforza key records of ASMi cart. 1591, 1597 and 1598 on DECODE were not screened against family E's signs (images not reached).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Second independent check (an AI agent of ours, Claude Opus 5.5, with a blind helper agent that saw only crops and the sign list): count_words_strict.py rerun on a clean copy and R5537 checked word by word against signs and grades; two words that leave out a sign were found counted as read (R5535 'Leva«ast»nte', ast = e in key.json; R5541 'mol«8xs»te', 8xs with no value) and are now holes, giving 584 of 743. The three re-read signs agree on the image: R5537 L06 sign 39 s (helper 80%), R5520 L01 sign 26 sl (helper 60%, 1 35%), R5541 L19 sign 61 p (helper 85%). Summary points that rest on holes are marked (?).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "key from source",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Planned test A (PROTOCOL_v2, stamped 04:07:33 GMT; amendment with a shuffled-key null stamped 04:43:54 GMT, both before any sheet was opened): all 208 Sforza key records of ASMi cart. 1591, 1597 and 1598 on DECODE screened for family E's alphabet (a = o or T, e = bar with a dot above, i = infinity). None carries it; the closest sheet agrees on 2 of the 29 frozen shapes and disagrees on 3 (10,000 shuffles: maximum 2, 10% reach 2), under the marks of 8 and 15. No value is confirmed or contradicted.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "sibling key",
+   "technique": [
+    "other"
+   ],
+   "what": "Planned test B: the four unsorted letters next to these in cart. 1598 (nos. 62 and 64-66) looked at whole and enlarged for family E's alphabet; all four are in other ciphers (one dated 1452), so no held-out letter was found and nothing was decoded.",
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -273,16 +334,16 @@
   "class": "read in part",
   "key": "recovered",
   "method": "read after matching with key from external sources",
-  "method_basis": "The key is Prabal Gupta's, recovered by him from the ciphertext of the sister letter R5523; applied unchanged it passed two frozen tests on these four letters before any reading. 20 values were then added or corrected from the four letters themselves and graded (key.json post_freeze); words resting on them count as read, words with any letter supplied beyond key.json are holes.",
+  "method_basis": "The key is Prabal Gupta's, recovered by him from the ciphertext of the sister letter R5523; applied unchanged it passed two frozen tests on these four letters before any reading. 20 values were then added or corrected from the four letters themselves and graded (key.json post_freeze); words resting on a value graded probable or guess, or on a probable second value, are holes, as are words with any letter supplied beyond key.json.",
   "contribution": [
    "transcription",
    "key extended or corrected",
    "sender or date identified"
   ],
-  "fraction_read": 0.873,
+  "fraction_read": 0.786,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "read words over cipher words of reading_*.md (count_words.py, COUNTS.json): 649 of 743; holes are unread words, doubtful words and words with a supplied or changed letter",
+  "fraction_read_source": "read words over cipher words of reading_*.md by the strict count (count_words_strict.py, COUNTS_strict.json): 584 of 743; holes are unread, doubtful and supplied words (count_words.py) and the words that rest on a value graded probable or guess or on a probable second value, or that leave out a sign with a letter value or with no value (marked [?word] in the readings, listed in probable_words.tsv). The earlier count without those words (COUNTS.json) was 650 of 743, an upper bound.",
   "verification": [
    "matched control",
    "statistical test",
@@ -299,10 +360,10 @@
     "translation": "translation_R5535.md",
     "language": "it",
     "state": "read in part",
-    "read_share": 0.85,
+    "read_share": 0.74,
     "cipher_words": 127,
-    "holes": 19,
-    "summary": "the writer reports that the marquis of Ventimiglia and Antonio da Pesaro have arrived and that Antonio is pressing to have Count Jacopo Piccinino taken into the Church's pay, warns that Piccinino is eager to face the Duke's men-at-arms and that the Catalans hope to make themselves lords of Italy, and advises the Duke to stay on guard.",
+    "holes": 33,
+    "summary": "the writer reports that the marquis (?) of Ventimiglia and Antonio da Pesaro have arrived and that Antonio is pressing to have Count Jacopo Piccinino taken into the Church's pay, warns that Piccinino is eager to face the Duke's men-at-arms and that the Catalans hope to make themselves lords of Italy (?), and advises the Duke to stay on guard.",
     "reading_review": {
      "grade": "B",
      "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 31), not the author of the reading",
@@ -321,10 +382,10 @@
     "translation": "translation_R5537.md",
     "language": "it",
     "state": "read in part",
-    "read_share": 0.837,
+    "read_share": 0.764,
     "cipher_words": 123,
-    "holes": 20,
-    "summary": "the writer suggests that the Duke secretly open talks with Jacopo Piccinino, who is disappointed in his affairs, through Antonio da Pesaro, and warns him of the plots that can be laid every day against his state and his sons.",
+    "holes": 29,
+    "summary": "the writer suggests that the Duke secretly (?) open talks with Jacopo Piccinino, who is disappointed in his affairs, through Antonio (?) da Pesaro, and warns him of the frauds that can be devised (?) every day against (?) his state and his sons.",
     "reading_review": {
      "grade": "B",
      "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 31), not the author of the reading",
@@ -343,10 +404,10 @@
     "translation": "translation_R5520.md",
     "language": "it",
     "state": "read in part",
-    "read_share": 0.89,
+    "read_share": 0.809,
     "cipher_words": 209,
-    "holes": 23,
-    "summary": "the writer warns that the Pope is ruled by the Camerlengo and by the King of Aragon's secretary, who with the Venetians' consent are working to have Piccinino hired by the Church as a standing adversary of the Duke and to keep the Duke's and the Florentines' troops from moving, and advises that, if Siena comes to terms with Florence, those troops should openly feign attacks on Piccinino to expose the fraud.",
+    "holes": 40,
+    "summary": "the writer warns that the Pope is ruled (?) by the Camerlengo (?) and by the King of Aragon's secretary, who with the Venetians' consent are working to have Piccinino hired by the Church (?) as a standing adversary (?) of the Duke and to keep the Duke's and the Florentines' troops from moving, and advises that, if (?) Siena comes to terms with Florence (?), those troops should openly feign (?) attacks on Piccinino to expose the fraud.",
     "reading_review": {
      "grade": "B",
      "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 31), not the author of the reading",
@@ -365,10 +426,10 @@
     "translation": "translation_R5541.md",
     "language": "it",
     "state": "read in part",
-    "read_share": 0.887,
+    "read_share": 0.799,
     "cipher_words": 284,
-    "holes": 32,
-    "summary": "the writer reports that the Venetians at Rome resent the Duke's marriage alliance with the King of Aragon, say they will begin the war within eight months if the King lives, are seeking a pact with the King of France and passage through Savoy into Lombardy, and joke that the Duke's son Galeazzo is to go to Venice, and that the Bishop of Pavia confirms their discontent.",
+    "holes": 57,
+    "summary": "the writer reports that the Venetians at Rome resent the Duke's marriage alliance with the King of Aragon, say they will begin the war within eight (?) months if the King lives, are seeking a pact (?) with the King of France and passage through Savoy into Lombardy (?), and joke that the Duke's son Galeazzo (?) is to go to Venice, and that the Bishop (?) of Pavia confirms their discontent.",
     "reading_review": {
      "grade": "B",
      "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 31), not the author of the reading",
@@ -421,7 +482,12 @@
   ],
   "gaps": [
    {
-    "item": "94 unread or doubtful words of 743, mostly at signs with two values (s c/h, u a/h, bt s/l, q o/b, p t/o) or none (y, single shapes)",
+    "item": "66 words of 743 that rest on probable or guess values or probable second values, or leave out a sign with a letter value or none (ast, 8xs, o) (2 = b, s = h, u = h, bt = l, q = b, p = t/o, gl = r, a, B^, gam, k^, phi): [?word] in the readings",
+    "blocker": "open-codes",
+    "detail": "values fitted on these four letters only; no Sforza key sheet of ASMi cart. 1591, 1597, 1598 on DECODE carries this alphabet and the neighbouring unsorted letters are in other ciphers (10 Dec 2026, test/followup_2026-12-10/KEYSHEET_SCREEN.md); a clear copy in ASMi Potenze Estere, Roma, cart. 41-42 would still test them; see NOTES.md Remaining gaps"
+   },
+   {
+    "item": "93 unread, doubtful or supplied words, mostly at signs with no value (y, single shapes) or with a value that does not read",
     "blocker": "open-codes",
     "detail": "see NOTES.md Remaining gaps"
    },
@@ -433,9 +499,10 @@
    {
     "item": "the writer's name; the year of R5537, R5520 and R5541 (1455 inferred)",
     "blocker": "needs-physical-access",
-    "detail": "ASMi Potenze Estere, Roma, 1455; Margaroli 1992 not seen"
+    "detail": "ASMi Potenze Estere, Roma, cart. 41-42 (1454 to November 1455): no online reproduction found; no edition of the Milanese despatches from Rome under Calixtus III found"
    }
   ],
-  "notes": "Family E of catalogue 1311 / targets/sforza1598 (catalogue 2632). R5523 stays with Prabal Gupta's folder; its move here is for the maintainers."
+  "notes": "Family E of catalogue 1311 / targets/sforza1598 (catalogue 2632). R5523 stays with Prabal Gupta's folder; its move here is for the maintainers.",
+  "key_evidence": "Prabal Gupta's key of the sister letter R5523 (DECODE R5523, PR 825), recovered there from the ciphertext alone, applied unchanged in two frozen tests stamped by RFC 3161 before decoding: R5535 -2.97 and R5537 -2.67 against shuffled-key maxima of -3.85 and -3.88; R5520 -2.67 and R5541 -2.56 against -3.94 and -3.93. The values added after the tests have no evidence from outside the four letters: a check on R5523 of the two that occur there (2 = b, s = h after a c-sign) did not rank them first (test/followup_2026-12-10/). A screen of all 208 Sforza key records of ASMi cart. 1591, 1597 and 1598 on DECODE under a stamped plan found no key of this family (closest sheet 2 of 29 shapes, within shuffles), and the four unsorted letters next to these are in other ciphers (10 Dec 2026)."
  }
 }
