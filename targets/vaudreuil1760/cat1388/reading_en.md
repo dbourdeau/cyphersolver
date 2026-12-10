@@ -47,7 +47,7 @@ have at this moment the most pressing claim.
 
 Indeed, Monseigneur, it is quite certain that our frontiers and the posts I mean to defend will be attacked; it is even to be feared that most of them will succumb to the too great superiority of the enemy; but it is
 my policy to do my best to keep them: abandoning them would sound badly in every respect. 1st, all our Indians, seeing no more French, would find themselves obliged to join the English; 2nd, these, no longer occupied
-far away, would no longer be subjected to hard and painful marches, to finding expedients to ease and speed the transport of the [?] [?] [?] [?] of their army; they could unite and penetrate quickly as far as they pleased; 3rd, finally, if we had
+far away, would no longer be subjected to hard and painful marches, to finding expedients to ease and speed the transport of supplies for their army; they could unite and penetrate quickly as far as they pleased; 3rd, finally, if we had
 peace, they would find themselves at little cost in possession of the posts we should have evacuated, and consequently of the immense extent of country that depends on them.
 
 It is not the same with Québec; I greatly fear that the English have a wish to measure themselves against it and to conquer it; but 1st, it is not at all certain that they have to their liking everything they need for so important an expedition; 2nd, I must naturally believe myself assured, the King having been informed by you, Monseigneur, both of the insufficiency
@@ -57,7 +57,7 @@ with the weak forces and small means that, at present, our enemies could not arr
 Can I, Monseigneur, have more powerful reasons for wishing the arrival of [your relief] very good spring season?
 
 1st, the battalions I had the honour of asking you for;
-2nd, munitions [?] [sign ?];
+2nd, munitions, artillery [sign ?];
 3rd, provisions, essentially: this item, although placed last, occupies [and] worries the settlers and the troops in general.
 
 I make of it [sign ?], Monseigneur, my most laborious industry and my continual care; I have drawn from the Canadians even their own food;
@@ -69,6 +69,6 @@ least way left.
 
 It is all the more to be wished that you have provided, Monseigneur, for sending to the Colony a supplement to the provisions asked for by M. Bigot and by the contractor, since the greater part of our inhabitants have no grain to sow their lands.
 In whatever state I may be reduced, I shall never lack zeal or confidence in the defence of this Colony. I beg you, Monseigneur,
-to be so good as to assure His Majesty that there is no [?] [?] that I shall not overcome to prevent the English from making any progress or to make them pay very dear for it.
+to be so good as to assure His Majesty that there is no obstacle that I shall not overcome to prevent the English from making any progress or to make them pay very dear for it.
 
 *I am with very deep respect, Monseigneur, your very humble and very obedient servant, Vaudreuil.*

@@ -84,7 +84,7 @@ de ma politique de faire de mon mieux pour les conserver: leur abandon sonneroit
 occupés au loin, ne seroient plus assujettis à des
 
 ## f.60v
-marches dures et pénibles, à trouver des expédients pour faciliter et accélérer le transport des [?] [?] [?] [?] de leur armée; ils pourroient se réunir et pénétrer avec rapidité aussi avant qu'ils voudroient; 3o enfin, si nous avions
+marches dures et pénibles, à trouver des expédients pour faciliter et accélérer le transport des approvisionement de leur armée; ils pourroient se réunir et pénétrer avec rapidité aussi avant qu'ils voudroient; 3o enfin, si nous avions
 la paix, ils se trouveroient à peu de frais en possession des postes que nous aurions évacués et par conséquent de l'immense étendue de pays qui en dépendent.
 
 Il n'en est pas de même de Québec; je crains bien que les Anglois ont une envie de mesurer et de le
@@ -114,7 +114,7 @@ je ferai constamment de mon mieux, je surveillerai à tout; et ce ne sera qu'à 
 puis-je, Monseigneur, avoir des motifs plus puissants pour désirer l'arrivée de [vos secours] très bon printemps?
 
 1o Des bataillons que j'ai eu l'honneur de vous demander;
-2o des munitions [?] [signe ?];
+2o des munitions, artillerie [signe ?];
 3o des vivres, essentiellement: cet objet, quoique placé le dernier, occupe [et] inquiète les colons et les troupes en général.
 
 J'en fais [signe ?], Monseigneur, mon industrie la plus laborieuse et mes soins continuels; j'ai tiré des Canadiens jusques à leur propre nourriture;
@@ -138,7 +138,7 @@ Il est d'autant plus à désirer que vous ayez prévu, Monseigneur, à faire pas
 Dans quelque état que je puisse être réduit, je ne manquerai jamais de zèle ni de confiance pour la défense de cette Colonie. Je vous supplie, Monseigneur,
 
 ## f.66r
-de vouloir bien assurer sa Majesté qu'il n'est point [?] [?] que je ne surmonte pour empêcher les Anglois de faire aucuns progrès ou pour les leur faire acheter bien cher.
+de vouloir bien assurer sa Majesté qu'il n'est point d’obstacle que je ne surmonte pour empêcher les Anglois de faire aucuns progrès ou pour les leur faire acheter bien cher.
 
 *Je suis avec un très profond respect, Monseigneur, votre très humble et très obéissant serviteur, Vaudreuil.*
 

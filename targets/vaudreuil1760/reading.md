@@ -52,7 +52,7 @@ quelles soient, mais l'objet capital étant de conserver le coeur de la [Colonie
 
 ## f.149r
 et prêtes à saisir l'instant favorable de livrer une bataille. Les Anglois ont commencé leur débarquement au nord; ils en usent dans cette
-partie comme au sud: ils font des harangues séduisantes aux Canadiens; ils ont une affectation marquée à leur payer les
+partie comme au sud: ils font des harangues [?séduisantes] aux Canadiens; ils ont une affectation marquée à leur payer les
 rafraîchissements dont ils ont besoin, en sel, eau de vie et autres articles essentiels dont la Colonie est totalement dénuée.
 Ils leur donnent le tout à meilleur compte qu'ils ne l'ont jamais eu [en temps] de paix. Ils se saisissent avec douceur des armes qu'ils ont
 chez eux; ils leur font beaucoup sonner qu'ils sont seuls en état de les secourir dans leur misère, mais ils les préviennent en même temps que
