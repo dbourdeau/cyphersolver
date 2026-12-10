@@ -38,3 +38,5 @@
 - 10 Dec 2026, Canadian transcripts: C-2401 images 1394–1397 and C-2402 images 618–626 checked at the expected positions. Both runs pass over the target cipher dispatches. The interlined 8 May dispatch verifies the Bigot opening and records 50 beside *augmentera*, where the table would require 504. All three target uses of 50 fit *flotte*. Added credit for the earlier Casgrain link. No target groups restored.
 
 - 10 Dec 2026 — Checked Dudout’s readings at ff.60v, 63v and 66r against the manuscript and both key tables. Adopted 509 and 586 in the transcription and restored 161 = obstacle in the shared key. The August occurrence in séduisantes remains conjectural. Regenerated the April 8 numeric export from the accepted transcription.
+
+- 11 Dec 2026 — Compared all four instances of 65 235 431, checked both faces of ff.147v–148r and revisited Dudout’s proposals. Restored pressans, finira and campagne, and identified the dispatches referred to by les premières. Kept the determiner and the disputed gutter readings bracketed. Eight previously excluded complete groups now give sense.
