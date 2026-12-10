@@ -990,6 +990,12 @@
    "kind": "verification",
    "what": "Checked 1569 and 842.145[3] against the clerk on 0196. The latter gives relat + June less n (Jue = ive under I/J and U/V), also explaining the two September occurrences. The December 3 Gaceta de Madrid names Pablo Morillo and Pascual Liñan together. No. 18 has 7 holes in 308 words, No. 24 none in 131. The new word in the denominator comes from the expansion of the single bracketed guess for United States. See beling/letters/1814-12-30_No24/december_checks.md.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "Compared Nos. 19 and 28 on five frames. For cautiously, 515 (cause) minus two letters gives cau before ti-ous-ly. For actual, 1150 in October and 1151/1153 in May each differ by one digit from 1154 (val, with U/V equivalence). The bounded key and dictionary searches yield these words alone. See beling/letters/1814-10-27_No19/october_may_checks.md.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -1002,8 +1008,8 @@
    "key extended or corrected"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "Over the thirteen texts worked: 2,610 coded words in the readings, 38 of them holes (word_share.py for the twelve letters in beling/letters/, 2,260 words and 28 holes, and the same rule by hand for frame 0039: 350 words, 10 holes). A hole is an unread group, a guessed [?word] or a word with supplied letters. The 11 Dec 2026 collation of No. 27 resolved 14 of the 62 holes recorded on 22 Nov. The two Spanish enclosures of Erving’s December dispatch resolved six more for the Cevallos note. The No. 24 clerk and the explanation of 842.145[3] resolved four further places in Nos. 18 and 24. Expanding the bracketed country name added one counted word. Since 22 Nov 2026 three one-digit slips seen on the film are counted as read under the one-digit rule (No. 13 sour{+ce}, vis{+it}; No. 24 {+Si}r; before that 65 holes, 0.975). Since 14 Nov 2026 the sign 370 is counted as punctuation, neither word nor hole (22 places; before that 2,631 words, 87 holes, 0.967). This is a share of words, not of groups, and it does not cover the other coded frames of the roll, which are further copies or carry a clerk's decipherment and were not worked here.",
-  "fraction_read": 0.985,
+  "fraction_read_source": "Over the thirteen texts worked: 2,610 coded words in the readings, 35 of them holes (word_share.py for the twelve letters in beling/letters/, 2,260 words and 25 holes, and the same rule by hand for frame 0039: 350 words, 10 holes). A hole is an unread group, a guessed [?word] or a word with supplied letters. The 11 Dec 2026 collation of No. 27 resolved 14 of the 62 holes recorded on 22 Nov. The two Spanish enclosures of Erving’s December dispatch resolved six more for the Cevallos note. The No. 24 clerk and the explanation of 842.145[3] resolved four further places in Nos. 18 and 24. Expanding the bracketed country name added one counted word. The manuscript and key checks for cautiously and both occurrences of actual resolved three more holes in Nos. 19 and 28. Since 22 Nov 2026 three one-digit slips seen on the film are counted as read under the one-digit rule (No. 13 sour{+ce}, vis{+it}; No. 24 {+Si}r; before that 65 holes, 0.975). Since 14 Nov 2026 the sign 370 is counted as punctuation, neither word nor hole (22 places; before that 2,631 words, 87 holes, 0.967). This is a share of words, not of groups, and it does not cover the other coded frames of the roll, which are further copies or carry a clerk's decipherment and were not worked here.",
+  "fraction_read": 0.987,
   "parts": [
    {
     "label": "Code identification: the JQA table with Morris's sixteen blocks of 100 in reverse order (block_map.tsv)",
@@ -1027,7 +1033,7 @@
     "label": "Nos. 18, 19 and 28 (20 September and 27 October 1814, 12 May 1815): no decipherment on the frames",
     "method": "read after matching with key from external sources",
     "extent": "partial",
-    "basis": "word shares 0.977, 0.962 and 0.986 (word_share.py); all groups reproduce with an independent decoder; one reader; Woolfley (2013) quotes parts of Nos. 18 and 19"
+    "basis": "word shares 0.977, 0.981 and 1.000 (word_share.py); all groups reproduce with an independent decoder; one reader; Woolfley (2013) quotes parts of Nos. 18 and 19"
    },
    {
     "label": "Nos. 24 and 25 (30 December 1814, 6 January 1815) and the Cevallos note of 20 November 1814: a clerk's decipherment on another copy",
@@ -1196,7 +1202,7 @@
     "who": "minimumnz",
     "role": "verification",
     "date": "2026-12-11",
-    "note": "Collation with the contemporary decipherment of No. 27 on frames 0206-0207, with OpenAI Codex. Compared two Spanish copies and their period translations with the coded Cevallos note of 20 November 1814. Rechecked the No. 24 clerk, accounted for the three occurrences of relative, and identified the commanders in the Spanish army list."
+    "note": "Collation with the contemporary decipherment of No. 27 on frames 0206-0207, with OpenAI Codex. Compared two Spanish copies and their period translations with the coded Cevallos note of 20 November 1814. Rechecked the No. 24 clerk, accounted for the three occurrences of relative, and identified the commanders in the Spanish army list. Compared the October and May digits with the two halves of the surviving key."
    }
   ],
   "gaps": [
@@ -1206,12 +1212,7 @@
     "detail": "its meaning as punctuation is settled: on both halves of the code sheet (NARA M97 roll 13 frames 1056 and 1057, seen 14 Nov 2026) it is the last entry of the list of punctuation marks, and it is not counted as a word. The mark itself, a small S-like sign with a second curl under it, like a section sign, cannot be named with certainty on the bitonal film; Weber's print of WE028 was not seen"
    },
    {
-    "item": "575.1060 in No. 19 (an adverb before 'guards')",
-    "blocker": "open-codes",
-    "detail": "se with two strokes + ti; no reading established; the three copies agree"
-   },
-   {
-    "item": "words where Morris's group does not give the word wanted, read from context and counted as holes: 1569 for United States (No. 26), 131 for re (No. 18), 1457, 1040, 780.400.35 (No. 18), 209.13, 1150, 572.1101 (No. 19), 1159 (No. 17), and the inferred words of the PR #200 letters and frame 0039",
+    "item": "words where Morris's group does not give the word wanted, read from context and counted as holes: 1569 for United States (No. 26), 131 for re (No. 18), 1457, 1040, 780.400.35 (No. 18), 209.13, 572.1101 (No. 19), 1159 (No. 17), and the inferred words of the PR #200 letters and frame 0039",
     "blocker": "open-codes",
     "detail": "the key sheet is complete for these numbers; they are slips or private usages of the writer, and each needs another occurrence or a clear copy to settle"
    },
@@ -1366,7 +1367,7 @@
     "reading": "beling/letters/1814-10-27_No19/reading.txt",
     "language": "en",
     "state": "read",
-    "read_share": 0.962,
+    "read_share": 0.981,
     "summary": "After calling on the Duke de San Carlos on the 13th (page 1, in clear), Morris reports in code that the duke received him without cordiality and has not answered, and that the press and the post office are guarded against anything unfavourable to the government or to Britain and against foreign papers.",
     "reading_review": {
      "grade": "A",
@@ -1471,7 +1472,7 @@
     "reading": "beling/letters/1815-05-12_No28/reading.txt",
     "language": "en",
     "state": "read",
-    "read_share": 0.986,
+    "read_share": 1.0,
     "summary": "Things stand as on 24 March; with no communication with the government since Erving's letters he has had no talks with the secretary of state, but the result at New Orleans must have changed the court's views.",
     "reading_review": {
      "grade": "A",
