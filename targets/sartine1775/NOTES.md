@@ -1,6 +1,6 @@
 # sartine1775: Sartine to consul de La Vallée at Algiers, 26 June 1775 (catalogue 7111)
 
-Status: in progress. Read in part, about 1,694 read of 1,871 total cipher words (90.5%, review count of 9 Dec 2026, doubt-marked words counted as holes; 94.6% of the 3,078 groups have a value) with a key rebuilt from the period decipherments of the 1774 and 14 Aug 1775 letters (Andrew Beling with AI agents, PR #1614). Not written up: the read bar is not met, the held-out test of the training key missed, and sibling material in the same fonds (22PO/A/4, 1758, whose sample lines decode with this key; 22PO/A/5, 1762, a cipher with an adjacent clear text, code not checked) has not been worked, so not every gap has an outside blocker.
+Status: in progress. Read in part: 1,683 of 1,858 cipher words read (90.6%) in `reading_fr_v2.md` (10 Dec 2026), counted by the review's rule with the words resting on probable values also counted as holes (`scripts/count_words.py`); 95.4% of the 3,078 groups have a value with `key/key_v2.tsv`. The key as merged passed a pre-registered, time-stamped held-out test on the 1758 letters of the same consulate, narrowly against a pass mark set by judgment and well clear of every control (22PO/A/4, catalogue 7109, 7110; `verification/heldout_1758/`). Not written up: the read bar is not met; for the "read in part, open avenues" tier the known-keys step is still open, and the reading review and the write-up are the maintainers'. Earlier counts: review count of 9 Dec 2026, 1,694 of 1,871 (90.5%, an upper bound); the same reading with the probable-value words as holes, 1,676 of 1,871 (89.6%).
 
 Archives diplomatiques (Nantes), Consulat de France à Alger, 22PO/A/6, ff. 136r-148r, cipher ff. 138r-147v. Image links
 by folio: `sources.md`. Work of 9 Dec 2026 by AI agents of ours (Claude Opus 5.5): one agent built the reading; a second
@@ -29,6 +29,58 @@ agent, which built none of it, re-checked it and made the corrections recorded b
   with Morocco (Melilla, Peñón de Vélez, Grimaldi's letter); two armed tartanes put at La Vallée's orders, one to carry
   news, one to take his wife and daughter home if need be; strict orders to keep clear of the Spaniards.
 - `docs/_validate.py`: pass (2,913 read tokens; z 12.1 against random keys; above every shuffled refit).
+
+## The 1758 letters and the held-out test of the key (10 Dec 2026)
+- **The merged key passed a pre-registered held-out test on the 1758 letters: narrowly against the pass mark, well
+  clear of the controls.** Material: every cipher group in
+  22PO/A/4 (Archives diplomatiques, Nantes): Moras to Pérou, Versailles, 15 May 1758, ff. 75r-78v, four runs of 702
+  groups (catalogue 7109), and Massiac to Pérou, Versailles, 12 June 1758, f. 91r, 35 groups (catalogue 7110). Both
+  are the received duplicates ("Duplicata"). No period decipherment of either was found: all 196 images of the volume
+  were paged, Pascal Even's inventory lists both as "partiellement chiffré" without a transcription (it notes one for
+  Choiseul's 1762 fragment), and Plantet vol. 2 prints only the related letters to the Dey (pp. 238-242).
+- Transcription: two readers, without the key and without any decode: the lead agent (A) and a blind helper (H) that
+  saw only the images; 612 of 737 groups agree exactly with no doubt mark (0.830); the differences were settled on the
+  image without the key (`scripts/settle_1758.py`, with the reason for each). 622 groups firm, 115 doubtful, nearly all
+  on f. 75r (faded, and the scan is almost two-tone there) and the faint lines of f. 75v-76r.
+- Test (`verification/heldout_1758/`): a share-of-letters measure that credits only French words of 5+ letters spanning
+  two code values, against 1,000 value-shuffled keys and 1,000 order shuffles, bar 0.20 and above both maxima; plan,
+  key, transcription, scripts and word list hashed and the manifest stamped by DigiCert (RFC 3161, 10 Dec 2026 04:33:42
+  GMT) before any decode; run once. **S = 0.216** (621 scored groups, coverage 0.916); best value-shuffled key 0.138,
+  best order shuffle 0.117: passed, narrowly against the bar and widely against the controls. Without the 31 groups
+  seen before the plan (the catalogue's sample lines and the review's f. 75v line): S = 0.224.
+- The 0.20 mark was set on the 1775 letters the key was built from (in-sample S 0.34-0.45, control maxima 0.10-0.15),
+  before any 1758 decode, but by judgment, not by a stated rule: a mark at the midpoint between in-sample S and the
+  control maxima (about 0.23) would have been missed. The comparison with the controls carries the weight.
+- After the fact (independent check, 10 Dec 2026; not pre-registered; `scripts/control_other_codes.py`,
+  `verification/heldout_1758/CONTROLS_after_test.txt`): the keys of five other French codes of 1737-1778 in this
+  repository score 0.000-0.078 on the 1758 groups, and this key scores 0.000-0.062 on four of those codes' texts, while
+  those codes' own keys score 0.10-0.41 on their own texts. Taking the 43 doubtful groups whose digits are complete
+  at their first reading raises S slightly (0.224), so leaving them out did not help the score.
+- Read as French after the test, with `key/key_v2.tsv` (`reading_1758.md`, line by line with English). The quoted
+  words "mérite", "cacher" and "remplir" rest on values added after the test (232, 293, 307), "serai" and "bruit" on
+  probable ones (530, 190); "Algériens" is "alger" in the code, "Espagne" is "espagnol", "impression" goes against
+  387 = peu (below), and "cacher" also needs 131 where the image gives 191. Moras tells Pérou to aim at preserving the peace
+  rather than a rupture or reprisals; to pay the value of the [galiot?] in an arrangement with the shipowner; to yield
+  the 9,400 livres of the Jew Busciara's claim only at the last extremity and only if a refusal might have
+  consequences; not to give way to the greed of the Algerines; to handle proposals so that he cannot be held to them;
+  "il est très essentiel que vous ne perdiez pas de vue ce que je vous en [ai] marqué ci-devant; et je ne dois pas vous
+  [ca]cher que, indépendamment des considérations politiques, il seroit [97] de remplir les prétentions du Dey si vous
+  ne parvenez à les réduire." Massiac: "Je serai bien aise de [565] l'impression que peut avoir faite à Alger le bruit
+  de l'armement ordonné par la cour d'Espagne." Faded f. 75r lines 2-7 do not read.
+- Out-of-sample checks of earlier inferred values (all after the test): 532 = afinque (probable) reads "afin que vous ne
+  pourrez" and is regraded sure; 11 g, 39 oit, 85 so, 107 va, 253 refus, 318 o, 322 point (three times), 405 M., 641
+  dema fit; 591 = ons gives "précédons" where "précédens" is wanted (stays probable); 387 = peu (sure, three 1775
+  contexts) gives "l'[peu]pression" in Massiac's line, which wants "im": a conflict, recorded, not resolved.
+- **After the test**, 16 values were added from the 1758 contexts with every 1775 occurrence checked
+  (`key/values_after_1758.tsv`, `key/key_v2.tsv`; the merged `key/key.tsv` is unchanged): sure 308 consider, 385 tres,
+  416 vu, 293 cher (so "chercher" twice, not "songer"), 20 maniere, 424 ner, 202 f, 307 m, 627 lu; probable
+  232 mer (no 1774-1775 occurrence; regraded from sure by the independent check), 134 proposition, 599 trop, 28 les,
+  615 p, 190 bru, 530 ai. 424, 202 and 307 each have one 1775 occurrence besides the 1758 one. They fill 23 tokens of the 26 June letter (2,913 to 2,936
+  groups with a value, 95.4%). None is witnessed by a period decipherment.
+- The 26 June reading after the test (`reading_fr_v2.md`; substitutions listed in `scripts/fill_reading.py`): every
+  word resting on a value graded probable is marked `(p)` and counted as a hole (the 9 probable groups 170, 213, 317,
+  359, 591, 631, 134, 599, 28; 14 words). Strict count: 1,683 of 1,858 words (90.6%). The English
+  maintainer-requested translation, sentence by sentence: `reading_en_lines.md`.
 
 ## How the key was built
 1. Each cipher was transcribed twice blind and settled on the image: 1774 222/226 agree; 14 Aug 1165/1187 (0.981);
@@ -89,40 +141,55 @@ forms.
 - Plantet, *Correspondance des deys d'Alger* vol. 2 (1889), prints the Dey's letter of the same day and cites La
   Vallée's own letter of 26 June 1775, but not Sartine's dispatch. No edition or study printing this dispatch was found
   (web searches; Touili's inventory of AE B I 115-145 not seen).
+- The 1758 letters: consul Pérou presumably deciphered them on receipt, but no decipherment survives in 22PO/A/4.
+  Even (1988) lists both as partly ciphered, with subject abstracts; he names the writer of 12 June "Massias": the
+  signature on f. 91r gives Massiac (Claude-Louis d'Espinchal, marquis de Massiac, secretary of state for the Marine
+  from the end of May 1758, after Moras; Plantet vol. 2 pp. 241-242 prints his letter to the Dey of 5 June 1758
+  announcing it). The ministry's own outgoing-letter registers (Archives nationales, fonds Marine) were not searched;
+  a register copy of either dispatch, if one was kept, would be in clear. Daniel Bourdeau's catalogue
+  entries 7109 and 7110 (vetted 8 Dec 2026, with Codex) found them and quoted their first lines; issue #1619 (ours,
+  9 Dec 2026) decoded those lines with this key and proposed the common code. Plantet vol. 2 pp. 238-242 prints the
+  Dey's letter of 30 Nov 1757 and Moras's reply to the Dey of 15 May 1758 (the enclosure f. 79r), not the cipher
+  instructions to Pérou.
 
 ## Transcription doubts
 - 26 June f. 143r.9 group 8: 361 (both blind readers, settled) or 341 (checker); decides "Caleté…n" or "Casté…n".
 - 1774 f. 100r.1 group 1 (xx8, probably 638 = je) and f. 100r.13 group 3 (10x): unreadable digits.
 - f. 103r line 2 last word (le / lt) and line 3 under the stamp; line 14 "cec[..]t" under a smudge.
 - 26 June tokens with an undecided digit: 831 (probably 331 = ex, "exactement"), 4x8, 2x7, xxx.
+- 115 doubtful groups of 737 (1758, 22PO/A/4; marked ? in `transcriptions/1758_cipher_settled.txt`, listed in `transcriptions/1758_cipher_H_doubts.tsv`) - read: as settled, x for an unread digit; checked: image, decode, transcription; settled on the enlarged image against the second transcriber before the test, the decode read only after the test and changing none of them; most are on f. 75r lines 2-7 and f. 75v lines 8-12 (faded ink, nearly two-tone scan).
+- 191 (1758 f. 78v.2, group 10) - read: 191; checked: image, decode, transcription; both readers and the image give 191, but 131 (= ca) would give "vous cacher que", which the sentence wants; this clerk's 3 and 9 differ mainly by the top loop. Open.
+- 615 (1758 f. 75v.1, group 5) - read: 615; checked: image, decode, transcription; the first digit has the plain stem of this hand's 6 (as 196 on the same line), the second reader read 515; the decode "rupture" with 615 = p (probable) fits.
 
 ## Remaining gaps
-- 107 distinct groups (165 tokens) unread, among them 349 (in Ossun) and 442 (in Castejón); candidates: 355
-  (vaisseaux?), 521 (bli: établie, établissement, établis), 293 (doubled, "songer"; the single value open) - blocker:
-  open-codes; more cipher/clear pairs in the same code (22PO/A/4, 22PO/A/5) may give them
+- 95 distinct groups (142 tokens) unread with `key/key_v2.tsv` - blocker: open-codes; among them 349 (in Ossun) and
+  442 (in Castejón); candidates: 355 (vaisseaux?), 521 (bli: établie, établissement, établis), 188 (pai: "en [pai]er la
+  valeur" in 1758, "proposition de [paix]" in 1775); the 1758 letters are used; 22PO/A/5 (1762) may give more
 - 26 June f. 143r.9 group 8: 361 or 341 (see Transcription doubts) - blocker: illegible; the two blind readers and the
   checker disagree on the scan; images not seen at review
 - The rule of the small figures under groups is not settled - blocker: not-attempted
-- The 42 inferred values and the 34 corrections after the check each rest on one agent; no second reader yet - blocker:
-  not-attempted
-- The key used for the reading has had no held-out test of its own; only the training key was tested, and it missed -
-  blocker: not-attempted; a new pair (the 1758 or 1762 letters) would test it
+- A second reader for the 42 inferred values and the 34 corrections after the check - blocker: not-attempted; each
+  rests on one agent
+- No held-out test yet of the values added after the 1758 test - blocker: workable; neither for those
+  (`key/values_after_1758.tsv`) nor for the 12 probable values; 22PO/A/5 (1762, Choiseul's cipher with an adjacent
+  clear text) could give one
+- Two out-of-sample conflicts - blocker: open-codes; 387 = peu (three 1775 contexts) against Massiac's
+  "l'impression" (1758 f. 91r.3), and 591 = ons against "précédens" (1758 f. 77r.5)
+- 1758 f. 75r lines 2-7 and part of f. 75v - blocker: needs-physical-access; faded beyond reading on the online scan,
+  which is nearly two-tone there; the original or a better image is needed
 
 ## Escalation
-- [ ] siblings: 22PO/A/4 (catalogue 7109, 7110, 1758): three sample lines and a fourth (f. 75v, "s possible de
-  ru[615]ture ou de re", i.e. rupture with 615 unvalued, checked at review) decode with this key; not transcribed. 22PO/A/5 ff. 139r-141v
-  (Choiseul, 1762, adjacent clear text per the catalogue): not opened
+- [x] siblings: 22PO/A/4 (catalogue 7109, 7110, 1758) transcribed twice and decoded (10 Dec 2026); the merged key
+  passed a pre-registered held-out test on them; 16 values added after it. 22PO/A/5 ff. 139r-141v (Choiseul, 1762,
+  adjacent clear text per the catalogue): not opened
 - [x] clear-pages: the 14 Aug 1775 ff. 158r-159v and the loose f. 103r are the period decipherments and are used
 - [ ] known-keys: no key of the Marine/Algiers consulate series in print or on DECODE was looked for
 - [x] print: Plantet, Even's inventory, web searches; nothing prints this dispatch (Touili's inventory not seen)
 - [x] key-rebuild: 42 values inferred from context, 34 corrected by the boundary review
-- [ ] retry: to run after the siblings give new pairs
+- [x] retry: the 26 June letter re-read with the values from the 1758 letters (`reading_fr_v2.md`)
 
 ## Untried material in the same fonds
 - 22PO/A/5 ff. 139r-141v: Choiseul's 1762 cipher with an adjacent clear text (per the catalogue entry).
-- 22PO/A/4: the 1758 letters to Pérou (catalogue 7109, 7110). The catalogue's sample lines decode with this key into
-  French ("pour l'avenir et je vous", "je serai bien aise de", "l'impression que peut avoir fait"), so the code is
-  probably the same; not transcribed or tested here.
 - 22PO/A/7 (1776-78: 26 Feb 1776, 29 Apr 1776, 3 Feb 1777 partly ciphered, per Even) has no images online.
 
 ## Files
@@ -131,7 +198,13 @@ forms.
 - `key/key.tsv` (the key with sources), `key/corrections_after_check.tsv`, `key/inferred_values_graded.tsv`,
   `key/key_pairs_v1_builder.tsv` (the pairs key before the check).
 - `decryption/decode_by_line.txt` (all sources) and `decryption/decode_witnessed_by_line.txt` (witnessed values only).
-- `reading_fr.md`, `reading_en.md`.
+- `reading_fr.md`, `reading_en.md` (9 Dec 2026); `reading_fr_v2.md` and `validation_v2.tsv` (10 Dec 2026, after the
+  1758 test, probable-value words marked), `reading_en_lines.md` (sentence-by-sentence English of the v2 reading).
+- 1758: `transcriptions/1758_cipher_A.txt`, `_H.txt`, `_H_doubts.tsv`, `_settled.txt`; `key/key_v2.tsv`,
+  `key/values_after_1758.tsv`; `decryption/decode_1758_by_line.txt`, `decryption/decode_by_line_v2.txt` (26 June
+  with key_v2); `reading_1758.md`; `verification/heldout_1758/` (plan, freeze, stamp, result).
+- `scripts/run_1758.sh` rebuilds and checks every 1758 file, the test result, key_v2, the v2 decodes and reading, and
+  prints the strict word counts.
 - `verification/`: the test plan, the frozen files under their manifest paths (`frozen/`), the RFC 3161 query and
   reply, the test inputs and results; `verification/checks/`: the cold check's sample plan, hand alignment and
   comparison, and the boundary-review log. The order of plan and key rests on local file times (plan 09:05:56 GMT, key
