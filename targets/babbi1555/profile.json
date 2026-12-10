@@ -172,6 +172,74 @@
     ],
     "source": "small interlinear words of the time over some figures"
    }
+  },
+  {
+   "id": "427_48",
+   "read": "read in part",
+   "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato, 427, c. 48r",
+   "date": "[early June 1554] (filed after c. 47 of 2 Jun 1554)",
+   "year": 1554,
+   "country": "Italy",
+   "route": "Francesco Babbi (probable), Ferrara -> Cosimo I",
+   "places": {
+    "from": "Ferrara",
+    "to": "Florence"
+   },
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "length": {
+    "tokens": 540,
+    "unit": "symbols",
+    "measured": false,
+    "file": "lead2330/transcription_427_48r_pass1_blind.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "ASF PAD viewer (public), transcribed by Google Gemini for Jason Alan Merchant, 10 Dec 2026",
+    "image_quality": "good",
+    "notes": "Lead 2330. Gemini: Pass 1 blind (12 lines), Pass 2 a non-blind re-cut after decoding; only L04 checked on the image, by the contributor. Length is written figures counted by the parser of lead2330/p2dec.py on Pass 1 (not measured by _check_profile.py, which does not parse the dot notation)."
+   },
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment of the time on or beside the leaf (lead 2330 vetting, 6 Nov 2026)."
+   }
+  },
+  {
+   "id": "427_237",
+   "read": "not read",
+   "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato, 427, c. 237r",
+   "date": "[June 1554] (filed 6 Jun 1554)",
+   "year": 1554,
+   "country": "Italy",
+   "route": "Francesco Babbi (probable), Ferrara -> Cosimo I",
+   "places": {
+    "from": "Ferrara",
+    "to": "Florence"
+   },
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "length": {
+    "tokens": 890,
+    "unit": "symbols",
+    "measured": false,
+    "file": "lead2330/transcription_427_237r.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "ASF PAD viewer (public), transcribed by Google Gemini for Jason Alan Merchant, 10 Dec 2026",
+    "image_quality": "good",
+    "notes": "Lead 2330. Gemini's blind settled transcription (19 lines); seven lines checked on the image by the contributor. Length is written figures counted by the parser of lead2330/p2dec.py (not measured by _check_profile.py)."
+   },
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment of the time on or beside the leaf (lead 2330 vetting, 6 Nov 2026)."
+   }
   }
  ],
  "system": {
@@ -292,6 +360,25 @@
    ],
    "what": "Independent AI check (Claude Opus 5.5, 19:42-20:07 UTC, none of the work its own): slips re-read from the images first (fixes: a quello, di quello, merce?), 20 figures on each bare page checked (20 of 20 and 20 of 20), Corsica passage decoded by hand. Dating of 675 to 1553-55 at medium confidence.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "sibling key",
+   "technique": [
+    "beam/DP decoding",
+    "contextual inference"
+   ],
+   "what": "Issue #1650, round 35, Jason Alan Merchant (with Gemini and Claude): lead 2330, ASF MdP 427 cc. 48r and 237r (June 1554), decoded with the round-2 table plus values from his Gemini alignment of the glossed 456 c. 281r (18 q, 30 i, 40 o, 11 f, 22 z, 50 u) and word signs from the 1555 slips. Checked here: his p2dec.py reproduces the 237r decryption byte for byte, and the 48r decode re-derived from his Pass-2 cut equals his. 48r: 91 read of 101 total cipher words on his marks (90.1%), about 50% if words resting on a sign outside the frozen table count as holes; 237r: 126 of 163 (77.3%). Transcriptions not checked on the image here.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "67 = quel(lo), proposed by Jason Alan Merchant (issue #1650), checked against the repository's alignments: under 'che con quel cap.no' in align_445_368.txt L01 (20 92 93 67 52), and inside a quel/quello of the 126 slip at all four places of 67 in align_444_127.txt; 445 c. 386 L01 '[67] che scrissi hiero' fits 'quel che scrissi hieri'. The frozen tables are not changed.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -343,6 +430,41 @@
     "read_share": 0.623,
     "summary": "Talk of fifty thousand scudi and the 'impresa di Corsica', and of a man the writer watches; most likely of 1553-55 (the French-Ottoman attack on Corsica began in August 1553), misfiled under May 1551.",
     "note": "read_share is the share of words straight from the key (count_words.py), not a reading share."
+   },
+   {
+    "doc": "427_48",
+    "label": "427 c. 48r, 'Biglietto in cifra', [early June 1554] (lead 2330)",
+    "transcription": "lead2330/transcription_427_48r_pass2_cut.txt",
+    "decryption": "lead2330/decryption_427_48r.txt",
+    "reading": "lead2330/reading.md",
+    "state": "read in part",
+    "language": "it",
+    "cipher_words": 101,
+    "holes": 10,
+    "read_share": 0.901,
+    "summary": "The writer has the letter about captain Gabriello, who lives at Modena; he will not use him to get close to Achille de Lodron; Lodron, once favoured by this Duke (Ercole II), is now out of favour and under suspicion.",
+    "translation": "I have received the letter of [3^6] about that [?captain] Gabriello. He lives at Modena and not [?here], coming and going; he acts as a mouthpiece, since I would not trust myself to do it in order to get in with Signor Achille [de] Lodron. He [?here], I believe, would not fail to tell me all he knew of [Lodron's] doings. But he knows nothing, being under suspicion rather than otherwise. [7^3] used to serve [69] this Duke, who made much of him; now he no longer speaks to him at all. Still I shall not fail to speak to him to see whether I can get any service out of him, but I do not believe so. (Jason Alan Merchant's translation.)",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude Opus 5.5 (maintainer review, round 35)",
+     "date": "2026-12-10",
+     "note": "Read as sentences against the decode re-derived here from the Pass-2 cut; the reading follows the decode except at its ten marked holes. 91 read of 101 total cipher words on the contributor's marks; about 50% if every word resting on a sign outside the frozen round-2 table is counted as a hole. Transcription and added values not checked on the image."
+    },
+    "note": "Jason Alan Merchant (issue #1650), with Gemini and Claude. Decoded with the round-2 table plus untested values (18, 30, 40, 11, 22, 50 from his 456 c. 281r alignment, 9u = o) and word signs (38 non, 52 per, 53 come, 67 quel, 68 quale, 72 qua, 84 Duca, 93 con, y3 il, 23 et)."
+   },
+   {
+    "doc": "427_237",
+    "label": "427 c. 237r, letter in cipher, [June 1554] (lead 2330)",
+    "transcription": "lead2330/transcription_427_237r.txt",
+    "decryption": "lead2330/decryption_427_237r_pass2.txt",
+    "reading": "lead2330/reading.md",
+    "state": "decoded, not read",
+    "language": "it",
+    "cipher_words": 163,
+    "holes": 37,
+    "read_share": 0.773,
+    "summary": "Intelligence from Ferrara: spies set by this Duke, the restitution of something he held in this state, Sebastiano dal Bagnio, Vergilio dalla Riva, couriers three times a day to the bishop of Lodève (phrases; many restorations).",
+    "note": "Jason Alan Merchant (issue #1650). Counted here on his line-by-line reading: 37 holes of 163 words, 24 of them one-figure restorations or doubts; he gives about 90%. The raw decode needs many one-figure emendations."
    }
   ],
   "key_file": "key.tsv",
@@ -376,6 +498,18 @@
     "role": "identification",
     "note": "lead 2347 vetting: 444 c. 126 is the decipherment of c. 127",
     "date": "2026-11-06"
+   },
+   {
+    "who": "jasonm-ai",
+    "role": "solution",
+    "note": "Jason Alan Merchant, with Google Gemini and Anthropic Claude: lead 2330 (427 cc. 48r, 237r) decoded in the round-2 table with added values; 67 = quel; the 456 c. 281r addendum (issue #1650)",
+    "date": "2026-12-10"
+   },
+   {
+    "who": "jasonm-ai",
+    "role": "transcription",
+    "note": "Jason Alan Merchant, with Google Gemini: 427 cc. 48r and 237r, and the 456 c. 281r alignment",
+    "date": "2026-12-10"
    }
   ],
   "gaps": [
@@ -393,6 +527,11 @@
     "item": "402 A c. 675: the date",
     "blocker": "no-key-material",
     "detail": "rests on two decoded phrases; no outside source found"
+   },
+   {
+    "item": "lead 2330, 427 cc. 48r and 237r: open signs, added values outside the frozen table, 37 holes on 237r",
+    "blocker": "workable",
+    "detail": "A third frozen round with 67 = quel, 18 = q and the 281r values, tested on a glossed page not used to build it; an image check of the Gemini transcriptions (the PAD images are public; only this session's network refused the archive host)."
    }
   ]
  }
