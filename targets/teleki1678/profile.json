@@ -103,9 +103,9 @@
     "models": [
       "Google Gemini"
     ],
-    "sessions": 7,
+    "sessions": 8,
     "first_date": "2026-12-07",
-    "last_date": "2026-12-09"
+    "last_date": "2026-12-10"
   },
   "solution": [
     {
@@ -204,6 +204,12 @@
       "kind": "verification",
       "what": "Project review of PR #1633 (round 32). verify_2218.py, _check_profile, _replay --check (0 unmarked), tools/holdout/check.py (H15 only), _validate (pass, z 41.4) all pass; the v4 RFC 3161 stamp verifies (DigiCert, 2026-12-09 18:05:17 UTC) and its hashes match; nothing measured against v4. jő/ző as K1 10/20 with a mark on the 0 (ü, ö) accepted from the crop of Gergely pp. 9-10 and p. 27. p. 88 crop confirms the restored 9-group H15 run; the p. 20 crop does not show the restored K1 line end. Read share recounted 427/654 = 0.653 (v10_relabel.measure); _check_reading 0.038. The needs-physical-access gap over all 227 holes relabelled workable (it includes the open codes and bracketed letters not shown to be typesetter slips). Outcome unchanged: read in part, in progress.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "verification",
+      "what": "Contributor stage 12 (post-#1662, impossiblebearclaw): replaced p20_p88_restored_runs.png Panel A with a full-width margin-to-margin crop of Gergely (1926) p. 20 (x=0.00..1.00, y=0.760..0.870) visibly showing the restored K1 line end 42. 40. 23. 40. 43. 43. 40. above the full-width p. 88 H15 panel; audited Hegedus (2020) NyelvVilag 23 colophon (ISSN 1786-0636) and BGE Publikaciotar eprint 1711 (in copyright 2020, no open image licence) versus Public Domain Gergely (1926), removed hegedus2020_p66_key.png from reports/audit_crops_k1_slips/, replaced it with a plain-text H15 table summary in NOTES.md, and refreshed SHA256SUMS.txt (excluding living files NOTES.md and profile.json per #1662).",
+      "result": "worked"
     }
   ],
   "outcome": {
