@@ -35,8 +35,8 @@ they make much of being alone able to relieve their misery, but warn them at the
 be burnt. It is an evil, Monseigneur, which I cannot remedy. The English, masters of the waters, are always in a position to [outflank] our
 detachments. If they [took] our small forces piecemeal, the rest would cost them nothing. If I had had provisions it would have been
 easy to gather all the Canadians of the government of Québec; their zeal for the King's service would have made them despise the risks and
-the certainty of losing their farms. Our frontier on Lake Champlain [is] nowhere near [...]. Although it is our best post, the little navy we have there
-cannot even be compared with the enemy's, and we lack the indispensable necessities [to] repair it.
+the certainty of losing their farms. Our frontier on Lake Champlain [is] nowhere near [...]. Although it is our best post, our [small] naval force there
+cannot even [compare] with the enemy’s, and [we] lack the essentials [to] repair it.
 
 I am in no better a situation on Lake Ontario: the English navy dominates there; our two corvettes cannot face or resist their two frigates;
 one of our corvettes has even run aground and is damaged; we have a third on the stocks which could have put us in a state to dispute the
