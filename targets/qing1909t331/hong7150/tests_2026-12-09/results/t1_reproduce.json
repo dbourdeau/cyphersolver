@@ -1,0 +1,285 @@
+{
+ "key": "frozen H1 (218 entries)",
+ "body_groups": 118,
+ "by_grade": {
+  "C": {
+   "groups": 75,
+   "covered": 29,
+   "same": 25,
+   "variant": 3,
+   "differs": 1,
+   "agree_share": 0.966,
+   "distinct_codes_covered": 22,
+   "distinct_codes_agree": 21
+  },
+  "P": {
+   "groups": 38,
+   "covered": 14,
+   "same": 10,
+   "variant": 0,
+   "differs": 4,
+   "agree_share": 0.714,
+   "distinct_codes_covered": 13,
+   "distinct_codes_agree": 9
+  },
+  "U": {
+   "groups": 5,
+   "covered": 0,
+   "same": 0,
+   "variant": 0,
+   "differs": 0,
+   "agree_share": null,
+   "distinct_codes_covered": 0,
+   "distinct_codes_agree": 0
+  }
+ },
+ "null_agree_C": {
+  "mean": 0.121,
+  "max": 4
+ },
+ "null_agree_P": {
+  "mean": 0.045,
+  "max": 2
+ },
+ "pass_mark": "C groups covered by H1: agreement (same or declared variant) >= 0.90 and above the null maximum",
+ "verdict_C": "pass",
+ "U_groups": [
+  {
+   "n": 15,
+   "code": "1424",
+   "upstream": "□",
+   "H1": null
+  },
+  {
+   "n": 20,
+   "code": "6981",
+   "upstream": "訓",
+   "H1": null
+  },
+  {
+   "n": 75,
+   "code": "2133",
+   "upstream": "此",
+   "H1": null
+  },
+  {
+   "n": 105,
+   "code": "3720",
+   "upstream": "懇",
+   "H1": null
+  },
+  {
+   "n": 118,
+   "code": "4749",
+   "upstream": "叩",
+   "H1": null
+  }
+ ],
+ "disagreeing_groups": [
+  {
+   "n": 67,
+   "code": "0144",
+   "upstream": "允",
+   "grade": "C",
+   "H1": "遽"
+  },
+  {
+   "n": 87,
+   "code": "4152",
+   "upstream": "甚",
+   "grade": "P",
+   "H1": "現"
+  },
+  {
+   "n": 88,
+   "code": "1026",
+   "upstream": "多",
+   "grade": "P",
+   "H1": "將"
+  },
+  {
+   "n": 98,
+   "code": "5893",
+   "upstream": "表",
+   "grade": "P",
+   "H1": "答"
+  },
+  {
+   "n": 99,
+   "code": "0240",
+   "upstream": "其",
+   "grade": "P",
+   "H1": "優"
+  }
+ ],
+ "secondary_key222": {
+  "C": {
+   "groups": 75,
+   "covered": 29,
+   "same": 25,
+   "variant": 3,
+   "differs": 1,
+   "agree_share": 0.966,
+   "distinct_codes_covered": 22,
+   "distinct_codes_agree": 21
+  },
+  "P": {
+   "groups": 38,
+   "covered": 14,
+   "same": 10,
+   "variant": 0,
+   "differs": 4,
+   "agree_share": 0.714,
+   "distinct_codes_covered": 13,
+   "distinct_codes_agree": 9
+  },
+  "U": {
+   "groups": 5,
+   "covered": 0,
+   "same": 0,
+   "variant": 0,
+   "differs": 0,
+   "agree_share": null,
+   "distinct_codes_covered": 0,
+   "distinct_codes_agree": 0
+  }
+ },
+ "secondary_key222_extra": [],
+ "transcriptions": {
+  "ours_body": 118,
+  "upstream_body": 118,
+  "identical": 100,
+  "ours unsettled": 7,
+  "differ": 11,
+  "only ours": 0,
+  "only upstream": 0,
+  "differences": [
+   {
+    "ours": "?6932/69?4",
+    "upstream": "6931",
+    "upstream_value": "議",
+    "H1_ours": "",
+    "H1_upstream": "議"
+   },
+   {
+    "ours": "2328",
+    "upstream": "2228",
+    "upstream_value": "決",
+    "H1_ours": "",
+    "H1_upstream": ""
+   },
+   {
+    "ours": "?/1424",
+    "upstream": "1424",
+    "upstream_value": "□",
+    "H1_ours": "",
+    "H1_upstream": ""
+   },
+   {
+    "ours": "?2004/0004",
+    "upstream": "2004",
+    "upstream_value": "承",
+    "H1_ours": "",
+    "H1_upstream": ""
+   },
+   {
+    "ours": "0004",
+    "upstream": "0007",
+    "upstream_value": "三",
+    "H1_ours": "三",
+    "H1_upstream": ""
+   },
+   {
+    "ours": "2931",
+    "upstream": "2731",
+    "upstream_value": "止",
+    "H1_ours": "",
+    "H1_upstream": ""
+   },
+   {
+    "ours": "3741",
+    "upstream": "2741",
+    "upstream_value": "片",
+    "H1_ours": "",
+    "H1_upstream": ""
+   },
+   {
+    "ours": "?1975/1475",
+    "upstream": "1975",
+    "upstream_value": "打",
+    "H1_ours": "",
+    "H1_upstream": ""
+   },
+   {
+    "ours": "?0633/0033",
+    "upstream": "0633",
+    "upstream_value": "事",
+    "H1_ours": "",
+    "H1_upstream": ""
+   },
+   {
+    "ours": "?4282/4820",
+    "upstream": "4282",
+    "upstream_value": "盡",
+    "H1_ours": "",
+    "H1_upstream": ""
+   },
+   {
+    "ours": "6421",
+    "upstream": "6422",
+    "upstream_value": "贊",
+    "H1_ours": "贊",
+    "H1_upstream": ""
+   },
+   {
+    "ours": "4611",
+    "upstream": "6611",
+    "upstream_value": "見",
+    "H1_ours": "",
+    "H1_upstream": "見"
+   },
+   {
+    "ours": "7122",
+    "upstream": "7182",
+    "upstream_value": "陳",
+    "H1_ours": "",
+    "H1_upstream": ""
+   },
+   {
+    "ours": "1211",
+    "upstream": "1215",
+    "upstream_value": "大",
+    "H1_ours": "大",
+    "H1_upstream": ""
+   },
+   {
+    "ours": "?4494/4414",
+    "upstream": "4424",
+    "upstream_value": "略",
+    "H1_ours": "",
+    "H1_upstream": ""
+   },
+   {
+    "ours": "2720",
+    "upstream": "3720",
+    "upstream_value": "懇",
+    "H1_ours": "",
+    "H1_upstream": ""
+   },
+   {
+    "ours": "3055",
+    "upstream": "3085",
+    "upstream_value": "案",
+    "H1_ours": "",
+    "H1_upstream": ""
+   },
+   {
+    "ours": "7120",
+    "upstream": "7520",
+    "upstream_value": "麟",
+    "H1_ours": "",
+    "H1_upstream": ""
+   }
+  ]
+ }
+}

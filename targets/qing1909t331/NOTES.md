@@ -102,6 +102,35 @@ What is said here about its order comes only from the values recovered.
 - [x] key-rebuild: code-position bracketing by radical and stroke count (cand.py) placed the probable groups.
 - [x] retry: every unread group rerun against the extended book; five stay open (each occurs once).
 
+## Second key, from catalogue 7150 and its print (Andrew Beling, with AI agents, 10 Dec 2026)
+
+`hong7150/` holds a key to the same book recovered independently from catalogue 7150 (Sheng Xuanhuai's telegram of
+27-28 Jan 1909, item 108), aligned with its clear text printed in 愚齋存稿 卷23 附 電奏補遺 (1939): 218 values frozen
+and time-stamped (DigiCert, 9 Dec 2026 10:18 GMT) before this target was committed (23:34 GMT that day), 4 corrected
+on a second transcription, and 44 rows corrected, added, withdrawn or left open after the tests below, none of them
+tested (`hong7150/key_hong7150.tsv`, with the source of every value; `hong7150/README.md`). `key.tsv` above is not
+changed. All transcriptions and checks are by AI agents (Claude Opus 5.5 and Claude Opus helpers); no person has
+checked the images. Tests planned, hashed and stamped (RFC 3161, DigiCert, 10 Dec 2026 04:09:29 GMT) before they ran
+(the run time rests on local file times). The code-level comparison of the two keys had been made about a quarter of an
+hour before the stamp, without a plan, so test 1 is a measurement, not a blind test:
+- The 7150 key gives the reading above for 28 of the 29 grade C groups it covers (25 same, 3 variant characters) and 10
+  of the 14 grade P groups. It has none of the 5 open codes.
+- Its 218 values follow the radical-and-stroke order described above (code-adjacent pairs with the same radical 0.40,
+  stroke order inside a radical 0.78; 10,000 shuffles at most 0.055 and 0.644).
+- Missed: the upstream values it lacks do not make catalogue 7144, 7145 or 7148 read (1 hit in 19 new pairs against a
+  shuffled 99th percentile of 2); they stay decoded, not read.
+
+For the maintainers' decision (evidence in `hong7150/README.md`, "The five disagreements"):
+- 0144: the 7150 key's 遽 was an alignment slip; 7150 re-aligned gives 允 at both places.
+- 1026 將, 4152 現, 5893 答 for 多, 甚, 表 (grade P): each given by 7150 and its print, and each fits the code order
+  (將 before 對 1031, 現 beside 理 4154, 答 beside 等 5878): 盡力贊助，現將到京，接見時請慰勞，以答其意.
+- 0240: 其 untouched; the 7150 key's 優 is withdrawn. 厚 is possible if a 7150 group read 0440 is 0240.
+- Not tested, from slipped stretches found after the tests: 7150 gives 及 = 0183 and 代 = 0388 as above, and 電 = 6981
+  (稟承堂憲電示).
+- Transcription: 7150 gives 贊 = 6421 and 大 = 1211, where this transcription has 6422 and 1215; our readers also read
+  6421 and 1211 in this telegram. Our readers read 2328 for 2228, but 7150's 決 group is itself unsettled (2324 or
+  2328). 7150 gives 見 = 6611, as read here (our readers read 4611). Item 139 has 先, not 允, after 均經 on the facsimile.
+
 ## Credits
 
 Catalogue 7153 and the sweep rows were vetted by Daniel Bourdeau with Codex (8 Dec 2026). The decode of item 139 (a 督院電報 form of

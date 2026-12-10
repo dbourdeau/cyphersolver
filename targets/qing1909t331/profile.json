@@ -172,6 +172,45 @@
     "key-structure hypothesis"
    ],
    "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Second key to the same book recovered independently (Andrew Beling, with AI agents; hong7150/): catalogue 7150 (Sheng Xuanhuai, item 108) aligned one for one with its clear text printed in 愚齋存稿 卷23 附 電奏補遺 (1939), 218 values frozen on 9 Dec 2026 before it was applied to any other 洪 telegram. Test planned, hashed and stamped (RFC 3161, DigiCert, 10 Dec 2026 04:09:29 GMT) before it ran: on this telegram the 7150 key gives the reading for 28 of the 29 grade C groups it covers (25 same, 3 variant characters; 1,000 shuffled keys at most 4) and 10 of the 14 grade P groups; it has none of the 5 open codes. The code-level comparison had been made about a quarter of an hour before the stamp, without a plan, so this is a measurement, not a blind test; the key itself was time-stamped (DigiCert, 9 Dec 2026 10:18 GMT) before this target was first committed (23:34 GMT).",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Code order tested on the 218 values of the 7150 key, which do not come from code position (hong7150/tests_2026-12-09, same stamp): code-adjacent pairs with the same radical 0.401 and stroke order rising inside a radical 0.780, against at most 0.055 and 0.644 in 10,000 shuffled keys (pass mark set in advance). The order described in NOTES holds.",
+   "technique": [
+    "key-structure hypothesis",
+    "statistical test"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "prediction",
+   "what": "The upstream values that the 7150 key lacks (41 C, 23 P), added to it, applied to catalogue 7144, 7145 and 7148: decoded share up by 7-8 points (to 57.8%, 50.9%, 46.5%), but 1 hit in 19 new adjacent pairs against a shuffled 99th percentile of 2 (miss); the three stay decoded, not read.",
+   "technique": [
+    "statistical test"
+   ],
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "The five codes on which the two keys disagree, checked at the 7150 images and print (hong7150/README.md): 0144 允 confirmed (the 7150 key's 遽 was an alignment slip); 1026 將, 4152 現 and 5893 答 fixed by 7150 and its print and by the code order, against 多, 甚, 表 (P), listed for the maintainers' decision; 0240 其 untouched (the 7150 key's 優 withdrawn; 厚 possible if a 7150 group read 0440 is 0240). Four more slipped stretches found by a cold check after the tests give 0183 及 and 0388 代 as here and 6981 電 (open here), not tested. key.tsv not changed.",
+   "technique": [
+    "plaintext matching",
+    "key-structure hypothesis"
+   ],
+   "result": "partial"
   }
  ],
  "outcome": {"validation": {"date": "2026-12-09", "verdict": "not applicable", "notes": "no Chinese model in lang/; a one-part code where each group carries one character, and 75 of the 113 values are fixed by the parallel decoded telegram (item 139), not fitted, so a permutation test on a character model would not add to that check"}, 
@@ -205,6 +244,18 @@
     "role": "key or decipherment used",
     "note": "the decode of the delegates' Hong telegram to Duanfang of 26 Feb 1909, written out in Duanfang's office (item 139 of the same file)",
     "source": "https://upload.wikimedia.org/wikipedia/commons/d/d4/SSID-12447211_%E6%99%9A%E6%B8%85%E5%9C%8B%E9%9A%9B%E6%9C%83%E8%AD%B0%E6%AA%94%E6%A1%88_7_part_07.pdf#page=9"
+   },
+   {
+    "who": "yuzhai-editors",
+    "role": "key or decipherment used",
+    "note": "printed the clear text of catalogue 7150 (愚齋存稿 卷23 附 電奏補遺, 1939), from which the second, independent key in hong7150/ was recovered",
+    "date": "1939"
+   },
+   {
+    "who": "ajbeling",
+    "role": "verification",
+    "note": "with AI agents: second key to the 洪 book from catalogue 7150 and its print (hong7150/), tests of the two keys against each other, five disagreements and four transcription differences listed for the maintainers' decision",
+    "date": "2026-12-10"
    }
   ],
   "texts": [
