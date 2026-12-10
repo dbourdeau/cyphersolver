@@ -2,6 +2,15 @@
  "about": "Corrections to what this site has published: date, pages, what changed, who reported it, why. Newest first. Add an entry whenever a published claim, count or reading is corrected or withdrawn (docs/_corrections_page.py builds corrections.html).",
  "corrections": [
   {
+   "date": "2026-12-10",
+   "pages": [
+    "zebid1898"
+   ],
+   "what": "The count of HPBK 688 was lowered from 87 to 85 of 92 cipher words (0.946 to 0.924), still read in part. The words at lines 5 and 13 that the key gives as سيله had been read and translated as بيله (bile) without a mark; they are now marked [س>ب]يله and counted as holes.",
+   "reported_by": "round-36 maintainer review of Gökalp Selamet's PR #1773 (the clear copy BOA Y.MTV 185/13, which has بيلرك and بيله at these places)",
+   "why": "Group 24 is س in the key (glossed on HPBK 687, sixteen other uses on 688), so the ب was an emendation the reading did not mark."
+  },
+  {
    "date": "2026-12-02",
    "pages": [
     "ljs51-cipher-3v-12-49r-1",
