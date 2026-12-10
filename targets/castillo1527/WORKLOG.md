@@ -44,3 +44,5 @@
 - 2026-12-11 — Recovered all seven letters of the arrival verb on r.20 using only accepted verso words. Compared the two one-letter expansions in the project lexicon with Castillo’s letters of 20 and 26 May. The supplied vowel in *hall[a]mos* remains conjectural. [Sources and reproduction](NOTES.md#what-castillo-found-on-arriving-at-trujillo)
 
 - 2026-12-11 — Compared two shapes in the voyage clause across the faces. With the revised grouping, accepted verso words yield 13 of its 15 letters. Seven of 200 regional restarts give the complete phrase *con harto trabaxo*. The best run misses the noun. Both disputed words remain conjectural. [Images, period wording and comparison with both previous models](NOTES.md#the-hardship-on-the-voyage-to-cape-honduras)
+
+- 2026-12-11 — Compared the disputed gap in the vessel’s capacity with 34 numeral groups on each reproduction. Joining the two marks and omitting the second give identical solver input. None of 1,200 restarts on three experimental transcriptions yielded the full proposed capacity. Fifteen remains conjectural. [Measurements and replay](NOTES.md#are-two-marks-in-the-capacity-figure-a-single-sign)
