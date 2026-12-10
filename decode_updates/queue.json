@@ -16625,29 +16625,37 @@
    "sent": false
   },
   "salvius1635": {
-   "writeup": null,
+   "writeup": "https://cyphersolver.com/salvius1635.html",
    "key": {
-    "none": "A 1635 nomenclator, not the 1633 code of R4338-R4340; only the 31 codes glossed between the lines are known (targets/salvius1635/glosses_r4341.tsv)."
+    "file": "targets/salvius1635/key.tsv",
+    "lang": "Swedish",
+    "how": "1635 whole-word nomenclator, 34 codes tabulated from the contemporary interlinear glosses over every code group of R4341 (31 transcribed by Prabal Gupta, 25 Nov 2026; the rest and the full table by Viktor Kvant, 10 Dec 2026)."
    },
-   "cite": null,
+   "cite": "Contemporary interlinear glosses on R4341. Not collated with AOSB II:14, Brev från Johan Adler Salvius, eds. Per-Gunnar Ottosson and Helmut Backhaus (2012), whose text of this letter was not reached.",
    "fields": {
     "sender": "Johan Adler Salvius (JAS monogram; Riksarkivet E 708 B, \"Salvius, Johan Adler\")",
     "receiver": "Axel Oxenstierna",
     "cleartext_lang": "Swedish",
     "plaintext_lang": "Swedish",
-    "cipher_type": "nomenclator",
+    "cipher_type": "nomenclator (whole-word codes, three- and four-digit numbers and letter-number codes)",
     "start_year": "1635 (dated \"4327 [Stockholm] den 1/11 febr. A.o 1635\"; DECODE has 1646)"
    },
    "records": {
     "R4341": {
      "decode_status": "Non-decrypted",
-     "proposed": "Partially decrypted",
-     "note": "Salvius to Oxenstierna, Stockholm, 1/11 February 1635 (not 1646), signed JAS. Contemporary interlinear decipherment of part of the codes on the first page (DECODE image 2; image 1 is the second page, with 4327 glossed Stockholm). A different code from R4338-R4340 (no shared code numbers). Not transcribed in full.",
-     "reading": null,
+     "proposed": "Decrypted",
+     "note": "Salvius to Oxenstierna, Stockholm, 1/11 February 1635 (not 1646), signed JAS. Every one of the 37 code groups (34 distinct) is glossed between the lines at the time; transcribed in full and read from those glosses by cyphersolver (Viktor Kvant, 10 Dec 2026, checked at the images): 36 of 37 as key and gloss give them; code 1974 is glossed fiscus twice and Finland once (page 1, last lines). A different code from R4338-R4340. DECODE image 2 (I26015) is page 1, image 1 (I26014) page 2.",
+     "reading": [
+      {
+       "file": "targets/salvius1635/reading_r4341.md"
+      },
+      {
+       "file": "targets/salvius1635/translation_r4341_en.md"
+      }
+     ],
      "sent": false,
-     "reading_not_needed": true,
      "transcription": [
-      "targets/salvius1635/glosses_r4341.tsv"
+      "targets/salvius1635/transcription_r4341.txt"
      ]
     }
    }
