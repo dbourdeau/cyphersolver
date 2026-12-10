@@ -25,7 +25,8 @@ translation. **24874: 76 of 116 words (65.5%) decoded verbatim from the signs. 2
 word counts of the decode, not a read share: the words do not yet build sentences (24874: 2 of 6 cipher sentences
 read; 24876: 1 of 3), so both letters are decoded, not read. Counted strictly, with no s/i or g/q/u/v class choice
 (see System), 33 of 116 (28.4%) and 14 of 50 (28.0%). Marked repairs are counted apart (6 and 4 words). The writer
-is not identified.
+is not identified. (Superseded by the second reading of Dec 2026: see the Status line and "Second reading"; the writer is
+probably Camillo Boccamaggiore.)
 
 ## Documents and images
 
@@ -145,6 +146,8 @@ Low Countries; Archduke Leopold Wilhelm was named governor of the Spanish Nether
 in late 1646 (Ulm, March 1647); again this is context, not a statement of the letter.
 
 ## Writer
+
+Superseded by the second reading (NOTES 'Second reading', Dec 2026): probably Camillo Boccamaggiore, from the signatures of 24873_2 and 24880. The November text follows.
 
 Not identified. 24874 and 24876 are in different hands (24876 upright, with plain vowel letters as nulls), using the
 same key. 24873_1 (same hand and cipher style as 24874) also mentions Don Michele di Salamanca, so 24873 and 24874 are
