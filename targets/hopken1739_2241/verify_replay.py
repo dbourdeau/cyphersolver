@@ -10,6 +10,7 @@ import sys
 
 HERE = pathlib.Path(__file__).resolve().parent
 REPO_ROOT = HERE.parent.parent
+SYS2 = REPO_ROOT / "targets" / "hopken1739_3digit"   # System 2 files moved there at the round-33 review (one key, one folder)
 
 
 def decode_sys2_tok(t: str, bk: dict) -> str:
@@ -53,15 +54,15 @@ def main():
 
     # --- SYSTEM 2 (img_265, 3-digit Swedish cipher 100-181) ---
     key2 = {}
-    with (HERE / "key_sys2.tsv").open("r", encoding="utf-8") as f:
+    with (SYS2 / "key_sys2.tsv").open("r", encoding="utf-8") as f:
         for row in csv.DictReader(f, delimiter="\t"):
             key2[row["code"].strip()] = row["plain"].strip()
 
-    runs_a = load_runs(HERE / "blind_pass1_img265_reader_a.txt")
-    runs_b = load_runs(HERE / "blind_pass1_img265_reader_b.txt")
-    runs_f = load_runs(HERE / "transcription_img265.txt")
+    runs_a = load_runs(SYS2 / "blind_pass1_img265_reader_a.txt")
+    runs_b = load_runs(SYS2 / "blind_pass1_img265_reader_b.txt")
+    runs_f = load_runs(SYS2 / "transcription_img265.txt")
     dec2_exp = {}
-    for line in (HERE / "decryption_img265.txt").read_text(encoding="utf-8").splitlines():
+    for line in (SYS2 / "decryption_img265.txt").read_text(encoding="utf-8").splitlines():
         s = line.strip()
         if not s or s.startswith("#"):
             continue
@@ -84,7 +85,7 @@ def main():
 
     n_words2 = n_dec2 = n_holes2 = 0
     concat2 = {f"R{i}": [] for i in range(1, 9)}
-    with (HERE / "reading_img265.tsv").open("r", encoding="utf-8") as f:
+    with (SYS2 / "reading_img265.tsv").open("r", encoding="utf-8") as f:
         for row in csv.DictReader(f, delimiter="\t"):
             n_words2 += 1
             wtoks = row["cipher_tokens"].split()
