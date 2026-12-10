@@ -99,6 +99,8 @@ def main():
     parser.add_argument('--runs', type=int, default=12)
     parser.add_argument('--steps', type=int, default=280000)
     parser.add_argument('--reviewed-shapes', action='store_true')
+    parser.add_argument('--all-runs', action='store_true',
+                        help='print every restart so individual word readings can be compared')
     args = parser.parse_args()
     tokens = read_tokens()
     if args.reviewed_shapes:
@@ -125,12 +127,12 @@ def main():
         initial = rng.integers(0, model.A, size=len(syms), dtype=np.int64)
         score, mapping = anneal(seq, table, penalty, initial, args.steps, trial,
                                 positions, starts, counts)
-        if score > best:
-            best = score
+        if args.all_runs or score > best:
+            best = max(best, score)
             text = ''.join(model.alpha[mapping[c]] for c in seq)
             accuracy = (sum(a==b for a,b in zip(text,plain))/len(plain)
                         if args.mode == 'control' else None)
-            print(trial, round(best/(len(seq)-4),4), accuracy, text, flush=True)
+            print(trial, round(score/(len(seq)-4),4), accuracy, text, flush=True)
 
 if __name__ == '__main__':
     main()
