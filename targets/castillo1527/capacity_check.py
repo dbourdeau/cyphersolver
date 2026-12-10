@@ -13,23 +13,33 @@ def normalize(text):
     return "".join(letters).replace("v", "u").replace("y", "i")
 
 
-def outside_reading(signs, words, start, end):
+def sign_evidence(signs, words):
     evidence = defaultdict(Counter)
     for word in words:
         left, right = int(word["first"]), int(word["last"])
-        if word["status"] != "read" or (left <= end and right >= start):
+        if word["status"] != "read":
             continue
         letters = normalize(word["reading"])
         for sign, letter in zip(signs[left - 1:right], letters, strict=True):
             evidence[sign][letter] += 1
+    return evidence
+
+
+def pattern_at(signs, evidence, start, end):
     pattern = []
     counts = []
     for sign in signs[start - 1:end]:
         values = evidence[sign]
         pattern.append(next(iter(values)) if len(values) == 1 else "?")
         counts.append(sum(values.values()))
-    print(f"{start}-{end}: {''.join(pattern)}; other read positions per sign: {counts}")
-    return "".join(pattern)
+    return "".join(pattern), counts
+
+
+def outside_reading(signs, words, start, end):
+    other_words = [w for w in words if int(w["last"]) < start or int(w["first"]) > end]
+    pattern, counts = pattern_at(signs, sign_evidence(signs, other_words), start, end)
+    print(f"{start}-{end}: {pattern}; other read positions per sign: {counts}")
+    return pattern
 
 
 def distance(pattern, word):
