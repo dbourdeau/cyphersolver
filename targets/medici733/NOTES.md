@@ -20,3 +20,5 @@ The [working transcription and scan guide](WORKLOG.md) records the extent of the
 - v8.8–9 and v8.11. Two other copies of the passage confirm the corner and foot belong to a single sign. Both the apparent cup at x470 and both upper ticks belong to the recto. The adjacent v8.12 curl remains a separate foreground sign.
 - r9.28, r19.11 and v8.17. Overbars are visible on all three. Reverse-side writing still obscures the base on r19.11. The extra ticks on r19.12 are genuine although the accompanying body is poorly resolved. [Three-way alignment](three-way.tsv)
 - The [independent shape check](shape-check.tsv) retains probable and held-out entries alongside the strong matches for rings, threes and zigzags. Only repeated shapes with accepted assignments enter the sign concordance. R7.12, for example, remains unassigned.
+
+The [base-and-mark trial](mark_trial/README.md) records two distinct bases with a full series of five detached marks. A frequency test recovered the known five-vowel permutation on Pandolfini 307. The Medici faces did not yield a consistent permutation.
