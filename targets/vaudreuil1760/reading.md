@@ -92,8 +92,8 @@ entièrement ces [lettres] de change et nos billets de caisse. Pour surmonter to
 [les] denrées des habitants qui ont eu le mo[in]dre doute sur la monnoye du [...]; pour les mettre plus à leur aise [je] leur ai fait offrir des lettres
 de change sur mes appointements; l'Intendant et M. le Chevalier de Lévis se so[nt] portés avec plaisir à suivre mon exemple.
 Telles sont les circonstances [...] [pré]sentes et plus que critiques; la Colonie est réduite [...]; je ferai tous les efforts que mon zèle [pour le]
-service du Roy pourra me suggérer pour la conserver. Je vous su[ppli]e, Monseigneur, de vouloir bien [a]ssurer Sa Majesté que si [nous]
-succombons ce ne sera qu'à la dernière extrémité. M. le Chevalier de L[évis] est animé du même zèle [et de la même] intention
+service du Roy pourra me suggérer pour la conserver. Je vous su[ppli]e, Monseigneur, de vouloir bien [a]ssurer Sa Majesté que si elle
+[su]ccombe, ce ne sera qu'à [la] dernière extrémité. M. le Chevalier de L[évis] est animé du même zèle
 
 ## f.152r
 [que] moy. Je concevrois les plus grandes espérances de notre étroite union et de notre parfaite intelligence si nous étions moins accablés.
