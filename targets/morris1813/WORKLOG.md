@@ -19,3 +19,5 @@
 - 10 Dec 2026 (minimumnz with OpenAI Codex). Rechecked the body and postscript of No. 12 against the extract on 0087–0088. Confirmed the March 1815 clerk’s gloss at 844.728.129, checked the one-digit alternatives, and compared the 13 March 1814 tobacco vote with the issued decree. Two gaps resolved. [Sources and checks](beling/letters/1814-04-04_No12/april_checks.md).
 
 - 11 Dec 2026 (minimumnz with OpenAI Codex). Compared 1354 and 1554 in No. 26 against the hand’s 1356 on the same page and both halves of WE028. A separate manuscript-only reading returned 1554. Checked 1569 against the December clerk and retained the January conjecture. [Collation](beling/letters/1815-01-27_No26/january_checks.md).
+
+- 11 Dec 2026 (minimumnz with OpenAI Codex). Compared the break on 0039 with 0050, 0054–0055 and the plain pages 0059–0060. Checked the thirteen extra groups against WE028, corrected two abbreviated country names in the plain transcription, and re-examined the uncertain month numeral on 0055. [Collation and source images](beling/frame39/copies_0039.md).
