@@ -16,7 +16,7 @@ A further independent witness places Miguel de Salamanca, named in the clear end
 
 In 24874 L07–09, the last cluster on L07 is a descending *p*, a small loop, a minim, a 3 and two s/5 forms. The loop can be a null *e*. The beginning of L08 has a b/6-shaped initial and a crossed 4. Read across the break, the signs yield *paesi | bassi il*. Near the other end of L08 *dela mi|li[t?]ia* introduces military administration before *governo poli[t?]ico*. The letters in brackets depend on t/6-shaped strokes. In L15 the 4 follows the descending *p* directly, giving *più sarano*. In L19–20 the closing adjective is written *inconpara|bile*. The two tall strokes in the last group differ: the first has a closed bowl, the second an open foot. These comparisons recover the substance of the request and its closing without a new cipher key. The [sign-by-sign table](passages.tsv) preserves uncertainties.
 
-The [continuous reading and translation of 24876](24876.md) cover both cipher blocks. Of 47 newly divided cipher words, 37 follow the new sign copy using the frozen key and ten require at least one explicit repair. The five selected spans of 24874 cover 18 words. Fifteen follow the new copy and three contain repairs.
+The [continuous reading and translation of 24876](24876.md) cover both cipher blocks. Of 47 newly divided cipher words, 37 follow the new sign copy using the frozen key and ten require at least one explicit repair. The [full-frame reading of 24874](24874.md) follows the archduke’s request from acknowledgment of the letter dated the thirteenth through the closing promise of comfort. Of 110 cipher words, 94 follow the revised copy under the fixed key. Sixteen require explicit repairs. The earlier five-span check remains reproducible.
 
 ## How to check the reading
 
@@ -29,7 +29,7 @@ python second-reading/check.py
 python scripts/check_marks.py
 ```
 
-The first command decodes 15 selected spans with the frozen key and verifies every letter against the marked Italian. Six spans require only the project's ordinary homograph choices on the new sign copy. Nine need at least one explicit repair. The test checks what follows from each sign copy. A wrong copy can still pass it. The second command reproduces WAINUT's earlier whole-frame counts, whose word divisions differ. A fresh whole-frame percentage for 24874 would require the same standard of checking on its remaining lines.
+The first command decodes 15 selected spans with the frozen key and verifies every letter against the marked Italian. Six spans require only the project's ordinary homograph choices on the new sign copy. Nine need at least one explicit repair. The test checks what follows from each sign copy. A wrong copy can still pass it. The second command reproduces WAINUT's earlier whole-frame counts, whose word divisions differ. For the later 20-line edition run `python second-reading/check_frame.py`. Its raw output preserves manuscript line breaks.
 
 OpenAI Codex (GPT-6) carried out this second reading. Separate model readers received one original photograph apiece and the vowel convention before seeing the earlier decipherment or the historical summaries. A third reader compared the signed neighbor and archive records. The first reader then rechecked the disputed Low Countries and closing groups against the filed transcription. No human palaeographic review is recorded.
 

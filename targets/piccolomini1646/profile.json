@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "24874",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "SOA Zámrsk, Rodinný archiv Piccolominiů (Náchod), inv. č. 24874 (one frame; Vlnas 2017 appendix B21)",
    "date": "Probably after 13 November 1646. The writer refers to his letter of the thirteenth.",
    "year": 1646,
@@ -32,7 +32,7 @@
     "source": "Vlnas 2017 appendix zip P_lohy_A_a_B.zip (theses.cz/id/p3p2kb): photographs of a microfilm-reader screen, 2200 x 1650 px, about 15-20 px per letter; originals in SOA Zámrsk, Rodinný archiv Piccolominiů",
     "image_quality": "poor",
     "corrections": 5,
-    "notes": "Two passes from different crops (2.3x strips; 2.4-3x zooms), reconciled on the image. Independent blind copy of 7 lines (220 signs) before the solver's files were opened: over the 357 signs compared in both letters, about 7 solver errors and about 15 unresolved signs after settling; three errors fell in read words (L09 politico, dal; L12 avertimenti). Those places are now written as the passes saw them and marked in the reading. Length: one token per sign (scripts/signs.py; [?] counts as one, '?' doubt marks as none); distinct leaves out [?]."
+    "notes": "Two passes from different crops (2.3x strips; 2.4-3x zooms), reconciled on the image. Independent blind copy of 7 lines (220 signs) before the solver's files were opened: over the 357 signs compared in both letters, about 7 solver errors and about 15 unresolved signs after settling; three errors fell in read words (L09 politico, dal; L12 avertimenti). Those places are now written as the passes saw them and marked in the reading. Length: one token per sign (scripts/signs.py; [?] counts as one, '?' doubt marks as none); distinct leaves out [?]. The second-reading/frame-24874.tsv edition resolves different joins, represents 633 cipher signs and treats a possible clear S.A. separately. The length field refers to the named first-edition file."
    }
   },
   {
@@ -219,6 +219,12 @@
    "kind": "reading",
    "what": "Read selected joins against both photographs in independent passes. The second reading connects the Bavarian orders, the reply to complaints and the wish for peace in 24876. A comparison with the archived signatures and published regesta identifies the 13 November sibling and supports the 25 November identification. The summaries were found after the independent image readings.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "reading",
+   "what": "Extended the independent reading of 24874 across all 20 physical rows. A second blind copy of the five opening lines recovered the letter of the thirteenth and the reception of Piccolomini’s offer. The fixed-key check reproduces the raw output and requires all proposed departures to be marked.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -275,17 +281,27 @@
    {
     "doc": "24874",
     "label": "inv. 24874 (Vlnas 2017 appendix B21)",
-    "transcription": "transcription_24874.txt",
-    "decryption": "decryption_24874.txt",
-    "reading": [
-     "reading_24874.md",
-     "second-reading/README.md"
+    "transcription": [
+     "transcription_24874.txt",
+     "second-reading/frame-24874.tsv"
     ],
-    "translation": "translation_24874.md",
+    "decryption": [
+     "decryption_24874.txt",
+     "second-reading/decryption-24874.txt"
+    ],
+    "reading": "second-reading/lettura-24874.txt",
+    "translation": "second-reading/24874.md",
     "language": "it",
-    "state": "decoded, not read",
-    "summary": "The unsigned fragment, probably from Boccamaggiore, requests a report on the Low Countries, referring to military and civil government and to the archduke. The clear words report Salamanca’s coming.",
-    "note": "The November whole-frame reading and counts are retained. The December supplement checks 18 words at five sites, with three explicit repairs. Other groups in the opening and later lines still need a full sign-level comparison."
+    "state": "read",
+    "summary": "The writer expects Piccolomini has received his letter of the thirteenth. The archduke was gratified by Piccolomini’s letter and offer of an account of military and civil government in the Low Countries, and wants a detailed report. The writer closes by promising news of Salamanca.",
+    "note": "Twenty manuscript lines, 110 cipher words after rejoining eight line splits. On the revised sign copy 94 words require no repair under the key, including ordinary homograph choices, and 16 have an explicit repair. L03 titulature, L07 la, L13 io/so and a probable clear abbreviation on L14 remain uncertain. The 116-unit first edition is independently reproducible.",
+    "reading_review": {
+     "grade": "B",
+     "by": "OpenAI Codex (GPT-6), full-frame independent model reading and a second blind reading of L01–05",
+     "date": "2026-12-10",
+     "reader_kind": "model",
+     "independent": true
+    }
    },
    {
     "doc": "24876",
@@ -326,14 +342,14 @@
   "key_file": "key.tsv",
   "gaps": [
    {
-    "item": "Incomplete coverage in 24874; ten words with explicit repairs in 24876",
+    "item": "Sixteen repaired words in 24874 and ten in 24876",
     "blocker": "illegible",
-    "detail": "The second edition checks five spans of 24874. For 24876 the shape of t/6, letter versus null, the spelling of conforme, the conjunction before lettere, and the clear honorific are among the uncertainties. See second-reading/passages.tsv."
+    "detail": "The full 24874 table marks the damaged title, blotted letters, f/p and t/6 ambiguities, and a possible clear S.A. The 24876 table marks uncertain letters in the reply to complaints and a possible V.E. Exact dating of 24874 remains unresolved."
    },
    {
     "item": "s/5 and g/q/9 homographs",
     "blocker": "illegible",
-    "detail": "Most read words depend on a class choice by sense; strictly class-free: 33 of 116 and 14 of 50 words."
+    "detail": "Choices of s/i and g/q/u/v depend on context. For 24874, 46 of 110 revised cipher words contain neither repairs nor S/G/? in their sign copy. The November edition used different segmentation."
    },
    {
     "item": "Clear passages",
