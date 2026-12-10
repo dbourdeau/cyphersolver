@@ -89,6 +89,8 @@ numbers back to him (3 Jun 1788) and groups struck out by the writers.
 4. **TJ → Carmichael, 25 Dec 1788**: "our Kentuck[ians]" = 457.980.913.537.814; 537 = u (TJ's decoding, "U-lloa"),
    so the editors' [ians] on 537.814 is a wrong split: Ke-nt-u-[814], with 814 unattested (ck, cky or ckians).
    "It mer[its] your in[vestig]ation": 904, 1581, 1438 unattested; 254 = -ation/-ed (1791 "demand-ed").
+   10 Dec 2026 (#1760): Ke[nt]u[ck]ey across 814.478 (478 = ey from Hum-ph-r-ey-s), re-cal-[led], it-[mer]-it-s; see
+   the section of that date below.
 5. **TJ → Carmichael, 9 Aug 1789**: line 2 re-read: `1579. 1017. 1363. 1111. 1497. 1271. 402. 1169. 1107. 1363.
    1128. 1088. 31.` 1107 = t fits both "t-alk" and "Braban-t", so [tal]k is t + alk (9?? hidden by a paper flaw). 1111 =
    this (the first transcription had 1001). "their" is written 1569, which is "you" in Carmichael 8 May 1788 (TJ);
@@ -221,6 +223,59 @@ value in key.tsv is a contemporary decoding" now says the key is built only from
 20 entries are notes, marks or phrases. Hole rate (`v2_score.py`, en) unchanged by the header line: 0.013 for
 8 May 1788 and 0.0 for Barclay 1786, before and after. Audit figures unchanged, 124 of 508.
 
+## 10 Dec 2026: Kentuckey across 814.478, recalled, merits, the Adams record and 495 (issue #1760, Youngwoo Yoon)
+
+Youngwoo Yoon (GitHub yyw0220-rgb), with OpenAI ChatGPT (GPT-6), in https://github.com/dbourdeau/cyphersolver/issues/1760,
+proposed local changes to three readings; no new key. Checked here against `key.tsv`, the transcriptions and two LoC
+images (014_0281 and 010_0630, master JPEGs from tile.loc.gov, opened 10 Dec 2026, not committed).
+
+**25 Dec 1788, line 9: Ke-nt-u-[ck]-ey.** The proposal moves the end of the place name one group to the right:
+980.913.537.814.478 = Ke-nt-u-ck-ey, and 887.1363 = "what is" (887 = what on the 1791 clear sheet, seq. 187).
+- 478 = ey comes from the first Humphreys of 11 Apr 1791 (seq. 83-87, 163.1482.1307.478.1017), with 1482 = ph
+  (geographical, seq. 356), 1307 = r (Error, Mr.) and 1017 = s, which leaves Hum-ph-r-ey-s. The second Humphreys (seq.
+  209-213) spells it with 846 re and a blotted 1066 and cannot test 478.
+- The contributor's prediction, that the faint first digit of 478 on 014_0281 line 11 is a 4: checked here on the image
+  at 4x. The digit has the clerk's 4 shape (as in 494 at the start of the same line and in 1482), not his 9, whose tail
+  runs below the line (1299 in the same line). So 478 stands as transcribed.
+- On 010_0630 line 9 the groups read 537. 814. 478. and then 887.1363., with a wider space after 478 than between the
+  groups around it: weak support for a word break after 478, nothing more.
+- 980 = ke rests on Short's Duke (9 Oct 1789, the State Department copy's decoding "ke"); key.tsv has 980 = -ked from
+  Carmichael 26 Jan 1789 (embar-ked), which fits ke + a following d. 913 = nt rests only on Carmichael's
+  "intellige-nt" split (seq. 113, no interlinear); 537 = u (Ulloa, TJ); 814 = ck is inferred here only.
+- The spelling Kentuckey: the contributor counts Kentuckey five times and Kentucky twice in Jefferson's other 1788
+  letters in a corpus snapshot, and Carmichael writes Kentuckey on 26 Jan 1789. Not checked here; it shows the spelling
+  was in use, not the code split.
+Taken into the reading as Ke[nt]u[ck]ey, with [nt] and [ck] as holes, and "What is it?" becomes what (887) is (1363)
+[?it] (the edge mark i? and 1271, which Washington prints as 12; not split here).
+
+**25 Dec 1788, line 5: re-cal-[led].** 846 = re (TJ interlinear, three letters; 1791 Recovery, removed), 1453 = cal
+(1791 geographical and call, 1453.924). The printed text has "recalled", so 915 = led follows only from the editors'
+word: a hole. Taken in as re cal [led].
+
+**25 Dec 1788, line 10: it-[mer]-it-s.** 1271.1266.904.1266.1017: with 1266 = it twice (key.tsv, 13 occurrences) and
+1017 = s, "It merits" is 1266 It, 904 mer, 1266 it, 1017 s, and 1271 belongs with i? to the question before it. 904 =
+mer rests on the editors' word only: a hole.
+
+**Recount of the 25 Dec 1788 reading** (cipher words only, sure words only, by hand): Eden, re-cal[led], concerting,
+between, your, court, and, our, Ke[nt]u[ck]ey, what, is, [?it], It, [mer]its, your, in[vestig]ation: 16 words, 5 holes
+(recalled, Kentuckey, it, merits, investigation), 11 read, 0.688. Before: 12 of 17, 0.706, where Eden's three unread
+groups counted as one word and 1271 as part of "It mer". The target-wide figure (about 1,220 words, about 56 holes,
+0.95) is unchanged at that precision.
+
+**The Adams Early Access record (28 Sep 1787 P.S.).** The contributor read record 3752 of the Confederation-period CSV in
+a public GitHub snapshot of Founders Online text (AdamWhiteHat/founding-fathers-corpus-dataset at 96eb697, ZIP SHA-256
+36e042a7...2d4b, as he gives it): all 33 numbers from 1547 to 1401 match the `adams_ea` column of
+`transcription/tj_17870928_print.tsv`, with 13 = 581, 16 = 590 and 24 = 1565 where Ford has 501, 390 and 1363. Not
+checked here (the repository is not attached to this session, and Founders Online answered with a bot check on 3 Dec).
+If it holds, it confirms Willy Nilsson's Adams column (#1144) at the transcription level; it is an archived editorial
+transcription, not a second manuscript witness, and does not settle 1339 or what Jefferson wrote. The P.S. reading is
+unchanged (1565 = their stays a hole until the record or the RC is seen here).
+
+**4 Jul 1787, standalone 495.** In Short to Jay, 25 Oct 1789 (NARA M34 roll 2 frame 0017), `short_17891025.tsv` gives
+495 = ministry three times (seq. 14, 32, 39), from the editorial column: the copy carries no decoding. "Opposition from
+another quarter of the [?ministry]" makes sense, against Barclay's 495.1243 = larger (TJ's interlinear over both
+groups). A candidate only: the reading keeps 495 open.
+
 ## Remaining gaps
 
 - single unread or doubtful groups marked ? in Carmichael 5 Jun 1788, 24 Jul 1788, 26 Jan 1789 and Jefferson 25 Sep 1787, and the conjectural syllables of Jefferson 9 Aug 1789 ([beg], [Bru], [Braban], [motion]) - blocker: no-key-material; Jefferson's interlinear carries a ? for the group, or the group occurs once, and no other letter in this code fixes the value
@@ -229,7 +284,7 @@ value in key.tsv is a contemporary decoding" now says the key is built only from
 - Short to Jay, 25 Oct 1789 (No. 5), group 1612 for the Marquis (Lafayette), used twice - blocker: no-key-material; the State Department copy carries no decoding and no other letter has 1612
 - TJ to Barclay 4 Jul 1787, groups 495 ([sea]), 223 ([trouble]), 1336 and 459 ([Rayneval]) - blocker: too-short; each occurs only here, and 495 contradicts the editors' word
 - Barclay ca. 3 Jul 1787, groups 1084, 758, 626 (Pro-, -cur-, General?) - blocker: too-short; single occurrences
-- TJ to Carmichael 25 Dec 1788, groups 814, 904, 1581, 1438; 9 Aug 1789 group 9?? - blocker: too-short; single occurrences, and 9?? is under a paper flaw (illegible)
+- TJ to Carmichael 25 Dec 1788, groups 913 (nt?), 814 (ck), 915 (led), 904 (mer), 1271 and the edge mark i?, 1581, 1438; 9 Aug 1789 group 9?? - blocker: too-short; single occurrences (913 also in one unglossed Carmichael split; the values in brackets are inferred from the editors' words and the 10 Dec 2026 split, #1760), and 9?? is under a paper flaw (illegible)
 - 15 Dec 1787 test line, groups 5-13 (heading and "Having") - blocker: too-short; the plaintext is known, the split among nine groups is not
 - 47 groups of the 11 Apr 1791 PrC with blotted digits - blocker: illegible; the plaintext is fixed by the "decyphered" sheet
 
@@ -242,7 +297,7 @@ value in key.tsv is a contemporary decoding" now says the key is built only from
 - [x] key-rebuild: key.tsv rebuilt from interlinears and clear sheets (348 values); segmentation solver tried and set aside (wrong seeds propagate); every conjectured group checked against all occurrences
 - [x] retry: every bracketed group re-read on the images at 2x-4x (495, 1084/758/626, 1111, 1107, 537) and regraded
 - [x] print (3 Dec 2026, 28 Sep 1787 P.S.): Ford 1904 vol. V p. 352 read on the page image, 33 groups, used as the transcription from print (issue #1144)
-- [ ] print: the Adams Papers Early Access record (Founders Online, Adams 99-02-02-0221) for the forms 581, 590, 1565 at 13, 16, 24, and Ford 1894 vol. IV p. 457 - not reached on 3 Dec 2026 (Founders Online bot check; archive.org file hosts refused by the network); needs a browser session
+- [ ] print: the Adams Papers Early Access record (Founders Online, Adams 99-02-02-0221) for the forms 581, 590, 1565 at 13, 16, 24, and Ford 1894 vol. IV p. 457 - not reached on 3 Dec 2026 (Founders Online bot check; archive.org file hosts refused by the network); needs a browser session; 10 Dec 2026 (#1760): Youngwoo Yoon read the record in a GitHub snapshot of Founders text (record 3752; 33 numbers match the adams_ea column), not checked here
 - [ ] archive: the RC at MHi (Adams Family Papers reel 370, slip 053038; film also at the APS) for 590/390 and Dudout's 1339/1399 conjecture
 
 ## Outcome
@@ -331,3 +386,4 @@ their; 1339/1399 a conjecture; a conflict for 1209) is recorded in the doubts be
 - 1339 (P.S. group 15) - read: 1339 (Ford 1904; Adams as reported); checked: image (Ford 1904), decode; Brice Dudout's conjecture (#1144 comment) that it is 1399 (= ng in Carmichael) misread from a press copy is not settled; only the RC can
 - 1209 (P.S. group 27) - read: 1209 (Ford 1904); checked: image (Ford 1904), decode; key.tsv cor- (cer once) against "of-fi-cer-s"; Dudout's Carmichael transcription puts it under at(tention); open
 - the 30 press-copy positions (`tj_17870928.tsv`) - read: digits with ?; checked: image (LoC PrC, earlier), transcription (Ford 1904); not re-read on 3 Dec 2026
+- 478 (11 Apr 1791, 014_0281 l. 11, first Humphreys) - read: 478; checked: image (LoC master at 4x, 10 Dec 2026), decode; the faint first digit has the clerk's 4 shape (494, 1482 in the same line), not his 9 (1299, tail below the line); #1760 predicted a 4, and 478 = ey follows from Hum-ph-r-ey-s
