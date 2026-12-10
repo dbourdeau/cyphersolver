@@ -1,5 +1,7 @@
 # Five campaign letters and telegrams in the Madero archive, May–June 1910
 
+Status: read in part (maintainers' review, round 33, 10 Dec 2026). 48 read of 79 total cipher words (61%); every hole is a word whose printed letters differ from the key's output, which only the manuscript leaves (SHCP, caja 18, not online) can attribute. Contributed by @minimumnz with OpenAI Codex (PR #1677, claim #1675).
+
 Francisco I. Madero told his brother Gustavo that members of a garrison openly supported his presidential candidacy. Six days later he reported sympathy among regiments he had encountered, and asked Gustavo to send printing type and a rotary press. From prison in June he asked his sister Rafaela to tell Dr. Vázquez Gómez how he felt about opening negotiations while detained. A second telegram to Rafaela, signed by Elías de los Ríos, asks about delivery of a manifesto and a letter to Díaz.
 
 The key is recovered. The readings are partial. The source used here is the published transcription. The spelling of individual words, especially the first word in the garrison passage, still needs checking against the manuscripts.
@@ -41,9 +43,9 @@ The included independent implementation enumerates all 19,999 distinct four-digi
 
 ## Transcription doubts
 
-- DCPGJ (4437) - read: DCPGJ in the 2021 edition. The catalogue records DEPGJ in a 2018 excerpt. The proposed sentence scores six edits with C and seven with E. The manuscript reading stays open.
-- NXSGW NXSGWS (4439) - read: both groups as printed. The alignment tests a duplication and an additional S. Both groups remain in the ciphertext file.
-- All other discrepancies - read: the alphabetic text printed in the edition. The per-block alignments mark every letter requiring a change for the proposed reading. The manuscript images were unavailable, so the original encipherer, telegraph operator, copyist and printed transcription cannot be distinguished as the source of an individual discrepancy.
+- DCPGJ (4437) - read: DCPGJ in the 2021 edition; checked: decode, transcription (2018 excerpt). The catalogue records DEPGJ in a 2018 excerpt. The proposed sentence scores six edits with C and seven with E. The manuscript reading stays open.
+- NXSGW NXSGWS (4439) - read: both groups as printed; checked: decode, transcription (edition only). The alignment tests a duplication and an additional S. Both groups remain in the ciphertext file.
+- All other discrepancies (every `^` in the six alignment files) - read: the alphabetic text printed in the edition; checked: decode, transcription (edition only; no image). The per-block alignments mark every letter requiring a change for the proposed reading. The manuscript images were unavailable, so the original encipherer, telegraph operator, copyist and printed transcription cannot be distinguished as the source of an individual discrepancy.
 
 ## Remaining gaps
 
@@ -61,3 +63,33 @@ The included independent implementation enumerates all 19,999 distinct four-digi
 ## Reproduction
 
 From the repository root, run `python targets/madero1910/replay.py` for the alignments, counts, source digests, and published April controls. Run `python targets/madero1910/key_search.py` with NumPy installed to repeat the search and controls. The first shared-model run fetches the corpus. The edition's group hashes match the six digests in the project's original Americas sweep.
+
+## Maintainers' review (round 33, 10 Dec 2026)
+
+Checked by Claude (Opus 5.5) for the maintainers, from the PR files and the edition's printed groups as filed.
+
+- **Key.** An independent script applies the 27-letter Gronsfeld rule: it reproduces Narváez's two worked examples
+  (SALIO -> UDÑJQ under +2331, FELIXDIAZ -> DBIHVAFZX under -2331) and the literal decryptions of 4437, 4438a and 4440
+  in the alignment files. 4438a reads *...inmediatamente por express ... tipo comprado Centinela* straight off the key.
+  The key is not fitted to these texts: 2331 and both signs are Narváez's (April 1910, other correspondents); only the
+  June order 1323 was found here, by the ciphertext-only search, and it is the same four digits.
+- **One key, one folder.** +2331, -2331 and -1323 are one system (Narváez's 2331 cycle on the 27-letter alphabet, sign
+  and digit order varying by message), so the five items stay together. Not the same key as `../madero1911/` (the 1911
+  R. Domínguez digraphic sheet) or `../mccarty1911/` (the Clave G.A. card). Brice Dudout's comment on PR #1677 (10 Dec
+  2026) reports that the 2331 and 1323 cycles, both signs, all four phases, give no signal on the still-open May 1911
+  pieces 7104, 7107 and 7108 (pre-registered, DigiCert stamp 10 Dec 2026 07:19 UTC; 0.299 on 345 letters against a
+  best of 0.557 for 200 random cycles); his files are not in this repository. Our reading: the 1911 sheets are digraphic
+  and belong to other keys; nothing in either folder moves.
+- **Replay.** A `docs/_replay.py` adapter was added to `replay.py`; the phase for each printed letter is the one the
+  forward alignment gives it. 474 of 511 printed letters exact, 37 marked, 0 unmarked; 50 of 79 words come out exact
+  and the reading brackets 31 of them, so the count stays the contributor's conservative 48 of 79.
+- **Count.** By document: 4437 4 of 9, 4438 13 of 23, 4439 6 of 9, 4440 13 of 18, 4441 12 of 20; 48 of 79 (60.8%).
+  Read in part. Under 80%, so not the open-avenues tier; written up as read in part because every hole is a printed
+  letter that only the original leaves can settle (needs-physical-access; the archive's leaves are not online and no
+  image was used). A hole caused by the encipherer would stay a hole after collation.
+- **Prior art.** No reading of these five items found (Narváez 2021 lists them as unresolved; 2011 prints the first
+  block of 4438 without a reading). `conditions.prior_solution.exists` set to "no".
+- Not checked here: the edition's pages themselves (the printed groups were taken from the PR and match the catalogue's
+  SHA-256 digests); the documentary parallels cited for 4438 and 4441 (pp. 1761-62, 1817-20, 1841-42).
+- The related letter of 15 December 1910 to Sara Pérez (issue #1678) is a different cipher (the 2331 and 1323 cycles
+  give no reading; its letters split into two position classes) and is filed as a lead, not here.

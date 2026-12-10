@@ -105,6 +105,39 @@ def replay(write=False):
     return records
 
 
+# --- Adapter for docs/_replay.py (added at the maintainers' review, round 33, 10 Dec 2026) ---------------------
+# The key runs on through each block with no word division. A printed letter that is missing from the edition, or
+# an extra one, moves the key out of phase; the phase used for each printed letter is the one the forward alignment
+# above assigns to it (the same alignment the *.alignment.txt files show). An extra printed letter is decrypted at
+# the phase of the next plaintext letter; the reading leaves it out, inside a bracketed word.
+DIVIDED = False
+POLYPHONY = {}
+SOURCES = {'key': 'key.tsv', 'transcription': 'groups.tsv', 'reading': '<block>.es.txt'}
+
+
+def mechanical():
+    keys = {r['block']: tuple(map(int, r['encrypt_shifts'].split())) for r in rows('key.tsv')}
+    out = []
+    for r in rows('groups.tsv'):
+        block, key = r['id'], keys[r['block'] if 'block' in r else r['id']]
+        source = r['groups'].replace(' ', '')
+        plain = letters((HERE / f'{block}.es.txt').read_text(encoding='utf-8'))
+        _, pairs = align(source, shift(plain, key))
+        word, pos = [], 0
+        for a, b in pairs:
+            if a != '-':
+                k = key[pos % len(key)]
+                word.append((a, ALPHABET[(ALPHABET.index(a) - k) % len(ALPHABET)].lower()))
+            if b != '-':
+                pos += 1
+        out.append((block, [word]))
+    return out
+
+
+def reading():
+    return {r['id']: (HERE / f"{r['id']}.es.txt").read_text(encoding='utf-8') for r in rows('groups.tsv')}
+
+
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--write', action='store_true', help='regenerate the alignment files')
