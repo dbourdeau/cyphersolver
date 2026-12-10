@@ -1,6 +1,6 @@
 # Two reports to Ottavio Piccolomini, November 1646
 
-The writer of 24874 asks for information on the **Paesi Bassi**, the Low Countries, and discusses military and civil government. He refers back to his letter of the thirteenth. In 24876 the writer complains that the only orders from Bavaria are to fight, accompanied by letters of complaint. He then says that the duke of Bavaria wants peace. Both reports use the vowel table published by Václav Vlnas. WAINUT previously established that the table applies to these frames and recovered substantial portions of both. [Earlier reading and counts](../NOTES.md) · [Vlnas's photographs, appendix B21 and B22](https://theses.cz/id/p3p2kb/P_lohy_A_a_B.zip)
+The writer of 24874 asks for information on the **Paesi Bassi**, the Low Countries, and discusses military and civil government. He refers back to his letter of the thirteenth. In 24876 the writer complains that the only orders from Bavaria are to fight, accompanied by letters of complaint. He then passes on a report that the duke of Bavaria wants peace. Both reports use the vowel table published by Václav Vlnas. WAINUT previously established that the table applies to these frames and recovered substantial portions of both. [Earlier reading and counts](../NOTES.md) · [Vlnas's photographs, appendix B21 and B22](https://theses.cz/id/p3p2kb/P_lohy_A_a_B.zip)
 
 ## Who wrote them?
 
