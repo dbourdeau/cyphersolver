@@ -1,0 +1,87 @@
+# R5640 (AAV Segr. Stato Francia 346 f. 237v) line-by-line decryption. Jason Alan Merchant, 9 Dec 2026.
+# Digits: Dudout Oct 2026 transcription (not re-checked by me against the image). Key: Lasry 2020 + ceva1632/cipher.py, 2x pairs as nulls, 6 as separator, lone 2 before 6 as null.
+# Each line: segmented plaintext, then the digit groups; #NNN = 3-digit code. UPPER = code value. Unmarked UPPER and {B} = values already in the repo or a 1632 decipherment (B = lower tier there); {C} = values proposed by me (grades in 2-R5640-reading.md). <NNN> = open code.
+# This is the raw parser output of 9 Dec. Values updated since then are in 2-R5640-reading.md (e.g. 341 Savoia?, 870 generali?, 931 Mons.r, 99 nel at L04).
+
+# R5640 f. 237v  decode  (UPPER = element value; {B}/{C} = tier; <NNN> = unread element; · = unparsable digit)
+# score -2768.7, 893 tokens, tiers: K/A unmarked
+L01  ione  della<341> ede svoi MINISTRI{C}di ognicomodo cheg
+     17 31 81 37 6 6 88 83 21 #341 6 18 20 48 37 6 87 98 15 17 6 #943 23 84 6 15 91 30 41 27 10 15 01 31 09 39 6 44 91 24
+L02  procvraa gliHERETICI{C} neglialtri pvntie BENEche sintro
+     58 70 15 10 49 59 19 27 19 6 33 24 #878 2 6 81 18 33 27 73 40 70 17 6 04 75 30 40 17 22 18 6 #441 23 44 6 03 21 34 40 70 15
+L03  dvcala NEGOTIATIONE{C}col ministerio deleV.S. echeprocvaino 
+     48 49 10 19 27 83 6 #989 25 10 15 90 6 78 34 17 03 40 18 70 54 6 88 37 27 #411 6 18 44 21 58 70 15 10 49 19 34 15 6
+L04  hinc indei· afine chenosi tronchinel belprincipio
+     07 34 10 6 34 09 18 21 35 ?1 6 19 51 17 30 37 6 44 11 20 95 6 40 70 15 30 55 23 99 6 08 18 90 23 58 70 34 10 17 04 54
+L05  PERCHE{B}col parlaaee discoreresi agivstano sp
+     #485 27 71 31 90 6 04 19 70 83 19 18 27 37 6 84 87 10 15 70 18 59 37 28 95 6 38 91 41 75 87 40 19 30 31 6 03 58
+L06  eso lecosedove connoparlare siiritano gliani
+     18 87 15 6 90 45 24 10 15 94 23 09 31 49 18 6 00 11 27 04 19 70 83 59 18 6 95 20 35 70 17 40 19 81 15 6 33 27 19 81 17
+L07  mie corono alla rotvaa ilpvnto diPINEROLO{C} sara
+     01 41 29 18 6 10 15 70 31 30 39 6 73 83 6 70 15 40 98 19 38 2 6 53 27 04 49 30 40 15 6 84 27 #130 6 03 19 70 38 21
+L08  ilpiv dificilema HAVENDO{C}io deto aV.S. TANTOin QUESTAeroposi
+     53 27 04 17 49 6 84 51 17 71 53 18 20 93 6 #458 21 54 6 09 97 15 6 47 21 #411 6 #498 23 34 6 #493 21 18 70 15 04 31 95
+L09  to noso cheagivngere laPACE{B} vniversaleHAVER{C} be
+     40 15 6 11 27 87 15 6 44 23 19 91 17 49 30 91 18 70 37 2 6 83 20 #153 6 49 81 17 49 18 70 03 73 18 27 28 #457 6 08 37
+L10  infinitedificolta elvnghece chepotrebono
+     34 51 17 81 41 85 18 27 84 80 17 10 31 90 40 19 6 18 27 90 49 30 91 07 18 10 37 6 44 21 04 15 40 70 18 08 15 81 31 24
+L11  alteraa lecose PEROQUANDO{C} siagivstaserolidveRE{B}
+     73 40 18 70 19 19 6 90 18 24 71 39 94 6 #481 22 #494 6 95 27 19 91 17 49 43 38 94 70 15 23 90 35 27 09 98 18 29 20 #170
+L12   sarebefacile agivstar glialtri QUANDO{C}PERO icap
+     6 87 19 70 18 08 37 28 51 47 10 53 18 6 19 91 35 98 03 40 19 70 6 33 21 73 40 70 17 6 #494 22 #481 6 17 20 10 19 04
+L13  idi agivstaMENTE frali dveRE{B} noabraciase
+     41 24 84 6 19 91 41 98 03 40 47 21 #474 6 80 59 19 22 90 17 6 48 49 18 27 #170 6 11 20 38 08 70 19 10 17 38 94
+L14  ro TUTTgli altri diquinosi pvodarnisvn ricordo 
+     70 15 6 #497 22 33 6 73 40 70 17 2 6 84 21 89 17 27 11 95 6 58 98 15 23 74 59 27 30 17 87 49 81 6 70 17 10 31 59 09 39 6
+L15  particolarea V.S.dipendendoQUESTA deFATTO{B} chee piv··pere
+     58 19 70 40 17 71 31 83 70 18 27 19 6 #411 20 84 58 18 81 09 37 30 48 15 28 #493 6 77 21 #451 6 44 22 37 6 04 17 49 25 ?8 ? 13 18
+L16  <539> alei <937><870> sene sonodatiTANTO chebastano ONDE{C}ri
+     #539 6 38 24 90 18 17 6 20 #937 20 #870 6 94 21 81 18 6 03 15 30 39 27 74 85 17 28 #498 6 44 25 08 19 43 38 30 15 6 #480 21 70 35
+L17  mane chemi rimeta TUTTallaprvdenza diV.S. edi <931>a
+     01 19 81 37 6 44 20 14 6 70 17 01 97 38 6 #497 23 73 83 20 58 70 49 09 18 30 50 47 6 84 27 #411 6 18 27 84 6 #931 24 38
+L18  QUALEno MONSIEURcane lacortezane zelo <931><145> condna
+     #488 29 11 6 #938 71 47 27 30 18 6 90 27 19 10 15 70 40 18 50 38 23 81 37 6 50 18 90 15 2 6 #931 20 #145 6 00 23 48 30 19 24
+L19  LETTERA{C}  desedicicheil SIG.R{C}CARDINALE{C} voleva vederla facoltadi  
+     #718 6 6 09 18 27 94 84 10 35 28 44 53 6 #330 27 #577 6 49 15 90 18 98 19 6 75 18 09 37 70 21 83 6 80 38 10 31 90 85 19 27 84 6 6
+L20  <818>navides eche V.S.nehaveva TRATTATO{B}con <317>eche mene HAVER{C}be
+     #818 30 38 98 17 09 37 03 6 18 44 6 #411 25 30 37 25 07 19 49 18 98 38 6 #380 27 00 6 #317 24 18 44 6 01 18 27 30 37 6 #457 23 08 37
+L21  dato partemano HAVENDO{C}io ricevto LETTERE{C}da leidella svdeta data
+     74 40 15 6 04 19 70 40 37 25 93 11 6 #458 25 54 6 70 17 71 37 98 85 15 6 #898 25 74 6 90 18 17 20 88 83 6 03 49 09 97 19 6 74 85 38
+L22  no hopotvto saperniente dellarispostadel <317>
+     11 6 07 15 23 04 31 40 98 85 15 6 87 19 13 20 30 17 18 81 40 18 6 88 83 25 70 17 03 04 15 87 40 19 27 88 6 #317
+
+# elements: 48 tokens, 34 distinct
+#  130 x1  pinerolo [C]  seen in Lasry x3
+#  145 x1  OPEN  new to the dossier
+#  153 x1  pace [B]  new to the dossier
+#  170 x2  re [B]  seen in Lasry x1
+#  317 x2  OPEN  new to the dossier
+#  330 x1  sig.r [C]  seen in Lasry x9
+#  341 x1  OPEN  seen in Lasry x1
+#  380 x1  trattato [B]  seen in Lasry x2
+#  411 x5  v.s. [A]  seen in Lasry x14
+#  441 x1  bene [A]  seen in Lasry x7
+#  451 x1  fatto [B]  seen in Lasry x4
+#  457 x2  haver [C]  seen in Lasry x4
+#  458 x2  havendo [C]  new to the dossier
+#  474 x1  mente [A]  seen in Lasry x10
+#  480 x1  onde [C]  new to the dossier
+#  481 x2  pero [A]  seen in Lasry x2
+#  485 x1  perche [B]  seen in Lasry x2
+#  488 x1  quale [A]  seen in Lasry x5
+#  493 x2  questa [A]  seen in Lasry x17
+#  494 x2  quando [C]  seen in Lasry x2
+#  497 x2  tutt [A]  seen in Lasry x6
+#  498 x2  tanto [A]  seen in Lasry x1
+#  539 x1  OPEN  new to the dossier
+#  577 x1  cardinale [C]  seen in Lasry x4
+#  718 x1  lettera [C]  seen in Lasry x2
+#  818 x1  OPEN  seen in Lasry x1
+#  870 x1  OPEN  new to the dossier
+#  878 x1  heretici [C]  seen in Lasry x1
+#  898 x1  lettere [C]  seen in Lasry x1
+#  931 x2  OPEN  seen in Lasry x1
+#  937 x1  OPEN  new to the dossier
+#  938 x1  monsieur [A]  seen in Lasry x5
+#  943 x1  ministri [C]  new to the dossier
+#  989 x1  negotiatione [C]  new to the dossier
