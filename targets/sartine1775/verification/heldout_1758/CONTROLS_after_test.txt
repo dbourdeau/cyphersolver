@@ -1,0 +1,76 @@
+# After-the-fact controls of the 1758 held-out test (not pre-registered). Frozen measure.py and dict_fr.txt,
+# --minlen 5, K=200, seeds 1758/1759. Other targets read by repository path.
+## (a) other codes' keys on the 1758 settled groups
+key villeneuve1737maurepas
+tokens	737	scorable	621	known_in_key	215	coverage	0.3462
+S	0.0071
+value_shuffle	max	0.0660	p99	0.0606	mean	0.0163	sd	0.0150	z	-0.6	K	200	seed	1758
+order_shuffle	max	0.0536	p99	0.0437	mean	0.0158	sd	0.0101	z	-0.9	K	200	seed	1759
+key bouille1778
+tokens	737	scorable	621	known_in_key	376	coverage	0.6055
+S	0.0612
+value_shuffle	max	0.0808	p99	0.0783	mean	0.0419	sd	0.0154	z	1.3	K	200	seed	1758
+order_shuffle	max	0.0888	p99	0.0861	mean	0.0472	sd	0.0134	z	1.0	K	200	seed	1759
+key champigny1744
+tokens	737	scorable	621	known_in_key	264	coverage	0.4251
+S	0.0191
+value_shuffle	max	0.0891	p99	0.0662	mean	0.0206	sd	0.0160	z	-0.1	K	200	seed	1758
+order_shuffle	max	0.0595	p99	0.0553	mean	0.0284	sd	0.0120	z	-0.8	K	200	seed	1759
+key tremais1759
+tokens	737	scorable	621	known_in_key	232	coverage	0.3736
+S	0.0000
+value_shuffle	max	0.0906	p99	0.0671	mean	0.0162	sd	0.0167	z	-1.0	K	200	seed	1758
+order_shuffle	max	0.0218	p99	0.0175	mean	0.0015	sd	0.0044	z	-0.3	K	200	seed	1759
+key bonnac1753
+tokens	737	scorable	621	known_in_key	386	coverage	0.6216
+S	0.0780
+value_shuffle	max	0.0989	p99	0.0926	mean	0.0482	sd	0.0185	z	1.6	K	200	seed	1758
+order_shuffle	max	0.1101	p99	0.1042	mean	0.0674	sd	0.0136	z	0.8	K	200	seed	1759
+## (b) the sartine1775 merged key on other codes' texts
+text villeneuve1737maurepas
+tokens	1701	scorable	1391	known_in_key	856	coverage	0.6154
+S	0.0458
+value_shuffle	max	0.0851	p99	0.0760	mean	0.0411	sd	0.0140	z	0.3	K	200	seed	1758
+order_shuffle	max	0.0719	p99	0.0627	mean	0.0395	sd	0.0095	z	0.7	K	200	seed	1759
+text bouille1778
+tokens	759	scorable	757	known_in_key	360	coverage	0.4756
+S	0.0517
+value_shuffle	max	0.1730	p99	0.1165	mean	0.0372	sd	0.0242	z	0.6	K	200	seed	1758
+order_shuffle	max	0.0969	p99	0.0829	mean	0.0440	sd	0.0161	z	0.5	K	200	seed	1759
+text champigny1744
+tokens	381	scorable	380	known_in_key	210	coverage	0.5526
+S	0.0000
+value_shuffle	max	0.1415	p99	0.1231	mean	0.0423	sd	0.0251	z	-1.7	K	200	seed	1758
+order_shuffle	max	0.0542	p99	0.0514	mean	0.0217	sd	0.0119	z	-1.8	K	200	seed	1759
+text tremais1759
+tokens	1349	scorable	1349	known_in_key	623	coverage	0.4618
+S	0.0615
+value_shuffle	max	0.1031	p99	0.0809	mean	0.0393	sd	0.0161	z	1.4	K	200	seed	1758
+order_shuffle	max	0.0990	p99	0.0945	mean	0.0668	sd	0.0122	z	-0.4	K	200	seed	1759
+## (c) reference: each code's own key on its own text (in-sample)
+own villeneuve1737maurepas
+tokens	1701	scorable	1391	known_in_key	1242	coverage	0.8929
+S	0.1005
+value_shuffle	max	0.0693	p99	0.0621	mean	0.0346	sd	0.0119	z	5.5	K	200	seed	1758
+order_shuffle	max	0.0494	p99	0.0458	mean	0.0284	sd	0.0069	z	10.4	K	200	seed	1759
+own bouille1778
+tokens	759	scorable	757	known_in_key	756	coverage	0.9987
+S	0.3379
+value_shuffle	max	0.1370	p99	0.1342	mean	0.0737	sd	0.0228	z	11.6	K	200	seed	1758
+order_shuffle	max	0.0867	p99	0.0853	mean	0.0565	sd	0.0116	z	24.2	K	200	seed	1759
+own champigny1744
+tokens	381	scorable	380	known_in_key	377	coverage	0.9921
+S	0.4106
+value_shuffle	max	0.1409	p99	0.1290	mean	0.0595	sd	0.0260	z	13.5	K	200	seed	1758
+order_shuffle	max	0.1301	p99	0.1030	mean	0.0545	sd	0.0184	z	19.4	K	200	seed	1759
+own tremais1759
+tokens	1349	scorable	1349	known_in_key	1231	coverage	0.9125
+S	0.2174
+value_shuffle	max	0.0984	p99	0.0812	mean	0.0451	sd	0.0150	z	11.5	K	200	seed	1758
+order_shuffle	max	0.1005	p99	0.0923	mean	0.0710	sd	0.0105	z	13.9	K	200	seed	1759
+## (d) this key on the 1758 groups with the doubtful groups of complete digits taken at their first reading
+doubtful groups filled 43
+tokens	737	scorable	664	known_in_key	601	coverage	0.9051
+S	0.2241
+value_shuffle	max	0.1402	p99	0.1198	mean	0.0735	sd	0.0206	z	7.3	K	200	seed	1758
+order_shuffle	max	0.1019	p99	0.0982	mean	0.0683	sd	0.0128	z	12.2	K	200	seed	1759
