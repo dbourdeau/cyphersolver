@@ -1,6 +1,6 @@
 # Cornelis Haga (Constantinople) to the States General, 1623–1628: catalogue 4521–4524, 4543–4546, key R2118
 
-Status: read in part, open avenues. Seven of the eight catalogued units meet the read bar, with 2,570 of 2,610 word tokens certain. The 24 June 1628 dispatch has a torn corner. Including the two separately counted dispatches of 30 July 1623 and 27 November 1627 gives 3,209 certain tokens out of 3,259. Both now have complete line-by-line transcriptions.
+Status: read in part, open avenues. Seven of the eight catalogued units meet the read bar, with 2,525 of 2,560 word tokens certain. The 24 June 1628 dispatch has a torn corner. Including the two separately counted dispatches of 30 July 1623 and 27 November 1627 gives 3,164 certain tokens out of 3,209. Both now have complete line-by-line transcriptions.
 
 Leads and first keyed samples: Daniel Bourdeau, `research/sweep_2026-12-06_500_europe_haga*` (KEY_COMPARISON.md).
 Images: Nationaal Archief, The Hague, 1.01.02 (Staten-Generaal), inv. 6897, 6898, 6899, public IIIF scans (not reproduced
@@ -13,8 +13,8 @@ here).
 | 4543 | 19 Aug 1623 | 6897_0473 r + 0474 l (A), collated with 0474 r – 0475 r (B) | 439 | 97.9 % | read |
 | 4543 (2nd unit) | 30 Jul [1623] | 6897_0471 r + 0472 l and r, a separate enclosure outside the catalogue count | 431 | 98.6 % | read |
 | 4521 | 15 May 1625 | 6898_0281 r | 162 | 100 % | read |
-| 4522 | 15 Nov 1625 | 6898_0273 r (0274 is a second photograph of 0273) | 190 | 97.4 % | read |
-| 4522 (enclosure) | 2 Sep 1625 | 6898_0275 l + r, Latin in cipher: Ferdinand II to Gabriel Bethlen | 253 | 97.6 % | read |
+| 4522 | 15 Nov 1625 | 6898_0273 r (0274 is a second photograph of 0273) | 172 | 97.7 % | read |
+| 4522 (enclosure) | 2 Sep 1625 | 6898_0275 l + r, Latin in cipher: Ferdinand II to Gabriel Bethlen | 221 | 99.1 % | read |
 | 4523 (preceding unit) | 5 Sep 1626 | 6898_0283 r + 0284 l and upper r, collated with 0425 r–0426 r and the Dutch Translaet, 0287 r–0288 r (headed 6 September) | 627 | 99.8 % | read |
 | 4523 | 19 Sep 1626 | 6898_0284 r lower + 0285 l, collated with 0389 r | 217 | 100 % (97.7 % on the main witness alone) | read |
 | 4524 | 3 Oct 1626 | 6898_0390 l | 168 | 99.4 % | read |
@@ -26,8 +26,8 @@ here).
 Words are counted (recount of 9 Dec 2026, claims review) as the whitespace tokens of the non-comment lines of each reading file that hold a
 letter, digit, ? or ‹; a token is a hole when it is inside or touches {probable}, [restored] or ‹unresolved› (a span may run
 over several tokens) or is a doubtful code (n?); a word split at a line end counts twice (inflates totals slightly, not
-the share). Catalogued units: 2,570 of 2,610 sure (0.985); the 40 holes are 23 probable (22 words, one doubtful code),
-2 restored and 15 unresolved. Read bar: ≥ 95 % certain
+the share). Catalogued units: 2,525 of 2,560 sure (0.986); the 35 holes are 16 probable (15 words, one doubtful code),
+4 restored and 15 unresolved. Read bar: ≥ 95 % certain
 words over ≥ 300 characters.
 
 Files per unit: `<unit>_transcription.txt` (each sign written as its key letter, line by line; codes in parentheses),
@@ -43,8 +43,8 @@ every sign transcribed as its plain letter under R2118, then the text segmented 
 
 - Alphabet: identical to 1620. m = the 4-shaped sign everywhere; plain 2 = s, looped 2 = l (the only frequent
   look-alike pair, decided by sense); ɛ with tail = i and j; p sometimes has a leading ɛ-stroke (as noted in 1620).
-- Copyists' slips (kept in the transcriptions, normalised in the readings as {probable}): "groetilic", "eeffecten", "secundes" (4522), "allegder" (4523 main; 0389 has
-  "allegader"), "gesoecondeert" (4543 A), "princips", "seicentesimo" (4522 Latin).
+- Copyists' slips (kept in the transcriptions, normalised in the readings as {probable}): "groetilic", "secundes" (4522), "allegder" (4523 main; 0389 has
+  "allegader"), "gesoecondeert" (4543 A), "seicentesimo" (4522 Latin).
 
 ## Code (43) in the dispatches and the cropped key
 
@@ -79,7 +79,7 @@ a safe conduct through Buda, fits either numbering. The contemporary Dutch decip
   prolonging the peace between (43) and the Porte, and to obtain a letter from the Sultan (1) permitting (62) to join the league. All the ambassadors have made representations and are still waiting for an answer.
 - **15 Nov 1625 (4522)**: (62), through his agent (64), shows Haga the Emperor's letter styling him "Serenissimus";
   Spanish and papal visits to his envoys at Vienna; Bethlen's march on Cassovia (Košice). Enclosure: Ferdinand II to
-  Bethlen, Wiener Neustadt, 2 Sep 1625, on the return of his envoys István Kovacsóczy and Ferenc {Mikó}.
+  Bethlen, Wiener Neustadt, 2 Sep 1625, on the return of his envoys István Kovacsóczy and Ferenc Mikó (written *Mito* in the cipher copy).
 - **5 Sep 1626 (4523 A)**: Haga describes orders reissued to Mortaza Pasha after Mehemet Pasha’s death, consultation with the prince of Transylvania, and the disputed standing of the existing truce. Haga argues for a Protestant coalition backed by the Porte: frighten (43) with the Turks so he
   withdraws his armies from the Evangelical princes' lands.
 - **19 Sep 1626 (4523)**: the Sultan's letters to the Evangelical kings and princes; doubts that the legation will come
@@ -96,7 +96,7 @@ a safe conduct through Buda, fits either numbering. The contemporary Dutch decip
 ## Open
 
 - 4545, parts of lines 1–10 lost to the tear, with four endings preserved on a narrow strip; the Swedish newsletter listed under this date fits an identifiable passage of the clear cover. The July packet repeats the June cover. A second witness to the torn cipher remains unidentified.
-- 23 tokens remain {probable} across the catalogued units (22 words and one doubtful code); no ‹unresolved› word outside 4545 except two single letters in 4543.
+- 16 tokens remain {probable} across the catalogued units (15 words and one doubtful code); no ‹unresolved› word outside 4545 except two single letters in 4543.
 - Printed parallels: Heeringa's edition and Van Oordt's study checked by Daniel Bourdeau (none for these blocks); Loketkas 12578.14 has no
   public scans.
 
@@ -132,7 +132,7 @@ a safe conduct through Buda, fits either numbering. The contemporary Dutch decip
 ## Transcription doubts
 
 - `2` plain vs looped (s / l, throughout) - read: by sense; checked: image (the contributor's enlarged strips, where in doubt), decode; the one frequent look-alike pair, as in 1620; not re-checked on the images in review (image server unreachable here), so the doubtful ones stay {probable}.
-- copyists' slips ("groetilic", "eeffecten", "secundes", "allegder", "gesoecondeert", "princips", "seicentesimo") - read: kept in the transcriptions, normalised as {probable} in the readings; checked: image, decode, transcription (second witness for 4543 and 4523); the contributor's list under Key observations.
+- copyists' slips ("groetilic", "secundes", "allegder", "gesoecondeert", "seicentesimo") - read: kept in the transcriptions, normalised as {probable} in the readings; checked: image, decode, transcription (second witness for 4543 and 4523); the contributor's list under Key observations.
 
 - 27 Nov, lines 01, 07–09 — the odd second sign of *expresse*, two contractions and *del* are retained in the sign output. The clerk writes *expresse*, *Administrator*, the superscript correction *aenden*, and *ten deele*. The reading marks two probable spellings and two expansions.
 - 27 Nov, 12–13 — the last four signs on 0028 read *sien*. The first four on 0029 read *de de*. The copy on 0030 has *siende de contrarie genegentheijt*. The repeated *de* at the top of the new scan is genuine.
@@ -147,7 +147,7 @@ a safe conduct through Buda, fits either numbering. The contemporary Dutch decip
 ## Remaining gaps
 
 - 4545, parts of lines 1–10 lost to a tear. Four endings survive on the far side. No duplicate found in the checked scan ranges. Line 18 has a separate fold and line 20 has an unexplained mark.
-- 23 tokens marked {probable} across the catalogued units (22 words and one doubtful code; look-alike 2-signs decided by sense) - blocker: workable; the look-alike signs can only be settled on the enlarged scans; the scans are public; only this session's proxy refused the Nationaal Archief image server (service.archief.nl, www.nationaalarchief.nl, 9 Dec 2026). The copyists' slips among them are in the manuscript and stay holes; they need no blocker.
+- 16 tokens marked {probable} across the catalogued units (15 words and one doubtful code; look-alike 2-signs decided by sense) - blocker: workable; the look-alike signs can only be settled on the enlarged scans; the scans are public; only this session's proxy refused the Nationaal Archief image server (service.archief.nl, www.nationaalarchief.nl, 9 Dec 2026). The copyists' slips among them are in the manuscript and stay holes; they need no blocker.
 
 ## Escalation
 
@@ -248,3 +248,11 @@ In his report from Constantinople, Thomas Roe records the same demands in the sa
 The Venetian dispatch dated 15 May gives the route by which the news reached Venice. The English and Dutch ambassadors sent their secretaries to brief the Venetian representatives. They reported the two requests in the same order as the Dutch cipher and said that the envoy would reveal his further instructions once he had an answer. On 4 June the Venetians reported that the envoy’s secretary claimed success. When they asked to see the terms, he left his resident agent to secure further letters of confirmation. The two reports distinguish the request, the oral assurances and the written confirmation the diplomats still sought. [15 May, pp. 563–564](https://real-eod.mtak.hu/4232/1/MTA_Konyvek_446089_000874084.pdf#page=573) · [4 June, pp. 568–569](https://real-eod.mtak.hu/4232/1/MTA_Konyvek_446089_000874084.pdf#page=578)
 
 The preceding archival leaf belongs to Matthias Quadt’s letter to Haga of 31 March. Its encrypted dateline gives Fogaras Castle. An Italian translation from the Venetian archives preserves the same conditions for Bethlen’s participation. [Quadt’s letter and the Italian parallel](../../research/sweep_2026-12-06_500_europe_haga_siblings/QUADT_1625.md) · [Manuscript close](https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02/invnr/%406898/file/NL-HaNA_1.01.02_6898_0280)
+
+## November 1625, circulation of Ferdinand’s letter
+
+On 15 November Haga says Bethlen’s agent showed him how the emperor had addressed the prince. On 16 November the Venetian bailo Zorzi Giustinian reports receiving a copy of the same letter with the same point about the title, *Serenissimo*. His report places the Dutch, French and English ambassadors in the discussion and independently gives the reported strength of Bethlen’s force as ten thousand. The 1886 edition prints the text of the enclosed imperial letter through its superscription. [Haga, 0273 right](https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02/invnr/%406898/file/NL-HaNA_1.01.02_6898_0273) · [Giustinian, pp. 599–601](https://real-eod.mtak.hu/4232/1/MTA_Konyvek_446089_000874084.pdf#page=609) · [Ferdinand’s enclosure, pp. 601–602](https://real-eod.mtak.hu/4232/1/MTA_Konyvek_446089_000874084.pdf#page=612)
+
+The two copies differ in details that matter for transcription. On 0275 left, line 5 has *Mito*. The third sign is the long **t**, as in *legatos* on line 2. The print has *Tripo*. Kármán identifies the envoys as István Kovacsóczy and Ferenc Mikó and cites Ferdinand’s 2 September letter in the Hungarian chancery drafts, MNL OL A 35, box 5, 1625 no. 231. That draft remains to be collated. Line 19 inserts the three cipher signs for *cor* above the line, giving *corresponsura* as in the Venetian copy. At line 24 the print supports the restored *i* in *constantia*, then gives *permaneant* where the cipher has *perennent*. The Venetian text also lists two further signatories. The Dutch archival copy proceeds directly from Ferdinand’s name to the superscription. [Cipher, 0275](https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02/invnr/%406898/file/NL-HaNA_1.01.02_6898_0275) · [Printed Latin, p. 602](https://real-eod.mtak.hu/4232/1/MTA_Konyvek_446089_000874084.pdf#page=612) · [Kármán, p. 13, nn. 14–16](https://real.mtak.hu/31038/1/K%C3%A1rm%C3%A1n_Brandenburgi%20Katalin_Aetas2015.pdf#page=5)
+
+Two readers checked each page with R2118. The earlier reading files counted their 27 and 48 editorial line labels as words and sometimes moved syllables across manuscript line endings. The revised readings retain the physical breaks and keep the numbers in the transcription files only. The former scores of 185/190 and 247/253 become 168/172 and 219/221. All ten other reading files already excluded the line labels. On 0273 right the amount *thyen* is probable because the first sign is blotted. The abraded *co[pi]e* in line 24 can be compared with *copie* in line 2.
