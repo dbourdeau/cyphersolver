@@ -100,3 +100,31 @@ The largest continuous uncertainties are the formula at the top, a short express
 - Compared the archive inventory, the later notarial testimony, the Muñoz memorial and Castillo's other May correspondence. The memorial expressly mentions a letter in cipher and corroborates particulars, with the difference in payment recorded above. It cannot substitute for the letter itself.
 - Looked for a prior solution or applicable key by correspondent, date and shelfmark, including indexed DECODE/Cryptiana and scholarship on Spanish ciphers. No key tied to Castillo's office or complete decipherment surfaced. Search coverage is incomplete.
 - Two additional model passes checked the manuscript. One produced sign labels from the plates without seeing a key and then reviewed the verso against the trial output. Another interpreted the recto from the signs and the same noisy output without the proposed Spanish. Their review concerns the visual distinctions and reconstruction. It does not constitute external project verification.
+
+## Testing the capacity and the price separately
+
+Castillo’s letter of 20 May 1527 provides a same-author spelling for fifteen. In the printed edition he says that the pig his household eats each week costs *quinze pesos de oro*. In the same paragraph he reports a passage expense of 300 pesos for himself, his servants and two horses. The cipher gives 520 pesos for the vessel taken by the factor and the writer. A later memorial by Castillo says he paid 530 pesos under the freight agreement. The 300-peso statement concerns his party’s expenses. Neither it nor the memorial specifies the vessel’s capacity, and the relation between these amounts remains unresolved. [20 May letter, fol. 131v, PDF p. 3](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2046.pdf#page=3) · [Memorial, fol. 191](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2068.pdf#page=1)
+
+For each span below, set it aside and build a temporary key using only words marked `read` elsewhere in the same letter. The test takes their letters from the Spanish reading and their signs from the reviewed transcription. A question mark means the other read words supplied no unique value for that sign. These are internal checks on the published alignment. The counts below measure sign positions, including repeated occurrences.
+
+| Span held out | Result from other read words | Supported positions |
+| --- | --- | --- |
+| Number before the unit, r.11.6–12 | `q?in?ae` | 5/7 |
+| Unit, r.11.13–12.3 | `?oneladas` | 8/9 |
+| Entire price, r.12.7–14.3 | `quin?entoseueintepesosdeoro` | 26/27 |
+
+In the number, the second and fifth signs each occur only here. The sixth is the plain 3 used for *a* at thirteen other positions in read words. The final sign gives *e* in twenty-one such positions. On a fresh comparison of the colour plate, a separate reader found clear paper between the looped sign at r.11.10 and the 3 at r.11.11. The *e* sign at r.11.12 is distinct again. Aligning *quinze* requires setting aside the *a* position. A seven-letter spelling of fifteen genuinely existed around this date. Francisco Delicado’s *Lozana andaluza* prints *quienze* on fol. 41r, but that would put *e* at the position otherwise read as *n*, and *z* at the position read as *a*. Its length alone does not resolve the cipher. The working edition retains fifteen as a conjecture. [Castillo, recto colour plate](https://www.archivonacional.go.cr/web/educativo/catalogo_pacifico.pdf#page=60) · [Delicado, fol. 41r, line 26](https://www.letrasmexicanas.mx/s3/BVMC_OBRAS/ffc/fbd/8a8/2b1/11d/fac/c70/021/85c/e60/64/mimes/imagenes/ffcfbd8a-82b1-11df-acc7-002185ce6064_161.jpg)
+
+A whole-word search in the extracted text of Somoza I, documents 1–25 and 46, and XVII, document 838, found no exact match for `q?in?ae`. Allowing one insertion, deletion or substitution gives *quince*, *quinze*, *quinta* and *quintar* after normalizing accents, ç/c, v/u and y/i. Only the first two name a cardinal number. *Quinta* occurs as an ordinal and *quintar* in an account assessing the royal fifth on enslaved Indigenous people. For `?oneladas`, the sole exact match is *toneladas*. A 1519 shipping inventory actually uses the term for the capacity of the *Vitoria*. The initial *t* in Castillo’s vessel unit still rests on the sign also used in the probable freight word. The search covers single words in these editions, with their OCR errors. It gives no direct evidence for the size of Castillo’s vessel. [Ordinal in doc. XIV, PDF p. 17](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2014.pdf#page=17) · [Tax verb in doc. DCCCXXXVIII, PDF p. 44](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=44) · [Ship inventory, doc. X, PDF p. 1](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2010.pdf#page=1)
+
+In the price clause, the entire tens word follows from signs in other read words. The held-out pattern accommodates the cipher’s *quinientos e veinte pesos de oro* exactly when its single unknown takes *i*. Substituting the memorial’s *treinta* costs three edits even with that free letter. A second model reader independently reconstructed the three held-out spans and checked the 20 May expense against the printed page.
+
+Run `python capacity_check.py` from this directory for the internal checks. For the vocabulary comparison, prepare the 25 UTF-8 text layers using the [existing corpus commands](regional_trial.md#reproduce). Add the two extracts and pass all 27 files to the same script. The reported counts use Poppler 24.02.0.
+
+~~~sh
+curl -fsSL 'https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2046.pdf' -o "$sample/46.pdf"
+curl -fsSL 'https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf' -o "$sample/838.pdf"
+pdftotext -layout "$sample/46.pdf" "$sample/46.txt"
+pdftotext -layout "$sample/838.pdf" "$sample/838.txt"
+python capacity_check.py "$sample"/{0[1-9],1[0-9],2[0-5],46,838}.txt
+~~~
