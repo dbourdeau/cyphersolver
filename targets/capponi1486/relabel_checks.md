@@ -53,3 +53,14 @@ Two isolated blind transcribers (Reader C and Reader D) independently transcribe
 | **Total** | **499** | **496** | **429 / 500 (85.80%)** |
 
 Because `pos_030` L01–L03 suffer heavy verso ink bleed-through, our eye-verified whole-word reading (`transcription.txt` + `reading_words.tsv`) covers the cleaner `pos_030` L04–L08 block alongside `pos_031` L01–L08, marking all remaining bleed-through or ambiguous spans honestly as `HOLE`.
+
+## 4. Round 33 Cross-Check Against Gabbrielli Key 21 (Ilardi Reel 58, Frame 58-25)
+
+Following the Round 33 review pointer to Malcolm McBratney's identification of **Gabbrielli key 21** (*Archivio di Stato di Firenze, Chiavi delle cifre delle lettere ai Dieci di Balìa, vol. 1, An. 1486, Cifra 21, "Victorius filius Petri Com.", filze 36–37*; Ilardi microfilm reel 58, frame `58-25`, Yale Dataverse `doi:10.60600/YU/XKVOWE`, CC0), we compared every one of our 32 gloss-extracted signs directly against the CC0 scan of frame `58-25`:
+- **Zero contradictions** across all 32 independently extracted signs (`A: 8, ||`; `B: 0, a`; `C: 5`; `D: n`; `E: 9, z`; `F: =`; `G: S_GE`; `H: S_OP`; `I: 3`; `L: p, u/M`; `M: S_TO`; `N: b`; `O: ω, π`; `P: 7`; `Q: H`; `R: q`; `S: 6, ∧`; `T: e`; `U/X: x`; `Z: oo`).
+- **Two previously unvalued / polyphonic signs are directly witnessed on Gabbrielli key 21 and added to `key.tsv` (`source = gabbrielli_key21`, 0 context-inferred entries):**
+  1. **`S_TRI` (`∇`) = `e`** (Column E, row 2): resolves both `UNK e` tokens on `pos_031` L05 (`Marcianesche et le genti di Faenza et la squadra d'Anibale`) from `HOLE` to strict `W` (`et`).
+  2. **`q_n` (straight-stemmed `q`) = `n`** (Column N, row 2, distinct from curled-stem `q = r` in Column R): resolves all 5 `non` tokens (`pos_031` L01, L03, L07; `pos_030` L04 ×2) from `W_typo` (`nor`/`ron`) to strict `W` (`non`).
+- The other two unglossed doc-8 marks (`÷` on `pos_030` L05 and `k`-like mark on `pos_030` L06) do not appear in the alphabetic grid of frame `58-25` (nomenclator/nulls `33, 100, III`) and remain honestly marked `UNK` / `HOLE`.
+
+Strict `W` rises from `141/179 (78.8%)` to **`148/179 (82.7%)`** (`pos_031`: `100/119 = 84.0%`; `pos_030`: `48/60 = 80.0%`; `8 W_typo`, `23 HOLE`). Full transcription of the remaining ~97 lines of `doc 8` (`pos_030` L01–L03, L09+, `pos_031` L09+, `pos_032–033`) is queued for a dedicated follow-up PR.

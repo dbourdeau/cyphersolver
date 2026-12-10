@@ -21,15 +21,15 @@ The 30-entry key (`verification/key_v1.tsv`) was extracted **strictly from the c
 
 ## 2. Whole-Word Reading Summary (`verify_replay.py`)
 
-Using the 32-entry purely gloss-attested `key.tsv` (`0 context-inferred entries`, adding only gloss-attested `S_ZZ = z` from `doc 6` L07 `Lorenzo` and `u = ll` from `doc 13` L07 `nella`), we read two continuous bare `doc 8` passages (`13` lines, `892` tokens):
+Using the 34-entry strictly period-witnessed `key.tsv` (`0 context-inferred entries`: 32 gloss-attested entries from `doc 6` & `doc 13`, plus `S_TRI = e` and `q_n = n` directly witnessed on **Gabbrielli key 21**, ASF Dieci di Balìa vol. 1, Ilardi reel 58 frame `58-25`, Yale Dataverse `doi:10.60600/YU/XKVOWE`, CC0 — originally identified by Malcolm McBratney), we read two continuous bare `doc 8` passages (`13` lines, `892` tokens):
 
-| Passage | Lines | Tokens | `W` | `W_typo` | `HOLE` | Read (`W + W_typo`) |
+| Passage | Lines | Tokens | Strict `W` | `W_typo` | `HOLE` | Strict `W` Share |
 |---|---:|---:|---:|---:|---:|---:|
-| `pos_031` (p. 2 top: H1 L01–L06 + L07–L08) | 8 | 544 | 95 | 10 | 14 | **105 / 119 (88.24%)** |
-| `pos_030` (p. 1 middle: L04–L08) | 5 | 348 | 46 | 3 | 11 | **49 / 60 (81.67%)** |
-| **Combined** | **13** | **892** | **141** | **13** | **25** | **154 / 179 (86.03%)** |
+| `pos_031` (p. 2 top: H1 L01–L06 + L07–L08) | 8 | 544 | **100** | 7 | 12 | **100 / 119 (84.0%)** |
+| `pos_030` (p. 1 middle: L04–L08) | 5 | 348 | **48** | 1 | 11 | **48 / 60 (80.0%)** |
+| **Combined** | **13** | **892** | **148** | **8** | **23** | **148 / 179 (82.7%)** |
 
-`python3 targets/capponi1486/verify_replay.py` → **`MISMATCHES: 0`** (31 aligned gloss segments in `gloss_evidence.tsv` + 892 tokens across 179 spans in `reading_words.tsv`).
+`python3 targets/capponi1486/verify_replay.py` → **`MISMATCHES: 0`** (34 strictly period-witnessed key entries, 0 context-inferred; 31 aligned gloss segments in `gloss_evidence.tsv` + 892 tokens across 179 spans in `reading_words.tsv`).
 
 ---
 
