@@ -11,7 +11,7 @@ added at the integration of 12 Nov 2026. The state of each text, the counts and 
 The word counts and the state of each text were changed once more on 14 Nov 2026, when the sign 370 was taken as
 punctuation: the November figures are in "The sign 370 on the image (14 Nov 2026)", as amended on 22 Nov 2026 (three
 one-digit slips seen on the film: 2,609 words, 62 holes, 0.976) and on 24 Nov 2026 (No. 17 read under the short-text
-floor; "Integration of PR #901" at the end of that section). The [11 December comparison of No. 27](#no-27-compared-with-the-third-copy-11-december-2026) brought the thirteen texts to 48 holes. The [Spanish enclosures](#cevallos-and-the-spanish-enclosures-11-december-2026) reduced that to 42. [Nos. 18 and 24](#relative-and-the-commanders-in-no-24-11-december-2026) brought the count to 38 in 2,610. [Nos. 19 and 28](#the-post-office-and-actual-in-nos-19-and-28-11-december-2026) brought it to 35. The [June triplicate](#the-interlinear-copy-of-no-17-11-december-2026) brought it to 33. The [May dispatch](#two-one-digit-slips-in-no-14-11-december-2026) brought it to 31. The [April duplicate and extract](#two-cipher-slips-in-no-12-11-december-2026) bring it to 29 by the contributor's count; the [round 34 review](#maintainers-review-round-34-10-dec-2026) puts two of those back, so the figure is **2,579 of 2,610 (0.988), 31 holes**.
+floor; "Integration of PR #901" at the end of that section). The [11 December comparison of No. 27](#no-27-compared-with-the-third-copy-10-december-2026) brought the thirteen texts to 48 holes. The [Spanish enclosures](#cevallos-and-the-spanish-enclosures-10-december-2026) reduced that to 42. [Nos. 18 and 24](#relative-and-the-commanders-in-no-24-10-december-2026) brought the count to 38 in 2,610. [Nos. 19 and 28](#the-post-office-and-actual-in-nos-19-and-28-10-december-2026) brought it to 35. The [June triplicate](#the-interlinear-copy-of-no-17-10-december-2026) brought it to 33. The [May dispatch](#two-one-digit-slips-in-no-14-10-december-2026) brought it to 31. The [April duplicate and extract](#two-cipher-slips-in-no-12-10-december-2026) bring it to 29 by the contributor's count; the [round 34 review](#maintainers-review-round-34-10-dec-2026) puts two of those back, so the figure is **2,579 of 2,610 (0.988), 31 holes**.
 Sections 1 to 6 are the record of the first contribution (27 Oct 2026), which used the table rebuilt in
 [`../jqa`](../jqa/NOTES.md) and read frame 0039 at 0.678; the reading of frame 0039 was replaced on 31 Oct 2026
 (PR #200, 0.965 of the words).
@@ -814,7 +814,7 @@ Blocked from outside: 1077 for tro- (open-codes), "arrival" and "leather" (illeg
 Workable, listed under Checks not made: the two letters at the Library of Congress, the editors' notes and printed texts
 in a browser, the sheet image at 577, the rest of T260 rolls 7-8. Until those are done this part stays in progress.
 
-## No. 27 compared with the third copy, 11 December 2026
+## No. 27 compared with the third copy, 10 December 2026
 
 Andrew Beling's reading of 24 March 1815 used copies A and B. The third copy identified by the catalogue has a contemporary decipherment between the lines. Its heading reads “No. 27.” In Erving's instructions the annotator writes “under your care until my arrival.” The two other copies both have 572.1001 at “care.” The third copy also supplies “no” in “lose no time” and has 1515 and 1519 where the other copies appeared to have 1575 and 1579. These readings support “ordinary” and “troops” with the existing key. The date of Brent's departure reads 13th in A and 12th in B and C.
 
@@ -822,19 +822,19 @@ Erving enclosed a copy of his 20 February letter with his dispatch of 28 Februar
 
 The revised reading has 775 of 778 counted words supported (previously 761); 773 of 778 after the round 34 review (below). Two groups and one conjectural word remain. Across all thirteen Morris texts the existing count is now 2,561 of 2,609. The manuscript references, variants and limits are in the [third-copy comparison](beling/letters/1815-03-24/third_copy.md).
 
-## Cevallos and the Spanish enclosures, 11 December 2026
+## Cevallos and the Spanish enclosures, 10 December 2026
 
 Erving’s dispatch No. 4 preserves copies of the 20 November 1814 note in Spanish and in English. The National Archives copy is on M31 roll 15, frames 0099–0100. A duplicate in the James Monroe Papers, series 1, reel 5, images 916–917, supplies a second comparison. Both Spanish copies confirm *elevado*, *Mr*, *época*, *tiene*, *el* and *vida*. They also agree on *efectivo* after *reconocimiento* and *confidencialmente* after *conmigo*. Morris’s encoded text goes directly across both positions. The two copies vary elsewhere, including in the opening words of the third paragraph. [Comparison with the coded lines and both translations](beling/letters/1814-11-20_Cevallos/enclosures.md).
 
 The coded reading now has 306 of 306 words supported, previously 300. Across the thirteen Morris texts the combined count after both December comparisons is 2,567 of 2,609 (98.4%). The surviving key still gives literal misfits at several of these positions.
 
-## Relative and the commanders in No. 24, 11 December 2026
+## Relative and the commanders in No. 24, 10 December 2026
 
 The December clerk supplies “U States” in the proposed declaration of war and “relative” before “to Louisiana and Florida.” In 842.145[3], the stroke can remove the n of June. Under I/J and U/V the remaining Jue gives ive, completing relat-ive. The same pair now reads at two sites in No. 18. The court newspaper of 3 December names both of the expedition commanders, Pascual Liñan and Pablo Morillo. The literal Murillo in Morris’s dispatch is retained. [Sources and line comparison](beling/letters/1814-12-30_No24/december_checks.md).
 
 No. 18 has 301 of 308 counted words supported (previously 299). No. 24 has 131 of 131 (previously 128 of 130). Expanding the single bracketed guess for “United States” adds one counted word under word_share.py. Across all thirteen texts 2,572 of 2,610 are supported (38 holes).
 
-## The post office and actual in Nos. 19 and 28, 11 December 2026
+## The post office and actual in Nos. 19 and 28, 10 December 2026
 
 No. 19 says the post office “cautiously guards against the introduction of foreign papers.” Group 515 gives *cause* on both halves of the key. The two withdrawal marks remove s and e, leaving *cau* before the intact *ti-ous-ly*. For *actual*, October’s 1150 and May’s 1151 and 1153 all differ by one digit from 1154. Its value *val* gives *ual* under the key’s U/V convention. The reading marks the three corrected syllables. No. 19 moves from 100 to 102 of 104 coded words, and No. 28 from 70 to 71 of 71. The total is 2,575 of 2,610 with 35 gaps. [Manuscripts, key rows and candidate test](beling/letters/1814-10-27_No19/october_may_checks.md).
 
@@ -842,15 +842,15 @@ No. 19 says the post office “cautiously guards against the introduction of for
 
 - 515 or 575 (No. 19, frame 0149, corresponding to 139.08) - read: 575 (515 possible on 0149), *cau* in *cautiously*; checked: image, decode. Its middle digit resembles 1 on 0149; the duplicate on 0147 favours 7; the earlier transcription has 575 in all copies. Both routes give *cautiously* under the one-digit rule.
 
-## The interlinear copy of No. 17, 11 December 2026
+## The interlinear copy of No. 17, 10 December 2026
 
 The triplicate of the 21 June 1814 dispatch, filed immediately before the duplicate used for the first reading, gives 1310 clearly with *present* above it. At 1306.1159.393 the annotator writes *prudent*. The mark under 1159 removes e from *ved*. Its surviving letters give *ud* in the U/V column. The marked group also supplies *ud* in March’s *loudly*, confirmed by the interlinear on frame 0207. No. 17 now has 34/34 supported cipher words and meets the usual read bar. The thirteen texts have 2,577 of 2,610 supported, with 33 gaps. [Manuscripts, aligned passages and transcription](beling/letters/1814-06-21_No17/june_checks.md).
 
-## Two one-digit slips in No. 14 (11 December 2026)
+## Two one-digit slips in No. 14 (10 December 2026)
 
 In the 11 May dispatch the key gives *thr-eat-en* after a one-digit correction of 1058. Two later dispatches repeat the marked sequence for *Louisianna* with 1527 where May has 1327. Noah’s published agreement identifies the agent for the captives at Algiers. The May count is 153/157 and the thirteen-text count is 2,579/2,610. [Manuscript lines, key test, agreement and remaining conjectures](beling/letters/1814-05-11_No14/may_checks.md).
 
-## Two cipher slips in No. 12 (11 December 2026)
+## Two cipher slips in No. 12 (10 December 2026)
 
 The two copies of the 4 April dispatch repeat 767 in *expectation* and 729 in *rendering*. The postscript supplies the intended 764. In March 1815 the clerk glossed the complete sequence with 728 as *rendering*. The whole-word reading *here* remains conjectural. The April reading is 178/179 and the thirteen texts total 2,581/2,610. The Spanish parliamentary minutes identify the 13 March tobacco vote described just before the cipher. [Figures, parallel passages and minutes](beling/letters/1814-04-04_No12/april_checks.md).
 
