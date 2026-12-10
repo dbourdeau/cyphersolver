@@ -284,11 +284,11 @@ The same campaign account makes a geographical discrepancy visible. At f.148r.22
 
 ## Remaining gaps
 - groups cut by the binding at the right edge of ff.147v-151v (20 partly visible and not restored, 27 wholly lost; 12 of the 47 carry a bracketed supplement since 1 Dec 2026, counted as holes) - blocker: illegible; microfilm image, a clear copy would restore them
-- f.147v.4 has 661 (*i*) before *navires*. At f.147v.9, groups 5–6 give *se-le* for conjectural *zèle* and group 9 is *t* before the gutter. These four intact groups remain open.
-- f.147v.24–25: three complete groups (*au*, *i*, *si*) flank the cut edge in probable *au[ra] [sa]isi*. The omitted groups and their number remain unverified.
-- f.148r.13 group 11 reads 671 (*bateau*) in *finira [?sa] campagne ici*. A new witness could establish the intended determiner.
+- f.147v.4 has 661 (*i*) before *navires*. At f.147v.9, groups 5–6 give *se-le* for conjectural *zèle* and group 9 is *t* before the gutter. These four intact groups remain open - blocker: open-codes; cells confirmed on the key sheets, the words are not identified.
+- f.147v.24–25: three complete groups (*au*, *i*, *si*) flank the cut edge in probable *au[ra] [sa]isi*. The omitted groups and their number remain unverified - blocker: illegible; cut by the binding, no second image or copy (the C-2402 transcript at the expected place is a different letter).
+- f.148r.13 group 11 reads 671 (*bateau*) in *finira [?sa] campagne ici*. A new witness could establish the intended determiner - blocker: open-codes; 671 is *bateau* on both sheets and does not fit the phrase.
 - f.148v.17 "de b l[..]" (2 groups) after "quinze autres chargés du" - blocker: open-codes; the word is not identified
-- f.149r.7 group 8 is 161, *obstacle*, where *séduisantes* requires *i* (661). The manuscript gives 161. See the April 8 comparison above.
+- f.149r.7 group 8 is 161, *obstacle*, where *séduisantes* requires *i* (661). The manuscript gives 161. See the April 8 comparison above - blocker: open-codes; a writing slip for 661 fits the sense but stays conjectural.
 - f.149v.17-18 "ceux un | ton" (2 groups) - blocker: open-codes; cells 494 and 152 (ton) confirmed on the alphabetical sheet, the sense is not
 - f.150v.23 "moyen" (1 group; read "de [?la] Colonie" as a marked conjecture since 1 Dec 2026) and f.151v.19-20 "je vous ent[..] e" (3 hole marks: 350 ent and 471 e are legible groups, the 5~ between them is cut by the binding; 350 is held against the patch's 353) - blocker: open-codes; cell 473 = moyen confirmed, the words are not identified
 - cat. 1389: eight groups partly lost at the binding, including 47~ in *répo[n]ses* at f.68v.1 (see cat1389/reading_notes.md) - blocker: illegible; a second image showing the cut digits would settle these supplements
@@ -336,3 +336,17 @@ decode, stats), `WORKLOG.md`, `profile.json`; `cat1388/`, `cat1389/`, `cat1390/`
 Image credit: Library and Archives Canada (LAC) / Archives nationales d'outre-mer (ANOM), via New France Archives.
 
 Count check, 14 Nov 2026 (settled): gaps.json keyed the "de moyen" gap as f150v.24, but `tools/lines.py` numbers that line f150v.23 (the file's 24th row of the folio counts a comment line), so `tools/stats.py` skipped its 2 groups and reported 24. With the key corrected to f150v.23 the tool gives 26 legible unread groups (1.1%) in the same 9 places, 2326 groups read as written and 2351 (97.0%) with the 25 restored ones. The word measure (1383 words, 100 holes, 0.933) is not changed by this: "de moyen" was already among its holes or is to be rechecked there (not recounted today).
+
+## Maintainer review (10 Dec 2026, round 33, PR #1694 / issue #1693)
+
+- Cherry-picked minimumnz's six commits (OpenAI Codex). Word measures recomputed with
+  `research/reading_audit/v10_relabel.measure_text` on the four readings: 2,055/7 (0.997), 707/9 (0.987), 237/3 (0.988),
+  1,364/102 (0.930), as stated at the top. Group total 7,531/7,631 agrees with `profile.json` `fraction_read_source`.
+- Key changes checked against Brice Dudout's independent table transcription (`cat1388/dudout/key.tsv`): it gives
+  139 autre, 161 obstacle, 440 oppo, 458 tour, 65 pre, 638 co, 639 com, the values now used. The LAC images
+  (central.bac-lac.gc.ca) are refused by this session's proxy, so the sheets and the manuscript groups were not seen in review.
+- Most of the new readings had been proposed by Brice Dudout (PR #268 and his 1391 reading); the PR credits him. The
+  river and army-comparison restorations ([tour]ner, [pre]noient, [com]battans, [les], [de], [à]) are supplied and counted
+  as holes; *Ca[?p] Rouge* stays marked.
+- Four new gap lines had lost their blocker types; added (open-codes for intact groups whose words are not identified,
+  illegible for the binding at f.147v.24-25). Class unchanged: read in part (1391 under the bar from the binding and open groups).
