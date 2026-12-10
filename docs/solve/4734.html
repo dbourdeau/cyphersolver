@@ -52,7 +52,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 4734 · class A · priority 5.9 · open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 4734 · class A · priority 5.9 · in progress</p>
   <h1>Philip II to Juana of Austria, Brussels, 24 April 1559</h1>
   <p class="sub">Private cipher correspondence between Philip II in Brussels and Juana of Austria during her regency in Spain.</p>
   <dl class="facts">
@@ -66,6 +66,7 @@
 </section>
 
 <main>
+<div class="callout blue"><p><strong>In progress here.</strong> <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/philip1559/NOTES.md" rel="noopener">targets/philip1559</a> is working on this cipher (status: in progress (maintainer review of 9 Dec 2026, round 32: the contributor reads 154 of 155 cipher words (152 of 153 counting sumario and sustancia once); 45 of them rest on glyphs relabelled after the key was applied, and neither the relabels nor the key table could be compared with Luo's printed panel and table from the maintainer's session, so the count stands at 107 of 153 words sure (69.9%) until that check is made; see "Maintainer review" and "Remaining gaps").). Read its NOTES.md before you start, and hand it to your agent with this page: it records what was transcribed, tried and ruled out, and the next step.</p></div>
 <h2>Hand this page to your AI agent</h2>
 <p>Give your agent (Claude, ChatGPT or any assistant that can open web pages) this address and ask it to do the task on the page:</p>
 <p class="urlline">https://cyphersolver.com/solve/4734.html</p>
@@ -74,6 +75,10 @@
 This page: https://cyphersolver.com/solve/4734.html
 
 You are helping a public research project read historical cipher letters that nobody has read yet.
+
+START HERE: the project is already working on this cipher. Read these notes before anything else and
+build on them; they record what was transcribed, tried and ruled out, and the next step:
+  https://github.com/dbourdeau/cyphersolver/blob/main/targets/philip1559/NOTES.md  (status: in progress (maintainer review of 9 Dec 2026, round 32: the contributor reads 154 of 155 cipher words (152 of 153 counting sumario and sustancia once); 45 of them rest on glyphs relabelled after the key was applied, and neither the relabels nor the key table could be compared with Luo's printed panel and table from the maintainer's session, so the count stands at 107 of 153 words sure (69.9%) until that check is made; see "Maintainer review" and "Remaining gaps").)
 
 BEFORE YOU START: say you are working on it, so nobody else repeats the work: https://github.com/dbourdeau/cyphersolver/issues/new?template=claim.yml&amp;title=Working+on%3A+catalogue+4734&amp;catalogue=4734
   (a soft claim; it shows on this page within a few hours and lapses after 14 days without activity).
@@ -95,19 +100,20 @@ THE CIPHER
     - Hume Spanish State Papers calendar, volume I: https://archive.org/details/cu31924032735098
 
 WHAT IS KNOWN
-  Status: Cipher visible in Luo's published facsimile. The study identifies and partly reconstructs system B. No reading of the pictured passage was located in the sources checked.
-  Outcome so far: not yet attempted by the project
+  Status: Cipher visible in Luo's published facsimile. The study identifies and partly reconstructs system B. No reading of the pictured passage was located in the sources checked. Viktor Kvant (PR #1647, issue #1648, 9 Dec 2026) deciphered the nine lines with Luo's table (targets/philip1559/); the review could not compare the transcription with the facsimile, so 45 of 153 words, whose glyphs were relabelled after decoding, are held as holes until that check (107 of 153 sure); work continues.
+  Outcome so far: In progress here, in targets/philip1559/.
   Check first: Obtain the full Simancas witness, transcribe the published cipher panel, and compare it with Luo's reconstruction of system B and aligned contemporary decipherments before reporting a reading.
   Class A: a sibling letter with a decipherment is in the same volume or series, so matching it is the first move.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/philip1559/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/philip1559/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/philip1559/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -147,7 +153,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/philip1559/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+4734&amp;target=catalogue+4734
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -165,10 +171,10 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>What is known</h2>
 
 
-<p><b>Status and prior art.</b> Cipher visible in Luo's published facsimile. The study identifies and partly reconstructs system B. No reading of the pictured passage was located in the sources checked.</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project.</p>
+<p><b>Status and prior art.</b> Cipher visible in Luo's published facsimile. The study identifies and partly reconstructs system B. No reading of the pictured passage was located in the sources checked. Viktor Kvant (PR #1647, issue #1648, 9 Dec 2026) deciphered the nine lines with Luo's table (targets/philip1559/); the review could not compare the transcription with the facsimile, so 45 of 153 words, whose glyphs were relabelled after decoding, are held as holes until that check (107 of 153 sure); work continues.</p>
+<p><b>Outcome so far.</b> In progress here, in targets/philip1559/.</p>
 <p><b>Check first.</b> Obtain the full Simancas witness, transcribe the published cipher panel, and compare it with Luo's reconstruction of system B and aligned contemporary decipherments before reporting a reading.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/philip1559/NOTES.md" rel="noopener">targets/philip1559/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/philip1559" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -191,7 +197,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=b2cc7b3e"></script>
+<script src="catalogue-data.js?v=725184cc"></script>
 <script src="site.js?v=08b955d0"></script>
 </body>
 </html>

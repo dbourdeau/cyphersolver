@@ -52,7 +52,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 6173 · class B · priority 5.0 · open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 6173 · class B · priority 5.0 · in progress</p>
   <h1>Cipher postscript of the Marquis of La Fuente to the Count of Peñaranda, 29 December 1645</h1>
   <p class="sub">A substantial encrypted postscript in the correspondence of Spain’s ambassador in Venice with a plenipotentiary at the Münster peace negotiations. The clear main letter reports news from Candia and Constantinople.</p>
   <dl class="facts">
@@ -66,6 +66,7 @@
 </section>
 
 <main>
+<div class="callout blue"><p><strong>In progress here.</strong> <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/fuente1645/NOTES.md" rel="noopener">targets/fuente1645</a> is working on this cipher (status: in progress (filed 9 Dec 2026, round 32, from issue #1635 by bdudout, Brice Dudout). The plain copy of the time). Read its NOTES.md before you start, and hand it to your agent with this page: it records what was transcribed, tried and ruled out, and the next step.</p></div>
 <h2>Hand this page to your AI agent</h2>
 <p>Give your agent (Claude, ChatGPT or any assistant that can open web pages) this address and ask it to do the task on the page:</p>
 <p class="urlline">https://cyphersolver.com/solve/6173.html</p>
@@ -74,6 +75,10 @@
 This page: https://cyphersolver.com/solve/6173.html
 
 You are helping a public research project read historical cipher letters that nobody has read yet.
+
+START HERE: the project is already working on this cipher. Read these notes before anything else and
+build on them; they record what was transcribed, tried and ruled out, and the next step:
+  https://github.com/dbourdeau/cyphersolver/blob/main/targets/fuente1645/NOTES.md  (status: in progress (filed 9 Dec 2026, round 32, from issue #1635 by bdudout, Brice Dudout). The plain copy of the time)
 
 BEFORE YOU START: say you are working on it, so nobody else repeats the work: https://github.com/dbourdeau/cyphersolver/issues/new?template=claim.yml&amp;title=Working+on%3A+catalogue+6173&amp;catalogue=6173
   (a soft claim; it shows on this page within a few hours and lapses after 14 days without activity).
@@ -94,19 +99,20 @@ THE CIPHER
     - Existing volume-level catalogue entry: https://cyphersolver.com/solve/843.html
 
 WHAT IS KNOWN
-  Status: The long cipher postscript is visible on the signed Venetian letter. No full reading of this exact 29 December postscript was located in the checked sources. The same writer’s 15 and 22 December letters in this volume have separate period readings, but their clear openings and dates differ.
-  Outcome so far: not yet attempted by the project
+  Status: The long cipher postscript is visible on the signed Venetian letter. No full reading of this exact 29 December postscript was located in the checked sources. The same writer’s 15 and 22 December letters in this volume have separate period readings, but their clear openings and dates differ. Update 9 Dec 2026 (Brice Dudout, issue #1635; checked on the PARES image in the round-32 review): the plain copy of the time of this postscript is on the next folio, numbered 10 (frame 13 right), dated Venice 29 December ('Despues de hauer escrito a V.E. me auisa un amigo que en las ultimas cartas ...'), so the postscript is deciphered at the time (existing). Filed as targets/fuente1645 (in progress); the entry is removed once the transcription and the comparison are filed.
+  Outcome so far: In progress here, in targets/fuente1645/.
   Check first: Gallery frame 11 right and frame 12 left, manuscript-side numbers 8–9. The cipher starts immediately below the dated closing and continues overleaf above the signature.
   Class B: part of a key or a known cipher family of the same office is in print or on DECODE.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/fuente1645/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/fuente1645/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/fuente1645/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -146,7 +152,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/fuente1645/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+6173&amp;target=catalogue+6173
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -164,10 +170,10 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>What is known</h2>
 
 
-<p><b>Status and prior art.</b> The long cipher postscript is visible on the signed Venetian letter. No full reading of this exact 29 December postscript was located in the checked sources. The same writer’s 15 and 22 December letters in this volume have separate period readings, but their clear openings and dates differ.</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project.</p>
+<p><b>Status and prior art.</b> The long cipher postscript is visible on the signed Venetian letter. No full reading of this exact 29 December postscript was located in the checked sources. The same writer’s 15 and 22 December letters in this volume have separate period readings, but their clear openings and dates differ. Update 9 Dec 2026 (Brice Dudout, issue #1635; checked on the PARES image in the round-32 review): the plain copy of the time of this postscript is on the next folio, numbered 10 (frame 13 right), dated Venice 29 December ('Despues de hauer escrito a V.E. me auisa un amigo que en las ultimas cartas ...'), so the postscript is deciphered at the time (existing). Filed as targets/fuente1645 (in progress); the entry is removed once the transcription and the comparison are filed.</p>
+<p><b>Outcome so far.</b> In progress here, in targets/fuente1645/.</p>
 <p><b>Check first.</b> Gallery frame 11 right and frame 12 left, manuscript-side numbers 8–9. The cipher starts immediately below the dated closing and continues overleaf above the signature.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/fuente1645/NOTES.md" rel="noopener">targets/fuente1645/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/fuente1645" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -190,7 +196,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=b2cc7b3e"></script>
+<script src="catalogue-data.js?v=725184cc"></script>
 <script src="site.js?v=08b955d0"></script>
 </body>
 </html>
