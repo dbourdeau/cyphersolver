@@ -95,35 +95,35 @@
   },
   {
    "id": "4523",
-   "shelfmark": "Nationaal Archief, The Hague, 1.01.02 (Staten-Generaal), inv. nr. 6898, scans 0284 l-r, 0285 l; duplicate 0389 r",
-   "date": "19 Sep 1626 (with a preceding undated unit)",
+   "shelfmark": "Nationaal Archief, The Hague, 1.01.02 (Staten-Generaal), inv. 6898: 0283 right–0284 upper right (duplicate 0425–0426, clear copy 0287–0288); 0284 lower right–0285 left (duplicate 0389 right)",
+   "date": "5 and 19 Sep 1626 (clear copy of first dispatch headed 6 Sep)",
    "year": 1626,
    "country": "The Netherlands",
    "route": "Constantinople -> The Hague",
    "language": "Dutch",
-   "pages": 3,
+   "pages": 4,
    "cleartext_in_document": "separate passages",
    "plaintext": {
     "location": [
      "separate folio"
     ],
     "partial": true,
-    "source": "A contemporary Translaet headed 6 September on 6898_0287 r matches the opening of the unit of 5 Sep 1626 (Daniel Bourdeau's sweep, research/sweep_2026-12-06_500_europe_haga/README.md, found before the attempt); not used and not compared here."
+    "source": "The contemporary Translaet on 0287 right–0288 right covers the 5 September dispatch and is headed 6 September. Located by Daniel Bourdeau before the first attempt, collated against both ciphers in the extension. The 19 September dispatch is a separate unit."
    },
    "length": {
-    "tokens": 2959,
-    "distinct": 29,
+    "tokens": 4223,
+    "distinct": 30,
     "unit": "mixed",
     "measured": true,
-    "file": "4523_transcription.txt"
+    "file": "4523_unitA_transcription.txt"
    },
    "transcription": {
     "by": "llm from images",
     "source": "Nationaal Archief public IIIF scans (max size ~5000 px wide), cut into strips and enlarged",
     "image_quality": "good",
-    "notes": "Sign by sign, each sign written as its R2118 key letter; codes in parentheses."
+    "notes": "Sign by sign, each sign written as its R2118 key letter; codes in parentheses. The combined sign count uses the 5 Sep raw transcription and the 19 Sep collated reading (method and individual counts in NOTES)."
    },
-   "read": "read in part"
+   "read": "read"
   },
   {
    "id": "4524",
@@ -279,12 +279,12 @@
   "key_order": "random",
   "word_division": "kept",
   "sibling_key": "haga1620 (DECODE R2118), same key",
-  "notes": "No sign outside the 1620 alphabet in 1623-1628. Hypothesis, not measured: code 43 is the Emperor himself in these letters, suggesting the inferred numbering of the cropped column 37-45 is one row off (see NOTES.md)."
+  "notes": "The 1620 alphabet applies throughout. The contemporary decipherments of 5 Sep 1626 and 27 Nov 1627 give the emperor for (43). The numbering of the adjoining rows of the cropped key remains conjectural."
  },
  "conditions": {
   "prior_solution": {
    "exists": "partial",
-   "where": "Keyed samples (opening, middle, close) by Daniel Bourdeau, research/sweep_2026-12-06_500_europe_haga_siblings/KEY_COMPARISON.md; contemporary Translaeten (clear copies made at the time) of the 5 Sep 1626 unit's opening (6898_0287 r) and of the 27 Nov 1627 block (6899_0030-0031), located by Daniel Bourdeau before the attempt. The November 1627 Translaet was subsequently collated with the completed block; no edition found by him in Heeringa or Van Oordt",
+   "where": "Keyed samples (opening, middle, close) by Daniel Bourdeau, research/sweep_2026-12-06_500_europe_haga_siblings/KEY_COMPARISON.md; contemporary Translaeten (clear copies made at the time) of the 5 Sep 1626 unit (6898_0287 r–0288 r) and of the 27 Nov 1627 block (6899_0030-0031), located by Daniel Bourdeau before the attempt. Both Translaeten were subsequently collated with the complete corresponding cipher blocks; no edition found by him in Heeringa or Van Oordt",
    "found": "before attempt",
    "used": true
   },
@@ -296,11 +296,11 @@
   "human_role": "Brice Dudout's project setup: the leads were taken from the catalogue and assigned to Claude Code; no target-specific intervention.",
   "tools": [
    "sips (crops)",
-   "Pillow (scan crops, November 1627 extension)"
+   "Pillow (scan crops, September 1626 and November 1627)"
   ],
   "models": [
    "claude-opus-5-5",
-   "OpenAI Codex (November 1627 extension)"
+   "OpenAI Codex (September 1626 and November 1627 extensions)"
   ],
   "sessions": 2,
   "first_date": "2026-12-08",
@@ -403,6 +403,12 @@
    "kind": "verification",
    "what": "27 Nov 1627 block: deciphered all eighteen continuation lines with R2118, separately transcribed the contemporary decipherment, then compared the witnesses. The clear text explicitly expands (43) as the German emperor twice. It also confirms (3), (52), (62) and (63).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "Read the 35-line opening on 0283 right and the corresponding text on 0425 right independently with R2118. Compared them with the full contemporary decipherment on 0287–0288, checked the six previously marked tokens on 0284, and recorded the date and substantive wording differences.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -413,18 +419,18 @@
    "catalogue correction"
   ],
   "class": "read in part",
-  "fraction_read": 0.974,
+  "fraction_read": 0.979,
   "verification": [
    "key confirms",
    "historical consistency"
   ],
-  "notes": "Six of the eight catalogued units meet the read bar; 4545 is read in part (torn corner) and 4523 is read in part because the opening of its 5 Sep 1626 unit (6898_0283 r) is not transcribed. fraction_read = sure words over all words of the catalogued units' reading files (2,274 of 2,334); over all twelve blocks, with the 47-word 1623 sample (no sign-by-sign file) and the 27 Nov 1627 block, 2,535 of 2,599. The November 1627 cipher is now collated with its contemporary Translaet. The rest of the second 1623 unit and the opening of the 5 September 1626 unit remain workable. The decryption fields point to sign-by-sign key outputs.",
+  "notes": "Seven of the eight catalogued units meet the read bar. The damaged 24 June 1628 dispatch remains partly read. The ten catalogued blocks have 2,549 certain word tokens of 2,604. Including the uncatalogued 47-word 1623 sample and the 27 November 1627 block gives 2,810 of 2,869. The rest of the second 1623 unit is still workable.",
   "credits": [
    {
     "who": "contemporary",
     "role": "key or decipherment used",
-    "note": "key R2118 (alphabet and 116-code nomenclator) and the contemporary Translaet of 27 November 1627",
-    "source": "DECODE R2118 and NL-HaNA 1.01.02 inv. 6899 scans 0030–0031"
+    "note": "R2118 alphabet and nomenclator, and the contemporary Dutch decipherments of the September 1626 and November 1627 blocks",
+    "source": "DECODE R2118 and NL-HaNA 1.01.02 inv. 6898 scans 0287–0288, inv. 6899 scans 0030–0031"
    },
    {
     "who": "bourdeau",
@@ -441,7 +447,7 @@
    {
     "who": "minimumnz",
     "role": "transcription",
-    "note": "OpenAI Codex, cipher continuation, reading and collation of the uncatalogued 27 Nov 1627 block with the contemporary Translaet",
+    "note": "OpenAI Codex, transcriptions and readings extending the dispatches of 5 Sep 1626 and 27 Nov 1627, compared with their contemporary decipherments",
     "date": "2026-12-11"
    }
   ],
@@ -511,25 +517,25 @@
    },
    {
     "doc": "4523",
-    "label": "4523, undated unit preceding the 19 Sep 1626 block",
+    "label": "4523, dispatch of 5 Sep 1626 preceding the 19 Sep block",
     "transcription": "4523_unitA_transcription.txt",
     "decryption": "4523_unitA_transcription.txt",
     "translation": "4523_unitA_en.md",
-    "state": "read in part",
+    "state": "read",
     "language": "nl",
-    "summary": "Undated unit before the 19 Sep block: Haga urges the Kings of Bohemia, Denmark and Sweden to send ambassadors at once; with the Porte's favour and the Bassa of Buda (19), usurped lands would return to their lords; the best road to peace in Germany is to frighten (43) with the Turks so that he withdraws his armies from the Evangelical princes' lands.",
-    "read_share": 0.983,
+    "summary": "Haga describes the renewal of orders to Mortaza Pasha after Mehemet Pasha’s death, the status of the truce, and the conditions on passage for imperial ambassadors. He urges the kings of Bohemia, Denmark and Sweden and their confederates to send envoys.",
+    "read_share": 0.998,
     "reading_review": {
-     "grade": "B",
-     "by": "Claude Opus 5.5",
-     "date": "2026-12-09",
-     "independent": false,
-     "note": "Sign-by-sign transcription in key letters, segmented and normalised in the reading; every sentence builds. 357 words: 353 certain, 4 probable, 0 restored, 0 unresolved. Write-up sweep (9 Dec 2026): {iae-}ren (an e supplied) and {christ-}enen (a doubled t dropped) are now marked and counted as holes: 351 of 357 sure."
+     "grade": "A",
+     "by": "OpenAI Codex (separate clear-copy reader)",
+     "date": "2026-12-11",
+     "independent": true,
+     "note": "Read the contemporary Dutch independently, then checked the complete Dutch and English. The pashas’ names, the orders, friendship clause and ending agree. The negative sense of genige raised in review has a period lexical parallel recorded in NOTES. The translation leaves the subject of coemende open."
     },
     "reading": "4523_unitA_reading.txt",
-    "cipher_words": 357,
-    "holes": 6,
-    "note": "Read in part: its opening on 6898_0283 r is not transcribed (a duplicate on 0425 r - 0426 r is dated 5 September)."
+    "cipher_words": 627,
+    "holes": 1,
+    "note": "Both cipher copies give 5 September; the contemporary Dutch decipherment gives 6. All 86 physical lines of 0283 right–0284 upper right are covered. The one marked token corrects the primary cipher’s trant-|laet."
    },
    {
     "doc": "4523",
@@ -707,7 +713,7 @@
    "../haga1620/KEY_NOMENCLATOR.md"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "Reading files of the ten catalogued blocks, recount of 9 Dec 2026 (claims review): whitespace tokens, holes = inside or touching {probable}, [restored], ‹unresolved› or a doubtful code (n?): 2,274 of 2,334 sure; 60 holes = 41 probable (40 words, one code), 2 restored, 17 unresolved.",
+  "fraction_read_source": "Ten catalogued reading files, 2,549 of 2,604 word tokens certain. The 55 holes comprise 36 probable (35 words and one doubtful code), 2 restored and 17 unresolved. Non-comment whitespace tokens containing a letter, digit, ? or ‹ count once. Tokens touching a marked span or a doubtful code count as holes. Physical line splits count twice.",
   "gaps": [
    {
     "item": "4545, ends of lines 1-10",
@@ -720,12 +726,7 @@
     "detail": "the same key applies. The scans are public; only this session's proxy refused the Nationaal Archief image server (9 Dec 2026)."
    },
    {
-    "item": "4523 unit A (5 Sep 1626), its opening on 6898_0283 r, not transcribed",
-    "blocker": "workable",
-    "detail": "a duplicate on 0425 r - 0426 r is dated 5 September; a Translaet on 0287 r matches the opening (Daniel Bourdeau's sweep). The scans are public; only this session's proxy refused the Nationaal Archief image server (9 Dec 2026)."
-   },
-   {
-    "item": "41 words marked {probable} across the catalogued units (40 words and one doubtful code)",
+    "item": "36 tokens marked {probable} across the catalogued units (35 words and one doubtful code)",
     "blocker": "workable",
     "detail": "look-alike 2-signs (s / l) decided by sense need the enlarged scans; the copyists' slips among them stay holes. The scans are public; only this session's proxy refused the Nationaal Archief image server (9 Dec 2026)."
    }
