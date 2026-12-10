@@ -1,7 +1,7 @@
 # Count Palatine Johan Casimir (Stockholm) to Gustav II Adolf, 1631-1632: two-digit letter cipher with a nomenclator (catalogue 5436, 5437, 5392, 5348, 5349)
 
-Status: in progress (decoded, not read: the proposed polyphonic table is not established and the decryptions do not read
-without sense-correction; see "Checked here")
+Status: in progress (key recovered from adjacent plaintext (glossed duplicate of 5 March 1632), decoded, not yet read: the
+polyphony is confirmed by the gloss, the held-out test of the key failed at 0.738; see the addendum of 9 Dec 2026)
 
 Stockholm, Riksarkivet, *Skrivelser till Gustav II Adolf*, SE/RA/1133/1133.07/27 (image series R0002222, Public Domain
 Mark). Letters of Johan Casimir, Count Palatine (Pfalzgraf Johann Kasimir of Zweibrücken-Kleeburg), from Stockholm, clear
@@ -47,23 +47,108 @@ read (sure + probable), "read in part".
 
 Outcome: **not solved** (decoded, not read), key partial.
 
+## Key recovered from adjacent plaintext (glossed duplicate of 5 March 1632), decoded, not yet read — Brice Dudout, 9 Dec 2026
+
+Contributed by Brice Dudout (with Claude Opus 5.5 agents). Builds on Viktor Kvant's transcriptions and his polyphony hypothesis (issue #1574),
+and follows the next step named in round 29: the 5 March 1632 dispatch in the same volume. No images are included.
+
+**The glossed duplicate.** The 5 March 1632 dispatch survives twice: the bare original in Casimir's cipher (R0002222 frames 163-164) and a
+"Doublet" (frames 166-168) enciphered in a *second*, nearly monoalphabetic two-digit cipher, over which a contemporary hand wrote the
+plaintext of most runs. We transcribed both (`transcriptions/construction_0305_*.txt`), learned the Doublet's key from its glosses (61 values),
+decoded the Doublet, and aligned the two copies word by word on the clear text (`scripts/align.py`, `alignment_0305_original_doublet.tsv`,
+230 aligned cipher words).
+
+**The polyphony is real.** The alignment gives one number for two or three letters, independently of Kvant's table:
+27 = h/a (haupt = 27.27.38.29.32, haben = 27.27.35.36.64), 30 = i/r, 32 = o/t, 50 = a/d, 55 = l/s, 28 = b/g, 35 = b/i, 73 = e/m/r,
+36 = e/t (vota = 82.39.36.27); words: 36.82.52.64.28.73.52.35.55.42.27.36 = evangelische, 85.30.55.52.73.49 = willen,
+40.36.55.32.30.32.82.30.73.30.36.64 = restituiren, 38.36.29.64.61 = feind. Code groups seen in the same alignment: 1537 zu, 1590 in/zu,
+749 and 796 Haus, 1108 Österreich, 1206 Reich, 1244 Schweden, 543 and 500 Frankreich, 885 König, 754 halten, 227 assistentz, 278/328 Bayern
+(single or double occurrences, by alignment, not checked one by one).
+Key `key_k4.tsv` (23 numbers): K1 from equal-length aligned words, K2 by DP alignment of unequal words, then five values read on construction
+words only (38 f, 52 a, 73 r, 29 i, 36 t). Numbers 13, 33, 34, 48, 56, 63, 94, 95 and most codes remain without value.
+Calibration on the construction letter: 0.914 of words of >= 3 groups readable (controls max 0.406).
+
+**Held-out test: FAIL.** Pre-registered (`verification/PREREG-C1632.md`, frozen hashes timestamped by DigiCert 2026-12-09 19:03:58 GMT;
+blind transcriptions frozen 18:58:04 GMT before any decoding). Two independent blind transcriptions of 5436, 5392, 5349, 5437 and 5348 by
+four fresh agents (agreement 93%), mechanically arbitrated (`transcriptions/heldout_*`). Metric: share of enciphered words of >= 3 groups with
+at least one polyphonic reading in a French + German lexicon (sha256 e33e76b0…, 178,075 forms, not copied here), against 200 keys with the
+letter sets permuted (same freedom). Result: **S = 0.738** (5348 0.809, 5349 1.0, 5392 0.471, 5436 0.842, 5437 0.691; 160 eligible words,
+94 excluded for unknown numbers or '?'), controls max 0.275, margin +0.463 → **FAIL** on the 0.85 bar (margin bar passed). These five letters
+are now spent as a test for this key. The French letters lose most: the key was learned on one German letter, and French needs values
+(c, f, p, v, q, x) that it hardly attests.
+
+**Decodings** (`decoded_k4_heldout.txt`): each word gives every lexicon reading (at most three) or its letter-set pattern; e.g. 5436
+55.32.52.61.50.32.55 = soldats, 52 50.38.36.39.73.64.73 = l'automne. These are decoded, not read; no fraction read is claimed.
+
+Remaining: values for the French letters (a French glossed copy, or Kvant's 5 March readings checked on the gloss); the code groups;
+a fresh held-out passage for any future key (the R0002222 volume has more Casimir dispatches not yet transcribed).
+
+Declared deviations: the lexicon includes the clear text around the cipher in the held-out letters; Kvant's transcriptions and the failed
+casimir1629 decode of 5436 were seen by the coordinating agent only, not by the transcribers, and K1-K4 were built without them.
+Scripts keep the local paths of our working machine.
+
+## Round 32 (9 Dec 2026): the 5 March 1632 parallel (PR #1636)
+
+Files: `contributor_kvant/r31_2026-12-09/` (`casimir_5mar1632_parallel_proof.md`, `casimir_5mar1632_frozen_test.tsv`).
+
+- **The two copies.** Images R0002222_00163 and 00167 opened here (IIIF, 2600 px). 00163 left is the bare original in this
+  system; 00167 left is the "Doublet" in a separate two-digit cipher with a German gloss of the time. The same sentence
+  stands in both: 00163L "Wie das 61.30.36, 36.82.52.64.28.73.52.35.55.42.27.36 ... zuforderst für 61.36.30.32,
+  27.27.38.29.32 1590, 754, und dem 1206.1244 28.73.28.36.64 50.52.52.36, 38.36.29.64.61. 1537" against the gloss on
+  00167L "die evangelische ... dero haubt zu halten ... Königs Schweden gegen alle feind". So the glossed doublet is a
+  plaintext of the bare copy, from outside the five letters, as he says.
+- **His frozen table on it** (recomputed here from `gustav2adolf_all3_keys.json`, the Zenodo v1 file deposited before
+  this test was proposed): of the 88 letter tokens in his 32 aligned words, 84 have the gloss letter inside the code's
+  frozen set (u/v folded). A random letter would fall in the sets about 10 times in 88 (German letter frequencies over
+  the same sets). The table's sets are far from random on a text they were not built from.
+- **What it shows about polyphony.** In the same sentence one code stands for unrelated letters: 30 is *i* in die,
+  liga, viel, evangelische and *r* in dero, under; 32 *o* in dero, *t* in haubt; 50 *a* in alles, liga and *d* in des,
+  das; 27 *h* and *a* in haubt. These rest on the doublet's gloss, not on a fitted table, so the polyphony is now
+  supported from outside. Two corrections to his summary: his frozen set for 52 is {l, w}, not {a, l} (the *a* of
+  evangelische, 00163L line 10, is one of his four misses), and 29 is {p, c} in the frozen table but *b* in haubt and
+  *i* in feind (two more misses).
+- **Not a held-out measure.** His 84 of 88 counts a hit when the gloss letter is anywhere in the code's polyphone set,
+  so it picks among the sets after the fact; it shows the sets contain the right letter, not that the table predicts the
+  letter, and it is not a held-out score. Brice Dudout's K4 key (PR #1638, integrated separately) was built from this
+  same 5 March pair, so the pair cannot serve as an independent test of K4 either.
+- **Limits.** The 32 words were chosen by him; whether misses were left out of the alignment cannot be told from the
+  file. The test is a set test: it shows the right letter is among the code's values, not which one a reader picks in a
+  bare letter. Nothing was frozen in the repository before it was measured (README, held-out tests): it stands as his
+  result, with the Zenodo date as the proof that the table came first.
+- **Readings.** The five letters are still not counted: no marked reading file was sent, and the decryptions of 5436 and
+  5348 still need sense-correction to give his words. State unchanged: decoded, not read.
+- **Next step.** The doublet gives far more than 32 words: aligning the whole of 00163-00164 with the glossed doublet
+  00166R-00168R gives every code's letters from a text of the time (key recovered from adjacent plaintext), and a marked
+  reading of the five letters with that table could then be counted.
+
 ## Remaining gaps
 
-- the two-digit table, polyphonic or homophonic - blocker: not-attempted; align the glossed and bare copies of 5 March 1632
-  (frames 162-169) and test the table on them
+- the five catalogued dispatches: decoded with K4 (letter sets), not read; held-out test 0.738 against the 0.85 bar
+  (Dudout); Kvant's frozen v1 table puts 84 of 88 gloss letters in its sets on 32 aligned words of the 5 March doublet
+  (round 32); no marked reading of the five letters - blocker: workable; a key with French values, then a fresh
+  held-out passage (these five are spent for K4)
+- values for the French letters (c, f, p, q, v, x hardly attested in the German construction letter) and numbers 13, 33,
+  34, 48, 56, 63, 94, 95 - blocker: workable; look for a French glossed copy in R0002222, or check Kvant's 5 March
+  readings on the gloss
 - the nomenclator groups he lists as open (270, 293, 295, 393, 401, 428, 483, 581, 645, 681, 1021, 1211, 1299, 1326, 1327,
-  1339, 1605 ...) - blocker: not-attempted; the 5 March gloss may value some
+  1339, 1605 ...) - blocker: workable; about 20 code groups were valued by the 5 March alignment (Dudout), not
+  checked one by one
 
 ## Escalation
 
-- [ ] siblings: the glossed 5 March 1632 copy (frames 162-169) not used as a test.
+- [x] siblings: the glossed Doublet of 5 March 1632 (frames 166-168) aligned with the bare original (163-164): polyphony
+  confirmed, key K4 (Dudout, 9 Dec 2026). Kvant tested his frozen v1 table on the same pair (PR #1636, filed separately).
+  The rest of R0002222 (more Casimir dispatches) not paged. Kvant's frozen table tested on the same doublet (round 32,
+  his alignment, recomputed here).
 - [n/a] clear-pages: the letters are clear apart from the runs.
 - [x] known-keys: the 1629 Casimir-Camerarius key does not fit (catalogue vetting).
-- [ ] print: not searched.
-- [ ] key-rebuild: open, see above.
-- [ ] retry: after the gloss test.
+- [ ] print: not searched (Rikskansleren Axel Oxenstiernas skrifter och brevväxling, Gustav II Adolf's received letters).
+- [ ] key-rebuild: K4 from one German letter; French values open.
+- [ ] retry: after a French key or new gloss.
 
 ## Transcription doubts
 
 - none checked here: the transcriptions are his (two AI readers) and were not compared with the images in round 29; his own
   notes flag 4/9 confusions and blotted digits on 94L L17, 100L, 151L L5, L8, L12, L13.
+- Dudout's blind transcriptions of the five dispatches (two per letter, four agents, 93% agreement) were arbitrated
+  mechanically (`transcriptions/heldout_arbitrated.txt`); the divergent groups were not checked on the images by a person.

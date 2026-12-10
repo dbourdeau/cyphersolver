@@ -1,0 +1,80 @@
+# albornoz1646 - key used for the four unglossed cipher lines of AHN ESTADO,1153, image 075 (Rome, Jan-Feb 1646)
+# NOT VALIDATED: no part of this key was held out. The family (K1/K3) was identified once, by a pre-registered test
+# (identification/PREREG-identification.md); the values marked "gloss" were read off the marginal decipherments of
+# images 125 and 133-134 AFTER that test, and no glossed portion is left to test them on.
+# Columns: token <TAB> value <TAB> origin
+# Origin K1  = targets/albornoz1648/key_K1.tsv (Brice Dudout, rebuilt from OSUNA,CT.2,D.16 and the plain copy of the time; dbourdeau/cyphersolver PR #1641 / albornoz1648)
+# Origin K3  = K1 strengthened by the alignment of OSUNA,CT.2,D.15 (10 Dec 1644), Brice Dudout (our working key of the Philip IV Rome file, 1644-45)
+# Origin gloss = this target, from the marginal decipherments of the time on AHN ESTADO,1153 images 125 and 133-134
+# Values below: first those the reading of image 075 uses (Brice Dudout, PR #1658), then those the reading of the
+# 9 March 1648 letter (catalogue 4183, OSUNA,CT.8,D.2) uses (Viktor Kvant, PR #1651; merged here by the maintainer
+# review of 9 Dec 2026, round 32: one key, one folder). Origin "Kvant witness" = a cipher+clear pair of the time in
+# contributor_kvant_4183/witness_table_osuna_ct2.tsv (OSUNA,CT.2,D.13, D.15, D.16, D.18, D.23; AGS EST,LEG,3600).
+# Origin "I" = inferred from context or alphabetical position, no witness: words resting on it count as holes.
+264	Su Santidad	K1 (code)
+oc	lo	K1
+θ	h	K1
+15	a	K1
+ep	se	K1
+37	ti	K1
+20	n	gloss (en, con, acaban, gente: images 125, 133)
+29÷	do	gloss (image 125: ajustando)
+28÷	do	gloss (image 133: venido)
+34	mu	K1
+ʟo	c	gloss (images 125, 133: con, acaba, condicion, cosas)
+25+	qui	gloss (images 125, 133: aqui; K1 has 25 = que and 26 = qui, the series is shifted in this cipher)
+y	e	gloss (images 125, 134: encuentro, tiene)
+55	ra	K1
+43	no	K1 (sign partly effaced on the page: probable)
+56	re	K1
+hu	bu	K1 (structural fill of the series, not observed in D.16)
+e	l	K1
+ha	ba	K1
+x	e	K1
+35	ta	K1
+58	ro	K1
+29	de	gloss (images 125, 133: de aqui, de Napoles; series shifted by one rank)
+30	ma	K1
+41	ne	K1
+hi	bi	K1
+u	m	K3 (alignment of OSUNA,CT.2,D.15; K1 has no value for u); also the gloss of image 133 (28 a 17 u ox 41 f = de componer, checked on PARES 9 Dec 2026). Viktor Kvant's key gives u = n (D.16 'conforme'); in 4183 'x u hi 17' reads embio with m, enbio with n: the same word
+ho	bo	K1 (structural fill of the series, not observed in D.16)
+R	s	K1
+# Used with a caveat: ae (line 3) is written "ae" in our transcription but K1 and K3 give ac = la; "de mala manera" needs ae = ac = la, a one-sign
+# c/e slip in the transcription. The word "mala" is therefore counted in the reading as sure only if that slip is accepted (see NOTES.md, Limits).
+# Not valued, left open in the reading: 121, 167, 569+, 99, 14, ∇, ϰ, ϖ, ℓ, m, #, w. m: K1 u, K3 and the gloss of image 133 y; the choice changes the
+# words around it, so it is left open. 121 is only a restored guess ([Dios]), from its place in the alphabetical nomenclator between 100 Conde and 203 orden.
+# --- additions for the 9 March 1648 letter (catalogue 4183) ---
+10	c	Kvant witness (D.20, D.13, D.18, D.23: con, como, Conde, Cardenal)
+14	l	Kvant witness (D.18 f02 L13 aquel, f03 L12 el; D.13 f05 el x5, del x3)
+16	r	Kvant witness (D.23 Portugal, Cardenal, escusarse); also gloss of image 133 (ox 16 ae 26 = por la que, checked on PARES 9 Dec 2026)
+17	o	K1
+25	que	K1; gloss of image 125 (x 20 25 43 = en que no)
+26	que	Kvant witness (D.16, D.20, D.18 a querer); gloss of image 133 (ox 16 ae 26 = por la que)
+31	me	K1
+33	mo	K1
+51	ce	K1
+52	ci	K1
+57	ri	K1
+88	Cardenal	K1 (code); gloss of image 133 (x 4 88 29 2 36 = el Car. de Este)
+A	g	Kvant witness (D.20 alguna; D.18 asegurando, amigable; D.23 Portugal)
+a	c	K1
+ac	la	K1; gloss of images 125 and 133 (read ae there by the contributor's transcription; ac on the image of 075)
+ax	pa	K1
+ec	le	K1
+ff	a	Kvant witness (D.13 admitio; D.18 a ajustar; D.23 al, algo); gloss of images 125 and 133 (ff ʟo 15 ha = acaba)
+ip	si	K1
+m	u/y	K1 has u (D.16); K3 has y (D.15, 9 times); Kvant reads u in aseguran, recaudo, escuso and y (conjunction) in L5 'm 25' = y que. Two attested values; the reading names the one it takes
+op	so	K1
+p+	b	Kvant witness (D.18 amigable, hablar, sobre, obliga)
+s	s	K1
+tif	asi	Kvant witness (D.16 f03 L16 'm tif 31 56 32 38' = y asi me remito)
+up	su	K1
+2=	dos	K1 2§ (D.16); Kvant witness (D.13 unidos; D.18 coligados x3); the raised mark over the 2 differs in shape from hand to hand
+14*	ll	Kvant witness (14 = l, above, with the raised x mark that doubles l: D.15 alla x2, llegaren; D.16 se hallaba; D.18 llegar)
+280	Señor	gloss of image 133 (29 e 280 15 e 32 55 20 36 = del S. Almirante; checked on PARES image 35020527, 9 Dec 2026); Kvant proposed it from its place before 282 secreto (D.18)
+# note: "x R" = es: 'x' = e and 'R' = s, as in D.15 '250 x R' = Reyes (Kvant witness); no separate entry needed
+240	quien	I (Kvant: alphabetical place after 235 quanto, 236 quenta; no witness)
+9-	x	I (Kvant: a 9 with a bar, distinct from 9 = p; no witness; the bar is not clear on the PARES image at 1075 px)
+h	e	I (Kvant: forced twice in 4183, 'h 14' = el, '88 h s' = Cardenales; no witness)
+ser	Conde	I (Kvant: 'ser R 35 p+ ec' = Condestable; no witness)

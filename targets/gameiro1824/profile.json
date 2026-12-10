@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "gameiro1824",
- "title": "Brazilian legation in London to the Marquês de Resende in Vienna, 1824-1827 (AHI 271-4-3; catalogue 4298, 4316, 4296, 4297): one homophonic key rebuilt from a later pencil decipherment; three passages already printed in 1922-25, the fourth (30 Oct 1827) read here",
+ "title": "Brazilian legations in London and Vienna, 1824-1829 (AHI 271-4-3, 233-1-3; catalogue 4298, 4316, 4296, 4297): one homophonic key rebuilt from a later pencil decipherment; three passages already printed in 1922-25, the fourth (30 Oct 1827) read here; two more pieces in the same key (20 May 1825, Vienna 8 Oct 1829) from Brice Dudout",
  "documents": [
   {
    "id": "4298",
@@ -135,6 +135,73 @@
     ],
     "source": "No decipherment found: not in the 1922-25 edition (its index lists Itabayana to Resende from 1 Dec 1827 only) and none on the two pages."
    }
+  },
+  {
+   "id": "AHI-271-4-3-18",
+   "read": "read",
+   "shelfmark": "Arquivo Histórico do Itamaraty, Rio de Janeiro, Legação em Londres, 271-4-3 (18) [AtoM Lon-Desp_271-4-3_1825-05-20], dispatch no. 16; cipher P1 lines 2-20 and P2 line 1",
+   "date": "20 May 1825",
+   "year": 1825,
+   "country": "Brazil",
+   "route": "Manuel Rodrigues Gameiro Pessoa, London -> Marquês de Resende, Vienna",
+   "places": {
+    "from": "London",
+    "to": "Vienna"
+   },
+   "language": "Portuguese",
+   "cleartext_in_document": "separate passages",
+   "length": {
+    "tokens": 422,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription/oficio16_1825/CONS_18.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "AHI digitized PDF on atom.itamaraty.gov.br (taken privately; no image published)",
+    "image_quality": "good",
+    "notes": "Two blind AI readers (Claude Opus); 7 disagreements settled on the full-resolution image."
+   },
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the three pages; not looked for in the 1922-25 edition."
+   }
+  },
+  {
+   "id": "AHI-233-1-3-23",
+   "read": "read",
+   "shelfmark": "Arquivo Histórico do Itamaraty, Rio de Janeiro, Legação em Viena, Ofícios Reservados 233-1-3 (23) [AtoM ComLegEx-Vie-Ofic_233-1-3_1829-10-08], Secreto no. 1, paragraph II cipher on PDF p. 5",
+   "date": "8 Oct 1829",
+   "year": 1829,
+   "country": "Brazil",
+   "route": "Marquês de Maceió, Vienna -> Marquês de Aracati, Rio de Janeiro",
+   "places": {
+    "from": "Vienna",
+    "to": "Rio de Janeiro"
+   },
+   "language": "Portuguese",
+   "cleartext_in_document": "separate passages",
+   "length": {
+    "tokens": 333,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription/vienna_1829/CONS_23.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "AHI digitized PDF on atom.itamaraty.gov.br (taken privately; no image published)",
+    "image_quality": "good",
+    "notes": "Two blind AI readers; one point settled (8.1, not 81)."
+   },
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Period decipherment of the same paragraph in the same file, PDF pp. 9-10, headed \"Decifrado\" (hand unknown, bleed-through and strike-outs); read after the decode; shorter than the cipher in one clause.",
+    "partial": true
+   }
   }
  ],
  "system": {
@@ -264,6 +331,27 @@
    "technique": [
     "statistical test"
    ]
+  },
+  {
+   "kind": "transcription",
+   "date": "2026-12-09",
+   "what": "Blind double transcription of AHI 271-4-3 (18) and 233-1-3 (23) (Claude Opus, no key); disagreements settled on the images.",
+   "result": "worked"
+  },
+  {
+   "kind": "statistics",
+   "date": "2026-12-09",
+   "what": "Registered measure of key_v1 on AHI 271-4-3 (18): word share 0.743 (names mapped) / 0.635 (raw) against a 0.85 bar; best of 200 shuffled keys 0.20. Missed the bar; the text reads as Portuguese. Post hoc check of 233-1-3 (23): 0.717 against 0.29.",
+   "result": "partial",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "kind": "verification",
+   "date": "2026-12-09",
+   "what": "Maintainer review (round 32): AHI 271-4-3 (18) and 233-1-3 (23) decoded again with the key (raw decryptions regenerated); readings made with marks: (18) opening groups taken as padding as in 4298, pe = d from the sense, 'publica' as the key gives it, 83 of 85 words; (23) seven words from the period decipherment where the cipher departs from the key, 77 of 80 words.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -313,18 +401,31 @@
     "method": "key recovered based on adjacent plaintext",
     "extent": "complete",
     "basis": "22 of 30 groups from the frozen 4298 key; 8 from values fixed after the freeze from 4298, 4316 and 4296 (two of them, 3 = c and lb = f, seen only once elsewhere)."
+   },
+   {
+    "label": "AHI 271-4-3 (18), 20 May 1825",
+    "method": "key recovered based on adjacent plaintext",
+    "extent": "complete",
+    "basis": "gameiro1824 key unchanged plus 62 = h and VV = h; 83 of 85 cipher words read (opening groups taken as padding as in 4298; one sign pe, valued d from the sense, and the last letter cut at the binding are holes). The registered measure missed its bar (0.743 < 0.85)."
+   },
+   {
+    "label": "AHI 233-1-3 (23), 8 Oct 1829, paragraph II",
+    "method": "key recovered based on adjacent plaintext",
+    "extent": "complete",
+    "basis": "The 1824 key unchanged (plus 36 v, 34 f, 42 z from the period decipherment) decodes the paragraph; the period decipherment on PDF pp. 9-10, read after the decode, gives seven words where the cipher departs from the key; 77 of 80 cipher words read."
    }
   ],
   "contribution": [
    "transcription",
    "key recovered",
-   "catalogue correction"
+   "catalogue correction",
+   "key extended or corrected"
   ],
   "first_break": false,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "Cipher words of the four readings (decryption/4298.txt, 4316.txt, 4296.txt, 4297.txt): 99 of 100 read; the hole is 'publica' (4298), whose last letter is not on the scan. The 15 padding groups of 4298 and the final group of 4296 are not words.",
-  "fraction_read": 0.99,
+  "fraction_read_source": "Cipher words of the six readings: 4298, 4316, 4296, 4297 (decryption/*.txt) 99 of 100, the hole 'publica' (4298), whose last letter is not on the scan; AHI 271-4-3 (18) 83 of 85 (reading/oficio16_1825.txt); AHI 233-1-3 (23) 77 of 80 (reading/vienna_1829.txt; 70 as the key gives them, 7 from the period decipherment; 70 of 80 counted strictly). Total 259 of 265. The padding groups of 4298, 4296 and (18) are not words.",
+  "fraction_read": 0.977,
   "verification": [
    "contemporary decipherment",
    "statistical test",
@@ -340,6 +441,21 @@
     "item": "4298 line 12: last letter of 'publica'",
     "blocker": "illegible",
     "detail": "beyond the edge of the scan"
+   },
+   {
+    "item": "AHI 271-4-3 (18): the sign pe (read d from the sense, once); the opening groups fm, 6, df rm WAVE, 14 taken as padding",
+    "blocker": "open-codes",
+    "detail": "pe occurs only here; the padding is an inference from the opening of 4298"
+   },
+   {
+    "item": "AHI 271-4-3 (18): last letter of 'Janeiro'",
+    "blocker": "illegible",
+    "detail": "cut at the binding (contributor's note; images not public)"
+   },
+   {
+    "item": "AHI 233-1-3 (23): 'separar', the second 'servir' (a clause the period decipherment leaves out) and group 41 ('fiz..ão')",
+    "blocker": "open-codes",
+    "detail": "the cipher has 4.44 (es) where the sense wants se; 41 has no value elsewhere"
    }
   ],
   "credits": [
@@ -371,6 +487,28 @@
     "note": "Not shown to be of the time: the pencil decipherment written letter by letter above the cipher of 4298 (hand and date unknown; it agrees with the 1922-25 print and may be the editors' working copy, which is not proven). The key's training data.",
     "published": false,
     "covers": "4298"
+   },
+   {
+    "who": "ajbeling",
+    "role": "key or decipherment used",
+    "date": "2026-12-09",
+    "note": "The gameiro1824 key (PR #1583) was applied unchanged to two more AHI pieces."
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "date": "2026-12-09",
+    "note": "AHI 271-4-3 (18) and 233-1-3 (23): images taken at the AHI (not published), two blind AI transcriptions each, the key applied, readings and the registered measure on (18); with Claude Opus agents.",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1642",
+    "covers": "AHI-271-4-3-18, AHI-233-1-3-23"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "2026-12-09",
+    "note": "The period decipherment of AHI 233-1-3 (23), PDF pp. 9-10, headed \"Decifrado\" (hand unknown), gives seven words where the key and the cipher disagree.",
+    "published": false,
+    "covers": "AHI-233-1-3-23"
    }
   ],
   "texts": [
@@ -477,6 +615,60 @@
      "date": "2026-12-09",
      "reader_kind": "model",
      "note": "Read the two cipher pieces in their clear frame: 'o seu Collega, Tatischeff, estou em vespera de ultimar o negocio com o Principe de Lieven' builds with the clear words around it; 22 of 30 groups from the frozen key, the other 8 from values fixed after the freeze from 4298, 4316 and 4296 (two of them seen only once elsewhere). The names fit the next dispatch printed in ADI vol. 2 p. 417 (not checked here). No hole."
+    }
+   },
+   {
+    "doc": "AHI-271-4-3-18",
+    "label": "AHI 271-4-3 (18), no. 16, 20 May 1825",
+    "transcription": [
+     "transcription/oficio16_1825/CONS_18.txt",
+     "transcription/oficio16_1825/T_A_18.txt",
+     "transcription/oficio16_1825/T_B_18.txt"
+    ],
+    "decryption": "decryption/oficio16_1825.txt",
+    "reading": "reading/oficio16_1825.txt",
+    "translation": "translation/oficio16_1825.md",
+    "language": "pt",
+    "state": "read",
+    "read_share": 0.976,
+    "cipher_words": 85,
+    "holes": 2,
+    "cipher_markup": "⟦⟧",
+    "summary": "Gameiro Pessoa reports Brant's departure and Lisbon's decision to recognise Pedro as Emperor of Brazil by a royal diploma, carried by Sir Charles Stuart with claims for commercial favours and an indemnity, and naming Pedro heir to the Portuguese crown; the diploma is not to be made public before its delivery in Rio.",
+    "note": "Not in the catalogue. The opening groups fm, 6, df rm WAVE, 14 are taken as padding, as in 4298 (an inference); [d]e (sign pe, once) and Janeir[o] (cut at the binding) are the holes. The contributor's 'publicada' is read as written, 'publica'.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 32)",
+     "date": "2026-12-09",
+     "reader_kind": "model",
+     "note": "Read decryption/oficio16_1825.txt (raw key output) against reading/oficio16_1825.txt: one coherent Portuguese period that continues the clear 'a partida do ... General Brant,' ('e a resolução que tomou ElRei Fidelissimo de reconecer por hum diploma seu ao nosso amo como Imperador do Basil ...'); clerk's spellings basil, reconecer kept. Holes: [d]e, Janeir[o]. Images not seen by this reviewer (AHI scans held privately by the contributor)."
+    }
+   },
+   {
+    "doc": "AHI-233-1-3-23",
+    "label": "AHI 233-1-3 (23), Vienna, 8 Oct 1829, paragraph II",
+    "transcription": [
+     "transcription/vienna_1829/CONS_23.txt",
+     "transcription/vienna_1829/T_A_23.txt",
+     "transcription/vienna_1829/T_B_23.txt"
+    ],
+    "decryption": "decryption/vienna_1829.txt",
+    "reading": "reading/vienna_1829.txt",
+    "translation": "translation/vienna_1829.md",
+    "language": "pt",
+    "state": "read",
+    "read_share": 0.9625,
+    "cipher_words": 80,
+    "holes": 3,
+    "cipher_markup": "⟦⟧",
+    "summary": "Maceió in Vienna to Aracati in Rio: the departure of S.M.F. for Brazil has shocked the Austrian court, which can now use it, without risk, to make promises and blame the Emperor's agents, casting doubt on Pedro's trust in Vienna. The Vienna legation still used the London nomenclator of 1824.",
+    "note": "Seven words (chocou, sem twice, servir, sobre, nosso, teve) are given by the period decipherment where the cipher departs from the key (4.44 for se, 1.9 and 3.6 possibly for 19 and 36); [separar], the second [servir] and [fiz..ão] are the holes. Count: 77 of 80, of which 70 as the key gives them and 7 from the period decipherment; 70 of 80 counted strictly.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 32)",
+     "date": "2026-12-09",
+     "reader_kind": "model",
+     "note": "Read decryption/vienna_1829.txt (raw key output) against reading/vienna_1829.txt and the contributor's transcription of the period decipherment: one coherent Portuguese sentence; the key gives 70 of 80 words as written, the decipherment seven more; three holes in the clause the decipherment leaves out and at group 41. Images not seen by this reviewer."
     }
    }
   ],

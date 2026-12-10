@@ -328,6 +328,16 @@
     "other"
    ],
    "result": "failed"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Round 32 (PR #1636): key v3 with corrected provenance (216 glossed, 8 on the unglossed 00106R, 1 numeral, 32 bare-only) and an evidence file for the 40 codes no gloss gives. Checked against his glossed-leaf files: the provenance holds (one numeral, 3, not found in them). The evidence adds no gloss; counted as holes, those values put four letters under the bar (strict: 5871 77.6%, 5873 83.1%, 5973 84.3%, 5974 83.8%; one-letter values only: 88.1%, 90.2%, 92.2%, 91.2%).",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -372,9 +382,9 @@
     "blocker": "open-codes"
    },
    {
-    "item": "23 codes used in one letter only and given by no gloss (34 in all, code_evidence.tsv)",
+    "item": "40 codes given by no gloss (his v3 list, round 32; 34 in code_evidence.tsv, 23 used in one letter only)",
     "blocker": "open-codes",
-    "detail": "values fitted to the text they are counted on; a further glossed System 3 leaf would test them"
+    "detail": "values rest on the alphabetical slot and the sense; counted as holes, four letters fall under the bar; a further glossed System 3 leaf or a frozen held-out test would settle them"
    },
    {
     "item": "Transcription not compared with the images line by line",

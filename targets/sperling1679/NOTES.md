@@ -139,11 +139,34 @@ not compared.
 The target stays **in progress**: 5973 is under the bar (48 of 51, 94.1%), the transcription is not compared with the
 images line by line, and the single-letter positional values stand on context only.
 
+## Round 32 (9 Dec 2026): key v3 and the bare-only code evidence (PR #1636)
+
+Files: `contributor_kvant/r31_2026-12-09/` (`key_sperling1679_v3.tsv`, `bare_only_codes_evidence.tsv`, README).
+
+- **Provenance fixed.** v3 marks 216 codes `glossed_10leaves`, 8 `unglossed_sibling_plus_alpha` (they occur on 00106R,
+  which is in his glossed files but carries no gloss), 1 `literal_numeral` (6) and 32 `bare_alphabetical_plus_context`.
+  Checked here against his four glossed-leaf files: every code he marks glossed occurs on a glossed line except 3 (his
+  numeral 3, given as on 00122R; not in the files). His 40 unglossed codes contain all 34 of our round-31 list
+  (`code_evidence.tsv`) plus 8 more (20, 64, 145, 147, 220, 247, 250, 331; the 00106R ones among them), so his list is
+  the stricter one.
+- **His evidence file** gives, for each of those codes, the glossed neighbours, whether the value sits between them, and
+  every bare word that uses it. It adds no gloss: each value still rests on the alphabetical slot and the sense of the
+  bare text.
+- **What that does to the count.** Two ways of counting, both from his reading files:
+  - values met in one letter only (our `once` grade, 23 codes) counted as holes: 5871 59 of 67 (88.1%), 5872 12 of 12,
+    5873 229 of 254 (90.2%), 5891 9 of 10, 5973 47 of 51 (92.2%), 5974 73 of 80 (91.2%);
+  - every value without a gloss (his 40 codes) counted as holes, the strict reading of the hole rule (a code value taken
+    from context): 5871 52 of 67 (77.6%), 5872 11 of 12, 5873 211 of 254 (83.1%), 5891 7 of 10, 5973 43 of 51
+    (84.3%), 5974 67 of 80 (83.8%).
+  Round 30's figures (452 of 474) counted these values as read. Under either count four letters are under the bar.
+- **What would settle them:** a further glossed System 3 leaf that uses these codes, or a held-out test of the table frozen
+  before it is measured (`tools/holdout/`). The target stays **in progress**.
+
 ## Remaining gaps
 
 - Eighteen words with the writer's slips across the six letters (now including `s{+ke}pp` in 5871; `fö{+r}` in 5973 checked on the image) - blocker: illegible
 - Guessed words (`[?så]`, `[?kos]`, `[?ut]sände`, `[?simmf]`, `[?mäckn]`, `[?däman]`) - blocker: open-codes
-- 23 codes used in one letter only and given by no gloss (34 in all, `code_evidence.tsv`): their values are fitted to the text they are counted on; a further glossed System 3 leaf would test them - blocker: open-codes
+- 40 codes given by no gloss (his v3 list, round 32; 34 in `code_evidence.tsv`, 23 of them used in one letter only): their values rest on the alphabetical slot and the sense; counted as holes, four letters fall under the bar; a further glossed System 3 leaf or a frozen held-out test would settle them - blocker: open-codes
 - Transcription not compared with the images here, apart from the lines named in rounds 28-31 - blocker: not-attempted
 
 ## Escalation

@@ -115,9 +115,18 @@ not counted as a cipher word. 5519 10 of 10, 5517 15 of 15, 5518 41 of 44 (93.2%
 under the bar and too long for the short-text floor. Every remaining hole now has an outside blocker (two codes no gloss
 gives, three letters the writer left out), so the target is **read in part** and written up.
 
+## Round 32 (9 Dec 2026): his comment on codes 189 and 207 (issue #1568)
+
+No new files. He re-examined 00016L lines 1-2 (189 and 207 written plainly before the figure 2000) and reports that neither
+code occurs on the other Sperling leaves of July-August 1678 in R0003391 (00018L of 16 July, 00019L, 00020R, 00021L of
+24 July) or in Bonde's table (R0003797). His suggestion that 189 and 207 are nulls rests on the sense ("mala i förråd
+2000 tunnor miöl" is complete without them) and on Bonde's table having no codes in that band; an absent code is not a
+null, so they stay unread, as he also concludes. The leaves 00018L and 00021L are his check, not repeated here.
+Count and class unchanged: 5518 41 of 44, the target read in part.
+
 ## Remaining gaps
 
-- Codes 189 and 207 before "2000 tunnor miöl" (5518) - blocker: open-codes; not in Bonde's key or on the glossed leaves 00019L and 00020R, and used nowhere else
+- Codes 189 and 207 before "2000 tunnor miöl" (5518) - blocker: open-codes; not in Bonde's key or on the glossed leaves 00019L and 00020R, and used nowhere else (also not on 00018L and 00021L, by the contributor's check of 9 Dec 2026)
 - `cons[erv]era` (his `conser{+v}era`) in 5518 - blocker: illegible; legible but written wrong (00016L line 13: the seven groups give consera with no gap, three letters left out); no second copy
 
 ## Escalation

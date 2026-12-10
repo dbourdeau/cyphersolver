@@ -1,0 +1,38 @@
+# AHI 271-4-3 (18), no. 16, London, 20 May 1825, Gameiro Pessoa to Resende. DECRYPTION: the unedited output of
+# key/key_v1.tsv plus key/key_additions_0912.tsv (62 = h, VV = h) applied to transcription/oficio16_1825/CONS_18.txt,
+# with the declared sign-name mapping br->lr, rp->rx, np->nx, dp->dx (NORM-DECLARATION.txt). Regenerated in the
+# maintainer review (round 32, 9 Dec 2026); the contributor's annotated decode is kept below the line.
+# Groups are joined into the words the separators (, ;) mark; <x> = sign with no value in the key, <x?> = sign the
+# key lists as unread or null, · = nasal mark (no letter). The reading, with its marks, is reading/oficio16_1825.txt.
+P1L02  <fm?>, o, <df?><rm>d, <14?>, e, a, re
+P1L03  solucao·, que, tomou, elrei, fidel
+P1L04  issimo, de, reconecer, por, hum, d
+P1L05  iploma, seu, ao, nosso, amo, como, i
+P1L06  mperador, do, basil; dando, a, si
+P1L07  r, charles, stuart, a, commissao
+P1L08  ·, de, entregar, ao, imperador,
+P1L09  o, dito, diploma, e, de, reclama
+P1L10  r, algumas, concessoens, que, po
+P1L11  rtugal, pretende, haver, do, brasi
+P1L12  l, como, sao·, certos, favores, co
+P1L13  mmerciaes, e, huma, indemnis
+P1L14  acao·, pecuniaria<20?>no, mesmo,
+P1L15  diploma, he, o, nosso, amo, reconh
+P1L16  ecido, herdeiro, da, coroa, de, po
+P1L17  rtugal; esta, peca, <pe>e, que,
+P1L18  ignoro, as, demais, partes,
+P1L19  ser, publica, depois, da, su
+P1L20  a,
+P2L01  entrega, no, rio, de, janeir
+
+# ---- contributor's annotated decode (Brice Dudout, PR #1642), kept as received ----
+# AHI 271-4-3 (18), no. 16, London, 20 May 1825, Gameiro Pessoa to Resende. Key: key/key_v1.tsv unchanged + key/key_additions_0912.tsv. Spelling as the clerk's cipher gives it.
+# Plain text before the cipher: "Aventuro este Officio para noticiar a V.Exa a partida do meu digno Collega o Sor General Brant,"
+# Cipher (P1L02-P2L01), decoded group by group from CONS_18.txt (NORM mapping br->lr, rp->rx, np->nx, dp->dx):
+#   {fm} o {df rm} d {14} e a r e solucao que tomou elrei fidel-issimo de reconecer por hum diploma seu ao nosso amo como imperador do basil, dando a sir charles stuart a commissao de entregar ao imperador o dito diploma e de reclamar algumas concessoens que portugal pretende haver do brasil, como sao certos favores commerciaes e huma indemnisacao pecuniaria; no mesmo diploma he o nosso amo reconhecido herdeiro da coroa de portugal;
+# Plain text in the middle: "e parece que"
+#   esta peca {pe} e que ignoro as demais partes
+# Plain text: "deve somente"
+#   ser publicada depois da sua entrega no rio de janeir[o]
+# (Last sign cut at the binding.)
+# Unresolved: the first ten groups, "fm 6 df rm ~ 14 or - phi 4" (decode "{} o {}{} d {} e a r e", then "resolucao"); the sign "pe" before "e que" (read once). Spelling oddities of the clerk: "basil" (one 'r' missing), "reconecer".
