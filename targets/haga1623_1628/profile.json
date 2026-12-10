@@ -6,7 +6,7 @@
   {
    "id": "4543",
    "shelfmark": "Nationaal Archief, The Hague, 1.01.02 (Staten-Generaal), inv. nr. 6897, scans 0471-0475 (cipher 0473 r - 0475 r; second unit 0471 r - 0472)",
-   "date": "19 Aug 1623",
+   "date": "19 Aug 1623 (catalogued), separate enclosure dated 30 Jul [1623]",
    "year": 1623,
    "country": "The Netherlands",
    "route": "Constantinople -> The Hague",
@@ -30,7 +30,7 @@
     "by": "llm from images",
     "source": "Nationaal Archief public IIIF scans (max size ~5000 px wide), cut into strips and enlarged",
     "image_quality": "good",
-    "notes": "Sign by sign, each sign written as its R2118 key letter; codes in parentheses."
+    "notes": "Sign by sign, each sign written as its R2118 key letter; codes in parentheses. The measured length above covers the catalogued block. The separately counted enclosure closes with trigesimo Iuly on 0472 right."
    }
   },
   {
@@ -296,11 +296,11 @@
   "human_role": "Brice Dudout's project setup: the leads were taken from the catalogue and assigned to Claude Code; no target-specific intervention.",
   "tools": [
    "sips (crops)",
-   "Pillow (scan crops, September 1626 and November 1627)"
+   "Pillow (scan crops, July 1623, September 1626 and November 1627)"
   ],
   "models": [
    "claude-opus-5-5",
-   "OpenAI Codex (September 1626 and November 1627 extensions)"
+   "OpenAI Codex (July 1623, September 1626 and November 1627 extensions)"
   ],
   "sessions": 2,
   "first_date": "2026-12-08",
@@ -409,6 +409,12 @@
    "kind": "verification",
    "what": "Read the 35-line opening on 0283 right and the corresponding text on 0425 right independently with R2118. Compared them with the full contemporary decipherment on 0287–0288, checked the six previously marked tokens on 0284, and recorded the date and substantive wording differences.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "Extended the seven-line sample to all 66 lines on 6897_0471 right and 0472. Independently checked the closing trigesimo Iuly against the manuscript, distinguished the nearby reports of 22 July and 19 August, and located a Swedish inventory entry with the same date and envoy departure.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -424,7 +430,7 @@
    "key confirms",
    "historical consistency"
   ],
-  "notes": "Seven of the eight catalogued units meet the read bar. The damaged 24 June 1628 dispatch remains partly read. The ten catalogued blocks have 2,549 certain word tokens of 2,604. Including the uncatalogued 47-word 1623 sample and the 27 November 1627 block gives 2,810 of 2,869. The rest of the second 1623 unit is still workable.",
+  "notes": "Seven of the eight catalogued units meet the read bar. The damaged 24 June 1628 dispatch remains partly read. The ten catalogued blocks have 2,549 certain word tokens of 2,604. Including the separately counted 30 July 1623 enclosure and 27 November 1627 dispatch gives 3,188 certain words out of 3,253.",
   "credits": [
    {
     "who": "contemporary",
@@ -447,7 +453,7 @@
    {
     "who": "minimumnz",
     "role": "transcription",
-    "note": "OpenAI Codex, transcriptions and readings extending the dispatches of 5 Sep 1626 and 27 Nov 1627, compared with their contemporary decipherments",
+    "note": "OpenAI Codex, transcriptions and readings extending the dispatches of 5 Sep 1626 and 27 Nov 1627, compared with their contemporary decipherments; completed and dated the 30 July 1623 enclosure and identified a Swedish inventory parallel",
     "date": "2026-12-11"
    }
   ],
@@ -602,24 +608,25 @@
    },
    {
     "doc": "4543",
-    "label": "4543, second cipher unit of the 19 Aug 1623 packet (first 7 lines)",
-    "transcription_missing": "sample read directly from the image; sign-level file not made",
-    "decryption": "4543_unit2_sample_reading.txt",
+    "label": "Enclosure dated 30 July [1623], filed near 4543",
+    "decryption": "4543_unit2_transcription.txt",
     "translation": "4543_unit2_sample_en.md",
-    "state": "read in part",
+    "state": "read",
     "language": "nl",
-    "summary": "Second cipher unit of the 1623 packet, first 7 lines: (62)'s envoy has left with his despatches, and a chaus goes to (53) through Transylvania with a letter of the Sultan.",
-    "read_share": 1.0,
-    "note": "47 words: 47 certain, 0 probable, 0 restored, 0 unresolved. Sample or block continuing off the scan.",
+    "summary": "Bethlen’s envoy leaves Constantinople. The sultan warns Poland against aiding the emperor. Haga asks the States General to keep him informed and distinguishes a rumour of war against the emperor from the actual terms of a proclamation.",
+    "read_share": 0.986,
+    "note": "All 66 physical lines on 0471 right and 0472 left and right. The closing date is enciphered. The year is supplied by the packet. Six tokens remain conjectural. The 1975 Swedish inventory corroborates the date and the departure of the envoy.",
     "reading_review": {
-     "grade": "B",
-     "by": "Claude Opus 5.5",
-     "date": "2026-12-09",
-     "independent": false,
-     "note": "Read as sentences: one complete sentence over the seven sampled lines (the legate of (62) has left; a chaus goes to (53) with the Sultan's warning), no holes. Read in part only because the unit is sampled, not because the sample fails; the rest of the unit is unread."
+     "grade": "A",
+     "by": "OpenAI Codex (separate manuscript and translation reviewer)",
+     "date": "2026-12-11",
+     "independent": true,
+     "note": "Compared the Dutch and English against the scans, including the three dates, Latin gifts, subsidy and closing qualification. The Shahin Giray clause leaves the direction of the request unresolved."
     },
-    "cipher_words": 47,
-    "holes": 0
+    "cipher_words": 431,
+    "holes": 6,
+    "transcription": "4543_unit2_transcription.txt",
+    "reading": "4543_unit2_sample_reading.txt"
    },
    {
     "doc": "4544",
@@ -718,12 +725,7 @@
    {
     "item": "4545, ends of lines 1-10",
     "blocker": "illegible",
-    "detail": "upper-right corner torn away; no duplicate found in the checked scan ranges"
-   },
-   {
-    "item": "4543 second cipher unit (0471 r - 0472), all but the first 7 lines",
-    "blocker": "workable",
-    "detail": "the same key applies. The scans are public; only this session's proxy refused the Nationaal Archief image server (9 Dec 2026)."
+    "detail": "upper-right corner torn away; no duplicate found in the checked scan ranges; the Swedish inventory lists a same-date newsletter on the subject (Turkiet XV b, vol. 172, item 98), manuscript comparison outstanding"
    },
    {
     "item": "36 tokens marked {probable} across the catalogued units (35 words and one doubtful code)",
