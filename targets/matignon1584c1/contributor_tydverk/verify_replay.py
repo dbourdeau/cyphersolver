@@ -109,7 +109,7 @@ def main():
         print(f"  {doc}: read={sr}/{st} ({100.0 * sr / st:.2f}%) [W={sc['W']}, W_typo={sc['W_typo']}, HOLE={sc['HOLE']}] ({tok_counts[doc]} tokens)")
 
     validated = 0
-    for rp in sorted(glob.glob(os.path.join(HERE, "verification", "RESULT_v*.json"))):
+    for rp in sorted(glob.glob(os.path.join(HERE, "..", "verification", "RESULT_v*.json"))):
         with open(rp, encoding="utf-8") as f:
             res = json.load(f)
         if res.get("verdict") == "VALIDATED":
