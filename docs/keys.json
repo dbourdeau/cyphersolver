@@ -6667,6 +6667,14 @@
    "by": "the Qing Ministry of Foreign Affairs",
    "year": 1902,
    "note": "One four-digit group per character, laid out by radical and stroke count in an order of its own. 104 codes of telegram 331 valued here from the decode of a same-day Hong telegram (item 139) and a clear letter (item 143); targets/qing1909t331/key.tsv."
+  },
+  {
+   "id": "k-gaddi1482",
+   "label": "Francesco Gaddi's sign cipher (1482-83): partial key",
+   "kind": "rebuilt here",
+   "by": "Daniel Bourdeau, with Claude",
+   "year": 1482,
+   "note": "Aligned on the contemporary interlinear decipherment of Gaddi's letter of 22 April 1483 (ASF MAP XLVIII 5) and extended on the copy of 13 November 1482 (XLIX 8): 43 signs with values, several polyphonic (q o/s/a, 6 i/n, 2 a/o); eight rare signs and one code group without value."
   }
  ],
  "links": [
@@ -10977,6 +10985,12 @@
    "target": "qing1909t331",
    "how": "rebuilt from",
    "note": "75 groups fixed by the decode of item 139 and the letter of item 143, 38 probable from context and code position; 5 of 118 body groups open"
+  },
+  {
+   "key": "k-gaddi1482",
+   "target": "gaddi1482",
+   "how": "rebuilt from",
+   "note": "key from the gloss of XLVIII 5, extended on XLIX 8; 36 of 47 words of XLIX 8 deciphered"
   }
  ],
  "sources": [
@@ -12849,6 +12863,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-qing-hong1902"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-gaddi1482"
   }
  ],
  "unlinked": {
