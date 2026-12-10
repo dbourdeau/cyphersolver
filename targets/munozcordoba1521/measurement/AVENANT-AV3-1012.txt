@@ -1,0 +1,27 @@
+AVENANT AV3-1012 — Muñoz de Córdoba 1521 — écrit le 2026-12-10T07:24:03Z, AVANT toute ouverture de V15 (34039926) au-delà de la planche-contact à 360 px (ZONES-V2-1012.txt, .tsr 07:20:55Z). Aucun zoom, aucune transcription de V15 n'existe.
+A. Lexique et métrique (révision demandée avant la mesure)
+ A1. Corpus castillan 1496-1525 HORS Osuna (aucun texte des liasses OSUNA C.1634/C.1635) : Danvila MHE 36 (2 lettres de Lope Hurtado, 1520, imprimé), Gayangos-de la Fuente 1875 carta LIII (López de Ayala, imprimé), nos lectures sanchez-1522 (R9607, R9610, R9614, R9640, R9647 ; irrésolus/restitués retirés) et carlosV-italia-1520 c10 ; ≈ 10 600 mots, 2 034 formes (lexique-v3/build_corpus.py → corpus_freq.tsv).
+ A2. Lexique V3 = lexique_base + lexique_verbes + formes du corpus (fréq. ≥ 2 ou ≥ 4 lettres ; 1 lettre : a e o y seulement) + 36 abréviations usuelles de chancellerie (q, vs, vm, pa, porq, qdo, dho, ntro, xpo…) → lexique-v3/lexique_corpus_1500_1530.txt (1 963 formes). Graphies anciennes couvertes par le corpus + normalisation inchangée (v→u, z/ç→c, y→i, j→x, h muet, lettres doublées).
+ A3. Mots coupés : measure_v3.py, COUPE=1 : 1ᵉʳ segment d'une unité = fin (≥ 3 lettres) et dernier = début (≥ 3 lettres) d'un mot du lexique admis. Témoins : mêmes règles.
+ A4. Clé V3 = clé V2 gelée + q = t/g (KEY-V3-GELEE-1012.tsv). Motif, sur le seul texte d'entraînement : « q f tt S 8l tt » = guarda, « q f ii S S… » = guerra ; q = t reste (secreto, tirante…). Aucune autre valeur modifiée.
+ A5. Calibrage (texte d'entraînement V3-ARBITREE seul, 182 unités ; PAS une mesure) : clé V2/COUPE 0 : S 0,654 (témoins max 0,385) ; clé V2/COUPE 1 : 0,813 (0,516) ; clé V3/COUPE 0 : 0,687 (0,385) ; clé V3/COUPE 1 : 0,841 (0,516), écart 0,324. Choix déclaré : clé V3 + COUPE=1 (plus grand écart). Le seuil 0,85 n'est pas atteint même à l'entraînement : un FAIL sur la réserve reste probable ; consigné d'avance.
+ A6. Critère inchangé : PASS si S ≥ 0,85 ET S ≥ max(200 témoins, graine 20261210) + 0,30, pour CHACUNE des deux transcriptions de la réserve ; mesure unique.
+B. Qualification de V15 (avenant à REGLE-DETECTION-V2-1012, D2/D3)
+ B1. V15 seule, réduite à 550 px de large (comme MC2), sans recadrage ni zoom au-delà ; même critère D3 : ≥ 3 formes caractéristiques de l'inventaire MC1-1012-GELE reconnues (8 à boucle ; traits barrés + / ‡ / tt / ttt ; rond barré ø ; I barré ; 7f ; ovale haut barré), contrôlé par un sous-agent neuf.
+ B2. Si qualifiée : réserve V3 = toutes les lignes chiffrées de V15 si ≤ 400 signes estimés (D5) ; sinon lignes entières de haut en bas jusqu'à dépasser 300, le reste en secours. Scellé (sha256 + DigiCert) avant transcription.
+ B3. Puis deux transcriptions indépendantes (sous-agents neufs, inventaire gelé + ø, sans clé, sans mot, sans voir V14), scellées avant la mesure ; mesure unique si chacune compte ≥ 250 signes.
+ B4. Si non qualifiée : V15 reste vierge, pas de mesure.
+Empreintes :
+899411bb769b5d50a24e1857d60f40f970c15293da8d7ae7b3cbb94d6708f101  KEY-V3-GELEE-1012.tsv
+1282fa23d4ce36859d3e9bb2c8fcb2b78786b6f67238d1bc38735041174c4db0  measure_v3.py
+b4f124a5380aa9a8c15f92f1ca0782e8f910cce8457fe60f2f61287f9e31210f  lexique_base.txt
+f43534c720cc1cc0b18a340a0cb6bcdd692458a5a287cec9241c46a6a9ce3b6a  lexique_verbes.txt
+b8626671de5ec076158509e330224dfdc0bac35fb014db282800bbb69237976f  lexique-v3/build_corpus.py
+6ec613439d973a498c0c9089f728fd1d7cb644d7c7072481937a95e1b343d5c6  lexique-v3/corpus_freq.tsv
+94bfa944cc2dd384075400460fbb1490a3f35e04c249b1c091b562c7e7a021ea  lexique-v3/build_lex.py
+8df91078b0d2284f37dabcd62978b6fdbb51399e2ca0e43f4f01cf67c9d6567c  lexique-v3/lexique_corpus_1500_1530.txt
+279c85f22233f0b123d7b11d96733ff42b96d3aeed5d80de80d96e6871944421  ../transcriptions-1012/V3-arbitree/V3-ARBITREE-1012.txt
+4a43e48cbc09220c6492010538534982f17961da43629c128eb7e74b53ef3dca  PREREG-V2-1012.md
+19cd70f7ea15b8ee0ce914b4e68b5e7676fb28b832bf3c80e207fecaf284fb28  ../reserve-v2-1012/REGLE-DETECTION-V2-1012.txt
+934f0335b5f0e0031a0b969bc1a107a9e58bf97e980808701d11e94dd8c41317  ../reserve-v2-1012/ZONES-V2-1012.txt
+5ab6d4cdf9ecb8fc2f63311c2346876323a966e9fda67e41c44e8fdf36a5fbdb  /Volumes/SPOF_2/Archives-Veille-cyber/dechiffrements-europe/osuna-munoz-cordoba-1521/pares-D165-193-1012-PARTIEL/34039926.jpg
