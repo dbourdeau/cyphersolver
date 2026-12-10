@@ -4,7 +4,8 @@ Status: read (10 Dec 2026, round-33 review), under the short-text floor: 7 of 9 
 alphabet, 2 holes (code groups 77 and 68). Key recovered from ciphertext-only.
 
 Slovenský národný archív, Bratislava, Amade-Üchtritz family archive (Rodový archív Amade-Üchtritz), box 150: diary of
-Emil von Üchtritz (1783-1841), October 1804 to August 1805, 123 pages, 27 with cipher (Antal et al. 2023). Only the
+Emil von Üchtritz (1783-1841; Antal et al. 2023, sec. 3: later Saxon envoy to France and, from 1830, to Vienna),
+October 1804 to August 1805, 123 pages, 27 with cipher (Antal et al. 2023). Only the
 entry "Den 28ten May" is online, as the photograph in Eugen Antal, Pavol Marák, Pavol Zajac, Tünde Lengyelová and Diana
 Duchoňová, "Encrypted Documents and Cipher Keys From the 18th and 19th Century in the Archives of Aristocratic Families
 in Slovakia", HistoCrypt 2023, p. 4, fig. 10 (https://ecp.ep.liu.se/index.php/histocrypt/article/download/689/595); the
@@ -53,6 +54,8 @@ Read under the short-text floor (README Conventions, 19 Nov 2026: under 40 ciphe
   German words from a 53-group text, and the agreement with the archive key's description. Validation: too short.
 - Prior art: HistoCrypt 2023 gives no reading and announces the diary for a future publication; a web search on
   10 Dec 2026 found none. Contamination: none found.
+- key.tsv witness counts (19 = 6, 31 = 6, 35 = 5) are the contributor's as sent; the transcription has 19 ×7, 31 ×7,
+  35 ×6. Counting note only; no value depends on it.
 
 ## Transcription doubts
 
