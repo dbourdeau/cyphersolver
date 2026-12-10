@@ -27,6 +27,7 @@ def main():
     parser.add_argument("scans", type=Path)
     parser.add_argument("output", type=Path)
     parser.add_argument("positions", nargs="*", help="e.g. r7.28 v2.20")
+    parser.add_argument("--context", action="store_true", help="include adjacent manuscript lines around each sign")
     group = parser.add_mutually_exclusive_group()
     group.add_argument("--family", help="exemplar in the latest concordance, e.g. v2.20")
     group.add_argument("--passage", help="comparison name in the passage tables")
@@ -65,7 +66,9 @@ def main():
                   for face, other in (("r", "v"), ("v", "r"))}
     groups = passage_rows if passage_rows and not args.positions else [
         positions[i:i + 6] for i in range(0, len(positions), 6)]
-    cell_width, cell_height = 126, 356
+    dx, above, below = (72, 85, 85) if args.context else (28, 39, 44)
+    width, height = 2 * (2 * dx + 1), 2 * (above + below)
+    cell_width, cell_height = width + 12, 2 * height + 24
     sheet = Image.new("RGB", (cell_width * max(map(len, groups)), 24 + cell_height * len(groups)), "white")
     draw = ImageDraw.Draw(sheet)
     draw.text((1, 1), "Upper image shows original. Lower image shows aligned reverse.", fill="black")
@@ -75,10 +78,10 @@ def main():
         face, x, y = r["face"], int(r["x"]), int(r["y"])
         left, top = cell_width * col, 24 + cell_height * row
         draw.text((left, top), f"{pos} (x{x})", fill="black")
-        box = (x - 28, y - 39, x + 29, y + 44)
+        box = (x - dx, y - above, x + dx + 1, y + below)
         for j, source in enumerate((scans[face], registered[face])):
-            thumb = source.crop(box).resize((114, 166))
-            sheet.paste(thumb, (left, top + 17 + 167 * j))
+            thumb = source.crop(box).resize((width, height))
+            sheet.paste(thumb, (left, top + 17 + (height + 1) * j))
     sheet.save(args.output)
 
 
