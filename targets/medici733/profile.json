@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "target": "medici733",
+  "title": "Cardinal Giulio de’ Medici, Florence, 14 May 1522, document 733",
+  "documents": [
+    {
+      "id": "MAP137-733",
+      "read": "not read",
+      "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza 137, doc. 733, cc. 741r–741bisv",
+      "date": "1522-05-14",
+      "year": 1522,
+      "country": "Italy",
+      "language": "Italian",
+      "route": "From Florence. The recipient is unidentified.",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No parallel plaintext of the cipher passages located."
+      },
+      "length": {
+        "tokens": "unknown",
+        "unit": "symbols",
+        "measured": false
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "ASF IIIF color scans. signs.tsv contains position-level descriptions for 6 recto and 15 verso lines. See WORKLOG.md for omitted lines and uncertainty."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "undetermined"
+    ],
+    "summary": "Drawn signs, often with detached bars, curls, ticks or dots. A seven-sign sequence recurs across the two faces. Sign values and system remain unknown.",
+    "symbol_kind": "symbols",
+    "distinct_symbols": "unknown",
+    "diacritics": {
+      "used": "unknown"
+    },
+    "homophones": {
+      "used": "unknown"
+    },
+    "nomenclator": {
+      "present": "unknown"
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "unknown"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "where": "The project review and sources described in claim #1664 give a date but no key or reading for 733."
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "The contributor selected the target and requested transcription from the archive scans.",
+    "models": [
+      "OpenAI Codex (GPT-6), including an independent model pass on sign boundaries and repetition."
+    ]
+  },
+  "solution": [
+    {
+      "kind": "transcription",
+      "what": "Located 38 cipher-bearing rows. Recorded candidate centers and shapes for 21 rows. Areas of ambiguous segmentation have been retained.",
+      "result": "partial"
+    },
+    {
+      "kind": "verification",
+      "what": "Compared both faces and registered show-through for a seven-sign repeat. An independent reading reproduced it and compared 184 versus 185 candidate positions on the final seven verso rows.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "none",
+    "method": "not solved",
+    "contribution": [
+      "transcription"
+    ],
+    "verification": [
+      "none"
+    ],
+    "credits": [
+      {
+        "who": "minimumnz",
+        "role": "transcription",
+        "note": "Coordinate-level sign descriptions and repeat comparison with OpenAI Codex.",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/1664"
+      }
+    ]
+  }
+}
