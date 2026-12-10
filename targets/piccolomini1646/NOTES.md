@@ -1,5 +1,7 @@
 # Catalogue 2358: two Italian cipher letters to Ottavio Piccolomini, c. 1646 (SOA Zámrsk, RA Piccolomini, inv. 24874, 24876)
 
+A [second reading from the photographs](second-reading/README.md) gives new sign copies and a historical identification. The counts below refer to the November edition.
+
 WAINUT, 6 Nov 2026. Work done with AI language-model agents viewing the photographs; checked by script as described
 below. No human palaeographer has checked the text. An independent AI language-model agent checked the work
 (`VERIFY.md`); the fixes made after that check are listed in "Changes after the independent check". A later reading

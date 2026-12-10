@@ -1,5 +1,7 @@
 # 24874: reading (Italian) and translation
 
+A [second reading from the photographs](second-reading/README.md) gives new sign copies and a historical identification. The counts below refer to the November edition.
+
 Image: Vlnas 2017, appendix zip P_lohy_A_a_B.zip (theses.cz/id/p3p2kb), frame 24874.jpg (original: SOA Zámrsk,
 Rodinný archiv Piccolominiů, inv. 24874). The frame begins in mid-letter; 19 cipher lines,
 then 4 clear lines. Key: `key_frozen.tsv` (Vlnas 2017, table 3). Status: **decoded, not read** (reading review, 6 Nov 2026: 2 of
