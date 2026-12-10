@@ -11,7 +11,7 @@ added at the integration of 12 Nov 2026. The state of each text, the counts and 
 The word counts and the state of each text were changed once more on 14 Nov 2026, when the sign 370 was taken as
 punctuation: the November figures are in "The sign 370 on the image (14 Nov 2026)", as amended on 22 Nov 2026 (three
 one-digit slips seen on the film: 2,609 words, 62 holes, 0.976) and on 24 Nov 2026 (No. 17 read under the short-text
-floor; "Integration of PR #901" at the end of that section). The [11 December comparison of No. 27](#no-27-compared-with-the-third-copy-11-december-2026) brought the thirteen texts to 48 holes. The [Spanish enclosures](#cevallos-and-the-spanish-enclosures-11-december-2026) bring the count to 42 in 2,609.
+floor; "Integration of PR #901" at the end of that section). The [11 December comparison of No. 27](#no-27-compared-with-the-third-copy-11-december-2026) brought the thirteen texts to 48 holes. The [Spanish enclosures](#cevallos-and-the-spanish-enclosures-11-december-2026) reduced that to 42. [Nos. 18 and 24](#relative-and-the-commanders-in-no-24-11-december-2026) bring the count to 38 in 2,610.
 Sections 1 to 6 are the record of the first contribution (27 Oct 2026), which used the table rebuilt in
 [`../jqa`](../jqa/NOTES.md) and read frame 0039 at 0.678; the reading of frame 0039 was replaced on 31 Oct 2026
 (PR #200, 0.965 of the words).
@@ -604,7 +604,7 @@ project's. Andrew Beling's transcription of the sheet and WAINUT's block reversa
 - 575.1060 in No. 19, an adverb before "guards" - blocker: open-codes; se with two strokes + ti gives no word, and the
   three copies agree.
 - Words read from context where Morris's group does not give the word (counted as holes) - blocker: open-codes;
-  1569 for United States (No. 24, No. 26), 145 with a stroke for relative and
+  1569 for United States (No. 26),
   131 for re (No. 18), 1457, 1040 and 780.400.35 (No. 18), 209.13, 1150 and 572.1101 (No. 19), 1159 (No. 17), and the inferred words of the PR #200 letters and frame 0039. The
   key sheet is complete for these numbers: they are slips or private usages of the writer, and each needs another
   occurrence or a clear copy to settle.
@@ -828,3 +828,9 @@ The revised reading has 775 of 778 counted words supported (previously 761). Two
 Erving’s dispatch No. 4 preserves copies of the 20 November 1814 note in Spanish and in English. The National Archives copy is on M31 roll 15, frames 0099–0100. A duplicate in the James Monroe Papers, series 1, reel 5, images 916–917, supplies a second comparison. Both Spanish copies confirm *elevado*, *Mr*, *época*, *tiene*, *el* and *vida*. They also agree on *efectivo* after *reconocimiento* and *confidencialmente* after *conmigo*. Morris’s encoded text goes directly across both positions. The two copies vary elsewhere, including in the opening words of the third paragraph. [Comparison with the coded lines and both translations](beling/letters/1814-11-20_Cevallos/enclosures.md).
 
 The coded reading now has 306 of 306 words supported, previously 300. Across the thirteen Morris texts the combined count after both December comparisons is 2,567 of 2,609 (98.4%). The surviving key still gives literal misfits at several of these positions.
+
+## Relative and the commanders in No. 24, 11 December 2026
+
+The December clerk supplies “U States” in the proposed declaration of war and “relative” before “to Louisiana and Florida.” In 842.145[3], the stroke can remove the n of June. Under I/J and U/V the remaining Jue gives ive, completing relat-ive. The same pair now reads at two sites in No. 18. The court newspaper of 3 December names both of the expedition commanders, Pascual Liñan and Pablo Morillo. The literal Murillo in Morris’s dispatch is retained. [Sources and line comparison](beling/letters/1814-12-30_No24/december_checks.md).
+
+No. 18 has 301 of 308 counted words supported (previously 299). No. 24 has 131 of 131 (previously 128 of 130). Expanding the single bracketed guess for “United States” adds one counted word under word_share.py. Across all thirteen texts 2,572 of 2,610 are supported (38 holes).
