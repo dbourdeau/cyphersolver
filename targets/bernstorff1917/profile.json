@@ -283,6 +283,33 @@
    "what": "Issue #1215 (Brice Dudout, 3 Dec 2026), recorded in NOTES: the pencil correction 6064 5756 over 5965 4003 (groups 429-430) is in transcription.txt but not in ciphertext_part2.txt or decryption_part2.txt, so 'erst' for 4003 may rest on a corrected group; proposed correction, no reading claimed, files unchanged.",
    "result": "partial",
    "date": "2026-12-05"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "literature search",
+   "what": "Issue #1767 (Youngwoo Yoon, with OpenAI ChatGPT GPT-6) points to George Lasry's WWI Cipher Repository: the cable is Nos. 205-209; Nos. 206 and 209 carry the German Foreign Office decipherments (PAAA RZ 201/2178 image 193; RZ 201/18558 images 5-6), Nos. 207-208 are partial (Lasry, Dec 2026). The five Repository pages were read on 10 Dec 2026.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Our 577 groups compared with the five Repository transcripts: one-to-one, five figures differ (152, 217 9762/9782; 202 2876/2878; 469 89861/89881; 538 5446/5448), each fitting the FO meaning in the Repository's reading; the pencil 6064 5756 at 429-430 is an insertion ('Nr. 3'), not a replacement. NARA scans not opened (host refused by the session's network).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "control",
+   "what": "Our 82 base groups against the FO decipherments of Nos. 206 and 209: 25 occur there, 20 agree, 5 disagree (4349 alles: FO no equivalent, 7918 = alles; 1354 aus?: FO nicht; 0545 comma: FO wenn; 4203 wenn: FO ohne; 4003 erst: FO '1.'), so No. 205 is misaligned at 75-76, 120-121 and 140-142. Files not changed; re-alignment open.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "hypothesis",
+   "what": "Contributor's proposals for No. 208 (3003 4358 kundgeben from Peking's Code 27 parallel and 4358 Kundgebung in Mendelsohn's No. 174; 85322 gedraengt against the gloss 'Plan pl.') recorded as proposals; Peking No. 3 group 1593 Einfuhrverbot is in Code 27, outside this target.",
+   "result": "partial",
+   "technique": [
+    "crib testing"
+   ]
   }
  ],
  "outcome": {
@@ -341,7 +368,7 @@
    "historical consistency"
   ],
   "provenance": "contributed",
-  "notes": "Contributed by WAINUT (catalogue 657). Not a decipherment of an unknown text for part 1: its German text was printed in 1920; what is new, as far as a light search found (Boghardt 2012 and Room 40 files not checked), is the identification of the ciphertext as telegram No. 205, the transcription and the 82 recovered code groups. Part 2 (430 groups) is a second text in the same code and stays unread.",
+  "notes": "Contributed by WAINUT (catalogue 657). Not a decipherment of an unknown text for part 1: its German text was printed in 1920; what is new, as far as a light search found (Boghardt 2012 and Room 40 files not checked), is the identification of the ciphertext as telegram No. 205, the transcription and the 82 recovered code groups. Part 2 (430 groups) is a second text in the same code and stays unread. 10 Dec 2026 (issue #1767, Youngwoo Yoon): the cable is Bernstorff's Nos. 205-209 in one transmission; George Lasry's WWI Cipher Repository gives the split, the German Foreign Office decipherments of Nos. 206 and 209 and partial readings of Nos. 207-208. The FO decipherments contradict four of our 82 values (4349, 1354, 0545, 4203) and confirm 20; five figures of our transcription differ from the Repository's (6/8). Target back in progress: import and re-alignment open.",
   "credits": [
    {
     "who": "lccompany",
@@ -374,28 +401,48 @@
     "date": "1920",
     "source": "J. H. von Bernstorff, Deutschland und Amerika: Erinnerungen aus dem fünfjährigen Kriege (Berlin: Ullstein, 1920), pp. 325-326",
     "published": true
+   },
+   {
+    "who": "yoon",
+    "role": "pointer",
+    "date": "2026-12-10",
+    "note": "issue #1767: pointed to the WWI Cipher Repository's split of the cable into Nos. 205-209 with the FO decipherments of Nos. 206 and 209; the pencil 6064 5756 at 429-430 read as an insertion; 89881 and 5448 at 469 and 538; kundgeben at 365-366 proposed; with OpenAI ChatGPT (GPT-6)",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1767"
+   },
+   {
+    "who": "lasry",
+    "role": "prior solution",
+    "note": "WWI Cipher Repository, Hat code 75: the cable split into Nos. 205-209; Nos. 206 and 209 with the German Foreign Office decipherments (PAAA RZ 201/2178, RZ 201/18558), Nos. 207-208 read in part (Dec 2026), No. 205 from Bernstorff 1920 (Oct 2026)",
+    "date": "2026",
+    "source": "https://www.ww1ciphers.com/message/nara-rg59-m367-r166-0785-no209-75",
+    "published": true
    }
   ],
   "gaps": [
    {
-    "item": "groups 147-576 (the second text, 430 groups)",
-    "blocker": "needs-physical-access",
-    "detail": "not in Bernstorff 1920 or Official German Documents II; the 82 known groups fill 16%. The crib is in archives: the PA AA draft, a Room 40 decrypt (TNA HW 7, ADM 137), or the sibling Code 7500 ciphertexts Friedman saw in State Department files, not on the digitised reels searched on 2 Nov 2026. Catalogue 635 holds no ciphertext"
+    "item": "Nos. 206 and 209, groups 147-276 and 425-576 (282 groups)",
+    "blocker": "workable",
+    "detail": "the German Foreign Office decipherments (PAAA RZ 201/2178 image 193; RZ 201/18558 images 5-6) are online in George Lasry's WWI Cipher Repository with a group-by-group table; to import with credit, align with transcription.txt, and add a German reading and an English translation"
    },
    {
-    "item": "head groups 958 677 728 229 0705 and end group 0278 of telegram No. 205",
-    "blocker": "needs-physical-access",
-    "detail": "probably the heading ('Antwort auf Telegramm 148') and the signature or an end marker; a sibling ciphertext with its head and signature would fix them"
+    "item": "Nos. 207 and 208, groups 277-424 (148 groups)",
+    "blocker": "workable",
+    "detail": "Lasry's partial readings in the Repository (Dec 2026, 31/62 and 63/86 groups assigned), Peking's Code 27 version of No. 208 (NARA RG 65 M1085 roll 284) and the proposals of issue #1767 (3003 4358 kundgeben; 85322 against gedraengt)"
    },
    {
-    "item": "runs 19-23, 28-30, 59-63, 120-121 and 125-131 of telegram No. 205",
-    "blocker": "needs-physical-access",
-    "detail": "fewer or other groups than printed words; the words come from the print; 125-131 contains none of the known groups for muß, ich or daß; a second text with known plaintext would fix them"
+    "item": "No. 205: the values contradicted by the FO decipherments (4349, 1354, 0545, 4203; 4003 erst / 1.), the runs 19-23, 28-30, 59-63, 120-121 and 125-131, and group 7918",
+    "blocker": "workable",
+    "detail": "re-align No. 205 with the FO-confirmed values (7918 alles, 1354 nicht, 0545 wenn, 4203 ohne) and the Code 75 values of Mendelsohn's Nos. 171 and 174 used in the Repository"
    },
    {
-    "item": "group 7918 (position 76) and the doubtful 8096 'unvermeidlich'",
-    "blocker": "needs-physical-access",
-    "detail": "7918 has no word in the print; 8096 is a doubtful reading of the figures; both need a sibling in this code"
+    "item": "No. 205, head groups 958 677 728 229 0705 and end group 0278",
+    "blocker": "workable",
+    "detail": "the Repository reads the head from the three-figure table (Nummer 205, vom 10 Januar, Antwort auf Telegr., Nummer 148) with 0705 the Code 75 indicator, and 0278 as the end of the telegram"
+   },
+   {
+    "item": "figures at groups 152, 202, 217 (9762/9782, 2876/2878, 9762/9782), 469 (89861/89881), 538 (5446/5448) and the pencil insertion 6064 5756 at 429-430",
+    "blocker": "workable",
+    "detail": "the Repository's readings fit the FO decipherments; to check on the NARA scans of frames 0785-0786 (catalog.archives.gov refused by this session's network proxy on 10 Dec 2026)"
    }
   ],
   "texts": [
@@ -419,13 +466,13 @@
    },
    {
     "doc": "part2",
-    "label": "Second text, groups 147-576",
+    "label": "Nos. 206-209, groups 147-576",
     "transcription": "transcription.txt",
     "decryption": "decryption_part2.txt",
     "language": "de",
     "state": "decoded, not read",
-    "note": "Only the 82 groups fixed by telegram No. 205 are filled in (69 of 430 groups); no sentence can be built and no plaintext is claimed.",
-    "summary": "A second text in the same code, sent with No. 205. Lansing's letter of 10 Jan 1917 (FRUS 1917 Supp. 1 doc. 75) says Bernstorff's cipher message concerned the armament of Entente merchant ships and also the American note of 18 Dec 1916 on peace terms; this part is probably the second subject. Not confirmed."
+    "note": "Only the 82 groups fixed by telegram No. 205 are filled in here (69 of 430 groups). 10 Dec 2026 (issue #1767): the split into Nos. 206 (147-276), 207 (277-338), 208 (339-424) and 209 (425-576) and the FO decipherments of Nos. 206 and 209 are in the WWI Cipher Repository; four of our values are contradicted there (NOTES section 11).",
+    "summary": "Four more telegrams sent in the same transmission as No. 205: No. 206 on Bernstorff's Christmas greeting in the New Yorker Staatszeitung, No. 207, and Nos. 208 and 209 relaying the German legation in Peking's telegrams Nos. 2 and 3 on China, Wilson's peace note and Japan's dealings with the Entente. The German Foreign Office's decipherments of Nos. 206 and 209 are given in George Lasry's WWI Cipher Repository; they are not imported here yet."
    }
   ],
   "key_file": "codebook.tsv"
