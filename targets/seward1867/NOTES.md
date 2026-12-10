@@ -70,8 +70,8 @@ decipherment noted". When the contributor found the 1898 print relative to the d
 - [n/a] retry: nothing unread
 
 ## Transcription doubts
-- 11th number: "thirteen hundred sixty two" in words, "(362)" in figures - read: 1362; checked: transcription, decode;
-  the words give the value that fits (ta), the figures do not.
+- 11th number: "thirteen hundred sixty two" in words, "(362)" in figures - read: 1362; checked: image (the contributor's two AI
+  readers, separately; not seen at review), decode, transcription; the words give the value that fits (ta), the figures do not.
 
 ## Not checked
 - The scan (not public, not seen at review); Yeaman's received copy; the Department's telegram book; Tansill (1932);

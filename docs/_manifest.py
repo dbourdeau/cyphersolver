@@ -3041,6 +3041,11 @@ PAGES = [
          blurb='A Confederate telegram of 13 November 1864 with five cipher groups in a Vigen&egrave;re. The known Confederate keyword COMPLETEVICTORY gives SIGNAL CORPS, CYPHER, KEYWORD, AND, SIGNALS, and all 34 letters re-encrypt exactly: a Signal Corps member who knew the cypher and signals had gone into Memphis on sick leave. Beauregard had relayed the sense on 14 November, and the museum had published a transcription, so this is a check and a correction of three letters, not a first reading.',
          quote='&ldquo;He knows the cypher key word and signals.&rdquo;',
          rights='The Rosenbach (image not reproduced); transcription, replay and checks by AI agents directed by Andrew Beling'),
+    dict(slug='maury1864b', footer_date='December 2026', label='Maury to Taylor, Nov 1864', year='1864', y=1864.89, place='Mobile &rarr; Richard Taylor', st='partial', stt='external key matched, read in part',
+         title='Maury to Taylor, 19 and 22 November 1864',
+         blurb='Two Confederate telegrams from Dabney H. Maury at Mobile to Richard Taylor in the Brent Collection of the Louisiana State Museum. Andrew Beling, with AI agents, applied the known keyword COMPLETEVICTORY unchanged: the four groups of 19 November give Maury&rsquo;s effective strength, forty four hundred and two, and a copy of 22 November shows that two letters of its REINFORCEMENTS group were already missing in 1864. A test registered beforehand missed; 14 of 24 cipher words read.',
+         quote='&ldquo;My last field return exhibits forty four hundred an[d] two effective total.&rdquo;',
+         rights='Louisiana State Museum, Louisiana Historical Center, Brent Collection (research copy, not reproduced); transcription and checks by AI agents directed by Andrew Beling'),
     dict(slug='becker1865', footer_date='December 2026', label='Schoolgirls&rsquo; club statutes 1865', year='1865', y=1865.0, place='Darmstadt (Stadtarchiv)', st='solved', stt='key from the ciphertext',
          title='Statutes of a schoolgirls&rsquo; club, Darmstadt, 1865',
          blurb='Catalogued as a letter in Geheimschrift, the sheet is the playful statutes of a schoolgirls&rsquo; club, signed by seven members. Brice Dudout, with Claude agents, recovered the private sign alphabet from the ciphertext, froze the key and measured it once on a held-out passage (0.8533 against 0.4348 for the best of 200 controls). 101 of 106 words are sure (95.3%); the five others are slips of the writer&rsquo;s pen. The photographs are not reproduced.',
@@ -3431,6 +3436,11 @@ PAGES = [
          quote='&ldquo;se me presenta el cu&ntilde;ado de Saguete con el pliego&rdquo;',
          author='Brice Dudout',
          rights='Archivo Hist&oacute;rico Nacional, Madrid, DIVERSOS-COLECCIONES,193,N.99 and N.94 (PARES); no image reproduced'),
+    dict(slug='seward1867', footer_date='December 2026', label='Seward to Yeaman, Jan 1867', year='1867', y=1867.03, place='Washington &rarr; Copenhagen', st='solved', stt='external key matched',
+         title='Seward to Yeaman, 12 January 1867',
+         blurb='A copy of Seward&rsquo;s No. 1 cable to the US minister at Copenhagen, twelve numbers in the State Department code in which 1385 is the. Andrew Beling decoded it with his transcription of the surviving code sheet, unchanged: TELL RAASLOFF HASTE IMPORTANT, on the Danish West Indies negotiation. The plain text had been printed in a Senate report of 1898; 3 of 4 cipher words read, the hole a surplus t.',
+         quote='&ldquo;Tell Raasloff haste important.&rdquo;',
+         rights='William L. Clements Library, University of Michigan (research copy, not reproduced); key: NARA M97 roll 13, transcribed by Andrew Beling'),
     dict(slug='pigeongrammes1870', label='Inspectors&rsquo; code, Paris siege 1870', year='1870', y=1870.84, place='Tours &rarr; Paris', st='partial', stt='read in part',
          title='The inspectors&rsquo; code of the Paris siege: Steenackers to Paris, 2 November 1870',
          blurb='A pigeon telegram from the director general of telegraphs at Tours to three officials in besieged Paris, in the telegraph inspectors&rsquo; code mixed with clear words, from Alexandre Pillon&rsquo;s collection. The code behaves as a paged alphabetical book (page 01&ndash;99, line 01&ndash;30); 238 values were rebuilt from the clear words and the book order, and 469 of 754 groups (62%) have a value as written (491 with seventeen assumed digit slips). Steenackers sets out the line to take towards the post office, reports Prussians leaving Saint-Germain with pickaxes and gives a recipe for coating cotton balloons. One transcription, no second text, seventeen assumed digit slips unchecked.',
@@ -4687,6 +4697,8 @@ IMAGES['borromeo1573'] = None
 IMAGES['arabe2562'] = ('arabe2562_lead.jpg', 'BnF Arabe 2562 f. 54r, lines 1 to 8: clear recipe text with the cipher runs of the soporific of henbane', 'Biblioth&egrave;que nationale de France, Arabe 2562 f. 54r (Gallica btv1b100375395 view f56, left page), via the BnF IIIF service')
 IMAGES['fourquevaux1568'] = None
 IMAGES['maury1864'] = None
+IMAGES['maury1864b'] = None
+IMAGES['seward1867'] = None
 IMAGES['carpi1515'] = None
 IMAGES['moronus1514'] = None
 IMAGES['kurtzalthan1624'] = None
