@@ -181,6 +181,36 @@ reconstructed wording; S6 depends on where its damage lies. Still open, and bloc
 words (absent cells, the copying changes and the disputed signs as holes) against a text we cannot hold or show, the
 scripts behind the new figures, and the dotted groups. Class stays "not read", status in progress.
 
+**Issue #1402, comment of 10 Dec 2026, 18:26Z (round 34): a word audit and two checks on S6, by Youngwoo Yoon
+(GitHub yyw0220-rgb, with OpenAI ChatGPT (GPT-6)).** He reproduced Vander Galien's verifier from Anton Zaytsev's
+transcription and the song (his TSV byte-identical to the filed one) and posted a script that prints one line per
+published word from the filed `contributor_craigvg/alignment.tsv` and a list of word lengths he took from the
+verifier's normalised reference (no lyrics in the script). His figures and what was checked here:
+
+- **Word count.** 122 of the 170 published tokens that the squares reach (title, the omitted word and the truncated
+  last token included) are fully supported: every letter present and agreeing, no copying change; 121 if the first
+  extra repeat is taken as a different one. P171-205 (35 tokens) lie outside the squares. Against the edited
+  reference, 126 of 171. **Checked here:** the SHA-256 of the filed `alignment.tsv` is the one his script asserts
+  (`d494faaa...8727`); his script, run in `contributor_craigvg/`, prints 207 lines, 122 marked fully supported, 13 with
+  a missing cell, 23 with a disputed letter, 5 changed in the reference, 1 omitted, 35 outside. The 938 and 402 of 978
+  figures recomputed from the TSV columns (reconstructed: 401 + 537 match; published: 402). **Not checked:** the 171
+  word lengths (they come from the lyrics, which this session cannot fetch), so the word boundaries are his.
+- **By the read bar** this is 122 of 205 published words of the song (59.5%), or 122 of 170 within the squares
+  (71.8%): under 95% either way. The class stays "not read" (the reading is a song identification with absent cells,
+  copying changes and disputed letters; no reading of the sheets' own wording is claimed).
+- **Check 1, the 2015 witness.** The d3.ru transcription of 14 July 2015 (antalez/baltiysk-bottle-note,
+  `transcript/earlier/d3ru_2015.txt`) ends "iwêrw wurieheu", v3.4 line 25 "iwêrw wrireheu". **Checked here:** both
+  texts as he quotes them (the 2015 file fetched from GitHub). On the 688 px photograph filed here
+  (`Kaliningrad-Cryptogram-2.png`, enlarged) the second letter of the last word has a u/n shape before the r-form,
+  which looks more like 2015's "wur..." than "wri...", but the image is too small to settle it. His score change (S6
+  cells 163-165, 13 of 13 on the row instead of 10) needs the lyrics and was not checked.
+- **Check 2, a copying slip on line 24.** Of 11,494 single moves within a row (one letter set aside, an unknown
+  inserted, key and gaps fixed), exactly two gain six matches, both on S6 row 8 (line 24, "aifredlnumfdr"): set aside
+  the f at column 11 and insert at column 4 or 5. Retrospective, chosen after search; needs the lyrics; not checked here.
+- He keeps the baseline for classification (witness alone 941, slip alone 944, both 947 of 978 on the edited
+  reference; only the slip adds whole words, P141, 147, 168) and certifies neither. Recorded; the count above uses
+  the baseline.
+
 ## Remaining gaps
 
 - Check of the claimed plaintext (lyrics of "Einheitslied" against the six sections) - blocker: not-attempted (lyrics host blocked from the review environment; text copyrighted)
@@ -188,7 +218,7 @@ scripts behind the new figures, and the dotted groups. Class stays "not read", s
 - Run of `contributor_craigvg/verify.py`: done by Vander Galien on the published lyrics (issue #1402, 9 Dec 2026; exit 0, 402 and 938 of 978); not repeated here - blocker: not-attempted (lyrics host blocked from the review environment)
 - Held-out test (key fixed on S1-S3, S4-S6 on the published lyrics): run by Vander Galien, retrospective (S4 92.9%, S5 96.5% in local alignment; S6 conditional on the damage placement); his training, scoring and alignment scripts and outputs are not filed - blocker: none yet (asked for on #1402)
 - Pass-11 deviation: selected by a fit on S1-S3 alone (frozen permutation hash checked here); its cause on the sheet unexplained - blocker: not-attempted
-- Read bar measured on words, against the published lyrics with the copying changes as holes - blocker: none yet (needs the lyrics; a reader who holds them, or the contributor's alignment output in word form)
+- Read bar measured on words, against the published lyrics with the copying changes as holes - blocker: none yet; a word audit by Youngwoo Yoon (issue #1402, 10 Dec 2026) gives 122 of 170 published tokens within the squares fully supported (122 of 205 for the whole song), reproduced here from the filed alignment; his word lengths come from the lyrics and are not checked here
 - 36 absent cells (S1 3, S3 7, S6 26) and 40 disputed signs - blocker: needs-physical-access (originals, S. I. Aleshnikov, BFU)
 - Letter order inside each square: a key is proposed (PR #1464), unverified here; see above
 - Dotted consonant groups (nine) - blocker: no-key-material
