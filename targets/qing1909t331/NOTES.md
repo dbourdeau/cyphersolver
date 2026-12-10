@@ -55,7 +55,7 @@ president Brent gave his full help and is now on his way to Peking: please recei
    慰3675 憲3727). The radical sequence is not the Kangxi order of the public code (彳 before 巾 and 囗; 貝 before 言;
    日 after 止 and 欠), and a few common characters sit in a front section (參0083 入0091 售0133). Rare characters
    (啡7071, 嗎7831) sit at the end. Candidate lists from this (`cand.py`, Unihan kRSUnicode radicals).
-8. Tail and middle from item 139 (均經允從 明日會事告竣), item 143 (本會主席美國議員布倫德, 來京會晤時尚望慰勞,
+8. Tail and middle from item 139 (均經□從 明日會事告竣; the facsimile reads 均經先從, our telegram has 允從 as the docket summary and the 7150 key give), item 143 (本會主席美國議員布倫德, 來京會晤時尚望慰勞,
    彙案詳細報告, names) and the docket summary (美...布倫德 贊助... 到京時請慰勞 先陳大略 餘候...), each placed only
    where the code position agrees.
 
@@ -89,7 +89,7 @@ What is said here about its order comes only from the values recovered.
 
 ## Remaining gaps
 
-- 24 probable groups (麟 7530 and 7520, 稟 承 堂 憲 示, 例, 盡 力, 京 接 時, 其 意, 代 回 堂, 餘 俟 彙 案 報, 玉) - blocker: open-codes; each fits the context and the code order but rests on no parallel text and is not in the 7150 key; another 洪 telegram with a clear text (items 109, 120, 122, 131 not opened) could fix some
+- 24 probable groups (麟 7530 and 7520, 稟 承 堂 憲 示, 例, 盡 力, 京 接 時, 其 意, 代 回 堂, 餘 俟 彙 案 報, 玉) - blocker: open-codes; each fits the context and the code order but rests on no parallel text and is not in the 7150 key; another 洪 telegram with a clear text could fix some (items 109, 120 and 122 not tried; catalogue 7144, 7145 and 7148, items 106, 107 and 131, tried with these values added to the 7150 key: decoded share up 7-8 points, new pairs no better than chance)
 - group 1424 (after 麟等, before 稟承): candidates 得, 後, 徑 from its code position (彳+6..8) - blocker: open-codes
 - group 6981 (堂憲[…]示): 訓 fits the sense but not the code position (after 議, 言+13); the 7150 key re-aligned after its tests gives 電 (稟承堂憲電示), not tested - blocker: open-codes
 - group 2133 ([…]次美主席): 此 fits the sense but not the code position (扌+9..13) - blocker: open-codes
@@ -99,7 +99,7 @@ What is said here about its order comes only from the values recovered.
 ## Escalation
 
 - [x] siblings: items 139, 140, 141, 143 of the same file read; item 139 is the decode of the same-day 洪 telegram and gives
-  the crib. Other 洪 telegrams of the delegation (items 109, 120, 122, 131) were not opened here; the sweep notes record no reading filed with them.
+  the crib. Three other 洪 telegrams of the delegation (catalogue 7144, 7145 and 7148: items 106, 107 and 131) were tried with these values added to the 7150 key: the decoded share rose by 7-8 points but the new pairs were no better than chance. Items 109, 120 and 122 were not tried; the sweep notes record no reading filed with them.
 - [x] clear-pages: the docket summary and item 143 (clear letter) used for the middle and tail.
 - [x] known-keys: public Chinese Telegraph Code, constant additives and digit substitutions tried and ruled out; no copy of
   the 洪 book found (Wang Dong 2025 names it only).

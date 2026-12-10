@@ -71,10 +71,10 @@
 <div class="callout glance">
 <p class="gl-top"><strong>At a glance</strong><span class="gl-res">Existing decipherment &middot; partial (95% of cipher tokens valued, not the word count)</span></p>
 <dl>
-<dt>The letters</dt><dd>Three unsigned letters from Prague to Archduke Ferdinand of Inner Austria at Graz. Hurter dates the first two to 1611 from their content, and the third fits spring 1611.</dd>
+<dt>The letters</dt><dd>Three unsigned letters from Prague to Archduke Ferdinand of Inner Austria at Graz. Hurter places the first just before Matthias&rsquo;s coronation in May 1611 and heads the second 1611; the third fits spring 1611.</dd>
 <dt>Where</dt><dd>Haus-, Hof- und Staatsarchiv, Vienna, Hausarchiv, Familienakten 2-3, fol. 1r, 3r and 5r (archive information system record 3483953), filed as &ldquo;1608 (ca.)&rdquo;. Not on DECODE. Lead 884 here.</dd>
 <dt>The cipher</dt><dd>A reciprocal letter-swap alphabet (a/o, b/w, c/x, d/p, e/k and so on) with the words kept apart. Code numbers stand for people, such as 3 for the Emperor and 6 for King Matthias, and a doubled sign stands for Prague. A few words are in clear Latin or German.</dd>
-<dt>How it was deciphered</dt><dd>A clerk of the time wrote the German decipherment under each cipher block. Andrew Beling, working with AI agents, transcribed the cipher and rebuilt the table from letter 1. Frozen and time-stamped, the table carries over to the other two letters.</dd>
+<dt>How it was deciphered</dt><dd>A second hand of the time wrote the German decipherment under each cipher block. Andrew Beling, working with AI agents, transcribed the cipher and rebuilt the table from letter 1. Frozen and time-stamped, the table carries over to the other two letters.</dd>
 <dt>What it says</dt><dd>Some Bohemians want Archduke Leopold&rsquo;s line excluded from the succession, the Emperor may carry the Roman crown out of the House of Austria, and the Landgrave of Leuchtenberg runs the court alone. The Emperor&rsquo;s ministers do not advise reconciliation with the King: &ldquo;malitia vel imprudentia in causa est&rdquo;.</dd>
 <dt>Credit</dt><dd>Andrew Beling, with AI agents (PR #1686). Friedrich von Hurter printed letters 1 and 2 in 1853.</dd>
 <dt>Still open</dt><dd>In letter 3, fifteen words of the decipherment were made out only by readers who had already seen the key&rsquo;s output. A word that may be &ldquo;Herrn&rdquo; is open, and so is the person behind code 15.</dd>
@@ -90,8 +90,8 @@
 <p>The letters are written in a reciprocal swap alphabet: each letter of a pair stands for the other (a/o, b/w, c/x, d/p, e/k, f/i, g/y, h/z, l/r, m/n, s/t, u/q, &auml;/&ouml;). There is a 2-shaped second form of r and a 5-shaped second form of h, and the words are kept apart. Numbers stand for people and places: 3 the Emperor, 6 King Matthias, 7 the addressee, 8 Archduke Leopold, 9 the House of Austria, 11 the Landgrave of Leuchtenberg and 15 a person the decipherer writes &ldquo;Malart&rdquo; or &ldquo;Malors&rdquo;. A doubled 2-shaped sign stands for Prague. Some Latin is in clear. In letter 3, &ldquo;wie man sagt&rdquo; stands in clear German current hand inside the cipher block, and &ldquo;d&rsquo;oro&rdquo; is written over the sign for scudi (&ldquo;70<sup>m</sup> &Delta;&rdquo;, 70,000 gold scudi).</p>
 <p>Andrew Beling&rsquo;s agents rebuilt the table from letter 1 and its decipherment alone. They froze it with an RFC 3161 time-stamp (FreeTSA, 28 November 2026) before letters 2 and 3 were decoded. Two registered tests followed:</p>
 <ul>
-<li><strong>Against a German word list: a miss.</strong> Letters 2 and 3 together scored 0.527 against a mark of 0.55, while shuffled tables reached at most 0.065. The miss does not rule the table out.</li>
-<li><strong>Against the decipherments of the time: a pass, with limits.</strong> A second plan was stamped (DigiCert, 10 December 2026) before its single run. It scored 0.565 against a mark of 0.50, with shuffled tables at most 0.028 and each letter&rsquo;s decode against the other letter&rsquo;s decipherment 0.280. Only the letter 2 figure (0.524, against Hurter&rsquo;s print) is independent of the agents&rsquo; own readings. Against two blind readings of letter 3&rsquo;s German, letter 3 scores 0.400 (shuffled tables at most 0.033).</li>
+<li><strong>Against a German word list: a miss.</strong> Letters 2 and 3 together scored 0.527 against a mark of 0.55, while shuffled tables reached at most 0.065. The second test, below, passed.</li>
+<li><strong>Against the decipherments of the time: a pass, with limits.</strong> A second plan was stamped (DigiCert, 10 December 2026) before its single run. It scored 0.565 against a mark of 0.50, with shuffled tables at most 0.028 and each letter&rsquo;s decode against the other letter&rsquo;s decipherment 0.280. Of that test&rsquo;s figures, only the letter 2 figure (0.524, against Hurter&rsquo;s print) is independent of the agents&rsquo; own readings. Scored the same way against two blind readings of letter 3&rsquo;s German made before any decode was seen, letter 3 gives 0.400 (shuffled tables at most 0.033; letter 2&rsquo;s decode against that reference 0.290).</li>
 </ul>
 <p>So the three letters are in one cipher, and the table reproduces the decipherer&rsquo;s reading. That is not evidence of a new reading, because the decipherment is on the page.</p>
 
@@ -117,7 +117,7 @@
 <ul>
 <li><strong>The fifteen doubtful words of letter 3.</strong> A reader of German Kurrent of about 1610 who has not seen the decode could read letter 3&rsquo;s decipherment (archive image 11, fol. 5r, lines G01&ndash;G16). Each word settled that way is then read.</li>
 <li><strong>Code 15.</strong> The name &ldquo;Malart&rdquo; or &ldquo;Malors&rdquo; is still to be identified. A Mollart (Molart) of the imperial court is a guess to test, not a finding.</li>
-<li><strong>Letter 3 in print.</strong> It was not found in Hurter&rsquo;s volumes, Hammer-Purgstall&rsquo;s Khlesl, Chlumecky, five volumes of <em>Briefe und Acten</em> or Stieve&rsquo;s <em>Ursprung des drei&szlig;igj&auml;hrigen Krieges</em>. Archival calendars and further works of Stieve and Chroust are listed as not yet searched.</li>
+<li><strong>Letter 3 in print.</strong> It was not found in six of Hurter&rsquo;s volumes (vol. 6 among them), Hammer-Purgstall&rsquo;s Khlesl, Chlumecky&rsquo;s Zierotin, Gindely&rsquo;s <em>Rudolf II.</em>, <em>Briefe und Acten</em> (vols. 6, 9 and 10, the 1609&ndash;1610 volume, five further copies and the 1907 volume) or Stieve&rsquo;s <em>Ursprung des drei&szlig;igj&auml;hrigen Krieges</em>. Chroust&rsquo;s volumes for 1611&ndash;1613 and the archive&rsquo;s own calendars were not searched.</li>
 <li><strong>The neighbouring file.</strong> Familienakten 2-2, in the same box (Ferdinand at Regensburg, 1608), was not opened.</li>
 </ul>
 
@@ -934,13 +934,13 @@ with these has been put off to the next diet.</pre></details>
 <p class="muted">Transcriptions, key, decodes, readings, word tables, tests and the print searches (<code translate="no">sources.md</code>): <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/prague1611">targets/prague1611/</a>.</p>
 <!-- cite:start -->
 <details class="cite" id="cite"><summary>Cite this page</summary>
-<p class="citetext">Andrew Beling, “Three ciphered letters from Prague to Archduke Ferdinand, 1611 (HHStA Familienakten 2-3)”, Cyphersolver, posted 10 December 2026, repository commit 0f62a524aa, https://cyphersolver.com/prague1611.html.</p>
-<p class="citebtns"><button type="button" data-copy="Andrew Beling, “Three ciphered letters from Prague to Archduke Ferdinand, 1611 (HHStA Familienakten 2-3)”, Cyphersolver, posted 10 December 2026, repository commit 0f62a524aa, https://cyphersolver.com/prague1611.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-prague1611,
+<p class="citetext">Andrew Beling, “Three ciphered letters from Prague to Archduke Ferdinand, 1611 (HHStA Familienakten 2-3)”, Cyphersolver, posted 10 December 2026, repository commit cab9906f98, https://cyphersolver.com/prague1611.html.</p>
+<p class="citebtns"><button type="button" data-copy="Andrew Beling, “Three ciphered letters from Prague to Archduke Ferdinand, 1611 (HHStA Familienakten 2-3)”, Cyphersolver, posted 10 December 2026, repository commit cab9906f98, https://cyphersolver.com/prague1611.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-prague1611,
   author = {Andrew Beling},
   title = {Three ciphered letters from Prague to Archduke Ferdinand, 1611 (HHStA Familienakten 2-3)},
   year = {2026},
   howpublished = {Cyphersolver},
-  note = {posted 10 December 2026, repository commit 0f62a524aa},
+  note = {posted 10 December 2026, repository commit cab9906f98},
   url = {https://cyphersolver.com/prague1611.html}
 }">Copy BibTeX</button></p>
 </details>
