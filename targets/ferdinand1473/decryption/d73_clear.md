@@ -14,3 +14,5 @@ delos otros e assi se seguira grant benefficio
 
 Doubtful: *rompido* (the cipher sign for the first letter is *c* elsewhere), *ꝓmendo* (also so in the cipher),
 *si a ye* (the cipher has *si aya*), the repeated *mis fechos* at the line break.
+
+The transcription above records the October manuscript reading. The [1914 edition and cipher comparison](print_1914.md) support *concluido*, *prometido* and *si á yr* in the corresponding passage.
