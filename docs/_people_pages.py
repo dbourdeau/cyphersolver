@@ -299,7 +299,15 @@ def figures(w, c, ent, ctx):
     ds = credit_dates(ent, dates, pages_by_folder)
     authored = authored_by(w, ent, profiles)
     sol_targets = [f for f in ent['targets'] if lead or authored(f)]
-    if lead: sol_targets = [f for f in sol_targets if ((profiles.get(f) or {}).get('outcome') or {}).get('method') in M.KEY_RECOVERED | {M.EXT_KEY, M.KNOWN}]
+    if lead:
+        # the lead's own solutions: a key recovered or applied here, on a result not contributed from outside and with no
+        # one else's solution credit (a target someone else solved and the project checked is theirs, not the lead's)
+        def own(f):
+            o = (profiles.get(f) or {}).get('outcome') or {}
+            if o.get('method') not in M.KEY_RECOVERED | {M.EXT_KEY, M.KNOWN} or CR.provenance_of(profiles.get(f)) == 'contributed': return False
+            return not any(isinstance(x, dict) and x.get('who') != w and x.get('role') in ('solution', 'new cipher with solution')
+                           for x in o.get('credits') or [])
+        sol_targets = [f for f in sol_targets if own(f)]
     ct = [f for f in sol_targets if (pages_by_folder.get(f, {}).get('method') or ((profiles.get(f) or {}).get('outcome') or {}).get('method')) == M.CT]
     st = A.stats(w, ent, ctx, n_sol, n_new, n_chk, n_key, n_tr, len(ct), ds, sol_targets)
     return dict(n_sol=n_sol, n_new=n_new, n_chk=n_chk, n_key=n_key, n_tr=n_tr, ds=ds, sol_targets=sol_targets, ct=ct, st=st)
@@ -332,7 +340,8 @@ def one_page(w, c, ent, ctx, shell):
     ys = [(pages_by_folder[f]['y'], f) for f in sol_targets if dated_p(pages_by_folder.get(f, {})) and meth(f) in M.KEY_RECOVERED]
     if ys:
         y, f = min(ys)
-        hon.append(('oldest', 'Oldest solved', e(pages_by_folder[f]['year']), 'Oldest key recovered by cryptanalysis: ' + plain_title(pages_by_folder[f])))
+        hon.append(('oldest', 'Oldest solved', pages_by_folder[f]['year'],   # the page's year is HTML already (c. 1325&ndash;60)
+                    'Oldest key recovered by cryptanalysis: ' + plain_title(pages_by_folder[f])))
     if st['streak'] >= 3: hon.append(('streak', 'Streak', f'{st["streak"]} weeks running', 'Their longest run of consecutive weeks with a direct contribution'))
     # rank card
     if lead:
