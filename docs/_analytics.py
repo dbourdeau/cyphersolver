@@ -91,12 +91,13 @@ def longest_streak(weeks):
     return best
 
 
-def stats(w, ent, ctx, n_sol, n_new, n_chk, n_key, n_tr, n_ct, days):
-    """The figures the badges and charts need for one person (or the lead)."""
+def stats(w, ent, ctx, n_sol, n_new, n_chk, n_key, n_tr, n_ct, days, sol_targets=None):
+    """The figures the badges and charts need for one person (or the lead). Languages count only the targets they
+    solved (sol_targets), not every target they are credited on."""
     import _people_pages as PP
     profiles, pbf = ctx['profiles'], ctx['pages_by_folder']
     n_pt = sum(1 for f in ent['targets'] if any(c['role'] == 'pointer' for ff, c in ent['items'] if ff == f))
-    langs = collections.Counter(l for f in ent['targets'] if (l := PP.lang_of(profiles.get(f) or {})))
+    langs = collections.Counter(l for f in (ent['targets'] if sol_targets is None else sol_targets) if (l := PP.lang_of(profiles.get(f) or {})))
     cents = collections.Counter(century_of(pbf[f]['y']) for f in ent['targets'] if dated(pbf.get(f)))
     weeks = weeks_of(days)
     return dict(sol=n_sol, new=n_new, chk=n_chk, key=n_key, scribe=n_tr, ct=n_ct, pt=n_pt, langs=langs, cents=cents,
@@ -115,7 +116,7 @@ TRACKS = [
     ('smith', 'Keysmith', 'key', ('key correction', 'key corrections'), (1, 3, 10, 20), 'values fixed in a key already published here'),
     ('scribe', 'Scribe', 'scribe', ('transcription or identification', 'transcriptions and identifications'), (1, 10, 50, 120), 'transcriptions, and senders or dates identified'),
     ('scout', 'Pathfinder', 'pt', ('pointer', 'pointers'), (1, 5, 20, 40), 'pointers to a source, a key or an edition'),
-    ('polyglot', 'Polyglot', 'n_lang', ('language', 'languages'), (2, 3, 5, 8), 'plaintext languages across their targets'),
+    ('polyglot', 'Polyglot', 'n_lang', ('language', 'languages'), (2, 3, 5, 8), 'plaintext languages of the ciphers they solved'),
     ('chrono', 'Time traveller', 'n_cent', ('century', 'centuries'), (2, 3, 5, 7), 'centuries their dated targets span'),
     ('regular', 'Regular', 'weeks', ('active week', 'active weeks'), (2, 4, 8, 12), 'weeks with at least one direct contribution'),
 ]

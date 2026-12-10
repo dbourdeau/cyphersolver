@@ -145,11 +145,42 @@ def checkers(ranked):
 
 
 # ---- one page --------------------------------------------------------------------------------------------------------
+# Canonical language names. Profiles write the language freely ("fr", "Scots English", "Low Saxon / Middle Dutch",
+# "Italian (Ferrara chancery)"), so the first word alone counts one language several times and keeps fragments such as
+# "Low" or "Old". LANG_ALIASES maps ISO codes and multi-word names to one name; LANG_NAMES are names kept as written.
+LANG_NAMES = ('Arabic', 'Catalan', 'Chinese', 'Danish', 'Dutch', 'Egyptian', 'English', 'French', 'German', 'Greek',
+              'Hebrew', 'Hungarian', 'Italian', 'Japanese', 'Latin', 'Polish', 'Portuguese', 'Russian', 'Scots',
+              'Serbian', 'Spanish', 'Swedish', 'Castilian', 'Ottoman Turkish', 'Turkish', 'Persian', 'Czech',
+              'Croatian', 'Romanian', 'Norwegian', 'Finnish', 'Irish', 'Welsh', 'Armenian', 'Syriac', 'Coptic')
+LANG_ALIASES = {
+    'ar': 'Arabic', 'ca': 'Catalan', 'zh': 'Chinese', 'da': 'Danish', 'nl': 'Dutch', 'en': 'English', 'fr': 'French',
+    'de': 'German', 'el': 'Greek', 'he': 'Hebrew', 'hu': 'Hungarian', 'it': 'Italian', 'ja': 'Japanese', 'la': 'Latin',
+    'pl': 'Polish', 'pt': 'Portuguese', 'ru': 'Russian', 'sco': 'Scots', 'sr': 'Serbian', 'es': 'Spanish',
+    'sv': 'Swedish', 'tr': 'Turkish', 'fa': 'Persian', 'cs': 'Czech',
+    'castilian': 'Spanish', 'scots english': 'Scots', 'low german': 'Low German', 'low saxon': 'Low German',
+    'middle dutch': 'Dutch', 'old east norse': 'Old Norse', 'old west norse': 'Old Norse', 'old norse': 'Old Norse',
+    'old french': 'French', 'old swedish': 'Swedish', 'judeo-arabic': 'Judaeo-Arabic', 'judaeo-arabic': 'Judaeo-Arabic',
+    'ottoman turkish': 'Ottoman Turkish', 'ottoman': 'Ottoman Turkish',
+}
+_LANG_FIND = re.compile(r'\b(' + '|'.join(sorted(map(re.escape, LANG_NAMES), key=len, reverse=True)) + r')\b')
+
+
+def canon_lang(l):
+    """One canonical name for a profile's free-text language, or None when it names no language ("none (nulls
+    only)"). The first named language counts: "Italian, address Latin" is Italian."""
+    if not isinstance(l, str) or not l.strip() or l.strip().lower() == 'unknown': return None
+    head = re.split(r'\s*(?:[,;(/]|\band\b|\bwith\b)\s*', l.strip(), maxsplit=1)[0].strip()
+    if head.lower() in LANG_ALIASES: return LANG_ALIASES[head.lower()]
+    if head in LANG_NAMES: return LANG_ALIASES.get(head.lower(), head)
+    m = _LANG_FIND.search(l)
+    return LANG_ALIASES.get(m.group(1).lower(), m.group(1)) if m else None
+
+
 def lang_of(p):
     for d in p.get('documents') or []:
-        l = d.get('language')
+        l = d.get('language') if isinstance(d, dict) else None
         if isinstance(l, str) and l and l != 'unknown':
-            return re.split(r'[\s,(;/]', l.strip())[0]
+            return canon_lang(l)
     return None
 
 
@@ -270,7 +301,7 @@ def figures(w, c, ent, ctx):
     sol_targets = [f for f in ent['targets'] if lead or authored(f)]
     if lead: sol_targets = [f for f in sol_targets if ((profiles.get(f) or {}).get('outcome') or {}).get('method') in M.KEY_RECOVERED | {M.EXT_KEY, M.KNOWN}]
     ct = [f for f in sol_targets if (pages_by_folder.get(f, {}).get('method') or ((profiles.get(f) or {}).get('outcome') or {}).get('method')) == M.CT]
-    st = A.stats(w, ent, ctx, n_sol, n_new, n_chk, n_key, n_tr, len(ct), ds)
+    st = A.stats(w, ent, ctx, n_sol, n_new, n_chk, n_key, n_tr, len(ct), ds, sol_targets)
     return dict(n_sol=n_sol, n_new=n_new, n_chk=n_chk, n_key=n_key, n_tr=n_tr, ds=ds, sol_targets=sol_targets, ct=ct, st=st)
 
 
