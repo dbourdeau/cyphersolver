@@ -101,12 +101,28 @@ def main():
     parser.add_argument('--reviewed-shapes', action='store_true')
     parser.add_argument('--all-runs', action='store_true',
                         help='print every restart so individual word readings can be compared')
+    parser.add_argument('--corpus', type=Path,
+                        help='train the spelling and letter-frequency models on a UTF-8 text file')
+    parser.add_argument('--omit-r09-blot', action='store_true',
+                        help='test the hypothesis that the overwritten sign at r.9.2 was cancelled')
     args = parser.parse_args()
     tokens = read_tokens()
     if args.reviewed_shapes:
         from replay import decode
         tokens = [s for row in decode() for s in row[3].split()]
-    model = lm.load('es-golden-age-nospace', order=5)
+    if args.omit_r09_blot:
+        assert tokens.count('blotR09') == 1
+        tokens.remove('blotR09')
+    if args.corpus:
+        training = lm.norm(args.corpus.read_text(encoding='utf-8'), 'early', False)
+        if len(training) < 5:
+            parser.error('--corpus needs at least five letters after normalization')
+        alpha = lm.alphabet('early', False)
+        model = lm.DenseLM.build(training, 5, alpha)
+        letters = lm.DenseLM.build(training, 1, alpha)
+    else:
+        model = lm.load('es-golden-age-nospace', order=5)
+        letters = lm.load('es-golden-age-nospace', order=1)
     plain = lm.norm(SAMPLE, 'early', False)[:len(tokens)]
     assert len(plain) == len(tokens)
     if args.mode == 'control':
@@ -117,7 +133,7 @@ def main():
     ids = {s:i for i,s in enumerate(dict.fromkeys(tokens))}
     syms, seq, positions, starts, counts = prepare([ids[s] for s in tokens])
     table = model.lp.reshape((model.A,)*5)
-    freq = np.exp(lm.load('es-golden-age-nospace', order=1).lp)
+    freq = np.exp(letters.lp)
     mass = np.arange(1, len(tokens)+1)
     penalty = np.zeros((model.A, len(tokens)+1))
     penalty[:,1:] = 4*mass*np.log(mass/(freq[:,None]*len(tokens)))
