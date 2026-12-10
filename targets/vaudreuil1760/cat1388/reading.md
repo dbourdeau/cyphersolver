@@ -138,7 +138,7 @@ Il est d'autant plus à désirer que vous ayez prévu, Monseigneur, à faire pas
 Dans quelque état que je puisse être réduit, je ne manquerai jamais de zèle ni de confiance pour la défense de cette Colonie. Je vous supplie, Monseigneur,
 
 ## f.66r
-de vouloir bien assurer sa Majesté qu'il n'est point d’obstacle que je ne surmonte pour empêcher les Anglois de faire aucuns progrès ou pour les leur faire acheter bien cher.
+de vouloir bien en assurer sa Majesté, et qu'il n'est point d’obstacle que je ne surmonte pour empêcher les Anglois de faire aucuns progrès ou pour les leur faire acheter bien cher.
 
 *Je suis avec un très profond respect, Monseigneur, votre très humble et très obéissant serviteur, Vaudreuil.*
 
