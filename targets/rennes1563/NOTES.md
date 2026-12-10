@@ -129,7 +129,7 @@ letter reads: class **not read**, method not solved (Tomokiyo's key applied, kep
 ## Remaining gaps
 - 500 Colbert 390 p. 139 as a whole decoded, not read (ll. 8-14 mostly unread runs and code words; reading audit 22 Oct 2026; re-read 23 Oct, 0.25) - blocker: no-key-material; the 15 Dec 1562 cipher (pp. 117-118, 949 signs) aligned with La Ferriere I 449-450 on 23 Oct (r2j) and pp. 125-126 inspected: the open signs ẟao, aʓ, ℛ, ℞ and the ẟ + superscript code words do not occur in it, and the common-sign values it measures do not close the runs (`c390_p139_reread_log.md`)
 Measured 5 Oct 2026 with `measure.py` (strict: only words the signs give at attested values count; 2308 tokens): sense 0.79, probable 0.15, unread 0.06.
-- fr. 3181 f. 55 decoded, not read (v8 23 Oct 2026: 0.50 clean sentences; 0.80 sense): l.2 ꝥ, ɼ ᑲ; l.4 "10 ᑲ ɗ xy ee z r"; l.8 "ß La ᑲ ᑲ z 10 9 z"; l.9 "‡ G̃ ꜧ ᑲ ᑲ ɗ ᑲ ᑲ"; l.12 "h Ə"; slips (ayt tenu, deliberay, monstrrer, sessions) - blocker: no-key-material; the signs occur in no glossed passage in this hand (f.57-58 aligned in full); re-viewed on native crops 5 Oct, no new value
+- fr. 3181 f. 55 decoded, not read (v8 23 Oct 2026: 0.50 clean sentences; 0.80 sense): l.2 ꝥ, ɼ ᑲ; l.4 "10 ᑲ ɗ xy ee z r"; l.8 "ß La ᑲ ᑲ z 10 9 z"; l.9 "‡ G̃ ꜧ ᑲ ᑲ ɗ ᑲ ᑲ"; l.12 "h Ə"; slips (ayt tenu, deliberay, monstrrer, sessions) - blocker: no-key-material (issue #1708, 10 Dec 2026: the joined pair ᑲᑲ of ll. 8, 9, 11 now has one glossed witness, f. 57 *passer*, and l. 3 εʃ one, f. 58 *Surquoy*; the other signs listed stay unglossed); the signs occur in no glossed passage in this hand (f.57-58 aligned in full); re-viewed on native crops 5 Oct, no new value
 - 500 Colbert 390 pp. 357-358 decoded, not read (v8 23 Oct 2026: 0.27 clean sentences; 0.82 / 0.76 sense): p.357 l.3-4 "6 d 9 ∿ io ꭓ | d λ ʒ ‡ ϑ d Z ℒ d ¢ ⊤̸ d", l.5 head, l.8 avoir / l'effect, l.13 afairres; p.358 s'offrira, esperer, [ajour/gouver]nement, lumiere, remects - blocker: no-key-material; each needs a value no gloss gives (∿ = n, sh = r)
 - 500 Colbert 392 p. 231 decoded, not read (v8 23 Oct 2026: 0.17 clean sentences; 0.83 sense): maue, ſ λ ², ‡‡ ~, πꝫ (twice), "ꞁꞁ ℌ z 9 ‡‡", "La ƀ ſſ z", fc 7, conseil, comme en, leurs - blocker: no-key-material; these shapes occur once or twice and in no glossed passage of Colbert 390 pp.189-231
 - 500 Colbert 390 p. 139 (0.70 sense): l.2 ā; l.4 "ſ mJ z ʓ G k ẓ ƀ"; l.5 "io ƀ η"; l.8 "ſ λ ſſ ♯ z k ß" and end; l.10-11 "de me donner" (ℊ, ‡‡ unsupported); l.12 ẟao + "ſ σ aʓ 9 ẓ La ſ ƀ"; l.13-14 ẟao + "ʓ k 9 ẓ m io ʓ η ſ ß x1"; code words ẟ, ẟao - blocker: no-key-material; ẟ+superscript are code words and ẟao, aʓ occur in no gloss, key or the 15 Dec 1562 letter (aligned 23 Oct 2026, r2j: there ā = g, ẟ = r)
@@ -261,3 +261,35 @@ La Ferrière, *Lettres de Catherine de Médicis* II (1885), pp. 79-80 (archive.o
 juillet. Orig. Bibl. nat., fonds français, n° 3181, f° 55 r° et v°", *A monsieur de Rennes*. The cipher passage is
 blank, with the footnote "Partie chiffrée", between "c'est pour" and "Au demeurant". We found no contemporary or
 printed decipherment. Tomokiyo's "undeciphered" listing was not re-checked.
+
+## Issue #1708 (Mathieu Rannou, 10 Dec 2026)
+
+From issue #1708 by Math680, Mathieu Rannou (engineering student at IMT Atlantique, France). He proposed, for fr. 3181
+f. 55: the joined pair of e-hooks = ss (a single hook = e), giving *dessain* (l. 8), *yssue* (l. 9) and *sessions*
+(l. 11); *deliberay*, not *deeliberay* (l. 6, one hook between d and l); the ε sign with a long descender of l. 3 =
+*quoy* (*d'iceulx, en quoy mon intention se trouve toute conforme*); and that the f. 57 text continues after "point
+ouy" in two lines at the foot. His PDF of crops and his ZIP of sign boxes are GitHub attachments, which this session
+cannot open (403); the review below was made on the Gallica images (btv1b9059845t views 36, 38, 39) through the IIIF
+route.
+
+- **Doubled hook = s(s): accepted, one glossed witness.** The *passer* of f. 57 (`fr3181_glossed.md`, written there
+  as ƀƀ) is two hooks of the single ᑲ = e shape, with tall stems, joined by a stroke: the same pair as f. 55 ll. 8, 9
+  and 11 (seen side by side). WAINUT's third pass (27 Oct) closed with "a glossed passage in this hand with *ss*
+  written as the doubled e-sign would settle the ss value": this is that passage, though one witness only, and the
+  division of *ca z z̶* before it leaves open whether the pair is s or ss there. *dessain*, *yssue* and *sessions*
+  move from context-only to probable with a gloss.
+- **εʃ (l. 3) = quoy: probable.** f. 58 cipher l. 10 has the sign between *s u r* and *je desire*, where the margin
+  reads "Surquoy je desire avoir responce" (seen on view 39). One glossed instance; the sentence works.
+- **l. 6 *deliberay*: plausible**, not re-counted sign by sign here.
+- **f. 58 "asseurance" with the pair: not confirmed** (no sign-by-sign alignment of f. 58 was made; the margin is not
+  line by line). **"dresser"**: not checked.
+- **f. 57 foot lines: they are clear letter text**, in the secretary's hand, not decipherment. The cipher stops at
+  "point ouy" and resumes on f. 58 with *instance* ("Instance envers eulx ..." in the f. 58 margin); the foot lines
+  ("Tost apres laquelle j'ay advisé vous faire ceste depesche ... faire toute") are the clear text between. Recorded
+  in `fr3181_glossed.md` as context.
+
+**Effect on the outcome: none on the class.** f. 55 stays decoded, not read, and the target stays not read: the
+words gained are three or four, the ss value has one witness, and the other open runs (l. 2 ꝥ, ɼ ᑲ; l. 4; the sign
+before *dessain*; l. 9 after *fructueuse*; l. 11 *mes{…}e*; l. 12 before *Trante*) are untouched. Not re-measured;
+`wainut/` files and `aligned/f55.txt` left as they were.
+
