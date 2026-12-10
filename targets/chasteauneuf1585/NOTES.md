@@ -25,6 +25,12 @@ On view 40, bottom left, line 3, locate the three horizontal strokes spelling *&
 
 Two more comparisons follow from the conditional sentence. Line 3 begins with eight signs yielding *recerche*, corresponding to the slip's *recherché* with the first *h* omitted. The next two signs read *si*. Near the transition from line 3 to line 4, five signs give *ne?uy*, corresponding to *ne luy* on the slip. The slip’s *si … ne* makes the aid a condition. The queen and Protestants could **give** the king cause to join the League by supporting his opponents.
 
+## A second dispatch using the alphabet
+
+The London dispatch of 6 February 1586 names *Cabrian* in cipher, with one plaintext letter written above each of seven signs. Satoshi Tomokiyo identified both the word and the link to the October cipher. His alphabet gives *ca?rian*. The third sign, a narrow slanted oval crossed through the middle, sits directly under the handwritten *b*. The published table leaves its *b* column empty. The two occurrences of *a* use different signs. [February manuscript, f. 58r, right leaf](https://gallica.bnf.fr/ark:/12148/btv1b9061879d/f63.item) · [Closing dateline, right leaf](https://gallica.bnf.fr/ark:/12148/btv1b9061879d/f64.item) · [Tomokiyo’s identification](https://cryptiana.web.fc2.com/code/henryiii.htm#Chasteauneuf) · [Published alphabet](https://cryptiana.web.fc2.com/code/henryiii_Chasteauneuf.png)
+
+The [seven-sign comparison](february_gloss.tsv) numbers alphabet rows from the top. Four of its forms also occur in October line 2 at positions 1 (*a*), 4 (*i*), 11 and 31 (*r*), and 24 (*n*). Thus the February name independently supports the *r* in both *entrera* and *fort*. All five positions already counted in the 28/32 above. The February *b* differs in outline from the October sign before *asseuré*.
+
 ## Files and limits
 
 - [Cipher labels](ciphertext.tsv) and [values by line](november_values.tsv) transcribe the November comparison into rows of one entry per manuscript sign. Double-letter marks stay attached to their sign. The labels approximate glyphs, and the values include Dudout's context-sensitive assignments. They reproduce that comparison rather than constituting a new key.
