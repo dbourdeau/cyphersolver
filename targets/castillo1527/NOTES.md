@@ -1,5 +1,7 @@
 # Rodrigo del Castillo to Charles V, León, 12 May 1527
 
+Status: in progress (maintainers' review, round 33, 10 Dec 2026). 115 read of 142 total cipher words (81.0%) with a partial key recovered here from the ciphertext alone; no frozen held-out test of the key yet, so not written up. Contributed by @minimumnz with OpenAI Codex (PR #1671, claim #1670).
+
 **Catalogue 4375. Work in progress.** The royal treasurer describes the passage from Hispaniola to Cape Honduras. He and the factor took a vessel for *quinientos e veinte pesos de oro*. He recalls the danger of the voyage, names the port of Trujillo, and says the governor had left two months earlier with seventy men on horseback. The later passage names León and Granada. A subsequent clause mentions the death of Hernández. Several words in that passage still depend on reconstruction.
 
 A separate memorial by Castillo describes the factor and treasurer taking a ship to Honduras and reports **530 pesos**. The deciphered letter has **520**. On f. 179r.12–14 the signs read *quinientos e veinte*, with the word division spanning two manuscript lines. Both numbers should remain attached to their respective documents. The memorial names the shipowner Hernán Pérez and says Castillo paid the sum for which the judges on Hispaniola had required sureties. The edition supplies 1527 for this undated document. Its narrative extends through Castillo’s handover of the treasury books to his successor. The accounts date his own resumption of office after an interim treasurer to July 1528. The memorial also gives over a hundred horsemen where the cipher gives seventy. The difference alone does not establish which sum changed hands. [Colección Somoza I, document LXVIII, fol. 191](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2068.pdf#page=1) · [Handover to Tovilla, p. 6](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2068.pdf#page=6) · [Treasury accounts, p. 38](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=38)
@@ -53,7 +55,7 @@ To reproduce the crossed-3 experiment at revision `4f6b0825`, run `python trial.
 - **The initial of Granada.** The preliminary transcription grouped four verso signs under `86`. At v.8.6 and v.11.10 the left member has two closed loops, one above the other, joined at the waist to the small right loop. At v.1.8 and v.13.13 the left member has a long horizontal head and a single lower loop and stands apart from the right member. A separate model reader sorted these four positions by shape without the proposed values or words. At that stage, giving the stacked pair *g* yielded *granada* and *go?rnador*. The other pair keeps *t* in *partido* and *muerte*. The two contextual proposals predate this visual check, so this is a source check rather than a blind decipherment of the names. [Verso, printed p. 252](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=34)
 - **The conjunction before aribados.** At r.17.4 a sloping line enters a rounded double compartment from the left. The *m* in *meses* (r.21.11) has two side-by-side compartments without the projecting bar. A tentative *e* fits the junction and resembles the barred signs at r.1.11, r.10.3 and r.13.4, which have a more upright waist. The source supports separating the two shapes more firmly than it establishes the conjunction’s value.
 - **Two cursive forms.** At r.19.7 and v.10.10 both have a long bar and a descending loop. The verso form extends farther to the right and has an s-like terminal. A reader examining the shapes alone could distinguish the endings but could not confirm the expansions *dicho* or *dichos*. The later comparison below resolves both expansions.
-- **Other short signs.** Particularly check the r.4 date, r.8–9 *traer por* passage, r.11 vessel capacity, the last cipher groups on v.14, the r.19/v.10 composite, and the blotted region of v.11 *gobernador*. The source images do not resolve all of the graphic or spelling differences. Every local doubt identified at transcription is marked in the TSV. Every editorial restoration is separately marked in the word alignment.
+- **Other short signs** (r.4, r.8-9, r.11, v.11, v.14) - read: as marked in the TSV; checked: image (plates), decode; open. Particularly check the r.4 date, r.8–9 *traer por* passage, r.11 vessel capacity, the last cipher groups on v.14, the r.19/v.10 composite, and the blotted region of v.11 *gobernador*. The source images do not resolve all of the graphic or spelling differences. Every local doubt identified at transcription is marked in the TSV. Every editorial restoration is separately marked in the word alignment.
 
 A further model reader compared selected groups without the key or suggested words. At **v.10.15** a diagonal crosses the left half of the top of the 3. It matches the crossed 3 at r.10.4 in *el* and differs from the plain 3 at v.8.12. With the existing value *l*, v.10.11–17 reads **pueblos** in full. The earlier proposed *pueblos* at v.4–5 still gives *suebios*. Its fifth sign closely resembles an ordinary V. The 15 examples of the initial sign group labelled `24` vary in whether the numerals touch. Both separated and joined forms occur in words that require *s*. All eight instances of `kinkTwo` also share the same basic construction, including the signs that would require *c* for *Nicaragua* and *cómo*. [Recto](https://journals.openedition.org/caravelle/docannexe/image/672/img-1.png) · [Verso](https://journals.openedition.org/caravelle/docannexe/image/672/img-2.png)
 
@@ -116,9 +118,23 @@ The mark at v.14.1, immediately before the second surname, carries more writing 
 
 ## Remaining gaps
 
+- the 27 probable cipher words in `word_alignment.tsv` (opening formula, the freight word after *traer por*, the boat's capacity, the landing date, the first *pueblos*, *gobernador*) - blocker: workable; the sign shapes can be compared on the PARES images (AGI, PATRONATO, 26, R.5, images 365-366), which Brice Dudout read, and the key can be tested on a frozen held-out passage
+- the ending after *que [?lo]* - blocker: illegible; no continuation on the reproduced verso
+- the three conjectural expansions in ordinary cursive (*cristianos*, *Francisco* twice) - blocker: workable; outside the cipher count, a better image may settle them
+
+
 The largest continuous uncertainties are the formula at the top, a short expression after *traer por*, the boat's capacity, and the final clause. The probable date and tonnage depend on individual signs still in doubt. The final signs before the signature are a crossed 3 and the two-stemmed barred loop labelled `hashE`. Comparing v.14.14–15 with r.10.4 and v.10.8 supports the literal letters *lo*. The first solver run supplied *no* from a different key. The Spanish now prints *que [?lo]* because the clause breaks off before the grammatical role or word boundary can be confirmed. No continuation appears on the reproduced side. Its whereabouts, if one existed, are unknown.
 
 ## Escalation
+
+- [x] siblings: Castillo's letters of 20 and 26 May and 1 July 1527 and the Muñoz memorial compared (see below)
+- [x] clear-pages: no clear copy or gloss on f. 179; the courtesy line under the cipher is ordinary script
+- [x] known-keys: no key of Castillo's office located in DECODE, Cryptiana or the Spanish-cipher literature (search logged as incomplete)
+- [x] print: Mena García prints both faces and says she could not decipher it; no prior reading found
+- [ ] key-rebuild: 24 of the 93 sign labels occur once and 40 at most twice, so many values rest on the word they sit in; a frozen held-out test (`tools/holdout/`) of the key on a passage it was not built from is still owed
+- [ ] retry: after the PARES comparison of the disputed signs
+
+Contributor's escalation notes:
 
 - Compared both published recto reproductions. The Spanish and Costa Rican exhibition PDFs embed the same 566 × 796 colour JPEG. Mena García has a separate bitonal reproduction and the verso. A higher-resolution colour image of the verso would help separate fine strokes.
 - Compared the archive inventory, the later notarial testimony, the Muñoz memorial and Castillo's other May correspondence. The memorial expressly mentions a letter in cipher and corroborates particulars, with the difference in payment recorded above. It cannot substitute for the letter itself.
@@ -205,3 +221,28 @@ Run `python cross_face_check.py`. For each direction, the script builds a key fr
 Every other tested word contains an unresolved sign. This measures how much of the existing reading can be recovered from the other face. Both faces were used to establish the editorial sign classes and to select the 115 words tested. A spelling agreement here does not independently validate that selection. As a further check, removing *muerte*, *de*, *hernandes*, *que* and *lo* together from the recto training list leaves `muerte ?e`, `hernandes` and `que lo` on the verso. Another model reader separately reproduced both count tables and these groups.
 
 In the reverse direction the verso alone gives `?inao` for the proposed day, `ma??o` for the month, `?le??e` for the freight word, `q?in?ae` for the capacity and `?o?eladas` for its unit. The price reads `quin?entos e uei?te pesos de oro`, preserving 25 of its 27 positions. Thus the second face supports the tens word of the cipher’s 520-peso figure even though it leaves one of its letters open. The separate 530-peso account, the ship’s capacity and the precise landing day retain the qualifications above.
+
+## Maintainers' review (round 33, 10 Dec 2026)
+
+Checked by Claude (Opus 5.5) for the maintainers.
+
+- `python replay.py --check` (run with `-I`): 36 lines, 606 body positions, 115/142 cipher words read, 27 holes, 599
+  cipher positions; the heading gives S.C.C.M. The count `word_alignment.tsv` gives agrees (115 read, 27 probable,
+  2 marks, 5 clear or clear-probable outside the count).
+- The key is recovered from the ciphertext alone (seeded annealing, Spanish model, control 603/606 on a synthetic
+  letter, shuffle gives no text). It is fitted to the only text it reads: 93 sign labels on 606 positions, 24 of them
+  singletons and 40 at most twice. Evidence from outside the text: the Muñoz memorial and Castillo's other May letters
+  match the content (ship, factor and treasurer, Trujillo, the governor's departure, León and Granada), and 520 against
+  the memorial's 530 shows the cipher was not read from it; Cereceda's and the treasury's dates fit the itinerary. The
+  cross-face test (recto-only key reads 31/46 verso words exact) is post hoc, not frozen. Brice Dudout's pre-registered
+  blind replay of this key on his independent recto transcription (PR #1671 comment, 10 Dec 2026; DigiCert stamps
+  00:10 and 07:18 UTC) gave 288/353 = 81.6% against a best control of 11.1%, under his 85% bar: a transcription
+  agreement check, not a key test. Most mismatches are sign classes he merged and this transcription splits.
+- At 81% with one document, the text clears the 80% floor of the open-avenues tier, but the profile's `key_evidence`
+  is context, not an outside check of the key's values, and the key-rebuild step is open. Kept in progress. The next
+  step that would settle it: freeze the key, transcription and a held-out passage (for instance the verso, or Dudout's
+  recto transcription with its own sign map) under `tools/holdout/`, publish the freeze, measure once.
+- Dudout's disputed signs (r.1.9 86/36, r.2.2 slash3 or separator plus 3, r.2.12 and r.2.15 obliques, r.22.6-7 one or two
+  positions, r.6.7-8, r.7.1-4) stay open in this transcription. His files are not in this repository; a separate PR from
+  him with the two passes, consensus, timestamps and replay was invited on PR #1671.
+- Not checked here: the plates themselves (proxy), the sajurin.enriquebolanos.org documents, the handbook comparisons.
