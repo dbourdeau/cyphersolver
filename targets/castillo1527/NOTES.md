@@ -167,7 +167,7 @@ The Crown had already given Pedrarias authority to govern Nicaragua on **16 Marc
 
 ## Remaining gaps
 
-- the 26 probable cipher words in `word_alignment.tsv` (opening formula, the freight word after *traer por*, the boat's capacity, the landing date, the first *pueblos*, *gobernador*) - blocker: workable; the sign shapes can be compared on the PARES images (AGI, PATRONATO, 26, R.5, images 365-366), which Brice Dudout read, and the key can be tested on a frozen held-out passage
+- the 26 probable cipher words in `word_alignment.tsv` (opening formula, the freight word after *traer por*, the boat's capacity, the landing date, the first *pueblos*, *gobernador*) - blocker: workable; the sign shapes can be compared on the PARES images (AGI, PATRONATO, 26, R.5, images 365-366), which Brice Dudout read; the frozen recto-to-verso test of a fresh fit failed its bar (10 Dec 2026), so the values still rest on the words they sit in
 - the ending after *que [?lo]* - blocker: illegible; no continuation on the reproduced verso
 - the three conjectural expansions in ordinary cursive (*cristianos*, *Francisco* twice) - blocker: workable; outside the cipher count, a better image may settle them
 
@@ -180,7 +180,7 @@ The largest continuous uncertainties are the formula at the top, a short express
 - [x] clear-pages: no clear copy or gloss on f. 179; the courtesy line under the cipher is ordinary script
 - [x] known-keys: no key of Castillo's office located in DECODE, Cryptiana or the Spanish-cipher literature (search logged as incomplete)
 - [x] print: Mena García prints both faces and says she could not decipher it; no prior reading found
-- [ ] key-rebuild: 24 of the 93 sign labels occur once and 40 at most twice, so many values rest on the word they sit in; a frozen held-out test (`tools/holdout/`) of the key on a passage it was not built from is still owed
+- [ ] key-rebuild: 24 of the 93 sign labels occur once and 40 at most twice, so many values rest on the word they sit in. A frozen recto-to-verso test of a fresh automatic fit was run on 10 Dec 2026 (PR #1728, below): NOT VALIDATED (41.92% lexical coverage against an 85% bar; best of 200 controls 27.95%). The editorial key itself has still not been tested on text it was not built from; an independent transcription with its own sign map, or a second letter in the same cipher, would be needed
 - [ ] retry: after the PARES comparison of the disputed signs
 
 Contributor's escalation notes:
@@ -524,3 +524,23 @@ python "$d/trial.py" real --transcription "$d/verification/recto_v1.tsv" --runs 
 python "$d/verification/extract_recto_key_v1.py" /tmp/castillo-recto-fit.log | diff - "$d/verification/recto_key_v1.tsv"
 python tools/holdout/check.py --online castillo1527
 ~~~
+
+## Maintainers' review (round 34, 10 Dec 2026)
+
+PR #1728 (fifteen commits, minimumnz with OpenAI Codex; closes issue #1727) integrated as submitted.
+
+- Frozen test: the manifest's SHA-256 (`cc5290e0...`) is in the freeze comment on issue #1023 (15:24:01 UTC); the
+  result was committed eight seconds later. `tools/holdout/check.py --online` reports the order shown by the issue
+  comment, and every manifest hash verifies. The rebase merge breaks git ancestry, so the comment is the proof of order.
+  Verdict NOT VALIDATED as reported. For the record: no control reached the real score (0/200, z = 6.4), so the fresh
+  recto key does carry signal to the verso; it falls far short of the bar because many verso signs have few or no recto
+  examples. The test concerns a fresh automatic fit, not the editorial key.
+- `python replay.py --check`: 116/142 cipher words read (81.7%), 26 holes, 599 cipher positions; heading S.C.C.M. The new
+  read word is the second *causa* (v.12.18-v.13.4). Its *c* is the two-loop sign `closedEight`, which occurs twice (here
+  and in the probable *cinco*); its value comes from the visual split and the language-model ranking, with *a causa de*
+  read on the recto as the parallel. Accepted, but it is a context-supported value on a two-occurrence sign.
+- Outcome unchanged: read in part, key recovered from ciphertext-only; status in progress. The open-avenues tier still
+  does not apply: the key evidence is context, and the one outside test of a key now on record failed its bar.
+- `tools/frozen_attributes.py --write` run for the new `verification/` manifest; `--verify` reports 0 new mismatches.
+- Not checked here: the plates, the sajurin.enriquebolanos.org and RAH documents, the Alcedo gazetteer test, and the
+  second implementations the PR cites; the 200-restart refit was not rerun.
