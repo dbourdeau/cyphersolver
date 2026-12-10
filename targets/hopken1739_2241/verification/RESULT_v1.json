@@ -1,0 +1,52 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v1.json",
+ "name": "hopken1739_2241 H1 (frozen 1735-37 R0003581 key on blind Pass 1 of bare #2241 R0003592 img_037)",
+ "measured_at": "2026-12-10T10:51:27Z",
+ "manifest": "MANIFEST_v1.sha256",
+ "manifest_sha256": "730a4a7d97e3f3d5a0c7e9e3b69c2ee3ec31b0ea2ccc9dd21a0bff9dd460c89e",
+ "frozen_files": {
+  "PROTOCOL_v1.json": "c722016233fa6a57918a4d65c24db141c631116609a7818037083526356dbdfe",
+  "key_sys1.tsv": "b578b4d1c358cc0de391fd87c25d82d66b5b1ad256d6b5ec8cf0f30dd5ab897d",
+  "holdout_037.txt": "c1c574badb76484264bae66284bfc7ba1c697608e9a529dab384701faa332a09",
+  "sv_lexicon.txt": "8da0d7786ffe646bbc9940a7b5075289acb619ff50dd9fc27d4797bd3fe918a1"
+ },
+ "git": {
+  "manifest_commit": "c6ad9ccb024780eccd1938bdd854f0925f9e9c7a",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v1.sha256.tsr",
+   "time": "2026-12-10T10:51:25Z"
+  },
+  "head_at_measure": "c6ad9ccb024780eccd1938bdd854f0925f9e9c7a"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.15.2",
+ "metric": "lex",
+ "groups": 308,
+ "coverage": 0.9091,
+ "score": 0.3181,
+ "controls": {
+  "n": 200,
+  "seed": 20261210,
+  "best": 0.1001,
+  "p95": 0.079,
+  "mean": 0.0426,
+  "sd": 0.0196,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 14.03,
+ "criterion": {
+  "threshold": 0.5,
+  "margin": 0.25,
+  "bar": 0.5
+ },
+ "verdict": "NOT VALIDATED"
+}
