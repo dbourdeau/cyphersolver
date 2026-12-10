@@ -88,6 +88,23 @@ One key, one folder. The System A sheets filed by impossiblebearclaw under `mabe
 - **Method:** these three sheets are read from existing decipherment (766, the 600 glosses, 727), and their values were fitted on those texts. The target's method stays key recovered based on adjacent plaintext, and `outcome.parts` records each sheet's method.
 - **595 names:** `قصيدهجي زاده ضيا جلبي سعيد بك` agrees with the reading of 600 here. The values come from the 600 glosses, as re-read at 20x by the contributor in PR #1613.
 
+
+## Printed codebook check of 772 (gokalpselamet, 10 Dec 2026)
+
+The 1894 printed System A codebook is in the Ottoman Archives: BOA **A.}d.. 1074** (Mektubi Kalemi *şifre miftahı*,
+40 images, two printed pages each). With the şems column of that book, `sheets_550_595_772/printed_codebook_772.md`
+checks all 26 groups of 772. That file gives every value with its printed page and BOA image number; the images are not
+committed. In short:
+
+- 21 of the 23 read groups agree with the book.
+- 77629 = **مرقوم** and 44229 = **بودفعه** fill the two `illegible` holes of L04.
+- 2639 narrows to two entries one dropped digit away: 36392 اطاعت and 36439 اعانه.
+- 45664 is **تأمين** in the book, not `تاسيس`.
+- The book has 63336 = شقاوت مكرره and 63338 = شقى, so the reading شقى wants 63338. We read the last digit on L01 as ٨.
+
+The proposed reading of 772 is 16/17 with one hole (2639). This folder's files are left unchanged for the reviewer.
+The same book can serve the twelve sheets here. That is a separate pull request.
+
 ## Maintainer review (7 Dec 2026)
 
 - **Only `v1` is a held-out result.** The Base-9 key, the `33/43` precision, the Edition 2 out-of-sample rank tests and the `410/591` decode were all made after the holdout sheets had been unmasked, re-transcribed (216 tokens, then 84 more) and glossed by the same people. The final `key.tsv` holds 147 codes whose source is the holdout sheets (`source_split` `holdout` or `holdout+train`) and 252 of the 410 decoded tokens rest on a code seen once, so they are alignments to a clerk's gloss on the same sheet, not tests. These figures are post-hoc fits, not validation.
@@ -150,6 +167,9 @@ One key, one folder. The System A sheets filed by impossiblebearclaw under `mabe
 - 579 L01 E2_45552 (`بيك`, matching `HPBK 732` *yirmi dort bin*) - read: بيك; checked: 15x/20x image, decode, clear copy (`HPBK 732`); resolved from earlier misread `ميلي`
 - `HPBK 569 L01 g1` (`84534` vs `84524`) and 17 `563` vs `569` 1-digit diffs - read: `84534` (`E1_84534 = ولايت`); checked: 15x image, decode; pos 4 on `569 L01 g1` shows the curved wave-top of rik'a `٣` matching `15135`; on `569 L03` the 1900 clerk marked `+` above transmission slips `15664`, `15144`, `95323` (`45664`, `85323` on `563`), kept verbatim.
 - `HPBK 600 L01-L02` (`15136=جي`, `65526=ضيا`, `43841=بك`) and `L05 g4` (`62774=شديده`, fixed from `64774`), `HPBK 579 L01` (`E2_45552=بيك` confirmed at 15x zoom matching `732`), and `HPBK 551 L02` / `568 L01` (`E2_13159` smudged, kept open) - checked: 15x image, decode.
+- `2639` (`HPBK 772 L02 g1`), second reader (gokalpselamet, 10 Dec 2026) - read: `3 6 [3|4] 9`; checked: image (6-8x, beside `38612` and `79472` on the same sheet), decode against the printed codebook BOA A.}d.. 1074; the first sign matches the first digit of `38612` (٣), the third is the clerk's ticked angle used for both ٣ and ٤; page 36 gives `36392 اطاعت` or `36439 اعانه`, both one dropped digit away; stays a hole (`sheets_550_595_772/printed_codebook_772.md`, note 2)
+- `44229` (`HPBK 772 L04 g5`), 4th digit (gokalpselamet, 10 Dec 2026) - read: ٢, as transcribed here; checked: image (6-8x), decode against A.}d.. 1074; the sign is the same ticked angle as in `2639`, so ٣ or ٤ (`44239 بوغازيچ`, `44249`) cannot be excluded from the ink alone; `44229 بودفعه` is the only one that construes (note 4)
+- `63336` (`HPBK 772 L01 g1`), 5th digit (gokalpselamet, 10 Dec 2026) - read: ٨ (`63338 شقى`); checked: image, decode against A.}d.. 1074, which prints `336 شقاوت مكرره` and `338 شقى`; the folder's gloss `شقي` needs ٨, so a second look at the last sign is asked for (note 1)
 
 ## Maintainer review (9 Dec 2026, PR #1629, round 31)
 
