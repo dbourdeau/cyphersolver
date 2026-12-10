@@ -1,6 +1,6 @@
 # Cornelis Haga (Constantinople) to the States General, 1623–1628: catalogue 4521–4524, 4543–4546, key R2118
 
-Status: read in part, open avenues. Seven of the eight catalogued units meet the read bar, with 2,532 of 2,562 word tokens certain. The 24 June 1628 dispatch has a torn corner. Including the two separately counted dispatches of 30 July 1623 and 27 November 1627 gives 3,171 certain tokens out of 3,211. Both now have complete line-by-line transcriptions.
+Status: read in part, open avenues. Seven of the eight catalogued units meet the read bar, with 2,542 of 2,573 word tokens certain. The 24 June 1628 dispatch has a torn corner. Including the two separately counted dispatches of 30 July 1623 and 27 November 1627 gives 3,181 certain tokens out of 3,222. Both now have complete line-by-line transcriptions.
 
 Leads and first keyed samples: Daniel Bourdeau, `research/sweep_2026-12-06_500_europe_haga*` (KEY_COMPARISON.md).
 Images: Nationaal Archief, The Hague, 1.01.02 (Staten-Generaal), inv. 6897, 6898, 6899, public IIIF scans (not reproduced
@@ -18,7 +18,7 @@ here).
 | 4523 (preceding unit) | 5 Sep 1626 | 6898_0283 r + 0284 l and upper r, collated with 0425 r–0426 r and the Dutch Translaet, 0287 r–0288 r (headed 6 September) | 627 | 99.8 % | read |
 | 4523 | 19 Sep 1626 | 6898_0284 r lower + 0285 l, collated with 0389 r | 217 | 100 % (97.7 % on the main witness alone) | read |
 | 4524 | 3 Oct 1626 | 6898_0390 l | 169 | 99.4 % | read |
-| 4544 | 16 Nov 1627 | 6899_0028 r upper | 181 | 99.4 % | read |
+| 4544 | 16 Nov 1627 | 6899_0028 r upper | 192 | 99.0 % | read |
 | (4544 lower) | 27 Nov 1627 | 6899_0028 r lower + 0029 l, collated with the Translaet, 0030 r + 0031 l; outside the lead | 218 | 98.2 % | read |
 | 4545 | 24 Jun 1628 | 6899_0112 r | 161 | 90.7 % | read in part |
 | 4546 | 22 Jul 1628 | 6899_0118 r | 212 | 99.5 % | read |
@@ -26,7 +26,7 @@ here).
 Words are counted (recount of 9 Dec 2026, claims review) as the whitespace tokens of the non-comment lines of each reading file that hold a
 letter, digit, ? or ‹; a token is a hole when it is inside or touches {probable}, [restored] or ‹unresolved› (a span may run
 over several tokens) or is a doubtful code (n?); a word split at a line end counts twice (inflates totals slightly, not
-the share). Catalogued units: 2,532 of 2,562 sure (0.988); the 30 holes are 12 probable (11 words, one doubtful code),
+the share). Catalogued units: 2,542 of 2,573 sure (0.988); the 31 holes are 13 probable (12 words, one doubtful code),
 4 restored and 14 unresolved. Read bar: ≥ 95 % certain
 words over ≥ 300 characters.
 
@@ -88,7 +88,7 @@ a safe conduct through Buda, can now be identified from the contemporary Austria
 - **3 Oct 1626 (4524)**: (62) sent 3,000 horse to Silesia to relieve Mansfeld; asks that the Turkish army winter on
   (43)'s soil and that (19) stop any imperial peace embassy.
 - **16 Nov 1627 (4544)**: Haga and the English ambassador (52) work to delay the ratification of the imperial peace;
-  (43)'s deputies have had audience of (1).
+  the emperor’s deputy István Balogh has had an audience with the sultan (1).
 - **27 Nov 1627 (below 4544)**: the British ambassador and Haga seek time for news from the grand vizier. Hussain Afendi attributes the need for peace on the Hungarian frontier to disorder and war in Asia. The king of Denmark has suspended the order to pay the prince of Transylvania until further notice.
 - **24 Jun 1628 (4545)**: Haga urges (62) to honour promises. The English ambassador (52) undertakes to press the matter with his king. Haga asks the States how far he may promise (62) the allies' subsidies.
 - **22 Jul 1628 (4546)**: the Caimacam's letter to (62); orders to oppose (43) despite the Persian war; a diversion
@@ -169,7 +169,7 @@ a safe conduct through Buda, can now be identified from the contemporary Austria
 ## Remaining gaps
 
 - 4545, parts of lines 1–10 lost to a tear - blocker: illegible; physical loss of the upper-right corner. Four endings survive on the far side. No duplicate found in the checked scan ranges. Line 18 has a separate fold and line 20 has an unexplained mark.
-- 12 tokens marked {probable} across the catalogued units (11 words and one doubtful code; look-alike 2-signs decided by sense) - blocker: workable; the look-alike signs can only be settled on the enlarged scans; the scans are public; only this session's proxy refused the Nationaal Archief image server (service.archief.nl, www.nationaalarchief.nl, 9 Dec 2026). The copyists' slips among them are in the manuscript and stay holes; they need no blocker.
+- 13 tokens marked {probable} across the catalogued units (12 words and one doubtful code; look-alike 2-signs decided by sense) - blocker: workable; the look-alike signs can only be settled on the enlarged scans; the scans are public; only this session's proxy refused the Nationaal Archief image server (service.archief.nl, www.nationaalarchief.nl, 9 Dec 2026). The copyists' slips among them are in the manuscript and stay holes; they need no blocker.
 
 ## Escalation
 
@@ -300,3 +300,13 @@ On scan 0390 left the separately dated cipher occupies 24 lines. A reader who ha
 Thomas Roe’s letter to Lord Conway, dated 22 September 1626 in the English edition, explains two requests in the cipher. Roe, the Venetian bailo and the Dutch ambassador discussed the Transylvanian agent’s proposals. Article III requests winter quarters on imperial territory, identifying the owner of the land denoted by **(43)**. Roe says he and the bailo favoured limiting the request to the frontier. Asked about an imperial peace envoy, the Ottoman deputy told Roe that Bethlen and Morteza, pasha of Buda, would hear his proposals. An envoy insisting on proceeding to the Porte would be held at Buda pending Bethlen’s advice and consent. This identifies **(19)** in the passage. Haga reports what the prince requested. Roe distinguishes the request from the ambassadors’ response. [Roe to Conway, pp. 559–560](https://books.google.com/books?id=YMBIAAAAcAAJ&pg=PA559) · [Enclosed Latin articles III–V, p. 561](https://books.google.com/books?id=YMBIAAAAcAAJ&pg=PA561)
 
 Immediately beneath the cipher the Dutch clerk writes *geconsenteert*. The Porte had assented to the confirmation of Catherine of Brandenburg, Bethlen’s elected successor. Haga records that a formal embassy would send her a crown, sceptre and standard. Article VIII of the demands sent by Roe asks for a charter with a banner and sceptre. In a letter dated 7 July 1627 Bethlen describes the envoy’s arrival at Alba Iulia on 18 June and the audience the following day. He assigns the banner, sword and baton to named recipients or officers and says the princess received the charter. His inventory supplies no confirmation that a crown was delivered. [Roe’s enclosure, p. 562](https://books.google.com/books?id=YMBIAAAAcAAJ&pg=PA562) · [Bethlen’s letter CCCCXLIII, pp. 435–437](https://real-eod.mtak.hu/1224/1/bethlengborfej00beth.pdf#page=453)
+
+## 16 November 1627, the envoys at Constantinople
+
+The upper dispatch on 0028 right has **26 cipher lines**. The previous transcription jumped from *daer* on line 7 to *is doende* on line 9. The intervening signs read `toeoockinstantiewtdennaemvansynmeester`. The ministers report that the envoy **(63) is also pressing for this in his master’s name**. The request is to delay ratification of the peace. On 27 November the envoy gives a more qualified account of his instructions, distinguishing oral encouragement to delay from express authority to oppose confirmation. [Cipher, 0028 right](https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02/invnr/%406899/file/NL-HaNA_1.01.02_6899_0028) · [Contemporary decipherment of the later dispatch](https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02/invnr/%406899/file/NL-HaNA_1.01.02_6899_0030)
+
+A second reader independently recovered the omitted line from R2118. On line 14, *nau ende wel letten* means to watch closely and carefully. The same *ende* (“and”) occurs repeatedly. The final ink at the page edge after *Cahi-* on line 3 includes a 4-like stroke and a second descending stroke. The next line begins *macham*. On line 15 the last sign in the probable *gelycx* has a closed lower loop and an open upper one. It also resembles the disputed sign in *expresse* in the lower dispatch. Both positions remain marked. The revised count is **190/192** certain word tokens, compared with **180/181**. The new transcription uses physical lines throughout.
+
+On the facing page of the next opening is a copy of Bethlen’s letter from Alba Iulia, dated 25 September. The last digit of the year disappears under the fold. Bethlen names the bearer as Ferenc Mikó of Hídvég and calls him his chief envoy to the Ottoman court. His parallel letter to Thomas Roe, dated 25 September 1627, gives Mikó the same offices. Roe records encountering the Transylvanian envoy at the deputy grand vizier’s audience on 5 November Old Style (15 November Gregorian). He says the envoy promised to visit within two days. His account of the visit on 7 November Old Style (17 November Gregorian) names Mikó. The date matches the promised visit in the Dutch cipher. Roe confirms that the conversation took place with him. The surviving account does not say whether Haga attended that visit. Thus **(63)** denotes Mikó here and in the separate 27 November dispatch. The code denotes an office whose holder changes between missions. [Dutch archival copy, 0029 right](https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02/invnr/%406899/file/NL-HaNA_1.01.02_6899_0029) · [Bethlen to Roe, pp. 682–684](https://books.google.com/books?id=YMBIAAAAcAAJ&pg=PA683) · [The earlier encounter, pp. 700–701](https://books.google.com/books?id=YMBIAAAAcAAJ&pg=PA700) · [Roe’s meeting, pp. 707–708](https://books.google.com/books?id=YMBIAAAAcAAJ&pg=PA707)
+
+The emperor’s deputy received by Murad IV on 16 November was **István Balogh**, captain of Tata. Ferdinand’s credential calls him *Stefano Baloc*. The Ottoman ceremonial register records the imperial delegation’s reception that day, including the resident Sebastian Lustrier. It distinguishes the resident from the visiting envoy. The Venetian bailo’s dispatch that day says the English and Dutch ambassadors had already discussed the treaty with the deputy grand vizier and that the imperial envoy was expected before the sultan. These sources identify the singular *gedeputeerden vanden (43)* on lines 9–10. The number (43) denotes the emperor. [Imperial credential, printed p. 725](https://real-eod.mtak.hu/4232/1/MTA_Konyvek_446089_000874084.pdf#page=735) · [Ottoman register KK.d 667, p. 21, cited by Cevrioğlu, p. 80 n. 285](https://acikerisim.ikcu.edu.tr/dosyalar/bbd298b638872ab282c9fd98b59888f9.pdf#page=90) · [Venier to Venice, p. 722](https://real-eod.mtak.hu/4232/1/MTA_Konyvek_446089_000874084.pdf#page=732)

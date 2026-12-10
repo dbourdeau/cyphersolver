@@ -174,8 +174,8 @@
     "source": "A contemporary Translaet of the 27 Nov 1627 block below 4544 survives at 6899_0030-0031 (Daniel Bourdeau's sweep, research/sweep_2026-12-06_500_europe_haga_siblings/README.md, found before the attempt); used for the November 27 lower block in the later collation. No decipherment of 4544 itself."
    },
    "length": {
-    "tokens": 862,
-    "distinct": 28,
+    "tokens": 898,
+    "distinct": 29,
     "unit": "mixed",
     "measured": true,
     "file": "4544_transcription.txt"
@@ -184,7 +184,7 @@
     "by": "llm from images",
     "source": "Nationaal Archief public IIIF scans (max size ~5000 px wide), cut into strips and enlarged",
     "image_quality": "good",
-    "notes": "Sign by sign, each sign written as its R2118 key letter; codes in parentheses."
+    "notes": "Sign values from R2118. The 26 cipher lines above the separate 27 November dispatch include an overinked area on 03 and an ambiguous sign on 15. Counts treat each as one provisional token and pool u/v."
    }
   },
   {
@@ -458,6 +458,12 @@
    "kind": "verification",
    "what": "Collated both readings of the 3 October 1626 scan, including the closing in ordinary Dutch. Compared the two cipher requests with Roe’s account and Bethlen’s written demands, and the reported assent with Bethlen’s July 1627 account of delivery.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "Restored a complete cipher line omitted from 16 November, identifying whose request the ministers reported. Two readers checked the whole upper block of 0028. Compared Bethlen’s credential on 0029, Roe’s record of the visit, the imperial credentials and the Ottoman audience record.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -474,7 +480,7 @@
    "historical consistency",
    "independent clear copy"
   ],
-  "notes": "Seven of the eight catalogued units meet the read bar. The damaged 24 June 1628 dispatch remains partly read. The ten catalogued blocks have 2,532 certain word tokens of 2,562. Including the separately counted 30 July 1623 enclosure and 27 November 1627 dispatch gives 3,171 certain words out of 3,211.",
+  "notes": "Seven of the eight catalogued units meet the read bar. The damaged 24 June 1628 dispatch remains partly read. The ten catalogued blocks have 2,542 certain word tokens of 2,573. Including the separately counted 30 July 1623 enclosure and 27 November 1627 dispatch gives 3,181 certain words out of 3,222.",
   "credits": [
    {
     "who": "contemporary",
@@ -680,18 +686,18 @@
     "translation": "4544_en.md",
     "state": "read",
     "language": "nl",
-    "summary": "Haga and the English ambassador (52) have asked the Caimacam to delay the ratification of the imperial peace, as has the Transylvanian envoy (63); (43)'s deputies have had audience of (1); reports from Buda (32) that (43) means first to master Germany.",
-    "read_share": 0.994,
+    "summary": "Roe and Haga seek to delay ratification. Ministers report that the Transylvanian envoy Ferenc Mikó (63) is pressing in his master’s name. Emperor Ferdinand II’s deputy István Balogh was received by the sultan that day.",
+    "read_share": 0.99,
     "reading_review": {
      "grade": "B",
-     "by": "Claude Opus 5.5",
-     "date": "2026-12-09",
+     "by": "OpenAI Codex, revising the reading by Claude Opus 5.5",
+     "date": "2026-12-11",
      "independent": false,
-     "note": "Sign-by-sign transcription in key letters, segmented and normalised in the reading; every sentence builds. 183 words: 182 certain, 1 probable, 0 restored, 0 unresolved."
+     "note": "A blind reading with R2118 recovered all 26 lines on 0028 right. Line 8 had been omitted. The overwritten end of line 3 and the final q/x of gelyc- on line 15 are uncertain. The Latin credential on 0029 and diplomatic records identify the two envoys."
     },
     "reading": "4544_reading.txt",
-    "cipher_words": 181,
-    "holes": 1
+    "cipher_words": 192,
+    "holes": 2
    },
    {
     "doc": "4544",
@@ -764,7 +770,7 @@
    "../haga1620/KEY_NOMENCLATOR.md"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "Ten catalogued reading files, 2,532 of 2,562 word tokens certain. The 30 holes comprise 12 probable (11 words and one doubtful code), 4 restored and 14 unresolved. Non-comment whitespace tokens containing a letter, digit, ? or ‹ count once. Tokens touching a marked span or a doubtful code count as holes. Physical line splits count twice.",
+  "fraction_read_source": "Ten catalogued reading files, 2,542 of 2,573 word tokens certain. The 31 holes comprise 13 probable (12 words and one doubtful code), 4 restored and 14 unresolved. Non-comment whitespace tokens containing a letter, digit, ? or ‹ count once. Tokens touching a marked span or a doubtful code count as holes. Physical line splits count twice.",
   "gaps": [
    {
     "item": "4545, missing portions of lines 1–10",
@@ -772,7 +778,7 @@
     "detail": "Four line endings survive on a narrow strip across the upper-right tear. Other words are physically missing. Line 18 has a separate folded edge and the connected mark on line 20 is unresolved. No duplicate found in the checked scan ranges. The same-date Swedish newsletter (Turkiet XV b, vol. 172, item 98) fits the subject of the facing clear report. Its coverage of the cipher is unknown. A clear copy in the 8 July packet (0113 right–0114 right) repeats the June cover. The ordinary register for 15 August 1628, inv. 3187 fol. 441v, records the 24 June letter without its contents."
    },
    {
-    "item": "12 tokens marked {probable} across the catalogued units (11 words and one doubtful code)",
+    "item": "13 tokens marked {probable} across the catalogued units (12 words and one doubtful code)",
     "blocker": "workable",
     "detail": "Some probable tokens reflect copyists’ spellings or damaged signs. A33 of the August 1623 dispatch has an overwritten numeral. Its duplicate clearly gives (2)."
    }
