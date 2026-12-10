@@ -119,7 +119,51 @@ forced each value at every token boundary where it can sit and compared parse co
   (no viable place in R5640).
 - With the seven fitting values counted as probable, his share of R5640 read rises from 86.3% to about 90.3% (205/227),
   under 95%. None is confirmed by a contemporary decipherment, so nothing changes in the key files or counts here.
-- His transcription of R5640 is not in this repository; it would let the cross-check be re-run.
+- His transcription of R5640 is not in this repository; it would let the cross-check be re-run. (A transcription of R5640 by him, posted in issue #501 on 14 Nov 2026, is in `research/dudout_2026-10-29/R5640_f237v_digits.txt`; whether it is the frozen one he used was not checked.)
+
+## Issue #1650, round 34 (10 Dec 2026): Jason Alan Merchant's files and his check against the 1633 decipherments
+
+His files are now in a gist: jasonm-ai/6c93e7522cd52beba7e2b4f5de5061a1, revision 6d2b7c6 of 10 Dec 2026, read here.
+It holds `1-note.md`, `2-R5640-reading.md` (a graded reading in Italian and English with a value table),
+`3-R5640-line-by-line.txt`, `4-joyeuse-f539-corrections.md` (applied in `targets/joyeuse`) and
+`5-clerk-decipherment-check.md`. His R5640 reading is built on Brice Dudout's digits, and he did not compare them with
+the image. He says he worked with AI assistants (Claude, with leads from Gemini).
+
+**The check against the decipherments of the time (his comment of 10 Dec, 19:00, file 5).** DECODE gave him access to
+the images. He transcribed the clerk's decipherment on R5626 f. 155r, R5646 f. 269r and R5655 f. 324r, and he aligned
+each code with the word the clerk has at that place. He reproduces no image.
+- Confirmed by the clerk, as he reports it: 130 Pinerolo (R5646 "ancorché Pinerolo restasse al Re di Francia"; R5655
+  "il pensiero di Pinerolo"), 445 così (R5655 "il maneggio di così sant'opera"; R5646 "col sussidio così grosso"), 898
+  lettere, 330 Sig.r, 943 ministri, 444 come, 440 ancorché, 489 qualche, 450 far, 347 Spagna, 348 Spagnoli, 403 Venetia,
+  404 Veneti, 749 Commissarij, 901 Legatione, 951 Madrid, 101 officij and 710 confini. He also reports that the ledger's
+  451, 481, 491, 493, 495, 110, 153 and 930 hold.
+- New codes: 484 poiché (confirmed); 719 Nuntio and 933 S.M.tà [Christianissima] (strong); 113 perciò and 475 massime
+  (likely).
+- Not supported: 844 Gostavo (the clerk has "di q[…] Sig.ri" there); 931 Mons.r (the R5655 place reads "di una buona
+  pace"). 317 stays open (blotted in the decipherment).
+- 445: the 1632 reading "tanto" (`key.tsv`, from the R75/R84 readings of `targets/ceva1632`) is contradicted twice. That
+  ceva1632 reading needs a re-check (lead, not done here).
+
+**What was checked here.** The decipherment leaves need a DECODE login, so the clerk's text itself was not seen, and
+his transcription of it is not verified. What could be checked was checked. In this folder's machine transcription
+the codes stand where his quoted clerk words fall:
+- R5646 f. 268r C10 `[910]busidio [445]groso` and C19 `[440][130]`.
+- R5655 f. 323r C12 `noi[113]`, C13 `negio di[445] santopera`, C14 `[475]co nuoui acident`, C19-C20 `[450] [489]` before
+  "cosa", `di [317]ho riconosciuto`, and C21 `di[347]` and `pensiero di [130]`.
+- In Dudout's R5626 digits (`research/dudout_2026-10-29/R5626_f154r_digits.txt`), L02 has 451, 719, 933 and 484 in
+  the order of the clerk's "fatta per il Nuncio da S.M.tà ... che poiché gli Spag.li".
+- The ceva1632 cipher's three-digit codes run in alphabetical order (his structural point), and the new values sit
+  in that order: 484 poiché between 481 però and 489 qualche; 475 massime next to 473 mentre (both m, the order holds by first letter only); 113 perciò in the 1xx p-r
+  run.
+
+**Status of the values.** They rest on a contemporary decipherment, as one contributor reports it, with the positions
+checked here. They are recorded as probable leads. They are not entered in `key.tsv` and do not change the counts of
+this folder. Adopting them means re-grading `key.tsv` and re-decoding the 22 record pages: a workable next step. For
+R5640 (no decipherment survives), four of his proposed values now have outside support (130, 898, 330, 943). 99, 494,
+457, 458, 480, 718, 878 and 448 still have none. On Dudout's count R5640 stays under 95%.
+
+His gist also proposes 757 Casale, 953 Mantova and 175 Regina from three letters with no decipherment (context and
+order only). They are recorded, not checked.
 
 ## Remaining gaps
 
