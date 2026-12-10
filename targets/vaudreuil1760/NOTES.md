@@ -400,3 +400,15 @@ Count check, 14 Nov 2026 (settled): gaps.json keyed the "de moyen" gap as f150v.
   as holes; *Ca[?p] Rouge* stays marked.
 - Four new gap lines had lost their blocker types; added (open-codes for intact groups whose words are not identified,
   illegible for the binding at f.147v.24-25). Class unchanged: read in part (1391 under the bar from the binding and open groups).
+
+## Maintainer review (11 Dec 2026, round 34, PR #1732 / issue #1731)
+
+- Cherry-picked minimumnz's four commits (OpenAI Codex). Measures recomputed with `v10_relabel.measure_text`: 1391
+  1,358/101 (0.931), 1388 2,057/7 (0.997), 1389 707/9, 1390 237/3, as in `profile.json`; groups 7,534/7,631.
+- Checked against the key files: 353 *su*, 174 *bien*, 498 *elle*, 283 639 229 *c-com-be*, 19 *denrée* (key274.json), and in
+  the 8 April transcription f.66r `642 178 322 337 271 174 608 / ... 352` (*de vouloir bien en ... et*) and f.60r
+  `353 283 639 / 229 271 306` (*succomberont*). The three digit changes in `transcription.txt` and `ct.txt` (350→353, 17~→174,
+  478→498) rest on the contributor's image readings: the LAC images are refused by this session's proxy.
+- The f.150v/151v gap line had no blocker type; added (open-codes for 284 and 473, illegible for the fold).
+- Class unchanged: read in part (1391 under the word bar); method read after matching with an external key.
+

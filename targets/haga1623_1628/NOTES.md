@@ -136,6 +136,24 @@ a safe conduct through Buda, can now be identified from the contemporary Austria
 - (43) = the Emperor: now witnessed twice by the 27 Nov Translaet; the note added to `../haga1620/KEY_NOMENCLATOR.md` is kept,
   and the neighbouring cropped rows stay inferred.
 
+## Maintainer review (11 Dec 2026, round 34, PR #1730 / issue #1729)
+
+- Cherry-picked minimumnz's six commits (OpenAI Codex): the second August 1623 copy transcribed in full, 4522 and its
+  Latin enclosure, 4524 and 4544 re-read by separate readers (4544 regains its skipped eighth line), 4546 *geknoft*, and four
+  research notes in `research/sweep_2026-12-06_500_europe_haga_siblings/` (Bethlen 10 Aug 1623, Murad IV 1625, 26 May 1628,
+  Quadt 31 Mar 1625) that are outside the catalogue and outside every count.
+- `recount.py` reproduces the profile for all twelve files: catalogued 2,542/2,573 (0.988; 13 probable, 4 restored,
+  14 unresolved), all blocks 3,181/3,222. The fall from 2,610 is the 75 editorial line numbers of the two November 1625
+  files, which round 33 counted as words, and changed divisions across line ends; the per-unit shares rise or hold.
+- Each transcription compared line by line with its reading (letters only, u/v, i/j and y/ij equated, codes kept, catchword
+  and annotation tails dropped): every difference is a marked word. The withdrawn slips (*eeffecten*, *princips*,
+  *gesoecondeert*) are now given by the transcriptions as *effecten*, *princeps*, *gesecondeert*.
+- Not checked: the scans and the printed or online witnesses (www.nationaalarchief.nl, real-eod.mtak.hu, gams.uni-graz.at are
+  refused by this session's proxy). Kurtz von Senftenau, the Venetian reports, Kármán's *Mikó*, Balogh and the *Scaecspel*
+  parallel rest on the contributor's record; the page says so. The four research notes were not reviewed sign by sign.
+- Class unchanged: read in part, open avenues; method read with known key. The 13 probable tokens remain the one workable gap;
+  the Hungarian chancery draft of 2 Sep 1625 is added as an avenue.
+
 ## Write-up sweep (9 Dec 2026)
 
 - The Nationaal Archief image server (service.archief.nl) and www.nationaalarchief.nl were refused by this session's
