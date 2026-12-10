@@ -234,7 +234,7 @@
     "source": "No interlinear or marginal decipherment on these blocks (the 27 Nov 1627 block below 4544 has one, per the catalogue note); not found in Heeringa or Van Oordt (Daniel Bourdeau's check, 6 Dec 2026)."
    },
    "length": {
-    "tokens": 1042,
+    "tokens": 1043,
     "distinct": 30,
     "unit": "mixed",
     "measured": true,
@@ -244,7 +244,7 @@
     "by": "llm from images",
     "source": "Nationaal Archief public IIIF scans (max size ~5000 px wide), cut into strips and enlarged",
     "image_quality": "good",
-    "notes": "Sign by sign, each sign written as its R2118 key letter; codes in parentheses."
+    "notes": "Sign by sign, each sign written as its R2118 key letter; codes in parentheses. Length counts each keyed letter, nomenclator number or literal date number once, including the tentatively read n in line 26. U and v share one key sign."
    }
   }
  ],
@@ -296,11 +296,11 @@
   "human_role": "Brice Dudout's project setup: the leads were taken from the catalogue and assigned to Claude Code; no target-specific intervention.",
   "tools": [
    "sips (crops)",
-   "Pillow (scan crops, July 1623, September 1626, November 1627 and June 1628)"
+   "Pillow (scan crops, July 1623, September 1626, November 1627 and June–July 1628)"
   ],
   "models": [
    "claude-opus-5-5",
-   "OpenAI Codex (July 1623, September 1626, November 1627 and June 1628 extensions)"
+   "OpenAI Codex (July 1623, September 1626, November 1627 and June–July 1628 extensions)"
   ],
   "sessions": 2,
   "first_date": "2026-12-08",
@@ -421,6 +421,12 @@
    "kind": "verification",
    "what": "Inspected 6899_0112 right and its reverse on 0113 left. Four terminal fragments survive across the upper tear on lines 7–10. They give synen coning and op hoepe across two line boundaries. Line 5 reads en nae te comen, to honour the promises. Three incomplete sign bases at a separate fold support probable sub- before sidien.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "Located the June cover in the July packet and matched its receipt docket to the 15 August register, inv. 3187 fol. 441v. Checked the 22 July dispatch on 6899_0118 right and its reference to the 13 May secret letters against 0096–0097. Revised the July reading to 210 of 212 word tokens certain.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -431,12 +437,12 @@
    "catalogue correction"
   ],
   "class": "read in part",
-  "fraction_read": 0.98,
+  "fraction_read": 0.982,
   "verification": [
    "key confirms",
    "historical consistency"
   ],
-  "notes": "Seven of the eight catalogued units meet the read bar. The damaged 24 June 1628 dispatch remains partly read. The ten catalogued blocks have 2,558 certain word tokens of 2,609. Including the separately counted 30 July 1623 enclosure and 27 November 1627 dispatch gives 3,197 certain words out of 3,258.",
+  "notes": "Seven of the eight catalogued units meet the read bar. The damaged 24 June 1628 dispatch remains partly read. The ten catalogued blocks have 2,563 certain word tokens of 2,610. Including the separately counted 30 July 1623 enclosure and 27 November 1627 dispatch gives 3,202 certain words out of 3,259.",
   "credits": [
    {
     "who": "contemporary",
@@ -459,7 +465,7 @@
    {
     "who": "minimumnz",
     "role": "transcription",
-    "note": "OpenAI Codex, transcriptions and readings extending the dispatches of 5 Sep 1626 and 27 Nov 1627, compared with their contemporary decipherments; completed and dated the 30 July 1623 enclosure and identified a Swedish inventory parallel. Re-examined both sides of the damaged 24 June 1628 dispatch and transcribed four surviving line endings.",
+    "note": "OpenAI Codex, transcriptions and readings extending the dispatches of 5 Sep 1626 and 27 Nov 1627, compared with their contemporary decipherments; completed and dated the 30 July 1623 enclosure and identified a Swedish inventory parallel. Re-examined both sides of the damaged 24 June 1628 dispatch and transcribed four surviving line endings. Collated the June cover and its registry entry and revised the July 1628 cipher against the scan.",
     "date": "2026-12-11"
    }
   ],
@@ -708,17 +714,17 @@
     "state": "read",
     "language": "nl",
     "summary": "Haga obtained through (64) the translation of the Caimacam's letter to (62): orders everywhere to oppose (43) despite the Persian war; the army gathered for Tartary should then go to the Hungarian borders; a diversion that could relieve Denmark and the Evangelical princes of 'the infernal papist League'; the allies must pay Bethlen the promised subsidies.",
-    "read_share": 0.972,
+    "read_share": 0.991,
     "reading_review": {
      "grade": "B",
-     "by": "Claude Opus 5.5",
-     "date": "2026-12-09",
+     "by": "OpenAI Codex, revising the reading by Claude Opus 5.5",
+     "date": "2026-12-11",
      "independent": false,
-     "note": "Sign-by-sign transcription in key letters, segmented and normalised in the reading; every sentence builds. 212 words: 206 certain, 5 probable, 1 restored, 0 unresolved."
+     "note": "Checked the divided words and corrected spellings against the scan. A second reader independently recovered ft te bieden, in tyts ordre and raet ende daet helpen bevorderen. Two marked tokens remain, geknoft and the rubbed in before Duytslant."
     },
     "reading": "4546_reading.txt",
-    "cipher_words": 211,
-    "holes": 6
+    "cipher_words": 212,
+    "holes": 2
    }
   ],
   "key_file": [
@@ -726,15 +732,15 @@
    "../haga1620/KEY_NOMENCLATOR.md"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "Ten catalogued reading files, 2,558 of 2,609 word tokens certain. The 51 holes comprise 33 probable (32 words and one doubtful code), 3 restored and 15 unresolved. Non-comment whitespace tokens containing a letter, digit, ? or ‹ count once. Tokens touching a marked span or a doubtful code count as holes. Physical line splits count twice.",
+  "fraction_read_source": "Ten catalogued reading files, 2,563 of 2,610 word tokens certain. The 47 holes comprise 30 probable (29 words and one doubtful code), 2 restored and 15 unresolved. Non-comment whitespace tokens containing a letter, digit, ? or ‹ count once. Tokens touching a marked span or a doubtful code count as holes. Physical line splits count twice.",
   "gaps": [
    {
     "item": "4545, missing portions of lines 1–10",
     "blocker": "illegible",
-    "detail": "Four line endings survive on a narrow strip across the upper-right tear. Other words are physically missing. Line 18 has a separate folded edge and the connected mark on line 20 is unresolved. No duplicate found in the checked scan ranges. The same-date Swedish newsletter (Turkiet XV b, vol. 172, item 98) fits the subject of the facing clear report. Its coverage of the cipher is unknown."
+    "detail": "Four line endings survive on a narrow strip across the upper-right tear. Other words are physically missing. Line 18 has a separate folded edge and the connected mark on line 20 is unresolved. No duplicate found in the checked scan ranges. The same-date Swedish newsletter (Turkiet XV b, vol. 172, item 98) fits the subject of the facing clear report. Its coverage of the cipher is unknown. A clear copy in the 8 July packet (0113 right–0114 right) repeats the June cover. The ordinary register for 15 August 1628, inv. 3187 fol. 441v, records the 24 June letter without its contents."
    },
    {
-    "item": "33 tokens marked {probable} across the catalogued units (32 words and one doubtful code)",
+    "item": "30 tokens marked {probable} across the catalogued units (29 words and one doubtful code)",
     "blocker": "workable",
     "detail": "look-alike 2-signs (s / l) decided by sense need the enlarged scans; the copyists' slips among them stay holes. The scans are public; only this session's proxy refused the Nationaal Archief image server (9 Dec 2026)."
    }
