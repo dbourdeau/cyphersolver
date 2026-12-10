@@ -69,6 +69,6 @@ least way left.
 
 It is all the more to be wished that you have provided, Monseigneur, for sending to the Colony a supplement to the provisions asked for by M. Bigot and by the contractor, since the greater part of our inhabitants have no grain to sow their lands.
 In whatever state I may be reduced, I shall never lack zeal or confidence in the defence of this Colony. I beg you, Monseigneur,
-to be so good as to assure His Majesty that there is no obstacle that I shall not overcome to prevent the English from making any progress or to make them pay very dear for it.
+to be so good as to assure His Majesty of this, and that there is no obstacle that I shall not overcome to prevent the English from making any progress or to make them pay very dear for it.
 
 *I am with very deep respect, Monseigneur, your very humble and very obedient servant, Vaudreuil.*

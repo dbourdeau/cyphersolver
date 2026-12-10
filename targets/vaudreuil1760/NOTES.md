@@ -1,6 +1,6 @@
 # Vaudreuil to the minister (Berryer), four cipher letters in his 1757 table, Montréal, Apr 1759 and Aug 1760
 
-The four letters were written in Montréal. The April 1759 letters (catalogue 1388–1390) reach the project's word threshold, at 0.997, 0.987 and 0.988. Vaudreuil's report of 13 August 1760 (1391) is **read in part**, at 0.930. Across the four letters 7,531 of 7,631 numerical groups give sense as written. These figures were checked on 11 December 2026.
+The four letters were written in Montréal. The April 1759 letters (catalogue 1388–1390) reach the project's word threshold, at 0.997, 0.987 and 0.988. Vaudreuil's report of 13 August 1760 (1391) is **read in part**, at 0.932. Across the four letters 7,534 of 7,631 numerical groups give sense as written. These figures were checked on 11 December 2026.
 
 ## The merge (24 Nov 2026)
 
@@ -14,10 +14,10 @@ prefixed with the catalogue number) and removed. The old folder names had no pag
 
 | Doc | Cat. | Date | Shelfmark (ANOM COL) | LAC images | Groups | Unread groups | Words (README measure) | Holes | read_share | State |
 |---|---|---|---|---|---|---|---|---|---|---|
-| B | 1388 | 8 Apr 1759 | C11A 104 ff.54-66 | e000874955-67 (13) | 3632 | 0 | 2055 | 7 | 0.997 | read |
+| B | 1388 | 8 Apr 1759 | C11A 104 ff.54-66 | e000874955-67 (13) | 3632 | 0 | 2057 | 7 | 0.997 | read |
 | C | 1389 | 10 Apr 1759 | C11A 104 ff.68-72 | e000874969-73 (5) | 1221 | 1 legible + 8 supplied | 707 | 9 | 0.987 | read |
 | D | 1390 | 16 Apr 1759 | C11A 104 ff.75-76 | e000874976-77 (2) | 354 | 0 | 237 | 3 | 0.988 | read |
-| A | 1391 | 13 Aug 1760 | C11A 105 ff.147-152 | e000875753-58 (6) | 2424 | 20 legible + 47 gutter | 1364 (body) | 102 | 0.930 | read in part |
+| A | 1391 | 13 Aug 1760 | C11A 105 ff.147-152 | e000875753-58 (6) | 2424 | 18 legible + 46 gutter | 1366 (body) | 99 | 0.932 | read in part |
 
 The word measures are `research/reading_audit/v10_relabel.measure_text` on each `reading.md`, recounted from the files on 11 Dec 2026
 (see "Digit corrections applied and the readings remade" below; the figures of 24 Nov 2026 and 14 Nov 2026 are in the sections that give them). The 1759 figures recorded on 5 Nov 2026 (99.4%, 99.2%, 99.4%) were shares of groups.
@@ -282,15 +282,31 @@ A line-by-line check also found five earlier manuscript corrections missing from
 The same campaign account makes a geographical discrepancy visible. At f.148r.22 Vaudreuil’s clerk wrote **St François** in clear. The next line gives **453 665 123** (*des allié-es*) before *qui sont à la sortie de ce lac*. Both key sheets assign **665** to *allié* and **95** to *isle*. On printed p. 250 the account places the attempted obstruction of Murray’s fleet among the **islands at the head of Lake Saint-Pierre**. It says the defenders fell back to the Sorel River on 8 August. This is a close parallel for the episode. Transferring its place name and its word for islands into the decipherment would require changing both the cleartext and the cipher groups. The French preserves *St François* and marks the uncertain sense of *alliées*. The source gives no explanation for the discrepancy. [August manuscript, right page](https://central.bac-lac.gc.ca/.item?id=e000875754&op=img&app=nf) · [Campaign account, printed p. 250](https://bibnum2.banq.qc.ca/bna/numtexte/64947-11.pdf#page=245)
 
 
+## The appeal to the minister and the bills of exchange, 11 December 2026
+
+At f.151v.19–21 Vaudreuil asks the minister to assure the King that the colony will give way only at the last extremity. Brice Dudout proposed *supplie*, *bien* and *assurer* in his earlier August reading. The December digit review left the first word open after a reader could not decide whether the last figure of 35_ was 0 or 3. The same governor's April and May letters supply a way to test the proposed words. [Dudout’s August reading](https://github.com/bdudout/cyphersolver/blob/a38789091a82a21a99e257e664f207c6a6c6b0d5/targets/vaudreuil1759/reading_1391.md) · [Earlier digit review](REREAD_dudout_20261205.md)
+
+| Dispatch | What the figures show |
+| --- | --- |
+| 8 April 1759, ff.65v–66r | The last two lines on the left give **44 354 353 / 527 527 71 471**, then *Monseigneur* in clear. These spell *je vous su-p-p-li-e*. The first line on the right gives **642 178 322 337 271 174 608**, *de vo-u-loi-r bien en*. At the end of the next line **352** gives *et*. The April French now includes both *en* and *et*, as in Dudout’s reading. [Manuscript](https://central.bac-lac.gc.ca/.item?id=e000874967&op=img&app=nf) |
+| 8 May 1759, C-2401, p. 87 | Cipher rows 14–16 give **547 44 354 353 / 527 527 71 471 642 178 / 322 337 271 174 163 235**. In the French written below, the appeal reads *que je vous suplie de vouloir bien assurer sa Majesté*. Read the two streams across line breaks. Individual words and groups can fall on different rows. This copy puts the address to the minister earlier. [Interlined copy, image 1405](https://heritage.canadiana.ca/view/oocihm.lac_reel_c2401/1405) |
+| 13 August 1760, f.151v | Line 19 gives **44 354 353 5…** and line 20 begins **471**. The final 3 in 353 has the same open left edge as the 3 in 353 one line above. Line 20 ends **642 178 322 337 271 174…** with the 4 visible against the fold. Line 21 begins **235 353 674 271**, *s-su-re-r*. The parallel phrases support *su[ppli]e* and *[a]ssurer*. The surviving 5 cannot identify a particular 5xx group by itself. The missing figures stay out of the transcription. [Manuscript, left page](https://central.bac-lac.gc.ca/.item?id=e000875758&op=img&app=nf) |
+
+The supplier paid for the inhabitants’ produce with his own bills drawn on France. On f.151v.5 the place appears in clear at the fold, transcribed *Fran[ce]*. Line 6 begins **19 235**, *denrée-s*. Entry 19 stands between *demande* and *départ* on the alphabetical sheet. This resolves the numerical table’s doubtful working transcription *donnée?* and confirms Dudout’s *denrée*. The article after *France* remains supplied. The rest of line 6 gives *qui ont eu le mo…* and line 7 begins *d-re doute*. The supplied *in* in *mo[in]dre* marks that cut. The name of the currency after *monnoye du* is still lost. [Cipher manuscript](https://central.bac-lac.gc.ca/.item?id=e000875758&op=img&app=nf) · [Alphabetical sheet, column D](https://central.bac-lac.gc.ca/.item?id=e001295269&op=img&app=nf) · [Numerical sheet, entry 19](https://central.bac-lac.gc.ca/.item?id=e001295274&op=img&app=nf)
+
+Two circulars explain why the inhabitants doubted payment. In Montréal on 15 June 1760, Vaudreuil and Bigot told the militia captains that the 1759 bills would be paid eighteen months after peace. At Québec on 27 June, Murray answered that the royal decree promised only to examine those bills at that time. Both circulars direct that their contents be read at the church door after Mass. Their certified copies identify the exchange discussed on f.151r. They give no wording for the lost end of f.151v.7. [Murray’s reply, printed pp. 50–52](https://archive.org/details/1919v54i9p29a_1444/page/n49/mode/1up) · [Vaudreuil and Bigot’s circular, p. 52](https://archive.org/details/1919v54i9p29a_1444/page/n51/mode/1up)
+
+Separate model readers checked the August figures, the May copy and the codebook. The August reader recognized 353 and 174 and could establish only the leading 5 in the intervening damaged group. To reproduce the keyed lines and counts, run `python tools/lines.py f151v` and `python tools/stats.py` here. Of 2,424 August groups, 2,336 now give sense without the 24 contextual digit restorations. Eighteen complete groups remain unresolved and 46 are partly or wholly lost. The marked French has 1,366 read words and 99 holes (93.2%).
+
 ## Remaining gaps
-- groups cut by the binding at the right edge of ff.147v-151v (20 partly visible and not restored, 27 wholly lost; 12 of the 47 carry a bracketed supplement since 1 Dec 2026, counted as holes) - blocker: illegible; microfilm image, a clear copy would restore them
+- groups cut by the binding at the right edge of ff.147v-151v (19 partly visible and not restored, 27 wholly lost; 12 of the 46 carry a bracketed supplement since 1 Dec 2026, counted as holes) - blocker: illegible; microfilm image, a clear copy would restore them
 - f.147v.4 has 661 (*i*) before *navires*. At f.147v.9, groups 5–6 give *se-le* for conjectural *zèle* and group 9 is *t* before the gutter. These four intact groups remain open - blocker: open-codes; cells confirmed on the key sheets, the words are not identified.
 - f.147v.24–25: three complete groups (*au*, *i*, *si*) flank the cut edge in probable *au[ra] [sa]isi*. The omitted groups and their number remain unverified - blocker: illegible; cut by the binding, no second image or copy (the C-2402 transcript at the expected place is a different letter).
 - f.148r.13 group 11 reads 671 (*bateau*) in *finira [?sa] campagne ici*. A new witness could establish the intended determiner - blocker: open-codes; 671 is *bateau* on both sheets and does not fit the phrase.
 - f.148v.17 "de b l[..]" (2 groups) after "quinze autres chargés du" - blocker: open-codes; the word is not identified
 - f.149r.7 group 8 is 161, *obstacle*, where *séduisantes* requires *i* (661). The manuscript gives 161. See the April 8 comparison above - blocker: open-codes; a writing slip for 661 fits the sense but stays conjectural.
 - f.149v.17-18 "ceux un | ton" (2 groups) - blocker: open-codes; cells 494 and 152 (ton) confirmed on the alphabetical sheet, the sense is not
-- f.150v.23 "moyen" (1 group; read "de [?la] Colonie" as a marked conjecture since 1 Dec 2026) and f.151v.19-20 "je vous ent[..] e" (3 hole marks: 350 ent and 471 e are legible groups, the 5~ between them is cut by the binding; 350 is held against the patch's 353) - blocker: open-codes; cell 473 = moyen confirmed, the words are not identified
+- f.150v.23 has 473 (*moyen*) where the reading supplies *[?la]*. At f.151v.19–21 the fold still hides the middle of *su[ppli]e* and the start of *[a]ssurer*.
 - cat. 1389: eight groups partly lost at the binding, including 47~ in *répo[n]ses* at f.68v.1 (see cat1389/reading_notes.md) - blocker: illegible; a second image showing the cut digits would settle these supplements
 - cat. 1389 f.71v.2: 141 *ob* after *bien*, where the reading proposes *loin* (441) - blocker: open-codes; both working transcriptions give 141
 
@@ -341,7 +357,7 @@ Count check, 14 Nov 2026 (settled): gaps.json keyed the "de moyen" gap as f150v.
 
 - Cherry-picked minimumnz's six commits (OpenAI Codex). Word measures recomputed with
   `research/reading_audit/v10_relabel.measure_text` on the four readings: 2,055/7 (0.997), 707/9 (0.987), 237/3 (0.988),
-  1,364/102 (0.930), as stated at the top. Group total 7,531/7,631 agrees with `profile.json` `fraction_read_source`.
+  1,364/102 (0.930) at the time of review. Group total 7,531/7,631 agreed with `profile.json` `fraction_read_source`.
 - Key changes checked against Brice Dudout's independent table transcription (`cat1388/dudout/key.tsv`): it gives
   139 autre, 161 obstacle, 440 oppo, 458 tour, 65 pre, 638 co, 639 com, the values now used. The LAC images
   (central.bac-lac.gc.ca) are refused by this session's proxy, so the sheets and the manuscript groups were not seen in review.

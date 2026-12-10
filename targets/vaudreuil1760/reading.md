@@ -88,11 +88,11 @@ au sujet du retardement du payement des lettres de change auroit produit tout l'
 par la copie ci-jointe de la lettre circulaire du Général Murray à la plus part de ces capitaines qu'il n'a rien laissé à leur dire pour discréditer
 
 ## f.151v (right edge lost)
-entièrement ces [lettres] de change et nos billets de caisse. Pour surmonter tous obstacles, le munitionnaire a pay[é] en ses lettres de change sur [Fran...]
-[denrées] des habitants qui ont [eu le ...] le [moindre] doute sur la monnoye du [...]; pour les mettre plus à leur aise [je] leur ai fait offrir des lettres
+entièrement ces [lettres] de change et nos billets de caisse. Pour surmonter tous obstacles, le munitionnaire a pay[é] en ses lettres de change sur Fran[ce]
+[les] denrées des habitants qui ont eu le mo[in]dre doute sur la monnoye du [...]; pour les mettre plus à leur aise [je] leur ai fait offrir des lettres
 de change sur mes appointements; l'Intendant et M. le Chevalier de Lévis se so[nt] portés avec plaisir à suivre mon exemple.
 Telles sont les circonstances [...] [pré]sentes et plus que critiques; la Colonie est réduite [...]; je ferai tous les efforts que mon zèle [pour le]
-service du Roy pourra me suggérer pour la conserver. Je vous [?] [?] [?], Monseigneur, de vouloir favorablement assurer Sa Majesté que si [nous]
+service du Roy pourra me suggérer pour la conserver. Je vous su[ppli]e, Monseigneur, de vouloir bien [a]ssurer Sa Majesté que si [nous]
 succombons ce ne sera qu'à la dernière extrémité. M. le Chevalier de L[évis] est animé du même zèle [et de la même] intention
 
 ## f.152r
