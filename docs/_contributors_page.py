@@ -86,7 +86,9 @@ def lead_entry(w, t, profiles):
         prov, out = CR.provenance_of(p), (p.get('outcome') or {})
         if prov == 'project':
             ent['targets'].add(f)
-            if out.get('method') in LEAD_SOLVED: ent['items'].append((f, {'role': 'solution'}))
+            others = any(isinstance(x, dict) and x.get('who') != w and x.get('role') in ('solution', 'new cipher with solution')
+                         for x in out.get('credits') or [])
+            if out.get('method') in LEAD_SOLVED and not others: ent['items'].append((f, {'role': 'solution'}))   # someone else's solution is not the lead's
             for k, role in LEAD_FROM_CONTRIBUTION.items():
                 if k in (out.get('contribution') or []): ent['items'].append((f, {'role': role}))
         elif prov == 'contributed':
