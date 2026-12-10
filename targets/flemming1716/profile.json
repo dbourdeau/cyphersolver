@@ -1365,6 +1365,53 @@
      "reader_kind": "model",
      "note": "Read against decryption/03-0318.txt: coherent French ('[177] aimeroit mieux voir périr la Silésie que d'en confier la garde au [196]'), German title in cipher, holes at unvalued codes and the group-11 surplus. B."
     }
+   },
+   {
+    "doc": "04-0062",
+    "label": "25 Aug 1716, Loss to Flemming, Copenhagen (chancery copy), Loc. 00695/04 f. 46r-v",
+    "transcription": [
+     "loss-25aug1716/transcription/04-0062_settled.tsv",
+     "loss-25aug1716/transcription/raw/04-0062_A.tsv",
+     "loss-25aug1716/transcription/raw/04-0062_B.tsv",
+     "loss-25aug1716/transcription/raw/04-0062_C.tsv"
+    ],
+    "decryption": "loss-25aug1716/decryption/04-0062.txt",
+    "reading": "loss-25aug1716/README.md",
+    "translation": "loss-25aug1716/README.md",
+    "language": "fr",
+    "state": "read in part",
+    "summary": "Loss reports that Schaphiroff and Tolstoi find the court-martial's sentence in the Kavenac affair unsatisfactory and advise that the King himself order it re-examined before the Czar asks, which would gain time and draw the affair out.",
+    "note": "Key v1 unchanged (PR #1666, Andrew Beling); strict word cover 0.961 (73/76) against a shuffled maximum of 0.725; no read-bar word share counted. 888 read as a null (inferred); one group unread; run 2 group 5 gives 'gagnsroit' as settled.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 33)",
+     "date": "2026-12-10",
+     "reader_kind": "model",
+     "note": "Read the two cipher passages in loss-25aug1716/README.md against decryption/04-0062.txt: 'dans les conj[888]onctures présentes' and 'on gagn[e]roit aussi du tems et traîn[e]roit l'affaire en longu[e]ur' fill their clear sentences; departures marked. B: the clear French is one reader's approximate reading; images not seen by this reviewer."
+    }
+   },
+   {
+    "doc": "04-0035",
+    "label": "25 Aug 1716, Loss to Manteuffel, Copenhagen (chancery copy), Loc. 00695/04 f. 25r-v; contemporary clear copy ff. 26r-27r",
+    "transcription": [
+     "loss-25aug1716/transcription/04-0035_settled.tsv",
+     "loss-25aug1716/transcription/raw/04-0035_A.tsv",
+     "loss-25aug1716/transcription/raw/04-0035_B.tsv"
+    ],
+    "decryption": "loss-25aug1716/decryption/04-0035.txt",
+    "reading": "loss-25aug1716/README.md",
+    "translation": "loss-25aug1716/README.md",
+    "language": "fr",
+    "state": "read in part",
+    "summary": "Loss on the Czar's court and the Prussian king's part in Polish affairs: what Kniphausen told him, the need to keep the confederates from invading Saxony, Golofkin and Prince Dolgoruky, soliciting the Prussian court, and the news in Poland of the Turks' defeat.",
+    "note": "Key v1 unchanged (PR #1666, Andrew Beling); strict word cover 0.888 (223/251) against a shuffled maximum of 0.676; no read-bar word share counted. Deciphered at the time: interlinear glosses and a clear copy (ff. 26r-27r) agree with the decryption and give 203 Kniphausen, 195 the Prussian court, 137 V.E. (not added to the key; holes). 13 groups unread.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 33)",
+     "date": "2026-12-10",
+     "reader_kind": "model",
+     "note": "Read the 18 runs in the table of loss-25aug1716/README.md against decryption/04-0035.txt: each run fills its clear sentence ('s'il étoit [b]esoin pou[r] empêcher [154 les confédérés] d'envahir la Sa[96 x]e', 'en Pologne la nouvelle de la déroute des Turcs'); name codes as glossed, departures marked. B: glosses, clear copy and clear French rest on one AI reader; images not seen by this reviewer."
+    }
    }
   ],
   "key_file": [
