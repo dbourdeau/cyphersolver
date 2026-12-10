@@ -43,9 +43,9 @@ The included independent implementation enumerates all 19,999 distinct four-digi
 
 ## Transcription doubts
 
-- DCPGJ (4437) - read: DCPGJ in the 2021 edition; checked: decode, transcription (2018 excerpt). The catalogue records DEPGJ in a 2018 excerpt. The proposed sentence scores six edits with C and seven with E. The manuscript reading stays open.
-- NXSGW NXSGWS (4439) - read: both groups as printed; checked: decode, transcription (edition only). The alignment tests a duplication and an additional S. Both groups remain in the ciphertext file.
-- All other discrepancies (every `^` in the six alignment files) - read: the alphabetic text printed in the edition; checked: decode, transcription (edition only; no image). The per-block alignments mark every letter requiring a change for the proposed reading. The manuscript images were unavailable, so the original encipherer, telegraph operator, copyist and printed transcription cannot be distinguished as the source of an individual discrepancy.
+- DCPGJ (4437) - read: DCPGJ in the 2021 edition; checked: image (none: the leaves are not online), decode, transcription (2018 excerpt); open. The catalogue records DEPGJ in a 2018 excerpt. The proposed sentence scores six edits with C and seven with E. The manuscript reading stays open.
+- NXSGW NXSGWS (4439) - read: both groups as printed; checked: image (none: the leaves are not online), decode, transcription (edition only); open. The alignment tests a duplication and an additional S. Both groups remain in the ciphertext file.
+- All other discrepancies (every `^` in the six alignment files) - read: the alphabetic text printed in the edition; checked: image (none: the leaves are not online), decode, transcription (edition only); every such word stays a hole. The per-block alignments mark every letter requiring a change for the proposed reading. The manuscript images were unavailable, so the original encipherer, telegraph operator, copyist and printed transcription cannot be distinguished as the source of an individual discrepancy.
 
 ## Remaining gaps
 

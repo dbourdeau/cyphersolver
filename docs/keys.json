@@ -6718,6 +6718,15 @@
    "by": "Carl Fredrik von Höpken and Edvard Carlson",
    "year": 1739,
    "note": "18 letters as numbers 100-181, bar for a double letter, ring and ticks for å, ä, ö, y; rebuilt by Viktor Kvant from the 121 groups of image 265; targets/hopken1739_3digit/key_sys2.tsv."
+  },
+  {
+   "id": "k-narvaez2331",
+   "label": "Gronsfeld cycle 2331 over the 27-letter Spanish alphabet, both directions (Narváez 2021); order 1323 in June 1910",
+   "kind": "scholar's key",
+   "by": "Roberto Narváez",
+   "year": 1910,
+   "found": 2021,
+   "note": "Each letter shifted by the next digit of a repeating four-digit key over A-N, Ñ, O-Z, ignoring spaces and groups. Published by Narváez in the technical note of the Madero Epistolario, t. II (INEHRM 2021), for April 1910 correspondents, with worked examples SALIO = UDÑJQ (+2331) and FELIXDIAZ = DBIHVAFZX (-2331). The family messages of May-June 1910 use +2331, -2331 and -1323 (the last order found here, PR #1677)."
   }
  ],
  "links": [
@@ -11079,6 +11088,12 @@
    "target": "hopken1739-3digit",
    "how": "rebuilt from",
    "note": "18 letters from the postscript itself; code numbers 168 and 105 open"
+  },
+  {
+   "key": "k-narvaez2331",
+   "target": "madero1910",
+   "how": "adapted",
+   "note": "+2331 (19 May) and -2331 (25 May) read unchanged; the June order -1323 found by a ciphertext-only search; 48 of 79 cipher words read, the rest carry slips in the printed letters"
   }
  ],
  "sources": [
