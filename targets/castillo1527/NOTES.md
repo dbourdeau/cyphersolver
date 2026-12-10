@@ -134,3 +134,16 @@ pdftotext -layout "$sample/46.pdf" "$sample/46.txt"
 pdftotext -layout "$sample/838.pdf" "$sample/838.txt"
 python capacity_check.py "$sample"/{0[1-9],1[0-9],2[0-5],46,838}.txt
 ~~~
+
+## Testing the landing date against the calendar and the accounts
+
+Castillo’s proposed date of **5 March 1527** still has a conflicting sign. To test how much of the date comes from the rest of the letter, run `python calendar_check.py`. The script sets aside positions 60–73, including the two surrounding prepositions. It takes sign values only from words marked read elsewhere. The comparison assumes that the two spans represent a day and a month and uses the existing word boundaries. Each insertion, deletion or substitution costs one edit. An unresolved sign can stand for any one letter. The script lists the spellings tested and folds accents, *v/u* and *y/i* as in the capacity check. These distances measure agreement with the signs.
+
+| Span | Letters supported elsewhere | Closest calendar readings |
+| --- | --- | --- |
+| r.4.4–8, day | `?inao` | *cinco*, one substitution. *Uno*, two deletions. Each other numbered day needs at least three edits. |
+| r.4.11–15, month | `mar?o` | *março/marzo*, zero edits. *Mayo*, one deletion. Each other month needs at least three edits. |
+
+The fourth sign in the day is the same `8` that gives *a* in fourteen positions in other read words. *Cinco* requires *c* there. The day’s first sign has no independent value in the training words. A nonnumerical reading such as *fin* also needs two deletions. The month’s fourth sign remains unresolved and also occurs in the damaged spelling of *Honduras*. A second AI reader independently recovered both patterns and the same nearest calendar values. Castillo’s own account places his departure from Seville in September 1526, and his presentation in person at Trujillo on 20 March 1527 supplies the other limit. May falls outside that interval. Neither record distinguishes 1 March from 5 March. [Castillo’s memorial, fol. 191](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2068.pdf#page=1) · [Trujillo record](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=13)
+
+The Santo Domingo treasury gives an independent record of the factor’s preparations. On **17 November 1526**, under a royal order issued at Granada on 28 July, the treasury recorded payment to Domingo de Ibarra, factor of Las Higueras, to help him continue his journey to the province. It gives **96 pesos, 2 tomines and 6 granos**, equivalent in the entry to 43,333 maravedís, as one-third of his annual salary. This identifies the factor and the purpose of the disbursement. Folio 541 gives no sailing date, ship, tonnage or freight charge. The 520 pesos in the cipher and the 530 in Castillo’s later memorial remain separate evidence for the price. Two AI readers checked this item in the published transcription. [Contaduría 1050, no. 2, fol. 541, Rodríguez Morel, *Cuentas de las Cajas Reales de Santo Domingo*, II, p. 274](https://www.academia.edu/44376075/TOMO_II_Cuentas_de_las_cajas_Reales_26_octubre_de#:~:text=a%20Domingo%20de%20Ibarra)
