@@ -45,6 +45,13 @@ def main():
             assert best < (6 if name == "both" else 3)
             print(name, best, sorted(w for w, cost in costs.items() if cost == best))
 
+    verso_words = [w for w in words if w["from"].startswith("179v")]
+    arrival, counts = pattern_at(signs, sign_evidence(signs, verso_words), 329, 335)
+    # Test every dictionary form obtainable by inserting one letter into the seven witnessed letters.
+    inserts = sorted(w for w in vocab if len(w) == len(arrival) + 1
+                     and any(w[:i] + w[i + 1:] == arrival for i in range(len(w))))
+    print("Arrival verb, verso evidence:", arrival, counts, "one inserted letter:", inserts)
+
     outside_towns = [w for w in words if int(w["last"]) < 417 or int(w["first"]) > 498]
     verb, counts = pattern_at(signs, sign_evidence(signs, outside_towns), 460, 464)
     spelling = re.compile(verb.replace("?", "."))
