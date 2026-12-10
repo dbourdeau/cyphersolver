@@ -1,0 +1,231 @@
+# Blind reading of the number block (folder A). Source: block.png, read from my own plain enlargements
+# (3.5x per-line tiles, then a second pass at 4.5x with shifted tile edges, then 6x-12x crops of every doubtful spot).
+# No key, table, transcription or outside file was consulted. The small interlinear hand is not transcribed
+# and was not used to decide any digit.
+#
+# LINES: 7 lines hold number groups (R01-R07). One further run of 4 groups stands in the left margin (M01).
+#   R01 begins with one word of the main text, then numbers to the right edge.
+#   R02-R06 are numbers only, full width.
+#   R07 holds 8 groups, then the main text resumes on the same line.
+#   M01 stands in the left margin on the same baseline as R03, directly left of R03's first group,
+#   and is divided from it by a tall vertical stroke (see MARKS).
+#
+# SEPARATORS: every group in the rows below is separated by a dot in the row string so the rows split cleanly.
+#   In the ink the separator is an ordinary dot everywhere EXCEPT these places, all described under MARKS:
+#   R04 between 32 and 218 (two comma-like marks, no plain dot); R07 after 99 (no dot at all, only a space);
+#   R02 after 92 and R05 after 64 (dot sits on a long thin diagonal stroke); R06 after 21 (dot with a wavy
+#   stroke under it); M01 after 28 (low, comma-like dot against the vertical stroke).
+#
+# DIGIT FORMS of this writer (settled across the whole strip before reading):
+#   1  plain slanted stroke, often with a small head; no foot. The one footed 1 is in R01 103, where the
+#      foot is the joining stroke into the 0; it has no top hook, so it is not a 2 (see LEAST SURE).
+#   7  heavy blob or tick at top left, short top bar, slanted stem, never a base stroke.
+#   2  two forms: a round one with a looped/hooked top and a base stroke (22, 28, 215 ...), and an angular
+#      Z-shaped one with a top bar and a base bar (R02 25, R02 92, R05 second 127, R07 112, M01 211).
+#      The base bar is what separates the Z-form 2 from 7.
+#   3  tick, zigzag top, lower bowl ending in a heavy blob at bottom left.
+#   5  narrow s-like stem ending in a blob at bottom left, with a short flag at top right that is often
+#      detached from the stem (165, 115, 157, 215, 225, 15). In 53 / 54 / 58 / 50 the stem is more curved.
+#   4  two forms: an open one (two strokes and a crossbar: 44, 47, 284, 104, 24, 124, 64, R04 54, R07 54)
+#      and a closed one with a pointed top like a small A whose stem stops on the baseline
+#      (R01 34, R02 54, R03 149, R05 14, R06 145, R06 second 54). Never a tail below the line.
+#   9  round bowl and a long descender swinging left well below the baseline (93, 92, 298, 139, 119, 99).
+#      The long descender is what separates 9 from the closed 4.
+#   6  tall ascender arching to the right, small dark bowl (126, 156, 16, 166, 64, 162).
+#   0  plain oval.
+#   8  open-topped figure, sometimes with an entry loop at the left (81, 87); no tail (but see R03 38).
+#
+R01 | {werde} 93.165.103.18.47.34.115.28.156.284.298.311.192.157.
+R02 | 126.118.44.92.32.54.77.53.284.106.58.33.16.91.25.16.50.77.
+R03 | 53.139.38.139.157.215.77.53.211.30.104.34.39.24.223.149.197.14.
+R04 | 28.156.54.107.22.32.218.156.77.16.97.47.124.33.140.28.156.225.17.
+R05 | 166.127.64.28.139.156.317.159.127.54.14.25.102.28.162.157.128.28.
+R06 | 54.81.22.122.28.215.157.122.177.33.131.21.225.17.145.27.18.54.77.15.
+R07 | 123.54.87.28.99.28.112.54. {Welcher gestalt dürffte auch die heyrath}
+M01 | 211.119.127.28.
+#
+# M01 stands in the left margin beside R03 (same baseline, same ink and hand as the block), ending
+# immediately before R03's first group 53. No slash alternates are given: after enlarging, no group is
+# left where I hold two readings as live; the weaker spots are listed under LEAST SURE.
+
+MARKS (ink that is not a digit or an ordinary separating dot). Pixel positions are in block.png.
+
+A. The margin run M01 and anything that could tie it to a place
+ 1. Vertical stroke between M01 and R03: a single tall, heavy, slightly slanted stroke at about x 363-380,
+    y 262-340, standing between M01's last group 28 and R03's first group 53. It is taller than the digits:
+    it starts in the interlinear space above R03 and ends below R03's baseline. It is the only deliberate
+    mark beside the margin groups.
+ 2. The dot after M01's 28 is low and comma-shaped and sits right against that vertical stroke.
+ 3. The first glyph of M01, compared side by side at 12x with the hash of item 5 and with the Z-form 2 of
+    R02 25: in dark ink it is a Z of digit height standing on the baseline: a heavy blob at top left, a top
+    bar running right from the blob, a diagonal down to the left, and a base bar running right from the foot
+    of the diagonal. That is stroke for stroke the Z-form 2 of R02 25 (which also starts with a tick at top
+    left), only with a heavier blob. Left of the dark diagonal, on the edge of the gutter shadow, there is
+    in addition one faint, pale slanted stroke, much paler than any writing on the page. It runs from under
+    the blob down to the left end of the base bar, so it is not parallel to the dark diagonal: the two are
+    about 14 px apart at the top and about 6 px apart at the foot, and with the two bars they close a narrow
+    four-sided shape. Neither bar crosses the faint stroke or projects to its left. So the glyph does not
+    have the make-up of the hash of item 5 (two close parallel strokes with two bars crossing through and
+    projecting on both sides, all in dark ink, taller than the digits). I read the glyph as the digit 2 and
+    the faint stroke as worn ink, a false start or show-through at the gutter. I cannot rule out from the
+    ink alone that the writer meant something by it; if the glyph were a sign and not a digit the group
+    would be 11, but nothing else in the ink supports that.
+ 4. No dark-ink hash, cross, caret or other insertion sign stands beside M01: nothing above it, below it
+    or before it, and after it only the vertical stroke of item 1. The only doubtful ink there is the faint
+    stroke described in item 3.
+ 5. The one mark elsewhere that could be a matching sign: a hash-like sign (#) in the interlinear space
+    between R02 and R03. It is made of two steep, slanted, near-parallel strokes crossed by two short
+    horizontal strokes, at about x 870-905, y 253-292. It sits on a drawn horizontal line that runs from
+    about x 809 to x 1006 at y 262-271 (rising very slightly to the right); that line lies in the row of the
+    small interlinear hand, filling a gap between two of its words. So the sign is in the interlinear row,
+    not inside a number line.
+    Measured on one crop (x 780-1080): in R03 the group 157 spans x 798-864 with its dot at x 866, 215
+    spans x 902-972, and 77 begins at x 1020 (the comma-shaped mark before it at x 1016). The sign spans
+    x 866-906 and its two feet come down to x 874-886, y 289, level with the tops of R03's digits. So the
+    feet stand over the dot after 157, in the gap between 157 and 215, nearer to 157; the upper part of
+    the sign leans right and ends over the start of the 2 of 215.
+    The drawn line it sits on starts over the 1 of 157 (x 808) and ends over the space after 215, just
+    short of 77 (x 1006). It covers 157 and 215 and nothing else in R03.
+    Measured against R02 above, the sign stands under the gap between 32 and 54, and the line runs from
+    under 32 to under the second 7 of 77.
+    No second hash appears anywhere in the strip.
+
+B. Rules drawn across the page
+ 6. Upper long rule, above R06 (between R05 and R06): starts at about x 703, y 536, above the right end of
+    R06's 122 / the gap before 28, just right of the last interlinear word; runs right across the page and
+    bends downward over its last stretch to end at about x 2051, y 558, above and right of R06's last
+    group 15. At about x 1027 (above the R06 gap between 157 and 122) the rule has a short thickened
+    step where two pen strokes overlap; it looks like the join of two segments, not a separate sign.
+ 7. Lower long rule, above R07 (between R06 and R07): starts at about x 377, y 626, touching the top of the
+    1 of R07's first group 123, rises a little, and runs right to about x 1048-1065, y 625, where it meets
+    the top of the stroke of item 8. It covers exactly the width of R07's eight groups.
+ 8. Curved stroke like a closing bracket ")" after R07's last group: at about x 1050-1068, y 625-665,
+    between "54." and the first word of the main text that follows. Its top joins the end of the lower rule.
+    Rule 7 and this stroke together enclose R07's numbers above and on the right.
+
+C. Row by row
+ R01
+  - Before 93: a looped stroke swings down from the interlinear writing above and ends beside the dot that
+    follows {werde}; it belongs to a letter above, not to the numbers.
+  - 103: the 1 has a foot that curls up into the 0 (ligature); a thin doubled stroke hangs from the bottom of
+    the 3 and runs down into the interlinear writing below.
+  - Before 18: a long thin stroke comes down from above and ends just left of the 1.
+  - After 115: the dot is low; the looped top of a tall letter from the interlinear row below touches it.
+  - 156: a long diagonal stroke comes down from a letter of the interlinear row above, passes between the 5
+    and the 6 (so the 5, the stroke and the tall stem of the 6 look like an H), sweeps down-left under the
+    group and curls back up to the foot of the 1. I read it as that letter's descender, not a cancellation;
+    all three digits can be seen. Nothing is written over them.
+  - 284: the lower bowl of the 8 is heavily inked (blot or retouched); a descender from above runs past the
+    2 and 8, and a flourish from below rises to the 4.
+  - Under 298: a short slanted tick below the 8, in the interlinear space; probably an accent of the
+    interlinear row below.
+  - 311: the foot of the last 1 meets a looped ascender from below.
+  - After 157, at the very end of the line: beyond the dot, after a clear space, a single thin slanted
+    stroke at about x 2062-2080, y 130-158, digit height, with the slant and shape of a 1 but thinner and
+    paler than the digits, with no dot after it. I have left it out of the row. It may be a line-end stroke
+    or a 1 begun and abandoned (R02 starts with 1).
+ R02
+  - After 92: a long thin diagonal stroke descends from a tall letter of the interlinear row above, passes
+    just right of the 2 and ends in the interlinear space below; the separating dot sits on it.
+  - 32: the top of the 3 is touched by the end of another descender from above.
+  - After 284: an ordinary dot; the thing under it is the top of an ascender from below, not a comma.
+  - 91: two tall parallel strokes from the interlinear row below rise through the lower left of the 9.
+  - 25: the 2 is the Z-form (top bar, base bar); a looped ascender from below stands right under it.
+  - Hash sign and its line below this row between 32 and 54: see item 5.
+ R03
+  - Left of 53: vertical stroke, item 1.
+  - First 139: curved strokes that cross out an interlinear word above come down across the top of the 1,
+    and a thin hairline from above crosses the top of the 9.
+  - 38: a hooked tail runs from the bottom of the 8 down-left into the interlinear space. No other 8 has
+    it. I cannot tell from the ink whether it is a tail of the digit or an ascender from below touching it.
+  - 157: under the 7 a looped letter-stroke from below touches its foot; dot after it is ordinary.
+  - Before 77: a comma-shaped head at mid height just left of the first 7, continuing as a long thin
+    stroke down-left into the interlinear row below; under the 77 two short dashes. I take both for
+    parts of the interlinear writing below (a tall letter and a diaeresis), not for signs.
+  - After 30: the dot is at normal height but a looped ascender from below runs into it, so it looks like a
+    comma with a loop.
+  - 104: two small dots under the 1 (diaeresis of the interlinear row below).
+  - After 34: ordinary dot, with a second dot lower down in the interlinear space; a faint speck before
+    the 3 of 39.
+  - 197: a thin slanted tick above the gap between the 9 and the 7, at the level of the interlinear row
+    above (possibly its closing comma); the descender of the 9 is doubled by a looped ascender from below.
+  - Hash sign above the gap 157 / 215: see item 5.
+ R04
+  - 28 (first): a large looped stroke from the interlinear row above comes down beside and under it.
+  - After 107: ordinary dot, then a comma-shaped loop top of a tall letter from below, before 22.
+  - Between 32 and 218: no plain mid-height dot. Instead two marks: first a dot at the foot of the 2 with a
+    long thin tail running down-left into the interlinear row below (like a j or a semicolon), then,
+    separately, a short thick comma tapering downward. One or both may belong to the interlinear row below.
+  - 218: a long thin diagonal stroke from a tall letter of the interlinear row above runs through the 2
+    (upper right to lower left) and on down into the interlinear row below. Not a cancellation as far as I
+    can judge: it is the same kind of long descender as after R02 92 and R05 64.
+  - 16 (after 77): a looped ascender from below joins the foot of the 1; a thick stroke stands under the 6.
+  - 47: a heavy flourish of a letter in the interlinear row above touches the top of the 7; the crossbar
+    of the 4 reaches toward the 7.
+  - 124: a long thin diagonal from above passes through the 4.
+  - After 140: the dot is low; letters of the interlinear row stand right under it.
+ R05
+  - 166: from the foot of the last 6 a hook curls right and down to a short dash; the looped ascender of
+    a tall letter from below also rises to the feet of the two 6s. I take the hook for interlinear ink.
+  - After 64: a long thin diagonal stroke descends from a tall letter of the interlinear row above, passes
+    just right of the 4 carrying the separating dot, and continues as a broken hairline down to the tick
+    above R06's 22.
+  - Before 139: after the ordinary dot that follows 28, a second, separate short tick, low (below the
+    baseline), slanting like a backslash, just left of the 1 of 139.
+  - 317: a brown stain (not ink) over the top of the 3.
+  - 54 and 25: descenders from the interlinear row above touch the top of the 5 in each.
+ R06
+  - 22: a hooked descender from the interlinear row above runs through the first 2; above and right of the
+    second 2 a thin tick with a dot over it (the punctuation that ends the interlinear row above).
+  - Before 122: a tiny speck left of the 1.
+  - Before 215: a small low mark at the lower left of the 2, like a tiny comma or cross, touching the foot
+    of the 2. Possibly a pen splutter at the start of the digit.
+  - After 21: a dot, and directly under it a short wavy horizontal stroke (tilde-like), together looking
+    like a semicolon or colon. Nothing comparable follows any other group.
+  - After 15 (end of line): the flag of the 5 is a detached blob at top right; then the dot, low, and a
+    faint second speck to its right.
+  - Rules above and below this row: items 6 and 7.
+ R07
+  - 99: two short slanted ticks side by side (like a ditto or double-acute mark) stand over the second 9,
+    just under the rule. There is no dot after 99, only a wider space before 28.
+  - After the last 54.: curved bracket-like stroke, item 8.
+  - Rule above the row: item 7.
+ M01
+  - See items 1-4.
+
+GROUP COUNTS (first count by eye, tile by tile from the second-pass crops; second count by splitting the
+row strings above on dots)
+  R01  14  14
+  R02  18  18
+  R03  18  18
+  R04  19  19
+  R05  18  18
+  R06  20  20
+  R07   8   8
+  M01   4   4
+  Rows R01-R07 together: 115 groups. With M01: 119.
+
+LEAST SURE
+  R01 end   the thin stroke after 157. : left out of the row; could be a pale 1 (see MARKS R01).
+  R01 103   first digit is a stroke with a foot curling into the 0. No top hook, so 1 rather than 2, but it
+            is the only footed 1 in the strip.
+  R01 156   crossed by the long looped stroke; 1, 5 and 6 are each visible, the 5 small between the 1 and
+            the diagonal.
+  R01 284   the 8 is blotted in its lower bowl; shape still an 8.
+  R03 38    the 8 carries a tail below that no other 8 has; if the tail were the digit's own the figure
+            would be odd for this hand. Read as 8.
+  R03 197   the 9 looks doubled (bowl and stem with a second stroke beside the stem); I read the second
+            stroke as an ascender from below.
+  R05 317   a brown stain lies over the upper right of the first digit, which is where 3 and 5 differ in this
+            hand (zigzag top against detached flag). What shows is a tick at top left, a notched top and a
+            lower bowl ending in a blob: 3. A 5 (517) would need a flag hidden under the stain.
+  R05 166   last digit has a very small bowl and a hook under it; read as 6 like the 6s of 156.
+  R02 25    Z-form 2 with a base bar (so not 7); same form as M01 211, R07 112.
+  M01 211   first glyph is the Z-form 2 with a heavy blob at top left and one faint pale stroke beside it
+            (MARKS item 3). Read as 2; the only other way to take it would be as a sign followed by 11.
+  R07 99    second 9 is stiffer than the first and has the two ticks over it; its stem goes well below
+            the baseline, so 9 and not the closed 4.
+  Closed-form 4s (R01 34, R02 54, R03 149, R05 14, R06 145, R06 second 54): read as 4 because the stem
+            stops on the baseline; a reader who took the pointed bowl for a 9 would get 39, 59, 199, 19,
+            195, 59. I do not think so, but this is the one systematic risk in the reading.
+  R04 32 / 218   the separator is two comma-like marks rather than a dot; digits themselves are clear.
