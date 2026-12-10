@@ -1,0 +1,1 @@
+*Which causes no little confusion and hindrance in the correspondence.* It is held that this is done so that the [?correspondence] of the foreign ministers staying at Lemberg may be *somewhat* delayed, *and the* court may have the advantage in it, *because they* are by now unwilling to see that whatever is done and transacted at Jaworów or Żółkiew comes out in Vienna at once.
