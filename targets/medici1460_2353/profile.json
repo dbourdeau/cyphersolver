@@ -12,7 +12,7 @@
       "country": "Italy",
       "route": "Anonymous correspondent -> Piero or Giovanni di Cosimo de' Medici (Florence)",
       "places": {
-        "from": "unknown (Italy)",
+        "from": "unknown",
         "to": "Florence"
       },
       "language": "it",
@@ -26,7 +26,7 @@
       },
       "length": {
         "tokens": 695,
-        "unit": "cipher signs",
+        "unit": "symbols",
         "measured": true,
         "file": "transcription.txt"
       },
@@ -43,7 +43,7 @@
       "nomenclator"
     ],
     "summary": "15th-century Florentine homophonic sign cipher over the 20-letter Renaissance Italian alphabet (V=U, J=I), 1-3 homophones per letter, digraph signs (ox=et, zo=qu), geminate signs (a9=ss, an/u=tt), nulls (ac, sic, X), and at least one unmapped nomenclator code (Eu, contextually Cosimo de' Medici).",
-    "symbol_kind": "signs",
+    "symbol_kind": "symbols",
     "distinct_symbols": 57,
     "diacritics": {
       "used": true
@@ -55,7 +55,7 @@
       "present": true,
       "kinds": [
         "names",
-        "digraphs"
+        "syllables"
       ]
     },
     "nulls": {
@@ -81,40 +81,94 @@
       "standalone replay verifier (verify_replay.py)",
       "tools/holdout freeze/measure/check (RFC 3161 DigiCert)"
     ],
-    "human_role": "Viktor Kvant (ORCID 0009-0005-3886-6007, Tydwerk) directed the search, visual verification, blind cross-reader check, and submission."
+    "human_role": "Viktor Kvant (ORCID 0009-0005-3886-6007, Tydwerk) directed the key-sheet search, visual verification, ciphertext-only attack, blind cross-reader check, and submission.",
+    "models": [
+      "AI agents run by the contributor (Tydwerk)"
+    ],
+    "first_date": "2026-12-10",
+    "last_date": "2026-12-10"
   },
-  "solution": {
-    "status": "partial",
-    "words_total": 161,
-    "words_strict_W": 140,
-    "words_W_typo": 7,
-    "words_HOLE": 14,
-    "tokens_total": 695,
-    "tokens_mapped": 683,
-    "key_entries": 47,
-    "context_inferred_entries": 0,
-    "permutation_test": {
-      "trials": 1000,
-      "seed": 2353,
-      "bpt4_real": 2.9181,
-      "bpt4_null_mean": 6.087,
-      "bpt4_null_sd": 0.15,
-      "bpt4_z": -21.13,
-      "lex_dp_real": 0.8706,
-      "lex_dp_null_mean": 0.192,
-      "lex_dp_null_sd": 0.0528,
-      "lex_dp_z": 12.84
+  "solution": [
+    {
+      "date": "2026-12-10",
+      "kind": "sibling key",
+      "what": "Inspected all 12 neighbouring Laurentian key sheets in MAP CXIX 115-125/127, 11 key sheets in MAP LXXII 178-188, and 51 sheets in Gabbrielli Vol. 1; none matched doc. 126.",
+      "result": "failed"
     },
-    "holdout_v1": {
-      "file": "verification/RESULT_v1.json",
-      "manifest_sha256": "7335421565b7806dcc1b86e38f91aa3fe207921230516c2ab58cc5f8f5353b45",
-      "rfc3161_time": "2026-12-10T18:33:29Z",
-      "metric": "lex",
-      "groups": 259,
-      "score": 0.7529,
-      "best_control": 0.344,
-      "z": 10.59,
-      "verdict": "VALIDATED"
-    }
+    {
+      "date": "2026-12-10",
+      "kind": "solver",
+      "what": "Directed left-vs-right spectral bipartite barrier detection masked high-frequency word/null signs (ox, ac, eq, inf, Eu), and unigram-anchored simulated annealing over a 672,088-char 20-letter Renaissance Italian diplomatic 4-gram model recovered the 47-entry strict key ciphertext-only (0 context-inferred entries; 1,000-shuffle permutation test: 2.9181 vs 6.0870 bpt, z = -21.13, 0/1000).",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "transcription",
+      "what": "Two isolated blind AI readers independently transcribed L12-L19 (259-260 tokens) using only neutral shape labels from L02, L04, L05, L07, L08 (no plaintext, no key, no language hint), achieving 91.5% raw inter-reader agreement (238/260).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "verification",
+      "what": "Pre-registered tools/holdout H1 (frozen in MANIFEST_v1.sha256 and stamped via DigiCert RFC 3161 at 2026-12-10T18:33:29Z): 47-entry strict key (all attested in L01-L11) scored on untouched Blind Reader A (L12-L19, 259 groups): lex = 0.7529 vs best of 200 controls 0.3440 (mean 0.1575, z = 10.59, 0/200, bar 0.594): VALIDATED; tools/holdout/check.py valid.",
+      "technique": [
+        "statistical test"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "reading",
+      "what": "Standalone verify_replay.py confirms 0 mismatches across 19 lines, 695 tokens (683 mapped = 98.3%), and 161 whole words (140/161 = 87.0% strict W, 7 preserved manuscript slips W_typo, 14 HOLEs from 10 deliberately unmapped rare/nomenclator symbols). Line 5 names 'Cosmo vostro patre', re-dating the leaf to pre-August 1464.",
+      "result": "partial"
+    },
+    {"date": "2026-12-10", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 683 tokens, 47 types, it-cinquecento order 4: reading -2.008 per letter; random keys -4.554 (z 9.1); key annealed onto shuffled ciphertext best -2.986 (mean -3.017, z 49.7); annealer on the real text -2.008. Verdict: pass.", "result": "worked"}
+   ],
+  "outcome": {"validation": {"date": "2026-12-10", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 683, "types": 47, "tokens_per_type": 14.53, "score": -2.008, "nulls": {"random keys": {"n": 200, "mean": -4.554, "sd": 0.28, "max": -3.895, "z": 9.1, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.017, "sd": 0.02, "max": -2.986, "z": 49.7, "p": 0.1429}}, "power": -2.008, "verdict": "pass", "notes": "claimed per-occurrence score -2.008; polyphony 0.0; 12 unread tokens left out; annealer on the real text from random keys reached -2.008"}, 
+    "class": "read in part",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Bare 19-line sign cipher leaf with no gloss or surviving key sheet; 47 strictly attested key entries (each 2x-59x, 0 context-inferred) recovered ciphertext-only via spectral barrier detection and Renaissance Italian 4-gram simulated annealing, independently verified on untouched blind transcription of L12-L19.",
+    "first_break": true,
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "verification": ["statistical test", "historical consistency"],
+    "provenance": "contributed",
+    "fraction_read": 0.87,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "reading_words.tsv verified by verify_replay.py (0 mismatches): 140/161 strict W (87.0%), 7 preserved manuscript slips (W_typo), 14 HOLEs (10 deliberately excluded rare/nomenclator signs, 12/695 tokens = 1.7%).",
+    "codes_open": {
+      "open": 10,
+      "tokens_open": 12
+    },
+    "key_evidence": "1,000-shuffle permutation test (bpt4 2.9181 vs 6.0870, z = -21.13, 0/1000; Italian lexicon DP 87.06% vs 19.20%, z = +12.84, 0/1000) and RFC 3161 DigiCert-stamped tools/holdout H1 on untouched Blind Reader A L12-L19 (lex 0.7529 vs 0.3440 best control, z = 10.59, 0/200, VALIDATED).",
+    "credits": [
+      {
+        "who": "kvant",
+        "role": "solution",
+        "note": "ciphertext-only break, visual verification, blind cross-reader check, RFC 3161 holdout test, diplomatic reading and historical re-dating (pre-August 1464, Cosimo de' Medici era), with Tydwerk",
+        "date": "2026-12-10",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/1746"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "8 single-occurrence hapax signs (G, B, 4, H, pp, F, ao, hbar)",
+        "blocker": "no-key-material",
+        "detail": "Each appears once on the leaf; deliberately excluded from key.tsv to avoid context-inferred entries."
+      },
+      {
+        "item": "2 two-occurrence special/nomenclator signs (Eu at L01/L16; angular E at L11)",
+        "blocker": "no-key-material",
+        "detail": "Eu contextually refers to Cosimo de' Medici; angular E appears twice in L11 ([E]pare [E] laltro)."
+      }
+    ]
   }
 }
