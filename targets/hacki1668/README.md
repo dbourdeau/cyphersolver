@@ -23,26 +23,26 @@ The cipher used by the Cistercian agent **Père Michel Antoine Hacki** in his se
 In addition to the interlinearly glossed sheets in `t. 4` (`ff. 316r–v`, `323r–324r`, `325r–326r`, `338r–339r`, `344r–v`) and `bis 1` (`ff. 55r–56r`), we identified that:
 - **`t. 4 ff. 328r–328v` (16 Nov 1668)** — previously listed as unglossed — actually has a contemporary full clear copy (*Mise en clair*) right next to it on **`t. 4 ff. 329r–329v`** (except for one omitted phrase on `328r L2` and the closing/postscript on `328v L11–PS4`).
 - **`t. 4 ff. 344r–344v` (18 Jan 1669)** has both interlinear glosses and a matching clear copy on **`t. 4 ff. 345r–345v`**.
-- Conversely, **`t. 4 ff. 313r–313v` (28 Feb 1669, Petricovie)** (15/16 runs unglossed), **`t. 4 ff. 317r–318r` (27 Mar 1669, Dantzigk)** (30/32 runs unglossed), **`bis 1 ff. 57r–58r` (3 Apr 1669, Bidgoszcz)** (14/14 unglossed), and **`bis 1 ff. 59r–60r` (9 Apr 1669, Thorn)** (17/17 unglossed) are unglossed (or nearly unglossed) and are decoded here in full alongside the other nine unglossed letters (**13 full letters + 2 unglossed appendices**).
+- Conversely, **`t. 4 ff. 313r–313v` (28 Feb 1669, Petricovie)** (only 1 of 16 runs glossed: `313r L7` `14641992919519` = `comitem`), **`t. 4 ff. 317r–318r` (27 Mar 1669, Dantzigk)** (only 2 tiny partial interlinear fragments on `317v`: `pro` over `546` in L1 *les propheties* and `le t` over `4991` in L4 *le trouble de l'election*; all other 33 runs unglossed), **`bis 1 ff. 57r–58r` (3 Apr 1669, Bidgoszcz)** (0 text glosses; only baseline digraph-parsing commas on `57v L8–9` and `58r L8`), and **`bis 1 ff. 59r–60r` (9 Apr 1669, Thorn)** (17/17 unglossed) are decoded here in full alongside the other nine unglossed letters (**13 full letters + 2 unglossed appendices**).
 
 ---
 
 ## 2. Quantitative Validation
 
 ### A. French Lexicon Coverage on Blind-Transcribed Unglossed Letters (`lang/lexicons/fr.json.gz`)
-Evaluated automatically across **162 pure 2-digit unglossed runs** (`1,077` decoded characters) transcribed blind from the unglossed letters:
-- **Real key lexical coverage:** **`0.7939`** (`855 / 1,077` characters covered by French words of length ≥ 4)
-- **200 shuffled-key controls:** mean `0.2434`, max `0.4052` → **margin `+0.3887` above best control, `z = 11.0`**
+Evaluated deterministically by `verify_and_validate.py` (`seed=20261209`, sorted keys) across **162 pure 2-digit unglossed runs** of length ≥ 4 (`1,077` decoded characters):
+- **Real key lexical coverage:** **`0.8143`** (`877 / 1,077` characters covered by French words of length ≥ 4)
+- **200 shuffled-key controls:** mean `0.2624`, max `0.4310` → **margin `+0.3833` above best control, `z = 9.94`**
 
 ### B. Leave-One-Letter-Out Held-Out Validation (All 7 Glossed / *Mise en clair* Letters)
-Training strictly on 6 letters and evaluating frozen on the 7th (with 200 shuffled-key controls):
-- `t. 4 ff. 323r–324r` (431 chars): **`0.8561`** (max control `0.035`, `z = 264.1`) — **passes 0.85 bar**
-- `t. 4 ff. 328r–v / 329r–v` (292 chars): **`0.8562`** (max control `0.123`, `z = 34.9`) — **passes 0.85 bar**
-- `t. 4 ff. 316r–v` (17 chars): **`1.0000`** (max control `0.176`, `z = 47.1`)
-- `t. 4 ff. 325r–326r` (251 chars): **`0.8406`** (max control `0.064`, `z = 129.3`)
-- `t. 4 ff. 344r–v / 345r–v` (169 chars): **`0.8402`** (max control `0.201`, `z = 20.0`)
-- `t. 4 ff. 338r–339r` (114 chars): **`0.8158`** (max control `0.105`, `z = 57.8`)
-- `bis 1 ff. 55r–56r` (79 chars): **`0.7722`** (max control `0.278`, `z = 12.8`)
+Reproduced deterministically by `verify_and_validate.py` (`seed=20261209`, sorted keys, matching `lolo_validation.json` verbatim), training strictly on 6 letters and evaluating frozen on the 7th (with 200 shuffled-key controls):
+- `t. 4 ff. 323r–324r` (431 chars): **`0.8561`** (ctrl mean `0.0011`, max `0.0534`, `z = 155.47`) — **passes 0.85 bar**
+- `t. 4 ff. 328r–v / 329r–v` (292 chars): **`0.8562`** (ctrl mean `0.0179`, max `0.1404`, `z = 30.20`) — **passes 0.85 bar**
+- `t. 4 ff. 316r–v` (17 chars): **`1.0000`** (ctrl mean `0.0041`, max `0.1765`, `z = 49.90`)
+- `t. 4 ff. 325r–326r` (251 chars): **`0.8406`** (ctrl mean `0.0002`, max `0.0438`, `z = 270.88`)
+- `t. 4 ff. 344r–v / 345r–v` (169 chars): **`0.8402`** (ctrl mean `0.0242`, max `0.2012`, `z = 20.96`)
+- `t. 4 ff. 338r–339r` (114 chars): **`0.8158`** (ctrl mean `0.0040`, max `0.1404`, `z = 46.34`)
+- `bis 1 ff. 55r–56r` (79 chars): **`0.7722`** (ctrl mean `0.0143`, max `0.2911`, `z = 16.60`)
 - **Pooled LOLO:** **`0.8448`** (`1,143 / 1,353` chars); virtually all misses are single-letter-only proper-noun 3-digit codes (such as `Brandembourg`, `Lithuanie`, `Archevesque`, `Pape`, `Reine`, `Sa Majesté`).
 - On our strictly pre-frozen blind test (`key_v1_frozen.json`, SHA-256 `1429d87b8fb78bb0e919a43a200489b4e263a1995fc765be17a4dbb9a3dfdc05`) against untouched `bis 1 ff. 55r–56r`, **100% of previously witnessed codes decoded cleanly** (including unglossed `44944740612723` → *Madame de V.M.*), while 4 newly encountered nomenclator codes (`215 Pape`, `249 Reine`, `260 Sa Majesté`, `402 Prétendant`) were added to the final key.
 
@@ -50,11 +50,17 @@ Training strictly on 6 letters and evaluating frozen on the 7th (with 200 shuffl
 
 ## 3. Scope & Coverage Summary (13 Unglossed Letters + 2 Unglossed Appendices)
 
-- **Exact digit replay:** **100.0%** across all **537 unglossed cipher runs** (`4,110` digits, `1,637` tokens; excluding 6 physical binding-gutter clips).
-- **Confidence breakdown:**
-  - `sure_witnessed` (every code witnessed in period gloss / *Mise en clair*): **426 runs (79.3%)**
-  - `sure_ac` (witnessed + alphabetical/context-locked codes): **96 runs (17.9%)**
-  - **Total SURE:** **522 / 537 runs (97.2%)**
+- **Exact digit replay:** **100.0%** across all **537 unglossed cipher runs** (**870 cipher words** in `words_13_letters.tsv`, `4,110` digits, `1,637` tokens; excluding 6 physical binding-gutter clips).
+- **Word-level read-bar breakdown (`words_13_letters.tsv`, counting `AC`/`P`/`U`/gutter as holes):**
+  - `sure_witnessed` (every code directly witnessed `W` in period gloss / *Mise en clair*): **753 / 870 cipher words (86.6%)**
+  - `hole_ac` (contains at least one `AC` alphabetical+context code): **102 words (11.7%)**
+  - `hole_p` (probable: `25`, `125`, `279`, `400`): **4 words (0.5%)**
+  - `hole_u` (unresolved: `146`, `162`, `409`, deleted ink `327v L8`, `349v L6`): **5 words (0.6%)**
+  - `hole_gutter` (physically clipped in binding fold): **6 words (0.7%)**
+  - *(Note: Even counting all `AC` codes as holes, three letters already clear the short-text read bar on pure `W` witnesses alone: `L05` `342r–v` **9/9 = 100.0%**, `L09` `313r–v` **26/28 = 92.9%** [2 holes], and `L11` `bis 57r–58r` **25/27 = 92.6%** [2 holes]. Including `AC` codes brings the corpus to **855/870 = 98.3%**.)*
+- **Run-level confidence breakdown (`unglossed_13_letters_runs.tsv`):**
+  - `sure_witnessed`: **426 runs (79.3%)**
+  - `sure_ac`: **96 runs (17.9%)**
   - `probable`: **4 runs (0.7%)** — `25=ce` (`327r L9`), `279=Dantzigk` (`337r L10`), `125=Comte` in `Mr le Comte Zani` (`352v L7`), `400=milice?` (`328r L2`)
   - `unresolved`: **5 runs (0.9%)** — `146` (`324v L5`), `162` (`324r L18`), `409` (`328v PS3`), deleted ink `96264812` (`327v L8`), gutter-cut `90207` (`349v L6`)
   - `gutter_clipped`: **6 runs** physically truncated in the binding fold (`327v L5, L8`, `330v L8`, `349v L8, L11`, `351v L3`)
@@ -78,6 +84,9 @@ Training strictly on 6 letters and evaluating frozen on the 7th (with 200 shuffl
 
 ## 4. Files in This Bundle
 - `key_hacki_1668_1669.tsv` — Full provenance-tagged key table (62 two-digit codes, 10 nulls, 71 three-digit nomenclator codes).
+- `training_glossed_and_clear.tsv` — All 177 glossed / *Mise en clair* training runs across the 7 training letters.
 - `unglossed_13_letters_runs.tsv` — All 537 unglossed cipher runs with exact digit replay, token-by-token parse, decoded text, and confidence tag.
+- `words_13_letters.tsv` — Word-level reading table: one row per cipher word (870 cipher words across 13 letters + 2 appendices) with `letter`, `folio`, `line`, `run_idx`, `word_idx`, `groups`, `value`, `source`, and read-bar `status`.
 - `decryption_13_letters.txt` — Complete readable French editions of all 13 newly deciphered letters + 2 unglossed appendices.
+- `verify_and_validate.py` — Standalone zero-dependency script verifying 100% run/word replay and deterministically reproducing `lolo_validation.json` and the French lexicon coverage test (`seed=20261209`).
 - `lolo_validation.json` & `summary_stats.json` — Machine-verifiable validation outputs.
