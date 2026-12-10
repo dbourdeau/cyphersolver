@@ -11,7 +11,7 @@ added at the integration of 12 Nov 2026. The state of each text, the counts and 
 The word counts and the state of each text were changed once more on 14 Nov 2026, when the sign 370 was taken as
 punctuation: the November figures are in "The sign 370 on the image (14 Nov 2026)", as amended on 22 Nov 2026 (three
 one-digit slips seen on the film: 2,609 words, 62 holes, 0.976) and on 24 Nov 2026 (No. 17 read under the short-text
-floor; "Integration of PR #901" at the end of that section). The [11 December comparison of No. 27](#no-27-compared-with-the-third-copy-10-december-2026) brought the thirteen texts to 48 holes. The [Spanish enclosures](#cevallos-and-the-spanish-enclosures-10-december-2026) reduced that to 42. [Nos. 18 and 24](#relative-and-the-commanders-in-no-24-10-december-2026) brought the count to 38 in 2,610. [Nos. 19 and 28](#the-post-office-and-actual-in-nos-19-and-28-10-december-2026) brought it to 35. The [June triplicate](#the-interlinear-copy-of-no-17-10-december-2026) brought it to 33. The [May dispatch](#two-one-digit-slips-in-no-14-10-december-2026) brought it to 31. The [April duplicate and extract](#two-cipher-slips-in-no-12-10-december-2026) bring it to 29 by the contributor's count; the [round 34 review](#maintainers-review-round-34-10-dec-2026) puts two of those back, so the figure is **2,579 of 2,610 (0.988), 31 holes**. The [closing words of No. 26](#the-closing-words-of-no-26-11-december-2026), checked at the [round 35 review](#maintainers-review-round-35-10-dec-2026), bring it to **2,581 of 2,611 (0.989), 30 holes**.
+floor; "Integration of PR #901" at the end of that section). The [10 December comparison of No. 27](#no-27-compared-with-the-third-copy-10-december-2026) brought the thirteen texts to 48 holes. The [Spanish enclosures](#cevallos-and-the-spanish-enclosures-10-december-2026) reduced that to 42. [Nos. 18 and 24](#relative-and-the-commanders-in-no-24-10-december-2026) brought the count to 38 in 2,610. [Nos. 19 and 28](#the-post-office-and-actual-in-nos-19-and-28-10-december-2026) brought it to 35. The [June triplicate](#the-interlinear-copy-of-no-17-10-december-2026) brought it to 33. The [May dispatch](#two-one-digit-slips-in-no-14-10-december-2026) brought it to 31. The [April duplicate and extract](#two-cipher-slips-in-no-12-10-december-2026) bring it to 29 by the contributor's count; the [round 34 review](#maintainers-review-round-34-10-dec-2026) puts two of those back, so the figure is **2,579 of 2,610 (0.988), 31 holes**. The [closing words of No. 26](#the-closing-words-of-no-26-10-december-2026), checked at the [round 35 review](#maintainers-review-round-35-10-dec-2026), bring it to **2,581 of 2,611 (0.989), 30 holes**.
 Sections 1 to 6 are the record of the first contribution (27 Oct 2026), which used the table rebuilt in
 [`../jqa`](../jqa/NOTES.md) and read frame 0039 at 0.678; the reading of frame 0039 was replaced on 31 Oct 2026
 (PR #200, 0.965 of the words).
@@ -651,7 +651,7 @@ These are not gaps in the reading (12 Nov 2026):
 - Frames 0036-0038 and 0050-0057 are further coded copies of the letter of 4 January 1814 and its proposal, whose text
   is known from the clear copies (section 1). Their full numerals are not in the repository (working numerals for 0050 and
   0052-0057 still have misreads; 0051 is not transcribed), so the proposal has not been decoded from the code beyond
-  frame 0039, except for the selected passages of 0050, 0054 right and 0055 left collated on 11 Dec 2026
+  frame 0039, except for the selected passages of 0050, 0054 right and 0055 left collated on 10 Dec 2026
   (`beling/frame39/collated_groups.txt`, `agents_groups.txt`; minimumnz, PR #1763).
 - Other coded frames of the roll carry a clerk's words above the groups (the catalogue's vetting lists 0028, 0033,
   0066, 0069-0070, 0077-0079, 0206-0207, 0293 and 0316). They were not worked here.
@@ -877,11 +877,11 @@ No. 27 is 773 of 778 (0.994). The thirteen texts are **2,579 of 2,610 coded word
 unchanged: read in part (frame 0039 and the open places of section "Remaining gaps"), read after matching with key from
 external sources.
 
-## The closing words of No. 26 (11 December 2026)
+## The closing words of No. 26 (10 December 2026)
 
 The January triplicate closes with 418 490 1554 364, “peace with Great Britain.” The shapes of 3 and 5 in the line above distinguish the two earlier transcriptions. Both halves of the codebook give this country for 1554. No. 26 now has 46/47 coded words supported. The thirteen-text total moves from the reviewed 2,579/2,610 to 2,581/2,611, with 30 gaps. [Manuscript, earlier readings and key](beling/letters/1815-01-27_No26/january_checks.md).
 
-## The annexation clause in the 4 January 1814 enclosure (11 December 2026)
+## The annexation clause in the 4 January 1814 enclosure (10 December 2026)
 
 Frames 0050 and 0055 retain thirteen groups missing at the join between lines 22 and 23 of frame 0039. They include 1416 (*Congress*), the four syllables of *authority*, and 1549 (*United States*). On 0059 and 0060 the writer abbreviates the name *U States*. The plain copy uses singular *province* where the cipher gives plural *provinces*. Other numerical copies also preserve *facilitated*, *intentions*, *Peninsula* and the end of *similar*. The ten marked places and word count on 0039 remain specific to that frame. [Collation, competing digit readings and decoder input](beling/frame39/copies_0039.md).
 
@@ -912,6 +912,19 @@ commits. Checked:
 - **Checksums.** `beling/SHA256SUMS.txt` (a working inventory, not one of the frozen manifests read by
   `tools/frozen_attributes.py`) was updated for the two edited files; the two older mismatches it shows (the readings
   of 11 April 1814 and 24 March 1815) predate this PR. `tools/frozen_attributes.py --verify`: 0 new mismatches.
+
+Corrections after the claims review of the page (10 Dec 2026):
+
+- **Line 5 of No. 26 is not the end of the letter.** The contributor's section above ("The January triplicate closes
+  with ...") and `beling/letters/1815-01-27_No26/january_checks.md` ("The last four groups ...") call 418 490 1554 364
+  the closing groups; they are the four groups of line 5, before the coded signature. The contributor's file is left
+  as written; this note corrects it.
+- **Dates.** The contributor's commits carried 11 Dec 2026 (New Zealand time); here and in profile.json, WORKLOG.md
+  and the dated letter files they are given as 10 Dec 2026, the date in UTC. `beling/SHA256SUMS.txt` was updated for
+  `letters/1815-03-24/third_copy.md`, the one listed file this touched.
+- **Spelling.** Quotations of the clear manuscript keep its *intire*; the project's English reading of frame 0039
+  writes *entire*. The note on [370] in `morris1813_reading.md` now gives it as the last punctuation mark of the code
+  sheet (since 14 Nov 2026), not an unknown value.
 
 Class and method unchanged: read in part (frame 0039 at 0.971 and the open places of section "Remaining gaps"), read
 after matching with key from external sources.
