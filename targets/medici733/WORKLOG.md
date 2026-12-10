@@ -81,3 +81,5 @@ The [cross-face curl and loop check](FOLIO-CHECK.md) adds five assignments. The 
 The [square and bracket review](FOLIO-CHECK.md#squares-crossed-stems-and-underlined-brackets) adds eleven positions and withdraws v8.25. Revision `17ce4e1a` preserves that 815-of-1,110 edition.
 
 The [doublet check](DOUBLETS.md) identified two double-counted clusters on r12, corrected the overbarred arm and resolved v14.4. The current stream (`python sign_stream.py --latest`) has 815 classified units in 1,108. The filed duplicate IDs remain usable as image coordinates.
+
+An ordered-homophone test on the 815 classified positions excludes 1,589 of the 4,186 possible pairs from sharing a fixed rotation, with every physical line tested separately. Rechecked two short manuscript passages against the opposite face and repeated the test with uncertain positions removed. A separate model reproduced the counts, and a check on neighboring 734 distinguishes ordinary homophones from strict rotation. [Witnesses, sensitivity checks and replay](DOUBLETS.md#did-the-writer-rotate-through-alternate-signs-for-each-letter)
