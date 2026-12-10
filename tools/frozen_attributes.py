@@ -8,11 +8,16 @@ other folder holding a tracked file named in a hash manifest (*.sha256, SHA256SU
     python tools/frozen_attributes.py            # report: folders covered, folders missing
     python tools/frozen_attributes.py --write    # rewrite the block in .gitattributes
     python tools/frozen_attributes.py --check    # exit 1 when the block is out of date
+    python tools/frozen_attributes.py --verify   # check every manifest line; exit 1 on a mismatch not in hash_exceptions.json
 
 After --write, files already checked out keep their old line endings: delete them and check them out again
 (git ls-files --eol shows "w/crlf" for the ones still converted).  Added 9 Dec 2026.
+
+tools/hash_exceptions.json lists the files whose recorded hash no longer matches, with the reason (edited after
+hashing, a snapshot of a living file, or a hashed version never committed here). A manifest is a record of what was
+frozen: it is not rewritten to fit the file, and a deliberate later edit is not undone.
 """
-import os, re, subprocess, sys, fnmatch
+import os, re, subprocess, sys, hashlib, json
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ATTR = os.path.join(ROOT, '.gitattributes')
@@ -48,6 +53,28 @@ def hashed_folders():
     return sorted(folders)
 
 
+def verify():
+    """Every manifest line whose file exists: (ok, known exceptions, new mismatches)."""
+    exc = json.load(open(os.path.join(ROOT, 'tools', 'hash_exceptions.json'), encoding='utf-8'))['exceptions']
+    known = {(x['file'], x['sha256']) for x in exc}
+    ok, seen, new = 0, set(), []
+    for m in tracked():
+        name = os.path.basename(m)
+        if not (name.endswith('.sha256') or name == 'SHA256SUMS'): continue
+        base = os.path.dirname(m)
+        for line in open(os.path.join(ROOT, m), encoding='utf-8', errors='replace').read().splitlines():
+            g = LINE.match(line)
+            if not g: continue
+            p = os.path.normpath(os.path.join(base, g.group(2))).replace(os.sep, '/')
+            fp = os.path.join(ROOT, p)
+            if not os.path.isfile(fp): continue
+            want = g.group(1).lower()
+            if hashlib.sha256(open(fp, 'rb').read()).hexdigest() == want: ok += 1
+            elif (p, want) in known: seen.add((p, want))
+            else: new.append((m, p))
+    return ok, len(seen), new
+
+
 def pattern(folder):
     """A gitattributes pattern for every file directly in the folder (spaces and specials escaped)."""
     esc = re.sub(r'([\[\]*?!\\])', r'\\\1', folder).replace(' ', '[[:space:]]')
@@ -72,6 +99,11 @@ def main():
         s = s.replace(old, new) if old else s.rstrip('\n') + '\n\n' + new + '\n'
         with open(ATTR, 'w', encoding='utf-8', newline='\n') as f: f.write(s)
         print(f'.gitattributes: {len(folders)} folders with hashed files')
+    elif '--verify' in sys.argv:
+        ok, known, new = verify()
+        print(f'hash manifests: {ok} files match; {known} known exceptions (tools/hash_exceptions.json); {len(new)} new mismatches')
+        for m, p in new: print(f'   {p}  (in {m})')
+        if new: sys.exit(1)
     elif '--check' in sys.argv:
         if old != new:
             sys.exit(f'.gitattributes: the hashed-files block is out of date ({len(folders)} folders); run python tools/frozen_attributes.py --write')
