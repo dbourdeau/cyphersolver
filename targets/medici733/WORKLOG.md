@@ -76,4 +76,6 @@ The ruler uses the full 1272 × 1778 image with the origin at upper left. To exa
 
 The [follow-up comparison](BASE-PASSAGES.md) records a five-base run, eight corner-and-loop pairs and four corrected classifications. That edition is available from `python sign_stream.py --extended`. The original 83-family edition remains reproducible without options.
 
-The [cross-face curl and loop check](FOLIO-CHECK.md) adds five assignments. Run `python sign_stream.py --latest` for 805 classified positions.
+The [cross-face curl and loop check](FOLIO-CHECK.md) adds five assignments. The edition at `0336943c` classified 805 positions.
+
+The [square and bracket review](FOLIO-CHECK.md#squares-crossed-stems-and-underlined-brackets) adds eleven positions and withdraws v8.25. Run `python sign_stream.py --latest` for the 815-position edition.
