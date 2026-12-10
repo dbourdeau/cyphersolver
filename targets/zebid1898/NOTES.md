@@ -29,6 +29,22 @@ The count is 92 cipher words inside the brackets with 5 holes, so 87 of 92 (0.94
 
 A word broken at a line end (`ا|فناي`, `مق|صد` ...) counts as two words, as in the earlier reviews. Joined up, the count is about 72 of 77, so the class does not change.
 
+
+## Outside witness: the clear copy BOA Y.MTV 185/13 (gokalpselamet, 10 Dec 2026)
+
+The Ottoman Archives hold a clear copy of this report: **Y.MTV. 185/13**, page 1, first telegram. It runs from
+`شقى معهودك الده ايدلمسى` (L01) to the end of the text on 687. `outside_witness_YMTV185-13.md` gives our transcription
+of it and compares it with `reading.md`. 51 of the 67 enciphered words of 3+ letters occur in it word for word. For the
+gaps:
+
+- 51 = **ث** at both L06 (`تشبثاتده`) and L11 (`كثرتاً`).
+- L02 `[خونسج]` stands for `[اي]چون بر` (the cells `24 12` stay unexplained).
+- L14 `تدابير` is confirmed.
+- 15 at L13 stays a likely slip for م.
+
+It also gives a second reader for the cells in `## Transcription doubts`. The witness rewords in places, so it is
+evidence for words, not for cells. The reading files are left unchanged for the reviewer.
+
 ## Remaining gaps
 
 - 51 (L06, L11) and 15 (L13) - blocker: no-key-material; neither group occurs on 687, the only glossed page, so the period source gives them no value. The context asks for ف at L06 and م at L13, but under the reversal rule 51 and 15 should be one letter. They may be slips for 91 and 45; that cannot be settled without another glossed sheet in this table.
@@ -51,6 +67,8 @@ A word broken at a line end (`ا|فناي`, `مق|صد` ...) counts as two words
 - `47 61 44 95 22` (L14) - read: as written, with no ب; checked: image (contributor, 20x), decode; the spacing is even, and there is no trace of 26 or 62.
 - 51 (L06, L11) and 15 (L13) - read: 51 and 15; checked: image (contributor, 20x), decode; the digits are clear and have no gloss.
 - whole transcription (23 lines, 360 groups) - read: transcription_688.txt; checked: image (contributor only), decode; the Koç image server is refused from the review session, so no digit was checked against the scans by the maintainers; the decode builds Ottoman sentences on every line, which leaves little room for misread digits outside the holes
+- `45 17 16 72 61` (L16, cell 4), second reader (gokalpselamet, 10 Dec 2026) - read: 27; checked: image (Koç scan, independent transcription made 4-7 Dec 2026 before this folder was seen), decode, outside witness BOA Y.MTV 185/13 (`نتيجه سى مشكوك اولان بر مصلحت`); the word `مشكوك` is confirmed by the witness, cell 4 stays a doubt (27 as written, or 17) (`outside_witness_YMTV185-13.md`)
+- `24` where the witness has ب (L02 `24 12`, L05 `24 95 49 55 44`, L13 `24 59 49 11`) (gokalpselamet, 10 Dec 2026) - read: x4, first digit unsure in our transcription; checked: image, decode, witness (`بر`, `بيلرك`, `بيله`); reported, not changed
 
 ## Maintainer reviews
 
