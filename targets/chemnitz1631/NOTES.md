@@ -1,6 +1,6 @@
 # chemnitz1631: notes
 
-Status: in progress (integration review of PR #1028, 27 Nov 2026: read in part, 72 of 89 cipher words sure = 80.9% by the README rule after the blind shape plate of 27 Nov (was 68 = 76.4% at the integration check of 13 Nov), probable and restored words counted as holes; the contributor's figure, counting probable words, stays 79/89 = 88.8%. The gaps below can still be worked from the images in hand, so no page yet. Catalogue lead 2570 stays open.)
+Status: in progress (maintainer review of 10 Dec 2026, round 33, PR #1679: Viktor Kvant's key table and reading give 83 of 89 cipher words (93.3%) with values from the row structure, 75 of 89 (84.3%) on glossed values alone; under the bar either way, and his 18 relabels of the blind transcription are not yet checked on the images here. Catalogue lead 2570 stays open.)
 
 **Contributor's status: partial reading** (the outcome class in profile.json says the same). 89 cipher words in the two bare passages of images 55
 and 56: 68 sure, 11 probable, 10 on values restored from the sense. Sure + probable = 79/89 = 88.8 %, under the
@@ -102,15 +102,45 @@ scored it. Asked for in the reviews of PR #770 (17 and 18 Nov).
   passed; the answers against the gain on T5 and T6 count for the plate. He knew which places were at issue.
 - **Not checked** in this review: the boxes against the Riksarkivet images.
 
+## Round 33 (10 Dec 2026): Viktor Kvant's key table and reading (PR #1679, issue #1680)
+
+Files: `key_chemnitz_1631.tsv` (the table in four rows, strides +24/+24/+23), `reading_00055_00056.tsv` (one row per cipher
+word with groups, key output, reading, provenance W / W+S / I / slip), `verify_replay.py`, `relabel_checks.md`,
+`README.md`, `decryption.txt` (replaced: his edition of the clear text with the cipher readings), and two frozen held-out
+tests in `verification/` (RFC 3161).
+
+- **Replay.** `verify_replay.py`: the table applied to the groups of the reading file gives the key output on all 89
+  words, 0 mismatches.
+- **Held-out tests.** `tools/holdout/check.py` on `verification/`: valid. v1 (key from 00057R, scored on the glossed 00058L,
+  char): 0.8042 against best control 0.3007, under its own 0.85 bar, kept as failed. v2 (key from 00057R and 00058L plus the
+  structural cells predicted from the strides, scored on the blind transcription of 00055-00056, lex): 0.7770 against best
+  control 0.2252, passed. The cells were frozen before the bare passages were scored.
+- **Count** (README rule; probable, inferred and slip words are holes). Provenance in his file: 75 W (glossed values), 8 W+S
+  (one value from the row structure, tested in v2), 3 I (inferred: *d* = w twice, the *i* stroke in *fe{i}nd*), 3 slips of the
+  writer (*unter{w}eilen*, *da{s}*, *d{e}m*). With the structural values: **83 of 89 (93.3%)**; image 55 39 of 40, image 56
+  44 of 49. On glossed values alone: 75 of 89 (84.3%). Either way under the bar: read in part.
+- **Relabels.** His `relabel_checks.md` lists 18 places where the reading departs from blind reader B (48 to 78, 24 to 27,
+  21 to 31, the double-legged *p* and others), each with his description of a 6x crop. These are not checked on the
+  Riksarkivet images here, and several change a word from nonsense to sense; by the round-32 precedent (philip1559) they are
+  counted as read only once a reviewer has seen them on the image. Until then the count above is his, not adopted.
+- **Against the earlier reading** (Brice Dudout, PR #539/#1028, 72 of 89 after the plate of 27 Nov): Kvant's file was made
+  with that reading in the repository; his new words are the structural values (newe, trauaillirens, rathen, noch, wo,
+  uorkombt, gewalt, zweifel) and the slips and inferred letters he marks as holes.
+- **Credits.** Kvant (with AI agents): key table, reading file, held-out tests, relabel list. The earlier transcription and
+  reading are Brice Dudout's.
+
 ## Remaining gaps
-- image 55: 5 cipher words (2 probable, 3 restored; after the plate of 27 Nov) - blocker: not-attempted; re-read the doubtful figures on the image and test the restored values on their other occurrences
-- image 56: 12 cipher words (5 probable, 7 restored; after the plate of 27 Nov; aber held on the T5 remark) - blocker: not-attempted; same
+
+- image 55 and 56: 18 relabels of the blind transcription (relabel_checks.md) not checked on the images here - blocker: workable; Riksarkivet IIIF R0000624_00055, 00056 at full size
+- image 56: ge{w}ehr, ungetre{w}e (the sign d for w, never glossed) and fe{i}nd (inferred i stroke) - blocker: no-key-material; the sign is not glossed on 00057R or 00058L
+- unter{w}eilen (55), da{s}, d{e}m (56): the writer's slips, read as written - blocker: illegible
 - further Chemnitz letters in SE/RA/2106/F/XI/1392 - blocker: needs-physical-access; not digitised
 
 ## Escalation
+
 - [ ] siblings: the rest of R0000624 not paged beyond images 54-59 at full size
 - [x] clear-pages: image 57's gloss is the key source; image 58's glosses used as the test
 - [ ] known-keys: no other Swedish agents' keys of 1631 tried
 - [x] print: Arkiv till upplysning om svenska krigens historia I-II (contributor): nothing
-- [ ] key-rebuild: restored values not yet tested on their other occurrences
-- [ ] retry: probable words not yet re-read on the images
+- [x] key-rebuild: the row structure (+24/+24/+23) gives the unglossed cells, frozen and tested blind (holdout v2, round 33)
+- [ ] retry: the 18 relabels to be checked on the images by a reviewer
