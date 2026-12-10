@@ -50,8 +50,8 @@
     "source": "No interlinear or marginal decipherment on these blocks (the 27 Nov 1627 block below 4544 has one, per the catalogue note); not found in Heeringa or Van Oordt (Daniel Bourdeau's check, 6 Dec 2026)."
    },
    "length": {
-    "tokens": 733,
-    "distinct": 26,
+    "tokens": 729,
+    "distinct": 25,
     "unit": "mixed",
     "measured": true,
     "file": "4521_transcription.txt"
@@ -60,7 +60,7 @@
     "by": "llm from images",
     "source": "Nationaal Archief public IIIF scans (max size ~5000 px wide), cut into strips and enlarged",
     "image_quality": "good",
-    "notes": "Sign by sign, each sign written as its R2118 key letter; codes in parentheses."
+    "notes": "Sign by sign, each sign written as its R2118 key letter; codes in parentheses. Count each parenthesized code once and count u/v as one sign type. Exclude punctuation and line fillers."
    }
   },
   {
@@ -296,11 +296,11 @@
   "human_role": "Brice Dudout's project setup: the leads were taken from the catalogue and assigned to Claude Code; no target-specific intervention.",
   "tools": [
    "sips (crops)",
-   "Pillow (scan crops, July 1623, September 1626, November 1627 and June–July 1628)"
+   "Pillow (scan crops, July 1623, May 1625, September 1626, November 1627 and June–July 1628)"
   ],
   "models": [
    "claude-opus-5-5",
-   "OpenAI Codex (July 1623, September 1626, November 1627 and June–July 1628 extensions)"
+   "OpenAI Codex (July 1623, May 1625, September 1626, November 1627 and June–July 1628 extensions)"
   ],
   "sessions": 2,
   "first_date": "2026-12-08",
@@ -427,6 +427,12 @@
    "kind": "verification",
    "what": "Located the June cover in the July packet and matched its receipt docket to the 15 August register, inv. 3187 fol. 441v. Checked the 22 July dispatch on 6899_0118 right and its reference to the 13 May secret letters against 0096–0097. Revised the July reading to 210 of 212 word tokens certain.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "Re-read the 15 May 1625 extract on 6898_0281 right with R2118, including an independent blind transcription. All 23 lines agree with the segmented reading, resolving the seven formerly marked word tokens. Roe’s Constantinople report independently records both requests. The Dutch says the ambassadors were still awaiting a decision.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -437,12 +443,12 @@
    "catalogue correction"
   ],
   "class": "read in part",
-  "fraction_read": 0.982,
+  "fraction_read": 0.985,
   "verification": [
    "key confirms",
    "historical consistency"
   ],
-  "notes": "Seven of the eight catalogued units meet the read bar. The damaged 24 June 1628 dispatch remains partly read. The ten catalogued blocks have 2,563 certain word tokens of 2,610. Including the separately counted 30 July 1623 enclosure and 27 November 1627 dispatch gives 3,202 certain words out of 3,259.",
+  "notes": "Seven of the eight catalogued units meet the read bar. The damaged 24 June 1628 dispatch remains partly read. The ten catalogued blocks have 2,570 certain word tokens of 2,610. Including the separately counted 30 July 1623 enclosure and 27 November 1627 dispatch gives 3,209 certain words out of 3,259.",
   "credits": [
    {
     "who": "contemporary",
@@ -465,7 +471,7 @@
    {
     "who": "minimumnz",
     "role": "transcription",
-    "note": "OpenAI Codex, transcriptions and readings extending the dispatches of 5 Sep 1626 and 27 Nov 1627, compared with their contemporary decipherments; completed and dated the 30 July 1623 enclosure and identified a Swedish inventory parallel. Re-examined both sides of the damaged 24 June 1628 dispatch and transcribed four surviving line endings. Collated the June cover and its registry entry and revised the July 1628 cipher against the scan.",
+    "note": "OpenAI Codex, transcriptions and readings extending the dispatches of 5 Sep 1626 and 27 Nov 1627, compared with their contemporary decipherments; completed and dated the 30 July 1623 enclosure and identified a Swedish inventory parallel. Re-examined both sides of the damaged 24 June 1628 dispatch and transcribed four surviving line endings. Collated the June cover and its registry entry and revised the July 1628 cipher against the scan. Re-read all 23 lines of the 15 May 1625 cipher and identified the parallel in Roe’s report.",
     "date": "2026-12-11"
    }
   ],
@@ -478,18 +484,18 @@
     "translation": "4521_en.md",
     "state": "read",
     "language": "nl",
-    "summary": "The Transylvanian envoy (63) asks all the ambassadors to help cut off any new treaty prolonging the peace between (43) and the Porte, and obtains a letter of (1) letting (62) join the league; he has full powers to conclude if the ambassadors are authorised too.",
-    "read_share": 0.957,
+    "summary": "The Transylvanian envoy (63) asks the ambassadors to prevent a new treaty extending the peace between the emperor (43) and the Porte, and to obtain a letter from the sultan (1) permitting Bethlen (62) to join the league. All have made representations. They still await an answer.",
+    "read_share": 1.0,
     "reading_review": {
      "grade": "B",
-     "by": "Claude Opus 5.5",
-     "date": "2026-12-09",
+     "by": "OpenAI Codex, revising the reading by Claude Opus 5.5",
+     "date": "2026-12-11",
      "independent": false,
-     "note": "Sign-by-sign transcription in key letters, segmented and normalised in the reading; every sentence builds. 162 words: 159 certain, 3 probable, 0 restored, 0 unresolved. Write-up sweep (9 Dec 2026): four words the reading had corrected without a mark (ten {eersten} for tenneersten, {een} for neen, {co-}{ncluderen} with a doubtful extra sign dropped) are now marked and counted as holes: 155 of 162 sure."
+     "note": "Two AI readers checked all 23 lines against scan 0281 right using R2118. The second transcribed the manuscript without seeing the first reading or previous draft. The final reading reproduces every keyed letter and code. The two requests are independently attested by Thomas Roe, The Negotiations, pp. 391–392. All 162 word tokens are certain."
     },
     "reading": "4521_reading.txt",
     "cipher_words": 162,
-    "holes": 7
+    "holes": 0
    },
    {
     "doc": "4522",
@@ -732,7 +738,7 @@
    "../haga1620/KEY_NOMENCLATOR.md"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "Ten catalogued reading files, 2,563 of 2,610 word tokens certain. The 47 holes comprise 30 probable (29 words and one doubtful code), 2 restored and 15 unresolved. Non-comment whitespace tokens containing a letter, digit, ? or ‹ count once. Tokens touching a marked span or a doubtful code count as holes. Physical line splits count twice.",
+  "fraction_read_source": "Ten catalogued reading files, 2,570 of 2,610 word tokens certain. The 40 holes comprise 23 probable (22 words and one doubtful code), 2 restored and 15 unresolved. Non-comment whitespace tokens containing a letter, digit, ? or ‹ count once. Tokens touching a marked span or a doubtful code count as holes. Physical line splits count twice.",
   "gaps": [
    {
     "item": "4545, missing portions of lines 1–10",
@@ -740,7 +746,7 @@
     "detail": "Four line endings survive on a narrow strip across the upper-right tear. Other words are physically missing. Line 18 has a separate folded edge and the connected mark on line 20 is unresolved. No duplicate found in the checked scan ranges. The same-date Swedish newsletter (Turkiet XV b, vol. 172, item 98) fits the subject of the facing clear report. Its coverage of the cipher is unknown. A clear copy in the 8 July packet (0113 right–0114 right) repeats the June cover. The ordinary register for 15 August 1628, inv. 3187 fol. 441v, records the 24 June letter without its contents."
    },
    {
-    "item": "30 tokens marked {probable} across the catalogued units (29 words and one doubtful code)",
+    "item": "23 tokens marked {probable} across the catalogued units (22 words and one doubtful code)",
     "blocker": "workable",
     "detail": "look-alike 2-signs (s / l) decided by sense need the enlarged scans; the copyists' slips among them stay holes. The scans are public; only this session's proxy refused the Nationaal Archief image server (9 Dec 2026)."
    }
