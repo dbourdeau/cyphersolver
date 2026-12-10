@@ -1,0 +1,61 @@
+# Baldovino del Monte cipher key v2 (built strictly from Mediceo 436 cc. 849r-851r and Mediceo 443 cc. 78r-79r; #2345 untouched)
+# Null
+b	
+# Two-digit alphabet
+01	c
+02	a
+03	d
+04	a
+08	b
+13	e
+15	i
+17	u
+19	o
+25	l
+27	z
+29	p
+33	f
+35	m
+39	r
+43	g
+45	n
+49	s
+59	t
+# One-digit vowel homophones + single-digit syllable 'qua' (all witnessed across Mediceo 436 and 443 c.78)
+3	e
+4	qua
+5	i
+7	u
+9	o
+# Undotted syllables and function words
+37	et
+47	con
+98	per
+# Undotted proper-noun nomenclator
+14	papa
+24	imperatore
+34	re
+42	sanesi
+48	santita
+58	maesta
+74	venetia
+78	eccellentia
+94	ferrara
+# Dotted common-word / verb / city nomenclator (overdot on first digit)
+12.	quello
+14.	perche
+18.	esser
+22.	che
+24.	non
+32.	siena
+34.	come
+38.	hauer
+54.	quando
+58.	lettere
+74.	tanto
+94.	questo
+# Unmarked fallback aliases where overdot is faint/omitted on non-colliding codes
+12	quello
+22	che
+32	siena
+54	quando
