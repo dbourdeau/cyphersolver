@@ -213,7 +213,7 @@ Haga urges Bethlen to honour promises made to his confederates. The English amba
 | Lines | What survives and what it supports |
 |---|---|
 | 03–05 | The key gives *beloften*, *soemere…* and *en nae te comen*. The last phrase means to fulfil the promises. The loss leaves the position of “this summer” in the clause uncertain. Compare Baudartius’s *nae te comen t’ghene hy beloeft heeft*. [Contemporary Dutch usage](https://www.dbnl.org/tekst/baud002morg01_01/baud002morg01_01_0002.php) |
-| 07–11 | Follow the same four descending baselines across the tear. The strip retains *…lvi*, *…sy=*, *…,op* and *…ene*. The next lines start with *ge heeft*, *nen coninck*, *hoepe* and *besten*. These give *synen coninck* and *op hoepe*. The English supplies “[common]” from the sense of *ge[…]ene besten*. The ending of *procurer[en]* falls in the loss. |
+| 07–11 | Follow the same four descending baselines across the tear. The strip retains *…lvi*, *…sy=*, *…,op* and *…ene*. The next lines start with *ge heeft*, *nen coning*, *hoepe* and *besten*. These give *synen coning* and *op hoepe*. The English supplies “[common]” from the sense of *ge[…]ene besten*. The last sign of *coning* is a crossed x-shaped g, also visible in *ge heeft* above and *goets* below. The ending of *procurer[en]* falls in the loss. |
 | 12, 16–17, 21–22 | The key gives *otmoedich*, *wyders Syne*, *geallieerdens sal*, *met*, and *geconfede- / reerdens selfs*. Each repeated s at a word boundary is counted as written. |
 | 18–20 | Three incomplete sign bases lie at a separate fold before *sidien*. Ink on the turned edge is visible on the reverse. The traces and the sentence support probable *sub-* without settling all three letters. A connected mark after *sulcx* remains unexplained. |
 
