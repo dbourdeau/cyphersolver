@@ -4,10 +4,10 @@
  "title": "Lars Cantersten (Warsaw) to Queen Christina, 1648: a periodic-row number cipher with interlinear plaintext (Riksarkivet R0003211, I/5/17)",
  "documents": [
   {
-   "id": "R0003211_images_09-12L_32R",
-   "read": "not read",
-   "shelfmark": "Stockholm, Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/5/17 (Sekreteraren L. Cantersten, Brev till Kungl. Maj:t, 1648; image series R0003211), images 00009L, 00009R, 00010L, 00010R, 00011L, 00012L (letter of Warsaw, 13 Oct 1648) and 00032R (letter of 4 Nov 1648)",
-   "date": "1648-10-13 and 1648-11-04",
+   "id": "R0003211_letter_1648-10-13",
+   "read": "read",
+   "shelfmark": "Stockholm, Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/5/17 (Sekreteraren L. Cantersten, Brev till Kungl. Maj:t, 1648; image series R0003211), images 00009L, 00009R, 00010L, 00010R, 00011L (cipher), 00011R (clear), 00012L: letter of Warsaw, 13 October 1648",
+   "date": "1648-10-13",
    "year": 1648,
    "country": "Poland",
    "route": "Lars Cantersten (Warsaw) -> Queen Christina",
@@ -25,15 +25,48 @@
     "partial": true
    },
    "length": {
-    "tokens": 2188,
-    "distinct": 134,
+    "tokens": 1858,
+    "distinct": "unknown",
     "unit": "code groups",
     "measured": false
    },
    "transcription": {
     "by": "llm from images",
     "image_quality": "fair",
-    "notes": "Two AI readers (A-B ratio 0.9623) adjudicated to a gold corpus D by the contributor; 2,188 tokens counted from his files. One line (00010R L01b) compared with the image here and agrees; the rest not compared with the images by a person. Images are not in the repository."
+    "notes": "Cipher groups and gloss: two AI readers adjudicated to a corpus D by the contributor (2,188 tokens for both letters; groups replayed from his reading files in rounds 30 and 32). Clear text transcribed by the contributor from the IIIF scans (PR #1676). Checked on the images here: round 18 (one line of 00010R), round 32 (00009R ll. 11-12, 00032R glosses), round 33 (the gloss over vänskap, och, är, upskiuta, krönth blifwer, äro, dese on 00010R; inthet and på on 00009L; Pommern on 00009R; huaruthinan on 00012L). Images are not in the repository."
+   }
+  },
+  {
+   "id": "R0003211_letter_1648-11-04",
+   "read": "read",
+   "shelfmark": "Stockholm, Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/5/17 (Sekreteraren L. Cantersten, Brev till Kungl. Maj:t, 1648; image series R0003211), image 00032R: letter of Warsaw, 4 November 1648 (begins on an earlier page, continues on 00033L)",
+   "date": "1648-11-04",
+   "year": 1648,
+   "country": "Poland",
+   "route": "Lars Cantersten (Warsaw) -> Queen Christina",
+   "places": {
+    "from": "Warsaw",
+    "to": "Stockholm"
+   },
+   "language": "Swedish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "The chancery's interlinear gloss written over the cipher lines (1,377 of 2,188 cipher tokens lie under it); the bare lines (811 tokens) have none",
+    "partial": true
+   },
+   "length": {
+    "tokens": 330,
+    "distinct": "unknown",
+    "unit": "code groups",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "image_quality": "fair",
+    "notes": "Cipher groups and gloss: two AI readers adjudicated to a corpus D by the contributor (2,188 tokens for both letters; groups replayed from his reading files in rounds 30 and 32). Clear text transcribed by the contributor from the IIIF scans (PR #1676). Checked on the images here: round 18 (one line of 00010R), round 32 (00009R ll. 11-12, 00032R glosses), round 33 (the gloss over vänskap, och, är, upskiuta, krönth blifwer, äro, dese on 00010R; inthet and på on 00009L; Pommern on 00009R; huaruthinan on 00012L). Images are not in the repository."
    }
   }
  ],
@@ -61,7 +94,7 @@
    ]
   },
   "nulls": {
-   "present": "unknown"
+   "present": true
   },
   "key_order": "not applicable",
   "word_division": "none",
@@ -87,7 +120,7 @@
    "contributor's solver (not run here)",
    "replay/replay_key.py"
   ],
-  "human_role": "Viktor Kvant (contributor) set the task, a locked plan and a held-out letter and filed the result with a Zenodo deposit; AI agents transcribed, built the key and ran the tests. The maintainer review (round 18) re-counted the line types, the table coverage and the row strides, and compared one line with the image.",
+  "human_role": "Viktor Kvant (contributor) set the task, a locked plan and a held-out letter and filed the result with a Zenodo deposit; AI agents transcribed, built the key and ran the tests. The maintainer review (round 18) re-counted the line types, the table coverage and the row strides, and compared one line with the image. Round 33: the reading of both letters built into running text with the contributor's clear-text transcription, eleven gloss words checked on the images, and the English translations made, by the maintainer review.",
   "models": [
    "Google Gemini through Google Antigravity (transcription and text analysis), with the contributor's own Python scripts (his statement, issue #1562, 9 Dec 2026); maintainer review and replays by Claude (AI agent) for Daniel Bourdeau, round 18"
   ],
@@ -192,20 +225,83 @@
     "key matching"
    ],
    "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "transcription",
+   "what": "Contributor (PR #1676, issue #1375): diplomatic transcription of the clear Swedish of 009L-012L and 032R from the IIIF scans, with the cipher passages marked.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Maintainer review (round 33): reading_letter1.txt and reading_letter2.txt built as running text, clear text in ⟨⟩ and cipher words from his reading files (v2 for letter 1); English translations made here. The gloss read on the images R0003211_00009, 00010, 00012: 'wänskap lycka ey wa[pn]' (the 'ey' of D is the clerk's '&'), so vänskap and och are given by the gloss; 'en Konung wald & Krönt blifwer' (krönth blifwer read from the gloss; no word over 30 10, so 'är' stays a hole); 'Pommern' and 'huaruthinan' written clearly in the gloss; the gloss over inthet, på, upskiuta, äro and the bare 8 6 45 (dese) and 17 (i) does not settle them. Letter 1: 406 read of 413 cipher words (98.3%), 7 holes; letter 2: 63 read of 64 (98.4%), 1 hole. Both letters read.",
+   "technique": [
+    "plaintext matching",
+    "key matching"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "literature search",
+   "what": "DECODE R4160 (Chifferklaver låda II 47, 1648, homophonic with nomenclator, numerical, inline cleartext) and R4172 (låda II 55, 1648, French plaintext) opened: metadata only, images behind DECODE login; R4172 is a French key, not this one. Web search for an edition of Cantersten's 1648 letters found none.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 2163 tokens, 115 types, sv-modern order 4: reading -3.099 per letter; random keys -5.992 (z 10.9); key annealed onto shuffled ciphertext best -3.776 (mean -3.826, z 26.4); annealer on the real text -3.141. Verdict: pass.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "not read",
-  "key": "partial",
+  "validation": {
+   "date": "2026-12-10",
+   "model": "sv-modern",
+   "file": "validation.tsv",
+   "tokens": 2163,
+   "types": 115,
+   "tokens_per_type": 18.81,
+   "score": -3.099,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -5.992,
+     "sd": 0.265,
+     "max": -5.293,
+     "z": 10.9,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.826,
+     "sd": 0.028,
+     "max": -3.776,
+     "z": 26.4,
+     "p": 0.1429
+    }
+   },
+   "power": -3.141,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -3.098; polyphony 0.002; 25 unread tokens left out; annealer on the real text from random keys reached -3.141"
+  },
+  "class": "read",
+  "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "Letter table 1-115 rebuilt from the chancery's interlinear gloss over the cipher lines of the same letter; the 787 bare small groups decode with it to Swedish letter strings (not cut into words, not counted), so nothing is claimed as read.",
+  "method_basis": "The letter table 1-115 was rebuilt by the contributor from the chancery's interlinear gloss over the cipher lines of the same letter (adjacent plaintext); the bare lines are read with it, the glossed ones from the gloss. The held-out letter of 4 Nov 1648 tested the table (ratio 0.7040 against a null maximum of 0.1883, his figures).",
   "first_break": false,
   "contribution": [
    "transcription",
    "key recovered"
   ],
   "verification": [
-   "none"
+   "contemporary decipherment",
+   "statistical test"
   ],
   "provenance": "contributed",
   "credits": [
@@ -215,28 +311,42 @@
     "note": "seven images transcribed, a letter table 1-115 from the interlinear gloss, a held-out test on the second letter and a decode of the bare lines, with AI agents",
     "date": "2026-12-06",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1375"
+   },
+   {
+    "who": "kvant",
+    "role": "solution",
+    "note": "reading files of both letters (word by word, with groups and source), the null codes from Cantersten's draft (I/5/18), and the clear-text transcription of 009L-012L and 032R, with AI agents",
+    "date": "2026-12-10",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1676"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "the chancery's interlinear decipherment written over the cipher lines in the volume",
+    "date": "1648"
    }
   ],
   "gaps": [
    {
-    "item": "Letter 1 (009_L-012_L): 12 holes of 413 words (round 32): 5 probable, and 7 words the key and the gloss as transcribed do not give (inthet, på, och, är, vänskap, huaruthinan, upskiuta)",
-    "blocker": "open-codes",
-    "detail": "the gloss over the seven words to be read on the image; counted from his reading file v2"
+    "item": "Letter 1: inthet (00009L l. 1, table unthet), på (00009L l. 2, table ph), upskiuta (00010R, gloss 'ap/upskiuta' unclear, a 4-digit group inside), äro (00010R l. 9, gloss unclear), är (00010R, no gloss over 30 10, table ur)",
+    "blocker": "illegible",
+    "detail": "the gloss over each was read on the Riksarkivet scan (round 33) and does not settle the word; the table gives a near-form"
    },
    {
-    "item": "The clear Swedish between the cipher passages of both letters is not transcribed, so the readings cannot yet be built into sentences and translated",
-    "blocker": "not-attempted",
-    "detail": "online (IIIF); the next step before a write-up"
+    "item": "Letter 1: i (00010R l. 5, bare 17, marked probable) and dese (00010R l. 10, bare 8 6 45, table ese)",
+    "blocker": "no-key-material",
+    "detail": "no gloss over these groups; the table gives i and ese, and no key sheet for this table is accessible (DECODE R4160, a possible key of 1648, has its images behind a login)"
    },
    {
-    "item": "Transcription not compared with the images by a person beyond one line",
-    "blocker": "needs-physical-access"
+    "item": "Letter 2: haft (00032R, table rft, no gloss)",
+    "blocker": "no-key-material",
+    "detail": "bare groups, no second witness"
    }
   ],
   "texts": [
    {
-    "doc": "R0003211_images_09-12L_32R",
-    "label": "both letters: gloss-carrying and bare lines decoded with the letter table",
+    "doc": "R0003211_letter_1648-10-13",
+    "label": "Letter of Warsaw, 13 October 1648 (images 00009L-00012L)",
     "transcription": [
      "contributor_kvant/D/009_L.tsv",
      "contributor_kvant/D/009_R.tsv",
@@ -244,16 +354,61 @@
      "contributor_kvant/D/010_R.tsv",
      "contributor_kvant/D/011_L.tsv",
      "contributor_kvant/D/012_L.tsv",
-     "contributor_kvant/D/032_R.tsv"
+     "contributor_kvant/r32_clear_text/clear_text_009L_012L_032R.md"
     ],
-    "decryption": "contributor_kvant/avkodning_otolkade.txt",
+    "decryption": "contributor_kvant/r31_2026-12-09/reading_009L_012L_13oct1648_v2.tsv",
+    "reading": "reading_letter1.txt",
+    "translation": "translation_letter1.txt",
     "language": "sv",
-    "state": "decoded, not read",
-    "summary": "Swedish despatches of Oct and Nov 1648 from Warsaw to Queen Christina on the Polish election and Prince John Casimir's demands, in the clear, the gloss and bare cipher spans together.",
-    "note": "Mixed line types: 1,377 of 2,188 cipher tokens lie under the volume's own gloss, 811 are bare. The decode of the bare lines is the contributor's; no word counted."
+    "state": "read",
+    "clear_markup": "⟨⟩",
+    "read_share": 0.983,
+    "cipher_words": 413,
+    "holes": 7,
+    "summary": "Cantersten reports the coming election of 4 November and the flight of the Polish army near Konstantynów; in cipher, that the Estates will make Prince John Casimir renounce his claim to Sweden by oath before electing him, d'Arpajon's offer that Casimir might cede it for a part of Pomerania, and a letter in which Casimir fears his brother.",
+    "note": "Cipher words read from the gloss where it stands, else from the letter table; 18 null groups around the spelled names and at clause breaks are not words (round 32).",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude (maintainer review, round 33)",
+     "date": "2026-12-10",
+     "note": "Running Swedish with the clear text; every cipher word tied to its groups in the reading file; eleven gloss words checked on the images; seven holes, each a single word.",
+     "reader_kind": "model",
+     "independent": false
+    }
+   },
+   {
+    "doc": "R0003211_letter_1648-11-04",
+    "label": "Letter of Warsaw, 4 November 1648 (image 00032R)",
+    "transcription": [
+     "contributor_kvant/D/032_R.tsv",
+     "contributor_kvant/r32_clear_text/clear_text_009L_012L_032R.md"
+    ],
+    "decryption": "contributor_kvant/r29_2026-12-09/reading_032R_04nov1648.tsv",
+    "reading": "reading_letter2.txt",
+    "translation": "translation_letter2.txt",
+    "language": "sv",
+    "state": "read",
+    "clear_markup": "⟨⟩",
+    "read_share": 0.984,
+    "cipher_words": 64,
+    "holes": 1,
+    "summary": "On the place of the Swedish-Polish treaty: the Poles object to Lübeck and Hamburg; in cipher, that with the least order Cantersten could have bound the Estates to treat at once, while Swedish troops border them in Germany and Poland is overrun by war.",
+    "note": "The held-out letter of the contributor's test. 54 words given by gloss and table together, 9 by the gloss alone.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude (maintainer review, round 33)",
+     "date": "2026-12-10",
+     "note": "Running Swedish with the clear text; the glosses checked on the image in round 32; one hole.",
+     "reader_kind": "model",
+     "independent": false
+    }
    }
   ],
   "key_file": "contributor_kvant/nyckel_1648.tsv",
-  "notes": "Issue #1375; lead 2259. Contributor claims not adopted: that the +37 row stride 'predates and explains' the Lilliecrona 1657 cipher (not tested here), and that the blind decode 'fills lacunae' of the gloss (not compared word by word). Round 30: reading files of both letters filed (PR #1610); letter 1 405/433 (93.5%), letter 2 63/64. Round 32: the codes around the spelled names are nulls (draft R0003212 and gloss); letter 1 401 of 413 (97.1%), letter 2 63 of 64; still in progress until the clear text is transcribed and the readings built into sentences."
+  "notes": "Issue #1375; lead 2259. Contributor claims not adopted: that the +37 row stride 'predates and explains' the Lilliecrona 1657 cipher (not tested here), and that the blind decode 'fills lacunae' of the gloss (not compared word by word). Round 30: reading files of both letters filed (PR #1610); letter 1 405/433 (93.5%), letter 2 63/64. Round 32: the codes around the spelled names are nulls (draft R0003212 and gloss); letter 1 401 of 413 (97.1%), letter 2 63 of 64 Round 33: clear text filed (PR #1676); letter 1 406 of 413 (98.3%), letter 2 63 of 64 (98.4%); read.",
+  "fraction_read": 0.983,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading_letter1.txt (413 cipher words, 7 holes) and reading_letter2.txt (64 cipher words, 1 hole), counted 10 Dec 2026 (round 33): 469 read of 477 cipher words."
  }
 }
