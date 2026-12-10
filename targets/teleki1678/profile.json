@@ -210,6 +210,12 @@
       "kind": "verification",
       "what": "Contributor stage 12 (post-#1662, impossiblebearclaw): replaced p20_p88_restored_runs.png Panel A with a full-width margin-to-margin crop of Gergely (1926) p. 20 (x=0.00..1.00, y=0.760..0.870) visibly showing the restored K1 line end 42. 40. 23. 40. 43. 43. 40. above the full-width p. 88 H15 panel; audited Hegedus (2020) NyelvVilag 23 colophon (ISSN 1786-0636) and BGE Publikaciotar eprint 1711 (in copyright 2020, no open image licence) versus Public Domain Gergely (1926), removed hegedus2020_p66_key.png from reports/audit_crops_k1_slips/, replaced it with a plain-text H15 table summary in NOTES.md, and refreshed SHA256SUMS.txt (excluding living files NOTES.md and profile.json per #1662).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "verification",
+      "what": "Project review of PR #1681 (round 33). The new Panel A of p20_p88_restored_runs.png shows Gergely (1926) p. 20 margin to margin, with the restored K1 run 42. 40. 23. 40. 43. 43. 40. ending the line and 35. 29. 10. 42. 40. 34 on the next: the round-32 question is answered and the C.Tel.08 restoration accepted. hegedus2020_p66_key.png removed as in copyright (NyelvVilag 23, 2020, no open licence); the plain-text H15 table kept in NOTES.md (facts, not the image). The file stays in git history from PR #1633. verify_2218.py PASS (51 hashed files), _check_profile valid, _replay --check reproduces, holdout check valid. Counts and class unchanged: read in part, 427 of 654 cipher words (0.653), in progress.",
+      "result": "worked"
     }
   ],
   "outcome": {
