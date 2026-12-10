@@ -22,3 +22,5 @@ The [working transcription and scan guide](WORKLOG.md) records the extent of the
 - The [independent shape check](shape-check.tsv) retains probable and held-out entries alongside the strong matches for rings, threes and zigzags. Only repeated shapes with accepted assignments enter the sign concordance. R7.12, for example, remains unassigned.
 
 The [base-and-mark trial](mark_trial/README.md) records two distinct bases with a full series of five detached marks. A frequency test recovered the known five-vowel permutation on Pandolfini 307. The Medici faces did not yield a consistent permutation.
+
+The [extended transcription and five-base comparison](BASE-PASSAGES.md) identify 800 foreground positions and correct four earlier classifications. Recto lines 15 and 23 have five consecutive bases in common with three changes of mark.
