@@ -114,7 +114,7 @@
    "technique": [
     "plaintext matching"
    ],
-   "what": "Viktor Kvant: key.tsv, 34 codes each taken from its gloss with line reference; decode_r4341.txt by substitution; alphabetical-order check of the 28 four-digit codes under chosen German headwords (0 inversions).",
+   "what": "Viktor Kvant: key.tsv, 34 codes each taken from its gloss with line reference; decode_r4341.txt by substitution; alphabetical-order check of the 28 numerical codes from 633 to 5178 under chosen German headwords (0 inversions).",
    "result": "worked"
   },
   {
@@ -129,7 +129,7 @@
    "technique": [
     "statistical test"
    ],
-   "what": "Maintainer review (round 33): verify_replay.py 0 mismatches; key.tsv agrees with all 31 codes of glosses_r4341.tsv; the contested glosses checked on the DECODE PDFs at 400 dpi (wij, Roo, alle wåre grannar, finland, Stockholm); recount 36 of 37 groups with 1974 at line 28 as a hole (97.3%).",
+   "what": "Maintainer review (round 33): verify_replay.py 0 mismatches; key.tsv agrees with all 28 codes glossed in Prabal Gupta's glosses_r4341.tsv (compound 2625-3411 split; 1974 = finland at line 28 aside); its other 3 codes (633, p.39, 3342), marked unglossed there, stand under the one gloss alle wåre grannar; the contested glosses checked on the DECODE PDFs at 400 dpi (wij, Roo, alle wåre grannar, finland, Stockholm); recount 36 of 37 groups with 1974 at line 28 as a hole (97.3%).",
    "result": "worked"
   },
   {
@@ -141,7 +141,7 @@
  ],
  "outcome": {
   "method": "read from existing decipherment",
-  "method_basis": "Every code group of the letter carries a contemporary interlinear gloss (31 transcribed by Prabal Gupta, six more and the full letter by Viktor Kvant, checked at the image in review); the reading applies those glosses.",
+  "method_basis": "Every code group of the letter carries a contemporary interlinear gloss (28 transcribed by Prabal Gupta, the glosses over six more groups and the full letter by Viktor Kvant, checked at the image in review); the reading applies those glosses.",
   "contribution": [
    "transcription",
    "key recovered",

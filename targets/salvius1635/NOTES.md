@@ -58,8 +58,9 @@ whole E 708 group 1646 and records no sender, receiver or language.
 ## Review (maintainer round 33, 10 Dec 2026)
 
 - `verify_replay.py`: MISMATCHES 0 (decode byte for byte, 37 groups in order, every row of `reading_words.tsv` equal to
-  the key's value). `key.tsv` agrees with all 31 codes of Prabal Gupta's `glosses_r4341.tsv` (25 Nov), compound
-  `2625-3411` split.
+  the key's value). `key.tsv` agrees with all 28 codes glossed in Prabal Gupta's `glosses_r4341.tsv` (25 Nov; compound
+  `2625-3411` split; 1974 = finland at line 28 aside); its other 3 codes (633, p.39, 3342), marked unglossed there,
+  stand under the one gloss *alle wåre grannar*.
 - **The glosses at the image.** DECODE's public PDFs (I26015, I26014) were downloaded in review and the contested glosses
   looked at at 400 dpi: over `Z.48` a short gloss that reads "wij" (the "krig" of 3 Dec was wrong); over `4025` "Roo";
   over `633. p.39. 3342.` one gloss "alle[...]wåre grannar" with a struck-out letter or two after "alle"; over `1974`
@@ -70,7 +71,7 @@ whole E 708 group 1646 and records no sender, receiver or language.
   the gloss there; the contributor calls it a slip of Salvius for the neighbouring code of Finland. Either the writer
   or the decipherer erred, and the group is read against the key, so it counts as a hole: **36 of 37 (97.3%)**. No
   other group is open.
-- **The alphabetical-order check** (`relabel_checks.md` section 2) sorts the 28 four-digit codes by German headwords the
+- **The alphabetical-order check** (`relabel_checks.md` section 2) sorts the 28 numerical codes from 633 to 5178 by German headwords the
   contributor chose (e.g. 2697 FeldtHerren under H as "Heerführer", 2206 Krigzmedell under G as "Geldmittel", 2214 roo
   under G as "Gemach"): it is consistent with a German-ordered nomenclator, as the 1633 code was, but the headwords are
   chosen to fit and the check is not independent evidence. The reading rests on the glosses, not on it.
@@ -93,7 +94,7 @@ records, PR #569); the contemporary glosses.
 
 Closed: `1974` at page 1 line 28, 10 Dec 2026: read from its gloss Finland (glossed fiscus on lines 17 and 24); a slip of the writer or of the decipherer that the letter cannot settle; counted as a hole in the 36 of 37 - closed
 Closed: R4341 pages 1 and 2, full transcription, done 10 Dec 2026 (Viktor Kvant, PR #1717) - closed
-Closed: the 1635 nomenclator beyond the glossed codes, 10 Dec 2026: every group of the letter is glossed (six more glosses read), so no unglossed code remains - closed
+Closed: the 1635 nomenclator beyond the glossed codes, 10 Dec 2026: every group of the letter is glossed (the glosses over six more groups read), so no unglossed code remains - closed
 Closed: catalogue, done 8 Dec 2026, entry 1614 narrowed to R4341 when R4338-R4340 were read (oxenstierna1633) - closed
 
 ## Escalation
