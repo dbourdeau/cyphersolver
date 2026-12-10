@@ -432,6 +432,25 @@ python place_check.py "$sample/entry-meta.csv"
 python place_check.py "$sample/entry-meta.csv" --volumes "$sample"/vol[1-5].xml
 ~~~
 
+## The hardship on the voyage to Cape Honduras
+
+After the proposed March landing date, the earlier key gave `ton harto trabano` on r.4–5. Two distinct pen forms had been counted with more common signs. At r.4.16 a large lower-left loop and two small eyes lie along a sloping stem. The extended crossbar on the signs for *t* in *puerto* (r.18.2) and *setenta* (v.2.8) is absent. At r.5.10 the left side of the upper eye turns into the lower-left loop. A separate short stroke descends on its right. On the thirteen remaining signs formerly grouped with it the stem projects below the junction on the left or in the middle. The rounded upper eye of r.11.9 makes a particularly close comparison. An independent image reader picked out r.5.10 from all fourteen specimens in shuffled order without the words or the proposed letters. The distinguishing strokes are visible on both reproductions of the recto. Each revised form has a single occurrence. One-off pen variation is still possible. [Colour recto, PDF p. 60](https://www.archivonacional.go.cr/web/educativo/catalogo_pacifico.pdf#page=60) · [Second recto reproduction](https://journals.openedition.org/caravelle/docannexe/image/672/img-1.png) · [Verso](https://journals.openedition.org/caravelle/docannexe/image/672/img-2.png)
+
+Read only with values from words accepted on the verso, positions 74–88 now give `?on harto traba?o`. Castillo's other letters supply two comparisons. On 20 May he describes reaching León and Granada *con mucho travajo*. On 26 May he mentions hardships on the way to Cape Honduras and later uses the expression *con hartos trabajos e muchas costas* for the journey to take office. Both readings are from the printed pages. They support the sense “with great difficulty” while leaving the exact cipher spelling open. [20 May, f. 131](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2046.pdf#page=1) · [26 May, Cape Honduras](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2047.pdf#page=1) · [26 May, plural expression](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2047.pdf#page=3)
+
+The following are counts in 200 fresh solver restarts per row, without fixed letters or a supplied phrase. Only the grouping at r.4.16 and r.5.10 differs between the earlier and revised inputs. The Spanish models fold *j* into *i*. They retain *x*.
+
+| Spanish model and sign grouping | `con` at 74–76 | `trabaio` at 82–88 | `trabaxo` at 82–88 | Complete phrase with either spelling | Highest-scoring run at 74–88 |
+|---|---:|---:|---:|---:|---|
+| Project, earlier | 6 | 0 | 0 | 0 | toncartotraiano |
+| Project, revised | 18 | 8 | 0 | 0 | concartotrarazo |
+| Regional, earlier | 1 | 3 | 0 | 0 | ionhartotrarano |
+| Regional, revised | 39 | 1 | 7 | 7 | conhartotraralo |
+
+All seven complete phrases used `trabaxo`. The spelling itself is absent from the regional training stream, even with spaces removed. The model scores successive five-letter sequences. The highest-scoring of those seven ranked 25th among the 200 regional restarts. The new key marks *c* at r.4.16 as probable and leaves r.5.10 unassigned. Neither the singleton signs nor the ranking establish a specific spelling. The reading remains 116 of 142 cipher words.
+
+Run `python cross_face_check.py` for the verso-only letters. For the revised searches run `python trial.py real --reviewed-shapes --all-runs --runs 200` here, then repeat with `--corpus /path/to/corrected.txt`. To replay the two earlier searches, run the same commands at revision `f384fddd4`. Compare the last output field at one-based inclusive positions 74–76 and 82–88. [Regional corpus and checksum](regional_trial.md#reproduce)
+
 ## Maintainers' review (round 33, 10 Dec 2026)
 
 Checked by Claude (Opus 5.5) for the maintainers.
