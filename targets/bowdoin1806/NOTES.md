@@ -101,6 +101,9 @@ plenipotentiary in Paris; Lord Yarmouth had carried the earlier talks.
   https://archive.org/details/collectionsofmas0006vari), which print Bowdoin's letters to Erving of the same weeks, do
   not print this letter (searched in the Internet Archive's OCR text, not page by page).
 
+- Maintainer review (10 Dec 2026, PR #1665): `letterbook_check.py` and `check.py` rerun with the output above; the scan
+  itself was not seen at review (it is not public). Page updated with the letterbook witness; count unchanged.
+
 ## Remaining gaps
 - *Lau[der]dale*, three occurrences (0748 lines 1 and 19, 0750 lines 19-20) - blocker: illegible; Bowdoin's own omission: the cipher has no group for *der*, so nothing on the leaf can supply it in the cipher (his letterbook copy writes "Lord Lauderdale" in full at the third place, p. 92, which shows the name meant but adds no group) (the checker has no blocker type for a writer's omission; fersen1677 uses the same)
 
