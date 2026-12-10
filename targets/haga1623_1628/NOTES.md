@@ -1,6 +1,6 @@
 # Cornelis Haga (Constantinople) to the States General, 1623–1628: catalogue 4521–4524, 4543–4546, key R2118
 
-Status: read in part, open avenues. Seven of the eight catalogued units meet the read bar, with 2,530 of 2,561 word tokens certain. The 24 June 1628 dispatch has a torn corner. Including the two separately counted dispatches of 30 July 1623 and 27 November 1627 gives 3,169 certain tokens out of 3,210. Both now have complete line-by-line transcriptions.
+Status: read in part, open avenues. Seven of the eight catalogued units meet the read bar, with 2,531 of 2,561 word tokens certain. The 24 June 1628 dispatch has a torn corner. Including the two separately counted dispatches of 30 July 1623 and 27 November 1627 gives 3,170 certain tokens out of 3,210. Both now have complete line-by-line transcriptions.
 
 Leads and first keyed samples: Daniel Bourdeau, `research/sweep_2026-12-06_500_europe_haga*` (KEY_COMPARISON.md).
 Images: Nationaal Archief, The Hague, 1.01.02 (Staten-Generaal), inv. 6897, 6898, 6899, public IIIF scans (not reproduced
@@ -21,12 +21,12 @@ here).
 | 4544 | 16 Nov 1627 | 6899_0028 r upper | 181 | 99.4 % | read |
 | (4544 lower) | 27 Nov 1627 | 6899_0028 r lower + 0029 l, collated with the Translaet, 0030 r + 0031 l; outside the lead | 218 | 98.2 % | read |
 | 4545 | 24 Jun 1628 | 6899_0112 r | 161 | 90.7 % | read in part |
-| 4546 | 22 Jul 1628 | 6899_0118 r | 212 | 99.1 % | read |
+| 4546 | 22 Jul 1628 | 6899_0118 r | 212 | 99.5 % | read |
 
 Words are counted (recount of 9 Dec 2026, claims review) as the whitespace tokens of the non-comment lines of each reading file that hold a
 letter, digit, ? or ‹; a token is a hole when it is inside or touches {probable}, [restored] or ‹unresolved› (a span may run
 over several tokens) or is a doubtful code (n?); a word split at a line end counts twice (inflates totals slightly, not
-the share). Catalogued units: 2,530 of 2,561 sure (0.988); the 31 holes are 13 probable (12 words, one doubtful code),
+the share). Catalogued units: 2,531 of 2,561 sure (0.988); the 30 holes are 12 probable (11 words, one doubtful code),
 4 restored and 14 unresolved. Read bar: ≥ 95 % certain
 words over ≥ 300 characters.
 
@@ -147,7 +147,7 @@ a safe conduct through Buda, can now be identified from the contemporary Austria
 ## Remaining gaps
 
 - 4545, parts of lines 1–10 lost to a tear. Four endings survive on the far side. No duplicate found in the checked scan ranges. Line 18 has a separate fold and line 20 has an unexplained mark.
-- 13 tokens marked {probable} across the catalogued units (12 words and one doubtful code; look-alike 2-signs decided by sense) - blocker: workable; the look-alike signs can only be settled on the enlarged scans; the scans are public; only this session's proxy refused the Nationaal Archief image server (service.archief.nl, www.nationaalarchief.nl, 9 Dec 2026). The copyists' slips among them are in the manuscript and stay holes; they need no blocker.
+- 12 tokens marked {probable} across the catalogued units (11 words and one doubtful code; look-alike 2-signs decided by sense) - blocker: workable; the look-alike signs can only be settled on the enlarged scans; the scans are public; only this session's proxy refused the Nationaal Archief image server (service.archief.nl, www.nationaalarchief.nl, 9 Dec 2026). The copyists' slips among them are in the manuscript and stay holes; they need no blocker.
 
 ## Escalation
 
@@ -224,6 +224,10 @@ The States General entered Haga’s letter from Constantinople, dated 24 June, i
 
 The 8 July packet contains another copy of the **clear 24 June report**. Compare the opening on 0111 left, below the 10 June closing, with *Duplicata* on 0113 right. Both open with the Capitan Pasha’s account of the Cossacks. Both report the departure of the Transylvanian ambassador more than twelve days earlier and end with the same 24 June dateline. In the July packet the next salutation on 0114 right begins the 8 July report, which closes on 0115 left. This identifies the July copy’s extent and supplies no missing cipher text. [First opening](https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02/invnr/%406899/file/NL-HaNA_1.01.02_6899_0111) · [Duplicate opening](https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02/invnr/%406899/file/NL-HaNA_1.01.02_6899_0113) · [Duplicate closing](https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02/invnr/%406899/file/NL-HaNA_1.01.02_6899_0114) · [8 July closing](https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02/invnr/%406899/file/NL-HaNA_1.01.02_6899_0115)
 
+Two copies of the clear report dated 24 June put the proposed diversion in context. The paragraph beginning *Den Ambassadeur van Transilvanie* says the envoy had left more than twelve days earlier. The last news from Buda was that the pasha of Bosnia, the other pashas and beys, and the regional forces had been summoned. Haga adds that there was still no word of the expected imperial ambassador. The cipher asks about subsidies if Bethlen brings about a useful diversion. The clear copies record a summons and leave its outcome open. [June report, 0112 left](https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02/invnr/%406899/file/NL-HaNA_1.01.02_6899_0112) · [Duplicate, 0114 left](https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02/invnr/%406899/file/NL-HaNA_1.01.02_6899_0114)
+
+Code (52) names the office of English ambassador. In a report dated 24 June (Gregorian), Sir Peter Wyche explains that his predecessor Sir Thomas Roe had left Constantinople on 14 June. Wyche was the resident envoy by the date of Haga’s dispatch. Haga reports a promise already made and gives no date for it in the surviving words, so the translation retains the office. [Wyche’s report, TNA SP 97/14, fol. 156r, discussed by Hecin and Cevrioğlu, p. 168](https://dergipark.org.tr/en/download/article-file/3598628#page=4)
+
 ## The dispatch of 22 July 1628
 
 Haga asks the States General to help advance the proposed diversion with their “wise counsel and action.” The prospect he describes is that the Ottoman army serving in Tartary might move to the Hungarian frontier when its campaign ended. He asks the allies to honour the promised subsidy to Bethlen. Haga explicitly cites his secret letters of 13 May. The contemporary Dutch decipherment of that date records the English and Dutch ambassadors’ efforts to get an army to the Hungarian frontier and goes on to discuss the army’s availability after its expedition in Tartary. The ordinary register’s edited entry for 18 September records a letter with enclosures from Haga dated 22 July. [22 July cipher, 0118 right](https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02/invnr/%406899/file/NL-HaNA_1.01.02_6899_0118) · [13 May decipherment, 0096 right](https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02/invnr/%406899/file/NL-HaNA_1.01.02_6899_0096) · [Continuation, 0097 left](https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02/invnr/%406899/file/NL-HaNA_1.01.02_6899_0097) · [18 September, no. 1](https://resources.huygens.knaw.nl/BesluitenStaten-generaal1626-1651/silva/sg/1628/09/18/resoluties/01)
@@ -232,10 +236,10 @@ Haga asks the States General to help advance the proposed diversion with their �
 |---|---|
 | 05–06 | After *hoo-* the next line opens with the four signs for *ft te*. The second t and the e are visible in *het hooft te bieden*. |
 | 08–10 | Divide *in tyts or- / dre wilde stellen*, “to make arrangements in time”. The single s belongs to *tyts*. *Tartarie* on line 10 has *a* directly after the first *t*. [Historical glossary, “in tyts”](https://www.dbnl.org/tekst/lawe001verl01_01/lawe001verl01_01_0015.php) |
-| 16, 22–23, 26 | Both lines 16 and 22 spell *wert*. Line 23 gives *geknoft*, with a retouched k and the small ring for f. The broken cord makes “tied back together” plausible, though the form remains marked. In line 26 the sign following i in *in Duytslant* is rubbed and remains probable. |
+| 16, 22–23, 26 | Both lines 16 and 22 spell *wert*. Line 23 gives *geknoft*, with a retouched k and the small ring for f. An independent blind reader matched the corrected k to *bruijcken* above and distinguished f from the p in *respireren* below. In line 26 the sign following i in *in Duytslant* is rubbed and remains probable. |
 | 30–32 | The two vowels are visible in *haere*. The division is *raet ende daet hel- / pen bevorderen*. The first sign on the last line is p, as in *Persia* and *spoedige* above. |
 
-Two AI readers agreed on these passages after separate passes over the scan. The revised reading gives 210 certain tokens out of 212, with the two local doubts on lines 23 and 26. It retains the physical line divisions.
+The phrase *tsamen geknoft* describes tying the broken cord back together. The comparison with a broken political alliance also has a Dutch parallel. In *Dat Scaecspel* the narrator describes two merchants as bound by friendship, *te zamen waren gheknoft*. Berteloot glosses *gheknoft* as *geknoopt* in his description of Berlin, Staatsbibliothek, mgf 956. Of the 212 word tokens, 211 are now certain. On line 26 the surviving stroke supports *i*, but the crossbar needed to identify the following *n* is obscured. [Dutch usage in *Dat Scaecspel*](https://www.dbnl.org/tekst/_sca001scae02_01/_sca001scae02_01_0008.php) · [Amand Berteloot on *gheknoft*](https://www.uni-muenster.de/HausDerNiederlande/Philologie.plus/LegendaAurea/vincentius/handschrift.htm)
 
 ## 15 May 1625, the two requests at the Porte
 
