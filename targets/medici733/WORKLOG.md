@@ -74,4 +74,6 @@ The ruler uses the full 1272 × 1778 image with the origin at upper left. To exa
 - A separate check compared the seven-sign reading and its two differing left neighbors on independently aligned images of both faces. The first three signs of the longer run recur without detached marks. The rising curls on the fourth and fifth and the angular seven on the final sign are visible on both faces. The other surface accounts for several apparent extra marks.
 - OpenAI Codex (GPT-6) prepared the transcription and used an independent model pass for the indicated checks. The trial solver can use the partial sign stream. Further reading requires extending the concordance and checking the remaining disputed boundaries. The working count can change when overlapping forms are reassessed. Document 734 has its own project folder and its own cipher.
 
-The [follow-up comparison](BASE-PASSAGES.md) records a five-base run, eight corner-and-loop pairs and four corrected classifications. The latest stream is available from `python sign_stream.py --extended`. The original 83-family edition remains reproducible without options.
+The [follow-up comparison](BASE-PASSAGES.md) records a five-base run, eight corner-and-loop pairs and four corrected classifications. That edition is available from `python sign_stream.py --extended`. The original 83-family edition remains reproducible without options.
+
+The [cross-face curl and loop check](FOLIO-CHECK.md) adds five assignments. Run `python sign_stream.py --latest` for 805 classified positions.
