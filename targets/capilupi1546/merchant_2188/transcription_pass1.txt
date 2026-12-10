@@ -1,0 +1,84 @@
+# Blind digit transcription from 1:1 native Estense IIIF crops (10 Dec 2026)
+# Reader: Gemini (no key consulted; zero decryption performed).
+# Glyph rules applied strictly from hand shapes:
+#   7 = short flat horizontal top bar, stem ending at baseline
+#   9 = curved head with long descending tail sweeping below baseline
+#   4 = looped/triangular left elbow with vertical stem and crossbar
+#   | = tall vertical/slanted stroke separator on the manuscript
+#   d? = uncertain or overwritten digit (question mark follows the candidate digit)
+#   ^dd = interlinear scribal digit insertion above a struck glyph
+#   (struck) / (blot) = cancelled or blotted glyph(s)
+#   [...] = adjacent or intercalated clear Italian text establishing run boundaries
+
+# ==============================================================================
+# PART 1: Catalogue ID 2188 — Camillo Capilupi to Ferrante Gonzaga
+# 'Bolduch' ('s-Hertogenbosch), 11 Dec 1545 (catalogued 10 Dec 1545)
+# Biblioteca Estense Universitaria, Autografoteca Campori, Lettera C, Capilupi, Camillo, cc. 44-47
+# IIIF manifest: https://edl-jarvis.cultura.gov.it/meta/iiif/e801746d-f7c5-47e0-aa2d-5ab1c0ac30df/manifest
+# Note: 45r-45v are clear Italian prose; 47r is blank; 47v is address/docket only.
+# Note on holdout status: 46r and 46v were not included in Dudout's KEY-1555 build set.
+# ==============================================================================
+
+44r_01 [ne potrebbe sperar] 3129478605181567290518176161548716|
+44r_02 1780690580793984|4?906195148176|17438439651451659615231?
+44r_03 694497638690|8943798394017296829632175629454|2947176
+44r_04 19516177988?256 [egli venne in uno disiderio estremo di sap. ch']
+44r_05 [cosa era io] 596152102978016297449678943484?91706980508
+44r_06 629258156294717451674?981707947156229030234 [c'haveva]
+44r_07 [come havendo] 551618645811?6|7921851307961521767928566902967
+
+44v_01 1679238 [vostra ecc.tia] 19518417638231743965148516304315432
+44v_02 (struck) 7951?152|541587921469054487644917019510|327052925080?2
+44v_03 163283596792567939432387921513079839054792|6695131951?4
+44v_04 690547923594705459036696163152516|5070529250692548501572
+44v_05 516 [allhora fu forza ch'] 56817054592763169054|491705124?9
+44v_06 1702382295174?9763161741985145815052964?9328170| [della]
+44v_07 [qual cosa resagli la causa] 106980163692175159807981279339
+44v_08 4|39651456596152017793984125815763692690869074917003
+44v_09 79238?59450234|592716017515980798026102182692|1069801
+44v_10 636927939476498 (blot) 2366951794516346901951458154184
+44v_11 3416379278?328| (struck) [dipoi soggiunsi ch'io non credeva gia ch']
+44v_12 7902396514584596152294759678?94384590790229703790
+44v_13 29617143154617296829|66170129476692742947879394
+44v_14 476579398148?56 [onde con questo adito] 848315760522976176
+44v_15 690585165023469018117632|694176195161740315436945167?939
+44v_16 84017296296|8506921745163285?29477902|7983902176792
+44v_17 35945650816176297485851292508?|792319514581565793904
+44v_18 1541361766904?594508 [Appresso gli ricordai la importanza]
+
+46r_01 [proponeva quel ch' dico...] 107948332798398450292157068|5427854154315674793394
+46r_02 01715081521728784581565461765049327806512581576|3169454
+46r_03 6172970827451362943502834590379839439651458469617
+46r_04 29629861951617879839846171587279231576796189028. [Di novo non le scrivero...]
+
+46v_01 [gli sia inchinato.] 3101769058169470279746947?9839845143496|29478?39394
+46v_02 49170396694152|793984396296717681526901740|79231701
+46v_03 29476692748|3101715725165147528178408943690582925
+46v_04 1528. [Da Bolduch alli xi di decemb. 1545]
+
+# ==============================================================================
+# PART 2: Catalogue ID 1565 (targets/capilupi1545) — Camillo Capilupi to Ippolito Capilupi
+# Maastricht ('Da Mastrich'), 23 Feb 1546 (c. 48) and 28 Feb 1546 (cc. 49-50)
+# IIIF c. 48: https://edl-jarvis.cultura.gov.it/meta/iiif/ce5fb6b7-0d6e-4d7b-9eb3-72f0caf1291d/manifest
+# IIIF cc. 49-50: https://edl-jarvis.cultura.gov.it/meta/iiif/d2db1750-d22b-43c7-afee-9e0f02e6f389/manifest
+# Note: 48v is address/docket only; 49v is clear Italian prose only (zero cipher digits);
+#       50r is blank; 50v is address only. Line 49r_07 completes the 49r cipher block
+#       and was omitted from the repo's first-pass transcription_c49r.txt.
+# ==============================================================================
+
+48r_01 [nel mazzo per altra posta donde scrivo ho parlato a] 1779285948
+48r_02 5274831696152812019518476328152311481270805?7401781951868
+48r_03 171039669841523927898658156157861564981704?8722984759674
+48r_04 793984506382617?1843 (struck) 698 (struck)^51 681572101768 (blot) 3179283158431505?80
+48r_05 0177986769803617470879487798636921700285479804765282976
+48r_06 79398429827842980512984350823070852982543927863233961
+48r_07 16 [et p. disse non so ch' stra se ma le q. parole intesi] 88967?88?34
+48r_08 817283650674 [che mi occorr.do altro a voi mi racc.do Da Mastrich alli 23 di febr.o 1546]
+
+49r_01 [lui un poco.] 1786189658790669827690598763790683966941528
+49r_02 65948767867?9394170129801716836926690163869674157469085232
+49r_03 31017815438469686951439287476498023636920369217879413?6128
+49r_04 515763869269051821747866924930812698229679479281774315121784
+49r_05 77983984551285904981705128178229049170176598049178066941?774
+49r_06 3179394172857970514854?6177487923 (blot) 1951617807923869015802303283
+49r_07 4970698054754326 [L'altro heri protestanti parlorno al imp.e...]
