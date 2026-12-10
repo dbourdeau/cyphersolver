@@ -72019,22 +72019,22 @@
    "id": 2374,
    "counted": true,
    "year": 1443,
-   "date": "19 Mar 1443 (head '+ Al nome di dio adi 19 di marzo 1443'; the last digit is the writer's z-shaped 3)",
-   "title": "Florentine family letter of March 1443/1447 with short runs of digit-like cipher (3, z, 8, 7, g, t) among clear news, bare",
-   "correspondents": "unsigned family letter (names Benedetto, the Tornabuoni, Albertaccio, Ricciardo, Girolamo) -> a 'Discreto giovane ...' at the bank of Cosimo ('... di Chosimo ... al bancho', verso address read in part)",
+   "date": "19 Mar 1443 (heading '+ Al nome di dio adi 19 di marzo 1443'; MAP inventory vol. 4, p. 252: 'Anonimo. s. l., 1443 mar. 19, n. 40')",
+   "title": "Anonymous letter to Giovanni di Cosimo de' Medici, 19 March 1443, with seven short runs of digit- and letter-like cipher among clear news, bare",
+   "correspondents": "unsigned; the hand is that of MAP V 513 (signed 'G. Macinghi e Jacopo Bini', 1444) and V 436 (signed 'G.'), so probably Giovanni Macinghi (names Benedetto, the Tornabuoni, Albertaccio, Ricciardo, Filippo, monna Antonia) -> 'Discreto giovane Giovanni di Chosimo de Medici' (verso address; third line read in part, '... al bancho ...'?)",
    "place": "not stated (Florence?)",
    "language": "Italian (short cipher runs in clear text)",
    "region": "Italy",
    "period": "15th century",
    "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza CXXXVII, doc. 40 (pencil 49, old 23)",
-   "folio_note": "One leaf, recto: about 20 lines of clear family news; at least four short cipher runs written in the same hand with the same dot-separated layout: line 11 end (\"... tu no(n) [3 signs] z3z3z4z3\"), line 13 (\"g3ttz1. 93 z3z3z4z3\"), line 14 (\"a z3z4z3z3z#z3. 83z3. gttztt\"), and a group at the end of line 18; signs are a small set of digit-like forms (3, z, 8, 7, 4) and g/t letters, repeating like a vowel-and-number cipher. Verso not opened.",
+   "folio_note": "One leaf. Recto: 20 lines of clear news; seven dot-separated cipher runs, 41 signs, 12 distinct, on lines 11, 13 and 14 (targets/map1443/runs.tsv): A 2S3cy347; B G8T1; C G3; D 2S3472a; E 2S347G32STa3; F 87c3; G GT2T (S long s, 7 flat-topped z with tail, T crossed tt, G g/9 form). Verso: 7 lines of clear postscript and the address. This reading supersedes the earlier 'z3z3z4z3' descriptions.",
    "cls": "B",
-   "status": "Bare: no gloss over the runs; neighbours 39 and 41 not checked for a clear copy. Seen at 1382 px.",
+   "status": "Attempted 9 Dec 2026 (targets/map1443): no gloss; the 1431 Medici family key (lorenzana1432) is a different alphabet. Siblings in the same hand and signs (Giovanni Macinghi): MAP V 506 (1444, ~18 runs, ~110 signs), V 513 (20 Mar 1444, 24 runs, 122 signs), V 576 (8 Apr 1445, 15 signs), and short runs in V 512, 581, 594. Word-pattern, homophonic, n-gram and free-word-division searches on the joint 287 signs, and the crib 'la figliola', give no consistent reading.",
    "why": "One of the oldest pieces of cipher found in the Medici archive (1440s), in a private letter; the runs are short and the sign set tiny, so the oldest-cipher question (pre-1497) is the main interest.",
    "importance": 4,
    "solvability": 2,
    "difficulty": 3,
-   "verify": "Read the year (1443 or 1447) and the verso address at full size; transcribe the four runs; test a vowel/number substitution (the runs alternate 3 and z like vowel-consonant patterns); check docs 39 and 41.",
+   "verify": "Transcribe MAP V 506 carefully (the richest sibling; the small 3 over 7 is one sign) and re-check V 513, then re-run the joint solve. Anchors: '41227' (five times, twice as '61 41227'), '2S3', '+28', 'X8+28I27'.",
    "links": [
     {
      "href": "https://archiviodistatofirenze.cultura.gov.it/map/ricerca/ricerca-su-filza/?f=137&d=40&c=",
@@ -72047,6 +72047,10 @@
     {
      "href": "https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=132600",
      "label": "image id 132600"
+    },
+    {
+     "href": "https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=6890",
+     "label": "sibling MAP V 513, image id 6890"
     }
    ],
    "source": "ASF Mediceo avanti il Principato (MAP) images, whole-filza paging pass, Nov 2026",
@@ -72095,7 +72099,8 @@
     "duplicates": "known.py on the shelfmark, 'CXXXVII 40', 'Albertaccio', 'Tornabuoni': only this lead; leads 2320/2321 (CXXXVII 252, 63) are other documents of the filza.",
     "verdict": "open"
    },
-   "repository": "asf"
+   "repository": "asf",
+   "outcome": "attempted, open"
   },
   {
    "id": 2380,
