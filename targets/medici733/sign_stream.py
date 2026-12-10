@@ -42,6 +42,9 @@ def family_index(extended=False, *, latest=False):
             if index.get(exemplar) != exemplar:
                 raise ValueError(f"Unknown exemplar for {retained}")
             index[retained] = exemplar
+        # The upright in the apparent right-terminal bar at r7.10 is on the verso.
+        if index.pop("r7.10") != "r18.14":
+            raise ValueError("Unexpected prior classification of r7.10")
     return index
 
 
@@ -60,6 +63,10 @@ def components(*, latest=False):
 def stream(extended=False, *, latest=False):
     index = family_index(extended, latest=latest)
     absorbed = {row["absorbed"] for row in read("line12-joins.tsv")} if latest else set()
+    if latest:
+        # The apparent box at r7.9 is the reflected v7.22, with no separate recto body.
+        # At v7.20 the reflected cups of r7.11 overlap the same stroke as v7.21.
+        absorbed.update(("r7.9", "v7.20"))
     lines = defaultdict(list)
     for row in read("signs.tsv"):
         if row["surface"] == "candidate":
@@ -70,7 +77,7 @@ def stream(extended=False, *, latest=False):
                 continue
             lines[face, line].append((ref, index.pop(ref, "?")))
     if absorbed:
-        raise ValueError(f"Joined positions outside the foreground ledger: {sorted(absorbed)}")
+        raise ValueError(f"Removed positions outside the foreground ledger: {sorted(absorbed)}")
     if index:
         raise ValueError(f"Assignments outside the foreground ledger: {list(index)}")
     return lines

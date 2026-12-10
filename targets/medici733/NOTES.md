@@ -5,7 +5,9 @@ OpenAI Codex (issue #1664, PR #1688); no reading, no key. Catalogue 2395 stays o
 
 The [working transcription and scan guide](WORKLOG.md) records the extent of the text, the repeated passages and the checks against the opposite surface. The cipher remains open.
 
-The latest comparison identifies a dotted L followed by a zigzag at three places on the two faces. A fourth copy remains probable. [Positions and image check](FOLIO-CHECK.md#a-dotted-l-before-a-zigzag)
+A comparison identifies a dotted L followed by a zigzag at three places on the two faces. A fourth copy remains probable. [Positions and image check](FOLIO-CHECK.md#a-dotted-l-before-a-zigzag)
+
+On line 7 two apparent cipher positions come from ink on the other side of the sheet. The corrected five-sign sequence excludes one strict rotation of alternate spellings. All eleven squared loops have the same following base with four different marks. [Images, tested reading and replay](FOLIO-CHECK.md#the-squared-loop-and-the-right-terminal-bar)
 
 ## Transcription doubts
 
@@ -50,7 +52,7 @@ The [doublet and null comparison](DOUBLETS.md) corrects the two joins on r12, gi
 
 ## Remaining gaps
 
-- the whole cipher of 741r-v (1,108 positions, 290 unclassified) - blocker: not-attempted; no key and no reading yet; the transcription is the first step
+- the whole cipher of 741r-v (1,106 positions, 287 unclassified) - blocker: not-attempted; no key and no reading yet; the transcription is the first step
 - the Galeotto letters of 15 May 1522 with contemporary decipherments (Otto di Pratica, Responsive, filza 25, items 45-46) - blocker: not-attempted; their keys have not been tried on doc. 733
 
 ## Escalation
