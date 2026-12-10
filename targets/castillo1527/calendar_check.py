@@ -1,0 +1,51 @@
+"""Test the proposed landing date with sign values from outside the date clause."""
+from capacity_check import distance, normalize, outside_reading
+from replay import rows
+
+
+# Each tuple represents one day or month. Extra spellings and joined forms
+# check whether common orthographic choices change the closest calendar value.
+DAYS = (
+    ("uno", "un", "primero", "primer"), ("dos",), ("tres",), ("cuatro", "quatro"),
+    ("cinco", "çinco", "cynco", "çinquo"), ("seis", "seys"), ("siete",),
+    ("ocho",), ("nueve",), ("diez",), ("once", "onze"), ("doce", "doze"),
+    ("trece", "treze"), ("catorce", "catorze", "quatorze"), ("quince", "quinze", "quienze"),
+    ("dieciséis", "diez e seis"), ("diecisiete", "diez e siete"),
+    ("dieciocho", "diez e ocho"), ("diecinueve", "diez e nueve"), ("veinte", "veynte"),
+    ("veintiuno", "veinte e uno"), ("veintidós", "veinte e dos"),
+    ("veintitrés", "veinte e tres"), ("veinticuatro", "veinte e quatro"),
+    ("veinticinco", "veinte e cinco"), ("veintiséis", "veinte e seis"),
+    ("veintisiete", "veinte e siete"), ("veintiocho", "veinte e ocho"),
+    ("veintinueve", "veinte e nueve"), ("treinta",), ("treinta e uno", "treinta y uno"),
+)
+MONTHS = (
+    ("enero", "henero"), ("febrero", "hebrero"), ("marzo", "março"),
+    ("abril",), ("mayo", "maio"), ("junio",), ("julio", "jullio"), ("agosto",),
+    ("septiembre", "setiembre"), ("octubre", "otubre"), ("noviembre", "nobiembre"),
+    ("diciembre", "diziembre", "deziembre"),
+)
+
+
+def rank(pattern, calendar):
+    scores = []
+    for forms in calendar:
+        edits = min(distance(pattern, normalize(form.replace(" ", ""))) for form in forms)
+        scores.append((edits, forms[0]))
+    return sorted(scores)
+
+
+def main():
+    signs = [s for line in rows("decipherment.tsv") for s in line["reviewed_groups"].split()]
+    outside = [w for w in rows("word_alignment.tsv") if int(w["last"]) < 60 or int(w["first"]) > 73]
+    day = outside_reading(signs, outside, 62, 66)
+    month = outside_reading(signs, outside, 69, 73)
+    for name, pattern, calendar in (("days", day, DAYS), ("months", month, MONTHS)):
+        scores = rank(pattern, calendar)
+        print(f"{name} with at most two edits:", [(word, cost) for cost, word in scores if cost <= 2])
+        print(f"other {name}:", sum(cost > 2 for cost, _ in scores))
+    for word in ("primero", "quince", "fin", "fines"):
+        print(word, distance(day, word))
+
+
+if __name__ == "__main__":
+    main()
