@@ -1,0 +1,82 @@
+"""Make a side-by-side contact sheet of named signs on the target and opposite faces."""
+import argparse
+import csv
+from pathlib import Path
+
+from PIL import Image, ImageDraw
+
+TABLES = Path(__file__).resolve().parent
+SCANS = {"r": "A0001669.jpg", "v": "A0001670.jpg"}
+# Output coordinates on the chosen face -> input coordinates on the other face.
+# Global registration of this pair of 1272 x 1778 archive JPEGs, including reflection.
+OPPOSITE = {
+    "r": (-1.00036049, -0.01122775, 1236.57600, -0.00994265, 0.99975718, 2.52474),
+    "v": (-0.99952808, -0.01122517, 1236.02077, -0.00994037, 1.00013125, 9.76695),
+}
+
+
+def read_table(name):
+    with (TABLES / name).open(encoding="utf-8") as handle:
+        return list(csv.DictReader(handle, delimiter="\t"))
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("scans", type=Path)
+    parser.add_argument("output", type=Path)
+    parser.add_argument("positions", nargs="*", help="e.g. r7.28 v2.20")
+    group = parser.add_mutually_exclusive_group()
+    group.add_argument("--family", help="exemplar in concordance.tsv, e.g. v2.20")
+    group.add_argument("--passage", help="comparison name in passages.tsv")
+    args = parser.parse_args()
+    positions = list(args.positions)
+    passage_rows = []
+    if args.family:
+        families = {r["exemplar"]: r["checked_positions"].split() for r in read_table("concordance.tsv")}
+        if args.family not in families:
+            parser.error("unknown family: " + args.family)
+        positions.extend(families[args.family])
+    if args.passage:
+        spans = [r for r in read_table("passages.tsv") if r["comparison"] == args.passage]
+        if not spans:
+            parser.error("unknown passage: " + args.passage)
+        for s in spans:
+            row = [s["face"] + s["line"] + "." + str(p)
+                   for p in range(int(s["first_position"]), int(s["last_position"]) + 1)]
+            passage_rows.append(row)
+            positions.extend(row)
+    if not positions:
+        parser.error("supply sign positions, --family or --passage")
+    signs = {r["face"] + r["line"] + "." + r["position"]: r for r in read_table("signs.tsv")}
+    if any(pos not in signs for pos in positions):
+        parser.error("unknown sign position")
+    scans = {}
+    for face, filename in SCANS.items():
+        with Image.open(args.scans / filename) as im:
+            if im.size != (1272, 1778):
+                parser.error("expected the 1272 x 1778 archive scans")
+            scans[face] = im.convert("RGB")
+    registered = {face: scans[other].transform(scans[face].size, Image.Transform.AFFINE,
+                  OPPOSITE[face], resample=Image.Resampling.BILINEAR, fillcolor="white")
+                  for face, other in (("r", "v"), ("v", "r"))}
+    groups = passage_rows if passage_rows and not args.positions else [
+        positions[i:i + 6] for i in range(0, len(positions), 6)]
+    cell_width, cell_height = 126, 356
+    sheet = Image.new("RGB", (cell_width * max(map(len, groups)), 24 + cell_height * len(groups)), "white")
+    draw = ImageDraw.Draw(sheet)
+    draw.text((1, 1), "Upper image shows original. Lower image shows aligned reverse.", fill="black")
+    cells = [(i, j, pos) for i, group in enumerate(groups) for j, pos in enumerate(group)]
+    for row, col, pos in cells:
+        r = signs[pos]
+        face, x, y = r["face"], int(r["x"]), int(r["y"])
+        left, top = cell_width * col, 24 + cell_height * row
+        draw.text((left, top), f"{pos} (x{x})", fill="black")
+        box = (x - 28, y - 39, x + 29, y + 44)
+        for j, source in enumerate((scans[face], registered[face])):
+            thumb = source.crop(box).resize((114, 166))
+            sheet.paste(thumb, (left, top + 17 + 167 * j))
+    sheet.save(args.output)
+
+
+if __name__ == "__main__":
+    main()
