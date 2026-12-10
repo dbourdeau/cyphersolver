@@ -1,0 +1,18 @@
+code	plain	category	witness_count	status	notes
+13	a	letter	4	C	Primary monotonic alphabet (Satellit, General, ladet, allen)
+15	c	letter	2	C	Primary monotonic alphabet (unzertrennlicher, mich)
+17	d	letter	1	C	Primary monotonic alphabet (ladet); fits exact 13+2k progression between c=15 and e=19
+19	e	letter	6	C	Primary monotonic alphabet (unzertrennlicher x2, Satellit, General, ladet, allen, ihren)
+22	g	letter	1	C	Primary monotonic alphabet (General); monotonic between e=19 and h=25
+25	h	letter	3	C	Primary monotonic alphabet (unzertrennlicher, mich, ihren)
+27	i	letter	4	C	Primary monotonic alphabet (unzertrennlicher, Satellit, mich, ihren)
+31	l	letter	6	C	Primary monotonic alphabet (unzertrennlicher, Satellit x2, General, ladet, allen x2)
+33	m	letter	1	C	Primary monotonic alphabet (mich); fits exact 13+2k progression between l=31 and n=35
+35	n	letter	5	C	Primary monotonic alphabet (unzertrennlicher x3, General, allen, ihren)
+43	r	letter	5	C	Primary monotonic alphabet (unzertrennlicher x3, General, ihren)
+44	s	letter	1	C	Primary monotonic alphabet (Satellit); monotonic between r=43 and t=47
+47	t	letter	4	C	Primary monotonic alphabet (unzertrennlicher, Satellit x2, ladet)
+50	u	letter	1	C	Primary monotonic alphabet (unzertrennlicher); monotonic between t=47 and z=57
+57	z	letter	1	C	Primary monotonic alphabet (unzertrennlicher); monotonic top of alphabet above u=50
+79	e	vowel_homophone	2	C	Second homophone for vowel e (unzertrennlich[79]r, Gen[79]ral); +60 above primary 19=e, matching Antal et al. (2023, fn. 9)
+8	NULL	null	1	C	Single-digit parity-breaking null inserted between 15(c) and 25(h) in unzertrennlic[8]her
