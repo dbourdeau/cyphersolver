@@ -49,8 +49,8 @@ def control(plain, size):
             result[pos] = f'{char}/{h}'
     return result
 
-def read_tokens():
-    with (HERE / 'transcription.tsv').open() as f:
+def read_tokens(path):
+    with path.open() as f:
         return [s.lstrip('?') for row in csv.DictReader(f, delimiter='\t')
                 for s in row['signs'].split()]
 
@@ -98,7 +98,10 @@ def main():
     parser.add_argument('mode', choices=['real','control','shuffle'])
     parser.add_argument('--runs', type=int, default=12)
     parser.add_argument('--steps', type=int, default=280000)
-    parser.add_argument('--reviewed-shapes', action='store_true')
+    source = parser.add_mutually_exclusive_group()
+    source.add_argument('--reviewed-shapes', action='store_true')
+    source.add_argument('--transcription', type=Path, default=HERE / 'transcription.tsv',
+                        help='fit the supplied original-format sign transcription')
     parser.add_argument('--all-runs', action='store_true',
                         help='print every restart so individual word readings can be compared')
     parser.add_argument('--corpus', type=Path,
@@ -106,7 +109,7 @@ def main():
     parser.add_argument('--omit-r09-blot', action='store_true',
                         help='test the hypothesis that the overwritten sign at r.9.2 was cancelled')
     args = parser.parse_args()
-    tokens = read_tokens()
+    tokens = read_tokens(args.transcription)
     if args.reviewed_shapes:
         from replay import decode
         tokens = [s for row in decode() for s in row[3].split()]

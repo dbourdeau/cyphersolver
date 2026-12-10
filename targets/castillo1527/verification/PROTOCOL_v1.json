@@ -1,0 +1,16 @@
+{
+  "name": "Castillo 1527, fresh recto-only automatic fit transferred to the entire verso",
+  "manifest": "MANIFEST_v1.sha256",
+  "key": "recto_key_v1.tsv",
+  "holdout": "verso_v1.txt",
+  "lexicon": "../../alcudia1837/verification/lexicon_es_v1.txt",
+  "metric": "lex",
+  "min_word": 4,
+  "min_groups": 2,
+  "threshold": 0.85,
+  "margin": 0.3,
+  "controls": 200,
+  "seed": 12345,
+  "result": "RESULT_v1.json",
+  "design": "Use all 22 recto lines of the original transcription for fitting and all 14 verso lines for measurement. Strip the initial doubt marker from sign labels as in the original solver. Preserve scribal and unknown sign labels. No editorial shape revisions, plaintext letters, word boundaries, whole-letter key or historical parallels are supplied to the fit. Use the original Golden Age Spanish solver with 200 restarts, seeds 0\u2013199, 280000 proposals per start. Take its final best-so-far output on the recto. Lexical coverage of mapped letters uses the existing independent 30520-word Spanish lexicon and the project defaults for threshold, margin and controls. Both faces have previously been studied together. This retrospective split tests generalization of the new automatic fit, not independent confirmation of the published key."
+}
