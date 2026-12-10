@@ -10,6 +10,29 @@ from capacity_check import distance, normalize, pattern_at, sign_evidence
 from replay import rows
 
 
+def opening_word_variants(signs, evidence, vocab):
+    # Four combinations of the disputed digit pairs on the first line.
+    word = signs[2:10]
+    same_length = [w for w in vocab if len(w) == len(word)]
+    if not same_length:
+        print("No eight-letter words for the opening comparison")
+        return
+    for fourth in ("13", "18"):
+        for seventh in ("86", "36"):
+            variant = word.copy()
+            variant[3], variant[6] = fourth, seventh
+            pattern, support = pattern_at(variant, evidence, 1, len(variant))
+            fixed = {w: sum(a != "?" and a != b for a, b in zip(pattern, w))
+                     for w in same_length}
+            best = min(fixed.values())
+            print(f"r.1.6={fourth} r.1.9={seventh}: {pattern}, outside counts {support}")
+            print("  substitutions", best, sorted(w for w, cost in fixed.items() if cost == best))
+            # A greater length difference already costs more than the best fixed-span fit.
+            edits = {w: distance(pattern, w) for w in vocab if abs(len(w) - len(pattern)) <= best}
+            minimum = min(edits.values())
+            print("  edits", minimum, sorted(w for w, cost in edits.items() if cost == minimum))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--corpus", type=Path, help="use the words in this UTF-8 text instead of the project lexicon")
@@ -26,6 +49,13 @@ def main():
     by_start = {int(w["first"]): w for w in words}
 
     outside_opening = sign_evidence(signs, [w for w in words if int(w["first"]) > 44])
+    opening_word_variants(signs, outside_opening, vocab)
+    # Riesgo is the only other word with the 33 seen at r.1.4.
+    without_riesgo = [w for w in words if int(w["first"]) > 44
+                      and not int(w["first"]) <= 262 <= int(w["last"])]
+    variant = signs[2:10]
+    variant[3], variant[6] = "18", "86"
+    print("18/86 without riesgo:", pattern_at(variant, sign_evidence(signs, without_riesgo), 1, 8))
     for start, end in ((28, 31), (32, 35), (33, 36), (37, 44)):
         print("Opening", start, end, pattern_at(signs, outside_opening, start, end))
 
