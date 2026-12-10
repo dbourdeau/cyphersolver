@@ -155,7 +155,7 @@
     },
     {
       "id": "santa-cruz-c51-d179",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "AHNOB, SANTA CRUZ,C.51,D.179 (PARES 12878263, images 7-13)",
       "date": "1 October 1635",
       "year": 1635,
@@ -166,21 +166,21 @@
       "cleartext_in_document": "separate passages",
       "plaintext": {
         "location": [
-          "none"
+          "separate folio"
         ],
-        "source": "Marked undeciphered."
+        "source": "A contemporary clear copy exists: C.51 D.181 in the same PARES unit (12878263, images 17-27, headed \"Copia\"; docket image 28 \"Copia de Carta de su Mg.d para el M.s de Santa Cruz ... Prim.o de Octu.e 1635\"), identified by Craig Vander Galien (PR #1669, 10 Dec 2026) and independently by Brice Dudout (28 Oct 2026, unpublished). PARES lists D.181 as undated. No value of the reading comes from it."
       },
       "length": {
-        "tokens": 3727,
+        "tokens": 4193,
         "unit": "symbols",
         "measured": true,
-        "file": "d179/transcription.txt"
+        "file": "vandergalien/D179/transcription.txt"
       },
       "transcription": {
-        "by": "mixed",
-        "source": "PARES images 7-13 (Michael Brackx)",
+        "by": "llm from images",
+        "source": "PARES images 7-13",
         "image_quality": "good",
-        "notes": "Brackx's transcription (issue #183); token count from the 28 Oct 2026 check, not re-measured; not compared with the images here."
+        "notes": "Craig Vander Galien (PR #1669): images 11-13 transcribed twice, the second blind to every other transcription and to D.181; images 7-10: the project's transcription corrected by one reader, each change reviewed on the image by the other (not blind to D.181). Starts from Brackx's transcription (issue #183) as redone by the project with the sheet (d179/). Token count includes clear passages and line labels (measured 10 Dec 2026)."
       }
     },
     {
@@ -242,6 +242,66 @@
         "image_quality": "good",
         "notes": "Codex transcription and an independent blind Gemini transcription; five disputed signs ruled on the frame by the contributor (vandergalien/5447/TRANSCRIPTION_DOUBTS.md); frame 8 compared with the transcription by eye in round 31."
       }
+    },
+    {
+      "id": "santa-cruz-c51-d156",
+      "read": "not read",
+      "shelfmark": "AHNOB, SANTA CRUZ,C.51,D.156 (PARES 12878189, frames 3-6; address 7)",
+      "date": "11 July 1635",
+      "year": 1635,
+      "country": "Spain",
+      "route": "Madrid -> the Marquis of Santa Cruz",
+      "language": "Spanish",
+      "pages": 4,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Marked undeciphered in the PARES inventory; no clear copy identified."
+      },
+      "length": {
+        "tokens": 1547,
+        "unit": "symbols",
+        "measured": true,
+        "file": "dudout/d156_d164/D156_transcription_pass1.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "PARES images (Brice Dudout, PR #1689)",
+        "image_quality": "good",
+        "notes": "Two blind passes by Claude Opus agents in the contributor's own sign labels (not those of key1635/); token count includes clear passages and line labels (measured 10 Dec 2026). Not compared with the images here."
+      }
+    },
+    {
+      "id": "santa-cruz-c51-d164",
+      "read": "not read",
+      "shelfmark": "AHNOB, SANTA CRUZ,C.51,D.164 (PARES 12878189, frames 24-29; address 30)",
+      "date": "14 August 1635",
+      "year": 1635,
+      "country": "Spain",
+      "route": "Madrid -> the Marquis of Santa Cruz",
+      "language": "Spanish",
+      "pages": 6,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Marked undeciphered in the PARES inventory; no clear copy identified."
+      },
+      "length": {
+        "tokens": 1738,
+        "unit": "symbols",
+        "measured": true,
+        "file": "dudout/d156_d164/D164_transcription_pass1.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "PARES images (Brice Dudout, PR #1689)",
+        "image_quality": "good",
+        "notes": "Two blind passes by Claude Opus agents in the contributor's own sign labels (not those of key1635/); token count includes clear passages and line labels (measured 10 Dec 2026). Not compared with the images here."
+      }
     }
   ],
   "system": {
@@ -276,7 +336,7 @@
   "conditions": {
     "prior_solution": {
       "exists": "partial",
-      "where": "Key: the general cipher system published by J. C. Galende Diaz (1994); the period table in the recipient's papers (C.53 D.1); Brackx's reconstruction (issue #183, Oct 2026). Texts: no earlier reading of the five letters found; the 1500-men fragment of D.215 read in the catalogue vetting of 8 Dec 2026. Brackx's reading of D.194 (brackxm/d194.md, 28 Oct 2026) and his partial reading of D.179 pp. 1-2 (brackxm/d179_reading.md) existed in this repository before the present redo.",
+      "where": "Key: the general cipher system published by J. C. Galende Diaz (1994); the period table in the recipient's papers (C.53 D.1); Brackx's reconstruction (issue #183, Oct 2026). Texts: no earlier reading of the five letters found; the 1500-men fragment of D.215 read in the catalogue vetting of 8 Dec 2026. Brackx's reading of D.194 (brackxm/d194.md, 28 Oct 2026) and his partial reading of D.179 pp. 1-2 (brackxm/d179_reading.md) existed in this repository before the present redo. D.179: a contemporary clear copy, C.51 D.181 (PARES 12878263 images 17-27), identified on 10 Dec 2026 (PR #1669; Brice Dudout had seen it on 28 Oct 2026); the readers of D.179 pp. 1-4 were not blind to it, the second transcription of pp. 5-7 was.",
       "found": "before attempt",
       "used": true
     },
@@ -288,8 +348,8 @@
     ],
     "attack": "key from archive",
     "first_date": "2026-10-28",
-    "last_date": "2026-12-09",
-    "human_role": "Michael Brackx rebuilt a working key from contemporary pairs and transcribed D.179 and D.194 (issue #183). Craig Vander Galien directed the transcription of the period table and the reading of D.157, D.159, D.161, D.170, D.215 by AI agents (Codex, Claude Opus, Gemini) and sent them as issues #1603-#1607; the project checked keys, counts and fitting. He also sent D.201 of the Cardinal-Infante (issue #1624, round 31).",
+    "last_date": "2026-12-10",
+    "human_role": "Michael Brackx rebuilt a working key from contemporary pairs and transcribed D.179 and D.194 (issue #183). Craig Vander Galien directed the transcription of the period table and the reading of D.157, D.159, D.161, D.170, D.215 by AI agents (Codex, Claude Opus, Gemini) and sent them as issues #1603-#1607; the project checked keys, counts and fitting. He also sent D.201 of the Cardinal-Infante (issue #1624, round 31). Round 33: Craig Vander Galien directed the image check of all of D.179 by Codex and Claude (PR #1669); Brice Dudout directed blind Claude Opus transcriptions and a decode of D.156 and D.164 (PR #1689).",
     "models": [
       "OpenAI Codex, Anthropic Claude Opus, Google Gemini, Anthropic Claude (contributor's agents)",
       "Claude Opus 5.5 (project review)"
@@ -392,6 +452,43 @@
       ],
       "what": "Maintainer review (round 31): 533 sheet values of 5447/key.json agree with key1635/sheet_extensions.tsv (0 conflicts); no value cites D.201; every sure word rebuilt from the D values (151 of 151); frame 8 compared with the transcription by eye.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "transcription",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Craig Vander Galien (PR #1669): D.179 checked on PARES 12878263 images 7-13; pp. 5-7 transcribed twice (second blind), pp. 1-4 corrected and reviewed on the image; the looped 1c/Lc sign split into sheet signs (18 Ze = be/ve, 10 le = pe, 8 L + c = no, 3 other); read with sheet and sibling values only: 1476 read of 1532 total cipher words; against the clear copy D.181, 1450 of 1478 counted words agree.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "reading",
+      "technique": [
+        "key matching",
+        "language-model scoring"
+      ],
+      "what": "Brice Dudout (PR #1689): D.156 and D.164 transcribed twice blind (Claude Opus) in his own labels, decoded with the sheet projected through a label map learned on D.179, and cut into words by a lexicon DP segmentation that discards the written word division; 85% of segments are lexicon words agreeing between passes. Not a reading: no reading by sense, translation or reviewed word count; the decode inputs and lexicon are not in the PR.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Brice Dudout (PR #1689): pre-registered (RFC 3161) measure of his sheet projection on D.202 against its clear copy D.203: 0.672 of words against 0.453 for the best of 200 permuted controls; bar 0.85 and +0.30 not met. Checks his transcription and projection only.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "verification",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Maintainer review (round 33): D.179 recounted with d179/tools/count.py (1476/1532, matches); every counted word in word_alignment.tsv equals its mechanical decode; an independent replay from key1635/sheet_extensions.tsv and the sibling key.json files rebuilds 1437 of 1476 counted words directly, the other 39 being sheet operator forms (final-vowel wedges, number and doubling marks, multiword codes); SHA256SUMS verified.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -403,14 +500,15 @@
       "transcription",
       "key extended or corrected"
     ],
-    "fraction_read": 0.93,
+    "fraction_read": 0.967,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "Recounted here 9 Dec 2026: five letters of issues #1603-#1607 635/650 words (words.tsv); D.194 69/71 and D.179 1384/1530 (d179/reading_es.md, d194/reading_es.md, holes bracketed; counted with d179/tools/count.py). Round 31: D.201 151/157 (vandergalien/5447/words.tsv; 146/157 on the raw blind transcription). Total 2239/2408.",
+    "fraction_read_source": "Recounted here 10 Dec 2026 (round 33): five letters of issues #1603-#1607 635/650 words (words.tsv); D.194 69/71 (d194/reading_es.md); D.179 1476/1532 (vandergalien/D179/reading_es.md, PR #1669, counted with d179/tools/count.py; was 1384/1530 in d179/); D.201 151/157 (vandergalien/5447/words.tsv). Total 2331/2410. D.156 and D.164 (PR #1689) are decoded, not read, and are not counted.",
     "verification": [
       "key confirms",
       "contemporary decipherment",
-      "historical consistency"
+      "historical consistency",
+      "independent clear copy"
     ],
     "credits": [
       {
@@ -426,6 +524,20 @@
         "note": "1635 period table transcribed; D.157, D.159, D.161, D.170, D.215 transcribed and read, Spanish readings and English translations (edition github.com/CraigVG/santa-cruz-1632-1634-ciphers, Zenodo 10.5281/zenodo.24999564); D.201 of the Cardinal-Infante (catalogue 5447, issue #1624, round 31) transcribed and read with the sheet",
         "date": "2026-12-09",
         "source": "https://github.com/dbourdeau/cyphersolver/issues/1603 ; https://github.com/dbourdeau/cyphersolver/issues/1624"
+      },
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "note": "D.179 checked on the images, all seven pages (1476/1532), the looped 1c/Lc sign split into sheet signs (Ze, le, L + c), and the clear copy D.181 identified and dated from its docket (PR #1669)",
+        "date": "2026-12-10",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/1669"
+      },
+      {
+        "who": "dudout",
+        "role": "transcription",
+        "note": "D.156 and D.164 transcribed twice blind and decoded with the sheet projected onto his own sign labels (PR #1689); independent confirmation of the Ze/le/L + c split and of D.181 as the clear copy of D.179 (PR #1669 comment)",
+        "date": "2026-12-10",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/1689"
       }
     ],
     "provenance": "contributed",
@@ -528,21 +640,23 @@
       {
         "doc": "santa-cruz-c51-d179",
         "label": "Philip IV to the Marquis of Santa Cruz, Madrid, 1 October 1635 (AHNOB SANTA CRUZ,C.51,D.179)",
-        "transcription": "d179/transcription.txt",
-        "decryption": "d179/decryption.txt",
-        "reading": "d179/reading_es.md",
+        "transcription": "vandergalien/D179/transcription.txt",
+        "decryption": "vandergalien/D179/decryption.txt",
+        "reading": "vandergalien/D179/reading_es.md",
         "language": "es",
-        "state": "read in part",
+        "state": "read",
         "summary": "After the taking of the Lérins islands (Santa Margarita): secure Milan first; with Leganés's 5-6,000 Spaniards enter the Piacentino or harry France through October; fortify and hold the islands with 16 galleys, 6 ships and 2,000 men, try the Hyères islands in winter; Tursi to command the galleys, Pérez de Egea governor of the islands; guard against French fire-ships.",
         "reading_review": {
-          "grade": "B",
-          "by": "Claude Opus 5.5 (maintainer review)",
+          "grade": "A",
+          "by": "Claude Opus 5.5 (maintainer review, round 33)",
           "reader_kind": "model",
-          "date": "2026-12-09",
-          "note": "Coherent letter through page 4 (91-94% per page); holes cluster on pages 5-7 (84-89%), where the transcription is Brackx's, checked on the frames only in part."
+          "date": "2026-12-10",
+          "note": "Pages 1, 6 and 7 read through as Spanish; one coherent letter; 56 holes scattered (24 reader disagreements, 15 clerk's slips, 15 unsettled signs), none longer than a few words. 1476 of 1532 words."
         },
-        "read_share": 0.905,
-        "translation": "d179/translation_en.md"
+        "read_share": 0.963,
+        "translation": "vandergalien/D179/translation_en.md",
+        "cipher_words": 1532,
+        "holes": 56
       },
       {
         "doc": "santa-cruz-c51-d194",
