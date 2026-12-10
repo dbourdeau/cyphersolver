@@ -100,3 +100,30 @@ c. 48 and c. 49r had transcriptions but no entry in `outcome.texts`. `scripts/de
 - c. 48r decodes to Italian runs (*il qual mi ha deto hor basta*, *il cardinale ricercandoli io*, *che pore piu pensioni rispose hora non*) broken by the blot on line A3 and by strings that do not divide (*lcofe*, *socedatomoi*, *bamze lonasiare*).
 
 Both are listed with state `decoded, not read`. Reasons: the digits are one pass from enlarged crops; both pages were in the build set of the key (capilupi1546 NOTES), so the decode is no independent test of it; no second reader. The earlier line "the solver stopped there and called the text too short" is superseded for the system (the key exists), not for the reading. What would make c. 49r a reading: a second transcription from the Estense image (manifest id in the list at the top) and cc. 49v-50, where the passage continues. `documents[].read` for both stays "not read" and `fraction_read` is unchanged.
+
+## 10 Dec 2026, issue #1650 (Jason Alan Merchant): a second transcription of c. 48r and c. 49r, read with the system Y key
+
+From issue #1650 by jasonm-ai, Jason Alan Merchant, filed in round 34. His addendum and the digits are in
+`../capilupi1546/merchant_2188/` (`capilupi1545-NOTES-addendum.md`; lines 48r_* and 49r_* of `transcription_pass1.txt`
+and `transcription_pass2.txt`). Gemini made the second transcription from 1:1 Estense crops. Gemini could see this
+folder's first pass, so the second transcription is not fully independent. Claude Opus 5.5 decoded and counted.
+Both pages were in the key's build set, so neither is a test of the key.
+
+- **c. 49r.** 332 of 337 digits agree with `transcription_c49r.txt`. Four of the five differences fall on digits marked
+  doubtful there, and they give better Italian (*Ferara*, *dolceza*, *del re*). **A seventh line is missing from
+  `transcription_c49r.txt`:** 49r_07 `4970698054754326`, before the clear "L'altro heri protestanti parlorno al imp.e ...".
+  It decodes to `gridisersenoa`, unresolved. So the cipher passage ends in the middle of the page, before clear text,
+  and does not break off at the foot. His reading: "L'ambasciador di Francia ha deto a Ferara che {?l'Imp.} il mandò a
+  dimandare tre dì sono, il tene da due hore ragionando in dolceza, mostrando di voler ad ogni modo pace col re, voler
+  che suo figliuolo pigli la figlia del re, che lo scrivese al re con quali conditioni, non ‹gridisersenoa›". He counts
+  51 words: 50 sure, 1 probable, and 1 unresolved run of about 3 words.
+- **c. 48r.** 293 of 304 digits agree, and the differences cluster at the blot on line A3. Two post-decode corrections
+  (not blind) are applied. He counts about 41 words: 30 sure, 2 probable, 2 restored and about 7 unresolved. The page
+  stays not read.
+- **cc. 49v-50**: the transcriber reports no cipher (49v clear, 50r blank, 50v address). Not checked.
+
+**Checked here:** his 49r_07 line is absent from `transcription_c49r.txt` (six lines, B0-B5). The images were not
+opened, because the Estense host is refused by this session's network proxy. The documents' states are unchanged
+(decoded, not read). These are leads for the blind second reading listed in Remaining gaps. On his count, c. 49r would
+be read in part (50 of about 54 words).
+
