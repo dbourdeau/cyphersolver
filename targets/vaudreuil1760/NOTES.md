@@ -340,7 +340,7 @@ For the cipher itself, f.149v.18–20 gives **419… / 107** (*pe…te*) and f.1
 - f.148v.17 "de b l[..]" (2 groups) after "quinze autres chargés du" - blocker: open-codes; the word is not identified
 - f.149r.7 group 8 is 161, *obstacle*, where *séduisantes* requires *i* (661). The manuscript gives 161. See the April 8 comparison above - blocker: open-codes; a writing slip for 661 fits the sense but stays conjectural.
 - f.149v.17–18 has three intact groups, 79, 494 and 152, separated by a fold loss. The comparison still requires an emendation and a supplied word. Blocker: open-codes.
-- f.150v.20 has 284 (*dessein*) in the phrase provisionally read *point du [?tout]*. At f.150v.23 the clerk wrote 473 (*moyen*) where the reading supplies *[?la]*. At f.151v.19–21 the fold still hides the middle of *su[ppli]e* and the start of *[a]ssurer*.
+- f.150v.20 has 284 (*dessein*) in the phrase provisionally read *point du [?tout]*. At f.150v.23 the clerk wrote 473 (*moyen*) where the reading supplies *[?la]*. At f.151v.19–21 the fold still hides the middle of *su[ppli]e* and the start of *[a]ssurer* - blocker: open-codes for 284 and 473 (cells confirmed, the written groups do not give the words the sense needs); illegible for the f.151v fold (cut by the binding; microfilm only).
 - cat. 1389: eight groups partly lost at the binding, including 47~ in *répo[n]ses* at f.68v.1 (see cat1389/reading_notes.md) - blocker: illegible; a second image showing the cut digits would settle these supplements
 - cat. 1389 f.71v.2: 141 *ob* after *bien*, where the reading proposes *loin* (441) - blocker: open-codes; both working transcriptions give 141
 
