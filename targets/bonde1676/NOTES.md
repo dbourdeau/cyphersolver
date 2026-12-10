@@ -2,6 +2,8 @@
 
 Status: read in part, contributed. No claim of a first reading (see Prior art). A contemporary decipherment of the memorial
 exists in Riksarkivet, Allmänna Fredskongresser vol 31 (found 10 Dec 2026; see "A contemporary decipherment of the memorial").
+A short sister letter in the same volume (Bonde to Bengt Oxenstierna, 28 Jul/7 Aug 1676, `vol31_a001/`) was decoded in full
+with KEY_v10 (12 of 12 words, PR #1779); not pooled.
 
 **Two documents, one key (decided at integration, 12 Nov 2026).** The contributor filed two folders (PR #486 `bonde1676`, the
 French memorial, read with key v3; PR #485 `bonde1677`, a Swedish despatch, read with key v9). v9 is the same number table as
@@ -407,6 +409,18 @@ therigenom salueras"). No holes, no emendations. Shuffled keys 0 of 5,000 and sh
 only; 30 of the 82 numbers carry context values (F, P, Q) and 11 of the 12 read units use one; counting the doubtful figures
 as holes gives 8 of 12 = 66.67%. **Prior art: RISK on content.** Wimarson II pp.176 and 305 summarise the envoys' talks of
 July-August 1676 from their despatches to the King; no decipherment of these figures was found (`vol31_a001/PRIOR_ART.md`).
+
+Integration check (round 36, 11 Dec 2026; by an AI agent for the maintainer, not a person). KEY_v10 md5 f780c0f3 is the file
+on main since 13 Nov 2026 (git), so the key predates the letter. The Sectigo token of 12:38:06 UTC verifies against
+`timestamps/freeze_tx_*/MANIFEST.sha256`, whose sha256 values match `transcription/a001_V31-01.txt`, `FREEZE_a001.txt` and
+`despatches/keys/KEY_v10.tsv`; the decode token (12:39:48 UTC) is later. `scripts/decode_a001.py` re-run with `python3 -I`:
+decryption and ledger byte-identical. `scripts/controls_a001.py` re-run on the four Gutenberg texts of `despatches/controls/CORPUS.txt`
+(downloaded, sha256 as asserted, not committed): output byte-identical to `controls/controls_a001.txt`. Lines 1 and 4 (37 of 82 numbers) compared with the crops `second_transcription/line1.png` and `line4.png`: all
+agree; lines 2 and 3 not compared. Reading reviewed as one coherent Swedish sentence (grade B: unspaced decryption, word
+division in the reading). Counted: 12 read of 12 total cipher words, no holes; profile `outcome.texts` entry state "read".
+The letter is not pooled into the target's fraction_read (71.79%) and does not change the class (read in part). The
+`decode_ledger_controls_*` manifest names a STAMP_LOG.txt that is filed as `covered/STAMP_LOG.txt` (timestamps/README.md);
+recorded in `tools/hash_exceptions.json`.
 
 ## Integration check (12 Nov 2026)
 

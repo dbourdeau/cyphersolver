@@ -368,6 +368,14 @@
    "kind": "never-committed",
    "matches_commit": null,
    "reason": "the hashed version was never committed here: the file differs from the recorded hash in the commit that added both"
+  },
+  {
+   "manifest": "targets/bonde1676/vol31_a001/timestamps/decode_ledger_controls_20261210T123948Z/MANIFEST.sha256",
+   "file": "targets/bonde1676/vol31_a001/timestamps/decode_ledger_controls_20261210T123948Z/STAMP_LOG.txt",
+   "sha256": "65ebe2a701f9eef56666f356cb71b0c72d50a79b1b4689bdf44d40f1ecb10d7d",
+   "kind": "filed-elsewhere",
+   "matches_commit": null,
+   "reason": "the stamped STAMP_LOG.txt (log of an earlier attempt at 12:38:50 UTC that got no token) is filed as covered/STAMP_LOG.txt beside it, which matches the recorded hash; the STAMP_LOG.txt at this path is the log of the 12:39:48 stamp itself (timestamps/README.md, PR #1779)"
   }
  ]
 }
