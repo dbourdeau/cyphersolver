@@ -26,6 +26,11 @@ The count is 143 cipher words inside the brackets with 8 holes, 135 of 143 (0.94
 - 599 is 62/66: `[?778]` is an open code, two words have a supplied ن, and `ك[و>ن]د` is pencil 36 glossed ن.
 
 A word broken at a line end counts as two words. Joined up, the shares fall slightly (483 about 67/71). Both sheets are read in part.
+## HPBK 483 page 2 (gokalpselamet, 11 Dec 2026)
+
+Koç page 482, the second page of 483, carries 3 lines of numerals with the clerk's letters before the signature. The
+codes 568 and 674 on its last line occur nowhere in `transcription_483.txt`, so the page looks untranscribed. See
+`../hpbk1896/gokalpselamet/NOTES.md` section 1. Nothing here is changed.
 
 ## Remaining gaps
 

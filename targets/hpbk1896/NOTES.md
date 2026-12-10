@@ -61,6 +61,16 @@ is too close to the paper tone. About 250 numerals per sheet make hand reading e
 is claimed. The held-out test of 587 and 602 was not run (no table to test). The same-day clear sheets (725, 748, 726, 764,
 1070, 732, 766, 727) were not transcribed. Percent read: system A 0%, system B 0% (the clerk's partial reading on the
 page is not counted as ours).
+## Second pages and a second reader (gokalpselamet, 11 Dec 2026)
+
+`gokalpselamet/NOTES.md` reports two things.
+- **Missing second pages.** Nine two-page telegrams have cipher on their second page, which `frames.tsv` and the
+  transcription do not include: 495 (494, a full grid), 533 (532, a full grid), 1761 (1760), 498, 518, 524, 536, 623,
+  and 483 in `hpbk1901`.
+- **Page 2 of 533 transcribed.** 18 rows, 158 cells, in this folder's digit convention, with the clerk's letters and
+  the unedited output of `impossiblebearclaw/key.tsv`.
+Its second (machine) reading of the 13 front rows of 533 agrees in 105 of 115 cells, once our ٢ is taken as this
+folder's ٣. Nothing here is changed.
 
 ## Remaining gaps
 
@@ -86,6 +96,8 @@ page is not counted as ours).
 - 4 and 2, 6 and 7 in the pale pencil hand (all 25 sheets) - read: as arbitrated between two blind AI passes; checked: decode, image not compared by a person; two blind AI passes were arbitrated
 - 684, 695, 946 and other 3-digit codes read once (HPBK 495) - read: as transcribed; checked: decode, image not compared by a person; unresolved
 - one-digit slips inside words (bare telegrams 527, 546) - read: left as the decode gives, counted as holes, not repaired; checked: decode, image not compared; unresolved
+- riq'a 2/3 (HPBK 533 front, 53 two-digit cells), second reader (gokalpselamet, 11 Dec 2026) - read: 2x where this folder reads 3x in 52 of 53 cells; checked: image (Koç 531 at native size), transcription; the same shapes are read, so only the digit assigned differs; unresolved, which digit the clerk meant (`gokalpselamet/NOTES.md` section 3)
+- 10 cells of HPBK 533 front (L01 c1, L02 c1, L03 c2 and c5, L05 c4, L07 c2, L08 c3 and c4, L12 c6, L13 c6), second reader (gokalpselamet, 11 Dec 2026) - read: 557, 42, 622?, 41, 39?, 694, 188?, 445?, 226, 224 against this folder's 142, 36, 682, 40, 79, 692, 288, 245, 206, 206; checked: image, transcription; L12 c6 and L13 c6 carry different clerk words (`خلافت مظاهره`, `سلطنتسنه`), so one code 206 for both is doubtful; unresolved
 
 ## Contribution: dudout/ (15 Nov 2026), partial
 
