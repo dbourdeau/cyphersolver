@@ -55,6 +55,7 @@ To reproduce the crossed-3 experiment at revision `4f6b0825`, run `python trial.
 - **The initial of Granada.** The preliminary transcription grouped four verso signs under `86`. At v.8.6 and v.11.10 the left member has two closed loops, one above the other, joined at the waist to the small right loop. At v.1.8 and v.13.13 the left member has a long horizontal head and a single lower loop and stands apart from the right member. A separate model reader sorted these four positions by shape without the proposed values or words. At that stage, giving the stacked pair *g* yielded *granada* and *go?rnador*. The other pair keeps *t* in *partido* and *muerte*. The two contextual proposals predate this visual check, so this is a source check rather than a blind decipherment of the names. [Verso, printed p. 252](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=34)
 - **The conjunction before aribados.** At r.17.4 a sloping line enters a rounded double compartment from the left. The *m* in *meses* (r.21.11) has two side-by-side compartments without the projecting bar. A tentative *e* fits the junction and resembles the barred signs at r.1.11, r.10.3 and r.13.4, which have a more upright waist. The source supports separating the two shapes more firmly than it establishes the conjunction’s value.
 - **Two cursive forms.** At r.19.7 and v.10.10 both have a long bar and a descending loop. The verso form extends farther to the right and has an s-like terminal. A reader examining the shapes alone could distinguish the endings but could not confirm the expansions *dicho* or *dichos*. The later comparison below resolves both expansions.
+- **Three verso signs against an independent transcription** (v.8.2, v.12.18, v.14.4) - read: as in the edition (short barred stem *e* in *León*; two-loop `closedEight` *c* in the second *causa*; 15 = *r* in *Hernandes*); checked: image, decode, transcription (the image-only verso reading of PR #1765, which matched the edition's group count on all fourteen lines). The fresh reader did not separate the short stem from the ordinary single stem at v.6.10, gave v.12.18 the same label as the ordinary 8 at v.12.13, and wrote 45 at v.14.4. All three stay open as graphic doubts; the second *causa* rests on its context more than on its shape (see the round 35 review).
 - **Other short signs** (r.4, r.8-9, r.11, v.11, v.14) - read: as marked in the TSV; checked: image (plates), decode; open. Particularly check the r.4 date, r.8–9 *traer por* passage, r.11 vessel capacity, the last cipher groups on v.14, the r.19/v.10 composite, and the blotted region of v.11 *gobernador*. The source images do not resolve all of the graphic or spelling differences. Every local doubt identified at transcription is marked in the TSV. Every editorial restoration is separately marked in the word alignment.
 
 A further model reader compared selected groups without the key or suggested words. At **v.10.15** a diagonal crosses the left half of the top of the 3. It matches the crossed 3 at r.10.4 in *el* and differs from the plain 3 at v.8.12. With the existing value *l*, v.10.11–17 reads **pueblos** in full. The earlier proposed *pueblos* at v.4–5 still gives *suebios*. Its fifth sign closely resembles an ordinary V. The 15 examples of the initial sign group labelled `24` vary in whether the numerals touch. Both separated and joined forms occur in words that require *s*. All eight instances of `kinkTwo` also share the same basic construction, including the signs that would require *c* for *Nicaragua* and *cómo*. [Recto](https://journals.openedition.org/caravelle/docannexe/image/672/img-1.png) · [Verso](https://journals.openedition.org/caravelle/docannexe/image/672/img-2.png)
@@ -170,7 +171,7 @@ The Crown had already given Pedrarias authority to govern Nicaragua on **16 Marc
 - the 26 probable cipher words in `word_alignment.tsv` (opening formula, the freight word after *traer por*, the boat's capacity, the landing date, the first *pueblos*, *gobernador*) - blocker: workable; the sign shapes can be compared on the PARES images (AGI, PATRONATO, 26, R.5, images 365-366), which Brice Dudout read; the frozen recto-to-verso test of a fresh fit failed its bar (10 Dec 2026), so the values still rest on the words they sit in
 - the ending after *que [?lo]* - blocker: illegible; no continuation on the reproduced verso
 - the three conjectural expansions in ordinary cursive (*cristianos*, *Francisco* twice) - blocker: workable; outside the cipher count, a better image may settle them
-- the shape at v.14.4 in the second *Hernandes*. A fresh reader transcribed 45 where the edition has 15; an independent comparison of shuffled crops left this example borderline. [Verso collation](verso_collation/README.md).
+- the shape at v.14.4 in the second *Hernandes* (edition 15 = *r*; a fresh reader transcribed 45 = *t*) - blocker: workable; a shuffled-crop comparison left it borderline, the PARES images (AGI, PATRONATO, 26, R.5, image 366) may settle it. [Verso collation](verso_collation/README.md).
 
 
 The largest continuous uncertainties are the formula at the top, a short expression after *traer por*, the boat's capacity, and the final clause. The probable date and tonnage depend on individual signs still in doubt. The final signs before the signature are a crossed 3 and the two-stemmed barred loop labelled `hashE`. Comparing v.14.14–15 with r.10.4 and v.10.8 supports the literal letters *lo*. The first solver run supplied *no* from a different key. The Spanish now prints *que [?lo]* because the clause breaks off before the grammatical role or word boundary can be confirmed. No continuation appears on the reproduced side. Its whereabouts, if one existed, are unknown.
@@ -571,3 +572,31 @@ Two enclosed spaces appear in the fourth sign of the proposed *cinco* at three c
 ### The missing vowel in the governor’s title
 
 The cipher gives *gobrnador* after *sin* in the report about the towns. With both appearances of the title withheld, its nine letters are supplied by other read words. A printed edition of testimony taken in León in 1537 uses *govrnador* and *governador* on the same page. The shorter form shares the missing vowel. The manuscript behind that edition and the reason for either omission remain open. [Sources and tests of the two least-witnessed letters](verso_collation/README.md#the-governor-in-the-report-about-león-and-granada).
+
+## Maintainers' review (round 35, 10 Dec 2026)
+
+PR #1765 (four commits, minimumnz with OpenAI Codex; closes issue #1764) integrated as submitted, with this fixup.
+
+- Order: issue #1764, carrying the comparison rule, was opened at 20:31:36 UTC on 10 Dec and never edited; the first
+  commit with the reader's file is dated 20:36:26 UTC. The commit date is self-reported, and the reader's blindness
+  (image only, no key or transcription) is the contributor's statement; we cannot check it. The reader TSV matches the
+  SHA-256 given in `verso_collation/README.md`; the edition files `decipherment.tsv` and `key.tsv` are unchanged since
+  the revision the rule names (`ebfd1a96`).
+- `python verso_collation/compare.py` reproduces the figures: 241 groups, line lengths equal on all fourteen lines
+  (line 13 has one extra slash in the raw reading), 97 of 120 held-out signs and 97 of 120 key values agree (80.83%),
+  20 abstentions (17 unseen labels, 3 ties). `calendar_check.py` reproduces the single exact date (5 March at
+  positions 60-73) and the one-edit alternatives; `town_check.py` reproduces *gobrnador* and the four-way tie when the
+  two one-witness words are removed. `replay.py --check` still gives 116/142 cipher words read (81.7%), 26 holes.
+- What it settles: the segmentation of the verso (an independent reader found the same number of groups on every line)
+  and most sign identities. What it does not settle: the key. Every value still comes from the words it sits in, so this
+  is a transcription check, not key evidence from outside the text, and the open-avenues tier still does not apply.
+  The status stays in progress.
+- The second *causa*: the independent reader did not separate v.12.18 from the ordinary 8, and the one-bit printed verso
+  also closes both loops of an ordinary *a* (v.2.16). The graphic split is weaker than it looked in round 34. We keep
+  the word counted (its value is fixed by *a causa de*, read on the recto, and *a* there gives no word), but if it were
+  made a hole the count would be 115/142 (81.0%); nothing in the status depends on it.
+- The calendar search uses a key built from accepted words on this letter, so 5 March is a fit within the reading,
+  not a confirmation of it; the date stays bracketed, as the contributor says.
+- Not checked here: `eight_forms.py` was not rerun (it needs the four plate images); the sajurin.enriquebolanos.org,
+  academia.edu and PARES documents were not opened; the second implementations the PR cites were not rerun.
+
