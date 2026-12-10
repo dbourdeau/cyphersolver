@@ -1,6 +1,6 @@
 # hpbk1896: Hilmi Pasha telegrams, palace to Yemen, 1896-1902 (Koc University HPBK)
 
-Status: in progress (round-36 review, 10 Dec 2026): the System B reading stays read in part (1,091 of 1,662 words on the first pages, 65.6%), but eight of the telegrams have cipher on a second page that was never transcribed (gokalpselamet, PR #1776; see Remaining gaps). The page `docs/hpbk1896.html` stays up and says so.
+Status: in progress (round-36 review, 10 Dec 2026): the System B reading stays read in part (1,091 of 1,662 words on the first pages, 65.6%), but nine of the telegrams (eight from gokalpselamet, PR #1776; 527 from Brice Dudout) have cipher on a second page that is not counted (only page 2 of 533 is transcribed, not yet read; see Remaining gaps). The page `docs/hpbk1896.html` stays up and says so.
 
 Catalogue entries 2646 (system B), 2647 (system A), 2575 and 2577 (pooled, corrected). **System B: read in part (5 Dec 2026,
 contributed by impossiblebearclaw with Gemini agents, PR #1317); system A: not read.** The section "System B, 5 Dec 2026" below
@@ -85,7 +85,7 @@ Review (round 36, 10 Dec 2026): the row counts were checked against `transcripti
 - holdout v1 (interlined) and v3 (siblings) not validated against their bars - blocker: open-codes; both beat 9,999 controls, the key was calibrated on riq'a shapes afterwards
 - HPBK 599 and 483 (System B, cat. 2577) - moved: transcribed and read in part in the sibling folder `targets/hpbk1901` (round 31); 599 carries 3-digit codes not in this table, added there in `key_sysb.tsv` - blocker: open-codes; the open codes of those two sheets are listed in hpbk1901
 - the second pages of eight two-page telegrams (Koç images 494 of 495, 532 of 533, 1760 of 1761, 497 of 498, 517 of 518, 523 of 524, 535 of 536, 622 of 623), and 526 of 527 (Brice Dudout, 10 Dec 2026), not in `frames.tsv`, the transcription or the counts - blocker: workable; the images are public on the Koç IIIF server (refused only to the review session); page 2 of 533 is transcribed in `gokalpselamet/transcription_533_page2.txt` (158 cells) with the unedited key output, and needs only a reading and a count; 495 and 533 carry full grids (17 and 18 rows)
-- System A (cat. 2647, 12 sheets of five-digit groups), a different cipher with its own entry, not attempted and not part of this reading - blocker: no-key-material; no table exists, black glosses on about a third of the groups
+- System A (cat. 2647, 12 sheets of five-digit groups), a different cipher with its own entry, not attempted here; worked in mabeyn1901; not part of this reading - blocker: no-key-material; no table exists, black glosses on about a third of the groups
 
 ## Escalation
 

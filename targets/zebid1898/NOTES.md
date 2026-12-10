@@ -26,7 +26,7 @@ The count is 92 cipher words inside the brackets with 7 holes, so 85 of 92 (0.92
 - `كتشا[?51:ف]اتده` at L06 and `د[?51]رتن` at L11 (51 has no value).
 - `كچه[?15:م]ا` at L13 (15 has no value).
 - `تدا[ب]ير` at L14 (the encipherer left out the ب).
-- `[س>ب]يله` at L05 (`24 95 49 55`) and at L13 (`24 59 49 11`): the key gives `سيله`, which is not a word here; the sense, the translation and the clear copy Y.MTV 185/13 (`بيلرك`, `بيله`) want ب. 24 is س sixteen times on 688 and five times in the glosses of 687, so this is the encipherer's slip (or one sign misread in both transcriptions), not a key value. Until round 36 the two words were counted as read and translated as بيله; they are now marked and counted as holes.
+- `[س>ب]يله` at L05 (`24 95 49 55`) and at L13 (`24 59 49 11`): the key gives `سيله`, which is not a word here; the sense, the translation and the clear copy Y.MTV 185/13 (`بيلرك`, `بيله`) want ب. 24 is س in fourteen other places on 688 (sixteen uses in all, counting these two) and five times in the glosses of 687, so this is the encipherer's slip (or one sign misread in both transcriptions), not a key value. Until round 36 the two words were counted as read and translated as بيله; they are now marked and counted as holes.
 
 A word broken at a line end (`ا|فناي`, `مق|صد` ...) counts as two words, as in the earlier reviews. Joined up, the count is about 72 of 77, so the class does not change.
 
@@ -50,7 +50,7 @@ evidence for words, not for cells. The reading files are left unchanged for the 
 
 - 51 (L06, L11) and 15 (L13) - blocker: no-key-material; neither group occurs on 687, the only glossed page, so the period source gives them no value. The context asks for ف at L06 and م at L13, but under the reversal rule 51 and 15 should be one letter. They may be slips for 91 and 45; that cannot be settled without another glossed sheet in this table. Round 36: the clear copy BOA Y.MTV 185/13 (gokalpselamet, below) supports ث at L11 (`كثرتاً`, the cipher `61 51 22 47 64` = `ك?رتن`), but not at L06: there the cipher as written is `ا|كتشا?اتده`, where ف gives `اكتشافاتده` and ث gives no word; the copy's `تشبثاتده` is one of its rewordings and would need two further cells changed. So the two places still ask for different letters, the copy is not a cell-by-cell source, and no gloss exists.
 - `[خونسج]` (L02, ink `25 27 64 24 12`) - blocker: no-key-material; the five cells are clear on the image, but as written they do not make a word. `25 27 64` can be the suffix `-ichun`, and `24 12` stays unexplained. The cipher carries nothing more. Round 36: the clear copy has `عاجزلرى ايچون بر شرف` here, which confirms `-ichun` and puts `بر` where the cipher has `24 12` (س ج); the cells stay an encipherer's error, so the word stays a hole.
-- `[س>ب]يله` (L05, L13) - blocker: no-key-material; 24 = س is glossed on 687 and used sixteen times on 688, so ب cannot come from the key; the two words are read from the sense and the clear copy only, so they count as holes.
+- `[س>ب]يله` (L05, L13) - blocker: no-key-material; 24 = س is glossed on 687 and used in fourteen other places on 688, so ب cannot come from the key; the two words are read from the sense and the clear copy only, so they count as holes.
 - `تدا[ب]ير` (L14, `47 61 44 95 22`) - blocker: no-key-material; the encipherer dropped the ب, and the word is read from the sense only, so it counts as a hole.
 
 ## Escalation
