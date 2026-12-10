@@ -46,14 +46,14 @@ Ainsi les Anglois étant par eau se rendre en tel lieu [que] le général Amhers
 La manoeuvre que j'ai ordonné à M. D[...] a contenu cette flotte; elle a [...] toujours vis-à-vis d'elle le détachement [...] de cet
 officier, et maintenant qu'il est décidé qu'elle ne (n) veut point aux [t]rois rivières, j'ai laissé [...]
 M. de Longueuil dans cette ville avec [un]e médiocre garnison. Cependant vingt-deux navires anglois ont dépassé Jac[ques]
-Cartier; on annonce qui[n]ze diverses charges du dé[b..] [?] [?] et du reste des troupes de [Lou]isbourg, on prétend qu'elles
+Cartier; on annonce qui[n]ze autres chargés du dé[b..] [?] [?] et du reste des troupes de [Lou]isbourg, on prétend qu'elles
 sont déjà au Cap Rouge. Tout me prouve que les An[g]lois s'attachent à opérer une diversion de nos [forces] quelque foibles
 quelles soient, mais l'objet capital étant de conserver le coeur de la [Colonie?], faisant rapprocher M. [...], je tiens mes forces ré[unies]
 
 ## f.149r
 et prêtes à saisir l'instant favorable de livrer une bataille. Les Anglois ont commencé leur débarquement au nord; ils en usent dans cette
 partie comme au sud: ils font des harangues séduisantes aux Canadiens; ils ont une affectation marquée à leur payer les
-rafraîchissements dont ils ont besoin, en sel, eau de vie et divers articles essentiels dont la Colonie est totalement dénuée.
+rafraîchissements dont ils ont besoin, en sel, eau de vie et autres articles essentiels dont la Colonie est totalement dénuée.
 Ils leur donnent le tout à meilleur compte qu'ils ne l'ont jamais eu [en temps] de paix. Ils se saisissent avec douceur des armes qu'ils ont
 chez eux; ils leur font beaucoup sonner qu'ils sont seuls en état de les secourir dans leur misère, mais ils les préviennent en même temps que
 les maisons, habitations d'où les hommes seront absens seront incendiées. C'est un mal, Monseigneur, auquel je

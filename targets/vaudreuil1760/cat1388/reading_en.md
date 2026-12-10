@@ -5,15 +5,15 @@ Working translation of `reading.md`. `[...]` = supplied from the sense; `[?]` = 
 In the letters I had the honour of writing to you in cipher last autumn I tried to give you as exact an account as I could of the sad situation to which this Colony was reduced. What has followed has only
 too well proved that it was even more critical than I had had the honour of announcing to you: from day to day its extreme want of everything and the most dreadful misery of the settlers have grown; soon there will be no more hope of
 finding resources: the breed of horned cattle, of domestic animals and of horses is almost entirely extinct; there remains, Monseigneur, to several of the better-off inhabitants only the animals of a single plough; the greater
-part of the various inhabitants have none at all. These animals have served to make up for the bread cut from the troops; the people have only four ounces of bread a day, with no other matter to sustain themselves.
-The English are not unaware of it; they hasten to seize so fine an opportunity to invade this Colony. Foodstuffs, munitions of war and every kind of thing are as plentiful with them as we are short of them; the attacks
+part of the other inhabitants have none at all. These animals have served to make up for the bread cut from the troops; the people have only four ounces of bread a day, with no other matter to sustain themselves.
+The English are not unaware of it; they hasten to seize so fine an opportunity to invade this Colony. Foodstuffs, munitions of war and all other things are as plentiful with them as we are short of them; the attacks
 with which they threaten us appear most certain. There is no longer any question of the same forces they employed in the previous campaigns: they are doing more than doubling them; they expect some resistance on our part; they make no secret of it; nor do they make
 a secret that nothing will stand against their obstinacy and their determination.
 
 I have not lost time in setting all the forces of this Colony in motion.
 
 I have had a very exact census made of the three governments. That of Québec will furnish me six thousand three hundred and fifty-six men; that of Montréal five thousand four hundred and fifty-five; that of Trois-Rivières one thousand
-three hundred and thirteen. Even so, nothing will be left but the infirm and those too old to serve; and from the number of militia fit for war one must also deduct the men indispensably needed for the transports and the various needs of the service.
+three hundred and thirteen. Even so, nothing will be left but the infirm and those too old to serve; and from the number of militia fit for war one must also deduct the men indispensably needed for the transports and the other needs of the service.
 
 We have besides the eight battalions of the land troops and the forty companies of the colonial troops, which are not complete.
 
@@ -22,7 +22,7 @@ relieving that quarter had obliged the English to give up the attack; that it ha
 Indians told him the wish they had to go in pursuit of the enemy, nothing was able to make him yield to my views.
 
 2nd, for the defence of the Belle Rivière against an army of about ten thousand men. I had foreseen the fate of Fort Duquesne; M. de Ligneris, having been obliged to reduce his troop in proportion to the subsistence,
-took the wisest course by evacuating, blowing up that fort at the approach of six to seven thousand English, and withdrawing to the post at Machault; he holds there; I have the forces and various reliefs that are near him to support him, but the thing looks very difficult.
+took the wisest course by evacuating, blowing up that fort at the approach of six to seven thousand English, and withdrawing to the post at Machault; he holds there; I have the forces and other relief forces that are near him to support him, but the thing looks very difficult.
 
 3rd, for the defence of Niagara, which is to be besieged by ten thousand men. You have seen that this post and those of the Belle Rivière must help one another and attach themselves above all to the defence of Niagara
 as the principal and most essential key of the upper country.

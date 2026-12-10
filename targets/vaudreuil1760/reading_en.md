@@ -25,12 +25,12 @@ to fear than to undertake.
 So the English, going by water, will meet at the place General Amherst will have appointed for their junction. The movement I ordered
 M. D[...] has contained that fleet; it has always [...] facing it the detachment [...] of that officer, and now that it is decided that
 it will not [go up] to Trois-Rivières, I have left M. de Longueuil in this town with a poor garrison. Meanwhile twenty-two English ships have
-passed Jacques-Cartier; it is announced that fifteen [vessels?] variously laden [?] and the rest of the troops of [Lou]isbourg, it is claimed they are already at
+passed Jacques-Cartier; it is announced that fifteen other [vessels?] laden [?] and the rest of the troops of [Lou]isbourg, it is claimed they are already at
 Cap Rouge. Everything proves to me that the English mean to make a diversion from our [forces], however weak, but the main object being to
 keep the heart of the Colony, I am drawing in M. [...], I keep my forces re[united] and ready to seize the favourable moment to give battle.
 
 The English have begun landing on the north shore; they behave there as on the south: they make seductive speeches to the Canadians; they
-make a marked point of paying them for the refreshments they need, in salt, brandy and various essential articles of which the Colony is
+make a marked point of paying them for the refreshments they need, in salt, brandy and other essential articles of which the Colony is
 quite bare. They give them everything cheaper than they have ever had it in time of peace. They seize the arms the people have, gently;
 they make much of being alone able to relieve their misery, but warn them at the same time that the houses and farms of men who are absent will
 be burnt. It is an evil, Monseigneur, which I cannot remedy. The English, masters of the waters, are always in a position to [...] our
