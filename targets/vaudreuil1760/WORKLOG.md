@@ -40,3 +40,5 @@
 - 10 Dec 2026 — Checked Dudout’s readings at ff.60v, 63v and 66r against the manuscript and both key tables. Adopted 509 and 586 in the transcription and restored 161 = obstacle in the shared key. The August occurrence in séduisantes remains conjectural. Regenerated the April 8 numeric export from the accepted transcription.
 
 - 11 Dec 2026 — Compared all four instances of 65 235 431, checked both faces of ff.147v–148r and revisited Dudout’s proposals. Restored pressans, finira and campagne, and identified the dispatches referred to by les premières. Kept the determiner and the disputed gutter readings bracketed. Eight previously excluded complete groups now give sense.
+
+- 11 Dec 2026 — Rechecked ff.149v–150v in the August manuscript. Proposed [tour]ner and [pre]noient at the two clipped river-detachment groups. The indentation before la plus petite des armées changes which army Vaudreuil compares with his own. The surviving ba-t-ta-n-s supports [com]battans. Marked two more visible groups of uncertain sense and credited the earlier partial readings in NOTES.
