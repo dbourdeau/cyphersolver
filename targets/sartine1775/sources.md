@@ -35,3 +35,21 @@ Inventory: Pascal Even, *Inventaire analytique des archives du consulat de Franc
 
 Printed correspondence checked: Eugène Plantet, *Correspondance des deys d'Alger avec la cour de France*, vol. 2 (1889),
 pp. 320-325 (the Dey's letter of 26 June 1775 and notes; Sartine's dispatch is not printed): https://archive.org/details/EugnePlantetCorrespondanceDesDeysDAlgerTome2
+
+## The 1758 letters (added 10 Dec 2026)
+
+Archives diplomatiques (Nantes), Consulat de France à Alger, 22PO/A/4 (Volume 4 : juillet 1757-1759; 196 images).
+Volume record: https://archivesdiplomatiques.diplomatie.gouv.fr/ark:/14366/6w8j4pb215lx . Image numbers are the viewer's media positions counted from 0 (the same convention as above).
+Only the openings with cipher are listed; all 196 images were paged at thumbnail size for other cipher or a
+decipherment, and none was seen.
+
+| Image | Folios | Link |
+|---|---|---|
+| 77 | f. 72v (left), f. 73r (right): "Duplicata", Versailles 15 May 1758, Moras to Pérou (catalogue 7109) | https://archivesdiplomatiques.diplomatie.gouv.fr/ark:/14366/6w8j4pb215lx/caa5bcaa-5189-42d1-8ae0-cb8b3bf42f5b |
+| 79 | f. 74v (left), f. 75r (right): cipher run 1 begins (faded) | https://archivesdiplomatiques.diplomatie.gouv.fr/ark:/14366/6w8j4pb215lx/fd17bbe2-6abe-482c-b495-81ca695280c7 |
+| 80 | f. 75v (left), f. 76r (right): cipher run 1 | https://archivesdiplomatiques.diplomatie.gouv.fr/ark:/14366/6w8j4pb215lx/5b751cb8-bbb0-4686-8c0b-5eef8daa1884 |
+| 81 | f. 76v (left), f. 77r (right): cipher runs 2 and 3 | https://archivesdiplomatiques.diplomatie.gouv.fr/ark:/14366/6w8j4pb215lx/10027d30-ed7f-4578-ad76-2ceed7c66b9d |
+| 82 | f. 77v (left), f. 78r (right): cipher runs 3 and 4 | https://archivesdiplomatiques.diplomatie.gouv.fr/ark:/14366/6w8j4pb215lx/43d3b3f9-ee6d-4015-8402-fcdef655cb2d |
+| 83 | f. 78v (left): end of run 4, signed Moras; f. 79r (right): "Copie" of the King's letter to the Dey | https://archivesdiplomatiques.diplomatie.gouv.fr/ark:/14366/6w8j4pb215lx/f48ceb13-ef4a-4c14-a928-d6f6e09d47a2 |
+| 93 | f. 89r (right): "Duplicata", Versailles 12 June 1758, Massiac to Pérou (catalogue 7110) | https://archivesdiplomatiques.diplomatie.gouv.fr/ark:/14366/6w8j4pb215lx/cc53d3f9-e8b4-4b6b-b9dd-48a0c85a9168 |
+| 95 | f. 90v (left), f. 91r (right): the 35-group cipher, signed Massiac | https://archivesdiplomatiques.diplomatie.gouv.fr/ark:/14366/6w8j4pb215lx/cd945588-473b-4599-a920-90c8b1263226 |
