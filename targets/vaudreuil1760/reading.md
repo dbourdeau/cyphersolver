@@ -37,17 +37,17 @@ Monseigneur, par la goélette l'Extravagante qui est depuis l'automne dernier da
 M. de Villemont, à qui j'avois accordé l'agrément de vous porter les premières, a été détaché par M. Danjac pour
 me rendre compte de la situation. Cet officier, qui est rempli de zèle, finira [?sa] campagne ici, et je suis bien persuadé qu'il saisira
 toutes les occasions pour se signaler. Nous sommes sans marine ni même rien d'approchant. Les Anglois sont maîtres de nos
-eaux; ils peuvent se porter partout où ils voudront dans le fleuve; leur flotte a actuellement dépassé [le] (se le répété) le lac [Saint-François];
-le passage des alliés qui sont à la sortie de ce lac ne peut être embarrassé. Nous n'avons absolument rien dans la Colonie pour cela:
+eaux; ils peuvent se porter partout où ils voudront dans le fleuve; leur flotte a actuellement dépassé [le] (se le répété) le lac St François;
+le passage des [?alliées] qui sont à la sortie de ce lac ne peut être embarrassé. Nous n'avons absolument rien dans la Colonie pour cela:
 la flûte du Roy la Marie, nos felouques ont plus à craindre qu'à entre[prendre].
 
 ## f.148v (right edge lost)
 Ainsi les Anglois étant par eau se rendre en tel lieu [que] le général Amherst leur aura désigné pour faire leur jonction.
-La manoeuvre que j'ai ordonné à M. D[...] a contenu cette flotte; elle a [...] toujours vis-à-vis d'elle le détachement [...] de cet
-officier, et maintenant qu'il est décidé qu'elle ne (n) veut point aux [t]rois rivières, j'ai laissé [...]
+La manoeuvre que j'ai ordonné à M. D[umas] a contenu cette flotte; elle a [...] toujours vis-à-vis d'elle le détachement [de] cet
+officier, et maintenant qu'il est [dé]cidé qu'elle n'en veut point aux [T]rois Rivières, j'ai lais[sé]
 M. de Longueuil dans cette ville avec [un]e médiocre garnison. Cependant vingt-deux navires anglois ont dépassé Jac[ques]
-Cartier; on annonce qui[n]ze autres chargés du dé[b..] [?] [?] et du reste des troupes de [Lou]isbourg, on prétend qu'elles
-sont déjà au Cap Rouge. Tout me prouve que les An[g]lois s'attachent à opérer une diversion de nos [forces] quelque foibles
+Cartier; on annonce qui[n]ze autres chargés du [...] et du reste des troupes de [Lou]isbourg. On prétend [qu'il]s
+sont déjà au Ca[?p] Rouge. Tout me prouve que les An[g]lois s'attachent à opérer une diversion de nos [forces] quelque foibles
 quelles soient, mais l'objet capital étant de conserver le coeur de la [Colonie?], faisant rapprocher M. [...], je tiens mes forces ré[unies]
 
 ## f.149r
