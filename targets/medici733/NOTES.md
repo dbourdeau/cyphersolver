@@ -1,4 +1,7 @@
-# Medici 733
+# Medici 733: Giulio de' Medici's cipher letter, Florence, 14 May 1522 (MAP filza 137, doc. 733, c. 741; catalogue 2395)
+
+Status: in progress (maintainer review of PR #1688, 10 Dec 2026). Transcription and statistical tests by minimumnz with
+OpenAI Codex (issue #1664, PR #1688); no reading, no key. Catalogue 2395 stays open (claimed by minimumnz, issue #1664).
 
 The [working transcription and scan guide](WORKLOG.md) records the extent of the text, the repeated passages and the checks against the opposite surface. The cipher remains open.
 
@@ -30,3 +33,29 @@ The [line-by-line reading of the surrounding Italian](CLEAR-PASSAGES.md) identif
 The [folio checks](FOLIO-CHECK.md) identify 815 foreground positions. They document the exception to the usual corner before a loop with two ticks below, two copies of a square with a curl, and the upper mark that disqualifies v8.25 from the underline-only bracket family.
 
 The [doublet and null comparison](DOUBLETS.md) corrects the two joins on r12, giving 815 classified positions out of 1,108. The sign stream has no immediate repeats in the 613 fully classified adjacent pairs within a line. Two four-sign passages return to the same form after three steps.
+
+
+## Maintainer review (10 Dec 2026, round 33, PR #1688 / issue #1664)
+
+- Cherry-picked minimumnz's ten commits. What is claimed: a 38-line position-level transcription of 741r (23 cipher lines)
+  and 741v (15), 815 of 1,108 positions classified in 92 shape families, 293 open; a seven-sign repeat across the faces;
+  a fixed-letter Italian trial and a base-and-mark trial, both with controls, neither giving plaintext; the clear Italian
+  around the last block (the cardinal of Sion's request for 1,000 ducats). No reading is claimed, and none is adopted.
+- Not checked in review: the scans (archiviodistatofirenze.cultura.gov.it) and the sign classifications; the scripts were
+  not rerun (several read the scans). `source-images.sha256` names four scans that are not in git; the hash check reports
+  no new mismatch.
+- The dating evidence (14 May 1522) is Andrew Beling's, reviewed in #1577.
+
+## Remaining gaps
+
+- the whole cipher of 741r-v (1,108 positions, 293 unclassified) - blocker: not-attempted; no key and no reading yet; the transcription is the first step
+- the Galeotto letters of 15 May 1522 with contemporary decipherments (Otto di Pratica, Responsive, filza 25, items 45-46) - blocker: not-attempted; their keys have not been tried on doc. 733
+
+## Escalation
+
+- [x] siblings: doc. 734 (Galeotto, known key) used as a control; the 741 bis leaves (clear continuation and dateline) read
+- [x] clear-pages: the clear Italian around the last block transcribed (CLEAR-PASSAGES.md)
+- [ ] known-keys: the Galeotto keys of 15 May 1522 (filza 25) and other Medici keys of 1521-22 not yet tried
+- [ ] print: not searched beyond the inventory and Beling's dating
+- [ ] key-rebuild: open
+- [ ] retry: open
