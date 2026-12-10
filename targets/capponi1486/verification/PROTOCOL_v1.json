@@ -1,0 +1,19 @@
+{
+  "name": "capponi1486 (cat. 2554) H1: gloss-only 1486 key (doc 6 & doc 13) -> untouched bare doc 8 pos_031 L01-L06 (411 tokens)",
+  "manifest": "MANIFEST_v1.sha256",
+  "key": "key_v1.tsv",
+  "holdout": "holdout_v1.txt",
+  "lexicon": "lexicon_it_v1.txt",
+  "metric": "lex",
+  "min_word": 4,
+  "min_groups": 2,
+  "threshold": 0.45,
+  "margin": 0.25,
+  "controls": 200,
+  "seed": 14860622,
+  "result": "RESULT_v1.json",
+  "timestamp": {
+    "rfc3161": "MANIFEST_v1.sha256.tsr"
+  },
+  "_notes": "Key derived strictly from contemporary interlinear glosses of sister letters doc 6 (pos 24-26) and doc 13 (pos 48-49); bare doc 8 pos_031 never decoded prior to freeze. Blind Reader B verbatim transcription with gloss-attested 2-stroke digraphs (S_TO=m, S_OP=h, S_GE=g) collapsed; cross-checked blind against independent Reader A (390/420 = 92.86% agreement after unifying open/closed e-crescent). Calibrated on glossed doc 13 L03+L04+L08 (181 signs: real 0.8413 vs best_ctrl 0.2769, margin +0.5643, z=12.24)."
+}
