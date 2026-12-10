@@ -221,7 +221,7 @@ File: `contributor_kvant/r32_clear_text/clear_text_009L_012L_032R.md` (diplomati
 - 30 10 (00010R, *är*) - read: no gloss over the groups, table ur; checked: image, decode; hole
 - 98 18 6 13 1720 102 (00010R, *upskiuta*) - read: gloss unclear, "ap/upskiuta"; checked: image, decode; hole
 - 39 10 97 (00010R l. 9, *äro*) - read: gloss not legible as a word; checked: image, decode; hole
-- 8 88 (00009R, *Pommern*) - read: gloss "Pommern" plain; checked: image, decode (em), transcription; read
+- 8 88 (00009R, *Pommern*) - read: gloss "Pommern" plain; checked: image, decode (em), transcription; read. On the image the groups after 108 (*i*) look like one four-digit group, 1788, a word code for Pommern, which D splits as 8 88; the word count is the same either way
 - 31 70 99 10 98 75 68 17 73 71 36 (00012L, *huaruthinan*) - read: gloss "huarvthinnan"; checked: image, decode (huaruåhinan); read
 - 70 73 74 68 82 37 and the next word (00009L ll. 1-2, *inthet*, *på*) - read: gloss faint; checked: image, decode (unthet, ph); holes
 
