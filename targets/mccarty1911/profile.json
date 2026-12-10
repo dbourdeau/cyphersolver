@@ -139,6 +139,40 @@
     "from": "Presidio",
     "to": "El Paso"
    }
+  },
+  {
+   "id": "bndm-7105",
+   "read": "not read",
+   "shelfmark": "Biblioteca Nacional de México, Archivo Francisco I. Madero, AMA Ms.M/T.1782, system 000074389 (catalogue 7105)",
+   "date": "29 May 1911",
+   "year": 1911,
+   "country": "Mexico",
+   "route": "Francisco I. Madero (Ciudad Juárez) -> Dr Francisco Vázquez Gómez (Mexico City)",
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the sheet or in the sources checked by the contributor; catalogue 7105 lists it as open. https://repositorio.unam.mx/contenidos/1956",
+    "partial": false
+   },
+   "length": {
+    "tokens": 72,
+    "unit": "letters",
+    "measured": true,
+    "file": "dudout_7105/transcription_7105.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Biblioteca Nacional Digital de México, IIB-UNAM, https://repositorio.unam.mx/contenidos/1956 (screen capture by Brice Dudout, study copy, not redistributed; CC BY-NC-ND 4.0)",
+    "image_quality": "fair",
+    "notes": "Typed telegram; a 32-letter and a 40-letter cipher span; two independent passes agree (PR #1654). Not compared with the image at the review (repositorio.unam.mx refused by the session's proxy)."
+   },
+   "places": {
+    "from": "Ciudad Juarez",
+    "to": "Mexico City"
+   }
   }
  ],
  "system": {
@@ -181,7 +215,7 @@
    "Claude Opus 5.5 (Anthropic) in Claude Code, run by Daniel Jalkut (1695.1-2 and 1695.2-2, PR #831)"
   ],
   "first_date": "2026-11-11",
-  "last_date": "2026-11-21"
+  "last_date": "2026-12-09"
  },
  "solution": [
   {
@@ -270,6 +304,24 @@
    "kind": "access",
    "what": "Integration of PR #831: 1695.1-2 (read from the decipherment of the time) and 1695.2-2 (decoded, not read) filed here (one key, one entry); their files stay in ../duron1911/siblings/ and are referenced; English of 1695.1-2 added as translation_1695-1-2.md. Own decode from key.tsv repeated, equal to the filed lines; scan 21 and the crop of the gloss looked at again.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "key from source",
+   "what": "Brice Dudout (PR #1654, with AI agents): BNDM 7105, Madero to Vázquez Gómez, 29 May 1911, transcribed twice and decoded with the Clave G.A. card as his sheet v12 (chosen by addressee, the card being signed Dr. V.G.), inside a pre-registered measure on six telegrams that failed (0.516 against 0.266). The second span gives subsecretaria fomento; the first acepta ?? o ca?bre?ra. 3 sure of 6 cipher words.",
+   "technique": [
+    "key matching"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Maintainer review (round 32): the contributor's sheet v12 equals key.tsv pair for pair (150 of 150), so 7105 was moved here from targets/madero1911 (one key, one target); own decoder (least-leftover pairing) gives the same output, with KM, G and B left over. Filed as decoded, not read (the first span builds no sentence yet), outside the count.",
+   "technique": [
+    "key matching"
+   ],
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -326,6 +378,13 @@
     "note": "the decipherment of the time of CMXV.17.1695.1-2: the pencil gloss \"Jose Pineda\" on the form and the whole telegram in the typed list CMXV.18.1795.1, entry 113",
     "date": "1911",
     "published": false
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "BNDM 7105 (catalogue 7105): two transcriptions from the UNAM images, the Clave G.A. card applied, partial decoding (3 of 6 cipher words), with AI agents; PR #1654",
+    "date": "2026-12-09",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1654"
    }
   ],
   "gaps": [
@@ -358,12 +417,17 @@
     "item": "1695.2-2: the eight coded groups give only fragments with the card",
     "blocker": "too-short",
     "detail": "42 coded letters; the card gives 'aton' (offset 1) and '...oucsenn?s' (offset 0), where the pencil gloss of the time also stops, and entry 114 of CMXV.18.1795.1, right after 1695.1-2, is blank, so the decipherer of the time did not finish it either; too little text to rebuild what the card does not give"
+   },
+   {
+    "item": "BNDM 7105: the letters KM after acepta and the stray G and B in ca?bre?ra",
+    "blocker": "needs-physical-access",
+    "detail": "two independent transcriptions agree on the letters, so they stand in the typed received copy; only the sender's form would show whether the slip is the sender's or the telegraphist's (as for 1432.1-4); the UNAM image was not opened at the review (proxy)"
    }
   ],
   "notes": "Two telegrams read with the archive's Clave G.A. card; the card was validated beforehand on period decipherments of eight sibling telegrams (A = 0.866, passed). By the README rule (words) 39 of 41 = 95.1% over both, but 1432.1-4 alone is 18 of 20 = 90% (two words repaired by the sense), so the target is read in part; 1561.7-13 is read in full. The card's transcription is the contributor's, checked by no second reader. The three telegrams in the turning grille are on nuevaclave1911, a different cipher with its own page. Added 21 Nov 2026 from PR #831 (Daniel Jalkut): 1695.1-2 of 5 May 1911, read from the decipherment of the time (2 of 2 cipher words), and 1695.2-2, decoded, not read; neither is in the 39 of 41.",
   "fraction_read": 0.951,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Integration count by words (README rule), from reading.md and reading_1561-7-13.md: 41 words, 39 read = 95.1% (1432.1-4 18 of 20 = 90%, GALEANA and GUERRERO restored by the sense; 1561.7-13 21 of 21). The contributor counts 19 of 20 for 1432.1-4. Not in this figure: 1695.1-2 (part 2, read from the decipherment of the time, 2 of 2 cipher words; these counts are of the whole telegrams, that one of cipher words only) and 1695.2-2 (decoded, not read).",
+  "fraction_read_source": "Integration count by words (README rule), from reading.md and reading_1561-7-13.md: 41 words, 39 read = 95.1% (1432.1-4 18 of 20 = 90%, GALEANA and GUERRERO restored by the sense; 1561.7-13 21 of 21). The contributor counts 19 of 20 for 1432.1-4. Not in this figure: 1695.1-2 (part 2, read from the decipherment of the time, 2 of 2 cipher words; these counts are of the whole telegrams, that one of cipher words only) and 1695.2-2 (decoded, not read). Nor BNDM 7105 (29 May 1911, decoded, not read, 3 sure of 6 cipher words; PR #1654).",
   "key_file": "key.tsv",
   "texts": [
    {
@@ -443,6 +507,20 @@
     "state": "decoded, not read",
     "summary": "A telegram from Presidio, 11:31 pm, in garbled clear Spanish about Luque and Mulato, with eight coded groups that the card turns into fragments only ('aton', '...oucsenn?s'), where the pencil decipherment of the time also stops.",
     "note": "The block or section headed CMXV.17.1695.2-2 in the siblings files of PR #831. Entry 114 of CMXV.18.1795.1, right after 1695.1-2, is blank. The transcription was not compared with the image at the review."
+   },
+   {
+    "doc": [
+     "bndm-7105"
+    ],
+    "label": "Telegram of 29 May 1911, Madero to Dr Francisco Vázquez Gómez (BNDM, AMA Ms.M/T.1782; catalogue 7105)",
+    "transcription": "dudout_7105/transcription_7105.txt",
+    "decryption": "dudout_7105/decryption_7105.txt",
+    "reading": "dudout_7105/reading_7105.md",
+    "translation": "dudout_7105/translation_7105.md",
+    "language": "es",
+    "state": "decoded, not read",
+    "summary": "Madero at Ciudad Juárez to Vázquez Gómez in Mexico City: someone does not accept, perhaps Cabrera, for the sub-secretariat; wait for Madero's arrival, and wait likewise for the sub-secretariat of Fomento. 3 sure of 6 cipher words; the first span does not yet build a sentence.",
+    "note": "Moved here from targets/madero1911 in the round-32 review (the contributor's sheet v12 is this card). Not compared with the image at the review."
    }
   ],
   "parts": [
@@ -466,6 +544,13 @@
     "method": "read with known key",
     "extent": "none",
     "basis": "the Clave G.A. card gives only fragments of the eight coded groups, where the pencil gloss of the time also stops (Daniel Jalkut, PR #831)"
+   },
+   {
+    "label": "BNDM 7105 (29 May 1911): decoded, not read",
+    "records": "bndm-7105",
+    "method": "read with known key",
+    "extent": "none",
+    "basis": "the Clave G.A. card gives subsecretaria fomento and acepta ?? o ca?bre?ra (3 sure of 6 cipher words); Brice Dudout, PR #1654"
    }
   ]
  }

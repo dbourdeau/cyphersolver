@@ -36,6 +36,72 @@
     "image_quality": "good",
     "notes": "Contributor's two blind AI readers, 25 differences adjudicated on crops (his record); seven groups corrected here on the image (NOTES, Transcription doubts); the rest not compared group by group here."
    }
+  },
+  {
+   "year": 1704,
+   "country": "Denmark",
+   "language": "de",
+   "cleartext_in_document": "interspersed",
+   "places": {
+    "from": "Kraków",
+    "to": "Copenhagen"
+   },
+   "route": "Thomas Balthasar von Jessen (Cracow) -> Frederick IV (Copenhagen)",
+   "id": "4236",
+   "read": "not read",
+   "shelfmark": "Copenhagen, Rigsarkivet, TKUA Polen B no. 27 (71-27), image set 262319, frames 268-271 (api.rigsarkivet.dk images 49100094-49100097); catalogue 4236",
+   "date": "Cracow, 13 Aug 1704",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "the duplicate of this despatch in image set 261461 (frames 48926766-48926770 left) carries the complete decipherment of the time between the lines (issue #1609); partial glosses of the time on 49100095; not transcribed",
+    "partial": false
+   },
+   "length": {
+    "tokens": 769,
+    "unit": "code groups",
+    "measured": true,
+    "file": "contributor_dudout_4236_4237/measure_out.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "image_quality": "unknown",
+    "notes": "Brice Dudout's two blind AI passes (PR #1649); 769 agreed numeric groups on 49100095-97 (per-image counts in measure_out.txt), plus disputed positions left as holes (72 over both despatches), not checked on the image"
+   }
+  },
+  {
+   "year": 1704,
+   "country": "Denmark",
+   "language": "de",
+   "cleartext_in_document": "interspersed",
+   "places": {
+    "from": "Kraków",
+    "to": "Copenhagen"
+   },
+   "route": "Thomas Balthasar von Jessen (Cracow) -> Frederick IV (Copenhagen)",
+   "id": "4237",
+   "read": "not read",
+   "shelfmark": "Copenhagen, Rigsarkivet, TKUA Polen B no. 27 (71-27), image set 262319, frames 287-289 (images 49100113-49100115); catalogue 4237",
+   "date": "Cracow, 16 Aug 1704",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "the duplicate in image set 261461 (frames 48926770 right-48926772) carries the complete decipherment of the time between the lines (issue #1609; 48926770 seen in round 30); not transcribed",
+    "partial": false
+   },
+   "length": {
+    "tokens": 262,
+    "unit": "code groups",
+    "measured": true,
+    "file": "contributor_dudout_4236_4237/measure_out.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "image_quality": "unknown",
+    "notes": "Brice Dudout's two blind AI passes (PR #1649); mostly clear German, cipher on 49100113 right and 49100114 (262 agreed numeric groups by his per-image count), code 1302 twice on 49100115"
+   }
   }
  ],
  "system": {
@@ -180,6 +246,33 @@
     "key matching"
    ],
    "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "transcription",
+   "what": "Brice Dudout (PR #1649, with Claude agents): 4236 and 4237 transcribed twice blind, without the key; 1,096 agreed positions kept, 72 disputed left as holes; consensus frozen with an RFC 3161 stamp (DigiCert, 9 Dec 2026 20:30:47 GMT) before the key was applied.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "key from source",
+   "what": "Brice Dudout (PR #1649): key_jessen1704.tsv applied unedited: 94.3% of 1,031 agreed numeric groups valued, 972 of 1,103 positions (88%); bigram score -2.555 per character against -2.707 for the best of 200 key shuffles (z +4.9). Not an independent test (the key comes from the duplicates of these despatches), as the contributor states.",
+   "technique": [
+    "key matching"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Maintainer review (round 32): counts recomputed from the consensus and the key (1,031 numeric, 72 disputed, 65 other signs, 59 unvalued groups of 51 codes); the decryption is syllables with holes in almost every line, with no word count, no sentences and no translation, so 4236 and 4237 are filed as decoded, not read, outside the count. The duplicates' decipherment of the time (261461) is the route to a reading; the Rigsarkivet API did not answer this session.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Maintainer review (round 32): Brice Dudout's transcription of the originals of 4236 and 4237 (PR #1649) aligned with Viktor Kvant's transcription of their duplicates in 261461 (issue #1609 follow-up): 4236 791 of 876 positions identical, 51 of 59 disputed positions fall on a duplicate group, 21 other one-to-one differences (mostly 0/3/6/7 digits); 4237 250 of 292 identical, 9 of 13 disputes fall on a duplicate group, 21 other differences, and the duplicate holds about twice as much cipher as the originals file. Not checked on the images.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -214,6 +307,13 @@
     "note": "duplicates with contemporary decipherment found in 261461, 4936 identified as Jessen's enciphered treaty project, key rebuilt from the glosses, transcription and reading, with Google Gemini",
     "date": "2026-12-09",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1609"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "4236 and 4237 (catalogue): two blind transcriptions of the cipher, consensus frozen before decoding, the key applied and measured, with AI agents; decoded, not yet read",
+    "date": "2026-12-09",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1649"
    }
   ],
   "gaps": [
@@ -234,8 +334,8 @@
    },
    {
     "item": "4236 and 4237 (Jessen, 13 and 16 Aug 1704)",
-    "blocker": "not-attempted",
-    "detail": "deciphered in their duplicates in 261461; transcribed by the contributor (round 32), not yet compared with the images or the originals, not written up; catalogue entries not yet closed"
+    "blocker": "workable",
+    "detail": "duplicates transcribed by Viktor Kvant (round 32), originals transcribed and decoded by Brice Dudout (PR #1649); neither compared with the images; not read; catalogue entries not yet closed"
    }
   ],
   "texts": [

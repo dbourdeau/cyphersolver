@@ -30,7 +30,7 @@
     "by": "llm from images",
     "source": "BND native master scans pba-614_0067.jpg to pba-614_0070.jpg (frames.tsv)",
     "image_quality": "good",
-    "notes": "Complete diplomatic transcription of all four pages (ff. 33r-34v, all 7 cipher sections and clear framing text) in transcription_v1.txt and diplomatic_rows.tsv via two isolated zero-context passes (Pass A forward, Pass B reverse) reconciled on 6x crops; no human review yet."
+    "notes": "Complete diplomatic transcription of all four pages (ff. 33r-34v, all 7 cipher sections and clear framing text) in transcription_v1.txt and diplomatic_rows.tsv via two isolated zero-context passes (Pass A forward, Pass B reverse) reconciled on 6x crops; contributor checked BND scans pba-614_0063..0073 directly (outcome.human_check); no independent second reader yet."
    },
    "read": "not read"
   }
@@ -75,10 +75,10 @@
    "order-4 character LM simulated annealer (pt-modern, la-letters) with matched synthetic positive controls",
    "Giuseppe Marino (2023) Hispania 83(274) e036 (Bernardo de Angelis RAH key)"
   ],
-  "sessions": 3,
+  "sessions": 4,
   "first_date": "2026-12-08",
   "last_date": "2026-12-09",
-  "human_role": "impossiblebearclaw ran the tests, transcribed ff. 33r-34v with an LLM from the images, and reported both (issue #1493, PRs #1515, #1611); the project filed and reviewed the reports, re-ran the PR #1611 control script (figures reproduce), and has not checked the transcription against the scans.",
+  "human_role": "impossiblebearclaw ran the tests, transcribed ff. 33r-34v with an LLM from the images, checked BND scans pba-614_0063..0073 (including removal slip 0065-0066 and ff. 33r-34v doubts), and reported the results (issue #1493, PRs #1515, #1611, and post-#1623 follow-up); the project filed and reviewed the reports, re-ran the PR #1611 control script (figures reproduce), and has not checked the transcription against the scans.",
   "models": [
    "Google Gemini"
   ]
@@ -201,6 +201,39 @@
    "kind": "verification",
    "what": "Project review of PR #1611 (round 30). Re-ran reproduce_controls.py --full (39 s): every figure in the PR reproduces exactly (e.g. plain_149 PT 1-to-1 8/20, mean 0.571; decomposed_207 LA 1-to-1 13/20, mean 0.725; homophonic K=89/61 and 9-symbol 0/20); token_streams.tsv reproduces from diplomatic_rows.tsv (149/89, 207/61, 143/9, 84/9). Reading of the controls corrected: the 1-to-1 controls encipher 149/207/143-letter passages with 18-22 cipher types, while the real streams have 89, 61 and 9 types, so they are matched in length only; a 1-to-1 letter substitution of these streams is excluded by cardinality (89 and 61 types are too many, 9 too few), and the 1-to-1 pass rates carry no weight on this document. The cardinality-matched controls (homophonic K=89/61, 9-symbol) recover 0/20: substitution tests on this stream remain underdetermined, no negative result. The bijective search starts from the top-K corpus letters and can never assign a letter outside them (small bias in favour of the controls). Fixes: reproduce_controls.py no longer writes to the repository's data/ folder by default; verify_2261.py no longer freezes NOTES.md and profile.json (maintainer-edited records), keeping the append-only check on solution[:11]. Not checked here (BND host refused by this session's proxy): the 12x crops, the 443-folio CONTEM sweep and the removal slip; frames.tsv labels pba-614_0066 'f. 32v (boundary)' (766x443 px), which does not fit 'ff. 31-32 removed' with the slip on 0065. The Maim / Maim Reverso alignment and the clause references (D -> M02, I B -> G01/G06, E -> L05) check out against diplomatic_rows.tsv; two of the six 'Vide Literam' notes point to symbols that do occur on these pages ('inf in 8': margin 8 of L02/L04; 'O in G e tandem L': margins G of M07 and L of H01), so 'all 6/6 external' is not supported. In the alignment, M06 '+' stands where MR03 has '001', so '+' may be a cipher sign rather than a separator. Outcome unchanged: not solved, attempt open.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "access",
+   "what": "Verified BND scans pba-614_0063..0073 directly (human_check): confirmed 0065 (765x437) and 0066 (766x443) are recto ('Foi retirado um documento / fl. 31-32') and blank verso of the same blue-ruled removal slip (relabelled in frames.tsv), 0063-0064 are f. 30r-30v (French manifesto, 1783), 0071-0072 are f. 35r-35v (Fr. Giacinto di S.ta Teresa, Surat, 28 Jan 1760), and 0073 is f. 36r (Gov. Louet at Mahe = 'a Maij ce 27. juin 1760' to Viceroy Conde da Ega, identifying 'S.r Lute Gor de Maim' in Velloso's certificate).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "hypothesis",
+   "technique": [
+    "repeat/pattern analysis",
+    "key-structure hypothesis"
+   ],
+   "what": "Tested Maim (M01-M09 excl. M07) <-> Maim Reverso (MR01-MR04) symbol-by-symbol transformation (27 == 27 non-zero digit count parity when MR03 '001' is counted: 22 head + 5 tail '2-22-52' = 27 vs 27 baseline / 28 if M04='751', sum 120 vs 121, multiset differs by {1,4} vs {2,2}; M04 visual check confirms horizontal top bar '751' and t-l ligature 'dant lus'; M06 '+' <-> MR03 '001'; MR04 opens with 'Z' = margin of M04) and tested all 4 internal Vide Literam / Prova pointers (F03 'inf in 8 / 142' vs L02/L04/Franca, L05 'B. in Lowas' vs G06/I01/Lx.a, H04 'Prova in O' vs G04/Hispanha/1757, I02 'O in G e tandem L / Dem 3' vs G04/M07/H01/Inglaterra): no deterministic arithmetic or positional rule.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "control",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Updated reproduce_controls.py anneal_sub(bijective=True) to swap across the full corpus alphabet (removing top-K bias) while keeping stdout-by-default. Re-ran 20 PT + 20 LA controls: cardinality-matched homophonic (K=89/61) and 9-symbol compressed recover 0/20 (underdetermined); length-only 1-to-1 pass rates drop as expected (plain_149 PT 5/20 mean 0.460, LA 5/20 mean 0.431; decomposed_207 PT 9/20 mean 0.613, LA 9/20 mean 0.566; nz_digits_143 PT 4/20 mean 0.485, LA 6/20 mean 0.405).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Project review of PR #1637 (round 32). verify_2261.py and reproduce_controls.py --verify pass; reproduce_controls.py --full (30 s) reproduces every figure of the follow-up (plain_149 PT 1-to-1 5/20 mean 0.460, decomposed_207 LA 9/20 mean 0.566, homophonic K=89/61 and 9-symbol 0/20). The full-alphabet bijective swap is correct and lowers the length-only 1-to-1 rates slightly; cardinality-matched controls stay 0/20, substitution tests underdetermined. Removal-slip foliation (0065/0066 recto and blank verso, ff. 31-32) accepted as the contributor's report; Louet of Mahé as 'S.r Lute Gor de Maim' recorded as the contributor's identification; neither seen here (BND refused by the proxy). The 27 == 27 parity rests on choices made after looking (M07 omitted, 001's 1 counted, /51 not 751) and is not evidence of a rule; the Vide Literam / Prova mod-9 tests have no control and many candidate rows. Outcome unchanged: not solved, attempt open.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -214,7 +247,7 @@
   "fraction_read": 0,
   "gaps": [
    {
-    "item": "External codebook or nomenclator key for the 29 indexed clauses (ff. 33r-34v); ff. 31-32 immediately preceding f. 33r were physically removed from PBA. 614",
+    "item": "External codebook or nomenclator key for the 29 indexed clauses (ff. 33r-34v); ff. 31-32 immediately preceding f. 33r were physically removed from PBA. 614 (removal slip on pba-614_0065-0066)",
     "blocker": "no-key-material"
    },
    {
@@ -222,13 +255,9 @@
     "blocker": "needs-physical-access"
    },
    {
-    "item": "Maim / Maim Reverso parallel ('Pro Reverço ad Conversum') and the Prova blocks as levers on the code system (what the reversal does to digits, zeros and syllables)",
-    "blocker": "not-attempted"
-   },
-   {
-    "item": "Second reader check of transcription_v1.txt / diplomatic_rows.tsv against the scans, and of the PBA. 614 sibling sweep and removal slip (frames.tsv labels pba-614_0066 'f. 32v')",
+    "item": "Independent second-reader check of transcription_v1.txt / diplomatic_rows.tsv against the BND scans",
     "blocker": "not-attempted",
-    "detail": "BND image host refused by the review session's proxy"
+    "detail": "Contributor checked pba-614_0063..0073 (human_check), but BND image host is refused by the review session's proxy"
    }
   ],
   "credits": [
@@ -249,6 +278,13 @@
   "provenance": "contributed",
   "verification": [
    "none"
-  ]
+  ],
+  "human_check": {
+   "by": "impossiblebearclaw",
+   "date": "2026-12-09",
+   "passage": "BND scans pba-614_0063 to 0073 (ff. 30r-36r, including removal slip 0065-0066 and ff. 33r-34v)",
+   "result": "confirmed",
+   "note": "Directly inspected BND scans pba-614_0063..0073: confirmed 0065-0066 are recto/blank verso of the blue-ruled removal slip for ff. 31-32, 0063-0064 are f. 30r-30v, 0071-0072 are f. 35r-35v (Surat, 28 Jan 1760), 0073 is f. 36r (Gov. Louet at Mahe, 27 Jun 1760), and verified ff. 33r-34v doubts (M04 751/dant lus ligature, M06 +, MR04 Z, F03 876341502). Contributor's report (PR #1637); whether the inspection was made without AI help is not stated, and the frames were not seen in the round-32 review (BND host refused by the review session's proxy). Not a second reader of the transcription."
+  }
  }
 }

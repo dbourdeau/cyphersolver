@@ -138,11 +138,25 @@
   {
    "date": "2026-10-23",
    "kind": "reading",
-   "technique": ["plaintext matching", "contextual inference"],
+   "technique": [
+    "plaintext matching",
+    "contextual inference"
+   ],
    "what": "Verification 4: wrote texts/R73_reading.md and R73_en.md from Lasry's decryption D3191, word-divided; transcribed the f. 91 clear copy from the DECODE image D1137 and followed it for f. 90r where Lasry's values slip (M.S./N.S. for the copy's N.S./V.S., parlio for darle, 266^ as the syllable chi in chiesa). v2_score 0.769 on explicit holes (plain 0.692), hole rate 0.088; f. 89r stays holed (32 illegible groups, five open codes).",
    "result": "worked"
   },
-  {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 1 of 1 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"}
+  {
+   "date": "2026-10-24",
+   "kind": "verification",
+   "what": "Read bar applied per document (v10): 1 of 1 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "reading",
+   "what": "From issue #1650 (Jason Alan Merchant): R73_reading.md 'de [?secretezza]' corrected to 'dese credenza' (Lasry's letter values d e s e c r e d e n z a after 300^); 866^ = come and 766^ = quando placed from the alignment of R72's parse with its contemporary decipherment (targets/dandini1580), marked [come], [quando] as supplied. Read share 0.885 -> 0.891 (v10_relabel).",
+   "result": "worked"
+  }
  ],
  "outcome": {
   "method": "read from existing decipherment",
@@ -168,7 +182,7 @@
    {
     "item": "nomenclator groups 866^, 466^, 766^, 324^, 300^",
     "blocker": "no-key-material",
-    "detail": "one occurrence each; no clear copy of the f. 89r section; not filled by Lasry"
+    "detail": "one occurrence each; no clear copy of the f. 89r section; not filled by Lasry. 866^ (come) and 766^ (quando) are placed from R72's decipherment (issue #1650) and stay marked as supplied"
    }
   ],
   "grades": "unknown",
@@ -190,6 +204,14 @@
     "role": "key or decipherment used",
     "note": "clear copy of the f. 90r section on f. 91 ('Cifra ... con l're di 8 agosto 80'), used as a check",
     "source": "DECODE R73 attachment D1137"
+   },
+   {
+    "who": "jasonm-ai",
+    "role": "pointer",
+    "note": "Jason Alan Merchant: placed R72 nomenclator groups 766^ = quando and 866^ = come from the clerk's decipherment, and read R73 tokens 349-360 as 'dese credenza' from Lasry's letter values (issue #1650)",
+    "date": "2026-12-09",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1650",
+    "published": false
    }
   ],
   "texts": [
@@ -209,8 +231,8 @@
     "translation": "texts/R73_en.md",
     "language": "it",
     "state": "read in part",
-    "read_share": 0.885,
-    "note": "24 Oct 2026: 88.5% of the words of texts/R73_reading.md read as sense (v2_score explicit holes); coherent sentences but under the 95% read bar, so read in part."
+    "read_share": 0.891,
+    "note": "24 Oct 2026: 88.5% of the words of texts/R73_reading.md read as sense (v2_score explicit holes); coherent sentences but under the 95% read bar, so read in part. 9 Dec 2026 (issue #1650, Jason Alan Merchant): 'de [?secretezza]' replaced by 'dese credenza', which Lasry's letter values give (groups after 300^); 866^ and 766^ placed as [come] and [quando] from R72's contemporary decipherment (same nomenclator), still marked as supplied. Recounted with v10_relabel: 278 words, 34 holes, 0.891."
    }
   ]
  }

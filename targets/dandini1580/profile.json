@@ -152,6 +152,12 @@
    "kind": "control",
    "what": "Transcription benchmark (research/transcription_benchmark, 17-19 Nov 2026): three independent blind passes at reading the digits of R72 from page images, scored against DECODE D1824 (human, single reference). Digit error rate 4.3%, 4.7%, 4.3% (1,059 reference digits); three-pass consensus vote 3.9%.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "reading",
+   "what": "From issue #1650 (Jason Alan Merchant): the parse of decrypt_r72.py decoded with the R72 letter key aligns 'onde <766^> bene [non] fusse vero il fatto <866^> vien detto a V.S.' with the clerk's 'onde quando bene non fusse vero il fatto come vien detto'; 766^ = quando, 866^ = come (the earlier gloss was one place off). Placed, not added to a key file.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -180,6 +186,14 @@
     "note": "frame and nomenclator of his R73 key D3190 used to parse R72 and as fixed plaintext; his letter values do not read R72 (the R72 letter key is a different assignment, rebuilt here)",
     "date": "2020",
     "source": "DECODE R72, DOC_R72_D3190"
+   },
+   {
+    "who": "jasonm-ai",
+    "role": "pointer",
+    "note": "Jason Alan Merchant: placed R72 nomenclator groups 766^ = quando and 866^ = come from the clerk's decipherment, and read R73 tokens 349-360 as 'dese credenza' from Lasry's letter values (issue #1650)",
+    "date": "2026-12-09",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1650",
+    "published": false
    }
   ],
   "fraction_read_method": "measured",

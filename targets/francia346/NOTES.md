@@ -87,6 +87,25 @@ This is the part found without the published key. `check.md` grades it against t
 - The maintainer's comments of 14 November record these values on catalogue 880 as that user's report.
 - This folder does not use these values or that second reading. We make no claim on them, and we did not check them.
 
+## Proposals in issue #1650 (9 Dec 2026, Jason Alan Merchant) - recorded, not adopted
+
+Jason Alan Merchant (@jasonm-ai) offered a partial reading of R5640 (f. 237v, Barberini to Ceva, April 1633) and
+values for open nomenclator codes, graded by his own evidence. Stronger: 99 nel, 494 quando, 457 haver, 718 lettera,
+898 lettere, 448 esser, 330 Sig.r, 130 Pinerolo. Weaker: 458 havendo, 480 onde, 878 heretici, 943 ministri. He
+reports that within each prefix the 4xx values run alphabetically (permutation p about 5e-5), and that a lone 2
+before 6 behaves as a null.
+
+Checked here (maintainer review, round 32), from the issue text only: his line-by-line decryption and full note are
+GitHub attachments, which this session cannot fetch, so the per-token evidence was not seen.
+- The values fit their contexts as quoted, but none is confirmed by a contemporary decipherment. As he says himself,
+  each needs R5626 f. 155, R5630 or R5655 to confirm. They are not entered in any key file here, and the counts
+  above do not change.
+- 458 havendo next to 457 haver runs against strict alphabetical order (havendo < haver). Either the order is
+  approximate or one of the two values is wrong.
+- 26 as a null: `targets/ceva1632/cipher.py` puts every 2x pair, 26 included, in NULLS, while 6 is the word separator.
+  He is right that the two rules conflict for 26. Not resolved here.
+- R5640 stays as it is in the Remaining gaps below; the proposals are a lead for the open-codes gap.
+
 ## Remaining gaps
 
 - 639 three-digit tokens have no value after the second pass (803 after the first) - blocker: no-key-material; the published key and the ledger give no value for these codes.

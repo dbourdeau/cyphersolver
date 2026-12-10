@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "dorffler1682",
-  "title": "Simon Dörffler (Kraków) to King Charles XI of Sweden, 6 December 1682: two pages of a numeric despatch (images 303 and 304, right) read with Dörffler's original key (Riksarkivet 19/100, catalogue 1772)",
+  "title": "Simon Dörffler to King Charles XI of Sweden: the despatch of 6 December 1682 (Kraków, images 303 and 304, right) and the closing page of the despatch of 18 June 1683 (Warsaw, image 386, right), read with Dörffler's original key (Riksarkivet 19/100, catalogue 1772)",
   "documents": [
     {
       "id": "1682-12-06",
@@ -74,6 +74,42 @@
         "image_quality": "good",
         "notes": "27 lines, 352 groups. Two blind AI passes of the whole page agreed on 332 of 352 groups; a third read the 15 disputed lines; the majority text was frozen and hashed before decoding (work/transcription.txt). A fourth blind pass on a wider crop re-read the line starts at the binding. A person read 15 doubted places from crops (work/human.tsv); the other groups were not compared with the image by a person. See VERIFY.md."
       }
+    },
+    {
+      "id": "1683-06-18-p386",
+      "read": "read",
+      "shelfmark": "Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/100 (R0003594), image 386 right (cipher, 19 lines): the closing page of the despatch of Warsaw, 18 June 1683; catalogue 1772",
+      "date": "1683-06-18",
+      "year": 1683,
+      "country": "Poland",
+      "route": "Simon Dörffler (Swedish resident, Warsaw) -> Charles XI",
+      "places": {
+        "from": "Warsaw",
+        "to": "Stockholm"
+      },
+      "language": "German",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "A contemporary Stockholm chancery decipherment above the cipher lines of image 386 right (read loosely by the readers: Clausul, spargiren, Kriegesmacht wieder den, Littower desto leichter, das Geschrey). Not transcribed as a text here; the readers' versions are in work/blind/.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 352,
+        "distinct": 122,
+        "unit": "code groups",
+        "measured": true,
+        "file": "p386/transcription_1683-06-18.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF image R0003594_00386 (full size), right-hand page",
+        "image_quality": "good",
+        "notes": "19 cipher lines, 352 groups. Two AI passes of the whole page agreed on 345 of 352 groups; a third read the five disputed lines; the majority text was frozen and hashed before decoding (work/transcription.txt). Two AI reviewers each read twelve groups from the image on their own (Codex's twelve agree; Gemini withdrew three first-pass differences on a second look). Mike German's one-pass transcription agrees on 343 of 352 groups. Not compared with the image by a person. See VERIFY.md."
+      }
     }
   ],
   "system": {
@@ -117,7 +153,7 @@
   "conditions": {
     "prior_solution": {
       "exists": "in archive",
-      "where": "The contemporary interlinear decipherment above the cipher lines on image 304; the original key (Chifferklaver vol. 3, III:20) is in Riksarkivet and was transcribed by Mike German (Steps Ventures); no printed edition found by the contributor (web searches, not repeated here)",
+      "where": "The contemporary interlinear decipherment above the cipher lines on image 304; the contemporary interlinear decipherment above the cipher on image 386 (despatch of 18 June 1683); the original key (Chifferklaver vol. 3, III:20) is in Riksarkivet and was transcribed by Mike German (Steps Ventures); no printed edition found by the contributor (web searches, not repeated here)",
       "found": "before attempt",
       "used": true
     },
@@ -129,19 +165,22 @@
       "published key"
     ],
     "attack": "key from archive",
-    "human_role": "minimumnz (contributor) directed the AI sessions that transcribed the cipher, applied the key, read and translated the despatch; the 2 Dec 2026 maintainer note in research/dudout_dorffler1773/original_key/README.md named the key as held and the despatches as open for a reading with it.",
+    "human_role": "minimumnz (contributor) directed the AI sessions that transcribed the cipher, applied the key, read and translated the despatch; the 2 Dec 2026 maintainer note in research/dudout_dorffler1773/original_key/README.md named the key as held and the despatches as open for a reading with it. For p386 (PR #1639), Andrew Aymeloglu directed the AI sessions (transcriptions, key application, reading, translation, two independent AI reviews) and chose the family of despatches. He did not compare the transcription with the image.",
     "tools": [
       "decode.py (key application)",
       "IIIF crops of the Riksarkivet images",
       "decode.py (key application, copied from targets/dorffler1682)",
       "work/verify.py (hash, edits, word list and counts)",
       "sign_check.py from aaymeloglu/unsolved-ciphers (crops for a person's check)",
-      "IIIF image from Riksarkivet"
+      "IIIF image from Riksarkivet",
+      "decode.py (key application, copied from targets/dorffler1682, with key_corrections.tsv)"
     ],
     "models": [
       "OpenAI Codex (AI sessions of the contributor minimumnz: transcription, decoding, reading, blind second pass)",
       "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 20) (profile, replay of decode.py, reading review)",
-      "Claude (Claude Code sessions of the contributor: four blind transcription passes, decoding, reading, translation)"
+      "Claude (Claude Code sessions of the contributor: four blind transcription passes, decoding, reading, translation)",
+      "Claude (Claude Code sessions of the contributor: three transcription passes, decoding, reading, translation)",
+      "Codex (OpenAI) and Gemini 4 Neon through Antigravity (independent read-only reviews of the files against the image)"
     ],
     "first_date": "2026-12-06",
     "last_date": "2026-12-09"
@@ -227,13 +266,52 @@
       "kind": "verification",
       "what": "Round-28 maintainer review of PR #1561: p303/work/verify.py passes (hash, edits, word list, counts); image R0003594_00303 viewed at full size (Riksarkivet IIIF): the clerk's interlinear decipherment confirms the probable reader alternatives and [An]; the six slips meet the 14 Nov one-digit rule; the page merged into this target as document 1682-12-06-p303 (same despatch, same key).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "access",
+      "what": "p386 (PR #1639): Page chosen from Mike German's list of the coded pages of 19/100-103; image R0003594_00386 fetched at full size from the Riksarkivet IIIF service.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "transcription",
+      "what": "p386 (PR #1639): Two AI passes of the page (345 of 352 groups alike), a third on the five disputed lines; majority rule fixed beforehand; text frozen and hashed before any decoding.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "key from source",
+      "what": "p386 (PR #1639): Mike German's transcription of the original key (key.tsv, as in targets/dorffler1682) applied by decode.py to the 352 groups, with two values exchanged (key_corrections.tsv: 223 wie, 225 wir; grounds in NOTES.md).",
+      "technique": [
+        "key matching"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "reading",
+      "what": "p386 (PR #1639): German reading and English translation: the advice to bring Swedish troops through Lithuania on the pretext of helping Poland against the Turk and then turn them towards Prussia. 123 cipher words: 114 as the key gives them, 4 with a one-digit slip inside a word, 5 holes.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "what": "p386 (PR #1639): Two independent AI reviews (Codex; Gemini 4 Neon through Antigravity) of the files against the image: twelve groups read independently by each (Codex's agree; Gemini withdrew three first-pass differences); two words moved to holes; the 223/225 exchange found and then checked against every use of the two codes in Mike German's transcription of the four volumes.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "what": "Round-32 maintainer review of PR #1639: p386/work/verify.py passes and p386/decode.py reproduces its decryption; image R0003594_00386 viewed at full size (Riksarkivet IIIF); the 223/225 exchange checked against every 223 and 225 in Mike German's transcription of 19/100-103 (p5_lines.jsonl: 223 under wie/wieder, 225 under wird/Wir, no counterexample) and against the rebuilt tables C04-C06 (research/dudout_dorffler1773: 223 wi, 225 wir, built from the contemporary decryptions without the key); accepted as key_corrections.tsv at the folder level (decode.py of this folder and of dorffler1689 apply it; no 223 or 225 occurs in images 303 and 304). Recount 118 of 123 (0.959): the page is read. Filed as dorffler1683p386 and merged here as document 1683-06-18-p386 (one key, one folder; same volume and catalogue entry).",
+      "result": "worked"
     }
   ],
   "outcome": {
     "class": "read",
     "key": "recovered",
     "method": "read with known key",
-    "method_basis": "Dörffler's original key (Riksarkivet Chifferklaver vol. 3, III:20), transcribed by Mike German and held here since 2 Dec 2026, applied to a new transcription of the cipher on image 304; the key was already recorded against catalogue 1772 (vetting.key_held). The same key, unchanged, reads the right page of image 303 (PR #1561).",
+    "method_basis": "Dörffler's original key (Riksarkivet Chifferklaver vol. 3, III:20), transcribed by Mike German and held here since 2 Dec 2026, applied to a new transcription of the cipher on image 304; the key was already recorded against catalogue 1772 (vetting.key_held). The same key, unchanged, reads the right page of image 303 (PR #1561). Round 32: the same key, with 223 and 225 exchanged (key_corrections.tsv, 223 wie, 225 wir; alphabetical order, use under the clerk's glosses, and the rebuilt tables C04-C06), reads the closing page of the despatch of 18 June 1683 (image 386 right, PR #1639).",
     "first_break": false,
     "contribution": [
       "transcription"
@@ -271,6 +349,14 @@
         "note": "image 303 right: transcription (352 groups, four blind AI passes), decipherment with the original key, German reading and English translation; worked with Claude; a person's check of 15 doubted places (PR #1561)",
         "date": "2026-12-09",
         "source": "https://github.com/aaymeloglu/unsolved-ciphers/tree/main/dorffler-1682",
+        "published": true
+      },
+      {
+        "who": "aymeloglu",
+        "role": "solution",
+        "note": "transcription of image 386 right (352 groups, three AI passes), decipherment with the original key, the exchange of 223 and 225, German reading and English translation; worked with Claude, reviewed by Codex and Gemini (PR #1639, image 386 right, merged here as p386/)",
+        "date": "2026-12-09",
+        "source": "https://github.com/aaymeloglu/unsolved-ciphers/tree/main/dorffler-1683",
         "published": true
       }
     ],
@@ -319,13 +405,50 @@
           "independent": true,
           "note": "Read p303/reading_1682-12-06.md as German sentences against p303/decryption_1682-12-06.txt: it construes throughout (an seinen Orth gestellet seyn lasse; Zierowsky's secret treaty talks; Oxenstierna's report from Vienna; the triple alliance given out freely and openly; Sébeville alarmed). Checked against image R0003594_00303 at full size: the clerk's interlinear line has an seinen ohrt gestellet seyn lasse, nichts suche noch verlange, secrete, eine triple alliance ... und Pohlen geschlossen und so weit als klar und richtig wäre, which confirms the probable readings and gives seyn, und, weit at three of the six holes. Six scattered holes; 116/122 = 0.951."
         }
+      },
+      {
+        "doc": "1683-06-18-p386",
+        "label": "18 June 1683, the closing page of the despatch, cipher on image 386 right (19 lines)",
+        "transcription": "p386/transcription_1683-06-18.txt",
+        "decryption": "p386/decryption_1683-06-18.txt",
+        "reading": "p386/reading_1683-06-18.md",
+        "translation": "p386/translation_1683-06-18.md",
+        "language": "de",
+        "state": "read",
+        "summary": "Sapieha has signed with a clause refusing Swedish troops passage through Lithuania. Dörffler reports advice that Charles XI give out he is coming to Poland's help against the Turk, so that the King of Poland can bring the Lithuanians to allow the march; once in Poland the troops would be said to have to turn back against Brandenburg and Denmark, and under that pretext the expedition to Prussia could go forward.",
+        "read_share": 0.959,
+        "cipher_words": 123,
+        "holes": 5,
+        "note": "Counted over work/words.txt (E. K. Mt. as three words, clear words left out): 114 cipher words as the key gives them with 223 wie and 225 wir (key_corrections.tsv), 4 that read only with one digit changed inside a word (Clausul, Littawer, Geschrey, dem, bracketed in the reading), 5 holes (ttausche, dortern, spargire, sake, and ta, where 231 ein would be a whole-word slip). With key.tsv as transcribed (before round 32), wieder (three times) and wie do not read: 114 of 123 (0.927), read in part. Filed by the contributor as its own folder (PR #1639); merged into dorffler1682 in the round-32 review as document 1683-06-18-p386 (same key; the folder's files in p386/).",
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 32)",
+          "date": "2026-12-09",
+          "reader_kind": "model",
+          "note": "Read the German of p386/reading_1683-06-18.md as sentences against the decryption (key.tsv with key_corrections.tsv) and the translation: it construes throughout (Sapieha's clause, the pretext of help against the Turk, the march through Lithuania, the turn against Brandenburg and Denmark, the expedition to Prussia). Image R0003594_00386 viewed at full size (Riksarkivet IIIF, 3840 x 2744): the clerk's interlinear line agrees where checked (Littowsche Stallmeister Sapieha sich mit dieser clausul; Littower desto leichter; das Geschrey; wie der König gesinnet sey, the last confirming 223 wie in cipher); the slip groups 193 (R11) and 47 (R16) are as transcribed on the image, 130/170 (R02) cannot be told on the image and counts either way. Recounted from the reading: 123 cipher words, 5 holes, 4 one-digit slips counted as read, 118/123 = 0.959."
+        }
       }
     ],
-    "key_file": "key.tsv",
-    "notes": "PR #1439 (minimumnz), catalogue 1772 is a whole volume (19/100, 1680-1683): this reads one despatch of it. Image 303 right (the page before, same despatch) added in round 28 from PR #1561 (Andrew Aymeloglu), filed by the contributor as dorffler1682p303 and merged here.",
-    "fraction_read": 0.9722,
+    "key_file": [
+      "key.tsv",
+      "key_corrections.tsv"
+    ],
+    "notes": "PR #1439 (minimumnz), catalogue 1772 is a whole volume (19/100, 1680-1683): this reads one despatch of it. Image 303 right (the page before, same despatch) added in round 28 from PR #1561 (Andrew Aymeloglu), filed by the contributor as dorffler1682p303 and merged here. Image 386 right (closing page of the despatch of 18 June 1683, a different despatch in the same volume and key) added in round 32 from PR #1639 (Andrew Aymeloglu), filed as dorffler1683p386 and merged here; key_corrections.tsv (223 wie, 225 wir) accepted in the same review.",
+    "fraction_read": 0.9676,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "Both pages of the despatch of 6 Dec 1682 read here: image 304 right (reading_1682-12-06.md, 94 cipher words, none a hole) and image 303 right (p303/reading_1682-12-06.md, 122 cipher words, 6 holes, 6 one-digit slips counted as read under the 14 Nov rule; p303/work/counts.json): 210/216 = 0.9722."
+    "fraction_read_source": "Three pages read here: image 304 right (reading_1682-12-06.md, 94 cipher words, none a hole), image 303 right (p303/reading_1682-12-06.md, 122 cipher words, 6 holes, 6 one-digit slips counted as read) and image 386 right (p386/reading_1683-06-18.md, 123 cipher words, 5 holes, 4 one-digit slips counted as read, with key_corrections.tsv): 328/339 = 0.9676.",
+    "gaps": [
+      {
+        "item": "[p386] five words that do not read as written (ttausche, dortern, spargire, sake, ta)",
+        "blocker": "no-key-material",
+        "detail": "ttausche, dortern and spargire have sure digits and lack or add a letter (Dörffler's own enciphering; the key gives the surviving letters, the rest would be supplied from sense); sake (R12) and ta (R14, 131 where the clerk has das and 231 ein would be a whole-word slip) are doubtful digits that give no word either way"
+      },
+      {
+        "item": "[p386] the exchange of 223 and 225 against the key sheet",
+        "blocker": "needs-physical-access",
+        "detail": "inferred from alphabetical order and use; no image of the key is held here"
+      }
+    ]
   }
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "dorffler1689",
-  "title": "Simon Dörffler (Warsaw) to King Charles XI of Sweden, 17 May 1689: the Marienburg treasury despatch, read with Dörffler's original key (Riksarkivet 19/102, catalogue 1773)",
+  "title": "Simon Dörffler (Warsaw) to King Charles XI of Sweden: the despatches of 17 May 1689 (the Marienburg treasury) and 22 July 1689 (Brandenburg, Ducal Prussia and the Altona settlement), read with Dörffler's original key (Riksarkivet 19/102, catalogue 1773)",
   "documents": [
     {
       "id": "1689-05-17",
@@ -11,10 +11,6 @@
       "year": 1689,
       "country": "Poland",
       "route": "Simon Dörffler (Swedish resident, Warsaw) -> Charles XI",
-      "places": {
-        "from": "Warsaw",
-        "to": "Stockholm"
-      },
       "places": {
         "from": "Warsaw",
         "to": "Stockholm"
@@ -41,6 +37,42 @@
         "source": "Riksarkivet IIIF images R0003596_00502 and 00503 (high-resolution crops, tight zooms)",
         "image_quality": "good",
         "notes": "24 numeric lines; seven groups at the 503 gutter are clipped and marked ~. Digits checked by the maintainer review on 502 R02 only by eye at 1800 px (agree). Not compared with the images by a person. A second blind pass by a separate AI session reproduced all 24 lines; one difference, R09 18 or 16 in the doubtful verb after Schatz."
+      }
+    },
+    {
+      "id": "1689-07-22-p540",
+      "read": "read in part",
+      "shelfmark": "Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/102 (R0003596), image 540 right (16 cipher lines) and image 541 left (9 cipher lines): all the cipher of the despatch of Warsaw, 22 July 1689; catalogue 1773",
+      "date": "1689-07-22",
+      "year": 1689,
+      "country": "Poland",
+      "route": "Simon Dörffler (Swedish resident, Warsaw) -> Charles XI",
+      "places": {
+        "from": "Warsaw",
+        "to": "Stockholm"
+      },
+      "language": "German",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "A contemporary Stockholm chancery decipherment above the cipher lines of images 540 right and 541 left. Not transcribed as a text here; the readers' loose versions are in work/blind/.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 340,
+        "distinct": 128,
+        "unit": "code groups",
+        "measured": true,
+        "file": "p540/transcription_1689-07-22.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF images R0003596_00540 (right-hand page) and R0003596_00541 (left-hand page), full size",
+        "image_quality": "good",
+        "notes": "25 cipher lines, 340 groups. Two AI passes of both pages agreed on 332 of 340 groups; a third read the six disputed lines; the majority text was frozen and hashed before decoding (work/transcription.txt). The last group of L02 has a digit in the binding fold. Mike German's one-pass transcription agrees on 330 of 340 groups. Not compared with the images by a person. See VERIFY.md."
       }
     }
   ],
@@ -97,17 +129,22 @@
       "published key"
     ],
     "attack": "key from archive",
-    "human_role": "minimumnz (contributor) directed the AI sessions that transcribed the cipher, applied the key, read and translated the despatch; the 2 Dec 2026 maintainer note in research/dudout_dorffler1773/original_key/README.md named the key as held and the despatches as open for a reading with it.",
+    "human_role": "minimumnz (contributor) directed the AI sessions that transcribed the cipher, applied the key, read and translated the despatch; the 2 Dec 2026 maintainer note in research/dudout_dorffler1773/original_key/README.md named the key as held and the despatches as open for a reading with it. For p540 (PR #1640), Andrew Aymeloglu directed the AI sessions (transcriptions, key application, reading, translation, two independent AI reviews) and chose the family of despatches. He did not compare the transcription with the images.",
     "tools": [
       "decode.py (key application)",
-      "IIIF crops of the Riksarkivet images"
+      "IIIF crops of the Riksarkivet images",
+      "decode.py (key application, copied from targets/dorffler1682, with key_corrections.tsv)",
+      "work/verify.py (hash, edits, word list and counts)",
+      "IIIF images from Riksarkivet"
     ],
     "models": [
       "OpenAI Codex (AI sessions of the contributor minimumnz: transcription, decoding, reading, blind second pass)",
-      "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 20) (profile, replay of decode.py, reading review)"
+      "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 20) (profile, replay of decode.py, reading review)",
+      "Claude (Claude Code sessions of the contributor: three transcription passes, decoding, reading, translation)",
+      "Codex (OpenAI) and Gemini 4 Neon through Antigravity (independent read-only reviews of the files against the images)"
     ],
     "first_date": "2026-12-07",
-    "last_date": "2026-12-07"
+    "last_date": "2026-12-09"
   },
   "solution": [
     {
@@ -151,13 +188,52 @@
         "key matching"
       ],
       "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "access",
+      "what": "p540 (PR #1640): Despatch chosen from Mike German's list of the coded pages of 19/100-103 because all its cipher is on two pages; images R0003596_00540 and 00541 fetched at full size from the Riksarkivet IIIF service.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "transcription",
+      "what": "p540 (PR #1640): Two AI passes of both pages (332 of 340 groups alike), a third on the six disputed lines; majority rule fixed beforehand; text frozen and hashed before any decoding.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "key from source",
+      "what": "p540 (PR #1640): Mike German's transcription of the original key (key.tsv, as in targets/dorffler1682) applied by decode.py to the 340 groups, with two values exchanged (key_corrections.tsv: 223 wie, 225 wir; grounds in NOTES.md).",
+      "technique": [
+        "key matching"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "reading",
+      "what": "p540 (PR #1640): German reading and English translation: Dörffler is to go carefully in what touches Brandenburg at the Polish court; distrust over Brandenburg's conduct in the Holstein affair is lifted by the treaty of Altona. 121 cipher words: 105 as the key gives them, 8 with a one-digit slip inside a word, 8 holes.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "what": "p540 (PR #1640): Two independent AI reviews (Codex; Gemini 4 Neon through Antigravity) of the files against the images: one slip withdrawn, the Holstein hole recognised as a digit in the binding fold.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "what": "Round-32 maintainer review of PR #1640: p540/work/verify.py passes and p540/decode.py reproduces its decryption; images R0003596_00540 and 00541 viewed at full size (the L02 fold digit not readable); recount 113 of 121 (0.934), read in part, every hole blocked from outside (Dörffler's own enciphering errors, whole-word groups one digit off, a digit in the fold). key_corrections.tsv (223 wie, 225 wir) accepted at the folder level: 17 May R02 225.17 now gives wird as written (count unchanged). Filed as dorffler1689p540 and merged here as document 1689-07-22-p540 (one key, one folder; same volume and catalogue entry).",
+      "result": "worked"
     }
   ],
   "outcome": {
     "class": "read in part",
     "key": "recovered",
     "method": "read with known key",
-    "method_basis": "Dörffler's original key (Riksarkivet Chifferklaver vol. 3, III:20), transcribed by Mike German and held here since 2 Dec 2026, applied to a new transcription of the cipher on images 502-503; the key was already recorded against catalogue 1773 (vetting.key_held).",
+    "method_basis": "Dörffler's original key (Riksarkivet Chifferklaver vol. 3, III:20), transcribed by Mike German and held here since 2 Dec 2026, applied to a new transcription of the cipher on images 502-503; the key was already recorded against catalogue 1773 (vetting.key_held). Round 32: the same key, with 223 and 225 exchanged (key_corrections.tsv), reads the despatch of 22 July 1689 (images 540 right and 541 left, PR #1640); the exchange makes R02 225.17 of 17 May read wird as written.",
     "first_break": false,
     "contribution": [
       "transcription"
@@ -184,10 +260,18 @@
       {
         "who": "minimumnz",
         "role": "solution",
-        "note": "transcription of images 502-503 (24 lines), decipherment with the original key, the eight encipherer slips, German reading and English translation, with an independent blind second transcription; worked with OpenAI Codex, no person checked the transcription",
+        "note": "transcription of images 502-503 (24 lines), decipherment with the original key, the seven encipherer slips (an eighth, R02, withdrawn in round 32 when 223 and 225 were found exchanged), German reading and English translation, with an independent blind second transcription; worked with OpenAI Codex, no person checked the transcription",
         "date": "2026-12-07",
         "source": "https://github.com/dbourdeau/cyphersolver/pull/1438",
         "published": false
+      },
+      {
+        "who": "aymeloglu",
+        "role": "solution",
+        "note": "transcription of images 540 right and 541 left (340 groups, three AI passes), decipherment with the original key, German reading and English translation; worked with Claude, reviewed by Codex and Gemini (PR #1640, images 540 right and 541 left, merged here as p540/)",
+        "date": "2026-12-09",
+        "source": "https://github.com/aaymeloglu/unsolved-ciphers/tree/main/dorffler-1689",
+        "published": true
       }
     ],
     "gaps": [
@@ -205,6 +289,21 @@
         "item": "the verb after Schatz on R09 (qwact or qwaet; [?bewacht] or [bewart?])",
         "blocker": "illegible",
         "detail": "the Stockholm clerk left dashes there too; the two blind passes differ on one digit"
+      },
+      {
+        "item": "[p540] five words garbled in the cipher itself (zwischenst, letxrn, minirte, tgctaten, gehodan)",
+        "blocker": "no-key-material",
+        "detail": "the digits are agreed by all passes and no one-digit change gives the word: Dörffler's own enciphering errors (two digits exchanged, a digit dropped); the key gives the surviving letters, the rest is supplied from sense and the clerk's line"
+      },
+      {
+        "item": "[p540] two whole-word groups one digit from the word wanted (123 for 223 wie, 117 for 317 König)",
+        "blocker": "no-key-material",
+        "detail": "the ink has 123 and 117 (Mike German's transcription agrees); the one-digit rule does not take a group that stands for a whole word"
+      },
+      {
+        "item": "[p540] the last group of L02 (31 and a digit in the fold; 314 is Holstein)",
+        "blocker": "needs-physical-access",
+        "detail": "the digit is hidden in the binding fold of the scan"
       }
     ],
     "texts": [
@@ -217,11 +316,11 @@
         "translation": "translation_1689-05-17.md",
         "language": "de",
         "state": "read in part",
-        "summary": "Court talk in Warsaw that King John III Sobieski and Queen Marie Casimire have quarrelled over the treasury at Marienburg, up to 300,000 thalers allegedly diverted by the Queen through a bribed guard who fled; the steward Ehrenhard's grain sales lost over 70,000 gulden; the Queen is expected to spend some of it at the sejmiki.",
+        "summary": "Court talk in Warsaw that the King and Queen (taken by the contributor to be John III Sobieski and Marie Casimire; the passage names neither) have quarrelled over the treasury at Marienburg, up to 300,000 thalers allegedly diverted by the Queen through a bribed officer who fled; the steward Ehrenhard's grain sales lost over 70,000 gulden; the Queen is expected to spend some of it at the provincial diets.",
         "read_share": 0.907,
         "cipher_words": 140,
         "holes": 13,
-        "note": "Counted, strict count of 14 Nov and 19 Nov: 140 cipher words (155 words less 15 clear), 13 of them holes (7 clipped at the gutter, [sieben]zig, ga[r], gemach[t], ge[nomme]n, al[te]r, [?bewacht]); wied for wird and 112 for 111 counted as read under the one-digit rule (225 and 17, and 112, are on the image); the contributor's own classing was 'read' without a count.",
+        "note": "Counted, strict count of 14 Nov and 19 Nov: 140 cipher words (155 words less 15 clear), 13 of them holes (7 clipped at the gutter, [sieben]zig, ga[r], gemach[t], ge[nomme]n, al[te]r, [?bewacht]); wied for wird and 112 for 111 counted as read under the one-digit rule (225 and 17, and 112, are on the image); the contributor's own classing was 'read' without a count. Round 32 (9 Dec 2026): with key_corrections.tsv (223 wie, 225 wir) R02 225.17 gives wird as written, so it is no longer a slip; the count is unchanged (it was already counted as read).",
         "reading_review": {
           "grade": "B",
           "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 20)",
@@ -229,13 +328,38 @@
           "reader_kind": "model",
           "note": "Read the German as sentences against decryption and key: it construes throughout and agrees with the interlinear gloss on image 502 where legible. B, not A, because 13 of 140 cipher words are supplied or guessed (under the 0.95 bar). The 24 lines were not recounted digit by digit."
         }
+      },
+      {
+        "doc": "1689-07-22-p540",
+        "label": "22 July 1689, cipher on images 540 right and 541 left (25 lines)",
+        "transcription": "p540/transcription_1689-07-22.txt",
+        "decryption": "p540/decryption_1689-07-22.txt",
+        "reading": "p540/reading_1689-07-22.md",
+        "translation": "p540/translation_1689-07-22.md",
+        "language": "de",
+        "state": "read in part",
+        "summary": "Dörffler is to go carefully in what touches the Elector of Brandenburg's interest at the Polish court; the lords and the King have declared themselves on the security of Ducal Prussia; Count Nostitz told Baron Zierowsky that Brandenburg's conduct in the Holstein affair looked suspect to Sweden, and that distrust is lifted by the treaty concluded at Altona.",
+        "read_share": 0.934,
+        "cipher_words": 121,
+        "holes": 8,
+        "note": "Counted over work/words.txt (E. K. Mt. as three words, clear words left out): 105 cipher words as the key gives them, 8 that read only with one digit changed inside a word (bracketed in the reading), 8 holes: five garbled in the cipher (zwischenst, letxrn, minirte, tgctaten, gehodan), two whole-word groups one digit from wie and König, and Holstein with a digit in the binding fold. If the two whole-word slips and the fold digit were counted the share would be 116 of 121 (0.959). Filed by the contributor as its own folder (PR #1640); merged into dorffler1689 in the round-32 review as document 1689-07-22-p540 (same key; the folder's files in p540/).",
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 32)",
+          "date": "2026-12-09",
+          "reader_kind": "model",
+          "note": "Read the German of p540/reading_1689-07-22.md as sentences against the decryption (key.tsv with key_corrections.tsv) and the translation: it construes throughout (the rescript on Brandenburg's interest, the declaration on the security of Ducal Prussia at the last diet, Nostitz's remark to Zierowsky on the Holstein affair, the distrust lifted by the Altona treaty), holes scattered. Images R0003596_00540 and 00541 viewed at full size (Riksarkivet IIIF): the last group of L02 shows 31 and an upright running into the binding fold, not readable on the scan. Recounted from the reading: 121 cipher words, 8 holes, 8 one-digit slips counted as read, 113/121 = 0.934."
+        }
       }
     ],
-    "key_file": "key.tsv",
-    "notes": "PR #1438 (minimumnz), catalogue 1773 is a whole volume (19/102, 1686-1689): this reads one despatch of it.",
-    "fraction_read": 0.907,
+    "key_file": [
+      "key.tsv",
+      "key_corrections.tsv"
+    ],
+    "notes": "PR #1438 (minimumnz), catalogue 1773 is a whole volume (19/102, 1686-1689): this reads one despatch of it. The despatch of 22 July 1689 (images 540 right, 541 left; same volume and key) added in round 32 from PR #1640 (Andrew Aymeloglu), filed as dorffler1689p540 and merged here; key_corrections.tsv (223 wie, 225 wir) accepted in the same review.",
+    "fraction_read": 0.9195,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "reading_1689-05-17.md: 140 cipher words (155 words less 15 clear), 13 holes"
+    "fraction_read_source": "Two despatches read in part here: 17 May 1689 (reading_1689-05-17.md, 140 cipher words, 13 holes) and 22 July 1689 (p540/reading_1689-07-22.md, 121 cipher words, 8 holes, 8 one-digit slips counted as read): 240/261 = 0.9195."
   }
 }

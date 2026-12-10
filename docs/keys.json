@@ -5860,7 +5860,7 @@
    "kind": "archive key",
    "by": "Simon Dörffler's key sheet; transcribed by Mike German (Steps Ventures)",
    "year": 1682,
-   "note": "The original key sheet in the Riksarkivet, Stockholm (Chifferklaver vol. 3, folder III:20, \"1680- S. Dörfler (a=14)\"; ordered copy RA-FF 2026/100525), transcribed by Mike German (github.com/steps-re/dorffler-cipher, data/key_original.json, CC BY 4.0). 334 values: 14-39 and 40-65 two a-z sets, 66-145 syllables, 146-249 common words and numbers, 250-348 names and terms; 1-13, 155 and 349 up are nulls. Copied into research/dudout_dorffler1773/original_key/ and held here since 2 Dec 2026. Applied unchanged to the despatches of 6 Dec 1682 and 17 May 1689; the rebuilt table TABLE-C06 agrees with it on every group it values in the one passage compared (see that key's note)."
+   "note": "The original key sheet in the Riksarkivet, Stockholm (Chifferklaver vol. 3, folder III:20, \"1680- S. Dörfler (a=14)\"; ordered copy RA-FF 2026/100525), transcribed by Mike German (github.com/steps-re/dorffler-cipher, data/key_original.json, CC BY 4.0). 334 values: 14-39 and 40-65 two a-z sets, 66-145 syllables, 146-249 common words and numbers, 250-348 names and terms; 1-13, 155 and 349 up are nulls. Copied into research/dudout_dorffler1773/original_key/ and held here since 2 Dec 2026. Applied to the despatches of 6 Dec 1682, 18 June 1683, 17 May 1689 and 22 July 1689; the transcription has 223 and 225 exchanged (223 is wie, 225 wir, by alphabetical order, use under the clerk's glosses and the rebuilt tables; found by Andrew Aymeloglu, accepted 9 Dec 2026, applied from key_corrections.tsv); the rebuilt table TABLE-C06 agrees with it on every group it values in the one passage compared (see that key's note)."
   },
   {
    "id": "k-musty1864",
@@ -6472,7 +6472,15 @@
    "kind": "scholar's key",
    "by": "Craig Vander Galien (with Codex, Gemini and Claude)",
    "year": 1625,
-   "note": "Homophonic syllabary of numbers, letter groups and drawn signs with a nomenclator and cancel marks, in use October 1624 to October 1625. 133 signs aligned on the contemporary decipherments D.115/D.118 and D.112/D.113 (AHNOB SANTA CRUZ C.49). Different from key A (K6A), key B, the 1634 key and the 1635 sheet."
+   "note": "Homophonic syllabary of numbers, letter groups and drawn signs with a nomenclator and cancel marks, in use October 1624 to October 1625. 133 signs aligned on the contemporary decipherments D.115/D.118 and D.112/D.113 (AHNOB SANTA CRUZ C.49). Different from key A (K6A), key B, the 1634 key and the 1635 sheet. The same key was rebuilt independently by Brice Dudout (K8, k-dudout-santacruz-k8)."
+  },
+  {
+   "id": "k-dudout-santacruz-k8",
+   "label": "Cipher of Philip IV in the Santa Cruz papers, 1624-1626, rebuilt by Brice Dudout (K8)",
+   "kind": "scholar's key",
+   "by": "Brice Dudout (with Claude agents)",
+   "year": 1625,
+   "note": "The key of k-vandergalien-santacruz-1624, rebuilt independently by monotone EM alignment of 20 contemporary cipher/decipherment pairs of 1624-1625 in AHNOB SANTA CRUZ C.49; 220 groups with at least two attestations and 60% agreement; 83 of the 98 signs shared with Vander Galien's key agree, 10 more up to spelling. Held-out on D.28 against D.29 (pre-registered, RFC 3161): 0.781 of words, under the 0.85 bar. targets/santacruz1624/dudout/key.tsv."
   },
   {
    "id": "k-charles1677",
@@ -10621,14 +10629,14 @@
   {
    "key": "k-dorffler-original",
    "target": "dorffler1682",
-   "how": "read unchanged",
-   "note": "applied unchanged to all 268 groups of the despatch of 6 Dec 1682; every cipher word reads"
+   "how": "adapted",
+   "note": "applied unchanged to the 268 and 352 groups of the despatch of 6 Dec 1682 (images 304 and 303); with 223 and 225 exchanged (key_corrections.tsv, round 32) to the 352 groups of the closing page of the despatch of 18 June 1683 (image 386); 328 of 339 cipher words read"
   },
   {
    "key": "k-dorffler-original",
    "target": "dorffler1689",
-   "how": "read unchanged",
-   "note": "applied unchanged to the 414 groups of the despatch of 17 May 1689; 127 of 140 cipher words read, the rest are clipped at the gutter or lost in Dörffler's enciphering"
+   "how": "adapted",
+   "note": "applied to the 414 groups of the despatch of 17 May 1689 and the 340 groups of 22 July 1689, with 223 and 225 exchanged (key_corrections.tsv, round 32); 240 of 261 cipher words read, the rest are clipped at the gutter, lost in Dörffler's enciphering or in the binding fold"
   },
   {
    "key": "k-hopken1740-code3",
@@ -10821,6 +10829,12 @@
    "target": "santacruz1624",
    "how": "rebuilt from",
    "note": "rebuilt from the contemporary decipherments of two sibling letters in the unit D.111-131 (D.115/D.118, D.112/D.113); applied to D.114 (the chapter to Feria) and D.116 (Ciriza), neither among its sources"
+  },
+  {
+   "key": "k-dudout-santacruz-k8",
+   "target": "santacruz1624",
+   "how": "rebuilt from",
+   "note": "rebuilt from 20 contemporary cipher/decipherment pairs of the fonds; applied to the second paragraph of D.94 (read in part, 59 of 72 words) and used to identify D.28 with its decipherment D.29 and D.86 with D.92 (deciphered in D.93)"
   },
   {
    "key": "k-charles1677",
