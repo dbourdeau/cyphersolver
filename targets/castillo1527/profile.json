@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "target": "castillo1527",
+  "title": "Rodrigo del Castillo to Charles V, León, 12 May 1527. AGI, Patronato 26, ramo 5 (37), f. 179r–v",
+  "documents": [
+    {
+      "id": "179rv",
+      "shelfmark": "Archivo General de Indias, PATRONATO,26,R.5 (37), f. 179r–v",
+      "date": "12 May 1527 (archival attribution)",
+      "year": 1527,
+      "country": "Spain",
+      "language": "Spanish",
+      "pages": 2,
+      "read": "read in part",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No parallel clear copy located. The Muñoz memorial and 1528 testimony relate events."
+      },
+      "length": {
+        "tokens": 606,
+        "unit": "mixed",
+        "file": "transcription.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Mena García, Caravelle 101 (2013), pp. 251–52; Pacífico exhibition catalogue, PDF p. 60.",
+        "image_quality": "fair",
+        "notes": "606 provisional positions, including two apparent editing marks and two cursive groups. The heading, closing and dots are outside this count."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "Recurring graphic signs and number-shaped groups substitute for individual Spanish letters. Two cursive expressions occur in the verso body.",
+    "symbol_kind": "digits and symbols",
+    "distinct_symbols": 93,
+    "diacritics": {
+      "used": "unknown"
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": "unknown"
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "unknown",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "Mena García published the plates and states that she could not decipher the letter. No prior line reading located in the searches logged here."
+    },
+    "inputs": [
+      "images",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Requested pursuit of a Cyphersolver target; no sign assignments supplied.",
+    "models": [
+      "OpenAI Codex (GPT-6)"
+    ],
+    "first_date": "2026-12-10",
+    "last_date": "2026-12-10"
+  },
+  "solution": [
+    {
+      "kind": "access",
+      "what": "Matched the exhibition recto to the first of two published plates and located the cipher verso.",
+      "result": "worked"
+    },
+    {
+      "kind": "transcription",
+      "what": "Transcribed 22 recto and 14 verso lines with provisional shape labels; rechecked ticks, stems, minim counts and overstrikes.",
+      "result": "partial"
+    },
+    {
+      "kind": "solver",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ],
+      "what": "One-letter homophonic trial with the shared Golden Age model and letter-frequency penalty. Unconditioned run 76 gave a continuous Spanish skeleton.",
+      "result": "worked"
+    },
+    {
+      "kind": "control",
+      "what": "Same-length synthetic homophonic control and permutation of the manuscript tokens, 100 restarts each.",
+      "result": "worked"
+    },
+    {
+      "kind": "reading",
+      "what": "Read the working key against the plates. Two further source checks distinguish the probable expense and arrival narrative from the July testimony.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "partial",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "The initial letter assignments came from the two cipher faces and a Spanish language model. No historical plaintext or fixed crib was supplied to the solver.",
+    "key_evidence": "Separate Muñoz memorial, doc. LXVIII, confirms a ship taken by the factor and treasurer, a payment in the hundreds of pesos, arrival at Honduras and the departure of the governor. Its amount differs. No parallel text or recovered archival key.",
+    "contribution": [
+      "transcription",
+      "key recovered",
+      "catalogue correction"
+    ],
+    "verification": [
+      "matched control",
+      "historical consistency"
+    ],
+    "provenance": "contributed",
+    "key_file": "key.tsv",
+    "fraction_read_unit": "words",
+    "fraction_read": 0.743243,
+    "fraction_read_method": "measured",
+    "fraction_read_source": "word_alignment.tsv statuses; excludes two marks, counts every probable and unknown word as a hole. One unread span has uncertain extent.",
+    "texts": [
+      {
+        "doc": "179rv",
+        "label": "Both cipher faces of f. 179",
+        "state": "read in part",
+        "language": "es",
+        "transcription": "transcription.tsv",
+        "decryption": "decipherment.tsv",
+        "reading": "reading_es.txt",
+        "translation": "translation_en.txt",
+        "summary": "The voyage from Hispaniola, cost and risks of passage to Honduras, and the governor’s departure on horseback.",
+        "read_share": 0.743243,
+        "cipher_words": 148,
+        "holes": 38,
+        "note": "Provisional in-progress contribution below the 80% tier; human reading review pending."
+      }
+    ],
+    "credits": [
+      {
+        "who": "minimumnz",
+        "role": "solution",
+        "date": "2026-12-10",
+        "note": "Partial ciphertext-only key and working reading with OpenAI Codex. In progress."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Both faces, unresolved sign classes, words and two cursive expressions",
+        "blocker": "workable",
+        "detail": "Compare remaining look-alikes with higher-resolution PARES images. See word_alignment.tsv for every probable or unread span."
+      },
+      {
+        "item": "Ending after que [?no]",
+        "blocker": "illegible",
+        "detail": "No further cipher body visible on the published verso. Further text or its whereabouts unknown."
+      }
+    ]
+  }
+}
