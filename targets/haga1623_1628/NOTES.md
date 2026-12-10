@@ -114,6 +114,27 @@ a safe conduct through Buda, fits either numbering. The contemporary Dutch decip
 - The (43) hypothesis is not adopted in `../haga1620/KEY_NOMENCLATOR.md`; it needs the uncropped key photograph.
 - Catalogue: the leads stay `partly_read` in `research/leads.json` until the target is finished.
 
+## Maintainer review (10 Dec 2026, round 33, PR #1710 / issue #1709)
+
+- Cherry-picked minimumnz's nine commits (OpenAI Codex): the 5 Sep 1626 opening, the 27 Nov 1627 block and the 30 Jul [1623]
+  enclosure completed; 4521, 4545 and 4546 re-read on the scans; the June cover, its duplicate and the register entry located.
+  The ninth commit (4521, 15 May 1625) is not described in the PR text.
+- Recounted every reading file by the rule under Documents: catalogued units 2,570 of 2,610 (0.985), all twelve blocks
+  3,209 of 3,259, exactly as in the Status line. The PR text's 2,563 / 3,202 predate the 4521 commit.
+- Each new or revised transcription compared line by line with its reading (letters only, u/v and i/j and y/ij equated,
+  codes kept): every difference is a marked word (27 Nov 5 lines, 30 Jul 3, 5 Sep 1, 4545 12 torn or marked lines,
+  4546 2, 4521 none).
+- Not checked: the scans themselves. service.archief.nl and www.nationaalarchief.nl are still refused by this
+  session's proxy, so the new sign readings, the Translaet collations, the Swedish calendar and the Roe parallel rest on the
+  contributor's record. The contemporary decipherments were known before this extension (Daniel Bourdeau's sweep): the
+  27 Nov and 5 Sep readings are a known-key reading collated with a contemporary decipherment, not an independent recovery.
+- The reading reviews of 4521, 4545 and 4546 are the contributor's own (independent: false); those of the three completed
+  pieces are by a separate model reader in the contributor's workflow. Not a person.
+- Class unchanged: read in part, open avenues; method read with known key. 4545 stays read in part (physical loss);
+  the 23 probable tokens are the one workable gap.
+- (43) = the Emperor: now witnessed twice by the 27 Nov Translaet; the note added to `../haga1620/KEY_NOMENCLATOR.md` is kept,
+  and the neighbouring cropped rows stay inferred.
+
 ## Write-up sweep (9 Dec 2026)
 
 - The Nationaal Archief image server (service.archief.nl) and www.nationaalarchief.nl were refused by this session's
@@ -134,19 +155,19 @@ a safe conduct through Buda, fits either numbering. The contemporary Dutch decip
 - `2` plain vs looped (s / l, throughout) - read: by sense; checked: image (the contributor's enlarged strips, where in doubt), decode; the one frequent look-alike pair, as in 1620; not re-checked on the images in review (image server unreachable here), so the doubtful ones stay {probable}.
 - copyists' slips ("groetilic", "eeffecten", "secundes", "allegder", "gesoecondeert", "princips", "seicentesimo") - read: kept in the transcriptions, normalised as {probable} in the readings; checked: image, decode, transcription (second witness for 4543 and 4523); the contributor's list under Key observations.
 
-- 27 Nov, lines 01, 07–09 — the odd second sign of *expresse*, two contractions and *del* are retained in the sign output. The clerk writes *expresse*, *Administrator*, the superscript correction *aenden*, and *ten deele*. The reading marks two probable spellings and two expansions.
-- 27 Nov, 12–13 — the last four signs on 0028 read *sien*. The first four on 0029 read *de de*. The copy on 0030 has *siende de contrarie genegentheijt*. The repeated *de* at the top of the new scan is genuine.
-- 27 Nov, 16, 18, 20, 26, 29 — the name spells *hvssain afendi*. The ink-heavy beginning of 18 reads *ende*. In *raigon de stat* the x-shaped sign matches the g in *eygen*, supporting the diplomatic spelling of “reason of state”. The 8-shaped sign in *mocht* is c. The cipher writes *pennigen* and the clerk writes *penningen*. The reading keeps the cipher spellings.
+- signs of *expresse*, *administrator*, *den*, *deele* (27 Nov, lines 01, 07–09) - read: {expresse}, [administrator], [den], {deele}; checked: image, decode, transcription (contemporary Translaet 0030 r); the odd second sign of *expresse*, two contractions and *del* are retained in the sign output. The clerk writes *expresse*, *Administrator*, the superscript correction *aenden*, and *ten deele*. The reading marks two probable spellings and two expansions.
+- *sien* / *de de* across the scan turn (27 Nov, lines 12–13) - read: sien-|de de; checked: image, decode, transcription (Translaet); the last four signs on 0028 read *sien*. The first four on 0029 read *de de*. The copy on 0030 has *siende de contrarie genegentheijt*. The repeated *de* at the top of the new scan is genuine.
+- name and spellings (27 Nov, lines 16, 18, 20, 26, 29) - read: hussain afendi, ende, raigon de stat, mocht, pennigen; checked: image, decode, transcription (Translaet); the name spells *hvssain afendi*. The ink-heavy beginning of 18 reads *ende*. In *raigon de stat* the x-shaped sign matches the g in *eygen*, supporting the diplomatic spelling of “reason of state”. The 8-shaped sign in *mocht* is c. The cipher writes *pennigen* and the clerk writes *penningen*. The reading keeps the cipher spellings.
 
-- 5 Sep, P02, P07, P12, P17 — *chrichlievende* and *accuperen* are the main witness's spellings. The duplicate has *occuperen*. Both ciphers have *genige*, and the clear copy also begins that word with g. The last long sign on P17 gives *trant-|laet*. The reading marks {trans-}, supplied by both other witnesses.
-- 5 Sep, L04–05, L15, R03, R14–15, R17 — new inspection of 0284 resolves all six formerly marked tokens. The e in *iae-|ren* is visible. The retouched looped sign gives l in *eerlyck*. Both ciphers divide *veel min de*. The page edge has *chris-|tenen*, with the only t at the start of R15. The figure 4 in *om neffens* gives m. The final word division is *om neffens andre*. The other witnesses add the article before *andre/andere*.
+- spellings and the sign in *trant-laet* (5 Sep, P02, P07, P12, P17) - read: chrichlievende, accuperen, genige, {trans-}; checked: image, decode, transcription (0425 r and Translaet 0287 r); *chrichlievende* and *accuperen* are the main witness's spellings. The duplicate has *occuperen*. Both ciphers have *genige*, and the clear copy also begins that word with g. The last long sign on P17 gives *trant-|laet*. The reading marks {trans-}, supplied by both other witnesses.
+- six formerly marked tokens (5 Sep, L04–05, L15, R03, R14–15, R17) - read: iae-|ren, eerlyck, veel min de, chris-|tenen, om neffens andre; checked: image, decode, transcription (0425 r); new inspection of 0284 resolves all six formerly marked tokens. The e in *iae-|ren* is visible. The retouched looped sign gives l in *eerlyck*. Both ciphers divide *veel min de*. The page edge has *chris-|tenen*, with the only t at the start of R15. The figure 4 in *om neffens* gives m. The final word division is *om neffens andre*. The other witnesses add the article before *andre/andere*.
 
-- 30 Jul, P10–11, P16 and P21. Two tokens in the clause concerning Shahin Giray have uncertain division or signs. The English leaves the direction of the request open. The sign readings *wede* and *paere* are retained in the transcription. The Dutch marks the contextual readings {twede} and {paerd}.
-- 30 Jul, L30–31. The single written t in *heef te* and the repeated v across *waerv-|vyt* give the marked {heeft} and {Waer-}. On R05 the figure 4 gives m as elsewhere in R2118, while looped 2 gives l. The date reads *trigesimo Iuly*.
+- Shahin Giray clause (30 Jul, P10–11, P16, P21) - read: {twede}, {paerd}; checked: image, decode; no second witness. Two tokens in the clause concerning Shahin Giray have uncertain division or signs. The English leaves the direction of the request open. The sign readings *wede* and *paere* are retained in the transcription. The Dutch marks the contextual readings {twede} and {paerd}.
+- *heef te*, *waerv-|vyt*, R05 signs (30 Jul, L30–31, R05) - read: {heeft}, {Waer-}, trigesimo Iuly; checked: image, decode; no second witness. The single written t in *heef te* and the repeated v across *waerv-|vyt* give the marked {heeft} and {Waer-}. On R05 the figure 4 gives m as elsewhere in R2118, while looped 2 gives l. The date reads *trigesimo Iuly*.
 
 ## Remaining gaps
 
-- 4545, parts of lines 1–10 lost to a tear. Four endings survive on the far side. No duplicate found in the checked scan ranges. Line 18 has a separate fold and line 20 has an unexplained mark.
+- 4545, parts of lines 1–10 lost to a tear - blocker: illegible; physical loss of the upper-right corner. Four endings survive on the far side. No duplicate found in the checked scan ranges. Line 18 has a separate fold and line 20 has an unexplained mark.
 - 23 tokens marked {probable} across the catalogued units (22 words and one doubtful code; look-alike 2-signs decided by sense) - blocker: workable; the look-alike signs can only be settled on the enlarged scans; the scans are public; only this session's proxy refused the Nationaal Archief image server (service.archief.nl, www.nationaalarchief.nl, 9 Dec 2026). The copyists' slips among them are in the manuscript and stay holes; they need no blocker.
 
 ## Escalation
@@ -156,7 +177,7 @@ a safe conduct through Buda, fits either numbering. The contemporary Dutch decip
 - [x] known-keys: R2118 fits every unit with no change.
 - [x] print: Heeringa's edition and Van Oordt's study checked by Daniel Bourdeau (none for these blocks); Loketkas 12578.14 has no public scans.
 - [n/a] key-rebuild: no sign outside the 1620 key occurs; the (43) numbering is a hypothesis for the key file.
-- [x] The public scans allowed the three outstanding passages to be completed with R2118. See the dated collations below.
+- [x] retry: the public scans allowed the three outstanding passages to be completed with R2118 and the probable words of 4521, 4523 unit A, 4545 and 4546 to be re-read on the scans (minimumnz, 10-11 Dec 2026); see the dated collations below. The remaining 23 probable tokens were not re-checked on the images in review (the image server is refused by this session's proxy).
 
 ## Collation of the block of 27 November 1627
 
