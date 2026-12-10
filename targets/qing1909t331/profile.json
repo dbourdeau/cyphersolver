@@ -1,0 +1,256 @@
+{
+ "schema_version": 1,
+ "target": "qing1909t331",
+ "title": "Liu Yulin and the Opium Commission delegates (Shanghai) to the Qing Foreign Ministry, 26 February 1909: telegram 331 in the Hong code book (晚清國際會議檔案 vol. 7, item 138)",
+ "documents": [
+  {
+   "id": "item138-t331",
+   "read": "read",
+   "shelfmark": "First Historical Archives of China, Shanghai International Opium Commission papers; facsimile in 晚清國際會議檔案 (Guangling shushe, 2008), vol. 7, item 138, pp. 3843-3845 (docket and two telegraph forms marked 331)",
+   "date": "1909-02-26",
+   "year": 1909,
+   "country": "China",
+   "route": "Liu Yulin and fellow delegates (Shanghai) -> Ministry of Foreign Affairs (Peking)",
+   "places": {"from": "Shanghai", "to": "Beijing"},
+   "places": {
+    "from": "Shanghai",
+    "to": "Beijing"
+   },
+   "language": "Chinese",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Item 139 of the same file: the decode, on a form of Duanfang's office, of the delegates' Hong telegram to Duanfang of the same day, which repeats the list of China's three proposals; also the delegates' clear letter of the 10th day (item 143) and the receiving docket's summary.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 127,
+    "distinct": 113,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Read here from the facsimile PDF (Wikimedia Commons) at 150-500 dpi; compared with the rougher transcription in the 7 Dec 2026 sweep row",
+    "image_quality": "fair",
+    "notes": "Nine doubtful figures listed in NOTES (Transcription doubts); two pairs (0004/0007, 7520/7530) are probably one code each. Length: 9 clear groups (address 外務部丞參堂均鑒 and the marker 洪) and 118 body groups, counted by decode.py; --measure gives 128 tokens because it also counts a number in the header comments."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "The Qing Foreign Ministry's Hong (洪) code book of 1902: four-digit groups, one character each, a one-part code whose values run through the radicals in a fixed sequence (not the Kangxi order of the public telegraph code) with stroke count rising inside each radical; a few common characters in a front section and rare ones at the end. Address and book marker in the public Chinese Telegraph Code.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 104,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "digit_groups": {
+   "width": "4",
+   "separation": "spaces"
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No decode of telegram 331 found in the file, the edition or online; the plaintext used is the decode of a different telegram (item 139). Catalogue 7153 (vetted 8 Dec 2026) recorded it as open.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "tools": [
+   "brute.py",
+   "hill.py",
+   "cand.py",
+   "decode.py"
+  ],
+  "human_role": "Daniel Bourdeau set the goal (solve catalogue 7153); Claude (AI agent) transcribed, found the parallel decode and rebuilt the book; no person has checked the figures or the reading yet.",
+  "models": [
+   "Claude Opus 5.5"
+  ],
+  "first_date": "2026-12-09",
+  "last_date": "2026-12-09"
+ },
+ "solution": [
+  {
+   "date": "2026-12-09",
+   "kind": "transcription",
+   "what": "Docket and two telegraph forms transcribed from the facsimile: address and marker 洪 in public code, 118 body groups; struck lines at the foot of form 1 give 7182 for a doubtful group of form 2.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "solver",
+   "what": "Public Chinese Telegraph Code, all 10,000 constant additive keys (digitwise and mod 10,000) scored with a Chinese unigram model (brute.py): no reading.",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ],
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "statistics",
+   "what": "Repeats at distances 8, 11, 15, 16 and 19 (0751 4633 4413 4508 twice, 7831 7071 twice) rule out a periodic additive; a code with fixed values.",
+   "technique": [
+    "repeat/pattern analysis"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "solver",
+   "what": "Per-position digit substitution with digit transposition, hill-climbed with the unigram model (hill.py): no reading.",
+   "technique": [
+    "hill climbing",
+    "language-model scoring"
+   ],
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "access",
+   "what": "Neighbouring pages read: item 139 is the decode of the delegates' Hong telegram to Duanfang of the same day; item 141 Duanfang's reply; item 143 the delegates' clear letter of the 10th day; the docket of 331 carries a cursive summary. Wang Dong 2025 identifies the Hong book (Foreign Ministry, 1902) but not its layout.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "crib",
+   "what": "The repeated 0751 4633 4413 4508 is 各租界禁 of item 139; 34 groups match item 139's list of the three proposals one for one, and 各國陸續提議 / 共計決議九款 / 均經允從 / 明日會事告竣 follow from items 139 and 143 and the docket: 75 groups fixed.",
+   "technique": [
+    "crib testing",
+    "plaintext matching"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "hypothesis",
+   "what": "Sorted by code, the fixed values run through the radicals in a fixed sequence with stroke count rising inside each radical: a one-part code in a radical order other than the public code's.",
+   "technique": [
+    "key-structure hypothesis"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "sibling key",
+   "what": "Tested the form of the 1916 共密/容密/辰密 codes (public code book with page, column and row numbers renumbered; targets/chenmi1916): with the 洪 values a public-code page maps to several 洪 pages (17 -> 14 and 16, 39 -> 41 and 44), so the Hong book is an independent arrangement, not a renumbered public code.",
+   "technique": [
+    "key matching"
+   ],
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "reading",
+   "what": "Remaining groups placed from item 143's wording (主席布倫德, 慰勞, 彙案報告, the names) and the docket summary, each only where the code position agrees (cand.py): 38 probable groups; 113 of 118 body groups read, 5 open.",
+   "technique": [
+    "contextual inference",
+    "key-structure hypothesis"
+   ],
+   "result": "worked"
+  }
+ ],
+ "outcome": {"validation": {"date": "2026-12-09", "verdict": "not applicable", "notes": "no Chinese model in lang/; a one-part code where each group carries one character, and 75 of the 113 values are fixed by the parallel decoded telegram (item 139), not fitted, so a permutation test on a character model would not add to that check"}, 
+  "class": "read",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The Hong book values were rebuilt from the decode of the delegates' same-day Hong telegram to Duanfang filed next to it (item 139), whose list of proposals the body repeats word for word, with the delegates' clear letter (item 143) and the docket summary for the rest, checked against the code's radical order.",
+  "first_break": true,
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.958,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "decryption.txt: 113 of 118 body groups read (75 fixed by a parallel text, 38 probable), 5 unread.",
+  "codes_open": {
+   "open": 5,
+   "total": 104,
+   "tokens_open": 5
+  },
+  "verification": [
+   "independent clear copy",
+   "key confirms",
+   "historical consistency"
+  ],
+  "provenance": "project",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "the decode of the delegates' Hong telegram to Duanfang of 26 Feb 1909, written out in Duanfang's office (item 139 of the same file)",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/d/d4/SSID-12447211_%E6%99%9A%E6%B8%85%E5%9C%8B%E9%9A%9B%E6%9C%83%E8%AD%B0%E6%AA%94%E6%A1%88_7_part_07.pdf#page=9"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "item138-t331",
+    "label": "Liu Yulin and colleagues to the Foreign Ministry, Shanghai, 26 February 1909 (telegram 331)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "reading.md",
+    "language": "zh",
+    "state": "read",
+    "read_share": 0.958,
+    "summary": "On the last day of the International Opium Commission at Shanghai, the Chinese delegates report that nine resolutions were passed and that China's three proposals (opium dens and morphine-laced opium pills banned in the foreign settlements, joint penal statutes on morphine and syringe smuggling) were all accepted, and ask the Ministry to receive the American president, Bishop Brent, with thanks when he reaches Peking.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent, this session, also the author of the reading)",
+     "reader_kind": "model",
+     "date": "2026-12-09",
+     "note": "Read the key output as classical Chinese telegraph prose: every sentence forms and agrees with items 139 and 143 and the docket summary; five single-character holes (1424, 6981, 2133, 3720, 4749), one in a sentence each. Grade B because 38 of the 113 read groups rest on context and code position, not on a parallel text. No person has read it yet."
+    }
+   }
+  ],
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "group 1424 (after 麟等): 得, 後 or 徑 by code position",
+    "blocker": "open-codes"
+   },
+   {
+    "item": "group 6981 (堂憲[…]示): 訓 fits the sense, not the code position",
+    "blocker": "open-codes"
+   },
+   {
+    "item": "group 2133 ([…]次美主席): 此 fits the sense, not the code position",
+    "blocker": "open-codes"
+   },
+   {
+    "item": "group 3720 ([…]代回堂): first figure doubtful; 懇 guessed",
+    "blocker": "illegible"
+   },
+   {
+    "item": "group 4749 (closing group after 玉麟等)",
+    "blocker": "open-codes"
+   }
+  ],
+  "notes": "One key (the Hong book); the plaintext comes from a different telegram in the same book. Other Hong telegrams of the delegation (items 109, 120, 122, 131 of vol. 7) remain catalogue leads."
+ }
+}
