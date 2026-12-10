@@ -6,7 +6,7 @@ cipher words, 95.1%), but the transcription has not yet been checked against the
 HCPortal image host was refused by this review session's network, which is not an outside blocker. The write-up
 waits for that check and a cipher crop for the page (Remaining gaps).
 
-Catalogue 5307 (claimed for Youngwoo Yoon, issue #1747). Tobias Schrödel's historical cryptographic postcard
+Catalogue 5307. Tobias Schrödel's historical cryptographic postcard
 collection, HCPortal cryptogram 898 (`cpc_1904-07-12_DE_Munchen_DE_Augsburg_`), DECODE record 3110 (not opened here).
 Picture side: https://api.hcportal.eu/media/2754/cpc_1904-07-12_DE_Munchen_DE_Augsburg__pic.jpg; reverse:
 https://api.hcportal.eu/media/2755/cpc_1904-07-12_DE_Munchen_DE_Augsburg__adr.jpg. A second reproduction is in

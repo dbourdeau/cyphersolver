@@ -5,7 +5,7 @@ ChatGPT), filed here from the issue: 5 of 8 cipher words read (62%). The printed
 checked; the later issues of the periodical (a printed answer?) and the original register are not, so the target stays
 open (Remaining gaps).
 
-Catalogue 7273 (claimed for Youngwoo Yoon, issue #1744). The only witness is a print: *Chercheurs et curieux* no. 36,
+Catalogue 7273. The only witness is a print: *Chercheurs et curieux* no. 36,
 March 1954, "Cryptogrammes à déchiffrer", question 1, p. 97 (sent by Gabriel Liber), from the register of
 correspondence of "citoyen Wohlgemuth, capitaine à la 67e demi-brigade de ligne", where the line "interrupts the clear
 text" under the date 5 pluviôse an XI. Scan of the page: https://scienceblogs.de/klausis-krypto-kolumne/files/2017/01/Wohlgemuth-Cryptogram.jpg
