@@ -26,7 +26,7 @@
       },
       "transcription": {
         "by": "llm from images",
-        "source": "ASF IIIF color scans. signs.tsv locates candidate signs on all 23 recto and 15 verso cipher-bearing lines. WORKLOG.md describes disputed boundaries and the partial sign concordance."
+        "source": "ASF IIIF scans of 741r/v. signs.tsv covers all 38 cipher-bearing lines. transliteration.tsv groups 771 of 1,110 foreground units under visual exemplars. See WORKLOG.md for uncertainties."
       }
     }
   ],
@@ -80,6 +80,20 @@
       "kind": "verification",
       "what": "Compared the two scans for five further sites of repetition, distinguishing full marked signs from repeated bases with differing modifiers. The six- and five-sign runs on r10 and v5 recur in the same order.",
       "result": "worked"
+    },
+    {
+      "kind": "transcription",
+      "what": "Grouped 771 foreground units into 83 provisional sign families. An independent pass inspected ring, three and zigzag variants. Three copies of a passage resolve a split compound and show-through on verso line 8.",
+      "result": "partial"
+    },
+    {
+      "kind": "solver",
+      "technique": [
+        "language-model scoring",
+        "simulated annealing"
+      ],
+      "what": "Fit a fixed letter to each classified sign family on the recto. The held-out verso produced no verified reading. Under the same coverage mask, a synthetic homophonic control recovered 88 of 278 exposed test letters. The favorable 734 control with known nulls removed recovered 111 of 116.",
+      "result": "failed"
     }
   ],
   "outcome": {
