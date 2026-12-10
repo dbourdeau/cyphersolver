@@ -20,7 +20,7 @@
         "source": "No parallel clear copy located. The Muñoz memorial and 1528 testimony relate events."
       },
       "length": {
-        "tokens": 606,
+        "tokens": 599,
         "unit": "mixed",
         "file": "transcription.tsv"
       },
@@ -28,7 +28,7 @@
         "by": "llm from images",
         "source": "Mena García, Caravelle 101 (2013), pp. 251–52; Pacífico exhibition catalogue, PDF p. 60.",
         "image_quality": "fair",
-        "notes": "606 provisional positions, including two apparent editing marks and two cursive groups. The heading, closing and dots are outside this count."
+        "notes": "606 aligned body positions include 599 cipher positions, five ordinary handwritten abbreviations and two apparent editing marks. The heading, closing and dots are outside the alignment."
       }
     }
   ],
@@ -36,7 +36,7 @@
     "types": [
       "homophonic"
     ],
-    "summary": "Recurring graphic signs and number-shaped groups substitute for individual Spanish letters. Two cursive expressions occur in the verso body.",
+    "summary": "Recurring graphic signs and number-shaped groups substitute for individual Spanish letters. Five words in the body appear in ordinary cursive. The initial solver used 93 provisional labels for the mixed stream.",
     "symbol_kind": "digits and symbols",
     "distinct_symbols": 93,
     "diacritics": {
@@ -122,6 +122,11 @@
       "kind": "verification",
       "what": "The account that gives 530 pesos for freight mentions a 3,000-peso shipment with Fray Francisco de Bobadilla documented in June and October 1529. The 1527 date supplied by its editor is too early for the complete text. A held-out check gives bareo for the proposed barco. The cipher price remains 520 pesos.",
       "result": "partial"
+    },
+    {
+      "kind": "verification",
+      "what": "A model reader identified dho and dhos on isolated crops and matched them to handbook examples. The abbreviation after poblados de matched two examples of Christianos, but its expansion remains probable. A separate inspection classified five alignment entries as ordinary cursive. Excluding them gives 115 of 142 cipher words.",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -142,9 +147,9 @@
     "provenance": "contributed",
     "key_file": "key.tsv",
     "fraction_read_unit": "words",
-    "fraction_read": 0.782313,
+    "fraction_read": 0.809859,
     "fraction_read_method": "measured",
-    "fraction_read_source": "word_alignment.tsv statuses; excludes two marks, counts every probable and unknown word as a hole. The six-position freight span counts as one probable word.",
+    "fraction_read_source": "word_alignment.tsv. Each probable cipher word counts as a hole. The five clear abbreviations and two editing marks are outside the cipher count.",
     "texts": [
       {
         "doc": "179rv",
@@ -156,10 +161,11 @@
         "reading": "reading_es.txt",
         "translation": "translation_en.txt",
         "summary": "The voyage from Hispaniola, cost and risks of passage to Honduras, and the governor’s departure on horseback.",
-        "read_share": 0.782313,
-        "cipher_words": 147,
-        "holes": 32,
-        "note": "Provisional in-progress contribution below the 80% tier; human reading review pending."
+        "read_share": 0.809859,
+        "cipher_words": 142,
+        "holes": 27,
+        "note": "Partial reading under review. Of 147 body words, five are in ordinary script, two read and three conjectural. Human reading review pending.",
+        "clear_markup": "⟨⟩"
       }
     ],
     "credits": [
@@ -179,7 +185,7 @@
     ],
     "gaps": [
       {
-        "item": "Both faces, unresolved sign classes, words and two cursive expressions",
+        "item": "Unresolved cipher words and three conjectural expansions of ordinary cursive",
         "blocker": "workable",
         "detail": "Compare remaining look-alikes with higher-resolution PARES images. See word_alignment.tsv for every probable or unread span."
       },
