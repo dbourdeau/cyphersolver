@@ -248,7 +248,8 @@ from the same pages, so the agreement is partly shared ground, and it does not c
 part), the 70-of-128 sure-word count, or the read share.
 
 He also states that he holds a transcription of 113 right L19-L33 (301 groups, two blind passes and an arbiter), frozen on
-14 Nov 2026 as his held-out portion and never decoded, and offers to add it to the target. It has not been received here.
+14 Nov 2026 as his held-out portion and never decoded, and offers to add it to the target. It came the same day as PR #1432
+(open, not merged; see "Held-out test reported in open PR #1432" below).
 If it is added it gives the held-out test this target lacks (see Remaining gaps) and should be decoded once with the
 System 2 table, unchanged, before anyone looks at the result against the gloss. `docs/` has no page for this target.
 
@@ -262,6 +263,35 @@ transcription or Brice Dudout's frozen copy, the cells 161-169 and 212-246) are 
 No escalation step was closed in this round. Status stays **in progress**; the "read in part" in the state line
 above describes the reading so far, not a class.
 
+## Held-out test reported in open PR #1432 (Brice Dudout, 7 Dec 2026; not merged)
+
+Recorded here on 10 Dec 2026 so that the result is on main whatever happens to the PR. Brice Dudout (`bdudout`, with
+AI agents) opened PR #1432 on 7 Dec 2026 with the transcription he offered on issue #1311 and one held-out test of Viktor
+Kvant's System 2 table. The PR is open and not merged; none of its files are in this folder. The figures below are taken
+from the PR description and the maintainer's comment on it (7 Dec 2026), not re-run in this round.
+
+- **Input.** His transcription of 113 right L19-L33: 301 numbers, two blind passes and an arbiter, frozen on 14 Nov 2026;
+  its SHA-256 is the one already published in `protocol/PREREG-CODE246-ADDENDUM-1.md`. The key is System 2
+  (`contributor_kvant/nyckel_sys2.tsv`), used unchanged; credit for the table and the +10/+9 structure is Viktor Kvant's.
+- **Reference.** The clear of these lines in the period gloss, G10 word 4 to G19 word 3: 71 words, 318 letters, bounds
+  fixed on 27 Nov 2026 from the training alignments only.
+- **Result (one run).** Character score **0.748**; best of 200 shuffled controls 0.289 (mean 0.156, z 12.19, no control
+  at or above). **Not validated** at the preregistered 0.85 bar; a clear signal over the controls. The prognosis written
+  before the run was 0.55-0.80.
+- **Replay.** The maintainer's comment on the PR (7 Dec 2026) reports that the test was replayed here with the same
+  figure, and that the hashes and the order of the freeze match. The PR is held because this repository merges by
+  rebase, which rewrites the freeze commit, so `tools/holdout/check.py` needs a second proof of order (an RFC 3161 token
+  or an issue comment quoting the manifest hash from before the run); that was asked of the contributor.
+- **Reported in the PR, not adopted here.** His word reading of these lines (71 words: 32 sure, 32 probable, 2 restored,
+  5 unresolved; 0.451 by the strict count); his corrections to the gloss reading of G16-G18 from the cipher and the
+  full-size image (G16 `så olyckelig att uthslutas`, G17 `alla andra thes undersåtare`, G18 `af thet ähr wäl sant`), which
+  would change the letter's summary ("all His other subjects", not "the other ministers"); and his observations on the
+  table (161 = å; 34 reads a in some words and v in others; 212 wants gg once; 216 ll and 246 tt hold throughout; context
+  values 101 g, 125 h, 142 t, 96 c, 165 ä). These lines are now burnt as a held-out test for System 2.
+
+What this changes: System 2 has one held-out test, below its bar. It does not change the class (in progress, read in part),
+the read share or the gloss readings on main; those wait for the PR or the files.
+
 ## Escalation
 
 - [ ] siblings: not done for this code; the neighbouring leaves 107-112 were looked at under `bonde1676` (see its Escalation), and
@@ -273,7 +303,8 @@ above describes the reading so far, not a class.
 - [ ] print: not searched for this code beyond what was searched for `bonde1676` (Prior art above).
 - [ ] key-rebuild: the draft key was rebuilt from the gloss (resubstitution 0.66, stuck); no rebuild from the System 2 table
   and the gloss together was made here.
-- [ ] retry: 113 right L19-L33 not transcribed here; the System 2 table has had no held-out test of our own.
+- [ ] retry: 113 right L19-L33 not transcribed in this folder; Brice Dudout's held-out test of the System 2 table on those
+  lines (0.748 against a best control of 0.289, not validated at 0.85) is reported in open PR #1432 (section above), not merged.
 
 ## Remaining gaps
 
@@ -282,8 +313,9 @@ above describes the reading so far, not a class.
 - The scattered holes of G01-G20 (listed in the reading); no outside blocker is claimed.
 - The draft key is untested; 113 right L19-L33 are kept aside for one test. Resubstitution is stuck near 0.66 with
   the present gloss reading (Fable's key included); a better reading of G21-G33 would help more than a new key. No outside
-  blocker: Brice Dudout has offered a transcription of 113R L19-L33 (issue #1311, 7 Dec 2026), not yet received.
+  blocker: Brice Dudout's transcription of 113R L19-L33 and his held-out test of System 2 on it (0.748, best control 0.289,
+  not validated at 0.85) are in open PR #1432, not merged; workable.
 - The block table and the doubled-letter cells (Fable's hypotheses) are unchecked against new text; the System 2 table and
   the 7 Dec 2026 cross-check favour System 2's ll, nn, tt at 216, 224, 246.
 - The recipient (Hoghusen?) is open. The gloss date is probably 18, not settled (the cipher's 18/28 dates the letter; see The date).
-- 114 left L01-L07 and the unsure cells of the System 2 table (161-169, 212-246) - blocker: no-key-material; 17 holes in the 128-word reading; 113 right L19-L33 not yet transcribed, so the table has no held-out test of our own
+- 114 left L01-L07 and the unsure cells of the System 2 table (161-169, 212-246) - blocker: no-key-material; 17 holes in the 128-word reading; the one held-out test of the table (113 right L19-L33, PR #1432, not merged) gave 0.748, below the 0.85 bar
