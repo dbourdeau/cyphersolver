@@ -1,4 +1,4 @@
-"""Recover three quantity spans from sign values witnessed elsewhere in the letter."""
+"""Check the vessel and quantities against sign values witnessed elsewhere in the letter."""
 import argparse
 import re
 import unicodedata
@@ -50,6 +50,9 @@ def main():
     args = parser.parse_args()
     signs = [sign for row in rows("decipherment.tsv") for sign in row["reviewed_groups"].split()]
     words = rows("word_alignment.tsv")
+    vessel = outside_reading(signs, words, 179, 183)
+    for spelling in ("barco", "barca", "batel", "navío", "caravela"):
+        print(spelling, distance(vessel, normalize(spelling)))
     number = outside_reading(signs, words, 186, 192)
     unit = outside_reading(signs, words, 193, 201)
     price = outside_reading(signs, words, 205, 231)
