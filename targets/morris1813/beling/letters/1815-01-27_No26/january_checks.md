@@ -1,0 +1,12 @@
+# Madrid, 27 January 1815, dispatch No. 26
+
+Anthony Morris reported to James Monroe that a messenger had finally departed with dispatches for Mr Onís. Morris believed that peace with Great Britain had changed what Spain was telling its minister. The last four groups give the words “peace with Great Britain” followed by a full stop. The preceding reference to the United States is still an editorial inference. [Triplicate, NARA M31 roll 14, frame 0075](https://catalog.archives.gov/medialz/dc-metro/rg-059/603720/M31/M31-014/M31-014-0075.jpg).
+
+| Body line | Groups on 0075 | Reading at issue |
+|---|---|---|
+| 4 | `126 476 1356 1241 701< 1477 581 490 285 1569 126 1529 76 285` | 1569 reads *December*. The alphabetical sheet gives 1549 for *United States*. A clerk glossed 1569 as *U States* in the body of the December dispatch. The January copy has no such gloss. |
+| 5 | `418 490 1554 364` | *peace with Great Britain.* Both halves of the key give *Great Britain* for sheet entry 54 (Morris 1554) and *sp* for entry 254 (Morris 1354). |
+
+Andrew Beling’s first reader recorded 1554. His second reader saw 5 at first, transcribed a doubtful 3, then judged 5 likely after consulting the key and retained 1554 as a proposal. On 0075 the two middle figures have the same long upper stroke. Compare the third group in the line above, 1356, where the 3 has two rounded lobes and differs from the 5 beside it. A fresh reader given the manuscript without the candidate numbers, key or proposed words independently returned 1569 in line 4 and 1554 in line 5. This is another reading of the same copy. [First reader, L04–L05](first_reader_line_by_line_both_short_letters.md) · [Second reader, part C](second_reader_both_short_letters_transcription.txt) · [Second reader’s digit checks](second_reader_both_short_letters_digit_checks.json) · [Alphabetical key, frame 1056](https://catalog.archives.gov/medialz/dc-metro/rg-059/603720/M97/M97-013/M97-013-1056.jpg) · [Numerical key, frame 1057](https://catalog.archives.gov/medialz/dc-metro/rg-059/603720/M97/M97-013/M97-013-1057.jpg) · [December clerk and heading](../1814-12-30_No24/december_checks.md).
+
+The direct lookup confirms the first reader’s closing phrase. The integrated reading had counted each bracketed country name as one unresolved word. Removing the brackets around *Great Britain* counts its two words separately. No. 26 moves from 44/46 to 46/47. The single remaining gap is the country after “with the” in line 4.
