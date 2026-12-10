@@ -602,7 +602,7 @@ project's. Andrew Beling's transcription of the sheet and WAINUT's block reversa
   2026) and is not counted as a word. The mark itself, a small S-like sign with a second curl, like a section sign,
   cannot be named with certainty on the bitonal film; Weber's print of WE028 was not seen.
 - Words read from context where Morris's group does not give the word (counted as holes) - blocker: open-codes;
-  1569 for United States (No. 26),
+  1569 for United States (the one remaining gap in No. 26; the December clerk glosses a parallel occurrence),
   131 for re (No. 18), 1457, 1040 and 780.400.35 (No. 18), 209.13 and 572.1101 (No. 19), and the inferred words of the PR #200 letters and frame 0039. The
   key sheet is complete for these numbers: they are slips or private usages of the writer, and each needs another
   occurrence or a clear copy to settle.
@@ -875,3 +875,7 @@ Two changes at review, both in No. 27:
 No. 27 is 773 of 778 (0.994). The thirteen texts are **2,579 of 2,610 coded words (0.988), 31 holes**. Class and method
 unchanged: read in part (frame 0039 and the open places of section "Remaining gaps"), read after matching with key from
 external sources.
+
+## The closing words of No. 26 (11 December 2026)
+
+The January triplicate closes with 418 490 1554 364, “peace with Great Britain.” The shapes of 3 and 5 in the line above distinguish the two earlier transcriptions. Both halves of the codebook give this country for 1554. No. 26 now has 46/47 coded words supported. The thirteen-text total moves from the reviewed 2,579/2,610 to 2,581/2,611, with 30 gaps. [Manuscript, earlier readings and key](beling/letters/1815-01-27_No26/january_checks.md).

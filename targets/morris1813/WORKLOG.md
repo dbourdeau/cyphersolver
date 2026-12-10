@@ -17,3 +17,5 @@
 - 10 Dec 2026 (minimumnz with OpenAI Codex). Checked the six May conjectures on 0086–0087. Compared 1058 with its one-digit neighbours, the Louisiana sequence with Nos. 18 and 24, and the January cover letter with Noah’s 1813 agreement. Two readings meet the one-digit rule. Four remain open. [Evidence](beling/letters/1814-05-11_No14/may_checks.md).
 
 - 10 Dec 2026 (minimumnz with OpenAI Codex). Rechecked the body and postscript of No. 12 against the extract on 0087–0088. Confirmed the March 1815 clerk’s gloss at 844.728.129, checked the one-digit alternatives, and compared the 13 March 1814 tobacco vote with the issued decree. Two gaps resolved. [Sources and checks](beling/letters/1814-04-04_No12/april_checks.md).
+
+- 11 Dec 2026 (minimumnz with OpenAI Codex). Compared 1354 and 1554 in No. 26 against the hand’s 1356 on the same page and both halves of WE028. A separate manuscript-only reading returned 1554. Checked 1569 against the December clerk and retained the January conjecture. [Collation](beling/letters/1815-01-27_No26/january_checks.md).
