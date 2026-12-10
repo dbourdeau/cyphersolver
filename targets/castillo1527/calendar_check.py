@@ -1,4 +1,6 @@
 """Test the proposed landing date with sign values from outside the date clause."""
+from calendar import monthrange
+
 from capacity_check import distance, normalize, outside_reading, pattern_at, sign_evidence
 from replay import rows
 
@@ -34,6 +36,33 @@ def rank(pattern, calendar):
     return sorted(scores)
 
 
+def check_whole_clause(signs, training):
+    evidence = sign_evidence(signs, training)
+    stream, _ = pattern_at(signs, evidence, 1, len(signs))
+    clause = stream[59:73]
+    print("Unspaced clause with the date and second causa withheld:", clause)
+    # Keep the word order, but do not align day and month to separate spans.
+    nearby = {0: [], 1: [], 2: []}
+    exact_locations = set()
+    for month, month_forms in enumerate(MONTHS, 1):
+        for day, day_forms in enumerate(DAYS[:monthrange(1527, month)[1]], 1):
+            phrases = {normalize(f"en{d}de{m}".replace(" ", ""))
+                       for d in day_forms for m in month_forms}
+            cost = min(distance(clause, phrase) for phrase in phrases)
+            if cost in nearby:
+                nearby[cost].append((day, month))
+            for phrase in phrases:
+                for start in range(len(stream) - len(phrase) + 1):
+                    span = stream[start:start + len(phrase)]
+                    if all(c == "?" or c == letter for c, letter in zip(span, phrase)):
+                        exact_locations.add((start + 1, day, month))
+    print("Numbered dates by edit distance (day, month):", nearby)
+    print("Exact matches across the folio (start, day, month):", sorted(exact_locations))
+    for d in ("fin", "fines", "principio", "mediados", "primero", "postrero"):
+        best = min(distance(clause, normalize(f"en{d}de{m}")) for forms in MONTHS for m in forms)
+        print(f"en {d} de [month]:", best)
+
+
 def main():
     signs = [s for line in rows("decipherment.tsv") for s in line["reviewed_groups"].split()]
     outside = [w for w in rows("word_alignment.tsv") if int(w["last"]) < 60 or int(w["first"]) > 73]
@@ -49,6 +78,8 @@ def main():
     without_causa = [w for w in outside if int(w["first"]) != 575]
     double_holdout = outside_reading(signs, without_causa, 62, 66)
     print("Exact numbered days:", [word for cost, word in rank(double_holdout, DAYS) if cost == 0])
+
+    check_whole_clause(signs, without_causa)
 
     print("Recto alone, withholding both the landing date and elapsed time:")
     recto = [w for w in outside if w["to"].startswith("179r") and
