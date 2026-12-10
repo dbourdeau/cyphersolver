@@ -35,3 +35,5 @@ python targets/morris1813/beling/scripts/decode650.py targets/morris1813/beling/
 ~~~
 
 Separate model readers transcribed passages on 0039, 0050, and 0054–0055 without the key. Another independently read the two plain pages without the numerical copies. The apparatus records disagreements over small digits. The existing score of 340/350 belongs to frame 0039. The thirteen recovered groups are outside its score.
+
+The next passage in the proposal lists six agents and five destinations. [Surnames, places and the cover letter on 0054](agents_0050_0055.md).

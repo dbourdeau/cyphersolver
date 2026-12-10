@@ -21,3 +21,5 @@
 - 11 Dec 2026 (minimumnz with OpenAI Codex). Compared 1354 and 1554 in No. 26 against the hand’s 1356 on the same page and both halves of WE028. A separate manuscript-only reading returned 1554. Checked 1569 against the December clerk and retained the January conjecture. [Collation](beling/letters/1815-01-27_No26/january_checks.md).
 
 - 11 Dec 2026 (minimumnz with OpenAI Codex). Compared the break on 0039 with 0050, 0054–0055 and the plain pages 0059–0060. Checked the thirteen extra groups against WE028, corrected two abbreviated country names in the plain transcription, and re-examined the uncertain month numeral on 0055. [Collation and source images](beling/frame39/copies_0039.md).
+
+- 11 Dec 2026 (minimumnz with OpenAI Codex). Collated the list of agents on 0050 and 0055 with 0060 and checked the two adjacent surnames against historical records. Rechecked *vicinity* and *troops* on 0054 right. [Groups and evidence](beling/frame39/agents_0050_0055.md).
