@@ -3,7 +3,7 @@ import argparse
 import gzip
 import json
 import re
-from collections import defaultdict
+from collections import Counter, defaultdict
 from pathlib import Path
 
 from capacity_check import distance, normalize, pattern_at, sign_evidence
@@ -44,6 +44,17 @@ def main():
             # No omitted candidate can tie this result (>=3 per occurrence).
             assert best < (6 if name == "both" else 3)
             print(name, best, sorted(w for w, cost in costs.items() if cost == best))
+
+    outside_towns = [w for w in words if int(w["last"]) < 417 or int(w["first"]) > 498]
+    verb, counts = pattern_at(signs, sign_evidence(signs, outside_towns), 460, 464)
+    spelling = re.compile(verb.replace("?", "."))
+    matches = sorted(w for w in vocab if spelling.fullmatch(w))
+    print("Settlement verb, positions 460–464:", verb, counts, matches)
+    if args.corpus:
+        tokens = [normalize(w) for w in forms]
+        pairs = Counter((a, b) for a, b in zip(tokens, tokens[1:])
+                        if spelling.fullmatch(a + b))
+        print("Matching consecutive word pairs in the text layer:", sorted(pairs.items()))
 
     checked = repeated = 0
     for w in words:
