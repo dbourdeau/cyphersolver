@@ -1,0 +1,345 @@
+{
+ "unihan_missing": [],
+ "primary_H1": {
+  "entries": 218,
+  "A": 0.4009,
+  "adjacent_pairs": 217,
+  "adjacent_same_radical": 87,
+  "B": 0.7803,
+  "same_radical_pairs": 396,
+  "null_A_mean": 0.0185,
+  "null_A_max": 0.0553,
+  "null_B_mean": 0.4995,
+  "null_B_max": 0.6439,
+  "p_A": 9.999000099990002e-05,
+  "p_B": 9.999000099990002e-05,
+  "passes": true
+ },
+ "secondary_H1_from_0100": {
+  "entries": 206,
+  "A": 0.4049,
+  "adjacent_pairs": 205,
+  "adjacent_same_radical": 83,
+  "B": 0.7746,
+  "same_radical_pairs": 386,
+  "null_A_mean": 0.0199,
+  "null_A_max": 0.0634,
+  "null_B_mean": 0.4993,
+  "null_B_max": 0.6373,
+  "p_A": 0.0004997501249375312,
+  "p_B": 0.0004997501249375312,
+  "passes": true
+ },
+ "secondary_upstream_C": {
+  "entries": 63,
+  "A": 0.2742,
+  "adjacent_pairs": 62,
+  "adjacent_same_radical": 17,
+  "B": 0.8929,
+  "same_radical_pairs": 28,
+  "null_A_mean": 0.0154,
+  "null_A_max": 0.0968,
+  "null_B_mean": 0.5034,
+  "null_B_max": 0.8571,
+  "p_A": 0.0004997501249375312,
+  "p_B": 0.0004997501249375312,
+  "passes": true
+ },
+ "secondary_union_H1_upC": {
+  "entries": 259,
+  "A": 0.4419,
+  "adjacent_pairs": 258,
+  "adjacent_same_radical": 114,
+  "B": 0.8057,
+  "same_radical_pairs": 530,
+  "null_A_mean": 0.0178,
+  "null_A_max": 0.062,
+  "null_B_mean": 0.4996,
+  "null_B_max": 0.6189,
+  "p_A": 0.0004997501249375312,
+  "p_B": 0.0004997501249375312,
+  "passes": true
+ },
+ "verdict": "pass",
+ "out_of_place_H1": [
+  {
+   "code": "0005",
+   "char": "球",
+   "rad": [
+    96,
+    7
+   ],
+   "prev": "0004 三 (1, 2)",
+   "next": "0009 不 (1, 3)",
+   "doubtful": true,
+   "upstream": ""
+  },
+  {
+   "code": "0441",
+   "char": "德",
+   "rad": [
+    60,
+    12
+   ],
+   "prev": "0426 似 (9, 5)",
+   "next": "0456 來 (9, 6)",
+   "doubtful": false,
+   "upstream": ""
+  },
+  {
+   "code": "0474",
+   "char": "後",
+   "rad": [
+    60,
+    6
+   ],
+   "prev": "0469 係 (9, 7)",
+   "next": "0508 伏 (9, 4)",
+   "doubtful": false,
+   "upstream": ""
+  },
+  {
+   "code": "0589",
+   "char": "心",
+   "rad": [
+    61,
+    0
+   ],
+   "prev": "0553 催 (9, 11)",
+   "next": "0590 儘 (9, 14)",
+   "doubtful": true,
+   "upstream": ""
+  },
+  {
+   "code": "1358",
+   "char": "總",
+   "rad": [
+    120,
+    11
+   ],
+   "prev": "1353 宗 (40, 5)",
+   "next": "1376 實 (40, 11)",
+   "doubtful": false,
+   "upstream": ""
+  },
+  {
+   "code": "1696",
+   "char": "政",
+   "rad": [
+    66,
+    4
+   ],
+   "prev": "1695 因 (31, 3)",
+   "next": "1709 國 (31, 8)",
+   "doubtful": false,
+   "upstream": ""
+  },
+  {
+   "code": "2420",
+   "char": "所",
+   "rad": [
+    63,
+    4
+   ],
+   "prev": "2410 派 (85, 6)",
+   "next": "2447 海 (85, 7)",
+   "doubtful": false,
+   "upstream": ""
+  },
+  {
+   "code": "2974",
+   "char": "雖",
+   "rad": [
+    172,
+    9
+   ],
+   "prev": "2972 本 (75, 1)",
+   "next": "3008 果 (75, 4)",
+   "doubtful": true,
+   "upstream": ""
+  },
+  {
+   "code": "3149",
+   "char": "地",
+   "rad": [
+    32,
+    3
+   ],
+   "prev": "3053 查 (75, 5)",
+   "next": "3190 業 (75, 9)",
+   "doubtful": false,
+   "upstream": ""
+  },
+  {
+   "code": "3402",
+   "char": "愚",
+   "rad": [
+    61,
+    9
+   ],
+   "prev": "3384 早 (72, 2)",
+   "next": "3419 是 (72, 5)",
+   "doubtful": false,
+   "upstream": ""
+  },
+  {
+   "code": "3589",
+   "char": "者",
+   "rad": [
+    125,
+    4
+   ],
+   "prev": "3502 必 (61, 1)",
+   "next": "3744 懷 (61, 16)",
+   "doubtful": false,
+   "upstream": ""
+  },
+  {
+   "code": "6726",
+   "char": "欲",
+   "rad": [
+    76,
+    7
+   ],
+   "prev": "6708 遞 (162, 10)",
+   "next": "6729 還 (162, 13)",
+   "doubtful": false,
+   "upstream": ""
+  }
+ ],
+ "doubtful_codes": [
+  "0005",
+  "0144",
+  "0589",
+  "0676",
+  "1343",
+  "2872",
+  "2974",
+  "3489",
+  "3502",
+  "5511",
+  "6853"
+ ],
+ "doubtful_out_of_place": [
+  "0005",
+  "0589",
+  "2974"
+ ],
+ "disputed_bracketing": {
+  "0144": {
+   "H1": "遽",
+   "H1_rs": [
+    162,
+    13
+   ],
+   "upstream": "允",
+   "upstream_grade": "C",
+   "upstream_rs": [
+    10,
+    2
+   ],
+   "below": [
+    "0091 入 (11, 0) upC",
+    "0125 出 (17, 3) H1",
+    "0133 售 (30, 8) upC"
+   ],
+   "above": [
+    "0148 先 (10, 4) upC",
+    "0150 充 (10, 4) H1",
+    "0161 又 (29, 0) H1"
+   ]
+  },
+  "0240": {
+   "H1": "優",
+   "H1_rs": [
+    9,
+    15
+   ],
+   "upstream": "其",
+   "upstream_grade": "P",
+   "upstream_rs": [
+    12,
+    6
+   ],
+   "below": [
+    "0213 公 (12, 2) H1",
+    "0215 共 (12, 4) upC",
+    "0231 免 (10, 5) H1"
+   ],
+   "above": [
+    "0299 到 (18, 6) H1",
+    "0345 漏 (85, 11) H1",
+    "0348 債 (9, 11) H1"
+   ]
+  },
+  "1026": {
+   "H1": "將",
+   "H1_rs": [
+    41,
+    8
+   ],
+   "upstream": "多",
+   "upstream_grade": "P",
+   "upstream_rs": [
+    36,
+    3
+   ],
+   "below": [
+    "0839 商 (30, 8) H1",
+    "0948 或 (62, 4) H1",
+    "0949 強 (57, 8) H1"
+   ],
+   "above": [
+    "1031 對 (41, 11) H1",
+    "1074 如 (38, 3) H1",
+    "1077 好 (38, 3) H1"
+   ]
+  },
+  "4152": {
+   "H1": "現",
+   "H1_rs": [
+    96,
+    7
+   ],
+   "upstream": "甚",
+   "upstream_grade": "P",
+   "upstream_rs": [
+    99,
+    4
+   ],
+   "below": [
+    "4030 相 (109, 4) H1",
+    "4033 省 (109, 4) H1",
+    "4055 眾 (109, 6) H1"
+   ],
+   "above": [
+    "4154 理 (96, 7) H1",
+    "4252 百 (106, 1) H1",
+    "4271 立 (117, 0) H1"
+   ]
+  },
+  "5893": {
+   "H1": "答",
+   "H1_rs": [
+    118,
+    6
+   ],
+   "upstream": "表",
+   "upstream_grade": "P",
+   "upstream_rs": [
+    145,
+    3
+   ],
+   "below": [
+    "5822 藥 (140, 15) H1",
+    "5823 第 (118, 5) H1",
+    "5878 等 (118, 6) H1"
+   ],
+   "above": [
+    "5952 簡 (118, 12) H1",
+    "6107 趁 (156, 5) H1",
+    "6122 重 (166, 2) H1"
+   ]
+  }
+ }
+}
