@@ -1,0 +1,79 @@
+"""Replay the published numerical key comparisons on BNE RES/261/58."""
+import argparse
+import itertools
+import re
+import unicodedata
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+MARGINS = (985, 986, 987, 988, 989, 990, 991, 993, 994, 995)
+
+
+def grana_excerpt():
+    # Right panel of Tomokiyo's habsburg1.png, after Auer p. 162.
+    key = dict(enumerate("abcdefghi", start=8))
+    for first, consonant in [(31, "b"), (36, "c"), (61, "l"), (66, "m")]:
+        key.update({first + i: consonant + v for i, v in enumerate("aeiou")})
+    return key
+
+
+def read_groups():
+    groups = []
+    for line in (HERE / "transcription.txt").read_text().splitlines():
+        if re.match(r"^\d+:", line):
+            number, tokens = line.split(":")
+            for column, token in enumerate(tokens.split(), 1):
+                groups.append((int(number), column, int(token.rstrip("?")), token.endswith("?")))
+    return groups
+
+
+def compare_text(label, documents, strings):
+    texts = []
+    for document in documents:
+        decomposed = unicodedata.normalize("NFD", document.lower())
+        texts.append(re.sub("[^a-z]", "", decomposed))
+    print(f"{label}: {sum(map(len, texts))} letters")
+    for word in strings:
+        print(f"  {word}: {sum(t.count(word) for t in texts)}")
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--quijote", type=Path, help="Project Gutenberg pg2000.txt, UTF-8")
+    args = parser.parse_args()
+    key = grana_excerpt()
+    groups = read_groups()
+    numbers = [n for _, _, n, _ in groups]
+    hits = [n for n in numbers if n in key]
+    print(f"Grana excerpt: {len(hits)}/{len(numbers)} groups, {len(set(hits))} distinct values")
+    # The existing transcription preserves physical line endings, not word boundaries.
+    runs = []
+    for covered, items in itertools.groupby(groups, key=lambda item: item[2] in key):
+        block = list(items)
+        if covered and len(block) >= 3:
+            run = "".join(key[n] for _, _, n, _ in block)
+            print(f"  L{block[0][0]}:{block[0][1]} {run}")
+            runs.append(run)
+    pairs = [groups[i][:2] for i in range(len(numbers) - 1) if numbers[i:i + 2] == [62, 39]]
+    print("Grana le-co:", pairs)
+    low = [g for g in groups if g[2] < 100]
+    print(f"Cg.52 below both series: {len(low)}, including {sum(not g[3] for g in low)} certain")
+    print("Cg.51 above 188:", [(l, c, n) for l, c, n, _ in groups if n > 188])
+    print("Cg.51 title 154:", [(l, c) for l, c, n, _ in groups if n == 154])
+
+    texts = []
+    for number in MARGINS:
+        path = HERE.parent / "balbases1677" / "read" / f"R{number}.txt"
+        margin = path.read_text().split("# margin decipherment (contemporary)\n")[1]
+        texts.append(re.sub(r"\[[^\]]*\]", "", margin))
+    compare_text("Ten Balbases margins", texts, [*runs, "leco"])
+    if args.quijote:
+        source = args.quijote.read_text(encoding="utf-8-sig")
+        body = re.search(r"^\*\*\* START OF[^\n]+\n(.*?)^\*\*\* END OF", source, re.M | re.S)
+        if body is None:
+            parser.error("Could not find the Gutenberg start and end marker lines")
+        compare_text("Don Quijote", [body[1]], [*runs, "leco"])
+
+
+if __name__ == "__main__":
+    main()
