@@ -1,5 +1,7 @@
 # dorffler1684: Simon Dörffler to King Charles XI of Sweden, Kraków, 9 December 1684, image 209 right (Riksarkivet 19/101)
 
+> Round 34 (10 Dec 2026): filed in PR #1734 as its own folder (`dorffler1684`) and merged into `targets/dorffler1682/` as document `1684-12-09-v101p209` (one key, one folder); this file is the contributor's NOTES.md, kept as written. Paths below that start `targets/dorffler1684/` are now `targets/dorffler1682/v101p209/`. The review is in `../NOTES.md`; the hole's blocker is there relabelled no-key-material.
+
 **Status:** Read with the known original Riksarkivet key (`key.tsv`, transcribed by Mike German / Steps Ventures, CC BY 4.0) and `key_corrections.tsv` (223 *wie*, 225 *wir*), both byte for byte the files of `targets/dorffler1682/`. 46 cipher words: 45 as the key gives them, no slip, 1 hole. Read share 45 of 46 (0.978). No digit of the transcription is changed. The class is the reviewer's to set.
 
 This is the one cipher passage of the despatch, all of it on one right-hand page. A despatch of the same day to the Chancellor carries the same passage (image 206 right); it was transcribed separately as a witness and gives the same 138 groups.

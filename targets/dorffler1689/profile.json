@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "dorffler1689",
-  "title": "Simon Dörffler (Warsaw) to King Charles XI of Sweden: the despatches of 17 May 1689 (the Marienburg treasury) and 22 July 1689 (Brandenburg, Ducal Prussia and the Altona settlement), read with Dörffler's original key (Riksarkivet 19/102, catalogue 1773)",
+  "title": "Simon Dörffler (Warsaw) to King Charles XI of Sweden: the despatches of 17 May 1689 (the Marienburg treasury), 22 July 1689 (Brandenburg, Ducal Prussia and the Altona settlement) and 14 February 1690 (the Diet; 19/103 image 17), read with Dörffler's original key (Riksarkivet 19/102 and 19/103, catalogue 1773)",
   "documents": [
     {
       "id": "1689-05-17",
@@ -74,6 +74,42 @@
         "image_quality": "good",
         "notes": "25 cipher lines, 340 groups. Two AI passes of both pages agreed on 332 of 340 groups; a third read the six disputed lines; the majority text was frozen and hashed before decoding (work/transcription.txt). The last group of L02 has a digit in the binding fold. Mike German's one-pass transcription agrees on 330 of 340 groups. Not compared with the images by a person. See VERIFY.md."
       }
+    },
+    {
+      "id": "1690-02-14-v103p17",
+      "read": "read",
+      "shelfmark": "Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/103 (R0003597), image 17 right (cipher, 7 lines, four groups in the margin): the closing page of the despatch of Warsaw, 14 February 1690, which opens on image 16 right; no catalogue entry found for this volume",
+      "date": "1690-02-14",
+      "year": 1690,
+      "country": "Poland",
+      "route": "Simon Dörffler (Swedish resident, Warsaw) -> Charles XI",
+      "places": {
+        "from": "Warsaw",
+        "to": "Stockholm"
+      },
+      "language": "German",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "A contemporary decipherment between the lines above the cipher on image 17 right (read loosely: liegt nun der Cron Feldtherr mit den Sapiehern, dem CronMarschall, dem Woywoden von Posen und dem von Plotzk, unter der Decke, den Reichstag wird zum Ende bringen können). Not transcribed as a text here.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 119,
+        "distinct": 70,
+        "unit": "code groups",
+        "measured": true,
+        "file": "v103p17/transcription_1690-02-14.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF image R0003597_00017 (full size), right-hand page",
+        "image_quality": "good",
+        "notes": "7 cipher lines, 119 groups, four of them (211.119.127.28) in the left margin beside line 3. Two AI passes of the cipher lines agree on the first reading of all 119 groups (2 carry a second reading one reader allowed); the text was frozen and hashed before decoding (work/transcription.txt). The marginal groups are placed after the 5th group of line 3, where both readers, each on their own, describe a hash sign above the line; the rule was fixed before the reading. Two independent AI reviews against the image, read-only. Gemini 4 Neon through Antigravity (all files): before opening any file it described the marginal groups, the bar and the hash sign between 157 and 215, and read 24 groups from the image, all agreeing with the frozen text; it recounts 50 of 50 and would mark no hole. A model through Codex (the sign only) described the same marks before opening any file. Both note that the hash is as dark as the numbers but finer in stroke and may be the writer's or the decipherer's, and both count 47 of 51 for the order of the page. Mike German's one-pass transcription agrees on 117 of 119 groups. Not compared with the image by a person. See VERIFY.md."
+      }
     }
   ],
   "system": {
@@ -117,7 +153,7 @@
   "conditions": {
     "prior_solution": {
       "exists": "in archive",
-      "where": "The contemporary interlinear decipherment above most cipher lines on images 502-503; the original key is in Riksarkivet (Chifferklaver vol. 3, III:20), transcribed by Mike German; no printed edition found by the contributor (web searches, not repeated here)",
+      "where": "The contemporary interlinear decipherment above most cipher lines on images 502-503; the original key is in Riksarkivet (Chifferklaver vol. 3, III:20), transcribed by Mike German; no printed edition found by the contributor (web searches, not repeated here); for v103p17: the contemporary interlinear decipherment above the cipher lines on image 17; the original key (Chifferklaver vol. 3, III:20) is in Riksarkivet and was transcribed by Mike German (Steps Ventures), whose project also holds a rough one-pass transcription of this page. Google Books and archive.org full-text searches found no printed edition of this despatch.",
       "found": "before attempt",
       "used": true
     },
@@ -129,22 +165,28 @@
       "published key"
     ],
     "attack": "key from archive",
-    "human_role": "minimumnz (contributor) directed the AI sessions that transcribed the cipher, applied the key, read and translated the despatch; the 2 Dec 2026 maintainer note in research/dudout_dorffler1773/original_key/README.md named the key as held and the despatches as open for a reading with it. For p540 (PR #1640), Andrew Aymeloglu directed the AI sessions (transcriptions, key application, reading, translation, two independent AI reviews) and chose the family of despatches. He did not compare the transcription with the images.",
+    "human_role": "minimumnz (contributor) directed the AI sessions that transcribed the cipher, applied the key, read and translated the despatch; the 2 Dec 2026 maintainer note in research/dudout_dorffler1773/original_key/README.md named the key as held and the despatches as open for a reading with it. For p540 (PR #1640), Andrew Aymeloglu directed the AI sessions (transcriptions, key application, reading, translation, two independent AI reviews) and chose the family of despatches. He did not compare the transcription with the images. For v103p17 (PR #1750): Andrew Aymeloglu directed the AI sessions (transcriptions, key application, reading, translation, two independent AI reviews) and chose the family of despatches. He did not compare the transcription with the image.",
     "tools": [
       "decode.py (key application)",
       "IIIF crops of the Riksarkivet images",
       "decode.py (key application, copied from targets/dorffler1682, with key_corrections.tsv)",
       "work/verify.py (hash, edits, word list and counts)",
-      "IIIF images from Riksarkivet"
+      "IIIF images from Riksarkivet",
+      "decode.py (key application, copied from targets/dorffler1682/p386, with key_corrections.tsv)",
+      "work/margin_as_written.py (the count with the marginal groups read where written)",
+      "IIIF image from Riksarkivet"
     ],
     "models": [
       "OpenAI Codex (AI sessions of the contributor minimumnz: transcription, decoding, reading, blind second pass)",
       "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 20) (profile, replay of decode.py, reading review)",
       "Claude (Claude Code sessions of the contributor: three transcription passes, decoding, reading, translation)",
-      "Codex (OpenAI) and Gemini 4 Neon through Antigravity (independent read-only reviews of the files against the images)"
+      "Codex (OpenAI) and Gemini 4 Neon through Antigravity (independent read-only reviews of the files against the images)",
+      "Claude (Claude Code sessions of the contributor: two blind transcription passes, decoding, reading, translation)",
+      "Gemini 4 Neon through Antigravity (independent read-only review of the files against the image)",
+      "a model through Codex (independent read-only review of the sign that places the marginal groups)"
     ],
     "first_date": "2026-12-07",
-    "last_date": "2026-12-09"
+    "last_date": "2026-12-10"
   },
   "solution": [
     {
@@ -227,13 +269,52 @@
       "kind": "verification",
       "what": "Round-32 maintainer review of PR #1640: p540/work/verify.py passes and p540/decode.py reproduces its decryption; images R0003596_00540 and 00541 viewed at full size (the L02 fold digit not readable); recount 113 of 121 (0.934), read in part, every hole blocked from outside (Dörffler's own enciphering errors, whole-word groups one digit off, a digit in the fold). key_corrections.tsv (223 wie, 225 wir) accepted at the folder level: 17 May R02 225.17 now gives wird as written (count unchanged). Filed as dorffler1689p540 and merged here as document 1689-07-22-p540 (one key, one folder; same volume and catalogue entry).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "access",
+      "what": "v103p17 (PR #1750): Page chosen from Mike German's list of the coded pages of 19/100-103: a right-hand page holding the whole cipher of its despatch, looked at before the choice. Image R0003597_00017 fetched at full size from the Riksarkivet IIIF service; images 16 and 17 left looked at (clear text only). The rules for the count and for the marginal groups were written down before any reading.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "transcription",
+      "what": "v103p17 (PR #1750): Two AI passes of the cipher lines (first readings alike at all 119 groups). Both readers, not told of it, put the four marginal groups on their own row and describe a hash sign above line 3 between its 5th and 6th groups; by the rule fixed beforehand the groups are placed there. Text frozen and hashed before any decoding.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "key from source",
+      "what": "v103p17 (PR #1750): Mike German's transcription of the original key (key.tsv, as in targets/dorffler1682) applied by decode.py to the 119 groups with key_corrections.tsv (223 wie, 225 wir, accepted in round 32); 223 occurs once, 225 twice. No digit changed.",
+      "technique": [
+        "key matching"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "reading",
+      "what": "v103p17 (PR #1750): German reading and English translation: the Crown Hetman is in league with the Sapiehas, the Crown Marshal, the Voivodes of Posen and Plotzk and others, and it will be a great wonder if the King can thwart them all and bring the Diet to its end. 50 cipher words, all as the key gives them: no slip, no hole. With the marginal groups read where they are written: 47 of 51, or 49 of 51 if the displaced von Posen is counted as read.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "verification",
+      "what": "v103p17 (PR #1750): Two independent AI reviews against the image, read-only. Gemini 4 Neon through Antigravity (all files): before opening any file it described the marginal groups, the bar and the hash sign between 157 and 215, and read 24 groups from the image, all agreeing with the frozen text; it recounts 50 of 50 and would mark no hole. A model through Codex (the sign only) described the same marks before opening any file. Both note that the hash is as dark as the numbers but finer in stroke and may be the writer's or the decipherer's, and both count 47 of 51 for the order of the page.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "verification",
+      "what": "Round-34 maintainer review of PR #1750: work/verify.py and work/margin_as_written.py run and print the stated counts; decode.py reproduces the decryption; image R0003597_00017 viewed at full size (Riksarkivet IIIF): marginal groups 211.119.127.28 beside R03, hash sign over the gap after 157, the interlinear decipherment in the placed order. Marginal insertion accepted (marked by the sign, required by the syntax, followed by the decipherer): 50 of 50 cipher words (1.0), read; read as written it would be 47 of 51 (0.922). Filed as dorffler1690 and merged here as document 1690-02-14-v103p17 (one key, one folder; volume 19/103 has no catalogue entry).",
+      "result": "worked"
     }
   ],
   "outcome": {
     "class": "read in part",
     "key": "recovered",
     "method": "read with known key",
-    "method_basis": "Dörffler's original key (Riksarkivet Chifferklaver vol. 3, III:20), transcribed by Mike German and held here since 2 Dec 2026, applied to a new transcription of the cipher on images 502-503; the key was already recorded against catalogue 1773 (vetting.key_held). Round 32: the same key, with 223 and 225 exchanged (key_corrections.tsv), reads the despatch of 22 July 1689 (images 540 right and 541 left, PR #1640); the exchange makes R02 225.17 of 17 May read wird as written.",
+    "method_basis": "Dörffler's original key (Riksarkivet Chifferklaver vol. 3, III:20), transcribed by Mike German and held here since 2 Dec 2026, applied to a new transcription of the cipher on images 502-503; the key was already recorded against catalogue 1773 (vetting.key_held). Round 32: the same key, with 223 and 225 exchanged (key_corrections.tsv), reads the despatch of 22 July 1689 (images 540 right and 541 left, PR #1640); the exchange makes R02 225.17 of 17 May read wird as written. Round 34: the same key with key_corrections.tsv reads the cipher passage of the despatch of 14 February 1690 (19/103, image 17 right, PR #1750).",
     "first_break": false,
     "contribution": [
       "transcription"
@@ -271,6 +352,14 @@
         "note": "transcription of images 540 right and 541 left (340 groups, three AI passes), decipherment with the original key, German reading and English translation; worked with Claude, reviewed by Codex and Gemini (PR #1640, images 540 right and 541 left, merged here as p540/)",
         "date": "2026-12-09",
         "source": "https://github.com/aaymeloglu/unsolved-ciphers/tree/main/dorffler-1689",
+        "published": true
+      },
+      {
+        "who": "aymeloglu",
+        "role": "solution",
+        "note": "transcription of image 17 right (119 groups, two blind AI passes), decipherment with the original key, German reading and English translation; worked with Claude, reviewed by Gemini (PR #1750, merged here as v103p17/)",
+        "date": "2026-12-10",
+        "source": "https://github.com/aaymeloglu/unsolved-ciphers/tree/main/dorffler-1690",
         "published": true
       }
     ],
@@ -350,16 +439,38 @@
           "reader_kind": "model",
           "note": "Read the German of p540/reading_1689-07-22.md as sentences against the decryption (key.tsv with key_corrections.tsv) and the translation: it construes throughout (the rescript on Brandenburg's interest, the declaration on the security of Ducal Prussia at the last diet, Nostitz's remark to Zierowsky on the Holstein affair, the distrust lifted by the Altona treaty), holes scattered. Images R0003596_00540 and 00541 viewed at full size (Riksarkivet IIIF): the last group of L02 shows 31 and an upright running into the binding fold, not readable on the scan. Recounted from the reading: 121 cipher words, 8 holes, 8 one-digit slips counted as read, 113/121 = 0.934."
         }
+      },
+      {
+        "doc": "1690-02-14-v103p17",
+        "label": "14 February 1690, cipher on image 17 right (7 lines)",
+        "transcription": "v103p17/transcription_1690-02-14.txt",
+        "decryption": "v103p17/decryption_1690-02-14.txt",
+        "reading": "v103p17/reading_1690-02-14.md",
+        "translation": "v103p17/translation_1690-02-14.md",
+        "language": "de",
+        "state": "read",
+        "summary": "Dörffler names those he says are working together against the Diet: the Crown Hetman with the Sapiehas, the Crown Marshal, the Voivode of Posen and the Voivode of Płock, and others besides. It will be a great wonder if the King can thwart them all and bring the Diet to its end.",
+        "read_share": 1.0,
+        "cipher_words": 50,
+        "holes": 0,
+        "note": "Counted over work/words.txt (clear words left out): 50 cipher words as the key gives them with 223 wie and 225 wir (key_corrections.tsv), none with a slip, no hole. No digit of the frozen transcription is changed. Four groups written in the margin (211.119.127.28, von Posen) are placed after the 5th group of line 3 by a hash sign above the line; read where they are written they fall inside dem (de von Posen m Woywoden) and the count is 49 of 51 (0.961, work/margin_as_written.py) by the count fixed beforehand, and 47 of 51 (0.922) with von and Posen, out of their place in the sentence, not counted as read, which is how both reviewers count it. With key.tsv as transcribed: 47 of 50 literal (0.94), or 49 of 50 with 225 for 223 in the two wird as one-digit slips. Cron Feldtherr and Cron Marschalck are counted as two words each; as one each, 48 of 48. Filed by the contributor as its own folder (PR #1750); merged here in the round-34 review as document 1690-02-14-v103p17 (same key; files in v103p17/).",
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 34)",
+          "date": "2026-12-10",
+          "reader_kind": "model",
+          "note": "Read the German as sentences against the decryption, the key and the translation: it construes throughout (Hier liegt nun der Cron Feldtherr mit den Sapiehern, dem Cron Marschalck, dem Woywoden von Posen und dem von Plotzk ... unter der Decke; Gros Wunder wird es seyn ...). Image R0003597_00017 viewed at full size (4036 px): the four groups 211.119.127.28 stand in the left margin before R03 with a bar after them, and a hash sign stands above R03 over the gap after 157; the interlinear hand has dem Woiwoden von Poßen und dem von Plotzk, the order of the placed text. The placement is accepted: without von Posen the sentence has a Woywoden of no place beside dem von Plotzk, and as written the groups split dem. The translation follows the German. Not a person's check."
+        }
       }
     ],
     "key_file": [
       "key.tsv",
       "key_corrections.tsv"
     ],
-    "notes": "PR #1438 (minimumnz), catalogue 1773 is a whole volume (19/102, 1686-1689): this reads one despatch of it. The despatch of 22 July 1689 (images 540 right, 541 left; same volume and key) added in round 32 from PR #1640 (Andrew Aymeloglu), filed as dorffler1689p540 and merged here; key_corrections.tsv (223 wie, 225 wir) accepted in the same review.",
-    "fraction_read": 0.9195,
+    "notes": "PR #1438 (minimumnz), catalogue 1773 is a whole volume (19/102, 1686-1689): this reads one despatch of it. The despatch of 22 July 1689 (images 540 right, 541 left; same volume and key) added in round 32 from PR #1640 (Andrew Aymeloglu), filed as dorffler1689p540 and merged here; key_corrections.tsv (223 wie, 225 wir) accepted in the same review. The cipher passage of the despatch of 14 February 1690 (volume 19/103, image 17 right; no catalogue entry for that volume) added in round 34 from PR #1750 (Andrew Aymeloglu), filed as dorffler1690 and merged here (one key, one folder); its four marginal groups are placed by the insertion sign above line 3.",
+    "fraction_read": 0.9325,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "Two despatches read in part here: 17 May 1689 (reading_1689-05-17.md, 140 cipher words, 13 holes) and 22 July 1689 (p540/reading_1689-07-22.md, 121 cipher words, 8 holes, 8 one-digit slips counted as read): 240/261 = 0.9195."
+    "fraction_read_source": "Three despatches read here: 17 May 1689 (reading_1689-05-17.md, 140 cipher words, 13 holes), 22 July 1689 (p540/reading_1689-07-22.md, 121 cipher words, 8 holes, 8 one-digit slips counted as read) and 14 February 1690 (v103p17/reading_1690-02-14.md, 50 cipher words, no hole, the marginal groups placed by the sign): 290/311 = 0.9325."
   }
 }
