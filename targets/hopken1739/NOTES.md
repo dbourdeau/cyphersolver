@@ -95,6 +95,14 @@ by hand. Limitation: the text inside a mark is never checked against anything; a
 (heldout_test.py needs both arguments; with them it prints 138/164 in the frozen key, 111 matching the gloss, shuffled
 mean 25.5, maximum 36.)
 
+
+## Merge with hopken1735 considered (10 Dec 2026)
+
+The maintainer asked whether `hopken1739` (R0003582) and `hopken1735` (R0003581) should be one target, on the rule
+one key, one folder: merge only if they share a key. They do not, on present evidence: of the 122 groups valued in
+both key tables, 58 agree (hopken1735 1000 = k, here c; 1021 = f, here fensive; `targets/hopken1735/NOTES.md`). Same code family, different key state, so the
+two folders stay separate. Revisit if a revised key shows the disagreements are fitting errors.
+
 ## Remaining gaps
 
 - The French-glossed leaves 258, 259 and 261 are now transcribed (10 Nov 2026, see Escalation) but the key built from them
