@@ -52,7 +52,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 2425 · class A · priority 7.5 · open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 2425 · class A · priority 7.5 · in progress</p>
   <h1>Conde de Alcudia (Vienna) to the Carlist Secretaries of State Sierra and Arias Teijeiro: twelve letters, several wholly in letter cipher, tens of pages</h1>
   <p class="sub">By far the largest ciphertext in the Carlist-war volumes of the Deposito de la Guerra: several thousand letters in one or two related monoalphabetic or nomenclator-light systems, with plain letters of the same date as cribs and the matching Carlist court context. A joint attack with N.2 and N.5 (same correspondents' office) could give one key for a whole file.</p>
   <dl class="facts">
@@ -66,6 +66,7 @@
 </section>
 
 <main>
+<div class="callout blue"><p><strong>In progress here.</strong> <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/alcudia1837/NOTES.md" rel="noopener">targets/alcudia1837</a> is working on this cipher (status: in progress (keys in hand for both periods; four passages transcribed and word-divided, about 1,090 of the). Read its NOTES.md before you start, and hand it to your agent with this page: it records what was transcribed, tried and ruled out, and the next step.</p></div>
 <h2>Hand this page to your AI agent</h2>
 <p>Give your agent (Claude, ChatGPT or any assistant that can open web pages) this address and ask it to do the task on the page:</p>
 <p class="urlline">https://cyphersolver.com/solve/2425.html</p>
@@ -74,6 +75,10 @@
 This page: https://cyphersolver.com/solve/2425.html
 
 You are helping a public research project read historical cipher letters that nobody has read yet.
+
+START HERE: the project is already working on this cipher. Read these notes before anything else and
+build on them; they record what was transcribed, tried and ruled out, and the next step:
+  https://github.com/dbourdeau/cyphersolver/blob/main/targets/alcudia1837/NOTES.md  (status: in progress (keys in hand for both periods; four passages transcribed and word-divided, about 1,090 of the)
 
 BEFORE YOU START: say you are working on it, so nobody else repeats the work: https://github.com/dbourdeau/cyphersolver/issues/new?template=claim.yml&amp;title=Working+on%3A+catalogue+2425&amp;catalogue=2425
   (a soft claim; it shows on this page within a few hours and lapses after 14 days without activity).
@@ -90,19 +95,20 @@ THE CIPHER
 
 WHAT IS KNOWN
   Status: 9 Nov 2026 (Brice Dudout, issue #367, not checked by the project): partial, not validated: the keys of nos. 728 (29 May 1837) and 746 (2 Sep 1837) recovered; one held-out measurement 0.787 against 0.419 (margin 0.368, under the 0.85 threshold); a Vigenere-type table of two alphabets with a riddle keyword. Earlier: PARES: 'Varias cartas estan cifradas' (nine letters to Arias Teijeiro, 2-15 Sep 1837, three to Sierra, 29 May 1837). Images seen (1-40 of 61): each cipher letter is a run of single letters (about 18-20 distinct, x, g, y, b, l, p, t, m frequent) with no word spaces, written over whole pages, interleaved with letters in clear that carry the same news (Don Carlos's expedition, the Estella court, correspondence routes). No decipherment, interlinear or marginal, on any leaf seen. Same fonds, same year and same hand type of cipher as N.2 (Azuares) and N.5 (Villafranca) from the first batch (merged as leads 2421-2424).
-  Outcome so far: not yet attempted by the project
+  Outcome so far: In progress here, in targets/alcudia1837/.
   Prior-art check: open as far as checked (9 Nov 2026): known.py (Alcudia, Arias Teijeiro, shelfmark) finds nothing; web searches on the correspondents and shelfmark with cifra/cifrada, and on Carlist cryptography, returned no edition, study or decipherment
   Check first: Open images 41-61; type the cipher letters of nos. 728, 746, 747 and test frequency (index of coincidence) for a simple or homophonic substitution; use the clear letters nos. 726, 727, 744, 745 for crib context. Compare the cipher alphabet with N.2 (Azuares) and N.5.
   Class A: a sibling letter with a decipherment is in the same volume or series, so matching it is the first move.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/alcudia1837/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/alcudia1837/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/alcudia1837/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -142,7 +148,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/alcudia1837/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+2425&amp;target=catalogue+2425
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -161,9 +167,9 @@ If you cannot open issues or pull requests, write this report for your human to 
 
 
 <p><b>Status and prior art.</b> 9 Nov 2026 (Brice Dudout, issue #367, not checked by the project): partial, not validated: the keys of nos. 728 (29 May 1837) and 746 (2 Sep 1837) recovered; one held-out measurement 0.787 against 0.419 (margin 0.368, under the 0.85 threshold); a Vigenere-type table of two alphabets with a riddle keyword. Earlier: PARES: 'Varias cartas estan cifradas' (nine letters to Arias Teijeiro, 2-15 Sep 1837, three to Sierra, 29 May 1837). Images seen (1-40 of 61): each cipher letter is a run of single letters (about 18-20 distinct, x, g, y, b, l, p, t, m frequent) with no word spaces, written over whole pages, interleaved with letters in clear that carry the same news (Don Carlos's expedition, the Estella court, correspondence routes). No decipherment, interlinear or marginal, on any leaf seen. Same fonds, same year and same hand type of cipher as N.2 (Azuares) and N.5 (Villafranca) from the first batch (merged as leads 2421-2424).</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project. Prior-art check: open as far as checked (9 Nov 2026): known.py (Alcudia, Arias Teijeiro, shelfmark) finds nothing; web searches on the correspondents and shelfmark with cifra/cifrada, and on Carlist cryptography, returned no edition, study or decipherment.</p>
+<p><b>Outcome so far.</b> In progress here, in targets/alcudia1837/. Prior-art check: open as far as checked (9 Nov 2026): known.py (Alcudia, Arias Teijeiro, shelfmark) finds nothing; web searches on the correspondents and shelfmark with cifra/cifrada, and on Carlist cryptography, returned no edition, study or decipherment.</p>
 <p><b>Check first.</b> Open images 41-61; type the cipher letters of nos. 728, 746, 747 and test frequency (index of coincidence) for a simple or homophonic substitution; use the clear letters nos. 726, 727, 744, 745 for crib context. Compare the cipher alphabet with N.2 (Azuares) and N.5.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/alcudia1837/NOTES.md" rel="noopener">targets/alcudia1837/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/alcudia1837" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -186,7 +192,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=a5e122e6"></script>
+<script src="catalogue-data.js?v=e4098bfe"></script>
 <script src="site.js?v=08b955d0"></script>
 </body>
 </html>
