@@ -37,3 +37,11 @@ Lead vetted by Andrew Beling, 13 Nov 2026 (PR #580): open, code book not identif
 - Counts recounted by hand from `transcription.txt`: 42 / 96 / 30 words (168), of which 15 / 56 / 18 code words (89) and 27 / 40 / 12 clear words (79, 47%), as stated; RECOMMIT (counted as code) and RESPONSE (counted as clear) are the contributor's judgment calls, stated in `reading.md`.
 - Not re-run: the archive.org OCR downloads behind the coverage table, and the HathiTrust searches (made in the contributor's browser). The files named under "Frozen files" (PREREG.md, codecheck.py, screening_results.txt) are not in the folder; the hash of `transcription.txt` matches (39461eba...). The order of events (criterion before screening, with the declared deviation) is by the contributor's record.
 - Outcome: not solved. `fraction_read` 0.47 is the share of clear words, not a reading; nothing is decoded.
+
+## December 11 source comparison (minimumnz with OpenAI Codex)
+
+Sinclair reached New York on Thursday, May 4 after leaving Mexico City on Sunday because of his son's illness. The dispatches give an independent travel chronology. The Saturday telegram’s meeting place remains unresolved. Zevely's own September 25, 1923 letter also explains his trip to Cheyenne for the October 1 hearing in the Taylor case. The letter quoted inside the October 1 telegram remains unidentified. [Itinerary and letter](source_checks.md)
+
+The printed Stubbe oil-industry code excludes the three five-letter words and both halves of GLADSOMELY by consecutive entries. The ABC sixth edition uses five-letter words. Earlier ABC fourth-edition scans give nine word hits but incompatible phrases. Three of Wahlberg’s codewords already occur in Ager in 1880. See the [printed checks](source_checks.md) and [106-file OCR manifest](screen_words.tsv). The three wires still have 89 unread codeword occurrences. The separate 1916 pencil glosses remain the only directly attested personal names.
+
+For continued work, Rice lists Zevely's 1922 case correspondence at box 22, folder 18, and miscellaneous files at box 22, folder 24. Neither listing identifies a cipher key. [1922 files](https://archives.library.rice.edu/repositories/2/archival_objects/359177) · [1922–26 files](https://archives.library.rice.edu/repositories/2/archival_objects/359183)
