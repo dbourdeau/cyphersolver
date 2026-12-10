@@ -1,0 +1,23 @@
+{
+ "system": "simple substitution of German letters by geometric signs (corners, triangles, strokes and bars with dots); the capitals are transcription labels",
+ "source": "Youngwoo Yoon with OpenAI ChatGPT (GPT-6), issue #1738 (10 Dec 2026), recovered from the ciphertext; y, w and g rest on signs that occur once",
+ "signs": {
+  "A": {"shape": "rising slash with marks on both sides", "value": "s"},
+  "B": {"shape": "7-shaped open corner", "value": "e"},
+  "C": {"shape": "single descending diagonal", "value": "l"},
+  "D": {"shape": "steep stroke, dot at right", "value": "b"},
+  "E": {"shape": "upright triangle", "value": "t"},
+  "F": {"shape": "steep stroke, dot at left", "value": "d"},
+  "G": {"shape": "horizontal bar, dot below", "value": "u"},
+  "H": {"shape": "forked stroke, usually with a dot at right", "value": "r"},
+  "I": {"shape": "L-shaped corner", "value": "c"},
+  "J": {"shape": "L-shaped corner with interior dot", "value": "h"},
+  "K": {"shape": "circle with central dot", "value": "i"},
+  "L": {"shape": "saltire with dot below the crossing", "value": "f"},
+  "M": {"shape": "7-shaped corner with interior dot", "value": "y", "note": "occurs once; value from context"},
+  "O": {"shape": "horizontal bar, dot above", "value": "n"},
+  "P": {"shape": "oblique, left-pointing triangle", "value": "a"},
+  "Q": {"shape": "inverted triangle with a central vertical stroke", "value": "w", "note": "occurs once; value from context"},
+  "R": {"shape": "left stem with diverging rays", "value": "g", "note": "occurs once; value from context"}
+ }
+}
