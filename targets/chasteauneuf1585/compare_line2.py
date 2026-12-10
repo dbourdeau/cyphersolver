@@ -39,6 +39,17 @@ def main():
     print("Additional matches in its published key:", compatible)
     print("Previously available sign values:", len(exact) + len(compatible), "/", len(expected))
 
+    # The manuscript separates two shapes that November labelled alike.
+    # Each control is a different word on the original. See NOTES for the strokes.
+    angular_c = [(2, 17), (3, 3), (5, 12)]
+    hooked_o = [(4, 9), (5, 27), (2, 30)]
+    assert all(signs[line][pos - 1] == "ч" for line, pos in angular_c)
+    assert [signs[line][pos - 1] for line, pos in hooked_o] == ["ʃ", "ч", "ч"]
+    assert old[4][8] == "o" and expected[29] == "o"
+    supported = set(exact + compatible) | {30}
+    print("With the manuscript o at 30:", len(supported), "/", len(expected))
+    print("Outside this count:", sorted(set(range(1, len(expected) + 1)) - supported))
+
 
 if __name__ == "__main__":
     main()
