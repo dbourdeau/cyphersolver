@@ -148,7 +148,8 @@
    "kind": "transcription",
    "what": "Round-32 palaeographic upgrade by impossiblebearclaw: split straight-stem d (10 tokens -> s, d<->ś) from round o_ac/ó (12 tokens -> n, ń/n<->ó), restored 3 scan-verified z=i readings (L03 kaliski, L07 kilka, L13 hetmanie) and L01 przyszło (a_og c i h c_ac i a_plus a across cancelled false start) in transcription_human.txt (766 tokens, 38 types, 0 polyphony); built zero-polyphony replay.py (0 silent, 0 dropped) and Round-32 reading.md (122/143 = 85.3%).",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-10", "kind": "verification", "what": "Project review of PR #1705 (round 33). Recounted reading.md: 143 cipher words, 21 with a bracket, 122 read (85.3%); v10_relabel.measure gives 0.808 because it counts each bracket in a word (29 hole marks). The rise from 95 to 122 is partly the split (d -> s, ó -> n), przyszło and three z = i, and partly a change of count: words the reference lexicon lacks but which are Polish of the time (pieniądzę, mianego, Wda) now count; lexicon count 104 of 143. verify_1593.py PASS, _check_profile valid, _replay --check reproduces (14 of 766 signs marked, 0 unmarked), holdout check valid (v1 untouched); _validate not re-run (pl-1790 corpus not local), contributor's pass recorded. The split was made after the decode was seen; the comparison plate is too coarse to judge it and szukajwarchiwach was not reachable from this session, so it rests on the contributor's review. Page updated. Class unchanged: read in part, under the bar.", "result": "worked"}
  ],
  "outcome": {
   "validation": {"date": "2026-12-10", "model": "pl-1790", "file": "validation.tsv", "tokens": 766, "types": 38, "tokens_per_type": 20.16, "score": -2.822, "nulls": {"random keys": {"n": 200, "mean": -6.125, "sd": 0.475, "max": -4.925, "z": 6.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.671, "sd": 0.067, "max": -3.616, "z": 12.7, "p": 0.1429}}, "power": -2.977, "verdict": "pass", "notes": "claimed per-occurrence score -2.822; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.977"},
@@ -199,11 +200,11 @@
     "read_share": 0.853,
     "reading_review": {
      "grade": "B",
-     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 20)",
-     "date": "2026-12-07",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 33)",
+     "date": "2026-12-10",
      "reader_kind": "model",
      "independent": false,
-     "note": "Read reading.md and translation.md as Polish against decode_human.txt: the thread holds (the writer could not write for suspicion of correspondence; the Voivode of Kalisz on unpaid troops and French designs on Corsica; Branicki ill at Białystok; Ogiński routed and Bielak blamed, his deputed officers asking pardon and winter quarters; the Primate crossing the Vistula toward Elbląg, said to be led to Moscow), with 49 holes marked in place, several of them plainly slips (kaliskn, hetmasze, oficowie). Coherent but raw in places and only 66.0% sure words (shape reading: 15% of sentences clean in the raw decode), hence B, not the contributor's A. Not checked against the scans. The contributor's own review (grade A, person assisted by a model, 2026-12-07) is recorded in the profile history and in human_check."
+     "note": "Re-read reading.md (edition of 10 Dec 2026) and translation.md as Polish against decode_human.txt: the thread holds on every line (suspicion of correspondence; the Voivode of Kalisz on unpaid troops and Corsica; Branicki ill at Białystok; Ogiński routed and Bielak blamed; the Primate led toward Moscow). 143 cipher words, 21 with a supplied letter (recounted here), 122 read (85.3%); a few unbracketed words are odd spellings (piesa for piesza) and [d]omgłosić is not a clear word. The d/ó split and przyszło rest on the contributor's look at the scan; the scans could not be opened here. B, not A: under the bar and not checked against the scans."
     },
     "summary": "Warsaw dispatch (autumn 1771) to Forbes, secretary to Crown Grand Treasurer Teodor Wessel at Bielsko/Biała, reporting Voivode of Kalisz Ignacy Twardowski's remarks on Crown Foot Guard pay arrears and French designs on Corsica, Branicki's grave illness at Białystok, Ogiński's rout at Stołowicze (blamed on Tatar General Józef Bielak), and Prince Primate Gabriel Podoski crossing the Vistula at Bielany under a 200-man Russian escort."
    }
