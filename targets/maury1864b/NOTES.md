@@ -1,5 +1,9 @@
 # Maury to Richard Taylor, Mobile, 19 and 22 November 1864
 
+Status: read in part (14 read of 24 cipher words: 3 of 5 on 19 November, 11 of 19 on the 22 November copy; every gap
+blocked from outside: a hole in the paper, a letter the encipherer did not write, and the copyist's errors). Contributed
+by Andrew Beling (ajbeling), with AI agents, PR #1663 (10 Dec 2026). Write-up: `docs/maury1864b.html`.
+
 Two telegrams from Maj. Gen. Dabney H. Maury at Mobile to Lt. Gen. Richard Taylor, in the Brent Collection of the Louisiana State Museum (Louisiana Historical Center, New Orleans, RG 55, LSM 8932.1 items 95 and 96). Both use the Confederate keyword COMPLETEVICTORY, run on continuously over the cipher letters, as in Maury's telegram to Beauregard of 13 November 1864 (`targets/maury1864`).
 
 - **19 November 1864 (item 95)**, received copy on a Southern Telegraph Companies form. The four cipher groups give the strength figure: "My last field return exhibits **forty four hundred an[d] two** effective total." "Forty four hundred" is fixed by the key at the rule's own starting point; "two" needs one keyed letter (the D of AND) to be missing from the sheet. The rest is in clear: a raid from Pensacola captured a cavalry picket commanded by a lieutenant and returned to Pensacola. We found no written decipherment of this telegram; a pencil note on the back may be an earlier reader's trial of the key (Prior readers).
@@ -95,6 +99,19 @@ The copy also leaves out the clear words "force at Pensacola" that the received 
 - [x] print: Official Records, series I, vol. XLV, parts 1 and 2, vol. XXXIX, part 3 and vol. LII, parts 1 and 2 searched by text for the 19 November telegram (not found); the abstract of returns for 20 Nov 1864 (vol. XLV, part 1, p. 1232) compared; the Union report of the Pensacola raid of 16-17 November found and compared (vol. XLIV, pp. 418-419).
 - [x] key-rebuild: not needed; the key is complete and fixed. The places where the sheets lack keyed letters were located (`check.py`, EVENTS).
 - [x] retry: every doubtful letter re-read on enlarged crops and regraded against the replay (Transcription doubts).
+
+## Maintainer review (round 33, 10 Dec 2026)
+
+- `check.py` and `verification/replay_decode.py` rerun: output as above (87/98 and 102/122; decode.py identical to
+  `decode_v1.txt`). An independent decode of the 19 November groups with COMPLETEVICTORY from C gives
+  FORTYFOURHUNDR?DANPPD, and TWO with one keyed letter skipped after AN, as stated.
+- Both DigiCert replies verify (`openssl ts -verify`) against `freeze/protocol.sha256` and `freeze/settled.sha256`, and the
+  four hashed files match them. The registered test missed; the reading rests on the post-freeze evidence above.
+- Counted in words for the read bar: 14 read of 24 cipher words (the profile had given the letter share, 0.985, as
+  `fraction_read`). TWO is counted as read: the skipped key letter is the D that AND needs, so one missing letter
+  explains both; its H sits on a pinhole (N gives TWS).
+- The scans are a research copy and were not seen at review. Same key as `targets/maury1864` (Maury to Beauregard,
+  13 Nov 1864); kept as its own folder because the letters are another collection and recipient.
 
 ## Files
 
