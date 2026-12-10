@@ -26,3 +26,5 @@ The [base-and-mark trial](mark_trial/README.md) records two distinct bases with 
 The [extended transcription and five-base comparison](BASE-PASSAGES.md) identify 800 foreground positions and correct four earlier classifications. Recto lines 15 and 23 have five consecutive bases in common with three changes of mark.
 
 The [line-by-line reading of the surrounding Italian](CLEAR-PASSAGES.md) identifies a request by the cardinal of Sion for a 1,000-ducat loan and an offer of goods to pledge. The text abbreviates the proposed intermediary as “don Gio.” Contemporary correspondence suggests Juan Manuel.
+
+The [cross-face curl check](FOLIO-CHECK.md) brings coverage to 805 foreground positions and documents the exception to the usual corner before a loop with two ticks below.
