@@ -549,3 +549,7 @@ PR #1728 (fifteen commits, minimumnz with OpenAI Codex; closes issue #1727) inte
 ## Independent sign map of the verso (11 December 2026)
 
 A fresh reader transcribed the fourteen lines from Mena García’s verso plate. It found 241 substantive positions, matching each editorial line length, and one additional terminal slash. A graphic map learned on lines 1–7 reproduced 97/120 held-out signs on lines 8–14. Twenty positions had tied or absent training evidence. The three other differences are the single stem in *León*, the closed 8 in the second *causa* and the 15/45 in the second *Hernandes*. An independent implementation reproduced both the sign and key-value counts. The comparison measures the reproducibility of the transcription. The project’s 116/142-word edition still rests on a contextual key. [Sign inventory, line-by-line results, manuscript and shuffled digit comparison](verso_collation/README.md).
+
+### The date sign on two recto reproductions
+
+Two enclosed spaces appear in the fourth sign of the proposed *cinco* at three consecutive midrange contrast settings on both recto reproductions. None of the other eleven recto examples has both enclosures at those settings. On the printed verso the sign opening the second *causa* and the ordinary *a* at v.2.16 in *cavallo* both have two enclosures. A letter value still needs support from its word. The day’s initial sign occurs only once, and the date remains conjectural. [All twenty positions, threshold test and plate coordinates](verso_collation/eight_forms.md).
