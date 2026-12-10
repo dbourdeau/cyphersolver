@@ -46,7 +46,7 @@ The figure is of the same size as, not equal to, the printed returns. The abstra
 |---|---|---|---|
 | REINFORCEMENTS | FVGPTAGWIIBU | FVGPTAGNIFIIBU | two keyed letters missing; the Rosenbach exhibit prints the same twelve letters |
 | THOUSAND (1st) | FWZGKEIL | FWZYLEIL | K for L also in the Rosenbach received copy (photograph): the error was already in the 1864 text |
-| FROM, REINFORCEMENTS, POSSIBLE | W | N | in this hand W and N are both a hooked double arch (compare "Nov" and "Will" on the sheet); not counted among the 11 differences, but FROM is counted as a hole in the word count because the strict text has W |
+| FROM, REINFORCEMENTS, POSSIBLE | W | N | in this hand W and N are both a hooked double arch (compare "Nov" and "Will" on the sheet); counted among the 11 differences where the replay wants N (FROM, POSSIBLE); FROM is a hole in the word count because the strict text has W |
 | DESERTERS, FARRAGUTS, URGES | K K, H, Z | X X, X, X | the copy's X is miswritten; the Rosenbach photograph shows X X and X in the first two (URGES is beyond the photographed part) |
 | FARRAGUTS, THOUSAND | G, G | Y, Y | the copy's Y is miswritten; the Rosenbach photograph shows Y |
 | DESERTERS, POSSIBLE | T, J | V, I | copying errors |

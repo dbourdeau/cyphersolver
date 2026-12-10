@@ -3438,7 +3438,7 @@ PAGES = [
          rights='Archivo Hist&oacute;rico Nacional, Madrid, DIVERSOS-COLECCIONES,193,N.99 and N.94 (PARES); no image reproduced'),
     dict(slug='seward1867', footer_date='December 2026', label='Seward to Yeaman, Jan 1867', year='1867', y=1867.03, place='Washington &rarr; Copenhagen', st='solved', stt='external key matched',
          title='Seward to Yeaman, 12 January 1867',
-         blurb='A copy of Seward&rsquo;s No. 1 cable to the US minister at Copenhagen, twelve numbers in the State Department code in which 1385 is the. Andrew Beling decoded it with his transcription of the surviving code sheet, unchanged: TELL RAASLOFF HASTE IMPORTANT, on the Danish West Indies negotiation. The plain text had been printed in a Senate report of 1898; 3 of 4 cipher words read, the hole a surplus t.',
+         blurb='A copy of Seward&rsquo;s No. 1 cable to the US minister at Copenhagen, twelve numbers in the State Department code in which 1385 is the. Andrew Beling decoded it with his transcription of the surviving code sheet, unchanged: TELL RAASLOFF HASTE IMPORTANT, on, the contributor notes, the Danish West Indies negotiation. The plain text had been printed in a Senate report of 1898; 3 of 4 cipher words read, the hole a surplus t.',
          quote='&ldquo;Tell Raasloff haste important.&rdquo;',
          rights='William L. Clements Library, University of Michigan (research copy, not reproduced); key: NARA M97 roll 13, transcribed by Andrew Beling'),
     dict(slug='pigeongrammes1870', label='Inspectors&rsquo; code, Paris siege 1870', year='1870', y=1870.84, place='Tours &rarr; Paris', st='partial', stt='read in part',
