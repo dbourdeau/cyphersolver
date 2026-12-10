@@ -26,7 +26,7 @@
       },
       "transcription": {
         "by": "llm from images",
-        "source": "ASF IIIF color scans. signs.tsv contains position-level descriptions for 6 recto and 15 verso lines. See WORKLOG.md for omitted lines and uncertainty."
+        "source": "ASF IIIF color scans. signs.tsv locates candidate signs on all 23 recto and 15 verso cipher-bearing lines. WORKLOG.md describes disputed boundaries and the partial sign concordance."
       }
     }
   ],
@@ -34,7 +34,7 @@
     "types": [
       "undetermined"
     ],
-    "summary": "Drawn signs, often with detached bars, curls, ticks or dots. A seven-sign sequence recurs across the two faces. Sign values and system remain unknown.",
+    "summary": "Drawn signs with detached bars, curls, ticks and dots. Several sign sequences recur across and within faces, including two groups of six and five signs flanking a short variable passage. Sign values and system remain unknown.",
     "symbol_kind": "symbols",
     "distinct_symbols": "unknown",
     "diacritics": {
@@ -68,12 +68,17 @@
   "solution": [
     {
       "kind": "transcription",
-      "what": "Located 38 cipher-bearing rows. Recorded candidate centers and shapes for 21 rows. Areas of ambiguous segmentation have been retained.",
+      "what": "Recorded position-level shapes on all 38 cipher-bearing lines. The lower recto was independently segmented in two passes. Competing boundaries and uncertain signs have been retained.",
       "result": "partial"
     },
     {
       "kind": "verification",
       "what": "Compared both faces and registered show-through for a seven-sign repeat. An independent reading reproduced it and compared 184 versus 185 candidate positions on the final seven verso rows.",
+      "result": "worked"
+    },
+    {
+      "kind": "verification",
+      "what": "Compared the two scans for five further sites of repetition, distinguishing full marked signs from repeated bases with differing modifiers. The six- and five-sign runs on r10 and v5 recur in the same order.",
       "result": "worked"
     }
   ],

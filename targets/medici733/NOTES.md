@@ -1,6 +1,6 @@
 # Medici 733
 
-The [working transcription and scan guide](WORKLOG.md) records the extent of the text, the seven-sign repeat and the checks against the opposite surface. The cipher remains open.
+The [working transcription and scan guide](WORKLOG.md) records the extent of the text, the repeated passages and the checks against the opposite surface. The cipher remains open.
 
 ## Transcription doubts
 
@@ -10,3 +10,9 @@ The [working transcription and scan guide](WORKLOG.md) records the extent of the
 - r6, immediately after x1178. The low isolated dot's association with the last sign remains uncertain.
 - r11, near x264. The dots beside the squared loop match darker dots on the verso. The terminal sign at x284 carries an overbar.
 - v11 around x618, v14 around x640 and v15 around x670–918. Two independent passes give different boundaries in these regions. Both sets of centers are retained. No key or plaintext is available to adjudicate them.
+
+- r15–23. [A second independent segmentation](recto-center-check.tsv) gives 280 positions against 266 in the accompanying detailed reading. Differences include the broad sign around r20 x727 and the exposed sliver near the paper edge on r22 x1148. The last candidate on r17 x1224 has weak ink and limited reverse-side coverage.
+- r7.28. The C-shaped base is open to the right. Its two lower dots persist when compared with the opposite face. It recurs at r11.25.
+- r1.14 and v5.6. The first lower dot of the corner at r1 x939 is faint. Two high dots near v5 x320 sit closer to the previous line's bracket. These affect the degree of confidence in the first part of the eight-base comparison.
+- v5.8 and v6.17. The apparent overbar on the former and low dots on the latter align with darker marks on the reverse. The common foreground base is a crossed lower corner.
+- r19.31. The fourth sign of the group is faded where it approaches the paper edge. Its match with v3.18 is probable.
