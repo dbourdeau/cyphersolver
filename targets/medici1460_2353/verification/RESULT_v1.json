@@ -1,0 +1,52 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v1.json",
+ "name": "medici1460_2353 H1: L01-L11 strict key -> untouched Blind Reader A transcription of L12-L19 (ASF MAP CXIX 126)",
+ "measured_at": "2026-12-10T18:33:35Z",
+ "manifest": "MANIFEST_v1.sha256",
+ "manifest_sha256": "7335421565b7806dcc1b86e38f91aa3fe207921230516c2ab58cc5f8f5353b45",
+ "frozen_files": {
+  "PROTOCOL_v1.json": "3d4ba2442f9b73ec3b842eb525c15f2cfbe8bced7c2ad1ce8d522a382457ed9b",
+  "key_v1.tsv": "3698651fd46c38dee556c94e2159f1ad331a377b1a35e2cbf6fa75fa2542d897",
+  "holdout_v1_blind_a_L12_L19.txt": "c3de5d041e03cce4ad1f4e76dab0feff0850acdc860a9e088768259c2f154188",
+  "lexicon_it.txt": "d3a5777c72e3694232b4ab7854f5e08b7fb7845f47041f8d3843e7a7f1c6b8ad"
+ },
+ "git": {
+  "manifest_commit": "c208bcaf6067fd46f03ab8d96ff5dc3ef53a7d0d",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v1.sha256.tsr",
+   "time": "2026-12-10T18:33:29Z"
+  },
+  "head_at_measure": "c208bcaf6067fd46f03ab8d96ff5dc3ef53a7d0d"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.15.2",
+ "metric": "lex",
+ "groups": 259,
+ "coverage": 0.9807,
+ "score": 0.7529,
+ "controls": {
+  "n": 200,
+  "seed": 12345,
+  "best": 0.344,
+  "p95": 0.2538,
+  "mean": 0.1575,
+  "sd": 0.0562,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 10.59,
+ "criterion": {
+  "threshold": 0.45,
+  "margin": 0.25,
+  "bar": 0.594
+ },
+ "verdict": "VALIDATED"
+}
