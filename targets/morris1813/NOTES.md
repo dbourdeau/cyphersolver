@@ -11,7 +11,7 @@ added at the integration of 12 Nov 2026. The state of each text, the counts and 
 The word counts and the state of each text were changed once more on 14 Nov 2026, when the sign 370 was taken as
 punctuation: the November figures are in "The sign 370 on the image (14 Nov 2026)", as amended on 22 Nov 2026 (three
 one-digit slips seen on the film: 2,609 words, 62 holes, 0.976) and on 24 Nov 2026 (No. 17 read under the short-text
-floor; "Integration of PR #901" at the end of that section). The [11 December comparison of No. 27](#no-27-compared-with-the-third-copy-11-december-2026) brought the thirteen texts to 48 holes. The [Spanish enclosures](#cevallos-and-the-spanish-enclosures-11-december-2026) reduced that to 42. [Nos. 18 and 24](#relative-and-the-commanders-in-no-24-11-december-2026) brought the count to 38 in 2,610. [Nos. 19 and 28](#the-post-office-and-actual-in-nos-19-and-28-11-december-2026) bring it to 35.
+floor; "Integration of PR #901" at the end of that section). The [11 December comparison of No. 27](#no-27-compared-with-the-third-copy-11-december-2026) brought the thirteen texts to 48 holes. The [Spanish enclosures](#cevallos-and-the-spanish-enclosures-11-december-2026) reduced that to 42. [Nos. 18 and 24](#relative-and-the-commanders-in-no-24-11-december-2026) brought the count to 38 in 2,610. [Nos. 19 and 28](#the-post-office-and-actual-in-nos-19-and-28-11-december-2026) brought it to 35. The [June triplicate](#the-interlinear-copy-of-no-17-11-december-2026) brings it to 33.
 Sections 1 to 6 are the record of the first contribution (27 Oct 2026), which used the table rebuilt in
 [`../jqa`](../jqa/NOTES.md) and read frame 0039 at 0.678; the reading of frame 0039 was replaced on 31 Oct 2026
 (PR #200, 0.965 of the words).
@@ -603,11 +603,10 @@ project's. Andrew Beling's transcription of the sheet and WAINUT's block reversa
   cannot be named with certainty on the bitonal film; Weber's print of WE028 was not seen.
 - Words read from context where Morris's group does not give the word (counted as holes) - blocker: open-codes;
   1569 for United States (No. 26),
-  131 for re (No. 18), 1457, 1040 and 780.400.35 (No. 18), 209.13 and 572.1101 (No. 19), 1159 (No. 17), and the inferred words of the PR #200 letters and frame 0039. The
+  131 for re (No. 18), 1457, 1040 and 780.400.35 (No. 18), 209.13 and 572.1101 (No. 19), and the inferred words of the PR #200 letters and frame 0039. The
   key sheet is complete for these numbers: they are slips or private usages of the writer, and each needs another
   occurrence or a clear copy to settle.
 - No. 27 (24 March 1815). The third copy leaves 1466 without a gloss after “arrangement of” and marks the passage at 1407 “cypher unintelligible.” The first word after “while,” provisionally “those,” is heavily inked. See the [manuscript comparison](beling/letters/1815-03-24/third_copy.md).
-- One blotted group on frame 0111 could be 1310 or 1320.
 - Anthony Morris Family Papers, Historical Society of Pennsylvania, Collection 2018-A - blocker: needs-physical-access;
   HSP's catalogue lists a copybook of letters, 1813-1816, to Monroe and with Erving, and Woolfley cites the collection
   for nearly every dispatch. It may hold clear copies, which would test the readings of Nos. 18, 19 and 28 line by
@@ -840,3 +839,7 @@ No. 19 says the post office “cautiously guards against the introduction of for
 ## Transcription doubts
 
 - 515 or 575 (No. 19, frame 0149, corresponding to 139.08). Its middle digit resembles 1. The duplicate on 0147 favours 7. The earlier transcription has 575 in all copies. The base reading remains 575, with 515 recorded as a possible variant on 0149. Both routes give *cautiously* under the one-digit rule.
+
+## The interlinear copy of No. 17, 11 December 2026
+
+The triplicate of the 21 June 1814 dispatch, filed immediately before the duplicate used for the first reading, gives 1310 clearly with *present* above it. At 1306.1159.393 the annotator writes *prudent*. The mark under 1159 removes e from *ved*. Its surviving letters give *ud* in the U/V column. The marked group also supplies *ud* in March’s *loudly*, confirmed by the interlinear on frame 0207. No. 17 now has 34/34 supported cipher words and meets the usual read bar. The thirteen texts have 2,577 of 2,610 supported, with 33 gaps. [Manuscripts, aligned passages and transcription](beling/letters/1814-06-21_No17/june_checks.md).
