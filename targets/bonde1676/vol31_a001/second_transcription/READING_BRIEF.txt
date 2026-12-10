@@ -1,0 +1,17 @@
+READING BRIEF (blind second reader), a001 cipher block, v1.0, 10 Dec 2026
+
+Source: Riksarkivet, Allmänna Fredskongresser vol 31, scan supplied by Riksarkivet (PDF vol_31_01, page 1), a Swedish letter of 1676.
+Images (300 dpi, rendered from the archive PDF):
+  block.png   the whole cipher block with the clear lines around it (context only)
+  line1.png .. line4.png   one image per cipher line, top to bottom
+
+Task: write down the cipher figures exactly as you see them, line by line. Figures only.
+- One output line per cipher line: "R1: 23 ..." (space-separated numbers, in page order).
+- Separator dots are not figures: leave them out.
+- Clear (plain-language) words on a cipher line: write "CLEAR" in their place, do not transcribe them.
+- A figure you are not sure of: write your best reading followed by '?', e.g. 58?  If you cannot read it at all: '#'.
+- Sign convention as before: 6 is often written like a 'b', and 0 like an 'o'; read them as digits.
+- Do not try to decode, guess words or use any key. Do not open any other file of this project.
+- At the end, list each '?' figure with the other reading you considered.
+
+Return: your figure lines, your doubt list, and the time you finished (UTC).

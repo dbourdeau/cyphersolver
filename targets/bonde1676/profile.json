@@ -422,6 +422,41 @@
         "image_quality": "good",
         "notes": "Counted by our script over the first-pass transcription files, so measured is false: 872 cipher numbers (12 cut at the gutter), 141 distinct full numbers. Each page frozen (md5 in despatches/manifest.tsv) before its single decode."
       }
+    },
+    {
+      "id": "letter_1676-07-28_a001",
+      "read": "read",
+      "shelfmark": "Stockholm, Riksarkivet, Allmänna Fredskongresser vol 31 (letters from Carl Bonde to the Swedish ambassadors at Nijmegen, 1676-1678), scan supplied by Riksarkivet (order RA-FF 2026/099360), PDF file vol_31_01, page 1",
+      "date": "Paris 28 Jul/7 Aug 1676",
+      "year": 1676,
+      "country": "Sweden",
+      "route": "Carl Bonde, Swedish envoy (Paris) to Bengt Oxenstierna, Swedish ambassador (Nijmegen)",
+      "places": {
+        "from": "Paris",
+        "to": "Nijmegen"
+      },
+      "language": "Swedish",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No gloss on the page; no decipherment found (vol31_a001/PRIOR_ART.md). Prior art RISK on content: Wimarson, Sveriges krig i Tyskland II (1903) pp.176 and 305 summarise the envoys' July-August 1676 talks from their despatches to the King. Read with KEY_v10 unchanged (despatches/keys/)."
+      },
+      "length": {
+        "tokens": 82,
+        "distinct": 54,
+        "unit": "code groups",
+        "measured": true,
+        "file": "vol31_a001/transcription/a001_V31-01.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet scan (PDF), rendered at 150 dpi with 2x crops; blind second reader from 300 dpi crops",
+        "image_quality": "good",
+        "notes": "Measured with docs/_check_profile.py --measure --digits --drop-first. 82 cipher numbers in four lines, frozen (md5 9d3fdb3b) before one decode with KEY_v10: 12 of 12 word units read (strict 100%; 8 of 12 = 66.67% if the doubtful figures are counted as holes). Shuffled keys 0 of 5,000 and shuffled ciphertext rank 1 of 5,001 at seeds 20261112 and 7. Blind second transcription (isolated agent, images only): 82 of 82 numbers identical. Short: one sentence. No person checked it by hand."
+      }
     }
   ],
   "system": {
