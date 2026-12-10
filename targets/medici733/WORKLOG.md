@@ -1,6 +1,6 @@
 # Document 733 · Florence, 14 May 1522
 
-Seven consecutive cipher signs appear at the end of 741r line 6 and again midway through 741v line 2. Both occurrences are visible on the original images. The cipher remains open. This working transcription records the first six cipher-bearing recto lines and all fifteen cipher-bearing verso lines. Seventeen recto lines still need position-by-position descriptions.
+All 38 cipher-bearing lines on folio 741 have a first-pass sign-by-sign description. The ledger contains 1,112 candidate positions, with uncertain joins and splits preserved. A seven-sign group recurs across the leaf. Two longer passages share six consecutive marked signs, diverge for two or three signs, then share another five. These comparisons can test a proposed key. The plaintext remains unknown.
 
 ## Manuscript
 
@@ -21,13 +21,34 @@ The preceding signs differ. Recto x898 has a low double cup with two ticks above
 
 The last three signs recur on verso line 4. On recto line 11 and verso lines 6 and 7, the bracket and squared loop recur with the same following base shape. The mark above that final base is a bar on recto 11 and verso 6, and two dots on verso 7. Treat these endings separately when testing a key.
 
+## Overlapping passages
+
+Recto line 10 and verso line 5 have two matching groups in the same order. The middle contains two signs on the recto and three on the verso. The first group runs through a right-projecting arm with two dots above, a loop with a left foot, two uprights on a baseline, a corner with two dots below, a crossed lower corner and an overbarred seven. The second runs through a crossed cap, a right-open square, a seven with two dots below, a horizontal with a small central loop and two ticks above, and a tall zigzag. The neighbors outside the two passages differ. This makes the pair particularly useful for testing how a proposed key handles the intervening signs. The high dots near v5.6 appear to belong to the previous line.
+
+| Comparison | First occurrence | Second occurrence | What the scans support |
+| --- | --- | --- | --- |
+| Two passages | r10.17–22, 23–24, 25–29 | v5.4–9, 10–12, 13–17 | Six marked signs match, two versus three intervene, then five match. |
+| Elsewhere on the recto | r7.27–31 | r11.24–28 | Five marked signs match. The neighbors on each side differ. |
+| Eight consecutive bases | r1.13–20 | v5.6–13 | The fifth signs have the same base, with a rising curl on the recto and two stacked dots on the verso. One lower dot at r1.14 is faint. |
+| Four-sign group | r1.14–17 | v6.16–19 | Four marked signs match, subject to the faint dot. The following cups have different marks. |
+| Right edge | r19.28–31 | v3.15–18 | Three marked signs match. The fourth is probable at the faded recto edge. The following right-terminal horizontals have different marks. |
+
+The search ranked neighboring sign windows by image similarity. An independent model reading checked candidate groups, detached marks and neighboring signs on the original images and their registered reverses. The table reports the visual comparisons. The search scores do not establish readings or word boundaries. [Position spans](passages.tsv)
+
+## First sign concordance
+
+The four entries in `concordance.tsv` group 56 checked positions under an exemplar drawn from the manuscript. They cover a bracket with rising curl, a squared loop with descending stroke, a right-terminal bar with an angular seven above, and a double cup with two upper ticks. The list is selective. It gives checkable instances for extending the sign inventory. It supplies neither a complete frequency count nor any plaintext value.
+
 ## Reproducing the comparison
 
-From this directory, run the following two commands. The first downloads the four originals into this directory and checks their SHA-256 hashes. The second uses Pillow to crop the six comparisons and label their native pixel coordinates. Each crop retains the archive colors and the neighboring ink.
+From this directory, download the four originals and check their SHA-256 hashes. The first Python command renders the seven-sign repeat and its shorter variants from the native scan coordinates. The remaining commands render the six-sign and five-sign groups and the bracket family. In their contact sheets, the upper image is the original and the lower image is the mirrored opposite face, registered to the same area. The scripts use Pillow.
 
 ```sh
 sh fetch-scans.sh
 python inspect_repeat.py . /tmp/medici733-repeat.png
+python inspect_signs.py . /tmp/medici733-six.png --passage six_then_five_first
+python inspect_signs.py . /tmp/medici733-five.png --passage six_then_five_second
+python inspect_signs.py . /tmp/medici733-brackets.png --family v2.20
 ```
 
 The ruler uses the full 1272 × 1778 image with the origin at upper left. To examine show-through, mirror the opposite scan horizontally and align several nearby ink strokes before comparing darkness. Page curvature makes local alignment more reliable than simply reflecting the x coordinate. Neither optical filtering nor a comparison of the detached marks alone establishes a sign value.
@@ -35,7 +56,8 @@ The ruler uses the full 1272 × 1778 image with the origin at upper left. To exa
 ## Transcription and independent checks · 10 December 2026
 
 - `cipher-lines.tsv` locates all 38 cipher-bearing rows. Rows are numbered separately on each face. Clear-only rows are skipped. On verso cipher row 12, the alphabetic passage extends to approximately x760 and the cipher begins near x789.
-- `signs.tsv` preserves 173 numbered positions on the recto and 421 on the verso. One numbered verso position (v2.15) is now identified as opposite-side ink. Its position remains in the table to keep the references stable. An additional 22 pale left-margin candidates on verso lines 1–8 have P identifiers. The y coordinate can be a line guide rather than the center of an individual shape. H, M and L indicate confidence in the mark's description or boundary. Neither confidence nor similar descriptions define a shared symbol ID.
+- `signs.tsv` preserves 692 numbered positions on the recto and 421 on the verso. One numbered verso position (v2.15) is now identified as opposite-side ink. Its position remains in the table to keep the references stable. A further 22 pale left-margin bases on verso lines 1–8 correspond to darker shapes on the recto. Their P identifiers and descriptions are retained. Detached dots may require separate attribution. The y coordinate can be a line guide rather than the center of an individual shape. H, M and L indicate confidence in the mark's description or boundary. Neither confidence nor similar descriptions define a shared symbol ID.
 - For the lower seven verso lines, an independent model pass marked centers on the source image before seeing the corresponding transcription. The two passes give 184 and 185 candidates. An ordered one-to-one comparison matches 172 centers within eight pixels and 180 within twelve. The strokes around v11 x618 and v14 x640 split into two candidates in the independent pass. The lower-right part of v15 has competing joins and splits. Both sets of centers are available in `signs.tsv` and `verso-center-check.tsv`.
+- For recto lines 15–23 the detailed reading identifies 266 positions. A second independent segmentation gives 280. Ordered one-to-one matching pairs 256 centers within eight pixels and 264 within twelve. The separate passes expose uncertainty, especially in the densely overlapped r18 x415–460 and r20 x550–740. At r20 x161, for instance, the apparent second position lies on the terminal of the long foreground bar. Near x721 several apparent outlines belong to clear writing on the opposite face. The final line stays in cipher through the crossed seven at x1115 before the oblique edge of the visible sheet. [Other segmentation](recto-center-check.tsv)
 - A separate check compared the seven-sign reading and its two differing left neighbors on independently aligned images of both faces. The first three signs of the longer run recur without detached marks. The rising curls on the fourth and fifth and the angular seven on the final sign are visible on both faces. The other surface accounts for several apparent extra marks.
-- OpenAI Codex (GPT-6) prepared the transcription and used an independent model pass for the indicated checks. The next manuscript task is to finish the untranscribed recto lines, then reconcile shapes into stable sign identifiers before any statistical solution attempt. Document 734 has its own project folder and its own cipher.
+- OpenAI Codex (GPT-6) prepared the transcription and used an independent model pass for the indicated checks. A solver-ready transcription still requires a fuller sign concordance and resolution of the doubtful boundaries. The working count can change when overlapping forms are reassessed. Document 734 has its own project folder and its own cipher.
