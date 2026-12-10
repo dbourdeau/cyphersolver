@@ -4,7 +4,7 @@ Decoded by **Viktor Kvant** (ORCID `0009-0005-3886-6007`, **Tydverk**).
 
 ## Summary
 
-All five open Class A Bunker Hill & Sullivan Mining & Concentrating Co. telegrams from the 1899 Coeur d'Alene labor troubles (`#5468`, `#5469`, `#5470`, `#5471`, `#5472`, University of Idaho Library Special Collections MG 367) are encoded in **Bedford McNeill's *Mining and General Telegraphic Code*** (London, 1895; Archive.org `mcneillscodearra00mcnerich`), supplemented by a small company *"New cipher addenda"* (explicitly named in `bunkerhill267`, 23 May 1899) for local people, rival companies, and claims.
+All five open Class A Bunker Hill & Sullivan Mining & Concentrating Co. telegrams from the 1899 Coeur d'Alene labor troubles (`#5468`, `#5469`, `#5470`, `#5471`, `#5472`, University of Idaho Library Special Collections MG 367) are encoded in **Bedford McNeill's *Mining and General Telegraphic Code*** (New York: American Code Company, 1895; Archive.org `mcneillscodearra00mcnerich`), supplemented by a small company *"New cipher addenda"* (explicitly named in `bunkerhill267`, 23 May 1899) for local people, rival companies, and claims.
 
 Every entry in `key.tsv` (49 rows) is **100% strictly period-witnessed**: 46 printed entries verified by exact code number, printed page, and Archive.org leaf in McNeill (1895), plus 3 explicitly period-glossed Bunker Hill private addenda entries (`Abash = Beale` on `bunkerhill92`, `Balac = Empire State-Idaho M. & D. Co.` on `bunkerhill13`, `Debir = Last Chance Mining Co.` on `bunkerhill122`). Zero context-inferred entries are placed in `key.tsv`.
 

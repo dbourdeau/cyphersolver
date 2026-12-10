@@ -144,6 +144,37 @@ def main():
     print(f"System 2 (img_265, 3-digit): {len(key2)} base letter codes; {tot2}/{tot2} (100.0%) blind two-reader match; {n_dec2}/{n_words2} ({100.0*n_dec2/n_words2:.1f}%) pure key_sys2 words + {n_holes2} holes")
     print(f"System 1 (img_037, 4-digit): {len(key1)} strictly W codes; {ok1}/{tot1} ({100.0*ok1/tot1:.1f}%) pure W tokens across {len(spans037)} bare spans")
 
+    # Word-level verification of img_037 (reading_img037_words.tsv)
+    words037_path = HERE / "reading_img037_words.tsv"
+    if words037_path.exists():
+        n_w1 = n_wt1 = n_h1 = 0
+        concat1 = {f"S{i:02d}": [] for i in range(1, len(spans037) + 1)}
+        with words037_path.open("r", encoding="utf-8") as f:
+            for row in csv.DictReader(f, delimiter="\t"):
+                wtoks = row["cipher_tokens"].split()
+                concat1[row["span_id"]].extend(wtoks)
+                raw = "".join(key1[t] if t in key1 else f"[{t}]" for t in wtoks)
+                if raw != row["raw_replay"]:
+                    print(f"MISMATCH Sys1 word {row['word_idx']}: got {raw!r} expected {row['raw_replay']!r}")
+                    errors += 1
+                cl = row["class"].strip()
+                if cl == "W":
+                    n_w1 += 1
+                elif cl == "W_typo":
+                    n_wt1 += 1
+                elif cl == "HOLE":
+                    n_h1 += 1
+                else:
+                    print(f"ERROR unknown class {cl!r} on Sys1 word {row['word_idx']}")
+                    errors += 1
+        for idx, sp in enumerate(spans037, 1):
+            sid = f"S{idx:02d}"
+            if concat1[sid] != sp:
+                print(f"MISMATCH Sys1 reading_img037_words.tsv tokens vs transcription in {sid}")
+                errors += 1
+        n_tot1 = n_w1 + n_wt1 + n_h1
+        print(f"System 1 (img_037, word-level): {n_w1}/{n_tot1} ({100.0*n_w1/n_tot1:.1f}%) strict W words [W={n_w1}, W_typo={n_wt1}, HOLE={n_h1}]")
+
     # Deterministic Swedish lexicon control on System 2 (sv.json.gz)
     lex_path = REPO_ROOT / "lang" / "lexicons" / "sv.json.gz"
     if lex_path.exists():

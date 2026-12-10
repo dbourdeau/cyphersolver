@@ -14,4 +14,4 @@ No archival scans or codebook page images are committed to this repository.
 - Companion clear letters corroborating historical context: `bunkerhill255` (18 May 1899, dynamite explosion & fire insurance), `bunkerhill284` (9 July 1899, Jacquot $10,000 Government Gulch land/timber/water rights), `bunkerhill58` (29 July 1899, Heyburn & Miles patent), `bunkerhill94` (7 August 1899, Spokane Land Office, Shoshone protest, Heyburn appeal, Beale & McBride).
 
 ## Contemporary Printed Codebook
-- **Bedford McNeill**, *McNeill's Code* (London: Whitehead, Morris & Co., 1895), digitized by University of California Libraries on Internet Archive: `https://archive.org/details/mcneillscodearra00mcnerich` (public domain).
+- **Bedford McNeill**, *McNeill's Code* (New York: American Code Company, 1895), digitized by University of California Libraries on Internet Archive: `https://archive.org/details/mcneillscodearra00mcnerich` (public domain).

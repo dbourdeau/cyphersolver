@@ -18,7 +18,7 @@ a  b  c  d  e  f  g  h  i  j  k  l  m  n  o  p  q  r  s  t  u  v  x  y  z
 ```
 with encryption `C = (P + K) mod 25` and decryption `P = (C - K) mod 25`:
 
-1. **May 1837 key (`key_babilonico.tsv`, 250 rows):** **`BABILONICO`** (`[1, 0, 1, 8, 11, 14, 13, 8, 2, 14]`, period 10), used on Dispatch Nº 728 (29 May 1837, `img_12–13`) and its `Triplicado` (`img_42–43`, enclosed in `Nº 748`, `img_40`, because Alcudia noted Nº 728 was indispensable to read his later dispatches).
+1. **May 1837 key (`key_babilonico.tsv`, 250 rows):** **`BABILONICO`** (`[1, 0, 1, 8, 11, 14, 13, 8, 2, 14]`, period 10), **recovered directly by ciphertext-only cryptanalysis** (period-10 Kasiski/IoC frequency analysis over the 25-letter Spanish alphabet without `w`/`ñ` on Dispatch Nº 728, `img_12–13`; no clear statement or riddle names `BABILONICO` in the dossier). Confirmed both internally by the decoded closing sentence announcing `AMABILISIMO` and externally by the `Triplicado` (`img_42–43`, enclosed in `Nº 748`, `img_40`, where the second half is re-encrypted under `BABILONICO` at a shifted phase ending with `AMABILISIMO` = `onacqxggqod.`).
 2. **September 1837 key (`key_amabilisimo.tsv`, 275 rows):** **`AMABILISIMO`** (`[0, 12, 0, 1, 8, 11, 8, 18, 8, 12, 14]`, period 11) — **explicitly announced in the closing sentence of Dispatch Nº 728**: *"La palabra que me propongo en lo sucesivo usar para clave de la cifra es AMABILISIMO."* Used across the September 1837 dispatches (`Nº 746` of 2 Sept, `img_21–32`; dispatch of 14 Sept, `img_47–48`; dispatch of 15 Sept, `img_60–61`).
 
 Both key files are 100% deterministic Vigenère tableaux with **0** context-inferred entries.
@@ -41,18 +41,18 @@ All three pre-registered runs use the exact same unchanged `verification/key_ama
 
 ## 3. Complete Decrypted Readings (4 Dispatches, 1,090 Cipher Characters, 232 Words)
 
-Across the four transcribed passages (`transcription.txt`, `reading_words.tsv`), `verify_replay.py` confirms **0 mismatches** and **231 / 232 words (`99.57%`) read**:
-- **`W` (exact deterministic decode):** `169 / 232` (`72.84%`)
-- **`W_typo` (1–2 cursive/scribal glitches, unambiguous Spanish):** `62 / 232` (`26.72%`)
+Across the four transcribed passages (`transcription.txt`, `reading_words.tsv`), after a full second-pass visual verification of all initial cursive slips directly against the 2.5× PARES scans (64 individual ink-verified corrections logged in `relabel_checks.md` §3), `verify_replay.py` confirms **0 mismatches** and **218 / 232 words (`93.97%`) decoded strictly as written (`W`)**:
+- **`W` (exact deterministic decode as written):** **`218 / 232` (`93.97%`)**
+- **`W_typo` (genuine scribal slips/omissions on the ink, counted as holes under the strict read bar):** `13 / 232` (`5.60%`)
 - **`HOLE`:** `1 / 232` (`0.43%`)
 
-| Dispatch | Date | Key | Pages | Chars | `W` | `W_typo` | `HOLE` | Read (`W+W_typo`) |
-|---|---|---|---|---|---|---|---|---|
-| **Nº 728** (complete) | 29 May 1837 | `BABILONICO` | `img_12–13` | 362 | 67 | 10 | 0 | **77 / 77 (100.00%)** |
-| **Nº 746** (page 1) | 2 Sept 1837 | `AMABILISIMO` | `img_21` | 305 | 40 | 22 | 0 | **62 / 62 (100.00%)** |
-| **Dispatch 14 Sept** (H3 VALIDATED) | 14 Sept 1837 | `AMABILISIMO` | `img_47` L01–L07 | 125 | 20 | 8 | 0 | **28 / 28 (100.00%)** |
-| **Dispatch 15 Sept** (complete) | 15 Sept 1837 | `AMABILISIMO` | `img_60` | 298 | 42 | 22 | 1 | **64 / 65 (98.46%)** |
-| **Total** | | | | **1,090** | **169** | **62** | **1** | **231 / 232 (99.57%)** |
+| Dispatch | Date | Key | Pages | Chars | Strict `W` | `W_typo` | `HOLE` | Strict `W` Share |
+|---|---|---|---|---:|---:|---:|---:|---:|
+| **Nº 728** (complete) | 29 May 1837 | `BABILONICO` | `img_12–13` | 362 | **75** | 2 | 0 | **75 / 77 (97.4%)** |
+| **Nº 746** (page 1) | 2 Sept 1837 | `AMABILISIMO` | `img_21` | 305 | **61** | 1 | 0 | **61 / 62 (98.4%)** |
+| **Dispatch 14 Sept** (H3 VALIDATED) | 14 Sept 1837 | `AMABILISIMO` | `img_47` L01–L07 | 125 | **27** | 1 | 0 | **27 / 28 (96.4%)** |
+| **Dispatch 15 Sept** (complete) | 15 Sept 1837 | `AMABILISIMO` | `img_60` | 298 | **55** | 9 | 1 | **55 / 65 (84.6%)** |
+| **Total** | | | | **1,090** | **218** | **13** | **1** | **218 / 232 (94.0%)** |
 
 *(Additional pages `img_22–32`, `img_34–36`, `img_47 L08–48`, and `img_49–58` use the same `AMABILISIMO` key — verified on `img_22` where L06–L10 read `...proponían dar las potencias. Esto mismo me lo volvió á repetir el Príncipe de Metternich al llegar la noticia...` — and remain ready for mechanical transcription.)*
 
