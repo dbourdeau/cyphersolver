@@ -163,6 +163,15 @@
    "kind": "reading",
    "what": "Reading in part by hand: 263 words, 169 sure (64.3%), 14 probable, 5 restored, 75 unresolved; reviewed by an independent hostile model reader (12 corrections).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Maintainer review (round 33, PR #1687 by Brice Dudout): MC1 output re-run from the shipped held-out transcriptions; counts of reading.md checked; key fitted to its own text acknowledged (V3 calibration 0.841 on training text); the only held-out test failed. Status set to in progress, gaps reclassed workable (images online, more text of the hand unharvested).",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -176,7 +185,7 @@
    "decipherment with ambiguous key"
   ],
   "key_file": "key.tsv",
-  "provenance": "project",
+  "provenance": "contributed",
   "fraction_read": 0.643,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
@@ -200,6 +209,13 @@
   "credits": [
    {
     "who": "dudout",
+    "role": "solution",
+    "note": "transcription, key from the D.131 gloss, decode and partial hand reading, run with AI agents; key not validated (PR #1687)",
+    "date": "2026-12-10",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1687"
+   },
+   {
+    "who": "dudout",
     "role": "transcription",
     "note": "shape plates MC1-MC3 answered blind (controls passed); his answers found the barred circle ø = p, separate from the plain circle o = t",
     "date": "2026-12-10"
@@ -214,18 +230,18 @@
   "gaps": [
    {
     "item": "validation of the key",
-    "blocker": "too-short",
+    "blocker": "workable",
     "detail": "the only held-out portion (about 190 signs) failed and is burned; the first 22 views of OSUNA,C.1635,D.165-193 hold no cipher of this hand; views 23-66 remain"
    },
    {
     "item": "value of q (t or g) and 6 6 in condestable; X signs of D.164",
-    "blocker": "no-key-material",
-    "detail": "no gloss or plain copy beyond D.131"
+    "blocker": "workable",
+    "detail": "no gloss or plain copy beyond D.131; more text of the same hand (views 23-66 of D.165-193, other Arcos bundles of 1520-21) could settle them"
    },
    {
     "item": "independent transcription",
-    "blocker": "needs-physical-access",
-    "detail": "one model transcription arbitrated by plates; small signs crossed by long strokes; a human reader of the originals is needed"
+    "blocker": "workable",
+    "detail": "one model transcription arbitrated by plates; small signs crossed by long strokes; the PARES images are online, so a second (human) transcription from them is still possible"
    }
   ],
   "notes": "Text state 'decoded, not read' under the profile rule: about 0.60 clean sentences are needed for 'read in part' and only 9 of 40 lines have no hole (lines used as a proxy for sentences); so no reading_review is given (the schema reserves it for read texts). The hand reading is in reading.md for whoever takes it further."
