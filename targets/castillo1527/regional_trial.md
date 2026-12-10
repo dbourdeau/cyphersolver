@@ -58,3 +58,39 @@ python trial.py real --reviewed-shapes --all-runs --runs 200 --corpus "$sample/r
 ```
 
 Substitute the indicated text file for the other comparisons. Omit `--corpus` for the project model. Add `--omit-r09-blot` for the cancellation tests. The final field on each output line is the letter stream. The raw and corrected corpus SHA-256 digests begin `d8cb0319eecd9394` and `e1a78cc49e80d922`. OCR and printed editions can contain further errors.
+
+## The closed signs in the day and the second causa
+
+Prepare `corrected.txt` and the 25 numbered source files as above. The OCR correction from *basta* to *hasta* preserves each document’s character length. Each trial keeps the cipher and manuscript sign locations fixed and changes only the Spanish training corpus. Run from the target directory.
+
+~~~sh
+python - "$sample" <<'PY3'
+from pathlib import Path
+import subprocess
+import sys
+import tempfile
+
+folder = Path(sys.argv[1])
+corrected = (folder / 'corrected.txt').read_text()
+offset = 0
+pieces = []
+for n in range(1, 26):
+    raw = (folder / f'{n:02}.txt').read_text()
+    end = offset + len(raw)
+    pieces.append(corrected[offset:end])
+    offset = end
+assert offset == len(corrected)
+with tempfile.TemporaryDirectory() as work:
+    path = Path(work) / 'training.txt'
+    for omit in range(26):
+        path.write_text(''.join(p for n, p in enumerate(pieces, 1) if n != omit))
+        output = subprocess.check_output(
+            [sys.executable, 'loop_check.py', '--eights', '--corpus', str(path)], text=True)
+        ranking = [line for line in output.splitlines() if ',' in line.partition(':')[0]]
+        assert len(ranking) == 190
+        rank = next(i for i, line in enumerate(ranking, 1) if line.startswith('65,575:'))
+        print(omit, rank, ranking[0], ranking[1])
+PY3
+~~~
+
+Omission 0 uses all 25 documents. Omissions 2 and 19 put the manuscript pair second. Every other omission puts it first.

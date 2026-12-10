@@ -1,7 +1,7 @@
 """Read each face with sign values attested in accepted words on the other face."""
 from collections import Counter
 
-from capacity_check import normalize, pattern_at, sign_evidence
+from capacity_check import normalize, outside_reading, pattern_at, sign_evidence
 from replay import rows
 
 
@@ -48,6 +48,9 @@ def main():
         for start, end in PASSAGES[target]:
             pattern, support = pattern_at(signs, evidence, start, end)
             print(f"  {start}-{end}: {pattern}  {support}")
+
+    print("Both faces, withholding the entire phrase around the article:")
+    outside_reading(signs, words, 575, 591)
 
     closing_words = {"muerte", "de", "hernandes", "que", "lo"}
     evidence = sign_evidence(signs, [w for w in by_face["179r"] if normalize(w["reading"]) not in closing_words])

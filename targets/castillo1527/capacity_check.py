@@ -65,6 +65,7 @@ def main():
         print(spelling, distance(vessel, normalize(spelling)))
     number = outside_reading(signs, words, 186, 192)
     unit = outside_reading(signs, words, 193, 201)
+    outside_reading(signs, words, 202, 204)  # Preposition before the price.
     price = outside_reading(signs, words, 205, 231)
     for phrase in ("quinientos e veinte pesos de oro", "quinientos e treinta pesos de oro"):
         print(phrase, distance(price, normalize(phrase.replace(" ", ""))))
