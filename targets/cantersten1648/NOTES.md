@@ -1,6 +1,6 @@
 # Lars Cantersten (Warsaw) to Queen Christina, 1648: a periodic-row number cipher with interlinear plaintext (Riksarkivet R0003211, I/5/17)
 
-Status: in progress
+Status: read (maintainer review of 10 Dec 2026, round 33: letter 1 406 read of 413 cipher words, 98.3%; letter 2 63 read of 64, 98.4%; key recovered from the adjacent plaintext of the interlinear gloss)
 
 Stockholm, Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/5/17 (Sekreteraren L. Cantersten, Brev till Kungl. Maj:t, 1648;
 image series R0003211, 72 images; manifest `https://lbiiif.riksarkivet.se/arkis!R0003211/manifest`, which answers without a
@@ -167,21 +167,63 @@ of 009L-012L and 032R (online, IIIF), then the reading files as running text wit
 translation and the write-up. While doing so, the seven words counted as holes above should be checked against the
 gloss on the image (his D misreads the gloss in several places).
 
+## Round 33 (10 Dec 2026): his clear-text transcription (PR #1676), the readings built
+
+File: `contributor_kvant/r32_clear_text/clear_text_009L_012L_032R.md` (diplomatic transcription of the clear Swedish of
+009L-012L and 032R, cipher passages marked as blocks). This answers the round-32 ask.
+
+- **Readings built here.** `reading_letter1.txt` and `reading_letter2.txt`: running text, Cantersten's clear text in ⟨⟩, the
+  cipher words outside from his reading files (v2 for letter 1, r29 for letter 2), holes as [?word]. His clear-text block
+  numbers do not match his D transcription in about seven places, so the reading was composed from the D files and the
+  reading TSVs, not from his block labels. In letter 1 his clear line "som wille hans broder" repeats *broder*, the first
+  cipher word of the next block; the reading keeps the clear part as "som wille hans". English translations
+  (`translation_letter1.txt`, `translation_letter2.txt`) made here, with the cipher passages marked.
+- **The gloss on the images** (R0003211_00009, 00010, 00012 at full size, IIIF):
+  - 00010R: the gloss reads "wänskap lycka ey wa[pn]", where the "ey" of D is the clerk's "&" sign: *vänskap* and *och*
+    are given by the gloss (round 32 holes, now read). "en Konung wald & Krönt blifwer": *krönth blifwer* read from the
+    gloss over 45 47 (D had "er"); no word stands over 30 10, so *är* stays a hole. The gloss over the *upskiuta* groups
+    is unclear ("ap/upskiuta", with 1720 inside), and over 39 10 97 (*äro*) not legible as a word: holes.
+  - 00009R: "Pommern" is written plainly in the gloss after "någon deel i": *Pommern* read (his file had it probable).
+  - 00012L: the gloss reads "d'Arpajon wiste migh ett bref huarvthinnan Prinz Casimir skrifuer": *huaruthinan* read.
+  - 00009L ll. 1-2: the gloss over *inthet* and *på* is faint; they stay holes.
+- **Count.** Letter 1: 413 cipher words, 7 holes (inthet, på, upskiuta, i, är, äro, dese): **406 read of 413 (98.3%)**.
+  Letter 2: 64 cipher words, 1 hole (haft): **63 read of 64 (98.4%)**. Both letters are read; together 469 of 477.
+- **Prior art.** DECODE R4160 (Chifferklaver låda II 47, 1648, homophonic with nomenclator, numerical) and R4172 (låda II 55,
+  1648, French plaintext) opened: metadata only, images behind the DECODE login; R4172 is a French key, not this table.
+  A web search found no edition of these letters. The interlinear gloss is the only decipherment known, and it covers the
+  glossed lines only; the bare lines are read here for the first time with the contributor's table.
+- **Validation** (`validation.tsv`, `docs/_validate.py`, model sv-modern): the table read over 2,163 tokens scores -3.099
+  against random keys -5.992 (max -5.293, z 10.9) and a shuffled refit -3.826: pass.
+- **Outcome.** Key recovered based on adjacent plaintext (the gloss over the same letter); not a first break, since the
+  chancery's gloss stands over most of the cipher.
+
 ## Remaining gaps
 
-- Letter 1 (009_L-012_L): 12 holes of 413 words (round 32): 5 probable, and 7 words the key and the gloss as transcribed do not give (inthet, på, och, är, vänskap, huaruthinan, upskiuta); the gloss over them to be read on the image - blocker: open-codes
-- The clear Swedish between the cipher passages of both letters is not transcribed, so the readings cannot yet be built into sentences and translated - blocker: not-attempted; online (IIIF), the next step before a write-up
-- Transcription not compared with the images by a person beyond one line - blocker: needs-physical-access
+- Letter 1: inthet (00009L l. 1), på (00009L l. 2), upskiuta (00010R), äro (00010R l. 9), är (00010R, no gloss over 30 10) - blocker: illegible; the gloss over each read on the Riksarkivet scan (round 33) does not settle the word, the table gives a near-form
+- Letter 1: i (00010R l. 5, bare 17) and dese (00010R l. 10, bare 8 6 45) - blocker: no-key-material; no gloss, no key sheet accessible (DECODE R4160 images behind a login)
+- Letter 2: haft (00032R, table rft, no gloss) - blocker: no-key-material
 
 ## Escalation
 
 - [x] siblings: no other Cantersten cipher in the repository; the row structure is tested on his own table (strides above).
-- [x] clear pages: the interlinear gloss is the plaintext used (1,377 of 2,188 tokens).
-- [ ] known keys: DECODE R4160 / R4172 (Chifferklaver, 1648) from the leads record, not opened; no Riksarkivet key volume checked.
-- [ ] print: no edition of these letters searched beyond the repository.
+- [x] clear pages: the interlinear gloss is the plaintext used (1,377 of 2,188 tokens); the clear text of both letters transcribed (PR #1676).
+- [x] known keys: DECODE R4160 / R4172 (Chifferklaver, 1648) opened in round 33: metadata only, images behind the DECODE login; R4172 is French.
+- [x] print: web search found no edition of these letters (round 33).
 - [x] sibling key: his blind 1657 Lilliecrona key agrees with the 1648 table on 65 of 69 frequent codes (round 26).
 - [x] drafts: Cantersten's clear draft of 13 Oct 1648 found in I/5/18 (round 31); round 32: the codes around the spelled names and the groups with no word are nulls (draft and gloss), and the draft gives the bare phrase of 009R lines 11-12.
-- [x] retry: word division and count of both letters by the contributor (PR #1610), counted here: letter 1 405 of 433, letter 2 63 of 64 (round 30).
+- [x] retry: the round-32 holes checked against the gloss on the images (round 33): vänskap, och, krönth blifwer, Pommern, huaruthinan read.
+
+## Transcription doubts
+
+- 45 47 (00010R, *krönth blifwer*) - read: gloss "Krönt blifwer"; checked: image, decode, transcription (D had "er"); read
+- gloss "ey" (00010R, *och*) - read: the clerk's "&"; checked: image, decode (roch), transcription; read
+- gloss "wänskap" (00010R, *vänskap*) - read: wänskap; checked: image, decode (vänrkap), transcription; read
+- 30 10 (00010R, *är*) - read: no gloss over the groups, table ur; checked: image, decode; hole
+- 98 18 6 13 1720 102 (00010R, *upskiuta*) - read: gloss unclear, "ap/upskiuta"; checked: image, decode; hole
+- 39 10 97 (00010R l. 9, *äro*) - read: gloss not legible as a word; checked: image, decode; hole
+- 8 88 (00009R, *Pommern*) - read: gloss "Pommern" plain; checked: image, decode (em), transcription; read
+- 31 70 99 10 98 75 68 17 73 71 36 (00012L, *huaruthinan*) - read: gloss "huarvthinnan"; checked: image, decode (huaruåhinan); read
+- 70 73 74 68 82 37 and the next word (00009L ll. 1-2, *inthet*, *på*) - read: gloss faint; checked: image, decode (unthet, ph); holes
 
 ## Credits
 
