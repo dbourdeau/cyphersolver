@@ -5,6 +5,8 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw
 
+from sign_stream import family_index
+
 TABLES = Path(__file__).resolve().parent
 SCANS = {"r": "A0001669.jpg", "v": "A0001670.jpg"}
 # Output coordinates on the chosen face -> input coordinates on the other face.
@@ -26,19 +28,20 @@ def main():
     parser.add_argument("output", type=Path)
     parser.add_argument("positions", nargs="*", help="e.g. r7.28 v2.20")
     group = parser.add_mutually_exclusive_group()
-    group.add_argument("--family", help="exemplar in concordance.tsv, e.g. v2.20")
-    group.add_argument("--passage", help="comparison name in passages.tsv")
+    group.add_argument("--family", help="exemplar in the original or extended concordance, e.g. v2.20")
+    group.add_argument("--passage", help="comparison name in the passage tables")
     args = parser.parse_args()
     positions = list(args.positions)
     signs = {r["face"] + r["line"] + "." + r["position"]: r for r in read_table("signs.tsv")}
     passage_rows = []
     if args.family:
-        families = {r["exemplar"]: r["checked_positions"].split() for r in read_table("concordance.tsv")}
-        if args.family not in families:
+        matches = [ref for ref, exemplar in family_index(True).items() if exemplar == args.family]
+        if not matches:
             parser.error("unknown family: " + args.family)
-        positions.extend(families[args.family])
+        positions.extend(matches)
     if args.passage:
-        spans = [r for r in read_table("passages.tsv") if r["comparison"] == args.passage]
+        comparisons = read_table("passages.tsv") + read_table("further-passages.tsv")
+        spans = [r for r in comparisons if r["comparison"] == args.passage]
         if not spans:
             parser.error("unknown passage: " + args.passage)
         for s in spans:
