@@ -28,3 +28,5 @@ The [extended transcription and five-base comparison](BASE-PASSAGES.md) identify
 The [line-by-line reading of the surrounding Italian](CLEAR-PASSAGES.md) identifies a request by the cardinal of Sion for a 1,000-ducat loan and an offer of goods to pledge. The text abbreviates the proposed intermediary as “don Gio.” Contemporary correspondence suggests Juan Manuel.
 
 The [folio checks](FOLIO-CHECK.md) identify 815 foreground positions. They document the exception to the usual corner before a loop with two ticks below, two copies of a square with a curl, and the upper mark that disqualifies v8.25 from the underline-only bracket family.
+
+The [doublet and null comparison](DOUBLETS.md) corrects the two joins on r12, giving 815 classified positions out of 1,108. The sign stream has no immediate repeats in the 613 fully classified adjacent pairs within a line. Two four-sign passages return to the same form after three steps.

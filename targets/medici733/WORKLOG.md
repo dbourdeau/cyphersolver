@@ -1,6 +1,6 @@
 # Document 733 · Florence, 14 May 1522
 
-All 38 cipher-bearing lines on folio 741 have a first-pass sign-by-sign description. The ledger contains 1,110 foreground sign units, with uncertain joins and splits preserved. A seven-sign group recurs across the leaf. Two longer passages share six consecutive marked signs, diverge for two or three signs, then share another five. These comparisons can test a proposed key. The plaintext remains unknown.
+All 38 cipher-bearing lines on folio 741 have a first-pass sign-by-sign description. The first-pass ledger retains 1,110 foreground positions. Two subsequent joins on recto line 12 give 1,108 working units. A seven-sign group recurs across the leaf. Two longer passages share six consecutive marked signs, diverge for two or three signs, then share another five. These comparisons can test a proposed key. The plaintext remains unknown.
 
 ## Manuscript
 
@@ -78,4 +78,6 @@ The [follow-up comparison](BASE-PASSAGES.md) records a five-base run, eight corn
 
 The [cross-face curl and loop check](FOLIO-CHECK.md) adds five assignments. The edition at `0336943c` classified 805 positions.
 
-The [square and bracket review](FOLIO-CHECK.md#squares-crossed-stems-and-underlined-brackets) adds eleven positions and withdraws v8.25. Run `python sign_stream.py --latest` for the 815-position edition.
+The [square and bracket review](FOLIO-CHECK.md#squares-crossed-stems-and-underlined-brackets) adds eleven positions and withdraws v8.25. Revision `17ce4e1a` preserves that 815-of-1,110 edition.
+
+The [doublet check](DOUBLETS.md) identified two double-counted clusters on r12, corrected the overbarred arm and resolved v14.4. The current stream (`python sign_stream.py --latest`) has 815 classified units in 1,108. The filed duplicate IDs remain usable as image coordinates.

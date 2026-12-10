@@ -33,6 +33,15 @@ def family_index(extended=False, *, latest=False):
             if index.get(pos) != change["prior_exemplar"] or index.get(new) != new:
                 raise ValueError(f"Invalid reassignment at {pos}")
             index[pos] = new
+    if latest:
+        for join in read("line12-joins.tsv"):
+            absorbed, retained = join["absorbed"], join["retained"]
+            if index.pop(absorbed, "?") != join["old_absorbed"] or index.get(retained) != join["old_retained"]:
+                raise ValueError(f"Join conflicts with earlier readings at {absorbed} and {retained}")
+            exemplar = join["new_retained"]
+            if index.get(exemplar) != exemplar:
+                raise ValueError(f"Unknown exemplar for {retained}")
+            index[retained] = exemplar
     return index
 
 
@@ -50,12 +59,18 @@ def components(*, latest=False):
 
 def stream(extended=False, *, latest=False):
     index = family_index(extended, latest=latest)
+    absorbed = {row["absorbed"] for row in read("line12-joins.tsv")} if latest else set()
     lines = defaultdict(list)
     for row in read("signs.tsv"):
         if row["surface"] == "candidate":
             face, line, position = row["face"], row["line"], row["position"]
             ref = f"{face}{line}.{position}"
+            if ref in absorbed:
+                absorbed.remove(ref)
+                continue
             lines[face, line].append((ref, index.pop(ref, "?")))
+    if absorbed:
+        raise ValueError(f"Joined positions outside the foreground ledger: {sorted(absorbed)}")
     if index:
         raise ValueError(f"Assignments outside the foreground ledger: {list(index)}")
     return lines
