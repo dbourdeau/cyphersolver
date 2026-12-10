@@ -1,6 +1,6 @@
 # Cardinal Gil de Albornoz in the royal cipher K1 (series shifted, as in OSUNA,CT.2,D.20): Rome, early 1646 (AHN ESTADO,1153, image 075) and Rome, 9 March 1648 (catalogue 4183)
 
-Status: in progress (maintainer review of 9 Dec 2026, round 32: two letters in one key, 39 of 55 cipher words sure, 70.9%: the 9 March 1648 letter to the Count of Oñate, catalogue 4183, 28 of 33 (84.8%), read in part; the 1646 fragment, image 075, 11 of 22 (50.0%). Open: four signs of 4183 with no witness, the unvalued signs of 075, and the image doubts listed below; every one is workable, see "Remaining gaps").
+Status: in progress (maintainer review of 9 Dec 2026, round 32: two letters in one key, 39 of 55 cipher words sure, 70.9%: the 9 March 1648 letter to the Count of Oñate, catalogue 4183, 28 of 33 (84.8%), read in part; the 1646 fragment, image 075, 11 of 22 (50.0%). Open: four signs of 4183 with no witness, the unvalued signs of 075, and the image doubts listed below; every one is workable, see "Remaining gaps"). Round 33: unchanged.
 
 Contributed by Brice Dudout (Europe chiffrée), 9 Dec 2026, with Claude agents (image 075, PR #1658), and by Viktor Kvant (ORCID 0009-0005-3886-6007, Tydverk; catalogue 4183, PR #1651 and issue #1652, files in `contributor_kvant_4183/`). The two were filed in one folder by the maintainer review (one key, one folder; see "One key: why 4183 is filed here"). Related: [albornoz1648](../albornoz1648/NOTES.md) (K2, the embassy cipher of 1648-49, and K1 as rebuilt from D.16, in which neither letter there reads) and PR #1657 (lead A2 of the TAMIS sweep of 9 Dec 2026, which lists image 075 as a lead).
 
@@ -137,6 +137,14 @@ for both, each value with its origin.
   and the Constable (Marcantonio Colonna) are Kvant's and were not checked here.
 - Outcome method: read after matching with key from external sources (K1, rebuilt from other documents, applied and
   extended from cipher+clear dispatches of the time that are not these letters).
+
+## Round 33 (10 Dec 2026): his comment of 10 Dec on issue #1652
+
+He re-checked his five 1644-1645 OSUNA,CT.2 K1 cipher+clear pairs (D.13, D.15, D.18, D.20, D.23) and AGS EST,LEG,3600 184 and
+202 for the four unwitnessed signs of 4183 (h = e, 240 = quien, ser = Conde, 9- = x): none occurs (those pairs use x/y for
+e, 100 for the Conde de Siruela, al for xa/ja, and no enciphered *quien*). This is the search already recorded under
+Remaining gaps; it confirms it and adds nothing to the count. 4183 stays **28 of 33 (84.8%)**, the 1646 fragment 11 of 22,
+together **39 of 55**. The gap stays workable: the 1646-1648 K1 dispatches of OSUNA,CT.2 and AHN ESTADO,1153 not yet searched.
 
 ## Escalation
 
