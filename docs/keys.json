@@ -6740,6 +6740,14 @@
    "by": "Viktor Kvant, with AI agents",
    "year": 1648,
    "note": "Rebuilt from the chancery's interlinear gloss over the letter of 13 Oct 1648 (R0003211, I/5/17) and tested on the held-out letter of 4 Nov 1648; agrees with his 1657 Lilliecrona table on 65 of 69 frequent codes."
+  },
+  {
+   "id": "k-hamel1737",
+   "label": "Hamel Bruynincx's homophonic number key, Vienna 1737: numbers 1-185 for 24 letters in rows of 27 (contributor_oranchak/key.txt)",
+   "kind": "rebuilt here",
+   "by": "David Oranchak, with Claude Opus 5.5",
+   "year": 1737,
+   "note": "Recovered from the pencil letters of a later reader over five lines of the letter of 15 Jan 1737 (Nationaal Archief 1.02.20 inv. 33, scan 114), cribs in the clear words and a homophonic solver (issue #1723); 91 numbers, 61 of 62 in rows 1-27, 28-54, 82-108 and 109-135 fit their column."
   }
  ],
  "links": [
@@ -11116,6 +11124,12 @@
    "target": "cantersten1648",
    "how": "rebuilt from",
    "note": "the bare lines read with the table, the glossed ones from the gloss; 8 single words open"
+  },
+  {
+   "key": "k-hamel1737",
+   "target": "hamel1737",
+   "how": "rebuilt from",
+   "note": "369 of 369 valued groups replayed; 76 of 77 cipher words read, one lost in a hole"
   }
  ],
  "sources": [
@@ -13016,6 +13030,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-cantersten1648"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-hamel1737"
   },
   {
    "source": "s-cyphersolver",
