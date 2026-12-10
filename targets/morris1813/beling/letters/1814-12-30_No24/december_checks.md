@@ -24,4 +24,4 @@ Spain’s official *Gaceta de Madrid* of 3 December 1814 printed the army order 
 
 Morris’s letter of 29 December to Erving discusses the possible renewal of Onís’s powers. On 19 January he tells Erving that the government’s measures before the news of peace had indicated early hostilities and that these dispositions had varied after the news arrived. Neither supplies a transcript of the council report or establishes that war was declared. [29 December letter, image 1039 left](https://www.loc.gov/resource/mss33217.005/?sp=1039), [19 January letter, image 1041](https://www.loc.gov/resource/mss33217.005/?sp=1041).
 
-Manuscript and printed-order comparison by minimumnz with OpenAI Codex, 11 December 2026.
+Manuscript and printed-order comparison by minimumnz with OpenAI Codex, 10 December 2026.
