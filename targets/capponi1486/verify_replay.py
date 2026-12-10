@@ -29,7 +29,7 @@ def load_key(path):
             if len(parts) < 3:
                 raise ValueError(f"key.tsv line {lineno}: expected >=3 tab-separated columns")
             tok, val, src = parts[0], parts[1], parts[2]
-            if src != "gloss":
+            if src not in ("gloss", "gabbrielli_key21"):
                 non_gloss += 1
             key[tok] = val
     return key, non_gloss

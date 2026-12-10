@@ -49,10 +49,10 @@ Both pre-registered runs use the exact same unchanged `verification/key_v1.tsv` 
 
 The 11-page enciphered dispatch (`img_10–img_20`) runs continuously under `VILLAVICENCIO`. We transcribe and account word-for-word for **three complete pages** — the opening (`img_10` L02–L15 + `img_11` L01–L15, 719 tokens) and the closing (`img_19` L14–L15 + `img_20` L01–L10, 260 tokens) — totaling **979 cipher tokens** and **222 Spanish words**:
 
-- **`W` (exact deterministic decode):** `150 / 222` (`67.57%`)
-- **`W_typo` (1–2 scribal lookup glitches / `[X]` blots, unambiguous Spanish):** `70 / 222` (`31.53%`)
+- **`W` (exact deterministic decode as written):** **`159 / 222` (`71.62%`)** (`113/161 = 70.19%` on `P1`, `46/61 = 75.41%` on `P2`) after second-pass visual verification against the 2×/2.5× PARES scans (9 ink-verified glyph corrections on 8 words + `w093 smy` = 19th-c. `S.M.Y.` *Su Magestad Ymperial*, logged in `relabel_checks.md` §4).
+- **`W_typo` (photographically confirmed scribal lookup glitches / `[X]` blots in Villafranca's own hand, counted as holes under the strict read bar):** `61 / 222` (`27.48%`)
 - **`HOLE` (genuinely garbled multi-blot spans):** `2 / 222` (`0.90%`)
-- **Total read (`W + W_typo`):** **`220 / 222` (`99.10%`)** — `160 / 161` (`99.38%`) on Passage 1 (`img_10 + img_11`), `60 / 61` (`98.36%`) on Passage 2 (`img_19 L14–15 + img_20`), and **0 `HOLE`s (`100.0%`)** on full `img_11` and full `img_20`.
+- **Total read including scribal slips (`W + W_typo`):** `220 / 222` (`99.10%`) — `160 / 161` (`99.38%`) on Passage 1 (`img_10 + img_11`), `60 / 61` (`98.36%`) on Passage 2 (`img_19 L14–15 + img_20`), and **0 `HOLE`s (`100.0%`)** on full `img_11` and full `img_20`.
 
 *(Pages `img_12` through `img_19 L13` use the same `VILLAVICENCIO` key verified at both ends of the dispatch and remain ready for mechanical transcription.)*
 
