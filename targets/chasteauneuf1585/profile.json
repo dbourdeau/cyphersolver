@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "target": "chasteauneuf1585",
+  "title": "Chasteauneuf’s London dispatch, October 1585 (catalogue 2842)",
+  "documents": [
+    {
+      "id": "top",
+      "shelfmark": "BnF, Français 15571, catalogue f. 37, view 41 (six cipher lines)",
+      "date": "October 1585; postscript 16 October",
+      "year": 1585,
+      "country": "France",
+      "route": "London to the French court",
+      "language": "French",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "Contemporary decipherment on BnF view 40, right leaf."
+      },
+      "length": {
+        "tokens": 189,
+        "unit": "symbols",
+        "measured": false
+      },
+      "transcription": {
+        "by": "mixed",
+        "source": "Dudout, PR #760, compared with BnF views 40 and 41.",
+        "image_quality": "good"
+      },
+      "read": "read in part"
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "nomenclator"
+    ],
+    "summary": "Several signs for individual letters plus word signs, including que. A distinctive loop in two passages supports qu’il.",
+    "symbol_kind": "symbols",
+    "distinct_symbols": "unknown",
+    "diacritics": {
+      "used": true,
+      "note": "A double mark can double the letter."
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true,
+      "kinds": [
+        "common words"
+      ]
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "unknown"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "in archive",
+      "where": "View 40, right leaf",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "published key",
+      "known plaintext",
+      "published reading"
+    ],
+    "attack": "archive decipherment",
+    "human_role": "Selected project and authorized contributions; no target-specific intervention.",
+    "models": [
+      "OpenAI Codex"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-11-17",
+      "kind": "reading",
+      "what": "Dudout aligned stretches of all six lines with the contemporary slip, leaving line 2 unresolved.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "what": "Transcribed slip lines 3–6 again and compared the 32 positions of cipher line 2 with the recorded inventory. 26 literal agreements and two previously available values. Found two instances for the proposed qu’il sign.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "method": "read from existing decipherment",
+    "method_basis": "The slip supplies the full sentence; part of the cipher-to-slip alignment remains uncertain.",
+    "verification": [
+      "contemporary decipherment"
+    ],
+    "contribution": [
+      "transcription"
+    ],
+    "provenance": "mixed",
+    "texts": [
+      {
+        "doc": "top",
+        "transcription": "ciphertext.tsv",
+        "decryption": "november_values.tsv",
+        "reading": "reading_fr.txt",
+        "contemporary": "slip_fr.txt",
+        "translation": "reading_en.txt",
+        "language": "fr",
+        "state": "read in part",
+        "note": "The French reading and English translation follow the surviving slip. The separate cipher_comparison files mark words with unresolved signs.",
+        "reading_review": {
+          "grade": "A",
+          "by": "OpenAI Codex, separate model reader for minimumnz",
+          "reader_kind": "model",
+          "independent": true,
+          "date": "2026-12-11",
+          "note": "I read the difficult middle rows on the view 40 slip before comparing the proposed wording. I then compared the full upper-block sentence in reading_fr.txt with that slip and its English translation. The denial and the condition involving the English queen and the Protestants are clear in both. Grade A applies to this reading from the contemporary decipherment. The check on line 2 of the cipher gives 28 of 32 positions with previously available values; the full six-line sign alignment remains partial."
+        }
+      }
+    ],
+    "credits": [
+      {
+        "who": "dudout",
+        "role": "solution",
+        "note": "First alignment of both cipher blocks to the slip.",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/760"
+      },
+      {
+        "who": "tomokiyo",
+        "role": "key or decipherment used",
+        "note": "Published reconstructed cipher table.",
+        "source": "https://cryptiana.web.fc2.com/code/henryiii.htm#Chasteauneuf"
+      },
+      {
+        "who": "minimumnz",
+        "role": "transcription",
+        "note": "Revised slip transcription and sign comparison with OpenAI Codex."
+      }
+    ]
+  }
+}

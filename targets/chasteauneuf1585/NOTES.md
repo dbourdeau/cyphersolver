@@ -1,0 +1,36 @@
+# Chasteauneuf's London dispatch, October 1585 (catalogue 2842)
+
+The French envoy reports that leading members of the English council think the French king has signed the Catholic League and decided to come to an understanding with the king of Spain. The envoy says he denied it. The king would never join, however strongly pressed, unless the queen of England and the Protestants gave him cause by aiding the French Protestants against his edicts. The contemporary decipherment supplies the wording. Comparing it with the cipher resolves most of a line that was previously left open.
+
+BnF, Département des Manuscrits, Français 15571. On view 40, the left leaf ends with three cipher lines. On the right is their contemporary decipherment, which continues onto the six cipher lines at the top right of view 41 (catalogue f. 37). The body on view 41 appears to end on 13 October. The added paragraph is dated London, 16 October 1585. The placement of the second date matters when identifying the dispatch. [View 40](https://gallica.bnf.fr/ark:/12148/btv1b90618802/f40.item) · [View 41](https://gallica.bnf.fr/ark:/12148/btv1b90618802/f41.item) · [BnF manifest, rights and attribution](https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b90618802/manifest.json)
+
+## What the second line says
+
+Brice Dudout's November alignment left the entire second line of the top block unresolved. Two readers working from the slip independently read *et que jamais il n'y entrera, encores qu'il en soit fort recherché*. This supplies the passage that the November key was already spelling in part. In line 2, positions 8–14 give *entrera*, 15–21 give *encores* and 23–28 give *en soit*, in order. The cipher line begins inside *jamais* and ends with *fort*. [November alignment and sign table](../../research/dudout_2026-11-17_chasteauneuf2842/ALIGNMENT.md) · [Tomokiyo's published table](https://cryptiana.web.fc2.com/code/henryiii.htm#Chasteauneuf)
+
+| Cipher line 2 positions | From the slip | What the signs support |
+|---|---|---|
+| 1–3 | *-ais* | All three match the end of *jamais*. The preceding line ends in three signs for the expected *jam-*; the first resembles the *i* sign, the last has no established *m* value. |
+| 4–7 | *il n'y* | Positions 4 and 6 match directly. At 5 the recorded sign has a published *l* value. At 7, *y* remains an assignment from this phrase. |
+| 8–21 | *entrera encores* | Fourteen consecutive literal matches. |
+| 22 | *qu'il* | The same long, descending loop also occurs in the three-line block on view 40. See below. |
+| 23–28 | *en soit* | Six consecutive literal matches. |
+| 29–32 | *fort* | The grid-shaped sign at 29 admits *f* in the published table, and 31 is *r*. At 30 the original looks closer to the table's curved third *o* than to the angular *c* at 17. The November labels yield *c* and *s* at 30 and 32; retain both discrepancies in the comparison. |
+
+**26 of 32** positions agree literally with the November value row. Two further signs (5 and 29) already have the required values in its key. Thus 28/32 agree using previously available values. This measures one line against a decipherment now in hand. It includes the barred-5 value *n* previously inferred by Dudout. The four other positions are excluded from the count, including the promising *qu'il*. No new total is claimed for the whole leaf.
+
+## A proposed word sign
+
+On view 40, bottom left, line 3, locate the three horizontal strokes spelling *&*. The next sign is a long descending loop, followed by another sign before *resolu*. The slip has *& qu'il est resolu*. On view 41, top right, line 2, position 22, the same long loop falls between *encores* and *en soit*. Here the slip has *qu'il* alone. These different continuations support a word sign for *qu'il*. The first occurrence also suggests *est* for the sign immediately after the loop. That assignment has only one witness here. Both readings use the same slip. Other loop-like signs grouped under the November label Ꞩ have different outlines, so this is a proposal for these two instances. [View 40, foot-block detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f40/1314,4912,2769,573/max/0/default.jpg) · [View 41, first two cipher lines](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/4761,873,2821,273/max/0/default.jpg)
+
+Two more comparisons follow from the conditional sentence. Line 3 begins with eight signs yielding *recerche*, corresponding to the slip's *recherché* with the first *h* omitted. The next two signs read *si*. Near the transition from line 3 to line 4, five signs give *ne?uy*, corresponding to *ne luy* on the slip. The slip’s *si … ne* makes the aid a condition. The queen and Protestants could **give** the king cause to join the League by supporting his opponents.
+
+## Files and limits
+
+- [Cipher labels](ciphertext.tsv) and [values by line](november_values.tsv) transcribe the November comparison into rows of one entry per manuscript sign. Double-letter marks stay attached to their sign. The labels approximate glyphs, and the values include Dudout's context-sensitive assignments. They reproduce that comparison rather than constituting a new key.
+- [Full contemporary decipherment](slip_fr.txt), [French text of the six-line block as given by the slip](reading_fr.txt) and [its English translation](reading_en.txt). The separate [French cipher comparison](cipher_comparison_fr.txt) and [corresponding English rendering](cipher_comparison_en.txt) mark words that still depend on the slip. The word after *s'en* has been corrected by the slip's writer. The upper block begins at *Chose*. Three signs at the end have no counterpart on the slip.
+- Run `python3 compare_line2.py` in this folder. It checks the six line lengths against the value rows and reports the positions behind the 28/32 result. It does not use the new *qu'il* assignment as an input key value.
+
+## Remaining gaps
+
+The full wording survives on the slip. The cipher still leaves parts of *bien asseuré*, the beginning of *jamais*, the groups for the queen of England and *que l'on dict qu'ilz*, the final three signs and several single signs unresolved. The project previously classified this letter as partly read from an existing decipherment. The two readers worked from the same images and used the published sign inventory for the comparison. This check establishes no independent whole-letter decipherment.
