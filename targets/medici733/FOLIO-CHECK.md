@@ -55,3 +55,36 @@ python inspect_signs.py . stems.png v1.2 v4.1 v3.13
 python inspect_signs.py . brackets.png v7.6 v8.25 r7.25 r11.18 --context
 python sign_stream.py --latest > latest.tsv
 ```
+
+## A dotted L before a zigzag
+
+The scribe drew an upright turning right at the foot, with two dots stacked below, at r15.4, v8.1 and v9.6. At each occurrence the next sign is the same tall zigzag, already identified in the concordance as r2.3. The sign *after* each zigzag differs. These three copies give a short sequence on both sides of the sheet against which to test a proposed key. The letters represented by the two signs are unknown. [741 recto](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134185) · [741 verso](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134186)
+
+There is a probable fourth copy at r13.19–20. The base and zigzag are clear, and the lower dot has a rounded core. The upper spot overlaps a dark flourish on the verso at approximately recto x804, y980. Its attribution stays open. A separate model reader grouped the signs from the paired images before consulting the concordance. Both readings distinguish the underlined L at r9.25 and the left-pointing foot at r23.19. The five other unclassified positions immediately before an in-line zigzag (r3.22, r9.14, r13.7, v7.3 and v9.11) show different bases. The concordance adds only the three clear copies.
+
+The sequence cannot yet establish a rule for the cipher. Fifteen classified forms occur at least three times and have a classified following sign on the same line at **every** occurrence. Four of them always have the same successor in this sample. For example the underlined L at r9.25, r19.8 and v8.14 is always followed by an obliquely crossed cap. Those three copies lie in a previously identified repeated passage. [Three-way alignment](three-way.tsv)
+
+Reproduce the image comparison and counts from this directory (set `scans` to the directory containing the archive JPEGs).
+
+~~~sh
+python inspect_signs.py "$scans" dotted-foot.png r15.4 r15.5 v8.1 v8.2 v9.6 v9.7 r13.19 r13.20 r9.25 r23.19
+python - <<'PY'
+from collections import defaultdict
+from sign_stream import stream
+
+followers = defaultdict(list)
+for line in stream(latest=True).values():
+    for index, (ref, form) in enumerate(line):
+        if form != "?":
+            following = line[index + 1][1] if index + 1 < len(line) else None
+            followers[form].append((ref, following))
+eligible = {form: entries for form, entries in followers.items()
+            if len(entries) >= 3 and all(s not in (None, "?") for _, s in entries)}
+print(len(eligible), "eligible forms")
+for form, entries in eligible.items():
+    if len({s for _, s in entries}) == 1:
+        print(form, entries)
+PY
+~~~
+
+The revised stream classifies 515 of 690 recto positions and 303 of 418 verso positions, or **818 of 1,108** under 93 full-sign exemplars. Rerunning the width-12 search still finds just one pair with the same base inventory, now among 4,684 eligible pairs. The dotted L adds no adjacent identical full signs (0/617). The within-line rotation check excludes 1,609 of 4,278 family pairs. The silent-loop test still gives 0/10 matches at radius one for the loop, with 19/463 for other signs (0/296 and 0/196 at radii two and three). Earlier test counts can be reproduced on the [815-position edition](https://github.com/minimumnz/cyphersolver/tree/c9a7e0793c9fa8d9f64eca57270cfda21a6fcea7/targets/medici733).
