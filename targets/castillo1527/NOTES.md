@@ -666,3 +666,24 @@ The clearest exception comes from the opening formula. In accepted words the let
 ## A microfilm route to the freight account (11 December 2026)
 
 The published author index for the Obadiah Rich microfilm locates **both** Castillo’s undated memorial and Cereceda’s letter from León dated 20 January 1529 on **reel 15**. For Castillo the entry gives Rich 34, ff. 126r–131r, Muñoz no. 718. For Cereceda it gives Rich 34, ff. 102r–111r, Muñoz no. 699. The freight passage is at the opening of Castillo’s account. The index supplies the reel and leaves for a direct comparison with Somoza’s 530 pesos. I checked the printed index. The numeral on the film remains unverified. [Microfilm author index, PDF p. 27](https://assets.cengage.com/gale/psm/3011000A.pdf#page=27) · [NYPL collection](https://archives.nypl.org/mss/2570) · [Printed freight passage](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2068.pdf#page=1)
+
+## Maintainers' review (round 36, 10 Dec 2026)
+
+PR #1774 (three commits, minimumnz with OpenAI Codex) integrated as submitted, with this fixup.
+
+- Reproduced: `capacity_phrase.py` (one edit for *quince*/*quinze toneladas*, two for *veinte*, both one with every
+  *que* withheld; *toneles* at least three; the leave-one-out tie only on *que*, 67 word types), `capacity_quantities.py`
+  (every row of the compound-quantity table, both masks) and `sign_reuse.py` (40/238, mean 59.77; 12/125 at distances
+  1-6, mean 28.10, p = 0.0001; 28/113 beyond, p = 0.23; transfer gains +0.042 and +0.055 bits per pair; *e* at r.1.5
+  and r.1.7 the one short-distance repeat). `replay.py --check` still gives 116/142 cipher words read (81.7%), 26 holes.
+- What these tests are: checks of the reading's consistency, not evidence for the key. The capacity test scores the
+  16 signs with values taken from other accepted words of this letter, and the *q* that favours fifteen over twenty
+  rests on three occurrences of *que* in the same letter; the sign-reuse test describes how the writer chose among
+  homophones in words already accepted. Neither supplies a value from outside the text, so the capacity stays
+  a probable (bracketed) reading, *[?pueblos]* stays bracketed, and the open-avenues tier still does not apply.
+  The status stays in progress.
+- The 1532 order (Somoza III, doc. CCXXIX) and the Gale microfilm index (reel 15, Rich 34, ff. 126r-131r) are recorded
+  as leads for the 520/530 pesos question and the factor's estate; neither gives the ship's capacity, and the film was
+  not seen. They do not bear on the cipher word count.
+- Not checked here: the sajurin.enriquebolanos.org, enriquebolanos.org, firstblacks, Cengage and García Gallarín
+  documents were not opened; the "separate implementations" the PR cites were not rerun; the crop panel was not rebuilt.
