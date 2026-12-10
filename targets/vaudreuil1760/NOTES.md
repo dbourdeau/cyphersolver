@@ -19,9 +19,9 @@ prefixed with the catalogue number) and removed. The old folder names had no pag
 | B | 1388 | 8 Apr 1759 | C11A 104 ff.54-66 | e000874955-67 (13) | 3632 | 0 | 2055 | 7 | 0.997 | read |
 | C | 1389 | 10 Apr 1759 | C11A 104 ff.68-72 | e000874969-73 (5) | 1221 | 1 legible + 8 supplied | 707 | 9 | 0.987 | read |
 | D | 1390 | 16 Apr 1759 | C11A 104 ff.75-76 | e000874976-77 (2) | 354 | 0 | 237 | 3 | 0.988 | read |
-| A | 1391 | 13 Aug 1760 | C11A 105 ff.147-152 | e000875753-58 (6) | 2424 | 24 legible + 47 gutter (12 supplemented) | 1374 (body) | 108 | 0.927 | read in part |
+| A | 1391 | 13 Aug 1760 | C11A 105 ff.147-152 | e000875753-58 (6) | 2424 | 16 legible + 47 gutter (12 supplemented) | 1375 (body) | 95 | 0.935 | read in part |
 
-The word measures are `research/reading_audit/v10_relabel.measure_text` on each `reading.md`, recounted from the files on 10 Dec 2026
+The word measures are `research/reading_audit/v10_relabel.measure_text` on each `reading.md`, recounted from the files on 11 Dec 2026
 (see "Digit corrections applied and the readings remade" below; the figures of 24 Nov 2026 and 14 Nov 2026 are in the sections that give them). The 1759 figures recorded on 5 Nov 2026 (99.4%, 99.2%, 99.4%) were shares of groups.
 The three 1759 letters: 1388 reports on the winter and the defence plan (famine, the census of the three governments, the four
 points to defend, the plan to fight at Québec, requests for battalions, munitions and provisions); 1389 sends Montcalm's letter of
@@ -238,11 +238,27 @@ The other two occurrences of 161 are in the August 13 letter. At f.151v.4, *161 
 
 The April 8 numeric export had retained the old pair *65 1* at f.63r.5 after the manuscript transcription was corrected to a single 55, *Colonie*. Re-exporting the accepted transcription gives 3,632 numerical groups. The separate word measure yields 2,055 read words and seven holes. Those holes include editorial supplements and nonnumerical marks. Across the four letters the group count is now 7,526/7,631.
 
+## D’Angeac’s orders and Villemont’s role, 11 December 2026
+
+At f.147v.21 Vaudreuil writes *ordres pressans que je lui ai [don]né à cette occasion* (“urgent orders that I gave him on this occasion”). The groups are **520 235 / 65 235 431 / 547 44 516 636**. The three middle groups spell *pre-s-sans*. They recur together after *les plus* at f.59v.10 and f.60r.2 of the 8 April letter and f.69v.10 of the 10 April letter. By comparison, the 10 April letter writes *précis* as *pre-ci-s* at f.68r. The former word division *ordres précis, sans que* introduced a negation. The missing *don* across the line break remains the bracketed supplement already supported by the April letter. [August manuscript, left page](https://central.bac-lac.gc.ca/.item?id=e000875754&op=img&app=nf) · [8 April, both pages](https://central.bac-lac.gc.ca/.item?id=e000874961&op=img&app=nf) · [10 April, f.69v](https://central.bac-lac.gc.ca/.item?id=e000874971&op=img&app=nf)
+
+Villemont had permission to carry *les premières*. The preceding sentence names the duplicates of the same despatches aboard the schooner *l’Extravagante*. The adjective agrees with *dépêches*. Groups **355 123 / 163 658** spell *premier-es / a été*. The main clause resumes immediately. The English gives “the first set of despatches”. At f.148r.13–14 the clerk then writes **364 661 653 671 / 2 661 548**. The alphabetical sheet gives *fin-i-ra*, *bateau*, and *campagne i-ci*. The proposed *finira [?sa] campagne ici* supplies only the determiner. The same page has 171 = *sa* two lines below, where the leading 1 differs visibly from the 6 of 671. Both 171 (*sa*) and 673 (*la*) are one digit away from the written number. [August manuscript, right page](https://central.bac-lac.gc.ca/.item?id=e000875754&op=img&app=nf) · [Alphabetical key](https://central.bac-lac.gc.ca/.item?id=e001295269&op=img&app=nf)
+
+Three other readings depend on the cut edge at f.147v.
+
+- Lines 4–5 have *navire-s* before the gutter and **447 547 235** (*lo-que-s*) after it. *Navires [b]loqués* preserves the visible plural. One complete group, 661, remains unexplained before *navires*. The British squadron had blockaded the ships at Restigouche on 22 June. The historical account supports the sense. The first letter of *bloqués* is still supplied. [Manuscript](https://central.bac-lac.gc.ca/.item?id=e000875754&op=img&app=nf) · [Parks Canada historical designation](https://www.pc.gc.ca/apps/dfhd/page_nhs_eng.aspx?id=701)
+- At line 9, **104 309 341 144 653 51** gives *son-se-le-pour-ra-t*. *Son* and *pourra* follow from the key. *Zèle* is plausible, although *se-le* differs from the spelling *z-el-e* used for the same word at f.148r.13. The edge after *t* cannot distinguish the beginning of a verb from the *t* of an inverted question.
+- The end of line 24 and start of line 25 give **657 6… / 661 112 494 426 235 602 17**, *au-… / i-si un instant favorable*. The working transcription sees a possible 5 after the 6. A second reader could establish only the 6. *Au[ra] [sa]isi* fits the sense and the future perfect *se sera [dé]cidé* just above. The same dispatch has *saisira* at f.148r.15 (**171 661 112 653**), *saisir l’instant favorable* at f.149r.1–2, and *saisit l’instant* at f.151r.9. The suffix also permits *choisi*. The image leaves open how many groups are hidden. The three complete groups at issue in these two partial words remain excluded from the strict count. [Manuscript, f.147v–148r](https://central.bac-lac.gc.ca/.item?id=e000875754&op=img&app=nf) · [f.149r](https://central.bac-lac.gc.ca/.item?id=e000875755&op=img&app=nf)
+
+Brice Dudout had already proposed *pressans*, *finira {sa} campagne*, *[b]loqués* and *au[ra sa]isi*. A fresh model reader copied the figures from both faces without the proposed words. The alphabetical sheet settled two values that the reader found ambiguous on the numerical sheet, *fin* and *i*. A separate model reader assessed word division and alternatives at the gutter. The eight newly accounted-for complete groups are f.147v.4 group 6, f.147v.9 groups 4, 7 and 8, f.148r.13 groups 8–10, and f.148r.14 group 1. The August count is now 2,336/2,424 groups when the 25 contextual digit restorations are excluded, with 16 intact groups still unresolved. The project word measure gives 1,375 read words and 95 holes (93.5%). [Dudout’s earlier reading](https://github.com/bdudout/cyphersolver/blob/a38789091a82a21a99e257e664f207c6a6c6b0d5/targets/vaudreuil1759/reading_1391.md)
+
+To find all four instances of *pressans*, run `rg -n '65 235 431' transcription.txt cat1388/transcription.txt cat1389/transcription.txt` here. Run `python tools/lines.py f148r` for the keyed Villemont passage and `python tools/stats.py` for the group counts. The latter includes the 25 contextual digit restorations in its printed “read” total.
+
 ## Remaining gaps
 - groups cut by the binding at the right edge of ff.147v-151v (20 partly visible and not restored, 27 wholly lost; 12 of the 47 carry a bracketed supplement since 1 Dec 2026, counted as holes) - blocker: illegible; microfilm image, a clear copy would restore them
-- f.147v.4 "et i" after "tiennent ce poste" and f.147v.9 "mais son se le pour-ra-t" (8 groups: 2 at f.147v.4 and 6 at f.147v.9, as in gaps.json) - blocker: open-codes; cells confirmed on the alphabetical sheet, the words are not identified
-- f.147v.24-25 "au pre[..] / i si un instant favorable" (3 groups) - blocker: open-codes; the order given for the Machault, words not identified
-- f.148r.13-14 "fin-i-ra bateau campagne" (5 groups) - blocker: open-codes; the officer Villemont, "fin i ra" and "bateau" confirmed, the phrase is not
+- f.147v.4 has 661 (*i*) before *navires*. At f.147v.9, groups 5–6 give *se-le* for conjectural *zèle* and group 9 is *t* before the gutter. These four intact groups remain open.
+- f.147v.24–25: three complete groups (*au*, *i*, *si*) flank the cut edge in probable *au[ra] [sa]isi*. The omitted groups and their number remain unverified.
+- f.148r.13 group 11 reads 671 (*bateau*) in *finira [?sa] campagne ici*. A new witness could establish the intended determiner.
 - f.148v.17 "de b l[..]" (2 groups) after "quinze autres chargés du" - blocker: open-codes; the word is not identified
 - f.149r.7 group 8 is 161, *obstacle*, where *séduisantes* requires *i* (661). The manuscript gives 161. See the April 8 comparison above.
 - f.149v.17-18 "ceux un | ton" (2 groups) - blocker: open-codes; cells 494 and 152 (ton) confirmed on the alphabetical sheet, the sense is not
