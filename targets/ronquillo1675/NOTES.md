@@ -131,7 +131,7 @@ the words of tentative glyph calls) and checks it against his `key.json` (layers
 |---|---|---|---|
 | glyph call, ledger alternative | 53 | 5 | another reading recorded for one of its signs (Gemini, Claude or Codex) gives the word under the key |
 | glyph call, tentative, no fix | 5 | 0 | holds a likely-only sign; no recorded alternative gives the word |
-| sign with no value | 32 | 14 | a `?` (12; 6), or one of five signs the key leaves unvalued: e, q_, n, u, 13_ |
+| sign with no value | 32 | 14 | a `?` (12 uses; 6), or one of five signs the key leaves unvalued: e, q_, n, u, 13_ (22 uses; 8) |
 | one sign's value differs | 17 | 3 | the word wants another value for one sign (below) |
 | spill across the word boundary | 12 | 2 | output right, letters left over or borrowed |
 | other / no sign | 6 / 1 | 0 / 0 | several signs, or a draft word with no cipher under it |
@@ -184,8 +184,8 @@ None of this was transcribed here.
 - 9 March 1675 (4027): 211 holes of 2,018 cipher words (151 mismatched words, 25 of them from tentative glyph calls; 18
   unvalued codes; 29 doubtful signs; 13 probable or emended); 21 June 1675 (4028): 63 of 584. The mismatches are now
   sorted (section "Mismatch table", 10 Dec 2026): 58 settle with a recorded alternative glyph reading (needs the
-  crops on a better image), 46 hold a sign the key leaves without a value (e, q_, n, u, 13_, each with one value from
-  context in both letters), 20 differ in one value (90 as m before p/b, 9 places). The values need the clear copies of
+  crops on a better image), 46 hold a `?` or one of five signs the key leaves without a value (e, q_, n, u, 13_, each
+  with one value from context in both letters), 20 differ in one value (90 as m before p/b, 9 places). The values need the clear copies of
   16 Feb, 25 March, 6 April and 13 April as witnesses - blocker: workable; PARES is refused by this session's network
   only, and the clear copies are not transcribed in the repository.
 
