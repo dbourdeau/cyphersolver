@@ -170,6 +170,7 @@ The Crown had already given Pedrarias authority to govern Nicaragua on **16 Marc
 - the 26 probable cipher words in `word_alignment.tsv` (opening formula, the freight word after *traer por*, the boat's capacity, the landing date, the first *pueblos*, *gobernador*) - blocker: workable; the sign shapes can be compared on the PARES images (AGI, PATRONATO, 26, R.5, images 365-366), which Brice Dudout read; the frozen recto-to-verso test of a fresh fit failed its bar (10 Dec 2026), so the values still rest on the words they sit in
 - the ending after *que [?lo]* - blocker: illegible; no continuation on the reproduced verso
 - the three conjectural expansions in ordinary cursive (*cristianos*, *Francisco* twice) - blocker: workable; outside the cipher count, a better image may settle them
+- the shape at v.14.4 in the second *Hernandes*. A fresh reader transcribed 45 where the edition has 15; an independent comparison of shuffled crops left this example borderline. [Verso collation](verso_collation/README.md).
 
 
 The largest continuous uncertainties are the formula at the top, a short expression after *traer por*, the boat's capacity, and the final clause. The probable date and tonnage depend on individual signs still in doubt. The final signs before the signature are a crossed 3 and the two-stemmed barred loop labelled `hashE`. Comparing v.14.14–15 with r.10.4 and v.10.8 supports the literal letters *lo*. The first solver run supplied *no* from a different key. The Spanish now prints *que [?lo]* because the clause breaks off before the grammatical role or word boundary can be confirmed. No continuation appears on the reproduced side. Its whereabouts, if one existed, are unknown.
@@ -544,3 +545,7 @@ PR #1728 (fifteen commits, minimumnz with OpenAI Codex; closes issue #1727) inte
 - `tools/frozen_attributes.py --write` run for the new `verification/` manifest; `--verify` reports 0 new mismatches.
 - Not checked here: the plates, the sajurin.enriquebolanos.org and RAH documents, the Alcedo gazetteer test, and the
   second implementations the PR cites; the 200-restart refit was not rerun.
+
+## Independent sign map of the verso (11 December 2026)
+
+A fresh reader transcribed the fourteen lines from Mena García’s verso plate. It found 241 substantive positions, matching each editorial line length, and one additional terminal slash. A graphic map learned on lines 1–7 reproduced 97/120 held-out signs on lines 8–14. Twenty positions had tied or absent training evidence. The three other differences are the single stem in *León*, the closed 8 in the second *causa* and the 15/45 in the second *Hernandes*. An independent implementation reproduced both the sign and key-value counts. The comparison measures the reproducibility of the transcription. The project’s 116/142-word edition still rests on a contextual key. [Sign inventory, line-by-line results, manuscript and shuffled digit comparison](verso_collation/README.md).
