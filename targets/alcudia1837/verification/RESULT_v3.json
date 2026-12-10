@@ -1,0 +1,52 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v3.json",
+ "name": "alcudia1837 (cat. 2425) H3: unchanged AMABILISIMO key_amabilisimo_v1 on fresh untouched 14 Sept 1837 dispatch (img_47 L01-L07, 125 tokens, 123/125 = 98.40% blind match, ph0=0)",
+ "measured_at": "2026-12-10T12:49:20Z",
+ "manifest": "MANIFEST_v3.sha256",
+ "manifest_sha256": "e988c29a8fcd81dce6feae00b9a3b197d00449157a789ec7964da70464164c11",
+ "frozen_files": {
+  "PROTOCOL_v3.json": "8c7451bae79a97067d0f45267418b6b6774615115ef92d4ed70fdface3b42ace",
+  "key_amabilisimo_v1.tsv": "024dca6e65e8e737899ce1ee48225b0d2fc5e09d45c941c5e87cf570ed3442cc",
+  "holdout_v3.txt": "683b8ea151fbb59430485188366f09149fc95c52b694795baa46785b968c4110",
+  "lexicon_es_v1.txt": "669fd25b7ba42abfd863e0c424f935c6e6ddd7d4d86ea07cca90ca0c11f8dd5a"
+ },
+ "git": {
+  "manifest_commit": "96d98a8c82bd8a5e0941a6753f9c7f1afbd52193",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v3.sha256.tsr",
+   "time": "2026-12-10T12:49:19Z"
+  },
+  "head_at_measure": "96d98a8c82bd8a5e0941a6753f9c7f1afbd52193"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.15.2",
+ "metric": "lex",
+ "groups": 125,
+ "coverage": 1.0,
+ "score": 0.64,
+ "controls": {
+  "n": 200,
+  "seed": 18370914,
+  "best": 0.288,
+  "p95": 0.216,
+  "mean": 0.1257,
+  "sd": 0.0555,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 9.26,
+ "criterion": {
+  "threshold": 0.4,
+  "margin": 0.2,
+  "bar": 0.488
+ },
+ "verdict": "VALIDATED"
+}
