@@ -1,0 +1,52 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v1.json",
+ "name": "sapieha1733 (cat. 4834) H1 - Pre-unmasking blind holdout on p. 198 (scan 104) with p. 197-only key_p197_v1",
+ "measured_at": "2026-12-10T07:34:45Z",
+ "manifest": "MANIFEST_v1.sha256",
+ "manifest_sha256": "7ef177debd1949f10517d75dc4ae8545888f5c526697787ae6f3479bb0c1ac2c",
+ "frozen_files": {
+  "PROTOCOL_v1.json": "ac3ccd556f15ccca6673f0683e434c54bfd4621e0faeaee62467851823db0bc3",
+  "key_p197_v1.tsv": "7d8f13c83c65bb6e2642a5c0c068abb1814afb1f9d870efddca07ad23d2c238c",
+  "holdout_v1.txt": "eda18d623730177b967da4b9228c89b7fdb185cabf4146c23407d6fb945ec2c4",
+  "lexicon_v1.txt": "23914696005a77f058b3ba1458b0ce04f26c6be60bc2ca7a221baf4d3219240b"
+ },
+ "git": {
+  "manifest_commit": "cf517233ce12fead58edd0f62a7d1e3a38d5f617",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v1.sha256.tsr",
+   "time": "2026-12-10T07:34:38Z"
+  },
+  "head_at_measure": "cf517233ce12fead58edd0f62a7d1e3a38d5f617"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.12.10",
+ "metric": "lex",
+ "groups": 303,
+ "coverage": 0.9901,
+ "score": 0.7033,
+ "controls": {
+  "n": 9999,
+  "seed": 4834,
+  "best": 0.19,
+  "p95": 0.08,
+  "mean": 0.0307,
+  "sd": 0.0259,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.0001,
+ "z": 25.97,
+ "criterion": {
+  "threshold": 0.55,
+  "margin": 0.25,
+  "bar": 0.55
+ },
+ "verdict": "VALIDATED"
+}
