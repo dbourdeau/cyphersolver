@@ -56,7 +56,18 @@ if __name__ == '__main__':
                 word = ''.join(c for c in word if not unicodedata.combining(c))
                 assert word.replace('v','u').replace('y','i') == plain[start:end]
         assert end == len(plain) == len(locations)
+        reviewed_lines = {row[0]: list(zip(row[3].split(), row[-1])) for row in data}
+        heading = []
+        for i, sign in enumerate(rows('heading.tsv'), 1):
+            assert int(sign['position']) == i
+            line = sign['body_line']
+            index = int(sign['body_position']) - 1
+            label, value = reviewed_lines[line][index]
+            assert (label, value) == (sign['reviewed_label'], sign['value'])
+            heading.append(value)
+        assert ''.join(heading) == 'sccm'
         print('OK:', len(data), 'lines,', end, 'body positions;', dict(statuses))
+        print('Separate recto heading:', '.'.join(heading).upper())
     else:
         writer = csv.writer(sys.stdout, delimiter='\t', lineterminator='\n')
         writer.writerow(['folio_line','cipher_groups','trial_76','reviewed_groups','working_decode'])

@@ -102,6 +102,11 @@
       "kind": "reading",
       "what": "Read the working key against the plates. Two further source checks distinguish the probable expense and arrival narrative from the July testimony.",
       "result": "partial"
+    },
+    {
+      "kind": "verification",
+      "what": "Brice Dudout reported a blind recto replay on a separate transcription. It agreed at 288/353 comparable positions, below the preregistered 85% threshold. Outside that trial, four heading signs give S.C.C.M. with the body key. A clear July letter supplies the expanded address.",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -148,6 +153,13 @@
         "role": "solution",
         "date": "2026-12-10",
         "note": "Partial ciphertext-only key and working reading with OpenAI Codex. In progress."
+      },
+      {
+        "who": "dudout",
+        "role": "transcription",
+        "covers": "independent recto transcription and heading",
+        "note": "With Claude, proposed the four-letter heading, reported two independent recto sign passes and compared them with the published key.",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/1671#issuecomment-7578527332"
       }
     ],
     "gaps": [
