@@ -556,3 +556,7 @@ decodes byte for byte. The sure words that move rest on places Brice Dudout
 saw on the plates (the "y" of 208r.02, .03, .08, .12, .13; "les" 208r.17; *gana* 208v.12; *ge* 210r.26; *al-gunas*
 208r.16). Not checked: the signs on the DECODE images; `dudout/R9614_text_es.md` and `dudout/R9614_en.md` were not
 regenerated after the plates.
+
+## December 2026 supplement to the shared key
+
+The August 1523 court copies supply `pem` = *mos*. On 7 November 1522 it completes *lo que les havíamos de dezir* and *y ahun lo sabíamos* (R9647, f. 257r, ll. 24 and 28). The December comparison records all nine occurrences in the 1522 transcriptions examined and the older key needed to reproduce the November measurements. [Cipher groups, translations and reproduction](../sanchez1523/august_key_check.md)
