@@ -80,7 +80,7 @@
 
 <h2 id="the-letters"><span class="num">01</span> The letters</h2>
 <p>In 1666 Aphra Behn was in Antwerp gathering intelligence through William Scot, who is called Celladon in the correspondence. Her letters, to James Halsall and Thomas Killigrew as the catalogue entry gives them (EMLO has the September letter to Killigrew), are in plain English. In two of them, written on 31 August and 17 September 1666, a few people are given numbers instead of names. The catalogue entry, written from the EMLO descriptions, listed these two letters as having numeric cipher words that EMLO describes as not decoded, while the other letters of the series carry interlinear decipherments.</p>
-<p>The manuscripts are in the State Papers Domestic at The National Archives. The Taylor Editions of Behn&rsquo;s letters (Taylor Institution Library, Oxford, 2025) give photographs and a transcription of both, documents 5 and 10, with the numbers decoded. The edition names W. J. Cameron&rsquo;s <em>New Light on Aphra Behn</em> (1961) as the base of its transcription. The photographs are hosted by Oxford under licence from The National Archives, so no image of the letters is shown here.</p>
+<p>The manuscripts are in the State Papers Domestic at The National Archives. The Taylor Editions (Oxford, 2025) give photographs and a transcription of both, documents 5 and 10, with the numbers decoded. The edition names W. J. Cameron&rsquo;s <em>New Light on Aphra Behn</em> (1961) as the base of its transcription. The photographs are hosted by Oxford under licence from The National Archives, so no image of the letters is shown here.</p>
 
 <h2 id="the-numbers"><span class="num">02</span> The three numbers</h2>
 <ul>
@@ -111,7 +111,7 @@
 <h2 id="how-it-was-checked"><span class="num">04</span> How it was checked</h2>
 <ul>
 <li>@minimumnz matched the Oxford editions to the two shelfmarks, compared the nine numbers with the photographs, the base transcription and the decoder&rsquo;s glosses in the related letters, and checked Helman&rsquo;s 1982 account. A second model checked the postscript on its image and corrected a first count of seven to nine.</li>
-<li><code translate="no">check.py</code> replays the two alignment files against the Oxford XML, cancelled numbers included. The review read the files, the key and the script against these claims. The Oxford XML and photographs could not be opened from the review session, so the script was not re-run there; anyone can run it on the two linked XML files.</li>
+<li><code translate="no">check.py</code> replays the two alignment files against the Oxford XML, cancelled numbers included. The review read the files, the key and the script against these claims. The Oxford XML, the photographs and Helman&rsquo;s page could not be opened from the review session, so the script was not re-run there; anyone can run it on the two linked XML files.</li>
 <li>159 and 160 are set out by Behn in the letter itself; 38 rests on the decoder&rsquo;s glosses in two sibling letters. Nothing here is a reading of an unknown cipher.</li>
 </ul>
 
@@ -119,7 +119,7 @@
 <ul>
 <li>Nothing in the numbers of these two letters.</li>
 <li>The other seven letters in the catalogue description are decoded between the lines or carry the key to Behn&rsquo;s symbol cipher (EMLO); they were not part of this check.</li>
-<li>No person has compared the count with the photographs; the check was made by AI models.</li>
+<li>The count was compared with the photographs by @minimumnz working with OpenAI Codex, and by a second model; the review did not see the photographs.</li>
 </ul>
 
 <!-- texts:start -->
@@ -158,7 +158,7 @@
 <h2 id="sources"><span class="num">06</span> Sources</h2>
 <ul>
 <li>The National Archives, Kew, SP 29/169 ff. 155r&ndash;156r and SP 29/172 ff. 15r&ndash;15Av; sibling glosses SP 29/172 f. 16r and SP 29/167 f. 209r.</li>
-<li>Taylor Editions, The Letters of Aphra Behn (Taylor Institution Library, Oxford, 2025): <a href="https://editions.mml.ox.ac.uk/editions/behn-d5/">document 5</a>, <a href="https://editions.mml.ox.ac.uk/editions/behn-d10/">document 10</a>, <a href="https://editions.mml.ox.ac.uk/editions/behn-d11/">document 11</a>; XML under CC BY-SA 4.0: <a href="https://editions.mml.ox.ac.uk/staging/behn-d5.xml">behn-d5.xml</a>, <a href="https://editions.mml.ox.ac.uk/staging/behn-d10.xml">behn-d10.xml</a>.</li>
+<li>Taylor Editions (Oxford, 2025): <a href="https://editions.mml.ox.ac.uk/editions/behn-d5/">document 5</a>, <a href="https://editions.mml.ox.ac.uk/editions/behn-d10/">document 10</a>, <a href="https://editions.mml.ox.ac.uk/editions/behn-d11/">document 11</a>; XML under CC BY-SA 4.0: <a href="https://editions.mml.ox.ac.uk/staging/behn-d5.xml">behn-d5.xml</a>, <a href="https://editions.mml.ox.ac.uk/staging/behn-d10.xml">behn-d10.xml</a>.</li>
 <li>W. J. Cameron, <em>New Light on Aphra Behn</em> (1961), the base of the edition&rsquo;s transcription.</li>
 <li>Albert Helman (1982), <a href="https://www.dbnl.org/tekst/_maa003198201_01/_maa003198201_01_0094.php">p. 5 on DBNL</a>.</li>
 <li>EMLO, <a href="https://emlo.bodleian.ox.ac.uk/profile/work/967f7a88-7739-42bf-a713-602d853f1a11">31 August 1666</a>.</li>
@@ -167,13 +167,13 @@
 <p class="muted">Files: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/behn1666">targets/behn1666/</a> (alignments, key, replay script, notes and profile).</p>
 <!-- cite:start -->
 <details class="cite" id="cite"><summary>Cite this page</summary>
-<p class="citetext">minimumnz, “Aphra Behn’s name numbers, Antwerp, 31 August and 17 September 1666 (TNA SP 29/169, SP 29/172)”, Cyphersolver, posted 10 December 2026, repository commit 0024e4e04f, https://cyphersolver.com/behn1666.html.</p>
-<p class="citebtns"><button type="button" data-copy="minimumnz, “Aphra Behn’s name numbers, Antwerp, 31 August and 17 September 1666 (TNA SP 29/169, SP 29/172)”, Cyphersolver, posted 10 December 2026, repository commit 0024e4e04f, https://cyphersolver.com/behn1666.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-behn1666,
+<p class="citetext">minimumnz, “Aphra Behn’s name numbers, Antwerp, 31 August and 17 September 1666 (TNA SP 29/169, SP 29/172)”, Cyphersolver, posted 10 December 2026, repository commit dbb84e8ab8, https://cyphersolver.com/behn1666.html.</p>
+<p class="citebtns"><button type="button" data-copy="minimumnz, “Aphra Behn’s name numbers, Antwerp, 31 August and 17 September 1666 (TNA SP 29/169, SP 29/172)”, Cyphersolver, posted 10 December 2026, repository commit dbb84e8ab8, https://cyphersolver.com/behn1666.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-behn1666,
   author = {minimumnz},
   title = {Aphra Behn’s name numbers, Antwerp, 31 August and 17 September 1666 (TNA SP 29/169, SP 29/172)},
   year = {2026},
   howpublished = {Cyphersolver},
-  note = {posted 10 December 2026, repository commit 0024e4e04f},
+  note = {posted 10 December 2026, repository commit dbb84e8ab8},
   url = {https://cyphersolver.com/behn1666.html}
 }">Copy BibTeX</button></p>
 </details>
