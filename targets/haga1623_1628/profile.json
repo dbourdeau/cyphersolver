@@ -440,6 +440,12 @@
    "kind": "verification",
    "what": "Collated the 15 November 1625 dispatch and its imperial enclosure, 75 lines, against scans 0273–0275. Independently checked the Venetian Latin witness printed by Óváry, pp. 601–602. Names and variants preserved by witness. Aligned both readings to actual manuscript breaks and removed 75 editorial line labels from the word count. The remaining ten reading files already excluded line labels.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "Read the 64 lines of copy A and all 66 lines of copy B independently with R2118. Both give tot Comora gecomen. The Aulic War Council recorded Johann Jakob Kurtz von Senftenau writing from Comorn on 15 August. His September dispatch dates his onward journey to Buda. The complete second transcription preserves its omission in the Bohemia passage.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -450,13 +456,13 @@
    "catalogue correction"
   ],
   "class": "read in part",
-  "fraction_read": 0.986,
+  "fraction_read": 0.988,
   "verification": [
    "key confirms",
    "historical consistency",
    "independent clear copy"
   ],
-  "notes": "Seven of the eight catalogued units meet the read bar. The damaged 24 June 1628 dispatch remains partly read. The ten catalogued blocks have 2,525 certain word tokens of 2,560. Including the separately counted 30 July 1623 enclosure and 27 November 1627 dispatch gives 3,164 certain words out of 3,209.",
+  "notes": "Seven of the eight catalogued units meet the read bar. The damaged 24 June 1628 dispatch remains partly read. The ten catalogued blocks have 2,530 certain word tokens of 2,561. Including the separately counted 30 July 1623 enclosure and 27 November 1627 dispatch gives 3,169 certain words out of 3,210.",
   "credits": [
    {
     "who": "contemporary",
@@ -479,7 +485,7 @@
    {
     "who": "minimumnz",
     "role": "transcription",
-    "note": "OpenAI Codex, transcriptions and readings extending the dispatches of 5 Sep 1626 and 27 Nov 1627, compared with their contemporary decipherments; completed and dated the 30 July 1623 enclosure and identified a Swedish inventory parallel. Re-examined both sides of the damaged 24 June 1628 dispatch and transcribed four surviving line endings. Collated the June cover and its registry entry and revised the July 1628 cipher against the scan. Re-read all 23 lines of the 15 May 1625 cipher and identified the parallel in Roe’s report. Collated both November 1625 readings with the manuscripts and the copy of Ferdinand’s letter printed by Óváry.",
+    "note": "OpenAI Codex, transcriptions and readings extending the dispatches of 5 Sep 1626 and 27 Nov 1627, compared with their contemporary decipherments; completed and dated the 30 July 1623 enclosure and identified a Swedish inventory parallel. Re-examined both sides of the damaged 24 June 1628 dispatch and transcribed four surviving line endings. Collated the June cover and its registry entry and revised the July 1628 cipher against the scan. Re-read all 23 lines of the 15 May 1625 cipher and identified the parallel in Roe’s report. Collated both November 1625 readings with the manuscripts and the copy of Ferdinand’s letter printed by Óváry. Transcribed the complete second copy of the 19 August 1623 letter and compared the envoy’s route with the Austrian War Council records.",
     "date": "2026-12-11"
    }
   ],
@@ -619,18 +625,18 @@
     "translation": "4543_en.md",
     "state": "read",
     "language": "nl",
-    "summary": "The Grand Vizier refuses the Bassa of Buda a safe conduct for the imperial envoy (44), since the Porte is open to every ambassador; he will not give up before the King of Bohemia is restored and (62) established in Hungary, 'even if (43) came in person'; Polish Cossacks sent to the Emperor; the Tatar Khan (36) ready with 50,000 men near Ozia. Two witnesses collated (A 0473 r - 0474 l, B 0474 r - 0475 r).",
-    "read_share": 0.979,
+    "summary": "The imperial envoy (44) has arrived at Komárom and seeks safe conduct from the pasha of Buda. The imperial records identify him as Johann Jakob Kurtz von Senftenau. The grand vizier promises support for the king of Bohemia and prince of Transylvania and orders the Crimean khan to hold 50,000 Tatars ready near Ozia. Copy B omits the reference to the Bohemian king’s kingdoms.",
+    "read_share": 0.989,
     "reading_review": {
      "grade": "B",
-     "by": "Claude Opus 5.5",
-     "date": "2026-12-09",
+     "by": "OpenAI Codex, revising the reading by Claude Opus 5.5",
+     "date": "2026-12-11",
      "independent": false,
-     "note": "Sign-by-sign transcription in key letters, segmented and normalised in the reading; every sentence builds. 441 words: 432 certain, 6 probable, 1 restored, 2 unresolved."
+     "note": "Two AI readers separately transcribed copies A and B before comparison. Both give Comora gecomen, Hungariam, Chosacken, wesen and Ozia. Of 440 tokens in the lineated reading of A, 435 are certain. The five marked tokens are a restored conjunction, an isolated l, a probable verb division, an overwritten code and an emended negative."
     },
     "reading": "4543_reading.txt",
-    "cipher_words": 439,
-    "holes": 9
+    "cipher_words": 440,
+    "holes": 5
    },
    {
     "doc": "4543",
@@ -746,7 +752,7 @@
    "../haga1620/KEY_NOMENCLATOR.md"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "Ten catalogued reading files, 2,525 of 2,560 word tokens certain. The 35 holes comprise 16 probable (15 words and one doubtful code), 4 restored and 15 unresolved. Non-comment whitespace tokens containing a letter, digit, ? or ‹ count once. Tokens touching a marked span or a doubtful code count as holes. Physical line splits count twice.",
+  "fraction_read_source": "Ten catalogued reading files, 2,530 of 2,561 word tokens certain. The 31 holes comprise 13 probable (12 words and one doubtful code), 4 restored and 14 unresolved. Non-comment whitespace tokens containing a letter, digit, ? or ‹ count once. Tokens touching a marked span or a doubtful code count as holes. Physical line splits count twice.",
   "gaps": [
    {
     "item": "4545, missing portions of lines 1–10",
@@ -754,9 +760,9 @@
     "detail": "Four line endings survive on a narrow strip across the upper-right tear. Other words are physically missing. Line 18 has a separate folded edge and the connected mark on line 20 is unresolved. No duplicate found in the checked scan ranges. The same-date Swedish newsletter (Turkiet XV b, vol. 172, item 98) fits the subject of the facing clear report. Its coverage of the cipher is unknown. A clear copy in the 8 July packet (0113 right–0114 right) repeats the June cover. The ordinary register for 15 August 1628, inv. 3187 fol. 441v, records the 24 June letter without its contents."
    },
    {
-    "item": "16 tokens marked {probable} across the catalogued units (15 words and one doubtful code)",
+    "item": "13 tokens marked {probable} across the catalogued units (12 words and one doubtful code)",
     "blocker": "workable",
-    "detail": "look-alike 2-signs (s / l) decided by sense need the enlarged scans; the copyists' slips among them stay holes. The scans are public; only this session's proxy refused the Nationaal Archief image server (9 Dec 2026)."
+    "detail": "Some probable tokens reflect copyists’ spellings or damaged signs. A33 of the August 1623 dispatch has an overwritten numeral. Its duplicate clearly gives (2)."
    }
   ],
   "key": "recovered",

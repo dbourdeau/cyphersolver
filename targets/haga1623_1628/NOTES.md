@@ -1,6 +1,6 @@
 # Cornelis Haga (Constantinople) to the States General, 1623–1628: catalogue 4521–4524, 4543–4546, key R2118
 
-Status: read in part, open avenues. Seven of the eight catalogued units meet the read bar, with 2,525 of 2,560 word tokens certain. The 24 June 1628 dispatch has a torn corner. Including the two separately counted dispatches of 30 July 1623 and 27 November 1627 gives 3,164 certain tokens out of 3,209. Both now have complete line-by-line transcriptions.
+Status: read in part, open avenues. Seven of the eight catalogued units meet the read bar, with 2,530 of 2,561 word tokens certain. The 24 June 1628 dispatch has a torn corner. Including the two separately counted dispatches of 30 July 1623 and 27 November 1627 gives 3,169 certain tokens out of 3,210. Both now have complete line-by-line transcriptions.
 
 Leads and first keyed samples: Daniel Bourdeau, `research/sweep_2026-12-06_500_europe_haga*` (KEY_COMPARISON.md).
 Images: Nationaal Archief, The Hague, 1.01.02 (Staten-Generaal), inv. 6897, 6898, 6899, public IIIF scans (not reproduced
@@ -10,7 +10,7 @@ here).
 
 | Lead | Date | Witness (scan, side) | Words | Certain | State |
 |---|---|---|---|---|---|
-| 4543 | 19 Aug 1623 | 6897_0473 r + 0474 l (A), collated with 0474 r – 0475 r (B) | 439 | 97.9 % | read |
+| 4543 | 19 Aug 1623 | 6897_0473 r + 0474 l (A), collated with 0474 r – 0475 r (B) | 440 | 98.9 % | read |
 | 4543 (2nd unit) | 30 Jul [1623] | 6897_0471 r + 0472 l and r, a separate enclosure outside the catalogue count | 431 | 98.6 % | read |
 | 4521 | 15 May 1625 | 6898_0281 r | 162 | 100 % | read |
 | 4522 | 15 Nov 1625 | 6898_0273 r (0274 is a second photograph of 0273) | 172 | 97.7 % | read |
@@ -26,8 +26,8 @@ here).
 Words are counted (recount of 9 Dec 2026, claims review) as the whitespace tokens of the non-comment lines of each reading file that hold a
 letter, digit, ? or ‹; a token is a hole when it is inside or touches {probable}, [restored] or ‹unresolved› (a span may run
 over several tokens) or is a doubtful code (n?); a word split at a line end counts twice (inflates totals slightly, not
-the share). Catalogued units: 2,525 of 2,560 sure (0.986); the 35 holes are 16 probable (15 words, one doubtful code),
-4 restored and 15 unresolved. Read bar: ≥ 95 % certain
+the share). Catalogued units: 2,530 of 2,561 sure (0.988); the 31 holes are 13 probable (12 words, one doubtful code),
+4 restored and 14 unresolved. Read bar: ≥ 95 % certain
 words over ≥ 300 characters.
 
 Files per unit: `<unit>_transcription.txt` (each sign written as its key letter, line by line; codes in parentheses),
@@ -44,7 +44,7 @@ every sign transcribed as its plain letter under R2118, then the text segmented 
 - Alphabet: identical to 1620. m = the 4-shaped sign everywhere; plain 2 = s, looped 2 = l (the only frequent
   look-alike pair, decided by sense); ɛ with tail = i and j; p sometimes has a leading ɛ-stroke (as noted in 1620).
 - Copyists' slips (kept in the transcriptions, normalised in the readings as {probable}): "groetilic", "secundes" (4522), "allegder" (4523 main; 0389 has
-  "allegader"), "gesoecondeert" (4543 A), "seicentesimo" (4522 Latin).
+  "allegader"), "seicentesimo" (4522 Latin).
 
 ## Code (43) in the dispatches and the cropped key
 
@@ -54,12 +54,12 @@ The key's column 37–45 is cut by the photograph, and its numbers were inferred
 "Ferdinandus Secundus … Romanorum imperator" (4522); "op des (43) bodem" (4524); "gedeputeerden vanden (43)" (4544);
 "den (43) met de turcken vervaert te maecken" (4523). This suggests the inferred numbering is off by one row
 (43 = the Emperor, 44 = his extraordinary ambassador, 45 = his ordinary agent). (44) in 4543, an imperial envoy asking for
-a safe conduct through Buda, fits either numbering. The contemporary Dutch decipherment of 27 November now confirms the value of (43) twice in that dispatch. The numbering of the other cropped rows remains conjectural.
+a safe conduct through Buda, can now be identified from the contemporary Austrian records as Johann Jakob Kurtz von Senftenau. That identification leaves the numbering of titles open. The contemporary Dutch decipherment of 27 November now confirms the value of (43) twice in that dispatch. The numbering of the other cropped rows remains conjectural.
 
 ## Corrections to the catalogue entries
 
 - **4543**: 0474 r – 0475 r is not a continuation but a second complete copy (B) of the text on 0473 r – 0474 l (A),
-  with the same line breaks at the start. B corrects three slips of A and omits one clause by eye-skip. Count once.
+  with different line breaks. B supplies the n of *ende* in the friends-and-enemies clause and skips part of the later Bohemia clause. Both copies are transcribed in full and counted once.
 - **4522**: 0274 repeats 0273. The Latin cipher copy of the Emperor's letter is on 0275 (both pages), not 0274; it ends
   with the cipher Dutch "het opschrift was" and Bethlen's full address. Haga's Latin answer to Bethlen's agent is the
   distich of Cato, *fistula dulce canit, volucrem dum decipit auceps* (Disticha Catonis I.27).
@@ -71,7 +71,7 @@ a safe conduct through Buda, fits either numbering. The contemporary Dutch decip
 ## Contents (short)
 
 - **19 Aug 1623 (4543)**: the Grand Vizier (3) refuses the Bassa of Buda (19) a safe conduct for the imperial envoy
-  (44): the Porte is open to every ambassador; the Vizier will not leave the enterprise before the King of Bohemia is
+  (44), who has arrived at Komárom: the Porte is open to every ambassador; the Vizier will not leave the enterprise before the King of Bohemia is
   restored and (62) established in Hungary, "even if (43) came in person"; Polish Cossacks sent to the Emperor; threat
   of the Tatar Khan (36) with 50,000 men near Ozia (Ochakiv).
 - **30 Jul [1623] (enclosure filed near 4543)**. The envoy of Transylvania departs. Sultan Mustafa warns Poland against helping the emperor. Haga distinguishes a rumour of a declaration of war from the words of the proclamation.
@@ -96,7 +96,7 @@ a safe conduct through Buda, fits either numbering. The contemporary Dutch decip
 ## Open
 
 - 4545, parts of lines 1–10 lost to the tear, with four endings preserved on a narrow strip; the Swedish newsletter listed under this date fits an identifiable passage of the clear cover. The July packet repeats the June cover. A second witness to the torn cipher remains unidentified.
-- 16 tokens remain {probable} across the catalogued units (15 words and one doubtful code); no ‹unresolved› word outside 4545 except two single letters in 4543.
+- 13 tokens remain {probable} across the catalogued units (12 words and one doubtful code); no ‹unresolved› word outside 4545 except the isolated l-shaped sign in 4543.
 - Printed parallels: Heeringa's edition and Van Oordt's study checked by Daniel Bourdeau (none for these blocks); Loketkas 12578.14 has no
   public scans.
 
@@ -147,7 +147,7 @@ a safe conduct through Buda, fits either numbering. The contemporary Dutch decip
 ## Remaining gaps
 
 - 4545, parts of lines 1–10 lost to a tear. Four endings survive on the far side. No duplicate found in the checked scan ranges. Line 18 has a separate fold and line 20 has an unexplained mark.
-- 16 tokens marked {probable} across the catalogued units (15 words and one doubtful code; look-alike 2-signs decided by sense) - blocker: workable; the look-alike signs can only be settled on the enlarged scans; the scans are public; only this session's proxy refused the Nationaal Archief image server (service.archief.nl, www.nationaalarchief.nl, 9 Dec 2026). The copyists' slips among them are in the manuscript and stay holes; they need no blocker.
+- 13 tokens marked {probable} across the catalogued units (12 words and one doubtful code; look-alike 2-signs decided by sense) - blocker: workable; the look-alike signs can only be settled on the enlarged scans; the scans are public; only this session's proxy refused the Nationaal Archief image server (service.archief.nl, www.nationaalarchief.nl, 9 Dec 2026). The copyists' slips among them are in the manuscript and stay holes; they need no blocker.
 
 ## Escalation
 
@@ -256,3 +256,13 @@ On 15 November Haga says Bethlen’s agent showed him how the emperor had addres
 The two copies differ in details that matter for transcription. On 0275 left, line 5 has *Mito*. The third sign is the long **t**, as in *legatos* on line 2. The print has *Tripo*. Kármán identifies the envoys as István Kovacsóczy and Ferenc Mikó and cites Ferdinand’s 2 September letter in the Hungarian chancery drafts, MNL OL A 35, box 5, 1625 no. 231. That draft remains to be collated. Line 19 inserts the three cipher signs for *cor* above the line, giving *corresponsura* as in the Venetian copy. At line 24 the print supports the restored *i* in *constantia*, then gives *permaneant* where the cipher has *perennent*. The Venetian text also lists two further signatories. The Dutch archival copy proceeds directly from Ferdinand’s name to the superscription. [Cipher, 0275](https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02/invnr/%406898/file/NL-HaNA_1.01.02_6898_0275) · [Printed Latin, p. 602](https://real-eod.mtak.hu/4232/1/MTA_Konyvek_446089_000874084.pdf#page=612) · [Kármán, p. 13, nn. 14–16](https://real.mtak.hu/31038/1/K%C3%A1rm%C3%A1n_Brandenburgi%20Katalin_Aetas2015.pdf#page=5)
 
 Two readers checked each page with R2118. The earlier reading files counted their 27 and 48 editorial line labels as words and sometimes moved syllables across manuscript line endings. The revised readings retain the physical breaks and keep the numbers in the transcription files only. The former scores of 185/190 and 247/253 become 168/172 and 219/221. All ten other reading files already excluded the line labels. On 0273 right the amount *thyen* is probable because the first sign is blotted. The abraded *co[pi]e* in line 24 can be compared with *copie* in line 2.
+
+## The 19 August 1623 dispatch and the envoy at Komárom
+
+The first copy is docketed *Duplicata vanden 19 Augusti 1623* and received on 9 October. Two readers separately transcribed the manuscripts with R2118, one per copy, before collation. Copy A has 64 cipher lines and a repeated numerical catchword. Copy B has 66 lines and a catchword on 0475 left. The sequence *totcomoragecomen* in both openings divides as *tot Comora gecomen*, “arrived at Komárom”. *Gecomen* is the past participle. The previous division attached its prefix to the place name. [First opening on 0473 right](https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02/invnr/%406897/file/NL-HaNA_1.01.02_6897_0473) · [A conclusion and B opening on 0474](https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02/invnr/%406897/file/NL-HaNA_1.01.02_6897_0474) · [B conclusion on 0475](https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02/invnr/%406897/file/NL-HaNA_1.01.02_6897_0475) · [Complete second transcription](4543_second_transcription.txt)
+
+Johann Jakob Kurtz von Senftenau reported his arrival at *Comorn* on 16 July. On 19 August the Aulic War Council recorded his 15 August letter from there concerning his correspondence with the pasha of Buda. Its 10/12 August entry mentions the pasha’s written assurance. Haga attributes the refusal of the requested safe conduct to the grand vizier. Kurtz’s own dispatch dates his departure from Komárom to 4 September and his arrival in Buda to 7 September. These records identify the envoy denoted by (44) in this passage. The cropped title rows in the key still require independent verification. [Council, 21 July](https://gams.uni-graz.at/o:kuse.misc.hbg.16230721) · [Council, 10/12 August](https://gams.uni-graz.at/o:kuse.misc.hbg.16230810_12) · [Council, 19 August](https://gams.uni-graz.at/o:kuse.misc.hbg.16230819) · [Kurtz to Ferdinand II, 12 September](https://gams.uni-graz.at/o:kuse.l.hbg.16230912)
+
+At A22–24 the king of Bohemia is to be established *in syne rycken ende landen*, in his kingdoms and lands. Copy B skips from *voor dat den* to *ende landen*. Both write *in Hungariam*, including final m. At A31 the letters allow *wel ken* in the sense “knows well”. This division remains probable. At A33 the overwritten (2?) has a clear counterpart in B. Both copies support *Chosacken*, *nae de advertentie*, *sal wesen*, and *Ozia*. The name corresponds to Ottoman Özi, modern Ochakiv. Haga reports an order to hold troops ready there. [Finkel and Ostapchuk on Özi, p. 150](https://s3.amazonaws.com/media.archnet.org/system/publications/contents/5424/original/DPC2169.pdf)
+
+The primary reading has 435 certain tokens of 440. Five remain marked. A09 supplies the missing n in *e[n]de* from B. A23 preserves an isolated l-shaped sign absent in B. A31 marks the verb division. A33 keeps the uncertainty in A’s numeral. At A63 both copies give *nien te*, emended to *niet te* in the reading.
