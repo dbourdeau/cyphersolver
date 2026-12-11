@@ -156,3 +156,5 @@
 - 2026-12-12 — Compared the singleton at r.5.10 with the native phi controls and replayed the earlier grouping outside the opening and town passages. The merger would give n where the historical spellings require j, x or i.
 
 - 2026-12-12 — Compared the native barred oval at the arrival transition with three accepted barred e signs. The shape supports e, while the two-face replay permits both e and y at the unresolved site.
+
+- 2026-12-12 — Compared the Cambranes descriptions in the Honduras treasury inventory and the printed Nicaragua audit. Recorded the name variants, the salary dispute and its 22 March 1527 opening date.
