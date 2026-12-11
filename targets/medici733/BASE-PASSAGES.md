@@ -914,3 +914,30 @@ python last_line.py
 The export now classifies 842 of 1,107 positions in
 95 families. The only repeats among the first 17 positions
 of the continuation remain v12.4/v13.3 and v12.1/v13.4.
+
+### 12 December 2026 — A second example of the plain crossed bar
+
+The horizontal at v12.9 has a single rising stroke across
+it and a plain right end. At r8.24 the rising stroke and
+horizontal match that construction. The apparent loop at
+the left and the dark mark at the right coincide with
+dark writing on the reverse. The adjacent foreground
+corner starts farther right. Add the pair as a provisional
+family with v12.9 as the clearer example.
+
+The previous candidates r8.10 and r7.18 have an angular
+descending terminal. At v13.12 the reverse is dark across
+the center and right of the form, where a second horizontal
+or a terminal stroke may lie. Leave that last comparison
+unresolved. Replay from this directory.
+
+~~~sh
+python inspect_signs.py /path/to/scans /tmp/crossed-bars.png --context \
+    v12.9 r8.24 r8.10 r7.18 v13.12
+python last_line.py
+~~~
+
+The export classifies 844 of 1,107 positions in 96 families.
+The new pair adds no shared adjacent pair or longer exact
+cross-face sequence. The first 15 signs of the loan
+continuation still have no repeated assigned family.
