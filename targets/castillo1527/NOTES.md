@@ -2202,12 +2202,10 @@ for face in ("179r", "179v"):
 
 The reviewed `bar4low` occurs at exactly three positions:
 85 in the proposed *trabajo*, 448 in *poblados* and 552
-in the proposed *gobernador*. The latter two call for **b**.
-The first calls for **j**, so the graphic class cannot give
-all three editorial readings with a single value. An
-earlier note counted the other accepted instance at 448.
-Position 85 also has to be considered when evaluating the
-shared class.
+in the proposed *gobernador*. All three call for **b**.
+The earlier comparison misplaced the disputed consonant
+in *trabajo*. Its **j** belongs at position 87 (r.5.10),
+which has the singleton label `rightLegLoop`.
 
 With the voyage phrase, both town passages and the later
 office title withheld, the remaining accepted words give
@@ -2216,8 +2214,8 @@ office title withheld, the remaining accepted words give
 lexicon, with one wildcard. The regional corpus used in the
 earlier town comparison has no exact fit. The lexical
 evidence supports **b** at 448 without drawing it from the
-proposed office title. The conflicting **j** in *trabajo*
-remains conjectural.
+proposed office title. The three uses of the shared sign
+are consistent. The value of the singleton remains conjectural.
 
 Run from this directory:
 
@@ -2251,10 +2249,22 @@ a rightward stroke and a second bar crossing the lower stem.
 The recto head looks rounder than the head at v.11.12.
 The stem projects below the lower bar in both, and the
 difference in head shape is comparable to the variation
-between the two verso forms. This comparison gives no
-consistent feature for separating the recto sign as **j**.
-Keep all three in the same graphic class, with the
-editorial reading *trabajo* in brackets.
+between the two verso forms. The comparison supports keeping
+all three in the same graphic class. The final consonant
+at 87 keeps the editorial reading *trabajo* in brackets.
 [Colour recto, PDF p. 60](https://www.archivonacional.go.cr/web/educativo/catalogo_pacifico.pdf#page=60)
 · [Publisher's recto](https://journals.openedition.org/caravelle/docannexe/image/672/img-1.png)
 · [Publisher's verso](https://journals.openedition.org/caravelle/docannexe/image/672/img-2.png)
+
+Holding out positions 82–88 gives `traba?o` with
+7, 11, 15, 1, 4, 0 and 11 witnesses. The fifth letter
+of the proposed word, **a**, is at 86. The sixth at 87
+has no independent witness. *Trabajo*, *trabaxo* and
+*trabaio* fit the other six letters equally. *Travajo*,
+the spelling in the 20 May letter, costs an edit at 85.
+The 26 May letter's *trabajos* agrees with the **b**
+assignment. This supports the sense and consonant at
+85 while leaving the exact spelling of the last
+consonant open.
+[Castillo, 20 May, PDF p. 1](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2046.pdf#page=1)
+· [Castillo, 26 May, PDF pp. 1 and 3](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2047.pdf#page=3)

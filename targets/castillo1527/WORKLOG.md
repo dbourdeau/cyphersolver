@@ -91,3 +91,4 @@
 - 2026-12-12 — Withheld the whole first town phrase and the second pueblos, and recovered the plural frame separately from both faces. Compared the phrasing with Castillo's July dispatch and a later Zorita provision. Kept the first noun bracketed.
 - 2026-12-12 — Verified all three bar4low positions. The word poblados remains the only project lexicon fit without the shared sign or the other town passages. The conflicting letter in trabajo is provisional.
 - 2026-12-12 — Compared all three bar4low forms, including the recto occurrence on both published plates. The head and stem variation does not yield a consistent feature separating the proposed j from the two b readings.
+- 2026-12-12 — Corrected the earlier positional comparison of trabajo. The shared bar4low at 85 represents b in all three proposed words. The singleton at 87 is the unresolved final consonant.
