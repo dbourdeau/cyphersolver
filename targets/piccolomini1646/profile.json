@@ -315,8 +315,8 @@
      "independent": true
     },
     "cipher_words": 111,
-    "holes": 16,
-    "read_share": 0.856
+    "holes": 10,
+    "read_share": 0.91
    },
    {
     "doc": "24876",
@@ -336,7 +336,7 @@
     "language": "it",
     "state": "read in part",
     "summary": "Bavaria sends orders to fight and letters of complaint. The writer reports a reply according to need and duty, then passes on what others say about the duke of Bavaria wanting peace. The last lines point to the advantage this would give.",
-    "note": "Two cipher blocks, 298 signs and 47 words on the frame segmentation. Of these, 40 agree with the sign copy using the frozen key and seven contain explicit repairs. The ordinary initials V. E. are excluded. The project reading measure counts 48 words.",
+    "note": "Two cipher blocks, 299 signs and 47 words on the frame segmentation. Of these, 43 agree with the sign copy using the frozen key and four contain explicit repairs. The ordinary initials V. E. are excluded. The project reading measure counts 48 words.",
     "reading_review": {
      "grade": "B",
      "by": "OpenAI Codex (GPT-6), with an independent model copy and reading from the original frame",
@@ -345,8 +345,8 @@
      "date": "2026-12-10"
     },
     "cipher_words": 48,
-    "holes": 9,
-    "read_share": 0.812
+    "holes": 6,
+    "read_share": 0.875
    },
    {
     "doc": "24873",
@@ -362,19 +362,19 @@
   "key_file": "key.tsv",
   "gaps": [
    {
-    "item": "24874: 16 words marked uncertain by the reading measure, including the title on L03, la on L07 and io/so on L13.",
+    "item": "24874: 10 words marked uncertain by the reading measure, including the title on L03, la on L07 and io/so on L13.",
     "blocker": "illegible",
     "detail": "The only images are Vlnas's photographs of a microfilm-reader screen (2200 x 1650 px, a letter about 15-20 px high): the damaged title on L03, blotted letters, the t/l distinction in avertimenti. A clean scan would have to be ordered from SOA Zámrsk (not done)."
    },
    {
-    "item": "24876: 9 bracketed words (vengono, et, tuttavia, conforme, in, particolare, il, tutti, modi)",
+    "item": "24876: 6 bracketed words (vengono, et, conforme, in, tutti, modi)",
     "blocker": "illegible",
     "detail": "The photograph leaves individual signs uncertain. The clear initials V. E. follow puol. The less distinct second initial is supported by the salutation."
    },
    {
     "item": "s/5 and g/q/9 homographs",
     "blocker": "illegible",
-    "detail": "Chosen by sense and counted as sure, as in the November edition; in 24874 only 49 of 110 cipher words carry neither a repair nor a class sign."
+    "detail": "Chosen by sense and counted as sure, as in the November edition; in 24874 51 of 110 cipher words carry neither a repair, a doubt marker nor an S/G class sign."
    },
    {
     "item": "Clear passages around the cipher",
@@ -382,8 +382,8 @@
     "detail": "Given as draft readings from the photographs (second-reading/24874.md, 24876.md); outside the cipher count."
    }
   ],
-  "fraction_read": 0.893,
+  "fraction_read": 0.899,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Word measure (research/reading_audit/v10_relabel.measure_text) on second-reading/lettura-24874.txt and lettura-24876.txt with the clear abbreviations S. A. and V. E. excluded: 24874 gives 101 of 111 words sure, 24876 gives 41 of 48, and the combined figure is 142 of 159 (0.893). On the sign-copy measure 103/110 and 40/47 need no editorial repair."
+  "fraction_read_source": "Word measure on second-reading/lettura-24874.txt and lettura-24876.txt with the clear abbreviations S. A. and V. E. excluded: 24874 gives 101 of 111 words sure, 24876 gives 42 of 48, and the combined figure is 143 of 159 (0.899). On the sign-copy measure 103/110 and 43/47 need no editorial repair."
  }
 }

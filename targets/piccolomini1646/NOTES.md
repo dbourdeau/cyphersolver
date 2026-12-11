@@ -239,8 +239,8 @@ From issue #1697 and PR #1698 by minimumnz, with OpenAI Codex (GPT-6): `second-r
 
 ## Remaining gaps
 
-- 24874: 16 words marked uncertain by the reading measure, including the L13 io/so and L07 la - blocker: illegible; the only images are photographs of a microfilm-reader screen (a letter about 15-20 px high); a clean scan would have to be ordered from SOA Zámrsk
-- 24876: 10 bracketed words (vengono, et, tuttavia, conforme, importa, in, particolare, il, tutti, modi) - blocker: illegible; same photographs; V. E. is a conjectural clear abbreviation outside the count
+- 24874: 10 words marked uncertain by the reading measure, including the L13 io/so and L07 la - blocker: illegible; the only images are photographs of a microfilm-reader screen (a letter about 15-20 px high); a clean scan would have to be ordered from SOA Zámrsk
+- 24876: six bracketed words (vengono, et, conforme, in, tutti, modi) - blocker: illegible; same photographs. V. E. is read as clear initials and excluded from the count.
 - s/5 and g/q/9 homographs decided by sense - blocker: illegible; the two forms are not separable at this resolution
 - clear passages around the cipher, given as draft readings (outside the count) - blocker: illegible; same photographs
 
@@ -258,7 +258,7 @@ From issue #1697 and PR #1698 by minimumnz, with OpenAI Codex (GPT-6): `second-r
 - titulature and blotted letters, 24874 L03-L06 - read: [Alteza?] [Serenissima?], [la?], [che?], [essibisce?]; checked: image, decode, transcription (two separate model copies); the photograph does not settle them, kept as holes
 - 24874 L08–11: *militia, politico, perfeta*. The corresponding t and f occur in the neighboring signed letter of 13 November. The later t of *avertimenti* on L12 remains doubtful. [Images, coordinates and sign comparisons](second-reading/24874.md#three-consonants-in-the-request-for-a-report)
 - io/so and the S. A. strokes, 24874 L13-L14 - read: [io?], [S. A.?]; checked: image, decode; kept as holes (S. A. outside the count)
-- 24876 repairs, L01-L08 - read: the ten bracketed words listed under Remaining gaps; checked: image, decode, transcription (passages.tsv); kept as holes
+- 24876 repairs, L01-L08 - read: the six bracketed words listed under Remaining gaps; checked: image, decode, transcription (passages.tsv); kept as holes
 
 The signed December follow-up 24880 names the same envoy as 24874. In the cipher his given name reads *Michel*, and the interlinear gloss gives *Miguel*. Boccamaggiore’s 13 and 25 November reports suggest a conditional date range for the undated 24874. [Source readings, dates and image coordinates](second-reading/24874.md#when-did-salamanca-pass-through)
 
