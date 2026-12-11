@@ -9860,3 +9860,25 @@ below each cutoff in the half-open boxes
 for the point. The control 3 at r.2.20 is visible
 in (476, 190, 490, 206).
 [Colour recto, PDF p. 60](https://www.archivonacional.go.cr/web/educativo/catalogo_pacifico.pdf#page=60)
+
+### Points after other occurrences of the capacity sign
+
+The detached point after the 3 at 191 has controls on
+the same face. At r.1.14 a 3 is followed by a point
+within the accepted *para* (positions 13–16). At
+r.3.6 points flank the 3 that gives the standalone
+preposition *a* (position 45). These uses put
+the point both inside a word and at a word boundary.
+In particular, the point after r.1.14 accompanies
+a sign needed for the reading, so a following point
+is insufficient evidence to cancel the 3 at 191.
+Keep the point outside the cipher stream and the
+omission in *quinze* marked as an emendation.
+
+On the 566 × 796 colour recto, inspect x418–480,
+y155–179 for *para*, x198–248, y207–230 for
+*a cabo*, and x338–366, y416–434 for the capacity
+sign and its point. Compare r.1.13–16 and r.3.5–7
+with the accepted alignment before interpreting
+the boundaries.
+[Colour recto, PDF p. 60](https://www.archivonacional.go.cr/web/educativo/catalogo_pacifico.pdf#page=60)
