@@ -100,3 +100,17 @@ over a basal stroke that extends on both sides. The
 candidate *thut* would require an open-left h as its
 second cell. The visible stroke configuration weakens
 that reading, so the postscript's action remains open.
+
+## *Ich* at the transition to the will
+
+Frame 4 x=1455–1480, y=1124–1145 shows five points
+after probable *bin* and before clear *an meinem orth*.
+Nearest-neighbor enlargement shows four peripheral
+marks and a fainter central point. This is the quincunx
+for *ich* in C 667 frame 55. The corresponding key
+entry sits directly above the four-corner *du* pattern.
+The result supports a new clause, *ich an meinem
+orth zu freden*, with the verb carried over or supplied
+in translation (“for my part I am content”). The exact
+division of the clauses around the preceding *bin*
+remains uncertain.
