@@ -286,3 +286,5 @@
 - 2026-12-12 — Tested internal sign agreement in the capacity phrase alone and with the fare. Fifteen and twenty tie under all tested spellings and require outside witnesses to distinguish them.
 
 - 2026-12-12 — Used the fare as a separate witness for the fourth sign of bareo. A batel trial without sign 183 is internally consistent but loses to the existing alignment under both outside keys.
+
+- 2026-12-12 — Compared vessel-noun language scores before and after either capacity numeral. Both models favor cargo on language alone, while the recto cipher evidence favors barco.

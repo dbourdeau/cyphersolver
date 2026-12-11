@@ -8306,3 +8306,49 @@ for noun in ("bareo", "barco", "batel"):
         phrase = "un" + noun + "dequinzetoneladas"
         print(face, noun, omitted, distance(mask[:i] + mask[i + 1:], phrase))
 ~~~
+
+### How the capacity affects the vessel-noun language scores
+
+Withhold the crossing and town report. The recto
+supplies `unbareode` at 177–185, and the verso
+supplies `un?a?eode`. In the recto frame
+`unbar_ode`, both Spanish models score **c**
+above literal **e**, but rank other letters
+higher. The Golden Age model puts **c** fourth,
+and the regional model puts it third.
+
+Of the five tested nouns *bareo*, *barco*, *cargo*,
+*batel* and *barca*, both models score *cargo* highest
+in *un … de*, with either numeral added or with
+neither. The cipher's recto key favors *barco*
+over *cargo* because it supplies **b** at 179 and
+**r** at 181, where *cargo* begins with **c** at 179
+and agrees at 181. The two words still share a
+conflict with literal **e** at 182. The language
+scores alone therefore cannot choose a vessel
+rating over a cargo description.
+
+~~~sh
+python - "$sample/corrected.txt" <<'PY'
+import sys
+from pathlib import Path
+
+from freight_check import lm, rank_gap
+
+regional = lm.norm(Path(sys.argv[1]).read_text(encoding="utf-8"), "early", False)
+for corpus in ("Golden Age", "regional"):
+    models = {n: (lm.load("es-golden-age-nospace", order=n) if corpus == "Golden Age"
+                  else lm.DenseLM.build(regional, n, lm.alphabet("early", False)))
+              for n in range(1, 6)}
+    rank, scores = rank_gap("unbar_ode", models)
+    print(corpus, rank.index("c") + 1, round(scores["c"] - scores["e"], 3))
+    for right in ("de", "dequinze", "deueinte"):
+        results = []
+        for noun in ("bareo", "barco", "cargo", "batel", "barca"):
+            text = "un" + noun + right
+            score = sum(models[min(i + 1, 5)].score(text[max(0, i - 4):i + 1])
+                        for i in range(len(text)))
+            results.append((round(score, 3), noun))
+        print(corpus, right, sorted(results, reverse=True))
+PY
+~~~
