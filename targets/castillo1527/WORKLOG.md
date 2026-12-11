@@ -335,3 +335,7 @@ distinguished the combined charge from an itemized passenger fare.
 Allowed each adjacent pair of treynta to use one cipher group in turn.
 The strongest alignments still conflict at both ends of the tens word
 on keys built separately from the recto and verso.
+
+Located the Rich microfilm at UC San Diego, Geisel XF 2765, and
+documented how to distinguish the edition's reel 15 from the larger
+NYPL collection. The 530-peso line still awaits direct collation.

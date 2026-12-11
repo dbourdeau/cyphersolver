@@ -1070,6 +1070,21 @@ unverified. Both holdings are routes to the Rich witness.
 · [Gale author index, PDF p. 27](https://assets.cengage.com/gale/psm/3011000A.pdf#page=27)
 · [NYPL microfilm holding, ZL-287](https://archives.nypl.org/mss/2570)
 
+UC San Diego lists the 1985 microfilm edition at **Geisel,
+second floor, Microforms XF 2765**. Its print inventory is
+**F1410 .N48 1978**. Penn State also lists the edition in
+its University Park guide. Use the Gale reel number **15**
+with those holdings. NYPL's collection overview describes
+113 reels, a larger count than this 33-reel published
+edition. For a copy request, specify **Rich 34, f. 126r,
+Muñoz no. 718**, as well as the reel and edition. The
+adjacent Cereceda letter in the same volume, ff. 102r–111r,
+provides a check that the correct volume is on the reader.
+These locators establish routes to the same Rich witness.
+[UC San Diego microform guide](https://ucsd.libguides.com/las/Primary-Sources/Subscription)
+· [UC San Diego catalogue](https://search-library.ucsd.edu/permalink/01UCS_SDI/qdfgul/alma991023298999706535)
+· [Penn State guide](https://guides.libraries.psu.edu/c.php?g=946661&p=6825110)
+
 ### The differing vowel in the two surnames
 
 The eighth sign is `tDouble` in the first surname (position
