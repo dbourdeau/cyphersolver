@@ -912,3 +912,47 @@ for omitted in (set(), {224}, {224, 202}, {224, 202, 181}):
                          if not any(row[3] for row in window))
         print(sorted(omitted), size, sorted(pair for pair, count in counts.items() if count > 1))
 ~~~
+
+### How unusual are the even gaps between copies of 224?
+
+An even number of intervening groups means that successive
+occurrences alternate between odd and even folio positions.
+Among the 25 certain numeral values appearing at least four
+times, two alternate throughout. **224** occurs at
+1, 26, 105, and 244. **86** occurs at 16, 93, 104, 141,
+164, and 199. Only **224** also brackets the entire folio
+into even-length blocks because it starts at the opening
+and leaves six groups after its last occurrence.
+
+For a comparison, randomly assign each numeral to the
+245 certain positions while preserving its frequency.
+Keep the five doubtful positions fixed. The exact
+expected number of alternating values among the 25 is
+**1.69**, compared with the two observed. A particular
+four-occurrence value alternates in about 12.8% of its
+possible placements. The even gaps by themselves give
+little evidence that **224** is a separator.
+
+~~~python
+from collections import Counter, defaultdict
+from math import comb
+from check_candidates import read_groups
+
+positions = defaultdict(list)
+slots = []
+for index, (_, _, value, doubtful) in enumerate(read_groups(), 1):
+    if not doubtful:
+        positions[value].append(index)
+        slots.append(index)
+frequencies = Counter(len(sites) for sites in positions.values() if len(sites) >= 4)
+ending = [[0] * (max(frequencies) + 1) for _ in range(2)]
+for index in slots:
+    side = index % 2
+    for count in range(2, len(ending[side])):
+        ending[side][count] += ending[1 - side][count - 1]
+    ending[side][1] += 1
+print([(value, sites) for value, sites in positions.items() if len(sites) >= 4
+       and all((b - a) % 2 for a, b in zip(sites, sites[1:]))])
+print(sum(freq * (ending[0][n] + ending[1][n]) / comb(len(slots), n)
+          for n, freq in frequencies.items()))
+~~~
