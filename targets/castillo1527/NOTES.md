@@ -9814,3 +9814,23 @@ count components of pixels at or above the cutoff,
 including diagonal adjacency and discarding components
 that touch the crop boundary.
 [Colour recto, PDF p. 60](https://www.archivonacional.go.cr/web/educativo/catalogo_pacifico.pdf#page=60)
+
+### Colour controls for the second capacity sign
+
+On the 566 × 796 colour recto, the sign at position 187
+has a closed upper loop and a low stroke extending to
+both sides. The `oHash` at position 182, an **e** family
+in accepted words, also has an enclosed loop. Its loop
+sits below and to the left of a crossed pair of strokes.
+The `phi` at position 189, an **n** family, has a narrow
+upper loop and a separate lower-left loop joined through
+a bar. This comparison uses three closely spaced signs
+on the same line, where the image scale and ink are
+comparable. Neither looped control has the construction
+of 187. The **u** in *quinze* still depends on the word
+reading, and the comparison supplies no new key value.
+
+Use half-open boxes (112, 407, 141, 434) for 182,
+(239, 406, 259, 431) for 187, and (286, 405, 312, 434)
+for 189 in the embedded image.
+[Colour recto, PDF p. 60](https://www.archivonacional.go.cr/web/educativo/catalogo_pacifico.pdf#page=60)
