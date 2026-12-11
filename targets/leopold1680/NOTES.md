@@ -239,3 +239,17 @@ as R995 shows. A Prague reading that requires a word break
 at every instance of **62 39** would need independent support.
 [Balbases R995 margin](../balbases1677/read/R995.txt)
 · [Balbases R987 margin](../balbases1677/read/R987.txt)
+
+### 2026-12-12 — Stroke transcription from the published crops
+
+[strokes.txt](strokes.txt) records the visible horizontal strokes against
+the numeric transcription for lines 1–6 and 20. Of the 73 groups on
+those lines, 66 show a crossing, five show no crossing and two are
+uncertain near the right end of line 6. The visible gaps occur at
+1.1 (224), 2.4 (36), 3.8 (224), 3.11 (154) and 20.5 (44).
+The numeric uncertainty at 6.4 is independent of the visible crossing.
+Line 19 is cropped through its upper edge, and lines 7–18 are outside
+both published crops. The full page remains needed to compare the markings
+at the six occurrences of 62 39.
+[Opening crop](../../docs/leopold1680_lines.jpg) ·
+[Closing crop](../../docs/leopold1680_close.jpg)

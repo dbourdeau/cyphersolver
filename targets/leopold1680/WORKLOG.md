@@ -24,3 +24,4 @@
 - 2026-12-12 historical controls: compared exact repeat counts in same-length Balbases and Charles XI windows. Three Balbases letters reach or exceed the six-repeat count.
 - 2026-12-12 historical repeats: identified the high-frequency Balbases pairs and checked examples against two contemporary margins. The same pair can occur within one word or form a word on its own.
 - 2026-12-12 key comparison: directly applied five more numerical tables. Dörffler covers 237 certain groups and still yields no coherent run. No reading accepted.
+- 2026-12-12 transcription: aligned stroke observations for 73 groups with the numeric transcription. Five gaps and two uncertain marks are recorded. The full folio could not be retrieved in this session.
