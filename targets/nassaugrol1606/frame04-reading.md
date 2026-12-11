@@ -308,3 +308,18 @@ The last two corners in the four-cell run have weak right
 strokes. Both sequences are in the replay with the points
 withheld. Clear *und* follows the second run, then a
 four-point sign. The predicate of the clause remains open.
+
+## Necessities in the opening
+
+The eight cells after probable clear *und alle* in frame 4
+(x=1490–1566, y=830–850) fit *nottvrft*. The sixth cell is
+open to the left and can give r. The seventh is open at the
+top and gives bare f. These shapes support the ending
+*-vrft*. The three top-left corners are consistent with
+t, with their points unresolved. Read v as u to give
+*notturft* (“necessity” or “what is needed”). The adjacent
+clause still has gaps. A 1541 resolution uses the word
+alongside *kriegsordnung* in the context of what is needed
+to sustain troops.
+
+[Reichstagsakten, 1541, no. 204](https://reichstagsakten.de/text.php?doc=rta1541dok204)
