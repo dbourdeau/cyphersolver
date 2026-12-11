@@ -618,3 +618,43 @@ classified adjacent pair brings the total to
 same-base pairs. The exact cross-face counts
 at lengths four to eight remain 12, 7, 3, 1
 and 0, respectively.
+
+### Two left-opening brackets
+
+At r2.25 the foreground has a short upper and
+lower bar extending left from a right upright.
+The longer rising stroke near the right of the
+bracket is dark on the registered reverse.
+Compare the plain left-opening bracket at
+r17.17. The r2.25 contour supports assigning
+it to that family.
+
+The last group of v14 has the same opening
+direction and an upper bar displaced slightly
+to the right, as can be seen on the wider
+unregistered crop. The preceding horizontal
+has a separate upper bar farther left. Compare
+the detached mark of r15.1. The reverse image
+is incomplete near the outside edge, but the
+two marks and their separate host signs are
+visible on the original verso. Assign v14.29
+to the overbarred family r15.1.
+
+The lower arm at r14.9 coincides with a dark
+reverse stroke. Its curl is visible, but the
+base remains uncertain. The inverted T marks
+at v7.6 and v8.25 still prevent grouping them
+with the simple underlined brackets.
+
+```sh
+python inspect_signs.py /path/to/scans bracket-comparison.png r2.25 r17.17 v14.29 r15.1 r14.9 r12.23 --context
+python last_line.py
+```
+
+The coordinate export now classifies **839 of
+1,107** positions in 95 families. There are
+643 classified within-line adjacent pairs,
+five with the same base and none with the
+same full form. The exact cross-face repeat
+counts at lengths four through eight remain
+12, 7, 3, 1 and 0.
