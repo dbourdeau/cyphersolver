@@ -1579,3 +1579,20 @@ for face in ("179r", "179v"):
         hist[tuple(sorted(exact))] += 1
     print(face, len(types), hist)
 ~~~
+
+### Salcedo's stated plan before leaving Trujillo
+
+On 31 December 1526 Salcedo told the emperor that
+he intended to take the inland road to León after
+the vessel carrying his report had sailed. He had
+already sent men ahead toward Guatacocanola to join
+other Spaniards and collect provisions for his own
+journey. That dispatch distinguishes sending a party
+ahead from leaving Trujillo himself. His February
+letter says he wrote again from Trujillo in January
+and explains that illness delayed his own departure.
+The January letter's exact date remains unlocated.
+The December dispatch is evidence of his plan and
+the order of events, with no fixed day of departure
+to count back from Castillo's *dos meses*.
+[December report, pp. 20 and 22](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2030.pdf#page=20) · [February report, pp. 1–3](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2031.pdf#page=1)
