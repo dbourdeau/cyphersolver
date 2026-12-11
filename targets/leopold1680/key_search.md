@@ -115,3 +115,35 @@ no specific cipher group is assigned from these accounts.
 [Gazeta, Madrid report](https://www.boe.es/gazeta/dias/1680/02/13/pdfs/GOM-1680-7.pdf#page=11)
 · [Contemporary pamphlet catalogue](https://www.uco.es/phebo/es/registro/descripci%C3%B3n-de-los-toros-que-se-corrieron-en-la-plaza-de-madrid-7-de-febrero-de-1680-en-apl)
 · [Villars, printed letters](https://www.gutenberg.org/cache/epub/29476/pg29476-images.html)
+
+## Grana's journey and the timing of the Madrid press
+
+A Prague report dated **26 January 1680** appeared in Madrid's
+*Gazeta* on **12 March**, 46 days after its dateline. It says
+Grana had returned from his Silesian commission and was expected
+to leave for Madrid soon. The interval measures the date of the
+report to its publication and gives no delivery date for a
+royal courier. The BOE's historical series ends on 2 April,
+before Leopold wrote on 14 April. A later bibliographical account
+transcribes the 8 April suspension note in the BNE's copy. The
+absence of coverage of the reply in this run is therefore
+uninformative.
+[Prague report, ending on PDF p. 4](https://www.boe.es/gazeta/dias/1680/03/12/pdfs/GOM-1680-11.pdf#page=4)
+· [BOE publication dates](https://www.boe.es/diario_gazeta/denominaciones.php)
+· [Account of the suspension](https://www.boe.es/gazeta/dias/1902/07/08/pdfs/GMD-1902-189.pdf#page=11)
+
+The Marquise de Villars reports in her **26 May** letter that
+Grana and his wife had arrived. The Gutenberg edition places
+this notice in letter XIV, under 26 May, after the separate
+1 May letter. The literature dates the arrival to May and
+cites a **24 May 1680** letter from the duke of Medinaceli
+to Leopold about the embassy, at **HHStA, Spanien Varia
+36-3-12**, and **Carlo Ridolfi to Cosimo III, 23 May 1680**,
+at **ASF, Mediceo del Principato, filza 5065**. These are
+specific witnesses to the embassy's reception and possible
+places to check for mention of earlier dispatches. Grana's
+movement between the courts supplies a possible route for
+an April dispatch. None of the reports identifies this
+cipher folio as a document he carried.
+[Villars, letters XIII–XIV](https://www.gutenberg.org/cache/epub/29476/pg29476-images.html)
+· [Medinaceli and Ridolfi locators, nn. 31–32](https://www.rivistamodo.it/wp-content/uploads/2023/10/rivista-MoDo-2023.pdf#page=165)
