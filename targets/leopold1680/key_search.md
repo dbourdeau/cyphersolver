@@ -295,3 +295,19 @@ with no coherent reading of the Prague passage. The coverage
 calculation assumes that Prague's visible crosses are interpreted
 like Carpio's, and leaves the purpose of the Prague strokes open.
 [Stroke transcription](strokes.txt)
+
+### Numerical key entries at the visible gaps
+
+The replay lists five uncrossed positions containing four
+distinct numerals. Only **36** also appears crossed in the
+published crops. All five numerical tables in the comparison
+assign a value to **36**, which they apply regardless of stroke
+state. Only Dörffler assigns values to all the uncrossed groups.
+It gives *will w will dass e* if those five locations are listed
+in order. They are separated by crossed groups and cannot be
+treated as continuous plaintext. The other table that assigns
+**224**, Charles XI's, gives *lu* and lacks an entry for the
+uncrossed **154**. The three Spanish tables in this comparison
+lack entries for both **224** and **154**. These checks provide
+no reading for the uncrossed numbers and leave the stroke's
+function open.

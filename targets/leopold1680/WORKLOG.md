@@ -28,3 +28,4 @@
 - 2026-12-12 pair comparison: checked all seven published Dörffler transcriptions for 62 39. Each number occurs three times separately. The 1683 sample contains six instances of a different pair.
 - 2026-12-12 key comparison: printed the local contexts of all six 62 39 pairs under the available tables that map both values. None produced a continuous reading across the pair and its neighbors.
 - 2026-12-12 key comparison: required Carpio's plain or struck entry to agree with the visible stroke at 70 certain positions. Coverage falls from 33 to 24 on the crops and the full-letter upper bound falls from 102 to 93.
+- 2026-12-12 key comparison: tested the five visible uncrossed groups under five numerical tables. Only Dörffler maps all five positions. The only numeral with both states visible in the crops is 36.

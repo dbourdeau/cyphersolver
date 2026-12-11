@@ -69,13 +69,17 @@ def check_other_period_keys(groups):
     check_carpio_strokes(groups, carpio)
 
 
-def check_carpio_strokes(groups, key):
+def read_strokes():
     strokes = {}
     for line in (HERE / "strokes.txt").read_text().splitlines():
         if line[:1].isdigit():
             number, _, marks = line.partition(":")
             strokes[int(number)] = marks.split()
+    return strokes
 
+
+def check_carpio_strokes(groups, key):
+    strokes = read_strokes()
     counts = Counter()
     for line, block in itertools.groupby(groups, key=lambda group: group[0]):
         groups_on_line = list(block)
@@ -113,6 +117,16 @@ def pair_contexts(groups, key):
 
 
 def check_numeric_tables(groups):
+    strokes = read_strokes()
+    gaps = [(line, column, number)
+            for line, column, number, doubtful in groups
+            if not doubtful and line in strokes and strokes[line][column - 1] == "."]
+    print("Uncrossed positions:", gaps)
+    gap_numbers = {number for _, _, number in gaps}
+    print("Crossed occurrences of those same numbers:",
+          [(line, column, number) for line, column, number, doubtful in groups
+           if not doubtful and number in gap_numbers and line in strokes
+           and strokes[line][column - 1] == "x"])
     for target in ("monterrey1674", "ronquillo1675", "condestable1675",
                    "dorffler1682", "charles1677"):
         source = HERE.parent / target / "key.tsv"
@@ -134,6 +148,7 @@ def check_numeric_tables(groups):
         literal = " ".join(key[str(number)] or "·" for _, _, number, _ in longest)
         print(f"  Longest run (L{line}:{column}, {len(longest)} groups): {literal}")
         pair_contexts(groups, key)
+        print("  Uncrossed values:", [key.get(str(number)) for _, _, number in gaps])
 
 
 def main():
