@@ -857,3 +857,50 @@ for size in (7, 8, 9):
                 index[keys].append((section, hi, refs[0], skipped))
     print(size, hits)
 ~~~
+
+### Eight matching bases with one differing mark
+
+Index disjoint repeated windows by base shape in the same
+three sections as above, excluding unclassified positions.
+There are three pairs of length seven, one of length eight,
+and none of length nine or ten. The eight-base pair begins
+at **r1.13** and **v5.6**. Seven complete families agree.
+In the fifth position, **r1.17** and **v5.10** both use
+the right-arm base. The visible marks are a curl on the
+recto and two separate dots on the verso, matching the
+respective controls **r7.30** and **r10.17**. The other
+strokes visible on the opposing faces do not make the
+two upper marks alike. Keep the family distinction.
+This pair isolates one mark change within otherwise
+identical sign sequences. It supplies no plaintext value
+for either mark.
+
+With the current `transcription()` export:
+
+~~~python
+from collections import defaultdict
+from itertools import combinations
+
+sections = defaultdict(list)
+for row in transcription():
+    face, line = row[:2]
+    sections[face, face == "v" and int(line) >= 12].append(row)
+for size in range(7, 11):
+    index = defaultdict(list)
+    for section, rows in sections.items():
+        for start in range(len(rows) - size + 1):
+            window = rows[start:start + size]
+            bases = tuple(row[6] for row in window)
+            if "?" not in bases:
+                index[bases].append((section, start, window))
+    for hits in index.values():
+        for (sec, i, a), (other, j, b) in combinations(hits, 2):
+            if sec != other or abs(i - j) >= size:
+                print(size, a[0][2], b[0][2],
+                      [(x[2], y[2]) for x, y in zip(a, b) if x[5] != y[5]])
+~~~
+
+~~~sh
+python targets/medici733/inspect_signs.py SCANS /tmp/medici-base-repeat.jpg \
+    r1.17 v5.10 r7.30 r10.17
+~~~
