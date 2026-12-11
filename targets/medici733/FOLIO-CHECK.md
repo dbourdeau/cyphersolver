@@ -235,3 +235,40 @@ families differ between the new occurrence and v3.13.
 ```sh
 python inspect_signs.py /path/to/scans right-loop.png --context v14.24 v14.25 v14.26 v3.13 v13.6
 ```
+
+### How often does the loop precede a crossed seven?
+
+Among within-line pairs with both signs classified, the crossed
+seven follows the unbarred right loop in **3 of 4** recto
+examples and **3 of 8** verso examples. Its overall frequency as
+the second sign is **15 of 429** on the recto and **8 of 247**
+on the verso. Another two loop examples have an unresolved
+successor. The six matches describe the current transcription.
+The incomplete sign coverage and inspection of this particular
+pair preclude treating the counts as an independent test of
+its plaintext value.
+
+Six other classified crossed sevens have an unresolved
+predecessor within the same line. Only v11.16 was recorded as
+a looped staff in the source observations. There, darker recto
+strokes line up with the apparent fork and descend into the
+same area as the verso loop. Even with a wider comparison
+against v3.13, v14.25 and r23.20, the lower outline remains
+uncertain. The common successor is insufficient to assign it.
+
+~~~sh
+python inspect_signs.py /path/to/scans staff-candidate.png --context v11.16 v11.17 v3.13 v14.25 r23.20
+python - <<'PY'
+from collections import Counter
+from itertools import pairwise
+
+from last_line import transcription
+
+within_line = [(a, b) for a, b in pairwise(transcription()) if a[:2] == b[:2]]
+for face in "rv":
+    pairs = [(a[5], b[5]) for a, b in within_line if a[0] == face and "?" not in (a[5], b[5])]
+    successors = Counter(b for a, b in pairs if a == "v3.13")
+    print(face, len(pairs), sum(b == "r17.5" for _, b in pairs), successors)
+print([(a[2], b[2]) for a, b in within_line if (a[5], b[5]) == ("?", "r17.5")])
+PY
+~~~
