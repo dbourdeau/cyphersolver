@@ -179,3 +179,36 @@ python targets/medici733/inspect_signs.py SCANS /tmp/medici-last-line-threes.jpg
 python targets/medici733/inspect_signs.py SCANS /tmp/medici-last-line-bars.jpg \
     v15.15 r6.23 v3.18 v15.23 v7.2
 ~~~
+
+### Can the preceding arm identify the ring?
+
+With the corrected center at x712, the body of v15.18
+is visible as a ring. Two high spots lie near the
+preceding line. The short bar immediately above the
+ring aligns with stronger recto ink. The dark downward
+stroke beside the ring also shows on the recto. These
+overlaps leave the ownership of the marks uncertain.
+
+The preceding cipher position, v15.16, is a right arm
+in family r4.2. Its immediate successor is the ring
+because v15.17 was omitted as reverse ink. The reviewed
+stream contains five classified ring families. None
+occurs immediately after r4.2 anywhere else on either
+face. This also rules out extending a fully classified
+repeat through the arm and ring under any of those
+five assignments. Keep v15.18 open.
+
+~~~sh
+python inspect_signs.py SCANS ring-context.png --context \
+    v15.16 v15.18 v15.19 r16.11 r16.12
+~~~
+
+~~~python
+from itertools import pairwise
+from last_line import transcription
+
+rows = list(transcription())
+print(sorted({(r[5], r[7]) for r in rows if r[6] == "ring"}))
+print([(a[2], b[2]) for a, b in pairwise(rows)
+       if a[0] == b[0] and a[5] == "r4.2" and b[6] == "ring"])
+~~~

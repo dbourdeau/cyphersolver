@@ -287,3 +287,5 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - Checked three unresolved two-upright candidates in the loan passage against matched recto and verso controls. Overlapping uprights and uncertain stroke directions prevent assigning any of the three.
 
 - Corrected the scan comparison tool to use the revised centers at v15.18 and v15.19. Verified both generated crops against the source scan. The ring's upper marks and the curled outline's left edge remain unresolved on the centered views.
+
+- Checked the immediate context of the recentered ring at v15.18. None of the five classified ring families repeats after the r4.2 arm, so the preceding sign does not supply a family assignment.
