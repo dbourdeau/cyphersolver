@@ -1102,3 +1102,20 @@ after dropping **46**, keyed as *de*. These examples
 show how the alignment can arise with a group carrying
 plaintext. The Leopold repeat alone cannot determine the
 function of **52**.
+
+The [contemporary decipherment of R995](../balbases1677/read/R995_reading.md)
+identifies the recurring text around those groups. The six-group
+stretch at 466 includes *los de Brunswick* and the five-group
+match at 516 is part of *los Brunswiques*. The manuscript's
+deciphered text preserves the preposition. The same alternation
+also occurs at group 579, where a different sign (**p+**) writes
+*de*, and at 724, another occurrence of *los Brunswiques*.
+
+A separate R995 alignment drops **oc** (*mo*) from groups
+483–488 to match 310–314. The decipherment gives *el mismo
+tratamiento* and *estos tratamientos* at the corresponding
+passages. This time the omitted group belongs to a word
+that ends just before *tratamiento*. The positions here
+are one-based within the cipher stream, counting every
+group on the `C:` lines of
+[`R995.txt`](../balbases1677/tx/R995.txt).
