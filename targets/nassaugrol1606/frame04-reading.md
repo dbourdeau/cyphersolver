@@ -276,7 +276,13 @@ Compare the final n in the dateline's *den*
 (x=1725–1740, y=1338–1357). In both, the mark
 lies between the uprights, separated from the
 top bar. The sign copy now records one point,
-giving final n. The two
+giving final n. In the line-end arch before the
+break (x=1925–1948, y=970–992), a darker spot hangs
+from the middle of the top bar. It is in a position
+compatible with n, but the ink joins the outline,
+unlike the separated point in the final arch. The
+copy therefore still gives `fr{eoy}{dnx}` for the
+prefix and leaves that first n provisional. The two
 coordinated phrases would thus read “not only my frontier
 districts, but also the whole countryside”. An earlier letter
 from Johann to Wilhelm Ludwig independently uses *frontieren*
