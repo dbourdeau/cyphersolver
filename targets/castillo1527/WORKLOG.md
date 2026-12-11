@@ -244,3 +244,5 @@
 - 2026-12-12 — Rebuilt the context around hallmos from each face outside 321–345 and tested all one-letter insertions. Both Spanish models place hallamos first, in agreement with the 26 May letter.
 
 - 2026-12-12 — Ranked every single-letter completion of gobrnador, both alone and in the independently reconstructed sin … e a frame. Both Spanish models select gobernador.
+
+- 2026-12-12 — Ranked office completions after removing Granada, poblados, or both. The regional model shifts to gouernador without poblados and to a nonword when both sign witnesses are withheld.

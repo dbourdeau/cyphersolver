@@ -7380,3 +7380,55 @@ for corpus in ("Golden Age", "regional"):
         print(corpus, left, right, len(scores), first, second, round(scores[first] - scores[second], 3))
 PY
 ~~~
+
+### Withholding the two least-witnessed letters of the office title
+
+Repeat the one-letter completion search in *sin … e a*
+after withholding *Granada* (492), *poblados* (446),
+or both. Fill each unknown with every letter before
+testing the insertion. This expands the search from
+231 forms to 4,992 with one unknown and 106,560 with
+two. The ordinary Spanish normalization represents
+consonantal **v** as **u**.
+
+| Additional words withheld | Mask | Golden Age first | Regional first |
+| --- | --- | --- | --- |
+| None | `gobrnador` | *gobernador* | *gobernador* |
+| *Granada* | `?obrnador` | *gobernador* | *gobernador* |
+| *Poblados* | `go?rnador` | *gobernador* | *gouernador* |
+| Both | `?o?rnador` | *gobernador* | `forrnadorm` |
+
+Without *poblados*, the regional model puts
+*gobernador* second, 3.702 log-score units behind
+*gouernador*. Its highest score after both removals
+goes to a string with the extra letter after the
+title, demonstrating how much freedom the two gaps
+give the model. The ranking supports the office
+reading with either witness retained. The spelling
+with **b** depends on the sign in *poblados*.
+
+To reproduce, use `outside`, `signs` and `models`
+from the preceding recipe. Set `left, right = "sin",
+"ea"` and repeat its scoring loop for each candidate
+set below.
+
+~~~python
+from itertools import product
+
+alphabet = models[5].alpha
+for omitted in ((), (492,), (446,), (446, 492)):
+    source = [w for w in outside if int(w["first"]) not in omitted]
+    mask, _ = pattern_at(signs, sign_evidence(signs, source), 550, 558)
+    candidates = set()
+    for replacement in product(alphabet, repeat=mask.count("?")):
+        letters = iter(replacement)
+        word = "".join(next(letters) if c == "?" else c for c in mask)
+        candidates.update(word[:i] + c + word[i:]
+                          for i in range(len(word) + 1) for c in alphabet)
+    scores = {}
+    for candidate in candidates:
+        text = "sin" + candidate + "ea"
+        scores[candidate] = sum(models[min(i + 1, 5)].score(text[max(0, i - 4):i + 1])
+                                for i in range(len(text)))
+    print(omitted, mask, len(scores), sorted(scores, key=lambda w: (-scores[w], w))[:5])
+~~~
