@@ -195,3 +195,55 @@ python inspect_signs.py /path/to/scans loan-boundary.png v12.1 v12.2 r15.25 --co
 The 734 comparison uses the value column of
 `../medici1521/decryption-tokens.tsv` in written
 order on lines 01 and 02.
+
+## The damaged words after the second mille
+
+On 741v, compare x510–1210, y1216–1321 with
+the aligned reverse using the registration in
+`inspect_signs.py`. The second *mille* is fairly
+clear. Immediately after it a dark horizontal
+from the opposite face passes across the upper
+part of the disputed word. Farther right the
+sequence before *quali dovemo haver* appears to
+have the round center and rising final stroke
+of *nove*, but another overlaid stroke interrupts
+its beginning. The clearer *quali* descends
+well below the line. The registered view gives
+no secure missing word for the amount or its
+source. Keep *ritrati* and *delli nove* as
+provisional readings of separate parts of the
+damaged span.
+
+There is a period financial sense to check.
+A Medici-company account transcribed by Marco
+Spallanzani and Francesco Guidi Bruscoli uses
+*per ritratto di picchi xi* for the proceeds
+of selling eleven lengths of damask. The account
+records the resulting 1,980 aspers, so *ritratto*
+there describes a realization from a sale.
+If Giulio's word is *ritrati*, it could likewise
+refer to money realized from an asset or sum.
+The spelling and the figures in the following
+damaged words still require independent
+confirmation. The account supplies no link
+to this particular loan.
+[741 verso scan](https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100137/A0001670.ptif/full/full/0/default.jpg)
+· [Spallanzani and Guidi Bruscoli, *Tessuti di seta tra Firenze e il Levante*, Medici balance transcription](https://www.academia.edu/103775420/Tessuti_di_seta_tra_Firenze_e_il_Levante_ca_1350_1550_)
+
+The crop can be reproduced from the target
+directory with Pillow.
+
+~~~python
+from pathlib import Path
+from PIL import Image
+from inspect_signs import OPPOSITE
+
+scans = Path("/path/to/scans")
+verso = Image.open(scans / "A0001670.jpg").convert("RGB")
+recto = Image.open(scans / "A0001669.jpg").convert("RGB")
+reverse = recto.transform(verso.size, Image.Transform.AFFINE, OPPOSITE["v"],
+                          resample=Image.Resampling.BILINEAR)
+box = (510, 1216, 1210, 1321)
+verso.crop(box).save("damaged-line.png")
+reverse.crop(box).save("damaged-line-reverse.png")
+~~~

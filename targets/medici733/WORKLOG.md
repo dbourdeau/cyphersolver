@@ -125,3 +125,4 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 12 December 2026. Tested fixed-letter continuations at both plausible first cipher groups after the loan request. The first 15 positions impose no repeat constraint. Longer tested continuations fail the first two repeated-family checks.
 - 12 December 2026. Checked the Florence inventory for Galeotto's April dispatches. Located four securely paired contemporary decipherments and one probable pair in filza 22, and added the public inventory locator for Cifrari.
 - 12 December 2026. Located the outgoing registers spanning 14 May, Galeotto's same-day letter to Valori, and two more explicit cipher/decipherment pairs dated 17 and 19 May. The source is the state archive inventory.
+- 12 December 2026. Compared the damaged financial phrase with the registered reverse and checked the period accounting sense of *ritratto* in a Medici-company balance. The amount's source remains unverified.
