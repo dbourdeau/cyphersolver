@@ -26,5 +26,5 @@ and write Your Dilections my [probable opinion] […]
 Dated [unread K] at Grol, 30 October 1606.
 Wilhelm Ludwig, Count of Nassau.
 
-[Postscript] […] [probably neutrality] […] Moritz […] [probably neutrality]
+[Postscript] […] [concerning neutrality at Cleve] […] Moritz […] [probably neutrality]
 […] [possibly when the archduke does the same] […]

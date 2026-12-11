@@ -75,3 +75,24 @@ wedge. The letter's two occurrences do not identify a
 nationality.
 
 [Nations, frame 48](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=5511806&selectId=5860801)
+
+## Cleve in the neutrality passage
+
+The circular sign after clear *bey* (S 995 frame 4
+x=1372–1399, y=1508–1530) has two legs that diverge below
+the oval. The right column of the German towns table
+(C 667 frame 47, around x=1680, y=1190) gives that form
+as *Cleve*. It differs from *Berg* in the left column,
+whose lower hooks turn inward, and from the river
+signs with a single attachment in frame 48. This gives
+probable *neutraliteit bey Cleve belangt*. The same key
+also lists *Cleve* in the territories table in frame 43
+with a different, rectangular sign. The wording leaves
+the geographic scope of the proposal open.
+
+The dukes' commitment to neutrality is documented in a
+1587 meeting at Essen. That is independent context for
+the subject discussed in the postscript.
+
+[German towns key, frame 47](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=5511806&selectId=5860800)
+· [Münster-Schröer, p. 297](https://duepublico2.uni-due.de/servlets/MCRFileNodeServlet/duepublico_derivate_00078712/M%C3%BCnster-Schroeer_Hexenverfolgung_Kriminalitaet.pdf#page=298)

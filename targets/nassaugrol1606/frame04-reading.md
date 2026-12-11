@@ -295,4 +295,4 @@ corner. The two occurrences support the word division
 and the proposed *neutraliteit*. The first is followed
 by clear *bey*, a circular sign with two short legs, and
 probable *belangt* (“concerns”). Moritz appears next
-after clear *haben*. The circular sign remains unread.
+after clear *haben*. The circular sign probably reads *Cleve*.
