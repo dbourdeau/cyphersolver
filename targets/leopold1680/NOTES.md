@@ -368,3 +368,44 @@ for label, sample in (("physical", lines), ("joined", [sum(lines, [])])):
 Here `new` represents any numeral absent from the written
 inventory. The edge bound does not distinguish different
 unseen numerals because none can match a certain group.
+
+### Bounds on longer repeats with doubtful digits
+
+Allow every question-marked group to match any one
+numeral. Pairs of windows can then be compared without
+settling those readings. Within written lines there
+are two compatible pairs of three-group windows.
+One is the established **59 129 104** on line 18.
+The other would require reading **181?** as 43 and
+**120?** as 55. The existing image notes offer no
+support for either substitution.
+
+Joining lines adds two candidate matches. They
+share a start at folio group 178, which contains
+**39 104? 103**. One requires reading **104?** as
+111, and the other requires reading it as 60 and
+**120?** as 103. Those two matches cannot both
+apply to the same transcription. There are **no
+compatible four-group repeats** under either line
+treatment. This also excludes every longer exact
+repeat under the same fixed group boundaries.
+
+Replay from this directory.
+
+~~~python
+from itertools import combinations
+from pathlib import Path
+
+lines = [line.partition(":")[2].split()
+         for line in Path("transcription.txt").read_text().splitlines()
+         if line[:1].isdigit()]
+for label, sample in (("physical", lines), ("joined", [sum(lines, [])])):
+    for size in (3, 4):
+        windows = [(row, start + 1, line[start:start + size])
+                   for row, line in enumerate(sample, 1)
+                   for start in range(len(line) - size + 1)]
+        matches = [(left, right) for left, right in combinations(windows, 2)
+                   if all(a == b or a.endswith("?") or b.endswith("?")
+                          for a, b in zip(left[2], right[2], strict=True))]
+        print(label, size, matches)
+~~~
