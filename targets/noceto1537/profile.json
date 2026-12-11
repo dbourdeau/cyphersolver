@@ -182,7 +182,7 @@
     "fraction_read_method": "measured",
     "fraction_read_source": "158 of 171 words of reading_it.md read, 13 holes, by the README word rule (research/reading_audit/v10_relabel.py, run by verify.py): six name codes, four letters the writer wrote wrong or left out, one blotted group, one group with no secure value and one doubtful sign. The blind test's 35 reserve words (frozen fit, first copy) are kept as the test result, not as the read share.",
     "fraction_read_unit": "words",
-    "key_file": "key.json",
+    "key_file": "key.tsv",
     "texts": [
       {
         "doc": "2332",
@@ -195,7 +195,15 @@
         "translation": "translation_en.md",
         "read_share": 0.924,
         "cipher_words": 171,
-        "holes": 13
+        "holes": 13,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #1874 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-11",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Reads as Italian of the 1530s almost throughout (che, non, in, et as nomenclator signs; name codes 21, 22, 35 open); 158 of 171 words read; the line-1 end checked on the ASF image matches the corrected copy; nine further corrections not re-checked on the image by the reviewer."
+        }
       }
     ],
     "credits": [
