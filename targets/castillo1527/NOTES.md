@@ -6530,3 +6530,21 @@ to Honduras fare still requires evidence for that leg.
 [PARES, book 2 inventory](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/contiene/235650)
 · [PARES, book 4](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/235870)
 · [Research guide in Tabula 9](https://es.scribd.com/document/643302415/TABULA-09-pdf)
+
+### A documented itinerary from Santo Domingo to Higueras
+
+The Santo Domingo audiencia's instructions for Pedro
+Moreno's earlier mission direct him to sail first to
+**Santiago de Cuba**, then call at **Trinidad** on the
+same coast before continuing to Higueras. At Santiago he
+was to seek news of the captains and find a pilot familiar
+with the destination ports, with Trinidad as the next
+place to look for one. The instructions say such a pilot
+had been unavailable in Santo Domingo. This records two
+possible intermediate ports for an official voyage on
+the same corridor. The stops had specific purposes in
+Moreno's commission, so the itinerary by itself supplies
+no stop, duration or charge for Castillo's 1527 passage.
+[Moreno's instructions, doc. XX, PDF pp. 1–2](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2020.pdf#page=1)
+· [AGI, Patronato 20, no. 3, r. 2](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/121661)
+· [Fernández Morente, route discussion and n. 49](https://dialnet.unirioja.es/descarga/articulo/2427678.pdf#page=17)

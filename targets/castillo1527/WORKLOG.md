@@ -196,3 +196,5 @@
 - 2026-12-12 — Located microfilm copies of the printed passenger catalogue and the original register, and linked the departure inventory entry to the separately printed Cereceda endorsement.
 
 - 2026-12-12 — Retried the original passenger register and identified the parallel Contratación 5787 provistos books as a search route for the outward appointments and expenses.
+
+- 2026-12-12 — Checked the primary instructions for Moreno’s Santo Domingo–Higueras route and documented the Santiago and Trinidad calls as a separate voyage comparator.
