@@ -214,3 +214,27 @@ after *questo* remains unassigned.
 [TLIO, deciding](https://tlio.ovi.cnr.it/voci/016009.htm)
 · [TLIO, freeing](https://tlio.ovi.cnr.it/voci/016010.htm)
 · [Sign transcription](transcripts/no25.txt)
+
+### Testing the proposed si or se for the barred oval
+
+The transcription suggests *si* or *se* as possible
+expansions of the isolated `TH`. The slip spells both
+forms out elsewhere under its ordinary letter key.
+
+| Reading | Position | Signs |
+| --- | --- | --- |
+| *si* in *di là si partirano* | L05, group 1, signs 5–6 | `HL I` |
+| *se* in *se altro* | L09, group 2, signs 1–2 | `HL PI` |
+| Final *-si* in *chouenirsi* | L09, group 1, last two signs | `HL I` |
+| Final *-se* in *diliuerase* | L09, group 7, last two signs | `HL PI` |
+
+If the oval stands for either two-letter form, it
+does so as a separate abbreviation or code value.
+The ordinary substitution already accounts for
+both forms elsewhere, including in the same line.
+The point after *questo* and before the oval marks
+a group boundary, while the written *se altro*
+has its own two-letter *se* inside a longer group.
+The slip gives no second occurrence of the oval
+to establish either expansion.
+[Sign transcription](transcripts/no25.txt)
