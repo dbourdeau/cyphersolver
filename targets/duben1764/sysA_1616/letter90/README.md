@@ -118,3 +118,12 @@ Crop x=3500–6480 with y=3150–3290, 3330–3460 and 3500–3650 for lines 15�
 - **90R16 g10 = 278 (fa).** The final figure shows a knotted upper and lower stroke, like the 8 ending 528 farther right. C02 gives *fa* for both candidates; Kvant gives *fa* for 278. This supports *faute* with 660 and 243.
 - **90R16 g14 = 403 (les).** The final digit opens to the left above a rounded lower stroke. Both keys read *les*. Group 70 still precedes it and has no value in either key.
 - **90R17 g10 = 367.** The thin final head and descending oblique stroke match the 7 in 17 immediately to the left. The TSV gives C02's *rets*. Kvant's *intere* yields *s'intéresser* in this line with 579 17 before and 583 552 after.
+
+## Opening of 91L
+
+The [91L comparison table](91l-third-reading.tsv) records tentative visual preferences with question marks. Use the [6600 × 4296 folio 91 image](https://lbiiif.riksarkivet.se/arkis!A0073297_00091/full/max/0/default.jpg), x=450–3340. The y-ranges for lines 1, 2 and 4 are 710–864, 900–1050 and 1240–1400. The key columns give values for the visually preferred groups with the question marks stripped. A blank means the table has no entry.
+
+- **91L01 g1 looks like 520**, with the first digit resembling the 5 in 595 later in the line. Both keys give *pour*, whereas 220 gives *do* and the published D reading uses it with 660 and 243 for *doute*. The page break and resulting syntax need further checking.
+- **91L02 g3 is 218.** The last digit has a small loop and low return, similar to the 8 of g2. Both keys give *de*, consistent with *réciprocité de la part de celle-ci*. The variant 217 also gives *de* in C02 but has a different value in Kvant's table.
+- **91L04 g6 is 683.** The initial digit has the open, rising curve of the two 6s in 609 on this line. Compare the short head of the initial 5 in 583 at g15. Kvant's key reads both 683 and 583 as *se*, the first syllable of the proposed *semblant*. C02 lacks 683.
+- **91L04 g8 and g17 have nearly identical final digits.** They are rounded with openings at left, perhaps the scribe’s open 3. With 143, both keys give B. The nearby groups can then read *semblant* in D's first occurrence if the next disputed group is 472 = *nt*. The latter group has an open rounded ending visually closer to the final group of the line (470 in both copies). Keep the exact digits and the repetition provisional.
