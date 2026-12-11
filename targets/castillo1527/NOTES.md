@@ -5451,8 +5451,8 @@ describe securing the city and its port with the same
 phrase. This independently supports the defensive sense
 of the conjectural phrase in Castillo's town passage.
 The Santo Domingo spelling is evidence for the phrase's
-usage. The missing **l** in Castillo's *mal* still depends
-on the cipher reading.
+usage. The **l** in Castillo's *mal* is supported within the town
+passage by the same sign in *los*, as described above.
 [Santo Domingo report, ff. 1v–2r, diplomatic transcription](https://firstblacks.org/es/manuscripts/fb-primary-070-manuscript/)
 
 ### Vessel rating versus freight allotment
@@ -5674,10 +5674,10 @@ an editorial substitution at its fifth sign.
 The same test gives `ea?ui?a?recaudo` on the recto
 and `ea?u?ma?recaud?` on the verso for positions 559–573.
 The shared **a** in the proposed *mal* has support on both
-faces. The verso also supplies **m**. Neither face assigns
-**l** to the third sign of the proposed word, so the
-historical parallel for *mal recaudo* still does work that
-the cipher alone cannot do.
+faces. The verso also supplies **m**. Neither restricted key assigns **l** to the third sign
+because the exclusions remove its only other occurrence,
+at 529 in *los dichos pueblos*. The comparison therefore
+measures support beyond that local witness.
 
 ~~~python
 from capacity_check import pattern_at, sign_evidence
@@ -5720,8 +5720,9 @@ constant in these controls.
 
 This comparison favors the governor's title and *mal
 recaudo* together. The zero-edit fit uses the literal
-shortened title. The comparison supplies no missing **e**
-for *gobernador* and no independent **l** for *mal*.
+shortened title. The comparison supplies no missing **e** for *gobernador*.
+The **l** of *mal* is supported by the parallel form in
+*los* at 529, inside the excluded span.
 
 To replay, add `(540, 573)` to the preceding script and
 score each row with `distance(mask, normalize(phrase.replace(" ", "")))`.
