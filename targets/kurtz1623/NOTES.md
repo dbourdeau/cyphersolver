@@ -1,6 +1,6 @@
 # kurtz1623: Kurtz von Senftenau's main cipher, letters of 23 Dec 1623 and 27 Apr 1624
 
-Status: both letters measured over the read bar after the image check of issue #1876 (11 Dec 2026); write-up pending.
+Status: read. Both letters measured over the read bar after the image check of issue #1876 (11 Dec 2026); written up 11 Dec 2026 (`docs/kurtz1623.html`).
 
 Catalogue 1227 (in part: regests 59078 and 59133).
 
@@ -28,8 +28,11 @@ Kurtz to Ferdinand II, 12 Dec 1623 (`o:kuse.l.hbg.16231212`), which carry an int
 of the time: 54 sign forms (42 letter signs for 23 letters, most letters two signs and n three; 8 nulls;
 4 word signs: e. May., Bethlen, obristen visier, probably zu). A digit pair written as one sign differs
 from two digits (27 = a against 2 7 = e f; 25 null against 2 5 = e t; 45 = c against 4 5 = t t).
-20 more forms first seen in 1624 were valued by hill climbing against a 5-gram model of the edition's
-clear text (`daten/neue_zeichen_werte.json`, `daten/neue_zeichen_lm.log`).
+20 more forms first seen in 1624: 13 valued by hill climbing against a 5-gram model of the edition's
+clear text (`daten/neue_zeichen_werte.json`, `daten/neue_zeichen_lm.log`), five by shape and the agreement of
+the two transcriptions, two word signs left without a value (source column of `key_system1.tsv`, checked in the
+write-up round of 11 Dec 2026). The reading overrules two fitted values: [NEU_Z] (null) is z, [NEU_GAMMA] (t) an
+unread word sign.
 
 Method class: key recovered based on adjacent plaintext (a sibling letter's decipherment in the same
 series), not ciphertext-only and not a key of the time.
@@ -102,29 +105,44 @@ GAMS answers by curl at `.../facs_N` (the `IMAGE.N` route returns 404).
 
 ## Transcription doubts
 
-- 16231223a, 16240427: the probable words are mostly places where the blind transcriptions x and y
-  disagree, or where a digit pair could be one sign or two (27/2 7, 25/2 5, 45/4 5). Not checked:
-  image, decode. The reading files list each one.
-- 16231223a passage 23: sign after "fr" (high loop with a dot), valued from sense only. Not checked:
-  image.
+- the probable words (33 in 16231223a, 17 in 16240427 including *uber Venedig*) - read: as in `daten/lesefassung_*.md`, where each choice between x and y, digit-pair split (27/2 7, 25/2 5, 45/4 5) or o/l/k form is listed with its reason; checked: image, decode, transcription (blind x and y). Image: 35 more words were settled in issue #1876; the 50 left were looked at in the write-up round of 11 Dec 2026 (below). The image supports the reading where the sign is plain (*unrichtig*: the h-sign is clear; *günstiger*, in ordinary script, reads as x; *Bethlenisch*: the smeared sign fits i; *sollichs*: the o-sign) and does not settle the rest at the scale looked at, so the sense decides them. None regraded: all 50 stay probable and are counted as holes.
+- 16231223a passage 23, sign after "fr" (high loop with a dot) - read: [?]; checked: image (facs_2, write-up round 11 Dec 2026: a tall loop with a dot after 7 Lp), decode (no key value gives a word; "fr[?] briefen"), transcription (x and y have it); unresolved, counted as a hole.
+- 16231223a passage 23, large half-circle word sign - read: "Sultan" [?]; checked: image (facs_2, write-up round: a large half-circle, once in this letter, and the contributor finds the same sign in the letter of 25 May 1624, where the Sultan fits), decode (from the sense only); unresolved, counted as a hole.
+
+Write-up round, 11 Dec 2026 (image look at the 50 probable words). Each word was located on the GAMS
+facsimiles (`.../facs_N`, 2592 px wide) by aligning transcription x with the reading; the line strips were
+looked at reduced to about 0.6 of full size, by Claude (no person). All 15 April words that are in the lanes
+were seen (*uber Venedig*, in neither transcription, was not looked at); in December the words of passages 12-40 and 42 were seen, but the locator did not follow passage 41
+onto its later lines, so its seven words after *zwischen* were not seen. The distinctions in question (whether a
+2 and a 7 are one sign or two, the reversed C with or without its bar, 9 against Lq, k against o) need the
+sign enlarged one by one, as in issue #1876; at the strip scale they stay open.
 
 ## Remaining gaps
 
-- 50 probable words after the image check of issue #1876: 33 in 16231223a (including the two 27 groups
-  in section 14) and 17 in 16240427 (including *uber Venedig*). Blocker: not-attempted; each needs its
-  sign looked at on the QhoD facsimile (GAMS answers by curl at `.../facs_N` since 11 Dec 2026). Both
-  letters are over 95% without them.
-- 16231223a/23: the large half-circle word sign read as "Sultan" (single use, from sense). Open code.
+- 16231223a/23: the sign after "fr" and the large half-circle word sign read as "Sultan" (each once in this
+  letter, the word sign from sense; the contributor finds the half-circle again on 25 May 1624) - blocker:
+  open-codes; no decipherment of the time gives them.
 - 16240427/1: a Gamma-shaped and a box-shaped word sign (a person at the Porte; a party allied with
-  England). Single uses, no decipherment. Open codes.
-- The other letters of the series read in the archive (`lesefassung_16240318`, `0525`, `0810`, `0903`,
-  `1003a`, `1008`) are outside catalogue 1227 and not reviewed.
+  England) - blocker: open-codes; single uses, no decipherment.
+
+The 50 words graded probable are read words with a doubt, not unread text: they are listed under
+Transcription doubts and counted as holes, and both letters are over 95% with them counted so.
+
+Outside this target: the other letters of the series read in the contributor's archive
+(`lesefassung_16240318`, `0525`, `0810`, `0903`, `1003a`, `1008`) are outside catalogue 1227 and not reviewed.
 
 ## Escalation
 
-1. Image check of every probable word and digit-pair split on the QhoD facsimiles. Done for 35 words
-   (issue #1876, 11 Dec 2026, `image_check_1876.tsv`): both letters pass 95%. The 50 left can be
-   checked the same way.
-2. Look for the word signs in other Kurtz letters with a decipherment of the time in the edition.
-3. Ask the HHStA whether a decipherment of 59078 or 59133 is filed elsewhere (the contributor could
-   not reach the archive's information system).
+- [x] siblings: the edition's deciphered Kurtz letters gave and tested the key (12 Dec and 24 Sep 1623), the
+  decipherments of 6 and 26 Jan 1624 agree with the content, and 29 Aug 1624 with its chancery copy settled three
+  sign forms (issue #1876). Not yet done: search the other Kurtz letters of the edition for the word signs of
+  passage 23 and 16240427/1.
+- [x] clear-pages: the edition prints the cipher as [chiffre]; no decipherment on the 8 + 3 images.
+- [x] known-keys: Kurtz's key of 12 Dec 1623 is the key used; the Althan letter of 8 Oct 1624 (kurtzalthan1624)
+  is in another cipher.
+- [n/a] print: the regests say "without decipherment" and the edition has none; the HHStA could not be asked
+  (the contributor could not reach its information system).
+- [x] key-rebuild: 20 sign forms first seen in 1624 valued by hill climbing against the edition's clear text.
+- [x] retry: image check of the probable words: 35 settled in issue #1876 (`image_check_1876.tsv`); the other
+  50 looked at in the write-up round of 11 Dec 2026 (Transcription doubts) and left graded probable; they can
+  be settled one by one on enlarged signs as in issue #1876.

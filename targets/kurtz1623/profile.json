@@ -53,7 +53,7 @@
     "location": [
      "none"
     ],
-    "source": "No decipherment of the time on the four images or in the edition."
+    "source": "No decipherment of the time on the three images or in the edition."
    },
    "length": {
     "tokens": "unknown",
@@ -147,7 +147,7 @@
   {
    "date": "2026-12-07",
    "kind": "solver",
-   "what": "Values for 20 sign forms first seen in 1624 by hill climbing against a 5-gram character model of the edition's clear text (margin of log-likelihood recorded per sign; 60 = ss, margin 233). The model's corpus includes decipherments of the time printed in the edition, so the contributor's third test (22 passages of 1624 decrypted before their decipherments were found: 91.5% of 4,329 letters) is not blind with respect to these values.",
+   "what": "Values for the 20 sign forms first seen in 1624: 13 by hill climbing against a 5-gram character model of the edition's clear text (margin of log-likelihood recorded per sign; 60 = ss, margin 233), five by shape and the agreement of the two transcriptions, two word signs unvalued (source column of key_system1.tsv); the reading later overrules NEU_Z (null, read z) and NEU_GAMMA (t, an unread word sign). The model's corpus includes decipherments of the time printed in the edition, so the contributor's third test (22 passages of 1624 decrypted before their decipherments were found: 91.5% of 4,329 letters) is not blind with respect to these values.",
    "result": "worked",
    "technique": [
     "hill climbing",
@@ -189,9 +189,18 @@
    "technique": [
     "other"
    ]
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "Write-up round: the 50 words still graded probable located on the GAMS facsimiles by aligning transcription x with the reading and looked at on line strips (Claude, about 0.6 of full size; the seven later words of passage 41 and uber Venedig, in neither transcription, not reached: 41 of the 50 seen). The image supports the reading where the sign is plain (unrichtig, guenstiger in ordinary script, Bethlenisch, sollichs) and leaves the digit-spacing, reversed-C, 9/Lq and k/o distinctions to the sense at that scale; none regraded. The sign after fr and the half-circle word sign of passage 23 seen on facs_2, each used once in this letter, unresolved.",
+   "result": "partial",
+   "technique": [
+    "other"
+   ]
   }
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-11", "verdict": "not applicable", "notes": "no token-aligned pairs file: the reading is edited from two blind transcriptions per passage, not aligned sign by sign; the key comes from the decipherment of the time on the letter of 12 Dec 1623 and was tested on 33 held-out deciphered passages (89.4% of letters; 200 shuffled keys at best 11.4%) and on the 29 Aug 1624 cipher against its chancery copy"}, 
   "class": "read",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
@@ -228,12 +237,8 @@
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1876"
    }
   ],
+  "notes": "50 words stay graded probable after the image check of issue #1876 (33 in 16231223a, 17 in 16240427 including uber Venedig): read words with a doubt (a choice between the two blind transcriptions, a digit-pair split, an o/l/k form), counted as holes, listed under Transcription doubts in NOTES.md. Looked at on the facsimiles in the write-up round of 11 Dec 2026 and not regraded.",
   "gaps": [
-   {
-    "item": "33 probable words in 16231223a (including the two 27 groups in section 14) and 17 in 16240427 (including uber Venedig), left after the image check of issue #1876",
-    "blocker": "not-attempted",
-    "detail": "Each needs its sign looked at on the QhoD facsimile (gams.uni-graz.at/<pid>/facs_N answers by curl since 11 Dec 2026). Both letters are over 95% without them."
-   },
    {
     "item": "16231223a/23: sign after fr (high loop with dot); large half-circle word sign read as the Sultan",
     "blocker": "open-codes",

@@ -72,7 +72,7 @@
    "images"
   ],
   "attack": "ciphertext-only",
-  "human_role": "Youngwoo Yoon chose catalogue 5317, directed ChatGPT on the scans and posted transcription, key, reading and a Python check (issue #1737). The review of 10 Dec replayed the key on his transcription but could not open the scans; Craig Vander Galien compared the transcription with the scan (issue #1878, 11 Dec 2026).",
+  "human_role": "Youngwoo Yoon chose catalogue 5317, directed ChatGPT on the scans and posted transcription, key, reading and a Python check (issue #1737). The review of 10 Dec replayed the key on his transcription but could not open the scans; Craig Vander Galien and the review round of 11 Dec 2026 compared the transcription with the scan (issue #1878).",
   "tools": [
    "word-pattern solve (contributor)",
    "Python pattern check against Norvig count_1w.txt (contributor)",
@@ -84,7 +84,7 @@
   ],
   "sessions": 1,
   "first_date": "2026-12-10",
-  "last_date": "2026-12-10"
+  "last_date": "2026-12-11"
  },
  "solution": [
   {
@@ -131,7 +131,7 @@
    "result": "worked"
   }
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-11", "verdict": "not applicable", "notes": "the cipher replaces only nine letters and leaves the others in clear: the test refits one value per cipher sign over an all-cipher text and cannot hold the 48 clear letters fixed; the key replays on all 34 cipher words, and the contributor's pattern check against Norvig's word lists finds one joint key"}, 
   "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",

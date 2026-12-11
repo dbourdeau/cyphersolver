@@ -1,6 +1,6 @@
 # briggs1905 — cipher postcard to Samuel J. Briggs, Great Barrington to Canaan, 12 August 1905 (catalogue 5317, HCPortal 1092)
 
-Status: read, 34 of 34 cipher words; write-up pending. The key and the reading are Youngwoo Yoon's (GitHub
+Status: read, 34 of 34 cipher words; written up 11 Dec 2026 (`docs/briggs1905.html`). The key and the reading are Youngwoo Yoon's (GitHub
 yyw0220-rgb, with OpenAI ChatGPT (GPT-6)), issue #1737. The key replays exactly on the contributor's transcription and
 the text reads as English throughout. Compared with the scan (HCPortal media 3336, picture and message side, 3468 x 2298) on 11 Dec 2026, issue #1878 (Craig Vander Galien) and the review round of that day: all ten lines agree with the transcription, and the 6 of `6h292` on line 8 is visible, so "there" is sure.
 
@@ -12,7 +12,7 @@ postmarked Great Barrington, 12 August 1905. Lead: catalogue 5317 (vetted 8 Dec 
 
 ## The cipher
 
-The vowels and five common consonants are replaced by digits; every other letter is written in clear (a partial
+The five vowels and four common consonants (t, n, s, r) are replaced by digits; every other letter is written in clear (a partial
 monoalphabetic substitution, a common postcard device of the period). Key (`key.json`):
 
 | digit | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
