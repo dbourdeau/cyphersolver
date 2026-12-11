@@ -1254,3 +1254,26 @@ export now assigns 871 of 1,107 signs in 98 families.
 python targets/medici733/inspect_signs.py SCANS /tmp/medici-right-foot.png \
     --context r13.19 r15.4 v8.1 v9.6
 ~~~
+
+### The bar over a reverse loop at r13.9
+
+The dark horizontal at r13.9 runs across a dense
+looped patch. In the aligned verso the patch contains
+a dark rounded loop. The recto view preserves a dark
+horizontal across the top of that patch, but the
+connection between the bar and a downward dip is
+unclear. At r8.19 and r6.21, the downward dip is
+continuous with the recto bar and the aligned verso
+shows different dark strokes in that position.
+
+The adjacent signs around r13.9 match the context
+of v8.3, an angular sign with two dots below. The
+recto crop does not establish that angular form or
+its dots. Keep r13.9 open. Both the looped-bar
+comparison and the contextual prediction depend on
+details obscured by the opposing writing.
+
+~~~sh
+python targets/medici733/inspect_signs.py SCANS /tmp/medici-r139.png \
+    --context r13.9 r8.19 r6.21 v8.3
+~~~
