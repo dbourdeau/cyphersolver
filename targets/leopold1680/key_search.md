@@ -939,3 +939,26 @@ addressees. The item has no digital images attached in Agatha.
 The folder is a dated lead for Leopold's correspondence, with
 the presence of a copy or related dispatch still unverified.
 [Belgian State Archives, I 677, no. 1152](https://agatha.arch.be/nl/data/ead/BE-A0510_000766_803289/#I7668032891152)
+
+An 1865 report on the Brussels *Archives espagnoles* lists two
+volumes of correspondence between Charles II and the Duke of
+Villa-Hermosa covering **1675–1680**. These could supply a
+Madrid-side witness if the February exchange touched the
+Spanish Netherlands. The same report lists four volumes for
+Grana and Charles II covering **1682–1684**, during Grana's
+governorship. Keep that later series distinct from the Vienna
+papers of his Madrid embassy. The report supplies neither
+individual letter dates nor present-day call numbers.
+[Belgian Chamber report, PDF p. 132](https://www.dekamer.be/digidoc/DPS/K2232/K22321667/K22321667.pdf#page=132)
+
+### Leopold's correspondence with Cardinal Pio
+
+The Jean Orcibal collection at the Humathèque Condorcet,
+**EPHE SA 5ORC 1–6**, preserves photocopies of Leopold's
+exchange with Cardinal Carlo Pio from Austrian originals.
+The inventory lists incoming and outgoing runs separately in
+chronological order and describes Leopold's letters as Latin.
+This gives a potential independent witness for events at his
+court in 1680. The public collection description gives no
+individual date linking the exchange to the Prague dispatch.
+[Humathèque Condorcet, Orcibal finding aid](https://archives.humatheque-condorcet.fr/archive/fonds/FRCC_613008/view:17874?RECH_cote=ephe)
