@@ -819,3 +819,67 @@ for bucket in starts.values():
         print(size, x[i][2], y[j][2], gap(a, i-1), gap(b, j-1),
               gap(a, i+size-1), gap(b, j+size-1))
 ~~~
+
+### The relative order of the two faces
+
+Using left-to-right coordinate order on each
+written line, there are 24 distinct full-form
+triples common to the two faces and 12 common
+four-sign sequences. No fully classified recto
+triple or longer sequence reappears in reverse
+order on the verso. Collapsing marks to bases
+gives three reversed triples, but no reversed
+run of four or more bases.
+
+Repeat the comparison with exactly one
+unclassified position across the two candidate
+windows. This counts pairs of occurrences rather
+than distinct sequences.
+
+| Compared forms | Length | Same order | Reverse order |
+| --- | ---: | ---: | ---: |
+| Full signs | 4 | 8 | 0 |
+| Full signs | 5 | 3 | 0 |
+| Full signs | 6 | 2 | 0 |
+| Bases | 4 | 17 | 4 |
+| Bases | 5 | 5 | 0 |
+| Bases | 6 | 3 | 0 |
+
+The full-form four-sign matches link six
+recto–verso line pairs. These joins form three
+disjoint groups of two, three and four lines.
+A trial that reverses one entire face would
+therefore lose multiple separated matches.
+This checks relative reading order. Reversing
+both faces preserves the matches, so the test
+does not establish absolute reading direction
+or rule out local rearrangements.
+
+Replay from the target directory.
+
+~~~python
+from itertools import groupby, product
+from last_line import transcription
+
+lines = [list(g) for _, g in groupby(transcription(), lambda row: row[:2])]
+for field in (5, 6):
+    for size in range(3, 8):
+        windows = {
+            face: [tuple(row[field] for row in line[i:i+size])
+                   for line in lines if line[0][0] == face
+                   for i in range(len(line) - size + 1)]
+            for face in ("r", "v")
+        }
+        for reverse in (False, True):
+            recto = windows["r"]
+            verso = [seq[::-1] if reverse else seq for seq in windows["v"]]
+            exact = ({seq for seq in recto if "?" not in seq}
+                     & {seq for seq in verso if "?" not in seq})
+            r = [seq for seq in recto if seq.count("?") <= 1]
+            v = [seq for seq in verso if seq.count("?") <= 1]
+            partial = sum(a.count("?") + b.count("?") == 1
+                          and all(x == y or "?" in (x, y)
+                                  for x, y in zip(a, b, strict=True))
+                          for a, b in product(r, v))
+            print(field, size, reverse, len(exact), partial)
+~~~
