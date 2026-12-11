@@ -634,7 +634,14 @@ The clear word immediately before the line break
 above looks like *an*, so *an kommen* (“arrive”)
 is possible across the break. The points in the
 first four cells and the sentence's subject remain
-uncertain.
+uncertain. At native scale the fourth cell has a faint
+mark inside its lower-left corner, compatible with the
+dot for m. The third cell has a heavier basal stroke
+and its interior point is harder to separate from that
+stroke. Frame 3 cannot check these two cells directly.
+The loose sheet crosses the corresponding area around
+x=1260–1320, y=1365–1385. Its edge also covers the
+line break where clear *an* might connect to the run.
 
 One line below *kommen*, clear *zu* precedes nine
 cipher cells (frame 4 x=1316–1401, y=1405–1428).
