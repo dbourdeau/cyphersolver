@@ -311,3 +311,36 @@ python targets/medici733/inspect_signs.py SCANS /tmp/medici-bar-context.jpg \
     r18.15 r14.19 v2.22 r18.16 r14.20 v2.20 v1.19 r14.16 r10.19
 python targets/medici733/last_line.py > /tmp/medici-reviewed.tsv
 ~~~
+
+### Marked variants of the terminal-bar pair
+
+Compare the pair by base shape, setting aside the
+modifier on the terminal bar. Its ten starts are
+**r8.27, r9.26, r14.17, r16.20, r18.13, r19.9,
+r21.6, v1.20, v8.15, v15.2**. Four terminal bars
+are plain, three have an upper bar and three have
+two lower dots. Two of the dotted variants, at
+r9.26 and v8.15, are followed by a seven with an
+upper bar. The third puts that prediction at
+**r19.11**. The upper bar is visible there, but the
+base overlaps a dense cluster on the registered
+reverse. The visible ink gives no secure seven.
+Keep r19.11 open.
+
+Two instances of the plain pair have a left-open
+bracket two positions after the terminal bar
+(r14.20 and r21.9). The brackets have different
+modifiers and the intervening signs have different
+bases. This looser pattern gives no additional
+exact repeat.
+
+~~~sh
+python targets/medici733/inspect_signs.py SCANS /tmp/medici-dotted-context.jpg \
+    r19.11 r19.12 r19.13 r9.28 v8.17 r9.29 v8.18
+python targets/medici733/last_line.py | awk -F '\t' '
+    $1 == face && !($1 == "v" && line < 12 && $2 >= 12) &&
+        prior == "obliquely_crossed_cap" && $7 == "right_terminal_bar" {
+        print ref, $8
+    }
+    {face=$1; line=$2; ref=$3; prior=$7}'
+~~~
