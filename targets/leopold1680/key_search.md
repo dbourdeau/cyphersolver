@@ -175,3 +175,31 @@ copy of the royal letter or establish its carrier.
 [Vitale, printed p. 181, Pichenotti entry](https://archiviodistatogenova.cultura.gov.it/fileadmin/risorse/pdf/diplomatici_e_consoli.pdf#page=194)
 · [Pichenotti citation, n. 43](https://revistas.usal.es/dos/index.php/1576-7914/es/article/download/31401/29292/117327#page=17)
 · [Villars citation, Lobato, n. 19](https://dokumen.pub/teatro-y-poder-en-la-epoca-de-carlos-ii-fiestas-en-torno-a-reyes-y-virreyes-9783964560223.html)
+
+## Other letters from Leopold to Charles II
+
+Three dated letters give comparisons with the same sender and
+recipient. The one closest to the Prague letter has a published
+excerpt in Latin. The two later locators still need manuscript
+collation for their original language, opening and handwriting.
+
+| Date and place | Locator | Subject and evidence |
+| --- | --- | --- |
+| 8 April 1679, Vienna | ÖStA, FHKA, SUS RA 287.16, f. 1010r | Leopold acknowledges congratulations on the birth of his son and praises the Spanish envoy José de Cardona. The thesis prints a Latin excerpt and cites the leaf in note 23. |
+| 31 May 1683, Laxenburg | AGS, Estado, leg. 3925 | Leopold asks Charles to facilitate the collection of ecclesiastical revenues in the Italian dominions. The study provides the date and summarizes the request, without transcribing the opening. |
+| 25 July 1686, Vienna | AHN, Sección Nobleza, Osuna, 3, no. 39, as cited by González Cuerva | Leopold writes about the death of the duke of Béjar. PARES separately indexes a letter on that subject from Leopold to Charles II. |
+
+[1679 excerpt and note 23](https://webges.uv.es/public/uvEntreuWeb/tesis/tesis-1957247-BBA6CSG8JU3S76OC.pdf#page=600)
+· [1683 locator, note 34](https://www.rivistamodo.it/wp-content/uploads/2023/10/rivista-MoDo-2023.pdf#page=138)
+· [1686 locator, note 68](https://www.academia.edu/12166743/La_%C3%BAltima_cruzada_Espa%C3%B1a_en_el_guerra_de_la_Liga_Santa_1683_1699_)
+· [PARES Béjar record](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3921325)
+
+A superficially close Spanish opening occurs in Fabro
+Bremundán's 1687 print of Leopold's letter to the **marqués de
+Valero**. It acknowledges receipt of a letter, and Fabro
+explicitly identifies the Spanish as a translation from Latin.
+That print cannot establish Leopold's own Spanish usage.
+The 1679 excerpt and the translated 1686 opening supply no
+attested continuation of *holgado de veer en ella*, so the
+first cipher groups remain unassigned.
+[Fabro Bremundán, part III, printed pp. 140–141](https://upload.wikimedia.org/wikipedia/commons/4/4f/Floro_historico_de_la_guerra_sagrada_contra_turcos._Tercera_parte%2C_que_contiene_los_sucesos_del_a%C3%B1o_MDCLXXXVI_%28IA_A1112078%29.pdf)
