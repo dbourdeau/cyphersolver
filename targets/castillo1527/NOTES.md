@@ -4554,3 +4554,28 @@ for face in ("179r", "179v"):
     for names in ("leonegranadae", "leonygranadae", "leonegranaday", "leonegranada"):
         print(names, distance(pattern, "quesellaman" + names + "sabiendo"))
 ~~~
+
+### Cereceda's account of the landing and inland pursuit
+
+In his defence presented at León on 9 March 1529, Andrés de
+Cereceda says he reached the port of Honduras with Castillo and
+Ibarra. They found Salcedo absent and were told that he had waited
+for them before leaving with men on foot and on horseback. This
+is a participant's account of the sequence in the cipher. For
+Salcedo's actions before they landed, Cereceda explicitly reports
+what the party learned on arrival. He supplies neither a landing
+date nor a headcount. The reference to men on foot also means
+the cipher's seventy horsemen should be read as a count of
+mounted men specifically.
+[Cereceda's defence, PDF pp. 122–124](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=123)
+
+Cereceda says Salcedo and the officials left Ulancho together
+three or four days after the officials reached him. His date
+of 6 May is explicitly their arrival at León, after that
+journey. The three or four days are therefore the stay at
+Ulancho. Cereceda gives no duration for the preceding journey
+from the port or the onward journey to León. The 20 March presentation at Trujillo remains the
+independent upper bound for the port arrival. The decipherment's
+proposed 5 March still comes from the cipher signs.
+[Ulancho and arrival at León, PDF p. 124](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=124)
+· [Trujillo presentation, PDF p. 13](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=13)
