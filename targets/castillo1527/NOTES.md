@@ -2425,3 +2425,59 @@ for face in ("179r", "179v"):
     evidence = sign_evidence(signs, words)
     print(face, *(pattern_at(signs, evidence, i, i) for i in (435, 537)))
 ~~~
+
+### How many independent word types support the freight tens?
+
+The six signs at 216–221 fit Castillo's spelling *veynte*
+under the project's u/v and i/y normalization. To check
+how strongly they exclude *treynta*, shorten that spelling
+by deleting each of its seven letters in turn. In every
+alignment the first and last cipher signs disagree with
+the proposed letters. The first sign has seven different
+accepted verso word types supporting **u** and the last
+has six supporting **e**. Two types, *muerte* and *que*,
+support both. Under this test at least eleven distinct
+verso word types would have to be set aside to remove
+both disagreements. Deleting one of the first three
+letters of *treynta* reaches that minimum. The other
+deletions add letter disagreements within the word.
+The test uses the manuscript's current sign classes
+and excludes all word types used in the 27-sign price.
+It measures support for **520 in the cipher**. The
+amount paid is a separate historical question.
+[Castillo's spellings, 20 May, PDF p. 3](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2046.pdf#page=3)
+
+Replay from this directory.
+
+~~~python
+from collections import defaultdict
+
+from capacity_check import normalize
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+blocked = set(map(normalize, ("quinientos", "e", "veinte", "pesos", "de", "oro")))
+evidence = defaultdict(lambda: defaultdict(set))
+for word in rows("word_alignment.tsv"):
+    form = normalize(word["reading"])
+    if word["status"] != "read" or not word["from"].startswith("179v") or form in blocked:
+        continue
+    first, last = int(word["first"]), int(word["last"])
+    for sign, letter in zip(signs[first - 1:last], form, strict=True):
+        evidence[sign][letter].add(form)
+
+def conflicts(form):
+    return {
+        position: set().union(*(words for actual, words in evidence[sign].items()
+                                if actual != letter))
+        for position, (sign, letter) in
+        enumerate(zip(signs[215:221], form, strict=True), 216)
+    }
+
+print("veynte", sum(map(len, conflicts(normalize("veynte")).values())))
+form = normalize("treynta")
+for i in range(len(form)):
+    omitted = conflicts(form[:i] + form[i + 1:])
+    print(i + 1, {p: sorted(ws) for p, ws in omitted.items() if ws},
+          len(set().union(*omitted.values())))
+~~~

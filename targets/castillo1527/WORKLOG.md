@@ -98,3 +98,4 @@
 - 2026-12-12 — Checked the route covered by the 1522 eighty-ton minimum and an earlier purchase order for a smaller vessel in Hispaniola. The overseas rule supplies no lower bound for Castillo's regional charter.
 - 2026-12-12 — Tested subdivisions that retain both signs at the number–unit boundary. The zero-conflict string requires a form and construction without a Castilian witness in the sources checked.
 - 2026-12-12 — Compared the two town nouns sign for sign. The fifth signs differ in shape and have independent i and l witnesses on both faces, so the earlier pueblos conjecture requires more than resolving the initial.
+- 2026-12-12 — Counted conflicting verso word types for each six-sign alignment of treynta. At least eleven types must be omitted to remove the disagreements at the ends of the freight tens.
