@@ -272,11 +272,11 @@
         "summary": "Serristori told Granvelle that Cosimo had heard, through a man of the papal nuncio and from elsewhere, that Charles V had resolved to spare the life of a person written as the barred code 49, probably Filippo Strozzi, captured at Montemurlo in August 1537. Granvelle flew into a rage and said, as the damaged verb probably reads, that the nuncio's man and the others were lying. Serristori will remind the Emperor, in the city's name, of the matters of the wife (probably Margaret of Austria, Duke Alessandro's widow) and of the fortresses.",
         "reading_review": {
           "grade": "B",
-          "by": "Anthropic Claude (cross-provider review of the Codex reading; the same model wrote reading_it.md)",
+          "by": "PR review of #1888 (AI agent, for the maintainers); not a person",
           "reader_kind": "model",
-          "independent": false,
+          "independent": true,
           "date": "2026-12-11",
-          "note": "Read the cipher passages as Italian against decryption.tsv and the translation: connected sentences on both pages with the holes marked in place (barred 49, unvalued groups, tears). The verso was checked against an independent blind transcription. Not an outside review. The repository sentence score is 0.36 clean: tears and unvalued groups leave holes in most of the long sentences."
+          "note": "Cipher passages read as 16th-century Italian with holes marked in place; the printed October 1537 strings reproduce the one-set-of-singles table (checked over all 1,024 sets); 88 of 124 cipher words read; figures not compared with the ASF images by the reviewer."
         },
         "note": "Read share over cipher words only (bold in reading_it.md). The strict held-out count (67 words, 22 on the verso) is in NOTES.md and strict_words.tsv."
       }
