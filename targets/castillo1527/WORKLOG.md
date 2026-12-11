@@ -226,3 +226,5 @@
 - 2026-12-12 — Withheld the whole crossing and town report, then up to three further word types per face. The proposed freight clause ending in hasta que fits throughout, ahead of the same-year flete e pasaje comparator under both treatments of the blot.
 
 - 2026-12-12 — Withheld the full capacity and price span and the three q witnesses. Both Spanish language models independently prefer q in each witness context, without choosing the numeral or resolving its extra sign.
+
+- 2026-12-12 — Completed the native-plate comparison of the capacity double stem with the three que witnesses. The initial on recto line 21 independently shows a narrow gap between the descending strokes and a clear boundary before the following u.

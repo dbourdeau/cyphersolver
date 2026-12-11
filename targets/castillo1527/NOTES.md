@@ -5285,6 +5285,23 @@ and r.7.10, and the verso box (396, 426, 440, 474) for
 v.5.4. Enlarge with nearest-neighbor resampling.
 [Mena García, printed pp. 251–252, PDF pp. 33–34](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
 
+The remaining *que* witness, **r.21.1** (position 336),
+shows the shared construction at the left margin. The
+head bends right above two descending strokes with a
+narrow white slit between them. Its short downturned
+tip stops before the following 30-shaped **u**. This
+clearer boundary supports reading the two stems and
+head as one group, as at the capacity initial
+**r.11.6**. The long diagonal beyond the stems in
+the capacity crop need not form part of the common
+shape. The comparison verifies the sign grouping.
+The value **q** comes from the three *que* contexts.
+
+For r.21.1, use the same native recto at 1100 × 1700
+and take the half-open box (323, 1269, 459, 1323).
+This wider box includes the following **u** and **e**
+as controls for the right boundary.
+
 ### The second sign in the capacity numeral
 
 The native crop at r.11.7 shows a small upper loop with
