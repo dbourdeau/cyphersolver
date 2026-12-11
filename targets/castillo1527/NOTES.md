@@ -7775,3 +7775,24 @@ for face in ("179r", "179v"):
             margins[scores[1][0] - scores[0][0]] += 1
         print(face, size, margins)
 ~~~
+
+### Native-plate controls for the s in the first cape name
+
+Compare the disputed sign at r.3.18 with two accepted
+**s** examples on the same face, r.5.16 in *causa*
+and r.21.15 in *meses*. The first two have a short
+cap over the junction and two lower arms spreading
+left and right. The *meses* example has a less level
+cap and heavier lower strokes, but the same open
+construction. The native bitonal plate preserves
+the junction in all three. The uncertain sign
+therefore has a close graphic counterpart in a
+common word outside both cape passages. The
+proposed **r** in *Honduras* remains an editorial
+change rather than a revised sign identification.
+
+In the upright 1100 × 1700 native recto, use
+half-open boxes (918, 610, 985, 658),
+(837, 696, 869, 722) and (918, 1289, 954, 1321)
+respectively. Use nearest-neighbor enlargement.
+[Mena García, printed p. 251, PDF p. 33](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)

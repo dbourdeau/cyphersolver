@@ -260,3 +260,5 @@
 - 2026-12-12 — Recovered the second cabo de Honduras holding out both cape passages. Both faces favor Honduras among the ten tested names, and both language models select d without the place-name context.
 
 - 2026-12-12 — Compared the first cape name with the ten-name inventory under independent reduced keys. Honduras remains first through 381 single and double word-type omissions, while the literal s conflict at 57 remains.
+
+- 2026-12-12 — Compared the disputed first-cape s with native bitonal crops of causa and meses. The shape agrees with the established s class, leaving Honduras contextual at that position.
