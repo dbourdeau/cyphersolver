@@ -575,8 +575,15 @@ left margin x=1290–1475, y=898–936 in frame 4.
 The long final word of the upper line has the
 descending finish expected in *ersehen*. Below,
 *können* is followed by a wider gap before another
-word with a possible *-lich* ending. Its first
-strokes remain unclear. The line join supports
+word with a possible *-lich* ending. In the wider
+crop x=1350–1700, y=901–934, that word has a broad
+initial followed by a row of low strokes leading
+into *-lich*. The short word after it is compatible
+with *aber*. A possible reading is *vornemlich
+aber* (“but especially”), with the opening syllables
+still doubtful. The following *in meinem* appears
+to introduce a separate reference, whose object
+remains open. The line join supports
 “as Your Dilections may see further from […] reply”.
 The three cells before *andtwort* are recorded separately
 in the replay. Their points and the source of the reply
