@@ -1211,3 +1211,26 @@ underline. Keep r20.27 unpaired pending a clearer match.
 python targets/medici733/inspect_signs.py SCANS /tmp/medici-uprights.png \
     --context r20.27 r19.8 v4.15 v8.14 v6.9 r15.12 v3.10 v7.21
 ~~~
+
+### Lower strokes at v7.13
+
+At v7.13 a dark left upright meets a long upper arm. A
+second horizontal extends right from the upright, and a
+shorter stroke sits under its right half. On the aligned
+recto, an I-shaped sign occupies the right half of this
+cluster. Its bottom bar aligns with the lowest stroke, and
+its top bar falls across the right end of the middle
+horizontal. The part of the middle horizontal nearest the
+left upright extends beyond that overlap.
+
+The plain right-arm control v7.30 has one horizontal.
+The underlined corner r15.17 has a detached underline
+below the lower end of its left stem. At v7.13 the middle
+horizontal meets the stem above its lower end. Keep v7.13
+unassigned because the overlap leaves the right ends of
+the lower strokes uncertain.
+
+~~~sh
+python targets/medici733/inspect_signs.py SCANS /tmp/medici-v713.png \
+    --context v7.12 v7.13 v7.14 v7.30 r15.17
+~~~
