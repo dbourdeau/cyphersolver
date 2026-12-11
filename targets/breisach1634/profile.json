@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "target": "breisach1634",
+  "title": "Report on the inspection of Breisach, 18 August 1634 (Clm 10406, n. 215)",
+  "documents": [
+    {
+      "id": "215",
+      "read": "read in part",
+      "shelfmark": "München, Bayerische Staatsbibliothek, Clm 10406, n. 215, ff. 193r–198r, scans 697–707",
+      "date": "1634-08-18",
+      "year": 1634,
+      "country": "Further Austria",
+      "language": "Spanish",
+      "pages": 11,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No contemporary decipherment of this passage located."
+      },
+      "length": {
+        "tokens": 2144,
+        "distinct": 202,
+        "unit": "symbols",
+        "measured": true,
+        "file": "transcription.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://www.digitale-sammlungen.de/en/view/bsb00116454?page=697",
+        "notes": "Clear passages, ordinary signs, code groups and losses are distinguished. A final dot in the sign label represents an underdot."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "syllabic",
+      "homophonic",
+      "nomenclator"
+    ],
+    "summary": "Numerical syllabary with rows of five vowels, homophonic letters, and separate nomenclator codes.",
+    "symbol_kind": "digits and symbols",
+    "distinct_symbols": 202,
+    "diacritics": {
+      "used": true
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "partly alphabetical",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "where": "No earlier decipherment of these cipher passages located in the searches described in NOTES.md."
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Craig Vander Galien directed the work and takes responsibility for the submission.",
+    "models": [
+      "Anthropic Claude (initial transcription and fit)",
+      "OpenAI Codex (independent transcription of two pages, numerical fit and word audit)"
+    ]
+  },
+  "solution": [
+    {
+      "kind": "transcription",
+      "what": "Transcribed the eleven pages, distinguishing underdots, crosses and uncertain figures.",
+      "result": "worked"
+    },
+    {
+      "kind": "solver",
+      "what": "A homophonic single-letter fit failed to recover the report.",
+      "result": "failed",
+      "technique": [
+        "simulated annealing"
+      ]
+    },
+    {
+      "kind": "solver",
+      "what": "Fitted five-vowel Spanish syllabic rows and free values to numerical runs. The whole text informed the choice of cipher family.",
+      "result": "partial",
+      "technique": [
+        "language-model scoring"
+      ]
+    },
+    {
+      "kind": "verification",
+      "what": "A second reader transcribed two pages independently and fitted the numbers without plaintext cribs. The five-vowel hypothesis and later the model specification were known.",
+      "result": "worked",
+      "technique": [
+        "key matching"
+      ]
+    },
+    {
+      "kind": "reading",
+      "what": "Retained complete-looking words whose letters come from contiguous, non-doubtful A/B signs.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 883 tokens, 94 types, es-golden-age order 4: reading -1.748 per letter; random keys -3.379 (z 13.7); key annealed onto shuffled ciphertext best -2.168 (mean -2.196, z 15.5); annealer on the real text -2.136. Verdict: pass.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-11",
+      "model": "es-golden-age",
+      "file": "validation.tsv",
+      "tokens": 883,
+      "types": 94,
+      "tokens_per_type": 9.39,
+      "score": -1.748,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -3.379,
+          "sd": 0.119,
+          "max": -3.047,
+          "z": 13.7,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -2.196,
+          "sd": 0.029,
+          "max": -2.168,
+          "z": 15.5,
+          "p": 0.1429
+        }
+      },
+      "power": -2.136,
+      "verdict": "pass",
+      "notes": "claimed per-occurrence score -1.748; polyphony 0.0; 1762 unread tokens left out; annealer on the real text from random keys reached -2.136"
+    },
+    "class": "read in part",
+    "key": "partial",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "The fit received cipher numerals and run boundaries. Clear Spanish aided interpretation and word division after fitting.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "verification": [
+      "independent verification",
+      "statistical test"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "new cipher with solution",
+        "date": "2026-12-11",
+        "source": "https://www.digitale-sammlungen.de/en/view/bsb00116454?page=697",
+        "note": "Craig Vander Galien directed the work and is responsible for the submission."
+      }
+    ],
+    "key_file": "key.tsv",
+    "texts": [
+      {
+        "doc": "215",
+        "state": "read in part",
+        "language": "es",
+        "transcription": "transcription.tsv",
+        "decryption": "decryption.tsv",
+        "reading": "reading_es.md",
+        "translation": "translation_en.md",
+        "summary": "Two inspectors report resistance to their inspection. Their instruction is mentioned on scan 703.",
+        "reading_review": {
+          "grade": "B",
+          "by": "OpenAI Codex (review of this partial edition and its English)",
+          "reader_kind": "model",
+          "independent": false,
+          "date": "2026-12-11",
+          "note": "The instruction clause can be read with the surrounding clear Spanish. Many other stretches support individual words only. English glosses keep those breaks."
+        }
+      }
+    ]
+  }
+}
