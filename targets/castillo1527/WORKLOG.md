@@ -236,3 +236,5 @@
 - 2026-12-12 — Scored all four combinations of the two disputed town letters without double-counting their shared window. Both models favor p even while retaining i and give the highest score to pueblos.
 
 - 2026-12-12 — Exhausted two-position swaps and one- to seven-sign block moves in the first town clause. No single displacement improves either face’s fit to the proposed reading.
+
+- 2026-12-12 — Measured the explicit recto vowel and the corresponding verso interval before the shared r form. The native plate shows the recto hash and a blank core interval on the verso.

@@ -7207,3 +7207,30 @@ for face in ("179r", "179v"):
                     scores.append(conflicts(short[:j] + mask[i:i + width] + short[j:]))
         print(width, min(scores))
 ~~~
+
+### Comparing the written office titles at the missing vowel
+
+The recto title at r.22.5–14 has an explicit hash for
+**e**, between its 30-shaped **u** and its paired-stroke
+**r**. The hash occupies 37 consecutive inked columns
+in the native bitonal plate. On the verso, the central
+band across the boundary after the crossed **b** has
+ten blank columns before the paired-stroke **r**. Both
+neighboring signs are visible within that band. The
+recto and verso right-hand signs use the same class,
+`15`, so the written vowel on the recto can be compared
+with the corresponding interval on the verso. There
+is no comparable bar or pair of crossing strokes
+in that interval. This tests for a visible sign like the
+recto **e**. It leaves the possibility of an intentional
+omission open.
+
+Extract the native plates from PDF pp. 33–34 and turn
+them 90° counterclockwise as above. Coordinates below
+are half-open, on the upright 1100 × 1700 plates. In
+the recto crop (662, 1318, 699, 1344), every column
+contains black ink. In the verso crop (784, 629, 794,
+651), all ten columns are white. For surrounding
+context compare recto (645, 1300, 740, 1363) and verso
+(745, 615, 825, 680).
+[Mena García, printed pp. 251–252, PDF pp. 33–34](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
