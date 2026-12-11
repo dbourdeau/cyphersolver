@@ -9979,3 +9979,40 @@ for face in ("179r", "179v"):
     for a, b in ((52, 59), (321, 328)):
         print(face, a, pattern_at(signs, evidence, a, b))
 ~~~
+
+### What the two cabo de phrases share
+
+The two six-sign groups at 46–51 and 315–320 share
+only their final `hash`, which gives **e**. Remove
+all accepted instances of *cabo* and *de* from the
+evidence. The remaining recto gives `ca?o?e` for
+both groups. The verso gives `ca?ode` for the
+first and `cabo?e` for the second.
+
+The decisive witnesses on the verso are the
+`loop4` at 451 in *poblados*, which supplies the
+first group's **d**, and the `22` at 536 in
+*pueblos*, which supplies the second group's **b**.
+The other **b** and **d** still need context. The
+first **b** sign, `2` at 48, also starts the
+proposed *barco* at 179. The second **d** sign,
+`loopTriangle` at 319, occurs only once. Thus the
+two phrases corroborate the same wording without
+independently resolving both weak signs.
+
+~~~python
+from capacity_check import normalize, pattern_at, sign_evidence
+from replay import rows
+
+signs = [s for r in rows("decipherment.tsv") for s in r["reviewed_groups"].split()]
+print(list(zip(signs[45:51], signs[314:320], strict=True)))
+for face in ("179r", "179v"):
+    source = [
+        w for w in rows("word_alignment.tsv")
+        if w["from"].startswith(face) and w["to"].startswith(face)
+        and normalize(w["reading"]) not in ("cabo", "de")
+    ]
+    evidence = sign_evidence(signs, source)
+    print(face, pattern_at(signs, evidence, 46, 51),
+          pattern_at(signs, evidence, 315, 320))
+~~~
