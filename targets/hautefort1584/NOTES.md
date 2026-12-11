@@ -176,7 +176,13 @@ and 166. Images kept in the session's scratch space, not committed (Source galli
   of our own: the reading of f. 209v is **probable** as a whole, no sure word is added, and the read share and class do not change.
   A checked sign-by-sign transcription in our labels is still owed (Remaining gaps).
 
+## Closing passage of the first hand (11 Dec 2026)
+
+The eleven cipher lines on f. 161v ask for the return of Huguenot artillery if the deadline for handing back the fortified towns is extended. The recto names Saluces and probably Carmagnola. The [edition](f161v/README.md) includes the French and English, the complete sign transcription of this passage, a replay of the first-hand key and the evidence for distinguishing the two letters.
+
 ## Transcription doubts
+
+- f. 161v: dotted circle (l. 1), abbreviated or uncertain word endings (ll. 1–2, 5–6), q vs. an i-sign (l. 2), D/8 (l. 7), and several signs in the *deffendu* clause (ll. 8–9) were checked against the BnF image, key output and independent AI passes. See the [line-specific decisions, including C2 and 15](f161v/README.md#readings-to-check-against-the-images).
 
 Listed at integration (27 Nov 2026) from the contributor's transcription headers and readings; the maintainers checked about 110 signs of view 167 and 250 of f. 207v on the image on 16 Nov, not these doubts one by one.
 - ∂ with curved head against ∂ with flat head (first hand: f. 160v ll. 1-3, 11; second hand: f. 207v) - read: curved head m (D), flat head s (S) in the first hand, e in the second-hand key; checked: image, decode; arbitrated on enlarged crops by the contributor (`f160/read_final.txt` header, also ẟ with crossed head against ∂ on ll. 4, 7, 12), but the decode wants s where m is read on f. 160v (plum, emperance) and m where e is read on f. 207v (compagnie, demeurer, Monsieur): open, a reading rule to fix on glossed occurrences.
@@ -186,10 +192,10 @@ Listed at integration (27 Nov 2026) from the contributor's transcription headers
 
 ## Remaining gaps
 
-- ff. 158v-161v of the first hand, beyond the measured lines (f. 158r ll. 21-24, f. 160r cipher, f. 160v l. 16-end, f. 161r l. 15-end, f. 161v) - blocker: not-attempted; untranscribed or transcribed once, workable with the present key
+- ff. 158v-161v of the first hand, beyond the measured lines (f. 158r ll. 21-24, f. 160r cipher, f. 160v l. 16-end, f. 161r l. 15-end except selected closing phrases) - blocker: not-attempted; untranscribed or transcribed once, workable with the present key
 - ff. 207r-209r of the second hand beyond f. 207v ll. 1-11 - blocker: not-attempted; ff. 207r and 208r now have two transcriptions (Claude Fable 5.2 for Brice Dudout; Larry Beck with ChatGPT, PR #1015), f. 207v ll. 12-25 one (Beck), ff. 208v and 209r one (Fable); neither key is frozen and tested on these pages beyond f. 207v ll. 1-11, so a checked transcription and reading are workable
 - f. 209v, nine cipher lines (view 218 left), the end of the letter - blocker: not-attempted; a transcription and reading are reported in issue #1162, in the contributor's own sign labels with no mapping to ours and no key table; checked line by line on the image on 3 Dec 2026 (section "Addresses and f. 209v on the images": fits, reading probable, l. 2 "à mon advis" open); a sign-by-sign transcription in our labels with the present key is workable from the Gallica image
-- ff. 158-161: one letter or two (f. 160r opens with its own salutation, f. 159v carries an address) - blocker: not-attempted; to be settled on the images and the clear passages
+- ff. 158–161: f. 160r mentions another enclosed cipher and f. 161v has its own subscription. The identity of the enclosed piece is still open. See [the facing address and salutation](f161v/README.md#the-preceding-page-and-the-date).
 - The contemporary interlined glosses on ff. 158, 160, 161 (masked in the measured portions) - blocker: not-attempted; to be transcribed, they are partial plaintext for the key
 - Codes 14, 15, 17 and signs C2, f2 (first hand); 14, 16, 7o, DD, &, * and the head-of-letter nomenclator (second hand) - blocker: open-codes; 15 stands before "esdiguieres" and "-e intelligence" (perhaps l), to be tried against the glosses and the unread pages
 - The two ∂ forms (m, s) - blocker: not-attempted; a reading rule, to be fixed on glossed occurrences, not an illegible scan

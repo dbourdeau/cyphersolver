@@ -29,7 +29,7 @@
    },
    "transcription": {
     "by": "llm from images",
-    "source": "Claude (Opus 5.5) for Brice Dudout, 16 Nov 2026, from the Gallica images (Source gallica.bnf.fr / BnF): f. 158r ll. 1-20 one pass (f158/read1.txt); f. 161r ll. 1-14 and f. 160v ll. 1-15 two passes on different crops, reconciled on the image (f161/, f160/); f. 161v one pass (kept in the contributor's folder, not measured: 287 signs).",
+    "source": "Claude (Opus 5.5) for Brice Dudout, 16 Nov 2026, from the Gallica images (Source gallica.bnf.fr / BnF): f. 158r ll. 1-20 one pass (f158/read1.txt); f. 161r ll. 1-14 and f. 160v ll. 1-15 two passes on different crops, reconciled on the image (f161/, f160/); f. 161v one pass (kept in the contributor's folder, not measured: 287 signs). A fresh reconciled transcription of the 11 cipher lines on f. 161v is in f161v/lines.tsv (minimumnz with OpenAI Codex, 11 Dec 2026).",
     "image_quality": "good",
     "notes": "Two blind portions measured (f. 161r ll. 1-14, 325 signs; f. 160v ll. 1-15, 330 signs), glossed signs removed; the rest of ff. 158v-161v is not fully transcribed. Folio corrections: catalogue 2839 is fr. 15567 ff. 158-161 (not fr. 15568); f. 162 is Maygnieulx's Cipher (Tomokiyo); catalogue 2841 runs to f. 209v (corrected 27 Nov 2026), in another hand. Measured length given for f. 161r ll. 1-14; f. 160v ll. 1-15 adds 330 signs (f160/read_final.txt)."
    }
@@ -361,6 +361,22 @@
      "date": "2026-11-17",
      "note": "Mechanical decode of a single-pass training transcription; only the phrases quoted in NOTES.md are claimed."
     }
+   },
+   {
+    "doc": "f158-161",
+    "label": "fr. 15567 f. 161v, the eleven closing cipher lines, Grenoble, 16 March [1584]",
+    "transcription": [
+     "f161v/lines.tsv"
+    ],
+    "decryption": [
+     "f161v/decryption.tsv"
+    ],
+    "reading": "f161v/reading_fr.txt",
+    "translation": "f161v/reading_en.txt",
+    "summary": "The isolated bastion would be of little use. If the Huguenots are given longer to return their fortified towns, Hautefort asks that they be made to return the artillery.",
+    "language": "fr",
+    "read_share": 0.827,
+    "state": "read in part"
    }
   ],
   "key_file": [
@@ -396,6 +412,13 @@
     "note": "issue #1162: transcription and reading of f. 209v and the address to Villeroy on f. 210v; the address confirmed on the image 3 Dec 2026 and the recipient corrected on it; the f. 209v reading fits the image line by line (probable); no credit line given, account name used",
     "date": "2026-12-02",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1162"
+   },
+   {
+    "who": "minimumnz",
+    "role": "transcription",
+    "date": "2026-12-11",
+    "source": "f161v/README.md",
+    "note": "With OpenAI Codex, sign transcription and partial reading of f. 161v, recto junction and first-hand evidence for C2 and 15."
    }
   ]
  }
