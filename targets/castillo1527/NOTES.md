@@ -3008,3 +3008,31 @@ for pos in (17, 145, 151, 168):
     print(pos, sign, evidence[sign])
 print([(sign, counts["f"]) for sign, counts in evidence.items() if counts["f"]])
 ~~~
+
+### The 31 May dispatch to the Casa de la Contratación
+
+The current PARES inventory places a letter from Castillo
+to the Casa de la Contratación dated **31 May 1527** in
+**AGI, Patronato, 26, R. 5, ff. 214–221**. That is the
+range for the group, which also contains the letters of
+20 and 26 May and a later testimony. The entry does not
+give the folio of the 31 May letter within the range.
+The separately catalogued cipher is f. 179.
+[PARES inventory](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/121902/imprimir)
+
+There is a reason to match these letters by their dated
+closings as well as their catalogue addressees. PARES
+describes the 20 May item as addressed to the Council
+of the Indies. The printed letter of that date names
+Council member and bishop Luis Vaca on its reverse.
+The inventory describes the 26 May item as addressed
+to the king, while the printed letter's reverse names
+Francisco de los Cobos. The editions identify the same
+archive legajo and ramo but use older folio references.
+The grouping and the addresses should therefore be
+checked against the manuscript before assigning an
+individual folio in the current inventory. I found
+no printed text for the letter of 31 May. Its freight
+and arrival details remain unknown.
+[20 May, reverse address](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2046.pdf#page=4)
+· [26 May, closing and reverse address](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2047.pdf#page=4)
