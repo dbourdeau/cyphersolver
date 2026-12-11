@@ -2390,3 +2390,38 @@ for phrase in ("quinze a toneladas", "quinze e toneladas",
     print(phrase, [i for i, (a, b) in enumerate(zip(pattern, letters, strict=True), 186)
                    if a not in ("?", b)])
 ~~~
+
+### The fifth signs in the two town nouns
+
+Aligning the two seven-sign nouns at 431–437 and 533–539
+matches only the second sign, 30, which gives **u**.
+The fifth sign is V in the first noun and crossed 3 in
+the second. Withholding both nouns leaves eight accepted
+examples of V as **i** (five recto and three verso)
+and five accepted examples of crossed 3 as **l** (three
+recto and two verso). The V at v.5.1 is formed by two
+strokes meeting low, as in v.1.17 (*allí*) and v.3.9
+(*provincia*). The corresponding sign at v.10.15 has
+a horizontal top, rounded lower return and crossing
+stroke. Compare x21–42, y140–163 and x416–447, y253–273
+on the 530 × 735 publisher's verso. The fifth-letter
+disagreement survives independently of the disputed
+initial 24. An editorial *pueblos* in the first
+passage therefore requires accounting for both letters.
+[Publisher's verso](https://journals.openedition.org/caravelle/docannexe/image/672/img-2.png)
+
+Replay from this directory.
+
+~~~python
+from capacity_check import pattern_at, sign_evidence
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+print(list(zip(signs[430:437], signs[532:539], strict=True)))
+for face in ("179r", "179v"):
+    words = [w for w in rows("word_alignment.tsv")
+             if w["from"].startswith(face) and w["to"].startswith(face)
+             and int(w["first"]) not in (431, 533)]
+    evidence = sign_evidence(signs, words)
+    print(face, *(pattern_at(signs, evidence, i, i) for i in (435, 537)))
+~~~
