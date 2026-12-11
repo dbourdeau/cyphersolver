@@ -388,3 +388,45 @@ unassigned.
 
 Recreate the aligned crops with
 `python inspect_signs.py /path/to/scans r19-end.png r19.11 r19.12 r9.28 v8.17 r10.22 r19.14 r9.30 v8.20 r4.21`.
+
+### What the possible overbarred seven would change
+
+A trial assignment of r19.11 to the overbarred seven
+extends the three-way repeat to five full signs at
+r9.24–28, r19.7–11 and v8.13–17. The two recto copies
+would additionally agree on the preceding bowl, giving
+a six-sign repeat beginning at r9.23 and r19.6.
+The verso has no equivalent bowl immediately before
+its copy. No seven-sign repeat is added by the trial,
+and the longest confirmed exact repeat stays at seven.
+
+The comparison holds the rest of the export fixed
+and checks only contiguous positions on the same
+physical line. It exposes which matches rely on the
+unclassified r19.11 rather than using those matches
+to certify that sign.
+
+Replay from this directory.
+
+~~~python
+from collections import defaultdict
+from last_line import transcription
+
+rows = list(transcription())
+for width in range(4, 8):
+    variants = []
+    for trial in (False, True):
+        matches = defaultdict(list)
+        for start in range(len(rows) - width + 1):
+            window = rows[start:start + width]
+            if window[0][:2] != window[-1][:2]:
+                continue
+            key = tuple("r10.22" if trial and row[2] == "r19.11" else row[5]
+                        for row in window)
+            if "?" not in key:
+                matches[key].append(window[0][2])
+        variants.append(matches)
+    current, trial = variants
+    print(width, [(current.get(key, []), refs) for key, refs in trial.items()
+                  if len(refs) > 1 and current.get(key, []) != refs])
+~~~
