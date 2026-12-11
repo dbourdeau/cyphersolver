@@ -395,7 +395,17 @@ require a top-left corner at that position for a.
 gives no secure basis for a clause about riding.
 Both sequences are in the replay with the points
 withheld. Clear *und* follows the second run, then a
-four-point sign. The predicate of the clause remains open.
+four-point sign. The seven cells give
+`{is}{fpz}{akt}{akt}{hr}{akt}e`. I compared the
+unbroken run with seven-letter place spellings
+`rinberg`, `zutphen`, `sittard`, and `vtrecht`
+(u written v). Under the lower grid they conflict
+at seven, five, four, and seven positions
+respectively. *Grol*, *Cleve*, *Hage*, and
+*Lochem* have different lengths. This rules out
+those spellings as exact readings of the full
+run. The word division, predicate, and reading
+of the hand after *es* remain provisional.
 
 ## Necessities in the opening
 
