@@ -72,7 +72,7 @@
 // announcement popup (home page only): thanks to contributors, the count nearing 1,000, the HistoCrypt 2027 AI-solutions track.
 // "Don't show this again" stores the dismissal; closing without it hides the popup for the rest of the visit only.
 (function(){
-  const KEY='notice-hc2027';
+  const KEY='notice-hc2027-v2';
   try{ if(localStorage.getItem(KEY)==='off' || sessionStorage.getItem(KEY)==='seen') return; }catch(e){}
   if(new URLSearchParams(location.search).has('nonotice')) return;
     const base='';
@@ -110,7 +110,7 @@
     <p>To everyone who has sent a transcription, a correction, a key, a lead or a review: thank you for being part of this project. Every one of those results carries your work, and you are credited on the <a href="${base}contributors.html">contributors page</a>.</p>
     <div class="count"><b>${solved}</b><span>solved so far, and counting. ${solved<1000 ? `We are almost at 1,000: only ${1000-solved} to go.` : 'Past 1,000!'}</span></div>
     <div class="bar" aria-hidden="true"><i style="width:${Math.min(100,solved/10)}%"></i></div>
-    <div class="hc"><strong>Solved a cipher with AI? Submit it to HistoCrypt 2027.</strong> The International Conference on Historical Cryptology (Stockholm, 22&ndash;23 June 2027) has a separate track for AI-assisted cipher solutions. They go in as structured evidence records through the HistoCrypt cipher solution portal, not as papers through EasyChair, and accepted solutions are credited in a joint overview article. Submissions close 22 January 2027. <a href="https://histocrypt.kopaldev.de/" target="_blank" rel="noopener">Open the solution portal</a> &middot; <a href="https://histocrypt.org/cfp/" target="_blank" rel="noopener">read the call</a>.</div>
+    <div class="hc"><strong>Solved a cipher with AI? Submit it to HistoCrypt 2027.</strong> The International Conference on Historical Cryptology (Stockholm, 22&ndash;23 June 2027) has a separate track for AI-assisted cipher solutions. They go in as structured evidence records through the HistoCrypt cipher solution portal, not as papers through EasyChair, and accepted solutions are credited in a joint overview article. Submissions close 22 January 2027. Please submit only your best one to three solutions, so the organizers are not overloaded. <a href="https://histocrypt.kopaldev.de/" target="_blank" rel="noopener">Open the solution portal</a> &middot; <a href="https://histocrypt.org/cfp/" target="_blank" rel="noopener">read the call</a>.</div>
     <div class="row"><label><input type="checkbox"> Don't show this again</label><button class="ok" type="button">Close</button></div>
   </div>`;
   const prevFocus=document.activeElement;
