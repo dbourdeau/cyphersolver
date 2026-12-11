@@ -1119,3 +1119,18 @@ that ends just before *tratamiento*. The positions here
 are one-based within the cipher stream, counting every
 group on the `C:` lines of
 [`R995.txt`](../balbases1677/tx/R995.txt).
+
+The script also prints the distinct omission positions and the
+window counts for each key reading. The **459** Balbases windows
+come from just **six** omission positions. R990 contributes
+one position (`ic`, *mi*). R995 contributes three spellings
+of the preposition in context (two `46` groups and one
+`p+`, all *de*), one `16` (*g*) in the same Brunswick
+passage, and the `oc` (*mo*) in the treatment passage.
+The three *de* positions account for **401** of R995's
+433 windows. All 197 windows from **g** already occur in
+that set. The *mo* position accounts for the other **32**
+windows and shares 40 with the *de* positions. Thus the
+window counts are driven by a few repeated phrases. Every
+qualifying Balbases omission has a plaintext value in the
+reconstructed key.

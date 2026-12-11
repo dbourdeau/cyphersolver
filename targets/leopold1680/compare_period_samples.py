@@ -58,7 +58,7 @@ def omission_windows(groups):
         if all("?" not in token for token in span):
             exact[span].append(start)
 
-    windows = set()
+    windows = defaultdict(set)
     for start in range(len(groups) - 5):
         span = tuple(groups[start:start + 6])
         if any("?" in token for token in span):
@@ -76,8 +76,8 @@ def omission_windows(groups):
                     existing = (bisect_left(occurrences, window + SIZE - 4)
                                 - bisect_left(occurrences, window))
                     if existing < 2:
-                        windows.add(window)
-    return len(windows)
+                        windows[start + offset + 1].add(window)
+    return windows
 
 
 def balbases_examples(documents):
@@ -164,13 +164,27 @@ def main():
         for row in reader:
             passages[row["segment"]].extend(row["groups"].split("."))
     summarize("Charles XI", list(passages.values()))
+    balbases_key = json.loads((HERE.parent / "balbases1677" / "key.json").read_text())
     for label, documents in (
         ("Leopold", {"Prague": leopold}),
         ("Balbases", balbases),
         ("Charles XI", passages),
     ):
-        hits = [(name, count) for name, groups in documents.items()
-                if (count := omission_windows(groups))]
+        hits = []
+        for name, groups in documents.items():
+            by_position = omission_windows(groups)
+            if not by_position:
+                continue
+            hits.append((name, len(set().union(*by_position.values()))))
+            print(f"{name} omission positions (position, group, windows):",
+                  [(position, groups[position - 1], len(windows))
+                   for position, windows in sorted(by_position.items())])
+            if label == "Balbases":
+                by_reading = defaultdict(set)
+                for position, windows in by_position.items():
+                    by_reading[balbases_key.get(groups[position - 1])].update(windows)
+                print(f"{name} windows by omitted key reading:",
+                      {reading: len(windows) for reading, windows in by_reading.items()})
         total = sum(max(0, len(groups) - SIZE + 1) for groups in documents.values())
         print(f"{label}: {sum(count for _, count in hits)}/{total} windows "
               f"with new five-group repeats after one internal omission: {hits}")
