@@ -1,0 +1,23 @@
+{
+ "sweep": "Arkivportalen (Norway) cipher-term sweep, 30 Nov 2026",
+ "source": "arkivportalen",
+ "planner": "Claude Opus 5.5 (main session)",
+ "why": "Norway is on COVERAGE.md 'Never swept'; arkivportalen.no exposes a public JSON search API (found 30 Nov 2026)",
+ "terms": [
+  "chif*",
+  "dechif*",
+  "cifr*",
+  "ziffer*",
+  "ciffer",
+  "sifferskrift",
+  "kodebok",
+  "kodebøker",
+  "kodetelegram",
+  "\"hemmelig skrift\"",
+  "\"hemmelige skrift\"",
+  "lønskrift"
+ ],
+ "budget_requests": 300,
+ "max_per_term": 2000,
+ "note": "wildcards and \"phrases\" work in the API (tested 30 Nov 2026); hemmelig skrift unquoted = 68,822 word-OR hits"
+}
