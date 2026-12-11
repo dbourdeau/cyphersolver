@@ -121,3 +121,4 @@
 - 2026-12-12 — Compared the disputed vessel consonant with two clear oHash forms at native PDF resolution. Nine accepted e witnesses remain outside the vessel phrase, and the three accepted c families use other signs.
 - 2026-12-12 — Checked small-craft terminology from early Basque records and a named 30-ton zabra. Compared the terms in whole vessel and capacity phrases without imposing internal word boundaries.
 - 2026-12-12 — Withheld the entire freight and price passage and recovered the travelling officials’ order and the plural verb on both faces. The f of factor still has no other witness, and the memorial independently names Ibarra.
+- 2026-12-12 — Withheld the charter and danger passage together. Three letters lack outside witnesses, including the g in riesgo, which conflicts with the r in the proposed presente if both 33s share one value.

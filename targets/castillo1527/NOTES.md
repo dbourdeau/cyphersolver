@@ -3259,3 +3259,49 @@ for face in ("179r", "179v"):
                  "fletamos el factor e yo un"):
         print(text, distance(pattern, normalize(text.replace(" ", ""))))
 ~~~
+
+### The danger described after the price
+
+Excluding positions 137–277 from the key evidence
+removes the entire freight, charter and danger passage.
+The remaining verso reads
+`quenostra?oenha?topeli?roeries?odenras?ersonas`.
+The remaining recto independently supports the crossing
+and the phrase *en harto peligro e riesgo*. Together
+they leave just three unknown letters, at 254, 262
+and 270. The proposed phrase fits the resolved signs
+exactly. Substituting *con* for *en* costs two edits
+on either face. Substituting *y* for the conjunction
+*e* costs one.
+
+The unknowns are the **g** of *peligro*, the **g** of
+*riesgo* and the **p** of *personas*. The first and
+third signs are singletons. The sign at 262 is
+`33`, which has one other occurrence, at position 4
+in the proposed *presente*. That opening conjecture
+requires **r** there. A fixed value for `33` cannot
+satisfy both spellings. The choice for *riesgo*
+therefore has to be weighed together with the
+opening and the graphic comparison of those two
+signs. The broad description of danger follows
+from the independently repeated letters.
+
+Replay from the target directory.
+
+~~~python
+from capacity_check import distance, normalize, pattern_at, sign_evidence
+from replay import rows
+
+groups = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+outside = [w for w in rows("word_alignment.tsv")
+           if int(w["last"]) < 137 or int(w["first"]) > 277]
+for face in ("179r", "179v", ""):
+    words = [w for w in outside if w["from"].startswith(face) and w["to"].startswith(face)]
+    pattern, _ = pattern_at(groups, sign_evidence(groups, words), 232, 277)
+    print(face, pattern)
+    for prefix in ("en harto peligro e", "con harto peligro e", "en harto peligro y"):
+        phrase = f"que nos traxo {prefix} riesgo de nras personas"
+        print(distance(pattern, normalize(phrase.replace(" ", ""))))
+for pos in (254, 262, 270):
+    print(pos, [i for i, sign in enumerate(groups, 1) if sign == groups[pos - 1]])
+~~~
