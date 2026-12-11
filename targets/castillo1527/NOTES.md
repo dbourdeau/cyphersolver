@@ -4573,6 +4573,14 @@ León and Granada.
 [Royal letter, PDF p. 7](https://dialnet.unirioja.es/descarga/articulo/9098444.pdf#page=7)
 · [Date and context, PDF p. 5](https://www.aranzadi.eus/fileadmin/docs/Munibe/maa.2018.69.02.pdf#page=5)
 
+Oviedo also uses *mal recaudo* in his account of Martín de Estete’s
+1529 expedition from León. He uses it with *darse* to describe Estete’s
+handling of the expedition before his retreat. That regional example
+supports the spelling *recaudo*. The San Sebastián letter supplies the
+closer grammatical comparison for Castillo’s description of the towns,
+because both use *estar a* to describe the condition of a place.
+[Oviedo, Nicaragua excerpt, PDF p. 22](https://sajurin.enriquebolanos.org/docs/CCBA%20-%20SERIE%20CRONISTAS%20-%2006%20-%2005.pdf#page=22)
+
 Withhold the entire town passage at 417–573. At 559–573
 the recto gives `eamuima?recaudo` and the remaining verso gives
 `ea?u?ma?recaud?`. The full wording *e a mui mal recaudo* fits
