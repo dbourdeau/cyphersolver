@@ -675,3 +675,40 @@ for sample in (physical, [rows]):
                      if all(x is None or y is None or x & y
                             for x, y in zip(map(labels, a), map(labels, b), strict=True))])
 ~~~
+
+### Restricting the doubtful group at line 6, position 4
+
+In the 1100 × 404 opening crop, the window
+x107–418, y358–404 contains the four groups
+**101 55 181? 30**. The uncertain group has
+dotted sloping strokes at both ends, like the
+initial and final **1** in the neighboring **101**.
+Its darker middle has an upper curve and a lower
+return. That favors **181** over **111**, while the
+crossing obscures the junction of the curves.
+The independently clear **43** at line 4, group 6
+(x431–516, y240–288) has the open angular **4**
+and curved **3**, with no comparable pair of dots.
+The crop gives no support for the earlier wildcard
+alignment that needs **43** at the doubtful site.
+The transcription keeps **181?**.
+[Published opening crop](../../docs/leopold1680_lines.jpg)
+
+Permit either **181** or **111** at line 6 group 4
+and a three-digit number of the form **1?0** at
+line 19 group 2. Allow any numeral at the other
+three doubtful positions. The only compatible
+three-group repeat within a line is still
+**59 129 104** on line 18. Joining lines adds
+the same one candidate as the previous restriction,
+line 8 group 13 versus line 15 group 2. It would
+require reading **104?** as **111**. There is
+still no compatible four-group repeat.
+
+To replay, add this first branch to `labels` in
+the preceding comparison.
+
+~~~python
+    if row[:2] == (6, 4):
+        return {111, 181}
+~~~
