@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "target": "obregon1923",
+  "title": "Alvaro Obregon to Francisco R. Serrano, cipher telegram from Celaya, 14 November 1923 (S.P. K.601, catalogue #5510)",
+  "documents": [
+    {
+      "id": "unm-fapecft-6699-f241-243",
+      "read": "read",
+      "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Telegramas, inventory 786 (5), fols. 241-243, UNM item 6699; catalogue 5510",
+      "date": "14 November 1923",
+      "year": 1923,
+      "country": "Mexico",
+      "route": "Alvaro Obregon (Celaya, Guanajuato) -> Francisco R. Serrano (Mexico City, Mexico)",
+      "language": "Spanish",
+      "pages": 3,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 139,
+        "distinct": 20,
+        "unit": "letters",
+        "measured": true,
+        "file": "cipher_chars.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "UNM Digital Repository / FAPECFT item 6699 PDF (fols. 241-243 rendered at 300 DPI), logged in frames.tsv",
+        "image_quality": "good",
+        "notes": "Independent Pass A/B transcription across all 3 carbon-copy witnesses (fols. 241, 242, 243) with 139/139 (100.0%) agreement and 12x pre-decode 3-witness audit plate."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Custom 26-letter monoalphabetic substitution cipher transmitted in 5-letter groups (27 x 5 + 1 x 4 = 139 cipher characters, 20 distinct cipher letters attested).",
+    "symbol_kind": "letters",
+    "distinct_symbols": 26,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Operator specified archival target #5510, 3-witness collation, 75/25 holdout quarantine, and verification gates; AI agents transcribed, recovered the monoalphabetic key on Training alone, and validated on Holdout.",
+    "tools": [
+      "Python monoalphabetic Simulated Annealing + 2-opt solver under es-modern o5/o6 character LMs",
+      "tools/holdout/freeze.py, tools/holdout/measure.py, tools/holdout/check.py",
+      "docs/_validate.py, docs/_replay.py, docs/_check_profile.py, docs/_check_reading.py"
+    ],
+    "models": [
+      "Google Gemini"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-11",
+    "last_date": "2026-12-11"
+  },
+  "solution": [
+    {
+      "date": "2026-12-11",
+      "kind": "transcription",
+      "what": "Independent Pass A/B transcription of all 3 carbon-copy witnesses (fols. 241-243, 139/139 agreement), 12x 3-witness audit plate, and DigiCert RFC 3161 freeze of the 75.5%/24.5% Training/Holdout split (G01-G21 Train=105 chars, G22-G28 Holdout=34 chars).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "statistics",
+      "technique": [
+        "frequency analysis",
+        "repeat/pattern analysis"
+      ],
+      "what": "Training-only diagnostics (N=105, V=19, IC=0.06996, Sukhotin vowels={j,v,c,q,t}) confirmed Spanish monoalphabetic substitution.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "solver",
+      "technique": [
+        "language-model scoring"
+      ],
+      "what": "Monoalphabetic SA + 2-opt under es-modern o5/o6 (14/20 matched synthetic positive controls >=85%) recovered all 19 Training letters with 105/105 verbatim Spanish prose; frozen with DigiCert RFC 3161 before unmasking Holdout.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Unseen 34-char Holdout (G22-G28) decoded verbatim on first shot (estado surgieron con go[b]ierno del mismo; x->b Holdout-only). tools/holdout/measure.py v2 (9,999 controls, min_word=4, min_groups=4): lex=0.5152 vs mean=0.1012 (z=+4.02, p=0.0011, 10/9,999; check.py valid). Supplementary 9,999-control es-modern o5_ns Holdout test: real=-1.6236 vs mean=-5.9506 (z=+5.36, 0/9,999, p=0.0001). docs/_validate.py pass (z=7.0 random, z=15.8 shuffled refit).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "19-letter monoalphabetic substitution key recovered strictly from the 105-char Training slice (G01-G21) and validated on the unseen 34-char Holdout slice (G22-G28; x->b attested once in gobierno).",
+    "key_evidence": "docs/_validate.py pass (139 tokens, 20 types, 6.95 tokens/type, reading -1.991, random-key z=7.0, shuffled-refit z=15.8; --control underdetermined), unseen 34-char Holdout es-modern o5_ns 9,999-control test (z=+5.36, 0/9,999, p=0.0001), and tools/holdout/measure.py v2 (lex=0.5152, z=+4.02, p=0.0011, tools/holdout/check.py valid).",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 1.0,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "reading.md (1 ⟦...⟧ cipher span): 26/26 cipher words read (100.0% read, 0 unread holes; replay.json 26/26 words = 100.0% and 139/139 characters = 100.0% verbatim with 0 marked slips).",
+    "verification": [
+      "matched control",
+      "statistical test"
+    ],
+    "validation": {
+      "date": "2026-12-11",
+      "verdict": "pass",
+      "model": "es-modern",
+      "score": -1.991,
+      "notes": "docs/_validate.py obregon1923 pass (139 read tokens, 20 types, 6.95 tokens/type, polyphony 0.0; random keys -7.300 z=7.0, shuffled refit -3.791 z=15.8, power -2.732); --control returned underdetermined (z=0.1)."
+    },
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "impossiblebearclaw",
+        "role": "solution",
+        "note": "Ciphertext-only recovery of 20-letter monoalphabetic substitution key on Training slice and pre-registered unseen Holdout + _validate.py validation.",
+        "date": "2026-12-11"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "unm-fapecft-6699-f241-243",
+        "label": "Celaya cipher telegram S.P. K.601 (14 November 1923, fols. 241-243)",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "reading_section": "Telegram Body",
+        "translation": "translation.md",
+        "language": "es",
+        "state": "read",
+        "read_share": 1.0,
+        "cipher_words": 26,
+        "holes": 0,
+        "cipher_markup": "⟦⟧",
+        "reading_review": {
+          "grade": "A",
+          "by": "Google Gemini (model reader, same session)",
+          "date": "2026-12-11",
+          "reader_kind": "model",
+          "independent": false,
+          "note": "100.0% verbatim decode (139/139 cipher characters, 26/26 Spanish words, 0 marked slips, 0 unread holes)."
+        },
+        "summary": "President Alvaro Obregon reminds War Minister General Francisco R. Serrano of the resolution that General Cruz not go to Durango because of incidents that arose with the Durango state government during his last stay there."
+      }
+    ],
+    "key_file": "key.tsv"
+  }
+}
