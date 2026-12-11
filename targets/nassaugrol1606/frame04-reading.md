@@ -1392,7 +1392,7 @@ basis for naming an individual in the cipher passage.
 
 On the right half of this line, another isolated K
 precedes three cells at frame 4 x=1688–1717,
-y=1491–1505. The lower grid yields `{gq}ie`.
+y=1491–1505. The lower grid yields `gie`.
 Both exposures show a top bar and right upright in
 the first cell (frame 4 x=1640–1735, y=1480–1514;
 frame 3 x=1634–1729, y=1464–1499). A faint smudge
@@ -1406,16 +1406,13 @@ top bar and just a right upright. The d of *den*
 has a full upright on either side. The postscript
 cell is closer to the former. The darkest ink is
 on the outline in both exposures. A point for q
-would sit inside the corner, and the faint mark
-near the left end of the top bar is too diffuse
-to count as one. The selected transcription
-contains 24 bare right-hand corners, two with
-unknown point counts and none with a securely
-read point (`┐0`, `┐?`, `┐1` in
-`frame04-samples.tsv`). This set supplies
-comparisons for g, with no clear q from the
-letter for comparison. The spacing also leaves
-the three cells separate from K.
+would sit inside the corner. At native scale both
+exposures leave that area at background tone while
+retaining the bar and upright. The faint mark below
+the left end is diffuse. The replay therefore uses the
+bare corner for g. The spacing leaves these three
+cells separate from K. The resulting `gie` still
+has no secure reading as an independent word.
 A longer run follows at x=1726–1851, y=1492–1507.
 Eleven cells fit *vfzvbrechen*, modern *aufzubrechen*
 (“to depart”). The first four cells are `[? ∪0 ∪? [?`
