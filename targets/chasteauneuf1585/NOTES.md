@@ -121,3 +121,33 @@ Retain the three recorded positions as unresolved.
 [BnF detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/4743,864,2865,723/max/0/default.jpg)
 · [Full view 41](https://gallica.bnf.fr/ark:/12148/btv1b90618802/f41.item)
 · [Slip transcription](slip_fr.txt)
+
+## The two extra signs after plural stems
+
+At the foot of view 40, the earlier alignment reads
+the rounded curl after *principau-* as the **x** of
+*principaux* and leaves the following open, C-shaped
+sign outside the word. On view 41 the same reading
+of the curl after *ceu-* would likewise leave an
+extra sign. There it has a low trailing stroke and
+the November table assigns it **r** elsewhere.
+
+Reading the shared curl as **l** makes the two
+spans equally long and puts the unresolved letter
+at the end of each proposed plural, *principaulx*
+and *ceulx*. The C-shaped sign and the trailing
+stroke are visibly different, and neither has
+the crossed body of the alphabet's **x**. This
+supports keeping the shared **l** comparison
+and marking both final-letter assignments as
+conjectural. The slip gives the two words.
+It leaves the allocation of their final signs open.
+
+For the first pair use the middle of line 1 of the
+foot-block detail, immediately after the plus form
+for **u** and before the slash. For the second use
+(425, 218)–(711, 293) on the 1432 × 361 detail,
+around the plus at 5.14 and the following two signs.
+[BnF, view 40 foot block](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f40/1314,4912,2769,573/max/0/default.jpg)
+· [View 41 detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/4743,864,2865,723/max/0/default.jpg)
+· [Published alphabet](https://cryptiana.web.fc2.com/code/henryiii_Chasteauneuf.png)
