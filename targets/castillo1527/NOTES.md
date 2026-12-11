@@ -8961,3 +8961,45 @@ timed out during this check. Start with f. 138r for the
 freight discrepancy and f. 179r–v for the cipher signs
 when the viewer is reachable.
 [PARES, full description, access and associated documentation](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/121902)
+
+### How many witness words support the freight distinction?
+
+Withhold the whole price and every occurrence of its word
+types. For each of the 28 possible one-letter omissions
+from *quinientos e treinta pesos de oro*, find the sign
+families that still conflict with the proposed reading.
+Then count the distinct outside word types that would have
+to be set aside to remove every conflicting value. Each
+face independently requires withholding at least **eleven**
+word types. The equivalent 520-peso trial has zero
+conflicts before any further withholding. This result
+quantifies how widely the distinction is supported within
+the working transcription. It assumes fixed sign families
+and tests a single omitted plaintext letter.
+
+~~~python
+from capacity_check import normalize, pattern_at, sign_evidence
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+words = rows("word_alignment.tsv")
+price_types = {normalize(w["reading"]) for w in words if 205 <= int(w["first"]) <= 231}
+thirty = normalize("quinientosetreintapesosdeoro")
+twenty = normalize("quinientoseveintepesosdeoro")
+for face in ("179r", "179v"):
+    source = [w for w in words if w["status"] == "read"
+              and w["from"].startswith(face) and w["to"].startswith(face)
+              and normalize(w["reading"]) not in price_types
+              and (int(w["last"]) < 205 or int(w["first"]) > 231)]
+    mask, _ = pattern_at(signs, sign_evidence(signs, source), 205, 231)
+    assert all(a in ("?", b) for a, b in zip(mask, twenty, strict=True))
+    cuts = []
+    for i in range(len(thirty)):
+        candidate = thirty[:i] + thirty[i + 1:]
+        conflicts = {s for s, a, b in zip(signs[204:231], mask, candidate, strict=True)
+                     if a not in ("?", b)}
+        removed = {normalize(w["reading"]) for w in source
+                   if conflicts.intersection(signs[int(w["first"]) - 1:int(w["last"])])}
+        cuts.append(len(removed))
+    print(face, min(cuts))
+~~~
