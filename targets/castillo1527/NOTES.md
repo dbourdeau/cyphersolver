@@ -7155,3 +7155,55 @@ for corpus in ("Golden Age", "regional"):
         print(corpus, frame, {k: round(v - scores["si"], 3) for k, v in scores.items()})
 PY
 ~~~
+
+### Testing displaced signs in the first town clause
+
+Withhold the two town nouns, *poblados* and *pobló*.
+Each face's remaining key gives two conflicts against
+*a unos pueblos que están poblados de* at 426–455.
+The known **p** at 446 on the recto and **l** at 449 on
+both faces are close enough to test a copying
+displacement. Compare every swap of two positions in
+the clause and every relocation of a contiguous run
+of one to seven signs within it. Score each resulting
+30-sign sequence against the proposed clause, with
+unknown letters matching any letter.
+
+Neither a swap nor a one-sign move reduces the two
+conflicts on either face. The minimum conflict counts
+for moves of two through seven signs are **3, 4, 5,
+5, 6, 6** on each face. A single displacement within
+this clause therefore supplies no correction for the
+first *pueblos*. The comparison assumes the proposed
+clause and boundaries.
+
+~~~python
+from itertools import combinations
+
+from capacity_check import pattern_at, sign_evidence
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+excluded = ((431, 437), (446, 453), (460, 464), (533, 539))
+outside = [w for w in rows("word_alignment.tsv")
+           if all(int(w["last"]) < a or int(w["first"]) > b for a, b in excluded)]
+target = "aunospueblosqueestanpobladosde"
+
+def conflicts(mask):
+    return sum(a not in ("?", b) for a, b in zip(mask, target, strict=True))
+
+for face in ("179r", "179v"):
+    source = [w for w in outside if w["from"].startswith(face) and w["to"].startswith(face)]
+    mask, _ = pattern_at(signs, sign_evidence(signs, source), 426, 455)
+    swaps = (mask[:i] + mask[j] + mask[i + 1:j] + mask[i] + mask[j + 1:]
+             for i, j in combinations(range(len(mask)), 2))
+    print(face, conflicts(mask), min(map(conflicts, swaps)))
+    for width in range(1, 8):
+        scores = []
+        for i in range(len(mask) - width + 1):
+            short = mask[:i] + mask[i + width:]
+            for j in range(len(short) + 1):
+                if j != i:
+                    scores.append(conflicts(short[:j] + mask[i:i + width] + short[j:]))
+        print(width, min(scores))
+~~~

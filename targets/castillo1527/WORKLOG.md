@@ -234,3 +234,5 @@
 - 2026-12-12 — Compared the fifth town letter with eight accepted V and five crossed-3 controls. Both language models select the expected control letters and prefer l at the disputed position even when the initial s is kept.
 
 - 2026-12-12 — Scored all four combinations of the two disputed town letters without double-counting their shared window. Both models favor p even while retaining i and give the highest score to pueblos.
+
+- 2026-12-12 — Exhausted two-position swaps and one- to seven-sign block moves in the first town clause. No single displacement improves either face’s fit to the proposed reading.
