@@ -387,3 +387,27 @@ Use (40, 299)–(840, 346) for the closing line
 and (55, 145)–(180, 184) for the start of line 5
 on the 1100 × 346 photograph.
 [Photograph of no. 25](https://cyphersolver.com/siena25_no25.jpg)
+
+### Same-line comparison for the first sign of presa
+
+At the left of L03 the first sign of *presa* is
+dark and has adjacent strokes from the line above.
+The following `X PI HL F` is easier to separate
+and gives *resa*. In *partirsi* later on L03, the
+initial `Q` has a loop high on its long stem and
+a cross-stroke. At the opening of *presa*, a
+similar stem crosses the dark cluster. The loop
+is harder to trace there.
+
+Keeping `Q?` gives *presa*. A reading *spesa*
+would also require changing the next sign from
+`X` to `Q`. The crossed outline of this second
+sign differs from the tall stem of the clear
+`Q` in *partirsi*. The local control supports
+the current reading while leaving the opening
+sign's outline uncertain.
+
+Use (45, 81)–(570, 121) on the 1100 × 346
+photograph and compare the first and fourth
+groups of L03.
+[Photograph of no. 25](https://cyphersolver.com/siena25_no25.jpg)
