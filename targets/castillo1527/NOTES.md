@@ -5526,3 +5526,42 @@ for words in (project, dictionary):
 ~~~
 
 Save the raw pinned dictionary as `/tmp/castillo-barco-es.dic` to replay.
+
+### Total charge or a rate per tonelada
+
+A transcribed Seville freight charter uses *por cada
+tonelada a* before the rate. At 193–231, where the unit
+and the 520-peso amount frame the connector, test that
+rate formula and shorter ones. With 137–277 withheld,
+each face independently gives the same edit costs.
+
+| Connector | Edits |
+| --- | ---: |
+| *por* or *son* | 1 |
+| *por todas* | 6 |
+| *a razón de* | 7 |
+| *por el flete* | 8 |
+| *por cada tonelada a* or *a cada tonelada por* | 14 |
+
+These controls favor a short connector with no explicit
+per-unit expression in this span. In particular, the
+proposed *por* can introduce the total charge directly.
+The test cannot distinguish *por* and *son* on letter
+fit. The edition's *por* continues to depend on the
+sentence construction.
+[Seville notarial charters, *Los libros de escripturas menudas*](https://www.academia.edu/10191568/Los_libros_de_escripturas_menudas_en_las_escriban%C3%ADas_p%C3%BAblicas_de_Sevilla_1504_1550_)
+
+~~~python
+from capacity_check import distance, normalize, pattern_at, sign_evidence
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+for side in ("179r", "179v"):
+    words = [w for w in rows("word_alignment.tsv") if w["from"].startswith(side)
+             and (int(w["last"]) < 137 or int(w["first"]) > 277)]
+    mask = pattern_at(signs, sign_evidence(signs, words), 193, 231)[0]
+    for connector in ("por", "son", "por todas", "a razon de", "por el flete",
+                      "por cada tonelada a", "a cada tonelada por"):
+        phrase = f"toneladas {connector} quinientos e veynte pesos de oro"
+        print(side, connector, distance(mask, normalize(phrase.replace(" ", ""))))
+~~~
