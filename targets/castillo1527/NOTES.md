@@ -1818,3 +1818,26 @@ fifteen and twenty within that scale. Castillo's capacity still
 depends on the cipher signs and the proposed omission at 191.
 [Barandica, printed p. 93](https://archivos.juridicas.unam.mx/www/bjv/libros/14/6596/10.pdf#page=99)
 · [Fernández Duro, ch. XIV, PDF p. 13](https://armada.defensa.gob.es/html/historiaarmada/tomo1/tomo_01_14.pdf#page=13)
+
+### The *Santiago* and the limits of a tonnage conversion
+
+The 1525 patache *Santiago*, commanded by Santiago de Guevara,
+provides a check on how far a published capacity can be trusted.
+In the transcribed account of Andrés de Urdaneta, a participant
+in the expedition, it is **40 toneles**. Fernández de Navarrete's
+editorial fleet table gives **50 toneles** and separately notes
+a five-to-six ratio between *toneles* and *toneladas*. At that
+ratio 50 *toneles* would give 60 *toneladas*. Alonso Álvarez's
+modern fleet list gives **60 toneles**, with the same ratio
+explained in a note. The arithmetic alone cannot establish the
+provenance of the 60 figure, and the 40 and 50 reports already
+differ while using the same unit.
+[Urdaneta, published transcript](https://www.coruna.gal/descarga/1453898553244/ED_DIX_LIBRO_V_CENTENARIO_LOAYSA_anexos.pdf#page=55)
+· [Fernández de Navarrete, vol. V, fleet table](https://www.mercaba.es/america/viajes_de_loaisa_y_saavedra_de_fernandez_de_navarrete.pdf#page=9)
+· [Alonso Álvarez, printed p. 564 and note 62](https://www.scielo.org.mx/pdf/hm/v72n2/2448-6531-hm-72-02-539.pdf#page=26)
+
+The *Santiago* belonged to a fleet fitted out in Spain. Castillo
+describes a passage arranged in Hispaniola, for which neither a
+measurement certificate nor an agreed unit conversion has been
+identified. Retain the proposed *toneladas* as the cipher's
+wording and leave the vessel's actual capacity open.
