@@ -4949,3 +4949,19 @@ for value in "dcz":
                 scores.append((cost, month, day))
         print(value, cape, sorted(scores)[:2])
 ~~~
+
+#### Allowing any shared letter
+
+Repeat the joint check for *Honduras* with each of the 26
+letters as the shared value, including values neither word
+would normally require. **5 March** remains closest in all
+26 trials. It ties with **5 May** only when the shared value
+is **i**. That setting yields the date mask `mario` and the
+cape mask `?oniusa?`. It has no independent witness for
+either dark crossing. The historical bound of 20 March
+excludes the tied May date. This checks the sensitivity of
+the date ranking to the unknown key value.
+
+To replay, import `ascii_lowercase` from `string` in the
+joint check and use `for value in ascii_lowercase:` and
+`for cape in ("honduras",):`.
