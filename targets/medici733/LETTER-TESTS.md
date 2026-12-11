@@ -35,3 +35,21 @@ We also tested whether adjacent signs tend to alternate between two groups. On o
 | 734 last six → first six lines | 88/126 (69.8%) | 50.7% | .0005 |
 
 The 733 partition predicts some alternation on the other face. Many processes can yield that pattern. The two labels have no established vowel, consonant or syllable values. This comparison retains the ordinary 734 null symbols as classes and excludes its marked deletions and unresolved final AC. Reproduce it with `python test_alternation.py`.
+
+## Rerun with the folio 741 coordinate transcription (11 December 2026)
+
+The 20 additional sign identifications extend the cipher that can be tested on the verso. Fitting the fixed-letter key on recto lines 1–23 and applying it on the verso still produces no connected Italian passage. The comparison below uses the same training book, seed and solver settings on both exports.
+
+| Transcription | Classified positions | 733 held-out mean log score (supported windows) | Same trial with rows shuffled | Synthetic control, known letters recovered on the verso |
+| --- | ---: | ---: | ---: | ---: |
+| Before this check, commit `7d7ecc786` | 834 | −2.952 (286) | −3.424 (286) | 133/311 |
+| With the new assignments | 854 | −3.081 (304) | −3.494 (301) | 141/314 |
+
+The supported windows differ between the two transcriptions. The synthetic control also regenerates its cipher from each transcription’s family frequencies and missing positions. Its known letters show that the fitter can get many assignments wrong even for a cipher constructed on its own assumptions. The doc. 734 control still recovers 111/116 held-out positions after removing its known nulls. None of these scores assigns a plaintext value to a sign in 733.
+
+Use the book and control files listed above. Running without the optional coordinate file reproduces the original trial.
+
+```sh
+python last_line.py > /tmp/medici733-signs.tsv
+python letter_trial/run.py /tmp/medici733-pg56498.txt --coordinates /tmp/medici733-signs.tsv
+```

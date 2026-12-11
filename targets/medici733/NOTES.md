@@ -87,3 +87,7 @@ A possible alphabet has two checks here. First reconstruct its values from one p
 ## Sign boundaries and a recurring sequence (11 December 2026)
 
 Comparing the two faces resolves two double-counted positions. A separate comparison at r11.4–7 and v2.20–23 finds four matching base shapes with a change in the upper mark of the third sign. The updated export assigns 834 positions to repeated shapes. The letter remains unread. [Positions, image comparisons and replay](LAST-LINE.md#two-sign-boundaries-and-a-four-sign-comparison)
+
+## Checking both ends of repeated passages (11 December 2026)
+
+Two repeats stop at visibly different signs. After the seven-sign match on recto line 6 and verso line 2, the recto continues with a looped upright and the verso with a barred arch. Before a five-sign match on recto line 10 and verso line 5, only the verso bowl has a descending stroke. Checking both faces added 20 sign assignments. The fixed-letter trial can now score 304 held-out verso positions and still yields no coherent passage. [Manuscript comparisons and coordinates](LAST-LINE.md#where-two-repeated-passages-end-11-december-2026) · [Solver and controls](LETTER-TESTS.md#rerun-with-the-folio-741-coordinate-transcription-11-december-2026)

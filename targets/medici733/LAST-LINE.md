@@ -69,3 +69,24 @@ python inspect_signs.py SCANS boundaries.png --context r9.12 r9.13 r9.14 v9.15 v
 python inspect_signs.py SCANS marks.png r11.4 r11.5 r11.6 r11.7 v2.20 v2.21 v2.22 v2.23
 python inspect_signs.py SCANS uncertain.png --context r9.30 r19.14
 ```
+
+## Where two repeated passages end (11 December 2026)
+
+Seven consecutive signs at the end of recto line 6 (r6.21–27) also appear on verso line 2 (v2.16–22). At the start of the next recto line, r7.1 has a long upright with a small loop to the right. At v2.23 the scribe drew a flat-topped arch with an overbar. Copying an eighth sign from the other passage would give the wrong shape. A reader working from the images found a second looped upright at r12.5. Both match the established examples r4.25 and v3.13. The transverse stroke at r7.1 is clearer on the reverse. At r8.16 one low crossbar belongs to the upright, as at v1.2. A second, shorter horizontal there shows through from the verso. [Folio 741r](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134185) · [Folio 741v](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134186)
+
+The same check settles the *start* of another repeat. The five signs at r10.25–29 recur at v5.13–17. At r10.24, immediately before them, the round stroke is open at the left, as at r4.12 and v8.12. The apparent knot closing the opening is stronger on the verso. At v5.12 a descending stroke passes through the bowl and projects below it. This distinguishes the two signs at the edge of the [five-sign passage](BASE-PASSAGES.md#a-twelve-sign-passage-across-the-first-line-break).
+
+A fourth sign at r19.31 probably completes the match between r19.28–31 and v3.15–18. A slanted stroke crosses a horizontal and a shorter stroke descends farther right. The ink is faded where the reverse photograph ends partway across r19.31. The assignment retains the ledger’s medium confidence. At r12.32 the horizontal and its right upright are clear, but the ownership of two high spots remains uncertain. That sign stays open.
+
+A reader also compared 36 shuffled crops with their aligned reverses, then checked the disputed marks in wider views. At r5.14 and r8.1 the same horizontal and right upright have a detached inverted T above them. The wider view shows two low spots to the right of the first sign. The upper spot is clearer on the verso and the lower spot on the recto. Their ownership could change the classification, so neither position receives a family on this evidence. Conversely, at r13.17 the lower horizontal survives comparison with the reverse. It completes the barred bracket also seen at v14.29, where the overbar lies farther to the right.
+
+The [coordinate table](last-line-review.tsv) records **20 additional assignments**, bringing the export to **854 of 1,105 positions in 95 recurring sign families** with 251 unassigned. Among 661 within-line adjacencies with both signs assigned, none contains two identical full signs.
+
+To inspect the repeat boundaries and the disputed marks, use the two archive scans verified by `source-images.sha256` in the target directory.
+
+```sh
+python inspect_signs.py SCANS loop.png --context r7.1 r12.5 r4.25 v3.13 v2.23 r8.16 v1.2
+python inspect_signs.py SCANS curl.png --context r10.24 r4.12 v8.12 r20.4 v5.12
+python inspect_signs.py SCANS edge.png --context r19.31 v3.18 r6.23 r12.32
+python inspect_signs.py SCANS mark.png --context r5.14 r8.1
+```

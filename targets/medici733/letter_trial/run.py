@@ -2,6 +2,7 @@
 import argparse
 import csv
 import hashlib
+from itertools import groupby
 import random
 import re
 import subprocess
@@ -120,15 +121,24 @@ def trial(folder, name, rows, cut, gold=None):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("book", type=Path)
+    parser.add_argument("--coordinates", type=Path, help="use a sign-family TSV exported by last_line.py")
     args = parser.parse_args()
     digest = hashlib.sha256(args.book.read_bytes()).hexdigest()
     print("Training book SHA-256", digest)
     if digest != "b149ce46461b057e8cf920c9101235416e30a13cd547fddfe68154edbbceef61":
         print("Training file differs from the recorded edition. Scores may change.")
-    with (TARGET / "transliteration.tsv").open(encoding="utf-8") as handle:
-        ledger = list(csv.DictReader(handle, delimiter="\t"))
-    rows = [r["signs"].split() for r in ledger]
-    cut = sum(r["face"] == "r" for r in ledger)
+    if args.coordinates:
+        with args.coordinates.open(encoding="utf-8") as handle:
+            by_line = groupby(csv.DictReader(handle, delimiter="\t"),
+                              key=lambda r: (r["surface"], r["cipher_line"]))
+            ledger = [(face, [r["sign_family"] for r in group]) for (face, _), group in by_line]
+    else:
+        with (TARGET / "transliteration.tsv").open(encoding="utf-8") as handle:
+            ledger = [(r["face"], r["signs"].split()) for r in csv.DictReader(handle, delimiter="\t")]
+    cut = sum(face == "r" for face, _ in ledger)
+    if not 0 < cut < len(ledger) or [face for face, _ in ledger] != ["r"] * cut + ["v"] * (len(ledger) - cut):
+        parser.error("expected the recto lines followed by the verso lines")
+    rows = [line for _, line in ledger]
     actual, gold = control_734()
     simulated, truth = synthetic(rows)
     with tempfile.TemporaryDirectory() as scratch:
