@@ -30,8 +30,6 @@ def read_groups():
 
 
 def compare_text(label, documents, strings):
-    check_other_period_keys(groups)
-
     texts = []
     for document in documents:
         decomposed = unicodedata.normalize("NFD", document.lower())
@@ -82,6 +80,8 @@ def main():
     print(f"Cg.52 below both series: {len(low)}, including {sum(not g[3] for g in low)} certain")
     print("Cg.51 above 188:", [(l, c, n) for l, c, n, _ in groups if n > 188])
     print("Cg.51 title 154:", [(l, c) for l, c, n, _ in groups if n == 154])
+
+    check_other_period_keys(groups)
 
     texts = []
     for number in MARGINS:
