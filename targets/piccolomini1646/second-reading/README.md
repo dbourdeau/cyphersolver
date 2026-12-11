@@ -131,3 +131,18 @@ these items.
 [Porta fontium, fonds and finding aids](https://www.portafontium.eu/cbguide/soaz/267?page=3)
 · [Czech Academy bibliography, no. 28](https://biblio.hiu.cas.cz/custom/pdf/bibliografie-rod_schaumburg_lippe.pdf#page=1)
 · [Vlnas, chapter 3.2, printed pp. 23–24](https://theses.cz/id/p3p2kb/STAG89021.pdf#page=23)
+
+### Replay the continuous editions
+
+From the repository root, run
+`python docs/_replay.py piccolomini1646 --check`.
+The adapter applies the frozen key to both revised frame
+tables and compares it with the continuous Italian. It
+drops the clear initials and declares the permitted
+S and G values before comparing. The result is **157**
+editorially divided cipher words, with **nine marked
+differences** and **zero unmarked differences**. This
+word count follows the division of the continuous reading.
+The profile's separate word count splits elided articles
+and records the remaining brackets. A passing replay
+checks consistency with the text and its annotations.
