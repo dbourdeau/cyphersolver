@@ -1209,6 +1209,12 @@ outline required for z, though its dots are faint.
 The replay gives `gan{akt}{fpz}e{dnx}`. After
 K and a separate five-cell group, nine cells at
 x=1399–1485, y=1425–1444 fit *angelangt* (“arrived”).
+The second sign (x=1409–1417, y=1429–1436) shows
+one central point beneath the arch, between lighter
+pixels on both sides. This gives n, as in the first
+arch of *gantzen* on the same line. The later arch
+in *angelangt* has a less distinct trace against its
+top bar, and its point count remains open.
 The two repeated right-hand corners favor g in positions
 three and eight. At native scale (x=1389–1490,
 y=1419–1449), both corners have a top bar and right
