@@ -23,3 +23,4 @@
 - 2026-12-12 key comparison: tested Carpio's plain and crossed number tables. The stroke convention has a concrete period parallel, but the published table covers at most 102 certain Prague groups.
 - 2026-12-12 historical controls: compared exact repeat counts in same-length Balbases and Charles XI windows. Three Balbases letters reach or exceed the six-repeat count.
 - 2026-12-12 historical repeats: identified the high-frequency Balbases pairs and checked examples against two contemporary margins. The same pair can occur within one word or form a word on its own.
+- 2026-12-12 key comparison: directly applied five more numerical tables. Dörffler covers 237 certain groups and still yields no coherent run. No reading accepted.

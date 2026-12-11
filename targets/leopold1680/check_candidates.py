@@ -65,6 +65,29 @@ def check_other_period_keys(groups):
         print(f"  {number}: plain {carpio.get(str(number))}, struck {carpio.get(f'{number} (struck)')}")
 
 
+def check_numeric_tables(groups):
+    for target in ("monterrey1674", "ronquillo1675", "condestable1675",
+                   "dorffler1682", "charles1677"):
+        source = HERE.parent / target / "key.tsv"
+        key = {}
+        for line in source.read_text().splitlines():
+            fields = line.split("\t")
+            if len(fields) >= 2 and fields[0].isdigit():
+                key[fields[0]] = fields[1]
+
+        def covered(group):
+            return not group[3] and str(group[2]) in key
+
+        print(f"{target}: {sum(map(covered, groups))} certain groups have an entry")
+        print("  62 39 / 59 129 104 / 224:",
+              [key.get(str(n)) for n in (62, 39, 59, 129, 104, 224)])
+        blocks = [list(block) for present, block in itertools.groupby(groups, covered) if present]
+        longest = max(blocks, key=len)
+        line, column = longest[0][:2]
+        literal = " ".join(key[str(number)] or "·" for _, _, number, _ in longest)
+        print(f"  Longest run (L{line}:{column}, {len(longest)} groups): {literal}")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--quijote", type=Path, help="Project Gutenberg pg2000.txt, UTF-8")
@@ -90,6 +113,7 @@ def main():
     print("Cg.51 title 154:", [(l, c) for l, c, n, _ in groups if n == 154])
 
     check_other_period_keys(groups)
+    check_numeric_tables(groups)
 
     texts = []
     for number in MARGINS:

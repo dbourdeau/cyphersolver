@@ -229,3 +229,39 @@ complete reading for either the recurring pair or the
 opening two groups. The coverage test uses the reconstructed
 table in the project and leaves open any unpublished entries.
 Run `python targets/leopold1680/check_candidates.py`.
+
+## Five additional numerical tables
+
+I applied the numerical entries of five period keys in their
+published form, leaving leading zeros intact as distinct
+codes and treating the five uncertain Prague groups as breaks.
+The first three tables are Spanish diplomatic comparators.
+The Dörffler and Charles XI tables provide German and Latin
+comparators with substantial overlap in the numeric ranges.
+
+| Key | Prague groups with an entry out of 245 certain | Longest continuous run | Literal values of 62 39 |
+| --- | ---: | ---: | --- |
+| Monterrey, 1674 | 189 | 18 groups | *g yo* |
+| Ronquillo, 1675 | 121 | 7 groups | *li un* |
+| Constable of Castile, 1675 | 112 | 5 groups | unassigned, *du* |
+| Dörffler, 1682 | 237 | 32 groups | *w z* |
+| Charles XI, 1677 | 110 | 8 groups | *ch ct* |
+
+The high Dörffler coverage is particularly useful as a
+comparison. It assigns **224** to *will*, and **59 129 104**
+to *s so lo*, but the longest covered run at L7:1 gives
+no continuous reading. The longest Monterrey run begins
+with *ai cinquenta m de b la g yo* and gives *cinquenta*
+three times in eighteen groups. Those readings offer
+no coherent passage. Coverage here counts key entries
+including blanks or nulls. The comparison assesses direct
+reuse of the recorded tables. It leaves open another
+key with the same broad distribution of numbers.
+
+Run `python targets/leopold1680/check_candidates.py` to see
+the literal output and the positions of the longest runs.
+[Monterrey](../monterrey1674/NOTES.md)
+· [Ronquillo](../ronquillo1675/NOTES.md)
+· [Constable](../condestable1675/NOTES.md)
+· [Dörffler](../dorffler1682/NOTES.md)
+· [Charles XI](../charles1677/NOTES.md)
