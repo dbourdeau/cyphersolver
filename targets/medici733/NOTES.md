@@ -1379,3 +1379,26 @@ families.
 python targets/medici733/inspect_signs.py SCANS /tmp/med-curl-low.png \
     --context v10.28 v3.19 v5.1 r20.1
 ~~~
+
+### The curl above the overlapping strokes at r12.2
+
+There are two separate rising curls above r12.2 and
+r12.3. Both are darker on the recto than at the
+aligned points on the verso. The second curl is
+over the corner and inverted T of the established
+family r12.3. The first is over a dense patch that
+aligns with ordinary script on the verso. The long
+downstroke to the right of that patch is especially
+clear on the verso.
+
+The first curl looks like a recto mark. The base
+under it is harder to identify. The control r7.30
+has a clear rightward arm from a left upright, and
+v5.1 has its upright at the right terminal. At
+r12.2 opposing strokes obscure the point where
+the arm meets the upright. Keep the position open.
+
+~~~sh
+python targets/medici733/inspect_signs.py SCANS /tmp/med-r122-near.png \
+    --context r12.1 r12.2 r12.3 r12.4 r7.30 v5.1
+~~~
