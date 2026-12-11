@@ -140,3 +140,5 @@
 - 2026-12-12 — Located the 18 April 1527 Bruselas council act in the Costa Rican archive index. Tested both contemporary name forms as controls against each face with the full town report withheld. Only León e Granada fits exactly.
 
 - 2026-12-12 — Counted enclosed white pixels in both native `caret` crops. The opening has a one-pixel opening and the closing has ten. The difference in opening size alone does not establish two sign classes. Replayed the surrounding masks with both passages excluded.
+
+- 2026-12-12 — Compared the first town relative clause against alternative wording in the July Granada procurators' instructions and Cereceda's January letter. Both face masks favor the short *que están poblados*. The noun still conflicts with the shared sign values.

@@ -4169,3 +4169,34 @@ The closing still provides contextual support for **l**.
 The opening provides no independent value for the sign.
 Retain both local readings as conjectural and keep the
 shared working label pending clearer images.
+
+### 12 December 2026 — Granada's wording for the settled towns
+
+Granada's instructions to its procurators, dated 10 July
+1527, distinguish existing towns from those to be settled.
+The document uses both *pueblos que en este reyno estan
+poblados* and *otros pueblos que estan hechos*. Cereceda's
+20 January 1529 letter uses *pueblos que hizo* when
+attributing the settlements to Francisco Fernández. These
+are local controls for the relative clause after the
+first conjectural *pueblos* in Castillo.
+[Granada instructions, PDF p. 5](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2055.pdf#page=5)
+· [Cereceda, PDF p. 4](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2094.pdf#page=4)
+
+Keep the entire town report (417–573) out of the key
+evidence, as in the earlier comparison. At 438–453 the
+recto gives `queestanpo?lados` and the verso gives
+`?ueestan?o?lad?s`. The short form *que están poblados*
+fits both. The alternatives *que están hechos* and
+*que hizo* cost at least four and ten edits,
+respectively. The full Granada wording with *en este
+reyno* costs eleven on either face. This supports the
+short clause and the contextual choice of *pueblos*.
+The recto still gives six **s** witnesses for the sign
+at both ends of the noun. The fifth sign still has
+five recto and two verso **i** witnesses. The first
+*pueblos* therefore retains its conjectural mark.
+
+Replay with the two-face comparison above, setting the
+span to 438–453 and replacing its candidates with the four
+clauses in this section.
