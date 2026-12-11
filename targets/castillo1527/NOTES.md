@@ -4083,3 +4083,57 @@ for face in ("179r", "179v", ""):
         i = position - start
         print(face, mask, [mask[:i] + v + mask[i+1:] for v in "gc"])
 ~~~
+
+### Bruselas as a contemporary control for the town list
+
+The Archivo Nacional de Costa Rica catalogues a
+copy of the Bruselas council's act of **18 April
+1527** as **CR-AN-AH-CC-003371**. The lieutenant
+Gonzalo de Badajoz and the council met on Chira to
+receive Pedro de los Ríos as governor of Castilla
+del Oro. A second act for Ríos is listed on 25 July
+in the modern edition. Pedrarias's 15 January 1529
+letter, an interested account, accuses Salcedo of
+ordering the town depopulated. These records establish
+Bruselas as a contemporary settlement with a competing
+claim to jurisdiction. They give no reason to assume
+it had already ceased to be a candidate town in May.
+[Costa Rica archive, act of 18 April](https://archivodigital.go.cr/index.php/informationobject/browse?page=1&repos=444&sort=startDate&sortDir=asc&topLod=0&view=table)
+· [Acts of 18 April and 25 July, annexes 5–6](https://ungl.go.cr/images/centro_de_informacion/libro_500_years_villa_brusela_ungl.pdf#page=5)
+· [Pedrarias, 15 January 1529, PDF p. 1](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2093.pdf#page=1)
+
+With the entire town report (417–573) excluded,
+the remaining recto gives `l?one?ranada` and
+the remaining verso gives `???n??ranada` at
+487–498. Test all ordered pairs from León,
+Granada and Bruselas, with both *Bruselas*
+and Salcedo's *Bruxelas* as spelling controls.
+Only *León e Granada* fits exactly on either
+face. Any pair containing either form for
+Bruselas costs at least five edits. Reversing
+León and Granada costs nine on the recto and
+six on the verso. Thus the independent
+letter evidence excludes the rival town
+without assuming a date for its abandonment.
+The **e** in León and **g** in Granada still
+depend on supporting context.
+[Salcedo's three towns, PDF p. 14](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2030.pdf#page=14)
+· [Castillo's May wording, PDF p. 1](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2046.pdf#page=1)
+
+Replay from the target directory.
+
+~~~python
+from itertools import permutations
+from capacity_check import distance, normalize, pattern_at, sign_evidence
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+outside = [w for w in rows("word_alignment.tsv")
+           if int(w["last"]) < 417 or int(w["first"]) > 573]
+for face in ("179r", "179v"):
+    source = [w for w in outside if w["from"].startswith(face) and w["to"].startswith(face)]
+    mask, _ = pattern_at(signs, sign_evidence(signs, source), 487, 498)
+    choices = permutations(("León", "Granada", "Bruselas", "Bruxelas"), 2)
+    print(face, mask, sorted((distance(mask, normalize(a + "e" + b)), a, b)
+                             for a, b in choices if {a, b} != {"Bruselas", "Bruxelas"}))
+~~~
