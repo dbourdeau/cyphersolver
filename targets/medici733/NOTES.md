@@ -193,3 +193,27 @@ linked decipherments. The new references
 put two more tests of key reuse within a
 few days of Giulio's letter.
 [Inventory p. 400, items 54–55 and nn. 22–24, 28](https://dgagaeta.cultura.gov.it/public/uploads/documents/Strumenti/69206049580e4.pdf#page=458)
+
+### Two unclassified marks in recto line 14
+
+At **r14.10**, two high strokes are visible, as in the
+families represented by **r19.27** and **r6.20**. The
+lower region overlaps a dark descending stroke on the
+registered reverse. The surviving outline does not
+distinguish a single cup from the alternatives securely.
+
+At **r14.11**, the small marks below the broad rounded
+shape form a cluster. It is denser than the clear
+vertical pair below the arch at **r19.22**. The
+registered reverse includes dark spots at the cluster
+as well. This location supplies no secure assignment
+to that dotted arch family. Keep both positions
+unclassified.
+
+From the repository root, with the four archive JPEGs
+in `SCANS`:
+
+~~~sh
+python targets/medici733/inspect_signs.py SCANS /tmp/medici-line14.jpg \
+    r14.10 r19.27 r6.20 r14.11 r19.22 r17.7
+~~~
