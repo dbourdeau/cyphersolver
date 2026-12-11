@@ -631,3 +631,48 @@ for i in range(2, len(rows) - 2):
         print(a[2], b[2], c[2], b[5], rows[i - 2][5], rows[i + 2][5])
 PY
 ~~~
+
+### Longer repeats with one unresolved sign
+
+A scan of disjoint windows on either face finds four
+six-sign comparisons with exactly one unresolved sign
+and all other families equal. Their unresolved positions
+are r7.1, r19.11, v8.18 and r10.24, all previously
+inspected. At width five there are six comparisons,
+adding r19.14 as an unresolved position. At width
+four there are 17 comparisons. Two suggest different
+families for r8.29. Neither is a ring.
+
+The wider crop of r8.29 shows a closed ring and
+two lower dots, like r12.21 and r15.11. The upright
+on a foot between lines 7 and 8 is also foreground.
+It lies horizontally between the ring and the bracket
+r7.35. This leaves the attachment of the upright
+open, even though the two context-predicted bodies
+can be excluded. The ring stays unassigned.
+
+~~~sh
+python inspect_signs.py /path/to/scans ring-context.png --context r7.35 r8.29 r8.30 r12.21 r15.11 r16.22 v15.4
+python - <<'PY'
+from itertools import combinations
+
+from last_line import transcription
+
+rows = list(transcription())
+for width in (6, 5, 4):
+    windows = []
+    for i in range(len(rows) - width + 1):
+        window = rows[i:i + width]
+        forms = tuple(r[5] for r in window)
+        if window[0][0] == window[-1][0] and forms.count("?") <= 1:
+            windows.append((i, forms))
+    matches = []
+    for (i, a), (j, b) in combinations(windows, 2):
+        if j - i < width or a.count("?") + b.count("?") != 1:
+            continue
+        if all(x == y or "?" in (x, y) for x, y in zip(a, b)):
+            gap = next(k for k, (x, y) in enumerate(zip(a, b)) if x != y)
+            matches.append((rows[i + gap][2], rows[j + gap][2], a[gap], b[gap]))
+    print(width, len(matches), matches)
+PY
+~~~
