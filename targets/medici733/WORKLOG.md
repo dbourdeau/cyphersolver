@@ -150,3 +150,4 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 12 December 2026. Replayed the loan repeat search on the coordinate export as well as the family ledger. The coordinate decisions restore the known v15.1 triple; neither full forms nor bases yield a repeat of four through eight signs in the loan continuation.
 - 12 December 2026. Removed the stale r9.6 coordinate assignment, which counted r9.7's ticks twice. Re-exported 851 classified positions of 1,107 and verified both exact loan triples.
 - 12 December 2026. Checked the fourth through sixth signs of the v15.1 repeat. Fourth signs differ. The r16 and v15 copies share the sixth full form, with the fifth alignment still unresolved.
+- 12 December 2026. Verified that the seven above v15.5 is foreground and distinct from the facing r16.22 seven. The underlying horizontal strokes overlap r16.23 and the full form stays open.

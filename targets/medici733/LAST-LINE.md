@@ -130,3 +130,25 @@ python last_line.py | awk -F '\t' '$3 ~ /^(r8\.(26|27|28|29|30)|r16\.(19|20|21|2
 python inspect_signs.py SCANS fourth.png r8.29 r16.22 v15.4
 python inspect_signs.py SCANS later.png r16.23 r16.24 v15.5 v15.6
 ~~~
+
+### The raised seven at v15.5
+
+In the native verso crop the angular seven spans
+approximately x282–304. It is darker on the verso
+than in the registered recto image. The recto seven
+above r16.22 appears farther right in that registered
+view, near x317–334. They are separate strokes.
+The stacked outline under the verso seven, in
+contrast, overlaps the recto bracket at r16.23.
+The clearest controls for a seven over a single
+horizontal are v13.30 and v14.24. The v15.5 crop
+does not resolve the foreground body well enough
+to match either control or to copy the shape of
+r16.23 into its transcription. Retain the seven
+as an observation and leave the full form open.
+
+To inspect the attribution, take the native verso
+box (224, 1114, 353, 1176) and compare it with the
+same box in the recto registered into verso
+coordinates. The position-based equivalent is
+`python inspect_signs.py SCANS sevens.png --context v15.5 r16.22 r16.23 v13.30 v14.24`.
