@@ -1857,3 +1857,21 @@ the shipowner and the conjectural capacity of fifteen *toneladas*
 remain open.
 [PARES estate catalogue](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/70567)
 · [Published extract and current shelfmark](https://idus.us.es/server/api/core/bitstreams/3635ceaf-5727-406e-92bb-b72e14f2dd5d/content#page=137)
+
+### 2026-12-12 — The route in Jarada's 1525 licence
+
+Ruth Pike, *Aristocrats and Traders*, p. 122 and n. 40, describes
+the 1525 licence as permission to sail from Seville to Cubagua
+without the customary Hispaniola stop. Her references are Enrique
+Otte, *Cedulario de la monarquía española relativo a la isla de
+Cubagua*, vol. I, p. 4, and a Seville notarial record of 4 July 1525,
+**Castellanos (V), book II, f. 524v**. The notarial citation gives
+a place to check for a vessel or master independently of the royal
+licence. Robles Macías also lists the licence in his dissertation
+annex, item 9.2.118, p. 689. The public contents list supplies the
+location of the annex item. Neither manuscript was retrieved.
+The permitted route gives no evidence that the same vessel called
+at Hispaniola or took Castillo to Honduras in 1527.
+[Pike, p. 122 and n. 40](https://www.scribd.com/document/967266998/aristocrats2-3)
+· [Otte edition](https://books.google.com/books?id=bNMpAQAAMAAJ)
+· [Robles Macías, annex contents](https://historiaymapas.wordpress.com/wp-content/uploads/2025/09/juan_vespucci_phd_extendedtoc.pdf#page=7)

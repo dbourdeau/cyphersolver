@@ -76,3 +76,4 @@
 
 - 2026-12-11 — Compared the lieutenant’s scribe’s account of the outward ship with Cereceda’s January and March 1529 descriptions of the gold sample. Two readers checked both printed amounts. The route and carrier are documented, while the 100-peso discrepancy and the identity of Castillo’s chartered ship remain open. [Sources and folios](NOTES.md#who-handled-a-cipher-letter-to-the-king)
 - 2026-12-12 — Located the 1563 estate file for the possible shipowner Hernán Pérez Jarada and checked its shelfmark against a published extract. The extract records Indies remittances but supplies no connection to Castillo's crossing.
+- 2026-12-12 — Verified the permitted route and the 4 July 1525 notarial citation in Pike. The published account establishes an exemption from the Hispaniola stop and gives no link to the 1527 freight.
