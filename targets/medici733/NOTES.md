@@ -242,25 +242,22 @@ python targets/medici733/inspect_signs.py SCANS /tmp/medici-bar-check.jpg \
 python targets/medici733/last_line.py > /tmp/medici-reviewed.tsv
 ~~~
 
-### A cup and raised seven on recto line 14
+### Rechecking the raised marks on recto line 14
 
 **r14.26** has an open rounded cup and a raised mark
 with a transverse head and a short descending stroke.
-The combination matches the cup with a raised seven
-at **r5.19**. The double slant in the registered reverse
-belongs to the ink on the other side. The coordinate
-transcription now classifies **853 of 1,107** positions
-in 97 families.
+It matches the cup with a raised seven at **r5.19**,
+confirming its existing assignment. The dark double
+slant in the registered reverse differs from the
+foreground seven.
 
-The adjacent **r14.25** has a long bar with a central
-descender, but appears to carry two upper horizontals
-where **v15.4** has one. **r14.7** resembles the terminal
-bar and curl at **v5.1**, with a low dot close enough to
-the terminal to leave the modifier in doubt. Both stay
-unclassified.
+**r14.24** resembles a right-terminal bar but the
+lower marks sit beside the terminal rather than
+beneath the middle, as they do at **r15.16**. A faint
+horizontal above the bar is darker on the registered
+reverse. Leave the modifier and the family open.
 
 ~~~sh
 python targets/medici733/inspect_signs.py SCANS /tmp/medici-line14-signs.jpg \
-    r14.26 r5.19 r14.7 v5.1 r14.25 v15.4
-python targets/medici733/last_line.py > /tmp/medici-reviewed.tsv
+    r14.26 r5.19 r14.24 r15.16 r18.14
 ~~~
