@@ -550,3 +550,31 @@ for 1.12, (441, 115)–(493, 171) for 3.12,
 (485, 120)–(537, 176) for 3.13.
 [BnF detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/4743,864,2865,723/max/0/default.jpg)
 · [February gloss](february_gloss.tsv)
+
+## The initial p in protestans and the p in depuis
+
+The sign at 3.18 has a short descending stroke
+with a dark foot turning left. It resembles the
+one before **u i s** in *depuis* in foot line 2.
+Both have a small right loop at the crossing.
+The upper-block **l** at 3.11 has the same
+general top, but its longer descender turns
+right. This explains why the older labels
+grouped the first sign of *protestans* with
+**l**, despite the local resemblance to the
+other **p**.
+
+The two short-tailed signs give independent
+letter contexts for the same proposed value
+within the dispatch. The words on the slip
+support both readings and the surrounding
+letters fit. The comparison applies to this
+form alongside the already published **p**
+forms.
+
+In the 1432 × 361 upper detail compare
+(704, 115)–(759, 179) with (389, 115)–(450, 179).
+The foot-block **p** is at (475, 101)–(529, 151)
+on the 1384 × 286 detail.
+[BnF, upper detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/4743,864,2865,723/max/0/default.jpg)
+· [Foot block](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f40/1314,4912,2769,573/max/0/default.jpg)
