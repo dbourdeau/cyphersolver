@@ -394,3 +394,71 @@ mentioned beforehand, and Leopold could have heard of
 both developments separately before writing on 14 April.
 The dates give a limit on proposed cribs for the opening,
 with no grounds to assign any of the cipher numerals.
+
+## The Polish envoy's business on 8 February 1680
+
+A consultation of the Spanish Council of State dated
+**8 February 1680** survives in **AGS, Estado, legajo
+3937**. The council was considering the Polish envoy
+Koryciński's requests for ecclesiastical revenues in
+Italy and for the inheritance claimed by the Polish
+crown, including the duchy of Bari. The papal nuncio
+had already raised the revenue question in January.
+This is business demonstrably before Charles II on
+the date Leopold names. The citation identifies the
+council consultation, and no link to the acknowledged
+royal letter has been established. The Polish–imperial
+military alliance reported by Borgomanero on 22 April
+1683 is three years later.
+[Council consultation, printed p. 128, nn. 15–17](https://www.rivistamodo.it/wp-content/uploads/2023/10/rivista-MoDo-2023.pdf#page=130)
+· [Bari claim, printed p. 130, nn. 21–22](https://www.rivistamodo.it/wp-content/uploads/2023/10/rivista-MoDo-2023.pdf#page=132)
+· [Borgomanero dispatch, printed p. 131, n. 23](https://www.rivistamodo.it/wp-content/uploads/2023/10/rivista-MoDo-2023.pdf#page=133)
+
+Another event before 8 February was María Luisa de
+Orléans's ceremonial entry into Madrid on 13 January
+1680. It gives a second subject to test after the
+clear *holgado de veer en ella*. These phrases are
+constructed controls and do not quote Charles's letter.
+[Patrimonio Nacional, biography of the queen](https://www.galeriadelascoleccionesreales.es/monarca/maria-luisa-de-orleans/dc8f56d9-492e-96da-163b-bdcfa52b2439)
+
+A fixed letter per cipher group, with homophones
+allowed, gives these minimum conflicts starting
+at the first cipher group. All of the tested
+positions precede the first doubtful numeral.
+
+| Proposed opening | Minimum conflicting positions |
+| --- | ---: |
+| *la entrada de la reina en Madrid* | 3 |
+| *la feliz entrada de la reina* | 3 |
+| *la buena salud de la reina* | 4 |
+| *lo que toca al rey de Polonia* | 4 |
+| *lo que me dice del rey de Polonia* | 6 |
+| *lo que toca a las décimas eclesiásticas* | 7 |
+| *lo que toca al ducado de Bari* | 4 |
+| *la pretensión del rey de Polonia* | 5 |
+
+The direct alignments fail under the model tested.
+The topics remain possible, and the check does not
+cover syllables, nomenclator entries or silent groups.
+
+Replay from this directory.
+
+~~~python
+from collections import Counter, defaultdict
+from pathlib import Path
+from unicodedata import normalize
+
+groups = [g for line in Path("transcription.txt").read_text().splitlines()
+          if line[:1].isdigit() for g in line.partition(":")[2].split()]
+for phrase in (
+    "la entrada de la reina en Madrid", "la feliz entrada de la reina",
+    "la buena salud de la reina", "lo que toca al rey de Polonia",
+    "lo que me dice del rey de Polonia", "lo que toca a las décimas eclesiásticas",
+    "lo que toca al ducado de Bari", "la pretensión del rey de Polonia",
+):
+    letters = [c for c in normalize("NFD", phrase.lower()) if "a" <= c <= "z"]
+    values = defaultdict(Counter)
+    for group, letter in zip(groups[:len(letters)], letters, strict=True):
+        values[group][letter] += 1
+    print(phrase, sum(c.total() - max(c.values()) for c in values.values()))
+~~~

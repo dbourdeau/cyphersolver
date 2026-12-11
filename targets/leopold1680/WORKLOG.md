@@ -37,3 +37,4 @@
 - 2026-12-12 pair comparison: treated the five doubtful groups as wildcards. All rivals to 62 39 have an upper bound of three. The reverse pair can occur once only if the doubtful 104 on line 15 is 62.
 - 2026-12-12 pair comparison: matched three- and four-group windows with all doubtful numerals free. Three extra triples are compatible when lines are joined, but no fourth-group extension survives.
 - 2026-12-12 source comparison: checked the promulgation of the vellón reform and the appointment and publication dates for Medinaceli. Both completed acts postdate the letter Leopold acknowledges.
+- 12 December 2026. Located an 8 February 1680 council consultation on the Polish envoy's business in AGS, Estado 3937. Tested fixed-letter openings based on that topic and the queen's January entry. None fits from group one.
