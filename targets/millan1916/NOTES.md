@@ -1,0 +1,78 @@
+# Agustín Millán and Obregón’s headquarters: three telegrams in the ZFLH table, May 1916
+
+**Read in part.** 3 telegrams of the Millán line, all in one four-row table, ZFLH. 60 of 85 cipher words are read (70.6%); the 25 holes are listed with their blockers under Remaining gaps.
+
+| Telegram | Date | From → to | Cipher words | Holes | Read | English |
+|---|---|---|---:|---:|---:|---|
+| [5758](telegrams/5758/reading.md) | 1916-05-08 | Agustín Millán → Álvaro Obregón | 56 | 20 | 64.3% | [English](telegrams/5758/translation.md) |
+| [5762](telegrams/5762/reading.md) | 1916-05-08 | Álvaro Obregón → Agustín Millán | 21 | 4 | 81.0% | [English](telegrams/5762/translation.md) |
+| [5763](telegrams/5763/reading.md) | 1916-05-08 | Francisco R. Serrano → Jesús M. Garza | 8 | 1 | 87.5% | [English](telegrams/5763/translation.md) |
+
+## What the telegrams say
+
+- **5758** (1916-05-08, Agustín Millán → Álvaro Obregón). Millán disputes assertions by General Pablo [González] about the garrisons. He cites his own six-day inspection, names another officer [surname uncertain], and gives detachments including Topilejo with 150 men and Milpa Alta with [150]. A further list includes San Gregorio, San Mateo Xalpa and [Xochimilco]; several labels and numbers have damaged letters. He says he recently reinforced a detachment with a hundred men [of Supremos Poderes]. He reports a demand for further men at Topilejo and says he lacks them. The held-out sheets continue the same handwritten dispatch.
+- **5762** (1916-05-08, Álvaro Obregón → Agustín Millán). Obregón recalls orders for a garrison at Topilejo and other places in the Federal District. He says González reports the positions are still ungarrisoned and wants them occupied urgently. The cipher gives the danger of an enemy attack, apparently on the columns' rear. The left margin damages the final part. The closing clear instruction explicitly names the Serrano–Sáenz key and directs Millán to Colonel Garza at Hotel Isabel.
+- **5763** (1916-05-08, Francisco R. Serrano → Jesús M. Garza). Serrano tells Garza they are leaving at night. He adds that things look bad, using the idiom color de hormiga. The two letters between the clear Es and noche are defective, so the exact time expression is uncertain. The heading names the Serrano–Sáenz key.
+
+## The key
+
+The four rows begin at signs 01, 27, 53 and 79 and count forward through A–Z, with wraparound, from the letters Z F L H. Fitted to 5758 ff.17–20 and held out on ff.21–23 (155 signs, 0 of 199 shuffles; margin 48.5 nats). The two separate telegrams 5762 and 5763 each returned ZFLH in training-only exhaustive fits (22 and 1 nats ahead of the next row starts) and each reserve scored 0 of 199 shuffles. 00 is the 100th sign.
+
+Method: key recovered from ciphertext-only. The [key](key.tsv) lists all 100 signs; [controls](CONTROLS.md) gives the held-out and planted tests.
+
+## How to read the texts
+
+Each telegram folder has the transcription (`transcription.txt`), the literal output of the table run by run with a word audit (`decryption.tsv`), the Spanish reading (`reading.md`) and an English translation (`translation.md`). In the reading, ⟦ ⟧ encloses what was sent in cipher; the words between the spans were sent in clear. Spaces, accents and punctuation are editorial. Square brackets mark every word that is not the table’s exact output: a slip, a damaged sign, lost letters. In the word audit a bracket gives the literal letters first and the reading after a vertical bar.
+
+Counting: each cipher word counts once. A word split across a page break, a torn edge or the boundary with clear text is one word (in the audit its second part starts with +). Abbreviations whose letters are the table’s output count as read. Each bracketed word is a hole; a bracket covering several words counts that many. Losses whose extent cannot be measured are listed under Remaining gaps and are not counted. `python3 targets/millan1916/replay.py` recomputes every count.
+
+## Related folders
+
+The other telegrams of PRs #1861 and #1883 are in `castro1916` (UTLH), `pablogonzalez1916` (JKGM), `pesqueira1916` (CEED), `trevino1916` (RBHD), `murguia1916` (OHQT), `estrada1916` (RDTU), `villarreal1920` (COEN), `zertuche1920` (DTOR), `carranza1916-fapecft` (BZBK), `gonzalez1916-fapecft` (QJSV). Each folder holds one table.
+
+## Sources and rights
+
+The originals are in the Fondo Álvaro Obregón of the Fideicomiso Archivos Plutarco Elías Calles y Fernando Torreblanca (FAPECFT). The University of New Mexico provides the facsimiles and names FAPECFT as the rights holder, with the digital surrogates under CC BY-NC-ND 4.0. Each reading links its folio; the images are linked, not copied. [UNM collection and rights record](https://econtent.unm.edu/digital/api/singleitem/collection/fapecft/id/504).
+
+## Remaining gaps
+
+- 5758: co, gonzalef (González), f (F…), +erminharpio (…ermín Carpio?), ciexto (ciento), sn (San), sn (San), cimcuent (cincuent…), +a (…a), xocrimilco (Xochimilco), sja (Sta.?), nativhtas (Nativitas), veinjicinco (veinticinco), xochipilc (Xochimilc…), +o (…o), homzres (hombres), dc (de), pnderes (Poderes), gonialez (González), cualks (cuales) - blocker: needs-physical-access; slip with no parallel: every sign is legible and the table gives a wrong letter; only another copy of the telegram (the other office’s copy, not among these scans) could show whose slip it is
+- 5758: p - blocker: illegible; letters lost where the paper is torn, punched or cut on the only copy
+- 5758: cienteutle - blocker: no-key-material; the letters are the table’s output but the name is not identified
+- 5762: pi?e (pide), ?e (de), ?etaguardia (retaguardia) - blocker: illegible; a damaged, faint, overtyped or doubtful sign on the only scan; listed under Transcription doubts where the digit itself is in doubt
+- 5762: ata - blocker: illegible; letters lost where the paper is torn, punched or cut on the only copy
+- 5763: za - blocker: illegible; a damaged, faint, overtyped or doubtful sign on the only scan; listed under Transcription doubts where the digit itself is in doubt
+
+## Escalation
+
+- [x] siblings - compared the other telegrams of the same correspondence in the Obregón papers, documentary duplicates and retransmissions; no second copy of these telegrams was found among the scans.
+- [x] clear-pages - read the clear passages around each cipher run and the archival abstracts for the decipherment of the time; none gives the cipher passages.
+- [x] known-keys - tested the seven previously studied four-row tables and every table of this correspondence on each telegram.
+- [x] print - searched the 1918 *Libro Rojo* (Cándido Aguilar), FRUS 1916, Cyphersolver and GitHub; the full Narváez (2019) and Fabela volumes are not available to us (see Prior-art search).
+- [x] key-rebuild - an exhaustive search of all 456,976 row starts on the training signs; the reserved signs and planted passages tested the result.
+- [x] retry - replayed every run under the table; the transcriptions were checked against the scans, with the doubtful signs listed under Transcription doubts; each remaining hole has the blocker given above.
+
+## Transcription doubts
+
+- ?? (5762, run 2, sign 4) — read: ?; checked: image, decode; the sign remains unresolved.
+- ?1 (5762, run 3, sign 20) — read: ?; checked: image, decode; the sign remains unresolved.
+- ?? (5762, run 4, sign 16) — read: ?; checked: image, decode; the sign remains unresolved.
+
+## Prior-art search
+
+Cyphersolver pull requests in all states were searched for every catalogue number, for the archive, the correspondents and the places; the 1918 *Libro Rojo* was compared passage by passage. No earlier reading of these telegrams was found. Narváez’s *Criptografía diplomática, política y militar en México, 1813–1926* (2019) and the relevant volumes of Fabela’s *Documentos históricos de la Revolución mexicana* have not been checked in full; a matching plaintext there would change the priority of the reading concerned. [Searches and results](PRIOR_ART.md).
+
+## Reproduce
+
+```sh
+python3 targets/millan1916/replay.py
+python3 docs/_replay.py millan1916 --check
+python3 targets/millan1916/verify_controls_1861.py /path/to/gutenberg-files
+python3 targets/millan1916/verify_controls.py /path/to/gutenberg-files
+```
+
+The control scripts need NumPy and the three Project Gutenberg files listed in [sources.tsv](sources.tsv).
+
+## Credit and AI disclosure
+
+Readings, translations and transcriptions by Craig Vander Galien, made with AI tools under his direction: OpenAI Codex (sign transcription, key fitting, readings and translations), Anthropic Claude (checks against the images, the regrouping by key, the hole counts). Responsibility for the readings rests with Craig Vander Galien.
