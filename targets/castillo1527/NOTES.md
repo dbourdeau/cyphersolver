@@ -4662,3 +4662,40 @@ for mask in (pattern, pattern[:5] + pattern[6:]):
         if cost <= 1:
             print(mask, cost, kind, unit, sorted(forms))
 ~~~
+
+### Testing the order of the two signs at the capacity boundary
+
+With the same 137–277 holdout, position 191 has six
+recto and eight verso witnesses for **a**. Position 192
+has five recto and twelve verso witnesses for **e**.
+The signs are written in that order. Reversing just
+those two produces an exact fit for *de quinze a
+toneladas* under both masks. This uses **a** as a
+preposition between a cardinal and its unit. The charter
+comparisons give no example of that construction. With
+the signs in the manuscript's order, the exact trial
+*de quinza e toneladas* still depends on a numeral
+spelling attested in a Catalan comparison and an
+intervening conjunction. Neither the word break nor
+a single adjacent transposition yields an exact fit
+for the ordinary *de quinze toneladas*.
+
+Using `signs` and `outside` from the capacity comparison,
+replay from the target directory:
+
+~~~python
+for face in ("179r", "179v"):
+    words = [w for w in outside
+             if w["from"].startswith(face) and w["to"].startswith(face)]
+    evidence = sign_evidence(signs, words)
+    pattern, _ = pattern_at(signs, evidence, 184, 201)
+    print(face, pattern, evidence[signs[190]], evidence[signs[191]])
+    for trial in ("dequinzetoneladas", "dequinzeatoneladas",
+                  "dequinzeetoneladas", "dequinzaetoneladas"):
+        exact_swaps = [
+            184 + i for i in range(len(pattern) - 1)
+            if distance(pattern[:i] + pattern[i + 1] + pattern[i]
+                        + pattern[i + 2:], trial) == 0
+        ]
+        print(trial, distance(pattern, trial), exact_swaps)
+~~~
