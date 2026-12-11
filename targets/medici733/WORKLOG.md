@@ -144,3 +144,4 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 12 December 2026. Classified the recto downward cup with a rising upright at r5.11 as a singleton after checking the reverse triangle and the horizontal-loop families. Its possible counterpart r2.19 stays open.
 - 12 December 2026. Checked the overlap directly at r2.19 and v2.8. The longer upright belongs to the verso. Provisionally linked the recto's shorter upright and downward bowl to r5.11. The verso sign remains open.
 - 12 December 2026. Compared the surviving v2.8 upright with marked and unmarked right-loop controls, provisionally assigning it to v3.13. Assigned r12.5 to the same family. Retained r17.13 as unresolved.
+- 12 December 2026. Tested repeats touching the newly assigned v2.8 and r12.5 loops. Confirmed one full-form pair and one additional base-only pair. Registered crops reject both possible one-unknown extensions.

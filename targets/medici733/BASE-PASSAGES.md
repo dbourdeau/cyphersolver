@@ -941,3 +941,32 @@ The export classifies 844 of 1,107 positions in 96 families.
 The new pair adds no shared adjacent pair or longer exact
 cross-face sequence. The first 15 signs of the loan
 continuation still have no repeated assigned family.
+
+### Repeats involving the two newly classified right-hand loops
+
+The assignment at r12.5 creates a two-sign repeat at
+**r12.5–6** and **v3.23–24**. The loop at v2.8 adds
+one more two-sign match if only base shapes are used,
+between **r9.7–8** and **v2.7–8**. Neither yields a
+fully classified repeat of three through six signs,
+even when ordinary line breaks are joined.
+
+Allowing one unclassified aligned position produces
+two short candidates. The full-form match at r12.5
+could extend if v3.25 matched r12.7. The registered
+scan shows a closed ring at v3.25 and a bar with a
+downstroke at r12.7. The second candidate, under
+the base-only comparison, would extend the match
+beginning at v2.7 backwards to v2.6 and r9.6. The
+crop shows a squared descending corner at v2.6 and
+a horizontal dipping near the middle at r9.6.
+Neither image check supports the extra position.
+The marks at v3.25 and r9.6 remain unclassified.
+
+Replay the image comparison with
+`python inspect_signs.py /path/to/scans loops.png r12.5 r12.6 r12.7 v3.23 v3.24 v3.25 v2.6 r9.6`.
+For the sequence comparison, use the same sections
+as in the [cross-line loan test](LETTER-TESTS.md#exact-repeats-in-the-loan-continuation).
+Enumerate lengths two through six, keep only matches
+touching r12.5 or v2.8, and compare once with no
+unclassified alignments and once with exactly one.
