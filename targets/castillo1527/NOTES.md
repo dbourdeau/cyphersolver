@@ -2895,3 +2895,30 @@ With the PDF saved as `mena.pdf`, extract the image
 with `pdfimages -f 34 -l 34 -png mena.pdf verso`.
 In Pillow apply `Image.Transpose.ROTATE_90` to
 `verso-000.png` before cropping.
+
+### Passenger and horse charges in a later regional lawsuit
+
+Castillo's 20 May letter describes the 300 pesos as
+passage for himself, his servants and two horses. It
+does not name those servants or itemize the fare.
+In the 1536 proceedings over the detained *San Jorge*,
+one witness gives a horse fare of 200 pesos and a
+Spanish passenger fare of 40 or 50. Another recalls
+250 for a horse and 30 for a Spanish passenger,
+and separately mentions the price paid for two
+places on board. The testimony distinguishes rates
+by passenger and animal and illustrates variation
+between witnesses and transactions. The route in
+that case was toward Peru. Its figures cannot be
+applied to Castillo's earlier regional charter.
+[Castillo, 20 May, fol. 131v](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2046.pdf#page=3)
+· [San Jorge proceedings, f. 35](https://sajurin.enriquebolanos.org/docs/AVB-CS-T5-DOCUMENTO%20313.pdf#page=38)
+· [Second testimony, ff. 47–47v](https://sajurin.enriquebolanos.org/docs/AVB-CS-T5-DOCUMENTO%20313.pdf#page=52)
+
+These are good controls for deciding what each number
+describes. The 300 pesos concern Castillo's travelling
+party. The cipher gives 520 for the vessel charter and
+the printed memorial gives 530 for the agreed sum with
+Hernán Pérez. The surviving statements do not establish
+whether the party's expense was part of either reported
+charter figure.

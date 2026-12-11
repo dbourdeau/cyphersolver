@@ -110,3 +110,4 @@
 - 2026-12-12 — Tested the consequence of the independent verso reader’s stem merger. It forces a conflict between pobló and León, while the distinct shared initial in Granada and gobernador admits g in both words.
 - 2026-12-12 — Extracted the native 200 ppi bitonal image of Mena García’s verso page. The two barred stems differ in the visibility and length of their lower return. The PARES viewer timed out and image 366 remains unchecked.
 - 2026-12-12 — Compared the disputed 15/45 in the second Hernandes with the same eight controls in the native PDF image. The leftward crossbar characteristic of clear 45 is indistinct in the disputed form.
+- 2026-12-12 — Checked the party named in Castillo’s 300-peso passage and compared two testimonies distinguishing horse fares, passenger fares and berth prices in the later San Jorge case. The rates do not establish Castillo’s allocation.
