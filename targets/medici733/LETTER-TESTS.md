@@ -927,3 +927,28 @@ for width in range(7, 10):
                 if all((a[i] == "?") != (b[i] == "?") for i in holes):
                     print(width, left[0], right[0], [(left[i], a[i], right[i], b[i]) for i in holes])
 ~~~
+
+### Where the second recto copy gains a position
+
+The fixed-width comparison also pairs r9.23–29 with r19.6–12.
+It predicts the overbarred seven at r19.11 and the crossed bar
+with a rising terminal hook at r19.12. The image comparison
+supports the first prediction only provisionally. At r19.12
+the upper two strokes are distinct in the native recto and
+the main body overlaps reverse ink. The r9.29 control has no
+upper ticks, consistent with all 16 classified examples of
+that full family.
+
+One position later, **r19.13** is already classified as the
+same crossed bar as **r9.29**. The sequences can therefore
+be compared with a one-position offset after the overbarred
+seven. This alignment treats r19.12 as an extra written
+position in the second copy. Whether it carries a value or
+is silent remains open. The next position at r19.14 cannot
+currently be matched to the barred ring at r9.30.
+[Earlier image comparison](BASE-PASSAGES.md#reading-the-obscured-end-of-the-three-way-passage)
+
+~~~sh
+python last_line.py | awk -F '\t' '$3 ~ /^(r9\.(28|29|30)|r19\.(11|12|13|14))$/ {print $3, $6, $7, $8}'
+python inspect_signs.py SCANS offset.png r9.28 r19.11 r9.29 r19.12 r19.13 r9.30 r19.14
+~~~
