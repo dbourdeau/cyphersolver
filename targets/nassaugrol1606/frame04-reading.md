@@ -807,8 +807,18 @@ provides both controls in the same hand (frame 4
 x=1650–1745, y=1333–1356). The g of *Grol* has a
 top bar and just a right upright. The d of *den*
 has a full upright on either side. The postscript
-cell is closer to the former. The spacing
-also leaves the three cells separate from K.
+cell is closer to the former. The darkest ink is
+on the outline in both exposures. A point for q
+would sit inside the corner, and the faint mark
+near the left end of the top bar is too diffuse
+to count as one. The selected transcription
+contains 24 bare right-hand corners, two with
+unknown point counts and none with a securely
+read point (`┐0`, `┐?`, `┐1` in
+`frame04-samples.tsv`). This set supplies
+comparisons for g, with no clear q from the
+letter for comparison. The spacing also leaves
+the three cells separate from K.
 A longer run follows at x=1726–1851, y=1492–1507.
 Eleven cells fit *vfzvbrechen*, modern *aufzubrechen*
 (“to depart”). The first four cells are `[? ∪0 ∪? [?`
