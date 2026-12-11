@@ -91,6 +91,24 @@ His file `hopken_1735_00110_00112L_bare131.tsv` gives, for 22 spans, the groups,
 - Not done: a revised key file with the split values (his to send, or to be rebuilt here from the gloss), and the image
   comparison.
 
+## Round 37 (10 Dec 2026): the volume paged, image 00171 decoded once
+
+- Paged the 398 images of R0003581 at thumbnail size (Riksarkivet IIIF). Pages with cipher and an interlinear gloss: about
+  53R, 61-64, 90-97, 108, 110-112, 118-119, 122-124, 128-129, 143-146, 164-166, 174-176, 180-189, 192-200, 221, 232-235,
+  269-270, 277-284, 301-302, 314-321, 336-338, 347-355, 363, 383-391. Bare number pages (no gloss): 164-165 in part,
+  170-172, 364-365, 370-373. Thumbnail judgement only, not checked
+  page by page at full size.
+- Image 00171 left page transcribed here before decoding (`r37_2026-12-10/transcription_00171.tsv`, lines L01-L15; the
+  group read 1481 is doubtful), then decoded once with the 5 Dec key unchanged (`decode_00171.py`, output `decode_00171.txt`):
+  160 groups, 157 with a value (98.1%; 1103, 1114, 1545 not in the key); Swedish model z = +4.08, beats 1,000 of 1,000
+  shuffles. It reads as Swedish: "bad oss ... hålla det i största tysthet ... omkullkasta deras mesurer ... få at ingenting
+  skall blifwa utaf".
+- Strict count (`marked_00171L.txt`, `count_00171L.py`): **44 read of 61 total cipher words** (72.1%), 12 probable,
+  5 unread. Most probable words need one of the long fitted values again: 1615 *ssadeurs* standing for *ssa* in *dessa* and
+  *mesurer*, 1559 as a null inside *emellertid*, *ändskaam* in an unclear word twice. This confirms round 31: the long
+  values must be split before bare passages can be counted.
+- Not done: the right page of 00171 and image 00172, the other bare pages (364-365, 370-373).
+
 ## What stays open
 
 See Remaining gaps. A fair test is the next bare passage of the volume (leads id 1770 lists cipher lines at about images 43,
@@ -104,13 +122,19 @@ one key, one folder: merge only if they share a key. They do not, on present evi
 both key tables, 58 agree (his 1000 = k, ours c; 1021 = f, ours fensive). Same code family, different key state, so the
 two folders stay separate. Revisit if a revised key shows the disagreements are fitting errors.
 
+## Transcription doubts
+
+- 00171L (round 37, own transcription): the group read 1481 is doubtful (the third digit is unclear on the scan).
+- The contributor's nine images have not been compared with the scans group by group here.
+
 ## Remaining gaps
 
 - The bare spans of the other six images: decoded, not cut into words (00110-00112L divided by the contributor; recounted round 31: in 9 of 22 spans the reading departs from the frozen key with no mark) - blocker: open-codes
 - The 5 Dec key's long fitted values (1616 rtkiörde, 1249 klago, 1015 ftor ...) need splitting and the bare spans replaying - blocker: not-attempted
 - Image 00170 (3 March 1736): 93 of 101 cipher words read with the frozen key, 6 words each with one code first met there, 2 holes - blocker: open-codes
 - Code values he marks by context only (rare codes shown in brackets in `avkodning_1735_nov17.txt`) - blocker: open-codes
-- The rest of volume I/9/20 (about 390 images, cipher at images 43, 152, 165, 193 and others) - blocker: not-attempted
+- Image 00171 left page (round 37): 44 read of 61 cipher words with the frozen key, 12 probable (long fitted values), 5 unread (3 codes not in the key) - blocker: open-codes
+- The rest of volume I/9/20: paged in round 37 (glossed and bare pages listed there); 00171R, 00172, 00364-365, 00370-373 bare and not transcribed, the glossed pages not used to extend the key - blocker: not-attempted
 - Whether the key of this volume continues into R0003582 (58 of 122 shared groups agree) - blocker: no-key-material
 - Transcription not compared with the images by a person - blocker: needs-physical-access
 
@@ -120,6 +144,7 @@ two folders stay separate. Revisit if a revised key shows the disagreements are 
 - [x] clear pages: the interlinear gloss of 00110-00111 is already used by the contributor's key (471 tokens).
 - [ ] known keys: none found beyond the sibling volumes; no Riksarkivet key volume checked.
 - [x] retry (round 31): the 131 bare tokens of 00110-00112L recounted against the frozen key; departures listed, count not adopted.
+- [x] retry (round 37): image 00171L transcribed and decoded once with the 5 Dec key unchanged, z +4.08, 44 of 61 words strict.
 - [x] retry: fresh held-out decode of image 00170 (3 March 1736) with the 5 Dec key unchanged, 248 of 258 groups valued, beats 1,000 shuffles (round 28).
 
 ## Credits
