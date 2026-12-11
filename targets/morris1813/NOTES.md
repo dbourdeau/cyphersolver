@@ -601,15 +601,19 @@ project's. Andrew Beling's transcription of the sheet and WAINUT's block reversa
   meaning is settled: it is the last entry of the punctuation list on both halves of the code sheet (seen 14 Nov
   2026) and is not counted as a word. The mark itself, a small S-like sign with a second curl, like a section sign,
   cannot be named with certainty on the bitonal film; Weber's print of WE028 was not seen.
-- Words read from context where Morris's group does not give the word (counted as holes) - blocker: open-codes;
-  1569 for United States (the one remaining gap in No. 26; the December clerk glosses a parallel occurrence
-  and [Morris’s clear letter to Erving the day before](beling/letters/1815-01-27_No26/january_checks.md#a-clear-parallel-one-day-earlier)
-  identifies Onís as Spain’s minister to the United States),
-  131 for re (No. 18), 1457, 1040 and 780.400.35 (No. 18), 209.13 and 572.1101 (No. 19), and the inferred words of the PR #200 letters and frame 0039. The
-  1569 for United States (the one remaining gap in No. 26; the December clerk glosses a parallel occurrence),
-  1457 and 780.400.35 (No. 18), 209.13 and 572.1101 (No. 19), and the inferred words of the PR #200 letters and frame 0039. The
-  key sheet is complete for these numbers: they are slips or private usages of the writer, and each needs another
-  occurrence or a clear copy to settle.
+- No. 18: "more" (1457, 112.10), "liberal" and "liberality" (780.400.35 twice, 112.01 and 112.04) - blocker: needs-physical-access;
+  checked 11 Dec 2026 (Escalation, retry and print): 1457 = *mou* in the key and "more" in sense, and Morris writes the same
+  group for "more" again in No. 27 (125.00 and 192.04, "more certain", both copies), and Woolfley's print has "more
+  universal", so the word is supported three ways and is held as a hole only because the group does not spell it
+  (regrading it is a maintainers' decision, not made here). 780.400.35 occurs only in No. 18 (searched every transcription in
+  this folder; no other letter has 780.400), the key sheet has no b-bearing value that is one digit away, and no print
+  quotes the sentence, so only a clear copy (the Historical Society of Pennsylvania copybook below) can settle the group.
+- Other words read from context where Morris's group does not give the word (counted as holes) - blocker: open-codes;
+  1569 for United States (the one remaining gap in No. 26; the December clerk glosses a parallel occurrence and
+  [Morris’s clear letter to Erving the day before](beling/letters/1815-01-27_No26/january_checks.md#a-clear-parallel-one-day-earlier)
+  identifies Onís as Spain’s minister to the United States), 209.13 and 572.1101 (No. 19), and the inferred words of the
+  PR #200 letters and frame 0039. The key sheet is complete for these numbers: they are slips or private usages of the
+  writer, and each needs another occurrence or a clear copy to settle. Still workable in principle; not worked further.
 - No. 27 (24 March 1815): 1466 after “arrangement of” (key *mut*, no gloss in copy C) and 1407[555]^ (C writes “cypher unintelligible”) - blocker: open-codes; the groups are clear in all copies and no key value or one-digit neighbour gives sense. See the [manuscript comparison](beling/letters/1815-03-24/third_copy.md) (further tests: issue #1855).
 - No. 27: the first word after “while”, provisionally “those”, overinked in C and not settled by A/B - blocker: illegible.
 - No. 27: “lose [no] time” has no group in A, B or C (the word is confirmed by Erving's own copy but Morris coded nothing for it), and the coded number 1520 gives “seventeen” where C's clear heading gives No. 27 - blocker: open-codes; both are slips of the encoder and stay holes.
@@ -633,14 +637,17 @@ project's. Andrew Beling's transcription of the sheet and WAINUT's block reversa
   PR #200 the surviving code sheet (M97 roll 13, WE028) is the key
 - [x] print: Manning (1925) vol. 3 searched (nothing); Woolfley (2013) searched in full text on Ebook Central (parts
   of 4 and 11 April 1814 and of Nos. 18, 19 and 24 quoted); *Papers of James Monroe* vol. 7 by Google Books snippets
-  (nothing); two web searches on 12 Nov 2026 (one result reports an annotation in the *Papers of James Madison* that
+  (nothing); a further web search on 11 Dec 2026 for the Inquisition/estancos sentence of No. 18 ("age of toleration and
+  liberality") found no printed text; two web searches on 12 Nov 2026 (one result reports an annotation in the *Papers of James Madison* that
   Erving's letter of 4 December 1814 enclosed a copy and translation of the Cevallos note; the page could not be
   opened). *American State Papers* not read
 - [n/a] key-rebuild: the key is a complete surviving sheet of the code, not a rebuilt table; the open places are
   slips and private usages in the letters, which a rebuild from these texts cannot settle
 - [x] retry: 12 Nov 2026: the two pieces left unread (frames 0115-0116 and 0111) transcribed and decoded; every
   doubtful word of Nos. 18 and 19 regraded against the key values (three more marked as inferred); 593.813 in No. 24
-  compared with 598.813 = Sir in the letter of 24 March 1815
+  compared with 598.813 = Sir in the letter of 24 March 1815; 11 Dec 2026: 1457 and 780.400.35 of No. 18 retried against every other transcription in this
+  folder: 1457 is Morris's usage for "more" (also No. 27, two copies; Woolfley's print agrees), 780.400 occurs nowhere else; both
+  stay holes, with the evidence above
 
 ## Checks not made
 

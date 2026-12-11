@@ -193,6 +193,12 @@
   {
    "date": "2026-12-11",
    "kind": "verification",
+   "what": "Escalation siblings and clear-pages: the six other letters of the series (16240318, 0525, 0810, 0903, 1003a, 1008) read for the word signs; the half-circle recurs only on 25 May 1624, where the chancery copy has dem turggischen khayser; the loop after fr and the Gamma and box signs are in no sibling reading. Facsimiles looked at: 16231223a facs_2 (solid half-disc before the e. May. sign) and 25 May facs_1 (rounded half-disc-like sign, not matched sign for sign). Four more probable words (passages 26, 28, 22, 31) looked at near full size: none settled, none regraded. Counts unchanged (50 probable)",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
    "what": "Write-up round: the 50 words still graded probable located on the GAMS facsimiles by aligning transcription x with the reading and looked at on line strips (Claude, about 0.6 of full size; the seven later words of passage 41 and uber Venedig, in neither transcription, not reached: 41 of the 50 seen). The image supports the reading where the sign is plain (unrichtig, guenstiger in ordinary script, Bethlenisch, sollichs) and leaves the digit-spacing, reversed-C, 9/Lq and k/o distinctions to the sense at that scale; none regraded. The sign after fr and the half-circle word sign of passage 23 seen on facs_2, each used once in this letter, unresolved.",
    "result": "partial",
    "technique": [
@@ -240,14 +246,19 @@
   "notes": "50 words stay graded probable after the image check of issue #1876 (33 in 16231223a, 17 in 16240427 including uber Venedig): read words with a doubt (a choice between the two blind transcriptions, a digit-pair split, an o/l/k form), counted as holes, listed under Transcription doubts in NOTES.md. Looked at on the facsimiles in the write-up round of 11 Dec 2026 and not regraded.",
   "gaps": [
    {
-    "item": "16231223a/23: sign after fr (high loop with dot); large half-circle word sign read as the Sultan",
-    "blocker": "open-codes",
-    "detail": "Single uses; the word sign's value is from the sense only."
+    "item": "16231223a/23: sign after fr (high loop with dot)",
+    "blocker": "too-short",
+    "detail": "Used once in 1,298 words and in none of the six sibling readings; possibly an unenciphered abbreviation."
+   },
+   {
+    "item": "16231223a/23: large half-circle word sign read as the Sultan",
+    "blocker": "too-short",
+    "detail": "Two uses (this letter and 25 May 1624), no key value. The chancery copy of 25 May writes dem turggischen khayser at the sign there, so the person is secured and the exact word (Sultan or Turkish emperor) is open."
    },
    {
     "item": "16240427/1: Gamma-shaped and box-shaped word signs",
-    "blocker": "open-codes",
-    "detail": "A second person at the Porte and a party allied with England; single uses, no decipherment."
+    "blocker": "too-short",
+    "detail": "A second person at the Porte and a party allied with England; one use each, not named in the six sibling readings, no decipherment of the time."
    }
   ],
   "texts": [

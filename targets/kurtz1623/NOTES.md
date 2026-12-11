@@ -119,25 +119,38 @@ sign enlarged one by one, as in issue #1876; at the strip scale they stay open.
 
 ## Remaining gaps
 
-- 16231223a/23: the sign after "fr" and the large half-circle word sign read as "Sultan" (each once in this
-  letter, the word sign from sense; the contributor finds the half-circle again on 25 May 1624) - blocker:
-  open-codes; no decipherment of the time gives them.
-- 16240427/1: a Gamma-shaped and a box-shaped word sign (a person at the Porte; a party allied with
-  England) - blocker: open-codes; single uses, no decipherment.
+- 16231223a/23: the sign after "fr" (a high loop with a dot; "mit fr[?] briefen") - blocker: too-short; used once in the
+  1,298 words, found in none of the six sibling readings, and may be an unenciphered abbreviation.
+- 16231223a/23: the large half-circle word sign, read as "Sultan" - blocker: too-short; two uses (this letter and
+  25 May 1624) and no key value. The edition's chancery copy of 25 May writes "dem türggischen khayser" at the sign
+  there, so the person is secured and only the exact word (Sultan or türkischer Kaiser) is open; whether the sign
+  of 25 May is the same sign rests on the contributor's transcriptions (rounded sign on facs_1 of 25 May seen here, not
+  identified one-to-one).
+- 16240427/1: a Gamma-shaped and a box-shaped word sign (a person at the Porte; a party allied with England) - blocker:
+  too-short; one use each, neither named in the six sibling readings (the sign lists were not compared sign by sign), no
+  decipherment of the time.
 
 The 50 words graded probable are read words with a doubt, not unread text: they are listed under
 Transcription doubts and counted as holes, and both letters are over 95% with them counted so.
 
 Outside this target: the other letters of the series read in the contributor's archive
-(`lesefassung_16240318`, `0525`, `0810`, `0903`, `1003a`, `1008`) are outside catalogue 1227 and not reviewed.
+(`lesefassung_16240318`, `0525`, `0810`, `0903`, `1003a`, `1008`) are outside catalogue 1227 and not reviewed here; they were
+searched for the word signs above on 11 Dec 2026 (Escalation, siblings).
 
 ## Escalation
 
 - [x] siblings: the edition's deciphered Kurtz letters gave and tested the key (12 Dec and 24 Sep 1623), the
   decipherments of 6 and 26 Jan 1624 agree with the content, and 29 Aug 1624 with its chancery copy settled three
-  sign forms (issue #1876). Not yet done: search the other Kurtz letters of the edition for the word signs of
-  passage 23 and 16240427/1.
-- [x] clear-pages: the edition prints the cipher as [chiffre]; no decipherment on the 8 + 3 images.
+  sign forms (issue #1876). Done 11 Dec 2026: the six other letters of the series in the contributor's archive
+  (`lesefassung_16240318`, `0525`, `0810`, `0903`, `1003a`, `1008`) read for the word signs of passage 23 and 16240427/1:
+  the half-circle recurs only in 25 May 1624 (passage 2, "dem [Sultan] zu gratulirn"), where the chancery copy has
+  "dem türggischen khayser"; no sibling reading names a Gamma-shaped or box-shaped sign, or the loop after "fr".
+  The facsimiles were looked at: 16231223a facs_2 shows a solid half-disc before the e. May. sign, as read; on 25 May
+  facs_1 a rounded half-disc-like sign stands in line 3 of passage 2, which fits but was not matched sign for sign.
+  No plaintext for any of the four unread signs was found.
+- [x] clear-pages: the edition prints the cipher as [chiffre]; no decipherment on the 8 + 3 images of the two letters.
+  The chancery copy of 25 May 1624 ("Kanzlei" lines in `lesefassung_16240525.md`) is the only clear page that bears on a
+  sign here (the half-circle, above); the chancery copies of 29 Aug 1624 are those of issue #1876.
 - [x] known-keys: Kurtz's key of 12 Dec 1623 is the key used; the Althan letter of 8 Oct 1624 (kurtzalthan1624)
   is in another cipher.
 - [n/a] print: the regests say "without decipherment" and the edition has none; the HHStA could not be asked
@@ -146,3 +159,7 @@ Outside this target: the other letters of the series read in the contributor's a
 - [x] retry: image check of the probable words: 35 settled in issue #1876 (`image_check_1876.tsv`); the other
   50 looked at in the write-up round of 11 Dec 2026 (Transcription doubts) and left graded probable; they can
   be settled one by one on enlarged signs as in issue #1876.
+  A further look on 11 Dec 2026 at four more words at about full size (verordneten, verschreibung, comandamenten,
+  aigentlichen; 16231223a passages 26, 28, 22, 31): the sign strings are legible and match the reading's letter counts, but the
+  x/y differences are not tied to a sign in the files, so none could be settled and none was regraded. The hook's
+  "85 probable words (40 + 45)" is the contributor's count; the count in force is 50 (33 + 17).

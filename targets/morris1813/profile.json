@@ -1050,6 +1050,12 @@
    "kind": "verification",
    "what": "PR review of #1858 (minimumnz with OpenAI Codex, from issue #1852): No. 18 131 -> 831 (re-presentations) and 1040 -> 1048 (end-eavouring) marked as one-digit repairs; key values and the No. 27 parallels (831.1310 at 192R.00, 1048 in friend at 192R.07) checked; word_share.py reproduces No. 18 303/308 (0.984) and 2,583/2,611 (28 holes) over the thirteen texts; 1457 (more) and 780.400.35 (liberal) stay holes",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "Escalation retry for the No. 18 holes: every transcription in the folder searched for 1457 and 780.400.35; 1457 recurs as more in No. 27 (125.00 and 192.04, both copies) and Woolfley's print has more universal; 780.400 occurs only in No. 18; a web search for the Inquisition/estancos sentence found no printed text. Counts unchanged (2,583 of 2,611, 28 holes)",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -1266,7 +1272,12 @@
     "detail": "its meaning as punctuation is settled: on both halves of the code sheet (NARA M97 roll 13 frames 1056 and 1057, seen 14 Nov 2026) it is the last entry of the list of punctuation marks, and it is not counted as a word. The mark itself, a small S-like sign with a second curl under it, like a section sign, cannot be named with certainty on the bitonal film; Weber's print of WE028 was not seen"
    },
    {
-    "item": "words where Morris's group does not give the word wanted, read from context and counted as holes: 1569 for United States (No. 26), 1457 and 780.400.35 (No. 18), 209.13, 572.1101 (No. 19), and the inferred words of the PR #200 letters and frame 0039",
+    "item": "No. 18: more (1457) and liberal, liberality (780.400.35 twice), counted as holes",
+    "blocker": "needs-physical-access",
+    "detail": "1457 is Morris's usage for more also in No. 27 (two copies) and Woolfley's print has more universal, so the word is supported and held as a hole only because the group does not spell it; 780.400.35 occurs only in No. 18, no printed text found; only a clear copy (HSP Morris copybook) would settle the groups"
+   },
+   {
+   "item": "other words read from context where Morris's group does not give the word wanted, counted as holes: 1569 for United States (No. 26), 209.13, 572.1101 (No. 19), and the inferred words of the PR #200 letters and frame 0039",
     "blocker": "open-codes",
     "detail": "the key sheet is complete for these numbers; they are slips or private usages of the writer, and each needs another occurrence or a clear copy to settle"
    },
