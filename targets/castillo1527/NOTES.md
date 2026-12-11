@@ -4324,3 +4324,49 @@ visible page edge as the immediate cause of the break.
 The encoded letters still read `quelo`. Their grammatical
 continuation and the boundary after **o** remain open.
 [Native plate, PDF p. 34](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=34)
+
+### 12 December 2026 — The price connector without the town report
+
+Withhold both the crossing and freight narrative
+(137–277) and the town report (417–573). At 202–214 the
+remaining recto gives `sorquin?en?os` and the remaining
+verso gives `??rquin?ent??`. The recto still supplies
+four **s** witnesses for the disputed 24. All the
+verso witnesses for its value are in the withheld
+town report. The final **r** of the connector is
+supported on both faces.
+
+| Candidate | Recto edits | Verso edits |
+| --- | ---: | ---: |
+| *por quinientos* | 1 | 0 |
+| *son quinientos* | 1 | 1 |
+| *en quinientos* | 3 | 1 |
+| *a quinientos* | 3 | 2 |
+| *quinientos* | 3 | 3 |
+| *costó quinientos* | 4 | 3 |
+| *que son quinientos* | 4 | 4 |
+| *por precio de quinientos* | 9 | 8 |
+
+Yrolo's later notarial formulary has an explicit
+*por precio de* expression for a sale and separately
+states sea freight by weight. It illustrates why
+a longer price connector belongs among the controls
+and why a freight rate and a complete charter price
+are different quantities. For the contemporary
+Castillo evidence, the retrospective memorial gives
+an agreed sum and his 20 May letter describes the
+expense of his own party. Neither supplies the
+word before *quinientos* in the cipher.
+[Yrolo, pp. 125–126](https://historicas.unam.mx/publicaciones/publicadigital/libros/324/324_04_21_CartaFletamiento.pdf#page=7)
+· [Memorial, PDF p. 1](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2068.pdf#page=1)
+· [Castillo, 20 May, PDF p. 3](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2046.pdf#page=3)
+
+In the upright native recto, the 24 before the price
+has a long low first stroke and a tall crossed second
+stroke. Compare (458, 944, 511, 979) with the 24 at
+r.9.7 (537, 833, 597, 865), using half-open crop boxes.
+The sign before the price retains its 24 label and *por*
+remains conjectural. Replay the earlier freight-price
+comparison with the two exclusions above, span 202–214
+and the candidates in this table.
+[Mena García, PDF p. 33](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
