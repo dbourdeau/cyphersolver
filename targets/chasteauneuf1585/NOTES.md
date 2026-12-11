@@ -318,3 +318,35 @@ Use (510, 0)–(997, 90) for the sequence around
 record of its earlier assignments.
 [BnF, six-line detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/4743,864,2865,723/max/0/default.jpg)
 · [February gloss](february_gloss.tsv)
+
+### Is the final vowel visibly doubled?
+
+There are six entries with paired ticks in the upper
+block. Five align with doubled consonants in the
+contemporary reading. The sixth is the final vowel of
+*asseuré*.
+
+| Position | Letter under the ticks | Comparison word |
+| --- | --- | --- |
+| 1.16 | s | *asseuré* |
+| 1.20 | e | *asseuré* |
+| 4.5 | n | *donnent* |
+| 4.10 | c | *occasion* |
+| 5.2 | l | *veullent* |
+| 5.8 | n | *donner* |
+
+At 1.20 the ticks are close and parallel, just above
+the bar of the **e** sign. At 1.16 the pair is slightly
+more open and sits above the s-shaped strokes. The
+paired marks are present at both locations. The usual
+doubling interpretation yields literal `asseuree`
+after the preceding **u/v** comparison. The slip gives
+*asseuré*. Keep the extra vowel visible in the literal
+comparison and the slip spelling in the French reading.
+
+The two adjacent sets of ticks can be inspected at
+(646, 4)–(908, 69) on the 1432 × 361 detail. To count
+the six occurrences, search for the double-prime
+character `″` in the sign labels of `ciphertext.tsv`.
+[BnF, six-line detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/4743,864,2865,723/max/0/default.jpg)
+· [Earlier alignment](../../research/dudout_2026-11-17_chasteauneuf2842/ALIGNMENT.md)
