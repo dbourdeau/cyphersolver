@@ -1,5 +1,7 @@
 # Hautefort to Villeroy, Grenoble, March 1584 — BnF fr. 15567 ff. 158-161 (catalogue 2839) and fr. 15568 ff. 207-209 (2841)
 
+The [complete French and English edition of Hautefort’s letter to Villeroy](f207-209/README.md) covers all 136 lines of Français 15568, ff. 207r–209v (#2841). Independent AI review found 896 unmarked words in 972 minimum positions. The document is read in part. The figures below also cover separate letters and earlier stages of work.
+
 Status: in progress
 
 **Read in part** (16 Nov 2026). Reading review of ff. 161r, 160v and 207v: integration review of PR #711 (AI agent for the
@@ -212,7 +214,7 @@ On [f. 208r](f208r/README.md) Lesdiguières says he could accept nothing without
 ## Remaining gaps
 
 - ff. 158v-161v of the first hand, beyond the measured lines (f. 158r ll. 21-24, f. 160r cipher, f. 160v l. 16-end, f. 161r l. 15-end, f. 161v) - blocker: not-attempted; untranscribed or transcribed once, workable with the present key
-- ff. 207r-209r of the second hand beyond f. 207v ll. 1-11 - blocker: not-attempted; ff. 207r and 208r now have two transcriptions (Claude Fable 5.2 for Brice Dudout; Larry Beck with ChatGPT, PR #1015), f. 207v ll. 12-25 now collated against Beck from independent image readings, ff. 207r, 208r, 208v and 209r independently collated throughout against Fable’s earlier rows; neither key is frozen and tested on these pages beyond f. 207v ll. 1-11, so a checked transcription and reading are workable
+- ff. 207r–209v have a continuous reading. Six gaps and 70 conjectural words remain, including the interruption after Monsieur de on f. 207v.5–6. [Edition and remaining gaps](f207-209/README.md)
 - f. 209v now has a nine-line transcription in the project’s notation. Code 13 and the sign after *avons* remain open. See [the edition and controls](f209v/README.md).
 - ff. 158-161: one letter or two (f. 160r opens with its own salutation, f. 159v carries an address) - blocker: not-attempted; to be settled on the images and the clear passages
 - The contemporary interlined glosses on ff. 158, 160, 161 (masked in the measured portions) - blocker: not-attempted; to be transcribed, they are partial plaintext for the key

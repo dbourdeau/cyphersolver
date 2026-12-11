@@ -60,7 +60,7 @@
    },
    "transcription": {
     "by": "llm from images",
-    "source": "ff. 207r, 208r, 208v, 209r: Claude Fable 5.2 (API run for Brice Dudout, 16 Nov 2026), one pass from Gallica crops (f207-209/transcription_fable.txt, sign codes f207-209/GLYPHS-hand2.md); f. 207v ll. 1-11: Claude (Opus 5.5), two passes after the key was frozen (f207v/). The nine closing rows on f. 209v, previously reported by impossiblebearclaw, are now in f209v/lines.tsv (minimumnz with OpenAI Codex, 11 Dec 2026). A collation of independent image readings for all 25 lines of f. 208v is in f208v/lines.tsv. The 25 rows on f. 209r were independently collated in f209r/lines.tsv. The 26 rows on f. 207r are collated in f207r/lines.tsv. On f. 207v ll. 12–25, new image readings are collated in f207v/lines.tsv against Beck’s rows. On f. 208r, all 26 rows were collated with both earlier transcriptions in f208r/lines.tsv.",
+    "source": "ff. 207r, 208r, 208v, 209r: Claude Fable 5.2 (API run for Brice Dudout, 16 Nov 2026), one pass from Gallica crops (f207-209/transcription_fable.txt, sign codes f207-209/GLYPHS-hand2.md); f. 207v ll. 1-11: Claude (Opus 5.5), two passes after the key was frozen (f207v/). The nine closing rows on f. 209v, previously reported by impossiblebearclaw, are now in f209v/lines.tsv (minimumnz with OpenAI Codex, 11 Dec 2026). A collation of independent image readings for all 25 lines of f. 208v is in f208v/lines.tsv. The 25 rows on f. 209r were independently collated in f209r/lines.tsv. The 26 rows on f. 207r are collated in f207r/lines.tsv. On f. 207v ll. 12–25, new image readings are collated in f207v/lines.tsv against Beck’s rows. On f. 208r, all 26 rows were collated with both earlier transcriptions in f208r/lines.tsv. A further collation of f. 207v ll. 1–11 records the clear Je vous diray and intervening unassigned signs. The six lines.tsv files cover all 136 lines in manuscript order.",
     "image_quality": "good",
     "notes": "f. 207v was kept blind (never sent to Fable) and measured once. The training transcription is a single LLM pass (≈ 3,000 signs, 67 doubtful readings listed by the model)."
    }
@@ -272,7 +272,7 @@
    "matched control"
   ],
   "provenance": "contributed",
-  "notes": "Brice Dudout's session (Claude), 16-17 Nov 2026. Status: in progress. Reading reviews of ff. 161r, 160v and 207v by the integration review of PR #711 (AI agent, 27 Nov 2026; grade B), replacing the contributor's own; no person has checked the work. Blind tests: B 0.519 vs 0.246 (contributor's earlier thresholds 0.40/+0.20), C 0.787 vs 0.505 (pre-registered test failed), D not measurable (287 signs), H (second hand, f. 207v) 0.879 vs 0.536 (passed). Strict read shares (sure words): 0.711, 0.649, 0.712. The freeze order rests on file times in the contributor's folder (protocol/README.md): by the contributor's record. Both transcription passes of each portion are by the same agent. Images: Source gallica.bnf.fr / BnF. ff. 207r, 208r-209r are training material (single LLM pass), read only in Fable's unvalidated draft.",
+  "notes": "Brice Dudout's session (Claude), 16-17 Nov 2026. Status: in progress. Reading reviews of ff. 161r, 160v and 207v by the integration review of PR #711 (AI agent, 27 Nov 2026; grade B), replacing the contributor's own; no person has checked the work. Blind tests: B 0.519 vs 0.246 (contributor's earlier thresholds 0.40/+0.20), C 0.787 vs 0.505 (pre-registered test failed), D not measurable (287 signs), H (second hand, f. 207v) 0.879 vs 0.536 (passed). Strict read shares (sure words): 0.711, 0.649, 0.712. The freeze order rests on file times in the contributor's folder (protocol/README.md): by the contributor's record. Both transcription passes of each portion are by the same agent. Images: Source gallica.bnf.fr / BnF. ff. 207r, 208r-209r are training material (single LLM pass), read only in Fable's unvalidated draft. The six-page document fr15568-f207-209 has a continuous French and English edition in f207-209. Its strict unmarked share is 896/972 minimum word positions (92.2%); this figure applies to that document alone.",
   "texts": [
    {
     "doc": "f158-161",
@@ -322,6 +322,38 @@
    },
    {
     "doc": "fr15568-f207-209",
+    "label": "Hautefort to Villeroy, fr. 15568 ff. 207r–209v, continuous six-page edition",
+    "transcription": [
+     "f207r/lines.tsv",
+     "f207v/lines.tsv",
+     "f208r/lines.tsv",
+     "f208v/lines.tsv",
+     "f209r/lines.tsv",
+     "f209v/lines.tsv"
+    ],
+    "decryption": [
+     "f207r/decryption.tsv",
+     "f207v/decryption.tsv",
+     "f208r/decryption.tsv",
+     "f208v/decryption.tsv",
+     "f209r/decryption.tsv",
+     "f209v/decryption.tsv"
+    ],
+    "reading": "f207-209/reading_fr.txt",
+    "translation": "f207-209/reading_en.txt",
+    "summary": "Calignon reports the duke of Savoy’s offer to Lesdiguières and the warning sent to the king of Navarre. Hautefort assesses what he heard and the risk to France if the young prince falls.",
+    "language": "fr",
+    "state": "read in part",
+    "read_share": 0.922,
+    "reading_review": {
+     "grade": "B",
+     "by": "Independent OpenAI Codex reviewer",
+     "date": "2026-12-11",
+     "note": "All five overlaps occur once and in sequence: l’ébat, [?entendre], avés, ci-devant and plus. The corrected punctuation at avés entendus d’iceluy joins the participle and the following finite verb. The English distinguishes Lesdiguières deciding from Alexandre continuing his offer, and sets the writer’s personal inference apart from Calignon’s report. One subject, company possession and personal names stay unstated where the French is implicit. The six gaps count one minimum position each; these include the clear phrase on 207v within an undeciphered interruption and the unidentified groups after particulièrement on 208v. Exclude cancelled material and the documentary apparatus. No assumption about how long the opaque groups are or which are nulls is necessary for this count. The 50,000 écus and the offered command are statements in the letter, independently unverified as actual events."
+    }
+   },
+   {
+    "doc": "fr15568-f207-209",
     "label": "fr. 15568 f. 207r, opening 26 lines, 1584",
     "transcription": [
      "f207r/lines.tsv"
@@ -344,7 +376,7 @@
    },
    {
     "doc": "fr15568-f207-209",
-    "label": "fr. 15568 f. 207v, lines 12–25, 1584 (second hand)",
+    "label": "fr. 15568 f. 207v, all 25 lines, 1584",
     "transcription": [
      "f207v/lines.tsv"
     ],
@@ -356,12 +388,12 @@
     "language": "fr",
     "summary": "Alexandre offers Lesdiguières a cavalry or infantry command or the means to make war on his own. The looped lambda in guerre and guerres helps identify rr in five further words.",
     "state": "read in part",
-    "read_share": 0.922,
+    "read_share": 0.897,
     "reading_review": {
      "grade": "B",
      "by": "Independent OpenAI Codex reviewer",
      "date": "2026-12-11",
-     "note": "F. 207v, lines 12–25 only. Checked all fourteen source lines in view 216 left, the start of 208r, the frozen strings and both editions as sentences. The employment, carte blanche, cavalry, infantry and alternative of separate war are legible. The two local guerre(s) forms and s’arresta and erreur on adjacent folios distinguish rr from u in conditional forms; the latter alone are ambiguous. The closed loop is visible in all seven rr.tsv positions. The seven marked positions are pouvoit, parmi, dicte, dict, et, mieulx and entendre; the last is a damaged cross-folio join with tendre on 208r. The final sign on line 23 is uncrossed q and yields t, leaving mieulx an emendation. 1 = b in baileroit and bien is supported by both contexts and by other words in the same hand. The revised English places both marked expansions of said with their nouns and renders pour suivre une fortune as fit to pursue his fortune. The report records an offer, with no claim that its terms were independently confirmed."
+     "note": "The English follows the meeting, stay and offer of service. The encrypted devers Monsieur de leads into the three legible words Je vous diray and exceptional signs of unknown extent and function. The nine sign groups after particulièrement elsewhere are structurally different. The distinctive hooked double-shaft at 207v.6.3 also follows Monsieur de on 207r.13, but its value remains open. The comparison behind esquartés, the dotted or crossed form before -ux in eux, the initial of Alexandre, the medial sign of préfaces and the two uses of 15 on l.10 are marked. The last entendre has a clipped sign at the gutter and depends on tendre on the next recto. The full-page count includes both boundary words once, excluding the three clear words quoted in the apparatus."
     }
    },
    {
@@ -520,7 +552,7 @@
     "role": "transcription",
     "date": "2026-12-11",
     "source": "f209v/README.md",
-    "note": "With OpenAI Codex, reconciled f. 209v transcription and bilingual edition, checking the earlier reading of impossiblebearclaw. Comparisons for gamma, K, Lv, 32 and the identification of Alexandre. Also collated ff. 208v and 209r and compared the hooked c/cc and proposed p with earlier leaves. Collated the opening recto, identified Romolon with modern Remollon and joined the last word ébat across ff. 207r–v. Collated f. 207v ll. 12–25 and checked the rr sign across the letter, confirming impossiblebearclaw’s closing conditional. New edition of f. 208r with comparison of three possible plural endings and the identification of Captain Beauregard."
+    "note": "With OpenAI Codex, reconciled f. 209v transcription and bilingual edition, checking the earlier reading of impossiblebearclaw. Comparisons for gamma, K, Lv, 32 and the identification of Alexandre. Also collated ff. 208v and 209r and compared the hooked c/cc and proposed p with earlier leaves. Collated the opening recto, identified Romolon with modern Remollon and joined the last word ébat across ff. 207r–v. Collated f. 207v ll. 12–25 and checked the rr sign across the letter, confirming impossiblebearclaw’s closing conditional. New edition of f. 208r with comparison of three possible plural endings and the identification of Captain Beauregard. Extended f. 207v through the clear interruption and joined all six folio editions with a separate full-letter review."
    },
    {
     "who": "beck",
