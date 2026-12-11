@@ -1771,3 +1771,27 @@ The shipowner's identity and the difference between the cipher's
 [1525 licence in the PARES index](https://pares.mcu.es/ParesBusquedas20/catalogo/find?archivo=10&idAut=104421&idFF=0&idLP=338&nomAut=Perlas&tipoAsocAut=1)
 · [Justicia 715 inventory](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=975426)
 · [Otte inventory, printed p. 78](https://helvia.uco.es/xmlui/bitstream/handle/10396/31946/LACUEVA_Inventario%20FDEO_2009_COMPLETO.pdf?isAllowed=y&sequence=1#page=80)
+
+### Ibarra's salary advance and other passage charges in the Santo Domingo audit
+
+Rodríguez Morel's edition identifies the Pasamonte audit as **AGI,
+Contaduría 1050, no. 2**. At f. 541, printed pp. 273–274, the
+17 November 1526 payment to Domingo de Ibarra was **96 pesos,
+2 tomines and 6 granos of gold**, equivalent in the entry to
+43,333 maravedís. It was one third of his annual salary, made
+available to continue his journey under the 28 July royal order.
+The published disbursements from that entry through the March
+entries on ff. 546–546v give no matching payment to Hernán Pérez
+or surety for Castillo's crossing.
+
+The same audit shows how a passage charge was itemized when the
+treasury paid the shipmaster. A 14 June 1527 entry at f. 549 pays
+Andrés de Juárez for six friars' passage and food from Castile to
+Santo Domingo and includes a component for freight and other
+charges. On 29 August 1528 the audit records a separate payment
+to Juárez for freight on one *tonelada* of flour carried in two
+*pipas*. These entries attest the words *flete* and *tonelada* in
+the same treasury's records. The unit in the flour entry
+describes cargo and supplies no capacity for Castillo's vessel.
+[Rodríguez Morel, vol. II, Ibarra entry](https://www.academia.edu/44376075/TOMO_II_Cuentas_de_las_cajas_Reales_26_octubre_de#:~:text=a%20Domingo%20de%20Ibarra)
+· [Juárez cargo entry](https://www.academia.edu/44376075/TOMO_II_Cuentas_de_las_cajas_Reales_26_octubre_de#:~:text=flete%20de%20una%20tonelada)
