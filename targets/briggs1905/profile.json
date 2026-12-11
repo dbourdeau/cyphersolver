@@ -32,9 +32,9 @@
    },
    "transcription": {
     "by": "llm from images",
-    "source": "Youngwoo Yoon with OpenAI ChatGPT (GPT-6), from the HCPortal picture and address scans (issue #1737); a second AI reading compared by the contributor; not checked against the scan here (api.hcportal.eu refused by this session's network proxy)",
+    "source": "Youngwoo Yoon with OpenAI ChatGPT (GPT-6), from the HCPortal picture and address scans (issue #1737); a second AI reading compared by the contributor; compared with the scan (HCPortal media 3336) on 11 Dec 2026, issue #1878 (Craig Vander Galien) and the review round: all ten lines agree",
     "image_quality": "unknown",
-    "notes": "Ten lines, eight right of the photograph and two below; spacing, capitals and punctuation normalised by the contributor. The 6 of 6h292 (line 8) is faint under the watermark; a closing flourish is not transcribed."
+    "notes": "Ten lines, eight right of the photograph and two below; spacing, capitals and punctuation normalised by the contributor. The 6 of 6h292 (line 8) is partly under the HCPortal stamp and visible on the scan (closed bowl, rising stroke); a closing flourish is not transcribed (not readable as cipher)."
    }
   }
  ],
@@ -72,7 +72,7 @@
    "images"
   ],
   "attack": "ciphertext-only",
-  "human_role": "Youngwoo Yoon chose catalogue 5317, directed ChatGPT on the scans and posted transcription, key, reading and a Python check (issue #1737). The review here replayed the key on his transcription; it could not open the scans.",
+  "human_role": "Youngwoo Yoon chose catalogue 5317, directed ChatGPT on the scans and posted transcription, key, reading and a Python check (issue #1737). The review of 10 Dec replayed the key on his transcription but could not open the scans; Craig Vander Galien compared the transcription with the scan (issue #1878, 11 Dec 2026).",
   "tools": [
    "word-pattern solve (contributor)",
    "Python pattern check against Norvig count_1w.txt (contributor)",
@@ -123,6 +123,12 @@
    "kind": "reading",
    "what": "Read as English: Pearl and the writer arrived, showers all afternoon, hope the rain spared the hay, see you Monday. 33 of 34 cipher words read; 'there' (line 8) a hole.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "Transcription compared with the scan, HCPortal media 3336 (issue #1878, Craig Vander Galien; review round 11 Dec 2026): all ten lines agree; the 6 of 6h292 (line 8) is visible under the stamp, so 'there' is sure; the F of F457d has its crossbar; the closing flourish is not readable as cipher. 34 of 34 cipher words read.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -133,26 +139,16 @@
   "contribution": [
    "none"
   ],
-  "fraction_read": 0.971,
+  "fraction_read": 1.0,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "reading.md: 34 cipher words in the contributor's transcription, 33 read with nothing supplied, 1 hole ('there', line 8, on a faint 6); the closing flourish not counted.",
+  "fraction_read_source": "reading.md: 34 cipher words in the contributor's transcription, compared with the scan (issue #1878), 34 read with nothing supplied; the closing flourish not counted.",
   "verification": [
    "key confirms"
   ],
   "provenance": "contributed",
-  "notes": "Status in progress: the transcription is the contributor's AI-assisted one and was not compared with the scan here (host refused by this session's network proxy, not an outside blocker). The key was fitted to the card it reads; it replays exactly.",
+  "notes": "The transcription is the contributor's AI-assisted one; it was compared with the scan on 11 Dec 2026 (issue #1878) and all ten lines agree. The key was fitted to the card it reads; it replays exactly.",
   "gaps": [
-   {
-    "item": "the transcription against the scan (HCPortal media 3336 and 3337)",
-    "blocker": "workable",
-    "detail": "api.hcportal.eu is refused by this session's network proxy"
-   },
-   {
-    "item": "the 6 of 6h292, line 8 ('there' or 'here')",
-    "blocker": "illegible",
-    "detail": "a faint stroke under the watermark; counted as a hole"
-   },
    {
     "item": "the flourish after 'With love'",
     "blocker": "illegible",
@@ -165,6 +161,13 @@
     "role": "solution",
     "date": "2026-12-10",
     "note": "issue #1737: transcription, key and reading, with OpenAI ChatGPT (GPT-6)"
+   },
+   {
+    "who": "vandergalien",
+    "role": "verification",
+    "date": "2026-12-11",
+    "note": "Compared the transcription with the scan (issue #1878)",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1878"
    }
   ],
   "key_file": "key.json",
@@ -186,11 +189,11 @@
      "grade": "A",
      "by": "Claude (round-34 maintainers' review agent)",
      "date": "2026-12-10",
-     "note": "Read decryption.txt (replay of key.json on the contributor's transcription) as sentences: plain, coherent English throughout; one word ('there') rests on a faint digit. The reading was checked against the filed transcription only, not against the scan."
+     "note": "Read decryption.txt (replay of key.json on the contributor's transcription) as sentences: plain, coherent English throughout; one word ('there') rests on a faint digit. The reading was checked against the filed transcription only, not against the scan; the transcription was compared with the scan on 11 Dec 2026 (issue #1878) and agrees, the faint 6 included."
     },
-    "read_share": 0.971,
+    "read_share": 1.0,
     "cipher_words": 34,
-    "holes": 1,
+    "holes": 0,
     "state": "read"
    }
   ]
