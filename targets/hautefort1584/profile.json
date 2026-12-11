@@ -60,7 +60,7 @@
    },
    "transcription": {
     "by": "llm from images",
-    "source": "ff. 207r, 208r, 208v, 209r: Claude Fable 5.2 (API run for Brice Dudout, 16 Nov 2026), one pass from Gallica crops (f207-209/transcription_fable.txt, sign codes f207-209/GLYPHS-hand2.md); f. 207v ll. 1-11: Claude (Opus 5.5), two passes after the key was frozen (f207v/). The nine closing rows on f. 209v, previously reported by impossiblebearclaw, are now in f209v/lines.tsv (minimumnz with OpenAI Codex, 11 Dec 2026). An independent image collation for the excerpt on f. 208v ll. 6–15 is in f208v/lines.tsv.",
+    "source": "ff. 207r, 208r, 208v, 209r: Claude Fable 5.2 (API run for Brice Dudout, 16 Nov 2026), one pass from Gallica crops (f207-209/transcription_fable.txt, sign codes f207-209/GLYPHS-hand2.md); f. 207v ll. 1-11: Claude (Opus 5.5), two passes after the key was frozen (f207v/). The nine closing rows on f. 209v, previously reported by impossiblebearclaw, are now in f209v/lines.tsv (minimumnz with OpenAI Codex, 11 Dec 2026). A collation of independent image readings for all 25 lines of f. 208v is in f208v/lines.tsv.",
     "image_quality": "good",
     "notes": "f. 207v was kept blind (never sent to Fable) and measured once. The training transcription is a single LLM pass (≈ 3,000 signs, 67 doubtful readings listed by the model)."
    }
@@ -322,7 +322,7 @@
    },
    {
     "doc": "fr15568-f207-209",
-    "label": "fr. 15568 f. 208v ll. 6–15, meeting with Maugiron, 1584",
+    "label": "fr. 15568 f. 208v, 25 cipher lines, 1584",
     "transcription": [
      "f208v/lines.tsv"
     ],
@@ -331,15 +331,15 @@
     ],
     "reading": "f208v/reading_fr.txt",
     "translation": "f208v/reading_en.txt",
-    "summary": "Hautefort tells Villeroy why his letter sheds little light on the report. Lesdiguières spoke only in general terms at a meeting to settle a quarrel.",
+    "summary": "Hautefort distinguishes the kings of Navarre and France. He explains why he hesitated to report what Lesdiguières said while they were settling a quarrel.",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.873,
+    "read_share": 0.902,
     "reading_review": {
      "grade": "B",
      "by": "OpenAI Codex, independent reading reviewer",
      "date": "2026-12-11",
-     "note": "I read the French and English of Français 15568 f. 208v lines 6–15 against the frozen-key rows and the manuscript (Gallica view 217, left), including the portions of words carried across the printed line boundaries. This excerpt starts and ends within the leaf. The writer tells Villeroy that the information does not follow from his letter, then recalls what Lesdiguières told him and Maugiron when they went to settle a quarrel. The names and the sequence of events make sense. For 16 = re I checked the figures in f. 207r.15 tres gra|nde importance, f. 208v.7 ne resulte il pas, f. 208v.25 [obtempe]rer and f. 209r.13 -istre de la ruine. Beck already assigned the value on f. 207r and previously read much of f. 208v, with a lacuna for the negative verb. Issue #1162 independently reports six occurrences in the letter but does not locate them or print this excerpt. The initial glyph of the destination ending in -eniere is unresolved. Other conjectures include qu’en, a, m’en, apoincter, toucha and mais. I count 62 of 71 French word positions unmarked (87.3%), counting each hyphenated form as one. Several bracketed words are recoverable in sense. Grade B, read in part, for the extent of normalization required by the mechanical output. Independent AI reading review."
+     "note": "Independent reading review of a supplied bilingual edition. All 25 lines compared with the left half of the scan. The supplied sign rows were available during the review. The narrative, speakers as reported, and sequence of actions read coherently. The name or meaning of the meeting place, the exact form of several words, and one internal passage remain uncertain. The English preserves the uncertainty. I count 166 of 183 printed French words unmarked, including the two words that cross folio boundaries. Including one minimum unread position for the unresolved stretch gives at most 166/184 (90.2%). The percentage is lower if the stretch stands for more than one French word. Its true extent is unknown. The fork and reversing S-shaped tail of 208v.18.23 match 209r.18.5. The two groups read a[fork]endu and raba[fork]e. Atendu after advis and rabate before rien give mutually supporting t readings. The exact plaintext spelling remains editorial. The contrasting long-bowled signs under f in feniere, fere and fort have a different tail. The English preserves the distinction between people reported to be involved and evidence that they participated."
     }
    },
    {
