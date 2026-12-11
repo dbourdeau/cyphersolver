@@ -1566,3 +1566,27 @@ python inspect_signs.py SCANS cup-marks.png r1.18 v6.20 r19.27
 python inspect_signs.py SCANS cup-flanks.png --context \
     r1.19 r1.20 r1.21 v6.21 v6.22 v6.23
 ~~~
+
+### Two-upright candidates in the loan passage
+
+Compare v13.11, v13.23 and v15.15 with the baseline
+crossed by two uprights at r10.19 and v5.20. At
+v13.11 the bars on the two faces sit at different
+heights, but their uprights overlap. The lower dot
+is darker on the recto. At v13.23 both the pair of
+uprights and a nearby low dot coincide with dark
+recto ink. At v15.15 the long bar and the left
+upright are prominent on both faces, while the
+close right-hand strokes descend noticeably on the
+verso. They give no secure counterpart to the
+longer uprights above the baseline at v5.20. The
+variant with a cap at r1.20 also has a clearly
+rising oblique that cannot be traced at v15.15.
+Keep all three positions unresolved. The reverse
+comparison leaves a candidate outline at each
+position without establishing its full sign family.
+
+~~~sh
+python inspect_signs.py SCANS loan-uprights.png \
+    v13.11 v13.23 v15.15 r10.19 v5.20 r1.8 r1.20
+~~~
