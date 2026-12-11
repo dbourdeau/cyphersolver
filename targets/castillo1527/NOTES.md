@@ -8601,3 +8601,25 @@ Insert the following inside the face loop.
                     print(face, value, omitted, best, rivals)
         print(face, value, counts)
 ~~~
+
+### Which readings separate the remaining dates
+
+Restoring either word type from each of the three verso holdouts
+recovers a distinguishing letter under the same date spellings.
+
+| Rival | First restored word and sign value | Second restored word and sign value |
+| --- | --- | --- |
+| 5 January | *a*, v.2.12 and v.12.17, gives **a** at r.4.12 | *allí*, v.1.14, also gives **a** at r.4.12 |
+| 7 March | *causa*, v.12.18, gives **c** at r.4.7 | *con*, v.2.2, gives **n** at r.4.6 |
+| 13 March | *con*, v.2.2, gives **n** at r.4.6 | *provincia*, v.3.12, gives **i** at r.4.5 |
+
+The recto training set independently supplies **i** from *quisiese*
+(r.8.5), **n** from *navío* (r.6.9), and **a** from five other tokens.
+The **c** assignment at r.4.7 has one witness in the verso training
+set and none in the recto set. Even with that assignment omitted,
+the verso **n** from *con* separates *cinco* from *siete*.
+
+To reproduce, run the preceding full-clause comparison with each
+pair and then each of its component word types withheld. Use
+`normalize` on the printed word types, including *provincia*
+(`prouincia` in the normalized comparison).

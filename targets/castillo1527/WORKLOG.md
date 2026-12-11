@@ -302,3 +302,8 @@
 - 2026-12-12 — Scored landing day and month separately after withholding one or two words per face. The recto stays unique throughout; three verso pairs introduce ties without displacing 5 March.
 
 - 2026-12-12 — Rescored the full landing clause under all single and double holdouts with the month-sign value unknown and fixed to d. The recto remains unique and the same three verso ties reduce to one rival date each.
+
+Traced the three full-clause date ties to the manuscript sign positions
+used by the training words. Each tie requires losing both word types.
+The recto supplies separate witnesses for the decisive **i**, **n**
+and **a**. See the date witness table in NOTES.md.
