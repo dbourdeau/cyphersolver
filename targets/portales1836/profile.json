@@ -156,6 +156,13 @@
     "date": "2026-12-10",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1793",
     "note": "Craig Vander Galien, with OpenAI Codex for the solve and Anthropic Claude for the review."
+   },
+   {
+    "who": "farina-vicuna",
+    "role": "prior solution",
+    "date": "2007",
+    "source": "Diego Portales, Epistolario 1833-1837, ed. Carmen Fariña Vicuña (2007), no. 573, ending p. 661",
+    "note": "Printed ciphertext and deciphered text; found 10 Dec 2026 after the key was recovered; snippets used for three word choices (words.tsv). The 2001 printing (La inteligencia militar en Chile) has no credit yet: its author is not named in NOTES."
    }
   ],
   "key_file": "key.tsv",
@@ -173,7 +180,15 @@
     "holes": 14,
     "read_share": 0.974122,
     "summary": "Portales warns Lavalle of jealousies in Ecuador and fears that the sitting leader may receive aid against the former president. He discusses military alliance, neutrality and access to Ecuadorian ports.",
-    "note": "The read share includes seven words whose spelling is exact under one doubtful sign. NOTES.md identifies each editorial repair."
+    "note": "The read share includes seven words whose spelling is exact under one doubtful sign. NOTES.md identifies each editorial repair.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #1825 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-11",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Read reading_es.md as sentences against translation_en.md: continuous, coherent Spanish diplomatic prose on pages 1-6, with 14 one-letter repairs (all in NOTES Remaining gaps) and 7 doubtful signs, none blocking the sense. verify.py rerun on an LF checkout: 2,736 signs, 541 words = 520 exact + 7 doubtful-sign + 14 holes; held-out pages 4-6 give 147 (normalized key) / 165 (historical key) / 166 (settled) of 173; 52 collation rows. Page 1 of the Navy archive PDF checked against transcription.tsv lines 1.1-1.9; pages 2-6 not rechecked on the image. Printed editions (2007, 2001) seen by the contributor only as snippets and used for three word choices, disclosed in words.tsv."
+    }
    }
   ]
  }
