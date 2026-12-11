@@ -1,0 +1,25 @@
+{
+  "name": "piasecki1771_4980_to_4938_v1",
+  "version": 1,
+  "target": "piasecki1771",
+  "training_document": "aplodz-4980",
+  "holdout_document": "aplodz-4938",
+  "cipher_type": "cardan-grille-20x20-3pass",
+  "grille": "grille_4980_v1.json",
+  "key": "key_4980_v1.tsv",
+  "holdout": "holdout_4938_v1.tsv",
+  "lexicon": "lexicon_v1.txt",
+  "manifest": "MANIFEST_v1.sha256",
+  "result": "RESULT_v1.json",
+  "timestamp": {
+    "rfc3161": "MANIFEST_v1.sha256.tsr"
+  },
+  "lm_name": "pl-1790",
+  "lm_order": 5,
+  "metric": "pl1790_o5_logprob_per_char",
+  "threshold": -3.15,
+  "margin": 0.1,
+  "controls": 9999,
+  "seed": 20261210,
+  "layer1_pre_holdout_tsr": "PRE_HOLDOUT_SHA256SUMS.txt.tsr"
+}
