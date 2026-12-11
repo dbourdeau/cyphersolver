@@ -1185,3 +1185,48 @@ for size in range(3, 7):
                             if a + size <= b)
     print(size, len(hits))
 ~~~
+
+### Letting doubtful numerals match any value after omissions
+
+Repeat the five-group search with doubtful numerals free.
+There is still no unedited five-group repeat. The sole
+one-omission match uses only certain numerals, and no two
+omissions in the same span produce a match. Allowing one
+omission in each span gives one additional alignment:
+
+| Start | Written groups | Omit |
+| --- | --- | --- |
+| L18:2 | 129 104 52 62 39 89 | 52 |
+| L18:11 | 129 104 62 39 60 120? | 60 |
+
+This preserves four groups of the known L18 match and
+depends on reading **120?** at L19:2 as **89**. The
+[closing crop](../../docs/leopold1680_close.jpg) shows an
+initial upstroke and final oval at that location, supporting
+the existing doubtful three-digit reading over an assignment
+based solely on the alignment. Keep **120?** in the transcription.
+
+~~~python
+from itertools import combinations
+from check_candidates import read_groups
+
+rows = read_groups()
+values = [None if doubtful else value for _, _, value, doubtful in rows]
+
+def candidates(size):
+    for start in range(len(values) - size + 1):
+        block = values[start:start + size]
+        for omitted in combinations(range(1, size - 1), size - 5):
+            retained = [v for i, v in enumerate(block) if i not in omitted]
+            yield start, omitted, retained
+
+for first, second in ((5, 5), (5, 6), (6, 5), (5, 7), (7, 5), (6, 6)):
+    right = list(candidates(second))
+    for i, a, left_values in candidates(first):
+        for j, b, right_values in right:
+            if i + first <= j and all(
+                x == y or x is None or y is None
+                for x, y in zip(left_values, right_values)
+            ):
+                print(rows[i][:2], rows[j][:2], a, b, left_values, right_values)
+~~~
