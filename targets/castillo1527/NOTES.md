@@ -6468,3 +6468,24 @@ outside-trained masks at 205–231. The corresponding
 costs for 520 and 530 are zero and three. The order
 provides no new evidence of the amount paid for passage.
 [Payment order, ff. 104v–105, PDF pp. 174–175](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=174)
+
+### Ampudia's receipt and the listed departure testimony
+
+Ampudia's signed inventory survives in the printed audit.
+He received the listed Nicaragua treasury books and papers
+from Cereceda at **León on 19 January 1529**, after
+Castillo's accounts had been taken. Pedrarias ordered the
+transfer before **Bernardino de Valderrama**, the clerk of
+the audit. This is the actual delivery cited by the later
+defense.
+[Receipt, ff. 117–117v, PDF p. 188](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=188)
+
+One inventory entry describes a certified copy of Cereceda's
+appointment with two sheets inside containing testimony of the
+day he departed Castile. The inventory does not transcribe or
+date that testimony. A separate entry lists Diego Álvarez
+Osorio's certified departure testimony from Sanlúcar. These
+are distinct people and instruments. The Cereceda item gives
+a precise record to seek for the outward leg. Castillo's
+landing and the charge for the subsequent crossing remain open.
+[Inventory, f. 111v, PDF p. 182](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=182)

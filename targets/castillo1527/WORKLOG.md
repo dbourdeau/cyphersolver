@@ -190,3 +190,5 @@
 - 2026-12-12 — Identified Saldaña and Ruano as the authorized deputies and distinguished Ruano’s 1530 receipt for a copy of royal debts from the unresolved 1527 transfer.
 
 - 2026-12-12 — Distinguished the Nicaragua book transfer from the planned Trujillo recovery and tested the 527-peso salary entry as a local compound-number control.
+
+- 2026-12-12 — Located Ampudia’s signed 19 January 1529 receipt and the inventory entry for testimony of Cereceda’s departure from Castile.
