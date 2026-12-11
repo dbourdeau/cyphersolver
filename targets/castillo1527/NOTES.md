@@ -4965,3 +4965,29 @@ the date ranking to the unknown key value.
 To replay, import `ascii_lowercase` from `string` in the
 joint check and use `for value in ascii_lowercase:` and
 `for cape in ("honduras",):`.
+
+#### Treating one or both dark crossings as extra ink
+
+Repeat the joint check with *Honduras*, removing the cape
+crossing, the month crossing, or both before scoring. The
+remaining unknowns still match one letter each. This is a
+test of tokenization, since the manuscript shows neither
+crossing as a clear cancellation.
+
+| Removed position | 5 March edits | 5 May edits |
+| --- | ---: | ---: |
+| Neither, with both values unresolved | 1 | 2 |
+| Cape only | 2 | 3 |
+| Month only | 2 | 2 |
+| Both | 3 | 3 |
+
+No other numbered date ties for first in any of these four
+trials. Omitting the month crossing weakens the cipher’s
+preference for March. The Trujillo appearance on 20 March
+still excludes the tied May date. These tests do not supply
+a new sign value or establish that the writer omitted a letter.
+
+To replay the joint check, replace the shared-value loop
+with `for cape_sign, month_sign in (("?", "?"), ("", "?"), ("?", ""), ("", "")):`.
+Use `mask = f"?on{cape_sign}usa??n?in?odemar{month_sign}o"`
+and limit the cape list to *Honduras*.
