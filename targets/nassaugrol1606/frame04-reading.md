@@ -587,3 +587,17 @@ matter should arise that you would be reluctant to take
 on without my prior knowledge”. The short run before
 *ohn mein* is still open, and the exact historical
 spelling of *ereugnen* is provisional.
+
+The cluster just before clear *ohn mein* (frame 4
+x=1300–1360, y=1214–1243) begins with a closed box,
+then a small group of detached marks and two larger
+signs. The first of the latter opens to the right and
+contains a dark point. The last has a strong upper
+bar and an uncertain lower stroke. One possibility is
+the abbreviated address *E. L. L.* (“Your Dilections”),
+with the closed box for e and both later signs intended
+as l. Compare the clear abbreviation earlier in this
+sentence group at x≈1674, y≈1143. The detached
+marks and the shape of the last sign keep this
+expansion tentative. The cluster remains outside
+the alphabetic replay.
