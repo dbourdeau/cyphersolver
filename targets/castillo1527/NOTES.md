@@ -1908,3 +1908,38 @@ for position in (488, 491, 492):
     print([w["reading"] for w in recto
            if sign in signs[int(w["first"]) - 1:int(w["last"])]])
 ```
+
+### Two cape references checked with each face separately
+
+With both cape names and the landing date withheld, the 66 remaining accepted recto words and the 47 accepted verso words each give `?on?usa?` for the first cape reference at 52–59. Its only resolved mismatch with *Honduras* is at 57, where the sign reads s. That value has seven recto witnesses and three verso witnesses. Resolving the shared `dark4` mark at 55 would therefore leave a separate mismatch.
+
+The later reference at 321–328 gives `honduras` from the recto and `hondu?as` from the verso. Its r has two recto witnesses outside the withheld passages. The two-place comparison supports *Honduras* as the contextual identification of the first cape while preserving the differences in the written signs.
+
+From `targets/castillo1527`:
+
+```python
+from capacity_check import pattern_at, sign_evidence
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv")
+         for s in row["reviewed_groups"].split()]
+omitted = ((52, 59), (60, 73), (321, 328))
+for face in ("179r.", "179v."):
+    training = [
+        w for w in rows("word_alignment.tsv")
+        if w["status"] == "read" and w["from"].startswith(face)
+        and all(int(w["last"]) < lo or int(w["first"]) > hi
+                for lo, hi in omitted)
+    ]
+    key = sign_evidence(signs, training)
+    print(face, len(training), pattern_at(signs, key, 52, 59),
+          pattern_at(signs, key, 321, 328))
+```
+
+### Colour comparison of the s/r discrepancy in the first cape name
+
+On the 566 × 796 embedded colour recto, crop x=438–532, y=212–239 (origin at upper left). The disputed mark at r.3.18 is the crossed form between `30` and the final S-shaped mark. It has a short, nearly horizontal top stroke and two diverging lower strokes. The r of the later *Honduras* (x=85–310, y=642–674) instead uses a curved head above a separate 3-like lower stroke. The r of *mar?o* immediately before the disputed `dark4` has that same latter construction (x=360–435, y=238–265).
+
+The shape comparison supports retaining `chi` at r.3.18, in agreement with the ten accepted s witnesses across the two faces. The contextual *Honduras* in the first cape reference still needs an editorial correction at this position.
+
+[Colour recto, exhibition catalogue PDF p. 60](https://www.archivonacional.go.cr/web/educativo/catalogo_pacifico.pdf#page=60)
