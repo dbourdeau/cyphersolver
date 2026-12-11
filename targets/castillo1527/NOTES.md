@@ -8352,3 +8352,32 @@ for corpus in ("Golden Age", "regional"):
         print(corpus, right, sorted(results, reverse=True))
 PY
 ~~~
+
+### The native 2 forms in cabo and the vessel noun
+
+Compare r.3.9 (position 48) with r.10.16
+(position 179). Each has a long upper sweep
+to the right, a diagonal folded back to the
+left, and a shorter stroke returning to the
+right below. In the first *cabo* the lower
+stroke is heavier and nearly level. In the
+vessel word it bends downward at the tip.
+Both forms are open and distinct from the
+crossed loop immediately before the first
+example. The native comparison supports
+retaining their shared `2` sign class.
+
+The first *cabo* supplies the only accepted
+**b** for that class. The second *cabo* uses
+`22` and cannot serve as another witness for
+this sign. Since the first *cabo* is itself
+recovered partly from context when held out,
+the preference for *barco* over *cargo*
+remains conditional on that reading.
+
+In the upright 1100 × 1700 native recto,
+crop (500, 597, 690, 652) for r.3.9 and
+(823, 864, 985, 918) for r.10.16. The forms
+are at approximately x622–645 and x909–937
+respectively.
+[Mena García, printed p. 251, PDF p. 33](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
