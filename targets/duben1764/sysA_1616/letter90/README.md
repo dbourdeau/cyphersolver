@@ -108,3 +108,13 @@ For these lines use x=3510–6480 and y=2480–2590, 2650–2760, 2820–2950 an
 - **90R12 g18 = 373.** The last sign is the scribe’s open 3. Both keys give *is*, at the line break in *réalis|er*.
 - **90R13 g5 = 667.** The last digit has a short head and slanting stem. Both keys give *vo* here. It is followed by 344 and 399 in *voilà*.
 - **90R14 g15 = 649.** The last digit descends below the neighboring 4; compare final 9 in 419 and 399 on the same line. Both keys give *ur* here, completing the middle of *malheureuse* under C02.
+
+### Last three lines of 90R
+
+Crop x=3500–6480 with y=3150–3290, 3330–3460 and 3500–3650 for lines 15–17 respectively.
+
+- **90R15 g20 = 449 (n).** The terminal digit has a fine rounded head and a descending tail. Both keys give 449 as witnessed N, giving *n'est* across the line break with Kvant's values for 549 and 263. D's 447 needs its alphabetical conjecture for N.
+- **90R16 g6 = 431 (ment).** The middle figure opens on the left with two rounded strokes. Both keys give *ment*, completing *assurément* after 131 586 555.
+- **90R16 g10 = 278 (fa).** The final figure shows a knotted upper and lower stroke, like the 8 ending 528 farther right. C02 gives *fa* for both candidates; Kvant gives *fa* for 278. This supports *faute* with 660 and 243.
+- **90R16 g14 = 403 (les).** The final digit opens to the left above a rounded lower stroke. Both keys read *les*. Group 70 still precedes it and has no value in either key.
+- **90R17 g10 = 367.** The thin final head and descending oblique stroke match the 7 in 17 immediately to the left. The TSV gives C02's *rets*. Kvant's *intere* yields *s'intéresser* in this line with 579 17 before and 583 552 after.
