@@ -363,6 +363,15 @@
       ],
       "what": "PR #1773 (gokalpselamet, with Claude Code): the 1894 printed System A codebook located in the Ottoman Archives, BOA A.}d.. 1074 (40 images, viewed online, not shareable); the 26 groups of HPBK 772 checked against its şems column: 21 of 23 valued groups agree; 77629 مرقوم and 44229 بودفعه fill two holes; 2639 narrowed to 36392 اطاعت / 36439 اعانه; 45664 is تأمين, not تاسيس; 63336 is شقاوت مكرره (شقى = 63338); 55469 is دردست اجرا. Brice Dudout's pre-registered run of the cited entries on 563/569: 19/77 and 16/77 groups covered, all already valued; Edition 2 not covered. Not yet moved into key.tsv or the readings.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "key from source",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Follow-up to PR #1773 (gokalpselamet): the printed codebook values moved into key.tsv and the readings: E1_77629 مرقوم and E1_44229 بودفعه (772 L04), E1_45664 تامين for تاسيس (772 L06, 563 L03 and L05, 569 L05). 772 goes from 14/17 to 16/17 and the folder from 377/533 to 379/533. 63336 and 55469 are left as doubts against the book.",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -376,9 +385,9 @@
       "transcription"
     ],
     "fraction_read_method": "measured",
-    "fraction_read_source": "Round-31 split (one key, one folder): the twelve sheets 325/474 (word count on reading.md via replay.json, #1521 basis) plus the System A sheets moved in from mabeyn1902 and mabeyn1898, counted on sheets_550_595_772/reading.md by cipher words inside the brackets: HPBK 550 19/21, HPBK 595 19/21 (each 2 holes, read by the short-text floor), HPBK 772 14/17 (3 holes). Together 377/533 = 0.7073. 595 is the same telegram as 600 (in the twelve), copied separately with two encipherer slips; it is counted as its own document. Earlier: Word-level count on reading.md via replay.json (#1521 basis): 474 cipher words (325 exact, 149 holes = 45 unread + 104 no-value) -> 325/474 = 0.6857 (denominator shifted from #1521's 496 to 474 as anchored grammatical suffixes and Page-16 spelled-out letters merged onto host words). Raw code-group coverage in word_audit.tsv is 442/591 (74.8%; bare 660/563/569: 80/217). docs/_replay.py --check reproduces the reading (0 silent, 0 dropped).",
+    "fraction_read_source": "Round-31 split (one key, one folder): the twelve sheets 325/474 (word count on reading.md via replay.json, #1521 basis) plus the System A sheets moved in from mabeyn1902 and mabeyn1898, counted on sheets_550_595_772/reading.md by cipher words inside the brackets: HPBK 550 19/21, HPBK 595 19/21 (each 2 holes, read by the short-text floor), HPBK 772 16/17 (1 hole; 14/17 before the printed codebook values were applied, 11 Dec 2026). Together 379/533 = 0.7111. 595 is the same telegram as 600 (in the twelve), copied separately with two encipherer slips; it is counted as its own document. Earlier: Word-level count on reading.md via replay.json (#1521 basis): 474 cipher words (325 exact, 149 holes = 45 unread + 104 no-value) -> 325/474 = 0.6857 (denominator shifted from #1521's 496 to 474 as anchored grammatical suffixes and Page-16 spelled-out letters merged onto host words). Raw code-group coverage in word_audit.tsv is 442/591 (74.8%; bare 660/563/569: 80/217). docs/_replay.py --check reproduces the reading (0 silent, 0 dropped).",
     "fraction_read_unit": "words",
-    "fraction_read": 0.7073,
+    "fraction_read": 0.7111,
     "verification": [
       "statistical test"
     ],
@@ -433,6 +442,20 @@
         "date": "2026-12-10",
         "covers": "HPBK 772; System A Edition 1",
         "note": "PR #1773: located the printed 1894 codebook BOA A.}d.. 1074 and checked HPBK 772 against it, with Claude Code."
+      },
+      {
+        "who": "selamet",
+        "role": "key corrected",
+        "date": "2026-12-11",
+        "covers": "HPBK 772, 563, 569; System A Edition 1",
+        "note": "PR #1812: moved the printed-codebook values 77629 مرقوم, 44229 بودفعه into key.tsv and corrected 45664 تاسيس to تامين (BOA A.}d.. 1074), with Claude Code."
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "date": "1894",
+        "covers": "HPBK 772, 563, 569 (codes 77629, 44229, 45664)",
+        "note": "Printed System A codebook BOA A.}d.. 1074, şems column, read online by gokalpselamet; images not shareable."
       }
     ],
     "key_file": [
@@ -528,16 +551,16 @@
         "language": "ota",
         "cipher_markup": "⟦⟧",
         "cipher_words": 17,
-        "holes": 3,
-        "read_share": 0.8235,
+        "holes": 1,
+        "read_share": 0.9412,
         "summary": "Yildiz Palace cipher telegram of 18 December 1898 ordering the arrest of a notorious rebel who refused submission in Yemen and the restoration of provincial security and order.",
         "reading_review": {
           "grade": "B",
-          "by": "maintainer review, round 28 (AI agent, for the maintainers); not a person",
-          "date": "2026-12-09",
+          "by": "PR review of #1812 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-11",
           "reader_kind": "model",
           "independent": true,
-          "note": "Read reading.md HPBK 772 against adjacent_plaintext_727.md: follows the fair copy (the rebel refuses obedience, his arrest by force, security in the province), three open groups (the 4-digit 2639 and the two words at the illegible spot in 727). 8 of the 26 groups were fitted on 727 alone, so the agreement is by construction. Scans not viewed. Moved to mabeyn1901 (System A) in the round-31 split; reading unchanged."
+          "note": "Re-read reading.md HPBK 772 after the printed-codebook values (BOA A.}d.. 1074, read by gokalpselamet; not checkable by others): L04-L05 now construe as kuvve-i cebriye istimaliyle merkumun bu defa elde edilmesi, and L06 tamamiyle takrir ve temin kilinmasi, following the fair copy 727 in sense. One hole left (2639, itaatden in 727): 16 of 17 cipher words, read in part. 63336 is read as 63338 (shaki) against the book's entry; a second look at its last digit is still owed. verify_sheets.py and docs/_replay.py --check rerun and pass. Scans not viewed. Earlier review: round 28 (three open groups)."
         }
       }
     ],
@@ -556,9 +579,9 @@
         "detail": "no gloss or clear copy beside them, mainly on bare Edition 1 sheets 660, 563, 569"
       },
       {
-        "item": "7 codes open in key.tsv (3 open_conflict + 4 sibling open)",
+        "item": "5 codes open in key.tsv (3 open_conflict + 2 Edition 2 open)",
         "blocker": "open-codes",
-        "detail": "conflicting glosses or unconfirmed sibling 727/772 cursive groups; codes_open.open = 149 + 7 = 156 (#1521 convention)"
+        "detail": "conflicting glosses or unconfirmed sibling 727/772 cursive groups; 149 hole groups + 5 open key codes; codes_open 160 open of 675, 154 open tokens (replay: 154 open-code units), after E1_77629 and E1_44229 were valued from BOA A.}d.. 1074 on 11 Dec 2026"
       },
       {
         "item": "HPBK 660, 563, 569 bare Edition 1 sheets",
@@ -581,20 +604,15 @@
         "detail": "genuine 4-digit group in ink (1-digit drop corresponding to itaat in HPBK 727)"
       },
       {
-        "item": "HPBK 772 L04 g3 & g5 (E1_77629, E1_44229)",
+        "item": "printed codebook BOA A.}d.. 1074: values not yet applied",
         "blocker": "workable",
-        "detail": "20x zoom on HPBK 727 L02 confirms the cursive phrase between استعماليله and الده is not securely legible; kept open rather than guessed; round 36: the printed codebook BOA A.}d.. 1074 gives 77629 مرقوم and 44229 بودفعه (gokalpselamet, PR #1773), not yet applied"
-      },
-      {
-        "item": "printed codebook BOA A.}d.. 1074 not yet applied",
-        "blocker": "workable",
-        "detail": "round 36: 77629, 44229 and the correction 45664 = تأمين (563, 569, 772) wait to be moved into key.tsv and the readings; the remaining Edition 1 codes of 563, 569, 660 could be looked up by someone with BOA online access"
+        "detail": "applied 11 Dec 2026: 77629 مرقوم, 44229 بودفعه and 45664 = تامين (563, 569, 772). Still open: 63336 (شقاوت مكرره in the book; 772 L01 reads شقى only as 63338), 55469 (دردست اجرا in the book, دردست in key.tsv from 727), and the remaining Edition 1 codes of 563, 569 and 660, which only someone with BOA online access can look up"
       }
     ],
     "codes_open": {
-      "open": 162,
+      "open": 160,
       "total": 675,
-      "tokens_open": 156
+      "tokens_open": 154
     },
     "parts": [
       {
@@ -623,8 +641,16 @@
         "records": "HPBK 772 aligned to contemporary fair copy HPBK 727",
         "method": "read from existing decipherment",
         "extent": "partial",
-        "basis": "23/26 groups (14/17 cipher words = 0.8235) decoded deterministically (7 pre-existing/refined including E1_14788=ي, 8 cross-confirmed on HPBK 563/569, 8 fitted solely from HPBK 727); 3 groups stay open (2639, E1_77629, E1_44229)."
+        "basis": "23/26 groups (14/17 cipher words = 0.8235) decoded deterministically (7 pre-existing/refined including E1_14788=ي, 8 cross-confirmed on HPBK 563/569, 8 fitted solely from HPBK 727); 3 groups stay open (2639, E1_77629, E1_44229). 11 Dec 2026: E1_77629 and E1_44229 are now valued from the printed codebook BOA A.}d.. 1074 (next part), and E1_45664 was corrected there from تاسيس to تامين; 2639 stays open."
+      },
+      {
+        "label": "HPBK 772 L04 g3 & g5, L06 g4; HPBK 563 L03, L05; HPBK 569 L05 (System A Ed.1, printed codebook values)",
+        "records": "the şems column of the printed 1894 codebook BOA A.}d.. 1074 (entries 77/629, 44/229, 45/664)",
+        "method": "read with known key",
+        "extent": "partial",
+        "basis": "3 codes taken from the printed codebook (gokalpselamet, PRs #1773 and follow-up): E1_77629 مرقوم and E1_44229 بودفعه fill the two holes of 772 L04; E1_45664 تامين (تأمين) replaces تاسيس in 772 L06, 563 L03 and L05, and 569 L05. Read in BOA's online catalogue; the images may not be shared."
       }
-    ]
+    ],
+    "key_evidence": "The printed 1894 System A codebook, BOA A.}d.. 1074 (Ottoman State Archives, Mektubi Kalemi şifre miftahı, 40 images viewed online by gokalpselamet; not shareable). Its şems entries agree with the four codes this folder took from the clerk's glosses (63338, 15119, 15117, 45665) and give 77629 مرقوم, 44229 بودفعه and 45664 تأمين (PR #1773 and its follow-up). Brice Dudout's pre-registered run of the 33 cited entries on 563 and 569 found them consistent with the folder's values."
   }
 }
