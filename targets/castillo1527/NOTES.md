@@ -5767,3 +5767,30 @@ for face in ("179r", "179v"):
             if cost <= 1:
                 print(cost, day, month)
 ~~~
+
+### Applying the sailing window to the reduced date masks
+
+Apply the documentary bounds to the preceding comparison:
+Ibarra was paid to continue his journey in Santo Domingo
+on **17 November 1526**, and both officials took office at
+Trujillo on **20 March 1527**. Keep both endpoints as
+conservative limits. This gives 124 dates across the two
+years. The cipher does not spell out a year at this spot.
+
+With the bounds applied, the recto has no one-edit
+alternative to 5 March. The verso has three: **5 January,
+11 March, and 15 March 1527**. A 5 January arrival would
+put Salcedo's departure around 5 November if Castillo's
+*dos meses* were exact. Salcedo's dispatch from Trujillo
+on **31 December 1526** places him there much later, and
+his Chequilta dispatch also recalls writing from Trujillo
+in January. That chronology makes the January alternative
+hard to reconcile with Castillo's account. The March
+alternatives remain chronologically possible.
+[Ibarra payment, Santo Domingo ledger, f. 541](https://www.academia.edu/44376075/TOMO_II_Cuentas_de_las_cajas_Reales_26_octubre_de#:~:text=a%20Domingo%20de%20Ibarra)
+· [Trujillo appointments, ff. 129–129v](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=199)
+· [Salcedo, December dispatch](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2030.pdf)
+· [Salcedo, February dispatch](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2031.pdf)
+
+Replay the preceding date enumeration for 1526 and
+1527, retaining only dates within the inclusive bounds.
