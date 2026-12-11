@@ -725,3 +725,16 @@ context for illness in the postscript. It gives no
 basis for naming an individual in the cipher passage.
 
 [Wagenaar, chapter XXVIII, pp. 219–220](https://www.dbnl.org/tekst/wage004vade09_01/wage004vade09_01_0060.php)
+
+On the right half of this line, another isolated K
+precedes three cells at frame 4 x=1688–1717,
+y=1491–1505. The lower grid yields `{gq}ie`.
+A longer run follows, beginning with an open-right
+cell and two open-top cells at x=1726–1758,
+y=1492–1505. These give `{blv}ff`, consistent with
+*vff* (“up” or “on”). Some of the following
+outlines resemble *brechen*, which would give
+the idiom *vffbrechen* (“depart”), but the boundary
+between the groups and several intervening outlines
+remain unclear. Only the two short sequences enter
+the replay.
