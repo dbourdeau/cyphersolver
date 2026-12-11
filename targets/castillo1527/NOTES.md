@@ -10016,3 +10016,36 @@ for face in ("179r", "179v"):
     print(face, pattern_at(signs, evidence, 46, 51),
           pattern_at(signs, evidence, 315, 320))
 ~~~
+
+### Complementary evidence from the two causa groups
+
+Withhold both instances of *causa*. Other words on
+each face separately give `ca?sa` for the recto
+occurrence and `?ausa` for the verso occurrence.
+The two instances share no cipher sign at the same
+letter position. If the two spans are taken to be
+the same word, the masks combine to give *causa*
+without assuming a value for either disputed sign.
+
+The proposed day still gives `?in?o` when both
+*causa* tokens are withheld. Restoring the verso
+token as *causa* supplies the fourth letter of
+`?inco` through `closedEight`. This link depends on
+the repeated-word interpretation. The first letter
+of the day remains independently unvalued.
+
+~~~python
+from capacity_check import normalize, pattern_at, sign_evidence
+from replay import rows
+
+signs = [s for r in rows("decipherment.tsv") for s in r["reviewed_groups"].split()]
+for face in ("179r", "179v"):
+    source = [
+        w for w in rows("word_alignment.tsv")
+        if w["from"].startswith(face) and w["to"].startswith(face)
+        and normalize(w["reading"]) != "causa"
+    ]
+    evidence = sign_evidence(signs, source)
+    for a, b in ((90, 94), (575, 579), (62, 66)):
+        print(face, a, pattern_at(signs, evidence, a, b))
+~~~
