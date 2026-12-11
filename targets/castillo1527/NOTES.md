@@ -6752,3 +6752,39 @@ margins[closest] += 1
 if len(closest) > 1:
     print(face, omitted, mask, closest)
 ~~~
+
+### Connector after the unnamed informants
+
+Withhold the whole town report at 417–573 and take values
+from each face separately. The span 517–531 gives
+`personaseomo?os` from the recto and `per?onase?m??os`
+from the verso. Between *personas* and *los*, the reading
+*como* costs one edit on each face. *E como* ties when
+one missing letter is allowed. *Que* costs four on the
+recto and two on the verso. *De que* has those same
+costs, while *commo* and *de como* cost two on both.
+
+In the recto mask, *como* requires changing the first
+letter of `eomo` from **e** to **c**. With *e como*,
+the written **e** is retained and **c** must be supplied
+after it. Both interpretations therefore need a **c**
+value that the span itself does not furnish. The shorter
+connector fits the report syntax discussed above.
+The full-span comparison leaves it conjectural and
+shows that one edit alone cannot distinguish these readings.
+
+~~~python
+from capacity_check import distance, normalize, pattern_at, sign_evidence
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+for face in ("179r", "179v"):
+    source = [w for w in rows("word_alignment.tsv")
+              if w["from"].startswith(face) and w["to"].startswith(face)
+              and (int(w["last"]) < 417 or int(w["first"]) > 573)]
+    mask, _ = pattern_at(signs, sign_evidence(signs, source), 517, 531)
+    print(face, mask)
+    for word in ("como", "commo", "que", "de como", "de que", "como que", "e como", "porque", ""):
+        phrase = normalize("".join(f"personas {word} los".split()))
+        print(word, distance(mask, phrase))
+~~~
