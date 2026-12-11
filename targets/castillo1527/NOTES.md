@@ -4765,3 +4765,27 @@ the cipher sign at r.11.10 unassigned.
 
 Replay the edition-wide count with `pdftotext -layout` on
 document 838 and `rg -oi '\bquin[zcçs]e\b' accounts.txt | sort | uniq -c`.
+
+### The native bitmap of the two dark crossings
+
+The colour-plate comparison above preserves a shared
+`dark4` label for the first cape name and the month.
+On the native bitonal plate both forms have a tall stem
+and a lower diagonal. At the left of the date sign the
+ink encloses a four-pixel white area even when diagonally
+touching white pixels are considered connected. At the
+cape sign a one-pixel interior area appears only when
+connectivity is restricted to edges. The native plate
+therefore shows a small difference in closure. It is
+too small to establish separate signs or assign the
+values required by *Honduras* and *março*.
+
+Extract p. 33 with `pdfimages -f 33 -l 33 -png mena.pdf recto`,
+rotate the native bitmap 90° counterclockwise and use the
+half-open boxes (871, 617, 900, 645) for the cape and
+(803, 652, 830, 679) for the month. Count white components
+that do not touch the crop edge. With edge-only adjacency
+the component sizes are 1 and 1 + 3 pixels respectively.
+With edge and corner adjacency the cape has none and the
+month has one four-pixel component.
+[Mena García, PDF p. 33](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
