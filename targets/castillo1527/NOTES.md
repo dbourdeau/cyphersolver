@@ -8475,3 +8475,28 @@ earlier *por*, and (341, 1199, 680, 1243)
 for the **s** control. These wider crops retain
 neighboring signs to show the group boundaries.
 [Mena García, printed p. 251, PDF p. 33](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
+
+### Native comparison of the 24 across the fare and town passages
+
+The native plates preserve the 2 and crossed 4
+at r.12.4 before the fare, and at v.4.14 and
+v.5.3 at the ends of the first proposed
+*pueblos*. At v.4.14 the 2 is shallow and
+separate from the 4. At v.5.3 it has a more
+prominent return stroke and approaches the
+4. The fare sign also nearly joins its two
+members. All three have the same crossed
+right member. The differences in spacing and
+stroke angle give no consistent way to group
+the two proposed **p** positions apart from
+the final **s**. Keep the shared `24` label
+and the contextual readings marked.
+
+For the two verso occurrences, rotate the native
+p. 34 bitmap 90° counterclockwise. In the
+1100 × 1700 upright image use half-open crops
+(305, 382, 985, 433) and (252, 428, 552, 483).
+The groups are near x810–844 and x334–389,
+respectively. Use the preceding native-plate
+recipe for the fare sign.
+[Mena García, printed pp. 251–252, PDF pp. 33–34](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
