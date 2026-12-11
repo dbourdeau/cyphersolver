@@ -569,7 +569,14 @@ The end of the *Sachen halben* line supplies further clear
 context (frame 4 x=1570–1940, y=880–914). The words after
 *hat* appear to read *wie E. L. L. auß* [three cipher
 cells] *andtwort weiter ersehen*. The next line begins
-with probable *können* (x≈1310, y≈905). This supports
+with probable *können* (x≈1310, y≈905). Compare the
+right margin x=1725–1948, y=883–917 and the next
+left margin x=1290–1475, y=898–936 in frame 4.
+The long final word of the upper line has the
+descending finish expected in *ersehen*. Below,
+*können* is followed by a wider gap before another
+word with a possible *-lich* ending. Its first
+strokes remain unclear. The line join supports
 “as Your Dilections may see further from […] reply”.
 The three cells before *andtwort* are recorded separately
 in the replay. Their points and the source of the reply
