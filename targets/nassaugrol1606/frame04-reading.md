@@ -582,8 +582,13 @@ into *-lich*. The short word after it is compatible
 with *aber*. A possible reading is *vornemlich
 aber* (“but especially”), with the opening syllables
 still doubtful. The following *in meinem* appears
-to introduce a separate reference, whose object
-remains open. The line join supports
+to introduce a separate reference. At x=1510–1760,
+y=902–936 in frame 4, the noun after it begins with a
+tall loop and ends in a tall upright. Frame 3 is
+covered in the corresponding area (x=1503–1757,
+y=884–923). The later proposed *testament* is entirely
+in cipher, so it offers no handwriting comparison
+for this noun. The reference remains open. The line join supports
 “as Your Dilections may see further from […] reply”.
 The three cells before *andtwort* are recorded separately
 in the replay. Their points and the source of the reply
