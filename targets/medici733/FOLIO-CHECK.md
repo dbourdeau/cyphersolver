@@ -922,3 +922,50 @@ for block in (1, 2, 3):
         skips += skipped_repeat(shuffled, 4)
     print(block, exact, skips)
 ~~~
+
+### Omission control with known nulls in document 734
+
+Run the same internal-skip search on the 259 active
+signs in the [decipherment of document 734](../medici1521/decryption-tokens.tsv).
+Keep all 21 nulls as recorded sign families during
+the search, and inspect the recorded status of each
+position that can be skipped.
+
+| Width after the skip | Distinct null positions | Distinct letter positions |
+| --- | ---: | ---: |
+| 3 | 4 | 31 |
+| 4 | 1 | 8 |
+| 5 | 0 | 2 |
+| 6–7 | 0 | 0 |
+
+The known null at 05.9 transforms `E W N O W`
+into `E W N W`, matching the window at 11.17–20.
+The copied sequence itself still includes a null,
+`N`. Eight ordinary letter positions also yield a
+four-sign match when skipped. The one-skip pattern
+can therefore arise from a known null or an ordinary
+letter in a neighboring letter with an established
+key. This weakens the use of the v15.8 repeat alone
+as a discriminator. The two documents use different
+ciphers and have different transcription coverage.
+
+~~~python
+from collections import Counter, defaultdict
+import csv
+from pathlib import Path
+
+with Path("../medici1521/decryption-tokens.tsv").open(encoding="utf-8") as handle:
+    rows = list(csv.DictReader(handle, delimiter="\t"))
+for width in range(3, 8):
+    exact = defaultdict(list)
+    for i in range(len(rows) - width + 1):
+        exact[tuple(r["sign"] for r in rows[i:i + width])].append(i)
+    hits = defaultdict(set)
+    for i in range(len(rows) - width):
+        forms = tuple(r["sign"] for r in rows[i:i + width + 1])
+        for k in range(1, width):
+            for j in exact.get(forms[:k] + forms[k + 1:], ()):
+                if j + width <= i or j >= i + width + 1:
+                    hits[i + k].add(j)
+    print(width, Counter(rows[i]["status"] for i in hits))
+~~~
