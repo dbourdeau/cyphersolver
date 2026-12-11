@@ -704,3 +704,11 @@ are faint. Clear *und mit* appears earlier on the
 line. The intervening writing and the rest of the
 clause remain open, so the person affected is
 uncertain.
+
+After *kranckheit*, the clear text at frame 4
+x=1626–1795, y=1468–1493 appears to read *vberfallen
+worden*. The word beginning after the comma is
+uncertain. With preceding *mit*, this gives the
+sense “[someone] was taken ill”. The writing before
+*kranckheit* and the earlier clause still leave the
+person's identity open.

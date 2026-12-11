@@ -30,5 +30,5 @@ and write Your Dilections my [probable opinion] […]
 Dated [unread K] at Grol, 30 October 1606.
 Wilhelm Ludwig, Count of Nassau.
 
-[Postscript] […] [probably arrived here] […] [probably illness] […] [concerning neutrality at Cleve] […] Moritz […] but when the enemy […] [probably neutrality]
+[Postscript] […] [probably arrived here] […] [probably was taken ill] […] [concerning neutrality at Cleve] […] Moritz […] but when the enemy […] [probably neutrality]
 […] [possibly when the archduke does the same] […]
