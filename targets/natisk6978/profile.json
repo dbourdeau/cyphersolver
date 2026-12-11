@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "target": "natisk6978",
+  "title": "Identify Gai’s printed radiogram 1033 and read the longer CAW version (6978)",
+  "documents": [
+    {
+      "id": "6978",
+      "read": "read in part",
+      "shelfmark": "CAW-WBH, I.301.8.670 part 2, ff. 209–211 (PDF pp. 72–74), intercepted radio no. 16, Polish relay 333",
+      "date": "2 August 1920",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "language": "Russian",
+      "route": "3rd Cavalry Corps to Fourth Army command",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "interlinear",
+          "printed edition"
+        ],
+        "partial": true,
+        "source": "Polish intercept annotations at both ends. G. D. Gai (1928), appendix 7, gives the shorter text of radiogram 1033."
+      },
+      "length": {
+        "tokens": 214,
+        "unit": "code groups",
+        "measured": true,
+        "file": "decoded_pairs.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704021115id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_670_2.pdf#page=72",
+        "notes": "The 214 slots count the catalogue’s unglossed middle alone, including the final incomplete pair. The diplomatic transcription also gives the glossed frame, repeats and header."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "Two-digit substitutions for Russian letters are regrouped into five-digit telegraph groups.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 39,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "unknown"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "partial",
+      "used": true,
+      "found": "before attempt",
+      "where": "Polish annotations were visible before fitting. Gai’s shorter edition was located after reading the unglossed passage."
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "known plaintext"
+    ],
+    "attack": "known plaintext",
+    "human_role": "AI tools worked under Craig Vander Galien’s direction. Responsibility for this submission rests with him.",
+    "models": [
+      "OpenAI Codex",
+      "Google Gemini"
+    ],
+    "first_date": "2026-12-10",
+    "last_date": "2026-12-11"
+  },
+  "solution": [
+    {
+      "kind": "key from source",
+      "what": "Aligned Russian interlinear glosses on the opening strips.",
+      "result": "worked"
+    },
+    {
+      "kind": "verification",
+      "what": "Compared the separate closing gloss with the opening-only table and checked the unglossed strips against a second transcription.",
+      "result": "worked"
+    },
+    {
+      "kind": "literature search",
+      "what": "Located the shorter published version under 2 August, Vilumson, no. 1033, in appendix 7.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "method": "read from existing decipherment",
+    "method_basis": "Gai prints a shorter redaction. Contemporary interlinear Russian gives the frame. The intervening CAW wording comes from the partial pair table, recovered independently of Gai.",
+    "first_break": false,
+    "parts": [
+      {
+        "label": "Printed version and contemporary glossed frame",
+        "method": "read from existing decipherment",
+        "extent": "partial"
+      },
+      {
+        "label": "Unglossed middle of the longer intercept",
+        "method": "key recovered based on adjacent plaintext",
+        "extent": "partial"
+      }
+    ],
+    "key": "partial",
+    "key_file": "key.json",
+    "verification": [
+      "contemporary decipherment",
+      "key confirms",
+      "matched control"
+    ],
+    "provenance": "contributed",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "texts": [
+      {
+        "doc": "6978",
+        "state": "read in part",
+        "language": "ru",
+        "transcription": "transcription.tsv",
+        "decryption": "decoded_pairs.tsv",
+        "reading": "russian.txt",
+        "translation": "english.txt",
+        "summary": "Vilumson reports an ammunition shortage and asks for urgent help. The CAW intercept includes a sentence about the mobile supply column.",
+        "reading_review": {
+          "grade": "B",
+          "by": "OpenAI Codex (edition comparison)",
+          "reader_kind": "model",
+          "independent": false,
+          "date": "2026-12-11",
+          "note": "Checked the marked Russian and English against the pair output and Gai’s shortened text. Gemini independently copied the unglossed strips and checked the 17 exact words. The serial and names are damaged on the tape."
+        }
+      }
+    ],
+    "credits": [
+      {
+        "who": "gai-1928",
+        "role": "prior solution",
+        "note": "Printed the shorter 2 August radiogram no. 1033, signed Vilumson.",
+        "source": "https://djvu.online/file/rDKfaM4WzDMnW"
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "Polish radio-intelligence personnel annotated the beginning and end of the intercept.",
+        "source": "https://web.archive.org/web/20200704021115id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_670_2.pdf#page=72"
+      },
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "note": "Identified the printed counterpart and reconstructed the pair table from the contemporary glosses.",
+        "covers": "independent partial reading of the unglossed CAW passage"
+      }
+    ]
+  }
+}
