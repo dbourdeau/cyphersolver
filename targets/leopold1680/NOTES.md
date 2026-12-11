@@ -571,3 +571,51 @@ marks = read_strokes()
 print([(line, col, marks[line][col-1]) for line, col, value, doubtful in rows
        if value == 52 and not doubtful and line in marks])
 ~~~
+
+### A test for one pair of homophones
+
+Treat at most two certain numerals as interchangeable
+everywhere and leave doubtful numerals as wildcards.
+With the transcription intact, no such single
+equivalence creates a five-group repeat, whether or
+not line breaks are joined. In particular the line 18
+passages cannot be aligned to five groups merely by
+treating two numerals as homophones. This is a bound
+for one equivalence, with all group boundaries fixed.
+
+If **52** is omitted, the known five-group match can
+extend one group to the left by equating **30** with
+**39** and joining lines. It can instead extend one
+group to the right by equating **60** with **89**.
+A second group to the right then matches only if
+the doubtful **120?** at line 19, group 2, can match
+**50**. The latter is the sole seven-group match
+under one equivalence after removing 52, and it
+crosses a line boundary. These are conditions to
+check against an independent key or scan. The
+repeats provide no independent grounds to impose
+any of those equivalences.
+
+Replay from the target directory.
+
+~~~python
+from itertools import combinations
+from check_candidates import read_groups
+
+rows = read_groups()
+for omitted in (None, 52):
+    stream = [row for row in rows if row[2] != omitted or row[3]]
+    for same_line in (True, False):
+        for size in (5, 6, 7):
+            hits = []
+            windows = [(i, stream[i:i+size]) for i in range(len(stream) - size + 1)
+                       if not same_line or stream[i][0] == stream[i+size-1][0]]
+            for (i, a), (j, b) in combinations(windows, 2):
+                if i + size > j:
+                    continue
+                pairs = {tuple(sorted((x[2], y[2]))) for x, y in zip(a, b, strict=True)
+                         if not x[3] and not y[3] and x[2] != y[2]}
+                if len(pairs) <= 1:
+                    hits.append((a[0][:2], b[0][:2], pairs))
+            print(omitted, same_line, size, hits)
+~~~
