@@ -1270,7 +1270,15 @@ the right. The replay starts `{cmw}i{is}{cmw}`.
 The fourth foot points right, unlike the preceding
 two corners. That prevents treating the opening
 as a straightforward *miss-* or *wiss-* on the
-present outline reading. The run remains unresolved.
+present outline reading. The enlarged native crop
+(x=1644–1783, y=1434–1453) shows fifteen cells.
+The fifth opens to the right. The sixth has a
+distinct point inside a lower-left corner, giving
+m. Its point is clearer than the traces in the
+first and fourth cells of the same outline. The
+last three cells give `ie{dnx}`. The middle has
+several marks that touch the strokes, so the
+full run remains unresolved.
 
 The next line has a seven-cell group at frame 4
 x=1302–1365, y=1438–1453. It repeats the outline
