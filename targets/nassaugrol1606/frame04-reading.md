@@ -648,3 +648,14 @@ as a label, there for a whole-word sign. The
 postscript's subject and destination remain open.
 
 [Military vocabulary, C 667 frame 47](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=5511806&selectId=5860800)
+
+The next line begins with seven cells consistent with
+*gantzen* (frame 4 x=1260–1322, y=1416–1433), followed
+by a large isolated K. The fifth cell has the open-top
+outline required for z, though its dots are faint. After
+K and a separate five-cell group, nine cells at
+x=1399–1485, y=1425–1444 fit *angelangt* (“arrived”).
+The two repeated right-hand corners favor g in positions
+three and eight. The five-cell group and the expansion of
+K remain open. The passage thus has a probable arrival
+verb but no secure place name.
