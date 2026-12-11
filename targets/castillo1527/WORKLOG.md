@@ -194,3 +194,5 @@
 - 2026-12-12 — Located Ampudia’s signed 19 January 1529 receipt and the inventory entry for testimony of Cereceda’s departure from Castile.
 
 - 2026-12-12 — Located microfilm copies of the printed passenger catalogue and the original register, and linked the departure inventory entry to the separately printed Cereceda endorsement.
+
+- 2026-12-12 — Retried the original passenger register and identified the parallel Contratación 5787 provistos books as a search route for the outward appointments and expenses.

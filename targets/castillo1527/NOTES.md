@@ -6512,3 +6512,21 @@ masters' entries have yet to be inspected.
 [Printed catalogue film](https://files.lib.byu.edu/family-history-library/research-outlines/LatinAmerica/Mexico.pdf#page=24)
 · [Manuscript film listing](https://www.cubagenweb.org/pass.htm)
 · [AGI book 2](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/167286)
+
+### Registers of appointed officials
+
+The ordinary passenger register remains one route to the
+shipmaster. A parallel series is **AGI, Contratación 5787,
+no. 1**, the books of *provistos*. PARES dates book 2
+to 1524–1564 and book 4 to 1526–1564. A study of the
+passenger records notes that the Casa's accounting office
+could pay for the outward passage of appointed officials.
+An entry for Castillo, Cereceda or Ibarra may therefore be
+filed under the appointment or its expenses. The entries
+searched did not identify a shipmaster, and the PARES
+viewer for the ordinary register timed out. This lead
+concerns the outward passage from Spain. The Santo Domingo
+to Honduras fare still requires evidence for that leg.
+[PARES, book 2 inventory](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/contiene/235650)
+· [PARES, book 4](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/235870)
+· [Research guide in Tabula 9](https://es.scribd.com/document/643302415/TABULA-09-pdf)
