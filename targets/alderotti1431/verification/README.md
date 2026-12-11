@@ -1,0 +1,12 @@
+# Verification files
+
+- `test/freeze/`: the frozen test, unchanged since it was stamped: `PROTOCOL.md`, `key8_settled.tsv` (= `../../key.tsv`), `decode.py`, `measure.py`, `calibrate.py` and its output `calibration.txt`, the word list `lex_italian.txt` (7,207 words, built 28 Nov 2026 for an earlier Italian test), `MANIFEST.txt` (SHA-256 of these and of the reader files below), `MANIFEST.tsq` (the RFC 3161 query) and `MANIFEST_digicert.tsr` (DigiCert's reply, 11 Dec 2026 21:58:07 GMT).
+  - Check the hashes: `cd test/freeze && shasum -a 256 -c MANIFEST.txt`. The manifest names the reader files by relative paths that resolve inside this folder: `../key/KEY8_A.tsv` (reader A's key), `../GLYPHS.md` (the glyph list as frozen; same as `../../GLYPHS.md`), `../../blind_helper/*` (reader B).
+  - Check the stamp: `openssl ts -reply -in MANIFEST_digicert.tsr -text` shows the time and the message imprint, the SHA-256 of `MANIFEST.txt`; `openssl ts -verify -in MANIFEST_digicert.tsr -data MANIFEST.txt -CAfile <system roots>` verifies it.
+  - `PROTOCOL.md` names files by the paths of the work folder where it was written (`key/KEY8_A.tsv`, `blind_helper/...`); they are the files above.
+- `test/result/RESULT.txt`: the registered run (pooled, 1,000 shuffled keys) with its UTC time; `RESULT_per_letter.txt`: the same per letter (200 shuffled keys each, reported, not part of the pass mark); `SETTLED_SHA256.txt`: SHA-256 of the reader A files and of the settled transcriptions, taken one second before the run (paths of the work folder: `texts/R3769_S.txt` = `settled/R3769_S_as_measured.txt`, and so on).
+  - Rerun from this folder: `python -I test/freeze/measure.py test/freeze/key8_settled.tsv test/freeze/lex_italian.txt 1000 settled/R3769_S_as_measured.txt settled/R3770_S_as_measured.txt`.
+  - The transcriptions at the top of the target folder differ from the files as measured only in their two header lines.
+- `blind_helper/`: reader B (a Claude Opus 5.5 agent that opened only the three images, `GLYPHS.md` and a crop script): `KEY8_B.tsv`, `R3769_B.txt`, `R3770_B.txt`, `NOTES.md` (method, doubts), `PROOF.md` (details only the images show). Its working crops stay local, as the images do.
+- `readerA/`: reader A's letter transcriptions (`R3769_A.txt` was made after A had seen B's file; `R3770_A.txt` lines 6-26 without). Reader A's key reading is `test/key/KEY8_A.tsv`.
+- `settled/SETTLEMENT.md`: every difference between A and B and how it was settled on the image.

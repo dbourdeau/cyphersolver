@@ -1,0 +1,22 @@
+# Frozen test plan: does Gabbrielli's key 8 ("Alderotti Tommaso", 1430) fit Tommaso Alderotti's two bare cipher letters, Dieci di Balìa, Responsive 8, nos. 130 and 131 (DECODE R3769, R3770)?
+
+Written 11 Dec 2026 by an AI agent (Claude Opus 5.5) for Andrew Beling's Historical Ciphers project, before either letter was decoded with the key by script and before reader A's transcriptions were made. Local only.
+
+## Material
+- Key: Archivio di Stato di Firenze (ASF), P. D. Gabbrielli, *Chiavi delle cifre delle lettere ai Dieci di Balìa*, vol. 1 (1863-64), key 8, headed "an. 1430 / Cifra / Carteggio de' X di Balìa, filza n. 8 / Alderotti Tommaso", signed Gabbrielli. DECODE record 5694 (ASFi_SIVol1_8), image 31123; the same page is on the Ilardi microfilm, Yale reel 58 (CC0). Read twice: reading A (this agent, `key/KEY8_A.tsv`) and reading B (a blind helper agent, Claude Opus 5.5, `blind_helper/KEY8_B.tsv`). All 57 values and signs agree; the one naming difference (the sign for R) was settled on the image into `key8_settled.tsv`. Alphabet with up to three signs a letter, three nulls, 18 word signs (two of them cover words written in clear: `egli` = del, `galea` = Jacopuccio messer).
+- Letters: ASF, Dieci di Balìa, Responsive 8, nos. 130 (old 118; DECODE R3769, "Al Guasto", 17 Feb 1430 Florentine style) and 131 (old 119; DECODE R3770), both signed Tomaso Alderotti. Reading B exists (blind helper, `blind_helper/R3769_B.txt`, `R3770_B.txt`); reading A will be made after this freeze without decoding, and the two settled on the image, sign by sign, before the measurement. The settled files are measured.
+- Sibling, not measured: no. 127 (old 115; DECODE R3766), with a 19th-century clear sheet "Decifrato della lettera al n. 115" (R3765). Gabbrielli probably built key 8 from that pair. Nos. 130 and 131 carry no decipherment on the page.
+
+## Exposure before the freeze (stated honestly)
+- This agent looked at both letters at preview size, read the clear lines roughly, and while checking that the signs of the letters are those of the key read about 18 signs at the start of no. 131 line 2 in its head against the key ("...lui andasse ... servigi del papa con mille ..."). Nothing else was decoded. The helper's transcriptions were used only for the null calibration and for the positive control below (its clear text, enciphered with the key).
+
+## Fixed decoding rules (`decode.py`)
+- Each sign name is looked up in `key8_settled.tsv`: letter signs give letters, word signs give words, the three nulls are dropped. A name with `?` is read as that name. An unsettled dotted cross (`crossdots`, `hashdots`) is read as R. Signs above the line (`^`) are ignored. Unlisted (`NEW:`), illegible (`[?]`) and other names are unknown and end a segment. Clear text in braces ends a run.
+- No emendation, no transposition, no added letters.
+
+## Measurement (`measure.py`, run once on the settled transcriptions of the two letters pooled)
+- Decoded letter segments (between word signs, unknown signs and clear text) are normalised: lower case, j = i, v = u, y = i, h dropped, doubled letters written once (the same normalisation is applied to the word list). Coverage = share of decoded letters covered by non-overlapping words of at least 4 letters from the fixed Italian list `lex_italian.txt` (7,207 words, built 28 Nov 2026 for the Carpi test), maximised by dynamic programming.
+- Null: 1,000 keys made by shuffling the letter values among the letter signs and the word values among the word signs (seeds 1-1000).
+- **Pass mark, fixed now: coverage at least 0.35 AND above all 1,000 shuffled keys.** Calibration (`calibration.txt`): shuffled keys on reader B's transcriptions mean 0.040, 99th percentile 0.101, max 0.106 (200 keys); positive control (reader B's clear Italian of the two letters, 883 letters, enciphered with the key) 0.616. The bar 0.35 lies between.
+- Secondary, reported but not part of the pass mark: coverage per letter; agreement of readers A and B before settlement; and whether the decoded text reads as Italian sentences that join the clear text around it. Fluent nonsense counts as a miss.
+- A pass says the key fits these letters. It does not give a read share: words will be counted afterwards by hand, cipher words only, holes as holes, in the repository's strict way. Applying a known key unchanged is not a held-out test of a key we built; it tests Gabbrielli's key on letters it carries no gloss for.
