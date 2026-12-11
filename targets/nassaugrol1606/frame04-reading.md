@@ -1,0 +1,156 @@
+# Working transcription of the 1606 Nassau letter
+
+Wilhelm Ludwig, Count of Nassau, to Johann and Georg of Nassau,
+Grol, 30 October 1606. Frame 4 right contains the writing face.
+The measurements below use the upper-left origin of the native
+2500 × 1966 image. Ordinary script is marked with angle brackets,
+cipher expansions are in bold, and proposed readings carry [?].
+The entries mark continuous areas of the manuscript. They do not
+imply that every word in those areas has been transcribed.
+
+| Area | Approximate native y range | Anchors and open text |
+| --- | --- | --- |
+| Salutation and opening | 555–750 | Plural address to the brothers. Clear text largely unread in this draft. |
+| First cipher passages | 750–970 | **meine reise**. The next line gives **meine Sachen**, followed later by **mir**. ⟨allein⟩ **[?bedacht bin]** follows. **Ernst Casimir** and **Hage** occur in the following lines. Intervening code groups and most adjacent script remain open. |
+| Middle | 970–1207 | ⟨die⟩ **reise** ⟨zu⟩ **[?wasser]** ⟨[?beym]⟩ **Winter**. The key also gives **Februarius** near another occurrence of *reise*. Other groups and adjoining script are open. |
+| Closing body | 1207–1345 | ⟨meine⟩ **[?meinunge zu]** ⟨Schreiben möge⟩. Most preceding cipher and parts of the clear closing still require transcription. |
+| Dateline and signature | 1335–1390 | ⟨Datum⟩ [K] ⟨am⟩ **Grol den 30 October** ⟨1606⟩. **Wilhelm Ludwig, Count of Nassau**. A separate docket names November. |
+| Postscript | 1350–1575 | Two mentions of **Moritz** in smaller writing. The rest of the postscript is open. |
+
+## Two more occurrences of the journey word
+
+- In x=1580–1695, y=990–1035, the outlines after clear *die*
+  repeat the opening *reise*. The internal dots for r and s
+  can be compared to the first occurrence.
+- The run after clear *zu*, in x=1663–1860, y=995–1044,
+  gives `{cmw}a{is}ser` if the faint dots are not supplied.
+  The phrase supports *wasser* (“by water”). Compare the first
+  letter with the two-dot form of the lower grid's └ in C 667
+  frame 55.
+- The sign at about (1835,1024) has two descending arches and
+  a loop below its stem. C 667 frame 51, right page below the
+  month list, gives that form as *Winter*. A second sign farther
+  down the letter, about (1723,1070), has a single arch and no
+  visible lower loop. It matches *Februarius*, the second entry in the left column of the same table. The nearby syntax is still open.
+- In x=1795–1900, y=1051–1100, the five outlines are again
+  compatible with *reise*. Several dots in this occurrence are
+  faint. The replay keeps them open. A second Codex reader independently recovered both journey words and matched the season and month signs.
+
+[Writing face](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=1413427&selectId=6783102)
+· [Month and season key](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=5511806&selectId=5860804)
+· [Lower alphabet](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=5511806&selectId=5860808)
+
+## Timing and risk of the journey
+
+In x=1423–1563, y=1021–1061 the lower grid gives
+`{blv}eib{is} gefah{hr}` with uncertain interior points withheld.
+The contiguous runs fit *leibs gefahr* (“danger to life or limb”).
+The final sign of *gefahr* is smudged. The clause around those
+words remains open.
+
+In x=1540–1750, y=1048–1086 the two alphabetic runs give
+`i{cmw} a{dnx}fa{dnx}g`. Both readers recovered *im anfang*. Clear *halb* follows a faint
+connective which both readers tentatively read as *oder*. The month sign following it matches *Februarius* in
+C 667 frame 51. The proposed reading is *im anfang oder halb
+Februarius* (“at the beginning or middle of February”). The exact
+syntax connecting the date to the neighboring *Reise* is still
+unclear, so the passage does not establish a departure date.
+
+A separate biography reports a February 1607 journey to Germany by
+Abraham von Dohna in connection with Nassau family interests. This
+provides a contemporary comparison for the timing. The partial
+letter does not identify him as the traveler.
+[Biography, printed p. 41](https://publikationen.badw.de/en/008037371/008037371.pdf#page=55)
+
+## *Zu freden* in the following clause
+
+At x=1420–1860, y=1112–1154 the clear script gives approximately
+*an meinem orth zu*, followed by the six cipher signs
+`∪0 ]? □0 ∩0 □0 ∩?` and clear *daß E. L. L.*. Two readers
+obtained *freden*. The first outline is open above and gives f
+without dots. It differs from the open-right V outline. The points
+for r and the last n are weak. The literal word has no i. The clause
+supports the idiom *zu freden*, modern *zufrieden* (“content”).
+The nearby *an meinem orth* is consistent with “for my part”.
+There is no destination established in this passage.
+
+The period-language comparison is the Low German *tho freden sin*
+cited by the Deutsches Rechtswörterbuch in a sense of agreeing or
+being content. It supports the idiom independently of the grid.
+[Dictionary entry, *genügen*, sense I](https://drw.hadw-bw.de/drw-cgi/zeige?index=lemmata&term=gen%C3%BCgen)
+
+## The interrupted journey and the will
+
+Two readers found *begeben* in the continuous run at x≈1305,
+y≈1100. The following outlines support *entschleisen* (modern
+*entschließen*), with **ei** and a single internal **s** in the
+proposed spelling. The transition between the words stays open.
+Farther right in the same line the shapes support *mitteler Zeit*.
+On the next line *gelegen bin* precedes the words leading into
+*an meinem orth zu freden*. These are partial clauses.
+
+The clear opening refers to the death of the writer's beloved father
+(*meines geliebten Herrn Vatters*). In the later passage after
+*zu freden*, clear text gives *daß E. L. L. das*, followed by a
+nine-sign group, then on the next line *zu gebürlicher zeit* and
+another nine-sign group. The latter's outlines and visible central
+dot in the third sign give *eroffenen* (“open”). This spelling
+has the extra e after ff. The former gives *testament* if the second outline is a square.
+I initially saw it as open above. A second reader saw a faint top
+stroke on direct comparison to the two open-top f signs in the
+following line. The conservative replay retains the open-top
+transcription and marks *testament* as a probable reading. The candidate clause is *daß E. L. L. das
+[?testament] zu gebürlicher zeit eroffenen*.
+
+The father's 1597 will and the subsequent partition are documented,
+but they cannot repair the uncertain stroke in the cipher.
+[Study citing the will and the later agreement](https://doi.org/10.1093/pastj/gtab029)
+
+## Deliberation and government after opening the will
+
+The clause continues across the line break as *und da selbige bey*
+**[?meiner ankonft]** *in berathung nehmen, auch die*
+**[?landsregiervng]** *und verwaltung aller andern* **Sachen**
+*[?wie bisher] besorgen*. For “arrival,” one reader saw the closed o shape and read *ankonft*.
+The other initially saw the open-sided v shape and read *ankvnft*.
+The distinction is faint. The spelling *ankonft* is independently
+attested in a 1547 letter from Gabriel Tarło. In *regiervng* the key's V is vocalic.
+They are consistent with considering the will upon the writer's
+arrival and continuing the administration in the meantime. The
+clause gives no location or dated arrival.
+
+- The first cipher run is in x=1752–1940, y=1156–1200. The clear
+  word after it is *in*. The next line begins *berathung nehmen*.
+- The next cipher run is in x=1509–1688, y=1172–1220. The adjacent
+  clear words include *auch die* and *und verwaltung aller andern*.
+  The previously checked loop-ended cross follows them for *Sachen*.
+- The following lines provisionally give *etwas*
+  **[?extraordinaris]** and *ohn mein* **[?vorwissen]**. Their
+  native crop boxes are x=1653–1840, y=1205–1250 and x=1435–1596,
+  y=1219–1261. The words express an extraordinary matter and the
+  writer's prior knowledge. The exact condition and resulting
+  instruction still require transcription.
+
+[Writing face, frame 4](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=1413427&selectId=6783102)
+· [Alphabet, C 667 frame 55](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=5511806&selectId=5860808)
+· [Tarło to Albert of Prussia, 16 March 1547, no. 43](https://pau.krakow.pl/Elementa/tomy/Elementa_XLIII_1978.pdf#page=39)
+
+## A request to inform the writer
+
+After the condition about something extraordinary occurring without
+his knowledge, the closing passage gives **[?Sie] mich** ⟨verstendigen,
+damit⟩ **ich mich** [cancelled script] **[?resolviren]**
+⟨und E. L. L. meine⟩ **[?meinunge zu]** ⟨schreiben möge⟩. This
+asks the brothers to inform him so that he can decide what to do
+and write them his opinion. The preceding clear verb appears to be *können*. The first dot group
+is a hollow array with three lower dots and merged upper marks. It
+fits *Sie* in the frame 55 vocabulary, with the precise dot count
+uncertain. The second group shows the five dots of *ich*.
+
+The two *mich* runs at x=1425–1490, y=1238–1280 and x=1650–1740,
+y=1252–1296 have the same four shapes. The first └ has the dot
+for m and the third is bare for c. The next cipher run lies
+at x=1760–1920, y=1266–1300. Both readers recovered *resolviren*.
+In the lower grid, two successive open-right signs can supply
+l and v. The replay holds the weaker interior points open rather
+than spelling the word in full.

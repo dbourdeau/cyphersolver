@@ -1,0 +1,34 @@
+# Vocabulary signs in the 1606 Nassau letter
+
+The signs in this note are separate from the dotted alphabet on the right
+side of C 667 frame 55. The vocabulary table is on the left.
+
+| S 995 frame 4 coordinate | Shape and adjacent text | Comparison with the key |
+| --- | --- | --- |
+| x≈1620, y≈817 | Heart with two upper lobes, pointed below, no distinct internal stem. It falls between tentative *bedacht bin* and clear *aber*. | The plain upright heart in the key is labelled *Dieweil, vnnd was deßgleichen*. This gives a provisional *dieweil aber*. The worked example at right uses a heart with an internal stroke for *Glück*. The faint inner ink makes the distinction provisional in the letter. |
+| x≈1660, y≈795 and x≈1377, y≈885 | Long stem hooked or looped at both ends, crossed by a short horizontal stroke. The first follows a repeat of *meine*. | The entries *Schreiben* and *Sachen* both deserve comparison. The former has round ends to the horizontal bar in the key. Both marks have blunt ends. The specific 1609 match below supports *Sachen*. |
+
+Coordinates use the upper-left origin on the 2500 × 1966 JPEG.
+The opening letter sign is easily located with a crop at
+x=1595–1675, y=782–829. The second cross is in x=1350–1410,
+y=865–913. The heart reading still awaits independent review.
+
+[Letter, frame 4](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=1413427&selectId=6783102)
+· [Vocabulary and worked example, key frame 55](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=5511806&selectId=5860808)
+
+## Cross comparison with the contemporary 1609 decipherment
+
+The loop-ended cross on S 995 frame 7 is numbered 44. Its stem has an
+upper curl, a low loop and a single horizontal crossbar. The clear
+word before it is *die*. On the continuation of the contemporary
+decipherment slip in frame 9, item 44 is compatible with *Sachen*. A
+second reader initially read *sohn* on the slip alone, then revised the
+reading after matching the sign to the explicit *Sachen* label in
+C 667 and checking the clear *die* in frame 7. The exact expansion of
+the terminal flourish on the slip remains uncertain.
+In the 1606 letter the first occurrence accordingly gives *meine
+Sachen*. A second occurrence has the same outline but its context
+remains to be transcribed.
+
+[1609 numbered group 44, frame 7](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=1413427&selectId=6783105)
+· [The numbered decipherment slip, frame 9](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=1413427&selectId=6783107)

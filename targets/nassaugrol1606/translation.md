@@ -1,0 +1,26 @@
+# Selected passages in English
+
+**Wilhelm Ludwig of Nassau to Johann and Georg of Nassau**
+
+Brackets retain uncertainty in the German evidence. Ellipses mark
+untranslated stretches.
+
+Noble and dear brothers, […] the sad death of my beloved father […]
+
+[…] my journey […] my affairs […] the journey by [probably water]
+in winter […] [probably danger to life or limb] […] at the beginning
+[probably or] middle of February […]
+
+[…] for my part I am content that Your Dilections should open the
+[probable will] at the appropriate time and take it into deliberation
+when I arrive. Also attend to the government of the territory and
+the administration of all other affairs […]
+
+[…] should something extraordinary […] without my prior knowledge
+[…] [probably they] can inform me, so that I may decide
+and write Your Dilections my [probable opinion] […]
+
+Dated [unread K] at Grol, 30 October 1606.
+Wilhelm Ludwig, Count of Nassau.
+
+[Postscript, mostly open, with two mentions of Moritz.]
