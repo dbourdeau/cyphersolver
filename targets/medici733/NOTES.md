@@ -774,3 +774,25 @@ for size in range(8, 12):
 python targets/medici733/inspect_signs.py SCANS /tmp/medici-repeat-extension.jpg \
     r7.1 v2.23 r22.29 r6.21 v2.16
 ~~~
+
+### Block-shuffle comparison for the seven-sign repeat
+
+Run `python targets/medici733/repeat_shuffle.py` on the final
+export. Each shuffle keeps the unresolved positions fixed,
+permutes independently within each of the three sections used
+above and holds the family counts fixed. Shuffling intact
+pairs or triples preserves the immediate ordering inside those
+blocks. Adjacency between blocks is free to change. In 2,000
+trials per block size, the counts of streams with a disjoint
+exact repeat were:
+
+| Block size | At least five signs | At least six signs | At least seven signs |
+| --- | ---: | ---: | ---: |
+| 1 | 1 | 0 | 0 |
+| 2 | 3 | 0 | 0 |
+| 3 | 14 | 1 | 0 |
+
+The seven-sign repeat is unusual under these particular
+randomizations. The shuffles break longer dependencies,
+so this comparison cannot distinguish a repeated plaintext
+phrase from a repeated cipher convention or copied formula.
