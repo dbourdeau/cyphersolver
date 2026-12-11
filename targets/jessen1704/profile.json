@@ -273,6 +273,15 @@
    "kind": "verification",
    "what": "Maintainer review (round 32): Brice Dudout's transcription of the originals of 4236 and 4237 (PR #1649) aligned with Viktor Kvant's transcription of their duplicates in 261461 (issue #1609 follow-up): 4236 791 of 876 positions identical, 51 of 59 disputed positions fall on a duplicate group, 21 other one-to-one differences (mostly 0/3/6/7 digits); 4237 250 of 292 identical, 9 of 13 disputes fall on a duplicate group, 21 other differences, and the duplicate holds about twice as much cipher as the originals file. Not checked on the images.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Round 37: collation_4236_4237/collate.py aligns Viktor Kvant's duplicates (261461) with Brice Dudout's passes A, B and consensus of the originals (262319) group by group and decodes both with key_jessen1704.tsv (all entries, signs included). 4236: 792 of 876 original positions identical, 44 of 59 disputes settled by the duplicate (A 5, B 39), 7 open, 8 with no duplicate group, 20 differences (gloss letters fit the duplicate 10, the original 5, both 3, neither 2). 4237: 250 of 292 identical, 6 of 13 disputes settled, 21 differences (10 are 1105/1165, both zu), 328 duplicate groups with no counterpart in the originals file. Marked readings of the glossed passages: 4236 393 of 517 gloss words given by the key from the duplicate (0.760; 0.770 with the original as second witness), 4237 205 of 332 (0.617; 0.630). Not compared with the images.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -335,7 +344,7 @@
    {
     "item": "4236 and 4237 (Jessen, 13 and 16 Aug 1704)",
     "blocker": "workable",
-    "detail": "duplicates transcribed by Viktor Kvant (round 32), originals transcribed and decoded by Brice Dudout (PR #1649); neither compared with the images; not read; catalogue entries not yet closed"
+    "detail": "duplicates transcribed by Viktor Kvant (round 32), originals transcribed and decoded by Brice Dudout (PR #1649); collated and marked against the key in round 37 (collation_4236_4237/: 4236 393 of 517 gloss words given by the key, 4237 205 of 332); neither compared with the images (api.rigsarkivet.dk refused through this session's proxy); clear text between the passages not transcribed; not read; catalogue entries not yet closed"
    }
   ],
   "texts": [

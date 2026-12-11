@@ -1,8 +1,8 @@
 # Thomas Balthasar von Jessen (Cracow) to Frederick IV of Denmark, August 1704: the enciphered Latin "Project eines neuen Tractats zwischen Dania et Polonia" (catalogue 4936; key shared with 4236, 4237)
 
 Status: in progress (read in part, 445 read of 482 cipher words of 4936, 92.3%; the unvalued codes may be valued from other
-glossed Jessen despatches, not yet searched; 4236 and 4237 decoded with the key by Brice Dudout, PR #1649, not yet read
-as sentences; see Remaining gaps)
+glossed Jessen despatches, not yet searched; 4236 and 4237: the two witnesses collated and the glossed passages marked
+against the key in round 37, `collation_4236_4237/`, not yet checked on the images; see Remaining gaps)
 
 Copenhagen, Rigsarkivet, Tyske Kancelli, Udenrigske Afdeling (TKUA), Polen B no. 27 (71-27), image set 262319:
 
@@ -141,6 +141,40 @@ as well as misreadings. Compared here by sequence alignment (difflib, both files
   reading of 4236 and 4237 is best built from the duplicates' glosses (Kvant's files) with Dudout's originals as the
   second witness for the cipher.
 
+## Round 37 (10 Dec 2026): collation of the two witnesses of 4236 and 4237
+
+Folder `collation_4236_4237/` (`collate.py`, output in `counts.txt`). Viktor Kvant's transcription of the duplicates
+(261461, cipher and gloss of the time, `contributor/r31_2026-12-09/`) aligned group by group with Brice Dudout's two
+blind passes of the originals (262319, PR #1649: passes A and B and their consensus), both decoded with
+`key_jessen1704.tsv` unedited (all its entries, the signs x = n, alpha = s, + = n, t = r and the barred groups
+included). Not compared with the images: api.rigsarkivet.dk does not answer through this session's proxy (a session
+problem, not an outside blocker).
+
+- `collation_4236.tsv`, `collation_4237.tsv`: one row per aligned position (duplicate image, passage, group and value;
+  original frame, consensus, pass A, pass B and value; status; for a difference, whose value is found in the letters of
+  the passage's gloss, as a hint for the image check).
+- **4236** (original 876 positions, 59 disputed; duplicate 868 tokens, 800 number groups): 792 identical; of the 59
+  disputes, 44 are settled by the duplicate (pass A 5, pass B 39), 7 have neither pass's group, 8 fall where the
+  duplicate has nothing; 20 one-to-one differences (the gloss's letters fit the duplicate's value in 10, the
+  original's in 5 (523 di in *beschuldigt*, 1117, 1013, 819, 10), both in 3, neither in 2); 5 groups only in the
+  duplicate, 5 only in the original.
+- **4237** (original 292 positions, 13 disputed; duplicate 608 tokens, 560 number groups): 250 identical; 6 disputes
+  settled (A 2, B 4), 3 open, 4 where the duplicate has nothing; 21 differences, 10 of them 1105/1165 (both *zu*) and
+  others where both values fit the gloss (12 both, 3 duplicate, 5 original, 1 neither); 328 duplicate groups have no
+  counterpart: the originals file stops short of most of the duplicate's cipher (or the original has those passages
+  in clear), as round 32 found.
+- `reading_4236.txt`, `reading_4237.txt`: the gloss of the time passage by passage, every word the key does not give
+  from the duplicate's groups marked [word], words of the gloss with nothing under them in the decode (articles the
+  glossator supplied) marked <word> and not counted, the clear context of each passage in «» as the files give it.
+  **4236: 393 of 517 gloss words given by the key (0.760), 398 (0.770) when the original's group is taken where the
+  witnesses differ; 4237: 205 of 332 (0.617), 209 (0.630).** Most holes are words over an unvalued code (51 codes in
+  4236's originals, 42 groups of the duplicate of 4237 without a value), inflections where the key gives another form
+  (den for dem), and syllables the key spells differently.
+- The gloss transcription itself has 2 unread marks in 4236 (532 words) and 4 unread or supplied marks in 4237 (348
+  words): as a decipherment of the time the passages are almost complete, but the clear text between them is not
+  transcribed in the files and neither witness is checked on the images, so both letters stay decoded, not read, and
+  outside the count.
+
 ## Holes
 
 Unvalued codes (16): 538 (P1_18, *est [538]turus*; between 534 defensiv and 541 die, so *denunciaturus* "will declare"
@@ -196,8 +230,11 @@ Files: `contributor/r31_2026-12-09/` (`dup_4236_48926766_48926770L.tsv`, `dup_42
   altera; the image shows most groups as transcribed (encipherer's slips, or barred values 18[bar], 5[bar], 28[bar] not
   yet known); P1_33 and P2_28 are blotted or cut
 - 4236 and 4237 - blocker: workable; duplicates transcribed by Viktor Kvant (round 32, `contributor/r31_2026-12-09/`),
-  originals transcribed and decoded by Brice Dudout (PR #1649); neither compared with the images; not read; their
-  catalogue entries are not yet closed
+  originals transcribed and decoded by Brice Dudout (PR #1649), collated and marked against the key in round 37
+  (`collation_4236_4237/`: 4236 393/517 gloss words given by the key, 4237 205/332); neither compared with the images
+  (api.rigsarkivet.dk refused through this session's proxy): rule the 22 disputes the duplicate does not settle and the 41 differences on the
+  frames, transcribe the clear text between the passages, then read both letters from the glosses; their catalogue
+  entries are not yet closed
 - 30 = ae/oe (contributor, 261461 image 44 right) - blocker: workable; the image would not load through this
   session's proxy on 9 Dec 2026; check it, then *foedera* (P1_02) and P1_25 can be recounted
 
