@@ -1431,8 +1431,13 @@ both photographs (frame 4 x=1790–1798, y=1494–1504
 and frame 3 x=1786–1794, y=1481–1491). The spot
 stands out from the interior of the bare closing
 bracket three cells farther right. The replay gives r.
-The first e is still a weak-sided box. The word and its connection to the
-earlier K remain provisional.
+The first box (frame 4 x=1799–1808, y=1495–1505;
+frame 3 x=1795–1804, y=1482–1492) has a weak lower
+right corner. Its right upright and empty center show
+in both exposures. Compare the more clearly closed box
+three cells farther right, which also has an empty
+center. Both replay as e. The word and its connection
+to the earlier K remain provisional.
 
 ### Campaign testimony
 
