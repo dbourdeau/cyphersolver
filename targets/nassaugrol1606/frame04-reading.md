@@ -1436,8 +1436,17 @@ frame 3 x=1795–1804, y=1482–1492) has a weak lower
 right corner. Its right upright and empty center show
 in both exposures. Compare the more clearly closed box
 three cells farther right, which also has an empty
-center. Both replay as e. The word and its connection
-to the earlier K remain provisional.
+center. Both replay as e. The last arch
+(frame 4 x=1842–1850, y=1498–1508 and frame 3
+x=1838–1846, y=1485–1494) shows a faint trace
+descending from its cap in both exposures. Compare
+the n of *freden* (frame 4 x=1672–1681, y=1138–1147),
+which has a distinct dark point inside its arch.
+The trace in the postscript lacks that separation.
+The replay retains `breche{dnx}` for the final
+seven cells. The proposed infinitive supplies
+context for final n, with the point count and the
+connection to the earlier K still open.
 
 ### Campaign testimony
 
