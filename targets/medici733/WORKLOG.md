@@ -259,3 +259,5 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 2026-12-12 — Assigned r5.20 to the unbarred arch after comparing its two legs and the reverse dot with marked and crossed controls.
 
 - 2026-12-12 — Compared three additional potential arches with unbarred, obliquely crossed and dotted examples. Reverse ink overlaps the diagnostic strokes at v4.14, v6.11 and r13.15.
+
+- 2026-12-12 — Matched the two lobes and paired lower ticks at r13.14 to r1.10 after inspecting the reverse writing. Assigned it provisionally to the existing family.

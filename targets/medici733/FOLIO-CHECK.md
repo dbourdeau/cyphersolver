@@ -1311,3 +1311,21 @@ family assignment.
 ~~~sh
 python inspect_signs.py /path/to/scans arch-candidates.png --context v4.14 v6.11 v3.15 r5.20 r13.15 r19.22 v11.9
 ~~~
+
+### A double cup with lower ticks at r13.14
+
+At r13.14 the two shallow lobes curve upward
+separately, and two short strokes sit side by
+side beneath them. Both low ticks and the
+right lobe are darker on the recto. The
+continuous writing on the reverse passes
+through the left edge of the body, but its
+strokes do not account for the paired ticks.
+The shape agrees with r1.10, r11.8 and
+v15.22. Assign r13.14 provisionally to the
+same family. The crowded outline at r11.16
+still leaves its single or double cup open.
+
+~~~sh
+python inspect_signs.py /path/to/scans lower-ticks.png --context r13.13 r13.14 r13.15 r1.10 r11.8 v15.22 r11.16
+~~~
