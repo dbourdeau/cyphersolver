@@ -64,6 +64,7 @@ was recovered from this text and the reading was written from that key.
 
 ## Remaining gaps
 - two unclear words ('s'hadra', 'o chon grediamo', 18 signs) and the code sign TH - blocker: too-short; each occurs once, no context or sibling fixes them
+- the writer's hand: whether no. 25 is in the hand of Giovanni da Massa, who reported on the royal party in July 1432 - blocker: needs-physical-access; no image of his own letters (ASS, Concistoro 1926, no. 40) has been seen, and the messenger and the exact date of no. 25 are unknown; the occasion itself (possibly Sigismund's approach, July 1432) stays a conjecture (issue #1820)
 
 ## Escalation
 - [x] siblings: the whole busta opened (keys R4746-R4789, letters R4790-R4814, R1858); no other letter in this key
