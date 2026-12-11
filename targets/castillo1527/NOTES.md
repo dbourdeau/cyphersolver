@@ -6788,3 +6788,41 @@ for face in ("179r", "179v"):
         phrase = normalize("".join(f"personas {word} los".split()))
         print(word, distance(mask, phrase))
 ~~~
+
+### Separate-face witnesses for the shared e/c conflict
+
+With the town report at 417–573 withheld, the same
+`kinkTwo` sign gives **e** independently on both faces.
+The recto witnesses are *Española*, *de* and *e* at
+115, 185 and 257. The verso witnesses are *de* and
+*Hernandes* at 581 and 594. This gives `nieara?ua`
+and `eomo` on the recto mask, and `niea?a?u?`
+and `e?m?` on the verso mask. Withhold the relevant
+word types together on each face and the **e** goes
+unknown at both proposed **c** sites. The rest of each
+span fits the proposed *Nicaragua* and *como* exactly.
+
+The same excluded-span evidence independently supplies
+**c** for signs `6` and `loopSlash` on both faces,
+and for `closedEight` on the verso. The issue is
+specific to `kinkTwo` at 419 and 525. The lexical
+restorations remain conjectural under the reviewed
+graphic grouping.
+
+Run from the target directory:
+
+~~~python
+from capacity_check import normalize, pattern_at, sign_evidence
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+for face, omit in (("179r", {"espanola", "de", "e"}), ("179v", {"de", "hernandes"})):
+    source = [w for w in rows("word_alignment.tsv")
+              if w["from"].startswith(face) and w["to"].startswith(face)
+              and (int(w["last"]) < 417 or int(w["first"]) > 573)]
+    for withheld in (set(), omit):
+        evidence = sign_evidence(signs, [w for w in source
+                                        if normalize(w["reading"]) not in withheld])
+        print(face, withheld, *(pattern_at(signs, evidence, a, b)[0]
+                                for a, b in ((417, 425), (525, 528))))
+~~~

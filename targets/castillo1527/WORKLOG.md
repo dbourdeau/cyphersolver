@@ -216,3 +216,5 @@
 - 2026-12-12 — Tested mal recaudo against spelling and phrase alternatives. The sole pair holdout on each face that admits recabdo removes the external value at position 571.
 
 - 2026-12-12 — Scored the informants’ connector with the entire town report excluded. Como and e como tie at one edit on both faces.
+
+- 2026-12-12 — Traced the shared e/c conflict in Nicaragua and como to distinct witnesses on both faces with the town passage excluded.
