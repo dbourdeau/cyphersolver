@@ -57,3 +57,23 @@ python inspect_signs.py . stems.png v1.2 v4.1 v3.13
 python inspect_signs.py . brackets.png v7.6 v8.25 r7.25 r11.18 --context
 python sign_stream.py --latest > latest.tsv
 ```
+
+### The pointed arch at v14.1
+
+The best comparison for the first sign of verso line 14
+is **r16.28**, already in the triangle-on-baseline family
+represented by **r13.11**. Both have a pointed outline,
+a horizontal projecting to the right, and a stroke
+descending from the horizontal under the right side of
+the peak. On the registered reverse the tall curving
+line above v14.1 is darker than on the verso and does
+not enter its classification. The lower dots near the
+peaked form at v5.18 also have clearer counterparts on
+the reverse. The squared junction at r19.28 remains
+distinct. The triangle comparison adds one classified
+position without extending the three-sign repeat.
+
+Run `python inspect_signs.py /path/to/scans arches.png v14.1 r16.28 r13.11 v5.18 r19.28`
+to view the foreground and aligned reverse together.
+The latest ledger now covers **818 of 1,108** positions
+in **93** full-form families.

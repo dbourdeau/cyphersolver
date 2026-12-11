@@ -537,13 +537,17 @@ has a crossing at this site, but the pointed upper
 outline is stronger on the face being read. R19.28 and
 its exemplar r10.25 have a squared left junction and a
 rising diagonal. The scans give no basis for identifying
-v14.1 as that form. Keep it unclassified and retain the
-three-sign repeat. To inspect the comparison, run
+v14.1 as that form. At this stage it remained unclassified. A subsequent
+comparison assigned it to the [triangle-on-baseline family](FOLIO-CHECK.md#the-pointed-arch-at-v141),
+confirming that the repeat has only three matching signs. To inspect the comparison, run
 `python inspect_signs.py /path/to/scans check.png v14.1 r19.28 r10.25 v13.31`.
 [Recto scan](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134185)
 · [Verso scan](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134186)
 
-To replay the search, use `sections` and `parts` above:
+To reproduce the one-unknown search as run here, use
+`sections` and `parts` above at revision `cc77aa758`,
+before the triangle assignment. On the updated ledger
+the four-position candidate disappears.
 
 ~~~python
 for bases in (False, True):
