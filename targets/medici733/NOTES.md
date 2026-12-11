@@ -738,3 +738,39 @@ for masked in (recent, set()):
         ]
         print(bool(masked), size, len(repeated), repeated if size >= 7 else "")
 ~~~
+
+### Longer repeats with up to two unresolved positions
+
+Keep the same sections as in the exact family comparison.
+Compare disjoint windows of lengths 8–11 with up to two
+aligned positions unresolved. Require equality wherever
+both positions have assigned families. The sole match is at
+length eight, starting at **r6.21** and **v2.16**. It pairs
+the unresolved **r7.1** with **v2.23**, whose family is
+the overbarred gate **r22.29**. At r7.1, opposing writing
+crosses the dark central strokes and the detached overbar
+and gate are unclear. The image leaves r7.1 open. There
+were no compatible windows of lengths 9–11 under this test.
+
+With `sections` as built above for the current export:
+
+~~~python
+from itertools import combinations
+
+for size in range(8, 12):
+    windows = [(sec, i, rows[i:i + size]) for sec, rows in sections.items()
+               for i in range(len(rows) - size + 1)
+               if sum(k == "?" for _, k in rows[i:i + size]) <= 2]
+    for (sec, i, a), (other, j, b) in combinations(windows, 2):
+        if sec == other and abs(i - j) < size:
+            continue
+        gaps = [(p, k, q, h) for (p, k), (q, h) in zip(a, b) if "?" in (k, h)]
+        if len(gaps) <= 2 and all(k == h or "?" in (k, h)
+                                 for (_, k), (_, h) in zip(a, b)):
+            print(size, a[0][0], b[0][0], gaps)
+~~~
+
+~~~sh
+python targets/medici733/inspect_signs.py SCANS /tmp/medici-repeat-extension.jpg \
+    r7.1 v2.23 r22.29 r6.21 v2.16
+~~~
