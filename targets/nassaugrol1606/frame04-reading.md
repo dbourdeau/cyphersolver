@@ -266,13 +266,17 @@ is a hollow array with three lower dots and merged upper marks. It
 fits *Sie* in the frame 55 vocabulary, with the precise dot count
 uncertain. The second group shows the five dots of *ich*.
 
-The two *mich* runs at x=1425–1490, y=1238–1280 and x=1650–1740,
-y=1252–1296 have the same four shapes. The first └ has the dot
-for m and the third is bare for c. The next cipher run lies
-at x=1760–1920, y=1266–1300. Both readers recovered *resolviren*.
-In the lower grid, two successive open-right signs can supply
-l and v. The replay holds the weaker interior points open rather
-than spelling the word in full.
+The two *mich* runs at x=1437–1475, y=1250–1265 and
+x=1671–1710, y=1264–1278 have the same four shapes. The
+point inside the first └ is clearest in the second run.
+The third cell in each is a bare └ for c. Both decode
+as *mich*. The next cipher run lies at x=1767–1865,
+y=1268–1284. Its fourth cell, between the lower-right
+corner and the two open-right brackets, has a central
+point in its box, giving o. The replay gives
+`re{is}ol{blv}ir{eoy}{dnx}`, consistent with *resolviren*.
+The sixth cell could supply v, but two points cannot
+be separated securely there.
 
 
 ## The upper stroke in *testament*
