@@ -1407,3 +1407,41 @@ for a,left,b,right in (
             hits += count(dict(zip(key, letters))) >= actual
         print(a,b,face,len(windows),actual,hits)
 ~~~
+
+### How often does a five-sign prefix predict the next two signs?
+
+The alignments starting at r9.23/r19.6 and r9.24/v8.13
+each have five classified signs in common followed by two gaps
+on one side. Use the rest of the manuscript to test whether
+matching prefixes typically continue that far.
+
+Across all nine disjoint pairs with five identical classified
+opening signs, 11 of the trailing comparisons have an assigned
+family on both sides. Five agree. Of the four pairs with both
+trailing comparisons classifiable, only r6.21/v2.16 agrees in
+both. The rest are r7.27/r11.24 (one agreement), r10.17/v5.4
+(one), and r10.25/v5.13 (zero). Some windows overlap other
+windows in this tally. Use these counts as a descriptive control
+for the visual predictions, which still need confirmation on the
+manuscript.
+
+~~~python
+from collections import defaultdict
+from itertools import combinations
+from last_line import transcription
+
+sections = defaultdict(list)
+for row in transcription():
+    face, line = row[:2]
+    sections[face, face == "v" and int(line) >= 12].append(row)
+groups = defaultdict(list)
+for section, rows in sections.items():
+    for i in range(len(rows) - 6):
+        values = tuple(r[5] for r in rows[i:i + 7])
+        if "?" not in values[:5]:
+            groups[values[:5]].append((section, i, rows[i][2], values[5:]))
+for group in groups.values():
+    for (left, i, a, x), (right, j, b, y) in combinations(group, 2):
+        if left != right or abs(i - j) >= 7:
+            print(a, b, x, y)
+~~~

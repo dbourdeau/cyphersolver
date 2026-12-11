@@ -301,3 +301,5 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - Froze the three trial name keys and applied them to the earlier ciphertext. Corpus four-letter agreement did not exceed the shuffle controls, and the keys exposed few complete windows.
 
 - Compared three ticked cups and three hanging loops with classified controls on both faces. Opposing ink leaves the base details or mark ownership unresolved.
+
+- Checked how often five identical signs extend by two. Only one of four fully classified pairs extends by both signs, so the two-gap manuscript predictions still require visual confirmation.
