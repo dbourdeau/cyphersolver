@@ -260,6 +260,8 @@ From issue #1697 and PR #1698 by minimumnz, with OpenAI Codex (GPT-6): `second-r
 - io/so and the S. A. strokes, 24874 L13-L14 - read: [io?], [S. A.?]; checked: image, decode; kept as holes (S. A. outside the count)
 - 24876 repairs, L01-L08 - read: the ten bracketed words listed under Remaining gaps; checked: image, decode, transcription (passages.tsv); kept as holes
 
+The signed December follow-up 24880 names the same envoy as 24874. In the cipher his given name reads *Michel*, and the interlinear gloss gives *Miguel*. Boccamaggiore’s 13 and 25 November reports suggest a conditional date range for the undated 24874. [Source readings, dates and image coordinates](second-reading/24874.md#when-did-salamanca-pass-through)
+
 ## Files
 
 `SIGN_CONVENTIONS.md`, `transcription_24874{_pass1,_pass2,}.txt`, `transcription_24876{_pass1,_pass2,}.txt`,
