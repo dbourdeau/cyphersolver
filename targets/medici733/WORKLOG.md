@@ -219,3 +219,5 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 2026-12-12 — Rechecked two single-gap predictions against wider reverse-aligned crops. Assigned r4.26 to the crossed three, completing a recto–verso triple, and retained v15.8 as unresolved.
 
 - 2026-12-12 — Matched the foreground bowl at r4.24 to r10.18 after excluding two reverse ticks. Extended the cross-face repeat to four signs and checked its differing neighbors.
+
+- 2026-12-12 — Searched all four-sign windows for an additional copy of the cross-face repeat. Only the two existing copies pass the exact-base or relaxed-family comparisons. Reviewed two separate predictions on recto line 9 and left them open.

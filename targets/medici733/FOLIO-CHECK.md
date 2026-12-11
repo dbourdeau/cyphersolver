@@ -522,3 +522,43 @@ the verso. Neither boundary extends the repeat.
 ~~~sh
 python inspect_signs.py /path/to/scans four-sign-flanks.png --context r4.23 r4.24 r4.28 r10.18 v13.4 v13.5 v13.9
 ~~~
+
+### Searching for a third copy of the four-sign repeat
+
+Scan each four-sign window on a single face,
+including windows that cross lines. The two known
+copies are the only exact base-shape matches.
+They are also the only family matches allowing
+either one differing classified sign or up to
+two unresolved positions with all other signs
+matching. This rules out an immediate third
+copy under those allowances in the current
+export.
+
+Two other predictions on recto line 9 remain
+open. At r9.17 the shared horizontal and dark
+reverse terminal overlap the site where the
+predicted seven would turn. At r9.6 the left
+foot and underside needed for the underlined
+bracket at r7.25 are obscured by reverse strokes.
+Neither prediction warrants a family assignment.
+
+~~~sh
+python inspect_signs.py /path/to/scans recto-nine.png --context r9.17 r15.6 r8.3 r9.6 r7.25 r11.18
+python - <<'PY'
+from last_line import transcription
+
+rows = list(transcription())
+target = ("r10.18", "v3.13", "r5.2", "r18.14")
+bases = tuple(next(row[6] for row in rows if row[5] == family) for family in target)
+for i in range(len(rows) - 3):
+    window = rows[i:i + 4]
+    if window[0][0] != window[-1][0]:
+        continue
+    families = tuple(row[5] for row in window)
+    matches = sum(a == b for a, b in zip(families, target))
+    if (tuple(row[6] for row in window) == bases or matches >= 3
+            or matches >= 2 and all(a in ("?", b) for a, b in zip(families, target))):
+        print(window[0][2], window[-1][2], families)
+PY
+~~~
