@@ -527,6 +527,15 @@ y=1513–1521 and x=1404–1410, y=1536–1544) has a
 clear left upright and top bar with an empty interior.
 The adjacent fourth and ninth corners have darker
 interior traces. Both sixth cells replay as bare a.
+The fifth sign in each occurrence (frame 4 x=1286–1292,
+y=1513–1521 and x=1397–1403, y=1536–1544) opens to
+the left. The darker region inside both brackets lies
+against the upright and lower stroke. The second
+occurrence in frame 3 shows the same dense region.
+Compared with the separated point in the r of
+*vfzvbrechen*, this ink does not give a reliable
+point count. The r in *nevtraliteit* therefore still
+rests on the proposed word.
 The lower grid admits literal `nevtraliteit` with
 the current copy, using v for u. If the ninth mark
 is ∩, its values d, n and x exclude t at that
