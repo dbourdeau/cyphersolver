@@ -945,3 +945,35 @@ parallel still shows that a missing vowel occurred in the
 region's documentary record.
 [Publisher’s verso plate](https://journals.openedition.org/caravelle/docannexe/image/672/img-2.png)
 · [1537 testimony, f. 14r](https://sajurin.enriquebolanos.org/docs/AVB-CS-T5-DOCUMENTO%20381.pdf#page=28)
+
+### Testing the two readings of pueblos on separate faces
+
+Using accepted words on the recto alone, the first town noun
+(431–437) gives `suebios` and the second (533–539) gives
+`pueblos`. Training only on verso words outside both nouns
+and the related *poblados* and *pobló* again gives `suebios`
+for the first and `?ue?los` for the second. In the first
+word the same sign, 24, stands at both ends. The recto gives
+it six separate s supports, and the reduced verso gives
+four. Changing its key value to p would also change the
+final s in that same word. The two checks therefore support
+the later spelling directly and leave the earlier *pueblos*
+an editorial reading in context.
+
+~~~python
+from capacity_check import pattern_at, sign_evidence
+from replay import rows
+
+signs = [sign for row in rows("decipherment.tsv")
+         for sign in row["reviewed_groups"].split()]
+words = rows("word_alignment.tsv")
+recto = [word for word in words if word["to"].startswith("179r")]
+excluded = ((431, 437), (446, 453), (460, 464), (533, 539))
+verso = [word for word in words if word["from"].startswith("179v")
+         and all(int(word["last"]) < first or int(word["first"]) > last
+                 for first, last in excluded)]
+for source in (recto, verso):
+    evidence = sign_evidence(signs, source)
+    for first, last in ((431, 437), (533, 539)):
+        print(pattern_at(signs, evidence, first, last))
+~~~
