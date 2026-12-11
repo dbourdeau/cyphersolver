@@ -1091,3 +1091,26 @@ python targets/medici733/inspect_signs.py SCANS /tmp/medici-v9-plain.png \
 
 [Extended sign table](further-shapes.tsv)
 · [Later sign review](last-line-review.tsv)
+
+### The cup with two overbars at r5.23
+
+The open cup and both short horizontal bars above
+it are dark on the recto. The registered verso
+shows lighter traces of both bars. Its darker
+upright and horizontal run through the lower
+right of the cup and across the adjacent signs.
+The two overbars lie clear of those opposing
+strokes and belong to the recto form.
+
+The cup matches the general base of r1.18 and
+r19.27. The first has one overbar and the second
+has two near-vertical ticks. At r5.23 the marks
+are two horizontal bars of similar length, one
+above the other. Record this as a distinct
+one-occurrence family. Its letter or code value
+remains open.
+
+~~~sh
+python targets/medici733/inspect_signs.py SCANS /tmp/medici-double-bar-cup.png \
+    --context r5.23 r1.18 r19.27 r20.2 v15.24
+~~~
