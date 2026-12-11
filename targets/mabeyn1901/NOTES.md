@@ -84,7 +84,7 @@ Status: in progress (round-31 review, 9 Dec 2026: 377 of 533 cipher words, 0.707
 One key, one folder. The System A sheets filed by impossiblebearclaw under `mabeyn1902` (catalogue 2577: HPBK 550 with its fair copy 766, and HPBK 595 with its glossed duplicate 600, which is one of the twelve sheets here) and under `mabeyn1898` (catalogue 2575: HPBK 772 with its fair copy 727) use this folder's codebook. They were moved with `git mv` into `sheets_550_595_772/`, with their transcriptions (raw digits, shifted per sheet), decodes, fair-copy notes, readings, translations, word audits and frames. The contributor's notes on them stay in `mabeyn1902/NOTES.md` and `mabeyn1898/NOTES.md`, and the earlier profiles are `profile.pre-split.json` there. The System B sheets of `mabeyn1902` went to `hpbk1901`, and 688 of `mabeyn1898` went to `zebid1898`.
 
 - **Key:** the sheets are decoded with this folder's `key.tsv`. Their old copies differed from it in nine Page-16 and stem values, and none of those values occurs on them. `sheets_550_595_772/verify_sheets.py` repeats the System A checks of the contributor's `verify_2577.py` and `verify_2575.py` against `../key.tsv`. `replay.py` now replays them too (`docs/_replay.py --check` reproduces, 519 units, 0 unmarked).
-- **Count (19 Nov rule):** 550 is 19/21 and 595 is 19/21. Each has 2 holes, so both are read by the short-text floor. 772 is 14/17 (3 holes), read in part. With the twelve sheets (325/474) the target is 377/533 (0.707). 595 is counted as its own document, although it is the same telegram as 600.
+- **Count (19 Nov rule):** 550 is 19/21 and 595 is 19/21. Each has 2 holes, so both are read by the short-text floor. 772 is 16/17 (1 hole, 2639) since the printed codebook values were applied (PR by gokalpselamet, 11 Dec 2026; 14/17 before), read in part. With the twelve sheets (325/474) the target is 379/533 (0.711). 595 is counted as its own document, although it is the same telegram as 600.
 - **Method:** these three sheets are read from existing decipherment (766, the 600 glosses, 727), and their values were fitted on those texts. The target's method stays key recovered based on adjacent plaintext, and `outcome.parts` records each sheet's method.
 - **595 names:** `قصيدهجي زاده ضيا جلبي سعيد بك` agrees with the reading of 600 here. The values come from the 600 glosses, as re-read at 20x by the contributor in PR #1613.
 
@@ -117,8 +117,7 @@ The same book can serve the twelve sheets here. That is a separate pull request.
 - HPBK 550 L05 (55398 -> E2_75398, 86963 -> E2_16963), in `sheets_550_595_772/` - blocker: open-codes; the 1902 clerk left 55398 undeciphered in the fair copy 766, and 86963 has no anchor (moved from mabeyn1902)
 - HPBK 595 L01 g1 (12866) and L02 g5 (14314) - blocker: open-codes; encipherer slips against the duplicate 600 (22866, 16314); the key is rebuilt here, so the one-digit slip rule does not apply (moved from mabeyn1902)
 - HPBK 772 L02 g1 (2639) - blocker: open-codes; a four-digit group in the ink where the fair copy 727 has `اطاعت` (moved from mabeyn1898); round 36: the printed codebook BOA A.}d.. 1074 has two entries one dropped digit away, 36392 اطاعت and 36439 اعانه (gokalpselamet reads 727 here as `و اعانه‌سنه`, this folder as `اطاعتدن`), so it stays a hole
-- HPBK 772 L04 g3 and g5 (E1_77629, E1_44229) - blocker: workable; the two words at that spot in the fair copy 727 cannot be read (moved from mabeyn1898); round 36: the printed codebook gives 77/629 مرقوم and 44/229 بودفعه (gokalpselamet, `sheets_550_595_772/printed_codebook_772.md`, PR #1773), which construe; not yet moved into `key.tsv` and the reading (the contributor offered that follow-up)
-- the printed System A codebook BOA A.}d.. 1074 (1894, şems and six further setting columns) against the whole folder - blocker: workable; found by gokalpselamet (PR #1773); it checks the four gloss-derived codes 63338, 15119, 15117, 45665 and corrects 45664 to تأمين (in 563 twice, 569 and 772; this folder has تاسيس, from its reading of 727, which the contributor reads as `تقرر و تأمينى`); 63336 is شقاوت مكرره in the book, so 772 L01 g1 reads شقى only as 63338 (the contributor reads the last digit as ٨); 55469 is دردست اجرا in the book, 55468 دردست. The BOA images may not be shared, so only someone with BOA online access can check the values; Brice Dudout's pre-registered run (comment on PR #1773) found the 33 cited entries cover 19/77 groups of 563 and 16/77 of 569, all already valued here, and nothing of the Edition 2 sheets (1901-1902), which seem to use another edition of the book
+- the printed System A codebook BOA A.}d.. 1074 (1894, şems and six further setting columns) against the whole folder - blocker: workable; found by gokalpselamet (PR #1773). Applied so far (11 Dec 2026): 77629 مرقوم and 44229 بودفعه on 772 L04, and 45664 = تامين (تأمين) in 563 (twice), 569 and 772, all marked `printed_codebook_Ad1074` in `key.tsv`. Still open from the book: 63336 is شقاوت مكرره there, so 772 L01 g1 reads شقى only as 63338 (a doubt in the last digit, see Transcription doubts); 55469 is دردست اجرا in the book and 55468 دردست, while `key.tsv` keeps 55469 = دردست from 727; the other Edition 1 codes of 563, 569 and 660 can be looked up only by someone with BOA online access. The BOA images may not be shared; Brice Dudout's pre-registered run (comment on PR #1773) found that the 33 cited entries cover 19/77 groups of 563 and 16/77 of 569, all already valued here, and nothing of the Edition 2 sheets (1901-1902), which seem to use another edition of the book
 - 149 of 591 code groups (103 distinct codes; `[?code]` in `reading.md`, status `hole` in `word_audit.tsv`) - blocker: open-codes; no gloss or clear copy beside them, mostly on bare Edition 1 sheets (`660, 563, 569`)
 - 7 codes marked `open` in `key.tsv` (3 `open_conflict` with conflicting glosses + 4 unconfirmed sibling `727/772` cursive groups) - blocker: open-codes
 - HPBK 660, 563, 569 (bare Edition 1 sheets) - blocker: open-codes; no interlinear gloss, key from other sheets only
@@ -158,7 +157,7 @@ The same book can serve the twelve sheets here. That is a separate pull request.
 - `38612` (`HPBK 772 L02 g3`) - read: `38612` (`E1_38612 = امتناع`, corrected from `28612`); checked: image, decode, transcription; 15x zoom shows the tall-hooked vertical stem of rik'a `٣` matching `37385`/`35531` and fitting `38586 اماله < 38612 امتناع < 38654 امنيت`.
 - `2639` (`HPBK 772 L02 g1`) - read: `2639` (kept open `[?2639]`); checked: image, decode, transcription; 15x zoom confirms clean empty paper before the 4-digit group (`corrections: 0`, matching `siblings_human_blind_v2.txt`); kept open.
 - `14788` (`HPBK 772 L03 g2`) - read: `14788` (`E1_14788 = ي`); checked: image, decode, transcription; Stage-08 15x zoom on `HPBK 600 L04-L05` confirms `14447=د` and `14788=ي` (`فردينك`, `فراري`), matching `HPBK 772 L03` `دردستي` and strict Page 14 order `14779 لا < 14788 ي < 14791 ء`.
-- `77629` & `44229` (`HPBK 772 L04 g3 & g5`) - read: `77629` and `44229` (kept open `[?E1_77629]`, `[?E1_44229]`); checked: image, decode, transcription; 20x high-contrast check on `HPBK 727 L02` shows `و قوت [...]`, not `مرقومك`, so both stay open.
+- `77629` & `44229` (`HPBK 772 L04 g3 & g5`) - read: `77629` and `44229` (kept open `[?E1_77629]`, `[?E1_44229]`); checked: image, decode, transcription; 20x high-contrast check on `HPBK 727 L02` shows `و قوت [...]`, not `مرقومك`, so both stay open. 11 Dec 2026: valued from the printed codebook BOA A.}d.. 1074 (77/629 مرقوم, 44/229 بودفعه; gokalpselamet), not from 727; the fourth digit of 44229 is listed below as a doubt.
 - 656 L05 g7 first 9 of 99472 (unclosed top loop) - read: 9; checked: image, decode; bare 660 L04 g2 = 79472 supports the -18 shift (contributor's check, not repeated here)
 - 600 L04 idx 294, 579 L03 idx 403, 551 L04 idx 525, 581 L05 idx 583 (gloss separations) - read: as listed above; checked: image (contributor), decode; not independently transcribed
 - 542 L05 g1, 551 L04 g6, 581 L05 g8 (clerk self-overwrites) - read: the later digit; checked: image (contributor); unresolved by a second reader
@@ -171,6 +170,7 @@ The same book can serve the twelve sheets here. That is a separate pull request.
 - `2639` (`HPBK 772 L02 g1`), second reader (gokalpselamet, 10 Dec 2026) - read: `3 6 [3|4] 9`; checked: image (6-8x, beside `38612` and `79472` on the same sheet), decode against the printed codebook BOA A.}d.. 1074; the first sign matches the first digit of `38612` (٣), the third is the clerk's ticked angle used for both ٣ and ٤; page 36 gives `36392 اطاعت` or `36439 اعانه`, both one dropped digit away; stays a hole (`sheets_550_595_772/printed_codebook_772.md`, note 2)
 - `44229` (`HPBK 772 L04 g5`), 4th digit (gokalpselamet, 10 Dec 2026) - read: ٢, as transcribed here; checked: image (6-8x), decode against A.}d.. 1074; the sign is the same ticked angle as in `2639`, so ٣ or ٤ (`44239 بوغازيچ`, `44249`) cannot be excluded from the ink alone; `44229 بودفعه` is the only one that construes (note 4)
 - `63336` (`HPBK 772 L01 g1`), 5th digit (gokalpselamet, 10 Dec 2026) - read: ٨ (`63338 شقى`); checked: image, decode against A.}d.. 1074, which prints `336 شقاوت مكرره` and `338 شقى`; the folder's gloss `شقي` needs ٨, so a second look at the last sign is asked for (note 1)
+- `55469` (`HPBK 772 L03 g1`), book value (gokalpselamet, 11 Dec 2026) - read: `55469`, kept as `دردست` in `key.tsv`; checked: decode against A.}d.. 1074, which prints `468 دردست` and `469 دردست اجرا`; with `14788 ي` the book value gives `دردست اجراى`, which also construes; the fair copy 727 has `دردستى`; unresolved whether the encipherer meant 468, and the word count is the same either way
 
 ## Maintainer review (9 Dec 2026, PR #1629, round 31)
 
@@ -179,6 +179,24 @@ The same book can serve the twelve sheets here. That is a separate pull request.
 - **The unified codebook** brings in values fitted on the fair copies 727 (for 772) and 766 (for 550) and on the 600 glosses. Those values read their own sheets by construction. Only their reuse on other sheets (563, 569, 579 ...) is evidence. The pre-registered v1 result stays NOT VALIDATED as recorded.
 - **Stale line fixed:** the 727/772 paragraph gave `E1_45664 = تبليغ`, `E1_84534 = امنيت` and `E1_37385 = اسايش`. `key.tsv` has `تاسيس`, `ولايت` and `ال`, and the paragraph now matches it (Brice Dudout's point 4 on PR #1570).
 - **One key, one folder:** this is the System A folder. The System A sheets filed in `mabeyn1902` (550, 595 = 600) and `mabeyn1898` (772) were moved here in the same round ("Round-31 split" above).
+
+## Printed codebook values applied (gokalpselamet, 11 Dec 2026)
+
+Follow-up to PR #1773, as offered there and asked in the round-36 review.
+- **`key.tsv`:** `E1_77629 = مرقوم` and `E1_44229 = بودفعه` (were open), and `E1_45664 = تامين`, the book's تأمين (was
+  `تاسيس`, from 727). The three rows carry `printed_codebook` / `printed_codebook_Ad1074` and are the book's şems
+  entries 77/629, 44/229 and 45/664 (BOA A.}d.. 1074, printed pages 62, 32 and 33; images 34R, 19R and 19L).
+  `key.tsv` now has 304 anchored codes and 5 open.
+- **Readings:** 772 L04 reads `⟦مرقومك⟧ ⟦بودفعه⟧`, and 772 L06, 563 L03 and L05 and 569 L05 read `⟦تامين⟧`. The
+  decodes, word audits, `SIGN-MAP.tsv`, the 727 alignment table and the 772 translation follow;
+  `unedited_decode.txt` (the frozen first decode) is unchanged. `SHA256SUMS.txt` is regenerated for the changed files
+  (it was already stale for NOTES.md, and lacked `printed_codebook_772.md`).
+- **Count:** 772 goes from 14/17 to 16/17 (one hole, 2639), and the target from 377/533 to 379/533 (0.711). Under the
+  strict count of the round-36 review, which also holds back 772 L01 g1 (63336, read as 63338) until a second reader
+  looks at it, 772 is 15/17.
+- **Not changed:** 63336 (`شقي` in `key.tsv`, from 727) and 55469 (`دردست`): both are listed as doubts against the
+  book. 2639 stays a hole. The BOA values were read by the contributor in BOA's online catalogue and cannot be shared;
+  nobody else has checked them on the page yet.
 
 ## Maintainer review (10 Dec 2026, PR #1773, round 36)
 
