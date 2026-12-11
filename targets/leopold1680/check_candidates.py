@@ -57,6 +57,14 @@ def check_other_period_keys(groups):
           sum(1 <= n <= 24 for n in certain), "of", len(certain))
 
 
+    carpio = json.loads((HERE.parent / "carpio1677" / "texts" / "key_decode.json").read_text())
+    covered = [n for n in certain if str(n) in carpio or f"{n} (struck)" in carpio]
+    print("Carpio: coverage allowing either stroke state:",
+          len(covered), "of", len(certain), "groups;", len(set(covered)), "values")
+    for number in (30, 36, 39, 44, 50, 62, 108, 224):
+        print(f"  {number}: plain {carpio.get(str(number))}, struck {carpio.get(f'{number} (struck)')}")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--quijote", type=Path, help="Project Gutenberg pg2000.txt, UTF-8")

@@ -203,3 +203,29 @@ The 1679 excerpt and the translated 1686 opening supply no
 attested continuation of *holgado de veer en ella*, so the
 first cipher groups remain unassigned.
 [Fabro Bremundán, part III, printed pp. 140–141](https://upload.wikimedia.org/wikipedia/commons/4/4f/Floro_historico_de_la_guerra_sagrada_contra_turcos._Tercera_parte%2C_que_contiene_los_sucesos_del_a%C3%B1o_MDCLXXXVI_%28IA_A1112078%29.pdf)
+
+## Carpio's 1677 key assigns different values to crossed numbers
+
+A closely dated Spanish diplomatic cipher supplies a specific
+parallel for the alternating appearance of **36** in Prague.
+The Carpio–Fuenmayor reconstruction distinguishes plain **36**
+(*na*) from crossed **36** (*es*), and plain **39** (*no*)
+from crossed **39** (*us*). Other pairs include **30** (*z*
+or *al*), **44** (*po* or *un*), and **50** (*ru* or *que*).
+This is a documented case where a cipher can use the same
+numeral in two tables distinguished by a crossing stroke.
+It gives a reason to preserve both ink treatments of **36**
+in the Prague transcription. It supplies no identification
+of the Prague stroke's purpose.
+[Carpio key and stroke convention](../carpio1677/NOTES.md#the-key)
+
+Allowing either of Carpio's states at every position, even
+where a stroke is clearly visible, gives an upper bound of
+**102 of 245** certain Prague groups, covering **25 distinct
+numbers**. The other 143 groups cannot be assigned by the
+published Carpio table in either state. The table has no
+entries for **62**, **108**, or **224**, so it supplies no
+complete reading for either the recurring pair or the
+opening two groups. The coverage test uses the reconstructed
+table in the project and leaves open any unpublished entries.
+Run `python targets/leopold1680/check_candidates.py`.
