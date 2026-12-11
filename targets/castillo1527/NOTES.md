@@ -9135,3 +9135,69 @@ for face in ("179r", "179v"):
                 print(i, sorted({normalize(w["reading"]) for w in source if
                                  signs[i - 1] in signs[int(w["first"]) - 1:int(w["last"])]}))
 ~~~
+
+### Joint date test allowing an extra or missing letter
+
+Repeat the witness-removal test for the unspaced phrase
+*en [day] de [month]* at 60–73. Use the four excluded
+intervals from the separate day and month test above.
+Allow one skipped written sign for shorter phrases, or
+one missing plaintext letter for longer ones. Score how
+many additional witness word types must be withheld.
+
+| Phrase length | Recto dates with zero additional removals | Verso |
+| --- | --- | --- |
+| 13, one written sign skipped | 5 May | 5 May, 11 March |
+| 14, written length retained | 5 March | 5 March |
+| 15, one missing plaintext letter | 5 March | 15 March |
+
+At the written length, other dates require withholding
+at least three recto or two verso word types. The shorter
+5 May reading fits both faces only with a skip, and the
+treasury record puts Castillo at Trujillo by 20 March.
+The other zero-removal alternatives from the verso need
+both a length edit and the removal of recto witnesses:
+two types for 11 March and two for 15 March. This supports
+the written-length 5 March reading while leaving its
+individual uncertain signs marked.
+
+~~~python
+from calendar import monthrange
+from collections import defaultdict
+from calendar_check import DAYS, MONTHS
+from capacity_check import normalize
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+date = signs[59:73]
+for face in ("179r", "179v"):
+    witnesses = defaultdict(set)
+    for w in rows("word_alignment.tsv"):
+        a, b = int(w["first"]), int(w["last"])
+        if (w["status"] == "read" and all(w[k].startswith(face) for k in ("from", "to"))
+                and all(b < l or a > r for l, r in ((37, 96), (137, 277), (307, 328), (417, 573)))):
+            word = normalize(w["reading"])
+            for sign, letter in zip(signs[a - 1:b], word, strict=True):
+                witnesses[sign, letter].add(word)
+    best = {}
+    for m, months in enumerate(MONTHS, 1):
+        for d, days in enumerate(DAYS[:monthrange(1527, m)[1]], 1):
+            for phrase in {normalize(f"en{x}de{y}".replace(" ", "")) for x in days for y in months}:
+                delta = len(phrase) - len(date)
+                if delta == -1:
+                    trials = [(date[:i] + date[i + 1:], phrase) for i in range(len(date))]
+                elif delta == 1:
+                    trials = [(date, phrase[:i] + phrase[i + 1:]) for i in range(len(phrase))]
+                elif delta == 0:
+                    trials = [(date, phrase)]
+                else:
+                    continue
+                key = delta, d, m
+                for glyphs, letters in trials:
+                    pairs = set(zip(glyphs, letters, strict=True))
+                    removed = set().union(*(types for (s, c), types in witnesses.items()
+                                            if any(t == s and v != c for t, v in pairs)))
+                    best[key] = min(best.get(key, len(removed)), len(removed))
+    for delta in (-1, 0, 1):
+        print(face, delta, sorted((v, d, m) for (n, d, m), v in best.items() if n == delta)[:10])
+~~~
