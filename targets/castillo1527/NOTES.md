@@ -9647,3 +9647,24 @@ override the 20 March 1527 treasury terminus or
 the cipher's proposed 5 March.
 [1976 account, PDF p. 89](https://sajurin.enriquebolanos.org/docs/RC_1976_07a09_N152.pdf#page=89)
 · [Note 34, PDF p. 104](https://sajurin.enriquebolanos.org/docs/RC_1976_07a09_N152.pdf#page=104)
+
+### A second route into Indiferente 1092
+
+The Enrique Otte collection contains notes on incoming
+letters to the Council of the Indies from 1519 to 1570,
+drawn from Indiferente 1092 and 1093. The inventory
+locates them at **FDEO 18, no. 6**. The notes may help
+identify the entry for Castillo's 1531 memorial
+(Indiferente 1092, no. 36). The inventory describes the
+two legajos together and supplies no item-level
+confirmation that Otte noted no. 36.
+
+The Centro de Estudios Andaluces lists the collection
+as consultable by request. The public PARES results
+located the parent series and other 1531 entries in the
+legajo, but did not retrieve no. 36. The dating and
+shelfmark for the memorial remain those of the published
+citation above. Neither catalogue gives a new freight
+figure.
+[Otte inventory, FDEO 18 no. 6, PDF p. 126](https://centrodeestudiosandaluces.es/datos/factoriaideas/ifo9_09.pdf#page=126)
+· [Centro de Estudios Andaluces, Fondo Otte](https://www.fundacioncentra.eu/documentacion/cat/fondo-otte)
