@@ -108,10 +108,11 @@
 <ul>
 <li>The values run from 10 to 224 and fall in blocks: 10&ndash;17, 30&ndash;67, 72&ndash;105 and 108&ndash;154, with 181, 202 and 224 standing alone. None lies in the twenties.</li>
 <li>The commonest are 39 (13 times), 50 (11), 62 (9), 123 (9), 30 (8) and 114 (8). Thirty-five values occur once. The index of coincidence is 0.0165.</li>
-<li>The pair <span class="c">62 39</span> occurs six times (six of the nine 62s are followed by 39), and <span class="c">59 129 104</span> twice, both in line 18.</li>
+<li>The pair <span class="c">62 39</span> occurs six times (six of the nine 62s are followed by 39), and <span class="c">59 129 104</span> twice, both in line 18. Every other pair occurs at most twice, and none of 10,000 shuffles of the groups within each line produced any pair six times. Pairs as frequent occur in other ciphers of the period, as a word, inside a word or across a word break, so the repeat alone does not say what <span class="c">62 39</span> stands for.</li>
+<li>In line 18 the two copies of <span class="c">59 129 104</span> both run on into <span class="c">62 39</span>, once with a <span class="c">52</span> in between. Leaving out that one 52 gives the only five-group repeat in the letter; leaving out any other single group, or any two values together, gives none, and the other five 52s create no new repeat. In dated Balbases letters the same kind of alignment arises when a group carrying plaintext (<i>de</i>, <i>mi</i>, <i>mo</i>) drops out, so this does not show that 52 is a null.</li>
 </ul>
 
-<p>Most groups have a long pen-stroke through them. A few sit in gaps of the stroke: 224 every time it occurs, and 154, 150, 143, 139, 202, 72 and 48. Whether the stroke means anything (nulls, a word-end mark, or a flourish) is open, and it is not transcribed.</p>
+<p>Most groups have a long pen-stroke through them. The first notes, made from the whole page, put 224 every time it occurs, and 154, 150, 143, 139, 202, 72 and 48, in gaps of the stroke. The two crops shown here confirm five gaps among 73 scored groups: two of the four 224s (lines 1 and 3), the 154 in line 3, the 36 in line 2 and the last group, 44; the other two 224s and the 202 lie outside the crops. The same number can be treated both ways: the other 36 on these crops, at the end of line 5, is crossed. Whether the stroke means anything (nulls, a word-end mark, or a flourish) is open; it is recorded for lines 1&ndash;6, three groups of line 19 and line 20 in <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/leopold1680/strokes.txt">strokes.txt</a>, not in the transcription.</p>
 
 <p>Five readings are marked doubtful: 181 (line 6), 75 (line 11), 45 (line 14), 104 (line 15) and 120 (line 19). They were looked at again enlarged; with no reading to test them against, they stay marked.</p>
 
@@ -126,9 +127,11 @@
 <tr><td>Search for an existing decipherment or key: the project&rsquo;s DECODE ledgers and known-target list, Tomokiyo&rsquo;s <i>habsburg.htm</i>, the SNAC mirror of the BNE title, web searches in English, Spanish and German</td><td>Nothing. Tomokiyo records that Leopold used cipher personally (Auer p.&nbsp;158) but gives no decipherment of any letter to Charles II. A Huntington Library record that came up in the search was not opened.</td></tr>
 <tr><td>Control: a letter-level homophonic solver (<code translate="no">solve_homophonic.py</code>, 85 symbols to 24 letters, order-5 Spanish model without spaces, 300,000 steps &times; 6 restarts) on two Spanish texts of 250 letters, each enciphered with a random homophonic key of 81&ndash;82 symbols</td><td>4&ndash;22% of letters right. Restart scores &minus;487 to &minus;541 (best &minus;487 and &minus;509), while the true plaintext scores about &minus;380: the search does not reach the answer at this length.</td></tr>
 <tr><td>The same solver on the letter, 6 restarts</td><td>Best &minus;488.6, pseudo-Spanish with no stable words. Since the same solver fails its controls, this output is not evidence of anything.</td></tr>
+<tr><td>Period keys tried on the groups (December 2026, minimumnz with OpenAI Codex, PR #1870 and earlier): the 1664 Grana excerpt and the published limits of Vienna codes Cg.51/52, the Dörffler key (1682&ndash;90), Charles XI&rsquo;s 1677 key and the Balbases margins (<a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/leopold1680/key_search.md">key_search.md</a>)</td><td>None gives Spanish or German. Cg.52 starts at 100 and the letter has 160 certain groups below 100; Dörffler&rsquo;s key gives <i>w z</i> for 62 39, a pair that never occurs in his own seven letters.</td></tr>
+<tr><td>Published null rules (DECODE 423, 425 and the examples for 443) and constructed Spanish phrases on business before the king in February 1680 (the Polish envoy, the queen&rsquo;s entry into Madrid, the government of Flanders), each placed at the opening and at every start, against 99 or 999 shuffles of the groups (December 2026, minimumnz with OpenAI Codex, PR #1870; <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/leopold1680/key_search.md">key_search.md</a>)</td><td>No null rule is accepted: rule 423 drops only three groups, and 425 and 443 each break up <span class="c">62 39</span>. No phrase fits from the opening, and the fits elsewhere are matched by shuffled text (the best, a 54-letter phrase about the Neuburg prince, by 55 of 999 shuffles).</td></tr>
 </table>
 
-<p>The solver tests only one hypothesis, a letter cipher with homophones. A syllabic or nomenclator reading of the value blocks, and the meaning of the stroke, were not tried.</p>
+<p>The solver tests only one hypothesis, a letter cipher with homophones. A syllabic or nomenclator reading of the value blocks was not tried, and the meaning of the stroke was tested only in part (224 as a separator or a silent group, in <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/leopold1680/NOTES.md">NOTES.md</a>).</p>
 
 <h2 id="unblock"><span class="num">04</span> What would unblock it</h2>
 
@@ -156,13 +159,13 @@
 <p class="muted">The transcription, the solver, its control outputs and the notes are in <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/leopold1680"><code translate="no">targets/leopold1680/</code></a>.</p>
 <!-- cite:start -->
 <details class="cite" id="cite"><summary>Cite this page</summary>
-<p class="citetext">Daniel Bourdeau, “Leopold I to Charles II of Spain, Prague, 1680”, Cyphersolver, posted 8 December 2026, repository commit a766064f92, https://cyphersolver.com/leopold1680.html.</p>
-<p class="citebtns"><button type="button" data-copy="Daniel Bourdeau, “Leopold I to Charles II of Spain, Prague, 1680”, Cyphersolver, posted 8 December 2026, repository commit a766064f92, https://cyphersolver.com/leopold1680.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-leopold1680,
+<p class="citetext">Daniel Bourdeau, “Leopold I to Charles II of Spain, Prague, 1680”, Cyphersolver, posted 8 December 2026, repository commit 825e627998, https://cyphersolver.com/leopold1680.html.</p>
+<p class="citebtns"><button type="button" data-copy="Daniel Bourdeau, “Leopold I to Charles II of Spain, Prague, 1680”, Cyphersolver, posted 8 December 2026, repository commit 825e627998, https://cyphersolver.com/leopold1680.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-leopold1680,
   author = {Daniel Bourdeau},
   title = {Leopold I to Charles II of Spain, Prague, 1680},
   year = {2026},
   howpublished = {Cyphersolver},
-  note = {posted 8 December 2026, repository commit a766064f92},
+  note = {posted 8 December 2026, repository commit 825e627998},
   url = {https://cyphersolver.com/leopold1680.html}
 }">Copy BibTeX</button></p>
 </details>
