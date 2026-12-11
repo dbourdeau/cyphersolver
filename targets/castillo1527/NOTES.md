@@ -4444,11 +4444,18 @@ Ida Altman's biographical file records a merchant named Hernán Pérez
 who testified at Santo Domingo in 1534. Her entry cites **AGI,
 SANTO_DOMINGO, 10, N. 5**. Under Diego Caballero she identifies the
 same file as a deposition about Caballero's duties and pay as
-accountant in Hispaniola. The witness is a geographically closer
+accountant in Hispaniola. PARES identifies the file as a single
+expediente formed in 1534 and also lists a petition and a letter
+from 1535. Request the merchant's witness declaration from the
+1534 inquiry. The catalogue's partial-digitization label applies
+to the Audiencia division. It does not establish that this item
+has images online, and no witness images were retrieved.
+The witness is a geographically closer
 lead than the 1525 licence for Cubagua. His testimony could establish
 how long he had been in Hispaniola or give another identifying detail.
 The biographical entry provides neither and gives no vessel.
-[Altman, Caballero, printed p. 21](https://ufdcimages.uflib.ufl.edu/AA/00/07/90/36/00001/BioInfo_SpaniardsGreaterAntilles1493-1550.pdf#page=26)
+[PARES, Caballero expediente](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/394704)
+· [Altman, Caballero, printed p. 21](https://ufdcimages.uflib.ufl.edu/AA/00/07/90/36/00001/BioInfo_SpaniardsGreaterAntilles1493-1550.pdf#page=26)
 · [Altman, Pérez, printed p. 108](https://ufdcimages.uflib.ufl.edu/AA/00/07/90/36/00001/BioInfo_SpaniardsGreaterAntilles1493-1550.pdf#page=113)
 
 Antonia Heredia Herrera's list from the Seville trade registers
