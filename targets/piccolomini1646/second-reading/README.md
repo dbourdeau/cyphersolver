@@ -108,3 +108,26 @@ things.
 From this directory, `rg -n '\{' frame-*.tsv` shows the
 underlying marks. After replaying each frame, compare its
 standard output with the corresponding `decryption-*.txt`.
+
+### Finding the archival frames
+
+Porta fontium lists two finding aids for the Náchod
+Piccolomini papers: **24**, *Korespondence Ottavia
+Piccolomini*, and **28**, *Rodinný archiv Piccolomini
+1431–1881, rejstřík*. The bibliography of the Czech
+Academy of Sciences separately describes no. 28 as a
+108-page index from 1984. These are finding-aid numbers.
+For the two letters the item numbers remain **24874**
+and **24876**.
+
+Vlnas describes using a separate reading-room aid that
+maps item-number ranges to microfilm reels. Chapter 3.2
+explains the lookup but gives no reel number for either
+frame. The item pages did not load in this check. Use
+the two item numbers and the Náchod fonds when seeking
+the originals or the corresponding reel. The online
+guide and thesis supply no higher-resolution images of
+these items.
+[Porta fontium, fonds and finding aids](https://www.portafontium.eu/cbguide/soaz/267?page=3)
+· [Czech Academy bibliography, no. 28](https://biblio.hiu.cas.cz/custom/pdf/bibliografie-rod_schaumburg_lippe.pdf#page=1)
+· [Vlnas, chapter 3.2, printed pp. 23–24](https://theses.cz/id/p3p2kb/STAG89021.pdf#page=23)
