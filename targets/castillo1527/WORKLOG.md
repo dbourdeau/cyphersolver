@@ -311,3 +311,7 @@ and **a**. See the date witness table in NOTES.md.
 Withheld all standalone conjunctions and checked the six accepted
 examples against other read words on the opposite face. All six recover
 e. This supplies a spelling comparison for provisional E aribados.
+
+Calibrated the s/p comparison for the first town noun on accepted word
+initials and all accepted occurrences of sign 24. The models favor p
+in the disputed context but favor s at every accepted sign 24 witness.

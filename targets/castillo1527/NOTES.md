@@ -8660,3 +8660,67 @@ for face in ("179r", "179v"):
             i = int(w["first"])
             print(face, w["from"], groups[i - 1], pattern_at(groups, evidence, i, i))
 ~~~
+
+### Calibrating the initial s/p comparison
+
+The earlier two-letter test favors **p** for the initial
+of the first town noun even with the fifth letter held
+at literal **i**. To calibrate that comparison, hide the
+initial letter of each distinct accepted word beginning
+with **s** or **p**, excluding the second *pueblos*.
+Score just **s** and **p** with up to four letters of
+right context within the word.
+
+| Model | Correct s | Correct p | p minus s for `_uebios` |
+| --- | ---: | ---: | ---: |
+| Golden Age | 5/5 | 8/9 | +1.702 |
+| Regional | 5/5 | 9/9 | +4.762 |
+
+The Golden Age model prefers **s** for *pesos*, an
+accepted word that is particularly relevant to this
+letter. Both models nevertheless prefer **s** in all
+ten accepted occurrences of sign 24 when the rest of
+each word is supplied. The initial of the first town
+noun is therefore an exception to the ordinary
+agreement between the language comparison and the
+reading of sign 24. Keep the literal `suebios` in the
+alignment and bracket the contextual *pueblos*.
+
+~~~sh
+python - "$sample/corrected.txt" <<'PY'
+import sys
+from pathlib import Path
+
+from freight_check import lm, rank_gap
+from replay import rows
+
+groups = [s for r in rows("decipherment.tsv") for s in r["reviewed_groups"].split()]
+words = [w for w in rows("word_alignment.tsv")
+         if w["status"] == "read" and w["first"] != "533"]
+initials = {w["working_decode"] for w in words if w["working_decode"].startswith(("s", "p"))}
+regional = lm.norm(Path(sys.argv[1]).read_text(encoding="utf-8"), "early", False)
+for name in ("Golden Age", "Regional"):
+    models = {n: (lm.load("es-golden-age-nospace", order=n) if name == "Golden Age"
+                  else lm.DenseLM.build(regional, n, lm.alphabet("early", False)))
+              for n in range(1, 6)}
+
+    def margin(context):
+        _, score = rank_gap(context, models)
+        return score["p"] - score["s"]
+
+    print(name, margin("_uebios"))
+    for initial in ("s", "p"):
+        trials = {w: margin("_" + w[1:5]) for w in sorted(initials) if w[0] == initial}
+        misses = [w for w, m in trials.items() if (m >= 0 if initial == "s" else m <= 0)]
+        print(initial, len(trials) - len(misses), len(trials), misses)
+
+    signs_24 = []
+    for w in words:
+        first, last = int(w["first"]), int(w["last"])
+        word = w["working_decode"]
+        for i, sign in enumerate(groups[first - 1:last]):
+            if sign == "24":
+                signs_24.append(margin(word[max(0, i - 4):i] + "_" + word[i + 1:i + 5]))
+    print("sign 24 votes for s", sum(m < 0 for m in signs_24), len(signs_24))
+PY
+~~~
