@@ -231,6 +231,12 @@
    "kind": "verification",
    "what": "Maintainer review of PR #1698 (round 33): check.py and check_frame.py replayed (15 spans; 633 signs, 110 words, 16 repairs, output identical to decryption-24874.txt); four repaired words of 24876 left unbracketed in lettura-24876.txt marked; word measure 92/111 and 38/48 (0.818 over both); readings read as Italian sentences against the translations (coherent, holes scattered; grade B); photographs not seen (theses.cz refused by the session's proxy). Class read in part, the gaps blocked by the resolution of the only images.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "transcription",
+   "what": "Compared three disputed letters on 24874 L09–11 with militare and politica on signed 24873 and di far… on 24873_1. The three words militia, politico and perfeta follow directly from the revised sign copy and the published key. Kept the t/l on L12 unresolved. A second model independently inspected the shapes.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -300,7 +306,7 @@
     "language": "it",
     "state": "read in part",
     "summary": "The writer expects Piccolomini has received his letter of the thirteenth. The archduke was gratified by Piccolomini’s letter and offer of an account of military and civil government in the Low Countries, and wants a detailed report. The writer closes by promising news of Salamanca.",
-    "note": "Twenty manuscript lines, 110 cipher words after rejoining eight line splits. On the revised sign copy 94 words require no repair under the key, including ordinary homograph choices, and 16 have an explicit repair. L03 titulature, L07 la, L13 io/so and a probable clear abbreviation on L14 remain uncertain. The 116-unit first edition is independently reproducible.",
+    "note": "Twenty manuscript lines, 110 cipher words after rejoining eight line splits. On the revised sign copy 97 words require no repair under the key, including ordinary homograph choices, and 13 have an explicit repair. L03 titulature, L07 la, L13 io/so and a probable clear abbreviation on L14 remain uncertain. The 116-unit first edition is independently reproducible.",
     "reading_review": {
      "grade": "B",
      "by": "OpenAI Codex (GPT-6), full-frame independent model reading and a second blind reading of L01–05",
@@ -309,8 +315,8 @@
      "independent": true
     },
     "cipher_words": 111,
-    "holes": 19,
-    "read_share": 0.829
+    "holes": 16,
+    "read_share": 0.856
    },
    {
     "doc": "24876",
@@ -354,9 +360,9 @@
   "key_file": "key.tsv",
   "gaps": [
    {
-    "item": "24874: 19 bracketed words (16 explicit repairs, the io/so homograph on L13 and la on L07)",
+    "item": "24874: 16 words marked uncertain by the reading measure, including the title on L03, la on L07 and io/so on L13.",
     "blocker": "illegible",
-    "detail": "The only images are Vlnas's photographs of a microfilm-reader screen (2200 x 1650 px, a letter about 15-20 px high): the damaged title on L03, blotted letters, f/p and t/6 look-alikes. A clean scan would have to be ordered from SOA Zámrsk (not done)."
+    "detail": "The only images are Vlnas's photographs of a microfilm-reader screen (2200 x 1650 px, a letter about 15-20 px high): the damaged title on L03, blotted letters, the t/l distinction in avertimenti. A clean scan would have to be ordered from SOA Zámrsk (not done)."
    },
    {
     "item": "24876: 10 bracketed words (vengono, et, tuttavia, conforme, importa, in, particolare, il, tutti, modi)",
@@ -366,7 +372,7 @@
    {
     "item": "s/5 and g/q/9 homographs",
     "blocker": "illegible",
-    "detail": "Chosen by sense and counted as sure, as in the November edition; in 24874 only 46 of 110 cipher words carry neither a repair nor a class sign."
+    "detail": "Chosen by sense and counted as sure, as in the November edition; in 24874 only 49 of 110 cipher words carry neither a repair nor a class sign."
    },
    {
     "item": "Clear passages around the cipher",
@@ -374,8 +380,8 @@
     "detail": "Given as draft readings from the photographs (second-reading/24874.md, 24876.md); outside the cipher count."
    }
   ],
-  "fraction_read": 0.818,
+  "fraction_read": 0.836,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Word measure (research/reading_audit/v10_relabel.measure_text) on second-reading/lettura-24874.txt and lettura-24876.txt, leaving out the clear abbreviations S. A. and V. E. (2 tokens each): 24874 92 of 111 words sure, 24876 38 of 48 (after the review of 10 Dec 2026 bracketed the four repaired words tuttavia, in, particolare, il that the reading had left unmarked); 130 of 159 (0.818). On the contributor's cipher-word basis 94/110 and 37/47."
+  "fraction_read_source": "Word measure (research/reading_audit/v10_relabel.measure_text) on second-reading/lettura-24874.txt and lettura-24876.txt with the clear abbreviations S. A. and V. E. excluded: 24874 gives 95 of 111 words sure, 24876 gives 38 of 48, and the combined figure is 133 of 159 (0.836). On the sign-copy measure 97/110 and 37/47 need no editorial repair."
  }
 }

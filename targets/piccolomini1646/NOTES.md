@@ -8,8 +8,8 @@ below. No human palaeographer has checked the text. An independent AI language-m
 review lowered both letters to "decoded, not read" (see "Reading review").
 
 Status: read in part (maintainer review of PR #1698, 10 Dec 2026). minimumnz's second reading (OpenAI Codex, December 2026;
-`second-reading/`) gives a new sign copy of both letters and readings that build sentences: 24874 92 of 111 words sure,
-24876 38 of 48 (0.818 over both; word measure on `second-reading/lettura-*.txt`, clear abbreviations left out). The holes
+`second-reading/`) gives a new sign copy of both letters and readings that build sentences: after [three consonants were checked against the signed letter](second-reading/24874.md#three-consonants-in-the-request-for-a-report), 24874 has 95 of 111 words sure,
+24876 38 of 48 (0.836 over both; word measure on `second-reading/lettura-*.txt`, clear abbreviations left out). The holes
 are blocked by the resolution of the only images (Vlnas's photographs of a microfilm screen). The November edition below,
 with its "decoded, not read" review, is kept as the first pass; its counts are superseded. 24873 (with 24873_1, 24873_2) is
 the key source and a control, not claimed.
@@ -239,7 +239,7 @@ From issue #1697 and PR #1698 by minimumnz, with OpenAI Codex (GPT-6): `second-r
 
 ## Remaining gaps
 
-- 24874: 19 bracketed words (16 marked repairs, io/so on L13, la on L07) - blocker: illegible; the only images are photographs of a microfilm-reader screen (a letter about 15-20 px high); a clean scan would have to be ordered from SOA Zámrsk
+- 24874: 16 words marked uncertain by the reading measure, including the L13 io/so and L07 la - blocker: illegible; the only images are photographs of a microfilm-reader screen (a letter about 15-20 px high); a clean scan would have to be ordered from SOA Zámrsk
 - 24876: 10 bracketed words (vengono, et, tuttavia, conforme, importa, in, particolare, il, tutti, modi) - blocker: illegible; same photographs; V. E. is a conjectural clear abbreviation outside the count
 - s/5 and g/q/9 homographs decided by sense - blocker: illegible; the two forms are not separable at this resolution
 - clear passages around the cipher, given as draft readings (outside the count) - blocker: illegible; same photographs
@@ -256,7 +256,7 @@ From issue #1697 and PR #1698 by minimumnz, with OpenAI Codex (GPT-6): `second-r
 ## Transcription doubts
 
 - titulature and blotted letters, 24874 L03-L06 - read: [Alteza?] [Serenissima?], [la?], [che?], [essibisce?]; checked: image, decode, transcription (two separate model copies); the photograph does not settle them, kept as holes
-- t/6 and f/p look-alikes, 24874 L08-L11 - read: [militia?], [politico?], [perfeta?]; checked: image, decode; kept as holes
+- 24874 L08–11: *militia, politico, perfeta*. The corresponding t and f occur in the neighboring signed letter of 13 November. The later t of *avertimenti* on L12 remains doubtful. [Images, coordinates and sign comparisons](second-reading/24874.md#three-consonants-in-the-request-for-a-report)
 - io/so and the S. A. strokes, 24874 L13-L14 - read: [io?], [S. A.?]; checked: image, decode; kept as holes (S. A. outside the count)
 - 24876 repairs, L01-L08 - read: the ten bracketed words listed under Remaining gaps; checked: image, decode, transcription (passages.tsv); kept as holes
 
