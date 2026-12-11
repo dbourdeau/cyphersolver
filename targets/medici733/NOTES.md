@@ -506,10 +506,10 @@ python targets/medici733/inspect_signs.py SCANS /tmp/medici-verso-loop-candidate
 ### Unassigned signs by line position
 
 Before the latest assignment, the first and last three positions
-of each recto line had 18 and 11 unresolved signs respectively
-out of 69 each. Interior positions had 141 out of 552. On the
-verso the corresponding counts were 8 and 5 out of 45 each at
-the ends and 100 out of 328 in the interior. These are counts in
+of each recto line had 18 and 10 unresolved signs respectively
+out of 69 each. Interior positions had 129 out of 552. On the
+verso the corresponding counts were 6 and 4 out of 45 each at
+the ends and 87 out of 327 in the interior. These are counts in
 the reviewed stream, so they describe the unresolved work and
 also reflect which signs have been examined. Recto line 17 had
 the most unresolved positions on a single line, 15 of 33.
