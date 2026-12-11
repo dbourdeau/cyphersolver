@@ -3568,3 +3568,51 @@ for face in ("179r", "179v"):
                                 for number, forms in quantities.items())
                 print(face, blocked, trial, unit, scores[:5])
 ~~~
+
+### Native comparison of the first sign in the capacity unit
+
+In the upright native bitonal recto, compare the windows
+x390–452, y819–874 at r.9.3 and x775–815, y899–954 at
+r.11.13. The traces have the same pair of compact humps
+and terminal downstroke. The smaller form in the second
+line, near x735–775, y570–625, has a detached upper bar
+over its short uprights. The two unbarred forms show no
+such stroke. The native image supports keeping the
+freight and capacity signs together while retaining
+the distinction from `smallMbar`.
+[Mena García, printed p. 251, PDF p. 33](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
+
+With all of 137–277 excluded, the recto reads
+`?oneladas` at 193–201 and the verso reads `?o?eladas`.
+The preceding sign ff, at 192, independently reads
+**e** on both faces, supported by five recto words
+and twelve verso words. The next sign, at 193, is
+`smallM` and has zero outside witnesses. The proposed
+*quinze toneladas* assigns the **e** to the numeral
+and the new **t** to the unit, setting aside 191.
+It does not change ff to **t**. *Toneladas* costs
+zero edits on either face with that free initial.
+*Tonelladas*, *tonelada* and *tonelados* each cost
+one, and *toneles* costs three. Thus there is support
+for the plural ending and the spelling after the
+initial even without any reading of the freight
+word. The value **t** still comes from context at
+its two occurrences.
+
+Replay from the target directory.
+
+~~~python
+from capacity_check import distance, normalize, pattern_at, sign_evidence
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+outside = [w for w in rows("word_alignment.tsv")
+           if int(w["last"]) < 137 or int(w["first"]) > 277]
+for face in ("179r", "179v"):
+    source = [w for w in outside if w["from"].startswith(face) and w["to"].startswith(face)]
+    evidence = sign_evidence(signs, source)
+    mask, counts = pattern_at(signs, evidence, 193, 201)
+    print(face, mask, counts, evidence[signs[191]])
+    for spelling in ("toneladas", "tonelladas", "tonelada", "tonelados", "toneles"):
+        print(spelling, distance(mask, normalize(spelling)))
+~~~
