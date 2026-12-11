@@ -1240,3 +1240,30 @@ for width in range(2, 9):
                 counts[tuple(sorted(marks))] += 1
     print(width, counts)
 ~~~
+
+### Bracket boundaries in three crowded passages
+
+At v9.13 the lower spots are visible on both
+registered faces, and a heavy reverse upright
+overlaps the expected right edge of the bracket.
+At v10.25 the upper and lower arms appear to
+extend left, but the large loop on the reverse
+crosses their junction. The two lower spots also
+have counterparts in the reverse crop. Compare
+r17.17 for a clear unmarked bracket and r7.33
+for a left-open bracket with two detached dots.
+Neither crowded verso example establishes the
+full dotted form.
+
+At r11.10 the top and left edges of the
+right-open bracket survive. The apparent interior
+arm and lower edge lie in the overlap with a
+dark reverse junction. The cleaner open square
+r10.26 and the underlined bracket r7.25 show
+the boundary distinctions that cannot be
+reconstructed securely at r11.10. All three
+positions remain open.
+
+~~~sh
+python inspect_signs.py /path/to/scans crowded-brackets.png --context v9.13 v10.25 r17.17 r7.33 r11.10 r10.26 r7.25
+~~~
