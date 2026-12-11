@@ -590,8 +590,16 @@ One contextual expansion of those initials is *S. F. L.*,
 The open-top cell allows f without a point, and the last
 cell allows l with one point. In the native crop
 (x=1689–1742, y=882–913), there is a dark patch low inside
-the open-top cell, close to its basal stroke. A separate
-point would give p. The last bracket's interior is
+the open-top cell, close to its basal stroke. Compare
+the bare f of *nottvrft* higher on the leaf
+(frame 4 x=1541–1561, y=831–848) with the reply
+cell at x=1703–1724, y=890–905. Both have two
+uprights and an open top. The f in *nottvrft*
+has a relatively even foot, whereas the dark
+ink in the reply cell thickens the turn where
+its left upright meets the foot. A separate
+interior point would give p. The crop leaves
+the patch's status uncertain. The last bracket's interior is
 lighter and shows no isolated point comparable to the
 one in the first corner for s. Both counts are uncertain,
 so *S. F. L.* remains outside the strict replay. The
