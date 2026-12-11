@@ -147,3 +147,31 @@ an April dispatch. None of the reports identifies this
 cipher folio as a document he carried.
 [Villars, letters XIII–XIV](https://www.gutenberg.org/cache/epub/29476/pg29476-images.html)
 · [Medinaceli and Ridolfi locators, nn. 31–32](https://www.rivistamodo.it/wp-content/uploads/2023/10/rivista-MoDo-2023.pdf#page=165)
+
+## Locating the Tuscan and Genoese reports in their series
+
+The Florence inventory confirms that **Mediceo del Principato,
+filza 5065** covers **11 November 1677 to 23 December 1681**.
+It describes this correspondence to Cosimo under the papers
+kept by secretary Apollonio Bassetti, with draft replies. The
+archival description and citations to Ridolfi letters to both
+Cosimo and secretary Juan Amoni show that the search should
+include both addressees. The Florence digitization project
+lists color scans for selected other series and dates. I did
+not locate images of Ridolfi's May report in that portal.
+[Florence inventory, PDF p. 104](https://archiviodistatofirenze.cultura.gov.it/asfi/fileadmin/risorse/allegati_inventari_on_line/s17_inventario.pdf#page=104)
+· [Digitization coverage](https://archiviodistatofirenze.cultura.gov.it/archividigitali/complesso-archivistico/?id=15)
+
+A separate Genoese witness covers the whole interval. Vitale's
+inventory gives Gian Benedetto Pichenotti's Madrid dispatches
+from **3 January to 19 December 1680** at **Archivio di Stato di
+Genova, Lettere Ministri Spagna, 50-2459**. Sánchez García de la
+Cruz cites the **23 February 1680** dispatch in that volume.
+For the French side, Lobato locates a Villars dispatch from
+Madrid dated **4 April 1680** in **CP Espagne 64, ff. 331v–333**.
+These references narrow the search to contemporary reporting
+on both sides of the cipher's date. They do not identify a
+copy of the royal letter or establish its carrier.
+[Vitale, printed p. 181, Pichenotti entry](https://archiviodistatogenova.cultura.gov.it/fileadmin/risorse/pdf/diplomatici_e_consoli.pdf#page=194)
+· [Pichenotti citation, n. 43](https://revistas.usal.es/dos/index.php/1576-7914/es/article/download/31401/29292/117327#page=17)
+· [Villars citation, Lobato, n. 19](https://dokumen.pub/teatro-y-poder-en-la-epoca-de-carlos-ii-fiestas-en-torno-a-reyes-y-virreyes-9783964560223.html)
