@@ -5938,3 +5938,38 @@ for face in ("179r", "179v"):
         phrase = f"a {noun} que estan {participle} de"
         print(phrase, distance(mask, normalize("".join(phrase.split()))))
 ~~~
+
+### What a global key change would cost at the first town noun
+
+The two signs behind literal `suebios` have distinct effects
+on the rest of the reading. Changing sign **24** to **p**
+would also change the final **s** in this same word and
+break ten signs in words currently marked read, six on
+the recto and four on the verso. Changing **V** to **l**
+would repair the fifth character here but break eight
+accepted words, six on the recto and two on the verso.
+Those include *navío*, *Truxillo*, *provincia* and
+*sabiendo*, each with **i** in the corresponding position.
+These costs use the reviewed sign labels throughout.
+They quantify why the proposed first *pueblos* stays
+a local editorial reading.
+
+~~~python
+from collections import Counter
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+words = [w for w in rows("word_alignment.tsv") if w["status"] == "read"]
+for index in (431, 435):
+    sign = signs[index - 1]
+    counts = Counter()
+    for word in words:
+        start, stop = int(word["first"]) - 1, int(word["last"])
+        for offset, label in enumerate(signs[start:stop]):
+            if label == sign:
+                value = word["working_decode"][offset]
+                face = word["from"].split(".")[0]
+                counts[face, value] += 1
+                print(start + offset + 1, word["reading"], value)
+    print(sign, signs.count(sign), dict(counts))
+~~~
