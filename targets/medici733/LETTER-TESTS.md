@@ -35,3 +35,58 @@ We also tested whether adjacent signs tend to alternate between two groups. On o
 | 734 last six → first six lines | 88/126 (69.8%) | 50.7% | .0005 |
 
 The 733 partition predicts some alternation on the other face. Many processes can yield that pattern. The two labels have no established vowel, consonant or syllable values. This comparison retains the ordinary 734 null symbols as classes and excludes its marked deletions and unresolved final AC. Reproduce it with `python test_alternation.py`.
+
+### Fixed-letter openings after the loan request
+
+The clear Italian on v12 says that advancing the
+money is now impossible. The first cipher stretch
+on that line has **13 positions**, of which ten
+are classified and all ten differ. The first two
+signs on v13 also have distinct families with
+respect to the entire v12 run. Under the
+one-letter-per-family hypothesis with homophones,
+any 15-letter sequence can be fitted at v12.1
+without an internal conflict. A short apparent
+reading has little evidentiary value here.
+
+The first two repeat constraints come at positions
+16 and 17 of the cipher stretch, including its
+continuation on v13. Position 16 must match
+position 4 and position 17 must match position 1.
+At v12.1, plausible language such as *non potremo
+farlo* fits in 15 letters before either constraint.
+Longer trial phrases such as *non sapiamo come
+fare*, *non vediamo altro modo* and *non possiamo
+prestargli* fail both constraints. Starting at
+v12.2, to allow for a doubtful first boundary,
+each of those longer phrases still fails one
+constraint. Two phrases copied from elsewhere in
+the clear portion, *quanto havemo perso* and
+*non havemo volsuto proporre*, also fail. These
+are trial continuations and give no reading of
+the encrypted lines. No words have been inserted
+in the transcript.
+[Clear context and manuscript joins](CLEAR-PASSAGES.md#the-direction-indicated-by-the-clear-script-joins)
+
+Replay from the target directory.
+
+~~~python
+from collections import Counter, defaultdict
+from last_line import transcription
+
+rows = [r for r in transcription() if r[0] == "v" and int(r[1]) >= 12]
+for start in (0, 1):
+    print(rows[start][2])
+    for phrase in (
+        "non potremo farlo", "non sapiamo come fare", "non vediamo altro modo",
+        "non possiamo prestargli", "quanto havemo perso", "non havemo volsuto proporre",
+    ):
+        letters = phrase.replace(" ", "").replace("v", "u")
+        values = defaultdict(Counter)
+        for row, letter in zip(rows[start:start+len(letters)], letters, strict=True):
+            if row[5] != "?":
+                values[row[5]][letter] += 1
+        repeats = sum(c.total() for c in values.values()) - len(values)
+        errors = sum(c.total() - max(c.values()) for c in values.values())
+        print(phrase, len(letters), repeats, errors)
+~~~
