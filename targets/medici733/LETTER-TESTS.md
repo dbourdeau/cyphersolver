@@ -788,3 +788,53 @@ for width in range(3, 12):
         if len({original for _, _, original in windows}) > 1
     ])
 ~~~
+
+### Dropping one family throughout the coordinate stream
+
+Test each of the 97 classified families as a possible null.
+Split at any unclassified position or cipher section boundary,
+then remove all occurrences of that family within each run.
+Compare the surviving signs in order. An omission must fall
+inside at least one of the two matched windows.
+
+No family produces a match of seven, eight, or nine surviving
+signs under that rule. The six-sign hits all shorten two
+occurrences by the same amount. Five come from the already
+exact seven-sign repeat at r6.21 / v2.16. The sixth comes
+from the marked loop `r10.28` in the known correspondence
+r1.18–r2.3 / v5.11–17. At five signs, dropping that loop
+does close an unequal-length match, r1.18–r2.2 / v5.11–15,
+within the same correspondence. This gives a limit on what
+a single global deletion recovers from the classified runs.
+
+Replay using `sections` from the preceding snippet:
+
+~~~python
+from itertools import groupby
+
+runs = [
+    list(group)
+    for rows in sections.values()
+    for known, group in groupby(rows, key=lambda row: row[1] != "?")
+    if known
+]
+families = sorted({family for rows in runs for _, family in rows})
+for width in range(5, 10):
+    for omitted in families:
+        matches = defaultdict(list)
+        for rows in runs:
+            retained = [
+                (index, ref, family) for index, (ref, family) in enumerate(rows)
+                if family != omitted
+            ]
+            for start in range(len(retained) - width + 1):
+                indices, refs, forms = zip(*retained[start:start + width])
+                removed = indices[-1] - indices[0] + 1 - width
+                matches[forms].append((refs[0], refs[-1], removed))
+        hits = [
+            windows for windows in matches.values()
+            if len(windows) > 1 and any(removed for _, _, removed in windows)
+        ]
+        if hits:
+            print(width, omitted, hits)
+~~~
