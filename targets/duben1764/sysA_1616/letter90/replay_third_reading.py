@@ -1,5 +1,6 @@
 """Apply the third-reading tables to Kvant's D copy and print changed lines."""
 
+import argparse
 import csv
 import sys
 from pathlib import Path
@@ -20,15 +21,47 @@ def decode(groups, key):
     )
 
 
+
+def write_affected_words(writer, original, revised, key_rows):
+    before = [group for groups in original.values() for group in groups]
+    after = [group for line, groups in original.items() for group in revised.get(line, groups)]
+    words = list(rows(SOURCE / "reading_90R_93L.tsv"))
+    if [group for word in words for group in word["groups"].split()] != before:
+        raise ValueError("D word readings do not match the D transcription")
+    key = {code: row["value"] for code, row in key_rows.items()}
+
+    writer.writerow(("word_index", "lines", "original_word", "original_status",
+                     "D_groups", "revised_groups", "D_replay", "revised_replay",
+                     "revised_unwitnessed"))
+    start = 0
+    for word in words:
+        groups = word["groups"].split()
+        stop = start + len(groups)
+        changed = after[start:stop]
+        start = stop
+        if groups == changed:
+            continue
+        unwitnessed = dict.fromkeys(
+            group for group in changed
+            if key_rows.get(group, {}).get("provenance")
+            not in {"witnessed_glossed", "witnessed_null"}
+        )
+        writer.writerow(
+            (word["idx"], word["lines"], word["word"], word["status"], word["groups"],
+             " ".join(changed), decode(groups, key), decode(changed, key), " ".join(unwitnessed))
+        )
+
+
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--words", action="store_true", help="compare affected D reading rows")
+    args = parser.parse_args()
     original = {
         str(int(row["page"].split("_")[0])) + row["page"][-1] + row["line"][1:]: row["groups"].split()
         for row in rows(SOURCE / "transcription_90R_93L_D.tsv")
     }
-    key = {
-        row["code"]: row["value"]
-        for row in rows(SOURCE / "key_490_plus_30_provenance.tsv")
-    }
+    key_rows = {row["code"]: row for row in rows(SOURCE / "key_490_plus_30_provenance.tsv")}
+    key = {code: row["value"] for code, row in key_rows.items()}
     revised = {}
     checked = set()
     for table in TABLES:
@@ -44,6 +77,9 @@ def main():
                 revised.setdefault(line, original[line].copy())[index] = replacement
 
     writer = csv.writer(sys.stdout, delimiter="\t", lineterminator="\n")
+    if args.words:
+        write_affected_words(writer, original, revised, key_rows)
+        return
     writer.writerow(("line", "D_groups", "revised_groups", "D_replay", "revised_replay"))
     for line in sorted(revised):
         before, after = original[line], revised[line]
