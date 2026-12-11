@@ -138,6 +138,16 @@ both exposures. None of these numeral shapes accounts for
 it. The wider crop also shows a clear gap after the fourth
 mark before handwriting resumes.
 
+Compared with the three [matched Nassau family signs](names-and-dateline-k.md),
+the delivery rectangle in frame 4 (x=1300–1325,
+y=1542–1564) has no clearly attached cross above it
+like the sign for Moritz. Its interior also lacks a
+traceable rising diagonal like the sign for Ernst
+Casimir. The lighter areas appear in both an upper
+and a lower row, while Wilhelm's signature has a
+single vertical division. The heavily inked interior
+leaves the rectangle's value open.
+
 ## *Ich* at the transition to the will
 
 Frame 4 x=1455–1480, y=1124–1145 shows five points
