@@ -229,3 +229,62 @@ for field in (5, 6):
             print(length, boundaries(x, i, i + length),
                   boundaries(y, j, j + length))
 ~~~
+
+### Could the three-way repeat share a silent sign?
+
+Take the common `crossed_right_arm` and `crossed_three` as
+anchors in the [three-way comparison](three-way.tsv). Between
+them, r9.22–23 has the barred cup followed by the right bowl
+with a foot. At r19.5–6 the barred left-open curl is followed
+by the same bowl. At v8.12 there is just a plain left-open curl.
+Under a fixed key with one letter or silence per sign, making
+these three intervals read identically with exactly one silent
+family requires the shared bowl to be silent and all three
+remaining forms to give the same letter. This follows from
+the lengths of the intervals and the bowl being the only
+shared sign in the two longer intervals.
+
+The replay checks the bowl elsewhere by removing it and
+looking for its two immediate neighbors together on the
+opposite face. It excludes the entire three-way comparison
+and the previously described parallels on r1–2, r10 and v5.
+The flanks match in 0 of 10 eligible occurrences of the
+bowl and in 14 of 407 occurrences of other signs. The
+small count supplies no positive witness for dropping the
+bowl. This tests exact written neighbors. If the neighbors use
+different signs for the same letter, a true silent sign could
+still fail the test.
+
+~~~python
+from collections import Counter, defaultdict
+from itertools import groupby
+
+from last_line import transcription
+
+excluded = ((9, 18, 33), (19, 1, 17), (1, 13, 21), (2, 1, 3), (10, 17, 29))
+excluded_verso = ((8, 6, 21), (5, 4, 17))
+lines = defaultdict(list)
+for face, line, ref, _, _, sign, *_ in transcription():
+    position = int(ref.split(".")[1])
+    spans = excluded if face == "r" else excluded_verso
+    if any(int(line) == row and first <= position <= last for row, first, last in spans):
+        sign = "?"
+    lines[face, line].append(sign)
+
+pairs = defaultdict(set)
+trials = Counter()
+hits = Counter()
+for (face, _), signs in lines.items():
+    pairs[face].update((a, b) for a, b in zip(signs, signs[1:]) if "?" not in (a, b))
+for (face, _), signs in lines.items():
+    for classified, group in groupby(signs, lambda sign: sign != "?"):
+        if not classified:
+            continue
+        run = list(group)
+        for a, b, c in zip(run, run[1:], run[2:]):
+            trials[b] += 1
+            hits[b] += (a, c) in pairs["v" if face == "r" else "r"]
+bowl = "r10.18"
+print(hits[bowl], trials[bowl])
+print(sum(hits.values()) - hits[bowl], sum(trials.values()) - trials[bowl])
+~~~
