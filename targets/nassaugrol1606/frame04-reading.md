@@ -717,9 +717,15 @@ to read *nit haben*, followed by nine cipher cells
 and clear *können*. The run lies in frame 4
 x=1453–1531, y=1445–1460. The last four cells fit
 *-iren*, with the points of r and n uncertain.
-That ending is consistent with an infinitive governed
-by *können*. The novel run does not yet give a
-secure verb, so what could not be done remains open.
+The native crop x=1438–1550, y=1439–1468 shows
+a top-left corner in position three and an arch
+in position four. Both uprights of the arch are
+visible. The fifth cell looks boxed, like the
+second and eighth, with an indistinct interior.
+This narrows the first half to the sign classes
+in `{blv}e{akt}{dnx}{eoy}`. The ending is
+consistent with an infinitive governed by
+*können*. The verb remains unresolved.
 
 The following line has a ten-cell group at frame 4
 x=1530–1630, y=1465–1492. Its outlines fit
