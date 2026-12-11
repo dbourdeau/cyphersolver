@@ -86,3 +86,32 @@ uncertain Prague groups are excluded from the counts and
 break the Balbases runs. Reproduce with
 `python targets/leopold1680/check_candidates.py`.
 [Wesselényi case and key](https://cyphersolver.com/wesselenyi1664.html)
+
+## French reports around the February letter
+
+The French diplomatic archive lists Pierre de Villars's 1680
+supplementary correspondence under **37CP/65**. A published
+citation also places a letter by Villars dated 25 January 1680
+in **CP Espagne 64, f. 244**. On the other end of the exchange,
+**11CP/49** covers French political correspondence with Austria
+from January through November 1680. These locators give
+independent reporting from both courts to check for notices of
+the exchange. They do not identify Charles II's letter of
+8 February or Leopold's reply in either collection.
+[Villars supplement, 37CP/65](https://archivesdiplomatiques.diplomatie.gouv.fr/ark:/14366/9hq5sn7c1pvm)
+· [Citation to CP Espagne 64, f. 244](https://www.academia.edu/26117781/Les_n%C3%A9gociants_fran%C3%A7ais_de_Cadix_un_groupe_de_pression_en_voie_de_structuration_1659_1718_)
+· [Austria correspondence, 11CP/49](https://archivesdiplomatiques.diplomatie.gouv.fr/ark:/14366/sc1qjdgk628t)
+
+The Madrid *Gazeta* of 13 February reports the royal wedding
+celebrations, including a bullfight on Wednesday, **7 February**.
+A separately catalogued contemporary pamphlet gives the same
+date. The printed letter of the Marquise de Villars headed
+9 February describes a bullfight with six participants and
+places it the preceding day. The date mismatch makes the
+printed private letter a poor basis for placing the event on
+8 February. The celebrations provide context for the exchange.
+The exact subject of Charles's dispatch remains unknown, so
+no specific cipher group is assigned from these accounts.
+[Gazeta, Madrid report](https://www.boe.es/gazeta/dias/1680/02/13/pdfs/GOM-1680-7.pdf#page=11)
+· [Contemporary pamphlet catalogue](https://www.uco.es/phebo/es/registro/descripci%C3%B3n-de-los-toros-que-se-corrieron-en-la-plaza-de-madrid-7-de-febrero-de-1680-en-apl)
+· [Villars, printed letters](https://www.gutenberg.org/cache/epub/29476/pg29476-images.html)
