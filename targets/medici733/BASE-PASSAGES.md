@@ -165,3 +165,67 @@ python order_check.py --coordinate-export --ordered --width 8
 python order_check.py --coordinate-export --ordered --width 9
 python order_check.py --coordinate-export --width 12
 ```
+
+### Physical lines and repeated runs
+
+Across the two faces, the current coordinate export gives seven
+maximal exact runs of at least four classified signs and eight
+when just the ordered bases are compared. A run is maximal here
+if it cannot be extended by another classified match at either
+end. A question mark stops the match. The search allows a run
+to cross an ordinary cipher line ending and breaks at the clear
+Italian between v11 and v12.
+
+None of the seven exact runs crosses a line break, nor does any
+of the eight base runs. One exact run ends both at the last
+position of a recto line and within a verso line, r6.21–27
+against v2.16–22. The first sign of r7 remains unclassified.
+Every other run ends within a line on both faces. The eight-base
+run at r1.13/v5.6 also stays within the lines, although the
+twelve-sign comparison discussed above crosses a recto line
+break once the loop's change of order is allowed. The physical
+line endings give no common division for these occurrences.
+This test concerns sign runs and supplies no plaintext word
+boundaries.
+
+Replay from this directory.
+
+~~~python
+from collections import defaultdict
+from itertools import combinations
+
+from last_line import transcription
+
+sections = defaultdict(list)
+for row in transcription():
+    face, line = row[:2]
+    sections[face, face == "v" and int(line) >= 12].append(row)
+
+for field in (5, 6):
+    starts = defaultdict(list)
+    for section, rows in sections.items():
+        for i in range(len(rows) - 3):
+            signature = tuple(row[field] for row in rows[i:i+4])
+            if "?" not in signature:
+                starts[signature].append((section, i))
+
+    def boundaries(rows, start, end):
+        return (rows[start][2], rows[end - 1][2],
+                rows[start][1] != rows[end - 1][1],
+                end == len(rows) or rows[end][1] != rows[end - 1][1])
+
+    print("full signs" if field == 5 else "bases")
+    for bucket in starts.values():
+        for (a, i), (b, j) in combinations(bucket, 2):
+            if a[0] == b[0]:
+                continue
+            x, y = sections[a], sections[b]
+            if i and j and x[i - 1][field] == y[j - 1][field] != "?":
+                continue
+            length = 4
+            while (i + length < len(x) and j + length < len(y)
+                   and x[i + length][field] == y[j + length][field] != "?"):
+                length += 1
+            print(length, boundaries(x, i, i + length),
+                  boundaries(y, j, j + length))
+~~~
