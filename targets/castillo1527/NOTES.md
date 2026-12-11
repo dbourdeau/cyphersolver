@@ -140,6 +140,22 @@ The mark at v.14.1, immediately before the second surname, carries more writing 
 
 Castillo’s letter of 26 May describes these same settlements with the words *que Francisco Hernandez poblo*. The cipher appears to put the verb before the name. Excluding positions 417–498, other accepted words supply `po?lo` and give 7, 7, 0, 4 and 9 examples for its five signs respectively. The middle sign occurs just once in the entire transcription. *Por lo* also fits the four letters, but would leave the relative clause without an evident verb before the towns are named. The 26 May wording supports *pobló* as a contextual reading. The key value for this sign remains unconfirmed. [26 May, f. 133, first paragraph](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2047.pdf#page=1)
 
+### Could the founder’s surname start with F?
+
+Cereceda’s signed letter from León in January 1529 calls the settlements *pueblos de Leon y Granada*. In the same edition, the body of another paragraph gives the founder as *Francisco Fernandez*, while its marginal summary gives *Francisco Hernandez*. The two spellings refer to the same lieutenant, whom Pedrarias had beheaded. The first-hand comparison closest to the cipher is Castillo’s own letter of 26 May 1527. Its body uses *Francisco Hernandez* and *hallamos* on the first page and *hartos trabajos* on the third. [Cereceda, founder in text and margin](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2094.pdf#page=2) · [Cereceda, names of the towns](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2094.pdf#page=9) · [Castillo, founder and arrival](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2047.pdf#page=1) · [Castillo, hardships](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2047.pdf#page=3)
+
+Both cipher surnames begin with the same sign, labelled `rPlus`. Outside the two name passages, the accepted words which supply h for this sign are *hallar* and *harto*. Their own initial letters are historically variable. A voyage account uses *fallar* for finding land, and a 1509 account of the fleet entering Mers el-Kébir uses *con farto peligro*, close to the cipher’s *en harto peligro*. The proposed opening verb also has an f-initial historical spelling, *fazer*. [Voyage account, Somoza document II, first page](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2002.pdf#page=1) · [1509 Oran account, f. 257v](https://gredos.usal.es/bitstream/10366/125896/1/El%20taller%20historiografico_cartas%20de%20relacion.pdf#page=23) · [Somoza document III, second page](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2003.pdf#page=2)
+
+| Occurrence of the sign | Working key | Change only this sign to f |
+|---|---|---|
+| r.1.17, proposed opening verb | haler | faler |
+| r.6.3, finding a ship | hallar | fallar |
+| r.15.1, danger during the crossing | harto | farto |
+| v.6.15, first surname | hernandos | fernandos |
+| v.14.2, second surname | hernandes | fernandes |
+
+The five occurrences are reproduced by `python town_check.py`. The first verb still needs z in place of l, and the first surname still needs e in place of o under either assignment. Castillo’s May spellings favor the working h. Sense and internal repetition alone do not exclude f. The earlier *harto* on the recto begins with a different sign, 27 at r.4.19. Cereceda’s wording corroborates calling the towns *pueblos*. The first cipher occurrence of the proposed noun still has the same sign at both ends where p and s would be required.
+
 ### What Castillo heard and what he saw
 
 The cipher attributes the condition of León and Granada to unnamed informants. To check that attribution, `python town_check.py` withholds positions 500–573, from *sabiendo* through *recaudo*, and takes sign values from words marked read elsewhere. This gives `sabiendo de ciertas personas eomo ?os ? pueblos estauan sin gobrnador e a mui ma? recaudo`. The question mark after `?os` represents a word in ordinary handwriting. The nine signs of `gobrnador` each have an example elsewhere. Its initial *g* depends on the sign in *Granada* at 492, and its *b* on the sign in *poblados* at 448. A second reader reproduced the sequence from the reviewed transcription. The test assumes those sign identifications. Restoring the missing *e* gives the editorial *[?gobernador]*. The introduction *sabiendo de ciertas personas* (“learning from certain people”) is recovered in full.

@@ -44,6 +44,20 @@ def main():
     ]
     for start, end in ((417, 425), (460, 464), (467, 475), (593, 601)):
         outside_reading(signs, words, start, end)
+    # Cereceda's printed letter gives the founder both H- and F-initial spellings.
+    # Change just the shared initial sign throughout the folio, keeping every
+    # other decoded position (including the errors in haler and hernandos).
+    name_initial = signs[467 - 1]
+    print(f"All {name_initial} positions, working decode / alternative f value:")
+    for word in alignment:
+        start, end = int(word["first"]), int(word["last"])
+        groups = signs[start - 1:end]
+        if name_initial in groups:
+            decoded = word["working_decode"]
+            alternate = "".join("f" if sign == name_initial else letter
+                                for sign, letter in zip(groups, decoded, strict=True))
+            print(word["from"], decoded, alternate)
+
     towns = outside_reading(signs, words, 487, 498)
     for first, second in permutations(("León", "Granada", "Bruxelas"), 2):
         phrase = f"{first} e {second}"
