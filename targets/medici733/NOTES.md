@@ -1297,3 +1297,24 @@ the contextual match. Retain v11.20 as unassigned.
 python targets/medici733/inspect_signs.py SCANS /tmp/med-v1120.png \
     --context v11.20 r22.16 v7.30
 ~~~
+
+### The descending stroke under the barred three at v15.8
+
+The context comparison suggests v14.24, a horizontal
+bar under a detached seven. At v15.8 the upper mark
+is a short bar and the main shape has two rounded
+lobes. The barred threes at v15.13 and v6.28 are
+better controls for those strokes.
+
+The long descending trace at v15.8 sits near a rising
+stroke on the aligned recto, next to a dark low bar.
+The lower end of this cluster is therefore difficult
+to trace on the verso. The descending three-like
+forms at v15.10 and v13.7 do not have the same clear
+overbar. Keep v15.8 open pending a clearer separation
+of the stem from the reverse writing.
+
+~~~sh
+python targets/medici733/inspect_signs.py SCANS /tmp/med-v158-controls.png \
+    --context v15.8 v14.24 v15.13 v6.28 v15.10 v13.7
+~~~
