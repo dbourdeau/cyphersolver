@@ -3060,3 +3060,27 @@ letter locates the 31 May dispatch within ff. 214–221.
 [Somoza XLVI, PDF pp. 1–4](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2046.pdf#page=1)
 · [Somoza XLVII, PDF pp. 1–4](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2047.pdf#page=1)
 · [PARES inventory](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/121902/imprimir)
+
+### Two July 1528 declarations about the May letters
+
+Bethany Aram quotes the **20 July 1528** declaration
+from **AGI, Patronato 26, ramo 5, no. 38**. In the
+excerpt Castillo says Salcedo put guards on ships
+and that he wrote the letter in ordinary Spanish
+at Salcedo's request. Aram distinguishes that letter
+from the ciphered dispatch Castillo said he sent to
+the emperor. The excerpt is from the declaration and
+supplies no running text of the cipher.
+
+Aram also cites a second appearance, **27 July 1528**,
+in **AGI, Patronato 180, ramo 22, ff. 371–373**. In
+her account Castillo repeated his criticism of Salcedo
+and discussed changes to encomiendas. This gives a
+separate record to inspect, rather than another
+citation to no. 38. The passages published by Aram
+supply no freight amount, vessel capacity or landing
+day. The complete documents would be needed to check
+for a fuller account of how the May letters were written
+and transmitted.
+[Aram, *Leyenda negra y leyendas doradas*, pp. 197–198 and notes 113–115](https://pdfcoffee.com/leyenda-negra-y-leyendas-doradas-en-la-conquista-de-america-pedrarias-y-balboa-aram-bethany-pdf-pdf-free.html)
+· [PARES inventory for Patronato 26, ramo 5](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/121902/imprimir)
