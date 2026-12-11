@@ -60,7 +60,7 @@
    },
    "transcription": {
     "by": "llm from images",
-    "source": "ff. 207r, 208r, 208v, 209r: Claude Fable 5.2 (API run for Brice Dudout, 16 Nov 2026), one pass from Gallica crops (f207-209/transcription_fable.txt, sign codes f207-209/GLYPHS-hand2.md); f. 207v ll. 1-11: Claude (Opus 5.5), two passes after the key was frozen (f207v/). The nine closing rows on f. 209v, previously reported by impossiblebearclaw, are now in f209v/lines.tsv (minimumnz with OpenAI Codex, 11 Dec 2026). A collation of independent image readings for all 25 lines of f. 208v is in f208v/lines.tsv. The 25 rows on f. 209r were independently collated in f209r/lines.tsv. The 26 rows on f. 207r are collated in f207r/lines.tsv.",
+    "source": "ff. 207r, 208r, 208v, 209r: Claude Fable 5.2 (API run for Brice Dudout, 16 Nov 2026), one pass from Gallica crops (f207-209/transcription_fable.txt, sign codes f207-209/GLYPHS-hand2.md); f. 207v ll. 1-11: Claude (Opus 5.5), two passes after the key was frozen (f207v/). The nine closing rows on f. 209v, previously reported by impossiblebearclaw, are now in f209v/lines.tsv (minimumnz with OpenAI Codex, 11 Dec 2026). A collation of independent image readings for all 25 lines of f. 208v is in f208v/lines.tsv. The 25 rows on f. 209r were independently collated in f209r/lines.tsv. The 26 rows on f. 207r are collated in f207r/lines.tsv. On f. 207v ll. 12–25, new image readings are collated in f207v/lines.tsv against Beck’s rows.",
     "image_quality": "good",
     "notes": "f. 207v was kept blind (never sent to Fable) and measured once. The training transcription is a single LLM pass (≈ 3,000 signs, 67 doubtful readings listed by the model)."
    }
@@ -344,6 +344,28 @@
    },
    {
     "doc": "fr15568-f207-209",
+    "label": "fr. 15568 f. 207v, lines 12–25, 1584 (second hand)",
+    "transcription": [
+     "f207v/lines.tsv"
+    ],
+    "decryption": [
+     "f207v/decryption.tsv"
+    ],
+    "reading": "f207v/reading_fr.txt",
+    "translation": "f207v/reading_en.txt",
+    "language": "fr",
+    "summary": "Alexandre offers Lesdiguières a cavalry or infantry command or the means to make war on his own. The looped lambda in guerre and guerres helps identify rr in five further words.",
+    "state": "read in part",
+    "read_share": 0.922,
+    "reading_review": {
+     "grade": "B",
+     "by": "Independent OpenAI Codex reviewer",
+     "date": "2026-12-11",
+     "note": "F. 207v, lines 12–25 only. Checked all fourteen source lines in view 216 left, the start of 208r, the frozen strings and both editions as sentences. The employment, carte blanche, cavalry, infantry and alternative of separate war are legible. The two local guerre(s) forms and s’arresta and erreur on adjacent folios distinguish rr from u in conditional forms; the latter alone are ambiguous. The closed loop is visible in all seven rr.tsv positions. The seven marked positions are pouvoit, parmi, dicte, dict, et, mieulx and entendre; the last is a damaged cross-folio join with tendre on 208r. The final sign on line 23 is uncrossed q and yields t, leaving mieulx an emendation. 1 = b in baileroit and bien is supported by both contexts and by other words in the same hand. The revised English places both marked expansions of said with their nouns and renders pour suivre une fortune as fit to pursue his fortune. The report records an offer, with no claim that its terms were independently confirmed."
+    }
+   },
+   {
+    "doc": "fr15568-f207-209",
     "label": "fr. 15568 f. 208v, 25 cipher lines, 1584",
     "transcription": [
      "f208v/lines.tsv"
@@ -361,7 +383,7 @@
      "grade": "B",
      "by": "OpenAI Codex, independent reading reviewer",
      "date": "2026-12-11",
-     "note": "Independent reading review of a supplied bilingual edition. All 25 lines compared with the left half of the scan. The supplied sign rows were available during the review. The narrative, speakers as reported, and sequence of actions read coherently. The name or meaning of the meeting place, the exact form of several words, and one internal passage remain uncertain. The English preserves the uncertainty. I count 166 of 183 printed French words unmarked, including the two words that cross folio boundaries. Including one minimum unread position for the unresolved stretch gives at most 166/184 (90.2%). The percentage is lower if the stretch stands for more than one French word. Its true extent is unknown. The fork and reversing S-shaped tail of 208v.18.23 match 209r.18.5. The two groups read a[fork]endu and raba[fork]e. Atendu after advis and rabate before rien give mutually supporting t readings. The exact plaintext spelling remains editorial. The contrasting long-bowled signs under f in feniere, fere and fort have a different tail. The English preserves the distinction between people reported to be involved and evidence that they participated."
+     "note": "Independent reading review of a supplied bilingual edition. All 25 lines compared with the left half of the scan. The supplied sign rows were available during the review. The narrative, speakers as reported, and sequence of actions read coherently. The name or meaning of the meeting place, the exact form of several words, and one internal passage remain uncertain. The English preserves the uncertainty. I count 166 of 183 printed French words unmarked, including the two words that cross folio boundaries. Including one minimum unread position for the unresolved stretch gives at most 166/184 (90.2%). The percentage is lower if the stretch stands for more than one French word. Its true extent is unknown. The fork and reversing S-shaped tail of 208v.18.23 match 209r.18.5. The two groups read a[fork]endu and raba[fork]e. Atendu after advis and rabate before rien give mutually supporting t readings. The exact plaintext spelling remains editorial. The contrasting long-bowled signs under f in feniere, fere and fort have a different tail. The English preserves the distinction between people reported to be involved and evidence that they participated. Subsequent cross-folio comparison of seven looped lambdas gives rr. Line 2 now reads pourroit."
     }
    },
    {
@@ -378,12 +400,12 @@
     "summary": "Calignon volunteered his account. Hautefort fears that the prince still expects to profit from the ruin of France, sustained by his prospect of marriage to a Spanish infanta.",
     "language": "fr",
     "state": "read",
-    "read_share": 0.959,
+    "read_share": 0.965,
     "reading_review": {
      "grade": "A",
      "by": "OpenAI Codex, independent reading reviewer",
      "date": "2026-12-11",
-     "note": "Independent AI review of the supplied French, English, sign transcription and unedited key output, against the entire right-hand page of view 217. The forked sign was also read independently before this edition was supplied. All five paragraphs sustain continuous French sense. The English preserves the distinction between what Calignon volunteered, what the writer inferred, and what he hoped or feared the prince would do. The single unresolved noun leaves the close of one clause incomplete. Of 172 positions, 165 are unmarked, six are conjectural and one noun on line 24 remains unread. The four hooked signs support the words occasion, s’accroistre, accompaigné and accorda, but do not determine whether this sign encodes single c or double cc. The X-flat in aprendre is supported by comparison to ordinary u/v and the proposed p in capitaine and apoincter."
+     "note": "Independent AI review of the supplied French, English, sign transcription and unedited key output, against the entire right-hand page of view 217. The forked sign was also read independently before this edition was supplied. All five paragraphs sustain continuous French sense. The English preserves the distinction between what Calignon volunteered, what the writer inferred, and what he hoped or feared the prince would do. The single unresolved noun leaves the close of one clause incomplete. Of 172 positions, 165 are unmarked, six are conjectural and one noun on line 24 remains unread. The four hooked signs support the words occasion, s’accroistre, accompaigné and accorda, but do not determine whether this sign encodes single c or double cc. The X-flat in aprendre is supported by comparison to ordinary u/v and the proposed p in capitaine and apoincter. Follow-up independent audit of the revised edition: All 25 lines of f. 209r, including the two boundary words counted once each; initial ellipsis is punctuation. Both former reconstructions now read well: pourrois on l. 3 and de cest erreur on l. 24, with e+t at the break into l. 25. The seven closed-loop signs and the especially discriminating guerre(s), s’arresta and erreur support rr independently of the conditional verb spelling. A double-r value is a proposed contextual value of Lv. The six marked readings are aprendre, qui, dict, volonté, Toutesfois and il. The English carries the report and distinctions of agency."
     }
    },
    {
@@ -405,7 +427,7 @@
      "grade": "A",
      "by": "OpenAI Codex, independent reading reviewer",
      "date": "2026-12-11",
-     "note": "I compared all nine lines against Français 15568 f. 209v (Gallica view 218, left), Brice Dudout’s frozen second-hand key and the earlier reading by impossiblebearclaw in issue #1162. The preceding recto supplies pl- for plus and the young prince as the antecedent. The French and English convey the continuous argument for retaining his friendship and position because someone could profit from his ruin. The hooked lambda in line 7 gives pouvoit, with two same-letter comparanda, and avoids the conjectural pourroit in #1162. The two gamma-shaped signs fit mon and seulement; same-letter forms in menda and acompaigne provide further support. K in the second estre is the knotted t sign, distinct from the preceding double-shaft s. The pair 32 = mais suits the non seulement … aussi construction and two other occurrences on ff. 208r–v. Code 13 = bonne remains a single-context suggestion. Three words (à, bonne, mais) are marked in both languages. I count 60 of 63 word positions unmarked (95.2%), counting the joined plus once; the sense of the three conjectural words remains more recoverable than their exact cipher values. Grade A for the fluency and coherence of this leaf. The wider letter remains read in part. Independent AI reading review."
+     "note": "I compared all nine lines against Français 15568 f. 209v (Gallica view 218, left), Brice Dudout’s frozen second-hand key and the earlier reading by impossiblebearclaw in issue #1162. The preceding recto supplies pl- for plus and the young prince as the antecedent. The French and English convey the continuous argument for retaining his friendship and position because someone could profit from his ruin. The hooked lambda in line 7 gives pouvoit, with two same-letter comparanda, and avoids the conjectural pourroit in #1162. The two gamma-shaped signs fit mon and seulement; same-letter forms in menda and acompaigne provide further support. K in the second estre is the knotted t sign, distinct from the preceding double-shaft s. The pair 32 = mais suits the non seulement … aussi construction and two other occurrences on ff. 208r–v. Code 13 = bonne remains a single-context suggestion. Three words (à, bonne, mais) are marked in both languages. I count 60 of 63 word positions unmarked (95.2%), counting the joined plus once; the sense of the three conjectural words remains more recoverable than their exact cipher values. Grade A for the fluency and coherence of this leaf. The wider letter remains read in part. Independent AI reading review. Subsequent independent cross-folio audit corrects the earlier reviewer’s interpretation of the lambda: two forms of guerre, s’arresta and erreur give rr, restoring the conditional pourroit in #1162. The leaf count remains 60/63."
     }
    },
    {
@@ -476,7 +498,7 @@
     "role": "transcription",
     "date": "2026-12-11",
     "source": "f209v/README.md",
-    "note": "With OpenAI Codex, reconciled f. 209v transcription and bilingual edition, checking the earlier reading of impossiblebearclaw. Comparisons for gamma, K, Lv, 32 and the identification of Alexandre. Also collated ff. 208v and 209r and compared the hooked c/cc and proposed p with earlier leaves. Collated the opening recto, identified Romolon with modern Remollon and joined the last word ébat across ff. 207r–v."
+    "note": "With OpenAI Codex, reconciled f. 209v transcription and bilingual edition, checking the earlier reading of impossiblebearclaw. Comparisons for gamma, K, Lv, 32 and the identification of Alexandre. Also collated ff. 208v and 209r and compared the hooked c/cc and proposed p with earlier leaves. Collated the opening recto, identified Romolon with modern Remollon and joined the last word ébat across ff. 207r–v. Collated f. 207v ll. 12–25 and checked the rr sign across the letter, confirming impossiblebearclaw’s closing conditional."
    },
    {
     "who": "beck",
