@@ -30,3 +30,4 @@
 - 2026-12-12 key comparison: required Carpio's plain or struck entry to agree with the visible stroke at 70 certain positions. Coverage falls from 33 to 24 on the crops and the full-letter upper bound falls from 102 to 93.
 - 2026-12-12 key comparison: tested the five visible uncrossed groups under five numerical tables. Only Dörffler maps all five positions. The only numeral with both states visible in the crops is 36.
 - 2026-12-12 stroke hypothesis: treating all crossed opening groups as nulls would omit 62 of 68, including a run of 36. Four is the longest run of explicit nulls across 14 Balbases letters.
+- 2026-12-12 archive search: the BNE authority index for Carlos II lists three additional Leopold manuscript entries dated 1679–80. Item-level descriptions and the full April folio were unavailable in this session.

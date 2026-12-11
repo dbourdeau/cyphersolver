@@ -311,3 +311,21 @@ uncrossed **154**. The three Spanish tables in this comparison
 lack entries for both **224** and **154**. These checks provide
 no reading for the uncrossed numbers and leave the stroke's
 function open.
+
+### Additional BNE catalogue entries under Carlos II
+
+The BNE authority record **XX836090** lists the 1680 cipher
+letter and three other manuscript entries attributed to
+Leopold. One is dated 1680 and two are dated 1679. The indexed
+titles are truncated and do not identify a date within the
+year, a shelfmark, or a decipherment for these three entries.
+In particular, the additional 1680 entry could describe a
+different witness or a related catalogue record. An item-level
+description is needed before treating it as a separate letter.
+
+The authority listing was available in the search index. Direct
+requests to the authority page and to the BNE Digital item card
+returned HTTP 403 in this session. The middle of the cipher
+folio still needs a source image.
+[BNE authority listing for Carlos II](https://datos.bne.es/persona/XX836090.html)
+· [BNE Digital item card for the cipher](https://bnedigital.bne.es/bd/es/card?id=29736cc9-91f0-4f84-b38e-93bb5f93f932)
