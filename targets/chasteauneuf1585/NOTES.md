@@ -68,3 +68,27 @@ On the BnF detail as served at 1432 × 361, compare
 (1187, 76)–(1224, 108) for 2.28.
 The line check continues to count 29 of 32.
 [BnF, six-line detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/4743,864,2865,723/max/0/default.jpg)
+
+## The sign after n in il n’y entrera
+
+The reading on the slip places *y* at 2.7, between
+the barred five for **n** and the loop for the initial
+**e** of *entrera*. The photograph shows an angular
+form projecting below a long horizontal crossing.
+Tomokiyo's alphabet shows a small grid under **y**.
+There is a local grid comparison at 3.32 after
+the two signs for *lu-* in *luy*, and another at
+2.29 where the slip calls for **f** in *fort*.
+The latter reinforces that the rough transcription
+label `#` can cover more than one value or form.
+The angular form at 2.7 lacks the two short
+uprights of those grid signs.
+
+On the same 1432 × 361 detail compare (270, 78)–(346, 135)
+for 2.7, (1311, 122)–(1356, 161) for 3.32,
+and (1231, 75)–(1271, 114) for 2.29. The pronoun
+is supported by the slip and the known adjacent
+letters. The shape comparison leaves its sign
+value provisional and outside the 29/32 count.
+[BnF, six-line detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/4743,864,2865,723/max/0/default.jpg)
+· [Tomokiyo’s alphabet](https://cryptiana.web.fc2.com/code/henryiii_Chasteauneuf.png)
