@@ -153,3 +153,5 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 12 December 2026. Verified that the seven above v15.5 is foreground and distinct from the facing r16.22 seven. The underlying horizontal strokes overlap r16.23 and the full form stays open.
 
 - 2026-12-12 — Checked all ten unassigned seven-like ledger positions alongside six established upper-seven families and registered reverse crops.
+
+- 2026-12-12 — Compared the verso descending loops with registered recto ink and the known tall-staff families. The dots at v9.25 coincide with recto dots.

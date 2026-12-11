@@ -478,3 +478,27 @@ python targets/medici733/inspect_signs.py SCANS /tmp/medici-seven-open.jpg \
 python targets/medici733/inspect_signs.py SCANS /tmp/medici-seven-controls.jpg \
     v2.22 r18.7 v1.12 r6.10 r5.19 v7.2
 ~~~
+
+### Verso loops with descending stems
+
+Compare the four P-shaped or descending loop candidates with
+the established **v3.13** and **v1.2** families. At **v10.7**,
+a broad rounded bowl and short lower tip are visible in the
+foreground. The long oblique downstroke through that area is
+much clearer on the recto. The bowl differs from the small
+right-hand loops on tall staffs at the two controls.
+
+At **v9.25**, the right-hand dots have matching recto
+positions, so they are poor evidence for a dotted variant.
+Its downward stem is longer than the secure foreground tip
+at v10.7. At **v11.16** and **v11.22**, the descending
+shapes follow dark strokes in the registered recto. At
+**v9.24**, the lower loop similarly overlaps a recto curve.
+The short open body of **v13.15** sits over a dense group of
+recto uprights and lacks the clear horizontal tail of
+**r10.28**. Leave these positions unassigned.
+
+~~~sh
+python targets/medici733/inspect_signs.py SCANS /tmp/medici-verso-loop-candidates.jpg \
+    v9.25 v10.7 v11.16 v11.22 v3.13 v1.2 v9.24 r6.21 v13.15 r10.28 v11.14 v8.20
+~~~
