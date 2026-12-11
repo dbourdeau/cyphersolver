@@ -551,3 +551,27 @@ python targets/medici733/inspect_signs.py SCANS /tmp/medici-r17-underline.jpg \
     r17.18 r15.12 v3.10 v7.21
 python targets/medici733/last_line.py > /tmp/medici-reviewed.tsv
 ~~~
+
+### Plain ring at v10.8
+
+At **v10.8**, the dark closed oval matches the body at
+**r2.17** and **v3.25**. The small apparent mark near the
+oval's lower right coincides with a dark dot below the
+recto bracket. The bracket's upper stroke and right upright
+are also visible through the verso. The ring itself is
+clear on the verso. Assign **v10.8** to plain ring **r2.17**.
+The coordinate export now has **855 of 1,107** assigned
+positions in 97 families.
+
+At **v10.20**, a curl and an upright on a horizontal base are
+visible, but two nearby horizontal strokes and overlapping
+recto ink make the extent of the sign uncertain. At **v10.28**,
+the curl is below and to the left of the apparent bar, whereas
+the comparable bar-and-curl family **v5.1** has its curl above.
+Both positions remain open.
+
+~~~sh
+python targets/medici733/inspect_signs.py SCANS /tmp/medici-v10-ring.jpg \
+    v10.8 r2.17 v3.25 v10.20 r5.17 v10.28 v5.1 r6.6
+python targets/medici733/last_line.py > /tmp/medici-reviewed.tsv
+~~~
