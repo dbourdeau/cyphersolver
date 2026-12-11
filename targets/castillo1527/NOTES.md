@@ -3764,3 +3764,44 @@ breakdown of the surety and the payment that would
 account for the ten-peso difference.
 [Peralta, printed p. 58 n. 1](https://www.mercaba.es/america/america_central_de_manuel_de_peralta.pdf#page=90)
 · [Somoza, opening folio](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2068.pdf#page=1)
+
+### The first sign of the proposed landing day
+
+On the upright native bitonal recto, inspect
+x465–495, y650–689 for r.4.4 and x490–524,
+y900–943 for r.11.5. Both forms have a bowl below
+a crossbar. At r.4.4 the main stroke rises and
+turns right above the bar. At r.11.5 there is
+also a separate upward diagonal to its left.
+The latter is a `kinkTwo` sign. That family
+supplies three **e** witnesses per face outside
+the date, including this occurrence in *de*.
+The native comparison supports retaining the
+separate `kinkOne` label at the date.
+
+The date's initial also differs from the plain
+6 at r.3.7 and the closed figure eight at r.4.7.
+The former has an upper sweep into its loop
+with no crossing bar. The latter has two eyes.
+Outside positions 60–73 the two faces give
+five **c** witnesses for plain 6, four for
+`loopSlash`, and one for the closed eight.
+None witnesses the date's initial directly.
+[Mena García, printed p. 251, PDF p. 33](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
+
+In the broader date holdout above, putting **c**
+at 62 leaves 5 March exact and raises the
+closest other numbered dates through 20 March
+to three edits. *En fines de março* then takes
+two. Forcing **e** instead, as a sensitivity
+check on merging the two kinked forms, leaves
+5 March at one edit and 20 March at two.
+Thus a shape merger would weaken the case
+for *cinco* without yielding a different
+exact date. Retaining the singleton leaves
+the initial consonant contextual.
+
+Replay with the earlier landing-date snippet.
+On the combined mask, replace its third character
+with `c` or `e` before scoring the numbered and
+unnumbered dates.
