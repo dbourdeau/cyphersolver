@@ -2730,3 +2730,52 @@ for month in ("março", "marzo"):
                     conflicts.append(pos)
         print(month, value, conflicts)
 ~~~
+
+### The unit followed by the price
+
+With the freight and capacity through the end of the
+price withheld, the other accepted recto words give
+`?oneladassorquin?entos` at 193–214. The verso gives
+`?o?eladassorquin?entos`. The agreement extends through
+the literal `sor`. At this larger span, *toneladas por
+quinientos* and *toneladas son quinientos* each cost one
+edit on both faces. The first changes the initial s of
+the middle word. The second changes its final r. The
+known **r** has three recto witnesses and one verso
+witness. Trial readings *toneladas en quinientos*,
+*tonelada si por quinientos*, and *toneles por quinientos*
+cost three, two and four respectively on either face.
+
+The tie with *son* illustrates the limits of the letter
+score. A local treasury entry uses *son por* to connect
+a sum in maravedís with the corresponding pesos. In
+Castillo the proposed preceding quantity measures the
+boat, and the memorial describes payment of an agreed
+fare. The charter construction favors the preposition
+*por*. The alternative *son* would require treating
+the following figure as an equation or starting a
+new clause with no stated charge. Neither the spelling
+of the preposition nor the initial sign of *toneladas*
+is established by the price alone.
+[Treasury entry for a 1528 payment, PDF p. 66](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=66)
+· [Castillo's memorial](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2068.pdf#page=1)
+
+Replay from this directory.
+
+~~~python
+from capacity_check import distance, normalize, pattern_at, sign_evidence
+from replay import rows
+
+groups = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+omit = ((142, 158), (179, 231))
+for face in ("179r", "179v"):
+    words = [w for w in rows("word_alignment.tsv")
+             if w["from"].startswith(face) and w["to"].startswith(face)
+             and all(int(w["last"]) < a or int(w["first"]) > b for a, b in omit)]
+    pattern, counts = pattern_at(groups, sign_evidence(groups, words), 193, 214)
+    print(face, pattern, counts[11])
+    for phrase in ("toneladas por quinientos", "toneladas son quinientos",
+                   "toneladas en quinientos", "tonelada si por quinientos",
+                   "toneles por quinientos"):
+        print(phrase, distance(pattern, normalize(phrase.replace(" ", ""))))
+~~~

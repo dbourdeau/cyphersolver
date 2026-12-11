@@ -105,3 +105,4 @@
 - 2026-12-12 — Allowed one to three words in the regional freight comparison. The only near corpus matches are movement verbs. With attested freight spellings supplied separately, the cipher still permits either treatment of the blot.
 - 2026-12-12 — Searched the corrected regional sample for the full capacity with and without 191. No phrase came within two edits. Tested capacities from three Tenerife acts separately against the manuscript.
 - 2026-12-12 — Withheld the opening cape and date, later Honduras and second causa together. A fixed dark4 assignment leaves at least two letter disagreements across the first cape and month, including position 57 in every case.
+- 2026-12-12 — Withheld the unit and whole price together. Both faces tie por and son by edit count at the disputed boundary. The charter sense favors por, and the literal sor remains in the replay.
