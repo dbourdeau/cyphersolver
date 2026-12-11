@@ -94,27 +94,26 @@ the subject discussed in the postscript.
 [German towns key, frame 47](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=5511806&selectId=5860800)
 · [Münster-Schröer, p. 297](https://duepublico2.uni-due.de/servlets/MCRFileNodeServlet/duepublico_derivate_00078712/M%C3%BCnster-Schroeer_Hexenverfolgung_Kriminalitaet.pdf#page=298)
 
-## Four points after *und*
+## The dot cluster after *und*
 
 The mark immediately before *aber als* in the postscript
-(S 995 frame 4 x=1732–1743, y=1527–1538) appears as a
-rectangle of four points. The corresponding pattern in
-C 667 frame 55 (x≈598–613, y≈948–969) is labelled *du*.
-The nearby entries for *das* and *ich* instead use three
-points and five in quincunx, respectively. The comparison
-establishes the key's reading for the shape. In the
-postscript the mark falls after *und* and just before a
-new clause in the third person. The syntax does not yet
-support inserting *du*. It may be a written abbreviation
-or separator with similar geometry.
+(S 995 frame 4 x=1732–1743, y=1527–1538) has four
+outer points and a faint central trace. In C 667 frame 55,
+the four-point rectangle gives *du* and the five-point
+quincunx gives *ich*. Both photographs preserve a trace
+in the center. The reading notes discuss *ich* as a
+candidate, with the central point unresolved.
 
 Immediately after the heart, both exposures show
 two clusters in ordinary handwriting at the right
 margin (frame 4 x=1810–1950, y=1520–1552 and
 frame 3 x=1800–1950, y=1503–1537). The first starts
-with a rounded ascender compatible with d. The
-second is longer and ends in a descending loop.
-These words intervene between *Feindt* and the
+with a rounded ascender compatible with d, followed
+by low strokes and a taller stroke crossed by a
+diagonal. It could begin *da-*, but the stroke at
+the crossing cannot be assigned securely. The second
+word has a series of low strokes and a final descending
+loop. Both words intervene between *Feindt* and the
 four cipher cells on the next line. Their reading
 and the clause's action remain open.
 
