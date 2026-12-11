@@ -101,7 +101,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "partial",
-   "where": "Tomokiyo's partial table only (cryptiana henryiii.htm); no reading printed",
+   "where": "Tomokiyo's partial table (cryptiana henryiii.htm); no reading printed. The manuscript also carries contemporary interlinear letter values over some signs on ff. 158, 160 and 161 (scattered letters, not a running decipherment); the readings of PR #1829 were made with them visible and use one (◊ = y in Moyrenc).",
    "found": "before attempt",
    "used": true
   },
@@ -189,6 +189,16 @@
    ],
    "what": "Issue #1162 checked on the BnF IIIF images (openapi.bnf.fr, full resolution; fr. 15568 views 218-219, fr. 15567 views 165-166) by one AI reader (Claude, AI agent, for Daniel Bourdeau). The f. 210v address (view 219 left) is clear: 'A Monsieur. / Monsieur de Villeroy Con[seill]er du Roy / en son Conseil d'Estat et premier / Secret[ai]re de ses comandements', as the issue reads it; f. 159v of fr. 15567 (view 166 left, the address leaf of ff. 158-159) carries the same address to Villeroy. Decision by Daniel Bourdeau, 3 Dec 2026: recipient corrected to Villeroy for both letters (target, profile routes, catalogue 2839 and 2841). f. 209v: nine cipher lines; checked line by line against the issue's key output with SIGN-MAP values: sign for letter on ll. 1, 4, 5, within a sign or two on ll. 2, 6-9, l. 3 not compared; code 20 seen four times (ll. 1, 2, 8, 9) and 13 at the end of l. 4; the issue's marked emendations ([?mais], ss[t]re, [DEL]) are real on the image; in l. 2 'nous' is the code 20 on the image, not an insertion (correction to our review of 2 Dec); 'eson' read 'à mon' stays an emendation (S as G, ∂ as m). Reading of f. 209v probable, no sure word, read share and class unchanged. f. 160r opens with its own clear salutation, so ff. 158-161 may be two letters (open).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "PR #1829 (minimumnz with OpenAI Codex): sign transcriptions, decodes with the unchanged key_hand1_v3.json, French readings and English translations of the first-hand blocks f. 158r (26 lines, 171/213 words), f. 158v (57/70), f. 160r (105/126), f. 160v ll. 16-23 (42/49), f. 161r ll. 15-26 (65/78) and f. 161v (67/81), made with the contemporary interlinear values visible. PR review: replay of each lines.tsv reproduces its decryption.tsv exactly; recounts agree within three words; fr-1600-letters first on all six; f. 161v ll. 1-3 and the f. 158r opening checked on the BnF scans. All six read in part (80-86%).",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -346,6 +356,7 @@
    {
     "doc": "f158-161",
     "label": "fr. 15567 f. 158r ll. 1-20, March 1584 (training material)",
+    "note": "Superseded as the reading of f. 158r by the 26-line f158r entry (PR #1829); kept as the November training decode.",
     "transcription": [
      "f158/read1.txt"
     ],
@@ -379,9 +390,11 @@
     "state": "read in part",
     "reading_review": {
      "grade": "B",
-     "by": "OpenAI Codex, independent reading reviewer",
+     "by": "PR review of #1829 (AI agent, for the maintainers); not a person",
      "date": "2026-12-11",
-     "note": "Read the eleven cipher lines on BnF fr. 15567 f. 161v against the unchanged first-hand key, the end of f. 161r, the edited French and the English. The detached bastion and the request for the return of artillery if the deadline for the places de seurté is extended form connected sense. All 14 doubtful words in the 81-word French passage have English counterparts, leaving 67/81 (82.7%) unbracketed. Both sentences include conjectures. The initial co-[O2]ence gives comencé if O2=m; commencé normalizes the doubled m. The capture clause has l’on and prtse, so the subject of the putative capture and the feminine ending of prise are unresolved. The pronouns and prohibition in lines 8–9 also need reconstruction. The final statement of fear is directly supported by the key. Grade B, read in part, for this cipher block only. Review by an AI reader, including checks on enlarged images with the interlinear writing visible."
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Replay reproduces decryption.tsv; ll. 1–3 checked sign by sign on view 168 left; 67 of 81 words unmarked (0.83); the request to have the Huguenots return their artillery reads as French. B: C2, 15 and the deffendu clause conjectural."
     }
    },
    {
@@ -401,9 +414,11 @@
     "state": "read in part",
     "reading_review": {
      "grade": "B",
-     "by": "OpenAI Codex, independent reading reviewer",
+     "by": "PR review of #1829 (AI agent, for the maintainers); not a person",
      "date": "2026-12-11",
-     "note": "Checked the 18 lines against the unchanged first-hand key, the BnF f. 160r image and the French and revised English as sentences. The first two units convey an inquiry through Espiart’s cousin and suspicion of Servain based on his long Montpellier stay. The last discusses Chastillon and a man’s understanding. It leaves open the force of n' in chastilonn|esoit and the damaged link sebaouir; the revised English accordingly leaves Chastillon’s involvement open. B k Q gives quele directly before autre cause; quelle and the preceding penser remain flagged. The king’s possible title, code 40, the star-shaped sign and the honorifics remain uncertain. The first line of f. 160v gives du personaige when the 3-shaped p under the interline is included. I count 105 of an estimated 126 words unmarked, using the edition’s two-word estimate for the line 14 gap and one each for the unidentified codes. Grade B, read in part, for the cipher block only. This is an AI sentence and source review; it does not certify every cipher sign independently."
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Replay reproduces decryption.tsv; French sentences on Espiart's cousin, Servain, Chastillon and Montpellier; 105 of 125 words unmarked (0.84). B: code 14 and Chastillon's role conjectural."
     }
    },
    {
@@ -423,9 +438,11 @@
     "state": "read in part",
     "reading_review": {
      "grade": "B",
-     "by": "OpenAI Codex, independent reading reviewer",
+     "by": "PR review of #1829 (AI agent, for the maintainers); not a person",
      "date": "2026-12-11",
-     "note": "Compared all eight rows to the unchanged first-hand decode, Gallica view 167 left, the preceding sond(er) ce qu… and the following duquel. The writer will discreetly inquire about items from Espiart delivered by his cousin to Gouvernet, and about the views of Lesdiguières and Gouvernet; he favours Councillor Marquet’s advice. Seven conjectural French words have their counterparts in English; 42/49 unmarked (85.7%). Feminine rendues supports the gender of the items but cannot establish that code 18 means letter. The apparent future endings, the extra vowel in eea and the broken opion are acknowledged. The continuation duquel could refer to the advice or to Marquet. Grade B, read in part, restricted to lines 16–23. AI reading review with interlinear marks visible."
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Replay reproduces decryption.tsv; 42 of 49 words unmarked (0.86); joins the measured ll. 1–15. B: the m-shaped value and the star (roi?) are proposals."
     }
    },
    {
@@ -445,9 +462,11 @@
     "state": "read in part",
     "reading_review": {
      "grade": "B",
-     "by": "OpenAI Codex, independent reading reviewer",
+     "by": "PR review of #1829 (AI agent, for the maintainers); not a person",
      "date": "2026-12-11",
-     "note": "Compared the twelve French and English rows to the frozen-key result and Gallica view 167 right, with the continuation on f. 161v. The Provençal coast, Captain Hercule, Saluces, the earth enclosure and the isolated bastion make a continuous recommendation. Thirteen marked French words have matching English conjectures; 65/78 unmarked (83.3%). The difficult La Fite and Carmagnola readings gain independent support from the signed letter at f. 140v written at Carmagnol. The author's use of avec supportation in a letter to Gordes supports the first word; its p remains hidden or missing in the cipher. The codes for the proposed king and title, the name spelling and the emendations in travailler and fauxbourgs remain qualified. Grade B, read in part, for lines 15–26. AI reading review with interlinear marks visible."
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Replay reproduces decryption.tsv; 65 of 78 words unmarked (0.83); Saluces, the faubourgs and the bastion of Carmagnola build sentences. B: Laficte's surname and Carmaignole need a g where the table gives i."
     }
    },
    {
@@ -467,9 +486,11 @@
     "state": "read in part",
     "reading_review": {
      "grade": "B",
-     "by": "OpenAI Codex, independent reading reviewer",
+     "by": "PR review of #1829 (AI agent, for the maintainers); not a person",
      "date": "2026-12-11",
-     "note": "Compared the 26 recto lines with view 164 right, the unchanged first-hand key, both sentence files, and the initial n on the verso completing bien. The negotiations about Quirieu and Château-Dauphin, the divergent positions of their keepers, and the concern about Montpensier are coherent. This undated cipher has an uncertain opening, an insecure report following parti, two partially legible names and a broken clause about a company. Fourrera is legible; its force in the boast is unresolved. Of 213 word positions, 171 are unmarked (80.3%); the revised English preserves all 42 doubtful marks. The two unknown opening marks and two single gaps are estimated as one word apiece. The later criticism cannot with confidence be assigned to a named individual. Grade B, read in part; lexical spelling corrections and syntactic restorations remain editorial. This was an AI source review with the interlines visible."
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Replay of f158r/lines.tsv with the unchanged key_hand1_v3.json reproduces decryption.tsv exactly; French builds sentences (fr-1600-letters first); about 174 of 216 words unmarked (0.80); first lines checked against view 164 right. B: the keeper of Château-Dauphin, the name at l. 17, the company clause at ll. 24–25 and codes 14/15/17/32/33 are conjectural."
     }
    },
    {
@@ -489,9 +510,11 @@
     "state": "read in part",
     "reading_review": {
      "grade": "B",
-     "by": "OpenAI Codex, independent reading reviewer",
+     "by": "PR review of #1829 (AI agent, for the maintainers); not a person",
      "date": "2026-12-11",
-     "note": "Read the eleven cipher lines on view 165 left against the frozen first-hand key, the end of view 164 right, and the French and English. The writer impugns the integrity of the man under discussion, reports that Maugiron left the previous day and fell ill, and mentions enclosed news from Languedoc. I count 57 of 70 French words unmarked, about 81.4%; the English marks the corresponding thirteen conjectures. Qu’ is supplied before il, the values 32 and 33 remain qualified, and the key gives lesextraict, leaving the number of extracts uncertain. Contemporary Dauphiné correspondence attests Moyrenc, supporting the place without establishing the diamond’s value from this occurrence alone. Grade B, read in part, for this undated leaf. AI reading review with the original interlines visible."
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Replay reproduces decryption.tsv; French sentences (Maugiron left yesterday, fell ill at Moyrenc, news from Languedoc enclosed); 58 of 71 words unmarked (0.82). B: ◊ = y rests on interlinear marks, 33 = est is a proposed expansion."
     }
    }
   ],
@@ -531,8 +554,9 @@
    },
    {
     "who": "minimumnz",
-    "role": "transcription",
+    "role": "solution",
     "date": "2026-12-11",
+    "covers": "fr. 15567 ff. 158r–158v, 160r, 160v ll. 16–23, 161r ll. 15–26, 161v",
     "source": "f161v/README.md",
     "note": "With OpenAI Codex, sign transcription and partial reading of f. 161v, recto junction and first-hand evidence for C2 and 15. F. 160r, independent historical and dating comparisons, and evidence for 14. Middle leaves, evidence for y, C2 and the star, and primary-source comparisons. Also the addressed letter on both faces of f. 158, see f158-enclosure.md."
    }
