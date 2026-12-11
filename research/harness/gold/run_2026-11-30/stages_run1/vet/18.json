@@ -1,0 +1,75 @@
+{
+ "n": 18,
+ "row": {
+  "year": 1650,
+  "date": "unknown (DECODE: 1501-1700; volume heading says 17th-18th century)",
+  "title": "Unidentified three-page ciphertext bound among the Medici grand-ducal cipher keys (item 174)",
+  "correspondents": "unknown",
+  "place": "unknown",
+  "language": "unknown (probably Italian)",
+  "region": "Italy",
+  "period": "1651-1700",
+  "shelfmark": "Archivio di Stato di Firenze, Governo Mediceo, cifre de' secoli XVII-XVIII n. 1001-1214, item 174 (DECODE ASFi_SIIVol6_174)",
+  "folio_note": "3 pages; only a 200x266 px thumbnail of page 1 is public",
+  "cls": "A",
+  "status": "DECODE R7397: Record Type Cipher, symbol set graphic signs/alphabet/numerical, cipher type unknown, no inline plaintext, full images need authentication. No decipherment found. Neighbouring items 173 and 175 are key records (R7396, R7398).",
+  "why": "A Florentine grand-ducal cipher letter of unknown correspondents that may be readable with the keys bound in the same volume.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 3,
+  "score_note": "Scored in the harness run of 2026-11-30 (research/harness/gold/run_2026-11-30/) from the DECODE record and a 200 px thumbnail; full scan not seen",
+  "verify": "Log in to DECODE to view the full images of R7397; compare with keys R7396 and R7398 and the ASF volume.",
+  "links": [
+   {
+    "label": "DECODE R7397",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/7397"
+   },
+   {
+    "label": "DECODE R7396 (key, item 173)",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/7396"
+   },
+   {
+    "label": "DECODE R7398 (key, item 175)",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/7398"
+   }
+  ],
+  "seen": "catalogue",
+  "source": "DECODE harvest (gold test)",
+  "prior_art": "open (checked 30 Nov 2026: no decipherment in DECODE, Tomokiyo, Lasry or literature; shallow DECODE search)",
+  "needs_archive_scan": "yes",
+  "access_note": "Full images on DECODE need a login (decrypt-custom/filesrv returns a 'Insufficient permissions to see the full image' placeholder); the Florence ASF volume (Governo Mediceo cifre 1001-1214, item 174) has no public scan found.",
+  "decode_ids": [
+   7397
+  ]
+ },
+ "vetting": {
+  "date": "2026-11-30",
+  "by": "Daniel Bourdeau, with Claude (lead harness, blind gold test), harness stages 4-6",
+  "seen": {
+   "kind": "not online",
+   "where": "https://de-crypt.org/decrypt-web/RecordsView/7397",
+   "extent": "3 pages per the DECODE record; only a 200x266 px thumbnail of page 1 is public",
+   "cipher": "DECODE record R7397 (ASFi_SIIVol6_174) describes it as \"Record Type Cipher\", \"Symbol Set Graphic signs, Alphabet, Numerical\", \"Cipher Type Unknown\", \"No. of Pages 3\", \"Inline Plaintext No\", \"Access Mode Authentication required\"."
+  },
+  "prior_art": {
+   "decode": "Searched Mediceo, cifre, Firenze (decode_search.py): ASFi_SIIVol9 records 7455-7459 and other Florentine volumes returned, none this volume's item 174. Key records R7396 and R7398 sit beside it per the sweep row. Shallow search only.",
+   "tomokiyo": "Grep of unsolved.htm for medici, firenze, florence, mediceo: only Catherine de Medicis / du Croc 1567 and Marie de Medici 1610 (Breves). No entry for Governo Mediceo cifre item 174.",
+   "lasry": "No Lasry or HistoCrypt or Cryptologia item found for a Florentine grand-ducal cipher letter. Lasry's HistoCrypt 2022 paper is on France; his Cryptologia work is on Mary Queen of Scots. Search: Medici grand-ducal cipher letter Lasry Cryptologia HistoCrypt.",
+   "edition": "No printed edition would cover this item: it is an unidentified three-page ciphertext in an unpublished ASF cipher-key volume (Governo Mediceo cifre 1001-1214), and no edition or calendar prints cipher keys or unidentified cipher letters of this kind. Not opened (no edition applies). The archive's own finding aids for the Governo Mediceo cifre series were not reachable from search.",
+   "literature": "Searched cryptiana.blogspot.com via search (site filter ignored): Medici posts concern 1567 and 1610 French letters only. Searched Governo Mediceo cifre 1001-1214 and found no series-level description. No literature identifies this item."
+  },
+  "key_check": "Adjacent key records R7396 (item 173) and R7398 (item 175) sit in the same volume and could cover this item; not yet tried because the full images need a DECODE login. No other key searched or known.",
+  "key_in_volume": "DECODE R7396 and R7398, keys for items 173 and 175 of the same ASF volume, flank this item",
+  "duplicates": "blind_known.py terms run: \"Mediceo\", \"Medici\", \"Governo Mediceo\". Hits were other catalogue and solved entries (ASF Mediceo del Principato 444, LXXII 171, filza V 196, Siena 11); none on Governo Mediceo cifre, item 174, or this shelfmark. DECODE search terms: Mediceo, cifre, Firenze; no record matching item 174 of this volume.",
+  "searches": [
+   "blind_known.py \"Mediceo\" \"Medici\" \"Governo Mediceo\" -> Hits only on other Medici items already in the catalogue or solved lists (ASF Mediceo avanti il Principato 444, LXXII 171, filza V 196, Siena 11). No hit for Governo Mediceo, cifre 1001-1214 or item 174, so the volume is not held here as a catalogue entry or lead.",
+   "decode_search.py \"Mediceo\" \"cifre\" \"Firenze\" -> DECODE returns ASFi_SIIVol9 records (R7455-R7459, 1601-1800, Italian/Italian) and other Florentine volumes; shallow hits only, none on the Governo Mediceo cifre volume 6 item 174 itself. The key records R7396 and R7398 flank it, as the sweep row says.",
+   "grep -i \"medici|firenze|florence|mediceo\" unsolved.htm (Tomokiyo snapshot) -> Only Catherine de Medicis to Philibert du Croc (1567), and Marie de Medici's cipher (1610, Breves, fr. 3789). Neither concerns an ASF cipher key volume; no Tomokiyo entry for this item.",
+   "WebSearch site:cryptiana.web.fc2.com Medici cipher -> Search ignored the site filter and returned cryptiana.blogspot.com posts on Marie and Catherine de Medici ciphers (French, 1567 and 1610), not on any Florentine grand-ducal cipher item. Nothing on this document.",
+   "WebSearch \"Governo Mediceo\" cifre 1001-1214 Archivio di Stato di Firenze cipher keys seventeenth century -> No result names the Governo Mediceo cifre series or numbered items 1001-1214. Only general ASF inventories and a HistoCrypt 2025 paper on a 15th-century Florentine polyalphabetic cipher (Cifera di Livorno, Piero Capponi), which is a different document.",
+   "WebSearch Medici grand-ducal cipher undeciphered letter Florence Lasry Cryptologia HistoCrypt -> Lasry's HistoCrypt 2022 paper concerns France (homophonic cipher, Wars of Religion), and his Cryptologia work concerns Mary Queen of Scots. Nothing on a Florentine 17th-century unidentified cipher letter.",
+   "archive.org FTS page_production \"Governo Mediceo\" cifre -> 9631 hits, generic Florentine-history texts (e.g. pierodellaterraf0000marr), none tied to a cipher item or to Governo Mediceo cifre 1001-1214; too broad to open an item-level page."
+  ],
+  "verdict": "open"
+ }
+}
