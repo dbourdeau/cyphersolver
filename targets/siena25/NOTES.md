@@ -257,3 +257,22 @@ and (412, 252)–(555, 286) from the upper left. The image
 supports the six-sign transcription. *Schadrà* still
 requires supplying **c** editorially.
 [Photograph](https://cyphersolver.com/siena25_no25.jpg)
+
+### What the replay establishes about the closing
+
+Run `python docs/_replay.py siena25 --check` from the
+repository root. The full replay reports 62 exact cipher
+groups and two marked expansions out of 64 groups with
+letter values. The isolated `TH` is counted separately
+as an open code. All 495 valued signs reproduce the
+corresponding letters in the reading.
+
+Among the 62 exact groups are literal `shadra` and
+`ochongrediamo`. Both are explicitly doubtful in the
+reading. Their absence from the discrepancy table means
+that the key reproduces their letters. The score does
+not measure how much of the prose can be interpreted.
+The two marked expansions counted by the replay are
+the supplied letters in *chonpr(e)so* and
+*magnificie(n)za*.
+[Replay summary](replay.json) · [Discrepancy table](replay.tsv)
