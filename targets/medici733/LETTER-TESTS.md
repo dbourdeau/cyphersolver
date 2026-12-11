@@ -755,3 +755,36 @@ for width in (9, 10):
                     )
     print(width, [windows for windows in matches.values() if len(windows) > 1])
 ~~~
+
+### Testing a shared value for the cup and curl
+
+The coordinate stream gives 17 upward barred cups in family
+`r1.18` and two left-open barred curls in family `r19.5`.
+Temporarily giving both families the same value creates newly
+matching triples and longer runs only within **r9.19–27 /
+r19.2–10**. In particular the second curl at **v9.2** supplies no
+independent match of three or more fully classified signs.
+The shared-value hypothesis fits the one recto pair. Keep the
+drawn forms distinct in the transcription while testing it.
+
+To repeat the comparison, use the `sections` from the preceding
+snippet and group each fully classified window by its merged
+family sequence. Count only groups containing distinct original
+family sequences.
+
+~~~python
+for width in range(3, 12):
+    matches = defaultdict(list)
+    for rows in sections.values():
+        for start in range(len(rows) - width + 1):
+            refs, original = zip(*rows[start:start + width])
+            if "?" in original:
+                continue
+            merged = tuple("r1.18" if form == "r19.5" else form for form in original)
+            matches[merged].append((refs[0], refs[-1], original))
+    print(width, [
+        [(first, last) for first, last, _ in windows]
+        for windows in matches.values()
+        if len({original for _, _, original in windows}) > 1
+    ])
+~~~
