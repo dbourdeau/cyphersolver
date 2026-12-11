@@ -9,6 +9,7 @@ Noble and dear brothers, […] the sad death of my beloved father […]
 
 […] my journey […] my affairs […] [possible] […] [possibly in these difficult circumstances]
 […] [probably not only my frontier districts, but also the whole countryside]
+[…] [may expect an invasion daily]
 […] the journey by [probably water]
 in winter […] [probably danger to life or limb] […] at the beginning
 [probably or] middle of February […]

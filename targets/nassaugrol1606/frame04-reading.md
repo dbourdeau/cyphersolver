@@ -236,9 +236,20 @@ districts, but also the whole countryside”. An earlier letter
 from Johann to Wilhelm Ludwig independently uses *frontieren*
 when discussing areas exposed to enemy incursions.
 
-A later eight-cell group just before probable clear *täglich zu*
-may read *invasion*. The third outline needs to be checked for
-the open right side and points of v. The separate sign before
-the group also remains open, so the actor and verb are unresolved.
+After *platte landt*, frame 4 x=1710–1860, y=989–1005
+shows three alphabetic cells, a left-pointing wedge with
+an internal mark, and eight more alphabetic cells. The
+three-cell group fits *des*. The eight-cell group gives
+`i{dnx}{blv}{akt}{is}i{eoy}{dnx}`, consistent with
+*invasion*. The third cell has top and bottom strokes
+extending right from its left upright, with the right side
+open. This supports the shape shared by b, l and v.
+The two lower-right corners in positions five and six
+are consistent with s and i. The points in these cells
+are weak. The script at the margin appears to give
+*täglich zu*. The next line begins with a probable form
+of *gewarten* followed by *hat*, so the clause may mean
+“has to expect an invasion daily”. The wedge remains
+unassigned.
 
 [Johann to Wilhelm Ludwig, letter MXIX](https://www.dbnl.org/tekst/groe009arch07_01/groe009arch07_01_0132.php)
