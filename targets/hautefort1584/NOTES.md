@@ -178,7 +178,25 @@ and 166. Images kept in the session's scratch space, not committed (Source galli
   of our own: the reading of f. 209v is **probable** as a whole, no sure word is added, and the read share and class do not change.
   A checked sign-by-sign transcription in our labels is still owed (Remaining gaps).
 
+## The middle of the signed letter (11 Dec 2026)
+
+The [remaining lines of ff. 160v and 161r](middle-leaves.md) name Gouvernet, Councillor Marquet, Captain Hercule, Marseille and Toulon. Laficte wrote from Carmagnola three days before this letter. His name is a probable reading on f. 161r. Every physical cipher line of the signed letter (ff. 160r–161v) now has a public transcription, in the published blocks and these additions. Earlier measured passages still have glossed positions masked, and there are conjectures in all four pages. The earlier addressed piece on ff. 158–159 remains partial.
+
+## Espiart, Servain and Chastillon (11 Dec 2026)
+
+The [eighteen cipher lines on f. 160r](f160r/README.md) name Espiart, Plesis, Servain, Chastillon and Montpellier. Duplessis’s report to the king of Navarre on 20 February 1584 independently describes the Espiard affair. Code 14 fits *fait* in the Montpellier phrase here and in two clauses on f. 209r in the other hand. The letter’s 16 March 1584 dateline is confirmed by comparison to Hautefort’s 7 March letter and the receiving clerk’s docket.
+
+## Closing passage of the first hand (11 Dec 2026)
+
+The eleven cipher lines on f. 161v ask for the return of Huguenot artillery if the deadline for handing back the fortified towns is extended. The recto names Saluces and probably Carmagnola. The [edition](f161v/README.md) includes the French and English, the complete sign transcription of this passage, a replay of the first-hand key and the evidence for distinguishing the two letters.
+
 ## Transcription doubts
+
+- f. 160v ll. 16–23 and f. 161r ll. 15–26: the [middle-leaf edition](middle-leaves.md#key-evidence-and-remaining-doubts) records the repeated m-shaped value, the star as distinct from a cancellation, code 18, the first-hand lozenge and the uncertain penultimate sign of Laficte’s surname. Each was checked in the image against independent sign passes and the key.
+
+- f. 160r: s/m (multiple lines), surplus d after *roi* (l. 4), [14] (l. 8), a stamp over the opening of l. 10, *n’esoit* across ll. 12–13, and *sebaouir* (l. 14) were compared with the images, frozen key and separate transcription passes. See [all retained uncertainties](f160r/README.md#difficult-readings).
+
+- f. 161v: dotted circle (l. 1), abbreviated or uncertain word endings (ll. 1–2, 5–6), q vs. an i-sign (l. 2), D/8 (l. 7), and several signs in the *deffendu* clause (ll. 8–9) were checked against the BnF image, key output and independent AI passes. See the [line-specific decisions, including C2 and 15](f161v/README.md#readings-to-check-against-the-images).
 
 Listed at integration (27 Nov 2026) from the contributor's transcription headers and readings; the maintainers checked about 110 signs of view 167 and 250 of f. 207v on the image on 16 Nov, not these doubts one by one.
 - ∂ with curved head against ∂ with flat head (first hand: f. 160v ll. 1-3, 11; second hand: f. 207v) - read: curved head m (D), flat head s (S) in the first hand, e in the second-hand key; checked: image, decode; arbitrated on enlarged crops by the contributor (`f160/read_final.txt` header, also ẟ with crossed head against ∂ on ll. 4, 7, 12), but the decode wants s where m is read on f. 160v (plum, emperance) and m where e is read on f. 207v (compagnie, demeurer, Monsieur): open, a reading rule to fix on glossed occurrences.
@@ -217,6 +235,10 @@ On [f. 208r](f208r/README.md) Lesdiguières says he could accept nothing without
 - ff. 207r–209v have a continuous reading. Six gaps and 70 conjectural words remain, including the interruption after Monsieur de on f. 207v.5–6. [Edition and remaining gaps](f207-209/README.md) - blocker: illegible; the f. 207v interruption (exceptional signs of unknown extent) and the nine structurally different groups at f. 208v l. 24 are not read; the conjectural words rest on proposed codes 13, 14, 15, 16, 32, 33
 - f. 209v now has a nine-line transcription in the project’s notation. Code 13 and the sign after *avons* remain open. See [the edition and controls](f209v/README.md). - blocker: open-codes; code 13 and the sign after avons have too few occurrences to fix a value
 - ff. 158-161: one letter or two (f. 160r opens with its own salutation, f. 159v carries an address) - blocker: not-attempted; to be settled on the images and the clear passages
+- First hand: the 26 cipher lines on f. 158r and the 11 on f. 158v now have sign transcriptions and partial readings. The keeper of Château-Dauphin, the person named in f. 158r l. 17 and the company clause at ll. 24–25 remain open. With the four blocks on ff. 160r–161v and the earlier measured material, there is a public transcription for every physical cipher line of catalogue 2839. See [the addressed letter](f158-enclosure.md). - blocker: open-codes; the open names and the company clause rest on codes 14, 15, 17, 32, 33 and uncertain signs, still workable against the interlined glosses
+- ff. 207r-209r of the second hand beyond f. 207v ll. 1-11 - blocker: not-attempted; ff. 207r and 208r now have two transcriptions (Claude Fable 5.2 for Brice Dudout; Larry Beck with ChatGPT, PR #1015), f. 207v ll. 12-25 one (Beck), ff. 208v and 209r one (Fable); neither key is frozen and tested on these pages beyond f. 207v ll. 1-11, so a checked transcription and reading are workable
+- f. 209v, nine cipher lines (view 218 left), the end of the letter - blocker: not-attempted; a transcription and reading are reported in issue #1162, in the contributor's own sign labels with no mapping to ours and no key table; checked line by line on the image on 3 Dec 2026 (section "Addresses and f. 209v on the images": fits, reading probable, l. 2 "à mon advis" open); a sign-by-sign transcription in our labels with the present key is workable from the Gallica image
+- ff. 158–161: f. 160r mentions another enclosed cipher and f. 161v has its own subscription. The identity of the enclosed piece is still open. See [the facing address and salutation](f161v/README.md#the-preceding-page-and-the-date). - blocker: not-attempted; to be settled on the images, the clear passages and the other leaves of the volume
 - The contemporary interlined glosses on ff. 158, 160, 161 (masked in the measured portions) - blocker: not-attempted; to be transcribed, they are partial plaintext for the key
 - Codes 14, 15, 17 and signs C2, f2 (first hand); 14, 16, 7o, DD, &, * and the head-of-letter nomenclator (second hand) - blocker: open-codes; 15 stands before "esdiguieres" and "-e intelligence" (perhaps l), to be tried against the glosses and the unread pages
 - The two ∂ forms (m, s) - blocker: not-attempted; a reading rule, to be fixed on glossed occurrences, not an illegible scan
