@@ -88,16 +88,20 @@ The 20 and 26 May letters give direct evidence for two possible spellings of “
 
 This variation raises a question about the boundary at r.9.5. The proposed *fleyte hasta* assigns its sign to the beginning of *hasta*. Dividing instead as *fleytes asta* would assign it to the end of the freight word, while accounting for the same number of signs. The 1510 cédula above attests the plural *fleytes*. The Audiencia at Santo Domingo used *por fletes de ropas* in a report on cargo charges dated 10 February 1545. Neither passage supplies the plural in a sentence about transporting Castillo and Ibarra. Castillo’s own memorial uses the singular for their passage. [Provision 18, printed p. 235](https://www.gutenberg.org/cache/epub/56452/pg56452-images.html#Page_235) · [Santo Domingo, printed pp. 433–434](https://armada.defensa.gob.es/html/historiaarmada/tomo1/tomo_01_25_apendices.pdf#page=90)
 
-Set the entire passage at positions 142–158 aside, from *por* through the following *que*, and take sign values only from accepted words elsewhere. The resulting pattern is `por?le??e?asta?ue`. The sign at position 151 occurs once. The two fully readable five-letter windows touching it are `e_ast` and `_asta`. We ranked every letter in the project’s Golden Age Spanish model and in the corrected 25-document regional model, first with only those two windows and then supplying each proposed freight spelling. The columns give ranks among all 24 letters in **h / f / s** order. All three freight spellings are hypotheses.
+Set the entire passage at positions 142–158 aside, from *por* through the following *que*, and take sign values only from accepted words elsewhere. The resulting pattern is `por?le??e?asta?ue`. The sign at position 151 occurs once. The known letters immediately around it are `e_asta`. The earlier calculation scored only complete five-letter windows. In `e_ast` that scores the final *t*, and in `_asta` it scores the final *a*. It never scores the proposed letter after *e*, or the following *a* and *s*. That omission put *f* first in both corpora.
+
+With the available left context at each step, the model scores all five letters in turn. With *h* supplied, for example, it scores *h* after *e*, then *a* after *eh*, *s* after *eha*, *t* after *ehas* and *a* after *hast*. The table gives ranks among 24 letters in **h / f / s** order. With four letters available to the left, the old and corrected methods give identical scores.
 
 | Context for position 151 | Golden Age ranks (h / f / s) | Regional ranks (h / f / s) |
 | --- | --- | --- |
-| Two windows supported elsewhere | 2 / 1 / 9 | 2 / 1 / 8 |
+| Only letters supported elsewhere, `e_asta` | 1 / 4 / 8 | 1 / 2 / 6 |
 | Assuming *fleyte* | 1 / 6 / 7 | 1 / 7 / 8 |
 | Assuming *fleite* | 1 / 7 / 5 | 1 / 6 / 3 |
 | Assuming *flete* with the blot cancelled | 1 / 2 / 5 | 2 / 1 / 3 |
 
-Both models prefer h when given the six-letter freight spellings. With the freight letters withheld, both prefer f. This change matters because the majority of the five overlapping scored windows depend on the conjectured freight spelling. The plural division is graphically possible and ranks below h in every comparison here. The proposed readings *fleyte* and *hasta* both remain conjectural. Run `python freight_check.py` and `python freight_check.py --corpus "$sample/corrected.txt"` from this directory. A separate implementation reproduced the sign counts and letter rankings on both corpora. [Regional corpus preparation](regional_trial.md#reproduce)
+We checked the method by hiding the second letter of every distinct six-letter string in contiguous accepted text on one face of the leaf. The Golden Age model ranked the known letter first in **175 of 332** cases, up from 85 using only complete five-letter windows. The regional model recovered **217 of 332**, up from 122. These are checks against the working reading, and adjacent samples can overlap. In the normalized Golden Age text, `ehasta`, `efasta` and `esasta` occur 140, 11 and 0 times respectively. The regional counts are 17, 4 and 0. In each observed *h* or *f* example the *e* ends the preceding word.
+
+Both models favor *hasta* from the surrounding letters alone. Castillo’s two May letters also attest *hasta*. Position 151 is a singleton, and the blot at position 148 still permits several readings of the preceding freight word. Both words remain conjectural. Run `python freight_check.py` and `python freight_check.py --corpus "$sample/corrected.txt"` from this directory. [Regional corpus preparation](regional_trial.md#reproduce)
 
 ## Comparison with the May letters
 
