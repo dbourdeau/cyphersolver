@@ -1,10 +1,12 @@
 """Replay manuscript groups against the values attested in the interlinear glosses.
 
 The key (key.tsv) is built from glosses.tsv by key_table(): the clerk's glosses on the 11 May dispatch (canvases
-526-532) and, added after the frozen test, those on the 13 May dispatch (canvas 518, refs 518.*). A sign takes its
-11 May value when that value is unique; the 13 May letter supplies a value only where 11 May has none. A 13 May value
-that differs from the 11 May value is kept in the key as a competing value and declared in POLYPHONY. A sign whose
-11 May glosses already disagree has no value.
+526-532) and, added after the frozen test, those on the 13 May dispatch (canvas 518, refs 518.*) and four on the
+7 June dispatch (canvases 500-501, refs 500.* and 501.*, listed with the unaligned ones in june7.tsv). A sign takes
+its 11 May value when that value is unique; the 13 May letter supplies a value only where 11 May has none. A 13 May
+value that differs from the 11 May value is kept in the key as a competing value and declared in POLYPHONY. A sign
+whose 11 May glosses already disagree has no value. Rows in WHOLE give a value to the whole sign string only; the
+replay reads sign by sign, so such a row gives no value to a group on its own.
 """
 import csv
 from collections import defaultdict, Counter
@@ -15,6 +17,8 @@ import unicodedata
 HERE = Path(__file__).resolve().parent
 SOURCES = dict(key='key.tsv', transcription='transcription.tsv', reading='decryption.tsv')
 DIVIDED = True  # manuscript divisions are groups, sometimes shorter than lexical words
+# Glosses that fix a whole sign string but not the value of each sign (531.21 consommation; 501.02 qu'il on 7 June).
+WHOLE = {'531.21', '501.02'}
 # A hand-entered identification kept in the key besides the gloss-derived rows.
 EXTRA = [['Gqcomma', 'le', '3', '3', 'q as a word or word ending; identified with Qword', '528.35,528.41,528.46']]
 
@@ -32,7 +36,7 @@ def key_table():
     classes = defaultdict(lambda: defaultdict(list))
     for r in rows('glosses.tsv'):
         seq = r['signs'].split()
-        if r['ref'] == '531.21':  # whole string only; no syllable enters the key
+        if r['ref'] in WHOLE:  # whole string only; no syllable enters the key
             classes[r['signs']][r['gloss']].append(r['ref'])
             continue
         vals = [r['values']] if len(seq) == 1 else r['values'].split()
@@ -146,9 +150,17 @@ def verify():
     contested = [item['id'] for item, units in aligned()
                  if item['status'] == 'strict' and any(s in POLYPHONY for s, _ in units)]
     assert len(added) == 49 and len(POLYPHONY) == 8 and len(contested) == 24
+    june = [r for r in rows('glosses.tsv') if r['ref'].split('.')[0] in ('500', '501')]
+    seen = rows('june7.tsv')
+    assert len(june) == 4 and {r['ref'] for r in june} == {r['ref'] for r in seen if r['use'].startswith('key')}
+    whole = {r['signs']: r['gloss'] for r in rows('glosses.tsv') if r['ref'] in WHOLE}
+    valued = [item['id'] for item, units in aligned() if item['cipher'] in whole]
+    assert valued == ['B11.02'] and all(VALUES[r['signs']][0] == r['values'] for r in june if r['ref'] not in WHOLE)
     print('85/171 cipher groups reproduced; 22 clear stretches excluded; 13 May comparison 28/78 exact (frozen).')
     print(f'13 May glosses in the key: {len(added)} groups; {len(POLYPHONY)} signs gain a competing 13 May value '
           f'({", ".join(POLYPHONY)}), found in {len(contested)} of the 85 groups read.')
+    print(f'7 June glosses: {len(seen)} groups seen, {len(june)} in the key; three agree with 11 May values and one '
+          f'gives the whole group TallSbar Iplus (B11.02, still uncredited) the value {whole["TallSbar Iplus"]}.')
 
 
 if __name__ == '__main__':
