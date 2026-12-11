@@ -58,10 +58,10 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "unknown",
-      "found": "not found",
+      "exists": "online",
+      "found": "after reading",
       "used": false,
-      "where": "The exact HCPortal record, CPC 36, DECODE 3136 and the public decipherment register yielded no matching reading."
+      "where": "HCPortal AI Decipherment Register entry 2057 (https://ai.hcportal.eu/register/): Eugen Antal with OpenAI GPT, extent Complete, submitted 10 Dec 2026, report https://ai.hcportal.eu/register/docs/HCPortal_929_report.pdf. Found on 11 Dec 2026 during the write-up, after this reading was made and not used. Both readings date from 10 Dec 2026 as far as the records show; the order is not established."
     },
     "inputs": [
       "images",
@@ -91,12 +91,17 @@
       "kind": "verification",
       "what": "Compared an independent image transcription, revisited disagreements on the image and checked the full reading against the key.",
       "result": "worked"
+    },
+    {
+      "kind": "verification",
+      "what": "Write-up pass 11 Dec 2026: re-ran verify.py (99 of 100 spellings re-encode; Sonntach the one misfit; 20 positions with documented alternatives); compared the address-side scan (HCPortal, 3410 x 2265 original) with the line and word layout and the dateline, the salutation Liebe Mieze, the 16./6. and 4 h. insertions and the L14W08 and L09W01 readings: consistent. HCPortal's API record for this card (checked 11 Dec 2026) gives solution status Solved, tag Shorthand and a link to Schrödel's HistoCrypt 2021 survey of the collection, which a reviewer read and which does not mention this card. The same day the HCPortal AI Decipherment Register was found to list entry 2057, a complete reading of this card by Eugen Antal with OpenAI GPT (submitted 10 Dec 2026), made after this reading and not used; the Solved status matches it, which is an inference. No crop published: HCPortal states no reuse terms and the scan carries its watermark.",
+      "result": "worked"
     }
   ],
-  "outcome": {
+  "outcome": {"validation": {"date": "2026-12-11", "verdict": "not applicable", "notes": "Polyphonic key (each digit stands for one to three consonant values) on 100 words: the letter n-gram test does not apply; verify.py re-encodes every group (99 of 100) and lists the alternative words."}, 
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
-    "method_basis": "Mixed German writing with clear vowels and j. Most digits have several possible consonant values.",
+    "method_basis": "The digit key was fitted to the card's repeated groups and German vocabulary, then checked by re-encoding all 100 groups; no earlier key or reading was used. A parallel reading by Eugen Antal (register entry 2057) was found afterwards.",
     "first_break": "unknown",
     "key_file": "key.tsv",
     "verification": [
@@ -119,6 +124,13 @@
         "role": "solution",
         "date": "2026-12-11",
         "note": "AI-assisted card-specific reading."
+      },
+      {
+        "who": "antal_eugen",
+        "role": "prior solution",
+        "date": "2026-12-10",
+        "note": "A complete AI-assisted reading of the same card (OpenAI GPT), submitted to the HCPortal AI Decipherment Register on 10 Dec 2026; found after this reading was made and not used. The two differ at Sonntag (Antal reads the loop as g).",
+        "source": "https://ai.hcportal.eu/register/docs/HCPortal_929_report.pdf"
       }
     ],
     "texts": [

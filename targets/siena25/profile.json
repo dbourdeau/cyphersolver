@@ -131,6 +131,12 @@
    "kind": "literature search",
    "what": "PR #1821 (minimumnz with OpenAI Codex): closing words. L09 'shadra' compared with 'schadrà' (Mannini, London, 20 Aug 1397, Nicolini ed. no. 59) and 'per fante proprio' (TLIO); L10 disputed sign compared with the three g and four p signs on shuffled crops: g, so 'o chon grediamo' stays. Translation of the closing re-construed. Possible occasion: Sigismund's approach to Siena, 8-12 July 1432 (Kovács; DRTA X); the Torri envoys left only on 9 July. Sources checked at review.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "Issue #1820 (minimumnz): lines 6-8 re-read from the photograph with the published key and compared with transcripts/no25.txt (rev. 2): 39 + 49 + 46 = 134 signs, 132 agree; the two left open are the two the edition marks doubtful (the blotted F? in L06, PHI? at the hole in L08); word grouping differs in places, no sign. Rechecked in the review round of 11 Dec 2026. Occasion: 12 July 1432 (Julian) was a Saturday, and Kovacs (real.mtak.hu 21223) pp. 26-27 gives Sigismund's road Cecina - Radicondoli - Torri - Rosia and his entry into Siena by Porta Camollia on Saturday 12 July (Consiglio generale, Deliberazioni 217 f. 25r). Kept as a possible occasion, not an identification.",
+   "result": "worked"
   }
  ],
  "outcome": {"validation": {"date": "2026-10-14", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 471, "types": 20, "tokens_per_type": 23.55, "score": -2.184, "nulls": {"random keys": {"n": 200, "mean": -5.093, "sd": 0.444, "max": -3.879, "z": 6.6, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.289, "sd": 0.039, "max": -3.224, "z": 28.7, "p": 0.1429}}, "power": -2.417, "verdict": "pass", "notes": "claimed per-occurrence score -2.184; polyphony 0.0; 25 unread tokens left out; annealer on the real text from random keys reached -2.417"}, 
@@ -171,6 +177,13 @@
     "date": "2026-12-11",
     "note": "Possible occasion (Sigismund, July 1432) and closing words (schadrà, the g in o chon grediamo) and the English of the closing, with OpenAI Codex; PR #1821, issue #1820.",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/1821"
+   },
+   {
+    "who": "minimumnz",
+    "role": "verification",
+    "date": "2026-12-11",
+    "note": "Lines 6-8 checked against the photograph: 132 of 134 signs agree, the two open are the edition's doubtful ones (issue #1820).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1820"
    }
   ],
   "texts": [
