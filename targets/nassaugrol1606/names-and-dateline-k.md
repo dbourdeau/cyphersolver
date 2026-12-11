@@ -71,3 +71,20 @@ second reference to Ernst Casimir, provisionally
 *mit Ernst Casimir*. The weaker interior stroke and
 unresolved adjacent cipher leave the reading tentative.
 In particular it does not establish who would travel.
+
+## Comparing the dateline K with two postscript occurrences
+
+Crop frame 4 at (1577,1329), (1325,1417) and (1658,1485),
+using 28 × 28 pixels at each position. The dateline K
+is larger and has a more pronounced foot. All three
+have a straight upright and two rightward arms, and
+none has the projecting bar of the worked-example
+*Carthaunen* sign. The postscript occurrence after
+probable *gantzen* can accommodate *Geschütz*.
+The same expansion is still awkward after *im* in
+the dateline. The period construction *Datum im
+Veldgeleger am Pass* provides a syntactic parallel
+for a camp term before a place, without supplying
+a key value for K.
+
+[1536 correspondence, printed p. 58](https://www.historischerverein-stmk.at/wp-content/uploads/Z_Jg24_Karl-HAFNER-Der-%C3%B6sterreichische-Feldzug-in-Italien-1536-Schlu%C3%9F.pdf#page=20)
