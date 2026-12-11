@@ -4231,3 +4231,32 @@ lines. Keep both expansions marked conjectural. These are
 open-script entries outside the cipher-word count.
 [Abbreviation table, PDF p. 70](https://www.bibliotecanacional.gob.cl/sites/www.bibliotecanacional.gob.cl/files/2022-08/Estilo%20y%20paleograf%C3%ACa.pdf#page=70)
 · [Castillo, 26 May, f. 133](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2047.pdf#page=1)
+
+### 12 December 2026 — The initial strokes of the proposed cristianos
+
+The native bitonal crop of v.6.4 (position 456) shows
+a low crossed opening joined to a looped stem that
+descends beneath the baseline. The tall crossed stroke
+after that descender is in the writing line. A separate
+wavy stroke lies above the middle of the word and ends
+before the s-like terminal. These features are visible
+together in the half-open crop (397, 466, 487, 533)
+on the 1100 × 1700 upright raster of PDF p. 34.
+Extract with `pdfimages -f 34 -l 34 -png mena.pdf verso`
+and turn the first embedded raster 90° counterclockwise.
+[Mena García, PDF p. 34](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=34)
+
+The crossed opening and following descender are compatible
+with the conventional **xp** opening of *xpianos*. The
+handbook's no. 134 has the same order of elements: crossed
+opening, descender, raised contraction stroke and final
+s-like loop. No. 133, the singular form, lacks that last
+loop. The Spanish Ministry of Culture's transcription
+rules give **chr** as the expansion of **xp** in this
+family. That explains the apparent difference between
+the opening in the image and the initial letters in the
+expanded edition. The medial strokes still allow no
+secure letter-by-letter diplomatic transcription, so the
+expanded reading remains conjectural.
+[Illustrated forms, printed p. 87](https://www.bibliotecanacional.gob.cl/sites/www.bibliotecanacional.gob.cl/files/2022-08/Estilo%20y%20paleograf%C3%ACa.pdf#page=66)
+· [Manuscript transcription rules, p. 5](https://www.cultura.gob.es/va/dam/jcr%3Ab5d86054-cd59-4dff-90c8-c397d8e09549/informe-catalogacion-de-manuscritos2001.pdf#page=5)

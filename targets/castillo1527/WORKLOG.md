@@ -144,3 +144,5 @@
 - 2026-12-12 — Compared the first town relative clause against alternative wording in the July Granada procurators' instructions and Cereceda's January letter. Both face masks favor the short *que están poblados*. The noun still conflicts with the shared sign values.
 
 - 2026-12-12 — Compared the two native open-script forename forms on the verso with illustrated period abbreviations of Francisco. Recorded distinct endings and kept both expansions conjectural.
+
+- 2026-12-12 — Located the initial crossed strokes, separate contraction stroke and plural ending of v.6.4 on the native verso. Compared the singular and plural handbook forms and retained the provisional expansion cristianos.
