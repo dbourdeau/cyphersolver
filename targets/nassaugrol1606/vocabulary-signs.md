@@ -119,8 +119,14 @@ marks at frame 4 x=1249–1281, y=1526–1543 (also visible
 in frame 3). The second has a short upright centered
 over a basal stroke that extends on both sides. The
 candidate *thut* would require an open-left h as its
-second cell. The visible stroke configuration weakens
-that reading, so the postscript's action remains open.
+second cell. Wider crops (frame 4 x=1240–1310,
+y=1519–1548 and frame 3 x=1230–1305, y=1503–1532)
+show that the first, third and fourth marks have a
+left upright and top bar. The third is heavily inked
+and neither view shows a bottom bar of the kind needed
+for a bracket giving v in the spelling *thvt*. Thus
+the second and third marks both present difficulties
+for *thut*. The group remains unassigned.
 
 ## *Ich* at the transition to the will
 
