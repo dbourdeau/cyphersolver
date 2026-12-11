@@ -58,7 +58,7 @@ Written from Sárospatak at the exact opening of George I Rákóczi's 1644 campa
 - Codes whose entry gives no sense here or a word family only: 694 (*exercitu*), 199, 1037, 1994 for 1944 (*pacem tractare*), 439 and 1562 (*debito tempore*), the run `IIT`/`ita`, 1220 and the endings of 659 and 895 - blocker: open-codes (possibly slips of the enciphering or differences between the surviving codebook and the despatch)
 - Fold damage at 659, 895, 1220; the digit 20 or 50 before *exclusi*; the sign `D` before 1756^i (clear *Domino* or cipher) - blocker: needs-physical-access (the images at full size, by a person; the two readers differ; a third, AI look on 10 Dec 2026 agrees with this folder on all but leans only weakly to 20, see Transcription doubts)
 - `key.tsv` was not compared with the codebook facsimile by anyone here - blocker: workable (the PDF is public on Wikimedia Commons; it answered HTTP 429, Wikimedia's own rate limit on this session's shared egress, on 7 Dec and three times on 10 Dec 2026; the comparison of every key row and of the three ambiguous p. 14 numerals 26/28, 70/76, 55/15 is owed from another network)
-- Ágoston Ötvös's 1848 cipher edition - blocker: needs-physical-access (not online)
+- Ágoston Ötvös's 1848 cipher edition, not seen here (issue #1407 checked it and found no continuous decipherment) - blocker: needs-physical-access (not online)
 
 ## Comparison with the independent reading in issue #1407 (round 20 review, 7 Dec 2026)
 
@@ -69,7 +69,7 @@ Craig Vander Galien (CraigVG) filed a full reading of the same letter in issue #
 - [x] siblings: no sibling letter of the same key in the repository (the other Rákóczi targets are 1632-1711, other correspondents); Craig names Rákóczi's letter of 22 Feb 1644 to Axel Oxenstierna (E 692 item 3) and the 1 March 1645 letter to Johan Oxenstierna (with a period decipherment) as comparisons. 10 Dec 2026: 2119.5/1 is not digitized (empty IIIF collection); E 692 could not be located without the Riksarkivet search (refused here); R0003533 re-paged on contact sheets: no other letter in this key (the sign ciphers on 18, 20, 22-23, 52-53 and the 1659 numeric letter on 62 are other systems)
 - [x] clear-pages: the letter's clear opening, the clear numerals and the clear close are the context used; no decipherment sits on the leaf
 - [x] known-keys: the Commons codebook facsimile (pp. 2-10, 13-14) is the key; no other key tried
-- [x] print: Szilágyi 1873, Wibling 1892, the 1975 calendar searched by the catalogue vetting and by both readers; Ötvös 1848 not available
+- [x] print: Szilágyi 1873, Wibling 1892, the 1975 calendar searched by the catalogue vetting and by both readers; Ötvös 1848 not available online to the project's sessions; issue #1407 (Craig Vander Galien) lists Ötvös (1848) among the editions it checked and found no continuous decipherment (contributor_vandergalien/issue1407_body.md)
 - [x] key-rebuild: the table was read off the facsimile by both readers; the three ambiguous numerals on p. 14 (26/28, 70/76, 55/15) are used by one reader as the regular series
 - [x] retry: the doubtful codes were retried against neighbouring entries (see Transcription doubts); they stay marked
 
