@@ -223,6 +223,18 @@ match provisional, and the syntax still leaves his role
 in the delivery open. The key's *Gr. Wilhelm* in the
 next row has a vertical divider but no horizontal one.
 
+The next Johann entry, *Gr. Johann der Jünger*, uses
+a horizontal division only. The elder named by the
+four-part sign is Johann VI, Wilhelm Ludwig's father.
+His death is the subject of the letter's opening.
+If the postscript sign refers to him, the delivery
+could be retrospective or the name could have another
+grammatical role. The reading supplies no basis for
+identifying him as the recipient of a new delivery.
+
+[Johann VI, Deutsche Biographie](https://www.deutsche-biographie.de/gnd119521296.html)
+· [Wilhelm Ludwig, Hessische Biografie](https://www.lagis-hessen.de/pnd/119206110)
+
 [Family key, C 667 frame 43](https://digitalisate-he.arcinsys.de/hhstaw/171/c_667/00043.jpg)
 
 One comparison in the titles key is *Marggraff Ernst*
