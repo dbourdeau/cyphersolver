@@ -468,8 +468,16 @@ construction. The preceding *bringen* and following
 *und* support the modal reading *megen*.
 
 The first group on the same line (frame 4 x=1332–1399,
-y=853–867) fits *ordnvng*, modern *Ordnung*. The neighboring
-∩ cells in positions three and four can supply d-n. The
+y=853–867) fits *ordnvng*, modern *Ordnung*. All seven letters
+of the literal form fit the recorded lower-grid
+classes. In the native crop (x=1330–1401, y=849–870)
+the first cell is a closed box. The bracket next to
+it has a thicker foot than the bracket for r in
+*bringen*, with no equally distinct interior point.
+The neighboring ∩ cells in positions three and four
+can supply d-n. The first is clearer inside and the
+second has heavier ink under the top bar. The weight
+of that ink leaves the proposed point for n uncertain. The
 open-right cell in position five can supply v, used for u
 here. The sixth is another ∩, consistent with final *-ung*.
 This gives provisional *ordnvng bringen megen*, “may bring
