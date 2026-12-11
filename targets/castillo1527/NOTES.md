@@ -1743,3 +1743,31 @@ presence at Trujillo on 20 March supplies the independent chronological
 limit. The exact landing day and the month consonant remain
 conjectural.
 [Trujillo record](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=13)
+
+### Enrique Otte's extracts from the treasury accounts
+
+The inventory of Enrique Otte's research papers lists **FDEO 6,
+no. 3**, notes drawn from **AGI, Contaduría 987** on the Honduras
+treasury accounts involving Castillo and Andrés de Cereceda,
+1525–1529. The same item includes separate Panama extracts from
+Contaduría 1451. **FDEO 6, no. 4** covers the Santo Domingo accounts,
+including Esteban de Pasamonte's tenure across the date of the
+crossing, and locates the originals at **Contaduría 1050, nos. 1–6**.
+These are specific places to check for an expense or surety for
+the passage. The inventory describes the extracts and gives no
+freight entry. A private payment could also fall outside the
+royal accounts.
+[Otte inventory, printed p. 47](https://helvia.uco.es/xmlui/bitstream/handle/10396/31946/LACUEVA_Inventario%20FDEO_2009_COMPLETO.pdf?isAllowed=y&sequence=1#page=49)
+
+The 1525 Cubagua licence identifies a possible namesake of the
+shipowner, Hernán Pérez Jarada. A later record, **AGI, Justicia 715,
+no. 4**, identifies Jarada as a Seville merchant in a dispute with
+Juan Páez over the sale of eight licences to transport enslaved
+people, 1531–1536. The nearby entry about shares in a ship concerns
+Hernando Gallego and Cristóbal Rodríguez, in **Justicia 718, no. 1**.
+Those entries supply no vessel or capacity for Castillo's crossing.
+The shipowner's identity and the difference between the cipher's
+520 pesos and the memorial's printed 530 remain open.
+[1525 licence in the PARES index](https://pares.mcu.es/ParesBusquedas20/catalogo/find?archivo=10&idAut=104421&idFF=0&idLP=338&nomAut=Perlas&tipoAsocAut=1)
+· [Justicia 715 inventory](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=975426)
+· [Otte inventory, printed p. 78](https://helvia.uco.es/xmlui/bitstream/handle/10396/31946/LACUEVA_Inventario%20FDEO_2009_COMPLETO.pdf?isAllowed=y&sequence=1#page=80)
