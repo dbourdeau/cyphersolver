@@ -238,3 +238,22 @@ has its own two-letter *se* inside a longer group.
 The slip gives no second occurrence of the oval
 to establish either expansion.
 [Sign transcription](transcripts/no25.txt)
+
+### Stroke spacing in the proposed schadrà
+
+Compare the beginning and middle of line 9 in the
+1100 × 346 photograph. At the start of *chouenirsi*,
+the cross for **c** has its own upright at about x72.
+The following **h** has two close uprights at about
+x85 and x92. In *shadra*, the hook for **s** is at
+about x435, followed by the close uprights at x460
+and x467 and the ordinary sign for **a** at x484.
+The two close uprights account for **h** just as in
+the control. There is no extra upright between the
+**s** hook and the **h** pair.
+
+For comparison at the same scale, crop (50, 252)–(120, 286)
+and (412, 252)–(555, 286) from the upper left. The image
+supports the six-sign transcription. *Schadrà* still
+requires supplying **c** editorially.
+[Photograph](https://cyphersolver.com/siena25_no25.jpg)
