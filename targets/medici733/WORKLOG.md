@@ -89,3 +89,5 @@ Restored the last twelve-sign comparison from the previous submission after the 
 The [last-line comparison](LAST-LINE.md) identifies a complete sequence at r8.26–28, r16.19–21 and v15.1–3. Removing reverse ink and withdrawing a disputed rectangle pairing gives 820 classified positions in 1,107. The revised coordinate export is produced by `python last_line.py`.
 
 On 11 December 2026, compared the interior of 741v with 741r. A dotted corner followed by a zigzag recurs three times, with a probable fourth example at r13.19. Eleven additional positions can now be assigned to repeated forms. The export covers 831 of 1,107 positions, with 95 shape families. [Image coordinates and replay](LAST-LINE.md#a-dotted-corner-followed-by-a-zigzag)
+
+11 December 2026 (claim #1826). Compared the clear loan request and dated closing on 741v–741 bis r with the printed pages of Büchi II, nos. 832–833. An independent OpenAI Codex pass checked the sums, parties, collateral and cancellation against both sources. The [source comparison](CLEAR-PASSAGES.md#schiners-instructions-from-rome-15-may-1522) records the evidence and the unresolved link to Giulio.
