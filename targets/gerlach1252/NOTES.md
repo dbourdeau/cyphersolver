@@ -651,3 +651,34 @@ bundle (pre-registration, freeze, three answer files, unsealed id map, scorer, r
   from batch L that includes k, and the crops were selected where the key says k, so the test shows that the sign is shaped like the k of batch L and
   not like g, o, l, h or d; it does not show that the plain-text sense is k; (3) the SIGNCHECK scorer v1.1 holds Windows paths and was not run.
 
+## Source of pp.40-106: the pseudo-Lullian Tractatus and Arcanum (PR #1832, 11 Dec 2026; identification by Gilles Maranda)
+
+Files: `source_2026-12-11/` (Malcolm McBratney with Claude; AI work, no person checked each record). Start at
+`SOURCE_IDENTIFICATION.md`, then `PRIOR_ART_CORRECTION.md`.
+
+- **Finding.** The Practica (pp.40-98) and the multiplicatio (pp.99-106) are an earlier German redaction of the
+  pseudo-Lullian *Tractatus de benedicti lapidis philosophici praeparatione* and the *Arcanum de multiplicatione
+  philosophica* printed by Benedictus Figulus, *Thesaurinella Olympica aurea tripartita* (Frankfurt 1608), pp.112-143.
+  pp.69-98 run close to the print, pp.99-106 near word for word; pp.40-68 are the same matter in other words.
+- **Credit.** The identification is not ours or the contributor's: Gilles Maranda's Zenodo deposit of 4 Nov 2026
+  (doi 10.5281/zenodo.23949770, `TRANSCRIPTION_v13.md`, "Printed parallels", searches of 27 Oct 2026) already gives
+  it, with Tancke 1614 and the parallel of pp.49-86 with Tancke, *Processus pro tinctura* (1610). The sentence "No
+  published study we found links either print to Gerlach" in `SOURCE_IDENTIFICATION.md` is withdrawn by the
+  contributor (`PRIOR_ART_CORRECTION.md`); the stamped file is left as sent.
+- **What the PR adds.** A word-level local alignment (Smith-Waterman, threshold 14 set from five control tracts of the
+  same 1608 volume, whose best score is 13) of every page of pp.20-178 against the print: words in common pp.20-29
+  0/1,011, pp.40-68 22/1,664, pp.69-98 584/3,276, pp.99-106 173/768, pp.107-178 0/3,240. And a 4-word-run count
+  against *Aureum vellus* (Rorschach 1598), whose "Modus procedendi" matches pp.69-98 (densest pp.74-85); Ferguson
+  (1906) already ties that text to Tancke's 1610 appendix, so this witness is a pointer, not a first.
+- **Reproduced in review (11 Dec 2026).** `alignment/scripts/align4.py` re-run on the committed
+  `gerlach_reading_pages.json` (sha256 34d73403...) and `fig_leaves.json` (5d8c3115...): log and json identical to
+  `align4.log` / `align4.json`, and `table.py` gives the section table above. The Aureum vellus recount
+  (`verify/verify_av.py`) was reproduced on the PR thread (pp.69-98: 115 runs, control maximum 3).
+  `gerlach_reading_pages.json` was built from the pp.20-178 reading in the contributor's session; its builder was not kept.
+- **What it means here.** The key_v2 decode of pp.69-106 agrees with a printed text it could not have been made from:
+  outside evidence for the key and the decode on those pages. No reading, key, transcription or count changes, and no
+  batch changes class.
+- **Open, for the maintainers.** Maranda's deposit is a full working transcription and decipherment of MS pp.7-207
+  (made with Claude, signs checked by him on the images; it also cites George Lasry's independent decryption of
+  pp.7-10 and 13-30), dated 4 Nov 2026, before issue #439 (10-11 Nov). It is not yet in `conditions.prior_solution`
+  or compared with our reading.
