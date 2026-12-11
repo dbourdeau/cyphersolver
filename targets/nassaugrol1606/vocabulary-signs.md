@@ -56,3 +56,22 @@ letter's sign remains unassigned.
 
 [Military vocabulary, frame 47](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=5511806&selectId=5860800)
 · [Military ranks, frame 50](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=5511806&selectId=5860803)
+
+The postscript has a second occurrence at x=1813–1836,
+y=1527–1542 on frame 4. It follows clear *aber als* and
+precedes probable *darzu*. The two oblique strokes converge
+at the left. There is a dark inner mark near the broad end
+and again a gap at the right. The agreement of the two
+occurrences supports treating the gap as part of the sign.
+The postscript context is consistent with a referent that
+can act as the subject of a clause. This weakens the
+comparison with the verbs in the military vocabulary.
+The next clear word and the rest of the clause remain open.
+
+The principal signs for *Spannische* on C 667 frame 48
+(x≈871 and 1085, y≈642) are a dotted Z form and a modified
+M form. Neither supplies a close shape comparison for the
+wedge. The letter's two occurrences do not identify a
+nationality.
+
+[Nations, frame 48](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=5511806&selectId=5860801)
