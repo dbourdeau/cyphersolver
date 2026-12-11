@@ -3984,3 +3984,52 @@ for face in ("179r", "179v"):
     evidence = sign_evidence(signs, source)
     print(face, pattern_at(signs, evidence, 28, 36))
 ~~~
+
+### Arrival verb under the competing oblique readings
+
+With the opening and the charter through danger
+passage withheld, the rest of the recto gives
+`ale?a?osacabode` at 37–51 and the verso gives
+`ale?amosaca?ode`. The native recto comparison
+above shows a gap between the oblique at 36 and
+the numeral at 37. If 37 is read as the plain 3,
+both masks favor *alegamos a cabo de* at zero
+edits. If the two marks are grouped as `slash3`,
+both instead give *llegamos a cabo de* at zero
+edits. Grouping them as the centrally crossed
+`cross3` gives **d** and leaves both verbs at
+one edit. Replacing the initial with an unknown
+allows either verb. *Arribamos a cabo de* and
+*aportamos a cabo de* take at least three edits
+with the marks separate.
+
+The independent source gives *llegamos al cabo*
+for the same arrival. That controls the meaning
+of the verb and does not settle its spelling
+here. The surviving gap favors the diplomatic
+*alegamos*. The cipher still requires context for the
+**g**, whose sign has no accepted witness
+outside the opening and crossing.
+[Castillo, 26 May, PDF p. 1](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2047.pdf#page=1)
+· [Native recto, Mena García, printed p. 251](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
+
+Replay from the target directory.
+
+~~~python
+from capacity_check import distance, pattern_at, sign_evidence
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+outside = [w for w in rows("word_alignment.tsv")
+           if int(w["first"]) > 44 and (int(w["last"]) < 137 or int(w["first"]) > 277)]
+for face in ("179r", "179v"):
+    source = [w for w in outside if w["from"].startswith(face) and w["to"].startswith(face)]
+    evidence = sign_evidence(signs, source)
+    for group in ("3", "slash3", "cross3", "?"):
+        trial = signs[:36] + [group] + signs[37:]
+        mask, _ = pattern_at(trial, evidence, 37, 51)
+        print(face, group, mask,
+              [distance(mask, v + "acabode") for v in
+               ("alegamos", "llegamos", "legamos", "allegamos", "arribamos", "aportamos")])
+    print(signs[39], evidence[signs[39]])
+~~~
