@@ -431,3 +431,21 @@ previously checked **r19.11** and **r19.14**.
 python targets/medici733/inspect_signs.py SCANS /tmp/medici-one-sided.jpg \
     v1.6 r5.28 r19.31 v3.18 r10.24 v5.12 v8.18 r9.29 r19.11 r9.28
 ~~~
+
+### Comparing the upper marks on numeral-three shapes
+
+A crop comparison of numeral-three candidates finds no
+second raised seven like **v1.6**. At **v13.22**, the
+detached top mark is a short horizontal, as at **v6.28**,
+**v9.29** and **v15.13**. The rounded upper and lower
+lobes are visible on the verso. The crossing upright
+and lower spot coincide with the darker recto ink.
+Assign v13.22 to the three with upper bar family
+**v6.28**. The reviewed coordinate export now has
+**853 of 1,107** classified positions in 97 families.
+
+~~~sh
+python targets/medici733/inspect_signs.py SCANS /tmp/medici-three-comparison.jpg \
+    v1.6 v13.22 v6.28 v9.29 v15.13 v1.28
+python targets/medici733/last_line.py > /tmp/medici-reviewed.tsv
+~~~
