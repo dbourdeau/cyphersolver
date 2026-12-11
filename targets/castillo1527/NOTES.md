@@ -9283,3 +9283,33 @@ Pass each listed candidate to `distance` after removing
 spaces and applying `normalize`. For positions 3 and 6,
 list the read words whose reviewed signs include the
 target sign under the same face filters.
+
+### Castillo's May opening as a control for the whole formula
+
+The printed 26 May letter to Francisco de los Cobos
+opens *Esta es para hazer saber a vuestra merced*.
+This supports the construction *es para hazer saber a*
+in the cipher and also supplies a shorter opening to
+test. Use the same two faces and exclusions as in the
+preceding section, extending the compared span to
+positions 1–27.
+
+| Phrase | Recto edits | Verso edits |
+| --- | ---: | ---: |
+| *La presente es para hazer saber a* | 3 | 3 |
+| *Esta es para hazer saber a* | 9 | 8 |
+
+The three edits in the first trial correspond to the
+two discrepancies in *presente* and the disputed
+consonant in *hazer*. Removing the extra opening
+material to copy the May wording gives a poorer
+fit to the cipher. This uses the May letter as a
+control for the shared formula and leaves the
+specific opening noun and the recipient provisional.
+
+To reproduce, change the `pattern_at` span in the
+previous comparison to 1–27. The masks are
+`las?erenteesparahalersa?era` and
+`las?erent?esparahalers??era`. Remove spaces
+from the two phrases before scoring.
+[Castillo, letter of 26 May, opening](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2047.pdf#page=1)
