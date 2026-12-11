@@ -1591,4 +1591,15 @@ attest the variant *eingehenndiget*. This gives
 a plausible delivery verb, with the thing delivered
 and the recipient still open.
 
+The small mark after the terminal t is visible in both
+photographs. A new group follows (frame 4 x=1420–1485,
+y=1549–1571 and frame 3 x=1415–1480, y=1536–1558).
+Its first strokes are crossed by a diagonal. Two
+shorter upright forms follow, but their lower strokes
+are indistinct and their relation to the preceding
+writing is uncertain. This group supplies no clear
+name or object for the delivery. The candidate Johann
+the Elder comes from the separate four-part rectangle
+before the verb.
+
 [Griesbach protocols, 1604–1606](https://genwiki39.genealogy.net/Bad_Griesbach_im_Rottal/Landgericht_Griesbach_Briefprotokolle_1604-1606)
