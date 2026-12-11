@@ -1,0 +1,45 @@
+# Where Alexandre met Lesdiguières
+
+Hautefort tells Villeroy how Lesdiguières came to meet the governor of Villeneuve d’Asti, whom the writer calls Alexandre. According to his informant, Calignon, Lesdiguières informed the king of Navarre and received instructions to find out what Alexandre wanted. He fixed a day at *Romolon près de Gapt* and arrived the evening before with several gentlemen. About seven or eight the following morning he went out for recreation in the direction from which Alexandre was expected. The next page says his companions knew nothing of the arrangement. [Recto, BnF Français 15568, view 215 right](https://gallica.bnf.fr/ark:/12148/btv1b9063927n/f215.item) · [Verso, view 216 left](https://gallica.bnf.fr/ark:/12148/btv1b9063927n/f216.item)
+
+Larry Beck’s edition already gives the name *Romolon*, the time of day, and much of the account. It leaves two gaps around the arrival and the next morning’s activity. The signs on the two pages, a period spelling of Gap and an exact historical spelling for modern Remollon resolve these passages. [Earlier edition](../beck/reading.md) · [French](reading_fr.txt) · [English](reading_en.txt)
+
+## Two place names in the signs
+
+| Position | Signs | Reading |
+|---|---|---|
+| 207r.22.11–17 | `n w D 5 c P f` | r-o-m-o-l-o-n |
+| 207r.22.24–28 | `+ 4 Z K W` | g-a-p-t-l |
+| 207r.23.1–5 | `G 5 X F 8` | a-o-u-s-e |
+
+Joseph Roman’s *Dictionnaire topographique du département des Hautes-Alpes* (1884), p. 127, records *Romolon* in 1512 and *Remollon* around 1525 under modern Remollon. A letter written at Embrun in February 1574 names *Romollon* alongside Théus and Chorges. Another Dauphiné correspondent signed his letter *De Gapt* in October 1572. This spelling accounts for the t on line 22. The l at the end of the line joins the next line’s a to give *Gapt, là où s’estant rendu le soir précédant…* [Roman’s entry](https://dicotopo.cths.fr/places/P29132238) · [Antoine de Rame’s letter, line 4](https://www.projetgordes.fr/displayLettres%5B1430%5D%5BlettresGordes%5D) · [Louis de Buffevant’s letter, line 25](https://www.projetgordes.fr/displayLettres%5B480%5D%5BlettresGordes%5D)
+
+## The word across the page turn
+
+The end of 207r.26 reads `a' W 4 k G J W 8 1 G`, giving *il ala à l’eba-*. The first five signs on 207v are `K a X z 5`, giving *-t du co-*. Read together with the following signs, the phrase is *il ala à l’ébat du cousté que le [dict] personaige devoit venir*. The French idiom *aller à l’esbat* meant going out for recreation. The letter gives the direction he took and leaves the form of recreation unspecified. [Recto detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n/f215/pct:75,85,16,6/1050,/0/default.jpg) · [Verso sign rows](../f207v/read_final.txt) · [Historical glossary, *esbat*](https://classiques-garnier.com/l-origine-et-antiquite-de-la-cite-de-lyon-et-l-histoire-de-palanus-edition-du-ms-paris-arsenal-5111-glossaire-en.html?displaymode=full)
+
+Fable transcribed the final two signs separately as 1 and G. Beck joined them as the code 15. The last sign resembles G five signs earlier in *ala*. The actual 15 on the next page has a different second figure. In *Espiart* on 207r.9 the tall J gives a. The isolated 1 gives b in *bien* on 208r.21 and in *semble* on 209r.10. The frozen key gives s for this 1. The proposed replay prints b in brackets. [Fable’s rows](../f207-209/transcription_fable.txt) · [Beck’s transcription](../beck/transcription.tsv) · [Comparison for the b sign](../f208v/README.md)
+
+## What the other witnesses establish
+
+On 20 February 1584 Duplessis-Mornay wrote to the king of Navarre about Captain Beauregard’s audience with Henri III. He reports that Beauregard described his dealings with Espiard and the duke of Savoy. He adds that President Hautefort had already sent word about the duke’s activities. This gives independent evidence for the people and the circulation of their reports. The letter at hand is the witness for the meeting at Remollon. A second letter from Duplessis, dated 9 March 1584, records that on the Friday before Saturday 3 March he told Villeroy that Espiard had been killed at Beaucaire. The court already had the news by Friday 2 March. Hautefort places the initial approach shortly before Espiart’s death. The exact dates of the death and the subsequent appointment remain open. [Duplessis, p. 578](https://www.e-rara.ch/download/pdf/7613870.pdf#page=11) The later meeting involving Maugiron is a separate episode. [Duplessis’s letter, pp. 562 and 564](https://www.e-rara.ch/download/pdf/7613871.pdf#page=4) · [Maugiron on f. 208v](../f208v/README.md) · [Evidence for Alexandre de Constantin](../f209v/README.md)
+
+## Editorial limits
+
+- The unenciphered *Monsieur* precedes the signs transcribed on line 1. A group of about ten signs between the salutation and *je cuide* remains uninterpreted. The name-like marks after *Monsieur de* on lines 13 and 15 look different. Both readings remain open. The heavy cancellations at the end of line 16 and start of line 17 are recorded as DEL.
+- In the account of Ségur and Calignon’s journey, *cinquante mil* is written letter by letter. The following *escu-* ends in a knotted sign, read as either s or t. The object before *du roy de Navarre* yields *baiues*, probably *bagues*. The short hooked sign after *qu’il* also appears in the plural pronoun on f. 208r.12. With the i/y diamond that follows, the tentative reading is *[qu’ilz] y […] portées*. The two z-shaped signs before the participle still lack a secure expansion. [The three compared endings](../f208r/README.md#a-sign-following-l) The independent Bremen receipt records jewels and supplies no cash total. [Receipt and inventory](../f209r/README.md#calignon-and-the-german-journey)
+- We propose p for the X in *s’apelle* on line 12, following the comparison with *aprendre*. On lines 18 and 21 the same D-shaped sign fits *à quoy* and *sur quoy*. The words are marked as conjectural. On line 24 the proposed *acompaigné* uses the hooked c form and supplies g in *-paiiné*. A small oblique sign after *gentil* has an uncertain value. The edition marks *gentilshommes* as probable. At the start of line 11 the fourth sign is an unbarred delta (m) and the fifth is crossed (e). Together they supply *au|trement*. An inked-over sign in the following *nom* leaves that word conjectural. On lines 12–13 we regularize *seigneuu* and *atres* as *seigneur* and *autres*. [Hooked c and extended X comparisons](../f209r/README.md)
+- The English identifies the subjects of successive clauses from Calignon’s reported narrative. The line annotations place a word where it is first needed for reading. The signs column preserves all physical line breaks. The last word is counted once here, including its final t on the verso. Punctuation, accents, word division and ordinary spelling adjustments are editorial.
+
+## Reproduce the reading
+
+From the repository root, the first command reproduces decryption.tsv and the second adds bracketed proposals. The underlying second-hand key is Brice Dudout’s. Unknown shape labels remain visible in brackets.
+
+```sh
+python targets/hautefort1584/f209v/replay.py --folio f207r
+python targets/hautefort1584/f209v/replay.py --folio f207r --proposed
+```
+
+Earlier transcriptions and editions by Brice Dudout with Claude Fable and by Larry Beck with ChatGPT. Impossiblebearclaw documented letter-wide codes. Present image collation, historical comparison and translation by minimumnz with OpenAI Codex. Two AI readers separately covered the upper and lower lines and compared them with the earlier transcriptions. Source gallica.bnf.fr / Bibliothèque nationale de France.
+
+An independent AI reviewer graded the page B, read in part. With the additional y on line 5, 183 of 202 French word positions are unmarked (90.6%), 15 are conjectural and four gaps each count as at least one word. The automatic French sentence check rates 9 of 18 segments clean (0.5, marginal).

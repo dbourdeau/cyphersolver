@@ -1044,6 +1044,12 @@
    "kind": "verification",
    "what": "Claims review of the page after PR #1763: line 5 of No. 26 (418 490 1554 364) precedes the coded signature, not the end of the letter; contributor dates of 11 Dec 2026 (NZ time) given as 10 Dec 2026 (UTC); clear-copy quotations keep 'intire', the English reading 'entire'; the [370] note in morris1813_reading.md updated to the punctuation reading; hole list of section 07 corrected to 11 in the five letters of PR #200.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "PR review of #1858 (minimumnz with OpenAI Codex, from issue #1852): No. 18 131 -> 831 (re-presentations) and 1040 -> 1048 (end-eavouring) marked as one-digit repairs; key values and the No. 27 parallels (831.1310 at 192R.00, 1048 in friend at 192R.07) checked; word_share.py reproduces No. 18 303/308 (0.984) and 2,583/2,611 (28 holes) over the thirteen texts; 1457 (more) and 780.400.35 (liberal) stay holes",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -1056,7 +1062,7 @@
    "key extended or corrected"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "Over the thirteen texts worked: 2,611 coded words in the readings, 30 of them holes (word_share.py for the twelve letters in beling/letters/, 2,261 words and 20 holes, and the same rule by hand for frame 0039: 350 words, 10 holes). A hole is an unread group, a guessed [?word] or a word with supplied letters. The 10 Dec 2026 collation of No. 27 resolved 12 of the 62 holes recorded on 22 Nov (the contributor counted 14; at review the negative in 'lose no time', which has no group in any coded copy, stays a supplied word, and the despatch number stays a hole because the coded group 1520 gives 'seventeen' and 27 comes from C's clear heading). The two Spanish enclosures of Erving’s December dispatch resolved six more for the Cevallos note. The No. 24 clerk and the explanation of 842.145[3] resolved four further places in Nos. 18 and 24. Expanding the bracketed country name added one counted word. The manuscript and key checks for cautiously and both occurrences of actual resolved three more holes in Nos. 19 and 28. No. 17 Triplicate resolves two more on frame 0106. Two one-digit corrections in No. 14 resolve threaten and Louisianna. The postscript and the March 1815 clerk support two further one-digit corrections in No. 12. The rereading of 1554 in No. 26 resolves Great Britain and adds one word to the denominator. Since 22 Nov 2026 three one-digit slips seen on the film are counted as read under the one-digit rule (No. 13 sour{+ce}, vis{+it}; No. 24 {+Si}r; before that 65 holes, 0.975). Since 14 Nov 2026 the sign 370 is counted as punctuation, neither word nor hole (22 places; before that 2,631 words, 87 holes, 0.967). This is a share of words, not of groups, and it does not cover the other coded frames of the roll, which are further copies or carry a clerk's decipherment and were not worked here.",
+  "fraction_read_source": "Over the thirteen texts worked: 2,611 coded words in the readings, 28 of them holes (word_share.py for the twelve letters in beling/letters/, 2,261 words and 18 holes, and the same rule by hand for frame 0039: 350 words, 10 holes). A hole is an unread group, a guessed [?word] or a word with supplied letters. The 10 Dec 2026 collation of No. 27 resolved 12 of the 62 holes recorded on 22 Nov (the contributor counted 14; at review the negative in 'lose no time', which has no group in any coded copy, stays a supplied word, and the despatch number stays a hole because the coded group 1520 gives 'seventeen' and 27 comes from C's clear heading). The two Spanish enclosures of Erving’s December dispatch resolved six more for the Cevallos note. The No. 24 clerk and the explanation of 842.145[3] resolved four further places in Nos. 18 and 24. Expanding the bracketed country name added one counted word. The manuscript and key checks for cautiously and both occurrences of actual resolved three more holes in Nos. 19 and 28. No. 17 Triplicate resolves two more on frame 0106. Two one-digit corrections in No. 14 resolve threaten and Louisianna. The postscript and the March 1815 clerk support two further one-digit corrections in No. 12. The rereading of 1554 in No. 26 resolves Great Britain and adds one word to the denominator. The No. 18 re- and end- syllables were repaired by one-digit corrections. Since 22 Nov 2026 three one-digit slips seen on the film are counted as read under the one-digit rule (No. 13 sour{+ce}, vis{+it}; No. 24 {+Si}r; before that 65 holes, 0.975). Since 14 Nov 2026 the sign 370 is counted as punctuation, neither word nor hole (22 places; before that 2,631 words, 87 holes, 0.967). This is a share of words, not of groups, and it does not cover the other coded frames of the roll, which are further copies or carry a clerk's decipherment and were not worked here.",
   "fraction_read": 0.989,
   "parts": [
    {
@@ -1081,7 +1087,7 @@
     "label": "Nos. 18, 19 and 28 (20 September and 27 October 1814, 12 May 1815): no decipherment on the frames",
     "method": "read after matching with key from external sources",
     "extent": "partial",
-    "basis": "word shares 0.977, 0.981 and 1.000 (word_share.py); all groups reproduce with an independent decoder; one reader; Woolfley (2013) quotes parts of Nos. 18 and 19"
+    "basis": "word shares 0.984, 0.981 and 1.000 (word_share.py); all groups reproduce with an independent decoder; one reader; Woolfley (2013) quotes parts of Nos. 18 and 19"
    },
    {
     "label": "Nos. 24 and 25 (30 December 1814, 6 January 1815) and the Cevallos note of 20 November 1814: a clerk's decipherment on another copy",
@@ -1260,7 +1266,7 @@
     "detail": "its meaning as punctuation is settled: on both halves of the code sheet (NARA M97 roll 13 frames 1056 and 1057, seen 14 Nov 2026) it is the last entry of the list of punctuation marks, and it is not counted as a word. The mark itself, a small S-like sign with a second curl under it, like a section sign, cannot be named with certainty on the bitonal film; Weber's print of WE028 was not seen"
    },
    {
-    "item": "words where Morris's group does not give the word wanted, read from context and counted as holes: 1569 for United States (No. 26), 131 for re (No. 18), 1457, 1040, 780.400.35 (No. 18), 209.13, 572.1101 (No. 19), and the inferred words of the PR #200 letters and frame 0039",
+    "item": "words where Morris's group does not give the word wanted, read from context and counted as holes: 1569 for United States (No. 26), 1457 and 780.400.35 (No. 18), 209.13, 572.1101 (No. 19), and the inferred words of the PR #200 letters and frame 0039",
     "blocker": "open-codes",
     "detail": "the key sheet is complete for these numbers; they are slips or private usages of the writer, and each needs another occurrence or a clear copy to settle"
    },
@@ -1393,13 +1399,13 @@
     "reading": "beling/letters/1814-09-20_No18/reading.txt",
     "language": "en",
     "state": "read",
-    "read_share": 0.977,
+    "read_share": 0.984,
     "summary": "The Inquisition restored in July against the wishes of all the ministers, through the king's confessor and the papal nuncio; the Cortes' decrees on the tobacco and other monopolies repealed; arrests, discontent and disturbances at Cadiz; benevolences and forced loans; the king in the arms of the nobility and clergy; no change on Florida and Louisiana; Casa Yrujo reported as the next secretary of state.",
     "reading_review": {
      "grade": "A",
-     "by": "integration review of PR #415 (a model reading, not a person)",
-     "date": "2026-11-12",
-     "note": "Read as sentences against the line-by-line decode: coherent with scattered holes. 'liberal' and 'liberality' (li-er-al) are now marked as inferences, with the two supplied words already marked. Andrew Beling recorded his own review of the same file on 12 Nov 2026 (grade A, with two independent AI-agent readings): every sentence coherent, the holes a few marked inferences and Morris's stop sign, one choice between copies (1363 'understanding') disclosed."
+     "by": "PR review of #1858 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-11",
+     "note": "Re-read after PR #1858 marked 131 -> 831 (re-) and 1040 -> 1048 (end-) as one-digit repairs inside words: both key values checked in codebook_M97_13_transcription.csv (831 re, 1310 present, 764 ation; 1048 end, 1014 eav, 608 or, 129 ing), both parallels found in the No. 27 decode (831=re 1310=present at 192R.00; 1048=end in friend at 192R.07; 1040=embass in embassy at 125.02), word_share.py reproduces 303 of 308 (0.984). Every sentence still coherent; [?more] (1457), [?liberal], [?liberality], delay[ed] and [going] stay holes. Earlier review (integration review of PR #415, 12 Nov 2026, grade A): Read as sentences against the line-by-line decode: coherent with scattered holes. 'liberal' and 'liberality' (li-er-al) are now marked as inferences, with the two supplied words already marked. Andrew Beling recorded his own review of the same file on 12 Nov 2026 (grade A, with two independent AI-agent readings): every sentence coherent, the holes a few marked inferences and Morris's stop sign, one choice between copies (1363 'understanding') disclosed."
     }
    },
    {
