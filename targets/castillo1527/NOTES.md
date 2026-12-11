@@ -4724,3 +4724,24 @@ for the disputed mark, (558, 613, 590, 641) for `6`, and
 (934, 622, 962, 653) for `chi`. The source preserves the
 lower eye of the disputed sign at native resolution.
 [Mena García, PDF p. 33](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
+
+Castillo's own letter from León dated **26 May 1527**
+supplies a preferred editorial spelling. In the published
+transcription he uses *quinze* when dating Ibarra's death.
+The same spelling appears in the record of his presentation
+of his commission at León, in the treasury accounts for
+a payment of fifteen pesos and in Cereceda's account of
+the distance from León to Granada. A whole-word search of
+the searchable text of the accounts edition gives
+25 matches for *quinze* and zero for *quince*, *quinçe* or
+*quinse*. The count reflects the edition and its text
+extraction. The examples are document transcriptions.
+They support printing conjectural *quinze* while leaving
+the cipher sign at r.11.10 unassigned.
+[Castillo's 26 May letter, f. 134r](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2047.pdf#page=4)
+· [Presentation at León, PDF p. 22](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=22)
+· [Treasury account, PDF p. 64](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=64)
+· [Cereceda's distance, PDF p. 125](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=125)
+
+Replay the edition-wide count with `pdftotext -layout` on
+document 838 and `rg -oi '\bquin[zcçs]e\b' accounts.txt | sort | uniq -c`.
