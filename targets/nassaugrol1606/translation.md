@@ -22,7 +22,7 @@ when I arrive. Also attend to the government of the territory and
 the administration of all other affairs as before […]
 
 […] should something extraordinary […] without my prior knowledge
-[…] [probably they] can inform me, so that I may decide
+[…] [to take it on] […] [probably they] can inform me, so that I may decide
 and write Your Dilections my [probable opinion] […]
 
 Dated [unread K] at Grol, 30 October 1606.

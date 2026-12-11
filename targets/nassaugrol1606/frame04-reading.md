@@ -568,3 +568,13 @@ a direction to continue handling all other affairs
 the will into deliberation on the writer's arrival.
 The next clause begins with *und* and later reaches
 *etwas extraordinari*.
+
+Immediately after *ohn mein* and the probable cipher
+word *vorwissen*, frame 4 x=1531–1664, y=1235–1267
+appears to read clear *es an zu nemen*. The following
+clear wording is less certain. The phrase suggests
+that the situation envisaged involves the recipients
+taking on an exceptional matter without the writer's
+prior knowledge. The later instruction to inform him
+is clear enough to translate separately. The precise
+condition linking the two phrases remains open.
