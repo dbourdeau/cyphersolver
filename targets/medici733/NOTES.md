@@ -359,7 +359,7 @@ classified centers, then count predictions for gaps.
 | Full family | 1 | 68 | 62 | 3 | 14 |
 | Full family | 2 | 18 | 4 | 0 | 0 |
 | Full family | 3 | 2 | 4 | 0 | 0 |
-| Base shape | 1 | 80 | 110 | 111 | 31 |
+| Base shape | 1 | 80 | 110 | 111 | 32 |
 | Base shape | 2 | 29 | 4 | 0 | 0 |
 | Base shape | 3 | 6 | 2 | 0 | 0 |
 
