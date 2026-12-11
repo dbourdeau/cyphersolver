@@ -4913,3 +4913,39 @@ To replay from the target directory, use
 with `?on?usa?`, `honduras`, and `hondu?as` as the
 patterns and `honduras`, `hondura`, `onduras`, and
 `lashonduras` as the variants.
+
+### Joint check of the first cape name and landing date
+
+Allow the boundary between the cape name and the date to move,
+but require the two dark crossings to share one value. Compare
+all four forms from Salcedo’s commission followed by *en [day]
+de [month]* using the spellings in `calendar_check.py`. With
+**d**, **ç**, or **z** at both crossings, **5 March** is the
+unique closest date for each cape-name form. *Honduras* costs
+two edits with that date, *Hondura* and *Onduras* each cost
+three, and *las Honduras* costs five. With **d** and *Honduras*,
+the closest alternative is **5 May** at three edits. The
+March result survives allowing the word boundary to shift.
+The two crossings still lack separate graphic readings.
+
+Replay from this directory using the combined version of the
+outside-word masks at positions 52–73:
+
+~~~python
+from calendar import monthrange
+from calendar_check import DAYS, MONTHS
+from capacity_check import distance, normalize
+
+for value in "dcz":
+    mask = f"?on{value}usa??n?in?odemar{value}o"
+    for cape in ("honduras", "hondura", "onduras", "lashonduras"):
+        scores = []
+        for month, month_forms in enumerate(MONTHS, 1):
+            for day, day_forms in enumerate(DAYS[:monthrange(1527, month)[1]], 1):
+                cost = min(
+                    distance(mask, normalize(f"{cape}en{d}de{m}".replace(" ", "")))
+                    for d in day_forms for m in month_forms
+                )
+                scores.append((cost, month, day))
+        print(value, cape, sorted(scores)[:2])
+~~~
