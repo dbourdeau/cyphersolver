@@ -878,3 +878,31 @@ in the estate and neither source places the cipher
 in Seilern's hands.
 [Seilern's appointment and arrival, PDF p. 16](https://regionalia.blb-karlsruhe.de/files/25949/BLB_Ladenburger_Jahrbuch_2015.pdf#page=16)
 · [OeStA archive plan, estate inventory](https://www.archivinformationsystem.at/archivplansuche.aspx?ID=2753991)
+
+Kreutz cites material relating to Johann Friedrich in
+the **Seilern family archive from Lešná**, held at the
+Moravian Provincial Archives in Brno. The cited item,
+**no. 13**, is the grant of Friedburg, from his later
+career. The Brno guide also lists **G 151**, the
+Seilern family archive of the Lukov branch, covering
+1562–1944. The Lešná citation and Lukov collection
+are leads for locating early family papers. The
+published descriptions do not give a concordance
+for the Lešná number or identify a Madrid letter
+from 1680 in G 151.
+[Kreutz, Lešná citation](https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/26000/file/BLB_Kreutz_Johann_Friedrich_Adam_von_Seilern.pdf#page=17)
+· [Brno guide, G 151](https://dev.portafontium.cz/cbguide/mza/725?language=cs)
+
+For Seilern's appointment, Kreutz cites Gustav Turba's
+1923 biography, **pp. 42 and 168**, and the Austrian
+*Reichsadelsakten Seilern*. The biography has a digital
+edition, but those pages could not be inspected in
+this check. The 1901 historical commission report
+lists Seilern correspondence in Tachau with
+Windisch-Graetz (1685–1695) and in Ottenstein with
+Leopold Josef Lamberg (1690–1693). Both runs postdate
+the Prague cipher. The search still lacks a dated
+Seilern witness from the Madrid mission.
+[Kreutz, appointment and n. 32](https://regionalia.blb-karlsruhe.de/files/25949/BLB_Ladenburger_Jahrbuch_2015.pdf#page=16)
+· [Turba, digital edition](https://doi.org/10.57962/regionalia-26120)
+· [Historical commission report, PDF p. 20](https://www.hlk.steiermark.at/cms/dokumente/12687906_147004545/c01f0e8c/HLK-Bericht_07_1901.pdf#page=20)
