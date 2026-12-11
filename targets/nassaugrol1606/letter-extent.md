@@ -59,3 +59,44 @@ letter to Johann, separately cited in the Cyphersolver notes.
 - [Frame 4 showing the full writing](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=1413427&selectId=6783102)
 - [Frame 5 with the address](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=1413427&selectId=6783103)
 - [Groen van Prinsterer, digitized volume](https://archive.org/details/archivesoucorres02groe)
+
+## Testing both grids on the letter itself
+
+The seven reviewed groups in `frame04-samples.tsv` have all their
+dot counts specified. Applying the two grids to the same signs gives
+the following readings. Every distinct group changes under the upper
+grid, including the place and date preposition. The repeated groups
+are counted in the last column.
+
+| Lower grid | Upper grid | Occurrences |
+| --- | --- | ---: |
+| meine | meare | 2 |
+| reise | neake | 1 |
+| grol | gnop | 1 |
+| den | her | 1 |
+| mich | macd | 2 |
+
+The upper grid in C 667 frame 55 gives the cell strings `akt blv cmw`,
+`dnx eoy fpz`, and `gq hr is` in row order. To reproduce the table
+from the target directory:
+
+```python
+from replay_frame04 import decode, read_tsv
+
+upper = dict(zip("┘∪└]□[┐∩┌",
+                 ("akt", "blv", "cmw", "dnx", "eoy", "fpz", "gq", "hr", "is"),
+                 strict=True))
+lower = {
+    row["shape"]: [row[column].replace("-", "") for column in ("zero", "one", "two")]
+    for row in read_tsv("lower-grid.tsv")
+}
+for row in read_tsv("frame04-samples.tsv"):
+    if row["status"] == "reviewed" and "?" not in row["signs"]:
+        signs = row["signs"].split()
+        print(row["run"], *("".join(decode(sign, grid) for sign in signs)
+                             for grid in (lower, upper)))
+```
+
+This tests the two published grids on the same selected transcriptions.
+The reviewed words were identified in context, so the comparison is a
+consistency check on the grid choice.
