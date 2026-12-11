@@ -190,3 +190,35 @@ for s, g in product("si", "gqu"):
         counts.append(compare(frame, fixed, readings[frame], {}, replay.DIVIDED)[1]["exact"])
     print(s, g, counts)
 ~~~
+
+### Which class values recur in both frames?
+
+Use each frame's alignment to list the values assigned
+to the two lookalike classes. The project replay folds
+**v** into **u**.
+
+| Frame | S as s | S as i | G as u/v | G as g | G as q |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 24874 | 27 | 23 | 32 | 2 | 5 |
+| 24876 | 7 | 18 | 11 | 4 | 0 |
+
+The value sets recovered with 24874 suffice for 24876.
+In the reverse direction, using only values seen in
+24876 leaves five unmarked disagreements in 24874:
+*quela*, *queli*, *quelo*, and two occurrences of
+*dunque*. Each needs **G** → **q**. The signed
+13 November letter provides a separate example of
+the consonant q before a cipher vowel in Vlnas's
+transcription of *quanto*. These checks distinguish a
+value absent from one frame from a value contradicted
+by that frame. The counts come from the edited word
+readings and do not establish a visual distinction
+among the signs.
+[Vlnas, chapter 4.2, printed p. 34](https://theses.cz/id/p3p2kb/STAG89021.pdf#page=34)
+
+Run with the same imports and frame data as the preceding
+test. For each frame, `compare(frame, groups, readings[frame],
+replay.POLYPHONY, replay.DIVIDED)` returns the value
+counts as its fourth result. To reproduce the reverse test,
+compare 24874 with `{"S": ["i"], "G": ["u"]}` as the
+permitted alternatives.
