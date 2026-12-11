@@ -344,3 +344,35 @@ python targets/medici733/last_line.py | awk -F '\t' '
     }
     {face=$1; line=$2; ref=$3; prior=$7}'
 ~~~
+
+### Checking missing-sign predictions against classified signs
+
+For each center, look up identical flanks elsewhere in
+the transcription. Join written lines within each cipher
+section, keep all flank positions classified and exclude
+overlapping witnesses. Predict the center only when
+all eligible witnesses agree. First test on previously
+classified centers, then count predictions for gaps.
+
+| Compared values | Neighbors per side | Correct | Wrong | Conflicting witnesses at classified centers | Gaps with a prediction |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Full family | 1 | 68 | 62 | 3 | 14 |
+| Full family | 2 | 18 | 4 | 0 | 0 |
+| Full family | 3 | 2 | 4 | 0 | 0 |
+| Base shape | 1 | 80 | 110 | 111 | 31 |
+| Base shape | 2 | 29 | 4 | 0 | 0 |
+| Base shape | 3 | 6 | 2 | 0 | 0 |
+
+Agreement between immediate neighbors is weak evidence
+for the center. The two full-family gap predictions
+with two witnesses are **r7.23** and **v14.10**.
+The crops show overlapping ink at the stem and bowl
+of r7.23, and at the terminal of v14.10. Both remain
+open. Run `python targets/medici733/context_predictions.py`
+to list all fourteen full-family predictions from the
+immediate flanks.
+
+~~~sh
+python targets/medici733/inspect_signs.py SCANS /tmp/medici-gap-predictions.jpg \
+    r7.23 r10.18 v5.5 v14.10 r9.32 r19.16
+~~~
