@@ -1875,3 +1875,36 @@ at Hispaniola or took Castillo to Honduras in 1527.
 [Pike, p. 122 and n. 40](https://www.scribd.com/document/967266998/aristocrats2-3)
 · [Otte edition](https://books.google.com/books?id=bNMpAQAAMAAJ)
 · [Robles Macías, annex contents](https://historiaymapas.wordpress.com/wp-content/uploads/2025/09/juan_vespucci_phd_extendedtoc.pdf#page=7)
+
+### 2026-12-12 — The conjunction in the town pair
+
+The sign between the two names at position 491 is `8bar`. Its five
+recto witnesses are *es*, *de*, *en*, *el* and *veinte*. All give
+**e**, supporting the spelling *León e Granada*. These witnesses
+survive withholding both office titles and the entire verso report
+about the towns. The **e** inside *León* still relies on a sign
+unique to that position. The **g** in *Granada* shares its sign
+only with the proposed second office title. Both name letters
+remain provisional.
+
+Run from this directory:
+
+```python
+from capacity_check import pattern_at, sign_evidence
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+omitted = ((356, 365), (417, 498), (500, 573))
+recto = [
+    w for w in rows("word_alignment.tsv")
+    if w["status"] == "read"
+    and w["from"].startswith("179r.") and w["to"].startswith("179r.")
+    and all(int(w["last"]) < lo or int(w["first"]) > hi for lo, hi in omitted)
+]
+print(pattern_at(signs, sign_evidence(signs, recto), 487, 498))
+for position in (488, 491, 492):
+    sign = signs[position - 1]
+    print(position, sign, [i for i, s in enumerate(signs, 1) if s == sign])
+    print([w["reading"] for w in recto
+           if sign in signs[int(w["first"]) - 1:int(w["last"])]])
+```
