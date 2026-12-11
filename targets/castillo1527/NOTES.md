@@ -5284,3 +5284,31 @@ bitmaps 90° counterclockwise, and take the recto boxes
 and r.7.10, and the verso box (396, 426, 440, 474) for
 v.5.4. Enlarge with nearest-neighbor resampling.
 [Mena García, printed pp. 251–252, PDF pp. 33–34](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
+
+### The second sign in the capacity numeral
+
+The native crop at r.11.7 shows a small upper loop with
+a short horizontal foot extending to its right. This
+differs from the sloping, two-part sign immediately after
+the first *que* initial (r.7.11) and from the loop at the
+lower left of the long crossed stroke in v.5.5. Both
+controls give **u** elsewhere. The capacity form is a
+singleton, so these comparisons supply no independent
+**u** for it.
+
+Keep the initial **q** and vary the second sign across
+all 26 letters, testing the same cardinal spellings
+before *toneladas*. Only **u** yields fifteen at one
+edit. Fifteen remains uniquely first in 24 trials and
+ties with five for **c** or twenty for **e**. With
+initial **q** withheld, **u** still gives fifteen
+uniquely and **e** gives twenty uniquely. This identifies
+the second sign as another place where better graphic
+evidence could distinguish the amounts.
+
+Use native upright boxes (575, 902, 600, 949) and
+(766, 750, 812, 801) on the recto and (435, 424, 496, 477)
+on the verso. For the score replay, use
+`f"{initial}{value}in?ae?oneladas"` in the preceding
+capacity test and restrict the unit to *toneladas*.
+[Mena García, PDF pp. 33–34](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
