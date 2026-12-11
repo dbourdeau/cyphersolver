@@ -72,7 +72,8 @@
     "human_role": "Craig Vander Galien directed the work and takes responsibility for the submission.",
     "models": [
       "Anthropic Claude (initial transcription and fit)",
-      "OpenAI Codex (independent transcription of two pages, numerical fit and word audit)"
+      "OpenAI Codex (independent transcription of two pages, numerical fit and word audit)",
+      "Google Gemini (restored the clear Spanish in the texts, English translation and whole-text test, December 2026)"
     ]
   },
   "solution": [
@@ -117,8 +118,20 @@
         "statistical test",
         "language-model scoring"
       ],
-      "what": "Statistical validation (docs/_validate.py): 883 tokens, 94 types, es-golden-age order 4: reading -1.748 per letter; random keys -3.379 (z 13.7); key annealed onto shuffled ciphertext best -2.168 (mean -2.196, z 15.5); annealer on the real text -2.136. Verdict: pass.",
+      "what": "Statistical validation (docs/_validate.py): 2030 tokens, 145 types, es-golden-age order 4: reading -2.084 per letter; random keys -3.616 (z 11.5); key annealed onto shuffled ciphertext best -2.441 (mean -2.48, z 13.9); annealer on the real text -2.416. Verdict: pass.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "reading",
+      "what": "Restored the clear Spanish (transcription.tsv) around the 421 supported cipher words in the Spanish and English texts, cipher words in bold and unread cipher as […]. Of the 241 cipher runs, 30 stand between clear text on both sides, 126 touch clear text on one side and 85 stand between unread stretches. Outside a few passages the cipher words do not form sentences with their context, so the document is marked decoded, not read.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "literature search",
+      "what": "Searched Halm's catalogue of the Camerariana (1874, full text of the MDZ scan) for Breisach, Cristiani, Saavedra, Spanish letters and Spanish commanders of 1633–1634: n. 215 is the only Breisach letter of 1634 and the only item by these writers; the other Breisach items are of 1639, and Halm lists no Saavedra item. The Saavedra correspondence (Aldea Vaquero, CSIC): the 1634 volumes have no preview online, and Google Books and HathiTrust refused searches inside them. DECODE (Cyphersolver's harvested records and update queue), Cryptoole, HCPortal, Tomokiyo's unsolved list and Lasry's list have no record of the letter.",
+      "result": "failed"
     }
   ],
   "outcome": {
@@ -126,36 +139,36 @@
       "date": "2026-12-11",
       "model": "es-golden-age",
       "file": "validation.tsv",
-      "tokens": 883,
-      "types": 94,
-      "tokens_per_type": 9.39,
-      "score": -1.748,
+      "tokens": 2030,
+      "types": 145,
+      "tokens_per_type": 14.0,
+      "score": -2.084,
       "nulls": {
         "random keys": {
           "n": 200,
-          "mean": -3.379,
-          "sd": 0.119,
-          "max": -3.047,
-          "z": 13.7,
+          "mean": -3.616,
+          "sd": 0.133,
+          "max": -3.343,
+          "z": 11.5,
           "p": 0.005
         },
         "shuffled refit": {
           "n": 6,
-          "mean": -2.196,
+          "mean": -2.48,
           "sd": 0.029,
-          "max": -2.168,
-          "z": 15.5,
+          "max": -2.441,
+          "z": 13.9,
           "p": 0.1429
         }
       },
-      "power": -2.136,
+      "power": -2.416,
       "verdict": "pass",
-      "notes": "claimed per-occurrence score -1.748; polyphony 0.0; 1762 unread tokens left out; annealer on the real text from random keys reached -2.136"
+      "notes": "claimed per-occurrence score -2.084; polyphony 0.0; 615 unread tokens left out; annealer on the real text from random keys reached -2.416"
     },
-    "class": "read in part",
+    "class": "not read",
     "key": "partial",
     "method": "key recovered from ciphertext-only",
-    "method_basis": "The fit received cipher numerals and run boundaries. Clear Spanish aided interpretation and word division after fitting.",
+    "method_basis": "The fit received cipher numerals and run boundaries. Clear Spanish aided interpretation and word division after fitting. The key is partial and the text is decoded, not read: outside a few passages the 421 supported words do not form sentences with the clear Spanish around them.",
     "contribution": [
       "transcription",
       "key recovered"
@@ -178,22 +191,18 @@
     "texts": [
       {
         "doc": "215",
-        "state": "read in part",
+        "state": "decoded, not read",
         "language": "es",
         "transcription": "transcription.tsv",
         "decryption": "decryption.tsv",
         "reading": "reading_es.md",
         "translation": "translation_en.md",
-        "summary": "Two inspectors report resistance to their inspection. Their instruction is mentioned on scan 703.",
-        "reading_review": {
-          "grade": "B",
-          "by": "OpenAI Codex (review of this partial edition and its English)",
-          "reader_kind": "model",
-          "independent": false,
-          "date": "2026-12-11",
-          "note": "The instruction clause can be read with the surrounding clear Spanish. Many other stretches support individual words only. English glosses keep those breaks."
-        }
+        "summary": "Two inspectors report resistance to their inspection, the provisioning of the garrison and the conduct of the officers. Outside a few passages, the decoded cipher words do not form sentences with the clear Spanish."
       }
-    ]
+    ],
+    "fraction_read": 0.4118,
+    "fraction_read_unit": "tokens",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "replay.py over transcription.tsv and words.tsv: 883 of the 2,144 cipher tokens (2,030 ordinary signs and 114 codes) lie inside the 421 supported words. Losses and clear Spanish are not counted. The share is of tokens given a supported value, not of text read as sense: the document is decoded, not read."
   }
 }
