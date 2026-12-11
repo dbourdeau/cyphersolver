@@ -9,7 +9,7 @@ review lowered both letters to "decoded, not read" (see "Reading review").
 
 Status: read in part (maintainer review of PR #1698, 10 Dec 2026). minimumnz's second reading (OpenAI Codex, December 2026;
 `second-reading/`) gives a new sign copy of both letters and readings that build sentences: after [three consonants were checked against the signed letter](second-reading/24874.md#three-consonants-in-the-request-for-a-report), 24874 has 101 of 111 words sure,
-24876 41 of 48 (0.893 over both; word measure on `second-reading/lettura-*.txt`, clear abbreviations left out). The holes
+24876 42 of 48 (143 of 159, 0.899 over both; word measure on `second-reading/lettura-*.txt`, clear abbreviations left out). The holes
 are blocked by the resolution of the only images (Vlnas's photographs of a microfilm screen). The November edition below,
 with its "decoded, not read" review, is kept as the first pass; its counts are superseded. 24873 (with 24873_1, 24873_2) is
 the key source and a control, not claimed.
@@ -234,12 +234,12 @@ From issue #1697 and PR #1698 by minimumnz, with OpenAI Codex (GPT-6): `second-r
   `lettura-24876.txt`; marked. Both readings read as Italian sentences against the translations (an AI agent for the
   maintainers, not a person): coherent, holes scattered, grade B. The photographs were not seen in review (theses.cz is
   refused by this session's proxy); the reading reviews in the profile are by the contributor's model readers.
-- The homograph choices (s/5, g/q/9) are counted as sure, as in the November edition; counted strictly, 46 of 110 words of
-  24874 carry neither a repair nor a class sign.
+- The homograph choices (s/5, g/q/9) are counted as sure, as in the November edition; counted strictly, 51 of 110 words of
+  24874 carry neither a repair, a doubt marker nor an S/G class sign (check_frame.py).
 
 ## Remaining gaps
 
-- 24874: 10 words marked uncertain by the reading measure, including the L13 io/so and L07 la - blocker: illegible; the only images are photographs of a microfilm-reader screen (a letter about 15-20 px high); a clean scan would have to be ordered from SOA Zámrsk
+- 24874: 10 words marked uncertain by the reading measure (Alteza, Serenissima, la twice, che, essibisce, dal, avertimenti, io, Aspeta), including the L13 io/so and L07 la - blocker: illegible; the only images are photographs of a microfilm-reader screen (a letter about 15-20 px high); a clean scan would have to be ordered from SOA Zámrsk
 - 24876: six bracketed words (vengono, et, conforme, in, tutti, modi) - blocker: illegible; same photographs. V. E. is read as clear initials and excluded from the count.
 - s/5 and g/q/9 homographs decided by sense - blocker: illegible; the two forms are not separable at this resolution
 - clear passages around the cipher, given as draft readings (outside the count) - blocker: illegible; same photographs
@@ -256,7 +256,7 @@ From issue #1697 and PR #1698 by minimumnz, with OpenAI Codex (GPT-6): `second-r
 ## Transcription doubts
 
 - titulature and blotted letters, 24874 L03-L06 - read: [Alteza?] [Serenissima?], [la?], [che?], [essibisce?]; checked: image, decode, transcription (two separate model copies); the photograph does not settle them, kept as holes
-- 24874 L08–11: *militia, politico, perfeta*. The corresponding t and f occur in the neighboring signed letter of 13 November. The later t of *avertimenti* on L12 remains doubtful. [Images, coordinates and sign comparisons](second-reading/24874.md#three-consonants-in-the-request-for-a-report)
+- t and f, 24874 L08-L11 - read: militia, politico, perfeta; checked: image (model readers), decode, comparison with the signed 24873 and 24873_1; the later t of avertimenti on L12 stays doubtful. [Images, coordinates and sign comparisons](second-reading/24874.md#three-consonants-in-the-request-for-a-report)
 - io/so and the S. A. strokes, 24874 L13-L14 - read: [io?], [S. A.?]; checked: image, decode; kept as holes (S. A. outside the count)
 - 24876 repairs, L01-L08 - read: the six bracketed words listed under Remaining gaps; checked: image, decode, transcription (passages.tsv); kept as holes
 

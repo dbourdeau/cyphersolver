@@ -237,6 +237,38 @@
    "kind": "transcription",
    "what": "Compared three disputed letters on 24874 L09–11 with militare and politica on signed 24873 and di far… on 24873_1. The three words militia, politico and perfeta follow directly from the revised sign copy and the published key. Kept the t/l on L12 unresolved. A second model independently inspected the shapes.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "PR #1801 (claim #1802): the signed follow-up inv. 24880 (Vlnas B23-25) identified with Boccamaggiore's report from Abensberg, 26 Dec 1646 (Toegel et al. no. 935); cipher 'michel' against the gloss 'Miguel', 'domenica li tr?nta' against '30'. Fernemont's no. 939 dates the departure to 29 Dec. A conditional window of 13-25 Nov 1646 for 24874. No words counted.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "transcription",
+   "what": "PR #1801 (claim #1833): ten-line sign copy of 24876 (frame-24876.tsv), replayed by check_frame.py 24876: 298 signs, 47 cipher words, 38 without repair, 9 repaired. 'inporta' read literally (n before p as in inconparabile); the clear initials V: E: after puol matched to the ordinary address on the same page. Word measure 39/48; 134/159 over both letters. Counts reproduced at review.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "transcription",
+   "technique": [
+    "manual reconstruction",
+    "contextual inference"
+   ],
+   "what": "PR #1801 (later commits, 62): sign-by-sign comparisons on Vlnas's screen photographs with neighbouring letterforms and the signed 24873, and replays of the line divisions under the frozen key. 24874: sono, particolarità, opportune, del, l'utile and cavarà unbracketed (frame copy changed at L12, L15, L16, L18); 24876: tuttavia (t not l at L03), il (dotted i a null) and the final e of particolare (null o) resolved, terminal u after havremo copied. check_frame.py: 633 signs, 110 words, 7 repairs (24874); 299 signs, 47 words, 7 repairs (24876). Word measure 102/111 and 41/48, 143/159 (0.899); the PR's own text said 101/111 and 142/159, corrected at review. Also: calendar public-index (Kramerius) checks for nos. 923 and 935 and archive routes for a better witness.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "transcription",
+   "technique": [
+    "manual reconstruction",
+    "contextual inference"
+   ],
+   "what": "PR #1801 (third batch, 31 commits to cb148de41a8): further sign comparisons on Vlnas's screen photographs and with the two earlier sign copies. 24874: dal bracketed (L09), io kept for S7 on L13 and carried into reading_24874.md and translation_24874.md. 24876: particolar kept as written (null o), the first sign of L06 copied as a provisional null, doubtful 7 in modi and 6 in tutti marked; 4 repairs left. check_frame.py: 633 signs, 110 words, 7 repairs (24874); 299 signs, 47 words, 4 repairs (24876). Word measure 101/111 and 42/48, 143/159 (0.899), reproduced at review. New key replay (replay.py, docs/_replay.py): 157 words, 94.3% with declared polyphony, every difference marked. Context sources added (AHN Estado libro 967D and legajo 1411 for Salamanca, a 1646 parallel for non vengono ordini, Steinecker's Lech report); none changes a count.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -309,10 +341,11 @@
     "note": "Twenty manuscript lines, 110 cipher words after rejoining eight line splits. On the revised sign copy 103 words require no repair under the key, including ordinary homograph choices, and 7 have an explicit repair. L03 titulature, L07 la, L13 io/so and a probable clear abbreviation on L14 remain uncertain. The 116-unit first edition is independently reproducible.",
     "reading_review": {
      "grade": "B",
-     "by": "OpenAI Codex (GPT-6), full-frame independent model reading and a second blind reading of L01–05",
-     "date": "2026-12-10",
+     "by": "PR review of #1801 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-11",
      "reader_kind": "model",
-     "independent": true
+     "independent": true,
+     "note": "Read second-reading/lettura-24874.txt as Italian sentences against 24874.md: the acknowledgment of the letter of the thirteenth, the archduke's wish for a detailed account of the Low Countries ('il modo et governo de la militia, sì come dal governo politico'), the request for 'una giusta et perfeta relatione', and the closing promise of 'consolatione inconparabile'. Coherent, holes scattered (10 of 111 words: titulature L03, la L05 and L07, che and essibisce L05-06, dal L09, avertimenti L12, io L13, Aspeta L14; S. A. outside the count). check_frame.py replays 633 signs, 110 words, 7 repairs, identical to decryption-24874.txt. Re-read at the third review round on head cb148de41a8 (101 of 111 sure; dal now bracketed, io carried into reading_24874.md and the translation). The t/f sign-copy changes in militia, politico and perfeta rest on the contributor's comparison with the signed 24873; Vlnas's photographs not seen by the reviewer. B: coherent, normalised from a raw key output."
     },
     "cipher_words": 111,
     "holes": 10,
@@ -339,10 +372,11 @@
     "note": "Two cipher blocks, 299 signs and 47 words on the frame segmentation. Of these, 43 agree with the sign copy using the frozen key and four contain explicit repairs. The ordinary initials V. E. are excluded. The project reading measure counts 48 words.",
     "reading_review": {
      "grade": "B",
-     "by": "OpenAI Codex (GPT-6), with an independent model copy and reading from the original frame",
+     "by": "PR review of #1801 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-11",
      "reader_kind": "model",
      "independent": true,
-     "date": "2026-12-10"
+     "note": "Read second-reading/lettura-24876.txt as Italian sentences against 24876.md: Bavaria's orders to fight and letters of complaint, the reply 'conforme il bisogno et il dovere inporta', and the report that the duke of Bavaria wants peace by every means, so that V. E. can consider the advantage. Coherent, holes scattered (6 of 48 words: vengono, et, conforme, in, tutti, modi). check_frame.py 24876 replays 299 signs, 47 words, 4 repairs, identical to decryption-24876.txt. Re-read at the third review round on head cb148de41a8; tuttavia and il read on the sign copy, particolar kept as written (the loop after r a null). docs/_replay.py piccolomini1646 reproduces replay.json (every difference marked). inporta is the key's literal output; V. E. are clear initials outside the count. Photographs not seen by the reviewer. B: coherent, normalised from a raw key output."
     },
     "cipher_words": 48,
     "holes": 6,
@@ -362,7 +396,7 @@
   "key_file": "key.tsv",
   "gaps": [
    {
-    "item": "24874: 10 words marked uncertain by the reading measure, including the title on L03, la on L07 and io/so on L13.",
+    "item": "24874: 10 words marked uncertain by the reading measure (Alteza, Serenissima, la twice, che, essibisce, dal, avertimenti, io, Aspeta), including the title on L03, la on L07 and io/so on L13.",
     "blocker": "illegible",
     "detail": "The only images are Vlnas's photographs of a microfilm-reader screen (2200 x 1650 px, a letter about 15-20 px high): the damaged title on L03, blotted letters, the t/l distinction in avertimenti. A clean scan would have to be ordered from SOA Zámrsk (not done)."
    },
@@ -384,6 +418,7 @@
   ],
   "fraction_read": 0.899,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Word measure on second-reading/lettura-24874.txt and lettura-24876.txt with the clear abbreviations S. A. and V. E. excluded: 24874 gives 101 of 111 words sure, 24876 gives 42 of 48, and the combined figure is 143 of 159 (0.899). On the sign-copy measure 103/110 and 43/47 need no editorial repair."
+  "fraction_read_unit": "words",
+  "fraction_read_source": "Word measure (research/reading_audit/v10_relabel.measure_text) on second-reading/lettura-24874.txt and lettura-24876.txt with the clear abbreviations S. A. and V. E. excluded: 24874 gives 101 of 111 words sure, 24876 gives 42 of 48, and the combined figure is 143 of 159 (0.899). On the sign-copy measure 103/110 and 43/47 need no editorial repair."
  }
 }
