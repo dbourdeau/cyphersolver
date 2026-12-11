@@ -1410,11 +1410,17 @@ blurred and the reading remains weak. A comma-like
 mark and probable *und* separate it from the next
 group. No secure object has been identified. [Diary, note 1023](https://diglib.hab.de/edoc/ed000228/print/1642_all.pdf?edoc_ed000228=cafcbf9e9deaf9be61e34bd40ac3a972#page=84)
 
-A separate pointed sign follows probable *und* and
-two short handwritten strokes (frame 4 x=1560–1572,
-y=1481–1496; frame 3 x=1555–1567, y=1468–1483).
-Both exposures show the point at the top and two
-feet turning inward around an opening at the base.
+A short group between probable *und* and the pointed
+sign may read *ich* (frame 4 x=1523–1546, y=1484–1494).
+It has two low strokes and a taller final stroke
+with a trailing foot. The probable *ich* before
+*consvmiren* (x=1335–1352, y=1477–1492) has a similar
+sequence but a more distinct raised mark. The
+second reading is consequently provisional.
+The following pointed sign (frame 4 x=1560–1572,
+y=1481–1496; frame 3 x=1555–1567, y=1468–1483)
+has a point at the top and two feet turning inward
+around an opening at the base in both exposures.
 Compare the inverted heart labeled *Derhalben, vnnd
 was deßgleichen* in C 667 frame 55, left leaf
 (x=541–566, y=725–753). The key's sign closes at
