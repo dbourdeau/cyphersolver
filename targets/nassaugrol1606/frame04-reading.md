@@ -333,3 +333,14 @@ first cell is open on the right and can give v. The replay
 holds its points open, along with those in the r-r pair.
 Clear writing intervenes between this sequence and
 *notturft*, so the exact object of *verrichten* is uncertain.
+
+On the following line, the last two alphabetic runs
+before *und* and the Ernst Casimir sign fit *bringen
+megen* (“may bring”). The seven-cell run (frame 4
+x=1405–1467, y=854–868) has the outlines for b-r-i-n-g-e-n.
+The five-cell run (x=1474–1527, y=856–875) gives
+`{cmw}ege{dnx}`. The preceding infinitive and following
+*und* favor the modal *megen* over *wegen*. The first
+cell's point count remains uncertain, as does the
+earlier group on the line. The reading leaves open
+what Wilhelm Ludwig hoped to bring.
