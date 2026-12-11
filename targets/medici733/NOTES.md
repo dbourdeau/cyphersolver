@@ -1402,3 +1402,26 @@ the arm meets the upright. Keep the position open.
 python targets/medici733/inspect_signs.py SCANS /tmp/med-r122-near.png \
     --context r12.1 r12.2 r12.3 r12.4 r7.30 v5.1
 ~~~
+
+### Dots under the bracket candidates v9.13 and v10.25
+
+At v9.13 the dark terminal is to the right of the
+two short horizontal strokes. The two low points
+also have dark counterparts in the aligned recto.
+The open-left outline at v10.25 is less square.
+Its lower bar is dark on the verso, while the
+rounded patch at its right edge aligns in part
+with a dark loop on the recto. The pair of dots
+below the bar is clearer on the verso.
+
+The dots at v13.18 sit in a larger cluster that
+is also dark on the opposite face. These crops
+support recording a possible lower pair with
+v10.25. They leave the comparison with a squared
+bracket uncertain, so all three positions remain
+unassigned.
+
+~~~sh
+python targets/medici733/inspect_signs.py SCANS /tmp/med-dot-squares.png \
+    --context v9.13 v10.25 v13.18 r15.1
+~~~
