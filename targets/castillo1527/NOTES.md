@@ -9789,3 +9789,28 @@ by the arrival verb have bounds (464, 186)–(479, 205)
 and (476, 191)–(489, 204), inclusive. At 190 one
 component spans (463, 186)–(489, 206). The comparison
 component at r.2.2 spans (102, 191)–(126, 209) at 150.
+
+### Colour threshold check on the cape and month crossings
+
+The two crossings share the working label `dark4`.
+In the 566 × 796 colour recto, the month crossing retains
+a two-pixel enclosed light area across grayscale cutoffs
+145 through 180, sampled in steps of five. Its enclosure
+contracts to one pixel at 185 through 200. The cape
+crossing has no enclosed light area through 195 and
+acquires a three-pixel enclosure at 200, in a different
+part of its stroke cluster. The colour plate therefore
+supports the earlier bitonal observation that the month
+has a small enclosed area over a range of thresholds
+where the cape does not. The distinction is still only
+a few pixels and supplies neither a secure sign split nor
+a letter value for the date.
+
+To reproduce, extract the embedded colour image from PDF
+page 60, convert to Pillow mode `L`, and test half-open
+boxes (447, 212, 469, 231) for the cape and
+(402, 237, 421, 255) for the month. At each cutoff,
+count components of pixels at or above the cutoff,
+including diagonal adjacency and discarding components
+that touch the crop boundary.
+[Colour recto, PDF p. 60](https://www.archivonacional.go.cr/web/educativo/catalogo_pacifico.pdf#page=60)
