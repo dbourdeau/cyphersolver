@@ -2240,3 +2240,21 @@ with gzip.open("../../lang/lexicons/es.json.gz", "rt") as handle:
     vocab = {normalize(word) for word in json.load(handle) if word.isalpha()}
 print(sorted(word for word in vocab if re.fullmatch(pattern.replace("?", "."), word)))
 ```
+
+The same-page comparisons can be checked in tight boxes.
+On the colour recto, **r.5.8** is at x244–274, y258–284.
+The publisher's recto shows the same outline at x222–256,
+y236–261. On the publisher's verso, compare **v.5.14** at
+x354–385, y133–150 and **v.11.12** at x329–351, y251–272.
+All three forms have a closed or nearly closed head above
+a rightward stroke and a second bar crossing the lower stem.
+The recto head looks rounder than the head at v.11.12.
+The stem projects below the lower bar in both, and the
+difference in head shape is comparable to the variation
+between the two verso forms. This comparison gives no
+consistent feature for separating the recto sign as **j**.
+Keep all three in the same graphic class, with the
+editorial reading *trabajo* in brackets.
+[Colour recto, PDF p. 60](https://www.archivonacional.go.cr/web/educativo/catalogo_pacifico.pdf#page=60)
+· [Publisher's recto](https://journals.openedition.org/caravelle/docannexe/image/672/img-1.png)
+· [Publisher's verso](https://journals.openedition.org/caravelle/docannexe/image/672/img-2.png)
