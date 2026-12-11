@@ -802,7 +802,12 @@ frame 3 x=1634–1729, y=1464–1499). A faint smudge
 below the left end of the bar has no continuous
 downstroke. The visible corner fits g or q. Reading
 *die* here would require a second upright for d,
-so it stays outside the transcription. The spacing
+so it stays outside the transcription. The dateline
+provides both controls in the same hand (frame 4
+x=1650–1745, y=1333–1356). The g of *Grol* has a
+top bar and just a right upright. The d of *den*
+has a full upright on either side. The postscript
+cell is closer to the former. The spacing
 also leaves the three cells separate from K.
 A longer run follows at x=1726–1851, y=1492–1507.
 Eleven cells fit *vfzvbrechen*, modern *aufzubrechen*
