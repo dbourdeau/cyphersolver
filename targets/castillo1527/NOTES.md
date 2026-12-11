@@ -2509,3 +2509,45 @@ illustrates why a freight rate, a contracted cargo
 quantity and the size of the vessel cannot be treated
 as interchangeable evidence. It concerns a different ship.
 [Rojas García, act 24, printed pp. 512–514](https://www.academia.edu/10191568/Los_libros_de_escripturas_menudas_en_las_escriban%C3%ADas_p%C3%BAblicas_de_Sevilla_1504_1550_)
+
+### Short and expanded formulas for the landing date
+
+The sixteenth-century sources also use a short date with
+*a* in place of *en*, and expanded dates which add
+*días del mes*. The 1565 order in the *Cedulario de Encinas*
+uses *a cinco de Março*. A 1593 notarial act from La Puebla
+de Cazalla uses *en cinco días del mes de março*, and the
+1527 Puerto Rico treasury order uses *a … dyass del mes*
+for a May date. These formulas document the wording.
+They concern separate events.
+[Encinas, vol. II, PDF p. 85](https://www.boe.es/biblioteca_juridica/pdf/PUB-LH-2018-56_2.pdf#page=85)
+· [1593 act, PDF p. 12](https://files.core.ac.uk/download/pdf/235742522.pdf#page=12)
+· [1527 order, printed pp. 280–282](https://www.gutenberg.org/files/60971/60971-h/60971-h.htm#Page_280)
+
+Against `?n?in?odemar?o` at 60–73, the short
+*en cinco de março* costs zero edits. The attested
+*a cinco de março* costs one, and the two expanded
+forms with *en* and *a* cost ten and eleven respectively.
+The ordinal controls *el quinto de março* and
+*a quinto de março* cost two and one. The latter
+differs at the second letter, where the manuscript
+has an independently supported **n**. These are
+comparisons at the fixed local span. They strengthen
+the preference for the existing wording while leaving
+the historical landing day and the month sign provisional.
+
+Replay from this directory.
+
+~~~python
+from capacity_check import distance, normalize, pattern_at, sign_evidence
+from replay import rows
+
+groups = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+omit = ((60, 73), (575, 579))
+words = [w for w in rows("word_alignment.tsv")
+         if all(int(w["last"]) < a or int(w["first"]) > b for a, b in omit)]
+pattern, _ = pattern_at(groups, sign_evidence(groups, words), 60, 73)
+for text in ("en cinco de março", "a cinco de março", "en cinco días del mes de março",
+             "a cinco días del mes de março", "el quinto de março", "a quinto de março"):
+    print(text, distance(pattern, normalize(text.replace(" ", ""))))
+~~~

@@ -100,3 +100,4 @@
 - 2026-12-12 — Compared the two town nouns sign for sign. The fifth signs differ in shape and have independent i and l witnesses on both faces, so the earlier pueblos conjecture requires more than resolving the initial.
 - 2026-12-12 — Counted conflicting verso word types for each six-sign alignment of treynta. At least eleven types must be omitted to remove the disagreements at the ends of the freight tens.
 - 2026-12-12 — Queried the Léxico hispanoamericano corpus for the 1944 edition. All three citations are on p. 108, so it supplies no passage for the memorial. Checked a separately transcribed charter to distinguish a per-ton freight rate from a contracted cargo quantity.
+- 2026-12-12 — Compared the landing span with short and expanded period date formulas and two ordinal controls. Only en cinco de março fits without an edit among these expressions.
