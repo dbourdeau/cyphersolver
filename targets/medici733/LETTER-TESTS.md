@@ -387,3 +387,43 @@ digest = hashlib.sha256("\n".join(p for p, _ in paragraphs).encode()).hexdigest(
 assert digest == "00452c16ebd670940e29559ecd7aaa6669a7970760ae3e2ca6bd0c2747b9d905"
 rows = [r for r in transcription() if r[0] == "v" and int(r[1]) >= 12]
 ~~~
+
+### 12 December 2026 — Financial wording in Castiglione's 1522 letters
+
+On 7 May, Castiglione asked Giulio de' Medici to set a
+date for settling the balance on Raphael's *Transfiguration*.
+Giulio Romano needed the money to provide his sister's
+dowry. Castiglione explained that a promise of payment
+at a specified date would suffice for the prospective
+husband. Barbara Agosti cites a Vatican copy at
+**Vat. lat. 8208, ff. 27v–28r**. In a separate September
+letter, Castiglione says he bound himself to the pope for
+1,000 ducats over an organ. These provide contemporary
+controls for payment and security language, including a
+transaction with the same amount. Both concern other
+transactions.
+[Mantua documents, PDF pp. 39–40](https://dgagaeta.cultura.gov.it/public/uploads/documents/Fonti/664ae09357021.pdf#page=39)
+· [Vatican copy locator, n. 445](https://iris.unito.it/retrieve/82e720e1-c85c-4506-b103-a26b265338af/Concilio%2C%20Gli%20scritti%20storico-artistici%20di%20G.pdf#page=163)
+
+The two attested phrases below conflict at either
+plausible cipher boundary. Four Italian continuations
+constructed from Schiner's reference to the unnamed
+Roman lenders also conflict. These latter phrases are
+test strings, not translations found in a manuscript.
+[Schiner's 15 May instructions](CLEAR-PASSAGES.md#schiners-instructions-from-rome-15-may-1522)
+
+| Trial phrase | Letters | Conflicts at v12.1 | Conflicts at v12.2 |
+| --- | ---: | ---: | ---: |
+| *purché fusse sicuro di averli a quel tempo promesso* | 43 | 8 | 8 |
+| *io mi sono obligato al papa per mille ducati* | 36 | 3 | 2 |
+| *da quelli di Roma si possino havere mille ducati* | 40 | 7 | 6 |
+| *da quelli di Roma non si possono havere mille ducati* | 43 | 7 | 9 |
+| *da quelli di Roma che li prestino mille ducati* | 38 | 4 | 5 |
+| *da quelli di Roma non si possono havere denari* | 38 | 5 | 5 |
+
+To replay, substitute these phrases in the first loan
+snippet, applying NFKD normalization and retaining only
+letters **a–z** after replacing **v** with **u**. Each
+conflict count is the minimum number of letters that
+would need to change to give every classified family
+one value. No word is proposed for the ciphertext.
