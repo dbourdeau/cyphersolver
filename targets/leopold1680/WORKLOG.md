@@ -51,3 +51,4 @@
 - 12 December 2026. Checked the catalogue year against Eleonora Magdalena's datelines around mid-April in 1679, 1680 and 1681 and the separately dated imperial reply to the English memorial. Prague fits 1680 in this comparison.
 - 12 December 2026. Identified Johann Wilhelm in Eleonora's Flanders rumor and sourced Farnese's subsequent appointment. Tested six related Spanish phrases. The longer matches conflict and the short zero-conflict matches also occur commonly in shuffles.
 - 12 December 2026. Tested the published numerical null instructions for DECODE 423 and 425 and the explicit examples for 443. The sixfold pair survives rule 423. Each other comparison drops one of its members. No null value accepted.
+- 12 December 2026. Compared the eleven plaintext assignments in the first line of the published R443 example. Three values occur at eleven certain positions in Leopold's letter. All matches are isolated, including after dropping the ten documented R443 nulls.

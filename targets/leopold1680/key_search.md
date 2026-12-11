@@ -769,3 +769,31 @@ for label, is_null in rules.items():
     print(label, sum(dropped.values()), len(dropped),
           *(max(counts.values(), default=0) for counts in repeats.values()))
 ```
+
+The first line of the R443 worked example also supplies eleven
+distinct plaintext assignments. In Leopold's certain groups,
+only three of those values occur: 37 (*n*) once, 43 (*t*) seven
+times and 57 (*i*) three times. All eleven positions are isolated,
+even after the ten explicit R443 null values are removed.
+Unknown values, doubtful readings and line breaks end a run.
+[First line of the worked example](https://uu.diva-portal.org/smash/get/diva2%3A1997149/FULLTEXT01.pdf#page=15)
+
+Append this to the preceding script to replay the comparison:
+
+```python
+example = {
+    6: "Rákóczi", 29: "e", 46: "x", 18: "Hungaria", 33: "i", 37: "n",
+    19: "Transylvania", 25: "a", 26: "b", 57: "i", 43: "t",
+}
+covered = Counter()
+run_lengths = Counter()
+for _, line in groupby(read_groups(), key=lambda group: group[0]):
+    kept = (number if not doubtful else None for _, _, number, doubtful in line
+            if doubtful or not rules["443"](number))
+    for mapped, block in groupby(kept, key=example.__contains__):
+        if mapped:
+            run = list(block)
+            covered.update(run)
+            run_lengths[len(run)] += 1
+print(sorted(covered.items()), sorted(run_lengths.items()))
+```
