@@ -186,3 +186,21 @@ The written foreground still differs from the
 descending corner at v2.6.
 
 Run `python inspect_signs.py /path/to/scans loop.png r9.6 v9.22 r9.7 r6.21 v2.6`.
+
+## Zigzag with two lower crossbars
+
+At v3.27 two dark horizontal strokes cross the descending stem of
+the angular zigzag. Both are stronger on the verso, and neither
+coincides with a stronger recto stroke. Compare the unmarked r2.3
+and v2.11 and the apparent cross-stroke at r14.5, which lines up
+with stronger reverse ink. The lower turn at r8.16 is rounded and
+crowded by reverse strokes. It remains open.
+
+The neighboring family context predicts r7.27, a loop with a
+long curved tail, whereas v3.27 has angular turns and the two
+crossbars. The export requires two examples for each family.
+Keep v3.27 open in that export until a second example is found.
+
+```sh
+python inspect_signs.py /path/to/scans zigzag.png v3.26 v3.27 r8.16 r2.3 r14.5 v2.11 r7.27
+```

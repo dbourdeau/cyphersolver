@@ -197,3 +197,5 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 2026-12-12 — Extended the one-position recto offset through r9.33/r19.17 and found a tie between skipping r19.11 and r19.12 on classified evidence alone.
 
 - 2026-12-12 — Reconciled the verso offset witness with the current export. Its overbarred seven favors the alignment that sets aside r19.12, while the following verso signs remain unassigned.
+
+- 2026-12-12 — Checked v3.27 against aligned reverse ink and unmarked zigzags. Distinguished its two lower crossbars from the unmarked zigzag and excluded the loop with a long tail predicted by its neighbors. Recorded the form in the shape ledger pending a second example.
