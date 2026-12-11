@@ -151,3 +151,21 @@ The ledger now covers **824 of 1,108** positions
 in **94** families.
 
 Run `python inspect_signs.py /path/to/scans loops.png v2.8 v3.3 v3.23 v1.2 v4.1 r12.5 r17.13`.
+
+### Bare ring at v3.25
+
+The ring at **v3.25** is stronger on the verso. The
+pair of oblique dots above it is stronger on the
+recto and sits directly under a dark recto corner.
+On the verso that corner is a pale trace. This
+placement and the change in contrast support
+attributing the dots to the reverse. There is no
+distinct foreground mark above the ring comparable
+to the dot at v14.2. Assign v3.25 to the bare ring
+represented by **r2.17** and also seen at v2.26.
+The third sign of the proposed r12.5 / v3.23 repeat
+is now classified as a different family on each
+face. The latest ledger covers **825 of 1,108**
+positions in **94** full-form families.
+
+Run `python inspect_signs.py /path/to/scans rings.png --context v3.25 r2.17 v2.26 v14.2 r12.7`.

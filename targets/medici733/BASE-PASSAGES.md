@@ -961,7 +961,8 @@ beginning at v2.7 backwards to v2.6 and r9.6. The
 crop shows a squared descending corner at v2.6 and
 a horizontal dipping near the middle at r9.6.
 Neither image check supports the extra position.
-The marks at v3.25 and r9.6 remain unclassified.
+A later review [classifies v3.25 as a bare ring](FOLIO-CHECK.md#bare-ring-at-v325).
+R9.6 remains unclassified.
 
 Replay the image comparison with
 `python inspect_signs.py /path/to/scans loops.png r12.5 r12.6 r12.7 v3.23 v3.24 v3.25 v2.6 r9.6`.
