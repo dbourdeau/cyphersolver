@@ -80,6 +80,38 @@ def compare_freight_spellings(signs, words):
           conflicts(twenty), min(omissions))
 
 
+def compare_capacity_initial(signs, words):
+    # Exclude all instances of both repeated words, the price numerator, and
+    # the two passages containing the proposed freight and tonnage readings.
+    outside = [
+        w for w in words
+        if normalize(w["reading"]) not in {"que", "nos", "quinientos"}
+        and all(int(w["last"]) < a or int(w["first"]) > b for a, b in ((142, 158), (179, 204)))
+    ]
+    evidence = sign_evidence(signs, outside)
+    for start, end in ((123, 128), (232, 237), (186, 201)):
+        print(f"Capacity comparison at {start}-{end}:", *pattern_at(signs, evidence, start, end))
+
+    offset = 0
+    for face in ("179r", "179v"):
+        face_size = sum(len(line["reviewed_groups"].split()) for line in rows("decipherment.tsv")
+                        if line["folio_line"].startswith(face))
+        masked, _ = pattern_at(signs, evidence, offset + 1, offset + face_size)
+        for match in re.finditer(r"(?=(.uenos))", masked):
+            print(face, offset + match.start() + 1, match.group(1))
+        offset += face_size
+
+    stringent = sign_evidence(signs, [w for w in outside if normalize(w["reading"]) != "quisiese"])
+    print("Also omitting quisiese at 232-237:", *pattern_at(signs, stringent, 232, 237))
+    if signs[122] != signs[185]:
+        raise ValueError("The opening signs at 123 and 186 have different transcriptions")
+    capacity, _ = pattern_at(signs, evidence, 186, 201)
+    for initial in ("?", "q"):
+        phrase = initial + capacity[1:]
+        print(phrase, "edits for quinze / veynte toneladas:",
+              *(distance(phrase, normalize(n + "toneladas")) for n in ("quinze", "veynte")))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("texts", nargs="*", type=Path, help="optional UTF-8 text layers to search for whole words")
@@ -96,6 +128,7 @@ def main():
     for phrase in ("quinientos e veinte pesos de oro", "quinientos e treinta pesos de oro"):
         print(phrase, distance(price, normalize(phrase.replace(" ", ""))))
     compare_freight_spellings(signs, words)
+    compare_capacity_initial(signs, words)
     for spelling in ("quinze", "quince", "quienze"):
         print(spelling, distance(number, spelling))
     if args.texts:
