@@ -1,0 +1,3 @@
+[…] On 21 July occupy the [line] […] Rechytsia, Ratne. […] Brigade commander […] three, continuing the [pursuit] of the [enemy], is to [reach] the Sto[kh]id River no later than 18 [July], [in] the area of Rudka-Chervyshch[e] […].
+
+[…] Leave [in Olevsk] the necessary [technical] equipment to maintain [contact] with army [headquarters] while divisional [headquarters] stays [in Olevsk …]. Depart [for] Sarny by tw[elve] o’clock on the sevent[eenth] of July, to [arrive] there by twenty-four hours on the eighteenth of July. [From there restore] communication with army [headquarters] and take every [measure] to communicate with the briga[des]. Besides the establishment of [technical communications] by the [brigades …].

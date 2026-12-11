@@ -1,0 +1,316 @@
+{
+  "schema_version": 1,
+  "target": "kopp1920",
+  "title": "Three SALAMBO telegrams from Viktor Kopp in Berlin to Moscow, 30 November and 7 December 1920, in Polish intercepts",
+  "documents": [
+    {
+      "id": "6208",
+      "read": "read in part",
+      "shelfmark": "CAW-WBH I.301.8.660/1, PDF pp. 24, dispatch 608.",
+      "date": "1920-11-30",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Viktor Kopp → Georgy Chicherin, for Lezhava",
+      "language": "Russian in Latin transliteration",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Clear service headings survive. No parallel plaintext was located for this dispatch."
+      },
+      "length": {
+        "tokens": 404,
+        "distinct": 24,
+        "unit": "letters",
+        "measured": true,
+        "file": "telegrams/6208/ciphertext.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=24",
+        "notes": "Typed copy. Groups in the page file, collated with the scan (one letter changed, telegrams/6208/collation.tsv; first transcription in telegrams/6208/first/). The counted length is the edition stream, including masks. See telegrams/6208/witness.md."
+      }
+    },
+    {
+      "id": "6644",
+      "read": "read in part",
+      "shelfmark": "CAW-WBH I.301.8.660/5, PDF pp. 120, 122, dispatch 669.",
+      "date": "1920-12-07",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Viktor Kopp → Moscow, for Lezhava",
+      "language": "Russian in Latin transliteration",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Clear service headings survive. No parallel plaintext was located for this dispatch."
+      },
+      "length": {
+        "tokens": 463,
+        "distinct": 26,
+        "unit": "letters",
+        "measured": true,
+        "file": "telegrams/6644/ciphertext.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703135346id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_5.pdf#page=120",
+        "notes": "Primary groups in page files. The counted length is the fitted stream, including masks. See telegrams/6644/witness.md."
+      }
+    },
+    {
+      "id": "6645",
+      "read": "read in part",
+      "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660, part 5, original radiogram 673, Berlin relay 109, WBH ff. 680–681, edited PDF p. 120–121",
+      "date": "7 Dec 1920",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Viktor Kopp, Berlin → Georgy Chicherin, Moscow, relaying [Łapiński]",
+      "language": "Russian",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No contemporary interlinear or plaintext attached to these sheets."
+      },
+      "length": {
+        "tokens": 151,
+        "distinct": 150,
+        "unit": "code groups",
+        "file": "frozen/6645.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703135346id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_5.pdf#page=120",
+        "notes": "The report records allegations. There is no second telegram known to use this permutation. An overstrike could give policii in the independent copy. The strict count excludes three transmitted stops."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Single columnar transposition of Latin-script Russian under the SALAMBO indicator of Kopp's Berlin–Moscow traffic. Each telegram has its own order (widths 27, 31 and 23). The Moscow–Copenhagen ROSSIA telegrams are in rossia1920 and the VIOLET telegram 6714 is in violet1920.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 26,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "not applicable",
+    "word_division": "partial"
+  },
+  "conditions": {
+    "first_date": "2026-12-10",
+    "last_date": "2026-12-11",
+    "human_role": "Craig Vander Galien directed the work.",
+    "models": [
+      "OpenAI Codex",
+      "Claude",
+      "Gemini"
+    ],
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "No earlier reading of the three telegrams was located in the searches recorded in PRIOR_ART.md. British decrypts (GC&CS, HW 12 at The National Archives), the Soviet foreign-trade files and the Polish cabinet files are unchecked, so the question stays open."
+    },
+    "attack": "ciphertext-only",
+    "inputs": [
+      "images"
+    ],
+    "tools": [
+      "Cyphersolver’s Stomoniakov columnar solver and frozen Russian Wikipedia corpus (tttzqw with Gemini 4 Carbon)"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-10",
+      "kind": "transcription",
+      "what": "Transcribed the CAW intercepts, kept the literal page groups, and recorded alternate witnesses, doubtful signs and edits for fitting.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "solver",
+      "technique": [
+        "language-model scoring",
+        "simulated annealing"
+      ],
+      "what": "Searched widths and column permutations using the Stomoniakov solver. Indicators helped set possible lengths. The solver received ciphertext without plaintext cribs.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "control",
+      "what": "Compared frozen keys with 2,000 random keys and with a fixed-width search on shuffled letters. Matched plant fits recovered the generating key for each telegram.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "verification",
+      "what": "An independent Gemini review re-transcribed source groups before seeing the fitted texts, translated the passages, rescored them and revised the W31 order of 6644.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "reading",
+      "what": "Aligned and translated the revised 6644 in full and compared the seven texts to the independent readings. Kept the possible hundreds word in its first quantity as doubtful.",
+      "result": "worked"
+    },
+    {
+      "kind": "transcription",
+      "what": "Transcribed the surviving cipher body indicated by each catalogue entry. Unclear groups are marked.",
+      "result": "worked"
+    },
+    {
+      "kind": "verification",
+      "what": "Re-encryption restores all 749 positions, including the uncertain letter. On the withheld 40% of the Wikipedia corpus the observed four-gram log score is −3.39794, against a maximum of −4.87497 for 2,000 shuffled permutations (z = 26.12). The text-specific 112-position masked search failed, selecting width 35. The same-budget shuffled search reached +0.1811 against +1.5320 for the intact wire. Planted width-15, -23 and -25 controls recovered their permutations.",
+      "result": "partial"
+    },
+    {
+      "kind": "reading",
+      "what": "Compared the literal with independent image readings. Supplied words and uncertain passages are bracketed in the Russian and English texts.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "transcription",
+      "what": "Compared every typed line of 6208 and 6644 with the scans. One letter of 6208 differs (recli, p. 24); it gives социалистического. The other doubtful letters are typed as transcribed, overtyped or as received.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "reading",
+      "what": "Measured cipher words and holes of the three telegrams with one rule (replay.py).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Each order was fitted on the transcribed telegram with the published Stomoniakov method, without plaintext cribs. No 1921 message key was used.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "key": "recovered",
+    "key_file": [
+      "keys.json",
+      "frozen/key.json"
+    ],
+    "provenance": "contributed",
+    "verification": [
+      "independent verification",
+      "matched control"
+    ],
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "date": "2026-12-11",
+        "note": "AI-assisted readings of the three SALAMBO telegrams."
+      },
+      {
+        "who": "bourdeau",
+        "role": "identification",
+        "note": "Catalogued the CAW intercepts and identified the related Soviet diplomatic traffic."
+      },
+      {
+        "who": "gemini4carbon",
+        "role": "verification",
+        "note": "tttzqw with Gemini 4 Carbon published the Stomoniakov columnar solver and the Wikipedia-only statistical controls reused here. The orders for these telegrams were fitted separately."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "6208",
+        "label": "Catalogue 6208 · 1920-11-30 · Viktor Kopp → Georgy Chicherin, for Lezhava",
+        "state": "read in part",
+        "language": "ru",
+        "transcription": [
+          "telegrams/6208/page024.txt",
+          "telegrams/6208/ciphertext.txt"
+        ],
+        "decryption": "telegrams/6208/decryption.txt",
+        "reading": "telegrams/6208/reading_ru.md",
+        "translation": "telegrams/6208/translation_en.md",
+        "summary": "Berlin’s municipal council offers peas and beans at five marks per kilogram. The proposed quantity of fifteen million kilograms needs repairs. Kopp asks for a decision and suggests payment in installments.",
+        "note": "27 of 61 cipher words read (measured in replay.py; holes include every corrected or supplied letter).",
+        "cipher_words": 61,
+        "holes": 34,
+        "read_share": 0.443
+      },
+      {
+        "doc": "6644",
+        "label": "Catalogue 6644 · 1920-12-07 · Viktor Kopp → Moscow, for Lezhava",
+        "state": "read in part",
+        "language": "ru",
+        "transcription": [
+          "telegrams/6644/page120.txt",
+          "telegrams/6644/ciphertext.txt"
+        ],
+        "decryption": "telegrams/6644/decryption.txt",
+        "reading": "telegrams/6644/reading_ru.md",
+        "translation": "telegrams/6644/translation_en.md",
+        "summary": "Kopp relays an offer of tanning and dyeing extracts in Danzig from a Le Havre factory read as Dubosc. The first quantity and some brand names and prices are uncertain.",
+        "note": "41 of 71 cipher words read (measured in replay.py; holes include every corrected or supplied letter).",
+        "cipher_words": 71,
+        "holes": 30,
+        "read_share": 0.577
+      },
+      {
+        "doc": "6645",
+        "label": "6645 · 7 Dec 1920 · Viktor Kopp, Berlin → Georgy Chicherin, Moscow, relaying [Łapiński]",
+        "state": "read in part",
+        "language": "ru",
+        "transcription": "frozen/6645.txt",
+        "decryption": "telegrams/6645/literal.txt",
+        "reading": "telegrams/6645/reading.md",
+        "translation": "telegrams/6645/translation.md",
+        "summary": "Kopp relays a report about Urbanowicz’s memorandum on a prospective Soviet embassy in Warsaw and the resignation of railway minister [Bartel].",
+        "note": "49 of 100 cipher words read (measured in replay.py; holes include every corrected or supplied letter). The three transmitted stops are counted as words; without them 46 of 97 lexical words.",
+        "cipher_words": 100,
+        "holes": 51,
+        "read_share": 0.49
+      }
+    ],
+    "gaps": [
+      {
+        "item": "6208, 6644 and 6645, letters wrong in the received text (for example стоп typed stcp and step, [Дюбоск] typed dubosc, dukosc and dubbosc, [двести?] typed gvesti)",
+        "blocker": "needs-physical-access",
+        "detail": "the typed letters were compared with the scans and are as transcribed; the transmitted letters can come only from another witness (the Soviet file copy in Moscow, or a British intercept in TNA HW 12); the 6644 carbon repeats the same typing."
+      },
+      {
+        "item": "6208, the letters of the short groups BOOE and UORY",
+        "blocker": "needs-physical-access",
+        "detail": "both are typed with four letters, so a letter was lost in reception and the groups stay masked; only another witness can restore them."
+      },
+      {
+        "item": "6645, the overstruck letter in TA?IS and the names supplied in brackets ([Лапинский], [Бартель])",
+        "blocker": "illegible",
+        "detail": "the overstrike is unresolved on the only typed copy."
+      }
+    ],
+    "class": "read in part",
+    "fraction_read": 0.50431,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "117 of 232 cipher words read, counted by replay.py over the three editions. A word is read only when the received letters give it with nothing supplied or corrected. Unread stretches count as one hole per L letters, rounded, where L is the mean length of the telegram's read words.",
+    "key_evidence": "The indicators give the message lengths, which the grids fill exactly after one documented duplicate group in 6645. Independent image transcriptions agree with the transcriptions at 98.8–99.6% of letters, and each edition beats 2,000 random keys and an optimised shuffle."
+  }
+}
