@@ -141,3 +141,27 @@ for width in (8, 9):
         if matches == width - 1 and len(gaps) == 1:
             print(width, first[0][0], second[0][0], gaps)
 ```
+
+## Ordered base repeats in the revised coordinate export
+
+Ignoring dots, bars and curls above the bases gives one repeat of
+eight consecutive base shapes and none of nine. The eight start
+at **r1.13** and **v5.6**, within the previously identified
+twelve-sign passage. Only the arm at **r1.17/v5.10** differs in
+its recorded mark, a curl on the recto and dots on the verso.
+The next positions break the exact order when the ticked loop
+changes place.
+
+When the same twelve base shapes may occur in a different order,
+the revised export still gives only the known pair, among 4,684
+nonoverlapping comparisons. The earlier export gave 3,721
+comparisons at that length. Adding the later classifications
+therefore exposes more complete stretches but no second example
+of the same length. This result describes the surviving classified
+positions. It does not establish that the arm's marks are redundant.
+
+```sh
+python order_check.py --coordinate-export --ordered --width 8
+python order_check.py --coordinate-export --ordered --width 9
+python order_check.py --coordinate-export --width 12
+```
