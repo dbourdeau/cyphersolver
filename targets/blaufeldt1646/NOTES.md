@@ -4,7 +4,7 @@ Contributed by WAINUT (lccompany), 12 Nov 2026. Work done by AI language-model a
 checked the text. A separate AI language-model agent that took no part in the solution reviewed it blind on 12 Nov
 2026 (see "Independent review" below).
 
-Status: read in part. The [December collation](#four-letter-values-and-the-giessen-date-11-december-2026) gives 19 of 24 cipher words from attested values. The November tests below document the earlier reading.
+Status: read in part (written up: docs/blaufeldt1646.html). The [December collation](#four-letter-values-and-the-giessen-date-11-december-2026) gives 19 of 24 cipher words from attested values. The November tests below document the earlier reading.
 
 ## Documents
 
