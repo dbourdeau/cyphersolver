@@ -1162,13 +1162,17 @@ remains open.
 The third short postscript line below the farewell
 opens with six cipher cells (frame 4 x=1268–1325,
 y=1384–1401). The two consecutive lower-left corners
-can give m-m. The first corner and second box can
-give k-o. The complete group fits *kommen*.
+can give m-m. The second sign (x=1277–1285,
+y=1387–1396) is a closed box with a dark interior
+point. The fifth sign is a bare box of the same
+shape. This gives o and e respectively. The first
+corner can supply k, and the six cells fit *kommen*.
+The replay gives `{akt}o{cmw}{cmw}e{dnx}`.
 The clear word immediately before the line break
 above looks like *an*, so *an kommen* (“arrive”)
 is possible across the break. The points in the
-first four cells and the sentence's subject remain
-uncertain. At native scale the fourth cell has a faint
+first corner, the two lower-left corners, and the
+final arch remain open, as does the subject. At native scale the fourth cell has a faint
 mark inside its lower-left corner, compatible with the
 dot for m. The third cell has a heavier basal stroke
 and its interior point is harder to separate from that
