@@ -1061,26 +1061,33 @@ python targets/medici733/inspect_signs.py SCANS /tmp/medici-v9-corner-dots.png \
 
 #### Comparison with the unmarked corner
 
-The extended sign table records r15.26, v5.27
-and v14.19 as the plain upper-left corner.
-They each have a single lasting right arm.
-The right side of v9.18 overlaps extra ink
-on the reflected reverse, so the plain form
-is possible. The faint lower fleck and the
-arm's ending remain uncertain.
+The latest coordinate transcription assigns four signs
+to the plain upper-left corner family. The first three
+are r15.26, v5.27 and v14.19. The later last-line
+review also assigns v12.5 after comparing the apparent
+upper marks against the reverse. The right side of
+v9.18 overlaps extra ink on the reflected reverse,
+so the plain form is possible.
 
-Each classified plain corner precedes the
-looped bar with two ticks below. At v9.18 the
-next sign is the same kind of looped bar with
-ticks above instead. This is a close comparison
-of the bases, with different marks on the
-following sign. It supplies no exact matched
-context for assigning v9.18 to the plain family.
-Keep it open.
+The first three classified plain corners precede a
+looped bar with two ticks below. At v12.5–6 the plain
+corner instead precedes r10.28, the looped bar with
+two ticks above. This is the same following family
+as at v9.18–19. The other flanks differ: a cup on a
+stem and foot precedes v9.18, while a raised dotted
+horizontal precedes v12.5. The one-sided match makes
+the plain corner a plausible candidate. Keep the
+position open because the right contour and lower
+fleck remain ambiguous on the image.
+
+To reproduce the count, run `transcription()` from
+`last_line.py` and list the successor of every row with
+family r15.26. Keep successors on the same line.
 
 ~~~sh
 python targets/medici733/inspect_signs.py SCANS /tmp/medici-v9-plain.png \
-    --context v9.18 v9.19 r15.26 v5.27 v14.19
+    --context v9.18 v9.19 r15.26 v5.27 v14.19 v12.5 v12.6
 ~~~
 
 [Extended sign table](further-shapes.tsv)
+· [Later sign review](last-line-review.tsv)
