@@ -427,3 +427,52 @@ letters **a–z** after replacing **v** with **u**. Each
 conflict count is the minimum number of letters that
 would need to change to give every classified family
 one value. No word is proposed for the ciphertext.
+
+### Exact repeats in the loan continuation
+
+In the latest classified transcription, the four lines
+starting at v12 share one exact, fully classified
+three-sign sequence with the rest of the folio. It
+starts at v13.29 and r19.25. The signs immediately to
+its left are both classified and differ. The verso
+occurrence ends its line. Ignoring marks adds a second
+three-sign match, between v13.1 and r3.11. Neither
+representation gives a fully classified repeat of
+length four or longer touching v12–15 within a line.
+The longer repeats elsewhere on the folio therefore
+supply no exact alignment for the loan continuation
+under these rules. Unclassified and cross-line
+sequences are outside this comparison.
+
+| Form | Repeated triples across folio | Triples touching v12–15 | Repeated four-sign sequences across folio |
+| --- | ---: | ---: | ---: |
+| Full forms | 27 | 1 | 15 |
+| Bases only | 45 | 2 | 20 |
+
+Replay from the target directory:
+
+~~~python
+from collections import defaultdict
+
+from sign_stream import components, stream
+
+lines = stream(latest=True)
+parts = components(latest=True)
+for bases in (False, True):
+    for length in range(3, 8):
+        locations = defaultdict(list)
+        for entries in lines.values():
+            for start in range(len(entries) - length + 1):
+                window = entries[start:start + length]
+                forms = tuple(form for _, form in window)
+                if "?" in forms:
+                    continue
+                if bases:
+                    forms = tuple(parts[form][0] for form in forms)
+                locations[forms].append(window[0][0])
+        repeats = [refs for refs in locations.values() if len(refs) > 1]
+        touches_loan = [refs for refs in repeats if any(
+            ref.split(".")[0] in {"v12", "v13", "v14", "v15"} for ref in refs
+        )]
+        print(bases, length, len(repeats), touches_loan)
+~~~
