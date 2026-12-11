@@ -675,6 +675,13 @@ has a left upright and long top stroke, with only
 faint marks underneath. The adjacent sixth cell has
 a shorter top stroke and is consistent with bare a.
 The final three give `ge{dnx}`, consistent with *-gen*.
+In the wider crop (x=1300–1410, y=915–948), the
+third and fourth cells both show an arch. The third
+has uneven interior ink, while the fourth is more
+clearly bare. These admit n-d under the lower grid.
+A dark mark against a stroke of the final arch
+cannot be separated as a point. All nine positions
+admit `landtagen` with these uncertainties retained.
 This suggests a reference to territorial assemblies
 near the discussion of the writer's presence. A
 cancelled word and clear *meine* intervene, so the
