@@ -136,11 +136,11 @@
         "summary": "Haugwitz tells Bourdeaux that Prussia is disposed to recognize Louis Bonaparte as king of Holland and awaits a friendly overture from France.",
         "reading_review": {
           "grade": "B",
-          "by": "OpenAI Codex (source comparison)",
+          "by": "PR review of #1882 (AI agent, for the maintainers); not a person",
           "reader_kind": "model",
-          "independent": false,
+          "independent": true,
           "date": "2026-12-11",
-          "note": "Checked the French body against its English translation, including the reported and conditional language. The keyed fragments corroborate only individual words or phrases."
+          "note": "Checked against the Nationaal Archief scans 0037 and 0038: the French copy carries N. 57, Berlin 19 July 1806 and the same 25 July docket as the cipher; its opening agrees with french.txt. Of the first 18 cipher groups on 0037R, 17 agree; the last group of line 2 is 476\" on the scan (fixed in this commit). Dudout's key places actuel des choses where the copy has it. The submitter's own review (OpenAI Codex, not independent) does not count."
         }
       },
       {
@@ -154,11 +154,11 @@
         "summary": "Bourdeaux reports the proposed transfer of Prussian estates and estimates the cost of maintaining French garrisons.",
         "reading_review": {
           "grade": "B",
-          "by": "OpenAI Codex (source comparison)",
+          "by": "PR review of #1882 (AI agent, for the maintainers); not a person",
           "reader_kind": "model",
-          "independent": false,
+          "independent": true,
           "date": "2026-12-11",
-          "note": "Checked the French body against its English translation, including the reported and conditional language. The keyed fragments corroborate only individual words or phrases."
+          "note": "Checked against the Nationaal Archief scans 0540 and 0541: the French copy carries No 94, Berlin 7 November 1807; its opening agrees with french.txt. Dudout's comparison score (0.8065 against a control maximum of 0.4737) ties the copy to this cipher. The submitter's own review (OpenAI Codex, not independent) does not count."
         }
       }
     ],
