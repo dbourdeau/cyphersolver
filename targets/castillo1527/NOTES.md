@@ -4519,3 +4519,38 @@ for face in ("179r", "179v"):
                   "eamalrecaudo")
     print(face, pattern, counts, [distance(pattern, c) for c in candidates])
 ~~~
+
+### The two conjunctions around *Granada*
+
+Extend the comparison through the transition into the report.
+With positions 417–573 withheld, the recto gives
+`quesellamanl?one?ranadaesabiendo` at 476–507. The
+remaining verso gives `que?e?laman???n??ranadae?a?iendo`.
+Both allow *que se llaman León e Granada e sabiendo*
+without an edit. The two conjunctions use different signs.
+The second, at 499, has nine recto and four verso witnesses
+for **e**, all outside the withheld passage. Substituting
+**y** there or dropping the conjunction costs one edit on
+each face. The preceding conjunction at 491 has five recto
+witnesses and none in the remaining verso. This pins down
+the written transition even though the two name signs
+at 488 and 492 still rely on context.
+
+From the target directory:
+
+~~~python
+from capacity_check import distance, pattern_at, sign_evidence
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+outside = [w for w in rows("word_alignment.tsv")
+           if int(w["last"]) < 417 or int(w["first"]) > 573]
+for face in ("179r", "179v"):
+    words = [w for w in outside
+             if w["from"].startswith(face) and w["to"].startswith(face)]
+    evidence = sign_evidence(signs, words)
+    pattern, _ = pattern_at(signs, evidence, 476, 507)
+    print(face, pattern, evidence[signs[490]], evidence[signs[498]])
+    for names in ("leonegranadae", "leonygranadae", "leonegranaday", "leonegranada"):
+        print(names, distance(pattern, "quesellaman" + names + "sabiendo"))
+~~~
