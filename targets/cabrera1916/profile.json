@@ -1,0 +1,271 @@
+{
+ "target": "cabrera1916",
+ "schema_version": 1,
+ "title": "Cabrera–Amador reciprocal key, 1916: Luis Cabrera to Juan N. Amador, telegram no. 623 (catalogue 5782), 8 May 1916",
+ "documents": [
+  {
+   "id": "5782",
+   "read": "read in part",
+   "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 79, fols. 82–89, UNM item 505; catalogue 5782",
+   "date": "1916-05-08",
+   "year": 1916,
+   "country": "Mexico",
+   "route": "Luis Cabrera (Mexico City) → Juan N. Amador, Under-Secretary of Foreign Relations (Ciudad Juárez)",
+   "language": "Spanish",
+   "pages": 8,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy or decipherment of the time of telegram 623 was found; UNM item 505 pp. 76–78 and 90–96 hold unrelated clear telegrams, and pp. 79–81 the typed telegram 5765."
+   },
+   "length": {
+    "tokens": 1114,
+    "distinct": 24,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://econtent.unm.edu/digital/api/collection/fapecft/id/505/download#page=82",
+    "image_quality": "fair",
+    "notes": "Handwritten received copy in pencil on eight Telégrafos Federales forms, scanned at 1,275 px width with a diagonal FAPECFT watermark over two or three cipher groups per leaf. Two image-only machine transcriptions made before any key was applied (witnesses/) were settled leaf by leaf on enlarged crops with the decoded Spanish in view. The letter pairs g/q, s/o/v and e/c/y are often not separable at this resolution and were entered as the sense needs. No person has checked the transcription against the images. Length: 1,114 cipher signs on the sheets, 44 of them not legible on the scan (distinct counts the 24 legible letter types); the 4 letters missing from the sheet are not counted; measured by replay.py --measure (docs/_check_profile.py --measure does not parse the mixed clear and cipher lines)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Reciprocal letter substitution in thirteen pairs (a/v, b/r, c/q, d/p, e/y, f/x, g/o, h/m, i/s, j/k, l/u, n/z, t/w), sent in five-letter groups between clear words.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 26,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "found": "before attempt",
+   "used": true,
+   "where": "PR #1893 (akmathes, open, 11 Dec 2026) publishes the key and a decoding of 5782 graded 'decoded, not read', with eight discontinuous fragments; this reading starts from that key. No connected reading was found in the other searches listed in PRIOR_ART.md (Cyphersolver PRs and issues, DECODE, Cryptiana, Lasry's list, Zenodo, GitHub, Google Books, the Libro Rojo). Fabela, Documentos históricos XII, and Narváez (2019) remain unchecked."
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Craig Vander Galien directed the work and takes responsibility for the submission.",
+  "tools": [
+   "replay.py (letter-by-letter check of the reading against the transcription and the key; counts)",
+   "controls.py (held-out key test with a Libro Rojo 4-gram model, random keys, shuffles, planted passages)",
+   "docs/_validate.py, docs/_replay.py, docs/_check_profile.py, docs/_check_reading.py"
+  ],
+  "models": [
+   "Anthropic Claude (rereading of the scans, decoding, reading, translation, controls, packaging)",
+   "Google Gemini and OpenAI GPT (the two image-only witness transcriptions)",
+   "OpenAI Codex (review of the reading against the scans and the key)"
+  ],
+  "first_date": "2026-12-11",
+  "last_date": "2026-12-11"
+ },
+ "solution": [
+  {
+   "date": "2026-12-11",
+   "kind": "key from source",
+   "what": "Took the 24-letter reciprocal Cabrera–Amador key published by akmathes in PR #1893 (keys/cabrera_amador.json at 5d54f583), recovered there from the typed telegram 5765 f. 79.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "transcription",
+   "what": "Two image-only machine transcriptions of all eight leaves (Gemini, GPT; mutual agreement 0.745), made before any key was applied.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "control",
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "controls.py: the published key on the unedited witness transcriptions scores -5.148 and -5.191 per 4-gram (Libro Rojo model); 2,000 random reciprocal keys each: best -6.787 and -6.699 (z 18.7 and 18.1), none as high; 2,000 shuffles each: none as high (z 28.6 and 25.6); planted Libro Rojo passages corrupted at the witnesses' error rates score -4.85 and -5.17 (medians).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "transcription",
+   "what": "Whole cipher body of the eight leaves reread on enlarged crops with the decoded Spanish in view: 1,114 cipher signs, 30 marked as slips, 44 as not legible, 4 letters missing from the sheet.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "key from source",
+   "technique": [
+    "key-structure hypothesis"
+   ],
+   "what": "Added j/k, the one reciprocal pair the 24 published letters leave; it gives jefe (6 times) and mensaje.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Connected Spanish reading with the clear text in place and every repaired, supplied or left-out letter marked; first draft read 'y amistad de' on f. 89.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "Cross-provider review (OpenAI Codex): replayed all 229 words from the published key; found that f. 89 reads more economically 'e[n] [v]ista de la situación', supported by witness A ('vhyza siwvh' decodes to 'envista'); the friendship reading was withdrawn.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "reading",
+   "what": "Revised reading: 168 of 229 cipher words exact, 61 holes (replay.py); 7 of the exact words rest on the added j/k pair.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "literature search",
+   "what": "Searched Cyphersolver PRs and issues, DECODE (10,106 records), Cryptiana and Lasry's list, Zenodo, GitHub, Google Books and the Libro Rojo for this telegram; only PR #1893 has it (PRIOR_ART.md).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 1070 tokens, 24 types, es-modern order 4: reading -2.218 per letter; random keys -7.696 (z 7.1); key annealed onto shuffled ciphertext best -4.475 (mean -4.578, z 30.6); annealer on the real text -2.218. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-11",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 1070,
+   "types": 24,
+   "tokens_per_type": 44.58,
+   "score": -2.218,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.696,
+     "sd": 0.775,
+     "max": -5.481,
+     "z": 7.1,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -4.578,
+     "sd": 0.077,
+     "max": -4.475,
+     "z": 30.6,
+     "p": 0.1429
+    }
+   },
+   "power": -2.218,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.218; polyphony 0.0; 44 unread tokens left out; annealer on the real text from random keys reached -2.218"
+  },
+  "class": "read in part",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "The 24 letters of the Cabrera–Amador reciprocal key published by akmathes (Allen Matheson) in PR #1893, recovered there from the typed telegram 5765; the remaining pair j/k is added here by reciprocal closure.",
+  "key_evidence": "The key was recovered from a different telegram (5765) and reads 5782, which played no part in recovering it: the unedited image-only witnesses of 5782 score 18 sd above random reciprocal keys and 25 sd above shuffled ciphertext under a Libro Rojo 4-gram model, at the level of planted Spanish passages with the same transcription error (controls.py).",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "fraction_read": 0.7336,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.md cipher spans: 168 of 229 cipher words read exactly, 61 holes (each word with a replaced, supplied or left-out letter), counted by replay.py; the clear words are not counted.",
+  "verification": [
+   "key confirms",
+   "matched control",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "vandergalien",
+    "role": "solution",
+    "date": "2026-12-11",
+    "note": "Craig Vander Galien directed the AI-assisted transcription of the eight leaves, the connected reading and the translation."
+   },
+   {
+    "who": "akmathes",
+    "role": "key or decipherment used",
+    "date": "2026-12-11",
+    "note": "the Cabrera–Amador reciprocal key (24 letters) and the first decoding of 5782, PR #1893 and issue #1885",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1893"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "5782",
+    "label": "5782 · Luis Cabrera → Juan N. Amador · Mexico City, 8 May 1916",
+    "state": "read in part",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "cipher_markup": "⟦⟧",
+    "summary": "Cabrera, in Mexico City, answers Amador at Ciudad Juárez during the Scott–Obregón talks on the Punitive Expedition. He asks that the new incident be kept apart from the earlier negotiations, since the new incursion is held to come from bandits organized in the United States; that the memorandum be cut down to the concrete points of agreement, leaving the recitals out; and that all responsibility be placed on Carranza, so that the Americans gain nothing by pressing Obregón. Carranza rejected the memorandum because of its clause that the Americans would not complete the withdrawal if another incident occurred, which Boquillas had made a live question. Cabrera asks Amador to give Obregón a few words of encouragement.",
+    "cipher_words": 229,
+    "holes": 61,
+    "read_share": 0.7336,
+    "note": "168 of 229 cipher words read exactly; 61 words carry a replaced, supplied or left-out letter (30 slipped and 44 illegible signs, 4 letters missing from the sheet, one letter left out), all marked in the reading and listed in slips.tsv; counted by replay.py. Seven exact words (jefe 6, mensaje 1) rest on the pair j/k added here."
+   }
+  ],
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "44 signs not legible on the scan (slips.tsv, kind illegible)",
+    "blocker": "illegible",
+    "detail": "under the diagonal FAPECFT watermark, blotted or faint pencil at the 1,275-pixel width UNM serves; a scan without the watermark or the leaves themselves would decide them"
+   },
+   {
+    "item": "30 slipped signs (slips.tsv, kind slip), among them the h read as a for e[n] [v]ista de, f. 89",
+    "blocker": "needs-physical-access",
+    "detail": "slip with no parallel: the received copy gives another letter; no second copy of telegram 623 is known, and the sender's draft would be in Mexico City (AHSRE or Cabrera's papers), not online"
+   },
+   {
+    "item": "esfu[+erz]o and i[+n]cidente: 4 letters missing from the sheet",
+    "blocker": "needs-physical-access",
+    "detail": "clipped/lost: three letters dropped at the turn from f. 88 to f. 89 and one on f. 82; only another copy could supply them"
+   },
+   {
+    "item": "[más] (sheet m-c-a-s), f. 86",
+    "blocker": "needs-physical-access",
+    "detail": "slip with no parallel: más with a stray letter, or muchas with two letters missing; another copy of the telegram would decide"
+   }
+  ]
+ }
+}

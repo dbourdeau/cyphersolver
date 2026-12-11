@@ -1,0 +1,113 @@
+{
+ "model": {
+  "corpus": "Libro Rojo (1918), Internet Archive full text",
+  "letters": 787299,
+  "ngram": 4
+ },
+ "key": {
+  "pairs": [
+   "av",
+   "br",
+   "cq",
+   "dp",
+   "ey",
+   "fx",
+   "go",
+   "hm",
+   "is",
+   "jk",
+   "lu",
+   "nz",
+   "tw"
+  ],
+  "source": "key.tsv: the 24 letters of PR #1893 (akmathes) and j/k added here"
+ },
+ "5782_witness_A_image_only": {
+  "letters": 1102,
+  "score_true_key": -5.148,
+  "random_reciprocal_keys": {
+   "n": 2000,
+   "mean": -7.7081,
+   "sd": 0.137,
+   "best": -6.7872,
+   "z_true": 18.7,
+   "n_ge_true": 0
+  },
+  "shuffled_ciphertext": {
+   "n": 2000,
+   "mean": -6.7913,
+   "sd": 0.0575,
+   "best": -6.6264,
+   "z_true": 28.6,
+   "n_ge_true": 0
+  }
+ },
+ "5782_witness_B_image_only": {
+  "letters": 1060,
+  "score_true_key": -5.1911,
+  "random_reciprocal_keys": {
+   "n": 2000,
+   "mean": -7.705,
+   "sd": 0.1387,
+   "best": -6.6989,
+   "z_true": 18.1,
+   "n_ge_true": 0
+  },
+  "shuffled_ciphertext": {
+   "n": 2000,
+   "mean": -6.7365,
+   "sd": 0.0604,
+   "best": -6.5389,
+   "z_true": 25.6,
+   "n_ge_true": 0
+  }
+ },
+ "5782_reread_sheet_letters": {
+  "letters": 1070,
+  "score_true_key": -4.2423,
+  "random_reciprocal_keys": {
+   "n": 500,
+   "mean": -7.706,
+   "sd": 0.1488,
+   "best": -7.0082,
+   "z_true": 23.3,
+   "n_ge_true": 0
+  },
+  "shuffled_ciphertext": {
+   "n": 500,
+   "mean": -6.7005,
+   "sd": 0.0646,
+   "best": -6.5195,
+   "z_true": 38.0,
+   "n_ge_true": 0
+  }
+ },
+ "5782_reread_with_repairs": {
+  "letters": 1118,
+  "score_true_key": -3.8278
+ },
+ "libro_rojo_passages_same_length": {
+  "n": 2000,
+  "p05": -3.9084,
+  "median": -3.7585,
+  "p95": -3.6424
+ },
+ "witness_vs_reread_difference": {
+  "A": 0.1123,
+  "B": 0.1521
+ },
+ "planted_libro_passages_corrupted_like_A": {
+  "n": 500,
+  "corruption": 0.1123,
+  "p05": -5.0378,
+  "median": -4.847,
+  "p95": -4.6456
+ },
+ "planted_libro_passages_corrupted_like_B": {
+  "n": 500,
+  "corruption": 0.1521,
+  "p05": -5.353,
+  "median": -5.1681,
+  "p95": -4.9977
+ }
+}
