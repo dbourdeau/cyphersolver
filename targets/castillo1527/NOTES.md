@@ -893,3 +893,39 @@ the month, and removing *cauallo* yields `ma???`. Run
 checks the chosen day and month spans against the listed
 forms. The landing day and the disputed month sign remain
 conjectural.
+
+### Independent sign evidence for the town report and office
+
+Using accepted words on the recto alone gives `l?one?ranada`
+at 487–498 and `?o?rnador` at 550–558. Using accepted words
+on the verso before 417 or after 573 instead gives
+`???n??ranada` and `?o?rnad?r`. The two sources separately
+support the relative position of the town names, with the e
+inside *León* and the initial g of *Granada* unresolved in
+both. The independent wording in Castillo's 20 May letter
+supplies those letters.
+
+For the later office, *gobernador* and *governador* each cost
+one edit under either mask. *Justicia*, *alcalde*, *teniente*
+and *capitan* each cost at least five. The two datasets
+support the same restoration, with the choice of spelling
+and the extra vowel still open in the cipher.
+
+~~~python
+from capacity_check import distance, pattern_at, sign_evidence
+from replay import rows
+
+signs = [sign for row in rows("decipherment.tsv")
+         for sign in row["reviewed_groups"].split()]
+words = rows("word_alignment.tsv")
+recto = [word for word in words if word["to"].startswith("179r")]
+verso = [word for word in words if word["from"].startswith("179v")
+         and (int(word["last"]) < 417 or int(word["first"]) > 573)]
+for source in (recto, verso):
+    key = sign_evidence(signs, source)
+    print(pattern_at(signs, key, 487, 498))
+    office, counts = pattern_at(signs, key, 550, 558)
+    print(office, counts)
+    for title in ("gobernador", "governador", "justicia", "alcalde", "teniente", "capitan"):
+        print(title, distance(office, title))
+~~~
