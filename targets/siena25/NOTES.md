@@ -364,3 +364,26 @@ or a missed sign.
 Use (405, 307)–(677, 346) on the 1100 × 346
 photograph to compare both positions in one crop.
 [Photograph of no. 25](https://cyphersolver.com/siena25_no25.jpg)
+
+### Group boundaries in the closing address
+
+On line 11 a point follows the final zigzag of
+*significharemo*. The next group starts with
+`F 9? F` and continues into *magnificieza* without
+a comparable point. The curled middle sign is
+consistent with `9`, the **l** in the shorter
+sequence `3 I 9 F`, *di la*, on line 5. The
+closing group therefore begins *a la* even though
+the three words are written together.
+
+There is a wider gap before `R S HL B X F`,
+*vostra*. The gap follows the last `F` of the
+title and no point like the one after
+*significharemo* is clear there. The reading
+*a la magnificie[n]za vostra* uses the key and
+the address formula to place its spaces.
+
+Use (40, 299)–(840, 346) for the closing line
+and (55, 145)–(180, 184) for the start of line 5
+on the 1100 × 346 photograph.
+[Photograph of no. 25](https://cyphersolver.com/siena25_no25.jpg)
