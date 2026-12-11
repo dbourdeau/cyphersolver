@@ -64,7 +64,7 @@ glosses; Penn Libraries (colenda 81431-p35718d9c) holds 1512 letters incl. 13 fr
 - 23-5-47 img 04 postscript ll. 4-5 (Gattinara) - blocker: open-codes; 11 signs with no glossed instance in the rows aligned so far; rows 23-5-4_07 y850-1000, _11 y1320-1840, _12 y1445-1550 and the 23-5-47 main text not yet aligned.
 - 23-5-4 img 07 l. 17 `q̃` - blocker: open-codes; clear abbreviation or the Maiestas case group, unsettled.
 - Fürst's 6 open groups (22-3-8 img 02 l. 18 `h/ d n ɏ`; 22-3-42 img 01 l. 20 cursive tail; 22-2-51 img 02 l. 18 `ɱ V`; 23-2-62 img 10 margin `θ - ꞇ 8`; 23-3-6 img 09 l. 21 `ꟿtra`; 23-3-6 img 02 `ʒ23 6`) - blocker: too-short; one to four signs each with no second occurrence, two of them in alphabets (25 Jun 1510, Dec 1510) not rebuilt; each sits beside a glossed clause. 13 further groups read in part (`reading_veit.md`).
-- 32-1-4 (de Burgo, Milan, July 1514; Malcolm McBratney's blind pack, `deburgo1514_blindpack_v1/`) - blocker: not-attempted; the protocol freeze is written (`protocol_deburgo1514/`, round 37) and awaits the maintainer's post on a new registry issue; then the run (blind readers, mapper, `agree.py`, `score.py`, judge).
+- 32-1-4 (de Burgo, Milan, July 1514; Malcolm McBratney's blind pack, `deburgo1514_blindpack_v1/`) - blocker: not-attempted; the protocol freeze is written (`protocol_deburgo1514/`, round 37) and was posted on the registry issue #1811 on 11 Dec 2026 (binding from that post); next the run (blind readers, mapper, `agree.py`, `score.py`, judge).
 - Glosses lost to stains/holes (26-4-9 imgs 01-02 lowest lines, 26-4-10 img 02 bottom 2 lines, 26-4-24 img 02 l. 1 right half and img 03 l. 1, 26-4-25 imgs 04, 06) - blocker: not-attempted; the cipher survives under most of them and can be read with the keys.
 
 ## Escalation
@@ -118,3 +118,8 @@ sign noise; 1,451 groups, M 0.473 against a best control of 0.276, z 11.7: bar m
 (sha256 of `FREEZE.sha256`: bc16bf259a79614e94f5606c90d71d1a51ffb632a7f9bb62ca2c99852af84482). Readings from the run
 would count as probable (M), never sure. Nothing was applied to the pack. Posting the freeze on a new registry issue
 is the maintainer's decision; the run starts only after the post is public.
+
+11 Dec 2026: **posted** on the new registry issue #1811 (2026-12-11T01:21:26Z), quoting the sha256 of `FREEZE.sha256`
+(bc16bf25...4482) and of `PROTOCOL.md` (cb3b8602...c148); `sha256sum -c FREEZE.sha256` passes on main (commit dadec143c38).
+The freeze is binding from that post. `PROTOCOL.md` still calls itself a draft; it is hashed, so it is left as it is. Not run:
+blind readers and a mapper are asked for on #1811.

@@ -1,4 +1,4 @@
-# Catalogue 2356: Spanish officer to Ottavio Piccolomini, camp in the Wetterau, 12 August 1646 (inv. 25071)
+# Catalogue 2356: Johann Behr von Lahr to Ottavio Piccolomini, camp in the Wetterau, 12 August 1646 (inv. 25071)
 
 WAINUT, 12 Nov 2026. Work done with AI language-model agents viewing the photographs, and checked by script as
 described below. No human palaeographer has checked the text. An independent AI language-model agent that took no part
@@ -16,10 +16,9 @@ de = 12 15). The key of the second table was rebuilt from the contemporary inter
 words and phrases, `pairs.tsv`, all decrypting to their gloss with the frozen key), frozen, and tested on held-out
 glossed words of 25069: **10 words, 9 letter for letter with the gloss; the tenth (recolegida) has one group (93) not
 in the key, the other 9 of its groups agree; 62 of 63 held-out groups give the gloss letter.** The frozen key,
-unchanged, reads the bare letter 25071: **read in part, 36 of 42 cipher words (85.7%) verbatim from the signs with
-a value that a gloss attests** (the strict count of the integration check; the contributor's own figure was 38 of 42 =
-90.5%, which also counts the two words whose letter value rests on the sense alone, Giesen and ny); 2 words with a
-doubtful sign (one under an ink blot, one of doubtful shape), 2 with a marked repair; no guesses, no holes. Dan's reading checker on the Spanish running text:
+unchanged, reads the bare letter 25071: **read in part, 38 of 42 cipher words (90.5%)**. Glosses found in December confirm the two values
+that the November integration check treated as provisional (see below). Two words contain a
+doubtful sign (one under an ink blot, one of doubtful shape) and two require a repair. Dan's reading checker on the Spanish running text:
 clean-sentence share 0.688 (11 of 16 sentences), coverage 0.827, hole rate 0.104; the "holes" are lexicon misses on
 17th-century spelling (havra, offrece, havia, aora, dexar, deve, socorer). On a human reading all 16 sentences hold.
 
@@ -27,7 +26,7 @@ clean-sentence share 0.688 (11 of 16 sentences), coverage 0.827, hole rate 0.104
 
 | inv. | date | cipher | status |
 |---|---|---|---|
-| 25071 | "Del Campo a Ilenstatt [?] y 12 de Agosto 1646" | 15 lines, 216 two-figure groups, 42 cipher words | **read in part**: 36 of 42 (85.7%, strict; the contributor's 38 = 90.5% also counts two sense-only values), 2 doubtful signs, 2 marked repairs, no holes |
+| 25071 | "Del Campo a Ilenstatt [?] y 12 de Agosto 1646" | 15 lines, 216 two-figure groups, 42 cipher words | **read in part**: 38 of 42 (90.5%, strict), 2 doubtful signs, 2 marked repairs, no holes |
 
 Bare: no gloss over or beside the cipher. Original: SOA Zámrsk, Rodinný archiv Piccolominiů (Náchod), inv. č. 25071
 (microfilm label "31/2"). Image: photograph of the microfilm frame in the appendix of Václav Vlnas, *Počítačová
@@ -36,12 +35,17 @@ appendix zip P_lohy_A_a_B.zip, frame 25071.jpg. Key frames of the same zip: 2506
 (held-out). The photographs are rotated 90 degrees and soft; clean scans would have to be ordered from SOA Zámrsk
 (not done). No images are in this folder for git.
 
-**Place and writer.** The catalogue entry gives "Del Campo a Franckental"; the date line on the frame reads "Del
-Campo a Ilenstatt" (or Ilonstatt), most likely Ilbenstadt in the Wetterau, where the imperial-Bavarian army stood in
-August 1646. The text (Giessen, the Main, Turenne joining the Swedes, the Prince of Darmstadt) fits the Wetterau and
-Upper Hesse, not the Palatinate. The writer signs in plain script "Joh: Behr [?] von ..." under "Su mas humilde y
-obediente criado"; the name is not read further here. The slug `frankenthal1646` was set before the frame was read
-and may need changing (e.g. `ilbenstadt1646`).
+**Place and writer.** Johann Behr von Lahr wrote to Ottavio Piccolomini. The archive assigns inventory numbers
+25060–25075 to Behr, the imperial resident in Bremen, and describes his reports on the armies in Hesse and Franconia.
+Compare the signatures on 25071 and the clearer 25069_1. Warlich also identifies him as a Spanish colonel and agent
+of Francisco de Melo. [Archive inventory](https://www.portafontium.eu/cbguide/soaz/267/882?language=cs) ·
+[Biographical entry](https://www.30jaehrigerkrieg.de/behr-bahr-v-lahr-johann/)
+
+The place written approximately *Ilenstatt* is best identified as Ilbenstadt in the Wetterau. Behr wrote from
+the same camp on 4 August (25069_1). On 11 August Boccamaggiore wrote from Ilbenstadt to Piccolomini, reporting
+Turenne's arrival on 10 August. That fits Behr's *antier* (the day before yesterday) on 12 August. Warlich also
+cites an 11 August letter from Archduke Leopold Wilhelm to Maximilian dated Ilbenstadt (Bayerisches Hauptstaatsarchiv
+München, Kurbayern Äußeres Archiv 2902, fol. 47–47′, note 102). [Sources and regesta](https://www.30jaehrigerkrieg.de/osterreich-leopold-wilhelm-erzherzog-von-iv/)
 
 ## System
 
@@ -49,14 +53,16 @@ Homophonic substitution, two-figure groups, letters in alphabetical runs (20 a, 
 33-34 g, 35 h, 37-39 i, 40 m, 41-42 n, 43-44 o, 45-46 p, 47 q, 49 r, 50-51 u/v, 54 x, 56 y, 58-59 z, 60 r, 61-62 s,
 63-64 t) plus a second run (10-11 c, 12-13 d, 14-15 e, 16 o, 17 u/v, 18 y, 22-23 l, 24 m). Code groups written
 apart, larger: 67 = Archiduque, 72 = Principe de Darmstadt (both glossed on 25067). Word gaps are not marked inside a
-run. Full key: `key_frozen.tsv` (`key.tsv` is the same), with the gloss words that attest each group.
+run. The original test uses `key_frozen.tsv`. The working `key.tsv` also records the later evidence for 34, 56, 65, 72 and 87.
 
 ## Key source
 
 - **Glossed pairs, `pairs.tsv`** (25067 and 25067_1): 32 rows, 229 groups; `scripts/check_pairs.py` decrypts each
   with the frozen key: all give their gloss. They attest 45 of the 47 letter groups and both code groups.
-- Two groups are not attested by a gloss: **34** (g, from the order of the table, used once in 25071 for "Giesen")
-  and **56** (y, a single group between the glossed words "lexos" and "temprano" on 25067_1; used once in 25071, "ny").
+- The 11 December follow-up records two Italian words on 25067_2 with 34 at the position of **g** and
+  Spanish *suyos* on 25069 with 56 at the position of **y**. This accounts for all 47 letter groups.
+  On 25069_1 the gloss *Giesen* uses 33 for its **g**. The bare letter spells the same name with 34.
+  See `glosses_followup.tsv` for the numbers and crop coordinates on the photographs after a 90° clockwise rotation.
 - The pairs were read from 1.9x crops with the gloss in view; they are a record for rechecking the key, not a blind
   copy.
 
@@ -65,7 +71,25 @@ run. Full key: `key_frozen.tsv` (`key.tsv` is the same), with the gloss words th
 Frame 25069 (same writer and table, glossed) was not used to build the key; `key_frozen.tsv` was written before its
 crops (work/h69_*) were made. Ten glossed words were transcribed by group (`heldout_25069.tsv`) and decrypted:
 gente, esperar, ellos, antes, no, la gente, esparcida, no, aconsexable agree letter for letter; "recole[93]ida"
-(gloss recolegida) has one group not in the key. 9 of 10 words, 62 of 63 groups. Small, and the gloss was visible.
+(gloss recolegida) has one group not in the key. 9 of 10 words, 62 of 63 groups. The gloss was visible. In December two readers recopied the disputed group as
+33, yielding *recolegida*. Its first digit has a closed upper loop. Its rightward lower curve and short tail
+resemble the next two 3s more than the long descending 9 of 49 earlier in the same word. Read this group as
+[3/9]3, with 33 favored. The d in the gloss is itself faint. The original test above uses the historical transcription.
+
+Seven additional number runs from 25069_1 accompany the four targeted comparisons in `glosses_followup.tsv`.
+They include the spelling disagreements: handwritten *hallo* above groups giving *hllo*, and apparent *ocasion*
+above groups giving *occasion*. All comparisons were made with the interlinear writing visible. `check_pairs.py` prints the frozen-key output of each follow-up row for inspection; the `frozen_reading` column is that same output, so these rows are a record of the comparison, not a test. Transcription note (PR review of #1837, 11 Dec 2026): in the *malignità* row of 25067_2 the first group looks like 40 on the photograph, preceded by a stray stroke, rather than the 24 in the table. Both are m, so the reading is unchanged.
+
+Two readers independently read 65 as *Imperador* in the Italian postscript (25067_2) and identified 87
+as the Viscount of Turenne in the 4 August dispatch (25069_1). The latter places the group between
+plain *que* and *aya*, followed by the enciphered *llegado*. The 12 August letter reports Turenne's arrival
+in clear script. The 4 August gloss for 72 independently corroborates the Prince of Darmstadt.
+
+| Group | Frame | Crop in upright 1650 × 2200 photograph (left, top, right, bottom) |
+|---|---|---|
+| 65 | 25067_2 | 395, 1450, 665, 1545 |
+| 72 | 25069_1 | 1030, 745, 1377, 796 |
+| 87 | 25069_1 | 125, 645, 700, 740 |
 
 ## Reading
 
@@ -74,8 +98,7 @@ frozen; see the review below on what that means), `decryption_25071.txt`
 (mechanical), `reading_25071.md` (marked), `translation_25071.md`. `scripts/check_marks.py` rebuilds the decryption
 from transcription + key and fails on any unmarked departure: PASS (12 Nov 2026).
 
-Word counts (42 cipher words, code groups counted as words; the contributor's count): 38 verbatim from the signs, of
-which 2 (Giesen, group 34; ny, group 56) rest on a letter value that no gloss attests, so the strict count is 36 (85.7%); 2 with a doubtful sign
+Of the 42 cipher words (including code groups), 38 are verbatim with gloss-attested values. Two have a doubtful sign
 (aquel, a figure under an ink blot; desarmarse, group 61 of doubtful shape, possibly 51); 2 with a marked repair (cath{+e}gorica; o{u/y} "oy", the group read 50 or 56);
 0 from a gloss only; 0 holes. The writer's spellings socorer, socorerle and ny are kept as written.
 
@@ -149,16 +172,10 @@ on the contributor's record (file times, one commit).
 - L13 "oy" - blocker: illegible; the second figure of the group after "aviso" is 0 or 6; read 56 (y) for the
   sense, marked repair.
 - L09 "cathgorica" - blocker: needs-physical-access; the signs give no e between h and g; one letter added in the
-  reading (marked repair); a clean scan would show whether the writer slipped or a group was missed.
-- Group 34 (g, "Giesen") - blocker: too-short; not glossed in the worked text of 25067 and 25069; its value rests on
-  the table order and the sense. The further glossed pages 25067_2 and 25069_1 may attest it and were not worked.
-- Group 93 (held-out, 25069) - blocker: too-short; one occurrence, not in the key; probably a further g homophone or
-  a slip for 33.
-- Held-out test - blocker: too-short; 10 words, gloss visible on the crops, the freeze rests on file order only; a
-  larger held-out set would need the unworked glossed pages 25067_2 and 25069_1.
-- Place and writer - blocker: needs-physical-access; the date line reads "Ilenstatt" (probably Ilbenstadt,
-  Wetterau), not Frankenthal as the catalogue has it, and the signature "Joh: Behr [?] von ..." is not read. The slug
-  `frankenthal1646` follows the catalogue; the reviewer agrees it should be raised or renamed (e.g. `ilbenstadt1646`).
+  reading (marked repair). The 4 August gloss *hallo* over *hllo* offers a parallel and the cause in 25071 remains uncertain.
+- 25069 disputed group in *recolegida* - blocker: illegible; 33 is favored on shape, with 93 a possible alternative.
+- Held-out test - blocker: too-short; the original sample was 10 words with the gloss visible. The later
+  targeted comparisons and additional number runs are reported separately.
 - The transcription against the photograph, by the integrating session - blocker: needs-physical-access; theses.cz
   gives scripts a JavaScript proof-of-work page and no browser tool was available; the contributor's blind review of 69
   groups stands alone.
@@ -175,7 +192,6 @@ Not part of this target: the writer's earlier table (25063, 25065) and the troop
   piccolomini1646 keys are other tables
 - [x] print: catalogue and sweep notes, Vlnas 2017, one web search (12 Nov 2026), the HistoCrypt paper opened; no
   edition found
-- [x] key-rebuild: every group of 25071 has a value; 34 and 56 from table order and context, not from a gloss
+- [x] key-rebuild: every group of 25071 has a value; December comparison attests 34 and 56 directly
 - [x] retry: every doubtful group retried on 3-4x crops by the solver and again blind by the reviewer (aquel,
-  desarmarse and oy stay doubtful and need a clean scan from SOA Zámrsk, not ordered); 25067_2 and 25069_1 would
-  attest 34 and enlarge the held-out test
+  desarmarse and oy stay doubtful and need a clean scan from SOA Zámrsk, not ordered); see the December gloss comparisons above

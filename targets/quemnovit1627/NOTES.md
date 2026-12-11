@@ -150,8 +150,13 @@ Rigsarkivet" (Zenodo, doi:10.5281/zenodo.24210516; version 2, doi:10.5281/zenodo
 - Not checked here: the rest of Prizmic's reading (Spalato as the place of the second letter, Bethlen Gabor, Peblis,
   Schultetus as commissary), his identification of H. with Christian Wilhelm of Brandenburg from Roe's Negotiations (1740)
   and the Calendar of State Papers Venice, and the preprint's other additions. They are his, in his preprint.
-- Reported on the issue by Brice Dudout (14 Nov 2026), no files sent, not checked: a key built independently on images
-  443 and 465 with 16 of 16 shared letter values equal to key_B, and the value z proposed for the one sign without a value.
+- Independent key by Brice Dudout (reported on the issue 14 Nov 2026; files in `independent-1111/`, PR #1785): key H2
+  built on images 443 right and 465 on 11 Nov 2026, before #450 was opened; 16 of 16 shared letter values equal to
+  key_B; z for the sign without a value. One held-out measurement on image 466 left, lines 1-17 (303 cipher letters):
+  character coverage 0.875 against a best of 200 shuffled-key controls of 0.548. Checked in the review of PR #1785
+  (11 Dec 2026): the SHA-256 of every shipped file matches its logged hash, and the port `mesure_B.py` reproduces the
+  run exactly. The hashes were logged locally only (no timestamp token), and the key and metric were tuned on the
+  construction pages, so this is a confirmation of key_B, not a blind test. It does not change the read share of image 443.
 - The read share of this letter does not change (70 of 103 units): no hole is filled by the correction.
 
 ## Remaining gaps
