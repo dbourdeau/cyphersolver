@@ -9313,3 +9313,33 @@ previous comparison to 1–27. The masks are
 `las?erent?esparahalers??era`. Remove spaces
 from the two phrases before scoring.
 [Castillo, letter of 26 May, opening](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2047.pdf#page=1)
+
+### Capacity, sale price and freight rates in July 1527
+
+Three Tenerife protocols from the year of Castillo's
+voyage distinguish the transactions by their wording.
+On 8 July Pero García sold the caravel *San Juan*,
+measured at 35 toneladas, for a single price of
+26,000 Tenerife maravedís. The abstract separates the
+capacity from the sum with the name and inventory of
+equipment, then introduces the price with *por precio
+de*. [Galván Alonso II, act 1519, L. 608 f. 451r](https://hdiecan.org/wp-content/uploads/tainacan-items/5/6274/GALVAN-1990-Protocolos-de-Bernardino-Justiniano-1526-1527-tomo-II.pdf#page=22)
+
+Two charters instead specify a freight rate per unit.
+On 18 July *La Concepción* agreed a rate of 440
+Portuguese maravedís per tonelada of wheat for Madeira
+and 540 for the specified mainland route. On 20 July
+*Santa María de Esperanza* charged per tonelada of
+barley and per quintal of pitch and cheese. The
+abstracts explicitly repeat the unit in the price
+clause. [Act 1567, L. 608 f. 478r](https://hdiecan.org/wp-content/uploads/tainacan-items/5/6274/GALVAN-1990-Protocolos-de-Bernardino-Justiniano-1526-1527-tomo-II.pdf#page=37)
+· [Act 1579, L. 608 f. 494v](https://hdiecan.org/wp-content/uploads/tainacan-items/5/6274/GALVAN-1990-Protocolos-de-Bernardino-Justiniano-1526-1527-tomo-II.pdf#page=45)
+
+Castillo's proposed wording gives a vessel capacity
+before the 520-peso amount. The comparable explicit
+rate formulas would need space for a repeated unit,
+while the three-sign cipher span supplies just
+`sor`. This supports understanding the amount as a
+lump sum introduced by editorial *por*. The Tenerife
+acts concern separate voyages and provide no evidence
+for Castillo's actual payment.
