@@ -6677,3 +6677,45 @@ later events in his case. They give no day of arrival in
 Santo Domingo or evidence linking his passage to Castillo.
 [PARES, joint archival record](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/124795)
 · [Vallejo García-Hevia, printed p. 163](https://www.boe.es/biblioteca_juridica/pdf/PUB-DH-2015-79_1.pdf#page=165)
+
+### Word holdouts for the office in the town report
+
+Exclude the crossing (137–277), the earlier governor title
+(356–365), and the whole town report (417–573). Remove one
+or two accepted word types at a time from the remaining
+evidence on each face. Across all 351 recto and 105 verso
+trials, the shortened *gobrnador* fits positions 550–558
+exactly. Its lead over the closest of *corregidor*,
+*capitán*, *regidor*, *alcalde*, *teniente*, *guarnición*,
+*defensa* and *guarda* is at least two edits.
+
+With one word withheld, the margin drops from three to
+two only when the recto loses *navío* or the verso loses
+*con*. In each case the value **n** is lost at the same
+position in the title. The test supports the office
+identification while leaving the omitted vowel and the
+choice between **b** and **v** at this site to the
+manuscript comparison and parallel usage.
+
+With `outside` and `signs` from the earlier governor-title
+check using the same exclusions:
+
+~~~python
+from collections import Counter
+from itertools import combinations
+
+for face in ("179r", "179v"):
+    source = [w for w in outside if w["status"] == "read"
+              and w["from"].startswith(face) and w["to"].startswith(face)]
+    types = sorted({normalize(w["reading"]) for w in source})
+    for size in (1, 2):
+        margins = Counter()
+        for omitted in combinations(types, size):
+            training = [w for w in source if normalize(w["reading"]) not in omitted]
+            mask, _ = pattern_at(signs, sign_evidence(signs, training), 550, 558)
+            assert distance(mask, "gobrnador") == 0
+            rivals = ("corregidor", "capitán", "regidor", "alcalde", "teniente",
+                      "guarnición", "defensa", "guarda")
+            margins[min(distance(mask, normalize(title)) for title in rivals)] += 1
+        print(face, size, margins)
+~~~

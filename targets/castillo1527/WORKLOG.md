@@ -210,3 +210,5 @@
 - 2026-12-12 — Separated the five Saavedra prisoners from the later Albítez group and checked the dates each primary account establishes for the reverse route.
 
 - 2026-12-12 — Located Salcedo’s December 1526 report of sending the five Saavedra prisoners and identified the joint archival file for Salcedo and Albítez.
+
+- 2026-12-12 — Held out single words and pairs for the shortened governor title. It remained exact on both faces and led other tested offices by at least two edits.
