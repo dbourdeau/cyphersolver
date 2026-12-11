@@ -462,3 +462,13 @@ letter to Wilhelm Ludwig also uses *landtäge* while
 discussing territorial government.
 
 [Johann to Wilhelm Ludwig, letter MXIX](https://www.dbnl.org/tekst/groe009arch07_01/groe009arch07_01_0132.php)
+
+The line after *gelegentheit* starts in clear script with
+probable *vor noth angesehen worden* (frame 4 x=1304–1533,
+y=948–970), then *und*. The looped descender near the end
+of *angesehen* and the tall medial stroke in *worden*
+help separate the words. The phrase supplies the predicate
+for *meine gegenwert bey dieser betrangten gelegentheit*,
+giving “my presence in these difficult circumstances was
+deemed necessary”. The writing between *landtagen* and
+*meine* is still uncertain.
