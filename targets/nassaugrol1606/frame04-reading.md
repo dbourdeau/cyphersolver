@@ -1183,11 +1183,15 @@ line break where clear *an* might connect to the run.
 
 One line below *kommen*, clear *zu* precedes nine
 cipher cells (frame 4 x=1316–1401, y=1405–1428).
-They fit *marchiren* (“march”) if the fourth is a
-bare lower-left corner for c. Its basal stroke is
-blurred on both sides of the short upright, so that
-shape is provisional. The rest of the run is
-consistent with *mar-* and *-hiren*. The military
+The opening lower-left corner (x=1319–1325,
+y=1406–1415) has a point inside its angle, with
+lighter pixels between it and the vertical stroke.
+This gives m. The run fits *marchiren* (“march”) if
+the fourth sign is a bare lower-left corner for c.
+The fourth has ink on both sides of its upright and
+no comparable interior point, so its outline remains
+provisional. The replay reads
+`ma{hr}{cmw}hi{hr}e{dnx}`. The military
 vocabulary in C 667 frame 47 also uses *marchiren*
 as a label, there for a whole-word sign. The
 postscript's subject and destination remain open.
