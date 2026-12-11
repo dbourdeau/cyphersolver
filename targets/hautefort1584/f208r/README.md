@@ -1,0 +1,43 @@
+# Lesdiguières’s answer to Alexandre
+
+Lesdiguières asks whether the king of Navarre is already a party to the undertaking and whether it could harm him or his supporters. Alexandre replies that nothing about it has yet been communicated to the king, who could join if he wished. He presents it as a way for their party to protect itself from persecution. Taken by surprise, Lesdiguières says that he cannot entertain anything without the king’s knowledge and consent. Alexandre stops there. Calignon tells Hautefort that Lesdiguières regretted speaking when he did, since he could have learned more, and that he sent word to the king of Navarre at once. [BnF Français 15568, view 216, right page](https://gallica.bnf.fr/ark:/12148/btv1b9063927n/f216.item) · [French](reading_fr.txt) · [English](reading_en.txt)
+
+Beck’s edition already described the exchange. The collation clarifies Alexandre’s answer, the reason the conversation stopped, and the speed and direction of the ensuing report. The first word *entendre* begins on f. 207v and the last word *avés* ends on f. 208v. The letter continues on that page with the advice given to Beauregard. [Earlier edition](../beck/reading.md) · [Alexandre’s offer](../f207v/README.md) · [Continuation of Beauregard’s report](../f208v/reading_fr.txt)
+
+## Where the wording can be checked
+
+| Lines | Signs or words | Consequence |
+|---|---|---|
+| 6–8 | *qu’il n’en avoit poinct encores esté rien comuniqué au [dict] Roy*, followed by 32 and *que s’il vouloit il en seroit* | Alexandre distinguishes the king’s ignorance so far from his option to join. The star gives *roy*. The second stroke of 32 looks like a small z. The proposed expansion *mais* also fits 208v.14 and 209v.5. [View 216](https://gallica.bnf.fr/ark:/12148/btv1b9063927n/f216.item) |
+| 11–13 | *plus garentir de la persecution dont il[z] estoient menacés. Tant* 33 *qu’il avoit à se resouldre particulierement* | The flagged diamond at the start of *garentir* gives g. The group 33 gives *est* in *tant est qu’il…*. On the facing page the same two figures followed by o-i-t give *estoit cavalier*. The overwritten sign in *estoient* is retained in the transcription. [Facing-page comparison](../f207v/lines.tsv) |
+| 16–19 | *ne pouvoit [ne] vouloit penser à chose qui ne fust du sceu et volonté d’icelui … le [dict] personaige s’arresta* | The second negative starts with an overwritten sign. The following e is clear. The ordinary r-shaped sign gives u/v in *pouvoit* on l. 16. The looped lambda gives rr in *s’arresta* on l. 19. Lesdiguières’s statement explains why Alexandre stopped. [Seven rr examples](../f207v/rr.tsv) |
+| 21–23 | *pource qu’il en eust bien aprins davantaige. Qu’il en dona incontinant advis au Roy de Navarre* | Six signs, `Z 5 X O z Q`, give *pource* letter by letter. Four more, `9 5 2 G`, give *dona*. The 2 also gives n in the facing page’s *doneroit*. The break between lines falls inside *in\|continant*. This is how quickly Lesdiguières reported the approach. [Facing page, *doneroit*](../f207v/lines.tsv) |
+
+The opening of l. 2 gives *que lhors*. These two words fit the existing key and a regional spelling of *lors*. A letter in the Gordes correspondence uses the same sequence. In the English, the person whom Alexandre presses to make up his mind is understood as Lesdiguières. [Projet Gordes, letter 651](https://www.projetgordes.fr/displayLettres%5B651%5D%5BlettresGordes%5D)
+
+## A sign following l
+
+On l. 12 a short descending sign curves back up on the right. It follows the sign for l in *il[z] estoient menacés*. A similar form occurs after *gentil* in *de plusieurs gentil[s]hommes* on 207r.24. A shorter rounded form in 207r.5 follows *qu’il* in the report of Ségur and Calignon’s German journey. All three are compatible with a plural s or z following l. Their repetition after the same letter leaves open whether it is a separate character or a form specific to that ending. [The threatened party on 208r](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n/f216/pct:47,54,16,6/1000,/0/default.jpg) · [Jewels on 207r](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n/f215/pct:59,37,33,7/1400,/0/default.jpg) · [Gentlemen on 207r](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n/f215/pct:59,81,33,7/1400,/0/default.jpg)
+
+On 207r.5 the tentative reading is *les [bagues] du roy de Navarre [qu’ilz] y […] portées*. The next diamond gives i/y. Two z-shaped signs before *portées* still lack an established reading. We leave the auxiliary open. The French and English mark the plural as conjectural. The later receipt from Bremen records the deposit of jewels. [Opening page](../f207r/README.md)
+
+## Captain Beauregard
+
+At ll. 24–26 the cipher describes Beauregard as a captain who had formerly been *mareschal de sa compaignie*. The narrator has been describing Lesdiguières. The translation retains *his company*. The account continues across the page boundary with the same information Villeroy had heard from Beauregard. The earlier references to Lesdiguières sending word and the later advice to Beauregard to do likewise are distinct acts. [View 216, lower right](https://gallica.bnf.fr/ark:/12148/btv1b9063927n/f216.item) · [Following verso](../f208v/reading_en.txt)
+
+The captain was probably **Esprit Michel, sieur de Beauregard**. A memoirist at Gap calls him his uncle and records his departure with M. de Servain in May 1583 on a mission for the duke of Savoy to the king of Navarre. The editor identifies the uncle by name and traces his service with Lesdiguières. He also records letters of ennoblement in May 1584. In his dispatch of 9 March 1584 Duplessis-Mornay says the captain had received 400 écus and the letter of nobility he had requested. These witnesses support the identification. On 15 June 1602 Lesdiguières himself wrote to the chancellor in support of Beauregard’s letters of nobility. In an October 1618 letter to the duke, Lesdiguières calls Beauregard his close friend and recalls the latter’s service in Piedmont. The precise earlier company office comes from Hautefort. [Memoir, §21, p. 65](https://archive.org/details/bulletindelasoc137unkngoog/page/65/mode/1up) · [Editor’s identification, pp. 52–53](https://archive.org/details/bulletindelasoc137unkngoog/page/52/mode/1up) · [Duplessis’s dispatch of 9 March](https://www.e-rara.ch/download/pdf/7613870.pdf) · [Letter of 1602, pp. 415–416](https://gallica.bnf.fr/ark:/12148/bpt6k954918/f487.item) · [Letter of 1618, p. 217](https://gallica.bnf.fr/ark:/12148/bpt6k95492m/f220.item)
+
+Charlotte Arbaleste, Duplessis-Mornay’s wife, records Beauregard personally reporting Savoyard activity to the king of Navarre. Duplessis’s own letter of 20 February 1584 says that Beauregard had first approached Châtillon, who brought him to Navarre in Béarn. Duplessis then brought him before Henri III, using the name *de la Roche* to protect his identity. These accounts from the same household help trace the report through the two courts. The May 1583 journey was an earlier mission. [Arbaleste’s memoir, p. 147](https://fr.wikisource.org/wiki/Page:Madame_de_Mornay_-_Memoires_-_tome_1.djvu/162) · [Duplessis, p. 562](https://www.e-rara.ch/download/pdf/7613871.pdf#page=4)
+
+## Reproduce the reading
+
+The first command reproduces decryption.tsv using Dudout’s unchanged key. The second shows proposed values in brackets. In lines.tsv the signs follow the physical breaks. The edited words are assigned to one line each for readability.
+
+```sh
+python targets/hautefort1584/f209v/replay.py --folio f208r
+python targets/hautefort1584/f209v/replay.py --folio f208r --proposed
+```
+
+Earlier work by Brice Dudout with Claude Fable (sign rows and second-hand key), Larry Beck with ChatGPT (independent rows and bilingual reading) and impossiblebearclaw (code comparisons). Present collation, historical work and translation by minimumnz with OpenAI Codex. Two AI readers separately transcribed the upper and lower halves of the page before comparing their rows with the earlier transcriptions. Source gallica.bnf.fr / Bibliothèque nationale de France.
+
+An independent AI reviewer compared the French and English to all 26 manuscript lines and assigned grade B. Of 191 word positions, 177 (92.7%) are unmarked and 14 are conjectural. The French sentence checker rates 11 of 17 segments clean (0.647, marginal). The two words that cross page boundaries each count once in this page’s report.
