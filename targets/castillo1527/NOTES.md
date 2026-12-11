@@ -1273,3 +1273,49 @@ for witnesses in (
     print(pattern, counts)
     print([distance(pattern[:i] + pattern[i + 1:], "quinze") for i in range(len(pattern))])
 ~~~
+
+The preceding sign at 190 has no second occurrence in
+the reviewed transcription. There is also no accepted
+*z* in the word alignment to use as a graphic control.
+A local spelling check fixes the unresolved second sign
+to *u* for the proposed *quin-* and ranks every letter
+for 190, once retaining the following *a* and once
+omitting it. It uses five-letter windows without spaces.
+
+| Model | Highest score with the *a* | Highest score without the *a* | Scores without the *a*, *c* / *z* |
+| --- | --- | --- | --- |
+| Project Golden Age | *e* (−31.304) | *i* (−25.303) | −28.053 / −49.845 |
+| Corrected regional Spanish | *t* (−27.618) | *t* (−28.317) | −31.114 / −30.705 |
+
+Within the shorter form, the models disagree on whether
+*c* or *z* makes the more probable sequence. Neither
+ranks its preferred spelling of fifteen first locally.
+The top choices can reflect familiar fragments in other
+constructions, such as *quinta* in the regional model.
+The table compares letters within each fixed-length
+condition. The shorter strings contain fewer scored
+windows, so their raw scores do not determine whether
+to omit the *a*.
+
+From the repository root, prepare the corrected regional
+text as in [the regional comparison](regional_trial.md#reproduce)
+and pass its path to the following code as the first argument.
+Use Python with NumPy installed.
+
+~~~python
+import sys
+from pathlib import Path
+
+from lang import lm
+
+text = Path(sys.argv[1]).read_text(encoding="utf-8")
+models = (
+    lm.load("es-golden-age-nospace", order=5),
+    lm.DenseLM.build(lm.norm(text, "early", False), 5, lm.alphabet("early", False)),
+)
+for model in models:
+    for suffix in ("aetoneladas", "etoneladas"):
+        scores = {letter: model.score(f"quin{letter}{suffix}") for letter in model.alpha}
+        top = max(scores, key=scores.get)
+        print(suffix, top, scores[top], scores["c"], scores["z"])
+~~~
