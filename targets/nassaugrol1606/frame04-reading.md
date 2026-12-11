@@ -1036,11 +1036,22 @@ a direction to continue handling all other affairs
 the will into deliberation on the writer's arrival.
 A comma-like stroke after *besorgen* separates that
 instruction from clear *und da* and the words leading
-into *etwas extraordinari*. The two short handwritten
+into *etwas [?extraordinaris]*. The two short handwritten
 words between *da* and *etwas* (x=1548–1619, y=1203–1222)
 could read *über das* (“in addition”). The initial of
 the first word is uncertain, so the conditional clause
 remains tentative.
+
+The cipher run after *etwas* has fourteen cells. The sixth
+(frame 4 x=1722–1731, y=1217–1224) is a box with a dark
+central point, giving o. The last two cells (x=1789–1805,
+y=1221–1229) are both lower-right corners. The final one
+has darker ink inside the angle and is separated from the
+following handwriting by a wide gap. The run therefore
+includes an ending `i{is}`, consistent with *-is*. The final
+point touches the upright, so s remains provisional.
+The replay gives `e{dnx}{akt}raordi{dnx}ari{is}`. A loose sheet
+covers this run in frame 3.
 
 Immediately after *ohn mein* and the probable cipher
 word *vorwissen*, frame 4 x=1531–1664, y=1235–1267
