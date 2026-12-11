@@ -3215,3 +3215,47 @@ treatment of the extra **3** remains conjectural.
 Replay from the target directory with the previous
 capacity procedure, starting the mask at 177 and
 ending it at 201. To omit 191, use `mask[:14] + mask[15:]`.
+
+### Who took the vessel
+
+With the full freight and charter passage at 137–231
+withheld, the accepted words elsewhere on the verso
+give `tomamosel?actoreioun` at 159–178. The remaining
+recto gives `to?a?osel?actoreioun`. Both support
+*tomamos el factor e io un* at zero edits, including
+the plural verb and the conjunction e. Changing the
+conjunction to *y* costs one edit on either face.
+Putting the writer first costs six, and replacing
+the plural verb with *tomó* costs three. Inserting
+*fletamos* as the verb costs three on the recto and
+four on the verso.
+
+The missing letter is the initial of *factor*, the
+only **f** assignment counted as read. This is where
+the retrospective memorial helps directly. It
+identifies the two travellers as the treasurer and
+the factor Domingo de Ibarra, consistent with the
+cipher's coordinated subject. A role and a person
+are recoverable from the two sources together.
+That comparison supplies no independent use of the
+same cipher sign for **f**.
+[Castillo's memorial, fol. 191](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2068.pdf#page=1)
+
+Replay from the target directory.
+
+~~~python
+from capacity_check import distance, normalize, pattern_at, sign_evidence
+from replay import rows
+
+groups = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+for face in ("179r", "179v"):
+    words = [w for w in rows("word_alignment.tsv")
+             if w["from"].startswith(face) and w["to"].startswith(face)
+             and (int(w["last"]) < 137 or int(w["first"]) > 231)]
+    pattern, counts = pattern_at(groups, sign_evidence(groups, words), 159, 178)
+    print(face, pattern, counts)
+    for text in ("tomamos el factor e yo un", "tomamos el factor y yo un",
+                 "tomamos yo e el factor un", "tomó el factor e yo un",
+                 "fletamos el factor e yo un"):
+        print(text, distance(pattern, normalize(text.replace(" ", ""))))
+~~~
