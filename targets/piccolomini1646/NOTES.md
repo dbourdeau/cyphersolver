@@ -8,8 +8,8 @@ below. No human palaeographer has checked the text. An independent AI language-m
 review lowered both letters to "decoded, not read" (see "Reading review").
 
 Status: read in part (maintainer review of PR #1698, 10 Dec 2026). minimumnz's second reading (OpenAI Codex, December 2026;
-`second-reading/`) gives a new sign copy of both letters and readings that build sentences: after [three consonants were checked against the signed letter](second-reading/24874.md#three-consonants-in-the-request-for-a-report), 24874 has 99 of 111 words sure,
-24876 41 of 48 (0.881 over both; word measure on `second-reading/lettura-*.txt`, clear abbreviations left out). The holes
+`second-reading/`) gives a new sign copy of both letters and readings that build sentences: after [three consonants were checked against the signed letter](second-reading/24874.md#three-consonants-in-the-request-for-a-report), 24874 has 101 of 111 words sure,
+24876 41 of 48 (0.893 over both; word measure on `second-reading/lettura-*.txt`, clear abbreviations left out). The holes
 are blocked by the resolution of the only images (Vlnas's photographs of a microfilm screen). The November edition below,
 with its "decoded, not read" review, is kept as the first pass; its counts are superseded. 24873 (with 24873_1, 24873_2) is
 the key source and a control, not claimed.
