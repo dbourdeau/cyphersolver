@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Obreg&oacute;n to Serrano, cipher telegram from Celaya (14 November 1923)</title>
+<meta name="description" content="A cipher telegram of President &Aacute;lvaro Obreg&oacute;n from Celaya to War Minister Francisco R. Serrano, 14 November 1923, in a one-for-one letter substitution sent in five-letter groups. The key was recovered from the ciphertext alone, and all 26 cipher words read as one Spanish sentence about General Cruz and Durango.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+<div class="cipherstrip"><span>Djkzt nczjk jackf vksjk jgcsq atcpf jyqjh jpjkv</span><span>permi tomer ecord arler esolu ciond equeg enera</span><span>j e &middot; k r &middot; z m &middot; t i &middot; n t &middot; c o &middot; v a &middot; p n</span></div>
+<p class="kicker">Celaya &rarr; Mexico City &middot; one-for-one letter substitution in five-letter groups &middot; 14 November 1923 &middot; key recovered from the ciphertext alone</p>
+<h1>Obreg&oacute;n to Serrano, cipher telegram from Celaya, 14 November 1923</h1>
+<p class="sub">A telegram of the Mexican president to his war minister, kept in three copies, in a simple letter substitution: the key came from the ciphertext alone and the 26 words read as one Spanish sentence.</p>
+<p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from the ciphertext alone &middot; 26 of 26 cipher words</span></p>
+<dl>
+<dt>The telegram</dt><dd>President &Aacute;lvaro Obreg&oacute;n, at Celaya, Guanajuato, to General Francisco R. Serrano, Secretary of War and Marine, in Mexico City, 14 November 1923. The service reference is S.P. K.601.</dd>
+<dt>Where</dt><dd>FAPECFT, Archivo Fernando Torreblanca, Telegramas, inventory 786 (5), fols. 241&ndash;243, University of New Mexico item 6699 (PDF pp. 43&ndash;45): the original, a carbon minute and a second original, one typing. Catalogue 5510. No DECODE record was located in the catalogue check of 8 December 2026.</dd>
+<dt>The cipher</dt><dd>One cipher letter for one plain letter, written in 28 groups of five letters (the last has four): 139 letters in all, 20 different letters of the 26 in use.</dd>
+<dt>How it was deciphered</dt><dd>The key was fitted by a solver to the first 105 letters (21 groups), under a Spanish letter model. It then read the last 34 letters, held back until the key was frozen, with one new letter. The site's validation (<code>docs/_validate.py</code>) passes; the official holdout measure reads NOT VALIDATED (section 03).</dd>
+<dt>What it says</dt><dd>Obreg&oacute;n reminds Serrano of the resolution that General Cruz should not go to Durango, because of incidents with the state government during his last stay there.</dd>
+<dt>Still open</dt><dd>Nothing in the text. The official holdout measure does not validate the key on its own, no person has compared the transcription with the scan, and it is not stated which key this cipher is (see section 04).</dd>
+<dt>Credit</dt><dd>impossiblebearclaw, working with Gemini agents (PR #1854): transcription and key recovery; the reading follows from the key.</dd>
+</dl>
+</div>
+
+<h2 id="the-telegram"><span class="num">01</span> The telegram and its cipher</h2>
+<p>The telegram is headed <i>Celaya, Gto. 14 Nov. 1923</i> and addressed to <i>Gral. F. R. Serrano, Srio. de Guerra y Marina, M&eacute;xico, D.F.</i> After the reference <i>S.P. K.601</i> comes the cipher, then the clear closing <i>Afectuosamente</i> and the signature <i>Presidente Rep&uacute;blica, Alvaro Obreg&oacute;n</i>. A clerk's note at the foot of all three copies reads <i>Nota:.-Repetida en clave de Saenz porque no supieron descifrarla en -Do-</i> ("Repeated in S&aacute;enz's key because they could not decipher it in -Do-"). The meaning of <i>-Do-</i> is not explained in the sources.</p>
+<p>The three leaves are one typing: fol. 241 is stamped <i>ORIGINAL</i> with the presidential seal, fol. 242 is a <i>MINUTA</i> without the seal, and fol. 243 is a second <i>ORIGINAL</i>. The cipher on all three has the same 28 groups; a solidly struck-out five-letter typing error between <code>xtjkp</code> and <code>cfjsz</code> is on all three and left out. The transcription of the three copies agrees in all 139 letters.</p>
+<p>The cipher is a one-for-one substitution of the 26 letters, with no nulls, homophones, nomenclator or word division. 20 cipher letters occur in the text; the dossier of 48 PDF pages holds no clear copy of the telegram and no other five-letter cipher telegram.</p>
+<p>Background about the time (the De la Huerta rebellion began in December 1923; who Cruz and Serrano were) comes from NOTES.md without a cited source and was not checked here.</p>
+
+<h2 id="the-reading"><span class="num">02</span> The reading</h2>
+<table>
+<tr><th>Spanish (decoded, with accents and capitals supplied)</th><th>English</th></tr>
+<tr><td lang="es">Perm&iacute;tome recordarle resoluci&oacute;n de que General Cruz no vaya a Durango por incidentes que durante su &uacute;ltima estancia en aquel Estado surgieron con Gobierno del mismo.</td><td>I take the liberty of reminding you of the resolution that General Cruz not go to Durango on account of incidents that arose, during his last stay in that State, with the Government of the same.</td></tr>
+</table>
+<p>The decoded letters run on without spaces (<code>permitomerecordarle&hellip;</code>); the word division is the reader's. All 26 words come out of the key without a repair, a slip or a gap: the replay in <code>replay.tsv</code> finds 26 of 26 words and 139 of 139 letters equal to the key's output.</p>
+<p>One sign needed a close look: the first letter of group 22, <code>jgnvf</code> (the <i>E</i> of <i>Estado</i>), is heavily overstruck on all three copies. It was read as <code>j</code> on a 12-times enlargement of fol. 241, and the decode confirms it.</p>
+
+<h2 id="how-sure"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li><strong>The split.</strong> The letters were divided before any solving: groups 1&ndash;21 (105 letters, 19 different letters) as training, groups 22&ndash;28 (34 letters) as holdout. Two freezes were timestamped (RFC 3161) before the holdout was decoded: the split of the files, and the training key. The solver was a simulated-annealing and 2-opt search under a modern Spanish letter model; it fitted all 19 training letters in its first pass, 105 of 105 letters as Spanish. The holdout then read <i>estado surgieron con gobierno del mismo</i>. Only one letter, <code>x</code> = b in <i>gobierno</i>, occurs in the holdout alone, so the 20-letter key is not wholly from the training part.</li>
+<li><strong>The official holdout measure does not validate it.</strong> The first run of <code>tools/holdout/measure.py</code> (v1) scored 0 for the real key and every control because of a parameter typo in the protocol. The corrected protocol (v2, made after v1 was seen) gave the real key 0.5152 against a control mean of 0.1012 (z +4.02, 10 of 9,999 controls at or above it), but the best control scored 0.5455. Its verdict is <b>NOT VALIDATED</b>: 34 letters are too short for the word-based metric.</li>
+<li><strong>Other tests.</strong> A separate 9,999-control test on the same frozen key and holdout, scored with a Spanish letter model, gives &minus;1.6236 for the real key against a control mean of &minus;5.9506 (z +5.36, none of 9,999 controls as good). The site's own validation (<code>docs/_validate.py</code>, 139 letters, 20 types) gives &minus;1.991 for the reading, against &minus;7.300 for random keys (z 7.0) and &minus;3.791 for keys fitted to shuffled text (z 15.8): <b>pass</b>. Its negative control comes out underdetermined (z 0.1). The strongest evidence is simpler: a complete, grammatical Spanish sentence with no slip.</li>
+<li><strong>The transcription.</strong> It is the product of two passes by AI agents from the University of New Mexico images (300 DPI), compared across the three copies; no person has recorded checking the transcription against the scan, and a review by an AI agent compared the three cipher lines of fol. 241 with the transcription and found them in agreement. No image of the telegram is shown on this page because the item page was not checked for reuse terms here (section 05).</li>
+<li><strong>Earlier readings.</strong> None found: the catalogue vetting of 8 December 2026 and the full-dossier check found no decipherment of this telegram, and the key was recovered without any outside decipherment or key.</li>
+</ul>
+
+<h2 id="what-remains-open"><span class="num">04</span> What remains open</h2>
+<ul>
+<li><strong>Which key this is.</strong> The clerk's note says the message was repeated in S&aacute;enz's key because it could not be deciphered in the first channel. The sources do not say whether the cipher on these three leaves is the first attempt or the repeat. If other telegrams of the dossier are in the same key, they would belong with this page; none has been looked at here.</li>
+<li>No person has checked the transcription against the scan, and the holdout part is only 34 letters.</li>
+<li>The meaning of <i>-Do-</i> in the clerk's note, and who General Cruz was, are not stated in the sources.</li>
+</ul>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li>FAPECFT (Fideicomiso Archivos Plutarco El&iacute;as Calles y Fernando Torreblanca), Archivo Fernando Torreblanca, Telegramas, inventory 786 (5), fols. 241&ndash;243; University of New Mexico Digital Repository, <a href="https://econtent.unm.edu/digital/collection/fapecft/id/6699">item 6699</a> and the <a href="https://econtent.unm.edu/digital/api/collection/fapecft/id/6699/download#page=43">facsimile PDF, p. 43</a>. The item page was not checked for reuse terms here; no crop is published.</li>
+<li>impossiblebearclaw, transcription, key, holdout files and reading, <a href="https://github.com/dbourdeau/cyphersolver/pull/1854">PR #1854</a>.</li>
+</ul>
+<p class="muted">Transcription, key, decryption, reading, translation, replay, holdout freezes and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/obregon1923">targets/obregon1923/</a> in the repository.</p>
+</main>
+<!-- site:footer -->
+</body></html>

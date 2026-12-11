@@ -14,6 +14,46 @@
    ],
    "rows": [
     {
+     "target": "**Miklós Bethlen (Teremi) → László Gyulafi**, enclosure in a letter of 13 Aug 1667 in a number-for-letter substitution of 20 numbers, MNL OL P 659, 29. csomó, no. 740; ed. Jankovics, Bethlen Miklós levelei I, no. 70, p. 186 (Láng C.BethM.03; catalogue 2238, class C, removed; contributed by Craig Vander Galien, PR #1872)",
+     "date": "13 Aug 1667",
+     "landed": "11 Dec 2026",
+     "extent": "complete (21 of 22 words, 95.5%; 135 numbers)",
+     "result": "**Key recovered from the ciphertext alone**: a number-for-letter key fitted to the first four printed rows (89 numbers) against a five-gram letter model of 384 other letters of the edition, then tested on rows 5-7 (46 numbers): -1.899 per letter, none of 2,000 permuted keys as good, five fits on shuffled figures -5.275 to -4.333; a maintainer rerun gave -1.904. 19 assignments fixed by the fit; 41 = h chosen on the sense (h, x and y tie on the fit). Baló László has come back from the Grand Vizier, the matter was received with joy but its execution is put off, a fuller account will follow. Open: acceptaltaltaltatot (tal written three times); the autograph not seen; the original key table unknown.",
+     "where": "[`targets/bethlen1667/`](targets/bethlen1667/) · [write-up](https://cyphersolver.com/bethlen1667.html)"
+    },
+    {
+     "target": "**Clément → Aimée Turel at Le Versoud par Domène (Isère)**, picture postcard with a message in ten substitute signs among clear letters, published in Cartafana Canard no. 36 (Feb 2007), p. 13, left card, supplied by Pierre Vanzeveren (catalogue 7269, class C, removed; contributed by Craig Vander Galien, PR #1871; not on DECODE)",
+     "date": "undated (about 1904 or later)",
+     "landed": "11 Dec 2026",
+     "extent": "complete (66 of 68 cipher words)",
+     "result": "**Key recovered from the ciphertext alone**: ten signs (0 s, 1 n, 2 i, 3 t, 4 u, 5 p, 6 e, 8 c, 9 a, R r) with every other letter in clear. A guessed opening (Ma bien-aimée ... de vive voix) gave the first key; it read 43 of 45 words of the rest; the opening alone built that key; a second AI reader (Claude) transcribed the signs independently, and a French letter-model search (Hugo, Gutenberg 17489/17493) on the rest and the margin of the first transcription, without the opening, returned the same key from all 200 random starts. Statistical test pass (z 7.7 against random keys, 26.7 against a refit on shuffled ciphertext). 66 of 68 words read (97.1%): Clément will soon speak to Aimée in person and sends her a wagonful of kisses. Not a frozen held-out test. Open: the capital before Rien and one sign of the place name (probably Orelle).",
+     "where": "[`targets/turel7269/`](targets/turel7269/) · [write-up](https://cyphersolver.com/turel7269.html)"
+    },
+    {
+     "target": "**\"Fliege\" → Else Landmann (local delivery, probably Glauchau)**, cipher postcard of 13 June 1913, Tobias Schrödel collection, HCPortal cryptogram 929 (CPC 36), DECODE 3136 (catalogue 5458, class C, removed; contributed by Craig Vander Galien)",
+     "date": "13 Jun 1913",
+     "landed": "11 Dec 2026",
+     "extent": "complete (99 of 100 cipher words)",
+     "result": "**Key recovered from the ciphertext alone** by Craig Vander Galien with AI tools (Eugen Antal's parallel reading is a prior solution found afterwards: see below): each of the digits 0-9 stands for one to three consonants (0 l z tz, 1 d t, 2 n, 3 m w, 4 r, 5 s ß sch, 6 b p, 7 f v, 8 h ch, 9 g k), vowels and j in clear, fitted to the card's repeated groups and German vocabulary. 99 of the 100 groups re-encode from the proposed spellings (the one misfit is the literal spelling Sonntach); 20 positions have documented alternative words and are fixed in context, so the key is ambiguous and the fit is not an independent test. A second image transcription compared the disputed signs. A thank-you note from \"Fliege\" to Else: the full table at the König-Georg-Stift, a basket to be fetched, home on Sunday evening, coffee at four on the sixteenth. Open: the expansion of the initials s. g. w. is conjectural; the writer is unidentified. A second, complete reading of the same card by Eugen Antal with OpenAI GPT is entry 2057 in the HCPortal AI Decipherment Register (submitted 10 Dec 2026, report PDF); found on 11 Dec after this reading was made and not used; same-day order not established; the two differ at Sonntag (Antal reads the loop as g). HCPortal's record status Solved fits it (an inference); Schrödel's HistoCrypt 2021 paper is a survey that does not mention this card.",
+     "where": "[`targets/landmann1913/`](targets/landmann1913/) · [write-up](https://cyphersolver.com/landmann1913.html)"
+    },
+    {
+     "target": "**Diego Portales (Santiago) → Ventura Lavalle, Chile's envoy in Ecuador**, letter with cipher on pages 1–6 of 7, Archivo y Biblioteca Histórica de la Armada de Chile, item 23653; catalogue item 7097, class C; contributed by Craig Vander Galien, issue #1793 and PR #1825",
+     "date": "27 Dec 1836",
+     "landed": "10 Dec 2026",
+     "extent": "complete (527 of 541 cipher words, 97.4%; 14 words need a one-letter repair)",
+     "result": "**Key recovered from the ciphertext alone**: a one-for-one substitution (26 signs, joined ll = h, g = ll) fitted by annealing to pages 1–3 only (1,855 letters, all 96 restarts agree), frozen, then applied to pages 4–6: 147 of 173 independently transcribed words exact with the frozen key, 165 with the manuscript's own signs. Both a 2001 history and the 2007 *Epistolario* (ed. Carmen Fariña Vicuña, no. 573) print the letter; found after the first reading, they served three word choices, and 52 places are collated. Portales on Ecuador's alliance terms, Santa Cruz's offers and neutrality. Open: 14 one-letter repairs, 7 doubtful signs; printed pages seen only as snippets.",
+     "where": "[`targets/portales1836/`](targets/portales1836/) · [write-up](https://cyphersolver.com/portales1836.html)"
+    },
+    {
+     "target": "**Álvaro Obregón (Celaya) → Francisco R. Serrano (Mexico City)**, cipher telegram S.P. K.601 in three copies (original, minute, second original), FAPECFT, Archivo Fernando Torreblanca, Telegramas, inv. 786 (5), fols. 241–243, UNM item 6699, PDF pp. 43–45; catalogue item 5510, class B; contributed by impossiblebearclaw, PR #1854",
+     "date": "14 Nov 1923",
+     "landed": "11 Dec 2026",
+     "extent": "complete (26 of 26 cipher words, 139 of 139 letters)",
+     "result": "**Key recovered from the ciphertext alone**: a one-for-one 20-letter substitution (28 groups of five), 19 letters fitted by annealing to the first 105 letters and frozen (RFC 3161), the last 34 decoded to *estado surgieron con gobierno del mismo* with one new letter (x = b). One Spanish sentence: Obregón reminds Serrano of the resolution that General Cruz not go to Durango because of incidents with the state government. The official holdout measure.py verdict is NOT VALIDATED (34 letters too short; best control above the real score); docs/_validate.py passes (z 7.0 and 15.8). Open: which key this is (the clerk's note speaks of a repeat in Sáenz's key), no person has checked the transcription against the scan.",
+     "where": "[`targets/obregon1923/`](targets/obregon1923/) · [write-up](https://cyphersolver.com/obregon1923.html)"
+    },
+    {
      "target": "**Unidentified writer (Great Barrington, Massachusetts) → Samuel J. Briggs (Canaan, Connecticut)**, cipher message on a picture postcard of the Gardner House, South Egremont, Tobias Schrödel collection, HCPortal cryptogram 1092 (catalogue 5317, C, removed; contributed by Youngwoo Yoon, issue #1737; not on DECODE)",
      "date": "12 Aug 1905",
      "landed": "10 Dec 2026",
@@ -1651,6 +1691,14 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "**Itō Miyoji (secretary-general) → Itō Hirobumi (Prime Minister)**, two cipher telegrams, National Diet Library, Itō Hirobumi Papers (1), Documents 344-5 (PID 11031780) and 344-7 (PID 11031782) (catalogue 4651 and 4637, class C, removed; contributed by Craig Vander Galien)",
+     "date": "20 Nov 1894; 14 Feb 1895",
+     "landed": "11 Dec 2026",
+     "extent": "complete (151 and 97 kana, both messages)",
+     "result": "**Key recovered based on adjacent plaintext**: a reciprocal kana table rebuilt from the clear and cipher copies of Sameshima's telegram of 23 Aug 1896 in the same folder (344-14, 344-15; 43 entries from 39 cipher kana by reciprocity), with two entries (フ and ミ) fixed from the telegrams themselves, then applied to both Miyoji telegrams. Both read as continuous Japanese (an AI transcription, an independent second transcription, a model review; segment audit 26 of 30 and 17 of 21 admitted unqualified). 4651: Miyoji asks the prime minister to press the Army Ministry to submit a draft ordinance on civil-administration costs; 4637: he asks whether his opinion on the occupied-territory ordinance is acceptable and for an answer, because Lieutenant General Kawakami asked for the prime minister's view. Open: the characters of the surname Manabe, supplied honorific voicing; the table was not compared with Sasaki's or Tomokiyo's Table 13.",
+     "where": "[`targets/ito1894/`](targets/ito1894/) · [write-up](https://cyphersolver.com/ito1894.html)"
+    },
     {
      "target": "**Johann Jakob Kurtz von Senftenau (Constantinople) → Ferdinand II and → Hans Caspar von Stadion**, two letters with cipher passages in Kurtz's homophonic main cipher, HHStA Wien, Staatenabteilungen, Türkei I, Kt. 109, Kv. 1, fol. 166r–169v and Kv. 2, fol. 151r–152v (Hungaricana regests 59078, 59133; QhoD o:kuse.l.hbg.16231223a, o:kuse.l.hbg.16240427); part of catalogue item 1227, class A; contributed by Andreas Jäger, issue #1498",
      "date": "23 Dec 1623; 27 Apr 1624",
@@ -3874,6 +3922,14 @@
    ],
    "rows": [
     {
+     "target": "**\"Pepouš\" (sender not otherwise identified) → Anna Tichá, teacher at Žirovnice near Počátky**, picture postcard pc_hcp_245, HCPortal cryptographic postcard collection, record 1564 (catalogue 5462, class B, removed; contributed by Craig Vander Galien, PR #1863; not on DECODE)",
+     "date": "28 Feb 1903",
+     "landed": "11 Dec 2026",
+     "extent": "complete (78 of 79 cipher words)",
+     "result": "**Deciphered with a published key**: Eugen Antal's table of 21 ordinary sign values for HCPortal card 460 (19 Oct 2026), with CH for a marked r, applied by Craig Vander Galien (with Google Gemini and OpenAI Codex) to an AI transcription of the HCPortal image; an independent transcription matched 73 of 79 words, 78 of 79 after the disputed signs were checked on the image. A Czech love note signed Pepouš: asks Anička to write, hopes their souls will go through life in the harmony of the two musicians pictured, and quotes the song \"Andulko, mé dítě\" (Erben 1864, no. 227). HCPortal had it as not solved; Maxim Egorov's Cipher Atelier had made a glyph-feature study of its first four groups (13 Oct 2026; no reading, no key values); no public reading found in the HCPortal AI register (2,055 rows), a private one is possible. Open: one word (masim for naším); sender and dispatch office.",
+     "where": "[`targets/ticha1903/`](targets/ticha1903/) · [write-up](https://cyphersolver.com/ticha1903.html)"
+    },
+    {
      "target": "**Partyet, French consul at Cadiz → Conseil de Marine**, Archives nationales AE/B/I/226 fols. 92v-93 (catalogue 541; contributed by Brice Dudout)",
      "date": "7 Apr 1721",
      "landed": "28 Oct 2026",
@@ -5184,6 +5240,14 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "**Bourdeaux (Berlin) → the Dutch Foreign Ministry (The Hague)**, cipher dispatches 57 and 94 of 19 Jul 1806 and 7 Nov 1807, each with a French clear copy filed inside it, Nationaal Archief 2.01.08 inv. 260, scans 0037-0042 and 0540-0543 (part of lead 7049; contributed by Craig Vander Galien, PR #1882, with Brice Dudout's survey, issue #1519)",
+     "date": "19 Jul 1806; 7 Nov 1807",
+     "landed": "11 Dec 2026",
+     "extent": "complete (both French bodies, 542 and 326 words; 776 and 474 cipher groups not read by a key)",
+     "result": "**Read from the existing decipherment, the ministry's contemporary clear copies**: each copy has the serial, place and date of the cipher around it (N° 57, Berlin 19 Jul 1806, docket 25 Jul; No 94, Berlin 7 Nov 1807), the cipher resumes after it and closes beside Bourdeaux's signature, and the ministry's register (inv. 46) confirms dispatch 57. No. 57: Haugwitz tells Bourdeaux in confidence that Prussia is disposed to recognize Louis Bonaparte as king of Holland and awaits a friendly overture from France. No. 94: what Prussia still owes Napoleon (64 million, four years at 15 million) and the cost of the garrisons. Dudout's partial St Petersburg table of 1808, applied unchanged, reads only isolated groups: 0.8302 (106 of 542 words) and 0.8065 (62 of 326), under the 0.85 threshold. Open: the Berlin key of 1806-07 and the volume's other 74 or so pages.",
+     "where": "[`targets/bourdeaux1806/`](targets/bourdeaux1806/) · [write-up](https://cyphersolver.com/bourdeaux1806.html)"
+    },
     {
      "target": "**Unsigned memorandum (\"Pronota\") for the envoy of Landgrave Johann of Hesse-Braubach**, on Georg II of Hesse-Darmstadt's conditions for a mustering place, Hessisches Staatsarchiv Darmstadt, D 4 Nr. 115/5, images 12-13; clear copy E 8 A Nr. 212/2, images 3-9 (catalogue 1635, C, removed; contributed by Craig Vander Galien, issue #1792)",
      "date": "1644",

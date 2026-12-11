@@ -126,9 +126,10 @@
    "kind": "reading",
    "what": "Reconciled the signs, marked fourteen defective spellings, and collated 52 places with the available printed snippets.",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-11", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 2736 tokens, 26 types, es-modern order 4: reading -2.114 per letter; random keys -7.878 (z 7.8); key annealed onto shuffled ciphertext best -4.576 (mean -4.654, z 39.7); annealer on the real text -2.114. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-11", "model": "es-modern", "file": "validation.tsv", "tokens": 2736, "types": 26, "tokens_per_type": 105.23, "score": -2.114, "nulls": {"random keys": {"n": 200, "mean": -7.878, "sd": 0.736, "max": -5.592, "z": 7.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.654, "sd": 0.064, "max": -4.576, "z": 39.7, "p": 0.1429}}, "power": -2.114, "verdict": "pass", "notes": "claimed per-occurrence score -2.114; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.114"}, 
   "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
@@ -144,10 +145,7 @@
   "fraction_read_method": "measured",
   "fraction_read_source": "words.tsv: 520 of 541 exact without a doubtful sign. Seven further words have an exact spelling with a doubtful sign; fourteen need an editorial repair.",
   "fraction_read": 0.961183,
-  "verification": [
-   "matched control",
-   "key confirms"
-  ],
+  "verification": ["matched control", "key confirms", "statistical test"],
   "provenance": "contributed",
   "credits": [
    {

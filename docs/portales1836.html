@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portales to Lavalle (Santiago, 27 December 1836)</title>
+<meta name="description" content="A letter of Diego Portales to Chile's envoy in Ecuador, Ventura Lavalle, 27 December 1836, with most of its text in a one-for-one letter substitution. The key was recovered from the ciphertext alone before two printed versions were found; 527 of 541 cipher words read, 14 need a one-letter repair, and the printed texts differ from the manuscript in places.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+<div class="cipherstrip"><span>arfdyasm &middot; zkfkosxr</span><span>conducta &middot; ministro</span><span>m a &middot; c e &middot; e l &middot; d d &middot; f n &middot; r o &middot; k i &middot; ll h</span></div>
+<p class="kicker">Santiago &rarr; Ecuador &middot; one-for-one letter substitution among clear passages &middot; 27 December 1836 &middot; key recovered from the ciphertext alone, printed versions found later</p>
+<h1>Portales to Lavalle, Santiago, 27 December 1836</h1>
+<p class="sub">A letter on an alliance with Ecuador against Santa Cruz, mostly enciphered: a single alphabet read it, and two printed editions later turned out to carry the same letter.</p>
+<p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from the ciphertext alone &middot; 527 of 541 cipher words, 14 need a repair</span></p>
+<dl>
+<dt>The letter</dt><dd>Diego Portales, in Santiago, to Ventura Lavalle, Chile's envoy in Ecuador, 27 December 1836. Seven manuscript sides; the cipher is on sides 1&ndash;6 among clear passages, side 7 is clear.</dd>
+<dt>Where</dt><dd>Archivo y Biblioteca Hist&oacute;rica de la Armada de Chile, item 23653, with a seven-page facsimile on the archive's site. Catalogue 7097. No DECODE record was found in the catalogue check of 8 December 2026.</dd>
+<dt>The cipher</dt><dd>A single substitution alphabet: one cipher sign for one plain letter, 26 signs in all. The joined pair <code>ll</code> stands for <i>h</i>, and the single sign <code>g</code> stands for <i>ll</i>.</dd>
+<dt>How it was deciphered</dt><dd>A solver fitted the key to the cipher on pages 1&ndash;3 alone, the same key came from all 96 restarts, and it was frozen before it was applied to pages 4&ndash;6. Two printed editions of the letter were found afterwards (section 03).</dd>
+<dt>What it says</dt><dd>Portales warns that Ecuador's government may be selling its alliance and that Santa Cruz may offer aid against the former president; he sets out terms for a general alliance and says that, failing one, Ecuador's neutrality matters greatly to Chile.</dd>
+<dt>Still open</dt><dd>Fourteen words where the manuscript's own signs give a wrong letter (a one-letter repair is proposed for each), and seven doubtful signs.</dd>
+<dt>Credit</dt><dd>Craig Vander Galien directed the work (issue #1793), with OpenAI Codex for the transcription, fit and reading and Anthropic Claude for the second transcription and review. The 2007 printed ciphertext and decipherment are by Carmen Fari&ntilde;a Vicu&ntilde;a (ed., <i>Epistolario 1833&ndash;1837</i>, no. 573); the 2001 book <i>La inteligencia militar en Chile</i> also prints a decipherment, its author not named in the sources.</dd>
+</dl>
+</div>
+
+<h2 id="the-letter"><span class="num">01</span> The letter and its cipher</h2>
+<p>The Chilean Navy's historical archive describes item 23653 as a letter of Diego Portales to Ventura Lavalle, 27 December 1836, in seven pages. Clear Spanish carries the frame and many passages; the sensitive parts, about Ecuador's government, General Santa Cruz and the war, are enciphered. The signs are letters of the alphabet, one for one, and word division is partly kept.</p>
+<p>The transcription gives every sign its page and line (<code>transcription.tsv</code>). It has 2,736 signs of 26 kinds, in 541 cipher words. The key (<code>key.tsv</code>) is a plain permutation of the alphabet, with the Spanish <i>ll</i> and <i>&ntilde;</i> as extra plain letters.</p>
+
+<h2 id="the-reading"><span class="num">02</span> The reading</h2>
+<table>
+<tr><th>Spanish (cipher in roman, clear text in italics, repairs in brackets)</th><th>English</th></tr>
+<tr><td lang="es"><i>&iexcl;Cuantos motivos</i> para que los dos pres[i]dentes se hayan entendido en media voz! Hai fundamento bastante para temer que el jeneral Miller ha llevado el encargo de ofrecer al jefe actual del Ecuador los auxilios de Santa C. para destruir al ex-presi[d]ente.</td><td><i>How many reasons</i> the two [presidents] have for coming to a quiet understanding! There is sufficient reason to fear that General Miller has taken instructions to offer the present head of Ecuador the aid of Santa C. to destroy the [former president].</td></tr>
+</table>
+<p>This is page 2, lines 26&ndash;30. The whole reading, the English translation, the line-by-line decryption and the word list are in the full texts below. Square brackets mark a letter supplied or replaced where the manuscript's own sign gives a wrong one; a question mark in parentheses marks a word that fits a doubtful sign.</p>
+
+<h2 id="how-found"><span class="num">03</span> How it was found, and what print gave</h2>
+<p>All times are 10 December 2026, Central Standard Time, from file times and freeze manifests; they cannot authenticate a clock.</p>
+<ul>
+<li><strong>08:19&ndash;08:36, the fit.</strong> Codex saved its sign transcription, then fitted a key to the 1,855 cipher letters of pages 1&ndash;3 only (80 segments) with simulated annealing and a Spanish letter model taken from two volumes of Larra; no clear text, proposed word or printed text contributed a letter. The transcriber saw the clear passages and used them only to mark where the cipher begins and ends. All 96 restarts gave the same permutation. The scoring rule had been tested on planted texts first (11 of 12 planted keys recovered whole; none of 12 shuffled fits scored as well as the real fit). The key was hashed before it was applied to pages 4&ndash;6.</li>
+<li><strong>09:22&ndash;09:24, the Codex reading.</strong> Codex saved a Spanish reading and an English translation: 512 of 539 words exact at that stage.</li>
+<li><strong>09:31, the printed texts.</strong> A Google Books search by the coordinating reader turned up both printed texts (seen only as search snippets). The 2007 <i>Epistolario 1833&ndash;1837</i>, ed. Carmen Fari&ntilde;a Vicu&ntilde;a, no. 573 (ending p. 661), prints the ciphertext and a deciphered text; <i>La inteligencia militar en Chile</i> (2001), about pp. 85&ndash;88, prints a deciphered text (its author is not named in the notes). No printed key was used.</li>
+<li><strong>09:33&ndash;09:53, the review.</strong> Claude froze new sign readings for pages 2, 4, 5 and 6 before opening the Codex reading, then the settled signs and intended words, and only then searched the books. Pages 1 and 3 were reread knowing the proposed readings. The review brief had named some print-derived phrases, so the reviewer was not blind to the printed wording.</li>
+</ul>
+<p>So the key and Codex's reading came before print; the final edition used print in three word choices (<i>zelillos</i>, <i>preferencias</i> and <i>repulsarle</i>, all with exact support on the image) and corroborates several signs. Where the printed words differ they are listed in the collation of 52 places (<code>collation.tsv</code>). The page classes the result as key recovered from the ciphertext alone, with a printed decipherment found afterwards and used in part.</p>
+
+<h2 id="how-sure"><span class="num">04</span> How sure it is</h2>
+<ul>
+<li><strong>Held-out pages.</strong> Claude transcribed pages 4&ndash;6 independently (173 words). The frozen key gives 147 of them exactly, 165 with the historical key (the manuscript's own sign values), 166 after settling signs on the image. On page 5 the extra word was <i>la</i> before <i>alianza</i>. Page 2 was an extra check inside the fitting pages.</li>
+<li><strong>The whole letter.</strong> 520 of 541 words are exact without a doubtful sign, 7 more are exact under a doubtful sign, and 14 need a repair; <code>verify.py</code> recounts these from the files (527 is the first two groups together, 97.4%).</li>
+<li><strong>Statistical test.</strong> The site's validation (<code>docs/_validate.py</code>, 2,736 signs, Spanish letter model) gives &minus;2.114 per letter for the reading against &minus;7.878 for random keys (z 7.8) and a best of &minus;4.576 for keys fitted to shuffled text (z 39.7): <b>pass</b>. It tests the settled reading, so it is not a held-out test.</li>
+<li><strong>Checks by people.</strong> None is recorded. An AI review of the pull request compared page 1 with the transcription (lines 1.1&ndash;1.9) and did not recheck pages 2&ndash;6 on the image.</li>
+</ul>
+
+<h2 id="differences"><span class="num">05</span> Where the manuscript and print differ</h2>
+<p>These are the places the notes list as affecting the sense. They are candidates until compared with the full printed pages; a difference a full page already explains should be withdrawn.</p>
+<ul>
+<li>2.19&ndash;20: the cipher gives <i>rencorosa</i> (rancorous) for the hostility; the 2007 edition has <i>peligrosa</i> (dangerous).</li>
+<li>2.16: <i>zelos de partido</i> (party jealousies); the 2007 text has <i>cientos de partidos</i>. At 2.25&ndash;26 the cipher has <i>designios</i>, the noun missing before <i>ambiciosos</i> in 2007.</li>
+<li>2.30: the 2001 book drops the prefix of <i>ex-presi[d]ente</i> (former president), which matters because Portales fears aid offered to Ecuador's present leader would be used against the former one.</li>
+<li>1.9: the manuscript <i>dmas</i> supports <i>d[e]m&aacute;s</i>, where the 2001 text gives <i>dos</i>.</li>
+</ul>
+
+<h2 id="what-remains-open"><span class="num">06</span> What remains open</h2>
+<ul>
+<li>The fourteen repairs, each with what was tried, are in the notes (<code>NOTES.md</code>, Remaining gaps): for example 1.1 [D]e, 1.3 [s]ido, 2.17 pers[o]najes, 2.30 ex-presi[d]ente, 5.17 cualesquie[r].</li>
+<li>Seven doubtful signs (<code>las</code> 1.9, <code>noble</code> 2.14, <code>el</code> 2.24, <code>auxilios</code> 3.9, <code>guerra</code> 3.17, <code>podr&aacute;</code> 3.23, <code>Las</code> 3.32) keep their marks; pages 1 and 3 have no independent transcription.</li>
+<li>The printed editions were seen only as snippets; full pages were not compared.</li>
+<li>No person has recorded checking the transcription against the images.</li>
+</ul>
+
+<h2 id="sources"><span class="num">07</span> Sources</h2>
+<ul>
+<li>Archivo y Biblioteca Hist&oacute;rica de la Armada de Chile, <a href="https://arhisar.infodi.cl/items/show/23653">item 23653</a> and its <a href="https://arhisar.infodi.cl/files/original/b572a749804ee064ceabc38cc1c5642a.pdf">seven-page facsimile</a>. The archive's rights wording was not checked here; no crop is published.</li>
+<li>Diego Portales, <i>Epistolario 1833&ndash;1837</i>, ed. Carmen Fari&ntilde;a Vicu&ntilde;a (2007), <a href="https://books.google.com/books?id=TWXjAAAAMAAJ">no. 573</a>; <i>La inteligencia militar en Chile</i> (2001), <a href="https://books.google.com/books?id=jPhjAAAAMAAJ">Google Books</a> (snippets only).</li>
+<li>C. Vander Galien, readings and review, <a href="https://github.com/dbourdeau/cyphersolver/issues/1793">issue #1793</a> and <a href="https://github.com/dbourdeau/cyphersolver/pull/1825">PR #1825</a> (10&ndash;11 December 2026).</li>
+</ul>
+<p class="muted">Transcriptions, key, frozen key, decryption, reading, translation, word list, collation and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/portales1836">targets/portales1836/</a> in the repository.</p>
+</main>
+<!-- site:footer -->
+</body></html>

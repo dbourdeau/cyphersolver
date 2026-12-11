@@ -17293,6 +17293,58 @@
   },
   "briggs1905": {
    "skip": "Not a DECODE record: the card is on HCPortal only (cryptogram 1092, Tobias Schrödel collection); no DECODE record to correct. The HCPortal record (listed as not solved) should be told of the reading instead."
+  },
+  "obregon1923": {
+   "skip": "Not a DECODE record: the telegram (FAPECFT inv. 786 (5), UNM item 6699) has no DECODE record located in the catalogue check of 8 Dec 2026, so there is no record to correct."
+  },
+  "portales1836": {
+   "skip": "Not a DECODE record: the letter (Navy archive item 23653) has no DECODE record located in the catalogue check of 8 Dec 2026, so there is no record to correct."
+  },
+  "ito1894": {
+   "skip": "No DECODE record is known for the two telegrams (NDL Itō Hirobumi Papers 344-5 and 344-7, catalogue 4651 and 4637): neither the catalogue entries nor NOTES cite one, and DECODE was not searched again in the write-up pass, so there is nothing to correct on record."
+  },
+  "ticha1903": {
+   "skip": "Not a DECODE record: the card is on HCPortal only (record 1564, pc_hcp_245); no DECODE record to correct. The HCPortal entry (marked Not solved) should be told of the reading instead; the contributed transcription and reading stay held until Craig Vander Galien agrees to send them."
+  },
+  "turel7269": {
+   "skip": "Not a DECODE record: the card was published in Cartafana Canard no. 36 (Feb 2007) and is not on DECODE; no record to correct."
+  },
+  "bethlen1667": {
+   "skip": "No DECODE record located: the letter (MNL OL P 659, 29. csomo, no. 740; Jankovics I, no. 70) is catalogue 2238, and the catalogue vetting of 5 Nov 2026 (local DECODE harvest) found no record, so there is nothing to correct or add."
+  },
+  "bourdeaux1806": {
+   "skip": "No DECODE record located: the dispatches (Nationaal Archief 2.01.08 inv. 260, part of lead 7049) were reported by Brice Dudout from the archive's own inventory; DECODE was not searched for this write-up, and the lead and notes name no record, so no edit is queued."
+  },
+  "landmann1913": {
+   "writeup": "https://cyphersolver.com/landmann1913.html",
+   "key": {
+    "file": "targets/landmann1913/key.tsv",
+    "lang": "DE",
+    "how": "digits 0-9 for one to three consonants each (vowels and j in clear), recovered from the card's repeated groups and German vocabulary"
+   },
+   "cite": "Craig Vander Galien with AI tools (11 Dec 2026), checked in the review round of 11 Dec 2026. A parallel complete reading by Eugen Antal with OpenAI GPT is entry 2057 in the HCPortal AI Decipherment Register (10 Dec 2026, https://ai.hcportal.eu/register/docs/HCPortal_929_report.pdf), found after this reading and not used; the two differ at Sonntag. Schrödel, Cryptographic postcards (HistoCrypt 2021), is a survey that does not mention this card.",
+   "fields": {
+    "plaintext_lang": "German",
+    "cipher_types": "polyphonic digit substitution, vowels in clear",
+    "date": "13 Jun 1913",
+    "place": "local delivery (post office …AU, probably Glauchau)",
+    "receiver": "Else Landmann",
+    "sender": "unknown (signs \"Fliege\")"
+   },
+   "records": {
+    "R3136": {
+     "decode_status": "TODO: fetch the current status",
+     "proposed": "Decrypted",
+     "note": "Postcard to Else Landmann, 13 June 1913 (König-Georg-Stift): key recovered from the ciphertext alone, 99 of 100 cipher words; one literal misfit (Sonntach) and one conjectural expansion (s. g. w.). The contributed transcription is held back until Craig Vander Galien agrees. A parallel reading by Eugen Antal (HCPortal AI register 2057) exists; the two differ at Sonntag.",
+     "reading": [
+      {
+       "file": "decode_updates/decryptions/R3136.txt"
+      }
+     ],
+     "sent": false
+    }
+   },
+   "hold": "The contributor's transcription (transcription.tsv) is not attached to the queue entry: hold until Craig Vander Galien agrees."
   }
  },
  "rauchhaupt1580": {

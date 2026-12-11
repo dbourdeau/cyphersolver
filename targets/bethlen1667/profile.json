@@ -102,6 +102,12 @@
       ],
       "what": "Statistical validation (docs/_validate.py): 135 tokens, 20 types, hu-modern order 4: reading -2.627 per letter; random keys -6.21 (z 5.9); key annealed onto shuffled ciphertext best -3.539 (mean -3.741, z 7.5); annealer on the real text -2.622. Verdict: pass.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "access",
+      "what": "Checked the reuse terms of the edition for a cipher snip: the portal szovegtar.iti.mta.hu links CC BY-NC-ND 4.0 (no adaptations) and the terms for this volume were not confirmed, so no crop of the printed page was made; the page shows the numbers as transcribed and the reveal decoded number by number.",
+      "result": "worked"
     }
   ],
   "outcome": {
