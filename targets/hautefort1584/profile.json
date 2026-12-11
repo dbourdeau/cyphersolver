@@ -29,9 +29,9 @@
    },
    "transcription": {
     "by": "llm from images",
-    "source": "Claude (Opus 5.5) for Brice Dudout, 16 Nov 2026, from the Gallica images (Source gallica.bnf.fr / BnF): f. 158r ll. 1-20 one pass (f158/read1.txt); f. 161r ll. 1-14 and f. 160v ll. 1-15 two passes on different crops, reconciled on the image (f161/, f160/); f. 161v one pass (kept in the contributor's folder, not measured: 287 signs). A fresh reconciled transcription of the 11 cipher lines on f. 161v is in f161v/lines.tsv (minimumnz with OpenAI Codex, 11 Dec 2026). The eighteen cipher lines on f. 160r are in f160r/lines.tsv. The endings at f160v-end/lines.tsv and f161r-end/lines.tsv complete the physical line coverage of the signed dispatch.",
+    "source": "Claude (Opus 5.5) for Brice Dudout, 16 Nov 2026, from the Gallica images (Source gallica.bnf.fr / BnF): f. 158r ll. 1-20 one pass (f158/read1.txt); f. 161r ll. 1-14 and f. 160v ll. 1-15 two passes on different crops, reconciled on the image (f161/, f160/); f. 161v one pass (kept in the contributor's folder, not measured: 287 signs). A fresh reconciled transcription of the 11 cipher lines on f. 161v is in f161v/lines.tsv (minimumnz with OpenAI Codex, 11 Dec 2026). The eighteen cipher lines on f. 160r are in f160r/lines.tsv. The endings at f160v-end/lines.tsv and f161r-end/lines.tsv complete the physical line coverage of the signed dispatch. The two faces of the addressed piece have 26 and 11 cipher lines, transcribed in f158r/lines.tsv and f158v/lines.tsv.",
     "image_quality": "good",
-    "notes": "Two blind portions measured (f. 161r ll. 1-14, 325 signs; f. 160v ll. 1-15, 330 signs), glossed signs removed; the rest of ff. 158v-161v is not fully transcribed. Folio corrections: catalogue 2839 is fr. 15567 ff. 158-161 (not fr. 15568); f. 162 is Maygnieulx's Cipher (Tomokiyo); catalogue 2841 runs to f. 209v (corrected 27 Nov 2026), in another hand. Measured length given for f. 161r ll. 1-14; f. 160v ll. 1-15 adds 330 signs (f160/read_final.txt)."
+    "notes": "Two blind portions measured (f. 161r ll. 1-14, 325 signs; f. 160v ll. 1-15, 330 signs), glossed signs removed; the later transcription of the remaining cipher lines is unmasked and was not part of those tests. Folio corrections: catalogue 2839 is fr. 15567 ff. 158-161 (not fr. 15568); f. 162 is Maygnieulx's Cipher (Tomokiyo); catalogue 2841 runs to f. 209v (corrected 27 Nov 2026), in another hand. Measured length given for f. 161r ll. 1-14; f. 160v ll. 1-15 adds 330 signs (f160/read_final.txt)."
    }
   },
   {
@@ -449,6 +449,50 @@
      "date": "2026-12-11",
      "note": "Compared the twelve French and English rows to the frozen-key result and Gallica view 167 right, with the continuation on f. 161v. The Provençal coast, Captain Hercule, Saluces, the earth enclosure and the isolated bastion make a continuous recommendation. Thirteen marked French words have matching English conjectures; 65/78 unmarked (83.3%). The difficult La Fite and Carmagnola readings gain independent support from the signed letter at f. 140v written at Carmagnol. The author's use of avec supportation in a letter to Gordes supports the first word; its p remains hidden or missing in the cipher. The codes for the proposed king and title, the name spelling and the emendations in travailler and fauxbourgs remain qualified. Grade B, read in part, for lines 15–26. AI reading review with interlinear marks visible."
     }
+   },
+   {
+    "doc": "f158-161",
+    "label": "fr. 15567 f. 158r, 26 cipher lines, addressed letter without a date",
+    "transcription": [
+     "f158r/lines.tsv"
+    ],
+    "decryption": [
+     "f158r/decryption.tsv"
+    ],
+    "reading": "f158r/reading_fr.txt",
+    "translation": "f158r/reading_en.txt",
+    "summary": "Maugiron fears the arrival of Montpensier. Saint-Jullin holds Quirieu. The keeper of Château-Dauphin has withdrawn.",
+    "language": "fr",
+    "read_share": 0.803,
+    "state": "read in part",
+    "reading_review": {
+     "grade": "B",
+     "by": "OpenAI Codex, independent reading reviewer",
+     "date": "2026-12-11",
+     "note": "Compared the 26 recto lines with view 164 right, the unchanged first-hand key, both sentence files, and the initial n on the verso completing bien. The negotiations about Quirieu and Château-Dauphin, the divergent positions of their keepers, and the concern about Montpensier are coherent. This undated cipher has an uncertain opening, an insecure report following parti, two partially legible names and a broken clause about a company. Fourrera is legible; its force in the boast is unresolved. Of 213 word positions, 171 are unmarked (80.3%); the revised English preserves all 42 doubtful marks. The two unknown opening marks and two single gaps are estimated as one word apiece. The later criticism cannot with confidence be assigned to a named individual. Grade B, read in part; lexical spelling corrections and syntactic restorations remain editorial. This was an AI source review with the interlines visible."
+    }
+   },
+   {
+    "doc": "f158-161",
+    "label": "fr. 15567 f. 158v, 11 cipher lines, end of the addressed letter",
+    "transcription": [
+     "f158v/lines.tsv"
+    ],
+    "decryption": [
+     "f158v/decryption.tsv"
+    ],
+    "reading": "f158v/reading_fr.txt",
+    "translation": "f158v/reading_en.txt",
+    "summary": "The writer questions a man’s integrity. Maugiron left yesterday and fell ill at probable Moyrenc (Moirans). News from Languedoc is enclosed.",
+    "language": "fr",
+    "read_share": 0.814,
+    "state": "read in part",
+    "reading_review": {
+     "grade": "B",
+     "by": "OpenAI Codex, independent reading reviewer",
+     "date": "2026-12-11",
+     "note": "Read the eleven cipher lines on view 165 left against the frozen first-hand key, the end of view 164 right, and the French and English. The writer impugns the integrity of the man under discussion, reports that Maugiron left the previous day and fell ill, and mentions enclosed news from Languedoc. I count 57 of 70 French words unmarked, about 81.4%; the English marks the corresponding thirteen conjectures. Qu’ is supplied before il, the values 32 and 33 remain qualified, and the key gives lesextraict, leaving the number of extracts uncertain. Contemporary Dauphiné correspondence attests Moyrenc, supporting the place without establishing the diamond’s value from this occurrence alone. Grade B, read in part, for this undated leaf. AI reading review with the original interlines visible."
+    }
    }
   ],
   "key_file": [
@@ -490,7 +534,7 @@
     "role": "transcription",
     "date": "2026-12-11",
     "source": "f161v/README.md",
-    "note": "With OpenAI Codex, sign transcription and partial reading of f. 161v, recto junction and first-hand evidence for C2 and 15. F. 160r, independent historical and dating comparisons, and evidence for 14. Middle leaves, evidence for y, C2 and the star, and primary-source comparisons."
+    "note": "With OpenAI Codex, sign transcription and partial reading of f. 161v, recto junction and first-hand evidence for C2 and 15. F. 160r, independent historical and dating comparisons, and evidence for 14. Middle leaves, evidence for y, C2 and the star, and primary-source comparisons. Also the addressed letter on both faces of f. 158, see f158-enclosure.md."
    }
   ]
  }
