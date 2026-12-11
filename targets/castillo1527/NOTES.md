@@ -1841,3 +1841,19 @@ describes a passage arranged in Hispaniola, for which neither a
 measurement certificate nor an agreed unit conversion has been
 identified. Retain the proposed *toneladas* as the cipher's
 wording and leave the vessel's actual capacity open.
+
+### 2026-12-12 — A second archival lead for the named shipowner
+
+A 1563 estate file for the Seville merchant Hernán Pérez Jarada is
+catalogued at **AGI, Contratación 201, no. 1, ramo 2**. The extract
+cited in *Trata atlántica* describes a creditor seeking to collect
+remittances arriving from the Indies and records a partnership in
+another transaction with Hernán Pérez de la Fuente. The file contains
+material on Jarada's transatlantic dealings and gives a second
+specific archival lead alongside the 1525 Cubagua licence. The
+published extract does not name Castillo, Ibarra or the 1527 ship.
+The full estate file was not inspected. Jarada's identification as
+the shipowner and the conjectural capacity of fifteen *toneladas*
+remain open.
+[PARES estate catalogue](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/70567)
+· [Published extract and current shelfmark](https://idus.us.es/server/api/core/bitstreams/3635ceaf-5727-406e-92bb-b72e14f2dd5d/content#page=137)
