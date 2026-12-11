@@ -264,3 +264,5 @@
 - 2026-12-12 — Compared the disputed first-cape s with native bitonal crops of causa and meses. The shape agrees with the established s class, leaving Honduras contextual at that position.
 
 - 2026-12-12 — Tested the two dark crossing crops with a one-pixel change in stroke width. Expansion preserves the date enclosure at one pixel, while contraction removes the closure difference.
+
+- 2026-12-12 — Compared all 124 dates in the sailing window after forcing the shared cape/month sign to d. Both faces still select 5 March uniquely, at one edit.

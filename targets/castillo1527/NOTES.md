@@ -7820,3 +7820,46 @@ In Pillow, apply `ImageFilter.MinFilter(3)` and
 `ImageFilter.MaxFilter(3)` to the grayscale version
 of each bitonal crop before repeating the white
 component count.
+
+### Landing dates with the cape sign fixed to d
+
+Withhold 37–96, 137–277, 307–328 and 417–573.
+Compare the date span (60–73) with all 124 dates
+from 17 November 1526 through 20 March 1527,
+using the historically bounded window described
+above. Force the shared sign at 72 to **d**, the
+value required by the first *Honduras*. On both
+faces, **5 March** remains the unique best date.
+It now requires one edit. The next closest dates
+require three edits on the recto and two on
+the verso. Leaving the sign unknown or forcing
+**c** or **z** keeps 5 March uniquely first and
+lets it fit exactly. The date ranking survives
+the shared sign conflict, while the proposed
+March spelling does not fit a literal **d**.
+
+~~~python
+from datetime import date, timedelta
+
+from calendar_check import DAYS, MONTHS
+from capacity_check import distance, normalize, pattern_at, sign_evidence
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+start, end = date(1526, 11, 17), date(1527, 3, 20)
+dates = [start + timedelta(days=i) for i in range((end - start).days + 1)]
+forms = {d: [normalize(f"en{day}de{month}".replace(" ", ""))
+             for day in DAYS[d.day - 1] for month in MONTHS[d.month - 1]] for d in dates}
+excluded = ((37, 96), (137, 277), (307, 328), (417, 573))
+for face in ("179r", "179v"):
+    source = [w for w in rows("word_alignment.tsv")
+              if w["from"].startswith(face) and w["to"].startswith(face)
+              and all(int(w["last"]) < a or int(w["first"]) > b for a, b in excluded)]
+    mask, _ = pattern_at(signs, sign_evidence(signs, source), 60, 73)
+    assert mask[12] == "?"
+    for value in "?dcz":
+        trial = mask[:12] + value + mask[13:]
+        scores = sorted((min(distance(trial, p) for p in variants), d)
+                        for d, variants in forms.items())
+        print(face, trial, scores[:2])
+~~~
