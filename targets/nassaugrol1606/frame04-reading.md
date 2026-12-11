@@ -555,3 +555,16 @@ as the final t does. The fifth cell immediately to its
 right provides the bare a control. The shape sequence and
 the nearby *zu gebürlicher zeit* and *eroffenen* continue
 to favor *testament* in context.
+
+## Continuity of administration
+
+At the end of the government line, the clear wording
+*und verwaltung aller ander[n]* is followed by the same
+crossed-stem sign used for *Sachen* in the opening.
+On the next line, frame 4 x=1298–1474, y=1193–1224
+reads *wie bishero besorgen*. The combination gives
+a direction to continue handling all other affairs
+“as before”. This comes after the instruction to take
+the will into deliberation on the writer's arrival.
+The next clause begins with *und* and later reaches
+*etwas extraordinari*.

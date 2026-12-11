@@ -19,7 +19,7 @@ in winter […] [probably with evident danger to life or limb] […] [possibly w
 […] for my part I am content that Your Dilections should open the
 [probable will] at the appropriate time and take it into deliberation
 when I arrive. Also attend to the government of the territory and
-the administration of all other affairs […]
+the administration of all other affairs as before […]
 
 […] should something extraordinary […] without my prior knowledge
 […] [probably they] can inform me, so that I may decide
