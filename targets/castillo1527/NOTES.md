@@ -407,7 +407,7 @@ unordered counts on Rubiano's page. The online records
 for the 1944 edition checked here still did not yield
 a view of p. 661.
 [Salcedo's prices, PDF p. 10](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2030.pdf#page=10)
-· [Salcedo's dateline, PDF p. 23](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2030.pdf#page=23)
+· [Salcedo’s dateline, PDF p. 22](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2030.pdf#page=22)
 
 To reproduce the p. 661 check, save either linked HTTP response as `volume.json` and run the following. The API sequence is 00000685 in Michigan and 00000687 in Texas. The separately distributed 2025.04 release uses different scan sequence numbers. The printed page and counts agree in both versions.
 
