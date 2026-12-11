@@ -18,8 +18,8 @@ in winter […] [probably with evident danger to life or limb] […] [possibly w
 
 […] for my part I am content that Your Dilections should open the
 [probable will] at the appropriate time and take it into deliberation
-when I arrive. Also attend to the government of the territory and
-the administration of all other affairs as before […]
+[when I arrive]. Also attend to [the government of the territory]
+and the administration of all other affairs as before […]
 
 […] [if an exceptional matter should arise that you would be reluctant
 to take on without my prior knowledge], [you] can inform me, so that I may decide
@@ -31,3 +31,25 @@ Dated [unread K] at Grol, 30 October 1606.
 Wilhelm Ludwig, Count of Nassau.
 
 [Postscript] […] [probably arrived here] […] [probably was taken ill] […] [concerning neutrality at Cleve] […] Moritz […] but when the enemy […] [probably assent to neutrality if and when the archduke does the same] […]
+
+
+## German reading of the will and administration passage
+
+Bold marks text read from cipher. A question mark inside brackets
+marks a proposed reading. Punctuation is editorial.
+
+> **ich** an meinem orth zu **[?freden]**, daß E. L. L. das
+> **[?testament]** zu gebürlicher zeit **[?eroffenen]** und da selbige
+> bey **[?meiner ankonft]** in berathung nehmen, auch die
+> **[?landsregiervng]** und verwaltung aller andern **Sachen** wie
+> bishero besorgen, und da [?über das] etwas **[?extraordinaris]**
+> […] [?E. L. L.] ohn mein **[?vorwissen]** es an zu nemen
+> [?beschwehren theten, ereugnen möchte] […]
+> **[?Sie] mich** verstendigen, damit **ich mich** […]
+> **[?resolviren]** und E. L. L. meine **[?meinunge zu]**
+> Schreiben möge […]
+
+The photographed passage begins in frame 4 around y=1120 and
+continues through y=1300. The [reading notes](frame04-reading.md)
+give the image coordinates for individual groups and the
+[decoding output](frame04-replay.txt) records the unresolved letters.
