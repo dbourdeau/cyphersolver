@@ -114,3 +114,23 @@ orth zu freden*, with the verb carried over or supplied
 in translation (“for my part I am content”). The exact
 division of the clauses around the preceding *bin*
 remains uncertain.
+
+## Two signs after the neutrality clause
+
+The next line after probable *bewilliget ist* begins
+with clear *und*, then two isolated signs. Compare
+S 995 frame 4 x=1268–1340, y=1542–1560 and frame 3
+x=1260–1335, y=1527–1547. The first sign has three
+downstrokes joined by a top bar. It matches the
+primary form for *Bischoff von Cölln* on C 667 frame
+42 (x≈1260, y≈968). The same page also gives a
+similar secondary form for *König auß Dennemarck*
+(x≈1974, y≈916). Both are therefore candidates.
+The middle stroke of the French envoy sign on frame
+53 is shorter than the outer strokes, whereas the
+letter's middle stroke reaches nearly as far down.
+The second sign is a dark rectangle with a few
+lighter internal spots, and its divisions remain
+unclear. Neither sign has a secure reading yet.
+
+[Names key, C 667 frame 42](https://digitalisate-he.arcinsys.de/hhstaw/171/c_667/00042.jpg)
