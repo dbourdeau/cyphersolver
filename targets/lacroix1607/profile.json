@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "target": "lacroix1607",
+  "title": "Jean de La Croix de Chevrières to Henri IV, Turin, 6 May 1607 (catalogue 2916)",
+  "documents": [
+    {
+      "id": "2916",
+      "read": "read in part",
+      "shelfmark": "BnF, Français 16913, probably f. 37r–v, Gallica canvases 536 and 535",
+      "date": "1607-05-06",
+      "year": 1607,
+      "country": "Savoy",
+      "language": "French",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No contemporary decipherment of this passage located."
+      },
+      "length": {
+        "tokens": 445,
+        "distinct": 91,
+        "unit": "symbols",
+        "measured": true,
+        "file": "transcription.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://gallica.bnf.fr/ark:/12148/btv1b90573494/f536.item",
+        "notes": "Canvas order is reversed on the film."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "nomenclator",
+      "syllabic"
+    ],
+    "summary": "Letter signs, syllables, short numeric codes and ordinary words used as cover names.",
+    "symbol_kind": "digits and symbols",
+    "distinct_symbols": 91,
+    "diacritics": {
+      "used": true
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "unknown",
+    "word_division": "partial"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "where": "No earlier decipherment of these cipher passages located in the searches described in NOTES.md."
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "known plaintext",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Craig Vander Galien directed the work and takes responsibility for the submission.",
+    "models": [
+      "OpenAI Codex (transcription and key reconstruction)",
+      "Anthropic Claude (independent transcription and review)"
+    ]
+  },
+  "solution": [
+    {
+      "kind": "transcription",
+      "what": "Transcribed the signs in manuscript order, canvas 536 followed by 535.",
+      "result": "worked"
+    },
+    {
+      "kind": "sibling key",
+      "what": "Aligned cipher groups with the contemporary interlinear French on the dispatch signed 11 May.",
+      "result": "worked",
+      "technique": [
+        "plaintext matching"
+      ]
+    },
+    {
+      "kind": "verification",
+      "what": "Predicted the gloss on a separately signed May letter. Short numerical codes transferred poorly.",
+      "result": "partial",
+      "technique": [
+        "key matching"
+      ]
+    },
+    {
+      "kind": "reading",
+      "what": "A second reader transcribed both faces independently and compared the free-standing q sign to three glossed examples of le.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 236 tokens, 56 types, fr-1600-letters order 4: reading -1.933 per letter; random keys -3.763 (z 6.9); key annealed onto shuffled ciphertext best -2.119 (mean -2.18, z 6.3); annealer on the real text -2.064. Verdict: pass.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-11",
+      "model": "fr-1600-letters",
+      "file": "validation.tsv",
+      "tokens": 236,
+      "types": 56,
+      "tokens_per_type": 4.21,
+      "score": -1.933,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -3.763,
+          "sd": 0.267,
+          "max": -3.126,
+          "z": 6.9,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -2.18,
+          "sd": 0.039,
+          "max": -2.119,
+          "z": 6.3,
+          "p": 0.1429
+        }
+      },
+      "power": -2.064,
+      "verdict": "pass",
+      "notes": "claimed per-occurrence score -1.933; polyphony 0.0; 231 unread tokens left out; annealer on the real text from random keys reached -2.064"
+    },
+    "class": "read in part",
+    "key": "partial",
+    "method": "key recovered based on plaintext from external sources",
+    "method_basis": "The other dispatch bears the clerk’s interlinear decipherment. Ritter prints extracts from that glossed letter.",
+    "contribution": [
+      "transcription",
+      "key recovered",
+      "catalogue correction"
+    ],
+    "verification": [
+      "independent verification",
+      "statistical test"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "date": "2026-12-11",
+        "source": "https://gallica.bnf.fr/ark:/12148/btv1b90573494/f536.item",
+        "note": "Craig Vander Galien directed the work and is responsible for the submission."
+      }
+    ],
+    "key_file": "key.tsv",
+    "texts": [
+      {
+        "doc": "2916",
+        "state": "read in part",
+        "language": "fr",
+        "transcription": "transcription.tsv",
+        "decryption": "decryption.tsv",
+        "reading": "reading_fr.md",
+        "translation": "translation_en.md",
+        "summary": "The closing passage refers to a design concerning Geneva and to the Marquis of Castillon in a marriage discussion.",
+        "reading_review": {
+          "grade": "B",
+          "by": "OpenAI Codex (review of this partial edition and its English)",
+          "reader_kind": "model",
+          "independent": false,
+          "date": "2026-12-11",
+          "note": "The Geneva passage and the marriage phrases are intelligible across line ends. The cover names and the missing political subjects prevent a continuous translation."
+        }
+      }
+    ],
+    "fraction_read": 0.49707602339181284,
+    "fraction_read_unit": "tokens",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "decryption.tsv counts 85 strict groups among 171 cipher groups. Some groups represent part of a word. Clear script is excluded."
+  }
+}
