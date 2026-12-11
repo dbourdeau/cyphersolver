@@ -1,6 +1,6 @@
 # carranza1916: Venustiano Carranza and Alvaro Obregon (2 and 4 May 1916, Catalogues #5527 and #5653)
 
-Status: read in part (178/194 = 0.9175 cipher words verbatim without slip repair under the project's slip-hole rule; 0 unread holes). Document 1 (`#5527`): 146/161 (`0.9068`, `read in part`, `15` marked slip/omission words). Document 2 (`#5653`): 32/33 (`0.9697`, `read`, `1` marked slip word). In `replay.json`, `966/980` cipher units (`98.6%`) decode verbatim (`14` marked units, `0` unmarked, `0` dropped, `0` unread). The pure 4-band algebraic key `(B, Z, B, K)` was recovered from `#5527` alone under strict cross-document quarantine, frozen with a Layer-1 DigiCert RFC 3161 timestamp before `#5653` was downloaded, and validated one-shot on unseen `#5653` (`tools/holdout/measure.py`: `lex = 0.7018`, `z = +15.83`, `p = 0.0001`, `0/9,999` controls, `VALIDATED`; `tools/holdout/check.py`: `result: valid`), `docs/_validate.py` (`verdict: pass`, score `-2.229`), and an exhaustive `26^4 = 456,976`-key matched 4-cycle control proof (`z = +16.82` to `+30.81`, `0/1,000`, `p = 0.001`).
+Status: read in part (179/194 = 0.9227 cipher words exact, `15` marked words, as `docs/_replay.py` counts them; 0 unread holes). Document 1 (`#5527`): 147/161 (`0.9130`, `read in part`, `14` marked slip/omission words). Document 2 (`#5653`): 32/33 (`0.9697`, `read`, `1` marked slip word). In `replay.json`, `966/980` cipher units (`98.6%`) decode verbatim (`14` marked units, `0` unmarked, `0` dropped, `0` unread). The pure 4-band algebraic key `(B, Z, B, K)` was recovered from `#5527` alone under strict cross-document quarantine, frozen with a Layer-1 DigiCert RFC 3161 timestamp before `#5653` was downloaded, and validated one-shot on unseen `#5653` (`tools/holdout/measure.py`: `lex = 0.7018`, `z = +15.83`, `p = 0.0001`, `0/9,999` controls, `VALIDATED`; `tools/holdout/check.py`: `result: valid`), `docs/_validate.py` (`verdict: pass`, score `-2.229`), and an exhaustive `26^4 = 456,976`-key matched 4-cycle control proof (`z = +16.82` to `+30.81`, `0/1,000`, `p = 0.001`).
 
 ## Archival Sources and Adjacent-Folio Vetting
 
@@ -28,7 +28,7 @@ Frozen `transcription_5527.txt` (SHA-256 `b7bf5b2e...`), `transcription_5653.txt
 1. **`fol. 43, line 7` (`es preciso`):** `15 46 99` -> `15 45 99` (`45 = r`, flat top bar of `5` confirmed at 20x -> `preciso` exact).
 2. **`fol. 42, line 1` (`no se han`):** `04 36 95` -> `04 35 95` (`35 = h`, open-left bowl of `5` matching `fol. 42` reference `5`s and distinct from closed-left `6`s at 20x -> `han` exact).
 
-## Apparatus of Marked Units and Telegraph/Encoding Slips (14 Marked Units across 16 Marked Words in `reading.md`)
+## Apparatus of Marked Units and Telegraph/Encoding Slips (14 Marked Units across 15 Marked Words in `reading.md`)
 
 All differences between mechanical key output and diplomatic Spanish are explicitly bracketed in `reading.md` (`0` silent, `0` dropped, `0` unread in `replay.json`):
 
@@ -69,11 +69,12 @@ All differences between mechanical key output and diplomatic Spanish are explici
 
 ## Remaining gaps
 
-- 16 marked telegraph/encoding slip and omission words across `#5527` (15 words) and `#5653` (1 word) - blocker: needs-physical-access; both UNM/FAPECFT (`id/499`) and El Colegio de Mexico (`fce_0011_0073.pdf`) digitize the same received Ciudad Juarez copy (FAPECFT inv. 73), so distinguishing encoding omissions from telegraph wire errors requires physical access to Carranza's outgoing Mexico City draft.
+- 15 marked telegraph/encoding slip and omission words across `#5527` (14 words) and `#5653` (1 word) - blocker: needs-physical-access; both UNM/FAPECFT (`id/499`) and El Colegio de Mexico (`fce_0011_0073.pdf`) digitize the same received Ciudad Juarez copy (FAPECFT inv. 73), so distinguishing encoding omissions from telegraph wire errors requires physical access to Carranza's outgoing Mexico City draft.
 
 ## Transcription doubts
 
-- none: dual independent blind transcription agreed on 809/809 tokens for `#5527` and 171/171 tokens for `#5653` (100.0%), 12.5x pre-decode audit plates (`reports/pre_decode_audit_5527.png` and `reports/pre_decode_audit_5653.png`) locked all frozen files prior to cryptanalysis and holdout evaluation, and a 20x high-contrast re-check (`reports/review_recheck_f42_f43.png`) confirmed `45` (`preciso`), `35` (`han`), and the marginal overtype `99` (`e`) in `transcription.txt`.
+- `fol. 42, line 1`, second digit of `35` (`h`, `han`): doubtful, faint. Reviewed at 400 dpi on UNM 499 p. 42 (PR #1857 review, 11 Dec 2026): an open-left bowl like the `5` of `95` beside it, so `35` is the better reading, but the digit is faint.
+- otherwise none: dual independent blind transcription agreed on 809/809 tokens for `#5527` and 171/171 tokens for `#5653` (100.0%), 12.5x pre-decode audit plates (`reports/pre_decode_audit_5527.png` and `reports/pre_decode_audit_5653.png`) locked all frozen files prior to cryptanalysis and holdout evaluation, and a 20x high-contrast re-check (`reports/review_recheck_f42_f43.png`) confirmed `45` (`preciso`), `35` (`han`), and the marginal overtype `99` (`e`) in `transcription.txt`.
 
 ## Escalation
 
