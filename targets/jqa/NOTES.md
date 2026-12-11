@@ -49,7 +49,7 @@ the sources (508 rect and ear; 1570 of and occurr; 1173 when and would).
 
 | File | What | Pairs |
 |---|---|---|
-| `pairs_jqa.txt` | clerk's interlinear decode, frames 0206 (No. 88) and 0189 (18 Sept) | ~400 lines, 262 H |
+| `pairs_jqa.txt` | clerk's interlinear decode, frames 0206 (No. 88) and 0189 (No. 83, 28 Apr 1812) | ~400 lines, 262 H |
 | `clerk_0182.tsv` | No. 80, 29 Feb 1812, interlinear decode, single leaf | 91 H, 19 M |
 | `clerk_0184_0185.tsv` | frames 0184 (left, right top) and 0185 (both leaves), 1812, interlinear | 582 H, 518 M |
 | `clerk_0190_etc.tsv` | 0190 (both leaves, continues 0189), 0183 right, 0194 right, 0198 right | 614 H, 327 M |
