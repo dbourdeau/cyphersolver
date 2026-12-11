@@ -1,0 +1,180 @@
+{
+ "schema_version": 1,
+ "target": "sophie1644",
+ "title": "Landgravine Sophie Eleonore of Hesse-Darmstadt to Landgrave Ludwig VI, five cipher-bearing letters (HStAD, D 4, 245/1, spreads 015-027, 1649)",
+ "documents": [
+  {
+   "id": "D4_245_1_015_027",
+   "read": "not read",
+   "shelfmark": "Hessisches Staatsarchiv Darmstadt (HStAD), D 4, 245/1, digital images 015-027 (five cipher-bearing letters: 22 Jan, 7 Feb, 20 Feb, 22 Feb, and 30 Jul 1649)",
+   "date": "22 Jan - 30 Jul 1649",
+   "year": 1649,
+   "country": "Hesse-Darmstadt",
+   "route": "Darmstadt -> Gottorp",
+   "places": {
+    "from": "Darmstadt",
+    "to": "Gottorp"
+   },
+   "language": "German",
+   "pages": 13,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None found",
+    "partial": false
+   },
+   "length": {
+    "tokens": 141,
+    "distinct": 50,
+    "unit": "mixed",
+    "measured": true,
+    "file": "cipher_tokens.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Arcinsys Hessen HStAD D 4, 245/1 native scans 015-027 (frames.tsv)",
+    "image_quality": "fair",
+    "notes": "Diplomatic transcription of all five cipher-bearing 1649 letters in spreads 015-027 (transcription.txt, cipher_tokens.txt, SIGN-MAP.tsv) on upright contrast-enhanced native crops; no independent second reader yet."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "monoalphabetic"
+  ],
+  "summary": "Standalone graphic, monogram, and numeral person/word code symbols (16 canonical types SYM_01..SYM_16, 105 tokens) combined with short inline letter-cipher words (36 tokens) embedded inside clear Early New High German Kurrent prose.",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 50,
+  "diacritics": {
+   "used": false,
+   "note": "No systematic diacritic series observed on the 16 canonical graphic signs."
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 16,
+   "kinds": [
+    "names",
+    "places",
+    "titles"
+   ],
+   "unread_groups": 16
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "kept",
+  "sibling_key": "HStAD D 4, 141/2 (6/6 frames: 1652 Cardinal Friedrich graphic alphabet and 1658 DUX nomenclator) and HStAD D 4, 239/1 (257/257 frames exhaustively screened: 010-011 is a 1640-1641 French diplomatic nomenclator) both checked and ruled out.",
+  "notes": "Two-layer private family cipher: 16 standalone graphic/monogram code signs for people and courts plus scattered inline letter-cipher words."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found in DECODE, Cryptiana (Tomokiyo), Lasry GL.htm, HistoCrypt, Cryptologia, Arcinsys Hessen, or Archivportal-D.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "none",
+  "human_role": "impossiblebearclaw directed the archival sweep, upright page slicing, diplomatic Kurrent transcription, canonical glyph atlas, and prosopographical constraint matrix.",
+  "tools": [
+   "Arcinsys Hessen digital archive",
+   "PIL upright page slicer and glyph/Kurrent audit plates",
+   "prosopography_analyzer.py"
+  ],
+  "models": [
+   "Google Gemini"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-11",
+  "last_date": "2026-12-11"
+ },
+ "solution": [
+  {
+   "date": "2026-12-11",
+   "kind": "access",
+   "what": "Verified full 233-frame extent of HStAD D 4, 245/1 and live sibling files D 4, 141/2 (6 frames), D 4, 239/1 (257 frames), D 4, 245/2 (21 frames), and D 4, 245/3 (5 frames); downloaded and inspected 245/1 core 015-027, boundaries 001-005 and 028-030, 141/2 full, and 239/1 opening 001-008. No matching key sheet found.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "transcription",
+   "what": "Sliced spreads 015-027 upright (L=+90 CCW, R=-90 CW), identified 5 cipher-bearing letters all dated 1649 (Darmstadt -> Gottorp: 22 Jan, 7 Feb, 20 Feb, 22 Feb, 30 Jul 1649), and produced diplomatic transcription (transcription.txt), pure cipher stream (cipher_tokens.txt: 141 tokens, 50 distinct), canonical 16-sign atlas (SIGN-MAP.tsv, 105 graphic tokens), reading.md, and translation.md.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "literature search",
+   "what": "Searched Arcinsys Hessen, Archivportal-D, DECODE, Cryptiana, Lasry GL.htm, HistoCrypt, and Cryptologia for HStAD D 4, 245/1, D 4 Nr. 189-197, D 4 Nr. 254/3-258, Ludwig VI court diaries, and HStA Dresden Loc. 08285/18: no prior edition or key found.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference",
+    "repeat/pattern analysis"
+   ],
+   "what": "Built morphosyntactic and prosopographical constraint matrix across all 105 graphic-symbol occurrences (prosopography_analyzer.py), establishing grammatical gender/role cues (e.g. SYM_06 feminine singular 'hatt ihre tochter', SYM_02 attributive 'des ... herrn', SYM_04 travelling to Strasbourg) without speculative key assignments.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "access",
+   "what": "Stage 05 exhaustive archival screening: downloaded and visually inspected all 257/257 frames of HStAD D 4, 239/1 across 11 5x5 contact-sheet grids (010-011 hold a 1640-1641 French diplomatic nomenclator for Torstenson and Cardinal-Infante Ferdinand, no match to Sophie Eleonore's 1649 family cipher) plus 59 additional frames of HStAD D 4, 245/1 (006-014 and 031-080, ordinary folded Kurrent letters, no key sheet or dense Layer-2 blocks).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {"validation": {"date": "2026-12-11", "verdict": "not applicable", "notes": "Not solved (outcome.class: not read); 105 standalone person/word graphic code symbols and 36 short inline letter-cipher words have no recovered key."}, 
+  "class": "not read",
+  "key": "none",
+  "method": "not solved",
+  "method_basis": "No archival key or decipherment found; full diplomatic transcription of the 5 cipher-bearing 1649 letters in spreads 015-027 and canonical 16-symbol inventory filed.",
+  "contribution": [
+   "transcription",
+   "catalogue correction"
+  ],
+  "fraction_read": 0,
+  "verification": [
+   "none"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "impossiblebearclaw",
+    "role": "solution",
+    "date": "2026-12-11",
+    "note": "Attempt, not solved: located the cipher passages of catalogue 2028 (spreads 015-027), first transcription and archival key hunt. Not a new cipher credit: the lead came from the project's Arcinsys sweep (catalogue 2028, Nov 2026)."
+   },
+   {
+    "who": "impossiblebearclaw",
+    "role": "transcription",
+    "date": "2026-12-11",
+    "note": "Diplomatic transcription, 16-symbol atlas, and HStAD D 4 key hunt"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Archival key (Personenschluessel and letter-cipher table) for Sophie Eleonore's 1649 correspondence (HStAD, D 4, 245/1)",
+    "blocker": "no-key-material"
+   },
+   {
+    "item": "Remaining 153 frames (081-233) of HStAD D 4, 245/1 (001-080 and 257/257 frames of D 4, 239/1 already screened)",
+    "blocker": "workable"
+   },
+   {
+    "item": "HStA Dresden Loc. 08285/18 and Ludwig VI outgoing replies / court diaries",
+    "blocker": "needs-physical-access"
+   }
+  ]
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "n": 20,
+ "verdict": "pass",
+ "closed": "",
+ "names": [
+  "Abū Bakr ibn Aḥmad Ibn Waḥšiyya (attributed author per the BnF title; the web sources treat the attribution as doubtful, the work being pseudepigraphic)",
+  "No correspondents: a treatise on cipher and magical alphabets, not a letter"
+ ],
+ "searches": [
+  {
+   "query": "known.py \"Wahshiyya\" \"Wahsiyya\" \"Arabe 6805\"",
+   "result": "Wahshiyya: hits only in other sweep folders (sweep_2026-11-15_arabic, sweep_2026-11-16_arabic_2, sweep_2026-11-24_arabic_treatises, sweep_2026-11-25_geniza_literature, sweep_2026-11-27_muslimheritage_cryptology, sweep_2026-11-25_yek_massive, sweep_2026-11-26_yek_scanned) and one catalogue.json entry (a different manuscript whose editors compare its script with Ibn Wahshiyya's alphabets). No hit for Wahsiyya or Arabe 6805 in known.py."
+  },
+  {
+   "query": "decode_search.py \"Wahshiyya\" \"Arabe 6805\" \"rumuz\"",
+   "result": "DECODE: Wahshiyya 0 pages, 0 rows; rumuz 0 pages, 0 rows; Arabe 6805 returned one row only, an unrelated Florence record (ASFi_SIIVol1_12, Italian plaintext). Not on DECODE."
+  },
+  {
+   "query": "grep -i \"wahshiyya|wahsiyya|shawq|aqlam\" unsolved.htm; grep \"Arabe 6805|cc59242\" across research, catalogue.json",
+   "result": "unsolved.htm (Tomokiyo snapshot) has no entry for Wahshiyya, Shawq, aqlam, arabe or Arabe 6805; no record of this shelfmark or ark cc59242 in the repository outside this sweep's own batch and funnel files."
+  },
+  {
+   "query": "archive.org full-text search \"Wahshiyya\" cipher (page_production fts endpoint)",
+   "result": "Fetched in the browser; the returned page was a guest-session JSON wrapper and no hit identifiers could be parsed from it, so the search gave no usable result. Recorded as unparsed, not as empty."
+  },
+  {
+   "query": "WebSearch: \"Arabe 6805\" Ibn Wahshiyya Shawq al-mustaham BnF manuscript",
+   "result": "No record for Arabe 6805 found; results were other BnF Arabic manuscript records on the Biblissima portal, none mentioning Ibn Wahshiyya or the Shawq."
+  },
+  {
+   "query": "WebSearch: Ibn Wahshiyya Shawq al-mustaham cipher alphabets Lasry HistoCrypt Cryptologia",
+   "result": "Only general material on Ibn Wahshiyya and the Shawq al-mustaham (Wikipedia, Muslim Heritage, Hammer-Purgstall's 1806 English translation of the alphabets). Nothing on Lasry, HistoCrypt or Cryptologia reading any copy. Sources say the attribution is doubtful and the text was dated c. 1022-23 in one source."
+  },
+  {
+   "query": "WebSearch: Shawq al-mustaham fi marifat rumuz al-aqlam manuscript copy 1751 Paris cipher treatise",
+   "result": "No 1751 Paris copy surfaced. A Berlin Staatsbibliothek copy (DDB) is dated 1800, not 1751; Princeton Garrett 52B is a different treatise. No BnF record other than this one."
+  }
+ ],
+ "prior_art": {
+  "decode": "Searched DECODE for Wahshiyya (0), rumuz (0), Arabe 6805 (one unrelated Florence row). Not on DECODE.",
+  "tomokiyo": "unsolved.htm searched for Wahshiyya, Shawq, aqlam, Arabe, Arabe 6805 and the ark: no entry. Not on Tomokiyo's list.",
+  "lasry": "Web search for Lasry with Wahshiyya/Shawq found nothing. No Lasry decipherment of this copy seen. The repository's Lasry-related notes list this treatise only as background (sweep_2026-11-25_geniza_literature).",
+  "edition": "No edition would plausibly give a reading of this 1751 copy. The printed edition/translation that exists is Hammer-Purgstall's 1806 English version of the alphabets, which is a translation of the treatise, not a decipherment of this manuscript's text; it was not opened at this item. The Arabic edition was not checked. The archive.org full-text route returned no parseable hits.",
+  "literature": "Hämeen-Anttila, The Last Pagans of Iraq (Brill 2006) is the standard study; El-Daly's hieroglyph-decipherment claims were criticised by Colla (2008). The work is treated as pseudepigraphic, so a catalogue date of 1751 for a copy is not a reading. No literature reads the Paris copy's cipher content."
+ },
+ "duplicates": "known.py terms: Wahshiyya, Wahsiyya, Arabe 6805 (no same-item hit; the Wahshiyya hits are other sweeps and a different manuscript's catalogue entry). DECODE terms: Wahshiyya (0), Arabe 6805 (one unrelated Florence row), rumuz (0). Not a duplicate.",
+ "edition_unopened": "",
+ "notes": "The Wahshiyya hits in research/sweep_2026-11-25_geniza_literature and sweep_2026-11-27_muslimheritage_cryptology are background on the same author and treatise family, not this copy: siblings in the sense of the same treatise, not the same document, so no duplicate verdict. Note for the next stage: the Berlin Staatsbibliothek copy of the same Shawq (per DDB) is dated 1800, which conflicts with the 1751 date here; the copy's date and the treatise's own cipher content are what the leaf stage should check. The BnF notice says the alphabets are in black ink with Arabic letters in red; the text is a treatise on alphabets, so the leaf needs to be checked for any worked cipher text before a reading is claimed. The Yale Echoes of Egypt page and the Wisconsin catalogue record describe the same work (not this BnF copy); they are not checked for their cipher content."
+}
