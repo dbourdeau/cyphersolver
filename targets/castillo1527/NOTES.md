@@ -393,6 +393,22 @@ The first page of Somoza’s Castillo memorial supplies a check on the 1944 frei
 
 The parallel’s 530-peso fare accounts for the sole *treinta* and gives the observed total of four *veinte*, one *treinta* and two *pesos* without changing another amount. Assigning 520 to the freight while keeping those four other quantities would instead require five *veinte* and no *treinta*. There is a specific alternative that the counts cannot distinguish. A fare of 520 and maize at 30 would produce exactly the same counts as 530 and 20. Both tens are tagged NUM. The comparison therefore supports 530 as the probable reading of the 1944 edition. Somoza directly prints 530, and both editions cite Muñoz. The cipher still reads 520. The amount actually paid remains unresolved. [Somoza, document LXVIII, first page](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2068.pdf#page=1)
 
+Salcedo's letter from Trujillo dated **31 December 1526**
+gives an independent price for the same measure earlier in
+the same port. He says that two vessels, from Hispaniola
+and Cuba, had brought provisions before his arrival, and
+reports valuing a *hanega* of maize at four pesos in a
+barter transaction. Castillo describes a later sale by
+Salcedo's steward, after the governor had left. Salcedo's
+earlier figure supplies economic context. It cannot
+distinguish twenty from thirty for the later sale and
+therefore cannot resolve the ambiguity left by the
+unordered counts on Rubiano's page. The online records
+for the 1944 edition checked here still did not yield
+a view of p. 661.
+[Salcedo's prices, PDF p. 10](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2030.pdf#page=10)
+· [Salcedo's dateline, PDF p. 23](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2030.pdf#page=23)
+
 To reproduce the p. 661 check, save either linked HTTP response as `volume.json` and run the following. The API sequence is 00000685 in Michigan and 00000687 in Texas. The separately distributed 2025.04 release uses different scan sequence numbers. The printed page and counts agree in both versions.
 
 ```sh
