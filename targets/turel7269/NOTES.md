@@ -4,11 +4,11 @@ Clément expects to see Aimée soon. In the meantime he sends her a wagonful of 
 
 Spaces and many ordinary letters survive. The ten substitute signs occur inside words. The opening through *de vive voix* supplied the first key. The reader could see the whole card while transcribing it. The reserve and margin give 43 of 45 words under that key. Both doubtful tokens are excluded. Accepting the place as Orelle would give 44 of 45. The clear signature and address are outside these counts.
 
-A second reader independently transcribed the signs and fitted the ten assignments to the reserve and margin alone, using French character four-grams from Victor Hugo. All 200 random starts returned the opening key. The search omitted the word containing the unknown sign. The reserve script takes UTF-8 copies of Gutenberg texts 17489 and 17493, in that order. Its saved output identifies the fitted key. [Hugo, volume I](https://www.gutenberg.org/ebooks/17489) · [Volume II](https://www.gutenberg.org/ebooks/17493)
+The opening alone built the first key. A second reader independently transcribed the signs (second_transcription.txt). The fit of the ten assignments ran on the reserve and margin of the first reader’s transcription (transcription.tsv), not on the second transcription, without the opening or the first key, using French character four-grams from Victor Hugo. All 200 random starts returned the opening key. The search omitted the word containing the unknown sign. The reserve script takes UTF-8 copies of Gutenberg texts 17489 and 17493, in that order. Its saved output identifies the fitted key. [Hugo, volume I](https://www.gutenberg.org/ebooks/17489) · [Volume II](https://www.gutenberg.org/ebooks/17493)
 
 ## Transcription doubts
 
-- Initial before *Rien* — read: [?], transcribed J as a shape label. Checked: image, decode, independent transcription; neither the sign nor its syntax settles its value.
+- Initial before *Rien* — read: [?], transcribed J as a shape label. Checked: image, decode, independent transcription; the second reader records it as the same capital sign as the first letter of *Aimée*, which does not by itself make a word; unresolved.
 - Place name — read: O[r?]elle, probably Orelle in Savoie. Checked: image, decode, independent transcription; the second reader saw the small R-shaped sign where the first reader recorded a gap.
 - Salutation, *Aimée*, and the ends of *serons* and *sincèrement* — read: the two 6 signs, final 0 and internal R as in the settled transcription. Checked: image, decode, independent transcription; the printed divider crosses the final sign of *serons*.
 

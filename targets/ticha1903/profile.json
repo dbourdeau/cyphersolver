@@ -18,7 +18,7 @@
         "location": [
           "none"
         ],
-        "source": "Antal published the correspondence key for card 460. Card 245 appears in his planned set. Its running text was not located in the public register or Cipher Atelier’s reading index."
+        "source": "Antal published the correspondence key for card 460. Card 245 appears in his planned set. Its running text was not located in the public register or Cipher Atelier’s reading index. Cipher Atelier’s package of 13 October 2026 is a glyph-feature study of the first four groups; it records no reading and no key values."
       },
       "length": {
         "tokens": 369,
@@ -61,7 +61,7 @@
       "exists": "unknown",
       "found": "not found",
       "used": false,
-      "where": "Antal published the correspondence key for card 460. Card 245 appears in his planned set. Its running text was not located in the public register or Cipher Atelier’s reading index."
+      "where": "Antal published the correspondence key for card 460. Card 245 appears in his planned set. Its running text was not located in the public register or Cipher Atelier’s reading index. Cipher Atelier’s package of 13 October 2026 is a glyph-feature study of the first four groups; it records no reading and no key values."
     },
     "inputs": [
       "images",
@@ -91,6 +91,12 @@
     {
       "kind": "verification",
       "what": "Compared an independent image transcription, revisited disagreements on the image and checked the full reading against the key.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "what": "Write-up: cut the first cipher block from the HCPortal picture side, turned it a quarter turn and compared all six lines with transcription.tsv by eye; the signs agree. Built the sign-by-sign reveal of that block from key.tsv: it reproduces the six decoded lines exactly.",
       "result": "worked"
     }
   ],
