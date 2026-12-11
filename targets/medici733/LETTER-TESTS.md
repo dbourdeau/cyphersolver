@@ -675,3 +675,47 @@ for start in (0, 1):
             )
             print(loan[start][0], width, omit, len(kept), len(pairs), hits)
 ~~~
+
+### Repeating the loan search on the coordinate export
+
+The repeat searches above use the family ledger from
+`sign_stream.py`. The coordinate export from
+`last_line.py` also applies the image decisions in
+`last-line-review.tsv`. At this revision the latter
+classifies **852 of 1,107 positions** in 97 families.
+Repeating the fully classified search on that export,
+with line breaks joined inside each cipher section,
+gives two full-form triples touching the continuation.
+One is r19.25 / v13.29. The other starts at **r8.26,
+r16.19, and v15.1**, the sequence already identified
+in the last-line collation. The base-only search
+gives seven distinct triples touching the continuation.
+There is still no fully classified repeat of length
+four through eight in either representation. The
+extra full-form triple is the effect of the existing
+coordinate decisions. It supplies no plaintext by
+itself.
+[Last-line collation](LAST-LINE.md)
+
+Replay from this directory with the coordinate export:
+
+~~~python
+from collections import defaultdict
+from last_line import transcription
+
+sections = defaultdict(list)
+for face, line, ref, _, _, family, base, *_ in transcription():
+    sections[face, face == "v" and int(line) >= 12].append((ref, family, base))
+for field in (1, 2):
+    for width in range(3, 9):
+        locations = defaultdict(list)
+        for (_, loan), entries in sections.items():
+            for i in range(len(entries) - width + 1):
+                window = entries[i:i + width]
+                forms = tuple(row[field] for row in window)
+                if "?" not in forms:
+                    locations[forms].append((loan, window[0][0], window[-1][0]))
+        hits = [refs for refs in locations.values()
+                if len(refs) > 1 and any(loan for loan, _, _ in refs)]
+        print(field, width, hits)
+~~~
