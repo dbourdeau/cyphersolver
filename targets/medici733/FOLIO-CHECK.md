@@ -303,3 +303,48 @@ for a, b, c in zip(rows, rows[1:], rows[2:]):
         print(a[2], b[2], c[2])
 PY
 ~~~
+
+### Different middle signs in the same verso context
+
+At v13.29–v14.2 and v14.23–27, the same right bowl
+and raised-seven bar precede two differing signs. The
+same dotted ring follows them. The first middle pair
+is a cup with two upper ticks and a triangle on a
+baseline. The second is the unbarred right loop and
+crossed seven. The first passage crosses a line break.
+The separate upper ticks at v13.31 and closed peak at
+v14.1 are visible in the manuscript. The unclassified
+v14.28 prevents a second classified match to the right.
+
+This is one of **five** disjoint pairs of fully classified
+five-sign windows with the first two and last signs
+equal and both middle signs different. There are 402
+eligible windows, allowing line breaks within each
+face. In the three loop and crossed-seven occurrences
+with both immediate flanks classified, no other place
+has the same flanks around a single sign. The shared
+context supports a comparison between two sequences,
+while their values remain unknown.
+
+~~~sh
+python inspect_signs.py /path/to/scans middle-pair.png v13.29 v13.30 v13.31 v14.1 v14.2 v14.23 v14.24 v14.25 v14.26 v14.27
+python - <<'PY'
+from collections import defaultdict
+from itertools import combinations
+
+from last_line import transcription
+
+rows = list(transcription())
+groups = defaultdict(list)
+for i in range(len(rows) - 4):
+    window = rows[i:i + 5]
+    forms = tuple(row[5] for row in window)
+    if window[0][0] == window[-1][0] and "?" not in forms:
+        groups[forms[:2] + forms[4:]].append((i, window[0][2], forms[2:4]))
+print("Eligible windows", sum(map(len, groups.values())))
+for group in groups.values():
+    for (i, left, first), (j, right, second) in combinations(group, 2):
+        if j - i >= 5 and all(a != b for a, b in zip(first, second)):
+            print(left, right, first, second)
+PY
+~~~

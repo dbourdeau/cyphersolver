@@ -207,3 +207,5 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 2026-12-12 — Counted the crossed-seven successors separately by face. Rechecked v11.16, the only unresolved predecessor logged as a looped staff, and retained it as uncertain after reverse alignment.
 
 - 2026-12-12 — Verified the shared predecessor of the loop and crossed seven at v4.27 and v14.24. The resulting triple differs on both flanks, including across the v4–v5 line break.
+
+- 2026-12-12 — Found and inspected a second verso passage with the same two left flanks and one right flank around a different middle pair. Enumerated all five such comparisons in the current export.
