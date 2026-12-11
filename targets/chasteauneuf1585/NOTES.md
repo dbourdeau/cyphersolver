@@ -288,3 +288,33 @@ On the 1432 × 361 image compare (636, 16)–(691, 71),
 (578, 72)–(638, 122) and (1263, 162)–(1329, 230).
 [BnF, six-line detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/4743,864,2865,723/max/0/default.jpg)
 · [Published alphabet](https://cryptiana.web.fc2.com/code/henryiii_Chasteauneuf.png)
+
+## Recovering the middle of asseuré
+
+Line 1 positions 15–20 give `assepree` under the
+November reading. The cross-stem at 1.18 has a
+small open return to the right at the junction of
+the transverse stroke. The cross-stem at 4.32 has
+the same construction with a more filled-in return.
+The latter aligns with **v** at the start of
+*veullent*. Transferring that spelling value to
+1.18, with historical **u/v** normalization,
+gives `asseuree`. One final **e** remains extra
+under the literal doubling of the mark at 1.20.
+Positions 21–26 then give `nestre` directly.
+
+The comparison makes *asseuré* closer to the
+cipher without assigning the preceding sign at
+1.14. The February sign glossed **b** has a slanted
+crossed oval. At 1.14 the horizontal stroke runs
+through an upright with a large descending loop.
+The remainder of *bien* is still supplied by the
+slip.
+
+Compare (754, 22)–(803, 77) and
+(1312, 164)–(1364, 226) on the 1432 × 361 detail.
+Use (510, 0)–(997, 90) for the sequence around
+*asseuré*. The November row is retained as a
+record of its earlier assignments.
+[BnF, six-line detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/4743,864,2865,723/max/0/default.jpg)
+· [February gloss](february_gloss.tsv)
