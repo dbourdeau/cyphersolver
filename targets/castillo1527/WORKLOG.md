@@ -228,3 +228,5 @@
 - 2026-12-12 — Withheld the full capacity and price span and the three q witnesses. Both Spanish language models independently prefer q in each witness context, without choosing the numeral or resolving its extra sign.
 
 - 2026-12-12 — Completed the native-plate comparison of the capacity double stem with the three que witnesses. The initial on recto line 21 independently shows a narrow gap between the descending strokes and a clear boundary before the following u.
+
+- 2026-12-12 — Searched both vocabularies for alternate readings preserving the two s signs at the ends of the first town noun. The nearest fixed-length matches supply no settlement noun.

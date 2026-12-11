@@ -6990,3 +6990,58 @@ for corpus in ("Golden Age", "regional"):
         print(corpus, site, context, rank[:2])
 PY
 ~~~
+
+### Keeping both occurrences of the town noun's final sign
+
+At 431–437 the held-out key yields `suebios`. The same
+cipher label stands at both ends, and both faces give it
+**s**. Restrict a vocabulary search to seven-letter
+forms beginning and ending with **s**, with substitutions
+only. The closest project lexicon forms are *suegros* and
+*sueltos*, two substitutions each. The regional sample
+gives *sueltos* alone at that distance. It appears there
+in *onbres sueltos*, while the cipher frame describes
+something that is *poblado*. None of these nearest
+forms names a settlement.
+
+Allowing edits within the word while preserving both
+end signs brings *suelos* into the closest project
+group through one deletion and one substitution. It
+does not occur among the closest regional forms.
+The result reinforces the distinction between the
+literal cipher output and the contextual expansion
+*pueblos*, which still requires a different initial.
+
+~~~sh
+python - "$sample/corrected.txt" <<'PY'
+import gzip
+import json
+import re
+import sys
+from pathlib import Path
+
+from capacity_check import distance, normalize, pattern_at, sign_evidence
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+words = [w for w in rows("word_alignment.tsv")
+         if all(int(w["last"]) < a or int(w["first"]) > b
+                for a, b in ((431, 437), (446, 453), (460, 464), (533, 539)))]
+for face in ("179r", "179v"):
+    source = [w for w in words if w["from"].startswith(face) and w["to"].startswith(face)]
+    mask, _ = pattern_at(signs, sign_evidence(signs, source), 431, 437)
+    assert mask == "suebios"
+with gzip.open("../../lang/lexicons/es.json.gz", "rt", encoding="utf-8") as handle:
+    lexicon = json.load(handle)
+regional = re.findall(r"[^\W\d_]+", Path(sys.argv[1]).read_text(encoding="utf-8"))
+for label, forms in (("project", lexicon), ("regional", regional)):
+    vocab = {normalize(w) for w in forms if w.isalpha() and w.lower().startswith("s")
+             and w.lower().endswith("s")}
+    for scores in (
+        {w: sum(a != b for a, b in zip(mask, w)) for w in vocab if len(w) == len(mask)},
+        {w: distance(mask[1:-1], w[1:-1]) for w in vocab if len(w) > 1},
+    ):
+        best = min(scores.values())
+        print(label, best, sorted(w for w, score in scores.items() if score == best))
+PY
+~~~
