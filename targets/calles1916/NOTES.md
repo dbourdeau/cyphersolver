@@ -3,6 +3,7 @@
 Status: read in part. All 131 cipher groups decode under one four-row table, ZZZR, recovered from the ciphertext alone.
 18 of the 25 cipher words read exactly (72%); the other 7 each contain one letter repaired or supplied, and are
 counted as holes. Every hole has an outside blocker (Remaining gaps).
+The repository's reading verdict for this telegram is "not established": the statistical test is underdetermined (one telegram, 131 groups, 49 sign types). The maintainers keep the label "read in part" because every repair is marked and the Spanish reads as sense (PR #1902 review, 11 Dec 2026).
 
 | Telegram | Date | From → to | Cipher words | Holes | Read | English |
 |---|---|---|---:|---:|---:|---|
