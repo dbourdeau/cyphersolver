@@ -1108,3 +1108,30 @@ for start, end in ((529, 531), (564, 566)):
 
 This gives `los [1, 17, 4]` and `mal [3, 13, 1]`. Each
 test takes its single *l* witness from the other word.
+
+### The first sign of *mui*
+
+A recto-only test gives `mui` at 561–563, with
+`[1, 12, 2]` supporting letters. The sole recto witness
+for its *m* is the second *m* of *tomamos* at 163
+(r.9.17). With that whole word removed the result is
+`?ui`; the final *i* still has two witnesses. Under both
+masks *mui* fits at zero edits and *muy* or *muj*
+requires one.
+
+The figures at r.9.17 and v.12.4 both have a left
+stem with a rounded upper loop and a rightward
+base crossed by a rising diagonal. A separate reader
+shown only the two crops found the structures compatible.
+The recto figure is more compact and the verso figure has
+a longer, flatter base. Compare (442,319)–(484,364) on
+the publisher’s recto and (102,271)–(147,312) on the verso,
+measured from the top left. [Recto](https://journals.openedition.org/caravelle/docannexe/image/672/img-1.png) · [Verso](https://journals.openedition.org/caravelle/docannexe/image/672/img-2.png)
+
+Using `groups` and `recto` as above:
+
+~~~python
+for witnesses in (recto, [w for w in recto if int(w["first"]) != 159]):
+    pattern, counts = pattern_at(groups, sign_evidence(groups, witnesses), 561, 563)
+    print(pattern, counts, [distance(pattern, word) for word in ("mui", "muy", "muj")])
+~~~
