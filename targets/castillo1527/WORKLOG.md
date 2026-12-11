@@ -79,3 +79,4 @@
 - 2026-12-12 — Verified the permitted route and the 4 July 1525 notarial citation in Pike. The published account establishes an exemption from the Hispaniola stop and gives no link to the 1527 freight.
 - 2026-12-12 — Identified the five recto words that support the written conjunction e between León and Granada. The two uncertain name letters retain their previous status.
 - 2026-12-12 — Checked the two cape references using each face separately and verified the crossed s sign in the colour recto. The first reference needs a separate s-to-r correction even if the uncertain sign shared with the month is resolved.
+- 2026-12-12 — Compared the two ambiguous cape and month signs on the colour recto and checked the four independently supported d signs. The matching shapes preserve the conflict between the two contextual readings.

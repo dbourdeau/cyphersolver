@@ -1943,3 +1943,38 @@ On the 566 × 796 embedded colour recto, crop x=438–532, y=212–239 (origin a
 The shape comparison supports retaining `chi` at r.3.18, in agreement with the ten accepted s witnesses across the two faces. The contextual *Honduras* in the first cape reference still needs an editorial correction at this position.
 
 [Colour recto, exhibition catalogue PDF p. 60](https://www.archivonacional.go.cr/web/educativo/catalogo_pacifico.pdf#page=60)
+
+### Colour-plate comparison of the two `dark4` marks
+
+On the 566 × 796 embedded colour image of the recto, crop x=420–503, y=213–239 for r.3.16 and x=370–445, y=238–264 for r.4.14 (origin at upper left). In both windows the disputed sign has a short upright at the left, a thicker central stem that rises above the bar, and an angled stroke extending down on the right. The crossing is ink-heavy in both. The second crossing looks slightly more compact. The plate gives no clear basis to split the reviewed sign label.
+
+That matters because assigning the first sign d for *Honduras* would also yield *mardo* in the date. Assigning the second ç or z for March would put that letter in place of d in the first cape name. The sign grouping stays provisional, and the surviving letter patterns still support the place and month contextually.
+
+[Colour recto, exhibition catalogue PDF p. 60](https://www.archivonacional.go.cr/web/educativo/catalogo_pacifico.pdf#page=60)
+
+With positions 50–73 withheld, the read words show 23 examples of
+**d** across four distinct cipher signs. The sign at 67 in *de*
+has four such witnesses. The sign at 324 in the later *Honduras*
+has eleven. Neither is `dark4`. The same evidence has no **z**
+witness, and the normalization folds **ç** into **c**, so this
+test cannot distinguish the two March spellings. The cipher
+already uses multiple signs for **d**, so the different spelling
+of the later cape name leaves **d** possible in the first one
+when considered on its own.
+
+Run from this directory:
+
+```python
+from capacity_check import sign_evidence
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+words = [w for w in rows("word_alignment.tsv")
+         if int(w["last"]) < 50 or int(w["first"]) > 73]
+evidence = sign_evidence(signs, words)
+print([(s, counts["d"]) for s, counts in evidence.items() if set(counts) == {"d"}])
+print("z witnesses:", sum(counts["z"] for counts in evidence.values()))
+for position in (55, 67, 72, 324):
+    sign = signs[position - 1]
+    print(position, sign, evidence[sign])
+```
