@@ -1,2 +1,5 @@
 # Preserve the initial transcription, including its trailing space.
 first-B.first.tsv -text whitespace=-blank-at-eol
+# Every file whose SHA-256 is recorded in blind-comparison.json is checked out byte for byte (no CRLF on Windows).
+blind_592_A_307R.tsv -text
+blind_592_B_309R.tsv -text

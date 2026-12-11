@@ -103,6 +103,27 @@
       ],
       "what": "Statistical validation (docs/_validate.py): 511 tokens, 54 types, pt-modern order 4: reading -2.296 per letter; random keys -6.105 (z 8.6); key annealed onto shuffled ciphertext best -2.961 (mean -3.046, z 12.5); annealer on the real text -2.435. Verdict: pass.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "literature search",
+      "what": "DECODE (current database and legacy list), George Lasry’s solutions list (GL.htm), the Cyphersolver Lasry index and Cryptiana (contents and unsolved list) searched for Sousa Pacheco, Luís da Cunha, the Academia volumes or Cadaval: no record, key or reading.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "access",
+      "what": "Located Pacheco’s letters to Cunha in the BNP catalogue: COD. 8580 (1702, 103 signed originals) and COD. 6687//3 (1700–01). Neither is digitised, so no sibling in the same table could be compared.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Whole-letter read share measured (words): 240 of 309 = 0.777; replay.py checks it.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -141,6 +162,27 @@
     "method": "key recovered from ciphertext-only",
     "method_basis": "The alphabet was fitted on PDF 6L–7L with a Portuguese letter model. Two fits agreed. A null-capable fit deleted necessary letters and was discarded.",
     "key_evidence": "The unchanged key gave 148 strict words on the fit pages and 92 on reserved 7R–8L. The planted recovery scored 843/844 letters. Zero of 1,000 fixed-key shuffles matched either segment. The independent sample agreed on 101/114 groups before adjudication.",
+    "fraction_read": 0.777,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Whole letters, unit words: strict words over all word slots, 240 of 309 = 0.777. letters/*/words.tsv divides every cipher group of each letter into word slots (positions in audit-transcription.tsv where present, otherwise transcription.tsv); a slot is read only when its signs, under the table frozen before the test (the local June key for 21 June 1698), spell an accepted historical form. Counted by read_share() in targets/foyos1697/edition.py, which replay.py runs and checks against this field. Per letter: 17020421 240/309. Holes by cause: 16 sign without a value, 42 spelling, 11 doubtful sign. A lower bound: words that read only with values settled after the test are holes. Clear writing is excluded.",
+    "gaps": [
+      {
+        "item": "Code groups without a value: 16 word slots (higher whole-word codes such as 120 and 126)",
+        "blocker": "open-codes",
+        "detail": "no key or decipherment has been found. Pacheco’s other letters to Cunha, BNP COD. 8580 (1702, 103 signed originals) and COD. 6687//3 (1700–01), may use the same table; they are not digitised."
+      },
+      {
+        "item": "Doubtful signs: 11 word slots, including the two unresolved q/d readings",
+        "blocker": "needs-physical-access",
+        "detail": "checked against the scan, the decode and the independent sample; the public PDF is the only image."
+      },
+      {
+        "item": "Spelling outside the accepted list under the frozen key: 42 word slots",
+        "blocker": "no-key-material",
+        "detail": "the values were retried at every occurrence; a clear copy or a sibling letter in the same table (BNP COD. 8580, COD. 6687//3) would settle them, and neither is online."
+      }
+    ],
     "contribution": [
       "transcription",
       "key recovered"
@@ -168,15 +210,7 @@
         "reading": "letters/17020421/reading.md",
         "translation": "letters/17020421/translation.md",
         "clear_markup": "*",
-        "summary": "They would spare nothing to release us from [our] treaty.",
-        "reading_review": {
-          "grade": "B",
-          "by": "OpenAI Codex, editorial comparison of Portuguese and English",
-          "date": "2026-12-11",
-          "reader_kind": "model",
-          "independent": false,
-          "note": "Partial reading. Unresolved numerical codes and editorial restorations qualify the translation."
-        }
+        "summary": "They would spare nothing to release us from [our] treaty."
       }
     ],
     "key_file": [

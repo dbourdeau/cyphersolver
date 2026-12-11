@@ -131,6 +131,27 @@
       ],
       "what": "Statistical validation (docs/_validate.py): 201 tokens, 21 types, pt-modern order 4: reading -2.013 per letter; random keys -6.966 (z 6.9); key annealed onto shuffled ciphertext best -3.511 (mean -3.812, z 9.6); annealer on the real text -2.101. Verdict: pass.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "literature search",
+      "what": "DECODE (current database and legacy list), George Lasry’s solutions list (GL.htm), the Cyphersolver Lasry index and Cryptiana (contents and unsolved list) searched for Brochado, Fonte Arcada, Cascais, Luís da Cunha or the Academia volumes: no record, key or reading.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "access",
+      "what": "BnF Portugais 18, ff. 60–101 (67 copied Brochado letters): not digitised and Gallica blocked the search, so not compared. BNP COD. 9595–9599 (copies of Brochado’s Paris letters, 1695–1704) located: microfilm in Lisbon only. No Cascais key in DECODE or the BNP catalogue.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Whole-letter read share measured (words): 38 of 41 = 0.927; replay.py checks it.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -169,6 +190,17 @@
     "method": "key recovered from ciphertext-only",
     "method_basis": "The fit used 13 and 20 April 1701. Only the latter training letter and the reserved June letter have readings included here. A marginal reference to the Marquis of Cascais is uncertain.",
     "key_evidence": "The plant gave 188/189 correct. The June reserve mapped 43/44 groups and beat all 1,000 fixed-key controls. An independent transcription of previously unseen lines agreed on 113/113 groups.",
+    "fraction_read": 0.927,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Whole letters, unit words: strict words over all word slots, 38 of 41 = 0.927. letters/*/words.tsv divides every cipher group of each letter into word slots (positions in audit-transcription.tsv where present, otherwise transcription.tsv); a slot is read only when its signs, under the table frozen before the test (the local June key for 21 June 1698), spell an accepted historical form. Counted by read_share() in targets/foyos1697/edition.py, which replay.py runs and checks against this field. Per letter: 17010420 30/32; 170106xx 8/9. Holes by cause: 3 sign without a value. A lower bound: words that read only with values settled after the test are holes. Clear writing is excluded.",
+    "gaps": [
+      {
+        "item": "Code groups without a value: 3 word slots (229 on 20 April; 232 on 20 April and in June)",
+        "blocker": "open-codes",
+        "detail": "whole-word codes. No key for this table was found in DECODE or the BNP catalogue; the marginal attribution to the Marquis of Cascais is uncertain, and no Cascais key was found."
+      }
+    ],
     "contribution": [
       "transcription",
       "key recovered"
@@ -196,15 +228,7 @@
         "reading": "letters/17010420/reading.md",
         "translation": "letters/17010420/translation.md",
         "clear_markup": "*",
-        "summary": "The Marquis de Torcy repeated the conditions to me … I asked him to have them placed in a secret article.",
-        "reading_review": {
-          "grade": "B",
-          "by": "OpenAI Codex, editorial comparison of Portuguese and English",
-          "date": "2026-12-11",
-          "reader_kind": "model",
-          "independent": false,
-          "note": "Partial reading. Unresolved numerical codes and editorial restorations qualify the translation."
-        }
+        "summary": "The Marquis de Torcy repeated the conditions to me … I asked him to have them placed in a secret article."
       },
       {
         "doc": "170106xx",
@@ -215,15 +239,7 @@
         "reading": "letters/170106xx/reading.md",
         "translation": "letters/170106xx/translation.md",
         "clear_markup": "*",
-        "summary": "You may pretend to know nothing about it until [232] makes it public.",
-        "reading_review": {
-          "grade": "B",
-          "by": "OpenAI Codex, editorial comparison of Portuguese and English",
-          "date": "2026-12-11",
-          "reader_kind": "model",
-          "independent": false,
-          "note": "Partial reading. Unresolved numerical codes and editorial restorations qualify the translation."
-        }
+        "summary": "You may pretend to know nothing about it until [232] makes it public."
       }
     ],
     "key_file": [

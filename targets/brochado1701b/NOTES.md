@@ -11,7 +11,7 @@ An irregular numerical alphabet with homophones and larger whole-word codes. The
 
 The plant gave 188/189 correct. The June reserve mapped 43/44 groups and beat all 1,000 fixed-key controls. An independent transcription of previously unseen lines agreed on 113/113 groups. The blind transcriptions, their comparison and the original control scores are in [evidence](evidence/). The key freezes were local. No external timestamp is claimed.
 
-Strict words exclude the original clear writing. They count accepted historical spellings on specified sign alignments, under the key available for the test. A word count does not estimate what proportion of a complete letter has been recovered. Each words.tsv gives the 1-based position in the numerical or mixed-sign stream, span length, earlier segmented reading, audit output and decision. For a passage with corrections, positions refer to audit-transcription.tsv. The accompanying transcription.tsv and decryption.tsv give the reviewed signs and literal key output by scan line. An index after a slash numbers the field on a line divided by clear text. Italics mark clear context where supplied. Editorial punctuation and accents are modern. Square brackets mark unresolved codes, damaged text and repairs. See the per-letter basis.json for key versions.
+Strict words exclude the original clear writing. They count accepted historical spellings on specified sign alignments, under the key available for the test. The share of each whole letter that reads is measured under Remaining gaps. Each words.tsv gives the 1-based position in the numerical or mixed-sign stream, span length, earlier segmented reading, audit output and decision. For a passage with corrections, positions refer to audit-transcription.tsv. The accompanying transcription.tsv and decryption.tsv give the reviewed signs and literal key output by scan line. An index after a slash numbers the field on a line divided by clear text. Italics mark clear context where supplied. Editorial punctuation and accents are modern. Square brackets mark unresolved codes, damaged text and repairs. See the per-letter basis.json for key versions.
 
 ## Transcription doubts
 
@@ -19,9 +19,29 @@ Strict words exclude the original clear writing. They count accepted historical 
 
 [Doubtful manuscript signs](doubts.tsv) lists each unresolved marked group by document, scan line and position. A question mark remains where the image does not settle a sign. A damaged group can stand for more writing than is visible. No inferred code expansion earns a strict word. Cipher ganha lacks the expected infinitive ending on 20 April. The day of the June letter and the marginal identification of its cipher remain uncertain.
 
+## Remaining gaps
+
+Whole letters: 38 of 41 word slots are strict words (0.927). The word table divides every cipher group of each letter into word slots, and `replay.py` measures the share. Per letter: 20 April 1701: 30 of 32; June 1701: 8 of 9. This is a lower bound: a word that reads only with a value settled after the test counts as a hole.
+
+- Code groups without a value: 3 word slots (229 on 20 April; 232 on 20 April and in June) - blocker: open-codes; whole-word codes. No key for this table was found in DECODE or the BNP catalogue; the marginal attribution to the Marquis of Cascais is uncertain, and no Cascais key was found.
+
+## Escalation
+
+- [x] siblings: the Azul 554 letters around these were opened; the fit used 13 and 20 April 1701 and the June letter was held out. Brochado’s Fonte Arcada table (brochado1701a) is a different key. DECODE has no record for these letters.
+- [x] clear-pages: the clear text around each cipher run was read; none is a decipherment. Brochado’s online register, BNP COD. 253, begins in February 1702, after these letters.
+- [x] known-keys: the Fonte Arcada table does not fit this cipher. The Portuguese tables known elsewhere are later or belong to other correspondents and could not be tried: BNP COD. 4418, ff. 16–23 (Tarouca, 1707–09), is not digitised; the British decipherers’ Portuguese tables in BL Add MS 32301 (DECODE 7832, 1725; 7837, Cunha at The Hague, 1735) show no public images.
+- [x] print: Dória 1944 (pp. 1–158 checked by date and passage), Morel-Fatio 1892, DECODE, George Lasry’s lists and Cryptiana; see PRIOR_ART.md.
+- [x] key-rebuild: the alphabet was fitted on 13 and 20 April 1701 and frozen; the June letter tested it unchanged (43 of 44 groups).
+- [x] retry: the doubtful signs were rechecked against the scan and the decode; the independent transcription agreed on 113 of 113 groups.
+
+Checks asked for in the review of 11 December 2026:
+
+- BnF Portugais 18, ff. 60–101 (67 copied Brochado letters, 1698–1702): not compared. The volume is not digitised and Gallica blocked our search (PRIOR_ART.md).
+- Clear copies in Lisbon: BNP COD. 9595–9599 (copies of Brochado’s Paris letters, 1695–1704) are on microfilm in the Lisbon reading room only. They are the next check (PRIOR_ART.md).
+
 ## Sources and credit
 
-Academia das Ciências de Lisboa, Biblioteca, Manuscritos, Série Azul. The links above open the public scans. Craig Vander Galien directed the work with Codex, Claude and Gemini and takes responsibility for the readings.
+Academia das Ciências de Lisboa, Biblioteca, Manuscritos, Série Azul. The links above open the public scans. Some tools refuse the Academia’s TLS certificate (it has been reported as revoked; on 11 December 2026 curl reported an incomplete certificate chain), so a scripted download of these PDFs can fail where a browser opens them. Craig Vander Galien directed the work with Codex, Claude and Gemini and takes responsibility for the readings.
 
 ## Reproduce the checks
 

@@ -140,6 +140,27 @@
       ],
       "what": "Statistical validation (docs/_validate.py): 963 tokens, 107 types, pt-modern order 4: reading -2.227 per letter; random keys -4.009 (z 6.5); key annealed onto shuffled ciphertext best -2.469 (mean -2.518, z 9.9); annealer on the real text -2.28. Verdict: pass.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "literature search",
+      "what": "DECODE (current database and legacy list), George Lasry’s solutions list (GL.htm), the Cyphersolver Lasry index and Cryptiana (contents and unsolved list) searched for the Infante Manuel, Luís da Cunha or the Academia volumes: no record, key or reading.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "access",
+      "what": "Miranda’s documentary appendix and CD-ROM: no open copy found; Google Books snippets only.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Whole-letter read share measured (tokens): 988 of 2690 = 0.367; replay.py checks it.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -178,6 +199,37 @@
     "method": "key recovered from ciphertext-only",
     "method_basis": "The alphabet was fitted on the first two pages of A. The rest of A and letter B tested alphabet transfer. Context supplied additional values before a different sheet with an interlinear decipherment was compared. The expanded table includes subsequent corrections from that gloss. Counts are pre-gloss. Readings also use values confirmed or amended from sheet D.",
     "key_evidence": "The alphabet mapped 459 letters on reserved f. 307 and 567 on B. Each segment exceeded all 1,000 matched shuffles. The planted test recovered 452/470. Of 56 distinct pre-gloss predictions also legible in the different sheet D, 46 agreed. The strict word counts use the pre-gloss table on editorially selected runs.",
+    "fraction_read": 0.367,
+    "fraction_read_unit": "tokens",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Whole letters, unit tokens (code groups): groups inside strict words over all cipher groups, 988 of 2690 = 0.367 (the clear day marker -19- excluded). Words cannot be counted over the whole letters because letters/*/words.tsv divides only the aligned phrases into words (702 of 1678 groups in 592A, 552 of 1012 in 592B); there 252 of 296 word slots in 592A; 184 of 229 word slots in 592B are strict words under the pre-gloss table. The other 1436 groups count as unread. Counted by read_share() in targets/foyos1697/edition.py, which replay.py runs and checks against this field. Per letter: 592A 587/1678; 592B 401/1012. Holes in word slots: 64 sign without a value, 25 spelling; unaligned groups by obstacle: 1203 doubtful sign, 44 no obstacle found, 161 code without a value, 28 value only from the glossed sheet. A lower bound.",
+    "gaps": [
+      {
+        "item": "592A (Mannheim), the whole letter: the binding hides the first or last signs of nearly every line; 926 of its 976 groups outside the aligned phrases lie in runs with a doubtful sign",
+        "blocker": "needs-physical-access",
+        "detail": "the letter decodes but does not build continuous sentences (decoded, not read). Only the original may show the gutter."
+      },
+      {
+        "item": "592B (Prague), the line ends of the second page (scan 310L): 277 groups lie in runs with a doubtful sign",
+        "blocker": "needs-physical-access",
+        "detail": "the signs at the gutter are not visible on the public scan."
+      },
+      {
+        "item": "Codes without a value even in the extended table: 161 groups outside the aligned phrases (27 in 592A, 134 in 592B), for example 175, 218, 244 and 182",
+        "blocker": "open-codes",
+        "detail": "the glossed sheet f. 312 gives 74 signs and not these; no key was found in DECODE or the BNP catalogue."
+      },
+      {
+        "item": "Word slots inside the aligned phrases: 64 with a sign absent from the table frozen before the gloss was consulted, and 25 with another spelling",
+        "blocker": "no-key-material",
+        "detail": "the values from context have no outside confirmation, and values first seen on f. 312 are not counted because the strict count uses the earlier table. A second glossed letter or the key would confirm them."
+      },
+      {
+        "item": "72 groups outside the aligned phrases with no outside obstacle found (44 decode with the earlier table; 28 need a value known only from f. 312)",
+        "blocker": "workable",
+        "detail": "not yet divided into words and graded; this is the next step."
+      }
+    ],
     "contribution": [
       "transcription",
       "key recovered"
@@ -205,15 +257,7 @@
         "reading": "letters/592B/reading.md",
         "translation": "letters/592B/translation.md",
         "clear_markup": "*",
-        "summary": "I shall see how Dom Luís wishes to come to this court, which is what most suits my brother and what he and I agreed.",
-        "reading_review": {
-          "grade": "B",
-          "by": "OpenAI Codex, editorial comparison of Portuguese and English",
-          "date": "2026-12-11",
-          "reader_kind": "model",
-          "independent": false,
-          "note": "Partial reading. Unresolved numerical codes and editorial restorations qualify the translation."
-        }
+        "summary": "I shall see how Dom Luís wishes to come to this court, which is what most suits my brother and what he and I agreed."
       },
       {
         "doc": "592A",

@@ -52,13 +52,84 @@ def mechanical(folder):
         yield label, [[(g, value(g, key, allow_doubt=allow)) for g in groups]]
 
 
+def sha256_lf(path):
+    """SHA-256 of a text file with every carriage return removed. The recorded hashes were taken on LF files, and
+    Git on Windows (core.autocrlf) checks text files out with CRLF; no hashed file contains a carriage return."""
+    return hashlib.sha256(path.read_bytes().replace(b'\r', b'')).hexdigest()
+
+
+def hole_cause(groups, key):
+    """Why a word slot is not a strict word: a doubtful sign, a sign without a value in the tested table, or a
+    spelling outside the accepted list."""
+    if any('?' in g for g in groups):
+        return 'doubtful sign'
+    if any(value(g, key) is None for g in groups):
+        return 'sign without a value'
+    return 'spelling'
+
+
+def counted_key(folder, letter, basis):
+    """The table the strict count uses: the local June key for 21 June 1698, otherwise the table before the test."""
+    return load_key(folder, basis['alignment_key'] if letter.name == '16980621' else basis['alphabet_before'])
+
+
+def read_share(folder):
+    """Whole-letter read share (profile outcome.fraction_read), over every cipher group of every letter.
+
+    Unit words: where words.tsv divides every sign of a letter into word slots, the share is strict words over all
+    word slots. Unit tokens: where it covers only selected phrases (the Infante's letters), the share is the code
+    groups inside strict words over all cipher groups; the groups outside the aligned phrases count as unread."""
+    letters, causes, runs = [], {}, {}
+    for letter in sorted((folder / 'letters').iterdir()):
+        basis = load_key(letter, 'basis.json')
+        key = counted_key(folder, letter, basis)
+        stream = [g for _, gs in transcription(original(letter)) for g in gs]
+        covered, strict, slots, strict_groups = set(), 0, 0, 0
+        for row in table(letter / 'words.tsv'):
+            start, n = int(row['start']) - 1, int(row['groups'])
+            covered.update(range(start, start + n))
+            slots += 1
+            if row['strict'] == '1':
+                strict += 1
+                strict_groups += n
+            else:
+                cause = hole_cause(stream[start:start + n], key)
+                causes[cause] = causes.get(cause, 0) + 1
+        cipher = sum(g != '-19-' for g in stream)
+        unaligned = [i for i in range(len(stream)) if i not in covered and stream[i] != '-19-']
+        # unaligned runs, by what stands in the way: a doubtful sign (most at the gutter), a sign that has no value
+        # even in the extended table, a sign valued only from the separate glossed sheet, or nothing
+        reading = load_key(folder, basis['reading_key'])
+        run = []
+        for i in unaligned + [None]:
+            if run and (i is None or i != run[-1] + 1):
+                gs = [stream[j] for j in run]
+                why = ('doubtful sign' if any('?' in g for g in gs) else
+                       'code without a value' if any(value(g, reading) is None for g in gs) else
+                       'value only from the glossed sheet' if any(value(g, key) is None for g in gs) else
+                       'no obstacle found')
+                runs[why] = runs.get(why, 0) + len(gs)
+                run = []
+            if i is not None:
+                run.append(i)
+        letters.append({'letter': letter.name, 'slots': slots, 'strict': strict, 'groups': cipher,
+                        'strict_groups': strict_groups, 'unaligned': len(unaligned)})
+    whole = all(r['unaligned'] == 0 for r in letters)
+    unit = 'words' if whole else 'tokens'
+    read = sum(r['strict'] if whole else r['strict_groups'] for r in letters)
+    total = sum(r['slots'] if whole else r['groups'] for r in letters)
+    return {'unit': unit, 'read': read, 'total': total, 'fraction': round(read / total, 3),
+            'letters': letters, 'hole_causes': causes, 'unaligned_groups': runs}
+
+
 def verify(folder):
     import re
-    docs = {d['id']: d for d in load_key(folder, 'profile.json')['documents']}
+    profile = load_key(folder, 'profile.json')
+    docs = {d['id']: d for d in profile['documents']}
     for entry in load_key(folder / 'evidence', 'blind-comparison.json').values():
         if 'blind_sha256' in entry:
             source = folder / 'evidence' / entry['blind_file']
-            assert hashlib.sha256(source.read_bytes()).hexdigest() == entry['blind_sha256']
+            assert sha256_lf(source) == entry['blind_sha256'], (source.name, 'hash')
     assert (folder / 'validation.tsv').read_text(encoding='utf-8') == validation_pairs(folder)
     for letter in sorted((folder / 'letters').iterdir()):
         basis = load_key(letter, 'basis.json')
@@ -114,6 +185,12 @@ def verify(folder):
             assert len(occupied) == len(stream)
         assert count == basis['strict'], (letter.name, count, basis['strict'])
         print(f'{letter.name}: {count} strict words; {len(occupied)}/{len(stream)} sign positions aligned')
+    share = read_share(folder)
+    outcome = profile['outcome']
+    assert (outcome['fraction_read_unit'], outcome['fraction_read']) == (share['unit'], share['fraction']), share
+    print(f"Whole letters: {share['read']}/{share['total']} {share['unit']} read = {share['fraction']}; "
+          f"holes in word slots by cause {share['hole_causes']}"
+          + (f"; unaligned groups by obstacle {share['unaligned_groups']}" if share['unaligned_groups'] else ''))
 
 
 # A fixed, named sample for the upstream Portuguese character-model check.
