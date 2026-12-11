@@ -34,7 +34,13 @@ imply that every word in those areas has been transcribed.
   y=856–875) instead has a compact and isolated point.
   The elongated trace in *wasser* is compatible with
   two blurred points but has no clear gap between
-  them. The w therefore remains provisional. This six-sign run is the one
+  them. The w therefore remains provisional. The two
+  adjacent lower-right corners (x=1718–1740,
+  y=1010–1028) both have an interior trace near the
+  foot. In the first, the trace is broader and less
+  clearly separate from the baseline. The second's
+  point is retained for s. The first remains s/i,
+  leaving doubled s a contextual reading. This six-sign run is the one
   immediately after *zu*. The five-sign run for probable
   *leibs* is on the following line before *gefahr*.
 - The sign at about (1835,1024) has two descending arches and
