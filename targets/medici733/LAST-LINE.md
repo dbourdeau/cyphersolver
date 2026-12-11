@@ -61,7 +61,7 @@ Recto r11.4–7 and verso v2.20–23 share four base shapes in order. The first,
 
 Another apparent match shows the limit of filling gaps from context. At r9.30 and r19.14 the preceding sign and the next three signs are identical in the full transcription. Yet r9.30 has a closed ring with an overbar, while r19.14 has a long horizontal with a shorter stroke above its right half. The opposite face obscures their junction. The r19.14 position remains unassigned.
 
-The export now has **834 of 1,105 positions** in 95 repeated families, with 271 unassigned. To find the four-sign comparison, group fully classified passages of four by their base shapes, then compare the full sign families. Exactly one full sign differs in eight pairs of windows, including r11.4 and v2.20. The preceding edition had seven matching pairs among 375 fully classified windows. The only new pair among the current 381 windows starts at r11.4 and v2.20. A separate enumeration reproduced both counts. Some windows overlap within longer repeated passages. Run these commands in the target directory.
+At commit `7d7ecc786` the export had **834 of 1,105 positions** in 95 repeated families, with 271 unassigned. To find the four-sign comparison, group fully classified passages of four by their base shapes, then compare the full sign families. Exactly one full sign differs in eight pairs of windows, including r11.4 and v2.20. The preceding edition had seven matching pairs among 375 fully classified windows. The only new pair among the 381 windows at that commit starts at r11.4 and v2.20. A separate enumeration reproduced both counts. Some windows overlap within longer repeated passages. Run these commands in the target directory.
 
 ```sh
 python last_line.py | python one_mark.py
