@@ -619,3 +619,59 @@ for omitted in (None, 52):
                     hits.append((a[0][:2], b[0][:2], pairs))
             print(omitted, same_line, size, hits)
 ~~~
+
+### Restricting the doubtful group at line 19, position 2
+
+The published closing crop preserves most of the
+body of this group, though it cuts through the tops
+of some neighboring digits. Compare x104–183,
+y0–43 (origin at upper left) with the clear **50**
+in the same line at x480–559, y0–43. The doubtful
+group has a short initial upstroke before the ink
+mass and a separate final oval. The visible **50**
+has a 5 with a descending leftward turn followed by
+the oval. The crop favors retaining a leading 1 in
+the doubtful group, with the middle digit obscured.
+It gives no positive support for replacing the
+group with 50. The diplomatic reading stays
+**120?**.
+[Published closing crop](../../docs/leopold1680_close.jpg)
+
+For a sensitivity test, permit any of **100, 110,
+120, …, 190** at that position and keep the other
+four doubtful groups as wildcards. The candidate
+matches that require 55 or 103 at line 19,
+position 2 then disappear. The physical-line
+search leaves only the original exact triple.
+Joining lines adds one possible match,
+line 8 group 13 versus line 15 group 2, which
+does not depend on 120? at all. No four-group
+repeat emerges. The proposed seven-group extension
+of the line 18 repeat still needs evidence for
+its final group in addition to the equivalence
+of 60 and 89. The BNE page endpoint returned
+HTTP 403 on this check, so the crop supplies
+the image evidence here.
+
+Replay from the target directory.
+
+~~~python
+from itertools import combinations, groupby
+from check_candidates import read_groups
+
+rows = read_groups()
+
+def labels(row):
+    if row[:2] == (19, 2):
+        return set(range(100, 200, 10))
+    return None if row[3] else {row[2]}
+
+physical = [list(g) for _, g in groupby(rows, lambda row: row[0])]
+for sample in (physical, [rows]):
+    for size in (3, 4):
+        windows = [line[i:i+size] for line in sample
+                   for i in range(len(line) - size + 1)]
+        print(size, [(a[0][:2], b[0][:2]) for a, b in combinations(windows, 2)
+                     if all(x is None or y is None or x & y
+                            for x, y in zip(map(labels, a), map(labels, b), strict=True))])
+~~~
