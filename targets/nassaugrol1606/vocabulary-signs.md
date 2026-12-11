@@ -184,6 +184,18 @@ candidates.
 The middle stroke of the French envoy sign on frame
 53 is shorter than the outer strokes, whereas the
 letter's middle stroke reaches nearly as far down.
+The neutrality of Jülich–Kleve–Berg was already at
+issue in the 1605–1606 campaigns. A regional history
+describes both Spinola and Maurits disregarding it
+and discusses the loss of Rheinberg in 1606. The
+Dutch National Archives separately records a
+Cologne envoy involved in the Jülich dispute in
+August 1614. The latter evidence belongs to the
+later succession dispute. Neither source identifies
+the bearer of the title in the 1606 delivery clause.
+[Regional history, PDF p. 21](https://www.lintorfer-heimatfreunde.de/clubs/heimat/artic/Quecke_1976_46.pdf#page=21)
+· [Oldenbarnevelt archive, Cologne envoy](https://www.nationaalarchief.nl/onderzoeken/archief/3.01.14?page=41)
+
 The second sign is a dark rectangle with a few
 lighter internal spots. Wider crops (frame 4
 x=1250–1530, y=1541–1576 and frame 3 x=1240–1527,
