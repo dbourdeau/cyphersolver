@@ -118,13 +118,14 @@
     }
   ],
   "outcome": {
-    "method": "read with known key",
-    "method_basis": "Applied the Cabinet correspondence key reconstructed from the separate Sameshima message. The identification with the exact printed Table 13 remains provisional.",
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "The kana substitution was rebuilt from the clear and cipher copies of Sameshima's telegram of 23 August 1896 in the same folder (344) of the Ito Hirobumi Papers, then applied to both Miyoji telegrams. No printed table was used; whether it equals Sasaki's Table 13 is not checked.",
     "key": "recovered",
     "key_file": "key.tsv",
     "first_break": false,
     "contribution": [
-      "transcription"
+      "transcription",
+      "key recovered"
     ],
     "verification": [
       "key confirms",
@@ -157,12 +158,12 @@
         "translation": "4651/translation.md",
         "note": "Continuous Japanese in a normalized script. Brackets mark supplied honorifics. The segment audit records boundaries, voicing and name qualifications.",
         "reading_review": {
-          "grade": "B",
-          "by": "OpenAI Codex (submission text reviewer)",
+          "grade": "A",
+          "by": "PR review of #1862 (AI agent, for the maintainers); not a person",
           "reader_kind": "model",
-          "independent": false,
+          "independent": true,
           "date": "2026-12-11",
-          "note": "Compared the literal kana, normalized sentences and English with the independent Astra manuscript review. Miyoji asks the prime minister to press the Army Ministry to submit a draft ordinance on civil-administration expenses to the emperor."
+          "note": "Reviewer reran verify.py (151 kana, 16 columns, every column replays) and read the literal kana against the Japanese and English: one continuous message, holes limited to editorial voicing of honorifics and the kana surname Manabe. Columns p1_c01-c04 checked on the NDL scan R0000001; the 5th sign of column 1 (transcribed as the sign giving hi in 民政費) is ambiguous on the image, as NOTES says. Earlier self-review by OpenAI Codex (submission text reviewer) replaced. Miyoji asks the prime minister to press the Army Ministry to submit a draft ordinance on civil-administration expenses to the emperor."
         }
       },
       {
@@ -176,12 +177,12 @@
         "translation": "4637/translation.md",
         "note": "Continuous Japanese in a normalized script. Brackets mark supplied honorifics. The segment audit records boundaries, voicing and name qualifications.",
         "reading_review": {
-          "grade": "B",
-          "by": "OpenAI Codex (submission text reviewer)",
+          "grade": "A",
+          "by": "PR review of #1862 (AI agent, for the maintainers); not a person",
           "reader_kind": "model",
-          "independent": false,
+          "independent": true,
           "date": "2026-12-11",
-          "note": "Compared the literal kana, normalized sentences and English with the independent Astra manuscript review. Miyoji asks whether his opinion on the occupied-territory ordinance is acceptable and requests an answer for Lieutenant General Kawakami."
+          "note": "Reviewer reran verify.py (97 kana, 10 columns, every column replays) and read the literal kana against the Japanese and English: one continuous message; holes limited to supplied voicing in honorifics and the word division giving 御手元. Earlier self-review by OpenAI Codex (submission text reviewer) replaced. Miyoji asks whether his opinion on the occupied-territory ordinance is acceptable and requests an answer for Lieutenant General Kawakami."
         }
       }
     ],
