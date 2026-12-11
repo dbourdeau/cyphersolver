@@ -183,15 +183,24 @@ The clear opening refers to the death of the writer's beloved father
 (*meines geliebten Herrn Vatters*). In the later passage after
 *zu freden*, clear text gives *daß E. L. L. das*, followed by a
 nine-sign group, then on the next line *zu gebürlicher zeit* and
-another nine-sign group. The latter's outlines and visible central
-dot in the third sign give *eroffenen* (“open”). This spelling
-has the extra e after ff. The former gives *testament* if the second outline is a square.
-I initially saw it as open above. A second reader saw a faint top
-stroke on direct comparison to the two open-top f signs in the
-following line. A native-pixel check confirms the faint stroke and
-the replay now gives e. The remaining faint dots keep *testament*
-marked probable. The candidate clause is *daß E. L. L. das
-[?testament] zu gebürlicher zeit eroffenen*.
+another nine-sign group. The replay gives
+`{akt}e{is}{akt}ame{dnx}t` and `eroffe{dnx}e{dnx}`.
+The likely readings are *testament* and *eroffenen* (“open”),
+with the extra e after ff in the latter.
+
+In frame 4 (x=1808–1913, y=1143–1167), the second sign
+of *testament* has a faint top stroke. The two adjacent
+f signs in *eroffenen* (frame 4 x=1454–1544, y=1151–1173)
+show the gap expected for open-top cells. The corresponding
+part of frame 3 (x=1828–1907, y=1134–1151) exposes the last
+seven cells of *testament*, with the second cell under the
+overlap. Both exposures show a short projection beneath
+the final corner and a second stroke below its right end.
+The first and fourth corners in frame 4 lack that clear
+pattern. The two arches in *eroffenen* have interior ink,
+but their points cannot be counted securely. The candidate
+clause is *daß E. L. L. das [?testament] zu gebürlicher zeit
+[?eroffenen]*.
 
 The father's 1597 will and the subsequent partition are documented,
 but they cannot repair the uncertain stroke in the cipher.
