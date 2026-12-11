@@ -280,3 +280,18 @@ continuous reading. For the Grana excerpt the opening gives
 has at most one assigned neighboring group. The partial Grana
 table thus offers little evidence on how to divide *le co* into
 words. No value for the pair is accepted.
+
+### Conditioning the Carpio comparison on the published strokes
+
+The published crops have 70 positions where both the number
+and stroke state are certain. The Carpio key has entries for
+33 of those positions if either state is allowed, and for 24
+if the marked state is required. Thus even if every unseen or
+uncertain stroke is set favorably, the published table covers
+at most **93 of 245** certain numbers. At L2:4–6, the script
+prints *na [62x] us*. The crossed **36** at L5:13 instead
+gives *es*. These are literal assignments from Carpio's table,
+with no coherent reading of the Prague passage. The coverage
+calculation assumes that Prague's visible crosses are interpreted
+like Carpio's, and leaves the purpose of the Prague strokes open.
+[Stroke transcription](strokes.txt)

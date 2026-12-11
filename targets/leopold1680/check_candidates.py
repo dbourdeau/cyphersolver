@@ -66,6 +66,40 @@ def check_other_period_keys(groups):
         print(f"  {number}: plain {carpio.get(str(number))}, struck {carpio.get(f'{number} (struck)')}")
 
 
+    check_carpio_strokes(groups, carpio)
+
+
+def check_carpio_strokes(groups, key):
+    strokes = {}
+    for line in (HERE / "strokes.txt").read_text().splitlines():
+        if line[:1].isdigit():
+            number, _, marks = line.partition(":")
+            strokes[int(number)] = marks.split()
+
+    counts = Counter()
+    for line, block in itertools.groupby(groups, key=lambda group: group[0]):
+        groups_on_line = list(block)
+        marks = strokes.get(line, ["?"] * len(groups_on_line))
+        literal = []
+        for (_, _, number, doubtful), mark in zip(groups_on_line, marks, strict=True):
+            plain, struck = str(number), f"{number} (struck)"
+            both = (key.get(plain), key.get(struck))
+            if doubtful or mark == "?":
+                if not doubtful and any(both):
+                    counts["upper_bound"] += 1
+                literal.append(f"[{number}?]")
+                continue
+            value = key.get(struck if mark == "x" else plain)
+            counts["scored"] += 1
+            counts["actual_hits"] += value is not None
+            counts["either_hits"] += any(both)
+            counts["upper_bound"] += value is not None
+            literal.append(value if value is not None else f"[{number}{mark}]")
+        if line in strokes:
+            print(f"  L{line}: {' '.join(literal)}")
+    print("Carpio, conditioning on visible strokes:", dict(counts))
+
+
 def pair_contexts(groups, key):
     if not all(str(number) in key for number in (62, 39)):
         return
