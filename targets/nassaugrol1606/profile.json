@@ -60,7 +60,8 @@
     {"date": "2026-12-11", "kind": "control", "what": "Verified the number and month tables and selected nomenclator signs in the annotated 1609 sibling.", "result": "worked"},
     {"date": "2026-12-11", "kind": "verification", "what": "A second Codex reader independently checked selected body and closing runs, key signs, the dateline and the address.", "result": "partial"},
     {"date": "2026-12-11", "kind": "literature search", "what": "The October 1606 pages of Groen van Prinsterer contained different correspondence.", "result": "ruled out"},
-    {"date": "2026-12-11", "kind": "reading", "what": "Recovered passages on travel, opening the will, deliberation and administration, with uncertain dots and remaining gaps recorded.", "result": "partial"}
+    {"date": "2026-12-11", "kind": "reading", "what": "Recovered passages on travel, opening the will, deliberation and administration, with uncertain dots and remaining gaps recorded.", "result": "partial"},
+    {"date": "2026-12-11", "kind": "verification", "what": "PR review of #1843: lower grid checked on C 667 frame 55, opening and dateline checked on S 995 frame 4, replay reproduced (72 runs, 7 reviewed, 65 provisional); target marked in progress, Remaining gaps and Escalation added to NOTES; reading review graded B for the selected passages.", "result": "worked"}
   ],
   "outcome": {
     "class": "read in part",
@@ -72,16 +73,18 @@
     "verification": ["matched control", "key confirms", "historical consistency"],
     "provenance": "contributed",
     "credits": [
-      {"who": "minimumnz", "role": "solution", "note": "Partial reading with OpenAI Codex and independent Codex checks", "date": "2026-12-11", "source": "https://github.com/dbourdeau/cyphersolver/issues/1839"}
+      {"who": "minimumnz", "role": "solution", "note": "Partial reading with OpenAI Codex and independent Codex checks", "date": "2026-12-11", "source": "https://github.com/dbourdeau/cyphersolver/issues/1839"},
+      {"who": "dudout", "role": "identification", "note": "identified the lower grid of C 667 frame 55 (= Z 1807 img 0003) as the key of the 1606 and 1609 letters of S 995 (targets/nassau1620)", "date": "2026-11-04", "source": "targets/nassau1620/NOTES.md"}
     ],
     "gaps": [
       {"item": "Most cipher runs and connecting script between the sampled passages", "blocker": "not-attempted", "detail": "Whole-letter transcription and word coverage remain to be measured."},
       {"item": "K in the dateline and additional nomenclator signs", "blocker": "open-codes"},
-      {"item": "Faint dot counts and strokes in the recovered passages", "blocker": "illegible", "detail": "Alternative letters and probable readings are retained in the replay and notes."}
+      {"item": "Faint dot counts and strokes in the recovered passages", "blocker": "not-attempted", "detail": "Alternative letters and probable readings are retained in the replay and notes."}
     ],
     "texts": [
       {
         "doc": "s995-frame04",
+        "summary": "Wilhelm Ludwig of Nassau writes from Grol on 30 October 1606 to his brothers Johann and Georg after their father's death: a winter journey by water is dangerous, he may come at the beginning or middle of February; they are to open the will at the proper time, consider it on his arrival and govern meanwhile, informing him of anything extraordinary; the postscript touches arrivals, illness and neutrality at Cleve (selected passages, read in part).",
         "transcription": "frame04-samples.tsv",
         "decryption": "frame04-replay.txt",
         "reading": "frame04-reading.md",
@@ -90,11 +93,11 @@
         "language": "de",
         "reading_review": {
           "grade": "B",
-          "by": "OpenAI Codex",
+          "by": "PR review of #1843 (AI agent, for the maintainers); not a person",
           "date": "2026-12-11",
           "reader_kind": "model",
-          "independent": false,
-          "note": "Coherent recovered excerpts. A separate Codex reader checked selected readings and image coordinates. Other runs remain open."
+          "independent": true,
+          "note": "Graded for the selected passages only, not the letter: the lower grid of C 667 frame 55 checked against the image (cell shapes match lower-grid.tsv), the opening meine reise and the dateline grol den checked on frame 4, replay_frame04.py reproduces frame04-replay.txt (72 runs, 7 reviewed, 65 provisional). The will and administration passage and the closing make German sentences with the [?] marks shown; the postscript and neutrality passage are fragments. The author's own check (OpenAI Codex, 11 Dec 2026, grade B, not independent): coherent recovered excerpts, selected readings and coordinates checked by a second Codex reader."
         },
         "note": "Selected passages, with no whole-letter decipherment percentage."
       }
