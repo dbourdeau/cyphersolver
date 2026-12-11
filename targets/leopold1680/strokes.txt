@@ -4,12 +4,13 @@
 # x = crossing visible; . = no crossing visible; ? = uncertain.
 # "Crossing" refers to the extra horizontal ink at the digits. It does
 # not distinguish a continuous pen movement from connected strokes.
-# Lines 7–18 are outside the crops; line 19 is cut by the upper
-# edge of the closing crop and left unscored.
+# Lines 7–18 are outside the crops. Only three clear crossings are
+# scored in line 19, which is cut by the upper edge of the closing crop.
 1: . x x x
 2: x x x . x x x x x x x x x x
 3: x x x x x x x . x x . x
 4: x x x x x x x x x x x x
 5: x x x x x x x x x x x x x
 6: x x x x x x x x x x ? ? x
+19: ? ? ? ? ? ? ? ? ? ? x x ? x
 20: x x x x .

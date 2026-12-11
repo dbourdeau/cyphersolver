@@ -804,3 +804,18 @@ for width in (5, 6, 7):
                     for a, b in combinations(windows, 2) if len(a | b) == 2)
     print(width, hits)
 ~~~
+
+### Three crossings visible on the clipped final full line
+
+The full page download again returned HTTP 403. The saved
+closing crop starts below line 18, so it cannot establish
+whether the inserted-looking **52** is crossed. Its upper
+edge does preserve enough of line 19 to score the final
+**103**, **39**, and **104**. At each, a thin, nearly
+horizontal stroke continues beyond the digits, in addition
+to the sloping digit strokes. The intervening **224** sits
+closer to the edge, so its crossing status remains open.
+The crossed **39** is preceded by **103**, outside the
+recurring **62 39** pair. The stroke thus occurs on **39**
+in both contexts. See x750–1096, y0–37 in the published
+1100-pixel-wide crop. [Closing crop](../../docs/leopold1680_close.jpg)
