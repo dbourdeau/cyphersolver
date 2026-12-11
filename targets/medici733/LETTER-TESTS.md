@@ -1084,3 +1084,69 @@ python targets/medici733/last_line.py | awk -F '\t' \
 python targets/medici733/inspect_signs.py SCANS /tmp/medici-offset-verso.jpg \
     v8.17 r9.28 r19.11 r19.12 v8.18 r9.29 r19.13 v8.20 r9.30 r19.14
 ~~~
+
+### Names and amounts as cribs in the loan passage
+
+Scan all starts in the 99 cipher positions from v12
+through v15. Under the fixed-letter hypothesis, each
+repeated classified family must give the same letter
+within a proposed crib. Other signs can be homophones.
+The last column gives the number of 2,000 shuffles of
+the crib's own letters that attain at least as many
+constraints at some start. This control preserves each
+crib's length and letter counts but removes word order.
+
+| Crib | Compatible starts | Most equalities at one start | Shuffles reaching that total |
+| --- | ---: | ---: | ---: |
+| mille ducati | 77 | 0 | 2,000 |
+| mille ducati d'oro | 49 | 1 | 1,298 |
+| cardinale Sedunense | 32 | 1 | 1,865 |
+| reverendissimo Sedunense | 11 | 1 | 1,981 |
+| don Giovanni Emanuel | 32 | 1 | 1,848 |
+| don Giovanni Manuel | 38 | 1 | 1,775 |
+| Giovanni Antonio de Appiano | 6 | 2 | 366 |
+| Pietro Antonio de Fossano | 15 | 2 | 169 |
+| Domenico Boninsegni | 37 | 1 | 1,878 |
+| Boninsegni | 81 | 1 | 1,252 |
+
+Appiano and Fossano are the only candidates whose
+best starts satisfy two equalities, at v14.16 and
+v13.12 respectively. Their names come from separate
+transactions discussed in [the clear passages](CLEAR-PASSAGES.md).
+After searching all starts, shuffled letter orders
+often match at least as well. The test supplies no
+basis for assigning letters from any name.
+
+~~~python
+from collections import defaultdict
+from random import Random
+
+from last_line import transcription
+
+rows = [r for r in transcription() if r[0] == "v" and int(r[1]) >= 12]
+rng = Random(733)
+for crib in ("mille ducati", "mille ducati doro", "cardinale sedunense",
+             "reverendissimo sedunense", "don giovanni emanuel", "don giovanni manuel",
+             "giovanni antonio de appiano", "pietro antonio de fossano",
+             "domenico boninsegni", "boninsegni"):
+    letters = crib.replace(" ", "").replace("v", "u")
+    windows = []
+    for start in range(len(rows) - len(letters) + 1):
+        groups = defaultdict(list)
+        for offset, row in enumerate(rows[start:start + len(letters)]):
+            if row[5] != "?":
+                groups[row[5]].append(offset)
+        windows.append([(g[0], i) for g in groups.values() for i in g[1:]])
+
+    def compatible(word, equalities):
+        return all(word[a] == word[b] for a, b in equalities)
+
+    fits = [(len(eq), rows[i][2]) for i, eq in enumerate(windows) if compatible(letters, eq)]
+    peak = max(n for n, _ in fits)
+    hits = 0
+    for _ in range(2000):
+        shuffled = list(letters)
+        rng.shuffle(shuffled)
+        hits += any(len(eq) >= peak and compatible(shuffled, eq) for eq in windows)
+    print(crib, len(fits), peak, hits)
+~~~
