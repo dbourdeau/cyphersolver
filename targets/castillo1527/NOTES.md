@@ -8454,3 +8454,24 @@ for corpus in ("Golden Age", "regional"):
         print(corpus, right, rank[0], round(score["p"] - score["s"], 3))
 PY
 ~~~
+
+### Native-plate comparison of the fare connector's initial
+
+At r.12.4 the first group before the fare has a long
+upper stroke tapering into a 2, followed by a crossed
+angular 4. The 2 and 4 nearly meet. This also occurs
+at r.19.2, the final **s** of *es*, with the same
+crossing on the 4. By contrast, the first sign of
+the accepted *por* at r.8.14 has a rounded lower
+return and a loop at the right. The full plate
+therefore supports retaining `24` at r.12.4 and
+`69` at r.8.14. The contextual **p** in the fare
+connector remains a change to the literal **s**.
+
+On the upright 1100 × 1700 native recto, use
+half-open boxes (343, 925, 610, 987) for the
+fare connector, (300, 786, 980, 838) for the
+earlier *por*, and (341, 1199, 680, 1243)
+for the **s** control. These wider crops retain
+neighboring signs to show the group boundaries.
+[Mena García, printed p. 251, PDF p. 33](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)

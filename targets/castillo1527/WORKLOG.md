@@ -294,3 +294,5 @@
 - 2026-12-12 — Recovered de before the capacity from each face with every de and por withheld. The reduced recto still supplies literal sor before the fare.
 
 - 2026-12-12 — Tested the fare connector with no amount and five alternative right contexts. Both models favor p in every trial while the written sign retains its usual s.
+
+- 2026-12-12 — Compared the fare connector initial on the native plate with the accepted es and earlier por. The 2 and crossed 4 agree with es, while the p control has a rounded loop.
