@@ -143,3 +143,55 @@ episodes near Giulio's letter. Neither summary mentions Schiner's
 1,000-ducat loan or ties Juan Manuel to it.
 [Sanuto, May entry](https://upload.wikimedia.org/wikipedia/commons/1/13/I_diarii_di_Marino_Sanuto_%28IA_idiariidimarinos33sanu%29.pdf#page=121)
 · [Sanuto, June entry](https://upload.wikimedia.org/wikipedia/commons/1/13/I_diarii_di_Marino_Sanuto_%28IA_idiariidimarinos33sanu%29.pdf#page=157)
+
+## The direction indicated by the clear-script joins
+
+At the top of 741r, the ordinary-script salutation
+at x102–450, y135–260 includes *nobis dilect.*
+and ends before the dense cipher signs to its
+right. The first classified cipher center is
+at x474. On 741v, the ordinary Italian continues
+left to right from the cardinal's request onto
+the next line. At x94–1240, y851–995, it gives
+*stato difficile, hora è al tutto impossibile*
+with an uncertain short joining stroke before
+the cipher. The cipher occupies the rest of the
+same line, beginning around the catalogued v12.1
+center at x782. The nearby overbarred 3 at x823
+is a clear cipher sign. The footprint of the
+ink from the reverse makes the precise point of
+transition less secure than the order of the
+two scripts.
+
+The following three cipher lines start near
+the left margin again. Below the final one,
+the clear *Havemo pensato un modo* also begins
+on the left, in the crop x97–1240, y1114–1237.
+This page layout and the two clear-to-cipher
+joins favor reading the cipher from left to
+right and the written lines from top to bottom.
+A cipher that reverses signs inside each block
+is still logically possible. The joins supply
+no reason to make that assumption.
+[741 recto](https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100137/A0001669.ptif/full/full/0/default.jpg)
+· [741 verso](https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100137/A0001670.ptif/full/full/0/default.jpg)
+
+The separately keyed letter 734 provides a local
+comparison for Giulio's practice. In its first
+line the recorded values in manuscript order
+read `nicolomarte`, continuing as `lli` at the
+start of line 2. Reversing the first line gives
+`etramolocin`. This supports the ordinary order
+for Giulio's next dated letter. The comparison
+imports no values into 733.
+[734 transcription and key](../medici1521/NOTES.md)
+
+To check the shared boundary, use:
+
+```sh
+python inspect_signs.py /path/to/scans loan-boundary.png v12.1 v12.2 r15.25 --context
+```
+
+The 734 comparison uses the value column of
+`../medici1521/decryption-tokens.tsv` in written
+order on lines 01 and 02.
