@@ -8221,3 +8221,51 @@ for face in ("179r", "179v"):
                      if a not in ("?", b)]
         print(face, numeral, assigned, conflicts)
 ~~~
+
+### Internal sign constraints in the capacity phrase
+
+Align *un barco de [number] toneladas* to 177–201,
+omitting one written position at a time. Use only
+agreement among repeated sign families, as in the
+key-free price check. *Quinze*, *quince*, *quinse*
+and *veinte* all have zero internal conflicts for
+every omission from 183 through 194. The same
+result holds with *un cargo de*. These repetitions
+do not distinguish the proposed numeral or the
+position to omit.
+
+Adding the six signs of the independently read
+freight tens at 216–221 leaves all the zero-conflict
+trials intact. Adding the whole 520-peso phrase
+raises the minimum to one conflict for all four
+numeral spellings with *un barco de*. The best
+trials then omit 182–192. For the proposed
+omission at 191, the remaining conflict is
+`oHash`, which would give **c** in *barco* and
+**e** in *de oro*. The quantity preference
+therefore needs witnesses beyond these spans,
+including the **q** sign in *que*.
+
+~~~python
+from collections import Counter, defaultdict
+
+from capacity_check import normalize
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+for start, suffix in ((205, ""), (216, "ueinte"), (205, "quinientoseueintepesosdeoro")):
+    for prefix in ("unbarcode", "uncargode"):
+        for numeral in ("quinze", "quince", "quinse", "veinte"):
+            results = []
+            for omit in range(177, 202):
+                positions = [i for i in range(177, 202) if i != omit]
+                positions.extend(range(start, start + len(suffix)))
+                phrase = normalize(prefix + numeral + "toneladas" + suffix)
+                evidence = defaultdict(Counter)
+                for i, letter in zip(positions, phrase, strict=True):
+                    evidence[signs[i - 1]][letter] += 1
+                cost = sum(sum(c.values()) - max(c.values()) for c in evidence.values())
+                results.append((cost, omit))
+            best = min(cost for cost, _ in results)
+            print(len(suffix), prefix, numeral, best, [i for cost, i in results if cost == best])
+~~~

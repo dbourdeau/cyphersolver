@@ -282,3 +282,5 @@
 - 2026-12-12 — Inspected the 30 at r.13.3 that the 507 trial must omit. It has the full shape found in quinientos and que on the adjacent lines, with no distinct cancellation visible.
 
 - 2026-12-12 — Checked the 515 trial with quinze, quince and quinse. All contradict the repeated 30 sign at position 216 and retain a second conflict even if that sign is split.
+
+- 2026-12-12 — Tested internal sign agreement in the capacity phrase alone and with the fare. Fifteen and twenty tie under all tested spellings and require outside witnesses to distinguish them.
