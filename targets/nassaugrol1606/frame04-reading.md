@@ -80,7 +80,15 @@ and the full clause around the pair remain open.
 
 In x=1540–1750, y=1048–1086 the two alphabetic runs give
 `i{cmw} a{dnx}fa{dnx}g`. Both readers recovered *im anfang*. Clear *halb* follows a faint
-connective which both readers tentatively read as *oder*. The month sign following it matches *Februarius* in
+connective which both readers tentatively read as *oder*.
+In the native crop (x=1605–1750, y=1044–1090), a descending
+stroke from the line above crosses the area of that short
+word. Its last strokes are darker than its opening.
+The adjacent *halb* is more distinct and separated from
+the larger month symbol by a visible gap. This preserves
+the tentative choice between the beginning and middle of
+February, with the connective still uncertain. The month
+sign following it matches *Februarius* in
 C 667 frame 51. The proposed reading is *im anfang oder halb
 Februarius* (“at the beginning or middle of February”). The exact
 syntax connecting the date to the neighboring *Reise* is still
