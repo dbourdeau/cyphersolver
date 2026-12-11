@@ -6483,9 +6483,32 @@ defense.
 One inventory entry describes a certified copy of Cereceda's
 appointment with two sheets inside containing testimony of the
 day he departed Castile. The inventory does not transcribe or
-date that testimony. A separate entry lists Diego Álvarez
+date that testimony. The separately printed endorsement
+already dates his sailing from Sanlúcar to **29 October
+1526**. The link between that endorsement and the two
+sheets described by Ampudia remains unverified.
+[Cereceda's sailing endorsement, f. 96](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=172)
+
+A separate entry lists Diego Álvarez
 Osorio's certified departure testimony from Sanlúcar. These
 are distinct people and instruments. The Cereceda item gives
 a precise record to seek for the outward leg. Castillo's
 landing and the charge for the subsequent crossing remain open.
 [Inventory, f. 111v, PDF p. 182](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=182)
+
+### Alternate copies of the passenger register and its index
+
+The print scan used above ends before the masters' index.
+The Family History Library lists volume I of the printed
+catalogue on film **0277577**. A separate microfilm listing
+locates the underlying AGI register **Contratación 5536,
+books 1–4**, on films **1223690** and **1224030**. Book 2,
+pp. 34–40 are the relevant September–October 1526 pages,
+and p. 40 includes the 29 October entry for Rodrigo Alonso.
+These are alternate places to check the manuscript or the
+omitted index if the PARES image viewer is unavailable.
+The films were located by catalogue reference, and the
+masters' entries have yet to be inspected.
+[Printed catalogue film](https://files.lib.byu.edu/family-history-library/research-outlines/LatinAmerica/Mexico.pdf#page=24)
+· [Manuscript film listing](https://www.cubagenweb.org/pass.htm)
+· [AGI book 2](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/167286)
