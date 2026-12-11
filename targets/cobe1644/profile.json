@@ -1,0 +1,347 @@
+{
+ "schema_version": 1,
+ "target": "cobe1644",
+ "title": "Ciphered 'Pronota' on a mustering place for Landgrave Johann of Hesse-Braubach, in the file on Johann Christoph Cobe's mission, Hesse-Darmstadt 1644 (catalogue 1635)",
+ "documents": [
+  {
+   "id": "pronota-1644",
+   "read": "read in part",
+   "shelfmark": "Hessisches Staatsarchiv Darmstadt, D 4 Nr. 115/5, images 12 (right leaf) and 13 (both leaves)",
+   "date": "1644 (undated; calls 1643 the past year; the clear papers of the file are of 26-27 June 1644)",
+   "year": 1644,
+   "country": "Holy Roman Empire",
+   "route": "unknown (unsigned memorandum, Hesse-Darmstadt chancery or Landgrave Johann's side; for the envoy sent to [100])",
+   "places": {
+    "from": "unknown",
+    "to": "unknown"
+   },
+   "language": "German",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 1788,
+    "distinct": 68,
+    "unit": "mixed",
+    "measured": true,
+    "file": "ciphertext.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Contributor's transcription (Anthropic Claude, directed by Craig Vander Galien), from the HStAD JPEGs of images 12 and 13, with pixel positions for every sign (transcription.tsv); a second reader (OpenAI Codex) copied 21 lines blind: 637 of 685 letter signs and 15 of 20 codes agree. About 88 signs (lines A03, A04, B10, C11) compared on the images in the project review of 11 Dec 2026: no differences.",
+    "corrections": 0,
+    "image_quality": "good",
+    "notes": "ciphertext.txt is derived here from transcription.tsv: letter signs, nulls and [codes] only (1,715 signs + 73 code slots = 1,788 measured; 55 sign classes + 19 code types, 68 distinct as measured because the measure strips the dot from the six dotted variants 9:, r:, c:, i:, m:, 2.). Three signs were changed on the image after decoding (column first_reading). Doubtful signs are listed in contributor_vandergalien/TRANSCRIPTION_DOUBTS.md."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "A German letter cipher of 55 sign classes (figures, letter shapes and drawn marks) with homophones and 19 null signs, plus a small nomenclator of 19 code types (numbers 43-105 and capitals) for persons, powers, conjunctions and an honorific.",
+  "symbol_kind": "digits and symbols",
+  "distinct_symbols": 74,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "names",
+    "places",
+    "titles",
+    "common words"
+   ],
+   "unread_groups": 19
+  },
+  "nulls": {
+   "present": true,
+   "count": 19
+  },
+  "key_order": "unknown",
+  "word_division": "none",
+  "notes": "Signs include letter shapes (t, b, m, r, e, c, n, i, l, o, p) as well as figures and marks; dotted variants (9:, r:, c:, i:, m:, 2.) read as the plain sign. 399 of 1,715 signs (23%) are nulls; only five null signs (hash, tri, o, venus2, +) have outside support in the 1643 glosses. The alphabet is the one glossed in D 4 113/9 fol. 2 and 5 ('obristl. Willichs Alphabeth' as the contributor reads the note on fol. 5). Of the 19 code types, 11 have a probable value from context and 8 are open; none has a value from a key."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No edition or decipherment of 115/5 found (DECODE, the contributor's 53 Google Books queries and Theatrum Europaeum V, two web searches in review). The contemporary interlinear decipherment of two other letters in the same alphabet (D 4 113/9 fol. 2 and 5) exists in the archive; by the contributor's record it was opened only after the key was fixed and used as a test. Phrases from the contributor's own earlier OpenAI Codex partial reading were known before the fit.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Craig Vander Galien directed AI sessions (Anthropic Claude: transcription, key fit, reading, translation and coordination; OpenAI Codex: earlier partial reading, a blind second transcription of 21 lines, gloss alignment and checks) and sent the result as issue #1792 (repository CraigVG/cobe-1644-pronota-cipher, tag v1.0.0). The project reviewed it (counts, replay, a sign check on the images, language check, catalogue correction) and filed the target.",
+  "tools": [
+   "contributor's code/fit/solve.cpp and refit.py (simulated annealing with a 5-gram German letter model; not copied, see tag v1.0.0)",
+   "contributor's code/replay.py (run here with python -I)",
+   "review script scratchpad/review/scripts/cobe_check.py (independent recount, not kept)",
+   "lang.lm.best_language"
+  ],
+  "models": [
+   "Anthropic Claude",
+   "OpenAI Codex"
+  ],
+  "sessions": "unknown",
+  "first_date": "2026-11-03",
+  "last_date": "2026-12-11"
+ },
+ "solution": [
+  {
+   "date": "2026-11-03",
+   "kind": "access",
+   "what": "Catalogue vetting (project, German portals sweep 2 review): images 12 and 13 of D 4 115/5 seen; letter-like cipher with # and + signs, capitals and code numbers 43-105; no gloss or clear copy in the file; D 4 141/2 image 5 and 127/2 image 10 judged unlike; 239/1 and catalogue 568's key B not compared; no DECODE record, no edition found. Verdict open, entered as catalogue 1635.",
+   "result": "worked"
+  },
+  {
+   "date": "unknown",
+   "kind": "transcription",
+   "what": "Contributor: sign-by-sign transcription of images 12 and 13 (63 lines, 1,715 letter and null signs of 55 classes, 73 code slots of 19 types, clear words), fixed before any decoding, with pixel positions; a blind second copy of 21 lines by OpenAI Codex agrees on 637 of 685 letter signs and 15 of 20 codes; the 9/g and 4/+ distinctions tested by image similarity (77 of 84 and 60 of 66 predicted).",
+   "result": "worked"
+  },
+  {
+   "date": "unknown",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Contributor: homophonic substitution with nulls fitted to page A (image 12) alone by simulated annealing on a 17th-century German 5-gram letter model (Grimmelshausen, Guericke; Gutenberg 53054, 55171, 59081); no crib, codes, clear words or spaces used. The first fixed key spells 66 of 130 words on pages B and C, which the fit never saw; a later run of the same program 106 of 130 (it found the linked pair b = h, n = c that the first missed).",
+   "result": "worked"
+  },
+  {
+   "date": "unknown",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Contributor: held-out test of the page-A key on pages B and C: -2.46 per letter against -5.99 mean and -4.55 best of 2,000 random deals of the same values.",
+   "result": "worked"
+  },
+  {
+   "date": "unknown",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring",
+    "contextual inference",
+    "manual reconstruction"
+   ],
+   "what": "Contributor: key extended over the whole text with no value set by hand (116 of 130 held-out words), then reading for sense changed seven values (lambda = tt, qlong = ae, venus1 = x; merc1, qbar, loopbar, 5bar as nulls) and settled spelling (ll, ff, v, y, j, umlauts). Final key (key.tsv, 55 signs graded A 38, B 5, C 12): 127 of 130 held-out words; 223 of 231 words on the internal count, 176 of 231 with only outside-supported nulls.",
+   "result": "worked"
+  },
+  {
+   "date": "unknown",
+   "kind": "verification",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Contributor: the final key compared with the contemporary interlinear decipherment of D 4 113/9 fol. 2 and 5 (250 signs aligned, 243 of certain shape): 227 of 243 agree with period spelling folded (216 literal); page-A key 207; random deals mean about 13, best 91 in 20,000. Disagreements: r glossed e three times, p for ff twice, qlong = a once, four single cases. The gloss signs were read with the gloss in view; no outside time-stamp shows the key was fixed before 113/9 was opened.",
+   "result": "worked"
+  },
+  {
+   "date": "unknown",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Contributor: the 19 code types valued from context and the clear papers of the file (credential image 11, side memorial image 18): 11 probable (62 Johann of Hesse-Braubach, 63 Georg II, 88 the King of Denmark, 83 Archbishop Friedrich, 79 France, 43 the Hessian opposing party, 102 an honorific, A und, H daß, J oder, E nicht), 8 open (B, C, K, L, ß, 100, 101, 105).",
+   "result": "partial"
+  },
+  {
+   "date": "unknown",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Contributor: D 4 206/6 images 61-62 (alphabet for Georg, 1658: 3 of 12 shared signs agree) and D 4 127/2 image 10 (a number table of 1636, none of these signs) are not the key; D 4 239/1 looked at only to image 8; D 4 141/2 not checked.",
+   "result": "failed"
+  },
+  {
+   "date": "unknown",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Contributor: the final key applied to the published sign labels of Todenwarth's letters (todenwarth1643, todenwarth1643b): 22 Nov 1643 probably the same alphabet (no random key of 5,000 fits German as well; D2 'halben', D3 'ain', D7 'nicht', D12 'es' read), 15 Nov a different table. Images not seen; an untested proposal.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "literature search",
+   "what": "Contributor: 53 Google Books queries (decoded phrases, names, dates in German and Danish), machine-read Theatrum Europaeum V, Cyphersolver, DECODE, Tomokiyo, Lasry and HistoCrypt searches: no edition or decipherment. The Arcinsys finding aid search hit a bot check and was dropped.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Project review of issue #1792 (AI agent): code/replay.py run with python -I on the copied files, every check passes; an independent recount from words.tsv and transcription.tsv gives 223/231, 176/231, 223/304, 176/304 exactly, and a conservative column re-derived by explicit rule has zero differences (133 words with no null inside against the contributor's 132); key.tsv applied to each word's signs spells 228 of 231 words, the other three being the declared supplied-letter words; the 113/9 gloss test reproduces 216/227/243 (random deals best 78 of 243 in 2,000). lm.best_language on the 231 words: de-1640s -1.591 per character, de-1500s -1.65, de-modern -1.90.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "Project review: about 88 signs on images 12 and 13 (lines A03, A04, B10, C11) cropped from the pixel positions in transcription.tsv and compared with the transcription: no differences; C11.10 is a plain cross, so nachthei‹l› keeps its supplied letter. The credential on image 11 checked: addressed to Friedrich, archbishop-elect of Bremen and bishop of Verden, not Friedrich III of Holstein-Gottorp as catalogue 1635 has it.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Project review: reading_de.md read as coherent 1640s chancery German, the cipher words knitting into the clear words; strict count (code slots and supplied letters as holes) 223 of 304 words, 73.4%: under the 80% of the 'read in part, open avenues' tier, with the key-sheet avenues (D 4 141/2, the rest of 239/1, the finding aid in Chrome) still workable, so filed in progress.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Project review, statistical validation (docs/_validate.py): 1715 tokens, 55 types, de-1640s order 4: reading -1.766 per letter; random keys -5.968 (z 6.7); key annealed onto shuffled ciphertext best -3.527 (mean -3.585, z 41.5); annealer on the real text -1.839. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-11",
+   "model": "de-1640s",
+   "file": "validation.tsv",
+   "tokens": 1715,
+   "types": 55,
+   "tokens_per_type": 31.18,
+   "score": -1.766,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -5.968,
+     "sd": 0.629,
+     "max": -4.099,
+     "z": 6.7,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.585,
+     "sd": 0.044,
+     "max": -3.527,
+     "z": 41.5,
+     "p": 0.1429
+    }
+   },
+   "power": -1.839,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -1.766; polyphony 0.0; 73 unread tokens left out; annealer on the real text from random keys reached -1.839"
+  },
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The letter key was fitted by simulated annealing with a German letter model on the signs of image 12 alone and extended over the text (contributor_vandergalien/KEY_METHOD.md); the 1643 interlinear decipherment of D 4 113/9 was opened afterwards and used only as a test, and its one gloss-derived value (F = v) is not in this text.",
+  "contribution": [
+   "catalogue correction"
+  ],
+  "fraction_read_method": "measured",
+  "fraction_read_source": "words.tsv internal_count column (223 of 231 words in letter signs) plus the 73 code slots of transcription.tsv counted as holes: 223 of 304 words; reproduced by code/replay.py and an independent recount in the review of 11 Dec 2026",
+  "fraction_read_unit": "words",
+  "fraction_read": 0.734,
+  "codes_open": {
+   "open": 19,
+   "total": 19,
+   "tokens_open": 73
+  },
+  "key_evidence": "The contemporary interlinear decipherment of two letters of November 1643 in the same alphabet (HStAD D 4 113/9 fol. 2 and 5) agrees with the final key in 227 of 243 signs (period spelling folded; 216 literal; random deals best 78-91); the key fitted to image 12 alone spells 66 of 130 words on image 13, which it never saw.",
+  "verification": [
+   "contemporary decipherment",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "vandergalien",
+    "role": "solution",
+    "date": "2026-12-11",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1792",
+    "note": "Transcription, key recovered from the cipher, German reading and English translation of catalogue 1635 (issue #1792; repository CraigVG/cobe-1644-pronota-cipher, tag v1.0.0), with the catalogue correction of the addressee."
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1643",
+    "note": "Interlinear decipherment of D 4 113/9 fol. 2 and 5, used as outside evidence for the key (not to build it)."
+   }
+  ],
+  "key_file": [
+   "key.tsv",
+   "codes.tsv"
+  ],
+  "gaps": [
+   {
+    "item": "19 code types, 73 slots (8 open, 11 probable from context, counted as holes)",
+    "blocker": "workable",
+    "detail": "No key sheet found so far (D 4 206/6 and 127/2 are not the key). D 4 Nr. 141/2, the key catalogue 568 names for Georg II's letters, not checked; D 4 Nr. 239/1 ('Auflösungen') seen only to image 8; the Arcinsys finding aid not searched for a 'Willich' alphabet because a script hit a bot check (continue in Chrome)."
+   },
+   {
+    "item": "nulls without outside support: dblbar, g, i, merc2 (47 words between the internal and conservative counts)",
+    "blocker": "no-key-material",
+    "detail": "The 1643 glosses do not show them; the Todenwarth 22 Nov 1643 images are not public; a key sheet from the avenues above would settle them."
+   },
+   {
+    "item": "p (conflicting evidence), l, pshort: 3 words",
+    "blocker": "no-key-material",
+    "detail": "p has no letter on 113/9 fol. 2 and stands for ff on fol. 5; as above."
+   },
+   {
+    "item": "supplied letters in welch‹en›, gewe‹s›en, nachthei‹l›",
+    "blocker": "illegible",
+    "detail": "Not on the page: the scribe left the letters out (nachthei‹l› checked on the image)."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "pronota-1644",
+    "label": "Pronota, D 4 Nr. 115/5 images 12-13",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading_de.md",
+    "translation": "translation_en.md",
+    "state": "read in part",
+    "language": "de",
+    "clear_markup": "*",
+    "cipher_words": 304,
+    "holes": 81,
+    "read_share": 0.734,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #1792 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-11",
+     "note": "The sentences are coherent German with the right syntax and fit the clear papers of the file (the side memorial of 27 June 1644 asks the same France/Hessen question), so not C/D. Not A: the holes are not scattered: 73 code slots in 304 tokens (one in four), including the main actors (62, 63, 88, 83, 79, 43, 102) and the conjunctions A/H/J/E, so the sense of several clauses rests on context-valued codes; and 23% of signs are nulls, the main freedom in the fit (only 5 of 19 null signs have outside support)."
+    },
+    "summary": "An unsigned memorandum for the envoy of Landgrave Johann of Hesse-Braubach [62]: Johann has asked his brother Georg II of Hesse-Darmstadt [63] for a mustering place on his land for three or four weeks, outside fortified places, the recruits paying cash; Georg will consent only if France [79] stays out of the quarrel with the King of Denmark [88] and the Hessian opposing party [43], probably Kassel, does not interfere, and counts on the King and Archbishop Friedrich of Bremen [83] to protect his interests, citing a declaration dated Friderichsburgk, 13 December 1643. 223 of 304 words read, every code a hole."
+   }
+  ],
+  "notes": "Filed in progress from issue #1792 (Craig Vander Galien, 11 Dec 2026). Contributed: the project checked the counts, the replay, about 88 signs and the catalogue correction. The status waits on the key-sheet avenues (D 4 141/2, the rest of 239/1, the Arcinsys finding aid in Chrome); if none gives a key every gap is outside-blocked and it becomes read in part, 223 of 304 words."
+ }
+}
