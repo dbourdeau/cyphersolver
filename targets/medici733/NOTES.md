@@ -675,3 +675,24 @@ families.
 python targets/medici733/inspect_signs.py SCANS /tmp/medici-v123.jpg \
     v1.23 r7.30 r15.3 r6.6 r16.4 v15.21
 ~~~
+
+### Overbarred cross and ring on the recto
+
+At **r13.26**, a horizontal crosses a dark short upright,
+with a longer detached bar above. The registered verso
+has a tall curve and irregular lower strokes. It lacks the
+detached bar and the straight central upright of the cross.
+The recto matches the overbarred cross **r2.23**.
+
+At **r20.26**, a rounded ring and a short detached bar are
+visible without competing strokes in the registered verso
+crop. Their placement matches the overbarred ring **r4.21**.
+Add both assignments. At **r13.17**, the dark reverse
+includes a lower enclosure, so the outline of the overbarred
+body still cannot be classified securely. The final export
+now has **860 of 1,107** assigned signs in 97 families.
+
+~~~sh
+python targets/medici733/inspect_signs.py SCANS /tmp/medici-overbars-new.jpg \
+    r13.13 r13.17 r16.21 r13.26 r2.23 r20.26 r4.21
+~~~
