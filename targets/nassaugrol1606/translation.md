@@ -77,3 +77,22 @@ as a word. The manuscript sequence leaves open who arrived, who
 fell ill, and whether the writer is the subject of the departure
 clause. See the [reading notes](frame04-reading.md) and the
 [decoding output](frame04-replay.txt) for individual signs.
+
+## German reading of the neutrality passage
+
+> **[?nevtraliteit]** bey **Cleve** [?belangt], haben **Moritz** es
+> **[4 cipher signs]** [?bey] **[7 cipher signs]** und **[?ich]**,
+> aber als **Feindt** […]
+>
+> **[4 cipher signs]** [?dar bey] […] **[?nevtraliteit]** da und
+> wan […] der **[?ertzhertzog]** den gleichen [?thun wirt],
+> bewilliget [?ist] […]
+>
+> und **[2 unresolved signs]** [?eingehendiget] […]
+
+The groups follow the final lines of frame 4. The comma after
+*wirt* is editorial. The reading suggests assent conditional
+on the archduke doing the same. The gaps leave the parties'
+exact commitments and what was handed over uncertain. See
+the [reading notes](frame04-reading.md), [vocabulary comparisons](vocabulary-signs.md),
+and [decoding output](frame04-replay.txt).
