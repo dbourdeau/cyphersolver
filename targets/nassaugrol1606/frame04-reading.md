@@ -798,13 +798,19 @@ precedes three cells at frame 4 x=1688–1717,
 y=1491–1505. The lower grid yields `{gq}ie`.
 A longer run follows at x=1726–1851, y=1492–1507.
 Eleven cells fit *vfzvbrechen*, modern *aufzubrechen*
-(“to depart”). The first open-top cell can give bare f.
-The next has the same outline with faint interior ink,
-allowing z. An open-right cell follows and can give v
-used as u. This gives *vf-zv* before the seven-cell
-*brechen*. Its first e is a weak-sided box. The
-z and v points remain uncertain, and the word's
-connection to the earlier K remains open.
+(“to depart”). The first four cells are `[? ∪0 ∪? [?`
+in the sign copy. The first bracket can give v, used
+as u. The second cell is bare ∪ for f and the third
+has the same outline with uncertain interior ink,
+allowing z. The fourth can give v if its faint lower
+stroke belongs to the open-right bracket. Compare
+frame 4 x=1723–1848, y=1486–1513 and frame 3
+x=1715–1849, y=1469–1499. Neither bracket has two
+separately visible points, so this run cannot confirm
+the v points proposed in *consvmiren*. The remaining
+seven cells fit *brechen*, with a weak-sided box for
+the first e. The word and its connection to the
+earlier K remain provisional.
 
 ### Campaign testimony
 
