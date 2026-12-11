@@ -375,3 +375,28 @@ detail. The repeated diagonal at 2.13 is around
 x550 on the same image.
 [BnF, six-line detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/4743,864,2865,723/max/0/default.jpg)
 · [Slip transcription](slip_fr.txt)
+
+## The opening of jamais at the line break
+
+After the *que* sign, line 1 ends in an upright
+above two low loops, a small open curve, and a
+descending stroke with small marks above it.
+In the alphabet the looped upright is one of
+the **i** forms. This is compatible with initial
+**i/j** in *iamais*. The small curve has a less
+complete return than the **a** at 1.15 and 2.14.
+The last sign retains a descending stem and a
+small dot to its right. Its outline gives no
+secure match to the alphabet's **m**.
+
+Line 2 starts with independently supported
+**a i s**. The two lines therefore give support
+for the initial **i/j** and the ending *-ais*,
+while the slip supplies *jamais* and leaves the
+middle of the word uncertain under the key.
+
+On the 1432 × 361 detail use (1280, 10)–(1415, 87)
+for line 1, (10, 76)–(159, 135) for the start of
+line 2, and (636, 16)–(691, 71) for the **a** control.
+[BnF detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/4743,864,2865,723/max/0/default.jpg)
+· [Published alphabet](https://cryptiana.web.fc2.com/code/henryiii_Chasteauneuf.png)
