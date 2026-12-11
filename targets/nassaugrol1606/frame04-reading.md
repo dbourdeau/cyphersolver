@@ -525,6 +525,17 @@ the bracket and does not substitute the top-left
 corner required by the candidate. The word division
 across the line break remains provisional.
 
+The marriage contract of Ernst Casimir and Sophia Hedwig
+of Braunschweig-Wolfenbüttel is dated 7 August 1606,
+before this letter. The contract catalogue names both
+fathers as parties and identifies the Nassau copy as
+HHStAW, 170/II, Nr. 1606. Ernst Casimir and Sophia Hedwig
+married on 8 June 1607. These dates give independent
+context for discussing wedding affairs in October 1606.
+They leave the Hague connection and the mismatched
+eighth sign unresolved. [Marriage contract no. 316](https://dynastische-ehevertraege.online.uni-marburg.de/en/vertraege/316.html)
+· [Biographical entry for Ernst Casimir](https://www.dbnl.org/tekst/molh003nieu01_01/molh003nieu01_01_1354.php)
+
 The end of the *Sachen halben* line supplies further clear
 context (frame 4 x=1570–1940, y=880–914). The words after
 *hat* appear to read *wie E. L. L. auß* [three cipher
