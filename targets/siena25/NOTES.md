@@ -190,3 +190,27 @@ identifies a Saturday arrival in Siena. The itinerary
 comparison still leaves the writer, date and the
 isolated sign after *questo* unresolved.
 [Kovács, p. 26 n. 130, citing ASS, Concistoro 1926, no. 53](https://real.mtak.hu/21223/1/E%20Kovacs%20Peter%20Zsigmond%20Sienaban.pdf#page=26)
+
+### The shared verb stem in the two clauses
+
+The opening uses `3 I 9 I PHI PI X F` for *diliuera*.
+The closing repeats all eight signs in that order and
+appends `HL PI` (*se*) within the same point-delimited
+group. This yields *diliuerase* mechanically. Reading
+it as an imperfect subjunctive with a single **s**
+is consistent with the slip's *prosimo* and *esare*,
+which also write a single **s** where the normalized
+forms have **ss**. Neither spelling requires a change
+to the key.
+
+TLIO documents the spelling *diliverare* under both
+the verb for deciding and the verb for freeing or
+delivering. In line 2, the governing context is a
+decision to leave and be at Siena. In line 9, the
+uncertain words before and after the verb prevent
+the shared stem alone from fixing the syntax. The
+replay keeps the written form and the isolated sign
+after *questo* remains unassigned.
+[TLIO, deciding](https://tlio.ovi.cnr.it/voci/016009.htm)
+· [TLIO, freeing](https://tlio.ovi.cnr.it/voci/016010.htm)
+· [Sign transcription](transcripts/no25.txt)
