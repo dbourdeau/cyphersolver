@@ -193,3 +193,5 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 2026-12-12 — Checked the line 22 doublet flanks. The right-hand bases differ, and opposing ink leaves the proposed identities at r22.19 and r22.21 open.
 
 - 2026-12-12 — Searched for longer repeats differing at one classified position. Confirmed the distinct overbarred cup and curl in the sole nine-sign pair.
+
+- 2026-12-12 — Extended the one-position recto offset through r9.33/r19.17 and found a tie between skipping r19.11 and r19.12 on classified evidence alone.

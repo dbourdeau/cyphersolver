@@ -1021,3 +1021,39 @@ Run `python gap_repeat_control.py` from this directory.
 Lengths count the signs retained after the single omission.
 Unknown signs are excluded from both windows, and windows
 on the same section cannot share manuscript positions.
+
+### Comparing every placement of the extra recto sign
+
+Extend the recto comparison through **r9.33** and **r19.17**.
+In the current export, the three classified positions
+**r9.31–33** agree in order with **r19.15–17**. Test every
+possible single omission in the 16-sign second window and
+count known family disagreements and comparisons with an
+unassigned member separately.
+
+| Omitted position | Known differences | Unassigned comparisons |
+| --- | ---: | ---: |
+| r19.10 | 1 | 3 |
+| r19.11 | 1 | 2 |
+| r19.12 | 1 | 2 |
+| r19.13 | 1 | 3 |
+
+Every other omission has at least two known differences.
+Both leading alignments have 12 exact family matches, the
+overbarred cup/curl difference, and two unassigned comparisons.
+The two ticks at **r19.12** fit the overbarred seven at
+**r9.28** less closely than the short upper bar at **r19.11**.
+That graphic comparison favors setting aside r19.12 in the
+alignment, while the family counts alone leave a tie. Both
+written positions remain in the transcription.
+
+~~~python
+rows = [row for row in transcription() if row[0] == "r"]
+positions = {row[2]: i for i, row in enumerate(rows)}
+first = rows[positions["r9.19"]:positions["r9.33"] + 1]
+second = rows[positions["r19.2"]:positions["r19.17"] + 1]
+for j, omitted in enumerate(second):
+    pairs = [(a[5], b[5]) for a, b in zip(first, second[:j] + second[j + 1:], strict=True)]
+    print(omitted[2], sum(a != b and "?" not in (a, b) for a, b in pairs),
+          sum("?" in (a, b) for a, b in pairs))
+~~~
