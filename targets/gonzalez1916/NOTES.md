@@ -51,7 +51,7 @@ Post-break archival verification of `UNM item 506 fol. 38` (Obregon -> Gen. Jaci
 
 ## Zero-Shot Out-of-Sample Sibling Confirmation (`#5766` and `#5772`)
 
-Applying the frozen `QJSV` key (`key.tsv`) unchanged (zero parameter edits) to the two follow-up telegrams in the same May 1916 exchange yields immediate Spanish prose on both:
+Applying the frozen `QJSV` key (`key.tsv`) unchanged (zero parameter edits) to the two follow-up telegrams in the same May 1916 exchange yields immediate Spanish prose on both. Not reproduced from the repository: the sibling transcriptions and the script that scored them are not shipped here, so the numbers below (tokens, z-scores) are the author's own and could not be re-run by the reviewers (PR #1845 review, 11 Dec 2026); the author has been asked to add them in a follow-up.
 
 - **Catalogue `#5766` (`UNM 506 fols. 28-29`, 9 May 1916, Obregon -> Gonzalez):** `215` tokens (`53` types, `9` runs), `lex = 0.7907` vs 1,000 shuffled controls (`best = 0.2512`, `z = +17.84`), `es-modern o5_ns = -1.5532`.
 - **Catalogue `#5772` (`UNM 507 fols. 9-10`, 10 May 1916, Gonzalez No. 10 -> Obregon, `UNM 507` PDF SHA-256 `e8a5baee79318c9c0b8c084ffaa5e9fb922c784bdbc58e8f6e25163dd76772f6`):** `151` tokens (`52` types, `11` runs), `lex = 0.7550` vs 1,000 shuffled controls (`best = 0.2252`, `z = +16.57`), `es-modern o5_ns = -1.4440`.

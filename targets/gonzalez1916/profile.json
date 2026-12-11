@@ -128,6 +128,7 @@
       "date": "2026-12-11",
       "kind": "verification",
       "technique": [
+        "plaintext matching",
         "statistical test"
       ],
       "what": "Post-break sibling verification: UNM 506 fol. 38 (Obregon -> Trevino, 9 May 1916, clear Spanish + 4-band key RBHD) independently confirmed 13/13 repaired words verbatim (0 unconfirmed holes, 30/30 read); frozen QJSV applied zero-shot to #5766 (215 tokens, lex=0.7907, z=+17.84, o5=-1.5532) and #5772 (151 tokens, lex=0.7550, z=+16.57, o5=-1.4440).",
@@ -183,6 +184,14 @@
         "cipher_words": 30,
         "holes": 0,
         "cipher_markup": "⟦⟧",
+        "reading_review": {
+         "grade": "A",
+         "by": "PR review of #1845 (AI agent, for the maintainers); not a person",
+         "date": "2026-12-11",
+         "reader_kind": "model",
+         "independent": true,
+         "note": "Spanish throughout (Canuto Reyes, Ceniceros, Contreras at San Juan del Rio, trigo, ganado, destroying harvests, reinforcing positions, treaties). All 13 bracketed slips are confirmed by Obregon's second encipherment on UNM 506 f. 38, checked on the scan."
+        },
         "summary": "Durango Governor General Arnulfo Gonzalez Medina reports to War Minister General Alvaro Obregon that forces under Canuto Reyes, Severino Ceniceros, and Calixto Contreras at San Juan del Rio are ignoring headquarters' orders, recruiting men, seizing wheat and livestock, destroying harvests, and reinforcing advantageous positions despite existing treaties and agreements."
       }
     ],
