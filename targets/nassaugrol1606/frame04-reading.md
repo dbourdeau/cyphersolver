@@ -568,8 +568,15 @@ and the same final box, lower-right corner and top-left
 corner. The two occurrences support the word division
 and the proposed *neutraliteit*. The first is followed
 by clear *bey*, a circular sign with two short legs, and
-probable *belangt* (“concerns”). Moritz appears next
-after clear *haben*. The circular sign probably reads *Cleve*.
+probable *belangt* (“concerns”). In frame 4
+(x=1407–1453, y=1514–1530) and frame 3
+(x=1399–1446, y=1503–1518), the handwritten word
+has a descending loop before the final tall stroke,
+consistent with *-gt*. A small isolated mark and a
+gap follow before clear *haben*. This supports
+a clause break after *belangt*, with Moritz named
+after *haben*. The circular sign matches *Cleve*
+in the towns key.
 
 ### The words after Moritz
 
