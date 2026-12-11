@@ -276,3 +276,5 @@
 - 2026-12-12 — Tested every swap and every move of up to four consecutive signs in the amount. No tested displacement improves either 530 spelling beyond its fit in written order.
 
 - 2026-12-12 — Tested the freight amount against itself with no outside key. The 520 alignment is internally consistent, while both 530 spellings require exceptions for signs 30 and hash.
+
+- 2026-12-12 — Extended the internal freight check to all three-digit amounts. 520 alone is exact at the written length. The shorter 507 requires dropping sign 216.

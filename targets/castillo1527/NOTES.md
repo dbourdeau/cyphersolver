@@ -8106,3 +8106,63 @@ for spelling in ("quinientoseveintepesosdeoro", "quinientosetreintapesosdeoro",
     best = min(row[0] for row in trials)
     print(spelling, [row for row in trials if row[0] == best])
 ~~~
+
+### All three-digit amounts under the internal sign test
+
+Use the same single spelling per amount as the
+100–999 comparison. Of the 900 amounts, 37 have
+the written length of 27 signs. Forty are one
+letter shorter and forty are one letter longer.
+For those classes, test all ways of omitting one
+written sign or one proposed letter, respectively.
+Evaluate only conflicts among repeated cipher
+families, with no key from outside the price.
+
+| Proposed length | Best amount | Remaining sign conflicts |
+| --- | ---: | ---: |
+| 26, one written sign omitted | 507 | 0 |
+| 27, written length retained | 520 | 0 |
+| 28, one proposed letter omitted | 514, 530, 615, 620, 920 | 2 |
+
+At the written length, 515 is the next closest
+with one internal conflict. The exact 507 trial
+requires omitting position 216, the sign `30`
+that reads **u** in *veinte*. The internal check
+therefore discriminates the written-length
+readings while identifying what a shorter
+alternative would require. In the independent
+outside-key comparison, 507 still costs one
+edit on the verso and three on the recto.
+
+~~~python
+from collections import Counter, defaultdict
+
+from candidate_check import number_spellings
+from capacity_check import normalize
+from replay import rows
+
+signs = [g for row in rows("decipherment.tsv") for g in row["reviewed_groups"].split()][204:231]
+hundreds = "ciento dozientos trezientos quatrocientos quinientos seyscientos setecientos ochocientos nouecientos"
+results = defaultdict(list)
+for n, hundred in enumerate(hundreds.split(), 1):
+    for rest, suffix in {0: "", **number_spellings("un")}.items():
+        phrase = normalize((hundred + ("e" + suffix if rest else "") + "pesosdeoro").replace(" ", ""))
+        difference = len(phrase) - len(signs)
+        if difference == 1:
+            trials = [(signs, phrase[:i] + phrase[i + 1:]) for i in range(len(phrase))]
+        elif difference == -1:
+            trials = [(signs[:i] + signs[i + 1:], phrase) for i in range(len(signs))]
+        elif difference == 0:
+            trials = [(signs, phrase)]
+        else:
+            continue
+        scores = []
+        for glyphs, letters in trials:
+            evidence = defaultdict(Counter)
+            for sign, letter in zip(glyphs, letters, strict=True):
+                evidence[sign][letter] += 1
+            scores.append(sum(sum(c.values()) - max(c.values()) for c in evidence.values()))
+        results[difference].append((min(scores), 100 * n + rest))
+for difference, scores in sorted(results.items()):
+    print(difference, len(scores), sorted(scores)[:5])
+~~~
