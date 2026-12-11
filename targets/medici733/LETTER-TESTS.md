@@ -880,3 +880,50 @@ for width in range(7, 10):
             if len(windows) > 1 and len(set.union(*(window[2] for window in windows))) == 2:
                 print(width, omitted, windows)
 ~~~
+
+### Manuscript checks suggested by two unresolved positions
+
+Compare windows of seven to nine signs, requiring exact agreement
+at all classified positions and a classified counterpart for each
+unknown. The longest candidate is the already checked eight-sign
+r6.21 / v2.16 comparison, with r7.1 unresolved. At seven signs there
+are two candidates with two unknowns. One compares r9.23–29 with
+r19.6–12. The other compares **r9.24–30 / v8.13–19** and predicts
+a crossed bar with a rising hook at v8.18 and a barred ring at
+v8.19.
+
+The native image shows the bar and oblique at v8.18, but the
+right terminal overlaps a dark upright on the registered recto.
+Its curved return cannot be confirmed. At v8.19 the visible
+foreground is a rounded curl opening to the left. The intersecting
+oblique appears in the registered reverse. The closed body and
+detached overbar visible at r9.30 are both missing from the
+foreground at v8.19. Leave both verso positions unassigned.
+
+Inspect the four images with:
+
+~~~sh
+python inspect_signs.py SCANS gaps.png r9.29 v8.18 r9.30 v8.19
+~~~
+
+To reproduce the search, use `sections` above and group windows by
+the positions left out and their remaining classified families:
+
+~~~python
+from itertools import combinations
+
+for width in range(7, 10):
+    for count in (1, 2):
+        matches = defaultdict(list)
+        for rows in sections.values():
+            for start in range(len(rows) - width + 1):
+                refs, forms = zip(*rows[start:start + width])
+                for holes in combinations(range(width), count):
+                    pattern = tuple(form for i, form in enumerate(forms) if i not in holes)
+                    if "?" not in pattern:
+                        matches[holes, pattern].append((refs, forms))
+        for (holes, _), windows in matches.items():
+            for (left, a), (right, b) in combinations(windows, 2):
+                if all((a[i] == "?") != (b[i] == "?") for i in holes):
+                    print(width, left[0], right[0], [(left[i], a[i], right[i], b[i]) for i in holes])
+~~~
