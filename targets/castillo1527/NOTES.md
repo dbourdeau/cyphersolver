@@ -9622,3 +9622,28 @@ freight passage. The amount in that edition
 still awaits direct inspection.
 [Instituto Riva-Agüero, Lohmann Villena inventory, PDF p. 14](https://ira.pucp.edu.pe/wp-content/uploads/2020/06/GLV-Registros-2900-a-2999.pdf#page=14)
 · [Library catalogue and access](https://ira.pucp.edu.pe/biblioteca/)
+
+### A later Castillo memorial and a derivative chronology
+
+A separate memorial by Castillo against Diego López
+de Salcedo is cited under **AGI, Indiferente General
+1092, no. 36** and dated 1531. The published extract
+concerns the treatment of Indigenous people and gives
+no freight amount. This is a new shelfmark to check
+for testimony from Castillo about the same governor,
+separate from the certified memorial at Patronato 26,
+R. 5, ff. 138–141. The full 1531 text was not located
+in the public catalogue search.
+[Published citation, p. 19 n. 11](https://archivos.juridicas.unam.mx/www/bjv/libros/8/3883/6.pdf#page=1)
+· [PARES, Indiferente 1092 contents](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/contiene/303327)
+
+The 1976 account in *Revista del Pensamiento
+Centroamericano* places Castillo's arrival in late
+1526, but its note 34 points back to Somoza I,
+pp. 293–299. That is the already used memorial
+edition. The account supplies no separate date or
+price witness. The earlier dating therefore cannot
+override the 20 March 1527 treasury terminus or
+the cipher's proposed 5 March.
+[1976 account, PDF p. 89](https://sajurin.enriquebolanos.org/docs/RC_1976_07a09_N152.pdf#page=89)
+· [Note 34, PDF p. 104](https://sajurin.enriquebolanos.org/docs/RC_1976_07a09_N152.pdf#page=104)
