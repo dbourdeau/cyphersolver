@@ -2922,3 +2922,46 @@ the printed memorial gives 530 for the agreed sum with
 Hernán Pérez. The surviving statements do not establish
 whether the party's expense was part of either reported
 charter figure.
+
+### *Hasta que* and the older *fasta* spelling
+
+Enciso's July 1512 claim for expenses distinguishes a
+fare for himself and his servants to Hispaniola from
+the estimated cost of a small vessel onward from
+Hispaniola to Urabá. In the first leg he calls the
+charge *flete* and introduces the destination with
+*fasta la Española*. This attests the older spelling
+in a comparable passage about transport. Castillo's own
+20 May letter writes *asta aquí* for the endpoint of
+his passage. In the cipher, the proposed construction
+is temporal, “until the factor and I took a boat.”
+[Enciso's claim, printed p. CLXXXVII](https://binal.ac.pa/wp-content/uploads/r_dig/X_VDE_parte_7.pdf#page=18)
+· [Castillo, 20 May, PDF p. 3](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2046.pdf#page=3)
+
+With the freight and capacity passages withheld, positions
+151–158 give `?asta?ue`. Both *hasta que* and *fasta que*
+fit the resolved signs without edits. *Asta que* requires
+one omission, and *hasta aquí* costs two edits. If the
+earlier word is *flete* or *fleyte* and 151 starts *fasta*,
+the two initial f's would use different signs, `L4` at 145
+and `curledCross` at 151. Both values are inferred from
+this passage, so that would be a possible homophone
+assignment without independent witnesses. The scan and
+these period parallels leave the initial of *hasta*
+provisional and do not settle the preceding blot.
+
+Replay from the target directory.
+
+~~~python
+from capacity_check import distance, normalize, pattern_at, sign_evidence
+from replay import rows
+
+groups = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+omit = ((142, 158), (179, 204))
+words = [w for w in rows("word_alignment.tsv")
+         if all(int(w["last"]) < a or int(w["first"]) > b for a, b in omit)]
+pattern, counts = pattern_at(groups, sign_evidence(groups, words), 151, 158)
+print(pattern, counts, groups[144], groups[150])
+for text in ("hasta que", "fasta que", "asta que", "hasta aquí"):
+    print(text, distance(pattern, normalize(text.replace(" ", ""))))
+~~~
