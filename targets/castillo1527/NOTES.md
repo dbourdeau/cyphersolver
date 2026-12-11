@@ -7273,3 +7273,55 @@ for word in rows("word_alignment.tsv"):
         if sites:
             print(word["first"], literal, reading, word["status"], sites)
 ~~~
+
+### Testing the insertion in hallmos without the May letter
+
+Withhold the entire span 321–345. The remaining
+read words on the recto give
+`hondurashallmosqueauiados`. The remaining verso
+gives the same sequence except for the unknown **r**
+of *Honduras*. Both independently give the local
+sequence `ashallmosque`.
+
+Insert each model letter in all eight slots in
+`hallmos`, including the edges, and rank the 185
+distinct completions. Both models rank *hallamos*
+first. The Golden Age model ranks *hallemos* second,
+and the regional model ranks it third, after
+*hallimos*. In the shared frame `ashall_mosque`,
+the log-score advantages of **a** over **e** are
+3.331 and 8.737 respectively. The result agrees
+with Castillo's 26 May wording and remains
+conditional on supplying one letter.
+
+~~~sh
+python - "$sample/corrected.txt" <<'PY'
+import sys
+from pathlib import Path
+
+from capacity_check import pattern_at, sign_evidence
+from freight_check import lm
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+outside = [w for w in rows("word_alignment.tsv")
+           if int(w["last"]) < 321 or int(w["first"]) > 345]
+for face in ("179r", "179v"):
+    source = [w for w in outside if w["from"].startswith(face) and w["to"].startswith(face)]
+    mask, _ = pattern_at(signs, sign_evidence(signs, source), 321, 345)
+    print(face, mask)
+    assert mask[6:18] == "ashallmosque"
+
+regional = lm.norm(Path(sys.argv[1]).read_text(encoding="utf-8"), "early", False)
+for corpus in ("Golden Age", "regional"):
+    models = {n: (lm.load("es-golden-age-nospace", order=n) if corpus == "Golden Age"
+                  else lm.DenseLM.build(regional, n, lm.alphabet("early", False)))
+              for n in range(1, 6)}
+    frame = "ashallmosque"
+    candidates = {frame[:i] + c + frame[i:] for i in range(2, 10) for c in models[5].alpha}
+    scores = {word: sum(models[min(i + 1, 5)].score(word[max(0, i - 4):i + 1])
+                        for i in range(len(word))) for word in candidates}
+    print(corpus, len(scores), sorted(scores, key=scores.get, reverse=True)[:3],
+          round(scores["ashallamosque"] - scores["ashallemosque"], 3))
+PY
+~~~

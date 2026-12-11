@@ -240,3 +240,5 @@
 - 2026-12-12 — Measured the explicit recto vowel and the corresponding verso interval before the shared r form. The native plate shows the recto hash and a blank core interval on the verso.
 
 - 2026-12-12 — Audited the current cipher alignment for single-letter expansions. Hallmos and gobrnador are the two matching cases. Checked the gap in hallmos against the native recto.
+
+- 2026-12-12 — Rebuilt the context around hallmos from each face outside 321–345 and tested all one-letter insertions. Both Spanish models place hallamos first, in agreement with the 26 May letter.
