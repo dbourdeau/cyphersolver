@@ -621,3 +621,34 @@ python targets/medici733/inspect_signs.py SCANS /tmp/medici-overbar-corner.jpg \
 python targets/medici733/inspect_signs.py SCANS /tmp/medici-bracket-controls.jpg \
     r5.21 v7.6 v13.18 r5.28 --family r15.1
 ~~~
+
+### Mixed flank comparisons and the foot at r2.26
+
+Compare three neighboring signs around each open position,
+using complete families for some neighbors and base shapes
+for the others. Keep the predicted center at family level
+and use the same nonoverlap rule as `context_predictions.py`.
+With two signs to the left and one to the right, the pattern
+family–base–family returned 34 correct and 18 incorrect
+predictions on classified signs. It proposed **r10.28** at
+**r2.26**. The scan rejects that proposal. The recto has an
+upright with a rightward foot, and a detached rising curl
+above and to the right, matching **r6.6** and **v13.19**.
+On the registered verso the nearest upright continues down,
+whereas the recto upright rises from the foot. Assign
+**r2.26** to **r6.6**.
+
+With one sign to the left and two to the right, the pattern
+base–base–family returned 38 correct and 12 incorrect
+predictions. It proposed **v2.21** at **r7.9**. The square
+outline with a slanted leg is clearer on the registered
+verso than on the recto, so it cannot establish that family.
+The counts precede the r2.26 assignment. The final export
+now has **857 of 1,107** classified positions in 97 families.
+
+~~~sh
+python targets/medici733/inspect_signs.py SCANS /tmp/medici-mixed-context.jpg \
+    r2.26 r21.23 r10.28 r7.9 v4.20 v2.21
+python targets/medici733/inspect_signs.py SCANS /tmp/medici-r226.jpg \
+    r2.26 r6.6 v13.19
+~~~

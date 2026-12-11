@@ -165,3 +165,5 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 2026-12-12 — Matched the upright and raised curl at v7.14 to r5.17.
 
 - 2026-12-12 — Compared unresolved corner and bracket overbars, feet and dots against the registered reverse and established controls.
+
+- 2026-12-12 — Tested mixed family and base flank predictions. Crops rejected the proposed loop at r2.26 and instead supported the curled upright family r6.6.
