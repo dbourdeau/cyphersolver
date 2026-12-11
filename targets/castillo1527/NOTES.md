@@ -1672,3 +1672,47 @@ either face. The two proposed words therefore agree on that value,
 which still lacks independent confirmation. The test assumes the
 chosen word boundaries and a single omission in the numeral. It
 leaves the tonnage and the status of the freight blot conjectural.
+
+### The shared initial of Granada and the second office title
+
+Positions 492 and 550 have the same reviewed sign, `stackedLoops6`,
+and it occurs nowhere else in the folio. Reading *Granada* and
+*gobernador* together therefore gives a consistent **g** assignment.
+The two readings depend on that common assignment, and the **e**
+inside *León* still uses a sign unique to that position.
+
+With both office titles and the town pair held out, the other
+accepted recto words give `?o?rnador` for the second office title.
+Both *gobernador* and *governador* fit by leaving out either their
+third letter or their **e**. The verso instead gives `?obrnador`.
+Its **b** comes from position 448 in *poblados*, the only other
+occurrence of the sign at 552. With the **b** retained, only
+*gobernador* with its **e** omitted fits. Withhold *poblados* as
+well and the verso no longer distinguishes the two spellings.
+This locates the possible missing vowel, conditional on the
+reading of *poblados*. The office title remains probable.
+
+Run from this directory:
+
+~~~python
+from capacity_check import normalize, pattern_at, sign_evidence
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+assert [i for i, s in enumerate(signs, 1) if s == signs[491]] == [492, 550]
+alignment = rows("word_alignment.tsv")
+for face, extra in (("179r", ()), ("179v", ()), ("179v", ((446, 453),))):
+    excluded = ((356, 365), (487, 498), (550, 558)) + extra
+    words = [
+        word for word in alignment
+        if word["from"].startswith(face) and word["to"].startswith(face)
+        and all(int(word["last"]) < a or int(word["first"]) > b for a, b in excluded)
+    ]
+    mask, _ = pattern_at(signs, sign_evidence(signs, words), 550, 558)
+    print(face, extra, mask)
+    for title in ("gobernador", "governador"):
+        for i, letter in enumerate(title):
+            letters = normalize(title[:i] + title[i + 1:])
+            if all(given in ("?", actual) for given, actual in zip(mask, letters, strict=True)):
+                print(title, i + 1, letter)
+~~~
