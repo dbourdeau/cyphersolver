@@ -131,3 +131,4 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 12 December 2026. Compared the plain crossed bar at v12.9 against recto and verso candidates. Added r8.24 as a probable second occurrence and verified that the pair adds no longer exact cross-face match.
 - 12 December 2026. Measured how many starts in Machiavelli survive the loan-opening fixed-letter constraints. The first two constraints admit 94 starts. No match survives to 41 letters at v12.1 or to 38 at v12.2.
 - 12 December 2026. Extended the sole 38-letter corpus match by three signs and propagated its 25 trial letters into the remaining lines. All three continuation letters conflict, and the exposed pair and triple scores are common under shuffled trial keys.
+- 12 December 2026. Repeated the loan-opening corpus test with one position or up to two whole families removed as potential nulls. Two-family removals admit matches at 41 positions but none at 45.

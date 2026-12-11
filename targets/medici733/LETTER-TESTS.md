@@ -245,3 +245,73 @@ for size in (2, 3):
             controls[face] += score(trial, face) >= observed[face]
     print(size, {face: (len(samples[face]), observed[face], controls[face]) for face in "rv"})
 ~~~
+
+### 12 December 2026 — Allowing null signs in the loan opening
+
+The deciphered neighboring letter 734 has two signs
+assigned as nulls. To see how much that possibility
+weakens the comparison for 733, remove one position
+or every instance of one or two classified families
+from the proposed opening. Then apply the same
+letter-equality test to the shortened sequence,
+counting distinct corpus starts across the choices
+of signs to remove. An unresolved sign still consumes
+a letter unless selected for removal.
+[Neighboring cipher's key](../medici1521/KEY.tsv)
+
+| Start | Cipher positions | No removals | One unclassified position | One classified position | One whole family | Two whole families |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| v12.1 | 38 | 1 | 0 | 7 | 17 | — |
+| v12.2 | 38 | 0 | 0 | 7 | 129 | — |
+| v12.1 | 41 | 0 | 0 | 0 | 0 | 17 |
+| v12.2 | 41 | 0 | 0 | 0 | 0 | 6 |
+| v12.1 | 45 | 0 | 0 | 0 | 0 | 0 |
+| v12.2 | 45 | 0 | 0 | 0 | 0 | 0 |
+
+At 41 positions the two-family model admits several
+unrelated corpus starts. At 45 positions none survives.
+This is a test of selectivity on the same corpus.
+There is no independent evidence that the removals
+correspond to actual nulls in 733.
+
+Use the corpus setup and `rows` from the first
+Machiavelli snippet above, replacing its final loop
+with this block. Each removal mode is tested separately.
+
+~~~python
+from itertools import combinations
+
+for start in (0, 1):
+    for size in (38, 41, 45):
+        symbols = [row[5] for row in rows[start:start+size]]
+        families = sorted(set(symbols) - {"?"})
+        modes = [
+            [()],
+            [(i,) for i, s in enumerate(symbols) if s == "?"],
+            [(i,) for i, s in enumerate(symbols) if s != "?"],
+        ]
+        for count in range(1, 2 if size == 38 else 3):
+            modes.append([
+                tuple(i for i, s in enumerate(symbols) if s in chosen)
+                for chosen in combinations(families, count)
+            ])
+
+        results = []
+        for options in modes:
+            hits = set()
+            for drop in options:
+                kept = [s for i, s in enumerate(symbols) if i not in drop]
+                groups = defaultdict(list)
+                for i, s in enumerate(kept):
+                    if s != "?":
+                        groups[s].append(i)
+                pairs = [(g[0], j) for g in groups.values() for j in g[1:]]
+                hits.update(
+                    (index, j)
+                    for index, (p, starts) in enumerate(paragraphs)
+                    for j in starts
+                    if j + len(kept) <= len(p) and all(p[j+a] == p[j+b] for a, b in pairs)
+                )
+            results.append(len(hits))
+        print(rows[start][2], size, results, flush=True)
+~~~
