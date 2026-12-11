@@ -1338,11 +1338,16 @@ uncertain.
 
 After *kranckheit*, the clear text at frame 4
 x=1626–1795, y=1468–1493 appears to read *vberfallen
-worden*. The word beginning after the comma is
-uncertain. With preceding *mit*, this gives the
-sense “[someone] was taken ill”. The writing before
-*kranckheit* and the earlier clause still leave the
-person's identity open.
+worden*. With preceding *mit*, this gives the sense
+“[someone] was taken ill”. After the punctuation-like
+mark, both exposures show two short groups consistent
+with *dar bey* (frame 4 x=1807–1858, y=1477–1493 and
+frame 3 x=1803–1853, y=1464–1480). The second has the
+descending y visible in the clearer *bey* near the
+Cleve sign. The following word begins with a tall
+loop and may start *leng-*. Its final strokes run
+together in both exposures. The text still leaves
+the person's identity open.
 
 The clear *und mit* lies in the middle of the line,
 followed by a short group and a dense cluster of
