@@ -295,3 +295,5 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - Counted equal-family pairs at 30 distances in the loan continuation. The highest observed count was four at distance 23, a peak reached in more than a third of fixed-gap block shuffles.
 
 - Fixed the distance at 23 and tested the recto and early verso independently of the loan passage. Their match rates are 6/403 and 2/185, both below the typical shuffled rates at the same distance.
+
+- Tested the constraints at the three shortened Appiano/Fossano placements against 100,000 ordinary Italian passage pairs each. Hundreds of controls fit each pair of starts.

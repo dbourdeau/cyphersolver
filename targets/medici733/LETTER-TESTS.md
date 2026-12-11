@@ -1298,3 +1298,58 @@ for signs in (recto, earlier_verso):
         print(size, sum(matches(permute(signs, rng, size)) >= observed
                         for _ in range(2000)))
 ~~~
+
+### Ordinary Italian at the three shortened-name placements
+
+Use the equality constraints at the three compatible
+Appiano/Fossano placements. Draw two independent
+word-boundary passages of the corresponding lengths
+from the Machiavelli corpus, keeping them within their
+paragraphs. Apply both internal and shared sign
+equalities to each pair.
+
+| Appiano start | Fossano start | Letters in windows | Italian pairs satisfying both equalities |
+| --- | --- | --- | ---: |
+| v13.30 | v15.8 | 22, 18 | 482 / 100,000 |
+| v14.15 | v13.7 | 20, 20 | 555 / 100,000 |
+| v14.9 | v15.8 | 20, 18 | 669 / 100,000 |
+
+These are rates for fixed positions and lengths.
+The names were fitted after searching starts and
+spellings, so the rates are no measure of their
+historical likelihood. Hundreds of ordinary Italian
+passage pairs satisfy each set of constraints. The
+positions still need an independent witness or more
+cipher letters before the names can supply a key.
+
+Reuse the corpus setup and `paragraphs` from
+[the earlier corpus check](#12-december-2026--how-selective-are-the-loan-opening-repeats),
+then run the following with its imports.
+
+~~~python
+from random import Random
+
+rows = {row[2]: i for i, row in enumerate(transcription())}
+signs = [row[5] for row in transcription()]
+rng = Random(733)
+for a, left, b, right in (
+    ("v13.30", "giouanantoniodeappiano", "v15.8", "pierantoniofossano"),
+    ("v14.15", "giouanantonioappiano", "v13.7", "pierantoniodefossano"),
+    ("v14.9", "giouanantonioappiano", "v15.8", "pierantoniofossano"),
+):
+    n, m = len(left), len(right)
+    combined = signs[rows[a]:rows[a]+n] + signs[rows[b]:rows[b]+m]
+    groups = defaultdict(list)
+    for i, sign in enumerate(combined):
+        if sign != "?":
+            groups[sign].append(i)
+    pairs = [(g[0], i) for g in groups.values() for i in g[1:]]
+    assert all((left + right)[i] == (left + right)[j] for i, j in pairs)
+    first, second = ([text[i:i+k] for text, starts in paragraphs for i in starts
+                      if i + k <= len(text)] for k in (n, m))
+    hits = 0
+    for _ in range(100000):
+        sample = rng.choice(first) + rng.choice(second)
+        hits += all(sample[i] == sample[j] for i, j in pairs)
+    print(a, b, n, m, pairs, hits)
+~~~
