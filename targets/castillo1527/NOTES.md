@@ -1382,3 +1382,27 @@ for word in words:
             if pair == ("e", "c"):
                 print(i, groups[i - 1], word["working_decode"], word["reading"])
 ~~~
+
+### Context test for the disputed letter in the vessel noun
+
+Run `python loop_check.py --two-values oHash` from the
+target directory, then repeat with `--corpus corrected.txt`
+using the regional text from [the corpus preparation](regional_trial.md#reproduce).
+All words containing the sign are withheld when deriving
+the surrounding letters. Both models favor single-value
+*e*. If allowed two values, both choose *e/t* and give
+*t* to the disputed sign at 182. They also give *t* to
+the independently read conjunction *e* at 559, a known
+bad prediction. The regional model also gives *t* to
+the second *e* of *meses* at 347.
+
+For position 182 the five windows are
+`nbar_ bar_o ar_od r_ode _odeq`. Scores for *e, c, t, g*
+are **−17.248, −12.062, −8.304, −11.237** in the project
+model and **−19.473, −12.583, −9.800, −9.577** in the
+regional model. Both give *c* a higher score than *e*,
+but their highest-scoring substitutions would give
+*barto* or *bargo*. The local spelling score does
+not pick a viable vessel noun by itself. It leaves the
+single-value key at *e* and *barco* as a contextual
+reading.
