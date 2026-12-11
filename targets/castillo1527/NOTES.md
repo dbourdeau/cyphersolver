@@ -894,6 +894,10 @@ words = [
 print(pattern_at(signs, sign_evidence(signs, words), 145, 150))
 ~~~
 
+### A registered small caravel in 1523
+
+The register of the *Santa María de Monserrat*, AGI, Contratación 1079, N.1, R.9, gives thirty *toneles*. Cruz Busto identifies it as the smallest vessel with a stated capacity in that legajo. The 1523 entries also include a caravel described as small without a number. The four registers examined for 1524–26 omit tonnage. These are records of departures from Spain for the Indies. The smallest stated capacity in that group cannot set a lower bound for Castillo’s passage from Hispaniola to Honduras. The thirty-*tonel* example also supplies a documented alternative to compare with the signs. In the verso-only test below, *treynta toneles* costs six edits against one for *quinze toneladas*. [Cruz Busto, pp. 63–65](https://es.scribd.com/document/445285585/CRUZ-BUSTO-Registro-de-la-carabela-Santa-Maria-de-Montserrat-1523-pdf) · [AGI register series, PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/contiene/101781)
+
 ### Capacity supported by the opposite face
 
 For recto positions 186–201, refit the working values from accepted
