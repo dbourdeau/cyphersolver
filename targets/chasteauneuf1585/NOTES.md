@@ -263,3 +263,28 @@ Use (1010, 177)–(1400, 246) for line 4 and
 *qu’il* value as provisional.
 [BnF, six-line detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/4743,864,2865,723/max/0/default.jpg)
 · [Slip transcription](slip_fr.txt)
+
+### The mark after the proposed qu’il sign
+
+The November label `ꝺ` occurs at 1.15, 2.14 and
+4.31 in the upper block. The first two align with
+**a** in *ay* and *entrera*. They have a broad
+descending curve ending in a small inward return.
+The return at 4.31 sweeps farther left, with an
+angled dark stroke and a small separate dot at
+the foot. The upper curve is similar in all three.
+This is a visible difference in how the sign was
+finished, but a single example leaves its value open.
+
+The published alphabet has an **a** of the first type
+and an empty **z** column. The slip's *qu’ilz* gives
+a reason to test a plural value for 4.31. The longer
+return and dot are insufficient to establish **z**,
+especially since the proposed whole-word sign before
+it can already carry several letters. Retain 4.31
+as unresolved in the comparison.
+
+On the 1432 × 361 image compare (636, 16)–(691, 71),
+(578, 72)–(638, 122) and (1263, 162)–(1329, 230).
+[BnF, six-line detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/4743,864,2865,723/max/0/default.jpg)
+· [Published alphabet](https://cryptiana.web.fc2.com/code/henryiii_Chasteauneuf.png)
