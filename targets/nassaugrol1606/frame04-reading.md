@@ -672,6 +672,14 @@ copy, *gegenwart* conflicts at that seventh position,
 while *gegenwert* fits all nine sign classes. Reading
 the eighth as a closed box would exclude r and leave
 *gegenwert* dependent on changing that outline.
+The clearer r in *bringen* (frame 4 x=1410–1430,
+y=852–871) has an open left side and a compact
+point near the right stem. At x=1591–1619,
+y=930–945 the disputed cell instead has a faint
+vertical band on the left and no similarly
+distinct point. The bare box beside it shows a
+stronger, continuous left edge. This comparison
+leaves both outlines possible and the r conjectural.
 The probable sense is “my presence in these difficult
 circumstances”. The Deutsches Wörterbuch records
 *gegenwert* in the sense of presence.
