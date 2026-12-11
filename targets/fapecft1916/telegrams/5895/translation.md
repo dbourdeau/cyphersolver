@@ -1,5 +1,0 @@
-# Catalogue 5895 · Álvaro Obregón → Venustiano Carranza · 1916-04-29
-
-I have the honor to inform you that the conferences began today at five in the afternoon in the assembly hall of this city's customs house. General Funston and two staff officers accompanied [General] Scott. Generals Treviño and Serrano and Consul García accompanied me, García as official interpreter. Scott brought his interpreter. Scott insists that American troops should not leave the country and states that this is also President Wilson's opinion. I insisted that American troops should remain no longer in our territory, as I consider them unnecessary and a prolongation of their stay dangerous.
-
-My main argument was that military action against Villa had already ended and that only pursuit by the rural police [wording uncertain] could be effective against the bandits who remain isolated in the mountains. The conference ended after seven in the evening and we [agreed to meet?] to [resume the talks] tomorrow. I will advise you in due course. Respectfully.
