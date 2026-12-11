@@ -861,9 +861,13 @@ eleven alphabetic cells (frame 4 x=1608–1724, y=1078–1108)
 fit *verhinderen* (“hinder” or “prevent”). The third and
 fourth are both open-left cells, consistent with r-h.
 The fifth is the lower-right corner for i and the next
-two are the ∩ outlines consistent with n-d. The final
-four fit *eren*. The points in several of these cells
-remain uncertain. The passage adds a possible reference
+two are the ∩ outlines consistent with n-d. In the
+native crop (x=1600–1730, y=1072–1114), the sixth
+cell and the final arch each have a compact point
+below the top bar. The seventh arch, for d, has a
+clearer interior. The sign copy now records one point
+for both n values. The final four cells fit *eren*,
+with the two r points and the opening v still uncertain. The passage adds a possible reference
 to hindrance, with the subject and object still open.
 
 The line with *verhinderen* also has a five-cell group
