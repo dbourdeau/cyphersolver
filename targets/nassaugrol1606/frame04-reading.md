@@ -437,11 +437,15 @@ dark point inside the bracket in both exposures
 (frame 4 x=1806–1925, y=836–870 and frame 3
 x=1800–1926, y=819–854). The point is clearer in
 frame 3, so the sign copy records one point for r.
-The second bracket's interior remains less distinct.
-A third open-left cell follows the lower corners
-for i-c and can give h. The
-first cell is open on the right and can give v. The replay
-holds its points open, along with those in the r-r pair.
+The second bracket's interior is grey in both
+exposures. The first r has a compact mark separated
+from the right upright. In the second bracket, the
+darkest pixels follow the top bar and right upright,
+with no comparably isolated mark. The bare bracket
+for h after i-c has a clearer interior. This leaves
+the second r plausible without a secure point count.
+The opening bracket also retains an uncertain count
+for the proposed v.
 Clear writing intervenes between this sequence and
 *notturft*, so the exact object of *verrichten* is uncertain.
 
