@@ -1358,3 +1358,24 @@ earlier decision to leave v7.19 unassigned.
 python targets/medici733/inspect_signs.py SCANS /tmp/med-v719-controls.png \
     --context v7.19 v7.23 r17.6 r22.26 r23.22
 ~~~
+
+### Terminal bars with a curl below
+
+At v10.28 the horizontal ends in a rising upright
+on the right. The detached curl is below its left
+end. Both strokes are darker on the verso than
+in the aligned recto. At v3.19 the same elements
+are visible. The aligned recto has a dark angled
+stroke above its crossing, while the lower curl
+in the verso view is stronger and lies to the left.
+
+Group these two signs as v10.28. Their lower curl
+distinguishes them from the upper-curl family v5.1.
+The new family accounts for two positions, bringing
+the export to 873 of 1,107 assigned signs in 99
+families.
+
+~~~sh
+python targets/medici733/inspect_signs.py SCANS /tmp/med-curl-low.png \
+    --context v10.28 v3.19 v5.1 r20.1
+~~~
