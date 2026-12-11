@@ -1234,3 +1234,23 @@ the lower strokes uncertain.
 python targets/medici733/inspect_signs.py SCANS /tmp/medici-v713.png \
     --context v7.12 v7.13 v7.14 v7.30 r15.17
 ~~~
+
+### A fourth right-footed upright before the zigzag
+
+At r13.19 the stem turns right and a clear lower dot
+lies beneath the corner. The probable upper dot overlaps
+writing showing through from the verso. The lower dot
+and the orientation agree with the three established
+members of family v8.1, at r15.4, v8.1 and v9.6.
+
+Each of those three is followed by the zigzag r2.3,
+as is r13.19. Their next signs after the zigzag differ.
+The matching visible strokes and the repeated two-sign
+sequence together support adding r13.19 to v8.1.
+The upper dot remains uncertain in the image. The
+export now assigns 871 of 1,107 signs in 98 families.
+
+~~~sh
+python targets/medici733/inspect_signs.py SCANS /tmp/medici-right-foot.png \
+    --context r13.19 r15.4 v8.1 v9.6
+~~~
