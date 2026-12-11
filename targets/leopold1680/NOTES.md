@@ -907,8 +907,8 @@ for first, stop in zip(separators, separators[1:] + [len(rows)]):
 for omitted in (set(), {224}, {224, 202}, {224, 202, 181}):
     stream = [row for row in rows if row[2] not in omitted]
     for size in (2, 3, 4):
-        counts = Counter(tuple(row[2] for row in window)
-                         for i in range(len(stream) - size + 1)
-                         if not any(row[3] for row in (window := stream[i:i + size])))
+        windows = (stream[i:i + size] for i in range(len(stream) - size + 1))
+        counts = Counter(tuple(row[2] for row in window) for window in windows
+                         if not any(row[3] for row in window))
         print(sorted(omitted), size, sorted(pair for pair, count in counts.items() if count > 1))
 ~~~
