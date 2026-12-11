@@ -114,3 +114,4 @@
 - 2026-12-12 — Checked Enciso’s 1512 freight claim for fasta and compared hasta, fasta and asta against the held-out passage. Both five-letter forms fit; fasta would use a different sign for f from the freight noun.
 - 2026-12-12 — Compared the initials of hazer, the freight noun and hasta with the sole accepted f in factor. The three distinct signs for a possible f at the freight sites and in factor have only one accepted witness.
 - 2026-12-12 — Located the grouped folio range for Castillo’s 31 May letter to the Casa de la Contratación. Compared the catalogue addressees for the neighboring May letters with their printed reverse addresses. No text of the 31 May letter was retrieved.
+- 2026-12-12 — Verified the explicit folio markers in Somoza XLVI–XLVII and the note about a notarial comparison. The editions alone supply no concordance with the current foliation or identification of the signed witness.

@@ -3036,3 +3036,27 @@ no printed text for the letter of 31 May. Its freight
 and arrival details remain unknown.
 [20 May, reverse address](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2046.pdf#page=4)
 · [26 May, closing and reverse address](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2047.pdf#page=4)
+
+### Folio numbers in the printed May letters
+
+The Somoza transcription explicitly marks folios 131,
+131v and 132 in the 20 May letter to Luis Vaca. It
+marks 133, 133v and 134 in the 26 May letter to
+Francisco de los Cobos. At the start of the first
+letter it prints a note saying Castillo's letters
+were checked against the last one signed by notaries.
+That note records a collation. It supplies neither the
+date of the signed witness nor a concordance between
+these numbers and the current PARES range 214–221.
+
+The same PARES record describes a separate clear
+12 May letter on ff. 180–183, with a notarial
+declaration dated 20 July 1528. Whether that is the
+witness referred to by the note at 131 remains open.
+When comparing the packet, the dated closings and
+reverse addresses provide stronger anchors than
+applying an assumed folio offset. Neither printed May
+letter locates the 31 May dispatch within ff. 214–221.
+[Somoza XLVI, PDF pp. 1–4](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2046.pdf#page=1)
+· [Somoza XLVII, PDF pp. 1–4](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2047.pdf#page=1)
+· [PARES inventory](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/121902/imprimir)
