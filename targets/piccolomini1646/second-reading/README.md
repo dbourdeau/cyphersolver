@@ -34,3 +34,17 @@ The first command decodes 15 selected spans with the frozen key and verifies eve
 OpenAI Codex (GPT-6) carried out this second reading. Separate model readers received one original photograph apiece and the vowel convention before seeing the earlier decipherment or the historical summaries. A third reader compared the signed neighbor and archive records. The first reader then rechecked the disputed Low Countries and closing groups against the filed transcription. No human palaeographic review is recorded.
 
 The thesis identifies B21 and B22 as undeciphered. Its chapter 4.2 gives the key for 24873. No prior full Italian decipherment of either target frame has been located in this check. [Vlnas, chapter 4.2 and appendix list](https://theses.cz/id/p3p2kb/STAG89021.pdf)
+
+### Access to the printed entry
+
+The Czech National Library's item metadata confirms
+that the linked object is **printed page 295** of
+Toegel's volume VII. The item is marked private and
+the OCR endpoint returns HTTP 403. The public
+catalogue therefore verifies the page locator.
+Direct collation of entry 923 with the manuscript
+reference still requires access to the printed page.
+Neubrandenburg's public library lists a reference
+copy of the 1981 volume under **Pr 2277**.
+[Czech National Library item metadata](https://kramerius5.nkp.cz/search/api/v5.0/item/uuid:f6dba45a-6546-4322-bcf0-6a6a641591ce)
+· [Neubrandenburg holding](https://bibliothek-nb.de/Medien-suchen/Einfache-Suche?focusModule=searchmodule&id=0356163)
