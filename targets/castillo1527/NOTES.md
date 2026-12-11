@@ -6826,3 +6826,42 @@ for face, omit in (("179r", {"espanola", "de", "e"}), ("179v", {"de", "hernandes
         print(face, withheld, *(pattern_at(signs, evidence, a, b)[0]
                                 for a, b in ((417, 425), (525, 528))))
 ~~~
+
+### Regional name controls for León and Granada
+
+Withhold the crossing at 137–277 and the town report at
+417–573. Compare the 12 signs at 487–498 against all
+ordered pairs of distinct names in a nine-place regional
+inventory. The names are León, Granada, Bruxelas, Villa
+Hermosa, Truxillo, Comayagua, Naco, Ulancho and Natividad.
+*León e Granada* is the only exact fit on either face.
+*Naco e Granada* is second on both, three edits from the
+recto and one from the verso.
+
+The reduced verso has just one classified letter in
+the name León, the final **n**, so its one-edit result
+for *Naco* reflects limited evidence about the first
+town. The recto supplies **l**, **o** and **n**.
+Both faces supply *ranada*, while the initial **g**
+and the **e** of *León* remain unassigned in these
+reduced masks. The inventory comparison is consistent
+with the names in Castillo's parallel letters.
+
+~~~python
+from itertools import permutations
+
+from capacity_check import distance, pattern_at, sign_evidence
+from replay import rows
+
+places = ("leon", "granada", "bruxelas", "villahermosa", "truxillo",
+          "comayagua", "naco", "ulancho", "natividad")
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+for face in ("179r", "179v"):
+    words = [w for w in rows("word_alignment.tsv")
+             if w["from"].startswith(face) and w["to"].startswith(face)
+             and all(int(w["last"]) < a or int(w["first"]) > b
+                     for a, b in ((137, 277), (417, 573)))]
+    mask, counts = pattern_at(signs, sign_evidence(signs, words), 487, 498)
+    scores = sorted((distance(mask, a + "e" + b), a, b) for a, b in permutations(places, 2))
+    print(face, mask, counts, scores[:3])
+~~~

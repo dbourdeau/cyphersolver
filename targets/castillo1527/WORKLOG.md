@@ -218,3 +218,5 @@
 - 2026-12-12 — Scored the informants’ connector with the entire town report excluded. Como and e como tie at one edit on both faces.
 
 - 2026-12-12 — Traced the shared e/c conflict in Nicaragua and como to distinct witnesses on both faces with the town passage excluded.
+
+- 2026-12-12 — Tested 72 ordered place-name pairs against the reduced faces. León e Granada is uniquely exact, with Naco e Granada second.
