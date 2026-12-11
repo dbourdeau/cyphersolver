@@ -622,3 +622,16 @@ before *Datum* has the outline of *empfehlendt*.
 This supports “I commend you and yours to the Almighty”.
 The words following *Almechtigen* include overlapping
 strokes and remain partly unread.
+
+## An arrival in the postscript
+
+The third short postscript line below the farewell
+opens with six cipher cells (frame 4 x=1268–1325,
+y=1384–1401). The two consecutive lower-left corners
+can give m-m. The first corner and second box can
+give k-o. The complete group fits *kommen*.
+The clear word immediately before the line break
+above looks like *an*, so *an kommen* (“arrive”)
+is possible across the break. The points in the
+first four cells and the sentence's subject remain
+uncertain.
