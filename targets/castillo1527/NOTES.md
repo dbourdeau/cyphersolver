@@ -9042,3 +9042,56 @@ calculation and replace its omission loop with:
         best = min(len(removed) for _, removed in results)
         print(face, numeral, [r for r in results if len(r[1]) == best])
 ~~~
+
+### Witness support for alternative vessel capacities
+
+Outside positions 137–277, apply the freight witness-removal
+test to every cardinal that fits the 186–201 capacity span
+after one written sign is skipped. Keep *toneladas* fixed
+and test all 16 skips. The table counts how many distinct
+word types would have to be withheld for each number to
+fit the remaining assignments exactly.
+
+| Capacity | Recto | Verso |
+| --- | ---: | ---: |
+| 4 | 8 | 12 |
+| 5 | 5 | 7 |
+| 15 | 0 | 0 |
+| 20 | 1 | 1 |
+| 100 | 8 | 10 |
+
+Only *que* needs withholding for twenty, and both fifteen
+and twenty need to skip position 191 in their best trial.
+The test quantifies the gap between the two leading
+alternatives and the other cardinals of the same length.
+The written sign at 191 and the reliance on a single
+word type to distinguish the leaders keep the amount
+provisional.
+
+~~~python
+from capacity_check import normalize, pattern_at, sign_evidence
+from capacity_quantities import cardinals, letters
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+for face in ("179r", "179v"):
+    source = [w for w in rows("word_alignment.tsv") if w["status"] == "read"
+              and w["from"].startswith(face) and w["to"].startswith(face)
+              and (int(w["last"]) < 137 or int(w["first"]) > 277)]
+    mask, _ = pattern_at(signs, sign_evidence(signs, source), 186, 201)
+    for number, forms in sorted(cardinals().items()):
+        cuts = []
+        for form in {letters(f"{w} toneladas") for w in forms}:
+            if len(form) != len(mask) - 1:
+                continue
+            for omitted in range(len(mask)):
+                kept = [j for j in range(len(mask)) if j != omitted]
+                conflicts = {signs[185 + j] for j, c in zip(kept, form, strict=True)
+                             if mask[j] not in ("?", c)}
+                removed = {normalize(w["reading"]) for w in source if
+                           conflicts.intersection(signs[int(w["first"]) - 1:int(w["last"])])}
+                cuts.append((len(removed), 186 + omitted, sorted(removed)))
+        if cuts:
+            count = min(cut[0] for cut in cuts)
+            print(face, number, [cut for cut in cuts if cut[0] == count])
+~~~
