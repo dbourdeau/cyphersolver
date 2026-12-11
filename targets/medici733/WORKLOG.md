@@ -205,3 +205,5 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 2026-12-12 — Rechecked v14.25 against wider reverse-aligned crops and assigned it provisionally to the unbarred right loop. Its following crossed seven makes this the sixth occurrence of the pair.
 
 - 2026-12-12 — Counted the crossed-seven successors separately by face. Rechecked v11.16, the only unresolved predecessor logged as a looped staff, and retained it as uncertain after reverse alignment.
+
+- 2026-12-12 — Verified the shared predecessor of the loop and crossed seven at v4.27 and v14.24. The resulting triple differs on both flanks, including across the v4–v5 line break.

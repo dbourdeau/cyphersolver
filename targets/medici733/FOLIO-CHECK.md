@@ -272,3 +272,34 @@ for face in "rv":
 print([(a[2], b[2]) for a, b in within_line if (a[5], b[5]) == ("?", "r17.5")])
 PY
 ~~~
+
+### The repeated three-sign sequence on the verso
+
+Two occurrences share a preceding sign. At v4.27–29 and
+v14.24–26 the sequence is a horizontal bar with a raised
+seven, an unbarred right loop, then a crossed seven.
+At v14.24 the stronger verso seven sits above the
+horizontal bar. An apparent terminal upright belongs
+to the aligned recto writing. At v3.12, the predecessor
+of another loop and crossed seven, the terminal upright
+is in the verso ink and distinguishes that sign.
+
+The repeated triple has different flanks on both sides.
+On the left, v4.26 is a right arm with a rising curl and
+v14.23 is a right bowl with a foot. On the right, v5.1
+across the line break is a right-ending bar with a curl,
+and v14.27 is a ring with a dot above it. The unresolved
+successors at r8.11 and r9.10 are crowded by reverse
+strokes and give no secure right extension of the pair.
+
+~~~sh
+python inspect_signs.py /path/to/scans triple.png v4.27 v14.24 v1.12 v3.12 v4.26 v14.23 v5.1 v14.27 r8.11 r9.10
+python - <<'PY'
+from last_line import transcription
+
+rows = list(transcription())
+for a, b, c in zip(rows, rows[1:], rows[2:]):
+    if a[:2] == b[:2] == c[:2] and (a[5], b[5], c[5]) == ("v1.12", "v3.13", "r17.5"):
+        print(a[2], b[2], c[2])
+PY
+~~~
