@@ -8166,3 +8166,24 @@ for n, hundred in enumerate(hundreds.split(), 1):
 for difference, scores in sorted(results.items()):
     print(difference, len(scores), sorted(scores)[:5])
 ~~~
+
+### Sign 216 on the native plate
+
+The internally consistent 507 trial requires skipping
+r.13.3, position 216. In the native bitmap that
+position contains the full 30 form. It has a long
+head, a bent lower return and a small loop to
+the right. This is the same construction as the
+30 in *quinientos* on the line above and *que*
+on the line below, with differences in pen angle.
+The loop and lower return are visible between
+the preceding round-topped sign and the barred 8.
+There is no distinct cancellation stroke crossing
+the form. The plate gives positive evidence for
+retaining it as a written sign, leaving the 507
+trial dependent on an omission.
+
+Use the upright native recto and crop the half-open
+box (315, 946, 690, 1054) to include all three rows.
+The middle-row form is approximately x423–465.
+[Mena García, printed p. 251, PDF p. 33](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)

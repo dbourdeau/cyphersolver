@@ -278,3 +278,5 @@
 - 2026-12-12 — Tested the freight amount against itself with no outside key. The 520 alignment is internally consistent, while both 530 spellings require exceptions for signs 30 and hash.
 
 - 2026-12-12 — Extended the internal freight check to all three-digit amounts. 520 alone is exact at the written length. The shorter 507 requires dropping sign 216.
+
+- 2026-12-12 — Inspected the 30 at r.13.3 that the 507 trial must omit. It has the full shape found in quinientos and que on the adjacent lines, with no distinct cancellation visible.
