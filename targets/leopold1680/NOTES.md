@@ -764,3 +764,43 @@ for size in (3, 4):
     print(size, [(a[0][:2], b[0][:2]) for a, b in combinations(windows, 2)
                  if all(choices(x) & choices(y) for x, y in zip(a, b, strict=True))])
 ~~~
+
+### Testing two omitted numeral values
+
+The single-value test identified 52 as the only numeral whose
+removal creates a new exact repeat of four or more groups.
+As a further check, try all 3,240 pairs of certain numeral
+values. Join ordinary line endings, stop at doubtful groups,
+and require both omitted values to fall inside the matched
+windows between the first and last surviving group. No pair
+creates a match of five, six, or seven groups meeting that
+criterion. The five-group correspondence on line 18 still
+has a one-numeral explanation. This leaves the status of 52
+open and supplies no second candidate null from these runs.
+
+Replay from this directory:
+
+~~~python
+from collections import defaultdict
+from itertools import combinations, groupby
+from pathlib import Path
+
+groups = [token for line in Path("transcription.txt").read_text().splitlines()
+          if line[:1].isdigit() for token in line.partition(":")[2].split()]
+runs = [list(run) for known, run in groupby(groups, lambda item: "?" not in item) if known]
+values = sorted({token for run in runs for token in run})
+for width in (5, 6, 7):
+    hits = []
+    for omitted in combinations(values, 2):
+        matches = defaultdict(list)
+        for run in runs:
+            retained = [i for i, token in enumerate(run) if token not in omitted]
+            for start in range(len(retained) - width + 1):
+                indices = retained[start:start + width]
+                pattern = tuple(run[i] for i in indices)
+                removed = set(omitted).intersection(run[indices[0]:indices[-1] + 1])
+                matches[pattern].append(removed)
+        hits.extend((omitted, pattern) for pattern, windows in matches.items()
+                    for a, b in combinations(windows, 2) if len(a | b) == 2)
+    print(width, hits)
+~~~
