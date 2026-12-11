@@ -5194,3 +5194,35 @@ for base in ("q?in?ae?oneladas", "??in?ae?oneladas"):
         outcomes[best, tuple(n for n, cost in sorted(scores.items()) if cost == best)].append(value)
     print(base, dict(outcomes))
 ~~~
+
+### Does the capacity depend on the first letter of the unit?
+
+Keep the unresolved numeral sign free and assign each of the
+26 letters in turn to the first sign of the unit at position
+193. Compare cardinals with *toneladas* or *toneles*. With
+initial **q** retained, fifteen *toneladas* is uniquely first
+for every assignment. It costs one edit with **t** and two
+with every other assignment. With the **q** evidence withheld,
+fifteen and twenty *toneladas* tie in all 26 trials. The unit
+and the numeral’s initial **q** are therefore doing different
+work in the comparison. The uncertain **t** affects the
+edit cost, while **q** distinguishes the two leading amounts
+when the other numeral sign is free.
+
+~~~python
+from string import ascii_lowercase
+from capacity_check import distance
+from capacity_quantities import cardinals, letters
+
+candidates = [(number, unit, letters(form + unit))
+              for number, forms in cardinals().items()
+              for form in forms for unit in ("toneladas", "toneles")]
+for initial in ("q", "?"):
+    for value in ascii_lowercase:
+        mask = f"{initial}?in?ae{value}oneladas"
+        scores = [(distance(mask, spelling), number, unit)
+                  for number, unit, spelling in candidates]
+        best = min(cost for cost, _, _ in scores)
+        print(initial, value, best,
+              sorted({(number, unit) for cost, number, unit in scores if cost == best}))
+~~~
