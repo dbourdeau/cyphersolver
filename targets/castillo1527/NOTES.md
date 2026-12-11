@@ -3177,3 +3177,41 @@ evidence = sign_evidence(groups, words)
 print(evidence[groups[181]])
 print([(sign, counts["c"]) for sign, counts in evidence.items() if counts["c"]])
 ~~~
+
+### Small craft as controls for the whole vessel phrase
+
+Barkham's research in Basque notarial records, summarized
+by Ojeda San Miguel, documents craft below 25 *toneles*
+in the first half of the sixteenth century, including
+*chalupas* and *pinazas*. A later Seville sale dated
+9 January 1580 records the *Santa Catalina* as a
+*zabra* of 30 *toneladas*. These examples document small
+craft under specific names. They offer comparison
+phrases, with no direct link to Castillo's boat. I
+found no period attestation of the exact proposed
+phrase *barco de quinze toneladas* in the sources checked.
+[Ojeda San Miguel, printed p. 459](https://www.eusko-ikaskuntza.eus/PDFAnlt/zainak/25/25455482.pdf#page=5)
+· [Seville sale, printed p. 221 and n. 47](https://www.academia.edu/15203038/Histdelnuevoreinodeleon_1_)
+
+With 142–158 and 177–231 withheld, the full vessel
+and capacity span gives `unbareodeq?in?ae?oneladas`.
+The table tests the whole phrase without fixing an
+internal word boundary. The *chalupa* and *pinaza*
+controls are constructed at fifteen *toneles* to
+test their names and unit, without claiming those
+specific recorded capacities.
+
+| Proposed phrase | Keep 191 | Omit 191 |
+| --- | ---: | ---: |
+| *un barco de quinze toneladas* | 2 | 1 |
+| *un batel de quinze toneladas* | 3 | 2 |
+| *una zabra de treinta toneladas* | 8 | 8 |
+| *una pinaza de quinze toneles* | 11 | 10 |
+| *una chalupa de quinze toneles* | 11 | 10 |
+
+The letter fit favors *barco* among these candidates,
+with its disputed consonant still required. The
+treatment of the extra **3** remains conjectural.
+Replay from the target directory with the previous
+capacity procedure, starting the mask at 177 and
+ending it at 201. To omit 191, use `mask[:14] + mask[15:]`.
