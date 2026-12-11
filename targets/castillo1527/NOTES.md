@@ -3333,3 +3333,58 @@ ties. The five individually supported letters in
 the latter word and the wider phrase favor retaining
 the contextual **g** in *riesgo*, while *presente*
 remains a conjectural restoration of the opening.
+
+### Freight tens with the charter and crossing held out
+
+On the upright native recto, x420–731, y975–1030,
+the six groups for the tens at r.13.3–8 run from the
+3-shaped mark with a small loop to the crossed stems.
+The intervening loop-and-return includes a downstroke
+that reaches below the immediate writing line. The
+crop supports the current six-group alignment. [Mena García, printed p. 251, PDF p. 33](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
+
+Exclude positions 137–277 and all six word types in
+the price from both faces. The rest of the recto
+still supplies all six letters of *veynte* after
+normalization. The verso supplies four, including the
+initial **u/v** and final **e**. This comparison also
+allows *trinta* and *trenta*, shorter historical forms
+of the rival numeral, as sensitivity controls. These
+forms have no direct attestation in the two Castillo
+letters used for the spelling comparison. [Historical numeral forms](https://www.academia.edu/70332314/SOBRE_ALGUNOS_NUMERALES_DE_LA_DOCUMENTACI%C3%93N_MEDIEVAL_LEONESA)
+· [Castillo's 20 May spellings, PDF p. 3](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2046.pdf#page=3)
+
+| Evidence | Price at 205–231 | *veynte* | *vinte* | *treynta* | *trenta* | *trinta* |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Recto | `quin?en?oseueintepesosdeoro` | 0 | 1 | 3 | 4 | 3 |
+| Verso | `quin?entoseu?i?tepesosdeoro` | 0 | 1 | 3 | 3 | 2 |
+| Both | `quin?entoseueintepesosdeoro` | 0 | 1 | 3 | 4 | 3 |
+
+The costs are edit distances against the full price,
+with *quinientos e* before each numeral and *pesos de
+oro* after it. Computing them on the tens alone gives
+the same numbers. The two faces support 520 without
+using the vessel, capacity, price or danger passage
+as key evidence. The printed memorial still reports
+530.
+
+Replay from the target directory.
+
+~~~python
+from capacity_check import distance, normalize, pattern_at, sign_evidence
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+words = rows("word_alignment.tsv")
+price_types = {normalize(w["reading"]) for w in words if 205 <= int(w["first"]) <= 231}
+outside = [w for w in words
+           if (int(w["last"]) < 137 or int(w["first"]) > 277)
+           and normalize(w["reading"]) not in price_types]
+for face in ("179r", "179v", ""):
+    source = [w for w in outside if w["from"].startswith(face) and w["to"].startswith(face)]
+    mask, _ = pattern_at(signs, sign_evidence(signs, source), 205, 231)
+    print(face, mask)
+    for form in ("veynte", "vinte", "treynta", "trenta", "trinta"):
+        print(form, distance(mask, normalize(f"quinientose{form}pesosdeoro")),
+              distance(mask[11:17], normalize(form)))
+~~~
