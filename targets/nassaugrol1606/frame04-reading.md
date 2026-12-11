@@ -210,3 +210,17 @@ It is covered in frame 3. The whole phrase may mean “in
 these difficult circumstances”. A 1594 Reichstag document
 has *hochbetrangte* with a manuscript variant *bedrangte*.
 [Reichstagsakten, 1594, no. 290](https://reichstagsakten.de/text.php?doc=rta1594dok290)
+
+## The surrounding countryside
+
+On the next line, clear script appears to give *sondern auch das
+gantze*. Two groups in frame 4, x=1575–1710, y=980–1007, then fit
+*platte landt*. The first begins with the open-top shape that can
+give p and the second has two consecutive ∩ shapes that can
+give n and d. The nearby end of *gelegentheit* offers a comparison
+for the top-left corners proposed as t. Several points remain
+unresolved. The phrase would mean “but also the whole countryside”.
+The following groups remain open, so the passage does not yet
+establish what was happening there.
+
+[Kramer, 1719, platte Land](https://www.dbnl.org/tekst/kram004nieu01_01/kram004nieu01_01_0018.php)
