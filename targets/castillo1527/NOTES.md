@@ -6417,3 +6417,29 @@ were delivered. It identifies a contemporary custodian to
 look for in receipts or inventories of the early accounts.
 Neither document gives Castillo's landing day.
 [Cereceda's power of attorney, f. 124v, PDF p. 195](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=195)
+
+### The named deputies and a later receipt
+
+Cereceda's **15 July 1527** power names **Juan de Saldaña**,
+a resident of Trujillo, as the deputy who could recover the
+treasury books from de la Torre. It also authorizes Saldaña
+and **Juan Ruano** to audit former officials Juan Copete and
+Bartolomé de Celada. Castillo's separate power, dated
+**6 July 1527** at León, authorizes Ruano to act as treasurer
+in Trujillo and issue receipts and acquittances. The text
+closing those copies says that in 1550 they were collated
+with the books in Juan Vasco de Plasencia's custody. The
+chain identifies the deputies and the later custody of the
+copies, with the original handover from de la Torre still
+unverified.
+[Cereceda's power, ff. 122v–124v, PDF pp. 193–195](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=193)
+· [Castillo's power and certification, ff. 125–127, PDF pp. 195–198](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=195)
+
+Ruano did acknowledge receiving a treasury copy from
+Cereceda at Trujillo on **8 September 1530**. The copy
+lists debts due to the Crown and was given to him for
+collection. This is evidence of an actual transfer of
+a fiscal document to Ruano, three years after the
+powers. It gives no evidence of delivery of the earlier
+books or payment for the crossing.
+[Ruano's receipt, PDF p. 193](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=193)

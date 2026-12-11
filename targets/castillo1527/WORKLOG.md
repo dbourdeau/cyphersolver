@@ -186,3 +186,5 @@
 - 2026-12-12 — Identified Cisneros, town notary Cristóbal de la Torre and the original Trujillo recibimientos cited in the 1550 treasury certificate. The record dates admission to office.
 
 - 2026-12-12 — Found a dated Trujillo instrument by Cristóbal de la Torre and Cereceda’s July authority to recover the treasury books from him.
+
+- 2026-12-12 — Identified Saldaña and Ruano as the authorized deputies and distinguished Ruano’s 1530 receipt for a copy of royal debts from the unresolved 1527 transfer.
