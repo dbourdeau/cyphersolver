@@ -3084,3 +3084,29 @@ for a fuller account of how the May letters were written
 and transmitted.
 [Aram, *Leyenda negra y leyendas doradas*, pp. 197–198 and notes 113–115](https://pdfcoffee.com/leyenda-negra-y-leyendas-doradas-en-la-conquista-de-america-pedrarias-y-balboa-aram-bethany-pdf-pdf-free.html)
 · [PARES inventory for Patronato 26, ramo 5](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/121902/imprimir)
+
+### Native recto crops of the freight and capacity marks
+
+The Spanish exhibition PDF supplies the same 566 × 796
+colour plate already used by the edition. The author-hosted
+PDF of Mena García's article carries a different bitonal
+rendering. Extract page 33 with
+`pdfimages -f 33 -l 33 -png mena.pdf recto` and rotate
+`recto-000.png` counterclockwise in Pillow with
+`Image.Transpose.ROTATE_90`.
+
+On the resulting 1100 × 1700 image, x345–555, y827–880
+shows the freight blot between the hash and the small
+two-humped sign. An enclosed white opening within its
+dark body stands out in the native extraction. Its outline
+has no separate clear stroke giving **i** or **y** and
+does not establish that the entire mark was cancelled.
+At x595–810, y893–957, the suspected extra sign in the
+capacity has a level top and rounded lower return. A
+small detached dot is visible to its right, followed
+by the double stem. The separation reinforces the
+diplomatic copy with a discrete 3 at position 191.
+It leaves open why a 3 stands there if the number
+was fifteen.
+[Spanish exhibition plate, PDF p. 33](https://www.accioncultural.es/media/Default%20Files/activ/2013/Publica/pacifico/3-DESCUBRIMIENTO.pdf#page=33)
+· [Mena García, printed p. 251, PDF p. 33](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)

@@ -116,3 +116,4 @@
 - 2026-12-12 — Located the grouped folio range for Castillo’s 31 May letter to the Casa de la Contratación. Compared the catalogue addressees for the neighboring May letters with their printed reverse addresses. No text of the 31 May letter was retrieved.
 - 2026-12-12 — Verified the explicit folio markers in Somoza XLVI–XLVII and the note about a notarial comparison. The editions alone supply no concordance with the current foliation or identification of the signed witness.
 - 2026-12-12 — Checked Aram’s quotation of the 20 July declaration and located the separate 27 July testimony in Patronato 180, ramo 22, ff. 371–373. No running plaintext of the cipher was recovered.
+- 2026-12-12 — Checked the native PDF recto for the freight blot and capacity 3. The blot retains an enclosed opening, while the capacity’s detached dot is visible apart from the 3 and the following double stem.
