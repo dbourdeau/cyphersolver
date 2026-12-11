@@ -13,6 +13,8 @@ def read_tsv(name):
 
 
 def decode(sign, key):
+    if sign == "?":
+        return "[?]"
     shape, count = sign
     values = key[shape]
     if count == "?":

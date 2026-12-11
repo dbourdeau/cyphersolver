@@ -613,16 +613,15 @@ require a top-left corner at that position for a.
 gives no secure basis for a clause about riding.
 Both sequences are in the replay with the points
 withheld. Clear *und* follows the second run, then a
-four-point sign. The seven cells give
-`{is}{fpz}{akt}{akt}{hr}{akt}e`. I compared the
-unbroken run with seven-letter place spellings
-`rinberg`, `zutphen`, `sittard`, and `vtrecht`
-(u written v). Under the lower grid they conflict
-at seven, five, four, and seven positions
-respectively. *Grol*, *Cleve*, *Hage*, and
-*Lochem* have different lengths. This rules out
-those spellings as exact readings of the full
-run. The word division, predicate, and reading
+four-point sign. The seven signs give
+`i{fpz}{akt}{akt}[?]{akt}e`. The first corner has
+an empty interior in both exposures. The fifth
+(frame 4 x=1665–1674, y=1522–1531 and frame 3
+x=1661–1670, y=1510–1519) has three dark marks
+in a rough triangle. A continuous top and upright
+for the earlier proposed closing bracket are
+indistinct. The replay uses `[?]` for this unresolved
+shape. The word division, predicate, and reading
 of the hand after *es* remain provisional.
 
 ## Necessities in the opening
