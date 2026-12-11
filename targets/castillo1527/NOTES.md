@@ -2779,3 +2779,46 @@ for face in ("179r", "179v"):
                    "toneles por quinientos"):
         print(phrase, distance(pattern, normalize(phrase.replace(" ", ""))))
 ~~~
+
+### Castillo's matching formula for naming the two towns
+
+Castillo's 20 May letter names León and Granada twice.
+In the second occurrence it says that two cities are
+settled there, *que se llaman Leon e Granada*. The
+decipherment places the same naming formula after the
+founder's surname. This is a same-author parallel
+for the wording and the order of the names. A July
+power of attorney from Granada uses the expanded name
+*Nueva Granada* in its opening and the shorter
+*Granada* a few lines later. Both forms are attested.
+[Castillo, 20 May, PDF p. 1](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2046.pdf#page=1)
+· [Granada instrument, 10 July, PDF p. 1](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2056.pdf#page=1)
+
+Holding out 417–573, including the list and subsequent
+report, gives `llamanl?one?ranada` at 481–498. The
+short formula from Castillo's other letter fits all
+resolved signs. The variant with *y* costs one edit,
+*León e Nueva Granada* five, and the reverse order
+nine. The conjunction sign has its own witnesses
+for **e** elsewhere in the cipher. The **e**
+inside *León* and the initial **g** of *Granada* still
+depend on the contextual identification of the names.
+The parallel concerns the naming formula. In the
+earlier cipher the description *unos pueblos* still
+has two unresolved discrepancies.
+
+Replay from this directory.
+
+~~~python
+from capacity_check import distance, normalize, pattern_at, sign_evidence
+from replay import rows
+
+groups = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+outside = [w for w in rows("word_alignment.tsv")
+           if int(w["last"]) < 417 or int(w["first"]) > 573]
+pattern, _ = pattern_at(groups, sign_evidence(groups, outside), 481, 498)
+print(pattern)
+for text in ("llaman León e Granada", "llaman León y Granada",
+             "llaman León e Nueva Granada", "llaman Granada e León"):
+    print(text, distance(pattern, normalize(text.replace(" ", ""))))
+~~~
