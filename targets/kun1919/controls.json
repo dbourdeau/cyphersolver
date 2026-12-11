@@ -1,0 +1,30 @@
+{
+ "document": "7070",
+ "model": "hu-modern, order 4, no spaces",
+ "cells": 572,
+ "cells_without_letter": 10,
+ "key": {
+  "lm4": -3.9344
+ },
+ "random_orders": {
+  "n": 2000,
+  "seed": 7070,
+  "lm4": {
+   "mean": -5.5181,
+   "sd": 0.1385,
+   "max": -5.0512,
+   "z": 11.43,
+   "at_least_key": 0
+  }
+ },
+ "one_step_orders": {
+  "n": 3225,
+  "lm4": {
+   "mean": -5.1118,
+   "sd": 0.4334,
+   "max": -3.9617,
+   "z": 2.72,
+   "at_least_key": 0
+  }
+ }
+}

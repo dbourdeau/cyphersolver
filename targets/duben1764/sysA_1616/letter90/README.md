@@ -86,3 +86,194 @@ ajouter, pareille; `check_c02/sense_values_vs_period_clears.tsv` gives the new s
 and the measures are unchanged. `reading_90R-93L_key_c02_tagged.txt` is marked superseded: it counted the sense values as
 sure on the ground that key_c02 had passed on 20/31 Aug 1764, which it did not. The blind digit sheet of 17 Nov, with the
 answers and their SHA-256, is in `../blind_digit_sheet_1711/`.
+
+## Third reading of 90R04–06
+
+[Three corrections](90r-third-reading.tsv) have support from the manuscript and both keys. Counts in the table start at one on each physical line and exclude the vertical rulings. The original merged and D copies record the two readings being compared.
+
+Use the [Riksarkivet full image of folio 90](https://lbiiif.riksarkivet.se/arkis!A0073297_00090/full/max/0/default.jpg) at 6600 × 4296. Crop x=3520–6450 for line 4 (y=1300–1390) and line 5 (y=1470–1550). For line 6, crop x=3500–6490, y=1625–1730.
+
+- **90R04 g19 = 218 (de).** The final figure has the dark head and returning foot of the 8 earlier in 218 before 512. The line break then gives *que de / me voir*.
+- **90R05 g2 = 675 (voir).** The middle digit has a short head over a diagonal, like the 7 in 271 later in the line.
+- **90R06 g16 = 283 (fait).** The terminal sign opens left and has rounded upper and lower strokes, like the 3 in the first group of the line. The sequence gives *que j'ai fait tout au / monde*.
+
+Replay these replacements with `../keyc02/key_c02.json` or Kvant's `key_490_plus_30_provenance.tsv` in `../../kvant_90R-93L/r31_2026-12-09/`. Both tables give the values shown. The word counts in the earlier reports apply to their respective transcriptions. [Visual comparison and replay discussion](https://github.com/dbourdeau/cyphersolver/issues/1594#issuecomment-7616688447)
+
+### Further checks on 90R11–14
+
+For these lines use x=3510–6480 and y=2480–2590, 2650–2760, 2820–2950 and 3000–3110, respectively. The last column of the table continues to give the value used in the cited replay. For 533 the tables record different cuts of the plaintext.
+
+- **90R11 g15 = 533.** The first digit's upper hook resembles the 5 at the opening of the same line. Under C02, 533 gives *princesse*, already supplied in D's reading of *de cette Princesse*. Kvant's table gives *tepri* for 533, whereas D copies 433 and its replay gives *met*.
+- **90R12 g5 = 302.** The first digit is open at upper left. C02 gives *g*. In `492 302 406 305` that gives *ne g li ge*. Under Kvant's table this individual value is also *g*, while 492 gives *os*.
+- **90R12 g18 = 373.** The last sign is the scribe’s open 3. Both keys give *is*, at the line break in *réalis|er*.
+- **90R13 g5 = 667.** The last digit has a short head and slanting stem. Both keys give *vo* here. It is followed by 344 and 399 in *voilà*.
+- **90R14 g15 = 649.** The last digit descends below the neighboring 4; compare final 9 in 419 and 399 on the same line. Both keys give *ur* here, completing the middle of *malheureuse* under C02.
+
+### Last three lines of 90R
+
+Crop x=3500–6480 with y=3150–3290, 3330–3460 and 3500–3650 for lines 15–17 respectively.
+
+- **90R15 g20 = 449 (n).** The terminal digit has a fine rounded head and a descending tail. Both keys give 449 as witnessed N, giving *n'est* across the line break with Kvant's values for 549 and 263. D's 447 needs its alphabetical conjecture for N.
+- **90R16 g6 = 431 (ment).** The middle figure opens on the left with two rounded strokes. Both keys give *ment*, completing *assurément* after 131 586 555.
+- **90R16 g10 = 278 (fa).** The final figure shows a knotted upper and lower stroke, like the 8 ending 528 farther right. C02 gives *fa* for both candidates; Kvant gives *fa* for 278. This supports *faute* with 660 and 243.
+- **90R16 g14 = 403 (les).** The final digit opens to the left above a rounded lower stroke. Both keys read *les*. Group 70 still precedes it and has no value in either key.
+- **90R17 g10 = 367.** The thin final head and descending oblique stroke match the 7 in 17 immediately to the left. The TSV gives C02's *rets*. Kvant's *intere* yields *s'intéresser* in this line with 579 17 before and 583 552 after.
+
+## Opening of 91L
+
+The [91L comparison table](91l-third-reading.tsv) records tentative visual preferences with question marks. Use the [6600 × 4296 folio 91 image](https://lbiiif.riksarkivet.se/arkis!A0073297_00091/full/max/0/default.jpg), x=450–3340. The y-ranges for lines 1, 2 and 4 are 710–864, 900–1050 and 1240–1400. The key columns give values for the visually preferred groups with the question marks stripped. A blank means the table has no entry.
+
+- **91L01 g1 looks like 520**, with the first digit resembling the 5 in 595 later in the line. Both keys give *pour*, whereas 220 gives *do* and the published D reading uses it with 660 and 243 for *doute*. The page break and resulting syntax need further checking.
+- **91L02 g3 is 218.** The last digit has a small loop and low return, similar to the 8 of g2. Both keys give *de*, consistent with *réciprocité de la part de celle-ci*. The variant 217 also gives *de* in C02 but has a different value in Kvant's table.
+- **91L04 g6 is 683.** The initial digit has the open, rising curve of the two 6s in 609 on this line. Compare the short head of the initial 5 in 583 at g15. Kvant's key reads both 683 and 583 as *se*, the first syllable of the proposed *semblant*. C02 lacks 683.
+- **91L04 g8 and g17 have nearly identical final digits.** They are rounded with openings at left, perhaps the scribe’s open 3. With 143, both keys give B. The nearby groups can then read *semblant* in D's first occurrence if the next disputed group is 472 = *nt*. The latter group has an open rounded ending visually closer to the final group of the line (470 in both copies). Keep the exact digits and the repetition provisional.
+
+### 91L05–08
+
+For these comparisons use x=390–3340 on the same folio 91 image and y=1410–1560, 1590–1740, 1760–1900 and 1930–2070 for lines 5–8.
+
+- **91L05 g12 = 435 (mi).** The final 5 has a short hooked head like the final digit of 505 earlier in the line. There is no long descender like the one on the 9 immediately before 526. Both keys give *mi*. With the surrounding groups in D's *premiers*, the replacement yields literal `premiere` (526 435 261 279) in Kvant's key, closer to the proposed reading.
+- **91L06 g8 = 78.** Just after the ruling the second digit loops back, unlike the open top and extending crossbar of 4 in the following 421. Kvant's key gives *i*. This removes the unknown 74 from D's *Mais*, although the raw string with 421 and 370 is `imas`.
+- **91L07 g12 = 453 (ni).** Its last digit has the curved upper and lower strokes of open 3, like the last digit in 183 later on the line. Both keys give *ni*. With 499 453 448, Kvant's replay gives *Panin* exactly.
+- **91L08 g13–14 = 553 223.** Both terminal digits open to the left, unlike the oval ending of the following 220. Kvant's key gives *r des*, so the sequence 421 552 540 553 223 220 660 262 gives *marquer des doutes*. D had supplied *des* over a group it copied as a second 220. C02 agrees on *r* and assigns only *s* to 223.
+
+### 91L09–12
+
+Use x=340–3340 on the folio 91 image and y=2100–2240, 2270–2410, 2430–2580 and 2590–2740 for lines 9–12.
+
+- **91L09 g6 and g8 are 618 and 118.** Both have a compact final loop without the long hanging stroke of a 9. The first gives *te* at the end of *sincérité*. The second gives *al* at the start of *alléguant*, replayed as `allegant` in Kvant's table.
+- **91L09 g15 and g21 stay provisional.** The final figure of g15 has a thin downward extension consistent with 9. Both keys give *di* on that reading, and the syntax suggests *de*. For g21 the middle figure is faint. It appears to have a short sloping stroke like the 7 in g4, but `la cour` in D requires 190. Keep the digit uncertain.
+- **91L10 g9 is 123 (an).** The rounded terminal has an opening like the open 3 in 583. Both keys have *an* for 123. Kvant also uses an alphabetically inferred *an* for 120, but the entry for 123 is witnessed in a gloss. This yields *anciens* without relying on the alphabetical inference.
+- **91L11 g5 tentatively reads 168.** The terminal digit is dark and looks folded at its foot; the 6s of 666 on the same line are open and sweep higher. Both keys give *c* for 168. In Kvant's replay `526 219 402 168 622` gives literal `predilectio`.
+- **91L12 g4 is 607.** Compare its final short stroke with the longer loop and curved descender of 9 in 499 three groups earlier. With Kvant's key the sequence `499 579 581 607` gives *passat*; C02 assigns doubled *tt* to the last group.
+
+### 91L13–16
+
+For these lines use x=320–3340 and y=2780–2930, 2950–3100, 3120–3270 and 3280–3440 respectively. The table marks a witnessed null as `(null)` and an unresolved value as `?` here.
+
+- **91L13 g16 is 218** (both keys *de*). The terminal 8 resembles that in the opening 218. At g18 the rising figure immediately before 219 is crossed by a curving stroke from above. The visible written sequence favors **17**, a null, over 117.
+- **91L14 g3 is 508** (*pour*). The last figure has a compact paired loop like the ending of 628 later in the line. At g5 the central figure appears angled like 4, favoring **142?**. Neither key has a value for 142, so *pour les … autres* remains partial.
+- **91L15 g18 is 539.** Compare the middle digit's upper bend and rounded lower end with the 3 of the preceding 553. The final digit has a long descending stroke much like the 9 in the following 609. Kvant's value *qua* yields literal `remarquat` from `555 421 553 539 609`. The syntax and ending still need interpretation.
+- **91L16 g6 is 406** (*li* in both tables), with a closed middle figure. The four groups `507 406 619 540` give *politique* in both keys.
+- **91L16 g12 is 362.** Its initial digit has the same open form as the 3 of 395 earlier on the line. It gives *imperatrice* in C02 and *perat* in Kvant's key.
+- **91L16 g18–19 are 136 401.** The middle digit of the first group has two rounded strokes. The second group ends in a straight slanted stroke, as in 401 at the end of 91L17. Kvant's key now gives *avec le*, immediately before the group read as *Roi* at the start of the next line.
+
+## Opening of 91R
+
+The [91R comparison table](91r-third-reading.tsv) uses the same folio 91 image as the 91L table. Crop x=3500–6490 and y=760–900, 930–1070 and 1090–1230 for the disputed groups in lines 1–3.
+
+- **91R01 g11 is 431.** The middle sign has a rounded lower stroke like that of 431 on the following line. Both tables give *ment*. With 257 304 305 before it and 579 after it, the sequence replays as literal `engagements` in Kvant's table, where the copy with 421 gave `engagemas`.
+- **91R02 g2 may be 619.** The last figure dips slightly below the preceding stroke. Kvant's reading *contractés* across the page break needs 618 (*te*), while 619 gives *ti*. The small and ink-heavy last figure leaves both options open.
+- **91R03 g3 and g11 both favor 423.** Their final figures resemble one another and the open 3 in 373 at g8. Both tables give *me*. The second occurrence follows 182 (*comm* in Kvant), producing literal `commme` before *un homme* in Kvant’s key and `come` in C02, both consistent with intended *comme*. The first follows an ink-heavy 51? with unresolved ending.
+- **91R03 g5 may be 304** (*ga*), with a round, dark lower stroke like 304 on line 1. The following *r* from 552 would give `regar` from 555 304 552 in Kvant's table. This supports the start of *regardant*, with the rest of the word still uncertain. Its g8 looks like 373 (*is*) under the scribe's open-3 convention.
+
+### 91R05–10
+
+Use x=3500–6490. For lines 5, 6, 8, 9 and 10 the y-ranges are 1480–1650, 1650–1820, 1985–2155, 2150–2320 and 2320–2480. A question mark in a key column denotes an unavailable value.
+
+- **91R05 g4 and 91R08 g20 are both 503** (*par* in both keys). Their final figures have a rounded stroke that opens to the left. At the end of line 8, 503 and the opening 401 of line 9 replay as *parle*, supplying the letters for *parlé*.
+- **91R06 g12 is 423** (*me*). Its final digit looks open, like the 3 in 203 later on the same line.
+- **91R09 g10–11 are 281 373** (*fo is* in both keys). The middle of 281 has a rounded double stroke comparable to 8 in the opening 218. The last digit of 373 opens on the left. The preceding groups between the numeral and *fois* still need explanation.
+- **91R10 g14 is 453** (*ni*). Its last figure opens on the left and resembles the final 3 of 243 at the start of this line. At **g16, 521** begins with the short upper hook typical of 5. Kvant's key reads the resulting sequence `351 448 17 117 453 452 521 138 552` as `jenaininepuisavoir`, or *je n'ai ni ne puis avoir*. C02 has no value for 521.
+
+### 91R11–14
+
+Use x=3470–6490 and y=2490–2645, 2660–2810, 2820–2980 and 2990–3140 for lines 11–14.
+
+- **91R11 g10 favors 96.** A heavy stroke overlaps the first figure, but there is room for two digits between the period after 254 and the period before 581. Kvant's key takes 96 as a null, giving *d'elle sa* from `213 254 96 581`. The competing 196 introduces *ch* before *sa*. At **g19 read 130**, with the open middle digit resembling the scribe's 3. The 130 value differs across the two tables (*ar* in C02, *r* in Kvant), so *égard* still needs editorial interpretation.
+- **91R12 g10 is 423** (*me* in both keys). Its final open 3 resembles that ending the earlier 263. Under Kvant's key `505 361 243 423` gives *peine me*, across the boundary in *à peine me regarde-t-elle*.
+- **91R13 g10 is 233** (*dre*). Its final two figures have the same open form. This gives *rendre* from `555 448 233` in Kvant's key. At **g15 read 63**, with an open terminal stroke. It acts as a null in Kvant's key, allowing the next two groups 199 and 583 to yield *chose*.
+- **91R14 g7 is 263** (*est*), with an open last digit resembling the final 3 of 473 later in the same line. Under Kvant's key the next three groups complete *est témoin*.
+
+## Combined replay against D
+
+Run `python targets/duben1764/sysA_1616/letter90/replay_third_reading.py` from the repository root. It checks all table positions against Kvant's archived D transcription and applies the numeric readings with no question mark. For each changed line it prints the original and revised groups alongside both direct replays under Kvant's key. Unknown groups remain in brackets and the key's nulls disappear from the plaintext columns. The current tables change 69 groups across 46 lines of D. These are changed cipher groups, and some already supported the same reading. The replay does not recalculate word coverage.
+
+## Opening of 92L
+
+The [92L comparison table](92l-third-reading.tsv) uses the [6728 × 4424 archive image of folio 92](https://lbiiif.riksarkivet.se/arkis!A0073297_00092/full/max/0/default.jpg). Crop x=680–3490 and y=1000–1190, 1330–1530, 1500–1710 and 1670–1890 for lines 2, 4, 5 and 6, respectively.
+
+- **92L02 g2–3 are 374 418.** The first digit of g2 is rounded and open, like the 3 in the later 357. The last digit of g3 has a compact double loop with no long descender. With the preceding 220 this gives *doit m…* in both keys.
+- **92L04 g6, g9 and g14 are 213, 618 and 556.** G6 has the scribe's rounded open 3. The final digit of 618 has a small double loop rather than the high arc of 6. The middle digit of 556 resembles its neighboring 5 more than the 8 of 618. Kvant's key gives *d'un côté* and *rien* from the corrected groups and their neighbors.
+- **92L05 g7 and g11 are 218 and 351.** The former matches 218 twice elsewhere in the line; the latter ends with the narrow slanted stroke of 1. The groups give *de* and *je* in *que de l'autre je déteste*.
+- **92L06 g2 and g5 are 368 and 283.** The terminal digit of 368 is looped like the 8 within 283. The latter has a rounded open 3 at the end, distinct from the closed 0 of the following 620. Under Kvant's key the resulting phrase is *toujours fait* across the line break.
+- **92L06 g13 is 505**, with the same two short hooks separated by an oval as the later instance at g16. It gives *pe*, restoring *s'appelle* in Kvant's replay. **G17–18 are 553 583**, each with an open curved end, and the middle figure of 583 has paired loops. With the preceding 505, both tables give *perse* at the start of the proposed *persécution*.
+
+### 92L07–11
+
+Use x=510–3470 on the full folio 92 image. The y-ranges for lines 7, 9, 10 and 11 are 1840–2070, 2190–2420, 2350–2570 and 2520–2750.
+
+- **92L07 g4–5, g9 and g11 are 278 184, 583 and 595.** In g4 the first digit has the sloping top stroke of 2 and the last a tight double loop. The middle digit of g5 looks looped like 8. G9 has an open 3 at the end. G11 has a central loop and sloping tail like 9. These choices give `mafacondepensersurcesujet` under both keys. The earlier D interpretation *Ma conduite* was supplied over a different literal output. Kvant's code for *sur* here is now witnessed (595), replacing the inferred homophone 575.
+- **92L09 g2 is 704.** The first digit begins with a short head followed by a diagonal, unlike the first digit of 401 immediately after it. It contributes *ze* to *mon zèle* under Kvant's key. At **g15 read 373**, with an open rounded final figure, giving the *is* of *jamais*.
+- **92L10 g9 tentatively favors 538**. The middle figure looks open with an upper bend, but its outline is faint. Both keys give *qu*, and with the adjacent null and 257 it supports *qu'en*.
+- **92L11 g8 and g13 are 449 and 280.** G8's last figure extends below its neighbors, supporting 9. The middle digit of g13 has a compact body with no separate descender, favoring 8. Kvant's *n* and *fi* for these digits are witnessed in glosses, whereas D's 447 and 290 required alphabetical inference. *Sacrifié* now replays with witnessed groups.
+
+### 92L12–16
+
+Crop x=450–3460. Use y=2710–2910 for line 12, 2870–3080 for line 13, 3200–3420 for line 15 and 3370–3590 for line 16.
+
+- **92L12 g8 is 636**, with the scribe's open 3 between the two larger curves. Both keys give *u*, completing *peu*. At **g16–17 read 628 578**. Both final digits have the double loop of 8. The first two groups after the ruling, omitting null 1, now give *très* in both keys. Kvant's next groups give literal `malheuureux` across the line break. The ending **272** at 92L13 g3 has a short sloping middle figure like 7, giving *eux* in Kvant's key.
+- **92L13 g9 is 552.** Its first two digits have matching hooks, unlike the rounded open 3 at the start of 352 later on the line. In Kvant's key, `505 552 616` gives *pertes* exactly.
+- **92L15 g4 remains uncertain.** The two final figures appear looped, suggesting 588, but that gives literal `jusseici` under Kvant's key. D's 538 gives the expected *jusqu'ici*. At **g12–13 read 132 618**. The middle digit of the first group is open, and the last digit of the second ends without the long tail of 9. Kvant's key reads `289 132 618` as *flatte* with witnessed values. At **g16 read 373**, with an open rounded last digit like the initial 3. This gives *raison* over the line break.
+- **92L16 g12 is 243**. The comma-shaped stroke beneath the group belongs to the punctuation. Above it the terminal digit is open, consistent with 3. Kvant's key gives *e* to finish *générosité*.
+
+## Opening of 92R
+
+Use the folio 92 image linked above and crop x=3650–6600. The y-ranges for lines 1–6 are 885–1080, 1055–1260, 1225–1430, 1390–1590, 1560–1760 and 1730–1930.
+
+- **92R01 g6 favors 553?** The dark lower stroke may be the rounded return of an open 3. Both alternatives give *r*. On **92R02**, g7 and g14 continue to be uncertain. The middle figure of g7 looks like a narrow slanted 1, and the middle of g14 like a small round 0. Kvant's readings *vous* and *instamment* require the other candidates 679 and 431 respectively, so the replay keeps those.
+- **92R03 g3 favors 578**, with a final double loop. This gives *s* under both keys, the same value as 579. The merged copy's extra possible 1 after 176 has no counterpart in D. The current positional table leaves that insertion and the resulting offset open.
+- **92R04 g5 and 92R06 g15 are 373.** Their rightmost figures resemble the scribe's rounded open 3. Both keys give *is*. Kvant's sequences `346 421 373` and `583 557 373` yield *jamais* and *serois*.
+- **92R05 g1 is 218**, with a paired final loop, giving *de*. G10 looks like 495?, with a heavier upper loop in the middle, but the French suggests 485 (*oit*) for *vouloit*. **G18–19 are 313 213.** Both endings show a rounded open 3. The first figure in g18 has the same rounded opening as the last. Kvant's key reads `194 552 313 213 647` across the line break as *charger d'une*. The D copy instead repeated 210, whose value is inferred alphabetically.
+- **92R06 g7 is 435.** The middle digit has rounded open strokes like 3, and the last has a short upper hook like 5. Kvant's key gives *commission* from `183 435 579 584 475 449`.
+
+### 92R07–11
+
+Use x=3550–6550 and y=1930–2110, 2090–2270, 2260–2450, 2430–2630 and 2600–2800 for lines 7–11.
+
+- **92R07 g19 is 431.** The middle digit has an open rounded return. Both keys give *ment*, producing literal `seeuleement` in Kvant's replay of the last four groups. Earlier on the line, g5 has a faint final figure that favors an open 3, but Kvant's 418 gives *m* in *de m'en*. Keep that position provisional.
+- **92R08 g5 and g9 are 213 and 623.** Both terminal figures curl back low and open left like the scribe's 3. In Kvant's key `213 107 665 553 623` gives literal `davert` before the separate 107 613 (*à tems*). This supports editorial *d'avertir* and leaves its ending uncertain.
+- **92R09 g1 remains provisional.** The middle figure looks rounded and suggests 285, but Kvant's 235 gives *dro* and fits *droit* with the following 374. At **92R10 g2 read 697**, with the thin middle descender of 9. It gives *y* under Kvant, after 508 (*pour*).
+- **92R11 g12–13 are 352 136.** G12's middle digit has the short hook of 5 and g13's middle is an open 3. Kvant's values are *je* and *avec*. The first group leaves the transition uncertain, while the sequence starting at 136 gives literal `avectousnosvoisins` across the next line break if the lightly written **g17 is 667**, with a short straight terminal 7. D's *forces* was based on copying 392 196 at g12–13.
+
+### 92R13–17
+
+Use x=3550–6550 and y=2930–3150, 3100–3330, 3270–3500, 3440–3670 and 3610–3840 for lines 13–17.
+
+- **92R13 g3 and g9 are 585 and 564.** The final figure of g3 has the short hooked head of 5. The middle figure of g9 has a tall upper curve like 6 in the following 618. Both keys now give *souhaitant* from `585 636 330 374 127` and *reste* from `564 618`.
+- **92R14 g4 is 214**, with a cross-stroke on the last digit. The group gives *da* in C02 and *d* in Kvant. Reading *du fond de mon cœur* still involves supplying the vowel in Kvant's replay.
+- **92R15 g17 is 218.** The final figure has a small double loop. Both keys give *de*, followed by 406 (*li*). G11 on this line looks like 167?, with a short final stroke. The similar group opening line 16 is **169**, with an extended last stroke. It gives *ca*. The next digit group on line 16 remains provisional (619? by shape; D's 618 gives the *te* of *délicate*).
+- **92R17 g9 and g15 are 578 and 409.** G9 ends in a small looped figure like 8; g15 has a long terminal descender like the 9 of 449 later on the line. Under both keys the readings complete *sans cesse* and *les grands*.
+
+## Closing on 93L
+
+Use the [6728 × 4296 folio 93 image](https://lbiiif.riksarkivet.se/arkis!A0073297_00093/full/max/0/default.jpg). Crop x=750–3470 and y=925–1090 for the second and final line.
+
+- **93L02 g6 is 667.** Its third figure begins with a short head and descends obliquely. Compare the 7 at the start of 742, two groups farther right, and the simpler upright 1 opening 16. Under Kvant's key, `667 272` gives *voeux* directly using two witnessed values. The previous D copy used the alphabetically inferred 661 (*v*) and produced literal `veux`.
+- **93L02 g10 is 36.** There are only two figures between the period ending 16 and the period preceding 96. The first has the rounded open form of 3. Both tables treat 36 as a null; 136 has a letter value. The closing groups 742 and 743 are still unassigned in both tables. Their position around the nulls supports treating them as a closing sequence, with no specific expansion established.
+
+Add `--words` to compare affected rows of Kvant's numbered reading. The script checks that the reading's flattened cipher groups agree exactly with all 1,665 groups of archived D before using its word boundaries. The results cover 63 source reading rows, with original status and any revised groups lacking witnessed values. As in the line replay, each code uses the last entry in Kvant's TSV when more than one row gives the same code. The original boundaries sometimes split a newly readable phrase across two rows, as in *ma façon de penser*.
+
+Examples where the revised replay gives the intended reading and all values are witnessed include row 220 (*des*), row 236 (*anciens*), row 544 (*sacrifié*), row 576 (*flatte*), rows 635–636 (*charger d'une*), row 729 (*les*) and row 740 (*vœux*). A blank in `revised_unwitnessed` means every code is witnessed. The plaintext still needs checking, as shown by row 106, where the proposed *Princesse* gives `tepri` under this key. The output retains the original statuses for comparison.
+
+## A second date-position occurrence of 732
+
+The closing line of another letter gives a useful control for the date proposal. On [Riksarkivet image 100](https://lbiiif.riksarkivet.se/arkis!A0073297_00100/full/max/0/default.jpg), crop x=3460–5150, y=2520–2690 of the 6600 × 4296 frame. Immediately after the last text and a run of small groups, it reads `170.732.709`, then resumes small groups before the flourish. The three groups match the existing transcription in [c100R_letter96_end.txt](../c100R_letter96_end.txt). The first gives *ce* and the third is the month code for February in the repository's comparison of dated clears. This places 732 in a standalone day slot in another letter. *Ce 20 février* is a plausible reading. The [contemporary clear of letter 96](../../dudout/system_a/clears/L096_clear_contemporary.txt) finishes with *fausses demarches* and gives no explicit calendar day, so it supplies no direct witness for **20**.
+
+In the [folio 90r image](https://lbiiif.riksarkivet.se/arkis!A0073297_00090/full/max/0/default.jpg), x=3750–4660, y=755–880 shows `732.727.710` at the opening. At x=5860–6430, y=950–1050 the sequence `732.727.70?` is visible, with the last digit meeting a vertical stroke. Both date-like slots share 732 727. The independent use of 732 on folio 100r supports a day-number reading of that group in this setting. It leaves the numerical value, the final figure of the second month group on 90r, and the year provisional. Kvant's TSV lists both a gloss-aligned `732=nt` and the date-series conjecture `732=20`; the replay's last-entry convention alone cannot decide between them.
+
+### Independent chronology for the proposed year
+
+On 91L06–13, the reading has the Diet approaching, Panin expressing doubts, and the already completed *élection du Maréchal de la Diète*. In the archive folder's 1764–65 range, this fits the January 1765 opening of the Diet. Thure Gustaf Rudbeck's printed address is explicitly dated **21 January 1765** and was delivered when he received the marshal's staff. This identifies the likely election discussed in the cipher and supports 1765 over 1764. The cipher passage gives the office without Rudbeck's name. [Rudbeck's contemporary address, National Library of Finland](https://kansalliskirjasto.finna.fi/Record/fikka.5928651) · [Printed Diet proceedings, National Library of Sweden](https://riksdagstryck.kb.se/standsriksdagen.html)
+
+Arnheim's diplomatic chronology reports a sharp disagreement after Rudbeck's election, the Swedish royal couple's withdrawal to Ulriksdal in early March, and the Petersburg court's displeasure. This independently fits the letter's account of Panin's doubts and the Empress's coldness. The dated records concern the same political circumstances. They supply no direct witness for the cipher's exact day or calendar style. [Arnheim, *Beiträge zur Geschichte der Nordischen Frage*, pp. 333–335](https://de.wikisource.org/wiki/Beitr%C3%A4ge_zur_Geschichte_der_Nordischen_Frage_in_der_zweiten_H%C3%A4lfte_des_18._Jahrhunderts#333)
+
+### Exact word matches newly backed by witnessed values
+
+[Fourteen rows](witnessed-reading-gains.tsv) previously marked `supplied` or `alphabetical_only` now reproduce the same French reading using only witnessed values. This is an exact text comparison after dropping accents, punctuation and case and expanding œ to oe. The table comes from the `--words` replay, selecting rows with an empty `revised_unwitnessed` column and comparing `original_word` with `revised_replay`.
+
+The comparison also exposes losses. Among changed rows formerly marked sure whose earlier replay matched the reading under that normalization, row 267 gives *pour* in place of *par*, and row 651 gives only *d* in place of *de*. The latter may simply attach to the following vowel in *d'avertir*, which needs a fresh word division. These are row-level comparisons against D's edition. The overall coverage awaits a review of changed word divisions and of cases where the revised text reads differently.
+
+## Comparison with the maintainers' third reading of 90R (maintainer note, review of PR #1851, 11 Dec 2026)
+
+The maintainers read the 37 differing places of 90R a third time on 10 Dec 2026 (`../../kvant_90R-93L/third_reading_2026-12-10.tsv`, NOTES.md, round 37). Of the 13 places in `90r-third-reading.tsv`, four agree with that reading (90R11 g15 533, 90R12 g5 302, 90R14 g15 649, 90R16 g14 403). Six were left undecided there and are decided here: 90R04 g19 218 (218 or 219), 90R06 g16 283 (282 or 283), 90R12 g18 373 (370 or 373), 90R15 g20 449 (447 or 449), 90R16 g6 431 (401 or 431), 90R16 g10 278 (274 or 278). Three disagree: 90R05 g2 675 (there 615), 90R13 g5 667 (there 661) and 90R17 g10 367 (there 361?). In all three the digit is a short-headed 1 or 7 in this hand, and the value chosen here is the one that gives the expected French (*voir*, *vo* in *voilà*, *intere* in *s'intéresser*). Treat these three as open until a reading made without the keys settles them; the replay applies them, so its 69 changed groups include them. The places on 91L-93L had no third reading before this PR.

@@ -1,0 +1,64 @@
+{
+ "n": 9,
+ "row": {
+  "year": 1516,
+  "date": "29 Jan and 25 Feb 1515 (Florentine style; 1516 new style)",
+  "title": "Francesco Vettori (Lyon) to Lorenzo de' Medici: two letters 'groesstenteils chiffriert', one with Klarschrift (Swiss Federal Archives microform copies)",
+  "correspondents": "Francesco Vettori -> Lorenzo de' Medici (the younger)",
+  "place": "Lyon",
+  "language": "Italian",
+  "region": "Italy",
+  "period": "1497-1559",
+  "shelfmark": "Schweizerisches Bundesarchiv, J1.58#1977/70#72 (with Klarschrift) and #73 (without Klarschrift); originals ASF, Archivio Mediceo avanti il Principato, filza 105",
+  "folio_note": "two letters, mostly in cipher; no page count (not online)",
+  "cls": "C",
+  "status": "Archive description: 'Orig., ital., groesstenteils chiffriert'; #72 has a clear-text version, #73 has none. Not on DECODE or Tomokiyo; no decipherment found.",
+  "why": "A Florentine ambassador's cipher despatch from the French court after Marignano-era diplomacy; #72 with Klarschrift could give a crib for #73.",
+  "importance": 3,
+  "solvability": 2,
+  "difficulty": 3,
+  "score_note": "Scored in the harness run of 2026-11-30 (research/harness/gold/run_2026-11-30/) from the BAR catalogue description and the leaf stage; scan not seen",
+  "verify": "Obtain ASF MAP images of Archivio Mediceo avanti il Principato filza 105 (when the ASF host is reachable) or order the Bern microform; check Mediceo inventory vol. 4.",
+  "links": [
+   {
+    "label": "BAR record #72",
+    "href": "https://www.recherche.bar.admin.ch/recherche/#/en/archive/unit/2103404"
+   }
+  ],
+  "seen": "catalogue",
+  "source": "Swiss Federal Archives (harness gold test)",
+  "prior_art": "open (checked 30 Nov 2026: DECODE, Tomokiyo, Lasry, Vettori's Scritti storici e politici and literature searched; no decipherment found)",
+  "needs_archive_scan": "yes",
+  "access_note": "The Swiss Federal Archives record is a catalogue entry only: Form is \"Mikroform\", the page says to log in to order the documents, and no viewer or scan link exists. The original is ASF, Archivio Mediceo avanti il Principato, filza 105 (the BAR archive plan names it 'St.A. Florenz, Archivio Mediceo avanti il Principato, Filza 105'). MAP is digitised in full by the ASF, but the old MAP address (archiviodistato.firenze.it/rMap/index.html) returns a blank page and archiviodistatofirenze.cultura.gov.it did not connect on 30 Nov 2026. Needs the ASF MAP images of filza 105 (Vettori, Lyon, Jan-Feb 1516 new style), or an order of the microform from Bern."
+ },
+ "vetting": {
+  "date": "2026-11-30",
+  "by": "Daniel Bourdeau with Claude (lead harness, blind gold test), harness stages 4-6",
+  "seen": {
+   "kind": "not online",
+   "where": "https://www.recherche.bar.admin.ch/recherche/#/en/archive/unit/2103404",
+   "extent": "Two letters, J1.58#1977/70#72 and #73; no page image reachable, so no pages or lines counted",
+   "cipher": "Archive description of #72: \"Orig., ital., grösstenteils chiffriert [mit Klarschrift], vgl. unten\"; of #73: \"Orig., ital., grösstenteils chiffriert [ohne Klarschrift], vgl. unten\" (Francesco Vettori, Lyon, to Lorenzo)."
+  },
+  "prior_art": {
+   "decode": "Searched DECODE for Vettori (0 rows), Lorenzo (1 row, unrelated Spanish 1470 BNE item), Lyon (5 rows, all 1594-1783 non-Florentine). Not on DECODE under these terms.",
+   "tomokiyo": "unsolved.htm snapshot grepped for Vettori: no match. Not on Tomokiyo's list as far as the snapshot shows.",
+   "lasry": "Web search on correspondents with cipher and Lasry/HistoCrypt/Cryptologia: no Lasry or HistoCrypt result on this letter. The HistoCrypt hit is a different letter (Sennecey, Wars of Religion).",
+   "edition": "Looked for Vettori's published writings and the Alvisi-era edition of his letters. Opened the Liber Liber PDF of Vettori's Scritti storici e politici (204 pp.) and grepped for cifra/chiffr/1515: only narrative autobiography, no cipher letters, no Lyon letter of Jan-Feb 1515, no decipherment. The Swiss copies (J1.58#1977/70#72, #73) themselves were not opened (no bot check or login attempted).",
+   "literature": "Searches on Vettori and the 1515 letters found Machiavelli-Vettori letters (published in translation, not ciphered per snippet), Piras 2020 and Miesse (Liege) on the Medici letters 1515-1519. None reports a decipherment of this item."
+  },
+  "key_check": "No key known for Vettori's 1515/16 Lyon letters; #72 comes with a Klarschrift, which would give a crib. DECODE and Tomokiyo hold no Vettori key and the Liber Liber Scritti edition carries no cipher letters.",
+  "duplicates": "blind_known.py for Vettori, Lorenzo, J1.58, 1977/70: no hits on this document. DECODE decode_search.py for Vettori (0), Lorenzo (1, unrelated), Lyon (5, unrelated). No duplicate found.",
+  "searches": [
+   "blind_known.py: \"Vettori\", \"Lorenzo\", \"J1.58\", \"1977/70\" -> Vettori: no hits. J1.58: no hits. 1977/70: no hits. Lorenzo: generic hits only in SOLVED_CATALOGUE.md and SOLVED_RANKING.md (Acciaiuoli, Pandolfini, Campeggio and others), none on this shelfmark or this letter.",
+   "decode_search.py \"Vettori\" \"Lorenzo\" \"Lyon\" -> Vettori: 0 rows. Lorenzo: 1 row (BNE mss. 20211/56, 1470, Spanish, not this item). Lyon: 5 rows (BnF Colbert 33, 1594; NA inr. 7407, 1783; KHA 196, 1752; KHA 192, 1757; KHA 198, 1751; none Florentine 1515).",
+   "grep -i \"vettori\" unsolved.htm (Tomokiyo snapshot, repository root) -> No match for Vettori in the Tomokiyo list snapshot.",
+   "WebSearch: site:cryptiana.web.fc2.com Vettori -> No cryptiana.web.fc2.com page returned. Results were cryptiana.blogspot.com posts (Catherine de Medici, Henry IV, a 2025 Armstrong letter); none mentions Vettori.",
+   "WebSearch: Francesco Vettori Lorenzo de' Medici 1515 cipher letter Lyon decipherment Lasry HistoCrypt Cryptologia -> No source on this 1515 letter or on any decipherment of it. Lasry HistoCrypt 2022 result concerns a French Wars of Religion letter (Sennecey), a different document. Vettori-Machiavelli letters of 1514-15 surfaced as published in translation, not ciphered (snippet only).",
+   "archive.org full-text search (page_production fts): \"Vettori\" \"Lorenzo\" cifra -> 17,294 total hits, top 20 are generic (Tommasini on Machiavelli, etc.); no hit shown on a Vettori 1515 cipher letter. Search results taken as weak evidence given the size of the set.",
+   "WebSearch: Francesco Vettori lettere Lorenzo de' Medici 1515 Lione cifra decifrata edizione Alvisi -> No edition of the 1515 letters with a decipherment surfaced. Results pointed to Miesse (Liege) on Medici letters 1515-1519 and to a Vettori 2020 paper (Piras), neither reported as deciphering this letter.",
+   "curl Liber Liber PDF: Vettori, Scritti storici e politici (scritt_p.pdf, 204 pp.), grep cifr/chiffr/1515 -> 7 hits, all narrative autobiography for 1515 (offices, Lombardy command, 16 Aug 1515 departure with the cardinal). No cipher, no Lyon letter of Jan-Feb 1515 and no printed decipherment. Edition does not carry the Swiss letters."
+  ],
+  "verdict": "open"
+ }
+}
