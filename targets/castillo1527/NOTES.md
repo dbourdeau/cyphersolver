@@ -5631,3 +5631,30 @@ To replay, use each face's `source` list from the
 100–999 test. For each price position in 216, 217 and 221,
 list the positions of its reviewed sign within those
 words whose status is `read`.
+
+### Recovering the full price without the town report
+
+Repeat the 100–999 comparison with the town report
+(417–573) also excluded. This removes *pueblos* and
+other verso words that supplied some of the price signs.
+The recto mask stays `quin?en?oseueintepesosdeoro`.
+The verso mask becomes `quin?ent??eu?i?tepe???d?oro`.
+
+| Candidate | Recto edits | Verso edits |
+| --- | ---: | ---: |
+| 520 | 0 | 0 |
+| 507 | 3 | 1 |
+| 515 | 3 | 2 |
+| 530 with *treynta* | 3 | 3 |
+| 530 with *trinta* | 3 | 2 |
+
+520 remains the only exact fit on each face across the
+900 amounts and tested spellings. The nearest verso
+alternative is 507, at one edit. The recto still puts
+every alternative at three edits or more.
+
+Replay the 100–999 test with this extra condition in
+the `source` filter:
+`and (int(w["last"]) < 417 or int(w["first"]) > 573)`.
+For the shorter form also score
+`distance(mask, "quinientosetrintapesosdeoro")`.
