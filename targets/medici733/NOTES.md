@@ -1277,3 +1277,23 @@ details obscured by the opposing writing.
 python targets/medici733/inspect_signs.py SCANS /tmp/medici-r139.png \
     --context r13.9 r8.19 r6.21 v8.3
 ~~~
+
+### The terminal bar at v11.20
+
+The context comparison points from v11.20 to r22.16.
+At r22.16 the horizontal projects rightward from a
+left upright, with a detached rising curl above.
+The plain right-arm form v7.30 has the same orientation.
+
+At v11.20 the visible lower horizontal instead runs
+into a dark upright on the right. The aligned recto
+shows dark writing across the upper part of the
+cluster. The short upper strokes therefore give little
+support for a detached curl on the verso. The
+opposite terminal placement also weighs against
+the contextual match. Retain v11.20 as unassigned.
+
+~~~sh
+python targets/medici733/inspect_signs.py SCANS /tmp/med-v1120.png \
+    --context v11.20 r22.16 v7.30
+~~~
