@@ -4634,3 +4634,31 @@ for face in ("179r", "179v"):
         print(face, label, pattern, best,
               sorted(n for n, score in scores.items() if score == best), exact)
 ~~~
+
+The same four masks also permit a wider comparison using
+`near_matches` from `capacity_quantities.py`. This includes
+compound numbers, ranges, approximations such as *casi*,
+and distributives such as *a veinte*. With 191 retained,
+the closest distributive forms cost two edits on each face
+with the **q** evidence and one edit without it. With 191
+omitted and the **q** evidence retained, the only exact
+forms are *quince*, *quinse* and *quinze*, all with
+*toneladas*. Removing the evidence from *que* also admits
+*a vinte* and *veinte* with *toneladas*. Neither a range nor
+an approximation fits within one edit in any of these tests.
+The sign that distinguishes the three spellings of fifteen
+remains unresolved.
+
+To reproduce, add the following import to the preceding
+example and run the loop with this additional output:
+
+~~~python
+from capacity_quantities import near_matches
+
+# Inside the loop over the sources, after computing pattern:
+for mask in (pattern, pattern[:5] + pattern[6:]):
+    matches = near_matches(mask)
+    for (cost, kind, unit), forms in sorted(matches.items()):
+        if cost <= 1:
+            print(mask, cost, kind, unit, sorted(forms))
+~~~
