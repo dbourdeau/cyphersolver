@@ -304,3 +304,55 @@ for field in (5, 6):
         if b[5] == "v2.21":
             print(a[2], b[2], c[2], a[7], c[7])
 ~~~
+
+### Testing the squared loop away from the two verso triples
+
+The squared loop family occurs at eleven classified
+positions. Exclude v3.10–12 and v7.21–23, the passages
+that suggested the hypothesis, from both sides of
+the comparison. Six other occurrences of the loop
+have classified immediate neighbors on the same line.
+Removing the loop at these positions produces no
+pair of neighbors that already occurs consecutively
+on the opposite face. This remains true if the
+neighbor comparison ignores marks and uses only bases.
+The result supplies no corroborating example of the
+loop acting as a silent sign. The corresponding controls match in 20 of 475 cases
+by full form and 121 of 475 by base. Matching letters
+could still be written with different bases.
+
+There is a separate pattern among the six occurrences.
+Five sit between a left-opening bracket and a
+right-terminal bar. Three of those, r6.25–27,
+v2.20–22 and v4.19–21, repeat all three marked forms
+in the same order. That concentration explains why
+the six trials are not independent. It also gives a
+specific three-sign sequence to test against future
+key candidates without assuming the middle is silent.
+
+Replay from this directory.
+
+~~~python
+from collections import Counter, defaultdict
+from last_line import transcription
+
+excluded = {"v3.10", "v3.11", "v3.12", "v7.21", "v7.22", "v7.23"}
+rows = list(transcription())
+for field in (5, 6):
+    pairs = defaultdict(set)
+    for a, b in zip(rows, rows[1:]):
+        if a[:2] == b[:2] and not {a[2], b[2]} & excluded and "?" not in (a[field], b[field]):
+            pairs[a[0]].add((a[field], b[field]))
+
+    trials = Counter()
+    hits = Counter()
+    for a, b, c in zip(rows, rows[1:], rows[2:]):
+        if a[:2] != c[:2] or {a[2], b[2], c[2]} & excluded or "?" in (a[field], b[field], c[field]):
+            continue
+        candidate = b[5] == "v2.21"
+        trials[candidate] += 1
+        hits[candidate] += (a[field], c[field]) in pairs["v" if b[0] == "r" else "r"]
+        if candidate:
+            print(b[2], a[field], c[field])
+    print(field, hits[True], trials[True], hits[False], trials[False])
+~~~
