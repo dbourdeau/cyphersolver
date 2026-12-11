@@ -857,3 +857,68 @@ for width in range(3, 8):
     print(width, len(skips), sorted(skips.items()) if width >= 4 else skips.get("v15.8"))
 PY
 ~~~
+
+### How often a single-gap four-sign match appears after shuffling
+
+Shuffle sign families within each face, keeping the
+unresolved positions fixed. Move blocks of one,
+two or three classified signs using the existing
+permutation routine. In 2,000 trials per block
+size, count whether any four-sign window matches
+another window exactly, or does so after skipping
+one internal unresolved position.
+
+| Block size | Trials with an exact repeat | Trials with an unresolved-sign skip |
+| --- | ---: | ---: |
+| 1 | 12 | 10 |
+| 2 | 102 | 28 |
+| 3 | 272 | 130 |
+
+The observed transcription has both kinds of
+match. The skip result grows more common when
+the shuffle preserves short sequences, reaching
+130 of 2,000 with blocks of three. The comparison
+shows that the v15.8 pattern is compatible with
+chance under these controls. The result depends
+on the shuffle model and does not identify the
+sign's cipher value.
+
+~~~python
+from collections import defaultdict
+from random import Random
+from last_line import transcription
+from repeat_shuffle import has_repeat, permute
+
+def skipped_repeat(faces, width):
+    exact = defaultdict(list)
+    for face, signs in faces.items():
+        for i in range(len(signs) - width + 1):
+            window = tuple(signs[i:i + width])
+            if "?" not in window:
+                exact[window].append((face, i))
+    for face, signs in faces.items():
+        for i in range(len(signs) - width):
+            window = tuple(signs[i:i + width + 1])
+            if window.count("?") != 1:
+                continue
+            k = window.index("?")
+            if 0 < k < width and any(
+                other != face or j + width <= i or j >= i + width + 1
+                for other, j in exact.get(window[:k] + window[k + 1:], ())
+            ):
+                return True
+    return False
+
+faces = defaultdict(list)
+for row in transcription():
+    faces[row[0]].append(row[5])
+print("observed", has_repeat(faces, 4), skipped_repeat(faces, 4))
+for block in (1, 2, 3):
+    rng = Random(733)
+    exact = skips = 0
+    for _ in range(2000):
+        shuffled = {face: permute(signs, rng, block) for face, signs in faces.items()}
+        exact += has_repeat(shuffled, 4)
+        skips += skipped_repeat(shuffled, 4)
+    print(block, exact, skips)
+~~~

@@ -237,3 +237,5 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 2026-12-12 — Found the first three signs of the cross-face repeat in order at v15.7–10, interrupted by the barred descending three. No one-skip copy extends through the fourth sign.
 
 - 2026-12-12 — Found an additional shared left sign around the interruption at v15.8. Omitting it gives a four-sign match with v13.4–7, the sole four-sign result among unresolved-sign omissions.
+
+- 2026-12-12 — Compared the unresolved-sign skip at v15.8 with 2,000 fixed-gap shuffles at each of three block sizes. Comparable four-sign matches occur in 10, 28 and 130 trials.
