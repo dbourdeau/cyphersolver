@@ -412,3 +412,23 @@ to a prince. This reading would identify the reply by
 title, with the individual still uncertain.
 
 [Augsburg Religious Peace, 1555, line 1373](https://exist.ulb.tu-darmstadt.de/2/v/pa000008-0116)
+
+A 1596 original addressed to Duke Friedrich Wilhelm of
+Saxony abbreviates *Seiner Liebden* as *Sr: Ld* on the
+address panel. It corroborates the period practice of
+abbreviating this form of address. Confirmation of the
+specific three-letter expansion still depends on the
+Nassau cipher cells.
+
+Ernst Casimir served under Maurits at The Hague before
+entering the Duke of Brunswick's service in 1606. Both
+connections are relevant when looking for the reply.
+The Dutch National Archives also catalogue a letter
+attributed to Ernst Casimir to the Brunswick councillors
+in the Nassause Domeinraad collection, inventory 6035,
+concerning a bond. That description gives no connection
+to this reply.
+
+[1596 letter and transcription](https://ol.wittich.de/titel/1630/ausgabe/40/2025/artikel/00000000000049897848-OL-1630-2025-41-40-0)
+· [Royal Collections, Ernst Casimir](https://www.koninklijkeverzamelingen.nl/stamboom/ernst-casimir)
+· [National Archives, Nassause Domeinraad, 6035](https://nationaalarchief.nl/onderzoeken/archief/1.08.11?page=158)
