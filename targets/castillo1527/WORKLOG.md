@@ -256,3 +256,5 @@
 - 2026-12-12 — Rebuilt ?onharto with the landing and hardship clauses withheld. Both models prefer c with no month supplied, and c beats the old t label with all four tested month endings.
 
 - 2026-12-12 — Recovered the frame of the first cabo after withholding both cape passages and the date. Both models rank b first with the independently recovered following de.
+
+- 2026-12-12 — Recovered the second cabo de Honduras holding out both cape passages. Both faces favor Honduras among the ten tested names, and both language models select d without the place-name context.

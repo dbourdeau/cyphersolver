@@ -7676,3 +7676,54 @@ for corpus in ("Golden Age", "regional"):
         print(corpus, context, rank[0], rank.index("b") + 1)
 PY
 ~~~
+
+### Recovering the second cabo de Honduras
+
+Withhold both cape passages, the landing date and
+the hardship clause as in the preceding check. The
+remaining recto gives `?a?o?e?onduras` at 315–328.
+The remaining verso gives `cabo?ehondu?as`.
+Together they give `cabo?ehonduras`. Both faces
+select *Honduras* uniquely when nine other regional
+place names are tried in the same frame. The nearest
+tested alternative is *Higueras*, four edits away
+on either face.
+
+The unassigned 319 is the only occurrence of
+`loopTriangle`. In the combined frame `cabo_ehon`
+both Spanish models rank **d** first. Both still
+rank **d** first when *Honduras* is excluded from
+the scoring context, leaving `cabo_e`. The key
+therefore supplies the full place name across the
+two faces, with the first letter of *de* recoverable
+in context.
+
+~~~sh
+python - "$sample/corrected.txt" <<'PY'
+import sys
+from pathlib import Path
+
+from capacity_check import distance, normalize, pattern_at, sign_evidence
+from freight_check import lm, rank_gap
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+outside = [w for w in rows("word_alignment.tsv")
+           if all(int(w["last"]) < a or int(w["first"]) > b for a, b in ((37, 96), (307, 328)))]
+places = ("Honduras", "Gracias a Dios", "Truxillo", "Santo Domingo", "Nicaragua",
+          "Jamaica", "Yucatán", "Higueras", "Camaron", "Caxinas")
+for face in ("179r", "179v", "both"):
+    source = [w for w in outside if face == "both"
+              or (w["from"].startswith(face) and w["to"].startswith(face))]
+    mask, _ = pattern_at(signs, sign_evidence(signs, source), 315, 328)
+    print(face, mask, sorted((distance(mask, normalize("cabode" + place.replace(" ", ""))), place)
+                             for place in places)[:2])
+regional = lm.norm(Path(sys.argv[1]).read_text(encoding="utf-8"), "early", False)
+for corpus in ("Golden Age", "regional"):
+    models = {n: (lm.load("es-golden-age-nospace", order=n) if corpus == "Golden Age"
+                  else lm.DenseLM.build(regional, n, lm.alphabet("early", False)))
+              for n in range(1, 6)}
+    for context in ("cabo_ehon", "cabo_e"):
+        print(corpus, context, rank_gap(context, models)[0][0])
+PY
+~~~
