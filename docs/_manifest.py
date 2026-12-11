@@ -3339,7 +3339,7 @@ PAGES = [
          quote='In groote secretesse dient dat &hellip; &middot; read from the decipherment of 1799', rights='Nationaal Archief, via DECODE'),
     dict(slug='desmarets1710', label='Desmarets 1710', year='1710', y=1710.0, place='Marly', st='partial', stt='read in part',
          title='Nicolas Desmarets to an unnamed correspondent, Marly, 4 June 1710',
-         blurb='A letter whose lines of French about the Geertruidenberg peace talks alternate with lines of a numerical code. Issue #28 (yuanyi-350) pointed to Tomokiyo&rsquo;s published 1710 table; read as one stream, 456 of the 471 groups are in it and the letter reads as French. Twelve group types are open.',
+         blurb='A letter whose lines of French about the Geertruidenberg peace talks alternate with lines of a numerical code. Issue #28 (yuanyi-350) pointed to Tomokiyo&rsquo;s published 1710 table; read as one stream, 457 of the 471 groups (97.0%) are in it and the letter reads as French. Eleven group types are open.',
          quote='on veut la paix, ou la veut seure, mais on veut encore menager l&rsquo;honneur de son gouvernement',
          rights='Via DECODE R10198; not in the public domain'),
     dict(slug='geertruidenberg', label='Torcy 1710', year='1710', y=1710.26, place='Versailles &rarr; Geertruidenberg', st='stuck', stt='key not found',
