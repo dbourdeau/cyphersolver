@@ -952,3 +952,48 @@ currently be matched to the barred ring at r9.30.
 python last_line.py | awk -F '\t' '$3 ~ /^(r9\.(28|29|30)|r19\.(11|12|13|14))$/ {print $3, $6, $7, $8}'
 python inspect_signs.py SCANS offset.png r9.28 r19.11 r9.29 r19.12 r19.13 r9.30 r19.14
 ~~~
+
+### Control for the repeat test on the deciphered letter 734
+
+Apply exact repeat counting to the neighboring letter’s
+259 active signs, including the singleton contextual *r*,
+joining the ordinary line breaks. Its key marks 21 positions
+as nulls across three families. Even deleting all three
+known null families leaves no exact repeat of six or more
+written signs. Applying the letter values after removing the
+nulls does give a seven-letter repeat, *omesser*, on lines 7
+and 8. The first *s* of that sequence is AA on line 7 and W
+on line 8. Line 7 also has a null between its two *s* signs.
+The 733 null tests can therefore miss repeated plaintext
+even when the omitted signs are genuine nulls.
+
+| Deleted sign families | Distinct repeating sequences of lengths 3 / 4 / 5 |
+| --- | --- |
+| None | 24 / 3 / 1 |
+| N and O | 24 / 4 / 1 |
+| N and S | 26 / 3 / 0 |
+| O and S | 23 / 4 / 1 |
+| N, O and S | 26 / 5 / 1 |
+
+Replay from this directory. The input contains active signs
+only. Sequence counts include overlaps.
+[734 token alignment](../medici1521/decryption-tokens.tsv)
+
+~~~python
+import csv
+from collections import Counter
+from itertools import combinations
+from pathlib import Path
+
+with Path("../medici1521/decryption-tokens.tsv").open() as source:
+    rows = list(csv.DictReader(source, delimiter="\t"))
+nulls = sorted({row["sign"] for row in rows if row["status"] == "null"})
+for omitted in [(), *combinations(nulls, 2), tuple(nulls)]:
+    signs = [row["sign"] for row in rows if row["sign"] not in omitted]
+    print(omitted, [
+        sum(count > 1 for count in Counter(zip(*(signs[i:] for i in range(width)))).values())
+        for width in range(3, 10)
+    ])
+letters = [row["value"] for row in rows if row["status"] != "null"]
+print(["".join(forms) for forms, count in Counter(zip(*(letters[i:] for i in range(7)))).items() if count > 1])
+~~~
