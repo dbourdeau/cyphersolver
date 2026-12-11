@@ -1,21 +1,28 @@
 """Check whether signs could be alternate spellings used once each in a fixed rotation."""
+import argparse
 from collections import defaultdict
 from itertools import combinations
 from pathlib import Path
 from random import Random
 import csv
 
+from last_line import transcription
 from sign_stream import read, stream
 from test_alternation import control
 
 
-def target_rows(join_lines=False, high_only=False, omit=()):
+def target_rows(join_lines=False, high_only=False, omit=(), coordinate_export=False):
     grades = {
         f"{r['face']}{r['line']}.{r['position']}": r["certainty"]
         for r in read("signs.tsv")
     }
     rows = []
-    for (face, line), entries in stream(latest=True).items():
+    source = stream(latest=True)
+    if coordinate_export:
+        source = defaultdict(list)
+        for face, line, ref, _, _, family, *_ in transcription():
+            source[face, line].append((ref, family))
+    for (face, line), entries in source.items():
         if not join_lines or line == "1" or (face, line) == ("v", "12"):
             rows.append([])
         for ref, form in entries:
@@ -89,11 +96,17 @@ def generated_control():
 
 
 def main():
-    report("733, each line separate", target_rows())
-    report("733, lines joined within each cipher section", target_rows(join_lines=True))
-    report("733, original H ratings only, each line separate", target_rows(high_only=True))
-    report("733, original H ratings only, lines joined", target_rows(join_lines=True, high_only=True))
-    report("733, omit r12.28 and v5.19", target_rows(omit=("r12.28", "v5.19")))
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--coordinate-export", action="store_true",
+                        help="use the revised export from last_line.py")
+    args = parser.parse_args()
+    options = {"coordinate_export": args.coordinate_export}
+    report("733, each line separate", target_rows(**options))
+    report("733, lines joined within each cipher section", target_rows(join_lines=True, **options))
+    report("733, original H ratings only, each line separate", target_rows(high_only=True, **options))
+    report("733, original H ratings only, lines joined",
+           target_rows(join_lines=True, high_only=True, **options))
+    report("733, omit r12.28 and v5.19", target_rows(omit=("r12.28", "v5.19"), **options))
     generated_control()
     # Use the neighboring letter's published transcription, including its null signs.
     first, last = control()

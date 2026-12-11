@@ -94,3 +94,4 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 12 December 2026. Tested whether the longest exact repeat extends to an eighth sign in the latest coordinate export. The image comparison leaves r7.1 unresolved, with no secure match to the overbarred arch at v2.23.
 - 12 December 2026. Verified the barred cup and dotted arch sequence at r19.21–22 and v15.24–25. The following signs differ. Added crop coordinates and a replay of the pair count.
 - 12 December 2026. Replayed the base-shape search on the revised coordinate export. The sole ordered eight-sign repeat is part of the known r1.13/v5.6 passage. The twelve-sign inventory comparison still yields one pair among 4,684.
+- 12 December 2026. Reran the fixed-rotation test on the 95-family coordinate export. The six unpartnered families and lower bounds of 19 same-line or 21 joined-line cycles survive.

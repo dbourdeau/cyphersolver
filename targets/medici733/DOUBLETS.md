@@ -65,3 +65,21 @@ On verso line 5, the right-bowled sign with a foot to the left is recorded at po
 All five tests break at every unclassified position. The joined version also breaks at the turn of the leaf and at the ordinary Italian between v11 and v12. It assumes that the rotation continues across the remaining line ends and that the margins conceal no intervening sign. The original confidence ratings concern the position readings and predate later shape comparisons. The six forms without a partner in the first test are r10.18, r10.19, r10.25, r12.9, r17.5 and r20.17. Each has a recurrence with a fully classified interior, so a previously unseen sign could not supply a missing partner there either.
 
 Run `python cycle_test.py` from the target directory. The script prints a set of mutually incompatible forms for each lower bound. A second model independently reproduced the bounds and pair counts. On generated text that actually cycles through four groups of signs, all ten true within-group pairs pass. On neighboring document 734, **all seven pairs of signs known to represent the same letter fail**. For example, C and R both encode *c*, but line 4 positions 15–18 read `C X E C`, with no R between the two Cs. An excluded pair in 733 could likewise represent the same letter if the writer chose signs freely. A key that reuses forms for different values, resets within the tested intervals, or gives some signs a separate function needs its own test. [734 transcription](../medici1521/transcription-revised.txt) · [734 key](../medici1521/KEY.tsv) · [Reproduction script](cycle_test.py)
+
+### Recheck with the 95-family coordinate export
+
+The revised export still has 26 complete same-line recurrence
+intervals, and the same six families cannot have a partner under
+the fixed-rotation hypothesis. The lower bound stays at 19
+cycles, or 21 if cipher lines are joined within each section.
+The absolute number of excluded same-line pairs rises from
+1,589 to 1,649, while the number of possible pairs rises from
+4,186 to 4,465. The excluded share thus falls from 38.0% to
+36.9%. The test using only the original high-confidence
+positions still establishes a lower bound of nine cycles.
+
+Run `python cycle_test.py --coordinate-export`. The
+option also runs the four-cycle generated control and the
+comparison with document 734. The default reproduces the
+older result. The bounds apply to a fixed rotation and
+supply no plaintext values.
