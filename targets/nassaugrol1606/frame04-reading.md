@@ -729,12 +729,12 @@ basis for naming an individual in the cipher passage.
 On the right half of this line, another isolated K
 precedes three cells at frame 4 x=1688–1717,
 y=1491–1505. The lower grid yields `{gq}ie`.
-A longer run follows, beginning with an open-right
-cell and two open-top cells at x=1726–1758,
-y=1492–1505. These give `{blv}ff`, consistent with
-*vff* (“up” or “on”). Some of the following
-outlines resemble *brechen*, which would give
-the idiom *vffbrechen* (“depart”), but the boundary
-between the groups and several intervening outlines
-remain unclear. Only the two short sequences enter
-the replay.
+A longer run follows at x=1726–1851, y=1492–1507.
+Eleven cells fit *vfzvbrechen*, modern *aufzubrechen*
+(“to depart”). The first open-top cell can give bare f.
+The next has the same outline with faint interior ink,
+allowing z. An open-right cell follows and can give v
+used as u. This gives *vf-zv* before the seven-cell
+*brechen*. Its first e is a weak-sided box. The
+z and v points remain uncertain, and the word's
+connection to the earlier K remains open.
