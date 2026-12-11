@@ -118,3 +118,26 @@ for start, end in (("r1.3", "r1.10"), ("v4.7", "v4.9")):
     assert all(family is not None for _, family in span)
     print([(ref, family) for ref, family in span if family in forms])
 ```
+
+### Exhaustive three-sign check
+
+Run `python cycle_test.py --coordinate-export --triples`.
+For each triple that passes all three pairwise tests,
+require every observed step in its projected sequence to
+agree with one of the two cyclic orders. A pair of steps
+can force opposite orders even when they have neither a
+shared source nor a shared destination. An unclassified
+position breaks the projected sequence.
+
+| Evidence used | Triples that pass the pair test | Triples that require both orders |
+| --- | ---: | ---: |
+| Each physical line separately | 67,597 | 9,304 |
+| Lines joined within cipher sections | 62,296 | 11,445 |
+| Each line separately, original H ratings only | 105,996 | 4,482 |
+
+A direct enumeration of the two orders reproduces the
+same-line count. The five pairwise-compatible triples in
+the generated fixed-rotation control all pass. These are
+additional restrictions on groups of homophones in a
+strictly rotating key. They do not restrict a writer who
+selects homophones freely.
