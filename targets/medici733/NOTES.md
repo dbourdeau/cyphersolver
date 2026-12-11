@@ -1041,3 +1041,21 @@ does not establish the predicted marked family.
 python targets/medici733/inspect_signs.py SCANS /tmp/medici-v9-context.png \
     --context v9.18 v9.26 v2.9 r23.11
 ~~~
+
+The other corner families provide a check on the
+lower marks at v9.18. The same-line v9.9 and
+recto r10.20 both have two distinct dots below
+the stroke. At v9.18 only one faint fleck is
+visible in the corresponding area. The raised
+inverted T of r13.29 and v6.6 has a detached
+horizontal bar with a short centered upright.
+There is no matching raised form at v9.18.
+The current concordance has no unmarked
+upper-left corner family. Keep the occurrence
+unassigned until the right contour and any
+lower mark can be separated from the reverse.
+
+~~~sh
+python targets/medici733/inspect_signs.py SCANS /tmp/medici-v9-corner-dots.png \
+    --context v9.18 v9.9 r10.20 r13.29 v6.6
+~~~
