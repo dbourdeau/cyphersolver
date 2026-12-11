@@ -462,3 +462,89 @@ for phrase in (
         values[group][letter] += 1
     print(phrase, sum(c.total() - max(c.values()) for c in values.values()))
 ~~~
+
+### Searching the same phrases across the whole folio
+
+Join lines in manuscript order and try each of the
+eight phrases at every possible starting group.
+The five doubtful groups are unconstrained at their
+fixed positions. For each phrase compare the best
+fit with 99 shuffled versions of the same ciphertext,
+which preserve all group frequencies and the positions
+of the doubtful groups.
+
+| Phrase | Best conflicts | Tied starts | Shuffles with equal or better fit |
+| --- | ---: | ---: | ---: |
+| *la entrada de la reina en Madrid* | 0 | 2 | 61 |
+| *la feliz entrada de la reina* | 0 | 10 | 91 |
+| *la buena salud de la reina* | 0 | 14 | 96 |
+| *lo que toca al rey de Polonia* | 0 | 9 | 85 |
+| *lo que me dice del rey de Polonia* | 0 | 3 | 48 |
+| *lo que toca a las décimas eclesiásticas* | 1 | 1 | 34 |
+| *lo que toca al ducado de Bari* | 0 | 8 | 87 |
+| *la pretensión del rey de Polonia* | 0 | 2 | 43 |
+
+All seven zero-conflict phrases fit at line 12,
+group 9. The 27-group window there has 26 certain
+groups and every one is different. Any phrase of
+that length or shorter can fit there under a
+one-letter-per-group model with homophones. The
+33-letter phrase about church revenues has a
+single best start at line 3, group 1. Even its
+one-conflict fit is common under shuffling. These
+fits provide no grounds to prefer a phrase or
+assign a cipher value.
+
+Replay from the target directory.
+
+~~~python
+from collections import Counter
+from random import Random
+from unicodedata import normalize
+
+from check_candidates import read_groups
+
+PHRASES = (
+    "la entrada de la reina en Madrid",
+    "la feliz entrada de la reina",
+    "la buena salud de la reina",
+    "lo que toca al rey de Polonia",
+    "lo que me dice del rey de Polonia",
+    "lo que toca a las décimas eclesiásticas",
+    "lo que toca al ducado de Bari",
+    "la pretensión del rey de Polonia",
+)
+
+
+def best_alignments(groups, phrase):
+    size = len(phrase)
+    scores = []
+    for start in range(len(groups) - size + 1):
+        values = {}
+        for group, letter in zip(groups[start:start + size], phrase, strict=True):
+            if group is not None:
+                values.setdefault(group, Counter())[letter] += 1
+        scores.append(sum(c.total() - max(c.values()) for c in values.values()))
+    best = min(scores)
+    return best, [start for start, score in enumerate(scores) if score == best]
+
+
+rows = read_groups()
+groups = [None if doubtful else group for _, _, group, doubtful in rows]
+plain = ["".join(c for c in normalize("NFD", phrase.lower()) if "a" <= c <= "z")
+         for phrase in PHRASES]
+observed = [best_alignments(groups, phrase) for phrase in plain]
+random = Random(1599)
+certain = [group for group in groups if group is not None]
+equal_or_better = Counter()
+for _ in range(99):
+    random.shuffle(certain)
+    shuffled = iter(certain)
+    sample = [None if group is None else next(shuffled) for group in groups]
+    for i, phrase in enumerate(plain):
+        best, _ = best_alignments(sample, phrase)
+        equal_or_better[i] += best <= observed[i][0]
+for i, (score, starts) in enumerate(observed):
+    print(PHRASES[i], score, len(starts), [rows[start][:2] for start in starts],
+          equal_or_better[i])
+~~~
