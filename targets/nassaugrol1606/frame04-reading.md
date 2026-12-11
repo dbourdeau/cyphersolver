@@ -805,8 +805,14 @@ the right end of that line continues as *licher* at the
 left of the next. Compare frame 4 x=1853–1950, y=1017–1043
 with x=1303–1360, y=1020–1046. This is consistent with
 *mit augenscheinlicher … leibs gefahr*, “with evident
-danger to life or limb”. The intervening handwriting and
-the continuation of the sentence remain partly open.
+danger to life or limb”. The wider views (x=1845–1954,
+y=1013–1050 and x=1295–1430, y=1016–1053) show the
+first part ending at the right margin and the suffix
+starting at the far left on the next line. Two short
+handwritten groups intervene between *licher* and
+the cipher for probable *leibs*. The second resembles
+*zu*, with a stroke below the baseline. The exact
+intervening wording remains open.
 
 Before the February phrase, clear *auch* introduces a
 three-cell sequence in frame 4 x=1442–1472, y=1048–1065.
