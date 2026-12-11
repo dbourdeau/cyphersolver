@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "target": "carranza1916",
+  "title": "Venustiano Carranza and Alvaro Obregon, paired May 1916 cipher telegrams on the Scott-Obregon Ciudad Juarez negotiations (catalogues #5527 and #5653)",
+  "documents": [
+    {
+      "id": "unm-fapecft-499-f42-44",
+      "read": "read",
+      "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Alvaro Obregon, inventory 73, fols. 42-44, UNM item 499; catalogue 5527",
+      "date": "2 May 1916",
+      "year": 1916,
+      "country": "Mexico",
+      "route": "Venustiano Carranza (Mexico City) -> Alvaro Obregon (Ciudad Juarez, Chihuahua)",
+      "language": "Spanish",
+      "pages": 3,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 809,
+        "distinct": 80,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_5527.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "UNM Digital Repository / FAPECFT item 499 PDF (fols. 42-44 rendered at 300 DPI), logged in frames.tsv",
+        "image_quality": "good",
+        "notes": "Dual independent blind transcription (Pass A top-to-bottom, Pass B bottom-to-top right-to-left) with 809/809 agreement and 12.5x pre-decode audit plate of 12 regions (1 pre-decode ink adjudication: f42 L1 token 5 30->36)."
+      }
+    },
+    {
+      "id": "unm-fapecft-501-f35-36",
+      "read": "read",
+      "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Alvaro Obregon, inventory 75, fols. 35-36, UNM item 501; catalogue 5653",
+      "date": "4 May 1916",
+      "year": 1916,
+      "country": "Mexico",
+      "route": "Alvaro Obregon (Ciudad Juarez, Chihuahua) -> Venustiano Carranza (Mexico City)",
+      "language": "Spanish",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 171,
+        "distinct": 59,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_5653.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "UNM Digital Repository / FAPECFT item 501 PDF (fols. 35-36 rendered at 300 DPI), logged in frames.tsv",
+        "image_quality": "good",
+        "notes": "Quarantined cross-document holdout downloaded only after Layer-1 RFC 3161 key freeze; dual independent blind transcription (171/171 agreement) and 12.5x pre-decode audit plate of 6 regions prior to applying key_v1.tsv."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "Pure 4-band shifted-alphabet 2-digit numerical homophonic substitution (carranza1915 family): 01-26 starts at B, 27-52 starts at Z, 53-78 starts at B, 79-99 and 00 (=100) starts at K.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 100,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Operator specified the paired #5527/#5653 archival targets, strict cross-document quarantine, and verification gates; AI agents transcribed both documents blind, recovered the 4-band key on #5527 alone, and validated one-shot on unseen #5653.",
+    "tools": [
+      "Python vectorized 26^4 exhaustive 4-band shifted-alphabet solver under es-modern order-5/6 character LMs",
+      "tools/holdout/freeze.py, tools/holdout/measure.py, tools/holdout/check.py",
+      "docs/_validate.py, docs/_replay.py, docs/_check_profile.py, docs/_check_reading.py"
+    ],
+    "models": [
+      "Google Gemini"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-11",
+    "last_date": "2026-12-11"
+  },
+  "solution": [
+    {
+      "date": "2026-12-11",
+      "kind": "transcription",
+      "what": "Dual independent blind transcription of #5527 (fols. 42-44, 809/809 agreement, 12.5x pre-decode audit plate) under strict cross-document quarantine before downloading #5653.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "solver",
+      "technique": [
+        "language-model scoring"
+      ],
+      "what": "Exhaustive 26^4 4-band shifted-alphabet sweep (20/20 matched synthetic es-modern positive controls) recovered pure algebraic key (B, Z, B, K) on #5527 alone (o5=-1.9494, o6=-2.0702, lex=0.7219); frozen with Layer-1 DigiCert RFC 3161 timestamp before downloading #5653.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Unmasked #5653 (fols. 35-36, 171/171 blind agreement, 12.5x pre-decode audit), froze Layer-2 MANIFEST_v1.sha256 + DigiCert RFC 3161, and ran one-shot tools/holdout/measure.py (9,999 controls): lex=0.7018 vs mean=0.0706, best=0.2398 (z=+15.83, p=0.0001, 0/9,999, VALIDATED; check.py valid).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "docs/_validate.py carranza1916 verdict: pass on all 980 tokens; exhaustive 26^4=456,976-key matched 4-cycle negative controls (n=1,000): token-order shuffle z=+23.21 (o2) / +30.81 (o5_ns), 81-code permutation z=+16.82 (o2) / +29.88 (o5_ns), 0/1,000 (p=0.001).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Pure 4-band shifted-alphabet key (B, Z, B, K) recovered from Document 1 (#5527, 809 tokens) alone and validated one-shot on quarantined Document 2 (#5653, 171 tokens, z=+15.83, p=0.0001).",
+    "key_evidence": "Pre-registered cross-document 9,999-control holdout (lex=0.7018 vs best_ctrl=0.2398, z=+15.83, p=0.0001, tools/holdout/check.py valid), docs/_validate.py pass, and exhaustive 26^4=456,976-key matched 4-cycle control proof (BZBK global #1; z=+23.21 to +30.81, 0/1,000, p=0.001).",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 1.0,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "reading.md (21 ⟦...⟧ cipher spans across #5527 and #5653): 195/195 cipher words (100.0%, 0 unread holes in replay.json); 178/195 words (91.3%) and 965/980 units (98.5%) match verbatim without [...] telegraph-slip repair.",
+    "verification": [
+      "matched control",
+      "statistical test"
+    ],
+    "validation": {
+      "date": "2026-12-11",
+      "verdict": "pass",
+      "model": "es-modern",
+      "score": -2.244,
+      "notes": "docs/_validate.py carranza1916 pass on 980 tokens (81 types, polyphony 0.0; reading -2.244 vs random keys -7.225 z=14.9, shuffled refit -3.996 z=48.2); exhaustive 26^4=456,976-key matched 4-cycle controls (n=1,000): z=+23.21 (token shuffle o2), +30.81 (token shuffle o5_ns), +16.82 (81-code perm o2), +29.88 (81-code perm o5_ns), 0/1,000 (p=0.001)."
+    },
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "impossiblebearclaw",
+        "role": "solution",
+        "note": "Ciphertext-only recovery of 4-band shifted-alphabet key (B, Z, B, K) on #5527 alone and pre-registered cross-document 9,999-control holdout validation on #5653.",
+        "date": "2026-12-11"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "unm-fapecft-499-f42-44",
+        "label": "Carranza to Obregon (2 May 1916, fols. 42-44, #5527)",
+        "transcription": "transcription_5527.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "reading_section": "Telegram 1: Carranza to Obregon (2 May 1916, Catalogue #5527)",
+        "translation": "translation.md",
+        "language": "es",
+        "state": "read",
+        "read_share": 1.0,
+        "cipher_words": 162,
+        "holes": 0,
+        "cipher_markup": "⟦⟧",
+        "reading_review": {
+          "grade": "A",
+          "by": "Google Gemini (model reader, same session)",
+          "date": "2026-12-11",
+          "reader_kind": "model",
+          "independent": false,
+          "note": "All 13 cipher runs (809 tokens, 0 unread holes) decoded mechanically by pure 4-band key (B, Z, B, K); 795/809 tokens (98.3%) verbatim, 14 minor 1-digit telegraph/clerk slips explicitly bracketed."
+        },
+        "summary": "Venustiano Carranza replies from Palacio Nacional to Alvaro Obregon's coded messages on the Scott-Obregon negotiations, asserting via Lic. Arredondo that General Scott is authorized to discuss U.S. troop withdrawal, authorizing a 15-day gradual withdrawal proposal so Constitutionalist forces can garrison border points, requiring a formal signed record, and introducing envoys Lic. Amador and Lic. Samuel Belden."
+      },
+      {
+        "doc": "unm-fapecft-501-f35-36",
+        "label": "Obregon to Carranza (4 May 1916, fols. 35-36, #5653)",
+        "transcription": "transcription_5653.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "reading_section": "Telegram 2: Obregon to Carranza (4 May 1916, Catalogue #5653)",
+        "translation": "translation.md",
+        "language": "es",
+        "state": "read",
+        "read_share": 1.0,
+        "cipher_words": 33,
+        "holes": 0,
+        "cipher_markup": "⟦⟧",
+        "reading_review": {
+          "grade": "A",
+          "by": "Google Gemini (model reader, same session)",
+          "date": "2026-12-11",
+          "reader_kind": "model",
+          "independent": false,
+          "note": "All 8 cipher runs (171 tokens, 0 unread holes) decoded mechanically by frozen key_v1.tsv (B, Z, B, K); 170/171 tokens (99.4%) verbatim with 1 single-digit slip (75->76, [y])."
+        },
+        "summary": "Alvaro Obregon advises Venustiano Carranza not to show General Luis Gutierrez's battlefield report to General Scott because the Chihuahua campaign against bandits has been a failure that would embarrass the government, and notes that General Scott offered him the requested report on General Pershing's operations."
+      }
+    ],
+    "key_file": "key.tsv"
+  }
+}
