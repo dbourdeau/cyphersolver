@@ -1026,3 +1026,18 @@ The witnesses can be checked by looking up the signs at
 474 and 600 in the flattened `reviewed_groups` of
 [decipherment.tsv](decipherment.tsv) and excluding the named
 spans from words marked read in [word_alignment.tsv](word_alignment.tsv).
+
+### A contemporary parallel for como in the town report
+
+Luis Ramírez's 1528 letter from the Río de la Plata puts
+*supieron como* before a report that a captive Christian
+had remained there. The men first learn from local people
+and then relay a fact. The construction gives a close
+syntactic comparison for Castillo's *sabiendo de ciertas
+personas [?como] los dichos pueblos estauan…*. In that
+context *como* can introduce the reported fact (“that”).
+The comparison supports the contextual restoration and
+supplies no new cipher value. Outside the two proposed
+c readings at 419 and 525 the six accepted uses of the
+sign still give e.
+[Ramírez, 1528 letter, PDF p. 29](https://parnaseo.uv.es/lemir/textos/ramirez.pdf#page=29)
