@@ -78,7 +78,7 @@ resemble the next two 3s more than the long descending 9 of 49 earlier in the sa
 
 Seven additional number runs from 25069_1 accompany the four targeted comparisons in `glosses_followup.tsv`.
 They include the spelling disagreements: handwritten *hallo* above groups giving *hllo*, and apparent *ocasion*
-above groups giving *occasion*. All comparisons were made with the interlinear writing visible.
+above groups giving *occasion*. All comparisons were made with the interlinear writing visible. `check_pairs.py` prints the frozen-key output of each follow-up row for inspection; the `frozen_reading` column is that same output, so these rows are a record of the comparison, not a test. Transcription note (PR review of #1837, 11 Dec 2026): in the *malignità* row of 25067_2 the first group looks like 40 on the photograph, preceded by a stray stroke, rather than the 24 in the table. Both are m, so the reading is unchanged.
 
 Two readers independently read 65 as *Imperador* in the Italian postscript (25067_2) and identified 87
 as the Viscount of Turenne in the 4 August dispatch (25069_1). The latter places the group between
