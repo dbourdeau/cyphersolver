@@ -39,3 +39,4 @@
 - 12 December 2026. Compared the filled vowel mark of modi in 24876 with the adjacent 7 signs of vuoglia and considerare. Recorded native crop coordinates and verified the outputs under the fixed key. Kept the numeral conjectural.
 
 - 12 December 2026. Compared the terminal 7-u sequence after havremo with the same sequence inside inporta on L05. The frozen key removes u in both places. The clear continuation at the margin remains uncertain.
+- 12 December 2026. Replayed all five line divisions of 24876 under the frozen vowel key. The division ch|e is class-free and bisog|no needs only the s/i choice. The preceding nasal in conforme remains open.
