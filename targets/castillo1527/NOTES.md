@@ -5015,3 +5015,21 @@ basis for removing it from the date.
 Replay with the numbered and unnumbered date comparison
 above, replacing the combined mask with
 `f"?n{day_mask}demar?o"` for each day mask in the table.
+
+#### Keeping the fourth day sign and varying its value
+
+The closed figure at position 65 is visible in the native
+recto. The relevant test is therefore also what happens
+when it is retained as a letter other than **c**. Using
+the combined outside-word mask and dates through 20 March,
+try each letter at 65 with the other unresolved signs
+free. **5 March** is the unique best numbered date in
+all 26 trials. Its cost is zero for **c** and one for the
+other 25 letters. In every trial the next numbered date
+costs two edits. Thus the date ranking survives uncertainty
+about the sign's letter value while remaining sensitive
+to whether that written position counts.
+
+Replay with the previous landing-date comparison, using
+`f"?n?in{value}odemar?o"` as the mask for each
+`value` in `string.ascii_lowercase`.
