@@ -4200,3 +4200,34 @@ five recto and two verso **i** witnesses. The first
 Replay with the two-face comparison above, setting the
 span to 438–453 and replacing its candidates with the four
 clauses in this section.
+
+### 12 December 2026 — Comparing the two Francisco abbreviations
+
+The native verso shows an open-script form at v.6.14
+(position 466) between the dark correction and the first
+cipher sign of the surname. A tall looped stroke descends
+below a long crossbar and joins a low run of smaller
+strokes. At v.14.1 (592) the crossed descending stroke
+has a shorter ending with a raised rounded mark. The
+ends differ, so keep separate transcription labels for
+these two occurrences. On the upright native plate use
+the half-open crops (849, 462, 938, 507) and
+(262, 754, 317, 810), respectively.
+[Mena García, PDF p. 34](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=34)
+
+The historical abbreviation table in *Estilo y paleografía
+de los documentos chilenos* reproduces several forms of
+*Francisco* on printed p. 91. Nos. 231–232 show longer
+forms with connected letters, and no. 233 shows a crossed
+stem and raised rounded ending comparable to the shorter
+cipher-letter form. The same page gives *Francisca* and
+*Fray* as controls. The crossed stem alone is insufficient
+to distinguish these expansions. In Castillo's own 26 May
+letter the prose explicitly names Francisco Hernández in
+the corresponding account of the towns. The comparison
+supports the existing expansion in both places, with the
+shorter ending partly obscured by marks from adjacent
+lines. Keep both expansions marked conjectural. These are
+open-script entries outside the cipher-word count.
+[Abbreviation table, PDF p. 70](https://www.bibliotecanacional.gob.cl/sites/www.bibliotecanacional.gob.cl/files/2022-08/Estilo%20y%20paleograf%C3%ACa.pdf#page=70)
+· [Castillo, 26 May, f. 133](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2047.pdf#page=1)

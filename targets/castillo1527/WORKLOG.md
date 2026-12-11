@@ -142,3 +142,5 @@
 - 2026-12-12 — Counted enclosed white pixels in both native `caret` crops. The opening has a one-pixel opening and the closing has ten. The difference in opening size alone does not establish two sign classes. Replayed the surrounding masks with both passages excluded.
 
 - 2026-12-12 — Compared the first town relative clause against alternative wording in the July Granada procurators' instructions and Cereceda's January letter. Both face masks favor the short *que están poblados*. The noun still conflicts with the shared sign values.
+
+- 2026-12-12 — Compared the two native open-script forename forms on the verso with illustrated period abbreviations of Francisco. Recorded distinct endings and kept both expansions conjectural.
