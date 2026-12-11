@@ -42,3 +42,4 @@
 - 12 December 2026. Replayed all five line divisions of 24876 under the frozen vowel key. The division ch|e is class-free and bisog|no needs only the s/i choice. The preceding nasal in conforme remains open.
 - 12 December 2026. Replayed the eight marked cipher line divisions in 24874. Three require no S/G choice and only perfeta also avoids digit 5. Distinguished the cipher's minutamente from the handwritten form.
 - 12 December 2026. Replayed every standalone S7 across the two adjudicated frames. Compared the L13 omission formula with Cavalieri's 1634 letter and Guazzo's printed correspondence and retained contextual *io*.
+- 12 December 2026. Carried provisional *io* into the earlier reading and both English renderings, which previously translated *so* as “I know.” Replayed the older and adjudicated copies with their existing keys and checks.
