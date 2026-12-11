@@ -273,8 +273,15 @@ this group from *invasion*. The eight-cell group gives
 extending right from its left upright, with the right side
 open. This supports the shape shared by b, l and v.
 The two lower-right corners in positions five and six
-are consistent with s and i. The points in these cells
-are weak. The script at the margin appears to give
+are consistent with s and i. In frame 4 (x=1807–1841, y=990–1009), the first
+of these two corners has a small grey patch inside
+the outline near the foot. The second is clearer
+inside. The reviewed *reise* near the opening
+(x=1410–1461, y=746–781) has the same two corner
+outlines in the reverse order, i then s. The
+comparison supports the proposed order in
+*invasion*, with the patch too faint to count as
+a secure point. The script at the margin appears to give
 *täglich zu*. The next line begins with a probable form
 of *gewarten* followed by *hat*. Compare the right
 margin (x=1845–1960, y=984–1020) with the next left
