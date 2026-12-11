@@ -117,3 +117,4 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 12 December 2026. Matched a recto terminal bar with a detached rising curl to two verso members of that family. Checked the apparent inverted T and dotted parallels against reverse ink and kept uncertain forms open.
 - 12 December 2026. Compared seven unassigned rings with the registered reverse. Added the probable plain ring at r12.19 to the coordinate export and left the open, marked and overlapped comparisons unresolved.
 - 12 December 2026. Compared unresolved brackets with the registered reverse and surrounding lines. Added the plain bracket at r2.25 and the overbarred bracket at v14.29. Replayed exact sequence counts on the 839-position export.
+- 12 December 2026. Assigned r16.5 to the plain upright family and v11.5 to the underlined downstroke family after comparing both with the registered reverse. Replayed the sequence counts on the 841-position export.

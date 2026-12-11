@@ -658,3 +658,37 @@ five with the same base and none with the
 same full form. The exact cross-face repeat
 counts at lengths four through eight remain
 12, 7, 3, 1 and 0.
+
+### Two stem-and-bar assignments
+
+The upright at r16.5 rises from a horizontal
+bar. A second bar and part of a curved stroke
+are darker on the registered verso and cross
+the area below the recto base. The lower
+dots also align with the verso ink. Compare
+the unmarked r16.12 on the same line. The
+foreground at r16.5 fits its family.
+
+At v11.5 a central stroke goes down from
+the top bar, with a detached short underline
+below. The apparent pair of arms projecting
+to the right are dark on the registered recto.
+Compare the underlined downstroke at v13.1,
+in family v7.1. The unclassified r20.27 has
+an underline but its principal stem rises
+above the bar. Its clean appearance near the
+margin does not make it a member of the
+underlined downstroke family. The overlapped
+v9.10 and v9.20 also stay open.
+
+```sh
+python inspect_signs.py /path/to/scans upright-comparison.png r16.5 r16.12 v11.5 v13.1 r20.27 v9.20
+python last_line.py
+```
+
+The coordinate export classifies **841 of
+1,107** positions in 95 families. Among
+646 within-line classified adjacent pairs,
+five repeat a base and zero repeat the full
+form. The exact cross-face counts at lengths
+four through eight remain 12, 7, 3, 1 and 0.
