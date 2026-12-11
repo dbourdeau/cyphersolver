@@ -1400,10 +1400,15 @@ above the foot, with a lighter strip between the
 point and the upright. The same distinction separates
 m from c in the main letter's two *mich* runs. This
 supports m and gives `c{eoy}{dnx}s{blv}mire{dnx}`
-for the ten cells. Both exposures show a short word in ordinary handwriting after
-the run, then a comma and probable *und*. The
-short word is unclear. The candidate stays
-provisional and the object of the verb remains open. [Diary, note 1023](https://diglib.hab.de/edoc/ed000228/print/1642_all.pdf?edoc_ed000228=cafcbf9e9deaf9be61e34bd40ac3a972#page=84)
+for the ten cells. Both exposures show a short
+handwritten word after the run (frame 4 x=1456–1479,
+y=1484–1493 and frame 3 x=1450–1474, y=1471–1479).
+It starts with low strokes and ends in a tall stroke
+with a short return. It could be *wil*, which would
+govern the preceding infinitive. The last stroke is
+blurred and the reading remains weak. A comma-like
+mark and probable *und* separate it from the next
+group. No secure object has been identified. [Diary, note 1023](https://diglib.hab.de/edoc/ed000228/print/1642_all.pdf?edoc_ed000228=cafcbf9e9deaf9be61e34bd40ac3a972#page=84)
 
 Wagenaar's
 account, citing Van Meteren and the resolutions of
