@@ -1085,6 +1085,14 @@ These locators establish routes to the same Rich witness.
 · [UC San Diego catalogue](https://search-library.ucsd.edu/permalink/01UCS_SDI/qdfgul/alma991023298999706535)
 · [Penn State guide](https://guides.libraries.psu.edu/c.php?g=946661&p=6825110)
 
+Florida State University lists the same microfilm at
+**Strozier Library, Micromaterials, Film 9174**, for
+in-library use. The accompanying guide is **Micr Z 1601.C65
+1986**. Use reel 15 and Rich 34, f. 126r to locate the
+freight passage in this copy. Its figure still needs
+collation with the printed edition.
+[Florida State University primary sources guide](https://guides.lib.fsu.edu/primarysources/latinamerica)
+
 ### The differing vowel in the two surnames
 
 The eighth sign is `tDouble` in the first surname (position
