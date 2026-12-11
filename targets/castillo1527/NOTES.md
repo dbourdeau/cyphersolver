@@ -2344,3 +2344,49 @@ still depends on resolving the extra sign in the cipher.
 · [Herrera, discussion of the Carrera de Indias](https://upload.wikimedia.org/wikipedia/commons/5/5d/Historia_general_de_los_hechos_de_los_castellanos_en_las_islas_i_tierra_firme_del_mar_oceano_%28IA_generaldehechosd02herr%29.pdf#page=138)
 · [PARES record for Ovando's order](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/245291)
 · [Castillo's memorial, f. 191](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2068.pdf#page=1)
+
+### Keeping both letters at the number–unit boundary
+
+Holding out the freight and capacity clauses gives
+`q?in?ae?oneladas` at 186–201. Moving the boundary and
+retaining all sixteen signs has the following effects.
+The conflicts below are direct letter disagreements
+with the other accepted words.
+
+| Full-length proposal | Conflicting positions |
+| --- | --- |
+| *quinze a toneladas* | 191 and 192 |
+| *quinze e toneladas* | 191 |
+| *quinza e toneladas* | none |
+| *quienze toneladas* | 189 and 191 |
+
+Attaching the inserted *a* or *e* to the unit instead
+produces exactly the same conflicts. The zero-conflict
+sequence would require both a spelling *quinza* and
+an *e* between the numeral and its unit. The spelling
+search surfaced *quinza* as a numeral in a medieval
+Catalan text, in *quinza senyals*, alongside *quinze
+paternostres*. That witness supplies neither the
+Castilian construction nor the intervening *e*.
+The proposed *quinze toneladas* remains one sign
+short, and the position of the word boundary alone
+cannot reconcile it with the witnessed **a e**.
+[Catalan text, variant B](https://www.academia.edu/2948724)
+
+Replay from this directory.
+
+~~~python
+from capacity_check import normalize, pattern_at, sign_evidence
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+held_out = ((142, 158), (179, 204))
+witnesses = [w for w in rows("word_alignment.tsv")
+             if all(int(w["last"]) < a or int(w["first"]) > b for a, b in held_out)]
+pattern, _ = pattern_at(signs, sign_evidence(signs, witnesses), 186, 201)
+for phrase in ("quinze a toneladas", "quinze e toneladas",
+               "quinza e toneladas", "quienze toneladas"):
+    letters = normalize(phrase.replace(" ", ""))
+    print(phrase, [i for i, (a, b) in enumerate(zip(pattern, letters, strict=True), 186)
+                   if a not in ("?", b)])
+~~~
