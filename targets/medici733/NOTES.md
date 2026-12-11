@@ -1189,3 +1189,25 @@ r23.19, but remains unpaired in the export.
 python targets/medici733/inspect_signs.py SCANS /tmp/medici-left-foot.png \
     --context r23.19 r17.21 r17.22 r16.19 v8.1
 ~~~
+
+### Centered upright with a detached underline at r20.27
+
+The upright at r20.27 meets its base near the middle, and a
+short detached stroke sits below the base. Both are clear on
+the recto. The plain centered upright v6.9 provides a control
+for the base. The underlined family represented by r15.12
+has its upright at the right end of the base.
+
+The closest candidate is v4.15, which has a centered upright
+and a short lower stroke. A dot also appears below the lower
+stroke. The aligned recto has crossing ink near the right
+end of the lower stroke, so this crop does not settle the
+lower detail. At v8.14, the base extends right from the stem,
+and a reverse stroke crosses its right end. At r19.8,
+opposing writing runs across the area of the proposed
+underline. Keep r20.27 unpaired pending a clearer match.
+
+~~~sh
+python targets/medici733/inspect_signs.py SCANS /tmp/medici-uprights.png \
+    --context r20.27 r19.8 v4.15 v8.14 v6.9 r15.12 v3.10 v7.21
+~~~
