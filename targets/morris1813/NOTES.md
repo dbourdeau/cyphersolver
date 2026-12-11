@@ -602,8 +602,12 @@ project's. Andrew Beling's transcription of the sheet and WAINUT's block reversa
   2026) and is not counted as a word. The mark itself, a small S-like sign with a second curl, like a section sign,
   cannot be named with certainty on the bitonal film; Weber's print of WE028 was not seen.
 - Words read from context where Morris's group does not give the word (counted as holes) - blocker: open-codes;
-  1569 for United States (the one remaining gap in No. 26; the December clerk glosses a parallel occurrence),
+  1569 for United States (the one remaining gap in No. 26; the December clerk glosses a parallel occurrence
+  and [Morris’s clear letter to Erving the day before](beling/letters/1815-01-27_No26/january_checks.md#a-clear-parallel-one-day-earlier)
+  identifies Onís as Spain’s minister to the United States),
   131 for re (No. 18), 1457, 1040 and 780.400.35 (No. 18), 209.13 and 572.1101 (No. 19), and the inferred words of the PR #200 letters and frame 0039. The
+  1569 for United States (the one remaining gap in No. 26; the December clerk glosses a parallel occurrence),
+  1457 and 780.400.35 (No. 18), 209.13 and 572.1101 (No. 19), and the inferred words of the PR #200 letters and frame 0039. The
   key sheet is complete for these numbers: they are slips or private usages of the writer, and each needs another
   occurrence or a clear copy to settle.
 - No. 27 (24 March 1815): 1466 after “arrangement of” (key *mut*, no gloss in copy C) and 1407[555]^ (C writes “cypher unintelligible”) - blocker: open-codes; the groups are clear in all copies and no key value or one-digit neighbour gives sense. See the [manuscript comparison](beling/letters/1815-03-24/third_copy.md) (further tests: issue #1855).
@@ -928,3 +932,7 @@ Corrections after the claims review of the page (10 Dec 2026):
 
 Class and method unchanged: read in part (frame 0039 at 0.971 and the open places of section "Remaining gaps"), read
 after matching with key from external sources.
+
+## Two one-digit emendations in No. 18 (11 December 2026)
+
+The two repairs inside words are 131 → 831 (*re* before *present-ation* with plural marking) and 1040 → 1048 (*end* before *eav-or-ing*). The visible groups are retained in the transcription and literal decode. No. 18 moves from 301 of 308 words to 303 of 308. The whole-word repair “more” remains conjectural. [Manuscript comparisons and codebook controls](beling/letters/1814-09-20_No18/reading.txt).

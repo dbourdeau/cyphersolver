@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "target": "ticha1903",
+  "title": "Cipher postcard to Anna Tichá at Žirovnice, 28 February 1903 (catalogue 5462)",
+  "documents": [
+    {
+      "id": "5462",
+      "read": "read",
+      "shelfmark": "HCPortal cryptographic postcard collection, pc_hcp_245 (record 1564)",
+      "date": "28 February 1903",
+      "year": 1903,
+      "country": "Austria-Hungary (Bohemia)",
+      "language": "Czech",
+      "route": "Unknown dispatch office → Žirovnice, Bohemia",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Antal published the correspondence key for card 460. Card 245 appears in his planned set. Its running text was not located in the public register or Cipher Atelier’s reading index."
+      },
+      "length": {
+        "tokens": 369,
+        "distinct": 23,
+        "unit": "symbols",
+        "measured": true,
+        "file": "transcription.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://api.hcportal.eu/media/4752/conversions/pc_hcp_245_pic-large.jpg",
+        "notes": "Original image transcribed and independently checked. A marked glyph counts as one. Two line-end hyphens continue words."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Monoalphabetic Czech correspondence cipher with digits and letter-like signs. Marked r carries the digraph CH.",
+    "symbol_kind": "digits and letters",
+    "distinct_symbols": 23,
+    "diacritics": {
+      "used": true
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "unknown",
+    "word_division": "kept"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "Antal published the correspondence key for card 460. Card 245 appears in his planned set. Its running text was not located in the public register or Cipher Atelier’s reading index."
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "published key"
+    ],
+    "attack": "published key",
+    "human_role": "Craig Vander Galien directed the AI-assisted work and takes responsibility for it.",
+    "models": [
+      "Google Gemini (transcription and proposed reading)",
+      "OpenAI Codex Astra (independent manuscript and priority review)"
+    ],
+    "first_date": "2026-12-10",
+    "last_date": "2026-12-11"
+  },
+  "solution": [
+    {
+      "kind": "transcription",
+      "what": "Transcribed the inscribed face of the postcard with its line divisions.",
+      "result": "worked"
+    },
+    {
+      "kind": "key from source",
+      "what": "Compared all ordinary assignments and marked r with Eugen Antal’s published table for card 460.",
+      "result": "worked"
+    },
+    {
+      "kind": "verification",
+      "what": "Compared an independent image transcription, revisited disagreements on the image and checked the full reading against the key.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "key": "none",
+    "method": "read with known key",
+    "method_basis": "Applied Eugen Antal’s previously published correspondence key.",
+    "first_break": false,
+    "key_file": "key.tsv",
+    "verification": [
+      "independent verification",
+      "historical consistency",
+      "key confirms"
+    ],
+    "contribution": [
+      "transcription"
+    ],
+    "fraction_read": 0.9873417721518988,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "verify.py compares every written group against the proposed spelling under the key. One word needs an editorial reading.",
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "date": "2026-12-11",
+        "note": "AI-assisted card-specific reading."
+      },
+      {
+        "who": "antal_eugen",
+        "role": "key or decipherment used",
+        "source": "https://ai.hcportal.eu/register/docs/HCPortal_460_report.pdf",
+        "date": "2026-10-19",
+        "note": "Published the ordinary key and proposed CH for marked r on card 460."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "5462",
+        "state": "read",
+        "language": "cs",
+        "transcription": "transcription.tsv",
+        "decryption": "decryption.tsv",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "summary": "Pepouš asks Anička to write, compares their hoped-for life together with the two musicians pictured on the card, and quotes a song.",
+        "cipher_words": 79,
+        "holes": 1,
+        "read_share": 0.9873417721518988,
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #1863 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-11",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Reviewer reran verify.py (78/79 written groups; masim for naším is the one misfit) and read the Czech as continuous sentences with the Erben song quotation. Lines B1L01-B1L02 checked group by group on the HCPortal picture-side scan pc_hcp_245_pic.JPG: they match. Earlier self-review by OpenAI Codex (submission text reviewer) replaced."
+        }
+      }
+    ],
+    "class": "read"
+  }
+}

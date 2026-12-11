@@ -1,6 +1,6 @@
 # Matignon's Cipher-1, 1584: BnF fr. 15568 ff. 151r-152r (catalogue 2840) and fr. 15567 f. 24 (catalogue 2838)
 
-Status: in progress. ff. 151r-152r are read in part (strict share 0.541, 373/689 whole words). f. 24 is read in part (Viktor Kvant, round 34: 89 of 114 words; its clear paragraph is the period decipherment). The
+Status: in progress. ff. 151r-152r are read in part (strict share 0.541, 373/689 whole words). f. 24 is read in part (Viktor Kvant: 106 of 114 words, 93.0%, after the alignment with its period decipherment of PR #1841; 93 of 114 decode as written). The
 siblings fr. 15567 f. 54 (decoded, not read, 0.530) and fr. 3255 f. 85 (already deciphered interlinearly in the
 period) were tested on 17 Nov 2026 and fail the bar (see Remaining gaps). **No person has checked this work.** The
 transcriptions, arbitrations, readings and reviews were made by Claude Opus 5.5 (Claude Code) for Brice Dudout, and, for
@@ -104,10 +104,13 @@ is recorded as checked sign by sign on the enlarged scans, so each stays open.
   occurrences.
 - f. 151r ll. 1-4, 10-22 and f. 151v ll. 1-6, 10-27: 230 unresolved words. Blocker: transcription. Confusable shapes
   are 6/6^, ſt/ſ, ρ/ꝩ, e/ʒ.
-- f. 24: recount Viktor Kvant's word table against the period decipherment (`contributor_tydverk/f24_clear.txt`); the
-  glosses over ll. 3-8 and the facing address leaf are not transcribed. Blocker: workable.
-- ff. 151v-152r: a reading by the read bar with key_v2 (validated on f. 151v in H4) or with `key.tsv`; the two keys to
-  be compared sign by sign. Blocker: workable.
+- f. 24: 8 of 114 words neither decode nor are given by the period decipherment (5 framing marks, the smudged span
+  under the drawn box, two more); the glosses over ll. 3-8 and the facing address leaf are not transcribed. Blocker:
+  workable.
+- ff. 151v-152r: a reading by the read bar. Two decodes now exist, Dudout's (`reading.md`, inside 0.541 for ff.
+  151r-152r) and Kvant's (PR #1841: f. 151v 170 of 270, f. 152r 45 of 65 strict), both with holes in most sentences;
+  they disagree in places (f. 151v l. 1: "au roy de Navarre" against "belieure feict au le roy"). Compare them line by
+  line at the image, and settle 6 / 6^ (m / p). Blocker: workable.
 - fr. 15567 f. 54 (Tomokiyo: same cipher; last line all nulls) and fr. 3255 f. 85 ("la renprynse de Perigueux",
   d'Aubeterre): single pre-registered measures on 17 Nov 2026 with key_D unchanged. f. 54r ll. 3-12, 432 signs:
   0.743 (200 controls: max 0.347), decoded, not read (strict share 0.530, 44/83). Tomokiyo built his table partly
@@ -195,6 +198,31 @@ W_typo in [ ], HOLE as [...]) and `translation_f24_en.txt`, `translation_f151_en
   not seen in review.
 - Method stays "read with known key" (Tomokiyo's table, already identified for these leaves); class stays in progress:
   f. 151v and f. 152r have no reading by the read bar yet beyond Dudout's 0.541 over ff. 151r-152r.
+
+## Round 36 (11 Dec 2026): Viktor Kvant's follow-up (PR #1841)
+
+Files in `contributor_tydverk/` only (key, transcription, readings, word tables, alignment, key comparison, `verify_replay.py`).
+
+- **Two 4-shaped signs.** `key.tsv` now has `C4` (crossed 4, Tomokiyo a1) = a and `P4` (plain 4, Tomokiyo g1) = g, and
+  `transcription.txt` relabels the 4s of f. 24 and f. 151r ll. 1-8 accordingly (most former `P4` become `C4`; P4 stays
+  in ung, gens x2, regiment, besoing). `verification/key_v2.tsv` and the burnt holdout files are untouched. Checked in
+  review at the Gallica image (openapi.bnf.fr, btv1b90639282 view 29, full size) on three signs of f. 24 l. 1: the 4 of
+  *ung* is plain, the 4 of *beaucoup* is crossed, the 4 of *gens* is plain without the cross. The other relabels were
+  not checked one by one.
+- **f. 24 count.** Word table now 93 W, 9 W_typo, 12 HOLE: **93 of 114 decode as written (81.6%)**. Aligned word by word
+  with the period decipherment (`f24_word_alignment.tsv`): 86 key and clear agree, 7 key only (the clear paraphrases),
+  13 given by the clear text only, 8 holes: **106 of 114 read (93.0%)**, counted by the rule of round 34 (a word is
+  read when the plain text beside it gives it). Recounted from the files in review. Still read in part.
+- **f. 151v and f. 152r** (`transcription_f151v.txt` 30 lines, `transcription_f152r.txt` 7 lines, decryptions, word
+  tables, readings, translations): strict **170 of 270 (63.0%)** and **45 of 65 (69.2%)**, recounted from the word
+  tables. As sentences both have holes in most sentences (`_check_reading.py` clean share 0.0 on both): text entries in
+  state "decoded, not read", beside Dudout's reading of ff. 151r-152r, which stays the letter's text. The contributor's
+  6 = m against 6^ = p (seen side by side in *empeschement*, f. 152r l. 7) bears on the 6 / 6^ gap above; not checked
+  here.
+- `key_comparison.tsv` sets Tomokiyo's chart, Dudout's `key.tsv` and the contributor's key side by side, sign by sign.
+- `verify_replay.py`: 0 mismatches over all four leaves and the f. 24 alignment; `tools/holdout/check.py`: 4 results
+  valid. The README no longer names Bellièvre as addressee.
+- The target stays in progress: f. 151v and f. 152r still have no reading by the read bar.
 
 ## Escalation
 
