@@ -297,6 +297,16 @@
    "technique": [
     "other"
    ]
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "technique": [
+    "key matching",
+    "manual reconstruction"
+   ],
+   "what": "Mismatch table for Craig Vander Galien's 4027 and 4028 ledgers (mismatch/mismatch.py; mismatch_4027.tsv, mismatch_4028.tsv, summary.out): every MISMATCH word of words.tsv (primary ledger: 126 and 24) checked against his key.json layers A+B and his doubt ledger. 4027: 53 are given by another reading recorded for one of their signs in TRANSCRIPTION_DOUBTS.md (glyph calls), 5 hold a tentative sign no alternative fixes, 32 hold a sign with no value (12 ?, and 22 uses of five signs the key leaves unvalued: e, q_, n, u, 13_), 17 differ in one sign's value (90 = b where m is wanted before p/b, 8 times; F E2 / F B6 for pais, 4), 12 are spill across the word boundary, 6 other, 1 has no sign. 4028: 5 glyph, 14 no-value (6 ?, e 3, u 3, n 2), 3 one-value, 2 spill. The unvalued signs take one value each from context in both letters (e = i after 79 in siguiente/proseguir/conseguido and destruir, 10 places; u = e in llegado/llego/queden/caualleria, 6; n = ho in hora/horas/holandesa/Holandeses/horibles/Hosnabruc, 7; q_ = ru in grueso/arruinar/destruir/Hosnabruc, 5, against perdamos), as does 90 = m before p/b (9 with Sambra): values from the target only (the contributor's Layer C kind), not adopted. The clear counterparts that could witness them (16 Feb, 25 March, 6 April, 13 April) are on PARES, refused by this session's network, and are not transcribed in the repository. No code value adopted; recount unchanged: 1,807 of 2,018 and 521 of 584 sure.",
+   "result": "partial"
   }
  ],
  "outcome": {

@@ -5,7 +5,7 @@ import sys
 from collections import Counter
 from pathlib import Path
 
-from capacity_check import pattern_at, sign_evidence
+from capacity_check import normalize, pattern_at, sign_evidence
 from replay import rows
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
@@ -29,9 +29,28 @@ def report(model, contexts):
         print(f'{context!r}: {terms}, best {order[0]}, t rank {order.index("t") + 1}/{len(order)}')
 
 
+def count_unit_contexts(text, unit):
+    # Keep offsets so a match which crosses two printed words can be checked.
+    text = normalize(text)
+    offsets = [i for i, c in enumerate(text) if "a" <= c <= "z"]
+    plain = "".join(text[i] for i in offsets)
+    for end in range(5, len(unit) + 1):
+        suffix = unit[1:end]
+        matches = list(re.finditer(r"(?=([a-z])" + re.escape(suffix) + ")", plain))
+        initials = Counter(m[1] for m in matches)
+        print("_" + suffix, dict(sorted(initials.items())))
+    print("Full matches in the normalized source, with printed boundaries:")
+    for m in matches:
+        start = m.start()
+        end = start + len(unit)
+        print(" ".join(text[offsets[start]:offsets[end - 1] + 1].split()))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('corpus', type=Path, help='corrected regional training text')
+    parser.add_argument('corpus', type=Path, help='UTF-8 text for comparison')
+    parser.add_argument('--unit-contexts', action='store_true',
+                        help='count matching prefixes of the held-out unit across word boundaries')
     args = parser.parse_args()
     signs = [label for r in rows('decipherment.tsv') for label in r['reviewed_groups'].split()]
     omitted = ((142, 158), (179, 204))
@@ -50,6 +69,11 @@ def main():
     number = mask(186, 192)
     unit = mask(193, 201)
     print('Held-out freight, number and unit:', freight, number, unit)
+    if args.unit_contexts:
+        following, counts = pattern_at(signs, evidence, 202, 204)
+        print("Following three signs and outside witness counts:", following, counts)
+        count_unit_contexts(args.corpus.read_text(encoding='utf-8'), unit)
+        return
     # Include the next word to check for usable right-hand context at the freight site.
     print('Project model without spaces:')
     contexts = [mask(142, 158), number + unit, unit]
