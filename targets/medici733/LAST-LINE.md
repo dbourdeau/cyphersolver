@@ -44,11 +44,28 @@ The export assigns the first three corners to the family v8.1 and leaves r13.19 
 
 Two further repeated shapes can now be traced. At r9.6, v9.11 and v10.4, two shallow dips sit between horizontal arms, with two upright ticks above. At r9.6 the recto ticks lie at x307–319. The apparent pair to their left is darker on the reverse. At r20.4 and v8.12 a plain curl opens left. The isolated point below r20.4 is about 13 pixels above the crown of the next line's ring, r21.5, and about 31 below the curl. The crossing at v8.19 leaves a possible third curl uncertain.
 
-These and three assignments to existing families bring the transcription to **831 of 1,107 positions assigned to 95 repeated shapes** over 38 lines. The 276 remaining question marks include singletons and disputed readings. The pair gives a constraint for testing a proposed key. Its plaintext value is unknown. [Coordinate decisions](last-line-review.tsv)
+These and three assignments to existing families brought the transcription at `ce3a9604` to **831 of 1,107 positions assigned to 95 repeated shapes** over 38 lines. The 276 remaining question marks include singletons and disputed readings. The pair gives a constraint for testing a proposed key. Its plaintext value is unknown. [Coordinate decisions](last-line-review.tsv)
 
 ```sh
 python last_line.py > transcription-revised.tsv
 python inspect_signs.py SCANS dotted-corner.png --context r15.4 r15.5 r15.6 v8.1 v8.2 v8.3 v9.6 v9.7 v9.8 r13.19 r13.20 r13.21
 python inspect_signs.py SCANS ticks.png --context r9.6 r10.6 v9.11 v10.4 r6.20
 python inspect_signs.py SCANS curls.png --context r20.4 r21.5 v8.12 v8.19
+```
+
+## Two sign boundaries and a four-sign comparison
+
+At r9.13–14 the horizontal extends to a short upright near x550, with two stacked dots below the bar. That is one foreground sign matching r15.16. A ring and two high ticks show through from v9.16 and v9.15. Immediately to its left, the apparent central downstroke at r9.12 belongs to the fork on v9.17, leaving a plain horizontal dash on the recto. At v7.2–3, the foreground horizontal continues out of the double curve. What looks like a separate terminal at v7.3 is the upright at r7.30 seen through the page. The coordinate export now omits r9.14 and v7.3, preserving the earlier IDs for looking up the scans. A separate model reader counted four foreground signs in each of the five-position spans r9.12–16 and v7.1–5. [Recto](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134185) · [Verso](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134186)
+
+Recto r11.4–7 and verso v2.20–23 share four base shapes in order. The first, second and fourth signs also share their marks. The **third** has a short detached stroke above a bar with a right upright. At r11.6 the upper stroke is horizontal. At v2.22 it bends down to form a seven. This is a place to test whether a proposed key can account for two otherwise matching passages. The plaintext values of both marks are unknown.
+
+Another apparent match shows the limit of filling gaps from context. At r9.30 and r19.14 the preceding sign and the next three signs are identical in the full transcription. Yet r9.30 has a closed ring with an overbar, while r19.14 has a long horizontal with a shorter stroke above its right half. The opposite face obscures their junction. The r19.14 position remains unassigned.
+
+The export now has **834 of 1,105 positions** in 95 repeated families, with 271 unassigned. To find the four-sign comparison, group fully classified passages of four by their base shapes, then compare the full sign families. Exactly one full sign differs in eight pairs of windows, including r11.4 and v2.20. The preceding edition had seven matching pairs among 375 fully classified windows. The only new pair among the current 381 windows starts at r11.4 and v2.20. A separate enumeration reproduced both counts. Some windows overlap within longer repeated passages. Run these commands in the target directory.
+
+```sh
+python last_line.py | python one_mark.py
+python inspect_signs.py SCANS boundaries.png --context r9.12 r9.13 r9.14 v9.15 v9.16 v9.17 v7.2 v7.3 r7.30
+python inspect_signs.py SCANS marks.png r11.4 r11.5 r11.6 r11.7 v2.20 v2.21 v2.22 v2.23
+python inspect_signs.py SCANS uncertain.png --context r9.30 r19.14
 ```

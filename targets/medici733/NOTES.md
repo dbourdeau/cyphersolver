@@ -50,7 +50,7 @@ The [doublet and null comparison](DOUBLETS.md) corrects the two joins on r12, gi
 
 ## Remaining gaps
 
-- the whole cipher of 741r-v (1,107 positions, 276 unclassified; PR #1796) - blocker: not-attempted; no key and no reading yet; the transcription is the first step
+- the whole cipher of 741r-v (1,105 positions, 271 unclassified; PR #1796) - blocker: not-attempted; no key and no reading yet; the transcription is the first step
 - the Galeotto letters of 15 May 1522 with contemporary decipherments (Otto di Pratica, Responsive, filza 25, items 45-46; PR #1755 pairs them with decipherments on cc. 102 and 94, and items 43 and 31 with cc. 66 and 103) - blocker: not-attempted; their keys have not been tried on doc. 733
 - the two Florentine key sheets dated 1522 in Gabbrielli's volume II of cipher alphabets (ASFi, DECODE R5899 = ASFi_SIVol2_15 and R5900 = ASFi_SIVol2_16; name and date checked on the live record pages at review, 10 Dec 2026) - blocker: not-attempted; the public previews are too small to read and the full images need a DECODE login, which can still be asked for, so this is not an outside blocker yet
 
@@ -83,3 +83,7 @@ Of the 111 records named `ASFi_SIVol2_` followed by a number in Palma and Megyes
 The catalogue links can be checked against a known case. Entry 23 in the same series, R5907, is the key Andrew Aymeloglu identified for Domenico Canigiani in issue #1103. The state inventory independently cites Canigiani's key as *Cifrari, 2, n. 23 (c. 51rv)*. This supports the volume and entry numbering. Canigiani's identification applies to entry 23 alone. [Cyphersolver's Canigiani brief](https://cyphersolver.com/solve/3798.html) · [Inventory, filza 37, n. 47](https://dgagaeta.cultura.gov.it/public/uploads/documents/Strumenti/6920605475308.pdf#page=116)
 
 A possible alphabet has two checks here. First reconstruct its values from one paired dispatch, then use the other dispatch and its filed decipherment to check each proposed value where the signs recur. Only matching distinctive forms and a coherent new reading on 741r or 741v would support transferring it to Giulio's letter. The [twelve-sign alignment](BASE-PASSAGES.md#a-twelve-sign-passage-across-the-first-line-break) gives an additional test for a proposed key on 733 itself.
+
+## Sign boundaries and a recurring sequence (11 December 2026)
+
+Comparing the two faces resolves two double-counted positions. A separate comparison at r11.4–7 and v2.20–23 finds four matching base shapes with a change in the upper mark of the third sign. The updated export assigns 834 positions to repeated shapes. The letter remains unread. [Positions, image comparisons and replay](LAST-LINE.md#two-sign-boundaries-and-a-four-sign-comparison)
