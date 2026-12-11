@@ -2,4 +2,4 @@
 
 ## Translation
 
-Under Supreme Command order no. […]2/II of […] this month, [granting?] [a visa?] to Colonel [de…taanna] is impossible because the armistice has been concluded. They should be sent to Wrangel. […]
+Under Supreme Command order no. […]2/II of […] October, [granting?] [a visa?] to Colonel [de…taanna] is impossible because the armistice has been concluded. They should be sent to Wrangel. […]

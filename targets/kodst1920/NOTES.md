@@ -1,6 +1,6 @@
 # Kod St I, the Polish General Staff code of 1919-1920: nineteen outgoing telegrams, January to December 1920
 
-Status: read in part. The nineteen messages yield 335 of 441 cipher words (76.0%). Seven have matching outgoing drafts (for 6732, the draft of the order 279/II).
+Status: read in part. The nineteen messages yield 333 of 441 cipher words (75.5%). Seven have matching outgoing drafts (for 6732, the draft of the order 279/II).
 A related order helps with 6756. The order corresponding to 7169 and a question from 6559 were already in print.
 The two short messages listed as read meet the short-text floor. The counts below exclude clear text.
 
@@ -15,8 +15,8 @@ The two short messages listed as read meet the short-text floor. The counts belo
 | [7020](texts/7020_reading.md) | 25400a/II | 18 Jun 1920 | First Army Command | 18 | 3 | 83.3% | read in part | [English](texts/7020_translation.md) |
 | [6559](texts/6559_reading.md) | 38555/II | 26 Aug 1920 | Helsinki | 45 | 17 | 62.2% | read in part | [English](texts/6559_translation.md) |
 | [7169](texts/7169_reading.md) | 7401/III | 12 Jul 1920 | Lida | 76 | 12 | 84.2% | read in part | [English](texts/7169_translation.md) |
-| [6258](texts/6258_reading.md) | 53984/II | 26 Nov 1920 | Budapest | 32 | 11 | 65.6% | read in part | [English](texts/6258_translation.md) |
-| [6408](texts/6408_reading.md) | 49533/II | 29 Oct 1920 | Paris for Dowbor | 23 | 6 | 73.9% | read in part | [English](texts/6408_translation.md) |
+| [6258](texts/6258_reading.md) | 53984/II | 26 Nov 1920 | Budapest | 32 | 12 | 62.5% | read in part | [English](texts/6258_translation.md) |
+| [6408](texts/6408_reading.md) | 49533/II | 29 Oct 1920 | Paris for Dowbor | 23 | 7 | 69.6% | read in part | [English](texts/6408_translation.md) |
 | [6419](texts/6419_reading.md) | 57352/II | 14 Dec 1920 | Riga for Matuszewski | 17 | 5 | 70.6% | read in part | [English](texts/6419_translation.md) |
 | [7039](texts/7039_reading.md) | 28161/II | 1 Jul 1920 | Helsinki | 17 | 5 | 70.6% | read in part | [English](texts/7039_translation.md) |
 | [7034](texts/7034_reading.md) | 27717/II | 2 Jul 1920 | Helsinki | 19 | 4 | 78.9% | read in part | [English](texts/7034_translation.md) |
@@ -308,6 +308,10 @@ Departures from the key output, all marked:
   the drafts of 222a/II and 228/II. The closing quotation mark is editorial. The words inside are unknown.
 
 For these three sheets each missing reference counts as one hole. Unresolved spans have unknown extent.
+The month unit 1016 is read *październik* (it was *bm*). Its one aligned place, the 6442 print, has "14-go bm." for
+the same day. Its contexts decide it: "z dniem 15 [1016]-a b.r.", "z dnia 12 [1016]-a" in a telegram of 4 November,
+and 14 of its 19 texts dated October 1920. 6258 and 6408 therefore read *październik[a]*, with the ending supplied.
+
 The quotation in 6419 counts as one hole. The last three digits on each of 6258 and 6408 are on the sheet
 and in the decryption. They count as a hole in each reading and do not enter the fit as complete groups.
 
