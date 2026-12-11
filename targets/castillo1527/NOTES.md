@@ -10073,3 +10073,53 @@ Use (162, 235)–(187, 262) for the day initial,
 and (205, 380)–(226, 406) for the **f** on the
 566 × 796 colour recto.
 [Colour recto, PDF p. 60](https://www.archivonacional.go.cr/web/educativo/catalogo_pacifico.pdf#page=60)
+
+### Independent word types for the capacity unit
+
+Withhold positions 137–277, including the freight,
+capacity and price passages. The table counts
+distinct accepted word types on each face that
+support each sign value in the proposed unit.
+
+| Position | Value | Recto types | Verso types |
+| --- | --- | ---: | ---: |
+| 193 | unresolved | 0 | 0 |
+| 194 | o | 3 | 1 |
+| 195 | n | 2 | 0 |
+| 196 | e | 7 | 7 |
+| 197 | l | 2 | 3 |
+| 198 | a | 5 | 5 |
+| 199 | d | 1 | 2 |
+| 200 | a | 2 | 7 |
+| 201 | s | 1 | 3 |
+
+The recto **n** rests on *en* and *nos*. The weakest
+recto witnesses in the ending are *de* for **d**
+and *nos* for **s**. The verso **d** also occurs in
+*poblados*, so the ending survives withholding all
+instances of *de* when both faces are used. The
+unit's suffix is supported independently of the
+disputed passage. Its initial **t** still depends
+on the proposed word and the freight parallel.
+
+~~~python
+from collections import defaultdict
+from capacity_check import normalize
+from replay import rows
+
+signs = [s for r in rows("decipherment.tsv") for s in r["reviewed_groups"].split()]
+for face in ("179r", "179v"):
+    types = defaultdict(set)
+    for word in rows("word_alignment.tsv"):
+        a, b = int(word["first"]), int(word["last"])
+        if word["status"] != "read" or not all(
+            word[k].startswith(face) for k in ("from", "to")
+        ) or not (b < 137 or a > 277):
+            continue
+        spelling = normalize(word["reading"])
+        for sign, value in zip(signs[a-1:b], spelling, strict=True):
+            types[sign, value].add(spelling)
+    for pos in range(193, 202):
+        print(face, pos, [(v, len(t)) for (s, v), t in types.items()
+                          if s == signs[pos-1]])
+~~~
