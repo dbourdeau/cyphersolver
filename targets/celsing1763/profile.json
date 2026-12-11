@@ -218,10 +218,23 @@
    },
    {
     "item": "prior art: DECODE (login), Tomokiyo, Lasry, editions",
-    "blocker": "not-attempted"
+    "blocker": "workable",
+    "detail": "DECODE needs a login; the others not searched"
    }
   ],
   "key_file": "../../research/kvant_zenodo_2026-12-05/celsing1763/nyckel.tsv",
-  "notes": "Issue #1314 (deposit celsing1763, research/kvant_zenodo_2026-12-05/INDEX.md). Target folder made in the 11 Dec 2026 replay round."
+  "notes": "Issue #1314 (deposit celsing1763, research/kvant_zenodo_2026-12-05/INDEX.md). Target folder made in the 11 Dec 2026 replay round.",
+  "texts": [
+   {
+    "doc": "despatches_1763_seven_pages",
+    "label": "Seven glossed pages of R0003897 (00009 left and right, 00177, 00183, 00186, 00189, 00190), codes after segmentation",
+    "transcription": "transcription_segmented.txt",
+    "decryption": "replay/decryption.txt",
+    "language": "sv",
+    "state": "decoded, not read",
+    "note": "The text of these pages is the contemporary interlinear gloss (printed after each page's decode in replay/decryption.txt); the decode with the contributor's partial key scores SM 0.72 against it on held-out 00177. Not counted word by word.",
+    "summary": "Celsing reports from Constantinople on the Prussian envoy Rexin, the Danish court, the French ambassador's news and the Swedish memorials at the Porte (from the contemporary glosses)."
+   }
+  ]
  }
 }

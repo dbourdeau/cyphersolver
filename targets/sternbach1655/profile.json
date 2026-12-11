@@ -276,7 +276,8 @@
    },
    {
     "item": "prior art: DECODE (login), Tomokiyo, Lasry",
-    "blocker": "not-attempted"
+    "blocker": "workable",
+    "detail": "DECODE needs a login; the others not searched"
    }
   ],
   "texts": [
@@ -290,7 +291,8 @@
     "read_share": 0.74,
     "cipher_words": 204,
     "holes": 53,
-    "summary": "Short cipher passages inside clear German and Latin: the palatinate and city of Cracow and the lands to be ceded to the Prince (Vitebsk, Lubovla, Lithuania and Russia), the Cossacks' oath, the march from Prussia into Poland."
+    "summary": "Short cipher passages inside clear German and Latin: the palatinate and city of Cracow and the lands to be ceded to the Prince (Vitebsk, Lubovla, Lithuania and Russia), the Cossacks' oath, the march from Prussia into Poland.",
+    "decryption": "replay/decryption_C_sys1.txt"
    },
    {
     "doc": "sys2_page_00026",
@@ -302,7 +304,8 @@
     "read_share": 0.545,
     "cipher_words": 11,
     "holes": 5,
-    "summary": "Two passages: 'nicht so sehr wieder Pohlen ... als wieder den König in Ungarn' with four signs valued from context."
+    "summary": "Two passages: 'nicht so sehr wieder Pohlen ... als wieder den König in Ungarn' with four signs valued from context.",
+    "decryption": "replay/decryption_sys2.txt"
    }
   ],
   "key_file": "../../research/kvant_zenodo_2026-12-05/sternbach1655/nyckel_sys1.tsv",
