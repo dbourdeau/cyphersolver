@@ -5864,3 +5864,33 @@ appearance at Trujillo remains the documentary upper bound.
 [Herrera, Década IV, book I, ch. VII, PDF pp. 16–17](https://libros.uchile.cl/files/presses/1/monographs/84/submission/proof/files/assets/common/downloads/FI38P_0164.pdf#page=16)
 · [Castillo's memorial, ff. 191–191v](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2068.pdf#page=1)
 · [Cereceda's defence, PDF pp. 123–124](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=123)
+
+### The dated inland stop and Albítez's detention
+
+Salcedo's 26 February 1527 dispatch dates a point on the
+inland journey. He describes Chiquilta as seventeen leguas
+from Trujillo and explains that illness, heavy rain and
+meetings delayed him. Albítez puts his arrest eighteen
+leguas from Trujillo, and both accounts name the same
+expedition and companions. These rather close distance
+estimates support associating the two episodes. Neither
+distance gives a travel time back to the port. The
+February date fixes a latest possible departure, without
+identifying the day he left.
+[Salcedo, dispatch XXXI, PDF pp. 2–5](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2031.pdf#page=2)
+· [Albítez, dispatch LXIII, PDF p. 2](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2063.pdf#page=2)
+
+If Albítez's four months in Trujillo were exact calendar
+months and ended on departure, the 24 October 1526
+anchoring and the 26 February 1527 inland dispatch would
+confine departure to 24–26 February. It would also require
+Albítez's detention to have started on 24–26 October.
+The December dispatch puts his arrival eight or nine days
+after Cristóbal de la Torre and a companion came to Trujillo
+but supplies no calendar date for that earlier arrival.
+The February interval is therefore conditional on a
+literal reading of *quatro meses*. In that interval, all
+three March landing candidates imply considerably less
+than Castillo's *dos meses*. The duration reports cannot
+both serve as exact dating constraints.
+[Salcedo, dispatch XXX, PDF pp. 2 and 19](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2030.pdf#page=19)
