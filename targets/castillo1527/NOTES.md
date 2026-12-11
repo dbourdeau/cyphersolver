@@ -6020,3 +6020,41 @@ for face in ("179r", "179v"):
         spelling = normalize("".join(phrase.split()))
         print(phrase, distance(mask, spelling), distance(mask[:6] + mask[7:], spelling))
 ~~~
+
+### A later freight entry with the same recipient name
+
+A search for Castillo and freight also retrieves a 1579
+manifest for the *San Vicente*, in Juan de Villavicencio's
+New Spain fleet. It records three toneladas of clothing
+consigned to a Rodrigo del Castillo. The entry specifies
+24 ducats per tonelada, reduced from 26 under a royal
+tariff. Its date, destination and cargo differ from the
+1527 passenger crossing. It supplies no independent
+payment figure for that crossing.
+[Rodríguez Lorenzo, p. 200, nn. 114–116, citing AGI, Contratación 718, N.8](https://dialnet.unirioja.es/descarga/articulo/3701111.pdf#page=40)
+
+The entry does provide another per-ton wording to test.
+Unlike the earlier *por cada tonelada a* control, this
+formula puts *tonelada* after the amount. Extend the
+cipher span through *que nos traxo* at 242 and hold
+out 137–277 when constructing the two masks. The
+proposed total-charge construction costs one edit on
+each face. A bare *a* before the amount costs three.
+Keeping *a* and adding *tonelada* after the currency
+costs eleven. The extra word of the per-ton formula
+has no corresponding space in the cipher alignment.
+
+~~~python
+from capacity_check import distance, normalize, pattern_at, sign_evidence
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+for face in ("179r", "179v"):
+    words = [w for w in rows("word_alignment.tsv")
+             if w["from"].startswith(face) and w["to"].startswith(face)
+             and (int(w["last"]) < 137 or int(w["first"]) > 277)]
+    mask, _ = pattern_at(signs, sign_evidence(signs, words), 193, 242)
+    for prefix, suffix in (("por", ""), ("a", ""), ("a", " tonelada")):
+        phrase = f"toneladas {prefix} quinientos e veynte pesos de oro{suffix} que nos traxo"
+        print(face, prefix, suffix, distance(mask, normalize("".join(phrase.split()))))
+~~~
