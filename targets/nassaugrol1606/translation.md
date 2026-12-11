@@ -21,8 +21,8 @@ in winter […] [probably with evident danger to life or limb] […] [possibly w
 when I arrive. Also attend to the government of the territory and
 the administration of all other affairs as before […]
 
-[…] should something extraordinary […] without my prior knowledge
-[…] [to take it on] […] [probably they] can inform me, so that I may decide
+[…] [if an exceptional matter should arise that you would be reluctant
+to take on without my prior knowledge], [you] can inform me, so that I may decide
 and write Your Dilections my [probable opinion] […]
 
 Dated [unread K] at Grol, 30 October 1606.

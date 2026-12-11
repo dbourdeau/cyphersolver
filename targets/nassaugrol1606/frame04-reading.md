@@ -578,3 +578,12 @@ taking on an exceptional matter without the writer's
 prior knowledge. The later instruction to inform him
 is clear enough to translate separately. The precise
 condition linking the two phrases remains open.
+
+The end of that line (frame 4 x=1632–1930, y=1235–1271)
+appears to continue *beschwehren theten, ereugnen möchte*.
+With *es an zu nemen* and the earlier *ohn mein vorwissen*,
+it supports the conditional sense “if an exceptional
+matter should arise that you would be reluctant to take
+on without my prior knowledge”. The short run before
+*ohn mein* is still open, and the exact historical
+spelling of *ereugnen* is provisional.
