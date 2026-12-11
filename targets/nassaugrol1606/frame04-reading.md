@@ -211,7 +211,7 @@ but they cannot repair the uncertain stroke in the cipher.
 The clause continues across the line break as *und da selbige bey*
 **[?meiner ankonft]** *in berathung nehmen, auch die*
 **[?landsregiervng]** *und verwaltung aller andern* **Sachen**
-*[?wie bisher] besorgen*. The fourth sign of probable
+*wie bishero besorgen*. The fourth sign of probable
 *ankonft* (frame 4 x=1860–1870, y=1172–1181; frame 3
 x=1858–1867, y=1162–1172) has a bottom stroke connecting
 into dark ink at the right. In both exposures the following
@@ -1028,12 +1028,19 @@ At the end of the government line, the clear wording
 *und verwaltung aller ander[n]* is followed by the same
 crossed-stem sign used for *Sachen* in the opening.
 On the next line, frame 4 x=1298–1474, y=1193–1224
-reads *wie bishero besorgen*. The combination gives
+reads clear *wie bishero besorgen*. The small rounded
+ending of *bishero* is visible at x=1388–1397, before
+the separate initial of *besorgen*. The combination gives
 a direction to continue handling all other affairs
 “as before”. This comes after the instruction to take
 the will into deliberation on the writer's arrival.
-The next clause begins with *und* and later reaches
-*etwas extraordinari*.
+A comma-like stroke after *besorgen* separates that
+instruction from clear *und da* and the words leading
+into *etwas extraordinari*. The two short handwritten
+words between *da* and *etwas* (x=1548–1619, y=1203–1222)
+could read *über das* (“in addition”). The initial of
+the first word is uncertain, so the conditional clause
+remains tentative.
 
 Immediately after *ohn mein* and the probable cipher
 word *vorwissen*, frame 4 x=1531–1664, y=1235–1267
