@@ -549,6 +549,13 @@ to establish what Ernst Casimir was doing in The
 Hague in October 1606. [Van der Aa, *Ernst Casimir*](https://www.dbnl.org/tekst/aa__001biog06_01/aa__001biog06_01_0412.php)
 · [*Dames in majeur*, note 604](https://research-portal.uu.nl/ws/files/102508810/Dames_in_majeur_dissertatie_VvA_2021.DEF.pdf#page=195)
 
+The Wiesbaden catalogue confirms the marriage contract under
+HHStAW 170 II, 1606 and also lists the Electorate of Trier's
+assent to Sophia Hedwig's trousseau and dower in the same
+file. This records marriage-related business beyond the
+contract itself. The catalogue supplies no Hague date or
+connection to the cipher passage. [Wiesbaden file inventory](https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails?archivalDescriptionId=1794319)
+
 The end of the *Sachen halben* line supplies further clear
 context (frame 4 x=1570–1940, y=880–914). The words after
 *hat* appear to read *wie E. L. L. auß* [three cipher
