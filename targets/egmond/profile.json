@@ -71,7 +71,7 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "online",
+      "exists": "in print",
       "where": "Busken Huet and Van Veen (1899), Verslag van onderzoekingen naar archivalia te Parijs, p. 16 no. 81 and pp. 132–133; Lasry's independently recovered key (2023) on Cryptiana, GL.htm section 2",
       "found": "after reading",
       "used": false
@@ -279,7 +279,10 @@
     "first_break": false,
     "credits": [
       {"who": "lasry", "role": "prior solution", "note": "key of 2023 on cryptiana GL.htm section 2; plaintext not published", "date": "2023", "source": "cryptiana GL.htm section 2"},
-      {"who": "lasry", "role": "pointer", "note": "pointed out his 2023 solution", "date": "2026-09-21"}
+      {"who": "busken-huet-van-veen-1899", "role": "prior solution", "note": "full decipherment of body and address printed as no. 81, p. 16, with the method and the worked opening line in the appendix, pp. 132-133; the same-key letter of 14 September [1528] is no. 82", "date": "1899", "source": "Verslag van onderzoekingen naar archivalia te Parijs (The Hague, 1899), p. 16 and pp. 132-133"},
+      {"who": "lasry", "role": "pointer", "note": "pointed out his 2023 solution", "date": "2026-09-21"},
+      {"who": "minimumnz", "role": "pointer", "note": "With OpenAI Codex: found the 1899 decipherment (via J. P. Ward, JMMH X, 2012, p. 185), collated it with the project reading, and identified the same-key letter BnF fr. 4050 f. 49", "date": "2026-12-11", "source": "https://github.com/dbourdeau/cyphersolver/issues/1849"},
+      {"who": "minimumnz", "role": "verification", "note": "With OpenAI Codex: compared the three-line ciphered address with Lasry's 2023 key plate; agrees, U for V", "date": "2026-12-11", "source": "https://github.com/dbourdeau/cyphersolver/issues/1849"}
     ],
     "texts": [
       {"doc": "letter-body", "label": "Letter body, f. 16 (16 lines and two insertions)", "transcription": "body_complete_tokens.txt", "decryption": ["READING.md", "complete_raw_reading.txt"], "summary": "Charles of Egmond, duke of Guelders, writes from Arnhem on 18 July (year absent) to his cousin the grand master of France: having obeyed the king's commands he has entered the war and is in extreme need; he asks for continued support and credence for his ambassador, the commander of Saint John.", "language": "fr", "reading": "texts/letter-body_reading.md", "translation": "texts/letter-body_en.md", "read_share": 0.987},

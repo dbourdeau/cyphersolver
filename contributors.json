@@ -2,6 +2,14 @@
  "_about": "Everyone credited on a target (profile.json outcome.credits[].who is an id here). kind: project = this project; lead = the person who runs it (shown first on the Contributors page and the landing strip, not counted from credits); person = a living or modern contributor, scholar or organisation (ranked on the Contributors page); historical = earlier scholarship whose keys or editions are used (listed, not ranked); archive = contemporary keys and decipherments, chanceries, deciphering offices; database = DECODE and similar. github: logins, for matching pull requests and issues. aliases: other spellings found in the notes. Add a contributor here before crediting them; docs/_check_profile.py rejects an unknown id. bio: one sentence of at most 200 characters, shown on the contributor's page and card in place of the note; note is the full credit log, kept and shown folded on the person page. Write a bio whenever a note grows past 200 characters.",
  "contributors": [
   {
+   "id": "busken-huet-van-veen-1899",
+   "name": "G. Busken Huet and J. S. van Veen (1899)",
+   "bio": "Gédéon Busken Huet and Jacobus Simon van Veen, Verslag van onderzoekingen naar archivalia te Parijs (The Hague, 1899): printed the decipherment of Egmond's cipher letters.",
+   "kind": "historical",
+   "url": "https://dspace.library.uu.nl/handle/1874/235695",
+   "note": "Verslag van onderzoekingen naar archivalia te Parijs, belangrijk voor de geschiedenis van Nederland (The Hague, 1899), nos. 81-82, pp. 16-19, and the appendix on Charles of Egmond's cipher, pp. 132-133 (egmond)."
+  },
+  {
    "id": "taylor-editions-behn",
    "name": "Taylor Editions, The Letters of Aphra Behn (2025)",
    "bio": "Oxford's Taylor Institution digital edition of Aphra Behn's letters (2025, CC BY-SA 4.0), built on W. J. Cameron's 1961 transcription.",
