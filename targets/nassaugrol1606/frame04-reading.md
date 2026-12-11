@@ -134,7 +134,12 @@ its final arch has a compact interior point below
 the top bar. The replay now reads that sign as n,
 completing *begeben* under the lower grid. The following outlines support *entschleisen* (modern
 *entschließen*), with **ei** and a single internal **s** in the
-proposed spelling. In the native crop x=1372–1506,
+proposed spelling. All twelve positions admit `entschleisen`
+under the lower grid. Reading `entschliesen` with modern
+letter order and one s would conflict at positions eight
+and nine. Both outlines are clear in frame 4. The first
+is a bare box for e, and the second is a lower-right
+corner for i. In the native crop x=1372–1506,
 y=1089–1127, the final arch has a distinct mark
 between its uprights. The arch near the start has
 darker ink attached to its top bar and no similarly
