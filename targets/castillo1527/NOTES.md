@@ -2822,3 +2822,46 @@ for text in ("llaman León e Granada", "llaman León y Granada",
              "llaman León e Nueva Granada", "llaman Granada e León"):
     print(text, distance(pattern, normalize(text.replace(" ", ""))))
 ~~~
+
+### Consequences of merging the two short-stem signs
+
+With *pobló*, the town list and the second office title
+withheld, the remaining accepted words give `po?lo`,
+`l?on`, `?ranada` and `?obrnador`. The unresolved signs
+at 462 and 488 each occur once under their current labels.
+If the ordinary stem and short stem are merged, as in the
+independent visual transcription, the proposed readings
+*pobló* and *León* prescribe different values for that
+combined sign. Giving it **b** yields `lbon`. Giving it
+**e** yields `poelo`. Retaining separate shapes makes
+the two readings compatible, pending a better view of
+the foot of each stem.
+
+The shared sign at 492 and 550 behaves differently.
+Both *Granada* and *gobernador* prescribe **g**. That
+agreement concerns their initials. The nine positions of
+the title still leave out the **e** between b and r.
+Castillo's 26 May letter gives the settlement verb
+in his account of the same towns. This supports the
+choice of verb while leaving the disputed cipher sign
+provisional.
+[26 May letter, f. 133](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2047.pdf#page=1)
+· [Independent shape collation](verso_collation/README.md)
+
+Replay from this directory.
+
+~~~python
+from capacity_check import pattern_at, sign_evidence
+from replay import rows
+
+groups = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+omit = ((460, 464), (487, 498), (550, 558))
+words = [w for w in rows("word_alignment.tsv")
+         if all(int(w["last"]) < a or int(w["first"]) > b for a, b in omit)]
+evidence = sign_evidence(groups, words)
+for first, last in ((460, 464), (487, 490), (492, 498), (550, 558)):
+    print(pattern_at(groups, evidence, first, last))
+for pos in (462, 488, 492, 550):
+    sign = groups[pos - 1]
+    print(pos, sign, [i for i, other in enumerate(groups, 1) if sign == other])
+~~~

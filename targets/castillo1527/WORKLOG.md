@@ -107,3 +107,4 @@
 - 2026-12-12 — Withheld the opening cape and date, later Honduras and second causa together. A fixed dark4 assignment leaves at least two letter disagreements across the first cape and month, including position 57 in every case.
 - 2026-12-12 — Withheld the unit and whole price together. Both faces tie por and son by edit count at the disputed boundary. The charter sense favors por, and the literal sor remains in the replay.
 - 2026-12-12 — Checked the 20 May letter’s matching que se llaman Leon e Granada against the whole cipher span. Compared the formal Nueva Granada variant and kept the distinction between the names and the doubtful preceding noun.
+- 2026-12-12 — Tested the consequence of the independent verso reader’s stem merger. It forces a conflict between pobló and León, while the distinct shared initial in Granada and gobernador admits g in both words.
