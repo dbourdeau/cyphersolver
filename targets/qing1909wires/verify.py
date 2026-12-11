@@ -14,7 +14,7 @@ def reblock(wire):
 
 key = {r['code']:r['value'] for r in rows(root/'key.tsv')}
 assert len(key) == 218
-for id, expected in [('7143',(45,90)),('7156',(8,34)),('7157',(25,71))]:
+for id, expected in [('7143',(44,90)),('7156',(8,34)),('7157',(25,71))]:
     p = root/id
     physical = rows(p/'transcription.tsv')
     if id == '7143':

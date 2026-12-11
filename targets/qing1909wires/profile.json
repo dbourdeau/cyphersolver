@@ -130,7 +130,7 @@
     "human_role": "AI tools worked under the direction of Craig Vander Galien, who takes responsibility for the submission.",
     "models": [
       "OpenAI Codex (transcription and application of the keys)",
-      "Anthropic Claude (independent review)"
+      "Anthropic Claude (second-model review of the transcription and fragments, same toolchain)"
     ],
     "first_date": "2026-12-11",
     "last_date": "2026-12-11"
@@ -153,6 +153,12 @@
       "kind": "verification",
       "what": "Checked independent Berlin signs and compared the Paris predictions with the contemporary Ministry quotation without gaps or offset adjustment.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "transcription",
+      "what": "After review (PR #1873), re-checked 7143 body row 4, first group, on a crop at the full resolution of the edition PDF: the first two figures are 0, the third may be 3 or 8 and the last is a faint hook. Transcribed 00?? and removed from the strict count (45 to 44 of 90 for 7143). Corrected the source labels of 3883 and 7071, where the 7150 table gives a variant form.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -167,13 +173,12 @@
     "verification": [
       "key confirms",
       "matched control",
-      "contemporary decipherment",
-      "independent verification"
+      "contemporary decipherment"
     ],
     "provenance": "contributed",
-    "fraction_read": 0.4274193548387097,
+    "fraction_read": 0.41935483870967744,
     "fraction_read_method": "measured",
-    "fraction_read_source": "53 strict character positions in 124 across Shanghai and Berlin. Paris tests the codebook and format only and is excluded from that fraction.",
+    "fraction_read_source": "52 strict character positions in 124 across Shanghai (44 of 90) and Berlin (8 of 34). Paris tests the codebook and format only and is excluded from that fraction.",
     "fraction_read_unit": "tokens",
     "key_file": "key.tsv",
     "texts": [
@@ -185,15 +190,7 @@
         "transcription": "7143/transcription.tsv",
         "decryption": "7143/decryption.tsv",
         "reading": "7143/reading_zh.md",
-        "translation": "7143/translation_en.md",
-        "reading_review": {
-          "grade": "B",
-          "by": "OpenAI Codex (edition review)",
-          "reader_kind": "model",
-          "independent": false,
-          "date": "2026-12-11",
-          "note": "The keyed fragments and their glosses agree. Each gap keeps its character count. Claude separately checked the original transcription and fragments."
-        }
+        "translation": "7143/translation_en.md"
       },
       {
         "doc": "7156",
@@ -203,15 +200,7 @@
         "transcription": "7156/transcription.tsv",
         "decryption": "7156/decryption.tsv",
         "reading": "7156/reading_zh.md",
-        "translation": "7156/translation_en.md",
-        "reading_review": {
-          "grade": "B",
-          "by": "OpenAI Codex (edition review)",
-          "reader_kind": "model",
-          "independent": false,
-          "date": "2026-12-11",
-          "note": "The keyed fragments and their glosses agree. Each gap keeps its character count. Claude separately checked the original transcription and fragments."
-        }
+        "translation": "7156/translation_en.md"
       },
       {
         "doc": "7157",
@@ -257,9 +246,14 @@
     ],
     "gaps": [
       {
-        "item": "Unknown Hong entries on the three wires",
-        "blocker": "no-key-material",
-        "detail": "Published dictionaries assign no strict value to these groups."
+        "item": "Body groups with no value in the applied Hong table",
+        "blocker": "open-codes",
+        "detail": "The table was rebuilt from decodes and clear letters filed next to Hong telegrams in this edition; the same volumes hold more. Checked here: each telegram's docket and ministry reply, Duanfang's account (vol. 7, item 121), the Agriculture Ministry's quotation and follow-up (vol. 9, pp. 5221-5222), the Commission minutes. Next step: align the other decodes and clear letters filed with Hong telegrams in vols. 7 and 9 and apply the extended table."
+      },
+      {
+        "item": "Shanghai 7143, body row 4, first group (00??)",
+        "blocker": "illegible",
+        "detail": "Third figure 3 or 8, last figure faint on the edition's facsimile; read 0003 before, now a hole outside the strict count."
       },
       {
         "item": "Disputed digits on the Berlin form",
