@@ -26,7 +26,12 @@ imply that every word in those areas has been transcribed.
   gives `{cmw}a{is}ser` if the faint dots are not supplied.
   The phrase supports *wasser* (“by water”). Compare the first
   letter with the two-dot form of the lower grid's └ in C 667
-  frame 55.
+  frame 55. In the native crop (x=1650–1860, y=997–1045),
+  the corner has one dark interior projection next to a
+  thicker stretch of the foot. The two points for w cannot
+  be separated reliably. This six-sign run is the one
+  immediately after *zu*. The five-sign run for probable
+  *leibs* is on the following line before *gefahr*.
 - The sign at about (1835,1024) has two descending arches and
   a loop below its stem. C 667 frame 51, right page below the
   month list, gives that form as *Winter*. A second sign farther
