@@ -89,3 +89,22 @@ The first command decodes 15 selected spans with the frozen key and verifies eve
 OpenAI Codex (GPT-6) carried out this second reading. Separate model readers received one original photograph apiece and the vowel convention before seeing the earlier decipherment or the historical summaries. A third reader compared the signed neighbor and archive records. The first reader then rechecked the disputed Low Countries and closing groups against the filed transcription. No human palaeographic review is recorded.
 
 The thesis identifies B21 and B22 as undeciphered. Its chapter 4.2 gives the key for 24873. No prior full Italian decipherment of either target frame has been located in this check. [Vlnas, chapter 4.2 and appendix list](https://theses.cz/id/p3p2kb/STAG89021.pdf)
+
+### Repaired words in the current full-frame editions
+
+The replay counts a word as repaired when its marked sign-table
+entry has braces. This includes suppressing an unread stroke
+that may be a null. Square brackets in the continuous readings
+also cover contextual choices the key permits, such as *io*
+from `S7`, and clear abbreviations excluded from the cipher
+totals. The two kinds of markup therefore measure different
+things.
+
+| Frame | Editorial words with explicit sign repairs |
+| --- | --- |
+| 24874 | L03 *Alteza*, *Serenissima*; L04 *la*; L05 *che*; L06 *essibisce*; L12 *avertimenti*; L14 *aspeta* |
+| 24876 | L01 *vengono*; L02 *et*; L04 *conforme*; L06 *in*, *particolare*; L07 *tutti*; L08 *modi* |
+
+From this directory, `rg -n '\{' frame-*.tsv` shows the
+underlying marks. After replaying each frame, compare its
+standard output with the corresponding `decryption-*.txt`.
