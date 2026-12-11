@@ -331,3 +331,7 @@ record on Jarada's role in equipping fleet escorts.
 Cross-identified the 1527 San Antón freight-and-passage receipt as
 Millares Carlo and Mantecón I, no. 695. Added its parallel foliation and
 distinguished the combined charge from an itemized passenger fare.
+
+Allowed each adjacent pair of treynta to use one cipher group in turn.
+The strongest alignments still conflict at both ends of the tens word
+on keys built separately from the recto and verso.

@@ -8845,3 +8845,45 @@ without connecting him to the Honduras crossing. The
 fare and carrying capacity still lack a matching shipping
 record.
 [PARES, Indiferente 1963, L. 9, ff. 1v–2](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/315299)
+
+### Could a two-letter sign accommodate the longer thirty?
+
+The printed account gives thirty, and Castillo's 20 May
+letter uses the seven-letter form *treynta*. Try each
+adjacent letter pair in that form as a single cipher
+position. This differs from deleting a plaintext letter.
+Give the candidate the benefit of allowing a known
+one-letter value to match either member of the pair.
+
+| Training face | Six-sign mask | Conflicts for veynte | Fewest conflicts for treynta with one pair |
+| --- | --- | ---: | ---: |
+| Recto | `ueinte` | 0 | 2 |
+| Verso | `uei?te` | 0 | 2 |
+
+On both faces the best pairings are **tr** at 216 and
+**re** at 217. Both conflict with **u** at 216 and
+**e** at 221. The spelling *treinta* gives identical
+results because the working normalization folds **y**
+to **i**. A single two-letter expansion cannot reconcile
+the cipher with the amount in the printed account under
+the rest of the working key.
+
+~~~python
+from capacity_check import normalize, pattern_at, sign_evidence
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+for face in ("179r", "179v"):
+    source = [w for w in rows("word_alignment.tsv")
+              if w["from"].startswith(face) and w["to"].startswith(face)
+              and all(int(w["last"]) < a or int(w["first"]) > b
+                      for a, b in ((137, 158), (179, 231)))]
+    mask, _ = pattern_at(signs, sign_evidence(signs, source), 216, 221)
+    print(face, mask)
+    letters = normalize("treynta")
+    for i in range(len(mask)):
+        chunks = [*letters[:i], letters[i:i+2], *letters[i+2:]]
+        conflicts = [j for j, (value, chunk) in enumerate(zip(mask, chunks, strict=True), 216)
+                     if value != "?" and value not in chunk]
+        print(216 + i, chunks[i], conflicts)
+~~~
