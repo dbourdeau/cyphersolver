@@ -204,9 +204,13 @@ the t spelling. Both candidate spellings support the same sense.
 
 The preceding ten-sign run (frame 4 x=1700–1805, y=928–965)
 fits *betrangten*, modern *bedrängten*, with the adjective
-agreeing with *dieser*. The outlines match the candidate,
-but the replay withholds the dots throughout this run.
-It is covered in frame 3. The whole phrase may mean “in
+agreeing with *dieser*. The seventh cell has a top
+bar and right upright, with no distinct interior dot
+in the native frame. That is compatible with bare g
+in *-ngt-*. The eighth cell has the top-left outline
+required for t, but the two expected points cannot be
+separated. The replay withholds the dots throughout
+this run. The loose sheet covers it in frame 3. The whole phrase may mean “in
 these difficult circumstances”. A 1594 Reichstag document
 has *hochbetrangte* with a manuscript variant *bedrangte*.
 [Reichstagsakten, 1594, no. 290](https://reichstagsakten.de/text.php?doc=rta1594dok290)
