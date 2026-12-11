@@ -9676,3 +9676,44 @@ citation above. Neither catalogue gives a new freight
 figure.
 [Otte inventory, FDEO 18 no. 6, PDF p. 126](https://centrodeestudiosandaluces.es/datos/factoriaideas/ifo9_09.pdf#page=126)
 · [Centro de Estudios Andaluces, Fondo Otte](https://www.fundacioncentra.eu/documentacion/cat/fondo-otte)
+
+### Independent word types for the two founder spellings
+
+With both surname spans withheld, the sign at position
+474 gives *o* in six distinct read word types on the
+recto (*nos*, *Truxillo*, *peligro*, *oro*, *tomamos*,
+*navío*) and in *cavallo* on the verso. The sign at
+600 gives *e* in twelve recto word types and six verso
+types. Two types, *de* and *que*, occur on both faces.
+Both initials use the same sign, independently read
+as *h* in recto *harto* and *hallar*.
+
+Thus either face supports the difference between
+literal *hernandos* and *hernandes* at the penultimate
+letter, even after excluding both names. Retain
+*Hernandes* as a contextual identification at the
+first occurrence. The cipher's two spellings alone
+cannot establish whether the writer intended the
+variation.
+
+From this directory, replay with:
+
+~~~python
+from capacity_check import normalize
+from replay import rows
+
+signs = [s for r in rows("decipherment.tsv") for s in r["reviewed_groups"].split()]
+for pos in (467, 474, 593, 600):
+    for face in ("179r", "179v"):
+        types = set()
+        for word in rows("word_alignment.tsv"):
+            a, b = int(word["first"]), int(word["last"])
+            if word["status"] != "read" or not word["from"].startswith(face):
+                continue
+            if 467 <= a <= 475 or 593 <= a <= 601:
+                continue
+            letters = normalize(word["reading"])
+            types.update((letters[q-a], letters) for q in range(a, b+1)
+                         if signs[q-1] == signs[pos-1])
+        print(pos, face, sorted(types))
+~~~
