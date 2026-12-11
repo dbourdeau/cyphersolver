@@ -1,8 +1,9 @@
 # Charles XII (Bender) to Magnus Stenbock, 18 June 1712: a Swedish chancery nomenclator with period glosses, checked against the field chancery's register (Riksarkivet A0040373, A0039152)
 
 Status: in progress (key rebuilt from the period glosses by the contributor and replayed here; the letter of 18 June 1712
-found to run over 237, 238 and 239 with P.S. 241, and counted against the registry copy: 128 read of 219 cipher words,
-58.4%, with the key rebuilt here from corpus D; under the 80% tier, so not written up)
+found to run over 237, 238 and 239 with P.S. 241, and counted against the registry copy: 128 read of 219 cipher words
+(58.4%) with the key rebuilt here from corpus D; after the sibling keys K1710 and the 1714 Stenbock key were applied where
+the register confirms them, 188 read of 220 (85.5%); under the read bar, with workable gaps, so not written up)
 
 Stockholm, Riksarkivet, Ericsbergsarkivet, *Svenska kungliga autografer, kronologiskt*, SE/RA/720266/01/Vol. 282-302/292
 (IIIF `https://lbiiif.riksarkivet.se/arkis!A0040373/manifest`, 398 images), images 216-250: cipher letters of Charles XII,
@@ -46,7 +47,9 @@ cannot be rebuilt); his register transcription (not in the deposit; the register
   page cut at the edge; 239 shows the right page whole and only the row ends of the left page. 238 left page rows 1-16
   run on into 239 right page rows 1-14 ("... ytterligare / på det högsta ..."). His "238-239" decode joins the two images
   and so gives most of the text twice (his 470 groups); the sheet has 158 groups on the left page and 172 on the right; with 237 (66) and the P.S. 241 (82) the letter has 478 groups (475 numbers and 3 letter codes GG; `docs/_check_profile.py --measure --digits --drop-first` on `transcription_letter.txt` gives 477 with the two figures of the clear date).
-  The copies 243-244 were not opened; they may be the same case.
+  **243 and 244 are the same case** (opened at 1200 px, 11 Dec 2026): a second copy of the letter on one sheet, with other
+  line breaks; 243 shows its left page whole and the right page cut, 244 the right page whole and the left row ends. His
+  "243-244 (kopia)" decode (483 groups) joins them in the same way and repeats the text.
 - **237 is the first page of the same letter.** It opens in clear with the King's titles ("Carl med Gudz nåde ...
   Tro Man, Wår Rådh, H: grefwe och General") and its cipher decodes to the register's first sentence ("dt är [48]ss mel-t
   [48]-ki-e-r-t at för-vi-m-ma at med des anbefallte transporten så lång [samt] hie-gå-r" against the register's "Det är
@@ -68,7 +71,21 @@ cannot be rebuilt); his register transcription (not in the deposit; the register
   (`targets/stenbock1714`): 66 shared word codes, 33 agree. Where they differ, the siblings give the register's word in
   many places where the glosses do not: 615 *hwar* (both), 652 *kom*, 587 *hafwa*, 997 *till*, 478 *den*, 1008 *tro*
   (K1710), 621 *ifrån* and 617 *hwilken* ("härifrån, hwilken"), 732 *mycket*, 707 *mera*, 334 *allenast* (1714). One family of chancery nomenclators with
-  shared word codes; not applied to the count yet.
+  shared word codes.
+- **Sibling pass** (11 Dec 2026, `count_letter.tsv`, `key_sibling_values.tsv`): every hole of the count was looked up in
+  K1710 and in the 1714 Stenbock key. A hole became read when a sibling value, with the gloss values of the other groups,
+  gives the register's word; a sibling value the register does not confirm left it a hole (488 *dess* for *doch*, 284
+  *rat* in *landstigningen*, 1062-274-221 *ytte-lig-?* for *ytterligare*). 38 sibling values were used, each with its
+  source in the note of its word. Three calls were kept as holes on purpose: 587 *hafwa* where the register has *hafwen*
+  (twice; the code may stand for the stem, but the ending differs) and 732 *mycket* followed by 59 *t* (twice; an EM value
+  of the 1714 key that would give *mycket-t*). 617 *hwilken*, which the first count had folded into *härifrån*, is now
+  counted as its own word, so the letter has 220 cipher words, not 219. **Recount: 188 read of 220 cipher words
+  (85.5%), 32 holes** (237: 23 of 29; 238 left: 62 of 72; 239 right: 68 of 76; 241: 35 of 43). The 32 holes are: unvalued
+  in every key, 493 (*utdragas*, *uppdraga*, *draga*; the register points to *drag*), 884 (*försäkringar*, *försäkrade*),
+  922 (*skyndesamma* twice), 919 (*skiedt*, *skier*), 543 (*flijt*), 235 (*befordran*), 678 1029 (*likwäl*), 431
+  (*recommenderat*), 456 (*Conservation*), 330 (*alfwar*), 1062-274-221 (*ytterligare*), 346 (*angående*), 954-284
+  (*landstigningen*), 451 (*conjungerade*), 488 (*doch*), 272, 183, 2031-14-27; spelled otherwise in every key, *giorde*
+  (53 *s*), *bäst* (no *b*), *länder* (666 31 *land-a*), *nåd* (32 *ä*), *wåhr(as)*; and the four calls above.
 
 ## Prior art
 
@@ -84,11 +101,12 @@ cannot be rebuilt); his register transcription (not in the deposit; the register
 
 ## Remaining gaps
 
-- the letter of 18 June 1712: 91 of 219 cipher words are holes with the gloss key - blocker: workable; apply the sibling
-  keys K1710 and the 1714 Stenbock key, then value the rest from the register (key recovered from external plaintext),
-  and test on another unglossed letter (230, 222)
-- the other unglossed pieces (230, 222, 228 P.S.) and the copies 242, 243-244, 246 not decoded or compared here -
-  blocker: workable
+- the letter of 18 June 1712: 32 of 220 cipher words are holes after the sibling pass (codes 493, 884, 922, 919, 543, 235,
+  678, 1029, 431, 456, 330, 1062, 274, 221, 346, 954, 284, 451, 488, 272, 183, 2031-14-27; five words spelled otherwise by
+  every key; four calls on 587 and 732) - blocker: workable; value these codes from the register (key recovered from
+  external plaintext) and test the values on another unglossed letter (230, 222) or on the copy 243-244
+- the other unglossed pieces (230, 222, 228 P.S.) and the copies 242, 243-244 (one sheet photographed twice, like
+  238-239), 246 not decoded or compared word by word here - blocker: workable
 - the glossed letters (216-228, 231-236, 247-250): period decipherments, not counted or transcribed against the key here -
   blocker: workable
 - the register's other letters to Stenbock (23 February, A0039152 127-130; 7 March, 166-167) not compared with their
@@ -99,12 +117,14 @@ cannot be rebuilt); his register transcription (not in the deposit; the register
 
 ## Escalation
 
-- [x] siblings: 237 found to be the first page of the letter; 238/239 found to be one sheet photographed twice; copies
-  242, 243-244, 246 not opened.
+- [x] siblings: 237 found to be the first page of the letter; 238/239 and 243/244 found to be one sheet each photographed
+  twice; copies 242 and 246 not opened.
 - [x] clear-pages: the register copy (A0039152 341-342) read here and used for the count.
-- [x] known-keys: compared with K1710 (stade1710) and the 1714 Stenbock key (stenbock1714); not yet applied.
+- [x] known-keys: K1710 (stade1710) and the 1714 Stenbock key (stenbock1714) applied where the register confirms them:
+  128 to 188 read of 220 cipher words (`key_sibling_values.tsv`).
 - [ ] print: not searched.
-- [ ] key-rebuild: sibling and register values not yet applied.
+- [ ] key-rebuild: values from the register for the codes no key gives not yet made (they would need a test on another
+  letter).
 - [ ] retry: after the key rebuild.
 
 ## Transcription doubts
@@ -116,8 +136,9 @@ cannot be rebuilt); his register transcription (not in the deposit; the register
 - 239 left-page row ends `8?`, `2?`, `7?`, `5?` and 238 row ends `139?`, `587?`, `120?`, `6?`, `179?`, `1?`, `7?`, `39?`,
   `531?`, `149?` - read: from the other image of the same sheet (238 for the left page, 239 for the right); checked: decode;
   in the merged transcription the left page is taken from 238 and the right page from 239, where these groups are whole
-- 238 left row 3 `652 144 52` - read: 652 144 52 (238); checked: image 239 at 1600 px shows the row end as "144.32" or
-  "144.52"; decode (*kommer* wants 52 *r*); not settled on the image
+- 238 left row 3 `652 144 52` - read: 652 144 52; checked: image (A0040373_00238, crop at full resolution, 11 Dec 2026:
+  the 5 has the flat top of the 5 in 652, unlike the curled 3 of 32 in row 2), decode (*kommer* wants 52 *r*), independent
+  transcription (the second copy, 243 row 3, also has 652.144.52); settled as 52
 - the other doubtful groups of corpus D (his `?` marks) - none checked here
 
 ## Credits
@@ -125,5 +146,5 @@ cannot be rebuilt); his register transcription (not in the deposit; the register
 Viktor Kvant (Precatio), with AI agents: transcription (two readers and adjudication), the key from the period glosses,
 the held-out test, the blind decode, and the finding of the register copy with the *Tarlou*/*Tessin* variant. The replay,
 the key rebuilt from corpus D, the reading of the register, the finding that 237 opens the letter and that 238 and 239
-are one sheet, the word count and the sibling-key comparison were made here (Claude, AI agent, for the maintainer,
+are one sheet (and 243 and 244), the word count, the sibling-key comparison and the sibling pass were made here (Claude, AI agent, for the maintainer,
 11 Dec 2026).
