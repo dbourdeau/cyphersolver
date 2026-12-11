@@ -3,8 +3,11 @@ import csv
 import json
 import re
 from collections import Counter, defaultdict
+from itertools import groupby
 from pathlib import Path
 from statistics import median
+
+from check_candidates import read_strokes
 
 HERE = Path(__file__).resolve().parent
 SIZE = 250
@@ -91,6 +94,24 @@ def dorffler_examples():
         print("  Most frequent pairs:", pairs.most_common(5))
 
 
+def summarize_null_runs(documents):
+    key = json.loads((HERE.parent / "balbases1677" / "key.json").read_text())
+    strokes = read_strokes()
+    # Treat the two crops as separate stretches. The omitted middle of the
+    # folio cannot establish adjacency between the crops.
+    opening = [mark for line in range(1, 7) for mark in strokes[line]]
+    closing = strokes[20]
+    for label, marks in (("opening", opening), ("closing", closing)):
+        longest = max(len(list(run)) for crossed, run in groupby(marks) if crossed == "x")
+        print(f"Prague {label}: {marks.count('x')}/{len(marks)} crossed; longest run {longest}")
+    for name, groups in documents.items():
+        longest = max((len(list(run)) for null, run in groupby(
+            groups, key=lambda group: key.get(group) == ""
+        ) if null), default=0)
+        count = sum(key.get(group) == "" for group in groups)
+        print(f"Balbases {name}: {count}/{len(groups)} listed nulls; longest run {longest}")
+
+
 def main():
     source = HERE / "transcription.txt"
     leopold = [group for line in source.read_text().splitlines() if line[:1].isdigit()
@@ -104,6 +125,7 @@ def main():
     }
     summarize("Balbases", list(balbases.values()))
     balbases_examples(balbases)
+    summarize_null_runs(balbases)
 
     passages = defaultdict(list)
     charles = HERE.parent / "charles1677" / "transcription_charles1677.tsv"

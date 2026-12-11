@@ -269,3 +269,23 @@ Run `python targets/leopold1680/compare_period_samples.py` from the
 repository root. The Dörffler counts join consecutive cipher
 lines and break at clear passages, clipped groups and page
 separators. [Dörffler correspondence and key](../dorffler1682/NOTES.md)
+
+### Treating the crossed groups as nulls
+
+On the opening crop, 62 of 68 groups have a visible crossing.
+Taking every crossing as a null would leave four unmarked
+groups and two uncertain groups, with a run of 36 consecutive
+groups omitted across line wraps. In the 14 Balbases letters,
+the share of groups explicitly listed as null in the key
+ranges from 27/1216 to 27/354. The longest run of listed nulls
+is four. Unassigned groups interrupt runs in this comparison.
+
+This is a comparison with one reconstructed contemporary key.
+It makes the all-crossed-null interpretation a poor fit to that
+example. The Vienna R1686 rule specifies a line below a group
+for a null. The Prague marks visibly cross the digits. The
+comparison leaves the meaning of those crossings open.
+
+Run `python targets/leopold1680/compare_period_samples.py`.
+[Balbases validation table](../balbases1677/validation.tsv) ·
+[Vienna instructions, pp. 422–423](https://uu.diva-portal.org/smash/get/diva2%3A1997149/FULLTEXT01.pdf#page=8)
