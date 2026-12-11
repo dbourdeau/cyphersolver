@@ -241,3 +241,5 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 2026-12-12 — Compared the unresolved-sign skip at v15.8 with 2,000 fixed-gap shuffles at each of three block sizes. Comparable four-sign matches occur in 10, 28 and 130 trials.
 
 - 2026-12-12 — Ran the one-skip comparison on the keyed letter 734. Four-sign matches can be produced by skipping one known null or eight ordinary letter positions.
+
+- 2026-12-12 — Replayed the one-skip control on decoded values in letter 734. The key reveals a seven-letter repeat interrupted by a known null and a separate seven-letter match obtained by skipping an ordinary letter.

@@ -969,3 +969,50 @@ for width in range(3, 8):
                     hits[i + k].add(j)
     print(width, Counter(rows[i]["status"] for i in hits))
 ~~~
+
+### What the same test finds after applying the 734 key
+
+Repeat the internal-skip search in document 734
+using decoded values. First keep nulls as
+`<NULL>` tokens. Then remove them. Count unique
+skipped positions as in the sign-level comparison.
+
+| Remaining width | Key applied, nulls retained | Key applied, nulls removed |
+| --- | --- | --- |
+| 3 | 39 letters, 5 nulls | 42 letters |
+| 4 | 13 letters, 4 nulls | 14 letters |
+| 5 | 3 letters, 2 nulls | 6 letters |
+| 6 | 2 nulls | 1 letter |
+| 7 | 1 null | 1 letter |
+
+At 07.14 the recorded null interrupts `omesser`,
+which is continuous at 08.2 onward after decoding.
+The seven-letter match appears under the key even
+though there is no seven-sign omission match.
+After removing all known nulls, skipping the
+ordinary **d** at 07.9 also produces a
+seven-letter match with the start of line 8.
+The control illustrates how homophones can hide
+repeats at sign level and how genuine letters can
+still produce omission matches at value level.
+It leaves the function of v15.8 open.
+
+~~~python
+import csv
+from collections import defaultdict,Counter
+from pathlib import Path
+with Path('../medici1521/decryption-tokens.tsv').open() as h:
+ rows=list(csv.DictReader(h,delimiter='\t'))
+for stream, field in ((rows,'sign'),(rows,'value'),([r for r in rows if r['status']!='null'],'value')):
+ print(field,len(stream))
+ for n in range(3,8):
+  exact=defaultdict(list)
+  for i in range(len(stream)-n+1):
+   exact[tuple(r[field] for r in stream[i:i+n])].append(i)
+  hits=set()
+  for i in range(len(stream)-n):
+   f=tuple(r[field] for r in stream[i:i+n+1])
+   for k in range(1,n):
+    if any(j+n<=i or j>=i+n+1 for j in exact.get(f[:k]+f[k+1:],())):hits.add(i+k)
+  print(n,Counter(stream[i]['status'] for i in hits))
+~~~
