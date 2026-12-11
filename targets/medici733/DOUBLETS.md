@@ -262,3 +262,45 @@ Recreate the aligned crops with
 `python inspect_signs.py /path/to/scans r22-gaps.png r22.19 r22.21 r3.5 r7.29 r10.7 r22.8`.
 [Recto](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134185)
 · [Verso](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134186)
+
+### A recurring middle sign when the outer marks vary
+
+In the current coordinate export, the seven three-sign
+windows with identical full forms at their ends still
+have six different classified middle forms. If only
+the outer bases have to agree, there are twenty windows,
+sixteen with a classified middle. In two of these,
+v3.10–12 and v7.21–23, the same squared loop with a
+descending slant occurs between two right-terminal bars.
+Their first bar includes the same underline. The last
+bar carries a seven in the first window and two dots
+above in the second. Aligned crops show the squarish
+loop and projecting slant in both middles. The apparent
+upper dash at v7.22 coincides with a stronger stroke
+on the reverse.
+
+That gives a second three-sign context for the loop
+with a different closing mark. It would represent a
+double interrupted by a silent sign only if the two
+bars in each window have the same plaintext value and
+the loop has none. The graphic repetition alone supplies
+neither assignment.
+[Verso scan](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134186)
+
+Recreate the paired crops with
+`python inspect_signs.py /path/to/scans square-centers.png v3.10 v3.11 v3.12 v7.21 v7.22 v7.23`.
+
+~~~python
+from collections import Counter
+from last_line import transcription
+
+rows = list(transcription())
+for field in (5, 6):
+    matches = [(a, b, c) for a, b, c in zip(rows, rows[1:], rows[2:])
+               if a[:2] == c[:2] and a[field] == c[field] != "?"]
+    middles = Counter(b[5] for a, b, c in matches)
+    print(field, len(matches), middles)
+    for a, b, c in matches:
+        if b[5] == "v2.21":
+            print(a[2], b[2], c[2], a[7], c[7])
+~~~
