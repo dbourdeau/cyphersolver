@@ -621,8 +621,16 @@ x=1661–1670, y=1510–1519) has three dark marks
 in a rough triangle. A continuous top and upright
 for the earlier proposed closing bracket are
 indistinct. The replay uses `[?]` for this unresolved
-shape. The word division, predicate, and reading
-of the hand after *es* remain provisional.
+shape. The three marks sit upper-left, middle-right,
+and lower-left, although the lower mark is offset
+toward the center. Compare the three-dot *die* in
+C 667 frame 55, left leaf (x=346–359, y=481–499).
+It has two dots vertically aligned on the left and
+one on the right. The *das* in the next row reverses
+the arrangement. The manuscript cluster is compatible
+with *die*, but the offset and the unresolved text on
+either side leave its role open. The replay leaves that
+possible whole-word sign outside the alphabetic reading.
 
 ## Necessities in the opening
 
