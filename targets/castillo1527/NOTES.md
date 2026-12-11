@@ -1450,3 +1450,44 @@ for freight in ("porfle_ehastaque", "porflei_ehastaque"):
         }
         print(freight, unit, 1 + sum(v > scores["t"] for v in scores.values()))
 ~~~
+
+### Search for the complete date using each face separately
+
+Hold out positions 60–73 and the second *causa*. Scan
+every starting position on the folio for *en [day] de
+[month]*, using only accepted words on one face to
+supply the letters.
+
+| Evidence | Pattern at 60–73 | Exact fits anywhere in the folio |
+| --- | --- | --- |
+| Recto | `?n?in?odemar?o` | 5 March, starting at 60 |
+| Verso | `?n?in?odema??o` | 5 March and 5 May, both starting at 60 |
+
+The separately aligned month comparison on the verso
+prefers March. The search without word boundaries also
+admits May at the same start, since the shorter month
+name can end one sign earlier. The attested 20 March
+appearance at Trujillo excludes May for the preceding
+arrival at the cape. This check supports the location
+and day independently on both faces. It does not establish
+the disputed month consonant or date the arrival from
+an external record.
+[Trujillo record](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=13)
+
+From the target directory:
+
+~~~python
+from calendar_check import check_whole_clause
+from replay import rows
+
+groups = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+outside = [
+    w for w in rows("word_alignment.tsv") if
+    (int(w["last"]) < 60 or int(w["first"]) > 73) and int(w["first"]) != 575
+]
+for face in ("179r", "179v"):
+    print(face)
+    check_whole_clause(groups, [
+        w for w in outside if w["from"].startswith(face) and w["to"].startswith(face)
+    ])
+~~~
