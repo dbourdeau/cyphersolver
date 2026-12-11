@@ -472,3 +472,16 @@ for *meine gegenwert bey dieser betrangten gelegentheit*,
 giving “my presence in these difficult circumstances was
 deemed necessary”. The writing between *landtagen* and
 *meine* is still uncertain.
+
+## The danger of the winter crossing
+
+After the probable invasion clause, clear *auch in allen
+fall die* introduces the cipher word *reise*. The manuscript
+then has clear *zu*, probable *wasser*, probable clear
+*beym*, and the *Winter* sign. Clear *mit augenschein-* at
+the right end of that line continues as *licher* at the
+left of the next. Compare frame 4 x=1853–1950, y=1017–1043
+with x=1303–1360, y=1020–1046. This is consistent with
+*mit augenscheinlicher … leibs gefahr*, “with evident
+danger to life or limb”. The intervening handwriting and
+the continuation of the sentence remain partly open.
