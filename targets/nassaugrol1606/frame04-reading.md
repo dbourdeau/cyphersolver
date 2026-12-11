@@ -635,3 +635,16 @@ above looks like *an*, so *an kommen* (“arrive”)
 is possible across the break. The points in the
 first four cells and the sentence's subject remain
 uncertain.
+
+One line below *kommen*, clear *zu* precedes nine
+cipher cells (frame 4 x=1316–1401, y=1405–1428).
+They fit *marchiren* (“march”) if the fourth is a
+bare lower-left corner for c. Its basal stroke is
+blurred on both sides of the short upright, so that
+shape is provisional. The rest of the run is
+consistent with *mar-* and *-hiren*. The military
+vocabulary in C 667 frame 47 also uses *marchiren*
+as a label, there for a whole-word sign. The
+postscript's subject and destination remain open.
+
+[Military vocabulary, C 667 frame 47](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=5511806&selectId=5860800)
