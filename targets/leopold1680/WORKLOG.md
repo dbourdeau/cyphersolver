@@ -21,3 +21,4 @@
 - 2026-12-12 repeat alignment: checked the six pair starts against both fixed two-group alignments and compared the contexts of the only repeated certain triple.
 - 2026-12-12 parallel letters: located three Leopold-to-Charles II letters from 1679, 1683 and 1686. Verified that a similar printed Spanish opening in a separate letter to Valero is translated from Latin. No opening crib accepted.
 - 2026-12-12 key comparison: tested Carpio's plain and crossed number tables. The stroke convention has a concrete period parallel, but the published table covers at most 102 certain Prague groups.
+- 2026-12-12 historical controls: compared exact repeat counts in same-length Balbases and Charles XI windows. Three Balbases letters reach or exceed the six-repeat count.

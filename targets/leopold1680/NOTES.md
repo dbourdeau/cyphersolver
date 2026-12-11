@@ -188,3 +188,33 @@ distinct recurring fragments but no exact recurring run of
 four or more certain groups. This limits the amount of
 unchanged material a candidate key can use as a repeated
 phrase. Run `python targets/leopold1680/check_pairs.py`.
+
+## 12 Dec 2026 — repeated groups in contemporary comparison letters
+
+Run `python targets/leopold1680/compare_period_samples.py`.
+It compares 250 written groups at a time. Uncertain groups
+occupy a position but do not contribute to a count of
+certain values, pairs or triples. The Balbases windows stay
+within a letter's transcribed cipher stream, and the Charles
+XI windows stay within a continuous cipher passage. The
+numbers in each column give the minimum and maximum across
+the overlapping windows.
+
+| Cipher | Overlapping windows | Distinct certain groups | Largest count of any pair | Largest count of any triple |
+| --- | ---: | ---: | ---: | ---: |
+| Leopold, Prague 1680 | 1 | 81 | 6 | 2 |
+| Balbases–Fuenmayor, Spanish, 1677–78 | 4,767 across 13 letters | 65–105 | 2–7 | 1–3 |
+| Charles XI, Latin, 1677 | 68 in one passage | 112–120 | 4–5 | 2 |
+
+The mixed-sign Balbases syllabic cipher has a pair occurring
+six or more times in **314 windows across three letters**.
+Leopold's repetition is exceptional under a shuffle of his
+own groups, but it is within the range of exact repetition
+in that historical comparison. The windows overlap, and
+the two samples differ in key, language or document type.
+These counts demonstrate that such a repeat can occur in
+period diplomatic cipher. They leave open whether **62 39**
+is a word, a recurrent sequence of syllables or a different
+cipher function.
+[Balbases cipher](../balbases1677/NOTES.md)
+· [Charles XI full power](../charles1677/NOTES.md)
