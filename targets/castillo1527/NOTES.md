@@ -977,3 +977,16 @@ for source in (recto, verso):
     for first, last in ((431, 437), (533, 539)):
         print(pattern_at(signs, evidence, first, last))
 ~~~
+
+The plate provides a direct check on the disputed initial.
+In the 530-by-735-pixel image, the opening 24 of `suebios`
+is near x=360–385, y=114–127 and the closing 24 is near
+x=75–103, y=147–163. Both have an extended upper stroke
+turning into an angular junction with a descending stroke.
+The opening 35 of the later *pueblos* (around x=291–306,
+y=260–274) instead has two rounded lobes. The later
+word ends with `chi`, so its initial and final signs
+are distinct. The shapes on the first word support keeping
+both 24s in the transcription and retaining *pueblos* only
+as the proposed reading.
+[Verso plate](https://journals.openedition.org/caravelle/docannexe/image/672/img-2.png)
