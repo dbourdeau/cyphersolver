@@ -1134,3 +1134,54 @@ windows and shares 40 with the *de* positions. Thus the
 window counts are driven by a few repeated phrases. Every
 qualifying Balbases omission has a plaintext value in the
 reconstructed key.
+
+### Two omissions or one adjacent swap
+
+Compare disjoint spans of certain groups across written line
+ends. Allow the five retained groups to include the first
+and last group of each span. At five versus six groups,
+the only match is still the L18 alignment. At five versus
+seven or six versus six, there are no matches. Thus allowing
+a second internal omission does not reveal another five-group
+repeat. Swapping a single pair of unequal adjacent groups
+within either span produces no matches at lengths three
+through six.
+
+~~~python
+from collections import defaultdict
+from itertools import combinations
+from check_candidates import read_groups
+
+rows = read_groups()
+
+def spans(size):
+    for start in range(len(rows) - size + 1):
+        block = rows[start:start + size]
+        if not any(row[3] for row in block):
+            yield start, tuple(row[2] for row in block)
+
+for lengths in ((5, 6), (5, 7), (6, 6)):
+    occurrences = defaultdict(list)
+    for size in sorted(set(lengths)):
+        for start, span in spans(size):
+            for omitted in combinations(range(1, size - 1), size - 5):
+                retained = tuple(value for i, value in enumerate(span) if i not in omitted)
+                occurrences[retained].append((start, size, omitted))
+    for retained, matches in occurrences.items():
+        for (i, n, a), (j, m, b) in combinations(sorted(matches), 2):
+            if i + n <= j and tuple(sorted((n, m))) == lengths:
+                print(lengths, rows[i][:2], rows[j][:2], retained, a, b)
+
+for size in range(3, 7):
+    occurrences = defaultdict(list)
+    for start, span in spans(size):
+        occurrences[span].append(start)
+    hits = set()
+    for span, starts in occurrences.items():
+        for k in range(size - 1):
+            if span[k] != span[k + 1]:
+                swapped = span[:k] + (span[k + 1], span[k]) + span[k + 2:]
+                hits.update((a, b) for a in starts for b in occurrences.get(swapped, ())
+                            if a + size <= b)
+    print(size, len(hits))
+~~~
