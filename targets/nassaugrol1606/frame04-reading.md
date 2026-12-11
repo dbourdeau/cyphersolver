@@ -753,3 +753,15 @@ different movement.
 
 [Wagenaar, pp. 219–220](https://www.dbnl.org/tekst/wage004vade09_01/wage004vade09_01_0060.php)
 · [Motley, chapter 45](https://www.dbnl.org/tekst/motl001opko10_01/motl001opko10_01_0004.php)
+
+The wording on the far right of the archduke line
+(frame 4 x=1694–1940, y=1538–1561 and frame 3
+x=1687–1940, y=1520–1546) appears to continue
+*den gleichen thun wirt, bewilliget ist*. The verb
+*bewilliget* is legible in both exposures. The final
+short word is compatible with *ist*, with its end
+near the edge of the written area. With the earlier
+*neutraliteit da und wan*, the clause likely describes
+conditional assent to neutrality if the archduke does
+the same. The earlier subject of the assent and the
+actor's exact obligations remain open.
