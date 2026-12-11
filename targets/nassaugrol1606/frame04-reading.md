@@ -399,3 +399,16 @@ than as a closed box. The third opens to the right. Frame
 3 has an overlap over the corresponding area, so it cannot
 supply a second reading of those points. The resulting
 `s{fpz}{blv}` leaves the source of the reply unresolved.
+
+One contextual expansion of those initials is *S. F. L.*,
+*Seiner Fürstlichen Liebden*, in *auß S. F. L. andtwort*.
+The open-top cell allows f without a point, and the last
+cell allows l with one point. The latter dot is uncertain,
+so the candidate remains outside the strict replay. The
+clear *E. L. L.* earlier in the same sentence establishes
+the use of an abbreviated address. The contemporary
+Augsburg text also uses *seiner Liebd.* in a reference
+to a prince. This reading would identify the reply by
+title, with the individual still uncertain.
+
+[Augsburg Religious Peace, 1555, line 1373](https://exist.ulb.tu-darmstadt.de/2/v/pa000008-0116)
