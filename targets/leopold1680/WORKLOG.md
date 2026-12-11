@@ -49,3 +49,4 @@
 - 12 December 2026. Located Borgomanero's appointment and royal correspondence in the Milan Belgioioso papers and identified the Simancas draft-dispatch series covering 1680. Neither catalogue identifies the cipher or the royal letter it acknowledges.
 - 12 December 2026. Located Buonvisi inventory extracts from Madrid on 28 February and Prague on 6 April. Distinguished the nearby 11 April imperial reply concerning Charles II of England from the target to Charles II of Spain.
 - 12 December 2026. Checked the catalogue year against Eleonora Magdalena's datelines around mid-April in 1679, 1680 and 1681 and the separately dated imperial reply to the English memorial. Prague fits 1680 in this comparison.
+- 12 December 2026. Identified Johann Wilhelm in Eleonora's Flanders rumor and sourced Farnese's subsequent appointment. Tested six related Spanish phrases. The longer matches conflict and the short zero-conflict matches also occur commonly in shuffles.

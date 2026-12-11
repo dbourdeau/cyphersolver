@@ -655,3 +655,47 @@ family cipher used by Eleonora and her brother from
 for Leopold's 1680 groups.
 [27 April letter, lines 25–30](https://kaiserin-eleonora.oeaw.ac.at/kasten_blau_45_8_0302.html)
 · [Edition's cipher description](https://kaiserin-eleonora.oeaw.ac.at/chiffre.html)
+
+## Testing the Prague rumor about the government of Flanders
+
+Eleonora's 27 April letter identifies her brother in the
+edition as **Johann Wilhelm of Pfalz-Neuburg**. She presents
+his prospective government of the Netherlands as a rumor
+with conditions attached. Sánchez García de la Cruz instead
+documents the eventual choice of **Alessandro Farnese** as
+Villahermosa's successor, with a Madrid dispatch of
+**4 June 1680** in **ASF, Mediceo del Principato 4982**
+reporting his appointment. A royal order from December
+addresses Farnese as governor-general of the *Payses Baxos*.
+These sources give two names and a contemporary spelling
+for testing different phrasings. The rumor and the
+announcement both postdate Leopold's letter, and neither
+describes what the cipher says.
+[Eleonora, lines 25–30](https://kaiserin-eleonora.oeaw.ac.at/kasten_blau_45_8_0302.html)
+· [Appointment, p. 22 n. 11](https://revistas.usal.es/dos/index.php/1576-7914/es/article/download/31401/29292/117327#page=8)
+· [Royal order catalogue, PDF p. 68](https://www.cultura.gob.es/dam/jcr%3A1ee7a662-62f6-4653-b9a7-439572b2ab2e/06.%20boletin%20impresos%20antiguos%20digitalizados%20febrero-marzo%202019.pdf#page=68)
+
+The proposed phrases below are constructed Spanish tests.
+Use the earlier whole-folio comparison, with five
+uncertain groups as fixed wildcards and 99 shuffles of
+the remaining groups. The first column of scores fixes the
+start immediately after the clear opening.
+
+| Trial phrase | Opening conflicts | Best anywhere | Tied starts | Shuffles equal or better |
+| --- | ---: | ---: | ---: | ---: |
+| *el gobierno de Flandes* | 3 | 0 | 26 | 99 |
+| *el gobierno de los Payses Baxos* | 6 | 0 | 3 | 47 |
+| *lo que toca al gobierno de los estados de Flandes* | 7 | 3 | 3 | 36 |
+| *la elección del príncipe de Neoburgo para el gobierno de Flandes* | 10 | 6 | 1 | 5 |
+| *el nombramiento del príncipe de Parma por gobernador de Flandes* | 13 | 7 | 1 | 20 |
+| *el nombramiento del príncipe de Parma por governador de los Payses Baxos* | 16 | 10 | 1 | 19 |
+
+The strongest longer trial, the Neoburgo phrase, starts
+at line 2 group 11 and still has six incompatible
+letter assignments. In 999 whole-folio shuffles it
+is matched or beaten 55 times. A separate run with
+999 independent within-line shuffles, preserving each
+line's numeral inventory, also gives 55. This phrase
+was selected from several exploratory trials, and the
+shuffle counts are for that phrase alone. There is no
+basis for entering its proposed letter values in a key.
