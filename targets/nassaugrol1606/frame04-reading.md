@@ -765,3 +765,16 @@ near the edge of the written area. With the earlier
 conditional assent to neutrality if the archduke does
 the same. The earlier subject of the assent and the
 actor's exact obligations remain open.
+
+After *und* and the two standalone signs on the next
+line, the clear word at frame 4 x=1328–1418,
+y=1549–1569 and frame 3 x=1322–1414, y=1534–1553
+may read *eingehendiget* (“handed over”). Both
+exposures show the opening *einge-* and the same
+terminal t before a comma. Several middle strokes
+are crowded. The 1604–1606 Griesbach protocols
+attest the variant *eingehenndiget*. This gives
+a plausible delivery verb, with the thing delivered
+and the recipient still open.
+
+[Griesbach protocols, 1604–1606](https://genwiki39.genealogy.net/Bad_Griesbach_im_Rottal/Landgericht_Griesbach_Briefprotokolle_1604-1606)
