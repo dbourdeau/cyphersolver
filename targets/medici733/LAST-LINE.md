@@ -42,7 +42,7 @@ Three places on folio 741 have the same pair of signs. The first sign has its up
 
 The export assigns the first three corners to the family v8.1 and leaves r13.19 open. Each of the three assigned examples is followed by the zigzag r2.3. The zigzag itself occurs 19 times and has several other predecessors. For comparison, the foot at r23.19 points left even though it also has two dots below. The corner at r8.26 has its dots at the side. These differences matter when searching for the sequence.
 
-Two further repeated shapes can now be traced. At r9.6, v9.11 and v10.4, two shallow dips sit between horizontal arms, with two upright ticks above. At r9.6 the recto ticks lie at x307–319. The apparent pair to their left is darker on the reverse. At r20.4 and v8.12 a plain curl opens left. The isolated point below r20.4 is about 13 pixels above the crown of the next line's ring, r21.5, and about 31 below the curl. The crossing at v8.19 leaves a possible third curl uncertain.
+Two further repeated shapes can now be traced. At v9.11 and v10.4, two shallow dips sit between horizontal arms, with two upright ticks above. The earlier proposed third example at r9.6 was withdrawn after the [opposite-face comparison](FOLIO-CHECK.md#the-apparent-upper-ticks-at-r96). The recto ticks at x307–319 belong to r9.7. At r20.4 and v8.12 a plain curl opens left. The isolated point below r20.4 is about 13 pixels above the crown of the next line's ring, r21.5, and about 31 below the curl. The crossing at v8.19 leaves a possible third curl uncertain.
 
 These and three assignments to existing families bring the transcription to **831 of 1,107 positions assigned to 95 repeated shapes** over 38 lines. The 276 remaining question marks include singletons and disputed readings. The pair gives a constraint for testing a proposed key. Its plaintext value is unknown. [Coordinate decisions](last-line-review.tsv)
 
@@ -81,3 +81,19 @@ for left, right in zip(rows, rows[1:]):
     if left[:2] == right[:2] and (left[5], right[5]) == ("r1.18", "r19.22"):
         print(left[2], right[2])
 ```
+
+
+### Corrected attribution of the r9.6 ticks
+
+The family ledger and coordinate export now both leave
+r9.6 unclassified. The coordinate export previously
+assigned it to v10.4 by counting the same recto ticks
+for r9.6 and its neighbor r9.7. Its other apparent
+ticks belong to v9.22 on the verso. The two clear
+verso examples of v10.4 remain in that family.
+
+Replaying `python last_line.py` gives **851 of
+1,107 positions** classified in **97** families.
+The known last-line triple and both full-form
+triples touching the loan continuation still appear
+in the coordinate search.
