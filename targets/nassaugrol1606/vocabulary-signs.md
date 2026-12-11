@@ -128,6 +128,16 @@ for a bracket giving v in the spelling *thvt*. Thus
 the second and third marks both present difficulties
 for *thut*. The group remains unassigned.
 
+The numeral grid gives useful comparisons for the unusual
+second mark. In C 667 frame 52 (x=1250–2000, y=640–1080),
+5 has a central upright but its short foot turns to one side.
+7 has a top hook, and the corner for 61 has a long right
+upright. In contrast, the postscript mark has a nearly
+horizontal foot extending on both sides of its stem in
+both exposures. None of these numeral shapes accounts for
+it. The wider crop also shows a clear gap after the fourth
+mark before handwriting resumes.
+
 ## *Ich* at the transition to the will
 
 Frame 4 x=1455–1480, y=1124–1145 shows five points
