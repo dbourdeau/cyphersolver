@@ -59,6 +59,10 @@ def main():
             pattern, counts = pattern_at(signs, evidence, start, end)
             print(f"{start}-{end}: {pattern}; other read positions per sign: {counts}")
 
+    recto_words = [w for w in alignment if w["from"].startswith("179r.")]
+    print("Town safety phrase from recto witnesses alone:")
+    outside_reading(signs, recto_words, 560, 573)
+
     if args.corpus:
         entries = re.findall(r"[^\W\d_]+", args.corpus.read_text(encoding="utf-8"))
     else:
