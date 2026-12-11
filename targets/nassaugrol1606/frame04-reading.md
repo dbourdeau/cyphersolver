@@ -528,3 +528,13 @@ a construction with *sich begeben* (“set out”) and
 *entschließen* (“resolve”). The manuscript still leaves
 open whether this is a plan, a conditional alternative,
 or a decision already taken.
+
+In the probable *testament* group the sixth cell (frame 4
+x≈1864, y≈1154) has a small single point inside the
+lower-left corner. The point is separated from the
+upright and darker basal stroke. Compare the known
+m at the start of *meine* in the opening. This supports
+m and narrows the strict replay to
+`{akt}e{is}{akt}ame{dnx}{akt}`. The t and s points
+remain less distinct, so the complete spelling is
+still provisional.
