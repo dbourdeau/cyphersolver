@@ -17355,6 +17355,86 @@
  },
  "eraso1552": {
   "writeup": "https://cyphersolver.com/eraso1552.html",
-  "skip": "Not a DECODE target: AGS Estado 1380 ff. 7-8 (PARES 3563861) and ff. 151-154 (PARES 3567239) have no DECODE record (none found in the catalogue vetting of entries 744 and 840), so there is nothing to correct or add there."
+  "skip": "Not a DECODE target: AGS Estado 1380 ff. 7-8 (PARES 3563861) and ff. 151-154 (PARES 3567239) have no DECODE record (none found in the catalogue vetting of entries 744 and 840), so there is nothing to correct or add there.",
+  "mauborgne1919": {
+   "key": {
+    "none": "no key tape or depth located: a single 5-unit AT&T/Vernam printing-telegraph stream (867 symbols); see targets/mauborgne1919/NOTES.md"
+   },
+   "cite": "NSA William F. Friedman Collection of Official Papers, FOLDER 545, REF ID A4148928 (2 pp.) and the companion letter A4148927; G. S. Vernam, U.S. Patent 1,310,719; S. M. Bellovin, CUCS-005-11. Transcription by impossiblebearclaw (PR #1844, 11 Dec 2026).",
+   "records": {},
+   "new_records": [
+    {
+     "shelfmark": "NSA, William F. Friedman Collection of Official Papers, FOLDER 545, REF ID A4148928, pp. 1-2 (41783269082231.pdf)",
+     "what": "Lt. Col. Joseph O. Mauborgne (Office of the Chief Signal Officer) to Col. George Fabyan (Riverbank Laboratories), 29 March 1919: covering letter (p. 1, clear, English) and a corrected challenge ciphertext of the Signal Corps / AT&T printing-telegraph cipher (p. 2: 20 lines of 5-character teleprinter groups, 867 symbols of the 32-symbol 5-unit Baudot alphabet, 173 groups plus closing DE), captioned 'This message furnished Colonel Fabyan for solution, 29th, March 1919'. Not read: one message with no depth under a key tape; no key tape, worksheet or plaintext found in FOLDER 545/546 (A4148929 concerns AT&T's separate June 1918 Message No. 3). Catalogue 4165 of dbourdeau/cyphersolver. No DECODE record found. Suggested as a new record, status Non-decrypted, cipher type Vernam (5-unit Baudot, additive key tape), language English, with the transcription attached.",
+     "transcription": [
+      "targets/mauborgne1919/transcription.txt"
+     ],
+     "sent": false
+    }
+   ]
+  },
+  "sophie1644": {
+   "key": {
+    "none": "no key sheet found in HStAD D 4 245/1, 141/2 or 239/1; the 1644 Hesse-Darmstadt key of cobe1644 does not fit the letter cipher"
+   },
+   "cite": "Transcription, sign inventory and key search by impossiblebearclaw (PR #1846, 11 Dec 2026), targets/sophie1644.",
+   "records": {},
+   "new_records": [
+    {
+     "shelfmark": "Darmstadt, Hessisches Staatsarchiv (HStAD), D 4 Nr. 245/1, microfilm spreads 015-027 (https://digitalisate-he.arcinsys.de/hstad/d_4/245--1/hstad_d_4_nr_245--1_015.jpg to _027.jpg; Arcinsys archivalDescriptionId 2406030)",
+     "what": "Landgravine Sophie Eleonore of Hesse-Darmstadt to her son Ludwig VI (at Gottorp), five German letters of 1649 (22 Jan, 7 Feb, 20 Feb, 22 Feb, 30 Jul) in a file of 220 letters of 1644-1670, with persons replaced by graphic signs (105 occurrences, 16 types) and 36 words in an inline letter cipher (about 145 letters). Not read; no key or decipherment found (D 4 141/2 and 239/1 searched). Catalogue 2028 of dbourdeau/cyphersolver. No DECODE record found. Suggested as a new record, status Non-decrypted, cipher types nomenclator (person signs) and substitution (letter cipher), language German, with the transcription attached.",
+     "transcription": [
+      "targets/sophie1644/transcription.txt",
+      "targets/sophie1644/cipher_tokens.txt"
+     ],
+     "sent": false
+    }
+   ]
+  },
+  "seure1559": {
+   "key": {
+    "none": "no key read for no. 5: same system as seure1558 (BnF fr. 3151, Robinson's key), but the 19th-century copyist redrew the signs; working table only (targets/seure1559/key_table_working.tsv), not validated"
+   },
+   "cite": "Work of Brice Dudout with AI agents (PR #1782, lead 7045, issue #1519); E. Falgairolle, Jean Nicot ... sa correspondance diplomatique (1897), which edits the St Petersburg manuscript but not these two letters.",
+   "records": {},
+   "new_records": [
+    {
+     "shelfmark": "BnF, NAF 6638 (Gallica ark:/12148/btv1b525105423), images 41 and 47-55: a 19th-century copy of ms. 110 of the autograph collection of the Imperial Library, St Petersburg (very probably the former Dupuy 475), 'Dépêches originales du chevalier de Seure et du Sr de Nicot, ambassadeur de France en Portugal' (1559-1561)",
+     "what": "Michel de Seure, French ambassador in Lisbon, to Henri II, early 1559 (undated in the copy; after the December 1558 letters of BnF fr. 3151), French. No. 4 (image 41): a cipher block of 262 signs followed in the copy by its clear text (already deciphered). No. 5 (images 47-55, 'N° 5', margin 'F. 12a' to 'F. 14a'): nine pages of cipher, 4,269 signs, then clear (images 56-59), signed 'Le Chevalier de Seure', address 'Au Roy'; not read, no decipherment in the copy or in print. Same nomenclator family as BnF fr. 3151 (seure1558). No DECODE record found. Suggested as a new record, status Partially decrypted (no. 4 only), language French, with the transcriptions attached.",
+     "transcription": [
+      "targets/seure1559/transcription_f041_f047-f052.tsv",
+      "targets/seure1559/transcription_f053-f055_heldout.tsv"
+     ],
+     "sent": false
+    }
+   ]
+  },
+  "egmond": {
+   "writeup": "https://cyphersolver.com/egmond.html",
+   "key": {
+    "file": "targets/egmond/audited_key.json",
+    "lang": "fr",
+    "how": "simple substitution with nulls, recovered here from the ciphertext alone (independent re-solution); the same key was recovered by George Lasry in 2023 (Cryptiana GL.htm s.2) and the letter was first deciphered in print in 1899 (Busken Huet and Van Veen)"
+   },
+   "cite": "G. Busken Huet and J. S. van Veen, Verslag van onderzoekingen naar archivalia te Parijs (The Hague 1899), p. 16 no. 81 (decipherment of fr. 3015 f. 16), pp. 16-19 no. 82 (fr. 4050 f. 49), appendix pp. 132-133 (the cipher); G. Lasry, key on Cryptiana GL.htm s.2 (2023); collation and address comparison by minimumnz (issue #1849, PR #1850, 11 Dec 2026).",
+   "records": {},
+   "new_records": [
+    {
+     "shelfmark": "BnF, français 3015, no. 8, fol. 16",
+     "what": "Charles of Egmond, duke of Guelders, Arnhem, 18 July [1528], to Anne de Montmorency, grand master of France: letter body (16 lines and two insertions) and ciphered address ('A mon bon cousin / Monsieur le grant maistre / de France'), French, simple substitution with nulls. Deciphered in print by Busken Huet and Van Veen (1899, no. 81, p. 16); key also on Cryptiana (Lasry 2023). No DECODE record found. Suggested as a new record, status Decrypted, with the transcription and reading attached.",
+     "transcription": [
+      "targets/egmond/body_complete_tokens.txt",
+      "targets/egmond/address_complete_tokens.txt"
+     ],
+     "reading": "targets/egmond/texts/letter-body_reading.md",
+     "sent": false
+    },
+    {
+     "shelfmark": "BnF, français 4050, fol. 49",
+     "what": "Charles of Egmond to 'le Commandeur de Sainct Jehan de Lateran, nostre ambassadeur' (probably Guillaume Quignon), 14 September [1528], French; in the same cipher signs as fr. 3015 f. 16 according to the 1899 editors, who print its decipherment (Busken Huet and Van Veen 1899, no. 82, pp. 16-19). Not seen here: an image of the manuscript is still needed to check the match. Same-key sibling of fr. 3015 f. 16. No DECODE record found. Suggested as a new record, status Decrypted (printed decipherment).",
+     "sent": false
+    }
+   ]
+  }
  }
 }
