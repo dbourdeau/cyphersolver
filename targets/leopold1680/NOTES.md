@@ -78,7 +78,7 @@ The November leads below record the starting position. The [December checks](key
 
 ## Files
 
-`transcription.txt`, `profile.json`, `WORKLOG.md`, `solve_homophonic.py`, `img/` (images, git-ignored).
+`transcription.txt`, `profile.json`, `WORKLOG.md`, `solve_homophonic.py`, `check_candidates.py` and `key_search.md` (11 Dec 2026, PR #1783), `img/` (images, git-ignored).
 Catalogue 1599 and the DECODE queue (skip: no record) were updated the same day.
 
 ## 11 Dec 2026 — the 1664 Grana excerpt, two Spanish general codes and the Vienna key collection
