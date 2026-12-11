@@ -103,3 +103,50 @@ Replay from this directory:
 ```sh
 python last_line.py | awk -F '\t' '$7 ~ /^(cross|three|crossed_three|cup)$/ {print $7, $8}' | sort | uniq -c
 ```
+
+### April dispatches with filed decipherments
+
+The 2025 inventory gives five earlier Galeotto
+comparisons in Otto di Pratica, Responsive, filza
+22. These broaden the May set with explicit
+cipher-to-decipherment references.
+
+| Dispatch from Rome | Cipher | Decipherment | Inventory |
+| --- | --- | --- | --- |
+| 7 April | c. 220 | c. 219 | Item 93, n. 39, probable association |
+| 15 April | cc. 340–341 | c. 342 | Item 150, n. 51 |
+| 22 April | cc. 373–374 | c. 375r | Item 166, n. 57 |
+| 23 April, addition | c. 377 | c. 375v | Item 170, n. 60 |
+| 30 April | cc. 403–404 and c. 406 | c. 407 and c. 405, respectively | Item 179, n. 62 |
+
+The first pair sits alongside the 7 April letter
+at cc. 217–218. The inventory describes that
+association as probable. On 30 April, c. 409
+could be another addition, with a less certain
+connection. Keep it out of any initial alignment.
+The separately catalogued cipher dispatches
+of 16 and 29 April are comparison letters
+without a decipherment linked by this inventory.
+In particular, c. 342 belongs with 15 April,
+rather than with the adjacent numbered
+entry for 16 April.
+[7 April, inventory p. 369](https://dgagaeta.cultura.gov.it/public/uploads/documents/Strumenti/69206049580e4.pdf#page=427)
+· [15 and 16 April, inventory p. 372](https://dgagaeta.cultura.gov.it/public/uploads/documents/Strumenti/69206049580e4.pdf#page=430)
+· [22–30 April, inventory p. 373](https://dgagaeta.cultura.gov.it/public/uploads/documents/Strumenti/69206049580e4.pdf#page=431)
+
+The oldest securely paired April dispatch is
+now an additional place to reconstruct a
+documented key, with the other pairs available
+to test reuse before comparing 733. The public
+inventory gives descriptions and folio references.
+The Cyphersolver cards for the 16 and 29 April
+dispatches require reading-room images.
+For the two 1522 key sheets, the Florence
+archive's collections list gives the inventory
+locator **Cifrari, V/319–320**. The full images
+for volume II, entries 15 and 16 were not found
+in the public catalogues reviewed. No key
+values have been transferred.
+[16 April card](https://cyphersolver.com/solve/4501.html)
+· [29 April card](https://cyphersolver.com/solve/4502.html)
+· [Florence collections list, Cifrari](https://archiviodistatofirenze.cultura.gov.it/asfi/strumenti/elenco-dei-fondi/elenco-alfabetico/elenco-alfabetico-c)

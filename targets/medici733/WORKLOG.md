@@ -123,3 +123,4 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 12 December 2026. Compared both orientations across the current coordinate export. No reversed full-form match of four or more survives even with one unresolved sign per comparison.
 - 12 December 2026. Checked the clear-to-cipher joins at r1 and v12 and the return to ordinary script after v15. The page layout favors ordinary left-to-right reading. Verified the independently keyed 734 opening as a local control.
 - 12 December 2026. Tested fixed-letter continuations at both plausible first cipher groups after the loan request. The first 15 positions impose no repeat constraint. Longer tested continuations fail the first two repeated-family checks.
+- 12 December 2026. Checked the Florence inventory for Galeotto's April dispatches. Located four securely paired contemporary decipherments and one probable pair in filza 22, and added the public inventory locator for Cifrari.
