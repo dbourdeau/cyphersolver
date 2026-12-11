@@ -32,3 +32,27 @@ remains to be transcribed.
 
 [1609 numbered group 44, frame 7](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=1413427&selectId=6783105)
 · [The numbered decipherment slip, frame 9](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=1413427&selectId=6783107)
+
+## The wedge before probable *invasion*
+
+The sign at S 995 frame 4 x=1753–1774, y=990–1003 points
+left, with a short dark mark near the wide end. Enlargement
+by nearest-neighbor resampling leaves a gap at the right,
+where a closed triangle would have its upright. The
+*Kriegswörter* table has three useful comparisons in its left
+column (C 667 frame 47, x=508–552, y=740–1120). The plain
+left triangle is unlabelled. A left triangle with an external
+stroke is *Die Ronte thun* (“make the rounds”). The closed
+left triangle with an internal point is *Mustern* (“muster”).
+Its point resembles the letter's internal mark. Its upright
+and verbal meaning make the match uncertain, since the
+candidate *des … invasion* calls for a genitive referent.
+
+The *Befehlshaber* table on C 667 frame 50 offers a plain
+left triangle for *Rittmeister* (x≈1690, y≈860). It supplies
+a possible title in that grammatical slot, but the drawn
+outline in the key has a closed back and no inner mark. The
+letter's sign remains unassigned.
+
+[Military vocabulary, frame 47](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=5511806&selectId=5860800)
+· [Military ranks, frame 50](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=5511806&selectId=5860803)
