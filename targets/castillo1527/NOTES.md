@@ -1626,3 +1626,27 @@ treasury certificate places Castillo and Ibarra in Trujillo on 20 March
 1527 taking up their offices, ruling out May for this arrival. The
 exact day still depends on the manuscript. [Treasury certificate,
 ff. 129–129v](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=199)
+
+### Castillo's descriptions of the towns in May
+
+Castillo's letter of 20 May says the two towns wanted the Crown to send
+someone to govern them and administer justice. He explains that Pedrarias
+had returned to his own government in Darién. On 26 May Castillo describes
+the towns' reaction to seeing the royal commissions that Salcedo carried.
+In his account they welcomed having a governor appointed by the emperor.
+These statements give an independent contextual fit for *sin
+[?gobernador]* on the cipher verso. They describe the status of the
+governorship and do not establish that the towns lacked local officers.
+The cipher still has nine groups and the working *gobrnador* still
+requires a supplied vowel to print *gobernador*.
+[20 May, f. 131r](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2046.pdf#page=1)
+· [26 May, f. 133r](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2047.pdf#page=1)
+
+The opening of the 20 May letter also says that Castillo wrote to the
+same recipient from Hispaniola about his arrival there and his departure
+for Cabo de Honduras and Nicaragua. The address and the printed reverse
+identify the recipient as Bishop Luis Vaca. This is a firsthand reference
+to an earlier dispatch that could help date the crossing if found. The
+20 May letter gives the earlier dispatch no calendar date and quotes no
+fare or tonnage. [Opening](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2046.pdf#page=1)
+· [Address](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2046.pdf#page=5)
