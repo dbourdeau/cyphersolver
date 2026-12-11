@@ -4699,3 +4699,28 @@ for face in ("179r", "179v"):
         ]
         print(trial, distance(pattern, trial), exact_swaps)
 ~~~
+
+### The crossed consonant in the conjectural fifteen
+
+The fifth sign of the proposed numeral, r.11.10
+(position 190, `tinyCross`), occurs once in the reviewed
+folio. Compare the native bitonal crop with two anchored
+signs on r.3. The `6` in *cabo* (r.3.7) has a rounded
+lower eye and a long upper arm turning right. The `chi`
+in the conjectural first *Honduras* (r.3.18) shows an open
+crossed junction and a separate upper bar. Its **s** value
+has ten accepted witnesses in the letter.
+The disputed sign has a narrow enclosed lower eye like
+the `6`, with a rising stem and several short diagonals
+above it. Neither exemplar has that combination. This
+comparison gives no reason to merge the disputed sign
+with either label or select *quince* over *quinse* or
+*quinze*.
+
+Extract PDF p. 33 using `pdfimages -f 33 -l 33 -png mena.pdf recto`
+and rotate the plate 90° counterclockwise. In the resulting
+1100 × 1700 raster use half-open boxes (685, 908, 713, 941)
+for the disputed mark, (558, 613, 590, 641) for `6`, and
+(934, 622, 962, 653) for `chi`. The source preserves the
+lower eye of the disputed sign at native resolution.
+[Mena García, PDF p. 33](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
