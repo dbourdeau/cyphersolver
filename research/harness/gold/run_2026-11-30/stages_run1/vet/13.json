@@ -1,0 +1,88 @@
+{
+ "n": 13,
+ "row": {
+  "year": 1683,
+  "date": "Jan-Nov 1683, Aug 1685",
+  "title": "Vincenzo Gonzaga (Guastalla) to Vespasiano Gonzaga: four letters each with a cipher sheet, 1683-85 (Alcort papers, Benasque)",
+  "correspondents": "Vincenzo Gonzaga (Guastalla) -> Vespasiano Gonzaga",
+  "place": "Guastalla",
+  "language": "Spanish (letter of D/0040; the record says Italian)",
+  "region": "Italy",
+  "period": "1651-1700",
+  "shelfmark": "Fundacion Hospital de Benasque, Fundacion Alcort, ES/FHB - CD/ALCORT/D/0040, 0043, 0047 and 0051",
+  "folio_note": "D/0040: 5 pages, cipher sheet on p. 3, about 600 numeric groups; D/0043, 0047, 0051 not opened",
+  "cls": "C",
+  "status": "Archive record says each letter has 'una hoja cifrada'; cipher sheet seen on scan for D/0040; no decipherment found; not on DECODE or Tomokiyo.",
+  "why": "Private correspondence of two Gonzaga princes in 1683 about rumours on the Venetians; a numeric code of a late 17th-century Italian court.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 4,
+  "score_note": "Scored in the harness run of 2026-11-30 (research/harness/gold/run_2026-11-30/) from the DARA record and the D/0040 scan.",
+  "verify": "Open D/0043, 0047, 0051 PDFs on opacaraimagenes.aragon.es, compare code sheets, look for a clear-text copy or key.",
+  "links": [
+   {
+    "label": "DARA record D/0040",
+    "href": "https://dara.aragon.es/opac/app/item?i=764879"
+   },
+   {
+    "label": "D/0040 scan PDF",
+    "href": "https://opacaraimagenes.aragon.es/50/0c/FHB_CD_ALCORT_D_0040.pdf"
+   }
+  ],
+  "seen": "image",
+  "source": "DARA (Aragon) harness sweep",
+  "prior_art": "No decipherment, edition or literature found (DECODE, Tomokiyo, Lasry, web searched 30 Nov 2026).",
+  "needs_archive_scan": "no",
+  "access_note": "Free PDF of D/0040 (5 pages, about 2.3 MB) from opacaraimagenes.aragon.es, CC BY-NC-SA 4.0. Plain curl works once the item page has been opened for the attachment link. Only D/0040 was fetched; D/0043, 0047 and 0051 were not opened."
+ },
+ "vetting": {
+  "date": "2026-11-30",
+  "by": "Daniel Bourdeau, harness stages 4-6 (lead harness, blind gold test; Claude)",
+  "seen": {
+   "kind": "scan",
+   "where": "https://opacaraimagenes.aragon.es/50/0c/FHB_CD_ALCORT_D_0040.pdf (linked from https://dara.aragon.es/opac/app/item?i=764879)",
+   "extent": "One full leaf (PDF p. 3, the cipher sheet): about 24 lines of comma-separated numbers (values from 2 to about 297, plus a few letter-like marks such as i and C), roughly 600 groups. The covering letter is clear text.",
+   "cipher": "Numeric code sheet, numbers 2 to about 297 in comma-separated groups with repeated low numbers (17, 21, 22, 81, 46) and a few letter marks, filed after a letter from Guastalla dated 5-7 Jan 1683 (D/0040); no plaintext written over the groups and no clear copy filed with it."
+  },
+  "prior_art": {
+   "decode": "Searched Vespasiano (0 rows), Guastalla (0 rows) and Gonzaga (5 rows, all Mantua ASMantova busta 423 and 533). Nothing on Benasque, Alcort or Guastalla.",
+   "tomokiyo": "grep -i of unsolved.htm for gonzaga and vespasiano: no match. Not on Tomokiyo's list.",
+   "lasry": "Web search for Lasry/HistoCrypt/Cryptologia with Guastalla, Vespasiano and cifra 1683: no Lasry paper on this item. Lasry's HistoCrypt papers found concern 1592, 1649 and 1684 correspondents, not this file.",
+   "edition": "No printed edition would plausibly cover a private family file in the Alcort papers at Benasque (Fundacion Hospital de Benasque). Opening none. The 1683-85 Guastalla letters are not in any edition I could name; archive.org full-text search for Vespasiano Gonzaga with Guastalla returned zero hits, so nothing was opened at this item.",
+   "literature": "Web searches on the correspondents found only biographical hits (Vespasiano Vincenzo Gonzaga, 1621-1687; Vincenzo Gonzaga, Duke of Guastalla, 1634-1714). No literature on a 1683-85 cipher sheet exchange. Nothing read or published."
+  },
+  "key_check": "No key found or held: the sheet is a numeric code with no key in D/0040, no sibling decipherment found in DECODE, Tomokiyo or Lasry's papers; D/0043, 0047 and 0051 (same bundle, other cipher sheets) were not opened and may help as siblings.",
+  "duplicates": "blind_known.py on Vespasiano, Vincenzo Gonzaga, ALCORT: no ALCORT hit; hits are different documents (Setembrino 1914, Szembek 1689, gonzaga1590 Mantua to Nevers 1590). decode_search.py: Vespasiano 0, Guastalla 0, Gonzaga 5 (Mantua only). Not a duplicate.",
+  "searches": [
+   {
+    "query": "blind_known.py: \"Vespasiano\", \"Vincenzo Gonzaga\", \"ALCORT\"",
+    "result": "No hit on ALCORT. Vespasiano hits are the Setembrino 1914 and Szembek 1689 folders, both different documents. Vincenzo Gonzaga hits gonzaga1590 (Mantua to Nevers, 1590, BnF fr. 3979), a different letter. No duplicate."
+   },
+   {
+    "query": "decode_search.py \"Vespasiano\" \"Gonzaga\" \"Guastalla\"",
+    "result": "DECODE: Vespasiano 0 rows; Guastalla 0 rows; Gonzaga 5 rows, all Mantua Archivio Gonzaga (ASMantova busta 423 and 533, 1395 to 1699), none on Benasque or Guastalla."
+   },
+   {
+    "query": "grep -i gonzaga / vespasiano unsolved.htm (Tomokiyo snapshot)",
+    "result": "Gonzaga: no match. Vespasiano: 0 matches. Not on Tomokiyo's list."
+   },
+   {
+    "query": "site:cryptiana.web.fc2.com Gonzaga",
+    "result": "No pages from the cryptiana domain returned. Results were unrelated spam and a Kyushu philosophy article on the Gonzaga relic of holy blood."
+   },
+   {
+    "query": "Vincenzo Gonzaga Guastalla Vespasiano Gonzaga cipher letters 1683 Alcort Benasque",
+    "result": "No source linking these figures to 1683 cipher letters or to an Alcort family at Benasque. Hits: Wikipedia on Vespasiano Vincenzo Gonzaga (1621-1687, viceroy of Valencia), Wikiwand on Vincenzo Gonzaga, Duke of Guastalla (1634-1714), a Casanatense page noting Gonzaga treatises on cryptography, no Guastalla cipher."
+   },
+   {
+    "query": "Gonzaga Guastalla cifra 1683 Vespasiano lettere cifrate Lasry Cryptologia HistoCrypt",
+    "result": "No Gonzaga-Guastalla 1683 item. Lasry HistoCrypt papers found are 1592 (Henry IV to Nevers), 1649 (Armand de Bourbon) and 1684 (Comte d'Avaux), none on Guastalla. No Lasry paper on this item."
+   },
+   {
+    "query": "archive.org page_production fts: \"Vespasiano Gonzaga\" Guastalla",
+    "result": "Zero hits (parsed JSON hits list empty)."
+   }
+  ],
+  "verdict": "open"
+ }
+}
