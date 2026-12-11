@@ -95,3 +95,4 @@
 - 2026-12-12 — Found the regional trabaxo spelling in Albítez's 1527 account of reaching Trujillo. Both accepted instances of x in Castillo use dottedX, leaving the singleton in traba?o unassigned.
 - 2026-12-12 — Compared r.5.10 with the two accepted dottedX signs on the colour plate. The singleton has joined loops rather than the dotted diagonal crossing. Retained the separate label and uncertain value.
 - 2026-12-12 — Located witness testimony of a Trujillo bergantín in Salcedo's proceedings. Also checked that the quinze toneles in a Deba charter measures part of the cargo. Neither source settles Castillo's capacity.
+- 2026-12-12 — Checked the route covered by the 1522 eighty-ton minimum and an earlier purchase order for a smaller vessel in Hispaniola. The overseas rule supplies no lower bound for Castillo's regional charter.

@@ -2323,3 +2323,24 @@ and then separately calls for loading to the ship's capacity.
 This attests the wording in a shipping contract and gives
 no support for fifteen as the capacity of either vessel.
 [Deba charter transcription, printed pp. 133–134](https://itsasmuseoa.eus/wp-content/uploads/2021/06/ITSASMEMORIA_7.pdf#page=133)
+
+### The 1522 tonnage rule and Castillo's route
+
+The printed digest under 11 August 1522 in Tapia y Rivera's
+*Biblioteca histórica de Puerto-Rico* gives eighty *toneladas*
+as the minimum for ships sailing to the Indies. Herrera
+describes the provisions alongside the duties of the Casa
+de la Contratación in Seville and requirements for the return
+to Castile. Their stated route is the overseas run. Castillo's
+memorial describes a separate charter from Hispaniola to
+Honduras, so the digest supplies no minimum for that passage.
+An earlier royal order catalogued by PARES also directed
+Governor Nicolás de Ovando to buy a vessel of 30 or 35
+*toneladas*, in addition to a larger one, using revenue in
+Hispaniola. That order documents a smaller vessel contemplated
+for service in the Indies. The proposed fifteen in Castillo
+still depends on resolving the extra sign in the cipher.
+[Tapia y Rivera, 1522 entry](https://www.valerosos.com/BibliotecaHistoricadePuertoRico.pdf#page=189)
+· [Herrera, discussion of the Carrera de Indias](https://upload.wikimedia.org/wikipedia/commons/5/5d/Historia_general_de_los_hechos_de_los_castellanos_en_las_islas_i_tierra_firme_del_mar_oceano_%28IA_generaldehechosd02herr%29.pdf#page=138)
+· [PARES record for Ovando's order](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/245291)
+· [Castillo's memorial, f. 191](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2068.pdf#page=1)
