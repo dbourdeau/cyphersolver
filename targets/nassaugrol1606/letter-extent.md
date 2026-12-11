@@ -36,6 +36,17 @@ that cell, while the lower grid puts h in the open-left bracket
 independently of the a, b and f rows. The marks on the second h
 outline are too faint to read securely.
 
+The k row, at x=1240–1340, y=950–997, offers a further
+tentative distinction. Its visible sign has a low horizontal
+stroke ending in a right upright, compatible with ┘, the
+upper-grid cell for k. The lower-grid form ┌ has its horizontal
+stroke at the top. The mark inside the enclosure is difficult
+to separate from the ink. The m row below (x=1250–1370,
+y=1025–1070) has a clearer └ with one dot, a form shared by
+the grids. Several rows contain more than one outline. The
+comparisons identify upper-grid forms on the sheet, while
+the purpose of the extra signs remains open.
+
 Groen van Prinsterer, *Archives ou correspondance inédite de la
 maison d’Orange-Nassau*, second series, volume II (1858), pp. 370–376,
 prints different correspondence in the October 1606 sequence. I
