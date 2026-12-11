@@ -356,3 +356,47 @@ for field in (5, 6):
             print(b[2], a[field], c[field])
     print(field, hits[True], trials[True], hits[False], trials[False])
 ~~~
+
+### Where the bracket–loop–bar repeat ends
+
+The r6.25 and v2.20 occurrences belong to the
+[longer r6/v2 repeat](BASE-PASSAGES.md#does-the-seven-sign-repeat-extend-across-the-line-break).
+The third occurrence at v4.19–21 shares exactly the
+three signs. On its left, v4.18 has a seven above a
+horizontal, whereas r6.24 and v2.19 show a horizontal
+attached to an upright on the left, with a rising curl.
+On the right, v4.22 has a double cup and two raised
+ticks, whereas v2.23 has an overbarred flat arch.
+The first position of r7 remains unresolved. The
+difference at v4.22 therefore establishes a right
+boundary against v2, and the left boundary is
+visible against both copies.
+
+A count of the current export gives 487 fully
+classified same-line three-sign windows and 451
+distinct sequences. Seven sequences occur at least
+three times. The bracket–loop–bar is one of those
+seven. Two of its occurrences overlap an already
+known longer match, so they do not supply two
+independent contexts for the three-sign run.
+[Recto](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134185)
+· [Verso](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134186)
+
+Compare the aligned crops with
+`python inspect_signs.py /path/to/scans triplet-flanks.png r6.24 v2.19 v4.18 v2.23 v4.22`.
+
+~~~python
+from collections import defaultdict
+from last_line import transcription
+
+rows = list(transcription())
+windows = defaultdict(list)
+for a, b, c in zip(rows, rows[1:], rows[2:]):
+    labels = (a[5], b[5], c[5])
+    if a[:2] == c[:2] and "?" not in labels:
+        windows[labels].append(a[2])
+print(sum(map(len, windows.values())), len(windows))
+for labels, positions in windows.items():
+    if len(positions) >= 3:
+        print(labels, positions)
+~~~
