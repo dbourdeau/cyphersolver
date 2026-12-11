@@ -827,3 +827,28 @@ for an ambassador's report and accompanying papers in
 no date or item number for such a report in 1680.
 [Rodríguez Hernández, n. 95](https://gredos.usal.es/bitstream/10366/121667/1/El_precio_de_la_fidelidad_dinastica_cola.pdf#page=26)
 · [Bravo Martín, n. 23](https://www.rivistamodo.it/wp-content/uploads/2025/10/4-Bravo-Martin.pdf#page=21)
+
+## The partly enciphered papers in Spanien Varia
+
+The Austrian archive plan dates *Spanien Varia* carton
+**35** to 1679–1680 and cartons **36** and **37** to
+1680–1681. Three files in those cartons already appear
+in Cyphersolver's open catalogue no. 512, a group of
+partly enciphered letters to Grana and Mansfeld:
+**35-4**, **36-3-11**, and **37-2**. The project links
+37-2 specifically to Grana (AIS **4191300**). The
+file references provide targets for checking numeral
+forms or finding a letter that names an enclosure.
+The broad carton dates leave the individual letter
+dates and any relationship to Leopold's cipher open.
+[OeStA archive plan](https://www.archivinformationsystem.at/archivplansuche.aspx?ID=4089845)
+· [Cyphersolver no. 512](https://dbourdeau.github.io/cyphersolver/solve/512.html)
+· [AIS record for 37-2](https://www.archivinformationsystem.at/detail.aspx?ID=4191300)
+
+The no. 512 brief also points to **Frankreich Varia
+7-45 (1680)** for a notice that ciphered correspondence
+with Grana in Spain and Mansfeld in Paris travelled
+outside the ordinary post. The notice gives a route to investigate. The route of
+the royal reply remains unidentified. The item-level records
+and manuscript images were unavailable for collation
+in this check.

@@ -53,3 +53,4 @@
 - 12 December 2026. Tested the published numerical null instructions for DECODE 423 and 425 and the explicit examples for 443. The sixfold pair survives rule 423. Each other comparison drops one of its members. No null value accepted.
 - 12 December 2026. Compared the eleven plaintext assignments in the first line of the published R443 example. Three values occur at eleven certain positions in Leopold's letter. All matches are isolated, including after dropping the ten documented R443 nulls.
 - 12 December 2026. Confirmed February and March material in Simancas legajo 3921, including a letter addressed to Charles II. Verified later ambassador dispatches and Council consultations in the same archival run. No parallel witness identified.
+- 12 December 2026. Cross-checked the Austrian Varia carton dates against the three early files already indexed under Cyphersolver no. 512. No dated item or manuscript image identified as a parallel to the Prague reply.
