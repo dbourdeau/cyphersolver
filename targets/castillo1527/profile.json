@@ -226,6 +226,43 @@
       "kind": "verification",
       "what": "Withheld all occurrences of que, nos and quinientos plus both freight and capacity spans. Two sets of signs then read ?uenos and quenos. Their relative clauses give contextual support to the first sign of the vessel capacity. Quisiese supplies the remaining q for the second passage. The literal number still has an extra sign.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "control",
+      "technique": [
+        "language-model scoring"
+      ],
+      "what": "Corrected the hasta/fasta scoring at position 151 to score every letter with its full left context (the earlier five-letter windows skipped the candidate). With only e_asta supported elsewhere, h ranks first in both models (GA h/f/s 1/4/8). Known-letter control on 332 six-letter strings: 175 first (was 85) in GA, 217 (was 122) regional (PR #1823).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "hypothesis",
+      "technique": [
+        "language-model scoring",
+        "statistical test"
+      ],
+      "what": "Tested whether the r.9.2 blot carries a letter (fleyte/fleite) or is cancelled (flete). One-letter/none ratio 3.39 GA, 12.45 regional, but i+y against none only 0.061 GA (about 0.03 regional); the preferred retained letters (s, q, n) make no freight word. Control on 282 accepted strings: 178 and 190 correct (GA). Spelling left open (PR #1823).",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "technique": [
+        "exhaustive search"
+      ],
+      "what": "Searched all 66,795 recto spans with sign values from 37 verso words (price word types excluded). The 520-peso wording fits at cost 0 only at 205-231; the 530 wording costs 3 at the same span; 12 or more elsewhere; stable across 30 single-type omissions (PR #1823).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "literature search",
+      "technique": [
+        "plaintext matching"
+      ],
+      "what": "Located Castillo's memorial in Álvarez Rubiano 1944 as appendix 141, p. 661 (HathiTrust EF counts, Michigan and Texas); the page's four veinte and one treinta fit Somoza's 530, with a maize/fare swap left undistinguished. Compared Cereceda's F/H spellings of Hernández and tested f for the rPlus sign at all five sites; h retained (PR #1823).",
+      "result": "partial"
     }
   ],
   "outcome": {
