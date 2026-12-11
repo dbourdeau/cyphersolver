@@ -269,8 +269,15 @@ frame 55 has three points above, three below, and one
 on each side of an empty center. The letter preserves
 the lower row and traces at the sides, while its upper
 marks cannot be counted separately. This supports
-probable *Sie*. The second group shows the five dots
-of *ich*.
+probable *Sie*. The second group (x=1649–1660,
+y=1262–1273) shows the five dots of *ich*: two
+upper, one central, and two lower. The same pattern
+occurs before *an meinem orth* (x=1461–1473,
+y=1127–1136). The two *ich* signs have a central
+mark and two low marks, while the group before the
+first *mich* has an empty center and three low
+marks. This difference supports treating the two
+closing signs as different pronouns.
 
 The two *mich* runs at x=1437–1475, y=1250–1265 and
 x=1671–1710, y=1264–1278 have the same four shapes. The
