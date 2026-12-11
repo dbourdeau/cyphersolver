@@ -172,7 +172,15 @@ downstrokes joined by a top bar. It matches the
 primary form for *Bischoff von Cölln* on C 667 frame
 42 (x≈1260, y≈968). The same page also gives a
 similar secondary form for *König auß Dennemarck*
-(x≈1974, y≈916). Both are therefore candidates.
+(x≈1974, y≈916). A closer comparison in frame 42
+(x=1232–1300, y=948–986 and x=1940–2010, y=895–938)
+shows flared feet on all three prongs of the bishop
+sign. The secondary Danish sign has thinner prongs
+with less pronounced feet. On the letter (frame 4
+x=1268–1298, y=1542–1565), the left foot is dark,
+but the other two are too blurred to distinguish
+those treatments. Both titles therefore remain
+candidates.
 The middle stroke of the French envoy sign on frame
 53 is shorter than the outer strokes, whereas the
 letter's middle stroke reaches nearly as far down.
