@@ -1,0 +1,153 @@
+"""Key replay for kodst1920, and a self-check of the folder.
+
+    python3 docs/_replay.py kodst1920 --check     # the repository's replay: reading against key output
+    python3 targets/kodst1920/replay.py           # this file: hashes, decryptions, key coverage, word counts
+
+The cipher text of each telegram is the body of texts/<doc>_sheet.txt (groups after the indicator; struck groups,
+clear text and annotations left out). sheet_keys.tsv gives the sheet's digit substitution (cipher digit -> frame
+digit); key.tsv gives the value of each frame unit. The code does not mark word division (a unit can be a word, a
+stem, an ending or a syllable), so DIVIDED is False and words are counted over the words of the reading.
+"""
+import os, re, sys, json, hashlib
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+DOCS = ('6731', '6730', '6806', '6841')
+DIVIDED = False
+POLYPHONY = {}
+SOURCES = {'key': 'key.tsv, sheet_keys.tsv', 'transcription': 'texts/<doc>_sheet.txt', 'reading': 'texts/<doc>_reading.md'}
+
+
+def _read(name):
+    return open(os.path.join(HERE, name), encoding='utf-8').read().replace('\r', '')
+
+
+def _tsv(name):
+    rows = [l.split('\t') for l in _read(name).split('\n') if l.strip() and not l.startswith('#')]
+    return [dict(zip(rows[0], r)) for r in rows[1:]]
+
+
+def key():
+    return {r['unit']: r['value'] for r in _tsv('key.tsv')}
+
+
+def sheet_keys():
+    return {r['doc']: r for r in _tsv('sheet_keys.tsv')}
+
+
+def body(doc):
+    groups = []
+    for line in _read(f'texts/{doc}_sheet.txt').split('\n'):
+        if line.startswith(('#', '@')):
+            continue
+        line = re.sub(r'\{[^}]*\}', ' ', line)
+        line = re.sub(r'\[struck [^\]]*\]', ' ', line)
+        line = line.split('@')[0]
+        groups += re.findall(r'(?<!\d)\d{4}(?!\d)', line)
+    return groups[0], groups[1:]
+
+
+def units(doc):
+    tau = sheet_keys()[doc]['tau']
+    ind, gs = body(doc)
+    return ind, [(g, ''.join(tau[int(x)] for x in g)) for g in gs]
+
+
+def mechanical():
+    K = key()
+    out = []
+    for doc in DOCS:
+        _, us = units(doc)
+        out.append((doc, [[(u, K.get(u))] for _, u in us]))
+    return out
+
+
+def reading_text(doc):
+    t = _read(f'texts/{doc}_reading.md')
+    m = re.search(r'^## Reading[^\n]*\n(.*?)(?=^## |\Z)', t, re.S | re.M)
+    return m.group(1).strip()
+
+
+def reading():
+    return {doc: reading_text(doc) for doc in DOCS}
+
+
+def count(text):
+    """(cipher words, holes) as the repository's read measure counts them (research/reading_audit/v10_relabel.py):
+    a token with a bracket (a supplied or changed letter, or an unread group) is one hole; in the other tokens every
+    run of letters is a word (W.P. is two, numbers are none). cipher words = words + holes."""
+    holes = words = 0
+    for tok in text.split():
+        if '[' in tok:
+            holes += 1
+        else:
+            words += len(re.findall(r'[^\W\d_]+', tok))
+    return words + holes, holes
+
+
+def decryption_lines(doc):
+    K = key()
+    sk = sheet_keys()[doc]
+    struck = {int(x) for x in sk['struck'].split(',') if x}
+    # the struck groups are not in the body of the transcription; rebuild the numbering the decryption file uses
+    lines, n = [], 0
+    ind, us = units(doc)
+    pos = 0
+    for g, u in us:
+        pos += 1
+        while pos in struck:
+            lines.append(None)
+            pos += 1
+        n += 1
+        lines.append((str(n), g, u, K.get(u) or '[no value]'))
+    return ind, lines
+
+
+def check():
+    bad = []
+    # 1. hashes, carriage returns removed
+    for l in _read('SHA256SUMS').split('\n'):
+        if not l.strip():
+            continue
+        h, name = l.split(None, 1)
+        name = name.lstrip('*')
+        got = hashlib.sha256(_read(name).encode('utf-8')).hexdigest()
+        if got != h:
+            bad.append(f'hash differs: {name}')
+    # 2. decryption files are the key output
+    K = key()
+    for doc in DOCS:
+        ind, lines = decryption_lines(doc)
+        rows = [l.split('\t') for l in _read(f'texts/{doc}_decryption.txt').split('\n') if l and not l.startswith('#')]
+        rows = [r for r in rows if r[0] != '-']
+        want = [l for l in lines if l is not None]
+        if [tuple(r) for r in rows] != want:
+            bad.append(f'{doc}: decryption file is not the key output')
+        if sheet_keys()[doc]['indicator'] != ind:
+            bad.append(f'{doc}: indicator differs from sheet_keys.tsv')
+        missing = [u for _, u in units(doc)[1] if u not in K]
+        if missing:
+            bad.append(f'{doc}: units without a key value: {missing}')
+    # 3. counts against the profile
+    prof = json.loads(_read('profile.json'))
+    texts = {t['doc']: t for t in prof['outcome']['texts']}
+    tw = th = 0
+    for doc in DOCS:
+        w, h = count(reading_text(doc))
+        tw += w; th += h
+        t = texts[doc]
+        print(f'{doc}: {w} words, {h} holes, read share {(w - h) / w:.3f} '
+              f'(profile: {t["cipher_words"]}, {t["holes"]}, {t["read_share"]})')
+        if (t['cipher_words'], t['holes']) != (w, h) or abs(t['read_share'] - round((w - h) / w, 3)) > 0.0005:
+            bad.append(f'{doc}: counts differ from profile.json')
+    fr = round((tw - th) / tw, 3)
+    print(f'all four: {tw} words, {th} holes, read share {fr} (profile fraction_read {prof["outcome"]["fraction_read"]})')
+    if abs(prof['outcome']['fraction_read'] - fr) > 0.0005:
+        bad.append('fraction_read differs from the counts')
+    for b in bad:
+        print('PROBLEM:', b)
+    print('result:', 'ok' if not bad else f'{len(bad)} problem(s)')
+    return 1 if bad else 0
+
+
+if __name__ == '__main__':
+    sys.exit(check())
