@@ -151,3 +151,34 @@ around the plus at 5.14 and the following two signs.
 [BnF, view 40 foot block](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f40/1314,4912,2769,573/max/0/default.jpg)
 · [View 41 detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/4743,864,2865,723/max/0/default.jpg)
 · [Published alphabet](https://cryptiana.web.fc2.com/code/henryiii_Chasteauneuf.png)
+
+## A distinct grid before les maintenir
+
+The slip reads *pour les maintenir*. The sign at
+5.29 sits just before an **l** at 5.30 and **es**
+at the start of line 6. The November comparison
+already suggested it could stand for *pour*.
+
+The four positions filed under the broad label
+`#` can be distinguished on the photograph:
+
+| Position | Uprights | Crossbars |
+| --- | ---: | ---: |
+| 1.13 | 2 | 1 |
+| 2.29, in *fort* | 2 | 2 |
+| 3.32, in *luy* | 2 | 1 |
+| 5.29, before *les maintenir* | 3 | 1 |
+
+The known *par* at 4.16 is a barred 9, a separate
+form. The extra upright at 5.29 supplies a
+graphic reason to treat it separately from the
+other grids. Its position before *les maintenir*
+supports the proposed word value. A second use of
+the three-upright sign is still needed to confirm
+the value.
+
+In the 1432 × 361 detail crop (497, 17)–(567, 69),
+(1225, 77)–(1280, 117), (1295, 117)–(1357, 157),
+and (1270, 225)–(1335, 270) in the order above.
+[BnF detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/4743,864,2865,723/max/0/default.jpg)
+· [Earlier alignment](../../research/dudout_2026-11-17_chasteauneuf2842/ALIGNMENT.md)
