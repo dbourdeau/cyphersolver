@@ -7234,3 +7234,42 @@ contains black ink. In the verso crop (784, 629, 794,
 context compare recto (645, 1300, 740, 1363) and verso
 (745, 615, 825, 680).
 [Mena García, printed pp. 251–252, PDF pp. 33–34](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
+
+### The other one-letter expansion in the alignment
+
+The current alignment has two cipher words whose
+editorial spelling is one letter longer and agrees
+with every resolved letter after a single deletion.
+Both are probable readings. At 329–335 the edition
+supplies **a** to `hallmos`. At 550–558 it supplies
+**e** to `gobrnador`. This counts expansions already
+proposed in the alignment. It cannot detect letters
+missing from a passage with no proposed reading.
+
+The native recto confirms the gap in `hallmos`.
+Between the second **l** and **m**, the thirteen
+columns from x817 through x829 contain just three
+black pixels between y1243 and y1277. The neighboring
+signs are distinct, and the traces in the gap give
+no recognizable **a** sign. Compare the whole word
+in the half-open box (690, 1243, 985, 1278) on the
+upright 1100 × 1700 plate. This gives one internal
+parallel for a supplied vowel, with the cause of
+each omission still undetermined.
+[Mena García, printed p. 251, PDF p. 33](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
+
+~~~python
+from capacity_check import normalize
+from replay import rows
+
+for word in rows("word_alignment.tsv"):
+    if word["status"] not in ("read", "probable"):
+        continue
+    literal = word["working_decode"]
+    reading = normalize(word["reading"])
+    if len(literal) + 1 == len(reading):
+        sites = [(i + 1, c) for i, c in enumerate(reading)
+                 if all(a in ("?", b) for a, b in zip(literal, reading[:i] + reading[i + 1:]))]
+        if sites:
+            print(word["first"], literal, reading, word["status"], sites)
+~~~

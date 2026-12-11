@@ -238,3 +238,5 @@
 - 2026-12-12 — Exhausted two-position swaps and one- to seven-sign block moves in the first town clause. No single displacement improves either face’s fit to the proposed reading.
 
 - 2026-12-12 — Measured the explicit recto vowel and the corresponding verso interval before the shared r form. The native plate shows the recto hash and a blank core interval on the verso.
+
+- 2026-12-12 — Audited the current cipher alignment for single-letter expansions. Hallmos and gobrnador are the two matching cases. Checked the gap in hallmos against the native recto.
