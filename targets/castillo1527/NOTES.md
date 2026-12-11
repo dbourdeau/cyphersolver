@@ -1406,3 +1406,47 @@ but their highest-scoring substitutions would give
 not pick a viable vessel noun by itself. It leaves the
 single-value key at *e* and *barco* as a contextual
 reading.
+
+### Joint sensitivity of the freight and capacity sign
+
+The earlier withheld test cannot score the freight occurrence
+of the shared sign, because every five-letter window
+touching it has another unknown. To see what a joint *t*
+would depend on, supply either *fle_e* or *flei_e*, along
+with *por* and *hasta que*, and combine the windows touching
+the shared sign in that phrase and in the proposed
+`ae_oneladas` or `e_oneladas`. These are deliberately
+conditional inputs. The two unit strings respectively
+keep and omit the cipher's extra *a*.
+
+| Freight hypothesis | Capacity context | Rank of *t*, project model | Rank of *t*, regional model |
+| --- | --- | ---: | ---: |
+| *fle_e* | `ae_oneladas` | 8 | 1 |
+| *flei_e* | `ae_oneladas` | 3 | 6 |
+| *fle_e* | `e_oneladas` | 1 | 1 |
+| *flei_e* | `e_oneladas` | 1 | 1 |
+
+With the *a* omitted, both models put *t* first in both
+joint contexts. With all signs retained only one of the
+four tests does. This is a sensitivity check on the
+preferred spelling and segmentation, and supplies no
+independent grounds to omit the *a* or assign *t* in
+the key.
+
+Use the models from the preceding local capacity check
+and run the following for each `model`:
+
+~~~python
+for freight in ("porfle_ehastaque", "porflei_ehastaque"):
+    for unit in ("ae_oneladas", "e_oneladas"):
+        windows = [
+            fragment[i:i + 5]
+            for fragment in (freight, unit) for i in range(len(fragment) - 4)
+            if "_" in fragment[i:i + 5]
+        ]
+        scores = {
+            letter: sum(model.score(w.replace("_", letter)) for w in windows)
+            for letter in model.alpha
+        }
+        print(freight, unit, 1 + sum(v > scores["t"] for v in scores.values()))
+~~~
