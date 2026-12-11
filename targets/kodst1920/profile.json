@@ -1,7 +1,7 @@
 {
  "target": "kodst1920",
  "schema_version": 1,
- "title": "Kod St I, the Polish General Staff code of 1919-1920: nineteen outgoing telegrams, January to December 1920",
+ "title": "Kod St I, the Polish General Staff code of 1919-1920: twenty-two outgoing telegrams, January to December 1920",
  "documents": [
   {
    "id": "6731",
@@ -622,6 +622,105 @@
     "corrections": 0,
     "notes": "The office number and the dispatch differ. The middle digit in 78344 is faint. It affects only the unread position 21."
    }
+  },
+  {
+   "id": "6405",
+   "read": "read in part",
+   "shelfmark": "CAW-WBH I.301.8.640 part 3, PDF p. 64 (dispatch 47522, 46925/II), catalogue 6405",
+   "date": "13 Oct 1920",
+   "year": 1920,
+   "country": "Poland",
+   "route": "Warsaw -> Bucharest and Sevastopol",
+   "language": "Polish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false,
+    "source": "No draft or decipherment found: the drafts of I.301.8.629, 630 and 647 were searched by register number, and the sheet carries no gloss. Read with the recovered key alone."
+   },
+   "length": {
+    "tokens": 100,
+    "distinct": 96,
+    "unit": "code groups",
+    "measured": true,
+    "file": "texts/6405_decryption.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703132419id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_3.pdf#page=64",
+    "image_quality": "good",
+    "corrections": 0,
+    "notes": "Two independent model transcriptions (Gemini 4 Neon, GPT 6.2 Sol); every group was then checked on the scan by Claude Opus 5.5. Lower-case o typed for zero is written 0."
+   }
+  },
+  {
+   "id": "6388",
+   "read": "read in part",
+   "shelfmark": "CAW-WBH I.301.8.640 part 3, PDF p. 21 (dispatch 47548, 46929/II), catalogue 6388",
+   "date": "15 Oct 1920",
+   "year": 1920,
+   "country": "Poland",
+   "route": "Warsaw -> Belgrade",
+   "language": "Polish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false,
+    "source": "No draft or decipherment found: the drafts of I.301.8.629, 630 and 647 were searched by register number, and the sheet carries no gloss. Read with the recovered key alone."
+   },
+   "length": {
+    "tokens": 50,
+    "distinct": 50,
+    "unit": "code groups",
+    "measured": true,
+    "file": "texts/6388_decryption.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703132419id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_3.pdf#page=21",
+    "image_quality": "good",
+    "corrections": 0,
+    "notes": "Two independent model transcriptions (Gemini 4 Neon, GPT 6.2 Sol); every group was then checked on the scan by Claude Opus 5.5. Lower-case o typed for zero is written 0."
+   }
+  },
+  {
+   "id": "6367",
+   "read": "read in part",
+   "shelfmark": "CAW-WBH I.301.8.640 part 2, PDF p. 37 (dispatch 58407, 58935), catalogue 6367",
+   "date": "22 Dec 1920",
+   "year": 1920,
+   "country": "Poland",
+   "route": "Warsaw -> Belgrade",
+   "language": "Polish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false,
+    "source": "No draft or decipherment found: the drafts of I.301.8.629, 630 and 647 were searched by register number, and the sheet carries no gloss. Read with the recovered key alone."
+   },
+   "length": {
+    "tokens": 36,
+    "distinct": 34,
+    "unit": "code groups",
+    "measured": true,
+    "file": "texts/6367_decryption.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703132857id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_2.pdf#page=37",
+    "image_quality": "good",
+    "corrections": 0,
+    "notes": "Two independent model transcriptions (Gemini 4 Neon, GPT 6.2 Sol); every group was then checked on the scan by Claude Opus 5.5. Lower-case o typed for zero is written 0."
+   }
   }
  ],
  "system": {
@@ -882,7 +981,7 @@
     "statistical test",
     "language-model scoring"
    ],
-   "what": "The whole key was tested on all 807 complete units. 50 are open or unresolved. The remaining 757 tokens give -2.553 per letter. Refitting shuffled text reaches -2.229. Verdict underdetermined.",
+   "what": "The whole key was tested on all 993 complete units. 70 are open or unresolved. The remaining 923 tokens give -2.528 per letter. Refitting shuffled text reaches -2.22. Verdict underdetermined.",
    "result": "partial"
   }
  ],
@@ -891,45 +990,45 @@
    "date": "2026-12-11",
    "model": "pl-modern",
    "file": "validation.tsv",
-   "tokens": 757,
-   "types": 491,
-   "tokens_per_type": 1.54,
-   "score": -2.553,
+   "tokens": 923,
+   "types": 555,
+   "tokens_per_type": 1.66,
+   "score": -2.528,
    "nulls": {
     "random keys": {
      "n": 200,
-     "mean": -2.956,
-     "sd": 0.044,
-     "max": -2.858,
-     "z": 9.2,
+     "mean": -2.947,
+     "sd": 0.041,
+     "max": -2.853,
+     "z": 10.2,
      "p": 0.005
     },
     "shuffled refit": {
      "n": 6,
-     "mean": -2.247,
-     "sd": 0.011,
-     "max": -2.229,
-     "z": -28.6,
+     "mean": -2.26,
+     "sd": 0.025,
+     "max": -2.22,
+     "z": -10.7,
      "p": 1.0
     }
    },
-   "power": -2.242,
+   "power": -2.254,
    "verdict": "underdetermined",
-   "notes": "Claimed per-occurrence score -2.553. Polyphony 0.0. The test left out 50 unread units. Refitting from random keys on the actual text reached -2.242."
+   "notes": "Claimed per-occurrence score -2.528. Polyphony 0.0. The test left out 70 unread units. Refitting from random keys on the actual text reached -2.254."
   },
   "class": "read in part",
   "key": "partial",
   "method": "key recovered based on plaintext from external sources",
-  "method_basis": "Two parts. (1) Digit layer, ciphertext-only: the digit substitution of each sheet was recovered from code-vocabulary counts in 299 telegrams (frame_counts.tsv, fit.py), with no plaintext. (2) Code values: from plaintext found outside the cipher sheets: the 1964 print of telegram 6442; the Cipher Bureau's outgoing drafts of 6730, 6731, 6806, 6841, 6655, 7020 and the order 279/II (Vienna sheet of 6732), and of the sibling telegrams 269/II, 3831A/II and 3897A/II; the order printed by Jędrzejewicz for 7169 and the question printed by Pepłoński for 6559; extended by book-breaking in other telegrams. Nine texts have plaintext of their own from these sources (6730, 6731, 6806, 6841, 6655, 7020, 6732: drafts; 7169, 6559: print). Ten have none and are read with the recovered key alone (6756, which has a related January order only, 7168, 6850, 6843, 6258, 6408, 6419, 6678, 7034, 7039); values that rest on such a telegram itself are marked. No historical key or code book was found.",
-  "key_evidence": "A table frozen before any of the four initial sheets was stripped already gave the drafts' values at 13 of 14 valued units of 228/II, 12 of 20 of 222a/II (4 more are numbers), 17 of 23 of 8563/II and 5 of 8 of 11794A/II, against shuffled controls (letters matched 40 v max 29, 33 v 23, 27 v 22, 22 v 18). Eighteen of nineteen substitutions pass the fit rule. 6841 remains provisional. The eleven frame members were refitted after subtracting their own recorded counts. The printed evidence for 6559 is a single quoted question and a paraphrase. The order corresponding to 7169 is in print.",
+  "method_basis": "Two parts. (1) Digit layer, ciphertext-only: the digit substitution of each sheet was recovered from code-vocabulary counts in 299 telegrams (frame_counts.tsv, fit.py), with no plaintext. (2) Code values: from plaintext found outside the cipher sheets: the 1964 print of telegram 6442; the Cipher Bureau's outgoing drafts of 6730, 6731, 6806, 6841, 6655, 7020 and the order 279/II (Vienna sheet of 6732), and of the sibling telegrams 269/II, 3831A/II and 3897A/II; the order printed by Jędrzejewicz for 7169 and the question printed by Pepłoński for 6559; extended by book-breaking in other telegrams. Nine texts have plaintext of their own from these sources (6730, 6731, 6806, 6841, 6655, 7020, 6732: drafts; 7169, 6559: print). Thirteen have none and are read with the recovered key alone (6756, which has a related January order only, 7168, 6850, 6843, 6258, 6408, 6419, 6678, 7034, 7039, 6405, 6388, 6367); values that rest on such a telegram itself are marked. No historical key or code book was found.",
+  "key_evidence": "A table frozen before any of the four initial sheets was stripped already gave the drafts' values at 13 of 14 valued units of 228/II, 12 of 20 of 222a/II (4 more are numbers), 17 of 23 of 8563/II and 5 of 8 of 11794A/II, against shuffled controls (letters matched 40 v max 29, 33 v 23, 27 v 22, 22 v 18). Twenty-one of twenty-two substitutions pass the fit rule. 6841 remains provisional. The fourteen frame members were refitted after subtracting their own recorded counts. The printed evidence for 6559 is a single quoted question and a paraphrase. The order corresponding to 7169 is in print.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.755,
+  "fraction_read": 0.735,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "texts/*_reading.md, counted by replay.py. 333 of 441 cipher words read, 108 holes. Bracketed words count as holes. Otherwise count runs of letters, excluding numerals and clear text. Unknown spans count at minimum extent.",
+  "fraction_read_source": "texts/*_reading.md, counted by replay.py. 397 of 540 cipher words read, 143 holes. Bracketed words count as holes. Otherwise count runs of letters, excluding numerals and clear text. Unknown spans count at minimum extent.",
   "verification": [
    "matched control",
    "key confirms",
@@ -1304,6 +1403,57 @@
     "holes": 6,
     "read_share": 0.667,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Unresolved spans count at minimum extent. The reference number and the qualifier each count as one word of unknown extent."
+   },
+   {
+    "doc": "6405",
+    "label": "6405 · 47522 (46925/II) · Warsaw → Bucharest and Sevastopol, 13 Oct 1920",
+    "state": "read in part",
+    "language": "pl",
+    "transcription": [
+     "texts/6405_sheet.txt"
+    ],
+    "decryption": "texts/6405_decryption.txt",
+    "reading": "texts/6405_reading.md",
+    "translation": "texts/6405_translation.md",
+    "summary": "Warsaw tells Wrangel of the Polish cavalry raid on Korosteń (taken on 10 October) and that the Russian units in Poland, with [Savinkov's] division, are to be sent to the Crimea through Ukraine. No draft; read with the recovered key alone.",
+    "cipher_words": 49,
+    "holes": 15,
+    "read_share": 0.694,
+    "note": "Basis: no plaintext of its own; read with the recovered key alone. The 6442 print of 15 October reports the same raid and date (zarządziło wypad, Korosteń zajęty 10 bm) and names Savinkov."
+   },
+   {
+    "doc": "6388",
+    "label": "6388 · 47548 (46929/II) · Warsaw → Belgrade, 15 Oct 1920",
+    "state": "read in part",
+    "language": "pl",
+    "transcription": [
+     "texts/6388_sheet.txt"
+    ],
+    "decryption": "texts/6388_decryption.txt",
+    "reading": "texts/6388_reading.md",
+    "translation": "texts/6388_translation.md",
+    "summary": "Belgrade is told that, by an order of the Supreme Command, [a visa] for [entry] to Poland is [not possible] for certain officers, who are to be sent directly to Wrangel. Parallel to 6408 (Paris). No draft; read with the recovered key alone.",
+    "cipher_words": 30,
+    "holes": 12,
+    "read_share": 0.6,
+    "note": "Basis: no plaintext of its own; read with the recovered key alone. udzielenie and wizy are marked as in 6408; the predicate after nie is tentative, its sense fixed by the following sentence."
+   },
+   {
+    "doc": "6367",
+    "label": "6367 · 58407 (58935) · Warsaw → Belgrade, 22 Dec 1920",
+    "state": "read in part",
+    "language": "pl",
+    "transcription": [
+     "texts/6367_sheet.txt"
+    ],
+    "decryption": "texts/6367_decryption.txt",
+    "reading": "texts/6367_reading.md",
+    "translation": "texts/6367_translation.md",
+    "summary": "An officer in Belgrade is recalled and placed at the disposal of Division II, and is to hand over his duties to Pęd[…]c[…]. The same formula is read in 7040 and 6375. No draft; read with the recovered key alone.",
+    "cipher_words": 20,
+    "holes": 8,
+    "read_share": 0.6,
+    "note": "Basis: no plaintext of its own; read with the recovered key alone. 8738 is został in the key (three plaintexts); zosta-je needs zosta-, so the word is marked."
    }
   ],
   "key_file": [
@@ -1490,6 +1640,31 @@
     "item": "6678 [źródło?] powyższ[ej]",
     "blocker": "no-key-material",
     "detail": "The noun is supported by other requests but remains tentative. The key has e where a genitive singular requires ej. No matching copy resolves the agreement."
+   },
+   {
+    "item": "6405 je[go?] życz[eniem], [Korosteń?], [jako?]",
+    "blocker": "illegible",
+    "detail": "The first digit of the twelfth group is overstruck (2 or 8); with 2 the unit after je is open and 6123 życz- follows (with 8 it would be ich). 9868 has no value. The first spelling of the name (5016 ko, 6736) and 0240 jako are tentative."
+   },
+   {
+    "item": "6405 Koroste[ń], obecne[j], wszystkie oddziały […], Polsc[e], dywizj[ą], [Sawinkowa?], zosta[ną], najbliższ[ym], skierowan[e], […], Ukrain[ę]",
+    "blocker": "no-key-material",
+    "detail": "Kor- and ost- under length signs are set from this name (the 6442 print reports the raid and date); 8500 gives en. 9283-6432 and 9906-7635 have no values. Sa-win-kow-a: win and kow-a come from the printed texts of 7169 and 6442, which names Savinkov; the identification stays marked. 8738 is został in the key (zosta- needed here). The e of skierowane depends on the stained first digit of [8|6]4977."
+   },
+   {
+    "item": "6388 […], Nr 3[…], Nr […]2/2, z […] październik[a], […]nym, […]",
+    "blocker": "no-key-material",
+    "detail": "The opening reference, the numbers, the day and the end (6202, 8980, 4843, 7243, 4421, 1470) have no values; the head before the six-letter sign (6775) is unknown. No draft of 46929/II was found."
+   },
+   {
+    "item": "6388 [udzielenie?] [wizy?] na [wjazd?] … nie[możliw?]e",
+    "blocker": "no-key-material",
+    "detail": "udziel- and wiz- rest on contexts (marked as in 6408); 1343 and 1866 are tentative (one place each)."
+   },
+   {
+    "item": "6367 […] (day), […], zosta[je], przeznacz[ony], Nacz. Dow.[…], […], Pęd[…]c[…], […]",
+    "blocker": "no-key-material",
+    "detail": "The day (3491) and the unit after grudnia (8509) have no secure value; 8738 is został in the key where zosta- is needed; 7212 ony is tentative; the successor's name (0143, 9243, 5856) is open; one terminal digit is left over. No draft of 58935 was found."
    }
   ]
  }

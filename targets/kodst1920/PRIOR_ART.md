@@ -138,3 +138,15 @@ Web searches used “nie walczy żaden fiński oddział” “1920” Helsingfor
 “I.301.8.640” “27717/II” “28161/II” cipher Polish military Helsinki. No matching decipherment was identified.
 The two July messages carry the same reference. The September request resembles the earlier draft 222a/II
 but has a different date, reference and closing phrase.
+
+## 6405, 6388 and 6367 (searches of 11 December 2026)
+
+The catalogue lists all three sheets as open ("No exact reading was located in the sources checked").
+
+* **Cyphersolver PRs and issues (all states).** Searched for 47522, 46925, 47548, 46929, 58407, 58935, "6405", "6388", "6367"
+  and Korosteń: no hits.
+* **Zenodo.** "46925/II" and "46929/II": no records; "58935": ten unrelated records (biology, medicine, transport).
+* **Print.** The 6442 print (15 October 1920) reports the raid on Korosteń and its date, the same event as 6405, and
+  names Savinkov; it is a different telegram, used here as a parallel, not as the plaintext of 6405.
+
+No earlier reading of these three sheets was found; `prior_solution.exists` stays "unknown" for the reasons above.
