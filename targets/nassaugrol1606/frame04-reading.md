@@ -183,8 +183,8 @@ x=1307–1383, y=799–827. The following clear and cipher mixture
 still contains gaps. The clear word just before *bedacht bin*
 has been read as *allein* and as *allweg* by the two readers.
 
-A later clear phrase *bey dieser* precedes the alphabetic run
-`gelege{dnx}{akt}hei{akt}`. Both frames show a top-left corner
+A later clear phrase *bey dieser* precedes two alphabetic runs.
+The second gives `gelege{dnx}{akt}hei{akt}`. Both frames show a top-left corner
 between the n and h, and the word ends in the same basic shape.
 The leading reading is *gelegentheit* (modern *Gelegenheit*,
 “occasion”). *Gelegenkheit* remains possible if the interior
@@ -197,9 +197,16 @@ The Deutsches Rechtswörterbuch records *gelegentheit* in an
 early Low German legal quotation. Matthias Kramer's 1719
 dictionary lists *Gelegentheit* as a Dutch equivalent of
 German *Gelegenheit*. They establish regional parallels for
-the t spelling. The letter's translation *on this occasion*
-follows the clear *bey dieser* and the sense shared by both
-candidate spellings.
+the t spelling. Both candidate spellings support the same sense.
 
 [Deutsches Rechtswörterbuch, Gestalt](https://drw-www.adw.uni-heidelberg.de/drw-cgi/zeige?index=lemmata&term=Gestalt)
 · [Kramer, 1719, Gelegenheit](https://www.dbnl.org/tekst/kram004koni01_01/kram004koni01_01_0008.php)
+
+The preceding ten-sign run (frame 4 x=1700–1805, y=928–965)
+fits *betrangten*, modern *bedrängten*, with the adjective
+agreeing with *dieser*. The outlines match the candidate,
+but the replay withholds the dots throughout this run.
+It is covered in frame 3. The whole phrase may mean “in
+these difficult circumstances”. A 1594 Reichstag document
+has *hochbetrangte* with a manuscript variant *bedrangte*.
+[Reichstagsakten, 1594, no. 290](https://reichstagsakten.de/text.php?doc=rta1594dok290)
