@@ -212,3 +212,37 @@ print(sorted({(r[5], r[7]) for r in rows if r[6] == "ring"}))
 print([(a[2], b[2]) for a, b in pairwise(rows)
        if a[0] == b[0] and a[5] == "r4.2" and b[6] == "ring"])
 ~~~
+
+### Treating the preceding arm as a possible filler
+
+Family r4.2 has five classified occurrences. Temporarily
+omit all five and search for nonoverlapping repeats
+of two through eight fully classified signs. No repeat
+uses a new adjacency created by the omissions.
+For the terminal ring specifically, dropping v15.16
+leaves the unresolved v15.15 as its predecessor.
+Dropping v15.15 as well would put the ring after the
+dotted left-open bracket v15.14, but that bracket has
+no classified ring immediately after it elsewhere.
+The trial supplies no basis for treating the arm as
+filler or assigning the ring.
+
+~~~python
+from collections import defaultdict
+from itertools import combinations
+
+from last_line import transcription
+
+rows = [(i, r) for i, r in enumerate(transcription()) if r[5] != "r4.2"]
+for width in range(2, 9):
+    groups = defaultdict(list)
+    for i in range(len(rows) - width + 1):
+        window = rows[i:i + width]
+        families = tuple(r[5] for _, r in window)
+        if window[0][1][0] == window[-1][1][0] and "?" not in families:
+            joined = window[-1][0] - window[0][0] >= width
+            groups[families].append((i, joined))
+    print(width, [(i, j) for group in groups.values()
+                  for (i, joined_a), (j, joined_b) in combinations(group, 2)
+                  if j - i >= width and (joined_a or joined_b)])
+~~~
