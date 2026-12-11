@@ -112,3 +112,17 @@ r2.19 unclassified. This raises the classified count to
 
 Run `python inspect_signs.py /path/to/scans cups.png r5.11 r2.19 r6.21 r10.28 v5.18`
 for the underlying comparison.
+
+A direct comparison with the facing sign **v2.8**
+clarifies the overlap at **r2.19**. The longer stroke
+at the right of the recto crop, which crosses the
+horizontal and continues below, is darkest when read
+from the verso. The shorter upright to its left and
+the downward angular bowl are clearer on the recto.
+Those features reproduce the body of **r5.11**.
+Assign r2.19 to that family provisionally, retaining
+v2.8 as unresolved. The family now has two occurrences.
+The latest ledger has **822 of 1,108** positions
+classified in **94** full-form families.
+
+Replay with `python inspect_signs.py /path/to/scans cups.png r2.19 v2.8 r5.11 v5.18`.
