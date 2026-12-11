@@ -1,0 +1,4 @@
+# Witness: I.301.8.653/6, PDF pp.119–120
+Chicherin to Litvinov in Copenhagen, original no.1272, series 625, 2 May 1920. ROSSIA 81975 (same closing in both). p119 Lwów typed primary witness has 195 groups and 974 literal slots. One obliterated token following gutxx is struck out and not counted as active body. p120 separate witness has a substantial explicit radio interference gap; transcribed separately, not treated as a continuation. For the 975-slot trial only, replace the five malformed groups in primary with p120's five-letter readings or masked characters: indices 0,143,156,157,167 respectively ioma?, ?emin, ieexv, e?zem, w?alx. Other differing readings not editorially normalized. Both copies checked visually, with unresolvable glyphs '?'. No Polish plaintext or decipherment worksheet.
+
+Blind sample starts at primary group 19 (one-based).

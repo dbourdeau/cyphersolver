@@ -1,0 +1,52 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v1.json",
+ "name": "carranza1916 (#5527 -> #5653) cross-document unseen holdout (171 tokens, 8 runs) v1",
+ "measured_at": "2026-12-11T10:15:15Z",
+ "manifest": "MANIFEST_v1.sha256",
+ "manifest_sha256": "2bc0c251839b41c21cc947a3537b936d2d19134de17ce42ae5b80db14749a1ca",
+ "frozen_files": {
+  "PROTOCOL_v1.json": "968b8ea96d9f4ca2a779661f42c9dfd4a78b2b1363619019e60fdecb3cc09da1",
+  "key_v1.tsv": "ac6c6fff8fb74c4cb8302ed9be74a1f7d1ae232f38f6be68aa93df160144f2d9",
+  "holdout_v1.txt": "7a164728d9c85bd8d83ac80d88f32dd0913ef825bcfa69407d1882a4ca5245ca",
+  "lexicon_v1.txt": "669fd25b7ba42abfd863e0c424f935c6e6ddd7d4d86ea07cca90ca0c11f8dd5a"
+ },
+ "git": {
+  "manifest_commit": "051f923f315b5ab2e3df69d44b89a4dc26edd19c",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v1.sha256.tsr",
+   "time": "2026-12-11T10:15:03Z"
+  },
+  "head_at_measure": "051f923f315b5ab2e3df69d44b89a4dc26edd19c"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.12.10",
+ "metric": "lex",
+ "groups": 171,
+ "coverage": 1.0,
+ "score": 0.7018,
+ "controls": {
+  "n": 9999,
+  "seed": 55275653,
+  "best": 0.2398,
+  "p95": 0.1404,
+  "mean": 0.0706,
+  "sd": 0.0399,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.0001,
+ "z": 15.83,
+ "criterion": {
+  "threshold": 0.4,
+  "margin": 0.12,
+  "bar": 0.4
+ },
+ "verdict": "VALIDATED"
+}
