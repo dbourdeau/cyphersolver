@@ -9434,3 +9434,25 @@ for face in ("179r", "179v"):
     best = min(cut[0] for cut in cuts)
     print(face, mask, [cut for cut in cuts if cut[0] == best])
 ~~~
+
+### Inspecting the two signs a toneles reading would skip
+
+Position 198 is the last sign of r.11. On the native
+recto it has a horizontal head and a lower loop,
+with background speckling around its foot. Position
+200 is the second sign of r.12. It is a tall,
+independent S-shaped stroke with a dot below. It
+stands between the crossed `loop4` and the group
+labelled `18`. Both positions show ink in the form
+of a complete sign. Neither shows a separate stroke
+through the whole sign comparable to a cancellation.
+
+Rotate the native p. 33 image counterclockwise and
+use (930, 910)–(997, 953) for the first group and
+(347, 940)–(466, 983) for the second. Coordinates
+are half-open on the 1100 × 1700 upright image.
+The graphic check supports retaining both positions
+under the preceding comparison with *toneles*.
+The initial sign of *toneladas* still lacks an
+independent letter value.
+[Mena García, printed p. 251, PDF p. 33](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
