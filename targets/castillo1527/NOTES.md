@@ -2093,3 +2093,41 @@ capacity. This gives no accepted example of plain 3 as a null.
 Dropping 191 for *quinze* still requires a local explanation.
 [Colour recto, PDF p. 60](https://www.archivonacional.go.cr/web/educativo/catalogo_pacifico.pdf#page=60)
 · [Publisher's verso](https://journals.openedition.org/caravelle/docannexe/image/672/img-2.png)
+
+### 2026-12-12 — A competing freight-price construction
+
+Mateo de Lezcano himself reported that Governor Castañeda
+chartered him a ship **en mill e quinientos pesos de oro**
+to carry horses and other property to Peru. This supplies
+a regional example of **en** immediately before a total
+freight price. The other testimony about Lezcano records
+500 pesos being given. These are separate statements, and
+the figure given for one payment does not by itself establish
+the total charge. Castillo's letter could use a different
+construction from either witness.
+
+With both freight prepositions and the whole vessel and fare
+clause withheld, positions 202–204 give `sor` from either face.
+Of the tested connectors, *por* costs one substitution,
+*en*, *a* and *de* cost three edits each, and *costó* costs four.
+The printed parallel makes *en* a real historical alternative
+but does not improve its fit to Castillo's signs. Retain
+bracketed *por*. [Lezcano's statement, PDF p. 4](https://sajurin.enriquebolanos.org/docs/AVB-CS-T4-DOCUMENTO%20312%20-%20125.pdf#page=4)
+· [Other testimony, question XI](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo04.pdf#page=44)
+
+Run from this directory:
+
+```python
+from capacity_check import distance, pattern_at, sign_evidence
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+excluded = ((142, 144), (177, 231))
+for face in ("179r", "179v"):
+    words = [w for w in rows("word_alignment.tsv")
+             if w["from"].startswith(face) and w["to"].startswith(face)
+             and all(int(w["last"]) < lo or int(w["first"]) > hi for lo, hi in excluded)]
+    pattern, counts = pattern_at(signs, sign_evidence(signs, words), 202, 204)
+    print(face, pattern, counts)
+    print([(word, distance(pattern, word)) for word in ("por", "en", "a", "de", "costo")])
+```

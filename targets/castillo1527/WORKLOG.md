@@ -86,3 +86,4 @@
 - 2026-12-12 — Let the vessel phrase move within the clause and across the entire recto. On recto evidence the only local one-edit match remains un barco de at 177–185. The other global hit falls inside the landing date.
 - 2026-12-12 — Tested joint vessel and capacity readings under one value per sign. Batel conflicts with toneladas at their shared tDouble sign even without the outside witness cavallo.
 - 2026-12-12 — Rechecked the capacity's 3 against the same 3 ff sequence at the end of Granada and the following e. The comparison supports retaining the numeral in the diplomatic copy, with no established null example elsewhere.
+- 2026-12-12 — Checked Lezcano's first-person charter statement for en before a freight total. In Castillo the literal sor remains closer to por on both faces.
