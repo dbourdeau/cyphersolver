@@ -956,3 +956,39 @@ print([(value, sites) for value, sites in positions.items() if len(sites) >= 4
 print(sum(freq * (ending[0][n] + ending[1][n]) / comb(len(slots), n)
           for n, freq in frequencies.items()))
 ~~~
+
+### Immediate neighbors of the sixfold pair across line ends
+
+Join the written lines, leaving doubtful groups in place.
+All six copies of **62 39** still have distinct immediate
+predecessors and distinct immediate successors. Two of
+the successors are on the next written line.
+
+| Start | Preceding group | Following group |
+| --- | ---: | ---: |
+| L2:5 | 36 | 145 |
+| L15:12 | 43 | 108 |
+| L16:7 | 146 | 86 |
+| L17:13 | 147 | 59 |
+| L18:5 | 52 | 89 |
+| L18:13 | 104 | 60 |
+
+Joining the lines also produces **39 59** across
+L17–18, a second occurrence of the pair at L8:2–3.
+The written line end may therefore hide genuine
+adjacencies, but it hides no exact three-group
+extension of the sixfold pair. The longer match
+on L18 still depends on allowing the intervening
+52 in one of its two occurrences.
+
+~~~python
+from check_candidates import read_groups
+
+rows = read_groups()
+values = [None if doubtful else value for _, _, value, doubtful in rows]
+for i in range(1, len(values) - 2):
+    if values[i:i + 2] == [62, 39]:
+        print(rows[i][:2], values[i - 1], values[i + 2])
+    if values[i:i + 2] == [39, 59]:
+        print("39 59", rows[i][:2], rows[i + 1][:2])
+~~~
