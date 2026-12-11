@@ -200,3 +200,5 @@
 - 2026-12-12 — Checked the primary instructions for Moreno’s Santo Domingo–Higueras route and documented the Santiago and Trinidad calls as a separate voyage comparator.
 
 - 2026-12-12 — Checked the date range of the main Cuban accounts and found an earlier printed fiscal summary of gold brought from Higueras. It identifies no individual carrier.
+
+- 2026-12-12 — Extracted the dated Santo Domingo–Jamaica–Trujillo itinerary from Salcedo, including his thirty-day weather delay.

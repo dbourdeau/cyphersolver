@@ -6565,3 +6565,25 @@ Higueras and Cuba close to the period of the cipher, while
 leaving a Cuban stop on Castillo's voyage conjectural.
 [PARES, Contaduría 1174](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/116133)
 · [Published Cuban accounts, doc. 90](https://www.gutenberg.org/cache/epub/56051/pg56051-images.html)
+
+### Salcedo's dated voyage by way of Jamaica
+
+Salcedo's 31 December 1526 dispatch supplies a dated
+comparison on the same endpoints. He left Santo Domingo on
+**8 September**, entered the port of **Sevilla in Jamaica**
+on **17 September**, was held there by weather until
+**17 October**, and anchored outside Trujillo on **24 October**.
+The dispatch identifies this stop as Jamaica, even though
+it also gives the name *Santiago*. The intervals are nine
+days before the stop, thirty days waiting there, and seven
+days from resuming the voyage to Trujillo. The ship Salcedo
+bought for the voyage sailed with a second vessel loaded
+with supplies on Cortés's orders and diverted by the audiencia.
+The letter also reports a separate vessel from Hispaniola
+and a brigantine from Cuba already at Trujillo.
+
+This voyage gives a concrete example of both a Jamaica route
+and a weather delay on the same corridor. Its September and
+October intervals do not establish Castillo's route, duration,
+or the weather on his later crossing.
+[Salcedo, doc. XXX, PDF pp. 1–3](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2030.pdf#page=1)
