@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "16231223a",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "HHStA Wien, Staatenabteilungen, Türkei I, Kt. 109, Kv. 1, fol. 166r-169v (Hungaricana regest 59078; QhoD o:kuse.l.hbg.16231223a)",
    "year": 1623,
    "date": "1623-12-23",
@@ -32,12 +32,12 @@
     "by": "llm from images",
     "source": "Two independent blind transcriptions (x, y; lanes C_1223_*) by Claude for Andreas Jäger from the QhoD facsimiles, with a neutral sign list and no key or decipherment; after decryption they agree on 99.4% of 4,036 letters (weakest passage 93.0%).",
     "image_quality": "good",
-    "notes": "Not compared with the images by the project: gams.uni-graz.at was refused by the review session's network on 8 Dec 2026."
+    "notes": "Not compared with the images by the project on 8 Dec 2026 (gams.uni-graz.at refused). Image check of the probable words by Craig Vander Galien, issue #1876 (image_check_1876.tsv); passage 42 checked here on facs_7, 11 Dec 2026."
    }
   },
   {
    "id": "16240427",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "HHStA Wien, Staatenabteilungen, Türkei I, Kt. 109, Kv. 2, fol. 151r-152v (Hungaricana regest 59133; QhoD o:kuse.l.hbg.16240427)",
    "year": 1624,
    "date": "1624-04-27",
@@ -64,7 +64,7 @@
     "by": "llm from images",
     "source": "Two independent blind transcriptions (lanes D_rest, D_rest_y) by Claude for Andreas Jäger from the QhoD facsimiles.",
     "image_quality": "good",
-    "notes": "Not compared with the images by the project (GAMS refused, 8 Dec 2026)."
+    "notes": "Not compared with the images by the project (GAMS refused, 8 Dec 2026). Image check of 28 probable words by Craig Vander Galien, issue #1876 (image_check_1876.tsv)."
    }
   }
  ],
@@ -171,10 +171,28 @@
    "technique": [
     "other"
    ]
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "Craig Vander Galien (issue #1876): Kurtz's cipher of 29 Aug 1624 and its chancery copy confirm three sign identifications: the doubled right-opening C = o (copy: soldatescha, solte), the tall angular z = z (zu bringen, zu befahren), a written 2 7 = e f, not 27 = a (befunden, befurdert). The repository's own test of that pair (blindtest_0829.txt) has befunden where key A gave baunden.",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "Image check of 35 probable words on the QhoD facsimiles (Craig Vander Galien, issue #1876; image_check_1876.tsv): 7 in 16231223a and 28 in 16240427 move from probable to sure, no reading changed. 16231223a 721 of 756 sure (95.4%), 16240427 523 of 542 (96.5%). Review round 11 Dec 2026: counts recomputed, passage 42 (Bethlen, the large triangle) seen on facs_7; the other 34 signs not checked one by one.",
+   "result": "worked",
+   "technique": [
+    "other"
+   ]
   }
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "The key was rebuilt from the interlinear decipherment of the time on Kurtz's letter of 12 Dec 1623 in the same series and edition (24 passages), then applied to the two letters, which have no decipherment; 20 sign forms first seen in 1624 were valued by hill climbing against a model of the edition's clear text. A sibling's decipherment in the same series is adjacent plaintext in this project's usage (README Conventions); no key sheet of the time is known.",
@@ -201,13 +219,20 @@
     "note": "found the catalogue 1227 items online in the QhoD edition (issue #1101)",
     "date": "2026-11-30",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1101"
+   },
+   {
+    "who": "vandergalien",
+    "role": "verification",
+    "note": "Image check of the probable words (issue #1876)",
+    "date": "2026-12-11",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1876"
    }
   ],
   "gaps": [
    {
-    "item": "40 probable words in 16231223a and 45 in 16240427 (choices between transcriptions x and y, digit-pair splits)",
+    "item": "33 probable words in 16231223a (including the two 27 groups in section 14) and 17 in 16240427 (including uber Venedig), left after the image check of issue #1876",
     "blocker": "not-attempted",
-    "detail": "Each needs the sign looked at on the QhoD facsimile; the review session could not reach gams.uni-graz.at on 8 Dec 2026."
+    "detail": "Each needs its sign looked at on the QhoD facsimile (gams.uni-graz.at/<pid>/facs_N answers by curl since 11 Dec 2026). Both letters are over 95% without them."
    },
    {
     "item": "16231223a/23: sign after fr (high loop with dot); large half-circle word sign read as the Sultan",
@@ -224,11 +249,11 @@
    {
     "doc": "16231223a",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "summary": "Kurtz reports from Constantinople that Ali Aga, agent of the vizier of Buda at the Porte and newly çavuş başı, who governs the grand vizier, offers for 8,000 reichstaler for himself and 5,000 for the grand vizier to communicate and soften the orders and have Bethlen's troops withdrawn; Kurtz gives a bond and will borrow the 5,000, the bill of exchange through Bonacina not having arrived; the Persian envoy secretly announces his king's resolve to make war on the Turks.",
-    "read_share": 0.9444,
+    "read_share": 0.9537,
     "cipher_words": 756,
-    "holes": 42,
+    "holes": 35,
     "transcription": [
      "contributor_jaeger/daten/lanes/C_1223_p1_x/abschrift.txt",
      "contributor_jaeger/daten/lanes/C_1223_p23_x/abschrift.txt",
@@ -242,17 +267,17 @@
      "by": "Claude Opus 5.5, maintainer review",
      "date": "2026-12-08",
      "reader_kind": "model",
-     "note": "Read the contributor's reading file passage by passage: each cipher passage construes as German and joins the edited clear text around it (shown per passage); the doubtful words are listed with their grade, and the content matches the decipherments of the time of 6 and 26 Jan 1624. Grade B because 40 words are probable, not sure."
+     "note": "Read the contributor's reading file passage by passage: each cipher passage construes as German and joins the edited clear text around it (shown per passage); the doubtful words are listed with their grade, and the content matches the decipherments of the time of 6 and 26 Jan 1624. Grade B because 40 words were probable, not sure; 33 after the image check of issue #1876 (11 Dec 2026)."
     }
    },
    {
     "doc": "16240427",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "summary": "Kurtz tells the president of the Hofkriegsrat that the English and Dutch ambassadors, at Bethlen's instigation, work against the Emperor with the new grand vizier; Tatars and Bosnian troops are held ready; the Venetian bill of exchange covers only 16,065 ducats; he has borrowed up to 10,000 ducats to pay Ali Aga.",
-    "read_share": 0.9133,
+    "read_share": 0.9649,
     "cipher_words": 542,
-    "holes": 47,
+    "holes": 19,
     "transcription": [
      "contributor_jaeger/daten/lanes/D_rest/abschrift.txt",
      "contributor_jaeger/daten/lanes/D_rest_y/abschrift.txt"
@@ -265,17 +290,17 @@
      "by": "Claude Opus 5.5, maintainer review",
      "date": "2026-12-08",
      "reader_kind": "model",
-     "note": "Read the reading file: the three passages are one running text and construe as German throughout (Bethlen's lobbying with the English and Dutch ambassadors, the bill of exchange, the loan for Ali Aga); two word signs are unvalued and 45 words probable. Grade B."
+     "note": "Read the reading file: the three passages are one running text and construe as German throughout (Bethlen's lobbying with the English and Dutch ambassadors, the bill of exchange, the loan for Ali Aga); two word signs are unvalued and 45 words probable (17 after the image check of issue #1876, 11 Dec 2026). Grade B."
     }
    }
   ],
   "key_file": [
    "contributor_jaeger/key_system1.tsv"
   ],
-  "fraction_read": 0.9314,
+  "fraction_read": 0.9584,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "contributor_jaeger/daten/wortzaehlung.json",
+  "fraction_read_source": "contributor_jaeger/daten/wortzaehlung.json, with the 35 upgrades of image_check_1876.tsv: 1,244 of 1,298 words sure",
   "first_break": true
  }
 }

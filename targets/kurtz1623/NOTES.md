@@ -1,6 +1,6 @@
 # kurtz1623: Kurtz von Senftenau's main cipher, letters of 23 Dec 1623 and 27 Apr 1624
 
-Status: in progress
+Status: both letters measured over the read bar after the image check of issue #1876 (11 Dec 2026); write-up pending.
 
 Catalogue 1227 (in part: regests 59078 and 59133).
 
@@ -40,10 +40,16 @@ series), not ciphertext-only and not a key of the time.
 |---|---|---|---|---|---|
 | 16231223a | 756 | 714 | 40 | 2 | 94.4% |
 | 16240427 | 542 | 495 | 45 | 2 | 91.3% |
+| 16231223a, after the image check (#1876) | 756 | 721 | 33 | 2 | 95.4% |
+| 16240427, after the image check (#1876) | 542 | 523 | 17 | 2 | 96.5% |
+
+Leaving out the seven words in ordinary script in each letter: 714 of 749 (95.3%) and 517 of 535
+(96.6%). Both letters reach 95% on either count, December by two words. Overall 1,244 of 1,298 (0.958).
 
 Reading files: `daten/lesung_*.md` (every change with its reason and grade) and
-`daten/lesefassung_*.md` (the reading), English in `readings.csv`. Both letters are under the read bar:
-probable words count as holes. The content agrees with the decipherments of the time of 6 and 26 Jan
+`daten/lesefassung_*.md` (the reading), English in `readings.csv`. Probable words count as holes; by
+the contributor's count both letters were under the read bar, and after the image check below both are
+over it. The content agrees with the decipherments of the time of 6 and 26 Jan
 1624 (the deal with Ali Aga: 8,000 for him, 5,000 for the grand vizier, a bond for 13,000).
 
 Edition corrections the contributor proposes from the 12 Dec 1623 key passages (not checked here):
@@ -63,10 +69,36 @@ passage 13 "dreyssig tausent", not 3,000; passage 15 "amovirung".
   not verifiable as blind. The 5-gram model's corpus (`tei_corpus`, left out of this filing) holds the
   edition's printed decipherments, and the values of the new 1624 signs were fitted with that model.
 - **Not checked here:** the transcriptions against the images (gams.uni-graz.at refused by the
-  network on 8 Dec 2026); the archive's own scripts were not run.
+  network on 8 Dec 2026); the archive's own scripts were not run. Since checked in part: the 35 words
+  of the image check below (issue #1876, passage 42 seen here on facs_7).
 - `contributor_jaeger/SHA256SUMS.txt` lists the whole Zenodo archive; `tei/`, `tei_corpus/` and
   `daten/lm5.json` were left out (edition copies and a derived model), and the Althan files moved to
   `targets/kurtzalthan1624/contributor_jaeger/`.
+
+## Image check (issue #1876, 11 Dec 2026)
+
+Craig Vander Galien (GitHub CraigVG) checked the probable words where transcriptions x and y disagree
+on the QhoD facsimiles, with AI tools under his direction. Every reading stays Jäger's; 35 words move
+from probable to sure (`image_check_1876.tsv`, one row per word):
+
+- **Doubled, right-opening C = o** (NEU_E in x, NEU_C2 in y; one sign in all 23 places of 27 Apr 1624).
+  In Kurtz's cipher of 29 Aug 1624 (`o:kuse.l.hbg.16240829b1`) it stands where the chancery copy
+  (`o:kuse.l.hbg.16240829`) has o in *soldatescha* and *solte*.
+- **Tall angular z with a curled foot = z** (NEU_Z / NEU_ZETT; three words in April). The copy of
+  29 Aug has *zu bringen* and *zu befahren* there; key A had no value for it.
+- **A written 2 7 read as two signs, e f** (not 27 = a): *befurdert* (14) and *befunden* (26) in
+  December. The 29 Aug copy has *befunden* where the key-A decryption of the cipher gave *baunden*.
+- Single forms on the facsimile: *summa* (21, 24; bar over the m-triangle), *leidenlichen* (22; 9 = d),
+  *vilerley* (41; C_REV = l), *Bethlen* (42; the large broad-based triangle glossed *Bethlem* on the
+  12 Dec 1623 sheet), *hulf* and *obs* (April, passage 1).
+
+Checked here (review round 11 Dec 2026): the counts (714 + 7 = 721 of 756; 495 + 28 = 523 of 542); the
+29 Aug pair in the repository's own test (`contributor_jaeger/daten/blindtest_0829.txt`: *befunden*
+against *baunden*, *zu bringen* where key A left the z blank, *soldatescha* with the o); and passage 42
+on the facsimile `https://gams.uni-graz.at/o:kuse.l.hbg.16231223a/facs_7` (f. 169): the triangle after
+"sorf" is clearly larger and broader-based than the small m-triangles of the same page. The other 34
+sign forms were not checked one by one; Craig offered crops with page and pixel positions on request.
+GAMS answers by curl at `.../facs_N` (the `IMAGE.N` route returns 404).
 
 ## Transcription doubts
 
@@ -78,8 +110,10 @@ passage 13 "dreyssig tausent", not 3,000; passage 15 "amovirung".
 
 ## Remaining gaps
 
-- 85 probable words (40 + 45): each needs its sign looked at on the QhoD facsimile. Blocker: none from
-  outside; GAMS was unreachable from the review session only.
+- 50 probable words after the image check of issue #1876: 33 in 16231223a (including the two 27 groups
+  in section 14) and 17 in 16240427 (including *uber Venedig*). Blocker: not-attempted; each needs its
+  sign looked at on the QhoD facsimile (GAMS answers by curl at `.../facs_N` since 11 Dec 2026). Both
+  letters are over 95% without them.
 - 16231223a/23: the large half-circle word sign read as "Sultan" (single use, from sense). Open code.
 - 16240427/1: a Gamma-shaped and a box-shaped word sign (a person at the Porte; a party allied with
   England). Single uses, no decipherment. Open codes.
@@ -88,8 +122,9 @@ passage 13 "dreyssig tausent", not 3,000; passage 15 "amovirung".
 
 ## Escalation
 
-1. Image check of every probable word and digit-pair split on the QhoD facsimiles (from a network
-   that reaches gams.uni-graz.at, or with Chrome). If most resolve, both letters may pass 95%.
+1. Image check of every probable word and digit-pair split on the QhoD facsimiles. Done for 35 words
+   (issue #1876, 11 Dec 2026, `image_check_1876.tsv`): both letters pass 95%. The 50 left can be
+   checked the same way.
 2. Look for the word signs in other Kurtz letters with a decipherment of the time in the edition.
 3. Ask the HHStA whether a decipherment of 59078 or 59133 is filed elsewhere (the contributor could
    not reach the archive's information system).
