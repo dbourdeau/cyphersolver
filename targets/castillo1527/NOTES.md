@@ -3110,3 +3110,33 @@ It leaves open why a 3 stands there if the number
 was fifteen.
 [Spanish exhibition plate, PDF p. 33](https://www.accioncultural.es/media/Default%20Files/activ/2013/Publica/pacifico/3-DESCUBRIMIENTO.pdf#page=33)
 · [Mena García, printed p. 251, PDF p. 33](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
+
+### A dot beside the 3 in *para*
+
+At r.1.14 the native bitonal recto also shows a plain
+3 with a detached dot on its right. It is the first
+**a** of *para*, inside the word rather than at its
+end. In that line the signs for *para* are `35 3 13
+circM`. Other accepted words supply fourteen
+witnesses for **a** at this 3 once *para* is withheld.
+The comparison therefore gives a clear instance of
+a dotted 3 carrying a letter. The mark near r.20.10
+is a weaker control because it is in the conjectural
+*hallamos*. This comparison does not establish a
+function for the dots, but their presence alone
+cannot justify dropping 191 in the capacity.
+
+In the native upright PDF extraction compare the
+plain 3 and dot inside x690–1000, y532–578 on the
+first line with the capacity crop x595–810,
+y893–957. Both are on printed p. 251.
+[Mena García, PDF p. 33](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
+
+~~~python
+from capacity_check import pattern_at, sign_evidence
+from replay import rows
+
+groups = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+words = [w for w in rows("word_alignment.tsv") if int(w["first"]) != 13]
+print(groups[12:16], pattern_at(groups, sign_evidence(groups, words), 14, 14))
+~~~
