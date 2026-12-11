@@ -548,3 +548,35 @@ for i, (score, starts) in enumerate(observed):
     print(PHRASES[i], score, len(starts), [rows[start][:2] for start in starts],
           equal_or_better[i])
 ~~~
+
+## The Spanish ambassador's papers in Milan and Simancas
+
+Carlos Manuel de Este, marqués de Borgomanero, was appointed
+ordinary ambassador at the imperial court by Charles II.
+Cremonini cites a copy of the **5 August 1679** appointment
+in the **Archivio Storico Civico di Milano, Fondo Belgioioso,
+cartella 2**. The same cartella preserves correspondence
+from his embassy, including his **23 January 1683** letter
+to Charles II. Milan's archive survey independently lists
+Charles II's papers under cartelle **2 and 82**, and
+Queen Mariana's under **1, 2 and 70**. Cartella 2 is
+therefore a specific lead for the Spanish side of the
+exchange. The survey lists both originals and copies in
+the fund, without identifying a letter of 8 February or
+14 April 1680.
+[Cremonini, pp. 199–200, nn. 66 and 69](https://docecalles.com/wp-content/uploads/2020/06/baja-web-visperas-sucesion.pdf#page=200)
+· [Milan archive survey, PDF p. 51](https://www.comune.milano.it/documents/7103577/7170127/Libri%26Documenti_10%2C%2B1%2B%281984%29.pdf/34f20dd6-d882-a93d-59ce-18d9897c6fa6?t=1782315249391#page=51)
+
+In Simancas the guide lists **Estado, Negociación de
+Alemania, legajos 3948–3954** for drafts of dispatches
+covering 1654–1699. This puts 1680 in a different
+run from the pre-1679 draft series (2449–2491).
+The Council of State consultations, decrees and notes
+are in **3918–3942** for 1620–1699. Rodríguez Hernández
+locates a Council consultation of **14 November 1680**
+in **legajo 3921**. This confirms material from the
+right year in that run. The November consultation
+concerns recruitment and gives neither the subject
+of the cipher nor a dated record of its arrival.
+[Simancas research guide, PDF p. 74](https://www.cultura.gob.es/va/dam/jcr%3A2794ac18-dfaf-4a7c-99a6-3a7e897b3e5c/guia-del-investigador.pdf#page=74)
+· [Rodríguez Hernández, n. 93](https://gredos.usal.es/bitstream/10366/121667/1/El_precio_de_la_fidelidad_dinastica_cola.pdf#page=26)
