@@ -578,3 +578,30 @@ The foot-block **p** is at (475, 101)–(529, 151)
 on the 1384 × 286 detail.
 [BnF, upper detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/4743,864,2865,723/max/0/default.jpg)
 · [Foot block](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f40/1314,4912,2769,573/max/0/default.jpg)
+
+### A third short-tailed p in principaux
+
+In the first foot-block line, the sign after *les*
+has the same small right loop and short descending
+stroke ending in a dark left foot as the **p** in
+*depuis* and *protestans*. A much longer diagonal
+starts above it and runs down to the right. The
+diagonal belongs to the following sign, aligned
+with **r**. Both strokes can be seen separately
+in the crop. The initial **p** therefore has two
+supporting contexts elsewhere in the dispatch.
+
+This resolves the particular objection in the
+November foot-block comparison, which described
+the initial as an **r**-like form. It gives
+*principau-* before the two signs discussed in
+the plural-ending comparison. Their exact values
+remain open.
+
+Compare (270, 28)–(625, 107) and
+(475, 101)–(529, 151) on the 1384 × 286
+foot detail. The third control is upper-block
+3.18, at (704, 115)–(759, 179).
+[BnF, view 40 foot block](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f40/1314,4912,2769,573/max/0/default.jpg)
+· [View 41 detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/4743,864,2865,723/max/0/default.jpg)
+· [November comparison](../../research/dudout_2026-11-17_chasteauneuf2842/ALIGNMENT.md)
