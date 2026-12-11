@@ -522,6 +522,11 @@ crop. In frame 3 (x=1339–1472, y=1508–1539) the
 ninth sign still has a short dark projection on the
 right. The twelfth is a clearer top-left corner, with
 its right projection shorter than the left upright.
+The sixth cell in each occurrence (frame 4 x=1293–1301,
+y=1513–1521 and x=1404–1410, y=1536–1544) has a
+clear left upright and top bar with an empty interior.
+The adjacent fourth and ninth corners have darker
+interior traces. Both sixth cells replay as bare a.
 The lower grid admits literal `nevtraliteit` with
 the current copy, using v for u. If the ninth mark
 is ∩, its values d, n and x exclude t at that
