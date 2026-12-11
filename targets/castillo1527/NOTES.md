@@ -8902,3 +8902,21 @@ for face in ("179r", "179v"):
                      if value != "?" and value not in chunk]
         print(216 + i, chunks[i], conflicts)
 ~~~
+
+### Checking the public NYPL scans for Rich 34
+
+The NYPL finding aid identifies the memorial under Rodrigo
+de Castillo, treasurer of Nicaragua and Honduras, addressed
+to Carlos V and concerning Diego López de Salcedo. Use the
+undated entry and **JBM 718** when looking up the copy.
+The public Digital Collections listing for MssCol 2570
+contains five scanned items, all under other titles.
+The collection's general notice about digitized material
+therefore supplies no image for the opening leaf. A
+separate test of the PARES record timed out, so that attempt
+did not establish whether the Sevilla leaf has a public scan.
+The direct comparison still requires a reproduction of Rich
+34, f. 126r, or of the corresponding Sevilla memorial.
+[NYPL finding aid, PDF p. 64](https://nyplorg-data-archives.s3.amazonaws.com/uploads/collection/pdf_finding_aid/richcoll.pdf#page=64)
+· [NYPL public digital items](https://old-digitalcollections.nypl.org/collections/obadiah-rich-collection)
+· [PARES inventory](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/121902/imprimir)

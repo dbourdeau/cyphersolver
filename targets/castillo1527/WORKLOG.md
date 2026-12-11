@@ -339,3 +339,6 @@ on keys built separately from the recto and verso.
 Located the Rich microfilm at UC San Diego, Geisel XF 2765, and
 documented how to distinguish the edition's reel 15 from the larger
 NYPL collection. The 530-peso line still awaits direct collation.
+
+Checked NYPL's public digital listing against Rich 34, JBM 718.
+The five listed items are other manuscripts. The PARES check timed out.
