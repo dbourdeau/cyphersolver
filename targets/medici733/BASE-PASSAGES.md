@@ -355,3 +355,36 @@ remain unassigned.
 
 Recreate the paired crops with
 `python inspect_signs.py /path/to/scans bowl-outer.png v14.21 r3.3 r11.7 v14.25 r3.6 r11.10`.
+
+### Reading the obscured end of the three-way passage
+
+At r19.11 (x527, y1330) the short overbar and the longer
+horizontal beneath it are visibly darker on the recto.
+The lower part of the putative descending stroke overlaps
+a dark rounded letter on the verso. Compare r9.28 and
+v8.17, both classified as the overbarred seven, with
+r10.22 as an additional example. In r10.22 the lower
+diagonal can be followed away from the bar. In r19.11
+the dark lower ink gives no similarly secure end to the
+stroke. The top is compatible with an overbarred seven
+without establishing the whole sign.
+
+At r19.12 the two tall ticks are distinct in the recto
+crop. The dark rounded body and descending stroke below
+them largely coincide with the reverse. At r19.14 a long
+horizontal is visible, but the dark patch above it is
+also present on the reverse and the outline does not
+show the closed ring of r9.30 or r4.21. The verso
+candidate v8.20 is itself crossed by dark reverse ink.
+
+The reproducible match at this point remains four
+signs across r9.24–27, r19.7–10 and v8.13–16.
+Assigning r19.11 to the overbarred seven would extend
+it to five. The current graphic evidence keeps that
+extension provisional and leaves r19.12 and r19.14
+unassigned.
+[Recto](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134185)
+· [Verso](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134186)
+
+Recreate the aligned crops with
+`python inspect_signs.py /path/to/scans r19-end.png r19.11 r19.12 r9.28 v8.17 r10.22 r19.14 r9.30 v8.20 r4.21`.
