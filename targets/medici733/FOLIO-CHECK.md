@@ -1190,3 +1190,53 @@ To reproduce the substitution search, use the recipe
 under [the differing predecessors](#the-different-signs-before-the-seven-sign-cross-face-repeat),
 with the pair `{"r12.23", "v2.20"}` and replace
 both families by `r12.23` in the trial stream.
+
+### Does opening direction matter across bracket marks?
+
+Five marks occur with both opening directions in
+the classified brackets, counting absence of a mark.
+Temporarily ignore opening direction while retaining
+each mark. Search for disjoint windows made equal
+by this change, including windows with several
+bracket substitutions.
+
+| Mark | Left-open signs | Right-open signs | Longest new match |
+| --- | ---: | ---: | ---: |
+| Curl | 15 | 4 | 7 |
+| Bar below | 5 | 2 | 2 |
+| Bar above | 10 | 2 | None of width 2 or more |
+| Dots below | 13 | 7 | None of width 2 or more |
+| No mark | 5 | 7 | None of width 2 or more |
+
+The two new width-three comparisons and every longer
+match come from the curled pair discussed above.
+At width two there are four curl comparisons and
+two with a bar below. The longer results for
+curled brackets therefore give no parallel for
+ignoring opening direction across the alphabet.
+Keep both directions in the transcription.
+
+~~~python
+from collections import Counter, defaultdict
+from itertools import combinations
+
+from last_line import transcription
+
+rows = list(transcription())
+brackets = {"left_open_bracket", "right_open_bracket"}
+for width in range(2, 9):
+    groups = defaultdict(list)
+    for i in range(len(rows) - width + 1):
+        window = rows[i:i + width]
+        families = tuple(r[5] for r in window)
+        if window[0][0] == window[-1][0] and "?" not in families:
+            forms = tuple(("bracket", r[7]) if r[6] in brackets else r[5] for r in window)
+            groups[forms].append((i, families))
+    counts = Counter()
+    for group in groups.values():
+        for (i, a), (j, b) in combinations(group, 2):
+            if j - i >= width and a != b:
+                marks = {rows[i + k][7] for k, (x, y) in enumerate(zip(a, b)) if x != y}
+                counts[tuple(sorted(marks))] += 1
+    print(width, counts)
+~~~

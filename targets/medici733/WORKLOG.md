@@ -251,3 +251,5 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 2026-12-12 — Counted projected repeats of bases and marks. At widths six through nine every sufficiently marked match differs in at most one whole sign.
 
 - 2026-12-12 — Compared the two curled brackets directly and searched their other substitution contexts. The extra three-sign match reuses the verso bracket, and a separate recto match extends only two signs.
+
+- 2026-12-12 — Ignored opening direction in all five matched bracket-mark pairs. Only curled brackets produce new matches of three signs or longer.
