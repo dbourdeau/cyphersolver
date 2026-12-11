@@ -524,3 +524,29 @@ The upper block coordinates for the two **u/v**
 forms are in the section on *asseuré* above.
 [BnF, view 40 foot block](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f40/1314,4912,2769,573/max/0/default.jpg)
 · [Earlier alignment](../../research/dudout_2026-11-17_chasteauneuf2842/ALIGNMENT.md)
+
+## Distinguishing la and the queen sign
+
+The upright at 3.12 has a small horizontal base.
+Its proportions match the sign at 1.12 in *ay*
+and the form independently glossed **a** in
+*Cabrian*. It was passed as **m** in the November
+value row. The photographic comparison supports
+reading 3.11–12 as **l a**, immediately before
+the proposed sign for *Royne d’Angleterre*.
+
+The two tokens labelled `y` in line 3 have
+different ends. The **h** in *recerche* at 3.7
+has a hooked descender with a heavy foot. The
+mark at 3.13 has a higher open fork and a long
+tapering diagonal. That distinction and the
+following conjunction isolate the queen’s title
+to one position in this passage. The title
+still depends on this occurrence and the slip.
+
+On the 1432 × 361 detail compare (454, 14)–(515, 70)
+for 1.12, (441, 115)–(493, 171) for 3.12,
+(199, 121)–(259, 179) for 3.7 and
+(485, 120)–(537, 176) for 3.13.
+[BnF detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/4743,864,2865,723/max/0/default.jpg)
+· [February gloss](february_gloss.tsv)
