@@ -92,3 +92,52 @@ The change of order makes the marked loop a candidate for a silent sign. To test
 | Three | 0 / 3 | 0 / 186 |
 
 The transcript contains 29 copies of the marked loop. After the exclusions, only ten have a known immediate neighbor on either side. None of those ten has its two neighbors together on the other face. Even among other signs the match is rare. The comparison supplies no independent example of the loop dropping out and leaves its value unresolved. A separate implementation reproduced all six counts. Run `python loop_context.py` in this directory.
+
+## Does the seven-sign repeat extend across the line break?
+
+With the latest coordinate export, there is one pair of
+nonoverlapping eight-position windows with seven exact sign-family
+matches and one unresolved position. It starts at **r6.21** and
+**v2.16**. The eighth positions are **r7.1** and **v2.23**.
+No nine-position pair meets the same criterion. The search keeps
+the two faces separate and breaks at the clear passage on v12.
+
+The comparison does not support extending the repeat. At v2.23
+the flat head connects two short straight legs, with a separate
+bar above, as at its classified counterpart r22.29. At r7.1
+the visible post projects above and below the middle of the
+mark, and the middle horizontal stroke touches the neighboring
+ink. A separate overbar and two short legs cannot be made out.
+Keep r7.1 unresolved. For the three native crops, take
+`(x-31, y-28, x+48, y+31)` around (148,583) on 741r,
+(972,256) on 741v and (1089,1515) on 741r. This comparison
+leaves the seven-sign recurrence as the longest exact one.
+
+Run from this directory:
+
+```python
+from collections import defaultdict
+from itertools import combinations
+
+from last_line import transcription
+
+sections = defaultdict(list)
+for face, line, reference, _, _, family, *_ in transcription():
+    sections[face, face == "v" and int(line) >= 12].append((reference, family))
+
+for width in (8, 9):
+    windows = []
+    for section, entries in sections.items():
+        for start in range(len(entries) - width + 1):
+            window = entries[start:start + width]
+            if sum(family == "?" for _, family in window) <= 1:
+                windows.append((section, start, window))
+    for (a, i, first), (b, j, second) in combinations(windows, 2):
+        if a == b and j - i < width:
+            continue
+        pairs = list(zip(first, second))
+        matches = sum(left[1] == right[1] != "?" for left, right in pairs)
+        gaps = [(left, right) for left, right in pairs if "?" in (left[1], right[1])]
+        if matches == width - 1 and len(gaps) == 1:
+            print(width, first[0][0], second[0][0], gaps)
+```
