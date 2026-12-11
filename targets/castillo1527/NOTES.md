@@ -3505,3 +3505,66 @@ for face in ("179r", "179v"):
         mask, _ = pattern_at(signs, evidence, start, end)
         print(face, mask, [distance(mask, normalize(p.replace(" ", ""))) for p in phrases])
 ~~~
+
+### Capacities from one through ninety-nine on each face
+
+With the entire charter and crossing (137–277) held
+out, the recto gives `q?in?ae?oneladas` at 186–201.
+The verso independently gives `q?in?ae?o?eladas`.
+Compare quantities 1–99, including forms joined by
+*e*, and both units used in the 1519 fleet account.
+With position 191 kept, fifteen *toneladas* alone
+costs one edit on either face. Twenty and thirty
+cost two. With 191 omitted, fifteen alone fits
+exactly. The best *toneles* spelling costs four
+with 191 kept and three with it omitted.
+
+The initial **q** is independently witnessed twice
+on the recto and once on the verso, all in *que*.
+When that word type is excluded as well, fifteen,
+twenty and thirty tie at one edit if 191 stays.
+The new third tie uses the historical control
+*trinta*. Omitting 191 leaves fifteen and twenty
+tied at zero, while thirty costs one. Thus both
+faces independently prefer fifteen, but the
+preference depends on a single word type. The
+choice of unit is much less sensitive. The
+discrete sign at 191 remains in the transcription.
+[Historical forms of thirty](https://www.academia.edu/70332314/SOBRE_ALGUNOS_NUMERALES_DE_LA_DOCUMENTACI%C3%93N_MEDIEVAL_LEONESA)
+
+Replay from the target directory. Spellings beyond
+those in the calendar list are comparison forms.
+
+~~~python
+from calendar_check import DAYS
+from capacity_check import distance, normalize, pattern_at, sign_evidence
+from replay import rows
+
+quantities = dict(enumerate(DAYS, 1))
+decades = {
+    20: ("veinte", "veynte", "vinte"), 30: ("treinta", "treynta", "trenta", "trinta"),
+    40: ("cuarenta", "quarenta"), 50: ("cincuenta", "cinquenta"),
+    60: ("sesenta", "sessenta"), 70: ("setenta", "settenta"),
+    80: ("ochenta",), 90: ("noventa",),
+}
+for number, tens in decades.items():
+    quantities[number] = tens
+    for digit in range(1, 10):
+        joined = tuple(f"{ten} e {unit}" for ten in tens for unit in DAYS[digit - 1])
+        quantities[number + digit] = quantities.get(number + digit, ()) + joined
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+outside = [w for w in rows("word_alignment.tsv")
+           if int(w["last"]) < 137 or int(w["first"]) > 277]
+for face in ("179r", "179v"):
+    for blocked in (set(), {"que"}):
+        source = [w for w in outside if w["from"].startswith(face) and w["to"].startswith(face)
+                  and normalize(w["reading"]) not in blocked]
+        mask, _ = pattern_at(signs, sign_evidence(signs, source), 186, 201)
+        for trial in (mask, mask[:5] + mask[6:]):
+            for unit in ("toneladas", "toneles"):
+                scores = sorted((min(distance(trial, normalize(q.replace(" ", "")) + unit)
+                                     for q in forms), number)
+                                for number, forms in quantities.items())
+                print(face, blocked, trial, unit, scores[:5])
+~~~
