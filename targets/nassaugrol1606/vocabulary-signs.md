@@ -51,6 +51,17 @@ Begehren*. The direction distinguishes the two signs.
 The closed triangles in the military tables have
 straight sides and a vertical back.
 
+The postscript example is also exposed in S 995
+frame 3 (x=1780–1850, y=1500–1537). Its point faces
+left in that photograph as well. The dark mark at
+the right sits between two lobes, just where the
+clear key form turns inward. For the two adjacent
+key entries, crop C 667 frame 55 at x=810–1000,
+y=1130–1235. The upper entry points right for
+*Bitten*, while the lower points left for *Feindt*.
+The photographed outline supplies the noun
+independently of the neighboring alphabetic run.
+
 The body now reads probable *des Feindts invasion*,
 and the postscript gives *aber als Feindt …*. The code
 entry supplies the lexical value *Feindt*. The genitive
