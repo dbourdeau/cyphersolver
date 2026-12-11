@@ -379,3 +379,54 @@ above exclude any change of face.
 ~~~sh
 python inspect_signs.py /path/to/scans extensions.png v14.3 v14.28 v14.29 v15.17 r2.6 r11.1 r16.11 v5.21
 ~~~
+
+### Testing equal values for the two middle pairs
+
+If the two middle pairs encode the same two letters,
+there are two alignments to test. The in-order
+alignment equates the ticked cup with the right loop
+and the triangle with the crossed seven. The reversed
+alignment equates the ticked cup with the crossed seven
+and the triangle with the right loop.
+
+Outside the two passages used to choose the families,
+the in-order alignment creates no new disjoint exact
+repeat of length four or more. The reversed alignment
+creates one four-sign match, **r19.27–30 / v3.14–17**.
+Only its first sign differs in the manuscript. At r19.27
+the curving cup and two detached ticks are visible.
+At v3.14 the angular crossed seven is visible above
+a ring from the reverse. The other three signs agree.
+This repeat tests the cup and crossed-seven equivalence
+alone. It leaves the triangle and right-loop equivalence
+untested by the new match.
+
+~~~sh
+python inspect_signs.py /path/to/scans candidate-equivalence.png r19.27 r19.28 r19.29 r19.30 v3.14 v3.15 v3.16 v3.17
+python - <<'PY'
+from collections import defaultdict
+from itertools import combinations
+
+from last_line import transcription
+
+rows = list(transcription())
+training = [next(i for i, row in enumerate(rows) if row[2] == start)
+            for start in ("v13.29", "v14.23")]
+for mapping in ({"r19.27": "v3.13", "r13.11": "r17.5"},
+                {"r19.27": "r17.5", "r13.11": "v3.13"}):
+    for width in range(4, 9):
+        groups = defaultdict(list)
+        for i in range(len(rows) - width + 1):
+            window = rows[i:i + width]
+            forms = tuple(row[5] for row in window)
+            if window[0][0] == window[-1][0] and "?" not in forms:
+                groups[tuple(mapping.get(x, x) for x in forms)].append((i, forms))
+        matches = [(rows[i][2], rows[j][2])
+                   for group in groups.values()
+                   for (i, a), (j, b) in combinations(group, 2)
+                   if j - i >= width and a != b
+                   and not all(pos <= start + 4 and start < pos + width
+                               for pos, start in zip((i, j), training))]
+        print(mapping, width, matches)
+PY
+~~~
