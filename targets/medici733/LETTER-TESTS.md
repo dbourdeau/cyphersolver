@@ -162,3 +162,86 @@ for start, sizes in ((0, (15, 17, 32, 38, 41)), (1, (17, 32, 38))):
                     fits += all(letters[j+a] == letters[j+b] for a, b in pairs)
         print(rows[start][2], size, len(pairs), fits, total)
 ~~~
+
+### 12 December 2026 — Testing the surviving 38-letter match elsewhere
+
+The sole 38-letter corpus match starts *andamo nella volta
+a bere* and concerns a visit for a drink. Assign each of
+the 25 exposed families in the cipher prefix the letter
+at the corresponding position in that passage. The next
+three signs (v13.26–28) predict `ale`, while the corpus
+continuation has `nes`. All three positions conflict.
+
+Propagating the trial key elsewhere yields 47 fully
+assigned adjacent pairs and ten triples on the recto,
+and 30 pairs and four triples on the verso outside v12
+and v13. All occur in Machiavelli outside the source
+paragraph. This apparent fit is common under a control
+that shuffles the trial letters over the same 25
+families, preserving the number of families assigned
+to each letter and the coverage in the target.
+
+| Assigned windows | Recto controls matching the observed count | Verso controls matching the observed count |
+| --- | ---: | ---: |
+| Two letters | 384/999 | 454/999 |
+| Three letters | 180/999 | 383/999 |
+
+The scarcity of exposed triples limits what this test
+can detect. The corpus match gives no reason to assign
+its letter values in the working transcription.
+[Comparison corpus](https://www.gutenberg.org/ebooks/56498)
+
+To replay, keep the corpus setup and `rows` from the
+preceding snippet and replace the final loop with this
+block.
+
+~~~python
+from itertools import groupby
+from random import Random
+
+groups = defaultdict(list)
+for i, row in enumerate(rows[:38]):
+    if row[5] != "?":
+        groups[row[5]].append(i)
+(source_index, start), = [
+    (index, j)
+    for index, (letters, starts) in enumerate(paragraphs)
+    for j in starts
+    if j + 38 <= len(letters)
+    and all(letters[j+i] == letters[j+g[0]] for g in groups.values() for i in g[1:])
+]
+letters = paragraphs[source_index][0]
+key = {family: letters[start+g[0]] for family, g in groups.items()}
+print([(row[2], key[row[5]], letters[start+i]) for i, row in enumerate(rows[38:41], 38)])
+
+lines = [
+    (face, [r[5] for r in group])
+    for (face, line), group in groupby(transcription(), lambda r: r[:2])
+    if face == "r" or line not in ("12", "13")
+]
+random = Random(2395)
+for size in (2, 3):
+    vocabulary = {
+        p[i:i+size]
+        for index, (p, _) in enumerate(paragraphs) if index != source_index
+        for i in range(len(p)-size+1)
+    }
+    samples = {
+        face: [line[j:j+size] for f, line in lines if f == face
+               for j in range(len(line)-size+1) if all(s in key for s in line[j:j+size])]
+        for face in "rv"
+    }
+
+    def score(mapping, face):
+        return sum("".join(mapping[s] for s in sample) in vocabulary for sample in samples[face])
+
+    observed = {face: score(key, face) for face in "rv"}
+    controls = dict.fromkeys("rv", 0)
+    values = list(key.values())
+    for _ in range(999):
+        random.shuffle(values)
+        trial = dict(zip(key, values, strict=True))
+        for face in "rv":
+            controls[face] += score(trial, face) >= observed[face]
+    print(size, {face: (len(samples[face]), observed[face], controls[face]) for face in "rv"})
+~~~
