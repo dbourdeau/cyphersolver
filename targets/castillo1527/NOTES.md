@@ -3305,3 +3305,31 @@ for face in ("179r", "179v", ""):
 for pos in (254, 262, 270):
     print(pos, [i for i, sign in enumerate(groups, 1) if sign == groups[pos - 1]])
 ~~~
+
+### The paired bends in the opening and the danger clause
+
+Compare x467–493, y542–561 (r.1.4) and x419–473,
+y1097–1124 (r.16.3) in the 1100 × 1700 upright native
+recto described above. The first pair is compact and
+the second has a longer entry stroke. Both have two
+adjacent angular marks with hooked lower strokes.
+The plate gives no reliable reason to split the
+current label `33` into two signs. [Mena García, printed p. 251, PDF p. 33](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
+
+In the preceding replay, restrict `outside` further to
+words whose first position is greater than 10. Print
+`pattern_at(groups, sign_evidence(groups, words), 3, 10)`
+and repeat for 258–263. The recto and verso give
+`s?erente` and `s?erent?` for the opening, respectively,
+and each gives `ries?o` for the danger clause. Together
+the two faces give 8 witnesses for **s** at position 3
+and 4 for **r** at position 6. *Presente* would require
+**p** and **s** at those positions, plus **r** for `33`.
+Setting `33` to **g** gives an exact fit for *riesgo*
+and leaves three disagreements with *presente*.
+Setting it to **r** leaves two disagreements with
+*presente* and one with *riesgo*. A combined edit count
+ties. The five individually supported letters in
+the latter word and the wider phrase favor retaining
+the contextual **g** in *riesgo*, while *presente*
+remains a conjectural restoration of the opening.
