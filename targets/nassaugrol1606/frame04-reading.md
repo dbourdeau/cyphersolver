@@ -1260,6 +1260,18 @@ y=1429–1446 matches *Moritz* in the names table.
 The uncertain clause boundary leaves open whether his
 name belongs to the arrival or to what follows.
 
+After the first Moritz sign, the short handwriting
+appears to read *die*. The long cipher run starts at
+frame 4 x=1646–1779, y=1437–1450. Its first four
+cells (x=1646–1679) have their horizontal strokes
+at the foot. The two outer cells have uprights on the
+left, and the two interior cells have uprights on
+the right. The replay starts `{cmw}i{is}{cmw}`.
+The fourth foot points right, unlike the preceding
+two corners. That prevents treating the opening
+as a straightforward *miss-* or *wiss-* on the
+present outline reading. The run remains unresolved.
+
 The next line has a seven-cell group at frame 4
 x=1302–1365, y=1438–1453. It repeats the outline
 sequence of probable *gelegen* from the body before
