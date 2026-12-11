@@ -8804,3 +8804,33 @@ print(unit, min(distance(trial, n + suffix) for n in forms))
 ~~~
 
 Any longer phrase costs more than seven edits by length alone.
+
+### Screening ship records for Hernán Pérez
+
+The name and port alone produce a misleading match. The
+*Concepción*, a 100-ton vessel under a Hernán Pérez coming
+from Santo Domingo, is listed under **1595** in the table of
+wrecks near Cádiz. Neither its tonnage nor the vessel name
+can be used for the 1527 voyage.
+[Wreck table, printed p. 273](https://dspace.unia.es/bitstream/handle/10334/656/10JXITI.pdf#page=11)
+
+Enrique Otte's regesta also include ships touching both
+Puerto Caballos and Trujillo, but the entries for those
+ships are dated 1551 and 1552. The 1552 *Magdalena* entry
+cites AGI, Contratación 2595, a register of vessels returning
+from Honduras. The register's published chronological
+coverage begins in 1552.
+[Otte inventory](https://centrodeestudiosandaluces.es/datos/factoriaideas/ifo9_09.pdf)
+· [PARES, Contratación 2595](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/105703)
+· [Survey of return registers, PDF p. 99](https://digital.library.unt.edu/ark:/67531/metadc955793/m2/1/high_res_d/5109.pdf#page=99)
+
+The earlier candidate, Hernán Pérez Jarada, appears in
+another maritime record from 1543. The catalogue identifies
+him as one of three deputies charged with outfitting
+vessels to meet the fleet. The royal order concerns
+artillery supplied by the Casa de la Contratación in
+Seville. It adds a maritime role to Jarada's record,
+without connecting him to the Honduras crossing. The
+fare and carrying capacity still lack a matching shipping
+record.
+[PARES, Indiferente 1963, L. 9, ff. 1v–2](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/315299)

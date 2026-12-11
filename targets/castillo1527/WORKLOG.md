@@ -323,3 +323,7 @@ toneladas with que retained. With que withheld, vinte readings also fit.
 Kept each of the three que witnesses separately and optimized the numeral
 for each candidate unit. Either omission state gives toneladas a three-edit
 margin over toneles, even when all three que witnesses are withheld.
+
+Screened the 1595 Hernán Pérez wreck and the 1550s Honduras return
+registers out of the voyage search. Located a separate 1543 PARES
+record on Jarada's role in equipping fleet escorts.
