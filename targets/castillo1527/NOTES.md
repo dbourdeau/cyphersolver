@@ -5390,3 +5390,44 @@ for noun, article, participle in (
     print(noun, *(distance(mask, phrase) for mask in
           ("aunossuebiosqueestanpo?ladosde", "aunossuebios?ueestan?o?lad?sde")))
 ~~~
+
+### How much do repeated words reuse their cipher signs?
+
+The two proposed town nouns share just one of seven
+position-aligned signs. To see how unusual that is, group
+the accepted words by normalized spelling and compare
+every pair of occurrences of each word. Among words of
+five or more letters, there are three comparison pairs.
+*Harto* shares two of five signs, *causa* one of five,
+and *personas* two of eight. Among all 50 pairs of at
+least three letters, 11 share no signs, 21 share one,
+17 share two, and one shares three. The pairs overlap
+in their source words and give a small descriptive
+control. The low sign overlap between the two town
+nouns is compatible with the way Castillo varies other
+signs for the same reading. It still leaves the specific
+**s/p** and **i/l** letter conflicts in the first noun.
+
+~~~python
+from collections import Counter, defaultdict
+from itertools import combinations
+from capacity_check import normalize
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+words = defaultdict(list)
+for word in rows("word_alignment.tsv"):
+    if word["status"] == "read":
+        first, last = int(word["first"]), int(word["last"])
+        words[normalize(word["reading"])].append(signs[first - 1:last])
+counts = Counter()
+for spelling, occurrences in words.items():
+    if len(spelling) < 3:
+        continue
+    for left, right in combinations(occurrences, 2):
+        shared = sum(a == b for a, b in zip(left, right, strict=True))
+        counts[shared] += 1
+        if len(spelling) >= 5:
+            print(spelling, len(spelling), shared)
+print(counts)
+~~~
