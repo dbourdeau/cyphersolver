@@ -4579,3 +4579,58 @@ independent upper bound for the port arrival. The decipherment's
 proposed 5 March still comes from the cipher signs.
 [Ulancho and arrival at León, PDF p. 124](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=124)
 · [Trujillo presentation, PDF p. 13](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=13)
+
+### Which sign can be omitted in the capacity?
+
+Use the cardinal inventory in `capacity_quantities.py` with
+*toneladas* fixed. Exclude positions 137–277, so the whole
+freight, capacity and price passage is absent from the key
+evidence. Build the mask for 186–201 separately from each
+face. With each mask, test the full span and all 16 ways to
+set aside one sign.
+
+| Evidence | Full span, best quantity and cost | Exact after one omission |
+| --- | --- | --- |
+| Recto | 15, one edit | 15 at 191 |
+| Verso | 15, one edit | 15 at 191 |
+| Recto without *que* | 15 and 20, one edit | 15 and 20 at 191 |
+| Verso without *que* | 15 and 20, one edit | 15 and 20 at 191 |
+
+The only omission allowing an exact match is 191 in all
+four comparisons. The initial **q**, supported by *que*
+on each face, is what distinguishes fifteen from twenty.
+This localizes the extra sign under the tested cardinal
+model. It supplies no manuscript reason for treating that
+sign as a cancellation, and fifteen remains conjectural.
+
+From the target directory:
+
+~~~python
+from capacity_check import distance, normalize, pattern_at, sign_evidence
+from capacity_quantities import cardinals, letters
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+outside = [w for w in rows("word_alignment.tsv")
+           if int(w["last"]) < 137 or int(w["first"]) > 277]
+candidates = {n: {letters(f"{form} toneladas") for form in forms}
+              for n, forms in cardinals().items()}
+for face in ("179r", "179v"):
+    words = [w for w in outside
+             if w["from"].startswith(face) and w["to"].startswith(face)]
+    without_que = [w for w in words if normalize(w["reading"]) != "que"]
+    for label, source in (("all", words), ("without que", without_que)):
+        pattern, _ = pattern_at(signs, sign_evidence(signs, source), 186, 201)
+        scores = {n: min(distance(pattern, f) for f in forms)
+                  for n, forms in candidates.items()}
+        best = min(scores.values())
+        exact = []
+        for i in range(len(pattern)):
+            shorter = pattern[:i] + pattern[i + 1:]
+            matches = sorted(n for n, forms in candidates.items()
+                             if any(distance(shorter, f) == 0 for f in forms))
+            if matches:
+                exact.append((186 + i, matches))
+        print(face, label, pattern, best,
+              sorted(n for n, score in scores.items() if score == best), exact)
+~~~
