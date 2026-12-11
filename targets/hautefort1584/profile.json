@@ -60,7 +60,7 @@
    },
    "transcription": {
     "by": "llm from images",
-    "source": "ff. 207r, 208r, 208v, 209r: Claude Fable 5.2 (API run for Brice Dudout, 16 Nov 2026), one pass from Gallica crops (f207-209/transcription_fable.txt, sign codes f207-209/GLYPHS-hand2.md); f. 207v ll. 1-11: Claude (Opus 5.5), two passes after the key was frozen (f207v/). The nine closing rows on f. 209v, previously reported by impossiblebearclaw, are now in f209v/lines.tsv (minimumnz with OpenAI Codex, 11 Dec 2026). A collation of independent image readings for all 25 lines of f. 208v is in f208v/lines.tsv. The 25 rows on f. 209r were independently collated in f209r/lines.tsv.",
+    "source": "ff. 207r, 208r, 208v, 209r: Claude Fable 5.2 (API run for Brice Dudout, 16 Nov 2026), one pass from Gallica crops (f207-209/transcription_fable.txt, sign codes f207-209/GLYPHS-hand2.md); f. 207v ll. 1-11: Claude (Opus 5.5), two passes after the key was frozen (f207v/). The nine closing rows on f. 209v, previously reported by impossiblebearclaw, are now in f209v/lines.tsv (minimumnz with OpenAI Codex, 11 Dec 2026). A collation of independent image readings for all 25 lines of f. 208v is in f208v/lines.tsv. The 25 rows on f. 209r were independently collated in f209r/lines.tsv. The 26 rows on f. 207r are collated in f207r/lines.tsv.",
     "image_quality": "good",
     "notes": "f. 207v was kept blind (never sent to Fable) and measured once. The training transcription is a single LLM pass (≈ 3,000 signs, 67 doubtful readings listed by the model)."
    }
@@ -322,6 +322,28 @@
    },
    {
     "doc": "fr15568-f207-209",
+    "label": "fr. 15568 f. 207r, opening 26 lines, 1584",
+    "transcription": [
+     "f207r/lines.tsv"
+    ],
+    "decryption": [
+     "f207r/decryption.tsv"
+    ],
+    "reading": "f207r/reading_fr.txt",
+    "translation": "f207r/reading_en.txt",
+    "summary": "Calignon reports how Lesdiguières came to meet Seigneur Alexandre at modern Remollon near Gap. The next morning Lesdiguières went out for recreation in the direction from which Alexandre was expected.",
+    "language": "fr",
+    "state": "read in part",
+    "read_share": 0.905,
+    "reading_review": {
+     "grade": "B",
+     "by": "OpenAI Codex, independent reading reviewer",
+     "date": "2026-12-11",
+     "note": "I checked the French against the sign and mechanical rows and the manuscript on BnF Français 15568 f. 207r, view 215 right, and checked the closing word against the f. 207v opening. The English conveys the two reports: the money and jewels carried on the German journey, and Calignon’s account of how Lesdiguières arranged to meet Alexandre. The corrected D 8 sequence in autrement is visible; a different, blotted glyph still interrupts nom. The unassigned sign following gentil, orthographic normalizations in seigneur and autres, opening symbols, two name-like groups, and subject or auxiliary before portées limit precision. The cash amount cinquante mil is alphabetic and the coin unit is qualified. The Bremen custody receipt establishes a jewel deposit; neither that witness nor the independent place-name attestations verify the cash sum or the reported meeting. The recto and verso jointly give ébat. I count 182/201 French word positions unmarked (90.5%). This count includes the clear salutation and one position for each of four gaps as a minimum, and counts ébat once; fifteen further positions are marked as conjectural. Grade B, read in part. Independent AI reading review."
+    }
+   },
+   {
+    "doc": "fr15568-f207-209",
     "label": "fr. 15568 f. 208v, 25 cipher lines, 1584",
     "transcription": [
      "f208v/lines.tsv"
@@ -454,7 +476,7 @@
     "role": "transcription",
     "date": "2026-12-11",
     "source": "f209v/README.md",
-    "note": "With OpenAI Codex, reconciled f. 209v transcription and bilingual edition, checking the earlier reading of impossiblebearclaw. Comparisons for gamma, K, Lv, 32 and the identification of Alexandre. Also collated ff. 208v and 209r and compared the hooked c/cc and proposed p with earlier leaves."
+    "note": "With OpenAI Codex, reconciled f. 209v transcription and bilingual edition, checking the earlier reading of impossiblebearclaw. Comparisons for gamma, K, Lv, 32 and the identification of Alexandre. Also collated ff. 208v and 209r and compared the hooked c/cc and proposed p with earlier leaves. Collated the opening recto, identified Romolon with modern Remollon and joined the last word ébat across ff. 207r–v."
    },
    {
     "who": "beck",

@@ -197,10 +197,14 @@ Listed at integration (27 Nov 2026) from the contributor's transcription headers
 
 The nine rows reported by impossiblebearclaw in issue 1162 now have a [sign transcription, reading and comparison](f209v/README.md) using the existing second-hand key. Four repetitions of code 20 give *nous*. Three conjunction positions support 32 = *mais*. The manuscript supplies the t in *en son estre* and the looped lambda in *pouvoit*. The final argument is that another power could take advantage of the young prince’s ruin, to France’s detriment. Comparison with the envoy’s documented proposal to Lesdiguières supports identifying the Alexandre of f. 207r as Alexandre de Constantin. A 1583 Savoyard embassy instruction, described in the Turin State Archives inventory, links Costantino’s approach to Lesdiguières with the proposed Spanish marriage. The French leaves three of 63 word positions conjectural, including 13 = *bonne*. The earlier proposed readings and checks are recorded above.
 
+## The meeting at Romolon on f. 207r
+
+The [edition of the opening page](f207r/README.md) identifies Romolon with Remollon and accounts for the t in the period spelling *Gapt*. The last two signs on the recto join the first on the verso to give the end of *il ala à l’ébat*. The earlier edition already read the time as about seven or eight in the morning.
+
 ## Remaining gaps
 
 - ff. 158v-161v of the first hand, beyond the measured lines (f. 158r ll. 21-24, f. 160r cipher, f. 160v l. 16-end, f. 161r l. 15-end, f. 161v) - blocker: not-attempted; untranscribed or transcribed once, workable with the present key
-- ff. 207r-209r of the second hand beyond f. 207v ll. 1-11 - blocker: not-attempted; ff. 207r and 208r now have two transcriptions (Claude Fable 5.2 for Brice Dudout; Larry Beck with ChatGPT, PR #1015), f. 207v ll. 12-25 one (Beck), ff. 208v and 209r independently collated throughout against Fable’s earlier rows; neither key is frozen and tested on these pages beyond f. 207v ll. 1-11, so a checked transcription and reading are workable
+- ff. 207r-209r of the second hand beyond f. 207v ll. 1-11 - blocker: not-attempted; ff. 207r and 208r now have two transcriptions (Claude Fable 5.2 for Brice Dudout; Larry Beck with ChatGPT, PR #1015), f. 207v ll. 12-25 one (Beck), ff. 207r, 208v and 209r independently collated throughout against Fable’s earlier rows; neither key is frozen and tested on these pages beyond f. 207v ll. 1-11, so a checked transcription and reading are workable
 - f. 209v now has a nine-line transcription in the project’s notation. Code 13 and the sign after *avons* remain open. See [the edition and controls](f209v/README.md).
 - ff. 158-161: one letter or two (f. 160r opens with its own salutation, f. 159v carries an address) - blocker: not-attempted; to be settled on the images and the clear passages
 - The contemporary interlined glosses on ff. 158, 160, 161 (masked in the measured portions) - blocker: not-attempted; to be transcribed, they are partial plaintext for the key
