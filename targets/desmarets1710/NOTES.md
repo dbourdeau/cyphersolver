@@ -1,6 +1,6 @@
 # Desmarets, Marly, 4 June 1710 (DECODE R10198)
 
-Status: read with an existing decipherment (Tomokiyo's table); 96.8 % of the groups attested, 12 group types open
+Status: read with an existing decipherment (Tomokiyo's table); 97.0 % of the groups attested, 11 group types open
 
 Outcome: read from Tomokiyo's published reconstruction of the 1710 code (Cryptiana 11B), applied to the 471 groups
 read as one continuous stream. The key is Tomokiyo's, built from this very letter with Alexandre Pillon's alignment;
@@ -26,7 +26,7 @@ over figure line, then 22 figure lines alone, then the clear closing formula and
 ## The reading
 
 `tomokiyo_decode.py` holds the table as transcribed from Tomokiyo's image and decodes the transcription as one stream.
-`reading.txt` is the stream with words divided by hand. 456 of 471 groups (96.8 %) are in the table and the whole
+`reading.txt` is the stream with words divided by hand. 457 of 471 groups (97.0 %) are in the table and the whole
 letter reads as sense, glossed lines and tail alike: the tail runs from "pouvoir qu'on vous envoie est assez estendu"
 to "si l'on estoit demeure fermes dans les premieres resolutions". The sense is the one already read in the
 interlinear French: the King wants peace, a safe peace, but means to protect "l'honneur du gouvernement"; further
@@ -37,15 +37,33 @@ Limits: Tomokiyo derived his table from this letter, so the check is against the
 not independent of it. A few table cells are queried in his own table (e.g. 463 "temps?", 25 "S?"), and the table
 shows some glosses as hand variants.
 
+## The 1904 print (issue #1840, 11 Dec 2026)
+
+GitHub user mikaelhammarlind-spec collated the transcription with the print in *L'Intermédiaire des
+chercheurs et curieux* 50 (1904), col. 835-836: 55 rows, 471 groups, as here. Two of his corrections change this
+transcription and are adopted: P1.R14 g1 189 -> 489 (*et* in the table; the gloss has "necessaire et inevitable"),
+which fills one open group (he notes that the manuscript image leans towards 1 there, so the print, the table and
+the gloss decide it), and P2.R11 g2 1 -> 4 (*e*; 1 = *on* gave "eclaircis-s-on-ments"). His P3.R03 g7 (347)
+and P3.R10 g6 (4) were already so here; his "250 (not 230)" names no position, and 250 (three places, *ers*) and 230
+(two, *cu*) all fit here. The print was not seen in this review; the two changes are confirmed by the table and the
+gloss. His row-by-row alignment and co-occurrence tests find no alignment between the French and the figure lines,
+which agrees with the out-of-step writing described above. He suggests DECODE R8753/R8754 (anonymous French letter of
+10 Feb 1710, Blencowe) as a possible sibling; not checked.
+
+## Transcription doubts
+- P1.R14 g1 (page 1, figure line 14, first group) - read: 489 (et); checked: image (590 px: leans towards 1, i.e. 189), decode (489 = et fits the gloss "necessaire et inevitable"; 189 is not in the table), transcription (1904 print, collated by mikaelhammarlind-spec, issue #1840: 489)
+- P2.R11 g2 (page 2, figure line 11, second group) - read: 4 (e); checked: image (read 1 on 21 Sept 2026), decode (4 = e gives "eclaircissements", 1 = on does not), transcription (1904 print, issue #1840: 4)
+- other digits on the 590 px images (538 or 558; 115) - read: as transcribed; checked: image, decode; better images needed
+
 ## Remaining gaps
-- groups 23, 65, 94, 133, 147, 179, 189, 229, 534, 539, 559, 565 (15 tokens) - blocker: no-key-material; not in Tomokiyo's table. 94 = ce (three places), 539 = l'esper and 565 = oit are clear from the context. 179+534 (differer), 133 (aplanir), 65 and 147 (renvoyer vostre courier), 189 and 229 are plausible only; 559 occurs twice and may be a null
+- groups 23, 65, 94, 133, 147, 179, 229, 534, 539, 559, 565 (14 tokens) - blocker: no-key-material; not in Tomokiyo's table. 94 = ce (three places), 539 = l'esper and 565 = oit are clear from the context. 179+534 (differer), 133 (aplanir), 65 and 147 (renvoyer vostre courier) and 229 are plausible only; 559 occurs twice and may be a null. (189 was a misread of 489, corrected from the 1904 print, issue #1840.)
 
 ## Escalation
 - [x] siblings: no sibling record on DECODE; the Cryptiana note is the only parallel source
 - [x] clear-pages: the interlinear French and the out-of-sync clear text on the sheet are the decipherment, as Tomokiyo says
 - [x] known-keys: Tomokiyo's 1710 table applied
-- [x] print: L'Intermédiaire des curieux 50 (1904) cited by Tomokiyo, not seen here; Boislisle III not searched
-- [x] key-rebuild: the 12 missing types filled from the French glosses where the context fixes them
+- [x] print: L'Intermédiaire des chercheurs et curieux 50 (1904) col. 835-836 collated by mikaelhammarlind-spec (issue #1840): 471 groups, two corrections adopted; not seen here; Boislisle III not searched
+- [x] key-rebuild: the missing types (11 since 11 Dec 2026) filled from the French glosses where the context fixes them
 - [n/a] retry: no further groups can be fixed without a better image or another copy
 
 ## Files

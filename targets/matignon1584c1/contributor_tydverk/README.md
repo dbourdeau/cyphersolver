@@ -4,7 +4,7 @@
 - **#2838:** BnF, Manuscrits, Français 15567, f. 24 recto–verso (Gallica `ark:/12148/btv1b90639282`, views 29–30; endorsed on f. 24v: *"Memoire en chifre de M. de Matignon / du X.e janvier 1584"*).
 - **#2840:** BnF, Manuscrits, Français 15568, ff. 151r–152r (Gallica `ark:/12148/btv1b9063927n`, views 159–160; bare unglossed multi-page letter in Matignon's Cipher-1).
 
-**Author / Context:** Jacques II de Goyon de Matignon, Marshal of France and Lieutenant-General of Guyenne (Bordeaux) → royal court / Bellièvre & Villeroy, 1584 (French Wars of Religion under Henry III).  
+**Author / Context:** Jacques II de Goyon de Matignon, Marshal of France and Lieutenant-General of Guyenne (Bordeaux) → royal court, 1584 (French Wars of Religion under Henry III). *(Addressee correction from Round 34 review: the f. 24 clear text names "M.r de Bellieure et moy" in the third person, so the addressee is not Bellièvre; the facing address leaf points to Villeroy, attribution uncertain.)*  
 **Cipher Type:** 16th-century French homophonic sign substitution cipher with vertical-slash word dividers (`SEP`) and nomenclator signs (`OVB = le roy`, `Q9/QC = que`), matching S. Tomokiyo's published reconstruction of *Matignon's Cipher-1* (`cryptiana.web.fc2.com/code/henryiii.htm`).  
 **Contributor:** Viktor Kvant (Tydverk, ORCID `0009-0005-3886-6007`).
 
@@ -25,15 +25,21 @@ Four sequential pre-registered DigiCert RFC 3161 holdouts were run across untouc
 
 ---
 
-## 2. Whole-Word Reading Summary (`verify_replay.py`)
+## 2. Whole-Word Reading Summary (`verify_replay.py`, updated 11 Dec 2026)
 
-| Document | Lines | Tokens | `W` | `W_typo` | `HOLE` | Read (`W + W_typo`) |
-|---|---:|---:|---:|---:|---:|---:|
-| `#2838` (`BnF fr. 15567 f. 24` L01–L12) | 12 | 499 | 89 | 13 | 12 | **102 / 114 (89.47%)** |
-| `#2840` (`BnF fr. 15568 f. 151r` L01–L08) | 8 | 392 | 62 | 13 | 16 | **75 / 91 (82.42%)** |
-| **Combined** | **20** | **891** | **151** | **26** | **28** | **177 / 205 (86.34%)** |
+Following the Round 34 review on PR #1720:
+- **Two 4-shaped signs split from Tomokiyo's chart & 400 DPI scans:** Crossed `4` (`C4`, Jupiter sign, Tomokiyo col. `a` row 1) = `a`, while plain uncrossed `4` (`P4`, Tomokiyo col. `g` row 1) = `g`. This resolves all four `a`-for-`g` emendations on f. 24 (`ung`, `gens` ×2, `regiment`) and `besoing` on f. 151r. *(Frozen `verification/key_v2.tsv` is untouched.)*
+- **Word-by-word f. 24 alignment (`f24_word_alignment.tsv`):** All 114 cipher spans aligned row-by-row against the contemporary clear decipherment (`f24_clear.txt`): **93 / 114 (`81.6%`)** strict `W` key replay + **13** clear-witnessed spans = **106 / 114 (`93.0%`)** read (`8` unwitnessed holes, including 5 framing marks and the blank box `[___]` on L08).
+- **Complete `f. 151v` (30 lines) and `f. 152r` (7 lines) readings + English translations** added (`transcription_f151v.txt`, `reading_f151v_words.tsv`, `reading_f151v.txt`, `translation_f151v_en.txt`; `transcription_f152r.txt`, `reading_f152r_words.tsv`, `reading_f152r.txt`, `translation_f152r_en.txt`), plus a sign-by-sign comparison against Brice Dudout's `key.tsv` and Tomokiyo's chart (`key_comparison.tsv`).
 
-`python3 targets/matignon1584/verify_replay.py` → **`MISMATCHES: 0`** (`55` key entries, `0` context-inferred, `891` tokens / `205` spans, `holdout validated count: 1`).
+| Document | Lines | Tokens | Strict `W` (chart key) | `W_typo` | `HOLE` | Notes |
+|---|---:|---:|---:|---:|---:|---|
+| `#2838` (`BnF fr. 15567 f. 24` L01–L12) | 12 | 499 | **93 / 114 (81.6%)** | 9 | 12 | **106 / 114 (93.0%)** aligned with period clear text (`f24_word_alignment.tsv`) |
+| `#2840` (`BnF fr. 15568 f. 151r` L01–L08) | 8 | 392 | **62 / 91 (68.1%)** | 13 | 16 | `W + W_typo = 75/91 (82.4%)` |
+| `#2840` (`BnF fr. 15568 f. 151v` V01–V30) | 30 | 1,212 | **170 / 270 (63.0%)** | 47 | 53 | Built from H3/H4 blind runs + 400 DPI scans; ~18 `W_typo` are `f.151-152` plain-`6=m` / `g3=z` |
+| `#2840` (`BnF fr. 15568 f. 152r` L01–L07) | 7 | 267 | **45 / 65 (69.2%)** | 6 | 14 | 400 DPI scan (`50/65 = 76.9%` with plain-`6=m` & `g3=z`, visible side by side in `empeschement` L07) |
+
+`python3 targets/matignon1584c1/contributor_tydverk/verify_replay.py` → **`MISMATCHES: 0`** (`56` key entries, `0` context-inferred, `holdout validated count: 1`).
 
 ---
 
@@ -56,10 +62,13 @@ Additional untouched passages verified in `H3` (`f. 151v` L01–L06) and `H4` (`
 ---
 
 ## 4. Files
-- `key.tsv` — 55 verified cipher entries (`0` context-inferred).
+- `key.tsv` — 56 verified `chart_bilingual` cipher entries (`0` context-inferred; `C4=a`, `P4=g`, `R2=r`).
+- `key_comparison.tsv` — sign-by-sign comparison of Tomokiyo's chart, Brice Dudout's `targets/matignon1584c1/key.tsv`, and `contributor_tydverk/key.tsv` / `verification/key_v2.tsv`.
 - `f24_clear.txt` — diplomatic transcription of the contemporary clear French text on `BnF fr. 15567 f. 24r`.
-- `transcription.txt` — 20-line cipher transcription (`891` tokens across `f. 24` & `f. 151r`).
-- `reading_words.tsv` — 205-row whole-word accounting (`151 W`, `26 W_typo`, `28 HOLE`).
-- `relabel_checks.md` — bilingual verification, 4 independent blind cross-reader tables (up to `96.42%` unified agreement), and transparent `H1`–`H4` summary.
-- `verify_replay.py` — standalone zero-dependency verifier (`MISMATCHES: 0`).
-- `verification/` — complete `H1`–`H4` DigiCert RFC 3161 pre-registered manifests, `.tsr` timestamps, protocols, frozen holdouts, and results (`H4 VALIDATED`, `check.py -> 4 result(s) checked. result: valid`).
+- `f24_word_alignment.tsv` & `reading_f24_aligned.txt` — 114-row word-by-word alignment of f. 24 cipher words against `f24_clear.txt` (**106/114 = 93.0%** read).
+- `transcription.txt` & `reading_words.tsv` — 20-line cipher transcription (`891` tokens) and 205-row whole-word accounting across `f. 24` & `f. 151r`.
+- `transcription_f151v.txt`, `decryption_f151v.txt`, `reading_f151v_words.tsv`, `reading_f151v.txt`, `translation_f151v_en.txt` — full 30-line `f. 151v` transcription, literal replay, word table, marked reading, and English translation.
+- `transcription_f152r.txt`, `decryption_f152r.txt`, `reading_f152r_words.tsv`, `reading_f152r.txt`, `translation_f152r_en.txt` — full 7-line `f. 152r` transcription, literal replay, word table, marked reading, and English translation.
+- `relabel_checks.md` — bilingual verification, `C4`/`P4` and `6`/`6^` paleographic checks, 4 independent blind cross-reader tables, and transparent `H1`–`H4` summary.
+- `verify_replay.py` — standalone zero-dependency verifier across all four leaves + f. 24 alignment (`MISMATCHES: 0`).
+- `../verification/` — complete `H1`–`H4` DigiCert RFC 3161 pre-registered manifests, `.tsr` timestamps, protocols, frozen holdouts, and results (`H4 VALIDATED`, `check.py -> 4 result(s) checked. result: valid`).

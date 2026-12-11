@@ -1,0 +1,423 @@
+{
+ "schema_version": 1,
+ "target": "cobe1644",
+ "title": "Ciphered 'Pronota' on a mustering place for Landgrave Johann of Hesse-Braubach, in the file on Johann Christoph Cobe's mission, Hesse-Darmstadt 1644 (catalogue 1635)",
+ "documents": [
+  {
+   "id": "pronota-1644",
+   "read": "read",
+   "shelfmark": "Hessisches Staatsarchiv Darmstadt, D 4 Nr. 115/5, images 12 (right leaf) and 13 (both leaves)",
+   "date": "1644 (undated; calls 1643 the past year; the clear papers of the file are of 26-27 June 1644)",
+   "year": 1644,
+   "country": "Holy Roman Empire",
+   "route": "unknown (unsigned memorandum, Hesse-Darmstadt chancery or Landgrave Johann's side; for the envoy sent to [100])",
+   "places": {
+    "from": "unknown",
+    "to": "unknown"
+   },
+   "language": "German",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate collection"
+    ],
+    "partial": false,
+    "source": "A fair copy (images 3, 4, 9) and a corrected draft (images 5-8) of the same memorandum in clear survive in HStAD E 8 A Nr. 212/2, found by the contributor on 11 Dec 2026 after his ciphertext-only edition; transcribed in witnesses/ and collated slot by slot in witnesses/collation.tsv. The cipher follows the draft's wording at several points (B13 im, C01 freundlichem, the clear Dafern) and differs from both at B22 (gewe?en against gestanden)."
+   },
+   "length": {
+    "tokens": 1788,
+    "distinct": 68,
+    "unit": "mixed",
+    "measured": true,
+    "file": "ciphertext.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Contributor's transcription (Anthropic Claude, directed by Craig Vander Galien), from the HStAD JPEGs of images 12 and 13, with pixel positions for every sign (transcription.tsv); a second reader (OpenAI Codex) copied 21 lines blind: 637 of 685 letter signs and 15 of 20 codes agree. About 88 signs (lines A03, A04, B10, C11) compared on the images in the project review of 11 Dec 2026: no differences.",
+    "corrections": 0,
+    "image_quality": "good",
+    "notes": "ciphertext.txt is derived here from transcription.tsv: letter signs, nulls and [codes] only (1,715 signs + 73 code slots = 1,788 measured; 55 sign classes + 19 code types, 68 distinct as measured because the measure strips the dot from the six dotted variants 9:, r:, c:, i:, m:, 2.). Three signs were changed on the image after decoding (column first_reading). Doubtful signs are listed in contributor_vandergalien/TRANSCRIPTION_DOUBTS.md."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "A German letter cipher of 55 sign classes (figures, letter shapes and drawn marks) with homophones and 19 null signs, plus a small nomenclator of 19 code types (numbers 43-105 and capitals) for persons, powers, conjunctions and an honorific.",
+  "symbol_kind": "digits and symbols",
+  "distinct_symbols": 74,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "names",
+    "places",
+    "titles",
+    "common words"
+   ],
+   "unread_groups": 1
+  },
+  "nulls": {
+   "present": true,
+   "count": 19
+  },
+  "key_order": "unknown",
+  "word_division": "none",
+  "notes": "Signs include letter shapes (t, b, m, r, e, c, n, i, l, o, p) as well as figures and marks; dotted variants (9:, r:, c:, i:, m:, 2.) read as the plain sign, three of them (9:, r:, c:) with an umlaut (ü, ä, ö). 399 of 1,715 signs (23%) are nulls; only five null signs (hash, tri, o, venus2, +) have outside support in the 1643 glosses. The alphabet is the one glossed in D 4 113/9 fol. 2 and 5 ('obristl. Willichs Alphabeth' as the contributor reads the note on fol. 5). Of the 19 code types, 11 were valued from context in the ciphertext-only reading and 8 left open; the clear copy of E 8 A 212/2 (11 Dec 2026) supports the 11 and gives 7 of the 8 (B auch, C aber, K sondern, L dann, 100 the archbishopric of Bremen, 101 Danish recruiting or undertaking, 105 the Lower County of Katzenelnbogen; 43 is the Lower Hessians). ß has no word in the clear copy (a null or separator). No code has a value from a key sheet."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "A contemporary clear copy of the same memorandum (fair copy and corrected draft) in HStAD E 8 A Nr. 212/2, images 3-9, unpublished and not linked to the cipher in any finding aid known to us; found by the contributor with a Google Gemini archive search and reported on issue #1792 on 11 Dec 2026, 01:40 UTC, after his ciphertext-only edition v1.0.0 (commit 25eea53, 10 Dec 2026 18:23 UTC; Zenodo 10.5281/zenodo.25074616; issue opened 11 Dec 00:00 UTC). The letter key and the v1.0.0 reading did not use it; the code values and the final text do. No edition or decipherment of 115/5 found (DECODE, the contributor's 53 Google Books queries and Theatrum Europaeum V, two web searches in review). The contemporary interlinear decipherment of two other letters in the same alphabet (D 4 113/9 fol. 2 and 5) exists in the archive; by the contributor's record it was opened only after the key was fixed and used as a test. Phrases from the contributor's own earlier OpenAI Codex partial reading were known before the fit.",
+   "found": "after reading",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "known plaintext"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Craig Vander Galien directed AI sessions (Anthropic Claude: transcription, key fit, reading, translation and coordination; OpenAI Codex: earlier partial reading, a blind second transcription of 21 lines, gloss alignment and checks) and sent the result as issue #1792 (repository CraigVG/cobe-1644-pronota-cipher, tag v1.0.0). The project reviewed it (counts, replay, a sign check on the images, language check, catalogue correction) and filed the target. The same day the contributor reported a contemporary clear copy (HStAD E 8 A 212/2), found with a Google Gemini archive search, and published v1.1.0 with transcriptions of both clear copies by OpenAI Codex and a slot-by-slot collation; the project checked the fair copy against the images and reproduced the collation counts.",
+  "tools": [
+   "contributor's code/collation.py (clear-copy check, run here with python -I)",
+   "code/mk_resolved.py (project: codes resolved from the collation into the reading and translation)",
+   "contributor's code/fit/solve.cpp and refit.py (simulated annealing with a 5-gram German letter model; not copied, see tag v1.0.0)",
+   "contributor's code/replay.py (run here with python -I)",
+   "review script scratchpad/review/scripts/cobe_check.py (independent recount, not kept)",
+   "lang.lm.best_language"
+  ],
+  "models": [
+   "Anthropic Claude",
+   "OpenAI Codex",
+   "Google Gemini"
+  ],
+  "sessions": "unknown",
+  "first_date": "2026-11-03",
+  "last_date": "2026-12-11"
+ },
+ "solution": [
+  {
+   "date": "2026-11-03",
+   "kind": "access",
+   "what": "Catalogue vetting (project, German portals sweep 2 review): images 12 and 13 of D 4 115/5 seen; letter-like cipher with # and + signs, capitals and code numbers 43-105; no gloss or clear copy in the file; D 4 141/2 image 5 and 127/2 image 10 judged unlike; 239/1 and catalogue 568's key B not compared; no DECODE record, no edition found. Verdict open, entered as catalogue 1635.",
+   "result": "worked"
+  },
+  {
+   "date": "unknown",
+   "kind": "transcription",
+   "what": "Contributor: sign-by-sign transcription of images 12 and 13 (63 lines, 1,715 letter and null signs of 55 classes, 73 code slots of 19 types, clear words), fixed before any decoding, with pixel positions; a blind second copy of 21 lines by OpenAI Codex agrees on 637 of 685 letter signs and 15 of 20 codes; the 9/g and 4/+ distinctions tested by image similarity (77 of 84 and 60 of 66 predicted).",
+   "result": "worked"
+  },
+  {
+   "date": "unknown",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Contributor: homophonic substitution with nulls fitted to page A (image 12) alone by simulated annealing on a 17th-century German 5-gram letter model (Grimmelshausen, Guericke; Gutenberg 53054, 55171, 59081); no crib, codes, clear words or spaces used. The first fixed key spells 66 of 130 words on pages B and C, which the fit never saw; a later run of the same program 106 of 130 (it found the linked pair b = h, n = c that the first missed).",
+   "result": "worked"
+  },
+  {
+   "date": "unknown",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Contributor: held-out test of the page-A key on pages B and C: -2.46 per letter against -5.99 mean and -4.55 best of 2,000 random deals of the same values.",
+   "result": "worked"
+  },
+  {
+   "date": "unknown",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring",
+    "contextual inference",
+    "manual reconstruction"
+   ],
+   "what": "Contributor: key extended over the whole text with no value set by hand (116 of 130 held-out words), then reading for sense changed seven values (lambda = tt, qlong = ae, venus1 = x; merc1, qbar, loopbar, 5bar as nulls) and settled spelling (ll, ff, v, y, j, umlauts). Final key (key.tsv, 55 signs graded A 38, B 5, C 12): 127 of 130 held-out words; 223 of 231 words on the internal count, 176 of 231 with only outside-supported nulls.",
+   "result": "worked"
+  },
+  {
+   "date": "unknown",
+   "kind": "verification",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Contributor: the final key compared with the contemporary interlinear decipherment of D 4 113/9 fol. 2 and 5 (250 signs aligned, 243 of certain shape): 227 of 243 agree with period spelling folded (216 literal); page-A key 207; random deals mean about 13, best 91 in 20,000. Disagreements: r glossed e three times, p for ff twice, qlong = a once, four single cases. The gloss signs were read with the gloss in view; no outside time-stamp shows the key was fixed before 113/9 was opened.",
+   "result": "worked"
+  },
+  {
+   "date": "unknown",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Contributor: the 19 code types valued from context and the clear papers of the file (credential image 11, side memorial image 18): 11 probable (62 Johann of Hesse-Braubach, 63 Georg II, 88 the King of Denmark, 83 Archbishop Friedrich, 79 France, 43 the Hessian opposing party, 102 an honorific, A und, H daß, J oder, E nicht), 8 open (B, C, K, L, ß, 100, 101, 105).",
+   "result": "partial"
+  },
+  {
+   "date": "unknown",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Contributor: D 4 206/6 images 61-62 (alphabet for Georg, 1658: 3 of 12 shared signs agree) and D 4 127/2 image 10 (a number table of 1636, none of these signs) are not the key; D 4 239/1 looked at only to image 8; D 4 141/2 not checked.",
+   "result": "failed"
+  },
+  {
+   "date": "unknown",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Contributor: the final key applied to the published sign labels of Todenwarth's letters (todenwarth1643, todenwarth1643b): 22 Nov 1643 probably the same alphabet (no random key of 5,000 fits German as well; D2 'halben', D3 'ain', D7 'nicht', D12 'es' read), 15 Nov a different table. Images not seen; an untested proposal.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "literature search",
+   "what": "Contributor: 53 Google Books queries (decoded phrases, names, dates in German and Danish), machine-read Theatrum Europaeum V, Cyphersolver, DECODE, Tomokiyo, Lasry and HistoCrypt searches: no edition or decipherment. The Arcinsys finding aid search hit a bot check and was dropped.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Project review of issue #1792 (AI agent): code/replay.py run with python -I on the copied files, every check passes; an independent recount from words.tsv and transcription.tsv gives 223/231, 176/231, 223/304, 176/304 exactly, and a conservative column re-derived by explicit rule has zero differences (133 words with no null inside against the contributor's 132); key.tsv applied to each word's signs spells 228 of 231 words, the other three being the declared supplied-letter words; the 113/9 gloss test reproduces 216/227/243 (random deals best 78 of 243 in 2,000). lm.best_language on the 231 words: de-1640s -1.591 per character, de-1500s -1.65, de-modern -1.90.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "Project review: about 88 signs on images 12 and 13 (lines A03, A04, B10, C11) cropped from the pixel positions in transcription.tsv and compared with the transcription: no differences; C11.10 is a plain cross, so nachthei‹l› keeps its supplied letter. The credential on image 11 checked: addressed to Friedrich, archbishop-elect of Bremen and bishop of Verden, not Friedrich III of Holstein-Gottorp as catalogue 1635 has it.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Project review: reading_de.md read as coherent 1640s chancery German, the cipher words knitting into the clear words; strict count (code slots and supplied letters as holes) 223 of 304 words, 73.4%: under the 80% of the 'read in part, open avenues' tier, with the key-sheet avenues (D 4 141/2, the rest of 239/1, the finding aid in Chrome) still workable, so filed in progress.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Project review, statistical validation (docs/_validate.py): 1715 tokens, 55 types, de-1640s order 4: reading -1.766 per letter; random keys -5.968 (z 6.7); key annealed onto shuffled ciphertext best -3.527 (mean -3.585, z 41.5); annealer on the real text -1.839. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "access",
+   "what": "Contributor: an archive search with Google Gemini in the Hessisches Staatsarchiv Darmstadt digitisations found a contemporary clear copy of the memorandum in HStAD E 8 A Nr. 212/2: a fair copy on images 3, 4 and 9 and a corrected draft on images 5-8, identified by the heading, the conditions in the same order and the declaration of 13 December 1643. Reported on issue #1792 at 01:40 UTC, after the ciphertext-only edition (v1.0.0, 10 Dec 2026) and the project's review of it.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "transcription",
+   "what": "Contributor (OpenAI Codex as second reader): diplomatic transcription of both clear copies, first pass frozen with SHA-256 digests before the edition's word list or code table was consulted (witnesses/fair.tsv, draft.tsv, freeze.sha256; committed together with v1.1.0, so the digests show later edits, not the order), 16 later rereadings listed in witnesses/corrections.tsv.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Contributor (v1.1.0, witnesses/collation.tsv): every one of the 304 cipher slots aligned with its fair-copy wording. Letter-sign words: 217 of the 223 in the internal count and 172 of the 176 in the conservative count match as word forms (185 and 148 in the same spelling); 211 and 166 without the six credits that needed a rereading; 5 and 3 differ in a grammatical ending; geleitlich withheld as doubtful. Supplied letters welch<en> and nachthei<l> confirmed; both clear copies read gestanden for gewe<s>en. All 11 code types proposed from context supported in their 56 occurrences; the 17 occurrences of the 8 open types get clear wording except ss (3 slots, no word).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "Project: images 3, 4 and 9 of E 8 A 212/2 fetched from the Arcinsys server (digests equal to witnesses/sources.tsv), enlarged and compared with witnesses/transcription.txt: 37 of 73 fair-copy lines, about 290 words, no disagreement; undecidable at 964 px: Nachdeme's final e, the ending of Generalissimi and Johannsen, das[?] at the worn edge of 004.16. gestanden checked in fair copy 004.22 and draft 007.4, Wofern (004.24) against the draft's Dafern (007.6). The cipher word gewe<s>en (image 13 of 115/5, B22) has seven signs f 2 orb 2 merc2 2 hook as transcribed, so it is a different word from gestanden, not a misreading.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Project: the collation counts reproduced with our own script from words.tsv and witnesses/collation.tsv (217/223, 172/176, 219/231 word forms; 211/166 without rereads; 8 grammatical forms, 1 different word, 1 withheld, 2 supplied letters confirmed; 11 proposed code types in 56 occurrences supported). The contributor's code/replay.py with code/collation.py run with python -I: every v1.0.0 check and the clear-copy check pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "reading",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Project: reading_resolved_de.md and translation_resolved_en.md generated (code/mk_resolved.py) from the contributor's reading and translation with each of the 73 code slots replaced by the fair-copy wording at that place. 300 of 304 slots give sense; open: ss x3 (no word) and B22 gewe<s>en (a different word from the clear copies).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-11",
+   "model": "de-1640s",
+   "file": "validation.tsv",
+   "tokens": 1715,
+   "types": 55,
+   "tokens_per_type": 31.18,
+   "score": -1.766,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -5.968,
+     "sd": 0.629,
+     "max": -4.099,
+     "z": 6.7,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.585,
+     "sd": 0.044,
+     "max": -3.527,
+     "z": 41.5,
+     "p": 0.1429
+    }
+   },
+   "power": -1.839,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -1.766; polyphony 0.0; 73 unread tokens left out; annealer on the real text from random keys reached -1.839"
+  },
+  "class": "read",
+  "key": "partial",
+  "method": "read from existing decipherment",
+  "parts": [
+   {
+    "label": "The text, with every code sign, from the contemporary clear copy",
+    "records": "HStAD D 4 Nr. 115/5 images 12-13; clear copy E 8 A Nr. 212/2 images 3-9",
+    "method": "read from existing decipherment",
+    "extent": "complete",
+    "basis": "Fair copy and draft in clear found by the contributor on 11 Dec 2026 and collated with all 304 cipher slots (witnesses/collation.tsv); 300 of 304 give sense, the fair copy checked on the images here."
+   },
+   {
+    "label": "The letter key, recovered from the ciphertext alone before the clear copy was found (v1.0.0)",
+    "records": "HStAD D 4 Nr. 115/5 images 12-13",
+    "method": "key recovered from ciphertext-only",
+    "extent": "partial",
+    "basis": "Fitted on image 12 alone by simulated annealing with a German letter model and extended over the text (contributor_vandergalien/KEY_METHOD.md), fixed and published (commit 25eea53, 10 Dec 2026; Zenodo) before the clear copy was reported; 223 of 231 words in letter signs, codes valued from context; the fair copy confirms 217 of those 223 word forms."
+   }
+  ],
+  "method_basis": "The memorandum survives in clear in HStAD E 8 A Nr. 212/2 (fair copy and draft), found by the contributor after his ciphertext-only edition and collated with every cipher slot; the text and the code values come from it. The letter key had already been recovered from the ciphertext alone (image 12 fit, extended over the text) and published, and the clear copy confirms 217 of its 223 counted words.",
+  "contribution": [
+   "catalogue correction"
+  ],
+  "fraction_read_method": "measured",
+  "fraction_read_source": "witnesses/collation.tsv: 304 cipher slots (231 words in letter signs, 73 code slots), each with its fair-copy wording; holes the three ß slots (no word) and B22 gewe‹s›en (a different word from the clear copies): 300 of 304. The ciphertext-only reading of v1.0.0 alone: 223 of 304 (internal count, codes as holes).",
+  "fraction_read_unit": "words",
+  "fraction_read": 0.987,
+  "codes_open": {
+   "open": 1,
+   "total": 19,
+   "tokens_open": 3
+  },
+  "key_evidence": "The contemporary interlinear decipherment of two letters of November 1643 in the same alphabet (HStAD D 4 113/9 fol. 2 and 5) agrees with the final key in 227 of 243 signs (period spelling folded; 216 literal; random deals best 78-91); the key fitted to image 12 alone spells 66 of 130 words on image 13, which it never saw; the contemporary clear copy (E 8 A 212/2), found after the key was published, confirms 217 of the 223 words counted as read from the letter signs.",
+  "verification": [
+   "independent clear copy",
+   "contemporary decipherment",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "vandergalien",
+    "role": "solution",
+    "date": "2026-12-11",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1792",
+    "note": "Transcription, key recovered from the cipher, German reading and English translation of catalogue 1635 (issue #1792; repository CraigVG/cobe-1644-pronota-cipher, tag v1.0.0), with the catalogue correction of the addressee; then the discovery of the contemporary clear copy in HStAD E 8 A 212/2, its transcription and the collation with every cipher slot (tag v1.1.0)."
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1644",
+    "note": "The fair copy and corrected draft in clear of the memorandum, HStAD E 8 A Nr. 212/2 images 3-9: the source of the code values and the final text."
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1643",
+    "note": "Interlinear decipherment of D 4 113/9 fol. 2 and 5, used as outside evidence for the key (not to build it)."
+   }
+  ],
+  "key_file": [
+   "key.tsv",
+   "codes.tsv",
+   "witnesses/collation.tsv"
+  ],
+  "gaps": [
+   {
+    "item": "ß, 3 slots (A05, A11, A18)",
+    "blocker": "no-key-material",
+    "detail": "No word at any of them in the clear copy (a null or separator; at A05 it could share the preceding title); no key sheet known."
+   },
+   {
+    "item": "the codebook's own wording of 101 and of the titles behind 62, 63, 83, 88, 102",
+    "blocker": "no-key-material",
+    "detail": "The clear copy gives each occurrence's sense and wording, not the codebook's fixed expansion; no key sheet known (D 4 206/6 and 127/2 are not the key; 141/2, of which only image 5 was seen in the catalogue vetting and judged unlike, and the rest of 239/1 not compared)."
+   },
+   {
+    "item": "gewe‹s›en (B22)",
+    "blocker": "no-key-material",
+    "detail": "The seven signs are clear on image 13 and cannot spell the clear copies' gestanden: a variant in the cipher; whether merc2 is s here only a key sheet could show."
+   },
+   {
+    "item": "nulls p (conflicting evidence), l, pshort",
+    "blocker": "no-key-material",
+    "detail": "pshort sits inside den, which the fair copy spells the same; l and p sit inside hochgedacht and bruder, whose stems the fair copy confirms though its endings differ (WITNESSES.md, Nulls); the text is not affected."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "pronota-1644",
+    "label": "Pronota, D 4 Nr. 115/5 images 12-13",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading_resolved_de.md",
+    "contemporary": "witnesses/transcription.txt",
+    "translation": "translation_resolved_en.md",
+    "state": "read",
+    "language": "de",
+    "clear_markup": "*",
+    "cipher_words": 304,
+    "holes": 4,
+    "read_share": 0.987,
+    "reading_review": {
+     "grade": "A",
+     "by": "integration review of v1.1.0 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-11",
+     "note": "reading_resolved_de.md read as sentences beside the fair copy: coherent 1640s chancery German throughout, every clause complete with the codes resolved; the only marks are the three ß slots (no word) and gewe‹s›en (a variant against the clear copies' gestanden). The letter-sign words are the contributor's ciphertext-only reading, unchanged; eight differ from the fair copy in a grammatical ending. Before the clear copy (11 Dec 2026, v1.0.0): grade B, 73 code holes."
+    },
+    "summary": "An unsigned memorandum of 1644 for the envoy of Landgrave Johann of Hesse-Braubach to the archbishopric of Bremen: Johann has asked his brother Georg II of Hesse-Darmstadt for a mustering place in Georg's Lower County of Katzenelnbogen for three or four weeks, outside fortified places, the recruits paying cash; Georg will consent only if the Crown of France stays out of the Danish affair and the Lower Hessians permit the recruiting, and counts on the Archbishop of Bremen and the King of Denmark to protect his interests, citing the king's declaration dated Friderichsburgk, 13 December 1643. Letter key recovered from the cipher alone, codes from the contemporary clear copy (E 8 A 212/2): 300 of 304 cipher words and codes."
+   }
+  ],
+  "notes": "Filed in progress from issue #1792 (Craig Vander Galien, 11 Dec 2026, v1.0.0: ciphertext-only key, 223 of 304 with codes as holes). Updated the same day from v1.1.0: the contributor found the contemporary clear copy (HStAD E 8 A 212/2) and collated it; the project checked the fair copy on images 3, 4 and 9 (about 290 words, no disagreement), the cipher at B22, and reproduced the counts. The text is now complete from the clear copy (300 of 304); the key-sheet avenues are no longer needed for the text. Contributed: the project checked, resolved the codes into the reading and filed it."
+ }
+}
