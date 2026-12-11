@@ -6548,3 +6548,20 @@ no stop, duration or charge for Castillo's 1527 passage.
 [Moreno's instructions, doc. XX, PDF pp. 1–2](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2020.pdf#page=1)
 · [AGI, Patronato 20, no. 3, r. 2](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/121661)
 · [Fernández Morente, route discussion and n. 49](https://dialnet.unirioja.es/descarga/articulo/2427678.pdf#page=17)
+
+### Cuban fiscal records near the crossing
+
+The Cuban treasury bundle **AGI, Contaduría 1174** has a
+broad title covering the island from settlement, but the
+catalogue dates its main accounts to **1529–1577**. That
+range starts after Castillo's crossing. An earlier source
+survives in the printed *Isla de Cuba*, tom. 1, doc. 90,
+pp. 367–368. Its fiscal summary distinguishes gold brought
+from Tierra Firme and Higueras and melted in Cuba, in a
+reporting period ending **24 January 1527**. It reports
+the proceeds in aggregate, without identifying a carrier
+or individual voyage. It establishes traffic connecting
+Higueras and Cuba close to the period of the cipher, while
+leaving a Cuban stop on Castillo's voyage conjectural.
+[PARES, Contaduría 1174](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/116133)
+· [Published Cuban accounts, doc. 90](https://www.gutenberg.org/cache/epub/56051/pg56051-images.html)
