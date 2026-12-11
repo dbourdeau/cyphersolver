@@ -536,6 +536,19 @@ They leave the Hague connection and the mismatched
 eighth sign unresolved. [Marriage contract no. 316](https://dynastische-ehevertraege.online.uni-marburg.de/en/vertraege/316.html)
 · [Biographical entry for Ernst Casimir](https://www.dbnl.org/tekst/molh003nieu01_01/molh003nieu01_01_1354.php)
 
+The marriage papers have a separate archival lead.
+Van der Aa dates the couple’s reception in The Hague
+to November 1607, after the wedding. Van der Aa's
+account therefore establishes a later visit. The study
+*Dames in majeur*, p. 195 n. 604, identifies marriage
+papers in the Koninklijk Huisarchief, A23 (Ernst
+Casimir), inv. no. 127. Its note also flags a date
+problem in one letter in the file. The papers are a
+lead for the preparations. Their contents have yet
+to establish what Ernst Casimir was doing in The
+Hague in October 1606. [Van der Aa, *Ernst Casimir*](https://www.dbnl.org/tekst/aa__001biog06_01/aa__001biog06_01_0412.php)
+· [*Dames in majeur*, note 604](https://research-portal.uu.nl/ws/files/102508810/Dames_in_majeur_dissertatie_VvA_2021.DEF.pdf#page=195)
+
 The end of the *Sachen halben* line supplies further clear
 context (frame 4 x=1570–1940, y=880–914). The words after
 *hat* appear to read *wie E. L. L. auß* [three cipher
