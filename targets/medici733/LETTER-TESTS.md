@@ -1353,3 +1353,57 @@ for a, left, b, right in (
         hits += all(sample[i] == sample[j] for i, j in pairs)
     print(a, b, n, m, pairs, hits)
 ~~~
+
+### Applying the three trial name keys outside the loan passage
+
+Freeze the letter assignments from each pair of
+shortened names. Apply them to the recto and to
+verso lines 1–11, and count the fully assigned
+four-letter windows that occur in the comparison
+corpus. The counts include repeated occurrences.
+Shuffle the letters among the same sign families
+to preserve both coverage and letter counts.
+
+| Appiano / Fossano starts | Recto corpus hits / windows | Earlier verso corpus hits / windows | Shuffles reaching each count, recto / verso |
+| --- | ---: | ---: | ---: |
+| v13.30 / v15.8 | 1 / 4 | 3 / 4 | 932 / 374 |
+| v14.15 / v13.7 | 3 / 13 | 0 / 1 | 926 / 999 |
+| v14.9 / v15.8 | 0 / 1 | 0 / 0 | 999 / — |
+
+Each comparison uses 999 shuffles. The first two
+trial keys cover 27 families each and the third
+covers 23. The best count occurs in the first key's
+earlier verso test, where 374 shuffled keys match or
+exceed it. The small number of fully assigned
+windows limits the test, and the held-out text gives
+no corroboration for accepting any of the trial keys.
+
+Reuse the `paragraphs` setup from the preceding
+test and run the following.
+
+~~~python
+data = list(transcription())
+index = {r[2]: i for i, r in enumerate(data)}
+for a,left,b,right in (
+    ("v13.30","giouanantoniodeappiano","v15.8","pierantoniofossano"),
+    ("v14.15","giouanantonioappiano","v13.7","pierantoniodefossano"),
+    ("v14.9","giouanantonioappiano","v15.8","pierantoniofossano"),
+):
+    key = {r[5]: c for start, crib in ((a,left),(b,right))
+           for r,c in zip(data[index[start]:],crib) if r[5]!='?'}
+
+    corpus = {s[i:i+4] for s,_ in paragraphs for i in range(len(s)-3)}
+    rng = Random(733)
+    for face in ('r','v'):
+        seq = [r[5] for r in data if r[0]==face and (face=='r' or int(r[1])<12)]
+        windows = [seq[i:i+4] for i in range(len(seq)-3) if all(f in key for f in seq[i:i+4])]
+        def count(candidate):
+            return sum(''.join(candidate[f] for f in w) in corpus for w in windows)
+        actual = count(key)
+        letters = list(key.values())
+        hits = 0
+        for _ in range(999):
+            rng.shuffle(letters)
+            hits += count(dict(zip(key, letters))) >= actual
+        print(a,b,face,len(windows),actual,hits)
+~~~
