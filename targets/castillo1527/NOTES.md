@@ -6171,3 +6171,31 @@ for face in ("179r", "179v"):
         assert exact == [date(1527, 3, 5)], (face, omitted, exact)
     print(face, len(types))
 ~~~
+
+### Testing the boundaries of the first town noun
+
+Use the same separate-face masks at 426–455, trained outside
+417–573. Allow both boundaries of *pueblos* to move and score
+each of the three adjacent phrases separately against its
+assigned signs. Among all 406 splits into three nonempty spans,
+431–437 is the unique best span for the noun on both faces.
+The recto scores two edits, with the next split scoring three.
+The verso scores one, with the next split scoring three.
+The unchanged boundaries allow the adjacent phrases to fit
+without edits on both faces. Moving a boundary cannot absorb
+either of the two conflicting recto signs without increasing
+the cost for the full clause.
+
+In the preceding town-noun comparison, use this instead of
+the candidate loop to reproduce the boundary ranking.
+
+~~~python
+pieces = ("aunos", "pueblos", "queestanpobladosde")
+splits = []
+for first in range(1, len(mask) - 1):
+    for end in range(first + 1, len(mask)):
+        segments = (mask[:first], mask[first:end], mask[end:])
+        cost = sum(distance(segment, phrase) for segment, phrase in zip(segments, pieces))
+        splits.append((cost, 426 + first, 425 + end))
+print(face, sorted(splits)[:6])
+~~~

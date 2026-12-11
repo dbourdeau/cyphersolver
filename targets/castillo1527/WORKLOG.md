@@ -170,3 +170,5 @@
 - 2026-12-12 — Removed each accepted word type in turn from the reduced date training. March 5 remained the unique exact match within the sailing window on both faces.
 
 - 2026-12-12 — Withheld each outside word type on both faces for the five town-noun phrases. Unos pueblos remained uniquely closest in all 57 trials.
+
+- 2026-12-12 — Varied both boundaries around the first town noun while retaining the neighboring phrases. Both faces rank 431–437 uniquely first.
