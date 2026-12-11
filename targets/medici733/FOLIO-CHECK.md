@@ -1361,3 +1361,49 @@ for i, row in enumerate(rows[1:-1], 1):
         print([(r[2], r[5]) for r in rows[i - 1:i + 2]])
 PY
 ~~~
+
+### Testing whether the double-cup marks share a value
+
+In the current export, four double cups carry
+two ticks below, 28 carry two ticks above and
+16 carry a bar above. Temporarily equate the
+three families, keeping all other families
+and unresolved positions fixed.
+
+This produces 14 new disjoint two-sign
+comparisons. Every one substitutes the cup
+with upper ticks for the cup with an upper
+bar. None involves the lower-ticked form.
+There is no new repeat of three through
+eight signs, and no two double-cup forms
+are adjacent on the same face. The newly
+classified r13.14 therefore supplies another
+graphic witness without corroborating a shared
+letter value across these marks.
+
+~~~python
+from collections import Counter, defaultdict
+from itertools import combinations, pairwise
+
+from last_line import transcription
+
+rows = list(transcription())
+cups = {r[5] for r in rows if r[6] == "double_cup"}
+print(Counter(r[5] for r in rows if r[5] in cups))
+for width in range(2, 9):
+    groups = defaultdict(list)
+    for i in range(len(rows) - width + 1):
+        window = rows[i:i + width]
+        forms = tuple(r[5] for r in window)
+        if window[0][0] == window[-1][0] and "?" not in forms:
+            merged = tuple("double_cup" if f in cups else f for f in forms)
+            groups[merged].append((i, forms))
+    changes = Counter()
+    for group in groups.values():
+        for (i, a), (j, b) in combinations(group, 2):
+            if j - i >= width and a != b:
+                changes[tuple(sorted({tuple(sorted((x, y))) for x, y in zip(a, b) if x != y}))] += 1
+    print(width, changes)
+print("Adjacent", [(a[2], b[2]) for a, b in pairwise(rows)
+                   if a[0] == b[0] and a[5] in cups and b[5] in cups])
+~~~

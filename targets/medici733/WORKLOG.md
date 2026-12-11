@@ -263,3 +263,5 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 2026-12-12 — Matched the two lobes and paired lower ticks at r13.14 to r1.10 after inspecting the reverse writing. Assigned it provisionally to the existing family.
 
 - 2026-12-12 — Compared the four predecessors of the lower-ticked double cup. Two match an overbarred arch, while the new recto example is preceded by a crowded box or arch and stays open.
+
+- 2026-12-12 — Merged the three double-cup families in a repeat trial. Upper ticks and an overbar produce 14 two-sign comparisons, while lower ticks produce none and no trial extends to width three.
