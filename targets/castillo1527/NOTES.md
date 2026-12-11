@@ -2481,3 +2481,31 @@ for i in range(len(form)):
     print(i + 1, {p: sorted(ws) for p, ws in omitted.items() if ws},
           len(set().union(*omitted.values())))
 ~~~
+
+### Checking another index of the 1944 edition
+
+The University of Wisconsin's *Léxico hispanoamericano*
+lists Álvarez Rubiano's 1944 book under source code ARD.
+A source-only search returns three excerpts, all from
+printed p. 108 and dated 1515. The corpus is a set of
+lexical citations and supplies no transcription from
+p. 661, where Castillo's memorial opens. It therefore
+cannot resolve the order of the numerals in the
+HathiTrust word counts. The Somoza edition remains the
+directly readable witness for 530.
+[Léxico search](https://textred.spanport.wisc.edu/lexico_hispanoamericano/index.html)
+· [Source-code guide](https://textred.spanport.wisc.edu/lexico_hispanoamericano/docs/source_search.html)
+· [Somoza, document LXVIII](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2068.pdf#page=1)
+
+The *San Juan* charter transcribed by Reyes Rojas García
+gives a separate control for freight language. Its fifty
+*toneladas* are the quantity of merchandise contracted
+for, split into two categories. It specifies a freight
+rate for each *tonelada* and discusses *averías* separately.
+Castillo's surviving passage gives one figure in pesos
+after the proposed capacity, and the memorial describes
+a negotiated sum secured by sureties. The charter
+illustrates why a freight rate, a contracted cargo
+quantity and the size of the vessel cannot be treated
+as interchangeable evidence. It concerns a different ship.
+[Rojas García, act 24, printed pp. 512–514](https://www.academia.edu/10191568/Los_libros_de_escripturas_menudas_en_las_escriban%C3%ADas_p%C3%BAblicas_de_Sevilla_1504_1550_)
