@@ -184,3 +184,7 @@ Use x=3470–6490 and y=2490–2645, 2660–2810, 2820–2980 and 2990–3140 fo
 - **91R12 g10 is 423** (*me* in both keys). Its final open 3 resembles that ending the earlier 263. Under Kvant's key `505 361 243 423` gives *peine me*, across the boundary in *à peine me regarde-t-elle*.
 - **91R13 g10 is 233** (*dre*). Its final two figures have the same open form. This gives *rendre* from `555 448 233` in Kvant's key. At **g15 read 63**, with an open terminal stroke. It acts as a null in Kvant's key, allowing the next two groups 199 and 583 to yield *chose*.
 - **91R14 g7 is 263** (*est*), with an open last digit resembling the final 3 of 473 later in the same line. Under Kvant's key the next three groups complete *est témoin*.
+
+## Combined replay against D
+
+Run `python targets/duben1764/sysA_1616/letter90/replay_third_reading.py` from the repository root. It checks all table positions against Kvant's archived D transcription and applies the numeric readings with no question mark. For each changed line it prints the original and revised groups alongside both direct replays under Kvant's key. Unknown groups remain in brackets and the key's nulls disappear from the plaintext columns. The current tables change 35 groups across 26 lines of D. These are changed cipher groups, and some already supported the same reading. The replay does not recalculate word coverage.
