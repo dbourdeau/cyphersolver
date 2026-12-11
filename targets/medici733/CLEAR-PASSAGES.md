@@ -93,3 +93,33 @@ deeds, whose full texts I have not seen.
 · [Lanciani f. 107r](https://www.inasaroma.org/patrimonio/wp-content/uploads/2020/04/Ms-Lanciani-44-n.218-107r.jpg)
 · [Lanciani f. 108r](https://www.inasaroma.org/patrimonio/wp-content/uploads/2020/04/Ms-Lanciani-44-n.220-108r.jpg)
 · [Frommel, n. 24](https://archiv.ub.uni-heidelberg.de/artdok/8380/1/Frommel_Die_Ripetta_vor_dem_Sacco_di_Roma_2008.pdf#page=9)
+
+## Juan Manuel's May dispatches and banking orders
+
+The English calendar of Juan Manuel's dispatch of **16 May 1522**
+records a **50,000-ducat English loan** and new efforts to raise
+money from Naples to pay the troops. Some other financial portions
+are summarized only by subject. The calendar therefore documents
+several distinct financing activities around the date of the
+Lanciani entry, and cannot identify the banking orders at cc. 325–325v
+with any one of them. Juan Manuel was also negotiating funds with
+Lucca, which agreed to 15,000 ducats for its imperial privileges.
+That sum was tied to a diploma issued on 1 May.
+[Calendar, no. 414](https://www.british-history.ac.uk/cal-state-papers/spain/vol2/pp419-426)
+· [Christine Shaw, *The Price of Charles V’s Protection in Italy*,
+pp. 148–150](https://repositorio.uca.edu.ar/bitstream/123456789/6800/1/estudios-historia-espana10.pdf#page=147)
+
+The full Spanish decipherment is a better check for the omitted
+financial details. The Real Academia de la Historia catalogue lists
+the original at **Salazar y Castro A-24, ff. 71–73**, the cover at
+f. 74, and the contemporary decipherment at **ff. 75–76**
+(inventory nos. 3093–3094). It dates the decipherment 15 May
+while explicitly pairing it with the dispatch dated 16 May.
+Tomokiyo also matches f. 75 to that dispatch, DECODE **R9520**,
+and gives its opening. His reconstructed key is for Juan Manuel's
+Spanish correspondence with Charles V. It is a separate key from
+the unidentified cipher on Giulio's folio 741. The full Spanish
+decipherment of R9520 still needs to be checked against the
+banking-order lead and the thousand-ducat request.
+[Academy catalogue, PDF p. 526](https://www.rah.es/wp-content/uploads/2016/11/SalazaryCastro_22_nov_2016.pdf#page=526)
+· [Tomokiyo, Juan Manuel letters in DECODE](https://cryptiana.web.fc2.com/code/AlonsoSanchez.htm)
