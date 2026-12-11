@@ -601,3 +601,15 @@ sentence group at x≈1674, y≈1143. The detached
 marks and the shape of the last sign keep this
 expansion tentative. The cluster remains outside
 the alphabetic replay.
+
+## The closing expression of trust
+
+After probable *meine meinunge zu Schreiben möge*,
+clear *E. L. L.* is followed by a short relative clause
+that appears to read *den[en] ich diß alles brüderlich
+vertraw[e]*. The writing runs from frame 4 x=1690–1925,
+y=1287–1313 to x=1301–1460, y=1291–1320 on the
+next line. *Brüderlich* and *vertraw-* supply the
+sense “to whom I entrust all this as a brother”.
+The ending of the verb and the spelling of the
+relative pronoun are tentative.
