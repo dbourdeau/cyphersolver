@@ -261,3 +261,30 @@ reverse. Leave the modifier and the family open.
 python targets/medici733/inspect_signs.py SCANS /tmp/medici-line14-signs.jpg \
     r14.26 r5.19 r14.24 r15.16 r18.14
 ~~~
+
+### Lower dots and paired bars on line 14
+
+Compare **r14.24** with the dotted terminal bars at
+**r3.27**, **r6.8**, **r9.27**, **v8.16** and **v13.28**.
+Those five examples vary in where the dots sit along
+the bar, but all keep them visibly to the left of the
+upright. At r14.24 the spots sit beneath the terminal,
+and a dark spot persists on the registered reverse.
+The proposed dotted family remains unconfirmed.
+
+On the verso, **v14.28** appears to have two parallel
+foreground horizontals, the upper one shorter. Compare
+the plain bar at **r3.5** and the bar with raised seven at
+**v1.12**. The lower-right trace in v14.28 sits at the
+adjacent bracket **v14.29**. At **v14.14**, an apparent
+parallel pair has its short member below, with the short
+stroke stronger on the registered recto. These two
+positions provide no secure pair for a bar with a
+detached upper bar. Keep v14.28 and v14.14 open.
+
+~~~sh
+python targets/medici733/inspect_signs.py SCANS /tmp/medici-dotted-bars.jpg \
+    r14.24 r3.27 r6.8 r9.27 v8.16 v13.28
+python targets/medici733/inspect_signs.py SCANS /tmp/medici-paired-bars.jpg \
+    v14.28 v14.29 v14.14 r3.5 v1.12
+~~~
