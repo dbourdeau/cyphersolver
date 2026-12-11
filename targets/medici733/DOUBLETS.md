@@ -201,3 +201,42 @@ for field in (5, 6):
         matches.extend((a[2], b[2]) for a, b in pairs if a[field] == b[field])
     print(field, eligible, round(expected, 2), matches)
 ~~~
+
+### Context of the two arm pairs on r22
+
+The dotted-to-curled pair occurs only at r22.15–16
+and r22.22–23. The reverse order is absent among
+classified same-line pairs. Each recto pair continues
+differently. A double cup with upper ticks follows
+the first, and a looped bar with upper ticks follows
+the second. The preceding sign at r22.21 is unclassified.
+
+Elsewhere the dotted arm has eleven classified
+same-line successors in eight families. The curled
+arm has nineteen in sixteen families. Four successor
+families occur after both arms. The full signs therefore
+occur in some of the same immediate contexts. Neither
+the repeated order on r22 nor the successor counts
+establish a common letter value. The stretches on r22
+also contain gaps, so their labels alone give no secure
+longer shared passage.
+
+Replay from this directory.
+
+~~~python
+from collections import Counter
+from last_line import transcription
+
+rows = list(transcription())
+arms = ("r10.17", "r7.30")
+successors = {arm: Counter() for arm in arms}
+for a, b in zip(rows, rows[1:]):
+    if a[:2] != b[:2] or a[5] not in successors or b[5] == "?":
+        continue
+    successors[a[5]][b[5]] += 1
+    if b[5] in arms:
+        print(a[2], b[2])
+for arm, counts in successors.items():
+    print(arm, sum(counts.values()), len(counts))
+print(sorted(successors[arms[0]].keys() & successors[arms[1]].keys()))
+~~~
