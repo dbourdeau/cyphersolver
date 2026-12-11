@@ -3721,3 +3721,46 @@ for face in ("179r", "179v", ""):
                   "capitán", "regidor", "alcalde", "corregidor", "teniente"):
         print(title, distance(mask, normalize(title)))
 ~~~
+
+### Provenance of the manuscript checks for 530 pesos
+
+The historical publication on Spanish policy in Italy
+gives the old Academy shelfmark **23-4.ª, A,
+núm. 105** for Muñoz tomo 78. It identifies the
+volume by citing a different item, a report on
+gold from Santo Domingo dated 12 June 1530.
+Castillo's freight passage is at f. 191 in that
+same volume according to the Somoza edition.
+The historical shelfmark is a second identifier
+for the volume if the current library catalogue
+uses a different numbering system.
+[Historical shelfmark, introduction p. XXI](https://upload.wikimedia.org/wikipedia/commons/2/2f/La_politica_espa%C3%B1ola_en_Italia%3B_correspondencia_de_Don_Fernando_Mar%C3%ADn%2C_abad_de_N%C3%A1jera%2C_con_Carlos_I_%28IA_lapoliticaespa01pach%29.pdf#page=21)
+· [Somoza, opening folio](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2068.pdf#page=1)
+
+The NYPL guide describes the close relationship
+between the New York and Madrid Muñoz transcripts.
+It cites comparisons of selected manuscripts with
+the Sevilla originals and cross-references the
+Castillo item to Muñoz catalogue no. 718. The guide
+offers no item-specific collation of the freight
+line. The copy at Rich 34, f. 126r, can corroborate
+or uncover a variant in the transmitted text. The
+Castillo memorial listed in AGI, PATRONATO, 26,
+R. 5, remains the separate check against the
+Muñoz transmission. The print record identifies
+the memorial but gives no item folio.
+[NYPL guide, introduction](https://nyplorg-data-archives.s3.amazonaws.com/uploads/collection/pdf_finding_aid/richcoll.pdf#page=7)
+· [Castillo entry](https://nyplorg-data-archives.s3.amazonaws.com/uploads/collection/pdf_finding_aid/richcoll.pdf#page=64)
+· [PARES inventory](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/121902/imprimir)
+
+Peralta's 1883 note quoting Castillo about Nicoya
+comes from a different memorial, written in 1531
+and cited to Muñoz tomo 79. It supplies no second
+reading of the 1527 passage charge. In Somoza's
+printing of tomo 78, Castillo reports a single
+agreed sum with Hernán Pérez and says that he paid
+it on arrival. The report supplies no separate
+breakdown of the surety and the payment that would
+account for the ten-peso difference.
+[Peralta, printed p. 58 n. 1](https://www.mercaba.es/america/america_central_de_manuel_de_peralta.pdf#page=90)
+· [Somoza, opening folio](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2068.pdf#page=1)
