@@ -597,3 +597,37 @@ for i, row in enumerate(rows[1:-1], 1):
         print(row[2], row[5], rows[i - 2][5], rows[i + 2][5])
 PY
 ~~~
+
+### Testing the crossed terminal at v14.10
+
+The flanks `r10.25` and `r15.3` surround
+`r12.9` at r9.32 and r19.16, and surround
+unresolved v14.10. The recto witnesses sit in
+the already documented offset repeat. Their
+agreement therefore gives one repeated context
+for comparison with the verso. The next sign
+on the right differs in all three passages.
+
+At v14.10 the dark horizontal and rising stroke
+are visible, but the second upright coincides
+with a strong reverse terminal. The downward
+mark at the first junction also overlaps reverse
+ink. In r9.32 the oblique and right terminal
+are individually clear. The comparison at
+r6.14 shows the family with a less oblique
+crossing. The verso crop does not securely
+distinguish this construction from two uprights
+crossing a baseline, so v14.10 remains unassigned.
+
+~~~sh
+python inspect_signs.py /path/to/scans terminal.png v14.10 r9.32 r19.16 r6.14 r10.19 v5.20
+python - <<'PY'
+from last_line import transcription
+
+rows = list(transcription())
+for i in range(2, len(rows) - 2):
+    a, b, c = rows[i - 1:i + 2]
+    if a[0] == b[0] == c[0] and (a[5], c[5]) == ("r10.25", "r15.3"):
+        print(a[2], b[2], c[2], b[5], rows[i - 2][5], rows[i + 2][5])
+PY
+~~~

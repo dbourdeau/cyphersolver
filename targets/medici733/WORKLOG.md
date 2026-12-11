@@ -223,3 +223,5 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 2026-12-12 — Searched all four-sign windows for an additional copy of the cross-face repeat. Only the two existing copies pass the exact-base or relaxed-family comparisons. Reviewed two separate predictions on recto line 9 and left them open.
 
 - 2026-12-12 — Compared the possible third bowl-centered triple with the two matching witnesses and the newly read r4.24. The upper bowl at r7.23 is visible, but reverse ink obscures its foot and limits the assignment.
+
+- 2026-12-12 — Checked v14.10 against the crossed-terminal witnesses and the two-upright alternative. Both recto witnesses belong to the same offset repeat, and reverse ink leaves the verso terminal unresolved.
