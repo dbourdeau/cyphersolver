@@ -102,3 +102,5 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 12 December 2026. Classified the ring at v10.8 after tracing its apparent lower dot and right upright to r10.20. Left the obscured rings at v1.8 and r12.19 open.
 
 - 12 December 2026. Compared two curly marks on verso lines 1 and 7 with recto examples. Classified v1.23 and provisionally classified v7.14.
+
+- 12 December 2026. Compared the cross at v4.25 and the probable crossed seven at v9.5 against both scans. Replayed the export and the randomized repeat comparison.

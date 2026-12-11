@@ -198,3 +198,21 @@ family with two dots below.
 Run `python inspect_signs.py SCANS curled.png v1.23 r7.30 v7.14
 r5.17 v1.26 v3.5` to reproduce the comparison, and `python
 last_line.py` for the resulting 859 assignments in 1,104 positions.
+
+## A plain cross and a crossed seven on the verso
+
+At v4.25 (x1048, y389), a long foreground horizontal crosses an
+upright. The shorter line below it aligns with the lower edge of
+the darker recto bracket. The remaining cross matches r1.3 and
+v1.13. At v9.5 (x274, y701), the sign has an angular shoulder and
+a projecting diagonal consistent with the crossed seven at
+v3.14. The two low spots belong to the recto. The crossing is
+less clear where the long reverse horizontal overlaps it, so
+the latter assignment is provisional.
+
+Run `python inspect_signs.py SCANS crossed.png --context v4.25
+r1.3 v9.5 v3.14 r17.5` to compare both faces. The export now
+assigns 861 of 1,104 positions. The observed cross-face repeat
+counts are unchanged. In the rerun of `repeat_control.py`, one
+of 3,000 controls reaches the observed count at length seven,
+and none reaches the observed counts at lengths three to six.
