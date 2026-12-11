@@ -7362,14 +7362,15 @@ outside = [w for w in rows("word_alignment.tsv")
            if all(int(w["last"]) < a or int(w["first"]) > b for a, b in ((356, 365), (543, 566)))]
 mask, _ = pattern_at(signs, sign_evidence(signs, outside), 543, 566)
 assert mask == "auansingobrnadoreamuimal"
-word = mask[6:15]
+word = mask[7:16]
+assert word == "gobrnador"
 regional = lm.norm(Path(sys.argv[1]).read_text(encoding="utf-8"), "early", False)
 for corpus in ("Golden Age", "regional"):
     models = {n: (lm.load("es-golden-age-nospace", order=n) if corpus == "Golden Age"
                   else lm.DenseLM.build(regional, n, lm.alphabet("early", False)))
               for n in range(1, 6)}
     candidates = {word[:i] + c + word[i:] for i in range(len(word) + 1) for c in models[5].alpha}
-    for left, right in (("", ""), (mask[3:6], mask[15:17])):
+    for left, right in (("", ""), (mask[4:7], mask[16:18])):
         scores = {}
         for candidate in candidates:
             text = left + candidate + right
