@@ -268,3 +268,5 @@
 - 2026-12-12 — Compared all 124 dates in the sailing window after forcing the shared cape/month sign to d. Both faces still select 5 March uniquely, at one edit.
 
 - 2026-12-12 — Predicted the fourth arrival-verb letter with the entire opening withheld. Both faces give ale?amos, and g ranks first or second depending on model and treatment of the initial.
+
+- 2026-12-12 — Scored the tall sign in the province name after excluding the arrival verb and full town clause. Both models rank g first under the literal e spelling.

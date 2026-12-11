@@ -7920,3 +7920,49 @@ for corpus in ("Golden Age", "regional"):
         print(corpus, context, rank[:2], round(scores[rank[0]] - scores["g"], 3))
 PY
 ~~~
+
+### Predicting the tall sign in the province name alone
+
+Withhold the opening (1–96) and first town clause
+(405–464). The recto still gives `nieara?ua` at
+417–425. The following resolved **a** begins the
+next phrase. The reduced verso gives `niea?a?u?`.
+Both leave the tall sign at 423 unassigned.
+
+For `nieara_ua`, both Spanish models rank **g**
+first, with or without the following **a**. If the
+earlier literal **e** is replaced with editorial
+**c**, the regional model still ranks **g** first.
+The Golden Age model ranks it fifth in the noun
+alone and second with the following **a**. The
+preference for **g** in the literal frame therefore
+does not depend on the opening verb or on correcting
+the earlier **e**. Short character windows explain
+the ranking, and the assignments of both disputed
+signs remain provisional.
+
+~~~sh
+python - "$sample/corrected.txt" <<'PY'
+import sys
+from pathlib import Path
+
+from capacity_check import pattern_at, sign_evidence
+from freight_check import lm, rank_gap
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+outside = [w for w in rows("word_alignment.tsv")
+           if all(int(w["last"]) < a or int(w["first"]) > b for a, b in ((1, 96), (405, 464)))]
+for face in ("179r", "179v"):
+    source = [w for w in outside if w["from"].startswith(face) and w["to"].startswith(face)]
+    print(face, pattern_at(signs, sign_evidence(signs, source), 417, 426)[0])
+regional = lm.norm(Path(sys.argv[1]).read_text(encoding="utf-8"), "early", False)
+for corpus in ("Golden Age", "regional"):
+    models = {n: (lm.load("es-golden-age-nospace", order=n) if corpus == "Golden Age"
+                  else lm.DenseLM.build(regional, n, lm.alphabet("early", False)))
+              for n in range(1, 6)}
+    for context in ("nieara_ua", "nieara_uaa", "nicara_ua", "nicara_uaa"):
+        rank, _ = rank_gap(context, models)
+        print(corpus, context, rank[0], rank.index("g") + 1)
+PY
+~~~
