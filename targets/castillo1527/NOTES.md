@@ -5454,3 +5454,42 @@ The Santo Domingo spelling is evidence for the phrase's
 usage. The missing **l** in Castillo's *mal* still depends
 on the cipher reading.
 [Santo Domingo report, ff. 1v–2r, diplomatic transcription](https://firstblacks.org/es/manuscripts/fb-primary-070-manuscript/)
+
+### Vessel rating versus freight allotment
+
+Using the whole vessel mask at 177–201, compare explicit
+freight-allotment wording to the proposed vessel description.
+All controls use the same conjectural number and unit.
+
+| Phrase before *quinze toneladas* | Keep 191 | Omit 191 |
+| --- | ---: | ---: |
+| *un barco de* | 2 | 1 |
+| *un cargo de* | 3 | 2 |
+| *un barco con* | 5 | 4 |
+| *una carga de* | 5 | 4 |
+| *un porte de* | 5 | 4 |
+| *una parte de* | 5 | 4 |
+| *un barco para* | 6 | 5 |
+| *un flete de* | 6 | 5 |
+
+The closest allotment control, *un cargo de*, requires
+changing both the initial **b** and the **e** of literal
+*bareo*. The vessel reading requires changing the **e**
+alone. This supports the draft's interpretation as a
+description of the boat. It does not establish whether the
+figure reflects measured burden or a nominal rating.
+
+~~~python
+from capacity_check import distance, normalize, pattern_at, sign_evidence
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+spans = ((137, 158), (177, 231))
+words = [w for w in rows("word_alignment.tsv")
+         if all(int(w["last"]) < a or int(w["first"]) > b for a, b in spans)]
+mask = pattern_at(signs, sign_evidence(signs, words), 177, 201)[0]
+for prefix in ("un barco de", "un cargo de", "un barco con", "una carga de",
+               "un porte de", "una parte de", "un barco para", "un flete de"):
+    phrase = normalize((prefix + " quinze toneladas").replace(" ", ""))
+    print(prefix, distance(mask, phrase), distance(mask[:14] + mask[15:], phrase))
+~~~
