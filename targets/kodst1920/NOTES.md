@@ -26,10 +26,18 @@ The two short messages listed as read meet the short-text floor. The counts belo
 | [6843](texts/6843_reading.md) | Ew/5 11970/II | 21 Mar 1920 | Bucharest | 29 | 9 | 69.0% | read in part | [English](texts/6843_translation.md) |
 | [6732](texts/6732_reading.md) | 279/II | 21 Jan 1920 | Vienna (sheet of 279/II) | 7 | 2 | 71.4% | read in part | [English](texts/6732_translation.md) |
 
-Method: key recovered based on adjacent plaintext. The digit substitution of each sheet was recovered from the code's
-vocabulary in other telegrams, with no plaintext. The code values come from plaintexts: first the printed text of
-another 1920 telegram (6442), then the outgoing drafts of these telegrams and of their siblings. The drafts are the
-adjacent plaintext. No historical key or code book was found.
+Method: key recovered based on plaintext from external sources, in two parts. (1) Digit layer, ciphertext-only: the
+digit substitution of each sheet was recovered from code-vocabulary counts in other telegrams, with no plaintext
+(fit.py). (2) Code values: from plaintext found outside the cipher sheets: the 1964 print of telegram 6442, the Cipher
+Bureau's outgoing drafts (of 6730, 6731, 6806, 6841, 6655, 7020 and the order 279/II, and of the siblings 269/II,
+3831A/II and 3897A/II), the order printed for 7169 and the question printed from 6559; extended by book-breaking in
+other telegrams. No historical key or code book was found.
+
+Basis of each reading. Nine texts have plaintext of their own from an external source: drafts for 6730, 6731, 6806,
+6841, 6655, 7020 and the Vienna sheet of 6732; printed texts for 7169 (the order) and 6559 (one question). Ten have
+none and are read with the recovered key alone: 6756 (a related January order only), 7168, 6850, 6843, 6258, 6408,
+6419, 6678, 7034 and 7039. Their values come from other documents; where a value rests on the telegram itself it is
+marked or bracketed (Remaining gaps).
 
 ## The documents
 
@@ -430,7 +438,7 @@ was ordered, and no conditions were received or agreed. The printed text of 6442
 historii stosunków polsko-radzieckich*, t. III (Warsaw 1964), pp. 489-490 (archival source given there: CAW,
 Kolekcje 440, t. 12).
 
-For the two printed parallels the method is key recovered based on plaintext from external sources.
+The two printed parallels are plaintext from external sources in the same sense as the drafts.
 Jędrzejewicz, “Sprawa Wilna w lipcu 1920 roku” (Paris, 1970), quotes the Lida order from Gen. Boruszczak’s
 papers. Pepłoński, *Wywiad w wojnie polsko-bolszewickiej 1919–1920* (Warsaw, 2005), note 58, cites AAN,
 AW A-II-99, fol. 178. The Helsinki quotation and paraphrase were consulted in [Google Books fragments](https://books.google.com/books?id=9lUMAQAAMAAJ).
@@ -458,6 +466,6 @@ edition of telegram 6442.
 The work was done with AI tools under Craig Vander Galien's direction. Anthropic's Claude Fable 5.2 found the code's
 syllabic structure, built the table, aligned the drafts and made the readings; Anthropic's Claude Opus 5.5
 characterised the digit layer of the 1920 telegrams, prepared the original four whole-page transcriptions and checked those scans. OpenAI's GPT-6.3 Astra (Codex) and an earlier Codex
-worker reviewed the tables, the controls and the readings. Astra also checked the eleven additional sheets against the scans and prepared their texts and counts. GPT-6.3 Astra first read 7168, 6850, 6843 and the Vienna sheet of 6732; Claude Opus 5.5 reviewed those four against the scans, the draft of 279/II and the key, and prepared their files. GPT-6.3 Astra first read 7168, 6850, 6843 and the Vienna sheet of 6732; Claude Opus 5.5 reviewed those four against the scans, the draft of 279/II and the key, and prepared their files. GPT-6.3 Astra first read 7168, 6850, 6843 and the Vienna sheet of 6732; Claude Opus 5.5 reviewed those four against the scans, the draft of 279/II and the key, and prepared their files. GPT-6.3 Astra first read 7168, 6850, 6843 and the Vienna sheet of 6732; Claude Opus 5.5 reviewed those four against the scans, the draft of 279/II and the key, and prepared their files. Google's Gemini 4 Neon and OpenAI's GPT 6.2 Sol made the
+worker reviewed the tables, the controls and the readings. Astra also checked the eleven additional sheets against the scans and prepared their texts and counts; Claude Opus 5.5 rechecked 6678, 7034 and 7039 before they were added. GPT-6.3 Astra first read 7168, 6850, 6843 and the Vienna sheet of 6732; Claude Opus 5.5 reviewed those four against the scans, the draft of 279/II and the key, and prepared their files. GPT-6.3 Astra first read 7168, 6850, 6843 and the Vienna sheet of 6732; Claude Opus 5.5 reviewed those four against the scans, the draft of 279/II and the key, and prepared their files. GPT-6.3 Astra first read 7168, 6850, 6843 and the Vienna sheet of 6732; Claude Opus 5.5 reviewed those four against the scans, the draft of 279/II and the key, and prepared their files. GPT-6.3 Astra first read 7168, 6850, 6843 and the Vienna sheet of 6732; Claude Opus 5.5 reviewed those four against the scans, the draft of 279/II and the key, and prepared their files. Google's Gemini 4 Neon and OpenAI's GPT 6.2 Sol made the
 two independent transcriptions the work started from. No person outside this workflow has checked the readings; the
 maintainers' review is pending. Responsibility for the readings rests with Craig Vander Galien.
