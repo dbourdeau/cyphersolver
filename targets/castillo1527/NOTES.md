@@ -9003,3 +9003,42 @@ for face in ("179r", "179v"):
         cuts.append(len(removed))
     print(face, min(cuts))
 ~~~
+
+### Outside witnesses for 507 and 515 pesos
+
+Apply the same witness-removal test to the closest shorter
+and written-length alternatives from the internal sign
+test. For 507, allow one written sign to be skipped and
+count that edit separately. For 515, retain the written
+length and test *quinze*, *quince* and *quinse*.
+
+| Trial | Fewest outside witness types to withhold, recto | Verso |
+| --- | ---: | ---: |
+| 507 with one written sign skipped | 4 | 0 |
+| 515 with written length retained, each spelling | 12 | 8 |
+
+The unique best skip on either face is position 216.
+This explains the earlier verso score of one edit for
+507. After removing that visible sign, the remaining
+positions agree with the verso mask. On the recto, the
+types that would also have to be removed are *el*, *en*,
+*es* and *nos*. The native plate comparison above
+supports counting position 216 as a full written sign.
+
+To reproduce, reuse the preceding script through the mask
+calculation and replace its omission loop with:
+
+~~~python
+    for numeral in ("siete", "quinze", "quince", "quinse"):
+        candidate = normalize("quinientose" + numeral + "pesosdeoro")
+        results = []
+        for omitted in range(27) if numeral == "siete" else (None,):
+            kept = [j for j in range(27) if j != omitted]
+            conflicts = {signs[204 + j] for j, c in zip(kept, candidate, strict=True)
+                         if mask[j] not in ("?", c)}
+            removed = {normalize(w["reading"]) for w in source
+                       if conflicts.intersection(signs[int(w["first"]) - 1:int(w["last"])])}
+            results.append((omitted, sorted(removed)))
+        best = min(len(removed) for _, removed in results)
+        print(face, numeral, [r for r in results if len(r[1]) == best])
+~~~
