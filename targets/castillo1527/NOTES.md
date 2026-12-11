@@ -1543,3 +1543,37 @@ for face in ("179r", "179v"):
         hits += has_date(shuffled)
     print(face, has_date(values), hits)
 ~~~
+
+The same whole-folio search is stable when dropping one
+accepted word type at a time after the date and second
+*causa* have already been withheld. The recto retains only
+5 March at position 60 in **43 of 43** omissions. The verso
+retains both 5 March and 5 May at position 60 in **31 of 31**
+omissions. This tests location and date together. It differs
+from the fixed-span month check, which compares candidates
+to the same five positions and gives *mayo* a length cost.
+
+Using `groups`, `outside` and `expressions` above, rerun
+the location search with each normalized accepted word
+type removed:
+
+~~~python
+from collections import Counter
+
+for face in ("179r", "179v"):
+    words = [
+        w for w in outside if w["status"] == "read"
+        and w["from"].startswith(face) and w["to"].startswith(face)
+    ]
+    types = sorted({normalize(w["reading"]) for w in words})
+    hist = Counter()
+    for omitted in types:
+        evidence = sign_evidence(groups, [w for w in words if normalize(w["reading"]) != omitted])
+        stream, _ = pattern_at(groups, evidence, 1, len(groups))
+        exact = set()
+        for text in expressions:
+            pattern = "".join(f"[{letter}?]" for letter in text)
+            exact.update((m.start() + 1, text) for m in re.finditer(f"(?={pattern})", stream))
+        hist[tuple(sorted(exact))] += 1
+    print(face, len(types), hist)
+~~~
