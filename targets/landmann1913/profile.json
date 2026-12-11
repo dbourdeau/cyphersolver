@@ -135,12 +135,12 @@
         "holes": 1,
         "read_share": 0.99,
         "reading_review": {
-          "grade": "B",
-          "by": "OpenAI Codex (submission text reviewer)",
+          "grade": "A",
+          "by": "PR review of #1863 (AI agent, for the maintainers); not a person",
           "date": "2026-12-11",
           "reader_kind": "model",
-          "independent": false,
-          "note": "Compared the running edition and translation with the independent Astra image review and the literal key output. The final digit of Sunday and the expansion of three initials require interpretation."
+          "independent": true,
+          "note": "Reviewer reran verify.py (99/100 spellings re-encode; Sonntach is the one literal misfit) and read the German as continuous sentences; holes are only the Sonntach spelling and the conjectural expansion of s. g. w. Line 1 (0ie6e / 3ie0e = Liebe Mieze) checked on the HCPortal address-side scan (1024 px only). Earlier self-review by OpenAI Codex (submission text reviewer) replaced."
         },
         "clear_markup": "*"
       }

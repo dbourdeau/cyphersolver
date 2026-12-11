@@ -142,12 +142,12 @@
         "holes": 1,
         "read_share": 0.9873417721518988,
         "reading_review": {
-          "grade": "B",
-          "by": "OpenAI Codex (submission text reviewer)",
+          "grade": "A",
+          "by": "PR review of #1863 (AI agent, for the maintainers); not a person",
           "date": "2026-12-11",
           "reader_kind": "model",
-          "independent": false,
-          "note": "Compared the running edition and translation with the independent Astra image review and the literal key output. Accents are editorial. One substitution gives masim where the sense requires naším."
+          "independent": true,
+          "note": "Reviewer reran verify.py (78/79 written groups; masim for naším is the one misfit) and read the Czech as continuous sentences with the Erben song quotation. Lines B1L01-B1L02 checked group by group on the HCPortal picture-side scan pc_hcp_245_pic.JPG: they match. Earlier self-review by OpenAI Codex (submission text reviewer) replaced."
         }
       }
     ],
