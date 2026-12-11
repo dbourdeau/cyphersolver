@@ -2069,3 +2069,27 @@ for that **o**, is removed. In all four vessel alternatives
 The test uses fixed vessel and unit boundaries and leaves
 both the vessel noun and the number conjectural.
 Run `python targets/castillo1527/candidate_check.py`.
+
+### 2026-12-12 — A direct reading control for the capacity's 3
+
+The neighboring pair **3 ff** occurs twice in the reviewed
+folio. At 191–192 it falls at the end of the proposed capacity
+numeral. At 498–499, in v.8.12–13, it straddles the final
+**a** of *Granada* and the conjunction **e**. The latter
+supplies a same-folio control in which both signs contribute
+letters. The two numeral forms have a long, nearly level top
+and a rounded return below. In the colour recto a small
+detached spot appears between the 3 and ff, while the
+published verso control has no equally clear spot. The recto
+spot has no visible stroke through the 3. Its function is
+uncertain. The two crops are x313–393, y404–443 on the 566 × 796
+colour recto and x250–343, y188–222 on the 530 × 735 publisher
+verso, measured from the upper left.
+
+A search for the exact reviewed label 3 finds 19 groups.
+Fifteen occur in accepted words and all fifteen give **a**.
+The other four belong to provisional words, including the
+capacity. This gives no accepted example of plain 3 as a null.
+Dropping 191 for *quinze* still requires a local explanation.
+[Colour recto, PDF p. 60](https://www.archivonacional.go.cr/web/educativo/catalogo_pacifico.pdf#page=60)
+· [Publisher's verso](https://journals.openedition.org/caravelle/docannexe/image/672/img-2.png)
