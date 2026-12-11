@@ -2,6 +2,8 @@
 
 Status: in progress
 
+The [complete French and English edition of Hautefort’s letter to Villeroy](f207-209/README.md) covers all 136 lines of Français 15568, ff. 207r–209v (#2841). The PR review of #1831 recounted 896 unmarked words in 972 minimum positions. The document is read in part. The figures below also cover separate letters and earlier stages of work.
+
 **Read in part** (16 Nov 2026). Reading review of ff. 161r, 160v and 207v: integration review of PR #711 (AI agent for the
 maintainers, 27 Nov 2026, grade B), replacing the contributor's own; **no person has checked the work**, and no second
 transcriber has read these leaves. The pre-registered test on f. 160v failed (0.787 < 0.85, the contributor's own
@@ -202,8 +204,37 @@ Listed at integration (27 Nov 2026) from the contributor's transcription headers
 - code 15 (f. 161r ll. 4, 6, 8, 9; f. 160v; f. 207v l. 1 "que le ‹15› personnaige") - read: unread, value open (perhaps l); checked: image, decode; the shape is not in doubt, the value is: issue #999 proposes "dit", which fits f. 207v l. 1 and, on f. 207r, "le ‹15› Calignon" and "du ‹15› Esdiguieres"; PR #1015 (Larry Beck) keeps 15 = "dit" and adds 17 = "sieur" ("dict ‹17›" at f. 208v l. 4, on Brice Dudout's transcription); leads to test, not values.
 - f. 207v l. 5, signs 16-31 of `beck/transcription.tsv` (PR #1015) - read: clear writing "Je vous diray ..." (view 216), not cipher; checked: image (integration review of PR #1015, low resolution), decode (his 16 labels decode to "[?]hroeriphtahtmrt", no sense), independent transcription (Brice Dudout's); the contributor's file gives 16 cipher labels there, and they sit in his 207v sign count (749); Brice Dudout's `f207v/read_final.txt` excludes the clear run. His other line lengths on ll. 1-4 and 6-11 match the image. Not corrected in his file (his data).
 
+- bowl-shaped descending sign (f. 208v ll. 10 and 17, f. 209r l. 21) - read: probable f; checked: image, decode, independent transcription; the same shape gives *fere*, *fort* and *feniere*. The S-shaped sign also labeled y on f. 209r l. 18 differs. See the [meeting passage and comparison](f208v/README.md).
+
+- fork-headed sign with a long descending tail (f. 208v l. 18, f. 209r l. 18) - read: probable t or tt; checked: image, decode, independent transcription; the closed head gives p in *propos*, the open head fits *atendu* and *rabate*. Spelling with one or two t’s is open.
+- nine groups after *particulièrement* (f. 208v l. 24) - read: unresolved; checked: image, decode, independent transcription; the middle curl and following letters could form a ligature. Most of the ink appears unstruck. The word count is unknown.
+
+- long f-shaped sign with a hooked foot (207r.24.2, 207v.6.22, 209r.8.21 and 209r.12.28) - read: c or cc; checked: image, decode, independent transcription; the four contexts give *acompaigné*, *acorda*, *occasion* and *s’accroistre*. The ordinary n in *acompaigné* has a straight stem.
+- X with a shallow terminal return (208r.24.24, 208v.3.28, 208v.10.17, 209r.3.25) - read: probable p; checked: image, decode, independent transcription; compare the 32 ordinary u/v forms and one overwritten form in the [recto census](f209r/x-controls.tsv).
+- f. 209r ll. 21 and 24 - read: conjectural *toutesfois* and one unread noun after *de ceste*; checked: image, decode, independent transcription; the sign after *toutes* lacks an independent expansion, and the final word gives *ueur*. See the [edition and comparisons](f209r/README.md).
+
+## Closing leaf of catalogue 2841 (11 December 2026)
+
+The nine rows reported by impossiblebearclaw in issue 1162 now have a [sign transcription, reading and comparison](f209v/README.md) using the existing second-hand key. Four repetitions of code 20 give *nous*. Three conjunction positions support 32 = *mais*. The manuscript supplies the t in *en son estre* and the looped lambda in *pourroit* (its rr value is supported by *guerre* on f. 207v). The final argument is that another power could take advantage of the young prince’s ruin, to France’s detriment. Comparison with the envoy’s documented proposal to Lesdiguières supports identifying the Alexandre of f. 207r as Alexandre de Constantin. A 1583 Savoyard embassy instruction, described in the Turin State Archives inventory, links Costantino’s approach to Lesdiguières with the proposed Spanish marriage. The French leaves three of 63 word positions conjectural, including 13 = *bonne*. The earlier proposed readings and checks are recorded above.
+
+## The meeting at Romolon on f. 207r
+
+The [edition of the opening page](f207r/README.md) identifies Romolon with Remollon and accounts for the t in the period spelling *Gapt*. The last two signs on the recto join the first on the verso to give the end of *il ala à l’ébat*. The earlier edition already read the time as about seven or eight in the morning.
+
+## The terms offered to Lesdiguières
+
+The [lower half of f. 207v](f207v/README.md) gives Alexandre’s offer of a cavalry or infantry command and the means to make war independently. The looped lambda gives rr in *guerres*, *guerre*, *s’arresta*, *erreur* and three conditional forms of *pouvoir*. The seven contexts correct the earlier editions of the later leaves.
+
+## Lesdiguières’s answer and his report
+
+On [f. 208r](f208r/README.md) Lesdiguières says he could accept nothing without the king of Navarre’s knowledge and consent. The conversation stopped there. Calignon says Lesdiguières regretted losing the opportunity to hear more and reported the approach immediately. Later in the account the captain who served as marshal of his company is probably Esprit Michel, sieur de Beauregard.
+
 ## Remaining gaps
 
+- ff. 158v-161v of the first hand, beyond the measured lines (f. 158r ll. 21-24, f. 160r cipher, f. 160v l. 16-end, f. 161r l. 15-end, f. 161v) - blocker: not-attempted; untranscribed or transcribed once, workable with the present key
+- ff. 207r–209v have a continuous reading. Six gaps and 70 conjectural words remain, including the interruption after Monsieur de on f. 207v.5–6. [Edition and remaining gaps](f207-209/README.md) - blocker: illegible; the f. 207v interruption (exceptional signs of unknown extent) and the nine structurally different groups at f. 208v l. 24 are not read; the conjectural words rest on proposed codes 13, 14, 15, 16, 32, 33
+- f. 209v now has a nine-line transcription in the project’s notation. Code 13 and the sign after *avons* remain open. See [the edition and controls](f209v/README.md). - blocker: open-codes; code 13 and the sign after avons have too few occurrences to fix a value
+- ff. 158-161: one letter or two (f. 160r opens with its own salutation, f. 159v carries an address) - blocker: not-attempted; to be settled on the images and the clear passages
 - First hand: the 26 cipher lines on f. 158r and the 11 on f. 158v now have sign transcriptions and partial readings. The keeper of Château-Dauphin, the person named in f. 158r l. 17 and the company clause at ll. 24–25 remain open. With the four blocks on ff. 160r–161v and the earlier measured material, there is a public transcription for every physical cipher line of catalogue 2839. See [the addressed letter](f158-enclosure.md). - blocker: open-codes; the open names and the company clause rest on codes 14, 15, 17, 32, 33 and uncertain signs, still workable against the interlined glosses
 - ff. 207r-209r of the second hand beyond f. 207v ll. 1-11 - blocker: not-attempted; ff. 207r and 208r now have two transcriptions (Claude Fable 5.2 for Brice Dudout; Larry Beck with ChatGPT, PR #1015), f. 207v ll. 12-25 one (Beck), ff. 208v and 209r one (Fable); neither key is frozen and tested on these pages beyond f. 207v ll. 1-11, so a checked transcription and reading are workable
 - f. 209v, nine cipher lines (view 218 left), the end of the letter - blocker: not-attempted; a transcription and reading are reported in issue #1162, in the contributor's own sign labels with no mapping to ours and no key table; checked line by line on the image on 3 Dec 2026 (section "Addresses and f. 209v on the images": fits, reading probable, l. 2 "à mon advis" open); a sign-by-sign transcription in our labels with the present key is workable from the Gallica image
