@@ -189,7 +189,7 @@ The Crown had already given Pedrarias authority to govern Nicaragua on **16 Marc
 ## Remaining gaps
 
 - the 26 probable cipher words in `word_alignment.tsv` (opening formula, the freight word after *traer por*, the boat's capacity, the landing date, the first *pueblos*, *gobernador*) - blocker: workable; the sign shapes can be compared on the PARES images (AGI, PATRONATO, 26, R.5, images 365-366), which Brice Dudout read; the frozen recto-to-verso test of a fresh fit failed its bar (10 Dec 2026), so the values still rest on the words they sit in
-- the ending after *que [?lo]* - blocker: illegible; no continuation on the reproduced verso
+- the ending at *que [?lo]* - blocker: illegible; the five letters have cross-face support, and the next sign or word boundary is unavailable
 - the three conjectural expansions in ordinary cursive (*cristianos*, *Francisco* twice) - blocker: workable; outside the cipher count, a better image may settle them
 - the shape at v.14.4 in the second *Hernandes* (edition 15 = *r*; a fresh reader transcribed 45 = *t*) - blocker: workable; a shuffled-crop comparison left it borderline, the PARES images (AGI, PATRONATO, 26, R.5, image 366) may settle it. [Verso collation](verso_collation/README.md).
 
@@ -1164,3 +1164,25 @@ for witnesses in (recto, earlier_verso):
     pattern, counts = pattern_at(groups, sign_evidence(groups, witnesses), 602, 606)
     print(pattern, counts, [distance(pattern, word) for word in ("quelo", "queno", "quele", "quelos")])
 ~~~
+
+Letters and word boundaries carry different evidence here.
+A control on the Biblioteca Enrique Bolaños text of the
+first 25 documents of *Colección Somoza*, vol. I, found
+55 instances of *que lo* and 79 of *que los*. Both can
+start with the five letters preserved by Castillo. The
+printed *que lo avian muerto* in doc. XIV illustrates
+one meaning of the pronoun. Doc. VIII illustrates *que
+los* before *dichos navios*. These passages describe other
+events. The search counts come from PDF text extraction
+and can contain omissions or errors. They are a check on
+possible word divisions, with no weight assigned to their
+relative frequency. [Doc. XIV](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2014.pdf) · [Doc. VIII](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%208.pdf)
+
+The cipher ends at `quelo`, with no visible s or later
+letter. The PARES inventory assigns the cipher to folio
+179 and describes ff. 180–183 as a separate letter and
+notarial declaration. That describes the next surviving
+item without determining whether the original cipher letter
+ever had more text. Keep the 116/142 count, since *lo* is
+plausible as a word and its boundary remains unverified.
+[PARES inventory](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/121902/imprimir)
