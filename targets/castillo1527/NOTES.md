@@ -6057,6 +6057,17 @@ Domingo. It concerns another ship and route and gives no
 independent evidence for either 520 or 530 pesos in Castillo.
 [Encontra y Vilalta, appendix entry for 3 August 1527, Juan Fernández del Castillo protocol II, fols. 335v–336r](https://www.academia.edu/128706008/Tesis_pdf_1_Mar%C3%ADa_jos%C3%A9_Encontra_y_Vilalta)
 
+The same deed is extract **695**, vol. I, in the Millares
+Carlo and Mantecón edition, as identified in the English
+selection. That selection spells the master *Luzcando* and
+agrees on the date, sum, payer, passenger, ship and route.
+Encontra y Vilalta also give the parallel foliation
+**437v–438r**. The two publications point to one receipt.
+It records a combined charge for freight and passage and
+does not itemize a passenger rate. Its date is the date
+of the acknowledgment of payment.
+[English selection, no. 695, PDF p. 33](https://files.eric.ed.gov/fulltext/ED216942.pdf#page=33)
+
 Withhold signs 142–158 and 179–204. Both faces independently
 give `por?le??e?asta?ue` for the first span. Compare the
 reading with every sign retained and again with the dark

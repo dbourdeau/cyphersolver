@@ -327,3 +327,7 @@ margin over toneles, even when all three que witnesses are withheld.
 Screened the 1595 Hernán Pérez wreck and the 1550s Honduras return
 registers out of the voyage search. Located a separate 1543 PARES
 record on Jarada's role in equipping fleet escorts.
+
+Cross-identified the 1527 San Antón freight-and-passage receipt as
+Millares Carlo and Mantecón I, no. 695. Added its parallel foliation and
+distinguished the combined charge from an itemized passenger fare.
