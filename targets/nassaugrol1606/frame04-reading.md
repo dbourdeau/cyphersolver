@@ -129,7 +129,10 @@ being content. It supports the idiom independently of the grid.
 ## The interrupted journey and the will
 
 Two readers found *begeben* in the continuous run at x≈1305,
-y≈1100. The following outlines support *entschleisen* (modern
+y≈1100. In the native crop (x=1298–1390, y=1083–1124),
+its final arch has a compact interior point below
+the top bar. The replay now reads that sign as n,
+completing *begeben* under the lower grid. The following outlines support *entschleisen* (modern
 *entschließen*), with **ei** and a single internal **s** in the
 proposed spelling. The transition between the words stays open.
 Farther right in the same line the shapes support *mitteler Zeit*.
