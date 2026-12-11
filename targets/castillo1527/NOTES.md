@@ -6058,3 +6058,17 @@ for face in ("179r", "179v"):
         phrase = f"toneladas {prefix} quinientos e veynte pesos de oro{suffix} que nos traxo"
         print(face, prefix, suffix, distance(mask, normalize("".join(phrase.split()))))
 ~~~
+
+### Published references to attachments in the Honduras accounts
+
+Gloria Lara Pinto cites **AGI, Contaduría 987** for a 1539
+inventory of Andrés de Cereceda's estate and points to pp. 198–210
+of her 1980 dissertation for that record. She also cites the same
+bundle alongside Contaduría 988 for later tribute assessments.
+Those references show that the bundle preserves material beyond the
+1527–1529 accounting period. Use the file or attachment date when
+checking a citation to this bundle for Castillo's crossing. The
+published references concern the estate and tribute, and leave the
+1527 freight charge open.
+[Lara Pinto, printed p. 21](https://bibliotecadigital.inah.gob.mx/janium/Documentos/IPGH/REARAM_00_0008_1995_p009.pdf#page=15)
+· [Printed p. 35](https://bibliotecadigital.inah.gob.mx/janium/Documentos/IPGH/REARAM_00_0008_1995_p009.pdf#page=29)

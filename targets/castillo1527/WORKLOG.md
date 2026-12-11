@@ -158,3 +158,5 @@
 - 2026-12-12 — Compared the native barred oval at the arrival transition with three accepted barred e signs. The shape supports e, while the two-face replay permits both e and y at the unresolved site.
 
 - 2026-12-12 — Compared the Cambranes descriptions in the Honduras treasury inventory and the printed Nicaragua audit. Recorded the name variants, the salary dispute and its 22 March 1527 opening date.
+
+- 2026-12-12 — Checked published citations to Contaduría 987 and identified the 1539 estate inventory and later tribute assessments within the bundle.
