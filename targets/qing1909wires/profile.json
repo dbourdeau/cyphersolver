@@ -1,0 +1,271 @@
+{
+  "schema_version": 1,
+  "target": "qing1909wires",
+  "title": "Hong-code telegrams from Shanghai, Berlin and Paris, 1909",
+  "documents": [
+    {
+      "id": "7143",
+      "read": "read in part",
+      "shelfmark": "Late Qing International Conference Archives, vol. 7, item 120, pp. 3765–3766, Shanghai 129.",
+      "date": "1909-02-01",
+      "year": 1909,
+      "country": "China",
+      "route": "Chinese anti-opium commissioners (禁煙專員) → Qing Ministry of Foreign Affairs (外務部)",
+      "language": "Chinese",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 90,
+        "distinct": 70,
+        "unit": "code groups",
+        "measured": true,
+        "file": "7143/decryption.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://upload.wikimedia.org/wikipedia/commons/2/29/SSID-12447211_%E6%99%9A%E6%B8%85%E5%9C%8B%E9%9A%9B%E6%9C%83%E8%AD%B0%E6%AA%94%E6%A1%88_7_part_05.pdf#page=21",
+        "notes": "Body lengths count four-digit positions after the public address or book marker. Source preserves wire grouping."
+      }
+    },
+    {
+      "id": "7156",
+      "read": "read in part",
+      "shelfmark": "晚清國際會議檔案, vol. 9, part 15, Berlin International Dental Congress section item 2, printed pp. 5214–5215, PDF pp. 15–16, control 1100.",
+      "date": "1909-06-06 (received)",
+      "year": 1909,
+      "country": "Germany",
+      "route": "Yinchang (廕昌), Qing minister to Germany → Qing Foreign Affairs Ministry",
+      "language": "Chinese",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 34,
+        "distinct": 34,
+        "unit": "code groups",
+        "measured": true,
+        "file": "7156/decryption.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://upload.wikimedia.org/wikipedia/commons/6/61/SSID-12447213_%E6%99%9A%E6%B8%85%E5%9C%8B%E9%9A%9B%E6%9C%83%E8%AD%B0%E6%AA%94%E6%A1%88_9_part_15.pdf#page=16",
+        "notes": "Body lengths count four-digit positions after the public address or book marker. Source preserves wire grouping."
+      }
+    },
+    {
+      "id": "7157",
+      "read": "not read",
+      "shelfmark": "晚清國際會議檔案, vol. 9, part 15, Brussels International Colonial Agricultural Association section item 1, printed pp. 5219–5220, PDF pp. 20–21, control apparently 1058, receipt docket 歸字533.",
+      "date": "1909-06-02 (received)",
+      "year": 1909,
+      "country": "France",
+      "route": "Liu Shixun (劉式訓), Qing minister to France → Qing Foreign Affairs Ministry",
+      "language": "Chinese",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Qing Ministry quotation, printed p. 5221."
+      },
+      "length": {
+        "tokens": 71,
+        "distinct": 61,
+        "unit": "code groups",
+        "measured": true,
+        "file": "7157/decryption.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://upload.wikimedia.org/wikipedia/commons/6/61/SSID-12447213_%E6%99%9A%E6%B8%85%E5%9C%8B%E9%9A%9B%E6%9C%83%E8%AD%B0%E6%AA%94%E6%A1%88_9_part_15.pdf#page=21",
+        "notes": "Body lengths count four-digit positions after the public address or book marker. Source preserves wire grouping."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "code"
+    ],
+    "summary": "Published Hong codebook values read four-digit character groups. Overseas wires redistribute the digits into five-digit transmission groups.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 149,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": "unknown"
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "not applicable",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "partial",
+      "found": "after reading",
+      "used": true,
+      "where": "The published code values were input. The surviving Qing quotation of the Paris wire was compared after the first reading."
+    },
+    "inputs": [
+      "images",
+      "published key",
+      "transcription"
+    ],
+    "attack": "published key",
+    "human_role": "AI tools worked under the direction of Craig Vander Galien, who takes responsibility for the submission.",
+    "models": [
+      "OpenAI Codex (transcription and application of the keys)",
+      "Anthropic Claude (independent review)"
+    ],
+    "first_date": "2026-12-11",
+    "last_date": "2026-12-11"
+  },
+  "solution": [
+    {
+      "date": "2026-12-11",
+      "kind": "key from source",
+      "what": "Combined the strict entries in the published Bourdeau and Beling Hong tables.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "transcription",
+      "what": "Preserved Shanghai groups and reblocked overseas wire digits from the beginning of each stream.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "what": "Checked independent Berlin signs and compared the Paris predictions with the contemporary Ministry quotation without gaps or offset adjustment.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-11",
+      "verdict": "not applicable",
+      "notes": "Chinese character codebook. The alphabetic n-gram test has no Chinese model. Use the per-position Hong lookup, Berlin wire shuffle and the Paris parallel in verify.py."
+    },
+    "class": "read in part",
+    "key": "partial",
+    "method": "read with known key",
+    "verification": [
+      "key confirms",
+      "matched control",
+      "contemporary decipherment",
+      "independent verification"
+    ],
+    "provenance": "contributed",
+    "fraction_read": 0.4274193548387097,
+    "fraction_read_method": "measured",
+    "fraction_read_source": "53 strict character positions in 124 across Shanghai and Berlin. Paris tests the codebook and format only and is excluded from that fraction.",
+    "fraction_read_unit": "tokens",
+    "key_file": "key.tsv",
+    "texts": [
+      {
+        "doc": "7143",
+        "state": "read in part",
+        "language": "zh",
+        "summary": "An American delegate serves as chairman. Another session is mentioned for tomorrow. The name of the chairman is absent from the strict text.",
+        "transcription": "7143/transcription.tsv",
+        "decryption": "7143/decryption.tsv",
+        "reading": "7143/reading_zh.md",
+        "translation": "7143/translation_en.md",
+        "reading_review": {
+          "grade": "B",
+          "by": "OpenAI Codex (edition review)",
+          "reader_kind": "model",
+          "independent": false,
+          "date": "2026-12-11",
+          "note": "The keyed fragments and their glosses agree. Each gap keeps its character count. Claude separately checked the original transcription and fragments."
+        }
+      },
+      {
+        "doc": "7156",
+        "state": "read in part",
+        "language": "zh",
+        "summary": "The legation asks about attending a meeting. The docket supplies the subject, a dental congress.",
+        "transcription": "7156/transcription.tsv",
+        "decryption": "7156/decryption.tsv",
+        "reading": "7156/reading_zh.md",
+        "translation": "7156/translation_en.md",
+        "reading_review": {
+          "grade": "B",
+          "by": "OpenAI Codex (edition review)",
+          "reader_kind": "model",
+          "independent": false,
+          "date": "2026-12-11",
+          "note": "The keyed fragments and their glosses agree. Each gap keeps its character count. Claude separately checked the original transcription and fragments."
+        }
+      },
+      {
+        "doc": "7157",
+        "state": "decoded, not read",
+        "language": "zh",
+        "summary": "A Qing Agriculture Ministry quotation preserves the Paris wording. Reblocking the incoming wire reproduces 22 of the 24 keyed positions covered by that witness.",
+        "transcription": "7157/transcription.tsv",
+        "decryption": "7157/decryption.tsv",
+        "reading": "7157/reading_zh.md",
+        "translation": "7157/translation_en.md",
+        "contemporary": "paris_quotation.txt",
+        "note": "Only the key and transmission format are claimed. Wording of the quoted passage belongs to the Qing Agriculture Ministry witness."
+      }
+    ],
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "date": "2026-12-11",
+        "note": "Craig Vander Galien directed the reading and review."
+      },
+      {
+        "who": "bourdeau",
+        "role": "key or decipherment used",
+        "date": "2026-12-11",
+        "note": "Hong code values reconstructed from telegram 331."
+      },
+      {
+        "who": "ajbeling",
+        "role": "key or decipherment used",
+        "date": "2026-12-11",
+        "note": "Hong code values reconstructed from telegram 7150."
+      },
+      {
+        "who": "contemporary",
+        "role": "prior solution",
+        "note": "The Qing Agriculture Ministry quotes the Paris telegram in a communication reproduced on p. 5221."
+      }
+    ],
+    "first_break": false,
+    "contribution": [
+      "transcription"
+    ],
+    "gaps": [
+      {
+        "item": "Unknown Hong entries on the three wires",
+        "blocker": "no-key-material",
+        "detail": "Published dictionaries assign no strict value to these groups."
+      },
+      {
+        "item": "Disputed digits on the Berlin form",
+        "blocker": "illegible",
+        "detail": "Consensus transcription replaces each disputed digit with a question mark."
+      }
+    ]
+  }
+}

@@ -1,0 +1,3 @@
+[gap: 2] eleven [gap: 1] meeting opens [gap: 1] there is / have [gap: 2] seven [gap: 1] British / English · deliberate [gap: 3] first [gap: 6] decide / fix · hold / elect [gap: 2] complete [gap: 1] confer about handling [gap: 1] general purport · public / jointly [gap: 1] an American delegate serves as chairman, with English/British [gap: 1] as principal · country [gap: 1] association [gap: 1] principal [gap: 2] this [gap: 1] is · hitherto [gap: 1] see · tomorrow is [gap: 1] session of the meeting · of [gap: 2] meeting opens [gap: 14]
+
+An American delegate serves as chairman. Another session is mentioned for tomorrow. The name of the chairman is absent from the strict text.
