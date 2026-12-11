@@ -884,6 +884,14 @@ The second patch is too faint to distinguish
 reliably from the background. The proposal v
 still depends on interpreting it as a second point. The passage adds a possible reference
 to hindrance, with the subject and object still open.
+The right continuation (frame 4 x=1710–1945,
+y=1078–1124) switches to handwriting immediately
+after the final arch. The first two short words
+look like *da ich* (“if/when I”). A separate *zu*
+appears near the right margin. The intervening
+words remain unclear. The proposed *ich* may
+introduce a new clause, so it does not securely
+identify the subject of *verhinderen*.
 
 The line with *verhinderen* also has a five-cell group
 near its left edge (frame 4 x=1318–1395, y=1066–1098).
