@@ -677,9 +677,13 @@ remain provisional.
 
 The five cells between K and *angelangt* (frame 4
 x=1352–1396, y=1424–1438) fit *alhie* (“here”).
-The second cell opens to the right and may have the
-single point for l. The third opens to the left
-and gives h without a point. This supports the
+The second cell opens to the right. Its left stem
+bulges inward near mid-height, compatible with the
+single point for l touching the stem. At native
+resolution (x=1324–1403, y=1418–1447), the ink
+does not show a separate point. The next three
+outlines give h-i-e, leaving the bracket's point
+count as the uncertainty in *alhie*. This supports the
 phrase *alhie angelangt* (“arrived here”). The
 letter was dated at Grol. The phrase gives the
 writer's viewpoint but leaves the subject open.
