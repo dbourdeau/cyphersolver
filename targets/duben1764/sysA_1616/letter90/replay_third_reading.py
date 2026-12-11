@@ -6,7 +6,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 SOURCE = HERE / "../../kvant_90R-93L/r31_2026-12-09"
-TABLES = ("90r-third-reading.tsv", "91l-third-reading.tsv", "91r-third-reading.tsv", "92l-third-reading.tsv", "92r-third-reading.tsv")
+TABLES = ("90r-third-reading.tsv", "91l-third-reading.tsv", "91r-third-reading.tsv", "92l-third-reading.tsv", "92r-third-reading.tsv", "93l-third-reading.tsv")
 
 
 def rows(path):

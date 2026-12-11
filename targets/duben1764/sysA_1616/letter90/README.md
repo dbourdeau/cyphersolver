@@ -187,7 +187,7 @@ Use x=3470–6490 and y=2490–2645, 2660–2810, 2820–2980 and 2990–3140 fo
 
 ## Combined replay against D
 
-Run `python targets/duben1764/sysA_1616/letter90/replay_third_reading.py` from the repository root. It checks all table positions against Kvant's archived D transcription and applies the numeric readings with no question mark. For each changed line it prints the original and revised groups alongside both direct replays under Kvant's key. Unknown groups remain in brackets and the key's nulls disappear from the plaintext columns. The current tables change 68 groups across 45 lines of D. These are changed cipher groups, and some already supported the same reading. The replay does not recalculate word coverage.
+Run `python targets/duben1764/sysA_1616/letter90/replay_third_reading.py` from the repository root. It checks all table positions against Kvant's archived D transcription and applies the numeric readings with no question mark. For each changed line it prints the original and revised groups alongside both direct replays under Kvant's key. Unknown groups remain in brackets and the key's nulls disappear from the plaintext columns. The current tables change 69 groups across 46 lines of D. These are changed cipher groups, and some already supported the same reading. The replay does not recalculate word coverage.
 
 ## Opening of 92L
 
@@ -244,3 +244,10 @@ Use x=3550–6550 and y=2930–3150, 3100–3330, 3270–3500, 3440–3670 and 3
 - **92R14 g4 is 214**, with a cross-stroke on the last digit. The group gives *da* in C02 and *d* in Kvant. Reading *du fond de mon cœur* still involves supplying the vowel in Kvant's replay.
 - **92R15 g17 is 218.** The final figure has a small double loop. Both keys give *de*, followed by 406 (*li*). G11 on this line looks like 167?, with a short final stroke. The similar group opening line 16 is **169**, with an extended last stroke. It gives *ca*. The next digit group on line 16 remains provisional (619? by shape; D's 618 gives the *te* of *délicate*).
 - **92R17 g9 and g15 are 578 and 409.** G9 ends in a small looped figure like 8; g15 has a long terminal descender like the 9 of 449 later on the line. Under both keys the readings complete *sans cesse* and *les grands*.
+
+## Closing on 93L
+
+Use the [6728 × 4296 folio 93 image](https://lbiiif.riksarkivet.se/arkis!A0073297_00093/full/max/0/default.jpg). Crop x=750–3470 and y=925–1090 for the second and final line.
+
+- **93L02 g6 is 667.** Its third figure begins with a short head and descends obliquely. Compare the 7 at the start of 742, two groups farther right, and the simpler upright 1 opening 16. Under Kvant's key, `667 272` gives *voeux* directly using two witnessed values. The previous D copy used the alphabetically inferred 661 (*v*) and produced literal `veux`.
+- **93L02 g10 is 36.** There are only two figures between the period ending 16 and the period preceding 96. The first has the rounded open form of 3. Both tables treat 36 as a null; 136 has a letter value. The closing groups 742 and 743 are still unassigned in both tables. Their position around the nulls supports treating them as a closing sequence, with no specific expansion established.
