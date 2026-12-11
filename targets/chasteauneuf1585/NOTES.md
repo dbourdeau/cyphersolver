@@ -497,3 +497,30 @@ foot-block detail. The two forms appear on either
 side of the signs for **r e**.
 [BnF, view 40 foot block](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f40/1314,4912,2769,573/max/0/default.jpg)
 · [Earlier alignment](../../research/dudout_2026-11-17_chasteauneuf2842/ALIGNMENT.md)
+
+## The vowel in ligue on view 40
+
+In foot line 2 the disputed form follows the small
+two-compartment sign in *ligue*. Its upper part is
+filled where a short arm meets the descending stem.
+The same broad construction occurs in the upper
+block where the slip gives **u** in *asseuré* and
+**v** at the beginning of *veullent*. The latter
+has a less congested crossing. In the foot line's
+*peu*, the **p** has a taller projecting stroke
+with a separate low crossbar. The two signs in the
+foot line are therefore distinguishable even though
+the older comparison called both p-like.
+
+These comparisons add support for the **u** of
+*ligue* alongside the slip. They leave the exact
+relationship among the cross-stem forms open.
+The ordinary plus sign for **u/v** is also used
+in *avec* on the line below.
+
+In the 1384 × 286 foot detail crop (989, 100)–(1330, 170)
+for *ligue* and (625, 91)–(750, 178) for *peu*.
+The upper block coordinates for the two **u/v**
+forms are in the section on *asseuré* above.
+[BnF, view 40 foot block](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f40/1314,4912,2769,573/max/0/default.jpg)
+· [Earlier alignment](../../research/dudout_2026-11-17_chasteauneuf2842/ALIGNMENT.md)
