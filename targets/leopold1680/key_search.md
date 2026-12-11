@@ -852,3 +852,29 @@ outside the ordinary post. The notice gives a route to investigate. The route of
 the royal reply remains unidentified. The item-level records
 and manuscript images were unavailable for collation
 in this check.
+
+### Two ways to narrow the embassy papers
+
+The partly enciphered item **Spanien Varia 36-3-11**
+is filed immediately before **36-3-12**, the published
+locator for Medinaceli's letter to Leopold of **24 May
+1680** about the embassy. This makes 36-3-11 a specific
+item to inspect together with the known May letter.
+The consecutive shelfmarks give no date for 36-3-11.
+The Austrian catalogue did not return its item-level
+description in this check.
+[Cyphersolver no. 512, cipher shelfmark](https://cyphersolver.com/solve/512.html)
+· [Medinaceli locator, n. 31](https://www.rivistamodo.it/wp-content/uploads/2023/10/rivista-MoDo-2023.pdf#page=165)
+
+Johann Friedrich von Seilern was assigned to Grana as
+legation secretary in **February 1680** and arrived in
+Madrid in **May**. His assignment spans the period of
+the royal exchange. The Austrian archive plan lists
+an inventory of documents from his estate, **no. 1841**,
+dated **31 January 1715**. It gives a second name and a
+specific inventory for tracing embassy records. The
+online title does not identify any Madrid dispatches
+in the estate and neither source places the cipher
+in Seilern's hands.
+[Seilern's appointment and arrival, PDF p. 16](https://regionalia.blb-karlsruhe.de/files/25949/BLB_Ladenburger_Jahrbuch_2015.pdf#page=16)
+· [OeStA archive plan, estate inventory](https://www.archivinformationsystem.at/archivplansuche.aspx?ID=2753991)

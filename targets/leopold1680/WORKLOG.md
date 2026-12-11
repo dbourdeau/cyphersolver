@@ -54,3 +54,4 @@
 - 12 December 2026. Compared the eleven plaintext assignments in the first line of the published R443 example. Three values occur at eleven certain positions in Leopold's letter. All matches are isolated, including after dropping the ten documented R443 nulls.
 - 12 December 2026. Confirmed February and March material in Simancas legajo 3921, including a letter addressed to Charles II. Verified later ambassador dispatches and Council consultations in the same archival run. No parallel witness identified.
 - 12 December 2026. Cross-checked the Austrian Varia carton dates against the three early files already indexed under Cyphersolver no. 512. No dated item or manuscript image identified as a parallel to the Prague reply.
+- 12 December 2026. Paired the 36-3-11 catalogue lead with the dated 36-3-12 Medinaceli locator and identified the 1715 inventory of Grana secretary Seilern's estate papers. The individual cipher files still lack verified dates.
