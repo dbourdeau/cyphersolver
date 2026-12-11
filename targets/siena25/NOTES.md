@@ -122,3 +122,23 @@ make a form of *credere* worth retaining as a possibility.
 The function of the preceding *chon* and the meaning
 of the whole expression remain open.
 [Cavicchi, *Il dialetto della Val di Cornia*, printed p. 76](https://www.academia.edu/142958220/IL_DIALETTO_DELLA_VAL_DI_CORNIA)
+
+### What the points can tell us about the closing phrase
+
+In line 10 the group after *pensiamo* begins with the
+sign for *o*. There is no clear divider on either side of
+`+ H S J`, which gives *chon*, inside that group. This
+agrees with the transcription's single division group
+for `o chon grediamo`. To inspect it, crop the 1100 × 346
+photograph at (365, 272)–(756, 325) from the top left.
+
+Elsewhere the same division practice places multiple
+ordinary words in a single group. The preceding line has
+`S F 9 B X PI` for *o altre*. Earlier groups include
+`PI + X PI 3 I F Y S` for *e crediamo* and
+`+ H PI X3 R PI HL B S` for *che questo*. Therefore the
+lack of a point between *chon* and *grediamo* is compatible
+with both one word and two. It supplies no independent
+evidence for joining them as a compound verb.
+[Photograph](https://cyphersolver.com/siena25_no25.jpg)
+· [Sign transcription](transcripts/no25.txt)
