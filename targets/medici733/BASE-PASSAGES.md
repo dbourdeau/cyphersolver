@@ -255,6 +255,18 @@ bowl. This tests exact written neighbors. If the neighbors use
 different signs for the same letter, a true silent sign could
 still fail the test.
 
+Allowing the two neighbors to match by base alone gives
+4 of 10 for the bowl and 97 of 407 for the controls.
+For instance, the flanks of r19.25 recur at v4.17–18.
+The ring changes from dots below to a curl, and the
+following bar keeps its seven-shaped mark. The other
+candidates are v13.29, v14.7 and v14.23. These are
+possible comparisons if marks can vary within a
+plaintext value. Nearly a quarter of the controls
+also match at this setting, and there is no known
+reading to establish that the four matches are
+deliberate omissions.
+
 ~~~python
 from collections import Counter, defaultdict
 from itertools import groupby
@@ -263,28 +275,42 @@ from last_line import transcription
 
 excluded = ((9, 18, 33), (19, 1, 17), (1, 13, 21), (2, 1, 3), (10, 17, 29))
 excluded_verso = ((8, 6, 21), (5, 4, 17))
-lines = defaultdict(list)
-for face, line, ref, _, _, sign, *_ in transcription():
-    position = int(ref.split(".")[1])
-    spans = excluded if face == "r" else excluded_verso
-    if any(int(line) == row and first <= position <= last for row, first, last in spans):
-        sign = "?"
-    lines[face, line].append(sign)
+def check(match_field):
+    lines = defaultdict(list)
+    for row in transcription():
+        face, line, ref = row[:3]
+        position = int(ref.split(".")[1])
+        spans = excluded if face == "r" else excluded_verso
+        if any(int(line) == number and first <= position <= last
+               for number, first, last in spans):
+            lines[face, line].append((ref, "?", "?"))
+        else:
+            lines[face, line].append((ref, row[5], row[match_field]))
+    pairs = defaultdict(lambda: defaultdict(list))
+    triples = []
+    for (face, _), entries in lines.items():
+        for classified, group in groupby(entries, lambda row: row[1] != "?"):
+            if not classified:
+                continue
+            run = list(group)
+            for a, b in zip(run, run[1:]):
+                pairs[face][a[2], b[2]].append(a[0])
+            for a, b, c in zip(run, run[1:], run[2:]):
+                triples.append((face, b[0], b[1], (a[2], c[2])))
 
-pairs = defaultdict(set)
-trials = Counter()
-hits = Counter()
-for (face, _), signs in lines.items():
-    pairs[face].update((a, b) for a, b in zip(signs, signs[1:]) if "?" not in (a, b))
-for (face, _), signs in lines.items():
-    for classified, group in groupby(signs, lambda sign: sign != "?"):
-        if not classified:
-            continue
-        run = list(group)
-        for a, b, c in zip(run, run[1:], run[2:]):
-            trials[b] += 1
-            hits[b] += (a, c) in pairs["v" if face == "r" else "r"]
-bowl = "r10.18"
-print(hits[bowl], trials[bowl])
-print(sum(hits.values()) - hits[bowl], sum(trials.values()) - trials[bowl])
+    trials = Counter()
+    hits = Counter()
+    bowl = "r10.18"
+    for face, ref, family, flanks in triples:
+        partners = pairs["v" if face == "r" else "r"].get(flanks, [])
+        trials[family] += 1
+        hits[family] += bool(partners)
+        if partners and family == bowl:
+            print(ref, partners)
+    print(match_field, hits[bowl], trials[bowl],
+          sum(hits.values()) - hits[bowl], sum(trials.values()) - trials[bowl])
+
+
+check(5)  # Full signs.
+check(6)  # Match only the bases of the flanking signs.
 ~~~
