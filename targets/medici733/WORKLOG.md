@@ -285,3 +285,5 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - Checked the three conflicting sign families at the strongest full-name starts on both faces. The right bowl and raised seven still rule out a shared fixed-letter key after removing the two least clear witnesses.
 
 - Checked three unresolved two-upright candidates in the loan passage against matched recto and verso controls. Overlapping uprights and uncertain stroke directions prevent assigning any of the three.
+
+- Corrected the scan comparison tool to use the revised centers at v15.18 and v15.19. Verified both generated crops against the source scan. The ring's upper marks and the curled outline's left edge remain unresolved on the centered views.
