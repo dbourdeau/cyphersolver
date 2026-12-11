@@ -9,3 +9,5 @@ A separate reader compared the signatures of 25069_1 and 25071 and located the i
 The bare dispatch has four doubtful or repaired words. In particular, knowing 56 means **y** does not resolve whether a separate group on line 13 actually reads 56 or 50.
 
 Two readers also compared the group published as 93 with other digits on the same page. Both favored 33. We retain the rival reading because its first digit has a closed upper loop.
+
+Two readers independently checked the interlinear glosses for 65 (*Imperador*) in 25067_2 and 87 (the Viscount of Turenne) in 25069_1. The 4 August letter also corroborated 72 (the Prince of Darmstadt). The working key records these findings and NOTES.md gives the crop coordinates. Two further number runs from the 4 August letter are recorded in the follow-up table.

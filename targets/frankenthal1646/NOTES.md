@@ -53,7 +53,7 @@ Homophonic substitution, two-figure groups, letters in alphabetical runs (20 a, 
 33-34 g, 35 h, 37-39 i, 40 m, 41-42 n, 43-44 o, 45-46 p, 47 q, 49 r, 50-51 u/v, 54 x, 56 y, 58-59 z, 60 r, 61-62 s,
 63-64 t) plus a second run (10-11 c, 12-13 d, 14-15 e, 16 o, 17 u/v, 18 y, 22-23 l, 24 m). Code groups written
 apart, larger: 67 = Archiduque, 72 = Principe de Darmstadt (both glossed on 25067). Word gaps are not marked inside a
-run. Full key: `key_frozen.tsv` (`key.tsv` updates the source notes for 34 and 56), with the gloss words that attest each group.
+run. The original test uses `key_frozen.tsv`. The working `key.tsv` also records the later evidence for 34, 56, 65, 72 and 87.
 
 ## Key source
 
@@ -76,9 +76,20 @@ gente, esperar, ellos, antes, no, la gente, esparcida, no, aconsexable agree let
 resemble the next two 3s more than the long descending 9 of 49 earlier in the same word. Read this group as
 [3/9]3, with 33 favored. The d in the gloss is itself faint. The original test above uses the historical transcription.
 
-Five additional number runs from 25069_1 accompany the four targeted comparisons in `glosses_followup.tsv`.
+Seven additional number runs from 25069_1 accompany the four targeted comparisons in `glosses_followup.tsv`.
 They include the spelling disagreements: handwritten *hallo* above groups giving *hllo*, and apparent *ocasion*
 above groups giving *occasion*. All comparisons were made with the interlinear writing visible.
+
+Two readers independently read 65 as *Imperador* in the Italian postscript (25067_2) and identified 87
+as the Viscount of Turenne in the 4 August dispatch (25069_1). The latter places the group between
+plain *que* and *aya*, followed by the enciphered *llegado*. The 12 August letter reports Turenne's arrival
+in clear script. The 4 August gloss for 72 independently corroborates the Prince of Darmstadt.
+
+| Group | Frame | Crop in upright 1650 × 2200 photograph (left, top, right, bottom) |
+|---|---|---|
+| 65 | 25067_2 | 395, 1450, 665, 1545 |
+| 72 | 25069_1 | 1030, 745, 1377, 796 |
+| 87 | 25069_1 | 125, 645, 700, 740 |
 
 ## Reading
 
@@ -161,7 +172,7 @@ on the contributor's record (file times, one commit).
 - L13 "oy" - blocker: illegible; the second figure of the group after "aviso" is 0 or 6; read 56 (y) for the
   sense, marked repair.
 - L09 "cathgorica" - blocker: needs-physical-access; the signs give no e between h and g; one letter added in the
-  reading (marked repair); a clean scan would show whether the writer slipped or a group was missed.
+  reading (marked repair). The 4 August gloss *hallo* over *hllo* offers a parallel and the cause in 25071 remains uncertain.
 - 25069 disputed group in *recolegida* - blocker: illegible; 33 is favored on shape, with 93 a possible alternative.
 - Held-out test - blocker: too-short; the original sample was 10 words with the gloss visible. The later
   targeted comparisons and additional number runs are reported separately.
