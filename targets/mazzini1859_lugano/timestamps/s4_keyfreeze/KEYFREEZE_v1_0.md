@@ -1,0 +1,9 @@
+# R3-019 key and transcription freeze v1.0 (before any scored decode)
+AI work (Claude Opus sub-agent); no person checked each record by hand.
+- Key: Dante, Inferno I, lines 1-13, text as in Project Gutenberg ebook 1012 (KEY_inferno_I_1-13_gutenberg1012.txt). Letters only, accents stripped.
+  How found: vol. 65 p.192 words "moto" = I.4.8.23.8 and "in" = I.16.1 fit line 1 "Nel mezzo del cammin di nostra vita" (6/6 constraints; best window in the whole Commedia by keyscan.py: 6 vs next best 4). The editors' own note (Valeggia) names "the first eight lines of the Inferno": key identity is NOT new [sourced: vol. 65 p.192 footnote, image n207].
+  Known risk: spelling of the edition Mazzini used (e.g. "de l'altre" vs "dell'altre", "rinova" vs "rinnova", "che" vs "ché") can shift positions on lines 3, 6, 9, 11+. Primary key is Gutenberg as-is; no variant is used for the figure of record.
+- Held-out test: CT_heldout_v65_p192.txt (words 3-16; words 1-2 used to identify the key are excluded). Pass: >= 0.65 letters matched AND real rank 1 against 5,000 key shuffles and 5,000 ciphertext shuffles at both seeds (allow rank <= 50, i.e. p <= 0.01).
+- Bare test: CT_bare_v65_p216.txt (74 groups by census; 75 tokens in my image transcription incl. line numerals). One decode, figure of record. Statistic: mean bigram log10-probability, model trained on vol. 63 OCR (bigram_train_vol63.txt). Pass for a claimed reading: real beats >= 99% of shuffles of both kinds at both seeds, and the decoded text reads as Italian names/addresses on inspection.
+- Disclosure: while checking line lengths before this freeze I looked up line 5 letters for the final 4 groups (V.9.2.17.6), i.e. 4 of 75 tokens were glimpsed. No other decode was made. Vol. 65 itself was seen in the dry run (see DESIGN).
+- Decoder: decode.py (dry-tested on Mazzini's own Manzoni example, martedi = I.27.5.10.9.4.3.18: 9/9).
