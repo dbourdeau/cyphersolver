@@ -1,0 +1,960 @@
+{
+  "metadata": {
+    "system_B.tsv": {
+      "freeze_match": true,
+      "sha256": "59254b12b12a9d7a22e8c047387b829d94ba9867eddd13ab47b15a8102fdc60a",
+      "head_sha256": "ca3b9d9ed760feb3c7aacf9be373e0e9cad5addc092349de8367ca78e23bfffd",
+      "head_text_equal": true,
+      "modified_utc": "2026-12-11T19:13:00.072877+00:00",
+      "ctime_utc": "2026-12-11T19:12:38.776829+00:00",
+      "first_git_add": "66815ed9387f8a000beab8fb707786e8df09c1b1 2026-12-11T13:22:25-06:00"
+    },
+    "alignment.tsv": {
+      "freeze_match": true,
+      "sha256": "eba453885b4c259a15c444d012b299fec42256a4b4afa6b1079af095b461775e",
+      "head_sha256": "2b0a2183fe738b75fada912192b484ab8a218e7fe4a5809664f6b93dd1b0989e",
+      "head_text_equal": true,
+      "modified_utc": "2026-12-11T19:13:00.072877+00:00",
+      "ctime_utc": "2026-12-11T19:12:38.777829+00:00",
+      "first_git_add": "66815ed9387f8a000beab8fb707786e8df09c1b1 2026-12-11T13:22:25-06:00"
+    },
+    "oct20.txt": {
+      "freeze_match": true,
+      "sha256": "2176b0a0ab78b9ba373d03a6266289aabe1142450475f35779f2fd5b005ceeaf",
+      "head_sha256": "cc8577b322e18789d9f8399db56ecb07729e8cc73e0daa0d34a05e80eeb454f5",
+      "head_text_equal": true,
+      "modified_utc": "2026-12-11T19:13:00.067708+00:00",
+      "ctime_utc": "2026-12-11T19:12:38.772823+00:00",
+      "first_git_add": "66815ed9387f8a000beab8fb707786e8df09c1b1 2026-12-11T13:22:25-06:00"
+    },
+    "oct21.txt": {
+      "freeze_match": true,
+      "sha256": "830a026e2ccd4ff0c2878dca133e0eafe7c23dd5edde80e64c30ca5f3bd319ea",
+      "head_sha256": "66d66f1142ea8956375440d443405248d282ad08d27ef3a7314d4c67a34a2479",
+      "head_text_equal": true,
+      "modified_utc": "2026-12-11T19:13:00.070756+00:00",
+      "ctime_utc": "2026-12-11T19:12:38.775828+00:00",
+      "first_git_add": "66815ed9387f8a000beab8fb707786e8df09c1b1 2026-12-11T13:22:25-06:00"
+    },
+    "clear.txt": {
+      "freeze_match": true,
+      "sha256": "0939df58eda2f47bf36ff383201ff24db551a9189f6f66e2628d06ad867ed8ba",
+      "head_sha256": "0aa70ddd2cb6873aaff0eb6a49101fdecb1161e042fb412a4e8ff31ff7d1a091",
+      "head_text_equal": true,
+      "modified_utc": "2026-12-11T19:12:14.702039+00:00",
+      "ctime_utc": "2026-12-11T19:00:41.103931+00:00",
+      "first_git_add": "66815ed9387f8a000beab8fb707786e8df09c1b1 2026-12-11T13:22:25-06:00"
+    },
+    "FREEZE.md": {
+      "freeze_match": null,
+      "sha256": "bf91fad5e514c3544cc7a78221b8a2305c799d0eeb6d42f042a30135fcc8d846",
+      "head_sha256": "c57900ec9ea0d6920cd81844a0cba32dd642fe74d8d5e03790ed1f73eb3e1ef3",
+      "head_text_equal": true,
+      "modified_utc": "2026-12-11T19:13:00.092875+00:00",
+      "ctime_utc": "2026-12-11T19:13:00.072877+00:00",
+      "first_git_add": "66815ed9387f8a000beab8fb707786e8df09c1b1 2026-12-11T13:22:25-06:00"
+    },
+    "probe.py": {
+      "freeze_match": null,
+      "sha256": "488c6b5e548c635e5f98d7dfc66eb6f56de0c82d555871af619c76124d4a0a01",
+      "head_sha256": "f3bdfff623ec4c5e840fdd5b13d5ec81f42e7fd76598a4907cfcd4cdbd9ca476",
+      "head_text_equal": true,
+      "modified_utc": "2026-12-11T19:12:59.937897+00:00",
+      "ctime_utc": "2026-12-11T19:02:56.695870+00:00",
+      "first_git_add": "66815ed9387f8a000beab8fb707786e8df09c1b1 2026-12-11T13:22:25-06:00"
+    },
+    "compile_october.py": {
+      "freeze_match": null,
+      "sha256": "660338ea95e8f3ee6e9a38fad31276d7ad2c7f17003be39e7ab2cb8a71b50be9",
+      "head_sha256": "86c4c9108d720b4fe50ec5dfc0459beb004bbde1568ebebc54e640e4bbbbc860",
+      "head_text_equal": true,
+      "modified_utc": "2026-12-11T19:12:59.939898+00:00",
+      "ctime_utc": "2026-12-11T19:12:14.704040+00:00",
+      "first_git_add": "66815ed9387f8a000beab8fb707786e8df09c1b1 2026-12-11T13:22:25-06:00"
+    },
+    "replay.py": {
+      "freeze_match": null,
+      "sha256": "88c42d269d9ad0d62bded927a3e13a4859bad366544074bd5f77cbc45ee7c11d",
+      "head_sha256": "fe32e3edd649fe16febf5a45abd0fa4fabce0329489aeaf71eb8d6ebee3d094f",
+      "head_text_equal": true,
+      "modified_utc": "2026-12-11T19:17:34.130818+00:00",
+      "ctime_utc": "2026-12-11T19:15:20.408197+00:00",
+      "first_git_add": "66815ed9387f8a000beab8fb707786e8df09c1b1 2026-12-11T13:22:25-06:00"
+    },
+    "no19_replay.txt": {
+      "freeze_match": null,
+      "sha256": "7438f032e11b0241b1f3f6713d2a97ae267d8fd0843c11f7dfbc6983c781f8e8",
+      "head_sha256": "10d6b690dbade7ceae9cb2e114547c5f5df25fe31086de2f448f23cf459e7b45",
+      "head_text_equal": true,
+      "modified_utc": "2026-12-11T19:17:35.923099+00:00",
+      "ctime_utc": "2026-12-11T19:15:24.651291+00:00",
+      "first_git_add": "66815ed9387f8a000beab8fb707786e8df09c1b1 2026-12-11T13:22:25-06:00"
+    },
+    "no23_replay.txt": {
+      "freeze_match": null,
+      "sha256": "a4fbafaf9af97f18f4987f64467c8d6965044a138f9804948f86615b7ab29718",
+      "head_sha256": "d8795da8d2b8d40dca1b968e82690588ce5abb9d1e8a8d683a7f5b46035aeab2",
+      "head_text_equal": true,
+      "modified_utc": "2026-12-11T19:17:37.864155+00:00",
+      "ctime_utc": "2026-12-11T19:15:26.528821+00:00",
+      "first_git_add": "66815ed9387f8a000beab8fb707786e8df09c1b1 2026-12-11T13:22:25-06:00"
+    },
+    "controls.txt": {
+      "freeze_match": null,
+      "sha256": "626e705fe281be6ed37fd194f3a09633cf10df9b55d8d542188effe8e7ca7d42",
+      "head_sha256": "3827a7f82b292894b413bb6fb1bce896fb629cb9e88611b408a0da22f5b2d3b7",
+      "head_text_equal": true,
+      "modified_utc": "2026-12-11T19:17:37.901864+00:00",
+      "ctime_utc": "2026-12-11T19:15:26.537819+00:00",
+      "first_git_add": "66815ed9387f8a000beab8fb707786e8df09c1b1 2026-12-11T13:22:25-06:00"
+    },
+    "s128_s129.txt": {
+      "freeze_match": null,
+      "sha256": "ec4cf01083086313868519fac3164305776a1388dbe6e16051d4704032296e9d",
+      "head_sha256": "c8c0e0b898a3bc24d6fca71cb5d514869528804c10287a2c2dd5ebbb5d225e87",
+      "head_text_equal": true,
+      "modified_utc": "2026-12-11T19:14:27.097331+00:00",
+      "ctime_utc": "2026-12-11T19:14:27.097331+00:00",
+      "first_git_add": "66815ed9387f8a000beab8fb707786e8df09c1b1 2026-12-11T13:22:25-06:00"
+    },
+    "../transcription.txt": {
+      "freeze_match": null,
+      "sha256": "6ce9980346c9a49aa8aef4ceb8a43cbcbf78dadb53b1b10ba4f2d91d7c5cfbc8",
+      "head_sha256": "de4d662dde8cc03581af35ce8c03e38ca560f42aef674b38030ed803bb13ad02",
+      "head_text_equal": true,
+      "modified_utc": "2026-12-11T18:36:07.616807+00:00",
+      "ctime_utc": "2026-12-11T18:36:07.616807+00:00",
+      "first_git_add": "37d8036c244bd44cdf3bdeb54fc9aa5fa060f58e 2026-12-11T12:38:13-06:00"
+    }
+  },
+  "key_types": 217,
+  "training_occurrences_mapped": 2345,
+  "position_mismatches": [],
+  "key_codes_absent_in_october_numbers": [],
+  "singletons": [
+    [
+      20,
+      "20",
+      "s102.10.09",
+      0,
+      0
+    ],
+    [
+      39,
+      "ia",
+      "s102.09.16",
+      0,
+      0
+    ],
+    [
+      42,
+      "ale",
+      "s102.10.04",
+      1,
+      5
+    ],
+    [
+      82,
+      "kre",
+      "s110.18.12",
+      0,
+      2
+    ],
+    [
+      93,
+      "miesiaca",
+      "s110.24.09",
+      0,
+      0
+    ],
+    [
+      120,
+      "poz",
+      "s102.21.13",
+      0,
+      0
+    ],
+    [
+      128,
+      "pre",
+      "s110.11.01",
+      2,
+      1
+    ],
+    [
+      148,
+      "ch",
+      "s117.15.11",
+      0,
+      0
+    ],
+    [
+      191,
+      "przed",
+      "s102.02.07",
+      1,
+      0
+    ],
+    [
+      212,
+      "krotko",
+      "s101.08.14",
+      0,
+      0
+    ],
+    [
+      224,
+      "reis",
+      "s102.22.07",
+      0,
+      0
+    ],
+    [
+      225,
+      "obozu",
+      "s117.03.12",
+      0,
+      1
+    ],
+    [
+      228,
+      "effendi",
+      "s102.22.08",
+      0,
+      0
+    ],
+    [
+      266,
+      "iedna",
+      "s109.12.05",
+      0,
+      1
+    ],
+    [
+      305,
+      "rezydent",
+      "s109.29.02",
+      0,
+      0
+    ],
+    [
+      319,
+      "rz",
+      "s109.30.10",
+      0,
+      3
+    ],
+    [
+      341,
+      "kuryer",
+      "s102.04.12",
+      0,
+      0
+    ],
+    [
+      355,
+      "s",
+      "s102.21.06",
+      0,
+      3
+    ],
+    [
+      368,
+      "robi",
+      "s110.06.01",
+      0,
+      0
+    ],
+    [
+      424,
+      "bu",
+      "s110.30.06",
+      0,
+      0
+    ],
+    [
+      426,
+      "czas",
+      "s110.03.09",
+      1,
+      3
+    ],
+    [
+      431,
+      "sto",
+      "s110.04.07",
+      0,
+      0
+    ],
+    [
+      447,
+      "du",
+      "s106.07.06",
+      0,
+      0
+    ],
+    [
+      516,
+      "to",
+      "s117.20.01",
+      1,
+      1
+    ],
+    [
+      517,
+      "todt",
+      "s102.20.04",
+      0,
+      0
+    ],
+    [
+      519,
+      "turek",
+      "s110.04.04",
+      1,
+      5
+    ],
+    [
+      570,
+      "walachie",
+      "s110.26.11",
+      0,
+      0
+    ],
+    [
+      583,
+      "sobie",
+      "s101.05.09",
+      1,
+      3
+    ],
+    [
+      590,
+      "kies",
+      "s102.10.10",
+      0,
+      0
+    ],
+    [
+      597,
+      "byle",
+      "s117.18.09",
+      0,
+      0
+    ],
+    [
+      625,
+      "o",
+      "s109.27.04",
+      1,
+      2
+    ],
+    [
+      648,
+      "nay",
+      "s110.02.12",
+      2,
+      3
+    ],
+    [
+      656,
+      "boga",
+      "s110.02.11",
+      0,
+      0
+    ],
+    [
+      681,
+      "moldawie",
+      "s110.26.08",
+      0,
+      0
+    ],
+    [
+      682,
+      "morzu",
+      "s117.12.03",
+      0,
+      0
+    ],
+    [
+      694,
+      "pod",
+      "s110.21.08",
+      2,
+      0
+    ],
+    [
+      700,
+      "cza",
+      "s117.11.14",
+      0,
+      0
+    ],
+    [
+      713,
+      "cem",
+      "s106.04.08",
+      0,
+      0
+    ],
+    [
+      722,
+      "bardzo",
+      "s110.19.03",
+      0,
+      3
+    ],
+    [
+      743,
+      "minister",
+      "s117.07.13",
+      2,
+      3
+    ],
+    [
+      754,
+      "pieniadze",
+      "s101.08.09",
+      0,
+      0
+    ],
+    [
+      758,
+      "pierwszy",
+      "s102.15.11",
+      0,
+      0
+    ],
+    [
+      797,
+      "wiedniu",
+      "s102.24.02",
+      1,
+      0
+    ]
+  ],
+  "singletons_used_in_holdouts": {
+    "19": [
+      12,
+      16
+    ],
+    "23": [
+      15,
+      39
+    ]
+  },
+  "target_rows": {
+    "98": 24,
+    "99": 25,
+    "126": 17,
+    "127": 30,
+    "128": 31,
+    "129": 37,
+    "130": 20
+  },
+  "compiler_byte_rebuild_from_october_inputs": {
+    "system_B.tsv": true,
+    "alignment.tsv": true,
+    "oct20.txt": true,
+    "oct21.txt": true
+  },
+  "replay_comparison": {
+    "19": {
+      "rows_checked": 49,
+      "mismatches": [],
+      "unpaired_rows": []
+    },
+    "23": {
+      "rows_checked": 135,
+      "mismatches": [],
+      "unpaired_rows": []
+    }
+  },
+  "target_comparison": {
+    "s98.3": {
+      "counts": {
+        "agreement": 12,
+        "compatible doubt": 1
+      },
+      "disagreements": [
+        [
+          13,
+          13,
+          "684",
+          "{689|684}?",
+          "compatible doubt"
+        ]
+      ]
+    },
+    "s98.7": {
+      "counts": {
+        "agreement": 13
+      },
+      "disagreements": []
+    },
+    "s98.17": {
+      "counts": {
+        "agreement": 12
+      },
+      "disagreements": []
+    },
+    "s99.1": {
+      "counts": {
+        "agreement": 10,
+        "compatible doubt": 1
+      },
+      "disagreements": [
+        [
+          5,
+          5,
+          "505",
+          "505?",
+          "compatible doubt"
+        ]
+      ]
+    },
+    "s99.17": {
+      "counts": {
+        "agreement": 11,
+        "compatible doubt": 1
+      },
+      "disagreements": [
+        [
+          8,
+          8,
+          "718",
+          "{718|218}?",
+          "compatible doubt"
+        ]
+      ]
+    },
+    "s99.24": {
+      "counts": {
+        "agreement": 10,
+        "conflict": 1
+      },
+      "disagreements": [
+        [
+          4,
+          4,
+          "209",
+          "309",
+          "conflict"
+        ]
+      ]
+    },
+    "s126.2": {
+      "counts": {
+        "agreement": 15
+      },
+      "disagreements": []
+    },
+    "s126.8": {
+      "counts": {
+        "conflict": 1,
+        "agreement": 13,
+        "compatible doubt": 1
+      },
+      "disagreements": [
+        [
+          1,
+          1,
+          "146",
+          "140",
+          "conflict"
+        ],
+        [
+          5,
+          5,
+          "518/510",
+          "{518|516}?",
+          "compatible doubt"
+        ]
+      ]
+    },
+    "s126.13": {
+      "counts": {
+        "agreement": 13,
+        "compatible doubt": 1
+      },
+      "disagreements": [
+        [
+          9,
+          9,
+          "555",
+          "555?",
+          "compatible doubt"
+        ]
+      ]
+    },
+    "s127.22": {
+      "counts": {
+        "agreement": 9,
+        "conflict": 2,
+        "compatible doubt": 2
+      },
+      "disagreements": [
+        [
+          6,
+          6,
+          "354",
+          "357",
+          "conflict"
+        ],
+        [
+          10,
+          10,
+          "505",
+          "{505|585}?",
+          "compatible doubt"
+        ],
+        [
+          11,
+          11,
+          "500",
+          "{508|588}?",
+          "conflict"
+        ],
+        [
+          12,
+          12,
+          "535/537",
+          "535?",
+          "compatible doubt"
+        ]
+      ]
+    },
+    "s127.28": {
+      "counts": {
+        "agreement": 7,
+        "compatible doubt": 2,
+        "conflict": 4
+      },
+      "disagreements": [
+        [
+          3,
+          3,
+          "238/230",
+          "238",
+          "compatible doubt"
+        ],
+        [
+          4,
+          4,
+          "787/707",
+          "487",
+          "conflict"
+        ],
+        [
+          9,
+          9,
+          "218/210",
+          "218",
+          "compatible doubt"
+        ],
+        [
+          10,
+          10,
+          "532",
+          "552",
+          "conflict"
+        ],
+        [
+          11,
+          11,
+          "475",
+          "476",
+          "conflict"
+        ],
+        [
+          13,
+          13,
+          "500",
+          "{508|588}?",
+          "conflict"
+        ]
+      ]
+    },
+    "s127.30": {
+      "counts": {
+        "conflict": 2,
+        "agreement": 10,
+        "compatible doubt": 1
+      },
+      "disagreements": [
+        [
+          1,
+          1,
+          "370",
+          "340",
+          "conflict"
+        ],
+        [
+          7,
+          7,
+          "475",
+          "445",
+          "conflict"
+        ],
+        [
+          13,
+          13,
+          "45/46",
+          "46",
+          "compatible doubt"
+        ]
+      ]
+    },
+    "s128.2": {
+      "counts": {
+        "agreement": 11,
+        "compatible doubt": 2
+      },
+      "disagreements": [
+        [
+          5,
+          5,
+          "319/310",
+          "319",
+          "compatible doubt"
+        ],
+        [
+          10,
+          10,
+          "344",
+          "{349|344}?",
+          "compatible doubt"
+        ]
+      ]
+    },
+    "s128.6": {
+      "counts": {
+        "conflict": 2,
+        "agreement": 11
+      },
+      "disagreements": [
+        [
+          1,
+          1,
+          "170/174",
+          "140",
+          "conflict"
+        ],
+        [
+          9,
+          9,
+          "253",
+          "453",
+          "conflict"
+        ]
+      ]
+    },
+    "s128.8": {
+      "counts": {
+        "agreement": 8,
+        "compatible doubt": 1,
+        "conflict": 4
+      },
+      "disagreements": [
+        [
+          3,
+          3,
+          "307",
+          "{307|309}?",
+          "compatible doubt"
+        ],
+        [
+          4,
+          4,
+          "730",
+          "430",
+          "conflict"
+        ],
+        [
+          9,
+          9,
+          "272",
+          "242",
+          "conflict"
+        ],
+        [
+          12,
+          12,
+          "55",
+          "556",
+          "conflict"
+        ],
+        [
+          13,
+          null,
+          "6",
+          "",
+          "conflict"
+        ]
+      ]
+    },
+    "s129.7": {
+      "counts": {
+        "agreement": 13,
+        "compatible doubt": 1,
+        "conflict": 1
+      },
+      "disagreements": [
+        [
+          2,
+          2,
+          "698/690",
+          "698",
+          "compatible doubt"
+        ],
+        [
+          9,
+          9,
+          "500",
+          "588",
+          "conflict"
+        ]
+      ]
+    },
+    "s129.9": {
+      "counts": {
+        "agreement": 10,
+        "conflict": 4
+      },
+      "disagreements": [
+        [
+          2,
+          2,
+          "686",
+          "606",
+          "conflict"
+        ],
+        [
+          8,
+          8,
+          "457",
+          "454?",
+          "conflict"
+        ],
+        [
+          10,
+          10,
+          "998",
+          "598",
+          "conflict"
+        ],
+        [
+          12,
+          12,
+          "700",
+          "488",
+          "conflict"
+        ]
+      ]
+    },
+    "s129.24": {
+      "counts": {
+        "agreement": 11,
+        "conflict": 3
+      },
+      "disagreements": [
+        [
+          9,
+          9,
+          "371",
+          "374",
+          "conflict"
+        ],
+        [
+          10,
+          10,
+          "487",
+          "484",
+          "conflict"
+        ],
+        [
+          12,
+          12,
+          "257",
+          "254",
+          "conflict"
+        ]
+      ]
+    },
+    "s130.1": {
+      "counts": {
+        "agreement": 14,
+        "compatible doubt": 1
+      },
+      "disagreements": [
+        [
+          15,
+          15,
+          "780",
+          "780?",
+          "compatible doubt"
+        ]
+      ]
+    },
+    "s130.6": {
+      "counts": {
+        "agreement": 11,
+        "conflict": 4
+      },
+      "disagreements": [
+        [
+          2,
+          2,
+          "374",
+          "344",
+          "conflict"
+        ],
+        [
+          3,
+          3,
+          "16",
+          "{10|18}?",
+          "conflict"
+        ],
+        [
+          10,
+          10,
+          "6864",
+          "68",
+          "conflict"
+        ],
+        [
+          null,
+          11,
+          "",
+          "67",
+          "conflict"
+        ]
+      ]
+    },
+    "s130.8": {
+      "counts": {
+        "compatible doubt": 1,
+        "agreement": 13,
+        "conflict": 1
+      },
+      "disagreements": [
+        [
+          1,
+          1,
+          "780",
+          "780?",
+          "compatible doubt"
+        ],
+        [
+          14,
+          14,
+          "474",
+          "544?",
+          "conflict"
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,245 @@
+{
+  "schema_version": 1,
+  "target": "lasocki1771_b",
+  "title": "Roch Lasocki to Teodor Wessel, Pera 1771, System B: October key evidence and partial readings of Nos. 19 and 23",
+  "documents": [
+    {
+      "id": "4690",
+      "shelfmark": "AP Łódź, Teki Wessla, 39/592/0/1.4/138, No. 19, s96–s100, cipher s98–s99",
+      "date": "1771-10-03",
+      "year": 1771,
+      "country": "Poland-Lithuania (Bar Confederation)",
+      "route": "Pera (Constantinople) → Teodor Wessel",
+      "language": "Polish",
+      "pages": 5,
+      "read": "read in part",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No matching contemporary decipherment or published text of the target block was located. Clear witnesses of Nos. 20 and 21 supply the key evidence.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 612,
+        "distinct": 157,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_19.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Public digital facsimiles of archive unit 6537284, linked in witnesses/frames.tsv.",
+        "image_quality": "fair",
+        "notes": "Reconciled image passes with a separate blind check of three lines per cipher frame. s128–s129 come from a later collation. Distinct count uses legible numeric types only."
+      }
+    },
+    {
+      "id": "4691",
+      "shelfmark": "AP Łódź, Teki Wessla, 39/592/0/1.4/138, No. 23, s123–s130, cipher s126–s130",
+      "date": "1771-11-18",
+      "year": 1771,
+      "country": "Poland-Lithuania (Bar Confederation)",
+      "route": "Pera (Constantinople) → Teodor Wessel",
+      "language": "Polish",
+      "pages": 8,
+      "read": "read in part",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No matching contemporary decipherment or published text of the target block was located. Clear witnesses of Nos. 20 and 21 supply the key evidence.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 1895,
+        "distinct": 279,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_23.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Public digital facsimiles of archive unit 6537284, linked in witnesses/frames.tsv.",
+        "image_quality": "fair",
+        "notes": "Reconciled image passes with a separate blind check of three lines per cipher frame. s128–s129 come from a later collation. Distinct count uses legible numeric types only."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "nomenclator",
+      "homophonic",
+      "syllabic"
+    ],
+    "summary": "Polish numerical nomenclator with letters, syllables, stems and lexical entries. Mostly three-digit groups. High-number clusters remain open.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 305,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true,
+      "entries": 217,
+      "kinds": [
+        "syllables",
+        "common words",
+        "names",
+        "places",
+        "titles"
+      ]
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "unknown",
+    "word_division": "none",
+    "sibling_key": "System A is the distinct French nomenclator scoped by PR #1536 and targets/lasocki1771. Neither its values nor Ogiński key values enter this table."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "No matching reading of Nos. 19 or 23 was located. Contemporary clear decipherments survive for distinct October letters Nos. 20 and 21, and were used to recover the shared key.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "known plaintext",
+      "transcription",
+      "cleartext context"
+    ],
+    "attack": "known plaintext",
+    "human_role": "Allen Matheson directed the work and posted claim #1903. No complete human image-to-text audit is recorded.",
+    "models": [
+      "Anthropic Claude and OpenAI ChatGPT/Codex: visual transcription, alignment, cryptanalysis and editorial work; individual checks in witnesses/."
+    ],
+    "tools": [
+      "Python for alignment and frozen replay, period Polish character models, matched shuffles and randomized controls."
+    ],
+    "first_date": "2026-12-11",
+    "last_date": "2026-12-11"
+  },
+  "solution": [
+    {
+      "date": "2026-12-11",
+      "kind": "literature search",
+      "what": "The Wessel sweep and existing System A inventory identify 4690 and 4691 as distinct. No exact earlier reading found. Published Polish and French Ogiński keys gave no connected reading in the opening samples.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "crib",
+      "technique": [
+        "plaintext matching",
+        "manual reconstruction"
+      ],
+      "what": "Aligned the figures of Nos. 20 and 21 with their October clear witnesses in the same archival unit. Recorded 217 values and the local SHA-256 freeze before the saved target replays.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Applied the frozen key to 49 lines of No. 19 and 135 of No. 23. Both beat all 999 matched shuffles in the original test; independent scoring also beat 999/999 draws in four control families. Local freeze, no external preregistration.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "what": "Separate skeptic rebuild, 30 October alignment checks, blind sample of 21 target image lines and a separate replay-only reader. The later 595 stem correction and 487 value are supported by October copies and recorded outside the freeze.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "reading",
+      "what": "Prepared conservative Polish editions and English translations over all cipher frames of the targets, retaining gaps and marking editorial changes.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "partial",
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "Contemporary decipherments of Nos. 20 and 21 in the same unit support the reconstructed values. The frozen table transfers to Nos. 19 and 23.",
+    "key_evidence": "Original figures of No. 20 (s101–102 and s106) and No. 21 (s108–112 and s117) aligned against contemporary clear copies (s103–105 and s113–116).",
+    "contribution": [
+      "transcription",
+      "key recovered",
+      "key extended or corrected"
+    ],
+    "key_file": [
+      "keys/system_B.tsv",
+      "keys/POST-FREEZE.tsv"
+    ],
+    "verification": [
+      "contemporary decipherment",
+      "matched control",
+      "independent verification"
+    ],
+    "fraction_read": 0.86797,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "tokens",
+    "fraction_read_source": "Frozen replay on both target transcriptions: 552/612 + 1,624/1,895, a total of 2,176/2,507 numeric body groups mapped. This is group coverage; the cipher-word read bar is separate.",
+    "texts": [
+      {
+        "doc": "4690",
+        "label": "No. 19, 1771-10-03 (4690)",
+        "transcription": "transcription_19.txt",
+        "decryption": "decryption_19.txt",
+        "reading": "reading_19.md",
+        "translation": "translation_19.md",
+        "language": "pl",
+        "state": "read in part",
+        "summary": "Lasocki reports on the Viennese court’s response and discussions involving Prince Kaunitz, the Muscovite envoy and the French envoy. Several clauses about their actions and proposals remain open.",
+        "note": "Proposed editorial grade. Cipher insertions only. Some gaps have unknown word extent. The independent A/B ledger review and eligibility for a finished write-up are pending.",
+        "read_share": 0.674,
+        "cipher_words": 230,
+        "holes": 75
+      },
+      {
+        "doc": "4691",
+        "label": "No. 23, 1771-11-18 (4691)",
+        "transcription": "transcription_23.txt",
+        "decryption": "decryption_23.txt",
+        "reading": "reading_23.md",
+        "translation": "translation_23.md",
+        "language": "pl",
+        "state": "read in part",
+        "summary": "Lasocki reports on Prussia, mediation and Russian peace proposals. He asks Wessel to lay matters before the Generalność and complains that Poland is absent from the negotiations.",
+        "note": "Proposed editorial grade. Cipher insertions only. Some gaps have unknown word extent. The independent A/B ledger review and eligibility for a finished write-up are pending.",
+        "read_share": 0.625,
+        "cipher_words": 672,
+        "holes": 252
+      }
+    ],
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "covers": "catalogue 4690 and 4691",
+        "source": "https://github.com/dbourdeau/cyphersolver/tree/main/research/sweep_2026-12-07_500_wessel_followup",
+        "note": "The ledger’s Wessel follow-up sweep identified and vetted both cipher insertions."
+      },
+      {
+        "who": "dudout",
+        "role": "pointer",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/1536",
+        "note": "System A recovery and distinction from System B, with a frame inventory."
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "covers": "the two October source dispatches",
+        "note": "Period clear decipherments of Nos. 20 and 21 supply the alignment evidence."
+      }
+    ]
+  }
+}
