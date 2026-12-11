@@ -88,7 +88,7 @@ clause. See the [reading notes](frame04-reading.md) and the
 > wan […] der **[?ertzhertzog]** den gleichen [?thun wirt],
 > bewilliget [?ist] […]
 >
-> und **[2 unresolved signs]** [?eingehendiget] […]
+> und **[unresolved title] [?Johann the Elder]** [?eingehendiget] […]
 
 The groups follow the final lines of frame 4. The comma after
 *wirt* is editorial. The reading suggests assent conditional

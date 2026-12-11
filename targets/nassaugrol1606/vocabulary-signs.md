@@ -210,6 +210,21 @@ y=1525–1560) show a dark horizontal band between
 the lighter upper and lower areas in both exposures.
 The edges of those areas are irregular, so a division
 into separate compartments remains uncertain.
+The family table in C 667 frame 43, left leaf, second row
+after the heading, supplies a closer match. The entry
+*Gr. Johann der Elter* has a closed rectangle divided
+into four compartments by a horizontal and a vertical
+stroke. Frame 3 of the letter shows two lighter areas
+above the horizontal band and two below, with dark ink
+between the left and right pairs. Frame 4 is less clear.
+The compartment pattern supports Johann the Elder as
+a candidate for this sign. Its uneven edges leave the
+match provisional, and the syntax still leaves his role
+in the delivery open. The key's *Gr. Wilhelm* in the
+next row has a vertical divider but no horizontal one.
+
+[Family key, C 667 frame 43](https://digitalisate-he.arcinsys.de/hhstaw/171/c_667/00043.jpg)
+
 One comparison in the titles key is *Marggraff Ernst*
 (C 667 frame 42, right column, near the bottom).
 That sign has a horizontal divider and a central
