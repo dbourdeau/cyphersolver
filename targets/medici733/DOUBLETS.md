@@ -141,3 +141,63 @@ the generated fixed-rotation control all pass. These are
 additional restrictions on groups of homophones in a
 strictly rotating key. They do not restrict a writer who
 selects homophones freely.
+
+## Adjacent forms in the 831-position export
+
+The coordinate export now has 634 same-line pairs in
+which both positions are classified. None repeats an
+entire marked sign. Five repeat the base shape and
+change the marks.
+
+| Pair | Base | Marks in order |
+| --- | --- | --- |
+| r3.27–28 | right-terminal bar | dots below, overbar |
+| r5.16–17 | upright on a base | plain, curl |
+| r22.15–16 | right arm | dots above, curl |
+| r22.22–23 | right arm | dots above, curl |
+| v7.29–30 | right arm | curl, plain |
+
+The two recto arm pairs show the same change in the
+same order. The two upper dots in each first form
+stand separately above the horizontal. The second
+form has a rising curl. The verso pair has a curl on
+the first arm and no corresponding stroke above the
+second. The [older count](#reproduce) uses the previous
+815-position transcription. The result for the new
+export sustains the absence of exact repeats and
+shows that a base can recur immediately with changed
+marks. Without a key these pairs cannot be read as
+plaintext doubles.
+[Recto](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134185)
+· [Verso](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134186)
+
+Shuffling the classified positions within each physical
+line gives an expected 9.44 exact repeats or 22.80 base
+repeats. This control preserves sign frequencies and
+the location of gaps while removing the order of the
+ciphertext.
+
+Replay from this directory.
+
+~~~python
+from collections import Counter, defaultdict
+from last_line import transcription
+
+lines = defaultdict(list)
+for row in transcription():
+    lines[row[:2]].append(row)
+
+for field in (5, 6):
+    expected, eligible = 0.0, 0
+    matches = []
+    for line in lines.values():
+        counts = Counter(row[field] for row in line if row[field] != "?")
+        size = sum(counts.values())
+        pairs = [(a, b) for a, b in zip(line, line[1:])
+                 if "?" not in (a[field], b[field])]
+        eligible += len(pairs)
+        if pairs:
+            expected += len(pairs) * sum(n * (n - 1) for n in counts.values()) / (size * (size - 1))
+        matches.extend((a[2], b[2]) for a, b in pairs if a[field] == b[field])
+    print(field, eligible, round(expected, 2), matches)
+~~~
