@@ -413,8 +413,15 @@ The eight cells after probable clear *und alle* in frame 4
 (x=1490–1566, y=830–850) fit *nottvrft*. The sixth cell is
 open to the left and can give r. The seventh is open at the
 top and gives bare f. These shapes support the ending
-*-vrft*. The three top-left corners are consistent with
-t, with their points unresolved. Read v as u to give
+*-vrft*. In the wider native crop (x=1480–1574,
+y=823–859), the first cell has two distinct uprights,
+and the fifth has upper and lower strokes projecting
+right. Those outlines allow n and v, respectively,
+though their points remain unresolved. The third,
+fourth, and eighth cells all have the top-left
+outline for t. None shows two distinct points.
+All eight letters of literal `nottvrft` fit the
+recorded sign classes under the lower grid. Read v as u to give
 *notturft* (“necessity” or “what is needed”). The adjacent
 clause still has gaps. A 1541 resolution uses the word
 alongside *kriegsordnung* in the context of what is needed
