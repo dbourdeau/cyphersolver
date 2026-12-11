@@ -3927,3 +3927,60 @@ for face in ("179r", "179v", ""):
                        "para hacer saber a", "para dar a saber a"):
             print(phrase, distance(mask, normalize(phrase.replace(" ", ""))))
 ~~~
+
+### The address after saber and the two obliques
+
+In the native upright recto at x755–940, y570–623,
+two long obliques flank the four signs proposed
+as *cómo*. The first rises in the gap before the
+clustered loop. The second rises just before the
+plain 3 and does not join its top bar, unlike
+the oblique in the opening verb. Their similar
+length and slope support the possibility of
+separators. Leaving them in the diplomatic
+copy keeps both alternatives visible.
+
+If the first oblique is a separator, the address
+would occupy three unresolved groups at 28–30.
+If it is a cipher sign, the span has four
+unresolved groups. Holding out the opening
+1–44 and the later proposed *como* (525–528)
+gives `?????omo?` at 28–36 from either face.
+The first four question marks are the current
+address span. None of them has a value among
+the remaining accepted words. The last three
+letters of the proposed *cómo* have independent
+support even without the later occurrence.
+[Mena García, printed p. 251, PDF p. 33](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
+
+The 26 May letter has *hazer saber a vuestra
+merced como* and names Francisco de los Cobos
+on the reverse. Castillo's 1 July report to
+the emperor instead uses *hazemos saber a V.M.*
+on its first page and spells out *vuestra
+magestad* with *ago saber* on the next. The July
+wording supports the abbreviation's royal
+expansion in an imperial address. It provides
+no alignment of the three or four cipher
+groups, and the May parallel shows why the
+formula alone cannot decide the expansion.
+The opening honorific stays conjectural.
+[26 May opening](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2047.pdf#page=1)
+· [26 May reverse](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2047.pdf#page=4)
+· [1 July abbreviation](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2054.pdf#page=1)
+· [1 July expanded address](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2054.pdf#page=2)
+
+Replay from the target directory.
+
+~~~python
+from capacity_check import pattern_at, sign_evidence
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+outside = [w for w in rows("word_alignment.tsv") if int(w["first"]) > 44
+           and (int(w["last"]) < 525 or int(w["first"]) > 528)]
+for face in ("179r", "179v"):
+    source = [w for w in outside if w["from"].startswith(face) and w["to"].startswith(face)]
+    evidence = sign_evidence(signs, source)
+    print(face, pattern_at(signs, evidence, 28, 36))
+~~~

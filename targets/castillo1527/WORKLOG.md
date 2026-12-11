@@ -134,3 +134,4 @@
 - 2026-12-12 — Compared the first sign of the landing day against the nearby c signs and a native recto kinkTwo control. Tested the effect of forcing e at that site. The written sign remains separate and its c value conjectural.
 - 2026-12-12 — Counted enclosed white spaces in the native bitonal crops for the landing day, second *causa* and the ordinary eight in *recaudo*. Both connectivity rules give two enclosed areas at the paired c sites and one at the a site.
 - 2026-12-12 — Checked the slash touching the opening 3 against the separate oblique on the same native line. Replayed four possible groupings against both faces. The 26 May formula supports contextual *hazer*, which still needs a letter change.
+- 2026-12-12 — Compared the two obliques flanking the proposed *cómo* on the native recto and checked Castillo's abbreviated and expanded royal address in the 1 July letter. Neither face gives a key value for any of the address groups.
