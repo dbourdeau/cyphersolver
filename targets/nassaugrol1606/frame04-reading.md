@@ -1084,18 +1084,19 @@ on without my prior knowledge”. The short run before
 spelling of *ereugnen* is provisional.
 
 The cluster just before clear *ohn mein* (frame 4
-x=1300–1360, y=1214–1243) begins with a closed box,
-then a small group of detached marks and two larger
-signs. The first of the latter opens to the right and
-contains a dark point. The last has a strong upper
-bar and an uncertain lower stroke. One possibility is
-the abbreviated address *E. L. L.* (“Your Dilections”),
-with the closed box for e and both later signs intended
-as l. Compare the clear abbreviation earlier in this
-sentence group at x≈1674, y≈1143. The detached
-marks and the shape of the last sign keep this
-expansion tentative. The cluster remains outside
-the alphabetic replay.
+x=1305–1356, y=1220–1235) is probable *E. L. L.*
+(“Your Dilections”). Compare the clear abbreviation
+after *daß* at x=1727–1767, y=1140–1150. Both begin
+with a box. In both, the first L has a strong left
+upright and lower foot, while the second L has a
+shorter lower stroke and a prominent upper bar.
+The earlier abbreviation has a single low point
+after its box. Here, the intervening ink includes a
+small curved stroke and a raised mark. Their function
+is uncertain. The three main forms support the address,
+which supplies the subject (“you”) for the clause about
+taking on the matter without his prior knowledge.
+The cluster remains outside the alphabetic replay.
 
 ## The closing expression of trust
 
