@@ -344,3 +344,12 @@ The five-cell run (x=1474–1527, y=856–875) gives
 cell's point count remains uncertain, as does the
 earlier group on the line. The reading leaves open
 what Wilhelm Ludwig hoped to bring.
+
+The first group on the same line (frame 4 x=1332–1399,
+y=853–867) fits *ordnvng*, modern *Ordnung*. The neighboring
+∩ cells in positions three and four can supply d-n. The
+open-right cell in position five can supply v, used for u
+here. The sixth is another ∩, consistent with final *-ung*.
+This gives provisional *ordnvng bringen megen*, “may bring
+order”. The exact punctuation and how this clause connects
+to the preceding *verrichten* remain open.
