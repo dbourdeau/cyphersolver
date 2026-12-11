@@ -606,7 +606,7 @@ project's. Andrew Beling's transcription of the sheet and WAINUT's block reversa
   131 for re (No. 18), 1457, 1040 and 780.400.35 (No. 18), 209.13 and 572.1101 (No. 19), and the inferred words of the PR #200 letters and frame 0039. The
   key sheet is complete for these numbers: they are slips or private usages of the writer, and each needs another
   occurrence or a clear copy to settle.
-- No. 27 (24 March 1815): 1466 after “arrangement of” (key *mut*, no gloss in copy C) and 1407[555]^ (C writes “cypher unintelligible”) - blocker: open-codes; the groups are clear in all copies and no key value or one-digit neighbour gives sense. See the [manuscript comparison](beling/letters/1815-03-24/third_copy.md).
+- No. 27 (24 March 1815): 1466 after “arrangement of” (key *mut*, no gloss in copy C) and 1407[555]^ (C writes “cypher unintelligible”) - blocker: open-codes; the groups are clear in all copies and no key value or one-digit neighbour gives sense. See the [manuscript comparison](beling/letters/1815-03-24/third_copy.md) (further tests: issue #1855).
 - No. 27: the first word after “while”, provisionally “those”, overinked in C and not settled by A/B - blocker: illegible.
 - No. 27: “lose [no] time” has no group in A, B or C (the word is confirmed by Erving's own copy but Morris coded nothing for it), and the coded number 1520 gives “seventeen” where C's clear heading gives No. 27 - blocker: open-codes; both are slips of the encoder and stay holes.
 - Anthony Morris Family Papers, Historical Society of Pennsylvania, Collection 2018-A - blocker: needs-physical-access;
