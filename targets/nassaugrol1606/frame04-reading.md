@@ -718,7 +718,13 @@ The line after *gelegentheit* starts in clear script with
 probable *vor noth angesehen worden* (frame 4 x=1304–1533,
 y=948–970), then *und*. The looped descender near the end
 of *angesehen* and the tall medial stroke in *worden*
-help separate the words. The phrase supplies the predicate
+help separate the words. In the wider crop
+(x=1290–1550, y=943–982), a fine oblique stroke falls
+between probable *noth* and *angesehen*. The first
+two words and the two longer words remain distinct
+on either side. No separate *ist* is clear before
+*und*. The English supplies the auxiliary in
+“was deemed necessary”. The phrase supplies the predicate
 for *meine gegenwert bey dieser betrangten gelegentheit*,
 giving “my presence in these difficult circumstances was
 deemed necessary”. The writing between *landtagen* and
