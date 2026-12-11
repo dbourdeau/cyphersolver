@@ -8063,3 +8063,46 @@ for face in ("179r", "179v"):
                     moves.append(short[:j] + mask[i:i + width] + short[j:])
         print(width, [min(distance(x, p) for x in moves) for p in forms])
 ~~~
+
+### Testing the freight readings without an outside key
+
+Align the signs at 205–231 to each proposed amount.
+Allow every sign family its own letter, deriving the
+key only from this span. Score the minimum number of
+positions that would need exceptions to that key.
+For the longer *treinta* spelling, test every
+single-letter omission before alignment.
+
+The 520-peso reading has zero internal conflicts.
+Both 530 spellings require at least two exceptions.
+In the shorter *trinta* alignment, sign `30` would
+have to give **u** at 206 and **t** at 216, and
+`hash` would have to give **e** at 210 and **a**
+at 221. The same two families conflict in all four
+best omissions for the longer spelling. This
+comparison does not depend on any of the other
+words used to reconstruct the key. It assumes
+one value per reviewed family and the current
+boundaries of the amount.
+
+~~~python
+from collections import Counter, defaultdict
+
+from capacity_check import normalize
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()][204:231]
+for spelling in ("quinientoseveintepesosdeoro", "quinientosetreintapesosdeoro",
+                 "quinientosetrintapesosdeoro"):
+    phrase = normalize(spelling)
+    trials = []
+    for omitted in range(len(phrase)) if len(phrase) > len(signs) else (None,):
+        letters = phrase if omitted is None else phrase[:omitted] + phrase[omitted + 1:]
+        evidence = defaultdict(Counter)
+        for sign, letter in zip(signs, letters, strict=True):
+            evidence[sign][letter] += 1
+        cost = sum(sum(values.values()) - max(values.values()) for values in evidence.values())
+        trials.append((cost, omitted, [s for s, values in evidence.items() if len(values) > 1]))
+    best = min(row[0] for row in trials)
+    print(spelling, [row for row in trials if row[0] == best])
+~~~

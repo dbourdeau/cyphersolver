@@ -274,3 +274,5 @@
 - 2026-12-12 — Scored the two tall signs jointly under competing verb initials and province spellings. A shared g ranks first in 15 of 16 model/context combinations.
 
 - 2026-12-12 — Tested every swap and every move of up to four consecutive signs in the amount. No tested displacement improves either 530 spelling beyond its fit in written order.
+
+- 2026-12-12 — Tested the freight amount against itself with no outside key. The 520 alignment is internally consistent, while both 530 spellings require exceptions for signs 30 and hash.
