@@ -597,10 +597,17 @@ the second seven. Compare frame 4
 x=1558–1696, y=1518–1537 against frame 3 x=1552–1696,
 y=1504–1524. The scan pair preserves the two uprights of the
 second run's open-top cell and the closed box at its end.
-The last two corners in the four-cell run have weak right
-strokes. The four signs give `{hr}{is}{akt}{akt}`.
-The second corner has its horizontal stroke at the
-foot, as expected for i or s. Reading *hatt* would
+In the four-cell run, the third sign
+(frame 4 x=1574–1581, y=1520–1528; frame 3
+x=1569–1576, y=1508–1517) has a horizontal cap
+and a continuous left upright in both exposures.
+The fourth has a faint mark descending from the
+right end of its cap. The ink does not distinguish
+a short internal point from a weak second upright.
+The replay follows the corner outline and gives
+`{hr}{is}{akt}{akt}`. The second corner has its
+horizontal stroke at the foot, as expected for i
+or s. Reading *hatt* would
 require a top-left corner at that position for a.
 *Ritt* fits the classes, but the surrounding text
 gives no secure basis for a clause about riding.
