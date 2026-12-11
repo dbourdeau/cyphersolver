@@ -6275,3 +6275,47 @@ for face in ("179r", "179v"):
                 scores.append((cost, 202 + start, 201 + stop))
         print(face, amount, sorted(scores)[:2])
 ~~~
+
+### Removing up to three sources of sign values for the freight amount
+
+On each reduced face from the preceding test, remove all
+occurrences of up to three accepted word types at once.
+Score the full 205–231 amount and currency phrase, with
+both *treynta* and *trinta* as 530 controls. The 520
+reading stays exact throughout, and its smallest lead
+over the closest 530 form is two edits.
+
+| Face | Types withheld | Three-edit lead | Two-edit lead |
+| --- | ---: | ---: | ---: |
+| Recto | 1 | 27 | 0 |
+| Recto | 2 | 351 | 0 |
+| Recto | 3 | 2,924 | 1 |
+| Verso | 1 | 31 | 1 |
+| Verso | 2 | 465 | 31 |
+| Verso | 3 | 4,495 | 465 |
+
+The one weaker recto result removes *de*, *en*, and *es*.
+On the verso, withholding *e* is enough to reduce the
+margin against *trinta*. The printed figure and the
+cipher still disagree.
+
+Use the `words` and `signs` from the preceding script
+inside the loop over faces:
+
+~~~python
+from collections import Counter
+from itertools import combinations
+
+words = [w for w in words if w["status"] == "read"]
+types = sorted({normalize(w["reading"]) for w in words})
+for size in (1, 2, 3):
+    margins = Counter()
+    for omitted in combinations(types, size):
+        training = [w for w in words if normalize(w["reading"]) not in omitted]
+        mask, _ = pattern_at(signs, sign_evidence(signs, training), 205, 231)
+        scores = [distance(mask, normalize("quinientose" + n + "pesosdeoro"))
+                  for n in ("veynte", "treynta", "trinta")]
+        assert scores[0] == 0
+        margins[min(scores[1:]) - scores[0]] += 1
+    print(face, size, margins)
+~~~

@@ -176,3 +176,5 @@
 - 2026-12-12 — Varied both capacity boundaries and every single omission on each face. The optimum for fifteen and twenty retains the same endpoints and uniquely omits 191.
 
 - 2026-12-12 — Varied both freight-amount boundaries on separate-face masks. The same span wins for both amounts and the cipher continues to favor 520.
+
+- 2026-12-12 — Withheld every set of up to three accepted word types per face. The price stays exact at 520 and leads 530 by at least two edits.
