@@ -230,6 +230,19 @@ clause gives no location or dated arrival.
 - The next cipher run is in x=1509–1688, y=1172–1220. The adjacent
   clear words include *auch die* and *und verwaltung aller andern*.
   The previously checked loop-ended cross follows them for *Sachen*.
+  The two adjacent arches after the opening `la` are
+  visible together at x=1541–1561, y=1182–1192.
+  The first carries darker ink extending down from the
+  top bar, while the second has an empty center. This
+  supports `land` with a dotted n and a bare d, although
+  the first point cannot be separated from the bar.
+  The next corner has an interior spur rising from the
+  baseline, consistent with s. Near the end (x=1633–1654,
+  y=1187–1198), the open-right bracket contains dark ink
+  against its left leg. The adjacent arch has ink under
+  its bar. These marks preserve *vng* as a candidate ending
+  with both dot counts still open. The literal replay is
+  `la{dnx}d{is}regier{blv}{dnx}g`.
 - The following lines provisionally give *etwas*
   **[?extraordinaris]** and *ohn mein* **[?vorwissen]**. Their
   native crop boxes are x=1653–1840, y=1205–1250 and x=1435–1596,
