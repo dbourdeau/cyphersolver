@@ -1326,8 +1326,13 @@ in the proposed *-nck-*. The final cell in both
 exposures has a short dark projection beneath
 its top bar. The projection and nearby blur
 make the two points expected for t hard to count.
-The k and r points remain faint as well. Clear *und mit* appears earlier on the
-line. The intervening writing and the rest of the
+The initial corner has a single interior mark under its
+bar in both exposures (frame 4 x=1533–1541,
+y=1468–1476 and frame 3 x=1529–1537, y=1455–1463).
+The third cell provides a bare corner for a. The
+initial sign therefore gives k. The medial k and
+early r remain provisional. Clear *und mit*
+appears earlier on the line. The intervening writing and the rest of the
 clause remain open, so the person affected is
 uncertain.
 
