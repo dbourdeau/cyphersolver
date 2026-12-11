@@ -6628,3 +6628,27 @@ be collated.
 · [Same-date order, f. 133v–134r](https://pares.mcu.es/ParesBusquedas20/catalogo/find?archivo=10&idAut=102065&idD=S&idLP=-1&idN=20&nomAut=Impresores&tipoAsocAut=1)
 · [Same-date order, f. 147v](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/250098)
 · [Otte inventory, printed p. 124](https://centrodeestudiosandaluces.es/datos/factoriaideas/ifo9_09.pdf#page=126)
+
+### Distinguishing the prisoner transports from Trujillo
+
+In his **26 February 1527** dispatch from Chequilta,
+Salcedo reports that five prisoners named in his January
+letter had already sailed together for Santo Domingo.
+They were Hernando de Saavedra, Gaspar de Garnica,
+Pero Laso, Martín Cortés and Cristóbal de Morales.
+Salcedo expresses confidence that they arrived safely.
+He gives no arrival report or master's name.
+
+The same dispatch says he chose to send Diego de
+Albítez and his two companions separately after
+reaching Chequilta. Albítez's own account says he
+was sent back to Trujillo for embarkation and had
+presented himself to the audiencia by **20 November
+1527**, the date of his letter from Santo Domingo.
+The two accounts therefore describe distinct groups.
+Neither identifies a master or escort that would
+link its group to the Quintero decree. The February
+and November dates bound the respective reports,
+without measuring either return voyage.
+[Salcedo, doc. XXXI, PDF pp. 1–3](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2031.pdf#page=1)
+· [Albítez, doc. LXIII, PDF pp. 2–3](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2063.pdf#page=2)
