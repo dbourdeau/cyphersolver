@@ -9929,3 +9929,53 @@ for face in ("179r", "179v"):
         sign = signs[pos-1]
         print(face, pos, sign, [(c, len(v)) for (s, c), v in evidence.items() if s == sign])
 ~~~
+
+### Sign-by-sign comparison of the two Honduras groups
+
+The first and second *Honduras* groups share only
+one of eight sign shapes in matching positions.
+Both write **u** with `30`. The signs for **o**,
+**n** and **a** differ, but their values are supported
+independently on both faces. The first group's
+sixth sign, `chi`, gives **s** on both faces,
+where the second group uses `63` for **r**.
+
+| Position in name | First group | Second group |
+| --- | --- | --- |
+| 1 | `pSingle` | `27` |
+| 2 | `hashE` | `triangle` |
+| 3 | `phi` | `Bcross` |
+| 4 | `dark4` | `fLoop` |
+| 5 | `30` | `30` |
+| 6 | `chi` | `63` |
+| 7 | `S` | `8` |
+| 8 | `68` | `14` |
+
+After excluding both name tokens, each face independently
+gives `?on?usa?` for the first. The second gives
+`honduras` from the remaining recto and `hondu?as`
+from the remaining verso. The second group's **d**
+has independent support on both faces, but its sign
+`fLoop` differs from the first group's `dark4`.
+The repeat identifies the place and leaves the first
+group's fourth sign unresolved, including its possible
+link to the sign in the month.
+
+Replay from this directory.
+
+~~~python
+from capacity_check import pattern_at, sign_evidence
+from replay import rows
+
+signs = [s for r in rows("decipherment.tsv") for s in r["reviewed_groups"].split()]
+print(list(zip(signs[51:59], signs[320:328], strict=True)))
+for face in ("179r", "179v"):
+    source = [
+        w for w in rows("word_alignment.tsv")
+        if w["from"].startswith(face) and w["to"].startswith(face)
+        and int(w["first"]) not in (52, 321)
+    ]
+    evidence = sign_evidence(signs, source)
+    for a, b in ((52, 59), (321, 328)):
+        print(face, a, pattern_at(signs, evidence, a, b))
+~~~
