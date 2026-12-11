@@ -262,6 +262,11 @@ second t-i-e-r-e-n. In the native crop of the prefix
 (x=1902–1955, y=964–995), the second cell has a
 compact point above its foot and to the left of its
 upright. This gives r under the lower grid. The
+preceding cup has a clear interior comparable to
+the bare f in *nottvrft*. It is copied with zero
+points. Ink inside the following box is heavier
+and its point count remains open, leaving the
+proposed o provisional. The
 bracket in the continuation (x=1300–1374, y=967–997)
 has a heavier top and a less distinct interior.
 Its proposed r and several other dots remain uncertain. The two
