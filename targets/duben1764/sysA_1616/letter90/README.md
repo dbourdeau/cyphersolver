@@ -136,3 +136,13 @@ For these comparisons use x=390–3340 on the same folio 91 image and y=1410–1
 - **91L06 g8 = 78.** Just after the ruling the second digit loops back, unlike the open top and extending crossbar of 4 in the following 421. Kvant's key gives *i*. This removes the unknown 74 from D's *Mais*, although the raw string with 421 and 370 is `imas`.
 - **91L07 g12 = 453 (ni).** Its last digit has the curved upper and lower strokes of open 3, like the last digit in 183 later on the line. Both keys give *ni*. With 499 453 448, Kvant's replay gives *Panin* exactly.
 - **91L08 g13–14 = 553 223.** Both terminal digits open to the left, unlike the oval ending of the following 220. Kvant's key gives *r des*, so the sequence 421 552 540 553 223 220 660 262 gives *marquer des doutes*. D had supplied *des* over a group it copied as a second 220. C02 agrees on *r* and assigns only *s* to 223.
+
+### 91L09–12
+
+Use x=340–3340 on the folio 91 image and y=2100–2240, 2270–2410, 2430–2580 and 2590–2740 for lines 9–12.
+
+- **91L09 g6 and g8 are 618 and 118.** Both have a compact final loop without the long hanging stroke of a 9. The first gives *te* at the end of *sincérité*. The second gives *al* at the start of *alléguant*, replayed as `allegant` in Kvant's table.
+- **91L09 g15 and g21 stay provisional.** The final figure of g15 has a thin downward extension consistent with 9. Both keys give *di* on that reading, and the syntax suggests *de*. For g21 the middle figure is faint. It appears to have a short sloping stroke like the 7 in g4, but `la cour` in D requires 190. Keep the digit uncertain.
+- **91L10 g9 is 123 (an).** The rounded terminal has an opening like the open 3 in 583. Both keys have *an* for 123. Kvant also uses an alphabetically inferred *an* for 120, but the entry for 123 is witnessed in a gloss. This yields *anciens* without relying on the alphabetical inference.
+- **91L11 g5 tentatively reads 168.** The terminal digit is dark and looks folded at its foot; the 6s of 666 on the same line are open and sweep higher. Both keys give *c* for 168. In Kvant's replay `526 219 402 168 622` gives literal `predilectio`.
+- **91L12 g4 is 607.** Compare its final short stroke with the longer loop and curved descender of 9 in 499 three groups earlier. With Kvant's key the sequence `499 579 581 607` gives *passat*; C02 assigns doubled *tt* to the last group.
