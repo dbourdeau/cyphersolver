@@ -213,6 +213,15 @@
     "other"
    ],
    "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "reading",
+   "what": "Reading review: the bare system 1 passages and the system 2 page 00026 of reading_C_pages.txt read as Latin and German while translating them (translation_C_sys1_en.txt, translation_sys2_en.txt); coherent where read, many holes on 00011 and 00016, 00019 without sense, 00026 with five context-valued words; reading_review grade B on both entries.",
+   "technique": [
+    "other"
+   ],
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -292,7 +301,15 @@
     "cipher_words": 204,
     "holes": 53,
     "summary": "Short cipher passages inside clear German and Latin: the palatinate and city of Cracow and the lands to be ceded to the Prince (Vitebsk, Lubovla, Lithuania and Russia), the Cossacks' oath, the march from Prussia into Poland.",
-    "decryption": "replay/decryption_C_sys1.txt"
+    "decryption": "replay/decryption_C_sys1.txt",
+    "translation": "translation_C_sys1_en.txt",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI model), reading the Latin and German as sentences while translating it",
+     "date": "2026-12-11",
+     "reader_kind": "model",
+     "note": "Read the system 1 lines of reading_C_pages.txt as phrases while translating them (translation_C_sys1_en.txt). The passages are short cipher stretches inside clear German and Latin letters, so they read as pieces of sentences, not whole ones: 00008, 00009 and 00012 read as coherent Latin and German (the palatinate and city of Cracow, the evacuation of Cracow, the Swedish garrison, the salt mines, Vitebsk); 29 of the 47 passages carry at least one hole, heaviest on 00011 (crcouiensem, oederi, necessaris, lut, cesitudo, anncumentia, kosazis, opmidanorum) and 00016 (bueberlassndn ueberlasss, geemiet, aette, antellen); 00019 (elmer dero geitz) has no sense. B: coherent where read, with many holes. Clear text around the passages and images not seen by the reviewer."
+    }
    },
    {
     "doc": "sys2_page_00026",
@@ -305,7 +322,15 @@
     "cipher_words": 11,
     "holes": 5,
     "summary": "Two passages: 'nicht so sehr wieder Pohlen ... als wieder den König in Ungarn' with four signs valued from context.",
-    "decryption": "replay/decryption_sys2.txt"
+    "decryption": "replay/decryption_sys2.txt",
+    "translation": "translation_sys2_en.txt",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI model), reading the German as sentences while translating it",
+     "date": "2026-12-11",
+     "reader_kind": "model",
+     "note": "Read the two system 2 passages of R0003532_00026 as German while translating them (translation_sys2_en.txt): 'nicht so [sehr] [wieder] [Pohlen] ... als [wieder] den König in [Ungarn]'. The sentence frame is read; five of the eleven words carry the unvalued signs 47, 51 and 68 (and 19, 'ia' in the key) and take their sense from context alone (47 r in four places, 51 and 68 h, 19 w), so they are holes. B: one coherent sentence with its key words valued from context; borderline, a further system 2 text would test the values."
+    }
    }
   ],
   "key_file": "../../research/kvant_zenodo_2026-12-05/sternbach1655/nyckel_sys1.tsv",

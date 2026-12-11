@@ -183,6 +183,15 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 549 tokens, 25 types, sv-modern order 4: reading -3.271 per letter; random keys -6.839 (z 7.1); key annealed onto shuffled ciphertext best -4.094 (mean -4.157, z 19.3); annealer on the real text -3.316. Verdict: pass.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "reading",
+   "what": "Reading review: reading.txt read as Swedish sentences while translating it (translation_en.txt); coherent throughout with 18 holes inside several sentences; reading_review grade B recorded.",
+   "technique": [
+    "other"
+   ],
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -279,7 +288,15 @@
     "read_share": 0.902,
     "cipher_words": 184,
     "holes": 18,
-    "summary": "The writer complains that His Excellency the Governor-General means to put someone in his place who depends on him and not on Queen Christina, asks to be maintained by her and to correspond with his brother, and reports that the King has given the lawman's office taken from the Governor-General to Erik Sparre."
+    "summary": "The writer complains that His Excellency the Governor-General means to put someone in his place who depends on him and not on Queen Christina, asks to be maintained by her and to correspond with his brother, and reports that the King has given the lawman's office taken from the Governor-General to Erik Sparre.",
+    "translation": "translation_en.txt",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI model), reading the 17th-century Swedish as sentences while translating it",
+     "date": "2026-12-11",
+     "reader_kind": "model",
+     "note": "Read reading.txt as sentences while translating it into translation_en.txt: the letter runs as continuous Swedish from 'men iag seer af alla saker' to 'lofwandes h.e. et annat igen' (the Governor-General's plan to put a man dependent on him in the writer's place, the plea to be maintained by Queen Christina and to correspond with his brother, the lawman's office given to Erik Sparre). B, not A: the 18 holes fall inside several sentences: excellen[tz], [rader], nemb., i ste[ll]et, contr..c.., mind[r]e, _oöma, the dotted group 21.3, föi__i____, six illegible digits at 24.2, befo[r]drat, _ecom_ans, e_, sam___e, öåste, con[tr]actet, isen; most leave the sense of the sentence plain. Image not seen by the reviewer; the key not re-checked."
+    }
    }
   ],
   "notes": "Issue #1314 (deposit 6 of 7, research/kvant_zenodo_2026-12-05/INDEX.md). Target folder made on 11 Dec 2026.",

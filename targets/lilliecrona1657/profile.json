@@ -188,6 +188,15 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 5708 tokens, 97 types, sv-modern order 4: reading -3.207 per letter; random keys -6.115 (z 5.5); key annealed onto shuffled ciphertext best -3.269 (mean -3.327, z 3.5); annealer on the real text -2.945. Verdict: pass.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "reading",
+   "what": "Reading review: all 227 runs of reading.txt read as Swedish while translating them (translation_en.txt); coherent sentences in the long runs, 165 runs with at least one hole, pages 087-091 mostly fragments; reading_review grade B recorded.",
+   "technique": [
+    "other"
+   ],
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -284,7 +293,15 @@
     "read_share": 0.724,
     "cipher_words": 1075,
     "holes": 297,
-    "summary": "Lilliecrona reports from Chmielnicki's seat on his conference with the Cossack chancellor Wyhowski, Welling's earlier propositions, Rákóczi's campaign in Poland and his defeat near Międzybóż, the Tatar Khan in the field, Muscovite envoys, and Chmielnicki lying near death."
+    "summary": "Lilliecrona reports from Chmielnicki's seat on his conference with the Cossack chancellor Wyhowski, Welling's earlier propositions, Rákóczi's campaign in Poland and his defeat near Międzybóż, the Tatar Khan in the field, Muscovite envoys, and Chmielnicki lying near death.",
+    "translation": "translation_en.txt",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI model), reading the 17th-century Swedish as sentences while translating it",
+     "date": "2026-12-11",
+     "reader_kind": "model",
+     "note": "Read all 227 cipher runs of reading.txt as Swedish while translating them (translation_en.txt). The runs are the cipher stretches between gloss and clear lines, so many are pieces of sentences. Where the runs are long (074, 075, 096, 098, 099, 101, 102, 104) they read as coherent sentences: Rakoczi's contempt for Antonio and the Hungarians' violence towards the Cossacks, the Khan in the field with sixty thousand, the envoys to the Turk without audience, the Cossacks' complaints, Chmielnicki near death. B, not A: 165 of the 227 runs carry at least one hole (297 of 1,075 words); most are one wrong letter in a word whose sense is plain (cotakerna, rakcy, förbitterfeet), but pages 087-091 (H rows of 088 and 091 above all) are mostly short fragments with holes whose sense is not recovered, and 'Campid' (075, 092) is not identified. Images and the key not re-checked by the reviewer."
+    }
    }
   ],
   "notes": "Issue #1314 (deposit 2 of 7, research/kvant_zenodo_2026-12-05/INDEX.md). Target folder made on 11 Dec 2026.",

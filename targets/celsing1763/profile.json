@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "despatches_1763_seven_pages",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "Stockholm, Riksarkivet, Diplomatica Turcica, Gustaf Celsing, SE/RA/2119/2119.1/I/11/43 (1763), image series R0003897, images 9 (left and right), 177, 183, 186, 189, 190",
    "date": "1763 (00177 and 00189 dated 17 Dec 1763 in a later pencil note)",
    "year": 1763,
@@ -168,13 +168,22 @@
     "other"
    ],
    "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "reading",
+   "what": "Reading check: the only outcome.texts entry is 'decoded, not read' (the decode with the partial key does not read as sentences on its own; the text of the pages is the contemporary gloss). Class changed from 'already solved' to 'not read', method to the one that obtained the key (adjacent plaintext, the glosses).",
+   "technique": [
+    "other"
+   ],
+   "result": "partial"
   }
  ],
  "outcome": {
-  "class": "already solved",
+  "class": "not read",
   "key": "partial",
-  "method": "read from existing decipherment",
-  "method_basis": "Every page worked carries the contemporary Stockholm decipherment between the rows; the contributor's key was recovered from those glosses (adjacent plaintext) and decodes the held-out Swedish pages at SM about 0.7; no unglossed text has been read with it.",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Every page worked carries the contemporary Stockholm decipherment between the rows; the contributor's key was recovered from those glosses (adjacent plaintext) and decodes the held-out Swedish pages at SM about 0.7; no unglossed text has been read with it, and the decode itself is not a reading (its only entry is 'decoded, not read'), so the class is 'not read'.",
   "key_evidence": "Interlinear glosses on the same pages; contributor's held-out SM 0.7197 on 00177 against shuffled-key max 0.298, reproduced here; a code-level count shows at most 101 of 170 held-out codes decoded right and 39 without a value.",
   "first_break": false,
   "contribution": [
