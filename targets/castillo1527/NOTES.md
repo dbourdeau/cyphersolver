@@ -7432,3 +7432,50 @@ for omitted in ((), (492,), (446,), (446, 492)):
                                 for i in range(len(text)))
     print(omitted, mask, len(scores), sorted(scores, key=lambda w: (-scores[w], w))[:5])
 ~~~
+
+### Predicting the b in poblados without the governor title
+
+The [earlier facsimile comparison](#2026-12-12--the-shared-sign-in-poblados-gobernador-and-trabajo)
+groups the crossed sign at 448 with the one in the
+verso governor title. To test its value without that
+title, withhold 74–88, 426–464, 533–539 and 543–566.
+The remaining recto supplies `anpo?lado` at 444–452.
+In that frame both models prefer **b** over every other
+letter. The runner-up **r** trails by 1.692 log-score
+units in the Golden Age model and 4.228 in the regional
+model. The remaining verso supplies `an?o?lad?`.
+Using the uninterrupted fragment `o_lad`, the Golden
+Age model prefers **n** over **b** by 0.144. The regional
+model prefers **b** over **n** by 0.450. Thus the stronger
+language evidence for **b** comes from the key rebuilt
+on the recto. The verso-only fragment is less decisive.
+
+Run from this directory with the corrected sample
+used in the preceding language-model comparisons.
+
+~~~sh
+python - "$sample/corrected.txt" <<'PY'
+import sys
+from pathlib import Path
+
+from capacity_check import pattern_at, sign_evidence
+from freight_check import lm, rank_gap
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+excluded = ((74, 88), (426, 464), (533, 539), (543, 566))
+outside = [w for w in rows("word_alignment.tsv")
+           if all(int(w["last"]) < a or int(w["first"]) > b for a, b in excluded)]
+regional = lm.norm(Path(sys.argv[1]).read_text(encoding="utf-8"), "early", False)
+for corpus in ("Golden Age", "regional"):
+    models = {n: (lm.load("es-golden-age-nospace", order=n) if corpus == "Golden Age"
+                  else lm.DenseLM.build(regional, n, lm.alphabet("early", False)))
+              for n in range(1, 6)}
+    for face in ("179r", "179v"):
+        source = [w for w in outside if w["from"].startswith(face) and w["to"].startswith(face)]
+        mask, _ = pattern_at(signs, sign_evidence(signs, source), 444, 452)
+        context = mask[:4].rsplit("?", 1)[-1] + "_" + mask[5:].split("?", 1)[0]
+        rank, scores = rank_gap(context, models)
+        print(corpus, face, mask, context, rank[:2], round(scores[rank[0]] - scores[rank[1]], 3))
+PY
+~~~
