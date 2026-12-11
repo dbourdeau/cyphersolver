@@ -7104,3 +7104,54 @@ for corpus in ("Golden Age", "regional"):
         print(corpus, letter, sum(score[letter] > score[rival] for score in results), len(results))
 PY
 ~~~
+
+### Scoring both disputed town letters together
+
+The first conjectural town noun differs from the literal
+output at 431 and 435. Score all four combinations of
+**s/p** and **i/l**. Count each affected character window
+once, including the window spanning both disputed signs.
+The table gives log-score differences relative to literal
+`suebios` in the same frame.
+
+| Model and frame | `sueblos` | `puebios` | `pueblos` |
+| --- | ---: | ---: | ---: |
+| Golden Age, noun alone | +8.357 | +1.702 | +15.870 |
+| Golden Age, *unos … que* | +7.381 | +5.629 | +18.822 |
+| Regional, noun alone | +5.472 | +4.762 | +11.852 |
+| Regional, *unos … que* | +5.432 | +9.271 | +16.321 |
+
+Both models favor changing the first **s** to **p** even
+with the fifth letter fixed at **i**. They favor changing
+the fifth letter to **l** with either initial. The joint
+preference is strongest with both changes. These are
+language-model scores conditional on the other letters
+and the selected alternatives. The written sign labels
+still give literal `suebios`.
+
+~~~sh
+python - "$sample/corrected.txt" <<'PY'
+import sys
+from pathlib import Path
+
+from freight_check import lm
+
+regional = lm.norm(Path(sys.argv[1]).read_text(encoding="utf-8"), "early", False)
+for corpus in ("Golden Age", "regional"):
+    models = {n: (lm.load("es-golden-age-nospace", order=n) if corpus == "Golden Age"
+                  else lm.DenseLM.build(regional, n, lm.alphabet("early", False)))
+              for n in range(1, 6)}
+    for frame in ("_ueb_os", "unos_ueb_osque"):
+        ends = {end for i, c in enumerate(frame) if c == "_"
+                for end in range(i, min(i + 5, len(frame)))}
+        scores = {}
+        for first in "sp":
+            for fifth in "il":
+                word = frame.replace("_", first, 1).replace("_", fifth, 1)
+                scores[first + fifth] = sum(
+                    models[min(end + 1, 5)].score(word[max(0, end - 4):end + 1])
+                    for end in sorted(ends)
+                )
+        print(corpus, frame, {k: round(v - scores["si"], 3) for k, v in scores.items()})
+PY
+~~~
