@@ -580,3 +580,39 @@ concerns recruitment and gives neither the subject
 of the cipher nor a dated record of its arrival.
 [Simancas research guide, PDF p. 74](https://www.cultura.gob.es/va/dam/jcr%3A2794ac18-dfaf-4a7c-99a6-3a7e897b3e5c/guia-del-investigador.pdf#page=74)
 · [Rodríguez Hernández, n. 93](https://gredos.usal.es/bitstream/10366/121667/1/El_precio_de_la_fidelidad_dinastica_cola.pdf#page=26)
+
+## Papal diplomatic papers from Prague and Madrid
+
+The Archivio di Stato di Lucca inventories two short
+reports close to the cipher's exchange in **Archivio
+Buonvisi, parte II, ms. 49**. No. **5** is dated
+**Madrid, 28 February 1680**, and no. **6** is dated
+**Prague, 6 April 1680**. Both are listed among copied
+letter extracts. The guide gives their places and
+dates, with no addressees or contents. The Prague
+extract precedes Leopold's cipher by eight days. The
+Madrid extract follows the letter he acknowledges by
+twenty days.
+[Lucca inventory, ms. 49 heading](https://archiviodistatoinlucca.cultura.gov.it/fileadmin/risorse/allegati/biblioteca/Archivi_gentilizi_V/04-Archivio_Buonvisi.pdf#page=111)
+· [Items 5 and 6, PDF p. 112](https://archiviodistatoinlucca.cultura.gov.it/fileadmin/risorse/allegati/biblioteca/Archivi_gentilizi_V/04-Archivio_Buonvisi.pdf#page=112)
+
+The same volume's no. **10**, a reply from Prague
+dated **11 April 1680**, is an important control for
+catalogue searches. It concerns **Charles II of
+England** and a memorial presented by Bevill Skelton.
+The place, month, sender and royal name are close to
+the cipher's description, while the king and the
+acknowledged document differ.
+[Lucca inventory, ms. 49, no. 10](https://archiviodistatoinlucca.cultura.gov.it/fileadmin/risorse/allegati/biblioteca/Archivi_gentilizi_V/04-Archivio_Buonvisi.pdf#page=112)
+
+The nuncio's own 1680 drafts are in **ms. 16**,
+including many reports to Cardinal Alderano Cibo.
+On the Madrid side, Savo Mellini's reports are in
+the Vatican's **Segreteria di Stato, Spagna**. Onori
+cites the nuncio's letter of 21 November 1680 in
+**vol. 155**. That citation establishes a parallel
+series for Madrid in the same year, and gives no
+confirmation about the February letter. No wording
+from either Lucca extract is available in the inventory.
+[Buonvisi's drafts, PDF p. 68](https://archiviodistatoinlucca.cultura.gov.it/fileadmin/risorse/allegati/biblioteca/Archivi_gentilizi_V/04-Archivio_Buonvisi.pdf#page=68)
+· [Mellini citation, PDF p. 74](https://iris.uniroma1.it/retrieve/e383532c-6e4b-15e8-e053-a505fe0a3de9/Tesi_dottorato_Onori.pdf#page=74)
