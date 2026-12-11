@@ -1319,3 +1319,32 @@ for model in models:
         top = max(scores, key=scores.get)
         print(suffix, top, scores[top], scores["c"], scores["z"])
 ~~~
+
+### Vessel description with the whole capacity phrase withheld
+
+Exclude 177–204, from *un* through the preposition
+before the price. At 177–185 the remaining recto words
+give `unbareode`. The verso alone gives `un?a?eode`.
+Both faces give *un* and *de* and agree on the *e* in
+the disputed fourth position of the vessel noun. The
+*b* and *r* that favor *barco* over other vessel terms
+come from recto words. In the verso-only mask, *barco*,
+*navío* and *batel* each take one edit. In the recto
+mask they take one, three and two, respectively.
+The chart therefore supports the construction *un
+[boat] de* more evenly across the two faces than it
+supports the particular noun *barco*. The literal
+`bareo` and the editor's *[?barco]* remain distinct.
+
+Using `groups` and `words` as above:
+
+~~~python
+outside = [w for w in words if int(w["last"]) < 177 or int(w["first"]) > 204]
+for witnesses in (
+    [w for w in outside if int(w["last"]) <= 365],
+    [w for w in outside if int(w["first"]) > 365],
+):
+    pattern, counts = pattern_at(groups, sign_evidence(groups, witnesses), 177, 185)
+    print(pattern, counts)
+    print([distance(pattern, f"un{word}de") for word in ("barco", "nauio", "batel")])
+~~~
