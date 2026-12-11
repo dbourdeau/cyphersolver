@@ -167,8 +167,17 @@ The middle stroke of the French envoy sign on frame
 53 is shorter than the outer strokes, whereas the
 letter's middle stroke reaches nearly as far down.
 The second sign is a dark rectangle with a few
-lighter internal spots, and its divisions remain
-unclear. Neither sign has a secure reading yet.
+lighter internal spots. Wider crops (frame 4
+x=1250–1530, y=1541–1576 and frame 3 x=1240–1527,
+y=1525–1560) show a dark horizontal band between
+the lighter upper and lower areas in both exposures.
+The edges of those areas are irregular, so a division
+into separate compartments remains uncertain.
+There is a clear gap before the following handwritten
+word, provisionally *eingehendiget*. Its position
+allows the two signs to belong to a delivery clause
+after *und*. Their values and grammatical roles
+remain open.
 
 [Names key, C 667 frame 42](https://digitalisate-he.arcinsys.de/hhstaw/171/c_667/00042.jpg)
 
