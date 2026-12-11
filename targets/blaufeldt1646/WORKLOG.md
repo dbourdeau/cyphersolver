@@ -1,0 +1,6 @@
+# December 2026 collation
+
+- 11 December 2026, claim #1834. Checked WAINUT’s existing transcription and key against Vlnas’s photographs of inv. 24852–24854. Compared the Italian glosses for the French, the Rhine, Flanders and the diversion. Four formerly unglossed groups now have values on the target, and 66 = p occurs only on the neighboring letter. Separate Codex readers checked the words directly against the originals.
+- Recounted the date line on 24854 and decoded it using the November key. Distinguished the raised numeral from the unreadable mark beneath it and checked the two conflicting dates of 24853_2. Used the University of Marburg’s chronology to check the castle’s capture as reported in 24852.
+- Two readers compared the ordinary *dificoltà grande* across the line break with *dificoltà* on 24852 and *grande* on 24853_1. Kept the loss before the phrase open.
+- Replayed all 121 groups and the gloss checks. Nineteen of 24 cipher words now read directly. The original frozen held-out test still gives 72/72 on groups to which it assigns a value. Fixed the statistical input so all seven positions of the guessed departure verb are masked. The Italian language-model verdict remains weak on 113 scored tokens.
