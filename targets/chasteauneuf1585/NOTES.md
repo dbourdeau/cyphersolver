@@ -605,3 +605,25 @@ foot detail. The third control is upper-block
 [BnF, view 40 foot block](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f40/1314,4912,2769,573/max/0/default.jpg)
 · [View 41 detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/4743,864,2865,723/max/0/default.jpg)
 · [November comparison](../../research/dudout_2026-11-17_chasteauneuf2842/ALIGNMENT.md)
+
+## The second n in maintenir
+
+The November value row supplies **n** at 6.9 but
+labels the form with the barred **s** glyph.
+On the photograph its stem bends around to a dark
+foot on the left, like the barred **n** at 6.14
+in *contre*. The barred **s** at 6.20 has a small
+rounded loop to the right of the stem. With the
+barred-five reading at 6.9, positions 6.4–11
+give *aintenir* from ordinary letter values.
+
+The initial at 6.3 has a small fork above a long
+low stroke. Its value **m** still comes from the
+proposed word and the slip. The high-level reading
+therefore remains marked even though both **n**
+positions have support in the cipher.
+
+On the 1432 × 361 detail compare (365, 284)–(416, 348)
+for 6.9 with (565, 275)–(615, 348) for 6.14.
+Use (12, 278)–(497, 356) to read the entire word.
+[BnF, six-line detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/4743,864,2865,723/max/0/default.jpg)
