@@ -792,7 +792,15 @@ deemed necessary”. The writing between *landtagen* and
 After the probable invasion clause, clear *auch in allen
 fall die* introduces the cipher word *reise*. The manuscript
 then has clear *zu*, probable *wasser*, probable clear
-*beym*, and the *Winter* sign. Clear *mit augenschein-* at
+*beym*, and the *Winter* sign. In frame 4
+(x=1775–1853, y=1008–1040), the handwritten word
+has a rising first stroke and a low descent like
+the y of clear *bey* before Cleve. Low minims
+continue after the descent, consistent with m,
+though their ends are indistinct. A gap separates
+them from the larger *Winter* sign. The sequence
+supports “by water in winter” provisionally.
+Clear *mit augenschein-* at
 the right end of that line continues as *licher* at the
 left of the next. Compare frame 4 x=1853–1950, y=1017–1043
 with x=1303–1360, y=1020–1046. This is consistent with
