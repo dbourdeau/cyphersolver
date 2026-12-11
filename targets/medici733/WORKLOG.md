@@ -97,3 +97,4 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 12 December 2026. Reran the fixed-rotation test on the 95-family coordinate export. The six unpartnered families and lower bounds of 19 same-line or 21 joined-line cycles survive.
 - 12 December 2026. Found three families allowed in pairs but incompatible as one fixed cycle. The cross has different immediate successors when the two complete passages are projected onto those three forms.
 - 12 December 2026. Exhaustively checked three-sign cyclic orders after pairwise filtering. Of 67,597 same-line candidates, 9,304 require both orders. A direct replay of both orders reproduced the count.
+- 12 December 2026. Compared the diagonal X, short 3 and open cup in the first line of 734 against the classified forms in 733. Each proposed match differs in stroke direction or marking. Recorded the counts and replay without importing letter values.

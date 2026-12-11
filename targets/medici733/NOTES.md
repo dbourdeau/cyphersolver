@@ -85,3 +85,21 @@ The catalogue links can be checked against a known case. Entry 23 in the same se
 A possible alphabet has two checks here. First reconstruct its values from one paired dispatch, then use the other dispatch and its filed decipherment to check each proposed value where the signs recur. Only matching distinctive forms and a coherent new reading on 741r or 741v would support transferring it to Giulio's letter. The [twelve-sign alignment](BASE-PASSAGES.md#a-twelve-sign-passage-across-the-first-line-break) gives an additional test for a proposed key on 733 itself.
 
 On 15 May 1522, the day after Giulio's letter, Schiner sought 1,000 ducats from unnamed people in Rome. The [May loan records](CLEAR-PASSAGES.md#schiners-instructions-from-rome-15-may-1522) identify the agent instructed to help raise funds and distinguish a documented 1,050-ducat loan from the sum Giulio mentions. The identity of the prospective lenders and the reading of the neighboring cipher remain open.
+
+## Comparing three signs with document 734
+
+The reconstructed [key for 734](../medici1521/KEY.tsv) assigns plain diagonal X to *t*, an ordinary short 3 to *e*, and an open round-bottomed cup to *c*. The first cipher line on [734, folio 742r](https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100137/A0001673.ptif/full/full/0/default.jpg) shows all three. In the coordinate transcription of 733, each proposed match requires overlooking a stroke or mark.
+
+| 734 sign | Related forms in 733 | Count | Example in 733 |
+| --- | --- | ---: | --- |
+| Diagonal X | Upright cross, plain or overbarred | 4 + 3 | r1.3 and r2.23 |
+| Short 3 | 3 with upper ticks or an overbar, or a crossed 3 | 16 + 4 + 10 | r2.29, v6.28 and r5.2 |
+| Open cup | Cup with upper ticks, lower ticks, an overbar, or an adjacent seven-shaped mark | 17 + 8 + 17 + 2 | r7.21, r1.2, r1.18 and r5.19 |
+
+This comparison leaves all three letter values unassigned in 733. Counts cover the classified positions in the coordinate export. The unclassified positions were outside this test.
+
+Replay from this directory:
+
+```sh
+python last_line.py | awk -F '\t' '$7 ~ /^(cross|three|crossed_three|cup)$/ {print $7, $8}' | sort | uniq -c
+```
