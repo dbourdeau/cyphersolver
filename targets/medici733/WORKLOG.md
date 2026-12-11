@@ -179,3 +179,5 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 2026-12-12 — Ran 2,000 fixed-gap shuffles each for block sizes one, two and three. None reproduced a seven-sign repeat.
 
 - 2026-12-12 — Ran the fixed-gap shuffle comparison on the active signs of document 734. Its longest observed repeat includes a known null.
+
+- 2026-12-12 — Removed each classified family in turn as a possible null. None produced a new disjoint repeat of seven to nine signs. Removing known nulls from 734 changed the leading repeat.

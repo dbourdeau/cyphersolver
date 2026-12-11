@@ -816,3 +816,44 @@ that a repeated cipher span can contain a repeated null as well
 as repeated letters. It also has a different sign distribution
 and a shorter stream, so these counts are a comparison, not a
 calibration of the significance of the seven-sign repeat in 733.
+
+### Testing whether a single null family hides a longer repeat
+
+Delete each of the 97 classified families in turn, across
+the whole 733 transcription. Keep the same section boundaries
+and retain unclassified positions as barriers to exact matching.
+Count only disjoint repeats that span a deleted sign in at least
+one occurrence. No deletion creates a fully classified repeat
+of seven, eight or nine remaining signs. The established
+seven-sign repeat remains the longest confirmed match.
+
+In 734, removing the 21 known nulls produces a different
+five-sign repeat, `V U W W B`, at 05.18 and 09.3.
+The active-stream repeat `W N W B K` shortens to four
+signs. The control shows that removing nulls can change
+which passage ranks first. The 733 test is specific to a
+single null family and exact family equality.
+
+With the current unmasked `sections` from the exact-repeat
+comparison above, reproduce the 733 test with:
+
+~~~python
+for size in (7, 8, 9):
+    hits = []
+    candidates = {k for rows in sections.values() for _, k in rows} - {"?"}
+    for omitted in sorted(candidates):
+        index = defaultdict(list)
+        for section, rows in sections.items():
+            retained = [(i, p, k) for i, (p, k) in enumerate(rows) if k != omitted]
+            for start in range(len(retained) - size + 1):
+                positions, refs, keys = zip(*retained[start:start + size])
+                if "?" in keys:
+                    continue
+                lo, hi = positions[0], positions[-1]
+                skipped = hi - lo + 1 > size
+                for other, prior_end, prior_ref, prior_skipped in index[keys]:
+                    if (other != section or lo > prior_end) and (skipped or prior_skipped):
+                        hits.append((omitted, prior_ref, refs[0]))
+                index[keys].append((section, hi, refs[0], skipped))
+    print(size, hits)
+~~~
