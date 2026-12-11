@@ -150,3 +150,46 @@ values have been transferred.
 [16 April card](https://cyphersolver.com/solve/4501.html)
 · [29 April card](https://cyphersolver.com/solve/4502.html)
 · [Florence collections list, Cifrari](https://archiviodistatofirenze.cultura.gov.it/asfi/strumenti/elenco-dei-fondi/elenco-alfabetico/elenco-alfabetico-c)
+
+### Same-day correspondence and the outgoing registers
+
+The Florence study-room inventory dates **Otto di
+Pratica, Missive 37** from 10 June 1521 to 14 June
+1522 and **Missive 38** from 10 June 1520 to 10 June
+1522. Both cover 14 May 1522. The inventory refers
+to the separate printed *Missive* index, **S/42**.
+These registers give places to check for official
+outgoing letters to Rome or a recorded parallel.
+The inventory ranges alone cannot place a particular
+dispatch within them.
+[Florence study-room inventory N/9, Missive](https://archiviodistatofirenze.cultura.gov.it/asfi/fileadmin/risorse/allegati_inventari_on_line/n9_inventario.pdf#page=168)
+
+The incoming filza has a specific lead on the
+same date as 733. **Otto di Pratica, Responsive,
+filza 25, c. 87** is a copy of a letter from
+Galeotto in Rome to **Bartolomeo Valori**, dated
+14 May and held until 15 May. It is filed as an
+attachment to item 39. Folio 86 is a separate
+16 May letter to Valori. The 14 May copy is
+contemporary Roman evidence, and its direction
+and named recipient differ from Giulio's 733.
+The inventory does not mention the loan in
+its description, and the text has yet to be
+checked.
+[Inventory p. 399, item 39 and n. 14](https://dgagaeta.cultura.gov.it/public/uploads/documents/Strumenti/69206049580e4.pdf#page=457)
+
+The same inventory identifies two more direct
+cipher comparisons in filza 25, beyond the
+previously recorded 13–16 May pairs. The 17 May
+dispatch, item 55, is at cc. 130–131 with
+its decipherment at **c. 132**. The 19 May
+dispatch, item 54, is at cc. 126–127 with
+its decipherment at **c. 128**. The separate
+copy of a 17 May letter to Valori at c. 125
+and the copy of a 19 May letter to Valori
+at c. 121 have their own inventory notes.
+They should not be substituted for the
+linked decipherments. The new references
+put two more tests of key reuse within a
+few days of Giulio's letter.
+[Inventory p. 400, items 54–55 and nn. 22–24, 28](https://dgagaeta.cultura.gov.it/public/uploads/documents/Strumenti/69206049580e4.pdf#page=458)
