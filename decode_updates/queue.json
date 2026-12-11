@@ -2,21 +2,21 @@
  "_about": "Queue of pending DECODE edits. Add entries via the /writeup skill; build with decode_updates/build.py; set sent:true once edited on DECODE.",
  "targets": {
   "cobe1644": {
-   "writeup": null,
-   "cite": "Craig Vander Galien, 'A ciphered memorandum on a mustering place, Hesse-Darmstadt 1644: transcription, key and partial reading', v1.0.0 (GitHub CraigVG/cobe-1644-pronota-cipher; Zenodo DOI given as 10.5281/zenodo.25074616), CC BY 4.0; filed and checked here 11 Dec 2026 (targets/cobe1644/NOTES.md, issue #1792).",
+   "writeup": "https://cyphersolver.com/cobe1644.html",
+   "cite": "Craig Vander Galien, edition of the ciphered Pronota, Hesse-Darmstadt 1644: v1.0.0 (transcription, letter key from the ciphertext alone, partial reading; Zenodo 10.5281/zenodo.25074616) and v1.1.0 (the contemporary clear copy in HStAD E 8 A Nr. 212/2 transcribed and collated with every cipher slot), GitHub CraigVG/cobe-1644-pronota-cipher, all versions Zenodo 10.5281/zenodo.25074615, CC BY 4.0; checked here 11 Dec 2026 (targets/cobe1644/NOTES.md, issue #1792).",
    "records": {},
    "new_records": [
     {
      "shelfmark": "Darmstadt, Hessisches Staatsarchiv (HStAD), D 4 Nr. 115/5, images 12 (right leaf) and 13 (both leaves) (Arcinsys archivalDescriptionId 2973724; https://digitalisate-he.arcinsys.de/hstad/d_4/115--5/hstad_d_4_nr_115--5_012.jpg and _013.jpg)",
-     "what": "Unsigned 'Pronota' (memorandum) of 1644 for the envoy of Landgrave Johann of Hesse-Braubach, in the file on Rat Johann Christoph Cobe's mission to Friedrich, archbishop-elect of Bremen and bishop of Verden (not Friedrich III of Holstein-Gottorp, as the archive title has it: credential of 26 June 1644, image 11). German, 63 lines, 1,715 signs of 55 classes (figures, letter shapes, drawn marks; homophones, 19 null signs, dotted variants) and 73 code slots of 19 types (numbers 43-105 and capitals), with a few clear words. Johann asks his brother Georg II of Hesse-Darmstadt for a mustering place; Georg's conditions on France, the King of Denmark and the Hessian opposing party. Letter key recovered ciphertext-only by Craig Vander Galien (Dec 2026); 223 of 231 words in letter signs read, codes unread. The same alphabet as the glossed letters of D 4 113/9 fol. 2 and 5. No DECODE record found. Suggested as a new record, proposed status Partially decrypted.",
+     "what": "Unsigned 'Pronota' (memorandum) of 1644 for the envoy of Landgrave Johann of Hesse-Braubach, in the file on Rat Johann Christoph Cobe's mission to Friedrich, archbishop-elect of Bremen and bishop of Verden (not Friedrich III of Holstein-Gottorp, as the archive title has it: credential of 26 June 1644, image 11). German, 63 lines, 1,715 signs of 55 classes (figures, letter shapes, drawn marks; homophones, 19 null signs, dotted variants) and 73 code slots of 19 types (numbers 43-105 and capitals), with a few clear words. Johann asks his brother Georg II of Hesse-Darmstadt for a mustering place; Georg's conditions on France, the King of Denmark and the Hessian opposing party. Letter key recovered from the ciphertext alone by Craig Vander Galien (10 Dec 2026; 223 of 231 words in letter signs); he then found the contemporary clear copy (fair copy, images 3, 4, 9, and corrected draft, images 5-8) in HStAD E 8 A Nr. 212/2, which gives the code words and confirms 217 of those 223 words: 300 of 304 cipher words and code signs give sense; open only the code ß (3 places, no word) and one variant word (gewe(s)en against the clear copies' gestanden). Georg's conditions: France must stay out and the Lower Hessians must permit the recruiting in the Lower County of Katzenelnbogen. The same alphabet as the glossed letters of D 4 113/9 fol. 2 and 5. No DECODE record found. Suggested as a new record, proposed status Decrypted, with the clear copy E 8 A Nr. 212/2 cited as the plaintext.",
      "transcription": [
       "targets/cobe1644/transcription.txt"
      ],
-     "reading": "targets/cobe1644/reading_de.md",
+     "reading": "targets/cobe1644/reading_resolved_de.md",
      "key": {
       "file": "targets/cobe1644/key.tsv",
       "lang": "de",
-      "how": "recovered from the cipher by simulated annealing with a German letter model (contributor), checked against the 1643 interlinear decipherment of D 4 113/9"
+      "how": "letter key recovered from the cipher by simulated annealing with a German letter model (contributor), checked against the 1643 interlinear decipherment of D 4 113/9; code values from the clear copy, E 8 A Nr. 212/2 (codes.tsv, witnesses/collation.tsv)"
      },
      "hold": "contributed transcription, held until the contributor agrees to DECODE use",
      "sent": false

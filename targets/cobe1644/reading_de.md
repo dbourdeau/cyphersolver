@@ -1,4 +1,6 @@
-# German reading
+# German reading from the cipher, version 1.0.0
+
+This is the reading before comparison with the clear witnesses. The original spellings, marks of doubt and open codes are retained so that readers can check what was recovered independently. For the revised meanings and the manuscript wording, see the [code table](codes.tsv) and [clear texts](witnesses/transcription.txt).
 
 Hessisches Staatsarchiv Darmstadt, D 4 Nr. 115/5, images 12 and 13. Undated and unsigned; written in 1644, since it calls 1643 the past year.
 

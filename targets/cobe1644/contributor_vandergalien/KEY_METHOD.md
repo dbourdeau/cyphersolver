@@ -40,7 +40,7 @@ Limits of the test. The signs were read with the gloss in view. Our own records 
 <a id="nulls"></a>
 ## Nulls
 
-Nineteen signs, 399 of 1,715, are taken to mean nothing. This is the main freedom in the reading, so the two counts treat it differently.
+Version 1.0 interpreted 19 sign types as nulls, covering 399 of 1,715 occurrences. The two original thresholds below still use the evidence then available. The fair-copy check gives the later evidence for each type. [Null collation](witnesses/nulls.tsv)
 
 - **Shown by the glosses (5 signs):** hash, tri, o, venus2, +. Each stands in a glossed word where the gloss has no letter for it.
 - **Not shown there, but needed by 47 words (4 signs):**
@@ -62,14 +62,20 @@ If no null at all were allowed inside a word, 132 words would remain.
 
 Cyphersolver publishes the ciphered words of both letters as sign labels ([15 November](https://cyphersolver.com/todenwarth1643.html), [22 November](https://cyphersolver.com/todenwarth1643b.html), catalogue 2031). We applied our final key to the labels. Two labels seem to cover two shapes each: r (our r and hook) and z (our 2 and W).
 
-- **22 November: probably the same alphabet.** Among 5,000 random keys given the same freedom, none fits German as well. Four groups read as words where the page has no sure gloss: D2 "halben" ("der amnisti halben", because of the amnesty), D3 "ain", D7 "nicht", D12 "es". D17 contains "kosten", as glossed. Several groups remain unread, and D6 "amnistiam" fits only in part.
-- On this reading the triangle is a null, not a, and 3 is k, not o, as the published partial table has it.
+- **22 November: probably the same letter alphabet.** Among 5,000 random keys given the same freedom, none fits German as well. A later check (10 December 2026) fixed the map from the label descriptions before decoding: five consecutive signs of D17 give "koste" where the gloss has *kosten*, and five of D6 give "istia" in *amnistiam*. None of 20,000 random keys or 20,000 shuffled label maps did as well. No group is read from its first sign to its last. Proposed words: D2 "halben" and D7 "nicht" are the stronger, D3 "ain" and D12 "es" the weaker. D2 does have a damaged gloss, read *‹s›elbs*.
+- 3 = k fits here, not o as in the published partial table. Whether the triangle is a null in this letter is open: these labels cannot tell it apart from the other special signs.
 - **15 November: a different table.** Our key does no better there than random keys.
 
-We have not seen either image. Someone with access to the scans should check the labels. Every value is in [comparison_22nov1643_decoded.tsv](comparison_22nov1643_decoded.tsv). If the letter is accepted, it also supports i and l as nulls, and the conservative count rises from 176 to 180.
+We have not seen either image. Someone with access to the scans should check the labels. Every value is in [comparison_22nov1643_decoded.tsv](comparison_22nov1643_decoded.tsv). The signs i and l stand next to proposed words here, not inside glossed words, so this letter does not show them as nulls. The pre-collation conservative count stays at 176. If they were accepted as nulls it would be 180 with i alone, 177 with l alone, and 181 with both (an earlier version of this page said 180 for both).
 
 ## Sheets that are not the key
 
 - D 4 Nr. 206/6, images 61-62: an alphabet for Landgrave Georg dated 1658. Of twelve signs it shares with this text, three have the same value.
 - D 4 Nr. 127/2, image 10: a number table sent with a letter of 1636. It has none of these signs.
 - D 4 Nr. 239/1 was looked at only in part (images 1-8).
+
+## Version 1.1.0 and the clear witnesses
+
+The fit, the word division, and the two original inclusion thresholds predate identification of HStAD E 8 A Nr. 212/2. A separate transcription of the fair copy and draft was fixed before they were compared with the published word list. The fair copy supports 217/223 internal and 172/176 conservative word forms. These figures allow period spelling, digit notation and joined words. All weak readings, grammatical differences, and later corrections to the witness transcription are traceable to individual slots. [Witness comparison](WITNESSES.md) · [Accuracy counts](witnesses/accuracy.json)
+
+The glossed page dated Gießen, 8 April 1644 supplies an additional check on the letter alphabet. The November 1643 figures above keep their original denominator. The four April samples are published separately. [April samples](witnesses/gloss_033.tsv)

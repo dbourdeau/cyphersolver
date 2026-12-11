@@ -1,4 +1,6 @@
-# English translation
+# English translation from the cipher, version 1.0.0
+
+This is the reading before comparison with the clear witnesses. The original spellings, marks of doubt and open codes are retained so that readers can check what was recovered independently. For the revised meanings and the manuscript wording, see the [code table](codes.tsv) and [clear texts](witnesses/transcription.txt).
 
 Translated from the [German reading](reading_de.md), with the same holes. A bracket such as `[62: Landgrave Johann?]` is a code word with its probable meaning; `[101]` is open. `‹ ›` marks three words in which the German signs lack some letters. "His Grace" stands for code 102, probably a princely form of address; whom it means is sometimes unclear.
 

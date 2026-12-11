@@ -49538,66 +49538,6 @@
    "repository": "stal"
   },
   {
-   "id": 1635,
-   "counted": true,
-   "year": 1644,
-   "date": "1644",
-   "title": "Rat Johann Christoph von Cobe's mission to Friedrich, archbishop-elect of Bremen and bishop of Verden, for Landgrave Johann of Hesse-Braubach, with a ciphered 'Pronota' on a mustering place",
-   "correspondents": "Hesse-Darmstadt chancery / Rat Johann Christoph von Cobe, on Landgrave Johann of Hesse-Braubach and Friedrich, archbishop-elect of Bremen and bishop of Verden (son of Christian IV, later Frederick III of Denmark); the archive title's Friedrich III of Holstein-Gottorp is corrected from the credential of 26 June 1644 (image 11)",
-   "place": "Darmstadt / Stift Bremen",
-   "language": "German",
-   "region": "Germany",
-   "period": "1611-1650",
-   "shelfmark": "HStAD, D 4, 115/5",
-   "folio_note": "'Chiffrierter Brief' beside Instruktion and Memorial",
-   "cls": "C",
-   "status": "Finding aid: 'Chiffrierter Brief', digitised. Letter key recovered from the cipher by Craig Vander Galien (issue #1792, Dec 2026); the alphabet is the one glossed in D 4 113/9 fol. 2 and 5 ('obristl. Willichs Alphabeth'). No key for the 19 codes.",
-   "outcome": "attempted, open: letter key recovered from ciphertext-only by Craig Vander Galien (issue #1792), 223 of 304 words with every code a hole; in progress until the key-sheet avenues are tried (targets/cobe1644/, 11 Dec 2026)",
-   "known": "Letter key (55 signs, 19 of them nulls) recovered from the cipher by Craig Vander Galien and checked against the contemporary interlinear decipherment of D 4 113/9 fol. 2 and 5 (227 of 243 signs agree); 223 of 231 words in letter signs read, 223 of 304 with the codes as holes (cobe1644). Johann of Hesse-Braubach asks Georg II for a mustering place; Georg's conditions on France, Denmark and Hesse-Kassel.",
-   "open": "19 code types (73 slots; 11 valued only from context, 8 open) and four null signs without outside support. Workable: D 4 Nr. 141/2 not checked, D 4 Nr. 239/1 seen only to image 8, the Arcinsys finding aid not searched for a 'Willich' alphabet (bot check; use Chrome).",
-   "why": "A ciphered letter in the Hessen-Darmstadt Kriegsdienste file of the end of the Thirty Years War, digitised.",
-   "importance": 2,
-   "solvability": 2,
-   "difficulty": 3,
-   "score_note": "Scored from the archive description during the Nov 2026 Archivportal-D sweep with new terms (research/sweep_2026-11_archivportal_more/); not viewed",
-   "verify": "Look for the code key: D 4 Nr. 141/2, D 4 Nr. 239/1 after image 8, and the Arcinsys finding aid for a 'Willich' alphabet (in Chrome). D 4 127/2 and 206/6 are not the key (cobe1644).",
-   "links": [
-    {
-     "label": "115/5",
-     "href": "https://www.archivportal-d.de/item/WVRK5EHBZDE5O4PICU4UIXFKKVDZGQWU"
-    }
-   ],
-   "seen": "image",
-   "source": "Archivportal-D sweep (more terms)",
-   "prior_art": "open (checked 3 Nov 2026: see vetting block)",
-   "needs_archive_scan": "no",
-   "access_note": "online (set 4 Nov 2026 from vetting.seen, scan: https://digitalisate-he.arcinsys.de/hstad/d_4/115--5/hstad_d_4_nr_115--5_012.jpg and _013.jpg; unit page https)",
-   "ark": "",
-   "scored": "vetted",
-   "vetting": {
-    "date": "2026-11-03",
-    "by": "Claude session, German portals sweep 2 review",
-    "seen": {
-     "kind": "scan",
-     "where": "https://digitalisate-he.arcinsys.de/hstad/d_4/115--5/hstad_d_4_nr_115--5_012.jpg and _013.jpg; unit page https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=2973724",
-     "extent": "About 26 lines on image 12 right, 26 lines on image 13 left and 6 lines on image 13 right, then a clear close; also a ciphered heading. All 23 images were seen on a contact sheet, only 3, 12, 13 and 17 larger.",
-     "cipher": "Letter-for-letter looking cipher in lower-case letters mixed with # and + signs, capitals and code numbers (43, 63, 79, 88, 100-105), with a few clear words. Nothing is written over or beside the cipher lines and no clear copy was seen in the file; the clear close on image 13 and the clear Instruktion may serve as cribs."
-    },
-    "prior_art": {
-     "decode": "known.py on 'D 4 Nr. 115', '115/5' and 'Cobe' found only this lead and unrelated Cobenzl and Cobham hits, so there is no DECODE record in the repo's dump.",
-     "tomokiyo": "One web search joining Tomokiyo's cryptiana with Hesse ciphers found nothing on this file; the cryptiana site itself was not read page by page, and catalogue 568's note records no Hesse-Darmstadt entry there.",
-     "lasry": "The same web search and known.py found no Lasry work on it; GL.htm was not opened.",
-     "edition": "No edition found: one web search on Georg II's ciphers and the Darmstadt holdings returned none, and no search named Cobe's mission in print specifically.",
-     "literature": "Web searches returned nothing on this letter; the HistoCrypt paper by Antal and Zajac read here covers Rabenhaupt's 1646 Hesse-Kassel letter, a different system and state."
-    },
-    "key_check": "HStAD D 4 141/2 image 5 (1652/1658, Cardinal Friedrich, shifted alphabet on the key DUX plus number codes) has no # or + signs and is later; D 4 127/2 image 10 (1630s, Hesse-Kassel to Johann of Braubach) is a two-digit homophonic table, while this text is mostly letters and signs. D 4 239/1 was only ranked by a filter, and catalogue 568's Georg II key B was not compared, so that remains to try. D 4 206/6, which an earlier lead proposed as a key for this letter, was not opened.",
-    "duplicates": "Catalogue 568's list of E 8 A and D 4 units was read by hand and does not include D 4 115/5; known.py as above found no other copy. Date and correspondents match no catalogue entry seen. known.py on '115/5' returned only this lead and the key lead that points at it.",
-    "verdict": "open"
-   },
-   "access": "online",
-   "repository": "hstad"
-  },
-  {
    "id": 1637,
    "counted": true,
    "year": 1685,

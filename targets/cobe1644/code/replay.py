@@ -3,6 +3,7 @@
     python3 code/replay.py          check that the files in the repository are what the data give
     python3 code/replay.py --write  rewrite the derived files"""
 import collections, csv, json, pathlib, random, re, sys
+from collation import verify as verify_clear_copy
 R = pathlib.Path(__file__).resolve().parent.parent
 tsv = lambda p: list(csv.DictReader(open(R / p, encoding="utf8"), delimiter="\t"))
 KEYROWS = tsv("key.tsv")
@@ -138,5 +139,6 @@ if (R / "reading_de.md").exists():
 for p, t in DER.items():
     if "--write" in sys.argv: (R / p).write_text(t, encoding="utf8"); print("wrote", p)
     else: check(p + " matches the data", (R / p).exists() and (R / p).read_text(encoding="utf8") == t, True)
-print("\nInternal count {words_internal_count}/{words_in_letter_signs}; with outside-supported nulls only {words_outside_supported_nulls_only}/{words_in_letter_signs}; code slots always count as holes: {words_internal_count}/{slots_words_plus_codes} and {words_outside_supported_nulls_only}/{slots_words_plus_codes}.".format(**count))
+print("\nInternal count {words_internal_count}/{words_in_letter_signs}; with outside-supported nulls only {words_outside_supported_nulls_only}/{words_in_letter_signs}; excluding code proposals from the blind totals: {words_internal_count}/{slots_words_plus_codes} and {words_outside_supported_nulls_only}/{slots_words_plus_codes}.".format(**count))
+verify_clear_copy("--write" in sys.argv)
 sys.exit(1 if fails else 0)

@@ -1,6 +1,6 @@
 # Earlier work and searches
 
-Checked on 10 December 2026. We found no edition or decipherment of this memorandum. That does not show that none exists.
+The searches for version 1.0.0 on 10 December 2026 identified no earlier published edition or decipherment of the memorandum. Manuscript copies in plain German have since been located.
 
 ## What was already known
 
@@ -10,7 +10,7 @@ Checked on 10 December 2026. We found no edition or decipherment of this memoran
 - **The envoy.** Johann Christoph Cobe, councillor and Amtmann of Itter, was murdered near Walluf on 10 February 1645 on another mission for Landgrave Georg. The Frankfurt *Relationis Historicae Semestralis Continuatio* printed an account ([transcription by Bernd Warlich](https://www.30jaehrigerkrieg.de/cobe-cob-kobe-johann-christoph/)).
 - **The name Willich.** The Theatrum names a Lieutenant Colonel Christian Willich, a commandant beheaded after a surrender to the Hesse-Kassel side (index, p. 986). He may be the man of "obristl. Willichs Alphabeth". This is not proven.
 
-What may be new is the text of the memorandum with Georg's conditions, and the link between its alphabet and the deciphered letters.
+The contribution of version 1.1.0 is the comparison of a reading obtained from the ciphertext with the surviving fair copy and draft, and the identification of the dossier in which readers can consult them. Georg’s conditions are available in both manuscripts. We have found no earlier printed edition of this dossier. The searches below are bounded by their coverage and the quality of the indexes.
 
 ## Searches
 
@@ -18,6 +18,12 @@ What may be new is the text of the memorandum with Georg's conditions, and the l
 - **Theatrum Europaeum V**: machine-read text of both halves, searched for Cobe, Braubach, Friedrichsburg, Willich, Laufplatz, and Bremen near recruiting. The scan is poorly read by machine, so a printed account could have been missed.
 - **Cipher literature**: Cyphersolver (including open issues and pull requests), the public DECODE search, and web searches with the names Tomokiyo, Lasry and HistoCrypt. Nothing on this letter or on a Willich key.
 
-## Not checked
+## Companion-file search for version 1.1.0
 
-The archive portal answered our search with a test for automated visitors, so we stopped. The finding aid has not been searched for a key under Willich's name. Christian IV's printed letters, Rommel's history of Hesse and unpublished work were not checked in full.
+The lab's Gemini-assisted archival search examined the digitised series HStAD E 8 A Nr. 212/2 and D 4 Nr. 115/4, 177/4 and 177/5. Paging E 8 A Nr. 212/2 by image number located the fair copy on 3, 4 and 9, the draft on 5–8, and the glossed page on 33. The independent collation in this edition identifies the same text through the last declaration. D 4 Nr. 115/4 supplies the May protocol and the November postponement letter. [Archival sources](witnesses/sources.tsv) · [Text and verification](WITNESSES.md)
+
+The companion search also used Google Books queries including `"Hessen-Braubach" "Bremen" "1644"`, `"Georg II" "Laufplatz" OR "Lauffplatz" "1644"` and `"Willich" "Alphabeth" OR "Chiffre" OR "Ziffern"`. It identified historical discussions of Bremen and Hesse-Darmstadt, including Lorenz’s study of the archbishopric, but reported no earlier edition or ciphertext-only solution for this memorandum. These are the searcher's recorded results.
+
+## Limits of the initial search
+
+In the first search the archive portal answered our search with a test for automated visitors, so we stopped. That initial search did not locate a key under Willich’s name. Christian IV's printed letters, Rommel's history of Hesse and unpublished work were not checked in full.
