@@ -50,3 +50,4 @@
 - 12 December 2026. Located Buonvisi inventory extracts from Madrid on 28 February and Prague on 6 April. Distinguished the nearby 11 April imperial reply concerning Charles II of England from the target to Charles II of Spain.
 - 12 December 2026. Checked the catalogue year against Eleonora Magdalena's datelines around mid-April in 1679, 1680 and 1681 and the separately dated imperial reply to the English memorial. Prague fits 1680 in this comparison.
 - 12 December 2026. Identified Johann Wilhelm in Eleonora's Flanders rumor and sourced Farnese's subsequent appointment. Tested six related Spanish phrases. The longer matches conflict and the short zero-conflict matches also occur commonly in shuffles.
+- 12 December 2026. Tested the published numerical null instructions for DECODE 423 and 425 and the explicit examples for 443. The sixfold pair survives rule 423. Each other comparison drops one of its members. No null value accepted.

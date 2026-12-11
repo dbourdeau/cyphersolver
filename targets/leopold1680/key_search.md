@@ -699,3 +699,73 @@ line's numeral inventory, also gives 55. This phrase
 was selected from several exploratory trials, and the
 shuffle counts are for that phrase alone. There is no
 basis for entering its proposed letter values in a key.
+
+## Published rules for numerical nulls
+
+Láng et al. reproduce instructions for three numerical keys.
+DECODE 423 (1660–1695) specifies 151–175, numbers in
+300–703 ending in 4 or 9, and numbers in 725–1,253
+ending in 0 or 6. DECODE 425 (1660–1685) specifies
+numbers in 11–1,392 ending in 9 or 0, except 119 and
+120. The later DECODE 443 (1703–1711) supplies ten
+explicit examples across its instructions and worked
+decipherment. Only those ten are tested here.
+[Instructions for 423 and 425](https://uu.diva-portal.org/smash/get/diva2%3A1997149/FULLTEXT01.pdf#page=5)
+· [Instructions and example for 443](https://uu.diva-portal.org/smash/get/diva2%3A1997149/FULLTEXT01.pdf#page=14)
+
+Each rule is applied to the 245 certain groups. Physical
+line breaks and the five doubtful readings still break
+adjacency. Repeat columns give the largest count of
+any sequence of the indicated length.
+
+| Rule | Groups dropped | Distinct values dropped | Pair | Triple | Four |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| None | 0 | 0 | 6 | 2 | 1 |
+| 423 | 3 | 2 | 6 | 2 | 1 |
+| 425 | 58 | 12 | 2 | 1 | 1 |
+| 443 explicit examples | 17 | 5 | 2 | 2 | 1 |
+
+Rule 423 drops two occurrences of 153 and one of 154.
+The sixfold pair 62 39 survives intact. Rules 425 and
+443 each remove a different member of the pair (39
+and 62, respectively). All three leave 52 in place at
+the line 18 occurrence of `59 129 104 52 62 39`.
+These comparisons assign no null values to Leopold's letter.
+
+To reproduce from this directory:
+
+```python
+from collections import Counter
+from itertools import groupby
+
+from check_candidates import read_groups
+
+rules = {
+    "none": lambda n: False,
+    "423": lambda n: (151 <= n <= 175
+                      or (300 <= n <= 703 and n % 10 in (4, 9))
+                      or (725 <= n <= 1253 and n % 10 in (0, 6))),
+    "425": lambda n: (11 <= n <= 1392 and n % 10 in (9, 0)
+                      and n not in (119, 120)),
+    "443": {1, 3, 61, 62, 63, 81, 84, 109, 110, 112}.__contains__,
+}
+for label, is_null in rules.items():
+    dropped = Counter()
+    repeats = {length: Counter() for length in (2, 3, 4)}
+    for _, line in groupby(read_groups(), key=lambda group: group[0]):
+        kept = []
+        for _, _, number, doubtful in line:
+            if doubtful:
+                kept.append(None)
+            elif is_null(number):
+                dropped[number] += 1
+            else:
+                kept.append(number)
+        for length, counts in repeats.items():
+            for start in range(len(kept) - length + 1):
+                window = tuple(kept[start:start + length])
+                if None not in window:
+                    counts[window] += 1
+    print(label, sum(dropped.values()), len(dropped),
+          *(max(counts.values(), default=0) for counts in repeats.values()))
+```
