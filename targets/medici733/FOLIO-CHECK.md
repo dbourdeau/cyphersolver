@@ -77,3 +77,21 @@ Run `python inspect_signs.py /path/to/scans arches.png v14.1 r16.28 r13.11 v5.18
 to view the foreground and aligned reverse together.
 The latest ledger now covers **818 of 1,108** positions
 in **93** full-form families.
+
+### Two more peaked signs on the recto
+
+At **r10.10** and **r11.17** the pointed outline rises
+above a horizontal, as in **r13.11**. On r10.10 the
+small loop under the horizontal is darker on the
+registered reverse. At r11.17 the small strokes above
+the sign align with the neighboring group to its left,
+and there is no distinct detached mark over the peak.
+The two recto positions join the unmarked triangle
+family. The apparent triangle in the same area as
+**r5.11** belongs to the reverse, where the peak of
+**v5.18** is clear. The dark crossing at v6.21 remains
+unresolved.
+
+Run `python inspect_signs.py /path/to/scans arches.png --context r10.10 r11.17 r13.11 r5.11 v5.18 v6.21`.
+After these checks the latest ledger covers **820 of
+1,108** positions in **93** full-form families.
