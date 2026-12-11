@@ -269,3 +269,7 @@ The signed December follow-up 24880 names the same envoy as 24874. In the cipher
 `translation_24876.md`, `key.tsv`, `key_frozen.tsv`, `heldout_24873_2_*.txt`, `scripts/decrypt.py`,
 `scripts/reading.py`, `scripts/check_marks.py`, `scripts/signs.py`, `VERIFY.md`. The scripts use the standard library
 only. Scans and the thesis are not in git.
+
+## Direct address and the word for “requires” in 24876, 11 December 2026
+
+In the report about the duke of Bavaria wanting peace, Boccamaggiore asks Piccolomini to consider what advantage that would give them. The clear initials after *puol* in cipher line 8 match the address in the ordinary opening of the same page. In the preceding report about the Bavarian court, the cipher gives *inporta*. The companion letter also uses *n* before *p*, in *inconparabile*. The [new sign table](second-reading/frame-24876.tsv) places the 47 cipher words on all ten physical lines. Nine words require a repair. See the [reading, comparison coordinates and source photograph](second-reading/24876.md#who-is-asked-to-consider-the-advantage-of-peace).
