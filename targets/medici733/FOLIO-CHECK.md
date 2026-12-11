@@ -1407,3 +1407,31 @@ for width in range(2, 9):
 print("Adjacent", [(a[2], b[2]) for a, b in pairwise(rows)
                    if a[0] == b[0] and a[5] in cups and b[5] in cups])
 ~~~
+
+### Two gaps in the apparent line 3 and line 12 repeat
+
+At r12.16–20 and r3.11–15, the three classified signs
+match. Filling both gaps from line 3 would predict a
+cup with ticks below at r12.17 and a right-projecting
+arm with dots below at r12.18. The manuscript gives
+two dark dots **above** r12.17, with the top of a
+corner-like stroke beneath. Dark reverse writing crosses
+the lower part of both gaps. At r12.18 it obscures the
+parts needed to check for the arm and its detached dots.
+The ring immediately to the right is separately recorded
+at r12.19. Leave both gaps unassigned. In particular,
+the position of the dots at r12.17 argues against
+restoring the five-sign repeat from line 3.
+
+~~~sh
+python inspect_signs.py SCANS line12-gaps.png --context \
+    r12.16 r12.17 r12.18 r12.19 r12.20 r3.11 r3.12 r3.13 r3.14 r3.15
+~~~
+
+~~~python
+from last_line import transcription
+
+families = {r[2]: r[5] for r in transcription()}
+for line, start in (("r12", 16), ("r3", 11)):
+    print([families[f"{line}.{i}"] for i in range(start, start + 5)])
+~~~
