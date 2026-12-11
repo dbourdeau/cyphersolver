@@ -6199,3 +6199,38 @@ for first in range(1, len(mask) - 1):
         splits.append((cost, 426 + first, 425 + end))
 print(face, sorted(splits)[:6])
 ~~~
+
+### Allowing the capacity number and unit boundaries to move
+
+On the masks at 177–201 trained separately by face, split the
+clause into *un barco de*, a number, and *toneladas*. Try every
+pair of boundaries, first on the full span and then with each
+one of its 25 signs omitted in turn. On both faces the full
+span puts the number uniquely at 186–192, for either *quinze*
+or *veinte*, at costs two and three respectively. The best
+single omission in all four comparisons is uniquely 191, and
+the endpoints of the number remain 186 and 192. The resulting
+costs are one for *quinze* and two for *veinte*. The test
+penalizes shifting letters into the adjacent phrases and leaves
+open how the mark at 191 should be transcribed.
+
+Using each face's full capacity mask from the preceding
+documentary wording comparison, the ranking is reproduced by
+
+~~~python
+for number in ("quinze", "veinte"):
+    results = []
+    for omitted in (None, *range(177, 202)):
+        positions = [i for i in range(177, 202) if i != omitted]
+        sample = "".join(mask[i - 177] for i in positions)
+        for left in range(1, len(sample) - 1):
+            for right in range(left + 1, len(sample)):
+                cost = (distance(sample[:left], "unbarcode")
+                        + distance(sample[left:right], normalize(number))
+                        + distance(sample[right:], "toneladas"))
+                results.append((cost, omitted, positions[left], positions[right - 1]))
+    for drop in (False, True):
+        eligible = [row for row in results if (row[1] is not None) == drop]
+        best = min(row[0] for row in eligible)
+        print(face, number, drop, [row for row in eligible if row[0] == best])
+~~~

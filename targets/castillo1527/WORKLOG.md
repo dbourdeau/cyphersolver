@@ -172,3 +172,5 @@
 - 2026-12-12 — Withheld each outside word type on both faces for the five town-noun phrases. Unos pueblos remained uniquely closest in all 57 trials.
 
 - 2026-12-12 — Varied both boundaries around the first town noun while retaining the neighboring phrases. Both faces rank 431–437 uniquely first.
+
+- 2026-12-12 — Varied both capacity boundaries and every single omission on each face. The optimum for fifteen and twenty retains the same endpoints and uniquely omits 191.
