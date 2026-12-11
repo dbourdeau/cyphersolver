@@ -180,3 +180,5 @@
 - 2026-12-12 — Withheld every set of up to three accepted word types per face. The price stays exact at 520 and leads 530 by at least two edits.
 
 - 2026-12-12 — Withheld every pair and triple of accepted word types from each reduced date mask. March 5 remains exact throughout, with ties only on the verso.
+
+- 2026-12-12 — Tested all landing-date boundaries and individual position masks. On the verso, weakening circM at 70 alone admits the January alternative.

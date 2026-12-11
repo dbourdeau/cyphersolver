@@ -6333,3 +6333,45 @@ for size in (1, 2, 3):
         margins[min(scores[1:]) - scores[0]] += 1
     print(face, size, margins)
 ~~~
+
+### Landing-date boundaries and the verso January alternative
+
+On each reduced date mask, split positions 60–73 into four
+nonempty spans in every possible way. Compare each span
+separately to *en*, *cinco*, *de* and *março*. The unique
+zero-edit split on both faces starts the day at 62, *de*
+at 67 and the month at 69. The closest displaced boundary
+costs two edits.
+
+In the full-window calendar comparison, mask each written
+position in turn without shortening the clause. The recto
+retains 5 March uniquely in every trial. On the verso,
+masking position **70** alone introduces a tie with
+**5 January**. Position 70 is `circM`, read as **a**
+from *allí* at 179v.01.14 and *a* at 179v.02.12 and
+179v.12.17. This explains the January tie when *a* and
+*allí* were withheld together. The other single-position
+masks retain the same sole date on the verso. The earlier
+chronological objection to January still applies.
+
+Using the reduced 14-position `mask` and the sailing-window
+date `forms` above:
+
+~~~python
+from itertools import combinations
+
+pieces = tuple(map(normalize, ("en", "cinco", "de", "março")))
+scores = []
+for i, j, k in combinations(range(1, len(mask)), 3):
+    spans = mask[:i], mask[i:j], mask[j:k], mask[k:]
+    scores.append((sum(distance(a, b) for a, b in zip(spans, pieces)), (60+i, 60+j, 60+k)))
+print(sorted(scores)[:2])
+for i in range(len(mask)):
+    weakened = mask[:i] + "?" + mask[i + 1:]
+    exact = [candidate for candidate, spellings in forms.items()
+             if any(len(weakened) == len(spelling)
+                    and all(a in ("?", b) for a, b in zip(weakened, spelling))
+                    for spelling in spellings)]
+    if len(exact) != 1:
+        print(60 + i, exact)
+~~~
