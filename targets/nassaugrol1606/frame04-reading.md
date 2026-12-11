@@ -28,8 +28,13 @@ imply that every word in those areas has been transcribed.
   letter with the two-dot form of the lower grid's └ in C 667
   frame 55. In the native crop (x=1650–1860, y=997–1045),
   the corner has one dark interior projection next to a
-  thicker stretch of the foot. The two points for w cannot
-  be separated reliably. This six-sign run is the one
+  thicker stretch of the foot. At x=1698–1715,
+  y=1010–1025 the projection extends vertically above
+  the foot. The known m in *megen* (x=1474–1487,
+  y=856–875) instead has a compact and isolated point.
+  The elongated trace in *wasser* is compatible with
+  two blurred points but has no clear gap between
+  them. The w therefore remains provisional. This six-sign run is the one
   immediately after *zu*. The five-sign run for probable
   *leibs* is on the following line before *gefahr*.
 - The sign at about (1835,1024) has two descending arches and
