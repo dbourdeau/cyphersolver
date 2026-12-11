@@ -1491,3 +1491,55 @@ for face in ("179r", "179v"):
         w for w in outside if w["from"].startswith(face) and w["to"].startswith(face)
     ])
 ~~~
+
+A shuffled-key control for the same search tried all 1,175
+distinct strings in the date list. For each face, in 200
+seeded trials the test shuffled the known letter assignments
+among sign classes, retaining repeated signs, the set of
+known signs and every unknown position. On either face
+**0 of 200** shuffled keys gave an exact date anywhere.
+The reviewed keys both gave a match at 60. This checks the
+date construction against a random-key baseline. The
+construction and reviewed sign classes were selected with
+the manuscript already in view.
+
+Using `groups` and `outside` from the preceding snippet:
+
+~~~python
+import re
+from calendar import monthrange
+from random import Random
+
+from calendar_check import DAYS, MONTHS
+from capacity_check import normalize, sign_evidence
+
+expressions = {
+    normalize(f"en{day}de{month}".replace(" ", ""))
+    for m, month_forms in enumerate(MONTHS, 1)
+    for day_forms in DAYS[:monthrange(1527, m)[1]]
+    for day in day_forms for month in month_forms
+}
+patterns = [
+    re.compile("".join(f"[{letter}?]" for letter in text))
+    for text in sorted(expressions)
+]
+
+def has_date(values):
+    mapping = dict(zip(labels, values))
+    stream = "".join(mapping.get(g, "?") for g in groups)
+    return any(p.search(stream) for p in patterns)
+
+for face in ("179r", "179v"):
+    evidence = sign_evidence(groups, [
+        w for w in outside if w["from"].startswith(face) and w["to"].startswith(face)
+    ])
+    labels = sorted(g for g, values in evidence.items() if len(values) == 1)
+    values = [next(iter(evidence[g])) for g in labels]
+    rng = Random(4375)
+    hits = 0
+    for _ in range(200):
+        shuffled = values.copy()
+        rng.shuffle(shuffled)
+        hits += has_date(shuffled)
+    print(face, has_date(values), hits)
+~~~
