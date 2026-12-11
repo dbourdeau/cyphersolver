@@ -1150,3 +1150,39 @@ for crib in ("mille ducati", "mille ducati doro", "cardinale sedunense",
         hits += any(len(eq) >= peak and compatible(shuffled, eq) for eq in windows)
     print(crib, len(fits), peak, hits)
 ~~~
+
+### Can Appiano and Fossano share a key?
+
+Test both names at all nonoverlapping starts where each
+individually fits. With the full forms from the preceding
+table, there are 41 placements. Every pair disagrees on
+at least three shared families. The two individually
+strongest starts, v14.16 and v13.12, share four
+families. They disagree on three of them.
+
+Allowing abbreviated given names and treating *de*, *di*
+and the omitted particle as separate trials gives nine
+compatible spelling-and-start combinations. They reduce
+to three pairs of starts.
+
+| Appiano start | Fossano start | Internal repeat equalities, Appiano/Fossano | Shared family agreements |
+| --- | --- | --- | ---: |
+| v13.30 | v15.8 | 1 / 0 | 1 |
+| v14.15 | v13.7 | 0 / 1 | 1 |
+| v14.9 | v15.8 | 0 / 0 | 2 |
+
+The compatible forms all require *Pier Antonio* and a
+shortened form of *Giovanni*. Each pair rests on just
+two equalities across the two windows. This leaves
+individual name placements possible and supplies no
+joint key worth adopting.
+
+To reproduce, use `rows` and `compatible` from the
+preceding recipe. For each crib, emit the start and a
+dictionary from classified family to crib letter if
+`compatible` succeeds. Compare the values for shared
+keys at each pair of nonoverlapping starts. For spelling
+variants, use prefixes `giouanni`, `giouan`, `giouam`
+and `pietro`, `pier`, `piero`, respectively, followed
+by `antonio`, one of `de`, `di` or the empty string,
+then the surname.
