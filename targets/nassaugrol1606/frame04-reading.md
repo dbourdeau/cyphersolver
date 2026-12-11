@@ -514,7 +514,15 @@ the same four outlines in its exposed right strip (x=1860–
 open-right first cell of that group has one visible point,
 consistent with l. The two runs could form one adjective
 modifying *Sachen*. Four cells between *hoch* and *lichen*
-still lack a coherent reading, so the word division
+still lack a coherent reading. With the groups joined,
+the lower grid gives `hoch{fpz}{eoy}{is}{blv}liche{dnx}`.
+The proposed spelling *hochzeitlichen* fits every
+position except the eighth, which would need t.
+In both exposures (frame 4 x=1866–1961, y=863–898;
+frame 3 x=1857–1960, y=858–900), that last cell has a
+thick lower return. The transcription therefore keeps
+the bracket and does not substitute the top-left
+corner required by the candidate. The word division
 across the line break remains provisional.
 
 The end of the *Sachen halben* line supplies further clear
