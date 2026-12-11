@@ -31,7 +31,28 @@ replace 24874 with each other inventory number.
 ```sh
 curl -fsSG https://kramerius5.nkp.cz/search/api/v5.0/search \
   --data-urlencode 'q=root_pid:"uuid:d002fa10-7f50-11ec-b436-5ef3fc9bb22f" AND text:24874' \
-  --data-urlencode 'fl=PID,dc.title'
+  --data-urlencode 'fl=PID,dc.title' \
+  --data-urlencode 'wt=json'
+```
+
+On p. 295, a proximity query with Solr phrase slop 150
+matches **24876** with **923** and **Schrobenhausen**,
+while the comparisons with **920** and **Lamerdingen**
+return no match. The same window around **24873** matches
+both sets, so that is a weaker proximity control. This
+adds support for 24876 as no. 923 beyond sharing a page
+with the entry. Phrase slop measures indexed token positions
+and does not establish paragraph boundaries. The same index
+returns no page for the adjacent shelfmarks 24875, 24877 or
+24878, so the empty result for 24874 cannot establish
+that the calendar omitted it.
+
+To reproduce the 24876 check, use this value for `q`
+in the command above. Substitute `Schrobenhausen`, `920`
+or `Lamerdingen` for `923` to compare.
+
+```text
+PID:"uuid:f6dba45a-6546-4322-bcf0-6a6a641591ce" AND text:"24876 923"~150
 ```
 
 ## Reading the cipher
