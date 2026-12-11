@@ -176,6 +176,10 @@ and 166. Images kept in the session's scratch space, not committed (Source galli
   of our own: the reading of f. 209v is **probable** as a whole, no sure word is added, and the read share and class do not change.
   A checked sign-by-sign transcription in our labels is still owed (Remaining gaps).
 
+## The middle of the signed letter (11 Dec 2026)
+
+The [remaining lines of ff. 160v and 161r](middle-leaves.md) name Gouvernet, Councillor Marquet, Captain Hercule, Marseille and Toulon. Laficte wrote from Carmagnola three days before this letter. His name is a probable reading on f. 161r. Every physical cipher line of the signed letter (ff. 160r–161v) now has a public transcription, in the published blocks and these additions. Earlier measured passages still have glossed positions masked, and there are conjectures in all four pages. The earlier addressed piece on ff. 158–159 remains partial.
+
 ## Espiart, Servain and Chastillon (11 Dec 2026)
 
 The [eighteen cipher lines on f. 160r](f160r/README.md) name Espiart, Plesis, Servain, Chastillon and Montpellier. Duplessis’s report to the king of Navarre on 20 February 1584 independently describes the Espiard affair. Code 14 fits *fait* in the Montpellier phrase here and in two clauses on f. 209r in the other hand. The letter’s 16 March 1584 dateline is confirmed by comparison to Hautefort’s 7 March letter and the receiving clerk’s docket.
@@ -185,6 +189,8 @@ The [eighteen cipher lines on f. 160r](f160r/README.md) name Espiart, Plesis, Se
 The eleven cipher lines on f. 161v ask for the return of Huguenot artillery if the deadline for handing back the fortified towns is extended. The recto names Saluces and probably Carmagnola. The [edition](f161v/README.md) includes the French and English, the complete sign transcription of this passage, a replay of the first-hand key and the evidence for distinguishing the two letters.
 
 ## Transcription doubts
+
+- f. 160v ll. 16–23 and f. 161r ll. 15–26: the [middle-leaf edition](middle-leaves.md#key-evidence-and-remaining-doubts) records the repeated m-shaped value, the star as distinct from a cancellation, code 18, the first-hand lozenge and the uncertain penultimate sign of Laficte’s surname. Each was checked in the image against independent sign passes and the key.
 
 - f. 160r: s/m (multiple lines), surplus d after *roi* (l. 4), [14] (l. 8), a stamp over the opening of l. 10, *n’esoit* across ll. 12–13, and *sebaouir* (l. 14) were compared with the images, frozen key and separate transcription passes. See [all retained uncertainties](f160r/README.md#difficult-readings).
 
@@ -198,7 +204,7 @@ Listed at integration (27 Nov 2026) from the contributor's transcription headers
 
 ## Remaining gaps
 
-- ff. 158v-161v of the first hand, beyond the measured lines (f. 158r ll. 21-24, f. 160v l. 16-end, f. 161r l. 15-end except selected closing phrases) - blocker: not-attempted; untranscribed or transcribed once, workable with the present key
+- ff. 158v-161v of the first hand, beyond the measured lines (f. 158r ll. 21-24 and f. 158v) - blocker: not-attempted; untranscribed or transcribed once, workable with the present key
 - ff. 207r-209r of the second hand beyond f. 207v ll. 1-11 - blocker: not-attempted; ff. 207r and 208r now have two transcriptions (Claude Fable 5.2 for Brice Dudout; Larry Beck with ChatGPT, PR #1015), f. 207v ll. 12-25 one (Beck), ff. 208v and 209r one (Fable); neither key is frozen and tested on these pages beyond f. 207v ll. 1-11, so a checked transcription and reading are workable
 - f. 209v, nine cipher lines (view 218 left), the end of the letter - blocker: not-attempted; a transcription and reading are reported in issue #1162, in the contributor's own sign labels with no mapping to ours and no key table; checked line by line on the image on 3 Dec 2026 (section "Addresses and f. 209v on the images": fits, reading probable, l. 2 "à mon advis" open); a sign-by-sign transcription in our labels with the present key is workable from the Gallica image
 - ff. 158–161: f. 160r mentions another enclosed cipher and f. 161v has its own subscription. The identity of the enclosed piece is still open. See [the facing address and salutation](f161v/README.md#the-preceding-page-and-the-date).
