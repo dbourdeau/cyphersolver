@@ -4296,3 +4296,31 @@ collation with the Sevilla leaf.
 [PARES, item inventory](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/121902)
 · [Somoza, memorial opening](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2068.pdf#page=1)
 · [Bruselas volume bibliography, FEB 2021 L](https://ungl.or.cr/images/centro_de_informacion/libro_500_years_villa_brusela_ungl.pdf#page=143)
+
+### 12 December 2026 — Castillo's own uses of que lo and que los
+
+The 26 May letter uses *que los governase* in the same
+account of Salcedo's arrival. The 1 July letter uses
+*personas que lo an visto* in its report of Pedrarias's
+conduct. The 20 May letter also has *que lo mas çerca*,
+where the visible *lo* begins a different construction.
+These examples show that the terminal letters in the
+cipher can begin several constructions in Castillo's
+own prose. None supplies a continuation of the account
+of Hernández's death.
+[26 May, PDF p. 1](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2047.pdf#page=1)
+· [1 July, PDF p. 2](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2054.pdf#page=2)
+· [20 May, PDF p. 3](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2046.pdf#page=3)
+
+The native verso shows clear spacing between the last
+crossed 3 and the barred loop. To inspect the end of
+the line and the remaining paper, use the half-open
+crop (520, 716, 1022, 845) on the upright plate. The
+last loop ends around x880, before the right border
+near x1020. Scattered flecks follow it without forming
+a discernible cipher group. The folio has space for
+another sign on the same line. This rules out the
+visible page edge as the immediate cause of the break.
+The encoded letters still read `quelo`. Their grammatical
+continuation and the boundary after **o** remain open.
+[Native plate, PDF p. 34](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=34)

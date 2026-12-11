@@ -148,3 +148,5 @@
 - 2026-12-12 — Located the initial crossed strokes, separate contraction stroke and plural ending of v.6.4 on the native verso. Compared the singular and plural handbook forms and retained the provisional expansion cristianos.
 
 - 2026-12-12 — Checked a published collation of a manuscript from the adjacent Simancas series against its Muñoz and Rich copies. Prioritized the Sevilla memorial leaf for the freight discrepancy and traced a modern citation back to the existing Somoza edition.
+
+- 2026-12-12 — Compared the terminal que lo with Castillo's own lo and los constructions and checked the native verso from the last two signs to the right border. No further group is discernible. The word boundary remains uncertain.
