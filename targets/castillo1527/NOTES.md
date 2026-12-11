@@ -7584,3 +7584,48 @@ run the following within its corpus loop.
             first, second = sorted(scores, key=scores.get, reverse=True)[:2]
             print(corpus, office, omitted, first, second, round(scores[first] - scores[second], 3))
 ~~~
+
+### Predicting con without assuming the landing month
+
+Withhold 37–96, including the arrival, landing date
+and hardship clause. Each face independently gives
+`?onharto` at 74–81. Scoring all letters at the gap
+with no left context puts **c** first in both Spanish
+models. It leads the former **t** assignment by
+6.405 and 5.187 log-score units, respectively.
+
+Conditioning instead on March's proposed `arco`
+ending changes the unrestricted model leaders to
+**r** and **m**. The **c** still scores above **t**
+in both models, as it also does when the left context
+is *enero*, *abril* or *mayo*. These are tests of the
+connector conditional on a month. The context on the
+right supports *con* without choosing the month or
+assigning the singleton by shape.
+
+~~~sh
+python - "$sample/corrected.txt" <<'PY'
+import sys
+from pathlib import Path
+
+from capacity_check import pattern_at, sign_evidence
+from freight_check import lm, rank_gap
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+outside = [w for w in rows("word_alignment.tsv")
+           if int(w["last"]) < 37 or int(w["first"]) > 96]
+for face in ("179r", "179v"):
+    source = [w for w in outside if w["from"].startswith(face) and w["to"].startswith(face)]
+    mask, _ = pattern_at(signs, sign_evidence(signs, source), 74, 81)
+    assert mask == "?onharto"
+regional = lm.norm(Path(sys.argv[1]).read_text(encoding="utf-8"), "early", False)
+for corpus in ("Golden Age", "regional"):
+    models = {n: (lm.load("es-golden-age-nospace", order=n) if corpus == "Golden Age"
+                  else lm.DenseLM.build(regional, n, lm.alphabet("early", False)))
+              for n in range(1, 6)}
+    for left in ("", "arco", "nero", "bril", "ayo"):
+        rank, scores = rank_gap(left + "_onharto", models)
+        print(corpus, left, rank[0], round(scores["c"] - scores["t"], 3))
+PY
+~~~
