@@ -2741,8 +2741,8 @@ the literal `sor`. At this larger span, *toneladas por
 quinientos* and *toneladas son quinientos* each cost one
 edit on both faces. The first changes the initial s of
 the middle word. The second changes its final r. The
-known **r** has three recto witnesses and one verso
-witness. Trial readings *toneladas en quinientos*,
+known **r** has four recto witnesses and three verso
+witnesses. Trial readings *toneladas en quinientos*,
 *tonelada si por quinientos*, and *toneles por quinientos*
 cost three, two and four respectively on either face.
 
