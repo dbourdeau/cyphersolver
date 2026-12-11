@@ -189,6 +189,34 @@
    ],
    "what": "Issue #1162 checked on the BnF IIIF images (openapi.bnf.fr, full resolution; fr. 15568 views 218-219, fr. 15567 views 165-166) by one AI reader (Claude, AI agent, for Daniel Bourdeau). The f. 210v address (view 219 left) is clear: 'A Monsieur. / Monsieur de Villeroy Con[seill]er du Roy / en son Conseil d'Estat et premier / Secret[ai]re de ses comandements', as the issue reads it; f. 159v of fr. 15567 (view 166 left, the address leaf of ff. 158-159) carries the same address to Villeroy. Decision by Daniel Bourdeau, 3 Dec 2026: recipient corrected to Villeroy for both letters (target, profile routes, catalogue 2839 and 2841). f. 209v: nine cipher lines; checked line by line against the issue's key output with SIGN-MAP values: sign for letter on ll. 1, 4, 5, within a sign or two on ll. 2, 6-9, l. 3 not compared; code 20 seen four times (ll. 1, 2, 8, 9) and 13 at the end of l. 4; the issue's marked emendations ([?mais], ss[t]re, [DEL]) are real on the image; in l. 2 'nous' is the code 20 on the image, not an insertion (correction to our review of 2 Dec); 'eson' read 'à mon' stays an emendation (S as G, ∂ as m). Reading of f. 209v probable, no sure word, read share and class unchanged. f. 160r opens with its own clear salutation, so ff. 158-161 may be two letters (open).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "PR #1831 (minimumnz with OpenAI Codex): sign transcriptions of all six pages of fr. 15568 ff. 207r-209v (136 lines), decodes with the unchanged key_hand2.json, page readings and a continuous French and English edition joined at five overlap words. Joined text: 896 unmarked, 70 conjectural, 6 gaps of 972 minimum positions (0.922); pages 207r 183/202, 207v 148/165, 208r 177/191, 208v 166/184, 209r 166/172, 209v 60/63. Corrects Beck's draft (rr for the looped lambda, pourroit, mais) and re-edits impossiblebearclaw's f. 209v.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "control",
+   "technique": [
+    "repeat/pattern analysis"
+   ],
+   "what": "PR #1831: sign-value controls for the second hand: censuses of the looped lambda (rr), the flat X (p) and the hooked c/cc on ff. 207r-209v against the frozen decode and the image; these and the bowl f and forked t/tt are recorded in NOTES Transcription doubts.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "PR review of #1831: all six replays (f209v/replay.py --folio) reproduce each committed decryption.tsv; join_reading.py fr and en reproduce the joined files; recounts match the PR exactly; lm.best_language puts fr-1600-letters first (-1.598); f. 209v ll. 4, 5, 9 checked sign by sign on view 218 left.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -347,9 +375,11 @@
     "read_share": 0.922,
     "reading_review": {
      "grade": "B",
-     "by": "Independent OpenAI Codex reviewer",
+     "by": "PR review of #1831 (AI agent, for the maintainers); not a person",
      "date": "2026-12-11",
-     "note": "All five overlaps occur once and in sequence: l’ébat, [?entendre], avés, ci-devant and plus. The corrected punctuation at avés entendus d’iceluy joins the participle and the following finite verb. The English distinguishes Lesdiguières deciding from Alexandre continuing his offer, and sets the writer’s personal inference apart from Calignon’s report. One subject, company possession and personal names stay unstated where the French is implicit. The six gaps count one minimum position each; these include the clear phrase on 207v within an undeciphered interruption and the unidentified groups after particulièrement on 208v. Exclude cancelled material and the documentary apparatus. No assumption about how long the opaque groups are or which are nulls is necessary for this count. The 50,000 écus and the offered command are statements in the letter, independently unverified as actual events."
+     "reader_kind": "model",
+     "independent": true,
+     "note": "All six replays with the unchanged key_hand2.json reproduce their decryption.tsv; join_reading.py reproduces the joined French and English. Recount: 896 unmarked, 70 conjectural, 6 gaps of 972 minimum positions (0.922). French narrative (fr-1600-letters first) across the five page joins; f. 209v ll. 4, 5, 9 checked sign by sign on view 218. Per page: 207r 183/202, 207v 148/165, 208r 177/191, 208v 166/184, 209r 166/172, 209v 60/63. B, read in part: gaps at f. 207r (4), the f. 207v interruption and f. 208v l. 24; codes 13, 14, 15, 16, 32, 33 and the rr/c/p/t sign values are proposals; the earlier blind test covered f. 207v ll. 1-11 only."
     }
    },
    {
@@ -369,9 +399,11 @@
     "read_share": 0.906,
     "reading_review": {
      "grade": "B",
-     "by": "OpenAI Codex, independent reading reviewer",
+     "by": "PR review of #1831 (AI agent, for the maintainers); not a person",
      "date": "2026-12-11",
-     "note": "I checked the French against the sign and mechanical rows and the manuscript on BnF Français 15568 f. 207r, view 215 right, and checked the closing word against the f. 207v opening. The English conveys the two reports: the money and jewels carried on the German journey, and Calignon’s account of how Lesdiguières arranged to meet Alexandre. The corrected D 8 sequence in autrement is visible; a different, blotted glyph still interrupts nom. The unassigned sign following gentil, orthographic normalizations in seigneur and autres, opening symbols, two name-like groups, and subject or auxiliary before portées limit precision. The cash amount cinquante mil is alphabetic and the coin unit is qualified. The Bremen custody receipt establishes a jewel deposit; neither that witness nor the independent place-name attestations verify the cash sum or the reported meeting. The recto and verso jointly give ébat. I count 182/201 French word positions unmarked (90.5%). This count includes the clear salutation and one position for each of four gaps as a minimum, and counts ébat once; fifteen further positions are marked as conjectural. Grade B, read in part. Independent AI reading review. The further comparison with the plural pronoun on f. 208r.12 supports conjectural qu’ilz followed by a separate y on line 5. Revised minimum count 183/202 (90.6%), with fifteen conjectures and four gaps. Grade B."
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Page of the continuous edition (whole-letter entry, read in part, 0.922). Replay with the unchanged key_hand2.json reproduces f207r/decryption.tsv; 183 of 202 French words unmarked in the recount. Gaps at four places on the page. B: graded with the whole letter; codes and the rr/c/p/t sign values are proposals."
     }
    },
    {
@@ -391,9 +423,11 @@
     "read_share": 0.897,
     "reading_review": {
      "grade": "B",
-     "by": "Independent OpenAI Codex reviewer",
+     "by": "PR review of #1831 (AI agent, for the maintainers); not a person",
      "date": "2026-12-11",
-     "note": "The English follows the meeting, stay and offer of service. The encrypted devers Monsieur de leads into the three legible words Je vous diray and exceptional signs of unknown extent and function. The nine sign groups after particulièrement elsewhere are structurally different. The distinctive hooked double-shaft at 207v.6.3 also follows Monsieur de on 207r.13, but its value remains open. The comparison behind esquartés, the dotted or crossed form before -ux in eux, the initial of Alexandre, the medial sign of préfaces and the two uses of 15 on l.10 are marked. The last entendre has a clipped sign at the gutter and depends on tendre on the next recto. The full-page count includes both boundary words once, excluding the three clear words quoted in the apparatus."
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Page of the continuous edition (whole-letter entry, read in part, 0.922). Replay with the unchanged key_hand2.json reproduces f207v/decryption.tsv; 148 of 165 French words unmarked in the recount. The interruption after devers Monsieur de (exceptional signs of unknown extent) is open. B: graded with the whole letter; codes and the rr/c/p/t sign values are proposals."
     }
    },
    {
@@ -413,9 +447,11 @@
     "read_share": 0.927,
     "reading_review": {
      "grade": "B",
-     "by": "Independent OpenAI Codex reviewer",
+     "by": "PR review of #1831 (AI agent, for the maintainers); not a person",
      "date": "2026-12-11",
-     "note": "I checked the French and English as sentences against all 26 lines of the right-hand leaf in BnF Français 15568, view 216, its frozen decode and adjacent page joins. Minimum 177/191 French word positions (92.7%) are unmarked. The first and last words count once. Que lhors preserves every letter in quelhors, and contemporary Dauphinois correspondence independently attests that spacing. The corrected English distinguishes Navarre’s conditional participation from the request that Lesdiguières decide for himself. Calignon relates that Lesdiguières sent immediate word; the clause about hearing Beauregard shortly afterwards follows. The company possessive remains his, and mareschal de sa compaignie does not supply des logis. The three small descending signs support a plural ending at 208r.12 and 207r.5,24, without fixing its precise spelling. The blot in estoient, the damaged negative, the edited personaige and the seven occurrences of 15 remain marked, together with the cross-folio entendre and other conjectures. Historical testimony supports Beauregard’s diplomatic contacts and his visit to Navarre, without separately verifying his past company office."
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Page of the continuous edition (whole-letter entry, read in part, 0.922). Replay with the unchanged key_hand2.json reproduces f208r/decryption.tsv; 177 of 191 French words unmarked in the recount. B: graded with the whole letter; codes and the rr/c/p/t sign values are proposals."
     }
    },
    {
@@ -435,9 +471,11 @@
     "read_share": 0.902,
     "reading_review": {
      "grade": "B",
-     "by": "OpenAI Codex, independent reading reviewer",
+     "by": "PR review of #1831 (AI agent, for the maintainers); not a person",
      "date": "2026-12-11",
-     "note": "Independent reading review of a supplied bilingual edition. All 25 lines compared with the left half of the scan. The supplied sign rows were available during the review. The narrative, speakers as reported, and sequence of actions read coherently. The name or meaning of the meeting place, the exact form of several words, and one internal passage remain uncertain. The English preserves the uncertainty. I count 166 of 183 printed French words unmarked, including the two words that cross folio boundaries. Including one minimum unread position for the unresolved stretch gives at most 166/184 (90.2%). The percentage is lower if the stretch stands for more than one French word. Its true extent is unknown. The fork and reversing S-shaped tail of 208v.18.23 match 209r.18.5. The two groups read a[fork]endu and raba[fork]e. Atendu after advis and rabate before rien give mutually supporting t readings. The exact plaintext spelling remains editorial. The contrasting long-bowled signs under f in feniere, fere and fort have a different tail. The English preserves the distinction between people reported to be involved and evidence that they participated. Subsequent cross-folio comparison of seven looped lambdas gives rr. Line 2 now reads pourroit."
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Page of the continuous edition (whole-letter entry, read in part, 0.922). Replay with the unchanged key_hand2.json reproduces f208v/decryption.tsv; 166 of 184 French words unmarked in the recount. The nine sign groups at l. 24 are open. B: graded with the whole letter; codes and the rr/c/p/t sign values are proposals."
     }
    },
    {
@@ -453,13 +491,15 @@
     "translation": "f209r/reading_en.txt",
     "summary": "Calignon volunteered his account. Hautefort fears that the prince still expects to profit from the ruin of France, sustained by his prospect of marriage to a Spanish infanta.",
     "language": "fr",
-    "state": "read",
+    "state": "read in part",
     "read_share": 0.965,
     "reading_review": {
-     "grade": "A",
-     "by": "OpenAI Codex, independent reading reviewer",
+     "grade": "B",
+     "by": "PR review of #1831 (AI agent, for the maintainers); not a person",
      "date": "2026-12-11",
-     "note": "Independent AI review of the supplied French, English, sign transcription and unedited key output, against the entire right-hand page of view 217. The forked sign was also read independently before this edition was supplied. All five paragraphs sustain continuous French sense. The English preserves the distinction between what Calignon volunteered, what the writer inferred, and what he hoped or feared the prince would do. The single unresolved noun leaves the close of one clause incomplete. Of 172 positions, 165 are unmarked, six are conjectural and one noun on line 24 remains unread. The four hooked signs support the words occasion, s’accroistre, accompaigné and accorda, but do not determine whether this sign encodes single c or double cc. The X-flat in aprendre is supported by comparison to ordinary u/v and the proposed p in capitaine and apoincter. Follow-up independent audit of the revised edition: All 25 lines of f. 209r, including the two boundary words counted once each; initial ellipsis is punctuation. Both former reconstructions now read well: pourrois on l. 3 and de cest erreur on l. 24, with e+t at the break into l. 25. The seven closed-loop signs and the especially discriminating guerre(s), s’arresta and erreur support rr independently of the conditional verb spelling. A double-r value is a proposed contextual value of Lv. The six marked readings are aprendre, qui, dict, volonté, Toutesfois and il. The English carries the report and distinctions of agency."
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Page of the continuous edition (whole-letter entry, read in part, 0.922). Replay with the unchanged key_hand2.json reproduces f209r/decryption.tsv; 166 of 172 French words unmarked in the recount. Labelled read in part, not read: one page of a letter read in part, with proposed code values; the author's A grade was self-review. B: graded with the whole letter; codes and the rr/c/p/t sign values are proposals."
     }
    },
    {
@@ -475,18 +515,21 @@
     "translation": "f209v/reading_en.txt",
     "summary": "The writer hopes a young prince will act more prudently. Someone could profit by his ruin to France’s detriment.",
     "language": "fr",
-    "state": "read",
+    "state": "read in part",
     "read_share": 0.952,
     "reading_review": {
-     "grade": "A",
-     "by": "OpenAI Codex, independent reading reviewer",
+     "grade": "B",
+     "by": "PR review of #1831 (AI agent, for the maintainers); not a person",
      "date": "2026-12-11",
-     "note": "I compared all nine lines against Français 15568 f. 209v (Gallica view 218, left), Brice Dudout’s frozen second-hand key and the earlier reading by impossiblebearclaw in issue #1162. The preceding recto supplies pl- for plus and the young prince as the antecedent. The French and English convey the continuous argument for retaining his friendship and position because someone could profit from his ruin. The hooked lambda in line 7 gives pouvoit, with two same-letter comparanda, and avoids the conjectural pourroit in #1162. The two gamma-shaped signs fit mon and seulement; same-letter forms in menda and acompaigne provide further support. K in the second estre is the knotted t sign, distinct from the preceding double-shaft s. The pair 32 = mais suits the non seulement … aussi construction and two other occurrences on ff. 208r–v. Code 13 = bonne remains a single-context suggestion. Three words (à, bonne, mais) are marked in both languages. I count 60 of 63 word positions unmarked (95.2%), counting the joined plus once; the sense of the three conjectural words remains more recoverable than their exact cipher values. Grade A for the fluency and coherence of this leaf. The wider letter remains read in part. Independent AI reading review. Subsequent independent cross-folio audit corrects the earlier reviewer’s interpretation of the lambda: two forms of guerre, s’arresta and erreur give rr, restoring the conditional pourroit in #1162. The leaf count remains 60/63."
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Page of the continuous edition (whole-letter entry, read in part, 0.922). Replay with the unchanged key_hand2.json reproduces f209v/decryption.tsv; 60 of 63 French words unmarked in the recount. Labelled read in part, not read: the closing page of a letter read in part; code 13 and the sign after avons are open; ll. 4, 5, 9 checked on view 218; the author's A grade was self-review. B: graded with the whole letter; codes and the rr/c/p/t sign values are proposals."
     }
    },
    {
     "doc": "fr15568-f207-209",
     "label": "fr. 15568 f. 207v ll. 1-11, 1584 (second hand)",
+    "note": "Superseded as the reading of f. 207v by the all-25-lines f207v entry and the continuous edition (PR #1831); kept as the November blind-test record.",
     "transcription": [
      "f207v/read1.txt",
      "f207v/read2.txt"
@@ -549,8 +592,9 @@
    },
    {
     "who": "minimumnz",
-    "role": "transcription",
+    "role": "solution",
     "date": "2026-12-11",
+    "covers": "fr. 15568 ff. 207r–209v, continuous edition",
     "source": "f209v/README.md",
     "note": "With OpenAI Codex, reconciled f. 209v transcription and bilingual edition, checking the earlier reading of impossiblebearclaw. Comparisons for gamma, K, Lv, 32 and the identification of Alexandre. Also collated ff. 208v and 209r and compared the hooked c/cc and proposed p with earlier leaves. Collated the opening recto, identified Romolon with modern Remollon and joined the last word ébat across ff. 207r–v. Collated f. 207v ll. 12–25 and checked the rr sign across the letter, confirming impossiblebearclaw’s closing conditional. New edition of f. 208r with comparison of three possible plural endings and the identification of Captain Beauregard. Extended f. 207v through the clear interruption and joined all six folio editions with a separate full-letter review."
    },
@@ -567,6 +611,14 @@
     "note": "issue #1162: transcription and reading of f. 209v and the address to Villeroy on f. 210v; the address confirmed on the image 3 Dec 2026 and the recipient corrected on it; the f. 209v reading fits the image line by line (probable); no credit line given, account name used",
     "date": "2026-12-02",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1162"
+   },
+   {
+    "who": "impossiblebearclaw",
+    "role": "prior solution",
+    "covers": "f. 209v",
+    "date": "2026-12-02",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1162",
+    "note": "first transcription and reading of the nine closing lines; checked and re-edited in PR #1831"
    }
   ]
  }
