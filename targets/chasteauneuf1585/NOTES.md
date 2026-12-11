@@ -400,3 +400,34 @@ for line 1, (10, 76)–(159, 135) for the start of
 line 2, and (636, 16)–(691, 71) for the **a** control.
 [BnF detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/4743,864,2865,723/max/0/default.jpg)
 · [Published alphabet](https://cryptiana.web.fc2.com/code/henryiii_Chasteauneuf.png)
+
+## Donner, donnent and the three nine-like forms
+
+The current reading of the slip has *ne luy en donnent
+occasion* and later *veullent donner*. The November
+alignment describes the first as *donner* on the slip
+while already obtaining `donnent` from the signs.
+The current slip and the cipher agree on the distinction.
+
+Compare line 4 positions 3–8 with line 5 positions
+6–10. The double **n** in each is marked by paired
+ticks, on different bases. The first word ends with
+a square **n** and angular **t**. The second ends
+with a long crossed diagonal **r**. They are visibly
+different endings.
+
+The two initial **d** signs share an elongated,
+looping tail to the left. This contrasts with the
+downward stem of position 5.1, read as **u** in
+*veullent*. The November export labels all three
+`9-tail`. The two **d** positions are closer
+matches to one another than either is to the
+**u** position. The published alphabet has a
+tailed **u** form but leaves these two particular
+**d** assignments to the local comparison.
+
+Use (9, 158)–(471, 289) in the 1432 × 361 detail
+to compare all three positions and both endings.
+[BnF detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/4743,864,2865,723/max/0/default.jpg)
+· [Slip transcription](slip_fr.txt)
+· [November alignment](../../research/dudout_2026-11-17_chasteauneuf2842/ALIGNMENT.md)
