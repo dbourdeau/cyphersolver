@@ -6443,3 +6443,28 @@ a fiscal document to Ruano, three years after the
 powers. It gives no evidence of delivery of the earlier
 books or payment for the crossing.
 [Ruano's receipt, PDF p. 193](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=193)
+
+### A separate book transfer and a nearby sum in the audit
+
+The defense in the accounts case says that Cereceda
+delivered the royal treasury books and accounts he held in
+Nicaragua to the incoming accountant **Juan de Ampudia**
+after Pedrarias took office there. It cites a receipt or
+testimony of delivery and says that the new officers used
+those books to send a list of debts back to Honduras for
+collection. This is a separate transfer from the planned
+recovery of the Trujillo books from de la Torre.
+[Accounts case, ff. 88–88v, PDF p. 167](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=167)
+
+A **16 August 1533** payment order addressed to Ruano
+also records that Saldaña had authorized **527 gold pesos**
+toward Salcedo's salary. The named payee and salary claim
+distinguish it from Castillo's crossing. Its wording
+*quinientos e veynte e syete pesos de buen oro* supplies
+a local compound numeral control. In the shorter shared
+formula *quinientos e veynte e syete pesos de oro*, the
+six extra letters of *e syete* cost six edits on both
+outside-trained masks at 205–231. The corresponding
+costs for 520 and 530 are zero and three. The order
+provides no new evidence of the amount paid for passage.
+[Payment order, ff. 104v–105, PDF pp. 174–175](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=174)
