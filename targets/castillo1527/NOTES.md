@@ -809,3 +809,38 @@ The two spellings make different predictions. *Flete* skips r.9.2. *Fleyte* or *
 With only `le / ?e?asta` supplied, *i* and *y* together take 1.79% of the Golden Age model's probability for the retained letter and 0.25% of the regional model's. At r.6.14 both models prefer *s* if a letter is required, giving the plural *navíos* before the singular verb *quisiese*. Neither model's training corpus contains the singular spelling *fleyte* or *fleite* as a whole word. The dated examples of *fleyte* cited above are therefore particularly important. The ratios above compare any retained letter with none. The letters the models prefer there (*s*, *q*, *n*, *z*) make no freight spelling. Against no letter, *i* or *y* scores 0.061, 0.050, 0.144 and 0.297 in the Golden Age model for the four freight rows of the table. A maintainer rerun of the regional model gave about 0.031, 0.008, 0.007 and 0.00004; its Poppler build produced a corpus with different digests, although the one-letter/none ratios agreed with the table to two figures. On these numbers the test leans toward *flete* rather than *fleyte* or *fleite*. The language test gives no basis for restoring a specific stroke or settling the spelling.
 
 As a control we used 282 distinct strings in accepted passages from the same folio. Each string supplied two trials with the same two known letters on the left. One placed a simulated blot between letters. The other hid one letter under it. We withheld the first and third letters of the seven-letter right context to match the freight case. The Golden Age model chose correctly in 178/282 trials with no letter and 190/282 with a hidden letter. The regional counts were 203/282 and 200/282. These trials use overlapping passages, so the counts describe performance on this leaf. To reproduce the ratios and both controls run `python freight_check.py --blots` and repeat with `--corpus "$sample/corrected.txt"`. [Regional corpus preparation](regional_trial.md#reproduce)
+
+### A freight spelling check with both passages withheld
+
+A deposition about the carrack *Santa Cruz* during the 1522–23
+shipping season uses *fleyte* in explaining why the ship could
+find no charter. The transcribed passage cites Archivo de la Real
+Chancillería de Valladolid, Pleitos civiles, Quevedo (Dep.),
+189-2. The spelling predates Castillo's letter by a few years.
+[Transcribed deposition and note 406](https://itsasmuseoa.eus/wp-content/uploads/pdf/ciudad-maritima.pdf#page=185)
+
+Excluding every accepted word that overlaps either the freight
+and boundary span (142–158) or the capacity span (179–204) gives
+`?le??e` at 145–150. The six other accepted occurrences supporting
+**l** rule out the **r** in *frete* as a direct substitution.
+The two **e** positions each have 21 supporting occurrences.
+With the overwritten position included, *fleyte* and *fleite*
+both fit. Omitting it gives a fit for *flete*. This check also
+removes the independent support for **t** from the proposed
+capacity unit, so the historical spelling adds a viable reading
+without settling the blot.
+
+~~~python
+from capacity_check import pattern_at, sign_evidence
+from replay import rows
+
+signs = [sign for row in rows("decipherment.tsv")
+         for sign in row["reviewed_groups"].split()]
+held_out = ((142, 158), (179, 204))
+words = [
+    word for word in rows("word_alignment.tsv")
+    if all(int(word["last"]) < first or int(word["first"]) > last
+           for first, last in held_out)
+]
+print(pattern_at(signs, sign_evidence(signs, words), 145, 150))
+~~~
