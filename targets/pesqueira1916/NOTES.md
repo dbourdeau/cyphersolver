@@ -35,7 +35,7 @@ The originals are in the Fondo Álvaro Obregón of the Fideicomiso Archivos Plut
 ## Remaining gaps
 
 - 5759: treimta (treinta) - blocker: needs-physical-access; slip with no parallel: every sign is legible and the table gives a wrong letter; only another copy of the telegram (the other office’s copy, not among these scans) could show whose slip it is
-- 5759: elemento (elemento?), motivo (motivo?) - blocker: illegible; a damaged, faint, overtyped or doubtful sign on the only scan; listed under Transcription doubts where the digit itself is in doubt
+- 5759: elemento (elemento?), motivo (motivo?) - blocker: too-short; the word needs the fourth CEED row (signs 79–99), which occurs only twice, both in the training signs of 5759; too little text to fix that row
 - 5770: existenca (existencia), gonzalet (González) - blocker: needs-physical-access; slip with no parallel: every sign is legible and the table gives a wrong letter; only another copy of the telegram (the other office’s copy, not among these scans) could show whose slip it is
 
 ## Escalation
