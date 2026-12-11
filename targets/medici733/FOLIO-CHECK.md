@@ -562,3 +562,38 @@ for i in range(len(rows) - 3):
         print(window[0][2], window[-1][2], families)
 PY
 ~~~
+
+### Testing the possible third bowl-centered triple
+
+Two classified occurrences of the sequence
+`r10.17 r10.18 r10.19` begin at r10.17 and v5.4.
+They agree for three more signs on the right.
+The same two flanks surround unresolved r7.23.
+If the gap is the right bowl with foot, this
+would give a third copy of the triple. The signs
+immediately outside the triple differ from both
+witnesses, limiting that proposed match to three.
+
+The tighter crop shows a dark rounded top at
+r7.23, compatible with the bowl. The lower-left
+foot would lie where a dark reverse horizontal
+and upright meet. The recently assigned r4.24
+provides a comparison where the foot and descender
+remain visible after rejecting separate reverse
+ticks. At r7.23 the corresponding lower outline
+is crowded by the reverse stroke. Keep the
+rounded top as evidence and leave the family open.
+
+~~~sh
+python inspect_signs.py /path/to/scans possible-third-bowl.png r7.22 r7.23 r7.24 r4.24 r10.18 v5.5
+python - <<'PY'
+
+from last_line import transcription
+
+rows = list(transcription())
+for i, row in enumerate(rows[1:-1], 1):
+    a, b = rows[i - 1], rows[i + 1]
+    if a[:2] == row[:2] == b[:2] and (a[5], b[5]) == ("r10.17", "r10.19"):
+        print(row[2], row[5], rows[i - 2][5], rows[i + 2][5])
+PY
+~~~
