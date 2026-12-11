@@ -196,10 +196,10 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "in archive",
-   "where": "The clerk's typed clear texts of K1, K2, K4 and K5 are filed with the cipher telegrams (M367 roll 70, 763.72/8789a, 8790, 8802). No edition, key or study of the telegrams found: nothing in this repository on main (catalogue.json, research/leads.json, targets, 12 Nov 2026), nothing in FRUS 1918; Weber 1979 not consulted. The same 1876 Red Cipher is the key of roosevelt1903 in this repository (William Echols, issue #353, 9 Nov 2026).",
-   "found": "before attempt",
-   "used": true
+   "exists": "online",
+   "where": "The clerk's typed clear texts of K1, K2, K4 and K5 are filed with the cipher telegrams (M367 roll 70, 763.72/8789a, 8790, 8802). No edition, key or study of the telegrams found: nothing in this repository on main (catalogue.json, research/leads.json, targets, 12 Nov 2026), nothing in FRUS 1918; Weber 1979 not consulted. The same 1876 Red Cipher is the key of roosevelt1903 in this repository (William Echols, issue #353, 9 Nov 2026). ww1ciphers.com (George Lasry): K1, K2, K4, K5 each 'Modern decryption by George Lasry, October 2026' with the Red Code (1876); K1 page opened 11 Dec 2026 and agrees with our reading; George gives 7 Nov 2026 as the solved date (unverified, the page says October 2026); K3 not listed. Found 11 Dec 2026 after our reading was published. The contributor's reading dates from 28 Oct 2026 (unpublished until 14 Nov 2026), so it is not shown to have used it.",
+   "found": "after reading",
+   "used": false
   },
   "inputs": [
    "images",
@@ -314,6 +314,12 @@
    ],
    "what": "Claims review of the kobe1918 page applied: date-time words recounted as 9 (K1 1, K2 2, K3 1, K4 3, K5 2; totals 111 and 109 unchanged); codebook-check wording (23 looked up, every key.tsv value agrees, four new values, doubtful digits decided; 53 values from the clear texts only); image sentence corrected; outcome.texts split into one entry per telegram (K3 cipher_words 5, holes 2, floor_used true); link with roosevelt1903.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "literature search",
+   "what": "George Lasry points out ww1ciphers.com, which lists K1, K2, K4 and K5 as 'Modern decryption by George Lasry, October 2026' (he gives 7 Nov as the date); K1 page opened and agrees with our reading (Red Code, Thy+Seen, 53303 mutilated). Our first commit is 13 Nov 23:50 UTC. Prior-art record, NOTES and page updated; ww1ciphers.com added to the vetting bar.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -354,6 +360,13 @@
     "note": "telegrams found in the M367 sweep, transcribed, code identified, 69 values listed",
     "date": "2026-10-28",
     "source": "PR #561"
+   },
+   {
+    "who": "lasry",
+    "role": "prior solution",
+    "note": "decipherment of K1, K2, K4 and K5 published on ww1ciphers.com (WWI Cipher Repository), October 2026; K1 checked against our reading",
+    "date": "2026-10",
+    "source": "https://www.ww1ciphers.com/message/nara-rg59-m367-r80-0619-red"
    }
   ],
   "gaps": [
