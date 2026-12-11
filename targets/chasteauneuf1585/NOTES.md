@@ -470,3 +470,30 @@ the frozen transcription. The proposed values in that
 table include single-context readings such as *je*, *y*
 and *pour*. The line-2 count still uses the independently
 supported values listed above.
+
+## The proposed est sign on view 40
+
+At the beginning of *qu’il est resolu*, the old
+alignment gives **s** to the sign after the tall
+curl because both it and the third sign of *resolu*
+have a barred upright. They differ at the foot.
+The sign immediately after the curl bends left
+into an angular return below the stem. The **s**
+in *resolu* forms a rounded loop extending right
+from the same level. The latter is the ordinary
+barred **s** also visible at 2.3 in *jamais*.
+
+The two signs occur close enough to compare at
+the same scale and under the same ink conditions.
+The different foot weakens the transfer of **s**
+to the first. Its position between the proposed
+*qu’il* and literal `res` supports a possible
+word value *est*. The slip supplies the word;
+a second occurrence of the angular foot with a
+matching context would confirm the value.
+
+Crop (295, 138)–(588, 219) on the 1384 × 286
+foot-block detail. The two forms appear on either
+side of the signs for **r e**.
+[BnF, view 40 foot block](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f40/1314,4912,2769,573/max/0/default.jpg)
+· [Earlier alignment](../../research/dudout_2026-11-17_chasteauneuf2842/ALIGNMENT.md)
