@@ -61,8 +61,16 @@ imply that every word in those areas has been transcribed.
 In x=1423–1563, y=1021–1061 the lower grid gives
 `{blv}eib{is} gefah{hr}` with uncertain interior points withheld.
 The contiguous runs fit *leibs gefahr* (“danger to life or limb”).
-The final sign of *gefahr* is smudged. The clause around those
-words remains open.
+In the native crop (x=1420–1568, y=1023–1058),
+the first bracket of *leibs* is open to the right,
+but its point for l is indistinct. A lower-right
+corner ends the group, with a faint trace where the
+point for s would sit. The next group begins after
+a larger gap. Its first five cells give `gefah`
+directly under the lower grid. Heavy ink at the
+transition to the following handwriting obscures
+the last bracket. The final r in *gefahr* remains
+conjectural, as does the full clause around the pair.
 
 In x=1540–1750, y=1048–1086 the two alphabetic runs give
 `i{cmw} a{dnx}fa{dnx}g`. Both readers recovered *im anfang*. Clear *halb* follows a faint
