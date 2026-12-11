@@ -4581,6 +4581,17 @@ closer grammatical comparison for Castillo’s description of the towns,
 because both use *estar a* to describe the condition of a place.
 [Oviedo, Nicaragua excerpt, PDF p. 22](https://sajurin.enriquebolanos.org/docs/CCBA%20-%20SERIE%20CRONISTAS%20-%2006%20-%2005.pdf#page=22)
 
+Salcedo uses *recabdo* in his 26 February 1527 account
+of leaving Trujillo. He says illness left too few people to guard
+the town and accompany him. In describing the precautions he
+took before leaving, he uses *dexando el mejor recabdo*.
+This supplies a direct regional example of the word for
+arrangements to guard a town, alongside the cipher’s
+*e a mui mal recaudo* about León and Granada. Salcedo’s
+description concerns Trujillo, and its alternative spelling
+still costs one edit in the cipher comparison below.
+[Salcedo, Chequilta dispatch, PDF pp. 3–4](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2031.pdf#page=4)
+
 Withhold the entire town passage at 417–573. At 559–573
 the recto gives `eamuima?recaudo` and the remaining verso gives
 `ea?u?ma?recaud?`. The full wording *e a mui mal recaudo* fits
