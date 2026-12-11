@@ -796,3 +796,23 @@ The seven-sign repeat is unusual under these particular
 randomizations. The shuffles break longer dependencies,
 so this comparison cannot distinguish a repeated plaintext
 phrase from a repeated cipher convention or copied formula.
+
+### Document 734 as a comparison for the shuffle test
+
+Run `python targets/medici733/repeat_shuffle.py --control-734`
+on the 259 active signs of the neighboring document, keeping its
+nulls in the cipher stream. The longest disjoint repeat has five
+signs, `W N W B K`, at 09.5 and 11.18. The existing key gives
+four letters, `ssip`, and one null at both occurrences.
+
+| Block size | At least five signs | At least six signs | At least seven signs |
+| --- | ---: | ---: | ---: |
+| 1 | 47 | 2 | 0 |
+| 2 | 100 | 9 | 0 |
+| 3 | 163 | 17 | 1 |
+
+Each row again uses 2,000 trials. The neighboring cipher shows
+that a repeated cipher span can contain a repeated null as well
+as repeated letters. It also has a different sign distribution
+and a shorter stream, so these counts are a comparison, not a
+calibration of the significance of the seven-sign repeat in 733.

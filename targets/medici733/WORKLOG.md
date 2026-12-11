@@ -177,3 +177,5 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 2026-12-12 — Searched length 8–11 repeats allowing two unresolved positions. Checked the only extension at r7.1 against the manuscript and left it open.
 
 - 2026-12-12 — Ran 2,000 fixed-gap shuffles each for block sizes one, two and three. None reproduced a seven-sign repeat.
+
+- 2026-12-12 — Ran the fixed-gap shuffle comparison on the active signs of document 734. Its longest observed repeat includes a known null.

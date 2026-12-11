@@ -1,6 +1,9 @@
 """Compare exact family repeats with fixed-gap, block-shuffled streams."""
 
+import argparse
+import csv
 from collections import defaultdict
+from pathlib import Path
 from random import Random
 
 from last_line import transcription
@@ -43,9 +46,18 @@ def permute(signs, rng, size):
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--control-734", action="store_true", help="use the active signs of document 734")
+    args = parser.parse_args()
+
     sections = defaultdict(list)
-    for face, line, _, _, _, family, *_ in transcription():
-        sections[face, face == "v" and int(line) >= 12].append(family)
+    if args.control_734:
+        tokens = Path(__file__).resolve().parents[1] / "medici1521/decryption-tokens.tsv"
+        with tokens.open(encoding="utf-8") as handle:
+            sections["734"] = [row["sign"] for row in csv.DictReader(handle, delimiter="\t")]
+    else:
+        for face, line, _, _, _, family, *_ in transcription():
+            sections[face, face == "v" and int(line) >= 12].append(family)
 
     widths = (5, 6, 7)
     trials = 2000
