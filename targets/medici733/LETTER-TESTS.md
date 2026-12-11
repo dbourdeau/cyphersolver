@@ -1252,3 +1252,49 @@ for size in (1, 2, 3):
     print(size, sum(max(counts(permute(signs, rng, size))) >= max(observed)
                     for _ in range(2000)))
 ~~~
+
+### Testing the loan passage's 23-position spacing elsewhere
+
+Fix the distance at 23, selected in the loan passage,
+and test it on the earlier cipher. Count only pairs
+with both sign families classified. The recto has
+6 matches in 403 pairs (1.49%). The earlier verso
+has 2 in 185 (1.08%). The loan passage has 4 in
+48 (8.33%).
+
+| Earlier section | One-sign blocks | Two-sign blocks | Three-sign blocks |
+| --- | ---: | ---: | ---: |
+| Recto | 1,228 | 1,206 | 1,295 |
+| Verso lines 1–11 | 1,532 | 1,452 | 1,654 |
+
+Each entry counts the shuffles, out of 2,000, with
+a match rate at least as high as the observed rate
+at distance 23 in that section. The shuffle keeps
+unclassified positions fixed. Line joins are allowed
+within each section, and the clear-text break before
+v12 separates the two verso sections. Neither
+earlier section replicates the elevated rate in the
+loan passage. This weakens a hypothesis of a common
+23-position period spanning the folio.
+
+~~~python
+from random import Random
+from last_line import transcription
+from repeat_shuffle import permute
+
+rows = list(transcription())
+recto = [r[5] for r in rows if r[0] == "r"]
+earlier_verso = [r[5] for r in rows if r[0] == "v" and int(r[1]) < 12]
+
+def matches(signs):
+    pairs = [(a, b) for a, b in zip(signs, signs[23:]) if "?" not in (a, b)]
+    return sum(a == b for a, b in pairs)
+
+for signs in (recto, earlier_verso):
+    observed = matches(signs)
+    print(observed, sum(a != "?" and b != "?" for a, b in zip(signs, signs[23:])))
+    for size in (1, 2, 3):
+        rng = Random(733)
+        print(size, sum(matches(permute(signs, rng, size)) >= observed
+                        for _ in range(2000)))
+~~~
