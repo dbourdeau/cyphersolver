@@ -1,0 +1,189 @@
+{
+ "schema_version": 1,
+ "target": "figaro1881jeannette",
+ "title": "Jeannette in Le Figaro, 7 October 1881",
+ "documents": [
+  {
+   "id": "5696",
+   "shelfmark": "Le Figaro, Paris, 1881-10-07, classified notices, LTTL NNDLI; Müller crop 18811007.jpg",
+   "year": 1881,
+   "date": "1881-10-07",
+   "country": "France",
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No parallel plaintext located for the claimed passage."
+   },
+   "length": {
+    "tokens": 46,
+    "distinct": 15,
+    "unit": "symbols",
+    "measured": true,
+    "file": "notices/5696/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/1881/18811007.jpg",
+    "notes": "BnF Gallica, crop by Didier Müller. The double brackets mark cipher spans. Line wraps are joined."
+   },
+   "read": "read"
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "transposition"
+  ],
+  "summary": "Reverse each word, then exchange the pairs A/D, E/L, I/J, O/Q and U/V. The other observed letters remain fixed. The printed initials and 17 are in clear.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 15,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "where": "No earlier reading of the claimed passage was located in the sources listed in ../figaro1876/PRIOR_ART.md."
+  },
+  "inputs": [
+   "images",
+   "transcription"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Craig Vander Galien directed the work and takes responsibility for the submission.",
+  "models": [
+   "Gemini (proposed readings)",
+   "Codex (source checks, independent review of the readings, edition and translation)"
+  ],
+  "first_date": "2026-12-11",
+  "last_date": "2026-12-11"
+ },
+ "solution": [
+  {
+   "kind": "transcription",
+   "what": "Transcribed the printed signs from the newspaper crop and checked them against the decryption.",
+   "result": "worked"
+  },
+  {
+   "kind": "hypothesis",
+   "what": "Reverse each word, then exchange the pairs A/D, E/L, I/J, O/Q and U/V. The other observed letters remain fixed. The printed initials and 17 are in clear.",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "kind": "verification",
+   "what": "Compared the signs, literal values and earlier exact-notice records in an independent review of the proposed decipherment.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 46 tokens, 15 types, fr-modern order 4: reading -1.941 per letter; Verdict: too short.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-11",
+   "model": "fr-modern",
+   "file": "validation.tsv",
+   "tokens": 46,
+   "types": 15,
+   "tokens_per_type": 3.07,
+   "score": -1.941,
+   "nulls": {},
+   "verdict": "too short",
+   "notes": "claimed per-occurrence score -1.941; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Reverse each word, then exchange the pairs A/D, E/L, I/J, O/Q and U/V. The other observed letters remain fixed. The printed initials and 17 are in clear.",
+  "parts": [
+   {
+    "label": "5696 · LTTLNNDLI",
+    "method": "key recovered from ciphertext-only",
+    "extent": "complete",
+    "basis": "Reverse each word and exchange five vowel pairs. The published ARISTE table has the same vowel pairs, but its B/C swap would give ébrire here. The numeral and final initials are in clear."
+   }
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "key confirms",
+   "independent verification"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "46 of 46 cipher signs lie in interpreted passages. Clear print is excluded.",
+  "key_file": "key.tsv",
+  "key_evidence": "The key and sign-by-sign decryption record the printed evidence. Reverse each word, then exchange the pairs A/D, E/L, I/J, O/Q and U/V. The other observed letters remain fixed. The printed initials and 17 are in clear.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "vandergalien",
+    "role": "solution",
+    "note": "Craig Vander Galien directed the AI-assisted notice readings and takes responsibility for them."
+   },
+   {
+    "who": "didier-muller",
+    "role": "pointer",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php",
+    "note": "Cropped and indexed the newspaper facsimiles. Published the related ARISTE table."
+   },
+   {
+    "who": "daniel-navarro-leiva",
+    "role": "transcription",
+    "source": "https://github.com/Dani-Navarr0/Ciphers/",
+    "note": "Published transcriptions of these historical notices and a dated solution index."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "5696",
+    "label": "5696 · 1881-10-07 · LTTLNNDLI",
+    "state": "read",
+    "language": "fr",
+    "transcription": "notices/5696/transcription.txt",
+    "decryption": "notices/5696/decryption.tsv",
+    "reading": "notices/5696/reading.txt",
+    "translation": "notices/5696/english.txt",
+    "summary": "Asks Jeannette about her silence and health, repeats a declaration of love and asks where to write.",
+    "note": "Reverse each word and exchange five vowel pairs. The published ARISTE table has the same vowel pairs, but its B/C swap would give ébrire here. The numeral and final initials are in clear.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Codex (French and English edition review)",
+     "date": "2026-12-11",
+     "reader_kind": "model",
+     "independent": false,
+     "note": "Reverse each word and exchange five vowel pairs. The published ARISTE table has the same vowel pairs, but its B/C swap would give ébrire here. The numeral and final initials are in clear."
+    }
+   }
+  ]
+ }
+}

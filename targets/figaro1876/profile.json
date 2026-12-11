@@ -1,0 +1,192 @@
+{
+ "schema_version": 1,
+ "target": "figaro1876",
+ "title": "The 436 notice in Le Figaro, 2 September 1876",
+ "documents": [
+  {
+   "id": "5614",
+   "shelfmark": "Le Figaro, Paris, 1876-09-02, classified notices, 436; Müller crop 18760902-436.jpg",
+   "year": 1876,
+   "date": "1876-09-02",
+   "country": "France",
+   "language": "French",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No parallel plaintext located for the claimed passage."
+   },
+   "length": {
+    "tokens": 65,
+    "distinct": 18,
+    "unit": "symbols",
+    "measured": true,
+    "file": "notices/5614/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/1876/18760902-436.jpg",
+    "notes": "BnF Gallica, crop by Didier Müller. The double brackets mark cipher spans. Line wraps are joined."
+   },
+   "read": "read in part"
+  }
+ ],
+ "system": {
+  "types": [
+   "polyphonic"
+  ],
+  "summary": "The published 420 table reads the continuous digit stream in groups 1–9 and 10–90. A nonzero digit takes a following zero when present. Several signs have alternative values.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 18,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "where": "No earlier reading of the claimed passage was located in the sources listed in PRIOR_ART.md."
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Craig Vander Galien directed the work and takes responsibility for the submission.",
+  "models": [
+   "Gemini (proposed readings)",
+   "Codex (source checks, independent review of the readings, edition and translation)"
+  ],
+  "first_date": "2026-12-11",
+  "last_date": "2026-12-11"
+ },
+ "solution": [
+  {
+   "kind": "transcription",
+   "what": "Transcribed the printed signs from the newspaper crop and checked them against the decryption.",
+   "result": "worked"
+  },
+  {
+   "kind": "key from source",
+   "what": "The published 420 table reads the continuous digit stream in groups 1–9 and 10–90. A nonzero digit takes a following zero when present. Several signs have alternative values.",
+   "result": "partial"
+  },
+  {
+   "kind": "verification",
+   "what": "Compared the signs, literal values and earlier exact-notice records in an independent review of the proposed decipherment.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 38 tokens, 15 types, fr-modern order 4: reading -3.091 per letter; Verdict: too short.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-11",
+   "model": "fr-modern",
+   "file": "validation.tsv",
+   "tokens": 38,
+   "types": 15,
+   "tokens_per_type": 2.53,
+   "score": -3.091,
+   "nulls": {},
+   "verdict": "too short",
+   "notes": "claimed per-occurrence score -2.644; polyphony 0.026; 27 unread tokens left out; annealer on the real text from random keys reached n/a"
+  },
+  "class": "read in part",
+  "key": "not applicable",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The published 420 table reads the continuous digit stream in groups 1–9 and 10–90. A nonzero digit takes a following zero when present. Several signs have alternative values.",
+  "parts": [
+   {
+    "label": "5614 · 436",
+    "method": "read after matching with key from external sources",
+    "extent": "partial",
+    "basis": "Existing 420 table. The initial 4 begins écrivons. The sign 20 gives H in Fiharo. The amount, price per word and closing remain uncertain. The lengths of the two gaps in words are unknown."
+   }
+  ],
+  "contribution": [
+   "transcription",
+   "decipherment with ambiguous key"
+  ],
+  "verification": [
+   "key confirms",
+   "independent verification"
+  ],
+  "fraction_read": 0.584615,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "38 of 65 cipher signs lie in interpreted passages. Clear print is excluded.",
+  "key_file": "key.tsv",
+  "key_evidence": "The key and sign-by-sign decryption record the printed evidence. The published 420 table reads the continuous digit stream in groups 1–9 and 10–90. A nonzero digit takes a following zero when present. Several signs have alternative values.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "vandergalien",
+    "role": "solution",
+    "note": "Craig Vander Galien directed the AI-assisted notice readings and takes responsibility for them."
+   },
+   {
+    "who": "didier-muller",
+    "role": "key or decipherment used",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/codes.php",
+    "note": "Cropped and indexed the newspaper facsimiles. Published the 420 table."
+   },
+   {
+    "who": "daniel-navarro-leiva",
+    "role": "transcription",
+    "source": "https://github.com/Dani-Navarr0/Ciphers/",
+    "note": "Published transcriptions of these historical notices and a dated solution index."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "5614",
+    "label": "5614 · 1876-09-02 · 436",
+    "state": "read in part",
+    "language": "fr",
+    "transcription": "notices/5614/transcription.txt",
+    "decryption": "notices/5614/decryption.tsv",
+    "reading": "notices/5614/reading.txt",
+    "translation": "notices/5614/english.txt",
+    "summary": "The writer proposes communicating through the Figaro and mentions a cost in francs.",
+    "note": "Existing 420 table. The initial 4 begins écrivons. The sign 20 gives H in Fiharo. The amount, price per word and closing remain uncertain. The lengths of the two gaps in words are unknown.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Codex (French and English edition review)",
+     "date": "2026-12-11",
+     "reader_kind": "model",
+     "independent": false,
+     "note": "Existing 420 table. The initial 4 begins écrivons. The sign 20 gives H in Fiharo. The amount, price per word and closing remain uncertain. The lengths of the two gaps in words are unknown."
+    }
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Fee, fee unit and closing words.",
+    "blocker": "too-short"
+   }
+  ]
+ }
+}
