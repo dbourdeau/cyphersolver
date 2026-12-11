@@ -104,6 +104,16 @@ new clause in the third person. The syntax does not yet
 support inserting *du*. It may be a written abbreviation
 or separator with similar geometry.
 
+Immediately after the heart, both exposures show
+two clusters in ordinary handwriting at the right
+margin (frame 4 x=1810–1950, y=1520–1552 and
+frame 3 x=1800–1950, y=1503–1537). The first starts
+with a rounded ascender compatible with d. The
+second is longer and ends in a descending loop.
+These words intervene between *Feindt* and the
+four cipher cells on the next line. Their reading
+and the clause's action remain open.
+
 The line after *aber als Feindt* begins with four more
 marks at frame 4 x=1249–1281, y=1526–1543 (also visible
 in frame 3). The second has a short upright centered
