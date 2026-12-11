@@ -205,3 +205,30 @@ On the foot detail as served at 1384 × 286, compare
 in line 2 and (895, 182)–(929, 220) in line 3.
 [BnF, view 40 foot block](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f40/1314,4912,2769,573/max/0/default.jpg)
 · [Earlier alignment](../../research/dudout_2026-11-17_chasteauneuf2842/ALIGNMENT.md)
+
+## Two copies of les near the end of the cipher
+
+The first *les* spans 5.30–6.2, where `ꝩ ϖ c`
+gives all three letters. The second, after
+*maintenir contre*, uses `ꝩ 6 ƀ` at 6.18–20.
+The two copies share their initial. The terminal
+signs are different forms with published **s**
+values. The middle sign in the second copy has a
+curved return, distinct from the flattened top
+and lower loops of the first copy's `ϖ`.
+
+The November comparison groups this second middle
+sign with the 6-like figure that precedes *l’on*
+at 4.26 and gives *que* there. Transferring that
+word value to 6.19 would give `l[que]s`.
+The contemporary decipherment and the earlier
+letter-for-letter *les* support the word in the
+closing clause. They do not independently show
+that 6.19 belongs in the ordinary **e** column.
+
+On the 1432 × 361 detail, compare (1333, 215)–(1395, 285)
+and (4, 278)–(112, 350) for the first occurrence,
+(670, 277)–(910, 361) for the second, and
+(1002, 145)–(1140, 212) for the earlier *que*.
+[BnF detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/4743,864,2865,723/max/0/default.jpg)
+· [Earlier alignment](../../research/dudout_2026-11-17_chasteauneuf2842/ALIGNMENT.md)
