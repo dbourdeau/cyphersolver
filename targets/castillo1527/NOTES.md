@@ -2642,3 +2642,43 @@ for mask in (freight, freight[:3] + freight[4:]):
 Here `freight` comes from `pattern_at(groups, sign_evidence(groups, words), 145, 155)`
 using words outside 142–158 and 179–204. Use the token preparation from
 the preceding comparison.
+
+### Attested vessel capacities as controls
+
+The corrected regional sample gives no sequence of one
+to four consecutive words within two edits of the whole
+capacity mask, whether position 191 is kept or omitted.
+The sample contains very little measured shipping vocabulary.
+Its one *toneladas* occurs in the 1519 fleet account.
+The contemporary Tenerife extracts provide direct examples
+of *porte*, meaning the vessel's capacity. Act 45 gives
+40 toneladas for *La Concepción*. Act 1402, dated 5 June
+1527, gives an approximate range of 70 or 75 for *Todos
+Santos*. Act 1439, dated 17 June, gives 50 for *Santi
+Espíritus*. The edition represents these quantities with
+digits. Expanding the figures to words gives the following
+comparison. The alternative spellings are trial
+expansions, rather than quotations from the extracts.
+[Galván Alonso, acts 45, 1402 and 1439](https://hdiecan.org/wp-content/uploads/tainacan-items/5/6240/GALVAN-1990-Protocolos-de-Bernardino-Justiniano-1526-1527-tomo-I.pdf#page=482)
+
+| Quantity before *toneladas* | Keep 191 | Omit 191 |
+| --- | ---: | ---: |
+| *quinze* | 1 | 0 |
+| *quarenta* | 4 | 4 |
+| *cinquenta* | 5 | 5 |
+| *setenta* | 4 | 4 |
+| *setenta e cinco* | 8 | 9 |
+| *setenta o setenta e cinco* | 16 | 17 |
+
+The comparison favors fifteen against these controls and
+shows how little the corpus search can say about the
+number itself. Fifteen still requires an explanation
+for position 191.
+
+To replay, use the regional token search above at widths
+1–4 and an edit limit of 2. Obtain the mask with
+`pattern_at(groups, sign_evidence(groups, words), 186, 201)`
+after withholding 142–158 and 179–204. The two masks for the
+table are the result `q?in?ae?oneladas` and the same result
+with its sixth position removed. Apply `distance` to each
+mask and each trial phrase after removing spaces.
