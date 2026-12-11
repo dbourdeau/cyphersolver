@@ -342,3 +342,25 @@ On the 1100 × 346 photograph use (230, 23)–(559, 75)
 for the first clause and the `PI` of *questo*.
 Compare L03, first group, in the sign transcription.
 [Photograph of no. 25](https://cyphersolver.com/siena25_no25.jpg)
+
+### The supplied nasal in magnificie[n]za
+
+The final cipher line writes the first **n** of the
+title with `J`, a short upright immediately after
+`PH2`. After the **e** toward the end of the word,
+the two-footed `PI` is followed directly by the
+crossed `XB` and then `F`. The gap before `XB`
+contains no upright like the earlier `J).
+
+The closing therefore gives literal
+*magnificieza vostra*. A reading with the second
+nasal supplies it between `PI` and `XB`.
+Retain *magnificie[n]za* in the reading and the
+written *magnificieza* in the key replay. The
+photograph fixes the position of the supplied
+letter, while its omission could reflect spelling
+or a missed sign.
+
+Use (405, 307)–(677, 346) on the 1100 × 346
+photograph to compare both positions in one crop.
+[Photograph of no. 25](https://cyphersolver.com/siena25_no25.jpg)
