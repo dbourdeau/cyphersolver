@@ -738,3 +738,18 @@ used as u. This gives *vf-zv* before the seven-cell
 *brechen*. Its first e is a weak-sided box. The
 z and v points remain uncertain, and the word's
 connection to the earlier K remains open.
+
+### Campaign testimony
+
+The army's later withdrawal from Grol provides a
+plausibility check for the verb *aufbrechen*, but leaves
+this clause's subject open. Wagenaar reports that Maurits
+broke camp after Spinola approached. Motley dates the
+withdrawal toward Zelhem to 12 November. The letter's
+dateline reads 30 October. The campaign account is
+therefore evidence of the later event. The manuscript's
+infinitive may describe an anticipated departure or a
+different movement.
+
+[Wagenaar, pp. 219–220](https://www.dbnl.org/tekst/wage004vade09_01/wage004vade09_01_0060.php)
+· [Motley, chapter 45](https://www.dbnl.org/tekst/motl001opko10_01/motl001opko10_01_0004.php)
