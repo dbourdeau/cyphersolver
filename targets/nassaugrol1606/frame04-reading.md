@@ -262,9 +262,15 @@ damit⟩ **ich mich** [cancelled script] **[?resolviren]**
 ⟨und E. L. L. meine⟩ **[?meinunge zu]** ⟨schreiben möge⟩. This
 asks the brothers to inform him so that he can decide what to do
 and write them his opinion. The preceding clear verb appears to be *können*. The first dot group
-is a hollow array with three lower dots and merged upper marks. It
-fits *Sie* in the frame 55 vocabulary, with the precise dot count
-uncertain. The second group shows the five dots of *ich*.
+is at frame 4 x=1412–1427, y=1248–1263. It has
+three low marks, faint ink at both sides above them,
+and a darker upper streak. The *Sie* sign in C 667
+frame 55 has three points above, three below, and one
+on each side of an empty center. The letter preserves
+the lower row and traces at the sides, while its upper
+marks cannot be counted separately. This supports
+probable *Sie*. The second group shows the five dots
+of *ich*.
 
 The two *mich* runs at x=1437–1475, y=1250–1265 and
 x=1671–1710, y=1264–1278 have the same four shapes. The
