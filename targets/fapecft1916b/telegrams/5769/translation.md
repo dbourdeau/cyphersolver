@@ -1,3 +1,0 @@
-# 5769 · Álvaro Obregón → Venustiano Carranza · 1916-05-09
-
-I write to tell you that I am very frequently receiving [complaints] about abuses committed by the [forces] of [General] [Murguía]. Even during my talks with [General] Scott he told me he had reliable reports of these abuses and of an instance in which those troops, on occupying a town, hanged its civil authorities. I have already written to [General] Murguía to tell him this, [urging him] to put an end to these excesses. I thought it advisable to bring it to your attention as well, so that you may give whatever orders you judge appropriate to the same end. Respectfully.

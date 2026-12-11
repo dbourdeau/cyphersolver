@@ -1,0 +1,235 @@
+{
+ "target": "zertuche1920",
+ "schema_version": 1,
+ "title": "Juan C. Zertuche to Álvaro Obregón: two telegrams in the DTOR table, June–July 1920",
+ "documents": [
+  {
+   "id": "5508",
+   "read": "read in part",
+   "shelfmark": "FAPECFT, Fondo Álvaro Obregón, inventory 2873, file Z-02, University of New Mexico item 3336, telegram 34, PDF pp. 4–5 and repeat pp. 6–7",
+   "date": "1920-06",
+   "year": 1920,
+   "country": "Mexico",
+   "route": "Juan C. Zertuche → Álvaro Obregón",
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "length": {
+    "tokens": 157,
+    "distinct": 56,
+    "unit": "code groups",
+    "measured": true,
+    "file": "telegrams/5508/frozen/TRANSCRIPTION.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://econtent.unm.edu/digital/api/collection/fapecft/id/3336/download#page=4",
+    "notes": "The marked cipher runs follow the visual transcription. A signed retransmission on PDF pp. 6–7 supports the June fourth row. Its two literal replays are in retransmission.json. The two opening words under pencilled letters, de and hoy, are the table's exact output and count as read. See [cross-wire checks](cross-wire.json) for the results of applying a setting fitted on another wire. The original 14-sign reserve gave 1/199 equal-or-higher shuffles and a repeat with a different seed gave 3/199. Its own reserve is weak. DTOR fitted here reads the separate July wire at 0/199. The June retransmission supports the fourth row. Two June words, combatir and tropa, require that row. "
+   },
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "partial": true,
+    "source": "Pencilled letters above the opening numerical signs on PDF p. 4. The affected opening words are excluded from strict credit."
+   }
+  },
+  {
+   "id": "5509",
+   "read": "read in part",
+   "shelfmark": "FAPECFT, Fondo Álvaro Obregón, inventory 2873, file Z-02, University of New Mexico item 3336, telegram 783, PDF pp. 11–12",
+   "date": "1920-07-19",
+   "year": 1920,
+   "country": "Mexico",
+   "route": "Juan C. Zertuche → Álvaro Obregón",
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "length": {
+    "tokens": 492,
+    "distinct": 58,
+    "unit": "code groups",
+    "measured": true,
+    "file": "telegrams/5509/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://econtent.unm.edu/digital/api/collection/fapecft/id/3336/download#page=11",
+    "notes": "The marked cipher runs follow the visual transcription. A machine transcription and fit preceded visual collation. The earlier material is in frozen/ocr and ocr-control.json. The four fourth-row signs, in runs 1, 2, 7 and 10, are read with the June table DTOR: three give exact words (Chiapas, nota, hundirá) and one (dominarlas) stays a hole. See [cross-wire checks](cross-wire.json) for the results of applying a setting fitted on another wire. The June DTOR table reads the July wire at 0/199. Chihuahua and the sense “growing” depend on one-letter repairs to chihuahca and incremente. The proposed barbarie is conjectural. [Reviewed sign changes](corrections.tsv). The controls still use the frozen inputs. ",
+    "corrections": 3
+   },
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No complete parallel plaintext identified for the credited passage."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Four alphabetic rows of signs, 01–26, 27–52, 53–78 and 79–00, each counting forward through A–Z from the letters DTOR; 00 has no value.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 100,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "where": "No earlier reading of these telegrams was found in the searches listed in PRIOR_ART.md. The full Narváez (2019) and Fabela volumes remain unchecked."
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Craig Vander Galien directed the work and takes responsibility for the submission.",
+  "models": [
+   "OpenAI Codex (sign transcription, key fitting, readings and translations)",
+   "Anthropic Claude (checks against the images, regrouping by key, hole counts)"
+  ],
+  "first_date": "2026-12-11",
+  "last_date": "2026-12-11"
+ },
+ "solution": [
+  {
+   "date": "2026-12-11",
+   "kind": "transcription",
+   "what": "Transcribed the numerical passages from the images, retaining uncertain digits. For OCR-screened wires, separately collated only the passages identified in the edition.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring",
+    "key matching"
+   ],
+   "what": "Compared seven previously tested tables and fitted four row starts to training signs with a Spanish character model.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "control",
+   "what": "Replayed the selected keys on reserved signs, shuffled signs and matched passages planted outside the model corpus.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "reading",
+   "what": "Regrouped the telegrams of PRs #1861 and #1883 by key (one table per folder), as the maintainers asked; classified every bracketed word as a slip, a damaged sign, lost letters or a variant and recorded its blocker; counted cipher words and holes per telegram with replay.py.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "key matching"
+   ],
+   "what": "Compared DTOR (fitted on 5508) with DTOV (fitted on 5509) on every fourth-row sign of both telegrams: DTOR reads three of the four fourth-row signs of 5509 and all of those in 5508; DTOV reads one. Both telegrams are read with DTOR.",
+   "result": "worked"
+  },
+  {"date": "2026-12-11", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 648 tokens, 74 types, es-modern order 4: reading -2.658 per letter; random keys -7.541 (z 10.4); key annealed onto shuffled ciphertext best -3.524 (mean -3.629, z 11.9); annealer on the real text -3.043. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-11", "model": "es-modern", "file": "validation.tsv", "tokens": 648, "types": 74, "tokens_per_type": 8.76, "score": -2.658, "nulls": {"random keys": {"n": 200, "mean": -7.541, "sd": 0.469, "max": -6.234, "z": 10.4, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.629, "sd": 0.082, "max": -3.524, "z": 11.9, "p": 0.1429}}, "power": -3.043, "verdict": "pass", "notes": "claimed per-occurrence score -2.658; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached -3.043"}, 
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Fitted to the training signs of 5508 (143 signs); DTOR led the next row starts by 20 nats; its own 14-sign reserve is weak (1 of 199 shuffles as high). The same table reads the separate July telegram 5509 (0 of 199 shuffles). 00 has no value.",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.8083,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "97 of 120 cipher words read, 23 holes, counted per telegram from the word audits by replay.py (each word once; a bracketed word is a hole). Losses of unknown extent are listed in NOTES.md and not counted.",
+  "verification": ["key confirms", "matched control", "statistical test"],
+  "key_evidence": "Fitted to the training signs of 5508 (143 signs); DTOR led the next row starts by 20 nats; its own 14-sign reserve is weak (1 of 199 shuffles as high). The same table reads the separate July telegram 5509 (0 of 199 shuffles). 00 has no value.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "vandergalien",
+    "role": "solution",
+    "date": "2026-12-11",
+    "note": "Craig Vander Galien directed the AI-assisted transcriptions, readings and translations."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "5508",
+    "label": "5508 · Juan C. Zertuche → Álvaro Obregón · 1920-06",
+    "state": "read in part",
+    "language": "es",
+    "transcription": "telegrams/5508/transcription.txt",
+    "decryption": "telegrams/5508/decryption.tsv",
+    "reading": "telegrams/5508/reading.md",
+    "translation": "telegrams/5508/translation.md",
+    "cipher_markup": "⟦⟧",
+    "summary": "Zertuche discusses a circular and an order concerning federal troops entering Chiapas. Parts of the name, verbs and final date word are damaged. Marginal pencil letters are visible on the opening numbers. They were not used to choose the table; the two words under them are the table's exact output.",
+    "cipher_words": 28,
+    "holes": 9,
+    "read_share": 0.6786,
+    "note": "19 of 28 cipher words read; 9 holes, each listed with its blocker in NOTES.md. Counted by replay.py."
+   },
+   {
+    "doc": "5509",
+    "label": "5509 · Juan C. Zertuche → Álvaro Obregón · 1920-07-19",
+    "state": "read in part",
+    "language": "es",
+    "transcription": "telegrams/5509/transcription.txt",
+    "decryption": "telegrams/5509/decryption.tsv",
+    "reading": "telegrams/5509/reading.md",
+    "translation": "telegrams/5509/translation.md",
+    "cipher_markup": "⟦⟧",
+    "summary": "In telegram 783, marked Indescifrable in the margin, Zertuche warns of serious disturbances, reports Villista activity in [Chihuahua] and discontent in the capital, and blames the government's ineptitude. He criticizes Calles and the president, whose attitude he calls complacencia apostólica. His predictions and political accusations are attributed to him. The June and July fits agree on the first three bands; of the four July signs in the fourth band, three read with the June table, which is used here.",
+    "cipher_words": 92,
+    "holes": 14,
+    "read_share": 0.8478,
+    "note": "78 of 92 cipher words read; 14 holes, each listed with its blocker in NOTES.md. Counted by replay.py."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "5508: ordeoando (ordenando), tooa (toda), sejnterne (se interne), jovilizar (movilizar), chxapamewos (chiapaneños)",
+    "blocker": "needs-physical-access",
+    "detail": "both surviving copies are wrong at this word, in different ways (the retransmission of pp. 6–7 has orrdenando, toba, seilterne, movili?al, chxahanecos); only Zertuche's draft could settle it"
+   },
+   {
+    "item": "5508: qe (que), abheapas (a Chiapas)",
+    "blocker": "illegible",
+    "detail": "the sender’s own slip: the signed retransmission (pp. 6–7) has the same signs, so no copy gives the word"
+   },
+   {
+    "item": "5509: chihuahca (Chihuahua), incremente (incremento), intranquililidad (intranquilidad), pa (la), conmce (conoce), irevenir (prevenir), sublevcciones (sublevaciones), tuc (que), domijarlas (dominarlas), eobra (obra), pow (por), contrcrio (contrario), isenciaeimente (isenciaeimente?)",
+    "blocker": "needs-physical-access",
+    "detail": "slip with no parallel: every sign is legible and the table gives a wrong letter; only another copy of the telegram (the other office’s copy, not among these scans) could show whose slip it is"
+   },
+   {
+    "item": "5509: darba?ie (barbarie?)",
+    "blocker": "illegible",
+    "detail": "a damaged, faint, overtyped or doubtful sign on the only scan; listed under Transcription doubts where the digit itself is in doubt"
+   }
+  ]
+ }
+}

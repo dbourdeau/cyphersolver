@@ -1,0 +1,167 @@
+{
+ "target": "murguia1916",
+ "schema_version": 1,
+ "title": "Álvaro Obregón to Francisco Murguía, 9 May 1916: a telegram in the OHQT table",
+ "documents": [
+  {
+   "id": "5767",
+   "read": "read in part",
+   "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 80, fols. 30–31, UNM item 506",
+   "date": "1916-05-09",
+   "year": 1916,
+   "country": "Mexico",
+   "route": "Álvaro Obregón → Francisco Murguía",
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "length": {
+    "tokens": 241,
+    "distinct": 71,
+    "unit": "code groups",
+    "measured": true,
+    "file": "telegrams/5767/frozen/TRANSCRIPTION.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://econtent.unm.edu/digital/api/collection/fapecft/id/506/download#page=30",
+    "notes": "The marked cipher runs follow the visual transcription. A second exhaustive search with our own tools recovered OHQT from the reserved signs. A separate image check confirmed all 29 signs in colgado a las autoridades civiles. That check was made after the original transcription of the passage had been seen. "
+   },
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No complete parallel plaintext identified for the credited passage."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Four alphabetic rows of signs, 01–26, 27–52, 53–78 and 79–00, each counting forward through A–Z from the letters OHQT; 00 is the 100th sign.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 100,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "where": "No earlier reading of these telegrams was found in the searches listed in PRIOR_ART.md. The full Narváez (2019) and Fabela volumes remain unchecked."
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Craig Vander Galien directed the work and takes responsibility for the submission.",
+  "models": [
+   "OpenAI Codex (sign transcription, key fitting, readings and translations)",
+   "Anthropic Claude (checks against the images, regrouping by key, hole counts)"
+  ],
+  "first_date": "2026-12-11",
+  "last_date": "2026-12-11"
+ },
+ "solution": [
+  {
+   "date": "2026-12-11",
+   "kind": "transcription",
+   "what": "Transcribed the numerical passages from the images, retaining uncertain digits. For OCR-screened wires, separately collated only the passages identified in the edition.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring",
+    "key matching"
+   ],
+   "what": "Compared seven previously tested tables and fitted four row starts to training signs with a Spanish character model.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "control",
+   "what": "Replayed the selected keys on reserved signs, shuffled signs and matched passages planted outside the model corpus.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "reading",
+   "what": "Regrouped the telegrams of PRs #1861 and #1883 by key (one table per folder), as the maintainers asked; classified every bracketed word as a slip, a damaged sign, lost letters or a variant and recorded its blocker; counted cipher words and holes per telegram with replay.py.",
+   "result": "worked"
+  },
+  {"date": "2026-12-11", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 241 tokens, 71 types, es-modern order 4: reading -2.036 per letter; random keys -7.045 (z 14.1); key annealed onto shuffled ciphertext best -3.082 (mean -3.134, z 20.9); annealer on the real text -2.915. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-11", "model": "es-modern", "file": "validation.tsv", "tokens": 241, "types": 71, "tokens_per_type": 3.39, "score": -2.036, "nulls": {"random keys": {"n": 200, "mean": -7.045, "sd": 0.356, "max": -6.091, "z": 14.1, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.134, "sd": 0.053, "max": -3.082, "z": 20.9, "p": 0.1429}}, "power": -2.915, "verdict": "pass", "notes": "claimed per-occurrence score -2.036; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.915"}, 
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Fitted to the training signs of 5767 alone (155 signs) by an exhaustive search of all 456,976 row starts; OHQT led the next row starts by 91 nats, and the 86 reserved signs scored 0 of 199 shuffles. 00 is the 100th sign.",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.9091,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "40 of 44 cipher words read, 4 holes, counted per telegram from the word audits by replay.py (each word once; a bracketed word is a hole). Losses of unknown extent are listed in NOTES.md and not counted.",
+  "verification": ["key confirms", "matched control", "statistical test"],
+  "key_evidence": "Fitted to the training signs of 5767 alone (155 signs) by an exhaustive search of all 456,976 row starts; OHQT led the next row starts by 91 nats, and the 86 reserved signs scored 0 of 199 shuffles. 00 is the 100th sign.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "vandergalien",
+    "role": "solution",
+    "date": "2026-12-11",
+    "note": "Craig Vander Galien directed the AI-assisted transcriptions, readings and translations."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "5767",
+    "label": "5767 · Álvaro Obregón → Francisco Murguía · 1916-05-09",
+    "state": "read in part",
+    "language": "es",
+    "transcription": "telegrams/5767/transcription.txt",
+    "decryption": "telegrams/5767/decryption.tsv",
+    "reading": "telegrams/5767/reading.md",
+    "translation": "telegrams/5767/translation.md",
+    "cipher_markup": "⟦⟧",
+    "summary": "Obregón says he is receiving frequent complaints about men of Murguía's division, especially near Villa de Ocampo. He reports that in one place they had hanged local civil authorities. He asks Murguía to put a stop to the abuses and says peaceful residents had to leave Villa de Ocampo. The hanging is an allegation in the telegram. Its precise location and the fate of the officials are not independently established.",
+    "cipher_words": 44,
+    "holes": 4,
+    "read_share": 0.9091,
+    "note": "40 of 44 cipher words read; 4 holes, each listed with its blocker in NOTES.md. Counted by replay.py."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "5767: atrypellos (atropellos), adropellos (atropellos), lat (las)",
+    "blocker": "needs-physical-access",
+    "detail": "slip with no parallel: every sign is legible and the table gives a wrong letter; only another copy of the telegram (the other office’s copy, not among these scans) could show whose slip it is"
+   },
+   {
+    "item": "5767: sa",
+    "blocker": "illegible",
+    "detail": "letters lost where the paper is torn, punched or cut on the only copy"
+   }
+  ]
+ }
+}

@@ -1,5 +1,0 @@
-# 5509 · Juan C. Zertuche → Álvaro Obregón · 1920-07-19
-
-[FAPECFT, UNM item 3336, PDF p. 11](https://econtent.unm.edu/digital/api/collection/fapecft/id/3336/download#page=11)
-
-Urgente. Tengo motivos para asegurar a [Ud.] que ⟦estamos en vísperas de serios disturbios en [Chiapas]⟧, Tabasco, el Istmo, sur de Puebla, Morelos y ⟦el noreste en [Chihuahua] toma [incremento] el villismo en la propia capital se [nota] [intranquilidad] y descontento⟧ que ⟦aumenta⟧ cada ⟦día y todo esto se debe a [la] impericia del gobierno⟧ que no tiene ⟦orientación fija Calles⟧ que no conoce ⟦el país ni [conoce] el ejército no solo no intenta [prevenir] [sublevaciones] sino [que]⟧, según sus propias palabras, ⟦las provoca para [dominarlas]⟧. Ruégole ⟦[obra] en todo con sectarismo⟧ que tal vez tome erróneamente por ⟦radicalismo⟧. En ⟦presidente peca [por] el extremo [contrario] esto se [hundirá]⟧ si no ⟦viene [Ud.] [isenciaeimente?]⟧ a rectificar ⟦con su presencia e influencia personal la [barbarie?] de Calles y la complacencia apostólica del presidente⟧. Yo le ruego no prejuzgar en contra y le aseguro que al llegar aquí se convencerá de que tengo mucha razón. Salúdolo respetuosamente.

@@ -1,0 +1,168 @@
+{
+ "target": "villarreal1920",
+ "schema_version": 1,
+ "title": "Antonio I. Villarreal to Álvaro Obregón, 28 July 1920: a telegram in the COEN table",
+ "documents": [
+  {
+   "id": "5511",
+   "read": "read in part",
+   "shelfmark": "FAPECFT, Archivo Álvaro Obregón, inventory 2853, f. 18, UNM item 3291",
+   "date": "1920-07-28",
+   "year": 1920,
+   "country": "Mexico",
+   "route": "Antonio I. Villarreal, secretary of Agriculture and Development → Álvaro Obregón",
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "length": {
+    "tokens": 216,
+    "distinct": 49,
+    "unit": "code groups",
+    "measured": true,
+    "file": "telegrams/5511/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://econtent.unm.edu/digital/api/collection/fapecft/id/3291/download#page=18",
+    "notes": "The marked cipher runs follow the visual transcription. A machine transcription and fit preceded visual collation. The earlier material is in frozen/ocr and ocr-control.json. A blind re-transcription resolves Sinaloa and indiquen. The 33 credited words include both. A separate refit on the reserved signs recovers COEN. [Reviewed sign changes](corrections.tsv). The controls still use the frozen inputs. The first twelve signs on PDF p. 11 agree with the clear prefix on p. 10 (witness.json). The archive had already described the subject. ",
+    "corrections": 2
+   },
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No complete parallel plaintext identified for the credited passage."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Four alphabetic rows of signs, 01–26, 27–52, 53–78 and 79–00, each counting forward through A–Z from the letters COEN; 00 is the 100th sign.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 100,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "where": "No earlier reading of these telegrams was found in the searches listed in PRIOR_ART.md. The full Narváez (2019) and Fabela volumes remain unchecked."
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Craig Vander Galien directed the work and takes responsibility for the submission.",
+  "models": [
+   "OpenAI Codex (sign transcription, key fitting, readings and translations)",
+   "Anthropic Claude (checks against the images, regrouping by key, hole counts)"
+  ],
+  "first_date": "2026-12-11",
+  "last_date": "2026-12-11"
+ },
+ "solution": [
+  {
+   "date": "2026-12-11",
+   "kind": "transcription",
+   "what": "Transcribed the numerical passages from the images, retaining uncertain digits. For OCR-screened wires, separately collated only the passages identified in the edition.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring",
+    "key matching"
+   ],
+   "what": "Compared seven previously tested tables and fitted four row starts to training signs with a Spanish character model.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "control",
+   "what": "Replayed the selected keys on reserved signs, shuffled signs and matched passages planted outside the model corpus.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "reading",
+   "what": "Regrouped the telegrams of PRs #1861 and #1883 by key (one table per folder), as the maintainers asked; classified every bracketed word as a slip, a damaged sign, lost letters or a variant and recorded its blocker; counted cipher words and holes per telegram with replay.py.",
+   "result": "worked"
+  },
+  {"date": "2026-12-11", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 215 tokens, 49 types, es-modern order 4: reading -2.139 per letter; random keys -5.798 (z 7.8); key annealed onto shuffled ciphertext best -2.696 (mean -2.844, z 7.7); annealer on the real text -2.299. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-11", "model": "es-modern", "file": "validation.tsv", "tokens": 215, "types": 49, "tokens_per_type": 4.39, "score": -2.139, "nulls": {"random keys": {"n": 200, "mean": -5.798, "sd": 0.468, "max": -4.545, "z": 7.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.844, "sd": 0.092, "max": -2.696, "z": 7.7, "p": 0.1429}}, "power": -2.299, "verdict": "pass", "notes": "claimed per-occurrence score -2.139; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached -2.299"}, 
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Fitted to the training signs of 5511 alone (130 signs); COEN led the next row starts by 27 nats, and the 86 reserved signs scored 0 of 199 shuffles. 00 is the 100th sign.",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.9429,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "33 of 35 cipher words read, 2 holes, counted per telegram from the word audits by replay.py (each word once; a bracketed word is a hole). Losses of unknown extent are listed in NOTES.md and not counted.",
+  "verification": ["key confirms", "matched control", "statistical test"],
+  "key_evidence": "Fitted to the training signs of 5511 alone (130 signs); COEN led the next row starts by 27 nats, and the 86 reserved signs scored 0 of 199 shuffles. 00 is the 100th sign.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "vandergalien",
+    "role": "solution",
+    "date": "2026-12-11",
+    "note": "Craig Vander Galien directed the AI-assisted transcriptions, readings and translations."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "5511",
+    "label": "5511 · Antonio I. Villarreal, secretary of Agriculture and Development → Álvaro Obregón · 1920-07-28",
+    "state": "read in part",
+    "language": "es",
+    "transcription": "telegrams/5511/transcription.txt",
+    "decryption": "telegrams/5511/decryption.tsv",
+    "reading": "telegrams/5511/reading.md",
+    "translation": "telegrams/5511/translation.md",
+    "cipher_markup": "⟦⟧",
+    "summary": "The secretary of agriculture asks Obregón to approach small farmers of progressive views to suggest competent personnel for a regional development agency. The corrected signs name Sinaloa. He asks for the same procedure in Nayarit and Colima, both of which read exactly. Rectificado labels the archival copy. The next day's acknowledgment refers to the cipher but does not supply the requested names or this plaintext.",
+    "cipher_words": 35,
+    "holes": 2,
+    "read_share": 0.9429,
+    "note": "33 of 35 cipher words read; 2 holes, each listed with its blocker in NOTES.md. Counted by replay.py."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "5511: procedimielto (procedimiento)",
+    "blocker": "needs-physical-access",
+    "detail": "slip with no parallel: every sign is legible and the table gives a wrong letter; only another copy of the telegram (the other office’s copy, not among these scans) could show whose slip it is"
+   },
+   {
+    "item": "5511: progresi?tas (progresistas)",
+    "blocker": "illegible",
+    "detail": "a damaged, faint, overtyped or doubtful sign on the only scan; listed under Transcription doubts where the digit itself is in doubt"
+   }
+  ]
+ }
+}

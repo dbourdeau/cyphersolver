@@ -1,3 +1,0 @@
-# 5762 · Álvaro Obregón → Agustín Millán · 1916-05-08
-
-Urgent. When you took over that military command, your instructions included garrisoning Topilejo and other places in the Federal District with forces of the Fourth Brigade under General Fermín Carpio. These instructions were repeated on the day I left. General González now tells me that these places are still ungarrisoned and urgently [asks] that they be garrisoned as soon as possible, to avert the danger [of an attack] by the enemy on the [rear] of our columns operating in [Morelos?]. Please report to me on the matter. This message is in the Serrano–Sáenz key, which Colonel J. M. Garza of my staff can provide. He is staying at the Hotel Isabel in the capital. With regards.

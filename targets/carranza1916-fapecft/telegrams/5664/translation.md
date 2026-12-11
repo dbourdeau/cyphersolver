@@ -1,0 +1,3 @@
+# 5664 · Álvaro Obregón → Venustiano Carranza · 1916-05-05
+
+Ciudad Juárez, Chihuahua, 5 May 1916. To the First Chief of the Constitutionalist Army, V. Carranza, Mexico City. General Scott has today handed me the following report on the operations carried out by American forces against Villista bandits: [the report, in English in the original]. Allow me to tell you that in a conversation I had with General Luis Herrera in Jiménez, he gave me information corroborating the effectiveness of the Americans' pursuit of the Villista bands, and he spoke to me with such enthusiasm about the effectiveness of their movements that as a Mexican I felt mortified. Respectfully, General Secretary of War and Navy, Álvaro Obregón.

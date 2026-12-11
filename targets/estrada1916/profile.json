@@ -1,0 +1,162 @@
+{
+ "target": "estrada1916",
+ "schema_version": 1,
+ "title": "Enrique Estrada to Álvaro Obregón, 11 May 1916: a telegram in the RDTU table",
+ "documents": [
+  {
+   "id": "5784",
+   "read": "read in part",
+   "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 82, fol. 42, UNM item 508",
+   "date": "1916-05-11",
+   "year": 1916,
+   "country": "Mexico",
+   "route": "Enrique Estrada → Álvaro Obregón",
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "length": {
+    "tokens": 145,
+    "distinct": 54,
+    "unit": "code groups",
+    "measured": true,
+    "file": "telegrams/5784/frozen/TRANSCRIPTION.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://econtent.unm.edu/digital/api/collection/fapecft/id/508/download#page=42",
+    "notes": "The marked cipher runs follow the visual transcription. The faint carbon supports RDTU and the substance of the report. The readings of several signs differ between transcribers. The ten-word count is provisional, including ochenta. No reconstructed troop total is credited. "
+   },
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No complete parallel plaintext identified for the credited passage."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Four alphabetic rows of signs, 01–26, 27–52, 53–78 and 79–00, each counting forward through A–Z from the letters RDTU; 00 has no value.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 100,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "where": "No earlier reading of these telegrams was found in the searches listed in PRIOR_ART.md. The full Narváez (2019) and Fabela volumes remain unchecked."
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Craig Vander Galien directed the work and takes responsibility for the submission.",
+  "models": [
+   "OpenAI Codex (sign transcription, key fitting, readings and translations)",
+   "Anthropic Claude (checks against the images, regrouping by key, hole counts)"
+  ],
+  "first_date": "2026-12-11",
+  "last_date": "2026-12-11"
+ },
+ "solution": [
+  {
+   "date": "2026-12-11",
+   "kind": "transcription",
+   "what": "Transcribed the numerical passages from the images, retaining uncertain digits. For OCR-screened wires, separately collated only the passages identified in the edition.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring",
+    "key matching"
+   ],
+   "what": "Compared seven previously tested tables and fitted four row starts to training signs with a Spanish character model.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "control",
+   "what": "Replayed the selected keys on reserved signs, shuffled signs and matched passages planted outside the model corpus.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "reading",
+   "what": "Regrouped the telegrams of PRs #1861 and #1883 by key (one table per folder), as the maintainers asked; classified every bracketed word as a slip, a damaged sign, lost letters or a variant and recorded its blocker; counted cipher words and holes per telegram with replay.py.",
+   "result": "worked"
+  },
+  {"date": "2026-12-11", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 144 tokens, 54 types, es-modern order 4: reading -3.723 per letter; random keys -6.529 (z 6.5); key annealed onto shuffled ciphertext best -2.587 (mean -2.75, z -6.8); annealer on the real text -2.737. Verdict: underdetermined.", "result": "partial"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-11", "model": "es-modern", "file": "validation.tsv", "tokens": 144, "types": 54, "tokens_per_type": 2.67, "score": -3.723, "nulls": {"random keys": {"n": 200, "mean": -6.529, "sd": 0.431, "max": -5.503, "z": 6.5, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.75, "sd": 0.143, "max": -2.587, "z": -6.8, "p": 1.0}}, "power": -2.737, "verdict": "underdetermined", "notes": "claimed per-occurrence score -3.723; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached -2.737"}, 
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Fitted to the training signs of 5784 alone (87 signs); RDTU led the next row starts by 8 nats, and the 58 reserved signs scored 0 of 199 shuffles. The carbon is faint. 00 has no value.",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.4545,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "10 of 22 cipher words read, 12 holes, counted per telegram from the word audits by replay.py (each word once; a bracketed word is a hole). Losses of unknown extent are listed in NOTES.md and not counted.",
+  "verification": ["key confirms", "matched control"],
+  "key_evidence": "Fitted to the training signs of 5784 alone (87 signs); RDTU led the next row starts by 8 nats, and the 58 reserved signs scored 0 of 199 shuffles. The carbon is faint. 00 has no value.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "vandergalien",
+    "role": "solution",
+    "date": "2026-12-11",
+    "note": "Craig Vander Galien directed the AI-assisted transcriptions, readings and translations."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "5784",
+    "label": "5784 · Enrique Estrada → Álvaro Obregón · 1916-05-11",
+    "state": "read in part",
+    "language": "es",
+    "transcription": "telegrams/5784/transcription.txt",
+    "decryption": "telegrams/5784/decryption.tsv",
+    "reading": "telegrams/5784/reading.md",
+    "translation": "telegrams/5784/translation.md",
+    "cipher_markup": "⟦⟧",
+    "summary": "Estrada sends a numerical return for the Yaqui columns. The provisional tally begins with twenty-five, apparently battalions, and separately counts officers and troops. Several digits are indistinct and several number words are defective. No reconstructed force total is credited. Estrada states in clear text that he sent the same message to Calles.",
+    "cipher_words": 22,
+    "holes": 12,
+    "read_share": 0.4545,
+    "note": "10 of 22 cipher words read; 12 holes, each listed with its blocker in NOTES.md. Counted by replay.py."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "5784: d, batwl?ones (batallones), ochn (ocho), regimiejtzncos (regimiejtzncos?), nasaron (pasaron), rewista (revista), cuarensaidos (cuarenta y dos?), msmcjentotrdintjqficiameoyontce (msmcjentotrdintjqficiameoyontce?), quinientns (quinientos), bo (bo?)",
+    "blocker": "illegible",
+    "detail": "a damaged, faint, overtyped or doubtful sign on the only scan; listed under Transcription doubts where the digit itself is in doubt"
+   }
+  ]
+ }
+}

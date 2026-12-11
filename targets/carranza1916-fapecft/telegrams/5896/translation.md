@@ -1,0 +1,3 @@
+# Catalogue 5896 · Álvaro Obregón → Venustiano Carranza · 1916-04-29
+
+Your coded message yesterday informs me of reports received at First Headquarters about the landing of [military supplies] and equipment for the enemy near Acapulco and a probable attack on that port by Salgado, who is expecting a consignment of supplies for the purpose. I also acknowledge the orders transmitted to the transports Guerrero, Carranza and Pacífico. Allow me to inform you that the Guerrero has [instructions] to load the remaining artillery at Guaymas and take [it] to Manzanillo. I would be much obliged if you would modify your orders to let the Guerrero perform that service before taking up the watch that you ordered.
