@@ -128,8 +128,8 @@ letter reads: class **not read**, method not solved (Tomokiyo's key applied, kep
 
 ## Remaining gaps
 - 500 Colbert 390 p. 139 as a whole decoded, not read (ll. 8-14 mostly unread runs and code words; reading audit 22 Oct 2026; re-read 23 Oct, 0.25) - blocker: no-key-material; the 15 Dec 1562 cipher (pp. 117-118, 949 signs) aligned with La Ferriere I 449-450 on 23 Oct (r2j) and pp. 125-126 inspected: the open signs ẟao, aʓ, ℛ, ℞ and the ẟ + superscript code words do not occur in it, and the common-sign values it measures do not close the runs (`c390_p139_reread_log.md`)
-Measured 5 Oct 2026 with `measure.py` (strict: only words the signs give at attested values count; 2308 tokens): sense 0.79, probable 0.15, unread 0.06.
-- fr. 3181 f. 55 decoded, not read (v8 23 Oct 2026: 0.50 clean sentences; 0.80 sense): l.2 ꝥ, ɼ ᑲ; l.4 "10 ᑲ ɗ xy ee z r"; l.8 "ß La ᑲ ᑲ z 10 9 z"; l.9 "‡ G̃ ꜧ ᑲ ᑲ ɗ ᑲ ᑲ"; l.12 "h Ə"; slips (ayt tenu, deliberay, monstrrer, sessions) - blocker: no-key-material (issue #1708, 10 Dec 2026: the pair ᑲᑲ of ll. 8, 9, 11 now has two glossed witnesses, f. 57 *passer* and f. 58 *asseurance* (sign by sign, round 34), so it is ss and the ss words are workable, not blocked: re-tokenise the pairs in `f55_v2.txt` and re-measure; l. 3 εʃ has one, f. 58 *Surquoy*; the other signs listed stay unglossed); the signs occur in no glossed passage in this hand (f.57-58 aligned in full); re-viewed on native crops 5 Oct, no new value
+Measured 5 Oct 2026 with `measure.py` (strict: only words the signs give at attested values count; 2308 tokens): sense 0.79, probable 0.15, unread 0.06. Re-measured 10 Dec 2026 (round 37, f. 55 re-tokenised): 2307 tokens, sense 0.803, probable 0.142, unread 0.055.
+- fr. 3181 f. 55 decoded, not read (round 37, 10 Dec 2026: sense 0.873 by `measure.py`, 94 read of 112 cipher words with each unread run counted as one word; 4 of 8 clean sentences on explicit holes): l.2 ꝥ, ɼ ᑲ; l.4 "10 ᑲ ɗ xy ee z r"; l.8 ß before *dessain*; l.9 "‡ G̃" before *yssue*; l.11 ɾ in *mes{…}e*; l.12 "h Ə" before *Trante*; slips (ayt tenu, monstrrer) - blocker: no-key-material; these signs occur in no glossed passage in this hand (f.57-58 aligned in full; the last three rows of the f.57 cipher, glossed in the f.58 margin, were read in round 37 and hold none of them). The doubled hook = ss (glossed in *passer*, *asseurance*, *dress*) and εʃ = quoy (f.58 *Surquoy*, probable) are applied: *deliberay*, *dessain*, *yssue*, *sessions* now read from the glosses (round 37)
 - 500 Colbert 390 pp. 357-358 decoded, not read (v8 23 Oct 2026: 0.27 clean sentences; 0.82 / 0.76 sense): p.357 l.3-4 "6 d 9 ∿ io ꭓ | d λ ʒ ‡ ϑ d Z ℒ d ¢ ⊤̸ d", l.5 head, l.8 avoir / l'effect, l.13 afairres; p.358 s'offrira, esperer, [ajour/gouver]nement, lumiere, remects - blocker: no-key-material; each needs a value no gloss gives (∿ = n, sh = r)
 - 500 Colbert 392 p. 231 decoded, not read (v8 23 Oct 2026: 0.17 clean sentences; 0.83 sense): maue, ſ λ ², ‡‡ ~, πꝫ (twice), "ꞁꞁ ℌ z 9 ‡‡", "La ƀ ſſ z", fc 7, conseil, comme en, leurs - blocker: no-key-material; these shapes occur once or twice and in no glossed passage of Colbert 390 pp.189-231
 - 500 Colbert 390 p. 139 (0.70 sense): l.2 ā; l.4 "ſ mJ z ʓ G k ẓ ƀ"; l.5 "io ƀ η"; l.8 "ſ λ ſſ ♯ z k ß" and end; l.10-11 "de me donner" (ℊ, ‡‡ unsupported); l.12 ẟao + "ſ σ aʓ 9 ẓ La ſ ƀ"; l.13-14 ẟao + "ʓ k 9 ẓ m io ʓ η ſ ß x1"; code words ẟ, ẟao - blocker: no-key-material; ẟ+superscript are code words and ẟao, aʓ occur in no gloss, key or the 15 Dec 1562 letter (aligned 23 Oct 2026, r2j: there ā = g, ẟ = r)
@@ -328,4 +328,44 @@ of their own (= s each), and then `aligned/f55.txt` and `measure.py` need a re-r
 review, and the f. 55 figures (0.80 sense, 0.50 clean sentences) are unchanged. The class is unchanged as well: f. 55 is
 decoded, not read, because its other runs (l. 2, l. 4, the sign before *dessain*, l. 9 before *yssue*, l. 11 *mes{…}e*,
 l. 12) still have no glossed value. The target stays not read.
+
+### Round 37 (10 Dec 2026): f. 55 re-tokenised; the end of the f. 57 cipher; "dresser" and the looped x
+
+Checked on the full-size images through the openapi.bnf.fr IIIF route (view 36 for f. 55, view 38 for f. 57; crops
+at native resolution, not kept).
+
+- **The hooks of f. 55 on the page.** l. 6: *La ᑲ 6 10 x̶ ᑲ ...*: one hook between d and l, so *deliberay*, as Rannou
+  said; `f55_v2.txt` had two `e` tokens there. l. 8: *ß La ᑲ ᑲᑲ z 10 9 z*: a single hook, then a joined pair: *d e ss a
+  i n*, **dessain** with no letter supplied; `f55_v2.txt` had only two hooks there. l. 9: *‡ G̃ ꜧ ᑲᑲ ɗ ᑲ La*: **yssue**,
+  then *de ce concile*; `f55_v2.txt` had four hooks there, the page has three. l. 11: *¢ ᑲ ᑲ ᑲ 10 ꞓ 9 ¢*: *s e ss i o n
+  s*, **sessions**. So the transcription is corrected at these four places, and the pairs get a token of their own:
+  `hs=s` for each hook of a pair (glossed in *passer* on f. 57 and *asseurance* on f. 58). l. 3: the εʃ sign takes the
+  candidate *quoy* (`e2=quoy|-|n`; one glossed witness, f. 58 *Surquoy*), read as probable.
+- **Re-measured** (`aligned/f55.txt` and `f55_reading.md` updated, `measure.py`): f. 55 sense **0.873** (was 0.798),
+  probable 0.090 (0.132), unread 0.037 (0.070), 400 tokens (401; one hook fewer). All four letters: sense 0.803 (0.790)
+  over 2,307 tokens. By words in `aligned/f55.txt`: **94 read of 112 cipher words**. That counts the six unread runs
+  `{n}` as one word each, so the holes, 18 at least, are a lower bound (was 89 of 108). *deliberay*, *dessain*,
+  *yssue* and *sessions* now read from the key and the glosses; *quoy* is probable. The partial reading's sentences
+  are unchanged on the explicit-hole measure: 4 of 8 clean (`research/reading_audit/v2_score.py`), hole rate 0.154
+  (0.168). The plain measure drops from 3 of 8 to 2 of 8, because *dessain* and *yssue* are not in the word list.
+  f. 55 stays **decoded, not read**: the runs of l. 2, l. 4, the sign before *dessain* (ß), l. 9 before *yssue*
+  (‡ G̃), l. 11 (ɾ) and l. 12 still have no glossed value.
+- **The end of the f. 57 cipher (the round-33 / round-34 contradiction): resolved.** The cipher of f. 57 does not stop
+  at "point ouy". Its last two and a half rows carry the opening of the f. 58 margin. The end of the third row from the
+  bottom reads *... ſ 9 m d | ᑲ ɳ µ xɳ*, i.e. *[inst]ance enve[rs]*. The next row ends *... z m d V ß ⊏ ¢ ... La h̲ ᑲ ᑲᑲ*,
+  i.e. *a ce qu'ils ... dress*. The last row reads *ʒ ɕʃ µ ſſ # z ā ᑲ La d ¢ ✗ ꝥ ᑲ ɳ ε z 9 ¢ ā ‡ at m ᑲ h̲ ſſ # z uß ß
+  g d*: *[r] le voyage des [..] enfans [..] par ce royaulme*. Only values already glossed are used (ɕʃ = le, µ = v,
+  ſſ = o, # = y, ā = g, La = d, at = par, m = c, uß = u, ß = l, small g = m), plus ε = f in *enfans*, which is read from
+  the gloss here. So the f. 57 margin glosses its cipher only as far as "point ouy". The rest of the f. 57 cipher,
+  "instance envers celle a ce qu'ils soient passez de dressé le voyage des enfans par ce royaulme", is glossed at
+  the head of the f. 58 margin, and the f. 58 cipher opens with *avec asseurance*. The two clear foot lines of f. 57
+  stand below this cipher. The round-33 note ("the cipher stops at point ouy") is corrected. Signs between *des* and
+  *enfans*, and after *enfans* (✗ ꝥ, ā ‡), were not given values.
+- **"dresser" (Rannou's point 1C): seen on the page.** The end of the second-last cipher row of f. 57 is *La h̲ ᑲ ᑲᑲ*
+  (d r e ss), and the last row opens with ʒ. That fits the margin's *dressé* or Rannou's *dresser*, with one e not
+  written. So the pair is ss here as well, a third glossed place, though the word lacks a letter.
+- **The looped sign of f. 55 l. 7 (Rannou's x of *Xpienté*): seen, not settled.** On the page the sign after *la*
+  (`phi` in `f55_v2.txt`) is a closed loop with a tail, followed by *ƅ 10 ᑲ 9 G ᑲ̃* (p i e n t e). The x signs seen in
+  the last rows of f. 57 (*ʃʃ ʒ ✗ı x ɳ*) are plain crosses. Rannou compares it with the x of *euix* on f. 57, which was
+  not looked at here. *chrestiente* stays probable.
 
