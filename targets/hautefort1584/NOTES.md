@@ -205,10 +205,14 @@ The [edition of the opening page](f207r/README.md) identifies Romolon with Remol
 
 The [lower half of f. 207v](f207v/README.md) gives Alexandre’s offer of a cavalry or infantry command and the means to make war independently. The looped lambda gives rr in *guerres*, *guerre*, *s’arresta*, *erreur* and three conditional forms of *pouvoir*. The seven contexts correct the earlier editions of the later leaves.
 
+## Lesdiguières’s answer and his report
+
+On [f. 208r](f208r/README.md) Lesdiguières says he could accept nothing without the king of Navarre’s knowledge and consent. The conversation stopped there. Calignon says Lesdiguières regretted losing the opportunity to hear more and reported the approach immediately. Later in the account the captain who served as marshal of his company is probably Esprit Michel, sieur de Beauregard.
+
 ## Remaining gaps
 
 - ff. 158v-161v of the first hand, beyond the measured lines (f. 158r ll. 21-24, f. 160r cipher, f. 160v l. 16-end, f. 161r l. 15-end, f. 161v) - blocker: not-attempted; untranscribed or transcribed once, workable with the present key
-- ff. 207r-209r of the second hand beyond f. 207v ll. 1-11 - blocker: not-attempted; ff. 207r and 208r now have two transcriptions (Claude Fable 5.2 for Brice Dudout; Larry Beck with ChatGPT, PR #1015), f. 207v ll. 12-25 now collated against Beck from independent image readings, ff. 207r, 208v and 209r independently collated throughout against Fable’s earlier rows; neither key is frozen and tested on these pages beyond f. 207v ll. 1-11, so a checked transcription and reading are workable
+- ff. 207r-209r of the second hand beyond f. 207v ll. 1-11 - blocker: not-attempted; ff. 207r and 208r now have two transcriptions (Claude Fable 5.2 for Brice Dudout; Larry Beck with ChatGPT, PR #1015), f. 207v ll. 12-25 now collated against Beck from independent image readings, ff. 207r, 208r, 208v and 209r independently collated throughout against Fable’s earlier rows; neither key is frozen and tested on these pages beyond f. 207v ll. 1-11, so a checked transcription and reading are workable
 - f. 209v now has a nine-line transcription in the project’s notation. Code 13 and the sign after *avons* remain open. See [the edition and controls](f209v/README.md).
 - ff. 158-161: one letter or two (f. 160r opens with its own salutation, f. 159v carries an address) - blocker: not-attempted; to be settled on the images and the clear passages
 - The contemporary interlined glosses on ff. 158, 160, 161 (masked in the measured portions) - blocker: not-attempted; to be transcribed, they are partial plaintext for the key

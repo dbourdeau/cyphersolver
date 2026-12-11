@@ -60,7 +60,7 @@
    },
    "transcription": {
     "by": "llm from images",
-    "source": "ff. 207r, 208r, 208v, 209r: Claude Fable 5.2 (API run for Brice Dudout, 16 Nov 2026), one pass from Gallica crops (f207-209/transcription_fable.txt, sign codes f207-209/GLYPHS-hand2.md); f. 207v ll. 1-11: Claude (Opus 5.5), two passes after the key was frozen (f207v/). The nine closing rows on f. 209v, previously reported by impossiblebearclaw, are now in f209v/lines.tsv (minimumnz with OpenAI Codex, 11 Dec 2026). A collation of independent image readings for all 25 lines of f. 208v is in f208v/lines.tsv. The 25 rows on f. 209r were independently collated in f209r/lines.tsv. The 26 rows on f. 207r are collated in f207r/lines.tsv. On f. 207v ll. 12–25, new image readings are collated in f207v/lines.tsv against Beck’s rows.",
+    "source": "ff. 207r, 208r, 208v, 209r: Claude Fable 5.2 (API run for Brice Dudout, 16 Nov 2026), one pass from Gallica crops (f207-209/transcription_fable.txt, sign codes f207-209/GLYPHS-hand2.md); f. 207v ll. 1-11: Claude (Opus 5.5), two passes after the key was frozen (f207v/). The nine closing rows on f. 209v, previously reported by impossiblebearclaw, are now in f209v/lines.tsv (minimumnz with OpenAI Codex, 11 Dec 2026). A collation of independent image readings for all 25 lines of f. 208v is in f208v/lines.tsv. The 25 rows on f. 209r were independently collated in f209r/lines.tsv. The 26 rows on f. 207r are collated in f207r/lines.tsv. On f. 207v ll. 12–25, new image readings are collated in f207v/lines.tsv against Beck’s rows. On f. 208r, all 26 rows were collated with both earlier transcriptions in f208r/lines.tsv.",
     "image_quality": "good",
     "notes": "f. 207v was kept blind (never sent to Fable) and measured once. The training transcription is a single LLM pass (≈ 3,000 signs, 67 doubtful readings listed by the model)."
    }
@@ -334,12 +334,12 @@
     "summary": "Calignon reports how Lesdiguières came to meet Seigneur Alexandre at modern Remollon near Gap. The next morning Lesdiguières went out for recreation in the direction from which Alexandre was expected.",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.905,
+    "read_share": 0.906,
     "reading_review": {
      "grade": "B",
      "by": "OpenAI Codex, independent reading reviewer",
      "date": "2026-12-11",
-     "note": "I checked the French against the sign and mechanical rows and the manuscript on BnF Français 15568 f. 207r, view 215 right, and checked the closing word against the f. 207v opening. The English conveys the two reports: the money and jewels carried on the German journey, and Calignon’s account of how Lesdiguières arranged to meet Alexandre. The corrected D 8 sequence in autrement is visible; a different, blotted glyph still interrupts nom. The unassigned sign following gentil, orthographic normalizations in seigneur and autres, opening symbols, two name-like groups, and subject or auxiliary before portées limit precision. The cash amount cinquante mil is alphabetic and the coin unit is qualified. The Bremen custody receipt establishes a jewel deposit; neither that witness nor the independent place-name attestations verify the cash sum or the reported meeting. The recto and verso jointly give ébat. I count 182/201 French word positions unmarked (90.5%). This count includes the clear salutation and one position for each of four gaps as a minimum, and counts ébat once; fifteen further positions are marked as conjectural. Grade B, read in part. Independent AI reading review."
+     "note": "I checked the French against the sign and mechanical rows and the manuscript on BnF Français 15568 f. 207r, view 215 right, and checked the closing word against the f. 207v opening. The English conveys the two reports: the money and jewels carried on the German journey, and Calignon’s account of how Lesdiguières arranged to meet Alexandre. The corrected D 8 sequence in autrement is visible; a different, blotted glyph still interrupts nom. The unassigned sign following gentil, orthographic normalizations in seigneur and autres, opening symbols, two name-like groups, and subject or auxiliary before portées limit precision. The cash amount cinquante mil is alphabetic and the coin unit is qualified. The Bremen custody receipt establishes a jewel deposit; neither that witness nor the independent place-name attestations verify the cash sum or the reported meeting. The recto and verso jointly give ébat. I count 182/201 French word positions unmarked (90.5%). This count includes the clear salutation and one position for each of four gaps as a minimum, and counts ébat once; fifteen further positions are marked as conjectural. Grade B, read in part. Independent AI reading review. The further comparison with the plural pronoun on f. 208r.12 supports conjectural qu’ilz followed by a separate y on line 5. Revised minimum count 183/202 (90.6%), with fifteen conjectures and four gaps. Grade B."
     }
    },
    {
@@ -362,6 +362,28 @@
      "by": "Independent OpenAI Codex reviewer",
      "date": "2026-12-11",
      "note": "F. 207v, lines 12–25 only. Checked all fourteen source lines in view 216 left, the start of 208r, the frozen strings and both editions as sentences. The employment, carte blanche, cavalry, infantry and alternative of separate war are legible. The two local guerre(s) forms and s’arresta and erreur on adjacent folios distinguish rr from u in conditional forms; the latter alone are ambiguous. The closed loop is visible in all seven rr.tsv positions. The seven marked positions are pouvoit, parmi, dicte, dict, et, mieulx and entendre; the last is a damaged cross-folio join with tendre on 208r. The final sign on line 23 is uncrossed q and yields t, leaving mieulx an emendation. 1 = b in baileroit and bien is supported by both contexts and by other words in the same hand. The revised English places both marked expansions of said with their nouns and renders pour suivre une fortune as fit to pursue his fortune. The report records an offer, with no claim that its terms were independently confirmed."
+    }
+   },
+   {
+    "doc": "fr15568-f207-209",
+    "label": "fr. 15568 f. 208r, all 26 lines, 1584",
+    "transcription": [
+     "f208r/lines.tsv"
+    ],
+    "decryption": [
+     "f208r/decryption.tsv"
+    ],
+    "reading": "f208r/reading_fr.txt",
+    "translation": "f208r/reading_en.txt",
+    "summary": "Lesdiguières asked about the king of Navarre’s role. His insistence on the king’s knowledge and consent ended the exchange. Calignon said he later regretted speaking so soon and alerted the king at once.",
+    "language": "fr",
+    "state": "read in part",
+    "read_share": 0.927,
+    "reading_review": {
+     "grade": "B",
+     "by": "Independent OpenAI Codex reviewer",
+     "date": "2026-12-11",
+     "note": "I checked the French and English as sentences against all 26 lines of the right-hand leaf in BnF Français 15568, view 216, its frozen decode and adjacent page joins. Minimum 177/191 French word positions (92.7%) are unmarked. The first and last words count once. Que lhors preserves every letter in quelhors, and contemporary Dauphinois correspondence independently attests that spacing. The corrected English distinguishes Navarre’s conditional participation from the request that Lesdiguières decide for himself. Calignon relates that Lesdiguières sent immediate word; the clause about hearing Beauregard shortly afterwards follows. The company possessive remains his, and mareschal de sa compaignie does not supply des logis. The three small descending signs support a plural ending at 208r.12 and 207r.5,24, without fixing its precise spelling. The blot in estoient, the damaged negative, the edited personaige and the seven occurrences of 15 remain marked, together with the cross-folio entendre and other conjectures. Historical testimony supports Beauregard’s diplomatic contacts and his visit to Navarre, without separately verifying his past company office."
     }
    },
    {
@@ -498,7 +520,7 @@
     "role": "transcription",
     "date": "2026-12-11",
     "source": "f209v/README.md",
-    "note": "With OpenAI Codex, reconciled f. 209v transcription and bilingual edition, checking the earlier reading of impossiblebearclaw. Comparisons for gamma, K, Lv, 32 and the identification of Alexandre. Also collated ff. 208v and 209r and compared the hooked c/cc and proposed p with earlier leaves. Collated the opening recto, identified Romolon with modern Remollon and joined the last word ébat across ff. 207r–v. Collated f. 207v ll. 12–25 and checked the rr sign across the letter, confirming impossiblebearclaw’s closing conditional."
+    "note": "With OpenAI Codex, reconciled f. 209v transcription and bilingual edition, checking the earlier reading of impossiblebearclaw. Comparisons for gamma, K, Lv, 32 and the identification of Alexandre. Also collated ff. 208v and 209r and compared the hooked c/cc and proposed p with earlier leaves. Collated the opening recto, identified Romolon with modern Remollon and joined the last word ébat across ff. 207r–v. Collated f. 207v ll. 12–25 and checked the rr sign across the letter, confirming impossiblebearclaw’s closing conditional. New edition of f. 208r with comparison of three possible plural endings and the identification of Captain Beauregard."
    },
    {
     "who": "beck",
