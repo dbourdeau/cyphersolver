@@ -146,3 +146,14 @@ Use x=340–3340 on the folio 91 image and y=2100–2240, 2270–2410, 2430–25
 - **91L10 g9 is 123 (an).** The rounded terminal has an opening like the open 3 in 583. Both keys have *an* for 123. Kvant also uses an alphabetically inferred *an* for 120, but the entry for 123 is witnessed in a gloss. This yields *anciens* without relying on the alphabetical inference.
 - **91L11 g5 tentatively reads 168.** The terminal digit is dark and looks folded at its foot; the 6s of 666 on the same line are open and sweep higher. Both keys give *c* for 168. In Kvant's replay `526 219 402 168 622` gives literal `predilectio`.
 - **91L12 g4 is 607.** Compare its final short stroke with the longer loop and curved descender of 9 in 499 three groups earlier. With Kvant's key the sequence `499 579 581 607` gives *passat*; C02 assigns doubled *tt* to the last group.
+
+### 91L13–16
+
+For these lines use x=320–3340 and y=2780–2930, 2950–3100, 3120–3270 and 3280–3440 respectively. The table marks a witnessed null as `(null)` and an unresolved value as `?` here.
+
+- **91L13 g16 is 218** (both keys *de*). The terminal 8 resembles that in the opening 218. At g18 the rising figure immediately before 219 is crossed by a curving stroke from above. The visible written sequence favors **17**, a null, over 117.
+- **91L14 g3 is 508** (*pour*). The last figure has a compact paired loop like the ending of 628 later in the line. At g5 the central figure appears angled like 4, favoring **142?**. Neither key has a value for 142, so *pour les … autres* remains partial.
+- **91L15 g18 is 539.** Compare the middle digit's upper bend and rounded lower end with the 3 of the preceding 553. The final digit has a long descending stroke much like the 9 in the following 609. Kvant's value *qua* yields literal `remarquat` from `555 421 553 539 609`. The syntax and ending still need interpretation.
+- **91L16 g6 is 406** (*li* in both tables), with a closed middle figure. The four groups `507 406 619 540` give *politique* in both keys.
+- **91L16 g12 is 362.** Its initial digit has the same open form as the 3 of 395 earlier on the line. It gives *imperatrice* in C02 and *perat* in Kvant's key.
+- **91L16 g18–19 are 136 401.** The middle digit of the first group has two rounded strokes. The second group ends in a straight slanted stroke, as in 401 at the end of 91L17. Kvant's key now gives *avec le*, immediately before the group read as *Roi* at the start of the next line.
