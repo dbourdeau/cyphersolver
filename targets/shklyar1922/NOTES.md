@@ -1,0 +1,42 @@
+# Four Series G radiograms intercepted in Ukraine, 1922
+
+The number n from 001 through 900 represents the two letters at the row and column of n−1 in a row-major 30-by-30 square. Six digits contain two such numbers. The alphabet follows the Polish analysts’ gloss on no. 32/ch. The extreme tail was partly inferred on no. 30/ch. The sign transcribed э often divides words.
+
+| Catalogue | Date | Correspondents | Exact words | Contents |
+|---|---|---|---:|---|
+| 6959 | 4 Feb 1922 | Mark Shklyar → Revolutionary Military Council member Degtyarev | 119 | Shklyar asks Degtyarev to replace Dybenko and the divisional chief of staff. He asks for an urgent reply by radio. |
+| 6960 | 26–28 Jan 1922 | Kyiv report, UKR → RAK, signatories uncertain | 38 | The military and civil departments’ losses are valued in rubles. The report says equipment and clothing were valued at the latest Kyiv market prices. |
+| 6962 | Feb 1922, probably before 20 Feb | Red Cossack corps, Primakov in signature block → station and divisional officials, via Lwów | 165 | Seed-grain and food trains bound for the RSFSR are being robbed in transit. The order calls for guards, three-person commissions at junctions and a report by 20 February. |
+| 6963 | Early 1922, relay on day 10 | RAT station → recipient unidentified, Division 15 commander mentioned | 15 | The writer complains of unfit replacements, uniforms and the absence of free rations. He asks the commander of Division 15 to issue instructions. |
+
+## Verification
+
+The gloss on no. 32/ch reproduces 25 calibration values and eight separate letter pairs on its final line. The final pages of 6959, 6960 and 6962 and the last four lines of 6963 retain intelligible passages. On blind samples from 6960, 6962 and 6963 the true alphabet beat all 500 permuted alphabets. The complete corrected copies of 6962 and 6963 also beat all 500. The phrases selected after reading are descriptive checks.
+
+Run `python3 targets/shklyar1922/replay.py` from the repository root. Run `python3 targets/shklyar1922/check_blind.py` to compare the independent numerical transcriptions with random keys. The local freeze has no external timestamp.
+
+The 119 words for 6959 include one disputed segmentation (столь). The stricter alternative is 118. For 6962 the first two glossed rows are excluded. The complete re-collated final page gives примаков. The earlier copy left a divider after примак.
+
+## Transcription doubts
+
+- 6959, p. 72, row 13 — read: ------; checked: image, decode, independent transcription; A dash occupies the third group position. No digits have been supplied. On p. 73 the copyist wrote 163 over the last triple of 162366. The edition follows that correction.
+- 6960, pp. 81–82 — read: ambiguous digits as transcribed; checked: image, decode, independent transcription; The independent copy differs in fourteen of 102 sampled body groups. It supports the market-price note. Several estimates and the signatures remain damaged.
+- 6962, pp. 106–110 — read: 082250 and 486338, among the recollated groups; checked: image, decode, independent transcription; Raised 8 has two small lobes above the baseline. The first groups give ВЦИК and семз[ерн] where the Polish analysts annotated the same letters. The typescript gives only five digits in 40934. All changed fields are listed in collation.tsv.
+- 6963, p. 120 — read: 084326, 133801, 858758; checked: image, decode, independent transcription; The raised 8 recurs in the request to the division commander. Ambiguous digits under ink strokes and dots remain masked. The lower four lines survive independently of the missing opening.
+
+## Remaining gaps
+
+- Pencil and typescript damage, missing openings and the losses report signatures. See the question marks in the transcription and brackets in the parallel readings. (blocker: illegible)
+
+## Escalation
+
+- [x] siblings — Compared no. 32/ch and the four subsequent bodies.
+- [x] clear-pages — The running gloss on 32/ch and the annotations on the first surviving lines of 6962 supplied calibration.
+- [x] known-keys — Checked the grid against the period annotations, retaining the provisional divider.
+- [x] print — Compared the documentary collections and phrase searches in PRIOR_ART.md.
+- [x] key-rebuild — Eight final-line digraph correspondences on 32/ch test the reconstructed order separately from calibration.
+- [x] retry — Re-read all five sheets of 6962 and the whole of 6963 from the images and applied the same alphabet.
+
+## Source
+
+The archive, shelfmarks, scan links, page ranges and PDF digests are listed in [sources.tsv](sources.tsv). The Russian editions and English translations are under [telegrams](telegrams/). Brackets mark conjectural letters, words and expansions. A bare ellipsis marks damage of unknown extent.

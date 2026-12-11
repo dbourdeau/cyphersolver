@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "target": "kopp1920",
+  "title": "Kopp to Chicherin, SALAMBO no. 673, Berlin to Moscow, 7 December 1920",
+  "documents": [
+    {
+      "id": "6645",
+      "read": "read in part",
+      "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660, part 5, original radiogram 673, Berlin relay 109, WBH ff. 680–681, edited PDF p. 120–121",
+      "date": "7 Dec 1920",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Viktor Kopp, Berlin → Georgy Chicherin, Moscow, relaying [Łapiński]",
+      "language": "Russian",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No contemporary interlinear or plaintext attached to these sheets."
+      },
+      "length": {
+        "tokens": 151,
+        "distinct": 150,
+        "unit": "code groups",
+        "file": "frozen/6645.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703135346id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_5.pdf#page=120",
+        "notes": "The report records allegations. There is no second telegram known to use this permutation. An overstrike could give policii in the independent copy. The strict count excludes three transmitted stops."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Single columnar transposition of Russian in Latin letters. The indicator SALAMBO 90749 agrees with a 749-letter body once one repeated group is collapsed. The permutation of 23 columns was recovered with the published Cyphersolver Stomoniakov solver and its Russian Wikipedia language model.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 26,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "not applicable",
+    "word_division": "partial"
+  },
+  "conditions": {
+    "first_date": "2026-12-10",
+    "last_date": "2026-12-11",
+    "human_role": "Craig Vander Galien directed the work.",
+    "models": [
+      "OpenAI Codex",
+      "Claude",
+      "Gemini"
+    ],
+    "prior_solution": {
+      "exists": "unknown",
+      "where": "See PRIOR_ART.md for the search scope and the period glosses.",
+      "found": "not found",
+      "used": false
+    },
+    "attack": "ciphertext-only",
+    "inputs": [
+      "images"
+    ]
+  },
+  "solution": [
+    {
+      "kind": "transcription",
+      "what": "Transcribed the surviving cipher body indicated by each catalogue entry. Unclear groups are marked.",
+      "result": "worked"
+    },
+    {
+      "kind": "verification",
+      "what": "Re-encryption restores all 749 positions, including the uncertain letter. On the withheld 40% of the Wikipedia corpus the observed four-gram log score is −3.39794, against a maximum of −4.87497 for 2,000 shuffled permutations (z = 26.12). The text-specific 112-position masked search failed, selecting width 35. The same-budget shuffled search reached +0.1811 against +1.5320 for the intact wire. Planted width-15, -23 and -25 controls recovered their permutations.",
+      "result": "partial"
+    },
+    {
+      "kind": "reading",
+      "what": "Compared the literal with independent image readings. Supplied words and uncertain passages are bracketed in the Russian and English texts.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Single columnar transposition of Russian in Latin letters. The indicator SALAMBO 90749 agrees with a 749-letter body once one repeated group is collapsed. The permutation of 23 columns was recovered with the published Cyphersolver Stomoniakov solver and its Russian Wikipedia language model.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "key": "recovered",
+    "key_file": "frozen/key.json",
+    "provenance": "contributed",
+    "verification": [
+      "independent verification",
+      "matched control"
+    ],
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "date": "2026-12-11",
+        "note": "Directed the AI-assisted decipherments and editions."
+      },
+      {
+        "who": "bourdeau",
+        "role": "identification",
+        "note": "Catalogued and vetted the CAW intercepts with Codex."
+      },
+      {
+        "who": "gemini4carbon",
+        "role": "verification",
+        "note": "tttzqw with Gemini 4 Carbon supplied the published Stomoniakov solver and Wikipedia-only statistical controls reused here. The key for no. 673 was recovered separately."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "6645",
+        "label": "6645 · 7 Dec 1920 · Viktor Kopp, Berlin → Georgy Chicherin, Moscow, relaying [Łapiński]",
+        "state": "read in part",
+        "language": "ru",
+        "transcription": "frozen/6645.txt",
+        "decryption": "telegrams/6645/literal.txt",
+        "reading": "telegrams/6645/reading.md",
+        "translation": "telegrams/6645/translation.md",
+        "summary": "Kopp relays a report about Urbanowicz’s memorandum on a prospective Soviet embassy in Warsaw and the resignation of railway minister [Bartel].",
+        "note": "46 exact lexical tokens. The report records allegations. There is no second telegram known to use this permutation. An overstrike could give policii in the independent copy. The strict count excludes three transmitted stops.",
+        "reading_review": {
+          "grade": "B",
+          "by": "OpenAI Codex (edition review)",
+          "reader_kind": "model",
+          "independent": false,
+          "date": "2026-12-11",
+          "note": "This editorial grade covers the surviving connected passages. Gemini independently transcribed a sample and checked the underlying reading. The report records allegations. There is no second telegram known to use this permutation. An overstrike could give policii in the independent copy. The strict count excludes three transmitted stops."
+        }
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Overstrikes, uncertain letters and missing or substituted letters in the intercept",
+        "blocker": "illegible",
+        "detail": "The literal records damaged groups and unknown signs. Brackets in both languages identify editorial readings. Individual limits are listed for each telegram."
+      }
+    ],
+    "class": "read in part",
+    "fraction_read": 0.4742268041237113,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "46 of 97 lexical tokens in words.tsv. Transmitted stops and separator signs excluded."
+  }
+}
