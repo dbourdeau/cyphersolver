@@ -1393,8 +1393,14 @@ sense. The other exposure (frame 3 x=1300–1670,
 y=1457–1504) shows the same ten cells. The bracket
 in position five looks open on the right in both,
 consistent with the v required by this candidate.
-Its two points remain indistinct. Both exposures
-show a short word in ordinary handwriting after
+Its two points remain indistinct. The sixth cell
+(frame 4 x=1405–1411, y=1484–1491 and frame 3
+x=1399–1405, y=1471–1478) has a single dark point
+above the foot, with a lighter strip between the
+point and the upright. The same distinction separates
+m from c in the main letter's two *mich* runs. This
+supports m and gives `c{eoy}{dnx}s{blv}mire{dnx}`
+for the ten cells. Both exposures show a short word in ordinary handwriting after
 the run, then a comma and probable *und*. The
 short word is unclear. The candidate stays
 provisional and the object of the verb remains open. [Diary, note 1023](https://diglib.hab.de/edoc/ed000228/print/1642_all.pdf?edoc_ed000228=cafcbf9e9deaf9be61e34bd40ac3a972#page=84)
