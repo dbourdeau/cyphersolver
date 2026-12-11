@@ -152,3 +152,30 @@ box (224, 1114, 353, 1176) and compare it with the
 same box in the recto registered into verso
 coordinates. The position-based equivalent is
 `python inspect_signs.py SCANS sevens.png --context v15.5 r16.22 r16.23 v13.30 v14.24`.
+
+### Separating the three, its stem and its upper bar
+
+At **v15.8** the upper bar is much darker in the verso
+image than on the registered recto. The rounded lobes
+and long descender are visible beneath it. This differs
+from the plain crossed three at **v15.10**, **v13.7**
+and **r5.2**, and from the stemless three with an
+upper bar at **v15.13**. Keep the overbar and
+descender in the coordinate observation. The comparison
+supplies no second example of the entire form.
+
+At **v15.15** the apparent double downstroke overlaps
+two dark upright strokes on the registered recto, so
+the resemblance to **r6.23** cannot establish the
+foreground outline. At **v15.23**, the short lower
+horizontal and tall crossing upright align with recto
+ink. The verso's two low curves remain visible, but a
+comparison with **v7.2** shows no comparable raised
+seven. Both positions stay unclassified.
+
+~~~sh
+python targets/medici733/inspect_signs.py SCANS /tmp/medici-last-line-threes.jpg \
+    v15.8 v15.10 v13.7 r5.2 v15.13 v13.22
+python targets/medici733/inspect_signs.py SCANS /tmp/medici-last-line-bars.jpg \
+    v15.15 r6.23 v3.18 v15.23 v7.2
+~~~
