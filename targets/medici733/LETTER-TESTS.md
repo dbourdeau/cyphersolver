@@ -517,3 +517,55 @@ for omit_loop in (False, True):
                     if len(refs) > 1 and any(loan for loan, _, _ in refs)]
             print(omit_loop, bases, length, hits)
 ~~~
+
+### Image check of the one possible four-sign extension
+
+Allow one aligned position to contain an unclassified
+sign, and require all other positions to agree. Across
+ordinary line breaks and with the same three cipher
+sections as above, exactly one nonoverlapping match
+of length four touches the loan. It is the existing
+triple at r19.25 and v13.29 extended by **r19.28**
+and **v14.1**. With five through eight positions
+there is no match meeting the one-position allowance.
+Ignoring the marks on classified signs gives the same
+results at these lengths.
+
+On the registered crops v14.1 has a pointed arch meeting
+a horizontal and a central descending stem. The reverse
+has a crossing at this site, but the pointed upper
+outline is stronger on the face being read. R19.28 and
+its exemplar r10.25 have a squared left junction and a
+rising diagonal. The scans give no basis for identifying
+v14.1 as that form. Keep it unclassified and retain the
+three-sign repeat. To inspect the comparison, run
+`python inspect_signs.py /path/to/scans check.png v14.1 r19.28 r10.25 v13.31`.
+[Recto scan](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134185)
+· [Verso scan](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134186)
+
+To replay the search, use `sections` and `parts` above:
+
+~~~python
+for bases in (False, True):
+    for length in range(4, 9):
+        windows = [
+            (loan, entries[i:i + length])
+            for (_, loan), entries in sections.items()
+            for i in range(len(entries) - length + 1)
+        ]
+        hits = []
+        for i, (loan, left) in enumerate(windows):
+            for other_loan, right in windows[i + 1:]:
+                if not (loan or other_loan):
+                    continue
+                if {ref for ref, _ in left} & {ref for ref, _ in right}:
+                    continue
+                pairs = [(a, b) for (_, a), (_, b) in zip(left, right)]
+                if bases:
+                    pairs = [(parts[a][0] if a != "?" else a,
+                              parts[b][0] if b != "?" else b) for a, b in pairs]
+                if (sum("?" in pair for pair in pairs) == 1
+                        and all(a == b or "?" in (a, b) for a, b in pairs)):
+                    hits.append((left[0][0], right[0][0]))
+        print(bases, length, hits)
+~~~
