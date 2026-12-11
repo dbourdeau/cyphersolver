@@ -2268,3 +2268,23 @@ assignment. This supports the sense and consonant at
 consonant open.
 [Castillo, 20 May, PDF p. 1](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2046.pdf#page=1)
 · [Castillo, 26 May, PDF pp. 1 and 3](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2047.pdf#page=3)
+
+### 2026-12-12 — A regional witness for *trabaxo*
+
+Diego de Albítez, writing from Santo Domingo on 20 November
+1527, describes the overland journey to Trujillo in terms of
+both hardship and danger. The printed edition uses
+*asaz trabaxo e peligro*. Oviedo's account of a river
+journey uses *con harto trabaxo*, the same construction as
+the working reading of the cipher. These attest **x** in
+regional descriptions of difficult journeys. They complement
+Castillo's own printed *trabajos* and *travajo*.
+
+In the cipher's accepted words the two examples of **x**,
+in *traxo* and *Truxillo*, both use `dottedX`. There is
+no accepted example of **j**. The singleton at position 87
+is `rightLegLoop`. The attested **x** spelling therefore
+offers a contextual reading without an established **x**
+assignment for this sign. Keep the word bracketed.
+[Albítez, PDF p. 2](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2063.pdf#page=2)
+· [Oviedo, PDF p. 35](https://sajurin.enriquebolanos.org/docs/CCBA%20-%20SERIE%20CRONISTAS%20-%2005%20-%2002.pdf#page=35)

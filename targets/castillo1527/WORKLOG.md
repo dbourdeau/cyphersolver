@@ -92,3 +92,4 @@
 - 2026-12-12 — Verified all three bar4low positions. The word poblados remains the only project lexicon fit without the shared sign or the other town passages. The conflicting letter in trabajo is provisional.
 - 2026-12-12 — Compared all three bar4low forms, including the recto occurrence on both published plates. The head and stem variation does not yield a consistent feature separating the proposed j from the two b readings.
 - 2026-12-12 — Corrected the earlier positional comparison of trabajo. The shared bar4low at 85 represents b in all three proposed words. The singleton at 87 is the unresolved final consonant.
+- 2026-12-12 — Found the regional trabaxo spelling in Albítez's 1527 account of reaching Trujillo. Both accepted instances of x in Castillo use dottedX, leaving the singleton in traba?o unassigned.
