@@ -56,3 +56,4 @@
 - 12 December 2026. Cross-checked the Austrian Varia carton dates against the three early files already indexed under Cyphersolver no. 512. No dated item or manuscript image identified as a parallel to the Prague reply.
 - 12 December 2026. Paired the 36-3-11 catalogue lead with the dated 36-3-12 Medinaceli locator and identified the 1715 inventory of Grana secretary Seilern's estate papers. The individual cipher files still lack verified dates.
 - 12 December 2026. Traced the Seilern family papers to Brno references and the appointment citation to Turba. Checked the dates of two additional catalogued correspondence runs, both later than the Madrid mission.
+- 12 December 2026. Identified Seilern's 1684 ennoblement file as Reichsadelsakten 390.6 and the contemporary surname Seiler. A second catalogue copy of Turba did not yield the appointment pages.

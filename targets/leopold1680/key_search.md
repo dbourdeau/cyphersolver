@@ -906,3 +906,22 @@ Seilern witness from the Madrid mission.
 [Kreutz, appointment and n. 32](https://regionalia.blb-karlsruhe.de/files/25949/BLB_Ladenburger_Jahrbuch_2015.pdf#page=16)
 · [Turba, digital edition](https://doi.org/10.57962/regionalia-26120)
 · [Historical commission report, PDF p. 20](https://www.hlk.steiermark.at/cms/dokumente/12687906_147004545/c01f0e8c/HLK-Bericht_07_1901.pdf#page=20)
+
+The Austrian archive plan resolves the general
+*Reichsadelsakten Seilern* citation to three entries
+for this man. The earliest is **AVA, Adelsarchiv,
+Reichsadelsakten 390.6**, dated **28 October 1684**.
+It records his admission to knightly nobility as
+*Edler Herr von Seilern*. Kreutz explains that the
+grant changed the surname from **Seiler**. Search
+pre-1684 records, including signatures and printed
+indexes, under that earlier form as well as the
+later catalogue heading. Entries 390.7 and 390.8
+concern subsequent elevations. The catalogue does
+not identify the 1680 appointment or any Madrid
+dispatch in these files. The Google Books record
+provides a second locator for Turba's biography,
+but the cited pages still could not be retrieved.
+[Reichsadelsakten, entries 390.6–390.8](https://archivinformationssystem.at/archivplansuche.aspx?ID=2722062)
+· [Kreutz on the name change](https://regionalia.blb-karlsruhe.de/files/25949/BLB_Ladenburger_Jahrbuch_2015.pdf#page=16)
+· [Turba, Google Books catalogue](https://books.google.com/books?id=yInRAAAAMAAJ)
