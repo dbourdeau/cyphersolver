@@ -5042,7 +5042,7 @@ charter and danger passage at 137–277 and all the word
 types in the price out of the evidence. **520 pesos** is
 the unique exact fit on each face independently. The
 nearest amount outside the 500s is **220 pesos**, at four
-edits on the recto and three on the verso. **530 pesos**
+edits using either face. **530 pesos**
 costs three on each face. This checks the hundreds as
 well as the tens without treating the 300 pesos in the
 20 May letter as a candidate for the same expense.
