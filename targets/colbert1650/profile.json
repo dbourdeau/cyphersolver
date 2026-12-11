@@ -168,6 +168,33 @@
     "key matching"
    ],
    "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Escalation pass. siblings: no other target, catalogue entry, lead or DECODE record holds the Colbert-Le Tellier correspondence of 1650 (clair460alpha, bouillon1650, clair460bar, clair460num, colbert, letellier use other ciphers); clear-pages: Gallica views f57, f71, f77 next to the relations hold a clear letter of 11 Sept 1650 (p. 131), the 22-sign letter of p. 103 and blank pages, no decipherment; known-keys: Tomokiyo's Cipher 1 and the November glosses are the key in use, they give 96 = ra and nothing for 31, hbar, vl; GL.htm has nothing on this correspondence; the sign on p. 97 ll. 20-21 is a plain 96, not a misread 97.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "literature search",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Print search for a decipherment of either relation (the gap held not-attempted before): Clement t. I nos. 18-22 read in the archive.org OCR text (cipher letters of fr. 6884 printed in clear, nothing on the 5-6 Sept panic, Tallon or the grand maitre's grievance), Tomokiyo's louisxiv0 article (table as image; fr. 6884 f. 109 named), GL.htm, web searches with phrases of the relation: not found. Blocker stays fr. 6884, not digitised; Gallica full text (Cloudflare) and Dumaine/Chéruel full text not searched here.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "solver",
+   "technique": [
+    "language-model scoring"
+   ],
+   "what": "key-rebuild by language-model context (targets/colbert1650/escalation_rebuild.py, fr-1600-letters and fr-1650-rome): every candidate value of 96, 53, vl and the unhooked 11 put in its word with two words either side. 96 = re ranks first over the four words together (-160.8 against ra -178.4); 53 = fi first; vl: u and o level; the unhooked 11 spelled ti gives larttillerie and i gives lartillerie (i first), and key_review.csv rejects the November attestation of an unhooked 11. No value is applied: a language model ranks spellings and is not outside evidence. retry: no hole regraded, counts unchanged (181 of 204).",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -216,7 +243,7 @@
    {
     "item": "53 = fi in deffioit, vl = u in l'advis, unhooked 11 in l'artillerie",
     "blocker": "too-short",
-    "detail": "Each value rests on one word."
+    "detail": "Each value rests on one word; the unhooked 11 spells larttillerie with ti and lartillerie with i, and its November attestation is rejected in key_review.csv (language-model ranking, 11 Dec 2026, is not evidence)."
    },
    {
     "item": "signs in the binding: e[scrit], pie[ce], maistr[e], dernie[re]",
