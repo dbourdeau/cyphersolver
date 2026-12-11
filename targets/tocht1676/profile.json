@@ -21,7 +21,7 @@
         "location": [
           "interlinear"
         ],
-        "source": "Reported by the contributor: a contemporary Dutch gloss over all four cipher lines (vandergalien/period_gloss.md); not seen here (image server refused from this session); the catalogue vetting of 6 Dec 2026 saw no continuous reading.",
+        "source": "A contemporary Dutch gloss written word by word over all four cipher lines (vandergalien/period_gloss.md), confirmed on the contributor's crop of scan 0108 left on 10 Dec 2026; the catalogue vetting of 6 Dec 2026 missed it on the overview image.",
         "partial": false
       },
       "length": {
@@ -33,8 +33,8 @@
       "transcription": {
         "by": "llm from images",
         "source": "Nationaal Archief scan 0108 (3500 px IIIF), by the contributor",
-        "image_quality": "unknown",
-        "notes": "Contributor's transcription (OpenAI Codex), with four doubtful groups kept as alternatives; not checked on the image here."
+        "image_quality": "good",
+        "notes": "Contributor's transcription (OpenAI Codex), with four doubtful groups kept as alternatives; all 77 groups compared with his crop of scan 0108 left on 10 Dec 2026 (double-loop sign read as 8): no differences; the first figure of ?38/58 stays blotted. The gloss is small and close above the numbers."
       }
     }
   ],
@@ -69,7 +69,7 @@
   "conditions": {
     "prior_solution": {
       "exists": "in archive",
-      "where": "Reported by the contributor: the interlinear gloss over the cipher on scan 0108 left; the sibling letter on scan 0087 is glossed too",
+      "where": "The interlinear gloss over the cipher on scan 0108 left (seen on the contributor's crop, 10 Dec 2026); the sibling letter on scan 0087 is glossed too",
       "found": "before attempt",
       "used": true
     },
@@ -80,15 +80,16 @@
     "attack": "archive decipherment",
     "tools": [
       "contributor's replay (code/replay.py, not run here)",
-      "word-by-word check of the ledger against key.json (round 29)"
+      "word-by-word check of the ledger against key.json (round 29)",
+      "image check on the contributor's crops of scans 0108 and 0087 (10 Dec 2026)"
     ],
-    "human_role": "Craig Vander Galien directed AI agents that transcribed the passage and its gloss, aligned a key from the glossed sibling 0087 and replayed it; the maintainer review (round 29) checked the ledger against the key but could not open the image.",
+    "human_role": "Craig Vander Galien directed AI agents that transcribed the passage and its gloss, aligned a key from the glossed sibling 0087 and replayed it; the maintainer review (round 29) checked the ledger against the key, and on 10 Dec 2026 the gloss and all 77 groups against the contributor's crops of the scans.",
     "models": [
       "OpenAI Codex and Anthropic Claude (contributor's agents)",
       "maintainer review by Claude (AI agent) for Daniel Bourdeau, round 29"
     ],
     "first_date": "2026-12-09",
-    "last_date": "2026-12-09"
+    "last_date": "2026-12-10"
   },
   "solution": [
     {
@@ -100,7 +101,7 @@
     {
       "date": "2026-12-08",
       "kind": "key from source",
-      "what": "Contributor: 130 values aligned from the glossed sibling letter on scan 0087; decoded alone they read 20 of 26 words of the target (comparison/sibling-only/).",
+      "what": "Contributor: 125 values aligned from the glossed sibling letter on scan 0087 (130 in key.json with the gloss values from this passage); decoded alone they read 20 of 26 words of the target (comparison/sibling-only/).",
       "technique": [
         "plaintext matching"
       ],
@@ -129,13 +130,22 @@
       "kind": "verification",
       "what": "Brice Dudout (issue #1656, with AI agents; not checked on the image here) reports independently, on a 5,000 px copy of scan 0108, a decipherment of the time over each of the four cipher lines; his reading of the gloss agrees in substance with the contributor's, with spelling differences and a different last word (geextrasoort / geexcuseert). Recorded in round 32; the image check still decides it.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "verification",
+      "what": "Image check on the contributor's crops of scan 0108 left and 0087 right (cut by him from the Nationaal Archief IIIF images; the NA server itself still not opened here): the gloss stands word by word over all four cipher lines, from the first group to the last, and its words match reading_nl.md (the glossing hand often shapes e like o: hooft, mooten, hobbon); line 3 reads 'ende dat', not 'wilde dat'; the last word is unclear in the gloss and given by the cipher as geexcuseert, not geextrasoort; all 77 groups of transcription.txt agree with the crop (double-loop sign = 8); doubts q, 60 and round 0 confirmed as transcribed, the first figure of ?38/58 stays blotted. The 0087 crop shows the sibling's ~45 lines of the same system glossed throughout.",
+      "technique": [
+        "key matching"
+      ],
+      "result": "worked"
     }
   ],
   "outcome": {
     "class": "read",
     "key": "recovered",
     "method": "read from existing decipherment",
-    "method_basis": "On the contributor's report, a contemporary gloss stands over every cipher line of scan 0108 left; his key, aligned on the glossed sibling 0087, reproduces it. Not yet confirmed on the image.",
+    "method_basis": "A contemporary gloss stands word by word over every cipher line of scan 0108 left (seen on the contributor's crop, 10 Dec 2026); his key, aligned on the glossed sibling 0087, reproduces it.",
     "first_break": false,
     "contribution": [
       "transcription",
@@ -159,7 +169,7 @@
       {
         "who": "contemporary",
         "role": "key or decipherment used",
-        "note": "the interlinear gloss over the cipher on scan 0108 left and over the sibling on scan 0087 (as reported by the contributor)",
+        "note": "the interlinear gloss over the cipher on scan 0108 left and over the sibling on scan 0087 (seen on the contributor's crops, 10 Dec 2026)",
         "date": "1676",
         "source": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/%40270/file/NL-HaNA_3.01.18_270_0108"
       },
@@ -173,21 +183,16 @@
       {
         "who": "dudout",
         "role": "verification",
-        "note": "independent report of the contemporary gloss over the cipher on scan 0108 left, and of a third glossed Van der Tocht letter (scans 0158-0159), with AI agents; not checked on the image here",
+        "note": "independent report of the contemporary gloss over the cipher on scan 0108 left (confirmed on the image 10 Dec 2026; his readings 'wilde dat' and 'geextrasoort' are not), and of a third glossed Van der Tocht letter (scans 0158-0159), with AI agents",
         "date": "2026-12-09",
         "source": "https://github.com/dbourdeau/cyphersolver/issues/1656"
       }
     ],
     "gaps": [
       {
-        "item": "the gloss and the digits on scan 0108 left, and the sibling 0087, not seen here",
-        "blocker": "workable",
-        "detail": "the scans are online but the Nationaal Archief hosts are refused by this session's network proxy (not an outside blocker); the catalogue vetting saw no continuous gloss; Brice Dudout (issue #1656) independently reports the gloss"
-      },
-      {
         "item": "duysent: first group blotted (?38/58)",
         "blocker": "illegible",
-        "detail": "the reported gloss gives the word"
+        "detail": "the gloss writes the word over it; the other six groups spell -uysent"
       }
     ],
     "texts": [
@@ -205,9 +210,9 @@
         "summary": "Van der Tocht reports in confidence that the Elector of Brandenburg, short of a thousand rixdollars, had to approach one of his servants who had grown rich, and that they would be excused.",
         "reading_review": {
           "grade": "A",
-          "by": "Claude (AI agent), maintainer review round 29",
-          "date": "2026-12-09",
-          "note": "reading_nl.md read as Dutch against decryption.txt and the reported gloss: one coherent sentence; one hole (duysent, blotted group). Not compared with the image.",
+          "by": "Claude (AI agent), maintainer review",
+          "date": "2026-12-10",
+          "note": "reading_nl.md read as Dutch against decryption.txt and the gloss as seen on the contributor's crop of scan 0108 left: one coherent sentence matching the gloss word for word (spelling normalised); one hole (duysent, blotted group, written in the gloss).",
           "reader_kind": "model",
           "independent": false
         }
@@ -217,6 +222,6 @@
       "vandergalien/key.json",
       "vandergalien/key_extensions.tsv"
     ],
-    "notes": "Issue #1601 by Craig Vander Galien (CraigVG). In progress: the image check of the gloss is owed before a write-up."
+    "notes": "Issue #1601 by Craig Vander Galien (CraigVG). Gloss confirmed on his crops of the scans on 10 Dec 2026; written up 10 Dec 2026."
   }
 }

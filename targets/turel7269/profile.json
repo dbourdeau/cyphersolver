@@ -91,7 +91,7 @@
     {
       "date": "2026-12-11",
       "kind": "verification",
-      "what": "An independent sign transcription and a search on the reserve alone reproduced the key.",
+      "what": "An independent sign transcription was made, and a search on the reserve and margin of the first transcription, without the opening, reproduced the key.",
       "result": "worked"
     },
     {
@@ -102,6 +102,12 @@
         "language-model scoring"
       ],
       "what": "Statistical validation (docs/_validate.py): 285 tokens, 22 types, fr-modern order 4: reading -1.876 per letter; random keys -7.707 (z 7.7); key annealed onto shuffled ciphertext best -4.152 (mean -4.241, z 26.7); annealer on the real text -1.876. Verdict: pass.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "what": "Write-up: re-ran verify.py (66 of 68 words, 43 of 45 in the reserve; the saved reserve search gives one optimum, snitupecar) and cut the message from the 702 x 454 px card image in Cartafana Canard 36 p. 13; the lines look consistent with transcription.tsv, but not every sign was re-checked: at that size the handwritten R and 2 are hard to tell apart. Built the sign-by-sign reveal from key.json: it reproduces the decoded lines (case and the unread initial aside).",
       "result": "worked"
     }
   ],
@@ -185,7 +191,7 @@
         "note": "Craig Vander Galien directed the reading and review."
       }
     ],
-    "method_basis": "A guessed opening supplied the initial fit. An independent ciphertext-only search on the reserve and margin recovered all ten assignments.",
+    "method_basis": "A guessed opening supplied the initial fit. A search on the reserve and margin of the first transcription, without the opening or the first key, recovered all ten assignments.",
     "contribution": [
       "transcription",
       "key recovered"

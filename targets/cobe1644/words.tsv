@@ -1,0 +1,232 @@
+n	line	word	signs	internal_count	outside_supported_nulls	why_not
+1	A01	den	6 2 hook	yes	yes	
+2	A02	den	6 2 hook	yes	yes	
+3	A02	nechsten	hook 2 n b 7 + 8 tri 2 hook	yes	yes	
+4	A02	in	t hook	yes	yes	
+5	A03	abordnen	r e c m 6 hook 2 hook	yes	yes	
+6	A03	möchten	mars c: n b 8 hash tri 2 hook	yes	yes	
+7	A04	eizt	2. t W 8	yes	yes	
+8	A04	hochgedacht	b c n b f 2 hash l 6 r n b 8	no	no	null without support: l
+9	A04	dero	6 tri 2 m c	yes	yes	
+10	A05	herrn	b 2 m o tri m hook	yes	yes	
+11	A05	bruder	e m 9 + p 6 tri 2 m	no	no	null without support: p
+12	A05	freundbrüderlich	a m 2 + 9 hook 6 e m 9: 6 tri 2 m 4 t n b	yes	yes	
+13	A06	ersucht	2 m 7 + 9 n b 8	yes	yes	
+14	A06	ihro	t b m c	yes	yes	
+15	A06	diselbe	6 t 7 tri 2 venus2 4 e 2	yes	yes	
+16	A07	bey	e 2 tt	yes	yes	
+17	A07	dero	6 venus2 2 m c	yes	yes	
+18	A07	vorhabenden	hook2 c m b r e 2 hook 6 dblbar 2 hook	yes	no	null without support: dblbar
+19	A07	expetition	2 venus1 d 2 dblbar 8 t 8 t c hook	no	no	null without support: dblbar; single-use value: venus1 = x
+20	A08	so	7 c	yes	yes	
+21	A08	viel	hook2 t 2 g 4	yes	no	null without support: g
+22	A08	zu	W 9	yes	yes	
+23	A08	freundbruderlichen	a m 2 + 9 hook 6 e m 9 hash 6 g 2 m 4 t n b 2 hook	yes	no	null without support: g
+24	A08	gefallen	f 2 a r leo 2 hook	yes	yes	
+25	A09	sein	7 dblbar 2 t hook	yes	no	null without support: dblbar
+26	A09	in	t hook	yes	yes	
+27	A09	dero	6 hash 2 m c	yes	yes	
+28	A09	auf	r 9 a	yes	yes	
+29	A09	eine	2. t hook 2	yes	yes	
+30	A09	geringe	f 2 m t hook f 2	yes	yes	
+31	A10	zeit	W 2 t 8	yes	yes	
+32	A10	nur	hook 9 m	yes	yes	
+33	A10	etwa	2 hash 8 orb r	yes	yes	
+34	A10	drey	6 m 2 tt	yes	yes	
+35	A10	zum	W 9 mars	yes	yes	
+36	A10	längsten	4 r: hook f 7 dblbar 8 tri 2 hook	yes	no	null without support: dblbar
+37	A11	vier	hook2 t 2 m	yes	yes	
+38	A11	wochen	orb c n b 2 hook	yes	yes	
+39	A11	ausser	r 9 pthin 2 m	yes	yes	
+40	A11	den	6 2 hook	yes	yes	
+41	A11	verwährten	hook2 2 m orb r: b m 8 g 2 hook	yes	no	null without support: g
+42	A12	plätzen	d 4 r: 8 W 2 hook	yes	yes	
+43	A12	stätten	7 dblbar 8 r: lambda 2 hook	yes	no	null without support: dblbar
+44	A12	den	6 venus2 2 hook	yes	yes	
+45	A12	lauffplaz	4 r 9 pbar d 4 r W	yes	yes	
+46	A12	vergönnen	hook2 2 m f c: dumbbell 2 hook	yes	yes	
+47	A13	wolten	orb c 4 dblbar 8 tri 2 hook	yes	no	null without support: dblbar
+48	A13	versicherung	hook2 2 m 7 t n b 2 m 9 hook f	yes	yes	
+49	A14	ohn	c b hook	yes	yes	
+50	A14	einige	2 t hook t f 2	yes	yes	
+51	A14	beschwerung	e 2 merc2 7 n b orb 2 m 9 hook f	yes	no	null without support: merc2
+52	A15	armer	r m mars 2 m	yes	yes	
+53	A15	underthanen	9 hook 6 dblbar 2 m 8 b r hook 2 hook	yes	no	null without support: dblbar
+54	A15	hergehen	b 2 m f 2 b 2 hook	yes	yes	
+55	A16	so	7 c	yes	yes	
+56	A16	sich	7 t n b	yes	yes	
+57	A16	samlen	7 r mars 4 dblbar 2 hook	yes	no	null without support: dblbar
+58	A16	würden	orb 9: m 6 dblbar 2 hook	yes	no	null without support: dblbar
+59	A16	umb	9 mars e	yes	yes	
+60	A17	ihren	t b m 2 hook	yes	yes	
+61	A17	baren	e r m 2 hook	yes	yes	
+62	A17	pfenning	d a 2 dumbbell t hook f	yes	yes	
+63	A17	leben	4 hash 2 e 2 hook	yes	yes	
+64	A17	sonst	7 c hook 7 hash 8	yes	yes	
+65	A17	sich	7 t n b	yes	yes	
+66	A18	geleitlich	f 2 hash 4 o 2 t 8 hash 4 t n b	yes	yes	
+67	A18	halten	b r 4 hash 8 g 2 hook	yes	no	null without support: g
+68	A18	solten	7 c 4 g 8 dblbar 2 hook	yes	no	null without support: dblbar; null without support: g
+69	A19	mit	mars t 8	yes	yes	
+70	A19	disem	6 t 7 hash 2 mars	yes	yes	
+71	A19	beding	e 2 dblbar 6 t hook f	yes	no	null without support: dblbar
+72	A20	so	7 c	yes	yes	
+73	A20	weit	orb 2 t 8	yes	yes	
+74	A20	sich	7 t n b	yes	yes	
+75	A20	erklärt	2 m 3 dblbar 4 r: m 8	yes	no	null without support: dblbar
+76	A20	vor	hook2 c m	yes	yes	
+77	A20	allen	r leo 2 hook	yes	yes	
+78	A21	dingen	6 t hook f 2 hook	yes	yes	
+79	A21	müsten	mars 9: hash 7 tri 8 + 2 hook	yes	yes	
+80	A21	vergewissert	hook2 2 m f 2 orb t pthin 2 m 8	yes	yes	
+81	A21	sein	7 hash 2 t hook	yes	yes	
+82	A22	wass	orb r pthin	yes	yes	
+83	A22	intention	t hook 8 hash 2 hook 8 t c hook	yes	yes	
+84	A22	bey	e 2 tt	yes	yes	
+85	A22	disem	6 t 7 venus2 2 mars	yes	yes	
+86	A23	sey	7 hash 2 tt	yes	yes	
+87	A23	ob	c e	yes	yes	
+88	A23	diselbe	6 t 7 hash 2 + 4 e 2	yes	yes	
+89	A23	sich	7 t n b	yes	yes	
+90	A23	der	6 venus2 2 m	yes	yes	
+91	A23	sachen	7 r n b 2 hook	yes	yes	
+92	A24	wider	orb t 6 hash 2 m	yes	yes	
+93	A24	theilhafftig	8 b 2 t 4 b r pbar 8 t f	yes	yes	
+94	A24	machen	mars r n b 2 hook	yes	yes	
+95	A24	wurden	orb 9 m: 6 hash 2 hook	no	no	single-use value: m: = r
+96	A25	nicht	hook t n b 8	yes	yes	
+97	A26	sich	7 t n b	yes	yes	
+98	A26	dises	6 t 7 hash 2 o 7	yes	yes	
+99	A26	wercks	orb 2 m n 3 g 7	yes	no	null without support: g
+100	A26	nicht	hook t n b 8	yes	yes	
+101	A26	annehmen	r hook hook 2 b mars 2 hook	yes	yes	
+102	B01	verstatten	hook2 2 m 7 dblbar 8 r lambda 2 hook	yes	no	null without support: dblbar
+103	B01	würden	orb 9: m 6 o 2 hook	yes	yes	
+104	B01	auf	r 9 a	yes	yes	
+105	B01	welch<en>	orb 2 dblbar 4 n b	no	no	letters not in the signs: en; null without support: dblbar
+106	B02	fall	a r leo	yes	yes	
+107	B02	zumahl	W 9 mars r b 4	yes	yes	
+108	B02	mit	mars t 8	yes	yes	
+109	B02	obangeregten	c e r hook f 2 m 2 f 8 dblbar 2 hook	yes	no	null without support: dblbar
+110	B02	conditionibus	n c hook 6 t 8 t c hook t e 9 dblbar 7	yes	no	null without support: dblbar
+111	B03	es	2. dblbar 7	yes	no	null without support: dblbar
+112	B03	nemlich	hook 2 mars 4 t n b	yes	yes	
+113	B03	ohn	c b hook	yes	yes	
+114	B03	der	6 dblbar 2 m	yes	no	null without support: dblbar
+115	B03	armen	r m mars 2 hook	yes	yes	
+116	B04	leut	4 dblbar 2 tri 9 + 8	yes	no	null without support: dblbar
+117	B04	beschwerung	e 2 7 n b orb 2 m 9 hook f	yes	yes	
+118	B04	daher	6 r b 2 m	yes	yes	
+119	B04	gehe	f 2 b 2	yes	yes	
+120	B04	alles	r leo 2 venus2 7	yes	yes	
+121	B04	umb	9 mars e	yes	yes	
+122	B05	den	6 pshort 2 hook	no	no	null without support: pshort
+123	B05	baren	e r m 2 hook	yes	yes	
+124	B05	pfenning	d a 2 dumbbell t hook f	yes	yes	
+125	B05	bezahlt	e 2 W r b 4 + 8	yes	yes	
+126	B05	werde	orb 2 m 6 dblbar 2	yes	no	null without support: dblbar
+127	B05	geschehen	f 2 7 n b 2 b 2 hook	yes	yes	
+128	B06	lassen	4 r pthin 2 hook	yes	yes	
+129	B06	wollen	orb c leo 2 hook	yes	yes	
+130	B06	sich	7 t n b	yes	yes	
+131	B06	die	6 t 2	yes	yes	
+132	B06	jenige	sun 2 hook t f 2	yes	yes	
+133	B07	so	7 c	yes	yes	
+134	B07	werben	orb 2 m e 2 hook	yes	yes	
+135	B07	werden	orb 2 m 6 dblbar 2 hook	yes	no	null without support: dblbar
+136	B07	in	t hook	yes	yes	
+137	B07	dero	6 dblbar 2 m c	yes	no	null without support: dblbar
+138	B07	ausser	r 9 pthin 2 m	yes	yes	
+139	B08	den	6 dblbar 2 hook	yes	no	null without support: dblbar
+140	B08	verwährten	hook2 2 m orb r: b m 8 hash 2 hook	yes	yes	
+141	B08	plätzen	d 4 r: 8 W 2 hook	yes	yes	
+142	B08	stätten	7 dblbar 8 r: lambda 2 hook	yes	no	null without support: dblbar
+143	B08	auf	r 9 a	yes	yes	
+144	B09	vorgedachte	hook2 c m f 2 dblbar 6 r n b 8 hash 2	yes	no	null without support: dblbar
+145	B09	zeit	W 2 t 8	yes	yes	
+146	B09	lang	4 r hook f	yes	yes	
+147	B09	samlen	7 r mars 4 hash 2 hook	yes	yes	
+148	B09	mögen	mars c: f 2 hook	yes	yes	
+149	B10	versicherungen	hook2 2 m 7 t n b 2 m 9 hook f 2 hook	yes	yes	
+150	B11	sein	7 dblbar 2. t hook	yes	no	null without support: dblbar
+151	B11	solte	7 c 4 o i 8 hash 2	yes	no	null without support: i
+152	B11	wie	orb t 2	yes	yes	
+153	B11	sie	7 t 2	yes	yes	
+154	B12	ohn	c b hook	yes	yes	
+155	B12	sonderbares	7 c hook 6 hash 2 m e r m 2 g 7	yes	no	null without support: g
+156	B12	bedencken	e 2 hash 6 g 2 hook n 3 + 2 hook	yes	no	null without support: g
+157	B12	wohl	orb c b 4	yes	yes	
+158	B12	darzu	6 r m W 9	yes	yes	
+159	B13	verstehen	hook2 2 m 7 o 8 dblbar 2 b 2 hook	yes	no	null without support: dblbar
+160	B13	können	3 c: dumbbell 2 hook	yes	yes	
+161	B13	sich	7 t n b	yes	yes	
+162	B13	im	t mars	yes	yes	
+163	B14	widrigen	orb t 6 m t f 2 hook	yes	yes	
+164	B14	fall	a r leo	yes	yes	
+165	B14	zuvorders	W 9 hook2 c m 6 hash 2 m 7	yes	yes	
+166	B14	einen	2 t hook 2 hook	yes	yes	
+167	B14	grossen	f m c pthin 2 hook	yes	yes	
+168	B15	feind	a 2 t hook 6	yes	yes	
+169	B15	an	r hook	yes	yes	
+170	B15	welche	orb 2 hash 4 n b 2	yes	yes	
+171	B15	eben	2 e 2 hook	yes	yes	
+172	B15	dergleichen	6 venus2 2 m f 4 hash 2 t n b 2 hook	yes	yes	
+173	B16	zumuthen	W 9 mars 9 hash 8 b 2 hook	yes	yes	
+174	B16	würden	orb 9: m 6 hash 2 hook	yes	yes	
+175	B16	übern	9: e 2 m hook	yes	yes	
+176	B16	hals	b r 4 merc2 7	yes	no	null without support: merc2
+177	B17	zihen	W t b 2 hook	yes	yes	
+178	B17	völcker	hook2 c: 4 n 3 hash 2 m	yes	yes	
+179	B17	wegen	orb 2 f 2 hook	yes	yes	
+180	B17	der	6 hash 2 m	yes	yes	
+181	B18	in	t hook	yes	yes	
+182	B18	der	6 hash 2 m	yes	yes	
+183	B18	sicher	7 t n b 2 m	yes	yes	
+184	B18	ligen	4 t f 2 hook	yes	yes	
+185	B18	würden	orb 9: m 6 dblbar 2 hook	yes	no	null without support: dblbar
+186	B19	wie	orb t 2	yes	yes	
+187	B19	solches	7 c 4 n b 2 o 7	yes	yes	
+188	B19	selbst	7 + 2 tri 4 e 7 i 8	yes	no	null without support: i
+189	B19	besser	e 2 pthin 2 m	yes	yes	
+190	B19	bekand	e 2 3 r hook 6	yes	yes	
+191	B20	alss	r 4 pthin	yes	yes	
+192	B20	es	2 i 7	yes	no	null without support: i
+193	B20	deroselben	6 hash 2 m c 7 venus2 2 dblbar 4 e 2 hook	yes	no	null without support: dblbar
+194	B20	repraesentirt	m 2 d m qlong 7 dblbar 2 hook 8 t m 8	yes	no	null without support: dblbar
+195	B21	werden	orb 2 m 6 venus2 2 hook	yes	yes	
+196	B21	kann	3 r hook hook	yes	yes	
+197	B21	selbst	7 g 2 + 4 e 7 hash 8	yes	no	null without support: g
+198	B21	iderzeit	t 6 2 m W 2 t 8	yes	yes	
+199	B21	in	t hook	yes	yes	
+200	B21	denen	6 dblbar 2 hook 2 hook	yes	no	null without support: dblbar
+201	B22	gedancken	f 2 dblbar 6 r hook n 3 venus2 2 hook	yes	no	null without support: dblbar
+202	B22	gewe<s>en	f 2 orb 2 merc2 2 hook	no	no	letters not in the signs: s; null without support: merc2
+203	B22	behutsamlich	e 2 b 9 hash 8 + 7 r mars 4 t n b	yes	yes	
+204	B22	zu	W 9	yes	yes	
+205	B23	gehen	f 2 b 2 hook	yes	yes	
+206	B23	sich	7 t n b	yes	yes	
+207	B23	wohl	orb c b 4	yes	yes	
+208	B23	zu	W 9	yes	yes	
+209	B23	wahren	orb r b m 2 hook	yes	yes	
+210	B23	hetten	b 2 lambda 2 hook	yes	yes	
+211	B26	zu	W 9	yes	yes	
+212	B26	freundbruderlichem	a m 2 hash 9 hook 6 e m 9 dblbar 6 venus2 2 m 4 t n b 2 mars	yes	no	null without support: dblbar
+213	B27	gefallen	f 2 a r leo 2 hook	yes	yes	
+214	C01	zu	W 9	yes	yes	
+215	C01	freundlichem	a m 2 dblbar 9 hook 6 o 4 t n b 2 mars	yes	no	null without support: dblbar
+216	C01	dienst	6 t 2 hook 7 i 8	yes	no	null without support: i
+217	C02	gern	f 2 m hook	yes	yes	
+218	C02	geschehen	f 2. hash 7 n b 2 b 2 hook	yes	yes	
+219	C02	lassen	4 r pthin 2 hook	yes	yes	
+220	C04	zu	W 9	yes	yes	
+221	C07	sachen	7 r n b 2 hook	yes	yes	
+222	C07	interesse	t hook 8 hash 2 m 2 pthin 2	yes	yes	
+223	C10	ichtwas	t n b 8 orb r 7	yes	yes	
+224	C10	zu	W 9	yes	yes	
+225	C10	praejudiz	d m qlong sun 9 merc2 6 t W	yes	no	null without support: merc2
+226	C10	schaden	7 n b r 6 hash 2 hook	yes	yes	
+227	C11	nachthei<l>	hook r n b 8 b 2 t	no	no	letters not in the signs: l
+228	C11	vorgehe	hook2 c m f 2 b 2	yes	yes	
+229	C12	under	9 hook 6 hash 2 m	yes	yes	
+230	C12	dato	6 r 8 c	yes	yes	
+231	C13	friderichsburgk	a m t 6 2 m t n b 7 e 9 m f 3	yes	yes	
