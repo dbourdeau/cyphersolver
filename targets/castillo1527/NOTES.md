@@ -5947,7 +5947,7 @@ would also change the final **s** in this same word and
 break ten signs in words currently marked read, six on
 the recto and four on the verso. Changing **V** to **l**
 would repair the fifth character here but break eight
-accepted words, six on the recto and two on the verso.
+accepted words, five on the recto and three on the verso.
 Those include *navío*, *Truxillo*, *provincia* and
 *sabiendo*, each with **i** in the corresponding position.
 These costs use the reviewed sign labels throughout.
