@@ -1017,3 +1017,27 @@ for size in range(7, 12):
 python targets/medici733/inspect_signs.py SCANS /tmp/medici-nine-variant.jpg \
     r9.22 r19.5 r1.18 v9.2
 ~~~
+
+### The corner predicted at v9.18
+
+The one-sign flanks of v9.18 match those at r23.11.
+That gives a contextual prediction of the r15.8
+corner with a detached rising curl. Check the
+same-line control v9.26 and the upper-verso
+example v2.9 as well as the recto witness.
+
+The two verso controls have a dark detached
+curl directly above the corner. At v9.18 the
+upper-right marks are over the following sign.
+The area directly above the corner has no
+comparable curl. Dark parallel strokes cross the
+right part of the corner and are also present
+on the registered reverse. The corner-like
+base can be seen, but its mark and right edge
+remain unresolved. The match of the flanks
+does not establish the predicted marked family.
+
+~~~sh
+python targets/medici733/inspect_signs.py SCANS /tmp/medici-v9-context.png \
+    --context v9.18 v9.26 v2.9 r23.11
+~~~
