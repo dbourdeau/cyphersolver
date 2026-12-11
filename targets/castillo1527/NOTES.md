@@ -4789,3 +4789,38 @@ the component sizes are 1 and 1 + 3 pixels respectively.
 With edge and corner adjacency the cape has none and the
 month has one four-pixel component.
 [Mena García, PDF p. 33](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
+
+### Cape-name variants in Salcedo's commission
+
+The royal decree issued at Granada on 31 August 1526
+confirming Salcedo's jurisdiction uses four forms in
+the same passage: *cabo de honduras*, *cabo de hondura*,
+*cabo de onduras* and *cabo de las honduras*. The
+spelling and the presence of an article both vary in
+a record concerning the same cape.
+[Decree date and subject](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2025.pdf#page=1)
+· [Variants in the body](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2025.pdf#page=4)
+
+Using the two-face masks from the earlier cape test, the
+attested variants give the following edit distances.
+The comparison fixes the eight written signs after *de*
+at each occurrence.
+
+| Words after *cabo de* | First, either face | Second, recto | Second, verso |
+| --- | ---: | ---: | ---: |
+| *Honduras* | 1 | 0 | 0 |
+| *Hondura* | 2 | 1 | 1 |
+| *Onduras* | 2 | 1 | 1 |
+| *las Honduras* | 4 | 3 | 3 |
+
+The spellings in the decree leave *Honduras* the closest
+attested form at both positions. They do not explain the
+independently supported **s** where the first cape name
+would need **r**. The first name retains its conjectural
+mark.
+
+To replay from the target directory, use
+`distance(pattern, variant)` from `capacity_check.py`
+with `?on?usa?`, `honduras`, and `hondu?as` as the
+patterns and `honduras`, `hondura`, `onduras`, and
+`lashonduras` as the variants.
