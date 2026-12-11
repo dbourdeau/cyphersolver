@@ -659,3 +659,17 @@ The two repeated right-hand corners favor g in positions
 three and eight. The five-cell group and the expansion of
 K remain open. The passage thus has a probable arrival
 verb but no secure place name.
+
+The five cells between K and *angelangt* (frame 4
+x=1352–1396, y=1424–1438) fit *alhie* (“here”).
+The second cell opens to the right and may have the
+single point for l. The third opens to the left
+and gives h without a point. This supports the
+phrase *alhie angelangt* (“arrived here”). The
+letter was dated at Grol. The phrase gives the
+writer's viewpoint but leaves the subject open.
+In this occurrence *gantzen K* may fit *gantzen
+Geschütz* (“all the artillery”), since the key's
+artillery table labels a plain K *Geschütz*. The
+preposition or other wording before *gantzen*
+must be read before that expansion can be adopted.
