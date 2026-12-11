@@ -253,3 +253,16 @@ of *gewarten* followed by *hat*, so the clause may mean
 unassigned.
 
 [Johann to Wilhelm Ludwig, letter MXIX](https://www.dbnl.org/tekst/groe009arch07_01/groe009arch07_01_0132.php)
+
+## The archduke in the postscript
+
+Frame 4 x=1594–1693, y=1533–1555 contains eleven alphabetic
+cells after clear *der*. The outlines fit *ertzhertzog*,
+modern *Erzherzog* (“archduke”). In particular there are two
+┌ ∪ sequences, consistent with t-z in each part of the title.
+The replay retains the uncertain dots. The following words
+appear to read *den gleichen thun wird*. This gives a
+possible “when the archduke does the same” in the line
+following the wedge. It supplies a comparison between
+actions in the postscript. The exact action and the wedge's
+referent remain open.
