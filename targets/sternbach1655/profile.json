@@ -1,0 +1,333 @@
+{
+ "schema_version": 1,
+ "target": "sternbach1655",
+ "title": "Sternbach and Vellingk, Swedish envoys in Transylvania, 1655-57: two number ciphers, glossed and bare despatch pages (Riksarkivet R0003531-R0003532)",
+ "documents": [
+  {
+   "id": "sys1_bare_pages",
+   "read": "read in part",
+   "shelfmark": "Stockholm, Riksarkivet, Diplomatica Transsylvanica, SE/RA/2119/2119.5/2 (R0003531) image 19 and SE/RA/2119/2119.5/3 (R0003532) images 5-9, 11, 12, 14, 16",
+   "date": "1655-1656",
+   "year": 1656,
+   "country": "Transylvania",
+   "route": "Henrich Coelestin von Sternbach and Gotthard Vellingk (Swedish envoys to György II Rákóczi) -> Charles X Gustav of Sweden",
+   "places": {
+    "from": "Transylvania (Weißenburg/Alba Iulia and elsewhere)",
+    "to": "Charles X Gustav"
+   },
+   "language": "German; Latin",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No gloss on these pages; five (R0003532_00005-00007, 00014, part of 00012) are fair copies of glossed CT pages in R0003531",
+    "partial": true
+   },
+   "length": {
+    "tokens": 2868,
+    "distinct": 64,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_C_sys1.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Viktor Kvant, two AI readers (A, B), Zenodo 10.5281/zenodo.24869553",
+    "image_quality": "good",
+    "notes": "Cipher passages as listed in avkodade_C_sys1.json; R0003532_00009 checked on the image here (11 Dec 2026)."
+   }
+  },
+  {
+   "id": "sys2_page_00026",
+   "read": "read in part",
+   "shelfmark": "Stockholm, Riksarkivet, Diplomatica Transsylvanica, SE/RA/2119/2119.5/3 (R0003532), image 26",
+   "date": "14/24 Aug 1657",
+   "year": 1657,
+   "country": "Hungary",
+   "route": "Henrich Coelestin von Sternbach -> Charles X Gustav of Sweden",
+   "places": {
+    "from": "Padack (as written)",
+    "to": "Charles X Gustav"
+   },
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No gloss",
+    "partial": false
+   },
+   "length": {
+    "tokens": 48,
+    "distinct": 19,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_sys2.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Viktor Kvant, corpus D (judge), Zenodo 10.5281/zenodo.24869553",
+    "image_quality": "good",
+    "notes": "Both cipher passages checked on the image here (11 Dec 2026); the third sign of Ungarn is 35 on the image, 36 in corpus D."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "System 1 (1655-56): numbers 1-102 and a few signs (□, ⊕, △, Z, U) for letters, a few homophones and syllables (cum, con), nulls; c written for ch. System 2 (1657): numbers up to 701, no signs, letters with homophones and nulls. Both used for German and Latin.",
+  "symbol_kind": "digits and symbols",
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "dots"
+  },
+  "distinct_symbols": 64,
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "unknown",
+  "word_division": "none",
+  "notes": "distinct_symbols = system 1 signs in the C passages (measured on transcription_C_sys1.txt); system 2 has 96 distinct forms as written in corpus D (measured on transcription_sys2.txt, # and ? forms kept). The 48 signs of 00026 counted by replay/replay_sternbach.py.",
+  "diacritics": {
+   "used": false
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "Contemporary interlinear decipherments on the 22 CT pages (training text of both keys); none known for the bare passages. Szilágyi, Erdély és az északkeleti háború (1890-91) not checked",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "known plaintext",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Viktor Kvant (contributor) set the task, locked a plan with held-out pages, and filed the result with a Zenodo deposit; AI agents transcribed, trained the keys and decoded. The maintainer replay (11 Dec 2026, Claude for Daniel Bourdeau) reran both keys, cut and counted the bare passages and checked images and overlap.",
+  "tools": [
+   "contributor's solvers (not run here)",
+   "replay/replay_sternbach.py",
+   "replay/count_reading.py"
+  ],
+  "models": [
+   "AI agents named by the contributor in his deposit (not checked); maintainer replay by Claude (AI agent)"
+  ],
+  "first_date": "2026-12-02",
+  "last_date": "2026-12-11"
+ },
+ "solution": [
+  {
+   "date": "2026-12-02",
+   "kind": "transcription",
+   "what": "All 33 cipher pages of SE/RA/2119/2119.5/2-3 (22 CT, 11 C) transcribed by two AI readers, at least 95% agreement on 28; 57 disagreements on R0003532_00022-00026 settled by a judge (contributor's record, plan of 2 Dec 2026).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "key from source",
+   "what": "System 1 key by monotone forward-backward EM on 16 CT pages; held-out German R0003531_00035 SM 0.7711, Latin 00061 SM 0.7541 (null max 0.211, 0.230) (contributor's figures).",
+   "technique": [
+    "EM alignment",
+    "plaintext matching",
+    "statistical test"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "control",
+   "what": "Blind de17 substitution solve on 2,539 German system 1 signs, no glosses: 25 of 25 letter values as the EM key (contributor's figures).",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "key from source",
+   "what": "System 2 key from R0003532_00022, 00023, 00025; held-out 00024 SM 0.8941 (null max 0.256) (contributor's figures).",
+   "technique": [
+    "EM alignment",
+    "plaintext matching",
+    "statistical test"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "reading",
+   "what": "Bare pages decoded with the full keys: R0003531_00019, R0003532_00008-00009, 00011, 00012, 00016 (system 1) and 00026 (system 2); duplicates of CT pages separated by sign similarity (contributor's record).",
+   "technique": [
+    "key matching"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "Own replay (replay/replay_sternbach.py): system 2 key on corpus D gives held-out 00024 SM 0.9135 (training 0.8791, 0.8526, 0.9261). System 1 held-out pages not replayable (CT corpus not deposited); system 1 key reproduces his decodes of all 118 C-page passages sign for sign.",
+   "technique": [
+    "plaintext matching",
+    "key matching"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "transcription",
+   "what": "Image check of R0003532_00026 (both passages) and R0003532_00009 (both passages): agree, except the third sign of Ungarn on 00026, 35 on the image (key g) against 36 in corpus D.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "reading",
+   "what": "Bare passages with no CT counterpart cut into words and counted (reading_C_pages.txt, replay/count_reading.py): 215 cipher words, 58 holes, 157 read (73.0%); system 1 151 of 204, system 2 (00026) 6 of 11. In 00026, 47 = r, 51 and 68 = h, 19 = w fit every place from context (not counted).",
+   "technique": [
+    "contextual inference"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "literature search",
+   "what": "Repository, leads.json and catalogue.json: no record of R0003531-R0003532 (lead 2243 is R0003533). Szilágyi, Erdély és az északkeleti háború I-II (1890-91) found on archive.org (erdlysazsz01sziluoft, erdlysazsz02sziluoft); text download and Hungaricana refused by this session's network. DECODE (login), Tomokiyo, Lasry not searched.",
+   "technique": [
+    "other"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "reading",
+   "what": "Reading review: the bare system 1 passages and the system 2 page 00026 of reading_C_pages.txt read as Latin and German while translating them (translation_C_sys1_en.txt, translation_sys2_en.txt); coherent where read, many holes on 00011 and 00016, 00019 without sense, 00026 with five context-valued words; reading_review grade B on both entries.",
+   "technique": [
+    "other"
+   ],
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Both keys were recovered by aligning the cipher with the contemporary interlinear decipherments of the glossed pages in the same volumes and applied to the unglossed pages.",
+  "key_evidence": "Glossed CT pages (adjacent plaintext); system 2 held-out 00024 SM 0.9135 in the replay (his 0.8941, null max 0.256); system 1 held-out 0.7711 / 0.7541 and a blind solve agreeing on 25 of 25 letters (his figures, not replayed).",
+  "first_break": false,
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reading_C_pages.txt, replay/count_reading.py (bare passages with no CT counterpart)",
+  "fraction_read_unit": "words",
+  "fraction_read": 0.73,
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "kvant",
+    "role": "new cipher with solution",
+    "note": "transcription of 33 cipher pages, both keys from the glosses, held-out tests, blind control, overlap analysis and decodes of the bare pages, with AI agents; Zenodo 10.5281/zenodo.24869553",
+    "date": "2026-12-05",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1314"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "the interlinear decipherments of the 22 glossed (CT) pages",
+    "date": "1655-1657",
+    "source": "https://lbiiif.riksarkivet.se/arkis!R0003531/manifest"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "system 1 bare passages: 53 holes in 204 words (unvalued 5, 30, 74, Y; garbled stretches; lut)",
+    "blocker": "workable",
+    "detail": "more training text from the CT pages; print check"
+   },
+   {
+    "item": "R0003531_00019 elmerderogeitz (15 signs, no sense)",
+    "blocker": "workable",
+    "detail": "image not checked"
+   },
+   {
+    "item": "system 2 page 00026: 5 holes in 11 words on 47, 51, 68 and 19",
+    "blocker": "too-short",
+    "detail": "context values fit every place; no further system 2 page known"
+   },
+   {
+    "item": "system 1 held-out test not replayed: CT transcriptions not deposited",
+    "blocker": "workable"
+   },
+   {
+    "item": "Szilágyi 1890-91 and Hungaricana: refused by this session's network",
+    "blocker": "workable"
+   },
+   {
+    "item": "prior art: DECODE (login), Tomokiyo, Lasry",
+    "blocker": "workable",
+    "detail": "DECODE needs a login; the others not searched"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "sys1_bare_pages",
+    "label": "System 1 bare pages with no CT counterpart (R0003531_00019; R0003532_00008, 00009, 00011, 00012, 00016)",
+    "transcription": "transcription_C_sys1.txt",
+    "reading": "reading_C_pages.txt",
+    "language": "de",
+    "state": "read in part",
+    "read_share": 0.74,
+    "cipher_words": 204,
+    "holes": 53,
+    "summary": "Short cipher passages inside clear German and Latin: the palatinate and city of Cracow and the lands to be ceded to the Prince (Vitebsk, Lubovla, Lithuania and Russia), the Cossacks' oath, the march from Prussia into Poland.",
+    "decryption": "replay/decryption_C_sys1.txt",
+    "translation": "translation_C_sys1_en.txt",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI model), reading the Latin and German as sentences while translating it",
+     "date": "2026-12-11",
+     "reader_kind": "model",
+     "note": "Read the system 1 lines of reading_C_pages.txt as phrases while translating them (translation_C_sys1_en.txt). The passages are short cipher stretches inside clear German and Latin letters, so they read as pieces of sentences, not whole ones: 00008, 00009 and 00012 read as coherent Latin and German (the palatinate and city of Cracow, the evacuation of Cracow, the Swedish garrison, the salt mines, Vitebsk); 29 of the 47 passages carry at least one hole, heaviest on 00011 (crcouiensem, oederi, necessaris, lut, cesitudo, anncumentia, kosazis, opmidanorum) and 00016 (bueberlassndn ueberlasss, geemiet, aette, antellen); 00019 (elmer dero geitz) has no sense. B: coherent where read, with many holes. Clear text around the passages and images not seen by the reviewer."
+    }
+   },
+   {
+    "doc": "sys2_page_00026",
+    "label": "System 2 bare page R0003532_00026 (Sternbach, Padack 14/24 Aug 1657)",
+    "transcription": "transcription_sys2.txt",
+    "reading": "reading_C_pages.txt",
+    "language": "de",
+    "state": "decoded, not read",
+    "read_share": 0.545,
+    "cipher_words": 11,
+    "holes": 5,
+    "summary": "Two passages: 'nicht so sehr wieder Pohlen ... als wieder den König in Ungarn' with four signs valued from context.",
+    "decryption": "replay/decryption_sys2.txt",
+    "translation": "translation_sys2_en.txt",
+    "note": "11 Dec 2026: marked decoded, not read (5 of its 11 words valued from context alone, holes in most of the text); the translation file is kept as a working aid."
+   }
+  ],
+  "key_file": "../../research/kvant_zenodo_2026-12-05/sternbach1655/nyckel_sys1.tsv",
+  "notes": "Issue #1314 (deposit sternbach1655, research/kvant_zenodo_2026-12-05/INDEX.md). System 2 key: nyckel_sys2.tsv in the same folder. Target folder made in the 11 Dec 2026 replay round."
+ }
+}

@@ -1,0 +1,310 @@
+{
+ "schema_version": 1,
+ "target": "lilliecrona1657",
+ "title": "Gustaf Lilliecrona at Czehryn (Chyhyryn) to Charles X Gustav, June-July 1657: a Swedish letter cipher of 1-109, key recovered blind (Riksarkivet 40006078)",
+ "documents": [
+  {
+   "id": "letters_069-110",
+   "read": "read in part",
+   "shelfmark": "Stockholm, Riksarkivet, Diplomatica Muscovitica, Diplomatica Cosacica, SE/RA/2113/2113.2/1a (image series 40006078), images 069-110 (20 pages)",
+   "date": "June-July 1657",
+   "year": 1657,
+   "country": "Cossack Hetmanate",
+   "route": "Gustaf Lilliecrona (Czehryn) -> Charles X Gustav of Sweden",
+   "places": {
+    "from": "Czehryn (Chyhyryn)",
+    "to": "Charles X Gustav"
+   },
+   "language": "Swedish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "A chancery hand glossed 217 of the 227 cipher runs, often partially and often wrongly; not used by the solver",
+    "partial": true
+   },
+   "length": {
+    "tokens": 5711,
+    "distinct": 181,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Viktor Kvant, corpus D (two AI readers, adjudicated), Zenodo 10.5281/zenodo.24869549",
+    "image_quality": "fair",
+    "notes": "distinct counts unsure forms such as 37? separately (97 distinct numbers per the contributor). 069 lines 11-12 and 099 line 1 checked on the images here (11 Dec 2026): as in D. Pages 069/087, 071/089, 074/091-092 and 075/092 carry parallel text."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Numbers 1-109 (and three above 120) standing for letters of the Swedish alphabet in three homophone series with a period of about 37 (8 e, 10 r, 17 i, 6 s ... 45 e, 46 l, 47 r ... 82 e, 83 l, 84 r), written in the lines of clear Swedish letters.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "dots"
+  },
+  "distinct_symbols": 97,
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "notes": "distinct_symbols is the contributor's count of numbers (97); the three groups above 120 (500, 508, 1000) may be code words. Stray single letters in the decode may be nulls; not tested.",
+  "diacritics": {
+   "used": false
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "Contemporary chancery glosses over 217 of the 227 cipher runs in the volume, partial and often wrong; the same chancery letter table is in the 1648 Cantersten letters (targets/cantersten1648), whose table was built after this key was posted",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Viktor Kvant (contributor) set the task, locked a plan on 4 Dec 2026 before any solver run and filed the result with a Zenodo deposit; AI agents transcribed and solved. The maintainer replay (11 Dec 2026, Claude for Daniel Bourdeau) reran the key, reproduced the gloss check and cut and counted the decode.",
+  "tools": [
+   "contributor's solver (not run here)",
+   "replay/decode.py",
+   "replay/count_reading.py",
+   "replay/checks.py",
+   "replay/known_key_1648.py"
+  ],
+  "models": [
+   "AI agents named by the contributor in his deposit (not checked); maintainer replay by Claude (AI agent)"
+  ],
+  "first_date": "2026-12-04",
+  "last_date": "2026-12-11"
+ },
+ "solution": [
+  {
+   "date": "2026-12-04",
+   "kind": "transcription",
+   "what": "Twenty pages transcribed by two AI readers and adjudicated to corpus D: 5,711 number tokens, 97 distinct (contributor's record).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "statistics",
+   "what": "IC 0.0322, entropy 5.50 bits, top 30 numbers 80.2% of tokens: a homophonic letter cipher (contributor's record).",
+   "technique": [
+    "frequency analysis"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "solver",
+   "what": "Fully blind homophonic solve with a 17th-century Swedish 5-gram model, no fixed symbols, gloss column not read, 20 restarts, seeds 1 and 2: 3.549 bits per character against 50 shuffled-ciphertext nulls (median 5.71, best 5.64, z +81.1); same key from both seeds (contributor's record, not re-run).",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "control",
+   "what": "Gate B: 217 glossed blocks decoded with the blind key, mean similarity 0.6622 against 20 frequency-matched null keys (max 0.3186) (contributor's record).",
+   "technique": [
+    "statistical test",
+    "plaintext matching"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "Own replay (replay/decode.py): his key on his corpus gives the 800 decoded letters his resultat.json prints, letter for letter; gate B reproduced exactly (217 runs, 0.6622) against 200 shuffled keys (mean 0.108, max 0.180).",
+   "technique": [
+    "statistical test",
+    "plaintext matching"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "transcription",
+   "what": "Image check of 069 lines 11-12 and 099 line 1 at 1,400 px: as in D; the first group of 069 line 11 is a clear 28 (decoded c in begärte).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "reading",
+   "what": "Decode cut into words and counted (reading.txt, replay/count_reading.py): 1,075 cipher words, 297 holes, 778 read (72.4%); a word with one wrong letter counts as a hole.",
+   "technique": [
+    "contextual inference"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "control",
+   "what": "sv-modern no-space model per letter: decode -3.58 against 200 shuffled keys (mean -6.47, sd 0.40, best -5.44) and shuffled letters (-6.17); Swedish ranks first among a-z Gutenberg models. lm.best_language not run (needs archive.org, refused by this session's network). Distance from chance only: the key was fitted to a Swedish model.",
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "sibling key",
+   "what": "His 1648 Cantersten table (targets/cantersten1648) put in place of the blind key where they differ (replay/known_key_1648.py): 7 z, 87 k, 65 p, 63 c would make about a dozen holes read (cozakerna, cantzlären, mzedziboz, praetendera, racoci); 87 k spoils one emot, 30 u, 2 e and 22 d spoil read words. Not adopted.",
+   "technique": [
+    "key matching"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "literature search",
+   "what": "Repository searched for 40006078, Lilliecrona, Czehryn: nothing before the deposit except sweep enumerations and the 1648 comparison in targets/cantersten1648. DECODE (login), Tomokiyo, Lasry and print not searched.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 5708 tokens, 97 types, sv-modern order 4: reading -3.207 per letter; random keys -6.115 (z 5.5); key annealed onto shuffled ciphertext best -3.269 (mean -3.327, z 3.5); annealer on the real text -2.945. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "reading",
+   "what": "Reading review: all 227 runs of reading.txt read as Swedish while translating them (translation_en.txt); coherent sentences in the long runs, 165 runs with at least one hole, pages 087-091 mostly fragments; reading_review grade B recorded.",
+   "technique": [
+    "other"
+   ],
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-11",
+   "model": "sv-modern",
+   "file": "validation.tsv",
+   "tokens": 5708,
+   "types": 97,
+   "tokens_per_type": 58.85,
+   "score": -3.207,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -6.115,
+     "sd": 0.529,
+     "max": -4.764,
+     "z": 5.5,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.327,
+     "sd": 0.034,
+     "max": -3.269,
+     "z": 3.5,
+     "p": 0.1429
+    }
+   },
+   "power": -2.945,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -3.235; polyphony 0.0; 8 unread tokens left out; annealer on the real text from random keys reached -2.945"
+  },
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The contributor's solver recovered the key from the cipher numbers alone, with no fixed symbols and without the chancery glosses (his locked plan of 4 Dec 2026); the glosses were used only afterwards, as a check. Replayed here; the key is used unchanged in the count.",
+  "key_evidence": "Blind solve 3.549 bits per character against 50 shuffled-ciphertext nulls (best 5.64; contributor); agreement with the independent chancery glosses 0.6622 against shuffled keys (max 0.180 here, 0.3186 his); 778 of 1,075 words read as Swedish sense; the same table as the 1648 Cantersten letters on 65 of 69 frequent codes.",
+  "first_break": "unknown",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reading.txt, replay/count_reading.py (words: holes, stray letters and fragments counted as unread)",
+  "fraction_read_unit": "words",
+  "fraction_read": 0.724,
+  "verification": [
+   "contemporary decipherment",
+   "statistical test"
+  ],
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "kvant",
+    "role": "new cipher with solution",
+    "note": "transcription, blind key, null tests and gloss check, with AI agents; Zenodo 10.5281/zenodo.24869549",
+    "date": "2026-12-05",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1314"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "297 holes in the blind decode: words with one wrong letter from key values that absorbed a neighbour's letter, stray letters, fragments",
+    "blocker": "workable",
+    "detail": "key revision tested on the glossed runs or a held-out page; the 1648 Cantersten table as a check"
+   },
+   {
+    "item": "three groups above 120 (500, 508, 1000)",
+    "blocker": "workable"
+   },
+   {
+    "item": "duplicate pages 069/087, 071/089, 074/091, 075/092 not compared",
+    "blocker": "workable"
+   },
+   {
+    "item": "transcription checked on two lines only; four ?? groups and 47 unsure digits not re-read",
+    "blocker": "workable"
+   },
+   {
+    "item": "prior art: DECODE (login), Tomokiyo, Lasry, editions of the 1657 embassy",
+    "blocker": "not-attempted"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "letters_069-110",
+    "label": "Lilliecrona's cipher passages, 20 pages (069-110)",
+    "transcription": "transcription.txt",
+    "decryption": "replay/decode.out",
+    "reading": "reading.txt",
+    "language": "sv",
+    "state": "read in part",
+    "read_share": 0.724,
+    "cipher_words": 1075,
+    "holes": 297,
+    "summary": "Lilliecrona reports from Chmielnicki's seat on his conference with the Cossack chancellor Wyhowski, Welling's earlier propositions, Rákóczi's campaign in Poland and his defeat near Międzybóż, the Tatar Khan in the field, Muscovite envoys, and Chmielnicki lying near death.",
+    "translation": "translation_en.txt",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI model), reading the 17th-century Swedish as sentences while translating it",
+     "date": "2026-12-11",
+     "reader_kind": "model",
+     "note": "Read all 227 cipher runs of reading.txt as Swedish while translating them (translation_en.txt). The runs are the cipher stretches between gloss and clear lines, so many are pieces of sentences. Where the runs are long (074, 075, 096, 098, 099, 101, 102, 104) they read as coherent sentences: Rakoczi's contempt for Antonio and the Hungarians' violence towards the Cossacks, the Khan in the field with sixty thousand, the envoys to the Turk without audience, the Cossacks' complaints, Chmielnicki near death. B, not A: 165 of the 227 runs carry at least one hole (297 of 1,075 words); most are one wrong letter in a word whose sense is plain (cotakerna, rakcy, förbitterfeet), but pages 087-091 (H rows of 088 and 091 above all) are mostly short fragments with holes whose sense is not recovered, and 'Campid' (075, 092) is not identified. Images and the key not re-checked by the reviewer."
+    }
+   }
+  ],
+  "notes": "Issue #1314 (deposit 2 of 7, research/kvant_zenodo_2026-12-05/INDEX.md). Target folder made on 11 Dec 2026.",
+  "key_file": "key.tsv"
+ }
+}
