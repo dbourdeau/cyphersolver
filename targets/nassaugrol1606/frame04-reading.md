@@ -367,3 +367,15 @@ start separate *Hage* from *Sachen*. This supports “and
 Ernst Casimir [has] for some time yet at The Hague […]
 on account of […] affairs”. The gaps leave his exact
 obligation and the nature of the affairs uncertain.
+
+The right-margin run (frame 4 x=1870–1955, y=868–893)
+begins with four cells compatible with *hoch*. The second
+is a closed box with a dark interior mark. Frame 3 preserves
+the same four outlines in its exposed right strip (x=1860–
+1950, y=866–896). The next line begins with six cells
+(frame 4 x=1303–1373, y=878–903) that fit *lichen*. The
+open-right first cell of that group has one visible point,
+consistent with l. The two runs could form one adjective
+modifying *Sachen*. Four cells between *hoch* and *lichen*
+still lack a coherent reading, so the word division
+across the line break remains provisional.
