@@ -1997,6 +1997,26 @@ proposed landing day are still uncertain.
 · [Castillo's statement, f. 22v, PDF p. 38](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=38)
 · [Cereceda's dateline and docket, printed p. 440](https://sajurin.enriquebolanos.org/docs/AVB-CS-T2-DOCUMENTO%20142.pdf#page=37)
 
+The accounts edition consistently prints *março* in the
+transcribed passages located by a whole-word search. Its
+searchable text has 15 matches for *março*, two for *marzo*
+counting case variants, and one for *marco*. The two
+*marzo* hits are the modern title (PDF p. 1) and the modern
+heading to a royal decree (p. 120). The decree itself has
+*março* on the following page. The *marco* hit (p. 62) is
+the weight of a pair of silver candlesticks. The May
+letters checked above supply no occurrence of the month.
+These counts support the cedilla in the editorial
+conjecture, while the value of the shared cipher sign in
+*mar?o* and *hon?usas* remains open.
+[Accounts edition, modern heading and decree](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=120)
+· [Silver by weight](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=62)
+
+Replay with `pdftotext -layout` and
+`rg -oi '\bmar[cçzs]o\b' accounts.txt | sort | uniq -c`.
+The comparison concerns printed spellings and depends on
+the edition's searchable text.
+
 ### 2026-12-12 — What the 1550 treasury certificate actually certifies
 
 Juan Vasco de Placencia and Jerónimo de San Martín signed the
