@@ -139,8 +139,15 @@ y=1089–1127, the final arch has a distinct mark
 between its uprights. The arch near the start has
 darker ink attached to its top bar and no similarly
 clear point. The replay records final n and leaves
-the earlier n provisional. The transition between
-the words stays open.
+the earlier n provisional. Between the final arch
+of *begeben* and the opening box of *entschleisen*,
+the close crop (x=1363–1395, y=1094–1120) shows two
+short strokes with a faint curve between their feet.
+They could form a single open-top cell, but the
+join is lighter than the two strokes. If joined,
+the lower-grid family would give f, p, or z
+depending on the point count. The intervening
+mark remains unassigned.
 Farther right in the same line the shapes support *mitteler Zeit*.
 On the next line *gelegen bin* precedes the words leading into
 *an meinem orth zu freden*. These are partial clauses.
