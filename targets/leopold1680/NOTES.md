@@ -409,3 +409,59 @@ for label, sample in (("physical", lines), ("joined", [sum(lines, [])])):
                           for a, b in zip(left[2], right[2], strict=True))]
         print(label, size, matches)
 ~~~
+
+### Exact orientation test for 62 and 39
+
+The earlier shuffle moves all certain groups within
+each line. A stricter comparison fixes every slot
+occupied by either **62** or **39**, fixes every other
+group in place, and reallocates only these two labels,
+preserving their counts on each line. This isolates
+the direction of their observed adjacency from the
+fact that the two values cluster in the same places.
+
+There are **432** equally weighted allocations. In
+**128**, all six neighboring slots contain different
+labels, allowing a mix of both directions. Only **four**
+allocations give the same direction at all six edges,
+two for **62 39** and two for **39 62**. The observed
+folio gives **62 39** at all six. The exact fraction
+for either direction is **1/108** under this comparison.
+The pair was selected for being the most frequent, so
+this fraction is specific to the chosen pair and is
+not adjusted for searching all pairs. It supports
+testing a directional sequence. It supplies no
+plaintext values or word boundaries.
+
+Replay from the target directory.
+
+~~~python
+from collections import Counter
+from fractions import Fraction
+from itertools import combinations
+from pathlib import Path
+
+lines = [line.partition(":")[2].split()
+         for line in Path("transcription.txt").read_text().splitlines()
+         if line[:1].isdigit()]
+total = Counter({(0, 0): 1})
+for number, line in enumerate(lines, 1):
+    slots = [i for i, group in enumerate(line) if group in {"62", "39"}]
+    neighbors = [(i, i + 1) for i in slots if i + 1 in slots]
+    outcomes = Counter()
+    for chosen in combinations(slots, line.count("62")):
+        first = set(chosen)
+        outcomes[sum(a in first and b not in first for a, b in neighbors),
+                 sum(a not in first and b in first for a, b in neighbors)] += 1
+    if neighbors or len(outcomes) > 1:
+        print(number, [i + 1 for i in slots], outcomes)
+    combined = Counter()
+    for (a, b), x in total.items():
+        for (c, d), y in outcomes.items():
+            combined[a + c, b + d] += x * y
+    total = combined
+print(total)
+print('direction', Fraction(sum(n for (a,b),n in total.items() if a>=6), total.total()))
+print('either', Fraction(sum(n for (a,b),n in total.items() if max(a,b)>=6), total.total()))
+print('mixed', Fraction(sum(n for (a,b),n in total.items() if a+b>=6), total.total()))
+~~~
