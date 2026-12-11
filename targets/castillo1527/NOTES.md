@@ -5072,3 +5072,38 @@ for face in ("179r", "179v"):
     print(face, min(scores), min(x for x in scores if x[1] // 100 != 5),
           next(x for x in scores if x[1] == 530))
 ~~~
+
+### Checking the conjunction and currency with the freight amount
+
+Use the same independent recto and verso price masks, but
+allow the join after *quinientos* to be *e*, *y*, or absent.
+Also test four currency expressions and the historical
+short forms of thirty. The exact fit on both faces is
+*quinientos e veynte pesos de oro*, with *i/y* spelling
+variants folded by normalization. Omitting the conjunction
+or using *y* costs at least one edit for 520. Changing
+the currency cannot make 530 closer.
+
+| Currency | Recto 520 / 530 | Verso 520 / 530 |
+| --- | ---: | ---: |
+| *pesos de oro* | 0 / 3 | 0 / 2 |
+| *pesos* | 5 / 8 | 5 / 7 |
+| *ducados* | 8 / 11 | 8 / 10 |
+| *castellanos* | 9 / 12 | 9 / 11 |
+
+The best verso fit for 530 uses *trinta*, the shorter
+historical form. Even under these allowances, it requires
+two edits.
+
+~~~python
+from itertools import product
+from capacity_check import distance, normalize
+
+for mask in ("quin?en?oseueintepesosdeoro", "quin?entoseu?i?tepesosdeoro"):
+    for currency in ("pesosdeoro", "pesos", "ducados", "castellanos"):
+        print(currency, [
+            min(distance(mask, normalize("".join(parts) + currency))
+                for parts in product(("quinientos", "quinyentos"), ("e", "y", ""), tens))
+            for tens in (("veynte", "vinte"), ("treynta", "trenta", "trinta"))
+        ])
+~~~
