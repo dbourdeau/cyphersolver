@@ -140,9 +140,12 @@ groups, the key's output, source, status).
   (`reading/key_clearcopy.tsv`, column *final*, 350 values, as `key_v1.tsv`), the nine rows of R0003633 00013 right
   (202 groups, Wenström 6 Nov 1775, not used for either key), metric *char* against the gloss above the rows,
   threshold 0.70, margin 0.30, 200 controls, seed 17641. Manifest hash
-  `72c847181e4543b308999e6dfc967ed5744cb018961b11b82d41bd5bbecb0646`, committed 10 Dec 2026. **Not measured**:
-  `measure.py` needs the freeze commit on GitHub (this session cannot push; the RFC 3161 hosts are refused by its
-  network). The decode of the held-out rows is not looked at before the measurement.
+  `72c847181e4543b308999e6dfc967ed5744cb018961b11b82d41bd5bbecb0646`, committed 10 Dec 2026, reached `main` with PR #1800.
+  **Measured 11 Dec 2026 (`verification/RESULT_v1.json`): char score 0.6562, best of 200 controls 0.3073, control mean
+  0.2005, z = 10.17, 0 of 200 controls at or above; coverage 0.901 (about a tenth of the 202 groups have no value in
+  the frozen key). Verdict NOT VALIDATED: the score is under the 0.70 threshold set in the protocol, though the margin
+  over the controls (0.35) is above the 0.30 asked.** So the extended key is far from random on a passage it was not
+  built from, but it does not clear the bar fixed beforehand; the result stands as measured and is not re-scored.
 - **Wulf's rows in R0003632 decoded with the frozen key** (after the freeze; they are not in H1):
   `reading/other_passages_3632_decode.txt`. 00024 right row 1 ends *... MED FRED S PRE SE N TE R NE* and row 2
   *... ÄF VEN S Å L Å / N G T P Å SE DEN UT K OM MI T*, which the gloss line under row 1 (*när med freds presenternas
@@ -163,14 +166,14 @@ groups, the key's output, source, status).
   mortars, cannon, powder and sulphur the Sultan imports; the Sultan's order of 15 May 1776 to ask for money in specie
   instead of war stores) 175 words. **862 gloss words, all read.** 00023 right is not transcribed yet.
 
-The target stays **in progress**. Open: Wulf's rows in R0003632 as words, the clear text of 00023 right, the measurement of H1.
+The target stays **in progress**. Open: Wulf's rows in R0003632 as words, the clear text of 00023 right. H1 measured 11 Dec 2026: not validated (0.656 under the 0.70 bar; z 10.2).
 
 ## Remaining gaps
 
 - Wulf's cipher rows in R0003632 00018, 00022 and 00024 (about 140 groups): transcribed and decoded with the extended key (round 37), not yet built into words or counted; the gloss lines of 00022 and 00024 not yet assigned to their rows - blocker: workable
 - R0003633 00023 right: the clear text between the struck-through rows not transcribed (00024 left and 00027 left done); the digits of 00023, 00024 and 00027 cannot be read under the hatching - blocker: workable
 - The 24 holes of Wulf's letter: salutation and closing words with unvalued codes (649, 103, 612, 133, 522, 296), 786, the variant codes 638 and 729, 8 words of unknown extent - blocker: open-codes
-- Held-out test H1 of the extended key frozen (verification/, 10 Dec 2026), not measured: measure.py needs the freeze commit on GitHub - blocker: workable
+- Held-out test H1 measured 11 Dec 2026: not validated (char 0.656 under the 0.70 bar, z 10.2 over the controls); a new test (v2) needs a held-out passage not yet seen, chosen before any further change to the key - blocker: workable
 
 ## Escalation
 
@@ -192,7 +195,7 @@ The target stays **in progress**. Open: Wulf's rows in R0003632 as words, the cl
 - R0003632 00022 left row 1 (37 digits, one too many or too few) - read: as written, the final 8 clear; checked: image; not resolved
 - R0003632 00024 right, last group of rows 3 and 4 - read: 63?, 4?? (run into the page edge); checked: image; not resolved
 - R0003632 00022 left, the gloss *utla[gd] swada* - read: doubtful; checked: image, decode (the decode gives DE R ES TE RA N DE: probably *resterande*)
-- R0003633 00013 right, the nine rows of H1 - read: as transcribed; checked: image (full-resolution regions); not checked by decode (frozen, not measured)
+- R0003633 00013 right, the nine rows of H1 - read: as transcribed; checked: image (full-resolution regions); decoded only by the H1 measurement (11 Dec 2026, not validated)
 
 ## Credits
 
