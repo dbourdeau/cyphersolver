@@ -6605,3 +6605,26 @@ The master and passengers differ from those in Castillo's
 account, and no fare or capacity is given for his crossing.
 [Maritime study, printed p. 66 and n. 23](https://dspace.unia.es/bitstream/10334/3367/1/978-84-7993-211-4.pdf#page=67)
 · [PARES, separate 1537 dispatch](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/303522)
+
+### Locating the decree on Quintero's voyage
+
+PARES identifies the cited **Indiferente 421, book 12**
+as a digitized register covering **8 December 1526 to
+15 November 1527**. Several independently identified
+orders dated **28 June 1527** share that register,
+including f. **133v–134r** and f. **147v**. These supply
+starting points for a folio search, since the date recurs
+across the volume. Neither is the decree on Quintero.
+The exact folio of that decree remains unverified.
+
+Enrique Otte's papers provide a separate route to the
+register. **FDEO 18, no. 1** contains notes from books
+11–13 of Indiferente 421. The inventory confirms that
+the research file covers book 12 and gives no specific
+entry for Quintero. This leaves the reported voyage
+dependent on the published study until the decree can
+be collated.
+[PARES, register](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/249813)
+· [Same-date order, f. 133v–134r](https://pares.mcu.es/ParesBusquedas20/catalogo/find?archivo=10&idAut=102065&idD=S&idLP=-1&idN=20&nomAut=Impresores&tipoAsocAut=1)
+· [Same-date order, f. 147v](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/250098)
+· [Otte inventory, printed p. 124](https://centrodeestudiosandaluces.es/datos/factoriaideas/ifo9_09.pdf#page=126)

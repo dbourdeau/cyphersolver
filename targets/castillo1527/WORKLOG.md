@@ -204,3 +204,5 @@
 - 2026-12-12 — Extracted the dated Santo Domingo–Jamaica–Trujillo itinerary from Salcedo, including his thirty-day weather delay.
 
 - 2026-12-12 — Located Alonso Quintero’s 1527 reverse crossing in a maritime study and distinguished its cited June decree from the later 1537 Quintero dispatch.
+
+- 2026-12-12 — Located the registered volume and same-day folio references for the Quintero decree search, plus Otte’s extracts from that volume. The decree itself remains unlocated.
