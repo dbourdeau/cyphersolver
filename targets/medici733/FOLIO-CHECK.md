@@ -1474,3 +1474,25 @@ python inspect_signs.py SCANS bowls.png \
     r17.11 v10.7 r3.10 r7.34 v5.12 v3.13 v1.2
 python last_line.py > reviewed.tsv
 ~~~
+
+### Unmarked cups near the latest bowl assignments
+
+The two new bowl assignments produce no exact repeat
+of length three or more that includes either position.
+At r17.12, immediately after one of the bowls, a
+cup-like shape overlaps a dark reversed upright and
+handwriting along its base. Two clearer unmarked cups
+occur at r20.2 and v9.3. At r20.2 the cup's rim and
+bottom are individually visible, above the dense
+reversed writing. At v9.3 the apparent detached bar
+and extension to the right are clearer on the
+reverse. The foreground U is open at the top.
+Record the pair as a new plain single-cup family and
+keep r17.12 open. This brings the export to 870
+assigned positions in 98 families.
+
+~~~sh
+python inspect_signs.py SCANS plain-cups.png \
+    r17.12 r20.2 v9.3 r1.18 r19.27 r16.3
+python last_line.py > reviewed.tsv
+~~~
