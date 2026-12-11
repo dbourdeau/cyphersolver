@@ -92,3 +92,32 @@ letters. The shape comparison leaves its sign
 value provisional and outside the 29/32 count.
 [BnF, six-line detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/4743,864,2865,723/max/0/default.jpg)
 · [Tomokiyo’s alphabet](https://cryptiana.web.fc2.com/code/henryiii_Chasteauneuf.png)
+
+## The marks beyond the contemporary decipherment
+
+The slip ends with *du Roy*. In cipher L06 the
+recorded sequence ends `/// A-like a , ꝓ K`.
+The last occurrence of `///` belongs to *edict*.
+The next two positions are already aligned with
+*le Roy* in the November comparison, alongside the
+slip's *du Roy*. The final three lack corresponding
+words on the slip.
+
+In the image the first of the three is a small
+comma-shaped stroke beside the a-like sign. The
+next has a loop below its stem and a low rightward
+extension. The last has a looped left upright and
+a long stroke to the right. Each label occurs just
+once among the 189 positions in `ciphertext.tsv`.
+In particular the final loop has a broader stroke
+than the recurring short **l**. The next manuscript
+line starts in ordinary handwriting. This leaves
+a possible boundary or flourish at the transition,
+with no repeated cipher context to supply values.
+
+Crop (1100, 283)–(1405, 361) from the 1432 × 361
+detail and inspect the next line in the full view.
+Retain the three recorded positions as unresolved.
+[BnF detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/4743,864,2865,723/max/0/default.jpg)
+· [Full view 41](https://gallica.bnf.fr/ark:/12148/btv1b90618802/f41.item)
+· [Slip transcription](slip_fr.txt)
