@@ -6,6 +6,8 @@ Reverse all the letters together, ignoring the breaks between five-letter groups
 
 The literal divides as *OBJEDNAJTE ESTE STO PEDESIAT METROV Z TEJ ISTEJ LATKY U SCHERGA V BRASOVE*. Accents, the modern numeral *stopäťdesiat* and punctuation are editorial. The seller is named by surname alone. Telegrams 100 and 101 give a further check on the recovered assignments at the words *podajte*, *príde*, *zariaďte* and *pripravená*. [HCPortal 100](https://crypto.hcportal.eu/dashboard/cryptograms/100) · [HCPortal 101](https://crypto.hcportal.eu/dashboard/cryptograms/101)
 
+HCPortal marks 100, 101 and 103 as solved, with images of their clear texts, and 102 (this order) as not solved (checked 11 Dec 2026). The same alphabet reads all the transcribed letters of 100, 101 and the amendment, not only the fragments counted here.
+
 ## Transcription doubts
 
 - Final group of 9718, read: U. Checked: image, decode. The second line ends in one printed letter after EXTDP. It belongs to the same stream and supplies the initial O of the instruction.

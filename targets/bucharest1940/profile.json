@@ -54,16 +54,17 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "unknown",
-      "where": "The archive supplies a clear subject heading. A different telegram amends the order."
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "HCPortal marks 9718 (no. 102) not solved (checked 11 Dec 2026). Its siblings 9268, 9397 and 10285 (nos. 100, 101, 103) are marked solved there, with images of their clear texts. The archive supplies a clear subject heading for 9718. A different telegram amends the order."
     },
     "inputs": [
       "images",
       "transcription",
-      "known plaintext",
-      "sibling key"
+      "known plaintext"
     ],
-    "attack": "sibling key",
+    "attack": "known plaintext",
     "human_role": "AI tools worked under Craig Vander Galien’s direction. Responsibility for this submission rests with him.",
     "models": [
       "OpenAI Codex"
@@ -91,8 +92,8 @@
   "outcome": {
     "class": "read",
     "key": "recovered",
-    "method": "read after matching with key from external sources",
-    "method_basis": "The CR alphabet reconstructed from the cipher and office draft of a later amendment reads every letter in the earlier order. Its full historical repertoire is unknown.",
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "The CR alphabet was rebuilt from the cipher and clear office draft of the later amendment in the same file (box 39). It reads every letter in the earlier order. Its full historical repertoire is unknown.",
     "verification": [
       "matched control",
       "key confirms",
@@ -119,12 +120,12 @@
         "translation": "translation.txt",
         "summary": "Klinovský orders another 150 metres of cloth from Scherg in Brașov.",
         "reading_review": {
-          "grade": "B",
-          "by": "OpenAI Codex (source comparison)",
+          "grade": "A",
+          "by": "PR review of #1881 (AI agent, for the maintainers); not a person",
           "reader_kind": "model",
-          "independent": false,
+          "independent": true,
           "date": "2026-12-11",
-          "note": "The Slovak sentence orders 150 metres from Scherg in Brașov. The literal has PEDESIAT. The digitization of the separate later draft shows 150 ordered, 50 cancelled and 100 remaining."
+          "note": "Checked the cipher lines against the HCPortal 102 photograph (all 12 groups agree). Reapplied key.json in reverse order: 9718 gives one grammatical Slovak sentence, and the same table reads all 191 letters of the amendment 10285 and the transcribed lines of 9268 and 9397, so the alphabet is right. The submitter's own review (OpenAI Codex, not independent) does not count."
         }
       }
     ],
