@@ -5694,3 +5694,34 @@ for face in ("179r", "179v"):
     for first, last in ((431, 437), (533, 539), (559, 573)):
         print(face, first, last, pattern_at(signs, evidence, first, last))
 ~~~
+
+### Testing the complete clause on the towns' condition
+
+Use the same exclusions as the preceding check and
+extend the target to positions 540–573. The masks are
+`es?auansin?o?rnadorea?ui?a?recaudo` from the recto and
+`estauan??n?o?rnad?rea?u?ma?recaud?` from the verso.
+Compare whole clauses without fixing word boundaries
+inside the passage. Hold *estavan sin* and *e a mui*
+constant in these controls.
+
+| Office or provision | Description | Recto edits | Verso edits |
+| --- | --- | ---: | ---: |
+| *gobrnador* | *mal recaudo* | 0 | 0 |
+| *gobernador* or *governador* | *mal recaudo* | 1 | 1 |
+| *gobernador* | *mal recabdo* or *mal recado* | 2 | 2 |
+| *gobernador* | *gran recaudo* | 2 | 3 |
+| *gobernador* | *poco recaudo* or *buen recaudo* | 3 | 4 |
+| *corregidor* | *mal recaudo* | 3 | 3 |
+| *capitán* | *mal recaudo* | 6 | 5 |
+| *guarnición* | *mal recaudo* | 5 | 5 |
+| *defensa* | *mal recaudo* | 6 | 5 |
+| *guarda* | *mal recaudo* | 5 | 4 |
+
+This comparison favors the governor's title and *mal
+recaudo* together. The zero-edit fit uses the literal
+shortened title. The comparison supplies no missing **e**
+for *gobernador* and no independent **l** for *mal*.
+
+To replay, add `(540, 573)` to the preceding script and
+score each row with `distance(mask, normalize(phrase.replace(" ", "")))`.
