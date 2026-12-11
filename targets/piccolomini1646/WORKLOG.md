@@ -31,3 +31,5 @@
 - 12 December 2026. Checked Formarini's 5 November Italian report against the Salamanca postscript in 24874. It places Salamanca in Vienna before the 13 November letter and distinguishes a projected visit to the archduke from his journey to the court. The photograph's dateline and the words after arrivando remain unresolved.
 
 - 12 December 2026. Compared the angular group after arrivando di with Michele, Sala- and the following tralasciarò on the same frame. The entry resembles M, while the final curl and the two small marks do not yield a secure expansion. Recorded source coordinates.
+
+- 12 December 2026. Compared the first sign of S7 before tralascio with an i-value sign in di on the same line and the s-value sign in sa above. Both have the same lower return. The pronoun remains a contextual reading.
