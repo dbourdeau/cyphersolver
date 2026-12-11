@@ -383,7 +383,7 @@ The sweep brief (what counts as a lead, the row schema), the duplicate search an
 
 | Folder | What it is |
 |---|---|
-| [`harness/`](harness/) |  |
+| [`harness/`](harness/) | Lead-hunting harness |
 | [`archive_sweep_2026-10/`](archive_sweep_2026-10/) | Archive sweep, Oct 2026: shared brief for each sweep agent |
 
 ## Session briefs
