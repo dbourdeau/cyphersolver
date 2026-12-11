@@ -770,3 +770,39 @@ the only confirmed example of that combination.
 python inspect_signs.py /path/to/scans descending-three.png --context v13.22 v10.17 v15.8 v9.29 v12.2 v15.13
 python last_line.py | awk -F '\t' '$3 ~ /^(v10\.17|v13\.22|v15\.8)$/ {print $3, $6, $7, $8, $11}'
 ~~~
+
+### A third copy of the first three signs with an intervening form
+
+At v15.7–10 the right bowl, unbarred right loop and
+crossed three occur in the same order as the first
+three signs of r4.24–27 and v13.5–8. The barred
+descending three at **v15.8** intervenes between
+the bowl and loop. It is the only one-position
+internal skip in the current export that yields
+that triple. The next sign, v15.11, is a ring
+with two dots below. It differs from the right
+terminal that follows the two exact copies.
+There is no corresponding one-skip copy of
+the full four-sign sequence.
+
+The extra form is clearly in the foreground.
+The repeated order makes this a candidate for
+testing an insertion or a null value, while its
+single occurrence and differing right flank
+leave its function open.
+
+~~~python
+from last_line import transcription
+
+rows = list(transcription())
+full = ("r10.18", "v3.13", "r5.2", "r18.14")
+for target in (full[:3], full):
+    for i in range(len(rows) - len(target)):
+        window = rows[i:i + len(target) + 1]
+        if window[0][0] != window[-1][0]:
+            continue
+        forms = tuple(row[5] for row in window)
+        for skip in range(1, len(target)):
+            if forms[:skip] + forms[skip + 1:] == target:
+                print(window[0][2], window[skip][2], window[-1][2])
+~~~

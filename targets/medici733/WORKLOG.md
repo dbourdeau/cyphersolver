@@ -233,3 +233,5 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 2026-12-12 — Tested the dotted ring and possible standalone upright in both line orders. No trial adds a disjoint repeat of two through six signs.
 
 - 2026-12-12 — Compared v15.8 with the crowded v10.17 and the already classified barred three at v13.22. The competing crops supply no second confirmed example with both overbar and descender.
+
+- 2026-12-12 — Found the first three signs of the cross-face repeat in order at v15.7–10, interrupted by the barred descending three. No one-skip copy extends through the fourth sign.
