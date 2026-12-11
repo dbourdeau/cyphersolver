@@ -1226,3 +1226,18 @@ for face in (
     for first, last in excluded:
         print(pattern_at(groups, key, first, last))
 ~~~
+
+### The capacity unit in the English reading
+
+The English edition retains the proposed unit *toneladas*.
+Eduardo Trueba's study of Seville ship measurement cites
+sixteenth-century appraisals that express capacity with
+both *toneles machos* and *toneladas*. One appraisal of
+the caravel *Jesús* records 68 *toneles machos* and an
+allowance to arrive at a declared capacity of 80
+*toneladas*. This illustrates how a capacity figure could
+be reported under a particular measurement practice. The
+appraisal belongs to another vessel and supplies no
+conversion for Castillo's boat. The candidate number and
+unit remain marked conjectural in both editions.
+[Trueba, *Revista de Historia Naval* 20, printed p. 52](https://bibliotecavirtual.defensa.gob.es/BVMDefensa/es/catalogo_imagenes/grupo.do?path=328601)
