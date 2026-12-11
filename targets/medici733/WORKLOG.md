@@ -101,3 +101,4 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 12 December 2026. Compared physical line endings in all cross-face ordered repeats of at least four classified signs. Only the seven-sign r6/v2 pair reaches a line ending on either side.
 - 12 December 2026. A fixed key with exactly one silent family could align the intervals of the three-way repeat only by dropping the right bowl with a foot. Its flanks yielded no exact opposite-face matches in ten eligible occurrences outside the compared passages.
 - 12 December 2026. Allowed different marks on the same base in the held-out bowl test. Four of ten bowl occurrences then have adjacent opposite-face matches, compared with 97 of 407 controls.
+- 12 December 2026. Extended the held-out bowl comparison to two neighbors per side. Three immediate matches had enough context to retest and none extended. The fourth has unclassified outer signs.

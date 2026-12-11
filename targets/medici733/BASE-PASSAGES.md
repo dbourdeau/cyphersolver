@@ -267,6 +267,17 @@ also match at this setting, and there is no known
 reading to establish that the four matches are
 deliberate omissions.
 
+With two signs on each side, the base-only matches disappear
+in all six eligible bowl occurrences and all 230 eligible
+controls. Three of the four immediate bowl matches have
+classifiable outer neighbors on the source line and fail the
+longer test. The fourth, v14.23, is blocked by unclassified
+signs at v14.21 and v14.25. For example, r19.25 has a cup
+after its right-hand bar, while the candidate sequence at
+v4.17–18 continues with a different form. The wider test is
+too sparse to distinguish the bowl from controls, but the
+immediate matches do not extend to four written bases.
+
 ~~~python
 from collections import Counter, defaultdict
 from itertools import groupby
@@ -275,7 +286,9 @@ from last_line import transcription
 
 excluded = ((9, 18, 33), (19, 1, 17), (1, 13, 21), (2, 1, 3), (10, 17, 29))
 excluded_verso = ((8, 6, 21), (5, 4, 17))
-def check(match_field):
+
+
+def check(match_field, radius):
     lines = defaultdict(list)
     for row in transcription():
         face, line, ref = row[:3]
@@ -293,10 +306,14 @@ def check(match_field):
             if not classified:
                 continue
             run = list(group)
-            for a, b in zip(run, run[1:]):
-                pairs[face][a[2], b[2]].append(a[0])
-            for a, b, c in zip(run, run[1:], run[2:]):
-                triples.append((face, b[0], b[1], (a[2], c[2])))
+            values = tuple(entry[2] for entry in run)
+            width = 2 * radius
+            for start in range(len(run) - width + 1):
+                pairs[face][values[start:start + width]].append(run[start][0])
+            for middle in range(radius, len(run) - radius):
+                ref, family, _ = run[middle]
+                flanks = values[middle - radius:middle] + values[middle + 1:middle + 1 + radius]
+                triples.append((face, ref, family, flanks))
 
     trials = Counter()
     hits = Counter()
@@ -307,10 +324,11 @@ def check(match_field):
         hits[family] += bool(partners)
         if partners and family == bowl:
             print(ref, partners)
-    print(match_field, hits[bowl], trials[bowl],
+    print(match_field, radius, hits[bowl], trials[bowl],
           sum(hits.values()) - hits[bowl], sum(trials.values()) - trials[bowl])
 
 
-check(5)  # Full signs.
-check(6)  # Match only the bases of the flanking signs.
+for radius in (1, 2, 3):
+    check(5, radius)  # Full signs.
+    check(6, radius)  # Match only the bases of the flanking signs.
 ~~~
