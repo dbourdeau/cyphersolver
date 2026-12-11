@@ -6919,3 +6919,57 @@ for face in ("179r", "179v"):
             results[exact, "hernandes" in omitted] += 1
         print(size, results)
 ~~~
+
+### Predicting the initial of the three capacity witnesses
+
+Withhold the three tokens starting at 123, 336 and 438
+and all words that touch positions 177–231. Keep the
+other accepted alignments and score all letters in the
+resulting contexts with the same one- to five-letter
+models used for the freight connector.
+
+| Position | Context | Golden Age first, second | Regional first, second |
+| --- | --- | --- | --- |
+| 123 | `nola_ueno` | q, d | q, p |
+| 336 | `lmos_ueau` | q, e | q, f |
+| 438 | `bios_uees` | q, f | q, e |
+
+Both models select **q** at all three witnesses without
+using the proposed numeral. This corroborates the
+letter value if the four double stems are one sign
+family. The language models cannot resolve the two
+unique signs at 187 and 190 or establish why **a**
+appears at 191 in the proposed *quinze* span.
+
+Run from this directory using the corrected regional
+sample prepared in [regional_trial.md](regional_trial.md#reproduce).
+
+~~~sh
+python - "$sample/corrected.txt" <<'PY'
+import sys
+from pathlib import Path
+
+from capacity_check import pattern_at, sign_evidence
+from freight_check import lm, rank_gap
+from replay import rows
+
+sites = (123, 336, 438)
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+training = [w for w in rows("word_alignment.tsv")
+            if int(w["first"]) not in sites
+            and (int(w["last"]) < 177 or int(w["first"]) > 231)]
+evidence = sign_evidence(signs, training)
+regional = lm.norm(Path(sys.argv[1]).read_text(encoding="utf-8"), "early", False)
+for corpus in ("Golden Age", "regional"):
+    models = {n: (lm.load("es-golden-age-nospace", order=n) if corpus == "Golden Age"
+                  else lm.DenseLM.build(regional, n, lm.alphabet("early", False)))
+              for n in range(1, 6)}
+    for site in sites:
+        mask, _ = pattern_at(signs, evidence, site - 8, site + 8)
+        left = mask[:8].rsplit("?", 1)[-1]
+        right = mask[9:].split("?", 1)[0]
+        context = left[-4:] + "_" + right[:4]
+        rank, _ = rank_gap(context, models)
+        print(corpus, site, context, rank[:2])
+PY
+~~~
