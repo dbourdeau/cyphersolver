@@ -342,3 +342,8 @@ NYPL collection. The 530-peso line still awaits direct collation.
 
 Checked NYPL's public digital listing against Rich 34, JBM 718.
 The five listed items are other manuscripts. The PARES check timed out.
+
+- Held out both instances of *con*. The surviving readings
+  supply complementary consonant and vowel evidence. The
+  vowel of the second instance remains context-dependent
+  in the language models.

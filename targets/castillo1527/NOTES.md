@@ -8920,3 +8920,33 @@ The direct comparison still requires a reproduction of Rich
 [NYPL finding aid, PDF p. 64](https://nyplorg-data-archives.s3.amazonaws.com/uploads/collection/pdf_finding_aid/richcoll.pdf#page=64)
 · [NYPL public digital items](https://old-digitalcollections.nypl.org/collections/obadiah-rich-collection)
 · [PARES inventory](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/121902/imprimir)
+
+### Holding out both occurrences of con
+
+The proposed *con* after the date (74–76) and the *con*
+before *setenta* (383–385) share only their final sign.
+With both tokens excluded, each face independently
+gives `?on` at the first and `c?n` at the second.
+The second vowel's upright double loop has no other
+occurrence. The two words therefore supply complementary
+support for the spelling, with a separate contextual
+assignment in each.
+
+Test the second vowel with `rank_gap` and the two models
+from “Predicting con without assuming the landing month”
+above. Use the same preparation, exclude both tokens by
+`w["reading"] != "con"`, and call `pattern_at` at 380–392
+for each face. Both return `llic?nsetenta`. Score the two
+contexts below, replacing the question mark with the
+function's gap marker.
+
+| Context (spaces omitted) | Golden Age leader and margin over second | Regional leader and margin over second |
+| --- | --- | --- |
+| c_nsetenta | o, 3.185 | o, 7.031 |
+| llic_nsetenta | e, 0.913 | o, 4.816 |
+
+The shorter context gives the expected vowel in both
+models. Adding the preceding *allí* reverses the first
+model's ranking. The words *con setenta* make sense in
+the passage, but the single occurrence of the upright
+double loop keeps its key value tentative.
