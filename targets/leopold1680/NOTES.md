@@ -29,8 +29,7 @@ key sheet, no claro on any of the 10 pages.
 none in the 20s. The commonest are 39 (13), 50 (11), 62 (9), 123 (9), 30 (8), 114 (8). The pair 62 39 occurs six
 times, 59 129 104 twice. IoC 0.0165, 35 values appear once. Leopold writes 1 as `i` in the hundreds (i23 = 123).
 
-Most groups carry a long pen-stroke through them, and a few (224 every time, 154, 150, 143, 139, 202, 72, 48) sit in
-gaps of it. Whether the stroke means anything (nulls, a flourish, a word-end mark) is open; it is not transcribed.
+Most groups carry a long pen-stroke through them. The original full-page notes reported gaps at all four instances of 224 and at several other numbers. Two of those four 224 gaps can be independently checked in the saved crops. The transcription of visible stroke states is in [strokes.txt](strokes.txt). The purpose of the stroke remains open.
 
 Spanish-language cipher letters of this period from the imperial court use numeric ciphers (Auer, Tomokiyo
 habsburg.htm), but no table is held, so letter, syllable and nomenclator structure are all still possible.
@@ -840,10 +839,7 @@ their lines, keeping the number of marks per line fixed,
 the chance both positions would fall in gaps is
 (1/4) × (2/12) = 1/24. This is a descriptive comparison
 because the high band stood out in the same crops.
-The other two copies of **224**, and the isolated **181?**
-and **202**, have no scored crossing state. Their
-unseen states prevent extending the pattern to the
-whole high range.
+The other two copies of **224** and the isolated **202** have no independently scored crossing state. The group transcribed as **181?** is visibly crossed at L6:4 and was left out of the table because its digits remain doubtful. If it is **181**, the highest band contains at least one crossed group.
 
 ~~~python
 from collections import Counter
@@ -857,3 +853,21 @@ print(Counter(
     if not doubtful and line in strokes and strokes[line][column - 1] != "?"
 ))
 ~~~
+
+### Immediate contexts of 224
+
+The four occurrences are followed by **108**, **60**,
+**115**, and **104**, respectively. The first opens the
+cipher and the others follow **30**, **86**, and **39**.
+All four successors and all three available predecessors
+differ. The known gaps at L1:1 and L3:8 therefore occur
+both at the start of the cipher and inside a line. The
+text does not supply an invariant two-group sequence
+containing **224**.
+
+| Position | Previous | Following | Crossing in saved crop |
+| --- | ---: | ---: | --- |
+| L1:1 | — | 108 | Gap |
+| L3:8 | 30 | 60 | Gap |
+| L9:10 | 86 | 115 | Open |
+| L19:13 | 39 | 104 | Open |
