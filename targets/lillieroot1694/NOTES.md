@@ -1,14 +1,15 @@
 # Nils Lillieroot (The Hague) to Charles XI, December 1694: a bilingual syllabary-and-nomenclator on Queen Christina's pawned jewels (Riksarkivet K 99, A0073503)
 
-Status: in progress
+Status: read (10 Dec 2026): 415 of 420 words (98.8%, measured), key recovered by Viktor Kvant from the writer's interlinear syllables; written up 10 Dec 2026.
 
-Stockholm, Riksarkivet, Svenska drottningars arkivaliesamlingar, SE/RA/710003/02/004/g/K 99 (image series A0073503; manifest
+Stockholm, Riksarkivet, Svenska drottningars arkivaliesamlingar (the IIIF manifest labels it Kungliga arkiv, Testaments- och
+kvarlåtenskapshandlingar), SE/RA/710003/02/004/g/K 99 (image series A0073503; manifest
 `https://lbiiif.riksarkivet.se/arkis!A0073503/manifest`, which answers without a login), images 00322L, 00322R, 00323L, 00323R
 and 00324 (context: a clear receipt of 10/20 Sept 1695 at image 00347, signed Ridderhielm, Fleming and Horn). Envoy Nils Lillieroot
 at The Hague to Charles XI: an inventory of 21 jewels (Dutch, items 1-21) on 322-324 and a Swedish dispatch on 323R about the
 redemption of the jewels pawned in 1676 and the sealing of the packages. Not in the repository's catalogue, leads, targets or
-sweep notes (grep for A0073503 and the shelfmark, 7 Dec 2026): a new find; a lead or catalogue entry is owed (see below). No
-images are published here; link the Riksarkivet viewer.
+sweep notes (grep for A0073503 and the shelfmark, 7 Dec 2026): a new find; no lead or catalogue entry was made, since the
+target was read before one was due (Write-up, below). The page carries crops of 00322 and 00323 (Riksarkivet, Public Domain Mark).
 
 **Contributed by Viktor Kvant (GitHub Precatio, with AI agents), issue #1376, 6 Dec 2026**, with a Zenodo deposit
 (10.5281/zenodo.24899813, CC BY 4.0) holding his key table, adjudicated transcription, decode of 323R, locked plan, figures and
@@ -155,9 +156,9 @@ File: `contributor_kvant/r31_2026-12-09/hollandica_1695_digitization_check.md`.
   Swedish lists were not redone item by item (his comparison stands for them).
 - **00323R against the image (N24).** The right page of image 00323 (IIIF region at 2400 px, enlarged here) was compared
   with his transcription line by line: 23 lines and 241 groups agree. The doubts are listed under Transcription doubts.
-- **Count for the whole target** (`python docs/_check_profile.py --measure`): items 1-16 249 words (his running Dutch
-  text, README v2), items 17-21 63 words (round 26), 00323R 106 words with 2 holes and 3 probables counted as holes
-  (round 28): **413 of 418 words, 98.8%**. The Dutch words are read from the writer's own interlinear syllables and now
+- **Count for the whole target** (from `texts/reading_dutch_items.txt` and `texts/reading_00323R.txt`): items 1-16 249
+  words (his running Dutch text, README v2), items 17-21 65 words (word division made here; his count 63), 00323R 106
+  words with 2 holes and 3 probables counted as holes (round 28, `replay/count_323R.py`): **415 of 420 words, 98.8%**. The Dutch words are read from the writer's own interlinear syllables and now
   also stand in an independent clear list in the same volume; the Swedish dispatch is read from table and gloss.
 
 ## Transcription doubts
@@ -167,7 +168,17 @@ File: `contributor_kvant/r31_2026-12-09/hollandica_1695_digitization_check.md`.
 - small mark before 1618 (00323R L04) - read: not transcribed, taken as a struck or corrected group; checked: image, decode, transcription; 1618 + 498 give *quittera* without it
 - struck group before 209 (00323R L07) - read: 209, the correction written above; checked: image, decode, transcription; the blotted group under it is not legible, 209 fits the word
 - faded gloss over 1151, 1152/493, 1286 (00323R L12, L15, L18) - read: *han*, *händelse*, *kunde*, probable, counted as holes; checked: image, decode, transcription; values from the code's alphabetical slot, gloss partly legible
-- 1203, 1903 (00323R) - read: unread, holes; checked: image, decode, transcription; gloss over 1203 illegible, none over 1903
+- 1203, 1903 (00323R L12, L15) - read: unread, holes; checked: image, decode, transcription; gloss over 1203 illegible, over 1903 the contributor reads 'tör' with a query, not adopted
+
+## Write-up (10 Dec 2026)
+
+The read bar is met: 415 of 420 words (98.8%), every document read, the open pieces illegible (five words of 00323R)
+or blocked from outside (the opening leaf, in undigitized volumes). Files added for the write-up: `texts/` (key output
+from `replay/make_texts.py`, readings, translations; items 17-21 word-divided and all of 00323R translated here) and
+`validation.tsv` (the writer's syllables against the Dutch groups; `docs/_validate.py`: pass, z 11.3 over random keys,
+5.8 over a key refitted to shuffled text, model nl-modern since the nl-1600 corpus has no local copy).
+Page `docs/lillieroot1694.html`. The lead / catalogue entry is not made: the target is read, and the catalogue holds
+open targets only.
 
 ## Remaining gaps
 
