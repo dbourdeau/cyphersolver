@@ -1248,6 +1248,18 @@ artillery table labels a plain K *Geschütz*. The
 preposition or other wording before *gantzen*
 must be read before that expansion can be adopted.
 
+Immediately after *angelangt*, the handwriting at frame 4
+x=1492–1586, y=1427–1448 may read *gewest, daß*.
+The first word starts with a low loop and has a
+two-stroke ending. The next begins with a prominent
+descending stroke like the d in the clearer *daß*
+in the main letter. The reading would connect
+*angelangt* to an auxiliary and introduce a clause.
+A separate crossed square at x=1595–1610,
+y=1429–1446 matches *Moritz* in the names table.
+The uncertain clause boundary leaves open whether his
+name belongs to the arrival or to what follows.
+
 The next line has a seven-cell group at frame 4
 x=1302–1365, y=1438–1453. It repeats the outline
 sequence of probable *gelegen* from the body before
