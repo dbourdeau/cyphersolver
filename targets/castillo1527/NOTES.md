@@ -6110,3 +6110,47 @@ published references concern the estate and tribute, and leave the
 1527 freight charge open.
 [Lara Pinto, printed p. 21](https://bibliotecadigital.inah.gob.mx/janium/Documentos/IPGH/REARAM_00_0008_1995_p009.pdf#page=15)
 · [Printed p. 35](https://bibliotecadigital.inah.gob.mx/janium/Documentos/IPGH/REARAM_00_0008_1995_p009.pdf#page=29)
+
+### Removing individual word types from the landing-date evidence
+
+Keep the reduced training spans and the 17 November 1526–20 March
+1527 sailing window above. Withhold all occurrences of one accepted
+word type at a time from each face. The full date clause still
+has exactly one zero-edit candidate, **5 March 1527**, in all 27
+recto trials and all 14 verso trials. This checks dependence on a
+single training word within the tested numbered-date formula.
+It leaves the bounds, formula and broader manuscript uncertainty
+of the conjecture in place.
+
+~~~python
+from datetime import date, timedelta
+from itertools import product
+
+from calendar_check import DAYS, MONTHS
+from capacity_check import normalize, pattern_at, sign_evidence
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+start, end = date(1526, 11, 17), date(1527, 3, 20)
+forms = {}
+for offset in range((end - start).days + 1):
+    candidate = start + timedelta(days=offset)
+    forms[candidate] = {normalize("".join(f"en {d} de {m}".split()))
+                        for d, m in product(DAYS[candidate.day - 1], MONTHS[candidate.month - 1])}
+
+for face in ("179r", "179v"):
+    source = [w for w in rows("word_alignment.tsv") if w["status"] == "read"
+              and w["from"].startswith(face) and w["to"].startswith(face)
+              and all(int(w["last"]) < a or int(w["first"]) > b
+                      for a, b in ((52, 73), (137, 277), (417, 573)))]
+    types = {normalize(w["reading"]) for w in source}
+    for omitted in types:
+        training = [w for w in source if normalize(w["reading"]) != omitted]
+        mask, _ = pattern_at(signs, sign_evidence(signs, training), 60, 73)
+        exact = [candidate for candidate, spellings in forms.items()
+                 if any(len(mask) == len(spelling)
+                        and all(a in ("?", b) for a, b in zip(mask, spelling))
+                        for spelling in spellings)]
+        assert exact == [date(1527, 3, 5)], (face, omitted, exact)
+    print(face, len(types))
+~~~

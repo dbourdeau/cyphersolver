@@ -166,3 +166,5 @@
 - 2026-12-12 — Repeated the recto vessel comparison while holding out each accepted word type. The single sign 2 in cabo supplies the barco advantage.
 
 - 2026-12-12 — Held out each accepted word type on each face for the full quinze/veinte comparison. Both faces tie only when que is withheld, tracing the margin to doubleStem.
+
+- 2026-12-12 — Removed each accepted word type in turn from the reduced date training. March 5 remained the unique exact match within the sailing window on both faces.
