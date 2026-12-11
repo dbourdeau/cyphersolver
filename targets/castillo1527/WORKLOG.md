@@ -230,3 +230,5 @@
 - 2026-12-12 — Completed the native-plate comparison of the capacity double stem with the three que witnesses. The initial on recto line 21 independently shows a narrow gap between the descending strokes and a clear boundary before the following u.
 
 - 2026-12-12 — Searched both vocabularies for alternate readings preserving the two s signs at the ends of the first town noun. The nearest fixed-length matches supply no settlement noun.
+
+- 2026-12-12 — Compared the fifth town letter with eight accepted V and five crossed-3 controls. Both language models select the expected control letters and prefer l at the disputed position even when the initial s is kept.

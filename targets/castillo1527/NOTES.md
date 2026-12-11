@@ -7045,3 +7045,62 @@ for label, forms in (("project", lexicon), ("regional", regional)):
         print(label, best, sorted(w for w, score in scores.items() if score == best))
 PY
 ~~~
+
+### Testing the disputed i and l in context
+
+The V-shaped sign at 435 gives **i** in every accepted
+occurrence outside the first town noun. The later town
+noun uses the crossed 3 for **l**. Compare **i** and
+**l** at each accepted occurrence of these two labels
+outside both town nouns, scoring from the rest of its
+word. The Golden Age model and corrected regional
+model rank **i** above **l** in all eight V examples
+and **l** above **i** in all five crossed-3 examples.
+
+At 435 both models instead favor **l** even with the
+literal initial **s**. In `sueb_os` the summed
+log-score advantage of **l** is 8.357 for the Golden
+Age model and 5.472 for the regional model. With the
+editorial initial **p** the differences rise to
+14.169 and 7.090. Adding the following *que* preserves
+the rankings. The preference for **l** at 435 therefore
+does not require the editorial **p**. The manuscript
+still shows a V here, and the controls support its
+usual reading as **i**.
+
+Run from this directory with the [corrected regional
+sample](regional_trial.md#reproduce).
+
+~~~sh
+python - "$sample/corrected.txt" <<'PY'
+import sys
+from pathlib import Path
+
+from capacity_check import normalize
+from freight_check import lm, rank_gap
+from replay import rows
+
+signs = [g for r in rows("decipherment.tsv") for g in r["reviewed_groups"].split()]
+controls = []
+for word in rows("word_alignment.tsv"):
+    if word["status"] != "read" or int(word["first"]) in (431, 533):
+        continue
+    start, end = int(word["first"]) - 1, int(word["last"])
+    spelling = normalize(word["reading"])
+    for i, sign in enumerate(signs[start:end]):
+        if sign in ("V", "slash3"):
+            controls.append((spelling[:i] + "_" + spelling[i + 1:], spelling[i]))
+
+regional = lm.norm(Path(sys.argv[1]).read_text(encoding="utf-8"), "early", False)
+for corpus in ("Golden Age", "regional"):
+    models = {n: (lm.load("es-golden-age-nospace", order=n) if corpus == "Golden Age"
+                  else lm.DenseLM.build(regional, n, lm.alphabet("early", False)))
+              for n in range(1, 6)}
+    for context in ("sueb_os", "pueb_os", "sueb_osque", "pueb_osque"):
+        _, scores = rank_gap(context, models)
+        print(corpus, context, round(scores["l"] - scores["i"], 3))
+    for letter, rival in (("i", "l"), ("l", "i")):
+        results = [rank_gap(context, models)[1] for context, known in controls if known == letter]
+        print(corpus, letter, sum(score[letter] > score[rival] for score in results), len(results))
+PY
+~~~
