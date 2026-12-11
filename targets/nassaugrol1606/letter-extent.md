@@ -26,6 +26,16 @@ frame 55. The lower grid used in the 1606 letter puts a, b and f
 under ┌, [ and ∪. The loose sheet therefore cannot be substituted
 for the 1606 key. Its date and compiler remain open.
 
+Two more rows give a check on the grid identification. In frame 3,
+x=1210–1355, y=690–730 shows c beside an open lower-left corner
+(└). Both printed grids put c in that cell. At x=1220–1360,
+y=875–925, the h row has an open-bottom enclosure (∩), with a
+second similar outline alongside it. The upper grid puts h in
+that cell, while the lower grid puts h in the open-left bracket
+(]). These observations support the upper-grid identification
+independently of the a, b and f rows. The marks on the second h
+outline are too faint to read securely.
+
 Groen van Prinsterer, *Archives ou correspondance inédite de la
 maison d’Orange-Nassau*, second series, volume II (1858), pp. 370–376,
 prints different correspondence in the October 1606 sequence. I
