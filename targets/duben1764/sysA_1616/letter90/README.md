@@ -187,7 +187,7 @@ Use x=3470–6490 and y=2490–2645, 2660–2810, 2820–2980 and 2990–3140 fo
 
 ## Combined replay against D
 
-Run `python targets/duben1764/sysA_1616/letter90/replay_third_reading.py` from the repository root. It checks all table positions against Kvant's archived D transcription and applies the numeric readings with no question mark. For each changed line it prints the original and revised groups alongside both direct replays under Kvant's key. Unknown groups remain in brackets and the key's nulls disappear from the plaintext columns. The current tables change 55 groups across 36 lines of D. These are changed cipher groups, and some already supported the same reading. The replay does not recalculate word coverage.
+Run `python targets/duben1764/sysA_1616/letter90/replay_third_reading.py` from the repository root. It checks all table positions against Kvant's archived D transcription and applies the numeric readings with no question mark. For each changed line it prints the original and revised groups alongside both direct replays under Kvant's key. Unknown groups remain in brackets and the key's nulls disappear from the plaintext columns. The current tables change 60 groups across 40 lines of D. These are changed cipher groups, and some already supported the same reading. The replay does not recalculate word coverage.
 
 ## Opening of 92L
 
@@ -216,3 +216,13 @@ Crop x=450–3460. Use y=2710–2910 for line 12, 2870–3080 for line 13, 3200�
 - **92L13 g9 is 552.** Its first two digits have matching hooks, unlike the rounded open 3 at the start of 352 later on the line. In Kvant's key, `505 552 616` gives *pertes* exactly.
 - **92L15 g4 remains uncertain.** The two final figures appear looped, suggesting 588, but that gives literal `jusseici` under Kvant's key. D's 538 gives the expected *jusqu'ici*. At **g12–13 read 132 618**. The middle digit of the first group is open, and the last digit of the second ends without the long tail of 9. Kvant's key reads `289 132 618` as *flatte* with witnessed values. At **g16 read 373**, with an open rounded last digit like the initial 3. This gives *raison* over the line break.
 - **92L16 g12 is 243**. The comma-shaped stroke beneath the group belongs to the punctuation. Above it the terminal digit is open, consistent with 3. Kvant's key gives *e* to finish *générosité*.
+
+## Opening of 92R
+
+Use the folio 92 image linked above and crop x=3650–6600. The y-ranges for lines 1–6 are 885–1080, 1055–1260, 1225–1430, 1390–1590, 1560–1760 and 1730–1930.
+
+- **92R01 g6 favors 553?** The dark lower stroke may be the rounded return of an open 3. Both alternatives give *r*. On **92R02**, g7 and g14 continue to be uncertain. The middle figure of g7 looks like a narrow slanted 1, and the middle of g14 like a small round 0. Kvant's readings *vous* and *instamment* require the other candidates 679 and 431 respectively, so the replay keeps those.
+- **92R03 g3 favors 578**, with a final double loop. This gives *s* under both keys, the same value as 579. The merged copy's extra possible 1 after 176 has no counterpart in D. The current positional table leaves that insertion and the resulting offset open.
+- **92R04 g5 and 92R06 g15 are 373.** Their rightmost figures resemble the scribe's rounded open 3. Both keys give *is*. Kvant's sequences `346 421 373` and `583 557 373` yield *jamais* and *serois*.
+- **92R05 g1 is 218**, with a paired final loop, giving *de*. G10 looks like 495?, with a heavier upper loop in the middle, but the French suggests 485 (*oit*) for *vouloit*. **G18–19 are 313 213.** Both endings show a rounded open 3. The first figure in g18 has the same rounded opening as the last. Kvant's key reads `194 552 313 213 647` across the line break as *charger d'une*. The D copy instead repeated 210, whose value is inferred alphabetically.
+- **92R06 g7 is 435.** The middle digit has rounded open strokes like 3, and the last has a short upper hook like 5. Kvant's key gives *commission* from `183 435 579 584 475 449`.
