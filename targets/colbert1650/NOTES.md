@@ -71,7 +71,7 @@ two-word minimum separates a recovered value from a guess fitted to one word.
 | L | r | 3 | 2 (grand ×2, maistre) |
 | ph | n | 3 | 2 (grand ×2, ignorance) |
 
-All six pass (none contradicts the November glosses or Tomokiyo). 38 words are flagged september_only (15 + 23), 36 of
+All six pass (none contradicts the November glosses or Tomokiyo). 38 words are flagged september_only (15 + 23), 35 of
 them in the strict count; `h` alone carries 26 of the 38. `vz` (a) also has no gloss fit but is not flagged.
 Still holes under the same rule: `vl` (u, one word: l'advis), `53` = fi (one word: deffioit), and the four 96 = re words
 (the November glosses give 96 = ra, so re would be a correction).

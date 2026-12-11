@@ -24,7 +24,7 @@ IIIF images to the same repository (`existing-decipherments/4424/images/`), at t
   heeft moeten aen spreeken ymandt van syne bedien- / den die haer verrijckt hebben ende dat het souden syn /
   geexcuseert*. He normalises the glossing hand's e, which is often shaped like o (see "Checked here"); the file is kept
   unchanged.
-- `vandergalien/key.json`: 130 values aligned from the glossed sibling letter on scan 0087 (August 1676, same sender), each
+- `vandergalien/key.json`: 130 signs, 125 of them aligned from the glossed sibling letter on scan 0087 (August 1676, same sender; `comparison/sibling-only/key.json`) and five (17, 87, 0, 31, 417) plus a second value of 419 from the gloss over this passage, each
   with its line; `key_extensions.tsv`: six values taken from the target's own gloss (17 x, 87 p, 0 i, 31 u, 417 souden,
   419 syne).
 - `vandergalien/comparison/sibling-only/`: the same passage decoded with the 0087 key alone: 20 of 26 words.
@@ -119,7 +119,7 @@ and the transcriptions of those pages are in `research/dudout_leads_2026-12-09_t
 
 - ?38/58 (0108L.01, first group of *duysent*) - read: hole; checked: image, decode, transcription; on the contributor's crop the first figure is under a brown blot and could be 3 or 5; 58 = d would give the glossed word
 - ?q/9 (0108L.01, last group) - read: q (s in *ryxdaelders*); checked: image, decode; on the contributor's crop the sign is the letter q, as transcribed, under the gloss *ryxdaelders*
-- ?60/68 (0108L.02, in *bedienden*) - read: 60 (i); checked: image, decode; on the contributor's crop it is 60, as transcribed; the gloss *bodien-* stands over it
+- ?60/68 (0108L.02, in *bedienden*) - read: 60 (d; 0 is the i of *bedienden*); checked: image, decode; on the contributor's crop it is 60, as transcribed; the gloss *bodien-* stands over it
 - 0 vs crossed 8 (0108L.02) - read: 0 (i); checked: image, decode; on the contributor's crop the sign is a round 0, not the double-loop 8
 
 ## Sources

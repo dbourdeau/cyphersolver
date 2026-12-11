@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Leopold I to Charles II of Spain, Prague 1680 &mdash; Attempted</title>
-<meta name="description" content="An autograph letter of Emperor Leopold I to Charles II of Spain, Prague, 14 April 1680 (Biblioteca Nacional de Espa&ntilde;a, RES/261/58): a clear Spanish opening and closing around 250 number&hellip;" data-full="An autograph letter of Emperor Leopold I to Charles II of Spain, Prague, 14 April 1680 (Biblioteca Nacional de Espa&ntilde;a, RES/261/58): a clear Spanish opening and closing around 250 number groups. Transcribed here; no key is held, and a homophonic solver that fails its controls at this length gave nothing to accept. Not solved.">
+<meta name="description" content="An autograph letter of Emperor Leopold I to Charles II of Spain, Prague, 14 April 1680 (Biblioteca Nacional de Espa&ntilde;a, RES/261/58): a clear Spanish opening and closing around 250 number&hellip;" data-full="An autograph letter of Emperor Leopold I to Charles II of Spain, Prague, 14 April 1680 (Biblioteca Nacional de Espa&ntilde;a, RES/261/58): a clear Spanish opening and closing around 250 number groups. Transcribed here; no key matched to it is held, and a homophonic solver that fails its controls at this length gave nothing to accept. Not solved.">
 <link rel="stylesheet" href="style.css?v=d9f9f77a">
 <meta name="date" content="2026-12-08">
 <meta name="last-modified" content="2026-12-08">
@@ -78,8 +78,8 @@
   <dt>Where</dt><dd>Biblioteca Nacional de Espa&ntilde;a, Madrid, RES/261/58, page 5 of the BNE Digital viewer. Not on DECODE.</dd>
   <dt>The cipher</dt><dd>250 number groups in 20 lines, 85 distinct values from 10 to 224. Whether they stand for letters, syllables or words is not established.</dd>
   <dt>How it was tried</dt><dd>A letter-level homophonic solver against a Spanish model. On two test texts of the same length it got only 4&ndash;22% of letters right, so its output on the letter was not accepted.</dd>
-  <dt>Why it resists</dt><dd>No key or decipherment of the Leopold&ndash;Charles II correspondence was found, and 250 groups are too few for a solver that starts from nothing.</dd>
-  <dt>Still open</dt><dd>The whole letter. It needs a key: from Auer&rsquo;s chapter on imperial ciphers, the Vienna or Madrid state archives, or a deciphered letter of the same correspondence.</dd>
+  <dt>Why it resists</dt><dd>No key or decipherment of the Leopold&ndash;Charles II correspondence was found, and 250 groups are too few for a solver that starts from nothing. The two keys tested from print, the Spanish general cipher Cg.52 and the published part of the 1664 Grana key, do not give it: Cg.52 cannot account for the groups below 100, and the Grana values give letter runs unlike Spanish.</dd>
+  <dt>Still open</dt><dd>The whole letter. It needs a key: three candidate sheets in Leopold I&rsquo;s key collection in Vienna (DECODE R1673, R1687, R1688) are untested, and a deciphered copy may survive in the Madrid or Vienna archives.</dd>
 </dl>
 </div>
 
@@ -115,7 +115,7 @@
 
 <p>Five readings are marked doubtful: 181 (line 6), 75 (line 11), 45 (line 14), 104 (line 15) and 120 (line 19). They were looked at again enlarged; with no reading to test them against, they stay marked.</p>
 
-<p>That is as far as the evidence goes. Spanish-language letters of this period from the imperial court used numeric ciphers (Auer; Tomokiyo, <i>habsburg.htm</i>), but no table for this correspondence is held, so a letter cipher with homophones, a syllabary and a nomenclator with codes for words are all still possible.</p>
+<p>That is as far as the evidence goes. Spanish-language letters of this period from the imperial court used numeric ciphers (Auer; Tomokiyo, <i>habsburg.htm</i>), but no key matched to this correspondence is held, so a letter cipher with homophones, a syllabary and a nomenclator with codes for words are all still possible.</p>
 
 <h2 id="tried"><span class="num">03</span> What was tried</h2>
 
@@ -126,18 +126,24 @@
 <tr><td>Search for an existing decipherment or key: the project&rsquo;s DECODE ledgers and known-target list, Tomokiyo&rsquo;s <i>habsburg.htm</i>, the SNAC mirror of the BNE title, web searches in English, Spanish and German</td><td>Nothing. Tomokiyo records that Leopold used cipher personally (Auer p.&nbsp;158) but gives no decipherment of any letter to Charles II. A Huntington Library record that came up in the search was not opened.</td></tr>
 <tr><td>Control: a letter-level homophonic solver (<code translate="no">solve_homophonic.py</code>, 85 symbols to 24 letters, order-5 Spanish model without spaces, 300,000 steps &times; 6 restarts) on two Spanish texts of 250 letters, each enciphered with a random homophonic key of 81&ndash;82 symbols</td><td>4&ndash;22% of letters right. Restart scores &minus;487 to &minus;541 (best &minus;487 and &minus;509), while the true plaintext scores about &minus;380: the search does not reach the answer at this length.</td></tr>
 <tr><td>The same solver on the letter, 6 restarts</td><td>Best &minus;488.6, pseudo-Spanish with no stable words. Since the same solver fails its controls, this output is not evidence of anything.</td></tr>
+<tr><td>The Spanish general cipher Cg.52 (1675&ndash;89, after Devos, in Tomokiyo&rsquo;s account), whose two tables start at 100 and 200</td><td>Does not fit: 162 of the 250 groups (160 of them read without doubt) lie below 100, so the letter does not use this code directly.</td></tr>
+<tr><td>The contemporary general cipher Cg.51, from the parts Tomokiyo reports</td><td>Nothing usable: 154 (its code for the king of France) occurs once, at line 3, with no support from its neighbours, and 202 and 224 lie above its reported syllable and nomenclator ranges. The source gives no full inventory of its alphabet.</td></tr>
+<tr><td>The published part of the 1664 Grana key (nine letters and four five-syllable series, in Tomokiyo&rsquo;s figure after Auer p.&nbsp;162), applied literally</td><td>Covers 65 of the 250 groups (17 values, all read without doubt). The pair 62 39 gives <i>le co</i> six times; the three runs of three or more covered groups give <i>ca le co</i>, <i>f g ca</i> and <i>i f ca ma</i>. The last two occur in neither of two Spanish comparison texts (the margins of ten Balbases letters of 1677&ndash;78, and <i>Don Quijote</i>), so this key is not reused plainly for Spanish prose. Only part of the key is printed.</td></tr>
 </table>
+
+<p>The three key tests were made by minimumnz with OpenAI Codex (<code translate="no">check_candidates.py</code> and <code translate="no">key_search.md</code>); the counts from the transcription and the Balbases margins were rerun in review, the <i>Don Quijote</i> counts were not.</p>
 
 <p>The solver tests only one hypothesis, a letter cipher with homophones. A syllabic or nomenclator reading of the value blocks, and the meaning of the stroke, were not tried.</p>
 
 <h2 id="unblock"><span class="num">04</span> What would unblock it</h2>
 
-<p>The letter needs a key; no table for the Leopold&ndash;Charles II correspondence is held or online. A stronger solver will not help a letter-level attack on 250 groups. The places still to look:</p>
+<p>The letter needs a key; none matched to the Leopold&ndash;Charles II correspondence is held. A stronger solver will not help a letter-level attack on 250 groups. The places still to look:</p>
 
 <ul>
-<li><b>Known keys, untested.</b> The numeric ciphers of the imperial chancery (the Grana ciphers of 1664 and 1668, in Pribram and Landwehr&rsquo;s edition of Leopold&rsquo;s letters to P&ouml;tting) and the Spanish court&rsquo;s general cipher of the 1680s. No table for either was available online.</li>
+<li><b>Three candidate key sheets in Vienna.</b> Benedek L&aacute;ng locates a fascicle of Leopold I&rsquo;s ciphers in the Haus-, Hof- und Staatsarchiv, Staatskanzlei Interiora, Chiffrenschl&uuml;ssel, Kt.&nbsp;16, fasc.&nbsp;23. Of the 24 DECODE records for fasc.&nbsp;23 iii (R1665&ndash;R1688), three are described as digits-only keys of variable code length: R1673 (f.&nbsp;10, numbers for syllables and a nomenclator), R1687 (f.&nbsp;28, homophonic with syllables and nulls) and R1688 (f.&nbsp;29, with a transcription on DECODE). This is a screening of the public metadata only; none of them names Charles II, and their values have not been tried against the letter. The screening was not recounted in review.</li>
+<li><b>Other known keys.</b> The full 1664 Grana key and the 1668 Grana&ndash;P&ouml;tting key are not available; Pribram and Landwehr, editors of Leopold&rsquo;s letters to P&ouml;tting, report lost private and name keys and three chancery ciphers they had to reconstruct, and do not identify the key of this letter.</li>
 <li><b>Print.</b> Auer&rsquo;s chapter &ldquo;Die Verwendung von Chiffren in der diplomatischen Korrespondenz des Kaiserhofes im 17. und 18. Jahrhundert&rdquo; and the Spain chapter (Navarro Bonilla, Hern&aacute;ndez-Castro) in <i>Kryptologie im fr&uuml;hneuzeitlichen Europa</i>; neither was seen.</li>
-<li><b>Archives.</b> The Austrian State Archives (Spanien series) and the Archivo Hist&oacute;rico Nacional (Estado) for a key or a clear copy of this letter; not searched.</li>
+<li><b>Archives.</b> No clear copy of this letter has been found, but the catalogues point to where one could be. In Madrid, Silvia Mitchell cites a copy of Charles II&rsquo;s letter to Leopold of 30 July 1677 (AHN, Estado, leg. 2799), Council of State deliberations of April 1679 on ciphered copies of the royal correspondence (leg. 2796), and family originals in legajos 2661 and 2729. In Vienna, the Austrian State Archives catalogue a letter of Charles II to Leopold of 23 December 1680 (Familienkorrespondenz A 11-2-9, no reproduction) and both sides of Leopold&rsquo;s correspondence with his envoy the marqu&eacute;s de Grana for 1680 (Spanien Diplomatische Korrespondenz 62-1 and 61-4). None of these files has been opened.</li>
 <li><b>Siblings.</b> No other letter of this correspondence is known to the project. RES/261/73, in the same BNE series, is a different item: Diego Hurtado de Mendoza&rsquo;s cipher letter to Cardinal Granvelle from Rome.</li>
 </ul>
 
@@ -150,10 +156,13 @@
 <li>Biblioteca Nacional de Espa&ntilde;a, RES/261/58: <a href="https://bnedigital.bne.es/bd/es/card?id=29736cc9-91f0-4f84-b38e-93bb5f93f932">record</a> and <a href="https://bnedigital.bne.es/bd/es/viewer?id=29736cc9-91f0-4f84-b38e-93bb5f93f932">viewer</a> (10 pages, CC BY 4.0; the letter is page 5). Opened in Chrome on 4 November 2026.</li>
 <li>S. Tomokiyo, Cryptiana, <i>habsburg.htm</i>, citing Auer p.&nbsp;158.</li>
 <li>Auer, &ldquo;Die Verwendung von Chiffren in der diplomatischen Korrespondenz des Kaiserhofes im 17. und 18. Jahrhundert&rdquo;, in <i>Kryptologie im fr&uuml;hneuzeitlichen Europa</i> (not seen).</li>
-<li>Pribram and Landwehr, edition of Leopold I&rsquo;s letters to P&ouml;tting (a different series; cited for the Grana ciphers, not seen).</li>
+<li>Pribram and Landwehr, edition of Leopold I&rsquo;s letters to P&ouml;tting (a different series): <a href="https://archive.org/details/privatbriefekai01pribgoog/page/n13/mode/2up">editors&rsquo; preface, pp. VI&ndash;VII</a>, on the keys; the rest not seen.</li>
+<li>S. Tomokiyo, Cryptiana: <a href="https://cryptiana.web.fc2.com/code/spanish4.htm"><i>spanish4.htm</i></a> (Devos&rsquo;s Cg.51 and Cg.52) and the <a href="https://cryptiana.web.fc2.com/code/habsburg1.png">comparison figure</a> in <a href="https://cryptiana.web.fc2.com/code/habsburg.htm#3i"><i>habsburg.htm</i></a> (the 1664 Grana key, after Auer p.&nbsp;162).</li>
+<li>B. L&aacute;ng, HistoCrypt 2020, <a href="https://ep.liu.se/ecp/171/012/ecp2020_171_012.pdf#page=4">p.&nbsp;90</a>; DECODE <a href="https://de-crypt.org/decrypt-web/RecordsView/1673">R1673</a>, <a href="https://de-crypt.org/decrypt-web/RecordsView/1687">R1687</a>, <a href="https://de-crypt.org/decrypt-web/RecordsView/1688">R1688</a> (metadata; scans need a login); Austrian State Archives, <a href="https://www.archivinformationssystem.at/detail.aspx?ID=1521664">Chiffrenschl&uuml;ssel Kt.&nbsp;16</a>.</li>
+<li>S. Mitchell, <a href="https://www.silviamitchell.com/other-publications"><i>Cartas dom&eacute;sticas, cartas familiares</i></a>, pp. 250&ndash;261; Austrian State Archives records for <a href="https://www.archivinformationssystem.at/detail.aspx?ID=2567526">Charles II, 23 December 1680</a>, <a href="https://www.archivinformationssystem.at/detail.aspx?ID=2494239">Leopold to Grana</a> and <a href="https://www.archivinformationssystem.at/detail.aspx?ID=2494234">Grana to Leopold</a>. Found by minimumnz (PR #1783); not checked in review.</li>
 </ul>
 
-<p class="muted">The transcription, the solver, its control outputs and the notes are in <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/leopold1680"><code translate="no">targets/leopold1680/</code></a>.</p>
+<p class="muted">The transcription, the solver, its control outputs, the key tests and the notes are in <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/leopold1680"><code translate="no">targets/leopold1680/</code></a>.</p>
 <!-- cite:start -->
 <details class="cite" id="cite"><summary>Cite this page</summary>
 <p class="citetext">Daniel Bourdeau, “Leopold I to Charles II of Spain, Prague, 1680”, Cyphersolver, posted 8 December 2026, repository commit 8f18b978b8, https://cyphersolver.com/leopold1680.html.</p>
