@@ -3388,3 +3388,61 @@ for face in ("179r", "179v", ""):
         print(form, distance(mask, normalize(f"quinientose{form}pesosdeoro")),
               distance(mask[11:17], normalize(form)))
 ~~~
+
+### Landing date outside the opening and crossing passages
+
+Hold out the first 100 positions, the charter through
+the danger clause (137–277), the elapsed time (343–350)
+and the second *causa* (575–579). This also removes the
+nearby *en* and *de* tokens from evidence for the date.
+The rest of the recto gives `?n?in?ode?ar?o` at
+60–73. The verso gives `?n?in?odema??o`. Together they
+give `?n?in?odemar?o`. Positions 60, 62, 65 and 72
+have no witnesses in these held-out comparisons.
+Among the numbered-date spellings in
+`calendar_check.py` through 20 March, only 5 March
+fits exactly on either face. The closest other
+numbered dates within that bound cost two edits
+on either face. Across the bound, *en cinco de mayo*
+costs one edit. *En fines de março* costs one edit
+even within the bound, and the independently
+supported **o** at position 66 conflicts with its
+final **s** in *fines*.
+
+The native bitonal recto corroborates the earlier
+colour comparison of the disputed group. On the
+1100 × 1700 upright plate, compare x872–901,
+y615–653 in the cape name with x811–840, y653–691
+in the month. Both show an ink-heavy rising stroke
+with short angled strokes to its right. The plate
+still gives no clear basis to give the two shapes
+independent values. The 20 March record establishes
+presence at Trujillo by then, while the cipher's
+5 March date remains conjectural.
+[Mena García, printed p. 251, PDF p. 33](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
+· [Trujillo act, PDF p. 13](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=13)
+
+Replay from the target directory.
+
+~~~python
+from calendar_check import DAYS, MONTHS, distance, normalize, pattern_at, sign_evidence
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+excluded = ((1, 100), (137, 277), (343, 350), (575, 579))
+outside = [w for w in rows("word_alignment.tsv")
+           if all(int(w["last"]) < a or int(w["first"]) > b for a, b in excluded)]
+for face in ("179r", "179v", ""):
+    source = [w for w in outside if w["from"].startswith(face) and w["to"].startswith(face)]
+    mask, counts = pattern_at(signs, sign_evidence(signs, source), 60, 73)
+    print(face, mask, counts)
+    scores = []
+    for month, limit in enumerate((31, 28, 20), 1):
+        for day, forms in enumerate(DAYS[:limit], 1):
+            cost = min(distance(mask, normalize(f"en{x}de{y}".replace(" ", "")))
+                       for x in forms for y in MONTHS[month - 1])
+            scores.append((cost, month, day))
+    print(sorted(scores)[:7])
+    for form in ("en cinco de mayo", "en fines de março", "en fin de março"):
+        print(form, distance(mask, normalize(form.replace(" ", ""))))
+~~~
