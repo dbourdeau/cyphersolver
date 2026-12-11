@@ -178,3 +178,5 @@
 - 2026-12-12 — Varied both freight-amount boundaries on separate-face masks. The same span wins for both amounts and the cipher continues to favor 520.
 
 - 2026-12-12 — Withheld every set of up to three accepted word types per face. The price stays exact at 520 and leads 530 by at least two edits.
+
+- 2026-12-12 — Withheld every pair and triple of accepted word types from each reduced date mask. March 5 remains exact throughout, with ties only on the verso.

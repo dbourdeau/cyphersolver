@@ -6139,9 +6139,20 @@ single training word within the tested numbered-date formula.
 It leaves the bounds, formula and broader manuscript uncertainty
 of the conjecture in place.
 
+The same comparison with two or three word types withheld
+jointly leaves 5 March uniquely first in all 351 and 2,925
+recto trials respectively. The verso leaves it unique in
+88 of 91 two-word trials and 329 of 364 three-word trials.
+It remains an exact candidate in every trial. The three
+two-word ties add 5 January, 7 March or 13 March. The
+three-word holdout of *causa*, *con* and *provincia* also
+admits 9 March. This shows where the shorter verso evidence
+begins to lose its ability to fix the day.
+
 ~~~python
+from collections import Counter
 from datetime import date, timedelta
-from itertools import product
+from itertools import combinations, product
 
 from calendar_check import DAYS, MONTHS
 from capacity_check import normalize, pattern_at, sign_evidence
@@ -6161,15 +6172,18 @@ for face in ("179r", "179v"):
               and all(int(w["last"]) < a or int(w["first"]) > b
                       for a, b in ((52, 73), (137, 277), (417, 573)))]
     types = {normalize(w["reading"]) for w in source}
-    for omitted in types:
-        training = [w for w in source if normalize(w["reading"]) != omitted]
-        mask, _ = pattern_at(signs, sign_evidence(signs, training), 60, 73)
-        exact = [candidate for candidate, spellings in forms.items()
-                 if any(len(mask) == len(spelling)
-                        and all(a in ("?", b) for a, b in zip(mask, spelling))
-                        for spelling in spellings)]
-        assert exact == [date(1527, 3, 5)], (face, omitted, exact)
-    print(face, len(types))
+    for size in (1, 2, 3):
+        outcomes = Counter()
+        for omitted in combinations(sorted(types), size):
+            training = [w for w in source if normalize(w["reading"]) not in omitted]
+            mask, _ = pattern_at(signs, sign_evidence(signs, training), 60, 73)
+            exact = tuple(candidate.isoformat() for candidate, spellings in forms.items()
+                          if any(len(mask) == len(spelling)
+                                 and all(a in ("?", b) for a, b in zip(mask, spelling))
+                                 for spelling in spellings))
+            assert "1527-03-05" in exact, (face, omitted, exact)
+            outcomes[exact] += 1
+        print(face, size, outcomes)
 ~~~
 
 ### Testing the boundaries of the first town noun
