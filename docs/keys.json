@@ -6781,6 +6781,22 @@
    "year": 1694,
    "found": 2026,
    "note": "208 rows: nulls 1-3, 5-9, 15 and 25, letters and syllables 11-548 (and 4 = a) nearly in alphabetical order, Swedish word codes 596-2016 in alphabetical order. Rebuilt by Viktor Kvant (issue #1376, Zenodo 10.5281/zenodo.24899813) from the writer's own syllables over the Dutch jewel inventory, Riksarkivet K 99, and tested on the held-out leaf 324 (178 of 183 exact)."
+  },
+  {
+   "id": "k-kurtz1623",
+   "label": "Kurtz's homophonic main cipher, 1623-24: 74 sign forms (key_system1.tsv)",
+   "kind": "rebuilt here",
+   "by": "Andreas Jäger with Claude",
+   "year": 1623,
+   "note": "Rebuilt from the interlinear decipherment of the time on Kurtz's letter to Ferdinand II of 12 Dec 1623 (QhoD o:kuse.l.hbg.16231212; 54 sign forms: 42 letter signs, 8 nulls, 4 word signs); 20 forms first seen in 1624 added (13 by hill climbing against the edition's clear text). Tested on 33 held-out deciphered passages and on the 29 Aug 1624 cipher against its chancery copy. Not the cipher of the Althan letter (k-kurtzalthan1624). targets/kurtz1623/contributor_jaeger/key_system1.tsv."
+  },
+  {
+   "id": "k-briggs1905",
+   "label": "Briggs postcard, 1905: digits 1-9 for a e i o u t n s r (key.json)",
+   "kind": "rebuilt here",
+   "by": "Youngwoo Yoon with ChatGPT",
+   "year": 1905,
+   "note": "Partial substitution recovered from the card alone by word patterns (all, all well, afternoon, showers, right, found) and checked against Norvig's word lists; every other letter is in clear. targets/briggs1905/key.json."
   }
  ],
  "links": [
@@ -11181,6 +11197,18 @@
    "target": "lillieroot1694",
    "how": "rebuilt from",
    "note": "Dutch items 1-21 read from the writer's syllables; the Swedish dispatch 00323R from the table and the writer's gloss, 101 of 106 words"
+  },
+  {
+   "key": "k-kurtz1623",
+   "target": "kurtz1623",
+   "how": "rebuilt from",
+   "note": "1,244 of 1,298 cipher words (0.958) in the letters of 23 Dec 1623 and 27 Apr 1624; held-out test 89.4% of 682 letters"
+  },
+  {
+   "key": "k-briggs1905",
+   "target": "briggs1905",
+   "how": "rebuilt from",
+   "note": "34 of 34 cipher words; replay exact (83 digits)"
   }
  ],
  "sources": [
@@ -12973,6 +13001,14 @@
   {
    "source": "s-cyphersolver",
    "key": "k-kurtzalthan1624"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-kurtz1623"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-briggs1905"
   },
   {
    "source": "s-tomokiyo",

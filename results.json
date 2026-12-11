@@ -14,6 +14,14 @@
    ],
    "rows": [
     {
+     "target": "**Unidentified writer (Great Barrington, Massachusetts) → Samuel J. Briggs (Canaan, Connecticut)**, cipher message on a picture postcard of the Gardner House, South Egremont, Tobias Schrödel collection, HCPortal cryptogram 1092 (catalogue 5317, C, removed; contributed by Youngwoo Yoon, issue #1737; not on DECODE)",
+     "date": "12 Aug 1905",
+     "landed": "10 Dec 2026",
+     "extent": "complete (34 of 34 cipher words)",
+     "result": "**Key recovered from the ciphertext alone by Youngwoo Yoon** (with ChatGPT): a partial substitution, the digits 1-9 for a e i o u t n s r, every other letter in clear; found from the word patterns (all, all well, afternoon, showers, right, found) and checked against Norvig's word lists. The key replays on all 34 words (83 digits, 48 clear letters); the transcription was compared with the scan by Craig Vander Galien (issue #1878) and the review round. \"Pearl and I got here all right. Found all well. Had showers all the afternoon.\" HCPortal had it as not solved. Open: a flourish after \"With love\", not cipher.",
+     "where": "[`targets/briggs1905/`](targets/briggs1905/) · [write-up](https://cyphersolver.com/briggs1905.html)"
+    },
+    {
      "target": "**Höpken and Carlson (Constantinople) → the Chancery College**, postscript to the despatch of 17/28 February 1739, three-digit cipher, Riksarkivet, Diplomatica Turcica SE/RA/2119/2119.1/I/9/23 (R0003592), image 265 (part of catalogue 2241; contributed by Viktor Kvant, PR #1706)",
      "date": "17/28 Feb 1739",
      "landed": "10 Dec 2026",
@@ -1643,6 +1651,14 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "**Johann Jakob Kurtz von Senftenau (Constantinople) → Ferdinand II and → Hans Caspar von Stadion**, two letters with cipher passages in Kurtz's homophonic main cipher, HHStA Wien, Staatenabteilungen, Türkei I, Kt. 109, Kv. 1, fol. 166r–169v and Kv. 2, fol. 151r–152v (Hungaricana regests 59078, 59133; QhoD o:kuse.l.hbg.16231223a, o:kuse.l.hbg.16240427); part of catalogue item 1227, class A; contributed by Andreas Jäger, issue #1498",
+     "date": "23 Dec 1623; 27 Apr 1624",
+     "landed": "8 Dec 2026",
+     "extent": "complete (1,244 of 1,298 cipher words, 95.8%: 721 of 756 and 523 of 542)",
+     "result": "**Key recovered based on adjacent plaintext**: Andreas Jäger (with Claude) rebuilt the key from the interlinear decipherment of the time on Kurtz's letter of 12 Dec 1623 in the same edition (54 sign forms; 20 more first seen in 1624, 13 of them valued by hill climbing against the edition's clear text), and read two blind AI transcriptions of each passage. Held-out test on 33 deciphered passages: 89.4% of letters (shuffled keys at best 11.4%); the 29 Aug 1624 cipher against its chancery copy: 87.7%. Craig Vander Galien's image check (issue #1876) settled 35 doubtful words. Ali Aga's price of 8,000 reichstaler for himself and 5,000 for the grand vizier for having Bethlen's troops withdrawn, the Persian envoy's secret message, the English and Dutch ambassadors' lobbying and the short Venetian bill of exchange. Open: four word signs or single signs, and 50 words graded probable (counted as holes).",
+     "where": "[`targets/kurtz1623/`](targets/kurtz1623/) · [write-up](https://cyphersolver.com/kurtz1623.html)"
+    },
     {
      "target": "**Nils Lillieroot (The Hague) → Charles XI**, Dutch inventory of 21 of Queen Christina's pawned jewels and the continuation leaf of a Swedish dispatch, Riksarkivet, Kungliga arkiv, SE/RA/710003/02/004/g/K 99, images A0073503_00322-00324 (contributed by Viktor Kvant, issue #1376, PRs #1610, #1636; not found on DECODE)",
      "date": "Dec 1694 and Dec 1694-Jun 1695",
