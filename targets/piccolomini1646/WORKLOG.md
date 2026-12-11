@@ -35,3 +35,5 @@
 - 12 December 2026. Compared the first sign of S7 before tralascio with an i-value sign in di on the same line and the s-value sign in sa above. Both have the same lower return. The pronoun remains a contextual reading.
 
 - 12 December 2026. Found a matching dot above the a minim in the unambiguous la pronteza on L05, with the same neighboring l and p as the disputed group on L07. This weakens the argument for reading the dot as evidence of i in li Paesi Bassi. Kept the written l1 and left the construction open.
+
+- 12 December 2026. Compared the filled vowel mark of modi in 24876 with the adjacent 7 signs of vuoglia and considerare. Recorded native crop coordinates and verified the outputs under the fixed key. Kept the numeral conjectural.
