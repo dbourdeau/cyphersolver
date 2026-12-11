@@ -1081,3 +1081,30 @@ for witnesses in (recto, verso):
     for candidate in ("recaudo", "recabdo", "recado", "cuidado"):
         print(candidate, distance(pattern, candidate))
 ~~~
+
+### The final sign of *mal*
+
+The sign at v.12.9 (566) occurs just once more, at v.10.7
+(529), before the secure `os` of *los*. The independent
+verso transcription called both forms `archvbar`. A separate
+reader shown only the two cropped signs found the same broad
+arch, horizontal bar crossing the right leg, and lower-left
+hook curling inward toward a short diagonal. Compare
+(139,230)–(205,271) for *los* and (207,266)–(278,310) for
+*mal*, from the top left of the 530 × 735 plate. [Verso image](https://journals.openedition.org/caravelle/docannexe/image/672/img-2.png) · [Independent sign copy](verso_collation/reader.tsv)
+
+Using the code in the preceding check, withhold one whole
+word at a time and draw evidence from the rest of the folio.
+The earlier `ma?` resulted from excluding the whole report,
+which removes both occurrences. The one-word tests show how
+the two contexts support the shared *l* within the report.
+
+~~~python
+assert [i for i, g in enumerate(groups, 1) if g == groups[565]] == [529, 566]
+for start, end in ((529, 531), (564, 566)):
+    witnesses = [w for w in words if int(w["last"]) < start or int(w["first"]) > end]
+    print(pattern_at(groups, sign_evidence(groups, witnesses), start, end))
+~~~
+
+This gives `los [1, 17, 4]` and `mal [3, 13, 1]`. Each
+test takes its single *l* witness from the other word.
