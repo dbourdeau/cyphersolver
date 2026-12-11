@@ -2034,3 +2034,14 @@ The first-ranked recto candidate still replaces a letter in
 there is for the noun, even with its surrounding words included.
 Retain *[?barco]*. Run `python targets/castillo1527/candidate_check.py`
 from the repository root.
+
+Allowing the phrase to start and end anywhere in positions
+169–204 leaves *un barco de* as the only recto-supported match
+within one edit, still at 177–185. On the verso, *un nao de*
+also comes within one edit if the span ends at 182, leaving
+the following signs **ode** outside the match. Across the
+complete recto, the only other one-edit match is *un nao de*
+at 62–68, inside the proposed landing date. This shows why
+the unrestricted edit score alone cannot identify a phrase.
+The clause around the capacity supports the existing
+placement and leaves the reading of the noun provisional.

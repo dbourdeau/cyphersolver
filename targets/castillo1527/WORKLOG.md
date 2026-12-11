@@ -83,3 +83,4 @@
 - 2026-12-12 — Checked the period spelling março in the Trujillo certificate, Castillo's reported account statement and Cereceda's dateline. The spelling is attested locally and the cipher sign remains unknown.
 - 2026-12-12 — Checked the reception and salary clauses of the 1550 treasury certificate. The former gives the latest possible landing day and the latter reports salary only. Neither dates the crossing or gives the freight amount.
 - 2026-12-12 — Compared eleven vessel words and omitted each witness word type in turn. The recto favors barco consistently. The verso admits four tied candidates and favors batel only if cavallo is withheld.
+- 2026-12-12 — Let the vessel phrase move within the clause and across the entire recto. On recto evidence the only local one-edit match remains un barco de at 177–185. The other global hit falls inside the landing date.

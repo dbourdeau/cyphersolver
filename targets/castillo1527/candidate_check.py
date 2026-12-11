@@ -120,6 +120,19 @@ def main():
         print(f"Vessel, {face}")
         fixed_span(signs, outside, (177, 185), vessel_phrases)
 
+        evidence = sign_evidence(signs, outside)
+        # Scan both a window around the vessel clause and the complete recto.
+        for start, end in ((169, 204), (1, 365)):
+            mask, _ = pattern_at(signs, evidence, start, end)
+            hits = []
+            for vessel, phrase in vessel_phrases.items():
+                cost, spans = find_phrase(mask, normalize(phrase.replace(" ", "")))
+                if cost <= 1:
+                    hits.append((vessel, cost,
+                                 [(left + start - 1, right + start - 1)
+                                  for left, right in spans]))
+            print(f"  One-edit or exact matches in {start}–{end}: {hits}")
+
     print("Capacity")
     capacities = {
         f"{value:02d} {unit}": f"{number} {unit}"
