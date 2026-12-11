@@ -6847,10 +6847,19 @@ and the **e** of *León* remain unassigned in these
 reduced masks. The inventory comparison is consistent
 with the names in Castillo's parallel letters.
 
-~~~python
-from itertools import permutations
+Withhold up to three additional word types from each
+face. The recto still uniquely selects *León e Granada*
+in all 27 single, 351 double and 2,925 triple exclusions.
+On the verso, withholding *Hernandes* removes the final
+**n** of *León*. Only then does *Naco e Granada* tie,
+in 1 of 14 single, 13 of 91 double and 78 of 364 triple
+exclusions. Both tied forms retain *Granada*.
 
-from capacity_check import distance, pattern_at, sign_evidence
+~~~python
+from collections import Counter
+from itertools import combinations, permutations
+
+from capacity_check import distance, normalize, pattern_at, sign_evidence
 from replay import rows
 
 places = ("leon", "granada", "bruxelas", "villahermosa", "truxillo",
@@ -6864,4 +6873,16 @@ for face in ("179r", "179v"):
     mask, counts = pattern_at(signs, sign_evidence(signs, words), 487, 498)
     scores = sorted((distance(mask, a + "e" + b), a, b) for a, b in permutations(places, 2))
     print(face, mask, counts, scores[:3])
+    types = sorted({normalize(w["reading"]) for w in words if w["status"] == "read"})
+    candidates = [(a, b, a + "e" + b) for a, b in permutations(places, 2)
+                  if len(a + b) == 11]
+    for size in (1, 2, 3):
+        results = Counter()
+        for omitted in combinations(types, size):
+            retained = [w for w in words if normalize(w["reading"]) not in omitted]
+            reduced, _ = pattern_at(signs, sign_evidence(signs, retained), 487, 498)
+            exact = tuple((a, b) for a, b, spelling in candidates
+                          if all(x == "?" or x == y for x, y in zip(reduced, spelling)))
+            results[exact, "hernandes" in omitted] += 1
+        print(size, results)
 ~~~
