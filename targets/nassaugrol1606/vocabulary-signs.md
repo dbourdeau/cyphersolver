@@ -72,10 +72,14 @@ in the body follows from preceding probable *des*.
 ## Cleve in the neutrality passage
 
 The circular sign after clear *bey* (S 995 frame 4
-x=1372–1399, y=1508–1530) has two legs that diverge below
-the oval. The right column of the German towns table
-(C 667 frame 47, around x=1680, y=1190) gives that form
-as *Cleve*. It differs from *Berg* in the left column,
+x=1382–1397, y=1515–1530) has two legs that diverge below
+the oval. Frame 3 (x=1377–1390, y=1502–1518) shows the
+same lower attachments. The right column of the German
+towns table (C 667 frame 47, x=1667–1699, y=1174–1210)
+labels that form *Cleve*. The key gives the legs a wider
+flare. The next row, *Rees*, puts its paired attachments
+above the oval. *Emmerich* places them on the right.
+The *Cleve* form also differs from *Berg* in the left column,
 whose lower hooks turn inward, and from the river
 signs with a single attachment in frame 48. This gives
 probable *neutraliteit bey Cleve belangt*. The same key
