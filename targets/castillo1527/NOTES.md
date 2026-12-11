@@ -7863,3 +7863,60 @@ for face in ("179r", "179v"):
                         for d, variants in forms.items())
         print(face, trial, scores[:2])
 ~~~
+
+### Predicting the fourth letter of the arrival verb
+
+Use only accepted words after position 96, withholding
+the entire opening, cape, date and hardship clause.
+Both faces give `ale?amos` at positions 37–44.
+Neither tested vocabulary contains a match for that
+pattern. With the alternative initial **l**, the
+project lexicon offers *llegamos* and normalized
+*lleuamos*, and the regional sample offers *llegamos*.
+
+The Golden Age model ranks **g** first for both
+`ale_amos` and `lle_amos`. The regional model
+ranks **g** first for `lle_amos` but second
+for `ale_amos`, 1.601 log-score units behind
+**d**. Appending the next three letters `aca`
+preserves those rankings. The models thus give
+some support to **g** without assuming the
+destination. The comparison vocabularies favor
+the more common initial **l**, while the visible
+separation between the oblique and the plain 3
+motivates retaining the provisional initial **a**.
+
+~~~sh
+python - "$sample/corrected.txt" <<'PY'
+import gzip
+import json
+import re
+import sys
+from pathlib import Path
+
+from capacity_check import normalize, pattern_at, sign_evidence
+from freight_check import lm, rank_gap
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+for face in ("179r", "179v"):
+    source = [w for w in rows("word_alignment.tsv")
+              if int(w["first"]) > 96 and w["from"].startswith(face) and w["to"].startswith(face)]
+    print(face, pattern_at(signs, sign_evidence(signs, source), 37, 44)[0])
+raw = Path(sys.argv[1]).read_text(encoding="utf-8")
+with gzip.open("../../lang/lexicons/es.json.gz", "rt", encoding="utf-8") as handle:
+    lexicon = json.load(handle)
+for forms in (lexicon, re.findall(r"[^\W\d_]+", raw)):
+    words = {normalize(w) for w in forms}
+    for pattern in ("ale.amos", "lle.amos"):
+        print(pattern, sorted(w for w in words if re.fullmatch(pattern, w)))
+regional = lm.norm(raw, "early", False)
+for corpus in ("Golden Age", "regional"):
+    models = {n: (lm.load("es-golden-age-nospace", order=n) if corpus == "Golden Age"
+                  else lm.DenseLM.build(regional, n, lm.alphabet("early", False)))
+              for n in range(1, 6)}
+    for context in ("ale_amos", "lle_amos", "ale_amosaca", "lle_amosaca"):
+        rank, scores = rank_gap(context, models)
+        print(corpus, context, rank[:2], round(scores[rank[0]] - scores["g"], 3))
+PY
+~~~

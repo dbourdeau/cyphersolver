@@ -266,3 +266,5 @@
 - 2026-12-12 — Tested the two dark crossing crops with a one-pixel change in stroke width. Expansion preserves the date enclosure at one pixel, while contraction removes the closure difference.
 
 - 2026-12-12 — Compared all 124 dates in the sailing window after forcing the shared cape/month sign to d. Both faces still select 5 March uniquely, at one edit.
+
+- 2026-12-12 — Predicted the fourth arrival-verb letter with the entire opening withheld. Both faces give ale?amos, and g ranks first or second depending on model and treatment of the initial.
