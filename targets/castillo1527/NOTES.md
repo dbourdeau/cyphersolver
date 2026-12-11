@@ -2131,3 +2131,32 @@ for face in ("179r", "179v"):
     print(face, pattern, counts)
     print([(word, distance(pattern, word)) for word in ("por", "en", "a", "de", "costo")])
 ```
+
+### 2026-12-12 — Checking the printed sources behind the town vocabulary
+
+The regional comparison at positions 431–437 included
+`puebio` among five two-edit candidates for `suebios`.
+The extracted text has that form twice, in documents I
+and XIV. The printed pages both read **pueblo**. The form
+`suios` is different. It comes from the comparison's
+normalization of printed **suyos**, for instance in
+document XIV. It is a valid word rather than a misread
+letter from those pages.
+
+After correcting those two OCR instances, the first span
+still has four two-edit candidates, *pueblos*, *sabios*,
+*sueltos* and *suyos*. Combining it with the second span
+still leaves only *pueblos* at the minimum cost. The
+syntax after the first span describes places as populated.
+The proposed reading remains bracketed because the first
+span requires two changes to its literal letters.
+[Document I, PDF p. 6](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2001.pdf#page=6)
+· [Document XIV, PDF pp. 6 and 10](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2014.pdf#page=6)
+
+With `corrected.txt` from [the regional corpus recipe](regional_trial.md#reproduce)
+in the current directory, replay from the target directory:
+
+```sh
+sed 's/\bpuebio\b/pueblo/g' corrected.txt > /tmp/castillo-pueblo-verified-corpus.txt
+python opening_and_repeats.py --corpus /tmp/castillo-pueblo-verified-corpus.txt
+```

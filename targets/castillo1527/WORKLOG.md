@@ -87,3 +87,4 @@
 - 2026-12-12 — Tested joint vessel and capacity readings under one value per sign. Batel conflicts with toneladas at their shared tDouble sign even without the outside witness cavallo.
 - 2026-12-12 — Rechecked the capacity's 3 against the same 3 ff sequence at the end of Granada and the following e. The comparison supports retaining the numeral in the diplomatic copy, with no established null example elsewhere.
 - 2026-12-12 — Checked Lezcano's first-person charter statement for en before a freight total. In Castillo the literal sor remains closer to por on both faces.
+- 2026-12-12 — Checked two OCR examples of puebio against the printed pages. Both read pueblo. Removing the spurious candidate leaves four alternatives for the first span and pueblos alone for the two spans together.
