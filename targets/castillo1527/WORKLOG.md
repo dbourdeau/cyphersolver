@@ -298,3 +298,5 @@
 - 2026-12-12 — Compared the fare connector initial on the native plate with the accepted es and earlier por. The 2 and crossed 4 agree with es, while the p control has a rounded loop.
 
 - 2026-12-12 — Compared the native fare 24 with the two 24 forms in the first town noun. Their spacing varies without separating the proposed p and s values.
+
+- 2026-12-12 — Scored landing day and month separately after withholding one or two words per face. The recto stays unique throughout; three verso pairs introduce ties without displacing 5 March.

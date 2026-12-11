@@ -8500,3 +8500,59 @@ The groups are near x810–844 and x334–389,
 respectively. Use the preceding native-plate
 recipe for the fare sign.
 [Mena García, printed pp. 251–252, PDF pp. 33–34](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
+
+### Holding out words while scoring the day and month separately
+
+Withhold 37–96, 137–277, 307–328 and 417–573.
+Score the day at 62–66 and month at 69–73
+separately against the existing calendar inventory.
+The recto gives `?in?o` and `?ar?o`, while the
+verso gives `?inc?` and `?a??o`. Five and March
+are the unique exact fits in the four comparisons.
+
+The result survives all 276 recto single- and
+double-word omissions, and all 14 verso single
+omissions. Among the 91 verso double omissions,
+three introduce ties:
+
+| Words withheld | Reduced mask | Exact matches |
+| --- | --- | --- |
+| *a*, *allí* | `????o` | January, March, June, July |
+| *causa*, *con* | `?i???` | 5, 7 |
+| *con*, *provincia* | `???c?` | 5, 13 |
+
+The proposed day and month survive every omission,
+although the separately scored verso values become
+less specific when these word pairs are removed.
+The date still contains unresolved signs.
+
+~~~python
+from collections import Counter
+from itertools import combinations
+
+from calendar_check import DAYS, MONTHS
+from capacity_check import distance, normalize, pattern_at, sign_evidence
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+excluded = ((37, 96), (137, 277), (307, 328), (417, 573))
+for face in ("179r", "179v"):
+    source = [w for w in rows("word_alignment.tsv")
+              if w["status"] == "read" and w["from"].startswith(face) and w["to"].startswith(face)
+              and all(int(w["last"]) < a or int(w["first"]) > b for a, b in excluded)]
+    types = sorted({normalize(w["reading"]) for w in source})
+    for size in (0, 1, 2):
+        outcomes = Counter()
+        for omitted in combinations(types, size):
+            evidence = sign_evidence(signs, [w for w in source if normalize(w["reading"]) not in omitted])
+            matches = []
+            for left, right, forms in ((62, 66, DAYS), (69, 73, MONTHS)):
+                mask, _ = pattern_at(signs, evidence, left, right)
+                exact = tuple(i for i, variants in enumerate(forms, 1)
+                              if any(distance(mask, normalize(v.replace(" ", ""))) == 0 for v in variants))
+                if len(exact) > 1:
+                    print(face, omitted, mask, exact)
+                matches.append(exact)
+            outcomes[tuple(matches)] += 1
+        print(face, size, outcomes)
+~~~
