@@ -326,7 +326,8 @@ def figures(w, c, ent, ctx):
                            for x in o.get('credits') or [])
         sol_targets = [f for f in sol_targets if own(f)]
     ct = [f for f in sol_targets if (pages_by_folder.get(f, {}).get('method') or ((profiles.get(f) or {}).get('outcome') or {}).get('method')) == M.CT]
-    st = A.stats(w, ent, ctx, n_sol, n_new, n_chk, n_key, n_tr, len(ct), ds, sol_targets)
+    brk = [f for f in sol_targets if (pages_by_folder.get(f, {}).get('method') or ((profiles.get(f) or {}).get('outcome') or {}).get('method')) in M.KEY_RECOVERED]
+    st = A.stats(w, ent, ctx, n_sol, n_new, n_chk, n_key, n_tr, len(brk), ds, sol_targets)
     return dict(n_sol=n_sol, n_new=n_new, n_chk=n_chk, n_key=n_key, n_tr=n_tr, ds=ds, sol_targets=sol_targets, ct=ct, st=st)
 
 
@@ -400,7 +401,7 @@ def one_page(w, c, ent, ctx, shell):
 <main>
 <div class="an">
 <h2 id="badges">Badges</h2>
-<p>Ten badges in four tiers each, Bronze, Silver, Gold and Diamond, earned from the credits below; the bar under each shows the way to the next tier. Honours are one-off distinctions. <a href="contributors.html#badges">Who holds what &rarr;</a></p>
+<p>Ten badges in five tiers each, Bronze, Silver, Gold, Diamond and Master, earned from the credits below; the bar under each shows the way to the next tier. Honours are one-off distinctions. <a href="contributors.html#badges">Who holds what &rarr;</a></p>
 {A.cabinet_html(st, hon)}
 {f'<h2 id="activity">Activity</h2><p>Every day with a direct contribution (a solution, a new cipher, a check, a key correction, a transcription, an identification or a pointer), dated by the credit or by the day its write-up went up. Hover a square for the day.</p>' + A.heatmap(ds, ctx['today'], big=True) if ds else ''}
 <h2 id="mix">What they add</h2>
