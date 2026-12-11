@@ -389,3 +389,13 @@ with probable *können* (x≈1310, y≈905). This supports
 The three cells before *andtwort* are recorded separately
 in the replay. Their points and the source of the reply
 remain unresolved.
+
+At native size the three cells lie inside x=1698–1730,
+y=890–906 on frame 4. The first lower-right corner has a
+visible point above its base, supporting s. The middle
+cell has two arms joined below and a gap across the top.
+It is better represented as the open-top family f/p/z
+than as a closed box. The third opens to the right. Frame
+3 has an overlap over the corresponding area, so it cannot
+supply a second reading of those points. The resulting
+`s{fpz}{blv}` leaves the source of the reply unresolved.
