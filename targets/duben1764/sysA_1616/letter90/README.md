@@ -187,7 +187,7 @@ Use x=3470–6490 and y=2490–2645, 2660–2810, 2820–2980 and 2990–3140 fo
 
 ## Combined replay against D
 
-Run `python targets/duben1764/sysA_1616/letter90/replay_third_reading.py` from the repository root. It checks all table positions against Kvant's archived D transcription and applies the numeric readings with no question mark. For each changed line it prints the original and revised groups alongside both direct replays under Kvant's key. Unknown groups remain in brackets and the key's nulls disappear from the plaintext columns. The current tables change 65 groups across 43 lines of D. These are changed cipher groups, and some already supported the same reading. The replay does not recalculate word coverage.
+Run `python targets/duben1764/sysA_1616/letter90/replay_third_reading.py` from the repository root. It checks all table positions against Kvant's archived D transcription and applies the numeric readings with no question mark. For each changed line it prints the original and revised groups alongside both direct replays under Kvant's key. Unknown groups remain in brackets and the key's nulls disappear from the plaintext columns. The current tables change 68 groups across 45 lines of D. These are changed cipher groups, and some already supported the same reading. The replay does not recalculate word coverage.
 
 ## Opening of 92L
 
@@ -235,3 +235,12 @@ Use x=3550–6550 and y=1930–2110, 2090–2270, 2260–2450, 2430–2630 and 2
 - **92R08 g5 and g9 are 213 and 623.** Both terminal figures curl back low and open left like the scribe's 3. In Kvant's key `213 107 665 553 623` gives literal `davert` before the separate 107 613 (*à tems*). This supports editorial *d'avertir* and leaves its ending uncertain.
 - **92R09 g1 remains provisional.** The middle figure looks rounded and suggests 285, but Kvant's 235 gives *dro* and fits *droit* with the following 374. At **92R10 g2 read 697**, with the thin middle descender of 9. It gives *y* under Kvant, after 508 (*pour*).
 - **92R11 g12–13 are 352 136.** G12's middle digit has the short hook of 5 and g13's middle is an open 3. Kvant's values are *je* and *avec*. The first group leaves the transition uncertain, while the sequence starting at 136 gives literal `avectousnosvoisins` across the next line break if the lightly written **g17 is 667**, with a short straight terminal 7. D's *forces* was based on copying 392 196 at g12–13.
+
+### 92R13–17
+
+Use x=3550–6550 and y=2930–3150, 3100–3330, 3270–3500, 3440–3670 and 3610–3840 for lines 13–17.
+
+- **92R13 g3 and g9 are 585 and 564.** The final figure of g3 has the short hooked head of 5. The middle figure of g9 has a tall upper curve like 6 in the following 618. Both keys now give *souhaitant* from `585 636 330 374 127` and *reste* from `564 618`.
+- **92R14 g4 is 214**, with a cross-stroke on the last digit. The group gives *da* in C02 and *d* in Kvant. Reading *du fond de mon cœur* still involves supplying the vowel in Kvant's replay.
+- **92R15 g17 is 218.** The final figure has a small double loop. Both keys give *de*, followed by 406 (*li*). G11 on this line looks like 167?, with a short final stroke. The similar group opening line 16 is **169**, with an extended last stroke. It gives *ca*. The next digit group on line 16 remains provisional (619? by shape; D's 618 gives the *te* of *délicate*).
+- **92R17 g9 and g15 are 578 and 409.** G9 ends in a small looped figure like 8; g15 has a long terminal descender like the 9 of 449 later on the line. Under both keys the readings complete *sans cesse* and *les grands*.
