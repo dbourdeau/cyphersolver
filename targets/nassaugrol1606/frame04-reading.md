@@ -371,8 +371,13 @@ after clear *haben*. The circular sign probably reads *Cleve*.
 
 After the probable Cleve clause the text has clear *haben*,
 the crossed square for Moritz, clear *es*, and two cipher
-runs separated by a short handwritten word. The first run
-has four cells and the second seven. Compare frame 4
+runs separated by a short handwritten word. In both
+exposures its last stroke descends below the baseline,
+consistent with y. The short word could be *bey*, but
+the first stroke is indistinct and the following
+cipher run does not securely identify any object of
+that preposition. The first run has four cells and
+the second seven. Compare frame 4
 x=1558–1696, y=1518–1537 against frame 3 x=1552–1696,
 y=1504–1524. The scan pair preserves the two uprights of the
 second run's open-top cell and the closed box at its end.
