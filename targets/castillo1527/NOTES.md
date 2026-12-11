@@ -3446,3 +3446,62 @@ for face in ("179r", "179v", ""):
     for form in ("en cinco de mayo", "en fines de março", "en fin de março"):
         print(form, distance(mask, normalize(form.replace(" ", ""))))
 ~~~
+
+### Both town descriptions with the entire report held out
+
+With positions 417–573 excluded from the key evidence,
+the recto still gives `unossuebiosqueestanpo?lados` at
+427–453 and `pueblosestauansin` at 533–549. The remaining
+verso gives `un???ue?io??ueestan?o?lad?s` and
+`?ue?l??estauan??n`. The first description supports
+the plural and present tense even without the later
+description. The verso alone confirms the **i** that
+conflicts with *pueblos* but has no value for the
+initial sign under this exclusion. The later description
+retains the imperfect on both faces. The choice of
+*sin* there depends on the recto evidence.
+
+| Candidate | Recto edits | Verso edits |
+| --- | ---: | ---: |
+| *unos pueblos que están poblados* | 2 | 1 |
+| *unos pueblos que estaban poblados* | 4 | 3 |
+| *unos pueblos que están por poblar* | 8 | 6 |
+| *un pueblo que está poblado* | 7 | 6 |
+| *pueblos estavan sin* | 0 | 0 |
+| *pueblos estan sin* | 2 | 2 |
+| *pueblos estavan con* | 2 | 0 |
+| *pueblo estava sin* | 2 | 2 |
+
+On the upright 1100 × 1700 native verso, compare
+x735–985, y389–429 and x270–510, y407–469.
+The initial and final groups of the first noun both
+show the low bent stroke and taller crossed stroke
+copied as 24. The initial group in the later noun
+has a rounded lower stroke and a smaller raised
+curve to its right, visible at x570–990, y603–648.
+The native copy supports the distinct labels and
+leaves the first noun an editorial restoration.
+[Mena García, printed p. 252, PDF p. 34](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=34)
+
+Replay from the target directory.
+
+~~~python
+from capacity_check import distance, normalize, pattern_at, sign_evidence
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+outside = [w for w in rows("word_alignment.tsv")
+           if int(w["last"]) < 417 or int(w["first"]) > 573]
+comparisons = (
+    (427, 453, ("unos pueblos que estan poblados", "unos pueblos que estaban poblados",
+                "unos pueblos que estan por poblar", "un pueblo que esta poblado")),
+    (533, 549, ("pueblos estavan sin", "pueblos estan sin",
+                "pueblos estavan con", "pueblo estava sin")),
+)
+for face in ("179r", "179v"):
+    source = [w for w in outside if w["from"].startswith(face) and w["to"].startswith(face)]
+    evidence = sign_evidence(signs, source)
+    for start, end, phrases in comparisons:
+        mask, _ = pattern_at(signs, evidence, start, end)
+        print(face, mask, [distance(mask, normalize(p.replace(" ", ""))) for p in phrases])
+~~~
