@@ -1425,8 +1425,13 @@ frame 4 x=1723–1848, y=1486–1513 and frame 3
 x=1715–1849, y=1469–1499. Neither bracket has two
 separately visible points, so this run cannot confirm
 the v points proposed in *consvmiren*. The remaining
-seven cells fit *brechen*, with a weak-sided box for
-the first e. The word and its connection to the
+seven cells fit *brechen*. The sixth cell has a dark
+spot to the left of the closing bracket's upright in
+both photographs (frame 4 x=1790–1798, y=1494–1504
+and frame 3 x=1786–1794, y=1481–1491). The spot
+stands out from the interior of the bare closing
+bracket three cells farther right. The replay gives r.
+The first e is still a weak-sided box. The word and its connection to the
 earlier K remain provisional.
 
 ### Campaign testimony
