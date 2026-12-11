@@ -1147,8 +1147,15 @@ x=1458–1926, y=1303–1337 with the beginning of the
 next line, x=1300–1474, y=1320–1353. The last word
 before *Datum* has the outline of *empfehlendt*.
 This supports “I commend you and yours to the Almighty”.
-The words following *Almechtigen* include overlapping
-strokes and remain partly unread.
+The word immediately after *Almechtigen* (x=1804–1875,
+y=1315–1332) may be a form of *Gnade*. A diagonal
+stroke crosses its opening, and the ending is unclear.
+On the next line the word before *empfehlendt*
+(x=1301–1359, y=1318–1344) appears to end in *-lich*.
+Its opening could give *hertz-*. A provisional reading
+of the close is therefore *des Almechtigen [?Gnade …]
+[?hertzlich] empfehlendt*. The intervening wording
+remains open.
 
 ## An arrival in the postscript
 
