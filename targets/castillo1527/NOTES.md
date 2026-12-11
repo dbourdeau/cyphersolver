@@ -9095,3 +9095,43 @@ for face in ("179r", "179v"):
             count = min(cut[0] for cut in cuts)
             print(face, number, [cut for cut in cuts if cut[0] == count])
 ~~~
+
+### Word types behind the two conflicts in pueblos
+
+Withhold the entire town report (417–573). Group the
+remaining witnesses by normalized word type, so repeated
+instances of the same word count only once. At the first
+noun, the recto assigns **s** at 431 from five types
+(*es*, *Española*, *meses*, *nras*, *pesos*) and **i**
+at 435 from another five (*aribados*, *avía*, *navío*,
+*riesgo*, *Truxillo*). These groups are disjoint.
+The verso outside the report has no assignment for
+431 and retains **i** at 435 from *allí* and *provincia*.
+
+Withholding all ten recto types would remove the two
+observed clashes. It would still leave the internal
+constraint that 431 and 437 have the same sign family
+and would need different values in *pueblos*. At the
+second noun the recto independently recovers all seven
+letters and the surviving verso mask is `?ue?l??`.
+The contrast supports recording *pueblos* as a contextual
+reading in the first passage and as a sign-for-sign
+reading in the second.
+
+~~~python
+from capacity_check import normalize, pattern_at, sign_evidence
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+for face in ("179r", "179v"):
+    source = [w for w in rows("word_alignment.tsv") if w["status"] == "read"
+              and w["from"].startswith(face) and w["to"].startswith(face)
+              and (int(w["last"]) < 417 or int(w["first"]) > 573)]
+    for first in (431, 533):
+        mask, _ = pattern_at(signs, sign_evidence(signs, source), first, first + 6)
+        print(face, first, mask)
+        for i, observed, proposed in zip(range(first, first + 7), mask, "pueblos"):
+            if observed not in ("?", proposed):
+                print(i, sorted({normalize(w["reading"]) for w in source if
+                                 signs[i - 1] in signs[int(w["first"]) - 1:int(w["last"])]}))
+~~~
