@@ -962,3 +962,26 @@ This gives a potential independent witness for events at his
 court in 1680. The public collection description gives no
 individual date linking the exchange to the Prague dispatch.
 [Humathèque Condorcet, Orcibal finding aid](https://archives.humatheque-condorcet.fr/archive/fonds/FRCC_613008/view:17874?RECH_cote=ephe)
+
+### Published folio references for Grana's Madrid embassy
+
+Hyden-Hanscho cites Leopold-to-Grana material at
+**HHStA, Spanien, Diplomatische Korrespondenz 62/1,
+ff. 9r–21r**. This narrows the full 1680 file above to
+a first folio range to inspect. The citation gives no
+date for the individual folios. The next subdivision,
+**62/2, f. 181**, has a dated citation for Leopold to
+Grana, **2 October 1681**, in the discussion of intervention
+in Italy. It can serve as a later same-sender and
+same-recipient comparator if the manuscript becomes
+available. The published references supply no reading
+of the April 1680 cipher.
+[Hyden-Hanscho, Vienna folio references](https://www.academia.edu/44610655/State_Services_Fortuitous_Marriages_and_Conspiracies_Trans_territorial_Family_Strategies_between_Madrid_Brussels_and_Vienna_in_the_Seventeenth_and_Eighteenth_Centuries)
+· [1683 and All That, n. 51](https://services.phaidra.univie.ac.at/api/object/o%3A2156876/download#page=11)
+
+Grana also undertook a mission to Madrid in **1668**.
+Pötting's diary places his arrival on **27 February 1668**
+and their discussion of his instructions on **1 March**.
+Use dates and shelfmarks when matching references to
+Grana's instructions across the two missions.
+[Oliván Santaliestra, pp. 110–111 and nn. 79–83](https://theatrum.upce.cz/index.php/theatrum/article/download/2027/1794/3821#page=18)
