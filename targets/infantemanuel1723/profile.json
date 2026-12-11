@@ -1,0 +1,237 @@
+{
+  "schema_version": 1,
+  "target": "infantemanuel1723",
+  "title": "Infante Manuel to Luís da Cunha from Prague and Mannheim, 1723–[1724]",
+  "documents": [
+    {
+      "id": "592B",
+      "read": "read in part",
+      "shelfmark": "Academia das Ciências de Lisboa, Série Azul 592, f. 308r–v",
+      "date": "19 September 1723",
+      "year": 1723,
+      "country": "Portugal",
+      "route": "Infante D. Manuel (attributed) → Luís da Cunha",
+      "language": "Portuguese",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No parallel clear text established for this witness."
+      },
+      "length": {
+        "tokens": 1012,
+        "unit": "code groups",
+        "measured": true,
+        "file": "letters/592B/transcription.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://biblioteca.acad-ciencias.pt/pacweb/files/ma0592_md.pdf#page=309",
+        "notes": "Scan coordinates refer to PDF pages and side of spread. Question marks identify doubtful signs. Gutter losses may cover several groups. Of 1,013 transcribed positions, the day marker -19- is written in clear. The sign count excludes it."
+      }
+    },
+    {
+      "id": "592A",
+      "read": "not read",
+      "shelfmark": "Academia das Ciências de Lisboa, Série Azul 592, ff. 306r–307v",
+      "date": "[20 January 1724?]",
+      "year": 1724,
+      "country": "Portugal",
+      "route": "Infante D. Manuel (attributed) → Luís da Cunha",
+      "language": "Portuguese",
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No parallel clear text established for this witness."
+      },
+      "length": {
+        "tokens": 1678,
+        "unit": "code groups",
+        "measured": true,
+        "file": "letters/592A/transcription.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://biblioteca.acad-ciencias.pt/pacweb/files/ma0592_md.pdf#page=307",
+        "notes": "Scan coordinates refer to PDF pages and side of spread. Question marks identify doubtful signs. Gutter losses may cover several groups."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "nomenclator",
+      "syllabic"
+    ],
+    "summary": "Letters, numbers, syllables and whole-word values encode a largely continuous text.",
+    "symbol_kind": "digits and letters",
+    "distinct_symbols": 185,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "unknown"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "where": "No earlier solution located for these exact cipher passages in the sources checked. Print and manuscript coverage is incomplete."
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Craig Vander Galien directed the work and takes responsibility for the submission.",
+    "models": [
+      "OpenAI Codex",
+      "Anthropic Claude",
+      "Google Gemini"
+    ],
+    "tools": [
+      "Historical Portuguese character language model",
+      "Simulated annealing"
+    ],
+    "first_date": "2026-12-10",
+    "last_date": "2026-12-11"
+  },
+  "solution": [
+    {
+      "kind": "solver",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ],
+      "what": "The alphabet was fitted on the first two pages of A. The rest of A and letter B tested alphabet transfer. Context supplied additional values before a different sheet with an interlinear decipherment was compared. The expanded table includes subsequent corrections from that gloss.",
+      "result": "partial"
+    },
+    {
+      "kind": "key from source",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Checked 56 previously predicted values against the interlinear decipherment of the separate sheet D, f. 312. Later readings use the gloss-extended key.",
+      "result": "partial"
+    },
+    {
+      "kind": "verification",
+      "what": "The alphabet mapped 459 letters on reserved f. 307 and 567 on B. Each segment exceeded all 1,000 matched shuffles. The planted test recovered 452/470. Of 56 distinct pre-gloss predictions also legible in the different sheet D, 46 agreed. The strict word counts use the pre-gloss table on editorially selected runs.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 963 tokens, 107 types, pt-modern order 4: reading -2.227 per letter; random keys -4.009 (z 6.5); key annealed onto shuffled ciphertext best -2.469 (mean -2.518, z 9.9); annealer on the real text -2.28. Verdict: pass.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-11",
+      "model": "pt-modern",
+      "file": "validation.tsv",
+      "tokens": 963,
+      "types": 107,
+      "tokens_per_type": 9.0,
+      "score": -2.227,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -4.009,
+          "sd": 0.273,
+          "max": -3.346,
+          "z": 6.5,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -2.518,
+          "sd": 0.029,
+          "max": -2.469,
+          "z": 9.9,
+          "p": 0.1429
+        }
+      },
+      "power": -2.28,
+      "verdict": "pass",
+      "notes": "claimed per-occurrence score -2.227; polyphony 0.0; 51 unread tokens left out; annealer on the real text from random keys reached -2.28"
+    },
+    "provenance": "contributed",
+    "key": "partial",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "The alphabet was fitted on the first two pages of A. The rest of A and letter B tested alphabet transfer. Context supplied additional values before a different sheet with an interlinear decipherment was compared. The expanded table includes subsequent corrections from that gloss. Counts are pre-gloss. Readings also use values confirmed or amended from sheet D.",
+    "key_evidence": "The alphabet mapped 459 letters on reserved f. 307 and 567 on B. Each segment exceeded all 1,000 matched shuffles. The planted test recovered 452/470. Of 56 distinct pre-gloss predictions also legible in the different sheet D, 46 agreed. The strict word counts use the pre-gloss table on editorially selected runs.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "verification": [
+      "matched control",
+      "historical consistency",
+      "statistical test"
+    ],
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "new cipher with solution",
+        "date": "2026-12-11",
+        "note": "Craig Vander Galien directed the transcription, recovery and checks with AI tools."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "592B",
+        "language": "pt",
+        "state": "read in part",
+        "transcription": "letters/592B/transcription.tsv",
+        "decryption": "letters/592B/decryption.tsv",
+        "reading": "letters/592B/reading.md",
+        "translation": "letters/592B/translation.md",
+        "clear_markup": "*",
+        "summary": "I shall see how Dom Luís wishes to come to this court, which is what most suits my brother and what he and I agreed.",
+        "reading_review": {
+          "grade": "B",
+          "by": "OpenAI Codex, editorial comparison of Portuguese and English",
+          "date": "2026-12-11",
+          "reader_kind": "model",
+          "independent": false,
+          "note": "Partial reading. Unresolved numerical codes and editorial restorations qualify the translation."
+        }
+      },
+      {
+        "doc": "592A",
+        "language": "pt",
+        "state": "decoded, not read",
+        "transcription": "letters/592A/transcription.tsv",
+        "decryption": "letters/592A/decryption.tsv",
+        "reading": "letters/592A/reading.md",
+        "translation": "letters/592A/translation.md",
+        "clear_markup": "*",
+        "summary": "… the Prince of Lorraine already lodged at court … [218] thought it was not good that I … should be in Vienna …",
+        "note": "Individually intelligible phrases. The binding conceals the starts and ends of lines; a continuous paragraph cannot be reconstructed."
+      }
+    ],
+    "key_file": [
+      "keys/592_PREGLOSS_KEY.json",
+      "keys/EXTENDED_STRICT_KEY.json"
+    ],
+    "class": "read in part"
+  }
+}

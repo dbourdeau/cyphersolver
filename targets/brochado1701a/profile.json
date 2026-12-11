@@ -1,0 +1,329 @@
+{
+  "schema_version": 1,
+  "target": "brochado1701a",
+  "title": "Brochado to Luís da Cunha from Paris, 1701–1702 (Fonte Arcada cipher)",
+  "documents": [
+    {
+      "id": "17010330",
+      "read": "read in part",
+      "shelfmark": "Academia das Ciências de Lisboa, Série Azul 554, ff. 42–43",
+      "date": "30 March 1701",
+      "year": 1701,
+      "country": "Portugal",
+      "route": "José da Cunha Brochado → Luís da Cunha",
+      "language": "Portuguese",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No parallel clear text established for this witness."
+      },
+      "length": {
+        "tokens": 85,
+        "unit": "code groups",
+        "measured": true,
+        "file": "letters/17010330/transcription.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://biblioteca.acad-ciencias.pt/pacweb/files/ma0554_md.pdf#page=45",
+        "notes": "Scan coordinates refer to PDF pages and side of spread. Question marks identify doubtful signs. Gutter losses may cover several groups."
+      }
+    },
+    {
+      "id": "17010406",
+      "read": "read in part",
+      "shelfmark": "Academia das Ciências de Lisboa, Série Azul 554, ff. 46–47",
+      "date": "6 April 1701",
+      "year": 1701,
+      "country": "Portugal",
+      "route": "José da Cunha Brochado → Luís da Cunha",
+      "language": "Portuguese",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No parallel clear text established for this witness."
+      },
+      "length": {
+        "tokens": 125,
+        "unit": "code groups",
+        "measured": true,
+        "file": "letters/17010406/transcription.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://biblioteca.acad-ciencias.pt/pacweb/files/ma0554_md.pdf#page=49",
+        "notes": "Scan coordinates refer to PDF pages and side of spread. Question marks identify doubtful signs. Gutter losses may cover several groups."
+      }
+    },
+    {
+      "id": "17020426",
+      "read": "read in part",
+      "shelfmark": "Academia das Ciências de Lisboa, Série Azul 554, ff. 225–226",
+      "date": "26 April 1702",
+      "year": 1702,
+      "country": "Portugal",
+      "route": "José da Cunha Brochado → Luís da Cunha",
+      "language": "Portuguese",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No parallel clear text established for this witness."
+      },
+      "length": {
+        "tokens": 50,
+        "unit": "code groups",
+        "measured": true,
+        "file": "letters/17020426/transcription.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://biblioteca.acad-ciencias.pt/pacweb/files/ma0554_md.pdf#page=228",
+        "notes": "Scan coordinates refer to PDF pages and side of spread. Question marks identify doubtful signs. Gutter losses may cover several groups."
+      }
+    },
+    {
+      "id": "17020731",
+      "read": "read in part",
+      "shelfmark": "Academia das Ciências de Lisboa, Série Azul 554, ff. 272–273",
+      "date": "31 July 1702",
+      "year": 1702,
+      "country": "Portugal",
+      "route": "José da Cunha Brochado → Luís da Cunha",
+      "language": "Portuguese",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No parallel clear text established for this witness."
+      },
+      "length": {
+        "tokens": 49,
+        "unit": "code groups",
+        "measured": true,
+        "file": "letters/17020731/transcription.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://biblioteca.acad-ciencias.pt/pacweb/files/ma0554_md.pdf#page=275",
+        "notes": "Scan coordinates refer to PDF pages and side of spread. Question marks identify doubtful signs. Gutter losses may cover several groups."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "nomenclator"
+    ],
+    "summary": "A numerical alphabet dominated by steps of five, with larger codes for unresolved names or powers.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 24,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "partly alphabetical"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "where": "No earlier solution located for these exact cipher passages in the sources checked. Print and manuscript coverage is incomplete."
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Craig Vander Galien directed the work and takes responsibility for the submission.",
+    "models": [
+      "OpenAI Codex",
+      "Anthropic Claude",
+      "Google Gemini"
+    ],
+    "tools": [
+      "Historical Portuguese character language model",
+      "Simulated annealing"
+    ],
+    "first_date": "2026-12-10",
+    "last_date": "2026-12-11"
+  },
+  "solution": [
+    {
+      "kind": "solver",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ],
+      "what": "The March and April 1701 passages supplied the training signs. A letter of 13 April identifies the cipher previously used as that of the Viscount of Fonte Arcada. Later image and word checks supplied the readings 51=l and 31=b.",
+      "result": "partial"
+    },
+    {
+      "kind": "verification",
+      "what": "The planted alphabet gave 202/204 correct. On 26 April and 31 July 1702 the frozen fit mapped 46/50 and 49/49 groups. Zero of 1,000 fixed-key controls matched either held-out score. Independent image transcription agreed on 59/59 groups.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 301 tokens, 20 types, pt-modern order 4: reading -2.247 per letter; random keys -7.114 (z 6.3); key annealed onto shuffled ciphertext best -3.722 (mean -3.899, z 9.3); annealer on the real text -2.247. Verdict: pass.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-11",
+      "model": "pt-modern",
+      "file": "validation.tsv",
+      "tokens": 301,
+      "types": 20,
+      "tokens_per_type": 15.05,
+      "score": -2.247,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -7.114,
+          "sd": 0.778,
+          "max": -5.023,
+          "z": 6.3,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -3.899,
+          "sd": 0.177,
+          "max": -3.722,
+          "z": 9.3,
+          "p": 0.1429
+        }
+      },
+      "power": -2.247,
+      "verdict": "pass",
+      "notes": "claimed per-occurrence score -2.247; polyphony 0.0; 41 unread tokens left out; annealer on the real text from random keys reached -2.247"
+    },
+    "provenance": "contributed",
+    "key": "partial",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "The March and April 1701 passages supplied the training signs. A letter of 13 April identifies the cipher previously used as that of the Viscount of Fonte Arcada. Later image and word checks supplied the readings 51=l and 31=b.",
+    "key_evidence": "The planted alphabet gave 202/204 correct. On 26 April and 31 July 1702 the frozen fit mapped 46/50 and 49/49 groups. Zero of 1,000 fixed-key controls matched either held-out score. Independent image transcription agreed on 59/59 groups.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "verification": [
+      "matched control",
+      "historical consistency",
+      "statistical test"
+    ],
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "new cipher with solution",
+        "date": "2026-12-11",
+        "note": "Craig Vander Galien directed the transcription, recovery and checks with AI tools."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "17010330",
+        "language": "pt",
+        "state": "read in part",
+        "transcription": "letters/17010330/transcription.tsv",
+        "decryption": "letters/17010330/decryption.tsv",
+        "reading": "letters/17010330/reading.md",
+        "translation": "letters/17010330/translation.md",
+        "clear_markup": "*",
+        "summary": "[170] and [169] expect an alliance with [166] to be signed shortly.",
+        "reading_review": {
+          "grade": "B",
+          "by": "OpenAI Codex, editorial comparison of Portuguese and English",
+          "date": "2026-12-11",
+          "reader_kind": "model",
+          "independent": false,
+          "note": "Partial reading. Unresolved numerical codes and editorial restorations qualify the translation."
+        }
+      },
+      {
+        "doc": "17010406",
+        "language": "pt",
+        "state": "read in part",
+        "transcription": "letters/17010406/transcription.tsv",
+        "decryption": "letters/17010406/decryption.tsv",
+        "reading": "letters/17010406/reading.md",
+        "translation": "letters/17010406/translation.md",
+        "clear_markup": "*",
+        "summary": "We shall have the vindictive [139] against us.",
+        "reading_review": {
+          "grade": "B",
+          "by": "OpenAI Codex, editorial comparison of Portuguese and English",
+          "date": "2026-12-11",
+          "reader_kind": "model",
+          "independent": false,
+          "note": "Partial reading. Unresolved numerical codes and editorial restorations qualify the translation."
+        }
+      },
+      {
+        "doc": "17020426",
+        "language": "pt",
+        "state": "read in part",
+        "transcription": "letters/17020426/transcription.tsv",
+        "decryption": "letters/17020426/decryption.tsv",
+        "reading": "letters/17020426/reading.md",
+        "translation": "letters/17020426/translation.md",
+        "clear_markup": "*",
+        "summary": "[166] desires nothing more than union with the queen.",
+        "reading_review": {
+          "grade": "B",
+          "by": "OpenAI Codex, editorial comparison of Portuguese and English",
+          "date": "2026-12-11",
+          "reader_kind": "model",
+          "independent": false,
+          "note": "Partial reading. Unresolved numerical codes and editorial restorations qualify the translation."
+        }
+      },
+      {
+        "doc": "17020731",
+        "language": "pt",
+        "state": "read in part",
+        "transcription": "letters/17020731/transcription.tsv",
+        "decryption": "letters/17020731/decryption.tsv",
+        "reading": "letters/17020731/reading.md",
+        "translation": "letters/17020731/translation.md",
+        "clear_markup": "*",
+        "summary": "I have arranged for us to remain neutral … given the difficulty of obtaining the requested aid.",
+        "reading_review": {
+          "grade": "B",
+          "by": "OpenAI Codex, editorial comparison of Portuguese and English",
+          "date": "2026-12-11",
+          "reader_kind": "model",
+          "independent": false,
+          "note": "Partial reading. Unresolved numerical codes and editorial restorations qualify the translation."
+        }
+      }
+    ],
+    "key_file": [
+      "keys/A.PHASE1_FROZEN_KEY.json",
+      "keys/A.REVIEWED_KEY.json"
+    ],
+    "class": "read in part"
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "target": "brochado1701b",
+  "title": "Brochado to Luís da Cunha from Paris, 1701 (second cipher)",
+  "documents": [
+    {
+      "id": "17010420",
+      "read": "read in part",
+      "shelfmark": "Academia das Ciências de Lisboa, Série Azul 554, ff. 54–55",
+      "date": "20 April 1701",
+      "year": 1701,
+      "country": "Portugal",
+      "route": "José da Cunha Brochado → Luís da Cunha",
+      "language": "Portuguese",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No parallel clear text established for this witness."
+      },
+      "length": {
+        "tokens": 160,
+        "unit": "code groups",
+        "measured": true,
+        "file": "letters/17010420/transcription.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://biblioteca.acad-ciencias.pt/pacweb/files/ma0554_md.pdf#page=57",
+        "notes": "Scan coordinates refer to PDF pages and side of spread. Question marks identify doubtful signs. Gutter losses may cover several groups."
+      }
+    },
+    {
+      "id": "170106xx",
+      "read": "read in part",
+      "shelfmark": "Academia das Ciências de Lisboa, Série Azul 554, ff. 73–74",
+      "date": "June 1701 (day unclear)",
+      "year": 1701,
+      "country": "Portugal",
+      "route": "José da Cunha Brochado → Luís da Cunha",
+      "language": "Portuguese",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No parallel clear text established for this witness."
+      },
+      "length": {
+        "tokens": 44,
+        "unit": "code groups",
+        "measured": true,
+        "file": "letters/170106xx/transcription.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://biblioteca.acad-ciencias.pt/pacweb/files/ma0554_md.pdf#page=76",
+        "notes": "Scan coordinates refer to PDF pages and side of spread. Question marks identify doubtful signs. Gutter losses may cover several groups."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "nomenclator"
+    ],
+    "summary": "An irregular numerical alphabet with homophones and larger whole-word codes.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 23,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "unknown"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "where": "No earlier solution located for these exact cipher passages in the sources checked. Print and manuscript coverage is incomplete."
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Craig Vander Galien directed the work and takes responsibility for the submission.",
+    "models": [
+      "OpenAI Codex",
+      "Anthropic Claude",
+      "Google Gemini"
+    ],
+    "tools": [
+      "Historical Portuguese character language model",
+      "Simulated annealing"
+    ],
+    "first_date": "2026-12-10",
+    "last_date": "2026-12-11"
+  },
+  "solution": [
+    {
+      "kind": "solver",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ],
+      "what": "The fit used 13 and 20 April 1701. Only the latter training letter and the reserved June letter have readings included here. A marginal reference to the Marquis of Cascais is uncertain.",
+      "result": "partial"
+    },
+    {
+      "kind": "verification",
+      "what": "The plant gave 188/189 correct. The June reserve mapped 43/44 groups and beat all 1,000 fixed-key controls. An independent transcription of previously unseen lines agreed on 113/113 groups.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 201 tokens, 21 types, pt-modern order 4: reading -2.013 per letter; random keys -6.966 (z 6.9); key annealed onto shuffled ciphertext best -3.511 (mean -3.812, z 9.6); annealer on the real text -2.101. Verdict: pass.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-11",
+      "model": "pt-modern",
+      "file": "validation.tsv",
+      "tokens": 201,
+      "types": 21,
+      "tokens_per_type": 9.57,
+      "score": -2.013,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -6.966,
+          "sd": 0.722,
+          "max": -4.809,
+          "z": 6.9,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -3.812,
+          "sd": 0.187,
+          "max": -3.511,
+          "z": 9.6,
+          "p": 0.1429
+        }
+      },
+      "power": -2.101,
+      "verdict": "pass",
+      "notes": "claimed per-occurrence score -2.013; polyphony 0.0; 19 unread tokens left out; annealer on the real text from random keys reached -2.101"
+    },
+    "provenance": "contributed",
+    "key": "partial",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "The fit used 13 and 20 April 1701. Only the latter training letter and the reserved June letter have readings included here. A marginal reference to the Marquis of Cascais is uncertain.",
+    "key_evidence": "The plant gave 188/189 correct. The June reserve mapped 43/44 groups and beat all 1,000 fixed-key controls. An independent transcription of previously unseen lines agreed on 113/113 groups.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "verification": [
+      "matched control",
+      "historical consistency",
+      "statistical test"
+    ],
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "new cipher with solution",
+        "date": "2026-12-11",
+        "note": "Craig Vander Galien directed the transcription, recovery and checks with AI tools."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "17010420",
+        "language": "pt",
+        "state": "read in part",
+        "transcription": "letters/17010420/transcription.tsv",
+        "decryption": "letters/17010420/decryption.tsv",
+        "reading": "letters/17010420/reading.md",
+        "translation": "letters/17010420/translation.md",
+        "clear_markup": "*",
+        "summary": "The Marquis de Torcy repeated the conditions to me … I asked him to have them placed in a secret article.",
+        "reading_review": {
+          "grade": "B",
+          "by": "OpenAI Codex, editorial comparison of Portuguese and English",
+          "date": "2026-12-11",
+          "reader_kind": "model",
+          "independent": false,
+          "note": "Partial reading. Unresolved numerical codes and editorial restorations qualify the translation."
+        }
+      },
+      {
+        "doc": "170106xx",
+        "language": "pt",
+        "state": "read in part",
+        "transcription": "letters/170106xx/transcription.tsv",
+        "decryption": "letters/170106xx/decryption.tsv",
+        "reading": "letters/170106xx/reading.md",
+        "translation": "letters/170106xx/translation.md",
+        "clear_markup": "*",
+        "summary": "You may pretend to know nothing about it until [232] makes it public.",
+        "reading_review": {
+          "grade": "B",
+          "by": "OpenAI Codex, editorial comparison of Portuguese and English",
+          "date": "2026-12-11",
+          "reader_kind": "model",
+          "independent": false,
+          "note": "Partial reading. Unresolved numerical codes and editorial restorations qualify the translation."
+        }
+      }
+    ],
+    "key_file": [
+      "keys/B.PHASE1_FROZEN_KEY.json"
+    ],
+    "class": "read in part"
+  }
+}

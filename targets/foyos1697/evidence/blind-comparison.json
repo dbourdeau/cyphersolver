@@ -1,0 +1,162 @@
+{
+  "282_Oct1697_p64": {
+    "blind_file": "blind_16971007_p64.tsv",
+    "codex_file": "first-october.first.tsv",
+    "blind_sha256": "2d5cb3feaa839a1cef39d467c76aca9557146afb024d7050d9d11ad150642e7c",
+    "compared": 190,
+    "agree": 185,
+    "rate": 0.9737,
+    "diffs": [
+      [
+        "64.L06",
+        "80",
+        "8"
+      ],
+      [
+        "64.L08",
+        "36|6",
+        "26"
+      ],
+      [
+        "64.L12",
+        "17",
+        "12"
+      ],
+      [
+        "64.L13",
+        "12",
+        "26"
+      ],
+      [
+        "64.L15",
+        "8",
+        "18"
+      ]
+    ]
+  },
+  "282_21May1698summary_p123R": {
+    "blind_file": "blind_16980521S_p123R.tsv",
+    "codex_file": "first-16980521-summary.first.tsv",
+    "blind_sha256": "e3c7bfe4f1b3fff56bea898a3c5c079e73da2845d39bf6f7fe9c545e8ff65fd2",
+    "compared": 85,
+    "agree": 76,
+    "rate": 0.8941,
+    "diffs": [
+      [
+        "123R.b1",
+        "*9 36",
+        ""
+      ],
+      [
+        "123R.b2",
+        "7 33",
+        ""
+      ],
+      [
+        "123R.b3",
+        "25",
+        ""
+      ],
+      [
+        "123R.b4",
+        "38 25",
+        ""
+      ],
+      [
+        "123R.b5",
+        "6 50",
+        ""
+      ]
+    ]
+  },
+  "June_1698_and_July_1706": {
+    "1698_120r": {
+      "gemini_groups": 317,
+      "codex_groups": 318,
+      "identical_groups": 314,
+      "agreement_rate": 0.9874,
+      "identical_lines": "21/24",
+      "differences": [
+        {
+          "line": "120r_L04/126R.01",
+          "pos": "1-2",
+          "gemini_blind": "442",
+          "codex_first": "44 2",
+          "note": "442 or 44.2"
+        },
+        {
+          "line": "120r_L22/126R.18",
+          "pos": 14,
+          "gemini_blind": "62",
+          "codex_first": "60",
+          "note": "62 or 6.2 (no dot between 6 and 2)"
+        },
+        {
+          "line": "120r_L27/126R.23",
+          "pos": 11,
+          "gemini_blind": "8",
+          "codex_first": "6",
+          "note": "8 or 6"
+        }
+      ]
+    },
+    "1706_313r": {
+      "gemini_groups": 145,
+      "codex_groups": 145,
+      "identical_vs_first": 140,
+      "agreement_vs_first": 0.9655,
+      "identical_vs_reviewed": 141,
+      "agreement_vs_reviewed": 0.9724,
+      "differences": [
+        {
+          "line": "313r_C01/318R.01",
+          "pos": 2,
+          "gemini_blind": "10",
+          "codex_first": "40",
+          "codex_rev": "40",
+          "note": ""
+        },
+        {
+          "line": "313r_C02/318R.02",
+          "pos": 7,
+          "gemini_blind": "113",
+          "codex_first": "118",
+          "codex_rev": "118",
+          "note": ""
+        },
+        {
+          "line": "313r_C06/318R.06",
+          "pos": 12,
+          "gemini_blind": "10",
+          "codex_first": "40",
+          "codex_rev": "40",
+          "note": ""
+        },
+        {
+          "line": "313r_C14/318R.14",
+          "pos": 1,
+          "gemini_blind": "1",
+          "codex_first": "4?",
+          "codex_rev": "1?",
+          "note": "1 or 4"
+        },
+        {
+          "line": "313r_C14/318R.14",
+          "pos": 3,
+          "gemini_blind": "48",
+          "codex_first": "46",
+          "codex_rev": "46",
+          "note": "48 or 46"
+        }
+      ]
+    }
+  },
+  "blind_16980621_120r.tsv": {
+    "blind_file": "blind_16980621_120r.tsv",
+    "blind_sha256": "c6b466812f22b58efa7e24cc0391d4b5e7f9c843fbac51485ff8740816873500"
+  },
+  "blind_17060715_313r.tsv": {
+    "blind_file": "blind_17060715_313r.tsv",
+    "blind_sha256": "aade811a1840f8057ec5c9db3d500c3df4ec8068de0e05445e8c8aa00e5da1e0"
+  }
+}
