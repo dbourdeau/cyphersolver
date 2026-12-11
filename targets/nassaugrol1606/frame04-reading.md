@@ -331,8 +331,15 @@ is ∩, its values d, n and x exclude t at that
 position. That outline matters independently of
 the uncertain point counts. The
 following clear connective looks like *da und wan* (“if
-and when”). This provides a possible topic for the
-archduke clause while its full syntax remains unresolved.
+and when”). Both photographs show the short *da*
+before the rising stroke of *und*, then the low
+strokes of *wan* (frame 4 x=1465–1605, y=1520–1557;
+frame 3 x=1455–1598, y=1503–1540). There are several
+more strokes before the clearer *der* introducing
+the proposed title. They could belong to *auch*,
+but the join after *wan* is crowded. This supports
+a conditional reading of the archduke clause while
+leaving its full wording unresolved.
 
 A 1605 act concerning neutrality for Hoogstraten castle
 is described alongside a request for reciprocal treatment
