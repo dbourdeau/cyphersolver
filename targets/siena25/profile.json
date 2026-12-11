@@ -131,6 +131,12 @@
    "kind": "literature search",
    "what": "PR #1821 (minimumnz with OpenAI Codex): closing words. L09 'shadra' compared with 'schadrà' (Mannini, London, 20 Aug 1397, Nicolini ed. no. 59) and 'per fante proprio' (TLIO); L10 disputed sign compared with the three g and four p signs on shuffled crops: g, so 'o chon grediamo' stays. Translation of the closing re-construed. Possible occasion: Sigismund's approach to Siena, 8-12 July 1432 (Kovács; DRTA X); the Torri envoys left only on 9 July. Sources checked at review.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "control",
+   "what": "PR #1904 (minimumnz with OpenAI Codex): tests recorded in NOTES, none changes the reading. grediamo against the clear crediamo (L03): they differ only in the first sign (hooked phi), seven signs identical; no point separates chon and grediamo, so no evidence for one word or two; TH is not PHI (circle with a bar and a hook against an oval crossed by a vertical), no value assigned, si/se expansions neither supported nor excluded; the title and Saturday-itinerary comparisons (Herre, Kovacs) stay inconclusive; cancelled quelo, blotted vowel in Chasole, presa against spesa, supplied n in magnificie[n]za. Sign strings checked at review against transcripts/no25.txt; crops checked on the 1100x346 photograph; Cavicchi (academia.edu) not checked.",
+   "result": "partial"
   }
  ],
  "outcome": {"validation": {"date": "2026-10-14", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 471, "types": 20, "tokens_per_type": 23.55, "score": -2.184, "nulls": {"random keys": {"n": 200, "mean": -5.093, "sd": 0.444, "max": -3.879, "z": 6.6, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.289, "sd": 0.039, "max": -3.224, "z": 28.7, "p": 0.1429}}, "power": -2.417, "verdict": "pass", "notes": "claimed per-occurrence score -2.184; polyphony 0.0; 25 unread tokens left out; annealer on the real text from random keys reached -2.417"}, 
@@ -169,7 +175,7 @@
     "who": "minimumnz",
     "role": "identification",
     "date": "2026-12-11",
-    "note": "Possible occasion (Sigismund, July 1432) and closing words (schadrà, the g in o chon grediamo) and the English of the closing, with OpenAI Codex; PR #1821, issue #1820.",
+    "note": "Possible occasion (Sigismund, July 1432) and closing words (schadrà, the g in o chon grediamo) and the English of the closing, with OpenAI Codex; PR #1821, issue #1820. Further tests of grediamo, TH and the closing lines (PR #1904): no change to the reading.",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/1821"
    }
   ],

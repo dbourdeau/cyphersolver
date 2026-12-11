@@ -299,7 +299,7 @@ instead reads *e per paese*. The earlier occurrence
 of *quelo paese* across lines 5–6 is intact and remains
 in the replay. The struck-out signs indicate a plausible
 revision of the route clause and stay outside the
-count of 496 signs.
+count of 495 valued signs (the 496-token count above includes TH).
 [Photograph](https://cyphersolver.com/siena25_no25.jpg)
 · [Sign transcription](transcripts/no25.txt)
 
