@@ -167,3 +167,18 @@ Reproduce the views with `python inspect_signs.py SCANS rings.png
 to the original archive scans. Replaying the shuffled comparison
 leaves all five observed exact-repeat counts above their respective
 control maxima.
+
+At v10.8 (x432, y767), the low spot and adjacent short upright
+coincide with the darker angular sign and its dots at r10.20.
+The closed ring is stronger on the verso and fits the unmarked
+family r2.17. At v1.8 the darker recto strokes run through the
+interior of a foreground ring, but the closed outline and central
+ink cannot yet be separated securely. At r12.19 the ring is clear
+above a strip of reverse-side handwriting. The crowded lower
+edge prevents ruling out a mark there. Both positions stay open.
+The curl below r2.9 is darker on the recto, so it cannot be
+grouped with the known ring bearing a curl above.
+
+To check the new assignment, run `python inspect_signs.py SCANS
+lower-ring.png v10.8 r10.20 r10.21 v2.28`. The export now assigns
+857 of 1,104 positions.

@@ -98,3 +98,5 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 12 December 2026. Joined the slant and hook on r8.24–25 after comparing both scans. Kept v8.18 open and replayed the coordinate export and repeat control.
 
 - 12 December 2026. Matched the dots above v3.25 to the darker pair under r2.2 and assigned its plain ring. Replayed the repeat control.
+
+- 12 December 2026. Classified the ring at v10.8 after tracing its apparent lower dot and right upright to r10.20. Left the obscured rings at v1.8 and r12.19 open.
