@@ -49,7 +49,7 @@ the sources (508 rect and ear; 1570 of and occurr; 1173 when and would).
 
 | File | What | Pairs |
 |---|---|---|
-| `pairs_jqa.txt` | clerk's interlinear decode, frames 0206 (No. 88) and 0189 (18 Sept) | ~400 lines, 262 H |
+| `pairs_jqa.txt` | clerk's interlinear decode, frames 0206 (No. 88) and 0189 (No. 83, 28 Apr 1812) | ~400 lines, 262 H |
 | `clerk_0182.tsv` | No. 80, 29 Feb 1812, interlinear decode, single leaf | 91 H, 19 M |
 | `clerk_0184_0185.tsv` | frames 0184 (left, right top) and 0185 (both leaves), 1812, interlinear | 582 H, 518 M |
 | `clerk_0190_etc.tsv` | 0190 (both leaves, continues 0189), 0183 right, 0194 right, 0198 right | 614 H, 327 M |
@@ -607,6 +607,7 @@ For No. 85 (the three files of 21 Nov 2026). The doubts of No. 88 are in the sec
 - no85_three_lines l.3 9x (Norway ... the loss): cut by the gutter; for (981) fits - blocker: needs-physical-access (21 Nov 2026)
 - no85_foot l.1 23x (exten-), l.2 89x (the lo..), cut by the gutter - blocker: needs-physical-access (21 Nov 2026)
 - no85_foot l.3 49 (United States on the sheet, Sweden 39 wanted) and 1501 (A on the sheet, 'be' wanted) - blocker: needs-physical-access; the numbers are clear on the duplicate (21 Nov 2026)
+- no51 closing cipher (frame 0085, the line and a half Ford left undeciphered): the end of line 1 after 221 and of line 2 after 12.. lost in the dark right edge; 73/78 and 1318/1310 disputed - blocker: illegible; [section below](#dispatch-no-51-26-may-1811), PR #1860 (11 Dec 2026)
 
 ## Escalation
 
@@ -634,3 +635,7 @@ For No. 85 (the three files of 21 Nov 2026). The doubts of No. 88 are in the sec
 ## Dispatch No. 55, 22 June 1811
 
 The Department's deciphered copy preserves its clerk's attempted reading of the seven groups omitted by Ford on p. 116. Cernovodeanu supplied the meaning in 1998. The [manuscript and print comparison](beling/no55_2026-11-23/SOURCES.md) identifies the source of the sixth group and gives a code-sheet basis for a conjectural correction of the first. [Transcriptions and replay](beling/no55_2026-11-23/README.md).
+
+## Dispatch No. 51, 26 May 1811
+
+The period decipherment on frames 0082–0083 spells “Dutchy of Oldenburg” where the cipher on 0084 gives marked 1270 followed by 584. WE028 lists punctuation and *hy* at those slots. The same period decipherment and WE028 agree on *lightly* before *deprive*, where Ford prints *likely*, and on *North America* and *when*. The separate closing cipher on 0085, omitted by Ford, has a partial reading using the surviving sheet. In particular, 195 and 760 give *hope* and *trust*. The right edge is dark, and the proposed *President*, *before* and *England* remain marked. [Manuscript comparison, group transcription and key replay](texts/no51_0085_collation.md).

@@ -253,6 +253,12 @@
    "kind": "verification",
    "what": "Round-36 integration (PR #1777): counts recomputed from alignment_*.tsv (6/8, 8/8, 10/18, 16/17, 8/8 = 48/59, 81.4%); Naimonetes accepted on bunkerhill93 and erkundigem on the bunkerhill284 recap, the same footing as vermifugel; verify_replay.py 0 mismatches; holdout records valid. Images and codebook pages not seen (hosts refused by this session's proxy). Not eligible for the open-avenues tier: 5470 is under 60%.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "Protest filing date in bunkerhill94 settled on the image (p. 1, last line): 'Our protest filed Nov. 21/98'. Kvant's 'Nov. 3/98' (PR #1841, relabel_checks.md) came from the University of Idaho PDF's OCR layer, which reads 'files Nov. 3/98'. Checked at review of PR #1841; objects.lib.uidaho.edu answered plain curl.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -310,11 +316,6 @@
     "item": "5470 (bunkerhill97) at 10 of 18 code words, under the 60% per-document floor of the open-avenues tier",
     "blocker": "no-key-material",
     "detail": "seven unglossed addenda occurrences (Hannibal, Judah, consolations x2, Edward, dumah x2); hauteuer is workable"
-   },
-   {
-    "item": "filing date of the protest in bunkerhill94 (Nov. 3/98 in Kvant's quotation, 21 Nov 1898 in minimumnz's)",
-    "blocker": "workable",
-    "detail": "two AI readings disagree; the letter was not seen here"
    }
   ]
  }
