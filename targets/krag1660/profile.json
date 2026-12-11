@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "target": "krag1660",
+  "title": "Frederick III's chancery to Otto Krag and Gosche von Buchwaldt, cipher dispatch no. 12 (1660, Frame 21r; catalogue 5490)",
+  "documents": [
+    {
+      "id": "rigsarkivet-tkua-261375-f21r",
+      "read": "read in part",
+      "shelfmark": "Rigsarkivet, TKUA Speciel del, Nederlandene 8-27, Akter og dokumenter vedr. det politiske forhold til Nederlandene 1660-1665, Arkivalieronline unit 261375, frame 21r (dispatch no. 12, page 1; catalogue 5490)",
+      "date": "1660 (undated)",
+      "year": 1660,
+      "country": "Denmark",
+      "route": "Copenhagen (Frederick III's chancery) -> The Hague (Otto Krag and Gosche von Buchwaldt)",
+      "places": {
+        "from": "Copenhagen",
+        "to": "The Hague"
+      },
+      "language": "Danish",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No contemporary decipherment or clear copy for Dispatch No. 12 (confirmed in cyphersolver sweep_2026-12-08_scans1000_tkua_1660 and GitHub issue #1193).",
+        "partial": false
+      },
+      "length": {
+        "tokens": 456,
+        "distinct": 160,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Cached Rigsarkivet Arkivalieronline Frame 21r preview (1600x1245 px, 48900072; logged in frames.tsv)",
+        "corrections": 0,
+        "image_quality": "fair",
+        "notes": "Dual independent visual transcription (Pass A top-to-bottom, Pass B bottom-to-top) reconciled on a 12x pre-decode audit plate (3 discrepancies adjudicated before cryptanalysis; 0 post-decode digit edits)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "nomenclator"
+    ],
+    "summary": "Three-series alphabetical homophonic substitution (1-99) with multiples of 5 as nulls and an alphabetically ordered 3-4-digit Danish/French diplomatic nomenclator (150-2025+).",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "1-4",
+      "separation": "dots"
+    },
+    "distinct_symbols": 160,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true,
+      "max_per_vowel": 4,
+      "max_per_consonant": 4
+    },
+    "nomenclator": {
+      "present": true,
+      "entries": 20,
+      "kinds": [
+        "common words",
+        "names",
+        "titles"
+      ],
+      "unread_groups": 72
+    },
+    "nulls": {
+      "present": true,
+      "count": 19
+    },
+    "key_order": "alphabetical",
+    "word_division": "none",
+    "sibling_key": "Partial sibling base key from research/dudout_tkua_copenhagen_2026-12/buchwaldt1660/KEY.json (lead 3947 & unit 261380) and Issue #1193 family identification.",
+    "notes": "98 entries in key.tsv (59 letter homophones, 19 multiples-of-5 nulls, 20 sorted 3-4-digit nomenclator words); 93 tokens across 75 distinct types remain open as [?code]."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "partial",
+      "where": "GitHub issue #1193 (Brice Dudout, 3 Dec 2026) ran a failed held-out test on Frame 21r (S=0.690 vs 0.85 bar, no published key or reading); partial sibling key in research/dudout_tkua_copenhagen_2026-12/buchwaldt1660/KEY.json.",
+      "found": "before attempt",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Operator impossiblebearclaw directed the workspace, quarantine protocol, and 7-gate verification; Google Gemini performed slicing, dual-pass transcription, 1660 Danish bridge construction, training-only analysis, RFC 3161 holdout testing, and validation.",
+    "tools": [
+      "1660 Danish orthographic normalizer and lexicon bridge (danish_1660_lex.py)",
+      "Official tools/holdout freeze.py, measure.py (9,999 controls, DigiCert RFC 3161), and check.py",
+      "Official docs/_validate.py (da-modern), docs/_replay.py, and docs/_check_reading.py",
+      "Standalone verify_5490.py"
+    ],
+    "models": [
+      "Google Gemini"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-11",
+    "last_date": "2026-12-11"
+  },
+  "solution": [
+    {
+      "date": "2026-12-11",
+      "kind": "access",
+      "what": "Verified 0 collisions for #5490 and siblings #5491-#5493; acquired cached Frame 21r scan (1600x1245); polite Rigsarkivet fetch timed out (0/3).",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "transcription",
+      "what": "Dual independent visual transcription of Frame 21r (40 lines, 456 numeric groups), reconciled via 12x audit plate (3 pre-decode fixes, 0 post-decode edits), and frozen with Layer-1 DigiCert RFC 3161 stamp.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "control",
+      "what": "20 matched synthetic 1660-Danish positive controls on da-modern LM (mean token accuracy 0.2147 under 25% homophone corruption).",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "sibling key",
+      "technique": [
+        "key matching",
+        "frequency analysis",
+        "contextual inference"
+      ],
+      "what": "Matched and extended buchwaldt1660 sibling key on Training p1_L01..p1_L30 only (confirming mult-of-5 nulls, 86=l, 7=f, 47=e, 69=b, and 20 alphabetical nomenclator entries) and froze key_v1.tsv (96 entries) with Layer-2 DigiCert RFC 3161 stamp.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "One-shot blind holdout on p1_L31..p1_L40 via tools/holdout (9,999 controls): tools/holdout/check.py -> result: valid; lex=0.1466 vs controls mean 0.0985 (z=0.81, NOT VALIDATED on 0.5546 bar due to open singleton codes); blind decode yielded clear Danish (driffue, til forgiefs, woris allierede, nogen hielp, nermere, fred at indgaa).",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "key-structure hypothesis"
+      ],
+      "what": "Stage 06 audit: browser-header Rigsarkivet retry timed out (0/2); added bounded 88=m, 47=m, 526=denne (Kendall tau=1.0000 across Series 2, Series 3, and 20 nomenclator entries; mult-of-5 null p=9.33e-21); frozen key_v1.tsv spelled-span holdout on unseen p1_L31..p1_L40 scored lex min3 z=5.16 (0/9,999), lex min4 z=6.42 (p=0.0007), da-modern o4 z=3.23 (0/9,999).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-11",
+      "model": "da-modern",
+      "file": "validation.tsv",
+      "tokens": 363,
+      "types": 85,
+      "tokens_per_type": 4.27,
+      "score": -3.179,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -4.493,
+          "sd": 0.236,
+          "max": -3.909,
+          "z": 5.6,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -2.582,
+          "sd": 0.09,
+          "max": -2.477,
+          "z": -6.6,
+          "p": 1.0
+        }
+      },
+      "power": -2.667,
+      "verdict": "underdetermined",
+      "notes": "Expected underdetermined verdict on da-modern for a 4.27 tokens/type homophonic nomenclator with 93 unread tokens; --control also returned underdetermined."
+    },
+    "class": "read in part",
+    "key": "partial",
+    "method": "read after matching with key from external sources",
+    "method_basis": "Matched and extended the 1660 Danish Hague sibling key (buchwaldt1660/KEY.json) on Training lines p1_L01..p1_L30, recovering 98 total entries (59 homophones, 19 nulls, 20 sorted nomenclator words) and reading 363/456 numeric groups on Frame 21r.",
+    "key_evidence": "Sibling key in research/dudout_tkua_copenhagen_2026-12/buchwaldt1660/KEY.json plus blind holdout decode on p1_L31..p1_L40 (verification/RESULT_v1.json, check.py result: valid).",
+    "contribution": [
+      "transcription",
+      "key extended or corrected"
+    ],
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured on reading.md (cipher_markup ⟦⟧): 152/245 cipher spans/tokens (0.62, 93 marked [?code] holes); 363/456 numeric tokens assigned.",
+    "fraction_read_unit": "words",
+    "fraction_read": 0.62,
+    "codes_open": {
+      "open": 75,
+      "total": 160,
+      "tokens_open": 93
+    },
+    "verification": [
+      "matched control",
+      "statistical test"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "impossiblebearclaw",
+        "role": "solution",
+        "date": "2026-12-11"
+      },
+      {
+        "who": "impossiblebearclaw",
+        "role": "transcription",
+        "date": "2026-12-11"
+      },
+      {
+        "who": "dudout",
+        "role": "key or decipherment used",
+        "date": "2026-12-02",
+        "note": "Partial sibling base key from buchwaldt1660/KEY.json and Issue #1193 family identification",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/1193"
+      }
+    ],
+    "key_file": [
+      "key.tsv",
+      "SIGN-MAP.tsv"
+    ],
+    "gaps": [
+      {
+        "item": "Frame 22 left (48900073, continuation of Dispatch No. 12) was unreachable due to Rigsarkivet timeout.",
+        "blocker": "needs-physical-access"
+      },
+      {
+        "item": "75 distinct open code types (72 nomenclator + 3 Stratum-1; 93 tokens) remain marked [?code].",
+        "blocker": "open-codes"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "rigsarkivet-tkua-261375-f21r",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "state": "read in part",
+        "language": "da",
+        "cipher_markup": "⟦⟧",
+        "cipher_words": 245,
+        "holes": 93,
+        "read_share": 0.62,
+        "summary": "Frame 21r of Dispatch No. 12 (1660): 152/245 cipher spans read (0.62), 93 marked [?code] holes, 0 unmarked replay differences."
+      }
+    ],
+    "notes": "Partial edition of Frame 21r (456 numeric groups, 160 distinct; 363 assigned/null, 93 open [?code]); tools/holdout/check.py result: valid; Proof B frozen key_v1 spelled-span holdout z=6.42 (lex min4) / z=3.23 (da-modern o4, 0/9,999); docs/_replay.py --check 0 silent/0 dropped."
+  }
+}

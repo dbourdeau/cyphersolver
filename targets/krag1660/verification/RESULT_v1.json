@@ -1,0 +1,52 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v1.json",
+ "name": "krag1660 (cat. 5490) H1 - Pre-unmasking blind holdout on p1_L31..p1_L40 with Training-only key_v1",
+ "measured_at": "2026-12-11T07:34:21Z",
+ "manifest": "MANIFEST_v1.sha256",
+ "manifest_sha256": "ebe49e82c1ad4a273a6ee4438c1b89844d12817fcc7cb28aa289620923bb7d38",
+ "frozen_files": {
+  "PROTOCOL_v1.json": "269397f65571605bc649dbe4c21c389fc0bcec261b917b16b86a751393f53a13",
+  "key_v1.tsv": "361cb27585fc9861496d70d2bba0d779c84faabc3587233957efca15f74ab502",
+  "holdout_v1.txt": "5cd5800fbcd94cfef5dd7d1ff358e183d87bb3ae971bdc18dba4e0d325995868",
+  "lexicon_v1.txt": "1cd7b9f2d0dcd0305b3091d506ce455a569ffc5499661abc5c89fbe821644213"
+ },
+ "git": {
+  "manifest_commit": "d094ae243b135a38b011580f5f3ca1cd706f403a",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v1.sha256.tsr",
+   "time": "2026-12-11T07:34:16Z"
+  },
+  "head_at_measure": "d094ae243b135a38b011580f5f3ca1cd706f403a"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.12.10",
+ "metric": "lex",
+ "groups": 105,
+ "coverage": 0.7714,
+ "score": 0.1466,
+ "controls": {
+  "n": 9999,
+  "seed": 5490,
+  "best": 0.4046,
+  "p95": 0.2051,
+  "mean": 0.0985,
+  "sd": 0.0595,
+  "at_or_above_real": 2061
+ },
+ "p_empirical": 0.2062,
+ "z": 0.81,
+ "criterion": {
+  "threshold": 0.45,
+  "margin": 0.15,
+  "bar": 0.5546
+ },
+ "verdict": "NOT VALIDATED"
+}
