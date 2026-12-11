@@ -684,3 +684,12 @@ line-end mark and the first few signs of this line
 remain uncertain. The repeated word therefore gives
 a local reading without identifying the subject of
 the arrival clause.
+
+The handwriting after this second *gelegen* appears
+to read *nit haben*, followed by nine cipher cells
+and clear *können*. The run lies in frame 4
+x=1453–1531, y=1445–1460. The last four cells fit
+*-iren*, with the points of r and n uncertain.
+That ending is consistent with an infinitive governed
+by *können*. The novel run does not yet give a
+secure verb, so what could not be done remains open.
