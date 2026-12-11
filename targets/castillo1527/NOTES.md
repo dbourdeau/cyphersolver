@@ -10049,3 +10049,27 @@ for face in ("179r", "179v"):
     for a, b in ((90, 94), (575, 579), (62, 66)):
         print(face, a, pattern_at(signs, evidence, a, b))
 ~~~
+
+### The proposed day against the f of falta
+
+The highest-scoring unconstrained trial described
+above produced *finco*. On the colour recto, the
+`loopFcross` sign for **f** in *falta* at r.10.5
+has a broad lower oval, an upper loop, and two
+rightward strokes. The day initial at r.4.4 has
+a compact lower eye and a single long rightward
+stroke from the crossing. It also differs from
+the diagonal through the loop in the **c** of
+*causa* at r.5.13.
+
+These comparisons support retaining the separate
+`kinkOne` label for the initial of the date. The
+trial's **f** has no separate support from the
+known **f** sign, and *cinco* still gets its initial
+**c** from the date context.
+
+Use (162, 235)–(187, 262) for the day initial,
+(325, 264)–(450, 290) for the *causa* sequence,
+and (205, 380)–(226, 406) for the **f** on the
+566 × 796 colour recto.
+[Colour recto, PDF p. 60](https://www.archivonacional.go.cr/web/educativo/catalogo_pacifico.pdf#page=60)
