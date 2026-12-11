@@ -90,3 +90,75 @@ for start in (0, 1):
         errors = sum(c.total() - max(c.values()) for c in values.values())
         print(phrase, len(letters), repeats, errors)
 ~~~
+
+### 12 December 2026 — How selective are the loan-opening repeats?
+
+Scan Machiavelli's contemporary prose for passages that
+obey the repeat constraints of the Medici loan opening.
+Start only at a word boundary, stop at paragraph breaks,
+and fold accents and **v/u**. Each repeated classified
+sign requires the same letter at both positions. Different
+signs can stand for the same letter. Unclassified signs
+place no constraint. This is a comparison with an Italian
+text of the period, with no assumption that the writer
+quoted it or used its vocabulary.
+
+| Cipher start | Letters tested | Equality constraints | Matching corpus starts | Eligible starts |
+| --- | ---: | ---: | ---: | ---: |
+| v12.1 | 15 | 0 | 26,661 | 26,661 |
+| v12.1 | 17 | 2 | 94 | 26,164 |
+| v12.1 | 32 | 4 | 1 | 23,152 |
+| v12.1 | 38 | 5 | 1 | 22,174 |
+| v12.1 | 41 | 8 | 0 | 21,684 |
+| v12.2 | 17 | 1 | 1,777 | 26,164 |
+| v12.2 | 32 | 3 | 12 | 23,152 |
+| v12.2 | 38 | 5 | 0 | 22,174 |
+
+The first 17 letters exclude most starts while still
+admitting 94 unrelated passages in this corpus. A crib
+extending to 41 letters is more selective under this
+model. The absence of a match that long in Machiavelli
+gives no plaintext and does not exclude a fixed-letter
+cipher. A wrong transcription, null signs or a different
+cipher mechanism can invalidate the equality constraints.
+[Comparison corpus, Project Gutenberg 56498](https://www.gutenberg.org/ebooks/56498)
+
+Replay from the target directory using the Gutenberg file
+from the command above. Its SHA-256 is
+`b149ce46461b057e8cf920c9101235416e30a13cd547fddfe68154edbbceef61`.
+
+~~~python
+import re
+import unicodedata
+from collections import defaultdict
+from pathlib import Path
+from last_line import transcription
+
+source = Path("/tmp/medici733-pg56498.txt").read_text(encoding="utf-8-sig")
+body = source.split("*** START OF THE PROJECT GUTENBERG EBOOK", 1)[1]
+body = body.split("\n", 1)[1].split("*** END OF THE PROJECT GUTENBERG EBOOK", 1)[0]
+paragraphs = []
+for block in re.split(r"\n\s*\n", body):
+    folded = unicodedata.normalize("NFKD", block.lower()).replace("v", "u")
+    words = re.findall("[a-z]+", "".join(c for c in folded if not unicodedata.combining(c)))
+    starts = [0]
+    for word in words:
+        starts.append(starts[-1] + len(word))
+    paragraphs.append(("".join(words), starts[:-1]))
+
+rows = [row for row in transcription() if row[0] == "v" and int(row[1]) >= 12]
+for start, sizes in ((0, (15, 17, 32, 38, 41)), (1, (17, 32, 38))):
+    for size in sizes:
+        groups = defaultdict(list)
+        for offset, row in enumerate(rows[start:start+size]):
+            if row[5] != "?":
+                groups[row[5]].append(offset)
+        pairs = [(group[0], j) for group in groups.values() for j in group[1:]]
+        total = fits = 0
+        for letters, starts in paragraphs:
+            for j in starts:
+                if j + size <= len(letters):
+                    total += 1
+                    fits += all(letters[j+a] == letters[j+b] for a, b in pairs)
+        print(rows[start][2], size, len(pairs), fits, total)
+~~~

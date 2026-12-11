@@ -129,3 +129,4 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 12 December 2026. Compared both doubtful locatives with *così anchora* in the same line and the adjacent *si*. The extra ascender supports *costì* in both places, without identifying the location.
 - 12 December 2026. Compared three unresolved signs near the loan continuation against the registered reverse. Classified the plain corner at v12.5. The overlaid v12.3 and the crossed bar v12.9 remain unresolved.
 - 12 December 2026. Compared the plain crossed bar at v12.9 against recto and verso candidates. Added r8.24 as a probable second occurrence and verified that the pair adds no longer exact cross-face match.
+- 12 December 2026. Measured how many starts in Machiavelli survive the loan-opening fixed-letter constraints. The first two constraints admit 94 starts. No match survives to 41 letters at v12.1 or to 38 at v12.2.
