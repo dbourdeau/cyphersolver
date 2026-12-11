@@ -166,3 +166,12 @@ The [91R comparison table](91r-third-reading.tsv) uses the same folio 91 image a
 - **91R02 g2 may be 619.** The last figure dips slightly below the preceding stroke. Kvant's reading *contractés* across the page break needs 618 (*te*), while 619 gives *ti*. The small and ink-heavy last figure leaves both options open.
 - **91R03 g3 and g11 both favor 423.** Their final figures resemble one another and the open 3 in 373 at g8. Both tables give *me*. The second occurrence follows 182 (*comm* in Kvant), producing literal `commme` before *un homme* in Kvant’s key and `come` in C02, both consistent with intended *comme*. The first follows an ink-heavy 51? with unresolved ending.
 - **91R03 g5 may be 304** (*ga*), with a round, dark lower stroke like 304 on line 1. The following *r* from 552 would give `regar` from 555 304 552 in Kvant's table. This supports the start of *regardant*, with the rest of the word still uncertain. Its g8 looks like 373 (*is*) under the scribe's open-3 convention.
+
+### 91R05–10
+
+Use x=3500–6490. For lines 5, 6, 8, 9 and 10 the y-ranges are 1480–1650, 1650–1820, 1985–2155, 2150–2320 and 2320–2480. A question mark in a key column denotes an unavailable value.
+
+- **91R05 g4 and 91R08 g20 are both 503** (*par* in both keys). Their final figures have a rounded stroke that opens to the left. At the end of line 8, 503 and the opening 401 of line 9 replay as *parle*, supplying the letters for *parlé*.
+- **91R06 g12 is 423** (*me*). Its final digit looks open, like the 3 in 203 later on the same line.
+- **91R09 g10–11 are 281 373** (*fo is* in both keys). The middle of 281 has a rounded double stroke comparable to 8 in the opening 218. The last digit of 373 opens on the left. The preceding groups between the numeral and *fois* still need explanation.
+- **91R10 g14 is 453** (*ni*). Its last figure opens on the left and resembles the final 3 of 243 at the start of this line. At **g16, 521** begins with the short upper hook typical of 5. Kvant's key reads the resulting sequence `351 448 17 117 453 452 521 138 552` as `jenaininepuisavoir`, or *je n'ai ni ne puis avoir*. C02 has no value for 521.
