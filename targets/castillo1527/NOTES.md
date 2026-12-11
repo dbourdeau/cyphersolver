@@ -9456,3 +9456,32 @@ under the preceding comparison with *toneles*.
 The initial sign of *toneladas* still lacks an
 independent letter value.
 [Mena García, printed p. 251, PDF p. 33](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
+
+### Comparing the unit's initial with the ordinary t forms
+
+In accepted words the reviewed families `86`, `45`
+and `pLoop` independently give **t** at eight,
+seven and two positions respectively. The first
+two can be seen close together near the start of
+r.5. The **t** in *harto* has connected loops.
+The **t** in the proposed *trabajo* is in the
+same crossed family as the accepted **t** in
+*traxo* and *tantas*. The `pLoop` controls in
+*puerto* and *setenta* carry a projecting bar.
+
+The disputed sign at the start of *toneladas*
+has two low humps and a descending final stroke.
+It lacks the closed numeral loops and the
+projecting bars of those already readable letter
+forms. Its match in the freight word is much closer.
+The image comparison thus supports a shared sign
+at the two disputed sites, with its **t** inferred
+from the words rather than a merger with an already
+valued family.
+
+Use `sign_evidence` over the full word alignment
+to reproduce the family counts, and crop
+(342, 679)–(630, 764), (388, 819)–(456, 874) and
+(763, 899)–(826, 954) on the upright native recto
+for r.5 and the two disputed forms.
+[Mena García, printed p. 251, PDF p. 33](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
