@@ -126,3 +126,28 @@ The latest ledger has **822 of 1,108** positions
 classified in **94** full-form families.
 
 Replay with `python inspect_signs.py /path/to/scans cups.png r2.19 v2.8 r5.11 v5.18`.
+
+### The right-hand loop behind the angular cup
+
+At **v2.8** the long stem continues down to the left
+of the ink overlap, and the right-hand return is
+visible next to the stem. The angular dark area
+farther right coincides with the recto cup at r2.19.
+The surviving verso strokes resemble **v3.3** and
+**v3.23**, both in the right-loop family represented
+by v3.13. The registered crop does not show the
+distinct lower transverse bar seen in the crossed
+examples v1.2 and v4.1. Assign v2.8 to v3.13
+provisionally because the overlap obscures part
+of its loop.
+
+At **r12.5** the foreground also shows the tall
+stem, right-hand loop and descender. The crossing
+to its right belongs to the following sign. The
+faint loops nearer its foot are darker on the
+reverse. Assign r12.5 to the same family and retain
+the more overlapped r17.13 as unclassified.
+The ledger now covers **824 of 1,108** positions
+in **94** families.
+
+Run `python inspect_signs.py /path/to/scans loops.png v2.8 v3.3 v3.23 v1.2 v4.1 r12.5 r17.13`.
