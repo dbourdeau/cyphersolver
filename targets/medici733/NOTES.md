@@ -904,3 +904,34 @@ for size in range(7, 11):
 python targets/medici733/inspect_signs.py SCANS /tmp/medici-base-repeat.jpg \
     r1.17 v5.10 r7.30 r10.17
 ~~~
+
+### How often different marks share an exact context
+
+Group classified center signs by their base shape and
+identical fully classified flanks at family level. Across
+all bases, there are five pairs with different center
+families and one identical neighbor on each side. With two
+or three matching neighbors on each side, the sole pair
+is the curled and dotted right arm at **r1.17** and
+**v5.10**. No pair shares four neighbors on each side.
+The curl and two dots have no second instance of this
+contextual correspondence. This leaves a possible shared
+value to test against a key or plaintext, with no other
+equivalent contexts to corroborate it.
+
+Use the same `sections` from the preceding base comparison:
+
+~~~python
+for width in range(1, 5):
+    index = defaultdict(list)
+    for rows in sections.values():
+        for i in range(width, len(rows) - width):
+            center = rows[i]
+            flanks = rows[i - width:i] + rows[i + 1:i + width + 1]
+            families = tuple(row[5] for row in flanks)
+            if center[5] != "?" and "?" not in families:
+                index[center[6], families].append((center[5], center[2]))
+    pairs = [(a, b) for hits in index.values()
+             for a, b in combinations(hits, 2) if a[0] != b[0]]
+    print(width, len(pairs), pairs)
+~~~
