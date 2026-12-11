@@ -4991,3 +4991,27 @@ To replay the joint check, replace the shared-value loop
 with `for cape_sign, month_sign in (("?", "?"), ("", "?"), ("?", ""), ("", "")):`.
 Use `mask = f"?on{cape_sign}usa??n?in?odemar{month_sign}o"`
 and limit the cape list to *Honduras*.
+
+#### Testing the written positions within the day
+
+Use the combined outside-word date mask `?n?in?odemar?o`
+and test whether either unresolved group in the day might
+be extra ink. Refit the complete date phrase after each
+omission and limit the calendar to 1 January–20 March 1527.
+Omitting the first group leaves **5 March** first. Omitting
+the fourth creates a tie with **1 March**. Omitting both
+puts **1 March** first. The fourth position is a visibly
+closed form, also grouped with the initial sign of the
+second *causa*. Its uncertain letter value alone gives no
+basis for removing it from the date.
+
+| Day signs retained | 5 March edits | 1 March edits | *En fines de março* edits |
+| --- | ---: | ---: | ---: |
+| `?in?o` | 0 | 2 | 1 |
+| `in?o` | 1 | 2 | 2 |
+| `?ino` | 1 | 1 | 2 |
+| `ino` | 2 | 1 | 3 |
+
+Replay with the numbered and unnumbered date comparison
+above, replacing the combined mask with
+`f"?n{day_mask}demar?o"` for each day mask in the table.
