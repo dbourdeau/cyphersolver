@@ -211,10 +211,16 @@ but they cannot repair the uncertain stroke in the cipher.
 The clause continues across the line break as *und da selbige bey*
 **[?meiner ankonft]** *in berathung nehmen, auch die*
 **[?landsregiervng]** *und verwaltung aller andern* **Sachen**
-*[?wie bisher] besorgen*. For “arrival,” one reader saw the closed o shape and read *ankonft*.
-The other initially saw the open-sided v shape and read *ankvnft*.
-The distinction is faint. The spelling *ankonft* is independently
-attested in a 1547 letter from Gabriel Tarło. In *regiervng* the key's V is vocalic.
+*[?wie bisher] besorgen*. The fourth sign of probable
+*ankonft* (frame 4 x=1860–1870, y=1172–1181; frame 3
+x=1858–1867, y=1162–1172) has a bottom stroke connecting
+into dark ink at the right. In both exposures the following
+arch begins in that same dark area. This favors a closed
+cell for o over an open-right cell for vocalic v, with the
+boundary and the box point still difficult to distinguish.
+The replay gives `mei{dnx}e{hr}a{dnx}{akt}{eoy}{dnx}f{akt}`
+using the box outline. A 1547 letter from Gabriel Tarło
+attests the spelling *ankonft*. In *regiervng* the key's V is vocalic.
 They are consistent with considering the will upon the writer's
 arrival and continuing the administration in the meantime. The
 clause gives no location or dated arrival.
