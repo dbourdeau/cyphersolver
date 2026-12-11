@@ -465,3 +465,49 @@ print('direction', Fraction(sum(n for (a,b),n in total.items() if a>=6), total.t
 print('either', Fraction(sum(n for (a,b),n in total.items() if max(a,b)>=6), total.total()))
 print('mixed', Fraction(sum(n for (a,b),n in total.items() if a+b>=6), total.total()))
 ~~~
+
+### One inserted group links the two strongest repeats
+
+Line 18 contains **59 129 104 52 62 39** at groups
+1–6 and **59 129 104 62 39** at groups 10–14.
+Thus the only repeated exact triple and the most
+frequent exact pair occur together twice, separated
+by 52 in the first instance and adjacent in the
+second. Neither passage shares the neighboring
+material on both sides.
+
+Compare every two disjoint windows of five or six
+written groups, allowing at most one extra interior
+group across both windows combined. Treat each
+doubtful numeral as a wildcard. The line 18 pair
+is the **only** compatible five-group repeat,
+whether or not line breaks are joined. The match
+gives a test for proposed keys. Its optional 52
+could mark a boundary, represent an inserted
+cipher group, or carry content in one occurrence.
+The pattern alone does not establish a null.
+The value 52 appears five other times.
+
+Replay from the target directory.
+
+~~~python
+from check_candidates import read_groups
+
+rows = read_groups()
+for same_line in (True, False):
+    matches = []
+    for i in range(len(rows) - 4):
+        for j in range(i + 5, len(rows) - 4):
+            for a, b in ((5, 5), (5, 6), (6, 5)):
+                x, y = rows[i:i+a], rows[j:j+b]
+                if i + a > j or len(y) != b:
+                    continue
+                if same_line and (x[0][0] != x[-1][0] or y[0][0] != y[-1][0]):
+                    continue
+                for d in range(1, 5) if max(a, b) == 6 else (None,):
+                    u = x[:d] + x[d+1:] if a == 6 else x
+                    v = y[:d] + y[d+1:] if b == 6 else y
+                    if all(t[3] or s[3] or t[2] == s[2] for t, s in zip(u, v, strict=True)):
+                        matches.append((x[0][:2], y[0][:2], a, b, d))
+    print(same_line, matches)
+~~~

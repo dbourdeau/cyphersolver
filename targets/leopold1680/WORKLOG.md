@@ -40,3 +40,4 @@
 - 12 December 2026. Located an 8 February 1680 council consultation on the Polish envoy's business in AGS, Estado 3937. Tested fixed-letter openings based on that topic and the queen's January entry. None fits from group one.
 - 12 December 2026. Searched all eight February-topic and royal-entry phrases across the folio and checked the best fits against 99 frequency-preserving shuffles. The seven exact fits share a window with no repeated certain group.
 - 12 December 2026. Enumerated orientations of the 62/39 slots while preserving their counts on each line. Four of 432 allocations put all six adjacency edges in one direction.
+- 12 December 2026. Found the only five-group repeat with one extra interior numeral even when doubtful digits are wildcards. Both copies are on line 18, and 52 is the intervening group in the longer copy.
