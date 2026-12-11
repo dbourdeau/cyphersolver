@@ -26,7 +26,7 @@
       },
       "transcription": {
         "by": "llm from images",
-        "source": "ASF IIIF scans of 741r/v. signs.tsv covers all 38 cipher-bearing lines. The latest sign_stream.py edition groups 815 of 1,108 foreground units under 92 visual exemplars after two joins on recto line 12 (DOUBLETS.md). See FOLIO-CHECK.md for the matched square and crossed stem, the bracket correction and CLEAR-PASSAGES.md for the surrounding Italian."
+        "source": "ASF scans of 741r/v. The coordinate export from last_line.py covers all 38 cipher-bearing lines and groups 820 of 1,107 candidate positions under 92 repeated full shapes. LAST-LINE.md documents the comparisons. CLEAR-PASSAGES.md records the surrounding Italian."
       }
     }
   ],
@@ -105,6 +105,12 @@
       "kind": "verification",
       "what": "Maintainers' review of PR #1755 (round 34): order_check.py and loop_context.py rerun and reproduce (loop flanks 0/10 against 18/456); DECODE R5899 and R5900 confirmed on the live record pages as ASFi_SIVol2_15 and _16, dated 1522, Italian, no correspondent. Both key sheets and the filza 25 folios added to Remaining gaps.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "transcription",
+      "what": "Checked the last verso line against the registered recto. Three marked signs recur together on r8, r16 and v15. Four additional last-line signs match earlier exemplars. Withdrew v15.17 as reverse ink and the uncertain rectangle pairing at v15.19.",
+      "result": "partial"
     }
   ],
   "outcome": {
