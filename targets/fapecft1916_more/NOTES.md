@@ -71,10 +71,52 @@ The witnesses come from the same facsimile unless expressly described as a conte
 
 ## Remaining gaps
 
-5507 has an unresolved opening group, transmitted faults in the English quotation and an unnamed intermediary. 5661’s surname and the phase breaks on the last two leaves remain unresolved. 5663 ends mid-word. The 5765 overprint and parts of 5782 need stronger image witnesses. The 5783 final figures remain faint and the 5785 short transfer cannot resolve all readings of the damaged phrases.
+- **5507.** The opening NPUE, uncertain English glyphs and identity of the intermediary require a legible duplicate or the sender’s independent copy. The Palermo card settles the table, and the adjacent reply does not identify the intermediary.
+- **5652.** The last row and several damaged groups can be localized using 5783, but that relay is itself damaged and has different wording. The exact sent wording requires a legible copy or independent contemporary decipherment.
+- **5661.** The surname and phase breaks on ff. 38–39 require an intact sending copy, a contemporary decipherment or another independently aligned transmission of those passages. The related 5651 names Pinero in a different report.
+- **5663.** The extant sheet stops at ACT and carries no signature. A continuation or sent copy is needed to resolve the ending and attribution. A duplicate could also settle the transmitted A/S discrepancies.
+- **5754.** The isolated sign, doubtful glyph and canceled span can be localized in the facsimile. The final transmitted wording under the cancellation requires an uncanceled duplicate or contemporary decipherment.
+- **5756.** All encrypted words read. The blank day field requires a dated dispatch register or duplicate if the exact date is to be fixed.
+- **5761.** The two local repairs are plausible from the surviving wire. An independently transmitted copy would settle the stray group and the letter in FORMA.
+- **5765.** The eight overlapping signs on f. 79 and the stained glyph on f. 80 require an unstained or unovertyped duplicate, the original with distinguishable impressions, or an independent decipherment.
+- **5782.** The published image witnesses disagree under the watermark, in overlaps and at the clipped lower edges. Craig Vander Galien’s separate reading covers all eight leaves. Any illegible stretches it leaves require the original or an independently legible copy or contemporary decipherment. [#1959](https://github.com/dbourdeau/cyphersolver/pull/1959)
+- **5783.** UNM 505 p. 95 resolves several digit readings. A sending copy or additional UTLH witness carrying the same words is needed to distinguish genuine transmitted errors from recurring alternate values at the remaining discrepant signs.
+- **5785.** BZBK gives a literal value at all 40 positions. A duplicate or contemporary decipherment is needed to settle the disputed 42/12 and exact spellings in the damaged verbs.
+
+## Escalation
+
+- **5507.** Compare the 1920 interview telegrams and ask FAPECFT for the sending or consular copy of inv. 2046.
+- **5652.** Compare both relays and ask FAPECFT for a clearer copy of inv. 75 f. 3 or the Chiapas original.
+- **5661.** Seek the sending copy or a parallel for inv. 76 ff. 37–39, then retest phase without selecting it on the target words.
+- **5663.** Search the Washington agency and Carranza files for a signed continuation of inv. 76 f. 48.
+- **5754.** Ask for a second impression of inv. 78 f. 23 and compare any uncanceled duplicate.
+- **5756.** Check the consular dispatch register for the missing day.
+- **5761.** Seek a duplicate of inv. 79 f. 52 and compare the two damaged positions.
+- **5765.** Ask for a clean impression of inv. 79 ff. 79–81 and align it to the existing reading.
+- **5782.** Integrate Craig Vander Galien’s eight-leaf reading from #1959 into cabrera1916. Credit his transcription and reading and cite the Cabrera–Amador key from #1893. Request a fresh impression for any remaining clipped or obscured lines. [#1959](https://github.com/dbourdeau/cyphersolver/pull/1959)
+- **5783.** Compare a sending copy or a second independent witness before assigning any new UTLH values. The seven-sign audit accompanies the review response.
+- **5785.** Seek another impression of inv. 82 f. 45 and compare the disputed group and both phrases under BZBK.
+
+Counts cover the cipher spans. A word with a bracketed repair, missing letters or unresolved reading is a hole. Clear text and whole words supplied without an aligned cipher sign are excluded. A legible standalone missing word slot counts once. For unsegmented ciphertext in 5661, 5765 and 5782, the notes label estimated words. Lost text beyond the surviving signs has unknown extent and is excluded. Percentages use the recorded word counts. Estimated denominators use 5661’s divided words for its missing cipher stretches, the eight overprinted signs in 5765, and 5765’s letter-to-word rate for 5782’s omitted spans.
+
+| Text | Read | Holes | Cipher words | Read share | At least 80% | At least 60% |
+| --- | ---: | ---: | ---: | ---: | --- | --- |
+| 5507 | 45 | 28 | 73 | 61.6% | no | yes |
+| 5652 | 10 | 7 | 17 | 58.8% | no | no |
+| 5661 | 59 | 37 | 96 est. | 61.5% | no | yes |
+| 5663 | 13 | 3 | 16 | 81.2% | yes | yes |
+| 5754 | 32 | 6 | 38 | 84.2% | yes | yes |
+| 5756 | 9 | 0 | 9 | 100.0% | yes | yes |
+| 5761 | 17 | 2 | 19 | 89.5% | yes | yes |
+| 5765 | 125 | 41 | 166 est. | 75.3% | no | yes |
+| 5782 | 29 | 173 | 202 est. | 14.4% | no | no |
+| 5783 | 5 | 4 | 9 | 55.6% | no | no |
+| 5785 | 6 | 2 | 8 | 75.0% | no | yes |
+
+Total **350/653 (53.6%)**. The counts do not meet both the 80% aggregate and 60% per-text tests.
 
 ## Prior work and AI disclosure
 
-The five GitHub submissions below cover other telegrams and comparison tables. The Castro comparison in #1861 covers 5651 and the BZBK comparison in #1857 covers 5527 and 5653. The General Obregón fit used here for 5785 comes from local aligned spans in 5650 and is shown as that specific version. The separate 5650 comparison belongs with the follow-up on overlaps. Earlier publication could change the record. The full Narváez 2019 and Fabela editions remain outstanding. [#1845](https://github.com/dbourdeau/cyphersolver/pull/1845) · [#1854](https://github.com/dbourdeau/cyphersolver/pull/1854) · [#1857](https://github.com/dbourdeau/cyphersolver/pull/1857) · [#1861](https://github.com/dbourdeau/cyphersolver/pull/1861) · [#1883](https://github.com/dbourdeau/cyphersolver/pull/1883)
+The five GitHub submissions below cover other telegrams and comparison tables. The Castro comparison in #1861 covers 5651 and the BZBK comparison in #1857 covers 5527 and 5653. The interim literal files preserve the submitted local tables. For integration, apply canonical UTLH (#1861) to the corrected 5783 transcription and BZBK (#1857) to 5785. The separate 5650 comparison belongs with the follow-up on overlaps. Earlier publication could change the record. The full Narváez 2019 and Fabela editions remain outstanding. [#1845](https://github.com/dbourdeau/cyphersolver/pull/1845) · [#1854](https://github.com/dbourdeau/cyphersolver/pull/1854) · [#1857](https://github.com/dbourdeau/cyphersolver/pull/1857) · [#1861](https://github.com/dbourdeau/cyphersolver/pull/1861) · [#1883](https://github.com/dbourdeau/cyphersolver/pull/1883)
 
 Anthropic Claude and OpenAI ChatGPT/Codex assisted with facsimile transcription, cryptanalysis, checking, readings, translation and assembly. Allen Matheson directed the work and filed the claim. [Profile](profile.json)
