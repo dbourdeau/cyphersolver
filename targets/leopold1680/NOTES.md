@@ -819,3 +819,41 @@ The crossed **39** is preceded by **103**, outside the
 recurring **62 39** pair. The stroke thus occurs on **39**
 in both contexts. See x750–1096, y0–37 in the published
 1100-pixel-wide crop. [Closing crop](../../docs/leopold1680_close.jpg)
+
+### Visible crossings by numeral range
+
+Across the 73 positions with both a certain numeral and a
+legible stroke state, 68 are crossed and five sit in gaps.
+Using the same bands as `check_pairs.py` gives these counts:
+
+| Numeral range | Crossed | In a gap |
+| --- | ---: | ---: |
+| Below 30 | 5 | 0 |
+| 30–71 | 36 | 2 |
+| 72–107 | 16 | 0 |
+| 108–154 | 11 | 1 |
+| 155 and above | 0 | 2 |
+
+The two legible high-band positions are both **224**. If
+the visible gap marks were assigned at random within
+their lines, keeping the number of marks per line fixed,
+the chance both positions would fall in gaps is
+(1/4) × (2/12) = 1/24. This is a descriptive comparison
+because the high band stood out in the same crops.
+The other two copies of **224**, and the isolated **181?**
+and **202**, have no scored crossing state. Their
+unseen states prevent extending the pattern to the
+whole high range.
+
+~~~python
+from collections import Counter
+from check_candidates import read_groups, read_strokes
+from check_pairs import band
+
+strokes = read_strokes()
+print(Counter(
+    (band(number), strokes[line][column - 1])
+    for line, column, number, doubtful in read_groups()
+    if not doubtful and line in strokes and strokes[line][column - 1] != "?"
+))
+~~~
