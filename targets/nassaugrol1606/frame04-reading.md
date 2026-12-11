@@ -153,7 +153,13 @@ join is lighter than the two strokes. If joined,
 the lower-grid family would give f, p, or z
 depending on the point count. The intervening
 mark remains unassigned.
-Farther right in the same line the shapes support *mitteler Zeit*.
+Farther right in the same line, the twelve signs at x=1542–1662,
+y=1107–1119 in frame 4 give `mi{akt}{akt}eler{fpz}ei{akt}`.
+The bar and corners preserve the full outline sequence for
+*mitteler Zeit* (“in the meantime”), with the inferred word break
+after r. The three upper-left corners and the open-top cell
+would each need two points for that reading. The crop does
+not resolve those counts, so the phrase remains provisional.
 On the next line *gelegen bin* precedes the words leading into
 *an meinem orth zu freden*. These are partial clauses.
 
