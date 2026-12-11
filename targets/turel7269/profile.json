@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "target": "turel7269",
+  "title": "Clément to Aimée Turel at Le Versoud (7269)",
+  "documents": [
+    {
+      "id": "7269",
+      "read": "read",
+      "shelfmark": "Pierre Vanzeveren contribution, Cartafana Canard no. 36, February 2007, p. 13, left card",
+      "date": "Undated. Divided back suggests about 1904 or later.",
+      "year": "unknown",
+      "country": "France",
+      "route": "Clément → Aimée Turel",
+      "language": "French",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 287,
+        "distinct": 28,
+        "unit": "mixed",
+        "file": "transcription.tsv",
+        "measured": true
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://www.cartafana.be/publications/pdf/Canard036_02-2007.pdf#page=13",
+        "notes": "Mixed signs and ordinary letters. The clear signature and postal address are outside the 68 tokens."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Ten substitute signs amid ordinary letters; spaces are kept.",
+    "symbol_kind": "digits and letters",
+    "distinct_symbols": 10,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "unknown",
+    "word_division": "kept"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "where": "Cartafana printed the puzzle. No solution found in the later issues checked."
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "AI tools worked under the direction of Craig Vander Galien, who takes responsibility for the submission.",
+    "models": [
+      "OpenAI Codex (first reading)",
+      "Anthropic Claude (independent transcription and reserve-only search)"
+    ],
+    "first_date": "2026-12-11",
+    "last_date": "2026-12-11"
+  },
+  "solution": [
+    {
+      "date": "2026-12-11",
+      "kind": "transcription",
+      "what": "Transcribed the upper margin and the message separately.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "reading",
+      "what": "Aligned the guessed opening and read the rest under the resulting ten-sign key.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "what": "An independent sign transcription and a search on the reserve alone reproduced the key.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 285 tokens, 22 types, fr-modern order 4: reading -1.876 per letter; random keys -7.707 (z 7.7); key annealed onto shuffled ciphertext best -4.152 (mean -4.241, z 26.7); annealer on the real text -1.876. Verdict: pass.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-11",
+      "model": "fr-modern",
+      "file": "validation.tsv",
+      "tokens": 285,
+      "types": 22,
+      "tokens_per_type": 12.95,
+      "score": -1.876,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -7.707,
+          "sd": 0.762,
+          "max": -5.963,
+          "z": 7.7,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -4.241,
+          "sd": 0.089,
+          "max": -4.152,
+          "z": 26.7,
+          "p": 0.1429
+        }
+      },
+      "power": -1.876,
+      "verdict": "pass",
+      "notes": "claimed per-occurrence score -1.876; polyphony 0.0; 2 unread tokens left out; annealer on the real text from random keys reached -1.876"
+    },
+    "class": "read",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "verification": [
+      "independent verification",
+      "matched control",
+      "key confirms",
+      "statistical test"
+    ],
+    "provenance": "contributed",
+    "fraction_read": 0.9705882352941176,
+    "fraction_read_method": "measured",
+    "fraction_read_source": "66 of 68 transcribed message tokens, including 43 of 45 reserved tokens. The initial and the place are excluded. Clear signature excluded.",
+    "fraction_read_unit": "words",
+    "key_file": [
+      "key.json",
+      "replay_key.tsv"
+    ],
+    "texts": [
+      {
+        "doc": "7269",
+        "state": "read",
+        "language": "fr",
+        "summary": "Clément hopes to speak with Aimée in person soon and sends her a wagonful of kisses.",
+        "transcription": "transcription.tsv",
+        "decryption": "decryption.tsv",
+        "reading": "reading_fr.md",
+        "translation": "translation_en.md",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #1871 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": true,
+          "date": "2026-12-11",
+          "note": "Compared transcription.tsv with the card on Cartafana Canard 36 p. 13 (embedded image, 702x454) line by line: the signs agree; the place sign reads as the r-sign, so Orelle is likely. verify.py reruns (66/68, 43/45); reserve_search.py rerun on Gutenberg 17489/17493 gives the same single optimum, snitupecar, in 200 of 200 starts. The French makes sentences throughout (lm.best_language: fr-modern). Open: the capital before Rien. Earlier review: OpenAI Codex (edition review), the submitter's own tool, grade B."
+        },
+        "cipher_words": 68,
+        "holes": 2,
+        "read_share": 0.9705882352941176
+      }
+    ],
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "date": "2026-12-11",
+        "note": "Craig Vander Galien directed the reading and review."
+      }
+    ],
+    "method_basis": "A guessed opening supplied the initial fit. An independent ciphertext-only search on the reserve and margin recovered all ten assignments.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ]
+  }
+}
