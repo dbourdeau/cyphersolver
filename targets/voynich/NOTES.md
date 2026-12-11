@@ -48,8 +48,25 @@ grouping; null = shuffling the second word among pairs of the same Currier langu
 0.038, null 0.036, excess 0.002 (3,386 pairs); share retained 0.010. The Voynich half of the claim holds with a
 cruder null. `results/b4.md` section 5 agrees: glyph I 0.195 within ZL lines against 0.171 for all consecutive pairs
 (unshuffled). His `cyphersolver_bridge.json` records `zl_tsv_byte_identical: true` and 5,049 rows, which matches the
-committed TSV. **Not checked:** the TrovaCor and 41 verse-manuscript figures, the Zenodo archive and its hashes,
-and the Zhang and Sheng and Voynich Swarm references.
+committed TSV. **Not checked:** the TrovaCor and 41 verse-manuscript figures, and the Zhang and Sheng and Voynich Swarm
+references.
+
+**Zenodo archive checked (10 Dec 2026).** Record 10.5281/zenodo.24963905 (created 8 Dec 2026, "Verse Lines Also End the
+Word-Boundary Link: A Control for the Line-Break Test of the Voynich Manuscript") was fetched through the Zenodo API:
+`voynich_verse_lines_data.zip` (132,414 bytes, MD5 dfab4a4a...0e16, SHA-256 ed78322e...1f17) and
+`Jaeger_2026_Voynich_verse_lines_v1.pdf` (63,863 bytes, MD5 2939513a...be48), both matching the MD5 Zenodo lists. Not
+copied here.
+- The zip's own `SHA256SUMS` (34 files) checks: 34 of 34 OK.
+- The two corpus digests the bridge requires (`ZL_SHA` bf5b6d4a...cafc, `IT_SHA` 7f27a8b0...6fb5) are the ones
+  `code/00_daten.sh` checks when it downloads ZL3b-n.txt and IT2a-n.txt.
+- `TSV_SHA` (346fea56...e26d) is the SHA-256 of `data/ZL3b-n.words.tsv` on main today. `PARSER_SHA` (44c03db1...f6c7)
+  is `parse_ivtff.py` at the pinned commit e465aaab; the file has changed since (now 27dbe6f4...2d89, the label-loci fix
+  of issue #1756), so the bridge runs only against the pinned checkout, as its README says.
+- The bridge does not hash `code/gp.py` and `code/vms.py`, which it imports from the archive. Their SHA-256 in the
+  archive's `SHA256SUMS` are c1093861...d727 and 074b6053...9b40.
+- The note's figures (`notiz/zahlen.json`: ZL within 0.193, across -0.002, ratio -0.01; IT within 0.177, ratio -0.01)
+  are the ones in `cyphersolver_bridge.json`.
+The bridge itself was not re-run here (it needs ZL3b-n.txt and IT2a-n.txt from voynich.nu and the TrovaCor checkout).
 
 **Effect on this target.** None on the verdict or on the b5 result: the held-out battery has no cross-break
 edge-glyph item. If a b6 battery adds one, score it with the within-line strength and with both native-line verse

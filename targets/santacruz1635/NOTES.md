@@ -1,10 +1,13 @@
 # Santa Cruz 1635: Philip IV → II marqués de Santa Cruz, the 1635 general cipher (catalogue 725–727, 5440, 5441, 5442, 5443, 5444, 5445, 5447, 5448)
 
-Status: in progress (10 Dec 2026, round 33). D.179 is now checked on the images on all seven pages by Craig Vander
-Galien (PR #1669): 1476 read of 1532 total cipher words (96.3%), and a contemporary clear copy of it, D.181, exists. The
-counted letters stand at 2331/2410 words (96.7%). The target is not finished: D.156 and D.164 (catalogue 5440, 5444)
-are decoded, not read (Brice Dudout, PR #1689), D.212 is not seen, and the further letters of the same cipher that
-Brice Dudout's notes name (D.202, D.205, D.208, D.213, two with clear copies) are not in this folder. See Remaining gaps.
+Status: in progress (10 Dec 2026, round 37). D.156 and D.164 (catalogue 5440, 5444) are now read in part from Brice
+Dudout's two blind passes (PR #1689), rewritten in the `key1635/` labels and decoded with the sheet: 548 read of 600
+total cipher words (91.3%) and 455 read of 496 (91.7%); not compared with the images. The counted letters stand at
+3334/3506 words (95.1%). D.179 is checked on the images on all seven pages by Craig Vander Galien (PR #1669): 1476
+read of 1532 total cipher words (96.3%), and a contemporary clear copy of it, D.181, exists. The target is not
+finished: D.156 and D.164 are under the read bar and their passes are not checked on the images (PARES, refused from
+this session: workable), D.212 is not seen, and the further letters of the same cipher that Brice Dudout's notes name
+(D.202, D.205, D.208, D.213, two with clear copies) are not in this folder. See Remaining gaps.
 Earlier: five letters of July-December 1635 contributed by Craig Vander Galien (issues #1603-#1607), D.194 and D.179
 (issue #183, Michael Brackx) redone with the sheet (round 29), and D.201 of the Cardinal-Infante (issue #1624, round 31).
 
@@ -219,6 +222,51 @@ Review (round 33): **decoded, not read.**
 - Next step: re-transcribe both letters in the labels of `key1635/` (as D.157-D.215 and D.179 are), decode with the sheet
   directly, and read by sense with holes bracketed, as for D.179.
 
+## D.156 and D.164 read with the sheet (round 37, 10 Dec 2026)
+
+Folder `d156_d164/`. Inputs: Brice Dudout's two blind passes of each letter (`dudout/d156_d164/*_pass1.txt`,
+`*_pass2.txt`, PR #1689), unchanged. Not used: his projection values where they disagree with the sense (below), his
+segmentation (`tools/seg.py`) and his `*_reading_marked.txt`.
+
+- `crosswalk.tsv`: his labels to the labels of `vandergalien/key1635/`, by scope (pass file or all). 437 of the labels
+  in his projected table are already key1635 labels with the same value. The others: R = the hook Z (R + a written
+  vowel = Za/Ze/Zi/Zo/Zu, Craig Vander Galien's rule), C = the open reverse-c o (e), I/T/& = the Nulas, Obar (D.156
+  pass 1), O (D.156 pass 2) and Dbar (D.164 pass 1) = the crossed oval D (z), § (D.164 pass 1) = Uhook (u, pass 2
+  writes Uhook in the same places), q = q_i (i), all from the shape descriptions in the pass headers. Four were set by
+  the sense at every place: mi = ni (di: pudiese, dispongaes, medio, diez, Cadiz); P = nbar (u) in D.156 (Una de las
+  cosas, uerisimil) but p (a) in D.164 (seria la, mis armas, a imbernar), so the two letters are in different hands or
+  the passes used P for two signs; E = Fcurve (f); m2 (D.156 pass 1, humps up) = mb (b: abril, setiembre).
+- Marks (OPERATORS.md): raised T, I and & cancel the group (a raised & is one of the sheet's Nulas; embiar 3.16 needs
+  it); final-vowel wedges as on the sheet; in D.164 the looped 8 over a group is the Duplices loop (Villafranca,
+  hallandose, correspondencia, aquellos, alla, ello), in D.156 the passes keep ^8 for numbers (16 galeras) and ^dup
+  for the loop.
+- `tools/decode.py` writes the passes in key1635 labels (`*_transcription_p1.txt`, `_p2.txt`: D.156 1529 tokens,
+  D.164 1675 in pass 1, measured) and the unedited sheet output (`*_decryption_p1.txt`, `_p2.txt`); `tools/sbs.py`
+  aligns the two decodes group by group (35 and 27 lines differ somewhere).
+- Readings `D156_reading_es.md`, `D164_reading_es.md`, translation `translation_en.md`. A word is read only when the
+  decodes of both passes spell it (the one exception: D.156 pass 2 writes m for both the m and the mb form, so pass 1
+  decides there). Counts with `d179/tools/count.py`: **D.156 548 read of 600 total cipher words (0.913)**, by page
+  175/190, 156/171, 150/167, 67/72; **D.164 455 read of 496 total cipher words (0.917)**, by page 33/40, 101/112,
+  94/105, 99/106, 94/97, 34/36. Both read in part.
+- Recurring holes: the passes write `g` (sheet value e) where the sense needs i, so they do not separate the sheet's
+  q_i from the E-row g (Villafranca four times in D.156, viene, designio, advierto, quereis); in D.164 the hook with
+  e (`Ze`, be) stands where ni is needed (ni, ninguna, ningun, superiores) and g for x (dexen, dexe); labels with no
+  sheet value (col, tier, Sbar, Lbar, xer, G, f, H); the places where the two passes differ.
+- Contents. D.156 (Madrid, 11 July 1635): the defence of Milan is the chief concern, as the French will attack it from
+  their Valtellina posts once free of Flanders; the fleet is to dislodge them from the Valtellina and Grisons passes,
+  with men asked of Cardinal Albornoz; the round ships to Cadiz; the galleys to harry France, then winter in Spain
+  (the Spanish squadron in Catalonia; ten or [six] Genoa galleys; 16 galleys with Villafranca), all ready by 1 April;
+  the Majorcans back to Barcelona; if time allows a post in France this September. D.164 (Madrid, 14 August 1635):
+  Milan safe for now with Balbases at Cremona and October near; the buenas boyas Albornoz asked for Count Juan
+  Cerbellon should have been sent; the galleons are not to go to Cadiz now, as the king is set on acting on the
+  Provence coast; the ships of Massibradi to Cadiz; the galleys to winter in their kingdoms, the six Genoa galleys to
+  come with those of Spain; some action this year is urged; leave to come to Spain granted for when the galleys winter.
+  Brice Dudout's summaries agree.
+- D.164's passes record contemporary interlinear glosses over some cipher words (del estado de Milan, ligas, los
+  rumores, a su defensa, gente, el Marques de Villafranca); they agree with the decode and no word is counted from them.
+- Not done: the images (PARES 12878189 frames 3-6, 24-29) are refused from this session, so no doubt was settled on
+  the image.
+
 ## Remaining gaps
 - D.179, 56 holes (`vandergalien/D179/holes.md`): 24 where the two readers differ on a sign, 15 clerk's slips, 15 signs not settled by the image (ink, tears, a repair flap), 2 other - blocker: open-codes / illegible, scattered; six are one digit from the sheet and could be ruled on the images.
 - D.194: *al* before *todavia*, *embiado* (`L g lo Zi g no`) - blocker: open-codes; scattered.
@@ -228,7 +276,7 @@ Review (round 33): **decoded, not read.**
 - D.170: *prevenir*, *salen*, *guarnicion*, *las*, *juzgar* - blocker: open-codes; ambiguous glyphs (n/m, ç/z).
 - D.215: *ofrece*, written `y 12 49 29` = oprece - blocker: open-codes; a slip in the cipher, not repaired.
 - D.201 (catalogue 5447): the names Uitenholts and Mucc (Musch), *provincias*, *etc*, *despidió*, *todo* - blocker: open-codes; names spelled as written, not identified in the cipher; damaged or clipped groups.
-- D.156, D.164 (catalogue 5440, 5444): decoded, not read (`dudout/d156_d164/`, PR #1689) - blocker: workable; re-transcribe in the `key1635/` labels, decode with the sheet, read by sense.
+- D.156 (catalogue 5440): 52 holes of 600 words; D.164 (5444): 41 of 496 (`d156_d164/`) - blocker: workable; the passes are not checked on the images (PARES 12878189 is refused from this session): rule the pass disagreements, the `g` = e/i places, the hook-vowel places and the labels without a sheet value on frames 3-6 and 24-29.
 - D.212 (lead 4409): not seen - blocker: workable.
 - D.202 (clear copy D.203), D.205, D.208 (clear copy D.209), D.213: letters of the same cipher in Brice Dudout's working files (PREREG-C14, PR #1669 comment), not filed here - blocker: workable; ask for the transcriptions.
 
@@ -239,7 +287,9 @@ Review (round 33): **decoded, not read.**
 - [x] siblings (round 33): D.179 images 7-13 checked on the frames by Craig Vander Galien (1476 of 1532); D.156 and D.164 decoded by Brice Dudout.
 - [x] key-rebuild (round 33): the looped `1c`/`L c` sign is three sheet signs (Ze, le, L + c); no new value.
 - [x] clear-pages (round 33): D.181 is the clear copy of D.179 (compared word by word, not used for the count).
-- [ ] siblings: read D.156 and D.164 in the `key1635/` labels; see D.212; file D.202, D.205, D.208, D.213.
+- [x] siblings (round 37): D.156 and D.164 read from Brice Dudout's blind passes in the `key1635/` labels (548/600, 455/496).
+- [ ] retry: check D.156 and D.164 on the images (PARES frames 3-6, 24-29), above all the `g` = i and `Ze` = ni places.
+- [ ] siblings: see D.212; file D.202, D.205, D.208, D.213.
 - [ ] retry: rule the six one-digit D.179 holes and the 24 reader disagreements on the images.
 - [ ] print: Galende Díaz 1994 not seen here; compare its table with `key1635/`.
 
@@ -247,7 +297,9 @@ Review (round 33): **decoded, not read.**
 - tall `L` vs short `1` (D.179 throughout) - read: n vs r, distinct on the frames; checked: image (here, images 7-10, parts of 11-13; contributor, all of 7-13), decode, transcription; Brackx's single `1` split.
 - D.179 open and disputed signs (14 open, 17 ruled on the image, 4 settled; `vandergalien/D179/doubts.md`) - read: as listed there; checked: image (contributor), decode, transcription (second blind reading of images 11-13); each open sign is a hole.
 - looped `1c`/`L c` (D.179, 39 places; `vandergalien/D179/looped_sign_occurrences.tsv`) - read: Ze (be/ve), le (pe), L + c (no), with pixel boxes; checked: image (contributor), decode, transcription (Brice Dudout's independent transcription separates the same places).
-- D.156, D.164 (all) - read: the contributor's own labels, two blind passes agreeing on 95.9% and 97.1% of tokens; checked: transcription (two passes); not compared with the images here.
+- D.156, D.164 (all) - read: the contributor's own labels, two blind passes agreeing on 95.9% and 97.1% of tokens, rewritten in key1635 labels by `d156_d164/crosswalk.tsv`; checked: decode, transcription (two passes; a word where they differ is a hole); not compared with the images (PARES refused here).
+- `g` where i is needed (D.156 3.15, 3.22, 4.14, 5.2 and others) - read: the sheet's q_i (i) not told from the E-row g (e) by the passes; checked: decode, transcription (both passes agree on g); holes until the image settles them.
+- `P` (D.156 u, D.164 a) - read: nbar in D.156, p in D.164; checked: decode (every place), transcription; not the image.
 - raised T/I over a group (D.179 9.22, 9.26, 9.27, 11.03, 12.25, 13.08, 13.15; D.194 59.03) - read: cancel marks; checked: image (here), decode.
 - `OvalSlash` (D.157 8.04) - read: slashed oval, not the sheet's crossed D; checked: image (contributor), decode, transcription (Opus blind); a hole.
 - raised `I` over 30, 13, 17 (D.157 8.03, 8.06, 8.10) - read: null marks cancelling the group (D.153/154 comparison); checked: image (here, frame 8), decode, transcription.

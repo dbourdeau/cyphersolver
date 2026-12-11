@@ -22,6 +22,8 @@ The exception rules out requiring this particular corner before every instance o
 
 ## Squares, crossed stems and underlined brackets
 
+The [last-line review](LAST-LINE.md) withdraws the v15.19 pairing below because the left edge coincides with a recto cup. The following paragraph records the earlier classification.
+
 On 741v the writer twice draws a small closed square with a detached rising curl, at v10.23 and v15.19. The ink of the facing recto accounts for the apparent tall left side at v10.23 and for the crossed uprights immediately to the right of v15.19. The plain rectangle at r13.28 supplies a comparison. At r13.13 a straight overbar sits above a closed square. That possible third form still lacks a checked second occurrence. At v2.21 the stroke descends from the box itself and the high curl belongs to the preceding sign.
 
 Two tall hooked stems at v1.2 and v4.1 share a short horizontal stroke through the lower stem. It is visible on the verso at both positions. At v4.1 a displaced bar is also visible on the registered reverse. The short bar distinguishes the pair from the ordinary looped stem at v3.13. Its position is part of the drawn base in the sign table.

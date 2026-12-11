@@ -84,7 +84,7 @@
   "conditions": {
     "prior_solution": {
       "exists": "in archive",
-      "where": "Contemporary interlinear decipherment on De la Gardie's despatch of 14 March 1632 in the same volume (R0000783 images 195R-197L), which repeats the text and cipher of this letter of 26 March word for word; R4's word is written there in clear (Dynkirkarne).",
+      "where": "Contemporary interlinear decipherment on De la Gardie's despatch of 14 March 1632 in the same volume (R0000783 images 195R-197L), which repeats the text and cipher of this letter of 26 March word for word; R4's word is written there in clear (Dynkirkarne). Andrew Beling reported this parallel in issue #1420 on 7 Dec 2026, the day before PR #1489; whether the PR used the issue is not recorded.",
       "found": "during attempt",
       "used": true
     },
@@ -177,6 +177,14 @@
         "note": "full-page transcription of 197R-199L, German-alphabetical nomenclator recovery from sibling glosses, deterministic decode, Swedish reading and English translation",
         "date": "2026-12-08",
         "source": "https://github.com/minimumnz",
+        "published": false
+      },
+      {
+        "who": "ajbeling",
+        "role": "identification",
+        "note": "first reported, with AI agents, that the cipher runs of the 26 March letter recur with a contemporary interlinear gloss in the despatch of 14 March 1632 (image 196), with the Dunkirkers in clear, Naboer on image 197 and the two recruiting sequences in reversed order (issue #1420, 7 Dec 2026, a day before PR #1489)",
+        "date": "2026-12-07",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/1420",
         "published": false
       }
     ],

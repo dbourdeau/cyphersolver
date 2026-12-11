@@ -265,6 +265,16 @@
    "kind": "verification",
    "what": "Round 31: measured against the read bar from the filed readings: 113R G01-G20 145 of 161 words (0.90); 114L System 2 decode 70 sure of 128 words (0.547); 113R G21-G33 and L19-L33 (301 numbers, not transcribed) not counted. No document at 0.95; open items workable. No escalation step closed.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Held-out test of the contributor's System 2 table on 113R L19-L33, recorded from open PR #1432 (Brice Dudout, opened 7 Dec 2026, not merged) and the maintainer's replay comment on it (7 Dec 2026); nothing from the PR is in this folder. His transcription of 113R L19-L33 (301 numbers, two blind passes and an arbiter, frozen 14 Nov 2026, SHA-256 published in protocol/PREREG-CODE246-ADDENDUM-1.md) decoded once with System 2 unchanged against the clear of those lines in the period gloss (G10 word 4 to G19 word 3, 71 words, 318 letters, bounds fixed 27 Nov from the training alignments): char score 0.748; best of 200 shuffled controls 0.289 (mean 0.156, z 12.19, none at or above). Not validated at the preregistered 0.85 bar; a clear signal over the controls (prognosis before the run 0.55-0.80). The maintainer's replay reproduced the figure and the freeze order; the PR is held because a rebase merge would rewrite the freeze commit (tools/holdout/check.py needs a second proof of order). His word reading of these lines (71 words: 32 sure, 32 probable, 2 restored, 5 unresolved; 0.451) and his proposed gloss corrections in G16-G18 are reported in the PR only and not adopted here. No change of class or read share.",
+   "result": "partial"
   }
  ],
  "outcome": {

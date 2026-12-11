@@ -131,6 +131,15 @@
    "kind": "control",
    "what": "Project re-check on the refreshed files: key.tsv applied to transcription.txt reproduces decryption.txt on all 31 cipher lines; a lexicon test (about 85 Spanish words) covers 0.635 of the 1,114 letters against at most 0.300 for 300 keys with shuffled output letters (VERIFICATION.md).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Audit note of issue #1444 (research/audit_frostbyrne_2026-12-07): the doubling sign s has no single key value. Checked: key.tsv, decryption.txt and contributor_notes.md agree that s is one sign for ss, ll, rr and ñ, the consonant supplied by the word. Its 13 uses against reading.md: 10 admit one consonant only; 2 admit ss or ll and the syntax chooses (p1.15 dessa, p1.25 della); 1 is the doubtful [?allí] (p1.10), already marked. Explained in NOTES, key.tsv header, doubtful_places.md and the page; no count changes.",
+   "result": "worked"
   }
  ],
  "outcome": {

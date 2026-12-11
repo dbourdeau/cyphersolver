@@ -137,6 +137,28 @@
    "kind": "access",
    "what": "Round 31: K 85 (A0073488) thumbnails 00050-00110 and 00073-00075 at 1400 px opened. The folder 'Elisabet af Böhmen' (00073-00078) holds a second letter of Elizabeth on 00074-00075, 'Madame ma chere Seur', de la Haye 25 April, mostly clear, same news (the surrender of Schenkenschans), with bare codes 118, 116, 113 ('c'est 118 de 116 qui va a 113 qui me le dit'). Not transcribed.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "transcription",
+   "what": "N25: the sibling letter of the same day on K 85 images 00074 and 00075 left (Elizabeth to 'Madame ma chere Seur', The Hague, 25 April) transcribed from the IIIF images at 2400 px by an AI session: 56 lines, filed as sibling_00074-00075.txt, with uncertain words marked. Its only cipher is three bare nomenclator numbers on 00074 L14-L15: 'c'est 118 de 116 qui va a 113 qui me le dit'. No glued figure strings.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "crib",
+   "what": "N25: the sibling used as context for cribs. It identifies its addressee: 'ie suis en peine pour vous ma chere Seur, car on me mande que vous ne vous portez les mieux' answers the letter to the mother's 'ie suis extremement en peine pour la chere Seur Madame l'Electrice que vos me mandés ne ce porter des mieus' (00076R L23-L25), so 'ma chere Seur' is the Electress named there (by the matching health remark; her identity as Elizabeth Charlotte, Electress of Brandenburg, is inferred from the family, not checked). The same news is told in clear (Arundel's letters, Schenkenschans surrendered the Wednesday before, the Cleves garrison of about 4,000 asking a passport to Gelderland) and the accusation that she does not want her children restored except by force is reported by '118 de 116 qui va a 113'. These give persons and settings but no plaintext for any cipher block of the main letter: 116 recurs there (00076R L11, alone; inside glued strings on 00076R L16, 00077L L02, 00077R L05), but no role for it follows. No group read.",
+   "technique": [
+    "crib testing",
+    "contextual inference"
+   ],
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "N25: the transcription of 00076R, 00077L and 00077R (contributor_kvant/D) compared with the full-resolution images line by line, cipher blocks digit by digit, by an AI session. The clear French agrees in substance. Digit doubts (his reading -> the image as seen here): 076_R L09 102669? -> 102663; L10 321019 -> 321014; L11 116? -> 116 (clear); L16 1922? -> 1927; L18 130½ -> 13½ (the 0 not seen) and 1553554355?10 -> 155355435610; 077_L L06 the superscript over 25λ210 reads 'tons' rather than his [dans]; P09 2925x*32551949 -> ...1849?; 077_R L04 113160? -> 113166. The contributor's file is kept as filed; the doubts are listed in NOTES.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -168,12 +190,16 @@
     "blocker": "no-key-material"
    },
    {
-    "item": "The sibling letter of the same day on 00074-00075 (to 'ma chere Seur', codes 118, 116, 113) not transcribed or used for cribs; other volumes of the Swedish queens' archive not searched",
+    "item": "other volumes of the Swedish queens' archive (and Elizabeth's letters elsewhere in Riksarkivet) not searched for further letters in this nomenclator",
     "blocker": "not-attempted"
    },
    {
     "item": "prior art (editions of her correspondence, DECODE, Tomokiyo, Lasry)",
     "blocker": "not-attempted"
+   },
+   {
+    "item": "digit doubts in the cipher blocks between the contributor's transcription and the image (NOTES, Transcription doubts)",
+    "blocker": "needs-physical-access"
    }
   ],
   "texts": [],
