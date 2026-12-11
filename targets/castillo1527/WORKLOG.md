@@ -319,3 +319,7 @@ in the disputed context but favor s at every accepted sign 24 witness.
 Tried all 16 single-sign omissions against the extended capacity list
 on each face. Only position 191 yields exact expressions, all fifteen
 toneladas with que retained. With que withheld, vinte readings also fit.
+
+Kept each of the three que witnesses separately and optimized the numeral
+for each candidate unit. Either omission state gives toneladas a three-edit
+margin over toneles, even when all three que witnesses are withheld.

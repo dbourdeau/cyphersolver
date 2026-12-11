@@ -8767,3 +8767,40 @@ for face in ("179r", "179v"):
             if hits:
                 print(face, hide_que, omitted, sorted(hits))
 ~~~
+
+### The three que witnesses and the choice of shipping unit
+
+Keep just one accepted *que* at a time, with all other
+outside training words retained. The witnesses at positions
+123, 336 and 438 each restore the same mask,
+`q?in?ae?oneladas`. Each alone selects the fifteen spellings
+among the exact matches after omitting 191.
+
+For each shipping unit, minimize edit cost over the extended
+quantity inventory, allowing the numeral to differ between
+units. Keeping any one *que*, or withholding all three,
+gives the same unit costs.
+
+| Treatment of 191 | toneladas | toneles | toneles machos |
+| --- | ---: | ---: | ---: |
+| Retained | 1 | 4 | 7 |
+| Omitted | 0 | 3 | 6 |
+
+The preference for *toneladas* thus survives the loss of
+all three **q** witnesses even when each competing unit can
+choose its own number. The first letter of the unit itself
+still lacks an accepted key witness outside the target passage.
+
+Use the preceding recipe with the faces pooled. Replace its
+`que` filter with `normalize(w["reading"]) != "que" or
+int(w["first"]) == keep`, for `keep` equal to `None`, 123,
+336 and 438. For each mask, both with 191 and without it,
+and each `unit` in `UNITS`, compute
+
+~~~python
+suffix = letters(unit)
+forms = {n for _, n in phrases(len(trial) + 7 - len(suffix))}
+print(unit, min(distance(trial, n + suffix) for n in forms))
+~~~
+
+Any longer phrase costs more than seven edits by length alone.
