@@ -307,3 +307,7 @@ Traced the three full-clause date ties to the manuscript sign positions
 used by the training words. Each tie requires losing both word types.
 The recto supplies separate witnesses for the decisive **i**, **n**
 and **a**. See the date witness table in NOTES.md.
+
+Withheld all standalone conjunctions and checked the six accepted
+examples against other read words on the opposite face. All six recover
+e. This supplies a spelling comparison for provisional E aribados.

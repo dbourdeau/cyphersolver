@@ -8623,3 +8623,40 @@ To reproduce, run the preceding full-clause comparison with each
 pair and then each of its component word types withheld. Use
 `normalize` on the printed word types, including *provincia*
 (`prouincia` in the normalized comparison).
+
+### Castillo's conjunction elsewhere on the same folio
+
+With all six accepted standalone *e* tokens withheld, other
+accepted words still supply **e** for all six sign families.
+Each conjunction is recoverable from the opposite face alone.
+
+| Position | Reviewed sign | Recto witnesses | Verso witnesses |
+| --- | --- | ---: | ---: |
+| r.10.11 | `hash` | 12 | 8 |
+| r.13.2 | `roundT` | 4 | 2 |
+| r.15.13 | `kinkTwo` | 2 | 3 |
+| v.8.5 | `8bar` | 5 | 0 |
+| v.8.13 | `ff` | 9 | 11 |
+| v.12.2 | `oHash` | 6 | 2 |
+
+These include coordination between nouns, coordination between
+clauses and *E sabiendo* at the start of a new clause. This
+gives a same-letter spelling control for *E aribados* at
+r.17.4. The sign there occurs once, so its reading remains
+provisional.
+
+~~~python
+from capacity_check import pattern_at, sign_evidence
+from replay import rows
+
+groups = [s for r in rows("decipherment.tsv") for s in r["reviewed_groups"].split()]
+words = list(rows("word_alignment.tsv"))
+for face in ("179r", "179v"):
+    witnesses = [w for w in words if w["reading"] != "e"
+                 and w["from"].startswith(face) and w["to"].startswith(face)]
+    evidence = sign_evidence(groups, witnesses)
+    for w in words:
+        if w["reading"] == "e":
+            i = int(w["first"])
+            print(face, w["from"], groups[i - 1], pattern_at(groups, evidence, i, i))
+~~~
