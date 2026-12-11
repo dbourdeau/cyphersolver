@@ -543,3 +543,15 @@ shows the same pair. Compare the clear terminal T shape
 with the single-point M earlier in the word. The initial
 and medial t and s points remain less distinct, so the
 complete spelling is still provisional.
+
+The earlier corners differ in how much their interiors
+survive. The first cell at frame 4 x=1810–1822,
+y=1144–1156 has a short dark trace under the cap.
+The overlap covers it on frame 3. The fourth cell at
+frame 4 x=1843–1853, y=1147–1160 and frame 3
+x=1841–1850, y=1136–1148 also has some interior ink.
+Neither comparison resolves two separate points as clearly
+as the final t does. The fifth cell immediately to its
+right provides the bare a control. The shape sequence and
+the nearby *zu gebürlicher zeit* and *eroffenen* continue
+to favor *testament* in context.
