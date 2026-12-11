@@ -226,6 +226,15 @@
    "kind": "verification",
    "what": "Round 37 (N15 and N14 glosses): reading/count_glosses.py files the glosses as the reading by words: Wenström's glossed pages 00015-00016 and 00019 (= 00018; spelling differences only) from Kvant's files 620 words, the gloss of 00013 right 67 words, the clear text between the struck rows of 00024 left and 00027 left (transcribed here, reading/struck_passages_clear_text.txt) 175 words: 862 gloss words, all read. Wulf's unglossed rows in R0003632 decoded with the frozen key after the freeze (reading/other_passages_3632_decode.txt; e.g. 00024 right R1 ... MED FRED S PRE SE N TE R NE), not yet built into words.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Held-out test H1 measured once with tools/holdout/measure.py after the freeze reached main (PR #1800): extended key (key_v1.tsv) on Wenström R0003633 00013 right, rows 1-9 (202 groups), metric char against the gloss: score 0.6562, controls best 0.3073, mean 0.2005, z 10.17, 0/200 at or above, coverage 0.901. Manifest 72c84718...0646. Verdict NOT VALIDATED (under the 0.70 threshold; margin 0.35 over the best control).",
+   "result": "failed"
   }
  ],
  "outcome": {
