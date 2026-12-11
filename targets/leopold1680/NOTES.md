@@ -511,3 +511,63 @@ for same_line in (True, False):
                         matches.append((x[0][:2], y[0][:2], a, b, d))
     print(same_line, matches)
 ~~~
+
+### Does 52 behave like a silent group elsewhere?
+
+Remove all instances of each certain numeral in turn,
+leaving the doubtful groups as barriers to exact
+matching. Among the **81** candidate numerals, only
+**52** creates an exact repeat of four or more groups.
+Its longest result is the five-group match already
+identified on line 18. This holds with physical
+line boundaries and with those boundaries joined.
+
+To check whether the result generalizes, keep the
+discovery instance at line 18, group 4, and remove
+the other five occurrences of **52**. The five new
+adjacencies are `87 36`, `100 36`, `50 42`,
+`123 95` and `66 13`. Each occurs only once in the
+resulting stream, and no new exact repeat of three
+or more groups appears. The two occurrences with
+visible stroke transcriptions, line 2 group 3 and
+line 5 group 12, are both crossed. The available
+crop gives no stroke reading for the line 18 case.
+The only repetition evidence for omitting **52**
+therefore comes from the case that suggested it.
+Its function remains open.
+
+Replay from the target directory.
+
+~~~python
+from collections import Counter
+from itertools import groupby
+from check_candidates import read_groups, read_strokes
+
+rows = read_groups()
+values = sorted({row[2] for row in rows if not row[3]})
+
+def counts(lines, size):
+    return Counter(
+        tuple(row[2] for row in window)
+        for line in lines
+        for i in range(len(line) - size + 1)
+        for window in (line[i:i+size],)
+        if not any(row[3] for row in window)
+    )
+
+physical = [list(g) for _, g in groupby(rows, lambda row: row[0])]
+for lines in (physical, [rows]):
+    for value in values:
+        reduced = [[row for row in line if row[2] != value or row[3]] for line in lines]
+        repeats = {window: n for window, n in counts(reduced, 4).items() if n > 1}
+        if repeats:
+            print(value, repeats, {w: n for w, n in counts(reduced, 5).items() if n > 1})
+    held_out = [[row for row in line if row[2] != 52 or row[3] or row[:2] == (18, 4)]
+                for line in lines]
+    print(counts(held_out, 2) - counts(lines, 2))
+    print({w: n for w, n in counts(held_out, 3).items() if n > 1})
+
+marks = read_strokes()
+print([(line, col, marks[line][col-1]) for line, col, value, doubtful in rows
+       if value == 52 and not doubtful and line in marks])
+~~~
