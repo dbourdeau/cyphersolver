@@ -1,0 +1,1 @@
+I understand you have the ordinance concerning the occupied territory and my written opinion on it. May we proceed as I proposed? Lieutenant General Kawakami has asked me to obtain your views. Please reply.
