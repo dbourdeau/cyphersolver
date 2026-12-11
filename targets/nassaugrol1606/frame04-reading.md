@@ -874,7 +874,15 @@ dotted bracket in *Grol* (x=1661–1674, y=1335–1353).
 The h bracket beside it has a clearer interior. The
 later r candidate (x=1688–1699, y=1086–1100) has less
 separation between the interior ink and the foot.
-The replay records one point only for the first r. The passage adds a possible reference
+The replay records one point only for the first r.
+The opening bracket (frame 4 x=1609–1621,
+y=1082–1096) has a dark mark close to the left
+stem and a much fainter patch toward the open
+side. Compare the single compact point in the
+bracket before *ichen* (x=1300–1333, y=879–905).
+The second patch is too faint to distinguish
+reliably from the background. The proposal v
+still depends on interpreting it as a second point. The passage adds a possible reference
 to hindrance, with the subject and object still open.
 
 The line with *verhinderen* also has a five-cell group
