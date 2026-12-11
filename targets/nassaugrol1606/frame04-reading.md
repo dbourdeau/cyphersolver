@@ -588,8 +588,13 @@ supply a second reading of those points. The resulting
 One contextual expansion of those initials is *S. F. L.*,
 *Seiner Fürstlichen Liebden*, in *auß S. F. L. andtwort*.
 The open-top cell allows f without a point, and the last
-cell allows l with one point. The latter dot is uncertain,
-so the candidate remains outside the strict replay. The
+cell allows l with one point. In the native crop
+(x=1689–1742, y=882–913), there is a dark patch low inside
+the open-top cell, close to its basal stroke. A separate
+point would give p. The last bracket's interior is
+lighter and shows no isolated point comparable to the
+one in the first corner for s. Both counts are uncertain,
+so *S. F. L.* remains outside the strict replay. The
 clear *E. L. L.* earlier in the same sentence establishes
 the use of an abbreviated address. The contemporary
 Augsburg text also uses *seiner Liebd.* in a reference
