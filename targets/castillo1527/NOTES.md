@@ -2595,3 +2595,50 @@ for width in (1, 2, 3):
             fits[phrase] += 1
     print(width, pattern, fits)
 ~~~
+
+### Regional sequences at the freight word boundary
+
+With 142–158 and 179–204 held out, positions 145–155
+give `?le??e?asta`. Omitting the disputed mark at 148
+gives `?le?e?asta`. Searching the same corrected regional
+corpus for one to three consecutive words yields no exact
+match to either mask. Within one edit, the full mask
+admits *llevan hasta* and *llegó hasta*. The shorter
+mask admits only *llegó hasta*. The sources use those
+phrases as verbs of movement. Castillo's preceding
+accepted words are *traer por*, which favor the noun
+construction in this context. The local false matches
+show what the letter mask allows before syntax is applied.
+[Colón, Somoza I, PDF p. 18](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo01.pdf#page=18)
+· [Report concerning Balboa, PDF p. 62](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo01.pdf#page=62)
+
+Adding the documented freight spellings as explicit
+controls gives a zero-edit fit for *flete hasta* only
+when the mark is omitted, and for *fleyte hasta* and
+*fleytes asta* only when it is retained. The shorter
+mask does not settle the word boundary because
+`flete hasta` and `fletes asta` both fit, differing only
+at the unresolved boundary sign, where they require
+**h** and **s** respectively. The contextual evidence for the
+singular remains as described above.
+
+Replay using the corrected corpus from the previous section.
+
+~~~python
+for mask in (freight, freight[:3] + freight[4:]):
+    print(mask)
+    for width in (1, 2, 3):
+        fits = set()
+        for i in range(len(tokens) - width + 1):
+            phrase = tuple(tokens[i:i + width])
+            joined = "".join(phrase)
+            if abs(len(joined) - len(mask)) <= 1:
+                edits = distance(mask, joined)
+                if edits <= 1:
+                    fits.add((edits, phrase))
+        print(width, sorted(fits))
+~~~
+
+Here `freight` comes from `pattern_at(groups, sign_evidence(groups, words), 145, 155)`
+using words outside 142–158 and 179–204. Use the token preparation from
+the preceding comparison.

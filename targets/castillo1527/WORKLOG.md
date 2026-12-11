@@ -102,3 +102,4 @@
 - 2026-12-12 — Queried the Léxico hispanoamericano corpus for the 1944 edition. All three citations are on p. 108, so it supplies no passage for the memorial. Checked a separately transcribed charter to distinguish a per-ton freight rate from a contracted cargo quantity.
 - 2026-12-12 — Compared the landing span with short and expanded period date formulas and two ordinal controls. Only en cinco de março fits without an edit among these expressions.
 - 2026-12-12 — Allowed the word break after unos to vary in the regional corpus search. The only observed sequence within two edits is unos pueblos, attested twice, including in Gil González’s 1524 report.
+- 2026-12-12 — Allowed one to three words in the regional freight comparison. The only near corpus matches are movement verbs. With attested freight spellings supplied separately, the cipher still permits either treatment of the blot.
