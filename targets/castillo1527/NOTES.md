@@ -1348,3 +1348,37 @@ for witnesses in (
     print(pattern, counts)
     print([distance(pattern, f"un{word}de") for word in ("barco", "nauio", "batel")])
 ~~~
+
+The sign inventory gives a further check on the apparent
+*e/c* conflict. Among equal-length word alignments, the
+only replacements of working *e* by editorial *c* are
+*bareo* at 182, *niearagua* at 419 and *eomo* at 525.
+The last two share `kinkTwo`, with six accepted *e*
+occurrences. The first uses `oHash`, with nine accepted
+*e* occurrences. It is the only proposed *c* for
+`oHash`. Assigning one global value of *c* to either
+class would therefore alter accepted words.
+
+An independent reader compared the disputed `oHash`
+on r.11.2 with the conjunction *e* at v.12.2 using only
+the images. Both have a low loop on the left and a bar
+crossing an upright to its right. The loop is wider in
+the conjunction and the bar flatter. Compare publisher
+image boxes (105,373)–(164,407) on the recto and
+(34,272)–(107,309) on the verso. The comparison supports
+retaining the shared graphic class.
+[Recto](https://journals.openedition.org/caravelle/docannexe/image/672/img-1.png) · [Verso](https://journals.openedition.org/caravelle/docannexe/image/672/img-2.png)
+
+From the target directory, using the earlier variables
+`groups` and `words`:
+
+~~~python
+from capacity_check import normalize
+
+for word in words:
+    literal, edited = (normalize(word[k]) for k in ("working_decode", "reading"))
+    if len(literal) == len(edited):
+        for i, pair in enumerate(zip(literal, edited), int(word["first"])):
+            if pair == ("e", "c"):
+                print(i, groups[i - 1], word["working_decode"], word["reading"])
+~~~
