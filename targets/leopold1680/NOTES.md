@@ -218,3 +218,24 @@ is a word, a recurrent sequence of syllables or a different
 cipher function.
 [Balbases cipher](../balbases1677/NOTES.md)
 · [Charles XI full power](../charles1677/NOTES.md)
+
+### What the six-repeat pairs encode in Balbases
+
+The replay now lists the three exact pairs that reach six
+occurrences in at least one Balbases window, along with their
+key values and contexts. The contemporary margins of R995
+and R987 give checks on how the same cipher groups combine.
+
+| Balbases pair | Reconstructed values | Context checked against a margin |
+| --- | --- | --- |
+| 58 28 | *lo* + *s* | In R995, groups 37–38 finish *recelos*, and groups 50–51 form the whole word *los* before *Duques*. |
+| 28 46 | *s* + *de* | In R995, groups 284–285 cross the word boundary in *Embaxres del*. The next cipher group supplies the *l* of *del*. |
+| 13 8 | blank entry + *l* | In R987, groups 345–346 occur between *novedad* and *haver*. The contemporary margin has *el haver* and the preceding alignment does not by itself tell us how to interpret the blank entry. |
+
+A pair as frequent as Leopold's **62 39** can thus occur
+inside a word, stand as a word, or cross a word boundary.
+Even occurrences of the same pair can differ in segmentation,
+as R995 shows. A Prague reading that requires a word break
+at every instance of **62 39** would need independent support.
+[Balbases R995 margin](../balbases1677/read/R995.txt)
+· [Balbases R987 margin](../balbases1677/read/R987.txt)

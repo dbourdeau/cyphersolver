@@ -1,5 +1,6 @@
 """Compare 250-group samples without assigning any plaintext to Leopold's numbers."""
 import csv
+import json
 from collections import Counter, defaultdict
 from pathlib import Path
 from statistics import median
@@ -45,18 +46,37 @@ def summarize(name, documents):
           f"in {sum(count > 0 for count in hits)} documents or passages")
 
 
+def balbases_examples(documents):
+    key_path = HERE.parent / "balbases1677" / "key.json"
+    key = json.loads(key_path.read_text())
+    for name, groups in documents.items():
+        repeated = set()
+        for start in range(len(groups) - SIZE + 1):
+            window = groups[start:start + SIZE]
+            counts = Counter(zip(window, window[1:]))
+            repeated.update(pair for pair, count in counts.items()
+                            if count >= 6 and all("?" not in group for group in pair))
+        for pair in sorted(repeated):
+            print(name, " ".join(pair), [key.get(group) for group in pair])
+            for i, adjacent in enumerate(zip(groups, groups[1:])):
+                if adjacent == pair:
+                    context = groups[max(0, i - 4):i + 7]
+                    print(f"  {i + 1}: {' '.join(key.get(group, f'[{group}]') or '·' for group in context)}")
+
+
 def main():
     source = HERE / "transcription.txt"
     leopold = [group for line in source.read_text().splitlines() if line[:1].isdigit()
                for group in line.partition(":")[2].split()]
     print("Leopold (distinct certain, certain positions, max pair, max triple):", signature(leopold))
 
-    balbases = [
-        [group for line in path.read_text().splitlines() if line.startswith("C:")
+    balbases = {
+        path.stem: [group for line in path.read_text().splitlines() if line.startswith("C:")
          for group in line[2:].split()]
         for path in sorted((HERE.parent / "balbases1677" / "tx").glob("R*.txt"))
-    ]
-    summarize("Balbases", balbases)
+    }
+    summarize("Balbases", list(balbases.values()))
+    balbases_examples(balbases)
 
     passages = defaultdict(list)
     charles = HERE.parent / "charles1677" / "transcription_charles1677.tsv"
