@@ -5846,3 +5846,21 @@ for prefix in ("un barco de", "un cargo de", "un barco es de porte de",
         phrase = normalize("".join((prefix + " " + number + " toneladas").split()))
         print(prefix, number, distance(mask, phrase), distance(mask[:14] + mask[15:], phrase))
 ~~~
+
+### Where Castillo opposed Salcedo's march
+
+Herrera's chronicle places Castillo's advice that Salcedo
+stay in Honduras before narrating Salcedo's departure
+toward Ulancho. Castillo's own memorial gives a more
+specific location and sequence. He says the officials
+found Salcedo already gone when they reached Honduras,
+then caught up with him in the Valle de Ulancho. It was
+there that the treasurer and factor argued for returning
+to Honduras. Cereceda's defence independently puts their
+arrival at the port before their encounter with Salcedo
+in Ulancho. Herrera's narrative order therefore provides
+no additional bound on the landing date. The 20 March
+appearance at Trujillo remains the documentary upper bound.
+[Herrera, Década IV, book I, ch. VII, PDF pp. 16–17](https://libros.uchile.cl/files/presses/1/monographs/84/submission/proof/files/assets/common/downloads/FI38P_0164.pdf#page=16)
+· [Castillo's memorial, ff. 191–191v](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2068.pdf#page=1)
+· [Cereceda's defence, PDF pp. 123–124](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=123)
