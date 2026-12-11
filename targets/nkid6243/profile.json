@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "target": "nkid6243",
+  "title": "Identify the published Daily Herald passage in Chicherin’s telegram 279 (6243)",
+  "documents": [
+    {
+      "id": "6243",
+      "read": "read in part",
+      "shelfmark": "CAW-WBH, Division II NDWP, I.301.8.653 part 2, PDF pp. 28–29, no. 279, indicator ROSSIA 7805",
+      "date": "13 February 1920 (received 14 February)",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "language": "Russian",
+      "route": "Chicherin to Litvinov in Copenhagen",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "partial": true,
+        "source": "English version of the financing passage in The Press, 23 August 1920, p. 7. The press and intercept dates differ."
+      },
+      "length": {
+        "tokens": 805,
+        "unit": "letters",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=28"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "The operator wrote transliterated Russian in a rectangle and transmitted its columns in a permuted order.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 23,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "not applicable"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "partial",
+      "used": true,
+      "found": "after reading",
+      "where": "The Press, 23 August 1920, p. 7, fourth message. English version of three clauses only."
+    },
+    "inputs": [
+      "images",
+      "transcription"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "AI tools worked under Craig Vander Galien’s direction. Responsibility for this submission rests with him.",
+    "models": [
+      "OpenAI Codex",
+      "Google Gemini"
+    ],
+    "first_date": "2026-12-10",
+    "last_date": "2026-12-11"
+  },
+  "solution": [
+    {
+      "kind": "statistics",
+      "what": "Fitted the column order using Russian character sequences and selected width 23.",
+      "result": "worked"
+    },
+    {
+      "kind": "verification",
+      "what": "Re-encrypted all 805 grid positions and compared an independently transcribed sample.",
+      "result": "worked"
+    },
+    {
+      "kind": "literature search",
+      "what": "Identified three clauses on financing in a contemporary English report, with a conflicting dispatch date.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "method": "read from existing decipherment",
+    "method_basis": "The contemporary English account supplies the three financing clauses. The Russian reading was obtained independently, before the publication was located. Identity of the transmissions remains unresolved.",
+    "first_break": false,
+    "key": "recovered",
+    "key_file": "key.json",
+    "verification": [
+      "key confirms",
+      "historical consistency",
+      "matched control"
+    ],
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "provenance": "contributed",
+    "parts": [
+      {
+        "label": "English version of the Daily Herald financing passage",
+        "method": "read from existing decipherment",
+        "extent": "partial",
+        "basis": "Three corresponding clauses in the Admiralty-derived press account with a different February date."
+      },
+      {
+        "label": "Russian text from the Polish intercept",
+        "method": "key recovered from ciphertext-only",
+        "extent": "partial",
+        "basis": "Independent rectangular columnar transposition fit. Masked slots and reception errors remain."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "6243",
+        "state": "read in part",
+        "language": "ru",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "russian.md",
+        "translation": "english.md",
+        "summary": "Chicherin discusses Lansbury’s visit, the possible purchase of Swedish newsprint for the Daily Herald and a message from the Danish vice-consul in Krasnoyarsk.",
+        "reading_review": {
+          "grade": "B",
+          "by": "OpenAI Codex (edition comparison)",
+          "reader_kind": "model",
+          "independent": false,
+          "date": "2026-12-11",
+          "note": "Checked the marked Russian and English against the grid and the three printed financing clauses. Gemini independently transcribed a 27-group sample and reviewed the translation. The dispatch dates differ."
+        }
+      }
+    ],
+    "credits": [
+      {
+        "who": "british-admiralty-1920",
+        "role": "prior solution",
+        "source": "https://paperspast.natlib.govt.nz/newspapers/CHP19200823.2.51",
+        "covers": "English financing excerpt",
+        "note": "The newspaper attributes the circulation of the decoded telegrams to the Admiralty."
+      },
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "note": "Identified the corresponding clauses and reconstructed the Russian columnar order.",
+        "covers": "independent partial Russian reading of CAW 6243"
+      }
+    ]
+  }
+}
