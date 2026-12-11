@@ -245,7 +245,7 @@
     },
     {
       "id": "santa-cruz-c51-d156",
-      "read": "not read",
+      "read": "read in part",
       "shelfmark": "AHNOB, SANTA CRUZ,C.51,D.156 (PARES 12878189, frames 3-6; address 7)",
       "date": "11 July 1635",
       "year": 1635,
@@ -270,12 +270,12 @@
         "by": "llm from images",
         "source": "PARES images (Brice Dudout, PR #1689)",
         "image_quality": "good",
-        "notes": "Two blind passes by Claude Opus agents in the contributor's own sign labels (not those of key1635/); token count includes clear passages and line labels (measured 10 Dec 2026). Not compared with the images here."
+        "notes": "Two blind passes by Claude Opus agents in the contributor's own sign labels (not those of key1635/); token count includes clear passages and line labels (measured 10 Dec 2026). Not compared with the images here. Rewritten in the key1635/ labels through d156_d164/crosswalk.tsv (round 37, 10 Dec 2026): 1529 tokens in pass 1 (measured, clear passages as one token each)."
       }
     },
     {
       "id": "santa-cruz-c51-d164",
-      "read": "not read",
+      "read": "read in part",
       "shelfmark": "AHNOB, SANTA CRUZ,C.51,D.164 (PARES 12878189, frames 24-29; address 30)",
       "date": "14 August 1635",
       "year": 1635,
@@ -300,7 +300,7 @@
         "by": "llm from images",
         "source": "PARES images (Brice Dudout, PR #1689)",
         "image_quality": "good",
-        "notes": "Two blind passes by Claude Opus agents in the contributor's own sign labels (not those of key1635/); token count includes clear passages and line labels (measured 10 Dec 2026). Not compared with the images here."
+        "notes": "Two blind passes by Claude Opus agents in the contributor's own sign labels (not those of key1635/); token count includes clear passages and line labels (measured 10 Dec 2026). Not compared with the images here. Rewritten in the key1635/ labels through d156_d164/crosswalk.tsv (round 37, 10 Dec 2026): 1675 tokens in pass 1 (measured, clear passages as one token each)."
       }
     }
   ],
@@ -489,6 +489,42 @@
       ],
       "what": "Maintainer review (round 33): D.179 recounted with d179/tools/count.py (1476/1532, matches); every counted word in word_alignment.tsv equals its mechanical decode; an independent replay from key1635/sheet_extensions.tsv and the sibling key.json files rebuilds 1437 of 1476 counted words directly, the other 39 being sheet operator forms (final-vowel wedges, number and doubling marks, multiword codes); SHA256SUMS verified.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "transcription",
+      "technique": [
+        "manual reconstruction"
+      ],
+      "what": "Round 37: crosswalk from the sign labels of Brice Dudout's four blind passes (D.156, D.164; PR #1689) to the key1635/ labels (d156_d164/crosswalk.tsv): 437 of his projected labels already are key1635 labels; the others set from the pass headers' shape descriptions (R = hook Z, C = reversed c o, I/T/& = Nulas, Obar/O/Dbar = crossed oval D, § = Uhook, q = q_i), and four by the sense at every place (mi = ni = di; P = nbar u in D.156 but p a in D.164; E = Fcurve f; m2 = mb b). The marks follow OPERATORS.md; a raised & cancels like a raised T or I; the passes' looped 8 over a group in D.164 is the Duplices loop.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "hypothesis",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Round 37: Brice Dudout's projection value P = a (learned on D.179) tested on D.156: it gives no sense at any of its 11 places (anade, ae la franca); u gives Una de las cosas, uerisimil, Uellafranca. Kept a for D.164, where it reads.",
+      "result": "ruled out"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "solver",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Round 37: d156_d164/tools/decode.py applies the sheet (key1635/sheet_extensions.tsv and nomenclator.tsv, values as given) to both passes of each letter: D156_decryption_p1/p2.txt, D164_decryption_p1/p2.txt; tools/sbs.py aligns the passes group by group (35 and 27 lines with a difference).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "reading",
+      "technique": [
+        "contextual inference"
+      ],
+      "what": "Round 37: D.156 and D.164 read by sense from the two decodes, holes bracketed (a word is read only when both passes' decodes spell it, except where pass 2 merged the m and mb forms); counted with d179/tools/count.py: D.156 548 read of 600 total cipher words (0.913), D.164 455 read of 496 (0.917). English translation in d156_d164/translation_en.md. Not compared with the images (PARES refused here).",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -500,10 +536,10 @@
       "transcription",
       "key extended or corrected"
     ],
-    "fraction_read": 0.967,
+    "fraction_read": 0.951,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "Recounted here 10 Dec 2026 (round 33): five letters of issues #1603-#1607 635/650 words (words.tsv); D.194 69/71 (d194/reading_es.md); D.179 1476/1532 (vandergalien/D179/reading_es.md, PR #1669, counted with d179/tools/count.py; was 1384/1530 in d179/); D.201 151/157 (vandergalien/5447/words.tsv). Total 2331/2410. D.156 and D.164 (PR #1689) are decoded, not read, and are not counted.",
+    "fraction_read_source": "Recounted here 10 Dec 2026 (round 37): five letters of issues #1603-#1607 635/650 words (words.tsv); D.194 69/71 (d194/reading_es.md); D.179 1476/1532 (vandergalien/D179/reading_es.md, counted with d179/tools/count.py); D.201 151/157 (vandergalien/5447/words.tsv); D.156 548/600 and D.164 455/496 (d156_d164/*_reading_es.md, read here from Brice Dudout's two blind passes, count.py). Total 3334/3506. Before round 37: 2331/2410, without D.156 and D.164.",
     "verification": [
       "key confirms",
       "contemporary decipherment",
@@ -535,7 +571,7 @@
       {
         "who": "dudout",
         "role": "transcription",
-        "note": "D.156 and D.164 transcribed twice blind and decoded with the sheet projected onto his own sign labels (PR #1689); independent confirmation of the Ze/le/L + c split and of D.181 as the clear copy of D.179 (PR #1669 comment)",
+        "note": "D.156 and D.164 transcribed twice blind and decoded with the sheet projected onto his own sign labels (PR #1689; his two blind passes of each letter are the base of the round 37 readings, 548/600 and 455/496); independent confirmation of the Ze/le/L + c split and of D.181 as the clear copy of D.179 (PR #1669 comment)",
         "date": "2026-12-10",
         "source": "https://github.com/dbourdeau/cyphersolver/pull/1689"
       }
@@ -701,25 +737,51 @@
         "doc": "santa-cruz-c51-d156",
         "label": "Philip IV to the Marquis of Santa Cruz, Madrid, 11 July 1635 (AHNOB SANTA CRUZ,C.51,D.156; catalogue 5440)",
         "transcription": [
-          "dudout/d156_d164/D156_transcription_pass1.txt",
-          "dudout/d156_d164/D156_transcription_pass2.txt"
+          "d156_d164/D156_transcription_p1.txt",
+          "d156_d164/D156_transcription_p2.txt"
         ],
-        "decryption": "dudout/d156_d164/D156_reading_marked.txt",
+        "decryption": "d156_d164/D156_decryption_p1.txt",
         "language": "es",
-        "state": "decoded, not read",
-        "summary": "Decode by Brice Dudout (PR #1689), cut into words by a lexicon segmentation; not read by sense. Contributor's summary in dudout/d156_d164/NOTES.md."
+        "state": "read in part",
+        "summary": "The defence of Milan is the king's chief concern: the French, if freed from Flanders, will attack it from the Valtellina posts; the fleet is to dislodge them from the Valtellina and Grisons passes, with men asked of Cardinal Albornoz; the round ships to Cadiz; the galleys to harry France, then winter in Spain (the Spanish squadron in Catalonia, 16 galleys with Villafranca), all ready by 1 April; if time allows, a post in France this September.",
+        "reading": "d156_d164/D156_reading_es.md",
+        "translation": "d156_d164/translation_en.md",
+        "read_share": 0.913,
+        "cipher_words": 600,
+        "holes": 52,
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude Opus 5.5 (maintainer work, round 37)",
+          "reader_kind": "model",
+          "date": "2026-12-10",
+          "note": "Read by sense from the decodes of both blind passes, line by line: coherent Spanish throughout, 52 holes of 600 cipher words, scattered (pass disagreements, a few labels the sheet does not give, g standing for the sheet's q_i, names). Not checked against the images."
+        },
+        "clear_markup": "«»"
       },
       {
         "doc": "santa-cruz-c51-d164",
         "label": "Philip IV to the Marquis of Santa Cruz, Madrid, 14 August 1635 (AHNOB SANTA CRUZ,C.51,D.164; catalogue 5444)",
         "transcription": [
-          "dudout/d156_d164/D164_transcription_pass1.txt",
-          "dudout/d156_d164/D164_transcription_pass2.txt"
+          "d156_d164/D164_transcription_p1.txt",
+          "d156_d164/D164_transcription_p2.txt"
         ],
-        "decryption": "dudout/d156_d164/D164_reading_marked.txt",
+        "decryption": "d156_d164/D164_decryption_p1.txt",
         "language": "es",
-        "state": "decoded, not read",
-        "summary": "Decode by Brice Dudout (PR #1689), cut into words by a lexicon segmentation; not read by sense. Contributor's summary in dudout/d156_d164/NOTES.md."
+        "state": "read in part",
+        "summary": "Milan is safe for now (Balbases at Cremona, October near); the king is surprised the buenas boyas Albornoz asked for Count Juan Cerbellon were not sent; the galleons are not to go to Cadiz now, as he is set on acting on the Provence coast; the ships of Massibradi to Cadiz, the galleys to winter in their kingdoms, the six Genoa galleys to come with those of Spain; some action this year is urged; leave to come to Spain granted for when the galleys winter.",
+        "reading": "d156_d164/D164_reading_es.md",
+        "translation": "d156_d164/translation_en.md",
+        "read_share": 0.917,
+        "cipher_words": 496,
+        "holes": 41,
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude Opus 5.5 (maintainer work, round 37)",
+          "reader_kind": "model",
+          "date": "2026-12-10",
+          "note": "Read by sense from the decodes of both blind passes, line by line: coherent Spanish throughout, 41 holes of 496 cipher words, scattered (pass disagreements, a few labels the sheet does not give, g standing for the sheet's q_i, names). Not checked against the images."
+        },
+        "clear_markup": "«»"
       }
     ],
     "gaps": [
@@ -734,9 +796,9 @@
         "detail": "unlisted or damaged glyphs, an ink blot in D.159, a cipher slip in D.215, two unidentified names in D.201"
       },
       {
-        "item": "D.156, D.164 (catalogue 5440, 5444)",
+        "item": "D.156, D.164 (catalogue 5440, 5444): 52 and 41 holes",
         "blocker": "workable",
-        "detail": "decoded, not read (PR #1689); re-transcribe in the key1635/ labels, decode with the sheet, read by sense"
+        "detail": "read in part from two blind passes not compared with the images (PARES is refused from this session): 548/600 and 455/496; holes are pass disagreements, labels the sheet lacks (col, tier, 300/400/420, Sbar), g for q_i (i), Ze for ni; an image check of the listed places (d156_d164/NOTES and the reading notes) could settle part of them"
       },
       {
         "item": "D.212 (lead 4409)",

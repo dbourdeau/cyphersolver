@@ -1,0 +1,5 @@
+# Mapper crosswalk for one reader (one file per reader), filled from the reader's legend and the images with
+# key_signs_shapes.tsv only, before key_values.tsv is opened by anyone in the run. One row per label the reader used.
+# key_sign = a sign of key_signs_shapes.tsv, or ? (no match: the label stays unknown), or CLEAR (a clear-script letter),
+# or PUNCT (dots). confidence: high / medium / low; a low row is mapped to ? at decode time.
+reader	reader_label	reader_legend	key_sign	confidence	note

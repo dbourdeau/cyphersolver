@@ -422,6 +422,41 @@
         "image_quality": "good",
         "notes": "Counted by our script over the first-pass transcription files, so measured is false: 872 cipher numbers (12 cut at the gutter), 141 distinct full numbers. Each page frozen (md5 in despatches/manifest.tsv) before its single decode."
       }
+    },
+    {
+      "id": "letter_1676-07-28_a001",
+      "read": "read",
+      "shelfmark": "Stockholm, Riksarkivet, Allmänna Fredskongresser vol 31 (letters from Carl Bonde to the Swedish ambassadors at Nijmegen, 1676-1678), scan supplied by Riksarkivet (order RA-FF 2026/099360), PDF file vol_31_01, page 1",
+      "date": "Paris 28 Jul/7 Aug 1676",
+      "year": 1676,
+      "country": "Sweden",
+      "route": "Carl Bonde, Swedish envoy (Paris) to Bengt Oxenstierna, Swedish ambassador (Nijmegen)",
+      "places": {
+        "from": "Paris",
+        "to": "Nijmegen"
+      },
+      "language": "Swedish",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No gloss on the page; no decipherment found (vol31_a001/PRIOR_ART.md). Prior art RISK on content: Wimarson, Sveriges krig i Tyskland II (1903) pp.176 and 305 summarise the envoys' July-August 1676 talks from their despatches to the King. Read with KEY_v10 unchanged (despatches/keys/)."
+      },
+      "length": {
+        "tokens": 82,
+        "distinct": 54,
+        "unit": "code groups",
+        "measured": true,
+        "file": "vol31_a001/transcription/a001_V31-01.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet scan (PDF), rendered at 150 dpi with 2x crops; blind second reader from 300 dpi crops",
+        "image_quality": "good",
+        "notes": "Measured with docs/_check_profile.py --measure --digits --drop-first. 82 cipher numbers in four lines, frozen (md5 9d3fdb3b) before one decode with KEY_v10: 12 of 12 word units read (strict 100%; 8 of 12 = 66.67% if the doubtful figures are counted as holes). Shuffled keys 0 of 5,000 and shuffled ciphertext rank 1 of 5,001 at seeds 20261112 and 7. Blind second transcription (isolated agent, images only): 82 of 82 numbers identical. Short: one sentence. No person checked it by hand."
+      }
     }
   ],
   "system": {
@@ -686,6 +721,15 @@
       "kind": "verification",
       "what": "PR #1719 (Malcolm McBratney, with AI agents): a copy of the memorial with a contemporary interlinear French decipherment found in Riksarkivet, Allmanna Fredskongresser vol 31, pp. 69-76 (scan supplied 10 Dec 2026), same figures. Gloss transcribed and frozen (RFC 3161 Sectigo, 12:50:20 UTC) before alignment by the contributor's record; 877 of 926 gloss words agree with the reading (856 same + 21 spelling, 94.71%), nine one-word variants with no change of sense. The gloss writes 463 reputation, 267 alliance, 324 discours, 314 Danemarc and nothing for 173, 175, 176, 178, 240, 245; recorded only, key.tsv and counts unchanged. Maintainer check (round 33): token verified against the manifest, compare_gloss_global.py re-run and reproduces the filed table, one crop seen; priority wording withdrawn on the page.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "verification",
+      "what": "PR #1779 (Malcolm McBratney, with AI agents): sister letter a001, Bonde to Bengt Oxenstierna 28 Jul/7 Aug 1676 (RA Allmänna Fredskongresser vol 31 p.1, scan supplied 10 Dec 2026), 82 numbers, decoded once with KEY_v10 unchanged: 12 of 12 word units. Maintainer check (round 36): KEY_v10 md5 f780c0f3 matches the file on main since 13 Nov 2026; freeze token (12:38:06 UTC) verified against MANIFEST.sha256, whose hashes match the transcription and KEY_v10; decode_a001.py re-run, decryption and ledger byte-identical; every value checked against KEY_v10 by the script; controls_a001.py re-run on the Gutenberg corpus (sha256 as asserted), output byte-identical; lines 1 and 4 (37 of 82 numbers) compared with the contributor's crops, all agree. Counts and class of the target unchanged; a001 not pooled.",
+      "technique": [
+        "key matching"
+      ],
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -722,6 +766,13 @@
     },
     "provenance": "contributed",
     "credits": [
+      {
+        "who": "mcbratney",
+        "role": "transcription",
+        "note": "a001 (RA Allmänna Fredskongresser vol 31, file vol_31_01 pp. 1-2): the four cipher lines decoded with KEY_v10 (PR #1779) and the clear text round them transcribed in full with a blind second reading (PR #1797), with AI agents",
+        "date": "2026-12-10",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/1797"
+      },
       {
         "who": "contemporary",
         "role": "key or decipherment used",
@@ -1144,6 +1195,30 @@
         "read_share": 0.5773,
         "summary": "Montagu's armistice proposal (four months against a year and a day), England's promise of satisfaction for Sweden on the barrier, Douai, Lille and Tournai, Ath and Charleroi to be razed, Cardinal d'Estrées, and the Elector of Saxony's secretary.",
         "note": "read_share is the strict share of word units of the first pass: 112 of 194. Key v9 on seven pages frozen before one decode (b121): 112 of 194 = 57.73%. Re-score with v10, NOT held-out: 130 of 194 = 67.01%. Page 515L FAILED its shuffle test (1 of 5,000). One reader, not blind."
+      },
+      {
+        "doc": "letter_1676-07-28_a001",
+        "label": "Carl Bonde (Paris) to Bengt Oxenstierna (Nijmegen), 28 Jul/7 Aug 1676, RA Allmänna Fredskongresser vol 31, file vol_31_01 p.1",
+        "transcription": [
+          "vol31_a001/transcription/a001_V31-01.txt"
+        ],
+        "decryption": "vol31_a001/decryption/dec_a001.txt",
+        "reading": "vol31_a001/reading_a001.md",
+        "translation": "vol31_a001/translation_a001.md",
+        "language": "sv",
+        "state": "read",
+        "read_share": 1.0,
+        "cipher_words": 12,
+        "holes": 0,
+        "clear_markup": "«»",
+        "reading_review": {
+          "grade": "B",
+          "by": "integration reviewer (an AI agent, round 36), not a person and not independent of the project",
+          "date": "2026-12-10",
+          "note": "Read as one Swedish sentence against the translation: 'esperera uti så swåre och farlige coniuncturer fäderneslandet kunna endast therigenom salueras'. Decryption unspaced, word division made in the reading; every unit spelt by KEY_v10 values, no holes, no emendation (ledger re-run). Short: 12 cipher words, 82 numbers."
+        },
+        "summary": "One ciphered sentence in a letter from the envoy in Paris to the Swedish ambassador at the Nijmegen congress: in such grave and dangerous conjunctures the fatherland can only thereby be saved. The clear text around it, transcribed in full with a blind second reading (vol31_a001/cleartext_v1/, PR #1797), makes 'thereby' most likely the peace work at Nijmegen entrusted to Oxenstierna.",
+        "note": "Held-out test of KEY_v10 (in this repository since 13 Nov 2026): transcription frozen 10 Dec 2026 12:38:06 UTC (RFC 3161 Sectigo token, verified against its manifest) before one decode (token 12:39:48 UTC). 12 of 12 cipher words read; 30 of the 82 numbers use context-derived values (tiers F, P, Q), 11 of the 12 words use one. Blind second transcription 82 of 82 identical. Not pooled into fraction_read."
       }
     ],
     "key_file": [

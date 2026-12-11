@@ -2,6 +2,33 @@
  "about": "Corrections to what this site has published: date, pages, what changed, who reported it, why. Newest first. Add an entry whenever a published claim, count or reading is corrected or withdrawn (docs/_corrections_page.py builds corrections.html).",
  "corrections": [
   {
+   "date": "2026-12-10",
+   "pages": [
+    "partyet1721"
+   ],
+   "what": "The six cipher lines were shown as complete (35 of 35 words; from 19 November, 33 of 35 under the floor for short texts). A replay of the key found two letters that no group gives, the second a of ayant and the second m of incessamment, printed without a mark. Counted as holes, 31 of 35 cipher words are sure and the extent is partial. The two letters are now marked.",
+   "reported_by": "the project's replay of the key (targets/partyet1721/replay/replay.py)",
+   "why": "Letters supplied without a mark count as holes (decryption rule of 16 November 2026); the floor for short texts allows at most two."
+  },
+  {
+   "date": "2026-12-10",
+   "pages": [
+    "soglia1848"
+   ],
+   "what": "The table of two-digit groups gave 44 as e, a homophone of 21, and the reading's note said the cipher writes \"commeteva\". 44 occurs once, in \"commetteva\"; it is now given as et (one use, from the spelling of the word), with e named as the other possibility, and the note no longer says the cipher misspells the word. The published decoder output still showed the withdrawn code reading (dispaccio) for 8247; it now shows [8247], and the key file carries 8247 as foglio, the context reading the page already gave. No word of the reading and no count changed.",
+   "reported_by": "Frostbyrne's claim audit (issue #1444), which noted that key.json and the decoder disagreed on 44 and 8247",
+   "why": "The decoder kept its own copy of the table, which had drifted from the key file."
+  },
+  {
+   "date": "2026-12-10",
+   "pages": [
+    "zebid1898"
+   ],
+   "what": "The count of HPBK 688 was lowered from 87 to 85 of 92 cipher words (0.946 to 0.924), still read in part. The words at lines 5 and 13 that the key gives as سيله had been read and translated as بيله (bile) without a mark; they are now marked [س>ب]يله and counted as holes.",
+   "reported_by": "round-36 maintainer review of Gökalp Selamet's PR #1773 (the clear copy BOA Y.MTV 185/13, which has بيلرك and بيله at these places)",
+   "why": "Group 24 is س in the key (glossed on HPBK 687, fourteen other uses on 688), so the ب was an emendation the reading did not mark; it is now marked in the reading."
+  },
+  {
    "date": "2026-12-02",
    "pages": [
     "ljs51-cipher-3v-12-49r-1",

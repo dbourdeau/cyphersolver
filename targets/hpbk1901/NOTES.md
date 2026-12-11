@@ -27,11 +27,18 @@ The count is 143 cipher words inside the brackets with 8 holes, 135 of 143 (0.94
 
 A word broken at a line end counts as two words. Joined up, the shares fall slightly (483 about 67/71). Both sheets are read in part.
 
+## HPBK 483 page 2 (gokalpselamet, 10 Dec 2026)
+
+Koç page 482, the second page of 483, carries 3 lines of numerals with the clerk's letters before the signature. The
+codes 568 and 674 on its last line occur nowhere in `transcription_483.txt`, so the page looks untranscribed. See
+`../hpbk1896/gokalpselamet/NOTES.md` section 1. Nothing here is changed.
+
 ## Remaining gaps
 
 - `HPBK 483 L08/L16/L18 (765, 711, 69) & L13/L16 telegraph slips (42, 641)` - blocker: open-codes; 20x zoom confirms `711` carries conflicting clerk glosses (`L08 قونيلـ` vs `L16 جق` vs `hpbk1896 مرسول عرضي`), `765` has struck-through `قونوب`, `69` is unanchored, and telegraph slips `42 -> ك` (`تن[ق>ك]ه`) and `641 -> اولنه` (`[محل>اولنه][?711:جق]`) count as holes under `#1592`.
 - `HPBK 599 L12 (778) & L01/L02/L13 editorial/slip words` - blocker: open-codes; 20x zoom confirms unglossed `778` (no corresponding word in `HPBK 725`, confirmed by `bdudout`), plus 2x supplied `[ن]` on `668` and pencil slip `36 -> ن` (`ك[و>ن]د`) counted as holes under `#1592`.
 - why not finished - blocker: open-codes; 711 and 765 sit where 1282 has `قونيلوب` / `اولنه جق`, and their glosses conflict. That has been tried, but not against the other System B sheets of hpbk1896, where 711 is glossed `مرسول عرضي`. Until that comparison is made, the gap is not shown to be blocked from outside.
+- HPBK 483 page 2 (Koç image 482): three lines of numerals with the clerk's letters before the signature, not in `frames.tsv`, `transcription_483.txt` or the 73/77 count (gokalpselamet, PR #1776; codes 568 and 674 on it occur nowhere in the transcription) - blocker: workable; the image is public on the Koç IIIF server, refused only to the review session; transcribe, decode with `key_sysb.tsv` and count
 - a person's check of the digits against the Koç scans - blocker: not-attempted; the 20x readings are the contributor's own, and the image server is refused from the review session.
 
 ## Escalation

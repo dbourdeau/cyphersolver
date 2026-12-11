@@ -33,3 +33,17 @@ d = dec(F1, f3); print('F1, F3-only table: coverage %.3f, ratio to the clear tex
 d = dec(F1, full); print('F1, full table (in-sample): coverage %.3f, ratio %s' % (sum(t in full for t in F1) / len(F1), sm(d, f1)))
 d = dec(U1, full); print('U1, full table: coverage %.3f, ratio to the 3 March clear text %s (noise level about 0.15-0.19)' % (sum(t in full for t in U1) / len(U1), sm(d, f2)))
 print('U1 decoded, first 300 letters:', d[:300])
+# (3) Added 10 Dec 2026 (issue #1313 follow-up): the F3-only table and the full table on S1, the Solms dispatch on 00068R
+# (his file D/F3_cip_00068R.txt), against the clear extract on 00071R (facit/S1_dec.txt). The full table was built with S1 in it
+# (in-sample); the F3-only table was not (held-out). The decode with unread codes in brackets goes to replay_s1_decode.txt.
+S1 = toks('D/F3_cip_00068R*')
+s1 = norm(open(H + 'facit/S1_dec.txt', encoding='utf-8').read().split('\n', 1)[1])
+for name, k in (('F3-only table (held out)', f3), ('full table (in-sample)', full)):
+    d = dec(S1, k)
+    print('S1, %s: %d numbers, coverage %.3f, ratio to the 00071R clear extract %s' % (name, len(S1), sum(t in k for t in S1) / len(S1), sm(d, s1)))
+with open('targets/fredrik1765/replay/replay_s1_decode.txt', 'w', encoding='utf-8') as o:
+    o.write('# S1 (00068R) decoded with the F3-only table (held out); [n] = no value in that table. Lines as in his transcription.\n')
+    for line in open(H + 'D/F3_cip_00068R.txt', encoding='utf-8'):
+        t = re.findall(r'\d+|/', line)
+        if t:
+            o.write(''.join(x if x == '/' else (f3[x] if x in f3 else '[%s]' % x) for x in t) + '\n')

@@ -17216,6 +17216,40 @@
   },
   "wohlgemuth1803": {
    "skip": "Not on DECODE: no record of this register line, Wohlgemuth or the 1954 print was found in the catalogue vetting of 8 Dec 2026 (DECODE searched by title and text), so there is nothing to correct; a new record could be proposed from targets/wohlgemuth1803/ once the reading is settled."
+  },
+  "ferdinand1473": {
+   "writeup": "https://cyphersolver.com/ferdinand1473.html",
+   "key": {
+    "file": "targets/ferdinand1473/key_1474.md",
+    "lang": "ES",
+    "how": "rebuilt from the interlinear notes (1473, key_1473.md) and aligned on the clear paragraph of the same page (1474, key_1474.md)"
+   },
+   "cite": "A. Paz y Meliá, El cronista Alonso de Palencia (Madrid 1914), docs. 52 (/64) and 70 (/73), which print the plaintext; F. Bautista, Appendix 2 (shelfmark concordance); S. Tomokiyo, 'Spanish Ciphers before Accession of King Ferdinand: 1470-1479' (2018), §§2.2-2.3",
+   "fields": {},
+   "records": {
+    "R1183": {
+     "decode_status": "Decrypted",
+     "proposed": "Decrypted",
+     "note": "BNE MSS/20211/64, Ferdinand to John II, Hostalric, 5 June 1473: the nine cipher lines read except two signs (key rebuilt from the contemporary interlinear notes); plaintext printed by Paz y Meliá 1914, doc. 52; same cipher as MSS/20211/61 (Alcalá, 13 Mar 1473).",
+     "reading": [
+      {
+       "file": "targets/ferdinand1473/decryption/d64_reading.md"
+      }
+     ],
+     "sent": false
+    },
+    "R1177": {
+     "decode_status": "Decrypted",
+     "proposed": "Decrypted",
+     "note": "BNE MSS/20211/73, Ferdinand to John II, Zaragoza, 3 Nov 1474: cipher passage read (key aligned on the clear paragraph at the foot of the page); plaintext printed by Paz y Meliá 1914, doc. 70; same cipher as MSS/20211/98 (Bilbao, 5 Aug 1476; Tomokiyo §2.3).",
+     "reading": [
+      {
+       "file": "targets/ferdinand1473/decryption/d73_reading.md"
+      }
+     ],
+     "sent": false
+    }
+   }
   }
  },
  "rauchhaupt1580": {

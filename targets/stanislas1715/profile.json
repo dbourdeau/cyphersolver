@@ -1,0 +1,317 @@
+{
+ "schema_version": 1,
+ "target": "stanislas1715",
+ "title": "Stanislaus Leszczyński (Zweibrücken) to Charles XII, 24 May 1715: a French syllabary of 1-599 with a clear copy of the memorial (Riksarkivet 40008936)",
+ "documents": [
+  {
+   "id": "memorial_638-643L",
+   "read": "not read",
+   "shelfmark": "Stockholm, Riksarkivet, Diplomatica Polonica, Brev från polska kungar och kungliga personer, SE/RA/2115/III/8/326 (image series 40008936), images 638 right - 643 left",
+   "date": "24 May 1715",
+   "year": 1715,
+   "country": "Holy Roman Empire",
+   "route": "Stanislaus Leszczyński (Zweibrücken) -> Charles XII of Sweden",
+   "places": {
+    "from": "Zweibrücken (Deux-Ponts)",
+    "to": "Charles XII (Stralsund)"
+   },
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "The clear memorial in nine numbered points on images 645-649 of the same volume ('à Deux Ponts'), the plain text of the cipher memorial (contributor's alignment, replayed here)",
+    "partial": false
+   },
+   "length": {
+    "tokens": 2041,
+    "distinct": 225,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_memorial_letter.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Viktor Kvant, corpus D (two AI readers, adjudicated), Zenodo 10.5281/zenodo.24869555",
+    "image_quality": "fair",
+    "notes": "Not compared with the images here. Clear cover names (Cochante, Tibère, Mauger, Vocheron, Julien, Alcibiades, Belgiques, Portube) and point numbers in clear. Bound out of order; the first half of point 5 is on a page not filmed (contributor)."
+   }
+  },
+  {
+   "id": "personal_letter_643R-644",
+   "read": "read in part",
+   "shelfmark": "Stockholm, Riksarkivet, Diplomatica Polonica, SE/RA/2115/III/8/326 (image series 40008936), images 643 right, 644 left, 644 right",
+   "date": "24 May 1715",
+   "year": 1715,
+   "country": "Holy Roman Empire",
+   "route": "Stanislaus Leszczyński (Zweibrücken) -> Charles XII of Sweden",
+   "places": {
+    "from": "Zweibrücken (Deux-Ponts)",
+    "to": "Charles XII (Stralsund)"
+   },
+   "language": "French",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy; only the closing formula, place, date and signature are in clear",
+    "partial": false
+   },
+   "length": {
+    "tokens": 576,
+    "distinct": 117,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_personal_letter.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Viktor Kvant, corpus D, Zenodo 10.5281/zenodo.24869555",
+    "image_quality": "fair",
+    "notes": "Row 1 of 643 right and the gutter of 644 left checked on the image here (10 Dec 2026): the row-end groups of 644 left are hidden by the binding."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Numbers 1-599 (and a few higher): a French syllable table in steps of ten (114 ta, 124 te, 134 ti, 144 to, 154 tu; 127 la ... 167 lu; 305 sa ... 345 su), single letters with homophones in 504-592, common words and names (8 dans, 17 je, 29 pologne, 225 roy), and cover names written in clear (Mauger = roi de Prusse, Julien = le roi Auguste).",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "dots"
+  },
+  "distinct_symbols": 243,
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names",
+    "places"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "notes": "distinct_symbols measured with docs/_check_profile.py --measure --digits over both transcription files (2,617 tokens; forms such as 5? and 227ᵉ counted as written); the contributor gives 198 distinct numbers.",
+  "diacritics": {
+   "used": false
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The clear memorial on images 645-649 of the same volume is the plain text of the cipher memorial; no contemporary decipherment of the personal letter is known",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Viktor Kvant (contributor) set the task, locked a plan and a held-out split before opening the memorial images, and filed the result with a Zenodo deposit; AI agents transcribed, aligned and decoded. The maintainer replay (10 Dec 2026, Claude for Daniel Bourdeau) reran the key, corrected five values from the clear copy and cut and counted the personal letter.",
+  "tools": [
+   "contributor's solver (not run here)",
+   "replay/replay_stanislas.py",
+   "replay/count_reading.py"
+  ],
+  "models": [
+   "AI agents named by the contributor in his deposit (not checked); maintainer replay by Claude (AI agent)"
+  ],
+  "first_date": "2026-12-04",
+  "last_date": "2026-12-10"
+ },
+ "solution": [
+  {
+   "date": "2026-12-04",
+   "kind": "solver",
+   "what": "Blind one-letter homophone solve with a fr17 model on the cipher letter (plan v1): unreadable letter stream, 4.281 bits per token (contributor's record).",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "statistics",
+   "what": "Number distribution (2,617 tokens, 198 distinct in 1-599, the 500-series about 40% of tokens) read as a French syllable and word nomenclator (contributor's record).",
+   "technique": [
+    "frequency analysis"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "transcription",
+   "what": "Clear memorial 645-649 transcribed by two readers (over 99.5% agreement, nine numbered points); cipher 638-644 by two AI readers, adjudicated to corpus D (contributor's record).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "key from source",
+   "what": "Key trained on memorial points 1-7 (1,395 tokens; IBM Model 1 and monotone Viterbi EM); held-out points 8-9 (661 tokens) decoded at character similarity 0.8819 against 20 frequency-matched null keys (max 0.2818, z = +16.11), passing the gate locked the same day; full key from points 1-9, 193 values. Contributor's figures, not re-run; the freeze is not in this repository.",
+   "technique": [
+    "EM alignment",
+    "plaintext matching",
+    "statistical test"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "reading",
+   "what": "Separate personal letter 643 right - 644 decoded with the full key (575 groups, 97.4% key coverage; contributor's decode foljebrev_643H_644_avkodat.txt).",
+   "technique": [
+    "beam/DP decoding"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Own replay (replay/replay_stanislas.py): his key on his transcription gives his decode of the personal letter letter for letter, except five row-end groups cut by the binding that he decodes as their visible digits. Cipher rows of 638-643 left placed in the agreed memorial: 3,421 of 3,681 decoded letters match (0.929); 608 of 853 reached memorial words match in every letter, 724 in all but one letter or three quarters (misses mainly clear cover names, the abbreviation V. M.e and the clear copy's spelling). A fit on training text, not a held-out score.",
+   "technique": [
+    "plaintext matching",
+    "key matching"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "key from source",
+   "what": "Five EM values corrected from the clear memorial (key_replay.tsv): 344 vostre (not vostremajest), 158 faire (not fairel), 168 fe (not fec; e-f-168-t = effect), 378 ho (not eschos; c-378-se-s = choses), 58 elle (not t; c-ru-58 = cruelle).",
+   "technique": [
+    "plaintext matching",
+    "key-structure hypothesis"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "transcription",
+   "what": "Image check of 40008936_00643 (right page, row 1) and the gutter of 00644 (left page): 297 242 522 legible as transcribed; the row-end groups of 644 left are hidden by the binding (first digit at most).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "reading",
+   "what": "Personal letter cut into words and counted (reading_personal_letter.txt, replay/count_reading.py): 239 cipher words, 29 holes, 210 read (87.9%). Holes: 16 on groups cut by the binding or unsure, 8 on unvalued groups (89, 106, 122, 198, 242, 258, 355, 369), 3 where 527 (s) must be l, 2 misfit values (214, 346), 1 supplied letter. English translation made.",
+   "technique": [
+    "contextual inference"
+   ],
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The key was recovered by aligning the cipher memorial with its clear copy in the same volume (645-649) and applied to the separate personal letter, which has no clear copy; replayed here with five values corrected from the clear copy.",
+  "key_evidence": "Clear memorial 645-649 of the same volume (adjacent plaintext); contributor's held-out score 0.8819 on points 8-9 against null max 0.2818 (his locked plan; not frozen in the repository); replay: 0.929 of decoded letters match the clear copy row by row (training text).",
+  "first_break": false,
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "key extended or corrected"
+  ],
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reading_personal_letter.txt, replay/count_reading.py (personal letter only)",
+  "fraction_read_unit": "words",
+  "fraction_read": 0.879,
+  "verification": [
+   "independent clear copy"
+  ],
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "kvant",
+    "role": "new cipher with solution",
+    "note": "transcription, alignment with the clear memorial, key, held-out test and decode of both letters, with AI agents; Zenodo 10.5281/zenodo.24869555",
+    "date": "2026-12-05",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1314"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "the clear memorial on images 645-649 of the same volume, the plain text of the cipher memorial",
+    "date": "1715",
+    "source": "https://lbiiif.riksarkivet.se/arkis!40008936/manifest"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "personal letter: 16 words on row-end groups hidden by the binding at the gutter of 644 left, or marked unsure",
+    "blocker": "needs-physical-access",
+    "detail": "the image shows the first digit at most"
+   },
+   {
+    "item": "personal letter: 8 words on unvalued groups (89, 106, 122, 198, 242, 258, 355, 369), 2 on misfit values (214, 346), 3 with 527 read l",
+    "blocker": "workable",
+    "detail": "other Leszczyński cipher letters in Diplomatica Polonica, or a slot rebuild of the table tested on a fresh passage"
+   },
+   {
+    "item": "memorial letter 638-643 left not counted word by word against its clear copy; 645-649 not opened here",
+    "blocker": "workable"
+   },
+   {
+    "item": "his held-out score rests on his plan's date; not frozen in the repository",
+    "blocker": "workable"
+   },
+   {
+    "item": "prior art and print (DECODE, Tomokiyo, Lasry, editions of the Stanislaus - Charles XII correspondence)",
+    "blocker": "not-attempted"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "personal_letter_643R-644",
+    "label": "Separate personal letter, 643 right - 644 (closing in clear: à Deuxponts le 24 de Mai 1715, Stanislas Rey)",
+    "transcription": "transcription_personal_letter.txt",
+    "decryption": "replay/decryption_personal_letter.txt",
+    "reading": "reading_personal_letter.txt",
+    "translation": "translation_personal_letter.txt",
+    "language": "fr",
+    "state": "read in part",
+    "read_share": 0.879,
+    "cipher_words": 239,
+    "holes": 29,
+    "clear_markup": "<>",
+    "summary": "Stanislaus writes to Charles XII that confidence and zeal make him speak openly; not knowing the King's designs at this distance, his counsels are those of 'a blind man who judges colours by imagination alone'; he will await the King's answer with resignation.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude (AI agent), maintainer close-out item N40",
+     "date": "2026-12-10",
+     "note": "Coherent French letter prose; holes are row-end groups hidden by the binding, unvalued groups and three places where 527 must be read l.",
+     "reader_kind": "model",
+     "independent": false
+    }
+   },
+   {
+    "doc": "memorial_638-643L",
+    "label": "Cipher memorial in nine points, 638 right - 643 left (clear copy 645-649)",
+    "transcription": "transcription_memorial_letter.txt",
+    "decryption": "replay/decryption_memorial_letter.txt",
+    "language": "fr",
+    "state": "decoded, not read",
+    "note": "The clear copy gives the text; the cipher was not counted word by word against it here (0.929 of decoded letters match it row by row)."
+   }
+  ],
+  "key_file": "key_replay.tsv",
+  "notes": "Issue #1314 (deposit 4 of 7, research/kvant_zenodo_2026-12-05/INDEX.md). Target folder made in the 10 Dec 2026 close-out (item N40)."
+ }
+}
