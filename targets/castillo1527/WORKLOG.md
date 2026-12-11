@@ -108,3 +108,4 @@
 - 2026-12-12 — Withheld the unit and whole price together. Both faces tie por and son by edit count at the disputed boundary. The charter sense favors por, and the literal sor remains in the replay.
 - 2026-12-12 — Checked the 20 May letter’s matching que se llaman Leon e Granada against the whole cipher span. Compared the formal Nueva Granada variant and kept the distinction between the names and the doubtful preceding noun.
 - 2026-12-12 — Tested the consequence of the independent verso reader’s stem merger. It forces a conflict between pobló and León, while the distinct shared initial in Granada and gobernador admits g in both words.
+- 2026-12-12 — Extracted the native 200 ppi bitonal image of Mena García’s verso page. The two barred stems differ in the visibility and length of their lower return. The PARES viewer timed out and image 366 remains unchecked.

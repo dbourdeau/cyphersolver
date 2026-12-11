@@ -2865,3 +2865,33 @@ for pos in (462, 488, 492, 550):
     sign = groups[pos - 1]
     print(pos, sign, [i for i, other in enumerate(groups, 1) if sign == other])
 ~~~
+
+### Native image extraction for the two barred stems
+
+The PARES image viewer for item 121902 timed out on both
+hostnames tested. The author-hosted PDF of Mena García's
+article does contain a higher-resolution rendering than
+the 530 × 735 HTML plate. PDF page 34 embeds a 1700 × 1100
+one-bit image of the full printed page. Rotating the
+extracted image counterclockwise gives the native upright
+page at 1100 × 1700. This is the published bitonal plate,
+so it does not supply a separate archival photograph.
+
+In the upright extraction, compare x274–358, y540–594
+(v.8.2, *León*) with x646–739, y451–512 (v.6.10,
+*pobló*). The right-hand comparison has a continuous
+return curling left below its crossbar. The stem in
+*León* has a short dark foot without a comparably
+clear low return. The better sampling preserves this
+difference, while the bitonal threshold leaves open
+whether a faint continuation was lost. Retain the
+separate provisional forms and the outstanding request
+for an archival comparison.
+[Mena García, printed p. 252, PDF p. 34](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=34)
+· [HTML plate](https://journals.openedition.org/caravelle/docannexe/image/672/img-2.png)
+· [PARES record](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/121902/imprimir)
+
+With the PDF saved as `mena.pdf`, extract the image
+with `pdfimages -f 34 -l 34 -png mena.pdf verso`.
+In Pillow apply `Image.Transpose.ROTATE_90` to
+`verso-000.png` before cropping.
