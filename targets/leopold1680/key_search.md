@@ -329,3 +329,19 @@ returned HTTP 403 in this session. The middle of the cipher
 folio still needs a source image.
 [BNE authority listing for Carlos II](https://datos.bne.es/persona/XX836090.html)
 · [BNE Digital item card for the cipher](https://bnedigital.bne.es/bd/es/card?id=29736cc9-91f0-4f84-b38e-93bb5f93f932)
+
+### A printed report based on an October 1683 letter
+
+The University of Seville holds **A 111/101(14)**, a four-page
+news pamphlet printed by Juan Francisco de Blas in 1683. The
+title says it draws on what the emperor wrote to the Spanish
+king and dates the news reaching Madrid to 23 October, then
+Seville to 30 October. The first paragraph begins with the
+Polish army pursuing Ottoman troops after the siege of
+Vienna. The following paragraphs report captured artillery
+and prisoners. This is a third-person account. Its opening
+provides no royal salutation or text to align with the 1680
+cipher. The Madrid arrival date and military subject could
+help identify the original dispatch in the royal correspondence.
+[Seville catalogue and shelfmark](https://expobus.us.es/s/codices-miniados/item/8595)
+· [Digitized Seville copy](https://archive.org/details/A11110114)
