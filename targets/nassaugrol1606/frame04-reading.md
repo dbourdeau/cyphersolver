@@ -1374,7 +1374,12 @@ visible in frame 4 at x=1387–1393, y=1483–1491
 and in frame 3 at x=1380–1386, y=1469–1477.
 The bare lower-right corner in position seven lacks
 this mark. The fourth sign therefore gives s.
-The box and arch points remain unresolved.
+The box and arch points remain unresolved. The eighth
+sign (frame 4 x=1421–1426, y=1484–1491 and frame 3
+x=1414–1419, y=1471–1477) has a single interior point
+to the left of the bracket's upright. It matches the
+dotted bracket in probable *vfzvbrechen* farther right
+on the same line, and both exposures support r.
 Prince Christian’s 1642 diary uses the verb in this
 sense. The other exposure (frame 3 x=1300–1670,
 y=1457–1504) shows the same ten cells. The bracket
