@@ -281,3 +281,5 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - Scanned the loan passage for ten name and amount cribs under the fixed-letter model. At most two repeat constraints are met by any crib, and the same strength occurs for shuffled letters.
 
 - Checked Appiano and Fossano under a shared fixed-letter key. All 41 full-name placements conflict. Three pairs of starts remain under shortened forms, each supported by only two repeat equalities.
+
+- Checked the three conflicting sign families at the strongest full-name starts on both faces. The right bowl and raised seven still rule out a shared fixed-letter key after removing the two least clear witnesses.

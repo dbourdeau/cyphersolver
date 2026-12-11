@@ -1186,3 +1186,31 @@ variants, use prefixes `giouanni`, `giouan`, `giouam`
 and `pietro`, `pier`, `piero`, respectively, followed
 by `antonio`, one of `de`, `di` or the empty string,
 then the surname.
+
+### Manuscript witnesses for the full-name conflicts
+
+The two full-name starts with the most internal
+equalities require the following readings from three
+shared families.
+
+| Family | Appiano placement at v14.16 | Fossano placement at v13.12 |
+| --- | --- | --- |
+| Short-stem right bowl | **i** at v14.23 and v15.7 | **s** at v13.29 |
+| Horizontal with raised seven | **a** at v14.24 | **s** at v13.30 |
+| Double cup with overbar | **p** at v15.6 | **d** at v13.25 |
+
+The longer stroke at
+v14.23 continues into darker recto ink. The short
+stem, rounded bowl and left foot remain visible, as
+at v13.29. The seven and baseline also stand out on
+the verso at both v14.24 and v13.30. The double-cup
+comparison is weaker because dark recto writing
+crosses the lower contour of v13.25. Even if that
+position and the overlapped bowl at v15.7 are
+withheld, the other two families still prevent
+these starts from sharing a fixed-letter key.
+
+~~~sh
+python inspect_signs.py SCANS crib-conflicts.png \
+    v14.23 v15.7 v13.29 v14.24 v13.30 v15.6 v13.25 r10.18 v1.12 r15.25
+~~~
