@@ -214,6 +214,34 @@ restored *att*, *med*, *det*, *Samma*, *lika*, *ej*, *förestälte*, *inför* (e
 whole stays in progress (other letters read in part or open), so no page is written now. When the target is written up, this
 letter is "read" on the contributor's word list as replayed here, with the transcription spot-checked on images 86 and 87 only.
 
+## Round 37 (10 Dec 2026): Viktor Kvant's 5 Dec keys compared with Dudout's, and a third reading of 90R
+
+Maintainer session, from the issue #1313 and #1594 close-out list (items N28 and N6).
+
+- **His keys of the two ciphers against Dudout's (N28).** The rest of Zenodo 10.5281/zenodo.24869522 (scripts,
+  transcription zip; PDF not fetched) was downloaded and checked against its SHA256SUMS (all match), then not kept; the key
+  files were already in `kvant_90R-93L/zenodo_24869522/` (round 29). `kvant_90R-93L/keycompare_2026-12-10/compare_keys.py`
+  (output `compare_keys.out`, differences in `differences.tsv`) compares value by value, per code present in both keys:
+  - Chiffre n:o 2 (system B), his `c2_nyckel_full.tsv` (194 codes) against Dudout's `key_systemB_c04.json` (265 codes):
+    176 in both; 98 the same value, 46 nested (one value contains the other: 101 continu / nu, 228 ui / qui, 114 on / ont),
+    19 different (e.g. 226 qui / nous, 118 nnentae / vi, 43 uxn / no), 12 a value in one key only, 1 null in both. Where
+    both give a value, 144 of 163 agree or nest (0.883).
+  - Chiffre n:o 1 (system A), his `c1_nyckel_full.tsv` (452 codes) against key_c02 (324): 304 in both; 195 same, 67 nested,
+    21 different, 6 a value in one only, 15 null in both (262 of 283 agree or nest, 0.926); against key_c01 (217): 213 in
+    both; 114 same, 51 nested, 28 different.
+  - Control: his n:o 2 key against key_c02 (the other system): 74 codes in both, 0 the same value, 3 nested.
+  The two reconstructions, made independently, agree on most values; the differences are mostly where his automatic
+  alignment cut a syllable value differently, and a few single values (`differences.tsv`). Nothing in Dudout's keys is
+  changed by this.
+- **Third reading of the 186 places (N6), page 90R only.** `kvant_90R-93L/third_reading_2026-12-10.tsv`: the 37 places of
+  90R read a third time on IIIF crops (full size, bands of five lines at two thirds of full resolution, A0073297_00090):
+  10 as the merged copy, 8 leaning to it, 4 leaning to D, 1 split (90R02 g14 167 as merged, g15 650 as D), 14 not
+  decidable from the scan (the open 3 against 0, 5 against 3, 8 against 9 in this hand: 90R01 g3 is 170 or 173, not 171;
+  90R12 g18 370 or 373; 90R02 g22 703 or 709). 90R13 g14: merged 421 is right; D's 334 there is a one-place shift. The
+  other 149 places (91L-93L) were not read; the 90R-93L count is not re-run (621 of 742 by his marked reading, 641 sure of
+  about 858 with key_c02, unchanged). Even at full IIIF size the shapes leave about two places in five undecided on 90R,
+  so a third reading of the rest is unlikely to settle the count without a better image or a reader at the original.
+
 ## Remaining gaps
 
 Each line names its blocker (README Conventions; types in `docs/_check_writeup.py`). Rewritten 27 Nov 2026 at the merge of
@@ -251,7 +279,7 @@ PR #759, from the sections below; nothing in it is new evidence.
 - Chiffer n:o 1, 90R-93L (undated) - blocker: open-codes; the letter reads, and the open values are still workable (a period
   clear would settle most of them). Read in part with key_c02, no period clear found (`sysA_1616/letter90/check_c02/`; 641
   sure and 93 probable of about 858 words, sure 0.747). Open: words on values read by sense here and never met in a clear, on
-  the 30 conjectured values and on 252, 355, 360, 405; the 30 Jan clear on 94-95 is not its decipherment. Round 32: his marked reading gives 621 read of 742 words (83.7%); his transcription D and the merged copy differ at 186 places (`kvant_90R-93L/compare_D_merged.tsv`), to be read a third time on the image.
+  the 30 conjectured values and on 252, 355, 360, 405; the 30 Jan clear on 94-95 is not its decipherment. Round 32: his marked reading gives 621 read of 742 words (83.7%); his transcription D and the merged copy differ at 186 places (`kvant_90R-93L/compare_D_merged.tsv`), to be read a third time on the image. Round 37: the 37 places of 90R read a third time (`kvant_90R-93L/third_reading_2026-12-10.tsv`: 10 merged, 8 lean merged, 4 lean D, 1 split, 14 undecidable on the scan); the 149 places of 91L-93L not read; the count is not re-run.
 - Chiffer n:o 1, 20/31 Aug 1764 (cipher 112L, 114R, 115, 112R top) - blocker: not-attempted; workable from the files in the
   folder. The contemporary decipherment 116-117 is transcribed twice and key_c02 was tested on it (FAIL at the 0.85 bar,
   `sysA_1616/aug1764/`). English translation of the clear made from its transcription at the PR #1022 integration (27 Nov

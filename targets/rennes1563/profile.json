@@ -552,6 +552,34 @@
    ],
    "what": "Round 34, issue #1708 by Math680 (Mathieu Rannou): his files, now in github.com/Math680/rennes1563-evidence (commit 57a25fe; the f. 57 values in his sign-box ZIP and the PDF's alignments were made with Claude, the boxes by hand). His sign-by-sign 'asseurance' figure was checked on the full-size view 39 (openapi.bnf.fr IIIF). Cipher l. 1 reads z aß ᑲ m i | ſ ᑲ ᑲ xη μ h̲ z η m ct = 'avec asseurance', using values from the key and the f. 57 glosses. The single ᑲ is e in 'avec' and the two hooks are s s in the same line. This is the second glossed witness for the pair, and it settles the pair as ss. The margin above 'asseurance' ('Instance ... ce royaulme avec') does not gloss this line, and its cipher on f. 57 was not located. 'dresser' was seen only in his crop. f. 55 l. 7 x = chi (Xpienté) was seen only in his crops. The f. 55 ss words are now workable (re-tokenise the pairs, re-measure); not done here. The class is unchanged.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "transcription",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Round 37: the e-hooks of fr. 3181 f. 55 checked on the full-size image (BnF btv1b9059845t view 36, openapi.bnf.fr IIIF, native crops). l. 6 one hook between d and l (deliberay; f55_v2.txt had two); l. 8 a single hook then a joined pair (d e ss a i n; f55_v2.txt had two hooks); l. 9 a pair then ɗ ᑲ before La (yssue; f55_v2.txt had four hooks); l. 11 ¢ ᑲ ᑲ ᑲ (s e ss ions). f55_v2.txt corrected, each hook of a pair tokenised hs=s; εʃ (l. 3) given the candidate quoy.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "language-model scoring"
+   ],
+   "what": "Round 37: aligned/f55.txt and f55_reading.md updated (deliberay, dessain, yssue, sessions read; ~quoy probable) and measure.py re-run: f. 55 sense 0.873 (was 0.798), probable 0.090 (0.132), unread 0.037 (0.070), 400 tokens; all four letters 0.803 over 2,307 tokens (0.790). By words 94 read of 112 cipher words in aligned/f55.txt, each unread run counted as one word (was 89 of 108). v2_score explicit holes 4 of 8 sentences (unchanged), hole rate 0.154 (0.168). f. 55 stays decoded, not read: the runs of ll. 2, 4, 8 (ß), 9 (‡ G̃), 11 and 12 have no glossed value.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "technique": [
+    "crib testing"
+   ],
+   "what": "Round 37: the last cipher rows of f. 57 (view 38, native crops) read with glossed values: '[inst]ance enve[rs]' (third row from the bottom), '... a ce qu'ils ... La h̲ ᑲ ᑲᑲ' = dress (second row), 'ʒ ɕʃ µ ſſ # z ā ᑲ La d ¢ ✗ ꝥ ᑲ ɳ ε z 9 ¢ ā ‡ at m ᑲ h̲ ſſ # z uß ß g d' = '[r] le voyage des [..] enfans [..] par ce royaulme' (last row). The f. 57 cipher continues past the margin's 'point ouy'; its last rows are glossed at the head of the f. 58 margin ('instance envers celle ... par ce royaulme'), resolving the round-33/34 contradiction. Rannou's 'dresser' seen on the page (La h̲ ᑲ ᑲᑲ, a third place for the pair). His looped x of 'Xpienté' (f. 55 l. 7) seen on the page, not settled: the x signs seen in f. 57's last rows are plain crosses.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -589,12 +617,12 @@
   "fraction_read_method": "measured",
   "fraction_read_source": "22 Oct 2026, reading audit: only letters that build sentences count. Sense tokens from measure.py per letter times measured tokens: f. 55 0.80 x 402, p. 357 0.82 x 475, p. 358 0.76 x 277, Colbert 392 p. 231 0.83 x 719 = 1,520 of 2,311 tokens (p. 139, 438 tokens, decoded, not read) = 0.658. Withdrawn as a reading figure: 0.79 (sense share over all five ciphertexts, measure.py, 5 Oct 2026). 23 Oct 2026, verify v8: f. 55, pp. 357-358 and Colbert 392 p. 231 back to decoded, not read (0.50, 0.27, 0.17 clean sentences on explicit holes, v2_score.py), with p. 139 already so: no letter reads, 0 of 2,311 tokens. Withdrawn as a reading figure: 0.658.",
   "key": "recovered",
-  "fraction_coherent": 0.79,
+  "fraction_coherent": 0.80,
   "verification": [
    "key confirms",
    "historical consistency"
   ],
-  "notes": "Four letters in the Bishop of Rennes' cipher, each in its own secretary's hand; values calibrated per hand on contemporary glossed siblings. The earlier 0.87 was an estimate of secure+probable; measured strictly (5 Oct 2026, measure.py) the share of tokens read as sense is 0.79 after a native-resolution re-transcription pass (0.72 before it). Probable readings (15%) need a sign value no gloss or key attests; unread (6%) are code words and runs no value closes.",
+  "notes": "Four letters in the Bishop of Rennes' cipher, each in its own secretary's hand; values calibrated per hand on contemporary glossed siblings. The earlier 0.87 was an estimate of secure+probable; measured strictly (5 Oct 2026, measure.py) the share of tokens read as sense is 0.79 after a native-resolution re-transcription pass (0.72 before it). Re-measured 10 Dec 2026 after the f. 55 hooks were re-tokenised (round 37): 0.80 over 2,307 tokens. Probable readings (15%) need a sign value no gloss or key attests; unread (6%) are code words and runs no value closes.",
   "credits": [
    {
     "who": "tomokiyo",
@@ -624,7 +652,7 @@
   "texts": [
    {
     "doc": "fr3181-f55",
-    "note": "Verify pass v8, 23 Oct 2026 (the translation wave could not translate it): back to decoded, not read. The translator's partial reading f55_reading.md (aligned/f55.txt put into sentences, its '~' probable words counted as holes) scores 0.50 on explicit holes (4/8 sentences), 0.375 plain, hole rate 0.168: the holes in ll. 2, 4, 8-9 and 12 ([?vous] [?par], [?ayt] [?tenu], [?deliberay], [?monstrer] [?bonne], [?sessions]) break half the sentences. Every glossed sibling in this cipher aligned and La Ferriere does not print the passage (Remaining gaps); blocker no-key-material. The partial reading is kept.",
+    "note": "Round 37, 10 Dec 2026: the hooks re-checked on the image and the pairs tokenised as ss; measure.py sense 0.873, 94 read of 112 cipher words (each unread run one word), 4 of 8 clean sentences on explicit holes; still decoded, not read. Verify pass v8, 23 Oct 2026 (the translation wave could not translate it): back to decoded, not read. The translator's partial reading f55_reading.md (aligned/f55.txt put into sentences, its '~' probable words counted as holes) scores 0.50 on explicit holes (4/8 sentences), 0.375 plain, hole rate 0.168: the holes in ll. 2, 4, 8-9 and 12 ([?vous] [?par], [?ayt] [?tenu], [?deliberay], [?monstrer] [?bonne], [?sessions]) break half the sentences. Every glossed sibling in this cipher aligned and La Ferriere does not print the passage (Remaining gaps); blocker no-key-material. The partial reading is kept.",
     "label": "BnF fr. 3181 f. 55, Catherine de Médicis, 31 July 1563",
     "transcription": "f55_v2.txt",
     "decryption": [

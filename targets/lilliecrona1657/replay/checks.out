@@ -1,0 +1,5 @@
+gate B: 217 glossed runs (>=3 groups); mean similarity 0.6622; 200 shuffled keys mean 0.1075 max 0.1801
+sv-modern, no-space model, per char: decode -3.578; 200 shuffled keys mean -6.469 sd 0.403 best -5.438; z 7.2
+same letters shuffled (50): mean -6.173 best -6.103
+language check (the lm.best_language set needs archive.org, refused here; Gutenberg models, no spaces): [(-3.418, 'la/latin'), (-3.557, 'sv-modern/modern'), (-3.861, 'da-modern/modern'), (-4.188, 'en-modern/modern'), (-4.261, 'nl-modern/modern'), (-4.415, 'fr-modern/modern'), (-4.459, 'pl-modern/modern'), (-4.502, 'de-modern/modern'), (-4.891, 'it-modern/modern')] []
+sv-modern (spaces) per char, the read words: -3.161

@@ -59,9 +59,11 @@ Checked 7 Dec 2026 on the 1654-px scan, enlarged; no decode exists to test them 
 
 ## Remaining gaps
 
-- The whole letter. Blocker: no-key-material (no table for the Leopold-Charles II correspondence is held or online).
+- The whole letter. Blocker: no-key-material (no key matched to this exchange; [three candidate sheets and places to seek copies](key_search.md)).
 
 ## Escalation
+
+The November leads below record the starting position. The [December checks](key_search.md) update the sibling, key, print and archive searches.
 
 - Siblings: none known. RES/261/73 (lead 1600, not catalogue 1600) is a different item in the same BNE series: a
   cipher letter of Diego Hurtado de Mendoza to Cardinal Granvelle from Rome, a century earlier, so not a sibling.
@@ -76,5 +78,11 @@ Checked 7 Dec 2026 on the 1654-px scan, enlarged; no decode exists to test them 
 
 ## Files
 
-`transcription.txt`, `profile.json`, `WORKLOG.md`, `solve_homophonic.py`, `img/` (images, git-ignored).
+`transcription.txt`, `profile.json`, `WORKLOG.md`, `solve_homophonic.py`, `check_candidates.py` and `key_search.md` (11 Dec 2026, PR #1783), `img/` (images, git-ignored).
 Catalogue 1599 and the DECODE queue (skip: no record) were updated the same day.
+
+## 11 Dec 2026 — the 1664 Grana excerpt, two Spanish general codes and the Vienna key collection
+
+Cg.52 starts at 100. The letter contains 160 certain groups below 100, ruling out direct use of that general code. The 1664 Grana excerpt gives *F G CA* and *I F CA MA* on certain digit runs, both absent in two Spanish comparison texts. No reading is proposed from it or from the isolated Cg.51 title. [Key comparisons and source references](key_search.md) · [Reproduce the counts](check_candidates.py)
+
+Láng locates Leopold I's key collection in Kt. 16, fasc. 23. Three DECODE sheets (R1673, R1687, R1688) have variable-length, digits-only descriptions in both relevant fields. The assignments remain untested. The source note identifies a same-year letter from Charles to Leopold, both directions of the 1680 Grana correspondence, and where royal letters were copied for the Spanish Council of State. No clear copy of this letter has been found.

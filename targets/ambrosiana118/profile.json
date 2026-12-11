@@ -38,7 +38,7 @@
   "types": [
    "monoalphabetic"
   ],
-  "summary": "Monoalphabetic vowel shift: each vowel written as the next letter (a>b, e>f, i>l, o>p, u>x), consonants unchanged; applied to one word of a heading.",
+  "summary": "Proposed vowel substitution with consonants retained. Both i>k and i>l have been tested. The heading has no independent plaintext or key.",
   "symbol_kind": "letters",
   "distinct_symbols": 6,
   "diacritics": {
@@ -57,7 +57,7 @@
   "word_division": "none",
   "doubled_letters": "not applicable",
   "sibling_key": "none",
-  "notes": "Inferred from the nine letters alone; too short to test statistically. The catalogue says only 'carme cifrato'. Only e, o, i are attested; a>b and u>x are assumed."
+  "notes": "A ciphertext f or p could represent either a consonant left in place or a shifted vowel. The short heading supports several readings under each proposed key."
  },
  "conditions": {
   "prior_solution": {
@@ -80,7 +80,7 @@
   ],
   "sessions": "unknown",
   "first_date": "2026-11-09",
-  "last_date": "2026-11-09"
+  "last_date": "2026-12-11"
  },
  "solution": [
   {
@@ -145,6 +145,12 @@
    "kind": "literature search",
    "what": "Web searches on the incipit, the ballad and 'Carmina edita per' with Manoel/Manuel variants found nothing. The stretch n p f l decodes to 'noel' as in a Manoel/Menoello-type name; a guess only, not counted as a reading.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "Two readers checked the plain Latin around the cryptogram. Expanded fallitur in line 11 and confert in lines 6 and 16. Enumerated and forward-checked both vowel-shift hypotheses for r/x/t at position seven with fixed initial m. The 256 distinct strings give no exact word in the project Latin or Italian lexicon.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -159,6 +165,14 @@
    "none"
   ],
   "notes": "Needs the poem's attribution from other manuscripts or a better image of the heading.",
-  "credits": []
+  "credits": [
+   {
+    "who": "minimumnz",
+    "role": "transcription",
+    "date": "2026-12-11",
+    "note": "With OpenAI Codex: corrected five lines of the plain Latin poem with a second reader, and tested both proposed vowel-shift keys and three readings of the seventh glyph (negative).",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1786"
+   }
+  ]
  }
 }

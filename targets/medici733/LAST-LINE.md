@@ -1,0 +1,54 @@
+# A three-sign sequence on both faces of folio 741
+
+The first three cipher signs on the last line of the verso occur together twice on the recto. The first sign is an upright at the right, with a short foot extending left and two dots to its left. Next comes a horizontal with two descending strokes, one oblique. The third is a horizontal ending in a right upright with a separate short bar above. All three include the same marks in the same places. Their values are unknown. [741r](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134185) · [741v](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134186)
+
+| Passage | First sign | Second sign | Third sign |
+| --- | --- | --- | --- |
+| Recto, cipher line 8 | r8.26 | r8.27 | r8.28 |
+| Recto, cipher line 16 | r16.19 | r16.20 | r16.21 |
+| Verso, cipher line 15 | v15.1 | v15.2 | v15.3 |
+
+A bar between recto lines 15 and 16 could be counted on either line. At r15.17 it sits 32 pixels below the top of a corner, at y1116–17 in the native image. Compare the same underlined corner at r12.13, where the gap is 30–32 pixels. The two examples support assigning the bar to r15.17. The corner below it at r16.19 carries two dots on the left. A possible fourth dotted corner at r17.21 has a clear upper dot, but reverse writing obscures the lower one. It is still marked uncertain.
+
+## Where the ink changes the count
+
+On the last verso line, four more signs can be paired with existing exemplars. The right-terminal horizontal at v15.11 and the double cup at v15.12 match r16.21 and r6.20 respectively. The arm at v15.16 matches r4.2. At v15.24 the foreground cup and overbar match r1.18. The apparent second cup and two low uprights align with r16.3 on the reverse.
+
+The putative sign v15.17 aligns with strokes of r16.12–13. Removing it leaves 26 candidate positions on this line. The ring at v15.18 is centered at x712 and the curled outline at v15.19 at x739. This preserves all subsequent position numbers. At v15.19 the curl, top, right side and part of the lower edge can be traced. One reader favored a bracket open on the left. Another could not distinguish that from a closed rectangle because the recto cup coincides with the left edge. Withdrawing this pairing also leaves the clearly closed rectangle at v10.23 without a confirmed second example. Other open questions, including the crossing at v15.20, are recorded against their coordinates. [Position-by-position decisions](last-line-review.tsv)
+
+## Reproduce the comparison
+
+In this directory, export the revised transcription and inspect the image coordinates with the existing scan tools. The first command needs only Python. For the image checks, fetch the scans with the local fetch-scans.sh script and pass their directory in place of SCANS.
+
+```sh
+python last_line.py > transcription-revised.tsv
+python inspect_signs.py SCANS sequence.png r8.26 r8.27 r8.28 r16.19 r16.20 r16.21 v15.1 v15.2 v15.3
+python inspect_signs.py SCANS bars.png --context r12.13 r15.17 r16.19 r16.21
+python inspect_signs.py SCANS outlines.png --context v15.17 v15.18 v15.19 v10.23 v2.20
+```
+
+The first edition of this export (commit `174f1bbc`) contains 1,107 candidate positions over 38 cipher-bearing lines. Of these, 820 have been assigned to 92 repeated full shapes and 287 have a question mark. Some question marks mark clearly visible singletons. The original observations and confidence are preserved in their own columns so that readers can compare them with each later decision. OpenAI Codex (GPT-6) compared native crops, opposite-face images registered by reflection and two independent model readings of the disputed outline.
+
+## A dotted corner followed by a zigzag
+
+Three places on folio 741 have the same pair of signs. The first sign has its upright on the left, its foot pointing right and two vertically aligned dots below the corner. The second sign steps right, cuts back to the left and continues downward in a long stem. A separate model reading checked the corner and its dots against the registered opposite face before examining the following sign. The third signs diverge, even in the two places where their bodies resemble a seven. [Recto image](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134185) · [Verso image](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134186)
+
+| First sign | Zigzag | Next sign | Reading of the corner |
+| --- | --- | --- | --- |
+| r15.4 | r15.5 | Seven with two dots above | Clear |
+| v8.1 | v8.2 | Seven with two dots below | Clear |
+| v9.6 | v9.7 | Cup with a bar above | Clear |
+| r13.19 | r13.20 | Crossed horizontal with upturned end | Probable. The upper dot intersects a stroke from the verso. |
+
+The export assigns the first three corners to the family v8.1 and leaves r13.19 open. Each of the three assigned examples is followed by the zigzag r2.3. The zigzag itself occurs 19 times and has several other predecessors. For comparison, the foot at r23.19 points left even though it also has two dots below. The corner at r8.26 has its dots at the side. These differences matter when searching for the sequence.
+
+Two further repeated shapes can now be traced. At r9.6, v9.11 and v10.4, two shallow dips sit between horizontal arms, with two upright ticks above. At r9.6 the recto ticks lie at x307–319. The apparent pair to their left is darker on the reverse. At r20.4 and v8.12 a plain curl opens left. The isolated point below r20.4 is about 13 pixels above the crown of the next line's ring, r21.5, and about 31 below the curl. The crossing at v8.19 leaves a possible third curl uncertain.
+
+These and three assignments to existing families bring the transcription to **831 of 1,107 positions assigned to 95 repeated shapes** over 38 lines. The 276 remaining question marks include singletons and disputed readings. The pair gives a constraint for testing a proposed key. Its plaintext value is unknown. [Coordinate decisions](last-line-review.tsv)
+
+```sh
+python last_line.py > transcription-revised.tsv
+python inspect_signs.py SCANS dotted-corner.png --context r15.4 r15.5 r15.6 v8.1 v8.2 v8.3 v9.6 v9.7 v9.8 r13.19 r13.20 r13.21
+python inspect_signs.py SCANS ticks.png --context r9.6 r10.6 v9.11 v10.4 r6.20
+python inspect_signs.py SCANS curls.png --context r20.4 r21.5 v8.12 v8.19
+```

@@ -110,6 +110,7 @@ def join_kongl(text):
 COPY_FIXES = [
     ('willkor: och een Specification', 'willkor: och min Specification'),     # 00008L line 8
     ('på någon wiss tid erhålla', 'på några åhrs tid erhålla'),             # 00010L line 2
+    ('tanka af om', 'tanka om'),                                            # 00008R line 19: 'af' struck through (10 Dec 2026)
 ]
 
 def apply_edits(body):

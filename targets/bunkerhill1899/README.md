@@ -2,6 +2,8 @@
 
 Decoded by **Viktor Kvant** (ORCID `0009-0005-3886-6007`, **Tydverk**).
 
+The [current review count](NOTES.md) is **48/59**. The [July and August source comparison](august_witnesses.md) documents the two spelling corrections confirmed against period texts. The table below preserves the original contributor’s codebook replay.
+
 ## Summary
 
 All five open Class A Bunker Hill & Sullivan Mining & Concentrating Co. telegrams from the 1899 Coeur d'Alene labor troubles (`#5468`, `#5469`, `#5470`, `#5471`, `#5472`, University of Idaho Library Special Collections MG 367) are encoded in **Bedford McNeill's *Mining and General Telegraphic Code*** (New York: American Code Company, 1895; Archive.org `mcneillscodearra00mcnerich`), supplemented by a small company *"New cipher addenda"* (explicitly named in `bunkerhill267`, 23 May 1899) for local people, rival companies, and claims.

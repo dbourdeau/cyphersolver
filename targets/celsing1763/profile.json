@@ -1,0 +1,249 @@
+{
+ "schema_version": 1,
+ "target": "celsing1763",
+ "title": "Gustaf Celsing (Constantinople) to Stockholm, 1763: an unspaced four-digit code with one-digit nulls, glossed in Stockholm (Riksarkivet R0003897)",
+ "documents": [
+  {
+   "id": "despatches_1763_seven_pages",
+   "read": "not read",
+   "shelfmark": "Stockholm, Riksarkivet, Diplomatica Turcica, Gustaf Celsing, SE/RA/2119/2119.1/I/11/43 (1763), image series R0003897, images 9 (left and right), 177, 183, 186, 189, 190",
+   "date": "1763 (00177 and 00189 dated 17 Dec 1763 in a later pencil note)",
+   "year": 1763,
+   "country": "Ottoman Empire",
+   "route": "Gustaf Celsing (Swedish envoy, Constantinople) -> the President of the Chancery / Chancery College, Stockholm",
+   "places": {
+    "from": "Constantinople",
+    "to": "Stockholm"
+   },
+   "language": "Swedish; French (00190)",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "The contemporary Stockholm decipherment written above each cipher row (gloss rows run up to about half a row ahead of the digit rows; the gloss of the first codes of 00177 is at the foot of 00176)",
+    "partial": false
+   },
+   "length": {
+    "tokens": 1383,
+    "distinct": 435,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_segmented.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Viktor Kvant, corpus D (two AI readers, 5,800 of 5,802 digits agreed, adjudicated), Zenodo 10.5281/zenodo.24869538",
+    "image_quality": "good",
+    "notes": "5,802 digits in unspaced rows; codes counted after segmenting by the contributor's rule (replay/replay_celsing.py). 00177 rows 1-2 and 00189 rows 2-3 checked on the images here (11 Dec 2026)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "nomenclator",
+   "homophonic"
+  ],
+  "summary": "Unspaced digit rows. A 1 or 2 opens a four-digit code 1000-2999 (letters, syllables, words: 2750 ä, 1250 e, 1357 för, 1005 och); any other digit at a code boundary is a one-digit null, also in runs at the head and foot of a letter. One table serves Swedish and French (contributor).",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "4",
+   "separation": "contiguous"
+  },
+  "distinct_symbols": 435,
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "unknown",
+  "word_division": "none",
+  "notes": "distinct_symbols = distinct four-digit codes over the seven pages, measured with docs/_check_profile.py --measure --digits on transcription_segmented.txt; nulls not counted.",
+  "diacritics": {
+   "used": false
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Contemporary interlinear decipherment on every page worked (Stockholm, 1764); a key 'Med chiffernyckel' with Celsing's draft to Ekeblad of 3 May 1763 is listed in his papers (SE/RA/721512/II/II, not digitised, issue #208)",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Viktor Kvant (contributor) set the task, locked a plan and a held-out split, and filed the result with a Zenodo deposit; AI agents transcribed, aligned and scored. The maintainer replay (11 Dec 2026, Claude for Daniel Bourdeau) reran the key on his corpus and checked the overlap.",
+  "tools": [
+   "contributor's script celsing_1763.py (read, not run here)",
+   "replay/replay_celsing.py"
+  ],
+  "models": [
+   "AI agents named by the contributor in his deposit (not checked); maintainer replay by Claude (AI agent)"
+  ],
+  "first_date": "2026-12-05",
+  "last_date": "2026-12-11"
+ },
+ "solution": [
+  {
+   "date": "2026-12-05",
+   "kind": "transcription",
+   "what": "Seven pages (77 cipher rows, 5,802 digits) transcribed by two AI readers, 5,800 digits agreed, two settled at 6x zoom (contributor's record).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "statistics",
+   "what": "Lag autocorrelation of the training digits (digit 1: lag 4 = 1.647, lag 8 = 1.565) and the digits after 0 (76.3% are 0, 1 or 2): a fixed two-digit code ruled out; rule found: 1 or 2 opens a four-digit code 1000-2999, any other digit at a boundary is a one-digit null (contributor's record).",
+   "technique": [
+    "frequency analysis",
+    "statistical test"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "key from source",
+   "what": "Key trained on 00009 left and right, 00183, 00186 by alignment with the interlinear glosses: 261 codes, 78.3% training fit. Held out: 00177 SM 0.7197 (shuffled keys max 0.298), 00189 0.6724, pooled 0.6986; French 00190 0.3151 at 44.3% coverage (contributor's figures).",
+   "technique": [
+    "plaintext matching",
+    "EM alignment",
+    "statistical test"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "control",
+   "what": "Blind one-letter homophonic solve (sv17 5-gram) on the segmented Swedish codes against 20 shuffled controls: z = +0.77, no solution (contributor's record).",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "Own replay (replay/replay_celsing.py): his rule and key on his corpus give 00177 SM 0.7197, 00189 0.6724, 00190 0.3151, as he reports. Code by code on 00177: 101 of 170 codes have a value wholly inside a matching block (upper bound), 15 partly, 15 outside, 39 no value; 258 of 403 gloss letters matched. Values that absorbed neighbours (1029 örnyadef, 1107 eenvoyen, 1264 efterhä, 2134 preussis, 2843 stnämde).",
+   "technique": [
+    "plaintext matching",
+    "key matching"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "Clear copy identified: the facit is the contemporary interlinear gloss of each page; the gloss rows run ahead of the digit rows (the last gloss line of 00176 stands over the catchword 6913011 and glosses the first codes of 00177; on 00009 left the row typed as clear glosses the next row's first codes). With the 00176 line added, 00177 scores SM 0.6984.",
+   "technique": [
+    "plaintext matching"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "transcription",
+   "what": "Image check of R0003897_00177 rows 1-2 and 00189 rows 2-3 at 1,400-1,600 px: corpus D agrees digit for digit; 00176 viewed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "literature search",
+   "what": "Repository, leads.json, catalogue.json and issue #208 searched: no record of R0003897; catalogue no. 2242 (Carlson 1736-46, I/9/29) names Celsing only in its literature note; issue #208 lists Celsing's own keys of 1755-64 (SE/RA/721512, not digitised). DECODE (login), Tomokiyo, Lasry not searched.",
+   "technique": [
+    "other"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "reading",
+   "what": "Reading check: the only outcome.texts entry is 'decoded, not read' (the decode with the partial key does not read as sentences on its own; the text of the pages is the contemporary gloss). Class changed from 'already solved' to 'not read', method to the one that obtained the key (adjacent plaintext, the glosses).",
+   "technique": [
+    "other"
+   ],
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Every page worked carries the contemporary Stockholm decipherment between the rows; the contributor's key was recovered from those glosses (adjacent plaintext) and decodes the held-out Swedish pages at SM about 0.7; no unglossed text has been read with it, and the decode itself is not a reading (its only entry is 'decoded, not read'), so the class is 'not read'.",
+  "key_evidence": "Interlinear glosses on the same pages; contributor's held-out SM 0.7197 on 00177 against shuffled-key max 0.298, reproduced here; a code-level count shows at most 101 of 170 held-out codes decoded right and 39 without a value.",
+  "first_break": false,
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "kvant",
+    "role": "new cipher with solution",
+    "note": "transcription, segmentation rule, key from the glosses, held-out tests and blind control, with AI agents; Zenodo 10.5281/zenodo.24869538",
+    "date": "2026-12-05",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1314"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "the interlinear decipherment written in Stockholm above each cipher row",
+    "date": "1764",
+    "source": "https://lbiiif.riksarkivet.se/arkis!R0003897/manifest"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "partial key: 39 of 170 held-out codes on 00177 and 36 of 139 on 00189 without a value; values that carry neighbouring letters",
+    "blocker": "workable",
+    "detail": "rebuild on all glossed pages of R0003897 with the gloss rows aligned, test on a page frozen beforehand"
+   },
+   {
+    "item": "unglossed Duplicats and any bare cipher in R0003897 not checked against the glossed originals",
+    "blocker": "workable"
+   },
+   {
+    "item": "the 1763 key with Celsing's draft to Ekeblad (SE/RA/721512/II/II)",
+    "blocker": "needs-physical-access",
+    "detail": "not digitised (issue #208)"
+   },
+   {
+    "item": "prior art: DECODE (login), Tomokiyo, Lasry, editions",
+    "blocker": "workable",
+    "detail": "DECODE needs a login; the others not searched"
+   }
+  ],
+  "key_file": "../../research/kvant_zenodo_2026-12-05/celsing1763/nyckel.tsv",
+  "notes": "Issue #1314 (deposit celsing1763, research/kvant_zenodo_2026-12-05/INDEX.md). Target folder made in the 11 Dec 2026 replay round.",
+  "texts": [
+   {
+    "doc": "despatches_1763_seven_pages",
+    "label": "Seven glossed pages of R0003897 (00009 left and right, 00177, 00183, 00186, 00189, 00190), codes after segmentation",
+    "transcription": "transcription_segmented.txt",
+    "decryption": "replay/decryption.txt",
+    "language": "sv",
+    "state": "decoded, not read",
+    "note": "The text of these pages is the contemporary interlinear gloss (printed after each page's decode in replay/decryption.txt); the decode with the contributor's partial key scores SM 0.72 against it on held-out 00177. Not counted word by word.",
+    "summary": "Celsing reports from Constantinople on the Prussian envoy Rexin, the Danish court, the French ambassador's news and the Swedish memorials at the Porte (from the contemporary glosses)."
+   }
+  ]
+ }
+}

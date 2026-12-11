@@ -74,6 +74,21 @@ Writing from Stockholm in March 1632 (during Gustav II Adolf's German campaign),
 - Image check: the doubts `16` (198R l. 8), `Ll` (198R l. 9) and the line break in `24.` / `73.` were looked at on
   the reduced scan of 198R and agree with the transcription; `3388` on 195R and 197R is clear.
 
+## Credit (round 37, 10 Dec 2026)
+
+- **Andrew Beling** (issue #1420, opened 7 Dec 2026, 06:54 UTC, with AI agents) first reported the glossed parallel:
+  the two runs of 20 and 23 groups on image 198 stand unchanged, with a contemporary interlinear gloss, in the
+  despatch of 14 March on image 196; the Dunkirkers are written there in clear; *Naboer* is glossed on image 197; and
+  the two recruiting sequences of 195R recur in reversed order on 197R. The November catalogue note had named the
+  glossed neighbouring letter but said the glossed rows were "not this row". The parallel passages were checked on
+  the IIIF images in round 20 and round 37 (`research/vetting_2026-12-07_ajbeling_issues_1418_1420/`).
+- **minimumnz** (PR #1489, 8 Dec 2026, with Gemini) did the work that followed: the transcription of all four pages,
+  the decode from the chancery alphabet and the glosses, the German alphabetical order of the nomenclator, the reading
+  and the translation. Whether the PR used issue #1420 is not recorded.
+- Round 37 also aligned the gloss on 196R with both rows group by group (`alignment_image196.tsv` in the research
+  folder): every one of the 20 and 23 groups has a value from `key.tsv`, correcting the round-20 remark that no
+  individual number had one.
+
 ## Transcription doubts (review)
 
 - 2090 (198R l. 11) - read: 2090; checked: image, decode, transcription (the 14 March copy, 196R, writes the sentence with *Dynkirkarne* in clear); the digits are clear, the code is not in the gloss.
