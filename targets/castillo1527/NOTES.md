@@ -5493,3 +5493,36 @@ for prefix in ("un barco de", "un cargo de", "un barco con", "una carga de",
     phrase = normalize((prefix + " quinze toneladas").replace(" ", ""))
     print(prefix, distance(mask, phrase), distance(mask[:14] + mask[15:], phrase))
 ~~~
+
+### Dictionary neighbors of literal bareo
+
+An unrestricted one-edit search around the five literal
+letters gives *barco* in both the project's Spanish
+lexicon and the pinned LibreOffice word list. The project
+list gives six entries in total: *barco, bare, barro, barto,
+bureo, uareo*. LibreOffice gives eleven: *barbo, barceo,
+barco, baremo, bario, baro, barro, bureo, careo, mareo,
+vareo*. In these lists, only *barco* names a vessel.
+In particular, *barto*, favored over *barco* by the
+unspaced project language model, has no corroboration
+as a ship term in this check. The lists can miss obsolete
+spellings and the result does not resolve the sign at 182.
+[Pinned LibreOffice dictionary](https://github.com/LibreOffice/dictionaries/blob/762abe74008b94b2ff06db6f4024b59a8254c467/es/es_ES.dic)
+
+~~~python
+import gzip
+import json
+
+from capacity_check import distance, normalize
+from capacity_phrase import LEXICON
+
+with gzip.open(LEXICON, "rt", encoding="utf-8") as source:
+    project = json.load(source)
+with open("/tmp/castillo-barco-es.dic", encoding="utf-8") as source:
+    dictionary = {line.strip().split("/")[0] for line in source}
+for words in (project, dictionary):
+    print(sorted(w for w in words if w.isalpha() and 4 <= len(w) <= 6
+                 and distance("bareo", normalize(w)) <= 1))
+~~~
+
+Save the raw pinned dictionary as `/tmp/castillo-barco-es.dic` to replay.
