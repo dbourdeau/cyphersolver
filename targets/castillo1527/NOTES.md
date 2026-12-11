@@ -9343,3 +9343,28 @@ while the three-sign cipher span supplies just
 lump sum introduced by editorial *por*. The Tenerife
 acts concern separate voyages and provide no evidence
 for Castillo's actual payment.
+
+### A charter giving both whole capacity and whole freight
+
+A 12 January 1526 charter of a caravel named *La
+Concepción* explicitly identifies forty toneladas as
+the vessel's capacity and sets the freight for those
+forty at a lump sum of seventy gold ducats. It then
+treats passenger freight separately. This supplies a
+positive parallel for giving capacity and a lump sum
+in the same account. The contract distinguishes the
+cargo measures within a tonelada, specifying 22½
+quintales of pitch or 25 fanegas of wheat. The July
+1527 wheat charter cited above instead uses 26
+fanegas. [Galván Alonso I, act 45, L. 607 f. 38r](https://hdiecan.org/wp-content/uploads/tainacan-items/5/6240/GALVAN-1990-Protocolos-de-Bernardino-Justiniano-1526-1527-tomo-I.pdf#page=80)
+
+On 12 August 1527 a sale of another documented
+caravel named *La Concepción* states its capacity
+as approximately 200 fanegas of grain. The sale
+specifies no tonelada equivalent. Given the differing
+charter measures, converting that figure into a
+vessel tonnage would add an assumption the sale
+does not supply. The documents provide comparisons
+for the vocabulary and structure, with Castillo's
+precise capacity and payment still open.
+[Galván Alonso II, act 1686, L. 608 f. 602r](https://hdiecan.org/wp-content/uploads/tainacan-items/5/6274/GALVAN-1990-Protocolos-de-Bernardino-Justiniano-1526-1527-tomo-II.pdf#page=111)
