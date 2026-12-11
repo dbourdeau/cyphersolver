@@ -98,8 +98,9 @@ dot in the third sign give *eroffenen* (“open”). This spelling
 has the extra e after ff. The former gives *testament* if the second outline is a square.
 I initially saw it as open above. A second reader saw a faint top
 stroke on direct comparison to the two open-top f signs in the
-following line. The conservative replay retains the open-top
-transcription and marks *testament* as a probable reading. The candidate clause is *daß E. L. L. das
+following line. A native-pixel check confirms the faint stroke and
+the replay now gives e. The remaining faint dots keep *testament*
+marked probable. The candidate clause is *daß E. L. L. das
 [?testament] zu gebürlicher zeit eroffenen*.
 
 The father's 1597 will and the subsequent partition are documented,
@@ -154,3 +155,18 @@ at x=1760–1920, y=1266–1300. Both readers recovered *resolviren*.
 In the lower grid, two successive open-right signs can supply
 l and v. The replay holds the weaker interior points open rather
 than spelling the word in full.
+
+
+## The upper stroke in *testament*
+
+Compare native, unresampled S 995 frame 4 crops with upper-left
+coordinates (1819,1140), (1871,1142), (1483,1150) and (1492,1150).
+Use crop sizes 18 × 19, 15 × 19, 14 × 19 and 14 × 20 pixels,
+respectively. The first crop is the second character in the
+proposed *testament*. The next is the e near the end of the same
+word. Both have a faint upper bar linking their uprights. The
+last two are the adjacent f signs in *eroffenen*, open above.
+Nearest-neighbor enlargement keeps the difference visible
+without sharpening. At y=1146 the upper stroke of the disputed
+cell crosses x=1825–1829. Some dots elsewhere in the same word
+remain too faint for a full diplomatic reading.

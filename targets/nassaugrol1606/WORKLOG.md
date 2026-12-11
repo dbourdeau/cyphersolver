@@ -6,3 +6,4 @@
 - 2026-12-11 — Matched Wilhelm Ludwig, Ernst Casimir, Moritz, Hage and Sachen to the key and, where available, the 1609 gloss.
 - 2026-12-11 — Replayed the travel, timing, testament and administration passages. Both readers marked weak dots and uncertain spellings, particularly the second letter of testament and the vowel of ankonft.
 - 2026-12-11 — Matched the repeated *mich* and recovered *resolviren*. The vocabulary table gives ich and probable Sie. Part of the conditional clause remains open. Replayed the sample TSV and compared the output against the recorded readings.
+- 2026-12-11 — Rechecked the second sign of *testament* at native pixels against an e in the same word and the two f signs on the next line. A faint joined upper stroke supports e. Updated the sample replay and retained the probable status.
