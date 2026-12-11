@@ -315,3 +315,7 @@ e. This supplies a spelling comparison for provisional E aribados.
 Calibrated the s/p comparison for the first town noun on accepted word
 initials and all accepted occurrences of sign 24. The models favor p
 in the disputed context but favor s at every accepted sign 24 witness.
+
+Tried all 16 single-sign omissions against the extended capacity list
+on each face. Only position 191 yields exact expressions, all fifteen
+toneladas with que retained. With que withheld, vinte readings also fit.

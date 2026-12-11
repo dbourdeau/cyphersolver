@@ -8724,3 +8724,46 @@ for name in ("Golden Age", "Regional"):
     print("sign 24 votes for s", sum(m < 0 for m in signs_24), len(signs_24))
 PY
 ~~~
+
+### Testing every single omission against the extended capacity list
+
+Combine the full quantity inventory in `capacity_quantities.py`
+with the single-omission test. The inventory includes cardinal,
+distributive, approximate and range expressions, each followed
+by *toneladas*, *toneles* or *toneles machos*. Train separately
+on each face, leaving out the freight and capacity clauses.
+
+On both faces, the only position whose omission admits an exact
+match is **191**. With the *que* evidence included, all matches
+mean fifteen *toneladas*, with the spellings *quince*, *quinse*
+and *quinze*. With every accepted *que* withheld from training,
+*veinte* and distributive *a vinte* also fit, still only with
+position 191 omitted. This extends the boundary test beyond the
+two proposed numbers. The range of answers is conditional on
+the enumerated spellings and on setting aside a visible sign.
+The edition keeps the capacity provisional.
+
+~~~python
+from capacity_quantities import UNITS, letters, phrases
+from capacity_check import distance, normalize, pattern_at, sign_evidence
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+forms = {(kind, number, unit)
+         for unit in UNITS for kind, number in phrases(16 - len(letters(unit)))}
+for face in ("179r", "179v"):
+    for hide_que in (False, True):
+        source = [w for w in rows("word_alignment.tsv")
+                  if w["from"].startswith(face) and w["to"].startswith(face)
+                  and (not hide_que or normalize(w["reading"]) != "que")
+                  and all(int(w["last"]) < a or int(w["first"]) > b
+                          for a, b in ((137, 158), (177, 231)))]
+        mask, _ = pattern_at(signs, sign_evidence(signs, source), 186, 201)
+        for omitted in (None, *range(186, 202)):
+            trial = "".join(c for i, c in enumerate(mask, 186) if i != omitted)
+            hits = [(kind, number, unit) for kind, number, unit in forms
+                    if len(number + letters(unit)) == len(trial)
+                    and distance(trial, number + letters(unit)) == 0]
+            if hits:
+                print(face, hide_que, omitted, sorted(hits))
+~~~
