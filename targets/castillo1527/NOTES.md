@@ -844,3 +844,38 @@ words = [
 ]
 print(pattern_at(signs, sign_evidence(signs, words), 145, 150))
 ~~~
+
+### Capacity supported by the opposite face
+
+For recto positions 186–201, refit the working values from accepted
+verso words only. The combined number and unit give
+`q?in?ae?o?eladas`. Against that mask, *quinze toneladas* and
+*quince toneladas* each cost one edit, *veynte toneladas* costs two,
+and *treynta toneladas* costs three. Replacing *toneladas* with
+*toneles* adds three edits to each of these readings. This comparison
+also excludes the uncertain recto freight signs from the letter
+evidence.
+
+The initial q has just one accepted verso support. Excluding all
+instances of *que* and *nos* yields `??in?ae?o?eladas`. In that
+test fifteen and twenty each cost one edit, while thirty costs
+two. The unit remains better supported than the number. The test
+uses the working transcription of both faces and does not resolve
+the extra sign in the number.
+
+~~~python
+from capacity_check import distance, normalize, pattern_at, sign_evidence
+from replay import rows
+
+signs = [sign for row in rows("decipherment.tsv")
+         for sign in row["reviewed_groups"].split()]
+verso = [word for word in rows("word_alignment.tsv")
+         if word["from"].startswith("179v")]
+reduced = [word for word in verso if normalize(word["reading"]) not in {"que", "nos"}]
+for source in (verso, reduced):
+    pattern, counts = pattern_at(signs, sign_evidence(signs, source), 186, 201)
+    print(pattern, counts)
+    for number in ("quinze", "quince", "veynte", "treynta"):
+        print(number, *(distance(pattern, normalize(number + unit))
+                        for unit in ("toneladas", "toneles")))
+~~~
