@@ -879,3 +879,17 @@ for source in (verso, reduced):
         print(number, *(distance(pattern, normalize(number + unit))
                         for unit in ("toneladas", "toneles")))
 ~~~
+
+### Sensitivity of the landing date to verso readings
+
+With only accepted verso words supplying the sign values, the
+day at positions 62–66 gives `?inco` and the month at 69–73 gives
+`ma??o`. In each of 32 trials removing one normalized verso word
+type at a time, *cinco* and *marzo* remain the unique closest
+numbered day and month in the spelling lists. Removing *causa*
+yields `?in?o` for the day. Removing *mui* yields `?a??o` for
+the month, and removing *cauallo* yields `ma???`. Run
+`python calendar_check.py` for the masks and rankings. This
+checks the chosen day and month spans against the listed
+forms. The landing day and the disputed month sign remain
+conjectural.

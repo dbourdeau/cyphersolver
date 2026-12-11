@@ -63,9 +63,34 @@ def check_whole_clause(signs, training):
         print(f"en {d} de [month]:", best)
 
 
+def check_date_from_verso(signs, words):
+    verso = [word for word in words if word["from"].startswith("179v") and word["status"] == "read"]
+    word_types = sorted({normalize(word["reading"]) for word in verso})
+    full_key = sign_evidence(signs, verso)
+    reduced_keys = {
+        form: sign_evidence(signs, [word for word in verso if normalize(word["reading"]) != form])
+        for form in word_types
+    }
+    for label, start, end, forms in (("Day", 62, 66, DAYS), ("Month", 69, 73, MONTHS)):
+        pattern, counts = pattern_at(signs, full_key, start, end)
+        scores = rank(pattern, forms)
+        best = [word for cost, word in scores if cost == scores[0][0]]
+        print(f"{label} from verso: {pattern}", counts, "closest:", best)
+        stable = 0
+        for omitted, evidence in reduced_keys.items():
+            masked, _ = pattern_at(signs, evidence, start, end)
+            ranked = rank(masked, forms)
+            closest = [word for cost, word in ranked if cost == ranked[0][0]]
+            stable += closest == best
+            if masked != pattern or closest != best:
+                print("Without", omitted, masked, "closest:", closest)
+        print(f"{label} closest set preserved in {stable}/{len(word_types)} omissions")
+
+
 def main():
     signs = [s for line in rows("decipherment.tsv") for s in line["reviewed_groups"].split()]
-    outside = [w for w in rows("word_alignment.tsv") if int(w["last"]) < 60 or int(w["first"]) > 73]
+    words = rows("word_alignment.tsv")
+    outside = [w for w in words if int(w["last"]) < 60 or int(w["first"]) > 73]
     day = outside_reading(signs, outside, 62, 66)
     month = outside_reading(signs, outside, 69, 73)
     for name, pattern, calendar in (("days", day, DAYS), ("months", month, MONTHS)):
@@ -80,6 +105,7 @@ def main():
     print("Exact numbered days:", [word for cost, word in rank(double_holdout, DAYS) if cost == 0])
 
     check_whole_clause(signs, without_causa)
+    check_date_from_verso(signs, words)
 
     print("Recto alone, withholding both the landing date and elapsed time:")
     recto = [w for w in outside if w["to"].startswith("179r") and
