@@ -27,17 +27,17 @@ et che il R(everendissi)mo p(redic)to sia servito. Et qu(an)do che no(n), offerr
 **741bisr, continuing the same sentence**
 
 ~~~text
-le robe n(ost)re [costì?], et che le impegni et truovi denari, et così anchora,
+le robe n(ost)re costì, et che le impegni et truovi denari, et così anchora,
 acceptan(d)o lei el partito, ve ne adopererete, facendoli intendere le
 spese n(ost)re passate et p(rese)nti, et quanto havemo perso, et in quanti
 bisogni ci troviamo, come dovete esser assai b(e)n informato, et max(im)e el
-Boninsegni, ch(e) [costì?] si trovò a q(ue)i giorni, et Dio sa quanto volentieri
+Boninsegni, ch(e) costì si trovò a q(ue)i giorni, et Dio sa quanto volentieri
 servirìamo et liberam(en)te, qu(an)do la possibilità ne fussi. Bene valete.
 Florentiae xiiij Maii M.D.xxij.
 [subscription]
 ~~~
 
-In the damaged line beginning *vito*, readers agree on *per el S.re don Gio. de mille* and *dovemo haver*. The next word after *mille* may be *ritrati*. The strokes farther right have been read as *delli nove[…]* and *della mone[…]*. The earlier *mille ducati* has a clear tall initial *d* in *ducati* that the disputed word lacks. The sum's source and the identity of the person who may speak to *sua Excellentia* remain open. On 741bisr another reader transcribes *così* at both places marked *costì?*.
+In the damaged line beginning *vito*, readers agree on *per el S.re don Gio. de mille* and *dovemo haver*. The next word after *mille* may be *ritrati*. The strokes farther right have been read as *delli nove[…]* and *della mone[…]*. The earlier *mille ducati* has a clear tall initial *d* in *ducati* that the disputed word lacks. The sum's source and the identity of the person who may speak to *sua Excellentia* remain open. On 741bisr an earlier reader transcribed *così* in both locative phrases. The [same-line spelling comparison](#costì-and-così-on-741bisr) favors *costì*.
 
 ## Schiner's instructions from Rome, 15 May 1522
 
@@ -247,3 +247,34 @@ box = (510, 1216, 1210, 1321)
 verso.crop(box).save("damaged-line.png")
 reverse.crop(box).save("damaged-line-reverse.png")
 ~~~
+
+## Costì and così on 741bisr
+
+The first line of 741bisr contains two useful
+examples in the same hand. On the 1272 × 1778
+archive image the group after *robe n(ost)re*
+is in x273–419, y188–260. Between the long
+descending **s** and dotted **i** a distinct
+ascender rises and returns to a short shoulder.
+In the same line, *così anchora* at x968–1123,
+y182–251 shows the long **s** followed directly
+by the dotted **i**, with no comparable extra
+stroke. The disputed group after *Boninsegni,
+ch(e)* at x326–505, y448–520 shows the same
+extra ascender before **i** as the first group.
+The ordinary *si* immediately after it also
+has only the long **s** and dotted **i**.
+Read both disputed groups as *costì*.
+
+In the pledge instructions this gives “our
+goods there”. Later it says that Boninsegni
+“was there at the time”. Historical usage
+allows *costì* to refer to the place of the
+addressee or to a place already understood
+in context. These readings suggest that the
+recipient knew where the goods were and that
+Boninsegni had been there. Neither occurrence
+names the place or establishes the recipient's
+identity.
+[741bis recto scan](https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100137/A0001671.ptif/full/full/0/default.jpg)
+· [TLIO, *costì*](https://tlio.ovi.cnr.it/voci/009017.htm)
