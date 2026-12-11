@@ -929,3 +929,19 @@ for source in (recto, verso):
     for title in ("gobernador", "governador", "justicia", "alcalde", "teniente", "capitan"):
         print(title, distance(office, title))
 ~~~
+
+### Does the verso governor title mark the missing vowel?
+
+In the publisher's 530-by-735-pixel verso plate, the transition
+from the proposed b to r is at approximately x=303–345,
+y=273–287 (f. 179v.11.12–13). The b form has a low loop and an
+upper stroke extending right. The next sign has a wide upper
+bar and a lower loop. The interval between them has no distinct
+small sign at the plate's resolution. A faint dash near the top
+of the gap cannot be tied to either sign. The crop therefore
+supports leaving the supplied e in brackets. It gives no secure
+mark of intentional contraction. The printed 1537 *govrnador*
+parallel still shows that a missing vowel occurred in the
+region's documentary record.
+[Publisher’s verso plate](https://journals.openedition.org/caravelle/docannexe/image/672/img-2.png)
+· [1537 testimony, f. 14r](https://sajurin.enriquebolanos.org/docs/AVB-CS-T5-DOCUMENTO%20381.pdf#page=28)
