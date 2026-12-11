@@ -23,3 +23,5 @@
 - 10 Dec 2026 (minimumnz with OpenAI Codex). Compared the break on 0039 with 0050, 0054–0055 and the plain pages 0059–0060. Checked the thirteen extra groups against WE028, corrected two abbreviated country names in the plain transcription, and re-examined the uncertain month numeral on 0055. [Collation and source images](beling/frame39/copies_0039.md).
 
 - 10 Dec 2026 (minimumnz with OpenAI Codex). Collated the list of agents on 0050 and 0055 with 0060 and checked the two adjacent surnames against historical records. Rechecked *vicinity* and *troops* on 0054 right. [Groups and evidence](beling/frame39/agents_0050_0055.md).
+
+- 11 Dec 2026 (minimumnz with OpenAI Codex). Checked the No. 18 groups 131 and 1040 on frame 0112 with a separate manuscript reader. Compared the repair values and same-author controls, kept 1457 as a whole-word conjecture, and replayed the word count. [Results](beling/letters/1814-09-20_No18/reading.txt).
