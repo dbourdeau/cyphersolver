@@ -512,7 +512,7 @@ verso the corresponding counts were 6 and 4 out of 45 each at
 the ends and 87 out of 327 in the interior. These are counts in
 the reviewed stream, so they describe the unresolved work and
 also reflect which signs have been examined. Recto line 17 had
-the most unresolved positions on a single line, 15 of 33.
+the most unresolved positions on a single line, 14 of 33.
 
 At **r17.1**, a dark upright crosses a short horizontal, matching
 the plain cross at **r1.3**. The curved and slanted writing visible
