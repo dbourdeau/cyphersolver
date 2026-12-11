@@ -892,6 +892,15 @@ and the third closed. The fourth is a bare lower-right
 corner, and the fifth has the top-left outline. This gives
 `{fpz}{hr}{eoy}i{akt}`, still without a secure word.
 Handwriting intervenes between this group and *verhinderen*.
+In frame 4 x=1310–1620, y=1065–1115, the first two
+handwritten words resemble *der es*. Closer to the
+verb, the clear writing ends in a word with a tall
+medial stroke and a descending finish compatible with
+*-lich*. A possible reading is *leichtlich*
+(“easily”). The interpretation *der es … leichtlich
+verhinderen* would refer to someone who could hinder
+it. The antecedent of *der*, the object of *es*, and
+the intervening words remain uncertain.
 The script immediately after *verhinderen* may begin
 *die ich habe*, but its antecedent and the function of
 *verhinderen* in the sentence remain unresolved.
