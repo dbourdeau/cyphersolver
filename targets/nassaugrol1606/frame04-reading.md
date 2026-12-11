@@ -296,3 +296,17 @@ and the proposed *neutraliteit*. The first is followed
 by clear *bey*, a circular sign with two short legs, and
 probable *belangt* (“concerns”). Moritz appears next
 after clear *haben*. The circular sign probably reads *Cleve*.
+
+### The words after Moritz
+
+After the probable Cleve clause the text has clear *haben*,
+the crossed square for Moritz, clear *es*, and two cipher
+runs separated by a short handwritten word. The first run
+has four cells and the second seven. Compare frame 4
+x=1558–1696, y=1518–1537 against frame 3 x=1552–1696,
+y=1504–1524. The scan pair preserves the two uprights of the
+second run's open-top cell and the closed box at its end.
+The last two corners in the four-cell run have weak right
+strokes. Both sequences are in the replay with the points
+withheld. Clear *und* follows the second run, then a
+four-point sign. The predicate of the clause remains open.
