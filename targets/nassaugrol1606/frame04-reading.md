@@ -170,3 +170,25 @@ Nearest-neighbor enlargement keeps the difference visible
 without sharpening. At y=1146 the upper stroke of the disputed
 cell crosses x=1825–1829. Some dots elsewhere in the same word
 remain too faint for a full diplomatic reading.
+
+## The practical conditions for the journey
+
+A further seven-sign group at the start of the line after the
+second *meine* gives `m{blv}glich`. Two readers independently
+recovered *mvglich*, that is *müglich* in period spelling
+(“possible”). The second cell's outline is open to the right,
+so the literal grid reading uses V as the vowel. Its two points
+cannot be counted separately. The native crop on frame 4 is
+x=1307–1383, y=799–827. The following clear and cipher mixture
+still contains gaps. The clear word just before *bedacht bin*
+has been read as *allein* and as *allweg* by the two readers.
+
+A later clear phrase *bey dieser* precedes the alphabetic run
+`gelege{dnx}{akt}hei{akt}`. Both frames show a top-left corner
+between the n and h, and the word ends in the same basic shape.
+The leading reading is *gelegentheit* (modern *Gelegenheit*,
+“occasion”). *Gelegenkheit* remains possible if the interior
+corner carries the point for k. The point count is unresolved.
+Compare frame 4 x=1800–1935, y=937–977 with the exposed right
+strip of frame 3 x=1800–1935, y=920–965. Both frames show the
+same manuscript.
