@@ -222,3 +222,5 @@
 - 2026-12-12 — Tested 72 ordered place-name pairs against the reduced faces. León e Granada is uniquely exact, with Naco e Granada second.
 
 - 2026-12-12 — Repeated the town-name comparison after withholding up to three additional word types. The recto always selects León e Granada. The verso admits Naco e Granada only when Hernandes is withheld.
+
+- 2026-12-12 — Withheld the whole crossing and town report, then up to three further word types per face. The proposed freight clause ending in hasta que fits throughout, ahead of the same-year flete e pasaje comparator under both treatments of the blot.

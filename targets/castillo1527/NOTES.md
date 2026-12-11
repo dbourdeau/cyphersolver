@@ -6076,6 +6076,39 @@ for face in ("179r", "179v"):
         print(phrase, distance(mask, spelling), distance(mask[:6] + mask[7:], spelling))
 ~~~
 
+#### Withholding more of the letter
+
+Exclude the whole crossing (137–277) and town report
+(417–573) as sources for the key. Then withhold up to
+three more distinct word types from each face. Across the
+3,303 recto and 469 verso exclusions, the tested form
+ending in *hasta que* always fits at zero edits under
+the corresponding treatment of mark 148. *Flete e pasaje*
+requires at least two edits if the mark counts and at
+least one if it is omitted. The smallest margin occurs
+on the verso after excluding both *la* and *setenta*.
+This comparison leaves the mark and the initial letter of
+*hasta* unresolved.
+
+To repeat, set `excluded = ((137, 277), (417, 573))`
+in the preceding recipe, add `from itertools import combinations`
+before the face loop, and run this inside that loop.
+
+~~~python
+    types = sorted({normalize(w["reading"]) for w in words if w["status"] == "read"})
+    for size in (1, 2, 3):
+        margins = []
+        for omitted in combinations(types, size):
+            source = [w for w in words if normalize(w["reading"]) not in omitted]
+            mask, _ = pattern_at(signs, sign_evidence(signs, source), 142, 158)
+            shorter = mask[:6] + mask[7:]
+            assert distance(mask, "porfleytehastaque") == 0
+            assert distance(shorter, "porfletehastaque") == 0
+            margins.append((distance(mask, "porfleteepasaje"),
+                            distance(shorter, "porfleteepasaje")))
+        print(face, size, len(margins), [min(scores) for scores in zip(*margins)])
+~~~
+
 ### A later freight entry with the same recipient name
 
 A search for Castillo and freight also retrieves a 1579
