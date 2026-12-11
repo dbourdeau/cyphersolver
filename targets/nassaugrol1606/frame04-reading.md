@@ -432,3 +432,18 @@ to this reply.
 [1596 letter and transcription](https://ol.wittich.de/titel/1630/ausgabe/40/2025/artikel/00000000000049897848-OL-1630-2025-41-40-0)
 · [Royal Collections, Ernst Casimir](https://www.koninklijkeverzamelingen.nl/stamboom/ernst-casimir)
 · [National Archives, Nassause Domeinraad, 6035](https://nationaalarchief.nl/onderzoeken/archief/1.08.11?page=158)
+
+## The writer's presence
+
+Between clear *meine* and *bey dieser* is a nine-cell run
+(frame 4 x=1534–1630, y=926–946). Its first four cells
+repeat g-e twice. The next cells fit *nwe*, followed by
+an ambiguous cell and a top-left corner. If the eighth
+cell is open to the left and carries one point, the
+whole run reads *gegenwert*. The faint left side of the
+eighth cell can also look like part of a closed box.
+The probable sense is “my presence in these difficult
+circumstances”. The Deutsches Wörterbuch records
+*gegenwert* in the sense of presence.
+
+[Historical forms of Gegenwart](https://lautwandel.de/lemma/gegenwart)
