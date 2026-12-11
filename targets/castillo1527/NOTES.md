@@ -9590,3 +9590,19 @@ comparison with the copy.
 [Unrelated digital record 4840](https://bibliotecadigital.rah.es/es/consulta/registro.do?id=4840)
 · [Muñoz catalogue, item 718](https://books.google.com/books?id=P3EC_J_obAEC&pg=PA399)
 · [Academy reproduction service](https://www.rah.es/reproduccion-de-documentos-2/)
+
+The digital library's advanced form has title and author
+fields but no separate shelfmark field. A search for the
+quoted name `"Rodrigo del Castillo"` returned no item
+records. The unquoted query returned nine unrelated
+records. A `Honduras Nicaragua Castillo` query also
+returned no item records, and the quoted recipient's
+name returned later genealogy. As a control for another
+item in the same physical volume, the quoted
+`"Conquista i población del Perú"` returned no item
+records, although a published reference locates it at
+9/4840, ff. 149–178. These searches establish the limits
+of the catalogue retrieval attempted here. They leave the
+digitization status of the volume open.
+[Academy advanced search](https://bibliotecadigital.rah.es/es/consulta/busqueda.do)
+· [Reference to the same volume, bibliography](https://journals.openedition.org/bifea/pdf/4828#page=186)
