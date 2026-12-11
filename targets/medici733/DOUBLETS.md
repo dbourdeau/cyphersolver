@@ -470,3 +470,119 @@ python targets/medici733/context_predictions.py
 python targets/medici733/inspect_signs.py SCANS /tmp/medici-r22-flanks.jpg \
     r22.14 r22.21 r6.14 r12.9 r22.17 r22.24 r22.19 r11.2 r10.18
 ~~~
+
+### Predicting the following base across folio 741
+
+Run `python targets/medici733/successor_bases.py` from the repository root.
+Use the 873 assigned positions in the 1,107-position export. For each
+recto base, take its immediate same-line successors with classified
+bases. Retain every base with at least three such observations and
+only one successor base. Ignore detached marks when fitting the rules.
+Neither an unknown position nor a line break can be crossed.
+
+| Recto base | Predicted next base | Recto | Verso |
+| --- | --- | ---: | ---: |
+| Crossed right-terminal bar | Arm projecting right | 7/7 | 1/1 |
+| Bar with two downstrokes | Arm projecting right | 4/4 | 4/5 |
+| Squared loop with slant | Right-terminal bar | 4/4 | 6/6 |
+
+The squared loop previously studied between two flanks also predicts
+the following base when the preceding sign varies. Across both faces
+the following bar occurs bare, with a raised seven, an overbar or two
+upper dots. The unclassified v7.19 is excluded. Its original description
+agrees with the base prediction, but the [dots remain uncertain](NOTES.md#two-dots-over-the-terminal-at-v719).
+The other unscored successor, r6.19, is described as a left upright
+with a right arm. Neither observation enters the score.
+
+The exception is v3.18–19. The low curl and terminal upright at
+v3.19 compare well with v10.28. Retain the exception. The rules do
+not establish that a pair represents one unit, or that either member
+can be dropped.
+
+~~~sh
+python targets/medici733/inspect_signs.py SCANS /tmp/successors.png v3.18 v3.19 v10.27 v10.28 r6.23 r6.24 v2.18 v2.19 v7.19 r6.19
+~~~
+
+With all trigger positions fixed, shuffle the other classified verso
+bases within each detached-mark class, including a separate bare class.
+None of 10,000 shuffles reached 11/12. A narrower comparison fixes
+the actual twelve successors and redistributes the six predictions
+of an arm among them. Seven of 924 allocations get at least eleven
+right. Counting each distinct ordered pair of full signs on the verso
+once gives 7/8 correct, matched or exceeded in 4 of 56 allocations.
+Only three distinct full pairs are absent from the recto. These give
+two hits (v7.23 and v7.29) and the miss at v3.19.
+
+These are exploratory comparisons. Both faces were examined before
+selecting this test, and repeated passages affect the counts. The
+pattern can guide review of bases. It supplies no letter values.
+
+### Do those pairs encode consonant–vowel syllables?
+
+The shared vowel order from the three starters performs poorly when
+extended to the same endings after other bases. No plaintext is assigned.
+
+Use the same [Machiavelli text and vowel model](mark_trial/README.md).
+For this trial each of the three starters represents an unknown consonant.
+The mark on its predicted successor selects one of five vowels. The model
+averages over consonants using the frequencies of written consonant–vowel
+pairs within words. It assumes all five marks are available to each
+starter. Each face gets a separate fit with equal prior weights on all
+120 vowel orders.
+
+| Starter | Recto counts | Verso counts |
+| --- | --- | --- |
+| Squared loop | 1 0 0 0 1 | 1 1 0 0 4 |
+| Bar with two downstrokes | 1 0 1 2 0 | 1 0 1 2 0 |
+| Crossed terminal bar | 1 1 0 0 2 | 0 0 0 1 0 |
+
+Columns run overbar, upper dots, lower dots, rising curl, raised seven.
+The five bare endings, two unresolved endings and the lower curl on
+the exceptional v3.19 fall outside the trial. Of 29 occurrences, 21
+supply a mark. Both faces favor *i a u o e*, with only 2.4% and 3.2%
+of the respective model weights. Deleting a single observation leaves
+this order first, including ties, in 5/10 recto and 4/11 verso fits.
+The two-downstroke counts are identical across faces.
+
+As a check on extending that reading, keep both ending bases and the
+five marks, but take every other classified preceding base on the
+same line as a potential consonant. The proposed order ranks 113/120
+on 34 recto examples and 116/120 on 21 verso examples. Requiring at
+least two examples per preceding base on that face gives ranks 103/120
+and 101/120. These other combinations may have different functions.
+The check argues against applying the proposed key generally. It
+cannot exclude a special use confined to the three starters.
+
+A separate check removes both members of all three pair types from
+the training face, preserving gaps. The existing alternation routine
+groups bases to maximize transitions between two classes. The two
+ending bases fall in opposite classes on both faces, including 23/23
+recto and 13/15 verso fits omitting one line at a time. These fits
+overlap. Class names have no phonetic interpretation.
+
+Applying each partition to the opposite face, the base immediately
+before the squared loop shares a class with the base immediately
+after it in 9/9 scorable cases. Counting each directed training edge
+once gives the same result. Six of the nine left neighbors are
+left-opening brackets, two are right-terminal bars and one is a cross.
+For the other two starters combined, agreement is 6/11. With full
+marked signs and distinct directed training edges the squared loop
+result falls to 6/9. These observations motivate keeping the squared
+loop separate in future trials. They do not establish a syllable.
+
+Run from the repository root with NumPy and the checksum-verified
+book used in the earlier mark trial.
+
+~~~sh
+python targets/medici733/pair_roles.py
+python targets/medici733/pair_vowels.py /tmp/medici733-pg56498.txt
+~~~
+
+The two terminal-bar comparisons necessarily agree by identity.
+Excluding identical outer bases leaves 4/4 on the verso and 3/3
+on the recto. As a comparison, keep the same right-terminal ending
+and require a classified middle base outside the three starters.
+With unequal outer bases, class agreement is 4/10 on the verso and
+8/18 on the recto. The seven loop hits reduce to just two different
+outer base combinations across both faces. Six occurrences repeat
+the bracket comparison. Treat the seven as dependent observations.
