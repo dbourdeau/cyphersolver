@@ -3805,3 +3805,66 @@ Replay with the earlier landing-date snippet.
 On the combined mask, replace its third character
 with `c` or `e` before scoring the numbered and
 unnumbered dates.
+
+### Counting enclosed spaces in the two closed eights
+
+The native bitonal plates distinguish the two
+closed signs from the closest ordinary eight on
+verso line 12. In the upright 1100 × 1700 images,
+the letter-day sign at r.4.7 encloses white areas
+of **9 and 18 pixels**. The initial of the second
+*causa*, v.12.18, encloses **16 and 62 pixels**.
+The ordinary eight at v.12.13, the **a** in
+*recaudo*, encloses only **13 pixels**. Its upper
+arm ends short on the left, leaving that part
+open to the background. All three results agree
+whether diagonally touching white pixels are
+counted as connected or kept apart. This uses
+the embedded bitmap without resizing or changing
+its threshold. It supports the shared shape
+label at r.4.7 and v.12.18. The date still borrows
+**c** from one word, *causa*, and the first **c**
+in *cinco* remains a separate conjecture.
+[Mena García, printed pp. 251–252, PDF pp. 33–34](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
+
+Extract each native image separately with
+`pdfimages -f 33 -l 33 -png mena.pdf recto` and
+`pdfimages -f 34 -l 34 -png mena.pdf verso`.
+From that directory run:
+
+~~~python
+from collections import Counter
+from pathlib import Path
+from PIL import Image
+
+crops = (
+    ("recto-000.png", (565, 650, 592, 689), "r.4.7"),
+    ("verso-000.png", (744, 668, 777, 696), "v.12.13"),
+    ("verso-000.png", (940, 670, 970, 699), "v.12.18"),
+)
+for file, box, ref in crops:
+    with Image.open(Path(file)) as scan:
+        crop = scan.transpose(Image.Transpose.ROTATE_90).crop(box).convert("1")
+    for diagonals in (False, True):
+        offsets = [(dx, dy) for dx in (-1, 0, 1) for dy in (-1, 0, 1)
+                   if (dx or dy) and (diagonals or dx == 0 or dy == 0)]
+        white = {(x, y) for x in range(crop.width) for y in range(crop.height)
+                 if crop.getpixel((x, y))}
+        holes = Counter()
+        while white:
+            stack = [white.pop()]
+            area = 0
+            touches_edge = False
+            while stack:
+                x, y = stack.pop()
+                area += 1
+                touches_edge |= x in (0, crop.width - 1) or y in (0, crop.height - 1)
+                for dx, dy in offsets:
+                    neighbor = x + dx, y + dy
+                    if neighbor in white:
+                        white.remove(neighbor)
+                        stack.append(neighbor)
+            if not touches_edge:
+                holes[area] += 1
+        print(ref, diagonals, sorted(holes.elements()))
+~~~
