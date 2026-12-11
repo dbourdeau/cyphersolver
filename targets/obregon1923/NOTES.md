@@ -1,6 +1,6 @@
 # Alvaro Obregon to Francisco R. Serrano, 14 November 1923 (`obregon1923`, Catalogue #5510)
 
-**Status:** Solved (read in full, 100.0% verbatim, ciphertext-only).
+**Status:** Key recovered from ciphertext-only; read in full (139/139 characters, 26/26 words, 0 slips).
 
 ## Historical Context
 
@@ -28,7 +28,7 @@ Training-only diagnostics on Groups `G01-G21` (`N = 105`, `V = 19`, `IC = 0.0699
 ## Pre-Registered Holdout & Statistical Validation
 
 1. **Layer-1 & Layer-2 DigiCert RFC 3161 freezes:** `PRE_DECODE_SPLIT_SHA256SUMS.txt.tsr` and `PRE_HOLDOUT_KEY.sha256.tsr` both verify `Verification: OK` via `openssl ts -verify` prior to unmasking Holdout.
-2. **Official `tools/holdout/measure.py`:** `PROTOCOL_v1.json` contained a parameter typo (`min_groups: 30` instead of `4`, exceeding `measure.py`'s hardcoded `max_groups=8`), producing `0.0000` for real and all 9,999 controls; `v1` is preserved untouched per `tools/holdout/README.md`. `PROTOCOL_v2.json` (`min_word=4, min_groups=4`, same untouched 19-letter `key_v1.tsv` and 34-char `holdout_v1.txt`, 9,999 controls) scored `lex = 0.5152` vs `ctrl_mean = 0.1012` (`best_ctrl = 0.5455`, `z = +4.02`, `p = 0.0011`, `10/9,999`), limited by `max_groups=8` excluding 9-letter `surgieron` and splitting `gobierno` at unmapped `x`. `tools/holdout/check.py obregon1923` returns `result: valid` (`2 result(s) checked.`).
+2. **Official `tools/holdout/measure.py`:** `PROTOCOL_v1.json` contained a parameter typo (`min_groups: 30` instead of `4`, exceeding `measure.py`'s hardcoded `max_groups=8`), producing `0.0000` for real and all 9,999 controls; `v1` is preserved untouched per `tools/holdout/README.md`. `PROTOCOL_v2.json` (`min_word=4, min_groups=4`, same untouched 19-letter `key_v1.tsv` and 34-char `holdout_v1.txt`, 9,999 controls) scored `lex = 0.5152` vs `ctrl_mean = 0.1012` (`best_ctrl = 0.5455`, `z = +4.02`, `p = 0.0011`, `10/9,999`), limited by `max_groups=8` excluding 9-letter `surgieron` and splitting `gobierno` at unmapped `x`. `tools/holdout/check.py obregon1923` returns `result: valid` (`2 result(s) checked.`). Both results read **`verdict: NOT VALIDATED`**: in v1 every score is 0, and in v2 the best control (`0.5455`) is above the real score (`0.5152`), so the official measure does not validate the key on its own; the 34-character holdout is too short for the lexical metric. The key rests on the plaintext itself (one complete Spanish sentence, no slips), `docs/_validate.py` (`pass`) and the supplementary test below. (Added in review, 11 Dec 2026.)
 3. **Supplementary 9,999-control `es-modern` `o5_ns` unseen-Holdout test:** On the exact same untouched `key_v1.tsv` and `holdout_v1.txt`, `real = -1.6236` vs `ctrl_mean = -5.9506` (`sd = 0.8080`, `best = -3.2505`), `z = +5.36`, `0/9,999` (`p = 0.0001`).
 4. **Official `docs/_validate.py` (`es-modern`, 139 tokens, 20 types, 6.95 tokens/type):** `reading = -1.991` (polyphony `0.0`), random keys `-7.300` (`z = 7.0`, `p = 0.005`), shuffled refit `-3.791` (`z = 15.8`), annealer power `-2.732`, **`verdict: pass`**. Negative control (`--control`) returned `verdict: underdetermined` (`z = 0.1`).
 
