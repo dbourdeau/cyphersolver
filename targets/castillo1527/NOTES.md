@@ -5033,3 +5033,42 @@ to whether that written position counts.
 Replay with the previous landing-date comparison, using
 `f"?n?in{value}odemar?o"` as the mask for each
 `value` in `string.ascii_lowercase`.
+
+### Testing other hundreds in the freight amount
+
+Extend the candidate comparison from 500–599 to 100–999,
+using one trial spelling for each amount. Keep the
+charter and danger passage at 137–277 and all the word
+types in the price out of the evidence. **520 pesos** is
+the unique exact fit on each face independently. The
+nearest amount outside the 500s is **220 pesos**, at four
+edits on the recto and three on the verso. **530 pesos**
+costs three on each face. This checks the hundreds as
+well as the tens without treating the 300 pesos in the
+20 May letter as a candidate for the same expense.
+
+Replay from this directory:
+
+~~~python
+from candidate_check import number_spellings
+from capacity_check import distance, normalize, pattern_at, sign_evidence
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+words = rows("word_alignment.tsv")
+price_types = {normalize(w["reading"]) for w in words if 205 <= int(w["first"]) <= 231}
+hundreds = "ciento dozientos trezientos quatrocientos quinientos seyscientos setecientos ochocientos nouecientos"
+for face in ("179r", "179v"):
+    source = [w for w in words if (int(w["last"]) < 137 or int(w["first"]) > 277)
+              and w["from"].startswith(face) and w["to"].startswith(face)
+              and normalize(w["reading"]) not in price_types]
+    mask, _ = pattern_at(signs, sign_evidence(signs, source), 205, 231)
+    scores = []
+    for hundred, prefix in enumerate(hundreds.split(), 1):
+        for rest, suffix in {0: "", **number_spellings("un")}.items():
+            number = prefix + ("e" + suffix if rest else "")
+            phrase = normalize((number + "pesosdeoro").replace(" ", ""))
+            scores.append((distance(mask, phrase), 100 * hundred + rest))
+    print(face, min(scores), min(x for x in scores if x[1] // 100 != 5),
+          next(x for x in scores if x[1] == 530))
+~~~
