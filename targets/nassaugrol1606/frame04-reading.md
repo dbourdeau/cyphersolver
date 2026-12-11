@@ -69,8 +69,14 @@ point for s would sit. The next group begins after
 a larger gap. Its first five cells give `gefah`
 directly under the lower grid. Heavy ink at the
 transition to the following handwriting obscures
-the last bracket. The final r in *gefahr* remains
-conjectural, as does the full clause around the pair.
+the last bracket. A wider crop (x=1520–1690,
+y=1023–1060) shows the ink expanding toward
+the first cursive stroke. The next clear group
+contains three spaced initials, provisionally
+*E. L. L.*, like the plural address in the reply
+clause. The word between the ink-heavy sign and
+those initials is unclear. The final r in *gefahr*
+and the full clause around the pair remain open.
 
 In x=1540–1750, y=1048–1086 the two alphabetic runs give
 `i{cmw} a{dnx}fa{dnx}g`. Both readers recovered *im anfang*. Clear *halb* follows a faint
