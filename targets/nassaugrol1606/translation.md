@@ -53,3 +53,27 @@ The photographed passage begins in frame 4 around y=1120 and
 continues through y=1300. The [reading notes](frame04-reading.md)
 give the image coordinates for individual groups and the
 [decoding output](frame04-replay.txt) records the unresolved letters.
+
+## German reading of the postscript through the departure passage
+
+> […] [?an] **[?kommen]** […]
+>
+> […] zu **[?marchiren]** […]
+>
+> **[?gantzen] K [?alhie angelangt]** [?gewest, daß] **Moritz** [?die]
+> **[15 cipher signs]** […]
+>
+> […] **[?gelegen]** [?nit haben] **[9 cipher signs]** [?können] […]
+>
+> […] und mit […] **[?kranckheit]** [?vberfallen worden], [?dar bey] […]
+>
+> […] **K** […] [?ich] **[?consvmiren]** [?wil], [?und ich]
+> **[?derhalben]** […] **K gie [?vfzvbrechen]**
+
+Each block follows a line of frame 4, from y≈1384 to y≈1508.
+The three instances of **K** are copied as written. **gie** is the
+letter-by-letter decoding of three signs and has no secure reading
+as a word. The manuscript sequence leaves open who arrived, who
+fell ill, and whether the writer is the subject of the departure
+clause. See the [reading notes](frame04-reading.md) and the
+[decoding output](frame04-replay.txt) for individual signs.
