@@ -767,6 +767,13 @@
     "provenance": "contributed",
     "credits": [
       {
+        "who": "mcbratney",
+        "role": "transcription",
+        "note": "a001 (RA Allmänna Fredskongresser vol 31, file vol_31_01 pp. 1-2): the four cipher lines decoded with KEY_v10 (PR #1779) and the clear text round them transcribed in full with a blind second reading (PR #1797), with AI agents",
+        "date": "2026-12-10",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/1797"
+      },
+      {
         "who": "contemporary",
         "role": "key or decipherment used",
         "note": "the Swedish chancery's interlinear decipherment of Bonde's despatch of 11/21 Nov 1675 (R0003797 images 102-106), from which the key was rebuilt",
@@ -1210,7 +1217,7 @@
           "date": "2026-12-10",
           "note": "Read as one Swedish sentence against the translation: 'esperera uti så swåre och farlige coniuncturer fäderneslandet kunna endast therigenom salueras'. Decryption unspaced, word division made in the reading; every unit spelt by KEY_v10 values, no holes, no emendation (ledger re-run). Short: 12 cipher words, 82 numbers."
         },
-        "summary": "One ciphered sentence in a letter from the envoy in Paris to the Swedish ambassador at the Nijmegen congress: in such grave and dangerous conjunctures the fatherland can only thereby be saved. What 'thereby' refers to is in the clear text around it, transcribed only in part.",
+        "summary": "One ciphered sentence in a letter from the envoy in Paris to the Swedish ambassador at the Nijmegen congress: in such grave and dangerous conjunctures the fatherland can only thereby be saved. The clear text around it, transcribed in full with a blind second reading (vol31_a001/cleartext_v1/, PR #1797), makes 'thereby' most likely the peace work at Nijmegen entrusted to Oxenstierna.",
         "note": "Held-out test of KEY_v10 (in this repository since 13 Nov 2026): transcription frozen 10 Dec 2026 12:38:06 UTC (RFC 3161 Sectigo token, verified against its manifest) before one decode (token 12:39:48 UTC). 12 of 12 cipher words read; 30 of the 82 numbers use context-derived values (tiers F, P, Q), 11 of the 12 words use one. Blind second transcription 82 of 82 identical. Not pooled into fraction_read."
       }
     ],

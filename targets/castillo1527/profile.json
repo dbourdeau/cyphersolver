@@ -214,6 +214,75 @@
       "kind": "verification",
       "what": "Maintainers' review of PR #1774 (round 36): capacity_phrase.py, capacity_quantities.py and sign_reuse.py rerun and reproduce every figure quoted in NOTES; replay.py --check still 116/142 (81.7%), 26 holes. The capacity and sign-reuse tests use values taken from accepted words of this letter, so they are consistency checks within the reading, not key evidence from outside the text; the capacity stays bracketed and the status stays in progress.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "what": "Checked the recto freight tens against the same-author spellings veynte and treynta and the three shared verso signs in muerte. With the entire price vocabulary excluded from the verso, 520 fits the known letters and 530 retains two conflicts even allowing one omitted letter.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "what": "Withheld all occurrences of que, nos and quinientos plus both freight and capacity spans. Two sets of signs then read ?uenos and quenos. Their relative clauses give contextual support to the first sign of the vessel capacity. Quisiese supplies the remaining q for the second passage. The literal number still has an extra sign.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "hypothesis",
+      "technique": [
+        "crib testing",
+        "plaintext matching"
+      ],
+      "what": "Tested the opening formula 'La presente es para hazer saber a' against a key built from words after position 44, against repeated signs on line 1, and against two lexicons. 22 of 27 letters agree, 4 disagree, 1 has no witness; sign 24 would need both p and s. With r.1.6 read as 18 the 13 conflict goes and presente is the only closest lexicon form (2 mismatches). Parallels: Castillo 26 May 1527, Polanco 26 Oct 1554 (PR #1818).",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "technique": [
+        "plaintext matching",
+        "exhaustive search"
+      ],
+      "what": "With sign values from 64 accepted recto words (cabo, Española, Truxillo and Honduras set aside), searched both faces at every offset for the five settlements in Pedrarias's report of 10 Feb 1527 and the 1528 variants. On the verso León fits only at 487 and Granada only at 492, giving l?one?ranada; no other name fits. Recto-only values give amuima?recaudo at 560-573 (PR #1806).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "control",
+      "technique": [
+        "language-model scoring"
+      ],
+      "what": "Corrected the hasta/fasta scoring at position 151 to score every letter with its full left context (the earlier five-letter windows skipped the candidate). With only e_asta supported elsewhere, h ranks first in both models (GA h/f/s 1/4/8). Known-letter control on 332 six-letter strings: 175 first (was 85) in GA, 217 (was 122) regional (PR #1823).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "hypothesis",
+      "technique": [
+        "language-model scoring",
+        "statistical test"
+      ],
+      "what": "Tested whether the r.9.2 blot carries a letter (fleyte/fleite) or is cancelled (flete). One-letter/none ratio 3.39 GA, 12.45 regional, but i+y against none only 0.061 GA (about 0.03 regional); the preferred retained letters (s, q, n) make no freight word. Control on 282 accepted strings: 178 and 190 correct (GA). Spelling left open (PR #1823).",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "technique": [
+        "exhaustive search"
+      ],
+      "what": "Searched all 66,795 recto spans with sign values from 37 verso words (price word types excluded). The 520-peso wording fits at cost 0 only at 205-231; the 530 wording costs 3 at the same span; 12 or more elsewhere; stable across 30 single-type omissions (PR #1823).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "literature search",
+      "technique": [
+        "plaintext matching"
+      ],
+      "what": "Located Castillo's memorial in Álvarez Rubiano 1944 as appendix 141, p. 661 (HathiTrust EF counts, Michigan and Texas); the page's four veinte and one treinta fit Somoza's 530, with a maize/fare swap left undistinguished. Compared Cereceda's F/H spellings of Hernández and tested f for the rPlus sign at all five sites; h retained (PR #1823).",
+      "result": "partial"
     }
   ],
   "outcome": {

@@ -56,16 +56,35 @@ read here until the glosses are filed as readings and counted.
   116-119, 132, 139-141, by the vetting list) and the count of the glosses he did transcribe. The target therefore
   stays in progress.
 
+## Round 37 (10 Dec 2026): the duplicate of the corrected row, and the first glosses filed as a reading
+
+- **00366R row 10 checked on the image** (the chancery duplicate of 7 July 1770; IIIF region 2800,2140,1800,140 at full
+  resolution): `3141372765572750142673123331155517384594557617665364902757860.`, exactly his digits. So
+  `...142 673 123 331 155 517 384 594 557 617 665 364 [9 0] 275 [7860]`: the three rebuilt groups of the correction
+  (384, 594, 557) stand on both copies, and the duplicate is not a second, different text. Confirmed.
+- **The gloss of 00011-00012 transcribed** (`reading/glosses_00011_00012.txt`: 00011 left foot, 00011 right, 00012 left;
+  28 gloss lines). The passage: the Dey, out of regard for the Sultan's mediation, has ordered his corsairs to treat
+  Swedish ships as friends, will free the 7 Swedish slaves and renounce further claims, hoping the King will remember
+  his sacrifice and the presents once promised; Molinari calls him extremely avaricious, all to satisfy the Algerians'
+  greed for gold; replies to the Porte, to the envoy and to the King are agreed. Two doubtful words (00012L line 5,
+  *[traiter?] en [païs?] cy haut à la main*). The bare last rows of 00011R and 00012L are the end of the glossed text
+  (his line-lag finding), not checked here.
+- **The glosses counted as the reading** (`reading/count_glosses.py`, output `reading/gloss_counts.json`; a word is a
+  run of letters, an elided *qu'*, *l'*, *d'* counts as a word): his 15 glossed pages (column *klartext* of his files)
+  and the three here give **2,009 gloss words, all read** (none marked illegible in either source). The 7 July 1770
+  gloss of 00364R counts as written, with the clerk's *manque d'autorité* where the cipher has *a toute l'autorité*.
+  This is a count by glossed page, not yet by letter: the glosses of 64, 70-71, 107, 109-110, 116-119, 132 and 139-141
+  are still to be transcribed (111-114, docketed as the duplicate, repeat the letter of 107-110 from the same opening
+  and are not needed for the count). The target stays **in progress**.
+
 ## Next steps
 
-- Transcribe the glosses of the glossed pages not in his files, file every gloss as the reading of its letter, and
-  count by words.
-- Open 00366R row 10 on the image.
+- Transcribe the glosses of 64, 70-71, 107, 109-110, 116-119, 132, 139-141 into `reading/glosses_*.txt` and rerun
+  `reading/count_glosses.py`; then group the pages by letter (nine letters) and count per letter.
 
 ## Remaining gaps
 
-- glosses of the glossed pages not in his files (11-12, 64, 70-71, 107, 109-114, 116-119, 132, 139-141) not transcribed; no gloss filed as a counted reading - blocker: not-attempted
-- 00366R row 10 (the duplicate of the corrected row) not checked on the image - blocker: not-attempted
+- glosses of the glossed pages 64, 70-71, 107, 109-110, 116-119, 132, 139-141 not transcribed (11-12 done 10 Dec 2026; 111-114 are the glossed duplicate of 107-110, same opening); the reading is counted by page for 18 glossed pages (2,009 words), not yet by letter - blocker: workable
 
 ## Escalation
 
@@ -74,12 +93,13 @@ read here until the glosses are filed as readings and counted.
 - [ ] known-keys: none looked for.
 - [ ] print: not searched.
 - [n/a] key-rebuild: the glosses give the text; his rebuilt key is replayed (round 31) and used only for the correction.
-- [x] retry: the corrected row checked on the image of 00364R (round 31).
+- [x] retry: the corrected row checked on the image of 00364R (round 31) and of the duplicate 00366R (round 37).
 
 ## Transcription doubts
 
 - the 11 digit disagreements between his two readers (6 of 19 crops) - read: adjudicated; checked: transcription (two readers); not checked on the image here
-- 00364R line 10 (the *autorité* line) - read: as transcribed by him; checked: image (round 31, full-resolution region: the digits agree), decode, transcription (the duplicate 00366R, his comparison)
+- 00364R line 10 (the *autorité* line) - read: as transcribed by him; checked: image (round 31, full-resolution region: the digits agree), decode, transcription (the duplicate 00366R: digits agree on the image, round 37)
+- 00012L gloss line 5, *[traiter?] en [païs?]* - read: doubtful, kept marked; checked: image (full-resolution region); not checked against the decode
 
 ## Credits
 

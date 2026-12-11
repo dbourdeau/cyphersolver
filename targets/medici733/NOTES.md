@@ -1,11 +1,13 @@
 # Medici 733: Giulio de' Medici's cipher letter, Florence, 14 May 1522 (MAP filza 137, doc. 733, c. 741; catalogue 2395)
 
 Status: in progress (maintainer review of PR #1688, 10 Dec 2026). Transcription and statistical tests by minimumnz with
-OpenAI Codex (issue #1664, PR #1688); no reading, no key. Catalogue 2395 stays open (claimed by minimumnz, issue #1664).
+OpenAI Codex (issue #1664, PR #1688); no reading, no key. The last-line comparison is recorded under claim #1795 (PR #1796). Catalogue 2395 stays open (claims #1664 and #1795; the second released on 11 Dec 2026).
 
 The [working transcription and scan guide](WORKLOG.md) records the extent of the text, the repeated passages and the checks against the opposite surface. The cipher remains open.
 
 ## Transcription doubts
+
+- The [last verso line](LAST-LINE.md) begins with three signs also found on recto lines 8 and 16. The [review table](last-line-review.tsv) records the omitted reverse ink at v15.17, the unresolved left edge at v15.19, and the other disputed positions. Run `python last_line.py` for the revised coordinate transcription.
 
 - The full [sign ledger](signs.tsv) identifies positions using face, cipher-bearing line, sequence number and native scan coordinates. Every M or L row carries its own description of a tentative shape or boundary. P labels preserve pale marks at the left edge of verso lines 1–8. The independent observer's additional pale or uncertain centers on lines 9–15 appear in [the second pass](verso-center-check.tsv).
 - v2.15, x671. The apparent ring belongs to the recto. Checked both scans after reflection and local alignment. Its ledger row is flagged as opposite-side ink.
@@ -48,7 +50,7 @@ The [doublet and null comparison](DOUBLETS.md) corrects the two joins on r12, gi
 
 ## Remaining gaps
 
-- the whole cipher of 741r-v (1,108 positions, 293 unclassified) - blocker: not-attempted; no key and no reading yet; the transcription is the first step
+- the whole cipher of 741r-v (1,104 positions, 241 unclassified; PR #1796, PR #1809) - blocker: not-attempted; no key and no reading yet; the transcription is the first step
 - the Galeotto letters of 15 May 1522 with contemporary decipherments (Otto di Pratica, Responsive, filza 25, items 45-46; PR #1755 pairs them with decipherments on cc. 102 and 94, and items 43 and 31 with cc. 66 and 103) - blocker: not-attempted; their keys have not been tried on doc. 733
 - the two Florentine key sheets dated 1522 in Gabbrielli's volume II of cipher alphabets (ASFi, DECODE R5899 = ASFi_SIVol2_15 and R5900 = ASFi_SIVol2_16; name and date checked on the live record pages at review, 10 Dec 2026) - blocker: not-attempted; the public previews are too small to read and the full images need a DECODE login, which can still be asked for, so this is not an outside blocker yet
 
@@ -81,3 +83,11 @@ Of the 111 records named `ASFi_SIVol2_` followed by a number in Palma and Megyes
 The catalogue links can be checked against a known case. Entry 23 in the same series, R5907, is the key Andrew Aymeloglu identified for Domenico Canigiani in issue #1103. The state inventory independently cites Canigiani's key as *Cifrari, 2, n. 23 (c. 51rv)*. This supports the volume and entry numbering. Canigiani's identification applies to entry 23 alone. [Cyphersolver's Canigiani brief](https://cyphersolver.com/solve/3798.html) · [Inventory, filza 37, n. 47](https://dgagaeta.cultura.gov.it/public/uploads/documents/Strumenti/6920605475308.pdf#page=116)
 
 A possible alphabet has two checks here. First reconstruct its values from one paired dispatch, then use the other dispatch and its filed decipherment to check each proposed value where the signs recur. Only matching distinctive forms and a coherent new reading on 741r or 741v would support transferring it to Giulio's letter. The [twelve-sign alignment](BASE-PASSAGES.md#a-twelve-sign-passage-across-the-first-line-break) gives an additional test for a proposed key on 733 itself.
+
+## Sign boundaries and a recurring sequence (11 December 2026)
+
+Comparing the two faces resolves two double-counted positions. A separate comparison at r11.4–7 and v2.20–23 finds four matching base shapes with a change in the upper mark of the third sign. The updated export assigns 834 positions to repeated shapes. The letter remains unread. [Positions, image comparisons and replay](LAST-LINE.md#two-sign-boundaries-and-a-four-sign-comparison)
+
+## Checking both ends of repeated passages (11 December 2026)
+
+Two repeats stop at visibly different signs. After the seven-sign match on recto line 6 and verso line 2, the recto continues with a looped upright and the verso with a barred arch. Before a five-sign match on recto line 10 and verso line 5, only the verso bowl has a descending stroke. Checking both faces added 20 sign assignments. The fixed-letter trial can now score 304 held-out verso positions and still yields no coherent passage. [Manuscript comparisons and coordinates](LAST-LINE.md#where-two-repeated-passages-end-11-december-2026) · [Solver and controls](LETTER-TESTS.md#rerun-with-the-folio-741-coordinate-transcription-11-december-2026)

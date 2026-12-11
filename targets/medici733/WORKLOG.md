@@ -80,8 +80,29 @@ The [cross-face curl and loop check](FOLIO-CHECK.md) adds five assignments. The 
 
 The [square and bracket review](FOLIO-CHECK.md#squares-crossed-stems-and-underlined-brackets) adds eleven positions and withdraws v8.25. Revision `17ce4e1a` preserves that 815-of-1,110 edition.
 
-The [doublet check](DOUBLETS.md) identified two double-counted clusters on r12, corrected the overbarred arm and resolved v14.4. The current stream (`python sign_stream.py --latest`) has 815 classified units in 1,108. The filed duplicate IDs remain usable as image coordinates.
+The [doublet check](DOUBLETS.md) identified two double-counted clusters on r12, corrected the overbarred arm and resolved v14.4. That edition (`python sign_stream.py --latest`) has 815 classified units in 1,108. The filed duplicate IDs remain usable as image coordinates.
 
 An ordered-homophone test on the 815 classified positions excludes 1,589 of the 4,186 possible pairs from sharing a fixed rotation, with every physical line tested separately. Rechecked two short manuscript passages against the opposite face and repeated the test with uncertain positions removed. A separate model reproduced the counts, and a check on neighboring 734 distinguishes ordinary homophones from strict rotation. [Witnesses, sensitivity checks and replay](DOUBLETS.md#did-the-writer-rotate-through-alternate-signs-for-each-letter)
 
 Restored the last twelve-sign comparison from the previous submission after the first ten commits were integrated. A separate search now excludes all three passages that raised the possibility of a silent loop. Its two immediate neighbors recur together on the other face in 0 of 10 eligible cases, compared with 18 of 456 for other signs. An independent count reproduced the result. Also traced four of Galeotto's dispatches to their contemporary decipherments in the filza 25 inventory and located two candidate key sheets dated 1522, DECODE R5899 and R5900, in volume II of Gabbrielli's cipher alphabets. [Passage and replay](BASE-PASSAGES.md#a-twelve-sign-passage-across-the-first-line-break) · [Archival references](NOTES.md#finding-contemporary-cipher-and-cleartext-pairs)
+
+The [last-line comparison](LAST-LINE.md) identifies a complete sequence at r8.26–28, r16.19–21 and v15.1–3. Removing reverse ink and withdrawing a disputed rectangle pairing gives 820 classified positions in 1,107. The revised coordinate export is produced by `python last_line.py`.
+
+On 11 December 2026, compared the interior of 741v with 741r. A dotted corner followed by a zigzag recurs three times, with a probable fourth example at r13.19. Eleven additional positions can now be assigned to repeated forms. The export covers 831 of 1,107 positions, with 95 shape families. [Image coordinates and replay](LAST-LINE.md#a-dotted-corner-followed-by-a-zigzag)
+
+11 December 2026 — Rechecked r9.12–16 and v7.1–5 against the registered reverse. Removed two duplicate positions and compared two four-sign passages whose third upper mark differs. A second model checked both local counts and the marks. [Reproduction commands](LAST-LINE.md#two-sign-boundaries-and-a-four-sign-comparison)
+- 11 Dec 2026 — Followed the seven-sign and five-sign repeats to their flanks on both photographs; checked independent image readings and a shuffled comparison of 36 sign crops. Assigned 20 more positions, including the probable fourth sign at the faded margin. Recorded the remaining doubt at r12.32. Re-ran the recto-to-verso fixed-letter trial and its controls on both coordinate exports. No plaintext recovered.
+
+- 12 December 2026. Tested cross-face repeats against 3,000 randomized face-level circuits preserving directed sign pairs. The observed counts exceed all trials at each tested length. Checked edge preservation independently on 50 trials per face.
+
+- 12 December 2026. Joined the slant and hook on r8.24–25 after comparing both scans. Kept v8.18 open and replayed the coordinate export and repeat control.
+
+- 12 December 2026. Matched the dots above v3.25 to the darker pair under r2.2 and assigned its plain ring. Replayed the repeat control.
+
+- 12 December 2026. Classified the ring at v10.8 after tracing its apparent lower dot and right upright to r10.20. Left the obscured rings at v1.8 and r12.19 open.
+
+- 12 December 2026. Compared two curly marks on verso lines 1 and 7 with recto examples. Classified v1.23 and provisionally classified v7.14.
+
+- 12 December 2026. Compared the cross at v4.25 and the probable crossed seven at v9.5 against both scans. Replayed the export and the randomized repeat comparison.
+
+- 12 December 2026. Assigned the overbarred forms at r13.26 and v11.10 after checking both scans. The curled squares at v10.23 and v15.19 remain open.

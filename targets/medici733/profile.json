@@ -26,7 +26,7 @@
       },
       "transcription": {
         "by": "llm from images",
-        "source": "ASF IIIF scans of 741r/v. signs.tsv covers all 38 cipher-bearing lines. The latest sign_stream.py edition groups 815 of 1,108 foreground units under 92 visual exemplars after two joins on recto line 12 (DOUBLETS.md). See FOLIO-CHECK.md for the matched square and crossed stem, the bracket correction and CLEAR-PASSAGES.md for the surrounding Italian."
+        "source": "ASF scans of 741r/v. The coordinate export from last_line.py covers all 38 cipher-bearing lines and groups 820 of 1,107 candidate positions under 92 repeated full shapes. LAST-LINE.md documents the comparisons. CLEAR-PASSAGES.md records the surrounding Italian."
       }
     }
   ],
@@ -104,6 +104,44 @@
       "date": "2026-12-10",
       "kind": "verification",
       "what": "Maintainers' review of PR #1755 (round 34): order_check.py and loop_context.py rerun and reproduce (loop flanks 0/10 against 18/456); DECODE R5899 and R5900 confirmed on the live record pages as ASFi_SIVol2_15 and _16, dated 1522, Italian, no correspondent. Both key sheets and the filza 25 folios added to Remaining gaps.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "transcription",
+      "what": "Checked the last verso line against the registered recto. Three marked signs recur together on r8, r16 and v15. Four additional last-line signs match earlier exemplars. Withdrew v15.17 as reverse ink and the uncertain rectangle pairing at v15.19.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "transcription",
+      "what": "PR #1809: compared both faces of 741 at repeat boundaries; removed two double-counted positions (r9.14, v7.3) and added 23 family assignments (1,105 positions, 854 in 95 recurring families, 251 open). Found one four-sign pair (r11.4-7 / v2.20-23) differing only in the upper mark of the third sign. Counts reproduced at review with last_line.py and one_mark.py.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "solver",
+      "technique": [
+        "language-model scoring",
+        "simulated annealing"
+      ],
+      "what": "PR #1809: reran the recto-to-verso fixed-letter trial on the coordinate export (304 held-out windows, mean log score -3.081 vs -3.494 shuffled); synthetic control 141/314, doc. 734 control 111/116. No connected Italian. Not rerun at review.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "what": "PR #1809 (later commits): joined r8.24-25 into one sign (1,104 positions); assigned v3.25, v10.8, v1.23, v7.14 (probable), v4.25, v9.5 (provisional), r13.26 and v11.10 after separating reverse ink on both scans; v8.18, v1.8, r12.19, v10.23 and v15.19 left open. Export: 863 of 1,104 positions in 95 recurring families, 241 open. Reproduced at review with last_line.py.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "control",
+      "technique": [
+        "statistical test",
+        "repeat/pattern analysis"
+      ],
+      "what": "PR #1809: repeat_control.py compares the exact cross-face repeats of 3-7 signs (33, 15, 7, 3, 1 pairs) with 3,000 randomized Euler-circuit shuffles per face that keep every directed sign pair (seed 2395). Control maxima 22, 5, 3, 2, 1: no trial reaches the observed count at lengths 3-6, one ties at length 7. The transcription was partly revised using the repeats themselves. Reproduced at review.",
       "result": "worked"
     }
   ],

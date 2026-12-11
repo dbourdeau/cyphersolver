@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "target": "ito1894",
+  "title": "Itō Miyoji to Prime Minister Itō Hirobumi, November 1894 and February 1895",
+  "documents": [
+    {
+      "id": "4651",
+      "read": "read",
+      "shelfmark": "National Diet Library, Itō Hirobumi Papers (1), Documents (書類の部), 344-5; PID 11031780",
+      "date": "20 November 1894",
+      "year": 1894,
+      "country": "Japan",
+      "language": "Japanese",
+      "route": "Itō Miyoji (伊東巳代治), Privy Council secretary-general → Itō Hirobumi (伊藤博文), Prime Minister",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "The routing is clear. No matching clear version of the message was found."
+      },
+      "length": {
+        "tokens": 151,
+        "unit": "symbols",
+        "measured": true,
+        "file": "4651/transcription.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://dl.ndl.go.jp/pid/11031780",
+        "notes": "Vertical manuscript columns in reading order. A base kana with its voice mark is one cell."
+      }
+    },
+    {
+      "id": "4637",
+      "read": "read",
+      "shelfmark": "National Diet Library, Itō Hirobumi Papers (1), Documents (書類の部), 344-7; PID 11031782",
+      "date": "14 February 1895",
+      "year": 1895,
+      "country": "Japan",
+      "language": "Japanese",
+      "route": "Itō Miyoji (伊東巳代治), Chief Cabinet Secretary → Itō Hirobumi (伊藤博文), Prime Minister",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "The routing is clear. No matching clear version of the message was found."
+      },
+      "length": {
+        "tokens": 97,
+        "unit": "symbols",
+        "measured": true,
+        "file": "4637/transcription.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://dl.ndl.go.jp/pid/11031782",
+        "notes": "Vertical manuscript columns in reading order. A base kana with its voice mark is one cell."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Reciprocal substitution of base kana with voice marks carried through.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 45,
+    "diacritics": {
+      "used": true
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "unknown",
+    "word_division": "none"
+  },
+  "conditions": {
+    "inputs": [
+      "images",
+      "known plaintext",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Craig Vander Galien directed the AI-assisted work and takes responsibility for it.",
+    "models": [
+      "Google Gemini (transcription and reading)",
+      "OpenAI Codex Astra (independent manuscript and prior-publication review)"
+    ],
+    "first_date": "2026-12-10",
+    "last_date": "2026-12-11",
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "No matching clear edition of either Miyoji telegram located. The 1995 paper and Hanawa volume 2 remain to be collated."
+    }
+  },
+  "solution": [
+    {
+      "kind": "sibling key",
+      "what": "Compared the clear 344-14 with the cipher 344-15. Reciprocity accounts for 43 table entries. The target messages support the remaining フ/ミ exchange.",
+      "result": "worked"
+    },
+    {
+      "kind": "verification",
+      "what": "A second reader transcribed 344-5 and the calibration ciphertext independently, reconstructed the table and checked both readings against the photographs.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "The kana substitution was rebuilt from the clear and cipher copies of Sameshima's telegram of 23 August 1896 in the same folder (344) of the Ito Hirobumi Papers, then applied to both Miyoji telegrams. No printed table was used; whether it equals Sasaki's Table 13 is not checked.",
+    "key": "recovered",
+    "key_file": "key.tsv",
+    "first_break": false,
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "verification": [
+      "key confirms",
+      "independent verification"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "source": "https://dl.ndl.go.jp/pid/11031789",
+        "note": "The parallel Sameshima telegrams preserve the historical Cabinet correspondence key in use."
+      },
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "date": "2026-12-11",
+        "note": "Readings of the two Miyoji telegrams with the reconstructed key."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "4651",
+        "language": "ja",
+        "state": "read",
+        "summary": "Miyoji asks the prime minister to press the Army Ministry to submit a draft ordinance on civil-administration expenses to the emperor.",
+        "transcription": "4651/transcription.tsv",
+        "decryption": "4651/decryption.tsv",
+        "reading": "4651/reading.md",
+        "translation": "4651/translation.md",
+        "note": "Continuous Japanese in a normalized script. Brackets mark supplied honorifics. The segment audit records boundaries, voicing and name qualifications.",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #1862 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": true,
+          "date": "2026-12-11",
+          "note": "Reviewer reran verify.py (151 kana, 16 columns, every column replays) and read the literal kana against the Japanese and English: one continuous message, holes limited to editorial voicing of honorifics and the kana surname Manabe. Columns p1_c01-c04 checked on the NDL scan R0000001; the 5th sign of column 1 (transcribed as the sign giving hi in 民政費) is ambiguous on the image, as NOTES says. Earlier self-review by OpenAI Codex (submission text reviewer) replaced. Miyoji asks the prime minister to press the Army Ministry to submit a draft ordinance on civil-administration expenses to the emperor."
+        }
+      },
+      {
+        "doc": "4637",
+        "language": "ja",
+        "state": "read",
+        "summary": "Miyoji asks whether his opinion on the occupied-territory ordinance is acceptable and requests an answer for Lieutenant General Kawakami.",
+        "transcription": "4637/transcription.tsv",
+        "decryption": "4637/decryption.tsv",
+        "reading": "4637/reading.md",
+        "translation": "4637/translation.md",
+        "note": "Continuous Japanese in a normalized script. Brackets mark supplied honorifics. The segment audit records boundaries, voicing and name qualifications.",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #1862 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": true,
+          "date": "2026-12-11",
+          "note": "Reviewer reran verify.py (97 kana, 10 columns, every column replays) and read the literal kana against the Japanese and English: one continuous message; holes limited to supplied voicing in honorifics and the word division giving 御手元. Earlier self-review by OpenAI Codex (submission text reviewer) replaced. Miyoji asks whether his opinion on the occupied-territory ordinance is acceptable and requests an answer for Lieutenant General Kawakami."
+        }
+      }
+    ],
+    "class": "read"
+  }
+}

@@ -1,0 +1,18 @@
+seure1559 - validation record (9 Dec 2026)
+
+1. Key family. The signs of BnF NAF 6638 (a 19th-century copy of St Petersburg ms. 110, ex-Dupuy 475) are a redrawing
+   of the seure1558 key (Angus Robinson, fr. 3151): nulls 7, 12, 13, 14, 30, 40, 100, M; codes D = vostre,
+   B = vous, R = de, P = que, N = qui, beta = si, mw = au, "ma", "pa"; the cancellation triangle.
+2. Crib (training, not a test). The f041 cipher block (262 signs) is followed in the copy by its clear text
+   ("Par ou Vostre Majeste peult veoir que l'occasion ... la venue de la flotte ... et si necessaires besongnes ...
+   l'esperance de vostre ennemy si vous n'avez la paix ..."). Robinson's values for the S codes plus copy classes
+   fitted on this alignment give 226 of 289 decoded letters in the matching blocks (0.78, post hoc, fitted).
+   Of the 30-odd Robinson sign values that occur in the block, all but four were kept by three independent annealing
+   runs; the four changed (v, phi, 4, B_flat as the copyist draws them) look like copyist confusions of shape.
+3. Held-out test: NOT RUN. Pages f053-f055 (1,394 signs) were transcribed blind by a fresh agent and frozen
+   (SHA-256 b3a33806..., RFC 3161 DigiCert 2026-12-09 07:45:30 GMT) before any decoding. A power check of the
+   pre-planned metric (lexical coverage, 200 permuted-value controls) on the TRAINING pages gave M 0.87-0.92 against a
+   best control of 0.75-0.80: the contributor's bar (M >= 0.85 and M >= best control + 0.30) cannot be met with this
+   metric on this copy even where the table was fitted. The single measurement was not spent; the held-out pages
+   stay unseen for a better table or an independent clear copy.
+4. Calibration of the same metric on fr. 3151 with Robinson's own key and transcription: M 0.934, best control 0.59.

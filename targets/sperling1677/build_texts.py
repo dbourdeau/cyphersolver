@@ -24,7 +24,10 @@ def key():
     for c, v in sorted(k['system2a_sperling_letters'].items(), key=lambda x: int(x[0])):
         rows.append((int(c), v, 'letter', 'sure'))
     for c, d in k['system2a_sperling_nom'].items():
-        rows.append((int(c), d['val'], 'word', d['conf']))
+        conf = d['conf']
+        if c == '195':
+            conf = 'sure'   # round 37 (10 Dec 2026): glossed Landskrona twice by the chancery on R0003390 00316R (14 May 1678)
+        rows.append((int(c), d['val'], 'word', conf))
     letters = {r[0] for r in rows}
     for a, b in ((10, 26), (133, 169), (200, 305)):
         for c in range(a, b + 1):
@@ -115,6 +118,8 @@ def main():
                     w = words[wi][0]
                     w = re.sub(r'\{\+([^}]*)\}', r'[\1]', w)
                     w = w.replace('Maj:tz', 'Maj:t')
+                    if w == '[?Landskrona]' and g == ['195']:
+                        w = 'Landskrona'           # round 37: 195 glossed Landskrona twice on 00316R (14 May 1678)
                     # forde[r]liga[s]t: one r left out, 100 (blotted) written for s; one word, counted as one hole
                     if doc == '5665' and w == 'winna' and len(g) == 10:
                         w = 'winne winna'          # the writer repeated (uinne uinna); his file gives one word for both
