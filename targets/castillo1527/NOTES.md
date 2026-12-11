@@ -5894,3 +5894,47 @@ three March landing candidates imply considerably less
 than Castillo's *dos meses*. The duration reports cannot
 both serve as exact dating constraints.
 [Salcedo, dispatch XXX, PDF pp. 2 and 19](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2030.pdf#page=19)
+
+### Does the parallel letter's *dos çibdades* fit the cipher?
+
+The 20 May letter names León and Granada after *estan
+pobladas dos çibdades*. Pedrarias's April 1525 report
+also calls León a city and describes its settlement after
+the expedition reached Imabite. Test whether the city
+terminology improves the first disputed noun in the
+cipher, where the manuscript gives a masculine plural
+participle on the recto-trained evidence. The comparisons
+cover signs 426–455 and withhold the whole town and
+defense passage (417–573) from each face's key evidence.
+[Castillo, 20 May, PDF p. 1](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2046.pdf#page=1)
+· [Pedrarias, April 1525, excerpt in RAGHN 91, p. 110](https://www.aghn.edu.ni/wp-content/uploads/2023/03/RAGHN-91.pdf#page=111)
+
+| Candidate | Recto edits | Verso edits |
+| --- | ---: | ---: |
+| *a unos pueblos que estan poblados de* | 2 | 1 |
+| *a dos pueblos que estan poblados de* | 4 | 3 |
+| *a unos lugares que estan poblados de* | 5 | 3 |
+| *a unas çibdades que estan pobladas de* | 9 | 5 |
+| *a dos çibdades que estan pobladas de* | 10 | 6 |
+
+The parallel names the same towns and uses a different
+description. The two discrepancies in the recto-based
+cipher reading of *pueblos* remain.
+
+~~~python
+from capacity_check import distance, normalize, pattern_at, sign_evidence
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+outside = [w for w in rows("word_alignment.tsv")
+           if int(w["last"]) < 417 or int(w["first"]) > 573]
+for face in ("179r", "179v"):
+    words = [w for w in outside
+             if w["from"].startswith(face) and w["to"].startswith(face)]
+    mask, _ = pattern_at(signs, sign_evidence(signs, words), 426, 455)
+    print(face, mask)
+    for noun in ("unos pueblos", "dos pueblos", "unos lugares", "unas çibdades", "dos çibdades"):
+        participle = "pobladas" if "çibdades" in noun else "poblados"
+        phrase = f"a {noun} que estan {participle} de"
+        print(phrase, distance(mask, normalize("".join(phrase.split()))))
+~~~
