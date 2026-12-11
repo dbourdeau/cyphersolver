@@ -387,7 +387,13 @@ x=1558–1696, y=1518–1537 against frame 3 x=1552–1696,
 y=1504–1524. The scan pair preserves the two uprights of the
 second run's open-top cell and the closed box at its end.
 The last two corners in the four-cell run have weak right
-strokes. Both sequences are in the replay with the points
+strokes. The four signs give `{hr}{is}{akt}{akt}`.
+The second corner has its horizontal stroke at the
+foot, as expected for i or s. Reading *hatt* would
+require a top-left corner at that position for a.
+*Ritt* fits the classes, but the surrounding text
+gives no secure basis for a clause about riding.
+Both sequences are in the replay with the points
 withheld. Clear *und* follows the second run, then a
 four-point sign. The predicate of the clause remains open.
 
