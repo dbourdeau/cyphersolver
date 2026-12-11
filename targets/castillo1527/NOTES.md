@@ -3669,3 +3669,55 @@ for face in ("179r", "179v"):
             letters = dict(zip(positions, word, strict=True))
             print(137 + i, letters.get(148), letters.get(149))
 ~~~
+
+### The space after the crossed sign in the second governor title
+
+The native bitonal verso gives a closer view of v.5.14
+and v.11.12. Compare x810–845, y436–475 with
+x751–794, y626–666 in the upright 1100 × 1700 image.
+Both crossed signs have a low descending return
+and two bars. In the governor title the sign is
+followed by a narrow upright pair, the sign for
+**r**, with a small open interval between them
+and no discrete sign in the interval. The native
+image supports the existing group of nine signs
+and the match to the **b** in *poblados*. Whether
+the absent vowel was intentional remains open.
+[Mena García, printed p. 252, PDF p. 34](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=34)
+
+Exclude both the first governor title (356–365)
+and the whole town report (417–573), as well as
+the crossing account (137–277). The remaining
+recto gives `?o?rnador` and verso `?o?rnad?r`
+for the title. Combining evidence restores the
+second **o** from the recto. At the verso site,
+*gobernador* and *governador* each cost one edit.
+The shorter *gobrnador* and *govrnador* both fit
+exactly. Of the office controls tested, the
+nearest is *corregidor*, at three edits on either
+face. *Regidor*, *alcalde*, *capitán* and
+*teniente* cost between four and seven. This
+strengthens the identification of the office
+independently of *Granada* and *poblados*. The
+choice of **b** still relies on the match to
+*poblados*, and the editorial expansion supplies
+the vowel.
+
+Replay from the target directory.
+
+~~~python
+from capacity_check import distance, normalize, pattern_at, sign_evidence
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+excluded = ((137, 277), (356, 365), (417, 573))
+outside = [w for w in rows("word_alignment.tsv")
+           if all(int(w["last"]) < a or int(w["first"]) > b for a, b in excluded)]
+for face in ("179r", "179v", ""):
+    source = [w for w in outside if w["from"].startswith(face) and w["to"].startswith(face)]
+    mask, _ = pattern_at(signs, sign_evidence(signs, source), 550, 558)
+    print(face, mask)
+    for title in ("gobernador", "governador", "gobrnador", "govrnador",
+                  "capitán", "regidor", "alcalde", "corregidor", "teniente"):
+        print(title, distance(mask, normalize(title)))
+~~~
