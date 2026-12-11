@@ -35,7 +35,7 @@
     "by": "llm from images",
     "source": "Viktor Kvant, corpus D (two AI readers, adjudicated), Zenodo 10.5281/zenodo.24869577",
     "image_quality": "good",
-    "notes": "Measured with --digits --drop-first: 477 tokens = 475 number groups + 2 figures of the clear date; the 3 letter codes GG are not counted by the measure (478 groups in all). 241 checked group by group on the image, 239 right page rows 2, 3, 6, 9 checked (11 Dec 2026)."
+    "notes": "Measured with --digits --drop-first: 477 tokens = 475 number groups + 2 figures of the clear date; the 3 letter codes GG are not counted by the measure (478 groups in all). 241 checked group by group on the image, 239 right page rows 2, 3, 6, 9 checked (11 Dec 2026). 243-244 opened: one sheet photographed twice, like 238-239. 238 left row 3 settled as 652 144 52 on a full-resolution crop."
    }
   }
  ],
@@ -184,6 +184,22 @@
    "kind": "literature search",
    "what": "Repository, leads.json and catalogue.json: no record of the two volumes; Tomokiyo's cryptiana index: no Swedish 1712 entry; DECODE (login), Lasry and print not searched.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "sibling key",
+   "what": "Sibling pass on the 91 holes of the count: values of K1710 (stade1710) and of Kvant's 1714 Stenbock key used where, with the gloss values of the other groups, they give the register's word (38 values, key_sibling_values.tsv; source per word in count_letter.tsv); values the register does not confirm left as holes (488 dess, 284 rat, 1062-274-221). 587 hafwa for hafwen and 732 mycket + 59 t kept as holes. 617 hwilken counted as its own word (220 words). Recount: 188 read of 220 cipher words (85.5%), 32 holes.",
+   "technique": [
+    "key matching",
+    "plaintext matching"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "transcription",
+   "what": "Images A0040373_00243 and 00244 opened: the second copy of the letter is also one sheet photographed twice (243 left page whole, 244 right page whole), so his joined 243-244 decode repeats the text too. 238 left row 3 settled on a full-resolution crop as 652 144 52 (flat-topped 5), as the copy 243 also has.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -191,16 +207,16 @@
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "The key was rebuilt from the period interlinear glosses on other letters of the same volume and applied to the unglossed letter of 18 June 1712; the register copy in another volume checks it.",
-  "key_evidence": "Held-out glossed letter 224-225 (replay: 0.876 exact on sure glosses); the register copy of the letter (A0039152 341-342); sibling keys K1710 and the 1714 Stenbock key.",
+  "key_evidence": "Held-out glossed letter 224-225 (replay: 0.876 exact on sure glosses); the register copy of the letter (A0039152 341-342); sibling keys K1710 and the 1714 Stenbock key, 38 of whose values the register confirms in this letter.",
   "first_break": false,
   "contribution": [
    "transcription",
    "key recovered"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "count_letter.tsv (cipher words of the letter of 18 June 1712, key_rebuild_D.tsv)",
+  "fraction_read_source": "count_letter.tsv (cipher words of the letter of 18 June 1712; key_rebuild_D.tsv with the sibling values of key_sibling_values.tsv confirmed by the register)",
   "fraction_read_unit": "words",
-  "fraction_read": 0.584,
+  "fraction_read": 0.855,
   "verification": [
    "independent clear copy",
    "contemporary decipherment"
