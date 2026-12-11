@@ -630,3 +630,48 @@ for radius in (1, 2):
                 print(radius, ref, hits)
     print(radius, counts)
 ~~~
+
+### Loan-opening tests with the triangle treated as filler
+
+In the latest ledger the first triangle in the loan
+opening is v14.1, position 45 from v12.1 and position
+44 from v12.2. The six financial phrases tested above
+end before it at both starts. Omitting the triangle
+therefore cannot improve those fits by itself.
+
+Extend the corpus comparisons to 44, 45, 46, 50 and
+55 written positions at each start. Evaluate four
+fixed models: retain all signs, omit the triangle,
+omit the high-stroke loop, and omit both. All four
+models give zero fits in both the Gutenberg corpus
+and the Vettori correspondence at every tested width
+and both starts. Each removal is applied to every
+occurrence of the chosen family in the window.
+This rules out those candidate corpus alignments
+under the fixed-letter model. It leaves the actual
+value of the triangle open.
+
+Reuse the paragraph setup for each corpus above,
+then run the following with the latest ledger:
+
+~~~python
+from sign_stream import stream
+
+loan = [entry for (face, line), entries in stream(latest=True).items()
+        if face == "v" and int(line) >= 12 for entry in entries]
+for start in (0, 1):
+    for width in (44, 45, 46, 50, 55):
+        for omit in ((), ("r13.11",), ("r10.28",), ("r13.11", "r10.28")):
+            kept = [form for _, form in loan[start:start + width] if form not in omit]
+            groups = defaultdict(list)
+            for i, form in enumerate(kept):
+                if form != "?":
+                    groups[form].append(i)
+            pairs = [(g[0], j) for g in groups.values() for j in g[1:]]
+            hits = sum(
+                all(text[i + a] == text[i + b] for a, b in pairs)
+                for text, starts in paragraphs for i in starts
+                if i + len(kept) <= len(text)
+            )
+            print(loan[start][0], width, omit, len(kept), len(pairs), hits)
+~~~
