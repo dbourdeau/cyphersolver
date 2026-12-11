@@ -4299,12 +4299,19 @@ while leaving the original wording open.
 [Arbesú, pp. 209–210 and n. 5](https://www.ehumanista.ucsb.edu/sites/default/files/sitefiles/ehum68.arbesu1.pdf#page=6)
 
 For Castillo's account from *Descripciones y poblaciones 7*,
-the first comparison should be the opening leaf of the
-memorial catalogued under **AGI, PATRONATO, 26, R. 5**.
-Request it by the item title and the passage naming
-Hernán Pérez and Domingo de Ibarra. The finding aid gives
-f. 179 for the cipher, but gives no folio for the memorial.
-Then compare Madrid 9/4840, f. 191 and Rich 34, f. 126r.
+start with the memorial catalogued under **AGI, PATRONATO,
+26, R. 5, ff. 138–141**. PARES places it between Castillo's
+May letters at ff. 131–137 and Pedrarias's letters at
+ff. 142–149. The entry records a certification by Juan
+de Sámano dated 26 January 1530 on the reverse. Start
+collation at f. 138 and check for the passage naming
+Hernán Pérez and Domingo de Ibarra. If the opening
+matches, compare the closing reference to Bobadilla and
+the 3,000 pesos before treating the Sevilla item as a
+witness of the whole printed account. The cipher itself
+is listed separately at f. 179. The corresponding starts
+in the copies are Madrid 9/4840, f. 191 and Rich 34,
+f. 126r.
 A modern account of Bruselas cites the Somoza printing for
 this memorial, so it does not supply another transcription.
 The printed memorial reports 530 as the amount agreed
