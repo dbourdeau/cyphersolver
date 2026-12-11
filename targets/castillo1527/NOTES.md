@@ -7796,3 +7796,27 @@ half-open boxes (918, 610, 985, 658),
 (837, 696, 869, 722) and (918, 1289, 954, 1321)
 respectively. Use nearest-neighbor enlargement.
 [Mena García, printed p. 251, PDF p. 33](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
+
+### Stroke-width sensitivity of the two dark crossings
+
+The native bitonal date sign encloses a white area
+when diagonal white neighbors count as connected.
+The cape sign has no such area. To check how much
+this distinction relies on stroke thickness, expand
+or contract the black ink by one pixel in each
+direction using a 3 × 3 square. With black expanded,
+the date enclosure shrinks from four white pixels
+to one, and the cape sign still has none. With
+black contracted, neither sign has an enclosure.
+The observed closure difference survives one
+direction of this sensitivity check, but its size
+depends strongly on the sampled ink. The shared
+sign label stays provisional.
+
+Use the two native crops specified in [the bitmap
+comparison](#the-native-bitmap-of-the-two-dark-crossings)
+and keep diagonal white adjacency for each count.
+In Pillow, apply `ImageFilter.MinFilter(3)` and
+`ImageFilter.MaxFilter(3)` to the grayscale version
+of each bitonal crop before repeating the white
+component count.
