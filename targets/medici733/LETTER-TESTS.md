@@ -838,3 +838,45 @@ for width in range(5, 10):
         if hits:
             print(width, omitted, hits)
 ~~~
+
+### Dropping two families
+
+Try every one of the 4,656 unordered pairs of classified
+families, using the same breaks at unknown signs and clear
+Italian as in the single-family test. Count matches that
+use both omissions across their matched windows. There
+are three seven-sign matches, one eight-sign match, and no
+nine-sign match. All belong to two known correspondences:
+
+| Omitted families | Longest surviving match | Original positions |
+| --- | ---: | --- |
+| Upward barred cup and left-open barred curl | 8 | r9.19–27 / r19.2–10 |
+| Right arm with upper dots and right arm with rising curl | 7 | r1.13–20 / v5.6–13 |
+
+In both cases exactly one sign is removed from each
+occurrence, at the same relative position. The test recovers
+the two previous near matches and adds no evidence that
+either pair is silent elsewhere.
+
+For replay, replace the last loop in the preceding snippet
+with the following. Intersect with the original window so
+an omission outside the matched interval does not count.
+
+~~~python
+from itertools import combinations
+
+for width in range(7, 10):
+    for omitted in combinations(families, 2):
+        matches = defaultdict(list)
+        for rows in runs:
+            retained = [i for i, (_, family) in enumerate(rows) if family not in omitted]
+            for start in range(len(retained) - width + 1):
+                indices = retained[start:start + width]
+                first, last = indices[0], indices[-1]
+                pattern = tuple(rows[i][1] for i in indices)
+                removed = set(omitted).intersection(family for _, family in rows[first:last + 1])
+                matches[pattern].append((rows[first][0], rows[last][0], removed))
+        for windows in matches.values():
+            if len(windows) > 1 and len(set.union(*(window[2] for window in windows))) == 2:
+                print(width, omitted, windows)
+~~~
