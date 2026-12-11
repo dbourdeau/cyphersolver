@@ -302,3 +302,21 @@ revision of the route clause and stay outside the
 count of 496 signs.
 [Photograph](https://cyphersolver.com/siena25_no25.jpg)
 · [Sign transcription](transcripts/no25.txt)
+
+### The barred oval and the loop in the following verb
+
+Line 9 supplies a close control for the outline of
+`TH`. In the following group, *diliuerase*, the fifth
+sign `PHI` has an oval crossed by an upright that
+extends above and below it. In `TH` the crossing
+runs sideways and ends in a short rising hook on
+the left. The points flanking `TH` are separate
+from that hook. The horizontal crossing is visible
+without treating either divider as part of the sign.
+
+Keep the barred oval distinct from `PHI` in the
+transcription. The established value of the loop
+in *diliuerase* supplies no value for `TH`. Use
+(840, 246)–(896, 279) and (967, 244)–(994, 283)
+on the 1100 × 346 photograph.
+[Photograph of no. 25](https://cyphersolver.com/siena25_no25.jpg)
