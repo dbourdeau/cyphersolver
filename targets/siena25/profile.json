@@ -125,7 +125,19 @@
   {"date": "2026-10-14", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 471 tokens, 20 types, it-cinquecento order 4: reading -2.184 per letter; random keys -5.093 (z 6.6); key annealed onto shuffled ciphertext best -3.224 (mean -3.289, z 28.7); annealer on the real text -2.417. Verdict: pass.", "result": "worked"},
   {"date": "2026-11-21", "kind": "verification", "what": "Checked the files against the rev. 2 transcription while preparing a HistoCrypt submission: transcripts/no25.tok and no25_signs.tok still held the first-pass signs (11 positions differ: Y for seven X, G for one S, PH2 for one Q, plus for two F; 22 distinct) and keys/no25_key.txt still had XB = t and a G sign. Regenerated the token files from the rev. 2 transcription (496 tokens, 21 distinct) and wrote the rev. 2 key (XB = z, no G). The reading, the readings of every word and validation.tsv are unchanged (they were made from the rev. 2 reading).", "result": "worked"},
   {"date": "2026-10-22", "kind": "verification", "what": "Full texts listed in outcome.texts (George Lasry's request of 22 Oct 2026): transcripts/no25.txt / no25_signs.tok and the reading transcripts/no25_reading.txt; key keys/no25_key.txt", "result": "worked"},
-  {"date": "2026-12-01", "kind": "control", "what": "Key replay added (replay.py, docs/_replay.py): keys/no25_key.txt applied to transcripts/no25.txt (rev. 2) line by line, one sign one letter, word division by points, TH open; against the PER LINE section of transcripts/no25_reading.txt. 62 of 64 cipher words are the key's output (96.9%); 495 of 495 valued signs agree. The two others are the reading's own supplied letters, chonpr(e)so and magnificie(n)za, which the adapter reads as marked; TH is the one open code. No bracket added and no file other than replay.py changed. The check is weak: the key was recovered from this same text and the reading was written from it.", "result": "worked"}
+  {"date": "2026-12-01", "kind": "control", "what": "Key replay added (replay.py, docs/_replay.py): keys/no25_key.txt applied to transcripts/no25.txt (rev. 2) line by line, one sign one letter, word division by points, TH open; against the PER LINE section of transcripts/no25_reading.txt. 62 of 64 cipher words are the key's output (96.9%); 495 of 495 valued signs agree. The two others are the reading's own supplied letters, chonpr(e)so and magnificie(n)za, which the adapter reads as marked; TH is the one open code. No bracket added and no file other than replay.py changed. The check is weak: the key was recovered from this same text and the reading was written from it.", "result": "worked"},
+  {
+   "date": "2026-12-11",
+   "kind": "literature search",
+   "what": "PR #1821 (minimumnz with OpenAI Codex): closing words. L09 'shadra' compared with 'schadrà' (Mannini, London, 20 Aug 1397, Nicolini ed. no. 59) and 'per fante proprio' (TLIO); L10 disputed sign compared with the three g and four p signs on shuffled crops: g, so 'o chon grediamo' stays. Translation of the closing re-construed. Possible occasion: Sigismund's approach to Siena, 8-12 July 1432 (Kovács; DRTA X); the Torri envoys left only on 9 July. Sources checked at review.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "Issue #1820 (minimumnz): lines 6-8 re-read from the photograph with the published key and compared with transcripts/no25.txt (rev. 2): 39 + 49 + 46 = 134 signs, 132 agree; the two left open are the two the edition marks doubtful (the blotted F? in L06, PHI? at the hole in L08); word grouping differs in places, no sign. Rechecked in the review round of 11 Dec 2026. Occasion: 12 July 1432 (Julian) was a Saturday, and Kovacs (real.mtak.hu 21223) pp. 26-27 gives Sigismund's road Cecina - Radicondoli - Torri - Rosia and his entry into Siena by Porta Camollia on Saturday 12 July (Consiglio generale, Deliberazioni 217 f. 25r). Kept as a possible occasion, not an identification.",
+   "result": "worked"
+  }
  ],
  "outcome": {"validation": {"date": "2026-10-14", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 471, "types": 20, "tokens_per_type": 23.55, "score": -2.184, "nulls": {"random keys": {"n": 200, "mean": -5.093, "sd": 0.444, "max": -3.879, "z": 6.6, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.289, "sd": 0.039, "max": -3.224, "z": 28.7, "p": 0.1429}}, "power": -2.417, "verdict": "pass", "notes": "claimed per-occurrence score -2.184; polyphony 0.0; 25 unread tokens left out; annealer on the real text from random keys reached -2.417"}, 
   "method": "key recovered from ciphertext-only",
@@ -150,9 +162,30 @@
     "item": "two unclear words ('s'hadra', 'o chon grediamo', 18 signs) and code sign TH",
     "blocker": "too-short",
     "detail": "each occurs once; no context or sibling fixes them"
+   },
+   {
+    "item": "the writer's hand: whether no. 25 is in the hand of Giovanni da Massa, who reported on the royal party in July 1432",
+    "blocker": "needs-physical-access",
+    "detail": "no image of Giovanni da Massa's own letters (ASS, Concistoro 1926, no. 40) has been seen; the messenger and the exact date of no. 25 are also unknown"
    }
   ],
-  "notes": "Undated slip: an armed lord's route by Lajatico, Radicondoli and Casole into Sienese territory. Split on 14 Oct 2026 from siena1421 under the one-key rule (George Lasry, 14 Oct 2026): each letter of the bundle has its own key; this entry is no. 25 only.",
+  "notes": "Undated slip: an armed lord's route by Lajatico, Radicondoli and Casole into Sienese territory; the occasion is possibly King Sigismund's approach to Siena, July 1432 (a conjecture from the route, the bread order of 9 July and the Saturday arrival of 12 July; not an identification) (issue #1820, PR #1821). Split on 14 Oct 2026 from siena1421 under the one-key rule (George Lasry, 14 Oct 2026): each letter of the bundle has its own key; this entry is no. 25 only.",
+  "credits": [
+   {
+    "who": "minimumnz",
+    "role": "identification",
+    "date": "2026-12-11",
+    "note": "Possible occasion (Sigismund, July 1432) and closing words (schadrà, the g in o chon grediamo) and the English of the closing, with OpenAI Codex; PR #1821, issue #1820.",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1821"
+   },
+   {
+    "who": "minimumnz",
+    "role": "verification",
+    "date": "2026-12-11",
+    "note": "Lines 6-8 checked against the photograph: 132 of 134 signs agree, the two open are the edition's doubtful ones (issue #1820).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1820"
+   }
+  ],
   "texts": [
    {
     "doc": "no25",
@@ -162,10 +195,18 @@
      "transcripts/no25_signs.tok"
     ],
     "decryption": "transcripts/no25_reading.txt",
-    "summary": "An undated, unsigned slip: a lord will not ride as the people there wished but will leave without further halt, by Lajatico, then Radicondoli and Casole, probably next Saturday; the Signoria of Siena is asked to provide bread, fodder and victuals in those places. Key recovered ciphertext-only; 477 of 496 signs in words read as Italian.",
+    "summary": "An undated, unsigned slip: a lord will not ride as the people there wished but will leave without further halt, by Lajatico, then Radicondoli and Casole, probably next Saturday; the Signoria of Siena is asked to provide bread, fodder and victuals in those places. The occasion is possibly King Sigismund's approach to Siena, July 1432 (a conjecture from the route, the bread order of 9 July and the Saturday arrival of 12 July; not an identification). Key recovered ciphertext-only; 477 of 496 signs in words read as Italian.",
     "translation": "transcripts/no25_en.md",
     "language": "it",
-    "read_share": 0.992
+    "read_share": 0.992,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #1821 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-11",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Read transcripts/no25_reading.txt (running text) as Italian sentences against transcripts/no25_en.md as changed by PR #1821: a coherent forecast of a lord's route (Laiatico, Radicondoli, Casole) with a request for bread, fodder and victuals and a promise of further news by the envoys' own messenger. Holes are scattered: presa(?), s'hadra(?) (proposed s[c]hadrà, attested in a Mannini letter of 20 Aug 1397), the single code sign [TH], and o chon grediamo(?) (the disputed sign rechecked on the project photograph: it groups with the three g signs, not the four p signs). The new English reading of the closing ('If anything else [?happens], or if this [TH] should decide [?on other things] than we now think ...') fits deliberasse as a subjunctive and keeps each conjecture marked. Key replay reproduces 495/495 signs. Photograph seen only as the project's 1100 x 346 copy."
+    }
    }
   ],
   "key_file": "keys/no25_key.txt"
