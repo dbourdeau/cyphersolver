@@ -4466,3 +4466,17 @@ link the shipowner to the Santo Domingo witness or to Jarada.
 The price and capacity readings receive no new support from
 these name matches.
 [Heredia Herrera, printed p. 39 and n. 9](https://www.anabad.org/wp-content/uploads/2024/04/1992_71.pdf#page=6)
+
+Otte's research inventory gives another route into the Santo Domingo
+records. **FDEO 12, no. 10** contains notes on **AGI, JUSTICIA, 110,
+N. 1**, a 1540–1541 dispute over 200 pesos of gold and other goods.
+The inventory calls one claimant *Hernando Pérez Janda* and names
+Hernando Pérez de la Fuente as his co-claimant. The same associate
+appears with Jarada in the extract from his 1563 estate file.
+That shared associate makes the 1540–1541 case worth checking for
+Jarada under the name as indexed. Confirm the surname from the
+pleadings before merging the records. The inventory gives no ship,
+and the full 1525 licence and 1540–1541 pleadings were unavailable
+for comparison.
+[Otte inventory, printed p. 71](https://helvia.uco.es/xmlui/bitstream/handle/10396/31946/LACUEVA_Inventario%20FDEO_2009_COMPLETO.pdf?isAllowed=y&sequence=1#page=73)
+· [Published estate extract](https://idus.us.es/server/api/core/bitstreams/3635ceaf-5727-406e-92bb-b72e14f2dd5d/content#page=137)
