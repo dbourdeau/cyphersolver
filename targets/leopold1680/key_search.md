@@ -797,3 +797,33 @@ for _, line in groupby(read_groups(), key=lambda group: group[0]):
             run_lengths[len(run)] += 1
 print(sorted(covered.items()), sorted(run_lengths.items()))
 ```
+
+## A March 1680 control in Simancas legajo 3921
+
+Legajo **3921** contains earlier 1680 material as well
+as the November consultation mentioned above. Rodríguez
+Hernández cites a Madrid Council of State consultation
+of **29 February** and the marqués de Cerralbo's
+**8 March** letter to Charles II in the same note.
+They concern arrears on Spanish subsidies to Denmark.
+That note also cites an undated letter from the Danish
+ambassador in **HHStA, Staatenabteilungen, Spanien,
+Varia, Karton 36c, f. 7**. This gives a concrete example
+of the Spanish and Austrian holdings documenting the
+same diplomatic business. The citation places material
+of this kind in 3921 on both sides of April, but none
+of these entries identifies the cipher or the royal
+letter Leopold acknowledges.
+[Rodríguez Hernández, printed p. 117, n. 157](https://www.rivistamodo.it/wp-content/uploads/2025/10/3-Rodriguez.pdf#page=55)
+
+Citations to correspondence in later files also
+helps characterize the series. Legajo **3924** contains
+Borgomanero's Vienna dispatches of 16 January, 11 February
+and 8 April 1683 alongside dated Council consultations.
+Bravo Martín cites Borgomanero's 22 April 1683 report
+from Vienna in **3925**. These examples support looking
+for an ambassador's report and accompanying papers in
+3921 as well as the separate draft series. They give
+no date or item number for such a report in 1680.
+[Rodríguez Hernández, n. 95](https://gredos.usal.es/bitstream/10366/121667/1/El_precio_de_la_fidelidad_dinastica_cola.pdf#page=26)
+· [Bravo Martín, n. 23](https://www.rivistamodo.it/wp-content/uploads/2025/10/4-Bravo-Martin.pdf#page=21)
