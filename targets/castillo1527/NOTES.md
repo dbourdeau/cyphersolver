@@ -7479,3 +7479,61 @@ for corpus in ("Golden Age", "regional"):
         print(corpus, face, mask, context, rank[:2], round(scores[rank[0]] - scores[rank[1]], 3))
 PY
 ~~~
+
+### Testing the shared b in the voyage hardship phrase
+
+Withhold 74–88, *poblados* (446–453), and the later
+governor title (550–558). The rest of each face
+independently gives `tra?a?o` at 82–88. The recto
+also gives `hartotra?a?oacau` at 77–92. Score all
+combinations for the two unknowns, counting each
+affected window once. The language models normalize
+**j** to **i** and preserve **x**.
+
+Both models rank normalized *trabaio* first in the
+shorter frame. The unrestricted rankings change in
+the longer frame, where the top pairs are **t/d**
+and **s/d** respectively. With the second gap fixed
+to normalized **i**, both models still rank **b**
+first in the longer frame. With **x** fixed, the
+regional model ranks **b** first and the Golden Age
+model ranks it second. The dated spellings support
+the **b** reading, while the language scores alone
+depend on the frame and the unresolved last consonant.
+
+~~~sh
+python - "$sample/corrected.txt" <<'PY'
+import sys
+from itertools import product
+from pathlib import Path
+
+from capacity_check import pattern_at, sign_evidence
+from freight_check import lm
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+outside = [w for w in rows("word_alignment.tsv")
+           if all(int(w["last"]) < a or int(w["first"]) > b
+                  for a, b in ((74, 88), (446, 453), (550, 558)))]
+for face in ("179r", "179v"):
+    source = [w for w in outside if w["from"].startswith(face) and w["to"].startswith(face)]
+    print(face, pattern_at(signs, sign_evidence(signs, source), 77, 92)[0])
+
+regional = lm.norm(Path(sys.argv[1]).read_text(encoding="utf-8"), "early", False)
+for corpus in ("Golden Age", "regional"):
+    models = {n: (lm.load("es-golden-age-nospace", order=n) if corpus == "Golden Age"
+                  else lm.DenseLM.build(regional, n, lm.alphabet("early", False)))
+              for n in range(1, 6)}
+    for frame in ("tra_a_o", "hartotra_a_oacau"):
+        ends = sorted({j for i, c in enumerate(frame) if c == "_"
+                       for j in range(i, min(i + 5, len(frame)))})
+        scores = {}
+        for a, b in product(models[5].alpha, repeat=2):
+            word = frame.replace("_", a, 1).replace("_", b, 1)
+            scores[a + b] = sum(models[min(i + 1, 5)].score(word[max(0, i - 4):i + 1])
+                                for i in ends)
+        rank = sorted(scores, key=scores.get, reverse=True)
+        print(corpus, frame, rank[0],
+              [next(pair for pair in rank if pair.endswith(c)) for c in "ix"])
+PY
+~~~
