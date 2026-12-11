@@ -217,3 +217,27 @@ in `SCANS`:
 python targets/medici733/inspect_signs.py SCANS /tmp/medici-line14.jpg \
     r14.10 r19.27 r6.20 r14.11 r19.22 r17.7
 ~~~
+
+### Recto 14.9 and 14.18
+
+The high curl at **r14.9** appears to run into the top
+of the corner, while the curls at **r15.8** and **r23.11**
+are detached. A lower parallel stroke overlaps dark
+reverse ink. Keep r14.9 open rather than grouping it
+with the corner-and-curl family.
+
+At **r14.18**, the foreground horizontal finishes in a
+right terminal, as at **r21.16** and **r23.25**. The
+lower horizontal and medial upright are darker on the
+registered reverse. The reviewed transcription assigns
+r14.18 to the plain right-terminal bar family **r18.14**.
+The coordinate export now classifies **852 of 1,107**
+positions in 97 families.
+
+~~~sh
+python targets/medici733/inspect_signs.py SCANS /tmp/medici-corner-check.jpg \
+    r14.9 r15.8 r4.16 r23.11 r15.26 r12.3
+python targets/medici733/inspect_signs.py SCANS /tmp/medici-bar-check.jpg \
+    r14.18 r14.16 r10.19 r4.27 r21.16 r23.25
+python targets/medici733/last_line.py > /tmp/medici-reviewed.tsv
+~~~
