@@ -55,6 +55,18 @@ or `Lamerdingen` for `923` to compare.
 PID:"uuid:f6dba45a-6546-4322-bcf0-6a6a641591ce" AND text:"24876 923"~150
 ```
 
+For the December comparison, on p. 298 the public index
+matches `text:"935 Boccamaggiore"~120`,
+`text:"935 Salamanca"~120` and `text:"935 Abensberg"~120`.
+On the next page it matches `text:"24880 Pressburg"~120`
+and `text:"24880 Abensberg"~120`. Neither of the latter
+two queries matches the other 24880 hit on p. 260.
+This pattern supports the identification of 24880 with
+the letter summarized in no. 935, possibly across the
+page break. The public index gives only page hits, so
+the placement of the shelfmark within the printed entry
+and the reason for the p. 260 hit remain open. [P. 298](https://www.digitalniknihovna.cz/nkp/uuid/uuid:6490e295-2645-4153-b6c6-176b99f41508) · [P. 299](https://www.digitalniknihovna.cz/nkp/uuid/uuid:ff70b5bf-95cb-4db5-b902-336b697bb158) · [P. 260](https://www.digitalniknihovna.cz/nkp/uuid/uuid:a0c59e6b-9c17-4718-8e02-97651a451781)
+
 ## Reading the cipher
 
 In 24874 L07–09, the last cluster on L07 is a descending *p*, a small loop, a minim, a 3 and two s/5 forms. The loop can be a null *e*. The beginning of L08 has a b/6-shaped initial and a crossed 4. Read across the break, the signs yield *paesi | bassi il*. Near the other end of L08 *dela mi|litia* introduces military administration before *governo politico*. The signed letter gives the same t in the corresponding words. [Comparison with the signed letter](24874.md#three-consonants-in-the-request-for-a-report) In L15 the 4 follows the descending *p* directly, giving *più sarano*. In L19–20 the closing adjective is written *inconpara|bile*. The two tall strokes in the last group differ: the first has a closed bowl, the second an open foot. These comparisons recover the substance of the request and its closing without a new cipher key. The [sign-by-sign table](passages.tsv) preserves uncertainties.

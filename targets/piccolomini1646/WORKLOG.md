@@ -25,3 +25,4 @@
 - 2026-12-12 — Compared the L01 vowel in *vengono* with three same-line 7s. The independent reader saw an open loop. Replayed 3, 7 and plain o under the frozen key and retained the uncertain sign.
 - 2026-12-12 — Queried the National Library's public page index for 24873, 24874, 24876 and 24880. Recorded matching pages and a print holding. The restricted page image and the precise entry boundaries remain unchecked.
 - 2026-12-12 — Compared calendar shelfmarks, entry numbers and place-names with public index proximity queries. The 24876 query distinguishes the two November entries at slop 150. Three adjacent shelfmarks also return no exact index hit.
+- 2026-12-12 — Checked the two calendar hits for inventory 24880 against the places and people in entry 935. The neighboring pp. 298–299 support the December identification. The p. 260 hit remains unexplained.
