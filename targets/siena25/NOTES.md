@@ -164,3 +164,29 @@ that *questo* stands alone. Neither letter supplies
 an equation between any title and the barred oval.
 [Herre, 1 July letter, p. 351 and note](https://www.rbmonline.cz/portal/book/1511?lpage=351)
 · [Herre, 7 July letter, p. 357](https://www.rbmonline.cz/portal/book/1511?lpage=357)
+
+### Reading the Saturday forecast against the dated reports
+
+The Torri letter of **11 July** says the envoys arrived
+there from Radicondoli the previous evening. Its date
+therefore supplies a terminus for the Radicondoli
+stage, while the council and notarial records name
+**Saturday 12 July** for Sigismund's entry into Siena.
+If the cipher's *sabato prossimo* refers to arrival
+*chostà*, the forecast fits that entry. If it refers
+to departure on the same Saturday, the next-day
+Radicondoli stage would be Sunday 13 July, after the
+stage documented in the Torri letter. An earlier
+Saturday departure could still be a forecast that
+changed in practice.
+[Kovács, p. 26 n. 126 and p. 27 n. 134](https://real.mtak.hu/21223/1/E%20Kovacs%20Peter%20Zsigmond%20Sienaban.pdf#page=26)
+
+At least one accompanying commander can be
+distinguished from the king at the end of the route.
+Lodovico Colonna wrote to Siena from **Sinalunga**
+on 12 July, when the king entered Siena. That weighs
+against Colonna as the traveller if the forecast
+identifies a Saturday arrival in Siena. The itinerary
+comparison still leaves the writer, date and the
+isolated sign after *questo* unresolved.
+[Kovács, p. 26 n. 130, citing ASS, Concistoro 1926, no. 53](https://real.mtak.hu/21223/1/E%20Kovacs%20Peter%20Zsigmond%20Sienaban.pdf#page=26)
