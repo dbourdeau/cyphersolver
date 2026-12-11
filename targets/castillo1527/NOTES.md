@@ -687,3 +687,51 @@ PR #1774 (three commits, minimumnz with OpenAI Codex) integrated as submitted, w
   not seen. They do not bear on the cipher word count.
 - Not checked here: the sajurin.enriquebolanos.org, enriquebolanos.org, firstblacks, Cengage and García Gallarín
   documents were not opened; the "separate implementations" the PR cites were not rerun; the crop panel was not rebuilt.
+
+## Twenty or thirty in the freight price?
+
+Castillo’s 20 May 1527 letter spells both numbers out on the same page. It gives the officials’ salary as one hundred and thirty thousand maravedís (*treynta*) and the price of an arroba of wine as twenty gold pesos (*veynte*). Those spellings provide a comparison for the cipher’s disputed tens word. The May letter reports a different expense for Castillo’s own passage. [20 May letter, f. 131v, PDF p. 3](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2046.pdf#page=3)
+
+Three signs can be checked by eye in the accepted verso word *muerte*. The 30-shaped sign at v.13.10 gives *u*, the hash at v.13.11 gives *e*, and the 86-shaped sign at v.13.13 gives *t*. On the recto the same signs occupy the **first, sixth and fifth** places respectively in the six-sign number at r.13.3–8. The project transcribes *v* and *u* alike. Thus *muerte* alone gives `u???te`. With *muerte* excluded the other accepted verso words still support all three values. [Colour recto, PDF p. 60](https://www.archivonacional.go.cr/web/educativo/catalogo_pacifico.pdf#page=60) · [Verso plate](https://journals.openedition.org/caravelle/docannexe/image/672/img-2.png)
+
+Run `python3 capacity_check.py` in this directory. Using only accepted verso words and excluding every word type in the price gives `u?i?te` at positions 216–221. The four known letters fit *veynte* after normalizing *y/i*. The complete 27-sign price gives `quin?entoseu?i?tepesosdeoro`. Even if one letter may be dropped anywhere in the longer phrase *quinientos e treynta pesos de oro*, it still disagrees in at least two known positions. Every best alignment disagrees at both ends of the tens word. This tests the cipher’s 520 reading against the spelling in Castillo’s other letter. The 530 comes from the printed retrospective account. The payment itself and the numeral in the manuscript copies remain open. [Retrospective account, f. 191](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2068.pdf#page=1)
+
+The Real Academia de la Historia also published a DVD-ROM containing the Muñoz manuscript images. The opening cited in the printed edition is tomo 78, f. 191. The Archivo General de Indias lists a consultation copy of the disc under M.E.-00264. I verified the catalogue references only. [Academy edition](https://publicaciones.rah.es/producto/coleccion-de-juan-bautista-munoz/) · [AGI library holding](https://www.mcu.es/ccbae/es/consulta/registro.do?control=BAB20130007311)
+
+## The first sign of the capacity and two passages about the crossing (11 December 2026)
+
+On line 7 Castillo describes looking in Hispaniola for a ship willing to carry the officials. On line 14 he describes the vessel that carried them. The two passages offer a check on the first sign of the proposed *quinze*. At r.7.10 and r.11.6, the colour plate shows the same pair of close downstrokes with a top bar extending to the right. At r.14.4 the first sign is different and looks like 99. Compare it with r.8.1 at the beginning of *quisiese*. [Colour recto, catalogue PDF p. 60](https://www.archivonacional.go.cr/web/educativo/catalogo_pacifico.pdf#page=60)
+
+For the comparison, exclude **every** occurrence of *que*, *nos* and *quinientos*, and exclude the freight and capacity passages (142–158 and 179–204). Use only word positions marked read elsewhere. A search of both faces then finds exactly two places with the five consecutive resolved letters `uenos`:
+
+| Positions | Six letters | Immediate continuation |
+| --- | --- | --- |
+| r.7.10–15 (123–128) | `?uenos` | *quisiese traer* |
+| r.14.4–9 (232–237) | `quenos` | *traxo* |
+
+Only the signs for *u* and *e* are identical across the two strings. The three signs reading *nos* differ at every position. The sole remaining source for the initial *q* at r.14.4 is the 99 at the beginning of *quisiese*. Excluding that word too makes both strings `?uenos`. The five common letters admit other divisions. On 26 May Castillo himself used the word *buenos*, in *tan buenos repartimientos*. Here the two relative clauses support reading *que nos* in both places. That is contextual evidence for assigning *q* to the double stem at r.7.10, which also opens the capacity. [26 May letter, f. 133v, PDF p. 2](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2047.pdf#page=2)
+
+With its first sign left unknown, the capacity fits *quinze toneladas* and *veynte toneladas* at one edit each. Applying the inferred *q* changes the distances to one and two respectively. Even *quinze* requires setting aside the sixth sign of the number, a plain 3 read elsewhere as *a*. The passage therefore favors fifteen while leaving the actual tonnage open. Run `python3 capacity_check.py` for the corresponding patterns and witness counts. A separate model reader checked the four rows of the plate and reproduced the masks and the difference between the two numerals.
+
+## How much of the capacity word supports its initial letter? (11 December 2026)
+
+With the freight and capacity passages excluded from the key, r.11.13–r.12.3 gives `_oneladas`. The unknown first sign also occurs at r.9.3 in the freight word. Five-letter comparisons can favour *c* because *con el* is common. We searched for successively longer parts of the observed sequence in two collections, ignoring spaces and supplying no initial letter. The table gives counts by initial. Galván Alonso's numbered Tenerife notarial extracts use modernized spelling. The regional collection is the previously documented [25-document comparison text](regional_trial.md#reproduce). [Galván Alonso's editorial conventions, printed p. 13](https://hdiecan.org/wp-content/uploads/tainacan-items/5/6240/GALVAN-1990-Protocolos-de-Bernardino-Justiniano-1526-1527-tomo-I.pdf#page=12)
+
+| Signs sought at any offset | Tenerife extracts, acts 1–1468 | Regional comparison |
+| --- | --- | --- |
+| `_onel` | 98 c, 21 t, 10 other | 95 c, 7 t, 13 other |
+| `_onela` | 20 t, 9 c, 1 p | 10 c, 1 t |
+| `_onelad` | 20 t | 1 t |
+| `_oneladas` | 8 t | 1 t |
+
+Seven of the eight Tenerife matches are the plural noun in four acts. Four occur in one contract, no. 45, which identifies 40 toneladas as the capacity of the caravel *La Concepción*. The eighth is *tonelada si* in no. 28, where the freight rate per ton changes with the destination. This singular plus the following word yields the very same nine unspaced letters. Castillo's next sign at r.12.4 gives *s* in ten accepted positions outside both passages. Reading *si* across the boundary here would require *i* at that sign. The full sequence supports *t* even when its last *s* could begin another word. These text comparisons supply no separate key for the letter or measurement for Castillo’s ship. [Act 28, printed p. 74](https://hdiecan.org/wp-content/uploads/tainacan-items/5/6240/GALVAN-1990-Protocolos-de-Bernardino-Justiniano-1526-1527-tomo-I.pdf#page=73) · [Act 45, printed pp. 80–81](https://hdiecan.org/wp-content/uploads/tainacan-items/5/6240/GALVAN-1990-Protocolos-de-Bernardino-Justiniano-1526-1527-tomo-I.pdf#page=80) · [Castillo's recto](https://www.archivonacional.go.cr/web/educativo/catalogo_pacifico.pdf#page=60)
+
+The freight word has a separate comparison. In a charter dated **11 March 1527**, the *Santo Antonio* was hired to carry up to fifty passengers from Tenerife to Cádiz for one agreed sum of fifty gold ducats. The Santo Domingo ledger also records a single *pasaje y flete* for twelve passengers on another ship in 1532. A party of several people could thus travel under one freight charge. This supports the sense of the singular in *por [?fleyte]* while leaving the overwritten sign and the following word boundary open. Neither voyage involved Castillo. [Galván Alonso, act 1058, printed pp. 362–363](https://hdiecan.org/wp-content/uploads/tainacan-items/5/6240/GALVAN-1990-Protocolos-de-Bernardino-Justiniano-1526-1527-tomo-I.pdf#page=361) · [Rodríguez Morel, Santo Domingo accounts, f. 612v, printed p. 330](https://www.academia.edu/44376075/TOMO_II_Cuentas_de_las_cajas_Reales_26_octubre_de#:~:text=por%20el%20pasaje%20y%20flete)
+
+To repeat the table, download the linked Galván volume and run the following in the target directory. The page range starts at act 1. The search folds accents, v/u and y/i and removes nonletters. It prints the original spacing of the normalized matches, including the typeset line break within one plural.
+
+```sh
+pdftotext -f 64 -l 515 -layout protocolos.pdf /tmp/justiniano-acts.txt
+python unit_check.py --unit-contexts /tmp/justiniano-acts.txt
+python unit_check.py --unit-contexts "$sample/corrected.txt"
+```

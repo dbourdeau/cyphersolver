@@ -127,18 +127,58 @@ groups, the key's output, source, status).
 - The target stays **in progress** for the reasons of round 31 (the other passages in the same code, Wenström's glossed
   pages and the clear copy not yet compared with the images in full); his file does not change them.
 
+## Round 37 (10 Dec 2026): the other passages, a frozen held-out test, the rest of the clear copy, Wenström's glosses
+
+- **The other passages transcribed** (`reading/other_passages_transcription.txt`, from lbiiif regions at full resolution):
+  R0003632 00018 (one row, 17 groups, inside the clear text before *presenterne*), 00022 left (two rows) and right (three
+  rows), 00024 right (four rows, a gloss line between each pair of rows), R0003633 00013 right (nine rows, 202 groups,
+  the gloss above each row). The writer's dots or ticks mark the 3-digit cuts. 00013 right holds codes above 799 (784,
+  801, 804, 820, 912, 975), outside the 100-799 range of Kvant's table. **R0003633 00023, 00024 and 00027: the digit
+  rows are struck through with heavy hatching**; the digits cannot be read (checked at full resolution on 00023), and
+  the clear text written between the struck rows is the decipherment.
+- **Held-out test H1 frozen before any of these rows was decoded** (`verification/`): the extended key of round 31
+  (`reading/key_clearcopy.tsv`, column *final*, 350 values, as `key_v1.tsv`), the nine rows of R0003633 00013 right
+  (202 groups, Wenström 6 Nov 1775, not used for either key), metric *char* against the gloss above the rows,
+  threshold 0.70, margin 0.30, 200 controls, seed 17641. Manifest hash
+  `72c847181e4543b308999e6dfc967ed5744cb018961b11b82d41bd5bbecb0646`, committed 10 Dec 2026, reached `main` with PR #1800.
+  **Measured 11 Dec 2026 (`verification/RESULT_v1.json`): char score 0.6562, best of 200 controls 0.3073, control mean
+  0.2005, z = 10.17, 0 of 200 controls at or above; coverage 0.901 (about a tenth of the 202 groups have no value in
+  the frozen key). Verdict NOT VALIDATED: the score is under the 0.70 threshold set in the protocol, though the margin
+  over the controls (0.35) is above the 0.30 asked.** So the extended key is far from random on a passage it was not
+  built from, but it does not clear the bar fixed beforehand; the result stands as measured and is not re-scored.
+- **Wulf's rows in R0003632 decoded with the frozen key** (after the freeze; they are not in H1):
+  `reading/other_passages_3632_decode.txt`. 00024 right row 1 ends *... MED FRED S PRE SE N TE R NE* and row 2
+  *... ÄF VEN S Å L Å / N G T P Å SE DEN UT K OM MI T*, which the gloss line under row 1 (*när med freds presenternas
+  completterande och det*) and under row 2 (*mera äfwen så långt på tiden utkommit*) follow: in this volume the gloss
+  is written **under** its row, not above. 00018 gives *FRED S PRE SE N TE R NE ...*, 00022 left row 1 *TILL DE S DE R
+  ES TE RA N DE ...* (so the gloss under it is probably *till dess de resterande*, not the *utla[gd] swada* read in the
+  transcription). Not yet built into words or counted.
+- **The clear copy against the images, the rest** (lower halves of 00008R, 00009L, 00010L; 00009R and 00010R in full):
+  it agrees with Kvant's transcription line for line, except **00008R line 19, where *af* after *tanka* is struck
+  through**. The cipher has 417 213 there (417 unvalued, 213 A), i.e. *tank·a* with no *af*. `COPY_FIXES` in
+  `wulf_words.py` now drops it; rerun: **823 read of 847 cipher words (0.9717)**, before 824 of 848; no key value
+  changed (only the evidence columns of 213 and 417). The key file counts 43 corrected values, not the 42 given in
+  round 31 (the file was right; the note was one short).
+- **Wenström's glosses and the struck-row clear text counted** (`reading/count_glosses.py`, `reading/gloss_counts.json`):
+  his glossed pages 00015-00016 and 00019 from Kvant's files (00018 is the same page; the two transcriptions differ in
+  spelling only, *och/ock*, *viss/wiss*) 620 words; the gloss of 00013 right 67 words; the clear text between the
+  struck rows of 00024 left and 00027 left (transcribed here, `reading/struck_passages_clear_text.txt`: prices of the
+  mortars, cannon, powder and sulphur the Sultan imports; the Sultan's order of 15 May 1776 to ask for money in specie
+  instead of war stores) 175 words. **862 gloss words, all read.** 00023 right is not transcribed yet.
+
+The target stays **in progress**. Open: Wulf's rows in R0003632 as words, the clear text of 00023 right. H1 measured 11 Dec 2026: not validated (0.656 under the 0.70 bar; z 10.2).
+
 ## Remaining gaps
 
-- Cipher passages in other letters of both volumes, same code (R0003632 00018, 00022, 00024; R0003633 00013, 00023, 00024, 00027), a few rows each, mostly glossed: not transcribed - blocker: not-attempted
-- Wenström's glossed pages 00015-00019: the gloss is in his files but not filed or counted as a reading here - blocker: not-attempted
+- Wulf's cipher rows in R0003632 00018, 00022 and 00024 (about 140 groups): transcribed and decoded with the extended key (round 37), not yet built into words or counted; the gloss lines of 00022 and 00024 not yet assigned to their rows - blocker: workable
+- R0003633 00023 right: the clear text between the struck-through rows not transcribed (00024 left and 00027 left done); the digits of 00023, 00024 and 00027 cannot be read under the hatching - blocker: workable
 - The 24 holes of Wulf's letter: salutation and closing words with unvalued codes (649, 103, 612, 133, 522, 296), 786, the variant codes 638 and 729, 8 words of unknown extent - blocker: open-codes
-- The key extended from the clear copy has no held-out test (needs a pushed freeze, tools/holdout) - blocker: not-attempted
-- Clear copy: lower halves of 00008R, 00009L, 00010L and all of 00009R, 00010R not compared with the images - blocker: not-attempted
+- Held-out test H1 measured 11 Dec 2026: not validated (char 0.656 under the 0.70 bar, z 10.2 over the controls); a new test (v2) needs a held-out passage not yet seen, chosen before any further change to the key - blocker: workable
 
 ## Escalation
 
-- [x] siblings: Wenström's glossed letters (R0003633) give the key; the other cipher passages of both volumes opened in round 31 (not transcribed); von Stauden's reports (lead 2318) not opened.
-- [x] clear-pages: 00007-00010 found to be the clear copy; counted word by word in round 31.
+- [x] siblings: Wenström's glossed letters (R0003633) give the key; the other cipher passages of both volumes transcribed in round 37 (00023, 00024, 00027 struck through, digits illegible); von Stauden's reports (lead 2318) not opened.
+- [x] clear-pages: 00007-00010 found to be the clear copy; counted word by word in round 31; compared with the images in full in round 37.
 - [ ] known-keys: none looked for beyond Wenström's.
 - [ ] print: not searched.
 - [x] key-rebuild: Kvant's key corrected and filled from the clear copy (round 31, 42 corrected, 34 filled).
@@ -150,6 +190,12 @@ groups, the key's output, source, status).
 - the 7 digit disagreements between his two readers - read: adjudicated; checked: transcription; not checked here
 - clear copy 00008L line 8 *een Specification* (his transcription) - read: *min Specification*; checked: image, decode (the cipher has 218 MIN there)
 - clear copy 00010L line 2 *någon wiss tid* (his transcription) - read: *några åhrs tid*; checked: image, decode (the cipher has NÅG R A SA S TID)
+- clear copy 00008R line 19 *tanka af om* (his transcription) - read: *tanka om*, *af* struck through on the image; checked: image, decode (417 213, no group for *af*)
+- R0003632 00018 row, group 698 - read: 698; checked: image (full-resolution region; the last stroke faint, 692 possible); not checked by decode
+- R0003632 00022 left row 1 (37 digits, one too many or too few) - read: as written, the final 8 clear; checked: image; not resolved
+- R0003632 00024 right, last group of rows 3 and 4 - read: 63?, 4?? (run into the page edge); checked: image; not resolved
+- R0003632 00022 left, the gloss *utla[gd] swada* - read: doubtful; checked: image, decode (the decode gives DE R ES TE RA N DE: probably *resterande*)
+- R0003633 00013 right, the nine rows of H1 - read: as transcribed; checked: image (full-resolution regions); decoded only by the H1 measurement (11 Dec 2026, not validated)
 
 ## Credits
 

@@ -202,6 +202,39 @@
     "plaintext matching"
    ],
    "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "transcription",
+   "what": "Round 37 (N14): the other cipher passages opened at full resolution (lbiiif regions). Transcribed: R0003632 00018 (1 row, 17 groups), 00022 left (2 rows) and right (3 rows), 00024 right (4 rows, gloss lines between them), R0003633 00013 right (9 rows, 202 groups, gloss above each row; codes 784, 801, 804, 820, 912, 975 above Kvant's 100-799 range). R0003633 00023, 00024, 00027: the digit rows are struck through with heavy hatching and cannot be read (checked at full resolution); the clear text between them is the decipherment. File reading/other_passages_transcription.txt.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Round 37 (N16): held-out test H1 frozen before any decode of the held-out rows: the extended key (reading/key_clearcopy.tsv, column final, 350 values -> verification/key_v1.tsv) against R0003633_00013 right rows 1-9 (202 groups), metric char against the gloss above the rows, threshold 0.70, margin 0.30, 200 controls, seed 17641. verification/MANIFEST_v1.sha256 (hash 72c847181e4543b308999e6dfc967ed5744cb018961b11b82d41bd5bbecb0646), committed 10 Dec 2026. Not measured: measure.py needs the freeze commit on GitHub (or an RFC 3161 stamp; the TSA hosts are refused by this session's network).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Round 37 (N17): the clear copy compared with the images where not done before (lower halves of 00008R, 00009L, 00010L; 00009R, 00010R in full). It agrees with Kvant's transcription except 00008R line 19, where 'af' after 'tanka' is struck through on the image; the cipher has 417 213 there (417 unvalued, 213 A), i.e. TANK+A with no 'af'. COPY_FIXES in wulf_words.py now drops it; rerun: 823 read of 847 cipher words (0.9717), before 824 of 848. No key value changed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Round 37 (N15 and N14 glosses): reading/count_glosses.py files the glosses as the reading by words: Wenström's glossed pages 00015-00016 and 00019 (= 00018; spelling differences only) from Kvant's files 620 words, the gloss of 00013 right 67 words, the clear text between the struck rows of 00024 left and 00027 left (transcribed here, reading/struck_passages_clear_text.txt) 175 words: 862 gloss words, all read. Wulf's unglossed rows in R0003632 decoded with the frozen key after the freeze (reading/other_passages_3632_decode.txt; e.g. 00024 right R1 ... MED FRED S PRE SE N TE R NE), not yet built into words.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Held-out test H1 measured once with tools/holdout/measure.py after the freeze reached main (PR #1800): extended key (key_v1.tsv) on Wenström R0003633 00013 right, rows 1-9 (202 groups), metric char against the gloss: score 0.6562, controls best 0.3073, mean 0.2005, z 10.17, 0/200 at or above, coverage 0.901. Manifest 72c84718...0646. Verdict NOT VALIDATED (under the 0.70 threshold; margin 0.35 over the best control).",
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -229,27 +262,22 @@
   ],
   "gaps": [
    {
-    "item": "Cipher passages in other letters of both volumes, same code (R0003632 00018, 00022, 00024; R0003633 00013, 00023, 00024, 00027): a few rows each, mostly glossed; not transcribed",
-    "blocker": "not-attempted",
-    "detail": "images opened in round 31 (IIIF works); about 25 rows"
+    "item": "Wulf's cipher rows in R0003632 00018, 00022 and 00024 (about 140 groups): transcribed and decoded with the extended key, not yet built into words or counted; the gloss lines of 00022 and 00024 not yet assigned to their rows",
+    "blocker": "workable"
    },
    {
-    "item": "Wenström's glossed pages 00015-00019 (document R0003633_15-19): the gloss is transcribed by the contributor but not counted as a reading here",
-    "blocker": "not-attempted"
+    "item": "R0003633 00023 right: the clear text between the struck-through rows not transcribed (00024 left and 00027 left done); the digits of 00023, 00024 and 00027 cannot be read under the hatching",
+    "blocker": "workable",
+    "detail": "the digits themselves: illegible"
    },
    {
-    "item": "The 24 holes of Wulf's letter: salutation and closing words with unvalued codes (649, 103, 612, 133, 522, 296), 786 in fredspresenternes, the variant codes 638 and 729 in Commendeur, 4 words of unknown extent",
+    "item": "The 24 holes of Wulf's letter: salutation and closing words with unvalued codes (649, 103, 612, 133, 522, 296), 786 in fredspresenternes, the variant codes 638 and 729 in Commendeur, 8 words of unknown extent",
     "blocker": "open-codes",
     "detail": "8 of the 24 are words of unknown extent; each unvalued code is outside the clear copy's text; 133 is SWERIGE by the copy twice but the two spans differ by a letter"
    },
    {
-    "item": "The extended key (reading/key_clearcopy.tsv) has no held-out test",
-    "blocker": "not-attempted",
-    "detail": "needs a freeze pushed before measuring (tools/holdout); Wenström's 00019 is already burnt for Kvant's key"
-   },
-   {
-    "item": "Clear copy: lower halves of 00008R, 00009L, 00010L and all of 00009R, 00010R not compared with the images",
-    "blocker": "not-attempted"
+    "item": "Held-out test H1 of the extended key frozen (verification/, 10 Dec 2026) but not measured: measure.py needs the freeze commit on GitHub",
+    "blocker": "workable"
    }
   ],
   "texts": [
@@ -274,7 +302,7 @@
    }
   ],
   "key_file": "contributor_kvant/nyckel_marocko_1765.tsv",
-  "notes": "Issue #1559 by Viktor Kvant (Precatio), on leads 2314 and 2366 (both closed by vetting on 6 Nov 2026: 2366 read, glossed; 2314 partly read, clear copy probable). Round 31 (9 Dec 2026): Wulf's letter counted word by word against the clear copy: 824 of 848 cipher words read (0.972); the target stays in progress for the untranscribed sibling passages and Wenström's pages.",
+  "notes": "Issue #1559 by Viktor Kvant (Precatio), on leads 2314 and 2366 (both closed by vetting on 6 Nov 2026: 2366 read, glossed; 2314 partly read, clear copy probable). Round 31 (9 Dec 2026): Wulf's letter counted word by word against the clear copy: 824 of 848 cipher words read (0.972); the target stays in progress for the untranscribed sibling passages and Wenström's pages. Round 37 (10 Dec 2026): one struck word dropped from the clear copy, 823 of 847; Wenström's glosses and the struck-row clear text counted (862 words, all read); Wulf's other rows decoded, not yet counted; a held-out test of the extended key frozen, not measured.",
   "fraction_read": 0.972,
   "fraction_read_unit": "words"
  }

@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "A0073503_images_322-324",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "Stockholm, Riksarkivet, Svenska drottningars arkivaliesamlingar, SE/RA/710003/02/004/g/K 99 (image series A0073503), images 00322L, 00322R, 00323L, 00323R, 00324 (context receipt at 00347)",
    "date": "1694-12 (The Hague, 11/21 December 1694)",
    "year": 1694,
@@ -33,7 +33,7 @@
    "transcription": {
     "by": "llm from images",
     "image_quality": "fair",
-    "notes": "Two AI readers (A-B ratio 0.9954 over the five pages) adjudicated to a gold corpus D by the contributor; 1,252 tokens counted from his files. The first line of 322L compared with the image here and agrees (groups and syllables); the rest not compared with the images by a person. Images are not in the repository."
+    "notes": "Two AI readers (A-B ratio 0.9954 over the five pages) adjudicated to a gold corpus D by the contributor; 1,252 tokens counted from his files. Compared with the images here: the first line of 322L (9 Dec 2026) and all 23 lines of 00323R (241 groups, 10 Dec 2026), which agree; the Dutch pages beyond 322L line 1 not compared line by line; every number agrees with the clear Dutch list on 00315R-00316L, and items 9 to 21 follow it nearly word for word (items 1 to 8 are worded differently). Images are not in the repository."
    }
   }
  ],
@@ -42,7 +42,7 @@
    "syllabic",
    "nomenclator"
   ],
-  "summary": "Numbers 10-559 for letters and syllables (about 160 active values, 20 homophone groups, mean 1.87 letters a group, ordered nearly alphabetically), nulls 1-9, 15 and 25, and Swedish word codes 596-2016 in alphabetical order; one table serves Dutch and Swedish text.",
+  "summary": "Numbers 11-548 (and 4 = a) for letters and syllables (about 160 active values, 20 homophone groups, mean 1.87 letters a group, ordered nearly alphabetically), nulls 1-3, 5-9, 15 and 25 (4 doubtful: once read a?, once a null), and Swedish word codes 596-2016 in alphabetical order; one table serves Dutch and Swedish text.",
   "symbol_kind": "digits",
   "distinct_symbols": 242,
   "diacritics": {
@@ -186,20 +186,98 @@
     "other"
    ],
    "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "access",
+   "what": "Round 37 (N22): all 355 images of K 99 (A0073503) paged on contact sheets from the Riksarkivet IIIF service. Cipher in this table occurs only on 00322-00324; the doubtful leaves were opened larger: 00339 is a clear Swedish receipt of 10/20 Sept 1695 citing the King's letter of 8 May (Lillieroot, Grill, Carlsteen, Jacob Nunes Henriquez, items 1-21), 00347 a clear receipt of the same date signed Ridderhielm, Fleming(?) and Horn listing the original documents 1-6, 00331 and 00354 faint clear notes. No other passage in the table in K 99.",
+   "technique": [
+    "other"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Round 37 (N23): items 1-21 compared here item by item with the clear Dutch notarial list (00315R items 1-16, 00316L items 17-21, read here) and the German memorial (00320R items 1-19; 20-21 on 00321L checked in round 26). All 21 items found and every number agrees with the Dutch list. Items 9-21 follow the Dutch list nearly word for word (spelling only: item 10 'sluytband' / 'slot', item 13 'nat beyckt' / 'nae t blyckt', item 21 'tsestig' / 'sestigh'); items 1-8 carry the same numbers but are worded closer to the German memorial (item 1 'in form eines trauben', 'gleich an grösse aber nicht an güte', 'länglichten birn'). Item 3 of the Dutch list has 'acht en' written interlinear above 't ander', so it is not dropped there. The German memorial agrees on every number except item 2 (67 carats for 65), as the contributor says. The Swedish lists were not redone item by item.",
+   "technique": [
+    "plaintext matching"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Round 37 (N24): the transcription of 00323R compared line by line with the image (IIIF region of the right page at 2400 px, enlarged): 23 lines and 241 groups agree. Doubts kept: L17 '33' could be 37 (33 = c gives 'olyckelig'; 37 has no value in the table), the '5?' tokens on L04, L08, L09 are small signs consistent with null 5, a small untranscribed mark before 1618 on L04, and a struck group on L07 with 209 written above as the correction (transcribed 209).",
+   "technique": [
+    "other"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "reading",
+   "what": "Words counted for the whole target from the reading files: items 1-21 314 words (items 1-16 249 in his running Dutch text, README v2; items 17-21 65 in the word division made here, his count 63), every word carried by the writer's interlinear syllables; 00323R 106 words with 2 holes and 3 probables counted as holes (round 28). 415 of 420 words, 98.8%.",
+   "technique": [
+    "other"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 1011 tokens, 170 types, nl-modern order 4: reading -2.959 per letter; random keys -5.458 (z 11.3); key annealed onto shuffled ciphertext best -3.135 (mean -3.18, z 5.8); annealer on the real text -2.917. Verdict: pass.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "not read",
+  "validation": {
+   "date": "2026-12-10",
+   "model": "nl-modern",
+   "file": "validation.tsv",
+   "tokens": 1011,
+   "types": 170,
+   "tokens_per_type": 5.95,
+   "score": -2.959,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -5.458,
+     "sd": 0.221,
+     "max": -4.935,
+     "z": 11.3,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.18,
+     "sd": 0.038,
+     "max": -3.135,
+     "z": 5.8,
+     "p": 0.1429
+    }
+   },
+   "power": -2.917,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.927; polyphony 0.017; 0 unread tokens left out; annealer on the real text from random keys reached -2.917"
+  },
+  "class": "read",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "Syllable and word table rebuilt from the writer's own interlinear reading of the Dutch items and tested on a held-out leaf; the Swedish dispatch 323R is read only where the writer's gloss carries it, so nothing is counted as read.",
+  "method_basis": "Syllable and word table rebuilt by the contributor from the writer's own interlinear syllables over the Dutch items and tested on the held-out leaf 324 (178 of 183 exact); the Swedish dispatch 323R is read from the table with the writer's word gloss, and the Dutch items match the clear notarial list on 00315R-00316L.",
   "first_break": false,
   "contribution": [
    "transcription",
    "key recovered"
   ],
   "verification": [
-   "none"
+   "contemporary decipherment",
+   "independent clear copy",
+   "statistical test"
   ],
   "provenance": "contributed",
   "credits": [
@@ -219,39 +297,68 @@
    {
     "item": "Two unread words on 00323R (1203 under an illegible gloss, 1903) and three read from alphabetical slots under faded gloss (1151, 1152/493, 1286)",
     "blocker": "illegible"
-   },
-   {
-    "item": "The other pages of K 99 and of the collection that may use the same table",
-    "blocker": "not-attempted"
-   },
-   {
-    "item": "Items 1-21 against the clear lists: his comparison filed, not redone item by item here",
-    "blocker": "not-attempted"
-   },
-   {
-    "item": "Transcription compared with the image on one line only",
-    "blocker": "needs-physical-access"
    }
   ],
   "texts": [
    {
     "doc": "A0073503_images_322-324",
-    "label": "Dutch inventory (items 1-21) and Swedish dispatch on 323R, decoded with the table",
+    "label": "Dutch inventory, items 1-21 (00322L, 00322R, 00323L, 00324)",
     "transcription": [
      "contributor_kvant/D/322_L.tsv",
      "contributor_kvant/D/322_R.tsv",
      "contributor_kvant/D/323_L.tsv",
-     "contributor_kvant/D/323_R.tsv",
      "contributor_kvant/D/324.tsv"
     ],
-    "decryption": "contributor_kvant/avkodning_323R.txt",
+    "decryption": "texts/decryption_dutch_items.txt",
+    "reading": "texts/reading_dutch_items.txt",
+    "translation": "texts/translation_dutch_items.txt",
     "language": "nl",
-    "state": "decoded, not read",
-    "summary": "Inventory of 21 diamond, pearl and gold pieces of Queen Christina's pawned jewels (Dutch) and a Swedish dispatch on the redemption and the sealing of the packages, The Hague, December 1694.",
-    "note": "The Dutch items are written out syllable by syllable over the cipher by the writer himself, so the plaintext of items 1-21 is on the page; the Swedish dispatch is decoded by the contributor with table and gloss. No word counted."
+    "state": "read",
+    "cipher_words": 314,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "Inventory of 21 diamond, pearl and gold pieces of Queen Christina's jewels pawned in Holland, with their weights in carats and grains, from a balas ruby shaped like a bunch of grapes to a gold chain of sixty pieces; the same items, with the same numbers, as the clear Dutch notarial list of 1694 in the volume.",
+    "note": "Every group carries the writer's own syllable written over it; items 1-16 word-divided by the contributor, items 17-21 here.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude (maintainer session)",
+     "date": "2026-12-10",
+     "note": "Coherent Dutch item by item; checked against the clear Dutch list on 00315R-00316L, every number agrees."
+    }
+   },
+   {
+    "doc": "A0073503_images_322-324",
+    "label": "Swedish dispatch, continuation leaf (00323R)",
+    "transcription": "contributor_kvant/D/323_R.tsv",
+    "decryption": "texts/decryption_00323R.txt",
+    "reading": "texts/reading_00323R.txt",
+    "translation": "texts/translation_00323R.txt",
+    "language": "sv",
+    "state": "read",
+    "cipher_words": 106,
+    "holes": 5,
+    "read_share": 0.953,
+    "summary": "Lillieroot asks how the sealed jewels are to be handed over: the seals of Grill, Carelsteen and his own to be opened before the receivers, what to do if Captain Nummers arrives before the King's orders, and to whom to entrust the jewels if one of the parties falls ill. Written between December 1694 and June 1695; the opening leaf is missing.",
+    "note": "Read from the table and the writer's word gloss (contributor's word-by-word reading, counted here): 101 of 106 words; 1203 and 1903 unread, 1151, 1152/493 and 1286 probable.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude (maintainer session)",
+     "date": "2026-12-10",
+     "note": "Coherent Swedish from the first to the last line; the five unread or probable words sit in two sentences."
+    }
    }
   ],
   "key_file": "contributor_kvant/nyckel_1694.tsv",
-  "notes": "Issue #1376. Contributor's bridge claims (to bonde1676 of 1676 and to the Charles XII field-chancery nomenclator of 1712) are not tested here. Round 30: clear-list comparison filed (PR #1610); receipt 00335R checked (Gideon von Nummers, The Hague 22 June 1695, items 22-40); prior art searched, none found."
+  "notes": "Issue #1376. Contributor's bridge claims (to bonde1676 of 1676 and to the Charles XII field-chancery nomenclator of 1712) are not tested here. Round 30: clear-list comparison filed (PR #1610); receipt 00335R checked (Gideon von Nummers, The Hague 22 June 1695, items 22-40); prior art searched, none found. Round 37 (10 Dec 2026): K 99 paged in full (no other passage in the table), items 1-21 compared here with the Dutch and German clear lists, 00323R compared with the image line by line; read, 415 of 420 words.",
+  "key_evidence": "Held-out leaf 324: the table built from 322L-323L gives 183 of 196 groups a value and 178 of those the writer's own syllable (replay/replay_heldout.out); the Dutch items agree with the independent clear Dutch list of the same volume (00315R-00316L) in every number, items 9-21 nearly word for word.",
+  "fraction_read": 0.988,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "texts/reading_dutch_items.txt (314 words, all carried by the writer's syllables) and texts/reading_00323R.txt (106 words as counted by replay/count_323R.py; 2 holes and 3 probables counted unread): 415 of 420 words",
+  "codes_open": {
+   "open": 2,
+   "total": 38,
+   "tokens_open": 2
+  }
  }
 }

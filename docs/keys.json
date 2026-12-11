@@ -6755,7 +6755,7 @@
    "kind": "rebuilt here",
    "by": "Craig Vander Galien, with AI agents",
    "year": 1676,
-   "note": "Aligned on the interlinear gloss of Van der Tocht's sibling letter of August 1676 (NL-HaNA 3.01.18 inv. 270, scan 0087: 130 values), with six values from the gloss over the cipher of scan 0108 (17 x, 87 p, 0 i, 31 u, 417 souden, 419 syne). Alone it reads 20 of the 26 words of the 21/31 August letter; the gloss of the time gives the rest."
+   "note": "Aligned on the interlinear gloss of Van der Tocht's sibling letter of August 1676 (NL-HaNA 3.01.18 inv. 270, scan 0087: 125 values), with six values from the gloss over the cipher of scan 0108 (17 x, 87 p, 0 i, 31 u, 417 souden, 419 syne). Alone it reads 20 of the 26 words of the 21/31 August letter; the gloss of the time gives the rest."
   },
   {
    "id": "k-tomokiyo-letellier-colbert1650",
@@ -6764,6 +6764,15 @@
    "by": "Satoshi Tomokiyo",
    "year": 1650,
    "note": "Rebuilt by Tomokiyo from Colbert to Le Tellier, Amboise, 2 November 1650 (BnF fr. 6885 ff. 6-11), deciphered between the lines; he notes the same cipher in Colbert's letter from Bourg of 17 September 1650 (fr. 6884 f. 109). Cryptiana louisxiv_LeTellier1.png."
+  },
+  {
+   "id": "k-lillieroot1694",
+   "label": "Lillieroot's syllabary and Swedish word list of 1694-1695 (Kvant's table)",
+   "kind": "scholar's key",
+   "by": "Viktor Kvant",
+   "year": 1694,
+   "found": 2026,
+   "note": "208 rows: nulls 1-3, 5-9, 15 and 25, letters and syllables 11-548 (and 4 = a) nearly in alphabetical order, Swedish word codes 596-2016 in alphabetical order. Rebuilt by Viktor Kvant (issue #1376, Zenodo 10.5281/zenodo.24899813) from the writer's own syllables over the Dutch jewel inventory, Riksarkivet K 99, and tested on the held-out leaf 324 (178 of 183 exact)."
   }
  ],
  "links": [
@@ -11152,6 +11161,12 @@
    "target": "colbert1650",
    "how": "adapted",
    "note": "applied by Craig Vander Galien and checked against the November 1650 decipherment; six September sign shapes not on the table valued from repeated words in the two relations (h o, gs n, sx s, oo q, L r, ph n); 96 = re is not counted (the November glosses give ra)"
+  },
+  {
+   "key": "k-lillieroot1694",
+   "target": "lillieroot1694",
+   "how": "rebuilt from",
+   "note": "Dutch items 1-21 read from the writer's syllables; the Swedish dispatch 00323R from the table and the writer's gloss, 101 of 106 words"
   }
  ],
  "sources": [

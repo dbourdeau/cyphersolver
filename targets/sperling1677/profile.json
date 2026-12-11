@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "catalogue_5665",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Stockholm, Riksarkivet, Kollegiers m.fl., landshövdingars, hovrätters och konsistoriers skrivelser till Kungl. Maj:t, Skåne, Halland och Blekinge, SE/RA/1134/12/1/8 (image series R0003390), images 00006R-00007L (opening on 7L, signed close on 6R)",
    "date": "1677-08-15",
    "year": 1677,
@@ -255,6 +255,42 @@
     "other"
    ],
    "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "access",
+   "what": "Round 37: all 384 images of R0003390 fetched at 700 px and paged as contact sheets. About thirty further Sperling dispatches of Aug 1677 - June 1678 with number passages in the System 2A table listed in NOTES (several glossed by the chancery: 00035R, 00059R, 00115R, 00316R, 00331R, 00336L, 00359R). Short passages may be missed at that size.",
+   "technique": [
+    "other"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "key from source",
+   "what": "00316R (14 May 1678) opened at 2,400 px: the chancery glosses 195 as Landskrona twice ('från 195.18.25.360'; '... 98.195' under 'böndrena komma in i Landskrona', key output 'bönderne komma in i Landskrona'). Kvant's context guess [?Landskrona] confirmed; both 195s of 5665 become read (193 -> 195 of 205).",
+   "technique": [
+    "plaintext matching"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Key applied unchanged to passages of two glossed leaves not used to build it: 00316R ('bäsde kunskapare' under 'bästa kundskapare', 'bönderne komma in i Landskrona') and 00359R (19 June 1678, 47 groups: 'förtiden är det omöielig[i]t at få Guarnizonen ... hit'). Holds; unregistered, quick transcription made here, not checked twice.",
+   "technique": [
+    "key matching"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "key from source",
+   "what": "Search for a gloss of 198 and of the 14 on every glossed leaf found in the paging, opened at 2,400 px (00035R, 00059R, 00115R, 00316R, 00331R, 00336L, 00359R): none. 00059R (22 Oct 1677) glosses 195 a third time ('179.98.195' under 'Guarnizonen i Landskrona'); 00331R and 00336L write Christianstad in clear.",
+   "technique": [
+    "plaintext matching"
+   ],
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -303,7 +339,7 @@
    "contemporary decipherment"
   ],
   "provenance": "contributed",
-  "fraction_read": 0.939,
+  "fraction_read": 0.947,
   "credits": [
    {
     "who": "kvant",
@@ -332,18 +368,18 @@
     "detail": "the figure under the alteration cannot be told on the scan; two settled in the sense would put 5665 over the bar"
    },
    {
-    "item": "Codes 195 and 198 (5665, [?Landskrona] twice, [?Christianstad]) and the 14 read as [?datum]",
+    "item": "Code 198 (5665, [?Christianstad]) and the 14 read as [?datum]",
     "blocker": "open-codes",
-    "detail": "no occurrence in the glossed leaves 00028R and 00354L"
+    "detail": "no gloss of either on any glossed leaf of R0003390 found in the round 37 paging (00028R, 00035R, 00059R, 00115R, 00316R, 00331R, 00336L, 00354L, 00359R, read at full size); Christianstad is written in clear in two May 1678 letters. 195 closed: glossed Landskrona on 00316R (twice) and 00059R."
    }
   ],
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "reading_5665.txt, reading_5666.txt, reading_5704.txt, cipher words outside ⟨⟩, code 170 (Eders Kongl. Maj:t) counted as one word: 5665 193 of 205, 5666 8 of 8, 5704 28 of 31; every [?word] and every word with a supplied letter a hole",
+  "fraction_read_source": "reading_5665.txt, reading_5666.txt, reading_5704.txt, cipher words outside ⟨⟩, code 170 (Eders Kongl. Maj:t) counted as one word: 5665 195 of 205 (round 37: 195 glossed Landskrona on 00316R), 5666 8 of 8, 5704 28 of 31; every [?word] and every word with a supplied letter a hole",
   "codes_open": {
-   "open": 2,
+   "open": 1,
    "total": 6,
-   "tokens_open": 3
+   "tokens_open": 1
   },
   "key_file": "key.tsv",
   "texts": [
@@ -355,15 +391,15 @@
     "reading": "reading_5665.txt",
     "translation": "translation_5665.txt",
     "language": "sv",
-    "state": "read in part",
+    "state": "read",
     "clear_markup": "⟨⟩",
-    "read_share": 0.941,
-    "summary": "Sperling reports artillery, foot and horse ferried from [?Landskrona] to Copenhagen, the snapphanar stopping supplies to Malmö and levying contributions, and an undated letter from the Scanian nobles Krabbe, both Tottes, Bille and Swabe excusing their absence from his summons; in the margin, that more than half the garrison is sick and the duplicate goes by the clergy.",
+    "read_share": 0.951,
+    "summary": "Sperling reports artillery, foot and horse ferried from Landskrona to Copenhagen, the snapphanar stopping supplies to Malmö and levying contributions, and an undated letter from the Scanian nobles Krabbe, both Tottes, Bille and Swabe excusing their absence from his summons; in the margin, that more than half the garrison is sick and the duplicate goes by the clergy.",
     "reading_review": {
      "grade": "A",
      "by": "Claude (AI agent), maintainer write-up sweep round 31",
      "date": "2026-12-09",
-     "note": "Read the reading against the replayed decryption: coherent Swedish dispatch prose; holes are eight words on figures the writer wrote or altered (five of them overwritten, blotted or doubtful on the scan) and four words or codes read from context.",
+     "note": "Read the reading against the replayed decryption: coherent Swedish dispatch prose; holes are eight words on figures the writer wrote or altered (five of them overwritten, blotted or doubtful on the scan) and two words or codes read from context (198 and the 14); the two 195s are read since the gloss of 00316R (round 37, 10 Dec 2026).",
      "reader_kind": "model",
      "independent": false
     }
@@ -412,6 +448,6 @@
     }
    }
   ],
-  "notes": "Issue #1567 and PR #1610 by Viktor Kvant (Precatio). Round 31 (9 Dec 2026): all three transcriptions compared with the images, the key applied to the glossed leaves, every hole enlarged; written up as read in part (5666 read; 5665 and 5704 under the bar on writer's figures)."
+  "notes": "Issue #1567 and PR #1610 by Viktor Kvant (Precatio). Round 31 (9 Dec 2026): all three transcriptions compared with the images, the key applied to the glossed leaves, every hole enlarged; written up as read in part (5666 read; 5665 and 5704 under the bar on writer's figures). Round 37 (10 Dec 2026): the volume paged; code 195 glossed Landskrona on 00316R, so 5665 reaches 195 of 205 (95.1%); 231 of 244 in all, 5704 still under the bar."
  }
 }

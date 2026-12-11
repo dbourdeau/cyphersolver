@@ -1,0 +1,22 @@
+READING BRIEF (blind second reader), clear text of a Swedish letter of 1676, v1.0, 11 Dec 2026
+
+Source: Riksarkivet (Swedish National Archives), Allmänna Fredskongresser vol 31, scan supplied by the archive.
+A letter in Swedish, Paris 1676. Two pages:
+  p1_full_150dpi.jpg            whole first page (overview)
+  p1_s0_head.jpg .. p1_s5_foot.jpg   strips of page 1, top to bottom (strips overlap by a line or so)
+  p2_left_full_150dpi.jpg       whole second page (overview)
+  p2_s1.jpg .. p2_s5_ps.jpg     strips of page 2: end of the body, place and date, subscription/signature, postscript
+
+Task: transcribe all the CLEAR (plain-language) text, diplomatically.
+- Keep the original spelling exactly (do not modernise: keep w, th, dh, ij, double letters etc.).
+- One output line per manuscript line, in page order. Number the body lines 01, 02 ... per page.
+- Expand abbreviations in square brackets, e.g. H[er]r. Mark anything illegible or uncertain as [?]
+  (whole word or the letters you cannot read).
+- Lines of cipher figures (numbers separated by dots): write {CIPHER} for each such line; do not copy the numbers.
+  If clear words share a line with figures, write {CIPHER} then the clear words.
+- Mark a word broken at a line end with "-".
+- Give endorsements, dockets, catchwords, date and signature on their own lines in [square-bracket labels].
+- Do not translate, decode or use any outside text. Do not open any file other than those in this folder.
+- At the end, list your doubtful readings with the alternatives you considered.
+
+Return: the transcription, the doubt list, and the time you finished (UTC).
