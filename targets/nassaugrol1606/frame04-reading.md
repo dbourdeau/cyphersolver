@@ -712,3 +712,16 @@ uncertain. With preceding *mit*, this gives the
 sense “[someone] was taken ill”. The writing before
 *kranckheit* and the earlier clause still leave the
 person's identity open.
+
+The following line has an isolated K near the left
+edge and a ten-cell run after probable clear *ich*
+(frame 4 x=1358–1447, y=1480–1497). The second
+half fits another *-iren* verb ending. The first
+half does not yet yield a secure reading. Wagenaar's
+account, citing Van Meteren and the resolutions of
+Holland, reports illness among Maurits's troops in
+the campaign at Grol. This offers independent
+context for illness in the postscript. It gives no
+basis for naming an individual in the cipher passage.
+
+[Wagenaar, chapter XXVIII, pp. 219–220](https://www.dbnl.org/tekst/wage004vade09_01/wage004vade09_01_0060.php)
