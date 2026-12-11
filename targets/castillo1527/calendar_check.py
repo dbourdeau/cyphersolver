@@ -1,5 +1,6 @@
 """Test the proposed landing date with sign values from outside the date clause."""
 from calendar import monthrange
+from collections import defaultdict
 
 from capacity_check import distance, normalize, outside_reading, pattern_at, sign_evidence
 from replay import rows
@@ -87,6 +88,45 @@ def check_date_from_verso(signs, words):
         print(f"{label} closest set preserved in {stable}/{len(word_types)} omissions")
 
 
+def check_required_omissions(signs, training):
+    """Count accepted word types that must disappear for each spelling to fit."""
+    for face in ("179r", "179v"):
+        witnesses = defaultdict(lambda: defaultdict(set))
+        for word in training:
+            if word["status"] != "read" or not all(
+                word[field].startswith(face) for field in ("from", "to")
+            ):
+                continue
+            first, last = int(word["first"]), int(word["last"])
+            spelling = normalize(word["reading"])
+            for sign, letter in zip(signs[first - 1:last], spelling, strict=True):
+                witnesses[sign][letter].add(spelling)
+
+        def conflicts(groups, spelling):
+            return set().union(*(
+                types for sign, letter in zip(groups, spelling, strict=True)
+                for actual, types in witnesses[sign].items() if actual != letter
+            ))
+
+        for start, end, forms in ((62, 66, DAYS), (69, 73, MONTHS)):
+            groups = signs[start - 1:end]
+            scores = set()
+            for spellings in forms:
+                for spelling in spellings:
+                    letters = normalize(spelling.replace(" ", ""))
+                    if len(letters) == len(groups):
+                        scores.add((len(conflicts(groups, letters)), spellings[0]))
+            print(f"{face} {start}–{end}, word types to omit: {sorted(scores)[:5]}")
+
+        month_groups = signs[68:73]
+        may = normalize("mayo")
+        scores = [
+            (len(conflicts(month_groups[:i] + month_groups[i + 1:], may)), 69 + i)
+            for i in range(len(month_groups))
+        ]
+        print(f"{face} May with one position omitted (word types, position): {sorted(scores)}")
+
+
 def main():
     signs = [s for line in rows("decipherment.tsv") for s in line["reviewed_groups"].split()]
     words = rows("word_alignment.tsv")
@@ -106,6 +146,7 @@ def main():
 
     check_whole_clause(signs, without_causa)
     check_date_from_verso(signs, words)
+    check_required_omissions(signs, without_causa)
 
     print("Recto alone, withholding both the landing date and elapsed time:")
     recto = [w for w in outside if w["to"].startswith("179r") and

@@ -1716,3 +1716,30 @@ for face, extra in (("179r", ()), ("179v", ()), ("179v", ((446, 453),))):
             if all(given in ("?", actual) for given, actual in zip(mask, letters, strict=True)):
                 print(title, i + 1, letter)
 ~~~
+
+### How much sign evidence would another landing date require setting aside?
+
+Run `python3 calendar_check.py` for the word types that would have
+to be withheld to make another spelling fit without a conflicting
+letter. The test starts with the date and second *causa* excluded.
+It uses each face separately and counts distinct normalized word
+types supplying conflicting values. This measures the dependence
+on the accepted readings for the fixed spans and spelling list.
+
+| Candidate comparison | Recto word types to omit | Verso word types to omit |
+| --- | ---: | ---: |
+| *cinco* at 62–66 | 0 | 0 |
+| Closest other five-letter day, *siete* | 10 | 7 |
+| *março* or *marzo* at 69–73 | 0 | 0 |
+| Closest other five-letter months, January, June and July | 12 | 7 |
+
+A separate test lets *mayo* omit any one of the five month positions.
+The recto permits it without withholding another word only if position
+**71** is dropped. This is the sign that gives **r** in *março* and has
+three supporting recto word types. The verso permits any one omission
+from 70 through 73. This explains why a shorter month can still be
+made to fit if a written sign is set aside. The officials' documented
+presence at Trujillo on 20 March supplies the independent chronological
+limit. The exact landing day and the month consonant remain
+conjectural.
+[Trujillo record](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=13)
