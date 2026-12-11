@@ -1329,3 +1329,35 @@ still leaves its single or double cup open.
 ~~~sh
 python inspect_signs.py /path/to/scans lower-ticks.png --context r13.13 r13.14 r13.15 r1.10 r11.8 v15.22 r11.16
 ~~~
+
+### The signs immediately before the four lower-ticked cups
+
+The first two classified examples of the
+lower-ticked cup follow the overbarred arch
+r22.29, at r1.9 and r11.7. The sign before
+the new r13.14 assignment, r13.13, also has
+a foreground overbar and two sides. Its lower
+edge lies over dark verso writing. The existing
+closed-square observation therefore remains
+plausible, with an open-bottom arch as a
+competing reading. No third copy of the
+two-sign sequence is entered in the export.
+
+The remaining predecessor, v15.21, gives
+no clear arch. Its visible horizontal lies
+beneath a curve and overlaps a dark reverse
+upright. The following signs of the two
+classified pairs differ, so the confirmed
+repeat remains two signs long.
+
+~~~sh
+python inspect_signs.py /path/to/scans cup-predecessors.png r1.9 r11.7 r13.13 r22.29 r13.28 v15.21
+python - <<'PY'
+from last_line import transcription
+
+rows = list(transcription())
+for i, row in enumerate(rows[1:-1], 1):
+    if row[5] == "r1.10":
+        print([(r[2], r[5]) for r in rows[i - 1:i + 2]])
+PY
+~~~
