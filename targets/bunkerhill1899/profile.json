@@ -31,8 +31,8 @@
    },
    "transcription": {
     "by": "llm from images",
-    "source": "University of Idaho PDFs; two blind AI readers (Viktor Kvant's agents); not checked against the forms here (host refused)",
-    "image_quality": "unknown"
+    "source": "University of Idaho PDFs, transcribed by Viktor Kvant’s agents. August source comparison in august_witnesses.md.",
+    "image_quality": "fair"
    }
   },
   {
@@ -51,9 +51,11 @@
    "cleartext_in_document": "interspersed",
    "plaintext": {
     "location": [
-     "none"
+     "interlinear",
+     "separate folio"
     ],
-    "source": "No decipherment on the form except single pencil glosses where noted in NOTES.md."
+    "source": "Beale pencilled over the first Abash on bunkerhill92. The separate undated decoding bunkerhill93 covers the whole message.",
+    "partial": false
    },
    "length": {
     "tokens": 8,
@@ -63,8 +65,8 @@
    },
    "transcription": {
     "by": "llm from images",
-    "source": "University of Idaho PDFs; two blind AI readers (Viktor Kvant's agents); not checked against the forms here (host refused)",
-    "image_quality": "unknown"
+    "source": "University of Idaho PDFs, transcribed by Viktor Kvant’s agents. August source comparison in august_witnesses.md.",
+    "image_quality": "fair"
    }
   },
   {
@@ -95,8 +97,8 @@
    },
    "transcription": {
     "by": "llm from images",
-    "source": "University of Idaho PDFs; two blind AI readers (Viktor Kvant's agents); not checked against the forms here (host refused)",
-    "image_quality": "unknown"
+    "source": "University of Idaho PDFs, transcribed by Viktor Kvant’s agents. August source comparison in august_witnesses.md.",
+    "image_quality": "fair"
    }
   },
   {
@@ -127,8 +129,8 @@
    },
    "transcription": {
     "by": "llm from images",
-    "source": "University of Idaho PDFs; two blind AI readers (Viktor Kvant's agents); not checked against the forms here (host refused)",
-    "image_quality": "unknown"
+    "source": "University of Idaho PDF, transcribed by Viktor Kvant’s agents. July 3 opening compared against the image and July 9 letter.",
+    "image_quality": "fair"
    }
   },
   {
@@ -189,7 +191,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "partial",
-   "where": "Single pencil glosses on some forms (Abash = Beale on bunkerhill92, debir over billor on bunkerhill72); the codebook is published.",
+   "where": "Single pencil glosses on some forms (Abash = Beale on bunkerhill92, debir over billor on bunkerhill72); the codebook is published. A separate contemporary decoding of the August 5 telegram survives on bunkerhill93, identified in the December 11 comparison.",
    "found": "before attempt",
    "used": true
   },
@@ -202,10 +204,11 @@
   "human_role": "Viktor Kvant ran AI agents that transcribed the forms, identified McNeill's Code and decoded; the round-33 review (an AI model) recounted by the read bar and checked the edition metadata and the holdout records.",
   "models": [
    "unknown (Viktor Kvant's AI agents)",
-   "Claude Opus 5.5 (review)"
+   "Claude Opus 5.5 (review)",
+   "OpenAI Codex (August source comparison)"
   ],
   "first_date": "2026-12-10",
-  "last_date": "2026-12-10"
+  "last_date": "2026-12-11"
  },
  "solution": [
   {
@@ -234,6 +237,22 @@
    "kind": "verification",
    "what": "Round 34 (PR #1733, Viktor Kvant): codebook imprint corrected to New York, American Code Company, 1895 in KEY.md, SOURCES.md, README.md and key.tsv; no value or count changed.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching",
+    "contextual inference"
+   ],
+   "what": "Compared bunkerhill92 with the separate handwritten decoding bunkerhill93 and McNeill entry 28327. Confirmed protest. The August 2 covering letter and its enclosure identify Carlin as the subject of #5468. The August 7 and 11 letters distinguish the two proceedings in #5470. Private word assignments remain conjectural. The July 9 sender’s explicit recap of the July 3 wire confirms remaining interests at the disputed erkundigem.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Round-36 integration (PR #1777): counts recomputed from alignment_*.tsv (6/8, 8/8, 10/18, 16/17, 8/8 = 48/59, 81.4%); Naimonetes accepted on bunkerhill93 and erkundigem on the bunkerhill284 recap, the same footing as vermifugel; verify_replay.py 0 mismatches; holdout records valid. Images and codebook pages not seen (hosts refused by this session's proxy). Not eligible for the open-avenues tier: 5470 is under 60%.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -247,12 +266,12 @@
    "catalogue correction"
   ],
   "verification": [
-   "none"
+   "contemporary decipherment"
   ],
-  "fraction_read": 0.78,
+  "fraction_read": 0.814,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "alignment_*.tsv: 59 code words in the five catalogue items; 46 read (period-attested corrections counted as read; garbles corrected only from the codebook and unglossed addenda words are holes).",
+  "fraction_read_source": "alignment_*.tsv: 59 code words in the five catalogue items; 48 read, including Naimonetes supported by bunkerhill93 and erkundigem by bunkerhill284 (period-attested corrections counted as read; garbles corrected only from the codebook and unglossed addenda words are holes).",
   "provenance": "contributed",
   "credits": [
    {
@@ -261,6 +280,14 @@
     "note": "identification of McNeill's Code (1895) and decode of five Bunker Hill telegrams of 1899, with AI agents",
     "date": "2026-12-10",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/1695"
+   },
+   {
+    "who": "minimumnz",
+    "role": "verification",
+    "date": "2026-12-11",
+    "note": "matched the August 5 manuscript decoding and checked related August letters with OpenAI Codex",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1775",
+    "covers": "July 3 and August 1899 telegrams"
    }
   ],
   "gaps": [
@@ -270,14 +297,24 @@
     "detail": "the company's addenda list is not in the digitised collection"
    },
    {
-    "item": "code words one or two letters off the codebook (5 words)",
+    "item": "code words one or two letters off the codebook (3 words)",
     "blocker": "workable",
     "detail": "holes unless a period source confirms them"
    },
    {
     "item": "forms, glosses, clear letters and codebook pages against the images",
     "blocker": "workable",
-    "detail": "hosts refused by this session's network proxy"
+    "detail": "minimumnz compared the August wires, bunkerhill93, the cited letters and the five disputed printed forms (11 Dec 2026); not seen at integration: objects.lib.uidaho.edu and the archive.org data servers are refused by this session's network proxy"
+   },
+   {
+    "item": "5470 (bunkerhill97) at 10 of 18 code words, under the 60% per-document floor of the open-avenues tier",
+    "blocker": "no-key-material",
+    "detail": "seven unglossed addenda occurrences (Hannibal, Judah, consolations x2, Edward, dumah x2); hauteuer is workable"
+   },
+   {
+    "item": "filing date of the protest in bunkerhill94 (Nov. 3/98 in Kvant's quotation, 21 Nov 1898 in minimumnz's)",
+    "blocker": "workable",
+    "detail": "two AI readings disagree; the letter was not seen here"
    }
   ]
  }

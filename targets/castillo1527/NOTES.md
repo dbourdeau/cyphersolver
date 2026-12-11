@@ -220,6 +220,46 @@ pdftotext -layout "$sample/838.pdf" "$sample/838.txt"
 python capacity_check.py "$sample"/{0[1-9],1[0-9],2[0-5],46,838}.txt
 ~~~
 
+### How well does the number distinguish fifteen from twenty?
+
+The sixteen signs at positions 186–201 give `q?in?ae?oneladas` when the freight and capacity passages are both withheld. To test the ship’s size, compare the whole string to a word followed by either *toneladas* or *toneles*, allowing the boundary to move. An unknown matches any one letter. An insertion, deletion or substitution costs one edit. Of the seventeen possible splits, only the split after seven signs lets *toneladas* fit the remainder exactly. Even with the preceding word entirely free, *toneles* requires at least three edits. Both units leave the first letter of the unit dependent on a sign without an accepted value elsewhere.
+
+| Whole phrase | Edits using outside read words | Edits when every *que* is also withheld |
+|---|---:|---:|
+| *quinze toneladas* or *quince toneladas* | 1 | 1 |
+| *veinte toneladas* | 2 | 1 |
+| *quinze toneles* or *quince toneles* | 4 | 4 |
+| *veinte toneles* | 5 | 4 |
+
+The sign at 186 gets its *q* from three other positions (123, 336 and 438), each at the start of *que*. The two following groups vary across those examples. Removing each of the 67 outside word types in turn ties fifteen with twenty only when *que* is removed. Both numbers still need an edit. On a comparison against 30,442 normalized single-word candidates from the project Spanish lexicon and the five explicit controls, *quinque*, *quinta* and *quintas* tie with *quince* and *quinze* on spelling distance. These scores measure letter fit without assessing Spanish syntax. The test does not cover compound quantities written as several words. A separate implementation reproduced the patterns and the whole-phrase minima for both units. Run `python targets/castillo1527/capacity_phrase.py` from the repository root.
+
+A reader given only eleven shuffled crops grouped the first sign of the number with all three examples in *que*. In each a rightward headstroke joins a close set of descending strokes. The reader distinguished the similar sign at r.12.6 by its staggered strokes and a stroke projecting above the bar. The exercise checks the shared shape. The letter value comes from the reading of *que*. To reproduce the panel, crop 34 × 30 native pixels centred on each point below, convert to grayscale, apply Pillow autocontrast and enlarge fourfold. Use the embedded recto JPEG from the colour catalogue and the publisher’s 530 × 735 verso. [Catalogue, PDF p. 60](https://www.archivonacional.go.cr/web/educativo/catalogo_pacifico.pdf#page=60) · [Verso plate](https://journals.openedition.org/caravelle/docannexe/image/672/img-2.png).
+
+| Crop | A | B | C | D | E | F | G | H | I | J | K |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Line and sign | v.5.6 | r.11.6 | r.12.6 | r.7.10 | r.7.12 | v.5.4 | r.21.1 | r.12.11 | r.11.16 | r.21.3 | r.11.12 |
+| Centre (x,y) | 178,142 | 228,417 | 255,446 | 359,319 | 417,319 | 122,143 | 96,677 | 408,448 | 478,429 | 152,679 | 379,420 |
+
+There is an edition difference in the 1519 parallel used above. For the *Vitoria* in Gil González Dávila’s fleet, Vega Bolaños prints **LV toneladas** and Medina **55 toneles**. Both editions give the other two ships 100 and 75 *toneles*. Peralta’s editorial summary gives the first vessel 56 *toneles*. The two transcriptions concern the same inventory, AGI, PATRONATO,20,N.3,R.1. Its manuscript wording for the first vessel remains unverified. A separate Seville ordinance of 15 March 1510 explicitly uses *toneladas que fleytan* in describing merchants hiring freight space. That is independent evidence for the freight vocabulary. Neither record measures Castillo’s vessel. [Vega Bolaños, doc. X, f. 1](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2010.pdf#page=1) · [Medina, vol. II, doc. VII, p. 183](https://www.mercaba.es/america/descubrimiento_del_pacifico_II_de_nunez_de_balboa.pdf#page=189) · [Peralta, p. 31](https://www.mercaba.es/america/america_central_de_manuel_de_peralta.pdf#page=63) · [PARES catalogue](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/121660) · [Seville ordinance, pp. 103–105](https://www.gutenberg.org/cache/epub/56452/pg56452-images.html#Page_103).
+
+#### Could the capacity be a compound number or a range?
+
+A Santo Domingo inquiry dated 15 September 1519 gives two spellings of fifteen in a single document. Its dateline uses *quinze* and question XIII uses *quinse*. Both fit Castillo’s signs as closely as *quince*. The inquiry also uses an alternative price, fourteen or fifteen pesos. A contemporary shipping agreement for Andrés Niño specifies two vessels, each of fifty *toneles*, with the construction *de a* before the quantity. Those usages motivate testing ranges and an extra *a* after Castillo’s *barco de*. The agreement describes a pair of ships. Whether Castillo would use the same construction for a single vessel is uncertain. [Santo Domingo inquiry, AGI, Justicia 43, N.1, ff. 71r and 72v](https://firstblacks.s3.amazonaws.com/media/Manuscript-Transcription-054.pdf#page=4) · [Niño agreement, doc. IX](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%209.pdf#page=1)
+
+| Quantity and unit at 186–201 | Edits from outside read words | Edits with every *que* withheld |
+|---|---:|---:|
+| *quinze*, *quinse* or *quince toneladas* | 1 | 1 |
+| *veinte toneladas* | 2 | 1 |
+| *a cinque toneladas* (“of five”), *a vynte toneladas* (“of twenty”) | 2 | 1 |
+| *dos o tres toneladas* | 5 | 4 |
+| *quinze a veinte toneladas* | 6 | 6 |
+| *veynte e çinco toneladas* | 7 | 6 |
+| *quinze toneladas e media* | 7 | 7 |
+
+With all outside words retained, **fifteen is the only tested quantity within one edit**. None of the tested compound cardinals, increasing ranges or approximate expressions reaches one edit under either mask. Five reaches one only after removing all three witnesses for initial *q*, inserting *a* before the number and using the spelling *cinque*. In contrast, the separate price at positions 216–221 spells twenty with six signs (*ueinte*). The shorter *vynte* in the alternative capacity is a five-letter form. The historical morphology dictionary records *cinque* and *vynte* among medieval and early modern forms. The cited Santo Domingo proceeding attests *quinse* locally. Neither the dictionary nor the shipping agreement identifies the size of Castillo’s vessel. [García Gallarín, *Diccionario histórico de la morfología del español*, “Numeral cardinal”, pp. 64–65](https://www.academia.edu/125983096/)
+
+Run `python3 capacity_quantities.py` from this directory. It reuses the two withheld spans and wildcard edit cost above, allows the number/unit boundary to move, and tests *toneladas*, *toneles* and *toneles machos*. Oviedo uses the last unit with a compound number of hundreds and tens. The script lists every generated phrase within two edits. Its grammar includes cardinals up to 99, hundreds as specified in the script, alternative spellings, increasing endpoints and approximation markers. It compares separately the cases where a second number or fraction follows the unit. Other spellings, Roman numerals and unlisted constructions remain outside the test. A separate implementation checked the one-edit results using a wider list of historical forms, then reproduced every result in the script by measuring whole phrases directly. [Oviedo, *Historia general y natural de las Indias*, book VI](https://www.biblioteca-antologica.org/es/wp-content/uploads/2018/03/FERN%C3%81NDEZ-DE-OVIEDO-Historia-general-y-natural-I.pdf#page=170)
+
 ### Are two marks in the capacity figure a single sign?
 
 The manuscript spacing favours keeping the looped mark and the following 3 separate at r.11.10–11. An independent reader measured both published reproductions of the same page. Treating grayscale values below 160 as ink gives four blank pixel columns between the marks on each reproduction. Across all 34 two-digit groups on r.10–16, the largest internal gap is two columns and the median is zero on both images. The next sign begins five columns after the dotted 3 on both. Faint ink matters. At cutoff 130 three numeral groups on the printed plate have gaps at least as wide as the disputed gap. The comparison uses digits as controls for a possible composite of a mark and a digit. [Catalogue colour plate, PDF p. 60](https://www.archivonacional.go.cr/web/educativo/catalogo_pacifico.pdf#page=60) · [Mena García, fig. 1](https://journals.openedition.org/caravelle/docannexe/image/672/img-1.png)
@@ -264,7 +304,7 @@ One sign occurs twice, at r.9.3 in the proposed freight word and at r.11.13 in t
 | Same boundary, removing all seven words containing *tonel* from training | p | 9 |
 | Boundary plus the last two recoverable letters of the preceding number | p | 2 |
 
-Spacing explains much of the disagreement. In the corrected regional corpus every one of the 95 occurrences of unspaced `conel` crosses a boundary (94 *con el*, one *con e l*). All seven occurrences of `tonel` fall within words. Documents II, IX and X supply three instances each of *tonelero* and *toneles* and one of *toneladas*. The last comes from the 1519 fleet account, which gives the *Vitoria* a capacity of 55 toneladas. The term fits Castillo’s proposed unit, even with that single example withheld. Its reading still depends on the word division and on related shipping vocabulary. The comparison supplies no independent letter at the freight site and no measurement of Castillo’s ship. Both readings remain bracketed. [Fleet account, first page](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2010.pdf#page=1)
+Spacing explains much of the disagreement. In the corrected regional corpus every one of the 95 occurrences of unspaced `conel` crosses a boundary (94 *con el*, one *con e l*). All seven occurrences of `tonel` fall within words. Documents II, IX and X supply three instances each of *tonelero* and *toneles* and one of *toneladas*. The last comes from the 1519 fleet account, which gives the *Vitoria* a capacity of 55 toneladas. The term fits Castillo’s proposed unit, even with that single example withheld. The corpus uses Vega Bolaños’s edition of the 1519 account. Medina prints *toneles* for the same ship, as detailed above. Its reading still depends on the word division and on related shipping vocabulary. The comparison supplies no independent letter at the freight site and no measurement of Castillo’s ship. Both readings remain bracketed. [Fleet account, first page](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2010.pdf#page=1)
 
 From the target directory, run `python unit_check.py "$sample/corrected.txt"` with the [regional corpus instructions](regional_trial.md#reproduce). A second implementation rebuilt the reviewed stream directly from the original labels and the shape corrections and reproduced the rankings, including both vocabulary exclusions.
 
@@ -319,6 +359,12 @@ Two details help identify the archival account. Bethany Aram cites a Castillo st
 Mena García identifies an edition of the two accounts by appendix number. Her note 44 names Andrés de Cereceda’s letter of 20 January 1529 and Castillo’s undated letter as appendices 141 and 142, respectively, in Pablo Álvarez Rubiano’s *Pedrarias Dávila* (1944). Appendix **142** is the one to collate for the freight line. The Madrid catalogue lists the printed volume at the Real Academia de la Historia, shelfmark **16/5046**. The freight numeral on the AGI manuscript and its rendering in appendix 142 still need direct inspection. [Mena García, n. 44](https://journals.openedition.org/caravelle/672#ftn44) · [Madrid catalogue, copy and shelfmark](https://bibliotecavirtualmadrid.comunidad.madrid/bvmadrid_publicacion/es/bib/455826.do?format=etiquetado)
 
 A shorter route into the treasury records is Enrique Otte’s research file at the Centro de Estudios Andaluces, **FDEO, 6, no. 3**. The inventory names Castillo as treasurer and Cereceda as accountant and identifies AGI, Contaduría 987 as the source for its Honduras notes for 1525–1529. The three folios in that entry also include extracts from the Panama accounts. The custodian makes the file available on request. The inventory gives no amount, vessel or landing date. [Inventory, printed p. 47](https://centrodeestudiosandaluces.es/datos/factoriaideas/ifo9_09.pdf#page=49) · [Custodian and access](https://www.centrodeestudiosandaluces.es/documentacion/cat/fondo-otte)
+
+### A record of the factor who shared the voyage
+
+On 29 February 1532 the queen ordered the governors or residence judges of Nicaragua and Honduras to establish what **Domingo de Ybarra** left at his death and send the property and the proceedings to the Casa de la Contratación in Seville. The petition came from the daughters of Domingo's deceased brother Martín Sánchez de Ybarra and from Domingo's sisters. The Somoza heading attributes the estate to Martín. The operative text names Domingo repeatedly. The register reference is **AGI, Guatemala 401, libro 2, ff. 73r–v**. A filing in the Cereceda accounts suit separately names the factor Domingo de Ybarra as having died in Nicaragua. [Royal order, Somoza III, doc. CCXXIX, pp. 146–147](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo03.pdf#page=148) · [Cereceda accounts, f. 87](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=166)
+
+The reference gives a way to search for the factor’s accounts under the correct name. The order gives no ship, capacity, fare or inventory and does not establish that papers reached Seville. A receipt or charter associated with this estate still requires direct evidence.
 
 ## Five words in ordinary handwriting
 
@@ -600,3 +646,44 @@ PR #1765 (four commits, minimumnz with OpenAI Codex; closes issue #1764) integra
 - Not checked here: `eight_forms.py` was not rerun (it needs the four plate images); the sajurin.enriquebolanos.org,
   academia.edu and PARES documents were not opened; the second implementations the PR cites were not rerun.
 
+
+## Short-distance sign reuse and the first town word (10 December 2026)
+
+The first proposed *pueblos* begins and ends with the same sign, `24`, six positions apart (431 and 437). Did the writer normally avoid repeating a sign over that distance? A control occurs on the same face in two accepted words. Positions **516 and 520** use `24` for the *s* in *ciertas* and *personas*. There are also two instances of sign `S` for *a* just two positions apart (369 and 371, *hera partido*). Close repetition was possible, including for the disputed sign itself. Sign choice alone cannot resolve the conflict between the two `24`s in *[?pueblos]*. [Word alignment](word_alignment.tsv) · [Verso image](https://journals.openedition.org/caravelle/docannexe/image/672/img-2.png)
+
+Across the accepted words there is a measurable preference. Take consecutive occurrences of each plaintext letter within uninterrupted runs of read words on one face. Compare how often both occurrences use the same cipher sign. The control exchanges sign assignments only within the same face and letter. It swaps the complete series for a given word and letter position with that for another position occurring equally often. For example, whatever pattern of repeated signs occurs at the end of a recurrent word travels together in every shuffle.
+
+| Distance in manuscript positions | Same sign / eligible pairs | Mean same-sign count in 9,999 shuffles |
+|---|---:|---:|
+| All distances | 40/238 | 59.77 |
+| 1–6 | 12/125 | 28.10 |
+| 7 or more | 28/113 | 31.67 |
+
+Both faces show the short-distance effect (6/68 on the recto and 6/57 on the verso). As a separate prediction check, fit a single multiplier on the odds of reusing a sign on one face and score it on the other face. Test only pairs whose second word type is absent from the training face. Compared with the training face’s smoothed letter-specific sign frequencies, the repeat penalty gains 0.042 bits per pair on 66 verso pairs and 0.055 on 112 recto pairs. Both models use the edition’s shared sign inventory. The distance split was exploratory. The transcription, word boundaries and accepted readings were already known. These tests concern the choice of sign given a letter and supply no new key assignment. The word count remains 116/142. Run `python3 sign_reuse.py` here. An independent implementation recovered the pair counts and both transfer gains.
+
+The clearest exception comes from the opening formula. In accepted words the letter *e* changes sign on all 35 opportunities at distances of six or less. Apply sign values witnessed in those accepted words to the whole transcription, breaking a run at any unrecognized label. This gives 41 short-distance opportunities for *e* and one repeat: **r.1.5 and r.1.7**. On the colour image the two double-stem signs with cross strokes visibly match, with `13` between them. Under the working key they give *e … e* in *[?presente]*. This tests the selection of accepted words and shows why an absolute no-repeat rule would damage the opening. Both signs have the same reading regardless of how the surrounding word is restored. [Colour recto, PDF p. 60](https://www.archivonacional.go.cr/web/educativo/catalogo_pacifico.pdf#page=60)
+
+## A microfilm route to the freight account (10 December 2026)
+
+The published author index for the Obadiah Rich microfilm locates **both** Castillo’s undated memorial and Cereceda’s letter from León dated 20 January 1529 on **reel 15**. For Castillo the entry gives Rich 34, ff. 126r–131r, Muñoz no. 718. For Cereceda it gives Rich 34, ff. 102r–111r, Muñoz no. 699. The freight passage is at the opening of Castillo’s account. The index supplies the reel and leaves for a direct comparison with Somoza’s 530 pesos. I checked the printed index. The numeral on the film remains unverified. [Microfilm author index, PDF p. 27](https://assets.cengage.com/gale/psm/3011000A.pdf#page=27) · [NYPL collection](https://archives.nypl.org/mss/2570) · [Printed freight passage](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2068.pdf#page=1)
+
+## Maintainers' review (round 36, 10 Dec 2026)
+
+PR #1774 (three commits, minimumnz with OpenAI Codex) integrated as submitted, with this fixup.
+
+- Reproduced: `capacity_phrase.py` (one edit for *quince*/*quinze toneladas*, two for *veinte*, both one with every
+  *que* withheld; *toneles* at least three; the leave-one-out tie only on *que*, 67 word types), `capacity_quantities.py`
+  (every row of the compound-quantity table, both masks) and `sign_reuse.py` (40/238, mean 59.77; 12/125 at distances
+  1-6, mean 28.10, p = 0.0001; 28/113 beyond, p = 0.23; transfer gains +0.042 and +0.055 bits per pair; *e* at r.1.5
+  and r.1.7 the one short-distance repeat). `replay.py --check` still gives 116/142 cipher words read (81.7%), 26 holes.
+- What these tests are: checks of the reading's consistency, not evidence for the key. The capacity test scores the
+  16 signs with values taken from other accepted words of this letter, and the *q* that favours fifteen over twenty
+  rests on three occurrences of *que* in the same letter; the sign-reuse test describes how the writer chose among
+  homophones in words already accepted. Neither supplies a value from outside the text, so the capacity stays
+  a probable (bracketed) reading, *[?pueblos]* stays bracketed, and the open-avenues tier still does not apply.
+  The status stays in progress.
+- The 1532 order (Somoza III, doc. CCXXIX) and the Gale microfilm index (reel 15, Rich 34, ff. 126r-131r) are recorded
+  as leads for the 520/530 pesos question and the factor's estate; neither gives the ship's capacity, and the film was
+  not seen. They do not bear on the cipher word count.
+- Not checked here: the sajurin.enriquebolanos.org, enriquebolanos.org, firstblacks, Cengage and García Gallarín
+  documents were not opened; the "separate implementations" the PR cites were not rerun; the crop panel was not rebuilt.

@@ -2,6 +2,8 @@
 
 Status: read in part, contributed. No claim of a first reading (see Prior art). A contemporary decipherment of the memorial
 exists in Riksarkivet, Allmänna Fredskongresser vol 31 (found 10 Dec 2026; see "A contemporary decipherment of the memorial").
+A short sister letter in the same volume (Bonde to Bengt Oxenstierna, 28 Jul/7 Aug 1676, `vol31_a001/`) was decoded in full
+with KEY_v10 (12 of 12 words, PR #1779); not pooled.
 
 **Two documents, one key (decided at integration, 12 Nov 2026).** The contributor filed two folders (PR #486 `bonde1676`, the
 French memorial, read with key v3; PR #485 `bonde1677`, a Swedish despatch, read with key v9). v9 is the same number table as
@@ -394,6 +396,32 @@ only as anchors from p.70R on, so a difference between the figures of the two co
 reading disagree (71/C24 is the one candidate). Images in `gloss_vol31/` are crops of the Riksarkivet PDF rendered locally;
 `IMAGE_HASHES.txt` gives their sha256 as local integrity checks only.
 
+## A sister letter read with KEY_v10: Bonde to Bengt Oxenstierna, 28 Jul/7 Aug 1676 (vol31_a001/, added 11 Dec 2026)
+
+By AI agents for the contributor (Malcolm McBratney); no person checked it by hand. Full record: `vol31_a001/NOTES.md`.
+
+Riksarkivet, Allmänna Fredskongresser vol 31, file vol_31_01 p.1 (the scan of order RA-FF 2026/099360): Carl Bonde (Paris) to
+Bengt Oxenstierna (Nijmegen), Swedish, four bare cipher lines (82 numbers) in clear text, no gloss. Transcribed and frozen
+(md5 9d3fdb3b, 10 Dec 2026 12:38:06 UTC, RFC 3161 Sectigo) before one decode with KEY_v10 unchanged (frozen 12 Nov 2026):
+**12 of 12 word units read, strict 100.00%** ("esperera uti så swåre och farlige coniuncturer fäderneslandet kunna endast
+therigenom salueras"). No holes, no emendations. Shuffled keys 0 of 5,000 and shuffled ciphertext rank 1 of 5,001 at seeds
+20261112 and 7. Blind second transcription (isolated agent, images only): 82 of 82 numbers identical. Caveats: one sentence
+only; 30 of the 82 numbers carry context values (F, P, Q) and 11 of the 12 read units use one; counting the doubtful figures
+as holes gives 8 of 12 = 66.67%. **Prior art: RISK on content.** Wimarson II pp.176 and 305 summarise the envoys' talks of
+July-August 1676 from their despatches to the King; no decipherment of these figures was found (`vol31_a001/PRIOR_ART.md`).
+
+Integration check (round 36, 10 Dec 2026; by an AI agent for the maintainer, not a person). KEY_v10 md5 f780c0f3 is the file
+on main since 13 Nov 2026 (git), so the key predates the letter. The Sectigo token of 12:38:06 UTC verifies against
+`timestamps/freeze_tx_*/MANIFEST.sha256`, whose sha256 values match `transcription/a001_V31-01.txt`, `FREEZE_a001.txt` and
+`despatches/keys/KEY_v10.tsv`; the decode token (12:39:48 UTC) is later. `scripts/decode_a001.py` re-run with `python3 -I`:
+decryption and ledger byte-identical. `scripts/controls_a001.py` re-run on the four Gutenberg texts of `despatches/controls/CORPUS.txt`
+(downloaded, sha256 as asserted, not committed): output byte-identical to `controls/controls_a001.txt`. Lines 1 and 4 (37 of 82 numbers) compared with the crops `second_transcription/line1.png` and `line4.png`: all
+agree; lines 2 and 3 not compared. Reading reviewed as one coherent Swedish sentence (grade B: unspaced decryption, word
+division in the reading). Counted: 12 read of 12 total cipher words, no holes; profile `outcome.texts` entry state "read".
+The letter is not pooled into the target's fraction_read (71.79%) and does not change the class (read in part). The
+`decode_ledger_controls_*` manifest names a STAMP_LOG.txt that is filed as `covered/STAMP_LOG.txt` (timestamps/README.md);
+recorded in `tools/hash_exceptions.json`.
+
 ## Integration check (12 Nov 2026)
 
 By an AI agent for the maintainer, not a person. Reproduced with `python3 -I` from the folders: `scripts/build.py` in both
@@ -496,6 +524,11 @@ Catalogue 2317 still lists 114 left as bare, "a different code, groups 1-246", a
 - `gloss_vol31/` (added 10 Dec 2026): the frozen transcription of the contemporary decipherment in RA Allmänna
   Fredskongresser vol 31 pp.69-76 (`GLOSS_TX_v1_0.txt`, `FREEZE_GLOSS.txt`, freeze token in `timestamps/`), the word
   alignment (`compare_gloss_global.py`, `COMPARE_GLOBAL_v1_0.tsv`), the judged list, image crops and `IMAGE_HASHES.txt`.
+
+- `vol31_a001/` (added 11 Dec 2026): Bonde to Bengt Oxenstierna, 28 Jul/7 Aug 1676 (RA Allmänna Fredskongresser vol 31 p.1),
+  read with KEY_v10: frozen transcription, decode and ledger scripts (relative paths, `../despatches/scripts/build.py`
+  unchanged), decryption, ledger, reading, English (AI-made), doubts, blind second transcription with crops and alignment,
+  controls, `PRIOR_ART.md` (RISK on content), timestamp tokens, `NOTES.md` with the figures.
 
 - `despatches/` (added 13 Nov 2026): ten despatches of 1676-1678 read with key states v3-v10, one folder per despatch
   (`transcriptions/` frozen page files; `segmentation.txt` and `doubts.md` as md5-checked blocks), `manifest.tsv`, `keys/`
