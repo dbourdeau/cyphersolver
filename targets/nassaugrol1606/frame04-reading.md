@@ -1200,8 +1200,13 @@ postscript's subject and destination remain open.
 
 The next line begins with seven cells consistent with
 *gantzen* (frame 4 x=1260–1322, y=1416–1433), followed
-by a large isolated K. The fifth cell has the open-top
-outline required for z, though its dots are faint. After
+by a large isolated K. The first arch (x=1277–1285,
+y=1421–1428) has one centered dark point, visible
+between the legs even though it meets the upper bar.
+The terminal arch has a weaker and less distinct
+interior trace. The fifth cell has the open-top
+outline required for z, though its dots are faint.
+The replay gives `gan{akt}{fpz}e{dnx}`. After
 K and a separate five-cell group, nine cells at
 x=1399–1485, y=1425–1444 fit *angelangt* (“arrived”).
 The two repeated right-hand corners favor g in positions
