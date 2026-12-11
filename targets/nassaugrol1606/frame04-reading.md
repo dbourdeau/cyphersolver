@@ -499,7 +499,13 @@ cup with a heavier right side. Frame 4 shows the same
 order. The first and sixth cells are boxed, as expected
 for the repeated e. The lower grid admits all eleven
 letters of `ertzhertzog` at their recorded positions.
-The replay retains the uncertain dots of both pairs. The following words
+The seventh cell (frame 4 x=1648–1655, y=1543–1552
+and frame 3 x=1645–1651, y=1530–1539) has one dark
+spot left of its bracket upright in both photographs.
+The fifth sign is a bare bracket with a clearer
+interior. The seventh therefore replays as r. The
+earlier bracket has denser ink toward its base and
+remains provisional. The following words
 appear to read *den gleichen thun wirt*. Compare
 frame 4 x=1685–1947, y=1530–1569 with frame 3
 x=1675–1947, y=1515–1555. In both, the short word
