@@ -420,7 +420,7 @@ The arrangements for dispatches travelling **out of Trujillo** can be checked ag
 
 ## The two closed loops in the landing day and the second causa
 
-The letter twice uses *a causa de*. On the recto Castillo explains why the voyage was difficult. On the verso he explains why the towns were poorly looked after. The initial *c* in the second *causa* uses the same sign as the fourth letter of the proposed landing day, *[?cinco]*. The original transcription grouped both with eighteen 8-shaped signs assigned *a*.
+The letter twice uses *a causa de*. On the recto Castillo explains why the voyage was difficult. On the verso he explains why the towns were very poorly protected. The initial *c* in the second *causa* uses the same sign as the fourth letter of the proposed landing day, *[?cinco]*. The original transcription grouped both with eighteen 8-shaped signs assigned *a*.
 
 An independent model reader sorted enlarged details of all twenty signs in shuffled order, without the line, plaintext or proposed values. It singled out r.4.7 (position 65) and v.12.18 (575) as having two clearly enclosed spaces, one above and one below the narrow join. The upper arm of the others appears open or nearly closed. The closest comparison on the same verso line is v.12.13 (570), the *a* of *recaudo*. At the scan resolution, darkening that crop can also close the small gap. The local words and the image both matter. The example in the vessel unit, r.11.18 (198), retains *a* in *[?toneladas]*. [Colour recto, p. 60](https://www.archivonacional.go.cr/web/educativo/catalogo_pacifico.pdf#page=60) · [Publisher’s verso plate](https://journals.openedition.org/caravelle/docannexe/image/672/img-2.png)
 

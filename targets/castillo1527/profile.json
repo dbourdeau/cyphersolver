@@ -226,6 +226,16 @@
       "kind": "verification",
       "what": "Withheld all occurrences of que, nos and quinientos plus both freight and capacity spans. Two sets of signs then read ?uenos and quenos. Their relative clauses give contextual support to the first sign of the vessel capacity. Quisiese supplies the remaining q for the second passage. The literal number still has an extra sign.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "technique": [
+        "plaintext matching",
+        "exhaustive search"
+      ],
+      "what": "With sign values from 64 accepted recto words (cabo, Española, Truxillo and Honduras set aside), searched both faces at every offset for the five settlements in Pedrarias's report of 10 Feb 1527 and the 1528 variants. On the verso León fits only at 487 and Granada only at 492, giving l?one?ranada; no other name fits. Recto-only values give amuima?recaudo at 560-573 (PR #1806).",
+      "result": "worked"
     }
   ],
   "outcome": {
