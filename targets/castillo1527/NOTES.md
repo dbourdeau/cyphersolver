@@ -7537,3 +7537,50 @@ for corpus in ("Golden Age", "regional"):
               [next(pair for pair in rank if pair.endswith(c)) for c in "ix"])
 PY
 ~~~
+
+### A joint score for the three crossed signs
+
+Withhold 74–88, 426–464, 533–539 and 543–566.
+The combined key gives `hartotra?a?oacau`,
+`anpo?ladosde` and `singo?rnadoream`. The first
+gap in the voyage phrase and the gap in each other
+phrase use `bar4low`. Score each letter as a shared
+value at all three sites, allowing the second voyage
+gap to take whichever letter scores best.
+
+Using the literal office frame, the Golden Age model
+ranks **b** first and the regional model ranks **r**
+first. With the editorial **e** inserted in the office
+frame, both rank **b** first with all three contexts
+and with any one omitted. The smallest lead is 0.141
+log-score units for the regional model when the
+settlement phrase is withheld. With the entire office
+context omitted, both rank **b** first from the
+voyage and settlement contexts alone, with leads of
+5.099 and 8.298. The inserted **e** changes how strongly
+the office context corroborates the other two.
+
+Use the two model sets from the preceding recipe and
+run the following within its corpus loop.
+
+~~~python
+    alphabet = models[5].alpha
+
+    def context_score(frame, shared, other=""):
+        ends = sorted({j for i, c in enumerate(frame) if c == "?"
+                       for j in range(i, min(i + 5, len(frame)))})
+        word = frame.replace("?", shared, 1).replace("?", other, 1)
+        return sum(models[min(i + 1, 5)].score(word[max(0, i - 4):i + 1])
+                   for i in ends)
+
+    for office in ("singo?rnadoream", "singo?ernadoream"):
+        terms = (
+            {a: max(context_score("hartotra?a?oacau", a, b) for b in alphabet) for a in alphabet},
+            {a: context_score("anpo?ladosde", a) for a in alphabet},
+            {a: context_score(office, a) for a in alphabet},
+        )
+        for omitted in (None, 0, 1, 2):
+            scores = {a: sum(t[a] for i, t in enumerate(terms) if i != omitted) for a in alphabet}
+            first, second = sorted(scores, key=scores.get, reverse=True)[:2]
+            print(corpus, office, omitted, first, second, round(scores[first] - scores[second], 3))
+~~~

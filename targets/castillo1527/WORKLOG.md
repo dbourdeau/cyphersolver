@@ -250,3 +250,5 @@
 - 2026-12-12 — Reused the facsimile grouping for the crossed b and tested its value in poblados with both conjectural witnesses withheld. Both language models recover b from the recto-trained context.
 
 - 2026-12-12 — Tested both unknown signs in trabajo after withholding poblados and the later governor title. The language models favor b under the documented j/i ending even in the longer frame, while unrestricted rankings depend on the frame.
+
+- 2026-12-12 — Scored a shared value for the three crossed signs while varying the other uncertain voyage consonant. Both models select b from voyage and settlement alone, and differ when the literal office context is added.
