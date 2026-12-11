@@ -2,4 +2,4 @@
 
 ## Reading
 
-Kupić książ[ki]: Fleissner „Handbu[ch] der Kryptographie”, Wien 1881.
+Kupić książ[ki]: [Fleissner] „Hand[buch] der Kryptographie”, [Wien] 1881.

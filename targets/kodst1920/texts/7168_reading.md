@@ -2,4 +2,4 @@
 
 ## Reading
 
-Depesz[a] Nr 15[…] z […] lipca od […] […] Sewastopol treś[ć] nie[…]a. Powtórzyć.
+Depesz[a] Nr 15[…] z […] lipca od […] […] [Sewastopol] treś[ć] nie[…]a. Powtórzyć.

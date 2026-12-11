@@ -2,4 +2,4 @@
 
 ## Reading
 
-[…] 12 b.m. Nr 3[…]. Według rozkazu Nacz. Dow. Nr […]2/2 z […] październik[a] [udzielenie?] [wizy?] na [wjazd?] do Polsk[i] […]nym oficerom nie[możliw?]e. Należy ich wysłać bezpośrednio do Wrangla […].
+[…] [12] [bm.] Nr 3[…]. [Według] rozkazu Nacz. Dow. Nr […]2/2 z […] [października] udziel[enie] wizy na [wjazd?] do Polsk[i] […]ny[m] oficer[om] nie[możliw?]e. Należy ich wysłać bezpośrednio do Wrangla […].

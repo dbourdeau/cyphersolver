@@ -1,12 +1,15 @@
 # key replay (docs/_replay.py): every word where the reading is not the key output
 line	cipher	key_output	reading	class
 6731	8779	depesz	Depesz[a]	marked
-6730	5909 7827	niemieckych	niemieck[i]ch,	i/y
+6730	5909 7827	niemieckych	niemieck[ich],	i/y
+6806	8590 4812 6488 0349	łotewą	Łotew[sk]ą	marked
 6806	2139 8906	warszawji	Warszaw[y]	i/y
+6806	0066 5282 3971	miarodany	[miarodajny]	marked
+6806	7547	możność	możnoś[ci]	marked
 6806	7069	armj	arm[ii]	marked
-6841	7581	ał	#	unread
-6655	8779 7827	depeszych	depesz[a]ch	marked
-6655	7178	szyfr	szyfr[y]	marked
+6806	0820 9515 6401 7456	myszkwski	[Myszkowski]	marked
+6655	8779 7827	depeszych	depesz[ach]	marked
+6655	7178	szyfr	[szyfry]	marked
 6756	9901 3109	najbliższim	[najbliższym?]	i/y
 7020	2267	ji	#	unread
 7020	8906	ji	#	unread
@@ -40,29 +43,32 @@ line	cipher	key_output	reading	class
 6843	0097	{0097}	#	no-value
 6843	2139 3122	warszawwp	Warszaw[ie]	marked
 6843	4362 5716	więce	więce[j]	marked
-6843	3836 0336	misj{0336}	misj[i]	marked
-6843	5184	a	#	unread
+6843	3836	misj	mis[ji]	marked
+6843	0336	{0336}	#	no-value
+6258	0634	tam	[tamt.]	marked
 6258	8819	{8819}	#	no-value
-6258	1016	październik	październik[a].	marked
+6258	1016	październik	[października].	marked
 6258	6481	{6481}	#	no-value
 6258	7730 8472	sytuacę	sytuac[j]ę	marked
-6258	8522 2894 4433 0504 2692 5652	naddnieprzanskych	naddnieprzańsk[ich]	i/y
+6258	8522 2894 4433 0504 2692 5652	naddnieprzanskych	[nad]dnieprza[ńskich]	i/y
 6258	1237 6820	rumunę	Rumun[j]ę.	marked
 6408	7243	{7243}	#	no-value
 6408	4421	{4421}	#	no-value
-6408	1016	październik	październik[a].	marked
+6408	1016	październik	[października].	marked
+6419	0634	tam	[tamt.]	marked
 6419	8862	{8862}	#	no-value
 6419	7003	{7003}	#	no-value
 6419	4421	{4421}	#	no-value
 6419	5979	{5979}	#	no-value
+6419	5210	{5210}	#	no-value
 6419	4315 3208	koń{3208}	koń[ca]	marked
 7039	9383	{9383}	#	no-value
 7039	1636	n	n[a]	marked
 7039	8542	front	fron[cie]	marked
+7034	0634	tam	[tamt.]	marked
 7034	9383	{9383}	#	no-value
 7034	4800	{4800}	#	no-value
 6678	9139	{9139}	#	no-value
-6678	1537	{1537}	#	no-value
 6678	5909 5652	niemieckych	niemieck[ich]	i/y
 6678	2353 5716	powyższe	powyższ[ej]	marked
 6405	0049 9889	je{9889}	je[go?]	marked
@@ -72,13 +78,13 @@ line	cipher	key_output	reading	class
 6405	6432	{6432}	#	no-value
 6405	6506	polsc	Polsc[e]	marked
 6405	0544 5750	dywizjów	dywizj[ą]	marked
-6405	5825 1013 9667	najbliższm	najbliższ[ym]	marked
+6405	5825 1013 9667	najbliższm	najbliż[szym]	marked
 6405	7635	{7635}	#	no-value
 6388	6202	{6202}	#	no-value
 6388	8980	{8980}	#	no-value
 6388	7243	{7243}	#	no-value
 6388	4421	{4421}	#	no-value
-6388	1016	październik	październik[a]	marked
+6388	1016	październik	[października]	marked
 6388	1481	polsk	Polsk[i]	marked
 6388	6775	{6775}	#	no-value
 6388	1470	{1470}	#	no-value
@@ -87,5 +93,4 @@ line	cipher	key_output	reading	class
 6367	8906	ji	#	unread
 6367	0143	{0143}	#	no-value
 6367	9243	{9243}	#	no-value
-6367			#	added
 6367	5856	{5856}	#	no-value

@@ -2,4 +2,4 @@
 
 ## Reading
 
-Na tam. Nr […] po naszej stronie nie walczy żaden [fiński?] oddział. Zgłaszanie się do niego [Finów?] jest […].
+Na [tamt.] Nr […] po naszej stronie nie walczy żaden [fiński?] oddział, zgłaszanie się do niego [Finów?] jest […].

@@ -2,4 +2,4 @@
 
 ## Reading
 
-Natychmiast robić starania, by z delegacją Łotewską do Warszaw[y] przyjechał starszy miarodajny oficer, o ile możności sam szef sztabu arm[ii] Łotewskiej. Jeżeli rząd Łotewski się na to zgodzi, ma Kapitan Myszk[o]wski mu do Warszawy towarzyszyć.
+Natychmiast robić starania, by z [delegacją] Łotew[sk]ą do Warszaw[y] przyjechał starszy [miarodajny] oficer, [o] [ile] możnoś[ci] sam [szef] [sztabu] arm[ii] Ło[tew]skiej. Jeżeli rząd Ło[tew]ski się na to zgodzi, ma Kapitan [Myszkowski] mu do [Warszawy] [towarzyszyć].

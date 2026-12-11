@@ -2,4 +2,4 @@
 
 ## Reading
 
-Dlaczego został […] zwrócony do Nacz. Dow. W.P. nasz Nr 11794/II.
+Dlaczego został zwrócony do Nacz. Dow. [W.P.?] nasz Nr [11794/2].
