@@ -54,12 +54,35 @@ def distance(pattern, word):
     return previous[-1]
 
 
+def find_phrase(mask, candidate):
+    """Return the least edit cost and all tied one-based spans anywhere in the mask."""
+    # A zero in every starting column lets the match begin after any prefix.
+    previous = [0] * (len(mask) + 1)
+    for i, letter in enumerate(candidate, 1):
+        current = [i]
+        for j, sign in enumerate(mask, 1):
+            mismatch = sign != "?" and sign != letter
+            current.append(min(previous[j] + 1, current[-1] + 1, previous[j - 1] + mismatch))
+        previous = current
+    cost = min(previous)
+    spans = []
+    for end, score in enumerate(previous):
+        if score != cost:
+            continue
+        # Back-check tied ends. Length differences alone cost one per letter.
+        for size in range(max(1, len(candidate) - cost), min(end, len(candidate) + cost) + 1):
+            if distance(mask[end - size:end], candidate) == cost:
+                spans.append((end - size + 1, end))
+    return cost, spans
+
+
 def compare_freight_spellings(signs, words):
     # Keep the whole price out of the evidence, even where its words recur on the verso.
     price_types = {normalize(w["reading"]) for w in words if 205 <= int(w["first"]) <= 231}
     source = [
         w for w in words
-        if w["from"].startswith("179v") and normalize(w["reading"]) not in price_types
+        if w["from"].startswith("179v") and w["status"] == "read"
+        and normalize(w["reading"]) not in price_types
     ]
     evidence = sign_evidence(signs, source)
     tens, counts = pattern_at(signs, evidence, 216, 221)
@@ -78,6 +101,30 @@ def compare_freight_spellings(signs, words):
     print("Whole price from the verso:", pattern)
     print("Known-letter conflicts, veynte / treynta (one omission allowed for treynta):",
           conflicts(twenty), min(omissions))
+
+    recto_size = sum(len(row["reviewed_groups"].split()) for row in rows("decipherment.tsv")
+                     if row["folio_line"].startswith("179r"))
+    recto, _ = pattern_at(signs, evidence, 1, recto_size)
+    for candidate in (twenty, thirty, normalize("veynte"), normalize("treynta")):
+        cost, spans = find_phrase(recto, candidate)
+        print(candidate, "minimum cost", cost, "at", len(spans), "span(s):", spans)
+        if candidate in (twenty, thirty):
+            elsewhere = min(find_phrase(region, candidate)[0] for region in (recto[:204], recto[231:]))
+            print("Minimum wholly outside positions 205–231:", elsewhere)
+
+    # A repeated word can support several key values. Omit all its examples together.
+    source_types = sorted({normalize(w["reading"]) for w in source})
+    outcomes = Counter()
+    for omitted in source_types:
+        remaining = [w for w in source if normalize(w["reading"]) != omitted]
+        mask, _ = pattern_at(signs, sign_evidence(signs, remaining), 1, recto_size)
+        trial = []
+        for candidate in (twenty, thirty):
+            cost, spans = find_phrase(mask, candidate)
+            trial.append((cost, tuple(spans)))
+        outcomes[tuple(trial)] += 1
+    for result, count in outcomes.items():
+        print("Verso word types omitted one at a time:", count, "with result", result)
 
 
 def compare_capacity_initial(signs, words):

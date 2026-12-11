@@ -1,0 +1,170 @@
+{
+ "schema_version": 1,
+ "target": "mauborgne1919",
+ "title": "Joseph O. Mauborgne to George Fabyan, Signal Corps printing-telegraph challenge, 29 March 1919 (NSA Friedman Collection FOLDER 545, A4148928; catalogue 4165)",
+ "documents": [
+  {
+   "id": "A4148928",
+   "read": "not read",
+   "shelfmark": "NSA William F. Friedman Collection of Official Papers, FOLDER 545, A4148928, pp. 1-2",
+   "date": "29 Mar 1919",
+   "year": 1919,
+   "country": "United States",
+   "route": "Lt. Col. Joseph O. Mauborgne (Signal Corps) -> Col. George Fabyan (Riverbank Laboratories)",
+   "places": {
+    "from": "Washington",
+    "to": "Chicago"
+   },
+   "language": "English",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None found across NSA FOLDER 545/546, Bellovin (2011), Friedman (FOLDER 433), DECODE, Cryptiana, and Lasry",
+    "partial": false
+   },
+   "length": {
+    "tokens": 867,
+    "distinct": 32,
+    "unit": "symbols",
+    "measured": true,
+    "file": "cipher_symbols.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "NSA declassified PDF 41783269082231.pdf (A4148928, 300 DPI renders; frames.tsv)",
+    "corrections": 5,
+    "image_quality": "good",
+    "notes": "Dual independent passes (Pass A top-down, Pass B bottom-up) achieved 99.42% raw agreement (5 diffs across 867 symbols), all resolved on 12x zoomed glyph crops."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic",
+   "other"
+  ],
+  "summary": "32-symbol 5-unit AT&T/Vernam Baudot printing-telegraph XOR stream cipher (A-Z plus 6 digit-printed telegraph control codes 2,3,4,5,6,7).",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 32,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found across all 71 PDFs in NSA FOLDER 545, 11 PDFs in FOLDER 546, Bellovin (2011), Friedman (FOLDER 433), DECODE, Cryptiana, or Lasry.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Contributor directed archival sweep, dual transcription, 12x glyph audit, and 5-bit Baudot cryptanalytic battery.",
+  "tools": [
+   "pypdfium2 300-DPI renderer and PIL 12x glyph audit plate",
+   "baudot_diagnostics.py (chi-square, IC32, 32x32 digram contingency, Z_2^5 EM key-tape deconvolution, Shannon equivocation, all-720 stunt Walsh-Hadamard, Berlekamp-Massey, lag-L autocorrelation, positional-wildcard XOR depth scan)"
+  ],
+  "models": [
+   "Google Gemini"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-11",
+  "last_date": "2026-12-11"
+ },
+ "solution": [
+  {
+   "date": "2026-12-11",
+   "kind": "access",
+   "what": "Downloaded 41783269082231.pdf (A4148928, 100385 bytes, SHA-256 verified), screened all 71 PDFs in NSA FOLDER 545 and 11 in FOLDER 546 against JBIG2 OCR blind spots, confirmed no plaintext or key tape for A4148928 survives, and transcribed all 7 full June 1918 AT&T challenge ciphertexts from A4148934 (pp. 17-23).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "transcription",
+   "what": "Completed dual independent transcription (Pass A top-down, Pass B bottom-up) of 41783269082231.pdf pp. 1-2 (867 symbols in 20 lines, 173 five-char groups + DE, exact 32-symbol alphabet A-Z + {2,3,4,5,6,7}); reconciled 5 Pass A/B diffs on a 12x glyph audit plate.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "statistics",
+   "what": "Ran 5-bit Z_2^5 Baudot diagnostic battery: IC32 = 0.03334, chi2_31 = 88.903 (p = 1.70e-07), 32x32 digram chi2_961 = 1000.79 (z = +0.908, p = 0.1813), 0/864 4-gram repeats, Z_2^5 EM key-tape deconvolution (chi2 drops to 12.15; SPACE XOR M = O x58; H(K) = 3.6109 > 3.50 unicity threshold => ~2^96.2 valid English plaintexts), all-720 stunt Walsh-Hadamard max |z| = 4.041, Berlekamp-Massey L = 2168/4335 (0.5001).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "hypothesis",
+   "technique": [
+    "repeat/pattern analysis",
+    "statistical test"
+   ],
+   "what": "Tested all 847 lag-L XOR-zero coincidences (max z = +3.526 at L=567, Bonf p = 0.1789), periodic Vigenere/XOR periods 1..60 (max mean col IC32 = 0.0381), autokey lags 1..20 (max XOR-diff IC32 = 0.0318), pure transposition, and positional-wildcard cross-message XOR depth across all 7 full A4148934 ciphertexts (9,525 offsets; max z = +4.581 on 143-char tail, exact Binomial FWER p = 1.00): all null.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "Verified bundle integrity (verify_4165.py in-place and clean-room unzip), profile.json schema (0 errors, 0 unknown fields), measured symbol counts (867 tokens, 32 distinct), reading.md format, and terminology hygiene (0 hits).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "none",
+  "method": "not solved",
+  "method_basis": "Single unrepeated 5-unit AT&T/Vernam printing-telegraph stream ciphertext (867 symbols) with no matching key tape, contemporary plaintext, or cross-message depth overlap in NSA FOLDER 545/546.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0,
+  "verification": [
+   "none"
+  ],
+  "validation": {
+   "date": "2026-12-11",
+   "verdict": "not applicable",
+   "notes": "No decipherment produced: single unrepeated printing-telegraph stream ciphertext with no matching key tape or depth overlap."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "impossiblebearclaw",
+    "role": "solution",
+    "note": "Attempt, not solved: FOLDER 545/546 archival sweep, dual-pass transcription of A4148928 (867 symbols), and 5-bit Baudot cryptanalytic battery",
+    "date": "2026-12-11"
+   },
+   {
+    "who": "impossiblebearclaw",
+    "role": "transcription",
+    "note": "Dual-pass transcription of A4148928 (867 symbols, 20 lines) reconciled on 12x glyph audit plate",
+    "date": "2026-12-11"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "All 867 cipher symbols of A4148928 (20 lines): information-theoretic / missing key tape barrier for a single unrepeated Vernam printing-telegraph stream with no depth overlap",
+    "blocker": "no-key-material"
+   },
+   {
+    "item": "Uninspected paper archives cited in catalogue #4165: AT&T Archives files 41-10-03-01 and 433-06-01-02, and George C. Marshall Foundation William Friedman papers items 669 and 669.2-669.5",
+    "blocker": "needs-physical-access"
+   }
+  ]
+ }
+}

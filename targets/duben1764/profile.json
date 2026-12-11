@@ -1070,6 +1070,16 @@
    "kind": "transcription",
    "what": "Round 37 (N6, part): third reading of the 37 differing places of 90R between D and the merged transcription on IIIF crops of A0073297_00090 (kvant_90R-93L/third_reading_2026-12-10.tsv): 10 merged, 8 lean merged, 4 lean D, 1 split, 14 undecidable from the scan (open 3 / 0, 5 / 3, 8 / 9). The 149 places of 91L-93L not read; the count not re-run.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "transcription",
+   "technique": [
+    "manual reconstruction",
+    "key matching"
+   ],
+   "what": "PR #1851 (minimumnz, Codex): a further reading of disputed groups of 90R-93L on the full Riksarkivet IIIF images, page by page (90r/91l/91r/92l/92r/93l-third-reading.tsv), with values under key_c02 and Kvant's key; replay_third_reading.py changes 69 groups in 46 lines of Kvant's D and, with --words, checks the 1,665-group alignment and reports 63 reading rows; 14 rows formerly supplied or alphabetical-only now replay exactly with witnessed values. Reproduced at review. On 90R it differs from the round 37 third reading at 3 of 13 places, all chosen where the French needs them. Also: a second date-position 732 on f. 100r and the January 1765 Diet chronology for the year. Word count not re-run.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -1165,6 +1175,13 @@
     "date": "2026-12-06",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1389",
     "covers": "87-89"
+   },
+   {
+    "who": "minimumnz",
+    "role": "transcription",
+    "date": "2026-12-12",
+    "source": "PR #1851",
+    "note": "With OpenAI Codex: a further reading of disputed groups on 90R-93L (sysA_1616/letter90/*-third-reading.tsv) and the replay against Kvant's D (replay_third_reading.py)."
    }
   ],
   "method_basis": "Main target remains unsolved; separately, an existing archival key219 was applied to the printed1771 fragments, yielding a literal decode with uncertain expansions.",
