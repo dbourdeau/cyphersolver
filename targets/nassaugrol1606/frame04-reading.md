@@ -79,7 +79,16 @@ those initials is unclear. The final r in *gefahr*
 and the full clause around the pair remain open.
 
 In x=1540–1750, y=1048–1086 the two alphabetic runs give
-`i{cmw} a{dnx}fa{dnx}g`. Both readers recovered *im anfang*. Clear *halb* follows a faint
+`i{cmw} a{dnx}fa{dnx}g`. Both readers recovered *im anfang*.
+The wider native crop (x=1518–1640, y=1041–1080)
+shows a gap after the two-cell run. In the six-cell
+run the two opening corners for a frame the first
+arch and the intervening open-top f. Both arches
+have faint interior ink, without separate points
+for n. The final right-hand corner is clearly
+bare for g. The lower grid admits the whole
+phrase, with both n values and the m provisional.
+Clear *halb* follows a faint
 connective which both readers tentatively read as *oder*.
 In the native crop (x=1605–1750, y=1044–1090), a descending
 stroke from the line above crosses the area of that short
