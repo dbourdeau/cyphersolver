@@ -109,6 +109,17 @@ def main():
     print("Fare")
     fixed_span(signs, price_evidence, (205, 231), prices)
 
+    vessels = (
+        "barco", "barca", "batel", "navio", "nao", "caravela",
+        "bergantin", "patache", "galeon", "fusta", "urca",
+    )
+    vessel_phrases = {vessel: f"un {vessel} de" for vessel in vessels}
+    for face, face_words in by_face.items():
+        outside = [word for word in face_words
+                   if int(word["last"]) < 177 or int(word["first"]) > 231]
+        print(f"Vessel, {face}")
+        fixed_span(signs, outside, (177, 185), vessel_phrases)
+
     print("Capacity")
     capacities = {
         f"{value:02d} {unit}": f"{number} {unit}"

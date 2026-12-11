@@ -2016,3 +2016,21 @@ charges, private reimbursements or a surety. The clause
 therefore supplies no amount for the freight payment.
 [1550 certificate, ff. 128v–130, PDF pp. 199–200](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=199)
 · [1527 presentation of commission, PDF p. 13](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=13)
+
+### 2026-12-12 — Sensitivity of the vessel noun to its witnesses
+
+We compared eleven vessel names inside *un … de* at positions
+177–185, withholding the vessel, capacity and fare through
+position 231. With recto evidence, *barco* is the unique closest
+reading at one edit and stays first when each of the 38 accepted
+recto word types is omitted in turn. With verso evidence, *barco*,
+*batel*, *galeón* and *navío* tie at one edit. Omitting *cavallo*
+alone removes the only verso witness for the last **o** of the
+vessel word and lets *batel* fit exactly. The four-way tie
+survives the other 31 omissions.
+
+The first-ranked recto candidate still replaces a letter in
+`bareo`. The verso result shows how little independent evidence
+there is for the noun, even with its surrounding words included.
+Retain *[?barco]*. Run `python targets/castillo1527/candidate_check.py`
+from the repository root.

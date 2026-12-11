@@ -82,3 +82,4 @@
 - 2026-12-12 — Compared the two ambiguous cape and month signs on the colour recto and checked the four independently supported d signs. The matching shapes preserve the conflict between the two contextual readings.
 - 2026-12-12 — Checked the period spelling março in the Trujillo certificate, Castillo's reported account statement and Cereceda's dateline. The spelling is attested locally and the cipher sign remains unknown.
 - 2026-12-12 — Checked the reception and salary clauses of the 1550 treasury certificate. The former gives the latest possible landing day and the latter reports salary only. Neither dates the crossing or gives the freight amount.
+- 2026-12-12 — Compared eleven vessel words and omitted each witness word type in turn. The recto favors barco consistently. The verso admits four tied candidates and favors batel only if cavallo is withheld.
