@@ -1496,3 +1496,45 @@ python inspect_signs.py SCANS plain-cups.png \
     r17.12 r20.2 v9.3 r1.18 r19.27 r16.3
 python last_line.py > reviewed.tsv
 ~~~
+
+### Testing whether single-cup marks share a value
+
+The export contains 46 single cups across five families.
+The plain pair at r20.2 and v9.3 has different immediate
+neighbors on both sides. Folding all five families to one
+label creates 21 additional matching pairs of two-sign
+windows. All involve the overbar, upper ticks or lower
+ticks. Neither the plain cup nor the cup with a raised
+seven contributes a new matching pair.
+
+The only new match at length three or greater is the
+extension of r1.14–17 and v6.16–19 by one cup. The
+recto ends in an overbarred cup and the verso ends in a
+cup with upper ticks. The shorter matches at lengths
+three and four are suffixes of this same comparison.
+There is no new match of six through eight signs.
+This leaves one passage where the two upper marks
+could have the same value. The plain cups still have
+no contextual evidence tying them to a marked form.
+
+~~~python
+from collections import defaultdict
+from itertools import combinations
+
+from last_line import transcription
+
+rows = list(transcription())
+for width in range(2, 9):
+    groups = defaultdict(list)
+    for start in range(len(rows) - width + 1):
+        window = rows[start:start + width]
+        forms = tuple(r[5] for r in window)
+        if window[0][0] == window[-1][0] and "?" not in forms:
+            folded = tuple("cup" if r[6] == "cup" else r[5] for r in window)
+            groups[folded].append((start, forms))
+    additions = [(rows[i][2], rows[j][2])
+                 for group in groups.values()
+                 for (i, a), (j, b) in combinations(group, 2)
+                 if j - i >= width and a != b]
+    print(width, len(additions), additions if width >= 3 else "")
+~~~
