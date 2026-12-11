@@ -187,7 +187,7 @@ Use x=3470–6490 and y=2490–2645, 2660–2810, 2820–2980 and 2990–3140 fo
 
 ## Combined replay against D
 
-Run `python targets/duben1764/sysA_1616/letter90/replay_third_reading.py` from the repository root. It checks all table positions against Kvant's archived D transcription and applies the numeric readings with no question mark. For each changed line it prints the original and revised groups alongside both direct replays under Kvant's key. Unknown groups remain in brackets and the key's nulls disappear from the plaintext columns. The current tables change 44 groups across 30 lines of D. These are changed cipher groups, and some already supported the same reading. The replay does not recalculate word coverage.
+Run `python targets/duben1764/sysA_1616/letter90/replay_third_reading.py` from the repository root. It checks all table positions against Kvant's archived D transcription and applies the numeric readings with no question mark. For each changed line it prints the original and revised groups alongside both direct replays under Kvant's key. Unknown groups remain in brackets and the key's nulls disappear from the plaintext columns. The current tables change 50 groups across 33 lines of D. These are changed cipher groups, and some already supported the same reading. The replay does not recalculate word coverage.
 
 ## Opening of 92L
 
@@ -198,3 +198,12 @@ The [92L comparison table](92l-third-reading.tsv) uses the [6728 × 4424 archive
 - **92L05 g7 and g11 are 218 and 351.** The former matches 218 twice elsewhere in the line; the latter ends with the narrow slanted stroke of 1. The groups give *de* and *je* in *que de l'autre je déteste*.
 - **92L06 g2 and g5 are 368 and 283.** The terminal digit of 368 is looped like the 8 within 283. The latter has a rounded open 3 at the end, distinct from the closed 0 of the following 620. Under Kvant's key the resulting phrase is *toujours fait* across the line break.
 - **92L06 g13 is 505**, with the same two short hooks separated by an oval as the later instance at g16. It gives *pe*, restoring *s'appelle* in Kvant's replay. **G17–18 are 553 583**, each with an open curved end, and the middle figure of 583 has paired loops. With the preceding 505, both tables give *perse* at the start of the proposed *persécution*.
+
+### 92L07–11
+
+Use x=510–3470 on the full folio 92 image. The y-ranges for lines 7, 9, 10 and 11 are 1840–2070, 2190–2420, 2350–2570 and 2520–2750.
+
+- **92L07 g4–5, g9 and g11 are 278 184, 583 and 595.** In g4 the first digit has the sloping top stroke of 2 and the last a tight double loop. The middle digit of g5 looks looped like 8. G9 has an open 3 at the end. G11 has a central loop and sloping tail like 9. These choices give `mafacondepensersurcesujet` under both keys. The earlier D interpretation *Ma conduite* was supplied over a different literal output. Kvant's code for *sur* here is now witnessed (595), replacing the inferred homophone 575.
+- **92L09 g2 is 704.** The first digit begins with a short head followed by a diagonal, unlike the first digit of 401 immediately after it. It contributes *ze* to *mon zèle* under Kvant's key. At **g15 read 373**, with an open rounded final figure, giving the *is* of *jamais*.
+- **92L10 g9 tentatively favors 538**. The middle figure looks open with an upper bend, but its outline is faint. Both keys give *qu*, and with the adjacent null and 257 it supports *qu'en*.
+- **92L11 g8 and g13 are 449 and 280.** G8's last figure extends below its neighbors, supporting 9. The middle digit of g13 has a compact body with no separate descender, favoring 8. Kvant's *n* and *fi* for these digits are witnessed in glosses, whereas D's 447 and 290 required alphabetical inference. *Sacrifié* now replays with witnessed groups.
