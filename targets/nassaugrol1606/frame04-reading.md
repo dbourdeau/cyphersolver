@@ -673,3 +673,14 @@ Geschütz* (“all the artillery”), since the key's
 artillery table labels a plain K *Geschütz*. The
 preposition or other wording before *gantzen*
 must be read before that expansion can be adopted.
+
+The next line has a seven-cell group at frame 4
+x=1302–1365, y=1438–1453. It repeats the outline
+sequence of probable *gelegen* from the body before
+*bin*. The opening g-e and the repeated e-g-e are
+clear enough to compare directly. The third cell
+opens to the right and can give l. The preceding
+line-end mark and the first few signs of this line
+remain uncertain. The repeated word therefore gives
+a local reading without identifying the subject of
+the arrival clause.
