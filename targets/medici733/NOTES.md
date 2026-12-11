@@ -1116,3 +1116,26 @@ open.
 python targets/medici733/inspect_signs.py SCANS /tmp/medici-double-bar-cup.png \
     --context r5.23 r1.18 r19.27 r20.2 v15.24
 ~~~
+
+#### Checking other double-bar candidates
+
+At r17.15 two horizontal traces are visible above
+the crowded baseline. The lower one merges visually
+with dark reversed script. The outline below the
+bars is too interrupted to establish a single cup.
+At v14.28 the two horizontal strokes are clearer,
+but the low right angle belongs in the area of
+the following bracket, and there is no visible cup
+under their centers.
+
+The double overbars at v8.28 and r14.25 show that
+the same mark is used above an angular seven. The
+cup at v8.29 follows that seven and carries a
+separate single bar. The two bars at r5.23 sit
+above one isolated cup. None of these comparisons
+adds a second occurrence to that form.
+
+~~~sh
+python targets/medici733/inspect_signs.py SCANS /tmp/medici-double-bars.png \
+    --context r5.23 r17.15 v14.28 v8.28 r14.25 v8.29
+~~~
