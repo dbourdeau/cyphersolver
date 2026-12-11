@@ -476,3 +476,44 @@ for bases in (False, True):
         )]
         print(bases, length, len(repeats), touches_loan)
 ~~~
+
+Joining ordinary cipher line breaks leaves the same two
+triple matches and supplies no repeat of length four
+through seven touching the loan continuation. The search
+breaks at unclassified signs, at the clear passage before
+v12, and between faces. A further trial removes every
+copy of the loop with two high strokes (`r10.28`),
+which an earlier comparison tested as a possible silent
+sign. This also leaves the same matches in both the
+full-form and base-only comparisons. The trial does not
+assign the loop a value.
+[Earlier test of the loop](BASE-PASSAGES.md#does-the-loop-disappear-in-other-copies-of-a-phrase)
+
+Replace the loop over physical lines above with the following
+section comparison. The two settings of `omit_loop` give
+the same results for the matches touching the loan.
+
+~~~python
+sections = defaultdict(list)
+for (face, line), entries in lines.items():
+    sections[face, face == "v" and int(line) >= 12].extend(entries)
+
+for omit_loop in (False, True):
+    for bases in (False, True):
+        for length in range(3, 8):
+            locations = defaultdict(list)
+            for (_, loan), entries in sections.items():
+                kept = [entry for entry in entries
+                        if not omit_loop or entry[1] != "r10.28"]
+                for start in range(len(kept) - length + 1):
+                    window = kept[start:start + length]
+                    forms = tuple(form for _, form in window)
+                    if "?" in forms:
+                        continue
+                    if bases:
+                        forms = tuple(parts[form][0] for form in forms)
+                    locations[forms].append((loan, window[0][0], window[-1][0]))
+            hits = [refs for refs in locations.values()
+                    if len(refs) > 1 and any(loan for loan, _, _ in refs)]
+            print(omit_loop, bases, length, hits)
+~~~
