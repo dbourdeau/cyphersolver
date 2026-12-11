@@ -279,6 +279,20 @@ The sixth cell could supply v, but two points cannot
 be separated securely there.
 
 
+After clear *meine*, the eight cells at frame 4
+x=1415–1500, y=1275–1292 fit *meinunge*. The two
+arches at positions four and six both show a central
+trace below the bar. Between them, the open-right
+cell has an ink-heavy interior. The replay gives
+`mein{blv}nge`, with vocalic v the candidate for u.
+A gap of about thirteen native pixels separates the
+final box from the next cipher group at x=1512–1533,
+y=1281–1293. That group has an open-top cell and an
+open-right cell, which can give *zu* if both carry two
+points. The points cannot be counted securely. Clear
+*Schreiben möge* follows, supporting the word break
+and the infinitive marker.
+
 ## The upper stroke in *testament*
 
 Compare native, unresampled S 995 frame 4 crops with upper-left
