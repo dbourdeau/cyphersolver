@@ -378,6 +378,21 @@ Two details help identify the archival account. Bethany Aram cites a Castillo st
 
 The earlier edition to inspect for Castillo’s freight figure is Pablo Álvarez Rubiano, *Pedrarias Dávila* (1944), **appendix 141, printed p. 661**. Mena García’s note 44 gives appendices 141 and 142 for the preceding letter and Castillo’s memorial. The headings preserved by two digitizations instead put Cereceda’s 20 January 1529 letter in appendix 140 (p. 652), Castillo’s memorial in 141 (p. 661), and Francisco de Castañeda in 142 (p. 666). Scott Brady cites pp. 652–661 for the letter. The Madrid catalogue lists the printed book at the Real Academia de la Historia, shelfmark **16/5046**. [Michigan volume](https://hdl.handle.net/2027/mdp.39015024570924) · [Texas volume](https://hdl.handle.net/2027/txu.059173022909321) · [Mena García, n. 44](https://journals.openedition.org/caravelle/672#ftn44) · [Brady, p. 149](https://bibliotecadigital.inah.gob.mx/janium/Documentos/IPGH/REGEOG_00_0133_2003_P127.pdf#page=23) · [Madrid catalogue](https://bibliotecavirtualmadrid.comunidad.madrid/bvmadrid_publicacion/es/bib/455826.do?format=etiquetado)
 
+HathiTrust's bibliographic record **000115799** links both
+scans to the 1944 edition under **OCLC 2181372**. Its item
+metadata classifies both as limited, search-only copies.
+The browser search returned an access challenge here, so
+it supplied no ordered text or page image. In addition
+to the Madrid holding, the Academia Colombiana de Historia
+catalogues a physical copy at **923.5 D25a**, barcode
+**015259**. It lists 729 pages and a 1944 imprint. For
+collation the request is for printed p. 661, appendix 141,
+including the line with the freight and the later line
+with the price of maize.
+[HathiTrust bibliographic record](https://catalog.hathitrust.org/Record/000115799)
+· [HathiTrust item metadata](https://catalog.hathitrust.org/api/volumes/brief/htid/mdp.39015024570924.json)
+· [Academia Colombiana de Historia, physical copy](https://biblioteca.academiahistoria.org.co/pmb/opac_css/index.php?lvl=notice_display&id=6569)
+
 Both copies place *Hernán*, *Pérez*, *Domingo*, *Ibarra*, *Muñoz* and folio 191 on p. 661. The word counts on that page give *quinientos* once, *treinta* once, *veinte* four times and *pesos* twice. The HathiTrust Research Center releases unordered OCR word counts. They locate the passage but cannot show which tens word belongs to the freight charge. The 1944 edition also points to the same Muñoz text as Somoza. Independent visual collation of the price is still needed. [Michigan counts](https://data.htrc.illinois.edu/ef-api/volumes/mdp.39015024570924) · [Texas counts](https://data.htrc.illinois.edu/ef-api/volumes/txu.059173022909321) · [Dataset description and terms](https://htrc.github.io/torchlite-handbook/ef.html)
 
 The end of Cereceda’s letter and the start of Castillo’s memorial share printed p. 661. The comparison with the signed text corrects our earlier description of the January letter as joint. Cereceda tells the king in the first person that he thinks Castillo will return via Panama. He then reports that Castañeda has landed seventy leagues away at the gulf of Sanlúcar. In Castillo’s own account the seventy leagues are inland, between Honduras and the governor in the valley of Ulancho. The page data contain *setenta* twice and *leguas* twice. The January dateline belongs to Cereceda. Both scans place *Enero* and *1529* on the previous page. [Cereceda’s heading](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2094.pdf#page=1) · [dated closing, postscript and signature](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2094.pdf#page=14)
