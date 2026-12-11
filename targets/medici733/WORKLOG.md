@@ -267,3 +267,5 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 2026-12-12 — Merged the three double-cup families in a repeat trial. Upper ticks and an overbar produce 14 two-sign comparisons, while lower ticks produce none and no trial extends to width three.
 
 - Compared the masked five-sign match at r12.16–20 and r3.11–15 on both faces. The dots above r12.17 disagree with the predicted lower ticks. Both gaps remain unresolved.
+
+- Compared the upper dots and base at r12.17 with the two corner-ledger candidates and three classified corners. No matching combination of corner and upper dots was established.

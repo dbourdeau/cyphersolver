@@ -1435,3 +1435,23 @@ families = {r[2]: r[5] for r in transcription()}
 for line, start in (("r12", 16), ("r3", 11)):
     print([families[f"{line}.{i}"] for i in range(start, start + 5)])
 ~~~
+
+### Comparing the dots above the corner at r12.17
+
+The two suggested counterparts are r6.1 and v12.5
+in the independent corner ledger. At r12.17 the
+two dark dots are nearly vertically aligned and close
+together on the recto. At r6.1 the upper speck is
+farther from the lower one, and the stroke below
+the corner has a foot. At v12.5 the darker reversed
+corner meets the area of one apparent dot. The
+foreground corner there has already been grouped
+with the plain corners r15.26 and v5.27. The
+assigned dotted corner r10.20 has its dots beneath
+the arm. This comparison leaves r12.17 without
+a second example for the full observed form.
+
+~~~sh
+python inspect_signs.py SCANS line12-corner.png \
+    r12.17 r6.1 v12.5 r15.26 v5.27 r10.20
+~~~
