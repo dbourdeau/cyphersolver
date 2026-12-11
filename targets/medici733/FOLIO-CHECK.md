@@ -503,3 +503,22 @@ on the visible figure as well as the matching neighbors.
 ~~~sh
 python inspect_signs.py /path/to/scans flank-signs.png --context r4.25 r4.26 r4.27 r5.2 v13.7 v15.8 v14.24 v13.22
 ~~~
+
+### Extending the cross-face repeat one sign to the left
+
+At r4.24 the two apparent upper ticks coincide
+with much darker ticks on the registered verso.
+The foreground retains a rounded right bowl, its
+descending stem and a short foot projecting to
+the left. These features match r10.18 and v13.5.
+Assign r4.24 provisionally to that family. The
+match now runs **r4.24–27 / v13.5–8**. The next
+sign to the left is a ring on the recto and an
+overbarred double cup on the verso. The first
+sign to the right is a right arm with a rising
+curl on the recto and a three with two ticks on
+the verso. Neither boundary extends the repeat.
+
+~~~sh
+python inspect_signs.py /path/to/scans four-sign-flanks.png --context r4.23 r4.24 r4.28 r10.18 v13.4 v13.5 v13.9
+~~~

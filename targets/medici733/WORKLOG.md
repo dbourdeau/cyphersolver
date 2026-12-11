@@ -217,3 +217,5 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 2026-12-12 — Compared the cup and crossed-seven merger against all 4,656 family pairs. It is one of 41 mergers producing a four-sign match and supplies no longer repeat or new doublet.
 
 - 2026-12-12 — Rechecked two single-gap predictions against wider reverse-aligned crops. Assigned r4.26 to the crossed three, completing a recto–verso triple, and retained v15.8 as unresolved.
+
+- 2026-12-12 — Matched the foreground bowl at r4.24 to r10.18 after excluding two reverse ticks. Extended the cross-face repeat to four signs and checked its differing neighbors.
