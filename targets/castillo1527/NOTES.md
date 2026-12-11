@@ -2965,3 +2965,46 @@ print(pattern, counts, groups[144], groups[150])
 for text in ("hasta que", "fasta que", "asta que", "hasta aquí"):
     print(text, distance(pattern, normalize(text.replace(" ", ""))))
 ~~~
+
+### Initials in *hazer*, *flete* and *hasta*
+
+The proposed **h** at the start of *hazer* uses
+`rPlus`, which already gives **h** in the accepted
+*hallar*, *harto* and the second *Hernandes*. The
+other letters of the opening verb still give *aler*
+in the replay. Castillo's 26 May opening independently
+supports *hazer saber*. In the freight passage,
+`L4` and `curledCross` mark the starts of the proposed
+*flete* and *hasta*. They are different from `rPlus`
+and from each other. The only accepted **f** elsewhere
+is `loopFcross` in *factor* at 168. Its lower return
+loop is visible on the recto. There is no accepted
+word supplying a letter for either freight singleton.
+
+The present sign classes therefore permit *hazer* and
+*fasta* in the same letter, or *hazer* and *hasta*,
+without requiring a change to the initial of
+*hazer*. Choosing *fasta* together with *flete*
+would require three distinct signs for **f** when
+*factor* is included. The cipher uses homophones
+for other letters, but the additional **f** values
+remain conjectural. The reading in Castillo's other
+letter establishes his use of *hazer* while supplying
+no value for `curledCross`.
+[Castillo, 26 May, PDF p. 1](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2047.pdf#page=1)
+· [Colour recto, PDF p. 60](https://www.archivonacional.go.cr/web/educativo/catalogo_pacifico.pdf#page=60)
+
+Replay from this directory.
+
+~~~python
+from capacity_check import sign_evidence
+from replay import rows
+
+groups = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+words = rows("word_alignment.tsv")
+evidence = sign_evidence(groups, words)
+for pos in (17, 145, 151, 168):
+    sign = groups[pos - 1]
+    print(pos, sign, evidence[sign])
+print([(sign, counts["f"]) for sign, counts in evidence.items() if counts["f"]])
+~~~

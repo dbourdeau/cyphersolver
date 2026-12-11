@@ -112,3 +112,4 @@
 - 2026-12-12 — Compared the disputed 15/45 in the second Hernandes with the same eight controls in the native PDF image. The leftward crossbar characteristic of clear 45 is indistinct in the disputed form.
 - 2026-12-12 — Checked the party named in Castillo’s 300-peso passage and compared two testimonies distinguishing horse fares, passenger fares and berth prices in the later San Jorge case. The rates do not establish Castillo’s allocation.
 - 2026-12-12 — Checked Enciso’s 1512 freight claim for fasta and compared hasta, fasta and asta against the held-out passage. Both five-letter forms fit; fasta would use a different sign for f from the freight noun.
+- 2026-12-12 — Compared the initials of hazer, the freight noun and hasta with the sole accepted f in factor. The three distinct signs for a possible f at the freight sites and in factor have only one accepted witness.
