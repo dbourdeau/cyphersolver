@@ -289,3 +289,37 @@ comparison leaves the meaning of those crossings open.
 Run `python targets/leopold1680/compare_period_samples.py`.
 [Balbases validation table](../balbases1677/validation.tsv) ·
 [Vienna instructions, pp. 422–423](https://uu.diva-portal.org/smash/get/diva2%3A1997149/FULLTEXT01.pdf#page=8)
+
+### Where 62 and 39 occur outside the repeated pair
+
+The six written occurrences of **62 39** account for six
+of the nine occurrences of 62 and six of the thirteen
+occurrences of 39. Joining ordinary line ends adds **62 15**
+at the transition from line 2 to line 3. The other two
+successors of 62 outside the repeat are 90 and 93. Across
+all nine occurrences, every predecessor of 62 differs.
+The number 39 also occurs after 100, 122, 57, 86, 138 and
+twice after 103. Thus the two numbers each occur outside
+the pairing in varied settings. A key that treats the
+pair as one unit would still need to explain their other
+uses. The counts concern numeral groups, and the repeated
+pair remains unread.
+
+Replay from the target directory.
+
+~~~python
+from collections import Counter
+from pathlib import Path
+from check_pairs import pairs
+
+lines = [line.partition(":")[2].split()
+         for line in Path("transcription.txt").read_text().splitlines()
+         if line[:1].isdigit()]
+for label, sample in (("physical", lines), ("joined", [sum(lines, [])])):
+    counts = pairs(sample)
+    print(label)
+    for value in ("62", "39"):
+        before = Counter({a: n for (a, b), n in counts.items() if b == value})
+        after = Counter({b: n for (a, b), n in counts.items() if a == value})
+        print(value, before, after)
+~~~
