@@ -871,3 +871,44 @@ containing **224**.
 | L3:8 | 30 | 60 | Gap |
 | L9:10 | 86 | 115 | Open |
 | L19:13 | 39 | 104 | Open |
+
+### Using 224 as a separator or a silent group
+
+The four copies of **224** are at folio positions
+1, 26, 105, and 244. If each is a separator, the
+following blocks contain 24, 78, 138, and 6 written
+groups. All block lengths are even. Within the third
+block, however, five copies of **62 39** start at
+block positions 83, 92, 111, 117, and 125. The mixed
+parity still rules out putting them all into fixed
+two-group units starting afresh at each **224**.
+
+If **224** is removed instead, one new repeated pair
+appears. **30 60**, already adjacent at L2:8–9, now
+also spans **30 224 60** at L3:7–9. No new exact
+triple or longer run results. Removing **202** as well,
+or also removing the tentative **181?**, adds no
+further repeated pair. These results leave open both
+the reason for the even block lengths and the value
+of **224**.
+
+Replay from this directory:
+
+~~~python
+from collections import Counter
+from check_candidates import read_groups
+
+rows = read_groups()
+separators = [i for i, row in enumerate(rows) if row[2] == 224]
+for first, stop in zip(separators, separators[1:] + [len(rows)]):
+    block = rows[first + 1:stop]
+    print(len(block), [i for i, (a, b) in enumerate(zip(block, block[1:]), 1)
+                       if (a[2], b[2]) == (62, 39)])
+for omitted in (set(), {224}, {224, 202}, {224, 202, 181}):
+    stream = [row for row in rows if row[2] not in omitted]
+    for size in (2, 3, 4):
+        counts = Counter(tuple(row[2] for row in window)
+                         for i in range(len(stream) - size + 1)
+                         if not any(row[3] for row in (window := stream[i:i + size])))
+        print(sorted(omitted), size, sorted(pair for pair, count in counts.items() if count > 1))
+~~~
