@@ -231,6 +231,12 @@
    "kind": "verification",
    "what": "Maintainer review of PR #1698 (round 33): check.py and check_frame.py replayed (15 spans; 633 signs, 110 words, 16 repairs, output identical to decryption-24874.txt); four repaired words of 24876 left unbracketed in lettura-24876.txt marked; word measure 92/111 and 38/48 (0.818 over both); readings read as Italian sentences against the translations (coherent, holes scattered; grade B); photographs not seen (theses.cz refused by the session's proxy). Class read in part, the gaps blocked by the resolution of the only images.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "control",
+   "what": "PR #1915 (minimumnz with OpenAI Codex): second-reading/24876.md extended with tests of the palaeographic choices (honorific abbreviation after puol, tutti, tutta/tuttavia, modi, bisogno, conforme, inporta, vengono, mai ordini solo, dobiamo, lettere, particolar, the article before duca, duca across L06-07, vuoglia, avantaggio, che noi havremo, considerare, the conjunction before lettere), each a second, independent check with new crops; every test supports the current reading and every bracket stays. Sign strings replayed with key_frozen.tsv at review: all ~45 outputs equal the printed ones. Photograph (thesis appendix 24876.jpg) not compared at review. Czech National Library page metadata (page 295, policy private) checked; other external parallels not checked.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -280,7 +286,7 @@
     "role": "transcription",
     "date": "2026-12-10",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1697",
-    "note": "Second reading of the two frames, marked sign comparisons and identification of the dated correspondence with OpenAI Codex."
+    "note": "Second reading of the two frames, marked sign comparisons and identification of the dated correspondence with OpenAI Codex. Further tests of the palaeographic choices in 24876 (PR #1915): no change to the reading."
    }
   ],
   "texts": [
