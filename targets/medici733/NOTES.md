@@ -288,3 +288,26 @@ python targets/medici733/inspect_signs.py SCANS /tmp/medici-dotted-bars.jpg \
 python targets/medici733/inspect_signs.py SCANS /tmp/medici-paired-bars.jpg \
     v14.28 v14.29 v14.14 r3.5 v1.12
 ~~~
+
+### Context of the new right-terminal bar assignment
+
+The assignment at **r14.18** makes a fourth instance of
+the pair `r10.25 r18.14` in the reviewed stream. The four
+starts are **r14.17**, **r18.13**, **r21.6** and **v1.20**.
+The known following families at three of those sites are
+different. The fourth, **r18.15**, overlaps slanting
+reverse strokes and shows no separate raised seven
+like **r14.19**. There is also no clear match between
+the bar and curl at **r14.20** and **r18.16**. The
+unknown predecessor **v1.19** shows a compressed
+shape with a dot above, unlike the two uprights at
+**r14.16**. The images provide no extension of the
+pair. An exact search through length nine finds no
+repeat of three or more certain signs containing the
+new assignment.
+
+~~~sh
+python targets/medici733/inspect_signs.py SCANS /tmp/medici-bar-context.jpg \
+    r18.15 r14.19 v2.22 r18.16 r14.20 v2.20 v1.19 r14.16 r10.19
+python targets/medici733/last_line.py > /tmp/medici-reviewed.tsv
+~~~
