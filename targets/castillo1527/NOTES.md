@@ -5107,3 +5107,31 @@ for mask in ("quin?en?oseueintepesosdeoro", "quin?entoseu?i?tepesosdeoro"):
             for tens in (("veynte", "vinte"), ("treynta", "trenta", "trinta"))
         ])
 ~~~
+
+### Price formulas after the ship's capacity
+
+A charter of 30 September 1538 from Jerez states a freight
+rate with *a preçio de* followed by the amount per cask.
+Test that construction along with shorter price connectors
+from the end of the capacity through the full 520-peso
+amount. With the charter and danger passage withheld
+(137–277), both faces independently give the scores below.
+The long price formula is attested, but the cipher span
+favors the short connector.
+
+| Connector before *quinientos* | Edits on either face |
+| --- | ---: |
+| *por* or *son* | 1 |
+| *a* or *en* | 3 |
+| *en suma de* | 7 |
+| *a precio de* | 8 |
+| *por precio de* or *en precio de* | 9 |
+
+The known signs at the ends of the connector still give
+**s** and **r**. The scores leave the original *por* and
+*son* tie in place. For the edition, *por* remains the
+contextual reading of the charter price.
+[Jerez notarial charter, fol. 863r, transcribed by Mingorance Ruiz](https://www.academia.edu/168077094/Extranjeros_en_el_Puerto_de_Santa_Mar%C3%ADa_en_la_documentaci%C3%B3n_notarial_de_Jerez_de_la_Frontera_1489_1550_)
+
+Replay the earlier unit-and-price test at 193–231 with
+`toneladas {connector} quinientos e veynte pesos de oro`.
