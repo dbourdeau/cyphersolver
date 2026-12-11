@@ -187,4 +187,14 @@ Use x=3470–6490 and y=2490–2645, 2660–2810, 2820–2980 and 2990–3140 fo
 
 ## Combined replay against D
 
-Run `python targets/duben1764/sysA_1616/letter90/replay_third_reading.py` from the repository root. It checks all table positions against Kvant's archived D transcription and applies the numeric readings with no question mark. For each changed line it prints the original and revised groups alongside both direct replays under Kvant's key. Unknown groups remain in brackets and the key's nulls disappear from the plaintext columns. The current tables change 35 groups across 26 lines of D. These are changed cipher groups, and some already supported the same reading. The replay does not recalculate word coverage.
+Run `python targets/duben1764/sysA_1616/letter90/replay_third_reading.py` from the repository root. It checks all table positions against Kvant's archived D transcription and applies the numeric readings with no question mark. For each changed line it prints the original and revised groups alongside both direct replays under Kvant's key. Unknown groups remain in brackets and the key's nulls disappear from the plaintext columns. The current tables change 44 groups across 30 lines of D. These are changed cipher groups, and some already supported the same reading. The replay does not recalculate word coverage.
+
+## Opening of 92L
+
+The [92L comparison table](92l-third-reading.tsv) uses the [6728 × 4424 archive image of folio 92](https://lbiiif.riksarkivet.se/arkis!A0073297_00092/full/max/0/default.jpg). Crop x=680–3490 and y=1000–1190, 1330–1530, 1500–1710 and 1670–1890 for lines 2, 4, 5 and 6, respectively.
+
+- **92L02 g2–3 are 374 418.** The first digit of g2 is rounded and open, like the 3 in the later 357. The last digit of g3 has a compact double loop with no long descender. With the preceding 220 this gives *doit m…* in both keys.
+- **92L04 g6, g9 and g14 are 213, 618 and 556.** G6 has the scribe's rounded open 3. The final digit of 618 has a small double loop rather than the high arc of 6. The middle digit of 556 resembles its neighboring 5 more than the 8 of 618. Kvant's key gives *d'un côté* and *rien* from the corrected groups and their neighbors.
+- **92L05 g7 and g11 are 218 and 351.** The former matches 218 twice elsewhere in the line; the latter ends with the narrow slanted stroke of 1. The groups give *de* and *je* in *que de l'autre je déteste*.
+- **92L06 g2 and g5 are 368 and 283.** The terminal digit of 368 is looped like the 8 within 283. The latter has a rounded open 3 at the end, distinct from the closed 0 of the following 620. Under Kvant's key the resulting phrase is *toujours fait* across the line break.
+- **92L06 g13 is 505**, with the same two short hooks separated by an oval as the later instance at g16. It gives *pe*, restoring *s'appelle* in Kvant's replay. **G17–18 are 553 583**, each with an open curved end, and the middle figure of 583 has paired loops. With the preceding 505, both tables give *perse* at the start of the proposed *persécution*.
