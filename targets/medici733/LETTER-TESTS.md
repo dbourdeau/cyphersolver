@@ -1214,3 +1214,41 @@ these starts from sharing a fixed-letter key.
 python inspect_signs.py SCANS crib-conflicts.png \
     v14.23 v15.7 v13.29 v14.24 v13.30 v15.6 v13.25 r10.18 v1.12 r15.25
 ~~~
+
+### Repeated signs at equal distances in the loan passage
+
+Across the 99 cipher positions on v12–v15, count
+equal classified families at distances of 1 through 30
+positions. The highest count is four, at distance 23.
+Two pairs use the curled right arm. The others use
+a right-terminal bar and an overbarred double cup.
+The matches start at v12.4, v13.3, v13.13 and
+v14.12. They do not make a contiguous repeated phrase.
+
+Shuffle blocks within the passage while preserving
+the unresolved positions. When each trial searches all
+30 distances, at least four matches at some distance
+occur in 769, 801 and 743 of 2,000 trials for block
+sizes one, two and three respectively. Because distance
+23 came from the search, the maximum over all distances
+is the relevant comparison. This gives no basis for
+assuming a 23-position period in the loan passage.
+
+~~~python
+from random import Random
+from last_line import transcription
+from repeat_shuffle import permute
+
+signs = [r[5] for r in transcription() if r[0] == "v" and int(r[1]) >= 12]
+
+def counts(stream):
+    return [sum(a == b != "?" for a, b in zip(stream, stream[lag:]))
+            for lag in range(1, 31)]
+
+observed = counts(signs)
+print(observed)
+for size in (1, 2, 3):
+    rng = Random(733)
+    print(size, sum(max(counts(permute(signs, rng, size))) >= max(observed)
+                    for _ in range(2000)))
+~~~

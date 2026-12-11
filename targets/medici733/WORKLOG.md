@@ -291,3 +291,5 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - Checked the immediate context of the recentered ring at v15.18. None of the five classified ring families repeats after the r4.2 arm, so the preceding sign does not supply a family assignment.
 
 - Tested the terminal ring's preceding arm as a potential filler. Removing all five occurrences of its family creates no repeated classified window of two through eight signs.
+
+- Counted equal-family pairs at 30 distances in the loan continuation. The highest observed count was four at distance 23, a peak reached in more than a third of fixed-gap block shuffles.
