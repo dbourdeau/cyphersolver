@@ -1410,6 +1410,22 @@ blurred and the reading remains weak. A comma-like
 mark and probable *und* separate it from the next
 group. No secure object has been identified. [Diary, note 1023](https://diglib.hab.de/edoc/ed000228/print/1642_all.pdf?edoc_ed000228=cafcbf9e9deaf9be61e34bd40ac3a972#page=84)
 
+A separate pointed sign follows probable *und* and
+two short handwritten strokes (frame 4 x=1560–1572,
+y=1481–1496; frame 3 x=1555–1567, y=1468–1483).
+Both exposures show the point at the top and two
+feet turning inward around an opening at the base.
+Compare the inverted heart labeled *Derhalben, vnnd
+was deßgleichen* in C 667 frame 55, left leaf
+(x=541–566, y=725–753). The key's sign closes at
+the lower notch, where the letter has a gap. The
+orientation and inward feet support *derhalben*
+(“therefore”) as a provisional reading. The adjoining
+handwriting is insufficient to establish the resulting
+clause.
+
+[Connecting words, C 667 frame 55](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=5511806&selectId=5860808)
+
 Wagenaar's
 account, citing Van Meteren and the resolutions of
 Holland, reports illness among Maurits's troops in
