@@ -9834,3 +9834,29 @@ Use half-open boxes (112, 407, 141, 434) for 182,
 (239, 406, 259, 431) for 187, and (286, 405, 312, 434)
 for 189 in the embedded image.
 [Colour recto, PDF p. 60](https://www.archivonacional.go.cr/web/educativo/catalogo_pacifico.pdf#page=60)
+
+### A separate point after the extra capacity sign
+
+The colour recto distinguishes the 3 at position 191
+from a small dark point immediately to its right,
+before the paired strokes at 192. The 3 has a full
+upper bar and a lower return, like the 3 at r.2.20.
+At a grayscale cutoff of 150, the 3 occupies 83 dark
+pixels in its crop and the point occupies five in
+its own crop. The count is 70 and four at 130, and
+99 and seven at 175. These are pixel counts from the
+printed image, independent of the key.
+
+The point is outside the cipher stream, consistent
+with the transcription's treatment of minor marks.
+The full 3 needs to stay in the diplomatic stream.
+Suppressing it to read *quinze* is a textual
+emendation. The point's purpose remains uncertain.
+
+Extract the 566 × 796 colour image from PDF page 60
+and convert it to Pillow mode `L`. Count pixels strictly
+below each cutoff in the half-open boxes
+(338, 416, 360, 434) for the 3 and (360, 421, 366, 429)
+for the point. The control 3 at r.2.20 is visible
+in (476, 190, 490, 206).
+[Colour recto, PDF p. 60](https://www.archivonacional.go.cr/web/educativo/catalogo_pacifico.pdf#page=60)
