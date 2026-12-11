@@ -7727,3 +7727,51 @@ for corpus in ("Golden Age", "regional"):
         print(corpus, context, rank_gap(context, models)[0][0])
 PY
 ~~~
+
+### Testing the first Honduras against regional alternatives
+
+Use the same ten-name inventory for the first cape
+name, 52–59. With both cape passages withheld,
+both faces give `?on?usa?`. *Honduras* costs one
+edit and the nearest rivals, *Caxinas*, *Higueras*
+and *Yucatán*, cost four. At 55 the fourth letter
+remains open. At 57 the sign actively supplies
+**s** where *Honduras* requires **r**. The final
+**s** is also open in this test.
+
+Also withhold the crossing (137–277) and town
+report (417–573). The recto mask is unchanged.
+The verso loses the **s** at 57, giving
+`?on?u?a?`. The reduced verso is compatible
+with *Honduras* at zero edits. This change
+reflects withheld evidence for **s**. Across all
+single and double word-type omissions from the
+reduced keys, *Honduras* remains the unique
+closest name with at least a two-edit lead.
+There are 276 recto and 105 verso trials.
+
+Use `outside`, `signs` and `places` from the preceding
+recipe. This check tests the destination within the
+chosen inventory while retaining the conflicting
+reading at 57 in the transcription.
+
+~~~python
+from collections import Counter
+from itertools import combinations
+
+reduced = [w for w in outside if w["status"] == "read"
+           and all(int(w["last"]) < a or int(w["first"]) > b for a, b in ((137, 277), (417, 573)))]
+for face in ("179r", "179v"):
+    source = [w for w in reduced if w["from"].startswith(face) and w["to"].startswith(face)]
+    types = sorted({normalize(w["reading"]) for w in source})
+    for size in (1, 2):
+        margins = Counter()
+        for omitted in combinations(types, size):
+            training = [w for w in source if normalize(w["reading"]) not in omitted]
+            mask, _ = pattern_at(signs, sign_evidence(signs, training), 52, 59)
+            scores = sorted((distance(mask, normalize(place.replace(" ", ""))), place)
+                            for place in places)
+            assert scores[0][1] == "Honduras"
+            margins[scores[1][0] - scores[0][0]] += 1
+        print(face, size, margins)
+~~~
