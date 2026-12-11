@@ -29,7 +29,7 @@
    },
    "transcription": {
     "by": "llm from images",
-    "source": "Claude (Opus 5.5) for Brice Dudout, 16 Nov 2026, from the Gallica images (Source gallica.bnf.fr / BnF): f. 158r ll. 1-20 one pass (f158/read1.txt); f. 161r ll. 1-14 and f. 160v ll. 1-15 two passes on different crops, reconciled on the image (f161/, f160/); f. 161v one pass (kept in the contributor's folder, not measured: 287 signs). A fresh reconciled transcription of the 11 cipher lines on f. 161v is in f161v/lines.tsv (minimumnz with OpenAI Codex, 11 Dec 2026).",
+    "source": "Claude (Opus 5.5) for Brice Dudout, 16 Nov 2026, from the Gallica images (Source gallica.bnf.fr / BnF): f. 158r ll. 1-20 one pass (f158/read1.txt); f. 161r ll. 1-14 and f. 160v ll. 1-15 two passes on different crops, reconciled on the image (f161/, f160/); f. 161v one pass (kept in the contributor's folder, not measured: 287 signs). A fresh reconciled transcription of the 11 cipher lines on f. 161v is in f161v/lines.tsv (minimumnz with OpenAI Codex, 11 Dec 2026). The eighteen cipher lines on f. 160r are in f160r/lines.tsv.",
     "image_quality": "good",
     "notes": "Two blind portions measured (f. 161r ll. 1-14, 325 signs; f. 160v ll. 1-15, 330 signs), glossed signs removed; the rest of ff. 158v-161v is not fully transcribed. Folio corrections: catalogue 2839 is fr. 15567 ff. 158-161 (not fr. 15568); f. 162 is Maygnieulx's Cipher (Tomokiyo); catalogue 2841 runs to f. 209v (corrected 27 Nov 2026), in another hand. Measured length given for f. 161r ll. 1-14; f. 160v ll. 1-15 adds 330 signs (f160/read_final.txt)."
    }
@@ -364,7 +364,7 @@
    },
    {
     "doc": "f158-161",
-    "label": "fr. 15567 f. 161v, the eleven closing cipher lines, Grenoble, 16 March [1584]",
+    "label": "fr. 15567 f. 161v, the eleven closing cipher lines, Grenoble, 16 March 1584",
     "transcription": [
      "f161v/lines.tsv"
     ],
@@ -376,7 +376,35 @@
     "summary": "The isolated bastion would be of little use. If the Huguenots are given longer to return their fortified towns, Hautefort asks that they be made to return the artillery.",
     "language": "fr",
     "read_share": 0.827,
-    "state": "read in part"
+    "state": "read in part",
+    "reading_review": {
+     "grade": "B",
+     "by": "OpenAI Codex, independent reading reviewer",
+     "date": "2026-12-11",
+     "note": "Read the eleven cipher lines on BnF fr. 15567 f. 161v against the unchanged first-hand key, the end of f. 161r, the edited French and the English. The detached bastion and the request for the return of artillery if the deadline for the places de seurté is extended form connected sense. All 14 doubtful words in the 81-word French passage have English counterparts, leaving 67/81 (82.7%) unbracketed. Both sentences include conjectures. The initial co-[O2]ence gives comencé if O2=m; commencé normalizes the doubled m. The capture clause has l’on and prtse, so the subject of the putative capture and the feminine ending of prise are unresolved. The pronouns and prohibition in lines 8–9 also need reconstruction. The final statement of fear is directly supported by the key. Grade B, read in part, for this cipher block only. Review by an AI reader, including checks on enlarged images with the interlinear writing visible."
+    }
+   },
+   {
+    "doc": "f158-161",
+    "label": "fr. 15567 f. 160r, the eighteen opening cipher lines, Grenoble, 16 March 1584",
+    "transcription": [
+     "f160r/lines.tsv"
+    ],
+    "decryption": [
+     "f160r/decryption.tsv"
+    ],
+    "reading": "f160r/reading_fr.txt",
+    "translation": "f160r/reading_en.txt",
+    "summary": "Espiart’s cousin and the warning conveyed through Plesis. Hautefort suspects Servain because he spent so long in Montpellier. Chastillon’s role is discussed.",
+    "language": "fr",
+    "read_share": 0.833,
+    "state": "read in part",
+    "reading_review": {
+     "grade": "B",
+     "by": "OpenAI Codex, independent reading reviewer",
+     "date": "2026-12-11",
+     "note": "Checked the 18 lines against the unchanged first-hand key, the BnF f. 160r image and the French and revised English as sentences. The first two units convey an inquiry through Espiart’s cousin and suspicion of Servain based on his long Montpellier stay. The last discusses Chastillon and a man’s understanding. It leaves open the force of n' in chastilonn|esoit and the damaged link sebaouir; the revised English accordingly leaves Chastillon’s involvement open. B k Q gives quele directly before autre cause; quelle and the preceding penser remain flagged. The king’s possible title, code 40, the star-shaped sign and the honorifics remain uncertain. The first line of f. 160v gives du personaige when the 3-shaped p under the interline is included. I count 105 of an estimated 126 words unmarked, using the edition’s two-word estimate for the line 14 gap and one each for the unidentified codes. Grade B, read in part, for the cipher block only. This is an AI sentence and source review; it does not certify every cipher sign independently."
+    }
    }
   ],
   "key_file": [
@@ -418,7 +446,7 @@
     "role": "transcription",
     "date": "2026-12-11",
     "source": "f161v/README.md",
-    "note": "With OpenAI Codex, sign transcription and partial reading of f. 161v, recto junction and first-hand evidence for C2 and 15."
+    "note": "With OpenAI Codex, sign transcription and partial reading of f. 161v, recto junction and first-hand evidence for C2 and 15. F. 160r, independent historical and dating comparisons, and evidence for 14."
    }
   ]
  }
