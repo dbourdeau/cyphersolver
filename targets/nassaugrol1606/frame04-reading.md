@@ -224,3 +224,21 @@ The following groups remain open, so the passage does not yet
 establish what was happening there.
 
 [Kramer, 1719, platte Land](https://www.dbnl.org/tekst/kram004nieu01_01/kram004nieu01_01_0018.php)
+
+The preceding clause reads clear *nit allein meine*, then four
+cipher cells at the right margin (x=1908–1948, y=970–993). The
+next line starts with six more cells (x=1306–1367, y=971–993)
+immediately before clear *sondern auch*. Joined, the two groups
+fit *fron-tieren*. The first group can give f-r-o-n and the
+second t-i-e-r-e-n. Several interior dots are faint. The two
+coordinated phrases would thus read “not only my frontier
+districts, but also the whole countryside”. An earlier letter
+from Johann to Wilhelm Ludwig independently uses *frontieren*
+when discussing areas exposed to enemy incursions.
+
+A later eight-cell group just before probable clear *täglich zu*
+may read *invasion*. The third outline needs to be checked for
+the open right side and points of v. The separate sign before
+the group also remains open, so the actor and verb are unresolved.
+
+[Johann to Wilhelm Ludwig, letter MXIX](https://www.dbnl.org/tekst/groe009arch07_01/groe009arch07_01_0132.php)
