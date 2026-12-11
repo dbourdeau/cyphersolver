@@ -2551,3 +2551,47 @@ for text in ("en cinco de março", "a cinco de março", "en cinco días del mes 
              "a cinco días del mes de março", "el quinto de março", "a quinto de março"):
     print(text, distance(pattern, normalize(text.replace(" ", ""))))
 ~~~
+
+### Allowing a different division after the province name
+
+Using only accepted recto words, positions 427–437 on
+the verso give `unossuebios`. The earlier vocabulary
+test imposed a break after *unos*. A search that instead
+allows one, two or three consecutive printed words
+in the corrected regional corpus yields just one
+distinct normalized sequence within two edits,
+*unos pueblos*. It occurs twice in the corpus, both
+times printed *vnos pueblos*. One witness is Gil
+González de Ávila's report of 6 March 1524 about
+Nicaragua. It attests the two-word phrase in a regional
+report. The corpus test covers observed sequences
+and cannot rule out an unattested division. The two
+letter clashes in Castillo's first *pueblos* remain.
+[Gil González, doc. XIV, PDF p. 7](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2014.pdf#page=7)
+
+Replay from this directory with the corrected corpus used
+in [the printed-source comparison](#2026-12-12--checking-the-printed-sources-behind-the-town-vocabulary).
+
+~~~python
+from collections import Counter
+from pathlib import Path
+import re
+
+from capacity_check import distance, normalize, pattern_at, sign_evidence
+from replay import rows
+
+groups = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+recto = [w for w in rows("word_alignment.tsv")
+         if w["from"].startswith("179r") and w["to"].startswith("179r")]
+pattern, _ = pattern_at(groups, sign_evidence(groups, recto), 427, 437)
+text = Path("/tmp/castillo-pueblo-verified-corpus.txt").read_text(encoding="utf-8")
+tokens = [normalize(t) for t in re.findall(r"[^\W\d_]+", text)]
+for width in (1, 2, 3):
+    fits = Counter()
+    for i in range(len(tokens) - width + 1):
+        phrase = tuple(tokens[i:i + width])
+        joined = "".join(phrase)
+        if abs(len(joined) - len(pattern)) <= 2 and distance(pattern, joined) <= 2:
+            fits[phrase] += 1
+    print(width, pattern, fits)
+~~~
