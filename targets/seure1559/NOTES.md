@@ -1,6 +1,6 @@
 # Michel de Seure to Henri II, Lisbon, early 1559 (BnF NAF 6638, nos. 4 and 5): seure1558 key family, not read
 
-Lead 7045 (our TAMIS report, issue #1519). Work of 9 Dec 2026 (Brice Dudout, with AI agents). Status: **not read**.
+Lead 7045 (our TAMIS report, issue #1519). Work of 9 Dec 2026 (Brice Dudout, with AI agents). Status: attempted, open (not read).
 One small block is already deciphered in the volume itself; the long cipher letter no. 5 is transcribed but not read.
 
 ## The manuscript
@@ -37,7 +37,7 @@ One small block is already deciphered in the volume itself; the long cipher lett
 - Vila-Santa's chapter on Seure and Nicot's maritime espionage (Brill/De Gruyter) was not accessible (HTTP 405).
 
 ## The cipher
-Same system as seure1558: the copyist redrew the signs (221 distinct codes in our transcription for Robinson's 118:
+Same system as seure1558: the copyist redrew the signs (221 codes in the working value table, 173 distinct codes and variants in the transcription, for Robinson's 118:
 several original signs are split by his hand, some merged). Nulls 7, 12, 13, 14, 30, 40, 100, M; D vostre, B vous,
 R de, P que, N qui, beta si, mw au; letter-like groups "ma", "pa", "tas", "Res", "ser", "pour".
 
@@ -61,3 +61,23 @@ not run, because a power check on the training pages showed the bar cannot be me
 - A clear copy: St Petersburg, National Library of Russia, ms. 110 (ex-Dupuy 475) may carry the secretary's
   decipherment of no. 5 as it did for no. 4; fr. 15871 (embassy register, Luís de Matos 1952) should be checked.
 - Then one held-out measurement on images 53-55.
+
+## Remaining gaps
+
+- **No. 5, images 47-55 (4,269 signs), unread** — blocker: `workable`. The key family is known (seure1558), but the
+  copyist's redrawn shapes are not yet mapped to Robinson's signs well enough to give sentences; the working table
+  (`key_table_working.tsv`) is fitted, not validated. A clear copy (St Petersburg ms. 110, fr. 15871) would settle it
+  (`needs-physical-access` if neither is online).
+- **Images 53-55 held out** — kept unseen for one measurement with a better table or a clear copy.
+
+## Escalation
+
+- Siblings: seure1558 (fr. 3151 nos. 39-44, read by Angus Robinson) used as the key; overlap test with his
+  decryptions finds only "que don Alvaro". No. 4 of this volume (image 41) used as the crib.
+- Clear pages: image 41 (clear copied after the block, used); images 56-59 are the clear ending of no. 5, not a
+  decipherment. No decipherment of no. 5 in the copy.
+- Known keys: seure1558 (Robinson) applied; no other key of Seure's embassy known.
+- Print: Falgairolle 1897 checked (prints Nicot and the royal minutes, not nos. 4-5); Luís de Matos 1952 and
+  fr. 15871 not checked; Vila-Santa's chapter not accessible.
+- [ ] Key rebuild: copy classes against the f041 crib sign by sign, merging copyist variants (open).
+- [ ] Retry: decode 47-52 again with the rebuilt table, then the one held-out measurement on 53-55 (open).
