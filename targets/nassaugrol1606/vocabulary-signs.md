@@ -134,3 +134,21 @@ lighter internal spots, and its divisions remain
 unclear. Neither sign has a secure reading yet.
 
 [Names key, C 667 frame 42](https://digitalisate-he.arcinsys.de/hhstaw/171/c_667/00042.jpg)
+
+### A regional comparison for the archduke
+
+The States General inventory records Archduke Albert's
+act of 24 December 1605 making Wouw castle neutral on
+condition that its fortifications be removed. A later
+Moers neutrality agreement, dated 24 April 1607 in the
+cited regest of Keussen no. 6291, names Albert and
+plenipotentiaries for Moritz of Orange. Both give a
+regional comparison for the Nassau postscript's pairing
+of Moritz and an archduke in a neutrality question.
+The 1607 agreement concerns Moers, whereas the probable
+form in this letter is *Cleve*. These parallels support
+Albert as a contextual candidate for *ertzhertzog*.
+They do not identify the two adjacent name signs.
+
+[States General inventory, Wouw act](https://nationaalarchief.nl/onderzoeken/archief/1.01.02?page=326)
+· [Moers agreement, entry for 24 April 1607](https://www.mainz-neustadt.de/schmitzsaga/chronik.html)
