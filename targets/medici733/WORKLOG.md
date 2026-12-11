@@ -94,3 +94,5 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 11 Dec 2026 — Followed the seven-sign and five-sign repeats to their flanks on both photographs; checked independent image readings and a shuffled comparison of 36 sign crops. Assigned 20 more positions, including the probable fourth sign at the faded margin. Recorded the remaining doubt at r12.32. Re-ran the recto-to-verso fixed-letter trial and its controls on both coordinate exports. No plaintext recovered.
 
 - 12 December 2026. Tested cross-face repeats against 3,000 randomized face-level circuits preserving directed sign pairs. The observed counts exceed all trials at each tested length. Checked edge preservation independently on 50 trials per face.
+
+- 12 December 2026. Joined the slant and hook on r8.24–25 after comparing both scans. Kept v8.18 open and replayed the coordinate export and repeat control.

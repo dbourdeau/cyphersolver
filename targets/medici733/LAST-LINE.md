@@ -118,3 +118,29 @@ uses randomized edge order, with no assumption of a uniform draw from
 all possible circuits. The transcription was partly revised using
 the repeats themselves. The control does not infer a key or establish
 a particular cipher system.
+
+## A bar counted twice on recto line 8
+
+At r8.24–25 the foreground horizontal continues from the oblique
+crossing near x998 to the angular hook near x1026. The round shape
+at the left and the dots below the hook have darker counterparts
+on the verso. The joined silhouette agrees with r9.29 and r15.22.
+The [review table](last-line-review.tsv) retains r8.25 as the
+position identifier, centres the joined sign at x1012 and omits
+r8.24 from the export. The next sign, r8.26, is a separate dotted
+corner. [741r](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134185)
+· [741v](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134186)
+
+The matching four-sign context at r9.25–28 and v8.14–17 suggests
+checking v8.18 against r9.29. Its initial diagonal crosses a
+horizontal, but two darker perpendicular strokes on the reverse
+obscure the terminal. I leave that family unassigned. Context
+alone does not decide the form.
+
+Run `python inspect_signs.py SCANS crop.png r8.24 r8.25 r8.26
+r9.29 r15.22 v8.18` and `python last_line.py` from this directory.
+The revised export assigns 855 of 1,104 positions to 95 recurring
+families. The observed counts of exact cross-face repeats of
+lengths three through seven stay at 33, 15, 7, 3 and 1. The
+transition-preserving control still reaches none of them in
+3,000 trials, with maxima of 21, 6, 3, 1 and 0.
