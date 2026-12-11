@@ -78,3 +78,25 @@ the subject discussed in the postscript.
 
 [German towns key, frame 47](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=5511806&selectId=5860800)
 · [Münster-Schröer, p. 297](https://duepublico2.uni-due.de/servlets/MCRFileNodeServlet/duepublico_derivate_00078712/M%C3%BCnster-Schroeer_Hexenverfolgung_Kriminalitaet.pdf#page=298)
+
+## Four points after *und*
+
+The mark immediately before *aber als* in the postscript
+(S 995 frame 4 x=1732–1743, y=1527–1538) appears as a
+rectangle of four points. The corresponding pattern in
+C 667 frame 55 (x≈598–613, y≈948–969) is labelled *du*.
+The nearby entries for *das* and *ich* instead use three
+points and five in quincunx, respectively. The comparison
+establishes the key's reading for the shape. In the
+postscript the mark falls after *und* and just before a
+new clause in the third person. The syntax does not yet
+support inserting *du*. It may be a written abbreviation
+or separator with similar geometry.
+
+The line after *aber als Feindt* begins with four more
+marks at frame 4 x=1249–1281, y=1526–1543 (also visible
+in frame 3). The second has a short upright centered
+over a basal stroke that extends on both sides. The
+candidate *thut* would require an open-left h as its
+second cell. The visible stroke configuration weakens
+that reading, so the postscript's action remains open.
