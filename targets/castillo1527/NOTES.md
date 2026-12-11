@@ -5261,3 +5261,26 @@ for start in positions:
     print(start, signs[start - 1:start + 2], pattern_at(signs, evidence, start, start + 2),
           pattern_at(signs, evidence, start - 8, start + 9)[0])
 ~~~
+
+### Native-plate check of the capacity's initial double stem
+
+The native bitonal plates give a direct comparison between
+the capacity's first sign, r.11.6, and the initial sign of
+the verso *que* at v.5.4. Both have a rightward headstroke
+and two nearly parallel strokes descending to its left.
+The ink-free gap remains visible between the two strokes
+in both crops. In the recto example a thin sweep proceeds
+to the lower right, beside the following sign. The verso
+example shows the shared construction without that
+adjacent stroke. The two stems are heavier in the earlier
+recto *que* at r.7.10. The native comparison supports
+retaining a shared sign label in the capacity and the
+three conjunctions. The **q** value still rests on the
+conjunction readings.
+
+Extract PDF pp. 33–34 with `pdfimages`, rotate the native
+bitmaps 90° counterclockwise, and take the recto boxes
+(533, 900, 579, 954) and (710, 746, 771, 803) for r.11.6
+and r.7.10, and the verso box (396, 426, 440, 474) for
+v.5.4. Enlarge with nearest-neighbor resampling.
+[Mena García, printed pp. 251–252, PDF pp. 33–34](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
