@@ -258,7 +258,16 @@ when discussing areas exposed to enemy incursions.
 
 After *platte landt*, frame 4 x=1710–1860, y=989–1005
 shows three alphabetic cells, a left-pointing heart, and eight more alphabetic cells. The
-three-cell group fits *des*. The eight-cell group gives
+three-cell group fits *des*. In the wider native crop
+(x=1705–1880, y=976–1013), the first cell has two
+uprights and a top bar, and the second is a closed
+box. The last cell is a lower-right corner with a
+small isolated mark above it. The mark sits above
+the top of the upright, so its association with the
+cell is uncertain. The bare arch and one-point
+corner would give d and s, respectively. A visible
+gap and the larger left-pointing heart separate
+this group from *invasion*. The eight-cell group gives
 `i{dnx}{blv}{akt}{is}i{eoy}{dnx}`, consistent with
 *invasion*. The third cell has top and bottom strokes
 extending right from its left upright, with the right side
