@@ -616,3 +616,42 @@ confirmation about the February letter. No wording
 from either Lucca extract is available in the inventory.
 [Buonvisi's drafts, PDF p. 68](https://archiviodistatoinlucca.cultura.gov.it/fileadmin/risorse/allegati/biblioteca/Archivi_gentilizi_V/04-Archivio_Buonvisi.pdf#page=68)
 · [Mellini citation, PDF p. 74](https://iris.uniroma1.it/retrieve/e383532c-6e4b-15e8-e053-a505fe0a3de9/Tesi_dottorato_Onori.pdf#page=74)
+
+## Checking the catalogue year against court correspondence
+
+The cipher ends *Praga 14 de Abril* without a year.
+Eleonora Magdalena's dated letters to Philipp Wilhelm
+place her in Vienna on **13 and 20 April 1679**,
+in Prague on **6 and 27 April 1680**, and in Stein
+an der Donau on **10 April 1681** and Vienna on
+**17 April 1681**. In the Prague letter of 27 April
+she reports what the emperor allowed during an
+audience, giving evidence for his presence around
+the same period. The Buonvisi inventory independently
+places Leopold's answer to the English memorial in
+Prague on **11 April 1680**.
+
+These datelines support the BNE year within the
+three-year comparison. They are corroboration of the
+court's location. They give no direct date for the
+cipher manuscript beyond the day and month on the
+leaf and no identification of the February letter.
+[13 April 1679](https://kaiserin-eleonora.oeaw.ac.at/kasten_blau_45_8_0196.html)
+· [20 April 1679](https://kaiserin-eleonora.oeaw.ac.at/kasten_blau_45_8_0199.html)
+· [6 April 1680](https://kaiserin-eleonora.oeaw.ac.at/kasten_blau_45_8_0299.html)
+· [27 April 1680](https://kaiserin-eleonora.oeaw.ac.at/kasten_blau_45_8_0302.html)
+· [10 April 1681](https://kaiserin-eleonora.oeaw.ac.at/kasten_blau_45_8_0401.html)
+· [17 April 1681](https://kaiserin-eleonora.oeaw.ac.at/kasten_blau_45_8_0405.html)
+· [Lucca inventory, ms. 49, no. 10](https://archiviodistatoinlucca.cultura.gov.it/fileadmin/risorse/allegati/biblioteca/Archivi_gentilizi_V/04-Archivio_Buonvisi.pdf#page=112)
+
+The 27 April letter also records a Prague rumor that
+Eleonora's brother would govern the Spanish Netherlands,
+subject to conditions. The writer herself makes that
+report conditional. It shows what was being discussed
+at the court later that month, without tying the topic
+to the Spanish cipher. The edition documents a separate
+family cipher used by Eleonora and her brother from
+1695. That published alphabet provides no assignments
+for Leopold's 1680 groups.
+[27 April letter, lines 25–30](https://kaiserin-eleonora.oeaw.ac.at/kasten_blau_45_8_0302.html)
+· [Edition's cipher description](https://kaiserin-eleonora.oeaw.ac.at/chiffre.html)
