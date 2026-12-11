@@ -3140,3 +3140,40 @@ groups = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].
 words = [w for w in rows("word_alignment.tsv") if int(w["first"]) != 13]
 print(groups[12:16], pattern_at(groups, sign_evidence(groups, words), 14, 14))
 ~~~
+
+### The vessel consonant at native recto resolution
+
+In the upright native image from Mena García's PDF,
+compare x345–540, y892–950 for r.11.2 with
+x685–876, y791–832 for r.8.12 and x710–910,
+y829–871 for r.9.12. In each the sign has a
+closed lower-left loop rising toward two closely
+spaced upright strokes on the right, interrupted
+by a horizontal. In the first control the lower
+loop descends farther. In the second it is rounder.
+The disputed sign in the vessel noun is within that
+visible range of variation, and the bitonal extraction
+shows no separate stroke supporting a split from
+the existing `oHash` class.
+
+Holding out the whole proposed *un barco de* phrase
+leaves nine accepted **e** values for `oHash`. The
+accepted **c** values elsewhere are spread over
+`6` (five), `loopSlash` (four) and `closedEight`
+(one). These counts quantify support for literal
+*bareo*. The contextual *barco* still requires a
+local substitution even though the cipher already
+has multiple signs for **c**.
+[Mena García, printed p. 251, PDF p. 33](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
+
+~~~python
+from capacity_check import sign_evidence
+from replay import rows
+
+groups = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+words = [w for w in rows("word_alignment.tsv")
+         if int(w["last"]) < 177 or int(w["first"]) > 185]
+evidence = sign_evidence(groups, words)
+print(evidence[groups[181]])
+print([(sign, counts["c"]) for sign, counts in evidence.items() if counts["c"]])
+~~~

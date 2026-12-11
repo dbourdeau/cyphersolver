@@ -118,3 +118,4 @@
 - 2026-12-12 — Checked Aram’s quotation of the 20 July declaration and located the separate 27 July testimony in Patronato 180, ramo 22, ff. 371–373. No running plaintext of the cipher was recovered.
 - 2026-12-12 — Checked the native PDF recto for the freight blot and capacity 3. The blot retains an enclosed opening, while the capacity’s detached dot is visible apart from the 3 and the following double stem.
 - 2026-12-12 — Confirmed a detached dot to the right of the 3 inside para in the native recto. Other accepted words still supply a at that sign when para is withheld.
+- 2026-12-12 — Compared the disputed vessel consonant with two clear oHash forms at native PDF resolution. Nine accepted e witnesses remain outside the vessel phrase, and the three accepted c families use other signs.
