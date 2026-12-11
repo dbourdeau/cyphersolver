@@ -7966,3 +7966,46 @@ for corpus in ("Golden Age", "regional"):
         print(corpus, context, rank[0], rank.index("g") + 1)
 PY
 ~~~
+
+### Joint scoring of the tall sign in the two words
+
+The tall sign at 40 and 423 has the same provisional
+label. Sum the two local language scores for each
+possible shared value. Test both proposed initials
+of the arrival verb and both treatments of the
+literal **e** in the province name. Score the
+province name with and without the following **a**.
+
+The regional model ranks **g** first in all eight
+combinations. The Golden Age model ranks it first
+in seven. Its exception uses `ale_amos` and
+`nicara_ua` without the following **a**. In that
+case **s** leads **g** by 0.106 log-score units.
+Using the literal frames `ale_amos` and
+`nieara_ua`, **g** leads its closest rival by
+4.989 and 7.353 in the two models. This comparison
+supports a single provisional **g** across the
+two sites and leaves the independent initial and
+**e/c** conflicts open.
+
+~~~sh
+python - "$sample/corrected.txt" <<'PY'
+import sys
+from pathlib import Path
+
+from freight_check import lm, rank_gap
+
+regional = lm.norm(Path(sys.argv[1]).read_text(encoding="utf-8"), "early", False)
+for corpus in ("Golden Age", "regional"):
+    models = {n: (lm.load("es-golden-age-nospace", order=n) if corpus == "Golden Age"
+                  else lm.DenseLM.build(regional, n, lm.alphabet("early", False)))
+              for n in range(1, 6)}
+    for arrival in ("ale_amos", "lle_amos"):
+        _, first = rank_gap(arrival, models)
+        for province in ("nieara_ua", "nicara_ua", "nieara_uaa", "nicara_uaa"):
+            _, second = rank_gap(province, models)
+            scores = {c: first[c] + second[c] for c in first}
+            a, b = sorted(scores, key=scores.get, reverse=True)[:2]
+            print(corpus, arrival, province, a, b, round(scores[a] - scores[b], 3))
+PY
+~~~

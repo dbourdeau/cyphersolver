@@ -270,3 +270,5 @@
 - 2026-12-12 — Predicted the fourth arrival-verb letter with the entire opening withheld. Both faces give ale?amos, and g ranks first or second depending on model and treatment of the initial.
 
 - 2026-12-12 — Scored the tall sign in the province name after excluding the arrival verb and full town clause. Both models rank g first under the literal e spelling.
+
+- 2026-12-12 — Scored the two tall signs jointly under competing verb initials and province spellings. A shared g ranks first in 15 of 16 model/context combinations.
