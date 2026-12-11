@@ -1,36 +1,8 @@
 {
  "schema_version": 1,
  "target": "figaro1887polyphone",
- "title": "Four personal notices in Le Figaro, August–September 1887",
+ "title": "Two personal notices in Le Figaro, August–September 1887",
  "documents": [
-  {
-   "id": "5952",
-   "shelfmark": "Le Figaro, Paris, 1887-08-14, classified notices, Müller crop 18870814.jpg",
-   "year": 1887,
-   "date": "1887-08-14",
-   "country": "France",
-   "language": "French",
-   "cleartext_in_document": "none",
-   "plaintext": {
-    "location": [
-     "none"
-    ],
-    "source": "No parallel plaintext located for the claimed passage."
-   },
-   "length": {
-    "tokens": 33,
-    "distinct": 9,
-    "unit": "symbols",
-    "measured": true,
-    "file": "notices/5952/transcription.txt"
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/1887/18870814.jpg",
-    "notes": "BnF Gallica, crop by Didier Müller. The double brackets mark cipher spans. Line wraps are joined."
-   },
-   "read": "read in part"
-  },
   {
    "id": "5953",
    "shelfmark": "Le Figaro, Paris, 1887-08-21, classified notices, Müller crop 18870821.jpg",
@@ -86,34 +58,6 @@
     "notes": "BnF Gallica, crop by Didier Müller. The double brackets mark cipher spans. Line wraps are joined."
    },
    "read": "read"
-  },
-  {
-   "id": "5956",
-   "shelfmark": "Le Figaro, Paris, 1887-09-20, classified notices, Müller crop 18870920.jpg",
-   "year": 1887,
-   "date": "1887-09-20",
-   "country": "France",
-   "language": "French",
-   "cleartext_in_document": "none",
-   "plaintext": {
-    "location": [
-     "none"
-    ],
-    "source": "No parallel plaintext located for the claimed passage."
-   },
-   "length": {
-    "tokens": 39,
-    "distinct": 8,
-    "unit": "symbols",
-    "measured": true,
-    "file": "notices/5956/transcription.txt"
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/1887/18870920.jpg",
-    "notes": "BnF Gallica, crop by Didier Müller. The double brackets mark cipher spans. Line wraps are joined."
-   },
-   "read": "read in part"
   }
  ],
  "system": {
@@ -123,7 +67,7 @@
   ],
   "summary": "Read each group backwards with the published polyphonic digit table. Each digit admits several letters. Context selects the wording.",
   "symbol_kind": "digits and letters",
-  "distinct_symbols": 12,
+  "distinct_symbols": 11,
   "diacritics": {
    "used": false
   },
@@ -182,7 +126,7 @@
     "statistical test",
     "language-model scoring"
    ],
-   "what": "Statistical validation (docs/_validate.py): 121 tokens, 11 types, fr-modern order 4: reading -2.819 per letter; polyphonic: 20% of read tokens differ from their type's commonest value. Verdict: not applicable.",
+   "what": "Statistical validation (docs/_validate.py): 70 tokens, 11 types, fr-modern order 4: reading -2.936 per letter; Verdict: too short.",
    "result": "partial"
   }
  ],
@@ -191,25 +135,19 @@
    "date": "2026-12-11",
    "model": "fr-modern",
    "file": "validation.tsv",
-   "tokens": 121,
+   "tokens": 70,
    "types": 11,
-   "tokens_per_type": 11.0,
-   "score": -2.819,
+   "tokens_per_type": 6.36,
+   "score": -2.936,
    "nulls": {},
-   "verdict": "not applicable",
-   "notes": "polyphonic: 20% of read tokens differ from their type's commonest value"
+   "verdict": "too short",
+   "notes": "claimed per-occurrence score -1.95; polyphony 0.171; 5 unread tokens left out; annealer on the real text from random keys reached n/a"
   },
   "class": "read in part",
   "key": "not applicable",
   "method": "read after matching with key from external sources",
   "method_basis": "Read each group backwards with the published polyphonic digit table. Each digit admits several letters. Context selects the wording.",
   "parts": [
-   {
-    "label": "5952 · Unheaded",
-    "method": "read after matching with key from external sources",
-    "extent": "partial",
-    "basis": "Published reversed polyphonic system. Lettres would give 2631169. The crop has 2631159. The last group admits several readings and also ends 5953."
-   },
    {
     "label": "5953 · Unheaded",
     "method": "read after matching with key from external sources",
@@ -221,12 +159,6 @@
     "method": "read after matching with key from external sources",
     "extent": "complete",
     "basis": "Published reversed polyphonic system. The printed ! takes U in meurs. Every proposed word re-encodes with that convention. Several letters share each digit."
-   },
-   {
-    "label": "5956 · Unheaded",
-    "method": "read after matching with key from external sources",
-    "extent": "partial",
-    "basis": "Published reversed polyphonic system. Ma Mimille fits the two omitted groups, but the form of address is unresolved. The short pronouns also admit alternatives."
    }
   ],
   "contribution": [
@@ -237,10 +169,10 @@
    "key confirms",
    "independent verification"
   ],
-  "fraction_read": 0.823129,
+  "fraction_read": 0.933333,
   "fraction_read_method": "measured",
   "fraction_read_unit": "tokens",
-  "fraction_read_source": "121 of 147 cipher signs lie in interpreted passages. Clear print is excluded.",
+  "fraction_read_source": "70 of 75 cipher signs lie in interpreted passages. Clear print is excluded.",
   "key_file": "key.tsv",
   "key_evidence": "The key and sign-by-sign decryption record the printed evidence. Read each group backwards with the published polyphonic digit table. Each digit admits several letters. Context selects the wording.",
   "provenance": "contributed",
@@ -260,7 +192,7 @@
     "who": "noah-ohrner",
     "role": "key or decipherment used",
     "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/casseurs.php",
-    "note": "Credited reader of the September 27, 1887 precedent for the reversed polyphonic system used in four earlier notices."
+    "note": "Read the related 27 September 1887 notice using the same system, as credited by Didier Müller."
    },
    {
     "who": "daniel-navarro-leiva",
@@ -270,26 +202,6 @@
    }
   ],
   "texts": [
-   {
-    "doc": "5952",
-    "label": "5952 · 1887-08-14 · Unheaded",
-    "state": "read in part",
-    "language": "fr",
-    "transcription": "notices/5952/transcription.txt",
-    "decryption": "notices/5952/decryption.tsv",
-    "reading": "notices/5952/reading.txt",
-    "translation": "notices/5952/english.txt",
-    "summary": "Thanks the recipient and declares a love stronger than ever.",
-    "note": "Published reversed polyphonic system. Lettres would give 2631169. The crop has 2631159. The last group admits several readings and also ends 5953.",
-    "reading_review": {
-     "grade": "B",
-     "by": "Codex (French and English edition review)",
-     "date": "2026-12-11",
-     "reader_kind": "model",
-     "independent": false,
-     "note": "Published reversed polyphonic system. Lettres would give 2631169. The crop has 2631159. The last group admits several readings and also ends 5953."
-    }
-   },
    {
     "doc": "5953",
     "label": "5953 · 1887-08-21 · Unheaded",
@@ -329,31 +241,11 @@
      "independent": false,
      "note": "Published reversed polyphonic system. The printed ! takes U in meurs. Every proposed word re-encodes with that convention. Several letters share each digit."
     }
-   },
-   {
-    "doc": "5956",
-    "label": "5956 · 1887-09-20 · Unheaded",
-    "state": "read in part",
-    "language": "fr",
-    "transcription": "notices/5956/transcription.txt",
-    "decryption": "notices/5956/decryption.tsv",
-    "reading": "notices/5956/reading.txt",
-    "translation": "notices/5956/english.txt",
-    "summary": "Declares love and desire and asks the recipient to come.",
-    "note": "Published reversed polyphonic system. Ma Mimille fits the two omitted groups, but the form of address is unresolved. The short pronouns also admit alternatives.",
-    "reading_review": {
-     "grade": "B",
-     "by": "Codex (French and English edition review)",
-     "date": "2026-12-11",
-     "reader_kind": "model",
-     "independent": false,
-     "note": "Published reversed polyphonic system. Ma Mimille fits the two omitted groups, but the form of address is unresolved. The short pronouns also admit alternatives."
-    }
    }
   ],
   "gaps": [
    {
-    "item": "August signatures, the second group in 5952 and the term of address in 5956.",
+    "item": "The final group in the 21 August notice may be a signature. Its reading is unknown.",
     "blocker": "too-short"
    }
   ]

@@ -1,4 +1,4 @@
-"""Replay the marked ciphertext in the eleven Le Figaro facsimile transcriptions."""
+"""Replay the marked ciphertext in the four Le Figaro facsimile transcriptions."""
 import argparse
 import csv
 import re
@@ -8,8 +8,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 TARGETS = (
-    "figaro1876", "figaro1876opq", "figaro1880ga", "figaro1881jeannette",
-    "figaro1882linette", "figaro1887polyphone",
+    "figaro1881jeannette", "figaro1882linette", "figaro1887polyphone",
 )
 
 
@@ -19,20 +18,7 @@ def tsv(folder, name):
 
 
 def signs(system, span):
-    if system == "420":
-        digits = span.replace(" ", "")
-        tokens = re.findall(r"[1-9]0?", digits)
-        if "".join(tokens) != digits:
-            raise ValueError(f"Unparsed 420 digits in {span}")
-        return tokens
-    if system == "GA":
-        compact = span.replace(" ", "")
-        # A printed Roman number is a token; the Arabic digits in 45, 39 and 53 are separate.
-        tokens = [token for part in span.split() for token in re.findall(r"[IVX]+|10|[1-9]", part)]
-        if "".join(tokens) != compact:
-            raise ValueError(f"Unparsed G. A. numeral in {span}")
-        return tokens
-    if system in ("777", "Linette"):
+    if system == "Linette":
         return span.replace(" ", "").split(".")
     if system in ("Jeannette", "Polyphone"):
         return list(span.lower()[::-1])
@@ -90,8 +76,6 @@ def replay(target, write=False):
 
 
 def structural_checks():
-    roman = "I II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI".split()
-    ga = dict(zip([str(n) for n in range(1, 11)] + roman, ascii_lowercase, strict=True))
     consonants = [letter for letter in ascii_lowercase if letter not in "aeiou"]
     linette = list("aeiou")
     for start in range(0, len(consonants), 3):
@@ -100,25 +84,12 @@ def structural_checks():
     for a, b in ("ad", "el", "ij", "oq", "uv"):
         jeannette[a], jeannette[b] = b, a
     for folder, expected in [
-        ("figaro1880ga", ga),
         ("figaro1882linette", {str(i): c for i, c in enumerate(linette, 1)}),
         ("figaro1881jeannette", jeannette),
     ]:
         key = {r["token"].split("/")[1]: r["value"] for r in tsv(HERE.parent / folder, "key.tsv")}
         if key != expected:
             raise ValueError(f"{folder}: stored values differ from the stated alphabet rule")
-
-    poly = HERE.parent / "figaro1887polyphone"
-    encode = {letter: r["token"].split("/")[1]
-              for r in tsv(poly, "key.tsv") if r["basis"] == "published table"
-              for letter in r["value"].split("/")}
-    for notice, index, proposal, differences in [
-        ("5952", 1, "lettres", 1), ("5956", 5, "ma", 0), ("5956", 6, "mimille", 0)
-    ]:
-        raw = tsv(poly, f"notices/{notice}/decryption.tsv")[index]["printed_span"]
-        encoded = "".join(encode[c] for c in reversed(proposal))
-        if sum(a != b for a, b in zip(raw, encoded, strict=True)) != differences:
-            raise ValueError(f"{notice}: check the annotation on {proposal}")
 
 
 def pooled_pairs():
@@ -141,7 +112,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     modes = parser.add_mutually_exclusive_group()
     modes.add_argument("--write", action="store_true", help="regenerate decryption and validation files")
-    modes.add_argument("--pooled", action="store_true", help="print the six-system diagnostic input")
+    modes.add_argument("--pooled", action="store_true", help="print the three-system diagnostic input")
     args = parser.parse_args()
     for name in TARGETS:
         for notice, counts in replay(HERE.parent / name, args.write).items():
