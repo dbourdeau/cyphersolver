@@ -9485,3 +9485,29 @@ to reproduce the family counts, and crop
 (763, 899)–(826, 954) on the upright native recto
 for r.5 and the two disputed forms.
 [Mena García, printed p. 251, PDF p. 33](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
+
+### Could the second capacity sign be an e?
+
+The twenty alternative needs **e** at position 187
+when the first sign is left unvalued. The same
+manuscript line offers three nearby **e** controls.
+Position 185 is the angular `kinkTwo` at the end
+of *de*. Position 192 has the paired cross-strokes of
+`ff`. Position 196 is the four-stroke `hash` in
+the proposed unit. Elsewhere in accepted words these
+families give **e** six, 21 and 21 times, respectively.
+
+Position 187 instead has a small enclosed upper loop
+and a short rightward foot. Within this line it is
+distinct from all three **e** controls. The older
+comparison likewise found it distinct from the
+ordinary **u** controls. The image supports leaving
+its own family unresolved. The independent **q**
+from *que* remains the positive evidence that
+separates fifteen from twenty.
+
+Use (348, 899)–(828, 951) on the 1100 × 1700
+upright native recto. For the counts, build
+`sign_evidence` from the full word alignment and
+look up the families at 185, 192 and 196.
+[Mena García, printed p. 251, PDF p. 33](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
