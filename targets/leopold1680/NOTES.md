@@ -992,3 +992,45 @@ for i in range(1, len(values) - 2):
     if values[i:i + 2] == [39, 59]:
         print("39 59", rows[i][:2], rows[i + 1][:2])
 ~~~
+
+### One local omission at a time
+
+Test a local omission at each of the **245** certain
+positions, leaving every other occurrence of that numeral
+in place. Join written lines and keep doubtful groups as
+barriers. Only one omission creates a new exact repeat of
+four or five groups: **52 at L18:4**. No omission gives a
+new six-group repeat.
+
+At length three, only four positions create a new repeat.
+In addition to the L18 case, omitting **36** at L2:4
+creates a second `52 62 39`, omitting **10** at L6:13
+creates a second `123 50 104`, and omitting **14** at
+L19:10 creates a second `111 103 39`. The result isolates
+the L18 alignment even when each proposed omission is
+local. It supplies no confirmation that **52** is a
+general null.
+
+~~~python
+from collections import Counter
+from check_candidates import read_groups
+
+rows = read_groups()
+
+def repeated(stream, size):
+    counts = Counter(
+        tuple(r[2] for r in span)
+        for start in range(len(stream) - size + 1)
+        for span in [stream[start:start + size]]
+        if all(not r[3] for r in span)
+    )
+    return {group for group, count in counts.items() if count > 1}
+
+for size in (3, 4, 5, 6):
+    baseline = repeated(rows, size)
+    for i, row in enumerate(rows):
+        if not row[3]:
+            new = repeated(rows[:i] + rows[i + 1:], size) - baseline
+            if new:
+                print(size, row[:3], sorted(new))
+~~~
