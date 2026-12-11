@@ -580,7 +580,7 @@
   "fraction_read_method": "measured",
   "fraction_read_unit": "tokens",
   "fraction_read_source": "268 of 268 code groups have a meaning from a period decipherment or clear copy; 237 of them were checked against the codebook page (235 agree; the 2 others: QUIETLY not found in the OCR, SOMETIME filed under TIME), 34 by eye on the entry.",
-  "provenance": "project",
+  "provenance": "contributed",
   "credits": [
    {
     "who": "contemporary",
@@ -602,8 +602,20 @@
    },
    {
     "who": "ajbeling",
-    "role": "new cipher with solution",
-    "note": "telegrams found on NARA microfilm, transcribed, Madrid rule tested and read with the codebook, with AI agents",
+    "role": "new cipher",
+    "note": "telegrams found on NARA microfilm (already deciphered by the Department's clerks in 1896-98), with AI agents",
+    "date": "2026-12-11"
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "note": "the 13 telegrams' code groups transcribed from the NARA frames, two AI readers",
+    "date": "2026-12-11"
+   },
+   {
+    "who": "ajbeling",
+    "role": "verification",
+    "note": "Madrid digit-rearrangement rule tested; codebook pages checked (235 of 237 agree); with AI agents",
     "date": "2026-12-11"
    }
   ],
@@ -620,7 +632,13 @@
     "read_share": 1.0,
     "cipher_words": 6,
     "holes": 0,
-    "summary": "Asks that the minister at Madrid be told by cable to ask once more for suspension of the customs proceedings (Hidalgo levy)."
+    "summary": "Asks that the minister at Madrid be told by cable to ask once more for suspension of the customs proceedings (Hidalgo levy).",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #1930 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-11",
+     "note": "Sentences are the clerks' interlinear glosses, checked against the codebook pages (235 of 237 agree); the reading is the clerk's gloss, so this grades the transcription/gloss alignment, not a cryptanalytic reading."
+    }
    },
    {
     "doc": "lee_1898-01-24",
@@ -633,7 +651,13 @@
     "read_share": 1.0,
     "cipher_words": 50,
     "holes": 0,
-    "summary": "An insurgent figure surrendered with twenty armed men; the Governor-General left for the east; one German warship in port, two expected."
+    "summary": "An insurgent figure surrendered with twenty armed men; the Governor-General left for the east; one German warship in port, two expected.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #1930 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-11",
+     "note": "Sentences are the clerks' interlinear glosses, checked against the codebook pages (235 of 237 agree); the reading is the clerk's gloss, so this grades the transcription/gloss alignment, not a cryptanalytic reading."
+    }
    },
    {
     "doc": "lee_1898-01-25a",
@@ -646,7 +670,13 @@
     "read_share": 1.0,
     "cipher_words": 35,
     "holes": 0,
-    "summary": "Spanish authorities profess to think the United States has an ulterior purpose in sending the ship (the Maine) and ask for delay until Madrid instructs."
+    "summary": "Spanish authorities profess to think the United States has an ulterior purpose in sending the ship (the Maine) and ask for delay until Madrid instructs.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #1930 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-11",
+     "note": "Sentences match the text printed in FRUS 1898 (nos. 991, 992, 1003) and the sender's clear copy; the reading is the clerk's gloss, so this grades the transcription/gloss alignment, not a cryptanalytic reading."
+    }
    },
    {
     "doc": "lee_1898-01-25b",
@@ -659,7 +689,13 @@
     "read_share": 1.0,
     "cipher_words": 9,
     "holes": 0,
-    "summary": "The ship (the Maine) arrived quietly at eleven; no demonstration so far."
+    "summary": "The ship (the Maine) arrived quietly at eleven; no demonstration so far.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #1930 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-11",
+     "note": "Sentences match the text printed in FRUS 1898 (nos. 991, 992, 1003) and the sender's clear copy; the reading is the clerk's gloss, so this grades the transcription/gloss alignment, not a cryptanalytic reading."
+    }
    },
    {
     "doc": "woodford_1898-01-27",
@@ -672,7 +708,13 @@
     "read_share": 1.0,
     "cipher_words": 16,
     "holes": 0,
-    "summary": "Spain appreciates the friendly character of the Maine visit and will return the courtesy by sending ships to United States ports."
+    "summary": "Spain appreciates the friendly character of the Maine visit and will return the courtesy by sending ships to United States ports.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #1930 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-11",
+     "note": "Sentences match the text printed in FRUS 1898 (nos. 991, 992, 1003) and the sender's clear copy; the reading is the clerk's gloss, so this grades the transcription/gloss alignment, not a cryptanalytic reading."
+    }
    },
    {
     "doc": "lee_1898-02-10",
@@ -685,7 +727,13 @@
     "read_share": 1.0,
     "cipher_words": 32,
     "holes": 0,
-    "summary": "Blanco returned without success; Spaniards unfriendly; three combats in a week, insurgents victorious in each."
+    "summary": "Blanco returned without success; Spaniards unfriendly; three combats in a week, insurgents victorious in each.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #1930 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-11",
+     "note": "Sentences are the clerks' interlinear glosses, checked against the codebook pages (235 of 237 agree); the reading is the clerk's gloss, so this grades the transcription/gloss alignment, not a cryptanalytic reading."
+    }
    },
    {
     "doc": "dent_1898-04-04",
@@ -698,7 +746,13 @@
     "read_share": 1.0,
     "cipher_words": 38,
     "holes": 0,
-    "summary": "Jamaica coal: the governor is disposed to let both nations coal unless London forbids; suggests buying an option on coal before hostilities."
+    "summary": "Jamaica coal: the governor is disposed to let both nations coal unless London forbids; suggests buying an option on coal before hostilities.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #1930 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-11",
+     "note": "Sentences are the clerks' interlinear glosses, checked against the codebook pages (235 of 237 agree); the reading is the clerk's gloss, so this grades the transcription/gloss alignment, not a cryptanalytic reading."
+    }
    },
    {
     "doc": "lee_1898-04-08a",
@@ -711,7 +765,13 @@
     "read_share": 1.0,
     "cipher_words": 4,
     "holes": 0,
-    "summary": "No necessity for the trip of the Adula."
+    "summary": "No necessity for the trip of the Adula.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #1930 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-11",
+     "note": "Sentences are the clerks' interlinear glosses, checked against the codebook pages (235 of 237 agree); the reading is the clerk's gloss, so this grades the transcription/gloss alignment, not a cryptanalytic reading."
+    }
    },
    {
     "doc": "lee_1898-04-08b",
@@ -724,7 +784,13 @@
     "read_share": 1.0,
     "cipher_words": 5,
     "holes": 0,
-    "summary": "Submarine defences at Manzanillo and Santiago complete."
+    "summary": "Submarine defences at Manzanillo and Santiago complete.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #1930 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-11",
+     "note": "Sentences are the clerks' interlinear glosses, checked against the codebook pages (235 of 237 agree); the reading is the clerk's gloss, so this grades the transcription/gloss alignment, not a cryptanalytic reading."
+    }
    },
    {
     "doc": "dent_1898-04-20",
@@ -737,7 +803,13 @@
     "read_share": 1.0,
     "cipher_words": 30,
     "holes": 0,
-    "summary": "The cable to St Thomas was not taken out at Ponce, only joined in a house there; it is worked direct Kingston-St Croix; censorship at San Juan on the other cable."
+    "summary": "The cable to St Thomas was not taken out at Ponce, only joined in a house there; it is worked direct Kingston-St Croix; censorship at San Juan on the other cable.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #1930 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-11",
+     "note": "Sentences are the clerks' interlinear glosses, checked against the codebook pages (235 of 237 agree); the reading is the clerk's gloss, so this grades the transcription/gloss alignment, not a cryptanalytic reading."
+    }
    },
    {
     "doc": "dent_1898-04-21",
@@ -750,7 +822,13 @@
     "read_share": 1.0,
     "cipher_words": 19,
     "holes": 0,
-    "summary": "Arranged to put Rowan into Cuba by cable boat if the War Department approves; asks for military maps of Cuba."
+    "summary": "Arranged to put Rowan into Cuba by cable boat if the War Department approves; asks for military maps of Cuba.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #1930 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-11",
+     "note": "Sentences are the clerks' interlinear glosses, checked against the codebook pages (235 of 237 agree); the reading is the clerk's gloss, so this grades the transcription/gloss alignment, not a cryptanalytic reading."
+    }
    },
    {
     "doc": "hanna_1898-04-21",
@@ -763,7 +841,13 @@
     "read_share": 1.0,
     "cipher_words": 16,
     "holes": 0,
-    "summary": "Asks seventy-five dollars a month to employ the British consular clerk to protect American interests in Puerto Rico."
+    "summary": "Asks seventy-five dollars a month to employ the British consular clerk to protect American interests in Puerto Rico.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #1930 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-11",
+     "note": "Sentences are the clerks' interlinear glosses, checked against the codebook pages (235 of 237 agree); the reading is the clerk's gloss, so this grades the transcription/gloss alignment, not a cryptanalytic reading."
+    }
    },
    {
     "doc": "dent_1898-04-24",
@@ -776,7 +860,13 @@
     "read_share": 1.0,
     "cipher_words": 8,
     "holes": 0,
-    "summary": "The coal provision of the neutrality proclamation is evasive, contrary to the Colonial Secretary's statement."
+    "summary": "The coal provision of the neutrality proclamation is evasive, contrary to the Colonial Secretary's statement.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #1930 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-11",
+     "note": "Sentences are the clerks' interlinear glosses, checked against the codebook pages (235 of 237 agree); the reading is the clerk's gloss, so this grades the transcription/gloss alignment, not a cryptanalytic reading."
+    }
    }
   ],
   "key_file": "key.md"
