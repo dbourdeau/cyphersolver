@@ -321,7 +321,15 @@ y=1532–1547) fit the candidate *neutraliteit*
 top-left corners with short marks to the right. Their
 points are too weak to count, and the ninth could be
 mistaken for the neighboring ∩ family in a lower-resolution
-crop. The twelfth is a clearer top-left corner. The
+crop. In frame 3 (x=1339–1472, y=1508–1539) the
+ninth sign still has a short dark projection on the
+right. The twelfth is a clearer top-left corner, with
+its right projection shorter than the left upright.
+The lower grid admits literal `nevtraliteit` with
+the current copy, using v for u. If the ninth mark
+is ∩, its values d, n and x exclude t at that
+position. That outline matters independently of
+the uncertain point counts. The
 following clear connective looks like *da und wan* (“if
 and when”). This provides a possible topic for the
 archduke clause while its full syntax remains unresolved.
