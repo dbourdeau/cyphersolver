@@ -613,3 +613,12 @@ next line. *Brüderlich* and *vertraw-* supply the
 sense “to whom I entrust all this as a brother”.
 The ending of the verb and the spelling of the
 relative pronoun are tentative.
+
+The farewell then appears to address *euch und ewren*
+and invokes *des Almechtigen*. Compare frame 4
+x=1458–1926, y=1303–1337 with the beginning of the
+next line, x=1300–1474, y=1320–1353. The last word
+before *Datum* has the outline of *empfehlendt*.
+This supports “I commend you and yours to the Almighty”.
+The words following *Almechtigen* include overlapping
+strokes and remain partly unread.

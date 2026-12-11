@@ -25,6 +25,7 @@ the administration of all other affairs as before […]
 to take on without my prior knowledge], [you] can inform me, so that I may decide
 and write Your Dilections my [probable opinion] […]
 [to whom I entrust all this as a brother] […]
+[I commend you and yours to the Almighty] […]
 
 Dated [unread K] at Grol, 30 October 1606.
 Wilhelm Ludwig, Count of Nassau.
