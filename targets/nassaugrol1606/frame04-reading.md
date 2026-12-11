@@ -1374,7 +1374,15 @@ visible in frame 4 at x=1387–1393, y=1483–1491
 and in frame 3 at x=1380–1386, y=1469–1477.
 The bare lower-right corner in position seven lacks
 this mark. The fourth sign therefore gives s.
-The box and arch points remain unresolved. The eighth
+At the start of the run, both photographs show a
+bare lower-left corner, giving c. The box immediately
+after it (frame 4 x=1368–1375, y=1481–1489 and frame 3
+x=1362–1369, y=1466–1474) is dark through the lower
+interior. Compare the box for o in *eroffenen*,
+which has a point against a lighter background.
+The postscript box does not show comparable
+separation. Its point count and the following
+arch's count remain unresolved. The eighth
 sign (frame 4 x=1421–1426, y=1484–1491 and frame 3
 x=1414–1419, y=1471–1477) has a single interior point
 to the left of the bracket's upright. It matches the
