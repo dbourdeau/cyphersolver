@@ -678,7 +678,10 @@ Files: `source_2026-12-11/` (Malcolm McBratney with Claude; AI work, no person c
 - **What it means here.** The key_v2 decode of pp.69-106 agrees with a printed text it could not have been made from:
   outside evidence for the key and the decode on those pages. No reading, key, transcription or count changes, and no
   batch changes class.
-- **Open, for the maintainers.** Maranda's deposit is a full working transcription and decipherment of MS pp.7-207
+- **Decided 11 Dec 2026 (Daniel Bourdeau).** Maranda's deposit counts as the prior solution: `outcome.method` is now
+  "read from existing decipherment", `conditions.prior_solution` records the deposit (found after our attempt), and
+  he is credited with `prior solution`. Our reading was made without it; comparing the two is still open.
+- **Was open, for the maintainers.** Maranda's deposit is a full working transcription and decipherment of MS pp.7-207
   (made with Claude, signs checked by him on the images; it also cites George Lasry's independent decryption of
   pp.7-10 and 13-30), dated 4 Nov 2026, before issue #439 (10-11 Nov). It is not yet in `conditions.prior_solution`
   or compared with our reading.
