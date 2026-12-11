@@ -138,3 +138,5 @@
 - 2026-12-12 — Tested the arrival verb on both faces with the oblique separated, joined as either crossed form, or left unresolved. Castillo's 26 May account corroborates the arrival wording, while the cipher scan favors the separate signs and literal *alegamos*.
 - 2026-12-12 — Compared the two native tall signs with the broad-bowled *c* in *causa*. Recovered their contexts separately on each face outside the opening and town account. The graphical distinction supports the pair and the shared *g* remains contextual.
 - 2026-12-12 — Located the 18 April 1527 Bruselas council act in the Costa Rican archive index. Tested both contemporary name forms as controls against each face with the full town report withheld. Only León e Granada fits exactly.
+
+- 2026-12-12 — Counted enclosed white pixels in both native `caret` crops. The opening has a one-pixel opening and the closing has ten. The difference in opening size alone does not establish two sign classes. Replayed the surrounding masks with both passages excluded.

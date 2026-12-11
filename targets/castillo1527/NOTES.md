@@ -4137,3 +4137,35 @@ for face in ("179r", "179v"):
     print(face, mask, sorted((distance(mask, normalize(a + "e" + b)), a, b)
                              for a, b in choices if {a, b} != {"Bruselas", "Bruxelas"}))
 ~~~
+
+### 12 December 2026 — The two caret forms on the native plates
+
+Both signs labeled `caret` have an enclosed white area at the
+foot of the left stroke in Mena García's embedded bitonal plates.
+The smaller mark in the opening address (r.2.11, position 28)
+encloses **one pixel**. The mark in the proposed article
+*la* (v.13.7, position 582) encloses **ten connected pixels**.
+The count is the same whether white pixels connect across
+edges only or across edges and corners. The recto's one-pixel
+opening is too small to supply a reliable distinction between
+the signs. This qualifies the earlier comparison, which saw
+no clear opening at the recto foot.
+
+Extract PDF pages 33 and 34 separately with
+`pdfimages -f 33 -l 33 -png mena.pdf recto` and
+`pdfimages -f 34 -l 34 -png mena.pdf verso`. Rotate each
+1100 × 1700 plate into upright orientation by turning the
+embedded raster 90° counterclockwise. In upright coordinates
+the half-open crop boxes (left, top, right, bottom) are
+(669, 586, 684, 604) and (510, 719, 528, 739), respectively.
+Count the white components that never touch the crop border.
+[Recto, PDF p. 33](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
+· [Verso, PDF p. 34](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=34)
+
+Accepted words from positions 45–573 give `ra???` at
+26–30 and `de?amuertede` at 580–591 when replayed through
+`sign_evidence` and `pattern_at` in `capacity_check.py`.
+The closing still provides contextual support for **l**.
+The opening provides no independent value for the sign.
+Retain both local readings as conjectural and keep the
+shared working label pending clearer images.
