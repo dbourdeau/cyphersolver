@@ -13,7 +13,7 @@ Noble and dear brothers, […] the sad death of my beloved father […]
 […] [probably not only my frontier districts, but also the whole countryside]
 […] [may expect an invasion by the enemy daily]
 […] the journey by [probably water]
-in winter […] [probably with evident danger to life or limb] […] at the beginning
+in winter […] [probably with evident danger to life or limb] […] [possibly with Ernst Casimir] […] at the beginning
 [probably or] middle of February […]
 
 […] for my part I am content that Your Dilections should open the

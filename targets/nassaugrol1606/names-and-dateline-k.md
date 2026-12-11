@@ -57,3 +57,17 @@ matched by the second reader.
 [City key, C 667 frame 44](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=5511806&selectId=5860797)
 · [1606 body and postscript](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=1413427&selectId=6783102)
 · [1609 place and date](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=1413427&selectId=6783105)
+
+## Possible second Ernst Casimir sign
+
+After clear *mit* before the February passage, frame 4
+x=1367–1397, y=1044–1074 shows another small square.
+At the same enlargement as x=1570–1600, y=856–886,
+the first occurrence of Ernst Casimir, it has a faint
+rising stroke across the interior. The first occurrence
+has a stronger stroke on the same diagonal. The February
+box has no obvious dot or top cross. This favors a
+second reference to Ernst Casimir, provisionally
+*mit Ernst Casimir*. The weaker interior stroke and
+unresolved adjacent cipher leave the reading tentative.
+In particular it does not establish who would travel.
