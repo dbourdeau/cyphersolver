@@ -4404,3 +4404,36 @@ Replay the accepted-word comparison above at 82–88 with
 the two exclusions here. To test the merger, substitute
 `phi` for sign 87 in the sign array before calling
 `pattern_at` with the same evidence.
+
+### 12 December 2026 — The barred oval before aribados
+
+On the native recto, r.17.4 has two enclosed eyes separated
+by a diagonal waist. The short arm enters that waist from
+the left. Compare the three accepted **e** shapes at r.1.11,
+r.10.3 and r.13.4. They also have two eyes and a leftward
+arm joining the waist, but the two eyes stack more vertically.
+The arm and both eyes at r.17.4 retain the same arrangement
+when the mark is viewed at an angle. This supports **e**
+as a possible value for the slanted form. The single
+example gives too little evidence to merge the labels.
+
+Extract the native recto from PDF p. 33 and rotate it
+90° counterclockwise as above. The half-open boxes for
+r.17.4 and the three controls in order are
+(444, 1131, 476, 1155), (741, 544, 766, 571),
+(435, 871, 457, 892) and (476, 982, 501, 1008).
+[Mena García, PDF p. 33](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
+
+Outside 249–355, the recto gives `?ari?adosa?` at
+278–288 and the verso gives `?arib?dosal`. Both
+admit *e aribados al* and *y aribados al* exactly.
+Omitting the conjunction or adding a second **r**
+in *arribados* costs one edit on either face.
+*E llegados al* costs three edits on the recto
+and four on the verso. The three visual controls
+support the conjectural **e** over **y**. The
+letter evidence alone cannot make that choice.
+
+Replay with `sign_evidence` and `pattern_at` as
+above, using 278–288 as the target span and
+keeping only words entirely outside 249–355.

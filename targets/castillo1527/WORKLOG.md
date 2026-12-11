@@ -154,3 +154,5 @@
 - 2026-12-12 — Withheld both the crossing and the town report for the connector before the price. The recto still supports literal sor, while the verso independently favors por through its final r. Compared the native 24 with a nearby example.
 
 - 2026-12-12 — Compared the singleton at r.5.10 with the native phi controls and replayed the earlier grouping outside the opening and town passages. The merger would give n where the historical spellings require j, x or i.
+
+- 2026-12-12 — Compared the native barred oval at the arrival transition with three accepted barred e signs. The shape supports e, while the two-face replay permits both e and y at the unresolved site.
