@@ -60,7 +60,7 @@
    },
    "transcription": {
     "by": "llm from images",
-    "source": "ff. 207r, 208r, 208v, 209r: Claude Fable 5.2 (API run for Brice Dudout, 16 Nov 2026), one pass from Gallica crops (f207-209/transcription_fable.txt, sign codes f207-209/GLYPHS-hand2.md); f. 207v ll. 1-11: Claude (Opus 5.5), two passes after the key was frozen (f207v/).",
+    "source": "ff. 207r, 208r, 208v, 209r: Claude Fable 5.2 (API run for Brice Dudout, 16 Nov 2026), one pass from Gallica crops (f207-209/transcription_fable.txt, sign codes f207-209/GLYPHS-hand2.md); f. 207v ll. 1-11: Claude (Opus 5.5), two passes after the key was frozen (f207v/). The nine closing rows on f. 209v, previously reported by impossiblebearclaw, are now in f209v/lines.tsv (minimumnz with OpenAI Codex, 11 Dec 2026).",
     "image_quality": "good",
     "notes": "f. 207v was kept blind (never sent to Fable) and measured once. The training transcription is a single LLM pass (≈ 3,000 signs, 67 doubtful readings listed by the model)."
    }
@@ -322,6 +322,28 @@
    },
    {
     "doc": "fr15568-f207-209",
+    "label": "fr. 15568 f. 209v, nine closing cipher lines, 1584",
+    "transcription": [
+     "f209v/lines.tsv"
+    ],
+    "decryption": [
+     "f209v/decryption.tsv"
+    ],
+    "reading": "f209v/reading_fr.txt",
+    "translation": "f209v/reading_en.txt",
+    "summary": "The writer hopes a young prince will act more prudently. Someone could profit by his ruin to France’s detriment.",
+    "language": "fr",
+    "state": "read",
+    "read_share": 0.952,
+    "reading_review": {
+     "grade": "A",
+     "by": "OpenAI Codex, independent reading reviewer",
+     "date": "2026-12-11",
+     "note": "I compared all nine lines against Français 15568 f. 209v (Gallica view 218, left), Brice Dudout’s frozen second-hand key and the earlier reading by impossiblebearclaw in issue #1162. The preceding recto supplies pl- for plus and the young prince as the antecedent. The French and English convey the continuous argument for retaining his friendship and position because someone could profit from his ruin. The hooked lambda in line 7 gives pouvoit, with two same-letter comparanda, and avoids the conjectural pourroit in #1162. The two gamma-shaped signs fit mon and seulement; same-letter forms in menda and acompaigne provide further support. K in the second estre is the knotted t sign, distinct from the preceding double-shaft s. The pair 32 = mais suits the non seulement … aussi construction and two other occurrences on ff. 208r–v. Code 13 = bonne remains a single-context suggestion. Three words (à, bonne, mais) are marked in both languages. I count 60 of 63 word positions unmarked (95.2%), counting the joined plus once; the sense of the three conjectural words remains more recoverable than their exact cipher values. Grade A for the fluency and coherence of this leaf. The wider letter remains read in part. Independent AI reading review."
+    }
+   },
+   {
+    "doc": "fr15568-f207-209",
     "label": "fr. 15568 f. 207v ll. 1-11, 1584 (second hand)",
     "transcription": [
      "f207v/read1.txt",
@@ -382,6 +404,13 @@
     "note": "Key corrected on f. 158r; blind tests on f. 161r (passed the earlier thresholds) and f. 160v (pre-registered test failed); readings of ff. 158r, 160v, 161r (Claude for Brice Dudout). Second hand: key proposed by Claude Fable 5.2, blind test on f. 207v passed (0.879 vs 0.536).",
     "date": "2026-11-16",
     "source": "this folder"
+   },
+   {
+    "who": "minimumnz",
+    "role": "transcription",
+    "date": "2026-12-11",
+    "source": "f209v/README.md",
+    "note": "With OpenAI Codex, reconciled f. 209v transcription and bilingual edition, checking the earlier reading of impossiblebearclaw. Comparisons for gamma, K, Lv, 32 and the identification of Alexandre."
    },
    {
     "who": "beck",
