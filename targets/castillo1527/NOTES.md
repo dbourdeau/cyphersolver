@@ -6652,3 +6652,28 @@ and November dates bound the respective reports,
 without measuring either return voyage.
 [Salcedo, doc. XXXI, PDF pp. 1–3](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2031.pdf#page=1)
 · [Albítez, doc. LXIII, PDF pp. 2–3](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2063.pdf#page=2)
+
+### An earlier bound for Saavedra's transport
+
+Salcedo's **31 December 1526** dispatch already names the
+same five men and reports sending them with the summary
+proceedings to the Santo Domingo audiencia. The February
+dispatch explicitly confirms that all five sailed together.
+Thus the December letter reports the dispatch earlier than
+the January reference in the February account. If the
+maritime study's dating of Quintero's voyage to **1527**
+reflects its actual sailing year, it weighs against
+identifying his passengers with this group. Collation of
+the June decree would settle what date the study had for
+the voyage.
+[Salcedo, 31 December, PDF p. 6](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2030.pdf#page=6)
+· [Quintero study, printed p. 66](https://dspace.unia.es/bitstream/10334/3367/1/978-84-7993-211-4.pdf#page=67)
+
+PARES groups the February dispatch and Albítez's November
+letter in **Patronato 174, r. 30**. A published legal history
+dates Albítez's acquittal to **11 December 1527** and his
+license to return to Nicaragua to **18 May 1528**. These are
+later events in his case. They give no day of arrival in
+Santo Domingo or evidence linking his passage to Castillo.
+[PARES, joint archival record](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/124795)
+· [Vallejo García-Hevia, printed p. 163](https://www.boe.es/biblioteca_juridica/pdf/PUB-DH-2015-79_1.pdf#page=165)

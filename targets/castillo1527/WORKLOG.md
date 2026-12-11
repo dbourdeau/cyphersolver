@@ -208,3 +208,5 @@
 - 2026-12-12 — Located the registered volume and same-day folio references for the Quintero decree search, plus Otte’s extracts from that volume. The decree itself remains unlocated.
 
 - 2026-12-12 — Separated the five Saavedra prisoners from the later Albítez group and checked the dates each primary account establishes for the reverse route.
+
+- 2026-12-12 — Located Salcedo’s December 1526 report of sending the five Saavedra prisoners and identified the joint archival file for Salcedo and Albítez.
