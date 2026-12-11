@@ -7,7 +7,7 @@
 ---
 
 ## 2. System 1 — Bare 4-Digit Spread (`R0003592_00037`, 1738, 308 Groups)
-*(282 / 308 = `91.6%` of groups decoded directly via the 248 strictly period-witnessed `W` codes in `key_sys1.tsv`; unresolved syllables marked `[code]`.)*
+*(282 / 308 = `91.6%` of groups decoded directly via the 248 strictly period-witnessed `W` codes in `key_sys1.tsv`; **86 / 115 = `74.8%`** whole cipher words read strictly as written, `29` holes [`6 W_typo`, `23 HOLE`]. Full marked Swedish reading with interspersed clear text in `⟨...⟩`: [`reading_img037.txt`](reading_img037.txt). Complete English translation: [`translation_img037_en.txt`](translation_img037_en.txt). Word-level replay table: [`reading_img037_words.tsv`](reading_img037_words.tsv).)*
 
 ### Continuous Swedish Summary & Running Reading (`037L–037R`)
 - **S01–S02 (`037L_01–07`):** *...hwad **swar han fått**: han `[1205]` **är berättat [Storviziren] at [Kejsaren] updra[git]** `[1662]` **at ... af Frankrike at [ajou]stera dess [strid]igheter med Porten**, til hwilken ända han sagt sig fått `[1097 1139]`**s at giöra här om ouverture**.*

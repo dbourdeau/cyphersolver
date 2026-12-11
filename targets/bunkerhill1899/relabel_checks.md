@@ -12,3 +12,10 @@ Independent blind readers A and B agreed 100.0% on every typed body word across 
 | #5471 | w6 | `erkundigem` | `erkundigen` | Classic 1-letter Morse error (`N` = `-.` vs `M` = `--`); McNeill 1895 p. 305 (leaf 329, visually verified) `18175 Erkundigen = Interest(s)`. Confirmed by `bunkerhill284` ("remaining interests on Government Gulch"). |
 | #5471 | w25 | `despasajas` | `desposajas` | 1-letter vowel slip `o -> a` (cf. `desposajai` on `bunkerhill11/13`); McNeill 1895 p. 243 (leaf 265) `14442 Desposajas = Flume(s)` (also glossed *flumes* on `bunkerhill13`). |
 | #5472 | w8 | `decolletea` | `decolleter` | Received as `decolletea` on Western Union form `bunkerhill280`, but typed accurately as **`Decolleter`** in Burbidge's same-day confirmation letter `bunkerhill268`; McNeill 1895 p. 225 (leaf 247, visually verified) `13381 Decolleter = Dynamite explosion`. Confirmed by `bunkerhill255` (18 May 1899: mill destroyed by dynamite on 29 April 1899). |
+
+## Companion Letter Date Check (`bunkerhill94`, Round 36 Discrepancy)
+
+Direct visual re-inspection of the handwritten manuscript scan of `bunkerhill94.pdf` (page 1, bottom line; Frederick Burbidge to F. W. Bradley, Hotel Spokane, `8/7 1899`) confirms `@minimumnz`'s reading:
+
+- **Manuscript ink (p. 1, last two lines):** *"The situation is as follows:- Our protest filed **Nov. 21/98** is still in the local [office...]"*
+- **Cause of the earlier discrepancy:** Our earlier `"Nov. 3/98"` quotation came from the embedded OCR text layer of the University of Idaho PDF (`"Our protest files Nov. 3/98 is still in the local"`), which misread handwritten `21` as `3`. **November 21, 1898** (`Nov. 21/98`) is the correct date on the manuscript.

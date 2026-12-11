@@ -1,0 +1,115 @@
+word_idx	cipher_line	cipher_tokens	literal_decode	key_class	clear_line	clear_text_word	aligned_status	note
+1	L01	UNK PLS UNK PLS WAV3	[UNK]h[UNK]h	HOLE	L01	-	hole_unwitnessed	Opening ornate monogram / null marks before 'Il court'
+2	L01	LY OM	il	W	L01	Il	key_and_clear	
+3	L01	SLH INT	np	HOLE	L01	-	hole_unwitnessed	2-sign mark before 'court'
+4	L01	SC C3 HG IF SH	court	W	L01	court	key_and_clear	
+5	L01	D7 SC INVT	ici	W	L01	icy	key_and_clear	
+6	L01	WAV2 DOT3 P4	ung	W	L01	ung	key_and_clear	P4=g (plain 4) confirmed
+7	L01	D9 IF N3 D7 FF	bruit	W	L01	bruit	key_and_clear	
+8	L01	RHO C3 DOT3 UM	lont	W_typo	L01	dont	clear_witnessed	Cipher RHO=l for d ('lont'); clear L01 gives 'dont'
+9	L01	TRI EPS C4 WAV2 SC C3 HG D6	beaucoup	W	L01	beaucoup	key_and_clear	
+10	L01	CAPT EPS	de	W	L01	de	key_and_clear	
+11	L01	P4 SMS DOT3 OO	gens	W	L01	gens	key_and_clear	P4=g (plain 4) confirmed
+12	L01	CAPT EPS	de	W	L01	de	key_and_clear	
+13	L01-L02	TRI D7 EPS DOT3	bien	W	L01	bien	key_and_clear	
+14	L02	OO SMS	se	W	L01	se	key_and_clear	
+15	L02	CAPOM C3 DOT3 UM	sont	W	L01	sont	key_and_clear	
+16	L02	OO SC C4 DOT3 DIA C4 HSH D7 OO SMS CG	scandalisec	W_typo	L02	scandalisez,	clear_witnessed	Cipher final CG ('scandalisec', curly g=c/z); clear L02 gives 'scandalisez'
+17	L02	GAM SZ	qi	W	L02	qui	key_and_clear	
+18	L02	EPS OO FF	est	W	L02	est	key_and_clear	
+19	L02	Q9 HSH C3 DOT3	quelon	W	L02	que l'on	key_and_clear	1 cipher span 'quelon' = 2 clear words
+20	L02	WAV2 EPS HG OM SH	ueult	W	L02	veult	key_and_clear	
+21	L02	CY C4 D7 IF EPS	faire	W	L02	faire	key_and_clear	
+22	L02	D9 CAPA D7 HSH EPS IF	bailer	W	L02	bailler	key_and_clear	
+23	L02	OM EPS	le	W	L02	le	key_and_clear	
+24	L02-L03	IF EPS P4 D7 D8 EPS DOT3 FF	regiment	W	L02	regiment	key_and_clear	P4=g (plain 4) confirmed
+25	L03	DIA SPI IF CAR D7 OO C3 DOT3	doraison	W	L02	d'Oraizon	key_and_clear	
+26	L03	C4	a	W	L03	à	key_and_clear	
+27	L03	OM C4	la	W	L03	la	key_and_clear	
+28	L03	D8 CAR IF Q9	marque	W	L03	Marque.	key_and_clear	
+29	L03	OM SZ OO	lis	W_typo	L03	Les	clear_witnessed	Cipher SZ=i for e ('lis'); clear L03 gives 'Les'
+30	L03	C3 SC C4 OO D7 C3 DOT3 OO	ocasions	W	L03	occasions	key_and_clear	
+31	L03	Q9 C3 DOT3	queon	W	L03	qu'on	key_and_clear	
+32	L03	D8 EPS DOT3	men	W	L03	m'en	key_and_clear	
+33	L03	C3 DOT3 UM	ont	W	L03	ont	key_and_clear	
+34	L03	DIA D7 SC SH	dict	W	L03	dict	key_and_clear	
+35	L04	OO C3 DOT3 FF	sont	W	L03	sont	key_and_clear	
+36	L04	Q9 HSH	quel	W	L03	qu'il	key_and_clear	
+37	L04	EPS CAPOM UM	est	W	L03	est	key_and_clear	
+38	L04	D6 IF EPS WAV2 EPS DOT3 HG	preuenu	W	L03	preuenu	key_and_clear	
+39	L04	DIA EPS	de	W	L03	de	key_and_clear	
+40	L04	CY C4 D7 IF EPS	faire	W	L04	-	key_only	Cipher has 'de faire uoleries'; clear L04 paraphrases 'de ses voleries'
+41	L04	HG C3 RHO EPS IF INVT SMS CAPOM	uoleries	W	L04	voleries	key_and_clear	
+42	L04	EPS SH	et	W	L04	et	key_and_clear	
+43	L04	CAPT C4 WAV2 C3 D7 IF	dauoir	W	L04	d'auoir	key_and_clear	
+44	L04-L05	HG C3 WAV2 RHO HG	uoulu	W	L04	voullu	key_and_clear	
+45	L05	CY C4 D7 IF EPS	faire	W	L04	faire	key_and_clear	
+46	L05	OO HG IF D6 IF EPS DOT3 DIA IF EPS	surprendre	W	L04	surprendre	key_and_clear	
+47	L05	HSH SMS	le	W	L04	le	key_and_clear	
+48	L05	SC PLS CAR OO ARC SMS C4 WAV2	chasteau	W	L04	chasteau	key_and_clear	
+49	L05	DIA WAV2	du	W	L04	du	key_and_clear	
+50	L05	PLS CAR	ha	W	L04	Ha,	key_and_clear	
+51	L05	D7 EPS	ie	W	L05	ie	key_and_clear	Clear L04-05 adds 'de quoy' before 'ie'
+52	L05	CG EPS VDOT	cen	HOLE	L05	uous en	clear_witnessed	Cipher 3-sign span 'cen'; clear L05 gives 'uous en'
+53	L05	C4 D7	ai	W	L05	ay	key_and_clear	
+54	L05	D9 D7 EPS DOT3	bien	W	L05	bien	key_and_clear	
+55	L05	HG C3 WAV3 HG	uou	W_typo	L05	uoulu	clear_witnessed	Cipher WAV3 null inside 'uou'; clear L05 gives 'uoulu'
+56	L06	CAR WAV2 EPS IF UM D7 IF	auertir	W	L05	aduertir,	key_and_clear	Cipher 'auertir' = clear 'aduertir'
+57	L06	WAV2 EPS UNK	ue[UNK]	W_typo	L05	veu	clear_witnessed	Cipher final UNK ('ue[UNK]'); clear L05 gives 'veu'
+58	L06	Q9 HSH	quel	W	L05	qu'il	key_and_clear	
+59	L06	D7 D8 D6 C3 IF FF SMS	importe	W	L05	importe	key_and_clear	
+60	L06	C4 OM	al	W_typo	L05	au	clear_witnessed	Cipher OM=l for u ('al'); clear L05 gives 'au'
+61	L06	CAPOM SMS IF WAV2 D7 RI EPS	seruice	W	L05	seruice	key_and_clear	
+62	L06	DIA WAV2	du	W	L05	du	key_and_clear	
+63	L06	OVB	leroy	W	L05	Roy	key_and_clear	Cipher OVB='leroy' after 'du'; clear L05 gives 'du Roy'
+64	L06	SH Q9 HSH DOT3 SZ	tquelni	HOLE	L05-L06	et qu'il ne	clear_witnessed	Cipher 5-sign cluster 'tquelni'; clear L05-06 gives 'et qu'il ne'
+65	L06	EUR C4 HG OM FF	fault	W	L06	fault	key_and_clear	
+66	L06-L07	D6 HG EPS D8 D6 HSH C3 LY EPS IF	puemploier	W_typo	L06	employer	clear_witnessed	Cipher 'puemploier' (leading p-u); clear L06 gives 'employer'
+67	L07	DIA C4 DOT3 CAPOM	dans	W	L06	-	key_only	Cipher reads 'dans ces prouinces que'; clear L06 has '[d'assez, struck] personnes et'
+68	L07	OO SMS CAPOM	ses	W	L06	-	key_only	Cipher 'ses' (=ces); clear L06 diverges
+69	L07	D6 IF C3 HG D7 DOT3 RI EPS OO	prouinces	W	L06	-	key_only	Cipher 'prouinces'; clear L06 has 'personnes'
+70	L07	Q9	que	W	L06	-	key_only	Cipher 'que'; clear L06 has 'et'
+71	L07	P4 EPS DOT3 OO	gens	W	L06	gens	key_and_clear	P4=g (plain 4) confirmed
+72	L07	C4 D7 EPS DOT3 UM	aient	W	L06	ayent	key_and_clear	Clear L06 has 'qui ayent'
+73	L07	TRI C3 SLH	bon	W	L06	bonne	key_and_clear	Cipher 'bon'; clear L06 has 'bonne'
+74	L08	DOT3 SPI D8 C3 EPS DOT3 HG OO SMS IF EPS CG C3	nomoenusereco	HOLE	L06	[___]	hole_unwitnessed	13-sign smudged span matching the drawn empty box [___] in clear L06
+75	L08	RHO RI SZ SIG6 IF HG DIA EPS DOT3 SC EPS	lcidrudence	HOLE	L07	-	hole_unwitnessed	11-sign span 'lcidrudence'; clear L07 has 'Vous sçauez auec quel ordre'
+76	L08	C4 SC C3 WAV2 OO SH HG D8 EPS SMS	acoustumee	W	L07	s'acoustume,	key_and_clear	Cipher 'acoustumee'; clear L07 has 's'acoustume,'
+77	L08	INVT C3 N3 EPS UM	iouet	HOLE	L07	-	hole_unwitnessed	5-sign span 'iouet'; clear L07 has 'quelles passions'
+78	L08	D6 C4 OO CAR VDOT UM	pasant	W	L07	-	key_only	Cipher 'pasant'; clear L07 has 'en' before 'ceste ville'
+79	L09	WAV3 SC EPS OO UM EPS	ceste	W	L07	ceste	key_and_clear	
+80	L09	HG D7 RHO EPS	uile	W	L08	ville	key_and_clear	
+81	L09	C4	a	W	L08	a	key_and_clear	
+82	L09	OO SMS D8 EPS	seme	W	L08	semé	key_and_clear	
+83	L09	TRI EPS C4 WAV2 SC C3 HG D6	beaucoup	W	L08	beaucoup	key_and_clear	
+84	L09	DIA EPS	de	W	L08	de	key_and_clear	
+85	L09	D8 EPS OO SC PLS C4 DOT3 OO	meschans	W	L08	meschans	key_and_clear	
+86	L09	D9 IF HG D7 SC FF CG	bruictc	W_typo	L08	bruitz	clear_witnessed	Cipher final CG ('bruictc', curly g=c/z); clear L08 gives 'bruitz'
+87	L09	C3	o	HOLE	L08	-	hole_unwitnessed	Single sign C3 at L09 end before 'contre'
+88	L10	SC C3 DOT3 UM IF EPS	contre	W	L08	contre	key_and_clear	
+89	L10	HSH PLS C3 SLH DOT3 EPS WAV2 IF	lhonneur	W	L08	l'honneur	key_and_clear	
+90	L10	DIA WAV2	du	W	L08	du	key_and_clear	
+91	L10	OVB	leroy	W	L08	Roy	key_and_clear	Cipher OVB='leroy' after 'du'; clear L08 gives 'du Roy'
+92	L10	Q9 HSH C3 DOT3	quelon	W	L08	que l'on	key_and_clear	1 cipher span 'quelon' = 2 clear words
+93	L10	OM	l	W	L08	-	key_only	Cipher repeats elided 'l'; clear L08-09 has 'que l'on a raporté'
+94	L10	CAR	a	W	L09	a	key_and_clear	
+95	L10	IF C4 D6 C3 IF SH EPS	raporte	W	L09	raporté	key_and_clear	
+96	L10	CG C3	co	HOLE	L09	-	hole_unwitnessed	2-sign mark 'co' before 'à M.r de Bellieure'
+97	L10	C4	a	W	L09	à	key_and_clear	
+98	L10	DIA DIA	dd	HOLE	L09	M.r de	clear_witnessed	Cipher 2-diamond abbreviation 'dd'; clear L09 gives 'M.r de'
+99	L10-L11	D9 EPS RHO D7 EPS WAV2 IF EPS	belieure	W	L09	Bellieure	key_and_clear	
+100	L11	EPS UM	et	W	L09	et	key_and_clear	
+101	L11	D8 C3 LA	moy	W	L09	moy,	key_and_clear	
+102	L11	OO D7	si	W	L09	si	key_and_clear	
+103	L11	D7 EPS DOT3	ien	W	L09	j'en	key_and_clear	
+104	L11	EPS WAV2 OO EPS	euse	W	L09	eusse	key_and_clear	
+105	L11	EPS OO UM SMS	este	W	L09	esté	key_and_clear	
+106	L11	N40 WAV2 EPS IF SH D7	euerti	W_typo	L09	aduerty	clear_witnessed	Cipher 'euerti' (N40=e for a); clear L09 gives 'aduerty'
+107	L11	D6 IF EPS D8 D7 EPS IF	premier	W	L09	premier	key_and_clear	
+108	L11-L12	SPI C4 D9 EPS WAV2 OO FF WAV3 SH UNK	oabeustt[UNK]	HOLE	L09-L10	chose que	clear_witnessed	Cipher 10-sign transition 'oabeustt[UNK]'; clear L09-10 gives 'chose que'
+109	L12	D7 EPS	ie	W	L10	je	key_and_clear	
+110	L12	HSH SMS	le	W	L10	l'	key_and_clear	Cipher 'le' + 'use' = clear 'l'eusse'
+111	L12	WAV2 OO EPS	use	W	L10	eusse	key_and_clear	
+112	L12	CY C4 D7 SH	fait	W	L10	fait	key_and_clear	
+113	L12	C4 IF EPS OO SH EPS	areste	W	L10	arrester.	key_and_clear	Cipher 'areste'; clear L10 gives 'arrester.'
+114	L12	SIG6 CAPA UNK ARC	da[UNK]t	HOLE	L10	-	hole_unwitnessed	4-sign closing flourish / nulls after 'arester'
