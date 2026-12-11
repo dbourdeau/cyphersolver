@@ -42,6 +42,7 @@ Across `L01-L05`, `105` graphic-symbol occurrences group conservatively into `16
 
 ## Remaining gaps
 - Archival key (*Personenschlüssel* and letter-cipher table) for Sophie Eleonore's `1649` correspondence (`HStAD, D 4, 245/1`) - blocker: no-key-material; not present in `D 4, 245/1` (`001-080`), `D 4, 141/2` (`6/6`), or `D 4, 239/1` (`257/257`, exhaustively checked).
+- Layer-2 inline letter cipher (`36` words, about `145` letters, word-divided, Latin letters and figures) - blocker: workable; not yet attacked from the ciphertext. A word-divided simple substitution of this length in German, with the clear text around it, is usually enough for a key rebuild (review of PR #1846, 11 Dec 2026). The reviewer tried the 1644 Hesse-Darmstadt chancery key of `targets/cobe1644` (catalogue 1635) on these words: it does not fit.
 - Remaining `153` frames (`081-233`) of `HStAD, D 4, 245/1` - blocker: workable; online on Arcinsys Hessen (`001-080` already screened).
 - `HStA Dresden, Loc. 08285/18` (Saxon copy of Hesse-Darmstadt cipher alphabet, `1639-40`) and Ludwig VI's outgoing replies / court diaries - blocker: needs-physical-access; not digitised online.
 
@@ -50,5 +51,5 @@ Across `L01-L05`, `105` graphic-symbol occurrences group conservatively into `16
 - [x] clear-pages: transcribed all clear Early New High German Kurrent framing prose across `L01-L05` (`015-027`) and verified clear letters (`017`, `018`, `022`, `023_R`, `025/026`) carry no decipherment.
 - [x] known-keys: checked Cardinal Friedrich's `1652` graphic alphabet and `1658` DUX nomenclator in `D 4, 141/2` (no structural match); checked `#531`, `#568`, `#2030`, `#2031` in `catalogue.json`.
 - [x] print: searched DECODE, Cryptiana (Tomokiyo), Lasry `GL.htm`, HistoCrypt, Cryptologia, Arcinsys Hessen, and Archivportal-D for editions or studies of Sophie Eleonore's letters (none found).
-- [n/a] key-rebuild: `105` standalone person/word ideograms across `16` types and `36` scattered letter-cipher words lack an archival key or sufficient ciphertext length for ciphertext-only key recovery.
+- [ ] key-rebuild (open, see Remaining gaps): `105` standalone person/word ideograms across `16` types and `36` scattered letter-cipher words lack an archival key or sufficient ciphertext length for ciphertext-only key recovery.
 - [x] retry: re-checked all `16` canonical glyph classes and all inline letter-cipher spans on upright contrast-enhanced native crops (`reports/glyph_atlas_plate.png`, `reports/kurrent_audit_plate.png`).
