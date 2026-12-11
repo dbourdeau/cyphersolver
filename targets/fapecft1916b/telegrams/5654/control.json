@@ -1,0 +1,142 @@
+{
+ "name": "5654",
+ "method": "OCR screen",
+ "item": 501,
+ "pages": "44-45",
+ "source_pdf_sha256": "7b6e986cf7bea79e59335fbb67c84b1b4a45325d7217874663dcd96c80824e54",
+ "signs": 382,
+ "train": 225,
+ "reserve": 157,
+ "choice_models": [
+  [
+   "BZBK",
+   true
+  ],
+  [
+   "BZBK",
+   false
+  ]
+ ],
+ "known_train_reserve": {
+  "QJSV": [
+   -4.234518134593964,
+   -4.2386615424399166
+  ],
+  "BZBK": [
+   -2.3015157545937432,
+   -2.0029902245588365
+  ],
+  "UTLH": [
+   -4.241819293234084,
+   -4.375198224167915
+  ],
+  "ZFLH": [
+   -4.2391990579499135,
+   -4.306411273919853
+  ],
+  "JKGM": [
+   -4.358678489791022,
+   -4.209508169988158
+  ],
+  "CEED": [
+   -4.263900809685389,
+   -4.5894417698216285
+  ],
+  "RBHD": [
+   -4.3550309297773575,
+   -4.136827404996392
+  ]
+ },
+ "native_heads": "BZBK",
+ "native_zero": false,
+ "runner_margin_nats": 42.26951639354229,
+ "target": {
+  "observed": [
+   -2.0029902245588365,
+   -2.0029902245588365
+  ],
+  "exceedances": [
+   0,
+   0
+  ],
+  "choice_adjusted_ge": 0,
+  "null_max": -3.1302864703403155,
+  "null_mean": -3.336474536650866,
+  "shuffles": 199
+ },
+ "plant": {
+  "heads": "TJVG",
+  "zero": true,
+  "margin": 131.70235935552358,
+  "correct": 157,
+  "legible": 157,
+  "null": {
+   "observed": [
+    -2.270430097344575
+   ],
+   "exceedances": [
+    0
+   ],
+   "choice_adjusted_ge": 0,
+   "null_max": -3.1026943174137434,
+   "null_mean": -3.414958741697948,
+   "shuffles": 199
+  }
+ },
+ "literal_by_model": {
+  "BZBK+": [
+   "estudiarelmemorandumio",
+   "tratando",
+   "lqconferenciatenidac",
+   "ngralscott",
+   "ecarac",
+   "erprivadoyprivado",
+   "tensdoparasometeranteambosgobietnoselproyectodndeclaraciones",
+   "gobinrnosdw",
+   "eian",
+   "revistaform",
+   "lidadesdeconvenrooficial",
+   "nodebemosaceptazcondicions",
+   "lareti",
+   "ramadelasfuerzasamericasas",
+   "sancionarlainvasinque",
+   "esasdeclaraciones",
+   "alasconsideraciones",
+   "serhechasporam",
+   "ierno",
+   "elgr",
+   "lscotty",
+   "ormi",
+   "epresentan",
+   "esdeellosy",
+   "acabolasconferencias"
+  ],
+  "BZBK-": [
+   "estudiarelmemorandumio",
+   "tratando",
+   "lqconferenciatenidac",
+   "ngralscott",
+   "ecarac",
+   "erprivadoyprivado",
+   "tensdoparasometeranteambosgobietnoselproyectodndeclaraciones",
+   "gobinrnosdw",
+   "eian",
+   "revistaform",
+   "lidadesdeconvenrooficial",
+   "nodebemosaceptazcondicions",
+   "lareti",
+   "ramadelasfuerzasamericasas",
+   "sancionarlainvasinque",
+   "esasdeclaraciones",
+   "alasconsideraciones",
+   "serhechasporam",
+   "ierno",
+   "elgr",
+   "lscotty",
+   "ormi",
+   "epresentan",
+   "esdeellosy",
+   "acabolasconferencias"
+  ]
+ }
+}

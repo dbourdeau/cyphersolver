@@ -1,0 +1,87 @@
+{
+ "name": "5647",
+ "method": "OCR screen",
+ "item": 498,
+ "pages": "33",
+ "source_pdf_sha256": "3c9812254b0b33be49d48889e2390371c9d38c9cebb021ea64460de6421c791d",
+ "signs": 77,
+ "train": 68,
+ "reserve": 9,
+ "choice_models": [
+  [
+   "BZBK",
+   true
+  ]
+ ],
+ "known_train_reserve": {
+  "QJSV": [
+   -4.427347838323992,
+   -4.035758998658922
+  ],
+  "BZBK": [
+   -2.481528778724811,
+   -2.173010322782728
+  ],
+  "UTLH": [
+   -4.463175116216435,
+   -4.415627174907261
+  ],
+  "ZFLH": [
+   -4.199695758959827,
+   -3.36070806450314
+  ],
+  "JKGM": [
+   -4.447748912929821,
+   -4.77923862139384
+  ],
+  "CEED": [
+   -4.470055846052344,
+   -4.0526233249240455
+  ],
+  "RBHD": [
+   -4.234382316792045,
+   -4.3999507957034645
+  ]
+ },
+ "native_heads": "BZBK",
+ "native_zero": true,
+ "runner_margin_nats": 11.9807146787644,
+ "target": {
+  "observed": [
+   -2.173010322782728
+  ],
+  "exceedances": [
+   1
+  ],
+  "choice_adjusted_ge": 1,
+  "null_max": -2.0411486095852323,
+  "null_mean": -3.139626762142799,
+  "shuffles": 199
+ },
+ "plant": {
+  "heads": "WGXO",
+  "zero": false,
+  "margin": 32.0803404599429,
+  "correct": 9,
+  "legible": 9,
+  "null": {
+   "observed": [
+    -1.9626197417577107
+   ],
+   "exceedances": [
+    0
+   ],
+   "choice_adjusted_ge": 0,
+   "null_max": -2.375665956073337,
+   "null_mean": -3.2120978841896095,
+   "shuffles": 199
+  }
+ },
+ "literal_by_model": {
+  "BZBK+": [
+   "enconeerenciasc",
+   "ngralscottinsisistiresobreretiradacefuerzasamericanas",
+   "arredondo"
+  ]
+ }
+}

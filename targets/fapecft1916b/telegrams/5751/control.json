@@ -1,0 +1,122 @@
+{
+ "name": "5751",
+ "method": "OCR screen",
+ "item": 503,
+ "pages": "15",
+ "source_pdf_sha256": "de92527070dd7fc8d8a5d136e858c20b23e50ef9165b3e60804979043ed24bdd",
+ "signs": 263,
+ "train": 168,
+ "reserve": 95,
+ "choice_models": [
+  [
+   "BZBK",
+   true
+  ],
+  [
+   "BZBK",
+   false
+  ]
+ ],
+ "known_train_reserve": {
+  "QJSV": [
+   -4.219957820893753,
+   -4.222508125556143
+  ],
+  "BZBK": [
+   -2.135052729575407,
+   -2.1379295101291254
+  ],
+  "UTLH": [
+   -4.216808465974672,
+   -4.264380589284395
+  ],
+  "ZFLH": [
+   -4.169074598522413,
+   -4.205649226590206
+  ],
+  "JKGM": [
+   -4.307152275528226,
+   -4.282368521941335
+  ],
+  "CEED": [
+   -4.357438385486603,
+   -4.5592884000978975
+  ],
+  "RBHD": [
+   -4.179395085289364,
+   -4.003651181333943
+  ]
+ },
+ "native_heads": "BZBK",
+ "native_zero": false,
+ "runner_margin_nats": 44.01985159516329,
+ "target": {
+  "observed": [
+   -2.1379295101291254,
+   -2.1379295101291254
+  ],
+  "exceedances": [
+   0,
+   0
+  ],
+  "choice_adjusted_ge": 0,
+  "null_max": -3.2416420077022754,
+  "null_mean": -3.518384678364273,
+  "shuffles": 199
+ },
+ "plant": {
+  "heads": "TJRF",
+  "zero": true,
+  "margin": 80.43875504146314,
+  "correct": 95,
+  "legible": 95,
+  "null": {
+   "observed": [
+    -1.9708874718139047
+   ],
+   "exceedances": [
+    0
+   ],
+   "choice_adjusted_ge": 0,
+   "null_max": -3.222025287778754,
+   "null_mean": -3.5301177028309447,
+   "shuffles": 199
+  }
+ },
+ "literal_by_model": {
+  "BZBK+": [
+   "esinndudable",
+   "queel",
+   "ralscott",
+   "asentimientodeau",
+   "aprobarelmemorandumque",
+   "insliradoporelmismogobierno",
+   "lapenaquemec",
+   "ausaque",
+   "queduranteu",
+   "aconferenciadedocehorasenla",
+   "conclucionahormularel",
+   "noledecreditoalo",
+   "pormiysecreaqueheservidodeinstrumentoinco",
+   "ieoteascottysugobierno",
+   "suscritoporellos"
+  ],
+  "BZBK-": [
+   "esinndudable",
+   "queel",
+   "ralscott",
+   "asentimientodeau",
+   "aprobarelmemorandumque",
+   "insliradoporelmismogobierno",
+   "lapenaquemec",
+   "ausaque",
+   "queduranteu",
+   "aconferenciadedocehorasenla",
+   "conclucionahormularel",
+   "noledecreditoalo",
+   "pormiysecreaqueheservidodeinstrumentoinco",
+   "ieoteascottysugobierno",
+   "suscritoporellos"
+  ]
+ }
+}

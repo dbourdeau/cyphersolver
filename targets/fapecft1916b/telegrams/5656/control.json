@@ -1,0 +1,95 @@
+{
+ "name": "5656",
+ "method": "OCR screen",
+ "item": 501,
+ "pages": "75-76",
+ "source_pdf_sha256": "7b6e986cf7bea79e59335fbb67c84b1b4a45325d7217874663dcd96c80824e54",
+ "signs": 244,
+ "train": 119,
+ "reserve": 125,
+ "choice_models": [
+  [
+   "BZBK",
+   true
+  ]
+ ],
+ "known_train_reserve": {
+  "QJSV": [
+   -4.128680189801484,
+   -4.134674646377563
+  ],
+  "BZBK": [
+   -2.4412463358720813,
+   -2.4119192761182786
+  ],
+  "UTLH": [
+   -4.312639954711209,
+   -4.272348069190979
+  ],
+  "ZFLH": [
+   -4.4530028134834865,
+   -4.0914108848571775
+  ],
+  "JKGM": [
+   -4.27226464907023,
+   -4.379485653877258
+  ],
+  "CEED": [
+   -4.223508251498346,
+   -4.372699184894562
+  ],
+  "RBHD": [
+   -4.17282850770752,
+   -4.289532465457916
+  ]
+ },
+ "native_heads": "BZBK",
+ "native_zero": true,
+ "runner_margin_nats": 48.34621729655487,
+ "target": {
+  "observed": [
+   -2.4119192761182786
+  ],
+  "exceedances": [
+   0
+  ],
+  "choice_adjusted_ge": 0,
+  "null_max": -3.185715255498886,
+  "null_mean": -3.6068385187830754,
+  "shuffles": 199
+ },
+ "plant": {
+  "heads": "WPYJ",
+  "zero": true,
+  "margin": 74.56342613697049,
+  "correct": 125,
+  "legible": 125,
+  "null": {
+   "observed": [
+    -2.2477592602968217
+   ],
+   "exceedances": [
+    0
+   ],
+   "choice_adjusted_ge": 0,
+   "null_max": -3.2211489782333373,
+   "null_mean": -3.554537858732382,
+   "shuffles": 199
+  }
+ },
+ "literal_by_model": {
+  "BZBK+": [
+   "eombr",
+   "miendientoenfavor",
+   "evozadolfodelahugrtpyraelgobiernodeeeseesrdo",
+   "destituidone",
+   "ionohahadidon",
+   "nadestittivucion",
+   "icios",
+   "oestado",
+   "centroendondenecesitotenergentexeenteraconfianzawaptikudescomousted",
+   "darlwuqapruebamabdelaconfihnzaqueletiene",
+   "venqaustedakahlarc"
+  ]
+ }
+}

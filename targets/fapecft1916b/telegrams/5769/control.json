@@ -1,0 +1,110 @@
+{
+ "name": "5769",
+ "method": "OCR screen",
+ "item": 506,
+ "pages": "57",
+ "source_pdf_sha256": "8ef8e9c5fdde9293a59923a1d59c6064577c2de68e233118e7bfc29437a28d5f",
+ "signs": 294,
+ "train": 174,
+ "reserve": 120,
+ "choice_models": [
+  [
+   "BZBK",
+   true
+  ]
+ ],
+ "known_train_reserve": {
+  "QJSV": [
+   -4.280617144041787,
+   -4.286152860887089
+  ],
+  "BZBK": [
+   -2.2032354915107804,
+   -2.312480408201615
+  ],
+  "UTLH": [
+   -4.2381115973680865,
+   -4.016300533215205
+  ],
+  "ZFLH": [
+   -4.065055992068915,
+   -4.163042459885279
+  ],
+  "JKGM": [
+   -4.2630741696821,
+   -4.203216322627901
+  ],
+  "CEED": [
+   -4.598627915795931,
+   -4.302646896607914
+  ],
+  "RBHD": [
+   -4.061069995290671,
+   -4.097900519139805
+  ]
+ },
+ "native_heads": "BZBK",
+ "native_zero": true,
+ "runner_margin_nats": 108.09972246690029,
+ "target": {
+  "observed": [
+   -2.312480408201615
+  ],
+  "exceedances": [
+   0
+  ],
+  "choice_adjusted_ge": 0,
+  "null_max": -3.0868331865717966,
+  "null_mean": -3.4595239481915234,
+  "shuffles": 199
+ },
+ "plant": {
+  "heads": "TOVV",
+  "zero": false,
+  "margin": 92.37084099650377,
+  "correct": 120,
+  "legible": 120,
+  "null": {
+   "observed": [
+    -2.0805247272054355
+   ],
+   "exceedances": [
+    0
+   ],
+   "choice_adjusted_ge": 0,
+   "null_max": -3.1201406015704074,
+   "null_mean": -3.382653522009726,
+   "shuffles": 199
+  }
+ },
+ "literal_by_model": {
+  "BZBK+": [
+   "coto",
+   "susatr",
+   "bllos",
+   "uncomportamientodignopuesseveccfr",
+   "soloabuscarloste",
+   "oros",
+   "enterradosilbandidoutbina",
+   "persegui",
+   "nemigo",
+   "estoyreci",
+   "endo",
+   "jassobreatropell",
+   "come",
+   "enlasfuerzasdelgralmurguia",
+   "conferen",
+   "squehec",
+   "lebradocongra",
+   "cott",
+   "deesosatropellos",
+   "ocuparesasfuerzas",
+   "algunaplazahancolgad",
+   "grabmurguia",
+   "exhort",
+   "asdol",
+   "queponyafinaesos",
+   "cesos"
+  ]
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "name": "5657",
+ "method": "OCR screen",
+ "item": 501,
+ "pages": "89-90",
+ "source_pdf_sha256": "7b6e986cf7bea79e59335fbb67c84b1b4a45325d7217874663dcd96c80824e54",
+ "signs": 135,
+ "train": 77,
+ "reserve": 58,
+ "choice_models": [
+  [
+   "BZBK",
+   true
+  ],
+  [
+   "BZBK",
+   false
+  ]
+ ],
+ "known_train_reserve": {
+  "QJSV": [
+   -4.4131321535482035,
+   -3.932915722501689
+  ],
+  "BZBK": [
+   -2.3128898871409427,
+   -2.388657733284194
+  ],
+  "UTLH": [
+   -4.544453336046888,
+   -4.372929657327718
+  ],
+  "ZFLH": [
+   -4.182132389638331,
+   -4.227789478055362
+  ],
+  "JKGM": [
+   -4.197456641437172,
+   -4.254725203431886
+  ],
+  "CEED": [
+   -4.632405181983849,
+   -4.3756761838649885
+  ],
+  "RBHD": [
+   -4.132797597290634,
+   -4.3383940396637755
+  ]
+ },
+ "native_heads": "BZBK",
+ "native_zero": false,
+ "runner_margin_nats": 22.344567716121702,
+ "target": {
+  "observed": [
+   -2.388657733284194,
+   -2.388657733284194
+  ],
+  "exceedances": [
+   0,
+   0
+  ],
+  "choice_adjusted_ge": 0,
+  "null_max": -2.859123251561461,
+  "null_mean": -3.236593232669092,
+  "shuffles": 199
+ },
+ "plant": {
+  "heads": "VYZF",
+  "zero": true,
+  "margin": 42.004856273531885,
+  "correct": 58,
+  "legible": 58,
+  "null": {
+   "observed": [
+    -2.108035204739406
+   ],
+   "exceedances": [
+    0
+   ],
+   "choice_adjusted_ge": 0,
+   "null_max": -2.7854981034480293,
+   "null_mean": -3.1847531567013796,
+   "shuffles": 199
+  }
+ },
+ "literal_by_model": {
+  "BZBK+": [
+   "miinsisten",
+   "ciap",
+   "paraelcas",
+   "egueauuac",
+   "oentreustedyelpogamosuti",
+   "plomaticamente",
+   "seniegu",
+   "eainformarf",
+   "camente",
+   "yenla",
+   "keaa",
+   "labas",
+   "cont",
+   "tendran",
+   "ndtaso",
+   "stape",
+   "ndii"
+  ],
+  "BZBK-": [
+   "miinsisten",
+   "ciap",
+   "paraelcas",
+   "egueauuac",
+   "oentreustedyelpogamosuti",
+   "plomaticamente",
+   "seniegu",
+   "eainformarf",
+   "camente",
+   "yenla",
+   "keaa",
+   "labas",
+   "cont",
+   "tendran",
+   "ndtaso",
+   "stape",
+   "ndii"
+  ]
+ }
+}
