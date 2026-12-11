@@ -9768,3 +9768,24 @@ for a, b in [((757, 604), (785, 593)), ((890, 612), (909, 592))]:
     print(len(left), len(right),
           min(max(abs(x-u), abs(y-v)) for x, y in left for u, v in right))
 ~~~
+
+The 566 × 796 colour plate gives a threshold check on
+the same gap. In the window x460–489, y183–210, the
+diagonal and the top of the 3 remain separate at
+grayscale cutoffs 175, 180 and 185. They join at 190.
+For comparison, in x99–127 over the same rows, the
+diagonal and 3 at r.2.2 already form a single component
+at 150. This supports distinguishing the stronger
+contact at r.2.2 from the narrow gap at r.2.19–20.
+The distinction depends on the image and threshold,
+so the spelling remains provisional.
+[Colour recto, PDF p. 60](https://www.archivonacional.go.cr/web/educativo/catalogo_pacifico.pdf#page=60)
+
+Extract the 566 × 796 embedded image from PDF page 60.
+Convert it with Pillow's `convert("L")` and apply the
+eight-neighbor component test above, keeping pixels
+strictly below each cutoff. At 185 the two components
+by the arrival verb have bounds (464, 186)–(479, 205)
+and (476, 191)–(489, 204), inclusive. At 190 one
+component spans (463, 186)–(489, 206). The comparison
+component at r.2.2 spans (102, 191)–(126, 209) at 150.
