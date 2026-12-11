@@ -796,6 +796,14 @@ basis for naming an individual in the cipher passage.
 On the right half of this line, another isolated K
 precedes three cells at frame 4 x=1688–1717,
 y=1491–1505. The lower grid yields `{gq}ie`.
+Both exposures show a top bar and right upright in
+the first cell (frame 4 x=1640–1735, y=1480–1514;
+frame 3 x=1634–1729, y=1464–1499). A faint smudge
+below the left end of the bar has no continuous
+downstroke. The visible corner fits g or q. Reading
+*die* here would require a second upright for d,
+so it stays outside the transcription. The spacing
+also leaves the three cells separate from K.
 A longer run follows at x=1726–1851, y=1492–1507.
 Eleven cells fit *vfzvbrechen*, modern *aufzubrechen*
 (“to depart”). The first four cells are `[? ∪0 ∪? [?`
