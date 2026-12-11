@@ -379,3 +379,13 @@ consistent with l. The two runs could form one adjective
 modifying *Sachen*. Four cells between *hoch* and *lichen*
 still lack a coherent reading, so the word division
 across the line break remains provisional.
+
+The end of the *Sachen halben* line supplies further clear
+context (frame 4 x=1570–1940, y=880–914). The words after
+*hat* appear to read *wie E. L. L. auß* [three cipher
+cells] *andtwort weiter ersehen*. The next line begins
+with probable *können* (x≈1310, y≈905). This supports
+“as Your Dilections may see further from […] reply”.
+The three cells before *andtwort* are recorded separately
+in the replay. Their points and the source of the reply
+remain unresolved.
