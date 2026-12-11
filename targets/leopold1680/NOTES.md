@@ -109,3 +109,36 @@ most frequent pair after looking at the data. The comparison
 supports a recurring sequence worth testing against candidate keys.
 It leaves open whether the sequence encodes letters, syllables,
 words or another cipher function.
+
+## 12 Dec 2026 — a number with both ink treatments
+
+The published opening and closing crops show that the stroke
+treatment can vary for the same number. Coordinates below are
+one-based line and group numbers from `transcription.txt`.
+
+| Number | Position | Stroke visible on the number |
+| --- | --- | --- |
+| 224 | 1.1, 3.8 | No |
+| 36 | 2.4 | No |
+| 62 39 | 2.5–6 | Yes on both |
+| 154 | 3.11 | No |
+| 36 | 5.13 | Yes |
+| 44 | 20.5 | No |
+
+In line 2 the stroke stops before **36** and resumes across
+**62**, then also crosses **39**. The other **36** visible in
+the opening crop has the same digits and is crossed by a
+stroke at the end of line 5. The last **44** is followed by a
+period and the clear closing. These observations rule out
+assigning a fixed stroke class to each number. A convention
+marking individual occurrences is still possible. Keep both
+occurrences of **36** in the transcription pending evidence
+for the purpose of the stroke.
+[Opening crop](../../docs/leopold1680_lines.jpg)
+· [Closing crop](../../docs/leopold1680_close.jpg)
+
+For visual replay, on the 1100 × 404 opening image use the
+rectangle (45, 120)–(1070, 235) for lines 2–3 and
+(575, 270)–(1097, 347) for the crossed **36** in line 5.
+The other occurrences of **36** are at 13.7 and 17.8, beyond
+these crops. The full viewer returned HTTP 403 on this pass.
