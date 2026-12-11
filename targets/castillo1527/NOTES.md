@@ -1006,3 +1006,23 @@ unverified. Both holdings are routes to the Rich witness.
 [Unicamp collection description](https://ael.ifch.unicamp.br/node/93)
 · [Gale author index, PDF p. 27](https://assets.cengage.com/gale/psm/3011000A.pdf#page=27)
 · [NYPL microfilm holding, ZL-287](https://archives.nypl.org/mss/2570)
+
+### The differing vowel in the two surnames
+
+The eighth sign is `tDouble` in the first surname (position
+474) and `hash` in the second (600). With positions 417–498
+and 592–601 withheld, the former has six recto witnesses
+for o: *navío*, *nos*, *tomamos*, *oro*, *peligro* and
+*Truxillo*. The latter has thirteen recto witnesses for e,
+including *saber*, *de*, *personas* and *puerto*. The remaining
+verso also supports o in *cavallo* and e in five positions,
+including *setenta* and *muerte*. Either face thus gives
+different vowels at the two sites. The difference cannot be
+removed by omitting one recto comparison word. The first
+surname remains `hernandos` in the literal replay and
+*Hernandes* as its proposed contextual reading.
+
+The witnesses can be checked by looking up the signs at
+474 and 600 in the flattened `reviewed_groups` of
+[decipherment.tsv](decipherment.tsv) and excluding the named
+spans from words marked read in [word_alignment.tsv](word_alignment.tsv).
