@@ -8269,3 +8269,40 @@ for start, suffix in ((205, ""), (216, "ueinte"), (205, "quinientoseueintepesosd
             best = min(cost for cost, _ in results)
             print(len(suffix), prefix, numeral, best, [i for cost, i in results if cost == best])
 ~~~
+
+### What the price can establish about the vessel noun
+
+Repeat the internal sign check with the full 520-peso
+phrase, varying the proposed vessel word. When 191
+is omitted, literal `bareo` is consistent with the
+price. *Barco* and *cargo* each require a different
+value for `oHash` at 182. The first requires **c** and
+the second **g**, while *de oro* requires **e** at 228.
+*Barca* conflicts at both `oHash` and `tDouble`.
+
+The *batel* trial can be made internally consistent
+by omitting position 183 instead. With the
+crossing and town report withheld, that alignment
+still costs three edits on the recto and two on
+the verso. In the same external-key comparison,
+*barco* with 191 omitted costs one on each face
+and literal `bareo` costs zero. The price thus
+corroborates the literal fourth letter of `bareo`.
+The choice of *barco* as a vessel word remains
+contextual.
+
+To reproduce the internal comparison, replace
+the prefix loop in the preceding recipe with
+`for prefix in ("unbarcode", "unbareode", "uncargode",
+"unbarcade", "unbatelde")`. To reproduce the
+outside-key comparison, mask 177–201 using the
+exclusions 137–277 and 417–573, then run the
+following for each face.
+
+~~~python
+for noun in ("bareo", "barco", "batel"):
+    for omitted in (183, 191):
+        i = omitted - 177
+        phrase = "un" + noun + "dequinzetoneladas"
+        print(face, noun, omitted, distance(mask[:i] + mask[i + 1:], phrase))
+~~~

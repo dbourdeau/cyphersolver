@@ -284,3 +284,5 @@
 - 2026-12-12 — Checked the 515 trial with quinze, quince and quinse. All contradict the repeated 30 sign at position 216 and retain a second conflict even if that sign is split.
 
 - 2026-12-12 — Tested internal sign agreement in the capacity phrase alone and with the fare. Fifteen and twenty tie under all tested spellings and require outside witnesses to distinguish them.
+
+- 2026-12-12 — Used the fare as a separate witness for the fourth sign of bareo. A batel trial without sign 183 is internally consistent but loses to the existing alignment under both outside keys.
