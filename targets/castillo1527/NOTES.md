@@ -4260,3 +4260,39 @@ secure letter-by-letter diplomatic transcription, so the
 expanded reading remains conjectural.
 [Illustrated forms, printed p. 87](https://www.bibliotecanacional.gob.cl/sites/www.bibliotecanacional.gob.cl/files/2022-08/Estilo%20y%20paleograf%C3%ACa.pdf#page=66)
 · [Manuscript transcription rules, p. 5](https://www.cultura.gob.es/va/dam/jcr%3Ab5d86054-cd59-4dff-90c8-c397d8e09549/informe-catalogacion-de-manuscritos2001.pdf#page=5)
+
+### 12 December 2026 — Prioritizing the Sevilla witness to the freight price
+
+A documented comparison from the adjacent Simancas filing
+series shows what the two later copies can establish.
+Mendoza Grajales's Florida account still bears the old
+shelfmark *Descripciones y poblaciones 8* on f. 11v and is
+now AGI, Patronato 19, R.17. Arbesú compared it with
+Muñoz's copy (RAH 9/4849) and the New York copy (Rich 27).
+The Rich copy reproduces Muñoz's variants, including the
+omission of two words before a quantity of twenty-five
+quintals. The independent Navarrete copy differs from both.
+This comparison concerns a different document. It gives
+a concrete example of why agreement between Madrid and
+New York can establish a reading in the copy tradition
+while leaving the original wording open.
+[Arbesú, pp. 209–210 and n. 5](https://www.ehumanista.ucsb.edu/sites/default/files/sitefiles/ehum68.arbesu1.pdf#page=6)
+
+For Castillo's account from *Descripciones y poblaciones 7*,
+the first comparison should be the opening leaf of the
+memorial catalogued under **AGI, PATRONATO, 26, R. 5**.
+Request it by the item title and the passage naming
+Hernán Pérez and Domingo de Ibarra. The finding aid gives
+f. 179 for the cipher, but gives no folio for the memorial.
+Then compare Madrid 9/4840, f. 191 and Rich 34, f. 126r.
+A modern account of Bruselas cites the Somoza printing for
+this memorial, so it does not supply another transcription.
+The printed memorial reports 530 as the amount agreed
+with Pérez and says Castillo paid it. The cipher's 520
+describes the charter for Castillo and the factor. The
+matching passengers and route point to the same voyage.
+The survival of two different figures still requires
+collation with the Sevilla leaf.
+[PARES, item inventory](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/121902)
+· [Somoza, memorial opening](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2068.pdf#page=1)
+· [Bruselas volume bibliography, FEB 2021 L](https://ungl.or.cr/images/centro_de_informacion/libro_500_years_villa_brusela_ungl.pdf#page=143)

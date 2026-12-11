@@ -146,3 +146,5 @@
 - 2026-12-12 — Compared the two native open-script forename forms on the verso with illustrated period abbreviations of Francisco. Recorded distinct endings and kept both expansions conjectural.
 
 - 2026-12-12 — Located the initial crossed strokes, separate contraction stroke and plural ending of v.6.4 on the native verso. Compared the singular and plural handbook forms and retained the provisional expansion cristianos.
+
+- 2026-12-12 — Checked a published collation of a manuscript from the adjacent Simancas series against its Muñoz and Rich copies. Prioritized the Sevilla memorial leaf for the freight discrepancy and traced a modern citation back to the existing Somoza edition.
