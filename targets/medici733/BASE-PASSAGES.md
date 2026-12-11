@@ -883,3 +883,34 @@ for field in (5, 6):
                           for a, b in product(r, v))
             print(field, size, reverse, len(exact), partial)
 ~~~
+
+### 12 December 2026 — Three uncertain signs in the loan continuation
+
+At v12.5 the downward stroke at the left and its
+rightward cap are darker on the written face. The
+opposing bracket and nearest upper point register
+with dark ink on the reverse. The visible foreground
+shape matches the plain upper-left corners at r15.26
+and v5.27, so add v12.5 to that family.
+
+At v12.3 several strokes lie across the foreground
+position, including an opposing bracket clear on the
+reverse. The lower foreground form is still obscured.
+At v12.9 a diagonal crosses a horizontal with no visible
+right hook or upright. The controls r15.22 and r12.9
+have those endings, and r10.25 has an additional
+left leg. Keep both forms unclassified.
+
+Replay the registered comparisons from this directory.
+
+~~~sh
+python inspect_signs.py /path/to/scans /tmp/loan-corners.png \
+    v12.3 v12.5 r15.26 v5.27 v14.19 r15.17 r10.20 v6.6
+python inspect_signs.py /path/to/scans /tmp/loan-bars.png \
+    v12.9 r15.22 r12.9 r10.25 r3.5 r7.29 r17.5
+python last_line.py
+~~~
+
+The export now classifies 842 of 1,107 positions in
+95 families. The only repeats among the first 17 positions
+of the continuation remain v12.4/v13.3 and v12.1/v13.4.

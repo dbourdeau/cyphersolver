@@ -127,3 +127,4 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 12 December 2026. Located the outgoing registers spanning 14 May, Galeotto's same-day letter to Valori, and two more explicit cipher/decipherment pairs dated 17 and 19 May. The source is the state archive inventory.
 - 12 December 2026. Compared the damaged financial phrase with the registered reverse and checked the period accounting sense of *ritratto* in a Medici-company balance. The amount's source remains unverified.
 - 12 December 2026. Compared both doubtful locatives with *così anchora* in the same line and the adjacent *si*. The extra ascender supports *costì* in both places, without identifying the location.
+- 12 December 2026. Compared three unresolved signs near the loan continuation against the registered reverse. Classified the plain corner at v12.5. The overlaid v12.3 and the crossed bar v12.9 remain unresolved.
