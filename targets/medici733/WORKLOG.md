@@ -92,3 +92,4 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 
 11 December 2026 (claim #1826). Compared the clear loan request and dated closing on 741v–741 bis r with the printed pages of Büchi II, nos. 832–833. An independent OpenAI Codex pass checked the sums, parties, collateral and cancellation against both sources. The [source comparison](CLEAR-PASSAGES.md#schiners-instructions-from-rome-15-may-1522) records the evidence and the unresolved link to Giulio.
 - 12 December 2026. Tested whether the longest exact repeat extends to an eighth sign in the latest coordinate export. The image comparison leaves r7.1 unresolved, with no secure match to the overbarred arch at v2.23.
+- 12 December 2026. Verified the barred cup and dotted arch sequence at r19.21–22 and v15.24–25. The following signs differ. Added crop coordinates and a replay of the pair count.

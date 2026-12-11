@@ -52,3 +52,32 @@ python inspect_signs.py SCANS dotted-corner.png --context r15.4 r15.5 r15.6 v8.1
 python inspect_signs.py SCANS ticks.png --context r9.6 r10.6 v9.11 v10.4 r6.20
 python inspect_signs.py SCANS curls.png --context r20.4 r21.5 v8.12 v8.19
 ```
+
+### A second short repeat on the final verso line
+
+The latest export contains the adjacent pair `r1.18 r19.22`
+at **r19.21–22** and **v15.24–25**. There are no other exact
+occurrences in the classified stream. The initial form is an
+open cup with an overbar and the next form is an arch with
+two dots below. In the colour JPGs the following signs differ:
+r19.23 has straight legs and a flat cap, while v15.26 is a
+three-shaped sign with two ticks above. The repeat therefore
+gives an alignment of two signs without a third. It is
+separate from the three-sign repeat at the start of v15.
+
+Compare the native boxes (850,1306)–(977,1370) on 741r and
+(950,1111)–(1108,1180) on 741v. From this directory,
+`python inspect_signs.py SCANS /tmp/medici733-final-pair.png
+r19.21 r19.22 r19.23 v15.24 v15.25 v15.26` also shows
+the registered opposite faces.
+
+To check the occurrence count:
+
+```python
+from last_line import transcription
+
+rows = list(transcription())
+for left, right in zip(rows, rows[1:]):
+    if left[:2] == right[:2] and (left[5], right[5]) == ("r1.18", "r19.22"):
+        print(left[2], right[2])
+```
