@@ -18,10 +18,21 @@ In Didier Müller’s archive, the notice of 27 September uses the same cipher s
 
 ## Remaining gaps
 
-The five signs 62761 close the 21 August notice. The same group closes the 14 August notice, which suggests a signature. Its reading remains open. [14 August facsimile](https://www.apprendre-en-ligne.net/crypto/Figaro/1887/18870814.jpg)
+- The closing group 62761 of the 21 August notice (five signs) - blocker: too-short; read backwards under the table it allows 72 letter strings, none a French word in the repository lexicon. The same five signs close the 14 August and 4 September notices, so it is probably a signature; the forms that make names, Tonio and Tonie among them, cannot be told apart from the text. [14 August facsimile](https://www.apprendre-en-ligne.net/crypto/Figaro/1887/18870814.jpg) · [4 September facsimile](https://www.apprendre-en-ligne.net/crypto/Figaro/1887/18870904.jpg)
+
+## Escalation
+
+What was tried for the closing group of 5953, 11 December 2026:
+
+- [x] siblings: the notices of 14 August (5952) and 4 September (5954) end with the same group 62761 (checked on Müller's crops). Read under the same table, 14 August gives *merci l[e]ttres, t'aime comme jamais* (one printed 5 where *lettres* needs 6) and then the same five signs; the 4 September notice likewise ends with them. Neither message names its writer or recipient, and identical signs add no constraint on the letters. The 27 September notice in the same system, read by Noah Ohrner on Müller's site, has no closing group.
+- [n/a] clear-pages: these are newspaper notices with no clear counterpart; Müller's archive and Navarro Leiva's transcriptions list none for any notice of the series.
+- [x] known-keys: Müller's reversed polyphonic table [3000] is the only table known for the series and gives every other group of the two notices; under it the closing group reads only as one of its 72 strings (`python3 targets/figaro1887polyphone/replay.py --signature`).
+- [x] print: Müller's 1887 display with plaintexts, his credits page and Navarro Leiva's solution index have no reading of 62761 in any of the three notices (see PRIOR_ART.md).
+- [n/a] key-rebuild: every digit of the table already has its published letters; the doubt is which of them the writer meant, not a missing value.
+- [x] retry: all 72 strings were checked against the repository French lexicon (lang/lexicons/fr.json.gz): none is a French word. A name remains the likely reading, but five signs with two or three letters each cannot fix it.
 
 ## Sources and verification
 
-Source gallica.bnf.fr / Bibliothèque nationale de France. Didier Müller cropped and indexed the facsimiles. Daniel Navarro Leiva published comparison transcriptions. Craig Vander Galien directed the AI-assisted reading and takes responsibility for it. [Source index](https://www.apprendre-en-ligne.net/crypto/Figaro/index.php) · [Prior-art checks](../figaro1876/PRIOR_ART.md)
+Source gallica.bnf.fr / Bibliothèque nationale de France. Didier Müller cropped and indexed the facsimiles. Daniel Navarro Leiva published comparison transcriptions. Craig Vander Galien directed the AI-assisted reading and takes responsibility for it. [Source index](https://www.apprendre-en-ligne.net/crypto/Figaro/index.php) · [Prior-art checks](PRIOR_ART.md)
 
-Run `python3 targets/figaro1876/replay.py` from the repository root to compare the transcribed signs with the recorded [key](key.tsv).
+The [key](key.tsv) replay: `python docs/_replay.py figaro1887polyphone --check` applies the key to the transcription and compares the output with the French reading. The first letter of each digit is taken as the key's value and the others are declared as polyphony, so 12 of 15 cipher groups agree only through the declared alternatives; none differs without a mark, and the closing group of 5953 is unread. `python3 targets/figaro1887polyphone/replay.py` also checks the decryption and validation files. The repository's French statistical test reports "too short" for these notices.

@@ -87,7 +87,7 @@
   "prior_solution": {
    "exists": "no",
    "found": "not found",
-   "where": "No earlier reading of the claimed passage was located in the sources listed in ../figaro1876/PRIOR_ART.md."
+   "where": "No earlier reading of the claimed passage was located in the sources listed in PRIOR_ART.md."
   },
   "inputs": [
    "images",
@@ -98,7 +98,7 @@
   "human_role": "Craig Vander Galien directed the work and takes responsibility for the submission.",
   "models": [
    "Gemini (proposed readings)",
-   "Codex (source checks, independent review of the readings, edition and translation)"
+   "Codex (source checks, a second-model review of the readings, edition and translation)"
   ],
   "first_date": "2026-12-11",
   "last_date": "2026-12-11"
@@ -116,7 +116,7 @@
   },
   {
    "kind": "verification",
-   "what": "Compared the signs, literal values and earlier exact-notice records in an independent review of the proposed decipherment.",
+   "what": "Compared the signs, literal values and earlier exact-notice records in a review of the proposed decipherment by a second model (Codex), part of the same toolchain.",
    "result": "worked"
   },
   {
@@ -128,6 +128,16 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 70 tokens, 11 types, fr-modern order 4: reading -2.936 per letter; Verdict: too short.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "Escalation for the closing group 62761 of 5953: confirmed on Müller's crops that the 14 August (5952) and 4 September (5954) notices end with the same five signs; 5952 reads merci l[e]ttres, t'aime comme jamais under the table and names no one; Müller's 1887 display has no plaintext for any of the three, and Ohrner's 27 September reading has no closing group. Enumerated the 72 strings the group allows (replay.py --signature): none is in the French lexicon.",
+   "result": "failed",
+   "technique": [
+    "exhaustive search",
+    "plaintext matching"
+   ]
   }
  ],
  "outcome": {
@@ -166,8 +176,7 @@
    "decipherment with ambiguous key"
   ],
   "verification": [
-   "key confirms",
-   "independent verification"
+   "key confirms"
   ],
   "fraction_read": 0.933333,
   "fraction_read_method": "measured",
@@ -212,15 +221,7 @@
     "reading": "notices/5953/reading.txt",
     "translation": "notices/5953/english.txt",
     "summary": "Sends a beloved a thousand kisses.",
-    "note": "Published reversed polyphonic system. The printed g is read as 9 at the end of two groups. Without those interpretations the first letters of bien-aimée and baisers remain open.",
-    "reading_review": {
-     "grade": "B",
-     "by": "Codex (French and English edition review)",
-     "date": "2026-12-11",
-     "reader_kind": "model",
-     "independent": false,
-     "note": "Published reversed polyphonic system. The printed g is read as 9 at the end of two groups. Without those interpretations the first letters of bien-aimée and baisers remain open."
-    }
+    "note": "Published reversed polyphonic system. The printed g is read as 9 at the end of two groups. Without those interpretations the first letters of bien-aimée and baisers remain open."
    },
    {
     "doc": "5955",
@@ -232,21 +233,14 @@
     "reading": "notices/5955/reading.txt",
     "translation": "notices/5955/english.txt",
     "summary": "Asks when the recipient will return and expresses a longing to embrace her.",
-    "note": "Published reversed polyphonic system. The printed ! takes U in meurs. Every proposed word re-encodes with that convention. Several letters share each digit.",
-    "reading_review": {
-     "grade": "A",
-     "by": "Codex (French and English edition review)",
-     "date": "2026-12-11",
-     "reader_kind": "model",
-     "independent": false,
-     "note": "Published reversed polyphonic system. The printed ! takes U in meurs. Every proposed word re-encodes with that convention. Several letters share each digit."
-    }
+    "note": "Published reversed polyphonic system. The printed ! takes U in meurs. Every proposed word re-encodes with that convention. Several letters share each digit."
    }
   ],
   "gaps": [
    {
-    "item": "The final group in the 21 August notice may be a signature. Its reading is unknown.",
-    "blocker": "too-short"
+    "item": "The closing group 62761 of the 21 August notice (five signs), probably a signature: it also closes the 14 August and 4 September notices.",
+    "blocker": "too-short",
+    "detail": "Read backwards under the published table it allows 72 letter strings, none a French word in the repository lexicon; name forms such as Tonio and Tonie cannot be told apart from the text. The sibling notices repeat the same signs and name no one; the 27 September notice read by Noah Ohrner has no closing group."
    }
   ]
  }

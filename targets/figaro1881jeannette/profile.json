@@ -59,17 +59,18 @@
   "prior_solution": {
    "exists": "no",
    "found": "not found",
-   "where": "No earlier reading of the claimed passage was located in the sources listed in ../figaro1876/PRIOR_ART.md."
+   "where": "No earlier reading of this notice was located in the sources listed in PRIOR_ART.md. Didier Müller's ARISTE table [2210], the key used here, was published before this work; no reading of this notice with it was found."
   },
   "inputs": [
    "images",
-   "transcription"
+   "transcription",
+   "published key"
   ],
-  "attack": "ciphertext-only",
+  "attack": "published key",
   "human_role": "Craig Vander Galien directed the work and takes responsibility for the submission.",
   "models": [
    "Gemini (proposed readings)",
-   "Codex (source checks, independent review of the readings, edition and translation)"
+   "Codex (source checks, a second-model review of the readings, edition and translation)"
   ],
   "first_date": "2026-12-11",
   "last_date": "2026-12-11"
@@ -81,16 +82,16 @@
    "result": "worked"
   },
   {
-   "kind": "hypothesis",
-   "what": "Reverse each word, then exchange the pairs A/D, E/L, I/J, O/Q and U/V. The other observed letters remain fixed. The printed initials and 17 are in clear.",
+   "kind": "key from source",
+   "what": "Applied Didier Müller's published ARISTE table [2210] (A/D, B/C, E/L, I/J, O/Q, U/V, Y/Z, words not reversed) with each cipher word read backwards. Seven of the eight words read as French; the B/C pair gives ébrire for écrire, so it was dropped and C kept as C. The work record does not show the key found independently of the table: the first general substitution search that included the notice records no reading of it.",
    "result": "worked",
    "technique": [
-    "key-structure hypothesis"
+    "key matching"
    ]
   },
   {
    "kind": "verification",
-   "what": "Compared the signs, literal values and earlier exact-notice records in an independent review of the proposed decipherment.",
+   "what": "Compared the signs, literal values and earlier exact-notice records in a review of the proposed decipherment by a second model (Codex), part of the same toolchain.",
    "result": "worked"
   },
   {
@@ -119,30 +120,29 @@
   },
   "class": "read",
   "key": "recovered",
-  "method": "key recovered from ciphertext-only",
-  "method_basis": "Reverse each word, then exchange the pairs A/D, E/L, I/J, O/Q and U/V. The other observed letters remain fixed. The printed initials and 17 are in clear.",
+  "method": "read after matching with key from external sources",
+  "method_basis": "Didier Müller's published ARISTE table [2210] with each word read backwards and its B/C pair dropped. The work record does not show the key found independently of the table.",
   "parts": [
    {
     "label": "5696 · LTTLNNDLI",
-    "method": "key recovered from ciphertext-only",
+    "method": "read after matching with key from external sources",
     "extent": "complete",
-    "basis": "Reverse each word and exchange five vowel pairs. The published ARISTE table has the same vowel pairs, but its B/C swap would give ébrire here. The numeral and final initials are in clear."
+    "basis": "Müller's ARISTE vowel pairs with each word reversed; the ARISTE B/C swap would give ébrire here and is not used. The numeral and final initials are in clear."
    }
   ],
   "contribution": [
    "transcription",
-   "key recovered"
+   "key extended or corrected"
   ],
   "verification": [
-   "key confirms",
-   "independent verification"
+   "key confirms"
   ],
   "fraction_read": 1.0,
   "fraction_read_method": "measured",
   "fraction_read_unit": "tokens",
   "fraction_read_source": "46 of 46 cipher signs lie in interpreted passages. Clear print is excluded.",
   "key_file": "key.tsv",
-  "key_evidence": "The key and sign-by-sign decryption record the printed evidence. Reverse each word, then exchange the pairs A/D, E/L, I/J, O/Q and U/V. The other observed letters remain fixed. The printed initials and 17 are in clear.",
+  "key_evidence": "The key and sign-by-sign decryption record the printed evidence. Müller's ARISTE vowel pairs with each word reversed; B and C unchanged (C in écrire). All eight cipher words read as French.",
   "provenance": "contributed",
   "credits": [
    {
@@ -152,9 +152,9 @@
    },
    {
     "who": "didier-muller",
-    "role": "pointer",
-    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php",
-    "note": "Cropped and indexed the newspaper facsimiles. Published the related ARISTE table."
+    "role": "key or decipherment used",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/codes.php",
+    "note": "Published the ARISTE table [2210], applied here with each word reversed and the B/C pair dropped. Cropped and indexed the newspaper facsimiles."
    },
    {
     "who": "daniel-navarro-leiva",
@@ -174,15 +174,7 @@
     "reading": "notices/5696/reading.txt",
     "translation": "notices/5696/english.txt",
     "summary": "Asks Jeannette about her silence and health, repeats a declaration of love and asks where to write.",
-    "note": "Reverse each word and exchange five vowel pairs. The published ARISTE table has the same vowel pairs, but its B/C swap would give ébrire here. The numeral and final initials are in clear.",
-    "reading_review": {
-     "grade": "A",
-     "by": "Codex (French and English edition review)",
-     "date": "2026-12-11",
-     "reader_kind": "model",
-     "independent": false,
-     "note": "Reverse each word and exchange five vowel pairs. The published ARISTE table has the same vowel pairs, but its B/C swap would give ébrire here. The numeral and final initials are in clear."
-    }
+    "note": "Müller's ARISTE vowel pairs with each word reversed; the ARISTE B/C swap would give ébrire here and is not used. The numeral and final initials are in clear."
    }
   ]
  }

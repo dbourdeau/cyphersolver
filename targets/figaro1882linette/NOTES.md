@@ -20,6 +20,6 @@ The alphabet outside the observed signs follows from the proposed rule. A second
 
 ## Sources and verification
 
-Source gallica.bnf.fr / Bibliothèque nationale de France. Didier Müller cropped and indexed the facsimiles. Daniel Navarro Leiva published comparison transcriptions. Craig Vander Galien directed the AI-assisted reading and takes responsibility for it. [Source index](https://www.apprendre-en-ligne.net/crypto/Figaro/index.php) · [Prior-art checks](../figaro1876/PRIOR_ART.md)
+Source gallica.bnf.fr / Bibliothèque nationale de France. Didier Müller cropped and indexed the facsimiles. Daniel Navarro Leiva published comparison transcriptions. Craig Vander Galien directed the AI-assisted reading and takes responsibility for it. [Source index](https://www.apprendre-en-ligne.net/crypto/Figaro/index.php) · [Prior-art checks](PRIOR_ART.md)
 
-Run `python3 targets/figaro1876/replay.py` from the repository root to compare the transcribed signs with the recorded [key](key.tsv).
+The [key](key.tsv) replay: `python docs/_replay.py figaro1882linette --check` applies the key to the transcription and compares the output with the French reading: all 25 numbers are the key's output. `python3 targets/figaro1882linette/replay.py` also checks the decryption and validation files and that the key follows the stated alphabet rule. The repository's French statistical test reports "too short" for this notice.
