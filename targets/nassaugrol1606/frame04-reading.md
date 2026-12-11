@@ -599,9 +599,13 @@ has a relatively even foot, whereas the dark
 ink in the reply cell thickens the turn where
 its left upright meets the foot. A separate
 interior point would give p. The crop leaves
-the patch's status uncertain. The last bracket's interior is
-lighter and shows no isolated point comparable to the
-one in the first corner for s. Both counts are uncertain,
+the patch's status uncertain. Compare the last bracket
+(x=1718–1734, y=888–907) with the first sign of
+*lichen* at the next line's start (x=1300–1333,
+y=879–905). Both open to the right. In *lichen*
+a compact dot is separated from the dark stem.
+The reply bracket has only a diffuse grey area
+where that dot would sit. Both counts are uncertain,
 so *S. F. L.* remains outside the strict replay. The
 clear *E. L. L.* earlier in the same sentence establishes
 the use of an abbreviated address. The contemporary
