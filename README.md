@@ -1470,7 +1470,7 @@ cd richelieu && pip install requests && python build_ngrams.py && python solve.p
   ciphertext was looked at on a scan, facsimile or printed transcription, with where, how much cipher, and that no
   decipherment is on or with it (an archive-only item may say "not online" if it carries `access: "archive"` and
   quotes the archive's description); (2) **prior art**, each searched and its result written: the DECODE record,
-  Tomokiyo's cryptiana, Lasry's papers and GL.htm, the printed calendar or edition (a calendar's "cipher
+  Tomokiyo's cryptiana, Lasry's papers and GL.htm, ww1ciphers.com for any 1914-1919 message (added 11 Dec 2026), the printed calendar or edition (a calendar's "cipher
   undeciphered" usually means the editor deciphered it and printed the text), and the literature (HistoCrypt,
   Cryptologia, a scholar search); (3) **key check**: any key is recorded, in the volume (`vetting.key_in_volume`, "key in volume" pill) or held here, on DECODE or in print (`vetting.key_held`, "key held" pill), with whether it was tested. A key does not disqualify a lead (rule widened 3 Nov 2026, Daniel Bourdeau) as long as no decipherment or printed text is known; `key_lookup` closes only a text whose reading with that key is on record;
   (4) **duplicates**: `research/archive_sweep_2026-10/known.py` run on the shelfmark, DECODE ids, correspondents and
