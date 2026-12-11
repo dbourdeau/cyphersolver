@@ -123,3 +123,23 @@ decipherment of R9520 still needs to be checked against the
 banking-order lead and the thousand-ducat request.
 [Academy catalogue, PDF p. 526](https://www.rah.es/wp-content/uploads/2016/11/SalazaryCastro_22_nov_2016.pdf#page=526)
 · [Tomokiyo, Juan Manuel letters in DECODE](https://cryptiana.web.fc2.com/code/AlonsoSanchez.htm)
+
+## Venetian reports of 2 May and 11 June 1522
+
+Sanuto, volume 33, col. 217, summarizes an Alvise Gradenigo dispatch
+from Rome dated 30 April under the entry for **2 May**. It names Juan
+Manuel as the imperial ambassador and says he declined to order four
+imperial galleys to escort two galleys the cardinals were preparing to
+send to Barcelona. In the same dispatch, Gradenigo reports a separate
+allegation that Giulio de' Medici had withheld funds the four cardinals
+had directed him to send to Bologna to pay troops.
+
+On **11 June**, col. 290, Sanuto summarizes further Gradenigo dispatches
+from Rome. Gradenigo reports that after the sack of Genoa, Juan Manuel
+said he would have preferred a levy of 200,000 ducats to pay the troops.
+These reports independently place the full name and office in Venetian
+correspondence from Rome and document distinct military financing
+episodes near Giulio's letter. Neither summary mentions Schiner's
+1,000-ducat loan or ties Juan Manuel to it.
+[Sanuto, May entry](https://upload.wikimedia.org/wikipedia/commons/1/13/I_diarii_di_Marino_Sanuto_%28IA_idiariidimarinos33sanu%29.pdf#page=121)
+· [Sanuto, June entry](https://upload.wikimedia.org/wikipedia/commons/1/13/I_diarii_di_Marino_Sanuto_%28IA_idiariidimarinos33sanu%29.pdf#page=157)
