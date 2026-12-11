@@ -78,7 +78,7 @@ from the 1918 *Libro Rojo* (Internet Archive text, [sources.tsv](sources.tsv)):
 | Unedited image-only witnesses under the key | witness A −5.148, witness B −5.191 (log10 per 4-gram) |
 | Random reciprocal keys, 2,000 per witness | mean −7.71; best −6.79 and −6.70; none as high; z 18.7 and 18.1 |
 | Ciphertext shuffled under the key, 2,000 per witness | mean −6.79 and −6.74; none as high; z 28.6 and 25.6 |
-| Planted | *Libro Rojo* passages of the same length enciphered with the key and corrupted at the witnesses' difference from the reread transcription (11.2% and 15.2%): medians −4.85 and −5.17, the level of the witnesses |
+| Planted | *Libro Rojo* passages of the same length enciphered with the key and corrupted at the witnesses' difference from the reread transcription (11.2% and 15.2%): medians −4.85 and −5.17 (5th–95th percentile −5.04 to −4.65 and −5.35 to −5.00): witness B falls inside its range, witness A (−5.148) a little below it |
 | Repository test | `docs/_validate.py` on every legible sign of the reread transcription with the unedited key (1,070 tokens, 24 types): −2.218 per letter against −7.696 for random keys (z 7.1) and a best of −4.475 for a key annealed onto shuffled ciphertext (z 30.6); verdict *pass* |
 
 Limits. The witness scores test the key, not the 61 repairs. The reread transcription was settled with the decoded
