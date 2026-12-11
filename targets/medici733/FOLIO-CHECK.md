@@ -1057,3 +1057,52 @@ for n in range(4,9):
    if n>=7:pairs.append((rows[i]['line'],rows[i]['position'],rows[j]['line'],rows[j]['position'],a,b))
  print(n,c,pairs)
 ~~~
+
+### The different signs before the seven-sign cross-face repeat
+
+The longest exact cross-face repeat at r6.21 and
+v2.16 has a classified predecessor in each copy.
+At r6.20 the double cup and two upper ticks are
+foreground. At v2.14 the upper seven and right
+terminal are foreground. These are genuinely
+different forms. The intervening label v2.15 has
+already been excluded from the verso stream as
+recto show-through.
+
+Equating the predecessor families would create
+an eight-sign repeat. In the current export there
+are eight distinct pairs of positions where these
+two families differ within an otherwise matching
+two-sign window. Only r6.20/v2.14 survives at
+widths three through eight. There is therefore no
+second longer context to corroborate the proposed
+equivalence.
+
+~~~sh
+python inspect_signs.py /path/to/scans repeat-predecessors.png r6.19 r6.20 r6.21 v2.13 v2.14 v2.15 v2.16
+python - <<'PY'
+from collections import defaultdict
+from itertools import combinations
+
+from last_line import transcription
+
+rows = list(transcription())
+pair = {"r6.20", "v2.22"}
+for width in range(2, 9):
+    groups = defaultdict(list)
+    for i in range(len(rows) - width + 1):
+        window = rows[i:i + width]
+        forms = tuple(r[5] for r in window)
+        if window[0][0] == window[-1][0] and "?" not in forms:
+            merged = tuple("r6.20" if f in pair else f for f in forms)
+            groups[merged].append((i, forms))
+    witnesses = set()
+    for group in groups.values():
+        for (i, a), (j, b) in combinations(group, 2):
+            differences = [k for k, (x, y) in enumerate(zip(a, b)) if x != y]
+            if j - i >= width and len(differences) == 1:
+                k = differences[0]
+                witnesses.add((rows[i + k][2], rows[j + k][2]))
+    print(width, sorted(witnesses))
+PY
+~~~

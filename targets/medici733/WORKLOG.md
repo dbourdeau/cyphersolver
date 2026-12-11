@@ -245,3 +245,5 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 2026-12-12 — Replayed the one-skip control on decoded values in letter 734. The key reveals a seven-letter repeat interrupted by a known null and a separate seven-letter match obtained by skipping an ordinary letter.
 
 - 2026-12-12 — Used the 734 key to check all disjoint one-sign differences at widths four through eight. Six of 85 four-sign comparisons decode identically, as does the single seven-sign comparison.
+
+- 2026-12-12 — Checked the different predecessors of the longest cross-face repeat and searched for independent substitutions of their two families. Only the original positions match in windows three signs or longer.
