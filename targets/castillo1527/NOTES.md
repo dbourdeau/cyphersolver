@@ -5973,3 +5973,41 @@ for index in (431, 435):
                 print(start + offset + 1, word["reading"], value)
     print(sign, signs.count(sign), dict(counts))
 ~~~
+
+### A 1527 comparator for freight and passage
+
+A Mexico City deed of 3 August 1527 records Antonio de
+Luzcano, former master of the *San Antón*, acknowledging
+250 pesos de oro for Leonor de Salcedo's *flete e pasaje*
+from Santo Domingo to Medellín. This supplies a same-year
+example of the combined formula on a voyage out of Santo
+Domingo. It concerns another ship and route and gives no
+independent evidence for either 520 or 530 pesos in Castillo.
+[Encontra y Vilalta, appendix entry for 3 August 1527, Juan Fernández del Castillo protocol II, fols. 335v–336r](https://www.academia.edu/128706008/Tesis_pdf_1_Mar%C3%ADa_jos%C3%A9_Encontra_y_Vilalta)
+
+Withhold signs 142–158 and 179–204. Both faces independently
+give `por?le??e?asta?ue` for the first span. The unshortened
+span accepts *por fleyte hasta que* at zero edits. *Por flete
+hasta que* costs one. *Por flete e pasaje* costs two, *por
+pasaje e flete* seven, and *por flete e pasaje hasta que*
+six. The comparator supplies a plausible freight formula
+for the period, while Castillo's sign sequence favors
+the transition *hasta que*.
+
+~~~python
+from capacity_check import distance, normalize, pattern_at, sign_evidence
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+excluded = ((142, 158), (179, 204))
+outside = [w for w in rows("word_alignment.tsv")
+           if all(int(w["last"]) < a or int(w["first"]) > b for a, b in excluded)]
+for face in ("179r", "179v"):
+    words = [w for w in outside
+             if w["from"].startswith(face) and w["to"].startswith(face)]
+    mask, _ = pattern_at(signs, sign_evidence(signs, words), 142, 158)
+    print(face, mask)
+    for phrase in ("por fleyte hasta que", "por flete hasta que", "por flete e pasaje",
+                   "por pasaje e flete", "por flete e pasaje hasta que"):
+        print(phrase, distance(mask, normalize("".join(phrase.split()))))
+~~~
