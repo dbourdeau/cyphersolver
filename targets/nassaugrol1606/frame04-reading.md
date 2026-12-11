@@ -264,9 +264,14 @@ compact point above its foot and to the left of its
 upright. This gives r under the lower grid. The
 preceding cup has a clear interior comparable to
 the bare f in *nottvrft*. It is copied with zero
-points. Ink inside the following box is heavier
-and its point count remains open, leaving the
-proposed o provisional. The
+points. The following box has darker ink against
+the right side of its interior (x=1925–1948,
+y=970–992). The o of *Grol* in the dateline
+(x=1671–1683, y=1336–1354) has a comparable
+interior darkening beside a clearly closed box.
+In the line-end form the darkening runs farther
+into the upright, so its point count remains open
+and the proposed o stays provisional. The
 bracket in the continuation (x=1300–1374, y=967–997)
 has a heavier top and a less distinct interior.
 Its proposed r and several other dots remain uncertain.
