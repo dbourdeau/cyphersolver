@@ -867,7 +867,14 @@ cell and the final arch each have a compact point
 below the top bar. The seventh arch, for d, has a
 clearer interior. The sign copy now records one point
 for both n values. The final four cells fit *eren*,
-with the two r points and the opening v still uncertain. The passage adds a possible reference
+with the opening v and the second r still uncertain.
+The first r (x=1631–1649, y=1079–1097) has a compact
+point toward the left of the cell, comparable to the
+dotted bracket in *Grol* (x=1661–1674, y=1335–1353).
+The h bracket beside it has a clearer interior. The
+later r candidate (x=1688–1699, y=1086–1100) has less
+separation between the interior ink and the foot.
+The replay records one point only for the first r. The passage adds a possible reference
 to hindrance, with the subject and object still open.
 
 The line with *verhinderen* also has a five-cell group
