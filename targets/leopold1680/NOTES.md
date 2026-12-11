@@ -712,3 +712,55 @@ the preceding comparison.
     if row[:2] == (6, 4):
         return {111, 181}
 ~~~
+
+### 12 December 2026 — Testing the remaining repeat across line breaks
+
+The full BNE page still returns HTTP 403. With the two
+previous image restrictions in place, the unrestricted
+comparison allows a three-group repeat beginning at line
+8 group 13 and line 15 group 2. Its reading of **104?**
+as **111** requires changing two digits. Test each of the
+three remaining uncertain numerals with at most one digit
+substitution, insertion, deletion or adjacent transposition.
+This is a sensitivity test for transcription mistakes.
+
+Under that rule the only compatible triple is the exact
+**59 129 104** at line 18 groups 1 and 10, even when
+physical line breaks are joined. There is no compatible
+four-group repeat. The unrestricted result still applies
+if two or more digits of **104?** have been misread.
+The scan is needed to settle that numeral.
+[BNE page viewer](https://bnedigital.bne.es/bd/es/viewer?id=29736cc9-91f0-4f84-b38e-93bb5f93f932)
+
+Replay from the target directory.
+
+~~~python
+from itertools import combinations
+from check_candidates import read_groups
+
+def choices(row):
+    line, column, value, uncertain = row
+    if (line, column) == (6, 4):
+        return {111, 181}
+    if (line, column) == (19, 2):
+        return set(range(100, 200, 10))
+    if not uncertain:
+        return {value}
+    written = str(value)
+    digits = "0123456789"
+    nearby = {written}
+    for i in range(len(written)):
+        nearby.add(written[:i] + written[i+1:])
+        nearby.update(written[:i] + d + written[i+1:] for d in digits)
+    for i in range(len(written) + 1):
+        nearby.update(written[:i] + d + written[i:] for d in digits)
+    for i in range(len(written) - 1):
+        nearby.add(written[:i] + written[i+1] + written[i] + written[i+2:])
+    return {int(n) for n in nearby if n and not n.startswith("0")}
+
+rows = read_groups()
+for size in (3, 4):
+    windows = [rows[i:i+size] for i in range(len(rows)-size+1)]
+    print(size, [(a[0][:2], b[0][:2]) for a, b in combinations(windows, 2)
+                 if all(choices(x) & choices(y) for x, y in zip(a, b, strict=True))])
+~~~
