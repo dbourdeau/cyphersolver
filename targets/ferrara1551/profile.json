@@ -169,11 +169,11 @@
         "translation": "translation_en.md",
         "reading_review": {
           "grade": "B",
-          "by": "OpenAI Codex (edition review)",
+          "by": "PR review of #1875 (AI agent, for the maintainers); not a person",
           "reader_kind": "model",
-          "independent": false,
+          "independent": true,
           "date": "2026-12-11",
-          "note": "Checked the English against the published Italian, the division into memorandum and letter, and the keyed passage positions. The complete reading derives from the printed edition."
+          "note": "The running Italian is Canestrini and Desjardins III, doc. X (pp. 275-277), checked against the archive.org text; it makes sense throughout. verify.py reruns (84 lines replay; 90 words in 21 ordered matches, 23 in wholly reserved spans). Lines 1-2 of 86r checked on the ASF image: the figures agree with transcription.tsv. Neighbouring cc. 85r-v and 88r carry no decipherment slip. Earlier review: OpenAI Codex (edition review), the submitter's own tool, grade B."
         },
         "note": "Complete through the published text. The independent figure key yields 90 secure words in 21 matched passages."
       }
