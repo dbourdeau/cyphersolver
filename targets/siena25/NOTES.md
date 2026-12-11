@@ -142,3 +142,25 @@ with both one word and two. It supplies no independent
 evidence for joining them as a compound verb.
 [Photograph](https://cyphersolver.com/siena25_no25.jpg)
 · [Sign transcription](transcripts/no25.txt)
+
+### Titles in letters about the proposed July journey
+
+In the dispatch from Lucca on 1 July 1432, Giovanni da
+Massa calls the ruler *lo 'mperadore* when describing
+the nobles in his council and their accommodation
+requirements. Herre prints the phrase from the original
+letter, now cited as ASS, Concistoro 1926, no. 40.
+Sigismund's own 7 July letter from Peccioli says
+Giovanni will report the route to Siena. Its closing
+formula calls Sigismund *dominus rex*. Those forms
+show that the same person could be described with
+different titles in correspondence about the journey.
+
+On no. 25, the opening writes out *questo signiore*
+in cipher letters. The next *questo* precedes a single
+unassigned sign. The parallel letters offer titles
+that could fit this context, alongside the possibility
+that *questo* stands alone. Neither letter supplies
+an equation between any title and the barred oval.
+[Herre, 1 July letter, p. 351 and note](https://www.rbmonline.cz/portal/book/1511?lpage=351)
+· [Herre, 7 July letter, p. 357](https://www.rbmonline.cz/portal/book/1511?lpage=357)
