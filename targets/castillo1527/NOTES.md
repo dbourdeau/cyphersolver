@@ -5608,3 +5608,26 @@ for sample in (masks[:1], masks[1:], masks):
             print(size, winners)
             break
 ~~~
+
+### Readings that supply the decisive freight signs
+
+The three sign classes required to admit *trinta* have
+the following witnesses in the held-out price test.
+Numbers in parentheses are one-based body positions.
+
+| Price sign | Outside recto witnesses | Outside verso witnesses |
+| --- | --- | --- |
+| 216, **30** → u | *que* (124, 306, 337, 352), *Honduras* (325), *avía* (340), *governador* (358) | *cavallo* (398), *provincia* (409), *unos* (427), *que* (477), *pueblos* (534), *mui* (562), *muerte* (585) |
+| 217, **8bar** → e | *es* (11), *en* (111) | None |
+| 221, **hash** → e | *saber* (25), *quisiese* (134), *puerto* (291), *el* (312), *que* (338), *governador* (359) | *setenta* (387), *que* (440, 478), *sabiendo* (504), *ciertas* (512), *muerte* (586), *Hernandes* (600) |
+
+The middle value relies on two short function words
+on the recto. The first and last each recur in several
+other words on both faces. In particular, even if *es*
+and *en* are dropped, the other two classes still
+exclude an exact reading of *trinta* on either face.
+
+To replay, use each face's `source` list from the
+100–999 test. For each price position in 216, 217 and 221,
+list the positions of its reviewed sign within those
+words whose status is `read`.
