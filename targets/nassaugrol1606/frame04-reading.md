@@ -303,7 +303,13 @@ Frame 4 x=1594–1693, y=1533–1555 contains eleven alphabetic
 cells after clear *der*. The outlines fit *ertzhertzog*,
 modern *Erzherzog* (“archduke”). In particular there are two
 ┌ ∪ sequences, consistent with t-z in each part of the title.
-The replay retains the uncertain dots. The following words
+In frame 3 (x=1578–1693, y=1512–1545) both sequences
+show the same left upright and top bar followed by a
+cup with a heavier right side. Frame 4 shows the same
+order. The first and sixth cells are boxed, as expected
+for the repeated e. The lower grid admits all eleven
+letters of `ertzhertzog` at their recorded positions.
+The replay retains the uncertain dots of both pairs. The following words
 appear to read *den gleichen thun wird*. This gives a
 possible “when the archduke does the same” in the line
 following the enemy sign. It supplies a comparison between
