@@ -9882,3 +9882,50 @@ sign and its point. Compare r.1.13–16 and r.3.5–7
 with the accepted alignment before interpreting
 the boundaries.
 [Colour recto, PDF p. 60](https://www.archivonacional.go.cr/web/educativo/catalogo_pacifico.pdf#page=60)
+
+### The shared suffix of the two proposed como groups
+
+The four signs at 32–35 give `?omo`. The four at
+525–528 give `eomo`. They share the middle `pDouble`
+sign. Both **o** positions use different signs in
+the two groups, and each of those four signs gives
+**o** independently on both faces. Thus the shared
+suffix is visible in the key replay even though
+the cipher groups differ.
+
+| Offset | Opening sign | Other sign | Distinct recto and verso word types, opening sign | Distinct recto and verso word types, other sign |
+| --- | --- | --- | --- | --- |
+| 1 | `clusteredLoop` | `kinkTwo` | none | e in 3 and 3 |
+| 2 | `tDouble` | `triangle` | o in 6 and 1 | o in 7 and 4 |
+| 3 | `pDouble` | `pDouble` | m in 1 and 3 | m in 1 and 3 |
+| 4 | `hashE` | `26` | o in 11 and 6 | o in 3 and 1 |
+
+The parallel helps establish *-omo*. It supplies no
+independent **c** for either initial. In particular,
+the opening loop remains unvalued, while the connector
+after *personas* still has an **e** conflict.
+
+Replay from this directory. The two proposed groups
+are absent from the evidence because both are probable.
+
+~~~python
+from collections import defaultdict
+from capacity_check import normalize
+from replay import rows
+
+signs = [s for r in rows("decipherment.tsv") for s in r["reviewed_groups"].split()]
+for face in ("179r", "179v"):
+    evidence = defaultdict(set)
+    for word in rows("word_alignment.tsv"):
+        if word["status"] != "read" or not all(
+            word[k].startswith(face) for k in ("from", "to")
+        ):
+            continue
+        a, b = int(word["first"]), int(word["last"])
+        spelling = normalize(word["reading"])
+        for sign, letter in zip(signs[a-1:b], spelling, strict=True):
+            evidence[sign, letter].add(spelling)
+    for pos in (*range(32, 36), *range(525, 529)):
+        sign = signs[pos-1]
+        print(face, pos, sign, [(c, len(v)) for (s, c), v in evidence.items() if s == sign])
+~~~
