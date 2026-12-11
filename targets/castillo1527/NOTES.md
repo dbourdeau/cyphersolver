@@ -1686,7 +1686,8 @@ accepted recto words give `?o?rnador` for the second office title.
 Both *gobernador* and *governador* fit by leaving out either their
 third letter or their **e**. The verso instead gives `?obrnador`.
 Its **b** comes from position 448 in *poblados*, the only other
-occurrence of the sign at 552. With the **b** retained, only
+occurrence of the sign at 552 in a word marked read. The same
+sign at 85 belongs to the provisional *trabajo*. With the **b** retained, only
 *gobernador* with its **e** omitted fits. Withhold *poblados* as
 well and the verso no longer distinguishes the two spellings.
 This locates the possible missing vowel, conditional on the
@@ -2195,4 +2196,47 @@ for face in ("179r", "179v"):
              and all(int(w["last"]) < a or int(w["first"]) > b
                      for a, b in ((426, 456), (533, 539)))]
     print(face, pattern_at(signs, sign_evidence(signs, words), 426, 455))
+```
+
+### 2026-12-12 — The shared sign in *poblados*, *gobernador* and *trabajo*
+
+The reviewed `bar4low` occurs at exactly three positions:
+85 in the proposed *trabajo*, 448 in *poblados* and 552
+in the proposed *gobernador*. The latter two call for **b**.
+The first calls for **j**, so the graphic class cannot give
+all three editorial readings with a single value. An
+earlier note counted the other accepted instance at 448.
+Position 85 also has to be considered when evaluating the
+shared class.
+
+With the voyage phrase, both town passages and the later
+office title withheld, the remaining accepted words give
+`po?lados` with 2, 17, 0, 4, 12, 7, 3 and 11 witnesses.
+*poblados* is the only exact fit in the project Spanish
+lexicon, with one wildcard. The regional corpus used in the
+earlier town comparison has no exact fit. The lexical
+evidence supports **b** at 448 without drawing it from the
+proposed office title. The conflicting **j** in *trabajo*
+remains conjectural.
+
+Run from this directory:
+
+```python
+import gzip
+import json
+import re
+
+from capacity_check import normalize, pattern_at, sign_evidence
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+omitted = ((74, 88), (426, 456), (533, 539), (550, 558))
+words = [w for w in rows("word_alignment.tsv")
+         if all(int(w["last"]) < lo or int(w["first"]) > hi for lo, hi in omitted)]
+pattern, counts = pattern_at(signs, sign_evidence(signs, words), 446, 453)
+print(pattern, counts)
+print([i for i, s in enumerate(signs, 1) if s == "bar4low"])
+with gzip.open("../../lang/lexicons/es.json.gz", "rt") as handle:
+    vocab = {normalize(word) for word in json.load(handle) if word.isalpha()}
+print(sorted(word for word in vocab if re.fullmatch(pattern.replace("?", "."), word)))
 ```
