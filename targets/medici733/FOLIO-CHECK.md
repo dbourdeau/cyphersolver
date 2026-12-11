@@ -1455,3 +1455,22 @@ a second example for the full observed form.
 python inspect_signs.py SCANS line12-corner.png \
     r12.17 r6.1 v12.5 r15.26 v5.27 r10.20
 ~~~
+
+### Two more right-hand bowls with left feet
+
+At r17.11 and v10.7, the foreground has a broad
+right-hand bowl, a short descending stem and a short
+horizontal projection to the left. The longer hooked
+stroke below r17.11 and the oblique at v10.7 are
+darker on their respective reverse faces. The short
+stems and left feet match r3.10, r7.34 and v5.12 in
+family r10.18. The tall staffs at v3.13 and v1.2
+have smaller loops relative to their stems. Add
+r17.11 and v10.7 to r10.18. The coordinate export
+now assigns 868 of 1,107 signs in 97 families.
+
+~~~sh
+python inspect_signs.py SCANS bowls.png \
+    r17.11 v10.7 r3.10 r7.34 v5.12 v3.13 v1.2
+python last_line.py > reviewed.tsv
+~~~
