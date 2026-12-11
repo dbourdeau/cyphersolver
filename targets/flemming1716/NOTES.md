@@ -357,6 +357,8 @@ decodes to the same French; the P.S. of 03-0356 is a separately enciphered copy 
 the clear sentence before it a decoy for interceptors ("ie ne dis ceci que pour donner le change à ceux qui pourroient
 intercepter cette lettre"). Applications of the known key, not held-out tests.
 
+Running `manteuffel-aug1716b/verify.py` on Windows: `python -I` ignores `PYTHONUTF8`, so the frozen scripts read files as cp1252 and every decryption reports DIFFERS. Use `python -X utf8 -I verify.py` there; with that, all five decryptions and the scores in `SCORES.tsv` reproduce exactly (reviewer's rerun, 11 Dec 2026). The script itself is frozen and was not changed. The cover scores (0.90-0.97) measure French-word coverage of the decode, not the share read (0.748 strict).
+
 ## Files
 
 - `key/key_v1.tsv`: the key, with the source of every value (slip or ours).
