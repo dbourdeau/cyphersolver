@@ -184,3 +184,5 @@
 - 2026-12-12 — Tested all landing-date boundaries and individual position masks. On the verso, weakening circM at 70 alone admits the January alternative.
 
 - 2026-12-12 — Identified Cisneros, town notary Cristóbal de la Torre and the original Trujillo recibimientos cited in the 1550 treasury certificate. The record dates admission to office.
+
+- 2026-12-12 — Found a dated Trujillo instrument by Cristóbal de la Torre and Cereceda’s July authority to recover the treasury books from him.

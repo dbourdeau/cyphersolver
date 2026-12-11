@@ -6396,3 +6396,24 @@ accounts showed no local payment of Castillo's or Ibarra's
 finding about the shipowner's freight or Castillo's payment
 under the bond.
 [Printed certificate, ff. 129–130, PDF pp. 199–200](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=199)
+
+### De la Torre's custody of the Trujillo accounts
+
+A printed act dated **29 April 1526** at Trujillo names
+Cristóbal de la Torre as the public notary issuing Fernando
+Saavedra's provision for the settlement in Olancho. It gives
+a dated example of his work before the three officers'
+admission in 1527.
+[Revista del Archivo y Biblioteca Nacionales, December 1930, PDF p. 8](https://tzibalnaah.unah.edu.hn/bitstream/handle/123456789/12825/Rabinah19301206_.pdf?isAllowed=y&sequence=2#page=8)
+
+A separate power of attorney from **15 July 1527** adds a
+possible route to the early treasury records. In León,
+Cereceda said that, on leaving Trujillo, he had delegated the
+accountant's office to de la Torre. He revoked that authority
+and authorized the new deputy to collect the treasury books
+from de la Torre and anyone else holding them. The power
+does not date Cereceda's departure or attest that the books
+were delivered. It identifies a contemporary custodian to
+look for in receipts or inventories of the early accounts.
+Neither document gives Castillo's landing day.
+[Cereceda's power of attorney, f. 124v, PDF p. 195](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=195)
