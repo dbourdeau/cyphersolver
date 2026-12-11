@@ -1057,3 +1057,30 @@ for j, omitted in enumerate(second):
     print(omitted[2], sum(a != b and "?" not in (a, b) for a, b in pairs),
           sum("?" in (a, b) for a, b in pairs))
 ~~~
+
+### The verso witness and the tied recto omissions
+
+The current export confirms **v8.17** as the overbarred seven
+**r10.22**, the same family as **r9.28**. Under the alignment
+that sets aside **r19.12**, this independently classified
+sign predicts an overbarred seven at **r19.11**, where the
+short detached bar is visible but the base is obscured.
+Under the alignment that sets aside **r19.11**, it predicts
+the same family at **r19.12**, where the two tall ticks are
+secure and have a different shape. This is additional support
+for the first alignment at the level of the upper mark.
+
+The older three-way graphic table calls the following
+correspondence strong. In the current export **v8.18** is
+still unassigned, so it cannot add an exact family match to
+**r9.29 / r19.13**. The possible ring at **v8.20** also
+remains unassigned and cannot decide **r19.14**. This limits
+the verso evidence to the overbarred sign at the disputed
+offset. The recto family tie therefore remains unresolved.
+
+~~~sh
+python targets/medici733/last_line.py | awk -F '\t' \
+    '$3 ~ /^(v8\.(17|18|19|20)|r19\.(11|12|13|14)|r9\.(28|29|30))$/ {print $3, $6, $7, $8}'
+python targets/medici733/inspect_signs.py SCANS /tmp/medici-offset-verso.jpg \
+    v8.17 r9.28 r19.11 r19.12 v8.18 r9.29 r19.13 v8.20 r9.30 r19.14
+~~~
