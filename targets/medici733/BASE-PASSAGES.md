@@ -743,3 +743,79 @@ for face, line, start, end in (("r", "6", 945, 1178), ("v", "2", 702, 934)):
     print(face, line, median(spacings), max(spacings), spacings[first:last])
     print("preceding", spacings[first-1], "following", spacings[last:last+1])
 ~~~
+
+### Leading and trailing gaps at the other exact repeats
+
+There are seven pairs of maximal, within-line exact
+repeats of four or more signs between the two faces.
+For each gap, rank its center distance among all
+foreground center distances on the same line.
+A rank of 23/26 means that 23 of the 26 gaps are
+strictly smaller. Unclassified foreground signs
+are included when measuring the gaps.
+
+| Starts | Length | Leading ranks, recto and verso | Trailing ranks, recto and verso |
+| --- | ---: | --- | --- |
+| r1.13, v5.6 | 4 | 3/20, 2/27 | 12/20, 5/27 |
+| r1.14, v6.16 | 4 | 19/20, 19/27 | 18/20, 20/27 |
+| r6.21, v2.16 | 7 | 23/26, 27/28 | line end, 14/28 |
+| r9.24, v8.13 | 5 | 2/32, 1/28 | 29/32, 26/28 |
+| r19.7, v8.13 | 4 | 7/30, 1/28 | 27/30, 15/28 |
+| r10.17, v5.4 | 6 | 10/29, 6/27 | 2/29, 5/27 |
+| r10.25, v5.13 | 5 | 24/29, 7/27 | 19/29, 15/27 |
+
+The seven-sign repeat is the only one in this set
+with both leading ranks above three quarters.
+The five-sign r9.24/v8.13 pair shows the opposite
+pattern. On the scan the marks immediately before
+those starts belong to different foreground
+signs, despite their short center distances of
+22 and 26 pixels. The six-sign r10.17/v5.4 pair
+has neither wide leading nor wide trailing gaps.
+The comparison shows that the wide lead of the
+longest repeat is unusual among these repeats.
+It provides no general spacing rule for word
+boundaries. Some rows share positions and the
+ranks are descriptive.
+
+```sh
+python inspect_signs.py /path/to/scans repeat-flanks.png r9.23 r9.24 r9.28 r9.29 v8.12 v8.13 v8.17 v8.18
+```
+
+Replay from the target directory.
+
+~~~python
+from collections import defaultdict
+from itertools import combinations, groupby, pairwise
+from last_line import transcription
+
+lines = {key: list(rows) for key, rows in groupby(transcription(), lambda row: row[:2])}
+distances = {key: [int(b[3]) - int(a[3]) for a, b in pairwise(rows)]
+             for key, rows in lines.items()}
+starts = defaultdict(list)
+for key, rows in lines.items():
+    for i in range(len(rows) - 3):
+        signature = tuple(row[5] for row in rows[i:i+4])
+        if "?" not in signature:
+            starts[signature].append((key, i))
+
+def gap(key, i):
+    if not 0 <= i < len(distances[key]):
+        return None
+    within = distances[key]
+    value = within[i]
+    return value, sum(d < value for d in within), len(within)
+
+for bucket in starts.values():
+    for (a, i), (b, j) in combinations(bucket, 2):
+        if a[0] == b[0]:
+            continue
+        x, y = lines[a], lines[b]
+        if i and j and x[i-1][5] == y[j-1][5] != "?":
+            continue
+        size = 4
+        while i+size < len(x) and j+size < len(y) and x[i+size][5] == y[j+size][5] != "?":
+            size += 1
+        print(size, x[i][2], y[j][2], gap(a, i-1), gap(b, j-1),
+              gap(a, i+size-1), gap(b, j+size-1))
+~~~
