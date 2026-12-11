@@ -276,3 +276,29 @@ The two marked expansions counted by the replay are
 the supplied letters in *chonpr(e)so* and
 *magnificie(n)za*.
 [Replay summary](replay.json) · [Discrepancy table](replay.tsv)
+
+### The cancelled start of the route clause
+
+Line 6 has a five-sign cancellation between *e per*
+and *paese*. In the 1100 × 346 photograph, crop
+(655, 164)–(775, 203) from the upper left. The first
+sign retains a stroke through the cancellation, the
+next has a loop and two descending strokes, and the
+third has two short legs under a top bar. Compare the
+opening three signs of *questo* in line 9 at
+(712, 247)–(786, 274). They give `X3 R PI`, or *que*.
+The final two cancelled outlines retain the curled
+top and downstroke of `9` and the zigzag of `S`.
+Compare the short *lo* group at the start of line 6,
+(57, 188)–(102, 220). Together these support the
+transcription's tentative `X3 R PI 9 S`, *quelo*.
+
+The resulting draft phrase would have been *e per
+quelo paese*. In the surviving text this occurrence
+instead reads *e per paese*. The earlier occurrence
+of *quelo paese* across lines 5–6 is intact and remains
+in the replay. The struck-out signs indicate a plausible
+revision of the route clause and stay outside the
+count of 496 signs.
+[Photograph](https://cyphersolver.com/siena25_no25.jpg)
+· [Sign transcription](transcripts/no25.txt)
