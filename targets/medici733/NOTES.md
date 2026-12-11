@@ -449,3 +449,32 @@ python targets/medici733/inspect_signs.py SCANS /tmp/medici-three-comparison.jpg
     v1.6 v13.22 v6.28 v9.29 v15.13 v1.28
 python targets/medici733/last_line.py > /tmp/medici-reviewed.tsv
 ~~~
+
+### Comparing unresolved marks shaped like a seven
+
+Check the ten unassigned ledger positions whose shape descriptions
+contain *seven* against the six classified families with that
+upper mark. Keep the upper sign and its base separate when
+comparing the two registered faces.
+
+At **r4.7** and **r9.10**, the darkest parts of the apparent
+stack coincide with dark opposing ink. At **r8.20** and
+**r11.21**, a detached angular mark is visible above a
+wide base, but opposing strokes cross the lower structure.
+At **v15.5**, the upper mark is clear and the registered
+recto accounts for part of the bracket below. The remaining
+horizontal alone is insufficient to assign the bar-and-seven
+family **v1.12**. At **r23.1**, the apparent seven overlaps
+upright strokes on the reverse. At **r23.28**, the visible
+seven sits between two short horizontals with little opposing
+ink in the corresponding crop. At **v9.5** and **v10.2**,
+the diagonal is at the height of the main sign. Neither gives
+a second example of the detached seven above a numeral three
+at **v1.6**. These checks add no family assignments.
+
+~~~sh
+python targets/medici733/inspect_signs.py SCANS /tmp/medici-seven-open.jpg \
+    r4.7 r8.20 r9.10 r11.21 r23.1 r23.28 v1.6 v9.5 v10.2 v15.5
+python targets/medici733/inspect_signs.py SCANS /tmp/medici-seven-controls.jpg \
+    v2.22 r18.7 v1.12 r6.10 r5.19 v7.2
+~~~
