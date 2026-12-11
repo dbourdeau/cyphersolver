@@ -1,0 +1,602 @@
+{
+  "palermo": "Spanish cross-language test: 99 letters, 87 windows, -6.191214 log10/window\nwithin-portion shuffles: median -7.688205, best -7.119416, 0/1000 at or above observed\nrandom reciprocal keys: median -8.201276, best -7.437089, 0/1000 at or above observed\nBilingual historical plant: fixed reciprocal round trip 381/381\nCiphertext-only mono plant trained on English: 99.65% English, 100.00% Spanish\n",
+  "washington": "fitted literal\n\ncomoe lfact\n\nortie mpoen eatea sunto esimp\n\nortan tiaim opara\n\nimpor tacio ngran canti\n\ndadmu nicio nesde tenid asact\n\nPalermo literal\n\nqstsr hzuqi\n\nsviar tosrd ruiru wfdis rwato\n\nsviud iauat souvu\n\natosv iuqas dlvud qudia\n\nmumtf daqas drwmr irdam uwuqi\n\nfitted -4.983269, Palermo -7.592466 log10/5-gram, 87 windows\n\nwithin-span shuffles median -7.524024 best -6.850251 0/1000 at or above the fit 647/1000 at or above Palermo\n\nrandom reciprocal keys median -8.155083 best -7.237189 0/1000 at or above the fit 6/1000 at or above Palermo\n\nreciprocal plant exact recovery 98.95%\n\nreciprocal plant exact recovery 100.00%\n\nreciprocal plant exact recovery 97.89%\n\nspan 1 only to span 2: 9/40 shared-symbol positions agree with full fit rinodeatroubdautauerxaxiqurtrouslxsesurxalate\n\nspan 2 only to span 1: 48/48 shared-symbol positions agree with full fit comoejhactortiempoeneateasuntoesimportantiaimopara\n\n",
+  "marte": {
+    "crib": "tengo",
+    "cipher": [
+      "15",
+      "14",
+      "14",
+      "36",
+      "29"
+    ],
+    "keyword": "marte",
+    "cases": {
+      "5652": {
+        "symbols": 92,
+        "covered": 92,
+        "windows": 88,
+        "score": -6.29965,
+        "median_control": -7.65969,
+        "best_control": -7.12805,
+        "controls_beating": 0,
+        "plant": 97,
+        "total_figures": 97
+      },
+      "5661": {
+        "symbols": 183,
+        "covered": 183,
+        "windows": 179,
+        "score": -4.97419,
+        "median_control": -7.47133,
+        "best_control": -7.08155,
+        "controls_beating": 0,
+        "plant": 522,
+        "total_figures": 522
+      },
+      "5761": {
+        "symbols": 117,
+        "covered": 117,
+        "windows": 101,
+        "score": -5.03122,
+        "median_control": -7.48011,
+        "best_control": -6.97291,
+        "controls_beating": 0,
+        "plant": 117,
+        "total_figures": 117
+      }
+    }
+  },
+  "cabrera_amador": {
+    "training_folio": 79,
+    "cribs": [
+      [
+        "iyolzpgulovb",
+        "segundolugar"
+      ],
+      [
+        "lyqghdusclyzqvpvaynhvi",
+        "uecompliquencadavezmas"
+      ],
+      [
+        "visgzvpgdgbdvbwspvidbgqypyzwyipy",
+        "asionadoporpartidasprocedentesde"
+      ],
+      [
+        "gbovzsnvpviyzyiwvpgilzspgi",
+        "organizadasenestadosunidos"
+      ],
+      [
+        "pydvbwyogrsybzgvhybsqvzg",
+        "departegobiernoamericano"
+      ],
+      [
+        "xbgzwybv",
+        "frontera"
+      ],
+      [
+        "mvqybqghdbyzpyb",
+        "hacercomprender"
+      ],
+      [
+        "yaswvbxlwlbgiszqspyzwyi",
+        "evitarfuturosincidentes"
+      ]
+    ],
+    "key": {
+      "i": "s",
+      "s": "i",
+      "y": "e",
+      "e": "y",
+      "o": "g",
+      "g": "o",
+      "l": "u",
+      "u": "l",
+      "z": "n",
+      "n": "z",
+      "p": "d",
+      "d": "p",
+      "v": "a",
+      "a": "v",
+      "b": "r",
+      "r": "b",
+      "q": "c",
+      "c": "q",
+      "h": "m",
+      "m": "h",
+      "w": "t",
+      "t": "w",
+      "x": "f",
+      "f": "x"
+    },
+    "held_out": {
+      "5765 f. 80": {
+        "symbols": 395,
+        "covered": 389,
+        "windows": 337,
+        "score": -5.10538,
+        "median_control": -7.49273,
+        "best_control": -7.2147,
+        "controls_beating": 0,
+        "raw": [
+          "penueestroladoatodololargofronteraunavigilanciamaseficazquelaqueellos",
+          "aciondecombatirpartidasarmadasquese",
+          "?erritodioeimpedirpasodelasqueseorg?anicenenes?adosunidos",
+          "?efeindico?eneralobregonqueconcentrrarasusesfuerzosparaversiselograunarreglomilitarpara",
+          "fuerzasmexi?anasyamericanas",
+          "vigilanciaefectiva",
+          "discusionconvenioparacrucereciprocofronterls",
+          "aseguradoevitarnoscomplicaciones",
+          "alretirofuerzasdeotihuatua"
+        ]
+      },
+      "5765 f. 81": {
+        "symbols": 204,
+        "covered": 200,
+        "windows": 169,
+        "score": -5.49659,
+        "median_control": -7.51862,
+        "best_control": -7.08031,
+        "controls_beating": 0,
+        "raw": [
+          "logrardewastingtonydelgeneralscot?quenofueranacruzarfryontrasoldadosamericanos",
+          "discutaestasi?eascon?eneralobyegon",
+          "puntoeconcretoslostrasmitageneralobregonal?efe",
+          "trasqitirmelaamiotrasmitirselaalgeneralaguilar"
+        ]
+      },
+      "5782 f. 89": {
+        "symbols": 152,
+        "covered": 139,
+        "windows": 90,
+        "score": -5.88872,
+        "median_control": -7.41459,
+        "best_control": -6.67667,
+        "controls_beating": 0,
+        "raw": [
+          "odeserengdsmenvps??mela?iqguen",
+          "dealienaealgenedale?deg?ndemi?arlae",
+          "yueel?efeelgraaaguilaryworsupuelao?o",
+          "nosda?e?duengadelodelicadodelalgauacionyes???sconea"
+        ]
+      },
+      "5782 f. 85": {
+        "symbols": 142,
+        "covered": 133,
+        "windows": 103,
+        "score": -5.49668,
+        "median_control": -7.40788,
+        "best_control": -6.91519,
+        "controls_beating": 0,
+        "raw": [
+          "rprimer?efey",
+          "dadaan?c?l",
+          "queenelao?domenlesescuanmodeaem????ocmraryueaodalaresponsaaiaidamyeconcenareenelprimer?efepapaconvenceralosamericanosdaq"
+        ]
+      },
+      "5782 f. 82": {
+        "symbols": 91,
+        "covered": 85,
+        "windows": 58,
+        "score": -5.51393,
+        "median_control": -7.46197,
+        "best_control": -6.67084,
+        "controls_beating": 0,
+        "raw": [
+          "?omprenwodelicadosiauacion",
+          "esfuerhosde?ena?nderaprocurarindependeri?idaenaenueg?reneg?cnacic"
+        ]
+      },
+      "5782 f. 87": {
+        "symbols": 152,
+        "covered": 141,
+        "windows": 98,
+        "score": -6.13442,
+        "median_control": -7.38244,
+        "best_control": -6.82716,
+        "controls_beating": 0,
+        "raw": [
+          "choprecisa?e?aeoomopac?me?eoderaode?l?mereodapresiooiuesei?avinapelasoar?olen",
+          "elvordaderomcl?voyueel?efe?aaenidoparanoacepaarecmomorandumeslapapaeenyuese"
+        ]
+      },
+      "5782 f. 88": {
+        "symbols": 177,
+        "covered": 157,
+        "windows": 113,
+        "score": -5.79134,
+        "median_control": -7.27044,
+        "best_control": -6.54019,
+        "controls_beating": 0,
+        "raw": [
+          "declara?uemlesamericrnmsnoconcl?i?aeelreairosisuriealvuoeare?ncidenaelocualh??emadocaracaeresdeverdader??c?u??i?a?",
+          "deloocurridoenacyuilla?el?e?eelaahacien??enaodoseenaidosu?esfu?"
+        ]
+      },
+      "5782 f. 84": {
+        "symbols": 133,
+        "covered": 120,
+        "windows": 73,
+        "score": -5.36129,
+        "median_control": -7.38262,
+        "best_control": -6.71751,
+        "controls_beating": 0,
+        "raw": [
+          "aodoosfuerho?orcimiaar",
+          "?le?uuoaes",
+          "concreaoadelacuerdo",
+          "losconsiderandosf???aparayuecadaunoloserpres?en",
+          "comeyrie?a",
+          "e?aere??mensa?eenviadoa?e"
+        ]
+      },
+      "5782 f. 83": {
+        "symbols": 108,
+        "covered": 101,
+        "windows": 77,
+        "score": -5.55787,
+        "median_control": -7.33138,
+        "best_control": -6.56573,
+        "controls_beating": 0,
+        "raw": [
+          "ndes",
+          "eslamo?????encimesdeyueincursiennuevaprecedede?anddosorvanizadosen",
+          "negociacionesanaerioresdeaehan?rseenmi"
+        ]
+      },
+      "5782 f. 86": {
+        "symbols": 159,
+        "covered": 149,
+        "windows": 107,
+        "score": -5.81042,
+        "median_control": -7.41653,
+        "best_control": -6.82497,
+        "controls_beating": 0,
+        "raw": [
+          "uenadaavaoa?noona?cerpresionsoar?el?enoraloaregona",
+          "elpri?er?efeacrehusamcasfa?ulaadesalgenecaloarevonn?unmomenachapensadoenyuenomerecierasccnfianza?inoyueloh?he"
+        ]
+      },
+      "5754 f. 23": {
+        "symbols": 174,
+        "covered": 172,
+        "windows": 152,
+        "score": -5.25267,
+        "median_control": -7.47232,
+        "best_control": -7.02589,
+        "controls_beating": 0,
+        "raw": [
+          "delodelicadodelasituacionaquiydelane?esidaddedaralgsneralobregonf?aouttadesparaquelaresuelvaconlibeutaddecritoriodfntrode",
+          "demasiadorigorno",
+          "queeldeorillaraunrompimientoinminente"
+        ]
+      }
+    },
+    "plants": {
+      "5765": {
+        "recovered": 599,
+        "length": 599
+      },
+      "5754": {
+        "recovered": 174,
+        "length": 174
+      },
+      "5782": {
+        "recovered": 1114,
+        "length": 1114
+      }
+    }
+  },
+  "cabrera_amador_5782_local": {
+    "training_page": "089",
+    "cribs": [
+      {
+        "cipher": "l y z o v p y u g p y u s q v p g p y u v",
+        "reading": "uenta de lo delicado de la"
+      },
+      {
+        "cipher": "l v q s g z",
+        "reading": "uacion"
+      }
+    ],
+    "key": {
+      "l": "u",
+      "y": "e",
+      "z": "n",
+      "o": "t",
+      "v": "a",
+      "p": "d",
+      "u": "l",
+      "g": "o",
+      "s": "i",
+      "q": "c"
+    },
+    "held_out": {
+      "082": {
+        "symbols": 91,
+        "covered": 67,
+        "windows": 18,
+        "score": -5.34967,
+        "median_control": -7.13188,
+        "best_control": -5.79474,
+        "controls_beating": 0,
+        "raw": [
+          "?o???en?odelicado?iauacion",
+          "e??ue??o?de?ena?nde?a??ocu?a?inde?ende?i?idaenaenuet??enet?cnacic"
+        ],
+        "plant": {
+          "recovered": 91,
+          "length": 91
+        }
+      },
+      "085": {
+        "symbols": 142,
+        "covered": 95,
+        "windows": 20,
+        "score": -5.76916,
+        "median_control": -7.07512,
+        "best_control": -5.8034,
+        "controls_beating": 0,
+        "raw": [
+          "???i?e??e?e?",
+          "dadaan?c?l",
+          "?ueenelao?do?enle?e?cuan?odeae?????oc??a??ueaodala?e??on?aaiaida??econcena?eenel??i?e??e?e?a?acon?ence?alo?a?e?icano?da?"
+        ],
+        "plant": {
+          "recovered": 142,
+          "length": 142
+        }
+      }
+    }
+  },
+  "castro": {
+    "training": {
+      "cipher": "18 25 11 40 48 ?? 72 35 15 04 71 42 07 43 63 98 32 01 27 18 07 14 01 34 26 11 46 68 45 98",
+      "reading": "llegó Félix Díaz a Ayutla Guatemala"
+    },
+    "frozen": {
+      "18": "l",
+      "25": "l",
+      "11": "e",
+      "40": "g",
+      "48": "o",
+      "72": "e",
+      "35": "l",
+      "15": "i",
+      "04": "x",
+      "71": "d",
+      "42": "i",
+      "07": "a",
+      "43": "z",
+      "63": "a",
+      "98": "a",
+      "32": "y",
+      "01": "u",
+      "27": "t",
+      "14": "g",
+      "34": "a",
+      "26": "t",
+      "46": "m",
+      "68": "a",
+      "45": "l"
+    },
+    "holdout": [
+      {
+        "cipher": "66 07 52 98 18 15 48",
+        "reading": "ya salió"
+      },
+      {
+        "cipher": "69 23 09 41 80 98 27 11",
+        "reading": "Suchiate"
+      }
+    ],
+    "decoded": [
+      "?a?alio",
+      "?????ate"
+    ],
+    "exact": 8,
+    "length": 15,
+    "best_control": 5,
+    "controls_at_least_as_close": 0,
+    "plant": {
+      "recovered": 12,
+      "length": 15
+    },
+    "full": {
+      "18": "l",
+      "25": "l",
+      "11": "e",
+      "40": "g",
+      "48": "o",
+      "72": "e",
+      "35": "l",
+      "15": "i",
+      "04": "x",
+      "71": "d",
+      "42": "i",
+      "07": "a",
+      "43": "z",
+      "63": "a",
+      "98": "a",
+      "32": "y",
+      "01": "u",
+      "27": "t",
+      "14": "g",
+      "34": "a",
+      "26": "t",
+      "46": "m",
+      "68": "a",
+      "45": "l",
+      "66": "y",
+      "52": "s",
+      "69": "s",
+      "23": "u",
+      "09": "c",
+      "41": "h",
+      "80": "i"
+    }
+  },
+  "obregon_5785": {
+    "symbols": 40,
+    "covered": 35,
+    "windows": 12,
+    "score": -5.5797,
+    "median_control": -7.47539,
+    "best_control": -5.2981,
+    "controls_beating": 3,
+    "plant": {
+      "recovered": 40,
+      "length": 40
+    }
+  },
+  "witness_replays": {
+    "5754": {
+      "symbols": 174,
+      "covered": 173,
+      "windows": 141,
+      "score": -5.25957,
+      "median_control": -7.45071,
+      "best_control": -7.01124,
+      "controls_beating": 0,
+      "raw": [
+        "delod",
+        "elicadodelasituacionaquiydelaneoesidaddedaralgsner",
+        "alobregonf?aouttadesparaquelaresuelvaconlibeut",
+        "addecritoriodfntrode",
+        "demasiadorigorno",
+        "queeldeorillaraunrompimientoin",
+        "minente"
+      ]
+    },
+    "5765": {
+      "symbols": 930,
+      "covered": 848,
+      "windows": 482,
+      "score": -5.22156,
+      "median_control": -7.45098,
+      "best_control": -7.20453,
+      "controls_beating": 0,
+      "raw": [
+        "con?enegralaguilar",
+        "asun??in?erna?lovdal",
+        "retirofzerzasde?hiaua?uarasaasegundolugar",
+        "pdimerlugarpr?ble?adeevi?arfuturosin?ide",
+        "ntesquecompliquen?adavezmas?asi?wa?ion",
+        "incidevq?eboquillasn?fue??asionad??orpartidasprocedentes",
+        "de",
+        "organizadasenes?adosunidos",
+        "depar?egobierno",
+        "americanosecuipe",
+        "frontera",
+        "hacer?ompr",
+        "enderameri?anosqueesilolicomuepretendanque",
+        "penuees?roladoa?odololargofron?eraunavigilan?i",
+        "amaseficazquelaqueellos",
+        "a?ionde?omba?irpar?idasarmadasquese",
+        "?erritodioei?pedirpasodezasqueseorgan??enenes?ados",
+        "unidos",
+        "?efeindi?ogen?ralobregonq",
+        "ue?on?en?rrarasusesfuerzosparaversiselograunarreglomili",
+        "tarpara",
+        "fuerzasmexi?anasyamero?anas",
+        "vigilan?iaefectiva",
+        "dis?usion?onveniopara?ru?",
+        "ere?ipro?ofronterl?",
+        "aseguradoevitarnos?ompli?a?iones",
+        "alretirofuerzasxeo?i?ua?ua",
+        "logrardewashing?onydelgen",
+        "erals?ot?quenofuerana?ruzareryon?rasoldadosameri?anos",
+        "dis?u?aes?asi?eas?ongeneralobyegon",
+        "pun?oe?on?re?oslos?rasdi?ageneralobregonal?efe",
+        "?rasqi?irmelaamio?rasmi?i",
+        "rselaalgeneralaguilab"
+      ]
+    },
+    "5782": {
+      "symbols": 1116,
+      "covered": 998,
+      "windows": 535,
+      "score": -5.91213,
+      "median_control": -7.47277,
+      "best_control": -7.24819,
+      "controls_beating": 0,
+      "raw": [
+        "uomprenwodelicadosit",
+        "uacion",
+        "esfuerzosde?ent",
+        "?nderaprocur?rinde?enderi",
+        "?identenuev?ren?iocnacic",
+        "nes",
+        "e?tuan???n?encidesde",
+        "yueincum?i?nnue?aproceded",
+        "e?andd??sorvanizadosen",
+        "negociaciones?nteri?",
+        "resde?eh??neu?eenmi",
+        "tndo?sfuerzo???c?mitar",
+        "r?o?uunto?",
+        "concreto?de?tcuerdo",
+        "loscon?iderandosf???",
+        "?paraquecadaunoloserpre??",
+        "en",
+        "cnmey",
+        "?ier?",
+        "e?tere??me",
+        "nsa?eenviadoaye",
+        "rprimermef?y",
+        "dada?noc?z",
+        "queenel?o??omentosescutnd",
+        "ode?ero???ocmraryuetod?la",
+        "respons??ilidadseconcenar",
+        "eene?primer?efepapaconven",
+        "?eralnsamericanosdaq",
+        "uenadabv?n??n?on?sce",
+        "rprosponso?r?elyennraloar",
+        "egona",
+        "ez?ri?er?e",
+        "fe?crehus?rclsfaculaadesa",
+        "lgeneclloaregnnn?unromenl",
+        "?hapensadoenyuenomerecier",
+        "asuoonfpanza?gn?yuelohah?",
+        "ohoprecisa??n?e?ounpac?mo",
+        "?e?dnre??ea?lremendapr?si",
+        "o?yuesepaagpnlpetaoar?ol?",
+        "ez?or",
+        "daderomcl?voyueel?efe?aae",
+        "ngdoparanoacepaarecm?emora",
+        "ndumelaapapaeenyuese",
+        "declarayue?l?samerpcr",
+        "nrsoeoonclr?gaoelmeagrosi",
+        "surgeaslunolme?ncgdenlaelo",
+        "cualh",
+        "?eoradoclraclger",
+        "esdeverdader??cg?uglp",
+        "dad",
+        "deloocurr?doena",
+        "cyugllasel?eyeelaahaogend",
+        "eentod?seenlgdosunesful",
+        "odeserengd?ad?nvpsta?",
+        "elaaiaau?n",
+        "dellioeloa",
+        "lgenedalo?degnndemgpgarae",
+        "queel?efeelgr?l",
+        "aguilarywersupuelaoo",
+        "nosdar?fduenladelodelgcgd",
+        "odelalatusoionyelaoesoney"
+      ]
+    },
+    "5783": {
+      "symbols": 45,
+      "covered": 37,
+      "windows": 16,
+      "score": -6.26134,
+      "median_control": -7.62605,
+      "best_control": -6.52781,
+      "controls_beating": 0,
+      "raw": [
+        "l?eg?e??ixdiazaayu?laguatemala",
+        "yasaliz",
+        "s?c??ate"
+      ]
+    }
+  }
+}
