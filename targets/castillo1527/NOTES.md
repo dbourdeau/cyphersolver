@@ -9606,3 +9606,19 @@ of the catalogue retrieval attempted here. They leave the
 digitization status of the volume open.
 [Academy advanced search](https://bibliotecadigital.rah.es/es/consulta/busqueda.do)
 · [Reference to the same volume, bibliography](https://journals.openedition.org/bifea/pdf/4828#page=186)
+
+### An author-sent copy of the 1944 edition in Lima
+
+The Guillermo Lohmann Villena inventory at the
+Instituto Riva-Agüero records an 18 December 1944
+note from Pablo Álvarez Rubiano sending Lohmann
+his book on Pedrarias. The inventory links that
+note, item **2986** (S985), to the copy of
+*Pedrarias Dávila* under **BIRALV 01993**.
+This is a further physical locator for checking
+appendix 141 at printed p. 661. The author note
+identifies the copy, but does not transcribe the
+freight passage. The amount in that edition
+still awaits direct inspection.
+[Instituto Riva-Agüero, Lohmann Villena inventory, PDF p. 14](https://ira.pucp.edu.pe/wp-content/uploads/2020/06/GLV-Registros-2900-a-2999.pdf#page=14)
+· [Library catalogue and access](https://ira.pucp.edu.pe/biblioteca/)
