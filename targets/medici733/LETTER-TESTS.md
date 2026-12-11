@@ -719,3 +719,39 @@ for field in (1, 2):
                 if len(refs) > 1 and any(loan for loan, _, _ in refs)]
         print(field, width, hits)
 ~~~
+
+### Long runs with one position left out
+
+On the coordinate export, omitting the same relative position from
+each of two nine-sign windows produces one match. It is the known
+recto pair **r9.19–27 / r19.2–10**. The other eight signs agree.
+The fourth forms differ in the images. At r9.22 the barred cup opens
+upward. At r19.5 the barred curl opens left. The next-longer search,
+with ten signs and one omission, returns no candidates. Neither
+width produces a match touching the loan continuation. This ranks
+the recto pair without requiring those two foreground shapes to
+share a value. [Image comparison](FOLIO-CHECK.md)
+
+Replay from this directory:
+
+~~~python
+from collections import defaultdict
+from last_line import transcription
+
+sections = defaultdict(list)
+for face, line, ref, _, _, family, *_ in transcription():
+    sections[face, face == "v" and int(line) >= 12].append((ref, family))
+
+for width in (9, 10):
+    matches = defaultdict(list)
+    for section, rows in sections.items():
+        for start in range(len(rows) - width + 1):
+            refs, forms = zip(*rows[start:start + width])
+            for omitted in range(width):
+                pattern = forms[:omitted] + forms[omitted + 1:]
+                if "?" not in pattern:
+                    matches[omitted, pattern].append(
+                        (section, refs[0], refs[-1], refs[omitted], forms[omitted])
+                    )
+    print(width, [windows for windows in matches.values() if len(windows) > 1])
+~~~
