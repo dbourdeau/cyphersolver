@@ -174,3 +174,5 @@
 - 2026-12-12 — Varied both boundaries around the first town noun while retaining the neighboring phrases. Both faces rank 431–437 uniquely first.
 
 - 2026-12-12 — Varied both capacity boundaries and every single omission on each face. The optimum for fifteen and twenty retains the same endpoints and uniquely omits 191.
+
+- 2026-12-12 — Varied both freight-amount boundaries on separate-face masks. The same span wins for both amounts and the cipher continues to favor 520.

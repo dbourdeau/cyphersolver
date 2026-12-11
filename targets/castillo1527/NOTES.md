@@ -6234,3 +6234,44 @@ for number in ("quinze", "veinte"):
         best = min(row[0] for row in eligible)
         print(face, number, drop, [row for row in eligible if row[0] == best])
 ~~~
+
+### Moving the freight amount's boundaries
+
+Use signs 202–242, from the connector before the amount
+through *que nos traxo*. Train on each face separately
+with 137–277 excluded. Let the amount take any nonempty
+span, leaving a nonempty connector and suffix. Score those
+three spans against *por*, the amount, and *pesos de oro
+que nos traxo* respectively.
+
+Both faces put the amount uniquely at 205–221 for *quinientos
+e veynte*, *quinientos e treynta*, and *quinientos e trinta*.
+The best costs are one edit for 520 and four for either
+spelling of 530. Moving a boundary gives a minimum of
+three edits for 520 and five for 530. The single edit in
+the best 520 result is in the connector, where both
+reduced masks give literal *sor*. The cipher's advantage
+for 520 survives uncertain word boundaries. The amount
+actually paid remains open.
+
+~~~python
+from capacity_check import distance, normalize, pattern_at, sign_evidence
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+for face in ("179r", "179v"):
+    words = [w for w in rows("word_alignment.tsv")
+             if w["from"].startswith(face) and w["to"].startswith(face)
+             and (int(w["last"]) < 137 or int(w["first"]) > 277)]
+    mask, _ = pattern_at(signs, sign_evidence(signs, words), 202, 242)
+    for amount in ("quinientos e veynte", "quinientos e treynta", "quinientos e trinta"):
+        number = normalize("".join(amount.split()))
+        scores = []
+        for start in range(1, len(mask) - 1):
+            for stop in range(start + 1, len(mask)):
+                cost = (distance(mask[:start], "por")
+                        + distance(mask[start:stop], number)
+                        + distance(mask[stop:], "pesosdeoroquenostraxo"))
+                scores.append((cost, 202 + start, 201 + stop))
+        print(face, amount, sorted(scores)[:2])
+~~~
