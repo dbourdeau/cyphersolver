@@ -186,6 +186,42 @@
     "other"
    ],
    "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "access",
+   "what": "Round 37 (N22): all 355 images of K 99 (A0073503) paged on contact sheets from the Riksarkivet IIIF service. Cipher in this table occurs only on 00322-00324; the doubtful leaves were opened larger: 00339 is a clear Swedish receipt of 10/20 Sept 1695 citing the King's letter of 8 May (Lillieroot, Grill, Carlsteen, Jacob Nunes Henriquez, items 1-21), 00347 a clear receipt of the same date signed Ridderhielm, Fleming(?) and Horn listing the original documents 1-6, 00331 and 00354 faint clear notes. No other passage in the table in K 99.",
+   "technique": [
+    "other"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Round 37 (N23): items 1-21 compared here item by item with the clear Dutch notarial list (00315R items 1-16, 00316L items 17-21, read here) and the German memorial (00320R items 1-19; 20-21 on 00321L checked in round 26). All 21 items found and every number agrees with the Dutch list. Items 9-21 follow the Dutch list nearly word for word (spelling only: item 10 'sluytband' / 'slot', item 13 'nat beyckt' / 'nae t blyckt', item 21 'tsestig' / 'sestigh'); items 1-8 carry the same numbers but are worded closer to the German memorial (item 1 'in form eines trauben', 'gleich an grösse aber nicht an güte', 'länglichten birn'). Item 3 of the Dutch list has 'acht en' written interlinear above 't ander', so it is not dropped there. The German memorial agrees on every number except item 2 (67 carats for 65), as the contributor says. The Swedish lists were not redone item by item.",
+   "technique": [
+    "plaintext matching"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Round 37 (N24): the transcription of 00323R compared line by line with the image (IIIF region of the right page at 2400 px, enlarged): 23 lines and 241 groups agree. Doubts kept: L17 '33' could be 37 (33 = c gives 'olyckelig'; 37 has no value in the table), the '5?' tokens on L04, L08, L09 are small signs consistent with null 5, a small untranscribed mark before 1618 on L04, and a struck group on L07 with 209 written above as the correction (transcribed 209).",
+   "technique": [
+    "other"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "reading",
+   "what": "Words counted for the whole target (python docs/_check_profile.py --measure): items 1-16 on 00322L-00323L 249 words (his running Dutch text, README v2, every word carried by the writer's interlinear syllables), items 17-21 on 00324 63 words (round 26), 00323R 106 words with 2 holes and 3 probables counted as holes (round 28): 413 of 418 words, 98.8%.",
+   "technique": [
+    "other"
+   ],
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -219,18 +255,6 @@
    {
     "item": "Two unread words on 00323R (1203 under an illegible gloss, 1903) and three read from alphabetical slots under faded gloss (1151, 1152/493, 1286)",
     "blocker": "illegible"
-   },
-   {
-    "item": "The other pages of K 99 and of the collection that may use the same table",
-    "blocker": "not-attempted"
-   },
-   {
-    "item": "Items 1-21 against the clear lists: his comparison filed, not redone item by item here",
-    "blocker": "not-attempted"
-   },
-   {
-    "item": "Transcription compared with the image on one line only",
-    "blocker": "needs-physical-access"
    }
   ],
   "texts": [
