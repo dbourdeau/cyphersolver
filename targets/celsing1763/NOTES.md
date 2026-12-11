@@ -87,15 +87,15 @@ the SHA-256 list); the script was not run and neither file is kept here. The tar
 
 ## Remaining gaps
 
-- the 1,383 codes of the seven pages have a contemporary decipherment (the glosses); the key built from it is partial:
-  39 of 170 held-out codes on 00177 and 36 of 139 on 00189 have no value, and some values carry neighbouring letters -
-  blocker: workable; rebuild the table on all glossed pages of R0003897 (217 images, most not transcribed), with the
-  gloss rows aligned to the right digit rows, then test on a page frozen beforehand
-- the unglossed Duplicats and any bare cipher in R0003897: his claim that all are copies of glossed originals is not
-  checked - blocker: workable; page the volume
-- the 1763 key "Med chiffernyckel" in Celsing's papers (SE/RA/721512/II/II) - blocker: needs physical access (not
-  digitised per issue #208)
-- prior art: DECODE (login), Tomokiyo, Lasry, editions - blocker: not-attempted (DECODE needs a login)
+- partial key - blocker: workable; the 1,383 codes of the seven pages have a contemporary decipherment (the glosses),
+  but 39 of 170 held-out codes on 00177 and 36 of 139 on 00189 have no value and some values carry neighbouring letters;
+  rebuild the table on all glossed pages of R0003897 (217 images, most not transcribed) with the gloss rows aligned to
+  the right digit rows, then test on a page frozen beforehand
+- the unglossed Duplicats and any bare cipher in R0003897 - blocker: workable; his claim that all are copies of glossed
+  originals is not checked; page the volume
+- the 1763 key "Med chiffernyckel" in Celsing's papers (SE/RA/721512/II/II) - blocker: needs-physical-access; not
+  digitised per issue #208
+- prior art in DECODE, Tomokiyo, Lasry, editions - blocker: workable; DECODE needs a login, the others not searched
 
 ## Escalation
 

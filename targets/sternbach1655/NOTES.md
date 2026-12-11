@@ -78,16 +78,17 @@ replay of the issue #1314 deposits) from an own replay of his files.
 
 ## Remaining gaps
 
-- system 1 bare pages: 53 holes in 204 words (unvalued signs 5, 30, 74, Y; misspelt or garbled stretches; *lut*) -
-  blocker: workable; the CT pages give more training text (his CT corpus D is not in the deposit; transcribe or ask him),
-  and Szilágyi may print the passages
+- system 1 bare passages, 53 holes in 204 words - blocker: workable; unvalued signs 5, 30, 74, Y, misspelt or garbled
+  stretches and *lut*; the CT pages give more training text (his CT corpus D is not in the deposit: transcribe or ask
+  him), and Szilágyi may print the passages
 - R0003531_00019 *elmerderogeitz* (15 signs, no sense) - blocker: workable; image not checked here
-- system 2 page 00026: 5 holes in 11 words, on the unvalued signs 47, 51, 68 and on 19 - blocker: too short for the
-  context values to count by the read bar; no further system 2 page is known in these volumes
-- system 1 held-out test (his 0.7711 / 0.7541) not replayed: CT transcriptions not deposited - blocker: workable
-- Szilágyi 1890-91 and the Hungaricana copy: refused by this session's network - blocker: workable (archive.org text and
-  library.hungaricana.hu reachable from an ordinary connection)
-- prior art: DECODE (login), Tomokiyo, Lasry - blocker: not-attempted
+- system 2 page 00026, 5 holes in 11 words - blocker: too-short; the unvalued signs 47, 51, 68 and 19 (*ia* in the key)
+  fit every place from context, but the page is the only bare system 2 text and no further system 2 page is known in
+  these volumes
+- system 1 held-out test (his 0.7711 / 0.7541) not replayed - blocker: workable; CT transcriptions not deposited
+- Szilágyi 1890-91 and the Hungaricana copy - blocker: workable; refused by this session's network only (the archive.org
+  text and library.hungaricana.hu are reachable from an ordinary connection)
+- prior art in DECODE, Tomokiyo, Lasry - blocker: workable; DECODE needs a login, the other two not searched
 
 ## Escalation
 
