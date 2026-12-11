@@ -60,7 +60,7 @@
    },
    "transcription": {
     "by": "llm from images",
-    "source": "ff. 207r, 208r, 208v, 209r: Claude Fable 5.2 (API run for Brice Dudout, 16 Nov 2026), one pass from Gallica crops (f207-209/transcription_fable.txt, sign codes f207-209/GLYPHS-hand2.md); f. 207v ll. 1-11: Claude (Opus 5.5), two passes after the key was frozen (f207v/). The nine closing rows on f. 209v, previously reported by impossiblebearclaw, are now in f209v/lines.tsv (minimumnz with OpenAI Codex, 11 Dec 2026). A collation of independent image readings for all 25 lines of f. 208v is in f208v/lines.tsv.",
+    "source": "ff. 207r, 208r, 208v, 209r: Claude Fable 5.2 (API run for Brice Dudout, 16 Nov 2026), one pass from Gallica crops (f207-209/transcription_fable.txt, sign codes f207-209/GLYPHS-hand2.md); f. 207v ll. 1-11: Claude (Opus 5.5), two passes after the key was frozen (f207v/). The nine closing rows on f. 209v, previously reported by impossiblebearclaw, are now in f209v/lines.tsv (minimumnz with OpenAI Codex, 11 Dec 2026). A collation of independent image readings for all 25 lines of f. 208v is in f208v/lines.tsv. The 25 rows on f. 209r were independently collated in f209r/lines.tsv.",
     "image_quality": "good",
     "notes": "f. 207v was kept blind (never sent to Fable) and measured once. The training transcription is a single LLM pass (≈ 3,000 signs, 67 doubtful readings listed by the model)."
    }
@@ -344,6 +344,28 @@
    },
    {
     "doc": "fr15568-f207-209",
+    "label": "fr. 15568 f. 209r, 25 cipher lines, 1584",
+    "transcription": [
+     "f209r/lines.tsv"
+    ],
+    "decryption": [
+     "f209r/decryption.tsv"
+    ],
+    "reading": "f209r/reading_fr.txt",
+    "translation": "f209r/reading_en.txt",
+    "summary": "Calignon volunteered his account. Hautefort fears that the prince still expects to profit from the ruin of France, sustained by his prospect of marriage to a Spanish infanta.",
+    "language": "fr",
+    "state": "read",
+    "read_share": 0.959,
+    "reading_review": {
+     "grade": "A",
+     "by": "OpenAI Codex, independent reading reviewer",
+     "date": "2026-12-11",
+     "note": "Independent AI review of the supplied French, English, sign transcription and unedited key output, against the entire right-hand page of view 217. The forked sign was also read independently before this edition was supplied. All five paragraphs sustain continuous French sense. The English preserves the distinction between what Calignon volunteered, what the writer inferred, and what he hoped or feared the prince would do. The single unresolved noun leaves the close of one clause incomplete. Of 172 positions, 165 are unmarked, six are conjectural and one noun on line 24 remains unread. The four hooked signs support the words occasion, s’accroistre, accompaigné and accorda, but do not determine whether this sign encodes single c or double cc. The X-flat in aprendre is supported by comparison to ordinary u/v and the proposed p in capitaine and apoincter."
+    }
+   },
+   {
+    "doc": "fr15568-f207-209",
     "label": "fr. 15568 f. 209v, nine closing cipher lines, 1584",
     "transcription": [
      "f209v/lines.tsv"
@@ -432,7 +454,7 @@
     "role": "transcription",
     "date": "2026-12-11",
     "source": "f209v/README.md",
-    "note": "With OpenAI Codex, reconciled f. 209v transcription and bilingual edition, checking the earlier reading of impossiblebearclaw. Comparisons for gamma, K, Lv, 32 and the identification of Alexandre."
+    "note": "With OpenAI Codex, reconciled f. 209v transcription and bilingual edition, checking the earlier reading of impossiblebearclaw. Comparisons for gamma, K, Lv, 32 and the identification of Alexandre. Also collated ff. 208v and 209r and compared the hooked c/cc and proposed p with earlier leaves."
    },
    {
     "who": "beck",
