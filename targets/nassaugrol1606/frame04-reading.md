@@ -683,9 +683,15 @@ A dark mark against a stroke of the final arch
 cannot be separated as a point. All nine positions
 admit `landtagen` with these uncertainties retained.
 This suggests a reference to territorial assemblies
-near the discussion of the writer's presence. A
-cancelled word and clear *meine* intervene, so the
-syntactic connection remains open. Johann's earlier
+near the discussion of the writer's presence. In
+frame 4 x=1398–1550, y=919–954, an oversized initial
+and several low strokes follow the cipher group.
+A horizontal pen stroke obscures the latter part of
+that writing. It stops before clear *meine*, whose
+strokes remain distinct up to the next cipher group.
+This identifies a clean start for *meine gegenwert*.
+The cancelled wording and the syntactic connection
+to *landtagen* remain open. Johann's earlier
 letter to Wilhelm Ludwig also uses *landtäge* while
 discussing territorial government.
 
