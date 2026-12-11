@@ -2682,3 +2682,51 @@ after withholding 142–158 and 179–204. The two masks for the
 table are the result `q?in?ae?oneladas` and the same result
 with its sixth position removed. Apply `distance` to each
 mask and each trial phrase after removing spaces.
+
+### A joint check on the cape name and the month
+
+The first cape reference and the month constrain the
+same provisional sign family. With the whole opening
+place and date, the later *Honduras*, and the second
+*causa* withheld, the letter patterns are `?on?usa?`
+and `mar?o`. The shared `dark4` occurs only at 55 and
+72. Its other known neighbors leave the place and
+month plausible separately. Together they require
+two distinct values at those positions, **d** in
+*Honduras* and **ç** or **z** in March.
+
+Testing a single value per sign gives a minimum of
+two letter disagreements across the two fixed spans.
+Assigning `dark4` to **d** leaves the month disagreement
+at 72 and the independent **s/r** conflict at 57.
+Assigning **ç** or **z** moves the first disagreement
+to 55 and retains the conflict at 57. The last conflict
+is supported by ten accepted **s** witnesses outside
+all the withheld material. A separate value for each
+of the two dark signs would remove just one of these
+two required corrections. The two proposed words
+therefore stay bracketed.
+
+Replay from this directory.
+
+~~~python
+from capacity_check import normalize, pattern_at, sign_evidence
+from replay import rows
+
+groups = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+omit = ((52, 73), (321, 328), (575, 579))
+words = [w for w in rows("word_alignment.tsv")
+         if all(int(w["last"]) < a or int(w["first"]) > b for a, b in omit)]
+evidence = sign_evidence(groups, words)
+for month in ("março", "marzo"):
+    for value in ("d", normalize(month)[3]):
+        conflicts = []
+        for first, last, wanted in ((52, 59, "honduras"), (69, 73, month)):
+            pattern, _ = pattern_at(groups, evidence, first, last)
+            for pos, (actual, expected) in enumerate(zip(pattern, normalize(wanted), strict=True), first):
+                if groups[pos - 1] == "dark4":
+                    actual = value
+                if actual not in ("?", expected):
+                    conflicts.append(pos)
+        print(month, value, conflicts)
+~~~

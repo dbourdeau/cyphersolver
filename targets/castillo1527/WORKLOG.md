@@ -104,3 +104,4 @@
 - 2026-12-12 — Allowed the word break after unos to vary in the regional corpus search. The only observed sequence within two edits is unos pueblos, attested twice, including in Gil González’s 1524 report.
 - 2026-12-12 — Allowed one to three words in the regional freight comparison. The only near corpus matches are movement verbs. With attested freight spellings supplied separately, the cipher still permits either treatment of the blot.
 - 2026-12-12 — Searched the corrected regional sample for the full capacity with and without 191. No phrase came within two edits. Tested capacities from three Tenerife acts separately against the manuscript.
+- 2026-12-12 — Withheld the opening cape and date, later Honduras and second causa together. A fixed dark4 assignment leaves at least two letter disagreements across the first cape and month, including position 57 in every case.
