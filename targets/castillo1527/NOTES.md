@@ -1795,3 +1795,26 @@ the same treasury's records. The unit in the flour entry
 describes cargo and supplies no capacity for Castillo's vessel.
 [Rodríguez Morel, vol. II, Ibarra entry](https://www.academia.edu/44376075/TOMO_II_Cuentas_de_las_cajas_Reales_26_octubre_de#:~:text=a%20Domingo%20de%20Ibarra)
 · [Juárez cargo entry](https://www.academia.edu/44376075/TOMO_II_Cuentas_de_las_cajas_Reales_26_octubre_de#:~:text=flete%20de%20una%20tonelada)
+
+### A small vessel from the same year
+
+The *Espíritu Santo* sailed from New Spain in Álvaro de Saavedra's
+1527 expedition with fifteen men. Vicencio de Nápoles's account
+introduces the expedition collectively as three *navíos*, and
+the captain's account distinguishes two *navíos* and a *bergantín*.
+This gives a contemporary example of *navío* used broadly for a
+group that included a smaller craft. The memorial's description
+of Hernán Pérez's vessel as a *navío* therefore supplies little
+information about its exact type or size.
+[Rodríguez-Sala, introduction, p. 4](https://www.archivodelafrontera.com/wp-content/uploads/2017/06/MARIA-LUISA-RODRIGUEZ-SALA-VIAJE-SAAVEDRA.pdf#page=4)
+· [Vicencio de Nápoles, opening, p. 19](https://www.archivodelafrontera.com/wp-content/uploads/2017/06/MARIA-LUISA-RODRIGUEZ-SALA-VIAJE-SAAVEDRA.pdf#page=19)
+
+Barandica gives the *Espíritu Santo* a range of 10–20 *toneladas*.
+Fernández Duro gives that range for the class and uses the crew
+count to infer the size of the particular vessel. The fifteen
+in the expedition account counts people. The comparison gives
+a plausible scale for a small ship in 1527 while leaving both
+fifteen and twenty within that scale. Castillo's capacity still
+depends on the cipher signs and the proposed omission at 191.
+[Barandica, printed p. 93](https://archivos.juridicas.unam.mx/www/bjv/libros/14/6596/10.pdf#page=99)
+· [Fernández Duro, ch. XIV, PDF p. 13](https://armada.defensa.gob.es/html/historiaarmada/tomo1/tomo_01_14.pdf#page=13)
