@@ -5226,3 +5226,38 @@ for initial in ("q", "?"):
         print(initial, value, best,
               sorted({(number, unit) for cost, number, unit in scores if cost == best}))
 ~~~
+
+### The three contexts that give the capacity its initial q
+
+Withhold all three *que* tokens containing the disputed
+`doubleStem` sign. The surrounding read words still give
+the following results:
+
+| Start | Three sign groups | Literal context |
+| --- | --- | --- |
+| 123 | `doubleStem 30 ff` | `espanola?uenosquis` |
+| 336 | `doubleStem 30 hash` | `shallmos?ueauiados` |
+| 438 | `doubleStem longLoopHash hash` | `ssuebios?ueestanpo` |
+
+Each gives `?ue` despite using different signs for the vowel
+pair. Outside these tokens, the two signs for **u** have 17
+and 6 witnesses, and the two signs for **e** have 20 and 19.
+The reading *que* fits a relative clause after *Española*,
+an indirect report after the proposed *hallamos*, and a
+relative clause before *están poblados*. These are three
+different contexts for the initial **q**. They all depend
+on identifying the written double stem as the same form
+at position 186.
+
+~~~python
+from capacity_check import pattern_at, sign_evidence
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+positions = (123, 336, 438)
+evidence = sign_evidence(signs, [w for w in rows("word_alignment.tsv")
+                                 if int(w["first"]) not in positions])
+for start in positions:
+    print(start, signs[start - 1:start + 2], pattern_at(signs, evidence, start, start + 2),
+          pattern_at(signs, evidence, start - 8, start + 9)[0])
+~~~
