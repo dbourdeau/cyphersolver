@@ -752,6 +752,16 @@ sense “[someone] was taken ill”. The writing before
 *kranckheit* and the earlier clause still leave the
 person's identity open.
 
+The clear *und mit* lies in the middle of the line,
+followed by a short group and a dense cluster of
+ink before the cipher for *kranckheit*. The cluster
+is visible in both exposures (frame 4 x=1250–1545,
+y=1450–1498 and frame 3 x=1250–1530, y=1435–1485).
+The clearer *ich* is on the line below and stands
+between two cipher runs. Its position prevents
+using it as a direct reading of the missing subject
+before *mit*.
+
 The following line has an isolated K near the left
 edge and a ten-cell run after probable clear *ich*
 (frame 4 x=1358–1447, y=1480–1497). The second
