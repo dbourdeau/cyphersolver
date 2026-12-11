@@ -6375,3 +6375,24 @@ for i in range(len(mask)):
     if len(exact) != 1:
         print(60 + i, exact)
 ~~~
+
+### The Trujillo acts cited by the later treasury certification
+
+The copy dated **20 November 1550** names the people who
+recorded the three officers' admission to office on **20 March
+1527**. Salcedo's lieutenant **Francisco de Cisneros**
+received them in Trujillo before the town's public notary
+**Cristóbal de la Torre**. The certifying accountant,
+**Juan Vasco de Plasencia**, says he held the original
+Honduras treasury books and refers specifically to the
+officers' *recibimientos*. Those names, place and instrument
+type identify an earlier record to look for, beyond the
+later audit. The certificate gives the date of the
+*recibimientos* and leaves the landing day open.
+
+The next clause records that the Honduras books and audited
+accounts showed no local payment of Castillo's or Ibarra's
+**salary**. This is a finding about salaries. It gives no
+finding about the shipowner's freight or Castillo's payment
+under the bond.
+[Printed certificate, ff. 129–130, PDF pp. 199–200](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=199)
