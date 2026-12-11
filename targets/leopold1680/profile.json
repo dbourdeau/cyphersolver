@@ -55,7 +55,7 @@
   "key_order": "unknown",
   "word_division": "none",
   "doubled_letters": "unknown",
-  "sibling_key": "none held; Reichskanzlei numeric ciphers (Grana 1664 and 1668, Auer) and the Spanish court's general cipher of the 1680s are untested candidates",
+  "sibling_key": "Candidate Vienna sheets R1673, R1687 and R1688 await assignment-level testing. The 1664 Grana excerpt gives two unlikely Spanish runs; the 1668 table remains untested. Spanish general code Cg.52 fails on 160 certain groups.",
   "notes": "Values cluster in blocks 10-17, 30-67, 72-105, 108-154 with outliers 181, 202 and 224 (224 four times); the highest value is 224. Leopold writes 1 as 'i' in the hundreds (i23 = 123). Index of coincidence 0.0165; 35 values occur once."
  },
  "conditions": {
@@ -129,6 +129,12 @@
    ],
    "what": "Same annealer on the real letter, 6 restarts: best score -488.6 gives pseudo-Spanish; the controls reach only 4-22% letter accuracy and score far below their true plaintext (about -380), so the real output is not evidence of a reading.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "Replayed the 1664 Grana excerpt and the published Cg.51/52 limits against all 250 groups. Cg.52 fails on 160 certain groups below 100. The Grana mappings produce FGCA and IFCAMA, absent from both Spanish comparison texts. Screened 24 DECODE key descriptions in the Leopold fascicle; R1673, R1687 and R1688 match the variable-length numerical format. See key_search.md.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -142,6 +148,15 @@
   "verification": [
    "matched control"
   ],
-  "notes": "Next: Auer's chapter on imperial ciphers and the Spain chapter (Navarro Bonilla, Hernandez-Castro) in the same volume; OeStA Spanien and AHN Estado for a Leopold-Charles II key; a syllabic or nomenclator reading of the value blocks."
+  "credits": [
+   {
+    "who": "minimumnz",
+    "role": "pointer",
+    "note": "With OpenAI Codex: tested the 1664 Grana excerpt and the Cg.51/52 limits against the letter (negative), located candidate Vienna key sheets R1673, R1687, R1688 and archive witnesses (PR #1783)",
+    "date": "2026-12-11",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1783"
+   }
+  ],
+  "notes": "Next: compare the full numerical keys in Leopold I’s fascicle (DECODE R1673, R1687, R1688) and look for a counterpart in the Spanish Council of State or the Grana correspondence. See key_search.md for files, dates and checks."
  }
 }
