@@ -2303,3 +2303,23 @@ the singleton with the two clear `dottedX` forms on
 shape alone. The cipher uses homophones elsewhere,
 so an additional **x** remains possible.
 [Colour manuscript, PDF p. 60](https://www.archivonacional.go.cr/web/educativo/catalogo_pacifico.pdf#page=60)
+
+### 2026-12-12 — A local small vessel and a measured cargo
+
+A witness in Salcedo's 1529 proceedings described a
+*vergantín* built at Trujillo, in which the governor held
+a share. It carried pigs and meat from Guanaja to Trujillo.
+Cardona quotes the deposition and identifies the source
+as **AGI, Patronato 54, no. 6, ramo 3**, p. 11. The quoted
+passage gives an example of a small craft in service at the
+port. It supplies no tonnage for that craft or connection
+to the Hispaniola crossing. The original folio was not
+inspected in this check.
+[Cardona, printed p. 71 and source list](https://historia.unah.edu.hn/dmsdocument/10232-la-conquista-de-honduras-jose-manuel-cardona-pdf#page=76)
+
+A 1440 Deba charter does spell out *quinze toneles*, but
+it assigns that quantity to wine or equivalent merchandise
+and then separately calls for loading to the ship's capacity.
+This attests the wording in a shipping contract and gives
+no support for fifteen as the capacity of either vessel.
+[Deba charter transcription, printed pp. 133–134](https://itsasmuseoa.eus/wp-content/uploads/2021/06/ITSASMEMORIA_7.pdf#page=133)
