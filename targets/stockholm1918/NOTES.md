@@ -45,32 +45,32 @@ read "vom 1. Juli"), the copies carry 2 as the day of transmission.
 
 ## Transcription doubts
 
-Settled against the decode and the independent transcription on ww1ciphers.com; the images were not looked at again for this pass.
+Every doubt was checked on the NARA scans at full size (M367 roll 141 frames 1256, 1259, 1263, 1265-1266; roll 114 frames 416 and 418), against the decode and against the transcription on ww1ciphers.com. The transcription shows what is typed; where the decode needs another figure, the decode value is given here and the transcription keeps the typed figure.
 
-- 1115 (w765, line 8) - read: 1113; checked: decode, transcription (ww1ciphers.com); decode ruhig (dadurch ruhig aufgenommen)
-- 2127? (w765) - read: 2137; checked: decode, transcription (ww1ciphers.com); decode Militär (Militärconvention)
-- 07544? (w765) - read: 07344; checked: decode, transcription (ww1ciphers.com); decode der finnischen
-- 5582? (w763) - read: 5552; checked: decode, transcription (ww1ciphers.com); decode etwaige
-- 41323 (w752) - read: 41333; checked: decode, transcription (ww1ciphers.com); decode Particip. Praesentis (im Stiche lassend)
-- 29351? (w752) - read: 29851; checked: decode, transcription (ww1ciphers.com); decode Punkt
-- 20337 (w746) - read: 20338; checked: decode, transcription (ww1ciphers.com); decode abliefer-ung (Kautschuk-Ablieferungsstelle)
-- 7361 (w513) - read: 7381; checked: decode, transcription (ww1ciphers.com); decode HART-
-- 2113? (w513) - read: 2112; checked: decode, transcription (ww1ciphers.com); decode Perfekt Indikativ (übersandt)
-- 36582? (w765) - unresolved: ww1ciphers.com has 3 65bs2, read as 3672 = Ost- (ostkarelisch); left as transcribed, meaning from the record
-- 58761? (w765) - unresolved: ww1ciphers.com has 5 s761 = und Militär-; left as transcribed
-- 323?? 3952 0892 (w765) - unresolved: ww1ciphers.com has 323se 39520892 (Kaisersohn, then a hole); split kept as transcribed, header count 284 needs it
-- 39?61 (w765) - unresolved: ww1ciphers.com 39ew61 = zu Dank; unresolved figure kept
-- 0100 (w765) - unresolved: ww1ciphers.com Oia00, read as 0300 from the same passage earlier; kept
-- 8993 (w765) - unresolved: ww1ciphers.com 8995 with the note that 8993 (von) is meant; this transcription already has 8993
-- 4483, 23657, 8812, 12?03 (w765) - unresolved: ww1ciphers.com 4485, 25657, 0812, 12b03; none decodes to a known value either way; kept
-- 753 (w765) - unresolved: first figure lost in both copies (2762 Entscheidung); kept
-- 6829, 3152 (w763) - unresolved: a figure missing (record notes); kept
-- 425 (w752) - unresolved: record transcribes 435 but reads 425 from the cable copy (Nr. 1011); kept 425
-- 30045 (w752) - unresolved: record 30MM45 = England; kept
-- 14?75 (w746) - unresolved: record 14GE75, no value; kept
-- 10819? (w513) - unresolved: record splits 10 819 = Brief 10 vom 17. Dezember; header count 40 needs one group; kept
-- 0804 9188, 7690, 6224 (w2635) - unresolved: record 0604 9128, 769?, 6324; no key to decide; kept
-- c5428 / 5438 (w763 header) - unresolved: the record has No. 5438; unresolved
+- 1115 (w765, f. 1265 line 8) - read: 1115 as typed (5 clear, unlike the 3 of 3913 on the same line); checked: image, decode, transcription; decodes as 1113 = ruhig (dadurch ruhig aufgenommen): typist's or encoder's error?
+- 2137 (w765, f. 1265) - read: 2137; checked: image, decode, transcription; typed 2137 (not 2127), decode Militär (Militärconvention)
+- 07544? (w765, f. 1266 line 1) - read: 07544, probable (heavy ink, flat top of a 5); checked: image, decode, transcription; decodes as 07344 = der finnischen
+- 5552? (w763, f. 1256 line 8) - read: 5552 or 5582 (third figure overstruck); checked: image, decode, transcription; 5552 decodes as etwaige
+- 41323 (w752, f. 1259 row 4) - read: 41323 as typed (clear); checked: image, decode, transcription; decodes as 41333 = Particip. Praesentis (im Stiche lassend): typist's or encoder's error?
+- 29851 (w752, f. 1259) - read: 29851 (clear on this frame); checked: image, decode, transcription; the relay copy (roll 108 f. 701) has 29351; decode Punkt
+- 20337 (w746, f. 1263) - read: 20337 as typed (clear); checked: image, decode, transcription; decodes as 20338 = abliefer-ung (Kautschuk-Ablieferungsstelle): typist's or encoder's error?
+- 7381? (w513, roll 114 f. 418 line 3) - read: 7381, probable (6 and 8 nearly alike in this type); checked: image, decode, transcription; the relay copy (roll 108 f. 512) has 7361; decode HART-
+- 2112 (w513, roll 114 f. 418 line 5) - read: 2112 (clear; not 2113); checked: image, decode, transcription; decode Perfekt Indikativ (übersandt)
+- 36582? (w765, f. 1265 row 10) - read: typed "3 65bs2" (letters b, s garbled); checked: image, decode, transcription; ww1ciphers.com reads 3672 = Ost- (ostkarelisch); mark kept
+- 58761? (w765, f. 1265 row 16) - read: typed "5 s761" (letter s); checked: image, decode, transcription; ww1ciphers.com reads und Militär-; mark kept
+- 323?? 3952 0892 (w765, f. 1265 row 22) - read: typed "323se 39520892" (letters s, e; eight figures run together); checked: image, decode, transcription; split kept, the header count 284 needs it (Kaisersohn, then a hole)
+- 39?61 (w765, f. 1265 last row) - read: typed "39ew61" (letters e, w); checked: image, decode, transcription; ww1ciphers.com reads zu Dank
+- 0100? (w765, f. 1265 last row) - read: typed "0ia00" (letters i, a); checked: image, decode, transcription; the same sequence on row 2 has 0300 clearly typed
+- 8995? (w765, f. 1265 row 16) - read: 8995, probable (flat-topped 5); checked: image, decode, transcription; decodes as 8993 = von
+- 4485?, 23657, 8812, 12?03 (w765, f. 1265-1266) - read: 4485 (probable), 23657 (probable), 8812 (probable, closed upper loop), typed "12b03" (letter b); checked: image, decode, transcription; ww1ciphers.com has 4485, 25657, 0812, 12b03; none decodes to a known value either way
+- 753 (w765, f. 1265 row 3) - read: 753, three figures typed, no trace of a fourth; checked: image, decode, transcription; 2762 Entscheidung is meant
+- 6829, 3152 (w763, f. 1256) - read: 6829 (probable, heavy ink), 3152 (clear), four figures each; checked: image, decode, transcription; the record notes a figure missing; kept
+- 425 (w752, f. 1259 header) - read: 425, probable (heavy ink could hide a 3); checked: image, decode, transcription; the record transcribes 435 and reads 425 from the cable copy (Nr. 1011)
+- 30045 (w752, f. 1259 row 6) - read: "30", a blot over two figures, "45"; checked: image, decode, transcription; 30045 = England is typed cleanly twice on the same page; kept
+- 14?75 (w746, f. 1263 row 2) - read: typed "14GE75" (letters G, E); checked: image, decode, transcription; no value
+- 10819? (w513, roll 114 f. 418 last line) - read: typed as two groups "10" and "819"; checked: image, decode, transcription; = Brief 10 vom 17. Dezember; header count 40 needs one group; kept
+- 0804 9188 7690 6224 (w2635, roll 114 f. 416) - read: 0804 (probable), 9188 (clear), 7690 (probable, scratch over the 0), 6224 (probable); checked: image, decode, transcription; the record has 0604 9128 769? 6324, not supported by the scan
+- c54?8 (w763 header, f. 1256) - read: third figure overstruck (2 or 3); checked: image, decode, transcription; the record has No. 5438
 
 ## The documents
 

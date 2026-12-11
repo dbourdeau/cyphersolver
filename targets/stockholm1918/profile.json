@@ -496,7 +496,8 @@
   }
  ],
  "outcome": {
-  "method": "read with known key",
+  "method": "read from existing decipherment",
+  "provenance": "contributed",
   "method_basis": "Keys from George Lasry's decryptions on ww1ciphers.com: code 4401 and code 12900 (13040 and 18470 families, page tables from TNA ADM 223/764-765), and code 97 with the additive 04960823457091720, which he recovered on 8 Dec 2026 against the Foreign Office plaintext drafts (PAAA RZ 201/6138) of Nr. 1010 and 1012.",
   "contribution": [
    "transcription",
@@ -569,7 +570,8 @@
     "note": "decryptions of the 4401 and 12900 telegrams (Oct 2026) and the code 97 additive 04960823457091720 recovered from the PAAA drafts (8 Dec 2026), as published on ww1ciphers.com",
     "date": "2026-12-11",
     "source": "https://www.ww1ciphers.com/code/hat-97"
-   }
+   },
+   {"who": "lasry", "role": "solution", "note": "decipherments of all ten telegrams, based on the codebooks he recovered (codes 4401, 12900, 97 with additive), as published on ww1ciphers.com; PR #1886", "date": "2026-12-11", "source": "https://github.com/dbourdeau/cyphersolver/pull/1886"}
   ],
   "fraction_read_method": "measured",
   "texts": [
