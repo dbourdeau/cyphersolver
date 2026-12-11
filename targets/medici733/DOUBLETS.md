@@ -400,3 +400,47 @@ for labels, positions in windows.items():
     if len(positions) >= 3:
         print(labels, positions)
 ~~~
+
+## Adjacent forms in the 860-position export
+
+The final export contains 672 within-line adjacent pairs
+with both signs classified. None has two identical sign
+families. Of the 117 pairs of different families sharing
+a base, 112 never appear next to each other, four appear
+together once, and one appears together twice.
+
+The pair appearing twice is the dotted and curled right
+arm, **r10.17** and **r7.30**, in that order at **r22.15–16**
+and **r22.22–23**. The crops show the separate upper dots
+followed by a curl in both places. If the marks encode the
+same letter, the proposed shared value would make both
+locations immediate plaintext doublets. Document 734 shows
+that different signs can encode a doubled letter, so this
+is a constraint on any proposed reading of 733. The two
+families remain distinct in the transcription.
+
+~~~sh
+python targets/medici733/inspect_signs.py SCANS /tmp/medici-right-arm-doublets.jpg \
+    r22.15 r22.16 r22.22 r22.23 r7.30 r10.17
+~~~
+
+From the target directory, the counts are reproduced with:
+
+~~~python
+from collections import Counter, defaultdict
+from itertools import combinations, pairwise
+
+from last_line import transcription
+
+lines = defaultdict(list)
+variants = defaultdict(set)
+for row in transcription():
+    lines[row[:2]].append(row)
+    if row[5] != "?":
+        variants[row[6]].add(row[5])
+adjacent = Counter(tuple(sorted((a[5], b[5]))) for rows in lines.values()
+                   for a, b in pairwise(rows) if "?" not in (a[5], b[5]))
+print(sum(adjacent.values()), sum(n for (a, b), n in adjacent.items() if a == b))
+print(Counter(adjacent[pair] for families in variants.values()
+              for pair in combinations(sorted(families), 2)))
+~~~
