@@ -25,7 +25,6 @@
 - 10 Dec 2026 (minimumnz with OpenAI Codex). Collated the list of agents on 0050 and 0055 with 0060 and checked the two adjacent surnames against historical records. Rechecked *vicinity* and *troops* on 0054 right. [Groups and evidence](beling/frame39/agents_0050_0055.md).
 
 - 11 Dec 2026 (review round intake). Added minimumnz's evidence for the two No. 19 conjectures, [?approbation] and [?care]fully, to the [No. 19 notes](beling/letters/1814-10-27_No19/reading.txt) (issue #1853), and his tests of 1466 and 1407[555]^ in No. 27 to the [comparison file](beling/letters/1815-03-24/third_copy.md) (issue #1855). All four stay holes; counts unchanged.
-||||||| 2744bc25eaf
 
 - 11 Dec 2026 (minimumnz with OpenAI Codex). Located Erving’s 12 February cover and its extract from Morris of 26 January. Two AI readers checked the extract’s opening. It supports the proposed country in No. 26. [Source images and comparison](beling/letters/1815-01-27_No26/january_checks.md#a-clear-parallel-one-day-earlier).
 
