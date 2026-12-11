@@ -517,3 +517,14 @@ Handwriting intervenes between this group and *verhinderen*.
 The script immediately after *verhinderen* may begin
 *die ich habe*, but its antecedent and the function of
 *verhinderen* in the sentence remain unresolved.
+
+At the right end of the *verhinderen* line, clear *zu*
+stands immediately before the line break (frame 4
+x≈1910, y≈1104). It leads into the run beginning
+*begeben*, followed without an obvious break by the
+candidate *entschleisen*. The nearby clear word may be
+*mich* (x≈1876, y≈1101). Together these fragments support
+a construction with *sich begeben* (“set out”) and
+*entschließen* (“resolve”). The manuscript still leaves
+open whether this is a plan, a conditional alternative,
+or a decision already taken.

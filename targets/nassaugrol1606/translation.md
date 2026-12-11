@@ -14,7 +14,7 @@ Noble and dear brothers, […] the sad death of my beloved father […]
 […] [may expect an invasion by the enemy daily]
 […] the journey by [probably water]
 in winter […] [probably with evident danger to life or limb] […] [possibly with Ernst Casimir] […] at the beginning
-[probably or] middle of February […]
+[probably or] middle of February […] [possibly resolve to set out] […]
 
 […] for my part I am content that Your Dilections should open the
 [probable will] at the appropriate time and take it into deliberation
