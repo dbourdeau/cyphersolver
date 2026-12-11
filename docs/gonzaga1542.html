@@ -75,7 +75,7 @@
 <div class="callout glance">
 <p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; complete</span></p>
 <dl>
-  <dt>The letter</dt><dd>A letter of Emperor Charles V, countersigned Idi&aacute;quez, written at Mont&oacute;n on 11 August 1542 to Ferrante Gonzaga, his viceroy of Sicily, on the money for the island&rsquo;s infantry and galleys and for La Goleta, and on the French threat to Perpignan and Navarre.</dd>
+  <dt>The letter</dt><dd>A letter of Emperor Charles V, countersigned Idi&aacute;quez, written at Monz&oacute;n on 11 August 1542 to Ferrante Gonzaga, his viceroy of Sicily, on the money for the island&rsquo;s infantry and galleys and for La Goleta, and on the French threat to Perpignan and Navarre.</dd>
   <dt>Where</dt><dd>Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera K, Karl V, sfasc. IV, cc. 109&ndash;110 (catalogue 1560, narrowed to the other leaf). The scans are licensed CC BY-NC-SA and are not copied here.</dd>
   <dt>The cipher</dt><dd>Each base sign is a consonant and a small digit above it adds the vowel; the digits 1 to 5 and 6 to 0 each run a, e, i, o, u; a sign with no digit is a single letter. A different system from the sign letters of 1549 (<a href="gonzaga1549.html">gonzaga1549</a>), which has its own page.</dd>
   <dt>How it was deciphered</dt><dd>Prabal Gupta inferred the structure from the sign statistics of the letter alone, with no key, sibling or crib, then a solver on a Spanish letter model gave the letters. Checked here: the key applied to his transcription reproduces his decryption on all 31 cipher lines, and a word list covers 64% of the decrypted letters against at most 30% for 300 keys with shuffled output letters.</dd>
@@ -86,11 +86,11 @@
 </div>
 
 <h2 id="the-letter"><span class="num">01</span> The letter</h2>
-<p>In the summer of 1542 France declared war on the Emperor. Charles V, at Mont&oacute;n, wrote to the viceroy of Sicily, Ferrante Gonzaga, who had asked for money for the infantry, the galleys and the fort of La Goleta at Tunis. The answer is that none can be sent: the Emperor&rsquo;s other kingdoms are as short or worse, and the viceroy must help himself by every means he can. The letter has a clear heading, a clear opening and clear links, with long stretches in cipher between them.</p>
+<p>In the summer of 1542 France declared war on the Emperor. Charles V, at Monz&oacute;n, wrote to the viceroy of Sicily, Ferrante Gonzaga, who had asked for money for the infantry, the galleys and the fort of La Goleta at Tunis. The answer is that none can be sent: the Emperor&rsquo;s other kingdoms are as short or worse, and the viceroy must help himself by every means he can. The letter has a clear heading, a clear opening and clear links, with long stretches in cipher between them.</p>
 
 <h2 id="the-key"><span class="num">02</span> The key and its test</h2>
 <figure class="creveal" data-src="reveal/gonzaga1542.json"></figure>
-<p>A base sign stands for a consonant and a small digit above it for the vowel, in two digit ranges that both run a, e, i, o, u; a sign with no digit is a single letter, and one more sign marks a doubled or palatal consonant, as in <em>se&ntilde;aladamente</em> and <em>Perpi&ntilde;an</em>. That sign has no letter of its own: it stands for any of <em>ss</em>, <em>ll</em>, <em>rr</em> and <em>&ntilde;</em>, and the word supplies which. In 10 of its 13 uses only one of the four makes a word; in two the syntax chooses between <em>ss</em> and <em>ll</em> (<em>dessa infanter&iacute;a</em>, <em>della fuere menester</em>); the thirteenth is the doubtful <em>[?all&iacute;]</em>. The contributor&rsquo;s solver reaches the same key from six starts and scores it &minus;2.21 per letter under a Spanish model against &minus;3.33 for shuffled signs; a key fitted on one half of the cipher agrees with the full key on 89.7% of the tokens of the other half, though each half has only about 350.</p>
+<p>A base sign stands for a consonant and a small digit above it for the vowel, in two digit ranges that both run a, e, i, o, u; a sign with no digit is a single letter, and one more sign marks a doubled or palatal consonant, as in <em>se&ntilde;aladamente</em> and <em>Perpi&ntilde;&aacute;n</em>. That sign has no letter of its own: it stands for any of <em>ss</em>, <em>ll</em>, <em>rr</em> and <em>&ntilde;</em>, and the word supplies which. In 10 of its 13 uses only one of the four makes a word; in two the syntax chooses between <em>ss</em> and <em>ll</em> (<em>dessa infanter&iacute;a</em>, <em>della fuere menester</em>); the thirteenth is the doubtful <em>[?all&iacute;]</em>. The contributor&rsquo;s solver reaches the same key from six starts and scores it &minus;2.21 per letter under a Spanish model against &minus;3.33 for shuffled signs; a key fitted on one half of the cipher agrees with the full key on 89.7% of the tokens of the other half, though each half has only about 350.</p>
 <p>Checks made here, with the scans out of reach: the 40 rows of his key applied to his transcription give his decryption on every one of its 31 cipher lines, with no manual edit; and a list of about 85 common Spanish words covers 0.635 of the 1,114 decrypted letters against 0.300 at most for any of 300 keys with the same signs and shuffled output letters. The control is weaker than for a free substitution, because the vowels stay in place. A Spanish language model could not be built from this environment, so the project&rsquo;s n-gram validation is not applicable.</p>
 
 <h2 id="the-reading"><span class="num">03</span> The reading</h2>
@@ -316,13 +316,13 @@ In another hand: From the Emperor, 11 August, 42.</pre></details>
 <p class="muted">The documentation, the key, the transcription, the reading and the check are in <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/gonzaga1542">targets/gonzaga1542</a>.</p>
 <!-- cite:start -->
 <details class="cite" id="cite"><summary>Cite this page</summary>
-<p class="citetext">Prabal Gupta and Brice Dudout, “Charles V to Ferrante Gonzaga, 11 August 1542”, Cyphersolver, posted 7 November 2026, updated 10 December 2026, repository commit 1449ce36bb, https://cyphersolver.com/gonzaga1542.html.</p>
-<p class="citebtns"><button type="button" data-copy="Prabal Gupta and Brice Dudout, “Charles V to Ferrante Gonzaga, 11 August 1542”, Cyphersolver, posted 7 November 2026, updated 10 December 2026, repository commit 1449ce36bb, https://cyphersolver.com/gonzaga1542.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-gonzaga1542,
+<p class="citetext">Prabal Gupta and Brice Dudout, “Charles V to Ferrante Gonzaga, 11 August 1542”, Cyphersolver, posted 7 November 2026, updated 10 December 2026, repository commit d3ed99691b, https://cyphersolver.com/gonzaga1542.html.</p>
+<p class="citebtns"><button type="button" data-copy="Prabal Gupta and Brice Dudout, “Charles V to Ferrante Gonzaga, 11 August 1542”, Cyphersolver, posted 7 November 2026, updated 10 December 2026, repository commit d3ed99691b, https://cyphersolver.com/gonzaga1542.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-gonzaga1542,
   author = {Prabal Gupta and Brice Dudout},
   title = {Charles V to Ferrante Gonzaga, 11 August 1542},
   year = {2026},
   howpublished = {Cyphersolver},
-  note = {posted 7 November 2026, updated 10 December 2026, repository commit 1449ce36bb},
+  note = {posted 7 November 2026, updated 10 December 2026, repository commit d3ed99691b},
   url = {https://cyphersolver.com/gonzaga1542.html}
 }">Copy BibTeX</button></p>
 </details>

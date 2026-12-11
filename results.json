@@ -3842,6 +3842,14 @@
    ],
    "rows": [
     {
+     "target": "**Partyet, French consul at Cadiz → Conseil de Marine**, Archives nationales AE/B/I/226 fols. 92v-93 (catalogue 541; contributed by Brice Dudout)",
+     "date": "7 Apr 1721",
+     "landed": "28 Oct 2026",
+     "extent": "partial (31 of 35 cipher words, 88.6%)",
+     "result": "**Deciphered with a table rebuilt from neighbouring glossed letters by Brice Dudout** (with Claude Opus 5.5): about 235 held-out numbers with no disagreement. **Read in part (strict hole rule, 10 Dec 2026):** 31 of 35 cipher words sure (88.6%), 4 holes: the endings of *dernie{r}* and *déci{dé}* lost in the binding, and one letter that no group gives in each of *ay⟨a⟩nt* and *incessam⟨m⟩ent* (found by the replay of 10 Dec 2026; 4 holes is over the short-text floor of 2). Before: 35 of 35 words read in their sense (28 Oct), read by the floor at 33 of 35 (19 Nov). With the published key 71 of the 77 legible groups have a value and sit in a word read exactly. Open: the image check of the two letters (workable). Checked here by comparing table and decryption; images not seen.",
+     "where": "[`targets/partyet1721/`](targets/partyet1721/) · [write-up](https://cyphersolver.com/partyet1721.html)"
+    },
+    {
      "target": "**Simon Dörffler (Kraków, Warsaw) → Charles XI**, seven cipher passages in six German despatches, Riksarkivet, Diplomatica Polonica: images 303 right and 304 right (27 and 23 lines, 6 Dec 1682) and image 386 right (19 lines, closing page of 18 June 1683), SE/RA/2115/I/19/100 (R0003594); image 209 right (7 lines, 9 Dec 1684), 19/101 (R0003595); images 502 right and 503 left (24 lines, 17 May 1689) and 540 right and 541 left (25 lines, 22 July 1689), 19/102 (R0003596); image 17 right (7 lines, 14 Feb 1690), 19/103 (R0003597) (catalogue 1772 and 1773, whole volumes, narrowed; 19/101 and 19/103 have no catalogue entry; not in the local DECODE dump; contributed by minimumnz, PRs #1439, #1438, and Andrew Aymeloglu, PRs #1561, #1639, #1734, #1640, #1750; dorffler1689 merged here 10 Dec 2026, one key, one target)",
      "date": "6 Dec 1682; 18 June 1683; 9 Dec 1684; 17 May 1689; 22 July 1689; 14 Feb 1690",
      "landed": "6 Dec 2026",
@@ -4240,14 +4248,6 @@
      "extent": "partial",
      "result": "**Deciphered with Satoshi Tomokiyo's d'Este table** (his key from fr. 16041–16042, not ours), with our shape names and values fixed on glossed pages of the volume, on transcriptions hashed before decoding (by the contributor's record). Sure words only, per page: p. 523 146 of 200 (73.0%; 88.5% by the contributor's count with probable words): a request to the pope for the title of king, refused, then pressed on the emperor. Letter pp. 517–518: p. 517 203 of 231 (87.9%; 96.5% by the contributor's count), p. 518 87 of 108 (80.6%; 95.4%): the pope heard from the court of Savoy that the duke had letters from the King of Spain urging war on Henri III for the marshal de Montmorency; the pope asks the writer to press the King to come to terms with Montmorency. p. 513 (2 Jan 1585) 39 of 47 (83.0%): Spanish schemes for the next conclave. fr. 16041 f. 271 (April 1584) 136 of 160 (85.0%; 95.0%): someone's failing health (the pope, as the translation supplies; the King of Spain is named just before), Montmorency. f. 272 r 125 of 179 (69.8%; 88.3%): the King of Spain's galleys, a Spanish marriage asked of Cardinal Madruzzo; f. 272 v 79 of 120 (65.8%; 76.7%): whether a king asked to be vicar of the Empire; reading review B on both (2 Dec 2026). The code sign y is Spain, given by two decipherments of the time: the margin of p. 513 and **a contemporary clear copy of the whole letter pp. 517–518 on p. 515**, found at integration (14 Nov 2026), not used by the reading. Held-out tests: p. 523 partial (M5 0.457 against 0.078; bar 0.60); p. 517 passed (0.509 against 0.067; bar 0.45, lowered before the test by the contributor's record); p. 513 not run (block under 300 signs); f. 271 passed by 0.001 (0.451 against 0.077; bar 0.45); f. 272 r partial (K-C04, 0.414 against 0.097); f. 272 v failed by 0.004 (K-C05, 0.391 against 0.095); frozen files sent for the K-C04 and K-C05 tests only. Open: the word-by-word comparison of pp. 517–518 with p. 515, probable and unresolved words, y on p. 523 not re-read, the barred dumbbell and the Venus sign, the interlinear marks of f. 272 r (not transcribed); the other letters of entry 1572 and of fr. 16041–16042 are not read.",
      "where": "[`targets/este1585/`](targets/este1585/) · [write-up](https://cyphersolver.com/este1585.html)"
-    },
-    {
-     "target": "**Partyet, French consul at Cadiz → Conseil de Marine**, Archives nationales AE/B/I/226 fols. 92v-93 (catalogue 541; contributed by Brice Dudout)",
-     "date": "7 Apr 1721",
-     "landed": "28 Oct 2026",
-     "extent": "complete",
-     "result": "**Deciphered with a table rebuilt from neighbouring glossed letters by Brice Dudout** (with Claude Opus 5.5): about 235 held-out numbers with no disagreement. The six cipher lines read, 35 of 35 words (33 certain, 2 probable: the endings of *dernier* and *décidé* lost in the binding). Checked here by comparing table and decryption; images not seen.",
-     "where": "[`targets/partyet1721/`](targets/partyet1721/) · [write-up](https://cyphersolver.com/partyet1721.html)"
     },
     {
      "target": "**Marquis de Bouillé → Sartine**, Fort-Royal, Martinique, ANOM COL C8 A 77 fols. 88 and 101 (not in the catalogue; contributed by Brice Dudout)",

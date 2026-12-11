@@ -1,6 +1,6 @@
 # Partyet 1721: the consul at Cadiz to the Conseil de Marine, 7 April 1721 (catalogue 541)
 
-Status: read, by the floor for short texts (19 Nov 2026; recounted 18 Nov 2026 over cipher words, sure words only: 33 of 35, 94.3%). Before the recount: read (Brice Dudout, 28 Oct 2026; 35 of 35 words read in their sense, 33 certain, 2 probable; Daniel Bourdeau's 95% rule). Open since 10 Dec 2026: the replay found two letters supplied without a mark (ayant, incessamment); counted as holes they would make the class read in part (section "Replay with key.tsv").
+Status: read in part, open avenues (10 Dec 2026, strict hole rule: 31 of 35 cipher words sure, 88.6%, 4 holes; the maintainer's ruling, delegated, on the replay of 10 Dec 2026: the two letters that no group gives, in ayant and incessamment, count as holes, so the floor for short texts no longer holds). Before: read by the floor for short texts (19 Nov 2026; recounted 18 Nov 2026 over cipher words, sure words only: 33 of 35, 94.3%); read (Brice Dudout, 28 Oct 2026; 35 of 35 words read in their sense, 33 certain, 2 probable; Daniel Bourdeau's 95% rule).
 
 Contributed by Brice Dudout (Europe chiffrée), 28 Oct 2026. Published write-up:
 https://bdudout.github.io/europe-chiffree/en/documents.html#partyet-1721
@@ -110,20 +110,35 @@ legible groups of `transcription.txt` and aligns the result with the cipher pass
   *devroit*, so it should then print it); *aynt* is either a slip of the writer or a group missed in the transcription
   (a 7 between 240 and 38), which only the image can tell. If both count as holes, the strict count is 31 of 35 words
   (4 holes), and the floor for short texts (at most 2 holes under 40 words) no longer holds: the class would become
-  **read in part**. Not reclassed in this round: the image check is workable (the Archives nationales viewer is refused
-  by this session's network only), and the spelling question is the maintainer's to rule. Flagged for him.
+  **read in part**. First left unreclassed, pending the maintainer's ruling. **Ruling (10 Dec 2026, delegated to the
+  coordinator): the strict hole rule applies.** Both letters are holes, now marked ⟨m⟩ and ⟨a⟩ in `decryption.txt` and
+  `reading.md`; 31 of 35 cipher words, 4 holes, class **read in part**. The image check stays workable (the Archives
+  nationales viewer is refused by this session's network only). If the image shows a 7 between 240 and 38, *ayant* is
+  read and the count becomes 32 of 35; if *incessament* is the writer's spelling, the reading should print it and the
+  word is read; with both, 33 of 35 and the floor holds again.
 - No `replay.py` adapter for `docs/_replay.py` was added. That tool takes one value per sign and counts only same-length
   polyphony, so it would class 9 = oi (*devroit*), 385 = sa and 386 = se as unmarked as well. It would also fail the
   write-up check on the two letters above until they are settled. `replay/replay.py` handles cells with several values.
 
 ## Remaining gaps
 
-- the binding group after 141.96 and the damaged 4? (42 or 44) - blocker: illegible; the binding hides them
-- the frozen table `key_v1.tsv` itself (SHA-256 bf94d6f5...0efb), for a replay with the frozen key rather than our
-  approximation - blocker: not in the repository; the author's file
-- *ayant* (`7.240.38.44` gives *aynt*) and *incessamment* (`385.285` gives *incessament*): two letters supplied without
-  a mark, found by the replay of 10 Dec 2026; whether a group was missed after 240 needs the image, and the class
-  (read by the floor, or read in part with 4 holes) waits on it and on the maintainer's ruling on the spelling -
-  blocker: workable; the Archives nationales viewer (siv.archives-nationales.culture.gouv.fr) is refused by this
-  session's network only
+- the binding group after 141.96 and the damaged 4? (42 or 44) - blocker: illegible; the binding hides them (the endings of dernie{r} and déci{dé}, 2 holes)
+- *ayant* and *incessamment*, one letter each that no group gives (2 holes) - blocker: workable; `7.240.38.44` gives *aynt* and `385.285` gives *incessament* (replay of 10 Dec 2026). Whether a 7 was missed after 240, and whether *incessament* is the writer's spelling, needs the image; the Archives nationales viewer (siv.archives-nationales.culture.gouv.fr) is refused by this session's network only
 
+Not a gap in the reading, but open: the frozen table `key_v1.tsv` (SHA-256 bf94d6f5...0efb) is the author's file and not in
+the repository, so the replay used our approximation of it (the rows of `key.tsv` above its freeze line).
+
+## Transcription doubts
+
+- 4? (fol. 92v l. 1, last group) - read: 42 or 44 (r or t, the ending of dernie{r}); checked: decode; the binding hides the rest, image not seen here
+- 240.38 (fol. 93 l. 2, *ay⟨a⟩nt*) - read: y n, with no group for the second a; checked: decode (replay); a 7 missed between 240 and 38 is possible, image not seen here (workable)
+- 385.285 (fol. 93 l. 1, *incessam⟨m⟩ent*) - read: sa ment; checked: decode (replay); the second m may be absent from the dispatch (the writer's spelling), image not seen here (workable)
+
+## Escalation
+
+- [x] siblings: the neighbouring Partyet letters of AE/B/I/226 (31 Mar, 4, 11, 12, 19 May 1721) gave the table; the held-out glossed letters of Jan-Feb 1721 tested it; registers AE/B/I/223-240 swept for 392 (Brice Dudout)
+- [x] clear-pages: the clear text on both sides of the passage is in `reading.md`; it does not repeat the cipher sentence
+- [x] known-keys: the Cadiz consulate table (`key.tsv`) is the known key; no other table applies
+- [x] print: no edition or decipherment of the passage found; the inventory marks it "non transcrite"
+- [x] key-rebuild: every group of the passage has a value in `key.tsv` (the replay of 10 Dec 2026, `replay/replay.py`); the two holes are letters no group gives, not missing values
+- [ ] retry (open, allowed in the open-avenues tier): the image check of fol. 93 l. 2 (a 7 between 240 and 38?) and of *incessament* - workable; the Archives nationales viewer is refused by this session's network only
