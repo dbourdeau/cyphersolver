@@ -219,3 +219,19 @@ among the compared signs.
 ```sh
 python inspect_signs.py /path/to/scans crossed-loop.png --context r8.16 v3.27 v1.2 v4.1 v10.12
 ```
+
+## Unbarred right loop at v14.25
+
+In the wider crops the short mark above v14.25 and the
+horizontal strokes across its middle coincide with darker
+recto ink. The verso retains a rounded right loop and
+descending stroke, as at v3.13 and v13.6. Assign it
+provisionally to the v3.13 family. The following crossed
+seven is already classified at v14.26. This gives a sixth
+within-line occurrence of the two-sign sequence, after
+r8.9, r9.8, r23.20, v3.13 and v4.28. The surrounding
+families differ between the new occurrence and v3.13.
+
+```sh
+python inspect_signs.py /path/to/scans right-loop.png --context v14.24 v14.25 v14.26 v3.13 v13.6
+```

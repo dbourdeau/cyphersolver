@@ -201,3 +201,5 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 2026-12-12 — Checked v3.27 against aligned reverse ink and unmarked zigzags. Distinguished its two lower crossbars from the unmarked zigzag and excluded the loop with a long tail predicted by its neighbors. Recorded the form in the shape ledger pending a second example.
 
 - 2026-12-12 — Compared the barred zigzag with rounded looped staffs using wider reverse-aligned crops. Assigned r8.16 provisionally to the crossed right-loop family of v1.2 and v4.1.
+
+- 2026-12-12 — Rechecked v14.25 against wider reverse-aligned crops and assigned it provisionally to the unbarred right loop. Its following crossed seven makes this the sixth occurrence of the pair.

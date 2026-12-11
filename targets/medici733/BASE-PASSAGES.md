@@ -348,8 +348,9 @@ descending stroke, overlapping dark strokes on the reverse.
 It offers no clear match for the barred cross at r3.6.
 The alternative right edge, r11.10, is itself unresolved.
 These comparisons give no positive four-sign extension
-for the fourth bowl candidate. The two verso sign families
-remain unassigned.
+for the fourth bowl candidate. A later inspection provisionally
+classified v14.25 as an unbarred right loop.
+[Wider crop comparison](FOLIO-CHECK.md#unbarred-right-loop-at-v1425)
 [Recto](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134185)
 · [Verso](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134186)
 
