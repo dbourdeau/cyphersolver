@@ -34,3 +34,4 @@
 - 2026-12-12 source comparison: located the 1683 Seville print drawn from Leopold's dispatch to Charles II and checked the opening against the scan's text. It is a third-person news report and supplies no opening for the Prague cipher.
 - 2026-12-12 archive search: checked the reported 23 October dispatch against earlier Madrid news and located two numbered Simancas entries for the same campaign. The original October letter remains unidentified.
 - 2026-12-12 pair comparison: counted the other predecessors and successors of 62 and 39 with and without joining line ends. Their uses outside 62 39 constrain a proposal that treats the recurrent pair as a unit.
+- 2026-12-12 pair comparison: treated the five doubtful groups as wildcards. All rivals to 62 39 have an upper bound of three. The reverse pair can occur once only if the doubtful 104 on line 15 is 62.

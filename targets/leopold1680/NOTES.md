@@ -323,3 +323,48 @@ for label, sample in (("physical", lines), ("joined", [sum(lines, [])])):
         after = Counter({b: n for (a, b), n in counts.items() if a == value})
         print(value, before, after)
 ~~~
+
+### Sensitivity of the most frequent pair to doubtful digits
+
+Treating each of the five doubtful groups as a wildcard
+gives an upper bound for how often any ordered pair can
+occur. Count every edge that could match the pair, even
+if two overlapping edges would require different readings
+of the same doubtful group. The bound is six for **62 39**,
+all from certain positions. Every other pair can occur at
+most three times, both within the physical lines and with
+their ends joined. The frequency lead therefore survives
+any readings of the five doubtful groups as single numerals.
+
+The separate absence of the reverse pair is less secure.
+Line 15, groups 2–3, reads **39 104?**. If the second
+group were 62, the reverse pair would occur once.
+The current image reading favors 104 and no alternative
+62 has been established there. The bounds do not cover
+changes to group boundaries or a revised reading of a
+currently unmarked position.
+
+Replay from the target directory.
+
+~~~python
+from itertools import product
+from pathlib import Path
+
+lines = [line.partition(":")[2].split()
+         for line in Path("transcription.txt").read_text().splitlines()
+         if line[:1].isdigit()]
+values = sorted({group.rstrip("?") for line in lines for group in line} | {"new"})
+for label, sample in (("physical", lines), ("joined", [sum(lines, [])])):
+    edges = [(a, b) for line in sample for a, b in zip(line, line[1:])]
+    bounds = {
+        (a, b): sum((x == a or x.endswith("?")) and (y == b or y.endswith("?"))
+                    for x, y in edges)
+        for a, b in product(values, repeat=2)
+    }
+    print(label, bounds["62", "39"], bounds["39", "62"],
+          max(n for pair, n in bounds.items() if pair != ("62", "39")))
+~~~
+
+Here `new` represents any numeral absent from the written
+inventory. The edge bound does not distinguish different
+unseen numerals because none can match a certain group.
