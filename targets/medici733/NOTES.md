@@ -935,3 +935,44 @@ for width in range(1, 5):
              for a, b in combinations(hits, 2) if a[0] != b[0]]
     print(width, len(pairs), pairs)
 ~~~
+
+### Testing one shared value at a time
+
+The final export contains 117 unordered pairs of distinct
+families sharing a base. Merge each pair in turn for comparison
+only, keeping the three sections and excluding unresolved signs
+from exact matches. Require the matching windows to differ in
+the original family stream. The curled and dotted right arm
+(**r7.30**, **r10.17**) is the only pair that creates a new
+disjoint repeat at lengths six, seven or eight. All of its
+new repeats at those lengths are overlapping subwindows of
+one passage pair, starting at **r1.13** and **v5.6**.
+A single merge therefore yields one longer match and no
+second independent passage of comparable length. The
+transcription retains both families.
+
+With `sections` from the base-window comparison above:
+
+~~~python
+variants = defaultdict(set)
+for rows in sections.values():
+    for row in rows:
+        if row[5] != "?":
+            variants[row[6]].add(row[5])
+
+for size in (6, 7, 8):
+    for families in variants.values():
+        for first, second in combinations(sorted(families), 2):
+            index = defaultdict(list)
+            for section, rows in sections.items():
+                for i in range(len(rows) - size + 1):
+                    window = rows[i:i + size]
+                    original = tuple(row[5] for row in window)
+                    if "?" not in original:
+                        key = tuple(first if k == second else k for k in original)
+                        index[key].append((section, i, window[0][2], original))
+            for hits in index.values():
+                for a, b in combinations(hits, 2):
+                    if a[3] != b[3] and (a[0] != b[0] or abs(a[1] - b[1]) >= size):
+                        print(size, first, second, a[2], b[2])
+~~~
