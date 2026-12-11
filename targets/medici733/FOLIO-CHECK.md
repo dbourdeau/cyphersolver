@@ -1016,3 +1016,44 @@ for stream, field in ((rows,'sign'),(rows,'value'),([r for r in rows if r['statu
     if any(j+n<=i or j>=i+n+1 for j in exact.get(f[:k]+f[k+1:],())):hits.add(i+k)
   print(n,Counter(stream[i]['status'] for i in hits))
 ~~~
+
+### Letter-value controls for sign substitutions
+
+Remove the recorded nulls from document 734. Compare
+disjoint windows that differ by exactly one cipher
+sign. Use the key to check whether the two differing
+signs represent the same letter.
+
+| Width | Same decoded letters | Different decoded letters |
+| --- | ---: | ---: |
+| 4 | 6 | 79 |
+| 5 | 3 | 11 |
+| 6 | 2 | 2 |
+| 7 | 1 | 0 |
+| 8 | 0 | 0 |
+
+The only seven-sign pair, beginning at 07.10 and
+08.2, decodes to `omesser` in both copies. Its two
+signs **AA** and **W** both give **s**. At width four,
+the majority of single differences survive decoding
+as genuine letter differences. This gives a keyed
+comparison for the Medici 733 substitutions.
+The longer widths in 734 contain too few examples
+to estimate a general rate across ciphers.
+
+~~~python
+import csv
+from collections import Counter
+from itertools import combinations
+from pathlib import Path
+with Path('../medici1521/decryption-tokens.tsv').open() as h:
+ rows=[r for r in csv.DictReader(h,delimiter='\t') if r['status']!='null']
+for n in range(4,9):
+ windows=[(i,tuple(r['sign'] for r in rows[i:i+n]),tuple(r['value'] for r in rows[i:i+n])) for i in range(len(rows)-n+1)]
+ c=Counter(); pairs=[]
+ for (i,a,pa),(j,b,pb) in combinations(windows,2):
+  if j-i>=n and sum(x!=y for x,y in zip(a,b))==1:
+   c[pa==pb]+=1
+   if n>=7:pairs.append((rows[i]['line'],rows[i]['position'],rows[j]['line'],rows[j]['position'],a,b))
+ print(n,c,pairs)
+~~~
