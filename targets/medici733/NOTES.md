@@ -1050,12 +1050,37 @@ visible in the corresponding area. The raised
 inverted T of r13.29 and v6.6 has a detached
 horizontal bar with a short centered upright.
 There is no matching raised form at v9.18.
-The current concordance has no unmarked
-upper-left corner family. Keep the occurrence
-unassigned until the right contour and any
-lower mark can be separated from the reverse.
+The extended concordance has an unmarked
+upper-left corner family, listed under r15.26.
+Compare that family separately below.
 
 ~~~sh
 python targets/medici733/inspect_signs.py SCANS /tmp/medici-v9-corner-dots.png \
     --context v9.18 v9.9 r10.20 r13.29 v6.6
 ~~~
+
+#### Comparison with the unmarked corner
+
+The extended sign table records r15.26, v5.27
+and v14.19 as the plain upper-left corner.
+They each have a single lasting right arm.
+The right side of v9.18 overlaps extra ink
+on the reflected reverse, so the plain form
+is possible. The faint lower fleck and the
+arm's ending remain uncertain.
+
+Each classified plain corner precedes the
+looped bar with two ticks below. At v9.18 the
+next sign is the same kind of looped bar with
+ticks above instead. This is a close comparison
+of the bases, with different marks on the
+following sign. It supplies no exact matched
+context for assigning v9.18 to the plain family.
+Keep it open.
+
+~~~sh
+python targets/medici733/inspect_signs.py SCANS /tmp/medici-v9-plain.png \
+    --context v9.18 v9.19 r15.26 v5.27 v14.19
+~~~
+
+[Extended sign table](further-shapes.tsv)
