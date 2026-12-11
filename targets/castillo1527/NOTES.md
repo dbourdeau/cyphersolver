@@ -9250,3 +9250,36 @@ For fifteen compare the unchanged mask with
 giving that value outside the four excluded intervals
 in the joint test. The recto witnesses are *dos* and
 *puerto*.
+
+### Testing the complete opening formula from each side
+
+With positions 1–44 and 137–277 withheld, the independent
+recto mask for 1–16 is `las?erenteespara`. The verso gives
+`las?erent?espara`. Compare the whole phrase with the
+candidate openings below, allowing ordinary single-letter
+edits and letting an unknown match any one letter.
+
+| Candidate | Recto | Verso |
+| --- | ---: | ---: |
+| *La presente es para* | 2 | 2 |
+| *La siguiente es para* | 3 | 3 |
+| *La presente es por* | 4 | 4 |
+| *La carta es para* | 5 | 4 |
+| *La escriptura es para* | 7 | 6 |
+
+For *presente* the same two held-out assignments conflict
+on both sides. At position 3, the sign gives **s**, with
+recto witnesses *Española*, *es* and *meses* and verso
+witnesses *ciertas*, *personas*, *sabiendo* and *sin*.
+At position 6 it gives **r**, with *aribados* and *harto*
+on the recto and *hera* on the verso. The alternative
+*la siguiente es para* is just one edit farther away,
+so the cipher's score alone gives a narrow preference.
+The conventional opening remains provisional.
+
+To replay, take the face filters in the preceding
+*hazer* comparison and use `pattern_at` at 1–16.
+Pass each listed candidate to `distance` after removing
+spaces and applying `normalize`. For positions 3 and 6,
+list the read words whose reviewed signs include the
+target sign under the same face filters.
