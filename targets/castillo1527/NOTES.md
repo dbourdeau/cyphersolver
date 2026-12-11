@@ -9540,3 +9540,29 @@ the recto and (662, 540)–(737, 569) on the verso.
 A column is empty when all sampled pixels in
 its band are light.
 [Mena García, native recto and verso plates, PDF pp. 33–34](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
+
+### The crossed capacity sign and the known consonant inventory
+
+The accepted words give **c** to three reviewed families
+(`6`, `loopSlash`, `closedEight`) and **s** to four
+(`14`, `18`, `24`, `chi`). There is no accepted **z**
+assignment. Apart from the earlier comparison with `6`
+and `chi`, a nearby **s** control is the `18` at 201,
+the last sign of the capacity unit. It has a detached
+upright to the left of a wider, looped digit. The short
+crossed sign at 190 has its diagonals attached above
+a narrow eye, a different construction.
+
+The **z** of the preferred editorial *quinze* thus has
+no direct letter control on this folio. The absence of
+a match among the nearby **c** and **s** forms leaves
+all three proposed spellings dependent on context and
+the external spelling evidence.
+
+Call `sign_evidence` on the complete sign stream and
+the accepted word alignment to reproduce the consonant
+inventory. In the native upright recto compare
+(680, 900)–(718, 944) for 190 and
+(410, 937)–(521, 988) for the `18` and the following
+sign at the start of line 12.
+[Mena García, printed p. 251, PDF p. 33](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
