@@ -373,10 +373,15 @@ After the probable Cleve clause the text has clear *haben*,
 the crossed square for Moritz, clear *es*, and two cipher
 runs separated by a short handwritten word. In both
 exposures its last stroke descends below the baseline,
-consistent with y. The short word could be *bey*, but
-the first stroke is indistinct and the following
-cipher run does not securely identify any object of
-that preposition. The first run has four cells and
+consistent with y. Compare the clearer *bey* before
+the Cleve sign (frame 4 x=1350–1403, y=1508–1534)
+with the shorter word after Moritz (x=1589–1625,
+y=1518–1540). Both have a low descending finish.
+The clearer form has a long initial upstroke. The
+other begins with a much lower hump and only a faint
+upward trace. This leaves *bey* possible but weak.
+The following cipher run gives no secure object
+for that preposition. The first run has four cells and
 the second seven. Compare frame 4
 x=1558–1696, y=1518–1537 against frame 3 x=1552–1696,
 y=1504–1524. The scan pair preserves the two uprights of the
