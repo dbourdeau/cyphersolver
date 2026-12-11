@@ -750,6 +750,20 @@ The clearest exception comes from the opening formula. In accepted words the let
 
 The published author index for the Obadiah Rich microfilm locates **both** Castillo’s undated memorial and Cereceda’s letter from León dated 20 January 1529 on **reel 15**. For Castillo the entry gives Rich 34, ff. 126r–131r, Muñoz no. 718. For Cereceda it gives Rich 34, ff. 102r–111r, Muñoz no. 699. The freight passage is at the opening of Castillo’s account. The index supplies the reel and leaves for a direct comparison with Somoza’s 530 pesos. I checked the printed index. The numeral on the film remains unverified. [Microfilm author index, PDF p. 27](https://assets.cengage.com/gale/psm/3011000A.pdf#page=27) · [NYPL collection](https://archives.nypl.org/mss/2570) · [Printed freight passage](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2068.pdf#page=1)
 
+The University of Connecticut lists the complete 33-reel
+microfilm set in its Babbidge Library microform guide.
+The University of Chicago lists a microfilm holding under
+**F1410.C656 1492**. Florida State also links the title from
+its primary-sources guide and describes its copy as
+microfilm. These are alternate holdings for **reel 15,
+Rich 34, f. 126r**. The NYPL inventory was available
+online, but its collection page did not return the item
+images in this check. The available guides supply no
+digital image of f. 126r.
+[UConn microform guide, PDF p. 8](https://lib.uconn.edu/wp-content/uploads/2022/05/Guide-to-the-Microform-Collections2.pdf#page=8)
+· [University of Chicago holdings guide](https://www.lib.uchicago.edu/e/su/latam/sourcetest.html)
+· [Florida State primary-sources guide](https://guides.lib.fsu.edu/primarysources/latinamerica)
+
 ## Maintainers' review (round 36, 10 Dec 2026)
 
 PR #1774 (three commits, minimumnz with OpenAI Codex) integrated as submitted, with this fixup.
