@@ -22,3 +22,4 @@
 - 2026-12-12 — Checked the final mark in 24876 L06 against the final 3 of *considerare* on L09 and found a seventeenth-century example of standalone *in particolar*. Kept the distinction between literal output and normalized reading.
 - 2026-12-12 — Compared the unresolved nasal in 24876 L04 with the signed neighbor and a 1634 instance of *conforme il bisogno*. An independent reader favored n from the photograph. Preserved *conforme* in the reading and the unresolved sign in the cipher replay.
 - 2026-12-12 — Compared the initial of 24876 L07 *tutti* to initial t in *tutta* on L03 with a separate reader. Replayed both candidate copies. The round lower stroke leaves the first sign open.
+- 2026-12-12 — Compared the L01 vowel in *vengono* with three same-line 7s. The independent reader saw an open loop. Replayed 3, 7 and plain o under the frozen key and retained the uncertain sign.
