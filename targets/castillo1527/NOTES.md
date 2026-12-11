@@ -8950,3 +8950,14 @@ models. Adding the preceding *allí* reverses the first
 model's ranking. The words *con setenta* make sense in
 the passage, but the single occurrence of the upright
 double loop keeps its key value tentative.
+
+The full PARES description for **ES.41091.AGI/6.6.3.12.1//PATRONATO,26,R.5**
+marks the 228-leaf packet as containing digital images and
+lists image access as unrestricted. This is item-level
+metadata. It establishes a digital retrieval route for
+the packet, while coverage of f. 138r still needs a check
+in the viewer. Direct requests to both catalogue hosts
+timed out during this check. Start with f. 138r for the
+freight discrepancy and f. 179r–v for the cipher signs
+when the viewer is reachable.
+[PARES, full description, access and associated documentation](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/121902)
