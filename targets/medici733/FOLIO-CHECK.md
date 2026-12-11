@@ -1590,3 +1590,33 @@ position without establishing its full sign family.
 python inspect_signs.py SCANS loan-uprights.png \
     v13.11 v13.23 v15.15 r10.19 v5.20 r1.8 r1.20
 ~~~
+
+### Loop and cup outlines under opposing ink
+
+Use the single cup with two upper ticks at r19.27
+and the double cup with two upper ticks at r6.20 as
+controls. At r14.10, r11.16 and r19.12 the upper
+ticks are stronger on the recto, but the reverse
+crosses the portion of each base where the two lobes
+would meet. In particular, the apparent central
+upright at r14.10 overlaps the recto-facing image
+of a reverse upright. Counting the visible ticks
+alone cannot determine the cup family.
+
+A separate comparison of the plain looped bar at
+r6.21, r18.17 and v2.16 shows a possible related
+base at r3.22. Its short top stroke lies close to
+the top edge of a darker reverse bracket, while
+the hanging portion of the loop is stronger on the
+recto. The registration does not isolate the two
+upper edges clearly enough to decide whether it
+has an overbar of its own. At r7.16 and r13.9 the
+reverse also crosses the hanging loop. Leave the
+six candidates unassigned.
+
+~~~sh
+python inspect_signs.py SCANS ticked-cups.png \
+    r14.10 r11.16 r19.12 r19.27 r6.20
+python inspect_signs.py SCANS hanging-loops.png \
+    r3.22 r7.16 r13.9 r6.21 r18.17 v2.16
+~~~
