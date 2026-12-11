@@ -345,3 +345,27 @@ cipher. The Madrid arrival date and military subject could
 help identify the original dispatch in the royal correspondence.
 [Seville catalogue and shelfmark](https://expobus.us.es/s/codices-miniados/item/8595)
 · [Digitized Seville copy](https://archive.org/details/A11110114)
+
+### Madrid's earlier news and the 1683 Simancas file
+
+The 23 October date in the Seville report refers to the
+arrival of the correspondence it summarizes. It is a poor
+date to use for Madrid's first news of the relief of Vienna.
+Ollero Lobato cites a contemporary print for the news reaching
+court on **2 October 1683**, and Rodríguez Hernández cites
+Madrid news sheets of **7 and 21 October** in his account of
+the response to the victory.
+
+González Cuerva cites two specific entries in **AGS, Estado
+3925** for the same campaign. Item **92** is Starhemberg to
+the duke of Lorraine, Vienna, 27 August. Item **118** is the
+imperial ambassador Mansfeld to Charles II, Madrid,
+18 September. Alongside the May letter from Leopold in
+the same file, these entries establish that the file holds
+both royal and diplomatic correspondence relevant to the
+campaign. The citations give a file to examine for the
+later dispatch or its enclosure. Neither cited item is
+the October dispatch itself.
+[Ollero Lobato, printed p. 235 and n. 2](https://revistas.usc.gal/index.php/quintana/article/download/1681/3147#page=1)
+· [Rodríguez Hernández, Madrid news sheets](https://gredos.usal.es/bitstream/10366/121667/1/El_precio_de_la_fidelidad_dinastica_cola.pdf#page=31)
+· [González Cuerva, *La última cruzada*](https://www.academia.edu/12166743/La_%C3%BAltima_cruzada_Espa%C3%B1a_en_el_guerra_de_la_Liga_Santa_1683_1699_)
