@@ -1,0 +1,273 @@
+{
+ "target": "castro1916",
+ "schema_version": 1,
+ "title": "José Agustín Castro and Álvaro Obregón: two telegrams in the UTLH table, May 1916",
+ "documents": [
+  {
+   "id": "5651",
+   "read": "read in part",
+   "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 75, fols. 1–2, UNM item 501.",
+   "date": "1916-05-04",
+   "year": 1916,
+   "country": "Mexico",
+   "route": "José Agustín Castro → Álvaro Obregón",
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No parallel decipherment established for this wire."
+   },
+   "length": {
+    "tokens": 318,
+    "distinct": 61,
+    "unit": "code groups",
+    "measured": true,
+    "file": "frozen/transcriptions/5651.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://econtent.unm.edu/digital/api/collection/fapecft/id/501/download#page=1",
+    "notes": "The visible header appears to read No. 35, not the catalogue No. 36; significant left-edge clipping affects both leaves. Date 4 May; handwritten reception mark says 8 May."
+   }
+  },
+  {
+   "id": "5768",
+   "read": "read in part",
+   "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 80, fol. 44, UNM item 506",
+   "date": "1916-05-09",
+   "year": 1916,
+   "country": "Mexico",
+   "route": "Álvaro Obregón → José Agustín Castro",
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "length": {
+    "tokens": 62,
+    "distinct": 40,
+    "unit": "code groups",
+    "measured": true,
+    "file": "telegrams/5768/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://econtent.unm.edu/digital/api/collection/fapecft/id/506/download#page=44",
+    "notes": "The marked cipher runs follow the visual transcription. The correction of 63 to 62 gives huatemala. The country name remains bracketed. [Reviewed sign changes](corrections.tsv). The controls still use the frozen inputs. ",
+    "corrections": 1
+   },
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No complete parallel plaintext identified for the credited passage."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Four alphabetic rows of signs, 01–26, 27–52, 53–78 and 79–00, each counting forward through A–Z from the letters UTLH; 00 is the 100th sign.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 100,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "where": "No earlier reading of these telegrams was found in the searches listed in PRIOR_ART.md. The full Narváez (2019) and Fabela volumes remain unchecked."
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Craig Vander Galien directed the work and takes responsibility for the submission.",
+  "models": [
+   "OpenAI Codex (sign transcription, key fitting, readings and translations)",
+   "Anthropic Claude (checks against the images, regrouping by key, hole counts)"
+  ],
+  "first_date": "2026-12-11",
+  "last_date": "2026-12-11"
+ },
+ "solution": [
+  {
+   "date": "2026-12-11",
+   "kind": "transcription",
+   "what": "Transcribed numerical signs and marked damage and adjacent clear passages. Preserved the sign strings before fitting.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "solver",
+   "technique": [
+    "key-structure hypothesis",
+    "language-model scoring",
+    "hill climbing"
+   ],
+   "what": "Fit four cyclic alphabets to training signs with a Spanish character model trained on Larra. The fitter had no clear Spanish, lexical crib or reserved sign.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "control",
+   "what": "Scored held-out signs and 199 within-run shuffles per reserve and tested disjoint planted passages from Balmes.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "transcription",
+   "what": "Transcribed the numerical passages from the images, retaining uncertain digits. For OCR-screened wires, separately collated only the passages identified in the edition.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring",
+    "key matching"
+   ],
+   "what": "Compared seven previously tested tables and fitted four row starts to training signs with a Spanish character model.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "control",
+   "what": "Replayed the selected keys on reserved signs, shuffled signs and matched passages planted outside the model corpus.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "reading",
+   "what": "Regrouped the telegrams of PRs #1861 and #1883 by key (one table per folder), as the maintainers asked; classified every bracketed word as a slip, a damaged sign, lost letters or a variant and recorded its blocker; counted cipher words and holes per telegram with replay.py.",
+   "result": "worked"
+  },
+  {"date": "2026-12-11", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 366 tokens, 66 types, es-modern order 4: reading -2.488 per letter; random keys -6.916 (z 11.0); key annealed onto shuffled ciphertext best -3.028 (mean -3.227, z 6.5); annealer on the real text -2.936. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-11", "model": "es-modern", "file": "validation.tsv", "tokens": 366, "types": 66, "tokens_per_type": 5.55, "score": -2.488, "nulls": {"random keys": {"n": 200, "mean": -6.916, "sd": 0.403, "max": -5.712, "z": 11.0, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.227, "sd": 0.113, "max": -3.028, "z": 6.5, "p": 0.1429}}, "power": -2.936, "verdict": "pass", "notes": "claimed per-occurrence score -2.488; polyphony 0.0; 14 unread tokens left out; annealer on the real text from random keys reached -2.936"}, 
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Fitted to the signs of 5651 f.1 alone and held out on 5651 f.2 (64 signs, 0 of 199 shuffles as high; margin over the runner-up 2.6 nats). The separate outgoing telegram 5768 tests it again: an exhaustive training-only fit on 5768 returned UTLH, 12.7 nats ahead of the next row starts, and its reserve scored 0 of 199 shuffles. 00 is the 100th sign (C).",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.7015,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "47 of 67 cipher words read, 20 holes, counted per telegram from the word audits by replay.py (each word once; a bracketed word is a hole). Losses of unknown extent are listed in NOTES.md and not counted.",
+  "verification": ["key confirms", "matched control", "statistical test"],
+  "key_evidence": "Fitted to the signs of 5651 f.1 alone and held out on 5651 f.2 (64 signs, 0 of 199 shuffles as high; margin over the runner-up 2.6 nats). The separate outgoing telegram 5768 tests it again: an exhaustive training-only fit on 5768 returned UTLH, 12.7 nats ahead of the next row starts, and its reserve scored 0 of 199 shuffles. 00 is the 100th sign (C).",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "vandergalien",
+    "role": "solution",
+    "date": "2026-12-11",
+    "note": "Craig Vander Galien directed the AI-assisted transcriptions, readings and translations."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "5651",
+    "label": "5651 · José Agustín Castro → Álvaro Obregón · 1916-05-04",
+    "state": "read in part",
+    "language": "es",
+    "transcription": "telegrams/5651/transcription.txt",
+    "decryption": "telegrams/5651/decryption.tsv",
+    "reading": "telegrams/5651/reading.md",
+    "translation": "telegrams/5651/translation.md",
+    "cipher_markup": "⟦⟧",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #1861 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-11",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Torn left edge, many clipped words, coherent where present."
+    },
+    "summary": "Castro relays Colonel José A. González's report that [Guatemalan] forces posted along the frontier had been firing on Mexicans approaching the dividing line. The encrypted name Suchiate identifies where bodies were reportedly dragged across to the [Guatemalan] side. González reports that [Felicistas] across the border were organizing to enter Mexican territory, circulating proclamations and announcing an invasion. He feared help from [Guatemalan troops]. The second sheet says they lack sufficient strength along the border to repel an invasion and renews a request to send troops to [Chiapas]. The clipped left margin interrupts several words, including the nationality, political label and final place name. These are claims by informants, relayed by Castro.",
+    "cipher_words": 56,
+    "holes": 18,
+    "read_share": 0.6786,
+    "note": "38 of 56 cipher words read; 18 holes, each listed with its blocker in NOTES.md. Counted by replay.py."
+   },
+   {
+    "doc": "5768",
+    "label": "5768 · Álvaro Obregón → José Agustín Castro · 1916-05-09",
+    "state": "read in part",
+    "language": "es",
+    "transcription": "telegrams/5768/transcription.txt",
+    "decryption": "telegrams/5768/decryption.tsv",
+    "reading": "telegrams/5768/reading.md",
+    "translation": "telegrams/5768/translation.md",
+    "cipher_markup": "⟦⟧",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #1861 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-11",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Coherent Spanish sentences; holes scattered and marked."
+    },
+    "summary": "While negotiating the American withdrawal, Obregón tells Castro to renew orders for the closest possible watch on the frontier. The country name reads huatemala, consistent with Guatemala. The clear text acknowledges Colonel González's Chiapas report and asks for continuing updates. This outgoing wire independently tests the table of Castro's 4 May report.",
+    "cipher_words": 11,
+    "holes": 2,
+    "read_share": 0.8182,
+    "note": "9 of 11 cipher words read; 2 holes, each listed with its blocker in NOTES.md. Counted by replay.py."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "5651: oisparan (disparan), pexiccno (mexicano), prsxima (próxima), invaaion (invasión)",
+    "blocker": "needs-physical-access",
+    "detail": "slip with no parallel: every sign is legible and the table gives a wrong letter; only another copy of the telegram (the other office’s copy, not among these scans) could show whose slip it is"
+   },
+   {
+    "item": "5651: ?guatemeltecas (guatemaltecas)",
+    "blocker": "illegible",
+    "detail": "a damaged, faint, overtyped or doubtful sign on the only scan; listed under Transcription doubts where the digit itself is in doubt"
+   },
+   {
+    "item": "5651: guat (guat…), +?malcecas (…maltecas?), front (front…), +?ra (…era), mexi (mexi…), +?vnos (…canos), g (g…), +?atemala (…atemala), felicis (felicis…), +?as (…tas), p, +?tar (entrar?), reaccionar (reaccionar…), +?as (…ias), ?o, reac (reac…), +?ionarias (…cionarias), tropa (tropas?), singu (¿ningu…?), +as (…nas?), s, +?licitud (solicitud), c (C…), +?i?pas (…hiapas)",
+    "blocker": "illegible",
+    "detail": "letters lost where the paper is torn, punched or cut on the only copy"
+   },
+   {
+    "item": "5651: 15 losses of paper or text marked [gap] in the transcription and 15 unread stretches marked […] in the reading (extent unknown, not counted)",
+    "blocker": "illegible",
+    "detail": "the paper is torn or the line is cut on the only copy, so the number of lost words cannot be measured"
+   },
+   {
+    "item": "5768: huatemala (Guatemala)",
+    "blocker": "needs-physical-access",
+    "detail": "slip with no parallel: every sign is legible and the table gives a wrong letter; only another copy of the telegram (the other office’s copy, not among these scans) could show whose slip it is"
+   },
+   {
+    "item": "5768: estric?a (estricta)",
+    "blocker": "illegible",
+    "detail": "a damaged, faint, overtyped or doubtful sign on the only scan; listed under Transcription doubts where the digit itself is in doubt"
+   }
+  ]
+ }
+}

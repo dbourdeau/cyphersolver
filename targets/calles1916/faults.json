@@ -1,0 +1,160 @@
+{
+ "cipher_words": 25,
+ "holes": 7,
+ "groups": 131,
+ "faulty_groups": 8,
+ "faulty_groups_with_a_one_digit_or_swapped_neighbour": 8,
+ "letters_supplied": [
+  {
+   "word": "[+d]errotándol[a]",
+   "needs": "d"
+  }
+ ],
+ "faults": [
+  {
+   "word": "un[a]",
+   "typed_line": 5,
+   "group_on_line": 15,
+   "sheet": "12",
+   "decodes": "k",
+   "needs": "a",
+   "groups_for_needed_letter": [
+    "02",
+    "28",
+    "54",
+    "88"
+   ],
+   "one_digit_away": [
+    "02"
+   ],
+   "digits_swapped": null
+  },
+  {
+   "word": "a[s]altó",
+   "typed_line": 6,
+   "group_on_line": 20,
+   "sheet": "22",
+   "decodes": "u",
+   "needs": "s",
+   "groups_for_needed_letter": [
+    "20",
+    "46",
+    "72",
+    "80"
+   ],
+   "one_digit_away": [
+    "20",
+    "72"
+   ],
+   "digits_swapped": null
+  },
+  {
+   "word": "[+d]errotándol[a]",
+   "typed_line": 8,
+   "group_on_line": 2,
+   "sheet": "20",
+   "decodes": "s",
+   "needs": "a",
+   "groups_for_needed_letter": [
+    "02",
+    "28",
+    "54",
+    "88"
+   ],
+   "one_digit_away": [
+    "28"
+   ],
+   "digits_swapped": "02"
+  },
+  {
+   "word": "ca[p]itán",
+   "typed_line": 9,
+   "group_on_line": 13,
+   "sheet": "12",
+   "decodes": "k",
+   "needs": "p",
+   "groups_for_needed_letter": [
+    "17",
+    "43",
+    "69"
+   ],
+   "one_digit_away": [
+    "17"
+   ],
+   "digits_swapped": null
+  },
+  {
+   "word": "nue[v]e",
+   "typed_line": 10,
+   "group_on_line": 2,
+   "sheet": "46",
+   "decodes": "s",
+   "needs": "v",
+   "groups_for_needed_letter": [
+    "23",
+    "49",
+    "75",
+    "83"
+   ],
+   "one_digit_away": [
+    "49"
+   ],
+   "digits_swapped": null
+  },
+  {
+   "word": "en[v]iaron",
+   "typed_line": 11,
+   "group_on_line": 5,
+   "sheet": "33",
+   "decodes": "f",
+   "needs": "v",
+   "groups_for_needed_letter": [
+    "23",
+    "49",
+    "75",
+    "83"
+   ],
+   "one_digit_away": [
+    "23",
+    "83"
+   ],
+   "digits_swapped": null
+  },
+  {
+   "word": "fu[e]rza[s]",
+   "typed_line": 12,
+   "group_on_line": 3,
+   "sheet": "33",
+   "decodes": "f",
+   "needs": "e",
+   "groups_for_needed_letter": [
+    "06",
+    "32",
+    "58",
+    "92"
+   ],
+   "one_digit_away": [
+    "32"
+   ],
+   "digits_swapped": null
+  },
+  {
+   "word": "fu[e]rza[s]",
+   "typed_line": 12,
+   "group_on_line": 7,
+   "sheet": "48",
+   "decodes": "u",
+   "needs": "s",
+   "groups_for_needed_letter": [
+    "20",
+    "46",
+    "72",
+    "80"
+   ],
+   "one_digit_away": [
+    "46"
+   ],
+   "digits_swapped": null
+  }
+ ]
+}
