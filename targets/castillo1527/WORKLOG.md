@@ -272,3 +272,5 @@
 - 2026-12-12 — Scored the tall sign in the province name after excluding the arrival verb and full town clause. Both models rank g first under the literal e spelling.
 
 - 2026-12-12 — Scored the two tall signs jointly under competing verb initials and province spellings. A shared g ranks first in 15 of 16 model/context combinations.
+
+- 2026-12-12 — Tested every swap and every move of up to four consecutive signs in the amount. No tested displacement improves either 530 spelling beyond its fit in written order.

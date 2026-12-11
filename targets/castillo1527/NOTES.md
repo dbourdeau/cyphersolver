@@ -8009,3 +8009,57 @@ for corpus in ("Golden Age", "regional"):
             print(corpus, arrival, province, a, b, round(scores[a] - scores[b], 3))
 PY
 ~~~
+
+### Testing displaced signs in the freight amount
+
+Withhold the crossing (137–277) and town report
+(417–573), and compare 205–231 with the proposed
+520 pesos and the two 530 spellings *treinta* and
+*trinta*. Test every swap of two signs and every
+relocation of a contiguous run of one to four
+signs within the amount. Each trial retains the
+number of cipher signs.
+
+| Treatment | Recto 520 / 530 | Verso 520 / 530 |
+| --- | ---: | ---: |
+| Written order | 0 / 3 | 0 / 2 |
+| Two-sign swap | 0 / 3 | 0 / 2 |
+| Move one sign | 1 / 3 | 0 / 2 |
+| Move two signs | 1 / 3 | 0 / 2 |
+| Move three signs | 2 / 3 | 1 / 2 |
+| Move four signs | 2 / 3 | 2 / 3 |
+
+The 530 column takes the lower cost of its two
+spellings. Sorting the signs differently within
+these limits supplies no closer fit for 530 on
+either face. The comparison favors 520 as the
+amount in the cipher. The actual agreed or paid
+fare still requires independent documentary evidence.
+
+~~~python
+from itertools import combinations
+
+from capacity_check import distance, pattern_at, sign_evidence
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+forms = ("quinientoseueintepesosdeoro", "quinientosetreintapesosdeoro",
+         "quinientosetrintapesosdeoro")
+outside = [w for w in rows("word_alignment.tsv")
+           if all(int(w["last"]) < a or int(w["first"]) > b for a, b in ((137, 277), (417, 573)))]
+for face in ("179r", "179v"):
+    source = [w for w in outside if w["from"].startswith(face) and w["to"].startswith(face)]
+    mask, _ = pattern_at(signs, sign_evidence(signs, source), 205, 231)
+    print(face, "written", [distance(mask, p) for p in forms])
+    swaps = [mask[:i] + mask[j] + mask[i + 1:j] + mask[i] + mask[j + 1:]
+             for i, j in combinations(range(len(mask)), 2)]
+    print("swap", [min(distance(x, p) for x in swaps) for p in forms])
+    for width in range(1, 5):
+        moves = []
+        for i in range(len(mask) - width + 1):
+            short = mask[:i] + mask[i + width:]
+            for j in range(len(short) + 1):
+                if j != i:
+                    moves.append(short[:j] + mask[i:i + width] + short[j:])
+        print(width, [min(distance(x, p) for x in moves) for p in forms])
+~~~
