@@ -54,6 +54,32 @@ def distance(pattern, word):
     return previous[-1]
 
 
+def compare_freight_spellings(signs, words):
+    # Keep the whole price out of the evidence, even where its words recur on the verso.
+    price_types = {normalize(w["reading"]) for w in words if 205 <= int(w["first"]) <= 231}
+    source = [
+        w for w in words
+        if w["from"].startswith("179v") and normalize(w["reading"]) not in price_types
+    ]
+    evidence = sign_evidence(signs, source)
+    tens, counts = pattern_at(signs, evidence, 216, 221)
+    print("Tens from other verso word types:", tens, counts)
+
+    # The 20 May letter supplies these spellings. Allow one omission anywhere
+    # in the longer phrase so its length alone cannot decide the comparison.
+    pattern, _ = pattern_at(signs, evidence, 205, 231)
+    twenty = normalize("quinientos e veynte pesos de oro".replace(" ", ""))
+    thirty = normalize("quinientos e treynta pesos de oro".replace(" ", ""))
+
+    def conflicts(candidate):
+        return sum(p != "?" and p != c for p, c in zip(pattern, candidate, strict=True))
+
+    omissions = [conflicts(thirty[:i] + thirty[i + 1:]) for i in range(len(thirty))]
+    print("Whole price from the verso:", pattern)
+    print("Known-letter conflicts, veynte / treynta (one omission allowed for treynta):",
+          conflicts(twenty), min(omissions))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("texts", nargs="*", type=Path, help="optional UTF-8 text layers to search for whole words")
@@ -69,6 +95,7 @@ def main():
     price = outside_reading(signs, words, 205, 231)
     for phrase in ("quinientos e veinte pesos de oro", "quinientos e treinta pesos de oro"):
         print(phrase, distance(price, normalize(phrase.replace(" ", ""))))
+    compare_freight_spellings(signs, words)
     for spelling in ("quinze", "quince", "quienze"):
         print(spelling, distance(number, spelling))
     if args.texts:
