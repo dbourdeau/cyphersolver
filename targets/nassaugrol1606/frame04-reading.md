@@ -266,3 +266,21 @@ possible “when the archduke does the same” in the line
 following the wedge. It supplies a comparison between
 actions in the postscript. The exact action and the wedge's
 referent remain open.
+
+The twelve cells earlier on that line (x=1358–1462,
+y=1532–1547) fit the candidate *neutraliteit*
+(“neutrality”). The fourth and ninth cells look like
+top-left corners with short marks to the right. Their
+points are too weak to count, and the ninth could be
+mistaken for the neighboring ∩ family in a lower-resolution
+crop. The twelfth is a clearer top-left corner. The
+following clear connective looks like *da und wan* (“if
+and when”). This provides a possible topic for the
+archduke clause while its full syntax remains unresolved.
+
+A 1605 act concerning neutrality for Hoogstraten castle
+is described alongside a request for reciprocal treatment
+of Wouw. This gives an independent regional parallel for
+reciprocity in a neutrality proposal.
+
+[Hoogstraten and Wouw, p. 59](https://www.geschiedkundigekringboz.nl/site/wp-content/uploads/2019/04/Het-voormalig-kasteel-te-Wouw-CJF-Slootmans.pdf#page=59)
