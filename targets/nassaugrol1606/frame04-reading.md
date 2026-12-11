@@ -453,6 +453,11 @@ On the following line, the last two alphabetic runs
 before *und* and the Ernst Casimir sign fit *bringen
 megen* (“may bring”). The seven-cell run (frame 4
 x=1405–1467, y=854–868) has the outlines for b-r-i-n-g-e-n.
+Its second cell has a small interior point close to the
+right stem (wider crop x=1325–1471, y=845–874).
+This supports one point for r. The preceding bracket
+can give b, though its right edge and interior are
+fainter. The two arch point counts remain open.
 The five-cell run (x=1474–1527, y=856–875) gives
 `mege{dnx}`. In the native crop (x=1400–1530,
 y=849–879), a compact dot lies inside the first
