@@ -275,6 +275,10 @@ and the proposed o stays provisional. The
 bracket in the continuation (x=1300–1374, y=967–997)
 has a heavier top and a less distinct interior.
 Its proposed r and several other dots remain uncertain.
+In the intervening crop (x=1326–1360, y=973–992), the
+boxes on either side of that bracket have similarly
+clear interiors. Both are copied as bare boxes for e,
+which gives `{akt}ie{hr}en` for the continuation.
 The final arch of the continuation (x=1354–1374,
 y=971–994) has a compact mark below its top bar.
 Compare the final n in the dateline's *den*
