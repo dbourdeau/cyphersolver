@@ -431,3 +431,33 @@ to compare all three positions and both endings.
 [BnF detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/4743,864,2865,723/max/0/default.jpg)
 · [Slip transcription](slip_fr.txt)
 · [November alignment](../../research/dudout_2026-11-17_chasteauneuf2842/ALIGNMENT.md)
+
+## The three a-like word signs
+
+The contemporary slip begins the upper block *Chose
+que je leur ay*. The November comparison tentatively
+transferred *le Roy* to the sign after *que* because
+it resembled the a-like abbreviation in two other
+places. The crop gives a reason to keep the first
+sign separate in the comparison.
+
+| Place | Form | Slip context |
+| --- | --- | --- |
+| View 40, foot line 2 | Small loop with an oblique right upright and a descending right stroke | *que le Roy a* |
+| View 41, line 6 position 27 | The same crossed right side, after the capital-like sign | *du Roy* |
+| View 41, line 1 position 7 | Closed body and short low exit to the right | *que je leur ay* |
+
+The two royal contexts favor a sign for *Roy*.
+In the foot block it corresponds to *le Roy*, but
+at the close it follows a separate sign where the
+slip gives *du*. That comparison leaves the article
+value open. The closed form in the first line fits
+the *je* position on the slip. A second occurrence
+would be needed to establish *je* as a sign value.
+
+Crop (263, 90)–(383, 148) on the 1384 × 286 foot
+detail. On the 1432 × 361 upper detail use
+(1130, 292)–(1281, 352) and (216, 12)–(336, 91).
+[BnF, view 40 foot block](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f40/1314,4912,2769,573/max/0/default.jpg)
+· [View 41 detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/4743,864,2865,723/max/0/default.jpg)
+· [Slip transcription](slip_fr.txt)
