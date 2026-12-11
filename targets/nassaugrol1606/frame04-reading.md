@@ -774,8 +774,15 @@ expected box, arch, bottom-right corner and open-right
 bracket in positions two through five. The interior
 points are too indistinct to confirm those values.
 Prince Christian’s 1642 diary uses the verb in this
-sense. The candidate stays provisional and the object
-of the verb remains open. [Diary, note 1023](https://diglib.hab.de/edoc/ed000228/print/1642_all.pdf?edoc_ed000228=cafcbf9e9deaf9be61e34bd40ac3a972#page=84)
+sense. The other exposure (frame 3 x=1300–1670,
+y=1457–1504) shows the same ten cells. The bracket
+in position five looks open on the right in both,
+consistent with the v required by this candidate.
+Its two points remain indistinct. Both exposures
+show a short word in ordinary handwriting after
+the run, then a comma and probable *und*. The
+short word is unclear. The candidate stays
+provisional and the object of the verb remains open. [Diary, note 1023](https://diglib.hab.de/edoc/ed000228/print/1642_all.pdf?edoc_ed000228=cafcbf9e9deaf9be61e34bd40ac3a972#page=84)
 
 Wagenaar's
 account, citing Van Meteren and the resolutions of
