@@ -157,3 +157,5 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 2026-12-12 — Compared the verso descending loops with registered recto ink and the known tall-staff families. The dots at v9.25 coincide with recto dots.
 
 - 2026-12-12 — Counted the unresolved signs by line position and assigned r17.1 to plain cross r1.3 after comparison with the registered reverse.
+
+- 2026-12-12 — Confirmed the existing r17.18 assignment to v7.21 using the registered reverse and three exemplars.

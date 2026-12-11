@@ -528,3 +528,26 @@ python targets/medici733/inspect_signs.py SCANS /tmp/medici-r17-target.jpg \
     r17.1 r1.3 r17.3 r15.10 r17.11 v3.13 r17.12 r17.18 r17.25 r17.32 r17.15 r17.16
 python targets/medici733/last_line.py > /tmp/medici-reviewed.tsv
 ~~~
+
+### Underlined right-terminal bar at r17.18
+
+At **r17.18**, the long horizontal ends at a short upright
+on the right. A shorter detached horizontal sits below it.
+The registered verso has a sloping stroke through the left
+side and a curve by the right end, but it lacks the short
+underline. The placement of the upright and underline
+matches **r15.12**, **v3.10** and **v7.21**. This confirms
+the existing r17.18 assignment in the final export.
+
+At **r17.25** the dots are visible but opposing writing
+obscures the positions of the lower uprights. At **r17.12**
+and **r17.13** the neighboring cups and tall strokes overlap
+opposing writing, and **r17.33** remains faint at the edge.
+Leave their families open. The export now has **854 of
+1,107** assigned signs in 97 families.
+
+~~~sh
+python targets/medici733/inspect_signs.py SCANS /tmp/medici-r17-underline.jpg \
+    r17.18 r15.12 v3.10 v7.21
+python targets/medici733/last_line.py > /tmp/medici-reviewed.tsv
+~~~
