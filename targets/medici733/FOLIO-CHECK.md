@@ -1159,3 +1159,34 @@ for width in range(4, 11):
                          for (i, a), (j, b) in combinations(group, 2) if j - i >= width)
         print(width, column, sum(counts.values()), sum(counts.values()) - counts[0])
 ~~~
+
+### Left- and right-open curled brackets in matching contexts
+
+The seven-sign comparison r10.16–22 / v5.3–9
+differs only in the initial bracket. The oblique
+curl is foreground in both crops. The opening at
+v5.3 is on the left. At r10.16 the lower arm
+extends right from the dark upright, consistent
+with the right-open family. The cleaner r12.23
+shows that arm and the upright more clearly.
+
+Equating the two bracket families produces one
+other three-sign comparison, r12.22–24 / v5.2–4.
+The shared signs there are a crossed seven before
+the bracket and a dotted right arm after it.
+This comparison uses another recto occurrence
+but reuses the same verso bracket, v5.3. A
+separate two-sign comparison at r12.22 / r21.21
+also places the two brackets after a crossed
+seven. Only r10.16 / v5.3 extends to four or
+more signs. The forms remain separate in the
+transcription and equality of value is open.
+
+~~~sh
+python inspect_signs.py /path/to/scans curled-brackets.png r10.16 v5.3 r12.23 r21.22 r12.22 v5.2 r21.21
+~~~
+
+To reproduce the substitution search, use the recipe
+under [the differing predecessors](#the-different-signs-before-the-seven-sign-cross-face-repeat),
+with the pair `{"r12.23", "v2.20"}` and replace
+both families by `r12.23` in the trial stream.
