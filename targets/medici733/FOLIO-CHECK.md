@@ -676,3 +676,28 @@ for width in (6, 5, 4):
     print(width, len(matches), matches)
 PY
 ~~~
+
+### Locating the footed upright between recto lines 7 and 8
+
+The stem of the interline upright is near x1195,
+closer horizontally to r7.35 (x1200) than to
+r8.29 (x1181). Its foot sits near y619, closer
+vertically to the lower line's nominal center
+(y645) than to the upper one's (y583). The stem
+rises toward the bracket, and the foot extends
+over the left-hand ring. The separate short bar
+above r8.30 sits farther right and lower.
+
+The darker foreground upright is visible on
+an uncluttered part of the recto. Its position
+gives opposing horizontal and vertical cues.
+The detached upright at v8.27 supplies an example
+of a similar shape above another body, though
+its own attachment is uncertain. The ring and
+two dots at r8.29 match the main body of r12.21,
+but the interline upright leaves the complete
+family assignment open.
+
+~~~sh
+python inspect_signs.py /path/to/scans interline.png --context r7.35 r8.29 r8.30 v8.27 r12.21
+~~~

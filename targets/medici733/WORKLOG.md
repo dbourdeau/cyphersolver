@@ -227,3 +227,5 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 2026-12-12 — Checked v14.10 against the crossed-terminal witnesses and the two-upright alternative. Both recto witnesses belong to the same offset repeat, and reverse ink leaves the verso terminal unresolved.
 
 - 2026-12-12 — Enumerated the current one-gap repeats of four through six signs. Checked the two incompatible predictions for r8.29 against closed-ring controls and retained the uncertain interline attachment.
+
+- 2026-12-12 — Corrected the horizontal description of the interline upright above r8.29. Its stem aligns more closely with the upper bracket, while its foot is vertically closer to the ring line. Both attachments remain open.
