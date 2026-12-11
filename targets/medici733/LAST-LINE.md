@@ -97,3 +97,36 @@ Replaying `python last_line.py` gives **851 of
 The known last-line triple and both full-form
 triples touching the loan continuation still appear
 in the coordinate search.
+
+### Which signs follow the three copies?
+
+In the coordinate export, the fourth sign in the
+r16.19 copy is a horizontal with a raised seven.
+In the v15.1 copy it is a horizontal with a central
+downstroke and detached overbar. Both forms are
+visible in the foreground scans. The r8.26 copy
+has an unresolved ring with two lower dots and an
+interline upright at the fourth position. The ring
+body differs from either of the other fourth signs
+regardless of where the upright is attached.
+
+The **sixth** positions of the r16.19 and v15.1
+copies do agree at **r16.24** and **v15.6**. Both
+are a double cup with an overbar. Their fifth
+positions are a left-open bracket with an overbar
+at r16.23 and an unresolved shape under a raised
+seven at v15.5. Omitting just the fourth sign
+from each sequence therefore leaves no verified
+extension of the triple. The extra agreement at
+the sixth position is useful as a separate check
+on a candidate reading, but the intervening
+signs give no evidence that the passages are
+identical.
+
+From the target directory:
+
+~~~sh
+python last_line.py | awk -F '\t' '$3 ~ /^(r8\.(26|27|28|29|30)|r16\.(19|20|21|22|23|24)|v15\.[1-6])$/ {print $3, $6, $7, $8}'
+python inspect_signs.py SCANS fourth.png r8.29 r16.22 v15.4
+python inspect_signs.py SCANS later.png r16.23 r16.24 v15.5 v15.6
+~~~

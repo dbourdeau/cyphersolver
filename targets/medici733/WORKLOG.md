@@ -149,3 +149,4 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 12 December 2026. Traced the apparent upper ticks at r9.6 to the registered v9.22 double cup and distinguished them from the foreground ticks at r9.7. The remaining r9.6 contour stays unresolved.
 - 12 December 2026. Replayed the loan repeat search on the coordinate export as well as the family ledger. The coordinate decisions restore the known v15.1 triple; neither full forms nor bases yield a repeat of four through eight signs in the loan continuation.
 - 12 December 2026. Removed the stale r9.6 coordinate assignment, which counted r9.7's ticks twice. Re-exported 851 classified positions of 1,107 and verified both exact loan triples.
+- 12 December 2026. Checked the fourth through sixth signs of the v15.1 repeat. Fourth signs differ. The r16 and v15 copies share the sixth full form, with the fifth alignment still unresolved.
