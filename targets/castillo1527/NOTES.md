@@ -9393,3 +9393,44 @@ eight in both cases. The phrase fits a voyage total
 more closely than these explicit monthly-rate forms.
 The comparison does not establish which services or
 later adjustments were included in Castillo's charge.
+
+### Which witness words rule out toneles?
+
+Hold out positions 137–277 and derive the mask at
+193–201 independently from each face. The recto gives
+`?oneladas` and the verso gives `?o?eladas`. Both fit
+*toneladas* with every written position retained.
+For the shorter *toneles*, test every two-position
+omission and count the outside word types that would
+also need withholding for an exact fit.
+
+Both faces have the same unique best omission pair,
+198 and 200. That leaves sign `loop4` at 199, which
+would need **e** where *de* gives **d** on both faces
+and *poblados* also gives **d** on the verso. The
+shorter unit thus needs two omissions and at least
+one reassignment. The initial **t** of *toneladas*
+remains unresolved by this comparison.
+
+~~~python
+from itertools import combinations
+from capacity_check import normalize, pattern_at, sign_evidence
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+for face in ("179r", "179v"):
+    source = [w for w in rows("word_alignment.tsv") if w["status"] == "read"
+              and w["from"].startswith(face) and w["to"].startswith(face)
+              and (int(w["last"]) < 137 or int(w["first"]) > 277)]
+    mask, _ = pattern_at(signs, sign_evidence(signs, source), 193, 201)
+    cuts = []
+    for omitted in combinations(range(9), 2):
+        kept = [j for j in range(9) if j not in omitted]
+        bad = {signs[j + 192] for j, c in zip(kept, "toneles", strict=True)
+               if mask[j] not in ("?", c)}
+        removed = {normalize(w["reading"]) for w in source
+                   if bad.intersection(signs[int(w["first"]) - 1:int(w["last"])])}
+        cuts.append((len(removed), tuple(193 + j for j in omitted), sorted(removed)))
+    best = min(cut[0] for cut in cuts)
+    print(face, mask, [cut for cut in cuts if cut[0] == best])
+~~~
