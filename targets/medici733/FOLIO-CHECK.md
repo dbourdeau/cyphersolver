@@ -1286,3 +1286,28 @@ Assign r5.20 provisionally to the unbarred arch.
 ~~~sh
 python inspect_signs.py /path/to/scans plain-arch.png --context r5.19 r5.20 r5.21 r17.7 r22.29 r10.25
 ~~~
+
+### Additional arch and crossed-cap candidates
+
+At v4.14 the two apparent upper dots align with
+recto dots. The legs of the apparent cap also
+coincide with a dark reverse terminal, leaving
+too little of the foreground to identify an
+unbarred arch. At v6.11 both downstrokes are
+dark. The right one reaches above the cap,
+where an upright on the reverse overlaps it.
+The crop leaves its relationship to the cap
+less clear than at v3.15, which shows the
+oblique crossing securely.
+
+At r13.15 the curved outline and low spots
+overlap a long loop and letter strokes on the
+reverse. The spots do not supply the same
+clear pair as at r19.22 or v11.9. This leaves
+the rounded arch comparison open as well.
+The three observations provide no additional
+family assignment.
+
+~~~sh
+python inspect_signs.py /path/to/scans arch-candidates.png --context v4.14 v6.11 v3.15 r5.20 r13.15 r19.22 v11.9
+~~~

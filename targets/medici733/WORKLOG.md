@@ -257,3 +257,5 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 2026-12-12 — Compared three crowded brackets with clean orientation and dot controls. Reverse ink still obscures the lower marks or bracket junctions at v9.13, v10.25 and r11.10.
 
 - 2026-12-12 — Assigned r5.20 to the unbarred arch after comparing its two legs and the reverse dot with marked and crossed controls.
+
+- 2026-12-12 — Compared three additional potential arches with unbarred, obliquely crossed and dotted examples. Reverse ink overlaps the diagnostic strokes at v4.14, v6.11 and r13.15.
