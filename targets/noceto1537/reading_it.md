@@ -1,0 +1,5 @@
+Io non mancher[ò] di avisarve de [q]uello potrò [che] tochi alle cose vo[st]re, come [h]o fatto per il pa[ss]ato. [Et] sia[te]ne sicuri. Vi avi[s]o [che] se 'l {22} potesse mettere le mani su le cose vostre, [et] sempre [che] se la vedrà bella, le piglie[r]à per lui, per [q]uelle ragione [che] lui vi pretende, come sapeti.
+
+Per [q]uanto io ne possi in[t]endere, [et] se aiute[r]à li fuorausciti, serà freddamente. Cercha bene de im[b?]archarli per operare [che] lo {21} [non] si possi valere in [q]uesto meno di [q]uello sta[…]to. Ma loro [non] vogliono spendere né fare cosa de importan[z?]a se prima [non] veggano il Turcho [in] essere, [et] [che] il {22} vi metti del [buono?].
+
+[In] somma, se 'l {22} potrà fare per lui, lo farà. Altrimenti, per dispetto de {22/21?}, potria aiutare li {35}. [Q]uesto è [q]uanto io ne possi intendere. [Et] se più saprò, [et] [che] più venghi ad mia notitia, possendolo intendere […] fidelmente. [In] [q]uesto me […] ricomando, me [et] le cose mie, [in] ogni occurrentia. [Et] stati sani.

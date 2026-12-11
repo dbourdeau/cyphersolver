@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "target": "noceto1537",
+  "title": "Unsigned enclosure forwarded by Giovanni Noceto, 2 May 1537 (2332)",
+  "documents": [
+    {
+      "id": "2332",
+      "read": "read in part",
+      "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 331, cc. 70-71",
+      "date": "[May 1537] (annexed to Noceto's letter of 2 May 1537)",
+      "year": 1537,
+      "country": "Italy",
+      "route": "Unnamed informant → Giovanni Noceto (forwarded by Noceto to Francesco Campana)",
+      "language": "Italian",
+      "pages": 1,
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 682,
+        "distinct": 38,
+        "unit": "symbols",
+        "file": "transcription.txt",
+        "measured": true
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://archiviodistatofirenze.cultura.gov.it/archividigitali/riproduzione/?id=472019&ua=373",
+        "notes": "Unsigned enclosure c. 71r, forwarded with c. 70r. Raw inventory preserves line breaks and doubtful groups."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "Numerical homophones for individual letters with probable lexical abbreviations and unresolved referents.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 38,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": "unknown"
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "unknown",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "where": "1982 inventory lists the enclosure. No decipherment was located in the prior-art sources checked."
+    },
+    "inputs": [
+      "images",
+      "transcription"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "AI tools worked under the direction of Craig Vander Galien, who takes responsibility for the submission.",
+    "models": [
+      "OpenAI Codex (initial fit and text)",
+      "Anthropic Claude (independent reserve transcription and fit checks)"
+    ],
+    "first_date": "2026-12-11",
+    "last_date": "2026-12-11"
+  },
+  "solution": [
+    {
+      "date": "2026-12-11",
+      "kind": "transcription",
+      "what": "Copied the numerical groups and reserved the last eight physical lines.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "statistics",
+      "what": "Fitted a single-letter mapping on the first twelve lines alone.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "what": "Independently transcribed the reserve, refitted the training signs and compared 200 shuffled-training fits.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "reading",
+      "what": "Offered marked editorial corrections separately from the exact reserve count.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 660 tokens, 26 types, it-cinquecento order 4: reading -2.079 per letter; random keys -4.504 (z 5.0); key annealed onto shuffled ciphertext best -2.829 (mean -2.864, z 24.5); annealer on the real text -2.065. Verdict: pass.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-11",
+      "model": "it-cinquecento",
+      "file": "validation.tsv",
+      "tokens": 660,
+      "types": 26,
+      "tokens_per_type": 25.38,
+      "score": -2.079,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -4.504,
+          "sd": 0.486,
+          "max": -3.522,
+          "z": 5.0,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -2.864,
+          "sd": 0.032,
+          "max": -2.829,
+          "z": 24.5,
+          "p": 0.1429
+        }
+      },
+      "power": -2.065,
+      "verdict": "pass",
+      "notes": "claimed per-occurrence score -2.079; polyphony 0.0; 22 unread tokens left out; annealer on the real text from random keys reached -2.065"
+    },
+    "class": "read in part",
+    "key": "partial",
+    "method": "key recovered from ciphertext-only",
+    "verification": [
+      "key confirms",
+      "matched control",
+      "independent verification",
+      "statistical test"
+    ],
+    "provenance": "contributed",
+    "fraction_read": 0.24193548387096775,
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Conservative lower bound on the entire inventory: 165 positions in the 35 secure reserve words; additional intelligible matter in the fit or dependent on editorial readings is excluded. Reserve denominator 242.",
+    "fraction_read_unit": "tokens",
+    "key_file": "key.json",
+    "texts": [
+      {
+        "doc": "2332",
+        "state": "read in part",
+        "language": "it",
+        "summary": "The informant expects half-hearted help for the Florentine exiles. The parties discussed are unwilling to spend before they see the Turk in action. Several referents remain unidentified.",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.tsv",
+        "reading": "reading_it.md",
+        "translation": "translation_en.md",
+        "reading_review": {
+          "grade": "B",
+          "by": "OpenAI Codex (edition review)",
+          "reader_kind": "model",
+          "independent": false,
+          "date": "2026-12-11",
+          "note": "The Italian corresponds to the English with the referents open. Claude independently checked the reserve and the conservative 35-word count. The working reading includes marked editorial proposals."
+        }
+      }
+    ],
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "date": "2026-12-11",
+        "note": "Craig Vander Galien directed the reading and review."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Unresolved name or reference groups 21, 22 and 35",
+        "blocker": "no-key-material"
+      },
+      {
+        "item": "Blotted group 13/11 and difficult passages",
+        "blocker": "illegible"
+      },
+      {
+        "item": "Restored words and proposed syllable values outside the strict count",
+        "blocker": "no-key-material"
+      }
+    ],
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ]
+  }
+}
