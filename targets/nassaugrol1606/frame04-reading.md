@@ -496,3 +496,13 @@ to the right there is heavier ink across several marks,
 then more writing before probable *im anfang*. Until
 these marks are read, the text leaves open what *mit*
 introduces and how it relates to the February timing.
+
+On the line after *Februarius* and the nearby *reise*,
+eleven alphabetic cells (frame 4 x=1608–1724, y=1078–1108)
+fit *verhinderen* (“hinder” or “prevent”). The third and
+fourth are both open-left cells, consistent with r-h.
+The fifth is the lower-right corner for i and the next
+two are the ∩ outlines consistent with n-d. The final
+four fit *eren*. The points in several of these cells
+remain uncertain. The passage adds a possible reference
+to hindrance, with the subject and object still open.
