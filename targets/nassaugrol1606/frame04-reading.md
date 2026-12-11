@@ -1417,14 +1417,19 @@ A longer run follows at x=1726–1851, y=1492–1507.
 Eleven cells fit *vfzvbrechen*, modern *aufzubrechen*
 (“to depart”). The first four cells are `[? ∪0 ∪? [?`
 in the sign copy. The first bracket can give v, used
-as u. The second cell is bare ∪ for f and the third
-has the same outline with uncertain interior ink,
-allowing z. The fourth can give v if its faint lower
-stroke belongs to the open-right bracket. Compare
-frame 4 x=1723–1848, y=1486–1513 and frame 3
-x=1715–1849, y=1469–1499. Neither bracket has two
-separately visible points, so this run cannot confirm
-the v points proposed in *consvmiren*. The remaining
+as u. The second cell is bare ∪ for f. The third
+has the same outline and a faint vertical trace in
+its interior. At native scale, the trace sits between
+the uprights in both exposures (frame 4 x=1753–1762,
+y=1493–1502 and frame 3 x=1748–1757, y=1480–1489).
+The preceding f has a more even interior. The trace
+supports a dotted cell, but the upper and lower ink
+cannot be counted separately for z. The fourth can
+give vocalic v if its weak lower stroke completes
+the bracket. At the same scale the fifth sign, b,
+has a clearer lower stroke. Neither of the proposed
+v signs has two separable points, so this run cannot
+confirm the v points proposed in *consvmiren*. The remaining
 seven cells fit *brechen*. The sixth cell has a dark
 spot to the left of the closing bracket's upright in
 both photographs (frame 4 x=1790–1798, y=1494–1504
