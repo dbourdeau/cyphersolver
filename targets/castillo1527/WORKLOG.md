@@ -290,3 +290,5 @@
 - 2026-12-12 — Compared vessel-noun language scores before and after either capacity numeral. Both models favor cargo on language alone, while the recto cipher evidence favors barco.
 
 - 2026-12-12 — Compared the native 2 forms in the first cabo and the proposed vessel noun. Their folded lower strokes support the same class, whose b depends on the single contextual cabo witness.
+
+- 2026-12-12 — Recovered de before the capacity from each face with every de and por withheld. The reduced recto still supplies literal sor before the fare.

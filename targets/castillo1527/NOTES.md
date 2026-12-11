@@ -8381,3 +8381,37 @@ crop (500, 597, 690, 652) for r.3.9 and
 are at approximately x622–645 and x909–937
 respectively.
 [Mena García, printed p. 251, PDF p. 33](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
+
+### Prepositions without other examples of de and por
+
+Exclude the crossing and town report, and withhold
+every accepted instance of *de* or *por*. Each
+remaining face still gives **de** before the vessel
+capacity at 184–185. The recto supplies **d** from
+*aribados* and *governador*, and **e** from
+*Española*. The verso supplies **d** from *partido*
+and **e** from *Hernandes*.
+
+The recto also supplies literal `sor` before
+the fare at 202–204 and `de` before *oro*. The
+reduced verso supplies only `??r` and `d?`
+in those positions. The proposed *por* before
+the amount therefore continues to require a
+contextual change to the first letter. The
+preposition before the capacity has independent
+letter evidence even with the other prepositions
+and the whole charter passage withheld.
+
+~~~python
+from capacity_check import normalize, pattern_at, sign_evidence
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+outside = [w for w in rows("word_alignment.tsv")
+           if normalize(w["reading"]) not in ("de", "por")
+           and all(int(w["last"]) < a or int(w["first"]) > b for a, b in ((137, 277), (417, 573)))]
+for face in ("179r", "179v"):
+    source = [w for w in outside if w["from"].startswith(face) and w["to"].startswith(face)]
+    evidence = sign_evidence(signs, source)
+    print(face, *(pattern_at(signs, evidence, a, b) for a, b in ((184, 185), (202, 204), (227, 228))))
+~~~
