@@ -251,7 +251,7 @@ def verify():
     print(f"{DOC}: {len(stream)} cells ({stream.count('?')} with no letter on the copy), {len(groups())} typed groups; "
           f"{words - holes} of {words} cipher words read, {holes} holes ({share:.1%}); "
           f"{len(marks) - supplied} letters corrected, {supplied} supplied, {unread} cells unread; "
-          f"{sum(1 for w in counted if w[3])} words marked doubtful")
+          f"marked doubtful: {sum(1 for w in counted if w[3])}")
 
 
 if __name__ == "__main__":
