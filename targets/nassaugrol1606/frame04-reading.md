@@ -245,6 +245,14 @@ establish what was happening there.
 
 [Kramer, 1719, platte Land](https://www.dbnl.org/tekst/kram004nieu01_01/kram004nieu01_01_0018.php)
 
+Earlier on the preceding line (frame 4 x=1520–1950,
+y=943–980), the first words after the presence clause
+look like *und eben bey*. The short word after *und*
+has a rising medial stroke and a low finish, consistent
+with *eben*. Several handwritten words follow before
+*nit allein meine*. Their reading remains open, so the
+two clauses cannot yet be joined continuously.
+
 The preceding clause reads clear *nit allein meine*, then four
 cipher cells at the right margin (x=1908–1948, y=970–993). The
 next line starts with six more cells (x=1306–1367, y=971–993)
