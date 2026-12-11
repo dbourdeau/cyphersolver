@@ -1,6 +1,7 @@
 """Compare 250-group samples without assigning any plaintext to Leopold's numbers."""
 import csv
 import json
+import re
 from collections import Counter, defaultdict
 from pathlib import Path
 from statistics import median
@@ -64,6 +65,32 @@ def balbases_examples(documents):
                     print(f"  {i + 1}: {' '.join(key.get(group, f'[{group}]') or '·' for group in context)}")
 
 
+def dorffler_examples():
+    directory = HERE.parent / "dorffler1682"
+    for path in sorted(directory.rglob("transcription_*.txt")):
+        # Keep line-wrap adjacencies, but break at clear text, uncertain
+        # fragments and blank lines between manuscript pages.
+        pairs = Counter()
+        singles = Counter()
+        previous = None
+        for line in path.read_text().splitlines():
+            if "|" not in line:
+                previous = None
+                continue
+            tokens = line.partition("|")[2]
+            for token in re.findall(r"\{[^}]*\}|[^.\s]+", tokens):
+                if not token.isdecimal():
+                    previous = None
+                    continue
+                singles[token] += 1
+                if previous is not None:
+                    pairs[previous, token] += 1
+                previous = token
+        print(path.relative_to(directory), "62 / 39 / 62 39 counts:",
+              singles["62"], singles["39"], pairs["62", "39"])
+        print("  Most frequent pairs:", pairs.most_common(5))
+
+
 def main():
     source = HERE / "transcription.txt"
     leopold = [group for line in source.read_text().splitlines() if line[:1].isdigit()
@@ -85,6 +112,7 @@ def main():
         for row in reader:
             passages[row["segment"]].extend(row["groups"].split("."))
     summarize("Charles XI", list(passages.values()))
+    dorffler_examples()
 
 
 if __name__ == "__main__":

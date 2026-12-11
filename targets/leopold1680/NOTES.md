@@ -253,3 +253,19 @@ both published crops. The full page remains needed to compare the markings
 at the six occurrences of 62 39.
 [Opening crop](../../docs/leopold1680_lines.jpg) ·
 [Closing crop](../../docs/leopold1680_close.jpg)
+
+### 2026-12-12 — The repeated pair in Dörffler's correspondence
+
+The Dörffler key assigns 62 to *w* and 39 to *z*. In the seven
+published Dörffler transcriptions, the two numbers occur three
+times each and never together as 62 39. This adds a direct
+comparison to the earlier key-coverage test. Prague uses the
+pair six times. Dörffler's own 18 June 1683 passage has another
+pair, 33 16, six times, so a frequent pair also occurs in a
+document whose key is known. The comparison gives no reading
+for Prague's pair.
+
+Run `python targets/leopold1680/compare_period_samples.py` from the
+repository root. The Dörffler counts join consecutive cipher
+lines and break at clear passages, clipped groups and page
+separators. [Dörffler correspondence and key](../dorffler1682/NOTES.md)
