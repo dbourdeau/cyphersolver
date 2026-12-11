@@ -1041,3 +1041,43 @@ supplies no new cipher value. Outside the two proposed
 c readings at 419 and 525 the six accepted uses of the
 sign still give e.
 [Ramírez, 1528 letter, PDF p. 29](https://parnaseo.uv.es/lemir/textos/ramirez.pdf#page=29)
+
+### The condition of the towns in the report
+
+Both faces independently supply all seven letters of *recaudo* at
+v.12.10–16 (567–573). The recto gives support counts
+`[6, 9, 2, 8, 2, 5, 7]`; the verso outside the town report
+gives `[3, 8, 2, 4, 3, 4, 2]`. Both yield zero edits for
+*recaudo*, one for *recabdo* or *recado*, and five for
+*cuidado*. This checks the spelling under the reviewed sign
+copy. The adjoining *mal* has the separate uncertainty shown
+by the withheld-report output `ma?`.
+
+The English “very poorly looked after” follows a regional use
+of the expression. Antonio de Valdivieso's letter to the
+emperor from Gracias a Dios, 20 July 1545, pairs *mal recaudo*
+with *cuidado* when reporting inadequate care of the royal
+treasury. In Castillo the subject is the towns, and the
+preceding words report that they lacked a governor. The
+parallel supports a broad sense of inadequate oversight.
+[Valdivieso, letter 4, printed pp. 126–127](https://nicaraguaeduca.mined.gob.ni/wp-content/uploads/2023/04/No.-178-Valdivieso.pdf#page=128)
+
+From the target directory:
+
+~~~python
+from capacity_check import distance, pattern_at, sign_evidence
+from replay import rows
+
+groups = [g for line in rows("decipherment.tsv") for g in line["reviewed_groups"].split()]
+words = rows("word_alignment.tsv")
+recto = [w for w in words if int(w["last"]) <= 365]
+verso = [
+    w for w in words if int(w["first"]) > 365
+    and (int(w["last"]) < 500 or int(w["first"]) > 573)
+]
+for witnesses in (recto, verso):
+    pattern, counts = pattern_at(groups, sign_evidence(groups, witnesses), 567, 573)
+    print(pattern, counts)
+    for candidate in ("recaudo", "recabdo", "recado", "cuidado"):
+        print(candidate, distance(pattern, candidate))
+~~~
