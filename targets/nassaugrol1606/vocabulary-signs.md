@@ -210,6 +210,17 @@ y=1525–1560) show a dark horizontal band between
 the lighter upper and lower areas in both exposures.
 The edges of those areas are irregular, so a division
 into separate compartments remains uncertain.
+One comparison in the titles key is *Marggraff Ernst*
+(C 667 frame 42, right column, near the bottom).
+That sign has a horizontal divider and a central
+upright but is open at the top on both sides of the
+upright. Both photographs of the letter show a dark
+band across the top of the rectangle. The entry
+*Ertzhertzog Albertus* just above it also has a
+three-stroke outline, but its middle stroke stops
+well above the feet of the outer strokes. The first
+delivery sign has three strokes of more nearly equal
+length. Neither title provides a close shape match.
 There is a clear gap before the following handwritten
 word, provisionally *eingehendiget*. Its position
 allows the two signs to belong to a delivery clause
