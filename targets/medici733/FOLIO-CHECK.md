@@ -806,3 +806,54 @@ for target in (full[:3], full):
             if forms[:skip] + forms[skip + 1:] == target:
                 print(window[0][2], window[skip][2], window[-1][2])
 ~~~
+
+### A four-sign match after omitting v15.8
+
+Extending the comparison left reveals an overbarred
+double cup at both v13.4 and v15.6. With v15.8
+omitted, **v15.6–10** now matches **v13.4–7**
+at four positions. This is a different four-sign
+sequence from the exact r4.24–27 / v13.5–8 repeat.
+It starts one sign earlier. The native crops show
+the upper bar and two rounded lobes at both
+starting positions. The right flank still differs.
+
+In a scan over all possible internal one-position
+skips, two skipped positions yield a disjoint
+four-sign match. They are v15.8 and r1.21. The
+latter also gives a five-sign match in the known
+reordered passage. No internal skip yields a match
+of six or seven signs. Among skips of unresolved
+positions, only v15.8 yields a match of three or
+more signs. This establishes where a null hypothesis
+would create a longer repeat. Its cipher value
+remains unverified.
+
+~~~sh
+python inspect_signs.py /path/to/scans skip.png v13.4 v13.5 v13.6 v13.7 v13.8 v15.6 v15.7 v15.8 v15.9 v15.10 v15.11
+python - <<'PY'
+from collections import defaultdict
+
+from last_line import transcription
+
+rows = list(transcription())
+for width in range(3, 8):
+    exact = defaultdict(list)
+    for i in range(len(rows) - width + 1):
+        window = rows[i:i + width]
+        forms = tuple(r[5] for r in window)
+        if window[0][0] == window[-1][0] and "?" not in forms:
+            exact[forms].append(i)
+    skips = defaultdict(set)
+    for i in range(len(rows) - width):
+        window = rows[i:i + width + 1]
+        if window[0][0] != window[-1][0]:
+            continue
+        forms = tuple(r[5] for r in window)
+        for k in range(1, width):
+            for j in exact.get(forms[:k] + forms[k + 1:], ()):
+                if j + width <= i or j >= i + width + 1:
+                    skips[window[k][2]].add(rows[j][2])
+    print(width, len(skips), sorted(skips.items()) if width >= 4 else skips.get("v15.8"))
+PY
+~~~
