@@ -30,7 +30,7 @@ L09	[...] asi come dal governo poli{+t}ico
 L10	desidera dunque una giusta et per
 L11	[...] relatione mentre lei sa meglio
 L12	queli avertimen{t/l}i [?che_siano] nece
-L13	ssarii di quelo so tralascio per
+L13	ssarii di quelo io tralascio per
 L14	non tediarla [...] dunque [...] [...] le par
 L15	ti{c/?}olarita che [...] [...]
 L16	[...] per il governo [...] del arcid
@@ -47,7 +47,9 @@ sense needs t. L09 `dal`: the a rests on a doubtful sign (a short hooked minim w
 it is counted as verbatim; if that sign is not 1, "dal" is a repair and the count is 75 of 116 (64.7%). L12
 `avertimen{t/l}i`: the sign is a tall stroke without a cross-stroke, read l by both passes and the blind copy; this
 hand's t and l differ only by the cross-stroke (as in 24876 `tu{t/l}ta`). L12 `[?che_siano]`: an ink blot covers one
-sign. L15 `{c/?}`: an ink blot covers the sign. L17 `{-?}`: a stroke after g that is not a letter of the word.
+sign. L13 `io` is a provisional choice for `S7`, which also permits `so`. The
+[comparison of the two readings](second-reading/24874.md#the-omission-formula-and-the-other-occurrences-of-s7)
+explains the choice. L15 `{c/?}`: an ink blot covers the sign. L17 `{-?}`: a stroke after g that is not a letter of the word.
 
 ## Text (Italian, spelling of the signs; accents added; holes kept)
 
@@ -55,7 +57,7 @@ sign. L15 `{c/?}`: an ink blot covers the sign. L17 `{-?}`: a stroke after g tha
 [...] ha [...] [...] gran consolazione dalla di lei [?lettera], tanto più per vedere [?la prontezza] in [...]. Si
 esibisce di darli parte minutamente come si [?ritrovano] la [...] [...], [...] modo et governo [...] [...], a sì come
 dal governo politico. Desidera dunque una giusta et per [...] relatione, mentre lei sa meglio queli avertimenti
-[?che siano] necessarii. Di quelo so tralascio per non tediarla. [...] dunque [...] [...] le particolarità che [...]
+[?che siano] necessarii. Di quelo [io?] tralascio per non tediarla. [...] dunque [...] [...] le particolarità che [...]
 [...] [...] per il governo [...] del arciduca mio signore, asicurandola che oltre [...] che ne cavarà, havrà
 consolatione [...] [...].
 
@@ -69,7 +71,7 @@ lines are faint and only partly legible on this photograph).
 [...]. His [...] [...] has [...] [...] great consolation from your [?letter], all the more to see [?the readiness] in
 [...]. He offers to inform you in detail how the [...] stand [...], [...] manner and government [...] [...], and also
 of the political government. He therefore wishes a just and [...] report, since you know better which advices are
-needed. What I know I leave out so as not to weary you. [...] then [...] [...] the particulars that [...] [...] [...]
+needed. I leave that out so as not to weary you. [...] then [...] [...] the particulars that [...] [...] [...]
 for the government [...] of the Archduke my lord, assuring you that besides [...] which he will gain from it, he
 will have consolation [...] [...].
 

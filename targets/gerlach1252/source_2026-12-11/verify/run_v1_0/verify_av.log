@@ -1,0 +1,25 @@
+AV sha256 64e9f84c0ac7a1a86d14e0a88a2fb1dd3d7c65165e15453cf758597ade0825a9
+Gerlach json sha256 34d73403da523a20cf5f5c09534a6279ac0eddceea0ace5f22d559a4053b3a14
+target lines 14995-15823; L=5784 words; book=116767 words; controls=17 windows: [(5000, 10784), (10784, 16568), (16568, 22352), (22352, 28136), (28136, 33920), (33920, 39704), (39704, 45488), (45488, 51272), (51272, 57056), (57056, 62840), (62840, 68624), (68624, 74408), (74408, 80192), (91760, 97544), (97544, 103328), (103328, 109112), (109112, 114896)]
+
+| Section | Gerlach words | shared runs (positions) | distinct runs | per 1,000 | controls (positions) | control max | control mean per 1,000 | target above every control |
+|---|---|---|---|---|---|---|---|---|
+| A pp.20-29 | 990 | 10 | 7 | 10.1 | 0,1,1,0,0,1,5,1,1,0,0,2,0,0,0,0,1 | 5 | 0.77 | yes |
+| B pp.30-38 | 743 | 5 | 4 | 6.7 | 1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1 | 1 | 0.24 | yes |
+| C pp.40-68 | 1625 | 12 | 12 | 7.4 | 0,0,0,1,1,0,0,0,0,0,0,0,2,1,0,1,0 | 2 | 0.22 | yes |
+| D pp.69-98 | 3212 | 115 | 115 | 35.8 | 0,1,0,2,1,1,2,0,0,3,2,2,0,3,0,1,1 | 3 | 0.35 | yes |
+| E pp.99-106 | 767 | 1 | 1 | 1.3 | 0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0 | 1 | 0.08 | no |
+| F pp.107-178 | 3242 | 0 | 0 | 0.0 | 1,0,1,0,1,0,1,1,1,0,1,0,1,2,0,0,1 | 2 | 0.20 | no |
+
+A pp.20-29 per page: {'p.20': 2, 'p.21': 1, 'p.23': 3, 'p.24': 1, 'p.27': 2, 'p.28': 1}
+A pp.20-29 shared runs: ['bis es sik ales', 'es in ein balneum', 'leder ein mal oder', 'reine glas skalen und', 'seze es in ein', 'und seze es in', 'und seze sie in']
+B pp.30-38 per page: {'p.32': 1, 'p.34': 2, 'p.35': 2}
+B pp.30-38 shared runs: ['nur den halben teil', 'so wise das du', 'solis auf ein teil', 'und so du es']
+C pp.40-68 per page: {'p.45': 8, 'p.49': 3, 'p.50': 1}
+C pp.40-68 shared runs: ['das alein in im', 'eius est temperata et', 'eo in quod resoluitur', 'est temperata et natura', 'et sikitate nek in', 'ex eo in quod', 'frigiditate humiditate et sikitate', 'humiditate et sikitate nek', 'in quod resoluitur sed', 'komplexio eius est temperata', 'nek in eo aliquid', 'sikitate nek in eo']
+D pp.69-98 per page: {'p.69': 1, 'p.72': 1, 'p.74': 5, 'p.75': 7, 'p.76': 11, 'p.77': 6, 'p.78': 14, 'p.79': 8, 'p.80': 11, 'p.81': 7, 'p.82': 8, 'p.83': 3, 'p.84': 11, 'p.85': 12, 'p.89': 3, 'p.90': 1, 'p.95': 4, 'p.96': 1, 'p.98': 1}
+D pp.69-98 shared runs: ['alein durk in die', 'anders ist dan den', 'aquam nulatenus peruenitur ad', 'aufsteiget so hat die', 'bis so lange es', 'dan gleik wie in', 'darumb ist die sel', 'das ander bewegen kan', 'debet lapidem soluere deinde', 'dem bant der natur', 'der ganze korper zuor', 'der hoe seines kirkels', 'der selen mit dem', 'der selen welke sik', 'die hoe wie ein', 'die sel ein bant', 'disoluitur aurum et argentum', 'dok nikt ales auf', 'druk in durk ein', 'du nun die metalen', 'durk in die hoe', 'ein bant der selen', 'einander auf einem glaten', 'eines in das ander', 'enim tera kum aqua', 'es seinen korper gar', 'est aliud nisi extraktio', 'est alterius uirtutis et', 'est in manifesto est', 'est in okulto est', 'est kaliditas et sikitas', 'est lapis noster darumb', 'et alterius in manifesto', 'et humiditas quare oportet', 'et ile lapis est', 'et klaudere quousque totum', 'et non fit unum', 'et parit nigredinem et', 'et si solutum non', 'ex tera tunk habebis', 'fakit kolores nigros primo', 'frigiditas et humiditas quare', 'fuerit ad nilum redigitur', 'fuerit non poterit solui', 'ganze korper zuor in', 'gleik wie in der', 'habere proportionem inter ista', 'habueris aquam ex aere', 'hat die natur die', 'hat in ein skon', 'ignem ex tera tunk', 'ile lapis est alterius', 'in aquam nulatenus peruenitur', 'in der hoe seines', 'in die hoe wie', 'in disem werk korper', 'in ein skon durksiktig', 'in einem ofen und', 'in okulto est elementum', 'in okulto et alterius']
+E pp.99-106 per page: {'p.104': 1}
+E pp.99-106 shared runs: ['auf ein teil der']
+F pp.107-178 per page: {}
+F pp.107-178 shared runs: []
