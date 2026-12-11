@@ -276,6 +276,15 @@
    ],
    "what": "Round 37 (N28): his Zenodo 24869522 keys of Düben's Chiffre n:o 1 and n:o 2 compared value by value with Dudout's keys in duben1764 (duben1764/kvant_90R-93L/keycompare_2026-12-10/): n:o 2 vs key_systemB_c04, 176 codes in both: 98 same, 46 nested, 19 different; n:o 1 vs key_c02, 304 in both: 195 same, 67 nested, 21 different. Neither is Frederick's cipher.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "reading",
+   "technique": [
+    "other"
+   ],
+   "what": "Round 37 follow-up after the PR reading check: the marked French of U1 (reading_u1/marked_U1.txt) read as sentences and translated into English (reading_u1/translation_U1.txt); coherent throughout, reading_review grade B (145 of 342 words probable, 9 unread).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -326,7 +335,14 @@
     "state": "read in part",
     "summary": "Frederick II answers the Queen on her son's marriage: he understands why she will not marry him to a princess of Sweden's greatest enemy, regrets that her own lot has fallen short, fears the same for his niece and speaks of talks in Holland; of a niece of Schwedt and his sister Sophie.",
     "note": "The file prefix F2 is the contributor's original label for what he later named U1. Marked reading cut into words on 10 Dec 2026 (reading_u1/): 188 sure, 145 probable, 9 unread of 342 words.",
-    "reading": "reading_u1/marked_U1.txt"
+    "reading": "reading_u1/marked_U1.txt",
+    "translation": "reading_u1/translation_U1.txt",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI model), reading the marked French as sentences while translating it",
+     "date": "2026-12-10",
+     "note": "Coherent French throughout (Frederick II on the marriage of the Queen's son, the talks in Holland for his ward and his niece of Schwedt); 145 of 342 words are probable and 9 unread, so grade B, not A."
+    }
    }
   ],
   "key_file": "contributor_kvant/nyckel_full.tsv",
