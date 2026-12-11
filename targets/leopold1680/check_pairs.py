@@ -48,6 +48,30 @@ def band_discrepancy(observed, expected):
     return sum((observed[pair] - mean) ** 2 / mean for pair, mean in expected.items() if mean > 0)
 
 
+def check_pair_alignment(lines, pair):
+    starts = []
+    offset = 0
+    for row, line in enumerate(lines, 1):
+        starts.extend((row, index, offset + index)
+                      for index, adjacent in enumerate(zip(line, line[1:]), 1)
+                      if adjacent == pair)
+        offset += len(line)
+    print("Pair starts (line, column, folio group):", starts)
+    for label, column in (("within each line", 1), ("across the folio", 2)):
+        parity = Counter(start[column] % 2 for start in starts)
+        print(f"Pair starts {label}: {parity[1]} odd, {parity[0]} even")
+
+    # Retain all written groups and join across physical line endings.
+    stream = [group for line in lines for group in line]
+    repeated = Counter(tuple(stream[i:i + 3]) for i in range(len(stream) - 2)
+                       if all("?" not in group for group in stream[i:i + 3]))
+    for triple, count in repeated.items():
+        if count > 1:
+            starts = [i + 1 for i in range(len(stream) - 2) if tuple(stream[i:i + 3]) == triple]
+            following = [stream[start + 2:start + 3] for start in starts]
+            print("Repeated triple (positions, following groups):", triple, starts, following)
+
+
 def main():
     source = Path(__file__).with_name("transcription.txt")
     lines = [line.partition(":")[2].split()
@@ -60,6 +84,8 @@ def main():
         for index in range(len(line) - 1):
             if tuple(line[index:index + 2]) == pair:
                 print(row, index + 1, line[index - 1:index], line[index + 2:index + 3])
+
+    check_pair_alignment(lines, pair)
 
     observed_bands = band_counts(observed)
     expected = expected_bands(lines)

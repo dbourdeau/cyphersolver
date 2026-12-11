@@ -18,3 +18,4 @@
 - 2026-12-12 parallel correspondence: located French diplomatic volumes covering Madrid and the imperial court in 1680. Checked the dates reported for the Madrid wedding celebrations. No notice of the exact royal exchange found.
 - 2026-12-12 couriers: checked the Prague news dateline and the Madrid gazette's end date. Located two May manuscript references to Grana's embassy and checked the date of Villars's arrival notice. No dispatch identified as the cipher folio.
 - 2026-12-12 parallel correspondence: verified the Florence inventory date range and draft-reply description for filza 5065, and located the Genoese Madrid dispatch run and a dated Villars dispatch close to the reply.
+- 2026-12-12 repeat alignment: checked the six pair starts against both fixed two-group alignments and compared the contexts of the only repeated certain triple.

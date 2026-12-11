@@ -163,3 +163,28 @@ coarser level the range transitions show no clear departure
 from the line-preserving control. This test cannot distinguish
 different cipher functions whose codes occur in similar contexts,
 and the rare highest bin has little evidence.
+
+## 12 Dec 2026 — where the repeated sequences begin
+
+The six **62 39** occurrences start at folio positions
+**9, 188, 197, 216, 222, and 230**. A fixed division into
+two-number units, starting at either of the first two groups,
+would split at least two of the occurrences. Counting afresh
+at each written line gives five odd starts and one even start,
+at line 15, group 12. Thus a uniform division into pairs
+cannot make all six occurrences one unit, whether aligned
+to the folio or restarted at each line. This test retains
+every written group, including uncertain readings. It leaves
+variable-length units, intervening nulls and sequences that
+cross a cipher boundary open.
+
+With line endings joined, **59 129 104** is the only repeated
+certain triple, beginning at folio groups **218 and 227**
+(both on line 18). Its following groups are **52** and **62**.
+It also has different left contexts, since the first instance
+follows **39** across the line break and the second follows
+**30** within the line. So the transcription shows two
+distinct recurring fragments but no exact recurring run of
+four or more certain groups. This limits the amount of
+unchanged material a candidate key can use as a repeated
+phrase. Run `python targets/leopold1680/check_pairs.py`.
