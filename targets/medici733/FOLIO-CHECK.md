@@ -476,3 +476,30 @@ for width in range(4, 8):
 print("Adjacent", [(a[2], b[2]) for a, b in pairwise(rows)
                    if a[0] == b[0] and tuple(sorted((a[5], b[5]))) == candidate])
 ~~~
+
+### Two predictions between classified neighbors
+
+The current family contexts predict a raised seven
+over a bar at v15.8, using v14.24 as the witness.
+The shared neighbors are the right bowl and the
+unbarred right loop. The manuscript keeps the
+middle signs distinct. At v15.8 the overbar lies
+above a rounded three with a descender. At v14.24
+the upper seven is angular and the lower mark is
+a horizontal bar. The candidate v13.22 has a
+rounded lower tail with dark reverse ink through
+its upper body and gives no secure second example
+of the full v15.8 form.
+
+At r4.26 the predicted crossed three has two curved
+lobes and a low descending stroke. The apparent
+overbar coincides with a darker bar on the registered
+verso. The foreground shape agrees with r5.2 and
+v13.7. Assign r4.26 provisionally to r5.2. This
+makes r4.25–27 and v13.6–8 an exact three-sign
+match in the current export. The assignment rests
+on the visible figure as well as the matching neighbors.
+
+~~~sh
+python inspect_signs.py /path/to/scans flank-signs.png --context r4.25 r4.26 r4.27 r5.2 v13.7 v15.8 v14.24 v13.22
+~~~
