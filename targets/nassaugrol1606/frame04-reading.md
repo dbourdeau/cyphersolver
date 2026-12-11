@@ -160,8 +160,19 @@ The bar and corners preserve the full outline sequence for
 after r. The three upper-left corners and the open-top cell
 would each need two points for that reading. The crop does
 not resolve those counts, so the phrase remains provisional.
-On the next line *gelegen bin* precedes the words leading into
-*an meinem orth zu freden*. These are partial clauses.
+On the next line, the seven outlines before probable *bin*
+match the opening seven of probable *gelegentheit* after clear
+*bey dieser* (frame 4 x=1800–1875, y=947–972). They also recur
+as a standalone group in the postscript. The open-right third
+cell in the body has ink at its lower corner, and the terminal
+arch has a dark interior. The corresponding cells in
+*gelegentheit* are lighter. This comparison supports reading
+the same sequence as *gelegen* in all three places, with
+the points for l and n still unresolved. The short group
+after *gelegen* gives `bi{dnx}`. Four small marks appear
+between that group and clear *an meinem orth* (frame 4
+x=1460–1476, y=1122–1138). Their function remains open.
+The probable clause continues with *zu freden*.
 
 The clear opening refers to the death of the writer's beloved father
 (*meines geliebten Herrn Vatters*). In the later passage after
