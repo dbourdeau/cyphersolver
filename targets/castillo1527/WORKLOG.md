@@ -280,3 +280,5 @@
 - 2026-12-12 — Extended the internal freight check to all three-digit amounts. 520 alone is exact at the written length. The shorter 507 requires dropping sign 216.
 
 - 2026-12-12 — Inspected the 30 at r.13.3 that the 507 trial must omit. It has the full shape found in quinientos and que on the adjacent lines, with no distinct cancellation visible.
+
+- 2026-12-12 — Checked the 515 trial with quinze, quince and quinse. All contradict the repeated 30 sign at position 216 and retain a second conflict even if that sign is split.

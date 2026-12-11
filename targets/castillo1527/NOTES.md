@@ -8187,3 +8187,37 @@ Use the upright native recto and crop the half-open
 box (315, 946, 690, 1054) to include all three rows.
 The middle-row form is approximately x423–465.
 [Mena García, printed p. 251, PDF p. 33](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
+
+### The closest written-length alternative needs a different sign at 216
+
+The 515-peso trial using *quinze*, *quince* or
+*quinse* has the same length as the written amount.
+Each spelling assigns **u** to the 30 form at 206
+and **q** to the same form at 216. The native plate
+comparison above supports grouping both signs.
+Under either outside key the trial also requires
+changing position 220, which reads **t**, to **z**,
+**c** or **s**. The recto additionally gives **e**
+at 217, where all three alternatives require **u**.
+Thus even treating the 30 at 216 as an independent
+sign with value **q** leaves a resolved conflict on
+each face.
+
+~~~python
+from capacity_check import normalize, pattern_at, sign_evidence
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+outside = [w for w in rows("word_alignment.tsv")
+           if all(int(w["last"]) < a or int(w["first"]) > b for a, b in ((137, 277), (417, 573)))]
+for face in ("179r", "179v"):
+    source = [w for w in outside if w["from"].startswith(face) and w["to"].startswith(face)]
+    mask, _ = pattern_at(signs, sign_evidence(signs, source), 205, 231)
+    for numeral in ("quinze", "quince", "quinse"):
+        phrase = normalize("quinientose" + numeral + "pesosdeoro")
+        assigned = [(i, letter) for i, (sign, letter)
+                    in enumerate(zip(signs[204:231], phrase, strict=True), 205) if sign == "30"]
+        conflicts = [(i, a, b) for i, (a, b) in enumerate(zip(mask, phrase, strict=True), 205)
+                     if a not in ("?", b)]
+        print(face, numeral, assigned, conflicts)
+~~~
