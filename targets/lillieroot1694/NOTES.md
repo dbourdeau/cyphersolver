@@ -18,7 +18,7 @@ also names the PDF report and the solver script, neither kept here; the solver w
 
 ## What the contributor reports (his figures, not re-run)
 
-Two readers, five pages, 1,252 tokens (A-B 0.9954, 7 adjudicated differences). Table of 208 rows (10 nulls 1-9, 15, 25; 38 letters, 122 syllables or short words, 38 Swedish word codes): 160 active
+Two readers, five pages, 1,252 tokens (A-B 0.9954, 7 adjudicated differences). Table of 208 rows (10 nulls: 1-3, 5-9, 15, 25, with 4 = a, read once a? by the writer (322R L21) and once a null (323L L15); no code 10; the highest letter or syllable code is 548; 38 letters, 122 syllables or short words, 38 Swedish word codes): 160 active
 letter, syllable and short word values below 560 built from the Dutch items alone, nearly alphabetical (95.7% monotone under
 400, 20 homophone groups); 38 Swedish word codes 596-2016 on 323R, alphabetical (98.2%). Held-out leaf 324: ratio 0.9463 against a
 null maximum 0.3752; 183 of 196 groups seen in training, 178 exact. Dutch-to-Swedish transfer on 323R: 138 of 187 small groups
@@ -154,6 +154,7 @@ File: `contributor_kvant/r31_2026-12-09/hollandica_1695_digitization_check.md`.
   *t ander* before *seventigh*, so the contributor's note that the Dutch list drops it is corrected: it is there, added
   above the line. The German memorial agrees on every number except item 2 (67 carats for 65), as he says. The two
   Swedish lists were not redone item by item (his comparison stands for them).
+- **Names.** One comment on issue #1376 names the appraiser "Abraham Grill" (and Carelsteen as "Carlström"); his other files have Antoni Grill and Israel Carelsteen. Not checked against the signatures here; the page gives the names as his reading.
 - **00323R against the image (N24).** The right page of image 00323 (IIIF region at 2400 px, enlarged here) was compared
   with his transcription line by line: 23 lines and 241 groups agree. The doubts are listed under Transcription doubts.
 - **Count for the whole target** (from `texts/reading_dutch_items.txt` and `texts/reading_00323R.txt`): items 1-16 249
