@@ -1,8 +1,7 @@
-# Reading of inv. 25071 (Spanish officer to Ottavio Piccolomini, "Del Campo a Ilenstatt [?]", 12 August 1646)
+# Reading of inv. 25071 (Johann Behr von Lahr to Ottavio Piccolomini, "Del Campo a Ilenstatt [?]", 12 August 1646)
 
-Status: **read in part** (36 of 42 cipher words = 85.7% by the strict count of the integration check; the contributor's
-count was 38 of 42 = 90.5%, which also counts Giesen and ny, whose letter values no gloss attests; two words with a doubtful sign (one under an ink blot, one of doubtful shape), two
-with a marked repair; no guesses, no holes; see NOTES.md).
+**Read in part.** The strict count is 38 of 42 cipher words (90.5%). Two words contain a doubtful figure and two
+require a repair. The glosses supporting *Giesen* and *ny* are recorded in `glosses_followup.tsv`.
 
 Image: Vlnas 2017, appendix zip P_lohy_A_a_B.zip (theses.cz/id/p3p2kb), frame 25071.jpg. Dated in plain script
 "Del Campo a Ilenstatt [?] y 12 de Agosto 1646". Key: `key_frozen.tsv`. Mechanical decryption: `decryption_25071.txt`.
@@ -36,9 +35,8 @@ the word needs). L09 "desarmarse": the third group is read 61 (s), but its first
 is a loop with a faint ascender, crossed by a stroke from the line above, and could be 6, 3 or 5 (independent blind
 review, 12 Nov 2026); with 51 (u) the word would read "deuarmarse", so it is marked as a doubtful sign. L09 "cathgorica": the signs give no e between h and g; read "cathegorica" (categorica) with one
 added letter. L13 the second group after "aviso" reads 50 (u) or 56 (y); "oy" (today) is what the sentence needs,
-so it is read 56 with a marked repair. L04 "Giesen" uses the group 34, which is not glossed in the sibling letters;
-its value g comes from the order of the table (33 g, 35 h) and from the sense (the town of Giessen, held for
-Hesse-Darmstadt). It is counted as verbatim but is listed under the remaining gaps.
+so it is read 56 with a marked repair. L04 "Giesen" uses 34, glossed as g in the Italian postscript of 25067_2.
+L01 "ny" uses 56, glossed as y in Spanish *suyos* on 25069.
 
 ## Spanish (cipher in normal type, plain script in italics)
 
@@ -53,8 +51,8 @@ que se* defenderia. *Todo lo qual aviso* oy *al* Archiduque. *El qual le ha asse
 manera, *y segun esto havremos* de aguardar *los effetos, de que avisare a V.E. ...*
 
 The plain-script passages are a reading of the clear text around the cipher, given for context; they were not
-transcribed letter by letter. "Del Campo a Ilenstatt" is read from the date line; the place is probably Ilbenstadt
-in the Wetterau, not Frankenthal (see NOTES.md).
+transcribed letter by letter. "Del Campo a Ilenstatt" is read from the date line; contemporary dispatches locate the camp at Ilbenstadt
+in the Wetterau (see NOTES.md).
 
 English: `translation_25071.md`.
 
