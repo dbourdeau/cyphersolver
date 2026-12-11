@@ -1338,3 +1338,23 @@ v8.6 open.
 python targets/medici733/inspect_signs.py SCANS /tmp/med-rings-next.png \
     --context v8.6 r2.17 v2.28 r4.23 r23.14 v10.8
 ~~~
+
+### Two dots over the terminal at v7.19
+
+The closest same-line control is v7.23, already in
+the family r17.6. Its two dots sit above the bar to
+the left of the terminal upright. The dots at v7.19
+sit in a comparable position, but the aligned recto
+also shows both spots. The terminal at v7.19
+continues down much farther than the one at v7.23.
+That continuation is especially dark on the recto.
+
+The orientation of the visible verso bar supports
+the comparison. The two faces leave the terminal's
+length and the dots' ownership uncertain. Keep the
+earlier decision to leave v7.19 unassigned.
+
+~~~sh
+python targets/medici733/inspect_signs.py SCANS /tmp/med-v719-controls.png \
+    --context v7.19 v7.23 r17.6 r22.26 r23.22
+~~~
