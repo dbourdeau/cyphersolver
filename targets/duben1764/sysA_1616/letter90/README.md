@@ -157,3 +157,12 @@ For these lines use x=320–3340 and y=2780–2930, 2950–3100, 3120–3270 and
 - **91L16 g6 is 406** (*li* in both tables), with a closed middle figure. The four groups `507 406 619 540` give *politique* in both keys.
 - **91L16 g12 is 362.** Its initial digit has the same open form as the 3 of 395 earlier on the line. It gives *imperatrice* in C02 and *perat* in Kvant's key.
 - **91L16 g18–19 are 136 401.** The middle digit of the first group has two rounded strokes. The second group ends in a straight slanted stroke, as in 401 at the end of 91L17. Kvant's key now gives *avec le*, immediately before the group read as *Roi* at the start of the next line.
+
+## Opening of 91R
+
+The [91R comparison table](91r-third-reading.tsv) uses the same folio 91 image as the 91L table. Crop x=3500–6490 and y=760–900, 930–1070 and 1090–1230 for the disputed groups in lines 1–3.
+
+- **91R01 g11 is 431.** The middle sign has a rounded lower stroke like that of 431 on the following line. Both tables give *ment*. With 257 304 305 before it and 579 after it, the sequence replays as literal `engagements` in Kvant's table, where the copy with 421 gave `engagemas`.
+- **91R02 g2 may be 619.** The last figure dips slightly below the preceding stroke. Kvant's reading *contractés* across the page break needs 618 (*te*), while 619 gives *ti*. The small and ink-heavy last figure leaves both options open.
+- **91R03 g3 and g11 both favor 423.** Their final figures resemble one another and the open 3 in 373 at g8. Both tables give *me*. The second occurrence follows 182 (*comm* in Kvant), producing *comme* before *un homme*. The first follows an ink-heavy 51? with unresolved ending.
+- **91R03 g5 may be 304** (*ga*), with a round, dark lower stroke like 304 on line 1. The following *r* from 552 would give `regar` from 555 304 552 in Kvant's table. This supports the start of *regardant*, with the rest of the word still uncertain. Its g8 looks like 373 (*is*) under the scribe's open-3 convention.
