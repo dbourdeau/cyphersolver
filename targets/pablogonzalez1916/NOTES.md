@@ -2,6 +2,8 @@
 
 **Read in part.** 2 telegrams of Pablo González’s reports relayed through Pesqueira, all in one four-row table, JKGM. 16 of 24 cipher words are read (66.7%); the 8 holes are listed with their blockers under Remaining gaps.
 
+The repository's reading verdict for this folder is "not established": the statistical test is underdetermined (152 signs, 24 cipher words), as the contributor also states. The maintainers keep the label "read in part" (decision of 11 Dec 2026): the holes are marked and the Spanish reads as sense, but the key is not independently confirmed by the statistics.
+
 | Telegram | Date | From → to | Cipher words | Holes | Read | English |
 |---|---|---|---:|---:|---:|---|
 | [5755](telegrams/5755/reading.md) | 1916-05-07 | Pablo González, relayed by Ignacio L. Pesqueira → Álvaro Obregón | 12 | 4 | 66.7% | [English](telegrams/5755/translation.md) |
