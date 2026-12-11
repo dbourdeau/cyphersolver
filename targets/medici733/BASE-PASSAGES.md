@@ -581,3 +581,40 @@ positions in 95 full families. The new assignment adds
 one classified within-line adjacent pair, for a total
 of 641. The exact cross-face sequence counts at lengths
 four through eight remain 12, 7, 3, 1 and 0.
+
+### The ring over reverse handwriting on r12
+
+At r12.19 the recto shows a dark closed ring.
+The registered reverse places the darkest run
+of ordinary cursive along the lower edge.
+No attached dot or bar remains visible beyond
+those interfering strokes. Compare the plain
+ring at r11.28 and the lower dots in the
+marked ring two places later at r12.21.
+The comparison supports assigning r12.19 to
+the plain ring family r2.17, as anticipated
+by the probable reading in the shape table.
+
+The same inspection leaves several distinct
+doubts. At r20.26 the rounded body has a break
+at the top under its detached bar. At r8.29
+the two dots below and the raised upright on
+a bar both appear to be foreground, but the
+upright lies between lines. At v1.8 the spot
+inside the ring aligns with dark reverse ink,
+and some of the outer contour also coincides
+with that shadow. Their full sign assignments
+remain open.
+
+```sh
+python inspect_signs.py /path/to/scans ring-comparison.png r12.19 r11.28 r12.21 r20.26 r4.21 r8.29 v1.8 --context
+python last_line.py
+```
+
+The export now classifies **837 of 1,107**
+positions in 95 families. One additional
+classified adjacent pair brings the total to
+642, with no exact repetition and five
+same-base pairs. The exact cross-face counts
+at lengths four to eight remain 12, 7, 3, 1
+and 0, respectively.

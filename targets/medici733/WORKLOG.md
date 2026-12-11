@@ -115,3 +115,4 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 12 December 2026. Compared r11.6 with the registered reverse and overbarred right-terminal controls. Assigned it to r16.21. Verified the four source hashes and replayed the exact repeats and adjacent-pair counts on the 832-position export.
 - 12 December 2026. Checked further terminal bars with registered reverse images. Assigned r12.32, r17.18 and v11.10 to three known families and replayed the cross-face sequences on the 835-position transcription.
 - 12 December 2026. Matched a recto terminal bar with a detached rising curl to two verso members of that family. Checked the apparent inverted T and dotted parallels against reverse ink and kept uncertain forms open.
+- 12 December 2026. Compared seven unassigned rings with the registered reverse. Added the probable plain ring at r12.19 to the coordinate export and left the open, marked and overlapped comparisons unresolved.
