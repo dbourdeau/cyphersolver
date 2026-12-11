@@ -403,3 +403,31 @@ predictions are listed by the script for image checks.
 python targets/medici733/inspect_signs.py SCANS /tmp/medici-asymmetric.jpg \
     r19.14 r9.30 r4.21 r15.20 r10.30 r15.22
 ~~~
+
+### Manuscript checks on the one-sided predictions
+
+For **v1.6**, the predicted underlined bracket
+(**r5.28**) is contradicted by a clearly rounded
+three with a detached seven above. The reviewed
+concordance has a three with ticks above and a three
+with a bar above, but no paired exemplar of this
+three-and-seven form. Retain the outline in the
+coordinate ledger and leave the family open.
+
+At **r10.24**, the scan shows a low rounded loop
+without the raised bowl and descending foot at the
+predicted witness **v5.12**. The reverse ink also
+crosses the base. At **v8.18**, crossed ink is visible,
+but the upturned terminal seen at the predicted
+**r9.29** is obscured by the opposing horizontal and
+uprights. At **r19.31**, the apparent bar and strokes
+are faint and the registered reverse is clipped at
+the folio edge. The prediction of the same family as
+**v3.18** remains tentative. These comparisons leave
+the three positions unclassified, as with the
+previously checked **r19.11** and **r19.14**.
+
+~~~sh
+python targets/medici733/inspect_signs.py SCANS /tmp/medici-one-sided.jpg \
+    v1.6 r5.28 r19.31 v3.18 r10.24 v5.12 v8.18 r9.29 r19.11 r9.28
+~~~
