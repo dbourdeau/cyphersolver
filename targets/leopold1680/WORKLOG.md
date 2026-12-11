@@ -36,3 +36,4 @@
 - 2026-12-12 pair comparison: counted the other predecessors and successors of 62 and 39 with and without joining line ends. Their uses outside 62 39 constrain a proposal that treats the recurrent pair as a unit.
 - 2026-12-12 pair comparison: treated the five doubtful groups as wildcards. All rivals to 62 39 have an upper bound of three. The reverse pair can occur once only if the doubtful 104 on line 15 is 62.
 - 2026-12-12 pair comparison: matched three- and four-group windows with all doubtful numerals free. Three extra triples are compatible when lines are joined, but no fourth-group extension survives.
+- 2026-12-12 source comparison: checked the promulgation of the vellón reform and the appointment and publication dates for Medinaceli. Both completed acts postdate the letter Leopold acknowledges.

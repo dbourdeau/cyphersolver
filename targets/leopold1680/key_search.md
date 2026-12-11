@@ -369,3 +369,28 @@ the October dispatch itself.
 [Ollero Lobato, printed p. 235 and n. 2](https://revistas.usc.gal/index.php/quintana/article/download/1681/3147#page=1)
 · [Rodríguez Hernández, Madrid news sheets](https://gredos.usal.es/bitstream/10366/121667/1/El_precio_de_la_fidelidad_dinastica_cola.pdf#page=31)
 · [González Cuerva, *La última cruzada*](https://www.academia.edu/12166743/La_%C3%BAltima_cruzada_Espa%C3%B1a_en_el_guerra_de_la_Liga_Santa_1683_1699_)
+
+## Two Madrid developments after the acknowledged letter
+
+The clear opening of Leopold's letter acknowledges
+Charles's letter of **8 February**. Two major Madrid
+developments cited in accounts of 1680 postdate that
+letter. The vellón pragmática was published in Madrid
+on **10 February**, as recorded by the royal clerk
+Luis Vázquez de Vargas. Charles's written appointment
+of the duke of Medinaceli as first minister is dated
+**21 February**. Modesto Lafuente dates publication
+of the decree to **22 February**, the day also given
+for the appointment in Legrelle's narrative. The
+signed communication is cited as Archivo Ducal de
+Medinaceli, Archivo Histórico, leg. 45, r. 21.
+[Banco de España study, sections 3.1 and 3.4](https://www.bde.es/f/webbde/SES/Secciones/Publicaciones/PublicacionesSeriadas/EstudiosHistoriaEconomica/Fic/roja52.pdf#page=45)
+· [Lafuente, *Ministerio del Duque de Medinaceli*](https://filosofia.org/his/laf/p305c08.htm)
+· [Study citing the Medinaceli communication, n. 34](https://www.academia.edu/44287675/La_influencia_francesa_en_el_entorno_de_Mar%C3%ADa_Luisa_de_Orle%C3%A1ns_1679_1689_los_cocineros_de_la_reina)
+
+The two dates rule out an announcement of either completed
+act in the 8 February letter. Plans could have been
+mentioned beforehand, and Leopold could have heard of
+both developments separately before writing on 14 April.
+The dates give a limit on proposed cribs for the opening,
+with no grounds to assign any of the cipher numerals.
