@@ -5159,3 +5159,38 @@ Replay the two-preposition comparison with the exclusions
 `((142, 144), (177, 231))`. For each position of interest,
 list accepted words whose aligned sign slice contains the
 corresponding label.
+
+### Varying the unresolved letter in the capacity numeral
+
+Keep both the **a** and **e** at positions 191–192 and
+vary the preceding singleton at 190 across all 26 letters.
+Using the documented spelling set in `capacity_quantities.py`,
+fifteen is uniquely closest among single and compound
+cardinals in 24 trials. It ties with five when the tested
+letter is **q**, and with twenty when it is **t**. Only
+**c**, **s**, and **z** give fifteen at one edit. The others
+need at least two. This tests letter values and retains all
+the written positions.
+
+When the independent **q** at the start of the number is
+withheld, **t** at 190 makes twenty the unique closest
+quantity. The values **c**, **s**, and **z** still give
+fifteen uniquely. This makes the initial **q** and the
+singleton's identity useful checks on the capacity reading.
+
+~~~python
+from collections import defaultdict
+from string import ascii_lowercase
+from capacity_check import distance
+from capacity_quantities import cardinals, letters
+
+for base in ("q?in?ae?oneladas", "??in?ae?oneladas"):
+    outcomes = defaultdict(list)
+    for value in ascii_lowercase:
+        mask = base[:4] + value + base[5:]
+        scores = {number: min(distance(mask, letters(form + " toneladas")) for form in forms)
+                  for number, forms in cardinals().items()}
+        best = min(scores.values())
+        outcomes[best, tuple(n for n, cost in sorted(scores.items()) if cost == best)].append(value)
+    print(base, dict(outcomes))
+~~~
