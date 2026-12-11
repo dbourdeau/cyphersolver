@@ -11,6 +11,7 @@
       "year": 1923,
       "country": "Mexico",
       "route": "Alvaro Obregon (Celaya, Guanajuato) -> Francisco R. Serrano (Mexico City, Mexico)",
+      "places": {"from": "Celaya", "to": "Mexico City"},
       "language": "Spanish",
       "pages": 3,
       "cleartext_in_document": "separate passages",
@@ -112,7 +113,13 @@
       "technique": [
         "statistical test"
       ],
-      "what": "Unseen 34-char Holdout (G22-G28) decoded verbatim on first shot (estado surgieron con go[b]ierno del mismo; x->b Holdout-only). tools/holdout/measure.py v2 (9,999 controls, min_word=4, min_groups=4): lex=0.5152 vs mean=0.1012 (z=+4.02, p=0.0011, 10/9,999; check.py valid). Supplementary 9,999-control es-modern o5_ns Holdout test: real=-1.6236 vs mean=-5.9506 (z=+5.36, 0/9,999, p=0.0001). docs/_validate.py pass (z=7.0 random, z=15.8 shuffled refit).",
+      "what": "Unseen 34-char Holdout (G22-G28) decoded verbatim on first shot (estado surgieron con go[b]ierno del mismo; x->b Holdout-only). tools/holdout/measure.py v2 (9,999 controls, min_word=4, min_groups=4): lex=0.5152 vs mean=0.1012 (z=+4.02, p=0.0011, 10/9,999; check.py valid), but the best control (0.5455) is above the real score, so the official verdict is NOT VALIDATED (34 characters are too short for the lexical metric; v1 scored 0 throughout because of a protocol typo). Supplementary 9,999-control es-modern o5_ns Holdout test: real=-1.6236 vs mean=-5.9506 (z=+5.36, 0/9,999, p=0.0001). docs/_validate.py pass (z=7.0 random, z=15.8 shuffled refit).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "what": "Write-up review: compared the profile with NOTES and the holdout RESULT files. The official measure.py verdict is NOT VALIDATED (best control above the real score); key_evidence and the verification step now say so. No scan was fetched for the write-up, so the transcription was not re-checked on the image here.",
       "result": "worked"
     }
   ],
@@ -121,7 +128,7 @@
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
     "method_basis": "19-letter monoalphabetic substitution key recovered strictly from the 105-char Training slice (G01-G21) and validated on the unseen 34-char Holdout slice (G22-G28; x->b attested once in gobierno).",
-    "key_evidence": "docs/_validate.py pass (139 tokens, 20 types, 6.95 tokens/type, reading -1.991, random-key z=7.0, shuffled-refit z=15.8; --control underdetermined), unseen 34-char Holdout es-modern o5_ns 9,999-control test (z=+5.36, 0/9,999, p=0.0001), and tools/holdout/measure.py v2 (lex=0.5152, z=+4.02, p=0.0011, tools/holdout/check.py valid).",
+    "key_evidence": "docs/_validate.py pass (139 tokens, 20 types, 6.95 tokens/type, reading -1.991, random-key z=7.0, shuffled-refit z=15.8; --control underdetermined), unseen 34-char Holdout es-modern o5_ns 9,999-control test (z=+5.36, 0/9,999, p=0.0001), and tools/holdout/measure.py v2 (lex=0.5152 against control mean 0.1012, z=+4.02, p=0.0011, but the best of 9,999 controls scored 0.5455, above the real score: official verdict NOT VALIDATED, the 34-character holdout is too short for the lexical metric; tools/holdout/check.py valid). The key rests on the complete Spanish sentence it gives, the supplementary test and docs/_validate.py.",
     "contribution": [
       "transcription",
       "key recovered"
