@@ -350,3 +350,28 @@ the six occurrences, search for the double-prime
 character `″` in the sign labels of `ciphertext.tsv`.
 [BnF, six-line detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/4743,864,2865,723/max/0/default.jpg)
 · [Earlier alignment](../../research/dudout_2026-11-17_chasteauneuf2842/ALIGNMENT.md)
+
+## The boundary after n’estre
+
+Positions 1.21–26 give `nestre`. The next two
+signs are a large loop enclosing a smaller return
+and a crossed diagonal. The diagonal repeats the
+form at 1.25, where it gives **r**, and at 2.13 in
+*entrera*. Position 1.29 has the 6-like outline
+of the familiar *que* sign.
+
+The slip has *n’estre poinct, et que jamais*. With
+*n’estre* and *que* anchored, only positions 27–28
+remain between them. Thus the letter values
+cannot spell out *poinct et*. At least one sign
+would need a syllable or word value, or the slip
+and cipher differ here. In particular, transferring
+ordinary **r** to position 28 gives no direct
+support for *et*. Keep both words from the slip
+and the two cipher assignments open.
+
+Compare (990, 4)–(1420, 84) on the 1432 × 361
+detail. The repeated diagonal at 2.13 is around
+x550 on the same image.
+[BnF, six-line detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/4743,864,2865,723/max/0/default.jpg)
+· [Slip transcription](slip_fr.txt)
