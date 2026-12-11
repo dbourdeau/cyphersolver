@@ -990,3 +990,19 @@ are distinct. The shapes on the first word support keeping
 both 24s in the transcription and retaining *pueblos* only
 as the proposed reading.
 [Verso plate](https://journals.openedition.org/caravelle/docannexe/image/672/img-2.png)
+
+### A second holding of the Rich microfilm
+
+The Arquivo Edgard Leuenroth at Unicamp lists the Obadiah Rich
+collection as a set of 33 reels of 35 mm microfilm. The matching
+Gale author index puts Castillo's undated memorial on reel 15,
+Rich 34, ff. 126r–131r, Muñoz no. 718. The opening leaf is the
+target for a comparison with the printed 530-peso entry.
+Unicamp's collection description establishes a second holding
+of the microfilm set alongside NYPL. The catalogue gives no
+image of this leaf, and the numeral on the film remains
+unverified. Both holdings are routes to the Rich witness.
+
+[Unicamp collection description](https://ael.ifch.unicamp.br/node/93)
+· [Gale author index, PDF p. 27](https://assets.cengage.com/gale/psm/3011000A.pdf#page=27)
+· [NYPL microfilm holding, ZL-287](https://archives.nypl.org/mss/2570)
