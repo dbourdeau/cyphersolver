@@ -1596,3 +1596,33 @@ The December dispatch is evidence of his plan and
 the order of events, with no fixed day of departure
 to count back from Castillo's *dos meses*.
 [December report, pp. 20 and 22](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2030.pdf#page=20) · [February report, pp. 1–3](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2031.pdf#page=1)
+
+### Replaying the wider candidate comparisons
+
+Run `python targets/castillo1527/candidate_check.py` from the repository
+root. The script uses one trial spelling per number and the reviewed sign
+groups. It rebuilds the sign values from the opposite face, then drops
+each distinct normalized training word type in turn. These are
+sensitivity checks on the working transcription.
+
+- At 205–231, among amounts from 500 to 599, **520 pesos** is the only
+  exact fit, including in every omission. The wider comparison uses 37
+  accepted verso word occurrences after excluding the price's word types.
+  Those occurrences represent **30 distinct word types**. The 530 pesos
+  in the printed memorial still differs from the figure in the cipher.
+  [Printed memorial](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2068.pdf#page=1)
+- At 186–201, among capacities from 1 to 99 with *toneladas* or *toneles*,
+  **fifteen toneladas** leads by one edit. It remains the sole closest
+  reading in 31 omissions. Omitting *que* makes fifteen and twenty tie.
+  The unit appears in every best fit, while the numeral remains conjectural.
+- Searching the complete folio for the six ordered pairs of Salcedo's
+  three town names gives just one exact match, **León e Granada** at
+  487–498. This remains the only exact match in all 43 omissions.
+  The recto-only mask leaves the *e* within *León* and the initial *g*
+  of *Granada* open. [Salcedo's list](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo01.pdf#page=189)
+
+The verso-only landing date check admits both 5 March and 5 May. The
+treasury certificate places Castillo and Ibarra in Trujillo on 20 March
+1527 taking up their offices, ruling out May for this arrival. The
+exact day still depends on the manuscript. [Treasury certificate,
+ff. 129–129v](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=199)
