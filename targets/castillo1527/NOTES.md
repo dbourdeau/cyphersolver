@@ -4033,3 +4033,53 @@ for face in ("179r", "179v"):
                ("alegamos", "llegamos", "legamos", "allegamos", "arribamos", "aportamos")])
     print(signs[39], evidence[signs[39]])
 ~~~
+
+### The native tall sign and the paired g conjecture
+
+On the upright native recto, crop x345–379,
+y610–652 for r.3.1. On the verso, crop x471–505,
+y385–428 for v.4.6. Both show the same arrangement:
+a closed upper eye, a downstroke trending right
+and a small lower eye. The lower eye on the
+recto is nearly ink-filled. At r.5.13
+(x751–791, y695–736 on the recto) the upper
+stroke bends into a much broader lower bowl.
+The native bitmaps support separating that
+**c** form in *causa* from the two taller signs.
+[Mena García, printed pp. 251–252, PDF pp. 33–34](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
+
+Withhold the opening and the first town report.
+The remaining recto gives `ale?amos` and
+`nieara?ua` at 37–44 and 417–425, respectively.
+The remaining verso gives `a?e?am?s` and
+`niea?a?u?`. Both faces require an editorial
+change at the first proposed **c** of *Nicaragua*,
+regardless of the value of its later tall sign.
+Using **g** at both tall signs gives *alegamos*
+and `niearagua` from the combined evidence.
+Using **c** gives `alecamos` and `niearacua`.
+The **g** is attested in both the arrival verb
+and the province name in Castillo's 26 May
+parallel. That supports the paired contextual
+value without establishing either cipher word
+letter for letter.
+[Castillo, 26 May, PDF p. 1](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2047.pdf#page=1)
+
+Replay from the target directory.
+
+~~~python
+from capacity_check import pattern_at, sign_evidence
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+outside = [w for w in rows("word_alignment.tsv") if int(w["first"]) > 44
+           and (int(w["last"]) < 417 or int(w["first"]) > 498)]
+assert [i for i, g in enumerate(signs, 1) if g == signs[39]] == [40, 423]
+for face in ("179r", "179v", ""):
+    source = [w for w in outside if w["from"].startswith(face) and w["to"].startswith(face)]
+    evidence = sign_evidence(signs, source)
+    for start, end, position in ((37, 44, 40), (417, 425, 423)):
+        mask, _ = pattern_at(signs, evidence, start, end)
+        i = position - start
+        print(face, mask, [mask[:i] + v + mask[i+1:] for v in "gc"])
+~~~
