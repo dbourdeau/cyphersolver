@@ -37,3 +37,5 @@
 - 12 December 2026. Found a matching dot above the a minim in the unambiguous la pronteza on L05, with the same neighboring l and p as the disputed group on L07. This weakens the argument for reading the dot as evidence of i in li Paesi Bassi. Kept the written l1 and left the construction open.
 
 - 12 December 2026. Compared the filled vowel mark of modi in 24876 with the adjacent 7 signs of vuoglia and considerare. Recorded native crop coordinates and verified the outputs under the fixed key. Kept the numeral conjectural.
+
+- 12 December 2026. Compared the terminal 7-u sequence after havremo with the same sequence inside inporta on L05. The frozen key removes u in both places. The clear continuation at the margin remains uncertain.
