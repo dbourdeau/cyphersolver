@@ -9201,3 +9201,29 @@ for face in ("179r", "179v"):
     for delta in (-1, 0, 1):
         print(face, delta, sorted((v, d, m) for (n, d, m), v in best.items() if n == delta)[:10])
 ~~~
+
+### The visible sign required by the May alternative
+
+Under the preceding joint date holdout the recto mask is
+`?n?in?ode?ar?o` and the verso mask is `?n?inc?d??a??o`.
+Test each single-position skip against *en cinco de
+mayo*. The recto admits only position 71, while the
+verso admits 70, 71, 72 and 73. The sole shared skip is
+therefore **71**, sign `63` at r.4.13. This is the sign
+before the dark crossing at 72.
+
+The native recto shows a discrete figure, with a hooked
+left part and two bends on the right, bounded by dots
+before the next crossing. Crop (340, 641)–(1000, 705)
+on the upright native plate for the row. Position 71
+falls around x765–798 in that crop's native coordinate
+system measured from the page's left edge. The same
+family gives **r** in *harto*, *Truxillo* and the later
+*Honduras*. The figure supplies positive evidence for
+keeping the sign in the date as written.
+
+To reproduce the shared skip, take the masks above and
+print `[60 + i for i in range(len(mask)) if
+distance(mask[:i] + mask[i + 1:], normalize("encincodemayo")) == 0]`
+for each face.
+[Mena García, printed p. 251, PDF p. 33](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
