@@ -442,6 +442,15 @@
    ],
    "what": "Issue #1650, round 34: catalogue 2188 (Camillo Capilupi, Bolduch, 11 Dec 1545, Estense cc. 44-47), decoded by Jason Alan Merchant with KEY-1555.json unchanged (gist jasonm-ai/9d8c7b0, rev 27e50bd; Gemini transcription, Claude Opus 5.5 decode). Re-run here with the frozen measure_1555.py and lexicon (hashes checked) on his Pass-1 digits: 46r+46v M 0.821 (controls max 0.152) PASS; 44r-44v M 0.764; all M 0.778. 44r-44v were in the key's build set, so only 46r-46v are held out (49 words). Strict count, with the post-decode Pass-2 corrections as holes: 191 of 211 cipher words sure (90.5%); 46r-46v 45 of 49. Read in part. Digits not checked on the image (Estense host refused by this session's proxy).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Issue #1650, round 36: blind second digit transcription of catalogue 2188 cc. 44r-46v by Jason Alan Merchant with Claude Opus 5.5 (gist jasonm-ai/f581cd8, rev a86433c; copied to merchant_2188/blind2/), self-reported as made before Pass 1/2, the decode or KEY-1555 were opened. Recomputed here: 1,393 blind digits; line-by-line difflib agreement 1382/1394 with Pass 1 and 1378/1394 with Pass 2; held-out 46r 199/199, 46v 148/149 (46v_01, doubtful in both). Frozen measure_1555.py on the blind 46r+46v: M 0.808 (controls max 0.152) PASS; all 44r-46v M 0.768. His non-blind second look (not checked here; Estense host refused): 3 blind slips, 4 Pass-2 errors (three of them post-decode changes), 8 unsettled. Strict count unchanged, 191 of 211 sure (90.5%).",
+   "result": "partial"
   }
  ],
  "outcome": {
