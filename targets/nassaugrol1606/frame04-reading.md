@@ -229,7 +229,17 @@ gantze*. Two groups in frame 4, x=1575–1710, y=980–1007, then fit
 give p and the second has two consecutive ∩ shapes that can
 give n and d. The nearby end of *gelegentheit* offers a comparison
 for the top-left corners proposed as t. Several points remain
-unresolved. The phrase would mean “but also the whole countryside”.
+unresolved. The image shows a wider gap after the sixth
+cell than between the cells of either group. In frame 4
+(x=1565–1725, y=972–1010), the two mid-word corners
+of *platte* are adjacent and have similarly heavy tops.
+The final corner of *landt* has a dark projection
+below its top bar. None of the three shows two
+separable points. The corresponding part of frame 3
+(x=1560–1725, y=955–990) is covered by the loose
+sheet. Both words fit their recorded sign classes
+and remain provisional. The phrase would mean
+“but also the whole countryside”.
 The following groups remain open, so the passage does not yet
 establish what was happening there.
 
