@@ -693,3 +693,14 @@ x=1453–1531, y=1445–1460. The last four cells fit
 That ending is consistent with an infinitive governed
 by *können*. The novel run does not yet give a
 secure verb, so what could not be done remains open.
+
+The following line has a ten-cell group at frame 4
+x=1530–1630, y=1465–1492. Its outlines fit
+*kranckheit*, modern *Krankheit* (“illness”).
+The sequence in the middle has an arch, a lower-left
+corner, and a top-left corner, consistent with n-c-k.
+The last four cells fit *heit*. The k and r points
+are faint. Clear *und mit* appears earlier on the
+line. The intervening writing and the rest of the
+clause remain open, so the person affected is
+uncertain.
