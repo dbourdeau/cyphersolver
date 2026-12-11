@@ -182,3 +182,26 @@ In the 1432 × 361 detail crop (497, 17)–(567, 69),
 and (1270, 225)–(1335, 270) in the order above.
 [BnF detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/4743,864,2865,723/max/0/default.jpg)
 · [Earlier alignment](../../research/dudout_2026-11-17_chasteauneuf2842/ALIGNMENT.md)
+
+### Looking for the three-upright grid on the preceding leaf
+
+The opening of the foot block on view 40 has a
+grid-like mark among the three signs before *les*.
+It has one long upright and two horizontal strokes.
+The form before *les maintenir* on view 41 has three
+uprights and a single long crossbar. They differ
+in both stroke counts and orientation.
+
+Two forms with three short slants also appear in
+the foot block, in *tiennent* and *entendre*. Each
+has three detached strokes with no crossbar. Both
+align with **t** under the published alphabet.
+The three-line block provides no second clear
+example of the crossed three-upright form. This
+leaves *pour* supported by its one context.
+
+On the foot detail as served at 1384 × 286, compare
+(145, 42)–(185, 86) in line 1, (222, 107)–(263, 143)
+in line 2 and (895, 182)–(929, 220) in line 3.
+[BnF, view 40 foot block](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f40/1314,4912,2769,573/max/0/default.jpg)
+· [Earlier alignment](../../research/dudout_2026-11-17_chasteauneuf2842/ALIGNMENT.md)
