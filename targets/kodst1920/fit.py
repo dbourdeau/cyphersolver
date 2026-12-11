@@ -81,7 +81,7 @@ def main():
     for doc, k in K.items():
         ind, gs = body(doc)
         lp, c = full_lp, full_c
-        if doc in ('6655', '7020', '7169', '6559'):
+        if doc in ('6655', '7020', '7169', '6559', '7168'):
             # Remove a member's recorded counts for the retrospective refit. The
             # old frame omitted damaged groups and the joined pair on the Lida copy.
             c = full_c.copy()

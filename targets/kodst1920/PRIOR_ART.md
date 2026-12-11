@@ -94,3 +94,21 @@ in whole or in part. Neither publication inspected here shows a numerical decryp
 * **Repository and deposits, 11 December 2026.** Cyphersolver PR numbers searched as text, 6559 and 7169.
   Issue terms 38106a and 7401/III. GitHub code and Zenodo searches paired 38106a with Helsinki and 7401/III
   with Lida. No earlier unit alignment appeared. The wider searches and limits above still apply.
+
+## 7168, 6850, 6843 and the Vienna sheet of 6732 (searches of 11 December 2026)
+
+The catalogue lists all four sheets as open ("No exact reading was located in the sources checked"). Its vetting
+fields record DECODE, Tomokiyo, Lasry, the editions and the literature as checked with no match.
+
+* **Cyphersolver PRs and issues (all states).** Searched for 29198, "7168", 12480, "6850", 11970, "6843",
+  "279/II", "6732", Fleissner, Sewastopol and "Kod St": the only hits were #1926 (this target), #761 (dudout_dorffler1773)
+  and #442 (mccarty1911), both unrelated.
+* **GitHub code.** "12480/II" and "11970/II" occur only in the catalogue's own solve pages and the sweep candidates of
+  8 December 2026, plus an unrelated record; "29198" Bukareszt 1920 and Fleissner "Handbuch der Kryptographie" 1920 szyfr
+  returned nothing.
+* **Zenodo.** The exact phrases "29198/II", "12480/II", "11970/II" and "Kod St I": no records.
+* **The draft of 279/II.** 630/1 PDF p. 79 (folio 78), items 3 and 4, was read on the scan for the Vienna and Washington
+  orders. It is an unpublished draft, not a decipherment.
+
+No earlier reading of these four sheets was found. `prior_solution.exists` stays "unknown" because neither the 1920
+volume of the PISM series nor every Polish-Romanian or Polish-Yugoslav documentary edition was searched in full text.
