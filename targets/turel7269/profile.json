@@ -166,11 +166,11 @@
         "translation": "translation_en.md",
         "reading_review": {
           "grade": "B",
-          "by": "OpenAI Codex (edition review)",
+          "by": "PR review of #1871 (AI agent, for the maintainers); not a person",
           "reader_kind": "model",
-          "independent": false,
+          "independent": true,
           "date": "2026-12-11",
-          "note": "Checked the French and English against the literal. The sign before Rien and the place-name sign remain doubtful. Claude independently checked the signs and French."
+          "note": "Compared transcription.tsv with the card on Cartafana Canard 36 p. 13 (embedded image, 702x454) line by line: the signs agree; the place sign reads as the r-sign, so Orelle is likely. verify.py reruns (66/68, 43/45); reserve_search.py rerun on Gutenberg 17489/17493 gives the same single optimum, snitupecar, in 200 of 200 starts. The French makes sentences throughout (lm.best_language: fr-modern). Open: the capital before Rien. Earlier review: OpenAI Codex (edition review), the submitter's own tool, grade B."
         },
         "cipher_words": 68,
         "holes": 2,
