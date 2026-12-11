@@ -15,6 +15,8 @@ ATLAS = ROOT / 'docs' / 'atlas.json'
 
 # places added with the 25 Oct 2026 backfill (lat, lon); names are what the atlas shows
 NEW_PLACES = {
+    'Anklam': [53.856, 13.689],  # tocht1676: Van der Tocht at the headquarters near Anklam to Fagel, 21/31 Aug 1676
+    'Bourg-sur-Gironde': [45.041, -0.559],  # colbert1650: relation dated Bourg, 12 Sept 1650
     'Mobile, Alabama': [30.695, -88.040], 'Tuscumbia, Alabama': [34.731, -87.703],  # maury1864: Maury at Mobile to Beauregard at Tuscumbia, 13 Nov 1864 (both places are on the telegram form)
     'Sanaa': [15.369, 44.191],  # hpbk1896: Yildiz Palace telegrams to the Yemen vilayet (seat at Sanaa)
     'Carillon': [43.842, -73.388],  # montcalm1758c: Montcalm at the camp of Fort Carillon (Ticonderoga), 1 Sep 1758

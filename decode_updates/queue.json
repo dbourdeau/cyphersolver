@@ -1,6 +1,37 @@
 {
  "_about": "Queue of pending DECODE edits. Add entries via the /writeup skill; build with decode_updates/build.py; set sent:true once edited on DECODE.",
  "targets": {
+  "cobe1644": {
+   "writeup": null,
+   "cite": "Craig Vander Galien, 'A ciphered memorandum on a mustering place, Hesse-Darmstadt 1644: transcription, key and partial reading', v1.0.0 (GitHub CraigVG/cobe-1644-pronota-cipher; Zenodo DOI given as 10.5281/zenodo.25074616), CC BY 4.0; filed and checked here 11 Dec 2026 (targets/cobe1644/NOTES.md, issue #1792).",
+   "records": {},
+   "new_records": [
+    {
+     "shelfmark": "Darmstadt, Hessisches Staatsarchiv (HStAD), D 4 Nr. 115/5, images 12 (right leaf) and 13 (both leaves) (Arcinsys archivalDescriptionId 2973724; https://digitalisate-he.arcinsys.de/hstad/d_4/115--5/hstad_d_4_nr_115--5_012.jpg and _013.jpg)",
+     "what": "Unsigned 'Pronota' (memorandum) of 1644 for the envoy of Landgrave Johann of Hesse-Braubach, in the file on Rat Johann Christoph Cobe's mission to Friedrich, archbishop-elect of Bremen and bishop of Verden (not Friedrich III of Holstein-Gottorp, as the archive title has it: credential of 26 June 1644, image 11). German, 63 lines, 1,715 signs of 55 classes (figures, letter shapes, drawn marks; homophones, 19 null signs, dotted variants) and 73 code slots of 19 types (numbers 43-105 and capitals), with a few clear words. Johann asks his brother Georg II of Hesse-Darmstadt for a mustering place; Georg's conditions on France, the King of Denmark and the Hessian opposing party. Letter key recovered ciphertext-only by Craig Vander Galien (Dec 2026); 223 of 231 words in letter signs read, codes unread. The same alphabet as the glossed letters of D 4 113/9 fol. 2 and 5. No DECODE record found. Suggested as a new record, proposed status Partially decrypted.",
+     "transcription": [
+      "targets/cobe1644/transcription.txt"
+     ],
+     "reading": "targets/cobe1644/reading_de.md",
+     "key": {
+      "file": "targets/cobe1644/key.tsv",
+      "lang": "de",
+      "how": "recovered from the cipher by simulated annealing with a German letter model (contributor), checked against the 1643 interlinear decipherment of D 4 113/9"
+     },
+     "hold": "contributed transcription, held until the contributor agrees to DECODE use",
+     "sent": false
+    },
+    {
+     "shelfmark": "Darmstadt, Hessisches Staatsarchiv (HStAD), D 4 Nr. 113/9, fol. 2 and fol. 5 (images 2 and 3; https://digitalisate-he.arcinsys.de/hstad/d_4/113--9/hstad_d_4_nr_113--9_002.jpg and _003.jpg)",
+     "what": "Two letters of November 1643 in the file of Johann of Hesse-Braubach (1642-43), with ciphered words in the alphabet of D 4 115/5 and a contemporary interlinear decipherment; a note on fol. 5 names the alphabet, as read by the contributor, 'obristl. Willichs Alphabeth'. 250 signs aligned with the glosses by Craig Vander Galien (gloss_113_9.tsv). Already noted in the project's catalogue 568. Suggested as a new record, proposed status Decrypted (contemporary), linked to D 4 115/5.",
+     "transcription": [
+      "targets/cobe1644/gloss_113_9.tsv"
+     ],
+     "hold": "contributed transcription, held until the contributor agrees to DECODE use",
+     "sent": false
+    }
+   ]
+  },
   "morosini1588": {
    "writeup": "https://cyphersolver.com/morosini1588.html",
    "key": {
@@ -17250,6 +17281,12 @@
      "sent": false
     }
    }
+  },
+  "tocht1676": {
+   "skip": "Not on DECODE: the catalogue vetting of entry 4424 (6 Dec 2026) and the contributor's search found no DECODE record for Van der Tocht, Fagel or NL-HaNA 3.01.18 inv. 270; nothing to correct there. The letter, its gloss of the time and the reading are in targets/tocht1676/ if a record is ever made."
+  },
+  "colbert1650": {
+   "skip": "Not on DECODE: the search of the full DECODE record list on 24 Oct 2026 found no Clairambault 460 record (clair460* NOTES), and neither relation (pp. 95-101, 133-141) has one; nothing to correct there. Transcriptions, key and readings are in targets/colbert1650/cvg/ if a record is ever made."
   }
  },
  "rauchhaupt1580": {

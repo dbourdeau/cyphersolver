@@ -6748,6 +6748,22 @@
    "by": "David Oranchak, with Claude Opus 5.5",
    "year": 1737,
    "note": "Recovered from the pencil letters of a later reader over five lines of the letter of 15 Jan 1737 (Nationaal Archief 1.02.20 inv. 33, scan 114), cribs in the clear words and a homophonic solver (issue #1723); 91 numbers, 61 of 62 in rows 1-27, 28-54, 82-108 and 109-135 fit their column."
+  },
+  {
+   "id": "k-tocht1676",
+   "label": "Van der Tocht's cipher to Fagel, 1676: numbers for letters, three-digit word codes (vandergalien/key.json)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien, with AI agents",
+   "year": 1676,
+   "note": "Aligned on the interlinear gloss of Van der Tocht's sibling letter of August 1676 (NL-HaNA 3.01.18 inv. 270, scan 0087: 130 values), with six values from the gloss over the cipher of scan 0108 (17 x, 87 p, 0 i, 31 u, 417 souden, 419 syne). Alone it reads 20 of the 26 words of the 21/31 August letter; the gloss of the time gives the rest."
+  },
+  {
+   "id": "k-tomokiyo-letellier-colbert1650",
+   "label": "Le Tellier-Colbert Cipher 1, 1650 (Tomokiyo's table)",
+   "kind": "scholar's key",
+   "by": "Satoshi Tomokiyo",
+   "year": 1650,
+   "note": "Rebuilt by Tomokiyo from Colbert to Le Tellier, Amboise, 2 November 1650 (BnF fr. 6885 ff. 6-11), deciphered between the lines; he notes the same cipher in Colbert's letter from Bourg of 17 September 1650 (fr. 6884 f. 109). Cryptiana louisxiv_LeTellier1.png."
   }
  ],
  "links": [
@@ -11124,6 +11140,18 @@
    "target": "hamel1737",
    "how": "rebuilt from",
    "note": "369 of 369 valued groups replayed; 76 of 77 cipher words read, one lost in a hole"
+  },
+  {
+   "key": "k-tocht1676",
+   "target": "tocht1676",
+   "how": "rebuilt from",
+   "note": "aligned on the glossed sibling 0087 and completed from the gloss over the passage; the reading itself is the gloss of the time"
+  },
+  {
+   "key": "k-tomokiyo-letellier-colbert1650",
+   "target": "colbert1650",
+   "how": "adapted",
+   "note": "applied by Craig Vander Galien and checked against the November 1650 decipherment; six September sign shapes not on the table valued from repeated words in the two relations (h o, gs n, sx s, oo q, L r, ph n); 96 = re is not counted (the November glosses give ra)"
   }
  ],
  "sources": [
@@ -13032,6 +13060,14 @@
   {
    "source": "s-cyphersolver",
    "key": "k-hopken-3digit1739"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-tocht1676"
+  },
+  {
+   "source": "s-tomokiyo",
+   "key": "k-tomokiyo-letellier-colbert1650"
   }
  ],
  "unlinked": {
