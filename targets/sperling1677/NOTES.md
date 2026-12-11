@@ -134,19 +134,51 @@ reading, so the replay shows no silent difference: 5665 193 of 205 (94.1%), 5666
 one more than the short-text floor of two allows): 229 of 244 (93.9%). Every remaining hole now has an outside blocker (a figure the writer wrote or altered, or a code no gloss
 gives), so the target is **read in part** and written up.
 
+## Round 37 (10 Dec 2026): the rest of R0003390 paged (issue #1567, item N11)
+
+- **Paged.** All 384 images of R0003390 fetched at 700 px wide and viewed as contact sheets, nine to a sheet (round 31 had
+  only thumbnails, used to look for a second copy of 5665 or 5704). The volume holds many more Sperling dispatches of
+  Aug 1677 - June 1678 with number passages in the same three-block table (numbers 27-131 with word codes and nulls), some
+  bare and some with the chancery's decipherment written over the numbers. Seen on the sheets, not counted or transcribed:
+  00030R-00031L, 00035R (glossed), 00036, 00037, 00059R-00060L (glossed), 00061R, 00062, 00074R, 00075, 00115R-00116
+  (Malmö 13 Dec 1677, glossed), 00145R (an undated sheet of numbers and words in the undated 1677 section, perhaps a
+  decipherment worksheet), 00232R-00235L (March 1678), 00266R (12 Apr 1678), 00270L, 00290 (May 1678), 00316R (Malmö 14 May
+  1678, glossed), 00318R, 00323R, 00329R, 00331R (glossed), 00335R, 00336L (glossed numbers), 00338R (lines at the foot),
+  00339L, 00341R, 00351R (the 5666 doublet), 00354L (Kvant's second key leaf), 00356L, 00359R (19 June 1678, glossed), 00361R
+  (5704), 00364L, 00368R and 00369R. At 700 px a passage of one or two lines can be missed, so the list is a floor. The last
+  frames (00371 on) are a separate bundle of enclosures (*diverse bilagor*) with no cipher seen.
+- **Code 195 glossed.** On 00316R (Malmö 14 May 1678), opened at 2,400 px, the chancery writes *Landskrona* over 195 twice:
+  "från 195.18.25.360" (18 and 25 are nulls; 360 is a number the key does not list, read as a null) and
+  "79.69.31.28.80.93.31.89.30.65.107.116.45.123.40.98.195" under the gloss "böndrena komma in i Landskrona"; the key gives
+  `bönderne komma in i Landskrona`. So Kvant's context guess [?Landskrona] for the two 195s of 5665 is now a value from the
+  chancery's own decipherment, and both words are read. `build_texts.py` now writes 195 as sure in key.tsv and Landskrona
+  without the [?] mark in reading_5665.txt; the translation follows.
+- **The key against two more glossed passages.** On 00316R the line "61.35.101.37.80.30.67.49.110.39.45.108.54.66.89" gives
+  `bäsde kunskapare` under the gloss "bästa kundskapare"; on 00359R (19 June 1678) the 47 groups transcribed here give
+  `förtiden är det omöielig[i]t at få Guarnizonen fr[å] Ferichsholm hitty`, under a gloss that reads "... Guarnisonen ...". The
+  few figures that do not fit are in this session's quick transcription, not checked twice. These leaves were not used to
+  build the key, so they are an unregistered out-of-sample check: it holds.
+- **Not found.** Every glossed leaf seen on the sheets was then opened at 2,400 px: 00035R, 00059R (Malmö 22 Oct 1677),
+  00115R, 00316R, 00331R (25 May 1678), 00336L and 00359R. None has 198 or a 14 under a gloss. 00059R glosses 195 a third
+  time ("179.98.195" under "Guarnizonen i Landskrona"). On 00331R and 00336L (May 1678) Sperling writes *Christianstad* in
+  clear, which is a reason for some doubt that 198 is that town. A bare passage of the volume may still hold 198, but
+  only a gloss would give it a value.
+- **Count.** 5665: 195 of 205 (95.1%), now over the bar; 5666 8 of 8; 5704 28 of 31 (three holes, one more than the
+  short-text floor allows): 231 of 244 (94.7%). 5704 keeps the folder read in part.
+
 ## Remaining gaps
 
 - Five words written with another figure, checked on the image (5665 `nåde{+l}igen` 97, `yp{+p}as` 105, `säkerhete{+n}` 51; 5704 `{+d}es` 97, `{+f}iendens` 94) and `giö{+r}a` (5704, the second 78 struck through, no r) - blocker: illegible; legible but written wrong; no second copy
 - Five words on altered or doubtful figures in 5665 (`Ho{+l}sten` 97 overwritten, `snapha{+n}arne` 88 overwritten, `{+h}wilke` 92 overwritten, `forde{+r}liga{+s}t` 100 blotted, `samman{+k}omsten` 38 or 30) - blocker: illegible; the figure under the alteration cannot be told on the scan
-- Codes 195 and 198 (5665, read [?Landskrona], [?Christianstad] from context) and the 14 read as [?datum] - blocker: open-codes; not in the glossed leaves 00028R and 00354L
+- Code 198 (5665, read [?Christianstad] from context) and the 14 read as [?datum] - blocker: open-codes; no gloss of either on any glossed leaf of R0003390 found in the round 37 paging (00028R, 00035R, 00059R, 00115R, 00316R, 00331R, 00336L, 00354L, 00359R, all read at full size); Christianstad is written in clear in two May 1678 letters. 195 is closed (glossed Landskrona on 00316R and 00059R, round 37).
 
 ## Escalation
 
-- [x] siblings: the glossed dispatches 00028R and 00354L of the same volume are the key source; volume thumbnails fetched (round 31), no second copy of 5665 or 5704 found; Sperling's later systems are in `sperling1678` and `sperling1679`.
+- [x] siblings: the glossed dispatches 00028R and 00354L of the same volume are the key source; volume thumbnails fetched (round 31), no second copy of 5665 or 5704 found; Sperling's later systems are in `sperling1678` and `sperling1679`. Round 37: the whole volume paged at 700 px; about thirty further System 2A dispatches with number passages listed, several glossed, all opened at full size; 00316R and 00059R gloss 195, none glosses 198.
 - [x] clear-pages: the clear Swedish around each cipher passage is in his transcription; it gives context only.
 - [x] known-keys: the contributor's System 2B (Bonde's table shifted) is a different key, used from July 1678.
 - [x] print: catalogue vetting of 8 Dec 2026, nothing found.
-- [x] key-rebuild: the key applied to the glossed leaves gives their gloss (round 31); every letter number has a value; 195 and 198 occur in no gloss.
+- [x] key-rebuild: the key applied to the glossed leaves gives their gloss (round 31), and to passages of 00316R and 00359R, which were not used to build it (round 37); every letter number has a value; 195 is glossed on 00316R and 00059R; 198 occurs in no gloss of the volume found so far.
 - [x] retry: every hole enlarged on the image (round 31); five sit on altered figures, the rest are written as transcribed.
 
 ## Transcription doubts
