@@ -1,0 +1,5 @@
+# Catalogue 5777 · Álvaro Obregón → Venustiano Carranza · 1916-05-10
+
+I have the honor to inform you that Francisco [S.] Elías arrived this afternoon from New York. He says that from the reports he had received and the impression [gathered] along the way, he expected to find that war had already broken out, given the [excitement] he observed in all the places he [passed through]. The American press has been [publishing] extras full of alarm, announcing an outbreak of hostilities. Naturally, feelings have run high. The same is happening [on] this border, according to my reports from [damaged place names], El Paso and elsewhere.
+
+From what [General] Scott said this morning in conversation with Licenciado Amador, it appears that Scott will hold only the conference […] and that, whatever the outcome, he will leave the border, considering his mission [finished]. In my view, great as the [excitement] in the United States is at present, it will grow considerably, reaching overwhelming proportions if the […] are suspended without a definitive result. I greet you respectfully.
