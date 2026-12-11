@@ -17,7 +17,8 @@ record opens in the built-in browser, not curl). Images: IIIF manifest
 
 ## The cipher
 - `mfnpflrfp` (9 letters; `heading_cipher.txt`) has no a, i or u and only f, p, l where e, o, i would stand. A vowel
-  shift fits: each vowel written as the next letter, a>b, e>f, i>l (j and k skipped), o>p, u>x.
+  shift is proposed, not established: each vowel written as the next letter, a>b, e>f, i>l (j and k skipped), o>p, u>x;
+  i>k is the other proposed key, and both were tested in December (below).
 - Undone, the word reads ?-e-n-o-e-i-?-e-o with the seventh glyph r or x (x = u). No Latin or Italian name or word
   results from either reading. The first glyph is a ligature (OPAC: "m") and minim letters (m, n, u, i) are
   ambiguous in this hand, so the transcription of the ciphertext itself is not secure.
@@ -37,7 +38,7 @@ OPAC lists no decipherment. Web searches on the incipit and on lines of the poem
 - [n/a] clear-pages: the poem itself is the clear text
 - [x] known-keys: vowel shift read off the heading; full Caesar +1 tried and rejected
 - [x] print: OPAC and web searches on the incipit and lines of the poem, nothing; two more searches on the incipit found nothing, all 25 Caesar shifts of the word give no word, and the Mirabile search page loaded as an empty shell (not searched); Walther not consulted
-- [n/a] key-rebuild: this earlier pass assumed the five-vowel key; the December check below treats both the key and the glyphs as uncertain
+- [x] key-rebuild: the December check (PR #1786) tried both proposed keys (i>k, i>l) and three readings of the seventh glyph, 256 strings, no word match; the earlier pass had assumed the five-vowel key
 - [n/a] retry: nothing to retry with a longer text
 
 ## Lead found at the end, not followed up
