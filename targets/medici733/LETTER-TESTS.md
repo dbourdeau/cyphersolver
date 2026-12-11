@@ -997,3 +997,27 @@ for omitted in [(), *combinations(nulls, 2), tuple(nulls)]:
 letters = [row["value"] for row in rows if row["status"] != "null"]
 print(["".join(forms) for forms, count in Counter(zip(*(letters[i:] for i in range(7)))).items() if count > 1])
 ~~~
+
+### A local gap and one alternate sign
+
+In the unmodified 734 transcription, comparing disjoint windows
+with one mismatched position finds no result at lengths seven
+through nine. Allow one additional internal sign in the longer
+window, and the seven-sign search finds three alignments. Two
+are alternative alignments of the same *omesser* pair. The key
+identifies N at 07.14 as the actual omitted sign and gives AA
+and W the same value. The third alignment has different
+plaintext under the key. The sign search by itself would also
+allow omitting AA in the genuine pair.
+
+For 733 the same comparison gives 22, 11 and 4 alignments at
+lengths seven, eight and nine. The four longest fall in the
+known r1/v5 and r9/v8 correspondences. In the latter, either
+r9.22 or its neighbor r9.23 can be omitted at the same cost.
+The 734 control shows why the alignment alone gives limited
+evidence for choosing which sign is silent.
+
+Run `python gap_repeat_control.py` from this directory.
+Lengths count the signs retained after the single omission.
+Unknown signs are excluded from both windows, and windows
+on the same section cannot share manuscript positions.
