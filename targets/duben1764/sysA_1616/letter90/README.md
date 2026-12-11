@@ -175,3 +175,12 @@ Use x=3500–6490. For lines 5, 6, 8, 9 and 10 the y-ranges are 1480–1650, 165
 - **91R06 g12 is 423** (*me*). Its final digit looks open, like the 3 in 203 later on the same line.
 - **91R09 g10–11 are 281 373** (*fo is* in both keys). The middle of 281 has a rounded double stroke comparable to 8 in the opening 218. The last digit of 373 opens on the left. The preceding groups between the numeral and *fois* still need explanation.
 - **91R10 g14 is 453** (*ni*). Its last figure opens on the left and resembles the final 3 of 243 at the start of this line. At **g16, 521** begins with the short upper hook typical of 5. Kvant's key reads the resulting sequence `351 448 17 117 453 452 521 138 552` as `jenaininepuisavoir`, or *je n'ai ni ne puis avoir*. C02 has no value for 521.
+
+### 91R11–14
+
+Use x=3470–6490 and y=2490–2645, 2660–2810, 2820–2980 and 2990–3140 for lines 11–14.
+
+- **91R11 g10 favors 96.** A heavy stroke overlaps the first figure, but there is room for two digits between the period after 254 and the period before 581. Kvant's key takes 96 as a null, giving *d'elle sa* from `213 254 96 581`. The competing 196 introduces *ch* before *sa*. At **g19 read 130**, with the open middle digit resembling the scribe's 3. The 130 value differs across the two tables (*ar* in C02, *r* in Kvant), so *égard* still needs editorial interpretation.
+- **91R12 g10 is 423** (*me* in both keys). Its final open 3 resembles that ending the earlier 263. Under Kvant's key `505 361 243 423` gives *peine me*, across the boundary in *à peine me regarde-t-elle*.
+- **91R13 g10 is 233** (*dre*). Its final two figures have the same open form. This gives *rendre* from `555 448 233` in Kvant's key. At **g15 read 63**, with an open terminal stroke. It acts as a null in Kvant's key, allowing the next two groups 199 and 583 to yield *chose*.
+- **91R14 g7 is 263** (*est*), with an open last digit resembling the final 3 of 473 later in the same line. Under Kvant's key the next three groups complete *est témoin*.
