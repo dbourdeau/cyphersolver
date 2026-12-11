@@ -2160,3 +2160,39 @@ in the current directory, replay from the target directory:
 sed 's/\bpuebio\b/pueblo/g' corrected.txt > /tmp/castillo-pueblo-verified-corpus.txt
 python opening_and_repeats.py --corpus /tmp/castillo-pueblo-verified-corpus.txt
 ```
+
+### 2026-12-12 — The syntax around the first town noun
+
+With the whole first phrase (426–456) and the second
+*pueblos* (533–539) withheld, the recto supplies
+`aunossuebiosqueestanpo?ladosde`. The remaining verso
+gives `aunossuebios?ueestan?o?lad?sde`. Both masks support
+a plural noun after *unos*, followed by a relative clause.
+The recto gives the frame of *poblados de* even without
+training on the proposed town description.
+
+A mid-century provision in Zorita's collection uses the
+same noun and predicate, *pueblos* that *están poblados
+de cristianos*. This is a later example of the construction.
+Castillo's own July letter uses the shorter *pueblos de
+xpianos*. The syntax favors *pueblos* over the other
+two-edit candidates. The literal `suebios` and the nearby
+ordinary-script abbreviation still require the qualifications
+in the edition.
+[Zorita provision, cited by Fernández Sotelo, printed p. 374](https://ceh.colmich.edu.mx/files/publicaciones/rdiego/pdf/057_X_CongresoInstitutoInternacional_I.pdf#page=29)
+· [Castillo's July letter, PDF p. 2](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2054.pdf#page=2)
+
+Run from this directory:
+
+```python
+from capacity_check import pattern_at, sign_evidence
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+for face in ("179r", "179v"):
+    words = [w for w in rows("word_alignment.tsv")
+             if w["from"].startswith(face) and w["to"].startswith(face)
+             and all(int(w["last"]) < a or int(w["first"]) > b
+                     for a, b in ((426, 456), (533, 539)))]
+    print(face, pattern_at(signs, sign_evidence(signs, words), 426, 455))
+```
