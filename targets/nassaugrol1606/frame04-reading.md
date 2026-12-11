@@ -353,3 +353,17 @@ here. The sixth is another ∩, consistent with final *-ung*.
 This gives provisional *ordnvng bringen megen*, “may bring
 order”. The exact punctuation and how this clause connects
 to the preceding *verrichten* remain open.
+
+## Ernst Casimir at The Hague
+
+After *ordnvng bringen megen* the next clause has clear *und*,
+the square with a rising diagonal for Ernst Casimir, and
+clear *noch eine geraume zeit* (frame 4 x=1576–1777,
+y=862–891). The four-dot place sign for *Hage* follows a
+short preposition. On the next line the *Sachen* sign is
+followed by clear *halben zu* and later *hat*. A cipher
+run at the right margin and another at the next line's
+start separate *Hage* from *Sachen*. This supports “and
+Ernst Casimir [has] for some time yet at The Hague […]
+on account of […] affairs”. The gaps leave his exact
+obligation and the nature of the affairs uncertain.
