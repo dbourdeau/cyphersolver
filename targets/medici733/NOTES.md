@@ -696,3 +696,45 @@ now has **860 of 1,107** assigned signs in 97 families.
 python targets/medici733/inspect_signs.py SCANS /tmp/medici-overbars-new.jpg \
     r13.13 r13.17 r16.21 r13.26 r2.23 r20.26 r4.21
 ~~~
+
+### Exact repeats after seven more sign assignments
+
+Compare the current coordinate stream with the seven positions
+added since `c21e9626e` masked again. Keep the two sides separate
+and split the verso at line 12, as in the context comparison.
+Count only fully classified family sequences with two disjoint
+occurrences. In both streams there are 30 distinct repeated
+triples, 15 quadruples, nine sequences of five, three of six
+and one of seven. There are none of eight. The seven-sign
+match still starts at **r6.21** and **v2.16**. It has different
+classified predecessors and different classified followers at
+the next position where both sides can be read. The new
+assignments therefore improve transcription coverage without
+extending the longest exact match.
+
+~~~python
+from collections import defaultdict
+
+from last_line import transcription
+
+recent = {"r17.1", "v10.8", "v7.14", "r2.26", "v1.23", "r13.26", "r20.26"}
+for masked in (recent, set()):
+    sections = defaultdict(list)
+    for face, line, ref, _, _, family, *_ in transcription():
+        sections[face, face == "v" and int(line) >= 12].append(
+            (ref, "?" if ref in masked else family)
+        )
+    for size in range(3, 9):
+        index = defaultdict(list)
+        for section, rows in sections.items():
+            for start in range(len(rows) - size + 1):
+                refs, families = zip(*rows[start:start + size])
+                if "?" not in families:
+                    index[families].append((section, start, refs[0]))
+        repeated = [
+            [ref for _, _, ref in hits] for hits in index.values()
+            if any(a[0] != b[0] or abs(a[1] - b[1]) >= size
+                   for a in hits for b in hits)
+        ]
+        print(bool(masked), size, len(repeated), repeated if size >= 7 else "")
+~~~

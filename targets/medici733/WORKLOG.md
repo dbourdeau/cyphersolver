@@ -171,3 +171,5 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 2026-12-12 — Distinguished the center right arm from the basal right foot and matched v1.23 to the curled right-arm family r7.30.
 
 - 2026-12-12 — Assigned r13.26 to the overbarred cross and r20.26 to the overbarred ring using the registered reverse.
+
+- 2026-12-12 — Compared exact nonoverlapping family repeats before and after the last seven assignments. The longest remains the seven-sign cross-face match.
