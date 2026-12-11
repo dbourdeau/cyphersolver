@@ -575,3 +575,21 @@ python targets/medici733/inspect_signs.py SCANS /tmp/medici-v10-ring.jpg \
     v10.8 r2.17 v3.25 v10.20 r5.17 v10.28 v5.1 r6.6
 python targets/medici733/last_line.py > /tmp/medici-reviewed.tsv
 ~~~
+
+### Upright with upper curl at v7.14
+
+At **v7.14**, an upright rises from the middle of a short
+horizontal base, and a detached rising curl sits above and
+to its right. The curl is much darker on the verso than at
+the registered point on the recto. The top of the upright
+and the placement of the curl match **r5.17**. Assign v7.14
+to that family. By comparison, **v7.19** has two clear dots
+but its terminal upright is dark on both faces, and **v8.6**
+has almost the same closed outline on both faces. Leave the
+two family assignments open. The coordinate export now has
+**856 of 1,107** assigned positions in 97 families.
+
+~~~sh
+python targets/medici733/inspect_signs.py SCANS /tmp/medici-v7-curl.jpg \
+    v7.14 r5.17 r6.6 v10.20 r17.6 v7.19 v8.6 r2.17
+~~~

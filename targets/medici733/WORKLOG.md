@@ -161,3 +161,5 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 2026-12-12 — Confirmed the existing r17.18 assignment to v7.21 using the registered reverse and three exemplars.
 
 - 2026-12-12 — Matched the plain ring at v10.8 to r2.17. The apparent lower-right dot aligns with a recto dot.
+
+- 2026-12-12 — Matched the upright and raised curl at v7.14 to r5.17.
