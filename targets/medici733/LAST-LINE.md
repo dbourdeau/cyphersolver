@@ -90,3 +90,31 @@ python inspect_signs.py SCANS curl.png --context r10.24 r4.12 v8.12 r20.4 v5.12
 python inspect_signs.py SCANS edge.png --context r19.31 v3.18 r6.23 r12.32
 python inspect_signs.py SCANS mark.png --context r5.14 r8.1
 ```
+
+## Testing the repeats with transitions preserved
+
+Run `python repeat_control.py` in this directory. In the reviewed
+export, 33, 15, 7, 3 and 1 cross-face occurrence pairs match over
+lengths three through seven, respectively. Those totals include
+overlapping windows. Shuffling transitions within each short assigned
+run leaves much of the original order intact. In particular, the
+seven-sign repeat survives all 1,000 trials of that earlier control.
+
+The wider control pools each face separately. It represents each
+assigned run as a walk from and to a shared boundary. A randomized
+Euler circuit preserves each directed sign pair, the run starts and
+ends as multisets, and the number of runs. It can redistribute pairs
+between runs, so run lengths and eligible window counts can change.
+The script reports eligible counts alongside repeat counts to show
+the size of this effect.
+
+In 3,000 trials with seed 2395, the largest cross-face repeat counts
+were 21, 5, 2, 1 and 0 for lengths three through seven. The mean
+numbers of eligible seven-sign windows were 140.5 recto and 51.3
+verso, against 146 and 55 in the manuscript transcription. This
+shows that the cross-face repeats exceed this wider randomized
+comparison even when adjacent sign counts are preserved. The sample
+uses randomized edge order, with no assumption of a uniform draw from
+all possible circuits. The transcription was partly revised using
+the repeats themselves. The control does not infer a key or establish
+a particular cipher system.
