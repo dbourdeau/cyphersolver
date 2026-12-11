@@ -69,6 +69,13 @@ different code that Erlund only partly glossed. Dudout has rebuilt it and read a
 but only about a third of the values are certain so far. Not yet checked here. Next: fetch R0000422 through the
 Riksarkivet IIIF, transcribe Lit. F and one glossed letter, and compare with Dudout once he publishes.
 
+## The petition's code is the code of Stenbock's letters to Ulrika Eleonora (11 Dec 2026)
+
+Viktor Kvant's key for Stenbock's 1714 letters to Princess Ulrika Eleonora (Riksarkivet K 255, A0073659), which carry a
+period interlinear decipherment, agrees with 34 of the 45 sure one-word values of Brice Dudout's petition reading that it
+shares (the rest are spellings or EM values of that key): the petition is in the same code. See `targets/stenbock1714`
+(`replay/replay.out`). That key may raise the petition's share of sure groups; nothing in `dudout/` was changed.
+
 ## Remaining gaps
 
 - The whole correspondence. The originals (key E 4698, Ericsberg Stenbock vol. 52, perhaps vol. 50) are still not

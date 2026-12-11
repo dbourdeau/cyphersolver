@@ -1,0 +1,244 @@
+{
+ "schema_version": 1,
+ "target": "bender1712",
+ "title": "Charles XII (Bender) to Magnus Stenbock, 18 June 1712: a Swedish chancery nomenclator with period glosses, checked against the field chancery's register (Riksarkivet A0040373, A0039152)",
+ "documents": [
+  {
+   "id": "letter_1712-06-18",
+   "read": "not read",
+   "shelfmark": "Stockholm, Riksarkivet, Ericsbergsarkivet, Svenska kungliga autografer, kronologiskt, SE/RA/720266/01/Vol. 282-302/292 (IIIF A0040373), images 237, 238 (left page), 239 (right page), 241 (P.S.); copies 242, 243-244, 246",
+   "date": "18 June 1712",
+   "year": 1712,
+   "country": "Ottoman Empire",
+   "route": "Charles XII of Sweden (Bender) -> Field Marshal Magnus Stenbock",
+   "places": {
+    "from": "Bender",
+    "to": "Magnus Stenbock (Sweden / Pomerania)"
+   },
+   "language": "Swedish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate collection"
+    ],
+    "source": "The clear copy in the field chancery's register, Riksregistraturet SE/RA/1112.1/B/657 (IIIF A0039152), images 341-342, read here",
+    "partial": false
+   },
+   "length": {
+    "tokens": 477,
+    "distinct": 157,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_letter.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Viktor Kvant, corpus D (two AI readers, adjudicated), Zenodo 10.5281/zenodo.24869577",
+    "image_quality": "good",
+    "notes": "Measured with --digits --drop-first: 477 tokens = 475 number groups + 2 figures of the clear date; the 3 letter codes GG are not counted by the measure (478 groups in all). 241 checked group by group on the image, 239 right page rows 2, 3, 6, 9 checked (11 Dec 2026). 243-244 opened: one sheet photographed twice, like 238-239. 238 left row 3 settled as 652 144 52 on a full-resolution crop."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Numbers about 30-1062: letters with homophones (31-98), consonant-vowel syllables (99-182), endings, and word and name codes from about 300 up in alphabetical order (366 at, 499 eder, 764 och, 1006 transport); GG for Pommern; clear words mixed in. Shares word codes with K1710 (targets/stade1710) and with the 1714 Stenbock key (targets/stenbock1714).",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "2-4",
+   "separation": "dots"
+  },
+  "distinct_symbols": 157,
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names",
+    "places"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "notes": "distinct_symbols measured on the letter only (transcription_letter.txt). Structure from the rebuilt key and the sibling K1710.",
+  "diacritics": {
+   "used": false
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Period interlinear glosses on other letters of the volume (the key source); the clear copy of the letter of 18 June 1712 in Riksregistraturet 657, images 341-342",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context",
+   "known plaintext",
+   "sibling key"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "Viktor Kvant (contributor) set the task, locked a plan and a held-out split before key building, and filed the result with a Zenodo deposit; AI agents transcribed, built the key and decoded. The maintainer replay (11 Dec 2026, Claude for Daniel Bourdeau) rebuilt the key from corpus D, read the register, joined 237, 238, 239 and 241 into the letter and counted it.",
+  "tools": [
+   "contributor's nyckel.py and las.py (read, not run)",
+   "replay/replay_bender.py"
+  ],
+  "models": [
+   "AI agents named by the contributor in his deposit (not checked); maintainer replay by Claude (AI agent)"
+  ],
+  "first_date": "2026-12-01",
+  "last_date": "2026-12-11"
+ },
+ "solution": [
+  {
+   "date": "2026-12-01",
+   "kind": "transcription",
+   "what": "Ericsberg vol. 292 images 216-250 transcribed by two AI readers and adjudicated to corpus D, with the period glosses group by group (contributor's record).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "key from source",
+   "what": "Key of 226 values from the majority period gloss per code (glossed letters other than 224-225); held-out 224-225: 317 groups where his readers agree, coverage 93.4%, exact 94.3%, gate 90% (contributor's figures, not re-run; freeze not in this repository).",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "reading",
+   "what": "Unglossed 238-239 and P.S. 241 decoded blind with the full key and scored against shuffled keys (z +5.0 and +4.6); 237, 242, 230, 222 below his gate (contributor's figures).",
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "verification",
+   "what": "Register copy found after the decodes were locked: 238-239 and 241 are the letter and P.S. of 18 June 1712 (Riksregistraturet 657, A0039152 341-342); two wrong gloss values (615 furage = hwar, 614 seland = hwad); Tarlou in the cipher P.S. where the register has Tessin (contributor's record).",
+   "technique": [
+    "plaintext matching"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "key from source",
+   "what": "Own replay: his majority rule applied to corpus D (his A/B reader files are not in the deposit): 226 values without 224-225, 257 with all; held-out 224-225: 374 of 437 glossed groups covered (0.856), 290 exact (0.775); on 307 glosses without ?, 283 covered (0.922), 248 exact (0.876). His 94.3% not reproduced, as his reference set (agreed reader pairs) cannot be rebuilt.",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "transcription",
+   "what": "Images A0040373_00238, 00239, 00241 opened: 238 and 239 are one sheet photographed twice (left page whole on 238, right page whole on 239), so his joined 238-239 decode repeats most of the text; 241 agrees group by group with the image; Tarlou confirmed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "Register A0039152 images 341-342 read here: letter to Stenbock about the transport and the command in Pomerania, Bender 18 June 1712, countersigned C: Feif, with the P.S. naming Gr: Tessin. 237 (left unread by the contributor) decodes to the register's opening sentence and runs on into 238: it is the letter's first page.",
+   "technique": [
+    "plaintext matching"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "reading",
+   "what": "Cipher words of 237 + 238 left + 239 right + P.S. 241 counted against the register with key_rebuild_D.tsv (count_letter.tsv, one pass): 128 read of 219 (58.4%), 91 holes (unvalued codes and wrong gloss values such as 652 rom = kom, 587 sestan = hafwa, 1034 ever = wara).",
+   "technique": [
+    "plaintext matching",
+    "contextual inference"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "sibling key",
+   "what": "Rebuilt key compared with K1710 (stade1710: 30 of 58 shared word codes agree) and Kvant's 1714 Stenbock key (stenbock1714: 33 of 66 agree); the siblings give the register's word for several gloss errors and gaps (615 hwar, 652 kom, 587 hafwa, 997 till, 1008 tro, 617 hwilken, 732 mycket). Not yet applied to the count.",
+   "technique": [
+    "key matching"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "literature search",
+   "what": "Repository, leads.json and catalogue.json: no record of the two volumes; Tomokiyo's cryptiana index: no Swedish 1712 entry; DECODE (login), Lasry and print not searched.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "sibling key",
+   "what": "Sibling pass on the 91 holes of the count: values of K1710 (stade1710) and of Kvant's 1714 Stenbock key used where, with the gloss values of the other groups, they give the register's word (38 values, key_sibling_values.tsv; source per word in count_letter.tsv); values the register does not confirm left as holes (488 dess, 284 rat, 1062-274-221). 587 hafwa for hafwen and 732 mycket + 59 t kept as holes. 617 hwilken counted as its own word (220 words). Recount: 188 read of 220 cipher words (85.5%), 32 holes.",
+   "technique": [
+    "key matching",
+    "plaintext matching"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "transcription",
+   "what": "Images A0040373_00243 and 00244 opened: the second copy of the letter is also one sheet photographed twice (243 left page whole, 244 right page whole), so his joined 243-244 decode repeats the text too. 238 left row 3 settled on a full-resolution crop as 652 144 52 (flat-topped 5), as the copy 243 also has.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The key was rebuilt from the period interlinear glosses on other letters of the same volume and applied to the unglossed letter of 18 June 1712; the register copy in another volume checks it.",
+  "key_evidence": "Held-out glossed letter 224-225 (replay: 0.876 exact on sure glosses); the register copy of the letter (A0039152 341-342); sibling keys K1710 and the 1714 Stenbock key, 38 of whose values the register confirms in this letter.",
+  "first_break": false,
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read_method": "measured",
+  "fraction_read_source": "count_letter.tsv (cipher words of the letter of 18 June 1712; key_rebuild_D.tsv with the sibling values of key_sibling_values.tsv confirmed by the register)",
+  "fraction_read_unit": "words",
+  "fraction_read": 0.855,
+  "verification": [
+   "independent clear copy",
+   "contemporary decipherment"
+  ],
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "kvant",
+    "role": "new cipher with solution",
+    "note": "transcription, key from the period glosses, held-out test, blind decode and the register check, with AI agents; Zenodo 10.5281/zenodo.24869577",
+    "date": "2026-12-05",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1314"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "the period interlinear glosses in Ericsberg vol. 292 and the register copy in Riksregistraturet 657",
+    "date": "1712",
+    "source": "https://lbiiif.riksarkivet.se/arkis!A0039152/manifest"
+   }
+  ],
+  "key_file": "key_rebuild_D.tsv",
+  "notes": "Issue #1314 (deposit 7 of 7, research/kvant_zenodo_2026-12-05/INDEX.md). Target folder made 11 Dec 2026; status in progress."
+ }
+}
