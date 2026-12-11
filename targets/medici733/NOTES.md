@@ -593,3 +593,31 @@ two family assignments open. The coordinate export now has
 python targets/medici733/inspect_signs.py SCANS /tmp/medici-v7-curl.jpg \
     v7.14 r5.17 r6.6 v10.20 r17.6 v7.19 v8.6 r2.17
 ~~~
+
+### Upper marks on unresolved corners and brackets
+
+At **v4.4**, the upper bar and the left upright of the
+corner are both dark on the verso. The right-side strokes
+align with recto ink. At **r20.11**, the corresponding
+verso crop contains an overbar, much of the underlying
+body and the lower dots. The two positions therefore
+supply unequal evidence for a repeated corner with an
+overbar. At **r13.5**, the upper dot has a counterpart
+in the registered verso and the lower right upright is
+more distinct there. The corner remains unassigned.
+
+At **r5.21**, the overbar and main outline resemble the
+left-open bracket family **r15.1**. A dark short foot
+below the right upright remains visible on the recto,
+unlike the bracket controls. At **v7.6**, a raised
+inverted T is visible as well as the lower bar, while
+the control **r5.28** has the lower bar only. At
+**v13.18**, the dots coincide with a cluster of dots
+on the recto. Leave those bracket families open.
+
+~~~sh
+python targets/medici733/inspect_signs.py SCANS /tmp/medici-overbar-corner.jpg \
+    v4.4 r20.11 r13.5 r13.12 r15.26 r15.17
+python targets/medici733/inspect_signs.py SCANS /tmp/medici-bracket-controls.jpg \
+    r5.21 v7.6 v13.18 r5.28 --family r15.1
+~~~

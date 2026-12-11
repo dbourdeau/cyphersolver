@@ -163,3 +163,5 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 2026-12-12 — Matched the plain ring at v10.8 to r2.17. The apparent lower-right dot aligns with a recto dot.
 
 - 2026-12-12 — Matched the upright and raised curl at v7.14 to r5.17.
+
+- 2026-12-12 — Compared unresolved corner and bracket overbars, feet and dots against the registered reverse and established controls.
