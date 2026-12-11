@@ -9566,3 +9566,27 @@ inventory. In the native upright recto compare
 (410, 937)–(521, 988) for the `18` and the following
 sign at the start of line 12.
 [Mena García, printed p. 251, PDF p. 33](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
+
+### The Academy's digital record number is not the shelfmark
+
+Searching the Real Academia de la Historia digital
+library for `9/4840` by its public general-search
+form led to digital record **4840** in this check.
+The resulting record describes a letter from Carlos
+María Ortega to Sámano, with shelfmark **9/7665**.
+It is unrelated to Castillo. The number in the URL
+therefore cannot be used as an image locator for
+the Muñoz volume.
+
+The Academy's separate online catalogue returned
+HTTP 403 for direct searches of the shelfmark.
+The published Muñoz inventory remains the locator:
+**Colección Muñoz, 9/4840 (A/105), f. 191r, item
+718**. The Academy also lists a document
+reproduction form for research. The online check
+did not retrieve the leaf or establish its image
+availability. The printed 530 still awaits direct
+comparison with the copy.
+[Unrelated digital record 4840](https://bibliotecadigital.rah.es/es/consulta/registro.do?id=4840)
+· [Muñoz catalogue, item 718](https://books.google.com/books?id=P3EC_J_obAEC&pg=PA399)
+· [Academy reproduction service](https://www.rah.es/reproduccion-de-documentos-2/)
