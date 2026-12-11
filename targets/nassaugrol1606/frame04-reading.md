@@ -168,10 +168,16 @@ arch has a dark interior. The corresponding cells in
 *gelegentheit* are lighter. This comparison supports reading
 the same sequence as *gelegen* in all three places, with
 the points for l and n still unresolved. The short group
-after *gelegen* gives `bi{dnx}`. Four small marks appear
-between that group and clear *an meinem orth* (frame 4
-x=1460–1476, y=1122–1138). Their function remains open.
-The probable clause continues with *zu freden*.
+after *gelegen* gives `bi{dnx}`. Its arch at x=1445–1453,
+y=1128–1136 has an interior dark spot that touches the
+left leg. The n in *freden* farther right on the same line
+has a clearer, more central point. The short group is
+probable *bin*, with its point count still open.
+The adjacent mark at x=1461–1473, y=1127–1136 has five
+points: two upper, one central and two lower. This is
+the quincunx for *ich* in the vocabulary key, also used
+in the closing passage. The new clause therefore begins
+*ich an meinem orth zu freden* (“I for my part [am] content”).
 
 The clear opening refers to the death of the writer's beloved father
 (*meines geliebten Herrn Vatters*). In the later passage after
