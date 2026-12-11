@@ -696,9 +696,17 @@ must be read before that expansion can be adopted.
 The next line has a seven-cell group at frame 4
 x=1302–1365, y=1438–1453. It repeats the outline
 sequence of probable *gelegen* from the body before
-*bin*. The opening g-e and the repeated e-g-e are
-clear enough to compare directly. The third cell
-opens to the right and can give l. The preceding
+*bin* (frame 4 x=1335–1415, y=1118–1143). The
+two seven-cell groups each begin with a right-hand
+corner and box, and repeat that pair at positions
+five and six. The third cell opens to the right in
+both. Its interior is ink-heavy, especially in
+the postscript, and no separate point for l can be
+counted securely. The terminal open-bottom cell
+likewise leaves its point count open. Both groups
+therefore give `ge{blv}ege{dnx}` under the lower grid.
+Their agreement supports comparing the two words
+while leaving *gelegen* provisional. The preceding
 line-end mark and the first few signs of this line
 remain uncertain. The repeated word therefore gives
 a local reading without identifying the subject of
