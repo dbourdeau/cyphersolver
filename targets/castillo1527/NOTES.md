@@ -3616,3 +3616,56 @@ for face in ("179r", "179v"):
     for spelling in ("toneladas", "tonelladas", "tonelada", "tonelados", "toneles"):
         print(spelling, distance(mask, normalize(spelling)))
 ~~~
+
+### One-sign omissions in the full freight clause
+
+Exclude the entire crossing (137–277). At 137–165,
+recto evidence gives `traerpor?le??e?as?a?ueto?a?os`.
+Verso evidence gives `traerpor?le??e?asta?uetomamos`.
+Both masks admit *traer por fleyte hasta que tomamos*,
+*fleytes asta* and *fleyte fasta* with all signs kept.
+The marks at the boundary therefore still admit an
+**h**, **s** or **f** under those divisions.
+
+With one omission allowed anywhere in the clause,
+*flete hasta*, *fletes asta* and *flete fasta* fit
+either face at the same four omissions, 147–150.
+Add the `smallM` value from the proposed *toneladas*
+and require it to agree with the freight clause
+where it occurs. Omitting 150 then fails because
+149 would give **e** in the freight word and **t**
+in the unit. Omitting 147 instead assigns **e**
+to the dark mark at 148. Omitting 149 removes the
+clear double hump and assigns the dark mark **t**.
+Omitting 148 leaves the adjacent legible signs in
+place, including **t** at 149. The manuscript thus
+favors testing 148 as the omission. It still
+allows retaining the mark for *fleyte* or *fleite*.
+[Native recto, Mena García, printed p. 251](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
+
+Replay from the target directory.
+
+~~~python
+from capacity_check import distance, normalize, pattern_at, sign_evidence
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+outside = [w for w in rows("word_alignment.tsv")
+           if int(w["last"]) < 137 or int(w["first"]) > 277]
+for face in ("179r", "179v"):
+    source = [w for w in outside if w["from"].startswith(face) and w["to"].startswith(face)]
+    mask, _ = pattern_at(signs, sign_evidence(signs, source), 137, 165)
+    print(face, mask)
+    for phrase in ("fleyte hasta", "fleytes asta", "fleyte fasta",
+                   "flete hasta", "fletes asta", "flete fasta"):
+        word = normalize(f"traer por {phrase} que tomamos".replace(" ", ""))
+        print(phrase, distance(mask, word))
+        if len(word) != len(mask) - 1:
+            continue
+        for i in range(len(mask)):
+            if distance(mask[:i] + mask[i+1:], word):
+                continue
+            positions = [p for p in range(137, 166) if p != 137 + i]
+            letters = dict(zip(positions, word, strict=True))
+            print(137 + i, letters.get(148), letters.get(149))
+~~~
