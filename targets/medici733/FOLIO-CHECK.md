@@ -1267,3 +1267,22 @@ positions remain open.
 ~~~sh
 python inspect_signs.py /path/to/scans crowded-brackets.png --context v9.13 v10.25 r17.17 r7.33 r11.10 r10.26 r7.25
 ~~~
+
+### An unbarred arch at r5.20
+
+The recto shows a flat cap and two descending
+legs. The apparent dot above its right side
+is stronger on the registered verso and aligns
+with the reverse marks. The horizontal in that
+reverse group also extends to both sides of
+its junction, while the recto cap stops at the
+two legs. The resulting foreground shape agrees
+with the unbarred arch r17.7. Compare the
+detached overbar at r22.29 and the oblique
+stroke through the cap at r10.25. Neither
+modifier is visible in the foreground at r5.20.
+Assign r5.20 provisionally to the unbarred arch.
+
+~~~sh
+python inspect_signs.py /path/to/scans plain-arch.png --context r5.19 r5.20 r5.21 r17.7 r22.29 r10.25
+~~~
