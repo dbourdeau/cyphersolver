@@ -168,3 +168,5 @@
 - 2026-12-12 — Held out each accepted word type on each face for the full quinze/veinte comparison. Both faces tie only when que is withheld, tracing the margin to doubleStem.
 
 - 2026-12-12 — Removed each accepted word type in turn from the reduced date training. March 5 remained the unique exact match within the sailing window on both faces.
+
+- 2026-12-12 — Withheld each outside word type on both faces for the five town-noun phrases. Unos pueblos remained uniquely closest in all 57 trials.

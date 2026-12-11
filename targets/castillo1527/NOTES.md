@@ -5959,6 +5959,14 @@ The parallel names the same towns and uses a different
 description. The two discrepancies in the recto-based
 cipher reading of *pueblos* remain.
 
+Removing each accepted word type in turn from the outside
+evidence leaves *unos pueblos* uniquely closest in all 43 recto
+and 14 verso trials. The margin over the next candidate is two
+edits in every recto trial and in twelve verso trials. It falls
+to one edit in the other two verso trials. This supports the
+choice among the five tested phrases while preserving the
+two sign discrepancies.
+
 ~~~python
 from capacity_check import distance, normalize, pattern_at, sign_evidence
 from replay import rows
@@ -5966,15 +5974,24 @@ from replay import rows
 signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
 outside = [w for w in rows("word_alignment.tsv")
            if int(w["last"]) < 417 or int(w["first"]) > 573]
+candidates = []
+for noun in ("unos pueblos", "dos pueblos", "unos lugares", "unas çibdades", "dos çibdades"):
+    participle = "pobladas" if "çibdades" in noun else "poblados"
+    candidates.append(f"a {noun} que estan {participle} de")
 for face in ("179r", "179v"):
-    words = [w for w in outside
-             if w["from"].startswith(face) and w["to"].startswith(face)]
-    mask, _ = pattern_at(signs, sign_evidence(signs, words), 426, 455)
-    print(face, mask)
-    for noun in ("unos pueblos", "dos pueblos", "unos lugares", "unas çibdades", "dos çibdades"):
-        participle = "pobladas" if "çibdades" in noun else "poblados"
-        phrase = f"a {noun} que estan {participle} de"
-        print(phrase, distance(mask, normalize("".join(phrase.split()))))
+    words = [w for w in outside if w["status"] == "read"
+             and w["from"].startswith(face) and w["to"].startswith(face)]
+    types = sorted({normalize(w["reading"]) for w in words})
+    margins = []
+    for omitted in [None, *types]:
+        training = [w for w in words if normalize(w["reading"]) != omitted]
+        mask, _ = pattern_at(signs, sign_evidence(signs, training), 426, 455)
+        scores = [distance(mask, normalize("".join(phrase.split()))) for phrase in candidates]
+        if omitted is None:
+            print(face, mask, list(zip(candidates, scores)))
+        else:
+            margins.append(min(scores[1:]) - scores[0])
+    print(face, {margin: margins.count(margin) for margin in sorted(set(margins))})
 ~~~
 
 ### What a global key change would cost at the first town noun
