@@ -1318,3 +1318,23 @@ of the stem from the reverse writing.
 python targets/medici733/inspect_signs.py SCANS /tmp/med-v158-controls.png \
     --context v15.8 v14.24 v15.13 v6.28 v15.10 v13.7
 ~~~
+
+### The closed outline at v8.6
+
+Compare v8.6 with the plain rings v2.28 and r23.14.
+The latter two have curved sides and rounded tops.
+At v8.6 the right edge is nearly vertical and its
+junction with the bottom is more angular. The
+aligned recto also shows that angular edge at the
+same location. In contrast, the recto aligned with
+v2.28 shows a much fainter outline than the verso.
+
+The angular outline at v8.6 may belong to an opposing
+stroke cluster. The small size alone gives insufficient
+evidence to assign the plain ring family r2.17. Keep
+v8.6 open.
+
+~~~sh
+python targets/medici733/inspect_signs.py SCANS /tmp/med-rings-next.png \
+    --context v8.6 r2.17 v2.28 r4.23 r23.14 v10.8
+~~~
