@@ -58,3 +58,31 @@ The instructions add a concrete comparison for the manuscript
 marks. The article supplies no tested mapping for **62 39** or
 **224**, and the full R1686 key is still untested.
 [Prague opening crop](../../docs/leopold1680_lines.jpg)
+
+## Direct tests of two keys from nearby diplomatic correspondence
+
+The reconstructed **Balbases–Fuenmayor** key from 1677–78 was
+already a source of comparison prose. Applying its assignments
+directly to the 245 certain Prague groups gives 96 nonempty
+assignments, 27 blank entries, and 122 groups absent from the key.
+The two longest continuous runs found in the key are eight and
+seven groups, counting blanks. At L2:9 the eight produce
+`na nu go de ga ni por ga`. At L4:2 the seven give
+`· · ra g vo quando ·`, where the dots preserve blank key
+entries. The key gives **62** as *ni* and has no entry for
+**39**, so it leaves the repeated pair unresolved.
+[Balbases reconstruction](../balbases1677/NOTES.md)
+
+A recovered key for **Wesselényi's Latin draft to Leopold**
+provides a check from another correspondent. Its reversed
+alphabet occupies 1–24, covering only 22 certain groups in
+the Prague letter. The vowel alternatives recovered from the
+draft, 25, 26, 28 and 29, are all absent from the Prague
+transcription. The draft has ambiguous higher groups 60 and
+64, so this comparison addresses reuse of the known table
+and does not bound an unknown nomenclature. Neither direct
+application produced a proposed plaintext. The five
+uncertain Prague groups are excluded from the counts and
+break the Balbases runs. Reproduce with
+`python targets/leopold1680/check_candidates.py`.
+[Wesselényi case and key](https://cyphersolver.com/wesselenyi1664.html)

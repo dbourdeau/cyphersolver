@@ -1,8 +1,10 @@
 """Replay the published numerical key comparisons on BNE RES/261/58."""
 import argparse
 import itertools
+import json
 import re
 import unicodedata
+from collections import Counter
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -28,6 +30,8 @@ def read_groups():
 
 
 def compare_text(label, documents, strings):
+    check_other_period_keys(groups)
+
     texts = []
     for document in documents:
         decomposed = unicodedata.normalize("NFD", document.lower())
@@ -35,6 +39,24 @@ def compare_text(label, documents, strings):
     print(f"{label}: {sum(map(len, texts))} letters")
     for word in strings:
         print(f"  {word}: {sum(t.count(word) for t in texts)}")
+
+
+def check_other_period_keys(groups):
+    balbases = json.loads((HERE.parent / "balbases1677" / "key.json").read_text())
+    certain = [number for _, _, number, doubtful in groups if not doubtful]
+    counts = Counter(balbases.get(str(number)) for number in certain)
+    print("Balbases: mapped, blank, absent:",
+          len(certain) - counts[""] - counts[None], counts[""], counts[None])
+    for covered, items in itertools.groupby(
+        groups, key=lambda group: not group[3] and str(group[2]) in balbases
+    ):
+        block = list(items)
+        if covered and len(block) >= 6:
+            output = " ".join(balbases[str(number)] or "·" for _, _, number, _ in block)
+            print(f"  L{block[0][0]}:{block[0][1]} {len(block)} groups: {output}")
+    print("Balbases pair:", [balbases.get(str(n)) for n in (62, 39)])
+    print("Wesselényi: certain groups in reversed alphabet:",
+          sum(1 <= n <= 24 for n in certain), "of", len(certain))
 
 
 def main():
