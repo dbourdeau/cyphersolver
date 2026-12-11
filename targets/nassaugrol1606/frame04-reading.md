@@ -612,8 +612,16 @@ require a top-left corner at that position for a.
 *Ritt* fits the classes, but the surrounding text
 gives no secure basis for a clause about riding.
 Both sequences are in the replay with the points
-withheld. Clear *und* follows the second run, then a
-four-point sign. The seven signs give
+withheld. Clear *und* follows the second run.
+A faint dot cluster comes next (frame 4 x=1732–1741,
+y=1527–1536 and frame 3 x=1728–1737, y=1515–1522).
+In each exposure there are two high marks, two low
+marks and a faint central trace. The latter could
+be the fifth point of *ich*. Compare the clearer
+quincunx in the closing passage, which also has an
+offset center. The postscript trace is faint enough
+that *ich* remains provisional. Clear *aber als*
+follows. The seven signs before *und* give
 `i{fpz}{akt}{akt}[?]{akt}e`. The first corner has
 an empty interior in both exposures. The fifth
 (frame 4 x=1665–1674, y=1522–1531 and frame 3
