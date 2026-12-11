@@ -1,0 +1,346 @@
+{
+ "schema_version": 1,
+ "target": "furietti1747",
+ "title": "Giuseppe Alessandro Furietti to Luigi Gualterio, Archbishop of Myra, Rome 1746-1747: three cipher letters of BL Add MS 20681 read with the key sheet prefixed to the volume (DECODE R8371)",
+ "documents": [
+  {
+   "id": "R8374",
+   "read": "read in part",
+   "shelfmark": "British Library, Add MS 20681 (DECODE record 8374, \"Add-MS-20681_2\")",
+   "date": "undated (volume 25 Jan 1746 - 1 Aug 1747)",
+   "year": 1746,
+   "country": "Papal States",
+   "route": "Rome -> Naples (inferred from the volume)",
+   "places": {
+    "from": "Rome",
+    "to": "Naples"
+   },
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "The British Library catalogue says the volume holds decipherings of the time; DECODE's photographs show none and none was seen.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 218,
+    "distinct": 65,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_R8374.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "DECODE photographs of record 8374 (reader account)",
+    "image_quality": "good",
+    "notes": "Two AI readers; the second blind. Groups counted by group_counts.py (pairs 181, codes 13, punctuation 6, nulls 18)."
+   }
+  },
+  {
+   "id": "R8376",
+   "read": "read in part",
+   "shelfmark": "British Library, Add MS 20681 (DECODE record 8376, \"Add-MS-20681_4\")",
+   "date": "undated (volume 25 Jan 1746 - 1 Aug 1747)",
+   "year": 1746,
+   "country": "Papal States",
+   "route": "Rome -> Naples (inferred from the volume)",
+   "places": {
+    "from": "Rome",
+    "to": "Naples"
+   },
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "The British Library catalogue says the volume holds decipherings of the time; DECODE's photographs show none and none was seen.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 196,
+    "distinct": 64,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_R8376.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "DECODE photographs of record 8376 (reader account)",
+    "image_quality": "good",
+    "notes": "Two AI readers; the second blind. Line 11 has an odd number of figures in both transcriptions."
+   }
+  },
+  {
+   "id": "R8380",
+   "read": "read in part",
+   "shelfmark": "British Library, Add MS 20681 (DECODE record 8380, \"Add-MS-20681_8\")",
+   "date": "1 Aug 1747, Rome",
+   "year": 1747,
+   "country": "Papal States",
+   "route": "Rome -> Naples",
+   "places": {
+    "from": "Rome",
+    "to": "Naples"
+   },
+   "language": "Italian",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "The British Library catalogue says the volume holds decipherings of the time; DECODE's photographs show none and none was seen.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 333,
+    "distinct": 74,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_R8380.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "DECODE photographs of record 8380 (reader account)",
+    "image_quality": "good",
+    "notes": "Two AI readers, the first independent of the blind second; 11 differences settled on enlarged crops; one sign settled after the test."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "nomenclator",
+   "homophonic",
+   "code"
+  ],
+  "summary": "Two-part nomenclator in figures: letters with one or two two-digit homophones, 29 two-digit syllables and short words, about 300 four-digit code words beginning with 5, nulls and signs built on the figure 4 (4, 44, 464, 474, 484; 434 colon, 494 full stop, 404 new paragraph); figures run on without spaces; clear words mixed in.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 10,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names",
+    "places",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "notes": "The key sheet (DECODE R8371) carries an enciphering table and, along its foot, a deciphering strip of the two-digit groups. Code words take new endings from a following letter group (QUESTO + a = questa)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Decipherings of the time in the same volume (British Library catalogue); not photographed in DECODE and not seen. No modern reading found (DECODE status N/A; no target, catalogue entry, pull request or issue here; web search 11 Dec 2026).",
+   "found": "during attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "human_role": "Andrew Beling set the task and the rules (pairing DECODE keys with letters, two transcriptions with a blind second, test written and stamped before decoding). AI agents indexed DECODE, transcribed the key and letters, ran the test, read and wrote. No person has checked the transcriptions, the key or the reading.",
+  "models": [
+   "Claude Opus 5.5"
+  ],
+  "tools": [
+   "Python (PIL crops)",
+   "verification/test/freeze/decode.py and measure.py (frozen test)",
+   "decrypt_lines.py (decryptions)",
+   "count_words.py (strict count)",
+   "group_counts.py (lengths)"
+  ],
+  "first_date": "2026-12-11",
+  "last_date": "2026-12-11"
+ },
+ "solution": [
+  {
+   "date": "2026-12-11",
+   "kind": "access",
+   "what": "DECODE's public record list (10,106 records) indexed; holdings with both a key and cipher letters not cited in this repository listed; BL Add MS 20681 (key R8371, letters R8374-R8382) chosen. The 45 photographs fetched through Andrew Beling's DECODE reader account.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "key from source",
+   "what": "Key sheet R8371 transcribed twice from the photograph, the second reader blind; every visible code number agreed; spellings, Tuttavia 5056, three month numbers and the binding-fold digits settled on enlarged crops (KEY.md).",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "transcription",
+   "what": "R8374, R8376, R8380 transcribed by a blind AI reader without the key in use; checked line by line against the images by the builder (independently for R8380, 11 differences settled, the builder's error being the footed 1 read as 2).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "control",
+   "what": "Frozen test stamped by DigiCert (RFC 3161, 19:16:00 GMT) before decoding: Italian word coverage (words of 4+ letters, 7,207-word list) against 1,000 keys shuffled among the two-digit groups and among the code words; pass mark 0.45 and above all 1,000. Registered result 0.580 against a shuffled maximum of 0.294 (pass). The frozen decoder skipped the 11 lines that begin with the cipher sign #, and the frozen script used word length 3 where the protocol says 4 (as written: 0.756 against 0.626, also above all).",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "After the test: page-heading bug fixed (one line), all lines decoded: 0.591 against a shuffled maximum of 0.321 on the files as measured, 0.585 against 0.322 on the final transcriptions (not the registered result). One sign of R8380 f. 2 settled after the test (a footed 1 written above a struck sign).",
+   "technique": [
+    "statistical test"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "reading",
+   "what": "Decryptions divided into words and read as Italian with English translations; strict count 201 of 218 cipher words (200 of 220 before the cold check); holes are fold-digit codes and the clerk's slips.",
+   "technique": [
+    "contextual inference"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "Cold check by a second AI agent of ours (Claude Opus 5.5) that did not build the folder: timestamp verified against the DigiCert root, tests rerun twice from the folder alone (same figures), R8376 transcribed independently from the photograph and R8380 by a blind helper, decryptions read again. Corrections: R8374 'capito la cond{+o}tta'; R8376 '01' (che) for '02', 'è esenziale', 'ricordatevi', 'avete' (slips assumed, holes); R8380 'Napoli' on a fold-digit code made a hole.",
+   "technique": [
+    "contextual inference"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "literature search",
+   "what": "British Library catalogue (writer, recipient, dates; decipherings in the volume); web search for an edition of Furietti's letters to Gualterio (none found); this repository's targets, catalogue, pull requests and issues (none); Tomokiyo's pages gualterio.htm and GL.htm (no mention of this volume).",
+   "result": "partial"
+  },
+  {"date": "2026-12-11", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 741 tokens, 95 types, it-modern order 4: reading -2.123 per letter; random keys -4.675 (z 8.3); key annealed onto shuffled ciphertext best -2.778 (mean -2.805, z 25.9); annealer on the real text -2.267. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {
+  "validation": {"date": "2026-12-11", "model": "it-modern", "file": "validation.tsv", "tokens": 741, "types": 95, "tokens_per_type": 7.8, "score": -2.123, "nulls": {"random keys": {"n": 200, "mean": -4.675, "sd": 0.307, "max": -3.931, "z": 8.3, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.805, "sd": 0.026, "max": -2.778, "z": 25.9, "p": 0.1429}}, "power": -2.267, "verdict": "pass", "notes": "claimed per-occurrence score -2.123; polyphony 0.0; 6 unread tokens left out; annealer on the real text from random keys reached -2.267"},
+  "class": "read in part",
+  "key": "partial",
+  "method": "read with known key",
+  "first_break": "unpublished prior",
+  "method_basis": "The key sheet prefixed to the volume (DECODE R8371), transcribed twice and applied unchanged; a frozen test stamped before decoding passed on the three letters. The recipient's office deciphered the letters at the time (decipherings in the volume, not seen); this reading does not use them.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.922,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "201 read of 218 cipher words of reading_R8374.md, reading_R8376.md, reading_R8380.md by count_words.py (COUNTS.json); clear words not counted; words on probable fold-digit codes, with a supplied letter, or doubtful are holes.",
+  "verification": ["statistical test", "key confirms", "historical consistency"],
+  "provenance": "contributed",
+  "gaps": [
+   {
+    "item": "Six letters of the volume photographed in DECODE not transcribed: R8375, R8377, R8378, R8379, R8381, R8382 (about 29 pages)",
+    "blocker": "workable"
+   },
+   {
+    "item": "Decipherings of the time in Add MS 20681 not photographed in DECODE and not compared",
+    "blocker": "needs-physical-access"
+   },
+   {
+    "item": "25 key numbers with the last digit in the binding fold (15 probable, 10 unread) and nine time words",
+    "blocker": "needs-physical-access"
+   },
+   {
+    "item": "R8376 'esenziale' (lone 9 for 90), 'ricordatevi' and 'avete' (62 for 61) rest on assumed slips of the clerk; R8380 's u c i o', 'con g n ti', code 5193 (fold)",
+    "blocker": "workable"
+   }
+  ],
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "note": "Andrew Beling, with AI agents: DECODE key paired with the letters, key and letters transcribed twice (one blind), frozen test passed, three letters read in part",
+    "date": "2026-12-11"
+   },
+   {
+    "who": "decode",
+    "role": "key or decipherment used",
+    "note": "key record R8371 (photograph of the key sheet prefixed to BL Add MS 20681) and letter records R8374-R8382, entered 20 Sep 2024; contributor not named on the records",
+    "date": "2024-09",
+    "source": "https://de-crypt.org/decrypt-web/RecordsView/8371"
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "decipherings of the time in BL Add MS 20681 (British Library catalogue); not photographed in DECODE, not seen or used",
+    "covers": "the volume's letters"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "R8374",
+    "label": "R8374, Add MS 20681, undated",
+    "transcription": "transcription_R8374.txt",
+    "decryption": "decryption_R8374.txt",
+    "reading": "reading_R8374.md",
+    "translation": "translation_R8374.md",
+    "language": "it",
+    "state": "read in part",
+    "read_share": 0.967,
+    "cipher_words": 60,
+    "holes": 2,
+    "summary": "The Prince of Wales (probably Charles Edward Stuart) is helped in earnest by the Spaniards, whether also by the French the writer would not swear: who has ever understood the conduct of that nation? keep it secret; Paolucci and Stoppani are fuming at having to leave their nunciatures, the first finding it strange to go without seeing the Queen again.",
+    "clear_markup": "{}"
+   },
+   {
+    "doc": "R8376",
+    "label": "R8376, Add MS 20681, end of a letter, undated",
+    "transcription": "transcription_R8376.txt",
+    "decryption": "decryption_R8376.txt",
+    "reading": "reading_R8376.md",
+    "translation": "translation_R8376.md",
+    "language": "it",
+    "state": "read in part",
+    "read_share": 0.879,
+    "cipher_words": 58,
+    "holes": 7,
+    "summary": "Asks what the recipient has learnt of (Cardinal) Acquaviva, whose lies have been exposed in Spain and in Rome over the governorship of Camerino and Spoleto; he is not as strong as he was; Salas is thinking about the change; asks for news and to remember the oppression the recipient has seen.",
+    "clear_markup": "{}"
+   },
+   {
+    "doc": "R8380",
+    "label": "R8380, Add MS 20681, Rome, 1 August 1747",
+    "transcription": "transcription_R8380.txt",
+    "decryption": "decryption_R8380.txt",
+    "reading": "reading_R8380.md",
+    "translation": "translation_R8380.md",
+    "language": "it",
+    "state": "read in part",
+    "read_share": 0.92,
+    "cipher_words": 100,
+    "holes": 8,
+    "summary": "Carvajal is master of Spain with the King's confessor behind him; the King of Naples must be prudent; Piombino will go [...] or to Spain; the placards against Fogliani should make him retire; Rome thinks only of new concordats, one with Florence and one coming with Naples (a fold-digit code), which would reduce the bishops to their state in Venice.",
+    "clear_markup": "{}"
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "Images: DECODE records 8371, 8374-8382 (reader account); not included. Key transcription contributed with DECODE's permission (Beata Megyesi, 10 Dec 2026).",
+  "key_evidence": "Key sheet of the time prefixed to the volume (DECODE R8371), transcribed twice and applied unchanged in a frozen test stamped (RFC 3161, DigiCert) before any letter was decoded: Italian word coverage 0.580 against a maximum of 0.294 over 1,000 shuffled keys (pass mark 0.45 and above all); docs/_validate.py pass."
+ }
+}
