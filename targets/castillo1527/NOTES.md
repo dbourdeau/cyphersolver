@@ -5135,3 +5135,27 @@ contextual reading of the charter price.
 
 Replay the earlier unit-and-price test at 193–231 with
 `toneladas {connector} quinientos e veynte pesos de oro`.
+
+### Which letters differ between the two freight connectors?
+
+The accepted *por* at 142–144 uses `69 triangle threeStemBar`.
+The disputed connector at 202–204 uses `24 26 threeStemBar`.
+The first two written signs change, but only the first
+implies a different letter under the working key. The
+`triangle` and `26` signs each give **o** outside both
+phrases. For `26` the surviving witnesses with the vessel
+and price withheld are *harto* and *nos* on the recto,
+and *poblados* on the verso. These account for the change
+of the middle sign without an editorial letter change.
+The final sign is identical in both occurrences. With
+both phrases withheld it gives **r** in four recto word
+types and three verso types. Reading *son* would change
+that independently witnessed **r**. The initial **s**
+witnesses for the second occurrence remain equally
+independent, so the shape evidence still leaves a
+one-letter conflict whichever word is printed.
+
+Replay the two-preposition comparison with the exclusions
+`((142, 144), (177, 231))`. For each position of interest,
+list accepted words whose aligned sign slice contains the
+corresponding label.
