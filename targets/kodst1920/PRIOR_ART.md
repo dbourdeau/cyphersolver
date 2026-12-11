@@ -126,3 +126,15 @@ Dowbor 1920 “wizy” pułkownikowi rozejmu Wrangla, “udzielenie wizy” “w
 Wrangla telegram Paryż Kuliński, “57352/II” “Ryga” Matuszewski 1920 depeszy, “57352” “sprawdzić
 i powtórzyć” 14 grudnia 1920 Matuszewski szyfr 640 and “I.301.8.640” “Riga” 57352 Polish cipher
 December 14 1920. No earlier reading was identified. The limits on the searches above still apply.
+
+## Helsinki, 11 December 2026
+
+The catalogue listed 7039, 7034 and 6678 as open. Searches of Cyphersolver PRs for those identifiers and
+28161/II, 27717/II and 43030/II returned no matching PR. Issue searches for each office number were also
+empty. GitHub code and Zenodo searches paired each quoted office number with Helsinki. No matching records.
+
+Web searches used “nie walczy żaden fiński oddział” “1920” Helsingfors 7499, “po naszej stronie” “fiński oddział”
+“1920” 24729 depesza Finlandja, “Helsingfors” “nazwiska” “oficerów niemieckich” “42973” 1920 attache and
+“I.301.8.640” “27717/II” “28161/II” cipher Polish military Helsinki. No matching decipherment was identified.
+The two July messages carry the same reference. The September request resembles the earlier draft 222a/II
+but has a different date, reference and closing phrase.
