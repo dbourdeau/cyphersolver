@@ -258,7 +258,13 @@ cipher cells at the right margin (x=1908–1948, y=970–993). The
 next line starts with six more cells (x=1306–1367, y=971–993)
 immediately before clear *sondern auch*. Joined, the two groups
 fit *fron-tieren*. The first group can give f-r-o-n and the
-second t-i-e-r-e-n. Several interior dots are faint. The two
+second t-i-e-r-e-n. In the native crop of the prefix
+(x=1902–1955, y=964–995), the second cell has a
+compact point above its foot and to the left of its
+upright. This gives r under the lower grid. The
+bracket in the continuation (x=1300–1374, y=967–997)
+has a heavier top and a less distinct interior.
+Its proposed r and several other dots remain uncertain. The two
 coordinated phrases would thus read “not only my frontier
 districts, but also the whole countryside”. An earlier letter
 from Johann to Wilhelm Ludwig independently uses *frontieren*
