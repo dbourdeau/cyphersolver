@@ -502,3 +502,29 @@ recto uprights and lacks the clear horizontal tail of
 python targets/medici733/inspect_signs.py SCANS /tmp/medici-verso-loop-candidates.jpg \
     v9.25 v10.7 v11.16 v11.22 v3.13 v1.2 v9.24 r6.21 v13.15 r10.28 v11.14 v8.20
 ~~~
+
+### Unassigned signs by line position
+
+Before the latest assignment, the first and last three positions
+of each recto line had 18 and 11 unresolved signs respectively
+out of 69 each. Interior positions had 141 out of 552. On the
+verso the corresponding counts were 8 and 5 out of 45 each at
+the ends and 100 out of 328 in the interior. These are counts in
+the reviewed stream, so they describe the unresolved work and
+also reflect which signs have been examined. Recto line 17 had
+the most unresolved positions on a single line, 15 of 33.
+
+At **r17.1**, a dark upright crosses a short horizontal, matching
+the plain cross at **r1.3**. The curved and slanted writing visible
+on the registered reverse does not account for the straight upright
+or the crossbar. Assign r17.1 to that family. At **r17.3** and
+**r17.15–16**, opposing ink obscures the lower strokes. The ring
+at **r17.32** also has a faint ring at the corresponding reverse
+position. Those positions remain open. The export now has
+**854 of 1,107** assigned signs in 97 families.
+
+~~~sh
+python targets/medici733/inspect_signs.py SCANS /tmp/medici-r17-target.jpg \
+    r17.1 r1.3 r17.3 r15.10 r17.11 v3.13 r17.12 r17.18 r17.25 r17.32 r17.15 r17.16
+python targets/medici733/last_line.py > /tmp/medici-reviewed.tsv
+~~~
