@@ -1650,3 +1650,25 @@ to an earlier dispatch that could help date the crossing if found. The
 20 May letter gives the earlier dispatch no calendar date and quotes no
 fare or tonnage. [Opening](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2046.pdf#page=1)
 · [Address](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2046.pdf#page=5)
+
+### Joint freight and capacity check
+
+Run `python3 candidate_check.py` to test whether the freight word,
+capacity and 520-peso price can share a single value for each sign.
+The check holds out positions 142–158 and 179–231 and takes the
+remaining accepted words on each face in turn. It compares *flete*
+with position 148 omitted and *fleite* with it retained. Normalizing
+*y* to *i* makes the latter equivalent to *fleyte* for this test.
+It tries each possible single omission within the seven positions
+assigned to the capacity numeral.
+
+On both faces, either freight spelling combines with *quinze
+toneladas* and the price without conflicting sign assignments only
+when position 191 is omitted. Under the same conditions *veynte
+toneladas* has at least one conflict, at the initial double-stem sign.
+The *t* in the freight word and the unit is the same cipher sign,
+`smallM`, and the held-out evidence supplies no reading for it on
+either face. The two proposed words therefore agree on that value,
+which still lacks independent confirmation. The test assumes the
+chosen word boundaries and a single omission in the numeral. It
+leaves the tonnage and the status of the freight blot conjectural.

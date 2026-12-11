@@ -1,6 +1,6 @@
 """Replay the fare, capacity and town candidate comparisons in PR 1847."""
 from collections import Counter
-from itertools import permutations
+from itertools import permutations, product
 
 from capacity_check import distance, find_phrase, normalize, pattern_at, sign_evidence
 from replay import rows
@@ -59,6 +59,37 @@ def towns(signs, recto):
     fixed_span(signs, recto, (487, 498), {phrase: phrase for phrase in phrases})
 
 
+def joint_freight(signs, words):
+    held_out = ((142, 158), (179, 231))
+    outside = [
+        word for word in words
+        if all(int(word["last"]) < start or int(word["first"]) > end
+               for start, end in held_out)
+    ]
+    for face in ("179r", "179v"):
+        evidence = sign_evidence(signs, [
+            word for word in outside
+            if word["from"].startswith(face) and word["to"].startswith(face)
+        ])
+        for freight, number in product(("flete", "fleite"), ("quinze", "veynte")):
+            results = []
+            for omitted in range(186, 193):
+                spans = (
+                    ([p for p in range(145, 151) if (freight, p) != ("flete", 148)], freight),
+                    ([p for p in range(186, 202) if p != omitted], number + "toneladas"),
+                    (range(205, 232), "quinientoseveyntepesosdeoro"),
+                )
+                values = {}
+                for positions, phrase in spans:
+                    for position, letter in zip(positions, normalize(phrase), strict=True):
+                        sign = signs[position - 1]
+                        values.setdefault(sign, set(evidence[sign])).add(letter)
+                clashes = sorted(sign for sign, letters in values.items() if len(letters) > 1)
+                results.append((len(clashes), omitted, clashes))
+            best = min(count for count, _, _ in results)
+            print(f"  {face} {freight} {number}: {[r for r in results if r[0] == best]}")
+
+
 def main():
     signs = [sign for line in rows("decipherment.tsv") for sign in line["reviewed_groups"].split()]
     words = rows("word_alignment.tsv")
@@ -85,6 +116,9 @@ def main():
         for unit in ("toneladas", "toneles")
     }
     fixed_span(signs, by_face["179v"], (186, 201), capacities)
+
+    print("Joint freight, capacity and fare (conflict count, omitted position, signs)")
+    joint_freight(signs, words)
 
     print("Towns")
     towns(signs, by_face["179r"])
