@@ -237,8 +237,7 @@ from Johann to Wilhelm Ludwig independently uses *frontieren*
 when discussing areas exposed to enemy incursions.
 
 After *platte landt*, frame 4 x=1710–1860, y=989–1005
-shows three alphabetic cells, a left-pointing wedge with
-an internal mark, and eight more alphabetic cells. The
+shows three alphabetic cells, a left-pointing heart, and eight more alphabetic cells. The
 three-cell group fits *des*. The eight-cell group gives
 `i{dnx}{blv}{akt}{is}i{eoy}{dnx}`, consistent with
 *invasion*. The third cell has top and bottom strokes
@@ -249,8 +248,8 @@ are consistent with s and i. The points in these cells
 are weak. The script at the margin appears to give
 *täglich zu*. The next line begins with a probable form
 of *gewarten* followed by *hat*, so the clause may mean
-“has to expect an invasion daily”. The wedge remains
-unassigned.
+“has to expect the enemy’s invasion daily”. Frame 55
+labels the left-pointing heart *Feindt*.
 
 [Johann to Wilhelm Ludwig, letter MXIX](https://www.dbnl.org/tekst/groe009arch07_01/groe009arch07_01_0132.php)
 
@@ -263,9 +262,8 @@ modern *Erzherzog* (“archduke”). In particular there are two
 The replay retains the uncertain dots. The following words
 appear to read *den gleichen thun wird*. This gives a
 possible “when the archduke does the same” in the line
-following the wedge. It supplies a comparison between
-actions in the postscript. The exact action and the wedge's
-referent remain open.
+following the enemy sign. It supplies a comparison between
+actions in the postscript. The exact action remains open.
 
 The twelve cells earlier on that line (x=1358–1462,
 y=1532–1547) fit the candidate *neutraliteit*

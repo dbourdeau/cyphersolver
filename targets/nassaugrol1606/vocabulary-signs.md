@@ -33,48 +33,30 @@ remains to be transcribed.
 [1609 numbered group 44, frame 7](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=1413427&selectId=6783105)
 · [The numbered decipherment slip, frame 9](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=1413427&selectId=6783107)
 
-## The wedge before probable *invasion*
+## The left-pointing heart for *Feindt*
 
-The sign at S 995 frame 4 x=1753–1774, y=990–1003 points
-left, with a short dark mark near the wide end. Enlargement
-by nearest-neighbor resampling leaves a gap at the right,
-where a closed triangle would have its upright. The
-*Kriegswörter* table has three useful comparisons in its left
-column (C 667 frame 47, x=508–552, y=740–1120). The plain
-left triangle is unlabelled. A left triangle with an external
-stroke is *Die Ronte thun* (“make the rounds”). The closed
-left triangle with an internal point is *Mustern* (“muster”).
-Its point resembles the letter's internal mark. Its upright
-and verbal meaning make the match uncertain, since the
-candidate *des … invasion* calls for a genitive referent.
+S 995 frame 4 uses the same left-pointing sign before
+probable *invasion* (x=1753–1774, y=990–1003) and in the
+postscript after clear *aber als* (x=1813–1836,
+y=1527–1542). Both occurrences have upper and lower
+curves converging at the left, with a short stroke
+pointing inward at the right.
 
-The *Befehlshaber* table on C 667 frame 50 offers a plain
-left triangle for *Rittmeister* (x≈1690, y≈860). It supplies
-a possible title in that grammatical slot, but the drawn
-outline in the key has a closed back and no inner mark. The
-letter's sign remains unassigned.
+In the *Allerhandt wörter* column of C 667 frame 55,
+the left-pointing heart (x≈843, y≈1200) is labelled
+*Feindt*. Its inward cusp explains the mark that had
+looked like a dot in the letter. The preceding row in
+the table has a mirror-image heart labelled *Bitten,
+Begehren*. The direction distinguishes the two signs.
+The closed triangles in the military tables have
+straight sides and a vertical back.
 
-[Military vocabulary, frame 47](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=5511806&selectId=5860800)
-· [Military ranks, frame 50](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=5511806&selectId=5860803)
+The body now reads probable *des Feindts invasion*,
+and the postscript gives *aber als Feindt …*. The code
+entry supplies the lexical value *Feindt*. The genitive
+in the body follows from preceding probable *des*.
 
-The postscript has a second occurrence at x=1813–1836,
-y=1527–1542 on frame 4. It follows clear *aber als* and
-precedes probable *darzu*. The two oblique strokes converge
-at the left. There is a dark inner mark near the broad end
-and again a gap at the right. The agreement of the two
-occurrences supports treating the gap as part of the sign.
-The postscript context is consistent with a referent that
-can act as the subject of a clause. This weakens the
-comparison with the verbs in the military vocabulary.
-The next clear word and the rest of the clause remain open.
-
-The principal signs for *Spannische* on C 667 frame 48
-(x≈871 and 1085, y≈642) are a dotted Z form and a modified
-M form. Neither supplies a close shape comparison for the
-wedge. The letter's two occurrences do not identify a
-nationality.
-
-[Nations, frame 48](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=5511806&selectId=5860801)
+[Vocabulary key, frame 55](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=5511806&selectId=5860808)
 
 ## Cleve in the neutrality passage
 

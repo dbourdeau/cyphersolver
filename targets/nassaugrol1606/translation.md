@@ -9,7 +9,7 @@ Noble and dear brothers, […] the sad death of my beloved father […]
 
 […] my journey […] my affairs […] [possible] […] [possibly in these difficult circumstances]
 […] [probably not only my frontier districts, but also the whole countryside]
-[…] [may expect an invasion daily]
+[…] [may expect an invasion by the enemy daily]
 […] the journey by [probably water]
 in winter […] [probably danger to life or limb] […] at the beginning
 [probably or] middle of February […]
@@ -26,5 +26,5 @@ and write Your Dilections my [probable opinion] […]
 Dated [unread K] at Grol, 30 October 1606.
 Wilhelm Ludwig, Count of Nassau.
 
-[Postscript] […] [concerning neutrality at Cleve] […] Moritz […] [probably neutrality]
+[Postscript] […] [concerning neutrality at Cleve] […] Moritz […] but when the enemy […] [probably neutrality]
 […] [possibly when the archduke does the same] […]
