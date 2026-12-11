@@ -240,3 +240,25 @@ for arm, counts in successors.items():
     print(arm, sum(counts.values()), len(counts))
 print(sorted(successors[arms[0]].keys() & successors[arms[1]].keys()))
 ~~~
+
+The two gaps between the arm pairs are r22.19
+(x744, y1512) and r22.21 (x800, y1513). At r22.19
+the apparent tall arch and long descending stroke
+track the dark handwriting on the reverse. The
+foreground body cannot be followed independently
+through that ink. At r22.21 a short horizontal is
+clearer on the recto. The putative downstroke
+coincides with a longer curved stroke that is
+darker on the reverse. Compare the plain bar at
+r3.5, the bar with one central downstroke at r7.29
+and r10.7, and the overbarred form at r22.8.
+The comparison leaves a plain bar possible at
+r22.21 and gives no secure lower-stroke reading.
+Both positions remain unclassified. Their local
+ambiguity does not alter the distinct classified
+signs after the two arm pairs.
+
+Recreate the aligned crops with
+`python inspect_signs.py /path/to/scans r22-gaps.png r22.19 r22.21 r3.5 r7.29 r10.7 r22.8`.
+[Recto](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134185)
+· [Verso](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134186)

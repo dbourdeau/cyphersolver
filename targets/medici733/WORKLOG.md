@@ -105,3 +105,4 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 12 December 2026. Inspected v14.21 and v14.25 against both recto paths for extending the fourth bowl comparison. The outer signs supply no clear extension, and their family assignments remain open.
 - 12 December 2026. Recounted within-line adjacency in the current coordinate export. No full form repeats among 634 pairs. Five repeat the base with changed marks, including two dotted-arm to curled-arm pairs on r22.
 - 12 December 2026. Checked contexts of the two adjacent marked arms on r22. No further pair occurs in either order. The two occurrences end before different signs, and four successor families elsewhere occur after both arms.
+- 12 December 2026. Compared the two gaps between the r22 arm pairs with their reverse-side ink and with classified bars on the recto. The apparent lower stroke at r22.21 overlaps the handwriting on the reverse. Both family assignments remain open.
