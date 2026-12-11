@@ -492,3 +492,35 @@ for grouping in (2, 1):
         print(grouping, left, right,
               [(ref, match) for ref, context in gaps for match in known[context]])
 ~~~
+
+### Resolving the upper bar at r11.6
+
+A second comparison used the opposite face registered
+to r11.6 and three instances of a right-terminal bar
+with a detached upper bar. The recto shows the
+detached stroke in the same position as r3.28 and
+v6.25, with a similar slight downward slope to the
+right. The opposite face accounts for the darker
+curl below the bar and the loop just to its right.
+It has no comparably dark stroke that would account
+for the upper bar. The comparator v2.22 instead has
+a diagonal descending from the right of its upper
+stroke. Assign r11.6 to the existing r16.21 family
+in the [coordinate export](last-line-review.tsv).
+This supersedes the open reading in the comparison
+above. The three common neighbors therefore surround
+two forms of the same base with different marks.
+
+```sh
+python inspect_signs.py /path/to/scans r11-terminal-bars.png r11.6 r3.28 r16.21 r20.1 v6.25 v2.22
+python last_line.py
+```
+
+The export now classifies **832 of 1,107** positions,
+with **95** repeated full forms and **275** unclassified
+positions. Within-line exact sequences common to both
+faces still number 12, 7, 3, 1 and 0 at lengths four
+through eight, respectively. Adding r11.6 contributes
+two newly classified adjacent pairs, neither with
+equal forms or bases. There are now 636 classified
+adjacent pairs.
