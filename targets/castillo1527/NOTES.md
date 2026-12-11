@@ -5353,3 +5353,40 @@ for initial in ("q", "?"):
             print(initial, first, second, best, winners)
     print(initial, outcomes)
 ~~~
+
+### Alternative settlement nouns in the first town clause
+
+Castillo’s letter of 26 May calls the settlements *pueblos*
+when attributing their founding to Francisco Hernández.
+Later in the same letter he calls them *çibdades*. Granada’s
+July council instrument likewise refers to *çibdades e
+villas e lugares* that were founded and settled. These
+supply alternatives for the referent even though the cipher
+appears to require a masculine plural.
+[Castillo, 26 May, PDF pp. 1–2](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2047.pdf#page=1)
+· [Granada council instrument, PDF p. 3](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2055.pdf#page=3)
+
+Compare the full frame *a unos … que están poblados de* with
+both outside-word masks, changing article and participle
+agreement for feminine candidates. *Pueblos* and *suelos*
+each cost two edits on either face. *Sitios* and *puertos*
+each cost three, *asientos* four, and *lugares* five.
+*Unas villas … pobladas* costs seven on the recto and
+six on the verso. *Unas çibdades … pobladas* costs nine
+and eight. The first clause alone leaves the two-edit
+tie with *suelos*. The parallel May dispatch and the
+exact second *pueblos* support the edition’s conjecture.
+
+~~~python
+from capacity_check import distance, normalize
+
+for noun, article, participle in (
+    ("pueblos", "unos", "poblados"), ("suelos", "unos", "poblados"),
+    ("sitios", "unos", "poblados"), ("puertos", "unos", "poblados"),
+    ("asientos", "unos", "poblados"), ("lugares", "unos", "poblados"),
+    ("villas", "unas", "pobladas"), ("çibdades", "unas", "pobladas"),
+):
+    phrase = normalize(f"a{article}{noun}queestan{participle}de")
+    print(noun, *(distance(mask, phrase) for mask in
+          ("aunossuebiosqueestanpo?ladosde", "aunossuebios?ueestan?o?lad?sde")))
+~~~
