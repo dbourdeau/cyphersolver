@@ -320,3 +320,25 @@ in *diliuerase* supplies no value for `TH`. Use
 (840, 246)–(896, 279) and (967, 244)–(994, 283)
 on the 1100 × 346 photograph.
 [Photograph of no. 25](https://cyphersolver.com/siena25_no25.jpg)
+
+### The supplied vowel in chonpr[e]so
+
+In line 1, the cross and the next three signs give
+`+ H S J`, *chon*. The next four are `Q X HL S`,
+*prso*. The crossed `X` is immediately followed by
+the hooked `HL`. There is no intervening sign
+with the horizontal head and two short feet of
+`PI`, the **e** in *questo* farther along this line.
+In line 3, the related *presa* has a written `PI`
+between `X` and `HL`.
+
+Keep the eight written signs in the copy and mark
+the editorial **e** in *chonpr[e]so*. The comparison
+locates the omission between **r** and **s**. It
+cannot distinguish deliberate abbreviation from
+a missed vowel by the writer.
+
+On the 1100 × 346 photograph use (230, 23)–(559, 75)
+for the first clause and the `PI` of *questo*.
+Compare L03, first group, in the sign transcription.
+[Photograph of no. 25](https://cyphersolver.com/siena25_no25.jpg)
