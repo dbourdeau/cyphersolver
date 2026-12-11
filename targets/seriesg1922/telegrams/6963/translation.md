@@ -1,0 +1,1 @@
+[…] And the complete [un]fitness of the newly arrived replacements […] [uniforms …] and [also the complete] absence of free rations, since […] the men [did not?] enter the calendar […] [lists? …]. […] Address of the commander of Division Fifteen, whom I ask to give the appropri[ate] [order …] [in the direction of …].

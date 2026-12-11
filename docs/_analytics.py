@@ -106,19 +106,20 @@ def stats(w, ent, ctx, n_sol, n_new, n_chk, n_key, n_tr, n_ct, days, sol_targets
 
 
 # ---- badges ------------------------------------------------------------------------------------------------------------
-TIERS = ['Bronze', 'Silver', 'Gold', 'Diamond']
-# (key, name, stat, unit singular/plural, thresholds for the four tiers, what it is for, glyph)
+TIERS = ['Bronze', 'Silver', 'Gold', 'Diamond', 'Master']
+NT = len(TIERS)
+# (key, name, stat, unit singular/plural, thresholds for the five tiers, what it is for, glyph)
 TRACKS = [
-    ('solver', 'Solver', 'sol', ('solution', 'solutions'), (1, 10, 50, 150), 'targets with a solution credit'),
-    ('breaker', 'Codebreaker', 'ct', ('ciphertext-only break', 'ciphertext-only breaks'), (1, 5, 20, 50), 'keys recovered from the cipher alone, on results they authored'),
-    ('checker', 'Checker', 'chk', ('check', 'checks'), (1, 10, 50, 120), 'independent checks of readings already here'),
-    ('finder', 'Discoverer', 'new', ('new cipher', 'new ciphers'), (1, 5, 25, 60), 'ciphers brought to the ledger'),
-    ('smith', 'Keysmith', 'key', ('key correction', 'key corrections'), (1, 3, 10, 20), 'values fixed in a key already published here'),
-    ('scribe', 'Scribe', 'scribe', ('transcription or identification', 'transcriptions and identifications'), (1, 10, 50, 120), 'transcriptions, and senders or dates identified'),
-    ('scout', 'Pathfinder', 'pt', ('pointer', 'pointers'), (1, 5, 20, 40), 'pointers to a source, a key or an edition'),
-    ('polyglot', 'Polyglot', 'n_lang', ('language', 'languages'), (2, 3, 5, 8), 'plaintext languages of the ciphers they solved'),
-    ('chrono', 'Time traveller', 'n_cent', ('century', 'centuries'), (2, 3, 5, 7), 'centuries of the dated ciphers they solved'),
-    ('regular', 'Regular', 'weeks', ('active week', 'active weeks'), (2, 4, 8, 12), 'weeks with at least one direct contribution'),
+    ('solver', 'Solver', 'sol', ('solution', 'solutions'), (1, 10, 50, 150, 400), 'targets with a solution credit'),
+    ('breaker', 'Codebreaker', 'ct', ('key recovered', 'keys recovered'), (1, 5, 20, 50, 100), 'keys recovered by cryptanalysis (from the ciphertext alone, from adjacent plaintext or from external plaintext), on results they authored'),
+    ('checker', 'Checker', 'chk', ('check', 'checks'), (1, 10, 50, 120, 300), 'independent checks of readings already here'),
+    ('finder', 'Discoverer', 'new', ('new cipher', 'new ciphers'), (1, 5, 25, 60, 150), 'ciphers brought to the ledger'),
+    ('smith', 'Keysmith', 'key', ('key correction', 'key corrections'), (1, 3, 10, 20, 40), 'values fixed in a key already published here'),
+    ('scribe', 'Scribe', 'scribe', ('transcription or identification', 'transcriptions and identifications'), (1, 10, 50, 120, 300), 'transcriptions, and senders or dates identified'),
+    ('scout', 'Pathfinder', 'pt', ('pointer', 'pointers'), (1, 5, 20, 40, 100), 'pointers to a source, a key or an edition'),
+    ('polyglot', 'Polyglot', 'n_lang', ('language', 'languages'), (2, 3, 5, 8, 12), 'plaintext languages of the ciphers they solved'),
+    ('chrono', 'Time traveller', 'n_cent', ('century', 'centuries'), (2, 3, 5, 7, 10), 'centuries of the dated ciphers they solved'),
+    ('regular', 'Regular', 'weeks', ('active week', 'active weeks'), (2, 4, 8, 12, 26), 'weeks with at least one direct contribution'),
 ]
 # 24x24 line glyphs, drawn in the medal's ink
 GLYPH = {
@@ -141,11 +142,11 @@ GLYPH = {
 
 
 METAL = {1: ('#f0b98a', '#c8834f', '#7a3f18'), 2: ('#ffffff', '#cfd6dc', '#7f8a94'),
-         3: ('#fff1b8', '#f2c45a', '#a87214'), 4: ('#f2fdff', '#8fdcf2', '#3a8fb4')}
+         3: ('#fff1b8', '#f2c45a', '#a87214'), 4: ('#f2fdff', '#8fdcf2', '#3a8fb4'), 5: ('#f3e3ff', '#a56bdc', '#4a1d86')}
 
 
 def tier_of(v, th):
-    return sum(v >= t for t in th)      # 0 = locked, 1..4
+    return sum(v >= t for t in th)      # 0 = locked, 1..5
 
 
 def medal(track, tier, size=56, cls='md'):
@@ -164,7 +165,7 @@ def badges(st):
     for key, name, stat, unit, th, tip in TRACKS:
         v = st.get(stat) or 0
         t = tier_of(v, th)
-        out.append((key, name, t, v, unit, th[t] if t < 4 else None, th, tip))
+        out.append((key, name, t, v, unit, th[t] if t < NT else None, th, tip))
     return out
 
 
@@ -176,8 +177,8 @@ def cabinet_html(st, honours=()):
     lis = []
     for key, name, t, v, unit, nxt, th, tip in earned + locked:
         u = unit[0] if v == 1 else unit[1]
-        if t == 4:
-            pb, nx = 100, f'Top tier. Diamond from {th[3]:,}'
+        if t == NT:
+            pb, nx = 100, f'Top tier. Master from {th[NT - 2]:,}'
         else:
             lo = th[t - 1] if t else 0
             pb = round(100 * (v - lo) / max(1, nxt - lo))
@@ -189,8 +190,8 @@ def cabinet_html(st, honours=()):
     hon = ''.join(f'<li class="hn" tabindex="0" data-tip="{e(tip)}">{medal(g, 3, 40, "md hm-" + g)}<div><p class="bn">{t}</p><p class="bv">{s}</p></div></li>'
                   for g, t, s, tip in honours)
     n = len(earned); pts = sum(b[2] for b in earned)
-    head = (f'<div class="cab-h"><p><b>{n}</b> of {len(TRACKS)} badges earned <span class="cmuted">&middot; {pts} of {4 * len(TRACKS)} tiers</span></p>'
-            f'<p class="cab-leg">' + ''.join(f'<span>{medal("top", i + 1, 18, "md")}{TIERS[i]}</span>' for i in range(4)) + '</p></div>')
+    head = (f'<div class="cab-h"><p><b>{n}</b> of {len(TRACKS)} badges earned <span class="cmuted">&middot; {pts} of {NT * len(TRACKS)} tiers</span></p>'
+            f'<p class="cab-leg">' + ''.join(f'<span>{medal("top", i + 1, 18, "md")}{TIERS[i]}</span>' for i in range(NT)) + '</p></div>')
     return (head + (f'<ul class="honours">{hon}</ul>' if hon else '') + f'<ul class="cabinet">{"".join(lis)}</ul>')
 
 
@@ -375,7 +376,7 @@ def badge_hall(sts, reg, href, avatar):
         cells = ''.join(f'<td class="n tc{t}">{tiers.get(t, 0) or "&middot;"}</td>' for t in (1, 2, 3, 4))
         rows.append(f'<tr><td class="bh-n">{medal(key, max(1, hi), 30, "md")}<span><b>{e(name)}</b><i>{e(tip)}; tiers at {", ".join(f"{x:,}" for x in th)}</i></span></td>{cells}'
                     f'<td class="bh-f">{faces}{more}</td></tr>')
-    head = '<tr><th>Badge</th>' + ''.join(f'<th class="n">{medal("top", i + 1, 16, "md")} {TIERS[i]}</th>' for i in range(4)) + '<th>Top holders</th></tr>'
+    head = '<tr><th>Badge</th>' + ''.join(f'<th class="n">{medal("top", i + 1, 16, "md")} {TIERS[i]}</th>' for i in range(NT)) + '<th>Top holders</th></tr>'
     return f'<div class="tw"><table class="ctable bhall"><thead>{head}</thead><tbody>{"".join(rows)}</tbody></table></div>'
 
 
@@ -417,7 +418,7 @@ def dashboard(ctx, sts, today, reg, href, avatar, model_counts):
 <figure class="dcard"><figcaption>Centuries of the ciphers</figcaption>{cents}</figure>
 </div>
 <h3 class="listhead" id="badges">Badges</h3>
-<p>Ten badges, each in four tiers: <b>Bronze</b>, <b>Silver</b>, <b>Gold</b> and <b>Diamond</b>. They come from the same credits as the table, so a new credit moves a person up at the next build. Each person&rsquo;s page shows their cabinet, with the progress to the next tier.</p>
+<p>Ten badges, each in five tiers: <b>Bronze</b>, <b>Silver</b>, <b>Gold</b>, <b>Diamond</b> and <b>Master</b>. They come from the same credits as the table, so a new credit moves a person up at the next build. Each person&rsquo;s page shows their cabinet, with the progress to the next tier.</p>
 {badge_hall(sts, reg, href, avatar)}
 </div>'''
 

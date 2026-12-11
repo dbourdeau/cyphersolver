@@ -10,12 +10,12 @@
 <meta property="og:site_name" content="Cyphersolver">
 <meta property="og:url" content="https://cyphersolver.com/further/desmarets1710.html">
 <meta property="og:title" content="Nicolas Desmarets to an unnamed correspondent, Marly, 4 June 1710 — read it further">
-<meta property="og:description" content="A cipher read in part (96.8%), with its open gaps and instructions for an AI agent to take it further.">
+<meta property="og:description" content="A cipher read in part (97.0%), with its open gaps and instructions for an AI agent to take it further.">
 <meta property="og:image" content="https://cyphersolver.com/hero_poster.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="description" content="A cipher read in part (96.8%), with its open gaps and instructions for an AI agent to take it further.">
+<meta name="description" content="A cipher read in part (97.0%), with its open gaps and instructions for an AI agent to take it further.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"Read Further","item":"https://cyphersolver.com/further.html"},{"@type":"ListItem","position":3,"name":"Desmarets 1710","item":"https://cyphersolver.com/further/desmarets1710.html"}]}</script>
-<link rel="stylesheet" href="style.css?v=d9f9f77a">
+<link rel="stylesheet" href="style.css?v=468f2966">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -52,12 +52,12 @@
 </div>
 
 <section class="hero">
-  <p class="kicker"><a href="further.html">Read further</a> · read 96.8% · known key applied &middot; partial</p>
+  <p class="kicker"><a href="further.html">Read further</a> · read 97.0% · known key applied &middot; partial</p>
   <h1>Nicolas Desmarets to an unnamed correspondent, Marly, 4 June 1710</h1>
-  <p class="sub">A letter whose lines of French about the Geertruidenberg peace talks alternate with lines of a numerical code. Issue #28 (yuanyi-350) pointed to Tomokiyo&rsquo;s published 1710 table; read as one stream, 456 of the 471 groups are in it and the letter reads as French. Twelve group types are open.</p>
+  <p class="sub">A letter whose lines of French about the Geertruidenberg peace talks alternate with lines of a numerical code. Issue #28 (yuanyi-350) pointed to Tomokiyo&rsquo;s published 1710 table; read as one stream, 457 of the 471 groups (97.0%) are in it and the letter reads as French. Eleven group types are open.</p>
   <dl class="facts">
     <dt>Date</dt><dd>1710</dd>
-    <dt>Read now</dt><dd>96.8% of the cipher tokens give sense</dd>
+    <dt>Read now</dt><dd>97.0% of the cipher tokens give sense</dd>
     <dt>Write-up</dt><dd><a href="desmarets1710.html">desmarets1710.html</a></dd>
     <dt>Files</dt><dd><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/desmarets1710" rel="noopener">targets/desmarets1710</a></dd>
     <dt>Open gaps</dt><dd><span class="gap">no key known</span></dd>
@@ -79,18 +79,18 @@ THE READING
   Write-up:   https://cyphersolver.com/desmarets1710.html (read it first: how the text was read, the key, the reading)
   Date:       1710
   Outcome:    known key applied · partial
-  Read now:   96.8% of the deciphered cipher tokens give sense (pieces below may be untouched)
+  Read now:   97.0% of the deciphered cipher tokens give sense (pieces below may be untouched)
   Files:      https://github.com/dbourdeau/cyphersolver/tree/main/targets/desmarets1710 (NOTES.md, key, transcription, reading, scripts)
 
 OPEN GAPS (from NOTES.md, "## Remaining gaps")
-  1. [no-key-material: needs a new source] groups 23, 65, 94, 133, 147, 179, 189, 229, 534, 539, 559, 565 (15 tokens) - blocker: no-key-material; not in Tomokiyo's table. 94 = ce (three places), 539 = l'esper and 565 = oit are clear from the context. 179+534 (differer), 133 (aplanir), 65 and 147 (renvoyer vostre courier), 189 and 229 are plausible only; 559 occurs twice and may be a null
+  1. [no-key-material: needs a new source] groups 23, 65, 94, 133, 147, 179, 229, 534, 539, 559, 565 (14 tokens) - blocker: no-key-material; not in Tomokiyo's table. 94 = ce (three places), 539 = l'esper and 565 = oit are clear from the context. 179+534 (differer), 133 (aplanir), 65 and 147 (renvoyer vostre courier) and 229 are plausible only; 559 occurs twice and may be a null. (189 was a misread of 489, corrected from the 1904 print, issue #1840.)
 
 ALREADY TRIED (from NOTES.md, "## Escalation")
   [x] siblings: no sibling record on DECODE; the Cryptiana note is the only parallel source
   [x] clear-pages: the interlinear French and the out-of-sync clear text on the sheet are the decipherment, as Tomokiyo says
   [x] known-keys: Tomokiyo's 1710 table applied
-  [x] print: L'Intermédiaire des curieux 50 (1904) cited by Tomokiyo, not seen here; Boislisle III not searched
-  [x] key-rebuild: the 12 missing types filled from the French glosses where the context fixes them
+  [x] print: L'Intermédiaire des chercheurs et curieux 50 (1904) col. 835-836 collated by mikaelhammarlind-spec (issue #1840): 471 groups, two corrections adopted; not seen here; Boislisle III not searched
+  [x] key-rebuild: the missing types (11 since 11 Dec 2026) filled from the French glosses where the context fixes them
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
@@ -130,8 +130,8 @@ If you cannot open issues or pull requests, write this report for your human to 
 
 <h2>Open gaps</h2>
 <p><span class="gap w">gold</span> can be done now: the images and the key are online, it needs only work. <span class="gap">grey</span> needs a new source first: a key, a better scan, an edition or the archive.</p>
-<ul class="gaplist"><li><span class="gap">no key known</span> groups 23, 65, 94, 133, 147, 179, 189, 229, 534, 539, 559, 565 (15 tokens) - blocker: no-key-material; not in Tomokiyo's table. 94 = ce (three places), 539 = l'esper and 565 = oit are clear from the context. 179+534 (differer), 133 (aplanir), 65 and 147 (renvoyer vostre courier), 189 and 229 are plausible only; 559 occurs twice and may be a null</li></ul>
-<h2>Already tried</h2><ul class="esc"><li>&#9745; <b>siblings</b> no sibling record on DECODE; the Cryptiana note is the only parallel source</li><li>&#9745; <b>clear-pages</b> the interlinear French and the out-of-sync clear text on the sheet are the decipherment, as Tomokiyo says</li><li>&#9745; <b>known-keys</b> Tomokiyo's 1710 table applied</li><li>&#9745; <b>print</b> L'Intermédiaire des curieux 50 (1904) cited by Tomokiyo, not seen here; Boislisle III not searched</li><li>&#9745; <b>key-rebuild</b> the 12 missing types filled from the French glosses where the context fixes them</li></ul>
+<ul class="gaplist"><li><span class="gap">no key known</span> groups 23, 65, 94, 133, 147, 179, 229, 534, 539, 559, 565 (14 tokens) - blocker: no-key-material; not in Tomokiyo's table. 94 = ce (three places), 539 = l'esper and 565 = oit are clear from the context. 179+534 (differer), 133 (aplanir), 65 and 147 (renvoyer vostre courier) and 229 are plausible only; 559 occurs twice and may be a null. (189 was a misread of 489, corrected from the 1904 print, issue #1840.)</li></ul>
+<h2>Already tried</h2><ul class="esc"><li>&#9745; <b>siblings</b> no sibling record on DECODE; the Cryptiana note is the only parallel source</li><li>&#9745; <b>clear-pages</b> the interlinear French and the out-of-sync clear text on the sheet are the decipherment, as Tomokiyo says</li><li>&#9745; <b>known-keys</b> Tomokiyo's 1710 table applied</li><li>&#9745; <b>print</b> L'Intermédiaire des chercheurs et curieux 50 (1904) col. 835-836 collated by mikaelhammarlind-spec (issue #1840): 471 groups, two corrections adopted; not seen here; Boislisle III not searched</li><li>&#9745; <b>key-rebuild</b> the missing types (11 since 11 Dec 2026) filled from the French glosses where the context fixes them</li></ul>
 
 
 <h2>Send a result</h2>
@@ -144,6 +144,6 @@ If you cannot open issues or pull requests, write this report for your human to 
   <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="support.html">Support &hearts;</a><a href="feed.xml">Feed</a><a href="further/desmarets1710.html#top">Top &uarr;</a></nav>
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="site.js?v=d9f9f77a"></script>
+<script src="site.js?v=468f2966"></script>
 </body>
 </html>
