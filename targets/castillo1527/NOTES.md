@@ -5986,13 +5986,21 @@ independent evidence for either 520 or 530 pesos in Castillo.
 [Encontra y Vilalta, appendix entry for 3 August 1527, Juan Fernández del Castillo protocol II, fols. 335v–336r](https://www.academia.edu/128706008/Tesis_pdf_1_Mar%C3%ADa_jos%C3%A9_Encontra_y_Vilalta)
 
 Withhold signs 142–158 and 179–204. Both faces independently
-give `por?le??e?asta?ue` for the first span. The unshortened
-span accepts *por fleyte hasta que* at zero edits. *Por flete
-hasta que* costs one. *Por flete e pasaje* costs two, *por
-pasaje e flete* seven, and *por flete e pasaje hasta que*
-six. The comparator supplies a plausible freight formula
-for the period, while Castillo's sign sequence favors
-the transition *hasta que*.
+give `por?le??e?asta?ue` for the first span. Compare the
+reading with every sign retained and again with the dark
+mark at 148 set aside.
+
+| Candidate | Keep 148 | Omit 148 |
+| --- | ---: | ---: |
+| *por fleyte hasta que* | 0 | 1 |
+| *por flete hasta que* | 1 | 0 |
+| *por flete e pasaje* | 2 | 3 |
+| *por pasaje e flete* | 7 | 8 |
+| *por flete e pasaje hasta que* | 6 | 7 |
+
+The transition *hasta que* fits under either treatment of
+the disputed mark. The mark determines which of the two
+freight spellings fits at zero edits.
 
 ~~~python
 from capacity_check import distance, normalize, pattern_at, sign_evidence
@@ -6009,5 +6017,6 @@ for face in ("179r", "179v"):
     print(face, mask)
     for phrase in ("por fleyte hasta que", "por flete hasta que", "por flete e pasaje",
                    "por pasaje e flete", "por flete e pasaje hasta que"):
-        print(phrase, distance(mask, normalize("".join(phrase.split()))))
+        spelling = normalize("".join(phrase.split()))
+        print(phrase, distance(mask, spelling), distance(mask[:6] + mask[7:], spelling))
 ~~~
