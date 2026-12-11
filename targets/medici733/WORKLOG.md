@@ -247,3 +247,5 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 2026-12-12 — Used the 734 key to check all disjoint one-sign differences at widths four through eight. Six of 85 four-sign comparisons decode identically, as does the single seven-sign comparison.
 
 - 2026-12-12 — Checked the different predecessors of the longest cross-face repeat and searched for independent substitutions of their two families. Only the original positions match in windows three signs or longer.
+
+- 2026-12-12 — Counted projected repeats of bases and marks. At widths six through nine every sufficiently marked match differs in at most one whole sign.

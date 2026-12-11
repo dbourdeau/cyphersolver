@@ -1106,3 +1106,56 @@ for width in range(2, 9):
     print(width, sorted(witnesses))
 PY
 ~~~
+
+### Comparing repeated sequences of bases and marks
+
+Compare disjoint fully classified windows after
+projecting each sign to its base or to its mark.
+For the marks, require at least three marked signs
+in the window to avoid counting runs of unmarked
+forms. The entries below count window pairs.
+
+| Width | Same bases | Same marks | Same marks but different full signs |
+| --- | ---: | ---: | ---: |
+| 4 | 31 | 20 | 17 |
+| 5 | 16 | 6 | 4 |
+| 6 | 6 | 7 | 5 |
+| 7 | 3 | 5 | 4 |
+| 8 | 1 | 2 | 2 |
+| 9 | 0 | 1 | 1 |
+| 10 | 0 | 0 | 0 |
+
+The longest sequence of matching marks is the
+nine-sign comparison at r9.19/r19.2. Its only
+differing bases are the overbarred cup and
+overbarred curl. At width seven the comparison
+at r10.16/v5.3 also preserves every mark, with
+the sole base difference at its opening
+left-open or right-open curled bracket. All
+mark matches at widths six through nine have
+at most one full-sign difference. Much of the
+long agreement in marks therefore accompanies
+agreement in the whole shapes. The count
+supplies no independent decoding of the marks.
+
+~~~python
+from collections import Counter, defaultdict
+from itertools import combinations
+
+from last_line import transcription
+
+rows = list(transcription())
+for width in range(4, 11):
+    for column in (6, 7):
+        groups = defaultdict(list)
+        for i in range(len(rows) - width + 1):
+            window = rows[i:i + width]
+            forms = tuple(row[5] for row in window)
+            components = tuple(row[column] for row in window)
+            if window[0][0] == window[-1][0] and "?" not in forms:
+                if column == 6 or sum(c != "none" for c in components) >= 3:
+                    groups[components].append((i, forms))
+        counts = Counter(sum(x != y for x, y in zip(a, b)) for group in groups.values()
+                         for (i, a), (j, b) in combinations(group, 2) if j - i >= width)
+        print(width, column, sum(counts.values()), sum(counts.values()) - counts[0])
+~~~
