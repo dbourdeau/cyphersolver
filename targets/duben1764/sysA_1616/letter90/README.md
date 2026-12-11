@@ -127,3 +127,12 @@ The [91L comparison table](91l-third-reading.tsv) records tentative visual prefe
 - **91L02 g3 is 218.** The last digit has a small loop and low return, similar to the 8 of g2. Both keys give *de*, consistent with *réciprocité de la part de celle-ci*. The variant 217 also gives *de* in C02 but has a different value in Kvant's table.
 - **91L04 g6 is 683.** The initial digit has the open, rising curve of the two 6s in 609 on this line. Compare the short head of the initial 5 in 583 at g15. Kvant's key reads both 683 and 583 as *se*, the first syllable of the proposed *semblant*. C02 lacks 683.
 - **91L04 g8 and g17 have nearly identical final digits.** They are rounded with openings at left, perhaps the scribe’s open 3. With 143, both keys give B. The nearby groups can then read *semblant* in D's first occurrence if the next disputed group is 472 = *nt*. The latter group has an open rounded ending visually closer to the final group of the line (470 in both copies). Keep the exact digits and the repetition provisional.
+
+### 91L05–08
+
+For these comparisons use x=390–3340 on the same folio 91 image and y=1410–1560, 1590–1740, 1760–1900 and 1930–2070 for lines 5–8.
+
+- **91L05 g12 = 435 (mi).** The final 5 has a short hooked head like the final digit of 505 earlier in the line. There is no long descender like the one on the 9 immediately before 526. Both keys give *mi*. With the surrounding groups in D's *premiers*, the replacement yields literal `premiere` (526 435 261 279) in Kvant's key, closer to the proposed reading.
+- **91L06 g8 = 78.** Just after the ruling the second digit loops back, unlike the open top and extending crossbar of 4 in the following 421. Kvant's key gives *i*. This removes the unknown 74 from D's *Mais*, although the raw string with 421 and 370 is `imas`.
+- **91L07 g12 = 453 (ni).** Its last digit has the curved upper and lower strokes of open 3, like the last digit in 183 later on the line. Both keys give *ni*. With 499 453 448, Kvant's replay gives *Panin* exactly.
+- **91L08 g13–14 = 553 223.** Both terminal digits open to the left, unlike the oval ending of the following 220. Kvant's key gives *r des*, so the sequence 421 552 540 553 223 220 660 262 gives *marquer des doutes*. D had supplied *des* over a group it copied as a second 220. C02 agrees on *r* and assigns only *s* to 223.
