@@ -242,3 +242,5 @@
 - 2026-12-12 — Audited the current cipher alignment for single-letter expansions. Hallmos and gobrnador are the two matching cases. Checked the gap in hallmos against the native recto.
 
 - 2026-12-12 — Rebuilt the context around hallmos from each face outside 321–345 and tested all one-letter insertions. Both Spanish models place hallamos first, in agreement with the 26 May letter.
+
+- 2026-12-12 — Ranked every single-letter completion of gobrnador, both alone and in the independently reconstructed sin … e a frame. Both Spanish models select gobernador.

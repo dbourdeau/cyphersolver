@@ -7325,3 +7325,57 @@ for corpus in ("Golden Age", "regional"):
           round(scores["ashallamosque"] - scores["ashallemosque"], 3))
 PY
 ~~~
+
+### Ranking all one-letter completions of gobrnador
+
+Withhold the recto office title and the whole verso
+phrase at 543–566. The remaining accepted words give
+`auansingobrnadoreamuimal` when both faces contribute.
+The verso alone supplies all nine letters of
+`gobrnador` while leaving one letter of *sin* open.
+The reduced recto alone gives `?o?rnador`.
+
+Insert each model letter in all ten slots around or
+within `gobrnador`. Both Spanish models rank
+*gobernador* first among 231 distinct forms, both
+in isolation and within *sin … e a*. The runner-up
+is *gobrinador* in all four tests. The contextual
+lead is 8.850 log-score units in the Golden Age
+model and 12.800 in the regional model. These
+comparisons extend the vocabulary check to all
+single-letter insertions. The score ranks the
+expansions conditional on the nine reconstructed
+letters and leaves the missing manuscript vowel
+editorial.
+
+~~~sh
+python - "$sample/corrected.txt" <<'PY'
+import sys
+from pathlib import Path
+
+from capacity_check import pattern_at, sign_evidence
+from freight_check import lm
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+outside = [w for w in rows("word_alignment.tsv")
+           if all(int(w["last"]) < a or int(w["first"]) > b for a, b in ((356, 365), (543, 566)))]
+mask, _ = pattern_at(signs, sign_evidence(signs, outside), 543, 566)
+assert mask == "auansingobrnadoreamuimal"
+word = mask[6:15]
+regional = lm.norm(Path(sys.argv[1]).read_text(encoding="utf-8"), "early", False)
+for corpus in ("Golden Age", "regional"):
+    models = {n: (lm.load("es-golden-age-nospace", order=n) if corpus == "Golden Age"
+                  else lm.DenseLM.build(regional, n, lm.alphabet("early", False)))
+              for n in range(1, 6)}
+    candidates = {word[:i] + c + word[i:] for i in range(len(word) + 1) for c in models[5].alpha}
+    for left, right in (("", ""), (mask[3:6], mask[15:17])):
+        scores = {}
+        for candidate in candidates:
+            text = left + candidate + right
+            scores[candidate] = sum(models[min(i + 1, 5)].score(text[max(0, i - 4):i + 1])
+                                    for i in range(len(text)))
+        first, second = sorted(scores, key=scores.get, reverse=True)[:2]
+        print(corpus, left, right, len(scores), first, second, round(scores[first] - scores[second], 3))
+PY
+~~~
