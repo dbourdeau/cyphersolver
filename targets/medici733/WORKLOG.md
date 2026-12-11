@@ -104,3 +104,5 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 12 December 2026. Compared two curly marks on verso lines 1 and 7 with recto examples. Classified v1.23 and provisionally classified v7.14.
 
 - 12 December 2026. Compared the cross at v4.25 and the probable crossed seven at v9.5 against both scans. Replayed the export and the randomized repeat comparison.
+
+- 12 December 2026. Assigned the overbarred forms at r13.26 and v11.10 after checking both scans. The curled squares at v10.23 and v15.19 remain open.

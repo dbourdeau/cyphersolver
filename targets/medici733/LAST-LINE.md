@@ -216,3 +216,26 @@ assigns 861 of 1,104 positions. The observed cross-face repeat
 counts are unchanged. In the rerun of `repeat_control.py`, one
 of 3,000 controls reaches the observed count at length seven,
 and none reaches the observed counts at lengths three to six.
+
+## Two overbars visible through overlapping ink
+
+At r13.26 (x1068, y956), a short foreground upright passes through
+a horizontal below a detached overbar. A longer hooked stroke
+belongs to the verso. The resulting form matches the overbarred
+cross at r2.23. At v11.10 (x497, y831), the foreground horizontal
+ends at a right upright and bears an overbar, as at r16.21.
+The two upper ticks and the lower loop have darker recto
+counterparts and were excluded.
+
+The proposed pair of curled squares at v10.23 and v15.19 stays
+open. At v10.23 the tall stroke along the square's left edge
+continues into reverse-side ink. At v15.19 the visible lower box
+and top strokes do not establish that same junction. The curl
+alone is insufficient to pair them.
+
+Run `python inspect_signs.py SCANS overbars.png --context
+r13.26 r2.23 v11.10 r16.21 v10.23 v15.19` for the views.
+The export now classifies 863 of 1,104 positions. The repeat
+control reproduces the same observed counts, with one of 3,000
+controls matching the length-seven count and none reaching the
+counts at lengths three through six.
