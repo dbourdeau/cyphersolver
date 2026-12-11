@@ -411,3 +411,27 @@ Use (45, 81)–(570, 121) on the 1100 × 346
 photograph and compare the first and fourth
 groups of L03.
 [Photograph of no. 25](https://cyphersolver.com/siena25_no25.jpg)
+
+### The blotted vowel in Chasole
+
+In L06 the itinerary group `F + H F? HL S 9 PI`
+starts with a clear `F` before the cross and double
+upright. The next sign, after those two, is obscured
+by a heavy patch. Its rising stroke remains visible,
+but its rightward stroke is difficult to separate
+from the dark ink. The following four signs give
+*sole*.
+
+The cross and double upright also occur together
+in *Radichondoli* on L05, where they read *ch*.
+The opening `F` of the L06 group supplies the
+preposition *a*. Taking the blotted sign as another
+`F` gives *a Chasole*, which fits the itinerary.
+The place name supports the vowel, while the
+letterform alone leaves it tentative.
+
+Use (365, 160)–(565, 200) on the 1100 × 346
+photograph for the L06 group. The cross and
+double upright in *Radichondoli* are in the
+fourth group of L05 in the sign transcription.
+[Photograph of no. 25](https://cyphersolver.com/siena25_no25.jpg)
