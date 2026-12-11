@@ -182,3 +182,19 @@ grouped with the known ring bearing a curl above.
 To check the new assignment, run `python inspect_signs.py SCANS
 lower-ring.png v10.8 r10.20 r10.21 v2.28`. The export now assigns
 857 of 1,104 positions.
+
+## Two curled forms on the verso
+
+At v1.23 (x961, y189), the left upright sends an arm to the right
+and has a rising curl above it, as at r7.30. The oblique descending
+below the arm coincides with darker recto writing. At v7.14
+(x600, y590), the upright rises from a horizontal foot extending left,
+and bears a rising curl above and to the right, as at r5.17. A
+recto upright overlaps the right end of the foot. The assignment
+at v7.14 is probable because of that overlap. At v1.26, only one
+lower dot is clearly separable, so the sign stays outside the
+family with two dots below.
+
+Run `python inspect_signs.py SCANS curled.png v1.23 r7.30 v7.14
+r5.17 v1.26 v3.5` to reproduce the comparison, and `python
+last_line.py` for the resulting 859 assignments in 1,104 positions.
