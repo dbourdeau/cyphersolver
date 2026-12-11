@@ -634,3 +634,7 @@ For No. 85 (the three files of 21 Nov 2026). The doubts of No. 88 are in the sec
 ## Dispatch No. 55, 22 June 1811
 
 The Department's deciphered copy preserves its clerk's attempted reading of the seven groups omitted by Ford on p. 116. Cernovodeanu supplied the meaning in 1998. The [manuscript and print comparison](beling/no55_2026-11-23/SOURCES.md) identifies the source of the sixth group and gives a code-sheet basis for a conjectural correction of the first. [Transcriptions and replay](beling/no55_2026-11-23/README.md).
+
+## Dispatch No. 51, 26 May 1811
+
+The period decipherment on frames 0082–0083 spells “Dutchy of Oldenburg” where the cipher on 0084 gives marked 1270 followed by 584. WE028 lists punctuation and *hy* at those slots. The separate closing cipher on 0085, omitted by Ford, has a partial reading using the surviving sheet. In particular, 195 and 760 give *hope* and *trust*. The right edge is dark, and the proposed *President*, *before* and *England* remain marked. [Manuscript comparison, group transcription and key replay](texts/no51_0085_collation.md).
