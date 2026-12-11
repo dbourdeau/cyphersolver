@@ -1053,6 +1053,17 @@ point touches the upright, so s remains provisional.
 The replay gives `e{dnx}{akt}raordi{dnx}ari{is}`. A loose sheet
 covers this run in frame 3.
 
+The nine-cell group after *ohn mein* (frame 4 x=1443–1532,
+y=1227–1243) fits *vorwissen*. Its fifth through seventh
+cells are three lower-right corners in succession. The fifth
+is bare, and the sixth has a distinct dark spot inside the
+angle, just left of the upright. The corresponding mark
+in the seventh is weaker. The first bracket and the
+lower-left corner have interior traces, but the two points
+required for v and w cannot be counted separately. The
+replay gives `{blv}{eoy}r{cmw}is{is}e{dnx}`. The overlap
+obscures this run in frame 3.
+
 Immediately after *ohn mein* and the probable cipher
 word *vorwissen*, frame 4 x=1531–1664, y=1235–1267
 appears to read clear *es an zu nemen*. The following
