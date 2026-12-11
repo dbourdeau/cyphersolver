@@ -11,7 +11,7 @@ stem, an ending or a syllable), so DIVIDED is False and words are counted over t
 import os, re, sys, json, hashlib
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-DOCS = ('6731', '6730', '6806', '6841', '6655', '6756', '7020', '7169', '6559', '7168', '6850', '6843', '6732')
+DOCS = ('6731', '6730', '6806', '6841', '6655', '6756', '7020', '7169', '6559', '7168', '6850', '6843', '6732', '6258', '6408', '6419')
 DIVIDED = False
 POLYPHONY = {}
 SOURCES = {'key': 'key.tsv, sheet_keys.tsv', 'transcription': 'texts/<doc>_sheet.txt', 'reading': 'texts/<doc>_reading.md'}
@@ -50,10 +50,16 @@ def body(doc):
         if doc == '6559':
             line = line.replace('9077[1|0]', '90771')
         groups.extend(line.split())
-    width = 5 if doc in ('6655', '6559') else 4
+    width = 5 if doc in ('6655', '6559', '6258', '6408', '6419') else 4
     if not all(g.isdigit() and len(g) == width for g in groups):
         raise ValueError(f'{doc}: check the group transcription')
     stream = ''.join(groups[1:])
+    # Preserve the residue on the sheet and in the decryption. Its function is unknown.
+    tail = {'6258': '614', '6408': '294'}.get(doc)
+    if tail:
+        if not stream.endswith(tail):
+            raise ValueError(f'{doc}: unexpected terminal digits')
+        stream = stream[:-len(tail)]
     if len(stream) % 4:
         raise ValueError(f'{doc}: incomplete four-digit unit')
     return groups[0], [stream[i:i+4] for i in range(0, len(stream), 4)]

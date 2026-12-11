@@ -112,3 +112,17 @@ fields record DECODE, Tomokiyo, Lasry, the editions and the literature as checke
 
 No earlier reading of these four sheets was found. `prior_solution.exists` stays "unknown" because neither the 1920
 volume of the PISM series nor every Polish-Romanian or Polish-Yugoslav documentary edition was searched in full text.
+
+## Budapest, Paris and Riga, 11 December 2026
+
+The Cyphersolver catalogue listed 6258, 6408 and 6419 as open. In the repository PR search, 6419
+returned two unrelated Mediceo discussions. Searches for 6258, 53984, 6408, 48778, 49533 and 57352
+returned nothing. Issue searches for 53984, 48778 and 57352 also came up empty. GitHub code and
+Zenodo searches paired “53984/II” with Budapest, “49533/II” with Dowbor and “57352/II” with Riga.
+No corresponding decipherment appeared.
+
+Web searches used “53984/II” “Ukraińców” Rumunję 1920 depesza “naddnieprzańskich”, “48778” “49533”
+Dowbor 1920 “wizy” pułkownikowi rozejmu Wrangla, “udzielenie wizy” “wskutek zawarcia rozejmu” 1920
+Wrangla telegram Paryż Kuliński, “57352/II” “Ryga” Matuszewski 1920 depeszy, “57352” “sprawdzić
+i powtórzyć” 14 grudnia 1920 Matuszewski szyfr 640 and “I.301.8.640” “Riga” 57352 Polish cipher
+December 14 1920. No earlier reading was identified. The limits on the searches above still apply.

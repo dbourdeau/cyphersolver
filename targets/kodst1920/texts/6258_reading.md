@@ -1,0 +1,5 @@
+# 6258 (55458, 26 Nov 1920) · Polish reading
+
+## Reading
+
+Na tam. nr […] z [11?] bm. [Wysyłka?] naddniepr[zańskich] Ukraińców do […]y nie jest ze względu na obecną sytuac[j]ę polit[yczn?]ą i militarną do przeprowadzenia. Ukraińców naddnieprzańsk[ich] należałoby wysłać [też?] przez Rumun[j]ę. […]

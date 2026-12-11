@@ -81,12 +81,12 @@ def main():
     for doc, k in K.items():
         ind, gs = body(doc)
         lp, c = full_lp, full_c
-        if doc in ('6655', '7020', '7169', '6559', '7168'):
+        if doc in ('6655', '7020', '7169', '6559', '7168', '6258', '6408', '6419'):
             # Remove a member's recorded counts for the retrospective refit. The
             # old frame omitted damaged groups and the joined pair on the Lida copy.
             c = full_c.copy()
             for i, g in enumerate(gs, 1):
-                if i in {'6655': (12, 13), '7169': (23, 27, 28), '6559': (37, 38)}.get(doc, ()):
+                if i in {'6655': (12, 13), '7169': (23, 27, 28), '6559': (37, 38), '6419': (9, 10)}.get(doc, ()):
                     continue
                 c[int(''.join(k['tau'][int(x)] for x in g))] -= 1
             if c.min() < 0:

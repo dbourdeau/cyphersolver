@@ -1,6 +1,6 @@
-# Kod St I, the Polish General Staff code of 1919-1920: thirteen outgoing telegrams, January to September 1920
+# Kod St I, the Polish General Staff code of 1919-1920: sixteen outgoing telegrams, January to December 1920
 
-Status: read in part. The thirteen messages yield 246 of 315 cipher words (78.1%). Seven have matching outgoing drafts (for 6732, the draft of the order 279/II).
+Status: read in part. The sixteen messages yield 296 of 387 cipher words (76.5%). Seven have matching outgoing drafts (for 6732, the draft of the order 279/II).
 A related order helps with 6756. The order corresponding to 7169 and a question from 6559 were already in print.
 The two short messages listed as read meet the short-text floor. The counts below exclude clear text.
 
@@ -15,6 +15,9 @@ The two short messages listed as read meet the short-text floor. The counts belo
 | [7020](texts/7020_reading.md) | 25400a/II | 18 Jun 1920 | First Army Command | 18 | 3 | 83.3% | read in part | [English](texts/7020_translation.md) |
 | [6559](texts/6559_reading.md) | 38555/II | 26 Aug 1920 | Helsinki | 45 | 17 | 62.2% | read in part | [English](texts/6559_translation.md) |
 | [7169](texts/7169_reading.md) | 7401/III | 12 Jul 1920 | Lida | 76 | 12 | 84.2% | read in part | [English](texts/7169_translation.md) |
+| [6258](texts/6258_reading.md) | 53984/II | 26 Nov 1920 | Budapest | 32 | 11 | 65.6% | read in part | [English](texts/6258_translation.md) |
+| [6408](texts/6408_reading.md) | 49533/II | 29 Oct 1920 | Paris for Dowbor | 23 | 6 | 73.9% | read in part | [English](texts/6408_translation.md) |
+| [6419](texts/6419_reading.md) | 57352/II | 14 Dec 1920 | Riga for Matuszewski | 17 | 5 | 70.6% | read in part | [English](texts/6419_translation.md) |
 | [7168](texts/7168_reading.md) | 29198/II | 12 Jul 1920 | Bucharest | 13 | 7 | 46.2% | read in part | [English](texts/7168_translation.md) |
 | [6850](texts/6850_reading.md) | Ew/4 12480/II | 30 Mar 1920 | Belgrade | 17 | 6 | 64.7% | read in part | [English](texts/6850_translation.md) |
 | [6843](texts/6843_reading.md) | Ew/5 11970/II | 21 Mar 1920 | Bucharest | 29 | 9 | 69.0% | read in part | [English](texts/6843_translation.md) |
@@ -30,7 +33,7 @@ adjacent plaintext. No historical key or code book was found.
 The messages are typed office sheets in CAW-WBH (Centralne Archiwum Wojskowe, Wojskowe Biuro Historyczne), Warsaw,
 Naczelne Dowództwo WP, Oddział II, I.301.8.640 and 652, with surviving drafts in the Cipher Bureau files I.301.8.630 and 647.
 Each sheet has a clear preamble (address, register number, date), an indicator group, the body in groups of four digits
-(five on 6655 and 6559), and a clear footer (Warsaw date, "Szyfrował", "Szef Biura Szyfrowego", "Hughes" or radio station, "Nadać").
+(five on 6258, 6408, 6419, 6559 and 6655), and a clear footer (Warsaw date, "Szyfrował", "Szef Biura Szyfrowego", "Hughes" or radio station, "Nadać").
 Each draft is the Supreme Command's printed form with the subject, addressee, register number, the "Szyfrowano"
 stamp and the text of the telegram as drafted.
 
@@ -45,6 +48,9 @@ stamp and the text of the telegram as drafted.
 | 7020 | [640 part 4, pp. 32–33](https://web.archive.org/web/20200703135132id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_4.pdf#page=32) | 647 part 1, p. 98. Incoming request p. 99 | 1360 | 30 |
 | 6559 | [640 part 6, p. 50](https://web.archive.org/web/20200704003406id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_6.pdf#page=50) | Pepłoński, note 58, partial | 58739 | 75 |
 | 7169 | [640 part 4, p. 129](https://web.archive.org/web/20200703135132id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_4.pdf#page=129) | Jędrzejewicz, pp. 140–141 | 1380 | 151 |
+| 6258 | [640 part 1, p. 36](https://web.archive.org/web/20200703142354id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_1.pdf#page=36) | No matching plaintext | 55822 | 63 |
+| 6408 | [640 part 3, p. 70](https://web.archive.org/web/20200703132419id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_3.pdf#page=70) | No matching plaintext | 64288 | 43 |
+| 6419 | [640 part 2, p. 57](https://web.archive.org/web/20200703132857id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_2.pdf#page=57) | No matching plaintext | 69322 | 35 |
 | 7168 | [640 part 4, PDF p. 128](https://web.archive.org/web/20200703135132id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_4.pdf#page=128) | No draft found (629, 630, 647 searched by register number) | 5673 | 21 |
 | 6850 | [652 part 2, PDF p. 159](https://web.archive.org/web/20200706015906id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_652_2.pdf#page=159) | No draft found; Hughes tape on the page | 5487 | 33 |
 | 6843 | [652 part 2, PDF p. 140](https://web.archive.org/web/20200706015906id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_652_2.pdf#page=140) | No draft found; Hughes tape on the page | 1764 | 46 |
@@ -89,6 +95,10 @@ Scans: WBH published the PDFs of these files in 2020; the links here go to the I
 
 - **6732, Vienna, 21 January (Vienna sheet of 279/II).** "Buy the books: Fleissner, Handbuch der Kryptographie, Vienna 1881." The draft's item 3 asks for "the work on ciphers" by that title. The same number carries orders for other cipher books to Paris, Rome and Washington; those sheets are not in this target.
 
+- **6258 · 55458 · Warsaw → Budapest, 26 Nov 1920.** Warsaw says a transfer of Ukrainians to an unnamed destination is impracticable and suggests a route through Romania.
+- **6408 · 48778 · Warsaw → Paris for Dowbor, 29 Oct 1920.** A request concerning a colonel, possibly a visa, is refused following the armistice. An order to send an unspecified group to Wrangel follows.
+- **6419 · 57352 · Warsaw → Riga for Matuszewski, 14 Dec 1920.** Warsaw asks the mission to check and repeat the end of an earlier telegram. The quotation identifying where to begin remains unread.
+
 ## The system: Kod St I
 
 A four-digit code whose digits are enciphered by a substitution of the ten digits.
@@ -113,7 +123,7 @@ A four-digit code whose digits are enciphered by a substitution of the ten digit
 - **Key-change groups.** A group of one repeated digit inside a telegram (55555, 4444, 6666) switches to another key:
   before it the text fits the telegram's key, after it the fit falls to chance, and in 19 segments of the 1920 frame
   the new key is that of another day of the same list. In I.301.8.652 the sheet of 269/II (21 January 1920) changes
-  key at the group 6666. None of the nine telegrams here has a key change.
+  key at the group 6666. None of the sixteen telegrams here has a key change.
 - **One code all year.** The 1920 sheets of I.301.8.640 (June-December) were brought into one common digit frame:
   299 telegrams, 22,954 units, 3,801 distinct. The January-March sheets of I.301.8.652 map onto that vocabulary with
   no plaintext (43 of 48 sheets pass; The key), so the code book did not change during 1920; only the key lists did.
@@ -139,14 +149,17 @@ digit, and a score 15 above the best of 10 searches on the same groups with thei
 | 7020 | 8312064975 | 72.98 | 53.67 | 2.26 | 29 of 30 | pass |
 | 6559 | 1690827354 | 90.55 | 110.11 | -52.94 | 67 of 75 | pass |
 | 7169 | 8192036754 | 250.69 | 278.20 | -208.64 | 144 of 151 | pass |
+| 6258 | 7081263549 | 120.37 | 104.89 | -44.60 | 61 of 63 | pass |
+| 6408 | 8702914356 | 97.04 | 80.44 | -22.19 | 43 of 43 | pass |
+| 6419 | 9830716452 | 54.12 | 48.06 | -7.20 | 33 of 35 | pass |
 | 7168 | 0956831427 | 36.95 | 22.06 | 8.56 | 21 of 21 | pass |
 | 6850 | 6350974128 | 57.83 | 48.92 | -1.63 | 30 of 33 | pass |
 | 6843 | 9326471850 | 79.27 | 66.97 | -25.50 | 43 of 46 | pass |
 | 6732 | 6548031729 | 27.99 | 28.02 | 2.92 | 28 of 31 | pass |
 
-For 6559, 6655, 7020, 7168 and 7169 the published frame includes the sheets themselves. The refit subtracts their own recorded
+For 6258, 6408, 6419, 6559, 6655, 7020, 7168 and 7169 the published frame includes the sheets themselves. The refit subtracts their own recorded
 counts before each search, omitting positions absent from the original counts
-(6559 positions 37–38, 6655 positions 12–13 and 7169 positions 23 and 27–28).
+(6419 positions 9–10, 6559 positions 37–38, 6655 positions 12–13 and 7169 positions 23 and 27–28).
 This is a retrospective check of the recorded substitutions. It does not validate the pencil insertion.
 On 6655 the indicator occupies five digits. The proposed insertion gives 220 body digits in transmission
 groups of five, divided into 55 groups of four for the code.
@@ -154,15 +167,15 @@ groups of five, divided into 55 groups of four for the code.
 The one group of 6731 outside the vocabulary is *stycznia* (January): the frame has no January telegram, and the
 group occurs 9 times in the stripped sheets of I.301.8.652 (copies counted each time).
 
-**Code values.** [key.tsv](key.tsv) lists the 346 units used here, including the open 2906. A means two plaintext places or one with
+**Code values.** [key.tsv](key.tsv) lists the 496 units used here, including 30 open entries. A means two plaintext places or one with
 supporting contexts. B means a natural cut at one place or a recurring contextual pattern. C marks tentative
 cuts and conjectures. A draft can establish a whole word without settling the cut inside it. Positions in the
 evidence column identify the catalogue number or the draft register, segment numbered from zero and position
-numbered from one. For 6442 the reference is the print alignment. For 6559, 6655, 7020 and 7169 it is the outgoing draft
+numbered from one. For 6442 the reference is the print alignment. For 6559 and 7169 the references identify the printed passages. For 6655 and 7020 it is the outgoing draft
 aligned to the sheet. The other drafts include 269/II (630/1 p. 32), 3831A/II (647/1 p. 121) and 3897A/II
 (647/2 p. 19). The before_652 column records the older value before work on the January–March sheets.
 
-Five signs appear to specify the length of the preceding stem. The key records the part used, with a caret and the proposed length, from three to seven, in the next row. The drafts support *opie-sza-łość*, *wysłan-y* and *wyszkol-ić*. Compare *Ło-ty-sza-mi*
+Several signs appear to specify the length of the preceding stem. The key records the part used, with a caret and the proposed length, from three to seven, in the next row. The drafts support *opie-sza-łość*, *wysłan-y* and *wyszkol-ić*. Compare *Ło-ty-sza-mi*
 in 7164, *wysłany* in 3831A/II and *prowadz-ić* in 6442. The full headwords and the generality of this rule
 remain uncertain. These signs contribute no separate letters to these readings.
 
@@ -210,6 +223,9 @@ and 1 a number; the group 0374 is left unread. The single-occurrence draft cuts 
 | 6843 | [Polish reading](texts/6843_reading.md) | [English translation](texts/6843_translation.md) |
 | 6732 | [Polish reading](texts/6732_reading.md) | [English translation](texts/6732_translation.md) |
 | 7169 | [Polish reading](texts/7169_reading.md) | [English translation](texts/7169_translation.md) |
+| 6258 | [Polish reading](texts/6258_reading.md) | [English translation](texts/6258_translation.md) |
+| 6408 | [Polish reading](texts/6408_reading.md) | [English translation](texts/6408_translation.md) |
+| 6419 | [Polish reading](texts/6419_reading.md) | [English translation](texts/6419_translation.md) |
 
 Departures from the key output, all marked:
 
@@ -258,6 +274,20 @@ Departures from the key output, all marked:
 
 - 6732 (Vienna sheet). The draft (630/1 PDF p. 79, item 3) asks for "the work on ciphers" by Fleissner; the telegram is the clerk's shortened order. *książ[ki]*: the stem książk- plus the ending unit ki (wal-ki, zwło-ki) doubles the k. *Handbu[ch]*: an entry beginning hand- cut to four letters, then bu and the ending unit ych. The Paris, Rome and Washington sheets of 279/II carry other titles and are not in this target.
 
+- 6258. The two attempts at the adjective for Dnieper Ukrainians differ. The second has *nad-dniepr-za-n-sk-ych*.
+  The first suggests *zań* for 1388. Both endings are marked. The proposed *yczn* rests on this sentence alone.
+  The earlier cut of 7581 would give *wysy-ał-ka*. The repair is marked. The route has parallels in 6582 and 7007.
+- 6408. *Udziel-enie* fits the same ending as *u-spokoj-enie* in 7169. The stem takes *ić* in requests for
+  assistance and *ony* in 6502. A visa is possible from 6323 and 6444. The related directive in 6388 repeats
+  much of this passage. Neither the identity of the colonel nor the referent of *ich* is established.
+- 6419. The slash occurs in a reference in the draft of 3897A/II. The date formula has December parallels
+  in 6420, 6423 and 6424. The last instruction combines *sprawdz-ić*, also in 6435, with *powtórzyć* in
+  the drafts of 222a/II and 228/II. The closing quotation mark is editorial. The words inside are unknown.
+
+For these three sheets each missing reference counts as one hole. Unresolved spans have unknown extent.
+The quotation in 6419 counts as one hole. The last three digits on each of 6258 and 6408 are on the sheet
+and in the decryption. They count as a hole in each reading and do not enter the fit as complete groups.
+
 Counting: words are runs of letters in the reading (W.P. is two words, *o ile* is two, numbers are not counted), and
 each word with a bracket is a hole. This is how the repository's read measure counts. `replay.py` checks the counts
 against profile.json.
@@ -267,7 +297,7 @@ against profile.json.
 - `texts/<doc>_sheet.txt`: the complete cipher body with clear text in place; clear text in braces, cipher groups bare, handwriting
   and stamps after @; `[struck x]` marks a group cancelled on the sheet. `texts/<doc>_tape.txt`: the Hughes tape of 6730, 6756 or 7020,
   with doubtful signs as `[x|y]`.
-- `texts/<doc>_draft.txt`: the contemporary draft, limited to the message for 6655 and 7020, and to item 3 (Vienna) for 6732. No matching drafts for 6559, 6756, 6843, 6850, 7168 or 7169.
+- `texts/<doc>_draft.txt`: the contemporary draft, limited to the message for 6655 and 7020, and to item 3 (Vienna) for 6732. No matching drafts for 6258, 6408, 6419, 6559, 6756, 6843, 6850, 7168 or 7169.
 - `texts/<doc>_decryption.txt`: each body group, its frame unit and the key's value, unedited.
 - `texts/<doc>_reading.md` and `_translation.md`: the Polish reading with marks, and the English.
 - `key.tsv`, `sheet_keys.tsv`: the key. `frame_counts.tsv`: the vocabulary used by fit.py. `validation.tsv`: the
@@ -275,10 +305,10 @@ against profile.json.
 
 ## Statistical validation
 
-The whole-text test (`docs/_validate.py`, pl-modern) is **underdetermined**. Of 580 groups, eighteen
-remain open or unresolved. The key scores -2.586 per letter against a random-key mean of -2.961
-(z 8.9). Refitting keys to shuffled text reaches -2.191.
-With 412 types among 562 scored tokens the test cannot rule out overfitting.
+The whole-text test (`docs/_validate.py`, pl-modern) is **underdetermined**. Of 721 complete groups, 41
+remain open or unresolved. The key scores -2.565 per letter against a random-key mean of -2.967
+(z 9.4). Refitting keys to shuffled text reaches -2.245.
+With 463 types among 680 scored tokens the test cannot rule out overfitting.
 The evidence for these readings comes from the documents and parallels.
 
 ## Remaining gaps
@@ -307,6 +337,13 @@ The evidence for these readings comes from the documents and parallels.
 - 6843 [wydanie?], na […], pułkownikowi […], [potrzebn?]ych, za[łatw?]ienia, misj[i] […] - blocker: no-key-material; The noun before wizy (5795), the destination (6270, 2246), the colonel and his origin (9641 berl-?, 0097 with two length signs), the adjective (5237) and the verb stem (5881) have no plaintext; 0336 at the end has no value. No draft of 11970/II was found.
 - 6843 Warszaw[ie], więce[j] - blocker: no-key-material; Unit 3122 after Warszaw- has the conflicting value wp; więc-e needs the final j. The reader supplies both.
 - 6732 książ[ki], Handbu[ch] - blocker: no-key-material; The stem książk- is followed by the ending unit ki (wal-ki, zwło-ki elsewhere), giving a doubled k; Hand- is sent as an entry cut to four letters, then bu and the ending unit ych (grade A elsewhere). The reader writes książki and Handbuch. The draft (item 3) has dzieła, not książki.
+- 6258 Reference and destination - blocker: no-key-material; 9948 and 8819 leave the number open. 3149 suggests 11, but the date lacks a parallel. No draft identifies the destination before the final y at unit 23.
+- 6258 [Wysyłka?] and both adjectives before or after Ukraińców - blocker: no-key-material; The 7581 cut conflicts with ał. The repeated spelling suggests zań for 1388 but cannot verify it elsewhere. Both plural endings differ from the proposed spelling.
+- 6258 sytuac[j]ę, polit[yczn?]ą, [też?] and Rumun[j]ę - blocker: no-key-material; There is no separate j in either noun. Only the proposed political adjective supports 5626. The comparison for 1513 in 6564 does not settle the adverb.
+- 6408 Order reference, visa and name - blocker: no-key-material; The number and day are incomplete. 4786 and 8528 have supporting contexts but no matching plaintext. The unknown 6045 prevents identifying the colonel. The order in 6388 is related, not independent proof.
+- 6258 and 6408 Final digits - blocker: no-key-material; 614 and 294 each fall short of a four-digit group. No matching clear copy or rule for endings establishes their function. Each counts as one hole of unknown extent.
+- 6419 Earlier telegram - blocker: no-key-material; Only the slash is supported in the reference. The day is unknown, as are the expression after od and the quoted passage. The latter occupies nine code units with unknown word division. No matching earlier copy was located.
+- 6419 koń[ca] - blocker: no-key-material; 4315 gives the stem in other texts. No parallel establishes ca for 3208.
 
 ## Escalation
 
@@ -349,6 +386,10 @@ and a second key test. (4) More sheets in the key of 6841 (list 20, 8 February),
 - 0507 (6850, line 2, group 10) - read: 0507; checked: image, decode, transcription; the first sign is damaged in the type but matches the 0 of the same typewriter; the tape agrees
 - 4 (6843, end of line 2) - read: stray, not a group; checked: image, decode, transcription; a faint 4 outside the column before 4800 at the start of the next line; the tape has no extra group
 
+- 34332 (6419) - read: 34332; checked: image, decode, transcription; enlargement shows a heavy initial 3. The rest gives 7003 even if the first digit is disputed.
+- Cancelled 4 (6258) - read: omitted; checked: image, decode, transcription; the next line resumes with 43253. The tail 614 is legible.
+- Preamble (6408) - read: cancellation before vingtneuf; checked: image, transcription; only 64288 is the indicator. The tail 294 is legible.
+
 ## Sources and rights
 
 The cipher sheets and drafts are in the Centralne Archiwum Wojskowe - Wojskowe Biuro Historyczne, Warsaw (fonds
@@ -369,7 +410,7 @@ The quoted passages support the alignments and cannot independently verify value
 ```sh
 python3 targets/kodst1920/replay.py              # hashes, decryptions = key output, counts against profile.json
 python3 docs/_replay.py kodst1920 --check         # every difference between key output and reading is marked
-python3 targets/kodst1920/fit.py                 # refit the thirteen digit substitutions (NumPy)
+python3 targets/kodst1920/fit.py                 # refit the sixteen digit substitutions (NumPy)
 python3 docs/_validate.py kodst1920
 ```
 
@@ -386,6 +427,6 @@ edition of telegram 6442.
 The work was done with AI tools under Craig Vander Galien's direction. Anthropic's Claude Fable 5.2 found the code's
 syllabic structure, built the table, aligned the drafts and made the readings; Anthropic's Claude Opus 5.5
 characterised the digit layer of the 1920 telegrams, prepared the original four whole-page transcriptions and checked those scans. OpenAI's GPT-6.3 Astra (Codex) and an earlier Codex
-worker reviewed the tables, the controls and the readings. Astra also checked the five additional sheets against the scans and prepared their texts and counts. GPT-6.3 Astra first read 7168, 6850, 6843 and the Vienna sheet of 6732; Claude Opus 5.5 reviewed those four against the scans, the draft of 279/II and the key, and prepared their files. GPT-6.3 Astra first read 7168, 6850, 6843 and the Vienna sheet of 6732; Claude Opus 5.5 reviewed those four against the scans, the draft of 279/II and the key, and prepared their files. GPT-6.3 Astra first read 7168, 6850, 6843 and the Vienna sheet of 6732; Claude Opus 5.5 reviewed those four against the scans, the draft of 279/II and the key, and prepared their files. GPT-6.3 Astra first read 7168, 6850, 6843 and the Vienna sheet of 6732; Claude Opus 5.5 reviewed those four against the scans, the draft of 279/II and the key, and prepared their files. Google's Gemini 4 Neon and OpenAI's GPT 6.2 Sol made the
+worker reviewed the tables, the controls and the readings. Astra also checked the eight additional sheets against the scans and prepared their texts and counts. GPT-6.3 Astra first read 7168, 6850, 6843 and the Vienna sheet of 6732; Claude Opus 5.5 reviewed those four against the scans, the draft of 279/II and the key, and prepared their files. GPT-6.3 Astra first read 7168, 6850, 6843 and the Vienna sheet of 6732; Claude Opus 5.5 reviewed those four against the scans, the draft of 279/II and the key, and prepared their files. GPT-6.3 Astra first read 7168, 6850, 6843 and the Vienna sheet of 6732; Claude Opus 5.5 reviewed those four against the scans, the draft of 279/II and the key, and prepared their files. GPT-6.3 Astra first read 7168, 6850, 6843 and the Vienna sheet of 6732; Claude Opus 5.5 reviewed those four against the scans, the draft of 279/II and the key, and prepared their files. Google's Gemini 4 Neon and OpenAI's GPT 6.2 Sol made the
 two independent transcriptions the work started from. No person outside this workflow has checked the readings; the
 maintainers' review is pending. Responsibility for the readings rests with Craig Vander Galien.

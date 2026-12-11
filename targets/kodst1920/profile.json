@@ -1,7 +1,7 @@
 {
  "target": "kodst1920",
  "schema_version": 1,
- "title": "Kod St I, the Polish General Staff code of 1919-1920: thirteen outgoing telegrams, January to September 1920",
+ "title": "Kod St I, the Polish General Staff code of 1919-1920: sixteen outgoing telegrams, January to December 1920",
  "documents": [
   {
    "id": "6731",
@@ -430,6 +430,102 @@
     "corrections": 0,
     "notes": "Two independent model transcriptions (Gemini 4 Neon, GPT 6.2 Sol) agreed; every group was then checked on the scan by Claude Opus 5.5. Lower-case o typed for zero is written 0."
    }
+  },
+  {
+   "id": "6258",
+   "read": "read in part",
+   "shelfmark": "CAW-WBH I.301.8.640 part 1, PDF p. 36, 55458, Sz. 53984/II, catalogue 6258",
+   "date": "26 Nov 1920",
+   "year": 1920,
+   "country": "Poland",
+   "route": "Warsaw -> Budapest",
+   "language": "Polish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No matching draft or published text located."
+   },
+   "length": {
+    "tokens": 63,
+    "distinct": 60,
+    "unit": "code groups",
+    "measured": true,
+    "file": "texts/6258_decryption.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703142354id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_1.pdf#page=36",
+    "image_quality": "good",
+    "corrections": 0,
+    "notes": "A cancelled 4 before 43253 is excluded. The final 614 is retained outside the complete units."
+   }
+  },
+  {
+   "id": "6408",
+   "read": "read in part",
+   "shelfmark": "CAW-WBH I.301.8.640 part 3, PDF p. 70, 48778, Sz. 49533/II, catalogue 6408",
+   "date": "29 Oct 1920",
+   "year": 1920,
+   "country": "Poland",
+   "route": "Warsaw -> Paris for Dowbor",
+   "language": "Polish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No matching draft or published text located."
+   },
+   "length": {
+    "tokens": 43,
+    "distinct": 43,
+    "unit": "code groups",
+    "measured": true,
+    "file": "texts/6408_decryption.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703132419id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_3.pdf#page=70",
+    "image_quality": "good",
+    "corrections": 0,
+    "notes": "There is an overtyped word in the preamble. The last 294 is outside the complete units."
+   }
+  },
+  {
+   "id": "6419",
+   "read": "read in part",
+   "shelfmark": "CAW-WBH I.301.8.640 part 2, PDF p. 57, 57352, Sz. 57352/II, catalogue 6419",
+   "date": "14 Dec 1920",
+   "year": 1920,
+   "country": "Poland",
+   "route": "Warsaw -> Riga for Matuszewski",
+   "language": "Polish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No matching draft or published text located."
+   },
+   "length": {
+    "tokens": 35,
+    "distinct": 35,
+    "unit": "code groups",
+    "measured": true,
+    "file": "texts/6419_decryption.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703132857id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_2.pdf#page=57",
+    "image_quality": "good",
+    "corrections": 1,
+    "notes": "The heavy initial digit of 34332 reads as 3 under enlargement. This yields 5140 and 7003."
+   }
   }
  ],
  "system": {
@@ -444,7 +540,7 @@
    "width": "4-5",
    "separation": "spaces"
   },
-  "distinct_symbols": 346,
+  "distinct_symbols": 496,
   "diacritics": {
    "used": false
   },
@@ -453,14 +549,14 @@
   },
   "nomenclator": {
    "present": true,
-   "entries": 345,
+   "entries": 466,
    "kinds": [
     "syllables",
     "word parts",
     "common words",
     "titles"
    ],
-   "unread_groups": 7
+   "unread_groups": 41
   },
   "nulls": {
    "present": true
@@ -468,13 +564,13 @@
   "key_order": "random",
   "word_division": "none",
   "sibling_key": "No copy of the code book Kod St I or of the cipher tables St I-XL is known; the values here come from plaintexts (see NOTES.md). The same code is used in the 299 stripped telegrams of CAW I.301.8.640 (June-December 1920).",
-  "notes": "346 distinct frame units, including one without a value. Sheets 6559 and 6655 transmit five-digit groups. Remove the indicator and regroup into fours. The other sheets use fours. The frame is an unknown relabelling of the code book digits."
+  "notes": "496 distinct frame units, including 30 without a value. Sheets 6258, 6408, 6419, 6559 and 6655 transmit five-digit groups. Remove the indicator and regroup into fours. In 6258 and 6408 the three digits left over are retained as unresolved tails. The other sheets use fours. The frame is an unknown relabelling of the code book digits."
  },
  "conditions": {
   "prior_solution": {
    "exists": "unknown",
    "found": "not found",
-   "where": "No earlier decryption of these nine sheets, and no published key or code book of Kod St I, was found (PRIOR_ART.md: Cyphersolver PRs, issues and research sweeps, DECODE, Cryptiana and Lasry's list, Lasry's WWI cipher repository, Zenodo, GitHub, Google Books). Not read in full: Nowik, Zanim złamano \"Enigmę\" (2004), which names the code and gives archival signatures for the code papers, and Dokumenty i materiały do historii stosunków polsko-radzieckich II (1961), whose snippets show protocols of Polish-Latvian military talks naming Captain Myszkowski. The order corresponding to 7169 is printed in Jędrzejewicz (1970), pp. 140–141. Pepłoński quotes one question of 6559."
+   "where": "No earlier decryption of these sixteen sheets, and no published key or code book of Kod St I, was found (PRIOR_ART.md: Cyphersolver PRs, issues and research sweeps, DECODE, Cryptiana and Lasry's list, Lasry's WWI cipher repository, Zenodo, GitHub, Google Books). Not read in full: Nowik, Zanim złamano \"Enigmę\" (2004), which names the code and gives archival signatures for the code papers, and Dokumenty i materiały do historii stosunków polsko-radzieckich II (1961), whose snippets show protocols of Polish-Latvian military talks naming Captain Myszkowski. The order corresponding to 7169 is printed in Jędrzejewicz (1970), pp. 140–141. Pepłoński quotes one question of 6559."
   },
   "inputs": [
    "images",
@@ -669,10 +765,19 @@
    "date": "2026-12-11",
    "kind": "verification",
    "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Compared 6258, 6408 and 6419 with the scans, earlier draft alignments and additional contexts. Refitted the three substitutions after removing the sheets’ own recorded counts. No matching plaintext located for any of the three.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "technique": [
     "statistical test",
     "language-model scoring"
    ],
-   "what": "The whole key was tested on all 580 units. Eighteen are open or unresolved. The remaining 562 tokens give -2.586 per letter. Refitting shuffled text reaches -2.191. Verdict underdetermined.",
+   "what": "The whole key was tested on all 721 complete units. 41 are open or unresolved. The remaining 680 tokens give -2.565 per letter. Refitting shuffled text reaches -2.245. Verdict underdetermined.",
    "result": "partial"
   }
  ],
@@ -681,45 +786,45 @@
    "date": "2026-12-11",
    "model": "pl-modern",
    "file": "validation.tsv",
-   "tokens": 562,
-   "types": 412,
-   "tokens_per_type": 1.36,
-   "score": -2.586,
+   "tokens": 680,
+   "types": 463,
+   "tokens_per_type": 1.47,
+   "score": -2.565,
    "nulls": {
     "random keys": {
      "n": 200,
-     "mean": -2.961,
-     "sd": 0.042,
-     "max": -2.854,
-     "z": 8.9,
+     "mean": -2.967,
+     "sd": 0.043,
+     "max": -2.823,
+     "z": 9.4,
      "p": 0.005
     },
     "shuffled refit": {
      "n": 6,
-     "mean": -2.235,
-     "sd": 0.029,
-     "max": -2.191,
-     "z": -12.0,
+     "mean": -2.256,
+     "sd": 0.012,
+     "max": -2.245,
+     "z": -25.4,
      "p": 1.0
     }
    },
-   "power": -2.244,
+   "power": -2.26,
    "verdict": "underdetermined",
-   "notes": "claimed per-occurrence score -2.586; polyphony 0.0; 18 unread tokens left out; annealer on the real text from random keys reached -2.244"
+   "notes": "claimed per-occurrence score -2.565; polyphony 0.0; 41 unread tokens left out; annealer on the real text from random keys reached -2.26"
   },
   "class": "read in part",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "Common digit frame from 299 telegrams. Code vocabulary from the 1964 printing of 6442, contemporary drafts and recurrent contexts. Six messages have outgoing drafts. For 6756 the related order is a different text. The method for 6559 and 7169 is key recovered based on plaintext from external sources, using the passages published by Pepłoński and Jędrzejewicz respectively.",
-  "key_evidence": "A table frozen before any of the four initial sheets was stripped already gave the drafts' values at 13 of 14 valued units of 228/II, 12 of 20 of 222a/II (4 more are numbers), 17 of 23 of 8563/II and 5 of 8 of 11794A/II, against shuffled controls (letters matched 40 v max 29, 33 v 23, 27 v 22, 22 v 18). Twelve of thirteen substitutions pass the fit rule. 6841 remains provisional. The five frame members were refitted after subtracting their own recorded counts. The printed evidence for 6559 is a single quoted question and a paraphrase. The order corresponding to 7169 is in print.",
+  "method_basis": "Common digit frame from 299 telegrams. Code vocabulary from the 1964 printing of 6442, contemporary drafts and recurrent contexts. Seven messages have outgoing drafts, including the order for Vienna on a list of posts. For 6756 the related order is a different text. The method for 6559 and 7169 is key recovered based on plaintext from external sources, using the passages published by Pepłoński and Jędrzejewicz respectively. On 6258, 6408 and 6419 the table transfers from other documents. Additional contextual proposals are marked.",
+  "key_evidence": "A table frozen before any of the four initial sheets was stripped already gave the drafts' values at 13 of 14 valued units of 228/II, 12 of 20 of 222a/II (4 more are numbers), 17 of 23 of 8563/II and 5 of 8 of 11794A/II, against shuffled controls (letters matched 40 v max 29, 33 v 23, 27 v 22, 22 v 18). Fifteen of sixteen substitutions pass the fit rule. 6841 remains provisional. The eight frame members were refitted after subtracting their own recorded counts. The printed evidence for 6559 is a single quoted question and a paraphrase. The order corresponding to 7169 is in print.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.781,
+  "fraction_read": 0.765,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "texts/*_reading.md, counted by replay.py. 246 of 315 cipher words read, 69 holes. Bracketed words count as holes. Otherwise count runs of letters, excluding numerals and clear text.",
+  "fraction_read_source": "texts/*_reading.md, counted by replay.py. 296 of 387 cipher words read, 91 holes. Bracketed words count as holes. Otherwise count runs of letters, excluding numerals and clear text. Unknown spans count at minimum extent.",
   "verification": [
    "matched control",
    "key confirms",
@@ -737,7 +842,7 @@
     "who": "bourdeau",
     "role": "new cipher",
     "date": "2026-12-08",
-    "note": "Catalogue 6559, 6655, 6730, 6731, 6756, 6806, 6841, 7020 and 7169 in the WBH I.301.8.640 and 652 sweeps of 8 December 2026."
+    "note": "Catalogue 6258, 6408, 6419, 6559, 6655, 6730, 6731, 6732, 6756, 6806, 6841, 6843, 6850, 7020, 7168 and 7169 in the WBH I.301.8.640 and 652 sweeps of 8 December 2026."
    },
    {
     "who": "caw-wbh",
@@ -992,6 +1097,57 @@
     "holes": 2,
     "read_share": 0.714,
     "note": "Read with the draft of 279/II (630/1 PDF p. 79, item 3). First read in the GPT-6.3 Astra lane; reviewed by Claude Opus 5.5."
+   },
+   {
+    "doc": "6258",
+    "label": "6258 · 55458 · Warsaw → Budapest, 26 Nov 1920",
+    "state": "read in part",
+    "language": "pl",
+    "transcription": [
+     "texts/6258_sheet.txt"
+    ],
+    "decryption": "texts/6258_decryption.txt",
+    "reading": "texts/6258_reading.md",
+    "translation": "texts/6258_translation.md",
+    "summary": "Warsaw says a transfer of Ukrainians to an unnamed destination is impracticable and suggests a route through Romania.",
+    "cipher_words": 32,
+    "holes": 11,
+    "read_share": 0.656,
+    "note": "The missing reference and unresolved spans count at minimum extent. The terminal digits count as one hole of unknown extent."
+   },
+   {
+    "doc": "6408",
+    "label": "6408 · 48778 · Warsaw → Paris for Dowbor, 29 Oct 1920",
+    "state": "read in part",
+    "language": "pl",
+    "transcription": [
+     "texts/6408_sheet.txt"
+    ],
+    "decryption": "texts/6408_decryption.txt",
+    "reading": "texts/6408_reading.md",
+    "translation": "texts/6408_translation.md",
+    "summary": "A request concerning a colonel, possibly a visa, is refused following the armistice. An order to send an unspecified group to Wrangel follows.",
+    "cipher_words": 23,
+    "holes": 6,
+    "read_share": 0.739,
+    "note": "The missing reference and unresolved spans count at minimum extent. The terminal digits count as one hole of unknown extent."
+   },
+   {
+    "doc": "6419",
+    "label": "6419 · 57352 · Warsaw → Riga for Matuszewski, 14 Dec 1920",
+    "state": "read in part",
+    "language": "pl",
+    "transcription": [
+     "texts/6419_sheet.txt"
+    ],
+    "decryption": "texts/6419_decryption.txt",
+    "reading": "texts/6419_reading.md",
+    "translation": "texts/6419_translation.md",
+    "summary": "Warsaw asks the mission to check and repeat the end of an earlier telegram. The quotation identifying where to begin remains unread.",
+    "cipher_words": 17,
+    "holes": 5,
+    "read_share": 0.706,
+    "note": "The missing reference and unresolved spans count at minimum extent. The nine units of the quotation have unknown word division and count as one hole."
    }
   ],
   "key_file": [
@@ -1118,6 +1274,41 @@
     "item": "6732 książ[ki], Handbu[ch]",
     "blocker": "no-key-material",
     "detail": "The stem książk- is followed by the ending unit ki (wal-ki, zwło-ki elsewhere), giving a doubled k; Hand- is sent as an entry cut to four letters, then bu and the ending unit ych (grade A elsewhere). The reader writes książki and Handbuch. The draft (item 3) has dzieła, not książki."
+   },
+   {
+    "item": "6258 Reference and destination",
+    "blocker": "no-key-material",
+    "detail": "9948 and 8819 leave the number open. 3149 suggests 11, but the date lacks a parallel. No draft identifies the destination before the final y at unit 23."
+   },
+   {
+    "item": "6258 [Wysyłka?] and both adjectives before or after Ukraińców",
+    "blocker": "no-key-material",
+    "detail": "The 7581 cut conflicts with ał. The repeated spelling suggests zań for 1388 but cannot verify it elsewhere. Both plural endings differ from the proposed spelling."
+   },
+   {
+    "item": "6258 sytuac[j]ę, polit[yczn?]ą, [też?] and Rumun[j]ę",
+    "blocker": "no-key-material",
+    "detail": "There is no separate j in either noun. Only the proposed political adjective supports 5626. The comparison for 1513 in 6564 does not settle the adverb."
+   },
+   {
+    "item": "6408 Order reference, visa and name",
+    "blocker": "no-key-material",
+    "detail": "The number and day are incomplete. 4786 and 8528 have supporting contexts but no matching plaintext. The unknown 6045 prevents identifying the colonel. The order in 6388 is related, not independent proof."
+   },
+   {
+    "item": "6258 and 6408 Final digits",
+    "blocker": "no-key-material",
+    "detail": "614 and 294 each fall short of a four-digit group. No matching clear copy or rule for endings establishes their function. Each counts as one hole of unknown extent."
+   },
+   {
+    "item": "6419 Earlier telegram",
+    "blocker": "no-key-material",
+    "detail": "Only the slash is supported in the reference. The day is unknown, as are the expression after od and the quoted passage. The latter occupies nine code units with unknown word division. No matching earlier copy was located."
+   },
+   {
+    "item": "6419 koń[ca]",
+    "blocker": "no-key-material",
+    "detail": "4315 gives the stem in other texts. No parallel establishes ca for 3208."
    }
   ]
  }
