@@ -9511,3 +9511,32 @@ upright native recto. For the counts, build
 `sign_evidence` from the full word alignment and
 look up the families at 185, 192 and 196.
 [Mena García, printed p. 251, PDF p. 33](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
+
+### Comparing the two 3–ff boundaries on the native plates
+
+The capacity pair at 191–192 and the accepted
+*Granada e* pair at 498–499 both show a plain 3
+followed by the barred `ff` figure in the native
+upright bitmaps. In the indicated local bands, the
+boundary is broken by sparse ink on both faces.
+The recto has empty columns 746–748 and 750–751,
+with only two dark pixels in column 749. The verso
+has empty columns 700–703 and 705, with one dark
+pixel in column 704. These small gaps depend on
+the selected band and the published bitonal scan.
+They do not distinguish a fused sign from two
+ordinary neighboring signs by spacing alone.
+
+The visible bodies remain distinct in both crops.
+The verso control requires both values, **a** and
+**e**, across a word boundary. The recto pair
+retains the same two sign labels, so putting it
+into a one-sign cell for the fifteen trial remains
+an editorial hypothesis.
+
+Rotate both native bitmaps counterclockwise.
+Use half-open boxes (708, 909)–(783, 942) on
+the recto and (662, 540)–(737, 569) on the verso.
+A column is empty when all sampled pixels in
+its band are light.
+[Mena García, native recto and verso plates, PDF pp. 33–34](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
