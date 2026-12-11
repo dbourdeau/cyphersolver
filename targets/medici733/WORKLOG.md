@@ -111,3 +111,4 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 12 December 2026. Checked both flanks of the v4 bracket–loop–bar recurrence against the longer r6/v2 repeat. The three marked forms recur within different visible surroundings.
 - 12 December 2026. Compared the overlapped r19.11–12 and r19.14 with the other two copies and the reverse ink. The horizontal strokes at r19.11 support a possible fifth matching sign, but the lower stroke remains obscured.
 - 12 December 2026. Tried an overbarred seven at r19.11 in a copy of the export. It would extend the three-way match to five signs and the two recto copies to six, with no new exact match of seven.
+- 12 December 2026. Used exact marked neighbors to find comparable signs at unclassified positions. The r11.6/v2.22 pair has the same bar construction but differing upper marks. Checked two further joined-line hits against the scans and left all three full forms open.

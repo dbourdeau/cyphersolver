@@ -430,3 +430,65 @@ for width in range(4, 8):
     print(width, [(current.get(key, []), refs) for key, refs in trial.items()
                   if len(refs) > 1 and current.get(key, []) != refs])
 ~~~
+
+### Testing unclassified middle signs with classified neighbors
+
+For each unclassified position, compare the ordered
+neighbors on both sides with those around each
+classified position. Use exact marked forms and
+keep the middle out of the comparison. Require at
+least one sign on either side. Within physical
+lines, just two pairs share three such neighbors.
+One is the already compared r19.14/r9.30 alignment.
+The other matches r11.6 to v2.22. No pair has two
+matching signs on each side. Joining physical lines
+adds two three-neighbor pairs, r12.32/r21.9 and
+r15.20/r10.30, both on the recto.
+
+At r11.6 the writing shows a horizontal that ends
+in a right upright, as at v2.22. The upper mark at
+r11.6 looks like a detached bar. At v2.22 it has a
+clear diagonal descent and looks like a seven.
+The context therefore supports looking for a
+right-terminal bar at r11.6. The full family stays
+unassigned. The two joined-line candidates have
+different middle shapes. The first compares a
+terminal bar with a left-opening bracket. The
+second compares a shallow double curl on a bar with
+a crossed bar ending in an upward hook. Those
+matches give no grounds to fill either gap.
+
+Crop around the coordinates in the current export
+using the archive images named in
+`source-images.sha256`. In particular r11.6 is
+at (284, 831) in A0001669 and v2.22 at (934, 259)
+in A0001670. A crop extending 55 pixels horizontally
+and 30 above to 25 below shows the different upper
+marks. [Recto scan](https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100137/A0001669.ptif/full/full/0/default.jpg)
+· [Verso scan](https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100137/A0001670.ptif/full/full/0/default.jpg)
+
+Replay from this directory.
+
+~~~python
+from collections import defaultdict
+from itertools import groupby
+from last_line import transcription
+
+for grouping in (2, 1):
+    streams = [list(g) for _, g in groupby(transcription(), lambda row: row[:grouping])]
+    for left, right in ((1, 2), (2, 1), (2, 2)):
+        known = defaultdict(list)
+        gaps = []
+        for line in streams:
+            for i in range(left, len(line) - right):
+                context = tuple(row[5] for row in line[i-left:i] + line[i+1:i+right+1])
+                if "?" in context:
+                    continue
+                ref, family = line[i][2], line[i][5]
+                if family == "?":
+                    gaps.append((ref, context))
+                else:
+                    known[context].append(ref)
+        print(grouping, left, right,
+              [(ref, match) for ref, context in gaps for match in known[context]])
+~~~
