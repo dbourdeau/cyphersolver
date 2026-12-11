@@ -86,3 +86,15 @@ ajouter, pareille; `check_c02/sense_values_vs_period_clears.tsv` gives the new s
 and the measures are unchanged. `reading_90R-93L_key_c02_tagged.txt` is marked superseded: it counted the sense values as
 sure on the ground that key_c02 had passed on 20/31 Aug 1764, which it did not. The blind digit sheet of 17 Nov, with the
 answers and their SHA-256, is in `../blind_digit_sheet_1711/`.
+
+## Third reading of 90R04–06
+
+[Three corrections](90r-third-reading.tsv) have support from the manuscript and both keys. Counts in the table start at one on each physical line and exclude the vertical rulings. The original merged and D copies record the two readings being compared.
+
+Use the [Riksarkivet full image of folio 90](https://lbiiif.riksarkivet.se/arkis!A0073297_00090/full/max/0/default.jpg) at 6600 × 4296. Crop x=3520–6450 for line 4 (y=1300–1390) and line 5 (y=1470–1550). For line 6, crop x=3500–6490, y=1625–1730.
+
+- **90R04 g19 = 218 (de).** The final figure has the dark head and returning foot of the 8 earlier in 218 before 512. The line break then gives *que de / me voir*.
+- **90R05 g2 = 675 (voir).** The middle digit has a short head over a diagonal, like the 7 in 271 later in the line.
+- **90R06 g16 = 283 (fait).** The terminal sign opens left and has rounded upper and lower strokes, like the 3 in the first group of the line. The sequence gives *que j'ai fait tout au / monde*.
+
+Replay these replacements with `../keyc02/key_c02.json` or Kvant's `key_490_plus_30_provenance.tsv` in `../../kvant_90R-93L/r31_2026-12-09/`. Both tables give the values shown. The word counts in the earlier reports apply to their respective transcriptions. [Visual comparison and replay discussion](https://github.com/dbourdeau/cyphersolver/issues/1594#issuecomment-7616688447)
