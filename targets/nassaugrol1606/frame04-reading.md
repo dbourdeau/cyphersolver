@@ -1368,8 +1368,13 @@ for the whole run is `consvmiren` (*consumiren*,
 fits the ten recorded sign classes if v stands for u.
 The native crop x=1350–1457, y=1473–1508 shows the
 expected box, arch, bottom-right corner and open-right
-bracket in positions two through five. The interior
-points are too indistinct to confirm those values.
+bracket in positions two through five. The fourth
+cell has one dark interior mark left of its upright,
+visible in frame 4 at x=1387–1393, y=1483–1491
+and in frame 3 at x=1380–1386, y=1469–1477.
+The bare lower-right corner in position seven lacks
+this mark. The fourth sign therefore gives s.
+The box and arch points remain unresolved.
 Prince Christian’s 1642 diary uses the verb in this
 sense. The other exposure (frame 3 x=1300–1670,
 y=1457–1504) shows the same ten cells. The bracket
