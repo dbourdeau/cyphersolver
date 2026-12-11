@@ -163,11 +163,11 @@
         "translation": "translation_en.md",
         "reading_review": {
           "grade": "B",
-          "by": "OpenAI Codex (independent reviewer of the Claude decipherment)",
+          "by": "PR review of #1872 (AI agent, for the maintainers); not a person",
           "reader_kind": "model",
           "independent": true,
           "date": "2026-12-11",
-          "note": "Compared all 135 numbers with the printed page and checked the segmentation and translation. One lexical repair is marked."
+          "note": "Compared all seven printed rows with Jankovics I, p. 186 (PDF p. 188): the 135 numbers agree. verify.py reruns. Reran the fit from the edition (pdftotext, build_corpus, lm, solve seed 11): the training rows give the same 19 assignments ciphertext-only (41 came out y, as NOTES says for two of three seeds); heldout.py gives -1.904 per letter on rows 5-7, 0 of 2,000 permuted keys reach it, five shuffled fits -5.40 to -4.54. The Hungarian makes sentences (hu-modern first in lm.best_language); acceptaltaltaltatot is a marked repair. The editor's note (PDF p. 632) says only that Baló had returned; Láng (PDF p. 281) lists C.BethM.03 as unresolved. Earlier review: OpenAI Codex, the submitter's own tool, grade B."
         },
         "cipher_words": 22,
         "holes": 1,
