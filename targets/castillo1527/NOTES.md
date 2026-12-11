@@ -5816,3 +5816,33 @@ example from another region. It establishes the plausibility
 of the size, while the number in Castillo still depends on
 the cipher signs.
 [Lobo Cabrera, *Construcciones y reparaciones navales en Canarias*, p. 349, n. 20](https://mdc.ulpgc.es/files/original/e03a54d38356ac06d28a0838937a91c13de2c3c4.pdf)
+
+### Putting the documentary wording against the cipher
+
+Keep the outside-trained mask over signs 177–201, and
+give the documentary constructions the same proposed number
+and unit. *Un barco de quinze toneladas* costs one edit
+after setting aside 191. The longer 1510 rating formula
+with *es de porte de* costs nine, and the shorter *de porte
+de* costs seven. The cargo formula *para cargar en ella*
+costs thirteen. These are tests of the attested wording
+on this span. An abbreviated cargo expression remains
+possible, with *un cargo de* two edits away. Replacing
+*fifteen* with *twenty* adds one edit in each of these
+comparisons with the **q** retained.
+
+~~~python
+from capacity_check import distance, normalize, pattern_at, sign_evidence
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+spans = ((137, 158), (177, 231))
+words = [w for w in rows("word_alignment.tsv")
+         if all(int(w["last"]) < a or int(w["first"]) > b for a, b in spans)]
+mask, _ = pattern_at(signs, sign_evidence(signs, words), 177, 201)
+for prefix in ("un barco de", "un cargo de", "un barco es de porte de",
+               "un barco de porte de", "para cargar en ella"):
+    for number in ("quinze", "veinte"):
+        phrase = normalize("".join((prefix + " " + number + " toneladas").split()))
+        print(prefix, number, distance(mask, phrase), distance(mask[:14] + mask[15:], phrase))
+~~~
