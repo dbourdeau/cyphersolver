@@ -765,8 +765,19 @@ before *mit*.
 The following line has an isolated K near the left
 edge and a ten-cell run after probable clear *ich*
 (frame 4 x=1358–1447, y=1480–1497). The second
-half fits another *-iren* verb ending. The first
-half does not yet yield a secure reading. Wagenaar's
+half fits another *-iren* verb ending. One candidate
+for the whole run is `consvmiren` (*consumiren*,
+“consume” or “use up”). The sequence c-o-n-s-v-m-i-r-e-n
+fits the ten recorded sign classes if v stands for u.
+The native crop x=1350–1457, y=1473–1508 shows the
+expected box, arch, bottom-right corner and open-right
+bracket in positions two through five. The interior
+points are too indistinct to confirm those values.
+Prince Christian’s 1642 diary uses the verb in this
+sense. The candidate stays provisional and the object
+of the verb remains open. [Diary, note 1023](https://diglib.hab.de/edoc/ed000228/print/1642_all.pdf?edoc_ed000228=cafcbf9e9deaf9be61e34bd40ac3a972#page=84)
+
+Wagenaar's
 account, citing Van Meteren and the resolutions of
 Holland, reports illness among Maurits's troops in
 the campaign at Grol. This offers independent
