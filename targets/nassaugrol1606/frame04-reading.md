@@ -276,8 +276,16 @@ The two lower-right corners in positions five and six
 are consistent with s and i. The points in these cells
 are weak. The script at the margin appears to give
 *täglich zu*. The next line begins with a probable form
-of *gewarten* followed by *hat*, so the clause may mean
-“has to expect the enemy’s invasion daily”. Frame 55
+of *gewarten* followed by *hat*. Compare the right
+margin (x=1845–1960, y=984–1020) with the next left
+margin (x=1280–1550, y=994–1040) on frame 4. The
+right margin ends with two clear words consistent
+with *täglich zu*. The next line has the long verb
+shape and a distinct *hat*, before *auch in allen*.
+The line break thus falls inside the construction
+*zu gewarten hat*. The exact spelling of the long
+verb remains uncertain. The clause may mean “has
+to expect the enemy’s invasion daily”. Frame 55
 labels the left-pointing heart *Feindt*.
 
 [Johann to Wilhelm Ludwig, letter MXIX](https://www.dbnl.org/tekst/groe009arch07_01/groe009arch07_01_0132.php)
