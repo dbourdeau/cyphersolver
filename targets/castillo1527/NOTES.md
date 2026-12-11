@@ -8556,3 +8556,48 @@ for face in ("179r", "179v"):
             outcomes[tuple(matches)] += 1
         print(face, size, outcomes)
 ~~~
+
+### Combining the date clause after the word holdouts
+
+Score the full date clause under the preceding
+single- and double-word omissions, within the
+124-day documentary window. Run the comparison
+with the cape/month sign both unknown and fixed
+to **d**. The recto still selects 5 March
+uniquely in all 276 omissions under either
+treatment. The verso stays unique in 102 of 105.
+
+The same three verso omissions cause ties under
+both treatments. With *a* and *allí* withheld,
+the only surviving rival is 5 January. With
+*causa* and *con* withheld it is 7 March, and
+with *con* and *provincia* withheld it is
+13 March. The window rules out the June and
+July ties from scoring the month in isolation.
+The clause as a whole and the disputed sign
+still leave these three reduced-key ties.
+
+Use `source` and `types` from the preceding
+word-holdout recipe, and `forms` from the
+[documentary-window recipe](#landing-dates-with-the-cape-sign-fixed-to-d).
+Insert the following inside the face loop.
+
+~~~python
+    control = date(1527, 3, 5)
+    for value in "?d":
+        counts = Counter()
+        for size in (1, 2):
+            for omitted in combinations(types, size):
+                training = [w for w in source if normalize(w["reading"]) not in omitted]
+                mask, _ = pattern_at(signs, sign_evidence(signs, training), 60, 73)
+                trial = mask[:12] + value + mask[13:]
+                best = min(distance(trial, p) for p in forms[control])
+                rivals = [(d, min(distance(trial, p) for p in variants))
+                          for d, variants in forms.items() if d != control
+                          and any(abs(len(trial) - len(p)) <= best and distance(trial, p) <= best
+                                  for p in variants)]
+                counts[bool(rivals)] += 1
+                if rivals:
+                    print(face, value, omitted, best, rivals)
+        print(face, value, counts)
+~~~

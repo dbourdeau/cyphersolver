@@ -300,3 +300,5 @@
 - 2026-12-12 — Compared the native fare 24 with the two 24 forms in the first town noun. Their spacing varies without separating the proposed p and s values.
 
 - 2026-12-12 — Scored landing day and month separately after withholding one or two words per face. The recto stays unique throughout; three verso pairs introduce ties without displacing 5 March.
+
+- 2026-12-12 — Rescored the full landing clause under all single and double holdouts with the month-sign value unknown and fixed to d. The recto remains unique and the same three verso ties reduce to one rival date each.
