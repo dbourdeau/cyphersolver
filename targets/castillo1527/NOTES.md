@@ -1186,3 +1186,43 @@ item without determining whether the original cipher letter
 ever had more text. Keep the 116/142 count, since *lo* is
 plausible as a word and its boundary remains unverified.
 [PARES inventory](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/121902/imprimir)
+
+### The two freight prepositions compared by face
+
+Both faces supply `por` at 142–144 (*traer por*) and
+`sor` at 202–204 (before the price). Excluding both words
+from the evidence makes the initial distinction independent
+of the two readings. The verso alone gives support counts
+`[3, 4, 3]` for `por` and `[4, 1, 3]` for `sor`.
+So the first sign before the price is still a conflict
+between the working key and editorial *por*.
+
+Related Nicaragua proceedings show that a *barco* could be
+chartered for a payment stated in hundreds of pesos of gold.
+In the case against Francisco Castañeda, a witness says
+that Castañeda chartered his own boat to Mateo de Lezcano,
+that the witness saw the charter, and that Lezcano gave
+500 pesos of gold. A separate 1536 suit about the *San Jorge*
+records per-person and per-horse freight rates, along with
+a distinct fee for the space allocated to horses. These
+transactions illustrate different ways of charging freight.
+They supply neither the first sign of Castillo's preposition
+nor a receipt for his voyage.
+[Lezcano testimony, question XI](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo04.pdf#page=44) · [*San Jorge* testimony, question IX](https://sajurin.enriquebolanos.org/docs/AVB-CS-T5-DOCUMENTO%20313.pdf#page=50)
+
+Using `groups` and `words` as above:
+
+~~~python
+excluded = ((142, 144), (202, 204))
+other = [
+    w for w in words
+    if all(int(w["last"]) < a or int(w["first"]) > b for a, b in excluded)
+]
+for face in (
+    [w for w in other if int(w["last"]) <= 365],
+    [w for w in other if int(w["first"]) > 365],
+):
+    key = sign_evidence(groups, face)
+    for first, last in excluded:
+        print(pattern_at(groups, key, first, last))
+~~~
