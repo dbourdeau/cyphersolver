@@ -7,7 +7,8 @@ untranslated stretches.
 
 Noble and dear brothers, […] the sad death of my beloved father […]
 
-[…] my journey […] my affairs […] the journey by [probably water]
+[…] my journey […] my affairs […] [possible] […] [on this occasion]
+[…] the journey by [probably water]
 in winter […] [probably danger to life or limb] […] at the beginning
 [probably or] middle of February […]
 

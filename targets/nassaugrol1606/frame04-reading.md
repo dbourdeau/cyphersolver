@@ -11,7 +11,7 @@ imply that every word in those areas has been transcribed.
 | Area | Approximate native y range | Anchors and open text |
 | --- | --- | --- |
 | Salutation and opening | 555–750 | Plural address to the brothers. Clear text largely unread in this draft. |
-| First cipher passages | 750–970 | **meine reise**. The next line gives **meine Sachen**, followed later by **mir**. ⟨allein⟩ **[?bedacht bin]** follows. **Ernst Casimir** and **Hage** occur in the following lines. Intervening code groups and most adjacent script remain open. |
+| First cipher passages | 750–970 | **meine reise**. The next line gives **meine Sachen**, followed later by **mir**. **[?mvglich]** and **[?bedacht bin]** follow. **Ernst Casimir** and **Hage** occur in the following lines. Intervening code groups and most adjacent script remain open. |
 | Middle | 970–1207 | ⟨die⟩ **reise** ⟨zu⟩ **[?wasser]** ⟨[?beym]⟩ **Winter**. The key also gives **Februarius** near another occurrence of *reise*. Other groups and adjoining script are open. |
 | Closing body | 1207–1345 | ⟨meine⟩ **[?meinunge zu]** ⟨Schreiben möge⟩. Most preceding cipher and parts of the clear closing still require transcription. |
 | Dateline and signature | 1335–1390 | ⟨Datum⟩ [K] ⟨am⟩ **Grol den 30 October** ⟨1606⟩. **Wilhelm Ludwig, Count of Nassau**. A separate docket names November. |
@@ -192,3 +192,14 @@ corner carries the point for k. The point count is unresolved.
 Compare frame 4 x=1800–1935, y=937–977 with the exposed right
 strip of frame 3 x=1800–1935, y=920–965. Both frames show the
 same manuscript.
+
+The Deutsches Rechtswörterbuch records *gelegentheit* in an
+early Low German legal quotation. Matthias Kramer's 1719
+dictionary lists *Gelegentheit* as a Dutch equivalent of
+German *Gelegenheit*. They establish regional parallels for
+the t spelling. The letter's translation *on this occasion*
+follows the clear *bey dieser* and the sense shared by both
+candidate spellings.
+
+[Deutsches Rechtswörterbuch, Gestalt](https://drw-www.adw.uni-heidelberg.de/drw-cgi/zeige?index=lemmata&term=Gestalt)
+· [Kramer, 1719, Gelegenheit](https://www.dbnl.org/tekst/kram004koni01_01/kram004koni01_01_0008.php)
