@@ -1230,14 +1230,16 @@ remain provisional.
 
 The five cells between K and *angelangt* (frame 4
 x=1352–1396, y=1424–1438) fit *alhie* (“here”).
-The second cell opens to the right. Its left stem
-bulges inward near mid-height, compatible with the
-single point for l touching the stem. At native
-resolution (x=1324–1403, y=1418–1447), the ink
-does not show a separate point. The next three
-outlines give h-i-e, leaving the bracket's point
-count as the uncertainty in *alhie*. This supports the
-phrase *alhie angelangt* (“arrived here”). The
+At x=1362–1370, y=1424–1431, the second cell
+has short strokes projecting to the right at both
+ends of the left stem. That shape agrees with the
+opening l in *landsregiervng* (x=1520–1528,
+y=1180–1190). The latter has a dark point separated
+from the stem by lighter ink. In *alhie* the interior
+is dark against the stem, and a separate point is
+unresolved. The replay gives `a{blv}hie`. The
+leading reading yields *alhie angelangt* (“arrived
+here”). The
 letter was dated at Grol. The phrase gives the
 writer's viewpoint but leaves the subject open.
 In this occurrence *gantzen K* may fit *gantzen
