@@ -50,7 +50,7 @@ The [doublet and null comparison](DOUBLETS.md) corrects the two joins on r12, gi
 
 ## Remaining gaps
 
-- the whole cipher of 741r-v (1,107 positions, 275 unclassified; PR #1796 and #1827) - blocker: not-attempted; no key and no reading yet; the transcription is the first step
+- the whole cipher of 741r-v (1,107 positions, 272 unclassified; PR #1796 and #1827) - blocker: not-attempted; no key and no reading yet; the transcription is the first step
 - the Galeotto letters of 15 May 1522 with contemporary decipherments (Otto di Pratica, Responsive, filza 25, items 45-46; PR #1755 pairs them with decipherments on cc. 102 and 94, and items 43 and 31 with cc. 66 and 103) - blocker: not-attempted; their keys have not been tried on doc. 733
 - the two Florentine key sheets dated 1522 in Gabbrielli's volume II of cipher alphabets (ASFi, DECODE R5899 = ASFi_SIVol2_15 and R5900 = ASFi_SIVol2_16; name and date checked on the live record pages at review, 10 Dec 2026) - blocker: not-attempted; the public previews are too small to read and the full images need a DECODE login, which can still be asked for, so this is not an outside blocker yet
 

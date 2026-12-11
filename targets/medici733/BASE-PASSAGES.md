@@ -524,3 +524,34 @@ through eight, respectively. Adding r11.6 contributes
 two newly classified adjacent pairs, neither with
 equal forms or bases. There are now 636 classified
 adjacent pairs.
+
+### Three more right-terminal bars
+
+Comparing the original and registered opposite faces
+supports three further assignments to existing families.
+
+| Position | Family | Foreground and reverse strokes |
+| --- | --- | --- |
+| r12.32 | r18.14 | Plain right-terminal bar, as in r5.35. The curve at the left coincides with a dark loop on the verso. The crossed upright below belongs to the next recto line. |
+| r17.18 | v7.21 | Right-terminal bar with a detached bar below, as in r5.13. The large descending curl crossing the left side is dark on the verso. |
+| v11.10 | r16.21 | Right-terminal bar with a detached bar above, as in v15.3. The two strokes above that bar and the loop at the right end coincide with dark recto ink. |
+
+The joined-line neighbor match for r12.32 points to
+a bracket at r21.9. The new assignment confirms
+that the center of that match has a different form.
+At r13.17 and r16.25 the overlaid lines still leave
+which strokes belong together uncertain. At v11.20
+several dark reverse strokes pass through the center
+and upper mark. Those positions remain unassigned.
+
+```sh
+python inspect_signs.py /path/to/scans terminal-bars.png r12.32 r5.35 r17.18 r5.13 v11.10 v15.3 r13.17 r16.25 v11.20
+python last_line.py
+```
+
+The export classifies **835 of 1,107** positions in 95
+full families. The distinct exact sequences common to
+both faces still number 12, 7, 3, 1 and 0 at lengths
+four through eight, within physical lines. Among 640
+classified adjacent pairs, zero repeat the full form
+and five repeat the base with a different mark.
