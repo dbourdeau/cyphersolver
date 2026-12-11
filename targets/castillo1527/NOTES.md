@@ -5726,3 +5726,44 @@ The **l** of *mal* is supported by the parallel form in
 
 To replay, add `(540, 573)` to the preceding script and
 score each row with `distance(mask, normalize(phrase.replace(" ", "")))`.
+
+### Landing date without the freight or town passages
+
+Withhold the first cape and date at 52–73, the crossing
+and freight at 137–277, and the town report at 417–573.
+Use the remaining words on each face separately to read
+the date at 60–73. The resulting masks are
+`?n?in?ode?ar?o` and `?n?inc?d??a??o`. In each mask,
+**5 March** is the unique zero-edit result among valid
+1527 dates in the tested spelling inventory. This
+comparison keeps the whole *en [day] de [month]* formula
+together and lets its internal boundaries move.
+
+The recto has just one one-edit alternative, **5 May**.
+The verso has six: **5 January, 11 March, 15 March,
+5 May, 5 June, and 5 July**. This wider set reflects
+the larger number of missing values on that face.
+The reconstruction of 5 March remains conjectural.
+
+~~~python
+from calendar import monthrange
+
+from calendar_check import DAYS, MONTHS
+from capacity_check import distance, normalize, pattern_at, sign_evidence
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+for face in ("179r", "179v"):
+    source = [w for w in rows("word_alignment.tsv")
+              if w["from"].startswith(face) and w["to"].startswith(face)
+              and all(int(w["last"]) < a or int(w["first"]) > b
+                      for a, b in ((52, 73), (137, 277), (417, 573)))]
+    mask = pattern_at(signs, sign_evidence(signs, source), 60, 73)[0]
+    print(face, mask)
+    for month, month_forms in enumerate(MONTHS, 1):
+        for day, day_forms in enumerate(DAYS[:monthrange(1527, month)[1]], 1):
+            cost = min(distance(mask, normalize(f"en{d}de{m}".replace(" ", "")))
+                       for d in day_forms for m in month_forms)
+            if cost <= 1:
+                print(cost, day, month)
+~~~
