@@ -284,3 +284,15 @@ of Wouw. This gives an independent regional parallel for
 reciprocity in a neutrality proposal.
 
 [Hoogstraten and Wouw, p. 59](https://www.geschiedkundigekringboz.nl/site/wp-content/uploads/2019/04/Het-voormalig-kasteel-te-Wouw-CJF-Slootmans.pdf#page=59)
+
+The immediately preceding line opens with the same
+twelve-cell sequence (frame 4 x=1245–1355, y=1506–1524).
+Compare it with x=1357–1467, y=1533–1551 at the same
+magnification. Both have the same distinctive central
+open-right cell followed by a bare lower-right corner,
+and the same final box, lower-right corner and top-left
+corner. The two occurrences support the word division
+and the proposed *neutraliteit*. The first is followed
+by clear *bey*, a circular sign with two short legs, and
+probable *belangt* (“concerns”). Moritz appears next
+after clear *haben*. The circular sign remains unread.
