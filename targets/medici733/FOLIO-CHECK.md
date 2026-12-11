@@ -748,3 +748,25 @@ for label, ring, after in (("upper attachment", True, None),
                     for (i, a), (j, b) in combinations(group, 2))
         print(label, width, count)
 ~~~
+
+### Checking the nearest barred-three candidates
+
+The two candidates closest to the barred descending
+three at v15.8 are v13.22 and the unresolved v10.17.
+At v13.22 the long stroke through the middle of
+the body belongs to the recto. The verso's lower
+tail curves left along the baseline and the
+detached overbar remains visible. This agrees
+with the existing classification as a barred
+three without a descender. At v10.17 the raised
+horizontal and much of the upright align with
+darker recto ink. The part visible on the verso
+does not supply a secure detached bar above a
+descending three. The clearest comparison at
+v15.8 has both features on the verso. It remains
+the only confirmed example of that combination.
+
+~~~sh
+python inspect_signs.py /path/to/scans descending-three.png --context v13.22 v10.17 v15.8 v9.29 v12.2 v15.13
+python last_line.py | awk -F '\t' '$3 ~ /^(v10\.17|v13\.22|v15\.8)$/ {print $3, $6, $7, $8, $11}'
+~~~

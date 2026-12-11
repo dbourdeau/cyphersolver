@@ -231,3 +231,5 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 2026-12-12 — Corrected the horizontal description of the interline upright above r8.29. Its stem aligns more closely with the upper bracket, while its foot is vertically closer to the ring line. Both attachments remain open.
 
 - 2026-12-12 — Tested the dotted ring and possible standalone upright in both line orders. No trial adds a disjoint repeat of two through six signs.
+
+- 2026-12-12 — Compared v15.8 with the crowded v10.17 and the already classified barred three at v13.22. The competing crops supply no second confirmed example with both overbar and descender.
