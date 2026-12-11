@@ -5853,6 +5853,17 @@ To reproduce the holdout, take the 179r source below, retain its
 `read` rows, and rerun the two *quinze* comparisons after removing
 all rows with each distinct value of `reading` in turn.
 
+Apply that same holdout to the number with *un barco de* fixed.
+With 191 omitted, *quinze* beats *veinte* by one edit in 36 of 37
+recto trials and 31 of 32 verso trials. On both faces the tie
+occurs when all instances of *que* are withheld. Keeping 191
+also leaves that tie, at two edits each. The shared evidence is
+`doubleStem` as **q** at sign 186. Its accepted examples outside
+the excluded spans are in *que* at 179r.07.10, 179r.21.1 and
+179v.05.4. Thus the two faces corroborate the sign value across
+three occurrences of one word. The rest of the full phrase
+does not on its own distinguish the two tested quantities.
+
 ~~~python
 from capacity_check import distance, normalize, pattern_at, sign_evidence
 from replay import rows

@@ -164,3 +164,5 @@
 - 2026-12-12 — Ran the full capacity-phrase controls on each face independently with sign 191 kept and omitted. Both faces favor fifteen over twenty. Only the recto separates barco from cargo.
 
 - 2026-12-12 — Repeated the recto vessel comparison while holding out each accepted word type. The single sign 2 in cabo supplies the barco advantage.
+
+- 2026-12-12 — Held out each accepted word type on each face for the full quinze/veinte comparison. Both faces tie only when que is withheld, tracing the margin to doubleStem.
