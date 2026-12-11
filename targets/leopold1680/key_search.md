@@ -34,3 +34,27 @@ R1668 and R1672 also have digits in both catalogue fields, but their code length
 
 * Madrid. Silvia Mitchell identifies a copy of **Charles II to Leopold, 30 July 1677** in AHN, Estado, leg. 2799 (p. 250 n. 11). She also cites the Council of State deliberations of **3 and 13 April 1679**, AHN, Estado, leg. 2796, for an occasion when the Spanish ambassador in Vienna received ciphered copies of the royal correspondence (p. 261 n. 44). Both monarchs sent copies to Queen Mariana during that exchange. Mitchell names Estado 2661 and 2729 as bundles containing family originals (p. 251 n. 13). These are documented routes by which a second witness could survive. The 8 February letter acknowledged by Leopold and a clear copy of the 14 April reply have yet to be identified. [Mitchell, *Cartas domésticas, cartas familiares*](https://www.silviamitchell.com/other-publications)
 * Vienna. A letter from **Charles II to Leopold, 23 December 1680**, is catalogued as French, ff. 8–9, HausA Familienkorrespondenz A 11-2-9. The item record says no reproduction is held. Two other files cover the relevant months in both directions between the emperor and the marqués de Grana. Spanien Diplomatische Korrespondenz 62-1 holds Leopold's originals, 7 January–17 December 1680, and 61-4 the envoy's drafts, 10 January–30 December. They could identify an enclosure or a courier independently of a proposed plaintext. The file descriptions do not identify either February's royal letter or April's reply. [Charles II's December letter](https://www.archivinformationssystem.at/detail.aspx?ID=2567526) · [Leopold to Grana](https://www.archivinformationssystem.at/detail.aspx?ID=2494239) · [Grana to Leopold](https://www.archivinformationssystem.at/detail.aspx?ID=2494234)
+
+## The published instructions for the neighboring Vienna sheet R1686
+
+Láng and colleagues reproduce a fragment of **R1686**, fasc. 23 iii,
+f. 27, and transcribe its instructions. A line above a number marks
+a reversed syllable, with 300 and 295 given as examples. A line
+below makes the marked occurrence a null, with 30 and 242 given
+as examples. This makes R1686 a priority for examining the
+annotations, even though its overall record describes a mix of
+graphic and numerical signs. The examples show how one number
+could have different functions in different occurrences.
+[Published instructions and figure 5, pp. 422–423](https://uu.diva-portal.org/smash/get/diva2%3A1997149/FULLTEXT01.pdf#page=8)
+· [R1686 catalogue record](https://de-crypt.org/decrypt-web/RecordsView/1686)
+
+In the Prague transcription **30** occurs eight times, while
+**242**, **295**, and **300** are absent. Three occurrences of 30
+are visible in the opening crop, at 2.8, 3.7 and 6.5. The ink
+passes through the digits in those examples. The published R1686
+rule specifies placement above or below, so treating every group
+crossed by the Prague stroke as a null would go beyond that rule.
+The instructions add a concrete comparison for the manuscript
+marks. The article supplies no tested mapping for **62 39** or
+**224**, and the full R1686 key is still untested.
+[Prague opening crop](../../docs/leopold1680_lines.jpg)

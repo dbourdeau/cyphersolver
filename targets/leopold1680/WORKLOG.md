@@ -12,3 +12,4 @@
 - 2026-12-11 archives: matched Láng's fascicle to 24 DECODE record descriptions and found three digit-only, variable-length candidates for inspection. Located Vienna and Madrid source references for a parallel witness. R1688's transcription requires login. No plaintext recovered.
 - 2026-12-12 repeated pairs: compared the same-line count with 10,000 line-preserving shuffles. Checked the first recurring pair against the opening crop.
 - 2026-12-12 stroke comparison: found crossed and uncrossed examples of 36 in the opening crop and checked the last group against the closing crop. Full BNE viewer returned HTTP 403.
+- 2026-12-12 key comparison: located a published excerpt of Vienna R1686 and checked its above-line and below-line instructions against the written position of the strokes on the visible examples of 30. No assignment recovered from the excerpt.
