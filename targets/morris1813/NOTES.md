@@ -602,7 +602,9 @@ project's. Andrew Beling's transcription of the sheet and WAINUT's block reversa
   2026) and is not counted as a word. The mark itself, a small S-like sign with a second curl, like a section sign,
   cannot be named with certainty on the bitonal film; Weber's print of WE028 was not seen.
 - Words read from context where Morris's group does not give the word (counted as holes) - blocker: open-codes;
-  1569 for United States (the one remaining gap in No. 26; the December clerk glosses a parallel occurrence),
+  1569 for United States (the one remaining gap in No. 26; the December clerk glosses a parallel occurrence
+  and [Morris’s clear letter to Erving the day before](beling/letters/1815-01-27_No26/january_checks.md#a-clear-parallel-one-day-earlier)
+  identifies Onís as Spain’s minister to the United States),
   131 for re (No. 18), 1457, 1040 and 780.400.35 (No. 18), 209.13 and 572.1101 (No. 19), and the inferred words of the PR #200 letters and frame 0039. The
   key sheet is complete for these numbers: they are slips or private usages of the writer, and each needs another
   occurrence or a clear copy to settle.
