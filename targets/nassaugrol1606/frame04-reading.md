@@ -454,11 +454,13 @@ before *und* and the Ernst Casimir sign fit *bringen
 megen* (“may bring”). The seven-cell run (frame 4
 x=1405–1467, y=854–868) has the outlines for b-r-i-n-g-e-n.
 The five-cell run (x=1474–1527, y=856–875) gives
-`{cmw}ege{dnx}`. The preceding infinitive and following
-*und* favor the modal *megen* over *wegen*. The first
-cell's point count remains uncertain, as does the
-earlier group on the line. The reading leaves open
-what Wilhelm Ludwig hoped to bring.
+`mege{dnx}`. In the native crop (x=1400–1530,
+y=849–879), a compact dot lies inside the first
+lower-left corner, above the foot and to the right
+of the stem. One point gives m. The final arch
+remains uncertain, with n fitting the infinitive
+construction. The preceding *bringen* and following
+*und* support the modal reading *megen*.
 
 The first group on the same line (frame 4 x=1332–1399,
 y=853–867) fits *ordnvng*, modern *Ordnung*. The neighboring
