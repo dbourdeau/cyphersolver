@@ -96,3 +96,5 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 12 December 2026. Tested cross-face repeats against 3,000 randomized face-level circuits preserving directed sign pairs. The observed counts exceed all trials at each tested length. Checked edge preservation independently on 50 trials per face.
 
 - 12 December 2026. Joined the slant and hook on r8.24–25 after comparing both scans. Kept v8.18 open and replayed the coordinate export and repeat control.
+
+- 12 December 2026. Matched the dots above v3.25 to the darker pair under r2.2 and assigned its plain ring. Replayed the repeat control.

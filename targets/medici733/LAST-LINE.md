@@ -144,3 +144,26 @@ families. The observed counts of exact cross-face repeats of
 lengths three through seven stay at 33, 15, 7, 3 and 1. The
 transition-preserving control still reaches none of them in
 3,000 trials, with maxima of 21, 6, 3, 1 and 0.
+
+## The plain ring on verso line 3
+
+At v3.25 (x1060, y322), the small closed ring is darker on the verso.
+The two spots above it align with the darker pair below the bar at
+r2.2 on the recto. The spots also sit farther below r2.2 than the
+top of that bar, as recorded in its shape description. The verso
+ring matches the unmarked v2.28 and receives family r2.17.
+The current export has 856 assignments in 1,104 positions.
+
+The comparison leaves two other rings open. At v8.6 the reverse
+shows a stronger angular box in the same area as the apparent ring.
+At r8.29 the dark ring, inverted T above and two dots below are
+separable on the recto, but no second ring with both marks has been
+established. The inverted T and two low dots do accompany an
+angular base at v6.6. That comparison supports the description of
+the marks, without supplying a full ring family.
+
+Reproduce the views with `python inspect_signs.py SCANS rings.png
+--context v3.25 r2.2 v2.28 v8.6 r8.29 v6.6`. The coordinates refer
+to the original archive scans. Replaying the shuffled comparison
+leaves all five observed exact-repeat counts above their respective
+control maxima.
