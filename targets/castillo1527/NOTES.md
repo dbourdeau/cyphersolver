@@ -8415,3 +8415,42 @@ for face in ("179r", "179v"):
     evidence = sign_evidence(signs, source)
     print(face, *(pattern_at(signs, evidence, a, b) for a, b in ((184, 185), (202, 204), (227, 228))))
 ~~~
+
+### Predicting por without the amount
+
+Outside the crossing and town report, the recto
+gives `adassorquin` at 198–208. Keep the resolved
+surrounding letters and set aside the initial
+of the proposed *por*. Both models rank **p**
+first even when the context stops at `adas_or`.
+The advantage over literal **s** is 8.158
+log-score units in the Golden Age model and
+11.449 in the regional model.
+
+Adding `quin`, `seis`, `trez`, `peso` or
+`cada` on the right keeps **p** first in both.
+These are controls for different amount or
+rate wording. The five-letter model can use
+only the first two letters after `or` in its
+score for this position. The test supports
+*por* independently of the amount. The
+written `24` still gives **s** in accepted
+words elsewhere.
+
+~~~sh
+python - "$sample/corrected.txt" <<'PY'
+import sys
+from pathlib import Path
+
+from freight_check import lm, rank_gap
+
+regional = lm.norm(Path(sys.argv[1]).read_text(encoding="utf-8"), "early", False)
+for corpus in ("Golden Age", "regional"):
+    models = {n: (lm.load("es-golden-age-nospace", order=n) if corpus == "Golden Age"
+                  else lm.DenseLM.build(regional, n, lm.alphabet("early", False)))
+              for n in range(1, 6)}
+    for right in ("", "quin", "seis", "trez", "peso", "cada"):
+        rank, score = rank_gap("adas_or" + right, models)
+        print(corpus, right, rank[0], round(score["p"] - score["s"], 3))
+PY
+~~~
