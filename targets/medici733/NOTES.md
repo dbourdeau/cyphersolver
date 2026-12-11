@@ -376,3 +376,30 @@ immediate flanks.
 python targets/medici733/inspect_signs.py SCANS /tmp/medici-gap-predictions.jpg \
     r7.23 r10.18 v5.5 v14.10 r9.32 r19.16
 ~~~
+
+### Asymmetric flanks around missing signs
+
+The same script tests three classified neighbors with
+different positions relative to the center. It uses full
+sign families in these comparisons.
+
+| Neighbors before + after | Correct | Wrong | Conflicting witnesses at classified centers | Gaps with a prediction |
+| --- | ---: | ---: | ---: | ---: |
+| 2 + 1 | 32 | 16 | 0 | 1 |
+| 1 + 2 | 32 | 8 | 0 | 1 |
+| 3 + 0 | 30 | 22 | 7 | 4 |
+| 0 + 3 | 23 | 30 | 9 | 2 |
+
+The two tests using both sides predict **r15.22** at
+**r15.20** and **r4.21** at **r19.14**. At r15.20 the
+foreground includes a low curve under the bar, unlike
+the crossing and raised right tip in the witnesses.
+At r19.14 the dark upper ink overlaps writing on the
+reverse, and the visible base lacks a secure ring.
+Leave both positions open. The extra one-sided
+predictions are listed by the script for image checks.
+
+~~~sh
+python targets/medici733/inspect_signs.py SCANS /tmp/medici-asymmetric.jpg \
+    r19.14 r9.30 r4.21 r15.20 r10.30 r15.22
+~~~
