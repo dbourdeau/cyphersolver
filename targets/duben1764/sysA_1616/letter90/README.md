@@ -98,3 +98,13 @@ Use the [Riksarkivet full image of folio 90](https://lbiiif.riksarkivet.se/arkis
 - **90R06 g16 = 283 (fait).** The terminal sign opens left and has rounded upper and lower strokes, like the 3 in the first group of the line. The sequence gives *que j'ai fait tout au / monde*.
 
 Replay these replacements with `../keyc02/key_c02.json` or Kvant's `key_490_plus_30_provenance.tsv` in `../../kvant_90R-93L/r31_2026-12-09/`. Both tables give the values shown. The word counts in the earlier reports apply to their respective transcriptions. [Visual comparison and replay discussion](https://github.com/dbourdeau/cyphersolver/issues/1594#issuecomment-7616688447)
+
+### Further checks on 90R11–14
+
+For these lines use x=3510–6480 and y=2480–2590, 2650–2760, 2820–2950 and 3000–3110, respectively. The last column of the table continues to give the value used in the cited replay. For 533 the tables record different cuts of the plaintext.
+
+- **90R11 g15 = 533.** The first digit's upper hook resembles the 5 at the opening of the same line. Under C02, 533 gives *princesse*, already supplied in D's reading of *de cette Princesse*. Kvant's table gives *tepri* for 533, whereas D copies 433 and its replay gives *met*.
+- **90R12 g5 = 302.** The first digit is open at upper left. C02 gives *g*. In `492 302 406 305` that gives *ne g li ge*. Under Kvant's table this individual value is also *g*, while 492 gives *os*.
+- **90R12 g18 = 373.** The last sign is the scribe’s open 3. Both keys give *is*, at the line break in *réalis|er*.
+- **90R13 g5 = 667.** The last digit has a short head and slanting stem. Both keys give *vo* here. It is followed by 344 and 399 in *voilà*.
+- **90R14 g15 = 649.** The last digit descends below the neighboring 4; compare final 9 in 419 and 399 on the same line. Both keys give *ur* here, completing the middle of *malheureuse* under C02.
