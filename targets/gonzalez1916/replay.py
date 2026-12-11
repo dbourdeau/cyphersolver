@@ -67,7 +67,7 @@ def mechanical() -> list[tuple[str, list[list[tuple[str, str | None]]]]]:
 
 def reading() -> dict[str, str]:
     txt = (HERE / "reading.md").read_text(encoding="utf-8")
-    body = txt[txt.index("## Telegram Body"):txt.index("## Apparatus")]
+    body = txt[txt.index("## Telegram Body"):]
     spans = re.findall(r"⟦([^⟧]+)⟧", body)
     runs = _load_runs()
     assert len(spans) == len(runs), f"Expected {len(runs)} cipher spans, got {len(spans)}"

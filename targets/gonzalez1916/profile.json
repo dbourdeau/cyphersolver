@@ -123,6 +123,15 @@
       ],
       "what": "Exhaustive 26^4=456,976-key global uniqueness proof (QJSV #1 on both 136-token Training and 186-token full telegram) and 1,000 matched 4-band negative controls: token-order shuffle z=+10.08 (o2) / +9.82 (o5_ns), 54-code permutation z=+11.34 (o2) / +12.63 (o5_ns), 0/1,000 (p=0.001).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Post-break sibling verification: UNM 506 fol. 38 (Obregon -> Trevino, 9 May 1916, clear Spanish + 4-band key RBHD) independently confirmed 13/13 repaired words verbatim (0 unconfirmed holes, 30/30 read); frozen QJSV applied zero-shot to #5766 (215 tokens, lex=0.7907, z=+17.84, o5=-1.5532) and #5772 (151 tokens, lex=0.7550, z=+16.57, o5=-1.4440).",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -130,7 +139,7 @@
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
     "method_basis": "Pure 4-band shifted-alphabet key (Q, J, S, V) recovered from the 136-token Training slice alone and validated on the unseen 50-token Holdout slice (p=0.0001, z=+7.78).",
-    "key_evidence": "Pre-registered 9,999-control holdout (lex=0.7600, best_ctrl=0.5200, z=+7.78, p=0.0001, tools/holdout/check.py valid), docs/_validate.py pass (z=9.8 random, z=3.0 shuffled refit), and exhaustive 26^4=456,976-key matched 4-band control proof (QJSV global #1; z=+10.08 token-shuffle o2, z=+12.63 54-code-perm o5_ns, 0/1,000, p=0.001).",
+    "key_evidence": "Pre-registered 9,999-control holdout (lex=0.7600, best_ctrl=0.5200, z=+7.78, p=0.0001, tools/holdout/check.py valid), docs/_validate.py pass (z=9.8 random, z=3.0 shuffled refit), exhaustive 26^4=456,976-key matched 4-band controls (QJSV #1; z=+10.08 token-shuffle o2, z=+12.63 54-code-perm o5_ns, 0/1,000, p=0.001), zero-shot QJSV confirmation on #5766 (215 tokens, z=+17.84) and #5772 (151 tokens, z=+16.57), and 13/13 slip confirmation in UNM 506 fol. 38.",
     "contribution": [
       "transcription",
       "key recovered"
@@ -138,7 +147,7 @@
     "fraction_read": 1.0,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "reading.md (12 ⟦...⟧ cipher spans): 30/30 cipher words read (0 unread holes; 17/30 words = 56.7% and 172/186 tokens = 92.5% verbatim without [...] telegraph-slip repair).",
+    "fraction_read_source": "reading.md (12 ⟦...⟧ cipher spans): 30/30 cipher words confirmed (0 unread holes; 17/30 words = 56.7% and 172/186 tokens = 92.5% verbatim without [...] repair, and all 13 repaired words [14 marked units] independently confirmed verbatim by UNM 506 fol. 38).",
     "verification": [
       "matched control",
       "statistical test"
@@ -174,14 +183,6 @@
         "cipher_words": 30,
         "holes": 0,
         "cipher_markup": "⟦⟧",
-        "reading_review": {
-          "grade": "B",
-          "by": "Google Gemini (model reader, same session)",
-          "date": "2026-12-11",
-          "reader_kind": "model",
-          "independent": false,
-          "note": "All 12 cipher runs (30/30 cipher words, 0 unread holes) decoded mechanically by the pure 4-band key (Q, J, S, V); 172/186 tokens (92.5%) match verbatim and 14 marked token units across 13 words are bracketed."
-        },
         "summary": "Durango Governor General Arnulfo Gonzalez Medina reports to War Minister General Alvaro Obregon that forces under Canuto Reyes, Severino Ceniceros, and Calixto Contreras at San Juan del Rio are ignoring headquarters' orders, recruiting men, seizing wheat and livestock, destroying harvests, and reinforcing advantageous positions despite existing treaties and agreements."
       }
     ],

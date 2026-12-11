@@ -1,11 +1,7 @@
 #!/usr/bin/env python3
 """Standalone self-contained verifier for gonzalez1916 (#5760, FAPECFT inv. 79, fols. 37-39).
-Checks:
-  1. SHA256SUMS.txt integrity (strictly excluding NOTES.md, profile.json, SHA256SUMS.txt).
-  2. Strict Unix LF line endings on all text files.
-  3. Mechanical decryption parity (transcription.txt + key.tsv == decryption.txt; 186 tokens, 54 types).
-  4. Replay parity (replay.json: 0 unmarked, 0 dropped).
-  5. Frozen holdout MANIFEST_v1.sha256 & RESULT_v1.json (VALIDATED, score=0.76, z=7.78, p=0.0001).
+Windows CRLF-tolerant: normalizes \r\n -> \n on all text reads and SHA-256 checks so
+Windows core.autocrlf=true checkouts pass cleanly.
 """
 from __future__ import annotations
 
@@ -15,9 +11,16 @@ import re
 import sys
 from pathlib import Path
 
+sys.dont_write_bytecode = True
+
 HERE = Path(__file__).resolve().parent
 EXCLUDED = {"NOTES.md", "profile.json", "SHA256SUMS.txt"}
 TEXT_EXTS = {".py", ".json", ".md", ".txt", ".tsv", ".sha256"}
+FORBIDDEN_EXTS = {".pyc", ".pyo", ".png", ".jpg", ".jpeg"}
+
+
+def read_text_lf(p: Path) -> str:
+    return p.read_bytes().replace(b"\r\n", b"\n").decode("utf-8")
 
 
 def sha256_lf(p: Path) -> str:
@@ -28,11 +31,27 @@ def sha256_lf(p: Path) -> str:
 
 
 def main() -> int:
-    # 1. Verify SHA256SUMS.txt
+    # 1. Hygiene check: zero __pycache__, bytecode, or binary images in bundle
+    bad_files = []
+    for fp in HERE.rglob("*"):
+        if fp.is_dir() and fp.name == "__pycache__":
+            bad_files.append(str(fp.relative_to(HERE)))
+        elif fp.is_file() and fp.suffix.lower() in FORBIDDEN_EXTS:
+            bad_files.append(str(fp.relative_to(HERE)))
+    assert not bad_files, f"Forbidden files/dirs in bundle: {bad_files}"
+    print("[OK] Bundle hygiene verified (0 __pycache__, 0 bytecode, 0 images)")
+
+    # 2. Prose dash check: zero Unicode em/en-dashes
+    for fname in ("NOTES.md", "reading.md", "translation.md", "profile.json"):
+        txt = read_text_lf(HERE / fname)
+        assert "\u2014" not in txt and "\u2013" not in txt, f"Unicode em/en-dash found in {fname}"
+    print("[OK] Zero Unicode em/en-dashes in bundle prose")
+
+    # 3. Verify SHA256SUMS.txt (LF-normalized, strictly excluding NOTES.md, profile.json, SHA256SUMS.txt)
     sums_path = HERE / "SHA256SUMS.txt"
     assert sums_path.is_file(), "Missing SHA256SUMS.txt"
     listed = set()
-    for ln in sums_path.read_text(encoding="utf-8").splitlines():
+    for ln in read_text_lf(sums_path).splitlines():
         if not ln.strip() or ln.startswith("#"):
             continue
         digest, rel = ln.split(None, 1)
@@ -45,24 +64,15 @@ def main() -> int:
         listed.add(rel)
     print(f"[OK] SHA256SUMS.txt verified ({len(listed)} files; NOTES.md/profile.json/SHA256SUMS.txt excluded)")
 
-    # 2. Verify zero CRLF on text files
-    crlf = []
-    for fp in HERE.rglob("*"):
-        if fp.is_file() and "__pycache__" not in fp.parts and fp.suffix.lower() in TEXT_EXTS:
-            if b"\r\n" in fp.read_bytes():
-                crlf.append(str(fp.relative_to(HERE)))
-    assert not crlf, f"CRLF found in: {crlf}"
-    print("[OK] Zero CRLF line endings across bundle text files")
-
-    # 3. Verify mechanical decryption parity
+    # 4. Verify mechanical decryption parity (LF-normalized)
     key = {}
-    for ln in (HERE / "key.tsv").read_text(encoding="utf-8").splitlines():
+    for ln in read_text_lf(HERE / "key.tsv").splitlines():
         if ln.strip() and not ln.startswith("#"):
             c, v = ln.split("\t")[:2]
             key[c.strip()] = v.strip()
     assert len(key) == 99, f"Expected 99 key entries, got {len(key)}"
 
-    trans = (HERE / "transcription.txt").read_text(encoding="utf-8")
+    trans = read_text_lf(HERE / "transcription.txt")
     out_lines = []
     toks_all = []
     for raw in trans.splitlines():
@@ -83,38 +93,38 @@ def main() -> int:
                     rebuilt.append("".join(key[t] for t in toks))
         out_lines.append(" ".join(rebuilt))
     rebuilt_dec = "\n".join(out_lines) + "\n"
-    actual_dec = (HERE / "decryption.txt").read_text(encoding="utf-8")
+    actual_dec = read_text_lf(HERE / "decryption.txt")
     assert rebuilt_dec == actual_dec, "Mechanical decryption mismatch!"
     assert len(toks_all) == 186 and len(set(toks_all)) == 54
     print(f"[OK] Mechanical decryption 100% parity ({len(toks_all)} tokens, {len(set(toks_all))} distinct types)")
 
-    # 4. Verify frames.tsv (zero empty cells), replay.json (172/14/0/0/0), and profile.json (read, 1.0, 0 holes)
-    flines = (HERE / "frames.tsv").read_text(encoding="utf-8").splitlines()
+    # 5. Verify frames.tsv, replay.json, and profile.json
+    flines = read_text_lf(HERE / "frames.tsv").splitlines()
     assert len(flines) == 4 and all(len(l.split("\t")) == 9 and all(c.strip() for c in l.split("\t")) for l in flines)
     print("[OK] frames.tsv verified (3 frames x 9 populated columns, zero empty cells)")
 
-    rep = json.loads((HERE / "replay.json").read_text(encoding="utf-8"))
-    u = rep["units"]
-    w = rep["words"]
+    rep = json.loads(read_text_lf(HERE / "replay.json"))
+    u, w = rep["units"], rep["words"]
     assert u["exact"] == 172 and u["marked"] == 14 and u["silent"] == 0 and u["dropped"] == 0 and u["unread"] == 0
     assert w["exact"] == 17 and w["marked"] == 13 and w["counted"] == 30 and w["unread"] == 0
     print("[OK] replay.json verified (units: 172 exact, 14 marked, 0 silent/dropped/unread; words: 30/30 read)")
 
-    prof = json.loads((HERE / "profile.json").read_text(encoding="utf-8"))
+    prof = json.loads(read_text_lf(HERE / "profile.json"))
     assert prof["outcome"]["class"] == "read" and prof["outcome"]["fraction_read"] == 1.0
     assert prof["outcome"]["texts"][0]["holes"] == 0 and prof["outcome"]["texts"][0]["read_share"] == 1.0
-    print("[OK] profile.json verified (class=read, fraction_read=1.0, holes=0)")
+    assert "reading_review" not in prof["outcome"]["texts"][0]
+    print("[OK] profile.json verified (class=read, fraction_read=1.0, holes=0, no reading_review)")
 
-    # 5. Verify frozen holdout manifest & RESULT_v1.json
+    # 6. Verify frozen holdout manifest & RESULT_v1.json
     vdir = HERE / "verification"
-    for ln in (vdir / "MANIFEST_v1.sha256").read_text(encoding="utf-8").splitlines():
+    for ln in read_text_lf(vdir / "MANIFEST_v1.sha256").splitlines():
         if not ln.strip() or ln.startswith("#"):
             continue
         digest, fname = ln.split(None, 1)
         fp = vdir / fname.strip()
         assert fp.is_file(), f"Missing frozen holdout file: {fname}"
         assert sha256_lf(fp) == digest, f"Holdout manifest mismatch for {fname}"
-    res = json.loads((vdir / "RESULT_v1.json").read_text(encoding="utf-8"))
+    res = json.loads(read_text_lf(vdir / "RESULT_v1.json"))
     assert res["verdict"] == "VALIDATED" and res["score"] == 0.76 and res["z"] == 7.78
     print(f"[OK] Holdout verified: {res['verdict']} (lex={res['score']}, z={res['z']}, p={res['p_empirical']})")
     print("ALL VERIFY_5760 CHECKS PASSED.")
