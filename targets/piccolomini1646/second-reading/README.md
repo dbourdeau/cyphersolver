@@ -12,6 +12,28 @@ In no. 923, **Schrobenhausen, 25 November 1646**, Boccamaggiore reports to Picco
 
 A further independent witness places Miguel de Salamanca, named in the clear ending of 24874, on the Vienna mission concerning Archduke Leopold Wilhelm's appointment to the Spanish Netherlands. Joseph Lefèvre cites Philip IV's letter to Castel-Rodrigo of 14 September 1646. The archduke's personal name is supplied by that historical identification. [Lefèvre, printed p. 135, note 2](https://academieroyale.be/academie/documents/ML8XXXVI1934LEFEVRE23014.pdf#page=141)
 
+## Checking the calendar's public index
+
+The Czech National Library's public search index puts both
+24873 and 24876 on p. 295. It returns no page for 24874.
+It returns two pages for 24880, pp. 260 and 299. The
+query for *Abensberg* also matches p. 299. These page-level
+co-occurrences help locate the December entry, but they
+cannot tell which paragraph contains a given shelfmark.
+An OCR miss is also possible for 24874. The page catalogue
+for p. 295 marks the scan as private, and the printed
+volume is listed at the State Regional Archive in
+Litoměřice. [P. 295](https://www.digitalniknihovna.cz/nkp/uuid/uuid:f6dba45a-6546-4322-bcf0-6a6a641591ce) · [P. 299](https://www.digitalniknihovna.cz/nkp/uuid/uuid:ff70b5bf-95cb-4db5-b902-336b697bb158) · [Litoměřice holding](https://katalog.soalitomerice.cz/Record/SOA.259735)
+
+To reproduce the index matches, run the following and
+replace 24874 with each other inventory number.
+
+```sh
+curl -fsSG https://kramerius5.nkp.cz/search/api/v5.0/search \
+  --data-urlencode 'q=root_pid:"uuid:d002fa10-7f50-11ec-b436-5ef3fc9bb22f" AND text:24874' \
+  --data-urlencode 'fl=PID,dc.title'
+```
+
 ## Reading the cipher
 
 In 24874 L07–09, the last cluster on L07 is a descending *p*, a small loop, a minim, a 3 and two s/5 forms. The loop can be a null *e*. The beginning of L08 has a b/6-shaped initial and a crossed 4. Read across the break, the signs yield *paesi | bassi il*. Near the other end of L08 *dela mi|litia* introduces military administration before *governo politico*. The signed letter gives the same t in the corresponding words. [Comparison with the signed letter](24874.md#three-consonants-in-the-request-for-a-report) In L15 the 4 follows the descending *p* directly, giving *più sarano*. In L19–20 the closing adjective is written *inconpara|bile*. The two tall strokes in the last group differ: the first has a closed bowl, the second an open foot. These comparisons recover the substance of the request and its closing without a new cipher key. The [sign-by-sign table](passages.tsv) preserves uncertainties.

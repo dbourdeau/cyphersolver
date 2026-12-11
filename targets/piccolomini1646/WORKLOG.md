@@ -23,3 +23,4 @@
 - 2026-12-12 — Compared the unresolved nasal in 24876 L04 with the signed neighbor and a 1634 instance of *conforme il bisogno*. An independent reader favored n from the photograph. Preserved *conforme* in the reading and the unresolved sign in the cipher replay.
 - 2026-12-12 — Compared the initial of 24876 L07 *tutti* to initial t in *tutta* on L03 with a separate reader. Replayed both candidate copies. The round lower stroke leaves the first sign open.
 - 2026-12-12 — Compared the L01 vowel in *vengono* with three same-line 7s. The independent reader saw an open loop. Replayed 3, 7 and plain o under the frozen key and retained the uncertain sign.
+- 2026-12-12 — Queried the National Library's public page index for 24873, 24874, 24876 and 24880. Recorded matching pages and a print holding. The restricted page image and the precise entry boundaries remain unchecked.
