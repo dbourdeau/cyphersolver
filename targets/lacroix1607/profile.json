@@ -112,6 +112,27 @@
       ],
       "what": "Statistical validation (docs/_validate.py): 236 tokens, 56 types, fr-1600-letters order 4: reading -1.933 per letter; random keys -3.763 (z 6.9); key annealed onto shuffled ciphertext best -2.119 (mean -2.18, z 6.3); annealer on the real text -2.064. Verdict: pass.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "key from source",
+      "what": "Looked for the cipher keys that the catalogue lists in fr. 16913. The one key it lists (f. 69, Gueffier) is a jargon list of 1610–1611 on ff. 69v–70r with different cover words (the pope is l'estoille, not le printemps). A sign table on f. 71r was seen only at the page edge and has not been compared.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "sibling key",
+      "what": "Checked the letter of 7 June 1607 in the same volume (canvases 502–496): three short cipher passages on canvases 501 and 500 carry the clerk's interlinear French. They were seen at reduced resolution; the sign-by-sign alignment is not done.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "sibling key",
+      "what": "Added the clerk's glosses on the 13 May letter to the key after the frozen 28/78 test: 49 groups align sign by sign. They give no new value to a sign of the 6 May ending and a competing value to eight signs, declared as alternatives in the replay; the count stays 85 of 171.",
+      "result": "partial",
+      "technique": [
+        "plaintext matching"
+      ]
     }
   ],
   "outcome": {
@@ -178,15 +199,7 @@
         "decryption": "decryption.tsv",
         "reading": "reading_fr.md",
         "translation": "translation_en.md",
-        "summary": "The closing passage refers to a design concerning Geneva and to the Marquis of Castillon in a marriage discussion.",
-        "reading_review": {
-          "grade": "B",
-          "by": "OpenAI Codex (review of this partial edition and its English)",
-          "reader_kind": "model",
-          "independent": false,
-          "date": "2026-12-11",
-          "note": "The Geneva passage and the marriage phrases are intelligible across line ends. The cover names and the missing political subjects prevent a continuous translation."
-        }
+        "summary": "The closing passage refers to a design concerning Geneva and to the Marquis of Castillon in a marriage discussion."
       }
     ],
     "fraction_read": 0.49707602339181284,
