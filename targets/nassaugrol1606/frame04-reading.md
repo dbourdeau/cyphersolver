@@ -506,3 +506,14 @@ two are the ∩ outlines consistent with n-d. The final
 four fit *eren*. The points in several of these cells
 remain uncertain. The passage adds a possible reference
 to hindrance, with the subject and object still open.
+
+The line with *verhinderen* also has a five-cell group
+near its left edge (frame 4 x=1318–1395, y=1066–1098).
+The first cell is open above, the second open to the left,
+and the third closed. The fourth is a bare lower-right
+corner, and the fifth has the top-left outline. This gives
+`{fpz}{hr}{eoy}i{akt}`, still without a secure word.
+Handwriting intervenes between this group and *verhinderen*.
+The script immediately after *verhinderen* may begin
+*die ich habe*, but its antecedent and the function of
+*verhinderen* in the sentence remain unresolved.
