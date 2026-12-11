@@ -5658,3 +5658,39 @@ the `source` filter:
 `and (int(w["last"]) < 417 or int(w["first"]) > 573)`.
 For the shorter form also score
 `distance(mask, "quinientosetrintapesosdeoro")`.
+
+### Town readings without the freight passage
+
+Withhold 137–277 and the whole town passage at 417–573.
+Build the key from each remaining face independently.
+The recto still gives literal `suebios` at 431–437 and
+exact `pueblos` at 533–539. The remaining verso gives
+`?ue?io?` and `?ue?l??`, respectively. It independently
+supports **i** in the first word and **l** in the second,
+even after both words and all nearby settlement terms
+are withheld. The first *pueblos* therefore still requires
+an editorial substitution at its fifth sign.
+
+The same test gives `ea?ui?a?recaudo` on the recto
+and `ea?u?ma?recaud?` on the verso for positions 559–573.
+The shared **a** in the proposed *mal* has support on both
+faces. The verso also supplies **m**. Neither face assigns
+**l** to the third sign of the proposed word, so the
+historical parallel for *mal recaudo* still does work that
+the cipher alone cannot do.
+
+~~~python
+from capacity_check import pattern_at, sign_evidence
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+words = rows("word_alignment.tsv")
+for face in ("179r", "179v"):
+    outside = [w for w in words if w["from"].startswith(face)
+               and w["to"].startswith(face)
+               and all(int(w["last"]) < a or int(w["first"]) > b
+                       for a, b in ((137, 277), (417, 573)))]
+    evidence = sign_evidence(signs, outside)
+    for first, last in ((431, 437), (533, 539), (559, 573)):
+        print(face, first, last, pattern_at(signs, evidence, first, last))
+~~~
