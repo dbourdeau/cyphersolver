@@ -1,0 +1,53 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v2.json",
+ "name": "medici1460_2353 H2: pure L01-L11-only ciphertext-only refit key (refit_L01_L11.py) -> untouched Blind Reader A transcription of L12-L19 (ASF MAP CXIX 126)",
+ "measured_at": "2026-12-11T06:25:18Z",
+ "manifest": "MANIFEST_v2.sha256",
+ "manifest_sha256": "149ca263e7b5c51c5d0e3fd1b9a94b89b20b387564c0e2b6785c3bc1f3ffcc3a",
+ "frozen_files": {
+  "PROTOCOL_v2.json": "4bfe29e6afa8c19b3bd01704e997432996efd8cd4c8fecc3513e39307dfeca22",
+  "key_v2_L01_L11_only.tsv": "c87d5d9431bfe1ebf5bc8e71d3d924ab13f0fff9d1499dbed8ff905c2e87a926",
+  "holdout_v1_blind_a_L12_L19.txt": "c3de5d041e03cce4ad1f4e76dab0feff0850acdc860a9e088768259c2f154188",
+  "lexicon_it.txt": "d3a5777c72e3694232b4ab7854f5e08b7fb7845f47041f8d3843e7a7f1c6b8ad",
+  "refit_L01_L11.py": "66cead8ae3e89d6af9f84bbb21c5bed94de1bc66501332ca9de90448dbe1aa17"
+ },
+ "git": {
+  "manifest_commit": "5ead731ef767b5eb8031aedd17880b4676157120",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v2.sha256.tsr",
+   "time": "2026-12-11T06:25:01Z"
+  },
+  "head_at_measure": "5ead731ef767b5eb8031aedd17880b4676157120"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.15.2",
+ "metric": "lex",
+ "groups": 259,
+ "coverage": 0.9691,
+ "score": 0.7364,
+ "controls": {
+  "n": 200,
+  "seed": 12345,
+  "best": 0.4298,
+  "p95": 0.3545,
+  "mean": 0.2231,
+  "sd": 0.0702,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 7.32,
+ "criterion": {
+  "threshold": 0.45,
+  "margin": 0.25,
+  "bar": 0.6798
+ },
+ "verdict": "VALIDATED"
+}
