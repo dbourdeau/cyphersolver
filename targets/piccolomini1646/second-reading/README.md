@@ -71,7 +71,7 @@ and the reason for the p. 260 hit remain open. [P. 298](https://www.digitalnikni
 
 In 24874 L07–09, the last cluster on L07 is a descending *p*, a small loop, a minim, a 3 and two s/5 forms. The loop can be a null *e*. The beginning of L08 has a b/6-shaped initial and a crossed 4. Read across the break, the signs yield *paesi | bassi il*. Near the other end of L08 *dela mi|litia* introduces military administration before *governo politico*. The signed letter gives the same t in the corresponding words. [Comparison with the signed letter](24874.md#three-consonants-in-the-request-for-a-report) In L15 the 4 follows the descending *p* directly, giving *più sarano*. In L19–20 the closing adjective is written *inconpara|bile*. The two tall strokes in the last group differ: the first has a closed bowl, the second an open foot. These comparisons recover the substance of the request and its closing without a new cipher key. The [sign-by-sign table](passages.tsv) preserves uncertainties.
 
-The [continuous reading and translation of 24876](24876.md) cover both cipher blocks. Of 47 newly divided cipher words, 41 follow the new sign copy using the frozen key and six require at least one explicit repair. The [full-frame reading of 24874](24874.md) follows the archduke’s request from acknowledgment of the letter dated the thirteenth through the closing promise of comfort. Of 110 cipher words, 103 follow the revised copy under the fixed key. Seven require explicit repairs. The earlier five-span check remains reproducible.
+The [continuous reading and translation of 24876](24876.md) cover both cipher blocks. Of 47 newly divided cipher words, 42 follow the new sign copy using the frozen key and five require at least one explicit repair. The [full-frame reading of 24874](24874.md) follows the archduke’s request from acknowledgment of the letter dated the thirteenth through the closing promise of comfort. Of 110 cipher words, 103 follow the revised copy under the fixed key. Seven require explicit repairs. The earlier five-span check remains reproducible.
 
 ## How to check the reading
 
@@ -103,7 +103,7 @@ things.
 | Frame | Editorial words with explicit sign repairs |
 | --- | --- |
 | 24874 | L03 *Alteza*, *Serenissima*; L04 *la*; L05 *che*; L06 *essibisce*; L12 *avertimenti*; L14 *aspeta* |
-| 24876 | L01 *vengono*; L02 *et*; L04 *conforme*; L06 *in*; L07 *tutti*; L08 *modi* |
+| 24876 | L01 *vengono*; L02 *et*; L04 *conforme*; L07 *tutti*; L08 *modi* |
 
 From this directory, `rg -n '\{' frame-*.tsv` shows the
 underlying marks. After replaying each frame, compare its
