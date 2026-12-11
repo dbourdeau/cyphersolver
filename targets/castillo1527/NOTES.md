@@ -2288,3 +2288,18 @@ offers a contextual reading without an established **x**
 assignment for this sign. Keep the word bracketed.
 [Albítez, PDF p. 2](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2063.pdf#page=2)
 · [Oviedo, PDF p. 35](https://sajurin.enriquebolanos.org/docs/CCBA%20-%20SERIE%20CRONISTAS%20-%2005%20-%2002.pdf#page=35)
+
+The colour recto makes the distinction from the two
+accepted **x** signs visible. At r.14.13, *traxo*,
+the sign has intersecting diagonal strokes and a separate
+dot above. At r.18.9, *Truxillo*, the crossing is also
+visible with a dot above. At r.5.10 the upper eye instead
+joins the lower-left loop, with a stroke on the right.
+There is no comparable detached dot above it. Compare
+x300–335, y251–282 (r.5.10), x426–453, y489–510
+(r.14.13), and x291–324, y588–619 (r.18.9) on the
+566 × 796 colour image. This rules out identifying
+the singleton with the two clear `dottedX` forms on
+shape alone. The cipher uses homophones elsewhere,
+so an additional **x** remains possible.
+[Colour manuscript, PDF p. 60](https://www.archivonacional.go.cr/web/educativo/catalogo_pacifico.pdf#page=60)
