@@ -4480,3 +4480,42 @@ and the full 1525 licence and 1540–1541 pleadings were unavailable
 for comparison.
 [Otte inventory, printed p. 71](https://helvia.uco.es/xmlui/bitstream/handle/10396/31946/LACUEVA_Inventario%20FDEO_2009_COMPLETO.pdf?isAllowed=y&sequence=1#page=73)
 · [Published estate extract](https://idus.us.es/server/api/core/bitstreams/3635ceaf-5727-406e-92bb-b72e14f2dd5d/content#page=137)
+
+### The construction *estar a mal recaudo*
+
+A royal letter of 6 August 1495 describes the castle of San Sebastián
+as *despoblado e a mal recabdo*. The concern in that letter is that
+an enemy could take possession. This supplies an earlier example of
+*estar a mal recabdo* applied to a place. In Castillo the preceding
+*estavan sin [?gobernador]* likewise points to inadequate oversight.
+The comparison does not establish a specific military threat to
+León and Granada.
+[Royal letter, PDF p. 7](https://dialnet.unirioja.es/descarga/articulo/9098444.pdf#page=7)
+· [Date and context, PDF p. 5](https://www.aranzadi.eus/fileadmin/docs/Munibe/maa.2018.69.02.pdf#page=5)
+
+Withhold the entire town passage at 417–573. At 559–573
+the recto gives `eamuima?recaudo` and the remaining verso gives
+`ea?u?ma?recaud?`. The full wording *e a mui mal recaudo* fits
+both. Substituting *recabdo* or *recado* costs one edit on each
+face. Omitting *mui* costs three even with the two unresolved
+positions in that word in the verso-only comparison. The final
+**l** of *mal* has no witnesses outside the withheld passage.
+
+From the target directory:
+
+~~~python
+from capacity_check import distance, pattern_at, sign_evidence
+from replay import rows
+
+signs = [s for line in rows("decipherment.tsv")
+         for s in line["reviewed_groups"].split()]
+outside = [w for w in rows("word_alignment.tsv")
+           if int(w["last"]) < 417 or int(w["first"]) > 573]
+for face in ("179r", "179v"):
+    words = [w for w in outside
+             if w["from"].startswith(face) and w["to"].startswith(face)]
+    pattern, counts = pattern_at(signs, sign_evidence(signs, words), 559, 573)
+    candidates = ("eamuimalrecaudo", "eamuimalrecabdo", "eamuimalrecado",
+                  "eamalrecaudo")
+    print(face, pattern, counts, [distance(pattern, c) for c in candidates])
+~~~
