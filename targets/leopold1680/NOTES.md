@@ -1034,3 +1034,48 @@ for size in (3, 4, 5, 6):
             if new:
                 print(size, row[:3], sorted(new))
 ~~~
+
+### One substituted numeral instead of an omission
+
+Compare disjoint, equally long windows of certain
+numerals, joining written lines and requiring exactly
+one differing group. There are **67** pairs at length
+three and **four** at length four. No fifth or sixth
+group can be included at that edit cost.
+
+| Starts | First window | Second window |
+| --- | --- | --- |
+| L7:4 and L7:10 | 50 53 42 123 | 50 52 42 123 |
+| L8:6 and L12:12 | 148 72 146 16 | 148 87 146 16 |
+| L17:14 and L18:9 | 39 59 129 104 | 30 59 129 104 |
+| L18:1 and L18:10 | 59 129 104 52 | 59 129 104 62 |
+
+Two of these comparisons extend the existing exact
+triple by an unequal neighbor. The L8–L12 comparison
+crosses a line ending in the second window. These
+are comparisons of numerals and do not establish
+scribal corrections or homophones. The five-group
+alignment on L18 still requires an omission to fit
+at one edit.
+
+~~~python
+from itertools import combinations
+from check_candidates import read_groups
+
+rows = read_groups()
+for size in range(3, 7):
+    windows = [
+        (i, tuple(row[2] for row in span))
+        for i in range(len(rows) - size + 1)
+        for span in [rows[i:i + size]]
+        if not any(row[3] for row in span)
+    ]
+    matches = [
+        (rows[i][:2], rows[j][:2], a, b)
+        for (i, a), (j, b) in combinations(windows, 2)
+        if i + size <= j and sum(x != y for x, y in zip(a, b)) == 1
+    ]
+    print(size, len(matches))
+    if size >= 4:
+        print(*matches, sep="\n")
+~~~
