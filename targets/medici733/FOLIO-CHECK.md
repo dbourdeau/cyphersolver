@@ -701,3 +701,50 @@ family assignment open.
 ~~~sh
 python inspect_signs.py /path/to/scans interline.png --context r7.35 r8.29 r8.30 v8.27 r12.21
 ~~~
+
+### Testing the interline stroke as an attachment or a separate sign
+
+If the footed upright belongs to the upper bracket,
+the lower ring can be tested as the two-dot family
+r12.21. If the upright stands alone, test it as the
+unmarked upright on a base, r16.12, either at the
+end of line 7 or before the ring in line 8. If it
+belongs to the ring, the composite remains
+unclassified. These are trial readings only.
+
+None of the three trials that assign a known family
+to the ring creates a disjoint repeat of two through
+six signs involving that ring or the inserted
+upright. The lower-attachment trial contributes no
+classified sign to compare. Repetition therefore
+gives no positive reason to choose an attachment
+or add a standalone position.
+
+~~~python
+from collections import defaultdict
+from itertools import combinations
+
+from last_line import transcription
+
+baseline = [(r[0], r[2], r[5]) for r in transcription()]
+for label, ring, after in (("upper attachment", True, None),
+                           ("lower attachment", False, None),
+                           ("separate on line 7", True, "r7.35"),
+                           ("separate on line 8", True, "r8.28")):
+    rows = []
+    for face, pos, family in baseline:
+        rows.append((face, pos, "r12.21" if ring and pos == "r8.29" else family))
+        if pos == after:
+            rows.append((face, "interline", "r16.12"))
+    for width in range(2, 7):
+        groups = defaultdict(list)
+        for i in range(len(rows) - width + 1):
+            window = rows[i:i + width]
+            forms = tuple(r[2] for r in window)
+            if window[0][0] == window[-1][0] and "?" not in forms:
+                tracked = any(r[1] in ("r8.29", "interline") for r in window)
+                groups[forms].append((i, tracked))
+        count = sum(j - i >= width and (a or b) for group in groups.values()
+                    for (i, a), (j, b) in combinations(group, 2))
+        print(label, width, count)
+~~~
