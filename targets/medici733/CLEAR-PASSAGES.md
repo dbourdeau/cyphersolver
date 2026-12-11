@@ -56,3 +56,40 @@ A Vatican instrument of 29 May records that Schiner received **1,050 gold ducats
 One contemporary transaction deserves particular care. On 5 May 1522 Adrian VI wrote to Charles V about assigning Giulio 10,000 ducats on the archbishopric of Toledo. On 9 June Charles named Juan Manuel as someone particularly well informed about that grant. The grant has a different sum and beneficiary from Schiner's requested loan. Neither letter specifies where the money for Schiner would come from. [Adrian VI to Charles V, no. XXIII, p. 74](https://www.mercaba.es/renacimiento/roma_de_carlos_I_de_espana.pdf#page=196) · [Charles V to Adrian VI, no. XXVIII, p. 90](https://www.mercaba.es/renacimiento/roma_de_carlos_I_de_espana.pdf#page=212)
 
 A matching reply or account would ideally identify the 1,000-ducat loan **and** the fallback offer of goods as security. This pairing gives a way to distinguish the transaction from others involving the same people. No matching parallel text or cipher values have been established. The recipient of 733 remains unidentified. Galeotto's name belongs to the adjacent document 734. [Earlier dating and recipient review](https://github.com/dbourdeau/cyphersolver/pull/1577)
+
+## Lanciani's index to the 1522 Roman protocol
+
+An independent index gives two entries worth comparing in the original
+protocol. At **Lanciani 44, f. 106r, entry 1307**, Rodolfo Lanciani
+records an obligation of 1522 in favour of Pietro Antonio de Fossano at
+**c. 389**. The form of the word is *Obl.*. The abbreviation after
+Fossano appears to read *merc. Ro. Cu. seq.*, suggesting a merchant
+following the Roman Curia. Büchi describes Fossano as a Curia notary.
+The two summaries agree on the name, year, nature of the instrument
+and number 389. The profession should be checked in the instrument
+itself. A printed index to the 1518 Roman census also names a
+Pietro Antonio de Fossano as a cloth merchant in Parione. Identity
+with the lender remains unverified.
+[Lanciani f. 106r](https://www.inasaroma.org/patrimonio/wp-content/uploads/2020/04/Ms-Lanciani-44-n.216-106r.jpg)
+· [Census index, p. 61](https://www.accademiamoroniana.it/indici/Censimento%201518.pdf#page=61)
+
+On **f. 105r, entry 1295**, Lanciani points to **cc. 325–325v** for
+banking orders involving Don Giovanni Emanuel, ambassador of Charles V.
+This establishes a named financial lead independently of identifying
+Giulio's abbreviated *don Gio.*. Lanciani gives the year 1522 and no
+amount, borrower or closer date. The entry does not establish the
+ambassador's connection to Schiner's loan.
+[Lanciani f. 105r](https://www.inasaroma.org/patrimonio/wp-content/uploads/2020/04/Ms-Lanciani-44-n.214-105r.jpg)
+
+The index section covers Jacobi Apocellis. Its entry 1319 at f. 107r
+lists Cardinal Innocenzo Cibo's property instrument at c. 673, matching
+Frommel's separate citation of that deed to **AS Roma, Notai del
+Tribunale dell'Auditor Camerae, Ufficio 2, vol. 409, c. 673r and
+following**. This cross-check anchors the 1522 index entries to vol. 409.
+Lanciani also indexes two Schiner references at cc. 736 and 787, the
+latter his testament. The index supplies locators for the original
+deeds, whose full texts I have not seen.
+[INASA description of Lanciani 44](https://www.inasaroma.org/patrimonio/fototeca/ms-lanciani-44/)
+· [Lanciani f. 107r](https://www.inasaroma.org/patrimonio/wp-content/uploads/2020/04/Ms-Lanciani-44-n.218-107r.jpg)
+· [Lanciani f. 108r](https://www.inasaroma.org/patrimonio/wp-content/uploads/2020/04/Ms-Lanciani-44-n.220-108r.jpg)
+· [Frommel, n. 24](https://archiv.ub.uni-heidelberg.de/artdok/8380/1/Frommel_Die_Ripetta_vor_dem_Sacco_di_Roma_2008.pdf#page=9)
