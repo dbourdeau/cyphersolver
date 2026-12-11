@@ -1139,3 +1139,30 @@ adds a second occurrence to that form.
 python targets/medici733/inspect_signs.py SCANS /tmp/medici-double-bars.png \
     --context r5.23 r17.15 v14.28 v8.28 r14.25 v8.29
 ~~~
+
+### The ticks between r4.17 and r5.18
+
+The original ledger describes r5.18 as a right-footed
+upright with two ticks above. The full-height crop
+instead aligns the ticks with r4.17, the looped bar
+above. The bar is centered at x700 and the upright
+at x686. The ticks sit under the bar's loop, as
+below the other classified r15.9 examples. They
+are separated from the upright by a visible band
+of paper. The rising curl to the left belongs to
+r5.17. The angular mark to the right sits over
+the cup at r5.19.
+
+This leaves a visible upright and right foot at
+r5.18, without a secure attached mark. Candidate
+r7.19 has a short separate lower stroke in dark
+overlap. Candidate r12.15 has heavy reverse traces
+across the foot. Neither supplies a clear second
+example of the same full outline. Keep the upright
+unassigned and retain the ledger's original note
+for comparison.
+
+~~~sh
+python targets/medici733/inspect_signs.py SCANS /tmp/medici-foot-controls.png \
+    --context r5.18 r4.17 r5.17 r5.19 r7.19 r12.15 r15.9
+~~~
