@@ -490,7 +490,14 @@ After *ordnvng bringen megen* the next clause has clear *und*,
 the square with a rising diagonal for Ernst Casimir, and
 clear *noch eine geraume zeit* (frame 4 x=1576–1777,
 y=862–891). The four-dot place sign for *Hage* follows a
-short preposition. On the next line the *Sachen* sign is
+short handwritten group (frame 4 x=1775–1805,
+y=864–890). Its first stroke curls below the baseline,
+and the remaining strokes sit low and close together.
+The group comes between *zeit* and the upright T
+with four points. The loop and clustered minims are
+compatible with a short form such as *zum*, but the
+vowel and ending cannot be separated securely.
+On the next line the *Sachen* sign is
 followed by clear *halben zu* and later *hat*. A cipher
 run at the right margin and another at the next line's
 start separate *Hage* from *Sachen*. This supports “and
