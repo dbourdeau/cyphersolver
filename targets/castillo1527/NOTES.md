@@ -9717,3 +9717,54 @@ for pos in (467, 474, 593, 600):
                          if signs[q-1] == signs[pos-1])
         print(pos, face, sorted(types))
 ~~~
+
+### How narrow is the gap before the arrival verb?
+
+In the native bitonal recto plate, the oblique at
+r.2.19 and the ink beginning with the 3 at r.2.20
+are separate eight-connected components in the
+crop below. Their closest pixels are two steps
+apart on the eight-neighbor grid. The corresponding
+distance from the earlier oblique at r.2.14 to
+the following loop is seven steps. The apparent
+gap at the arrival verb is therefore just one
+background pixel at closest approach. The plate
+supports recording the two forms separately, but
+a gap this narrow is weak evidence for the intended
+grouping. Keep both *alegamos* and *llegamos* in the
+comparison, with *alegamos* provisional in the
+diplomatic reading.
+[Mena García, printed p. 251, PDF p. 33](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
+
+Extract the embedded image with `pdfimages -f 33 -l 33 -png article.pdf recto`.
+Then run the following with the extracted PNG as the argument.
+
+~~~python
+from collections import deque
+import sys
+
+from PIL import Image
+
+image = Image.open(sys.argv[1]).transpose(Image.Transpose.ROTATE_90).convert("1")
+ink = {(x, y) for x in range(754, 934) for y in range(578, 615)
+       if not image.getpixel((x, y))}
+
+def component(seed):
+    assert seed in ink
+    pending = deque([seed])
+    seen = {seed}
+    while pending:
+        x, y = pending.popleft()
+        for dx in (-1, 0, 1):
+            for dy in (-1, 0, 1):
+                neighbor = (x + dx, y + dy)
+                if neighbor in ink and neighbor not in seen:
+                    pending.append(neighbor)
+                    seen.add(neighbor)
+    return seen
+
+for a, b in [((757, 604), (785, 593)), ((890, 612), (909, 592))]:
+    left, right = component(a), component(b)
+    print(len(left), len(right),
+          min(max(abs(x-u), abs(y-v)) for x, y in left for u, v in right))
+~~~
