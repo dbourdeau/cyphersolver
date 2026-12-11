@@ -315,3 +315,75 @@ for start in (0, 1):
             results.append(len(hits))
         print(rows[start][2], size, results, flush=True)
 ~~~
+
+### 12 December 2026 — Checking the loan opening against diplomatic letters
+
+Repeat the comparison on Machiavelli's letters to
+Francesco Vettori. These supply a closer register for the
+loan passage than the plays and tale. The Wikisource
+index has 28 available Vettori letters in this series.
+The body extraction gives 177 paragraph blocks. The
+unavailable letter XX is outside the comparison.
+[Wikisource index](https://it.wikisource.org/wiki/Lettere_(Machiavelli))
+
+| Start | Cipher positions | No removals | One unclassified position | One classified position | One whole family | Two whole families |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| v12.1 | 38 | 0 | 0 | 6 | 21 | — |
+| v12.2 | 38 | 0 | 0 | 7 | 160 | — |
+| v12.1 | 41 | 0 | 0 | 0 | 0 | 11 |
+| v12.2 | 41 | 0 | 0 | 0 | 0 | 6 |
+| v12.1 | 45 | 0 | 0 | 0 | 0 | 0 |
+| v12.2 | 45 | 0 | 0 | 0 | 0 | 0 |
+
+The correspondence reproduces the loss of all matches at
+45 positions with up to two families treated as nulls.
+At 38 positions, dropping one family gives more matches
+at the later start than at the earlier one. This is
+circumstantial and provides no basis for moving the
+boundary or assigning a sign value.
+
+For replay, save the 28 HTML letter pages linked from the
+index under their `Lettera_*.html` filenames in
+`/tmp/m733-vettori/`. The pages used had these revision
+IDs, in filename order.
+
+~~~
+3725620,3725622,3725625,3725627,3725629,3725632,3725634,
+3725636,3725638,3725640,3725642,3725644,3725645,3725647,
+3725648,3725650,3725652,3725654,3725655,3725656,3725657,
+3725658,3725659,3725660,3725661,3725662,3725663,3725665
+~~~
+
+Use this setup in place of the Gutenberg setup, then run
+the preceding null-sign loop.
+
+~~~python
+import hashlib
+import html
+import re
+import unicodedata
+from collections import defaultdict
+from pathlib import Path
+from last_line import transcription
+
+paragraphs = []
+for path in sorted(Path("/tmp/m733-vettori").glob("Lettera_*.html")):
+    src = path.read_text()
+    body = src.split('id="barra_navigazione"', 1)[1].split("</table>", 1)[1]
+    body = body.split("<!-- \nNewPP", 1)[0]
+    for paragraph in re.findall(r"<p(?:\s[^>]*)?>(.*?)</p>", body, re.S):
+        without_notes = re.sub(r"<sup\b.*?</sup>", "", paragraph, flags=re.S)
+        plain = html.unescape(re.sub(r"<[^>]+>", "", without_notes))
+        folded = unicodedata.normalize("NFKD", plain.lower()).replace("v", "u")
+        words = re.findall("[a-z]+", "".join(c for c in folded if not unicodedata.combining(c)))
+        starts = [0]
+        for word in words:
+            starts.append(starts[-1] + len(word))
+        if words:
+            paragraphs.append(("".join(words), starts[:-1]))
+
+assert len(paragraphs) == 177
+digest = hashlib.sha256("\n".join(p for p, _ in paragraphs).encode()).hexdigest()
+assert digest == "00452c16ebd670940e29559ecd7aaa6669a7970760ae3e2ca6bd0c2747b9d905"
+rows = [r for r in transcription() if r[0] == "v" and int(r[1]) >= 12]
+~~~
