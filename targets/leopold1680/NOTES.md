@@ -86,3 +86,26 @@ Catalogue 1599 and the DECODE queue (skip: no record) were updated the same day.
 Cg.52 starts at 100. The letter contains 160 certain groups below 100, ruling out direct use of that general code. The 1664 Grana excerpt gives *F G CA* and *I F CA MA* on certain digit runs, both absent in two Spanish comparison texts. No reading is proposed from it or from the isolated Cg.51 title. [Key comparisons and source references](key_search.md) · [Reproduce the counts](check_candidates.py)
 
 Láng locates Leopold I's key collection in Kt. 16, fasc. 23. Three DECODE sheets (R1673, R1687, R1688) have variable-length, digits-only descriptions in both relevant fields. The assignments remain untested. The source note identifies a same-year letter from Charles to Leopold, both directions of the 1680 Grana correspondence, and where royal letters were copied for the Spanish Council of State. No clear copy of this letter has been found.
+
+## Repeated pairs within the written lines
+
+`python targets/leopold1680/check_pairs.py` finds six occurrences
+of **62 39**, counting only adjacent certain groups on the same
+written line. Every other pair occurs at most twice. The reverse
+pair **39 62** never occurs in the same-line tally. All six left
+neighbors differ, as do all four visible same-line right neighbors.
+The pair ends two written lines and occurs within four others.
+On the published opening crop, the first instance at line 2,
+positions 5–6, lies under the crossing stroke like the adjacent
+groups. That instance has no visible line break or gap in the stroke
+to identify it as a separator.
+[Opening crop](../../docs/leopold1680_lines.jpg)
+
+In 10,000 seeded trials, the script shuffles certain groups within
+each written line, keeping the line's inventory and all uncertain
+positions fixed. No shuffle produced six occurrences of any pair.
+This controls for the commonness of 62 and 39 and for selecting the
+most frequent pair after looking at the data. The comparison
+supports a recurring sequence worth testing against candidate keys.
+It leaves open whether the sequence encodes letters, syllables,
+words or another cipher function.
