@@ -3868,3 +3868,62 @@ for file, box, ref in crops:
                 holes[area] += 1
         print(ref, diagonals, sorted(holes.elements()))
 ~~~
+
+### The opening slash and the verb before saber
+
+On the upright native recto, compare x367–409,
+y582–620 (r.2.2) and x884–932, y580–620
+(r.2.19–20). The diagonal at r.2.2 meets the
+top bar of the 3 at its left end. The later
+diagonal rises past the end of the next 3
+with a visible interval between the strokes.
+This supports the current single-sign copy
+at r.2.2 while allowing the pen to have made
+two strokes. No separate **z** is visible.
+[Mena García, printed p. 251, PDF p. 33](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
+
+With positions 1–44 and the crossing at 137–277
+withheld, the remaining recto gives
+`parahalersa?era` and the verso
+`parahalers??era` at 13–27. Four outside
+positions support **l** for the current
+combined sign, one on the recto and three on
+the verso. The more centrally crossed
+`cross3` would give **d** under the same
+evidence. Copying only a plain 3 would
+give **a**. Splitting the diagonal and 3
+gives `paraha?aersa?era`. None of these
+changes creates an exact match for *hazer*.
+
+*Para hazer saber a* costs one edit on either
+face. *Para fazer saber a* costs two and
+*para dar a saber a* costs four. *Para hacer
+saber a* also costs one. Castillo's 26 May
+opening specifically gives *hazer saber*,
+which provides the spelling used in the
+contextual restoration. The literal
+`haler` stays in the cipher replay. The
+missing **b** of *saber* under this exclusion
+is supplied only by its own opening occurrence.
+[Castillo, 26 May, PDF p. 1](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2047.pdf#page=1)
+
+Replay from the target directory.
+
+~~~python
+from capacity_check import distance, normalize, pattern_at, sign_evidence
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+outside = [w for w in rows("word_alignment.tsv")
+           if int(w["first"]) > 44 and (int(w["last"]) < 137 or int(w["first"]) > 277)]
+for face in ("179r", "179v", ""):
+    source = [w for w in outside if w["from"].startswith(face) and w["to"].startswith(face)]
+    evidence = sign_evidence(signs, source)
+    for variant in (["slash3"], ["cross3"], ["slash", "3"], ["3"]):
+        trial = signs[:18] + variant + signs[19:]
+        mask, _ = pattern_at(trial, evidence, 13, 26 + len(variant))
+        print(face, variant, mask)
+        for phrase in ("para hazer saber a", "para fazer saber a",
+                       "para hacer saber a", "para dar a saber a"):
+            print(phrase, distance(mask, normalize(phrase.replace(" ", ""))))
+~~~
