@@ -146,3 +146,47 @@ word count follows the division of the continuous reading.
 The profile's separate word count splits elided articles
 and records the remaining brackets. A passing replay
 checks consistency with the text and its annotations.
+
+### How much depends on the lookalike signs?
+
+Replay the two letters with each possible fixed assignment
+for **S** and **G**, allowing no contextual alternatives.
+The comparator gives these exact word counts.
+
+| Value of S | Value of G | 24874 (110 words) | 24876 (47 words) |
+| --- | --- | ---: | ---: |
+| s | g | 62 | 19 |
+| s | q | 61 | 19 |
+| s | u/v | 78 | 25 |
+| i | g | 62 | 27 |
+| i | q | 61 | 27 |
+| i | u/v | 80 | 34 |
+
+Even the best fixed assignment fits only **114 of 157**
+words exactly. Allowing the documented contextual
+alternatives fits **148 of 157** without editorial
+letter changes in the standard replay. The best fixed
+assignment was selected after comparing all six on
+these letters. The difference measures reliance on
+context and gives no independent test of the reading.
+
+Run from the repository root with
+`PYTHONPATH=docs:targets/piccolomini1646 python`:
+
+~~~python
+from itertools import product
+
+from _replay import compare
+import replay
+
+readings = replay.reading()
+frames = replay.mechanical()
+for s, g in product("si", "gqu"):
+    values = {"S": s, "G": g}
+    counts = []
+    for frame, groups in frames:
+        fixed = [[(sign, values.get(sign, value)) for sign, value in group]
+                 for group in groups]
+        counts.append(compare(frame, fixed, readings[frame], {}, replay.DIVIDED)[1]["exact"])
+    print(s, g, counts)
+~~~
