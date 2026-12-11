@@ -81,3 +81,4 @@
 - 2026-12-12 — Checked the two cape references using each face separately and verified the crossed s sign in the colour recto. The first reference needs a separate s-to-r correction even if the uncertain sign shared with the month is resolved.
 - 2026-12-12 — Compared the two ambiguous cape and month signs on the colour recto and checked the four independently supported d signs. The matching shapes preserve the conflict between the two contextual readings.
 - 2026-12-12 — Checked the period spelling março in the Trujillo certificate, Castillo's reported account statement and Cereceda's dateline. The spelling is attested locally and the cipher sign remains unknown.
+- 2026-12-12 — Checked the reception and salary clauses of the 1550 treasury certificate. The former gives the latest possible landing day and the latter reports salary only. Neither dates the crossing or gives the freight amount.

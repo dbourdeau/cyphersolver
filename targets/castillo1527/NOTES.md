@@ -1995,3 +1995,24 @@ proposed landing day are still uncertain.
 [Trujillo certificate, PDF p. 13](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=13)
 · [Castillo's statement, f. 22v, PDF p. 38](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=38)
 · [Cereceda's dateline and docket, printed p. 440](https://sajurin.enriquebolanos.org/docs/AVB-CS-T2-DOCUMENTO%20142.pdf#page=37)
+
+### 2026-12-12 — What the 1550 treasury certificate actually certifies
+
+Juan Vasco de Placencia and Jerónimo de San Martín signed the
+certificate at San Pedro de Puerto de Caballos on 20 November
+1550. They state that they consulted the original Honduras
+treasury books and refer specifically to the recorded
+receptions into office of all three men at Trujillo on 20 March
+1527. Cristóbal de la Torre's separate act records Castillo
+presenting his commission on that date. The certificate
+therefore corroborates a formal reception, which sets the
+latest possible day for the preceding landing. Neither act
+specifies how many days had elapsed since the landing.
+
+The next clause of the certificate concerns salary payments
+in Honduras to Castillo and Ibarra. It reports finding none
+under that heading. It does not describe a search for passage
+charges, private reimbursements or a surety. The clause
+therefore supplies no amount for the freight payment.
+[1550 certificate, ff. 128v–130, PDF pp. 199–200](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=199)
+· [1527 presentation of commission, PDF p. 13](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=13)
