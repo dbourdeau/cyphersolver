@@ -663,6 +663,15 @@ an ambiguous cell and a top-left corner. If the eighth
 cell is open to the left and carries one point, the
 whole run reads *gegenwert*. The faint left side of the
 eighth cell can also look like part of a closed box.
+In the native crop (x=1528–1637, y=921–951), the
+seventh cell has a continuous left edge. In the eighth,
+the dark strokes at the left are shorter and less
+continuous, leaving an open-left bracket possible.
+The seventh is a bare box for e. Under the current
+copy, *gegenwart* conflicts at that seventh position,
+while *gegenwert* fits all nine sign classes. Reading
+the eighth as a closed box would exclude r and leave
+*gegenwert* dependent on changing that outline.
 The probable sense is “my presence in these difficult
 circumstances”. The Deutsches Wörterbuch records
 *gegenwert* in the sense of presence.
