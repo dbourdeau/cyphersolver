@@ -739,3 +739,21 @@ pdftotext -f 64 -l 515 -layout protocolos.pdf /tmp/justiniano-acts.txt
 python unit_check.py --unit-contexts /tmp/justiniano-acts.txt
 python unit_check.py --unit-contexts "$sample/corrected.txt"
 ```
+
+## Is there a letter under the freight blot? (11 December 2026)
+
+The dark mark at r.9.2 belongs to the front of the folio. In the publisher's 537 × 729 recto image it has a heavy left edge and a small pale opening on the right at pixel (123, 342), measured from the upper left. Its faint mirror is visible at (400, 344) in the 530 × 735 verso image, in a gap below the last line. No verso writing crosses that position. The other blot, r.6.14, has a pointed upper-right edge on the recto at (379, 275) and overlaps a verso stroke at (142, 283). We checked these locations by reflecting the verso and aligning patches away from the blots. Heavy ink also occurs in two signs retained as letters, r.14.14 in *traxo* and r.22.7 in *governador*. The surviving contours at r.9.2 do not establish whether the writer cancelled a sign or intended it to count. [Recto](https://journals.openedition.org/caravelle/docannexe/image/672/img-1.png) · [Verso](https://journals.openedition.org/caravelle/docannexe/image/672/img-2.png) · [Colour plate, PDF p. 60](https://www.archivonacional.go.cr/web/educativo/catalogo_pacifico.pdf#page=60)
+
+The two spellings make different predictions. *Flete* skips r.9.2. *Fleyte* or *fleite* requires it to carry *y* or *i*. We withheld positions 105–114 and 142–158 together from the key evidence and compared how well each language model predicts the observed letters to the right of each blot. For the one-letter hypothesis we summed over the model's 24 possible letters. For both hypotheses we also summed over every unknown neighboring sign. A ratio above one favors retaining some letter. It need not favor a particular spelling.
+
+| Left and right context, with the blot between them | Golden Age, one letter / none | Regional, one letter / none |
+| --- | ---: | ---: |
+| Other blot after *navío*, `auio / enla` | 0.35 | 1.66 |
+| Freight blot, `le / ?e?asta` | 3.38 | 12.45 |
+| Also using the letters before the start of the freight word, `rpor?le / ?e?asta` | 2.64 | 25.71 |
+| Assuming the *t* suggested by *toneladas*, `le / te?asta` | 9.60 | 8.66 |
+| Also supplying the initial *f*, `fle / te?asta` | 46.27 | 0.049 |
+
+With only `le / ?e?asta` supplied, *i* and *y* together take 1.79% of the Golden Age model's probability for the retained letter and 0.25% of the regional model's. At r.6.14 both models prefer *s* if a letter is required, giving the plural *navíos* before the singular verb *quisiese*. Neither model's training corpus contains the singular spelling *fleyte* or *fleite* as a whole word. The dated examples of *fleyte* cited above are therefore particularly important. The language test gives no basis for restoring a specific stroke or settling the spelling.
+
+As a control we used 282 distinct strings in accepted passages from the same folio. Each string supplied two trials with the same two known letters on the left. One placed a simulated blot between letters. The other hid one letter under it. We withheld the first and third letters of the seven-letter right context to match the freight case. The Golden Age model chose correctly in 178/282 trials with no letter and 190/282 with a hidden letter. The regional counts were 203/282 and 200/282. These trials use overlapping passages, so the counts describe performance on this leaf. To reproduce the ratios and both controls run `python freight_check.py --blots` and repeat with `--corpus "$sample/corrected.txt"`. [Regional corpus preparation](regional_trial.md#reproduce)
