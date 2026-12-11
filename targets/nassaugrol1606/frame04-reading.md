@@ -310,8 +310,15 @@ order. The first and sixth cells are boxed, as expected
 for the repeated e. The lower grid admits all eleven
 letters of `ertzhertzog` at their recorded positions.
 The replay retains the uncertain dots of both pairs. The following words
-appear to read *den gleichen thun wird*. This gives a
-possible “when the archduke does the same” in the line
+appear to read *den gleichen thun wirt*. Compare
+frame 4 x=1685–1947, y=1530–1569 with frame 3
+x=1675–1947, y=1515–1555. In both, the short word
+after *thun* has a tall final stroke consistent with
+t, the spelling used here for modern *wird*. A gap
+then precedes the longer *bewilliget*. The separation
+supports the end of the condition at *wirt*, with
+the comma editorial. This gives a possible “when
+the archduke does the same” in the line
 following the enemy sign. It supplies a comparison between
 actions in the postscript. The exact action remains open.
 
