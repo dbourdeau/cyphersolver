@@ -573,3 +573,60 @@ for bases in (False, True):
                     hits.append((left[0][0], right[0][0]))
         print(bases, length, hits)
 ~~~
+
+### Could the triangle be omitted in a repeated passage?
+
+Of the seven classified triangles, three have known
+signs immediately on both sides when the cipher is
+joined across ordinary line breaks. Two pairs of
+flanks occur adjacently elsewhere on the verso:
+v5.17 and v5.19 match v7.4–5, and v13.31 and v14.2
+match v2.29–30. The third pair, around r16.28, has
+no exact adjacent match. No triangle has an exact
+adjacent copy of its flanks on the opposite face.
+Taking two signs on each side gives no match for
+any of the three triangles on either face. The
+registered crops show no intervening foreground
+triangle at the two matching pairs.
+
+For comparison, 26 of 504 eligible positions with
+other centers have a matching adjacent pair on the
+same face. This is a descriptive count. The triangle
+was selected after looking at its contexts, and a
+shared pair could occur in unrelated text. The
+results identify two short comparisons to revisit
+if longer readings become available. The triangle
+keeps its unassigned value.
+
+Run the following with `sections` from the cross-line
+test. The sections break at the faces and at the clear
+passage before v12.
+
+~~~python
+from collections import Counter
+
+for radius in (1, 2):
+    adjacent = defaultdict(list)
+    for (face, _), entries in sections.items():
+        for i in range(len(entries) - 2 * radius + 1):
+            block = entries[i:i + 2 * radius]
+            forms = tuple(form for _, form in block)
+            if "?" not in forms:
+                adjacent[forms].append((face, block[0][0]))
+    counts = Counter()
+    for (face, _), entries in sections.items():
+        for i in range(radius, len(entries) - radius):
+            ref, middle = entries[i]
+            flanks = entries[i - radius:i] + entries[i + 1:i + 1 + radius]
+            forms = tuple(form for _, form in flanks)
+            if middle == "?" or "?" in forms:
+                continue
+            label = "triangle" if middle == "r13.11" else "other"
+            hits = adjacent[forms]
+            counts[label, "eligible"] += 1
+            counts[label, "same face"] += any(side == face for side, _ in hits)
+            counts[label, "opposite face"] += any(side != face for side, _ in hits)
+            if label == "triangle":
+                print(radius, ref, hits)
+    print(radius, counts)
+~~~
