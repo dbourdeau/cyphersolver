@@ -269,7 +269,14 @@ and its point count remains open, leaving the
 proposed o provisional. The
 bracket in the continuation (x=1300–1374, y=967–997)
 has a heavier top and a less distinct interior.
-Its proposed r and several other dots remain uncertain. The two
+Its proposed r and several other dots remain uncertain.
+The final arch of the continuation (x=1354–1374,
+y=971–994) has a compact mark below its top bar.
+Compare the final n in the dateline's *den*
+(x=1725–1740, y=1338–1357). In both, the mark
+lies between the uprights, separated from the
+top bar. The sign copy now records one point,
+giving final n. The two
 coordinated phrases would thus read “not only my frontier
 districts, but also the whole countryside”. An earlier letter
 from Johann to Wilhelm Ludwig independently uses *frontieren*
