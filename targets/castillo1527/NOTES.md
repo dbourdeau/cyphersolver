@@ -5565,3 +5565,46 @@ for side in ("179r", "179v"):
         phrase = f"toneladas {connector} quinientos e veynte pesos de oro"
         print(side, connector, distance(mask, normalize(phrase.replace(" ", ""))))
 ~~~
+
+### Which sign values would have to be withheld to admit 530?
+
+Start with the independent price masks from the test of
+100–999 above. Withhold sign classes throughout the price,
+including any repeats outside its tens word. Search subsets
+by increasing size for an exact match to either *treynta*
+or the shorter *trinta*. The unique smallest subset for
+the recto is **30, 8bar, hash** at 216, 217 and 221.
+For the verso it is **30, hash**, since the original verso
+mask already lacks a value for **8bar**. The recto subset
+is also the unique minimum that works on both faces.
+In all cases the zero-edit candidate uses *trinta*.
+*Treynta* still costs one edit because it has an extra letter.
+*Veynte* remains at zero edits after these omissions.
+
+This makes the 520 reading insensitive to withholding any
+single sign class, even if the shorter spelling of thirty is
+allowed. The count refers to classes under the working
+transcription. It gives no independent evidence for the
+amount Castillo actually paid.
+
+Append this to the price replay above, with
+`masks.append(mask)` inside the face loop and `masks = []`
+before it.
+
+~~~python
+from itertools import combinations
+
+labels = signs[204:231]
+shorter = normalize("quinientosetrintapesosdeoro")
+for sample in (masks[:1], masks[1:], masks):
+    for size in range(1, 4):
+        winners = []
+        for withheld in combinations(sorted(set(labels)), size):
+            reduced = ["".join("?" if sign in withheld else c
+                               for c, sign in zip(mask, labels)) for mask in sample]
+            if all(distance(mask, shorter) == 0 for mask in reduced):
+                winners.append(withheld)
+        if winners:
+            print(size, winners)
+            break
+~~~
