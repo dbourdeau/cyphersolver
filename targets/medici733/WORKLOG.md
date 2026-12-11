@@ -209,3 +209,5 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 2026-12-12 — Verified the shared predecessor of the loop and crossed seven at v4.27 and v14.24. The resulting triple differs on both flanks, including across the v4–v5 line break.
 
 - 2026-12-12 — Found and inspected a second verso passage with the same two left flanks and one right flank around a different middle pair. Enumerated all five such comparisons in the current export.
+
+- 2026-12-12 — Compared the next sign in all five matching-flank windows. The two bars at v14.28 differ from v14.3, and the other four comparisons yield no supported right extension.

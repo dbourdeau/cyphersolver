@@ -348,3 +348,34 @@ for group in groups.values():
             print(left, right, first, second)
 PY
 ~~~
+
+### Checking one more sign to the right
+
+The next sign in the passage that crosses lines 13–14,
+v14.3, has a horizontal and two descending strokes.
+At v14.28 the two dark horizontal strokes are on the
+verso. The dark upright at the right joins the separate
+bracket v14.29. The paired bars at v14.28 therefore
+give no manuscript support for extending the match
+with v14.3. A superficially similar pair at v15.17 was
+already excluded as reverse ink. The upper bar at
+v14.28 still lacks a confirmed counterpart elsewhere.
+
+The other four five-sign comparisons also have no
+supported extension to the right. Two already have
+different classified signs, r12.31/r23.16 and
+r23.25/v3.18. At r2.6 the foreground triangle and
+lower baseline differ from the barred cup at r11.1.
+At v5.21 the horizontal crosses descending strokes
+in a crowded area. The open cup and detached upper
+bar at r16.11 have no visible counterpart there.
+
+To reproduce the list of extensions, add
+`rows[i + 5][2:6]` to each entry in `groups` in the
+previous recipe, with a guard for the end of the
+stream and for a change of face. The comparisons
+above exclude any change of face.
+
+~~~sh
+python inspect_signs.py /path/to/scans extensions.png v14.3 v14.28 v14.29 v15.17 r2.6 r11.1 r16.11 v5.21
+~~~
