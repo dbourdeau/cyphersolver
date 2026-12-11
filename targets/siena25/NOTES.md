@@ -103,3 +103,22 @@ The slip opens with *questo signiore* (“this lord”). In line 9 the same six 
 The filed key sent to Ludovico di Salimbene, podestà of Casole, looks promising because it lists *Casole*, *Radicondoli* and *Dominus Sigismundus*. Their codes are *Felix*, *serpens* and *scorpio*, respectively. On the manuscript, the alphabet at upper left uses a small barred oval for *i*. In the rightmost column, *Soranum* has a larger oval with a bar projecting on both sides. The alphabet also offers a direct check against the slip. Both use a 9-shaped sign for *l*. A plain cross in the Casole key means *b*, whereas on the slip it gives the *c* in both *Radichondoli* and *Chasole*. The shared place names and single matching letter cannot establish a reading of the isolated oval. [Yale microfilm, frame 4](https://dataverse.yale.edu/api/access/datafile/7908) · [Meister’s edition, printed p. 52](https://sammlungen.ulb.uni-muenster.de/download/pdf/3075984.pdf#page=65)
 
 Another sheet puts a barred oval last in the row headed *Nihil importantes*, among signs with no plaintext value. A second reader checked the alphabets and word lists on the film and the outline on the slip. A second occurrence in the slip’s own cipher, or a contemporary decipherment of the phrase, could distinguish these uses. The translation retains `[TH]`. [Yale microfilm, frame 7](https://dataverse.yale.edu/api/access/datafile/7906)
+
+### A Tuscan parallel for the voiced initial in grediamo
+
+The two forms can be compared sign by sign within this
+slip. The earlier *crediamo* has `+ X PI 3 I F Y S`.
+In the closing, `PH2 X PI 3 I F Y S` gives *grediamo*.
+The seven signs after the first are identical, in order.
+The difference is the first sign, which is the same
+sign for **g** found in *signiore* and *luoghi*.
+
+Piero Cavicchi records the corresponding voiced initial
+in *grede(re)* in western Tuscan dialects of the Val di
+Cornia. This is a later dialect comparison for the
+specific consonant change. The slip itself supplies
+the earlier written evidence for **g**. Together they
+make a form of *credere* worth retaining as a possibility.
+The function of the preceding *chon* and the meaning
+of the whole expression remain open.
+[Cavicchi, *Il dialetto della Val di Cornia*, printed p. 76](https://www.academia.edu/142958220/IL_DIALETTO_DELLA_VAL_DI_CORNIA)
