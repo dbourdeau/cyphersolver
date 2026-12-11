@@ -447,3 +447,18 @@ circumstances”. The Deutsches Wörterbuch records
 *gegenwert* in the sense of presence.
 
 [Historical forms of Gegenwart](https://lautwandel.de/lemma/gegenwart)
+
+Nine cipher cells open that line (frame 4 x=1305–1402,
+y=920–944). Their outlines fit *landtagen*. The fifth
+has a left upright and long top stroke, with only
+faint marks underneath. The adjacent sixth cell has
+a shorter top stroke and is consistent with bare a.
+The final three give `ge{dnx}`, consistent with *-gen*.
+This suggests a reference to territorial assemblies
+near the discussion of the writer's presence. A
+cancelled word and clear *meine* intervene, so the
+syntactic connection remains open. Johann's earlier
+letter to Wilhelm Ludwig also uses *landtäge* while
+discussing territorial government.
+
+[Johann to Wilhelm Ludwig, letter MXIX](https://www.dbnl.org/tekst/groe009arch07_01/groe009arch07_01_0132.php)

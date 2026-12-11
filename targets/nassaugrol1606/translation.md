@@ -9,7 +9,7 @@ Noble and dear brothers, […] the sad death of my beloved father […]
 
 […] my journey […] my affairs […] [possible] […] [may bring order] […] Ernst Casimir […] for some time yet at The Hague
 […] on account of […] affairs […] [as Your Dilections may see from the reply of His Princely Dilection?]
-[…] [possibly my presence in these difficult circumstances]
+[…] [probably territorial assemblies] […] [possibly my presence in these difficult circumstances]
 […] [probably not only my frontier districts, but also the whole countryside]
 […] [may expect an invasion by the enemy daily]
 […] the journey by [probably water]
