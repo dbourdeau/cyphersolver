@@ -21,6 +21,7 @@ first page's image for each, and the transcription covers that page only. The se
 | HPBK 536 | 534 | **535** | 2 rows | `frames.tsv` gives 534 only |
 | HPBK 623 | 621 | **622** | 1 line above the clear text | `frames.tsv` gives 621 only |
 | HPBK 483 (cat. 2577, `../../hpbk1901`) | 481 | **482** | 3 lines of numerals with letters, then the signature | the codes 568 and 674 of its last line occur nowhere in `hpbk1901/transcription_483.txt` |
+| HPBK 527 | 525 | **526** | cipher on page 2 (found by Brice Dudout, comment on PR #1773, 10 Dec 2026) | `frames.tsv` gives 525 only |
 
 For 498, 518, 524, 536 and 623 we did not compare the folder's rows with page 1 cell by cell. What they show is that
 `frames.tsv` names one image and that page 2 has cipher on it. The word counts in `word_audit.tsv` and the read share
@@ -35,6 +36,8 @@ in `../NOTES.md` therefore leave these pages out.
   this folder's convention by `convert_533.py` (next section). The clerk's letters are given under each row.
 - `decode_533_page2.txt`: the unedited output of `impossiblebearclaw/key.tsv` on that page. It is not a reading. It
   gives Ottoman word pieces throughout (`تشويقه`, `قلنديغندن`, `ويرمك اولديغي` …).
+- `reading_533_page2.md` (11 Dec 2026): that output split into words, with an English translation and every doubtful
+  spot listed. 31 of 47 cipher words read, 16 holes: "decoded, not read".
 - **The clerk's letters against the key.** In the single-letter cells the clerk's letter and the key's letter agree in
   106 of 128 cells. That count treats `ى` and `ي` as the same letter, a Unicode difference only. In the other 22 the
   difference is a dot or a stroke: ه for the key's ن (6), ف for ق (5), ن for ك (3), س for ش (2) and singles. We take
@@ -55,7 +58,7 @@ in `../NOTES.md` therefore leave these pages out.
 | L03 c2 | 682 | 622? | |
 | L03 c5 | 40 | 41 | 40 has a zero, which the table does not use elsewhere |
 | L05 c4 | 79 | 39? | |
-| L07 c2 | 692 | 694 | 694 = `لر` in the key; 692 is not in it |
+| L07 c2 | 692 | 694 | both are `لر` in the key, so the cell gives the same suffix either way (corrected 11 Dec 2026; we first wrote that 692 is not in the key) |
 | L08 c3 | 288 | 188? | |
 | L08 c4 | 245 | 445? | |
 | L12 c6 | 206 | 226 | the clerk wrote `خلافت مظاهره` over it |
