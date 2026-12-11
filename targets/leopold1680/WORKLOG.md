@@ -14,3 +14,4 @@
 - 2026-12-12 stroke comparison: found crossed and uncrossed examples of 36 in the opening crop and checked the last group against the closing crop. Full BNE viewer returned HTTP 403.
 - 2026-12-12 key comparison: located a published excerpt of Vienna R1686 and checked its above-line and below-line instructions against the written position of the strokes on the visible examples of 30. No assignment recovered from the excerpt.
 - 2026-12-12 key comparison: applied the reconstructed Balbases key and measured overlap with the Wesselényi alphabet. Neither gives a continuous reading.
+- 2026-12-12 number ranges: conditioned on the number inventory of each line and tested a joint discrepancy over adjacent ranges. The observed statistic falls within the line-shuffled controls.

@@ -1,5 +1,7 @@
 """Compare repeated pairs with the same numbers shuffled within each manuscript line."""
+from bisect import bisect_right
 from collections import Counter
+from itertools import product
 from pathlib import Path
 from random import Random
 
@@ -11,6 +13,39 @@ def pairs(lines):
         for first, second in zip(line, line[1:])
         if "?" not in first + second
     )
+
+
+BAND_LIMITS = (30, 72, 108, 155)
+BAND_PAIRS = tuple(product(range(len(BAND_LIMITS) + 1), repeat=2))
+
+
+def band(number):
+    return bisect_right(BAND_LIMITS, int(number))
+
+
+def band_counts(counts):
+    totals = Counter()
+    for (first, second), count in counts.items():
+        totals[band(first), band(second)] += count
+    return totals
+
+
+def expected_bands(lines):
+    expected = Counter()
+    for line in lines:
+        inventory = Counter(band(group) for group in line if "?" not in group)
+        size = sum(inventory.values())
+        if size < 2:
+            continue
+        edges = sum("?" not in a + b for a, b in zip(line, line[1:]))
+        for a, b in BAND_PAIRS:
+            ways = inventory[a] * (inventory[b] - (a == b))
+            expected[a, b] += edges * ways / (size * (size - 1))
+    return expected
+
+
+def band_discrepancy(observed, expected):
+    return sum((observed[pair] - mean) ** 2 / mean for pair, mean in expected.items() if mean > 0)
 
 
 def main():
@@ -26,6 +61,10 @@ def main():
             if tuple(line[index:index + 2]) == pair:
                 print(row, index + 1, line[index - 1:index], line[index + 2:index + 3])
 
+    observed_bands = band_counts(observed)
+    expected = expected_bands(lines)
+    discrepancy = band_discrepancy(observed_bands, expected)
+    band_hits = 0
     rng = Random(1599)
     trials = 10000
     maximum_hits = 0
@@ -40,8 +79,14 @@ def main():
         counts = pairs(shuffled)
         maximum_hits += max(counts.values()) >= count
         pair_hits += counts[pair] >= count
+        band_hits += band_discrepancy(band_counts(counts), expected) >= discrepancy
     print(f"Shuffles reaching {count}: any pair {maximum_hits}/{trials}; "
           f"observed pair {pair_hits}/{trials}")
+    print("Band transitions, observed rows:")
+    for a in range(len(BAND_LIMITS) + 1):
+        print([observed_bands[a, b] for b in range(len(BAND_LIMITS) + 1)])
+    print(f"Band discrepancy {discrepancy:.3f}; shuffles meeting or exceeding it: "
+          f"{band_hits}/{trials}")
 
 
 if __name__ == "__main__":

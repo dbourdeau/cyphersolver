@@ -142,3 +142,24 @@ rectangle (45, 120)–(1070, 235) for lines 2–3 and
 (575, 270)–(1097, 347) for the crossed **36** in line 5.
 The other occurrences of **36** are at 13.7 and 17.8, beyond
 these crops. The full viewer returned HTTP 403 on this pass.
+
+## 12 Dec 2026 — do the number ranges alternate?
+
+The observed ranges 10–17, 30–67, 72–105, and 108–154 contain
+22, 104, 54, and 60 certain groups respectively. The five groups
+above 154 form a final bin. For each ordered pair of ranges,
+`check_pairs.py` compares the observed adjacent count with its
+expectation under shuffling within the written lines. The
+expectation is computed from each line's counts by sampling two
+different positions without replacement. Uncertain groups stay
+in place and interrupt adjacency.
+
+The summed squared discrepancy, weighting each cell by the
+inverse of its expectation, is **14.911**. In the same set of
+10,000 shuffles used for the repeated-pair check, **4,301** give
+a discrepancy at least that large. The unusually frequent exact
+pair **62 39** sits entirely inside the 30–67 range. At the
+coarser level the range transitions show no clear departure
+from the line-preserving control. This test cannot distinguish
+different cipher functions whose codes occur in similar contexts,
+and the rare highest bin has little evidence.
